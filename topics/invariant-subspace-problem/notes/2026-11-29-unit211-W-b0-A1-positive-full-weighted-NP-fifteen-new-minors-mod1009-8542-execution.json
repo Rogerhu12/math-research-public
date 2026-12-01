@@ -1,1947 +1,1947 @@
 {
-  "schema": "isp-8542-unique-local-exact-execution-v1",
-  "session": "Astra-ISP-8542378f-20261127",
-  "executionKind": "local Linux terminal Python",
-  "actionsRun": null,
-  "sourceBasename": "2026-11-29-unit211-W-b0-A1-positive-full-weighted-NP-fifteen-new-minors-mod1009-8542.py",
-  "sourceBytes": 31760,
-  "sourceSHA256": "24ee6fee1fa323f6fb5f560ed0df20d1677fdde5f521264418c7b32156dfce3c",
-  "sourceGitBlob": "53760785fbcd38eb0ea946ea7cbf465e47b60d43",
-  "sourceCommit": "719dc0078ce59a15c386ad7a45325aa09274b291",
-  "startedUTC": "2026-11-29T01:27:05.204086+00:00",
-  "finishedUTC": "2026-11-29T01:29:05.289119+00:00",
-  "elapsedSeconds": 120.0848677890026,
-  "sourceExitCode": -14,
-  "outerTimeout": false,
-  "outerSeconds": 135,
-  "maxChildRSSKiB": 60436,
-  "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
-  "pythonFlintVersion": "0.9.0",
-  "rulesGitBlobsRead": {
-    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
-    "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
-  },
-  "readCommit": "719dc0078ce59a15c386ad7a45325aa09274b291",
-  "thisDriverPerformsNoPull": true,
-  "stdoutBytes": 34089,
-  "stdoutSHA256": "2d8cac53986d60c61cf24d4b599c41a73a3824c1c548931d05387b5ac89d805d",
-  "stderrBytes": 0,
-  "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "stderr": "",
-  "unparsedStdout": [],
-  "mathematicalRecords": [
-    {
-      "A1OnlyUnitProofBlobs": [
-        "3ac4d1420b9efbe809d60cbd0f6fb21a98789ce4",
-        "90c864951685affdf7a176b155fee1c655b90dc1"
-      ],
-      "N1NumeratorProfiles": [
-        {
-          "bytes": 1680,
-          "degrees_u_k": [
-            14,
-            13
-          ],
-          "sha256": "6ab3b967b57cd7f47005a372da281ffa52b205e37fc109394265bfd9519569ee",
-          "terms": 136,
-          "totalDegree": 21,
-          "zero": false
-        },
-        {
-          "bytes": 1576,
-          "degrees_u_k": [
-            13,
-            12
-          ],
-          "sha256": "400aabb301fddc2cc698d4495258058bce1b561ebad8e5a5e651232677302dc4",
-          "terms": 129,
-          "totalDegree": 20,
-          "zero": false
-        },
-        {
-          "bytes": 1419,
-          "degrees_u_k": [
-            13,
-            11
-          ],
-          "sha256": "f95bbb71f6f62e4abd45079672632e2024ced01bbcb8d6f24d5b24caae9d7715",
-          "terms": 117,
-          "totalDegree": 20,
-          "zero": false
-        }
-      ],
-      "NSNumeratorProfiles": [
-        {
-          "bytes": 3987,
-          "degrees_u_k": [
-            20,
-            21
-          ],
-          "sha256": "5e1a815c33e2b887935a2f9e40e798d69bbdb0a2ba400b70b38fd52c66707515",
-          "terms": 310,
-          "totalDegree": 31,
-          "zero": false
-        },
-        {
-          "bytes": 3797,
-          "degrees_u_k": [
-            19,
-            20
-          ],
-          "sha256": "ed7c0f566c143d00eb45d42961f4790a80df57f00d7cbd55fefee427632df02a",
-          "terms": 297,
-          "totalDegree": 30,
-          "zero": false
-        },
-        {
-          "bytes": 3597,
-          "degrees_u_k": [
-            18,
-            19
-          ],
-          "sha256": "e3b7b15719f548f3b843b6a7c0d67235b1e771ca672dc8906385f610f1fc8642",
-          "terms": 281,
-          "totalDegree": 30,
-          "zero": false
-        },
-        {
-          "bytes": 3083,
-          "degrees_u_k": [
-            18,
-            17
-          ],
-          "sha256": "195518fc1e42226bae086118a5af7c41bd5e5c3e033517c50cfb9dc3208294bd",
-          "terms": 243,
-          "totalDegree": 28,
-          "zero": false
-        }
-      ],
-      "PSNumeratorProfiles": [
-        {
-          "bytes": 3974,
-          "degrees_u_k": [
-            20,
-            21
-          ],
-          "sha256": "eb27fb157c8a85fc3728794a15ac946b6c9e23ccd35b7ad1918283166952f20d",
-          "terms": 309,
-          "totalDegree": 31,
-          "zero": false
-        },
-        {
-          "bytes": 3324,
-          "degrees_u_k": [
-            17,
-            19
-          ],
-          "sha256": "0f36fc5aca8c1bc14d190be305b6bf9ca37dc65e23a8d27a1fff5f495d2025d5",
-          "terms": 261,
-          "totalDegree": 28,
-          "zero": false
-        },
-        {
-          "bytes": 3279,
-          "degrees_u_k": [
-            18,
-            18
-          ],
-          "sha256": "a4c14e180a2492c9cd1fcb7c631f7278c02e93f156635a5bb9c74d5e924d0dd9",
-          "terms": 258,
-          "totalDegree": 28,
-          "zero": false
-        },
-        {
-          "bytes": 3089,
-          "degrees_u_k": [
-            18,
-            17
-          ],
-          "sha256": "e5ae68ef304394a8ef91b279cdf5a724d51a82f14f071f63c6b4a15830dee633",
-          "terms": 243,
-          "totalDegree": 28,
-          "zero": false
-        }
-      ],
-      "etaDegrees": [
-        2,
-        2,
-        1,
-        2,
-        3,
-        3
-      ],
-      "monicOriginalProofBlob": "ebc3cd8ef141667eb5f31b39857d9aa5ff6dea16",
-      "noFrozenF0TargetReplayed": true,
-      "noOld35ProjectionOrFieldsReplayed": true,
-      "noUnpaidHeadInverse": true,
-      "originalNames": [
-        "true_EB_even",
-        "true_EB_odd",
-        "original_b0_div_2mAst",
-        "complete_polarized_N1",
-        "complete_weighted_NS",
-        "complete_weighted_PS"
-      ],
-      "prime": 1009,
-      "q2R6AndOldRmeanNotConstructed": true,
-      "qEtaConstantDenominator": {
-        "bytes": 1183,
-        "degrees_u_k": [
-          13,
-          11
-        ],
-        "sha256": "631b667c91c0c7f29f1fe929b9347339ed9777b50cb3760702c933ef1735e1c1",
-        "terms": 98,
-        "totalDegree": 21,
-        "zero": false
-      },
-      "qEtaConstantNumerator": {
-        "bytes": 1601,
-        "degrees_u_k": [
-          15,
-          13
-        ],
-        "sha256": "f18a71018ef19e4bae933d53f168f399b1cec7e674f4b79783d49ad441cfbc7d",
-        "terms": 129,
-        "totalDegree": 23,
-        "zero": false
-      },
-      "qEtaLinearDenominator": {
-        "bytes": 1183,
-        "degrees_u_k": [
-          13,
-          11
-        ],
-        "sha256": "631b667c91c0c7f29f1fe929b9347339ed9777b50cb3760702c933ef1735e1c1",
-        "terms": 98,
-        "totalDegree": 21,
-        "zero": false
-      },
-      "qEtaLinearNumerator": {
-        "bytes": 1458,
-        "degrees_u_k": [
-          14,
-          12
-        ],
-        "sha256": "6000bb16547e9ad97bef9496dcd06519b2bae2c093e04443692b7a4e7e75f665",
-        "terms": 119,
-        "totalDegree": 22,
-        "zero": false
-      },
-      "seconds": 0.8408260309988691,
-      "stage": "new_A1_NP_complete_six_original_inputs",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 29072,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 5641,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 0,
-        "newEtaReductions": 0,
-        "newFifteenNPOriginalMinorReturns": 0,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 0,
-        "ordinaryEtaPolynomialReturns": 1,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 0,
-        "paidInputRemovals": 0,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 0,
-      "name": "fixed_new_cross_Lb_N1",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 6629,
-        "degrees_u_k": [
-          25,
-          27
-        ],
-        "sha256": "ba42bfd1dc7c1e5bc314b286b974fdddf34f0aaa2c0f0d10b31660beaf693721",
-        "terms": 502,
-        "totalDegree": 42,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 13754,
-        "degrees_u_k": [
-          38,
-          38
-        ],
-        "sha256": "7ccd2979c463ed541b261f4af5e9220c118aae1a3a2ba13f3673cc8df9ae9236",
-        "terms": 1018,
-        "totalDegree": 62,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 2,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1235,
-        "degrees_u_k": [
-          13,
-          11
-        ],
-        "sha256": "1b0eb14d8b3f56d64dad9c43e6596e8eb88b3227d3c7dd1c40f21dd707ea3769",
-        "terms": 101,
-        "totalDegree": 20,
-        "zero": false
-      },
-      "seconds": 4.374981203000061,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 36135,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7047,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 1,
-        "ordinaryEtaPolynomialReturns": 40,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 123,
-        "paidInputRemovals": 10,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 1,
-      "name": "fixed_new_cross_Lb_PS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 18809,
-        "degrees_u_k": [
-          43,
-          43
-        ],
-        "sha256": "94ef1d6868c9d7564427a3ca6c3d67ff43750af29fb62690a38f84cc5fd6fe40",
-        "terms": 1391,
-        "totalDegree": 70,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 31714,
-        "degrees_u_k": [
-          59,
-          55
-        ],
-        "sha256": "fa519e651c774ea4974a37f6c926831ee93e12e0ceefa0b673f8a2e98cdd3d27",
-        "terms": 2318,
-        "totalDegree": 94,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 3,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1625,
-        "degrees_u_k": [
-          16,
-          12
-        ],
-        "sha256": "49e18a63956a4d6f2a517950cbf6d7772e10d14df3c67d3b6710e873ad72cf2c",
-        "terms": 130,
-        "totalDegree": 24,
-        "zero": false
-      },
-      "seconds": 4.487010166998516,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 36682,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7137,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 2,
-        "ordinaryEtaPolynomialReturns": 42,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 227,
-        "paidInputRemovals": 23,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 2,
-      "name": "new_norm_N1",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 16316,
-        "degrees_u_k": [
-          40,
-          43
-        ],
-        "sha256": "49a58e3e91163f515e9a272b92453f9627c8ea227e07c00ec545b19b8ef3c541",
-        "terms": 1207,
-        "totalDegree": 66,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 29430,
-        "degrees_u_k": [
-          56,
-          55
-        ],
-        "sha256": "5ab0c0a455c6f5fd8179fe2ea45b72df9c8e3d6c85be6ddfe7618ef6eded9238",
-        "terms": 2155,
-        "totalDegree": 90,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 2,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1772,
-        "degrees_u_k": [
-          16,
-          12
-        ],
-        "sha256": "5aba6361bdd767dc279289dfa5abaea83bd734bcc3588ea429194782c41b6996",
-        "terms": 142,
-        "totalDegree": 24,
-        "zero": false
-      },
-      "seconds": 4.587741250998079,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 37233,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7227,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 3,
-        "ordinaryEtaPolynomialReturns": 44,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 335,
-        "paidInputRemovals": 36,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 3,
-      "name": "new_norm_NS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 42010,
-        "degrees_u_k": [
-          64,
-          66
-        ],
-        "sha256": "9b02b87a5fa342be7074387e0a6d84690662661bf5a3195f6989c19d0dc77f0e",
-        "terms": 3074,
-        "totalDegree": 103,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 63358,
-        "degrees_u_k": [
-          83,
-          79
-        ],
-        "sha256": "791f819a6bace83670a7ee78baf51d3af9dd5489351c591e1fa9d3f6803a2cf6",
-        "terms": 4599,
-        "totalDegree": 131,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 4,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 4,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 4,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 2067,
-        "degrees_u_k": [
-          19,
-          13
-        ],
-        "sha256": "c223e7a0c09cf4a2ab4e7ce7639569f5b643e7fdf8c9e2acd494c635ed5e8661",
-        "terms": 162,
-        "totalDegree": 28,
-        "zero": false
-      },
-      "seconds": 4.850895736999519,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 37971,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7353,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 4,
-        "ordinaryEtaPolynomialReturns": 46,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 449,
-        "paidInputRemovals": 52,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 4,
-      "name": "new_norm_PS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 42083,
-        "degrees_u_k": [
-          64,
-          66
-        ],
-        "sha256": "df2ec6b64bc75b6c005526cd1a5bf7fdb156ba7f9834a0b1f5df83e1f481157e",
-        "terms": 3077,
-        "totalDegree": 103,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 63274,
-        "degrees_u_k": [
-          83,
-          79
-        ],
-        "sha256": "ce79270ca079f46f0b3b6a07eba739945991e48ac9ea091facd72214fb8271d7",
-        "terms": 4594,
-        "totalDegree": 131,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 4,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 4,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 4,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 2067,
-        "degrees_u_k": [
-          19,
-          13
-        ],
-        "sha256": "c223e7a0c09cf4a2ab4e7ce7639569f5b643e7fdf8c9e2acd494c635ed5e8661",
-        "terms": 162,
-        "totalDegree": 28,
-        "zero": false
-      },
-      "seconds": 5.090407620999031,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 38645,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7479,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 5,
-        "ordinaryEtaPolynomialReturns": 48,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 499,
-        "paidInputRemovals": 68,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 5,
-      "name": "new_cross_Lb_NS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 18789,
-        "degrees_u_k": [
-          43,
-          43
-        ],
-        "sha256": "d692e2a6564ac9e43f8c637332cecd7d2ef89d1a603cfae91c94fa072f277657",
-        "terms": 1389,
-        "totalDegree": 70,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 31693,
-        "degrees_u_k": [
-          59,
-          55
-        ],
-        "sha256": "1a8f0f651010663cc2ffaa0b1ecf42cc52d13fe972b8594ac70ec5f1b0ab3470",
-        "terms": 2317,
-        "totalDegree": 94,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 3,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1625,
-        "degrees_u_k": [
-          16,
-          12
-        ],
-        "sha256": "49e18a63956a4d6f2a517950cbf6d7772e10d14df3c67d3b6710e873ad72cf2c",
-        "terms": 130,
-        "totalDegree": 24,
-        "zero": false
-      },
-      "seconds": 5.140674958998716,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 39088,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7569,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 6,
-        "ordinaryEtaPolynomialReturns": 50,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 499,
-        "paidInputRemovals": 81,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 6,
-      "name": "new_cross_N1_NS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 22585,
-        "degrees_u_k": [
-          47,
-          49
-        ],
-        "sha256": "908487b8ec016d57d2f3129bbe2dfb902d233dde551b494a830c7a8f2f499746",
-        "terms": 1664,
-        "totalDegree": 76,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 37431,
-        "degrees_u_k": [
-          63,
-          61
-        ],
-        "sha256": "5635e508c1ce435c939c85f14db866a502d9d3d289a8fe545e0f6b2c8a03d736",
-        "terms": 2737,
-        "totalDegree": 100,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 2,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1772,
-        "degrees_u_k": [
-          16,
-          12
-        ],
-        "sha256": "5aba6361bdd767dc279289dfa5abaea83bd734bcc3588ea429194782c41b6996",
-        "terms": 142,
-        "totalDegree": 24,
-        "zero": false
-      },
-      "seconds": 5.26694082099857,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 39689,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7663,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 7,
-        "ordinaryEtaPolynomialReturns": 52,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 637,
-        "paidInputRemovals": 94,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 7,
-      "name": "new_cross_N1_PS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 22561,
-        "degrees_u_k": [
-          47,
-          49
-        ],
-        "sha256": "59fc16e45eccc0860ac0d913baf0b0dd5ffb31b8ea10d0eb36eafb46fb6c5350",
-        "terms": 1663,
-        "totalDegree": 76,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 37469,
-        "degrees_u_k": [
-          63,
-          61
-        ],
-        "sha256": "5de93c2f7470f843be07da1bb05603a66675fc4de3681a65dc61297de5fc5646",
-        "terms": 2738,
-        "totalDegree": 100,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 2,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1772,
-        "degrees_u_k": [
-          16,
-          12
-        ],
-        "sha256": "5aba6361bdd767dc279289dfa5abaea83bd734bcc3588ea429194782c41b6996",
-        "terms": 142,
-        "totalDegree": 24,
-        "zero": false
-      },
-      "seconds": 5.373129147999862,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 40152,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7757,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 8,
-        "ordinaryEtaPolynomialReturns": 54,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 637,
-        "paidInputRemovals": 107,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 8,
-      "name": "new_cross_NS_PS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 22607,
-        "degrees_u_k": [
-          47,
-          49
-        ],
-        "sha256": "30b3d1c8ca8c717ca41dea6b019b7c8b29b6827b90e5ac141dee8e127c0ec919",
-        "terms": 1666,
-        "totalDegree": 76,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 39333,
-        "degrees_u_k": [
-          65,
-          63
-        ],
-        "sha256": "7b229ef860d7bde6c361370eb833139ddfddaef2c00d2802333c5eedd3fea20d",
-        "terms": 2868,
-        "totalDegree": 103,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 3,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "P02"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 2187,
-        "degrees_u_k": [
-          18,
-          14
-        ],
-        "sha256": "686125b1ea0b8a9b917314c6a7357df133fb2af4a12f1115189e63b8d99c1ca4",
-        "terms": 172,
-        "totalDegree": 27,
-        "zero": false
-      },
-      "seconds": 5.516496182997798,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 40771,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7855,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 9,
-        "ordinaryEtaPolynomialReturns": 56,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 771,
-        "paidInputRemovals": 122,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 9,
-      "name": "new_mixed_Lb_eta_N1",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 14558,
-        "degrees_u_k": [
-          38,
-          39
-        ],
-        "sha256": "7ac42227f51852e4fc0641c11799ff4da6093fd40014771bd6bf28ef4a794014",
-        "terms": 1079,
-        "totalDegree": 63,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 24603,
-        "degrees_u_k": [
-          52,
-          50
-        ],
-        "sha256": "08c1ae820edf5f1667ebd5f890bfa271f4bdac7564e618d2b48ae0983fa8cc21",
-        "terms": 1800,
-        "totalDegree": 84,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 3,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1244,
-        "degrees_u_k": [
-          14,
-          11
-        ],
-        "sha256": "7713f497f1906212824476a3c1af0de7c889eb1a0b16c7eb9734342ccc9f8b62",
-        "terms": 101,
-        "totalDegree": 21,
-        "zero": false
-      },
-      "seconds": 5.5950560329984,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 41269,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 7942,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 10,
-        "ordinaryEtaPolynomialReturns": 58,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 843,
-        "paidInputRemovals": 133,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 10,
-      "name": "new_mixed_Lb_eta_NS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 31129,
-        "degrees_u_k": [
-          56,
-          55
-        ],
-        "sha256": "bac909cfac0375cdda4c30c0b019a4836e3be5c5fc8a5bb507e6031cee5946d1",
-        "terms": 2284,
-        "totalDegree": 91,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 47394,
-        "degrees_u_k": [
-          73,
-          67
-        ],
-        "sha256": "af45d2de348bbd000bc2015fcda1ae213b292e6d4a139dbfa80ae5cf9b203962",
-        "terms": 3447,
-        "totalDegree": 116,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 4,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1637,
-        "degrees_u_k": [
-          17,
-          12
-        ],
-        "sha256": "c716afb744afca5a7b35244bc50369a97a703f10226204f8a071c8d8df8bd510",
-        "terms": 130,
-        "totalDegree": 25,
-        "zero": false
-      },
-      "seconds": 5.810061378997489,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 41956,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 8061,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 11,
-        "ordinaryEtaPolynomialReturns": 60,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 943,
-        "paidInputRemovals": 147,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 11,
-      "name": "new_mixed_Lb_eta_PS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 31127,
-        "degrees_u_k": [
-          56,
-          55
-        ],
-        "sha256": "5735149a3c96b12296e70b48c97f84a0dda6cecbfb594fd60952acab8ba4a446",
-        "terms": 2282,
-        "totalDegree": 91,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 47309,
-        "degrees_u_k": [
-          73,
-          67
-        ],
-        "sha256": "e49f3b1b039600b12401949f310fe75f407d0675bdf600ca71d9144d73d50581",
-        "terms": 3441,
-        "totalDegree": 116,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 4,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1637,
-        "degrees_u_k": [
-          17,
-          12
-        ],
-        "sha256": "c716afb744afca5a7b35244bc50369a97a703f10226204f8a071c8d8df8bd510",
-        "terms": 130,
-        "totalDegree": 25,
-        "zero": false
-      },
-      "seconds": 5.995627025997237,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 42543,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 8180,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 12,
-        "ordinaryEtaPolynomialReturns": 62,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 943,
-        "paidInputRemovals": 161,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 12,
-      "name": "new_mixed_N1_eta_NS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 35911,
-        "degrees_u_k": [
-          60,
-          61
-        ],
-        "sha256": "7dd1ed21579faa6806a678c8d208bf90ff78f72237d15bff3245233645d4658a",
-        "terms": 2628,
-        "totalDegree": 97,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 54287,
-        "degrees_u_k": [
-          77,
-          73
-        ],
-        "sha256": "c9e2ab1eecd754d83a39170157108d8df180d05f64d774679839d80a9cd4a1c6",
-        "terms": 3947,
-        "totalDegree": 122,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 3,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1784,
-        "degrees_u_k": [
-          17,
-          12
-        ],
-        "sha256": "38455ddda9dcee4c50ea44e626d155bde4b69b72ec3f1160e320c6a57a895059",
-        "terms": 142,
-        "totalDegree": 25,
-        "zero": false
-      },
-      "seconds": 6.253126135998173,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 43298,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 8303,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 13,
-        "ordinaryEtaPolynomialReturns": 64,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 1091,
-        "paidInputRemovals": 175,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 13,
-      "name": "new_mixed_N1_eta_PS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 35910,
-        "degrees_u_k": [
-          60,
-          61
-        ],
-        "sha256": "13a8dce55e8e3d4219309fa80aa9961a374c28276572c93831797d689ee5d3e9",
-        "terms": 2628,
-        "totalDegree": 97,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 54286,
-        "degrees_u_k": [
-          77,
-          73
-        ],
-        "sha256": "e53eb132bc18caa64703e74a90d687be823a734b0044523063c3581296af3666",
-        "terms": 3950,
-        "totalDegree": 122,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 3,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1784,
-        "degrees_u_k": [
-          17,
-          12
-        ],
-        "sha256": "38455ddda9dcee4c50ea44e626d155bde4b69b72ec3f1160e320c6a57a895059",
-        "terms": 142,
-        "totalDegree": 25,
-        "zero": false
-      },
-      "seconds": 6.4504455419992155,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 43905,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 8426,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 14,
-        "ordinaryEtaPolynomialReturns": 66,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 1091,
-        "paidInputRemovals": 189,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "commonAllSix": {
-        "bytes": 11,
-        "degrees_u_k": [
-          0,
-          0
-        ],
-        "sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
-        "terms": 1,
-        "totalDegree": 0,
-        "zero": false
-      },
-      "completeSixOriginalEtaPolynomialReturned": true,
-      "index": 14,
-      "name": "new_mixed_NS_eta_PS",
-      "noSeparateRootSufficiencyClaim": true,
-      "normalized": {
-        "bytes": 44368,
-        "degrees_u_k": [
-          66,
-          67
-        ],
-        "sha256": "2da36df8a04801c148d6ce0c74825ff318f881cdb3c23f56170d91addbc17f2f",
-        "terms": 3245,
-        "totalDegree": 106,
-        "zero": false
-      },
-      "ordinaryTarget": {
-        "bytes": 63366,
-        "degrees_u_k": [
-          83,
-          79
-        ],
-        "sha256": "74c57351c0796005e5902bfee2909ee2f5ada6c7ff2a9da091720fefbd70c919",
-        "terms": 4600,
-        "totalDegree": 131,
-        "zero": false
-      },
-      "paidLayers": [
-        {
-          "gcdLayers": 4,
-          "paidSupport": "u"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "e"
-        },
-        {
-          "gcdLayers": 1,
-          "paidSupport": "k"
-        },
-        {
-          "gcdLayers": 2,
-          "paidSupport": "M"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "J_minus_Q"
-        },
-        {
-          "gcdLayers": 3,
-          "paidSupport": "A1_r0_numerator"
-        }
-      ],
-      "removedPaid": {
-        "bytes": 1637,
-        "degrees_u_k": [
-          17,
-          12
-        ],
-        "sha256": "c716afb744afca5a7b35244bc50369a97a703f10226204f8a071c8d8df8bd510",
-        "terms": 130,
-        "totalDegree": 25,
-        "zero": false
-      },
-      "seconds": 6.614986193999357,
-      "stage": "new_A1_NP_complete_six_original_primitive_scalar",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 44578,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 8553,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 15,
-        "ordinaryEtaPolynomialReturns": 68,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 1137,
-        "paidInputRemovals": 203,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "fixedProjectionLabels": [
-        "fixed_new_cross_Lb_N1",
-        "fixed_new_cross_Lb_PS"
-      ],
-      "fixedProjectionScalarIndices": [
-        0,
-        1
-      ],
-      "necessarySubsetOnly": true,
-      "newColumnCount": 8,
-      "newScalarCount": 15,
-      "noNewGeometricHeadInverse": true,
-      "old35AndSevenFieldsNotBuilt": true,
-      "oldF0ColumnsNotBuilt": true,
-      "oldNormLbNotBuilt": true,
-      "seconds": 6.61504960199818,
-      "stage": "new_A1_NP_eight_columns_and_fifteen_new_NP_necessary_scalars",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 44578,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 8553,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 15,
-        "ordinaryEtaPolynomialReturns": 68,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 1137,
-        "paidInputRemovals": 203,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    },
-    {
-      "fixedFpKCapacities": [
-        27,
-        43
-      ],
-      "fixedLabels": [
-        "fixed_new_cross_Lb_N1",
-        "fixed_new_cross_Lb_PS"
-      ],
-      "projectionReturned": false,
-      "seconds": 8.965211634997104,
-      "stage": "new_A1_NP_fixed_first_pair_parameters",
-      "statistics": {
-        "BareissDivisionReturns": 0,
-        "FpBezoutReturns": 0,
-        "FpBivariateDivisionReturns": 44578,
-        "FpPolynomialDivisionReturns": 0,
-        "backSubstitutionReturns": 0,
-        "baseInverseReturns": 8553,
-        "factorProductReturns": 0,
-        "fieldInverseReturns": 0,
-        "newCompleteWeightedNPSources": 3,
-        "newEightOriginalColumnReturns": 8,
-        "newEtaReductions": 8,
-        "newFifteenNPOriginalMinorReturns": 15,
-        "newInputIdentities": 0,
-        "newMonicEtaSourceReturns": 1,
-        "newPrimitiveMinorReturns": 15,
-        "ordinaryEtaPolynomialReturns": 68,
-        "ordinaryRhoEtaReturns": 4,
-        "ordinarySixSourceReturns": 0,
-        "paidDenominatorProducts": 1137,
-        "paidInputRemovals": 203,
-        "projectionCoordinates": 0,
-        "rationalDenominatorReturns": 0,
-        "residueRBezoutReturns": 0,
-        "residueRDivisionReturns": 0,
-        "sameKOriginalReturns": 0,
-        "supportSaturationReturns": 0
-      }
-    }
-  ],
-  "ordinaryISPClaim": false,
-  "sourceInvocations": 1
+"schema": "isp-8542-unique-local-exact-execution-v1",
+"session": "Astra-ISP-8542378f-20261127",
+"executionKind": "local Linux terminal Python",
+"actionsRun": null,
+"sourceBasename": "2026-11-29-unit211-W-b0-A1-positive-full-weighted-NP-fifteen-new-minors-mod1009-8542.py",
+"sourceBytes": 31760,
+"sourceSHA256": "24ee6fee1fa323f6fb5f560ed0df20d1677fdde5f521264418c7b32156dfce3c",
+"sourceGitBlob": "53760785fbcd38eb0ea946ea7cbf465e47b60d43",
+"sourceCommit": "719dc0078ce59a15c386ad7a45325aa09274b291",
+"startedUTC": "2026-11-29T01:27:05.204086+00:00",
+"finishedUTC": "2026-11-29T01:29:05.289119+00:00",
+"elapsedSeconds": 120.0848677890026,
+"sourceExitCode": -14,
+"outerTimeout": false,
+"outerSeconds": 135,
+"maxChildRSSKiB": 60436,
+"pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+"pythonFlintVersion": "0.9.0",
+"rulesGitBlobsRead": {
+"README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+"topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+},
+"readCommit": "719dc0078ce59a15c386ad7a45325aa09274b291",
+"thisDriverPerformsNoPull": true,
+"stdoutBytes": 34089,
+"stdoutSHA256": "2d8cac53986d60c61cf24d4b599c41a73a3824c1c548931d05387b5ac89d805d",
+"stderrBytes": 0,
+"stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+"stderr": "",
+"unparsedStdout": [],
+"mathematicalRecords": [
+{
+"A1OnlyUnitProofBlobs": [
+"3ac4d1420b9efbe809d60cbd0f6fb21a98789ce4",
+"90c864951685affdf7a176b155fee1c655b90dc1"
+],
+"N1NumeratorProfiles": [
+{
+"bytes": 1680,
+"degrees_u_k": [
+14,
+13
+],
+"sha256": "6ab3b967b57cd7f47005a372da281ffa52b205e37fc109394265bfd9519569ee",
+"terms": 136,
+"totalDegree": 21,
+"zero": false
+},
+{
+"bytes": 1576,
+"degrees_u_k": [
+13,
+12
+],
+"sha256": "400aabb301fddc2cc698d4495258058bce1b561ebad8e5a5e651232677302dc4",
+"terms": 129,
+"totalDegree": 20,
+"zero": false
+},
+{
+"bytes": 1419,
+"degrees_u_k": [
+13,
+11
+],
+"sha256": "f95bbb71f6f62e4abd45079672632e2024ced01bbcb8d6f24d5b24caae9d7715",
+"terms": 117,
+"totalDegree": 20,
+"zero": false
+}
+],
+"NSNumeratorProfiles": [
+{
+"bytes": 3987,
+"degrees_u_k": [
+20,
+21
+],
+"sha256": "5e1a815c33e2b887935a2f9e40e798d69bbdb0a2ba400b70b38fd52c66707515",
+"terms": 310,
+"totalDegree": 31,
+"zero": false
+},
+{
+"bytes": 3797,
+"degrees_u_k": [
+19,
+20
+],
+"sha256": "ed7c0f566c143d00eb45d42961f4790a80df57f00d7cbd55fefee427632df02a",
+"terms": 297,
+"totalDegree": 30,
+"zero": false
+},
+{
+"bytes": 3597,
+"degrees_u_k": [
+18,
+19
+],
+"sha256": "e3b7b15719f548f3b843b6a7c0d67235b1e771ca672dc8906385f610f1fc8642",
+"terms": 281,
+"totalDegree": 30,
+"zero": false
+},
+{
+"bytes": 3083,
+"degrees_u_k": [
+18,
+17
+],
+"sha256": "195518fc1e42226bae086118a5af7c41bd5e5c3e033517c50cfb9dc3208294bd",
+"terms": 243,
+"totalDegree": 28,
+"zero": false
+}
+],
+"PSNumeratorProfiles": [
+{
+"bytes": 3974,
+"degrees_u_k": [
+20,
+21
+],
+"sha256": "eb27fb157c8a85fc3728794a15ac946b6c9e23ccd35b7ad1918283166952f20d",
+"terms": 309,
+"totalDegree": 31,
+"zero": false
+},
+{
+"bytes": 3324,
+"degrees_u_k": [
+17,
+19
+],
+"sha256": "0f36fc5aca8c1bc14d190be305b6bf9ca37dc65e23a8d27a1fff5f495d2025d5",
+"terms": 261,
+"totalDegree": 28,
+"zero": false
+},
+{
+"bytes": 3279,
+"degrees_u_k": [
+18,
+18
+],
+"sha256": "a4c14e180a2492c9cd1fcb7c631f7278c02e93f156635a5bb9c74d5e924d0dd9",
+"terms": 258,
+"totalDegree": 28,
+"zero": false
+},
+{
+"bytes": 3089,
+"degrees_u_k": [
+18,
+17
+],
+"sha256": "e5ae68ef304394a8ef91b279cdf5a724d51a82f14f071f63c6b4a15830dee633",
+"terms": 243,
+"totalDegree": 28,
+"zero": false
+}
+],
+"etaDegrees": [
+2,
+2,
+1,
+2,
+3,
+3
+],
+"monicOriginalProofBlob": "ebc3cd8ef141667eb5f31b39857d9aa5ff6dea16",
+"noFrozenF0TargetReplayed": true,
+"noOld35ProjectionOrFieldsReplayed": true,
+"noUnpaidHeadInverse": true,
+"originalNames": [
+"true_EB_even",
+"true_EB_odd",
+"original_b0_div_2mAst",
+"complete_polarized_N1",
+"complete_weighted_NS",
+"complete_weighted_PS"
+],
+"prime": 1009,
+"q2R6AndOldRmeanNotConstructed": true,
+"qEtaConstantDenominator": {
+"bytes": 1183,
+"degrees_u_k": [
+13,
+11
+],
+"sha256": "631b667c91c0c7f29f1fe929b9347339ed9777b50cb3760702c933ef1735e1c1",
+"terms": 98,
+"totalDegree": 21,
+"zero": false
+},
+"qEtaConstantNumerator": {
+"bytes": 1601,
+"degrees_u_k": [
+15,
+13
+],
+"sha256": "f18a71018ef19e4bae933d53f168f399b1cec7e674f4b79783d49ad441cfbc7d",
+"terms": 129,
+"totalDegree": 23,
+"zero": false
+},
+"qEtaLinearDenominator": {
+"bytes": 1183,
+"degrees_u_k": [
+13,
+11
+],
+"sha256": "631b667c91c0c7f29f1fe929b9347339ed9777b50cb3760702c933ef1735e1c1",
+"terms": 98,
+"totalDegree": 21,
+"zero": false
+},
+"qEtaLinearNumerator": {
+"bytes": 1458,
+"degrees_u_k": [
+14,
+12
+],
+"sha256": "6000bb16547e9ad97bef9496dcd06519b2bae2c093e04443692b7a4e7e75f665",
+"terms": 119,
+"totalDegree": 22,
+"zero": false
+},
+"seconds": 0.8408260309988691,
+"stage": "new_A1_NP_complete_six_original_inputs",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 29072,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 5641,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 0,
+"newEtaReductions": 0,
+"newFifteenNPOriginalMinorReturns": 0,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 0,
+"ordinaryEtaPolynomialReturns": 1,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 0,
+"paidInputRemovals": 0,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 0,
+"name": "fixed_new_cross_Lb_N1",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 6629,
+"degrees_u_k": [
+25,
+27
+],
+"sha256": "ba42bfd1dc7c1e5bc314b286b974fdddf34f0aaa2c0f0d10b31660beaf693721",
+"terms": 502,
+"totalDegree": 42,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 13754,
+"degrees_u_k": [
+38,
+38
+],
+"sha256": "7ccd2979c463ed541b261f4af5e9220c118aae1a3a2ba13f3673cc8df9ae9236",
+"terms": 1018,
+"totalDegree": 62,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 2,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1235,
+"degrees_u_k": [
+13,
+11
+],
+"sha256": "1b0eb14d8b3f56d64dad9c43e6596e8eb88b3227d3c7dd1c40f21dd707ea3769",
+"terms": 101,
+"totalDegree": 20,
+"zero": false
+},
+"seconds": 4.374981203000061,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 36135,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7047,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 1,
+"ordinaryEtaPolynomialReturns": 40,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 123,
+"paidInputRemovals": 10,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 1,
+"name": "fixed_new_cross_Lb_PS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 18809,
+"degrees_u_k": [
+43,
+43
+],
+"sha256": "94ef1d6868c9d7564427a3ca6c3d67ff43750af29fb62690a38f84cc5fd6fe40",
+"terms": 1391,
+"totalDegree": 70,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 31714,
+"degrees_u_k": [
+59,
+55
+],
+"sha256": "fa519e651c774ea4974a37f6c926831ee93e12e0ceefa0b673f8a2e98cdd3d27",
+"terms": 2318,
+"totalDegree": 94,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 3,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1625,
+"degrees_u_k": [
+16,
+12
+],
+"sha256": "49e18a63956a4d6f2a517950cbf6d7772e10d14df3c67d3b6710e873ad72cf2c",
+"terms": 130,
+"totalDegree": 24,
+"zero": false
+},
+"seconds": 4.487010166998516,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 36682,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7137,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 2,
+"ordinaryEtaPolynomialReturns": 42,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 227,
+"paidInputRemovals": 23,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 2,
+"name": "new_norm_N1",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 16316,
+"degrees_u_k": [
+40,
+43
+],
+"sha256": "49a58e3e91163f515e9a272b92453f9627c8ea227e07c00ec545b19b8ef3c541",
+"terms": 1207,
+"totalDegree": 66,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 29430,
+"degrees_u_k": [
+56,
+55
+],
+"sha256": "5ab0c0a455c6f5fd8179fe2ea45b72df9c8e3d6c85be6ddfe7618ef6eded9238",
+"terms": 2155,
+"totalDegree": 90,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 2,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1772,
+"degrees_u_k": [
+16,
+12
+],
+"sha256": "5aba6361bdd767dc279289dfa5abaea83bd734bcc3588ea429194782c41b6996",
+"terms": 142,
+"totalDegree": 24,
+"zero": false
+},
+"seconds": 4.587741250998079,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 37233,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7227,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 3,
+"ordinaryEtaPolynomialReturns": 44,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 335,
+"paidInputRemovals": 36,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 3,
+"name": "new_norm_NS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 42010,
+"degrees_u_k": [
+64,
+66
+],
+"sha256": "9b02b87a5fa342be7074387e0a6d84690662661bf5a3195f6989c19d0dc77f0e",
+"terms": 3074,
+"totalDegree": 103,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 63358,
+"degrees_u_k": [
+83,
+79
+],
+"sha256": "791f819a6bace83670a7ee78baf51d3af9dd5489351c591e1fa9d3f6803a2cf6",
+"terms": 4599,
+"totalDegree": 131,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 4,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 4,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 4,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 2067,
+"degrees_u_k": [
+19,
+13
+],
+"sha256": "c223e7a0c09cf4a2ab4e7ce7639569f5b643e7fdf8c9e2acd494c635ed5e8661",
+"terms": 162,
+"totalDegree": 28,
+"zero": false
+},
+"seconds": 4.850895736999519,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 37971,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7353,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 4,
+"ordinaryEtaPolynomialReturns": 46,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 449,
+"paidInputRemovals": 52,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 4,
+"name": "new_norm_PS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 42083,
+"degrees_u_k": [
+64,
+66
+],
+"sha256": "df2ec6b64bc75b6c005526cd1a5bf7fdb156ba7f9834a0b1f5df83e1f481157e",
+"terms": 3077,
+"totalDegree": 103,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 63274,
+"degrees_u_k": [
+83,
+79
+],
+"sha256": "ce79270ca079f46f0b3b6a07eba739945991e48ac9ea091facd72214fb8271d7",
+"terms": 4594,
+"totalDegree": 131,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 4,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 4,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 4,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 2067,
+"degrees_u_k": [
+19,
+13
+],
+"sha256": "c223e7a0c09cf4a2ab4e7ce7639569f5b643e7fdf8c9e2acd494c635ed5e8661",
+"terms": 162,
+"totalDegree": 28,
+"zero": false
+},
+"seconds": 5.090407620999031,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 38645,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7479,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 5,
+"ordinaryEtaPolynomialReturns": 48,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 499,
+"paidInputRemovals": 68,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 5,
+"name": "new_cross_Lb_NS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 18789,
+"degrees_u_k": [
+43,
+43
+],
+"sha256": "d692e2a6564ac9e43f8c637332cecd7d2ef89d1a603cfae91c94fa072f277657",
+"terms": 1389,
+"totalDegree": 70,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 31693,
+"degrees_u_k": [
+59,
+55
+],
+"sha256": "1a8f0f651010663cc2ffaa0b1ecf42cc52d13fe972b8594ac70ec5f1b0ab3470",
+"terms": 2317,
+"totalDegree": 94,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 3,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1625,
+"degrees_u_k": [
+16,
+12
+],
+"sha256": "49e18a63956a4d6f2a517950cbf6d7772e10d14df3c67d3b6710e873ad72cf2c",
+"terms": 130,
+"totalDegree": 24,
+"zero": false
+},
+"seconds": 5.140674958998716,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 39088,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7569,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 6,
+"ordinaryEtaPolynomialReturns": 50,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 499,
+"paidInputRemovals": 81,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 6,
+"name": "new_cross_N1_NS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 22585,
+"degrees_u_k": [
+47,
+49
+],
+"sha256": "908487b8ec016d57d2f3129bbe2dfb902d233dde551b494a830c7a8f2f499746",
+"terms": 1664,
+"totalDegree": 76,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 37431,
+"degrees_u_k": [
+63,
+61
+],
+"sha256": "5635e508c1ce435c939c85f14db866a502d9d3d289a8fe545e0f6b2c8a03d736",
+"terms": 2737,
+"totalDegree": 100,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 2,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1772,
+"degrees_u_k": [
+16,
+12
+],
+"sha256": "5aba6361bdd767dc279289dfa5abaea83bd734bcc3588ea429194782c41b6996",
+"terms": 142,
+"totalDegree": 24,
+"zero": false
+},
+"seconds": 5.26694082099857,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 39689,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7663,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 7,
+"ordinaryEtaPolynomialReturns": 52,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 637,
+"paidInputRemovals": 94,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 7,
+"name": "new_cross_N1_PS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 22561,
+"degrees_u_k": [
+47,
+49
+],
+"sha256": "59fc16e45eccc0860ac0d913baf0b0dd5ffb31b8ea10d0eb36eafb46fb6c5350",
+"terms": 1663,
+"totalDegree": 76,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 37469,
+"degrees_u_k": [
+63,
+61
+],
+"sha256": "5de93c2f7470f843be07da1bb05603a66675fc4de3681a65dc61297de5fc5646",
+"terms": 2738,
+"totalDegree": 100,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 2,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1772,
+"degrees_u_k": [
+16,
+12
+],
+"sha256": "5aba6361bdd767dc279289dfa5abaea83bd734bcc3588ea429194782c41b6996",
+"terms": 142,
+"totalDegree": 24,
+"zero": false
+},
+"seconds": 5.373129147999862,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 40152,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7757,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 8,
+"ordinaryEtaPolynomialReturns": 54,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 637,
+"paidInputRemovals": 107,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 8,
+"name": "new_cross_NS_PS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 22607,
+"degrees_u_k": [
+47,
+49
+],
+"sha256": "30b3d1c8ca8c717ca41dea6b019b7c8b29b6827b90e5ac141dee8e127c0ec919",
+"terms": 1666,
+"totalDegree": 76,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 39333,
+"degrees_u_k": [
+65,
+63
+],
+"sha256": "7b229ef860d7bde6c361370eb833139ddfddaef2c00d2802333c5eedd3fea20d",
+"terms": 2868,
+"totalDegree": 103,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 3,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "P02"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 2187,
+"degrees_u_k": [
+18,
+14
+],
+"sha256": "686125b1ea0b8a9b917314c6a7357df133fb2af4a12f1115189e63b8d99c1ca4",
+"terms": 172,
+"totalDegree": 27,
+"zero": false
+},
+"seconds": 5.516496182997798,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 40771,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7855,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 9,
+"ordinaryEtaPolynomialReturns": 56,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 771,
+"paidInputRemovals": 122,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 9,
+"name": "new_mixed_Lb_eta_N1",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 14558,
+"degrees_u_k": [
+38,
+39
+],
+"sha256": "7ac42227f51852e4fc0641c11799ff4da6093fd40014771bd6bf28ef4a794014",
+"terms": 1079,
+"totalDegree": 63,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 24603,
+"degrees_u_k": [
+52,
+50
+],
+"sha256": "08c1ae820edf5f1667ebd5f890bfa271f4bdac7564e618d2b48ae0983fa8cc21",
+"terms": 1800,
+"totalDegree": 84,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 3,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1244,
+"degrees_u_k": [
+14,
+11
+],
+"sha256": "7713f497f1906212824476a3c1af0de7c889eb1a0b16c7eb9734342ccc9f8b62",
+"terms": 101,
+"totalDegree": 21,
+"zero": false
+},
+"seconds": 5.5950560329984,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 41269,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 7942,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 10,
+"ordinaryEtaPolynomialReturns": 58,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 843,
+"paidInputRemovals": 133,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 10,
+"name": "new_mixed_Lb_eta_NS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 31129,
+"degrees_u_k": [
+56,
+55
+],
+"sha256": "bac909cfac0375cdda4c30c0b019a4836e3be5c5fc8a5bb507e6031cee5946d1",
+"terms": 2284,
+"totalDegree": 91,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 47394,
+"degrees_u_k": [
+73,
+67
+],
+"sha256": "af45d2de348bbd000bc2015fcda1ae213b292e6d4a139dbfa80ae5cf9b203962",
+"terms": 3447,
+"totalDegree": 116,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 4,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1637,
+"degrees_u_k": [
+17,
+12
+],
+"sha256": "c716afb744afca5a7b35244bc50369a97a703f10226204f8a071c8d8df8bd510",
+"terms": 130,
+"totalDegree": 25,
+"zero": false
+},
+"seconds": 5.810061378997489,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 41956,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 8061,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 11,
+"ordinaryEtaPolynomialReturns": 60,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 943,
+"paidInputRemovals": 147,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 11,
+"name": "new_mixed_Lb_eta_PS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 31127,
+"degrees_u_k": [
+56,
+55
+],
+"sha256": "5735149a3c96b12296e70b48c97f84a0dda6cecbfb594fd60952acab8ba4a446",
+"terms": 2282,
+"totalDegree": 91,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 47309,
+"degrees_u_k": [
+73,
+67
+],
+"sha256": "e49f3b1b039600b12401949f310fe75f407d0675bdf600ca71d9144d73d50581",
+"terms": 3441,
+"totalDegree": 116,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 4,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1637,
+"degrees_u_k": [
+17,
+12
+],
+"sha256": "c716afb744afca5a7b35244bc50369a97a703f10226204f8a071c8d8df8bd510",
+"terms": 130,
+"totalDegree": 25,
+"zero": false
+},
+"seconds": 5.995627025997237,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 42543,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 8180,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 12,
+"ordinaryEtaPolynomialReturns": 62,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 943,
+"paidInputRemovals": 161,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 12,
+"name": "new_mixed_N1_eta_NS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 35911,
+"degrees_u_k": [
+60,
+61
+],
+"sha256": "7dd1ed21579faa6806a678c8d208bf90ff78f72237d15bff3245233645d4658a",
+"terms": 2628,
+"totalDegree": 97,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 54287,
+"degrees_u_k": [
+77,
+73
+],
+"sha256": "c9e2ab1eecd754d83a39170157108d8df180d05f64d774679839d80a9cd4a1c6",
+"terms": 3947,
+"totalDegree": 122,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 3,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1784,
+"degrees_u_k": [
+17,
+12
+],
+"sha256": "38455ddda9dcee4c50ea44e626d155bde4b69b72ec3f1160e320c6a57a895059",
+"terms": 142,
+"totalDegree": 25,
+"zero": false
+},
+"seconds": 6.253126135998173,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 43298,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 8303,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 13,
+"ordinaryEtaPolynomialReturns": 64,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 1091,
+"paidInputRemovals": 175,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 13,
+"name": "new_mixed_N1_eta_PS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 35910,
+"degrees_u_k": [
+60,
+61
+],
+"sha256": "13a8dce55e8e3d4219309fa80aa9961a374c28276572c93831797d689ee5d3e9",
+"terms": 2628,
+"totalDegree": 97,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 54286,
+"degrees_u_k": [
+77,
+73
+],
+"sha256": "e53eb132bc18caa64703e74a90d687be823a734b0044523063c3581296af3666",
+"terms": 3950,
+"totalDegree": 122,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 3,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1784,
+"degrees_u_k": [
+17,
+12
+],
+"sha256": "38455ddda9dcee4c50ea44e626d155bde4b69b72ec3f1160e320c6a57a895059",
+"terms": 142,
+"totalDegree": 25,
+"zero": false
+},
+"seconds": 6.4504455419992155,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 43905,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 8426,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 14,
+"ordinaryEtaPolynomialReturns": 66,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 1091,
+"paidInputRemovals": 189,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"commonAllSix": {
+"bytes": 11,
+"degrees_u_k": [
+0,
+0
+],
+"sha256": "cc8e94a581f6be358ed74280af1aa84f0b129dce0c832586f6667e0eec6037e5",
+"terms": 1,
+"totalDegree": 0,
+"zero": false
+},
+"completeSixOriginalEtaPolynomialReturned": true,
+"index": 14,
+"name": "new_mixed_NS_eta_PS",
+"noSeparateRootSufficiencyClaim": true,
+"normalized": {
+"bytes": 44368,
+"degrees_u_k": [
+66,
+67
+],
+"sha256": "2da36df8a04801c148d6ce0c74825ff318f881cdb3c23f56170d91addbc17f2f",
+"terms": 3245,
+"totalDegree": 106,
+"zero": false
+},
+"ordinaryTarget": {
+"bytes": 63366,
+"degrees_u_k": [
+83,
+79
+],
+"sha256": "74c57351c0796005e5902bfee2909ee2f5ada6c7ff2a9da091720fefbd70c919",
+"terms": 4600,
+"totalDegree": 131,
+"zero": false
+},
+"paidLayers": [
+{
+"gcdLayers": 4,
+"paidSupport": "u"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "e"
+},
+{
+"gcdLayers": 1,
+"paidSupport": "k"
+},
+{
+"gcdLayers": 2,
+"paidSupport": "M"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "J_minus_Q"
+},
+{
+"gcdLayers": 3,
+"paidSupport": "A1_r0_numerator"
+}
+],
+"removedPaid": {
+"bytes": 1637,
+"degrees_u_k": [
+17,
+12
+],
+"sha256": "c716afb744afca5a7b35244bc50369a97a703f10226204f8a071c8d8df8bd510",
+"terms": 130,
+"totalDegree": 25,
+"zero": false
+},
+"seconds": 6.614986193999357,
+"stage": "new_A1_NP_complete_six_original_primitive_scalar",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 44578,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 8553,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 15,
+"ordinaryEtaPolynomialReturns": 68,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 1137,
+"paidInputRemovals": 203,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"fixedProjectionLabels": [
+"fixed_new_cross_Lb_N1",
+"fixed_new_cross_Lb_PS"
+],
+"fixedProjectionScalarIndices": [
+0,
+1
+],
+"necessarySubsetOnly": true,
+"newColumnCount": 8,
+"newScalarCount": 15,
+"noNewGeometricHeadInverse": true,
+"old35AndSevenFieldsNotBuilt": true,
+"oldF0ColumnsNotBuilt": true,
+"oldNormLbNotBuilt": true,
+"seconds": 6.61504960199818,
+"stage": "new_A1_NP_eight_columns_and_fifteen_new_NP_necessary_scalars",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 44578,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 8553,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 15,
+"ordinaryEtaPolynomialReturns": 68,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 1137,
+"paidInputRemovals": 203,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+},
+{
+"fixedFpKCapacities": [
+27,
+43
+],
+"fixedLabels": [
+"fixed_new_cross_Lb_N1",
+"fixed_new_cross_Lb_PS"
+],
+"projectionReturned": false,
+"seconds": 8.965211634997104,
+"stage": "new_A1_NP_fixed_first_pair_parameters",
+"statistics": {
+"BareissDivisionReturns": 0,
+"FpBezoutReturns": 0,
+"FpBivariateDivisionReturns": 44578,
+"FpPolynomialDivisionReturns": 0,
+"backSubstitutionReturns": 0,
+"baseInverseReturns": 8553,
+"factorProductReturns": 0,
+"fieldInverseReturns": 0,
+"newCompleteWeightedNPSources": 3,
+"newEightOriginalColumnReturns": 8,
+"newEtaReductions": 8,
+"newFifteenNPOriginalMinorReturns": 15,
+"newInputIdentities": 0,
+"newMonicEtaSourceReturns": 1,
+"newPrimitiveMinorReturns": 15,
+"ordinaryEtaPolynomialReturns": 68,
+"ordinaryRhoEtaReturns": 4,
+"ordinarySixSourceReturns": 0,
+"paidDenominatorProducts": 1137,
+"paidInputRemovals": 203,
+"projectionCoordinates": 0,
+"rationalDenominatorReturns": 0,
+"residueRBezoutReturns": 0,
+"residueRDivisionReturns": 0,
+"sameKOriginalReturns": 0,
+"supportSaturationReturns": 0
+}
+}
+],
+"ordinaryISPClaim": false,
+"sourceInvocations": 1
 }

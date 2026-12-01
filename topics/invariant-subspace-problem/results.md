@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4333. 已证明：原H0/H1与四mean的全权首一二次Gram模型。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-first-H-rows-and-four-means-quadratic-Gram-model.md)。
+
 - **4332. 已证明：整Xi第一节点矩零八父普通排除及全局q=1−Z单位。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-first-moment-zero-eight-ordinary-exclusion-and-global-q-unit.md)。
 
 - **4331. 已证明：整Xi D(q)三次首尾普通共同单位和两首一三次图。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-q-open-cubic-end-coefficients-ordinary-unit-cover-and-two-monic-charts.md)。

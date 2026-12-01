@@ -1,0 +1,137 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T23:36:35.705932+00:00",
+  "sourceCommit": "db3de01aac90d2b95dd958ec23a21e30428cc897",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-Q1minusU-original-complementary-27-Gauss-execution-8542.json",
+      "beforeBlob": "0f07dfe7c472da859a8769594a72b5d8a462513c",
+      "beforeBytes": 60201,
+      "beforeSHA256": "ca3d482385fc48713bfaf7e37c742437dc1af5fe93c360c3ac9653cc8db05766",
+      "afterBytes": 43671,
+      "afterSHA256": "cf27a30146b2a767e7a8f38b36433dc166d3ca509f8713660584502689836f4b",
+      "bytesSaved": 16530,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-Qboundary-original-extra-cofactor-actual-receipt-v1"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-W-G36-high1134-complete-original-finite-free-return-receipt-8542.json",
+      "beforeBlob": "2488bca520354ab80f45f1f2c4468b5c7a450aff",
+      "beforeBytes": 60155,
+      "beforeSHA256": "d35a147d6183a59b87a655d04e9ba263b9a24d01131c796a03eeaa5dd9ac99b2",
+      "afterBytes": 40123,
+      "afterSHA256": "2a71044bded4eab43cb18d6897ed37137f0081c5adbf7f3d57ace63ac6d88fb6",
+      "bytesSaved": 20032,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-whole-G36-high1134-original-finite-free-exclusion-v1",
+        "runId": 46049260859,
+        "sourceGitBlob": "d13436079d00b62c913b3b4d88f5dc04673e9ddc"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-W-D27-first-finite-Gauss-native-failure-receipt-8542.json",
+      "beforeBlob": "f28175f51d08c3704b37e658fcfcbea51d1946de",
+      "beforeBytes": 57995,
+      "beforeSHA256": "0f23e2f79cf422d7edc1080132a586f8a994c41b7bf2bc92fe261c5617d611b9",
+      "afterBytes": 31923,
+      "afterSHA256": "58517890f6afe4bba0b109ab68ad9679a873ed92508cc8c207aa49e21cdce599",
+      "bytesSaved": 26072,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-actual-D27-finite-return-native-failure-v1",
+        "run": 46004204867
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-positive-pure-weight-head-twelve-columns-original-minors-8542-execution.json",
+      "beforeBlob": "c12d2c5f1f613f310afe7ed5a2056353c57bdb2d",
+      "beforeBytes": 56969,
+      "beforeSHA256": "ae6b3e9f1d0e2e312c13406c769a418901e00e58812545ab01eb46c11bfbd605",
+      "afterBytes": 40667,
+      "afterSHA256": "6afc8398ce61a19dba57d7cd3983568d91d9329eaa1d7d3966acc719c33d15c7",
+      "bytesSaved": 16302,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "sourceGitBlob": "71bf27293687620c049511c90e489a18d3ae0240"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-metadata.json",
+      "beforeBlob": "c2a3dc34df0eb0d4b962f79eb68eb0052328a252",
+      "beforeBytes": 55573,
+      "beforeSHA256": "41fd93b3f00f316a4d371630ccc3365bbf39b17e789ccdc503bbddca53a81040",
+      "afterBytes": 37339,
+      "afterSHA256": "d06225cc1bed3ffe4e852ae1b9e460fdc7131683719ba4aab196735f65b5c96d",
+      "bytesSaved": 18234,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "invocation": "ISP-8542-20261130-unit32-tzero-full15-fixed7-4009-first",
+        "actionsRunId": 46392990404
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-lambda-zero-u-xi-three-original-value-fields-8542-execution.json",
+      "beforeBlob": "f093025297eebadca6213837c43c02ff5136735d",
+      "beforeBytes": 54554,
+      "beforeSHA256": "5362513a887b4a450028301b842f30eafdda5868e3a60046d3a3a6e8bf931451",
+      "afterBytes": 40618,
+      "afterSHA256": "04e3d965c653b9a54182c3e4e6f958590273e33dc6e2a9c4d4526d41e66d33fd",
+      "bytesSaved": 13936,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "sourceGitBlob": "790e2ec7f82ce17372f433133f3bb11db9cb8b2c"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-A1-positive-full-weighted-NP-fifteen-new-minors-mod1009-8542-execution.json",
+      "beforeBlob": "0adf01ed12f5096849d62053d00e9ff5f41e30a6",
+      "beforeBytes": 54172,
+      "beforeSHA256": "f6af1f66cb7c17efb7d2a296d1138bafe9506f82fecb2b7a64ee3f46342c85db",
+      "afterBytes": 38742,
+      "afterSHA256": "9e532bbd21e1a7a559c2438f51236ad845a6828a7dfcbd874c5de5b0e0a478ab",
+      "bytesSaved": 15430,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "sourceGitBlob": "53760785fbcd38eb0ea946ea7cbf465e47b60d43"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-W-physical-affine-heads-actual-execution-8542.json",
+      "beforeBlob": "b8955facfde6fa73eda3373d4adcf793f89a0485",
+      "beforeBytes": 54161,
+      "beforeSHA256": "8b15deb9789b24e3730fca461f48411a16fe377990fbd4a6310ecd72fa29e200",
+      "afterBytes": 26327,
+      "afterSHA256": "4756232f0be0e1420906e5d34db602a57ce430eeddd9eb9579a580acf0f9a9d0",
+      "bytesSaved": 27834,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-frozen-exact-actions-execution-v1",
+        "run_id": "45945018737"
+      },
+      "catalogueFormat": null
+    }
+  ]
+}
