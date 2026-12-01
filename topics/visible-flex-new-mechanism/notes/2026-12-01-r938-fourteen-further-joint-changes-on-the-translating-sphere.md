@@ -1,0 +1,9 @@
+# Fourteen further joint changes on the translating sphere
+
+Run 46610807228, job 142515245477, used commit `9f29094b1f59504c507ae573c3d4c3382ef78363` and completed at 09:20:53 UTC on December 1. Starting from the 24-change interior field, the calculation retained 14 more working changes across 14 visits and 37 candidate trials. It charged 1741487526140 exclusive scientific nanoseconds. The new interior array has SHA-256 `337b547feae34f14964ed897b9455e463ea0978b63a95e72099547491809b4de`. Official artifact 15468384990 contains 213382 bytes with SHA-256 `6846e18e56cf0a85749d431886e47fcc698ab05b006289dae9b7737f26bc5807`.
+
+On the expanded common monitor, the received 24-change field had maximum relative Gram error 1.0573460191927673, maximum curvature times radius 5.773854254038857, and maximum ordered-ball ratio 5.151789248544921. The three times were .705, .787 and .799. The new monitor used 1440 short-path integration labels. At the end its respective maxima were 0.909562286568004, 3.977586353348449 and 2.813599085975666. The final Gram peak at time .79 was on ray `[2,-1,0.3797177467902957,-0.29260837437022713]` with relative eigenvalues 0.9755881933181634 and 1.909562286568004. The curvature peak at .7325 was on ray `[2,-1,0.8,0.0]`. The ball peak at .799 was on the ordered rays `[2,-1,0.2143362438462295,-0.11123186872267082]` and `[2,-1,0.21311324487005395,-0.11052576993455722]`, sign $+1$. No coincidences were reported on the final monitor.
+
+Every new time support vanishes at both endpoints. The complete endpoint registration and image lower bounds therefore remain $0.21538749$ and $0.08430253$ for the same endpoint positions. Those bounds and the finite sampled improvements have different scopes. The full metric and reach requirements remain open, with zero qualifying whole-shell changes.
+
+[Official run](https://github.com/Rogerhu12/math-research-public/actions/runs/46610807228)
