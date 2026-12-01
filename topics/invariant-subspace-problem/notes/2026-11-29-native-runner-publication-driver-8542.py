@@ -3,7 +3,7 @@
 The workflow's standard GITHUB_TOKEN stays only in runtime environment/argv.
 Only one prewritten conclusion is applied after an actual partial-clone pull.
 """
-import base64,datetime,hashlib,json,os,re,subprocess,sys,urllib.request
+import base64,datetime,hashlib,json,os,re,signal,subprocess,sys,urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 REPO=Path(sys.argv[1]).resolve()
@@ -20,11 +20,18 @@ PULLS=[]
 def emit(x):print(json.dumps(x,ensure_ascii=False,separators=(",",":")),flush=True)
 def now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def git(args,check=True):
- p=subprocess.run(GP+args,cwd=REPO,text=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
- if check and p.returncode:
-  emit({"git_operation":args[0],"returncode":p.returncode,"output":(p.stdout+p.stderr).replace(secret,"[redacted]").replace(auth,"[redacted]")})
-  raise SystemExit(p.returncode)
- return p
+ p=subprocess.Popen(GP+args,cwd=REPO,text=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True)
+ try:
+  out,err=p.communicate(timeout=90)
+ except subprocess.TimeoutExpired:
+  os.killpg(p.pid,signal.SIGKILL);out,err=p.communicate()
+  emit({"git_operation":args[0],"timeoutSeconds":90,"utc":now(),"output":(out+err).replace(secret,"[redacted]").replace(auth,"[redacted]")[-3000:]})
+  raise SystemExit(42)
+ r=subprocess.CompletedProcess(args,p.returncode,out,err)
+ if check and r.returncode:
+  emit({"git_operation":args[0],"returncode":r.returncode,"output":(r.stdout+r.stderr).replace(secret,"[redacted]").replace(auth,"[redacted]")})
+  raise SystemExit(r.returncode)
+ return r
 def txt(args):return git(args).stdout.strip()
 TOPIC_SIZE_CACHE={}
 def audit_committed_topic():
@@ -90,6 +97,21 @@ def blob(sha,expected=None):
  if actual!=sha or r["sha"]!=sha:raise RuntimeError("blob hash mismatch")
  if expected and hashlib.sha256(data).hexdigest()!=expected:raise RuntimeError("source SHA256 mismatch")
  return data.decode("utf-8")
+def refresh_before_push():
+ before=txt(["rev-parse","HEAD"])
+ rec=pull()
+ already=git(["merge-base","--is-ancestor",before,"origin/main"],check=False).returncode==0
+ h=h_rules((REPO/TOPIC/"HANDOFF.md").read_text(),rec)
+ if len(h.encode())>=10000:raise RuntimeError("HANDOFF 10KB after rebase")
+ write(TOPIC+"HANDOFF.md",h)
+ write(receipt_path,json.dumps({"session":SESSION,"pulls":PULLS},ensure_ascii=False,indent=2)+"\n")
+ git(["add","--sparse","--",TOPIC+"HANDOFF.md",receipt_path])
+ if already:
+  git(["commit","-m","ISP record actual rules read after published conclusion "+str(spec["number"])])
+ else:
+  git(["commit","--amend","--no-edit"])
+ return rec
+
 if txt(["status","--porcelain"]):raise RuntimeError("clean checkout required")
 rec=pull()
 body={k:(REPO/TOPIC/v).read_text() for k,v in {"H":"HANDOFF.md","O":"open.md","I":"results.md","L":"log.md"}.items()}
@@ -132,6 +154,7 @@ staged=txt(["diff","--cached","--name-only"]).splitlines()
 if not set(staged)<=set(changed):raise RuntimeError("unexpected stage")
 git(["-c","user.name="+SESSION,"-c","user.email=ai-assisted@users.noreply.github.com","commit","-m",spec["message"]])
 attempt=0
+rec=refresh_before_push()
 while True:
  attempt+=1
  audit_committed_topic()
@@ -142,10 +165,4 @@ while True:
   Path(os.environ["RUNNER_TEMP"],"isp-publication-result.json").write_text(json.dumps(result))
   break
  emit({"pushRejected":True,"attempt":attempt,"output":(p.stdout+p.stderr).replace(secret,"[redacted]").replace(auth,"[redacted]")})
- rec=pull()
- h=h_rules((REPO/TOPIC/"HANDOFF.md").read_text(),rec)
- if len(h.encode())>=10000:raise RuntimeError("HANDOFF 10KB after rebase")
- write(TOPIC+"HANDOFF.md",h)
- write(receipt_path,json.dumps({"session":SESSION,"pulls":PULLS},ensure_ascii=False,indent=2)+"\n")
- git(["add","--sparse","--",TOPIC+"HANDOFF.md",receipt_path])
- git(["-c","user.name="+SESSION,"-c","user.email=ai-assisted@users.noreply.github.com","commit","--amend","--no-edit"])
+ rec=refresh_before_push()
