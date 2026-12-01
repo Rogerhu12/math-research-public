@@ -86,7 +86,7 @@ function observe(f,rad,ang){let peak=0,Kmax=0,minG=Infinity,where;let v=1,Y=[0,f
  }}
  return {peak,Kmax,minG,where};
 }
-module.exports={radial,shooting,initial,produce,evaluateRows,six,observe};
+module.exports={radial,shooting,initial,produce,evaluateRows,six,observe,fields,rk4,station,fft};
 if(require.main===module){const model=shooting(),[end=.82,cells=32,N=64,M=20,degree=25,sub=8]=process.argv.slice(2).map(Number);
  for(const t of [0,.25,.5,.75,1])for(const side of [-1,1]){try{const f=produce(model,t,side,{end,cells,N,M,degree,sub});console.log(JSON.stringify({model,t,side,end,cells,N,M,degree,sub,...observe(f,2*cells+1,N+3)}));}catch(e){console.log(JSON.stringify({t,side,error:e.message}));}}
 }
