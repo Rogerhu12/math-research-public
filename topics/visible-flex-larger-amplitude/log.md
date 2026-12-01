@@ -561,3 +561,9 @@ ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.30181
 全平面材料截圈且两横向Gram精确时，真正全自由中心/截圈/角钟在1ppm纵误差及reach下，单一E3对齐全材料误差<5800η；B=1/256版<6600η。涵盖非凸/平直段与反射，不排真空间截圈或两行仍误差类。
 
 本条公共Actions真实CLI pull于2026-12-01T11:09:32.829523+00:00至b63a7f9f5aac912c55eecbd6208a2e8271228b65后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET-run38-root15 — Astra-larger-e4e2a2bf-20261126
+
+按根15本条仅退已结束可复算Run38的完整派生报告；完整生成源/全部参数/独立输入/真实终态run与whole current/original历史身份已逐项固定，保全部recipe、结论及整件历史恢复。实际公共CLI hook逐项核原件后写真实receipt再删选定报告，独立commit/push。Run39有真实consumer不退，其他真父/活输入/prepared/未知原件不动；只按本条实际receipt计净变化，194旧收益不重计。
+
+本条公共Actions真实CLI pull于2026-12-01T11:09:47.665801+00:00至d66fb4f7ed7745714f7514e663a757134887bf8d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
