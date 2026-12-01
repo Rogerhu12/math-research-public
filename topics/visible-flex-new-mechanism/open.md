@@ -82,6 +82,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [真六步三次路径的完整时间双谱修复](computations/request-r938-joint-gram-coefficient-supports-on-the-six-update-cubic-helical-return-20261201.json) b3fee五件从本支15464678854恢复完整旧四控制，39只用共通位置区间及导函数，未收其数值q/费。8真Gram/曲率/双球/最小谱标的新六jet与4全域列在两整网和两GL短弦上一致；所有内控与共享点独立可动，初帧严格0。每二分时间胞每个六次Gram系数用凹下/凸上二次内锥，LP分离后实算原两矩阵并护小谱，线性切面不冒有限步证。实际两网全部旧新时与原三峰共同改，每保留同端wholeD、同标材及独立像径重证；末原有理24阶法曲率/双球仅其已标点，整材资格仍待。
 
+[同一椭圆g的两真首相与完整极点通道](results/R935-higher-polar-wronskians-and-two-independent-elliptic-first-bending-phases.md) H72七件51fdd：双regular-singular端解析Taylor递推+严格尾量传至中点，项目性归一仅除不含零区间；新测9/11/13及10/12/14/16/18，全b夹区Wronskian避0才授对应偶meridian逆。仅在真q*异号及全部高频通过时，极点analytic particular+Fredholm给真实光滑4jet、全材Gram O(t⁵)，不是宏族。5阶三foldwork旋转权给D0+q³(D−e−2iα+D+e2iα)，两反射相杀横应力但未预言纵符号。q0只重配第6谐强残量并用端加权对偶改误差；实空间恢复原H71两末态，Jacobi全极+双网加权先重配3/4，零模离散正交后再5，两首相真实Cartesian六迹及两个荷程各自回整D/两手材/κ/两球与已标全时。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
