@@ -1,0 +1,172 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-afternoon.md",
+  "conclusions": [
+    {
+      "key": "r935-restore-both-real-centerline-bodies-with-positive-inner-stretch-and-all-historical-contacts",
+      "message": "R935: continue both actual centerlines with positive inner stretch and every historical contact",
+      "map": {
+        "results/R935-a-positive-inner-stretch-for-two-returned-projective-centerlines.md": {
+          "blob": "13fc6a78f26f5311adcb9910707a5efd81f732b0",
+          "bytes": 7614,
+          "sha256": "a67d9c5081a385a04041735ad1db277a024e662143fda278deae229f9ac838f9"
+        },
+        "scripts/r935_a_polynomial_bishop_center_with_positive_inner_transverse_stretch.py": {
+          "blob": "fa56c986d85a3785ecfcaf84b6a5273db4645265",
+          "bytes": 4660,
+          "sha256": "d2038f9641b2e7ac4991cf608683755c0dde07565e759f4f1db737525cf9ed0e"
+        },
+        "scripts/r935_finite_curvature_and_contacts_of_a_positive_stretch_centerline.py": {
+          "blob": "18dd8acfc7edba7a8099c43f8e4ffddafaf698c7",
+          "bytes": 3194,
+          "sha256": "85554b1053c4cb8f6cd9a4145f558ea430ab6b404b1d774b585ad92d56b5eb00"
+        },
+        "scripts/r935_the_whole_loaded_diameter_of_the_positive_stretch_bend.py": {
+          "blob": "bde519986e8a70d4011e22f371d206dd72ae6b23",
+          "bytes": 789,
+          "sha256": "ceb309f33168bdfbd719b1b62aaa10f52a1c77883fc52eb87b5e81eb9ded05b4"
+        },
+        "scripts/r935_continue_both_returned_centerlines_with_positive_inner_stretch_and_free_shape.py": {
+          "blob": "483c924cff33f304a1b7954ab123037a52ab2a7a",
+          "bytes": 10804,
+          "sha256": "a1a70b749f4d4da4e00f0665399c02815095097427ec09749cb88142b0b178c9"
+        },
+        "computations/run-r935-two-real-centerline-states-with-positive-inner-stretch-and-free-latitudes.json": {
+          "blob": "e657cc400956f582a8deeacc296fe174c7787d99",
+          "bytes": 1784,
+          "sha256": "707e407232cc2bc20743b62821cc080c7d5f3cdf2d8c5aa383fe086c92eeb04e"
+        },
+        ".github/workflows/visible-r935-two-real-centerline-states-with-positive-inner-stretch-and-free-latitudes.yml": {
+          "blob": "7356e0493b6fbc758d99d330493efc5009187470",
+          "bytes": 3028,
+          "sha256": "39530556951483da6490f552ce36d7a7ebe9eedf4e156e58a627493ee884c2f3"
+        },
+        "scripts/r935_explicit_historical_material_charts_for_all_three_real_centerlines.py": {
+          "blob": "8828bee56c632af82edd06a136442c2f1fc4b257",
+          "bytes": 5801,
+          "sha256": "e2819b10cb02362d5ff5350e578d016b64d943e24f6133781b35d943ae1f5fc5"
+        }
+      },
+      "title": "H94真9/4父的正内伸长与全部已见伙伴",
+      "hLabel": "H88非偶新g真7/4",
+      "h": "[H88/H90真7/4与0/9/4](results/R935-three-returned-centerline-and-Cartesian-trajectories-on-the-projective-material.md) g889aa8ff…；中体reach/D>.10327185不迁加载。H90官15505469314/727836944678ns，严材232122787971/792812693677<.3，κ1.13164/31.24589/11011.88325、球负。原H88终费474343872812ns保原note；H94接真9/4、全部旧峰/伙伴，以正内伸长及全XYZ继续。",
+      "open": "- [H94正内伸长](results/R935-a-positive-inner-stretch-for-two-returned-projective-centerlines.md)：真H90的9/4完整父另加正因子，内主伸长≥γ/4、同一中心Bernstein原函数/真六迹；局部正Jac不代全厚。全部旧31/11011曲率峰、Gram标签和双序伙伴在原真时刻重读；13姿态及全XYZ继续，尚无新实返。",
+      "log": "根完整核13fc6正内伸长证明，finite_angle_ultra独立全文核原七科学输入；根另全文核8828历史材料恢复与两极/伙伴接口。最终5225328八件图只采用修正入口483c924：旧未发布稿的grids_and_times多余右括号在启动前去掉，没有因此产生新科学费用。\n\ng_f=g0+4fD_e u_s²/(3γ)，D_e≥a_e²ρ²与γ>0给f=1时内伸长≥γ/4；同一Bernstein中心原函数、same-binary有理power端位、两端u_s=u_ss=0保C²。正Jac仅种子局部条件，新增自由XYZ后的全域厚度仍实际求。完整H90真9/4官15505469314绑定原q和真终费，原0/9/4全部历史两谱/曲率/有序接触/真物质图及时间载入。新13pose、所有原XYZ及独立center-only三种种子均同位形重读。"
+    },
+    {
+      "key": "r938-independent-fixed-initial-metric-and-two-free-endpoints-with-positive-marked-area-charts",
+      "message": "R938: fix the actual compact initial metric once and free both endpoints with marked area charts",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_positive_polynomial_area_coordinates_on_the_whole_material_sphere.py": "59e549909b4f6c801b751407dc239df3aadd8455",
+        "topics/visible-flex-new-mechanism/scripts/r938_marked_positive_angular_area_transport_on_the_actual_compact_sphere.py": "caa669509330ae4d6273c3ba755a7bfc1d261b94",
+        "topics/visible-flex-new-mechanism/scripts/r938_compact_metric_displacements_of_both_free_endpoints_and_the_full_angular_area_map.py": "a56adfb9db70ca593dcc45132068d58eb2a7416e",
+        "topics/visible-flex-new-mechanism/computations/request-r938-the-induced-metric-of-the-seven-update-compact-endpoint-and-positive-marked-global-area-charts-20261201.json": "59b841d53a1332ecc38792078e6ba6fba795f52b",
+        ".github/workflows/visible-r938-the-induced-metric-of-the-seven-update-compact-endpoint-and-positive-marked-global-area-charts.yml": "8c23394180ff3b923f242eb93b3d82169df9aee4",
+        "topics/visible-flex-new-mechanism/scripts/r938_shape_both_physical_endpoints_in_the_attained_compact_metric_with_marked_area_coordinates.py": "db0db9fccccf3459dd650d9b2065483a38219999"
+      },
+      "title": "真7初端独立固定g、两端自由XYZ与全域正面积图",
+      "open": "- R938真7的独立新g输入：同官15507107906、25旧真材图与q先固定实际初端诱导g；两物理端及全位置继续自由，原wide-g支另保。1–3个正多项式角图保全部幅标点，真隐逆两迹同读；整D付2δ0、两幅分别扣δ0+δ1。换初g不证明初厚，连续度量/厚/两幅仍待同场实返。",
+      "log": "finite_angle_ultra独立全文交叉核44bb4e六件与Observed/Recharted/TimeBands/whole_end/material_point依赖，未见阻断；根采用此独立核读并检查数学限定，不重复增设审批门。新的固定g由实际强端真7档之原初位置一次geometry(1,False).copy()/reference确定，后续所有端XYZ/材图均不改变它。原q和25图（旧4+新21）完整SHA绑定，旧wide-g输入独立保存。\n\n两端确实自由并分别付位移，正角图P²+正floor、两正交真有理轴及隐式逆的全两迹；每个图同时固定全部原材幅/像幅标。原D上加2δ0，两个幅界各扣两端位移。源未把换g冒充达标、未把有限正图密度当全材误差证、未冻结已知坏初接触。"
+    },
+    {
+      "key": "r935-five-actual-octic-rational-returns-and-their-separate-directed-endpoint-bounds",
+      "message": "R935: record all five actual octic rational returns with separate endpoint bounds and fees",
+      "map": {
+        "results/R935-five-returned-rational-trajectories-of-the-octic-material.md": "5d6fbc8b7ca91d2d3cee19d5b6876a1c0b4ac951"
+      },
+      "title": "H91原八次g真2/2/0/6/2分别回返",
+      "hLabel": "H84新八次g真6/6",
+      "h": "[H91八次g真2/2/0/6/2](results/R935-five-returned-rational-trajectories-of-the-octic-material.md) ga5741028…、46678594053/15509006477；五支不合计，原完整父各真2/6、η.163842/.549397、严材.139584/.068906、whole球均负。末print1815120551283ns非保存终费，H93读同档closing/prep；原H84真6/6与971468407252ns保原note。接真完整2/6自由双材钟。",
+      "open": "- [H91真五支](results/R935-five-returned-rational-trajectories-of-the-octic-material.md)：官15509006477、2/2/0/6/2分别；完整原父2/6虽部分κ下降，严材.139584/.068906、全D球负，均未成。H93保真2/6全系数，不用受保护0替代；1815120551283ns为保存前末print，同档closing及独立prep随后只读补账。",
+      "log": "根完整核真实job142753307585五条ACTUAL_OCTIC_FULL_RATIONAL_NUMERATORS及官方上传：run46678594053/head46dd43255a03889b25503baaa96a2512e074410d，官15509006477/346559B/SHA91f125e29a4639e05cd8101d871d9c378f4deed42c185f1faf9f31fb1f6300da。原固定g a5741028…与所有donor位移不变；五条实际新更新2/2/0/6/2逐支列。\n\n原父0完整自由η.16384208、样κ1.02019406、严材.13958441，原父1完整自由η.54939690、样κ1.18132765、严材.06890618；各自wholeD重定τ后球均负，sampleD材比不作证。原protected第五支0次不误称完整新父。最后1815120551283ns是保存前print，不编造closing；后续恢复脚本读取同一hash summary.json和restore.json并打印精确末账，原H84和donor费用另保。"
+    },
+    {
+      "key": "r935-two-crossed-material-clocks-on-both-actual-free-octic-endpoint-families",
+      "message": "R935: apply two transverse material clocks to the two complete returned octic families",
+      "map": {
+        "scripts/r935_two_crossed_material_clocks_and_their_actual_cartesian_position_jets.py": {
+          "blob": "b5c9f859d362c35b67eca538a6ed6fccea260533",
+          "bytes": 4979,
+          "sha256": "b031c439bae40ba4e2062904a46f4c63abe8a0fcdceeb66437bc54515e91ea7c"
+        },
+        "scripts/r935_nonparallel_clock_contacts_and_the_whole_initial_diameter.py": {
+          "blob": "157e8e160a0012de76f621810d0970d0247a5525",
+          "bytes": 4227,
+          "sha256": "e9a48fd166eea92596c75c65188bdad47d78dcd9a285c357be6d069dc49906eb"
+        },
+        "scripts/r935_all_time_curvature_and_ordered_balls_for_two_material_pole_pairs.py": {
+          "blob": "f7447a5936ece672468ce8f9267bd8acb6026567",
+          "bytes": 5298,
+          "sha256": "3104da75e11dfbe7782c64c95916a782a74e1a649a65f6022cada833bfc39386"
+        },
+        "scripts/r935_continue_real_rational_endpoint_fields_with_two_transverse_material_clocks.py": {
+          "blob": "34dd91f0c15276d4468979339e469bd3c994f18e",
+          "bytes": 11431,
+          "sha256": "af6fc82b73abbea40a6adc2e7d27a5c4c2f94c1c0867912e74ca067fe74c689b"
+        },
+        "scripts/r935_restore_the_two_crossed_clock_search_on_its_actual_native_material.py": {
+          "blob": "a54256cb30ad0c1edd43babd13a1d4287e164b7a",
+          "bytes": 5789,
+          "sha256": "c251d26a51a5d347034837efff39c423a3f01071432c8b146815ec97b1e79fc2"
+        },
+        "scripts/r935_full_polynomial_metric_energy_on_both_transverse_clock_legs.py": {
+          "blob": "cce147002fd47d4929f876d0b2f4910b029ea2b1",
+          "bytes": 2384,
+          "sha256": "223b80b7a2a1692e782723e5d9a4940775cfdc7762d06707fe249936fcb964bb"
+        },
+        "computations/run-r935-two-transverse-material-time-poles-on-the-five-returned-octic-rational-paths.json": {
+          "blob": "b704feb384f802745f1845e013499b67d3fb029d",
+          "bytes": 3596,
+          "sha256": "fac26e3a42e26836ca22bc8d64aa947f0c59d736fa68df1e0f5dd9f098cf40ce"
+        },
+        ".github/workflows/visible-r935-two-transverse-material-time-poles-on-the-five-returned-octic-rational-paths.yml": {
+          "blob": "e01cc5e15d6accb7131aee0fc773c9564d021948",
+          "bytes": 3216,
+          "sha256": "4ed44694d145fc5719a02c3993173fc663b9c8db06f57af950f5dfb4c268c91e"
+        }
+      },
+      "title": "H93双材钟接真H91完整2/6与全时间Gram能量",
+      "open": "- [H93真八次父双钟](results/R935-two-transverse-material-clocks-and-a-genuine-volume-moment-of-a-closed-elliptical-shell.md)：真H91完整自由2/6各续，另独立新crossed种子；正分母1/4与1，全1…9次五XYZ族。固定clock真Gram多项式能量按每个load半区精确Gauss次数，whole-time κ/球仅有限材伴随，整面/真像余量仍开。",
+      "log": "根已完整核b5c9f859实际位置六迹、157e8e160整D/两手性、f7447a593全时多项式κ/球、原入口与cce147002真Gram能量。最终入口34dd91仅把两父绑定真正class_name all coefficients from actual parent且两index俱全，即实际2/6；完整系数全部放开，第三新crossed种子独立。不是拿同官protected0或小幅子种代整父。\n\n最终恢复a54256、cfgb704、WFe01逐项读；load_report I/O不入科学时钟，cont费用表和总费一致、原g/donor/原fee逐级绑定，读取H91真保存closing与原restore prep并以ARCHIVED_OCTIC_ORIGINAL_FEE公开。原H84官15498889077/971468407252ns与donor15482456797/613678669210ns保独立。双真分母正、全部商法六迹、曲率20m和两序弦同场；Gauss2(n+md)+1针对load半区而不是物理S5时间。源只有有限材料时间界，未授全空间reach或宏幅。"
+    },
+    {
+      "key": "r938-attained-two-sided-whole-time-metric-witnesses-on-the-three-returned-clocked-shapes",
+      "message": "R938: fit the actual clocked shape at attained extrema of both metric eigenvalues",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_two_sided_whole_time_gram_extrema_of_a_marked_rational_helical_history.py": "db934a4c8c80070f707ab5e0cabd5cc6ba5cfdcf",
+        "topics/visible-flex-new-mechanism/scripts/r938_attained_rational_time_witnesses_and_the_spatial_derivatives_of_both_gram_extrema.py": "54b4e1868f7117b717499803eaee230c8c46edb0",
+        "topics/visible-flex-new-mechanism/scripts/r938_fit_the_next_two_clock_helical_position_at_attained_whole_time_metric_witnesses.py": "b7db70e1919495295e472530a593d78acca66a63",
+        "topics/visible-flex-new-mechanism/computations/request-r938-attained-two-sided-time-gram-witnesses-and-the-next-complete-helical-position-20261201.json": "4dde2d77f25e1b8752f823a38ab475722be40af6",
+        ".github/workflows/visible-r938-attained-two-sided-time-gram-witnesses-and-the-next-complete-helical-position.yml": "9cbca804d03056155a56ca61d9b98bcb70faef61"
+      },
+      "title": "真双钟3后继：两谱全时伴随与达到的真时刻",
+      "open": "- R938真双钟3后继：同15505762017全clock/XYZ，在每个固定材标的binary六迹伴随以60次正Bernstein母给λmax−1与1−λmin双侧全时上包；真实dyadic端/中点给达到值。未闭胞与剩余上界保档，达到时刻送回真实全六迹、全部XYZ/钟同改；不是整面连续证。",
+      "log": "finite_angle_ultra独立全文核cdaf992五件及原data/half/position/sample/ReceivedField，确认真切母G³/Gram母G⁶、分子≤60及同阶正Bernstein权行；λmax和−λmin的凸性给两侧上界，整数sqrt外包，真实子胞端/中点给attained下界。12 split用尽仍保存live dyadic胞、upper与target_width_met，未闭不宣已闭。\n\n源明确仅冻结原binary六迹及精确LIFT的代数companion具有有向时间界；真实积分位置/材料全域余差未证。physical_rows回同一block.position六迹与七个真Bernstein列，双实特征向量一阶导、旧B7端弦、所有已见物理κ与双序球分别重读。完整三次返回实际父官15505762017恢复；两整网和旧峰/partner/新边及amplitude均按当前实体。"
+    },
+    {
+      "key": "r938-a-global-projective-spatial-slab-with-exact-ordered-short-contact-identities",
+      "message": "R938: prove a global projective slab map and both ordered short-contact identities",
+      "map": {
+        "results/R938-an-invertible-projective-slab-and-both-short-contact-moments-of-its-global-extension.md": "431ae60a533c4ebe7c3ef071c73a9494abe5a1a5"
+      },
+      "title": "全空间可逆projective slab与两序短弦恒等式",
+      "open": "- [R938真projective slab](results/R938-an-invertible-projective-slab-and-both-short-contact-moments-of-its-global-extension.md)：全C²饱和H、|H|与|H−zH′|≤3/2给|λ|≤1/2全空间diffeo。core真II′=II/|J^-T n|及两序接触不同因子；全域两个短弦moment同一商map真传播。实际有界体付导数界，不授全局统一bi-Lipschitz。",
+      "log": "根完整核431ae60论文全部恒等式。H在[1,2]导1−S5、H−zH′从0单调到1.5，两者奇延拓；s,s−zs′≥1/4及z/s严格满射，逐纤维逆给全C²diffeo，最后对称B的行和<1保证整个time线性正。真实core D²Φ(v,v′)切向故II仅除L，异端弦为s_pJ_pd/s_q，两序分别读自己的法向/J。\n\nU、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连接分段后三点Gauss仅对实多项式恒等，旧两浮求积误差仍原付。实际全空间导数随横向可增，不声称uniform全空间bi-Lipschitz；reach转移仅取实际有界曲面与比较弦。修厚时旧薄端像分离可能丢，必须真终端重证。"
+    },
+    {
+      "key": "r938-physical-total-area-correction-that-fixes-all-material-amplitude-witness-neighborhoods",
+      "message": "R938: correct physical total area outside all material amplitude witnesses",
+      "map": {
+        "results/R938-a-physical-area-correction-outside-the-material-amplitude-witnesses.md": "4d5afdc8cdf47d3368f1d010c352d93acd1a502e"
+      },
+      "title": "保幅标邻域的真实总面积纠正与显式reach传递",
+      "open": "- [R938物理总面积](results/R938-a-physical-area-correction-outside-the-material-amplitude-witnesses.md)：Ψ=x+sχ(x−o)固定全部幅标邻域；A′≥2A−D‖2H‖area(holes)>0，标量IFT纠小真面积差，|A″|≤38M²A。配marked area图可使det(g^-1h)=1，剩trace-free应变/厚度仍真解；有限求积不作连续面积证。",
+      "log": "根完整独立核4d5afdc物理面积证明：有限标的移动小球补集cutoff使全空间DV/D²V有界，|s|M<1全空间contraction逆保diffeo。闭面分部积分去掉∇χ，统一嵌入紧性与材料面积连续性使holes面积一致趋0，故可取m>0；C(s)叉积范的下1/4、导3M、二导2M²给38M²A，b=min(1/(2M),m/(76M²A+))给真连续目标的唯一C²小s(t)。\n\n整个标邻域原位置/两迹不变，全部材料O(3)双分支弦证保持；整像位移≤|s|D、D上界及两端像差分别付误差。真已知reach r经二点球+二阶Taylor得(1−|s|M)²r/(1+|s|M+|s|Nr)，没有旧reach就重新解当前全接触。配光滑marked密度注册只消det分量，reciprocal谱令op=λmax−1；C²输入密度仅C¹须付平滑残差，有限正求积的面积修正不冒连续。"
+    }
+  ]
+}

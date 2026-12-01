@@ -1,0 +1,15 @@
+# Five returned rational paths on the same octic material
+
+The two original six-update endpoint families of the frozen octic material `a5741028040653463ec4b041d8e516d6ef1d6ffd79446dc353a06f55fd2ed1e9` were restored together with their three previously measured donor displacement fields. The table gives **new updates per separately fitted path**. The first two updates on the complete first parent reduced its held curvature ratio relative to the unchanged protected path. Its held metric error increased and its directed material bound decreased. None of the five outputs met the common-metric, thickness and material-amplitude requirements together.
+
+| Original parent | Position family | New updates | Held metric error | Curvature ratio at sampled radius | Minimum signed gap at sampled radius | Held material ratio | Directed endpoint ratio using whole diameter | Whole radius used | Minimum signed gap at whole radius |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | Complete original polynomial and free numerators | 2 | 0.16384208 | 1.02019406 | −0.00185895 | 0.16852244 | 0.13958441 | 0.24523511 | −0.26855536 |
+| 0 | Bounded rational starting shape | 2 | 0.21919803 | 1.02329409 | −0.00809428 | 0.11474614 | 0.10318254 | 0.22869563 | −0.15763455 |
+| 0 | First five original orders retained | 0 | 0.13408396 | 1.16483540 | −0.05305707 | 0.17009775 | 0.14646186 | 0.23902243 | −0.22734015 |
+| 1 | Complete original polynomial and free numerators | 6 | 0.54939690 | 1.18132765 | −0.05153769 | 0.13133330 | 0.06890618 | 0.40493236 | −0.88005740 |
+| 1 | Bounded rational starting shape | 2 | 0.35991821 | 1.37687567 | −0.07659335 | 0.03464602 | 0.03052335 | 0.23806497 | −0.11564890 |
+
+Each whole radius is one tenth of the corresponding directed diameter upper bound, rounded upward internally. The curvature and ball entries are finite-label measurements on the true physical positions. All five directed material bounds fall below $0.3$. The archive stores the independent Cartesian numerators, all original parent multipliers, the complete held metrics and contacts, the full temporal observations and the distinct endpoint bounds.
+
+Public run [46678594053](https://github.com/Rogerhu12/math-research-public/actions/runs/46678594053) completed successfully on commit `46dd43255a03889b25503baaa96a2512e074410d`. Its [scientific job](https://github.com/Rogerhu12/math-research-public/actions/runs/46678594053/job/142753307585) produced the [official archive](https://github.com/Rogerhu12/math-research-public/actions/runs/46678594053/artifacts/15509006477) of 346559 bytes, SHA-256 `91f125e29a4639e05cd8101d871d9c378f4deed42c185f1faf9f31fb1f6300da`. The cumulative continuation charges printed at the five returns were 817849499652, 1108631062895, 1226518976116, 1528474890713 and 1815120551283 ns. The final save follows the last print; the archive holds its closing continuation total in `summary.json` and its distinct preparation charge in `restore.json`. The following crossed-clock computation reads both figures from this same hashed archive. The earlier octic and oblique computations retain their own charges.
