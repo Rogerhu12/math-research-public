@@ -402,3 +402,5 @@
 - R938 [两序短弦矩的空间传递与可动终端全幅预算](results/R938-both-normalized-short-chord-moments-after-a-spatial-change-of-shape.md)：完整公式、误差、全弦/厚度条件及严格两幅余量。
 
 - R940 [§6 双向仿射收缩误差、宏观必要阈值和13标最优载荷](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：完整自足证明。
+
+- R935 H80 [真实能量逆到全极导数和第五work](results/R935-from-the-signed-meridian-gap-to-polar-derivatives-and-the-fifth-work.md)：完整误差与共振规范传递。
