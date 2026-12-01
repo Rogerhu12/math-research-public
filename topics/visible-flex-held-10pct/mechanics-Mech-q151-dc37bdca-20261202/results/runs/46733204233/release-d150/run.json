@@ -1,0 +1,31 @@
+{
+  "run_id": "46733204233",
+  "job": "release-d150",
+  "source_sha": "4562ea0c1f13fe426bb27edce243095e9ee4f2e9",
+  "hashes": {
+    "D150-release-summary.json": "61af9c6c16052d7d61ef9a8154107f7b96f532b8a53dd311c3ecfa29b20c8127",
+    "q151-free-K32-seed881/q151-free-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-a90.npz": "8c2ab45d94c4f3f6cdffff8ce26b2806d26e19805bf58e70d22e05f9627f0f98",
+    "q151-free-K32-seed881/q151-free-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-angles90.json": "e42e3e3ef1df017da2979bda029977447bcf5751de5794235534403ba1d9a5ec",
+    "q151-one-K24-seed0/q151-one-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json": "65255c5965c5931fe0867a38628fbba9c79f43ff7361a54ef4e44f945976237f",
+    "q151-one-K24-seed0/q151-one-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-a90.npz": "11f14e7ed6051201eff1caa768f8ef43a8022c1031fde3ab60f9ed5385ec5ee4",
+    "revolution-free-K24-seed0/revolution-free-fine-s28-u96-k24-m14-w0.05-P0-sym-seed0-ANone-a0.npz": "ff46965bffee9468961871635538e33a9e2fc4f07db5871a86f84b0db2cc7f7a",
+    "revolution-free-K24-seed0/revolution-free-fine-s28-u96-k24-m14-w0.05-P0-sym-seed0-ANone-angles0.json": "0963eda1e7358165697c915794001fd1cfff7753867e83271ab4d998b720d8a7",
+    "q151-both-K32-seed881/q151-both-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-angles90.json": "ae6a6b1697aa82c7a3cad2fb63667b220f02b2fd600a7ac91739af73285deb2a",
+    "q151-both-K32-seed881/q151-both-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-a90.npz": "924de0e164ea4d41c391e553a6a9451354fff10d8b8e9fb5b6e3ce7483cee3f7",
+    "q151-free-K24-seed0/q151-free-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-a90.npz": "ae36346d6fa20801b24f02c5abbf90cc46a4189fb9d9f37260d8d5fec63e0460",
+    "q151-free-K24-seed0/q151-free-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json": "9367b2661dbf12e2e47f2e4a7bd223e02b37f0a9ed46c8e5862fea284adf0444",
+    "q151-one-K32-seed881/q151-one-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-a90.npz": "b9e62eb6bd158b89103b7ab184449068f5203c29e90bfe0ba44f4aac615e5818",
+    "q151-one-K32-seed881/q151-one-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-angles90.json": "a6fd6dfea2c67a78bae4cd1447056a5aed1ee51e61661f07bd456a0c6db1267c",
+    "q151-both-K32-seed0/q151-both-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json": "a6b093ad5c5463702ba5c3d8d9bbfee73833fcec38a785ce65ed016e169c07c1",
+    "q151-both-K32-seed0/q151-both-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-seed0-ANone-a90.npz": "2c11f96ed899dcc24c9f6688c84ba9a64c57113483d223ae8460c3c7745643d2",
+    "q151-one-K32-seed0/q151-one-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json": "850b8ba32e00fe00b03b49137bfdcc8c4060295a98f31b1c92b8c0593183133b",
+    "q151-one-K32-seed0/q151-one-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-seed0-ANone-a90.npz": "bca4a208220d07d928eb2d0db7d1e00c0bdb6ddbca7f08095ae24744b20ce2a4",
+    "q151-free-K32-seed0/q151-free-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-seed0-ANone-a90.npz": "151be6670df50ba809a6f347207801faa462753e7d8c53131b600dec1b736c5a",
+    "q151-free-K32-seed0/q151-free-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json": "f63199df4dcda71ae31cae758ff5ae5d59d13768ff04118e7a28bcb69e1cf199",
+    "revolution-free-K32-seed0/revolution-free-extra-s40-u128-k32-m14-w0.05-P0-sym-seed0-ANone-angles0.json": "ca68e857f162965c4c4bf5022288d5bd30317cd581937b0fe11d31bb3c012249",
+    "revolution-free-K32-seed0/revolution-free-extra-s40-u128-k32-m14-w0.05-P0-sym-seed0-ANone-a0.npz": "08f9785dd9fba9d8781a63d07573389749cc7d19b289fc97765b9e269da0482a",
+    "q151-both-K24-seed0/q151-both-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-a90.npz": "7f7376fef7e4a02813be1a9c9e27e108b4c6dfbd670b2836f88497c09eee61d8",
+    "q151-both-K24-seed0/q151-both-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json": "f481887079a487df8b14028db3d673815e51bca702c012b4e817596d76d5ce60"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
