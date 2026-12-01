@@ -53,9 +53,10 @@ function diameter(data) {
   // a true reference meridian of length <3.141, including the marker disks.
   // .000156 > (3/2048)*.0337*3.141. Both ends of a diameter can move.
   const amplitude=data.mode==='scaled'?I.up(.000156):0;
-  const upper=I.ua(frozen,I.um(2,amplitude));
+  const allTimeUpper=I.ua(frozen,I.um(2,amplitude));
+  const upper=frozen; // The problem's D is measured at time zero, where the two families coincide.
   const m=S.material([b.ring.rows[0]]);
-  return {frozen,upper,amplitude,charts:d.charts,material:m,materialRatio:I.down(m.material_lower/upper)};
+  return {frozen,upper,allTimeUpper,amplitude,charts:d.charts,material:m,materialRatio:I.down(m.material_lower/upper)};
 }
 
 function marks(data) {
