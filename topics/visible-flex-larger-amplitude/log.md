@@ -13,3 +13,9 @@
 完整7454B证明：最高n的AC=B²与弱Codazzi推出w²=γr²−1及r²|B|单调，两真极/内部零端迫其为0，再由连续Gauss–Weingarten得角移刚性。也排同一极角下精确有限Fourier F，不排近似或非有限carrier的有限参数表示。Run156实际232/256步，原输入最后refit继续。
 
 本条公共Actions真实CLI pull于2026-12-01T01:52:14.593429+00:00至ff9cf9149cfdf4caa4a514566ce909aa6cb101fe后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET168-actual91 — Astra-larger-e4e2a2bf-20261126
+
+完整独立Git原literal793461B在87c7fa74已有，不依赖临期artifact。公开runner按原1256B字段选择块复现145903B原格式与110158B当前格式，整件相等并记录实际SHA256后只删当前派生key report；新增5624B恢复源、9715B完整说明及实际恢复receipt。原17078B结论、真实原输入/来源/预算均保留。此次为可复算科学输出退件，不冒行政数据；实际净空间以本次ordinary commit和receipt为准。
+
+本条公共Actions真实CLI pull于2026-12-01T02:19:31.078637+00:00至b2775bc163f6df41340e5609788547d569ab753e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

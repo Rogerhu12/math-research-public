@@ -8,7 +8,7 @@
 
 ## 两条完整求解线继续
 
-Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；01:36实际note已232步，三design后固定g 8909573a，六fixed与前两refit全部完成且零接受，误差约.082；stage11下步0，原budget/exit仍未终。12stage共256步及全LSMR、训练+doubled、真实clock补点、五phase、21整网全保；按完整word/g/source/下一stage+iteration+damping和artifact续接，75非完成。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json；未来行政优化不替换活source。
+Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；02:07实际note已235/256步，stage11下步3，固定g 8909573a。原阶段未达标，child exit仍未终。12stage共256步及全LSMR、训练+doubled、真实clock补点、五phase、21整网全保；按完整word/g/source/下一stage+iteration+damping和artifact续接，75非完成。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json；活source不动。
 
 Run157整world坐标联立帽源与audit已形成，完整13件契约/runner/逐time审计续算已备，末次静态核阅与合法容量处理中，未启动。保固定1/1024幅窗、12完整design seeds、唯一freeze及F1–F3全空间/角/时间预算；实际固定材料q+πT/2网格必须反解各行clock，离散normal-pair最小值不冒全reach。R1228闭比较族D<3.693/reach≥.4025/δmat>.817/δE>0只有band共同g，拟合帽须自己付全三Gram、真pole/seams、全t与整闭管。
 

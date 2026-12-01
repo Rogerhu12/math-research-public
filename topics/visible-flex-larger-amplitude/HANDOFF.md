@@ -4,9 +4,9 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T01:52:14.593429+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ff9cf9149cfdf4caa4a514566ce909aa6cb101fe；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T02:19:31.078637+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b2775bc163f6df41340e5609788547d569ab753e；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
-私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。活输入、prepared、真父、唯一未知原件不退，原raw留实际runner并保完整源参/run/whole身份。
+私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
 ## 完成标准与完整历史
 
@@ -16,7 +16,7 @@ root于2026-12-01T01:52:14.593429+00:00在公共Actions临时partial sparse clon
 
 ## 当前研究
 
-- Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；01:36实际note证child108982已232步，三design后唯一冻g 8909573a；fixed-00至05及refit-00/01全完且零接受，doubled误差约.082，未达标；当前stage11下步0，exit未知。原12stage共256步、全网/LSMR/21mesh继续，真实word/g/next/damping全留artifact；75不是完成。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json。
+- Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；02:07实际note证child108982已235/256步，stage11下步3，唯一冻g 8909573a不变。已完fixed/refit原阶段均零接受，最近原训练误差约.087，尚未达标；最终exit未知。原12stage/256步、全网/LSMR/21mesh继续，真实word/g/next/damping全留artifact；75不是完成。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json。
 - Run155/154完整prepared未启仍保控制eb05d393ff85a5918b2912d407b0a681913d0b07/69267023a345d1920fcf9ad66a7f73d89ab887fc，不补造PID/g/结果。未来156行政元数据优化仅全源备稿，须真实完整parent与独立行政身份后续，活source不动。
 - R1228实际全512cells/24轮/524288比较在run46530932973全正。真闭非凸比较族D<3.693/reach≥.4025/δmat>.817/闭δE>0；全带同g exact，两帽共同g未付。原完整result在157d7852a3cfc6d578ac2c2122570eaf2dbededf，大raw保artifact15431696325；生产者22:50:18.035536UTC真pull9966d5ce3add39a6c86a1de6741a81231f0c2a48核双README未变。
 - R1229完整曲极帽小数据图已刊：含m2真Cartesian中心/forced均值/全半线全角存在唯一/world闭合，回传一个完整函数；全非平口collar、另一bank、宏幅准入和全闭管仍须付。正准备所有相位共同f的真实全帽BVP，原156静态平接口路线并行。
