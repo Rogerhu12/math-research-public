@@ -214,3 +214,5 @@
 - [R938：同一完整原函数的真实空间两jet](results/R938-the-reported-spatial-two-jets-and-one-smooth-strong-sphere-position.md)：明确报告槽到真实C²位置的二阶误差，初g和时间圆整分别处理。
 
 - [R940B/C：实际B11诱导材的有限内禀群条件](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：用同一原标记盘与二维等温唯一延拓，要求全源正则；不冒数字误差缺口。
+
+- [H61实际精确三阶严格负号与4/11真空间后态](computations/r935-a-nonzero-cubic-stress-at-the-exact-twofold-root-and-two-measured-spatial-continuations-actual-20261201.md)：限制指定Taylor首速，独立新固定材输入继续。
