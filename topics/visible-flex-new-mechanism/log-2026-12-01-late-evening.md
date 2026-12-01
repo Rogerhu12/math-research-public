@@ -69,3 +69,12 @@ finite_angle_ultra唯一完整独核四件及AllTimeArea/TerminalArc/cover接口
 <!-- reviewed-publication-key: r940b-the-actual-return-with-two-independent-physical-endpoint-legs -->
 
 根完整核7f49a0af、run46715321483/job142885701048的ACTUAL_WIDE_PROJECTIVE_LEGS 684/1/152/6.673195915797454与RETURNED_FREE_PHYSICAL_LEGS 0/同分/732077759664。head2105152cba39f429918ec9fbd3717a8d7d5f2f1d，18:42:14完；官15525691409/339256B/SHA256 032098acff0f16e5302879c16af647c446d5ed491b7a3c471b476b34e56dfc62。实际恢复共同中球两条物理腿的原宽4、第二捐场、word1保存场；原word0接受不能误写1个新接受。旧七支2745663715883ns由本次stdout确认，旧word836479137100另记。stdout没各trial细项，不凭空补拒因；下一真实求形恢复官summary历史并用真正两端/整D包。
+
+
+## 2026-12-01 — h0真14之后改真实初形并一次冻结其新g
+
+<!-- reviewed-publication-key: r938-four-sources-selecting-a-new-compact-reference-after-fourteen-real-updates -->
+
+finite_angle_ultra唯一完整独核核心82fa5845、入口原db25与各历史接口/cfg/WF；发现早期失败记录可能把真14 q与旧4支持证明配错，作者修入口为6ab08a22、cfg8f00c315、WF1fd9d91，peer只核最终增量通过。根核最终真实父1641313625848ns/q711457a4/官15526071844 306830B bd6a5987、26图与最终失败初始化差分，cfg/WF对应实际十一归档与新request路径。
+
+补片由注册后native切矩和真Y法向构造，实际二阶所需尺度²与零0/1迹完整；实际两网有号K绝对/差峰及接触标签选分离中心，五宽度比较真实初κ/K/球与新严两幅。仅选中后复制其实际诱导g一次，并记录新初形/26图/系数身份；此后所有物理时相/两端用同g，独立重包D、双O3材和全像。没有把点K/.082充分设计半径当原h0全类排除，没将选g过程中每一候选的g混入后续同一轨道。
