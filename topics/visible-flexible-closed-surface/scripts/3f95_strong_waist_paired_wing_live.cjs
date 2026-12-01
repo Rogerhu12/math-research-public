@@ -16,7 +16,7 @@ function basis(p,n,m){
 function data(model,cfg,rad,ang,nt,rs,us){
  const g={b:[],y:[],label:null,time:[],pos:[]};
  for(let i=0;i<nt;i++){const z=Math.cos(Math.PI*i/(nt-1)),t=(1-z)/2;
- const s=S.samples(model,t,{}, {...cfg,rad,ang,rs,us});g.time.push([1,z,2*z*z-1]);
+ const s=S.samples(model,t,{}, {...cfg,rad,ang,rs,us});const tw=[1,z,2*z*z-1];for(let h=3;h<=(cfg.temporal??2);h++)tw.push(2*z*tw[h-1]-tw[h-2]);g.time.push(tw);
  if(i===0){g.label=s.label;for(const p of s.output){g.b.push(basis(p,cfg.nr,cfg.mu));g.pos.push([p.j,p.x,p.u]);}}
  g.y.push(s.output.map(p=>Float64Array.from(p.y)));
  }return g;
@@ -52,8 +52,8 @@ function scan(g,keep){
  return {peak,K,minArea,maxRadius,material:material(g),peakAt:wp,curvatureAt:wk,met,cur};
 }
 function row(g,it,isK){
- const {k,j,i}=it,y=g.y[k][j],p0=g.y[0][j],b=g.b[j],n=b.length/6,gs=new Float64Array(n*9);
- function add(d,c,kt){for(let h=0;h<3;h++){const wt=g.time[kt][h];
+ const {k,j,i}=it,y=g.y[k][j],p0=g.y[0][j],b=g.b[j],n=b.length/6,gs=new Float64Array(n*3*g.time[k].length);
+ function add(d,c,kt){for(let h=0;h<g.time[kt].length;h++){const wt=g.time[kt][h];
  for(let f=0;f<n;f++){const z=wt*b[d*n+f];for(let q=0;q<3;q++)gs[(h*n+f)*3+q]+=z*c[q];}}}
  const V=lane(y,1),U=lane(y,2),v=lane(p0,1),u=lane(p0,2);
  if(!isK){const q=E.values(V,U,v,u)[i],sign=Math.sign(q.lambda),a=q.x,c=q.y,T=pl(sc(V,a),U,c),t=pl(sc(v,a),u,c);
@@ -85,7 +85,7 @@ function price(g,stats,cfg,pc,slack){
 }
 function actions(g,dir){
  const n=g.b[0].length/6;
- return g.time.map(tw=>{const c=new Float64Array(n*3);for(let h=0;h<3;h++)for(let f=0;f<3*n;f++)c[f]+=tw[h]*dir[h*n*3+f];
+ return g.time.map(tw=>{const c=new Float64Array(n*3);for(let h=0;h<tw.length;h++)for(let f=0;f<3*n;f++)c[f]+=tw[h]*dir[h*n*3+f];
  return g.b.map(B=>{const s=new Float64Array(18);for(let d=0;d<6;d++)for(let f=0;f<n;f++){const w=B[d*n+f];for(let j=0;j<3;j++)s[3*d+j]+=w*c[3*f+j];}return s;});});
 }
 function move(g,act,s){for(let h=0;h<g.y.length;h++)for(let j=0;j<g.y[h].length;j++){const y=g.y[h][j],d=act[h][j];for(let q=0;q<18;q++)y[q]+=s*d[q];}}
