@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，12:41重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。12:26全账户已知至少69未完jobs（另有pending空页及run首30 jobs页），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，12:58重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。13:11全账户已知至少73未完jobs（两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -56,8 +56,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-minus23-split-q-distinct-euler-factors-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-fixed-gaussian-full-heegner-two-digits-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[minus23-split-q-distinct-euler-factors](results/R1082-a-split-auxiliary-prime-with-different-euler-factors-for-the-target-and-its-cubic-reference.md)：E219有sameq split KI的全标regular检测：原Γ两处whole H1零，bad迫其一阶0；三次参考真det FS两轴unit并由PT保λ或λ⁻¹本原。原Γ非零及HZ认同未付。 正文4f18a94cb20f5f2fc8b7ba3b9c047289524c4b40；执行端不可用期间依根8/17以Contents小文本发表。
+[fixed-gaussian-full-heegner-two-digits](results/R1082-the-complete-split-prime-heegner-logarithm-on-the-fixed-gaussian-curve-through-two-integral-digits.md)：固定E1/I全136/2/p−1 Heegner迹的ST a0=0、a_(p−1)∈p，Gauss归一Y∈p；完整第二位Y/p=−a_(p−1)/p+有限Fermat商和。无穷p本原及GKS整标度未付。 正文77eab3762278fb535675383bd6162cdf3a936d36；执行端不可用期间依根8/17以Contents小文本发表。
