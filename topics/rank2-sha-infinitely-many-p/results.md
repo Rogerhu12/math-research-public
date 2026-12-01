@@ -349,3 +349,5 @@
 已证明：同一inert原壳换H′=F√−137的真实两极A,B，AB=7，旧137/∞格按index137坐标输送。原权K(w)=d(w−a)−d(w−b)在每个p′ Hall陪集整和0；四次χ=ωNorm给Aχ=(χ(a)−χ(b))DlogTχ。完整Davenport–Hasse行列式平方为(barπq/πq)^(p+1)，与原Kummer射线独立的Gaussian首digit使非零；全塔每primitive p^j估值=e/φ(p^j)，共同奇1≤e≤p−2。它是原权的换基系数，尚非原global投影。 [完整证明](results/R1082-a-primitive-quartic-fourier-coefficient-after-changing-the-torus-of-the-original-inert-shell.md)。
 
 已证明：q可同时在F0=Q√137固定窄2^7射类全裂并保原Gaussian/Kummer射线。q=y²−137z²显式D4扩张给I′=Q√−137上导子恰q的C4反圆ξq；K′=Q√−959完整环类p部给η′。两真实Norm legs使H′局部角色恰ω(N(w1/w2))η(w1/w2)，保uniformizer相位。固定2导子λ1/λ0供所有允许∞权；Π所有有限位principal及两个ram实位给完整八次CM Hecke L根数+。未推原标记周期或全角收缩非零。 [完整证明](results/R1082-a-quartic-ring-character-with-exactly-the-moving-conductor-and-the-complete-toric-root-number.md)。
+
+已证明：I′=Q√−137、K′=Q√−959各有精确137环类导子的固定阶137角色，能指定真实两F处加性标签(1,3)。原相邻Gaussian球的Borel四次半差在实际有限主系列给(1−(j/l|137))/137；两个完整分歧torus的素元投影各付1/2，连同原Borel质量得±1/(4·137·138)，为全部研究p单位。全局带号邻居和非零仍未证。 [完整证明](results/R1082-the-two-fixed-ramified-characters-at-137-and-the-antisymmetric-principal-series-coefficient.md)。
