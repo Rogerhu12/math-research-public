@@ -233,3 +233,5 @@
 已证明：对原E137全部充分大惰p，两原mixed低系数[z^p]K与[z^(2p−1)]K均恒0 modp。原global极小D尺寸(G−1)×G、闭点H¹=k^G，经唯一真正finite row切为usual维d，故G=d或d+1。G=d时每一local列首a_p及共轭a1零，G=d+1多一m因子；真Γ pullback每次升N并杀常数，Cartier²给ω列a_q=a1，推出a_(p+sN)=0(s<d)、a_(1+sN)=0(s<d+1)。已证rank2使两旧低候选普遍消失，原char0公式/全角比较仍成立但其unit路线无大p实例。bad的下一整R_p涉及K2与Bp Kp，Bp有一次分母，保Kp/p而未自动被rank2杀；主门继续。 [完整证明](../results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。
 
 已证明：在原最浅正则圆J的整个通常Sel_p(E/J)=k[C_p]⊕k²⊕(k[z]/z²)^(d−2)上，原二槽系数的整包含j=z^(p−2)及其真有限对偶q₂给出完整一阶提升配对。若新角色在K上全部普通一阶配对为零，则唯一可能非零行是满块g与原标记负头之间的F_χ；满块自配对、全部短块互配对及一槽项都为零。F_χ非零时整配对恰秩二，根式精确等于真正通常二槽可提升子群；未由一阶根式冒充高阶范数或任意WC代表。 [完整证明](../results/R1082-the-complete-first-order-lifting-pairing-on-the-elliptic-selmer-group-over-a-least-depth-circle.md)。
+
+已证明：在同一最浅正则J和一枚检测u、Z的强惯性t上，若实际精度满足a(p−1)−r+1≥p−1，普通椭圆Selmer有限局部像为R·loc(g)⊕k·resZ，严格核为(R/z²)^(d−2)⊕k·resv_t；每个原负号通常Sha类都可用真点Kummer修正为同一严格代表。完整导数给横截像的p−2槽，Mazur–Rubin真实自对偶奇偶补最后一槽，从而整个横截Selmer为R·g_t⊕(R/z²)^(d−2)，其实际cor像精确为kv_t，与普通cor像ku独立。未把原短t的不足精度混作此完整结果。 [完整证明](../results/R1082-the-full-transverse-norm-of-the-original-elliptic-selmer-group-at-the-marked-inert-prime.md)。
