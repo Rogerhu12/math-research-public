@@ -500,3 +500,5 @@
 - [R293. 在原普通高频增广方块上接收全根窄窗与腰端](results/R293-complete-root-collar-on-a-bordered-original-high-space.md)：在原普通输入上保留 401、692、150、190、110、99、1314 七轴进入完整有限方块。其余域的坐标、直接腰端、双行根失配、2549 接缝与全根窄窗体源共同上界 0.639119，双向反馈和两均值保留。
 
 - [R294. Eight retained physical input directions on the complete grid mask](results/R294-eight-retained-physical-input-directions-on-the-complete-grid-mask.md)：在37组真低输入上增加4个精确物理根方向，8方向正交补的raw/各mean<.642254/.490564，负独项<.001217/.001999；原Q⁺L四行保持，全部八条伴随物理响应独立保留。
+
+- [R295. 原四个自然输入的真短端 Airy 剪切](results/R295-four-genuine-short-terminal-Airy-shears-from-the-complete-transfer.md)：在同一选定实参数上，逐一接收自然97至100的完整正短端参考方程。真势前13项、全复盘二阶导尾及176阶双列Wronskian转移把四个真剪切宽各压至2.12×10⁻¹⁰以内。

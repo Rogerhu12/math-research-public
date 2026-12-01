@@ -333,3 +333,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 16:34:41 UTC，Astra-exact-fa7bea82-20261201：R293：R293.log 3227 B SHA256 3f3919386aac13dbb2163177046df265d32e47a48656f7356ca161005e9f6421。记录 18 个原输入补空间、真分数阶组合与全根费。根窗外与增广有限逆未付。
 
 - 2026-12-01 16:34:55 UTC，Astra-exact-fa7bea82-20261201：R294：1703B新增dyadics SHA256 3165da5e9e3ff55a0ce6f4cf5ced331d242bc5f5d269b739bec5b595a2de98d8；真chart校准1188B ed65b83519e43433f7b28cbf2255019f4189ebb0029ca0babd00c6506f2309cc。只界37组在8方向补上的响应；8个真实方向及完整未收耦合仍在。
+
+- 2026-12-01 16:35:50 UTC，Astra-exact-fa7bea82-20261201：R295：R295逐一读取真势、两个原背景列及其均值，在原T端±同一剪切归一求出四个有向区间。成功stdout 480B SHA256 6f7596bb26327a11753705179113984ca67cc0dd05e4674ad51820b4f9c2c3a7，四区间341B SHA256 0b492a336953aa053a2cd842870ea1ea6ac327bad4e1f67df28596f9d6bb5046。原正Robin/选高和全腰方程仍须接收。

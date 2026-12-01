@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:34:55 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:35:50 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/0015bba81514bcc5366223016d3ad8ca74ada83f/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至2f7403d5a90febe0b75876afd291245426474270（16:22实际pull）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至5ae8acdeab47d01e07a9fafd72f946c4974eac9d（16:22实际pull）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53至14:50所有失联/满盘/旧GPR停止和原SHA恢复细账保上方不可变H。旧过期GPR没有完整认证，.217843只diagnostic；notes/astra-fa7bea82-physical-stopped-carrier-recovery.md全范围/源/日志继续有效，现沿真实输运估计推进。
 两克隆启用sparse-index以缩小索引；公开pack现持久.git目录并depth512恢复；私仓已换持久shallow/sparse clone（原14:22克隆保math-research-before-shallow-1505），新源Python禁pyc；已公开重复草稿移至workspace/research-drafts-archived保原文，正式proof和代码均在库。工作输入在workspace的waist-input、positive-input、physical-input；代码只在本topic/notes/astra-fa7bea82-{waist,positive,physical}-*，正式结论在results/R*.md；可重算载体均不入库。
@@ -40,6 +40,8 @@ R228–286及全部合同/参数/球、失败/lost/unknown和未付义务保上�
 - R293：新增原输入 2、3、6、7 个有限坐标后，已付高行小计分别小于 0.995170、0.859609、0.659986、0.639119。尚须完整负外域、正侧回馈及增广有限 Schur 方块的真实有符号逆。
 
 - R294：新X=(I−P)A的真X⁺L为四新行，DX=DA−DQ(Q⁺A)，完整混合范数<3.051e−8。32原stable均在补空间；八伴、其他支持与高反馈仍须付全。
+
+- R295：四个新剪切保留实反射两号，可进入后继有向根区间。R288仍使用原R271剪切。真实正混合端条件、选高及负侧匹配仍按各自端口接收。
 
 ## 正在闭合的主线
 
