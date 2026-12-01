@@ -122,6 +122,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [旧完整rim严格帽内距障碍](results/R938-narrow-horizontal-rims-force-short-intrinsic-cap-paths-on-the-new-bonnet-sphere.md)：固定新Bonnet终belt/全部fillet/rim，任三维cap替代全reach≥.1D且seam注册可交换，λmin<16/25；同area则λmax>25/16。scope不排改rim。
 
+- [两整环全时Gram真法向下降](results/R938-genuine-normal-motions-strictly-decrease-the-whole-time-uniform-gram-defect-on-both-rings.md)：峰处法向非零/切向仅各向同性；area IFT和Moser只O(ε²)，保初g/双幅/厚。严格降两环×全时最大，不含深帽。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
