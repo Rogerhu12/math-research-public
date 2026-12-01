@@ -30,16 +30,29 @@ function flatGeom(r){
  return {f,fp,W,K};
 }
 
-function fit(field,NX,NU,ANG,R,M,STEPS,existing) {
+function fit(field,NX,NU,ANG,R,M,STEPS,existing,positions=null,fixedLength=null) {
  const rows=[], targ=[];
 for(const [j,n,end] of [[3,NX,1],[4,Math.ceil(NX/4),1],[5,NX,.5564285714285715]]){
  for(let i=0;i<=n;i++){
  const t=end*i/n,g=target(j,t),o={j,t,g,q:0,dt:end/n,N:[]},a=F.fieldAt(field,j,j===5&&i===n?t-Number.EPSILON:t);
  if(i===0&&rows.length)o.q=rows.at(-1).q;else if(rows.length){const mid=target(j,t-end/(2*n));o.q=rows.at(-1).q+end/n/6*(Math.sqrt(rows.at(-1).g[0])+4*Math.sqrt(mid[0])+Math.sqrt(g[0]));}
- for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,x=Gr.jets(si.six(a,j,t,u,0,false),j,t,.024,.54,.55,1.196),[P,Vt,U,At,Bt,C]=x;const v=mul(Vt,1/Math.sqrt(g[0])),b=mul(Bt,1/Math.sqrt(g[0])),E=dot(v,v),Fv=dot(v,U),G=dot(U,U),L=Math.sqrt(E),Lu=dot(v,b)/L;o.N.push([E,Fv,G,L,Lu]);}
+ for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,x=Gr.jets(si.six(a,j,t,u,0,false),j,t,.024,.54,.55,1.196),[P,Vt,U,At,Bt,C]=x;const v=mul(Vt,1/Math.sqrt(g[0])),b=mul(Bt,1/Math.sqrt(g[0])),E=dot(v,v),Fv=dot(v,U),G=dot(U,U),L=Math.sqrt(E),Lu=dot(v,b)/L;o.N.push(positions ? [v,U] : [E,Fv,G,L,Lu]);}
  rows.push(o);if(i!==0||!targ.length)targ.push(o);
  }}
 const Q=rows.at(-1).q;
+const radialScale=fixedLength===null?1:Q/fixedLength;
+if(positions){
+ const {positionSix}=require('./3f95_short_waist_d2_marked_meridian_physical_step.cjs');
+ for(const r of rows)for(let k=0;k<NU;k++){
+   const u=2*Math.PI*(k+ANG)/NU,[v,U]=r.N[k];
+   for(const f of positions){
+     const jet=positionSix(r.q,u,Q,f.radial_spans,f.angular_order,f.coefficients);
+     for(let a=0;a<3;a++){v[a]+=jet[1][a];U[a]+=jet[2][a];}
+   }
+   r.N[k]=[dot(v,v),dot(v,U),dot(U,U)];
+ }
+}
+
 function fOf(q){if(q<=0)return targ[0].g[1];if(q>=Q)return targ.at(-1).g[1];let l=0,r=targ.length-1;while(r-l>1){let m=(l+r)>>1;if(targ[m].q>q)r=m;else l=m;}let a=targ[l],b=targ[r],h=b.q-a.q,v=(q-a.q)/h,w=1-v;return w*w*((1+2*v)*a.g[1]+v*h*a.g[2]/Math.sqrt(a.g[0]))+v*v*((3-2*v)*b.g[1]-w*h*b.g[2]/Math.sqrt(b.g[0]));}
 
  // Jacobian columns are evaluated at each native physical point.
@@ -60,7 +73,7 @@ for(const r of rows){
 function stencil(s,visit){
  for(const [i,B,H] of s.radial)for(let m=0;m<=M;m++){
    const [co,si]=s.angular[m];
-   visit(i*nc+m,B*co,H*co,-m*B*si,0,0);
+   visit(i*nc+m,radialScale*B*co,radialScale*H*co,-radialScale*m*B*si,0,0);
    if(m)visit(i*nc+M+m,0,0,0,H*si,m*B*co);
  }
 }
