@@ -33,6 +33,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)原P2恰为完整r微分的唯一两端有理原函数E，给与截短Miller的全部高差；r†只保P2，不假保前缀/P3。t=4B(1−B)半域保全增长窗；P2全部权λ_j/λ₀=(-a)_j(-2a)_j/(3g)_j²逐项为单位。完整P3为各g行两支，中央t=1、附加B=1、x^(p+1)和外Frob全保；未据权单位判指定和非零。
+
 [R1624](results/R1624-original-two-cusp-bias-summation-and-Jacobi-rational-solution.md)同一H⁻³三极的普通矩y_i给全段三对角分部，两个负下标补项和两自由槽的三个上漏项全保。真实两尖消元后的原P2残差为(6)，未预判非零。实际Jacobi有理解Z₀满足LZ₀=D⁻¹−K，精确C²补偿及R_c差商把全低窗降为同一简单极和两初值；裸W₀不代wW₀的原母，P3全部约束仍在。
 
 [R1621](results/R1621-original-full-H-inverse-cube-two-sided-Frobenius-and-one-parameter-tail.md)原M=[Hr]≤a的全P3等价R/D在k+2…a槽全零，实际d₂行排χ0。真三极给双侧Frob换位；M=XP(1+λB)/P₀−BJ_-U/2唯一、degU≤2N，两个补项全部原标记零。P3遂等价z_(a−1−i)=z_(a−1)g_i的k槽尾；指定母尾为单位且逆式(10)明确。原P2是同U的(11)，全H⁻³低段经整Y(12)化简单极；仍待原两尖偏置的指定失配。

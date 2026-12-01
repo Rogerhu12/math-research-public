@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **完整P2原函数与半次数两支全标记方程**：[R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)原P2恰为完整r微分的唯一两端有理原函数E，给与截短Miller的全部高差；r†只保P2，不假保前缀/P3。t=4B(1−B)半域保全增长窗；P2全部权λ_j/λ₀=(-a)_j(-2a)_j/(3g)_j²逐项为单位。完整P3为各g行两支，中央t=1、附加B=1、x^(p+1)和外Frob全保；未据权单位判指定和非零。
+
 - **原η在三个实际整Tate系数塔的准确提升深度**：[R1628](results/R1628-original-class-lifting-depth-in-three-integral-Tate-towers.md)同一η在三个已固定标记的整系数塔中最深可升层：原F_*为∞，CM A_*为j*=min_(ℓ∈B)v_p(ℓ+1)，对侧F_*^(−d)在原全部nonsplit ηℓ零时为j*，否则恰1。原tame cocycle两行与v_p(6pmℓ)=1全保；中央Sah/Chebotarev及全位Poitou–Tate付局部充分性。深nonsplit支给固定w_c的p²检测，浅支仍读真实R。仅全H¹可升，不限定新增分歧或Selmer；j*未假1。
 
 - **二维点集聚簇排除原两个独立低除点**：[R1632](results/R1632-original-two-dimensional-point-cluster-height-exclusion.md)实际ℓ位对M²个二维格点取最大角簇，全有序Fourier平方删对角仅损O(Jp²)，得(mℓlogℓ)²≪_{d,D}1+ĥR₁+ĥR₂。故同一有界度域不能有两个独立有界高度除点。R1626固定双盖使P_F及U/2U/3U的四扭两两不同，四个β至多一零；β_F=0迫其余三类非零，β_F=β_U=0整个支已排。n≤ε_d p logp的所有零除点只占一平方类且模挠共一直线。单独β_F零和不同扭角色的有理对偶门仍开。

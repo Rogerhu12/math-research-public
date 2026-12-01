@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：f4523224c1782f3fdcf2b9b2e0e1191dd1a904eb**（2026-12-01 00:06:26 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本ddb7674d0bb617289815b5e86ab535cf925f483c /23:52:06，run46540352667/job142277094352；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：d99de9d6b281146fedf7c672519cbad99aa44a79**（2026-12-01 00:14:15 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本ddb7674d0bb617289815b5e86ab535cf925f483c /23:52:06，run46540352667/job142277094352；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，23:50复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108760835字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
@@ -33,6 +33,8 @@ R1619真实P_U、D_U及δ₂=γ+α保原文；s≥2时loc_pβ_U零恰固定[p+1]
 R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/反范数单位及CT条件均见逐字前态与对应原文；R1613的指定Sel₄像零不代相反提升。四固定M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)原P2恰为完整r微分的唯一两端有理原函数E，给与截短Miller的全部高差；r†只保P2，不假保前缀/P3。t=4B(1−B)半域保全增长窗；P2全部权λ_j/λ₀=(-a)_j(-2a)_j/(3g)_j²逐项为单位。完整P3为各g行两支，中央t=1、附加B=1、x^(p+1)和外Frob全保；未据权单位判指定和非零。
 
 [R1624](results/R1624-original-two-cusp-bias-summation-and-Jacobi-rational-solution.md)同一H⁻³三极的普通矩y_i给全段三对角分部，两个负下标补项和两自由槽的三个上漏项全保。真实两尖消元后的原P2残差为(6)，未预判非零。实际Jacobi有理解Z₀满足LZ₀=D⁻¹−K，精确C²补偿及R_c差商把全低窗降为同一简单极和两初值；裸W₀不代wW₀的原母，P3全部约束仍在。
 
