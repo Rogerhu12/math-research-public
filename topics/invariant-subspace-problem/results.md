@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二固定K全四Hankel子式的唯一1 FIRST输入及完整普通回返** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md)。753行定义绑定517行源码/94行exactJSON；全四先形成并扫描，完整两primitive图四乘子及常数DEN在同120s/1GiB预算，唯一目标1。预写全Sym→八头→X/实际曲线/原mean费用；登记时无数学结果，不预报成员或空性。
+
 - **311整交差平方零且simple交边零的完整节点、Gram单位与两参数相对四维恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md)。完整1269行纯证；实际节点差/Gram、整h1/a0及所有新分母有原ordinary证书。真mean和含全trace费用唯一恢复Y，初始free4保Θ²与两U根；原15/高PN/K/germ及实际M匹配继续。非零纯基必要曲线与Q0/GM/GE保，不称绝对有限或空，0执行。
 
 - **严格总和二八真曲线、Hankel方向及完整十五次头零厚层** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md)。完整1014行纯证，四原曲线与八R普通双向、同QX全13行/26列；四方向3minor全有八头乘子。实际固定K/两primitive图给首一15，F开恢复X/节点/幅度，整头零及任意N厚层/∞保全。仅相对Artin长度≤30N，不称全局单位/有限/空，0数学执行。
