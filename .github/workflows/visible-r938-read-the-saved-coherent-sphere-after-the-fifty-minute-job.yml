@@ -1,0 +1,49 @@
+name: Read the retained R938 coherent sphere
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-r938-read-the-saved-coherent-sphere-after-the-fifty-minute-job.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Print the last flushed state and its own account
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15457663113/zip > original.zip
+          python - <<'PY'
+          import hashlib, json, pathlib, struct, zipfile
+          b = pathlib.Path('original.zip').read_bytes()
+          assert len(b) == 582760
+          assert hashlib.sha256(b).hexdigest() == '479254d1e4b81f8664a0ed78bb5d89f8233fb63d9c5407d202fee8d6408df169'
+          with zipfile.ZipFile('original.zip') as z:
+              members = [n for n in z.namelist() if pathlib.PurePath(n).name == 'state.json']
+              assert len(members) == 1
+              raw = z.read(members[0])
+          d = json.loads(raw)
+          def digest(a):
+              h = hashlib.sha256()
+              for row in a:
+                  for point in row:
+                      h.update(struct.pack('<3d', *point))
+              return h.hexdigest()
+          h = digest(d['node_coefficients'] + d['temporal_bubble_coefficients'])
+          assert h == d['coefficient_sha256']
+          assert sum(d['cost_ns'].values()) == d['total_exclusive_ns']
+          end = digest([d['node_coefficients'][-1]])
+          keys = ('identity','status','cursor','working_retained','trials','coefficient_sha256','total_exclusive_ns','cost_ns')
+          dest = {k:d[k] for k in keys}
+          dest.update(member_sha256=hashlib.sha256(raw).hexdigest(),member_bytes=len(raw),compact_sha256=end,
+              history_entries=len(d['history']),reports=len(d['summaries']),
+              last_observation=[{k:r.get(k) for k in ('tag','cursor','accepted','peak_metric','peak_curvature','peak_ball','exclusive_ns')} for r in d['summaries'][-1:]],
+              checks=[{k:r.get(k) for k in ('stage','endpoint_sha256','both_orientation_specific_endpoint_tests','terminal_diameter_upper','image_lower','reversed_endpoint_registered_ratio_lower','terminal_center')} for r in d['whole_endpoint_checks']],
+              selected_bounds=[{'visit':j,'attempt':i,'row':{k:v.get(k) for k in ('accepted','fraction','direction','taken')},'bounds':{k:v['actual_endpoint_bounds'].get(k) for k in ('endpoint_sha256','both_orientation_specific_endpoint_tests','terminal_diameter_upper','image_lower','terminal_center')}} for j,item in enumerate(d['history']) for i,v in enumerate(item.get('attempts',[])) if v.get('actual_endpoint_bounds')],
+              original_job_final_fee_unknown=True,new_science=0)
+          print('R938_RETAINED_COHERENT_PARTIAL',json.dumps(dest,separators=(',',':')))
+          PY

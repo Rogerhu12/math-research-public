@@ -48,6 +48,8 @@ B1三空间端架三件3e543e83：接稳定真1官档15453543988与大形0接受
 
 螺旋曲时间四件d09da6f0另接同真72/必要138端：原19胞各两个独立内控制与共享端，原全场先按线性子族精确转入，再评四真帧cubic及真多时XYZ。相同六迹/短积分/物理S5钟；Gram真六次Bernstein与实峰4个冻结binary控制的24×4全方向曲率、两序各24次法球，仍不替空间/求积误差。与97纯仿射节点分列，不使用其未返输出，不重做72优化。
 
+[Large material rotations on the complete B sphere and the best single labelled chord](results/R940B11-large-material-rotations-of-the-complete-sphere-and-the-best-single-labelled-chord.md)：B11完整材料球atlas逐肩/盘接口两jet及双极可逆已证；任SO3材料旋动的最佳单弦下界恰等于同p·q两体弦长范围差之半，有限星座必须同一个真实旋转、双方O3共同配准。材料拉回改变g，像/reach单独不变；实际XYZ修正后全g/球重测，不称大标记移动已解完整任务。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

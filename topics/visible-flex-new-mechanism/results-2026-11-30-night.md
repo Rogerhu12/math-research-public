@@ -226,3 +226,5 @@
 - [全阶水平bearing与全宽三次响应](results/R935-a-linear-horizontal-bearing-equation-and-the-cubic-over-all-meridian-widths.md)：正反标全极显式族、精确秩一g余项与纯水平三次恒零；全宽严格符号方法及真实整端D/材料角联合延拓。
 
 - [完整非线性水平实体与真实欧氏余项](results/R935-a-finite-horizontal-bending-and-its-full-euclidean-remainder-on-the-closed-quartic.md)：b#兼容余项、全极隐标、整clock与两jet误差、保原W2去重及真端D/两手幅。
+
+- [Large material rotations on the complete B sphere and the best single labelled chord](results/R940B11-large-material-rotations-of-the-complete-sphere-and-the-best-single-labelled-chord.md)：B11完整材料球atlas逐肩/盘接口两jet及双极可逆已证；任SO3材料旋动的最佳单弦下界恰等于同p·q两体弦长范围差之半，有限星座必须同一个真实旋转、双方O3共同配准。材料拉回改变g，像/reach单独不变；实际XYZ修正后全g/球重测，不称大标记移动已解完整任务。
