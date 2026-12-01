@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，13:54:32重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。13:44:30全账户已知至少67未完jobs（两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，14:09:27重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。13:44:30全账户已知至少67未完jobs（两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-global-polynomial-endpoint-lift-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-least-excess-perfect-residual-pairing-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-global-polynomial-endpoint-lift](results/R1082-the-global-leading-polynomial-and-the-inactive-endpoint-lift.md)：全满方向真Selmer首项=(∏c_i)·总次数≤w的P，至少e^(j−2)(e−w)方向达最小阶。c⁻¹抽取给新sing非零v1的真旧系数z²lift；存在独立同号可lift测试即迫w下降，不限旧反号维数。平衡态测试仍欠。 正文8b7db1ac9a21f9aac2b55478e42c4387cb21ce3f；执行端不可用期间依根8/17以Contents小文本发表。
+[original-least-excess-perfect-residual-pairing](results/R1082-the-least-excess-and-the-perfect-residual-pairing-on-the-original-norm-kernel.md)：完整合法低枝树取最小w_*后，必a=b+1、整个usual ShaA=(O/z)^(D−1)且残余对号配对完美，w_*≥(D−1)/2。此稳定最小态已精确识别但可非零；须额外真实输入破除。 正文455313c33a7a1ad8c04cea3187d1aa9a3a10518e；执行端不可用期间依根8/17以Contents小文本发表。
