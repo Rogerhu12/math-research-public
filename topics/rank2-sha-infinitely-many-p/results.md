@@ -227,3 +227,5 @@
 已证明：真实B′=Res_Cu B新标strict usual群k³⁶，旧B全部restriction核和该strict norm像同为A e0长5；P_N两线同时cap且p阶norm，res Γx/Γy为真p阶辛平面。 [完整证明](results/R1084-true-five-dimensional-norm-and-capitulation-on-the-two-direction-abelian-variety.md)。
 
 已证明：真五标M有negative strict σ∈Sha[p]，corσ=µ_N；qσ覆盖P_N两线，xσ/yσ给正mixed范数。res每非零Γ根及ν均非p可除。 [完整证明](results/R1084-a-strict-order-p-norm-from-the-third-neutral-direction-to-the-original-elliptic-roots.md)。
+
+已证明：同M的旧负strict全restriction核及whole ordinary norm交都恰L=kµ⊕pΓ(维3)，已由p阶strict源实现；whole正ordinary norm交=J⊕D。M有真六维p辛直因子，但ν/真正p²根绝非任何usual norm。 [完整证明](results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)。

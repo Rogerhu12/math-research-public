@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:38:28 UTC，main 01105e8d7a633fb9d70cb85b217795d0665a7930。
-私库：2026-12-01 02:38:33 UTC，main 8cfc3c04679736d004ceb3e3adb3e5737d01ff37。
+公开：2026-12-01 02:38:44 UTC，main fa3e7e0b7e6e7469f54e659b2e2dd59542effd05。
+私库：2026-12-01 02:38:48 UTC，main 2c64d5e7d887c2a10954ad3234ae3c9f4ccbc833。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -37,26 +37,14 @@
 
 [全R严格通常](results/R1084-the-entire-marked-residual-kernel-on-the-neutral-field-is-strict-ordinary.md)给残正6负4；[完整负p²群](results/R1084-the-complete-strict-negative-ordinary-group-on-the-neutral-plane.md) S⁻=k²⊕(Z/p²)²，I⁴杀，pS恰proper共同两线P_N。[原p²辛配对](results/R1084-a-primitive-order-p-squared-elliptic-cassels-tate-plane-from-the-two-strict-roots.md)全S⁻在whole usual负群为非退直和，P_N每非零类不能在同N被p²除。原strict ξ/θ平面、三完整split圈及第一ω₂ moment均真实现，仍未迫基域bad矛盾。
 
-眼前继续核：完整split源多读一位的actual CT、精确两横槽companion、正号所有proper traces和原Γ的odd差；三元第五块的真实同选及res/cor另核。只有同一N的原通常源迫再次整除或基域新独立usual输入才闭合，新增上层finite群不算。奇数深d=3的cyclic核仍正Xi，旧错误符号路线已登记不能重做。
+[精确two-slot θ](results/R1084-a-strict-symplectic-companion-with-exactly-two-horizontal-slots-and-its-entire-long-heegner-label-orbit.md)有Rz长2p−3、顶两Xi；完整split多读一位CT非零仍只得该point高moment。正所有proper profile=c0+τc1；同N真odd差xΓ(v)−yΓ(λv)=res Xi(v)^(2)。[第五块真实regular构造](results/R1084-three-neutral-directions-with-a-regular-quadratic-and-two-regular-cubics.md)及[全usual norm交](results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)已付：旧负交/限制核恰L=kµ+pΓ，旧正交J+D。ν与真正p²根均非任何该M的usual norm，关闭用此第五块再除的路线。三元formal p tors不是全M ordinary；新增上层六维辛因子不闭合主门。只有同N的原通常源迫再除或基域新独立输入才闭合；d=3错误符号路线已登记。
 
 ## 其它未闭门
 
 E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等全保open及逐字旧档；生产门未PASS。第三Jordan层旧猜已撤，Z/p点不能放相对norm核。
 
+[此前完整交接与已推结论](HANDOFF-before-native-exact-usual-norm-intersections-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-已证明：同一完整split圈原Heegner源多读一位，逐branch除实际p横截行后的全读数由真CT强迫非零；carry降次至I^(p−4)，Rb+I^(p−4)Rz含res X2或res Z，尚不判哪一个。 [完整证明](results/R1084-nonzero-divided-complete-split-fiber-reading-of-the-original-heegner-point.md)。
-
-已证明：真θ可选old-strict有限z第三横槽字面零，Rz=k[[x,y]]/(H,I^(p−1))长2p−3；最高I^(p−2)Rz恰res〈X1,X2〉，不含res Z，I³以后全真point。 [完整证明](results/R1084-a-strict-symplectic-companion-with-exactly-two-horizontal-slots-and-its-entire-long-heegner-label-orbit.md)。
-
-已证明：同N六维正strict群的所有proper cyclic traces恰X(c0+τχc1)，τχ遍历k2 norm-one；全共同核为真mixed正两线，其每一真有限代表可取全部coefficient projections字面零。 [完整证明](results/R1084-the-simultaneous-traces-of-all-positive-strict-classes-to-the-proper-neutral-fields.md)。
-
-已证明：在同一原N的usual WC中，规范真weight-four根满足xΓ(v)−yΓ(λv)=res Xi(v)^(2)；全正strict六维由负深1/2的odd differences生成。未给负P_N任何第二除法。 [完整证明](results/R1084-exact-odd-differences-of-the-elliptic-roots-give-the-protected-divisible-classes.md)。
-
-已证明：一次真实第五块选择保原三完整横轨及四support局部脸，使三元Q/T1/T2为(2,3,3)regular；每实际cyclic conductor深仅2或3、whole faithful Sha被p杀。 [完整证明](results/R1084-three-neutral-directions-with-a-regular-quadratic-and-two-regular-cubics.md)。
-
-已证明：三元W真free rank18且m⁶=0；全marked整coker tors=k³⁴，actual cor/res在共同Koszul框为(a,b,pc)/(pa,pb,c)。whole usual负Sha(M)另有p⁴界，两群未混。 [完整证明](results/R1084-integral-transverse-torsion-for-the-three-neutral-directions-and-change-of-plane.md)。
-
-已证明：真实B′=Res_Cu B新标strict usual群k³⁶，旧B全部restriction核和该strict norm像同为A e0长5；P_N两线同时cap且p阶norm，res Γx/Γy为真p阶辛平面。 [完整证明](results/R1084-true-five-dimensional-norm-and-capitulation-on-the-two-direction-abelian-variety.md)。
-
-已证明：真五标M有negative strict σ∈Sha[p]，corσ=µ_N；qσ覆盖P_N两线，xσ/yσ给正mixed范数。res每非零Γ根及ν均非p可除。 [完整证明](results/R1084-a-strict-order-p-norm-from-the-third-neutral-direction-to-the-original-elliptic-roots.md)。
+已证明：同M的旧负strict全restriction核及whole ordinary norm交都恰L=kµ⊕pΓ(维3)，已由p阶strict源实现；whole正ordinary norm交=J⊕D。M有真六维p辛直因子，但ν/真正p²根绝非任何usual norm。 [完整证明](results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)。
