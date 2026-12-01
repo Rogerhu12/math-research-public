@@ -8,6 +8,8 @@
 
 已证明：原 E137 的完整混合函数 K 对所有充分大 p≡3 mod4 满足 [z^p]K≡[z^(2p−1)]K≡0 modp。先前单Fricke、全二步树角、P¹留数和绕行首p商中等价的低阶单位判据，均不能在充分大惰素数给出所需实例；旧文的条件比较公式保留，非零频率问题由此消去，主目标并未完成。证明来自每一极小global列的实际finite local row与完整Coleman Γ作用，见[全低系数消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。新的原整读数是 R_p=[z^(2p)]K2+2Bp[z^p]K；Bp估价−1，必须保Kp/p，bad维至少4迫R_p≡0，rank2下未自动消失。继续原全标记的更高读数及真实双Γ方向，不把辅助单位或抽象det当非零。
 
+已证新的实际原全局类：令D_j=a_(p+jN)、B_j=a_(1+(j+1)N)，R=D_(p+1)−D₁−D_(2p)是usual局部直线的非零坐标；R_X=(D_(p+2)−D₂)/2−B_(p+1)^p+D₁满足ΔγR_X=cγR。原完整椭圆单位g在真实第二分点方向除一次变量所得κ_X确属原usual Selmer，R_X(g)正是其局部Kummer坐标；非零则整个usual维为2，原Sha[p∞]=0。[全整系数与全局条件证明](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)。当前必须证明这个同一原类在无穷p的实际非零，不能用另选局部单位或另选点替代。
+
 ## 一、E137：固定 K 上原完整二阶矩
 
 固定 $E_{137}:y^2=x^3-137^2x$ 的秩至少二已证。D4 路线的研究素数满足原 N1，特别 $p\equiv627\bmod137^e$，所以 $(137/p)=-1$；下节 proper 路线要求 $(137/p)=+1$，两条不相交，不能混用。
@@ -126,3 +128,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：保持已供应的同一短惯性t不变，借全部最浅正则父点的真有限张成选择J使u(t)、Z(t)同时非零。其首惯性导出v_t为非零正号通常严格类、B_J(v_t,Z)非零。对同一全部137标与双32旗的整点Y，原Hall分解和实际增广格给res_J v_t=κ_zC(Σ binom(−i,r−1)s^iY)，以及δ_J(v_t)在固定C_t上由实际A_J点表示；两向共用同一Y和同一类。坏素假设经原完整Kolyvagin消失真正给短Hall的z_C整除，再显式扣除整迹项使第一点同时具两条零范数。未借增强精度更换原短t。 [完整证明](results/R1082-the-specified-short-inert-circle-and-a-least-depth-regular-circle-give-two-integral-point-readings-of-the-same-derivative.md)。
 
 已证明：原完整超奇异Coleman两分支的每个系数及未变形临界值均满足v_p a_(i+sN)、v_p h_(i+sN)≥d_p−s（i=1,p）。Γ−1的整上三角作用提高混合估价一格，原global有限首行补齐缺因子，真LT对数与逆代换保此估价。前p项的指数母函数确由第二分点群的c、c^p两个真实加性角色给出；在同一完整Galois复形加真局部行，其首可存项是残核到余核的一阶Bockstein行列式。未证明该原行列式的非零频率。 [完整证明](results/R1082-integral-weights-and-the-two-additive-characters-of-the-second-gaussian-division-field.md)。
+
+已证明：在原第二分点方向上，实际LT形式群到(p+2)圈给R=D_(p+1)−D₁−D_(2p)的Γ不变性；用真norm coherent多项式单位及互异q-Frobenius指数轨证明(D₀,R)是完整剩余局部对偶基，R在usual Kummer直线上为同构。R_X=(D_(p+2)−D₂)/2−B_(p+1)^p+D₁满足ΔγR_X=cγR。原完整g的极小global向量确可除第一次变形变量，所得κ_X的所有usual局部条件均成立，R_X(g)就是其local Kummer坐标；非零即d_p=2、原整个Sha(E137/Q)[p∞]=0。仍须证明无穷p上原g的该读数非零。 [完整证明](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)。
