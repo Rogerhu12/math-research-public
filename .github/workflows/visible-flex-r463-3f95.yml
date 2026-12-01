@@ -1,0 +1,30 @@
+name: Visible flex R463 actual physical refinements 3f95
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-flex-r463-3f95.yml'
+      - 'topics/visible-flexible-closed-surface/ci-requests/r463-3f95-20261201.json'
+permissions:
+  contents: write
+concurrency:
+  group: visible-flex-r463-3f95
+  cancel-in-progress: false
+jobs:
+  actual-refinement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Run real positions, independent observations and periodic dual pulls
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --retry 3 --retry-delay 2 \
+            "https://raw.githubusercontent.com/Rogerhu12/math-research-public/${GITHUB_SHA}/topics/visible-flexible-closed-surface/scripts/3f95_root_r463_hosted_job.py" \
+            -o "$RUNNER_TEMP/3f95-r463-hosted-job.py"
+          python -u "$RUNNER_TEMP/3f95-r463-hosted-job.py"
