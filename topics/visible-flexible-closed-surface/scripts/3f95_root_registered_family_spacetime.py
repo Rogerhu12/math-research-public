@@ -170,9 +170,13 @@ def main():
            independent_time_coefficients=True, whole_continuous_proof=False)
     if args.physical_fixture:
         space = R.Space(args.reference, args.parent, 12, 3, 2)
+        goals = argparse.ArgumentParser(add_help=False)
         for key, value in (('material_floor', .1851), ('material_headroom', .00003),
                            ('diameter_search', 3.70), ('curvature_search', 2.701),
                            ('offset_search', 1.8)):
+            goals.add_argument('--'+key.replace('_','-'), type=float, default=value)
+        selected_goals, _ = goals.parse_known_args(sys.argv[1:])
+        for key, value in vars(selected_goals).items():
             setattr(space, key, value)
         rng = np.random.default_rng(1201260419)
         coefficients = rng.normal(size=space.shape)*1e-6
@@ -180,7 +184,7 @@ def main():
         R.emit('actual-registered-family-zero-complete-fixture',
                observation=grid.evaluate(np.zeros(space.shape)),
                parent=physical.physical, whole_continuous_proof=False)
-        contacts = C.Contacts([grid], coefficients, 2.695)
+        contacts = C.Contacts([grid], coefficients, space.curvature_search-.006)
         errors = []
         for chart in range(6):
             available = [i for i, label in enumerate(grid.labels) if label[0] == chart]
