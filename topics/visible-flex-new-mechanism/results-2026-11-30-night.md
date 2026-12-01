@@ -127,3 +127,5 @@
 - [螺旋实际81次更新及两个间时峰](notes/2026-12-01-r938-eighty-one-helical-updates-and-two-interior-time-maxima.md)：真实完整端场续两个邻节点和开时胞的共同位置解。
 
 - [四个奇异标点的严格像不全等判据](results/R940B-an-infinitesimal-marked-tetrahedron-for-strict-image-noncongruence.md)：首几何参数的实际四面体导数足以判某小正时δE>0，保全域嵌入前提。
+
+- [闭端经线与原冻结边系数](results/R935-endpoint-closed-space-meridians-and-the-actual-frozen-rim-coefficients.md)：保真66完整场，以同一三维位置射击完整经线，端系数诊断不冒全域排除。

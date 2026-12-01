@@ -1,0 +1,236 @@
+{
+  "identity": "R935-H47-whole-meridian-shooting-and-true-frozen-edge-on-H42-66",
+  "parent_run": 46544761452,
+  "parent_head": "7c026e73a088292593c680d7a32498aa59b45b2e",
+  "training": [
+    [
+      20,
+      37,
+      0.218
+    ],
+    [
+      27,
+      45,
+      0.587
+    ]
+  ],
+  "validation": [
+    55,
+    85,
+    0.689
+  ],
+  "phases": [
+    0.25,
+    0.5,
+    0.755,
+    1,
+    1.37,
+    1.73
+  ],
+  "validation_phases": [
+    0.103,
+    0.27,
+    0.437,
+    0.55,
+    0.732,
+    0.91,
+    1,
+    1.136,
+    1.36,
+    1.55,
+    1.8,
+    1.957
+  ],
+  "rows": 16,
+  "chord_nodes": 376,
+  "chord_rows": 19,
+  "desired_eta": 0.000001,
+  "registration_rounds": 19,
+  "pose_trust": [
+    0.085,
+    0.115,
+    0.115,
+    0.125
+  ],
+  "spatial_trust": 0.105,
+  "pose_ranges": [
+    [
+      0.85,
+      1.568
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      1.1,
+      2.5
+    ]
+  ],
+  "step_one_norm": 22,
+  "ridge": 0.14,
+  "steps": [
+    1,
+    0.64,
+    0.32,
+    0.14,
+    0.065,
+    0.023,
+    0.007
+  ],
+  "frozen_target": "f2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1",
+  "length_measure_radii": 77,
+  "length_grids": [
+    [
+      645,
+      0.217
+    ],
+    [
+      1151,
+      0.589
+    ]
+  ],
+  "iterations": 26,
+  "seconds": 3370,
+  "reserve": 140,
+  "objectives": [
+    [
+      2.2,
+      1.8,
+      3.2,
+      3,
+      1.5,
+      1.65
+    ],
+    [
+      1.6,
+      2.2,
+      2.8,
+      3,
+      1.4,
+      1.7
+    ],
+    [
+      3.2,
+      2,
+      3.8,
+      3,
+      2.2,
+      1.2
+    ]
+  ],
+  "primitive_radii": 91,
+  "primitive_angles": 145,
+  "primitive_width": 0.125,
+  "primitive_modes": [
+    [
+      5,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      9,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      14,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      9,
+      0.74,
+      1.22,
+      1.1,
+      0.18
+    ],
+    [
+      6,
+      1.12,
+      0.78,
+      1.2,
+      -0.22
+    ],
+    [
+      11,
+      0.9,
+      0.95,
+      1.28,
+      0.33
+    ],
+    [
+      12,
+      1.18,
+      1.05,
+      0.79,
+      -0.12
+    ]
+  ],
+  "primitive_trust": 0.49,
+  "graph_counts": [
+    49,
+    310,
+    113,
+    91
+  ],
+  "graph_edge_fraction": 0.84,
+  "graph_rows": 7,
+  "graph_phase_stride": 3,
+  "radial_samples": 513,
+  "shoot_radii": 81,
+  "shoot_angles": 83,
+  "shoot_collar": 0.045,
+  "shoot_ridge": 0.00001,
+  "shoot_iterations": 12,
+  "shoot_modes": [
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0.55,
+      1,
+      0.5,
+      0
+    ],
+    [
+      -0.55,
+      1,
+      0.5,
+      0
+    ],
+    [
+      0.9,
+      0,
+      1,
+      0.4
+    ],
+    [
+      -0.9,
+      0,
+      1,
+      0.4
+    ],
+    [
+      0.75,
+      2,
+      1.5,
+      0.55
+    ]
+  ],
+  "shoot_trust": 0.38,
+  "temporary_metric_room": 0.11
+}

@@ -121,6 +121,8 @@ C Hermite新增完整两端材矩结果：任所选有限jet核上两真实时�
 
 [B四奇异标点判严格像不全等](results/R940B-an-infinitesimal-marked-tetrahedron-for-strict-image-noncongruence.md)：初始全部非Lipschitz II点在三共面阈圈；若四真标在首几何参数s的一阶有向四面体导数非零，连续保各点奇异即可在小正时排任O3像等。s=σ/J而物理端flat钟时间导零；旧正框的一阶仿射项由平面cofactor消掉，新能量项只取真实首生成元。需原全局嵌入/初奇异集前提，有向区间过零则未定，不授定量像幅或g/reach。
 
+[真实66后的端闭空间经线](results/R935-endpoint-closed-space-meridians-and-the-actual-frozen-rim-coefficients.md)：六源mapc0af7f4a保全部旧q/正钟/存纬表/径积分值，以真实T、径向余方向及其法向拟目标V，每个旧角三参数降端差，再对同一真径积分余项作端flat校正，全部来自一个C²位移。旧三Gram/曲率/两序球/材弦/径路径同测。原BPoly第三差与所有角alias有向读；若匹配的真实平面接口成立才可应用R911，当前有限存表的二jet差单列，未排原g。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

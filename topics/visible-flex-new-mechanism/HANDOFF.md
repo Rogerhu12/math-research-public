@@ -19,9 +19,11 @@
 
 D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反射、固定真实标签、沿像滑动计入。须δmat≥.3D、单独未标记整像δE>0、全时reach≥.1D；达标继续.5D及三个最大比例。旧H/diamH/δhold已删除，旧宏值不能改名δmat。有限样本不是连续上界，幅扣位置误差；时间/输入失败不停止。
 
-## R935：旧材料与真闭纬66+1
+## R935：同f2ee真66+1后的闭端经线
 
-800b/2192937a/2b9680a、H41g0643708a与H38真46各实态/费/限定排除沿open、notes及索引，不并下支。[H42真30](computations/r935-h42-thirty-spatial-updates-on-the-retained-tangent-integrated-annulus-20261201.md)run46544761452/档15439689792/2596164937199ns；H39同f2ee36空间+1钟接30为66+1。独η.976229/κτ5.471033/球−.330957，真纬长平方亏−.757487，共享弦债1.108438。原径差7.63975对条件路径上4.32954非有向积分，仍未成。H40有限双环无反转不排原g。
+各旧材料/分支与限定排除沿open/notes，H38真46与H39本支不合计。[H42真30](computations/r935-h42-thirty-spatial-updates-on-the-retained-tangent-integrated-annulus-20261201.md)run46544761452/档15439689792/2596164937199ns，36+30空间及1钟；独η.976229/κτ5.471033/球−.330957，真纬长仍亏。
+
+H47六源mapc0af7f4a直接全部真66与保存径表，每材角三向端闭合射线积分为同一C²位置；全三Gram/双球/原径路续。原冻结BPoly端三阶及所有Fourier alias有向读，真实接口二jet差另列，不据有限系数冒R911或1e−6排除。
 
 ## R935 H43真34、H44完整周期位置
 
@@ -69,9 +71,7 @@ C强场run46543301636保原g，以原g/圆图双强连接及完整二次J、六�
 
 四源map60558e35保真81全q，六个degree6 Bernstein中央控制初始化邻端平均，逐时全体与原相同；两端/开区间联合三Gram/Frenet/两自由帽/双序球，真实邻区间与19独相验。修复帽局部变量覆盖全局RHS，未跑错版。
 
-[闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)Xs=vT±HB、周期CK给正宽全角精确g非平面环带及双号.094点法球，非整壳reach。全径/帽/跨远片仍开；全纬平面或plateau保单一Euclidean螺运动皆刚性，真径向非平面XYZ仍可。两原g若Y*g≥.98g、真reach≥.1D0且任真弦缩≥.58，则独立δE强>.003/螺旋>.0001；现有限体未达前提。正K帽相对框：强g四真球角<.009/.103，两原轴tip跨真零K带<.0021；各帽刚姿自由，近g须真连接，不微分C0。
-
-[全自由帽下两旧弦](results/R938-free-closed-geodesic-latitudes-separate-the-two-mobile-strong-tips.md)：exact强g+规定reach以Fenchel闭纬/负K预算定四角法向、整帽平均给轴弦>.509/四分之一弦>.344；两原弦收缩半差<.2964<.3D0，伸长也不足。只排这两见证，不排整体材幅或1e−6近g；后继改全材料双手性配准下界，允许旧两弦回长。
+R938完整理论见open/结果索引：闭测地纬圈给正宽全角局部exactg，不授整壳；全叶共面/单一screw类已排。真四角框<.009/.103、轴tip<.0021；全部帽自由仍轴弦>.509/quarter>.344，只排两个旧材幅见证，未排全幅或1e−6近g。两原g在完整h≥.98g/reach与任弦缩≥.58下，强δE>.003/螺旋>.0001；当前未通过全部前提。有限C0误差不授真连接界。
 
 ## 持续工作
 
