@@ -94,6 +94,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 真17后的两向材料图](scripts/r938_two_dimensional_registered_material_charts_and_both_tangent_jets_of_the_actual_strong_sphere.py)：只取46639913812的真aaea1825…父；盒内秩一图的导数下界由min f′=−16/27给−1<α<27/16，依次处理真Gram两本征向，所有锁定两手性权点固定。它保完整像与两端幅证；另交替真XYZ改变几何，所有六迹/短弦重算。35个过渡点及两独格只是有限读数，全厚度/全g仍开。
 
+- [R938 双动端点混合体积](results/R938-a-mixed-volume-test-for-two-complete-images-with-simultaneous-endpoint-motion.md)：闭面全像凸包的真体积下vA与全末像支持上Hf给δE≥[3VK^(2/3)vA^(1/3)−ΣHf]₊/Σ|af|，包括两手性和任意平移。顶点有向盒的内缩体积及完整normal-chain外包可组成对两端实际位置共同凸的有限提案；尚无这条体积差的实际合格父，下一真cubic返回再用。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

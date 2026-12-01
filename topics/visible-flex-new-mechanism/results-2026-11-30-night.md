@@ -468,3 +468,5 @@
 - R938 [全域驻定的弥散应力](results/R938-a-spatially-diffuse-stress-is-necessary-for-stationarity-of-the-full-marked-gram-error.md)：可数活跃材料集给严格整域下降；有限网极值不能替代假设。
 
 - R940C [保纬公共Gauss图的全局刚性](results/R940C-one-normal-sphere-map-at-several-material-inverse-images.md#a-single-normal-sphere-map-preserving-a-family-of-parallels-is-rigid-on-every-closed-embedded-input)：支持点trace与两pole排除单一保纬子类。
+
+- R938 [双动全像的混合体积距离证](results/R938-a-mixed-volume-test-for-two-complete-images-with-simultaneous-endpoint-motion.md)：真内体积与全外支持给O(3)不变严格下界，并兼容两端实际移动。
