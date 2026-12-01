@@ -180,3 +180,5 @@
   另以完整方向宽度网给终全径上界，无需统一球心。
 
 - [R940C：真三标与有限内禀等距群](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：精确同g连续族的正材料位移必使某时整像不全等；未给近似阈值。
+
+- [R940C：厚的近等距全路径有统一正像差](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：固定有限内禀群，存在η*与正c；未求其数值，不能直接升级1e−6。
