@@ -247,3 +247,12 @@ open容量维护仅逐字移存旧闭截面/首双谐/材钟等登记，原限�
 源49211将L SPD、尺度和可逆cutoff共形/六剪切作真实位置复合，S5节点插值保空间/时间C²；可变cut半径的全域Lipschitz经rΦ(Lx/r)比例消去，d2719再全材区间包两相并对两O3重配准。初D按自身原D×对称L行范数×全共形剪切Lipschitz与完整支持上界取小；不使用sampleD授半径。
 
 实际父分别run46664442486/job142702411392，官15500833493/SHA2159e641…、真5/13169949713ns；与job142702411375，官15500548007/SHA13164790…、真11/91477687123ns。六文件的cfg/WF全部读，分别恢复original/centered/ambient完整三官档，原cost和q在自己的g下继续。工作7×19/11×27、held27×63及12loads，3节点/3sweeps/12双符剪切、4000秒含440秒终包；未授整材/全时证明，whole_path_qualification=false。
+
+
+## 2026-12-01 — 两端均变形的三圈整像判别与全角覆盖
+
+<!-- reviewed-publication-key: r940c-the-six-full-circle-distances-of-three-moving-singular-rims -->
+
+根全读原53158后发现最后K的bφ_u项漏一λ：真实b=2λh/(1+λ²h²)、φ_u=2πh/I1，故需4πλ/I1而非4πλ²/I1。finite代理明确核原UnitSpeedBend并同步纸1721d0a9283028f49048cdf04498f8d0c3940eda、核8a09f5007423ed44cff3dc918e9421d9be135876；根逐字diff确认纸只改该项，并完整审修后核。疑点版本未入main。
+
+det(B[e1,e2]+DW,Be3)=detB det(I2+Ph B^-1 DW)给奇异法向系数非零；C²,¹余项保三阈值j/8，刚体包括反射逐圈保，不要求两端仍圆或逐角标匹配。角胞二阶弦误差l²M/8加有限顶点最大距给整圈上下界；任一不相交区间排精确刚体，compact O3/有界平移再给最小Hausdorff距离严格正（未给其数值）。核把两相位/全部60标量×XYZ以及sag梯度一起入实体，浮读的 directed_roundoff_verified/global_embedding_verified 明确false；正命名/全嵌入仍须真包。
