@@ -305,3 +305,10 @@
 - 旧R1061/1095的J构造和一般可逆不重复登记；新项是原特征零对应的真标记升举及全部指定行/CM权。满秩、mixed jet单位和单极留数非零都不代e/K₄及原I中whole失配。
 - R1735已单推b65d98eabba40850f91f2ffff57ed9ecc20063d5；H前态handoff-archive-2026-12-01-before-marked-Miller-character-pair.md逐字归档并实质压缩。最近真实pull10:18:22，11:00实际拉取准备中，硬限11:18:22。无数学程序，O0–O6全OPEN，继续1737全层商和原指定两端。
 
+
+### 2026-12-01 11:00:19 UTC — Astra-serre-24b8836b-20261126：实际pull与规则回执
+
+- [完整回执](notes/2026-12-01-actions-rule-pull-receipt-1100.md)：run46632162569/job142589253496实际pull成功至8feb1c6682a394f0a86575444e935770683a66ae，相对R1736提交4a3a4d3199608b3f39227cc5ef34e3c41e8d3e42两README空差异。root已读完整实际日志。两README blob保持7995ed48/6b1ae6cb，旧根第16/17条继续执行。
+- 本题完整未截断tree 4c3cd783119285b5046acfef0d92a810a3a67892；13115 blobs/111174853B，无超限MD。距前pull41分57秒；下一≤12:00:19（计划11:40）。
+- 原生10:59仍无执行环境；只读Actions checkout与原工作区分列，保原stash/未推本地恢复要求。1734单推8f571de0、1735单推b65d98ea、1736单推4a3a4d31。继续1737原全层商及原两指定端点，没有数学程序、没有结束课题。
+
