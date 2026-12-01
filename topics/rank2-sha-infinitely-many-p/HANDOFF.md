@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-full-two-step-tree-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fricke-fixed-path-angular-return-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-mixed-full-two-step-tree](results/R1082-the-entire-mixed-weight-symbol-on-the-actual-two-step-isogeny-tree.md)：原高权完整residual symbol已回原E137真二层同源树：全部首旗/次旗矩＋显式Q_P核和±½根项；136归一unit，原Cp整读数全保。该全数列∞非零仍待。 正文1180950cbd384c4b26349134c858198f771bdb5b；执行端不可用期间依根8/17以Contents小文本发表。
+[original-fricke-fixed-path-angular-return](results/R1082-one-fricke-return-at-level-32-and-the-complete-rational-angular-kernel-for-the-137-winding.md)：原136 winding经单个真w32回固定X032标量Manin关系；首p商的全二层树角变显式Cauchy/log-Jacobian核，保0、−a/b、∞三旗与根项。全原角和∞unit未证。 正文9a2901f71c7e19525d5e60a3491efb1d973bc074；执行端不可用期间依根8/17以Contents小文本发表。
