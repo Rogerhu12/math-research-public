@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原相邻Robert槽、W类群与最浅Tate剩余**：[R1788](results/R1788-original-adjacent-Robert-trace-coefficients-and-actual-Tate-Artin-support.md)对原bad Gaussian/hex同一Robert横迹读相邻槽Y_D=X_{d−p−1}。Y_D非零以W型真单位、单辅助素杀Cl^W，并由同一Honda/AH本位Artin排M<s；整j全层同源。M<s须两原槽皆零，未称独立；M=s=ν时真最浅Tate位有权剩余和等于非零本位值，至少一处非p次剩余。指数三/多p位/含p范数及原标记全保，双零和一般分母支仍开。
+
 - **原完整even商的Abel泛单位与七同源固定带分离**：[R1787](results/R1787-original-full-even-Abel-multipliers-and-seven-isogeny-separation.md)以原(eη√s)^p·H_j尖式及固定有效T₇，O_{7^r}唯一上升链的不同半整数极证明固定最高带全部有限迭代独立。任意固定小维Hecke不变pure空间无固定次数Abel轮廓；R1699真奇槽全整左逆给整个R的Γ±转置，两首层系数生成单位理想（不称线性张满），故各在κ(y)可逆。原共同根在完整I/pI迫实际乘法rank≤d±，全G★/共同δ在I/p²I给U₊y_P−U₋x₀及双层Smith必要条件；inactive/整粘合/正p补全保，泛单位仍不排指定根。
 
 - **原P¹全部定长jets和真实G★上尾的独立指定**：[R1786](results/R1786-original-projective-Abel-jets-and-independent-complete-upper-tail.md)原负period核对任意固定长P¹除子（含0/∞/重根）及同一Abel积分U_a联合满射，充分大界仅依D、点可随p变。递推加积分后用非代数Gauss/有限齐次Hankel证书和Cauchy余支完整证明。r_M=n,d₊2原共根y₀支的真pure whole等于ker(L,H_y₀)，杀D后仍能全定有限jets及U。原1642/1683字面尺度给G★high=−K◇·3^{2k+1}A₁²w₀^{2k}U/4单位；全Ny成立迫其余真项在该核上补偿，不宣补偿不可能，正p补与I内总/p保留。

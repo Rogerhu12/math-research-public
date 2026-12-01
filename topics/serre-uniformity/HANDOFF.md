@@ -4,15 +4,17 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：09fe9ecf9d13ebf01f4d9d9d2b4c531705ca7f9e**（2026-12-01 19:53:54 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：0e99b55f0a13bc3053a6eab6d04e441f4b9ebcdc**（2026-12-01 19:57:22 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
-最近真实pull **19:25:40至6fd6ddab74634f869e31a1c37b350f49edac4e0f**；主46725359869/job142921685704及备用46725359724/job142921685964（19:25:33）完整日志分别读，两README相对bc4d7593空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-1925.md)。13272blobs/113467207B无超限MD；下次实际≤20:25:40；19:55双工作流请求 Astra-serre-24b8836b-20261126-202612011955 已写，待实际pull日志，不把请求当完成。
+最近真实pull **19:25:40至6fd6ddab74634f869e31a1c37b350f49edac4e0f**；主46725359869/job142921685704及备用46725359724/job142921685964（19:25:33）完整日志分别读，两README相对bc4d7593空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-1925.md)。13272blobs/113467207B无超限MD；下次实际≤20:25:40；19:53:46双工作流请求 Astra-serre-24b8836b-20261126-202612011955 已写，待实际pull日志，不把请求当完成。
 
 原生16:40 partial clone后失联，17:44恢复中executor再次变更；[记录](notes/2026-12-01-native-recovery-interruption-1744.md)。19:17只读pwd仍无可用环境，旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-rule-pull-1955.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-adjacent-robert-coefficient.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局CM输入、最高标记与本轮伴随结论
+
+[R1788](results/R1788-original-adjacent-Robert-trace-coefficients-and-actual-Tate-Artin-support.md)对原bad Gaussian/hex同一Robert横迹读相邻槽Y_D=X_{d−p−1}。Y_D非零以W型真单位、单辅助素杀Cl^W，并由同一Honda/AH本位Artin排M<s；整j全层同源。M<s须两原槽皆零，未称独立；M=s=ν时真最浅Tate位有权剩余和等于非零本位值，至少一处非p次剩余。指数三/多p位/含p范数及原标记全保，双零和一般分母支仍开。
 
 R1765–67仅固定九CM/二扭原η与指定最高mark；四大域全层仅(163,181)，整j小导子界补齐，不冒变化四/六扭。R21只列定mark，非整s1/高类数/本原轨等原量词保前态全文。
 
@@ -56,9 +58,8 @@ R1786原负period核对任意固定长P¹ jets（含两端/重根）及Abel积�
 
 ## O0/O2/O6：三标记与原Gaussian低母
 
-1756原κ0，D₁=δG_(p−5)、D₂=δG_(p−9)、S₄=(δ³G_(p−9)−25aD₂/3)/126及三高槽已付。双Bernoulli零/D₁非零排非中心；D₁0,D₂非零留真T*=−9(S₄/D₂)^p/(2β²)，两quartic支覆盖Fp。D₁D₂0仍看S₄，三者零与CM深盘全保。
+1756/60/61的Gaussian三原高槽、K₂/K₈及低母重数5/7与7/9/11保原文/逐字前态；D₁/D₂/S₄和中心深盘全零支未排，不从最高导数非零推低根。1751的j0非中心只在p≡5mod6已排，其余p/中心/一般SS仍开。
 
-1760真χ−2 CM常数和K₂/Ribet迫δ³G_(p−5)=13aD₁/3，D₁0时重数5/7；1761真χ−4常数和已刊K₈迫δ⁵g−70aδ³g/3+607a²δg/3，D₂=S₄0时重数7/9/11。不由非零最高导数排低根。1751 j0非中心在p≡5mod6已排，其余p/中心/一般SS仍开。
 
 1750对全部非CM的真实Honda给ιg=1/3且ιg|ιloc、G=π_n⁻¹Γ_n；ν由原v_pj/3或v_p(j−1728)/2。1740实际最大未歧全p裂商W_b，b=min(n,ν−n,min_Tate(tq−n))；b0平凡，非整j必须S/虚单位、未必主除子。1737经典输入已撤BFL/Furio依赖；1729同一a_q/p^n与q<p²/4原窗口非零、1735真实单位深度仍开，密度不代窗口。
 
@@ -75,7 +76,7 @@ global1779原Gaussian D的三二商/Hasse商及Ramanujan流仍未付单位；不
 
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
-1788/89原稿root核推中；1790分配O2原浅Tate射线各层支撑下界；O1继续指定根/原球形周期，global1779继续D。
+1788已登记；1789/90原稿root核推中。O1继续指定根/原球形周期，global1779继续D。
 
 1712 BSD1未付、16/7窗条件性；旧JKP/Zhang立方排支及反扭秩零撤回，非整EDS不套B₁1，Euler/Bernoulli/调节子/Wieferich零支、h3/h4及p1019/K₂/K₈/3511/1093量词全部保留。O0–O6全OPEN，继续原未付方向。
 
