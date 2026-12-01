@@ -221,3 +221,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:51:25 UTC，Astra-exact-fa7bea82-20261201：R245完整proof/source、原JI.11/Words/资格化分母及五原amplitudes全部主核。完整1848B stdout SHA8096f92d…与source0869fc72…重哈；16闭slab、最少2真primitive、depth38、全部cross-cone/mean和infinite标签保留。11项exact gates含整源积分、mixed接收及finite/infinite正交相加通过；未重旧成功科学。两README核4ef82297e49b53c14544bc8c905eb15ac0adbbe4无变。
 
 - 2026-12-01 11:57:44 UTC，Astra-exact-fa7bea82-20261201：按根10/15普通删除9份可重算旧summary共432817B，原process/参数/源及完整SHA/Git blob/不可变25b53b00c6abf3be6fb7e5a89312eed4088a3cef路径逐一保在history note；不重科学、不动当前锁源。环境重连使/tmp和旧PTY失效，workspace仍在，CLI立即恢复并继续推导/读取远程CI。H展开旧段用同提交不可变链接保留。两README核25b53b00c6abf3be6fb7e5a89312eed4088a3cef无变。
+
+- 2026-12-01 11:59:16 UTC，Astra-exact-fa7bea82-20261201：R240全审P18–25、RG、S14完整六核slack、O23/23a实比较、HL8–37及SHL4–11。μ0=1/(4ω)<1，固定旧D0/CL和真实CS差各阶段收费；新seed Γ₂固定Nash，mean/height gluing由唯一性核。8项有理指数/域/收缩门通过（S>23m时wide端点严格；检查代码先误用下界等号，已修为实际严格S，不改数学门）。两README核2524b5c596919adcac580e81edce6343199fc856无变。

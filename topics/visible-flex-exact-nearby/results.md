@@ -396,3 +396,5 @@
 - [R239：全支撑外域首校正的真实成对方程](results/R239-paired-physical-first-correction-equations-on-the-support-exterior.md)：regular moment消去leading显式负幂，完整wave四项transport先符号抵消；原非零λ与两参考/两符号保留。旧whole-source在新receiver仅给natural宽界3,781,691,000，尚非小性。
 
 - [R245：根附近完整无穷非局部首物理行](results/R245-complete-infinite-nonlocal-first-physical-row-on-the-root-collar.md)：两真J、五内部mean及双参考列通过频率锥和64次真实circle导数全付；合原finite/local后整ordinary collar raw<.064190005188/right<.005269734601。
+
+- [R240：由完整物理端曲率选择实际split far端](results/R240-actual-split-far-selection-from-the-full-terminal-curvature.md)：独立P的新94步/seed Γ₂/实际Nash与R236内截面闭合全长返回，far H23 L2列≤2^-31223222；完整mean/选metric保留，正侧Robin及其他世界口仍须同解。
