@@ -457,3 +457,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原inertℓ四元theta局部φ=1_{a=0,b≠0}Z^{d(b)/2}；全部ℓ²+1真SL2框给全R和hN或ℓZ^{-d/2}+Z^{d/2}。mod(p^a,X²)恰为2(φZ−φ1)。完整circle incidence残kernel仅constant，U平均证首digit脱旧像；非平凡角Smith有ℓ²单位项及恰一ζ−1。保原137/2/p标；无global非零推断。 [完整证明](../results/R1082-the-first-angular-coefficient-on-the-full-hermitian-line-circle-incidence-module.md)。
 
 已证明：原split Shimizu row→column经gᵗ=det(g)Jg⁻¹J⁻¹，双腿同时J；真w′全降边L_{−1/u}与horizontal e′正确。Tℓfκ=0，两个输出bare分别λℓ AℓAmax+S A1Amax、AℓAmax−λℓS A1Amax/ℓ；完整ℓ−1质量消，S=hN两jet零。Τ明确定义toric-output，全球Shimizu及Pet norm未偷设单位。 [完整证明](../results/R1082-the-split-regular-prime-in-the-linear-maximal-reference-comparison.md)。
+
+已证明：完整newspace kernel Jn双q系数为整Tr(TnTuTv)，真new trace=32−2·16+8；Sturm矩形4κ与整数Gram给原fκ⊗fκ的固定D。p-depletion到32p²可仅用p′同源，1/n求和保全部非循环子群及原微分；双有理核只在8 cusps有界极。全137/Hall/digit逐项p整，D估价保留。 [完整证明](../results/R1082-an-integral-hecke-trace-kernel-for-the-complete-genus-weighted-cm-pair-at-level-32.md)。
