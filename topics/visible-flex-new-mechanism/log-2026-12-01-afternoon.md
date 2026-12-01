@@ -38,3 +38,12 @@ cc60f248cda1913b76789ec677a509b39b266483新节root全文手核：逐时扣同一
 e61bda04ec0c049cb6ad07d1b6381a8a785dd473仅追加§5，8ba7前缀逐字保。root核k²全域min .75，唯一内部max z=−1/3；h=ℓ²+k²t²。普通surds多项式种V/W同长正交只解首留数平方，实际沿纬下一条件为−e²z²(1−z²)²，binary实际系数仍单量。新的非截断kX字段把Y写为确切纬刚转cos=(ℓ²−k²t²)/h、sin=2εktℓ/h，因此固定纬G全时精确、同一pole的值/纬导落固定null线；E/F加项明确保留，非整g证明。
 
 新字典直接包含kXi/k²Xi和其同位置两导，区间取k²端值及−1/3最大后乘原严格X整纬包。所有字段和实际首二阶都可在主支继续变化；纯纬刚转不是连续柔性的完成证，宏幅/厚/整g仍开放。
+
+
+## 2026-12-01 — 八有理控制192次真实尝试后零新保留
+
+<!-- reviewed-publication-key: r938-zero-accepted-rational-updates-after-one-hundred-ninety-two-real-trials -->
+
+a107d9c1c2ee2d2e0837d35e36f52e9fc88b22dd全文与原job142702947738完整log核。main4e284184f9d19f14e0f2963dc8994c66cf570863/run46664591549于14:25:04终算，官15498056032/513295B/SHAab2573fac7b671b7dd8573a7b97cc550e44c12bfd776194d8a755d1bd39d7113。q SHA0dcf580f5f74465642419ae9f8c56ea2cb4116d8d2c37f4ee4e3dcd45c50f1f0，32游标/192trial/0保、新519650462211ns；原14与19父不重复累计。
+
+同原log真实标/时均在note：η1.0039640904235698@1，κτ1.7810406882096863@几何.8145473124480797/物理.8209269625941817，ordered球1.7652615982908668@1，有限下谱.3208150412052154；两材料网time Bernstein error1.0039640904235694。整D0上431093894299819/448600744132608，真两手性材下656034936041713/2251799813685248，official material_proved true、image_lower0、.097 suffices true；无全reach/全g加密声明。后继保真paid全态，新增proper双材分母/自由原生null字段求完整空间。
