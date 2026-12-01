@@ -4,7 +4,7 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：42279cfed0f2f22ab072ac38d89cc0b02ea546f7**（2026-12-01 18:02:15 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：b7845320c4c166931e9d488e044e67e41b64e7bb**（2026-12-01 18:03:36 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **17:54:08至33f7b3037ec87e4efad8a46f30efbe0273ea27b9**；主46708491021/job142861148656于17:54:06至2cd240a0，备用46708491356/job142861150380于17:54:08，完整实际日志分别读，两README相对92c23cb1均空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1754.md)。13231blobs/112815131B无超限MD；距前次31分44秒，下一实际≤18:54:08，约18:20提前请求。
 
@@ -24,7 +24,9 @@ R1767在固定Gaussian y²=x³−x与hex y²=x³+1用满导子平移S=(i,1−i)/
 
 [R1770](results/R1770-original-CM-Hecke-block-and-the-exact-spherical-dimension-at-two.md)回原最高one-p格及真实split-Hecke：CM完整广义块rank=2h+1，在2处只能spherical，因原CM Fr₂²为标量而2-special的特征值比4/1或1/4，p>3不相容。满六两个Weil组件同步计数后，忘2所得两Γ3角色为η⁸M_(p−5)、η¹⁶M_(p−9)，维g和g−1。因此2h+1≤n=2g−1、h≤g−1，排整个R为单一CM DVR。r_M=n,d₊2时真实e′whole内至少g−2个纯负剩余、杀原D后至少g−3；不将环境special包直接当whole，Ny及所有Smith正p补仍保。
 
-待单推：R1771Gaussian p|D同域高权/最高min{sT,νp}及Sturm深度窗，blob742bc42cb6a11d96e29ab548b3146dc5b3223633，全文已核；R1772hex bad-p ray norm/一次辅助素检测blob4f233514e4bb156dbf6bcc497e746e48dcd496aa待读。bad p整数j非CM存在不计good-p g_D失败集。1773预留O1真weight2 special整核；下自由号1774。
+[R1771](results/R1771-original-ramified-Gaussian-full-ray-moment-and-exact-marked-depth.md)对Gaussian平方自由D所含p，取实际二扭后好参照A_g，使整ρ_D=ρ_g[γ_g]^(−εe/4)且所有线性/射影塔同域；真f_D=p f_g。完整CRT轨给B_D/p的首槽c_(e/2)，原χ高读数在a=e/2+2、a′=e/2+2p。整幂等二项幂保全部尾，p∤a证真非p次幂，Rubin与反射消同一原类群。p∤g_D时指定mark最高恰min{s_T,⌊v_p(j−1728)/2⌋}，good/bad失败素合积仍整除g_D。bad整j非CM存在不直接算失败；真Sturm给p^ν≤4√B，若p²>4√B只余v_p(j−1728)=3，深支与p|g_D保留。
+
+待单推R1772hex bad-p ray norm/一次辅助素检测blob4f233514e4bb156dbf6bcc497e746e48dcd496aa；root待读，global具体核§3通过但不替§1–2。1773预留O1真weight2 special整核；下自由号1774。
 
 ## O1/O4：真实whole、负超平面和下一位
 
