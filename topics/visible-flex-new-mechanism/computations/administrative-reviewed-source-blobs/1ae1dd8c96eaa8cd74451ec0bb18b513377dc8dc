@@ -1,0 +1,9 @@
+# Ninety physical shear trials on the retained rolling sphere
+
+[Run 46700935655](https://github.com/Rogerhu12/math-research-public/actions/runs/46700935655), [job 142833939938](https://github.com/Rogerhu12/math-research-public/actions/runs/46700935655/job/142833939938), used the five previously accepted rolling bundles and their 39 maps. Its two-dimensional tangential quadratic lifts evaluated the forward and reverse short-chord moments on the same deformed positions. It completed 15 visits and 90 new trials. It retained zero additional maps. The new exclusive numerical cost was 2,713,304,567,092 ns.
+
+On the expanded finite observers, the largest fixed-metric error was 0.7849501689735018 at time 0.781. The two relative metric eigenvalues at the active label were 0.21504983102649824 and 1.261737057932633. The largest scaled curvature was 3.3285771180015042 at time 0.767 and label `[2,1,-0.1,0.7]`. The largest ordered ball ratio was 3.115546748038922 at time 0.748. Its material pair in chart `[2,-1]` was `(0.1846096267296997,0.3908114731084406)` and `(0.18412570187806465,0.39055634007112056)`. The final observations equal the restored observations. These finite trials give no exclusion for another displacement or for the full class.
+
+The retained endpoint certificate still gives the full initial diameter upper bound 3/5, the material lower bound 866947192054717579450692857639734089843/4056481920730334084789450257203200000000 and the unlabelled image lower bound 335203421735058565159431162252262905971/4056481920730334084789450257203200000000. The whole path still lacks the required metric and reach bounds.
+
+The source commit was `a8191b0e34f4299c115c91079e5280356d22d6c0`. Official artifact 15522670085 contains 90,982 bytes and has SHA-256 `0553f31aa1bd9b9202b49afa62f813dd3c4cec78761ab84bb49a476ba2b38404`. The empty new map list has SHA-256 `4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945`.

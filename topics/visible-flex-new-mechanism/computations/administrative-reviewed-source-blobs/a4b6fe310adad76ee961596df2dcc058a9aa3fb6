@@ -1,0 +1,12 @@
+# Two returned projective centerline trajectories after true physical shear and Cartesian updates
+
+The [finite physical shear procedure](R935-a-common-physical-shear-step-for-the-curvature-and-contact-partners-of-the-projective-centerlines.md) resumed H94 branches 1 and 4 separately on projective material `889aa8ffd227a88426a19bd92392f78805174b23ffba02fbb721aba369df2f0b`. Both were tested on the independent rule `(31,73,.639)` at sixteen loads per leg. The first curvature and contact quantities below use the sampled initial diameter. The second use the directed upper bound on the complete initial diameter.
+
+| H94 branch | New accepted updates | Independent relative metric error | Curvature products | Worst ordered-ball residuals | Observed material ratio | Directed material lower ratio |
+|---|---:|---:|---:|---:|---:|---:|
+| 1, nine prior updates | 4 | 1.13548105 | 1.60381075, 1.85167114 | −.23472102, −.57325665 | .26761716 | 2945438775146/12707445851241 |
+| 4, five prior updates | 1 | 6.35200258 | 2.22538959, 2.64636114 | −.34667138, −.61177842 | .27275435 | 1764579018775/7764437405873 |
+
+At the previously registered material labels and original loads, the last two trajectories had respective maximum curvature products 1.77969947 and 2.64948718 and minimum signed partner residuals −.56628009 and −.61120525, using their current whole-diameter budgets. The archive distinguishes the old 11011.88325 parent observation from its later re-evaluations at that same material point and load. Branch 4 retained its initial positive image-change witness. The diameter bounds, registration, Gram and ball measurements belong to each trajectory individually. Both have explicit metric and curvature failures and negative sampled normal-ball residuals.
+
+[Public job 142860473227](https://github.com/Rogerhu12/math-research-public/actions/runs/46708301899/job/142860473227) completed at 17:57:59 UTC on 2026-12-01. The source head was `d678f63af9cd755ca57549b9639b840d2460e101`; the official archive is `15520710640`, 299444 bytes, SHA-256 `b9a5a616d5052d3bc030b1092f26f1317b88f09b59bf3d6d787f776010146d08`. The new exclusive cost was `264456439714` ns. The H94 source cost of `1662932036411` ns, the earlier H90 cost of `727836944678` ns, and the original H88 cost of `474343872812` ns are separate. The saved state includes the actual centerline, complete Cartesian coefficients, chosen layers, proposed intervals, named partners and endpoint certificates.

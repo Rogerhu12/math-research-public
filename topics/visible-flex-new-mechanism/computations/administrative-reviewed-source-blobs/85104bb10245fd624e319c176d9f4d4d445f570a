@@ -1,0 +1,68 @@
+name: R935 continue two distinct real closed spheres by signed transverse and full Cartesian motion
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-signed-parallel-distances-and-free-cartesian-fields-on-two-returned-closed-spheres.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-signed-parallel-distances-and-free-cartesian-fields-on-two-returned-closed-spheres.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  corrected:
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [octic, projective]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    env:
+      FAMILY: ${{ matrix.family }}
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-r935-signed-parallel-distances-and-free-cartesian-fields-on-two-returned-closed-spheres.json
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-signed-parallel-distances-and-free-cartesian-fields-on-two-returned-closed-spheres.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the locked analytic geometry dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Restore the unique crossed-clock archive and its own geometric coefficients
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir received
+          for key in $(jq -r --arg f "$FAMILY" '.families[$f] | keys[]' "$PROJECT/$CFG"); do
+            n=$(jq -r --arg f "$FAMILY" --arg k "$key" '.families[$f][$k].artifact' "$PROJECT/$CFG")
+            sha=$(jq -r --arg f "$FAMILY" --arg k "$key" '.families[$f][$k].sha256' "$PROJECT/$CFG")
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "$key.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$n/zip"
+            echo "$sha  $key.zip" | sha256sum -c -
+            unzip -p "$key.zip" summary.json > "received/$key.json"
+            test -s "received/$key.json"
+          done
+          unzip -p source.zip recovery.json > received/recovery.json
+          test -s received/recovery.json
+      - name: Continue every returned branch on its own original sphere
+        run: >-
+          python "$PROJECT/scripts/r935_continue_two_real_crossed_clock_materials_by_signed_global_transverse_fields_and_free_cartesian_positions.py" --config "$PROJECT/$CFG" --family "$FAMILY" --input received --output result
+      - name: Save the true trajectories, old signed partners, endpoint bounds and separate costs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: signed-transverse-${{ matrix.family }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7

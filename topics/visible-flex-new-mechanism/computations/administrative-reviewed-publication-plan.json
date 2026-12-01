@@ -1,0 +1,119 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-an-actual-unique-ground-graph-on-the-whole-secondary-rectangle-and-cubic-roots-on-a-central-strip",
+      "message": "R935: prove the actual ground graph on the whole rectangle and two simple cubic roots on its central strip",
+      "map": {
+        "results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md": "042feea3386a5d6970e3f8c9774aac258ffeeb0b"
+      },
+      "title": "H99真整盒唯一ground图及窄条两简单C3根",
+      "hLabel": "H95八次四真6/8/10/8",
+      "h": "[H99整图/窄C3](results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md) 46708516823/15520706023、新302911723755ns；原B×I真w>0、γb>0、两face异号，唯一b(d)。J=dc±2^-170两C3简单根±q≈.0726961119；C5继续。准确曲线的g随d，不能借给旧固定g8d119a6e的H95四真6/8/10/8；其全态费保open/原note，H97续实体。",
+      "open": "- [H99真实正结果](results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md)：15520706023/302911723755ns，原整个d盒严唯一正ground b(d)，两face异号/γb>0。仅中心dc±2^-170条带已证σ21/25的两C3简单根，q有向短区间约.0726961119；不外推整d，也不替旧数值g。H101从真图/真C3求原第五，旧5逆全复用。",
+      "log": "根全文核042feea应用定理和job142861241930真实输出：run46708516823/head2cd240a078b6ad00b3896a76723ec7a39261c1d1，NEW_OCTIC_PRIMARY_FACES bits0/40/86/170各left严格负、right严格正、positive True、gamma_b sign1；bits0即原整个I，不是只中心两点。原a固定，B两个有理端与I两个有理端均用原官方输入，w在全闭meridian正及γb在B×I正，因此每d唯一b(d)并连续。\n\n实际NEW_OCTIC_PRIMARY_STRIP_CUBIC的b Newton盒与J=12973585286350095/36028797018963968±2^-170非零宽，positive_simple_cubic_root True；q严区间分子1509839173957339271437152153796379至1509839173957339271437152153796393/20769187434139310514121985316880384，两±均简单且q<21/25。C3结论只在此J，完整ground在I。官15520706023/24370B/SHA84457f1cff40ab4fb09c8fde4fb4f5a481945401b049736cde57f688ed591257，新closing302911723755ns，旧98520375401和五逆只读分列。\n\n这是实际参数图的精确profile集合，不把原g8d119a6e固定浮点物理四路径的g自动改名或免其缺陷；H97仍各自解决其原g。下一新C5只补此前未付奇响应及真正沿C3的功，尚没有有限flex或全时几何资格。"
+    },
+    {
+      "key": "r940c-the-pointwise-gauss-phase-and-both-actual-material-hessians-in-a-moving-plane",
+      "message": "R940C: reduce pointwise Gauss compatibility to one phase and recover both material Hessians",
+      "map": {
+        "results/R940C-the-Gauss-equation-and-both-material-Hessians-in-a-moving-plane-of-physical-positions.md": "e5d7a002d444edcff7f08d5217c1f1abb84a2157"
+      },
+      "title": "C移动plane真两jet与单相Gauss四次",
+      "open": "- [C两Hess与Gauss相位](results/R940C-the-Gauss-equation-and-both-material-Hessians-in-a-moving-plane-of-physical-positions.md)：b=e·N=detO√(1−|a|²)，同真实Rij给II=M/b及两w_ij=V⁺(ΓT+II N−R)。M仿射cosχ/sinχ，Gauss是degree2三角/半角四次；Γ/K来自同预设g。所有值/一/二导仍拟同60权，经典水平流还须真不变Gauss零集/holonomy。",
+      "log": "terminal_bvp_cont独立逐式核e5d7，根全文核：proper U/G正定向保证b的detO号，M用原三场六jet与已补真正Dw，所有wHess由plane余式唯一给。Gauss必要项detM−Kg detg b²二次三角，half-angle五coeff A+B+D,2C+4E,2A−6D,2C−4E,A−B+D正确，π/恒零/重根/两手性及无根stationary备选完整。Kg/Γ由同一原reference六jet，不能用未等距候选K。\n\nC²两参考同g的必要Gauss用同Gram-Schmidt C¹frame之相同Levi-Civita连续1form，分布外导及弱乘积律、连续曲率密度给逐点一致；经典commutator另限e,s C³和g C²。水平流保plane/一阶约束，framebracket=ω×，e×ω垂直两T且b非零迫ω∥e，Gauss差0才迫ω0。只在真正开状态域或两水平场都相切的光滑Gauss零集可积分；初态一个根绝不保证保持。新点态六迹目标接下一真实C9末档，不重当前父科学。"
+    },
+    {
+      "key": "r938-the-actual-ninety-rejected-physical-shear-trials-on-the-retained-rolling-sphere",
+      "message": "R938: record ninety actual physical shear trials with no additional retained rolling maps",
+      "map": {
+        "notes/2026-12-01-r938-ninety-physical-shear-trials-on-the-retained-rolling-sphere.md": "1ae1dd8c96eaa8cd74451ec0bb18b513377dc8dc"
+      },
+      "title": "整转真5后90试0收、扩展observer仍厚度失败",
+      "hLabel": "整转接15又真5",
+      "h": "[整转真5后剪切0](notes/2026-12-01-r938-ninety-physical-shear-trials-on-the-retained-rolling-sphere.md) 46700935655/15522670085，0/90/15、新2713304567092ns，原39图不变。扩展observerη.784950@.781/κτ3.328577@.767/球3.115547@.748；D≤.6、严材≥.3D/像>0保。原5/15/20全态费沿notes；续真整体P与空间，旧局部试不重跑。",
+      "open": "- [整转90真试0收](notes/2026-12-01-r938-ninety-physical-shear-trials-on-the-retained-rolling-sphere.md)：15522670085/2713304567092ns，原39图不变；扩网κτ3.328577/球3.115547比旧观察更坏，并非接受新体导致。D≤3/5与两严幅保；接真全P/完整空间，而非重复局部90试。",
+      "log": "根全文核原61557b及job142833939938；只将首句run/job改可点链接得1ae1dd8c96eaa8cd74451ec0bb18b513377dc8dc，科学字节其余不动。run46700935655/heada8191b0e34f4299c115c91079e5280356d22d6c0，15访90试0新接受、原39maps存，新2713304567092ns，官15522670085/90982B/SHA0553f31aa1bd9b9202b49afa62f813dd3c4cec78761ab84bb49a476ba2b38404。empty新maps SHA4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945。\n\n新observerη.7849501689735018@.781、两λ=.21504983102649824/1.261737057932633；κτ3.3285771180015042@.767，ball3.115546748038922@.748与真短伙伴坐标在note，initial/final相同。旧5κ3.177等属旧观察，不能说0收却shape恶化。初D3/5及原material/image长分数在actual保；没有连续g/reach结论，下一从同body全体P与XYZ继续。"
+    },
+    {
+      "key": "r935-seven-actual-crossed-clock-trajectories-with-signed-global-transverse-and-full-cartesian-corrections",
+      "message": "R935: continue seven actual trajectories on two distinct fixed metrics with global transverse and Cartesian corrections",
+      "map": {
+        "results/R935-optimal-signed-parallel-distance-and-a-globally-defined-position-correction-on-the-returned-octic-sphere.md": {
+          "blob": "ec18a64f18fb627efb350203fad11ef8d8b30bee",
+          "bytes": 10458,
+          "sha256": "2ec689dfd88af68a3d7247012903e480e6db5a8b8bab7220fdb3e86dbf150f32"
+        },
+        "scripts/r935_globally_regular_transverse_fields_from_six_rotated_positions_of_the_actual_octic_sphere.py": {
+          "blob": "8396956b2ad1774cc2e0bf53c9f4269a273986a2",
+          "bytes": 6807,
+          "sha256": "2df1e6f7f971951cf8548a515a538b22fbe05aeb5fabbb7f7dc46dacc8cd3f11"
+        },
+        "scripts/r935_retained_crossed_clock_material_labels_and_actual_ordered_partners.py": {
+          "blob": "af45fde5f90289cd6e62a5ac983fd8a369773ff3",
+          "bytes": 4784,
+          "sha256": "2684dc62849eec526b44400771900eb63a1e516ceeac3a68285e9f734270dea3"
+        },
+        "scripts/r935_two_signed_tube_radii_and_the_complete_physical_position_after_a_transverse_change.py": {
+          "blob": "6d62147f8e9d00881de55a9a986a6b0f7081d7a2",
+          "bytes": 5242,
+          "sha256": "241e9121aa0bb0fdc5c2a9f9c2f85e98be4d337c272c24822066af0b715a7adb"
+        },
+        "scripts/r935_interval_endpoints_of_an_affine_position_and_its_six_rotated_material_neighbors.py": {
+          "blob": "6497d346bbe9c615ee8f62d3039f59b91167b808",
+          "bytes": 5410,
+          "sha256": "ebc1d33001bc61a0e7c099372b46ebc08891aad74670aa7f5fbc447ef6fe0c04"
+        },
+        "scripts/r935_continue_two_real_crossed_clock_materials_by_signed_global_transverse_fields_and_free_cartesian_positions.py": {
+          "blob": "2fdcc9734b15ce5428b045c5838bb9df20870a1e",
+          "bytes": 12928,
+          "sha256": "26bd3965db9133e0414f3e9fdf9e4cab7230121d9f3b8bdb1147cf229d33d5fd"
+        },
+        "computations/run-r935-signed-parallel-distances-and-free-cartesian-fields-on-two-returned-closed-spheres.json": {
+          "blob": "1073757d8589370a2c4311e762b417c486de10aa",
+          "bytes": 3859,
+          "sha256": "94b4c2a9a4289a454d4c2cab4cb8d682d739eee6787d7ca05ae072534408b5ee"
+        },
+        ".github/workflows/visible-r935-signed-parallel-distances-and-free-cartesian-fields-on-two-returned-closed-spheres.yml": {
+          "blob": "85104bb10245fd624e319c176d9f4d4d445f570a",
+          "bytes": 3403,
+          "sha256": "9f00f577ae09254bf7bb75af5f7aaa441d0e6e446fffe871fc0f2531b12db36a"
+        }
+      },
+      "title": "H100两固定g七实末的cof(A)六旋与全XYZ",
+      "open": "- H100八源653bc2接实际octic39/32/16及projective37/34/29/20，两个g各一job。Ylive+(A−I)Y+s cof(A)J[Y]/√(ε²+|cof(A)J|²)，每侧六对称A分量/独立s与后置全XYZ同解；七位置/真两jet、旧两序±/两κ/五Gram行全部读。端全D/两O3/终弦δE自证，原两H93 closing费只读补。",
+      "log": "finite_angle_ultra完整独核8件653bc231和原native_charts/H88 projective transport/OcticWorld/Shape/endpoint/anchor/schema：两g完整3+4末态分别恢复；双腿R=diag(−1,−1,1)把x/y正反旋互换，prepare conjugate Q和符号与实际六球点/两jet一致。cof(A)以及六对称矩导、regularized normalized位形导均同一六迹；old两序±/两向κ/fiveGram标签在原actual load回读。\n\n根比ec18a64与原7134a847：全部原prefix不改，只增§3完整公式，独立Ylive后置XYZ与原六点Y精确分清；δN=den⁻¹(I−NNᵀ)δv和cof行叉导正确。端D对Ylive+(A−I)Y作原整域，再加2|s|；两O3端七点真interval+误差，末真弦L>初D时δE≥(L−D)/2另证，不将首像Jacobi门借到无原证的分枝。\n\n根全文核最终cfg1073757/WF85104：octic15515433977与original15498889077/donor15482456797；projective15517824048与original15501995012，各原SHA/各g/原accepted和prep分列。源summary/recovery一起恢复，旧closing原值本次只读输出；新两job fee独立，无旧谱或旧crossed-clock重算。"
+    },
+    {
+      "key": "r935-the-two-actual-physical-shear-and-cartesian-returns-on-the-projective-centerlines",
+      "message": "R935: record the two actual physical shear and Cartesian returns on the projective material",
+      "map": {
+        "results/R935-two-returned-projective-centerline-trajectories-after-physical-shear-and-cartesian-updates.md": "a4b6fe310adad76ee961596df2dcc058a9aa3fb6"
+      },
+      "title": "H98真4/1及旧11011标签实际重读",
+      "hLabel": "H93proj真37/34/29/20",
+      "h": "[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048；37η.557754/wholeκ1.288884/严材.204712，34保像，29样材.321177/严材.184927。prep1072395479、末print3653700038652待closing。H98真4/1官15520710640/264456439714ns，两严材.2318/.2273且g/厚失败；H100接前四真态，旧H89/94全q费保notes。",
+      "open": "- [H98真4/1](results/R935-two-returned-projective-centerline-trajectories-after-physical-shear-and-cartesian-updates.md)：15520710640/264456439714ns，两真实父9/5分别续4/1。η1.135481/6.352003，wholeκ1.851671/2.646361、严材2945438775146/12707445851241及1764579018775/7764437405873；保像支仍坏。旧11011观测与同label/load新值分列，不相互替换。",
+      "log": "根全文核a4b6fe及job142860473227，run46708301899/headd678f63af9cd755ca57549b9639b840d2460e101，官15520710640/299444B/SHAb9a5a616d5052d3bc030b1092f26f1317b88f09b59bf3d6d787f776010146d08，新closing264456439714；旧H94 1662932036411/H90 727836944678/H88 474343872812均分列。\n\n父1真4/父4真1，独网31×73/.639双腿各16load：η1.13548105/6.35200258，wholeκ1.85167114/2.64636114、双序球−.57325665/−.61177842，严材两分数见note。原旧label/load的curvature最大1.77969947/2.64948718及球−.56628009/−.61120525另列；actual ARCHIVED_ORIGINAL_PEAKS_AND_ACTUAL_H94_REREAD保存旧11011.88325等与新正确实值，不拿新grid峰代旧伙伴修好。第二支原首像证保，仍不达g/reach。"
+    },
+    {
+      "key": "r938-both-free-physical-endpoints-and-three-time-bands-on-the-actual-four-update-compact-reference",
+      "message": "R938: release both physical endpoints and three true time bands on the actual four-update compact reference",
+      "map": {
+        "scripts/r938_joint_temporal_endpoint_and_interior_curvature_corrections_on_the_four_change_sphere.py": "dd5189ac1076a98479a87a581a5e88208c9d6517",
+        "scripts/r938_move_both_physical_ends_and_three_interior_bands_on_the_same_seven_change_compact_metric.py": "7f4cb4807fa98a2731ca3dcfcb20edd010dce12b",
+        "computations/request-r938-both-free-physical-endpoints-and-three-measured-interior-peaks-on-one-compact-metric-20261201.json": "6dc550977018b08cbb26fab2dae2615334592a47",
+        ".github/workflows/visible-r938-both-free-physical-ends-and-three-active-time-bands.yml": "8a71f514945dce85dec30bbfedd6db8e7158d10a"
+      },
+      "title": "h0真4后两端全开及三个真实内时带",
+      "open": "- h0四源70ba62接15517467768真4/26图：先原7态25图geo1六迹冻结g，再装新q；slots末/初/3pulse同时自由，最多16真实支撑各10标量×XYZ。每个变端trial在接受前真包初D/两O3/δE，旧observer复用、新time和候选独付；真初末K与固定g K分别读。",
+      "log": "finite_angle_ultra全文核dd5189ac/7f4cb480及cfg6dc550/WF8a71f514、原AreaCharts/TimeBands/Observed/two_endpoints接口。w先由原7步/25maps的geo=1真六迹copy，再安装官15517467768四步q/26maps，后来不写w；冻结原g不换。slots=[last,0,三个真pulse]，初末各有真实独立XYZ且初端专步，内部pulse端值/两导零保持原拼接C²。\n\nnew_site_limit16是最多16支撑，每支10 scalar×XYZ，非仅16自由度。5块按各真time权将全Gram/κ/两序球合一次LP；trial任端移动，在安装接受前必按candidate前9实节点包全初D及两手性material和整像，不能借原固定双端证。两端实际K乘积由当前Y与同一旧w分别计算，旧观测不重跑，只给新pulse times与真实trial付新费。全域2网/连续曲率仍明确区分，当前初端违反通过真实释放解决，无新诊断门。"
+    }
+  ]
+}
