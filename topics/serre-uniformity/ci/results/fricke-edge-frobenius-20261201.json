@@ -1,0 +1,2343 @@
+{
+  "source": {
+    "params_sha256": "b7e5df15c5a39dd635cdb031ac22b987bf2244691aa376a01be9992593064964",
+    "purpose": "New single supersingular 2-edge zero factor and Frobenius endpoint types for the physical R1752 S; distinguish edge zeros from the already-completed three-reader CM probe. Finite evidence only. Compare new resonant and separated formulas without assuming global nonvanishing.",
+    "request_id": "Astra-serre-24b8836b-20261126-fricke-edge-types-20261201",
+    "source_commit": "da2a502eff9249a488ba3196d0ff6a3175e32514",
+    "source_sha256": "23162b4f75f4be66c5cf0b1b5bfd5c18372d3682ecf8512b3ec438185c6ff609"
+  },
+  "rows": [
+    {
+      "Pi_degree": 5,
+      "S_degree": 183,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 5,
+        "quadratic": 0
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "rational_edge_fixed_endpoints/+": 4,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": {
+        "B_degree": 2945,
+        "R_degree": 366,
+        "all_coefficients_equal": true,
+        "c_degree": 2577,
+        "p": 47
+      },
+      "p": 47,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 26,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 29,
+          "Y": 43,
+          "normalized_S_value": 18,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 46
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            12,
+            0
+          ],
+          "J_other": [
+            12,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            2,
+            1
+          ],
+          "field_quadratic": [
+            42,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            43,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            16,
+            1
+          ],
+          "field_quadratic": [
+            42,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            43,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            33,
+            1
+          ],
+          "field_quadratic": [
+            42,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 7,
+      "S_degree": 289,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 5,
+        "quadratic": 1
+      },
+      "gcd_coefficients": [
+        43,
+        1
+      ],
+      "gcd_degree": 1,
+      "geometric_edge_counts": {
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_fixed_endpoints/+": 4,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 59,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 13,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 9,
+          "Y": 55,
+          "normalized_S_value": 8,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 58
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            34,
+            0
+          ],
+          "J_other": [
+            34,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            28,
+            1
+          ],
+          "field_quadratic": [
+            57,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            46,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            42,
+            1
+          ],
+          "field_quadratic": [
+            57,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            41,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            47,
+            1
+          ],
+          "field_quadratic": [
+            57,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [
+        {
+          "J": [
+            46,
+            0
+          ],
+          "J_other": [
+            19,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            43,
+            1
+          ],
+          "field_quadratic": [
+            57,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": true
+        }
+      ],
+      "zero_geometric_edge_counts": {
+        "rational_edge_fixed_endpoints/+": 1
+      }
+    },
+    {
+      "Pi_degree": 8,
+      "S_degree": 419,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 6,
+        "quadratic": 1
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_fixed_endpoints/+": 6
+      },
+      "independent_original_check": null,
+      "p": 71,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 63,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 2,
+          "Y": 67,
+          "normalized_S_value": 49,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 70
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            51,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            19,
+            1
+          ],
+          "field_quadratic": [
+            64,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            49,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            51,
+            1
+          ],
+          "field_quadratic": [
+            64,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 10,
+      "S_degree": 573,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 6,
+        "quadratic": 2
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_one_rational_endpoint/+": 4,
+        "rational_edge_exchanged_endpoints/+": 1,
+        "rational_edge_fixed_endpoints/+": 4,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 83,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 46,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 20,
+          "Y": 79,
+          "normalized_S_value": 25,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 82
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            52,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            60,
+            1
+          ],
+          "field_quadratic": [
+            81,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            73,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            62,
+            1
+          ],
+          "field_quadratic": [
+            81,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            59,
+            0
+          ],
+          "J_other": [
+            59,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            70,
+            1
+          ],
+          "field_quadratic": [
+            81,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 13,
+      "S_degree": 953,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 5,
+        "quadratic": 4
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 2,
+        "quadratic_edge_one_rational_endpoint/+": 6,
+        "rational_edge_exchanged_endpoints/+": 1,
+        "rational_edge_fixed_endpoints/+": 4
+      },
+      "independent_original_check": null,
+      "p": 107,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 95,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 72,
+          "Y": 103,
+          "normalized_S_value": 67,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 106
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            46,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            77,
+            1
+          ],
+          "field_quadratic": [
+            105,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            58,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            78,
+            1
+          ],
+          "field_quadratic": [
+            105,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 16,
+      "S_degree": 1429,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 8,
+        "quadratic": 4
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_one_rational_endpoint/+": 6,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_fixed_endpoints/+": 7,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 131,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 29,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 58,
+          "Y": 127,
+          "normalized_S_value": 126,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 130
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            127,
+            0
+          ],
+          "J_other": [
+            127,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            77,
+            1
+          ],
+          "field_quadratic": [
+            129,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            19,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            92,
+            1
+          ],
+          "field_quadratic": [
+            129,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            64,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            96,
+            1
+          ],
+          "field_quadratic": [
+            129,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 20,
+      "S_degree": 2323,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 12,
+        "quadratic": 4
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 2,
+        "quadratic_edge_one_rational_endpoint/+": 6,
+        "rational_edge_exchanged_endpoints/+": 1,
+        "rational_edge_fixed_endpoints/+": 10,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 167,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 37,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 17,
+          "Y": 163,
+          "normalized_S_value": 13,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 166
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            62,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            31,
+            1
+          ],
+          "field_quadratic": [
+            162,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            73,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            123,
+            1
+          ],
+          "field_quadratic": [
+            162,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            152,
+            0
+          ],
+          "J_other": [
+            152,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            150,
+            1
+          ],
+          "field_quadratic": [
+            162,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 22,
+      "S_degree": 2669,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 8,
+        "quadratic": 7
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 4,
+        "quadratic_edge_one_rational_endpoint/+": 8,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_exchanged_endpoints/+": 1,
+        "rational_edge_fixed_endpoints/+": 7
+      },
+      "independent_original_check": null,
+      "p": 179,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 159,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 177,
+          "Y": 175,
+          "normalized_S_value": 51,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 178
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            144,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            122,
+            1
+          ],
+          "field_quadratic": [
+            177,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            76,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            132,
+            1
+          ],
+          "field_quadratic": [
+            177,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 23,
+      "S_degree": 3039,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 13,
+        "quadratic": 5
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 2,
+        "quadratic_edge_one_rational_endpoint/+": 6,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_exchanged_endpoints/+": 1,
+        "rational_edge_fixed_endpoints/+": 12
+      },
+      "independent_original_check": null,
+      "p": 191,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 106,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 40,
+          "Y": 187,
+          "normalized_S_value": 66,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 190
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            47,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            34,
+            1
+          ],
+          "field_quadratic": [
+            184,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            79,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            141,
+            1
+          ],
+          "field_quadratic": [
+            184,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 28,
+      "S_degree": 4293,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 10,
+        "quadratic": 9
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 8,
+        "quadratic_edge_one_rational_endpoint/+": 10,
+        "rational_edge_exchanged_endpoints/+": 2,
+        "rational_edge_fixed_endpoints/+": 7,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 227,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 126,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 198,
+          "Y": 223,
+          "normalized_S_value": 52,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 226
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            108,
+            0
+          ],
+          "J_other": [
+            108,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            19,
+            1
+          ],
+          "field_quadratic": [
+            225,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            138,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            152,
+            1
+          ],
+          "field_quadratic": [
+            225,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            88,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            168,
+            1
+          ],
+          "field_quadratic": [
+            225,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 29,
+      "S_degree": 4759,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 15,
+        "quadratic": 7
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 4,
+        "quadratic_edge_one_rational_endpoint/+": 8,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_exchanged_endpoints/+": 1,
+        "rational_edge_fixed_endpoints/+": 14
+      },
+      "independent_original_check": null,
+      "p": 239,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 53,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 102,
+          "Y": 235,
+          "normalized_S_value": 234,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 238
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            17,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            40,
+            1
+          ],
+          "field_quadratic": [
+            232,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            91,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            177,
+            1
+          ],
+          "field_quadratic": [
+            232,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 31,
+      "S_degree": 5249,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 13,
+        "quadratic": 9
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 4,
+        "quadratic_edge_one_rational_endpoint/+": 12,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_exchanged_endpoints/+": 2,
+        "rational_edge_fixed_endpoints/+": 10,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 251,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 223,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 79,
+          "Y": 247,
+          "normalized_S_value": 81,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 250
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            151,
+            0
+          ],
+          "J_other": [
+            151,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            115,
+            1
+          ],
+          "field_quadratic": [
+            249,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            135,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            167,
+            1
+          ],
+          "field_quadratic": [
+            249,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            94,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            186,
+            1
+          ],
+          "field_quadratic": [
+            249,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 38,
+      "S_degree": 8059,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 20,
+        "quadratic": 9
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 6,
+        "quadratic_edge_one_rational_endpoint/+": 10,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_exchanged_endpoints/+": 1,
+        "rational_edge_fixed_endpoints/+": 18,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 311,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 69,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 235,
+          "Y": 307,
+          "normalized_S_value": 35,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 310
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            207,
+            0
+          ],
+          "J_other": [
+            207,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            45,
+            1
+          ],
+          "field_quadratic": [
+            300,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            283,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            49,
+            1
+          ],
+          "field_quadratic": [
+            300,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            109,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            231,
+            1
+          ],
+          "field_quadratic": [
+            300,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 47,
+      "S_degree": 12223,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 21,
+        "quadratic": 13
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 14,
+        "quadratic_edge_one_rational_endpoint/+": 12,
+        "rational_edge_exchanged_endpoints/+": 4,
+        "rational_edge_fixed_endpoints/+": 16,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 383,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 85,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 33,
+          "Y": 379,
+          "normalized_S_value": 289,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 382
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            310,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            58,
+            1
+          ],
+          "field_quadratic": [
+            378,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            16,
+            0
+          ],
+          "J_other": [
+            16,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            103,
+            1
+          ],
+          "field_quadratic": [
+            378,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            127,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            285,
+            1
+          ],
+          "field_quadratic": [
+            378,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 52,
+      "S_degree": 14629,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 16,
+        "quadratic": 18
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 16,
+        "quadratic_edge_one_rational_endpoint/+": 18,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_exchanged_endpoints/+": 2,
+        "rational_edge_fixed_endpoints/+": 13,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 419,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 93,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 315,
+          "Y": 415,
+          "normalized_S_value": 347,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 418
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            201,
+            0
+          ],
+          "J_other": [
+            201,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            34,
+            1
+          ],
+          "field_quadratic": [
+            417,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            114,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            272,
+            1
+          ],
+          "field_quadratic": [
+            417,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            136,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            312,
+            1
+          ],
+          "field_quadratic": [
+            417,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 59,
+      "S_degree": 19119,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 27,
+        "quadratic": 16
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 14,
+        "quadratic_edge_one_rational_endpoint/+": 16,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_exchanged_endpoints/+": 2,
+        "rational_edge_fixed_endpoints/+": 24,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 479,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 266,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 253,
+          "Y": 475,
+          "normalized_S_value": 164,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 478
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            346,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            70,
+            1
+          ],
+          "field_quadratic": [
+            466,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            151,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            357,
+            1
+          ],
+          "field_quadratic": [
+            466,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            260,
+            0
+          ],
+          "J_other": [
+            260,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            368,
+            1
+          ],
+          "field_quadratic": [
+            466,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 61,
+      "S_degree": 20089,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 15,
+        "quadratic": 23
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 24,
+        "quadratic_edge_one_rational_endpoint/+": 20,
+        "quadratic_edge_two_rational_endpoints/+": 2,
+        "rational_edge_exchanged_endpoints/+": 2,
+        "rational_edge_fixed_endpoints/+": 13
+      },
+      "independent_original_check": null,
+      "p": 491,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 109,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 41,
+          "Y": 487,
+          "normalized_S_value": 197,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": false,
+          "t": 490
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            105,
+            0
+          ],
+          "J_other": [
+            1,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            317,
+            1
+          ],
+          "field_quadratic": [
+            489,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            154,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            366,
+            1
+          ],
+          "field_quadratic": [
+            489,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    },
+    {
+      "Pi_degree": 62,
+      "S_degree": 21083,
+      "all_TP_frobenius_equal": true,
+      "all_separated_S_equal": true,
+      "all_t_to_n_one": true,
+      "diagnostic_failures": [],
+      "factor_counts": {
+        "linear": 24,
+        "quadratic": 19
+      },
+      "gcd_coefficients": [
+        1
+      ],
+      "gcd_degree": 0,
+      "geometric_edge_counts": {
+        "quadratic_edge_moving_endpoint_pair/+": 22,
+        "quadratic_edge_one_rational_endpoint/+": 16,
+        "rational_edge_exchanged_endpoints/+": 3,
+        "rational_edge_fixed_endpoints/+": 20,
+        "self_loop_1/+": 1
+      },
+      "independent_original_check": null,
+      "p": 503,
+      "ramified_branches": [
+        {
+          "J": 1,
+          "Y": 0,
+          "normalized_S_value": 447,
+          "raw_B_zero": true,
+          "reason": "actual_2_torsion; excluded_from_Pi",
+          "supersingular": true,
+          "t": 1
+        },
+        {
+          "J": 489,
+          "Y": 499,
+          "normalized_S_value": 159,
+          "raw_B_zero": false,
+          "reason": "ramified_reciprocal_loop; excluded_from_Pi",
+          "supersingular": true,
+          "t": 502
+        }
+      ],
+      "resonant_closed_form_all_equal": true,
+      "special_factor_orbits": [
+        {
+          "J": [
+            336,
+            0
+          ],
+          "J_other": [
+            336,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            72,
+            1
+          ],
+          "field_quadratic": [
+            498,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "CM_minus7_self_loop"
+          ],
+          "type": "self_loop_1",
+          "zero": false
+        },
+        {
+          "J": [
+            1,
+            0
+          ],
+          "J_other": [
+            355,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            73,
+            1
+          ],
+          "field_quadratic": [
+            498,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J1"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        },
+        {
+          "J": [
+            157,
+            0
+          ],
+          "J_other": [
+            0,
+            0
+          ],
+          "TP_frobenius_ok": true,
+          "degree": 1,
+          "epsilon": "+",
+          "factor": [
+            375,
+            1
+          ],
+          "field_quadratic": [
+            498,
+            0,
+            1
+          ],
+          "separated_S_ok": true,
+          "t_to_n_is_one": true,
+          "tags": [
+            "incident_J0"
+          ],
+          "type": "rational_edge_fixed_endpoints",
+          "zero": false
+        }
+      ],
+      "zero_factor_orbits": [],
+      "zero_geometric_edge_counts": {}
+    }
+  ],
+  "summary": {
+    "diagnostic_failure_orbits": 0,
+    "max_p": 503,
+    "min_p": 47,
+    "prime_count": 18,
+    "results_sha256": "03cb16f795e38c04f26d0bdeea283eb4016f966d8bcd7f4e45fe621b6d4b9c78",
+    "scope": "finite single-edge factors and Frobenius types only; no uniform conclusion",
+    "total_Pi_degree": 531,
+    "total_gcd_degree": 1
+  }
+}
