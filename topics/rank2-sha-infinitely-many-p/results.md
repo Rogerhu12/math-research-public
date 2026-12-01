@@ -213,3 +213,5 @@
 已证明：同一真实Γ_x/Γ_y的CT阶恰p²；全strict负群在整个usual负Sha中为非退直和因子。proper共同负两线的每个非零类在整个usual Sha(N)都不能p²可除。 [完整证明](results/R1084-a-primitive-order-p-squared-elliptic-cassels-tate-plane-from-the-two-strict-roots.md)。
 
 已证明：同一完整split圈原Heegner源多读一位，逐branch除实际p横截行后的全读数由真CT强迫非零；carry降次至I^(p−4)，Rb+I^(p−4)Rz含res X2或res Z，尚不判哪一个。 [完整证明](results/R1084-nonzero-divided-complete-split-fiber-reading-of-the-original-heegner-point.md)。
+
+已证明：真θ可选old-strict有限z第三横槽字面零，Rz=k[[x,y]]/(H,I^(p−1))长2p−3；最高I^(p−2)Rz恰res〈X1,X2〉，不含res Z，I³以后全真point。 [完整证明](results/R1084-a-strict-symplectic-companion-with-exactly-two-horizontal-slots-and-its-entire-long-heegner-label-orbit.md)。

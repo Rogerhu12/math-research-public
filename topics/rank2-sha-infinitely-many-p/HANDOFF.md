@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:31:10 UTC，main 32804bf71fdb38f5d618871b26e97c0bbc6284a0。
-私库：2026-12-01 02:31:15 UTC，main f54178238fb9c01b51d73d1641647d50147a56ba。
+公开：2026-12-01 02:31:30 UTC，main 46c1f465bd9b4bd7bed7a854948df87eed0c916b。
+私库：2026-12-01 02:31:35 UTC，main ec1c744d92e9d98e9c93d945e3c24c69d1f0bb09。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -46,3 +46,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 已证明：同一完整split圈原Heegner源多读一位，逐branch除实际p横截行后的全读数由真CT强迫非零；carry降次至I^(p−4)，Rb+I^(p−4)Rz含res X2或res Z，尚不判哪一个。 [完整证明](results/R1084-nonzero-divided-complete-split-fiber-reading-of-the-original-heegner-point.md)。
+
+已证明：真θ可选old-strict有限z第三横槽字面零，Rz=k[[x,y]]/(H,I^(p−1))长2p−3；最高I^(p−2)Rz恰res〈X1,X2〉，不含res Z，I³以后全真point。 [完整证明](results/R1084-a-strict-symplectic-companion-with-exactly-two-horizontal-slots-and-its-entire-long-heegner-label-orbit.md)。
