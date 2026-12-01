@@ -351,3 +351,5 @@
 已证明：q可同时在F0=Q√137固定窄2^7射类全裂并保原Gaussian/Kummer射线。q=y²−137z²显式D4扩张给I′=Q√−137上导子恰q的C4反圆ξq；K′=Q√−959完整环类p部给η′。两真实Norm legs使H′局部角色恰ω(N(w1/w2))η(w1/w2)，保uniformizer相位。固定2导子λ1/λ0供所有允许∞权；Π所有有限位principal及两个ram实位给完整八次CM Hecke L根数+。未推原标记周期或全角收缩非零。 [完整证明](results/R1082-a-quartic-ring-character-with-exactly-the-moving-conductor-and-the-complete-toric-root-number.md)。
 
 已证明：I′=Q√−137、K′=Q√−959各有精确137环类导子的固定阶137角色，能指定真实两F处加性标签(1,3)。原相邻Gaussian球的Borel四次半差在实际有限主系列给(1−(j/l|137))/137；两个完整分歧torus的素元投影各付1/2，连同原Borel质量得±1/(4·137·138)，为全部研究p单位。全局带号邻居和非零仍未证。 [完整证明](results/R1082-the-two-fixed-ramified-characters-at-137-and-the-antisymmetric-principal-series-coefficient.md)。
+
+已证明：将原137两中点向量移回新线时Gaussian真为d(137⁻¹)v，对应完整矩阵试函数1_{M12=0}μ(M11/M22)且det必为单位。两个ramified单位的(1,3)投影有逐矩阵Salié公式；n非平方、C≠0时全部为研究p单位，n平方全灭，C=0例外精确保留。实际Hilbert有限型与同一标记相容，两素元投影各保1/2范数；全局有号周期非零仍欠。 [完整证明](results/R1082-the-adjacent-gaussian-ball-at-137-and-the-two-ramified-characters-on-its-full-toric-projection.md)。
