@@ -1,9 +1,6 @@
 {
-  "stage": "R448-actual-meshes-nine-physical-harmonics-and-full-child-cover",
-  "science": "d05bda28e1b1809f1e109eb5a57eda09a8c3ea8c",
-  "workflow": "7b842e8e01fc4e260d9b6a00a9c53107ee456636",
-  "parent": "736d84bf8cd9d4679b2e3e9ed3578bb2f7092cc30c7fd5e282f2e4b5de34009f",
-  "new_steps": 12,
-  "old_certificate_repeated": false,
-  "previous_zero_new_steps_due_to_interval_class_adapter": 46588276557
+  "published_utc": "2026-12-01 06:30:49 UTC",
+  "workflow": "4cb5301a8fcc5220d4c2d3656771b315d3e72635",
+  "science": "06841a63b87247b0bebe33e8da7d60d0b05698bd",
+  "operation": "Reconstruct the actual R450/2aec field from the original selected controls, verify three integer-embedded meshes, solve the material changes and form a new physical table. Pay the whole new field if accepted."
 }
