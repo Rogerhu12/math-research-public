@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4309. 已证明：严格p0大图的真rest分支选择、相对无分歧及每个实际Artin局部因子T_L/I_L。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-virtual-rest-selector-unramified-physical-Artin-local-factors.md)原Δ方向与虚二次导数、相反根rest值给普通覆盖及选择；各完整首一塔导数由真支持支付，所有余约束保为I_L。没有平坦性或全图空性断言，不增加/删除底nil。
+
 - **4308. 已证明：整个严格p0图的最后规范坐标对完整前系数具有任意底普通对角唯一性，全Artin规范长度≤24lenT、固定τ物理≤72lenT。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-normalized-diagonal-monomorphism-and-full-Artin-fiber-24.md)小图全重数分母消去后提升到大图，双副本原支持差与conductor给单态射及Artin系数像相等；不宣一般底闭浸入或大图排空。
 
 - **4307. 已证明：严格总和二整个p0图的真实RNC conductor、八次对额外z模的一次消去及全Artin厚度长度细式。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-RNC-head-conductor-octic-support-and-Artin-fiber-length.md)显式处理含z的原乘子和全部原支持，A/C′仅作C′模；长度≤24(lenT+lenT/hT)，固定τ物理≤72同项。该独立手证在S8返回前已完成，现保存而不重开4304已闭共同头。
