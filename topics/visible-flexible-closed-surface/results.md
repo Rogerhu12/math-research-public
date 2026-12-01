@@ -1,8 +1,12 @@
 # 结论索引
 
+- [R438：保原中央带的又两次完整闭域严降](results/R438-two-further-closed-refinements-with-the-retained-annulus.md)（已证明，未1ppm）：7688→9bb→6fd全U依次.04368452/.03737139/.02730710，每个新U低于亲父真L；6fd自己全.369管、D≤3.684351960731、reach/D>.10015329、δmat/D>.05170515、δE>0和三真STL全付，350e37ff完整包已交。
+
+- [R437：保有边1ppm带的真正闭C²族及整法管](results/R437-closed-complement-retaining-the-sub-ppm-equatorial-annulus.md)（已证明，未1ppm）：同原R395g、保4788全部165频及二jet，7688自己全U.043684515656951<51faa父真L.049009067393828；自身.370全管、D≤3.683478105369、reach/D>.10044854、δmat/D>.05171742、δE>0及三真STL全付，fbb823d6复算包已交。
+
 - [R435：固定53d的第三次完整严格下降](results/R435-third-refinement-of-the-fixed-53d-waist.md)（已证明，未1ppm）：21174654自身全U50.9639542582ppm<c493真L50.9667793800ppm；自己的.370管、reach/D>.10026747、δmat/D>.05310806、δE>0及三STL全部付清，cabc2663复算包已交。
 
-- [R436：同向正K旋转肩的完整厚闭族](results/R436-compatible-rotational-shoulders-on-the-fitted-waist.md)（已证明，未1ppm）：同完整53d，新兼容128物理c201全U239.942758ppm<兼容零父真L856.041856ppm；自己的.370管、reach/D>.10018478、δmat/D>.05015196、δE>0和三实际网格全付。端号释放后继续完整XYZ/时间自由，不钉肩Cauchy数据，较细界和256子自己的证继续。
+- [R436：两平肩同向旋转区的完整厚闭族及第二次严降](results/R436-compatible-rotational-shoulders-on-the-fitted-waist.md)（已证明，未1ppm）：同53d，c201自身全U63.99980604ppm，256子e8c自身全U56.66318185ppm<c201真L56.67938386ppm；两者自己全.370管、5%材料、δE>0和三STL均付，两个紧包已交。只修复原平肩正K区，曲壁正K端号冲突仍在，完整支路继续。
 
 - [R433：全角双侧赤道有边带的完整1ppm与准确镜接](results/R433-sub-ppm-two-sided-equatorial-annulus.md)（已证明的带边输入）：同原R395g，实际21谐0628加精确Zvv补偿在v≥.56两侧C²合缝，U<5.424261e−7，严格胜原13谐真点；自己的全角/时曲率与支撑已付，材料位移>.19049999957。独立4788复算U<5.755678e−7且已交包，完整闭合继续。
 
