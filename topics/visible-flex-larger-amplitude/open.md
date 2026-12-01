@@ -10,7 +10,7 @@
 
 Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356已完成原12stage/256步并自然exit0；九个同冻g阶段零接受，末doubled196800点误差.08233166046527529。原artifact15444643626已实际上传；这次输入未达标，未证明失败机制或一般障碍。全原报告/字/网格保留，见notes/2026-12-01-run156-complete-original-budget-and-unsuccessful-refinement.md；继续Run157完整新构造与真实帽边界匹配。
 
-Run157整world坐标联立帽六份完整科学文件147960B现已刊入main；连同169实际刊入的7行政源、manifest、独立首启器和两个workflow，全包就位。下一步固定真实同一S/A后一次启动原design；当前仍无实际科学run/PID。固定1/1024幅窗、12完整seeds及D1–D3、唯一freeze、F1–F3全空间/角/时间与全audit预算不变；完整父链、材料clock网格和连续reach缺口保持。
+Run157全包已由173普通CLI刊main；S=A7255a38d9031b52be2c1971e4ce256a00c78c9ec。真实首启46570720344已success，实际科学design46570754223的12seed均有真实solver child，原初始完整note见notes/run157-curved-caps-46570754223.json及notes/2026-12-01-run157-actual-first-launch-and-twelve-original-design-children.md。原1/1024幅窗、全D1–D3、唯一freeze、F1–F3及全audit不变；仍须真实阶段、同g精化和连续全reach，不以已启动或step success冒求解成功。
 
 ## 静态闭焊与宏幅
 

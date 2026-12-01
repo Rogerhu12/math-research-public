@@ -127,3 +127,9 @@
 完整geometry30838B、solver28088B、audit44842B、contract28838B、parameters10819B、request4535B均按已核Git/SHA刊入，不运行缩小预试。全部12seeds/三层design/一次freeze/三层refinement/全audit保原预算，连续全g、machine floor及reach仍须真实结果与论证支付。本条只刊完整原计算，不冒首启、PID或科学结论。
 
 本条公共Actions真实CLI pull于2026-12-01T03:42:06.618461+00:00至614bc19c974ef9d02004adff25147ddbedabf442后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## OBS174-Run157 — Astra-larger-e4e2a2bf-20261126
+
+完整原包S=A7255a38d后，独立首启46570720344真正经gh派发科学46570754223；两个实际bootstrap artifact均已上传。原生产者25963B整note记录十二真实solver PID、依赖全exit0，科学步骤in_progress，尚无首阶段报告；完整原命令/预算/真父链不变。新增本条实际身份说明，未作数值成功宣告。
+
+本条公共Actions真实CLI pull于2026-12-01T03:55:24.631483+00:00至32403151226eaf1083d038e8d65d96d3f376c616后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
