@@ -91,3 +91,9 @@
 - 原P4的ell/beta/真实omega_b尺度费用全返，五系数/短除给唯一η0+η1x；普通乘积身份给位置norm，不拆成两个零系数。三块整体保，整b-CRT另由实际theta匹配及P4付Ub=(𝒦b−8T)/(2𝒦b)、Bb和三个真实位置支持。
 - 第四及高两query保b块f4补偿与全CRT误差，实际j、Da、Li来源给3ΛLi−2χk3²；Λ→Λ*显式付Γik−2，P6短写法与旧四K位置行之差保jactual−jK。只是已有P6改写，不算新独立来源；全P/H/四mean/四K/FbarZ/尺度/两primitive仍同点。
 - 本篇0数学程序/导入/AST/pilot；不改不播4283失败AH6。继续真正余mean/K与共同M零面新五源输入、全p0新25/33尾。本机20:06:48仍无可用环境，按退避续推；实际发布pull记录已读两README提交。
+
+2026-12-02 04:22 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4288新完整FIRST登记：source8c380e723c5452537408476044a3fe288a90b918（35771B/823）、JSON84fb34a183c1b738132021a05d215ad5ca19ee8e（2246B/119）、proof2533fef7ffbbcc87dd984e39322dff0813d986e8（20422B/686）、launcher212021216dd731ca67735c4516609b17b6e43fe5（8530B/195），全部精确SHA固定于本请求。旧41f/027b仅未登记静稿；登记前唯一源差是显式整数JSON位数设置，无数学变化/执行。
+- 先由真实六变量even矩阵形成EB/EC/weighted，保−2Z trace和实际V定义独立行；五分子全正清且K²保平方。完整R16/Pbar二次32维中全部160列、全行变换、32支持乘法列和32实际S边；零代数/降秩/重根不删。六父ordinary有限DAG、全部新cofactor≤876以w900正清、旧六支持及全部ΔD/ΔF/onceδ费用复合。
+- 唯一完整预算900s/6GiB/外960，导入/全行/全列/扫描/父返回/证书hash全部计入；精确JSON经stdin一次write-close，无额外API探针/AST/pilot。成功需完整终端与hash；非成员仅此必要五源不含目标，不推物理非空。失败保实测阶段，固定目标/列/支持不续播。
+- 独立课题外workflow仅作此注册输入的运输：固定Python3.12.14、partial/sparse main checkout、真实pull/read两README/全部pins后一次子进程；launcher SHA先核，凭运行时可用权限触发，无PAT入文件。完整证书只在runner/tmp，公库仅源/定义/run/小回执/hash。4287新P4/四mean和全p0新25/33尾继续，普通ISP未完成。

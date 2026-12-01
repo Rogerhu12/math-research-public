@@ -1,0 +1,119 @@
+{
+  "schema": "R150-unit311-common-M-actual-three-means-S32-v1",
+  "source_blob": "8c380e723c5452537408476044a3fe288a90b918",
+  "source_sha256": "129ad4e3c54da0bb2d45102b7d5f6ea88bf7ce750e52a5687cedf5f0a73d3697",
+  "budget": {
+    "inner_seconds": 900,
+    "memory_bytes": 6442450944,
+    "outer_seconds": 960
+  },
+  "variables": [
+    "r",
+    "Z"
+  ],
+  "universal_variables": [
+    "g",
+    "b",
+    "c",
+    "U",
+    "W",
+    "ell"
+  ],
+  "parents": {
+    "weight_proof_blob": "baa3f4767f752bcae098f9acc567a319274cee85",
+    "M_proof_blob": "5a5b1e7ee147afe677fbabd9db1d5a428ec3a245",
+    "seven_pure_proof_blob": "50eea3e6063ea276eaeda99f5ddf0fa5c8ca678f"
+  },
+  "polynomials": {
+    "P_Z_rows": [
+      [
+        -96,
+        24,
+        -28,
+        20,
+        -3
+      ],
+      [
+        0,
+        264,
+        -48,
+        4
+      ],
+      [
+        0,
+        0,
+        32
+      ]
+    ],
+    "K_Z_rows": [
+      [
+        96,
+        -16,
+        -52,
+        8,
+        1
+      ],
+      [
+        0,
+        -272,
+        56,
+        10
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ],
+    "A_r": [
+      -101,
+      20,
+      2
+    ],
+    "H_r": [
+      -136,
+      28,
+      5
+    ],
+    "B_r": [
+      -288,
+      56,
+      76,
+      4,
+      -5
+    ],
+    "C_r": [
+      96,
+      -16,
+      -52,
+      8,
+      1
+    ]
+  },
+  "source_order": [
+    "K_squared",
+    "actual_second_moment",
+    "simple_mean_sum",
+    "simple_mean_opposite_linear",
+    "weighted_mean"
+  ],
+  "basis": {
+    "r_count": 16,
+    "Z_count": 2,
+    "order": "Z-major_then_r-increasing"
+  },
+  "column_order": "source-major_then_basis-order",
+  "support_order": [
+    "r",
+    "Z",
+    "t",
+    "pi_num",
+    "disc_num",
+    "edge_num"
+  ],
+  "target_power": 32,
+  "certificate_path": "/tmp/R150-unit311-common-M-actual-three-means-S32-certificate.json",
+  "scope": "Only the full original J_M=I+(Dcal,Xi,M_B,M_C) on general 311; no p-zero unit migration.",
+  "purpose": "One registered full actual-even five-row ordinary membership input; no prior calculation is replayed.",
+  "output_policy": "Expanded ordinary certificate only in transient storage; public repository receives definitions, source, input, run receipt and hashes."
+}
