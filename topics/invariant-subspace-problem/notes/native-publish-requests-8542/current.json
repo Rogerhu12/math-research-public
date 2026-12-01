@@ -1,40 +1,39 @@
 {
-  "number": 4264,
-  "message": "ISP exclude entire curvature-zero F-zero face by full original means and ordinary sixteen-column certificate",
+  "number": 4266,
+  "message": "ISP recover entire Xi-zero ell and seven original pure weight conditions over the same three-variable base",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4264一般311整p0的F0由真P2/E2/两simple mean普通闭，整图付F；4260的1−2a/二次moment范数与全25高源继续。4263 strictsum2准确J0=0整C0/同A二次三原行六列、首一纯权16给比值核≤64/相对幅度≤192，位置/δ/Γ/28/K及J0开图续。4262整𝒟0的Xi0付bε/K5及两头cover、normal平方/双P-N保，Θ5零面续；4259整V已付。其余旧界/图/算子桥开，成功/冻尾不播。"
-    ]
-  ],
-  "hReplacements": [
-    [
-      "全部原公式、费用常数、成功源和冻结负门保最新完整H、open及结果索引；压缩不关闭接口。\n\n",
-      ""
+      "- 外均值5：4266整𝒟0的Xi0以旧pi消Z、两头恢复ell，全七真simple/mean落同三纯权底及整有序二次；真N4只给H4²，bε/K5/normal与双P-N继续，未闭/未Artin。4264一般311整p0付F，1−2a/二次moment范数与全25续。4263 strictsum2准确J0=0整C0/同A二次三原行六列、首一纯权16给比值核≤64/相对幅度≤192；位置/δ/Γ/28/K及J0开图续。其余原图/算子桥开，成功/冻尾不播。"
     ],
     [
-      "原全部公式、费用、来源和失败范围保最新完整H、open与结果索引；以下不关闭任何旧接口。\n\n",
-      ""
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，16:24再试仍无可用环境；公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库16:18:43真pull/readde8e9b0643538c631cec527ab82341d5754e44bd，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1615-8542.json)。"
     ]
   ],
   "openLines": [
     [
-      "**4260一般311整个准确p=0",
-      "**4264一般311整个准确p=0的F零面已普通排除，F及原1−2a/moment范数均已付款；全原相容仍开。** [完整714行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-F-zero-two-original-mean-sources-and-sixteen-column-ordinary-exclusion.md)在同D/trace的旧u、M尺度中，原P0与完整N2给对称两参数恢复；字面常数13及旧P支持付新d/h，保整有序qξ二次和全部f/权/节点/尺度费用。真P1/E1保原P0/E0项，P2首jet3aϑ²/2完整恢复Ko；原κE2/2及EB/EC共同常数给真实E6/G10，两式所有ordinary来源、星值逆和nil费用明列。完整模5四分块/六条Euc使固定16列可逆，adj返回1∈I+(p,F)，不称整p0空。4260半权整面排除付1−2a和Qt moment范数；4257实际BC权恢复/R2C依赖/首一Qt上的全25，4254有序δ/x/y及4247整五Gram/Phi继续保；其余T相关支持norm、高P/N、原五mean/实际K/两A/∞/位置/幅度仍同点。旧uv0等F0条件图未迁，4215七源/4233全20-S81及全部成功和冻结输入不播，继续全原共同相容。"
+      "**4262一般311整个𝒟0",
+      "**4266一般311整个𝒟0已付V；Xi零面完整ell恢复及七个真实pure条件落同一三变量底，原相容继续。** [完整832行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-whole-ell-two-head-recovery-and-seven-actual-pure-weight-sources.md)只用旧pi/Z等支持及4224既有(A,Q)覆盖，Xi/P2两行普通双向恢复T=bc ell/m并保Cpure，不付单头。实际N2恢复f，六个profile误差逐项同步D/d/F；同even算子和完整odd二次项给全部PB/PC/NB/NC/EB/EC，整有序U²−σU+π短除以旧Delta反演得六pure；第七行WX保2(a−1)ω及真正epsilon方向，普通返回κE2。真highN4的完整trace给H4，只把H4²作为必要源，原一次δ费不删。原P0以旧pi头消Z，所有新评价分母由原单位/差商按序付款；纯底为(σ,π,ω)，原有序二次和所有nil保，未称Artin或Xi0空。4262 bε/K5、(ell0,Θ5)覆盖、Θ5²normal全三平方及H3²、primitive双P/N十低恢复与二十高相容继续；五个N高尾仅结构依赖，Θ5整零面与Xi开部未闭。4253条件normal/Phi、4251纯A h²及全部实际K/位置/germ/尺度/∞/原高源保持同点与原范围；成功及冻结输入不播。"
     ]
   ],
-  "indexEntry": "- **4264. 已证明：一般311整个p0的F零面ordinary排除，整图支付F。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-F-zero-two-original-mean-sources-and-sixteen-column-ordinary-exclusion.md)：同D/trace的P0/N2与常数13恢复整支持，真P2首jet和κE2/两simple mean给E6/G10；四组完整模5系数/六条短除及固定16列adj返原1，全部有序根/nil/逆费/尺度保。原全25及真实位置高源继续，0数学执行。",
+  "indexEntry": "- **4266. 已证明：整Xi零面的ell两头恢复与七个真实pure源，同一三变量底和有序二次全部普通双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-whole-ell-two-head-recovery-and-seven-actual-pure-weight-sources.md)：用旧pi/Z覆盖接Xi/P2/N2，完整六profile费返回同D/F；两节点P/N/mean全六pure与保odd方向的WX给全部七原行，N4仅H4²，旧pi消Z及全部新评价逆费保。未付单头、未称Artin/空性，0数学执行。",
   "logLines": [
-    "4264完整714换行原稿f70f逐字登记：同u/M尺度运输D/trace，真P0/N2恢复两参数，常数13付d、旧P付h；整qξ保两根及全部原参数/逆费用，不取几何点。",
-    "真P1/E1保P0/E0差，P2首jet3aϑ²/2恢复Ko；原κE2与EB/EC常数的node/ell/odd全部项返E6/G10。完整四分块44个F5系数和六条Euc已核，固定16列adj回原1∈I+(p,F)。",
-    "仅整p0付F，全25/其它Norm/高PN/位置/尺度仍开；既有uv0 F0与a-half范围准确去重。0程序/FIRST，旧成功/冻结尾不播。HANDOFF两处重复归档说明统一由顶部完整索引承接。",
-    "4263于16:03:18真推11082e4db78cde15c9a74733a3daec6a2cdfc939，末read623cda3f441607d9609b21cf941a8e192807bbc1，两README不变；每条继续独立原生pull/rebase/push。"
+    "4266完整832行登记：原稿只明晰函数迹用语并指向4262已刊元数据；4224旧两头与Xi/P2普通双向恢复ell，实际N2和六profile误差同步全部D/d/F。",
+    "同一even D逐项给PB/PC/NB/NC/EB/EC，旧Delta短除保六pure；真实epsilon方向与2(a−1)ω给第七WX并返κE2。N4完整K22及尺度只付H4²，原一次δ费保。",
+    "原P0以旧pi消Z，三纯坐标与整个有序U二次、所有nil/原K/germ/高PN和尺度同点保；底环Artin及原空性仍开，无程序/导入/FIRST，成功冻尾不播。",
+    "4264已真推5723fb2541a556c0e0b16629b48924e4692089c4；私库1615单次真pull于16:18:43/readde8e9b0，两规矩/QUEUE准确，小回执仅元数据。本机16:24仍不可用，继续原生runner逐条pull/rebase/push。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-F-zero-two-original-mean-sources-and-sixteen-column-ordinary-exclusion.md",
-      "blob": "f70f54611c6928805b6dd46689871d571e14d957",
-      "sha256": "3f7b5d8e251cf0fca735cab1632d8b9fd8394b517932fa06dda00740d16c6de3"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-whole-ell-two-head-recovery-and-seven-actual-pure-weight-sources.md",
+      "blob": "50eea3e6063ea276eaeda99f5ddf0fa5c8ca678f",
+      "sha256": "fc07d75d80b20e418e018819c4e2aeb8900e012405183c2df163fa20a5dc8e1d"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-readpull-1615-8542.json",
+      "blob": "63b18bfec00ce911410313b5050bd299fbd2cc06",
+      "sha256": "7f516602a6e975fd65df55a4895175a6eddfdea0bb78f57dc017ea156a6055e2"
     }
   ]
 }
