@@ -59,6 +59,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B全球四元数§§4–5](results/R940B-finite-temporal-Fourier-coframes-and-their-material-rotation-axes.md)：实际谱阶m等最少单位角因子数；完整旋转loop的lift末号使连通材面m仅能偶数降阶。固定最大N后齐次q(c,s)全球有原共框正则性，免逐点选轴。N2由全球w/v及两点态代数式给出；真Jacobi及真二阶匹配后剩M3/M4闭合，两幅/厚仍另证。
 
+- [R938椭球旋转场刚性](results/R938-an-infinitesimal-rotation-field-on-an-ellipsoid-is-constant-on-a-closed-immersed-surface.md)：du=dX S且trS0；定长rank2片的Hopf微分延零及Radó排除，rank1由C² Sard全局正则水平圈迫使闭直线而排除。全球C²两轴夹角恒定时任两公共钟只出刚体；变夹角、一般有理位置及仅C1旋转场仍开放。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

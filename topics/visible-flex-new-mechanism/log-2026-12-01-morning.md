@@ -477,3 +477,14 @@ C¹时间取值C²空间由统一线性空间平滑及时间平滑合法把已�
 原2b0fef9主文保留，0214b7765e06948eb30a5b0f94db68856df9e916仅新增§§4–5，root逐式核。每点局部降阶给k≤m而k旋转乘积coframe度≤k，故k=m；唯一proper frame rotation的初值1 quaternion lift在2π为(−1)^m，连通材料上定号。用(c²+s²)^((N−m)/2)统一次数N，并在N+1固定斜率插值恢复全部global coefficients，因此轴在最高系数零集不延续不会破坏全局q。此处正则性与原coframe一致，未额外升级C1为C2。
 
 二谐q=(1−s²|w|²/2,cs w+s²v)，w·v=0、|v|²=|w|²(1−|w|²/4)，w=0点整圈不动。初值真dV=w×dX与真dW=([w]²+[v])dX才关闭前两系数；gauge w'=c0+αw、v'=d0+αc0×w+α²v+βw逐项核。全部M1..4由同q推得，剩M3/M4只在前两真实闭合已成立时可独列。首阶加小真bend及全局刚角速度可选两全轴，但二阶长度/正交限制未自动解决。没有非刚闭族声明。一般lossless背景主源https://thesis.caltech.edu/711/已实际打开核作者/年份/摘要，不把背景因子法算作本题完成。
+
+
+## 2026-12-01 — 闭C²浸入上值落椭球边界的旋转场必恒定
+
+<!-- reviewed-publication-key: r938-ellipsoidal-infinitesimal-rotation-field-rigidity -->
+
+完整a1cb4a1619e00c26e891a7c723fea3bccbfdcce7根逐段核。常移及L^TL=P经cross恒等式将椭球边界规约定长。闭合u×dX给du切向、trS0；rank2开集u=±rn使S对称Codazzi迹零。其边界rank≤1且对称迹零迫S0，Hopf差分延零连续，非零处holomorphic，Radó后若非零则rank2稠密且X全最小，与闭浸入坐标harmonic矛盾。
+
+全局rank≤1时非零du点选f=e·u。uC²确保Sard给整个闭面正则值；其圈上u局部仅依f，故imdu为空间固定直线，rank1迹零S²0令dX(TΓ)=imdu，闭正则曲线不可能处处切同一直线。保留uC²明确限制，不能自动用于只有C1的dV旋转。应用两轴角点积常量给每时u定长，允许两个不同C1公共钟；same-clock可细分常两轴或a=−b相消。既有单谐弱Codazzi原稿作内部证明接口，Radó DOI保原引用；web DOI当前不可达，未声称外页已读全文。
+
+后续实际打开原刊研究论文 Øksendal, Proceedings of the Edinburgh Mathematical Society 26 (1983), 333–336，§3第335页直接陈述连续函数在非零集holomorphic即全holomorphic，末参考[10]核对Radó1924/Math.Z.20:1–6。主源 https://doi.org/10.1017/S0013091500004399 ，不依赖二手网站补证明。
