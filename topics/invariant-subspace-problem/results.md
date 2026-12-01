@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4274. 已证明：strictsum2全J以H4旧单位头恢复ri，真实G为两方向；六K普通等价四边，同点P6/四高H/四mean全保。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md)：完整P4/self/低H费和实际J/Z split投影，旧ib/cd枢轴及非零收缩误差都返原源；η整三次/28-FbarZ/∞/实际尺度不删，17496仅保原有限范围，0数学执行。
+
 - **4273. 已证明：整Xi零面由真实P4/N6、P5/N7和bare三Gram content回返三actual tail，完整七行/五mean保一次δ与混合平方费。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-actual-P4-N6-P5-N7-and-whole-three-tail-conic-recovery.md)：两个已有单位头三角恢复θ1/θ2，第三头字面为1；原P4/P5两向准确，不反Θ5/normal/Phi/五Gram。仍保全部原高PN与实际位置条件，0数学执行。
 
 - **4272. 已证明：整p0的simple总权n零面ordinary排空，n/P(eA)及两实际K位置组合Ξ±付逆。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-simple-total-weight-zero-ordinary-exclusion-and-actual-position-units.md)：两真mean完整偶odd三次经三个整数身份返非零常数，条件d逆与actual n误差有限下降；沿4257全BC费用运输npos/Ξ±。原385有限纯基与高25-27/位置相容续，0数学执行。

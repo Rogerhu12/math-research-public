@@ -363,3 +363,9 @@
 - bare三Gram显式逆与原nf给r3n3+r4n4+r5n5=1，全部中心组合恢复第三tail；未迁旧ell0的normal η或四minor付款，Theta5不倒，全部θ仍为实际ambient条目。
 - 七行/完整Rf含superdiagonal减项，trace及五合流mean各尺度和Gram定义费用全返；F0/F1仅在J_X+(δ)，完整一次δ与全部混合平方保，全部高PN/actual Gram/原Z最后评价继续。
 - 纯手证明与静态文本，0数学执行或旧尾重播；geometry和stable仅核注明局部公式，根全文核；4272已main89b1fa932c5e35f765c4188b2c3a4c6c7f8d5810。每条实际partial pull/README差异/NFF rebase推送。
+
+2026-12-02 02:01 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4274完整1076行登记：真实Lb/Ne含self与P4比例费，H4对ri的头αsω/(Bλ)为旧unit；Da与四高H的同一点恢复使实际G=χGχ+ziGz，全部矩阵/Nz/普通差完整。
+- 真实J/Z收缩给六边模rank2 split投影，K决定χK/zK；原ib/cd旧单位枢轴将六K⇔四K，thetaJ/thetaZ全修正保。P6正乘原父与H9依赖逐项显示，四mean不删。
+- 原低H/P4/P5/raw/self/Ev/两primitive/∞及所有Γ尺度全双向；原28-FbarZ与η³=χK整三次同点保，17496界不扩范围，未称位置函数独立或图空；0数学执行/旧尾重播。
+- 本题notes中的纯文本publication driver仅增加按已有tree元数据输出30个最大数据类文件路径/大小/SHA，供200MB容量维护；不读数据内容、不删除文件、不执行数学。17:56本机仍无环境，实际partial pull/README差异及每结论推送照旧。
