@@ -229,3 +229,10 @@
 - 原ordinary唯一负槽与actual N=p pure首式相较严格1:4；top的5/2二项式核补临界三份，完整上尾J保留。谐和数Bockstein变p+3/2上参数，参考常数/source首p仅落原导数行。
 - 同CM高Hodge共振只给R₀倍数；actual strict display的Z正则且Z^p低窗仅常数，经原共同根删除后得到全局v₂/h^(p+1)来源和θ^(−p−1)完整高行。whole ordinary真实首p正则部分不删，Ob非零仍开。
 - O2独核critical/display与完整尺度，root全文再审及原源复核；区分residue参数x★与理想生成元x₀，所有总和先在I内除p。R1644已推6c465e68b669280605cd497515dbc20d743ee916；H压缩前逐字归档，无数学程序，小时pull01:25:34回执保留，O0–O6全OPEN。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1645 双高值与原V的全局单位行
+
+- 完整pf核以ε(y)=1唯一代表，Pg+S原norm准确等于平滑Robert轨；每个faithful角色导子仍pf，分布只乘Euler因子。已亲读OV Theorem3.5/Remark4.3与Rubin9.6/11.6，用有理faithful总指数和逐项上界真推出单角色格指数b，避免未取得1991正文的依赖。
+- 原χ局部log的a,a′两O坐标同时检测p次幂，b=0双零会给原selfdual V的未歧类群商而矛盾。除p^b后的真单位轨给有理p-relaxed行，分歧跳互换分辨finite；逐原B的1/2来自Fr_ℓ平方，未假普通行在B非零。
+- global及root全文独审、逐源核；R1642已推7293be582dcb1db8b85c03b15e2dbe9feb665cac。H前态逐字归档，01:52原生仍明确无可用环境；实际pull01:25:34，两README空差异，继续授权API非force。无数学程序，O0–O6全OPEN。
