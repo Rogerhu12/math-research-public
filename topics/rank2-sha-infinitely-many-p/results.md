@@ -157,3 +157,5 @@
 已证明：全原tame数的D范数/共轭比恰为±w_p^a w₂^((a+b)/9)，仅2/p支持；同一q保原affine及本原分母且令ell(w₂)=0,ell(w_p)=1，原完整加权除子读数=2d₀u_p·S e₊D*。 [完整证明](results/R1082-two-split-prime-units-and-one-residue-map-for-the-original-tame-symbols.md)。
 
 已证明：ω₂Q=ω₂T₁=0、ω₂T₂=N_G给原E/N的全旧严格负usual类ξ；其在真实mixed dual中的WC像与η像独立非零，皆在pure度2socle，故ξ不在可除部。 [完整证明](results/R1084-specified-old-strict-ordinary-class-over-the-neutral-plane.md)。
+
+已证明：同一完整物理z轨的三个顶配对乘子给res_N(X₁),res_N(X₂),res_N(Z)的实际双partial-norm-zero点；两正类同N cap而无cyclic cap，实际Y的两个部分范数均为Z，完整范数pZ。 [完整证明](results/R1084-both-protected-classes-in-the-complete-neutral-heegner-point-orbit.md)。
