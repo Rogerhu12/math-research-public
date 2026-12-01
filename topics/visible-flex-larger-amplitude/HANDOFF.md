@@ -134,4 +134,4 @@ root于2026-12-01T12:05:35.461379+00:00在公共Actions临时partial sparse clon
 
 - **R1271。** 真有限163每v片六函数、90反对称moment精确消完整横圈，只剩u一维Arb全覆盖严包；保初始/动warp、八基数和全F3绑定。[证明](results/R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md)及独立后验已登记，未跑或称有实际体积差；两嵌入的绝对体积区间分离才给δE>0。
 
-<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull d8afa28bc6b8796628bc36548c7d09fa672d9389
+<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 1b7b68ca3c386905d400bb0dd405766eea4ac3cd
