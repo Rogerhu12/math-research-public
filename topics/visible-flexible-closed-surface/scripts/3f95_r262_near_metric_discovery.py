@@ -10,6 +10,7 @@ from scipy.sparse import csr_matrix, vstack
 
 SOFT = {'own-initial-elliptic-branch', 'own-initial-curvature-release'}
 RETAINED = 'own-initial-retained-principal'
+PERSISTED = 'retained-physical-principal-ray'
 
 
 def observe(C, sliced):
@@ -51,6 +52,9 @@ def install(C, restore, pricing, physical_geometry, ceiling):
         return C.Contacts(grids, c, grids[0].s.curvature_search)
 
     def refresh(contacts, trial, retained, old_max):
+        for key in tuple(contacts.walls):
+            if key[0] == PERSISTED:
+                del contacts.walls[key]
         contacts.add(trial)
         c = contacts.c
         # The release heuristic substitutes a weak principal row at h=0
@@ -97,7 +101,7 @@ def install(C, restore, pricing, physical_geometry, ceiling):
         for rid, (ig, at, sign, pq, floor) in retained.items():
             grid = contacts.gs[ig]
             cov, value, _ = C.curvature_covectors(C.actual_six(grid, c, at), pq, -sign)
-            contacts.walls[(RETAINED,*rid)] = C.coefficient_row(grid,at,cov), value+floor
+            contacts.walls[(PERSISTED,*rid)] = C.coefficient_row(grid,at,cov), value+floor
 
     def retained_margin(grids, candidate, retained):
         smallest = None
