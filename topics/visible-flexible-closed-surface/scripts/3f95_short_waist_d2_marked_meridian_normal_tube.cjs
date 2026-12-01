@@ -8,7 +8,11 @@ const Gram=require('./3f95_short_waist_d2_marked_meridian_complete_gram.cjs');
 const R=require('./3f95_short_waist_d2_complete_meridian_reference.cjs');
 const {up,down,c,constant,add,neg,sub,mul,div,scale,abs,sum,um,ua,sqrtUp,sqrtLo,zero,one,trig}=Size.interval;
 const {physicalControls,native,graph,height,groupsSpectra,intervalDiv,sq,Vdot:dot}=Gram.geometry;
-const axis=c(.8625),rad=constant(.3833),cap=intervalDiv(one,rad);
+function shell(radius,center){
+ if(!(radius>0&&center>0))throw Error('invalid tubular geometry');
+ const rad=constant(radius);return {axis:c(center),rad,cap:intervalDiv(one,rad)};
+}
+const originalShell=shell(.3833,.8625);
 const norm=(a)=>a.reduce((s,z)=>add(s,sq(z)),zero);
 const cross=(a,b)=>a.map((_,i)=>sub(mul(a[(i+1)%3],b[(i+2)%3]),mul(a[(i+2)%3],b[(i+1)%3])));
 const sqrt=a=>[sqrtLo(a[0]),sqrtUp(a[1])];
@@ -66,7 +70,8 @@ function assemble(z,G,A,p,T,j,l,r){
   return [0,1,2,3,4,5].map(d=>co.map(a=>a[d]));
  });
 }
-function shapeGate(x,mode){
+function shapeGate(x,mode,geometry=originalShell){
+ const {axis,rad,cap}=geometry;
  const [p,v,u,a,b,d]=x,w=cross(v,u).map(neg),norm2=norm(w),area=sqrt(norm2);
  const rho=sqrt(norm(p.slice(0,2))),ray=Math.max(lowerAbs(p[2]),sub(axis,rho)[0]);
  if(area[0]<=0||rho[0]<=0)return {k:-1,normal:-1,rad:rho[0],ray};
@@ -114,7 +119,7 @@ function setup(field,physical,steps,correlated=false){
  return {physical,ref:arcs,spans:charts.map(z=>z.rows.slice(1).map((r,i)=>{
     const a=z.knots[i],b=z.knots[i+1],h=sub(c(b),c(a));return {a,b,h,p:physicalControls(z.rows[i],r,h)};}))};
 }
-module.exports={setup,sampledGrid,six,shapeGate,assemble};
+module.exports={setup,sampledGrid,six,shapeGate,assemble,shell};
 
 function units(x){
  if(x===0)return 0n;const v=new DataView(new ArrayBuffer(8));v.setFloat64(0,x);const b=v.getBigUint64(0),

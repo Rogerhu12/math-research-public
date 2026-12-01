@@ -34,9 +34,10 @@ function pair(dir,initial,childFile){
  if(q.hist.length!==9||previous!==childHash)throw Error('missing nine-step record');
  return {a,b:{...a,tags:[...a.tags.slice(0,-1),childHash],physical:[...a.prior,{R:q.R,M:q.M,c:q.coefficients,inner_equator_free:true}]}};
 }
-function measure(mode,dir,initial,child,out){
+function measure(mode,dir,initial,child,out,levels=15){
  const {a,b}=pair(dir,initial,child);
- if(mode==='gram'){
+ if(mode==='tube')Open.geomData(b,out,levels);
+ else if(mode==='gram'){
   const parent=Gram.create(a.field,a.physical,a.chart,128,8192,true,true);
   const w=Gram.pointWitness(parent,4374,.5165562913907285,true);
   if(!(w.lower>.07701725256))throw Error('parent point did not separate');
@@ -48,8 +49,8 @@ function measure(mode,dir,initial,child,out){
 }
 module.exports={solve,pair,measure};
 if(require.main===module){
- const [mode,dir,initial,child,out]=process.argv.slice(2);
+ const [mode,dir,initial,child,out,levels]=process.argv.slice(2);
  if(mode==='solve'&&child)solve(dir,initial,child);
- else if((mode==='gram'||mode==='size')&&out)measure(mode,dir,initial,child,out);
+ else if(['gram','size','tube'].includes(mode)&&out)measure(mode,dir,initial,child,out,Number(levels??15));
  else throw Error('usage: solve DIR 54a7.json NEW.json | gram|size DIR 54a7.json NEW.json RECEIPT.json');
 }

@@ -155,10 +155,11 @@ def radial_coefficients(spans,modes,coeff,q,inner_free):
     return np.where(orders%2,odd@values,even@values)
 
 
-def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),frame_id="e296",full_group=None,material=None):
+def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),frame_id="e296",full_group=None,material=None,additional_full=()):
     xs,yy,bx,bp,groups=read(root,ids,native,controls)
     arc,total,primitive=integration(xs[2][-1])
-    if full_group is not None:
+    full_groups=((full_group,)+tuple(additional_full)) if full_group is not None else ()
+    if full_groups:
         full_arc,full_length,_=integration(1.)
         if not 3.138 < full_length < 3.142:
             raise ArithmeticError('invalid full meridian arclength')
@@ -197,8 +198,7 @@ def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),fr
                         x=x+cs[:,:m+1]@real[:m+1]
                         y=y+sn[:,1:m+1]@real[m+1:2*m+1]
                         z=z+cs[:,:m+1]@real[2*m+1:]
-                if full_group is not None:
-                    nr,m,coeff,inner_free,_=full_group
+                for nr,m,coeff,inner_free,_ in full_groups:
                     q=full_arc(j,float(t))/full_length
                     real=radial_coefficients(nr,m,coeff,q,inner_free)
                     x=x+cs[:,:m+1]@real[:m+1]
@@ -238,6 +238,8 @@ def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),fr
     report=dict(entity=list(ids),arclength=total,meshes=receipts)
     if full_group is not None:
         report.update(replacement_material=material,added_full_meridian_group=full_group[4],full_arclength=full_length)
+    if additional_full:
+        report['subsequent_full_meridian_groups']=[group[4] for group in additional_full]
     (out/'mesh-check.json').write_text(json.dumps(report,indent=2)+'\n')
 
 

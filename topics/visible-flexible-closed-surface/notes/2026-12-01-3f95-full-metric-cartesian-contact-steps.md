@@ -13,3 +13,17 @@ The physical field, all nine accepted records and both parent identities can be 
 ```sh
 node 3f95_short_waist_d2_complete_metric_contact_steps.cjs "$fields" "$base54a7" "$parent1962" "$work/187b.json"
 ```
+
+## Continuous fixed-metric comparison
+
+The whole-angle, whole-meridian calculation for 187b gives the outward decimal upper bound **0.04750000000000001**, strictly below the parent point bound **0.07079120474544460**. Starting with all 392 original radial intervals, including the altered outer 216, the three resolutions accept 267, 64 and 372 terminal leaves. Four leaves require the stationary-marker allowance. At every level the paid numerator and the unfinished cells sum to the full width; the last numerator is 15576890575604482885591488987660288 in units of 2⁻¹¹² with no unfinished cells. Body rotation and the actual endpoint-marker estimate apply at all phases.
+
+An independent complete-position bound gives the three chart radii at most 1.572969528870840, 1.652328839981140 and 1.861036919228766. All 216 altered outer spans occur in that third chart. Twice the maximum plus the two stationary-marker allowances bounds the actual diameter by **3.722074638457533**. The material lower bound exceeds 0.19300000000663. Transversality exceeds 0.12019283025 and the chord between marks 2 and 3 changes by more than 0.03368766824. On a third independent numerical grid the Gram peak was 0.037586492 and the maximal absolute principal curvature was 2.61025185. The complete radius-0.375 tube with reference-circle radius 0.85 is being verified independently. Endpoint image incongruence uses transversality and global embeddedness.
+
+Run the additional consumer on all three physical archives.
+
+```sh
+node 3f95_short_waist_d2_full_contact_certificate.cjs gram "$fields" "$base54a7" "$parent1962" "$work/187b.json" "$work/187b-gram.json"
+node 3f95_short_waist_d2_full_contact_certificate.cjs size "$fields" "$base54a7" "$parent1962" "$work/187b.json" "$work/187b-size.json"
+node 3f95_short_waist_d2_full_contact_certificate.cjs tube "$fields" "$base54a7" "$parent1962" "$work/187b.json" "$work/187b-tube.json"
+```

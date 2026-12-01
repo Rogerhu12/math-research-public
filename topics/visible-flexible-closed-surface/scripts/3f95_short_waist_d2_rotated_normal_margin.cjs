@@ -9,7 +9,7 @@ const dot=(a,b)=>a.reduce((z,x,i)=>add(z,mul(x,b[i])),zero);
 const norm2=a=>a.reduce((z,x)=>add(z,G.sq(x)),zero);
 const cross=(a,b)=>a.map((q,i)=>sub(mul(a[(i+1)%3],b[(i+2)%3]),mul(a[(i+2)%3],b[(i+1)%3])));
 const ip=(a,b)=>a.reduce((s,x,j)=>s+x*b[j],0);
-function bound(six){
+function bound(six,radius=.3833){
  const [,v,u,a,b,d]=six,w=cross(v,u).map(neg),a2=norm2(w),area=[sqrtLo(a2[0]),sqrtUp(a2[1])];
  if(area[0]<=0)return -Infinity;
  const n=w.map(z=>G.intervalDiv(z,area)),nmid=n.map(mid),v0=v.map(mid),u0=u.map(mid);
@@ -35,7 +35,7 @@ function bound(six){
  const tan=(x,y)=>v.map((z,i)=>add(scale(x,z),scale(y,u[i])));
  const acc=(x,y,t,s)=>a.map((z,i)=>add(add(mul(mul(c(x),c(t)),z),
    mul(add(mul(c(x),c(s)),mul(c(y),c(t))),b[i])),mul(mul(c(y),c(s)),d[i])));
- const w1=tan(x,y),w2=tan(t,s),cap=G.intervalDiv(c(1),constant(.3833)),
+ const w1=tan(x,y),w2=tan(t,s),cap=G.intervalDiv(c(1),constant(radius)),
   q1=projected(acc(x,y,x,y)),q2=projected(acc(x,y,t,s)),q3=projected(acc(t,s,t,s));
  let lower=Infinity;
  for(const sign of [-1,1]){

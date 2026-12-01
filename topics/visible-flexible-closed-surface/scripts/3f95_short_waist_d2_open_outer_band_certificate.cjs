@@ -18,24 +18,25 @@ function input(dir,params){
  const chart={...marked,normalizationRange:range},prior=data.physical.map(g=>({...g,normalizationRange:range}));
  return {field,chart,prior,physical:[...prior,{R:p.R,M:p.M,c:p.coefficients,inner_equator_free:true}],tags:[...data.tags,p.material,known],cut,ring,native:data};
 }
-function geom(dir,params,out,limit){
- const d=input(dir,params),seen={...Sparse},I=Size.interval;
+function geomData(d,out,limit,radius=.3833,axis=.8625){
+ const seen={...Sparse},I=Size.interval;
+ const shell=require('./3f95_short_waist_d2_marked_meridian_normal_tube.cjs').shell(radius,axis);
  let inBand=false;
  seen.six=(o,j,i,l,r,T)=>{inBand=j===5&&l>=d.cut;return Sparse.six(o,j,i,l,r,T);};
  seen.shapeGate=x=>{
-  const g=Sparse.shapeGate(x);
+  const g=Sparse.shapeGate(x,'tube',shell,radius);
   if(inBand){
    // On the outer annulus V_z>0, z(1)=0 and rho>axis prove that
    // this equatorial circle supplies the unique positive meridian ray.
    const [p,v]=x,lower=p.slice(0,2).map(z=>Math.max(0,z[0],-z[1]));
    const rho=I.sqrtLo(I.down(I.down(lower[0]*lower[0])+I.down(lower[1]*lower[1])));
-   g.ray=Math.min(v[2][0],I.down(rho-.8625));
+   g.ray=Math.min(v[2][0],I.down(rho-axis));
   }
   return g;
  };
  const modules=Object.fromEntries(Object.keys(require.cache).filter(k=>path.basename(k).startsWith('3f95_')).sort().map(k=>[path.basename(k),hash(fs.readFileSync(k))]));
- const key=hash(JSON.stringify([d.tags,modules,2048])),rows=d.field.charts.flatMap((ch,j)=>ch.knots.slice(1).map((b,i)=>[j+3,i,ch.knots[i],b,[[0,64]]]));
- let state={key,fields:d.tags,sources:modules,radius:.3833,alwaysDouble:true,progress:null,rows,history:[{level:-1,angles:64,paid_numerator:'0',paid_bounds:{k:Infinity,normal:Infinity,rad:Infinity,ray:Infinity}}]};
+ const key=hash(JSON.stringify([d.tags,modules,2048,radius,axis])),rows=d.field.charts.flatMap((ch,j)=>ch.knots.slice(1).map((b,i)=>[j+3,i,ch.knots[i],b,[[0,64]]]));
+ let state={key,fields:d.tags,sources:modules,radius,axis,alwaysDouble:true,progress:null,rows,history:[{level:-1,angles:64,paid_numerator:'0',paid_bounds:{k:Infinity,normal:Infinity,rad:Infinity,ray:Infinity}}]};
  if(fs.existsSync(out)){state=JSON.parse(fs.readFileSync(out));if(state.key!==key)throw Error('different geometric forest');}
  if(!state.rows.length)return;
  for(let level=0;level<limit&&state.rows.length;level++){
@@ -45,7 +46,8 @@ function geom(dir,params,out,limit){
  }
  if(state.rows.length)process.exitCode=1;
 }
-module.exports={input,geom};
+function geom(dir,params,out,limit){return geomData(input(dir,params),out,limit);}
+module.exports={input,geom,geomData};
 if(require.main===module){
  const [mode,dir,params,out,arg]=process.argv.slice(2);
  if(!out)throw Error('usage: gram|tube|size INPUT PHYSICAL.json OUTPUT [TUBE_LEVELS]');

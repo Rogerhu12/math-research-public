@@ -37,8 +37,8 @@ function sampledGrid(n,ids){
  }
  return {n,m,cs,sn,err,spread:{sn:es,cs:ec}};
 }
-function gate(x){
- const b=T.shapeGate(x,'tube');if(b.k<=0)b.k=Math.max(b.k,Rotate.bound(x));return b;
+function gate(x,mode='tube',geometry,radius=.3833){
+ const b=T.shapeGate(x,mode,geometry);if(b.k<=0)b.k=Math.max(b.k,Rotate.bound(x,radius));return b;
 }
 function setup(field,physical,panels,rows,stream=false){
  const needed=new Set(rows.map(r=>r[0]+'/'+r[1])),ranges=[3,4,5].map(j=>{
