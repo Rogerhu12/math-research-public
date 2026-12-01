@@ -133,3 +133,5 @@ root于2026-12-01T12:05:35.461379+00:00在公共Actions临时partial sparse clon
 - **R1270。** 真候选曲率Kr<1时，短材料路<π/K或弦>2r与embedding/reach>r等价；弱界亦付。稠密方向wrap图给真实全变g距离的统一上逼近，严格全时余量保证有限证书终止；绑定163全有限字/初始改形/二jet，尚非其达标证书。[完整证明](results/R1270-a-strict-two-test-characterization-of-thickness-and-a-terminating-path-graph-certificate-for-the-frozen-run163-torus.md)。
 
 - **R1271。** 真有限163每v片六函数、90反对称moment精确消完整横圈，只剩u一维Arb全覆盖严包；保初始/动warp、八基数和全F3绑定。[证明](results/R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md)及独立后验已登记，未跑或称有实际体积差；两嵌入的绝对体积区间分离才给δE>0。
+
+<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull b4ca489eec4310da20ce73ae5ad35cd8dc1437f3
