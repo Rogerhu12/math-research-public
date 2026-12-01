@@ -53,7 +53,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保、1328804094663ns。仅旧q7f39be47…固定几何：两端任何共同g的op误差>1e−4，真短弦非零时窗reach<.048。全q/整D/两幅/原费保原证；新真3和后续实际实体另按自身场继续。
 
-[共材真3的两个严格门](results/R938-a-metric-and-a-reach-obstruction-for-the-attained-three-change-coherent-motion.md) q c654845a…/g c8b1ff33…；原46603953386八界：固定同标任何g η>.46，真geot .7899847至.7900153的同像法球给reach<1058/20225<.053，而.1D0>.065，纯重标仍败。实际新setup46613903337/15467844066因JSON标签list而0试；原支撑/零系数/真实费在档，恢复须读账不记0。继续该真3完整场及实际坏点的非零XYZ，原整D≤.8、两严幅/τ.08守同端。
+[共材真3严格门→实球修形](results/R938-a-metric-and-a-reach-obstruction-for-the-attained-three-change-coherent-motion.md) q c654845a…/g c8b1ff33…；固定同标任g η>.46；真geot .7899847至.7900153的同像reach<1058/20225<.053，而.1D0>.065，纯重标仍败。setup46613903337/15467844066因list标签0试，费存原档待读不记0。四件a40e57复用原支持/零系数，恢复tuple；在真实坏点添可用XYZ并每试清零材图单查原物理两序球，须不恶化且全注册Gram降。原整D≤.8、两严幅/τ.08守同端；全g/厚仍开。
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 
