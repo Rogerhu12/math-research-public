@@ -73,3 +73,5 @@
 已证明：原E137/K−7导q的完整136属/32/Hall迹S，对正比例q及p>x^.67真非挠，并在整MW格模p有≥(p+1)/2长轨道。固定CM Cayley系数高度O(n log n)，Pila五对独立与r=11去r ST有界测度给c10s最终非零；q处原isogeny分支与一层quasi-canonical uniformizer保全角，删除o(x/log x)分母后直接证原点非挠。真正Gauss算子A#A=p及Baker–Silverman固定E/K^ab高度下界，给S∉X^((p−1)/2)M_p；仍不推出r=0/原首矩。 [完整证明](../results/R1082-a-long-residual-orbit-for-the-complete-hall-trace-on-the-original-elliptic-curve.md)。
 
 已证明：原全136/32/Hall迹S的r=vX(S)<(p−1)/2，首个非零真二项导数恰D_(r+1)S，唯一下降为H¹(K,E137[p])非零类y。对同一正比例q/p删O(x^.99)固定点坏约化后，P137与E959负点在q读满有限二维面。逐处unram norm/Kummer证明y在q外usual；q处D1T实际cocycle读−T且纯transverse。全局PT迫loc_q y=0，负usual仅已知rank1线又排r奇，故r偶、首非零阶奇，y为正usual且strict q。r=0及Sha像仍未付。 [完整证明](../results/R1082-the-first-surviving-original-hall-binomial-is-positive-usual-and-strict-at-q.md)。
+
+已证明：存在δ>0及无穷不同p，每个p有至少p^δ个不同q的原全136/32/Hall迹，残轨各长≥(p+1)/2。Pollack统一二余类Brun界剔h≤x^ε成本O(εx/log x)，从正比例large-p族保留足多长h并鸽巢；没有使用随p增长的Chebotarev。各真p次环类域由唯一q惯性线性无关，合成域无E[p]。不同轨道间关系只能落在各一维socle，精确维数=Σ(ℓ_i−1)+dim span(y_i)，没有把这些通常基域类的独立性当作已证。 [完整证明](../results/R1082-many-complete-original-heegner-circles-at-one-study-prime.md)。
