@@ -37,6 +37,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1637](results/R1637-original-complete-marked-Cartier-blocks-and-moving-last-row.md)将附加B=1纳入方阵𝒟_c，det=P(1)^(p−3)det C_c；规范真Gram读−6m²，不除母范数。原r₀与两偏置在可逆T上成为完整仿射行(8)，所有端槽保留。移动标记的末行(9)保整pth插值和，实际14985d₃−30914d₂在P3下于λ=1恰简单零、物理λ=1−s³恰三阶；未假邻点P3，也未证与全部pth补矛盾。
+
 [R1633](results/R1633-original-short-Frobenius-reader-and-complete-Cartier-determinant.md)原节点线性J将全P3变普通短窗，外σ保留；F_H=s^p/P₀在同一坏素图乘标，三个∞的sQ余项不能删。全部内点通过真实正Hodge输入给Cartier基，规范测试S=X^(k−2)读1并固定χ，另保B=1。三极C_c的完整det为二项乘积·P₀^(p−3−c)·Disc(P)^((p−5)/2)，宽列核cP+2BP′；原r₀是第二C_n首行加规定末项(9)。未以全块可逆/规范单位替实际P2/P3失配。
 
 [R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)原P2恰为完整r微分的唯一两端有理原函数E，给与截短Miller的全部高差；r†只保P2，不假保前缀/P3。t=4B(1−B)半域保全增长窗；P2全部权λ_j/λ₀=(-a)_j(-2a)_j/(3g)_j²逐项为单位。完整P3为各g行两支，中央t=1、附加B=1、x^(p+1)和外Frob全保；未据权单位判指定和非零。

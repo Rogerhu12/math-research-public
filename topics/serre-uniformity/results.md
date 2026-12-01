@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **含附加标记的完整双Cartier行与指定组合的移动末行**：[R1637](results/R1637-original-complete-marked-Cartier-blocks-and-moving-last-row.md)将附加B=1纳入方阵𝒟_c，det=P(1)^(p−3)det C_c；规范真Gram读−6m²，不除母范数。原r₀与两偏置在可逆T上成为完整仿射行(8)，所有端槽保留。移动标记的末行(9)保整pth插值和，实际14985d₃−30914d₂在P3下于λ=1恰简单零、物理λ=1−s³恰三阶；未假邻点P3，也未证与全部pth补矛盾。
+
 - **原P3短Frobenius读取、P2物理乘标与全三极Cartier判别式**：[R1633](results/R1633-original-short-Frobenius-reader-and-complete-Cartier-determinant.md)原节点线性J将全P3变普通短窗，外σ保留；F_H=s^p/P₀在同一坏素图乘标，三个∞的sQ余项不能删。全部内点通过真实正Hodge输入给Cartier基，规范测试S=X^(k−2)读1并固定χ，另保B=1。三极C_c的完整det为二项乘积·P₀^(p−3−c)·Disc(P)^((p−5)/2)，宽列核cP+2BP′；原r₀是第二C_n首行加规定末项(9)。未以全块可逆/规范单位替实际P2/P3失配。
 
 - **全部低next-p Abel列与原饱和格完整Hensel障碍**：[R1636](results/R1636-original-all-low-next-p-Abel-coefficients-and-saturated-Hensel-obstruction.md)全部低next-p列共享同一实际CM参考导数Z_CM；(18)用原ordinary分子𝔅_N、完整full-Weil γ和真实高Γ读取，保首p regular与全图拼接。实际源w=β_src(δ/ε)³ modp²，β首p位只沿−p b_src w F̄′，在原导数商才可删除。结合R1423/HP中高列得同一I/pI完整Ob式(25)，低列总和先在I内除p，保加法carry/inactive。尚未证明指定Ob非零或原E_M末行非包含。
