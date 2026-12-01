@@ -1,0 +1,35 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-two-principal-phase-fifth-order-tests-and-conditional-sixth-order-range",
+      "message": "Reduce all phases of each mixed ray to two exact fifth-order tests and conditional sixth-order solvability",
+      "map": {
+        "results/R935-two-radial-fifth-order-tests-for-all-phases-of-each-mixed-octic-ray.md": "93965ba38ebbc18163c2b06973242eae696e14c2"
+      },
+      "title": "H114混合射线全相位的两个五阶标量及条件六阶解",
+      "hLabel": "H106完整四阶",
+      "h": "[H106四阶/五阶两轴](results/R935-two-radial-fifth-order-tests-for-all-phases-of-each-mixed-octic-ray.md) 三真射线各g已有全W1–4；H114全相位归两个主轴五阶work，至少一值真零才得W5，再去≤88有限共振可得W6，尚无此数值。H113各g真F0=X增载和原缺逆已推；H108/H112与H100/H101继续自然返回，H109厚界不迁。",
+      "open": "- [H114五阶两主轴](results/R935-two-radial-fifth-order-tests-for-all-phases-of-each-mixed-octic-ray.md)：三真根Pxx严格非零，四实Hessian秩2、核为尺度与(w e^{iα},v e^{3iα})相位。五阶剩余O,O′/6，旋转权强制O=c0+c2cos2α，两个主轴work至少一项本身为零才兼容；仅异号无用。S1/S2闭恒等消W4，条件W5后偶W6到88可解；原实际work仍待算，不排一般其他支。",
+      "log": "完整93965ba3由root唯一全文审查通过，核原两模潜能的实际仿射cofactor归一与H=traceII、共同detL因子，不把3/13不同meridian归一相加。原严格系数/根框给两外根Pxx>0、小根Pxx<0，BPxx及D s x非零，故Hessian恰rank2。新增cubic核使fifth向量变化恰同quartic Hessian，两个核方向配对不变；闭Schläfli对r、α取导得O′/6。六振幅/四P旋转权仅允许0,±2，相位反射给cos2α；π/2相位可在同一体坐标中用同x和q反号计算。逐项推核S0B1=-S1D及二阶外导恒等，消V4得O=<S1,Q(V2)>+<S2,B(V1,V2)>。主轴任一work精确零才可接完整V5，偶V6需额外非共振≤88；没有声称其已为零或完整非线性收敛。",
+      "index": "- [H114全相位五阶的两主轴work](results/R935-two-radial-fifth-order-tests-for-all-phases-of-each-mixed-octic-ray.md)：严格rank2与cos2α降维；条件六阶，真实标量未决。"
+    },
+    {
+      "key": "r935-smaller-radius-meridian-inverse-and-exact-two-jet-angular-work",
+      "message": "Transfer certified meridian inverses across radius loss and reduce fifth work to two-jets and exact angular integration",
+      "map": {
+        "results/R935-transferring-meridian-inverses-and-integrating-the-radial-fifth-work-from-two-jets.md": "5d19e508f1226ffed6d08c5fa07fb44ea2766168"
+      },
+      "title": "H115已有逆的跨椭圆复用与五阶work二jet精确消角",
+      "open": "- [H115逆范数与二jetwork](results/R935-transferring-meridian-inverses-and-integrating-the-radial-fifth-work-from-two-jets.md)：高频Neumann+低频多项式以已付大ellipse逆给小ellipse显式范数，Fredholm index0补唯一性，不重证旧逆。真三阶compat时C=adjJ/detg，S1/S2只需完整二jet；分子角频≤89，M>178的有限权精确消固定A+Bcos2φ分母。实际符号仍须完整径向有向积分。",
+      "log": "新5d19e508由root全文独立核。实际Green源码列支撑0..j与tail_green高输入范数下降均核：Q T=Q T Q，先解高频w后h−Aw严格低频多项式，以(R/r)^N转大ellipse已有逆；紧T与有限rank border使index0，右逆即真逆，统一参数矩形可用同界。几何式以H=sumκ约定，C=adj(N·Fij)/detG；真三阶度量系数消到t³，S1=2adjJ²/detg、S2=3adjJ³/detg。round cov Hessian去极点坐标除法，参考椭圆面detg=A+Bcos2φ>0；freq31+58/46+43≤89，M>178使N89乘权88无alias，给精确角积分而非分母截断近似。本文无新数值、无任何work符号/零值认定；后续径向证书和实际原输入仍须执行。",
+      "index": "- [H115跨ellipse逆和二jet精确五阶work](results/R935-transferring-meridian-inverses-and-integrating-the-radial-fifth-work-from-two-jets.md)：无需重证旧逆，角方向可精确消去，实际径向符号待证。"
+    }
+  ]
+}
