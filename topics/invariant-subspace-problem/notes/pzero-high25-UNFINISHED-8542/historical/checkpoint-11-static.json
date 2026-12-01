@@ -1,0 +1,114 @@
+{
+  "status": "UNFINISHED_STATIC_INPUT_NOT_REGISTERED",
+  "createdUTC": "2026-12-01T21:01:21Z",
+  "mathematicalExecutions": 0,
+  "importsASTPilots": 0,
+  "firstRegistered": false,
+  "inputGoal": "whole original p=0 with all 25 physical residuals and all 33 original labels",
+  "supersedesCheckpoint": "d2b554439acbcdf2a67306a53f5cb2865cca1735",
+  "historicalEightPinsRetained": true,
+  "moduleCount": 11,
+  "modules": [
+    {
+      "name": "arithmetic",
+      "filename": "whole-pzero-high25-arithmetic-UNFINISHED-8542.py",
+      "blob": "21dbaef216e1554f0f77203fd1821f314bab03ac",
+      "bytes": 18549,
+      "newlines": 454,
+      "sha256": "971273ba3796ac898db63b368e545d796c11cf3f6f8175b6b698cd8f5d4dea69"
+    },
+    {
+      "name": "finite",
+      "filename": "whole-pzero-high25-finite-UNFINISHED-8542.py",
+      "blob": "8b0fd6c28989d0f67984a67b1e47368ed1c07355",
+      "bytes": 19215,
+      "newlines": 401,
+      "sha256": "6cfa89b019784ab4709309a33b0b13d6c3f955efd067f35b27f02479bea241bd",
+      "supersedesHistoricalBlob": "c844d862197244fcdf616bdc0337f2227ad08265"
+    },
+    {
+      "name": "zmean",
+      "filename": "whole-pzero-high25-zmean-UNFINISHED-8542.py",
+      "blob": "7d297d9bf527ba2ba55319b300491d850878e984",
+      "bytes": 6256,
+      "newlines": 141,
+      "sha256": "b5a95ce46edb014d0192253b31f55c8cce0fa714c35079e7a0c492273a87526c"
+    },
+    {
+      "name": "original_model",
+      "filename": "whole-pzero-high25-original-model-UNFINISHED-8542.py",
+      "blob": "cefa73291905f25fee9da66ffc9467114e511867",
+      "bytes": 17666,
+      "newlines": 393,
+      "sha256": "ebbfb03bcf649bb897400575d3c4cafd426abd2d75db8ef8116fd500f2e08d71"
+    },
+    {
+      "name": "weight_dispatch",
+      "filename": "whole-pzero-high25-weight-dispatch-UNFINISHED-8542.py",
+      "blob": "43aa469d83dd07f6542f96bbe217905906d2d858",
+      "bytes": 18973,
+      "newlines": 391,
+      "sha256": "8f7d740a2fd8051b076a38939b0f2c238c424956f63d9a4dc065a4f3e87d7ee4"
+    },
+    {
+      "name": "position_dispatch",
+      "filename": "whole-pzero-high25-position-dispatch-UNFINISHED-8542.py",
+      "blob": "3518f8f5ba1a14e20992956a16f5f164ebf1437c",
+      "bytes": 13958,
+      "newlines": 298,
+      "sha256": "43377adfbdd99fff94ee9c7c45ba63c0f4b3dddf4d7080faf2137847f49d0e9b",
+      "supersedesHistoricalBlob": "a3412710366fb43f7a4d407a279b8974344e5e5d"
+    },
+    {
+      "name": "model_kernel",
+      "filename": "whole-pzero-high25-model-kernel-UNFINISHED-8542.py",
+      "blob": "af3b95b6a0aa2fdb1daab714ffaba248abdbbef3",
+      "bytes": 10377,
+      "newlines": 201,
+      "sha256": "3899fec4308cc5a930a41a372723ab206f4c2fd4da2dd96a485722f3ab16f289"
+    },
+    {
+      "name": "ordinary_expression",
+      "filename": "whole-pzero-high25-ordinary-expression-UNFINISHED-8542.py",
+      "blob": "c43c22cf61f91dd0cb4a500fc712eab837693a4c",
+      "bytes": 18606,
+      "newlines": 401,
+      "sha256": "de6653259dfae81564ab2318c407e5e1bf43e6b370934be36bbc826b9979c116"
+    },
+    {
+      "name": "whole_column_scan",
+      "filename": "whole-pzero-high25-whole-column-scan-UNFINISHED-8542.py",
+      "blob": "5dd892dc8782e250508eb425313ea3d5a0a94d61",
+      "bytes": 7383,
+      "newlines": 124,
+      "sha256": "ce0de375ca38d5b2ab31c8a5b902bdf7651ecfee9fca25f1a8408561af15b16a"
+    },
+    {
+      "name": "finite_fraction_transport",
+      "filename": "whole-pzero-high25-finite-fraction-transport-UNFINISHED-8542.py",
+      "blob": "1a9362889241d01b95894b5766cae80acb61e7bf",
+      "bytes": 9361,
+      "newlines": 186,
+      "sha256": "a72b70b25e5d580ebc7bdc8a31c643c8b004298ac08d4cf3dfc4428845c583e3"
+    },
+    {
+      "name": "original_factor_return",
+      "filename": "whole-pzero-high25-original-factor-return-UNFINISHED-8542.py",
+      "blob": "b95e7cf3e16e11dcedc69e9d62c291d7139a35d9",
+      "bytes": 9236,
+      "newlines": 174,
+      "sha256": "1fc1b63300cb8382b2716d3cde05495ba08746fa293a282e36a2130c9db896b0"
+    }
+  ],
+  "remaining": [
+    "Exact homomorphic images of the 33 physical generators, all weight/core/position chart and model parents, support operand/inverse/error bindings, Gram and scale transports",
+    "Bind every component and residual to a whole-field original identity before applying the thick-factor component",
+    "Complete finite implicit C through degree 15 and actual support list, full driver, deterministic serializer, JSON, proof and once-only launcher"
+  ],
+  "budget": {
+    "singleProcess": true,
+    "innerSeconds": 900,
+    "addressSpaceGiB": 6,
+    "outerSeconds": 960
+  }
+}

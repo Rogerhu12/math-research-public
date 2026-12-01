@@ -109,3 +109,9 @@
 - 明确六cofactor h_P B_P+h R_P、c'_0+h R_K及四C_d c_i；保R8²的PK交项与真实N4平方，不付K一次。实际EV/三mean全部ΔD/Δd/ΔF/odd平方、两个评价端点与旧单位误差按固定有限差商回返；新cofactor≤876以w900正清，再六支持几何和普通合成1。
 - 同原J_X上只得u_B M_B+u_C M_C=1；单M不全图反，𝒟/Xi条件不迁。全部原P16/N11/五mean/15Gram、onceδ、最后Z、m/γ/κ及λ忠实秩二层均保，必要时常数系数投影返原环。4282/4284共同M0旧必要核转已闭历史，成功不播，继续真实M开图。
 - 私库20:55:14实际pull --ff-only --no-stat/read5edcb05c…成功，README未变/QUEUE目标唯一准确/main clean/index1133B，run46743066365/job142985179008小回执保存；下期限21:55:14。4289已真实20:56:06读60c9ef15…两README不变，metadata纯缩进保存656408B，所有值和非缩进字符不变。
+
+2026-12-02 05:19 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4291最终完整稿37d651d8137895ae827e9a5de52ffc2d5bd0ea37，24813B/303，SHA cb5ae69f…；四mean经真实Lagrange系数与trace普通双向等价，所有Δa/ΔG/ΔD/Δd/ΔF及μ/e保原余商。
+- 首一Y三次×Z二次为R=QQ[w,ν]上秩6模型；实际qY、qZ、sY余商和k/Θ成对旧支持全部回原父。四AH+真EQ/EK+原P4+四mean共11源一次形成全部66相对列，必要selected坐标≤288；不付物理轨道/scale自由度或空性，旧AH6冻结不播。
+- 4246原frame关系付ξ_fr普通逆−2g_frV_fr/q，含σ=0全厚度后才使用两frame重叠；不反g_fr。此前4287/4285实际query/P4/CRT和所有原P/H/K/28-FbarZ/尺度/nil均保。
+- 同次保存p0第1–16静态模块及四个被替代v1文本和11/16模块manifest，均UNFINISHED/0执行/未FIRST；不是数学结论。真实33父、模型/支持逆误差和原尺度总绑定、驱动/固定JSON/证明/launcher继续，不重复旧成功或冻尾。
