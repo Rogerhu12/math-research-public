@@ -165,3 +165,5 @@
 - [R1295](R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)：同一R1291 G、内标整条带[-π/4,1]固定宽非线性等距族及全q SE3/±.30法管；仅统一小相位，完整横返与宏幅仍未付。
 
 - [R1296](R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)：同一G固定整正肩越实际外标，真q SE3、全±.316法管、距²≤2.8²−8τ；仅小τ，横返/宏幅仍欠。
+
+- [R1297](R1297-joining-two-fixed-positive-shoulders-through-a-whole-flat-band-with-moving-rulings.md)：同G两正肩/整平带[2.09,4.19]真同场、q SE3/±.316及实际外标距下降；完整tame逆保移动足点，仍小相位，mixed焊接/横返/宏幅未付。

@@ -105,3 +105,9 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 完整64生成版本与根122已知消费者已审核；84/94零命中，142唯一Run144历史run-ID已双方全文核为修复来源、非report输入。全12附件身份已根核，hook去掉三新族与两版本精确函数/调用后逐字等于旧15555B版本；其余家族/未知/外部父限制不动。无科学执行或新准入测试。实际receipt与导航另外扣，前批容量不重计。
 
 实际pull于2026-12-01T20:13:50.887077+00:00至33db94f1284777d9d2b9e926f09a2dde7423534b后立即核双README；本条独立普通commit/push，NFF即时pull --rebase重推。课题未完，继续。
+
+## R1297 — Astra-larger-e4e2a2bf-20261126
+
+32685B完整证明已根整读审核。两实际rim trace共同接触平面与移动ruling足点，归一Darboux全近态weighted Fredholm/真tame逆，三真实观察独立；同一固定材料域、C²位置/三Gram、真q SE3与全±.316法管，小相位外标距离下降。没有用截断傅里叶替代函数条件，完整mixed及横返/宏幅仍欠。
+
+实际pull于2026-12-01T20:13:57.610933+00:00至5f2e7e4caf7b13bd06b87d5f717b3b20de827bf8后立即核双README，独立普通commit/push，NFF即时rebase重推。无科学准入测试；课题未完继续。
