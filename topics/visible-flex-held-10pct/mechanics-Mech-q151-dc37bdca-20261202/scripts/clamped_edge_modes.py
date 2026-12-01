@@ -38,7 +38,7 @@ def enrich(basis,g,edges):
     return basis
 
 
-def shell_for(cache,level,full=False):
+def shell_for(cache,level,full=False,natural='revolution',quadrant=True):
     k,m,nr,nt,nedge=level
     edges=edge_knots(nedge)
     run=cache/f'edge-grid-{nedge}'
@@ -54,14 +54,14 @@ def shell_for(cache,level,full=False):
         return old(a,b,n,list(extra)+list(knots))
     ritz.partitions=partitions
     try:
-        g=ritz.Grid(run,nr,nt,.05) if full else ReducedGrid.from_cache(run,nr,nt,.05,2,quadrant=True)
+        g=ritz.Grid(run,nr,nt,.05) if full else ReducedGrid.from_cache(run,nr,nt,.05,2,quadrant=quadrant)
     finally:
         ritz.partitions=old
-    s=ritz.Ritz(g,k,m,'both','revolution',cache)
+    s=ritz.Ritz(g,k,m,'both',natural,cache)
     enrich(s.basis,g,edges)
     s.size=2+s.basis.size
     s.xrest=np.zeros(s.size)
-    s.xrest[1]=-1
+    if natural=='revolution':s.xrest[1]=-1
     return s
 
 

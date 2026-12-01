@@ -12,7 +12,10 @@ from q151_ritz import Basis,D,L,DC,HALF,T,E,NU,partitions,c2_mask,mul_jets,forms
 def check(geom,path,width,nbody,ncollar,nt,knots=False,order=0):
     with np.load(path) as f:
         x=f['x'];coeff=f['coeff']
-    a=x[0];K=coeff.shape[1];M=(coeff.shape[0]-1)//2
+        K=int(f['globalK']) if 'globalK' in f else coeff.shape[1]
+        local_edges=f['edgeKnotsD'] if 'edgeKnotsD' in f else None
+        audit_edges=f['auditEdgeKnotsD'] if 'auditEdgeKnotsD' in f else local_edges
+    a=x[0];M=(coeff.shape[0]-1)//2
     u=np.arange(nt)*2*np.pi/nt
     lo=DC+L-.1*D-width*D;hi=DC+L-.1*D
     # Include the entire shoulder, both collar boundaries, a collar's worth
@@ -27,9 +30,14 @@ def check(geom,path,width,nbody,ncollar,nt,knots=False,order=0):
     if knots:
         native=np.asarray(geom.data['knots']).ravel()
         edge=np.unique(np.clip(np.r_[edge,native,(native[1:]+native[:-1])/2],0,L))
+    cut_points=np.empty(0)
+    trace={}
+    if audit_edges is not None:
+        cut_points=hi-D*audit_edges
+        edge=np.unique(np.r_[edge,cut_points,hi-D*1.e-10,hi+D*1.e-10])
     qweight=np.zeros(len(edge))
     if order:
-        breaks=np.unique(np.clip(np.r_[0.,L,lo,hi,np.asarray(geom.data['knots']).ravel()],0,L))
+        breaks=np.unique(np.clip(np.r_[0.,L,lo,hi,cut_points,np.asarray(geom.data['knots']).ravel()],0,L))
         z,ww=np.polynomial.legendre.leggauss(order);h=np.diff(breaks)/2
         gauss=((breaks[:-1]+h)[:,None]+h[:,None]*z).ravel()
         weights=(h[:,None]*ww).ravel()
@@ -47,6 +55,11 @@ def check(geom,path,width,nbody,ncollar,nt,knots=False,order=0):
                 iq=slice(start,start+120)
                 bulk=SimpleNamespace(q=edge[iq],u=u,polar=np.pi/2+fac*(d0[iq]-HALF),polq=fac*dq0[iq],polqq=dd0[iq])
                 basis=Basis(bulk,c2_mask(d0[iq],dq0[iq],dd0[iq],width*D),K,M)
+                if local_edges is not None:
+                    from clamped_edge_modes import enrich
+                    bulk.d,bulk.dq,bulk.dqq=d0[iq],dq0[iq],dd0[iq]
+                    bulk.side=np.full_like(bulk.d,side)
+                    enrich(basis,bulk,local_edges)
             q=edge[start:start+12];d=DC+L-q;dq=-np.ones_like(q);dd=np.zeros_like(q)
             m=c2_mask(d,dq,dd,width*D)
             size=150/geom.height
@@ -77,6 +90,13 @@ def check(geom,path,width,nbody,ncollar,nt,knots=False,order=0):
                 incl=(d>=.1*D-1e-12)&(d<=D*(.1+width)+1e-12)
                 sigma1=E/(1-NU**2)*(l+NU*v);sigma2=E/(1-NU**2)*(v+NU*l)
                 vm=np.sqrt(np.maximum(0,sigma1*sigma1-sigma1*sigma2+sigma2*sigma2))
+                if audit_edges is not None:
+                    for trace_side,point in [('fixed',hi+D*1.e-10),('free',hi-D*1.e-10)]:
+                        hits=np.flatnonzero(q==point)
+                        if len(hits):
+                            j0=hits[0]
+                            trace[f'{side}/{label}/{trace_side}']=dict(strainMin=float(l[j0].min()),
+                                strainMax=float(v[j0].max()),vmMaxMPa=float(vm[j0].max()))
                 iu,ju=np.unravel_index(np.argmax(vm),vm.shape)
                 if vm[iu,ju]>vmHit['MPa']:
                     vmHit=dict(MPa=float(vm[iu,ju]),face=label,side=side,materialQ=float(q[iu]),
@@ -98,8 +118,13 @@ def check(geom,path,width,nbody,ncollar,nt,knots=False,order=0):
                     if (which=='min' and z<obs['strain']) or (which=='max' and z>obs['strain']):
                         obs.update(strain=z,face=label,side=side,materialQ=float(q[i]),geodesicPoleD=float(d[i]/D),
                                    uDeg=float(np.rad2deg(u[j])),collarFraction=float((d[i]-.1*D)/(width*D)))
-    return dict(input=Path(path).name,widthD=width,bodyDivisions=nbody,collarDivisions=ncollar,
+    result=dict(input=Path(path).name,widthD=width,bodyDivisions=nbody,collarDivisions=ncollar,
                 azimuths=nt,reintegrationGaussOrder=order,UmembraneNmm=float(energy[0]) if order else None,UbendingNmm=float(energy[1]) if order else None,UNmm=float(sum(energy)) if order else None,chartedRadialSamples=len(edge),includedSourceKnots=knots,byPhysicalFace=faces,faceVmMax=vmHit,collarVmMaxMPa=collarVM,collarFaceMin=collarMin,collarFaceMax=collarMax,faceMin=loHit,faceMax=hiHit,midMin=midMin,midMax=midMax)
+    if audit_edges is not None:
+        result.update(oneSidedClampTraces=trace,traceOffsetD=1.e-10,
+                      localElements=(len(local_edges)-1 if local_edges is not None else 0),
+                      commonLocalIntegrationElements=len(audit_edges)-1)
+    return result
 
 
 if __name__=='__main__':
