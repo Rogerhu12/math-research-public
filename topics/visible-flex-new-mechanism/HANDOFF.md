@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:32:03 UTC / ecb859af6f2ebcb495e33eae00510cf34b58b494**。
-私库最近实际终端 pull 为 **2026-12-01 23:32:03 UTC / bd6d6e6973237333c5b0f0bdcc0df6b6f37d9c4e**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:32:08 UTC / dbf94e772215cd3b3eac5305b1fb71cacdd6d3fc**。
+私库最近实际终端 pull 为 **2026-12-01 23:32:07 UTC / f090343af02310d9cc9adf8cbbc211920dded74e**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -27,7 +27,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028/15515433977；全q/费/失败界与旧H91保原note，H100接真父，末print3349285357518待closing。
 
-[H120厚闭全六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 新真实解析g、reach>.1D、W1–W6全Gram至六阶与短时独像非零；单5极真正cubic非零及同侧无pole第五work过零已证。只得O(t⁷)，宏载/精确区间/固定载加密仍开。H116自身六初reach≥.102D；H113十八真载g败，H118真同载精化及原缺逆自然返。
+[H120厚闭全六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 新解析g/初reach>.1D，W1–W6真同gjet与短时独像；只得O(t⁷)，精确区间/宏载仍开。六有限次环先冻par/x/binary q同g读细网再求新根；H101双端反号的全段无pole及补频另算。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 官15463080746，角支真3形2纬/严材.287745，g/厚败；非线性±及m3全q/各费保note，E/F未成。
 

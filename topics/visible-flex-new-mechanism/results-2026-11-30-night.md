@@ -662,3 +662,5 @@
 - [H101两真端双轴第五work反号](notes/2026-12-01-r935-opposite-fifth-works-on-both-signed-axes-of-the-earlier-ground-graph.md)。
 
 - [H101全图与剩余补频](results/R935-continuing-each-actual-principal-fifth-work-between-the-earlier-ground-faces.md)。
+
+- [H120六个有限次环](results/R935-six-finite-scaled-ring-searches-with-a-deflated-fifth-work-on-each-material.md)。

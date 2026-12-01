@@ -112,6 +112,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H101全图与剩余补频](results/R935-continuing-each-actual-principal-fifth-work-between-the-earlier-ground-faces.md)：graph/even/odd三任务；全γ13<0/正简单cubic根/实际管b′，未过maxdepth3则未决，已付10第五节点不重算。
 
+- [H120六个有限次环](results/R935-six-finite-scaled-ring-searches-with-a-deflated-fifth-work-on-each-material.md)：三宽×双轴；每次加密先冻结par/x/实际binary q读同g，再新求quartic/几何，离散150bit Sturm不冒充连续证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
