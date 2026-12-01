@@ -73,6 +73,7 @@ function make(grids,P,options={}){
   part.basis=new Float64Array(2*n*count);
   for(let j=0;j<count;j++){const B=P.getB(g,j);for(let f=0;f<n;f++){
    part.basis[2*n*j+f]=B[n+f];part.basis[2*n*j+n+f]=B[2*n+f];}}
+  if(options.spatialKernel)part.plan=options.spatialKernel.prepare(part,n);
   part.cov=new Float64Array(36*count*(times-start));
   part.residual=new Float64Array(3*count*(times-start));
   for(let k=start;k<times;k++)for(let j=0;j<count;j++){
@@ -107,12 +108,14 @@ function make(grids,P,options={}){
   for(let f=0;f<n;f++){const x=p.basis[off+f],u=p.basis[off+n+f];
    for(let w=0;w<3;w++){out[at+w]+=x*c[co+3*f+w];out[at+3+w]+=u*c[co+3*f+w];}}
  }
- function apply(direction){
+ function apply(direction,usePlan=true){
   if(direction.length!==N)throw Error('different complete direction');
   const out=new Float64Array(residual.length);
-  for(const p of parts){const c=actions(direction,p),q=new Float64Array(12);
-   for(let j=0;j<p.count;j++){evaluateJet(c,p,j,0,q,6);
-    for(let k=p.start;k<p.times;k++){evaluateJet(c,p,j,k,q,0);
+  for(const p of parts){const c=actions(direction,p),q=new Float64Array(12),jets=usePlan&&p.plan?p.plan.forward(c):null;
+   for(let j=0;j<p.count;j++){
+    if(jets)q.set(jets.subarray(6*j,6*j+6),6);else evaluateJet(c,p,j,0,q,6);
+    for(let k=p.start;k<p.times;k++){
+     if(jets){const at=6*(k*p.count+j);q.set(jets.subarray(at,at+6),0);}else evaluateJet(c,p,j,k,q,0);
      const at=(k-p.start)*p.count+j;
      for(let r=0;r<3;r++){let s=0;for(let z=0;z<12;z++)s+=p.cov[36*at+12*r+z]*q[z];
       out[3*(p.offset+at)+r]=s;}
@@ -120,21 +123,25 @@ function make(grids,P,options={}){
   }for(let k=0;k<extraRows.length;k++)out[3*records+k]=dot(extraRows[k],direction);
   return out;
  }
- function adjoint(value){
+ function adjoint(value,usePlan=true){
   if(value.length!==residual.length)throw Error('different complete residual rows');
   const out=new Float64Array(N);
-  for(const p of parts){const c=new Float64Array(p.times*3*n),q=new Float64Array(p.times*6);
+  for(const p of parts){let c=new Float64Array(p.times*3*n);const q=new Float64Array(p.times*6),jets=usePlan&&p.plan?new Float64Array(p.times*p.count*6):null;
    for(let j=0;j<p.count;j++){q.fill(0);
     for(let k=p.start;k<p.times;k++){const at=(k-p.start)*p.count+j;
      for(let r=0;r<3;r++){const a=value[3*(p.offset+at)+r],off=36*at+12*r;
       for(let z=0;z<6;z++){q[6*k+z]+=a*p.cov[off+z];q[z]+=a*p.cov[off+6+z];}
     }}
-    const off=2*n*j;
-    for(let k=0;k<p.times;k++)for(let f=0;f<n;f++){
-     const x=p.basis[off+f],u=p.basis[off+n+f];
-     for(let w=0;w<3;w++)c[k*3*n+3*f+w]+=x*q[6*k+w]+u*q[6*k+3+w];
+    if(jets){for(let k=0;k<p.times;k++)for(let z=0;z<6;z++)jets[6*(k*p.count+j)+z]=q[6*k+z];}
+    else{
+     const off=2*n*j;
+     for(let k=0;k<p.times;k++)for(let f=0;f<n;f++){
+      const x=p.basis[off+f],u=p.basis[off+n+f];
+      for(let w=0;w<3;w++)c[k*3*n+3*f+w]+=x*q[6*k+w]+u*q[6*k+3+w];
+     }
     }
    }
+   if(jets)c=p.plan.reverse(jets);
    for(let h=0;h<nt;h++)for(let k=0;k<p.times;k++){const w=p.g.time[k][h];
     for(let f=0;f<3*n;f++)out[h*3*n+f]+=w*c[k*3*n+f];}
   }
@@ -159,8 +166,9 @@ function make(grids,P,options={}){
  const average=diagonal.reduce((a,b)=>a+b,0)/N;
  const ridge=(options.ridgeRelative??.001)*average;
  if(!(ridge>0&&Number.isFinite(ridge)))throw Error('explicit positive full-normal damping required');
- const rhs=adjoint(residual);for(let i=0;i<N;i++){rhs[i]=-rhs[i];diagonal[i]+=ridge;}
+ const rhs=adjoint(residual,false);for(let i=0;i<N;i++){rhs[i]=-rhs[i];diagonal[i]+=ridge;}
  function normal(x){const y=adjoint(apply(x));for(let i=0;i<N;i++)y[i]+=ridge*x[i];return y;}
+ function normalDense(x){const y=adjoint(apply(x,false),false);for(let i=0;i<N;i++)y[i]+=ridge*x[i];return y;}
  const originalEqualities=options.equalities??markRows(grids[0],P),eq=euclideanRows(originalEqualities);
  function project(x){const y=Float64Array.from(x);
   for(let pass=0;pass<2;pass++)for(const q of eq){const a=dot(q,y);for(let i=0;i<N;i++)y[i]-=a*q[i];}return y;}
@@ -178,13 +186,14 @@ function make(grids,P,options={}){
   for(const q of weighted){const a=dot(q.primal,x);for(let i=0;i<N;i++)y[i]-=a*q.primal[i];}
   return project(y);
  }
- return {unknowns:N,residual,apply,adjoint,normal,rhs,diagonal,project,precondition,
+ return {unknowns:N,residual,apply,adjoint,normal,normalDense,rhs,diagonal,project,precondition,
   equalities:originalEqualities,metadata:{field:options.field??null,
    metric_points:records,metric_rows:3*records,extra_rows:extraRows.length,
    grids:parts.map(p=>({space:p.count,times:p.times,positive_phases:p.times-1,active_phases:p.times-p.start})),
    moving_initial_denominator:!fixed,fixed_metric_identity:fixed?options.metricIdentity:null,
    initial_phase_included:fixed,all_submitted_metric_rows:true,
    weights_frozen_only_within_linear_step:true,hot,ridge,material_equalities:eq.length,
+   spatial_tensor_acceleration:parts.map(p=>p.plan?p.plan.metadata:null),
    nonlinear_accepted:false,fixed_metric_convergence:false}};
 }
 function solve(op,options={}){
@@ -192,10 +201,11 @@ function solve(op,options={}){
  if(!(tolerance>0&&tolerance<1e-4&&maxIterations>=1))throw Error('invalid full-normal tolerance');
  const n=op.unknowns,x=new Float64Array(n),b=op.project(op.rhs),bn=norm(b);
  let r=Float64Array.from(b),z=op.precondition(r),p=Float64Array.from(z),rz=dot(r,z),iterations=0,reason='iteration-limit';
- const history=[bn?norm(r)/bn:0];
+ const history=[bn?norm(r)/bn:0];let minPAP=Infinity,maxPAP=-Infinity;
  if(bn===0)reason='zero-projected-right-hand-side';
  else for(let k=0;k<maxIterations;k++){
   const Ap=op.project(op.normal(p)),pap=dot(p,Ap);
+  minPAP=Math.min(minPAP,pap);maxPAP=Math.max(maxPAP,pap);
   if(!(pap>0&&Number.isFinite(pap)&&rz>0)){reason='unresolved-positive-definiteness';break;}
   const alpha=rz/pap;for(let i=0;i<n;i++){x[i]+=alpha*p[i];r[i]-=alpha*Ap[i];}
   iterations=k+1;
@@ -205,12 +215,14 @@ function solve(op,options={}){
   z=op.precondition(r);const next=dot(r,z),beta=next/rz;
   for(let i=0;i<n;i++)p[i]=z[i]+beta*p[i];rz=next;
  }
- const actual=op.normal(x);for(let i=0;i<n;i++)actual[i]-=op.rhs[i];
+ const actual=op.normalDense?op.normalDense(x):op.normal(x);for(let i=0;i<n;i++)actual[i]-=op.rhs[i];
  const stationarity=norm(op.project(actual))/Math.max(bn,1e-300);
  const equality=Math.max(0,...op.equalities.map(q=>Math.abs(dot(q,x))/Math.max(norm(q)*norm(x),1e-300)));
  const jd=op.apply(x),predicted=Float64Array.from(op.residual,(v,i)=>v+jd[i]);
  return {direction:x,report:{...op.metadata,method:op.metadata.moving_initial_denominator?'complete-moving-initial-Gram-PCG':'complete-fixed-metric-Gram-PCG',
   unknowns:n,iterations,requested_tolerance:tolerance,projected_stationarity:stationarity,
+  original_dense_stationarity_checked:!!op.normalDense,min_observed_pNp:Number.isFinite(minPAP)?minPAP:null,
+  max_observed_pNp:Number.isFinite(maxPAP)?maxPAP:null,
   original_material_equalities_relative:equality,termination:reason,
   linear_converged:stationarity<=tolerance&&equality<=tolerance,
   original_linear_objective:.5*dot(op.residual,op.residual),
