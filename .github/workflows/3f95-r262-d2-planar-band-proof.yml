@@ -19,12 +19,13 @@ jobs:
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
+      R262_REGISTERED_MATERIAL_MARGIN: '1'
       MR_TOKEN: ${{ secrets.MR_TOKEN }}
       PUBLIC_WRITE_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: a0ff0a4be1b22655d8ddf186264d9bd159fa449f
+          ref: 7b1497cca0224772b2330f48619dcdf5485e7b2b
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -44,7 +45,7 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_cover.py" "$RUNNER_TEMP/science/3f95_r262_d2_margin_prefix_run.py"
           node --check "$RUNNER_TEMP/science/3f95_root_material_margin_d2_prefix.cjs"
           node --check "$RUNNER_TEMP/science/3f95_r262_d2_margin_prefix_export.cjs"
-      - name: Rebuild the exact 216-piece prefix and pay its complete Gram, shape and normal-segment covers
+      - name: Rebuild the literal registered 0794 and 9ac archives and pay the complete 9ac proof
         shell: bash
         run: |
           set -euo pipefail
