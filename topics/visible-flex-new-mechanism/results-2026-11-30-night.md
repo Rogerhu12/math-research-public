@@ -83,3 +83,5 @@
 - [螺旋闭纬圈的真实76次更新](notes/2026-12-01-r938-76-changes-of-the-closed-helical-latitudes.md)：完整q/18非线性保留，后继联合真binormal、独立帽姿与自由材料tip。
 
 - H43同篇新增所有跨盘真路径比较：任返面/换方位亦有>.30的内距减全相最大弦余量，单项必要条件通过不等完整等距。
+
+- [周期Hermite的真两jet与空间时间邻域](results/R940C-periodic-Hermite-corrections-and-the-size-of-their-spatial-and-temporal-neighborhood.md)：六jet严格独立、全导数范数界及固定F0可选核，实际F0与固定g身份分明。
