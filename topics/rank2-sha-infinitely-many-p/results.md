@@ -29,3 +29,5 @@
 已证明：同一真深t的全部高C_c，其A_c[π^l]（l=p^(a−1)）有同一pure-t系数但保所有旧transverse局部条件；研究p处真整normal basis反映finite。完整F_h=(u−1)π^{l(e−1)−ρ−l−lh}(s−1)^h杀low，pF_hW全矩经同一split coordinate及其t_0 translates的注入读者给Σd^h b_(1/d)=0。故b_(1/d)=Σ_(i=1)^(1+ceil(ρ/l))d^i v_i于整段长度l同一Selmer；次数≤w+2且至少一残类非零，不声称残类独立或跨t无限提升。 [完整证明](results/R1082-the-bounded-degree-polynomial-of-long-selmer-classes-on-the-deep-hall-branches.md)。
 
 已证明：同一已选p^a∥t+1，真全norm W_j在t顶点有精确p^j阶，故每j≤a同时至少e−w支非零faithful B_(j,c)、π阶≤p^(j−1)(w+1)。长度l=p^(j−1)的共同系数是真pure-t中间层正则label，Shapiro给原E[p]在L_(j−1)的全部old/t transverse Selmer；每层cor像D_i非零且嵌套，真群含一完整free Jordan块。t处cor横向同构保tame指数(t²−1)(p^i−1)/2，oldsplit处仅各分支之和；若原t双号皆strict则各层t全零，不推原whole Sha。 [完整证明](results/R1082-a-single-auxiliary-prime-supplies-hall-points-and-nonzero-corestriction-at-every-intermediate-depth.md)。
+
+已证明：原E219/K−23 split cubic参考ray在m=p^a下Frob根ζ^±1(1+m) modpm，故a_q≡−1−m、q≡1+2m modpm；真Gaussian a_q偶使|a_q|≥m+1，Hasse给q≥(m+1)²/4及完整Hall h≥m/4+1/2−3/(4m)。又4|h且h≡2modp、p≡1mod4，故h=2+2p+4pj，第一层q≥1+2p+2p²。此前三角height h²logq不能给o(m²)，真signed cancellation仍待。 [完整证明](results/R1082-a-lower-bound-for-the-full-hall-factor-on-the-split-cubic-reference-ray.md)。
