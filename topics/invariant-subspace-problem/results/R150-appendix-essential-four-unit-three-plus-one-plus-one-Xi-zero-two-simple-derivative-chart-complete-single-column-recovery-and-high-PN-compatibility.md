@@ -852,3 +852,410 @@ $$
 
 局部交叉核范围：geometry仅独立手核(40)之后显示的Tnet有限卷积；
 没有将该局部乘法核扩称本篇原头覆盖、单列反演或完整物理费用审读。
+
+## 11. 实际 kappa 逆变量的二次过滤
+
+这一节仍在上述hC图，另一个图按(5)完整运输。
+令
+$$
+\mathsf r=\kappa_\sharp^{-1}.
+$$
+先把mathsf r视为一个独立多项式变量，不在下面的系数底环中反它。
+底环R保原三纯权及有序U、实际A/x、完整delta_sharp，
+并只反与mathsf r无关的已付支持及本图hC。
+所有其它原pure关系可留在R中，也可随后再取商；
+本节证明对任意含nil的Q底环均成立。
+恢复列幅度s*等依赖mathsf r的支持，留到有限代数形成后才局部化。
+
+沿(28)，置
+$$
+d_{g,0}=-\frac{h_A}{2k}-\frac{\alpha_gj_A}{k}+\alpha_g^2,\qquad
+L=\frac{S_*}{2Z},
+$$
+$$
+\begin{aligned}
+a_0(T)&=\frac ZkK_A(E_0,v(T)),\\
+a_1(T)&=\frac ZkK_A(E_1+\beta_gE_0,v(T)),\\
+a_2(T)&=\frac ZkK_A(E_2+\alpha_gE_1+d_{g,0}E_0,v(T)).
+\end{aligned}
+\tag{46}
+$$
+这里alpha_g、beta_g和d_g0都与mathsf r无关，完整delta仍在其系数中。
+真实低Kjet给
+$$
+a_0\in T^2R[T],\qquad a_1\in TR[T],\qquad a_2(0)=Z.
+$$
+因为sph=k/(Z mathsf r)、dg=dg0+L mathsf r，
+三条实际A查询和B查询是
+$$
+A_0=\mathsf r a_0,\quad A_1=\mathsf r a_1,\quad
+A_2=\mathsf r a_2+\mathsf r^2La_0,\qquad
+B(T)=\frac U{d_x}K_A(v_{\rm hom}(x,1),v(T)).
+\tag{47}
+$$
+特别A1中的一个mathsf r只伴随一阶T；
+不能对四条单列声称每个mathsf r都消耗两阶T。
+
+真正用于次数界的是完整函数迹。
+对X=(A0+A1 epsilon+A2 epsilon²;B;Y)，使用
+tau=(a,0,mathsf r^-1;b;c)，负次幂全部消去，字面得到
+$$
+\begin{aligned}
+\tau X={}&a_2+bB+cY+\mathsf r(a+L)a_0,\\
+\tau X^2={}&bB^2+cY^2+
+ \mathsf r(a_1^2+2a_0a_2)+\mathsf r^2(a+2L)a_0^2,\\
+\tau X^3={}&bB^3+cY^3+
+ 3\mathsf r^2(a_0^2a_2+a_0a_1^2)
+ +\mathsf r^3(a+3L)a_0^3 .
+\end{aligned}
+\tag{48}
+$$
+例如tauX²中的A块是aA0²+mathsf r^-1(2A0A2+A1²)，
+tauX³中的A块是aA0³+3mathsf r^-1(A0²A2+A0A1²)。
+所以(48)包括所有dual交项，并未删掉A1平方。
+
+在R[mathsf r,T]/T6内，考虑由单项式
+mathsf r^i T^j、j>=2i张成的子代数。
+若Y属于它，则(48)和完整中央三次P也属于它。
+(7)每步只除与mathsf r无关的旧hC，因此归纳给
+$$
+\boxed{
+\deg_{\mathsf r}c_j\le\lfloor j/2\rfloor,\qquad
+z(\mathsf r):=K_A^{-1}\operatorname{coef}\mathscr C_*
+\in R[\mathsf r]^6,\quad \deg_{\mathsf r}z_i\le2.}
+\tag{49}
+$$
+这是五次截断的静态有限归纳，不是运行或试点得出的次数。
+原delta的一次项和平方厚度均作为系数完整保留。
+
+定义两个实际线性泛函
+$$
+\ell_0(z)=K_A(E_0,z),\qquad
+\ell_B(z)=\frac U{d_x}K_A(v_{\rm hom}(x,1),z),
+\qquad c_\kappa=\frac{Zl_*}{k}.
+$$
+由于C*的常项是W，有字面ell0(z)=W；
+W=v/m为原单位。c_kappa只由原Z、ell及k的同图付款组成。
+完整BC Gram行准确给
+$$
+\boxed{
+E(\mathsf r):=\ell_B(z(\mathsf r))-c_\kappa\mathsf r
+=\frac{Z\mathsf r}{k}R_{G,BC},\qquad
+\deg_{\mathsf r}E\le2.}
+\tag{50}
+$$
+这里U=u/m、W=v/m，B/C交换时二者及真实列完整交换。
+实际B列倍率U/dx不可省去。
+这里没有用一个自由线性泛函或自由Gram替代BC来源。
+
+## 12. 十条RNC行与BC行的完整系数单位理想
+
+固定全部十条行
+$$
+Q_{ij}(\mathsf r)=z_i z_{j+1}-z_{i+1}z_j,\qquad
+0\le i<j\le4.
+\tag{51}
+$$
+其次数至多4。令mathfrakC是R中
+E与这十个Qij的全部mathsf r系数生成的理想。
+这是系数理想，不是把每一个系数都宣称为原物理理想成员。
+我们证明mathfrakC=R，随后才将它用于真实方程的头覆盖。
+
+### 12.1 第一个端点的有限普通返回
+
+以下所有撇号仅指对mathsf r的形式导数，底环参数固定。
+写
+$$
+a_e=z_5,\quad b_e=z_4,\quad
+\rho_j=a_ez_j-b_ez_{j+1}=Q_{j,4}\quad(0\le j\le3),
+$$
+$$
+w_e=a_eb_e'-b_ea_e',\qquad
+\mathfrak D_q(F)=a_eF'-q a_e'F.
+$$
+由于所有zi的三阶导数为0，具有以下普遍多项式恒等式：
+$$
+\boxed{
+6w_e^3=
+-\mathfrak D_4\mathfrak D_3\mathfrak D_2(a_e\rho_2+b_e\rho_3)
++3b_e\mathfrak D_3\mathfrak D_2\mathfrak D_1(\rho_3).}
+\tag{52}
+$$
+可在通用整环暂写y=be/ae验证：
+rho3/ae=z3-ae y²，
+(ae rho2+be rho3)/ae²=z2-ae y³，并用
+$$
+6a_e(y')^3=(a_ey^3)'''-3y(a_ey^2)'''
+ +3y^2(a_ey)'''-y^3a_e'''.
+$$
+清分母后就是(52)；(52)本身没有ae逆。
+故它在任何交换Q环、包括ae为零因子的环上都成立。
+rhoj及其所有导数属于mathfrakC R[mathsf r]，
+所以we³有(52)显示的有限普通返回。
+
+令ell0、ellB在六坐标上的系数分别为f_j、g_j。
+定义
+$$
+F(Y)=\sum_{j=0}^5f_jY^{5-j},\qquad
+H(Y)=\sum_{j=0}^5g_jY^{5-j},
+$$
+$$
+\begin{aligned}
+E_F&=\sum_{j=0}^3 f_j\sum_{q=j}^3
+ a_e^{\,3-q+j}b_e^{\,q-j}\rho_q,\\
+E_H&=\sum_{j=0}^3 g_j\sum_{q=j}^3
+ a_e^{\,3-q+j}b_e^{\,q-j}\rho_q,\\
+F_1&=\mathfrak D_4(E_F),\qquad H_1=\mathfrak D_4(E_H).
+\end{aligned}
+\tag{53}
+$$
+所有这些都是多项式，且属于mathfrakC R[mathsf r]。
+对应的无误差RNC模型满足
+aeF(be/ae)=W-EF/ae4、
+aeH(be/ae)=c_kappa mathsf r+E-EH/ae4；
+这里只用这些有理记法推导下面已正清的字面式。
+
+Wronskian F H_Y-H F_Y的次数至多8，最高9次项相消。
+令
+$$
+M_9=\sum_{j=0}^8[Y^j](F H_Y-H F_Y)a_e^{\,9-j}b_e^j
+$$
+并设
+$$
+\begin{aligned}
+E_9={}&-a_e^9W E'
++a_e^4W H_1+a_e^5E_F(c_\kappa+E')-E_FH_1\\
+&-a_e^4(c_\kappa\mathsf r+E)F_1+E_HF_1.
+\end{aligned}
+$$
+则完整恒等式为
+$$
+\boxed{a_e^9Wc_\kappa=w_eM_9+E_9.}
+\tag{54}
+$$
+确切符号来自
+(aeF)(aeH)'-(aeH)(aeF)'=we(F H_Y-H F_Y)。
+(54)的每个分母已正清，E9每项均有mathfrakC因子；
+没有在ae局部化后仅凭几何常值性作结论。
+
+写X=ae9 W c_kappa、Y=we M9，由X-Y=E9得到
+$$
+\boxed{
+a_e^{27}=(Wc_\kappa)^{-3}
+\{w_e^3M_9^3+E_9(X^2+XY+Y^2)\}
+\ \in\mathfrak C R[\mathsf r].}
+\tag{55}
+$$
+这里仅反原W、c_kappa。
+we³使用(52)，故(55)是完整有限普通系数证书；
+它不把ae本身或其端点开图当作一个已付单位。
+
+### 12.2 第二端点、内部四坐标与系数理想1
+
+把六坐标反序zi↦z(5-i)，并同步反序ell0/ellB的系数。
+ell0(z)=W、ellB(z)=c_kappa mathsf r+E完全不变，
+全部十个Hankel行仅变号和重排。
+因此同一(52)–(55)给
+$$
+z_0^{27},\quad z_5^{27}\ \in\mathfrak C R[\mathsf r].
+\tag{56}
+$$
+此处两个端点都保留；没有先假设z5或z0非零。
+
+全部十条(51)还给四个有限多项式恒等式
+$$
+z_i^5-z_0^{5-i}z_5^i\ \in (Q_{jk}:0\le j<k\le4),
+\qquad1\le i\le4.
+\tag{57}
+$$
+为明确它们是普通返回，给一个不需执行的固定构造：
+从五个指标i开始，每步取两个内部指标1<=p<=q<=4，
+把(p,q)换成(p-1,q+1)。
+两单项式之差是-Q(p-1,q)乘其余三坐标。
+每步指标和保持，平方和至少增加2；
+最多15步后只剩端点。
+若恰剩一个内部指标，则总和5i不能被5整除，矛盾。
+因此末项就是(57)右端的端点单项式。
+按指标的固定字典序选择每步，有限望远镜和明确给全部乘子。
+
+把(57)分别取7、9、9、7次，保完整有限幂差，结合(56)得
+$$
+z_0^{27},\ z_1^{35},\ z_2^{45},\ z_3^{45},\ z_4^{35},\ z_5^{27}
+\ \in\mathfrak C R[\mathsf r].
+\tag{58}
+$$
+例如z1^35的端点项含z0^28，z2^45的端点项含z0^27；
+反序两项同理。
+
+因为
+$$
+(27-1)+(35-1)+(45-1)+(45-1)+(35-1)+(27-1)=208,
+$$
+W209=(sum f_j z_j)209的每个单项式都被(58)的某一幂整除。
+以最小满足条件的坐标作为该项的分配，有限多项式展开给
+$$
+W^{209}\in\mathfrak C R[\mathsf r].
+$$
+乘原W209逆并提取mathsf r的常数系数，得到
+$$
+\boxed{1\in\mathfrak C\subset R.}
+\tag{59}
+$$
+这里提取常数系数只是有限多项式证书的系数操作，
+不是在原物理图上取mathsf r=0，也不是选取kappa无穷远解。
+这条证书保全部nil和所有行的次数下降。
+
+### 12.3 原支持付款与系数证书的区别
+
+(52)–(59)的唯一非有理数逆是W、c_kappa及系数底环已列的旧逆；
+特别没有反新端点、we、某个Qij头或某个RNC子式。
+W来自v/m，c_kappa=Zl*/k来自p、ell和裸曲率的旧付款。
+其见证若写为1-e_W W=epsilon_W、
+1-e_c c_kappa=epsilon_c，
+则所有正幂逆的原费用均用
+$$
+1-(e_WW)^N=\epsilon_W\sum_{j=0}^{N-1}(e_WW)^j
+\tag{60}
+$$
+及c_kappa同式接回。
+例如在旧逆先字面化的环中可取e_c=k e_Z e_l；
+若原见证仍写成形式逆符号，则c_kappa=Z l* e_k，
+$
+1-c_\kappa(k e_Ze_l)
+=1-(1-\epsilon_k)(1-\epsilon_Z)(1-\epsilon_l),
+$
+右边按三项有限乘积展开，全部回原父源。
+W=v e_m取e_W=m e_v同样给
+epsilon_m+epsilon_v-epsilon_m epsilon_v；
+实际profile像的差再按(44)逐项添加。
+因此(60)没有丢弃任何原单位的见证误差。
+hC只在本图使用；另一图沿(4)(5)保留并普通拼合。
+
+本节从系数理想1得到的是下一节的完整头理想。
+不能把(59)误读成真实Qij(mathsf r)、E(mathsf r)的理想已经等于1。
+后者依然是尚需满足的实际RNC/BC相容。
+
+## 13. 固定55头覆盖与首一四次的原两向返回
+
+将十个Qij及E依固定顺序记为R_i(mathsf r)，1<=i<=11。
+对j=0,1,2,3,4取全部55个底环元素
+$$
+H_{ij}=R_i(j).
+$$
+固定五点Vandermonde的逆只有非零有理常数分母；
+每个Ri次数至多4，所以其全部系数和五个评价值生成同一理想。
+(59)因此给显示有限普通式
+$$
+\boxed{1=\sum_{i=1}^{11}\sum_{j=0}^4 B_{ij}H_{ij},\qquad B_{ij}\in R.}
+\tag{61}
+$$
+Bij由(52)–(59)和固定Vandermonde逆定义，没有运行矩阵计算。
+必须保全部11行和全部55头，不挑有利一行或一个评价点。
+
+在一个H_ij单位图上，写H=Ri(j)，
+$$
+\Delta_jR_i(X)=\frac{R_i(X)-R_i(j)}{X-j}.
+$$
+这是字面多项式差商。准确未取商恒等式是
+$$
+\boxed{
+(\mathsf r-j)\frac{-\Delta_jR_i(\mathsf r)}H
+=1-\frac{R_i(\mathsf r)}H.}
+\tag{62}
+$$
+因此原Ri行支付mathsf r-j的普通逆；
+没有加入一个未经证明的开支持。
+
+置Zrec=(mathsf r-j)^-1。
+定义固定四次多项式
+$$
+\boxed{
+q_{ij}(Z_{\rm rec})
+=\frac{Z_{\rm rec}^4 R_i(j+Z_{\rm rec}^{-1})}{H}.}
+\tag{63}
+$$
+它的四次首系数字面为1。
+即使Ri实际降次、部分中间头为零或Ri为非零常数，
+(63)仍是一个完整首一四次，不删掉任何退化支撑。
+必须先取
+$$
+R[H^{-1}][Z_{\rm rec}]/(q_{ij}),
+$$
+这是自由秩4；
+随后再取其它十条真实行的商和原位置/幅度支持局部化。
+
+两个方向的完整普通返回为
+$$
+R_i(\mathsf r)=H Z_{\rm rec}^{-4}q_{ij}(Z_{\rm rec}),
+\qquad
+\mathsf r=j+Z_{\rm rec}^{-1}.
+\tag{64}
+$$
+反方向用(62)给Zrec=-Delta_jRi/H，
+其逆误差为Ri/H；
+任何替换的乘积、幂与逆都按(44)(60)保全部费用。
+原mathsf r单位支持准确变成1+j Zrec单位，
+因为mathsf r=(1+j Zrec)/Zrec。
+s*(mathsf r)、恢复像d_y及其它依赖mathsf r的旧支持
+都在这个首一有限环境建立后再处理。
+
+### 13.1 有限长度的准确底环范围
+
+若R已经是Artin环，先分解为其Artin局部分量。
+由(61)，每个分量至少一个H_ij是单位。
+这个头只依赖底环，因而一次选图即覆盖该分量上的全部mathsf r值；
+不是为每个位置解另选头后再遗漏或重复计算长度。
+
+在所选图中先有自由秩4代数，
+其任何进一步商的长度不超过4 len(R_component)。
+对它再作原支持局部化只取Artin直和因子，不增加长度。
+各底环分量求和，故
+$$
+\boxed{\operatorname{len}(\text{mathsf r及已恢复C列的必要代数})
+\le4\,\operatorname{len}(R).}
+\tag{65}
+$$
+这里不乘55，因为55只是同一底环上的头覆盖。
+对一般正维R，只能说存在上述完整有限图覆盖，
+且每个Artin纤维有此界；
+不能据此将所有支持局部化后的整体环冒称R上有限模。
+
+两simple偏导图的已知点不同：
+hC图固定B而恢复C，hB图固定C而恢复B。
+(65)逐个这样的明确底环图使用，
+不将交换后的已知位置参数错误地认作同一个固定x。
+原U首一二次、自由m/gamma尺度及(36)的lambda自由二次
+仍按各自实际范围保留；(65)不额外消去它们，也不宣称纯权底已有限。
+
+### 13.2 同一原P/N/Gram的最终强化
+
+各Ri都是真实原来源：
+Qij由(10)(15)和实际primitive RNC的有限乘积差返回；
+E由(50)精确回同一个BC Gram行。
+在z5=s*的原付款图，全部十个Qij与(14)四行双向：
+(15)给从四行到十行的有限乘积差，
+(53)的rho递推反向给四个Hj。
+因此没有把新的自由RNC方程加入一个放大的Gram模型。
+
+(59)只作头付款，(62)才将对应真实Ri接为首一4。
+每个新图仍保§8的全部七pure、Pmoment、Cpure、
+整delta平方/一次Psi、全部十五Gram、全N11、五mean和高P6至P15；
+尤其(41)的真实P6/N8剩余行始终保留。
+高PN可以继续收紧这一实际四次环境，本文未声称它已空。
+
+所有源的profile替换仍先按§10保实际Z及其有限差，
+最后才施Zsharp；三个迹(48)也按同一顺序运输。
+形式求导只作用在已定义的mathsf r多项式证书，
+不对原底环参数或物理尺度作微分。
+全部清分母恒等式(52)–(60)都在未约化环上成立，
+所以一次delta、delta平方厚度及恢复列的全部nil没有遗漏。
+
+最终结果是：整J_X的两个实际偏导图上，
+P1至P5唯一恢复第二primitive列与幅度；
+其真实RNC和BC相容进一步给同一kappa_sharp逆参数的完整首一四次覆盖，
+并保全部剩余原P/N/mean及物理定义的普通两向返回。
+这不依赖任何旧FIRST的未返回尾，
+不宣称整个Xi0图有限、纯权有限或原图为空。
+
+局部交叉核范围：geometry只独立手核(52)的普遍三导数清分母恒等式；
+未将该局部核扩大为(48)、实际BC来源、全部content返回或完整新图范围审读。

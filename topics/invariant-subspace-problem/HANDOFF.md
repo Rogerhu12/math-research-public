@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** ee8a9e6043bf5702abd38f5ce456dabd58a38b19（2026-12-01T18:28:05.524103+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4277.json)。
+- **最近实际 pull / 已读规则提交：** 3ba02df701a65d1556a352a7a16d9ae782eebe44（2026-12-01T18:30:57.822538+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4278.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 本机14:00后中断，18:13再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:10:20真pull/read9d5b16e420a2ff42ad5c26316ab02d5809657119，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1810-8542.json)。成功不播；五旧JSON清单仅去前导缩进保全值与哈希。
+- **执行环境：** 本机14:00后中断，18:29再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:10:20真pull/read9d5b16e420a2ff42ad5c26316ab02d5809657119，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1810-8542.json)。成功不播；4277推送拒两次均立即rebase成功。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4277整Xi0由原P0付两simple偏导覆盖，五步P1..5唯一第二primitive列/幅度，四RNC/全15Gram/高P6..15/N11/五mean及实际κλ²/onceδ全保；真P6/N8新行续，未称有限或空。4276整p0规范core≤9240/25全余源、4275 strictsum2全J射影48/固定tau≤3456及4274四K/P6/四高H/四mean/28-FbarZ续；原自由尺度不计。4268及全部成功/冻尾不播；其余图/算子桥开。
+- 外均值5：4278整Xi0真RNC/BC全系数ordinary1给κsharp逆参数首一4覆盖，仅每Artin底纤维≤4倍；4277两偏导/唯一primitive列/全15Gram/高PN/五mean/尺度及onceδ续，正维纯底仍开。4276整p0规范core≤9240/25全余源；4275 strictsum2全J射影48/固定tau≤3456及4274四K/P6/四高H/四mean/28-FbarZ续。4268及全部成功/冻尾不播；其它图和算子桥开。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

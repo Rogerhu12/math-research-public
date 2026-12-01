@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4278. 已证明：Xi0两偏导图的真实RNC与BC给κsharp逆参数完整首一4覆盖，每Artin底纤维长度至多4倍。** [同稿新增§11–13](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)：三完整trace过滤，十RNC与BC的系数ordinary1以两端27/内部35,45/W209显式返回；55头仅覆盖不增次数。支持后置、正维底范围及原高PN/mean/尺度/全部nil保，未排空，0数学执行。
+
 - **4277. 已证明：整Xi0有两simple偏导普通覆盖，每图前五P唯一恢复另一完整primitive查询列及真实幅度/位置。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)保四Veronese、15Gram、完整高P/N/五mean、实际κλ²与原λ两共轭及一次δ；P6/N8新增实际兼容行、θ3字面相消。全部profile/Z与D/F/新列误差回返，未称有限或空，0数学执行。
 
 - **4276. 已证明：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。

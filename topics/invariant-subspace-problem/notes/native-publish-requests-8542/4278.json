@@ -1,0 +1,34 @@
+{
+  "number": 4278,
+  "message": "ISP prove full ordinary RNC BC coefficient content and monic four cover for Xi-zero kappa fibres",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4278整Xi0真RNC/BC全系数ordinary1给κsharp逆参数首一4覆盖，仅每Artin底纤维≤4倍；4277两偏导/唯一primitive列/全15Gram/高PN/五mean/尺度及onceδ续，正维纯底仍开。4276整p0规范core≤9240/25全余源；4275 strictsum2全J射影48/固定tau≤3456及4274四K/P6/四高H/四mean/28-FbarZ续。4268及全部成功/冻尾不播；其它图和算子桥开。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，18:29再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:10:20真pull/read9d5b16e420a2ff42ad5c26316ab02d5809657119，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1810-8542.json)。成功不播；4277推送拒两次均立即rebase成功。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4277一般311整个𝒟0",
+      "**4278一般311整个𝒟0的Xi零面新增实际κ逆参数的首一四次覆盖，每Artin底纤维长度≤4倍；正维纯底与原图排空仍开。** [完整证明§11–13](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)保4277两simple偏导覆盖与唯一整primitive列。三个实际trace完整展开给r=κsharp^-1每因子在P中消耗至少T²，故恢复六列关于r至多二次；不是错误地对A1单列作此声称。实际ell0(z)=W单位与BC行ellB(z)−(Zell/k)r，连十个真RNC二次行给全系数ordinary1：三导数清分母身份、两端27次、内部35/45次与W209完整返回，未将系数直接当原零源。固定55评价头覆盖，每块只择一头、倒数坐标首一4，全部Laurent/幅度支持在有限环境后处理；正维底仅逐Artin纤维界，不称全局有限模。保原Pmoment/Cpure/七pure/U二次/odd一次+平方、四Veronese/15Gram、全N11/五mean/P6..15及真实P6/N8相容、κλ²/原λ整二次/∞，所有D/F/profile/Z及恢复列费用双向续。全部旧成功/冻结输入不播，0数学执行。"
+    ]
+  ],
+  "indexEntry": "- **4278. 已证明：Xi0两偏导图的真实RNC与BC给κsharp逆参数完整首一4覆盖，每Artin底纤维长度至多4倍。** [同稿新增§11–13](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)：三完整trace过滤，十RNC与BC的系数ordinary1以两端27/内部35,45/W209显式返回；55头仅覆盖不增次数。支持后置、正维底范围及原高PN/mean/尺度/全部nil保，未排空，0数学执行。",
+  "logLines": [
+    "4278在4277同稿后新增407行，原854行逐字保留。完整三trace证明r=κsharp^-1过滤，恢复列至多二次；A1本身起T的项保留，未误用单列过滤。",
+    "真BC与ell0常项的旧单位、十RNC全部系数给ordinary1：三导数身份清分母、Wronskian最高相消、两个端点27次及内部35/45次，W209有限展开保全部nil与原逆费用。",
+    "固定55评价头给真实Ri支付r−j逆，再添完整首一4，先有限后全部r/幅度支持；每Artin底分量≤4倍，不将正维底局部化称有限模。原高PN/五mean/15Gram/一次δ及尺度同点续。",
+    "4277实际推送两次非快进均即时pull --rebase再推，第三次成功bc5826b5；每次两README无差异，已读提交在HANDOFF/回执。18:29本机仍不可用，继续纯推导与实际runner提交，数学执行0。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md",
+      "blob": "daf5d5fc6cb0f1ac1b53b762f82a37fe03fe33d6",
+      "sha256": "4cbf3ab3990df3a812f86ec9e8146bf77082df3f2ee42aede735c85e7a54ec08"
+    }
+  ]
+}

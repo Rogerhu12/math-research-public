@@ -1,0 +1,39 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "pulls": [
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "3ba02df701a65d1556a352a7a16d9ae782eebe44",
+      "after": "3ba02df701a65d1556a352a7a16d9ae782eebe44",
+      "afterLocalHead": "3ba02df701a65d1556a352a7a16d9ae782eebe44",
+      "utc": "2026-12-01T18:30:56.419106+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46715620074",
+      "actionsRunAttempt": "1",
+      "publisherPin": "631e93645f4b8b0ce2166866d773a5ed3ccd0c07"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "d9b8c51106117dba2a843f0465a6de18746bc2dd",
+      "after": "3ba02df701a65d1556a352a7a16d9ae782eebe44",
+      "afterLocalHead": "d9b8c51106117dba2a843f0465a6de18746bc2dd",
+      "utc": "2026-12-01T18:30:57.822538+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46715620074",
+      "actionsRunAttempt": "1",
+      "publisherPin": "631e93645f4b8b0ce2166866d773a5ed3ccd0c07"
+    }
+  ]
+}
