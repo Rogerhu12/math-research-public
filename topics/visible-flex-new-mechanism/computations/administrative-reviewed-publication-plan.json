@@ -1,0 +1,348 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-afternoon.md",
+  "conclusions": [
+    {
+      "key": "r935-the-first-actual-ambient-return-on-the-twofold-material",
+      "message": "R935: record the first actual ambient branch with eight updates and both full-diameter failures",
+      "map": {
+        "results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md": "060dc49041a45d8b8e5fee430bc7ebff517d1383"
+      },
+      "hLabel": "H83四支实际0",
+      "h": "[H86真8首返](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md) m2/branch1，46664442486/15499345509，新66531201480ns，真8/52。g74adb7…及原H77/H83各完整父/费用链保；η.35275995，整D上1.85551854，严材比.26328484<.3；以.1D上再量κτ1.08878641/球gap−.21046853仍败。余3独立job待返，不能合并次数或D；继续各真实体全XYZ。",
+      "title": "H86两fold材料第一支真实八更新返回",
+      "open": "- [H86首真8](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md)：mode2/branch1、官15499345509，新66531201480ns，8/52；η.35275995，D上1.85551854/严材比.26328484。真D半径重读κ1.08879/球gap−.210469，未满足幅/厚/g；余3支独立计费待返，此支不重跑。",
+      "log": "060dc49041a45d8b8e5fee430bc7ebff517d1383全文与原job142702410566的ACTUAL_AMBIENT_RETURN行/官上传核一致。run46664442486/head0b2a6d390f649792524f952978a531793d1e3762，mode2/branch1，在14:23:53返回真8/52，新66531201480ns。g74adb7f48c9fd3f8dae90b84bdceef10213c20bd1a3b96c546312950b471c960，恢复15475006261及centered15484903832原两档各SHA已在runner通过；新官15499345509/120595B/SHA08930daf5d0462bfce11aef5cceeadb17438c3ff5eec67facfbf52cf89b787a4。\n\n独网11负载η.3527599459704096，采样radius κ1.0406622267350478/gap−.047781607202851184/有限registration比.27546013054245505。完整D上1.8555185379921113及严格双手性材比.2632848361080173；以.1D上再量κ1.0887864147896225/gap−.21046853262415022。两个半径不混、8次只属于此物理支；余3任务未返，不能重复累计或先绑不存在的新父。\n\n行政发布原批 ordered-publications-20261201-04 在该条发现旧HANDOFF链接名称已替换，故于 2026-12-01 15:02:46 UTC 停在应用前；前 7 条各自实际push保留。该失败条也已实际pull并查根/题/私规则无变，公开 2026-12-01 15:02:46 UTC / 41e90bfd5e2fa1d249a5ec11bfba83778986c955；QUEUE仍进行中。只将目标链接改为现有H83四支实际0后接回，未重跑或改动任何科学结果。"
+    },
+    {
+      "key": "r938-two-proper-material-denominators-and-seven-independent-cartesian-layers",
+      "message": "R938: release the true polynomial tails and both proper material-dependent temporal pole systems",
+      "map": {
+        "results/R938-two-independent-material-time-denominators-and-three-movable-polynomial-tails-on-the-helical-sphere.md": "4cc300de71732d8b23a36dcde5c724b3fc886f2f"
+      },
+      "title": "三高商可消、七XYZ层与原生null场的真双材分母",
+      "open": "- [R938真双材分母扩域](results/R938-two-independent-material-time-denominators-and-three-movable-polynomial-tails-on-the-helical-sphere.md)：λj Lj s^j(4/(1+s²)²−1)保两端且λ全1消旧三高商。第二独立材钟下七XYZ Bernstein层与原生γ场均≤7/8 proper；已付移动二极−6/−5/−4的非零null首种，原三次独立分子被证仍必消。16复极真材弦说明超旧单钟+共同平移类，但全g/下极/全厚仍须实际求；统一标点全时60/120/240/272。",
+      "log": "完整4cc300de71732d8b23a36dcde5c724b3fc886f2f根逐式读。三真商L_j来自原八权精确长除，λj场于s0/1及全部spatial jets恒0；λ全1使整个第一场仅常商。第二c=.5+(1+δ/2)m_k/8在|δ|≤1有5/16≤c≤11/16，与u材钟独立；七positive Bernstein XYZ自由分子末4归一终B7，γ t(1−t)Re[E(v+i)²]全为≤7次、分母degree8，因此proper，无旧(t²aV)或(1+t²)²引入的固定高商。\n\n移动孤立double pole写dZ=2A dz/w³+(dA+Bdz)/w²+dB/w+…；Gram−6/−5得A²=A·B=0，用微分恒等消交叉，−4恰(dA−Bdz)²=0，落CA。旧t(1+t²)²C2的范方要在四根皆双零、degree4不可能，故旧三次场归零；真γ场=.5γt(1−t)[E/(v−i)²+barE/(v+i)²]用原生全六迹、每极同固定null线，最高三层可非零，低层/交叉未解。\n\n两不同实钟q_a/q_c若共极，同号迫t0/1，异号迫t和t(1−t)纯虚从而t0，皆矛盾。两真标签四个不同非零a/c给16互异复极弦，旧单钟任有限XYZ多项式及共同平移仅≤8，故表示确扩张；示例小扰嵌入但不授等距。完整P/H²以Hdegree8/Pdegree22，Ai30/Cij38，Gram60/minor120、全方向κ240×4、两序球272；rank/非同像另查，finite label/rounding量词保留。新10件实际源码已绑官真0，另逐源核后发作业。"
+    },
+    {
+      "key": "r935-the-twenty-actual-opposite-parity-projective-inverse-bounds",
+      "message": "R935: record all twenty actual opposite-parity inverse bounds on the projective meridian",
+      "map": {
+        "results/R935-returned-opposite-parity-energy-bounds-on-the-projective-meridian.md": "bb7ac14b249b654f7c8812be5234438975e2a0e9"
+      },
+      "title": "H88二十个新反奇偶有向能量界实际全返",
+      "open": "- [H88反奇偶真20界](results/R935-returned-opposite-parity-energy-bounds-on-the-projective-meridian.md)：46668030803/job142715261563，官15500695018，独占5030025018ns。20/20成功，逆能量界4/12/48与共同零数逐组见原表；原even父/费独立保留。此仅给真projective ground的共轭odd算子，曲面双腿尚未返回，不当全g/厚/两幅证。",
+      "log": "根已读完整bb7ac14b249b654f7c8812be5234438975e2a0e9，并独立读原job142715261563全部20条PROJECTIVE_ODD_BOUND、OPPOSITE_PARITY_COMPLETE及官上传。实际main ef0f6af4cd2510a2db75f9bef8e43fb7636984ac/run46668030803；k2…7及10…17、23逆界4，8/18/19逆界12，9/21逆界48，成功两有向能量射击共零数分别0/1/2，所有中途失败保原档。新独占5030025018ns，15500695018/39537B/SHAa728780fc631139a0e9986a112598b01ee48ec7e28cd7df5a1754e3ffc5f9cda。原even20与已付ground不重算；物理job142715261793尚待真实返回，本结论不迁成任何曲面指标。"
+    },
+    {
+      "key": "r940b-the-entire-integrable-coframe-fit-and-its-free-first-velocity",
+      "message": "R940B: project the whole finite coframe into actual positions and release the first velocity",
+      "map": {
+        "results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md": "ba0e30d7c64eb82e13666aaf25986b1d28a1c2a1"
+      },
+      "title": "全角共框的真实位置投影、自由轴导与释放首速的整像矩",
+      "open": "- [R940B全位置投影§5](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：三角Taylor三角化+真端校正严格保任选阶/端，lock0支全放首速与端。实际空间导A及全角B的双伪逆直接给全球XYZ，2N+1角使有限材点共框L²目标精确积分；可变轴导经normal equations回流，非用逐点polar替代闭合。新真实首速可由整角第3体矩单独证δE>0，幅与厚仍独立。",
+      "log": "ba0e30d7c64eb82e13666aaf25986b1d28a1c2a1前缀4ce8全文逐字相同，只增§5；根已逐式读。ψj=(sinθ/2)^j的half-angle Taylor三角矩阵对角1，消前j0阶后的uλ及高阶χ保持真初jet；可选χ(E−X−Σuλ(π)SCλ)保全端及spatial jets，无端支直接全放。A C Bᵀ的解A†U(B†)ᵀ给两个正交投影，允许常数/重复字典；2N+1角仅积分≤2N的有限点残差，不授Gram sup或全材curl。\n\nRodrigues轴导r·δQav=δa·[sinθ(v×r)+(1−cosθ)((a·v)r+(a·r)v)]，δa切向时标准归一全域光滑。当前拟合coeff对能量的导在固定数值rank下由正规方程消，有限步仍须重新实际全位置。初速释放后精确angular频率2/4与3给projective中体的中心第三复体矩导；面积协向量及centroid修正逐式验，刚体轨道切空间上此分量为0，严格非零可证近中两像非全等，若未分离只记unresolved。Pressley–Segal原书§3.5 Prop3.5.3已从大学原PDF检索核单loop的semisimple密度；不借它证明材场参数的全球闭合或近似。新七源另待H89真父，不新触发旧科学。"
+    },
+    {
+      "key": "r938-actual-solve-from-the-rational-zero-state-with-two-independent-material-denominators",
+      "message": "R938: continue the actual rational return with movable polynomial tails and two material denominators",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_a_material_dependent_clock_and_the_spatial_two_jets_of_the_complete_rational_history.py": "128b6cb7d1fca15bd03fdf7608b46bb17ae444b9",
+        "topics/visible-flex-new-mechanism/scripts/r938_raw_rational_helical_controls_on_both_orders_of_every_short_material_segment.py": "b0483e4e0a5eca4723142ec6616b4b09c423b7f7",
+        "topics/visible-flex-new-mechanism/scripts/r938_physical_rows_for_material_time_clocks_and_moving_cartesian_helical_fields.py": "539a9efbf30435d3bdaba0c5d6f00334dea82b39",
+        "topics/visible-flex-new-mechanism/scripts/r938_exact_gram_curvature_and_ordered_ball_time_polynomials_after_material_clock_registration.py": "f710069ff470792aa377d9bf217cb1a28ac688f2",
+        "topics/visible-flex-new-mechanism/scripts/r938_register_the_attained_rational_helical_motion_by_material_time_and_independent_terminal_cartesian_columns.py": "b9acc38803a9b6798d6867bdd6fc7643a6ea5ff0",
+        "topics/visible-flex-new-mechanism/scripts/r938_one_twist_circle_of_two_material_axes_between_the_actual_helical_endpoint_frames.py": "228a002179149c8d37a58c20fbc6ea759e88eeec",
+        "topics/visible-flex-new-mechanism/scripts/r938_translating_frames_and_two_axis_interpolation_on_the_moving_material_time_edges.py": "0fc1e375bf9daf8cb1bb3a713cd8cc298f928c32",
+        "topics/visible-flex-new-mechanism/scripts/r938_independent_bounded_rational_cartesian_fields_and_the_three_received_polynomial_tails.py": "3786a5273b635b4ec259e41a866621b755e6e991",
+        "topics/visible-flex-new-mechanism/computations/request-r938-two-independent-material-time-denominators-and-free-cartesian-fields-on-the-actual-rational-helical-sphere-20261201.json": "e2cd330da77c92cf80c8082ee8eef1268913ee72",
+        ".github/workflows/visible-r938-two-independent-material-time-denominators-and-free-cartesian-fields-on-the-actual-rational-helical-sphere.yml": "ed247462a9a45c1f6daa5e620c50ebbb5aeb4cc4"
+      },
+      "title": "从Rational真0实态联求两材分母、三商和七XYZ层",
+      "open": "- R938 [真实双材分母求解](scripts/r938_register_the_attained_rational_helical_motion_by_material_time_and_independent_terminal_cartesian_columns.py)：10件e026图仅取官15498056032真0及原固定g，三个最坏时间边联求全材正钟、独立v分母、七XYZ层/末端、原生null场与三个高商；真实两格及所有短材积分读同一场，逐步重证整D与双O3材幅。60/120/240/272标记证只属精确有理伴随的冻结binary六迹，实际浮点/积分/空间误差尚未桥接；全连续解标志false。",
+      "log": "最终10件图e026a3b66f99b08cf7b985ac645783e15d3fbf9c根已逐字读8科学源及cfg/WF；最后b9acc38803a9b6798d6867bdd6fc7643a6ea5ff0只明确标点证的代数伴随范围，cfg e2cd330da77c92cf80c8082ee8eef1268913ee72/WF ed247462a9a45c1f6daa5e620c50ebbb5aeb4cc4同步SHA。\n\n原八正权W及LIFT是Fraction；长除QUOTIENT/TAILS解析实体在λ全1严格消正次商，两端及全部空间迹保。独立v=t+c t(1−t)、c=.5+(1+δ/2)m_k/8，δ∈[-1,1]；完整真实m归一/二阶链、E=(1+v²)^−2和delta/gamma/tail/XYZ Jacobian、原短材两端矩逐式核。7 Bernstein正层末×4归一真实终端；实际P/H²的切/Hess分母3/4、Gram/curvature/两序球相同解析六迹，主方向与rank/非零弦分开。\n\n真父46664591549/142702947738/15498056032/513295B/SHAab2573fac7b671b7dd8573a7b97cc550e44c12bfd776194d8a755d1bd39d7113、q0dcf580f…、0/192/32和新519650462211ns固定；全部先前14/19/24/6与非线性138祖态各pin。原首6比较变量必须0、物理节点/共同clock/初态各校；一次零改动真实短积分对照不当新候选。入口不锁坏terminal，高商全消另实际测，再28访1330秒联求。两全材网9/17及追加真实坏时，V跨格同选，双轴polar只投影至真正XYZ，不充当闭合。\n\n精确时间标记由指定binary材数据经有理LIFT、乘积及尾消重建；数值网格用舍入MF/QF等中间量，尚无向外roundoff/短积分/空间误差包，结果scope明说。终点证对二进制新旧coeff精确加再转换并扣osc，材料/整像/D按当前真实新端重算，像下界可0。科学只在本公开WF实跑，未把源码写成完成结果。"
+    },
+    {
+      "key": "r935-two-actual-six-update-families-on-the-selected-octic-material",
+      "message": "R935: record two independent six-update octic paths and the actual restored science costs",
+      "map": {
+        "results/R935-returned-secondary-mode-and-two-endpoint-families-on-the-octic-material.md": "f6d46064baab8b212a63ea5f6e1a142e9d695419"
+      },
+      "hLabel": "H79斜相真2/2/3",
+      "h": "[H84新八次g真6/6](results/R935-returned-secondary-mode-and-two-endpoint-families-on-the-octic-material.md) 46664106136/15498889077，新971468407252ns，ga5741028…，两支各真6不合计；η.135314/.317682、整D上2.390224/2.503115、严材比.146480/.106143、真半径κ1.34935/1.94857/球负。k13真λ−.654814与第五−4.101994非近零根；middle1473胞未证。旧H79完整2/2/3与原谱/费用保原档，接这两全q另求自由空间后继。",
+      "title": "H84新八次材料两个独立真实六更新返回",
+      "open": "- [H84两真6](results/R935-returned-secondary-mode-and-two-endpoint-families-on-the-octic-material.md)：新ga5741028…/15498889077；独格η.135314/.317682、严材比.146480/.106143、整D上2.390224/2.503115，.1D上重读κ1.34935/1.94857且球负。971468407252ns；k13与第五未找到近零障碍，middle1473胞未证。原H83两官summary只读补终费69822827331/44166442173，不重复四个原0/75。",
+      "log": "根全文读f6d46064baab8b212a63ea5f6e1a142e9d695419并独立读原job142701230925的STATIC_MATERIAL、两STATIC_RETURN、FINAL_SECONDARY_PROFILE_FEE及官上传。run46664106136/headdab59b2eeeae1286a076a90d79272a7b4d7219fc；全实际新g a5741028040653463ec4b041d8e516d6ef1d6ffd79446dc353a06f55fd2ed1e9。a.4/d.365/s.76/q−.06908303443217075，次k13/index1 λ−.6548143431402714，独验第五(−4.101994338722045,−1.0778641964554896e−11)，不得记零根或近共振。原middle radius27/100付2200胞尚1473未证，whole reach下0只未定。\n\n两支各6次，末独格η.13531377743979145/.31768184540492306；D0上2.3902242516846854/2.5031148816367477、全O3严材比.14647973335441705/.10614263247753644、以各.1D上重读κ1.3493503332000376/1.948565442142936、球gap−.22962512849536842/−.36552128234981773。正partial像证不替全g/幅/厚。完整新费971468407252ns（原两行中途811675286581/971468264246不是final）。官15498889077/152516B/SHAb7a50cdcd626f5591e6f3f27f7c0f2e5b54ccf6f48ef12acde792d6c5bc87831。\n\n同原job只读H83官15484903832/15486107413、各原SHA验证通过，完整summary给终费69822827331/44166442173，原每两支皆0/75。此补齐HANDOFF此前明确的unknown尾费，非另计新科学。旧H79三实态2/2/3/613678669210ns与H80严格逆全账分别恢复，不与两个新6相加作一条路径。"
+    },
+    {
+      "key": "r935-the-whole-projective-elliptical-shell-on-an-integrated-bishop-center",
+      "message": "R935: integrate the actual center of the projective shell and release all transverse Cartesian fields",
+      "map": {
+        "results/R935-an-integrated-bishop-center-and-free-elliptical-sections-on-the-non-even-projective-material.md": "65982b53a7a2e4bf0984c18e14c6f00e0309c143"
+      },
+      "title": "真非偶椭圆材料的多轴中心原函数与全XYZ后继",
+      "open": "- [H90真整高Bishop中心](results/R935-an-integrated-bishop-center-and-free-elliptical-sections-on-the-non-even-projective-material.md)：明确引用已刊刚截面结果；新H88完整g上四材胞不同水平体轴、正g0给精确中心多项式原函数。原始F/G恒同，E只余(v+ωxBsinp−ωyAcosp)²−1；新场放全1…7 XYZ修此残差。空间接缝/极点C²、中心与真实pose全导同源，端包逐真高度胞分裂；尚无完整族。",
+      "log": "根完整读65982b53a7a2e4bf0984c18e14c6f00e0309c143及792aa/160bf/7f857/20a97四科学核。既有R938 rigid-labelled §§1–2已含刚截面F/G及整闭刚性，故不称新排除。新实体在实际H88 X=s ez+r上采用四胞ex,ey,−ex,ey，u=aS+bS(1−S)、g0=1−a²S/(1+a²)+mS(1−S)、v=(1+u²)g0，|a|≤5/4,|m|≤.9得g0≥16/41−9/40>0。中心导精确为Qprev[g0(1−u²)ez+2g0u Kez]，真多项式逐系数原函数消对理想中心的挪用；S′/S″端零、v端1/v′端0使Q/C及真实空间两导跨胞匹配。s=Xz/r=XY在极点同一真球图正则，整腿再S5钟拼接C²时间。\n\n新position加全7层真XYZ/全部原meridian/Jacobi，原父P+零pose严格恢复，纯bend另保宽幅种。完整12pose的complex-step通过原函数及所有前胞Qj/Cj传播；标量字典三个坐标列的trace归并是其真实pose导。实际端二进制coeff先转Fraction，Q−I和C−sez按每个相交physicalheight胞精确反解z分裂包，角常/首谐合并；端D/两O3按这同一全位置重新算。F/G恒等仅未改形seed，改XYZ后三Gram全部实测；所述有限接触/κ仍非连续reach证。"
+    },
+    {
+      "key": "r940b-eight-real-unit-axes-for-the-true-material-curl-step",
+      "message": "R940B: change the true material curl with eight globally regular rotation axes",
+      "map": {
+        "results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md": "c967f2552161e7b9747d69c8bb0a977caeb03b8a"
+      },
+      "title": "八个全局单位轴对真材料curl的完整有限步",
+      "open": "- [R940B真curl八轴步](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)§5续：δC=ω×C+ω1×A2−ω2×A1；四对±ez/±ex单位轴使首导为sinθ U+(1−cosθ)V的任真全XYZ材场，有限幅仍精确SO3且所有归一分母≥1。curl本身及真实位置投影同时改，再以实际g/两κ/两序球/幅验收；N+1/N+8两阶仅有限材标全时均值，不授全材curl界。",
+      "log": "c967f2552161e7b9747d69c8bb0a977caeb03b8a是已核ba0e逐字前缀后新增，根逐式完整读。W_e(d)=Q_(e+d)/sqrt(1+d²) Q_-e的四元数首虚部给sinθ d+(1−cosθ)e×d；d±=(U∓e×V)/2合两W得到任U,V⊥e，两常轴平面覆盖全部三空间分量。四对共8因子有限步全球光滑单位且真时间degree8。左材旋转变分真外导三项含∂ω，不省现有curl项；正定whitening按det L转面积密度，未把坐标系变更作独立可积性。\n\n在原degreeN上，线性化curl≤N+1、有限新curl≤N+8，分别2(N+1)+1与2(N+8)+1均角数仅对固定材点平方范积分精确（数值另有roundoff）。实际curl步后必须重新拟合全局XYZ并读全物理g/κ/双序球/端，不以curl均值下降授完成。八源后继等待H89真实官档，未新派重复诊断。"
+    },
+    {
+      "key": "r935-continue-both-actual-octic-returns-with-unrestricted-rational-numerators",
+      "message": "R935: continue both returned octic bodies with two free positive-denominator position numerators",
+      "map": {
+        "scripts/r935_the_finite_cayley_rotation_of_the_actual_projective_cartesian_taylor_jet.py": {
+          "blob": "5e23cc851adf8e241b5a722ba98a2372fcccdd22",
+          "bytes": 4775,
+          "sha256": "36457fe8d025a7291094cbf07d72189603eae2652d44d83b151700ad9a8d7658"
+        },
+        "scripts/r935_fit_the_entire_finite_cayley_coframe_to_two_cartesian_legs.py": {
+          "blob": "a71451bd5a6a7f47078866d2e5570e061c98dd95",
+          "bytes": 5371,
+          "sha256": "40c6e2d46b25124f0a1c646ea09d53ec5991f4c64e89b4defb4a779916f99144"
+        },
+        "scripts/r935_continue_both_true_projective_ends_by_the_finite_cayley_coframe.py": {
+          "blob": "18ba4eb3272a6c6ba0038e7d4fd69020561fb92a",
+          "bytes": 13338,
+          "sha256": "d500ed1347a411460f5d16cd9b21261647fdbba5841198d4896668c1b80d03b0"
+        },
+        "scripts/r935_positive_material_time_denominator_and_true_projective_spatial_jets.py": {
+          "blob": "656c78398275c4374d70f9c6a6063a553213f5ef",
+          "bytes": 4585,
+          "sha256": "110f78ce5da2047212b75a4b2388c7032ca794cfdffcad099e78dfbe7e17a8cb"
+        },
+        "scripts/r935_directed_endpoints_of_both_full_material_time_numerators.py": {
+          "blob": "dec6d888b505ad7384af1183f3fa9880bd162f8f",
+          "bytes": 3117,
+          "sha256": "c2838df61cf99e96289fc07cacaa632ced52b5b2bc37600e54a861c49ee87069"
+        },
+        "scripts/r935_a_bounded_circular_residue_seed_on_the_projective_material.py": {
+          "blob": "248668023e9aa9c691bd0623d64f45259ee47a81",
+          "bytes": 3501,
+          "sha256": "34832dc3881206686dc138c9c93799be7c4cf7d120a7b0a03e37bd284e10e487"
+        },
+        "scripts/r935_continue_the_two_returned_octic_states_by_free_positive_temporal_numerators.py": {
+          "blob": "8b0416addc6372a57f1a586fffef6e2129ce8670",
+          "bytes": 4485,
+          "sha256": "effa5d25caa5e6aa107b1c01753740c4b2f91c7781fc5fd1450861affd85d182"
+        },
+        "scripts/r935_directed_full_rational_time_endpoints_on_the_octic_closed_sphere.py": {
+          "blob": "6ad0df26a10f1864ee55ebce544d86b46f28fa26",
+          "bytes": 3116,
+          "sha256": "08fceac0f698b866302395def463c6aff411c2b6a151dccf55c3bbf4d9ac0b55"
+        },
+        "computations/run-r935-two-returned-octic-bodies-with-unrestricted-positive-rational-time-position-numerators.json": {
+          "blob": "f430d5f0c1765066b6476f48151237fc8b090aca",
+          "bytes": 2497,
+          "sha256": "bae71475200716b72581d49d8e80a798fe31c59dae328e3b15946a13db4bed9d"
+        },
+        ".github/workflows/visible-r935-two-returned-octic-bodies-with-unrestricted-positive-rational-time-position-numerators.yml": {
+          "blob": "88423aeaa20f0b4e52786266cd55e5cb3def749d",
+          "bytes": 3031,
+          "sha256": "97051e953276c4efd0ec5bece77b0879f92c4c3685dfa775ab7dd42ef9af0ccf"
+        }
+      },
+      "title": "H91接同一真八次g的两个六更新位置并放全部低阶",
+      "open": "- H91 [两真octic后态继续](scripts/r935_continue_the_two_returned_octic_states_by_free_positive_temporal_numerators.py)：完整接15498889077真6/6及15482456797三旧donor九XYZ列，无新静态择形/第五重算；同ga574…两完整A/B独立放1…9阶。真octic全端包显式去第二场参考X、保H×B和各旧donor位移，重读整D/两O3/全时有限coframe及独格物理量；新结果待官返。",
+      "log": "根逐源核10件d8346e0041f8ebb8389b9b99162240b6a9cf7093。六件共用已核H89核心，唯一入口18ba4eb3272a6c6ba0038e7d4fd69020561fb92a只增加endpoint_type注入、通用input标题及可选stdouttag，H88默认行为不动。新恢复8b0416addc6372a57f1a586fffef6e2129ce8670保H84descriptor SHA、8×完整dim每支、三原H79 donor每份九坐标，独立比原6/6与两档真费971468407252/613678669210ns，先实际恢复每完整空间字段。\n\n真端6ad0df26a10f1864ee55ebce544d86b46f28fa26与H84原Transferred/NewBody逐行对照：B.rad只移去reference z，横向reference从来不进入纯displacement自定义radial；原Jacobi、所有polar、三原donor完整差及H因子均保。特殊kX/k²X六标独立按octic P(z)与H包，二进制powers逐项转Fraction后求和，非把B直接当另一全body再加X。\n\ncfg f430d5f0c1765066b6476f48151237fc8b090aca用两原官SHA和真实a574…；工作9×23/13×31、独29×61，17heldloads，各全A/B1…9次与有限保护/有界种分开；circular/rigid-latitude列表空，无新偷换H88输入。WF88423aeaa20f0b4e52786266cd55e5cb3def749d只在自身cfg/WF改变触发，恢复两官zip逐SHA，完整源由真实main commit绑定，公开Actions完成新科学记独占费。未授全时/全材或完整reach结论。"
+    },
+    {
+      "key": "r938-six-actual-position-changes-and-four-material-registrations",
+      "message": "R938: record six actual spatial changes and four material registrations on the strong sphere",
+      "map": {
+        "notes/2026-12-01-r938-six-physical-changes-and-four-material-registrations-on-the-attained-strong-sphere.md": "a6f960a808fa1693d7647c0b8a049cc3c3e985b2"
+      },
+      "hLabel": "共材分时真17",
+      "h": "[共材新6XYZ+4再标](notes/2026-12-01-r938-six-physical-changes-and-four-material-registrations-on-the-attained-strong-sphere.md) 46664287234/15500757262，新1108670953057ns，q42ab6857…连4真材图同存。36访155试10保；同新格η.63805555仍物理0/λmin.36194445，κτ2.083321@.32/球1.979868@.23，0重合；τ.082与原wide g保。新整D分数及严材≥.3D/像>0已重证，接真初端谱簇和当前伙伴联求多系数正材图/全XYZ。",
+      "title": "强共材真6XYZ与四再标完整返回",
+      "open": "- [R938强共材真10](notes/2026-12-01-r938-six-physical-changes-and-four-material-registrations-on-the-attained-strong-sphere.md)：6实际XYZ+4再标，46664287234/15500757262，1108670953057ns。新标签网起κ2.495438/球2.426538→末2.083321/1.979868；同网η.63805555仍物理0，不能将旧网2.083321起峰混成新网起值。四材图与q42ab6857…共同重建，整D和两真幅新严格分数通过；全g/厚开，直接接初端下谱簇。",
+      "log": "根全文核a6f960a808fa1693d7647c0b8a049cc3c3e985b2及原job142701865581所有实际接受/FINAL/官上传。run46664287234/实际main55189af8f893e68a5363056fa55eaebf17529f67；继原17，36访155试只新增6XYZ和4材料再标，四图不改变当时整像但会改固定标签张量，不能丢图只存q。新费1108670953057ns，官15500757262/32563B/SHA2609da0c75e7f1dba2accf284cd472e13fb10c93540ef83e2ec8e12cb76808e8、q42ab685700eb91417642d7f2f034816a3809d9bc47ef2f815b80d28e99c0f798。\n\n同新增过渡标签网起末η均.6380555521776028，物理0，材标[2,-1,-.482637348420343,-.44410131959895205]的两谱.36194444782239726/.9824804856743261。κτ2.495437567244952→2.0833209352300694@物理.32，球2.4265379567381236→1.9798684656897867@.23；原伙伴逐字note，0有限重合。末端strict_endpoint_supports按新实体给完整D、δmat、δE分数及qualifiedtrue，连续解仍false。旧36拒207activeGram/9endbounds/原532088814734ns只读回拒账，无新重算。"
+    },
+    {
+      "key": "r935-the-actual-projective-middle-reach-and-two-loaded-spatial-returns",
+      "message": "R935: record the entire projective middle reach and the two actual loaded paths",
+      "map": {
+        "results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md": "263fa91054c6ceab2225f8608b7a6fa049cdeeed"
+      },
+      "hLabel": "H69倾斜真7",
+      "h": "[H88非偶新g真7/4](results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md) 46668030803/15501995012，g889aa8ff…；真中体267胞给reach/D>.10327185，不能转授加载族。两支η.423622/.233306、严材.215766/.187960，按各整初D重读κ1.09902/1.14966/球负；首速像证保。末stdout474343761233ns非final，官档下一次恢复原样取终账。接完整双分子/真多轴中心，旧倾斜H69沿原结果保留。",
+      "title": "H88直接整中体厚度越过.1但两实际加载族仍未成",
+      "open": "- [H88真267胞中体与7/4加载](results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md)：官15501995012，g889aa8ff…；直接中体reach/D>.10327185，旧逐图粗下界约.0862。两加载η.423622/.233306，严材.215766/.187960，真Dτκ1.09902/1.14966/球负；static厚度不迁加载。原谱20、旧H73及7/4分账，末打印474343761233不是final；H89/H90直接校官档并印精确终费。",
+      "log": "根全文核4292d原note，并与job142715261793的NEW_PROJECTIVE_MATERIAL、DIRECT_NON_EVEN_ELLIPTIC_MIDDLE、两RETURN和官档上传逐值核。正文首段改用明确近似显示及外舍入宽值reach≥.23685161、D≤2.29347684，避免打印最近舍入冒严格十七位。实际267胞原有向ratio>.10327185；旧映射链只得约.0862，不能混证或迁给loaded F0。\n\nrun46668030803/head ef0f6af4cd2510a2db75f9bef8e43fb7636984ac，官15501995012/162194B/SHA51a95dcb5e29bbcb38cb04ef59f88ad5ef4c2d3387f8dd4aa4a92d292bbc852f。新g889aa8ffd227a88426a19bd92392f78805174b23ffba02fbb721aba369df2f0b，半参数1/128、α256/16385、s.74/q.05849099017132154；独验C3(−3.7022063516258953e−9,4.721512999917571e−14)、C5(−4.093876446894885,−1.2375753088581792e−11)，仍有限fit残差。\n\n保护五阶真7/自由真4各自η.42362197724225026/.2333058622963593，整初D上2.1340409912631912/2.1363947642698804，严材比.21576577811941455/.18796028769822468；各.1D上重读κ1.0990211956241283/1.149662099257965，球−.18015209856326864/−.33677707885052865。两首速正整像矩保原条件。末两打印239802944962/474343761233ns仅累计中间数，实际save的两个monotonic调用之间另有closing增量；后继读取唯一校SHA官summary原exclusive总账并分项核，不猜补零，不另跑科学校账。"
+    },
+    {
+      "key": "r935-r940b-two-real-position-families-on-the-returned-projective-material",
+      "message": "R935 and R940B: continue the two actual projective endpoints with free rational and finite-axis positions",
+      "map": {
+        "results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md": {
+          "blob": "e61bda04ec0c049cb6ad07d1b6381a8a785dd473",
+          "bytes": 14657,
+          "sha256": "a3ca114cc6ffcea4f6daf91510a096a01c3a40274114d6298614cffc851c026e"
+        },
+        "scripts/r935_restore_one_frozen_projective_material_and_its_actual_cartesian_polynomials.py": {
+          "blob": "343874177b62a7f8698f312fd528521ed1dc3169",
+          "bytes": 2140,
+          "sha256": "c3b7b6224bcad02a474fcb297b88123c5c139d368b8d048acb90029a648a0833"
+        },
+        "scripts/r935_the_finite_cayley_rotation_of_the_actual_projective_cartesian_taylor_jet.py": {
+          "blob": "5e23cc851adf8e241b5a722ba98a2372fcccdd22",
+          "bytes": 4775,
+          "sha256": "36457fe8d025a7291094cbf07d72189603eae2652d44d83b151700ad9a8d7658"
+        },
+        "scripts/r935_fit_the_entire_finite_cayley_coframe_to_two_cartesian_legs.py": {
+          "blob": "a71451bd5a6a7f47078866d2e5570e061c98dd95",
+          "bytes": 5371,
+          "sha256": "40c6e2d46b25124f0a1c646ea09d53ec5991f4c64e89b4defb4a779916f99144"
+        },
+        "scripts/r935_continue_both_true_projective_ends_by_the_finite_cayley_coframe.py": {
+          "blob": "18ba4eb3272a6c6ba0038e7d4fd69020561fb92a",
+          "bytes": 13338,
+          "sha256": "d500ed1347a411460f5d16cd9b21261647fdbba5841198d4896668c1b80d03b0"
+        },
+        "scripts/r935_and_r940b_continue_two_quaternion_families_on_one_restored_projective_sphere.py": {
+          "blob": "c440ba20621e2ee2edc30602991b3218f4c4ab91",
+          "bytes": 4185,
+          "sha256": "d1e9758b2decb441d1b381dce68b8d510db730d78b52b79ea0f3a537f8424584"
+        },
+        "scripts/r935_positive_material_time_denominator_and_true_projective_spatial_jets.py": {
+          "blob": "656c78398275c4374d70f9c6a6063a553213f5ef",
+          "bytes": 4585,
+          "sha256": "110f78ce5da2047212b75a4b2388c7032ca794cfdffcad099e78dfbe7e17a8cb"
+        },
+        "scripts/r940b_two_material_rotation_axes_and_four_closed_Cartesian_differentials.py": {
+          "blob": "114c59ddb28619610bb38c9d13d4d74431b86fdd",
+          "bytes": 5661
+        },
+        "scripts/r940b_two_material_axes_from_the_actual_projective_Jacobi_rotation_and_acceleration.py": {
+          "blob": "98b219146f23b311a856ca8daa5e5b969c48266d",
+          "bytes": 6830
+        },
+        "scripts/r940b_complete_projective_Jacobi_spin_and_physical_two_axis_positions.py": {
+          "blob": "3d18b0691b64c55a2d646da7af349b31b6a51246",
+          "bytes": 7900
+        },
+        "scripts/r940b_continue_the_selected_non_even_projective_middle_with_two_jacobi_axes_and_true_endpoints.py": {
+          "blob": "be41aa8a87649cfa30829ee5c01fb1108177bc5c",
+          "bytes": 16641
+        },
+        "scripts/r940b_directed_material_witnesses_for_the_full_projective_two_axis_sphere.py": {
+          "blob": "2ba352bc3bd77a3f233028942025a435ccabe127",
+          "bytes": 6756
+        },
+        "scripts/r940b_three_material_axes_for_both_actual_angular_jets_of_the_projective_sphere.py": {
+          "blob": "2bf698884be5f8b3b0be32963cf332da99b4e6bb",
+          "bytes": 7281
+        },
+        "scripts/r940b_all_time_Gram_curvatures_and_selected_true_ball_partners_of_the_projective_sphere.py": {
+          "blob": "52e3a586e4e41196e7443069c24a56bb367946dd",
+          "bytes": 4253
+        },
+        "scripts/r935_directed_endpoints_of_both_full_material_time_numerators.py": {
+          "blob": "dec6d888b505ad7384af1183f3fa9880bd162f8f",
+          "bytes": 3117,
+          "sha256": "c2838df61cf99e96289fc07cacaa632ced52b5b2bc37600e54a861c49ee87069"
+        },
+        "scripts/r935_a_bounded_circular_residue_seed_on_the_projective_material.py": {
+          "blob": "248668023e9aa9c691bd0623d64f45259ee47a81",
+          "bytes": 3501,
+          "sha256": "34832dc3881206686dc138c9c93799be7c4cf7d120a7b0a03e37bd284e10e487"
+        },
+        "computations/run-r935-r940b-two-quaternion-position-families-on-one-projective-material.json": {
+          "blob": "de5e2587be8a1d0df1e49c94b5a2cd3485180406",
+          "bytes": 2418,
+          "sha256": "2f36478e63f980cf9e29b4d95659433c2730ec55f148f261b55c0b3a92c00b6a"
+        },
+        ".github/workflows/visible-r935-r940b-two-quaternion-position-families-on-one-projective-material.yml": {
+          "blob": "b349ccec6749ceb887b573e9ab205d3fcd30e148",
+          "bytes": 3600,
+          "sha256": "aecfa615e9ac85212d6aba10c18375314640fecb6f37652f6fb75956c643eaf0"
+        }
+      },
+      "title": "H89同一真7/4材料一次恢复后联启两种完整位置",
+      "open": "- H89 [真7/4唯一恢复入口](scripts/r935_and_r940b_continue_two_quaternion_families_on_one_restored_projective_sphere.py)：18件f376图固定15501995012/g889aa8ff…，3对真球图只构一次。主完整A/B自由1…9与有界/纬旋种、两/三材轴+原生moving-pole独立位置分别继续，原首5保护只并列有限支；真实整D/两O3、自由首速像证条件/全时有限材量均重算，不能将static reach迁终端。",
+      "log": "最终18件f3768ab17be12db8dde70342baae57bdcf8c98ce根已全文读核心16及最新cfg/WF差异。共享c440ba20621e2ee2edc30602991b3218f4c4ab91以官H88 summary实际exclusive≥末printed、fee分项/次数非负及sum≤实际总账核，单列closing_clock_ns并印ARCHIVED_H88_FINAL_SCIENCE_NS，旧7/4只恢复；ProjectiveWorld对相同3规则缓存真完整两腿，两个程序不重建共用材图。\n\n主18ba4…完整position X+P+(A+HB)/h，主支自由首1/2、旧5残量与全高阶至9，受保护分支另报；新增六个kX/k²X原生全六迹/真全端区间，界内circle和真实纬旋只是种，仍测E/F/全部g。有限角七源原natural三轴系数到三谐基的精确转换、二/三轴真最小阶/6个closure、独立两pole真实XYZ、两端/29独立时间与128角≤50次物理多项式俱核；已知双谐小类刚性不冒一般成例。\n\ncfg de5e2587be8a1d0df1e49c94b5a2cd3485180406指定15×35/21×45/37×75规则，官15501995012真实g/7/4/sha；WF b349ccec6749ceb887b573e9ab205d3fcd30e148同一公开job按两family各7200秒保存真进度，输出共享费用与各自完整状态；所有有限/浮点coframe和全时样标量范围保留，无完成声明。"
+    },
+    {
+      "key": "r935-the-returned-projective-body-with-integrated-centers-and-free-cross-sections",
+      "message": "R935: fit the returned projective body with integrated multi-axis centers and free cross-sections",
+      "map": {
+        "results/R935-an-integrated-bishop-center-and-free-elliptical-sections-on-the-non-even-projective-material.md": {
+          "blob": "65982b53a7a2e4bf0984c18e14c6f00e0309c143",
+          "bytes": 7040,
+          "sha256": "0d49ecfdf1161fa0e96854fd0df46404652d0b31942fc6f00eaeef3caa51ff28"
+        },
+        "scripts/r935_projective_elliptical_latitudes_on_a_piecewise_bishop_center.py": {
+          "blob": "792aa5d665bca5f325d832fa5db208d57a4b2e7d",
+          "bytes": 3611,
+          "sha256": "ae3fa96ba55d297bf1e701493ad505ffa81ee4d98340d00604439c5d670bcaa2"
+        },
+        "scripts/r935_directed_projective_diameter_after_a_piecewise_bishop_center_motion.py": {
+          "blob": "160bf795a37337940bd54f13b91099ea587db075",
+          "bytes": 2384,
+          "sha256": "166aa69bbc2072f223c7fde5b5e5da3d45ca64ea559c8e595a8609c095afbcd1"
+        },
+        "scripts/r935_real_metric_curvature_and_contact_rows_of_the_integrated_projective_centerline.py": {
+          "blob": "7f8570ed27e1733ffe689b7c2581b0e38378ef2b",
+          "bytes": 3106,
+          "sha256": "cd5680ce7ecb0baad69233b5585cdaaa7e69fb6a45e1d16ec61e70f508591837"
+        },
+        "scripts/r935_continue_the_projective_material_by_an_integrated_spatial_center_and_free_ellipse_deformation.py": {
+          "blob": "9e8c0ca6be2d968c23affb9cf523b5af9cd30f06",
+          "bytes": 8690,
+          "sha256": "13ffcc78b2aa6fd6ac2c0b4c05fe30100eb260431bd90f526bfbecd5950e9d08"
+        },
+        ".github/workflows/visible-r935-piecewise-bishop-center-and-free-elliptical-latitudes-on-the-returned-projective-material.yml": {
+          "blob": "30a8983b5599ccb41ca0c591107ba30c8913c3db",
+          "bytes": 2943,
+          "sha256": "8961612950cbd87923302b534f81f46824fb50c7d97ed9c206139b8231b9bb03"
+        },
+        "computations/run-r935-piecewise-bishop-center-and-free-elliptical-latitudes-on-the-returned-projective-material.json": {
+          "blob": "2c234c1f0d6e6e4c211aac0df835955fe0e3677d",
+          "bytes": 2418,
+          "sha256": "3a5ce6e55fde6a811965825d9a4bc1a828841f5d1e94e442ad168b85140192bf"
+        }
+      },
+      "title": "H90真7父的实际多轴中心与完整截面改形",
+      "open": "- H90 [实中心/截面求解](scripts/r935_continue_the_projective_material_by_an_integrated_spatial_center_and_free_ellipse_deformation.py)：7件af6图从H88官真7独立恢复，与H89同档却另实体；四真高度胞不同水平轴、精确中心原函数、全XYZ层1…7共同求，两真实腿/独格17负载/各新wholeD与两O3重算。H89源码在前提供恢复类即可，科学不依赖H89结果；未声称全g/厚达标。",
+      "log": "7件af6caa24c539d9be2e84da490802fb483f4398a8的数学及四科学核心根已逐式/逐源核。末entry9e8c0ca6be2d968c23affb9cf523b5af9cd30f06只从唯一官15501995012绑定真实7支，按H88两次monotonic真实差核原终账及分项并保存/打印，不猜原费。\n\ncfg2c234c1f0d6e6e4c211aac0df835955fe0e3677d取4组不同真实pose×原P混合0/.5/1，保原真实7/零pose父与独立最大材幅种；全powers1/2/3/5/7/4/6及再次低阶放开，9×25/15×35/33×67网、17独立heldloads。十二位姿导传播每个前胞中心及frame，精确空间2jet同一场；newa≤1.25/newb≤1.5/newm≤.9保证完整正速，有限Bishop种的F/G精确仅作起点。全初D/终配准由FoldedEndpoint同一原函数/真实body逐胞包，reach仍需连续全材/全时认证。WF30a8983b5599ccb41ca0c591107ba30c8913c3db只在本cfg/WF改触发，H89源先推提供共享原图读取，两个新计算互不假依赖、各自记新费。"
+    },
+    {
+      "key": "r935-all-four-actual-ambient-branches-and-their-own-full-diameter-bounds",
+      "message": "R935: preserve all four actual ambient returns and their separate diameter bounds",
+      "map": {
+        "results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md": "7f041847ac7b21bdbb3e04e225949c85764f3416"
+      },
+      "hLabel": "H86真8首返",
+      "h": "[H86四支真返](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md) 46664442486；m2/1真8、m2/0真5、新6fold0真4/1真11，各q/g/官费独立。最佳严材m2/0=.275920946<.3，η.339997/wholeDτκ1.080398/球−.241357；new3/1 η.285112/材.193573/κ1.070076/球负。完整4父不合并，后继取m2/0与new3/1继续低阶自由全位置；原H83终费已H84只读补齐。",
+      "title": "H86其余三实体返回并保各自完整D与费用",
+      "open": "- [H86全部四实返](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md)：追加new3/0真4、new3/1真11、m2/0真5，各52试与独立官档，原m2/1真8前文原字节保。各真D半径仍κ>1/球负/材料<.3；后继各g只接选定真全态，次数/配准/半径不可混。",
+      "log": "7f041847ac7b21bdbb3e04e225949c85764f3416以060dc全文原字节为前缀，根全读新增并分别读取原jobs142702411137/142702411375/142702411392的ACTUAL_AMBIENT_RETURN与官上传。\n\nnew3/0=4/52，η.28909665395338413、wholeD1.924441788384911/严材比.20900184932067806、κτ1.0750139321385923/球−.1599270327995589，新117667439677ns；官15501540974/115984B/SHA b40e80422db878261d8bf777cac23d172a089d382c72ce8eb0665177d508100e。new3/1=11/52，η.28511240976935426、D1.933712500809179/严材.19357284422563734、κ1.0700757311644966/球−.07920105471633077，新91477687123ns；官15500548007/118598B/SHA13164790c9cc883da35481fcd6a2154702e1b43646ba48f2a09c5bac4c1ad901。\n\nm2/0=5/52，η.3399973406339454、D1.85419181574116/严材.27592094622702135、κ1.0803977935022484/球−.24135701192336467，新13169949713ns；官15500833493/114696B/SHA2159e641f2750f7134c4f4e82aaeb995080bf32c2c08b2bc9b62d5a58b28141d。后继取m2/0的较大严材幅和new3/1较小实物理欠账，各自真g/三层原父/q/全部费保，不把四支接受合计成一条曲面。"
+    },
+    {
+      "key": "r938-joint-positive-material-shears-and-actual-compact-end-xyz",
+      "message": "R938: jointly correct the true compact initial spectrum with positive material shears and actual XYZ",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_joint_positive_triangular_material_charts_and_cartesian_tangents_on_the_compact_strong_endpoint.py": "0933389a45197de0eae034b5d4bdaed8c6198be1",
+        "topics/visible-flex-new-mechanism/scripts/r938_couple_the_actual_ten_change_compact_spectrum_to_material_shears_and_physical_xyz.py": "81be271a5d810586f6cf22b095452d2c4a0ef2b1",
+        "topics/visible-flex-new-mechanism/computations/request-r938-coupled-triangular-material-and-cartesian-recovery-at-the-attained-compact-gram-peak-20261201.json": "bae3f29f8e47fbc78e934fdb5249a168f9e0285a",
+        ".github/workflows/visible-r938-coupled-triangular-material-and-cartesian-recovery-at-the-attained-compact-gram-peak.yml": "dd8f01e89287c18e8e597a3fb485b7a3bee58d2c"
+      },
+      "title": "对真初端下谱簇联求多个正材图与完整空间位置",
+      "open": "- R938 [真10后正材图/XYZ联步](scripts/r938_couple_the_actual_ten_change_compact_spectrum_to_material_shears_and_physical_xyz.py)：4件787b图接官15500757262全q及原四图，最多12盒×4独立切向列同真实compact XYZ联求。原F0/目标g同定义，真位姿/两序球/κ与全端D/两幅再读；每图全域斜率>.25，步数、原/新/总图数和混合步分别存。",
+      "log": "根全读初4件84bbc、最后787b5aea3f62d1811a886fb3a805ea0b12be6b13差异及原Recharted/descriptor/rational_box源码。matrix-chart两次真正三角剪切对每行|a_ii|+8|a_ij|≤.75，正bump的diag导界1与交叉界8使斜率≥.25；cut在原材γ=1邻域常1，严格face内支持边界C²，锁材标在支持外或其不动中心，组合保真实整像。新图prepend当前老图，变分正是当前Y_i的Hess×V+T×dV，包含真实材料坐标Jacobian与二阶项；所有正/负谱共同进入op epigraph，image几何的形导由同完整XYZ。\n\n源0933389a…与最终81be271a…按12可重叠局部盒、实际峰簇/过渡25格保共同父；两格11/17重读全时受影响既有样标，新空间6盒付完整overlap/D/两严格幅界。新图不动已证端材支持；所有实体变化仍重包，不能以重标保幅免付形变。旧所有官档/SHA/q/原17/真6+4成本逐pin核，仅从全真10接。\n\n最后diff只保存语义：registration_changes/accepted_material_steps计接受步，received/new/material_map_count另列原4/新/总图数，pure_material_steps/pure_physical_steps/coupled_updates区分联合步；未来恢复不能把步数当图数。cfgbae3…/WFdd8f…同步SHA，其余实参36访1700秒、f≤1、正图预算、原τ.082不变。全连续解false，未把源文件推送当实际新返回。"
+    }
+  ]
+}
