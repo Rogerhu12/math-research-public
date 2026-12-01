@@ -120,11 +120,19 @@ if(require.main===module){
  const raw=fs.readFileSync(field),sha=crypto.createHash('sha256').update(raw).digest('hex');
  const q=JSON.parse(fs.readFileSync(request,'utf8')), body=prefix.build();
  const c=Array.from({length:raw.length/8},(_,i)=>raw.readDoubleLE(8*i));
- if(observer.coefficientDigest(body)!==prefix.registered||sha!==(q.expected||driver.firstSHA))throw Error('unexpected physical input');
+ const args=process.argv.slice(2),flag=args.indexOf('--manifest'),actualPrefix=observer.coefficientDigest(body);
+ if(flag>=0){
+   const m=JSON.parse(fs.readFileSync(args[flag+1],'utf8'));
+   require('./3f95_short_waist_d2_prefix_manifest.cjs').verify(body,raw,m,q.expected_prefix);
+   if((q.expected!==undefined&&q.expected!==sha)||(q.mode??4)!==4||(q.radial??12)!==12)
+     throw Error('requested control identity or basis differs from independent first stage');
+ }else if(actualPrefix!==prefix.registered||sha!==(q.expected||driver.firstSHA))
+   throw Error('unexpected physical input');
+
  const rows=tables(body,c,q.charts,q.mode??4,q.radial??12);
  const values=mode==='--table'?rows.flat(3):
   rows.flatMap((row,i)=>q.u.flatMap(u=>q.h.flatMap(h=>six(row,...q.charts[i],u,h,q.mark!==false).flat())));
  const b=Buffer.alloc(values.length*8);values.forEach((v,i)=>b.writeDoubleLE(v,8*i));fs.writeFileSync(output,b);
- console.log(JSON.stringify({field:sha,prefix:prefix.registered,mode,charts:q.charts.length,bytes:b.length}));
+ console.log(JSON.stringify({field:sha,prefix:actualPrefix,independent_manifest:flag>=0,mode,charts:q.charts.length,bytes:b.length}));
 }
 module.exports={coordinate,clippedRow,tables,addMark,six,ring:patch.ring};
