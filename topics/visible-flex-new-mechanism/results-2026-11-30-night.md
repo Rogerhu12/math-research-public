@@ -236,3 +236,5 @@
 - [三次相容宽处对任意初像的面积必要条件](results/R935-the-initial-area-bound-at-the-cubic-compatible-quartic-width.md)：同一初D0连接管体积、近g面积和另一时刻精确中体曲率；原根/谱不重算。
 
 - [给定竖高的闭合空间纬圈与两极C²延拓](results/R935-a-closed-spatial-latitude-with-prescribed-height-on-the-quartic-sphere.md)：同一g保角Gram、完整原函数及其有限尾误差；初D用二阶径角支持与整域非线性位移。
+
+- [Whole labelled-circle bounds for near-isometric helical shoulders with true reach](results/R938-material-secants-and-circular-frames-on-a-helical-shoulder-with-small-first-form-error.md)：真实螺旋g只用C0三Gram误差和完整reach：材料柱平下比较连同任意两cap捷径给全内距下，由原刊Lemma3弦弧上界反推全材料secant下。|s|≤.05整个圈的高Fourier权预算与反点下给连续polar圈架，reach≥.094和相对op≤1/25000时全标号圈偏差<.058，无误差导数前提。指定chart三分量1e−6可转op界；有限P24经真实Hermite速度及同积分转移到analytic g另全域控d0,d1，原native80GL位置/报告导仍分列。
