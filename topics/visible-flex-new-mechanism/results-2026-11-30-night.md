@@ -284,3 +284,5 @@
 - [Record the actual recovered twofold latitude paths and their independent full material bounds](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md)：实际已付状态和全部限定见正文。
 
 - [Record the actual tilted threefold metric and two antipodal physical legs](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md)：实际已付状态和全部限定见正文。
+
+- [Record the zero retained changes of the actual joint endpoint metric fit](notes/2026-12-01-r938-the-joint-endpoint-fit-kept-its-original-wide-reference.md)：实际已付状态和全部限定见正文。

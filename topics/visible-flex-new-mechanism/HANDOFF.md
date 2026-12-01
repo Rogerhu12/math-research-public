@@ -53,7 +53,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保，1328804094663ns，q7f39be47…；旧整D/两幅仍绑原端。真1ulp近弦恢复正常；同一实点两端任何共同g的op误差>1e−4，三分量1e−6亦矛盾；非零时窗真两序弦给绝对reach<.048。η.636631/κτ2.260716/球2.233476。仅排这份固定几何，双端新形支继续。
 
-双端实选新材八件611df0c6独立承同父：compact真收缩3/128及自由XYZ局部二型场，wide全域tensor cubic并自由，四个真实时间场共同修所有Gram/曲率/两序球。真两端改形每trial付全D/两幅预算，D≤.82方用τ.082；先8次/330秒选wide整实体诱导g，随后整个wide冻结、compact仍可动。八有理方向/交错权四帧应力同步约束两端与中时，浮下包不冒充有向证；新费独立。
+[双端实选真28](notes/2026-12-01-r938-the-joint-endpoint-fit-kept-its-original-wide-reference.md) 46596415636/15463116577/1221932792188ns，28访112试0保；compact真125/128收缩，wide实体未动，新描述hash不授新g。η.653149/κτ2.287145/球2.255670；真wholeD<.8、两严格幅保留。原档拒因随新一阶空间场续读；两端一导和转接二导自由，τ.080需每候选守D≤.8。
 
 [33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，原转移新费1677088274ns已取；native报告导需真位置二jet转移，g/reach仍开。
 
