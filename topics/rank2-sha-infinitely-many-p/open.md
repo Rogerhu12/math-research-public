@@ -154,3 +154,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：保持p∥t+1的原短t：所有t分支的global relaxed局部像L=L^⊥，finite交F₀=Rlocg⊕kZ使横截余商A为单循环J_e。L/F₀是A→A^∨的交替图，实际G和c皆等距；在c本征循环生成元上不变性与交替性强迫整图恒0，所以全部A都是真transverse局部像。global不变元必须降至严格H，故生成元为满p块；原浅娘保留的≥3槽已足以读其真norm=kv_t，整个M^t=R⊕J₂^(d−2)。同一δ_C(v_t)还得到来自Sha(A_C/J)[z_C]的真实cor源。此处不再需268的更深精度。 [完整证明](results/R1082-dihedral-duality-gives-the-full-transverse-finite-norm-even-at-the-original-shallow-inert-prime.md)。
 
 已付原短C的完整ordinary norm=ky_C，以及同一J的实际negative两槽norm测试；仅有ky_C为范数不自动给其负号提升。当前需使(g+ker cor)∩rad B_(J,C)非空（可解必y_C∈K1，且不会三槽提升），并保该源在所需第二transfer中的配对。[完整证明](results/R1082-the-fixed-short-inert-circle-supplies-an-ordinary-norm-with-a-two-slot-test-for-a-negative-faithful-norm.md)。
+
+新t的实际二阶有限读数已给δ_JZ在该C的真分裂（等价Z为JC/C点范数），其H恰K1；这同时令普通有限cor像正号落K1，故并未给与δ_JZ非零配对的同源范数。继续保同一实际点来源寻找该配对，不能挪用原t₀的u(t₀)单位。[完整证明](results/R1082-a-new-inert-prime-detects-the-second-finite-coefficient-and-makes-the-fixed-negative-point-a-true-norm.md)。
