@@ -418,3 +418,5 @@
 - R935 [同一真相容曲线上的有向第五功](results/R935-a-validated-inverse-on-analytic-polar-coefficients.md)：解析W2/W3、四次离曲延拓和真两轴区间。
 
 - R935 [真实六次7/5两支](results/R935-both-actual-spatial-branches-after-the-sextic-endpoint-restoration.md)及[斜首速全位置](results/R935-oblique-first-velocities-on-the-retained-elliptic-sextic.md)：保同g实父与完整两角场。
+
+- R938 [双端有限修形与球面宽分布整像界](results/R938-finite-shape-steps-preserving-separation-of-entire-images.md)：共用实际空间步、两O3无姿态统计及全支持积分。
