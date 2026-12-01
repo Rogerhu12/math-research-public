@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-same-mixed-field-nonorthogonal-whole-norm-images-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-one-shared-weight-all-integral-selmer-bounds-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[同一mixed D的两侧whole norm非正交](results/R1082-nonorthogonal-whole-usual-norm-images-on-both-sides-of-the-same-mixed-extension.md)：j<a时旧δJZ本身也是真Sha norm，兼有292的对偶非正交源；paired旧dual若res进Div，其compact范数actual bT的局部正首项将撞负U1，故不可能。两类在D均survive modulo Div，无cap/norm矛盾。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[一个固定权同时界全部算术p的整层Selmer](results/R1082-a-single-fixed-hecke-weight-carries-the-whole-integral-selmer-bounds-at-all-of-its-supersingular-arithmetic-primes.md)：任n>0、N=p²−1|n，B=1+v_pn，v(n!h_(n+1))≥pn/N−1+log_p|Sel_pB|。原BK2016 Fourier norm+285特殊p幂比较给任m真行，含非unit比例。共权坏额外因子量n^o(1)、基线o(nlogn)，粗arch比较仍不能闭无穷性。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
