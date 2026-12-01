@@ -61,7 +61,7 @@ root于2026-12-01T17:52:46.694356+00:00在公共Actions临时partial sparse clon
 - **160 unit2。** 完整25203B reader log已读；原PID3861 rc0、upload HTTP404、真ledger1232896B及256新/总768盒分别记，证书未完，[全事实](notes/2026-12-01-actual-publications216-217-and-original-run160-164-returns.md)。
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
 
-<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull ac23aad3d13dbc8cc939e0932e67085ede418198
+<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull 5b0f62e1a5f685c959b8ff9a1e35b8bbd2da8524
 
 - **R1288。** 精确同g、明确时间正则下，全相截圈曲率半周期对称迫全刚；全torus均曲率能量已证。一般无对称/C²仅连续族未排。[证明](results/R1288-an-exact-circular-tube-flex-must-break-half-period-symmetry-of-transverse-curvature.md)。
 
