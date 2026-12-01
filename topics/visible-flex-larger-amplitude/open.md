@@ -121,3 +121,5 @@ Run160 unit2三原小件独立reader已准备：原science46631625352与保留�
 ## R1286：four material marks force a quantitative image gap
 
 固定初管C=(cosq,sinq,.005sinnq)，主(n,ρ)=(2,.40)，另独立(10,.40)及旧(2,.46)；任实际C²终嵌入满足整g0相对误差≤1e−6、reach≥.30、两对标点中点距≤1.75时，对所有E(3)单侧supdist>1e−4，故Hausdorff商≥1e−4。完整正reach投影/覆盖、meridian同伦与长度饱和、真实面积primitive和四值全部付；新末距1.46适用。十波真实初g另有∫K+>4π+.70。旧.46目标仍受R1285厚圈排除，定理不宣称候选存在；joint/free F0须另证同一真实g，不能自动继承。 [完整证明](results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md)。
+
+215四项已真CLI刊，157只退三已完A1并保全部父件；新164 bootstrap46687999549/160原件reader46688053755当次观察queued。独立ref只改激活请求，main原request INACTIVE；完整[实际记录](notes/2026-12-01-actual-publication215-and-original-run164-launch.md)区分真实pull、main CLI和控制面操作。继续取真实科学/原件返回，不重复首派，不把queued称运行或完成。

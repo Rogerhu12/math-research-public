@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T16:39:01.929309+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ba122b81d3f0e7648cef214ceab48c37b1b5d605；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T16:39:06.175254+00:00在公共Actions临时partial sparse clone真实git pull --rebase至742827238fca76fddee2267bf7c01462cd1fa436；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。
 
@@ -80,3 +80,5 @@ root于2026-12-01T16:39:01.929309+00:00在公共Actions临时partial sparse clon
 - **R1285。** 闭内圈厚度完整排旧.46目标；新.40/.73耦合时钟全tube/四标与固定N局部逆已付。只小η已构造，1ppm仍条件；额外长标禁止。 [完整证明](results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md)。
 
 - **R1286。** 全1ppm+末reach≥.30时四标中距≤1.75强制全E(3)影像差≥1e−4。含新.40真初g/十波独立输入；是严格条件证书，非全g存在。 [完整证明](results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md)。
+
+- **ACTUAL215。** [完整实际记录](notes/2026-12-01-actual-publication215-and-original-run164-launch.md)保四CLI提交/完整log身份、157实际净值与原164/160两新激活。环境失联前本机未执行launch；仅新control经连接器建立，main无API写入；实际公共后续必须查真实返回。

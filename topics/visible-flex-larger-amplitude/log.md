@@ -115,3 +115,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 完整12274B/Git0ed085db92d799516cffb5fd5d8e6a52b40fdd56/SHA256a985bcf5d0eeaf1995e67fc94d6e47b5ef23fc9557582057c129157b6ff886b5，root逐字整读并手核实际公式与范围，无新增数值准入。固定初管C=(cosq,sinq,.005sinnq)，主(n,ρ)=(2,.40)，另独立(10,.40)及旧(2,.46)；任实际C²终嵌入满足整g0相对误差≤1e−6、reach≥.30、两对标点中点距≤1.75时，对所有E(3)单侧supdist>1e−4，故Hausdorff商≥1e−4。完整正reach投影/覆盖、meridian同伦与长度饱和、真实面积primitive和四值全部付；新末距1.46适用。十波真实初g另有∫K+>4π+.70。旧.46目标仍受R1285厚圈排除，定理不宣称候选存在；joint/free F0须另证同一真实g，不能自动继承。
 
 本条公共Actions真实CLI pull于2026-12-01T16:39:01.929309+00:00至ba122b81d3f0e7648cef214ceab48c37b1b5d605后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ACTUAL215 — Astra-larger-e4e2a2bf-20261126
+
+四项真实普通CLI提交及完整23513B job log已读，NAV遇NFF即真pull --rebase重推。157直接净215769B、含本条导航实topic减214392B，旧收益不重计。源S/A和原160 reader均普通CLI刊；本机环境失联前未执行激活脚本，root只经连接器建立两个新的独立控制ref及单文件激活commit，main无API写。164 bootstrap46687999549与160 reader46688053755只记已观察queued；全原预算继续。
+
+本条公共Actions真实CLI pull于2026-12-01T16:39:06.175254+00:00至742827238fca76fddee2267bf7c01462cd1fa436后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
