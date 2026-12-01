@@ -31,7 +31,7 @@ f2ee原66+1及H47真20、旧八丘全部原态/费/未解保open及对应notes�
 
 [H55真8载荷](results/R935-eight-material-loads-chosen-from-the-initial-saddle-velocity-spectrum.md) run46574235136/档15452267296/113626435663ns，同cd1b独立初速度支，38修正；真两O3材比.30012过，初两标δE区间跨0。全轨独η4.302097/κτ7.758420/球−.172826/弦债.811715，0完整资格。四有限低谱不证精确核，原40-spin不同支，所有真前态保留。
 
-[H56四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b#=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2/reach≥.201严格过，b#与精确b*分列；两符号53/59步及各7载荷保note，末g/reach均失败。H57七图70fbc065接同一b#/A及两真末，联合二三阶/双stress后四阶、两个5/6阶全XYZ场共一时路，真全时12次Gram与两手/κ/球实读；同初.201/A>0只可另证短初段，宏幅仍须完整达标。
+[H56四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b#=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2/reach≥.201严格过，b#与精确b*分列；两符号53/59步及各7载荷保note，末g/reach均失败。[H57真两支各12](computations/r935-two-full-time-polynomial-continuations-of-the-measured-quartic-actual-20261201.md) run46576938227/档15453346469/69456866156ns，原a295 g。独+η.444449/κτ1.17097/材.24897D；−η.518717/κτ1.14191/材.26371D，均负球。二阶有限拟合残差约1.14，非精确cubic障碍证明；全极显式W2直接入新场以免degree8投影，宏幅仍开。
 
 H58八件b388e1ed在36个静态正Bernstein U中真实算m2根、带符号m4解与cubic；只在同谱支/正gap内选，三解析层辨别。选定后冻结四真binary控制及g，重证初.201球并续两全时XYZ支；旧b#/A只读和作warm数，不继承旧g资格。所有失败选择/费用逐次保存；[二阶自由度与cubic](results/R935-which-second-order-fields-can-change-the-twofold-cubic-obstruction.md)已证明。尚无宏幅完整族。
 
