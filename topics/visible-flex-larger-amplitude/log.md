@@ -73,3 +73,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 完整旧H/open/log由0e3a44e3固定历史逐字保留，只压导航且原runner行不变。公共214已真刊R1283 f7a0ea401e92af73c7ae718c92e78269d116c7d0及ADMIN164 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae；root本机15:29:34.025903真pull到A并核双README未变。Run159/163/160最新完整producer及实际run/job证据仅更新有时点的导航：159七设计已完、163首个seed03完成、160由真实unit3全raw/ledger仅续unit4，无冻g/全证书/科学达标新声明。控制checkpoint保存全部原身份，API快照不冒pull。
 
 本条公共Actions真实CLI pull于2026-12-01T15:51:48.850367+00:00至937aa0618491fd49b83071c8abb2000359692e81后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET157A1 — Astra-larger-e4e2a2bf-20261126
+
+根README15已完成Run157三份A1全报告的退件资格：原46591744290自然结束且数值审计失败，13全源参/执行角色、23完整原结论/父记录、12设计及recovery/refine/audit全raw与native.times不动；只退F1/F2/F3-A1三个已完成派生副本265227B。补完整manifest/逐字历史reader/说明45936B，另保真实receipt最多10000B；净容量仅按实际commit后的整题统计，不重计旧收益。不存在新科学执行、import、AST、fixture或复算准入。
+
+本条公共Actions真实CLI pull于2026-12-01T15:51:54.070496+00:00至2d8119b92271f311e55666469b6ef87d41934218后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

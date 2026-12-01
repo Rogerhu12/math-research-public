@@ -103,3 +103,5 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 [完整证明](results/R1283-a-thickness-bound-controls-the-entire-unprescribed-longitudinal-spectrum-of-the-marked-torus.md)。两整横Gram已精确的真实C²闭候选，由全reach给|hφφ|≤(ρ/r)²h，再以正Jackson核精确矩界全部未指定角频，O(N⁻²)不需II导数。若N12000且η≥1−1e−7真实可达并保reach≥.261，则整域relativeGram<8.6e−7；目前只小η已构造，宏续接未付。条件投影序列仅给固定相位C¹,¹同g极限，非C²完成或floor。 下一工作仍是实际全非线性分支的宏幅继续、强C²和同g真实数值精化，不以conditional N阶目标替代。
 
 Run164实际科学S 3c82e6c479a9b360b50c64948f1fa7647e1a4691、十一行政A 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae已真刊。先完整核源参/main/已注册workflow与专用新control，intent实际上传后唯一首派；main request仍INACTIVE，原父/完成语义/GET退避与NFF重推保持，不给raw/mesh添加尺寸准入门。
+
+Run157三份已完成A1派生副本依根15精确退件，源参、原失败结论、所有实际父和whole raw保留；[全manifest/历史恢复说明](notes/2026-12-01-run157-completed-a1-reports-retirement.md)。退件只恢复容量，原科学结果仍失败，不能当新构造或达标。
