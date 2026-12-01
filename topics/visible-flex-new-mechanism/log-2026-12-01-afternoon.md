@@ -446,3 +446,14 @@ finite_angle_ultra作者核后由独立fixed_metric_cont逐五件交叉读，根
 根一次实际读取job142751231031成功，原代理一次工具内部错不补造数据。CLOCKED_INPUT、三条RETAINED和RESULT/官上传全部核；run46678028443/headca509602…，官15505762017/184196B/SHA1e664f83e750fd332345d2272dd2650a229876d8b5341a9aaf1e0ea08b3247f4。真3/112、1510566177026ns，clock414a59f5787a16e9165b2ae9a0dbaf91f6785ee36addc42bdf5cbe11749d1d13与XYZb50a6a59eb5a8e8e763023091e8d00713207574e25aa0833d4c85892bd9eaf26同源。
 
 最终严材10412090779663045/2^55、完整初D431093894299819/448600744132608满足.3且image_lower0；不是刚体排除也不等未标像不存在。两真实负/正谱和两序ball在各真实material-time重读，冻binary6迹代数伴随的时间界不迁全实际积分/空间场。后继接此完整真三，而不是重跑原双极0/192。
+
+
+## 2026-12-01 — 全域可积分移动极、真时间插帧与线性的null残量三Gram
+
+<!-- reviewed-publication-key: r940b-integrable-moving-pole-differentials-with-exact-time-interpolation-and-affine-null-residue-equations -->
+
+根完整独立核086a §1–4及ea61新增§5，原086a在ea61逐字prefix保。K=1/(s−iρ)−i/ρ=s/[ρ(ρ+is)]；无除式dρ∧U/dU包含critical点，正则同level各连通分支常不冒全局profile。全球任C¹ profile给真全C²位置、同源六迹，4四面体ρ范围互不交且避免两sheet同标强迫缺失高度。
+
+精确Gram全部常/double/simple残量与曲率20m矩阵度逐项核；异材弦含log不拿多项式κ代全reach。多同向2k实profile的时间空间正好p₂ₖ/q、p(0)=0，Hermite根数维数论给指定真jet；Gaussian紧扩展/全纯Taylor+空间ridge幂span+远极q→1给联合C²密度，初X精确保，有限ridge时间值可精确插。远极病态/实际算法无保证。
+
+给定随自身level变化的null E，double项恒零；Treg含全部上/下极及本共轭，E·Treg是耦合实仿射，inactive处保未除对称张量。Gram误差精确2ReΣKB及|K|≤1/ρ给4倍全时界，只有实际统一材界才是全曲面结论。最优共享null线P_n=(I−nnᵀ+i[n]×)/2给球面quadratic，添加σ|n|²成正定后可用球secular，方向对该实际measure最优不授兼容方程可解。真B1新source用其24列与原180XYZ，同场physics另计。

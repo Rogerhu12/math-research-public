@@ -116,6 +116,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938双材钟真3](notes/2026-12-01-r938-three-changes-with-independent-material-time-denominators-on-the-helical-sphere.md)：46678028443/15505762017，3/112、新1510566177026ns，clock414a59…/XYZb50a6a…。η.987236884/下谱.323519132/κτ1.780970967/球1.746244028；末真实峰.95747568/.94618609/.65947649，严材仍≥.3D而整像下0。接全数组与完整控制边，逐真实dyadic时刻双谱和全XYZ/钟同改。
 
+- [R940B可积分材极](results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md)：相异正材level的简单coframe极满足dρ∧U=dU=0；全球profile给单值log真位置/两迹。多极可插任有限time jets并联合C²密逼，不给数值收敛。固定已知null线后simple余式对全部profile实仿射，真g误差全时界4Σ|a|‖dρ‖‖E·Treg‖/ρ；全材覆盖/厚/两幅另付。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
