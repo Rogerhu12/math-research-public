@@ -634,3 +634,5 @@
 - [原初全闭面积形式与双等距领](results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md)：各向异性为仍未解实体任务。
 
 - [双次级核的无pole六阶充分条件](results/R935-two-secondary-angular-crossings-force-a-sixth-order-mixed-bending.md)。
+
+- [真实厚四模且三非退化射线](results/R935-four-prescribed-regular-modes-on-a-thick-meridian-retaining-three-simple-mixed-rays.md)：剩真实次模cubic非零。
