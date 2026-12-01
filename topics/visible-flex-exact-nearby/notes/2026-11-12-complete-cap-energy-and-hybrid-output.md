@@ -164,3 +164,8 @@ python scripts/fourfold_phase_cap_contact_assemble.py \
 传播、完整 \(Y,Y^{-1},Yp_Y\) 接口、高低耦合与最后 Schur 逆仍须
 按各自真实 norm 支付。新的接口 Fourier 包已提供完整乘子，
 但不能用它免费地把十维 grounded 输入列改成另一个无限输入族。
+
+
+## 2026-12-01 storage-only history location
+
+The generated `native_local_manifest_at_interruption.json` has been removed from the current source tree under the repository size rule. Its complete original 144395 bytes, SHA256 `640d76ebaad46293a63059335f1d0539361b1fdad67ec0f593f1d1ec6df61c5f`, remain in immutable commit `a1775ce43fcbaa24cd39fea44c3428568e8faaf1`. Before using the historical collector command above, restore those exact bytes to the stated original path and verify the full hash; do not rerun the old successful integrals. See [the complete history and scope record](2026-12-01-cap-interrupted-manifest-history.md). The original incomplete range, its two complete FE0/1 entries and every mathematical obligation are unchanged.

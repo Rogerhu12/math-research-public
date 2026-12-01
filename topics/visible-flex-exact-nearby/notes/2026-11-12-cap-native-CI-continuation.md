@@ -118,3 +118,8 @@ replaced by zero.
 After completion, the same output gives both the finite DN compression
 enclosure and the entire primal/dual energy gap required by R95. Their
 error quantities and boundary norms remain distinct.
+
+
+## 2026-12-01 storage-only history location
+
+The generated `native_local_manifest_at_interruption.json` has been removed from the current source tree under the repository size rule. Its complete original 144395 bytes, SHA256 `640d76ebaad46293a63059335f1d0539361b1fdad67ec0f593f1d1ec6df61c5f`, remain in immutable commit `a1775ce43fcbaa24cd39fea44c3428568e8faaf1`. Before using the historical collector command above, restore those exact bytes to the stated original path and verify the full hash; do not rerun the old successful integrals. See [the complete history and scope record](2026-12-01-cap-interrupted-manifest-history.md). The original incomplete range, its two complete FE0/1 entries and every mathematical obligation are unchanged.
