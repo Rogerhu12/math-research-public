@@ -511,3 +511,12 @@ finite_angle_ultra独立全文核cdaf992五件及原data/half/position/sample/Re
 根完整核431ae60论文全部恒等式。H在[1,2]导1−S5、H−zH′从0单调到1.5，两者奇延拓；s,s−zs′≥1/4及z/s严格满射，逐纤维逆给全C²diffeo，最后对称B的行和<1保证整个time线性正。真实core D²Φ(v,v′)切向故II仅除L，异端弦为s_pJ_pd/s_q，两序分别读自己的法向/J。
 
 U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连接分段后三点Gauss仅对实多项式恒等，旧两浮求积误差仍原付。实际全空间导数随横向可增，不声称uniform全空间bi-Lipschitz；reach转移仅取实际有界曲面与比较弦。修厚时旧薄端像分离可能丢，必须真终端重证。
+
+
+## 2026-12-01 — 保幅标邻域的真实总面积纠正与显式reach传递
+
+<!-- reviewed-publication-key: r938-physical-total-area-correction-that-fixes-all-material-amplitude-witness-neighborhoods -->
+
+根完整独立核4d5afdc物理面积证明：有限标的移动小球补集cutoff使全空间DV/D²V有界，|s|M<1全空间contraction逆保diffeo。闭面分部积分去掉∇χ，统一嵌入紧性与材料面积连续性使holes面积一致趋0，故可取m>0；C(s)叉积范的下1/4、导3M、二导2M²给38M²A，b=min(1/(2M),m/(76M²A+))给真连续目标的唯一C²小s(t)。
+
+整个标邻域原位置/两迹不变，全部材料O(3)双分支弦证保持；整像位移≤|s|D、D上界及两端像差分别付误差。真已知reach r经二点球+二阶Taylor得(1−|s|M)²r/(1+|s|M+|s|Nr)，没有旧reach就重新解当前全接触。配光滑marked密度注册只消det分量，reciprocal谱令op=λmax−1；C²输入密度仅C¹须付平滑残差，有限正求积的面积修正不冒连续。

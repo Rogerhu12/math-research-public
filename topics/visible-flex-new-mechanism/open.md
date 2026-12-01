@@ -130,6 +130,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938真projective slab](results/R938-an-invertible-projective-slab-and-both-short-contact-moments-of-its-global-extension.md)：全C²饱和H、|H|与|H−zH′|≤3/2给|λ|≤1/2全空间diffeo。core真II′=II/|J^-T n|及两序接触不同因子；全域两个短弦moment同一商map真传播。实际有界体付导数界，不授全局统一bi-Lipschitz。
 
+- [R938物理总面积](results/R938-a-physical-area-correction-outside-the-material-amplitude-witnesses.md)：Ψ=x+sχ(x−o)固定全部幅标邻域；A′≥2A−D‖2H‖area(holes)>0，标量IFT纠小真面积差，|A″|≤38M²A。配marked area图可使det(g^-1h)=1，剩trace-free应变/厚度仍真解；有限求积不作连续面积证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
