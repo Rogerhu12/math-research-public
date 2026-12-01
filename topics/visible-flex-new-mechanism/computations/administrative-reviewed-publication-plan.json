@@ -1,0 +1,50 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r938-nine-actual-cubic-physical-updates-and-the-restored-area-grids",
+      "message": "R938: record nine actual cubic sphere updates with new endpoint bounds and two all-time finite-material covers",
+      "map": {
+        "notes/2026-12-01-r938-nine-physical-updates-of-the-cubic-sphere-after-restoring-the-paid-area-grid.md": "2042cb2220533b4396310cf2cf93b4b49b9d4afd"
+      },
+      "newLogPath": "log-2026-12-01-late-evening.md",
+      "oldLogPath": "log-2026-12-01-evening.md",
+      "newLogIntroduction": "# 研究日志：2026-12-01 late evening\n\n会话 Astra-new-mechanism-8cdb3418-20261128。接续 [此前完整日志](log-2026-12-01-evening.md)，旧结论与未解事项继续保留，不重复科学计算。课题仍进行中，未达到完成标准。",
+      "hLabel": "cubic真3/共享真2",
+      "h": "[cubic真9/共享真2](notes/2026-12-01-r938-nine-physical-updates-of-the-cubic-sphere-after-restoring-the-paid-area-grid.md) 46711554406/15525391693，新2010404932544ns、9/60/12、904面466标；同g/q与386旧面积行恢复，gain .0098。η1.031957/κτ1.775766/球1.857572，严材>.294>.3D上、严像>.0121；两有限材料全时谱包顶2.03218/2.03002，非全材料/未计roundoff，尚不合格。共享真2及各旧态/费保notes。",
+      "title": "Cubic恢复旧面积行后的九次真实物理更新与新两端证明",
+      "open": "- [Cubic实际9](notes/2026-12-01-r938-nine-physical-updates-of-the-cubic-sphere-after-restoring-the-paid-area-grid.md)：恢复386旧面积行，实际9/60/12；全初D上<.961、双O3严材>.294、独立全像>.0121。η却升到1.031957，κτ1.775766/球1.857572；两有限材料全时谱包仍宽，面积下降不得代替Gram/厚度。下一构造接真实q/gain/.0098/两GL矩及全时包。",
+      "log": "根已完整读note2042cb22、实际final JSON、旧面积closing费与官方artifact。46711554406/job142872126290/head064bc2cf71eeabf8b7b534bddf397eac17c0d3ef，于18:43:57成功；官15525391693/704238B/SHA256 6080dd98e2aea475ead2023d68e823e5c34a011327e4848054a578de93e761eb。新独占2010404932544ns，9/60/12，旧失败setup closing79596493093ns独立读取，不重算386=2×193行。实际q SHA256 2333cbd36b1e0ae9c837514c0e16020001cf429698337c1c45794fd50abcd2ad，gain .0098。\n\n904有向面/466标/12源/边残0重包现末端；D上431093894299819/448600744132608<.961，双O3材>.294>.3D上、整像>.0121。相同网η1.02529965844→1.0319569793861882，κr1.76716439126→1.775766120813929，球1.86076220645→1.8575715620729398；面积两rule均变坏至.87557729/.87995650。全时只对有限材料两套包，λ区间[.3140664349625522,2.0321731113029675]与[.3140664349625522,2.030019239656131]，无undecided但原生observer roundoff未含，不得当全材料结论。旧更好某项不拼成不存在实体。"
+    },
+    {
+      "key": "r938-fourteen-actual-compact-updates-with-both-physical-endpoints-free",
+      "message": "R938: record fourteen real updates with free endpoints on the same frozen compact metric",
+      "map": {
+        "notes/2026-12-01-r938-fourteen-physical-changes-with-both-ends-free-on-the-frozen-compact-metric.md": "ac432154e2c23d7eefa750e81160611eda9dd187"
+      },
+      "hLabel": "h0恢复后真4",
+      "h": "[h0两端自由真14](notes/2026-12-01-r938-fourteen-physical-changes-with-both-ends-free-on-the-frozen-compact-metric.md) 46713421710/15526071844，新1641313625848ns、14/208/36，初动2/末动1；同g4182bbaf/26图，η1.755167/κτ2.057192/球1.958353。新严D上<.818749、材>.2456264>.3D上、像>.0336084。g两点K −217.8856/+210.064只是点值；不能排全允许类，须另选真新初形并冻结新g。",
+      "title": "同一紧支g上放开两物理端的十四次实际更新",
+      "open": "- [h0实际14](notes/2026-12-01-r938-fourteen-physical-changes-with-both-ends-free-on-the-frozen-compact-metric.md)：14/208/36，初端2次/末端1次；26图、g4182bbaf不换。严两幅重新成立，η1.755167/κτ2.057192/球1.958353仍失败。g两真点K≈−217.886/+210.064只指导新初形与完整曲率窗；.082为当前D上给的充分设计尺，不可据此排所有自由初端。",
+      "log": "根完整读ac432154及实际两个final JSON、固定g两点、官方artifact。run46713421710/job142878864152/headfc5aed717ade148c5271681f2bc5c8e742049212，18:47:28成功；官15526071844/306830B/SHA256 bd6a5987aeac806223cc92d2a457bffedddd32676b6e3885fbceae4d63cc3ffd。新独占1641313625848ns，14/208/36，2个真初更新与1个真末更新；q711457a4aead844473f7bec77eb752468f9520b31897ff72119fc193f59d17ee，同g4182bbaffbfedec443f872404712fc80b7bceb1eb48034f31abf8390b064a5dc，旧4费646184566284另记。\n\nη1.78505007→1.7551670566422324、κ*.082 2.0796926→2.057192092139667、球1.97677→1.9583529768844876、λmin .45790144262101123，无原网coincidence。实际两端重包qualified=true：D上<.818749、双手性材>.2456264>.3D上、全像>.0336084。固定g负点−217.88564465501207、正点210.06397283528452，只是有坐标的浮点值；无整片K围、更无全自由初端统一D下，不能套面积定理宣布原g已排。随后实际另选初形并一次冻结新g。"
+    },
+    {
+      "key": "r935-six-actual-new-odd-meridian-norm-bounds-on-the-original-parameter-rectangle",
+      "message": "R935: record all six actual new odd-mode inverse bounds for the normalized fifth-order calculation",
+      "map": {
+        "results/R935-six-new-odd-meridian-norm-bounds-on-the-whole-near-resonant-octic-rectangle.md": "a9a63d09a820558f9c2ba4995634f244dbd24ec2"
+      },
+      "hLabel": "H99整图/窄C3",
+      "h": "[H99整图/H101六新逆](results/R935-six-new-odd-meridian-norm-bounds-on-the-whole-near-resonant-octic-rectangle.md) H99原B×I唯一b(d)、J=dc±2^-170两C3根±.0726961119；g随d非旧g8d119a6e。H10146716835198/15523974636，新15605683690ns，k3/5/7/9/11/13均60阶首试、r43/40；13为统一T0增广不声称未增广可逆。中心/左右实际积分自然运行，整I C3/第五零仍待。旧各态费保notes。",
+      "title": "原八次参数矩形上六个新的奇纬阶有向逆界实际通过",
+      "open": "- [H101六新逆真返](results/R935-six-new-odd-meridian-norm-bounds-on-the-whole-near-resonant-octic-rectangle.md)：k=3,5,7,9,11,13全部60阶第一试，r=43/40，覆盖原B×I；13只为固定T0增广。官15523974636、新15605683690ns。两端面与中心第五积分各自自然运行，不能从逆界推出C3整段或第五符号。",
+      "log": "根全文读a9a63d09，对实际run46716835198/job142891115190/headbe06d2c05a0c8c65e276226b792b00e99363c98e日志的六有理defect逐条核对，全部<1；新15605683690ns。官15523974636/3577B/SHA256 b158b0b9003ad349dba739543648f97173fb0c6e321a9bcb6bfb2e4a526c73ed。六k3/5/7/9/11/13均n60 firstattempt、radius43/40、stage8，原整个B×I。k13的B=A+T0φ统一增广，未把其界偷换成未增广A的逆界；五旧norm从官档恢复，共同新费与后三积分各自收费不混记。\n\n中心/左右job142892678817、142892678954、142892678984仍自然执行，当前没有新的未平方第五符号或零点。H99整图只已证ground全I与极窄J两C3；H103解析全I补片条件另行真正核实。"
+    }
+  ]
+}
