@@ -33,6 +33,16 @@ def window(j,t):
     x=v/b;w=(1-x)**3*(1+3*x+6*x*x)
     return w,-30*x*x*(1-x)**2*dv/b,-60*x*(1-x)*(1-2*x)/b**2,F,Ft,Ftt
 
+def flat_k(t):
+    r=1+.12*t;x=max(0.,(r-1.02)/.1)
+    pa=1.12**4;p=pa*1.12/3;w=.1;d=3*pa;dd=3*8*.8*pa/1.12
+    c3=10*p-4*w*d+w*w*dd/2;c4=-15*p+7*w*d-w*w*dd;c5=6*p-3*w*d+w*w*dd/2
+    C=x**3*(c3+x*(c4+x*c5));Cp=x*x*(3*c3+x*(4*c4+5*x*c5))/w
+    Cpp=x*(6*c3+x*(12*c4+20*x*c5))/(w*w)
+    E=1+Cp*Cp/320000;G=r*r+9*C*C/320000;f=np.sqrt(G)
+    fp=(r+9*C*Cp/320000)/f;fpp=(1+9*(Cp*Cp+C*Cpp)/320000-fp*fp)/f
+    return -(fpp/E-fp*(2*Cp*Cpp/320000)/(2*E**2))/f
+
 def apply_graph(raw,j,t):
     w,dt,dtt,F,Ft,Ftt=window(j,t);p,v,u,a,b,c=raw;k=.024
     xy=lambda x,y:dot(x[...,:2],y[...,:2])
@@ -51,6 +61,7 @@ class Waist:
     def __init__(self,graph,band,group,mode):
         o=SimpleNamespace(patch=graph,band=band,expected_entity=OLD,expected=BARE,expected_band=BAND)
         xs,ys,_,_=C.read_graph(o)
+        self.release=False
         self.graph=graph;self.xs=[np.array(a,dtype=float) for a in xs];self.poly=[]
         self.raw=np.fromfile(graph/'pva.f64le',dtype='<f8').reshape(-1,3,3,41)
         for knots,row in zip(self.xs,ys):
@@ -95,28 +106,47 @@ class Grid:
     def field(self,raw,rt,c):
         add=np.einsum('rk,kc->rc',rt,c)
         return raw+np.array([np.einsum('uac,c->ua',self.a[b],add[a]) for a,b in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))])
+    def physical(self,raw,rt,c,j,t):
+        y=self.field(raw,rt,c)
+        if not self.F.release:
+            return apply_graph(y,j,t)
+        # The vertical increment belongs to the physical image after the chart graph.
+        # Obtain it directly from its spline coefficients, avoiding subtraction of heights.
+        add=self.field(np.zeros_like(raw),rt,c)[:,:,2]
+        y[:,:,2]=raw[:,:,2]
+        value=apply_graph(y,j,t)
+        value[:,:,2]+=add
+        return value
+
     def gram(self,c):
-        maxg=maxk=maxd=0.;where=None;rms=0.;count=0
+        maxg=maxk=maxd=0.;where=None;rms=0.;count=0;branch=float("inf");where_branch=None
         for j,t,rt,raw,(e,g) in self.rows:
-            p,v,u,a,b,d=apply_graph(self.field(raw,rt,c),j,t)
+            p,v,u,a,b,d=self.physical(raw,rt,c,j,t)
             E=dot(v,v);G=dot(u,u);f=dot(v,u);A=E/e-1;B=f/np.sqrt(e*g);D=G/g-1
             op=(abs(A+D)+np.hypot(A-D,2*B))/2;i=int(op.argmax())
             if op[i]>maxg:maxg=float(op[i]);where=[j,t,float(self.u[i])]
             W=np.cross(v,u);area=np.linalg.norm(W,axis=1);n=W/area[:,None]
             l,m,k=(dot(n,x) for x in (a,b,d));tr=(l*G+k*E-2*m*f)/area**2;det=(l*k-m*m)/area**2
-            maxk=max(maxk,np.max((abs(tr)+np.sqrt(np.maximum(0.,tr*tr-4*det)))/2))
+            gap=np.sqrt(np.maximum(0.,tr*tr-4*det))
+            maxk=max(maxk,np.max((abs(tr)+gap)/2))
+            if self.F.release and j==4 and flat_k(t)>1e-12:
+                vals=-(tr+gap)/2;i=int(np.argmin(vals))
+                if vals[i]<branch:branch=float(vals[i]);where_branch=[j,t,float(self.u[i])]
             maxd=max(maxd,2*np.max(np.linalg.norm(p,axis=1)));rms+=sum(A**2+2*B**2+D**2);count+=len(A)
-        return dict(gram=maxg,K=float(maxk),D=float(maxd),where=where,rms=float(np.sqrt(rms/count)))
+        ret=dict(gram=maxg,K=float(maxk),D=float(maxd),where=where,rms=float(np.sqrt(rms/count)))
+        if self.F.release:ret.update(positive_flat_branch=branch,flat_minimizer=where_branch)
+        return ret
     def step(self,c,peak,weight,regularization,probe=None):
         F=self.F;N=F.nb*F.nc;H=np.zeros((N,N));rhs=np.zeros(N);checks=[0.,0.,0]
         kval=np.array([k for a,k in F.channels]);nz=np.arange(F.nc)
         for j,t,rt,raw,(e,g) in self.rows:
-            y=self.field(raw,rt,c);p,v,u,a,b,d=apply_graph(y,j,t);w,wt,*_=window(j,t)
+            y=self.field(raw,rt,c);p,v,u,a,b,d=self.physical(raw,rt,c,j,t);w,wt,*_=window(j,t)
+            rz=self.F.release;fg=flat_k(t) if rz and j==4 else None
             E=dot(v,v);G=dot(u,u);f=dot(v,u);A=E/e-1;B=f/np.sqrt(e*g);D=G/g-1
             op=(abs(A+D)+np.hypot(A-D,2*B))/2
             ww=np.sqrt(1+weight*(op/peak)**8);res=np.stack([A,np.sqrt(2)*B,D],axis=-1)
-            L=np.column_stack([-.024*w*y[0,:,:2],np.full(len(u),1-w)])
-            Lt=np.column_stack([-.024*(wt*y[0,:,:2]+w*y[1,:,:2]),np.full(len(u),-wt)])
+            L=np.column_stack([-.024*w*y[0,:,:2],np.full(len(u),1. if rz else 1-w)])
+            Lt=np.column_stack([-.024*(wt*y[0,:,:2]+w*y[1,:,:2]),np.full(len(u),0. if rz else -wt)])
             Lu=np.column_stack([-.024*w*y[2,:,:2],np.zeros(len(u))])
             az=lambda b,L:np.einsum('uac,ua->uc',self.a[b],L)
             def full(b,L):
@@ -137,7 +167,7 @@ class Grid:
             else:
                 eps=2e-6;checked=[]
                 for sig in (-1,1):
-                    pos=apply_graph(self.field(raw,rt,c+sig*eps*probe),j,t)
+                    pos=self.physical(raw,rt,c+sig*eps*probe,j,t)
                     _,u1,u2,acc0,acc1,acc2=pos
                     checked.append((np.stack([dot(u1,u1)/e-1,np.sqrt(2/(e*g))*dot(u1,u2),dot(u2,u2)/g-1],axis=1),pos))
                 fd=((checked[1][0]-checked[0][0])/(2*eps)*ww[:,None]).ravel();jv=local@probe.ravel()[ix]
@@ -148,13 +178,14 @@ class Grid:
             ell,emm,enn=(dot(normal,z) for z in (a,b,d))
             zz=f/E;ke=ell/E;km=(emm-zz*ell)/np.sqrt(E*h);kn=(enn-2*zz*emm+zz*zz*ell)/h
             psi=.5*np.arctan2(2*km,ke-kn)
-            Lt2=np.column_stack([-.024*(window(j,t)[2]*y[0,:,:2]+2*wt*y[1,:,:2]+w*y[3,:,:2]),np.full(len(u),-window(j,t)[2])])
+            Lt2=np.column_stack([-.024*(window(j,t)[2]*y[0,:,:2]+2*wt*y[1,:,:2]+w*y[3,:,:2]),np.full(len(u),0. if rz else -window(j,t)[2])])
             Ltu=np.column_stack([-.024*(wt*y[2,:,:2]+w*y[4,:,:2]),np.zeros(len(u))])
             Luu=np.column_stack([-.024*w*y[5,:,:2],np.zeros(len(u))])
             for theta in (psi,psi+np.pi/2):
                 ai=np.cos(theta)/np.sqrt(E)-zz*np.sin(theta)/np.sqrt(h);bi=np.sin(theta)/np.sqrt(h)
                 acc=ai[:,None]**2*a+2*(ai*bi)[:,None]*b+bi[:,None]**2*d
-                kap=dot(normal,acc);active=np.where(abs(kap)>2.48)[0]
+                kap=dot(normal,acc)
+                active=np.arange(len(kap)) if fg is not None else np.where(abs(kap)>2.48)[0]
                 if not len(active):continue
                 T=ai[:,None]*v+bi[:,None]*u;at=acc-kap[:,None]*normal
                 rv=np.cross(u,at)/area[:,None]-2*(kap*ai)[:,None]*T
@@ -166,9 +197,18 @@ class Grid:
                 k1=2*(ai*bi)[:,None]*inn(normal,full(1,L))+2*(ai*normal[:,2])[:,None]*az(0,Ls)+inn(rv,V1)
                 k2=ai[:,None]**2*inn(normal,V1)
                 kw=.035+.28*np.clip((abs(kap[active])-2.48)/.13,0,1)**2
+                if fg is not None:
+                    # In the positive component seek two negative curvatures.
+                    # In the saddle region allow their radial and angular signs to separate.
+                    target=-np.sqrt(abs(fg))*np.ones(len(kap))
+                    if fg<0:
+                        radial=np.abs(np.cos(theta))>=np.abs(np.sin(theta))
+                        target[radial]*=-1
+                    kw=np.full(len(active),.28)
                 jr=kw[:,None,None]*(k0[active,None,:]*rt[0,ii][None,:,None]+k1[active,None,:]*rt[1,ii][None,:,None]+k2[active,None,:]*rt[2,ii][None,:,None])
                 jr=jr.reshape(len(active),len(ix))
                 excess=kw*np.sign(kap[active])*np.maximum(abs(kap[active])-2.585,0.)
+                if fg is not None:excess=kw*(kap[active]-target[active])
                 if probe is None:
                     H[np.ix_(ix,ix)]+=jr.T@jr;rhs[ix]-=jr.T@excess
                 else:
@@ -193,11 +233,13 @@ class Grid:
 
 def write_field(F,c,out):
     old=json.loads((F.graph/'graph.json').read_text());header=json.loads((F.graph/'identity.json').read_text())
-    arr=F.raw.copy();idx=0
+    arr=F.raw.copy();height=np.zeros((len(arr),3,41));idx=0
     for j,knots in enumerate(F.xs):
         for t in knots:
             power=F.radial(j,t)@c
-            for i,(axis,k) in enumerate(F.channels):arr[idx,axis,:,k]+=power[:,i]
+            for i,(axis,k) in enumerate(F.channels):
+                if F.release and axis==2:height[idx,:,k]=power[:,i]
+                else:arr[idx,axis,:,k]+=power[:,i]
             idx+=1
     out.mkdir(parents=True,exist_ok=True)
     data=arr.astype('<f8').tobytes();delta=c.astype('<f8').tobytes()
@@ -207,12 +249,20 @@ def write_field(F,c,out):
     old.update(parent=OLD,underlying_table=sha,position_increment=cs,
                new_native_spline=dict(degree=5,radial_controls=F.nb,angular_mode=F.mode,
                                       knots=F.B.t.tolist(),source=dg(Path(__file__).read_bytes())))
+    if F.release:
+        data_z=height.astype('<f8').tobytes();old['released_height']=dg(data_z)
+        (out/'post_height.f64le').write_bytes(data_z)
     payload=(json.dumps(old,separators=(',',':'))+'\n').encode()
     (out/'graph.json').write_bytes(payload)
     return dict(entity=dg(payload),bare=sha,delta=cs)
 
 def main(o):
+    global OLD,BARE
+    OLD=o.expected_entity;BARE=o.expected_bare
     F=Waist(o.graph,o.band,o.group,o.mode)
+    F.release=o.release_height
+    if F.release and 'released_height' in json.loads((o.graph/'graph.json').read_text()):
+        raise ValueError('this first independent-height solve expects an unlifted parent')
     A=Grid(F,44,84,.383,.271);B=Grid(F,57,110,.651,.317);H=Grid(F,90,162,.197,.713)
     c=np.zeros((F.nb,F.nc));old=A.gram(c);other=B.gram(c);ind=H.gram(c)
     eps=1e-6
@@ -220,9 +270,9 @@ def main(o):
     d=rng.normal(size=c.shape)*.0001
     src=A.rows[len(A.rows)//2]
     j,t,rt,y,_=src
-    z=apply_graph(A.field(y,rt,d),j,t);back=apply_graph(A.field(y,rt,-d),j,t)
+    z=A.physical(y,rt,d,j,t);back=A.physical(y,rt,-d,j,t)
     s1=(z-back)/2
-    sm=(apply_graph(A.field(y,rt,d*eps),j,t)-apply_graph(A.field(y,rt,-d*eps),j,t))/(2*eps)
+    sm=(A.physical(y,rt,d*eps,j,t)-A.physical(y,rt,-d*eps,j,t))/(2*eps)
     err=float(np.max(abs(s1-sm)));scale=float(np.max(abs(s1)))
     if err>2e-6*(scale+1):raise ArithmeticError('nonlinear graph differential')
     deriv=A.step(c,old['gram'],30,3e-5,probe=d)
@@ -234,15 +284,15 @@ def main(o):
         best=None
         for opt in ((30,3e-5),(150,4e-6),(12,2e-4)):
             D=A.step(c,old['gram'],*opt)
-            for gain in (1.,.5,.25,.1,.04,.015,.006):
+            for gain in (1.,.5,.25,.1,.04,.015,.006,.002,.0007):
                 cc=c+gain*D;q=A.gram(cc)
-                if q['gram']>=old['gram'] or q['K']>=1/.3833 or q['D']>=3.833:continue
+                if q['gram']>=old['gram'] or q['K']>=1/.3833 or q['D']>=3.833 or q.get('positive_flat_branch',1.)<=0:continue
                 r=B.gram(cc)
-                if r['gram']>=other['gram'] or r['K']>=1/.3833 or r['D']>=3.833:continue
+                if r['gram']>=other['gram'] or r['K']>=1/.3833 or r['D']>=3.833 or r.get('positive_flat_branch',1.)<=0:continue
                 value=max(q['gram'],r['gram'])
                 if best is None or value<best[0]:
                     z=H.gram(cc)
-                    if z['gram']<ind['gram'] and z['K']<1/.3833 and z['D']<3.833:
+                    if z['gram']<ind['gram'] and z['K']<1/.3833 and z['D']<3.833 and z.get('positive_flat_branch',1.)>0:
                         best=(value,cc,q,r,z,opt,gain)
             if best and best[0]<.975*max(old['gram'],other['gram']):break
         if best is None:break
@@ -255,4 +305,6 @@ def main(o):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('graph',type=Path);p.add_argument('band',type=Path);p.add_argument('out',type=Path)
     p.add_argument('--group',type=int,default=6);p.add_argument('--mode',type=int,default=8);p.add_argument('--steps',type=int,default=6)
+    p.add_argument('--release-height',action='store_true')
+    p.add_argument('--expected-entity',default=OLD);p.add_argument('--expected-bare',default=BARE)
     main(p.parse_args())
