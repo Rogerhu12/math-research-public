@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 13:25:57 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 13:28:31 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
-[截至R238/R242/R247/R252完整H](https://github.com/Rogerhu12/math-research-public/blob/037a7b304f1655d777eb459972151fe3bae32da8/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
+[截至R251完整H](https://github.com/Rogerhu12/math-research-public/blob/15748d2bdf6fc9a85d8460daf3ad7f6322998d37/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至0afc6845c92dce05a4f85f06e2e461ca47edb146；此处在推前以实际origin/main覆核更新。私库根12:40UTC已pull/read-diff至1175a542878f3fb97f69011a313d4f043a25cb51，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至920e687b4e0afd8bd6f3030c244522ad0c3ef59e；此处在推前以实际origin/main覆核更新。私库根12:40UTC已pull/read-diff至1175a542878f3fb97f69011a313d4f043a25cb51，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53/13:00环境重连后workspace保留、旧PTY和/tmp失效，CLI重建继续。13:09共享盘满时保留原提交并abort未完rebase，重试推R250成功；完整385060616B原log已无损gzip保存，anchors逐SHA搬至/tmp，重启可从原包纯解码恢复。9份可重算summary按notes/2026-12-01-nine-generated-summaries-history.md退回已有Git历史，完整proof/过程/失败保留。
 GPR过期私有载体的旧advance/nominal重建误被当作恢复，现均SIGINT停止；没有完整认证GPR，暂算.217843仅diagnostic不得消费。完整执行范围/源/日志SHA在notes/astra-fa7bea82-physical-stopped-carrier-recovery.md。新物理端研究改用真实输运导数不等式及现存原记录，不复跑旧GPR。
@@ -23,26 +23,15 @@ geometry43584188751/26仅在同η0 wholecore+caps C0≤1e−4、|δν|≤1e−5�
 
 ## 本轮已证接续
 
-R228–237/239/243/245所有单条结论及失败域见上方不可变H与原proof。当前实用值：
-- R231真实共同root、双侧根区、端及一次选高，raw<1.515826e−5，原有限逆相对<.477684。
-- R235原128列连续positive taper全375425列格，raw两组<6.516045e−7/1.734248e−8，合R231相对<.487697；前缀另付。
-- R237真实signed lift高raw误差<4.34e−15/low target，全非带限变换保留，两means及归一主高项不可删。
-- R229辨明raw与完整右归一单位；R252全coordinate已至.042294，完整右归一physical门b<.957706，raw9.62充分，已归一不得再乘.1。
-- R230真width1/64使weak传播乘.571；R233/234/245全root collar local/nonlocal/finite/∞/mean已按同natural输入分组全付，raw<.064190005188/right<.005269734601。
-- R239全外域成对wave四transport项精确取消，真非零λ保留；旧预算仅natural宽upper<3.781691e9，不是lower或小性。
-- R243 full Hilbert commutator≤4.22||a′||∞，真角共轭≤4.23ε，signed drift≤6.18||a′||∞，含zero row。
-- R240借R236的真S=L−16内截面完成新94步/Γ₂/far Nash及同Dirichlet回接；b^sp唯一于2^-60球，far H2963<2^-49999998，两input H23列<2^-31223222。
-- R241 terminal height桥只余raw8e−7或t1；R244原角pointwise桥只余component-sup和5.6e−7或t1；均值<6.667889e−9、端Z<5.52e−10，各自全H6 compact/degree已付。
-- R246两原pinned bridge有共同s0>0、端<5.9e−10；仍不称t1、固定Γ族或宏观幅。
-- R247全外域constant-input旋转、两端真行差及全z Airy界已证，输入factor<1.018；level-set仅L2，整源/端数值待。
-- R242真normalized低目标L：root/stable<13420/3370，trial全∞误差.00551，R231/235已付部分.222；root chart逆.160，left B后finite→high.171950。完整Θ/两means/两feedback/height/phase/world Schur保留。
-- R238新增46负格32..39及3008..3045，全128列/385态；原archived cut匹配、内部dyadic端连续。raw两组<3.4334712218e−8/1.4256601933e−8，R242同input归一加.000503729，每真mean加.000861266。
+R228–251（当前正式编号中的各已登记项）及全部失败/未付范围在上方不可变H、results.md与各proof，均继续有效。当前组合用数：
+- R231/235原128列根/端/positive taper已付；R242同normalized低lift的root/stable<13420/3370、trial误差.00551、已付总.222、root chart逆.160、left B finite→high.171950。R238另46全负格加.000503729，每mean加.000861266。
+- R250同L的真相反means各<.167018，低头校准后<.214680；weak-root supplier8.120197。两反馈/Θ96/height/phase/world仍保。
+- R252完整坐标项<.042294，剩余已右归一physical门b<.957706，raw9.62充分；不得额外乘.1。R233/234/245只true root collar已付right<.005269734601。
+- R239/243/247真全外域成对四项取消、Hilbert交换子与constant-input旋转已证；旧宽upper非小性。R240真长far Nash、sameDirichlet回接/唯一2^-60球和极小尾；R241/R244分别只余height8e−7/pointwise5.6e−7或t1，R246共同正pinned区间仍非t1。
+- R248同R244 pointwise域[81/32,25/8]整段<4.90e−7；R251强化至[55/32,25/8]<4.78e−7，三阶无slope/trueRobin/两源/mean/全部高角尾均付。
 
-- R250 R242同L的两个真特征mean相反，各<.167018，低头校准后各<.214680；用新weak-root mean8.120197重新接收R231/235/238支持，其余source/border仍保。
 
-- R248 R244同一pointwise域的[81/32,25/8]整段<4.90e−7；mean与两原source全付，正pinned桥外段<5.5e−7。
-
-- R251同pointwise域[55/32,25/8]整段<4.78e−7；第三阶无未知slope、true Robin和1348全源格均计。
+- R254真实角特征Cauchy核给[1/3,3/8]全点值<4.961e−7；50输出闭格/1015原公共格、Gram/mean/非局部整圈primitive全付。
 
 ## 正在闭合的主线
 

@@ -418,3 +418,5 @@
 - [R248：正侧从81/32至外端的完整点值界](results/R248-pointwise-positive-exterior-from-81-over-32.md)：R244同一真实解整段<4.90e−7；原物理mean、两自身ordinary source和双端参考均保留。
 
 - [R251：无斜率第三阶能量与55/32起的正侧点值界](results/R251-three-slope-free-derivatives-and-pointwise-exterior-from-55-over-32.md)：R244同解[55/32,25/8]全角点值<4.78e−7；真实Robin、两源相位、1348全径向格和无限高尾均计。
+
+- [R254：真实特征Cauchy核给完整正侧内窗点值界](results/R254-full-pointwise-positive-interior-from-true-characteristic-Cauchy-kernels.md)：R244同解[1/3,3/8]全角component-sup<4.961e−7；原Gram仅整体用一次，均值和非局部primitive均保留。
