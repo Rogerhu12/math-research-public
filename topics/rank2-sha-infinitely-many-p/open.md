@@ -91,3 +91,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：原分子在固定X0(32)全Pic及真2旗交上，权Φp的degree2p−2且单p分母下最小；两次1/2逐标保留，原−959无角读数零、−7比较本原。 [完整证明](results/R1082-fixed-level-32-sharp-even-angular-weight.md)。
 
 已证明：双旧norm连通交核B的真实投影格像为π I_C，除一π得整满射f及连通核B′；f全局点像π²Q_C，Q_C/π²Q_C处处usual，真注入有限Sha(B′)。 [完整证明](results/R1084-the-connected-mixed-norm-kernel-has-a-two-step-usual-class.md)。
+
+已证明：同一四标签原源有2维neutral面与各向异性二次Q，全部neutral真faithful为(O/π²)²、WC核0、norm modp为Z，其余一阶；完整原Heegner Hessian在整个neutral面为同一λQ Z，含两缺标轴。 [完整证明](results/R1084-four-label-anisotropic-quadratic-symbol-and-original-heegner-hessian.md)。

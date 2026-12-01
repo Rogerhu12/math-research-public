@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:51:20 UTC，main dc903ca4e4bd9357733eaf6586eff2551fdaac8d。
-私库：2026-12-01 00:51:20 UTC，main be5cd55041bffa5a7e651cfd9b7ca177de5f9032。
+公开：2026-12-01 00:51:22 UTC，main 106bdcd9d7f52ce41c098795a875d13360df02d5。
+私库：2026-12-01 00:51:22 UTC，main 1a0202380c892a6f7aef627ae0ad15e40f2e854b。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,8 +49,8 @@ E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-fixed-level-sharp-angular-weight-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-four-label-anisotropic-hessian-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[fixed-level-sharp-angular-weight](results/R1082-fixed-level-32-sharp-even-angular-weight.md)：原分子在固定X0(32)全Pic及真2旗交上，权Φp的degree2p−2且单p分母下最小；两次1/2逐标保留，原−959无角读数零、−7比较本原。
-
-[connected-mixed-norm-usual-class](results/R1084-the-connected-mixed-norm-kernel-has-a-two-step-usual-class.md)：双旧norm连通交核B的真实投影格像为π I_C，除一π得整满射f及连通核B′；f全局点像π²Q_C，Q_C/π²Q_C处处usual，真注入有限Sha(B′)。
+[four-label-anisotropic-hessian](results/R1084-four-label-anisotropic-quadratic-symbol-and-original-heegner-hessian.md)：同一四标签原源有2维neutral面与各向异性二次Q，全部neutral真faithful为(O/π²)²、WC核0、norm modp为Z，其余一阶；完整原Heegner Hessian在整个neutral面为同一λQ Z，含两缺标轴。
