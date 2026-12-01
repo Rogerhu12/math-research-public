@@ -1,0 +1,79 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-the-sixth-degree-potential-and-complete-fifth-work-from-the-two-axes",
+      "message": "R935: prove the fifth work is a homogeneous gradient and recover every first phase from the two axes",
+      "map": {
+        "results/R935-a-sixth-degree-Schlafli-potential-determines-the-complete-fifth-work-from-the-two-reflection-axes.md": "242ddf19ca7626f4bddf2116f0d5f353a25513ea"
+      },
+      "title": "H104六次势确定全部第五相位，两轴异号也可严格排除",
+      "open": "- [H104两轴定全相](results/R935-a-sixth-degree-Schlafli-potential-determines-the-complete-fifth-work-from-the-two-reflection-axes.md)：共同二维三阶相容与统一物理stress规范下，第五work为六次实势梯度，H79三权中C=2B；任意相位模≥min(|W0|,|Wπ/2|)/3。两轴均非零即使异号也排全相，只有一轴零则只留该轴；需实际有向轴值，不从孤立两轴构造假设全相低阶相容。",
+      "log": "根独立推导并全文核242ddf19，核旧H79 87fccc81全文的同一共旋基/权谱，实际打开Rivin–Schlenker arXiv math/0001176 PDF，Thm1 eq2及H=trace约定。令C为第二形cofactor密度，K=2∫H−<C,gF−g>，闭Schläfli给dK=−<dC,gF−g>。统一二维F=X+V+W+U须总度≤3逐项相容；D_eC的前两阶恰原Darboux stress S0/S1，不需要每相W4。t⁵系数与二阶equilibrium给原true第五简化式=−D_eK6，已有W4的射线才读为第五相容，无W4者已在四阶失败。\n\n原H79三角权及六次Euler式给C=2B，故共旋输出A+S cos2α−i(S/3)sin2α，A=(u+v)/2、S=(u−v)/2；平方减下式恰8(A+Sx)²/9，给全相min(|u|,|v|)/3。闭C²经有限atlas平滑仅用二迹和load导数传极限；只在两轴有低阶解不足，文中明确全相构造/极化的前提。没有重做旧quartic同号排除，也没有把未返H101有向数值说成已排。"
+    },
+    {
+      "key": "r940c-forced-plane-tangencies-and-three-physical-differences-on-a-closed-sphere",
+      "message": "R940C: prove forced plane tangencies and construct open patches using three actual physical differences",
+      "map": {
+        "results/R940C-the-Gauss-equation-and-both-material-Hessians-in-a-moving-plane-of-physical-positions.md": "3f83859e17f57505473145c2c7ff1bdc15e07a93"
+      },
+      "title": "C两差在闭球面必遇切向折面与三差局部完整二迹",
+      "open": "- [C闭球面必切向](results/R940C-the-Gauss-equation-and-both-material-Hessians-in-a-moving-plane-of-physical-positions.md)：全域秩2差平面法向degree0，真Gauss degree1，必有N=±e并穿b=0；近等距须sup|e·B|²≥1−η。秩3差则局部某对横截≥σmin/(√3σmax)，同rigid参考双开片由A⁻¹(Z−X0)连同两导数给；最终仍需全局光滑权/过渡真回读，初相共同位置秩退不套此论。",
+      "log": "根全文核新末节并与实际main9ccecc89bb22c7d5d20beed428086eacb49c1144逐字前缀相同，只加4097字符。独立核e~V1/|V1|~−e故degree0，Gauss–Bonnet给真闭C²浸入球Gauss degree1；若缺任一N=±e，直线归一同伦矛盾，连通路径必过b=0。真切投影给|e·dY|h逆²=1−b²，Loewner比较得(1±η)界。\n\n三差A逆与cofactor最小奇异值给pair横截下界σ3/(√3σ1)。实际一proper R/d同时贴源和伙伴两开片，Aw=Z−X0及一二次微分恢复真实2迹，故片内双方ordered正常球与该真参考一致；有限全局系数拟合/重叠必须再测，不把局部任意权当全局已实现。该新论以给定完整位置差为方向，与R809从给定frame出发的旧发展不同，已登记旧结果不重做。"
+    },
+    {
+      "key": "r938-four-sources-for-the-nine-change-implicit-area-and-moving-chord-differential",
+      "message": "R938: differentiate the true nine-change area root, moving chord and both short-contact rules",
+      "map": {
+        "scripts/r938_chord_and_area_derivatives_of_the_actual_spectral_curvature_and_two_ordered_contacts.py": "a3ed572fb5badd3feb1578ebfaef4a911327e79d",
+        "scripts/r938_reduce_the_true_nine_change_area_corrected_cubic_metric_and_contact_peaks.py": "b37c554ae674e406914fe5c86e819bcb64e7a3be",
+        "computations/request-r938-the-real-nine-change-cubic-area-root-and-its-full-metric-differential-20261201.json": "c0d861e8b9669fca5fcc05b60b675056886498d8",
+        ".github/workflows/visible-r938-nine-change-implicit-area-chord-and-fixed-metric.yml": "3dada110a178e967c3c39bd848c1f5e185a2cb3b"
+      },
+      "title": "Cubic真9后完整隐面积根/动弦导数接真正度量下降",
+      "open": "- Cubic真9四源239b06接官15525391693：固定真实gain .0098与初g，求各q列经过动终弦方向和正面积根的完整导数；GL4/8两序近接触一起入方程。实际η必须严格下降，两套全时有限材料谱上不升/下不降且新严两幅成立才接；没有把面积改进或有限材料包当全曲面完成。",
+      "log": "finite_angle_ultra唯一完整独核四件及AllTimeArea/TerminalArc/cover接口，并核最后两处修正。根核实际父15525391693/704238B/6080dd98、9/60/12/2010404932544ns、q2333cbd36b和原gain .0098/386行/两套companion，核cfg c0d861e8与WF3dada110下载5个已有真实归档并只由新request触发；最终core a3ed572f和entry b37c554a的目标代码亦核。\n\n局部T与终端chord单位e对全部系数共同求导，六物理jet及根导数同一实体；TerminalArc默认末GL表之外显式把其他GL表放末位再提其两序短弦导数，故GL4/8齐全。最终accept要求η<ref−1e−8、κ/球相对限、每套all_time_finite_material_covered且upper≤原upper/lower≥原lower，再新两端D/双O3/整像证明。旧网和两全时包直接恢复，不重做旧优化；新两网全部有限实体观察照付独占费。"
+    },
+    {
+      "key": "r940b0-the-actual-homogeneous-spatial-pose-return-on-the-two-clocks",
+      "message": "R940B0: record the actual two-clock homogeneous return and its independently measured large proposal",
+      "map": {
+        "notes/2026-12-01-r940b0-the-homogeneous-spatial-pose-update-on-both-physical-clocks.md": "d1463932f9f169a761fef6da6f044d268ae172a4"
+      },
+      "hLabel": "B0双钟真0",
+      "h": "[B0齐次双钟真0](notes/2026-12-01-r940b0-the-homogeneous-spatial-pose-update-on-both-physical-clocks.md) 46711604228/15525327727，0形/0材，新2429134509400ns；稳η.050615963/κτ1.327254/材.00826803×sampleD。另真实大试样材.638258却η140.023/κ3.57e7、球+1.05012。两支不可拼；各原场/原双钟2989991486361ns及全q费保notes，继续中相真实修形。",
+      "title": "B0齐次位姿在两条实际时钟上自然返回零更新",
+      "open": "- [B0齐次实际0](notes/2026-12-01-r940b0-the-homogeneous-spatial-pose-update-on-both-physical-clocks.md)：稳态η.050615963/κτ1.327254、材.00826803/sampleD；独立大试材.638258但η140.023/κ3.57e7、球+1.05012，0形0材。新2429134509400ns，不能把两支各项拼成已实现的物体；新中相修形从真实返回继续。",
+      "log": "根完整核d1463932、run46711604228/job142872299624实际终JSON及官15525327727/348218B/SHA256 05569d26713fe68b6623d0eced49787fcdf5694b88d5b703ab22f4c6f3634968，head628cb656974ccd5f627770b0005028896bffd955，18:51:24结束。新2429134509400ns，原两钟2989991486361ns不并记；actual_selected保η.05061596345711816/κ1.327254345485982/球−1.755795167427054e−13，0物理0材料。第一个新least-squares η仅微降而κ增；第二独立试η140.02337828901008/κ35706982.693191394/球1.0501168725147945，材/sampleD .6382583858353547。严格标sampleD分母，未得全D幅或全reach。"
+    },
+    {
+      "key": "r940b-the-actual-return-with-two-independent-physical-endpoint-legs",
+      "message": "R940B: record the actual independent-endpoint leg return on the wide projective trajectory",
+      "map": {
+        "notes/2026-12-01-r940b-the-two-moving-physical-endpoints-of-the-wide-projective-trajectory.md": "7f49a0af1a6c22afca8d28769004988f8f44cca9"
+      },
+      "title": "H89双物理端独立两腿的684标实际零接受",
+      "open": "- [H89双端真0](notes/2026-12-01-r940b-the-two-moving-physical-endpoints-of-the-wide-projective-trajectory.md)：684标签、152列、真实word1捐场（旧word接受0），新732077759664ns，前后loss6.673195915797454，0接受。保原宽4整D严材≈.20510<.3；后继同真实两端细分全D包并实际改形，不只收紧分母当物理变化。",
+      "log": "根完整核7f49a0af、run46715321483/job142885701048的ACTUAL_WIDE_PROJECTIVE_LEGS 684/1/152/6.673195915797454与RETURNED_FREE_PHYSICAL_LEGS 0/同分/732077759664。head2105152cba39f429918ec9fbd3717a8d7d5f2f1d，18:42:14完；官15525691409/339256B/SHA256 032098acff0f16e5302879c16af647c446d5ed491b7a3c471b476b34e56dfc62。实际恢复共同中球两条物理腿的原宽4、第二捐场、word1保存场；原word0接受不能误写1个新接受。旧七支2745663715883ns由本次stdout确认，旧word836479137100另记。stdout没各trial细项，不凭空补拒因；下一真实求形恢复官summary历史并用真正两端/整D包。"
+    },
+    {
+      "key": "r938-four-sources-selecting-a-new-compact-reference-after-fourteen-real-updates",
+      "message": "R938: change the actual compact reference shape and freeze its induced metric after the fourteen-update return",
+      "map": {
+        "scripts/r938_prescribe_the_physical_compact_endpoint_second_form_at_the_extrema_of_the_fourteen_change_sphere.py": "82fa5845e8cad55497168bc203c10653972f9f38",
+        "scripts/r938_select_a_corrected_compact_initial_sphere_and_freeze_its_own_metric_at_the_fourteen_change_return.py": "6ab08a2296abcf4ee2e1f4be72cbde96d687e2fc",
+        "computations/request-r938-a-new-frozen-compact-material-after-the-fourteen-physical-changes-20261201.json": "8f00c3159eef56b07d011993c68f0f4ba26d25af",
+        ".github/workflows/visible-r938-new-compact-metric-from-the-fourteen-change-real-sphere.yml": "1fd9d91c33ffd5a48cb38551984460eb9ec62051"
+      },
+      "title": "h0真14之后改真实初形并一次冻结其新g",
+      "open": "- h0真14后四源1b49a9接官15526071844：注册后真实切矩/法向与有号K、原接触点决定二次空间补片，中心零值/梯度而实际II改变；比较五宽度及两幅后选真初形，其完整26图/系数唯一冻结新g。后续两端对该g共同改，失败保同14的q/图/收据，不回填旧4证明。",
+      "log": "finite_angle_ultra唯一完整独核核心82fa5845、入口原db25与各历史接口/cfg/WF；发现早期失败记录可能把真14 q与旧4支持证明配错，作者修入口为6ab08a22、cfg8f00c315、WF1fd9d91，peer只核最终增量通过。根核最终真实父1641313625848ns/q711457a4/官15526071844 306830B bd6a5987、26图与最终失败初始化差分，cfg/WF对应实际十一归档与新request路径。\n\n补片由注册后native切矩和真Y法向构造，实际二阶所需尺度²与零0/1迹完整；实际两网有号K绝对/差峰及接触标签选分离中心，五宽度比较真实初κ/K/球与新严两幅。仅选中后复制其实际诱导g一次，并记录新初形/26图/系数身份；此后所有物理时相/两端用同g，独立重包D、双O3材和全像。没有把点K/.082充分设计半径当原h0全类排除，没将选g过程中每一候选的g混入后续同一轨道。"
+    }
+  ]
+}
