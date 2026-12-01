@@ -108,7 +108,16 @@ def run(C,normal,g,c):
               -float(np.sum(d*grad_o3)))
     e=(grad*scale[...,None]).ravel()
     active_target=float(e@x)+.0001
-    _,kkt=normal.constrained_solve(matrix,op,b,e,active_target)
+    answer,kkt=normal.constrained_solve(matrix,op,b,e,active_target)
+    reference_result=None
+    if hasattr(matrix,'reference'):
+        alternate,reference_kkt=normal.constrained_solve(matrix.reference,op,b,e,active_target)
+        difference=float(np.linalg.norm(answer-alternate)/np.linalg.norm(alternate))
+        multiplier_difference=abs(kkt['material_multiplier']-reference_kkt['material_multiplier'])
+        if not reference_kkt['constrained'] or difference>3e-8 or multiplier_difference>3e-8*max(1.,abs(kkt['material_multiplier'])):
+            raise ArithmeticError(('per-phase/grouped physical material KKT',difference,multiplier_difference))
+        reference_result=dict(KKT=reference_kkt,field_direction_difference=difference,
+                              multiplier_difference=multiplier_difference)
     if (independent>3e-11 or location>3e-11 or rows>3e-11 or adjoint>3e-8
             or metric>3e-7 or inv>2e-8 or max(mgrad,ograd)>3e-7 or not kkt['constrained']):
         raise ArithmeticError(('co-rotating fixture',independent,location,rows,adjoint,metric,inv,mgrad,ograd,kkt))
@@ -118,4 +127,4 @@ def run(C,normal,g,c):
         six_jet_covector_rows=rows,tangent_adjoint_dot_error=adjoint,metric_true_FD=metric,
         all_O3_FD=ograd,optimization_material_FD=mgrad,
         normal_independent_matvec=hessian,direct_solve_relative_residual=inv,
-        forced_material_KKT=kkt,nested_actual=nested_actual(C,s,c),all_meridians_all_angles_all_XYZ=True,certified_continuous=False)
+        forced_material_KKT=kkt,per_phase_reference_material_KKT=reference_result,nested_actual=nested_actual(C,s,c),all_meridians_all_angles_all_XYZ=True,certified_continuous=False)
