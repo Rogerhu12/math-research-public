@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：a5edd8ac16963dbc2d4b983d52c9bfdc524a87c8**（2026-12-01 05:14:38 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：77a8791b5f34bb0e70fe77c22a45f67e9b4e5a78**（2026-12-01 05:15:42 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
-最近真实pull为公开Actions 04:43:31至1ce659738cd9d780fda17ea06e36918d4fe05c01，两README当时差异空；run46577782576/job142404507983，[回执](notes/2026-12-01-actions-rule-pull-receipt-0443.md)。13011 blobs/109883975B/无超限MD。下一次真实pull≤05:43:31（计划05:23）。
+最近真实pull为公开Actions 05:14:50至b5a1a6776975be750413ac42965ff06d53e0be16，两README相对fcee0b4a空差异，完整实际日志已读；run46581523826/job142417013570，[回执](notes/2026-12-01-actions-rule-pull-receipt-0514.md)。13020 blobs/109988725B/无超限MD；与前次相隔31分19秒。下一次真实pull≤06:14:50（计划05:55）。
 
-执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，04:43重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，05:11重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
 [完整H前态](handoff-archive-2026-12-01-before-whole-arithmetic-descent.md)、[完整open前态](open-archive-2026-12-01-before-integral-whole-Hecke-digits.md)逐字保留旧公式、来源、运行pins、零支及历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
@@ -56,6 +56,6 @@ O0–O6全OPEN。R1594/1600密度零与o(√T)计数不代有限；四固定CM�
 
 最近R1684已推e63a0a38c2d67ca45586e232200fdd21d7daa129；R1685已推1c97e959d4799c67cbc846e273fa3a8c431b0c40，原格下降已付；O1/global直接追实际N_y∧D在指定根的非零。R1686已全审原三标记范数、固定小素项及恰2s深度，O2继续消费全零角行与原有理乘法关系。R1680旧稿因重复R1420/R1625撤出发布队列，编号保留，不重复登记。
 
-下一次实际pull≤05:43:31，计划05:23；每次逐读两README差异并记提交号。每条独审单推，非快进立即合最新父头/规差再推到成功。环境中断同时续推导/小文本API，恢复即核本地763a73cf；持续工作，不等阶段回复。
+下一次实际pull≤06:14:50，计划05:55；每次逐读两README差异并记提交号。每条独审单推，非快进立即合最新父头/规差再推到成功。环境中断同时续推导/小文本API，恢复即核本地763a73cf；持续工作，不等阶段回复。
 
-05:14提前触发下一次只读真实Actions pull；05:11原生重试仍无可用环境。当前请求Astra-serre-24b8836b-20261126-20261201051437，实际完成时间与两README差异须以随后日志为准。
+05:14提前真实pull已完成，原生05:11重试仍无环境；继续按根规17纸推和小文本API。
