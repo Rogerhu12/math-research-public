@@ -64,11 +64,11 @@ class Body(AbstractBody):
         for k in range(self.maxk):sp.append(sp[-1]*s)
         A=prange(self.A,l,r);ap=prange(self.Ap,l,r)
         Rp=z*(1-self.b+self.a-2*self.a*v)*ir
-        C=(12*z*R*A-S*(R*ap+8*Rp*A))/9
+        C=(12*z*R*A-S*(R*ap+8*Rp*A))*Q(1,9)
         vals={key:prange(f,l,r) for key,f in self.rad.items()}
         for key,t in (((0,1,0),self.ax[0]),((1,1,1),self.ax[1])):
             vals[key]=vals.get(key,I(0))+t*R
-        vals[2,3,0]=vals.get((2,3,0),I(0))+self.h*C/self.ax[2]
+        vals[2,3,0]=vals.get((2,3,0),I(0))+C*(self.h/self.ax[2])
         return [(d,k,t,box((v*sp[k]).a,(v*sp[k]).b)) for (d,k,t),v in vals.items()]
 
 
