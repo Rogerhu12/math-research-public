@@ -1,0 +1,74 @@
+{
+  "run": 159,
+  "status": "COMPLETE_ORIGINAL_NINE_FILE_SCIENTIFIC_CLOSURE_UNEXECUTED",
+  "files": [
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_geometry.py",
+      "bytes": 22521,
+      "sha256": "9ce528e1738f6da814262f2e0b5b85d7a170f24ea633b3d05f992d4a3276c322",
+      "git_blob_sha": "ace1c299edf23f91bf1778dc433a67c1355357e0"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+      "bytes": 6403,
+      "sha256": "705c7d7ff56b4d0e189f3d14e93e3f47a3ca207e6c899dc11659160775e01086",
+      "git_blob_sha": "3acf25e5abd1e1fe4c65f64272d9b45f345fe4f0"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py",
+      "bytes": 39305,
+      "sha256": "7ebc943837386daa941c2e8bf78c67e76db34278f777a0a97a08114c6d642a45",
+      "git_blob_sha": "ab35908df58abd7511fdb83273b4ddaaf16dc7d2"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md",
+      "bytes": 16169,
+      "sha256": "c9aee4526f0e0fdf60753e872e9d0c0ad3264f40de94e65ad22fb9c1e30144fb",
+      "git_blob_sha": "6bf4f5bba3cfd9bac178e02e5e19dbb07755bd2b"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
+      "bytes": 12674,
+      "sha256": "1654064da80aa2835473344a346f28d6c810249d9cea434e1775cbf36de6f71a",
+      "git_blob_sha": "b535ffa523e2995b954ff35d2ead3429e7a7d196"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "name": "shared158_audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "git_blob_sha": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "bytes": 44142,
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "name": "request",
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json",
+      "bytes": 24172,
+      "sha256": "64fda085d17032ba54acd3f7f0c3a12d1f0ea35be90212337e7c7eb27687f0a5",
+      "git_blob_sha": "416b01788533dbf4ecdc52b365760b31ae4c4512"
+    }
+  ],
+  "independent_new_files": 6,
+  "pinned_existing_run158_files": 3,
+  "external_producer": "root",
+  "fixed_input": "all original D1-D3 / unique freeze / F1-F3 / complete A1,A2 and labelled geometry with original public budget",
+  "revision": "Initial unpublished preparation superseded before first launch. Free world/metric support starts at s=.090; baseline bending starts at s=.100. Rigid portal includes real .050<s<.090 flat overlap."
+}

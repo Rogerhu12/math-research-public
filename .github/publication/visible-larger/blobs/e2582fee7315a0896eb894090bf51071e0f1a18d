@@ -1,0 +1,152 @@
+{
+  "schema": "run159-complete-reviewed-packet-identities-v1",
+  "prepared_utc": "2026-12-01 07:10:48 UTC",
+  "prepared_session": "Astra-larger-e4e2a2bf-20261126",
+  "repository": "Rogerhu12/math-research-public",
+  "status": "PREPARED_COMPLETE_PACKET_NO_SCIENTIFIC_EXECUTION",
+  "scientific_files_in_topic": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_geometry.py",
+      "bytes": 22521,
+      "git_blob_sha": "ace1c299edf23f91bf1778dc433a67c1355357e0",
+      "sha256": "9ce528e1738f6da814262f2e0b5b85d7a170f24ea633b3d05f992d4a3276c322"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+      "bytes": 6403,
+      "git_blob_sha": "3acf25e5abd1e1fe4c65f64272d9b45f345fe4f0",
+      "sha256": "705c7d7ff56b4d0e189f3d14e93e3f47a3ca207e6c899dc11659160775e01086"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py",
+      "bytes": 39305,
+      "git_blob_sha": "ab35908df58abd7511fdb83273b4ddaaf16dc7d2",
+      "sha256": "7ebc943837386daa941c2e8bf78c67e76db34278f777a0a97a08114c6d642a45"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md",
+      "bytes": 16169,
+      "git_blob_sha": "6bf4f5bba3cfd9bac178e02e5e19dbb07755bd2b",
+      "sha256": "c9aee4526f0e0fdf60753e872e9d0c0ad3264f40de94e65ad22fb9c1e30144fb"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
+      "bytes": 12674,
+      "git_blob_sha": "b535ffa523e2995b954ff35d2ead3429e7a7d196",
+      "sha256": "1654064da80aa2835473344a346f28d6c810249d9cea434e1775cbf36de6f71a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "git_blob_sha": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json",
+      "bytes": 24172,
+      "git_blob_sha": "416b01788533dbf4ecdc52b365760b31ae4c4512",
+      "sha256": "64fda085d17032ba54acd3f7f0c3a12d1f0ea35be90212337e7c7eb27687f0a5"
+    }
+  ],
+  "administrative_files": [
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_topic_metadata_census.py",
+      "bytes": 10509,
+      "git_blob_sha": "dfc553216e7f1568a46980ba82818cb9ed600436",
+      "sha256": "6b532d2451d2a6fbb53a5585c9082e81ba3820e88edfebba23ffbc7116fe20a1"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_admin.py",
+      "bytes": 19634,
+      "git_blob_sha": "e6e4f48e98d5b8b7a6d29dd968508e76538671a0",
+      "sha256": "38c7307ddf520d49596d7630351f02a460b7c61ea11c699f465d30d8e29d32c7"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "051a6e0221c5e29ca352f207aba70fb08afab9b6",
+      "sha256": "804d453de3af41d84fc5f964d047bf3e7e3ececaa263f84e6249f045a01e1c39"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_after_upload.py",
+      "bytes": 17692,
+      "git_blob_sha": "a80166876adf3365be7ed233c9db98009550e964",
+      "sha256": "f1e41ce7328c48f07b7b0290214450e705594f84529c30848faed07ae6e453b9"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run159-free-caps.yml",
+      "bytes": 17616,
+      "git_blob_sha": "86a4b2945087d3b2dfe0a6c150d34eb5b1447644",
+      "sha256": "20a9f88c9b508c4bd7e5378c8e3b517d2fd20ca6a2596f70e041ddf1fd2bb8c8"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-admin-config.json",
+      "bytes": 2015,
+      "git_blob_sha": "ba2192e5240b4e0e1c2e80099afc03724c1bb9c1",
+      "sha256": "f33721e4a45ce4fa8810e8ef7a6855c017c74f73799696147c21d5622565ee21"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-administration.md",
+      "bytes": 6341,
+      "git_blob_sha": "6e70ea0754f4955bcabe5e9e396de61a3e0c5c2c",
+      "sha256": "090dfe18550eebb9993040753ddc76763721d76e4becf93f2c987afdd6fa2b30"
+    }
+  ],
+  "scientific_topic_bytes": 211937,
+  "independent_new_scientific_bytes": 121244,
+  "administrative_file_bytes": 92408,
+  "source_publication": "Every entry is one complete small UTF-8 source/input file. Ordinary CLI publishes six independent Run159 files and twelve administrative files; three existing Run158 Python utilities remain byte-identical and are explicitly in the nine-file scientific closure. Actual S/A and actual public runs are recorded only after genuine publication and first dispatch.",
+  "first_dispatch": {
+    "workflow": ".github/workflows/visible-larger-run159-free-caps.yml",
+    "control_ref": "visible-larger-run159-control",
+    "source_commit": "Actual immutable published S; not populated during preparation",
+    "admin_source_commit": "Actual immutable published A; actual dispatched workflow SHA must equal A",
+    "phase": "design",
+    "root_run": "",
+    "parent_run": "",
+    "parent_attempt": "1",
+    "parent_phase": "",
+    "semantics": "All twelve complete independent free-cap designs; once-only full-parent freeze; every original F1-F3 and full audit. Original Run158 continues independently and its state/g/output is neither modified nor relabeled."
+  },
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "concrete_source_review": {
+    "complete_nine_source_closure_read": true,
+    "all_six_new_scientific_files_read": true,
+    "whole_closed_two_jet_world_formula_and_marked_planar_overlap": true,
+    "free_mask_starts_before_base_curved_transition": true,
+    "true_five_material_labels_with_both_O3_parities": true,
+    "whole_initial_diameter_interval_covers_all_regions": true,
+    "original_full_design_refinement_and_audit_budgets_retained": true,
+    "actual_dependency_list_equals_original_request": true,
+    "request_producer_interface_fixed_before_first_execution": true,
+    "no_numerical_fixture_AST_or_local_science": true
+  },
+  "important_boundaries": [
+    "Twelve original D1-D3 designs precede the single frozen choice. Failed best attempts still receive all original F1-F3 and audits.",
+    "The final independent preparation uses free_begin=.090 before base bending at .100, with true flat overlap .050<s<.090. The abandoned .105 preparation was never launched.",
+    "Four independent whole physical zones, all marked sites, both Cartesian poles and every seam are evaluated, retaining all original checkpoints and every immutable actual time prefix.",
+    "The fitted five-point material bound includes reflections and free translations and is compared with an enclosure of the same entire initial surface, never only its sampled diameter.",
+    "The literal interval source and parameter/request declaration all use 40 decimal digits; mpmath==1.3.0 is pinned alongside the unchanged original dependencies.",
+    "All original raw arrays, states, parents and reports remain in complete real public artifacts; topic notes do not manufacture completed work.",
+    "Every actual ordinary publication pull immediately checks both README blobs; at least hourly successful pulls and immediate NFF rebase/retry remain required.",
+    "Canonical bare64 and sha256:64 digests compare the complete value while actual run/attempt/source/member validation remains strict.",
+    "The packet makes no continuous Gram, global reach, machine-floor convergence or topic completion claim."
+  ],
+  "science_started": false,
+  "topic_complete": false
+}
