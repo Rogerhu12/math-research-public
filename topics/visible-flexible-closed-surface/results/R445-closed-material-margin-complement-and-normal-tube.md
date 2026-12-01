@@ -84,3 +84,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/3f95_short_waist_d2_pref
 ```
 
 The runner generated the mesh files in temporary storage. At this registration there is no separately delivered persistent copy of these three new files.
+
+## Exact embedding of the three exported triangular surfaces
+
+Run 46586323984, job 142432999475, reproduced the three ASCII files in the mesh table byte for byte. The frozen source was `69bce937b6d1eb523fef50c67b87e124be1e9c56`. Its `3f95_short_waist_mesh_embedding.py::verify` parsed each decimal coordinate as an integer after a common power-of-ten rescaling. The scale exponents for the three files were 40, 44 and 40. Every facet passed the strict test for positive orientation of the two-angle projection about the reference circle of radius 69/80. The selected regular projected ray had exactly one oriented preimage on each mesh. Every vertex link was a single cycle, every edge had two opposite incidences, the complexes were connected and the exact Euler count was zero. These checks certify that each of the three actual piecewise linear tori is embedded. The subsequent failure in this job occurred while checking the metric of a separately fitted cooriented family, after all three mesh checks had succeeded.
