@@ -35,16 +35,24 @@ def specification(item, publisher):
     return cfg, spec
 
 def prepare(item, publisher):
-    if json.loads(publisher.source(item[KEY]["spec"])).get("schema") == "readme15-completed-derived-terminal-summary-retirement-v1":
-        from retire_derived_terminal import prepare as derived_prepare
+    spec = json.loads(publisher.source(item[KEY]["spec"]))
+    if spec.get("schema") == "readme15-completed-derived-terminal-summary-retirement-v1":
+        if "cases" in spec["reproduction"]:
+            from retire_derived_families import prepare as derived_prepare
+        else:
+            from retire_derived_terminal import prepare as derived_prepare
         return derived_prepare(item, publisher)
     cfg, spec = specification(item, publisher)
     item["_reproducible_retirement_paths"] = [publisher.path_ok(spec["delete_entries"][0]["path"]),
                                              publisher.path_ok(cfg["receipt_path"])]
 
 def check(repo, item, head, when, publisher):
-    if json.loads(publisher.source(item[KEY]["spec"])).get("schema") == "readme15-completed-derived-terminal-summary-retirement-v1":
-        from retire_derived_terminal import check as derived_check
+    spec = json.loads(publisher.source(item[KEY]["spec"]))
+    if spec.get("schema") == "readme15-completed-derived-terminal-summary-retirement-v1":
+        if "cases" in spec["reproduction"]:
+            from retire_derived_families import check as derived_check
+        else:
+            from retire_derived_terminal import check as derived_check
         return derived_check(repo, item, head, when, publisher)
     cfg, spec = specification(item, publisher)
     row = spec["delete_entries"][0]

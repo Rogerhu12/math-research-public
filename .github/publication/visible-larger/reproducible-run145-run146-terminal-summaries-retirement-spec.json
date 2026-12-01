@@ -1,0 +1,1584 @@
+{
+  "schema": "readme15-completed-derived-terminal-summary-retirement-v1",
+  "classification": "Two completed scientific derived summaries exactly reconstructed from independent complete first-hand returns retained in the current topic. This is not an administrative-only retirement.",
+  "basis": {
+    "head": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+    "topic_tree": "26b3f153a8be0119cf86521ee1a1226427a1143c",
+    "root_README": {
+      "bytes": 10649,
+      "git_blob_sha": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "section": 15
+    },
+    "topic_README": {
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    }
+  },
+  "status": "All complete input bodies and fixed/current identities reviewed; both complete target bytes exactly reconstructed. Detached text preparation only; not yet applied to main by this agent.",
+  "delete_entries": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run145-three-original-corrected-parallel-terminal-returns.json",
+      "expected_git_blob_sha": "529864a6becdae1009cc6898e62417ab7bc4d588",
+      "expected_bytes": 64099,
+      "expected_sha256": "ee9b971e9cc28e69a3a83ccbe272a6fbbb6bcf69fa499a19f5b8172be9a0b45e",
+      "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+      "classification": "Completed scientific field projection, not an original scientific return, active input, prepared source or true recovery parent"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run146-three-original-r1155-neutral-rail-physical-family-returns.json",
+      "expected_git_blob_sha": "5e98a2d0dc722ebe9af89da1649cec7dedaeab25",
+      "expected_bytes": 67288,
+      "expected_sha256": "f4ffbb4c8a3c30e878b511dda96a6539015ca596f7b56cb0df293bfd6cf77103",
+      "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+      "classification": "Completed scientific field projection, not an original scientific return, active input, prepared source or true recovery parent"
+    }
+  ],
+  "ordinary_cli_files": [
+    {
+      "role": "Exact complete two-run terminal-summary projection",
+      "path": "topics/visible-flex-larger-amplitude/scripts/recover_completed_family_terminal_summaries.mjs",
+      "name": "recover_completed_family_terminal_summaries.mjs",
+      "bytes": 15410,
+      "sha256": "8dee9db80f9498dc683c6fa4e3e0b3be176881fee1d8235569bcc3e7513e9b9b",
+      "git_blob_sha": "8fa5c55cf619f6a03c9f7b682451795ce7d3541e",
+      "expected_sha": null
+    },
+    {
+      "role": "Complete recovery and original conclusions for Run145 and Run146 derived summaries",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run145-run146-derived-summaries-complete-recovery.md",
+      "name": "2026-12-01-run145-run146-derived-summaries-complete-recovery.md",
+      "bytes": 9709,
+      "sha256": "74cadfbbe9710cc05ae20b8136d9da46bd368c8889161f33bd224b5d16839b8d",
+      "git_blob_sha": "1b6ac25e3a4b958d1642c4eedf833fffc99491dc",
+      "expected_sha": null
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "role": "Complete bounded consumer review for all current terminal-summary candidates",
+      "path": ".github/publication/visible-larger/ended-derived-terminal-summary-expanded-consumer-review.json",
+      "name": "ended-derived-terminal-summary-expanded-consumer-review.json",
+      "bytes": 70752,
+      "sha256": "6ed81369fcdfa032c39cbbd6e8b3093c0dd1774c5787ab7795492a097dff7230",
+      "git_blob_sha": "a65b111996aeac852c356c1ea046044169551bee"
+    }
+  ],
+  "reproduction": {
+    "projection_source": {
+      "role": "Exact complete two-run terminal-summary projection",
+      "path": "topics/visible-flex-larger-amplitude/scripts/recover_completed_family_terminal_summaries.mjs",
+      "name": "recover_completed_family_terminal_summaries.mjs",
+      "bytes": 15410,
+      "sha256": "8dee9db80f9498dc683c6fa4e3e0b3be176881fee1d8235569bcc3e7513e9b9b",
+      "git_blob_sha": "8fa5c55cf619f6a03c9f7b682451795ce7d3541e"
+    },
+    "cases": [
+      {
+        "run": 145,
+        "expected_current_output": {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run145-three-original-corrected-parallel-terminal-returns.json",
+          "bytes": 64099,
+          "git_blob_sha": "529864a6becdae1009cc6898e62417ab7bc4d588",
+          "sha256": "ee9b971e9cc28e69a3a83ccbe272a6fbbb6bcf69fa499a19f5b8172be9a0b45e",
+          "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+        },
+        "complete_independent_inputs": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json",
+            "git_blob_sha": "5bf2063a09f57bc4c0b2598e266942d6862c916c",
+            "bytes": 59103,
+            "sha256": "610c3bcafdcdc4ece68a17bb5756c2e834f2fc902ea15512438d9c815bd5dc4a",
+            "commit": "cc4d8851b3651e8abdbebd80bd87cf81fe53103a"
+          },
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json",
+            "git_blob_sha": "56f62176b0a3fa6e92bba3d9998731bbe2f2dfae",
+            "bytes": 61016,
+            "sha256": "b55128d28d9826b24ee9cac6cc86cf2d02fca6f23e7a5468364747ab056fa895",
+            "commit": "cc4d8851b3651e8abdbebd80bd87cf81fe53103a"
+          },
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json",
+            "git_blob_sha": "c19d0d85fa2e5db19d0245968eaa9f1373525a90",
+            "bytes": 59248,
+            "sha256": "69aeeca2f1071aa4d41df280fcdb579f27b859b89a7ed9945d7098a2ef51d078",
+            "commit": "cc4d8851b3651e8abdbebd80bd87cf81fe53103a"
+          },
+          {
+            "role": "complete Run145 repaired R1152 scientific trigger",
+            "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json",
+            "name": "run145-r1152-moving-parallel-callback-repair-request.json",
+            "bytes": 21123,
+            "sha256": "7ec937e436e4a46bed91f9febee3ee7eefb305e0be65a136096cdcb0a5bfb402",
+            "git_blob_sha": "b6a70a00b2520bacf345bddaa3ffe49f47173cc3",
+            "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693"
+          },
+          {
+            "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json",
+            "bytes": 12902,
+            "git_blob_sha": "36bdbdfd9b8c3c1de8378ee20856e1f5d4cfc143",
+            "sha256": "5cd084117f6b9e98269b1d0898de927c66c944e86115f30d50374a81b02390a2",
+            "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693"
+          }
+        ],
+        "whole_exact_result": {
+          "run": 145,
+          "whole_bytes_equal": true,
+          "bytes": 64099,
+          "sha256": "ee9b971e9cc28e69a3a83ccbe272a6fbbb6bcf69fa499a19f5b8172be9a0b45e",
+          "git_blob_sha": "529864a6becdae1009cc6898e62417ab7bc4d588",
+          "scientific_execution": false,
+          "complete_inputs": 5
+        },
+        "command": {
+          "executable": "node",
+          "arguments": [
+            "topics/visible-flex-larger-amplitude/scripts/recover_completed_family_terminal_summaries.mjs",
+            "--run",
+            "145",
+            "--repo",
+            "{complete_public_checkout}",
+            "--output",
+            "{fresh_temporary_output}"
+          ]
+        },
+        "original_copy_recovery": {
+          "commit": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run145-three-original-corrected-parallel-terminal-returns.json"
+        },
+        "original_science": {
+          "official_terminal": {
+            "run": 46402887409,
+            "source": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+            "status": "completed",
+            "conclusion": "success",
+            "attempt": 1,
+            "jobs": [
+              {
+                "id": 141793635164,
+                "name": "Run145 joint-cartesian complete physical family",
+                "started": "2026-11-30T10:45:04Z",
+                "completed": "2026-11-30T11:12:18Z",
+                "host_conclusion": "success",
+                "status": "completed"
+              },
+              {
+                "id": 141793635476,
+                "name": "Run145 signed-sheets complete physical family",
+                "started": "2026-11-30T10:45:04Z",
+                "completed": "2026-11-30T11:24:08Z",
+                "host_conclusion": "success",
+                "status": "completed"
+              },
+              {
+                "id": 141793635548,
+                "name": "Run145 cap-and-rim complete physical family",
+                "started": "2026-11-30T10:45:04Z",
+                "completed": "2026-11-30T11:20:25Z",
+                "host_conclusion": "success",
+                "status": "completed"
+              }
+            ]
+          },
+          "source_commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+          "original_full_request": {
+            "role": "complete Run145 repaired R1152 scientific trigger",
+            "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json",
+            "name": "run145-r1152-moving-parallel-callback-repair-request.json",
+            "bytes": 21123,
+            "sha256": "7ec937e436e4a46bed91f9febee3ee7eefb305e0be65a136096cdcb0a5bfb402",
+            "git_blob_sha": "b6a70a00b2520bacf345bddaa3ffe49f47173cc3",
+            "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693"
+          },
+          "complete_scientific_roles": [
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "analytic_jet_and_ellipse_support",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py",
+              "name": "r1148_curvature_reserve_capped_mount.py",
+              "bytes": 7752,
+              "sha256": "e4ac28a6d76b4830b31f635de58216166cf5df84c735346aa26421a52bf67f15",
+              "git_blob_sha": "b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "moving_parallel_core_and_target",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py",
+              "name": "r1152_moving_parallel_thick_sphere.py",
+              "bytes": 6250,
+              "sha256": "35af2c493e4b1515e14ae043e7b9c793d41b2ea8381f0fae0d764f7842f30a23",
+              "git_blob_sha": "be39acdf7337b7f4e00e8482c733906be64c81c7",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "common_material_world_and_space",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_world.py",
+              "name": "r1152_parallel_world.py",
+              "bytes": 9932,
+              "sha256": "c4a5514503673432b513681277895de81f6682e7d9609193231cb5cfdb9c0b29",
+              "git_blob_sha": "201fb81e10398ff2febd62a9c6911f3515aab509",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "whole_physical_inverse",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_inverse.py",
+              "name": "r1152_parallel_inverse.py",
+              "bytes": 9588,
+              "sha256": "196a7fdf8a530710ba5be959fd0580050334e0830d9452d6ee03208dc8d92abd",
+              "git_blob_sha": "a8368d404e9f57f495915896238f182d7b30a57b",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "actual_geometry_measurements",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_measurements.py",
+              "name": "r1152_parallel_measurements.py",
+              "bytes": 9553,
+              "sha256": "66fa595758a84a31b18008d6554148cb998c0556fa03b84ceef1eb381527859b",
+              "git_blob_sha": "024227ac92b9a73d33da72366b90716f27ff2229",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "original R1152 entry with one corrected stage-progress receipt contract",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run145_moving_parallel.py",
+              "name": "r1152_run145_moving_parallel.py",
+              "bytes": 8881,
+              "sha256": "49b8777c97556557688fb24e46113518a906eddda65f8ec2beaf4ccfc75e395c",
+              "git_blob_sha": "2666577cb965d85901e6487a2d15fac9d9553b30",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "original_principal_jet_partials",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_physical_rows.py",
+              "name": "r1036_wide_physical_rows.py",
+              "bytes": 7066,
+              "sha256": "e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227",
+              "git_blob_sha": "ee3a33b80f95af7713990aa860b2069e6230105d",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "original_quotient_and_normal_balls",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py",
+              "name": "r1036_wide_whole_sphere_terminal.py",
+              "bytes": 18585,
+              "sha256": "60add03e7db092d1953a1f3232c9f0f899a9064d8671161941195f55f27184d4",
+              "git_blob_sha": "61819934c446199b1b860879e44c3454a800c148",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "original_closed_mesh_terminal",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+              "name": "closed_body_mesh_terminal.py",
+              "bytes": 16874,
+              "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+              "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "original_full_pairs_and_contacts",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+              "name": "closed_body_mesh_geometry.py",
+              "bytes": 8315,
+              "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+              "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 145,
+              "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+              "role": "unchanged numerical settings and geometry with actual repaired driver identity",
+              "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-parameters.json",
+              "name": "run145-r1152-moving-parallel-callback-repair-parameters.json",
+              "bytes": 10411,
+              "sha256": "c6fd4cbbc4bbf2cd3df2d0b1f87da13c232e943a3c3c6d05dda3b605230e9d82",
+              "git_blob_sha": "6277eb536d3affdb12a9c1508364fa53cf02271d",
+              "fixed_path_metadata_matches": true
+            }
+          ],
+          "original_arguments": [
+            "{python}",
+            "-u",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run145_moving_parallel.py",
+            "--parameters",
+            "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-parameters.json",
+            "--family",
+            "{actual_matrix_family}",
+            "--out",
+            "{runner_work}/field"
+          ],
+          "child_arguments": [
+            "{python}",
+            "-u",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run145_moving_parallel.py",
+            "--parameters",
+            "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-parameters.json",
+            "--family",
+            "{actual_matrix_family}",
+            "--out",
+            "{runner_work}/field"
+          ],
+          "scientific_path_arguments": [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261130",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261129",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+          ],
+          "python": "3.12.14",
+          "dependencies": [
+            "numpy==2.2.6",
+            "scipy==1.15.3"
+          ],
+          "scientific_environment": {
+            "PYTHONUNBUFFERED": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "PYTHONHASHSEED": "0",
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1"
+          },
+          "complete_budget_location": {
+            "role": "unchanged numerical settings and geometry with actual repaired driver identity",
+            "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-parameters.json",
+            "name": "run145-r1152-moving-parallel-callback-repair-parameters.json",
+            "bytes": 10411,
+            "sha256": "c6fd4cbbc4bbf2cd3df2d0b1f87da13c232e943a3c3c6d05dda3b605230e9d82",
+            "git_blob_sha": "6277eb536d3affdb12a9c1508364fa53cf02271d",
+            "request_json_pointer": "/original_budget"
+          },
+          "original_full_conclusion": "The repaired progress callback allowed the original full physical fits to return. Each family accepted all 5/5/5/6/8/10 training steps and 6/8/10 refit steps. The smallest terminal worst doubled fixed-target Gram error, 0.43578750024610224, occurs on joint-cartesian. All three fitted fields also show sampled focal and normal-chord obstructions and positive normal-ball shortfalls at radius .865, despite macroscopic sampled held ratios and no reported mesh triangle contacts. These original fitted fields miss the target metric tolerance. The exact R1152 zero carrier and the separate R1155 carrier retain their independent mathematical statements.",
+          "original_source_input_boundary": "The original declared entry reads its complete parameter file; all declared modules and import/file-input statements were read. Other file reads hash the run's own outputs. The original numerical sources/parameters remain in place and are not executed by this recovery; all saved summary measurements are copied from independent complete notes and the request."
+        }
+      },
+      {
+        "run": 146,
+        "expected_current_output": {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run146-three-original-r1155-neutral-rail-physical-family-returns.json",
+          "bytes": 67288,
+          "git_blob_sha": "5e98a2d0dc722ebe9af89da1649cec7dedaeab25",
+          "sha256": "f4ffbb4c8a3c30e878b511dda96a6539015ca596f7b56cb0df293bfd6cf77103",
+          "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+        },
+        "complete_independent_inputs": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json",
+            "git_blob_sha": "87092df65a83687f69472bf8ff4576003e8caec4",
+            "bytes": 60214,
+            "sha256": "0d7e53f28cbb61c4bb657de23302b8f880c3f3c55e702e936c0d3f83dc052194",
+            "commit": "2656ef760641c74bcc82de5edc3f4a4523816462"
+          },
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json",
+            "git_blob_sha": "4b406c6edf243156cf0af103ae061ab7fdd0c77e",
+            "bytes": 59849,
+            "sha256": "05a41c7541770d311176c3e8e5ae2459cb266601deca4d0ce5deb8904a06e535",
+            "commit": "2656ef760641c74bcc82de5edc3f4a4523816462"
+          },
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json",
+            "git_blob_sha": "3b5e0ed23ec93f1e93900b199b7861f6f2a8cb45",
+            "bytes": 61163,
+            "sha256": "5b494644b562d8a433c5e09c6d9b4aed77424478ecfb329154745d0df9328287",
+            "commit": "2656ef760641c74bcc82de5edc3f4a4523816462"
+          },
+          {
+            "role": "request",
+            "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json",
+            "name": "run146-r1155-neutral-rail-request.json",
+            "bytes": 18298,
+            "sha256": "ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060",
+            "git_blob_sha": "be6a88fc9e9707a0aa5be804104a1eb06e298969",
+            "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8"
+          },
+          {
+            "role": "complete-delivery",
+            "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-complete-delivery.json",
+            "name": "run146-r1155-neutral-rail-complete-delivery.json",
+            "bytes": 14612,
+            "sha256": "4712b8f0e8e30710b77dc84d6b643f19ea7c24b9064ecc7c57df0aaac0e98f88",
+            "git_blob_sha": "955c12e1cc9ad1e759a6ceafc9dc47ef4353d116",
+            "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8"
+          }
+        ],
+        "whole_exact_result": {
+          "run": 146,
+          "whole_bytes_equal": true,
+          "bytes": 67288,
+          "sha256": "f4ffbb4c8a3c30e878b511dda96a6539015ca596f7b56cb0df293bfd6cf77103",
+          "git_blob_sha": "5e98a2d0dc722ebe9af89da1649cec7dedaeab25",
+          "scientific_execution": false,
+          "complete_inputs": 5
+        },
+        "command": {
+          "executable": "node",
+          "arguments": [
+            "topics/visible-flex-larger-amplitude/scripts/recover_completed_family_terminal_summaries.mjs",
+            "--run",
+            "146",
+            "--repo",
+            "{complete_public_checkout}",
+            "--output",
+            "{fresh_temporary_output}"
+          ]
+        },
+        "original_copy_recovery": {
+          "commit": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run146-three-original-r1155-neutral-rail-physical-family-returns.json"
+        },
+        "original_science": {
+          "official_terminal": {
+            "run": 46414563513,
+            "source": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+            "status": "completed",
+            "conclusion": "success",
+            "attempt": 1,
+            "jobs": [
+              {
+                "id": 141833825294,
+                "name": "Run146 joint-cartesian complete physical family",
+                "started": "2026-11-30T12:01:06Z",
+                "completed": "2026-11-30T13:11:14Z",
+                "host_conclusion": "success",
+                "status": "completed"
+              },
+              {
+                "id": 141833825709,
+                "name": "Run146 cap-and-rim complete physical family",
+                "started": "2026-11-30T12:01:06Z",
+                "completed": "2026-11-30T12:58:40Z",
+                "host_conclusion": "success",
+                "status": "completed"
+              },
+              {
+                "id": 141833825975,
+                "name": "Run146 signed-sheets complete physical family",
+                "started": "2026-11-30T12:01:06Z",
+                "completed": "2026-11-30T13:38:10Z",
+                "host_conclusion": "success",
+                "status": "completed"
+              }
+            ]
+          },
+          "source_commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+          "original_full_request": {
+            "role": "request",
+            "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json",
+            "name": "run146-r1155-neutral-rail-request.json",
+            "bytes": 18298,
+            "sha256": "ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060",
+            "git_blob_sha": "be6a88fc9e9707a0aa5be804104a1eb06e298969",
+            "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8"
+          },
+          "complete_scientific_roles": [
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "analytic_jet_and_ellipse_support",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py",
+              "name": "r1148_curvature_reserve_capped_mount.py",
+              "bytes": 7752,
+              "sha256": "e4ac28a6d76b4830b31f635de58216166cf5df84c735346aa26421a52bf67f15",
+              "git_blob_sha": "b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "moving_parallel_core_and_target",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py",
+              "name": "r1152_moving_parallel_thick_sphere.py",
+              "bytes": 6250,
+              "sha256": "35af2c493e4b1515e14ae043e7b9c793d41b2ea8381f0fae0d764f7842f30a23",
+              "git_blob_sha": "be39acdf7337b7f4e00e8482c733906be64c81c7",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "unit_speed_neutral_rail_carrier",
+              "name": "r1155_unit_speed_neutral_axis.py",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_unit_speed_neutral_axis.py",
+              "bytes": 5429,
+              "git_blob_sha": "79c3ab8a3652c6fcaccb58833c9d1dbbe1d76194",
+              "sha256": "37c64f9c2e50a41934abee7f2666c2d063c1b46ac01c2aadf18944ae2561fca1",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "common_material_world_and_space",
+              "name": "r1155_parallel_world.py",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_world.py",
+              "bytes": 10826,
+              "git_blob_sha": "956dfce046ce8160016a95228f73a233a7f0f2aa",
+              "sha256": "c8f03143ed9c24b79f8ec80b16e1883e0f8bf6637219a6aa3ae4e05ab5d47b22",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "whole_physical_inverse",
+              "name": "r1155_parallel_inverse.py",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_inverse.py",
+              "bytes": 10793,
+              "git_blob_sha": "67abcd273e8846dcb360c921200b61259f5731bc",
+              "sha256": "f8996b94d288ab50d33c1d2f61ac93c3922920ba44fa10c0d817739e65efb6c7",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "actual_geometry_measurements",
+              "name": "r1155_parallel_measurements.py",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_measurements.py",
+              "bytes": 9716,
+              "git_blob_sha": "09477ccc6728b281a0ab4768a8d522e16230df8d",
+              "sha256": "9d372f27c203c7994dfb55e4a3d38fa543e98773a8736d3def4cc90c0adf0548",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "script",
+              "name": "r1155_run146_neutral_rail.py",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_run146_neutral_rail.py",
+              "bytes": 9204,
+              "git_blob_sha": "93cf74935aa06ab9f5a2d37e6e84fc207cd7c262",
+              "sha256": "d600a6262cb60637160d3eeb676caaa4824a6f9dd36a17f49d75a7ea10dbb1de",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "original_principal_jet_partials",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_physical_rows.py",
+              "name": "r1036_wide_physical_rows.py",
+              "bytes": 7066,
+              "sha256": "e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227",
+              "git_blob_sha": "ee3a33b80f95af7713990aa860b2069e6230105d",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "original_quotient_and_normal_balls",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py",
+              "name": "r1036_wide_whole_sphere_terminal.py",
+              "bytes": 18585,
+              "sha256": "60add03e7db092d1953a1f3232c9f0f899a9064d8671161941195f55f27184d4",
+              "git_blob_sha": "61819934c446199b1b860879e44c3454a800c148",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "original_closed_mesh_terminal",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+              "name": "closed_body_mesh_terminal.py",
+              "bytes": 16874,
+              "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+              "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "original_full_pairs_and_contacts",
+              "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+              "name": "closed_body_mesh_geometry.py",
+              "bytes": 8315,
+              "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+              "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+              "fixed_path_metadata_matches": true
+            },
+            {
+              "run": 146,
+              "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+              "role": "parameters",
+              "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-parameters.json",
+              "name": "run146-r1155-neutral-rail-parameters.json",
+              "bytes": 10640,
+              "sha256": "56a53a273168ef6396f04afbb990aacb4368700a28f1bc79f2bafa5c2f1f8d6d",
+              "git_blob_sha": "cd2e42919aa3aa8c52466b9c3baed8f2d2b66c6a",
+              "fixed_path_metadata_matches": true
+            }
+          ],
+          "original_arguments": [
+            "{python}",
+            "-u",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_run146_neutral_rail.py",
+            "--parameters",
+            "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-parameters.json",
+            "--family",
+            "{actual_matrix_family}",
+            "--out",
+            "{runner_work}/field"
+          ],
+          "child_arguments": [
+            "{python}",
+            "-u",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_run146_neutral_rail.py",
+            "--parameters",
+            "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-parameters.json",
+            "--family",
+            "{actual_matrix_family}",
+            "--out",
+            "{runner_work}/field"
+          ],
+          "scientific_path_arguments": [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261130",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261129",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+          ],
+          "python": "3.12.14",
+          "dependencies": [
+            "numpy==2.2.6",
+            "scipy==1.15.3"
+          ],
+          "scientific_environment": {
+            "PYTHONUNBUFFERED": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+            "PYTHONHASHSEED": "0",
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1"
+          },
+          "complete_budget_location": {
+            "role": "parameters",
+            "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-parameters.json",
+            "name": "run146-r1155-neutral-rail-parameters.json",
+            "bytes": 10640,
+            "sha256": "56a53a273168ef6396f04afbb990aacb4368700a28f1bc79f2bafa5c2f1f8d6d",
+            "git_blob_sha": "cd2e42919aa3aa8c52466b9c3baed8f2d2b66c6a",
+            "request_json_pointer": "/original_budget"
+          },
+          "original_full_conclusion": "All three original R1155-carrier fits returned from the full fixed-R1152-metric budget. Their finest terminal doubled-grid maximum fixed Gram errors are 0.389841314457528 (cap-and-rim), 0.38958736756507883 (joint-cartesian) and 0.3906338380949842 (signed-sheets). Each returned fit has sampled principal curvature and ordered normal-chord values above 1/.865 and a positive .865 signed-ball shortfall. The maximum registered finite held lower ratios are 0.17751119182029793, 0.1774969423886577 and 0.17748444145009795. These lower bounds do not decide the smooth held distance. All 21 original whole meshes match their index. The numerical fixed-metric discrepancies exclude these fitted words; they do not settle existence.",
+          "original_source_input_boundary": "The original declared entry reads its complete parameter file; all declared modules and import/file-input statements were read. Other file reads hash the run's own outputs. The original numerical sources/parameters remain in place and are not executed by this recovery; all saved summary measurements are copied from independent complete notes and the request."
+        }
+      }
+    ],
+    "complete_fixed_input_metadata_proof": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json",
+        "git_blob_sha": "5bf2063a09f57bc4c0b2598e266942d6862c916c",
+        "bytes": 59103,
+        "sha256": "610c3bcafdcdc4ece68a17bb5756c2e834f2fc902ea15512438d9c815bd5dc4a",
+        "commit": "cc4d8851b3651e8abdbebd80bd87cf81fe53103a",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 59103,
+          "git_blob_sha": "5bf2063a09f57bc4c0b2598e266942d6862c916c"
+        },
+        "current_same_complete_bytes": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json",
+        "git_blob_sha": "56f62176b0a3fa6e92bba3d9998731bbe2f2dfae",
+        "bytes": 61016,
+        "sha256": "b55128d28d9826b24ee9cac6cc86cf2d02fca6f23e7a5468364747ab056fa895",
+        "commit": "cc4d8851b3651e8abdbebd80bd87cf81fe53103a",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 61016,
+          "git_blob_sha": "56f62176b0a3fa6e92bba3d9998731bbe2f2dfae"
+        },
+        "current_same_complete_bytes": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json",
+        "git_blob_sha": "c19d0d85fa2e5db19d0245968eaa9f1373525a90",
+        "bytes": 59248,
+        "sha256": "69aeeca2f1071aa4d41df280fcdb579f27b859b89a7ed9945d7098a2ef51d078",
+        "commit": "cc4d8851b3651e8abdbebd80bd87cf81fe53103a",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 59248,
+          "git_blob_sha": "c19d0d85fa2e5db19d0245968eaa9f1373525a90"
+        },
+        "current_same_complete_bytes": true
+      },
+      {
+        "role": "complete Run145 repaired R1152 scientific trigger",
+        "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json",
+        "name": "run145-r1152-moving-parallel-callback-repair-request.json",
+        "bytes": 21123,
+        "sha256": "7ec937e436e4a46bed91f9febee3ee7eefb305e0be65a136096cdcb0a5bfb402",
+        "git_blob_sha": "b6a70a00b2520bacf345bddaa3ffe49f47173cc3",
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 21123,
+          "git_blob_sha": "b6a70a00b2520bacf345bddaa3ffe49f47173cc3"
+        },
+        "current_same_complete_bytes": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json",
+        "bytes": 12902,
+        "git_blob_sha": "36bdbdfd9b8c3c1de8378ee20856e1f5d4cfc143",
+        "sha256": "5cd084117f6b9e98269b1d0898de927c66c944e86115f30d50374a81b02390a2",
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 4376,
+          "git_blob_sha": "08d7d1e2f4ba28a73cc037136ee71d00fde32fe0"
+        },
+        "current_same_complete_bytes": false
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json",
+        "git_blob_sha": "87092df65a83687f69472bf8ff4576003e8caec4",
+        "bytes": 60214,
+        "sha256": "0d7e53f28cbb61c4bb657de23302b8f880c3f3c55e702e936c0d3f83dc052194",
+        "commit": "2656ef760641c74bcc82de5edc3f4a4523816462",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 60214,
+          "git_blob_sha": "87092df65a83687f69472bf8ff4576003e8caec4"
+        },
+        "current_same_complete_bytes": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json",
+        "git_blob_sha": "4b406c6edf243156cf0af103ae061ab7fdd0c77e",
+        "bytes": 59849,
+        "sha256": "05a41c7541770d311176c3e8e5ae2459cb266601deca4d0ce5deb8904a06e535",
+        "commit": "2656ef760641c74bcc82de5edc3f4a4523816462",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 59849,
+          "git_blob_sha": "4b406c6edf243156cf0af103ae061ab7fdd0c77e"
+        },
+        "current_same_complete_bytes": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json",
+        "git_blob_sha": "3b5e0ed23ec93f1e93900b199b7861f6f2a8cb45",
+        "bytes": 61163,
+        "sha256": "5b494644b562d8a433c5e09c6d9b4aed77424478ecfb329154745d0df9328287",
+        "commit": "2656ef760641c74bcc82de5edc3f4a4523816462",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 61163,
+          "git_blob_sha": "3b5e0ed23ec93f1e93900b199b7861f6f2a8cb45"
+        },
+        "current_same_complete_bytes": true
+      },
+      {
+        "role": "request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json",
+        "name": "run146-r1155-neutral-rail-request.json",
+        "bytes": 18298,
+        "sha256": "ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060",
+        "git_blob_sha": "be6a88fc9e9707a0aa5be804104a1eb06e298969",
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 18298,
+          "git_blob_sha": "be6a88fc9e9707a0aa5be804104a1eb06e298969"
+        },
+        "current_same_complete_bytes": true
+      },
+      {
+        "role": "complete-delivery",
+        "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-complete-delivery.json",
+        "name": "run146-r1155-neutral-rail-complete-delivery.json",
+        "bytes": 14612,
+        "sha256": "4712b8f0e8e30710b77dc84d6b643f19ea7c24b9064ecc7c57df0aaac0e98f88",
+        "git_blob_sha": "955c12e1cc9ad1e759a6ceafc9dc47ef4353d116",
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "fixed_path_metadata_matches": true,
+        "current_representation": {
+          "bytes": 4881,
+          "git_blob_sha": "af91c68b4dc74b77b3b3aa902f8be5f0d72df787"
+        },
+        "current_same_complete_bytes": false
+      }
+    ],
+    "current_catalog_representations": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json",
+        "bytes": 4376,
+        "git_blob_sha": "08d7d1e2f4ba28a73cc037136ee71d00fde32fe0",
+        "sha256": "19c5988a8f6c9a7ff093e2dc862164d921b7542778cc67b29433d2273029de9c",
+        "original_publication_request_members": {
+          "original_trigger": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+          "members": [
+            [
+              "exact_executable_scientific_closure",
+              "scientific_inputs",
+              "ordered roles"
+            ],
+            [
+              "exact_common_controls",
+              "control_only",
+              "ordered roles"
+            ]
+          ],
+          "original": {
+            "bytes": 12902,
+            "sha256": "5cd084117f6b9e98269b1d0898de927c66c944e86115f30d50374a81b02390a2",
+            "git_blob_sha": "36bdbdfd9b8c3c1de8378ee20856e1f5d4cfc143"
+          },
+          "indent": 2,
+          "reader": "topics/visible-flex-larger-amplitude/scripts/restore_closed_publication_request_closure.mjs"
+        }
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-complete-delivery.json",
+        "bytes": 4881,
+        "git_blob_sha": "af91c68b4dc74b77b3b3aa902f8be5f0d72df787",
+        "sha256": "e2d9f515c35609b091c0ddbf05beb91199106f66ce90eda1d04f333bd26de95d",
+        "original_publication_request_members": {
+          "original_trigger": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+          "members": [
+            [
+              "exact_executable_scientific_closure",
+              "scientific_inputs",
+              "ordered roles"
+            ],
+            [
+              "exact_common_controls",
+              "control_only",
+              "ordered roles"
+            ],
+            [
+              "original_budget",
+              "original_budget",
+              "verbatim"
+            ]
+          ],
+          "original": {
+            "bytes": 14612,
+            "sha256": "4712b8f0e8e30710b77dc84d6b643f19ea7c24b9064ecc7c57df0aaac0e98f88",
+            "git_blob_sha": "955c12e1cc9ad1e759a6ceafc9dc47ef4353d116"
+          },
+          "indent": 0,
+          "reader": "topics/visible-flex-larger-amplitude/scripts/restore_closed_publication_request_closure.mjs"
+        }
+      }
+    ],
+    "current_input_distinction": "Six complete first-hand notes and two complete requests remain unchanged in current topic paths. The two old complete-delivery catalogs remain full independent objects at original public source commits; current catalog representations already bind those originals and reconstruct their administrative members from unchanged requests. This package does not alter either current catalog and counts none of their previous capacity savings. The old catalog bodies are read and verified as identity inputs; all projected scientific values come from the complete notes and requests.",
+    "projection_algorithm": "Read five complete fixed Git inputs for each run. Expand the existing native typed row table without changing values; select saved field names in historical output order; copy original frozen/refit/terminal records and mesh identities; count administrative returned records; preserve original editorial conclusion and official job metadata; JSON.stringify plus LF. Both complete results exactly equal the old whole summaries including all property ordering.",
+    "provenance": "This is a newly authored exact literal projection. The old unpublished summary-building source was not located; this is not claimed to be that writer. The original numerical writers and their full unchanged parameter packages are independently recorded in each case.",
+    "no_deleted_target_input": true,
+    "no_new_numeric_dictionary": true,
+    "public_verification": "Before any deletion, root's public Actions ordinary-CLI publisher must verify current target path/bytes/Git/SHA, verify all current protected inputs, execute the literal-only recovery with --run, and compare complete reconstructed bytes with the current complete target. Record actual completion and all input/output identities in a public receipt. The source itself enforces every full fixed input and full output identity.",
+    "artifact_dependence": false,
+    "network_in_recovery_program": false,
+    "scientific_arithmetic": false,
+    "scientific_source_execution": false,
+    "review_execution_scope": "Only whole small-text reads, JSON record projection, administrative counts and byte/hash/equality checks. No optimizer, geometry calculation, AST, fixture, new scientific trial or numerical preflight. The standalone CLI has not been executed during this review."
+  },
+  "original_scientific_sources": {
+    "distinct_files": 17,
+    "whole_bytes": 169815,
+    "complete_read_current_unchanged": [
+      {
+        "role": "analytic_jet_and_ellipse_support",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py",
+        "name": "r1148_curvature_reserve_capped_mount.py",
+        "bytes": 7752,
+        "sha256": "e4ac28a6d76b4830b31f635de58216166cf5df84c735346aa26421a52bf67f15",
+        "git_blob_sha": "b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc",
+        "runs": [
+          145,
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "import numpy as np"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "moving_parallel_core_and_target",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py",
+        "name": "r1152_moving_parallel_thick_sphere.py",
+        "bytes": 6250,
+        "sha256": "35af2c493e4b1515e14ae043e7b9c793d41b2ea8381f0fae0d764f7842f30a23",
+        "git_blob_sha": "be39acdf7337b7f4e00e8482c733906be64c81c7",
+        "runs": [
+          145,
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "import numpy as np",
+          "import r1148_curvature_reserve_capped_mount as elementary"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "common_material_world_and_space",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_world.py",
+        "name": "r1152_parallel_world.py",
+        "bytes": 9932,
+        "sha256": "c4a5514503673432b513681277895de81f6682e7d9609193231cb5cfdb9c0b29",
+        "git_blob_sha": "201fb81e10398ff2febd62a9c6911f3515aab509",
+        "runs": [
+          145
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "import hashlib",
+          "import json",
+          "import numpy as np",
+          "from scipy.sparse import coo_matrix",
+          "from scipy.sparse.csgraph import connected_components",
+          "import r1152_moving_parallel_thick_sphere as shape",
+          "from r1148_curvature_reserve_capped_mount import Jet"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "whole_physical_inverse",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_inverse.py",
+        "name": "r1152_parallel_inverse.py",
+        "bytes": 9588,
+        "sha256": "196a7fdf8a530710ba5be959fd0580050334e0830d9452d6ee03208dc8d92abd",
+        "git_blob_sha": "a8368d404e9f57f495915896238f182d7b30a57b",
+        "runs": [
+          145
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "from pathlib import Path",
+          "import sys",
+          "import numpy as np",
+          "from scipy.sparse.linalg import LinearOperator,lsmr",
+          "from scipy.spatial import cKDTree",
+          "from r1036_wide_physical_rows import geometry,principal_rows,normal_adj",
+          "from r1152_parallel_world import Mesh,Table,base,timeword"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "actual_geometry_measurements",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_measurements.py",
+        "name": "r1152_parallel_measurements.py",
+        "bytes": 9553,
+        "sha256": "66fa595758a84a31b18008d6554148cb998c0556fa03b84ceef1eb381527859b",
+        "git_blob_sha": "024227ac92b9a73d33da72366b90716f27ff2229",
+        "runs": [
+          145
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "from pathlib import Path",
+          "import sys",
+          "import numpy as np",
+          "from scipy.spatial import cKDTree,ConvexHull",
+          "import r1036_wide_whole_sphere_terminal as prev",
+          "from r1152_parallel_world import Mesh,Tiled,joins,base,support_lip_mark"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "original R1152 entry with one corrected stage-progress receipt contract",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run145_moving_parallel.py",
+        "name": "r1152_run145_moving_parallel.py",
+        "bytes": 8881,
+        "sha256": "49b8777c97556557688fb24e46113518a906eddda65f8ec2beaf4ccfc75e395c",
+        "git_blob_sha": "2666577cb965d85901e6487a2d15fac9d9553b30",
+        "runs": [
+          145
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "import argparse,hashlib,json,traceback",
+          "from pathlib import Path",
+          "import numpy as np",
+          "from r1152_parallel_world import World,FAMILIES,Mesh,Tiled,base,digest",
+          "from r1152_parallel_inverse import train",
+          "from r1152_parallel_measurements import measure,terminal,prev",
+          "import r1152_moving_parallel_thick_sphere as shape"
+        ],
+        "file_input_lines": [
+          "data=path.read_bytes()",
+          "run(args.family,json.loads(args.parameters.read_text()),args.out)"
+        ]
+      },
+      {
+        "role": "original_principal_jet_partials",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_physical_rows.py",
+        "name": "r1036_wide_physical_rows.py",
+        "bytes": 7066,
+        "sha256": "e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227",
+        "git_blob_sha": "ee3a33b80f95af7713990aa860b2069e6230105d",
+        "runs": [
+          145,
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "import numpy as np",
+          "from scipy.spatial import cKDTree"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "original_quotient_and_normal_balls",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py",
+        "name": "r1036_wide_whole_sphere_terminal.py",
+        "bytes": 18585,
+        "sha256": "60add03e7db092d1953a1f3232c9f0f899a9064d8671161941195f55f27184d4",
+        "git_blob_sha": "61819934c446199b1b860879e44c3454a800c148",
+        "runs": [
+          145,
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "from pathlib import Path",
+          "import sys",
+          "import numpy as np",
+          "from scipy.sparse import coo_matrix",
+          "from scipy.sparse.csgraph import connected_components",
+          "from scipy.spatial import ConvexHull, cKDTree",
+          "import closed_body_mesh_geometry as geom",
+          "import closed_body_mesh_terminal as common"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "original_closed_mesh_terminal",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+        "name": "closed_body_mesh_terminal.py",
+        "bytes": 16874,
+        "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+        "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+        "runs": [
+          145,
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "from pathlib import Path",
+          "import gzip",
+          "import hashlib",
+          "import json",
+          "import os",
+          "import numpy as np",
+          "from scipy.sparse import coo_matrix",
+          "from scipy.sparse.csgraph import connected_components",
+          "from scipy.spatial import cKDTree",
+          "import closed_body_mesh_geometry as geom"
+        ],
+        "file_input_lines": [
+          "compressed = tmp.read_bytes()"
+        ]
+      },
+      {
+        "role": "original_full_pairs_and_contacts",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+        "name": "closed_body_mesh_geometry.py",
+        "bytes": 8315,
+        "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+        "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+        "runs": [
+          145,
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "import numpy as np",
+          "from scipy.spatial import cKDTree"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "unchanged numerical settings and geometry with actual repaired driver identity",
+        "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-parameters.json",
+        "name": "run145-r1152-moving-parallel-callback-repair-parameters.json",
+        "bytes": 10411,
+        "sha256": "c6fd4cbbc4bbf2cd3df2d0b1f87da13c232e943a3c3c6d05dda3b605230e9d82",
+        "git_blob_sha": "6277eb536d3affdb12a9c1508364fa53cf02271d",
+        "runs": [
+          145
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [],
+        "file_input_lines": []
+      },
+      {
+        "role": "unit_speed_neutral_rail_carrier",
+        "name": "r1155_unit_speed_neutral_axis.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_unit_speed_neutral_axis.py",
+        "bytes": 5429,
+        "git_blob_sha": "79c3ab8a3652c6fcaccb58833c9d1dbbe1d76194",
+        "sha256": "37c64f9c2e50a41934abee7f2666c2d063c1b46ac01c2aadf18944ae2561fca1",
+        "runs": [
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "from functools import lru_cache",
+          "from math import comb",
+          "import numpy as np",
+          "from numpy.polynomial import polynomial as pp",
+          "import r1148_curvature_reserve_capped_mount as jet",
+          "import r1152_moving_parallel_thick_sphere as original"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "common_material_world_and_space",
+        "name": "r1155_parallel_world.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_world.py",
+        "bytes": 10826,
+        "git_blob_sha": "956dfce046ce8160016a95228f73a233a7f0f2aa",
+        "sha256": "c8f03143ed9c24b79f8ec80b16e1883e0f8bf6637219a6aa3ae4e05ab5d47b22",
+        "runs": [
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "import hashlib",
+          "import json",
+          "import numpy as np",
+          "from scipy.sparse import coo_matrix",
+          "from scipy.sparse.csgraph import connected_components",
+          "import r1152_moving_parallel_thick_sphere as shape",
+          "import r1155_unit_speed_neutral_axis as carrier",
+          "from r1148_curvature_reserve_capped_mount import Jet"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "whole_physical_inverse",
+        "name": "r1155_parallel_inverse.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_inverse.py",
+        "bytes": 10793,
+        "git_blob_sha": "67abcd273e8846dcb360c921200b61259f5731bc",
+        "sha256": "f8996b94d288ab50d33c1d2f61ac93c3922920ba44fa10c0d817739e65efb6c7",
+        "runs": [
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "from pathlib import Path",
+          "import sys",
+          "import numpy as np",
+          "from scipy.sparse.linalg import LinearOperator,lsmr",
+          "from scipy.spatial import cKDTree",
+          "from r1036_wide_physical_rows import geometry,principal_rows,normal_adj",
+          "from r1155_parallel_world import Mesh,Table,base,timeword",
+          "from r1155_unit_speed_neutral_axis import ANGLE"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "actual_geometry_measurements",
+        "name": "r1155_parallel_measurements.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_measurements.py",
+        "bytes": 9716,
+        "git_blob_sha": "09477ccc6728b281a0ab4768a8d522e16230df8d",
+        "sha256": "9d372f27c203c7994dfb55e4a3d38fa543e98773a8736d3def4cc90c0adf0548",
+        "runs": [
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "from pathlib import Path",
+          "import sys",
+          "import numpy as np",
+          "from scipy.spatial import cKDTree,ConvexHull",
+          "import r1036_wide_whole_sphere_terminal as prev",
+          "from r1155_parallel_world import Mesh,Tiled,joins,base,support_lip_mark"
+        ],
+        "file_input_lines": []
+      },
+      {
+        "role": "script",
+        "name": "r1155_run146_neutral_rail.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_run146_neutral_rail.py",
+        "bytes": 9204,
+        "git_blob_sha": "93cf74935aa06ab9f5a2d37e6e84fc207cd7c262",
+        "sha256": "d600a6262cb60637160d3eeb676caaa4824a6f9dd36a17f49d75a7ea10dbb1de",
+        "runs": [
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [
+          "import argparse,hashlib,json,traceback",
+          "from pathlib import Path",
+          "import numpy as np",
+          "from r1155_parallel_world import World,FAMILIES,Mesh,Tiled,base,digest,BASELINE",
+          "from r1155_parallel_inverse import train",
+          "from r1155_parallel_measurements import measure,terminal,prev",
+          "import r1152_moving_parallel_thick_sphere as shape"
+        ],
+        "file_input_lines": [
+          "data=path.read_bytes()",
+          "run(args.family,json.loads(args.parameters.read_text()),args.out)"
+        ]
+      },
+      {
+        "role": "parameters",
+        "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-parameters.json",
+        "name": "run146-r1155-neutral-rail-parameters.json",
+        "bytes": 10640,
+        "sha256": "56a53a273168ef6396f04afbb990aacb4368700a28f1bc79f2bafa5c2f1f8d6d",
+        "git_blob_sha": "cd2e42919aa3aa8c52466b9c3baed8f2d2b66c6a",
+        "runs": [
+          146
+        ],
+        "complete_read": true,
+        "current_unchanged": true,
+        "matches": [],
+        "imports": [],
+        "file_input_lines": []
+      }
+    ],
+    "fixed_path_role_metadata": [
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "analytic_jet_and_ellipse_support",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py",
+        "name": "r1148_curvature_reserve_capped_mount.py",
+        "bytes": 7752,
+        "sha256": "e4ac28a6d76b4830b31f635de58216166cf5df84c735346aa26421a52bf67f15",
+        "git_blob_sha": "b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "moving_parallel_core_and_target",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py",
+        "name": "r1152_moving_parallel_thick_sphere.py",
+        "bytes": 6250,
+        "sha256": "35af2c493e4b1515e14ae043e7b9c793d41b2ea8381f0fae0d764f7842f30a23",
+        "git_blob_sha": "be39acdf7337b7f4e00e8482c733906be64c81c7",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "common_material_world_and_space",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_world.py",
+        "name": "r1152_parallel_world.py",
+        "bytes": 9932,
+        "sha256": "c4a5514503673432b513681277895de81f6682e7d9609193231cb5cfdb9c0b29",
+        "git_blob_sha": "201fb81e10398ff2febd62a9c6911f3515aab509",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "whole_physical_inverse",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_inverse.py",
+        "name": "r1152_parallel_inverse.py",
+        "bytes": 9588,
+        "sha256": "196a7fdf8a530710ba5be959fd0580050334e0830d9452d6ee03208dc8d92abd",
+        "git_blob_sha": "a8368d404e9f57f495915896238f182d7b30a57b",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "actual_geometry_measurements",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_parallel_measurements.py",
+        "name": "r1152_parallel_measurements.py",
+        "bytes": 9553,
+        "sha256": "66fa595758a84a31b18008d6554148cb998c0556fa03b84ceef1eb381527859b",
+        "git_blob_sha": "024227ac92b9a73d33da72366b90716f27ff2229",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "original R1152 entry with one corrected stage-progress receipt contract",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run145_moving_parallel.py",
+        "name": "r1152_run145_moving_parallel.py",
+        "bytes": 8881,
+        "sha256": "49b8777c97556557688fb24e46113518a906eddda65f8ec2beaf4ccfc75e395c",
+        "git_blob_sha": "2666577cb965d85901e6487a2d15fac9d9553b30",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "original_principal_jet_partials",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_physical_rows.py",
+        "name": "r1036_wide_physical_rows.py",
+        "bytes": 7066,
+        "sha256": "e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227",
+        "git_blob_sha": "ee3a33b80f95af7713990aa860b2069e6230105d",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "original_quotient_and_normal_balls",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py",
+        "name": "r1036_wide_whole_sphere_terminal.py",
+        "bytes": 18585,
+        "sha256": "60add03e7db092d1953a1f3232c9f0f899a9064d8671161941195f55f27184d4",
+        "git_blob_sha": "61819934c446199b1b860879e44c3454a800c148",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "original_closed_mesh_terminal",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+        "name": "closed_body_mesh_terminal.py",
+        "bytes": 16874,
+        "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+        "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "original_full_pairs_and_contacts",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+        "name": "closed_body_mesh_geometry.py",
+        "bytes": 8315,
+        "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+        "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 145,
+        "commit": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "role": "unchanged numerical settings and geometry with actual repaired driver identity",
+        "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-parameters.json",
+        "name": "run145-r1152-moving-parallel-callback-repair-parameters.json",
+        "bytes": 10411,
+        "sha256": "c6fd4cbbc4bbf2cd3df2d0b1f87da13c232e943a3c3c6d05dda3b605230e9d82",
+        "git_blob_sha": "6277eb536d3affdb12a9c1508364fa53cf02271d",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "analytic_jet_and_ellipse_support",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py",
+        "name": "r1148_curvature_reserve_capped_mount.py",
+        "bytes": 7752,
+        "sha256": "e4ac28a6d76b4830b31f635de58216166cf5df84c735346aa26421a52bf67f15",
+        "git_blob_sha": "b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "moving_parallel_core_and_target",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py",
+        "name": "r1152_moving_parallel_thick_sphere.py",
+        "bytes": 6250,
+        "sha256": "35af2c493e4b1515e14ae043e7b9c793d41b2ea8381f0fae0d764f7842f30a23",
+        "git_blob_sha": "be39acdf7337b7f4e00e8482c733906be64c81c7",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "unit_speed_neutral_rail_carrier",
+        "name": "r1155_unit_speed_neutral_axis.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_unit_speed_neutral_axis.py",
+        "bytes": 5429,
+        "git_blob_sha": "79c3ab8a3652c6fcaccb58833c9d1dbbe1d76194",
+        "sha256": "37c64f9c2e50a41934abee7f2666c2d063c1b46ac01c2aadf18944ae2561fca1",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "common_material_world_and_space",
+        "name": "r1155_parallel_world.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_world.py",
+        "bytes": 10826,
+        "git_blob_sha": "956dfce046ce8160016a95228f73a233a7f0f2aa",
+        "sha256": "c8f03143ed9c24b79f8ec80b16e1883e0f8bf6637219a6aa3ae4e05ab5d47b22",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "whole_physical_inverse",
+        "name": "r1155_parallel_inverse.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_inverse.py",
+        "bytes": 10793,
+        "git_blob_sha": "67abcd273e8846dcb360c921200b61259f5731bc",
+        "sha256": "f8996b94d288ab50d33c1d2f61ac93c3922920ba44fa10c0d817739e65efb6c7",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "actual_geometry_measurements",
+        "name": "r1155_parallel_measurements.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_parallel_measurements.py",
+        "bytes": 9716,
+        "git_blob_sha": "09477ccc6728b281a0ab4768a8d522e16230df8d",
+        "sha256": "9d372f27c203c7994dfb55e4a3d38fa543e98773a8736d3def4cc90c0adf0548",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "script",
+        "name": "r1155_run146_neutral_rail.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1155_run146_neutral_rail.py",
+        "bytes": 9204,
+        "git_blob_sha": "93cf74935aa06ab9f5a2d37e6e84fc207cd7c262",
+        "sha256": "d600a6262cb60637160d3eeb676caaa4824a6f9dd36a17f49d75a7ea10dbb1de",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "original_principal_jet_partials",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_physical_rows.py",
+        "name": "r1036_wide_physical_rows.py",
+        "bytes": 7066,
+        "sha256": "e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227",
+        "git_blob_sha": "ee3a33b80f95af7713990aa860b2069e6230105d",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "original_quotient_and_normal_balls",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py",
+        "name": "r1036_wide_whole_sphere_terminal.py",
+        "bytes": 18585,
+        "sha256": "60add03e7db092d1953a1f3232c9f0f899a9064d8671161941195f55f27184d4",
+        "git_blob_sha": "61819934c446199b1b860879e44c3454a800c148",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "original_closed_mesh_terminal",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+        "name": "closed_body_mesh_terminal.py",
+        "bytes": 16874,
+        "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+        "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "original_full_pairs_and_contacts",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+        "name": "closed_body_mesh_geometry.py",
+        "bytes": 8315,
+        "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+        "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+        "fixed_path_metadata_matches": true
+      },
+      {
+        "run": 146,
+        "commit": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "role": "parameters",
+        "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-parameters.json",
+        "name": "run146-r1155-neutral-rail-parameters.json",
+        "bytes": 10640,
+        "sha256": "56a53a273168ef6396f04afbb990aacb4368700a28f1bc79f2bafa5c2f1f8d6d",
+        "git_blob_sha": "cd2e42919aa3aa8c52466b9c3baed8f2d2b66c6a",
+        "fixed_path_metadata_matches": true
+      }
+    ]
+  },
+  "consumer_review": {
+    "scope": "209 complete request/followup files; 39 complete prepared Run154/155/157 files; 10 complete Run156 scientific inputs. This is a bounded current/provided closure check, not a claim about every future or historical consumer.",
+    "complete_review": {
+      "role": "Complete bounded consumer review for all current terminal-summary candidates",
+      "path": ".github/publication/visible-larger/ended-derived-terminal-summary-expanded-consumer-review.json",
+      "name": "ended-derived-terminal-summary-expanded-consumer-review.json",
+      "bytes": 70752,
+      "sha256": "6ed81369fcdfa032c39cbbd6e8b3093c0dd1774c5787ab7795492a097dff7230",
+      "git_blob_sha": "a65b111996aeac852c356c1ea046044169551bee"
+    },
+    "files": 258,
+    "whole_bytes": 7208950,
+    "selected_target_matching_files": 0,
+    "searched_selected_identifiers": [
+      "2026-11-30-run145-three-original-corrected-parallel-terminal-returns.json",
+      "529864a6becdae1009cc6898e62417ab7bc4d588",
+      "ee9b971e9cc28e69a3a83ccbe272a6fbbb6bcf69fa499a19f5b8172be9a0b45e",
+      "2026-11-30-run146-three-original-r1155-neutral-rail-physical-family-returns.json",
+      "5e98a2d0dc722ebe9af89da1649cec7dedaeab25",
+      "f4ffbb4c8a3c30e878b511dda96a6539015ca596f7b56cb0df293bfd6cf77103"
+    ],
+    "expanded_review_matching_files": 2,
+    "expanded_matches_only": "A different Run93 summary is referenced by Run95 and Run97 requests. Run93 is excluded and remains unchanged. No Run145 or Run146 summary references were found in any of the 258 complete reviewed documents.",
+    "universal_absence_claimed": false,
+    "future_or_historical_replay": "Restore the entire original summary to its original path before running a reader that requires it. Never replace a real input with a digest or a shortened summary."
+  },
+  "accounting": {
+    "gross_topic_bytes_retired": 131387,
+    "new_recovery_source_bytes": 15410,
+    "new_recovery_note_bytes": 9709,
+    "net_topic_bytes_saved_before_root_navigation_and_actual_receipt": 106268,
+    "previous_capacity_packages_counted": 0,
+    "existing_delivery_catalog_savings_counted": 0
+  },
+  "protected_unchanged": [
+    "All six complete original Run145/Run146 public notes and both complete original requests",
+    "All original scientific source/parameter files and raw outputs",
+    "Existing current Run145/Run146 complete-delivery representations",
+    "Run93 actual historical input summary",
+    "Three retention65 true recovery volumes",
+    "36,37,43,46,48,49,oldR48,RET63,RET75",
+    "Active Run156 all source/parameter/note files and 256/12/21 budgets",
+    "Prepared154/155/157 complete originals and inputs",
+    "All other scientific and mathematical text and arrays; H/open/log/INDEX"
+  ],
+  "operation": "Root exclusively applies retire_reproducible_outputs using ordinary public CLI git. Delete exactly the two qualified derived summaries only after actual complete recovery verification; add the two complete small files and actual receipt. This agent created detached text blobs only; refs/main/QUEUE remain root-owned."
+}
