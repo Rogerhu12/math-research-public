@@ -108,7 +108,7 @@ function validate(field){
 function make(field){
   validate(field);
   const n=field.spans,m=field.modes,d=field.time_degree,na=2*m+1;
-  const coefficients=field.coefficients.map(I.real),time=legendrePowers(d);
+  const coefficients=Array.from(field.coefficients,I.real),time=legendrePowers(d);
   const radial=Array.from({length:3},(_,order)=>
       Array.from({length:6},(_,k)=>cardinalPiece(k,order)));
   const get=(l,r,a,c)=>coefficients[(((l*n+r)*na+a)*3+c)];
