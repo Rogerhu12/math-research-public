@@ -1,0 +1,167 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-night.md",
+  "conclusions": [
+    {
+      "key": "r938-two-nonconvex-caps-and-two-true-markings-of-the-thick-oval",
+      "message": "Construct the thick closed changing oval with two genuine material markings and nonconvex caps",
+      "map": {
+        "results/R938-two-nonconvex-caps-and-two-true-material-markings-of-the-thick-changing-oval.md": "e9463e0aebd523a058a505560afbe6cbd1db26e3",
+        "scripts/r938_closed_equal_perimeter_oval_with_two_nonconvex_caps_and_two_material_markings.py": "00f76cf5d94ce8bde66f515471c3b72b8c3c42d6",
+        ".github/workflows/visible-r938-closed-equal-perimeter-oval-with-two-nonconvex-caps.yml": "2a006946ae688bd6b1759ae3dec087e04ba8476c"
+      },
+      "title": "闭椭圆真封帽、全厚与两真实材料标记",
+      "hReplacements": [
+        [
+          "[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028…，46691910519/15515433977；首39η.603095/严材.178354/wholeκ1.514932/球−.816435，32保Jacobi像、16另equatorial。新prep11427223109ns，末print3349285357518非closing待官读；旧H91真2/2/0/6/2和原各q保note，旧final1815120684502+prep7552075016已只读。继续各真实体，不迁两幅。",
+          "[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028、46691910519/15515433977，全q/费用/旧H91分支沿原note保留；首39η.603095/严材.178354/κ1.514932失败，末print3349285357518待closing，H100接真父。"
+        ],
+        [
+          "[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048；37η.557754/wholeκ1.288884/严材.204712，34保像，29样材.321177/严材.184927。prep1072395479、末print3653700038652待closing。H98真4/1官15520710640/264456439714ns，两严材.2318/.2273且g/厚失败；H100接前四真态，旧H89/94全q费保notes。",
+          "[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048，原q/费用与H98各后态保note；37η.557754/严材.204712/κ1.288884，H98两真材.2318/.2273且g/厚失败。H100接前四真态，末print3653700038652待closing。"
+        ]
+      ],
+      "openArchive": {
+        "path": "open-progress-through-the-first-octic-loads-and-the-fourteenth-rolling-map-20261201.md",
+        "title": "Open 原逐条进展：指定厚双模至十四图与初次真八次载荷",
+        "introduction": "以下从 open.md 逐字移存。所有真实原输入、参数、费用、范围受限的结论与未闭任务完整保留。归档仅为容量维护；当前后态仍在 HANDOFF.md / open.md 中接续，不重做已登记结论，也未将旧分支标成完成。",
+        "start": "- [H110指定厚双模]",
+        "end": "- [H116三射线各自初reach]",
+        "replacement": "- [指定厚双模至初次真八次载荷的完整原账](open-progress-through-the-first-octic-loads-and-the-fourteenth-rolling-map-20261201.md)：H110–115、各原B/C/拼接/整转/螺旋/Cubic真实后态和源、原q/g/费用/限定证明及未闭条件逐字保留。以下接各自最新结果，不重做。"
+      },
+      "open": "- [闭椭圆与两真实标记](results/R938-two-nonconvex-caps-and-two-true-material-markings-of-the-thick-changing-oval.md)：严格闭嵌入、同初D<9/4、全时reach>9/40及两幅；两负K帽/同g带可重建。标记1保带全g，标记2保全θθ，完整帽Gram均未合。新公开Actions仅检验真实位置/导数，浮数不替代严证。",
+      "log": "完整解析证明 e9463e0a 与真实脚本00f76cf5/WF2a006946 经 terminal 作者、finite 唯一全文科学审、root完整数学及最终WF核对。正内偏移与两侧rolling ball证全部点对，圆芯竖剪切用完整弦的二阶界保reach>9/40，初D<9/4；带内真实材料点对与全像水平弦分别严格给两幅。两标记均为真实重参数，第一保带g但fillet角长失真，第二每环精确周长却有不可由每环相位消除的混合项。常量/全2jet/闭帽正则不作Taylor替代。公开Actions rings16 angles96、script SHA256/checkout绑定、25min、只短JSON；新科学尚待返。顺便逐字归档open旧条目并压缩HANDOFF中已保原note的两行重复数据。",
+      "index": "- [严格厚闭椭圆与两真实材料标记](results/R938-two-nonconvex-caps-and-two-true-material-markings-of-the-thick-changing-oval.md)：全厚/两幅通过，深帽全g仍开。"
+    },
+    {
+      "key": "r940b1-zero-loss-endpoint-hulls-with-original-metric-cores",
+      "message": "Preserve both exact endpoint bounds when a rigid original-metric region stays inside the returned hulls",
+      "map": {
+        "results/R940B-zero-loss-endpoint-certificates-for-a-connected-rigid-region-inside-the-returned-control-hulls.md": "9a8e3dc227aa4eeaf0940a94a9042f6755c65579"
+      },
+      "title": "B1原g连通芯的端点零损失证与全局面积必要条件",
+      "open": "- [B1端点零损失真芯](results/R940B-zero-loss-endpoint-certificates-for-a-connected-rigid-region-inside-the-returned-control-hulls.md)：修改仅U(.305,1.13)且各端留原控制凸包，则全部真实四阶标签、D上界、两手性材与独像证均保；含h外包预算。原g开芯可造，过渡领全g/全reach仍开；πa²和闭球2πa²给已有管体积必要约束。",
+      "log": "final9a8e独立完整正文及实际rational_sites(4)与全端hull依赖由root核对。真实证点均避U，凸包/外扩上界及原下界证量各自不变；h0引D上加2h0，像损失max he，材料为像/手性下界之max仍守同损失。刚芯不把领等距当结论。面积段明确η为相对operator，g正交三项ε只能推出η≤2ε；闭原S²两份有向投影面积用原flat disk/Stokes，不重证明已有107πD²/75管界。",
+      "index": "- [原g芯的端点零损失与必要面积](results/R940B-zero-loss-endpoint-certificates-for-a-connected-rigid-region-inside-the-returned-control-hulls.md)：旧全两幅证与原材料绑定。"
+    },
+    {
+      "key": "r940b1-connected-original-metric-region-certified-in-both-real-endpoint-hulls",
+      "message": "Certify an attained connected original-metric patch inside both actual endpoint hulls",
+      "map": {
+        "scripts/r940b_octagon_vertices_in_control_tetrahedra_of_the_physical_endpoint_bodies.py": "b4028c9b204a970a792f1a755ee7bca24cde820e",
+        "scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py": "88c6d39d558f5dc44bc28e83d2e2e31842ee1d61",
+        ".github/workflows/visible-r940b-original-metric-connected-rigid-region-inside-the-two-real-endpoint-hulls.yml": "9d0d62008c21513a29fa6f55ec08c7640f7b2b67"
+      },
+      "title": "B1真两个端体凸包内连通原g芯的精确执行",
+      "open": "- [B1两真端凸包内连通原g芯](scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py)：实际两官档/四面体精确重心证，八顶点不混四控制，双端共同attained半径；全环带或真局部开盘含完整过渡六jet，保原四阶幅证。有限Gram/曲率诊断不作全时证明。",
+      "log": "三件map478583e7由terminal唯一全文/关键依赖独审通过，root最终WF/hash及两实际官档复核：15541932464/387437B/02b4cce3…和15543718862/4870B/25cf0b81…。9个真实依赖git blob逐核，core4先在批49实际main发布再运行；两独立有理端阵、真Q、octagon各顶点四面体非负重心。双端半径实际可达并取较小，同一全环带或连通局部盘；所有支持在.306<r<1.13且避原level4见证。两端完整物理二jet/Gram/主率/KD仅有限数值，全部端界/必要面积另严算。50min，科学只公开Actions，待自然新返。",
+      "index": "- [凸包内真实连通原g片执行](scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py)。"
+    },
+    {
+      "key": "r935-six-actual-initial-reach-certificates-above-one-tenth",
+      "message": "Record the six complete ordered-pair initial reach certificates at 0.102 of diameter",
+      "map": {
+        "notes/2026-12-01-r935-initial-reach-exceeds-one-tenth-on-all-three-exact-and-binary-octic-metrics.md": "16cd9dfa81e82743d9a4181e257be58464bf74e0"
+      },
+      "title": "H116三个精确根与三个实际binary初形全点对初厚均过",
+      "hLabel": "H106/H113三真射线",
+      "h": "[H116三射线各初厚](notes/2026-12-01-r935-initial-reach-exceeds-one-tenth-on-all-three-exact-and-binary-octic-metrics.md) 46756582975/15546561456，6/6全对cover给reach≥.102D，335/335/373胞且无余项；3真根/3实际binary各自，不迁H109。H113十八真载各独立g：宏.37/.75严材>.3D但g/厚失败，小负根.003η4.27017e−6且材小；H118固定载三Gram加密待真返。原octic余逆/H114第五work仍开，H100/H101自然续。",
+      "open": "- [H116六个真实初厚严证](notes/2026-12-01-r935-initial-reach-exceeds-one-tenth-on-all-three-exact-and-binary-octic-metrics.md)：46756582975/15546561456，独占3608853977ns；3exact根盒+3实际binary均全对cover(.102D上)，335/335/373胞零残。单纬主曲率给各reach/D<.14；严格初余可连续保短段，但尚无宏载全时厚保证。",
+      "log": "root独立核实际job143033669404全部六行DOUBLE_OCTIC_INITIAL_REACH、准确D上下分数、radius=51/500 D上、covered True、remaining0及最终独占3608853977ns；官方上传15546561456/2458B/SHA25695f312cb1489216be3ab1c6b2dd50404c646eede04d0756f23f0d7489f5b331a。run46756582975/head7ad1ddaa6a29a14247fc641649575c1ffa0acb55，静态父15537688429原费1591161247252ns独立保留。相应曲率严格上界在.102与.14之间；全对证明包含同极/反极及对角极限。C²连续性仅提供未定长度短段，绝不迁给H113宏载。正文16cd已全文核，未重跑科学。",
+      "index": "- [六个实际初形reach≥.102D](notes/2026-12-01-r935-initial-reach-exceeds-one-tenth-on-all-three-exact-and-binary-octic-metrics.md)：严证初厚，宏全时仍开。"
+    },
+    {
+      "key": "r938-two-full-period-isometric-positive-curvature-collars",
+      "message": "Extend the exact initial metric into two genuine periodic nonflat collars",
+      "map": {
+        "results/R938-two-true-isometric-collars-on-the-changing-closed-oval-sphere.md": "250bc5a6dd7222c5814101a834670e606fce6232"
+      },
+      "title": "闭椭圆两侧真正正宽同g正K领",
+      "open": "- [两真实正K同g领](results/R938-two-true-isometric-collars-on-the-changing-closed-oval-sphere.md)：周期Gauss–Codazzi CK以L=k_s>0非特征续出一共同正宽，完整frame闭period并与带匹配2jet。物理法向五阶系数随ρ_s；C²小拼接保两幅/全reach>9/40。深帽和截断区全Gram仍开，宽尚未量化。",
+      "log": "ec496正文root唯一全文独审，代数Gauss/Codazzi、真实初周期frame及u方程兼容、共同解析u/s邻域、初面唯一性、两缝2jet、五阶真法向项逐核。C²全对稳定分对角/分离两类，严格reach余与带中两幅点对保留；两负K芯改高度，不能误用刚芯刚性。查Driver作者原讲义§4.2 theorem4.10是p56，最终blob250bc5a仅订引用页码，公式/科学不变。CK只在解析首ramp，未宣称全帽续接或任何机器容差。",
+      "index": "- [全周期真实同g双领](results/R938-two-true-isometric-collars-on-the-changing-closed-oval-sphere.md)：正宽正K，完整深帽待续。"
+    },
+    {
+      "key": "r938-area-loss-and-confinement-exclude-all-thick-cap-replacements-with-fixed-fillets",
+      "message": "Exclude all thick metric repairs retaining the complete old terminal fillets",
+      "map": {
+        "results/R938-total-area-of-the-closed-oval-and-why-a-thick-replacement-cap-must-leave-its-old-footprint.md": "1e2529f95471fb3529a6e510b3483359f861cda1"
+      },
+      "title": "闭椭圆整面积缺口与固定完整fillet的真帽排除",
+      "open": "- [旧整fillet固定的全部厚帽排除](results/R938-total-area-of-the-closed-oval-and-why-a-thick-replacement-cap-must-leave-its-old-footprint.md)：全标记面积隙使初g相对operator误差>1/5、任共同g>1/9。正常两球+首次投影过rim会撞真边界，任何厚嵌入帽自动困旧足印；管体积不够原面积。须真的改fillet/rim，未排新CK或新面积层。",
+      "log": "final1e252 root完整正文独审含新增拓扑末节，原解析Minkowski/Steiner面积差精确2πs²[(1−r)²−bc²]，带/整fillet面积守恒，双芯图额外面积同常数。cap同边切面，两球小支与normal tube给面积上界；真实内领投影朝内，内点首次过投影rim必须与非同标签边界同点，故embedding否定，去掉了原足印假设。量化>.1物理水平外移仅为固定fillet坐标中必要条件，与困闭矛盾，明确不是δmat。保留完整旧fillet这项限制，不能扩成普遍闭柔性排除。",
+      "index": "- [完整旧fillet固定的面积/困闭排除](results/R938-total-area-of-the-closed-oval-and-why-a-thick-replacement-cap-must-leave-its-old-footprint.md)。"
+    },
+    {
+      "key": "r938-convex-replacement-rigidity-for-two-independently-rigid-nonconvex-cores",
+      "message": "Prove rigidity when both nonconvex cap pieces retain their rigid shapes",
+      "map": {
+        "results/R938-convex-replacement-rigidity-when-all-nonconvex-cap-pieces-move-rigidly.md": "a77b6c0781c7f66afa3e0cb043b1d5ad966a7817"
+      },
+      "title": "两个负K芯各自刚动仍只能整体刚动",
+      "open": "- [双非凸芯刚体形状的凸替代刚性](results/R938-convex-replacement-rigidity-when-all-nonconvex-cap-pieces-move-rigidly.md)：同原g闭C²族若两芯各保持原标记形状，则换平盘成非负曲率闭浸入，凸性+Pogorelov使全族刚。此径向芯无标号盘等距均为O2环境运动，故两芯真形至少一处必须改变；不授近似1e−6隙。",
+      "log": "root原稿ca64cb由fixed唯一独立全文审通过，finala77b加入两项精确细节：C² metric仅C¹用connection分布Gauss+平滑极限证同K；径向盘到边界距离确定r，圈φ=±φ+c(r)由零混合项得常c，所有自等距环境实现。原映射逐标记R_j可由四非共面点连续确定；替代闭浸入的embedded/convex不是暗假设，Ghomi–Xiong Prop7.1 A空提供C²闭凸性，再Ghomi–Spruck所述Pogorelov完整材料刚性含flat。Q⁻¹R_j固定平盘只有id或平反，连续proper分支排反。root已核作者primary与最终新增段；一般盘只标记刚性，此真实径向盘才无标号强化。",
+      "index": "- [两非凸芯保形的凸替代刚性](results/R938-convex-replacement-rigidity-when-all-nonconvex-cap-pieces-move-rigidly.md)：真实核心须有形变。"
+    },
+    {
+      "key": "r938-the-original-area-form-on-the-entire-thick-changing-oval",
+      "message": "Restore the original area form on the whole closed sphere while retaining both exact-metric collars",
+      "map": {
+        "results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md": "c70747d3aa5abea87e429399344e692de506f50b"
+      },
+      "title": "同原初闭椭圆全时逐点原面积元与两真同g带",
+      "hReplacements": [
+        [
+          "## 持续工作",
+          "## 新闭椭圆输入\n\n[全闭原面积元](results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md) 同原F0、全时reach>9/40>.1D/两幅；带和两个正K领真正同g，深帽真实变形且相对面积流保全dA。剩余Gram谱Λ,1/Λ，各向异性尚未消；固定旧fillet或两芯仅刚动均已排。\n\n## 持续工作"
+        ]
+      ],
+      "open": "- [全闭原面积元且两领同g](results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md)：同原F0真实近竖层加长、两非全等负K芯各自等面积；总帽面积调平后显式相对散度流使全M逐点dA_s=dA0，带/双正K领原g精确保。全时reach>9/40与两幅保；剩Λ/Λ⁻¹，trace余未达ε²/(1+ε)。",
+      "log": "terminal完整构造c707由finite唯一全文及e946/CK定义依赖审通过，root最终命题/余项/路径核。全(s,a)真实曲率/两侧球正余、平肩完整拼接、原F0不动；近竖层a用正面积导与双侧括区唯一解，末a>6/25非重标记。负K径向图缩支且高度调实际等面积，以支撑曲率集合半径证非全等。两帽总面积与core各自守恒后，annulus余密度零均值，P_u+Q_l=−m_s流紧支保保护带/CK内领；所需C²流三阶由ramp/五阶拼接确认。全图reach与两幅见证不变。面积只给det=1，仍需消trace余，不把二维等面积冒充等距。",
+      "index": "- [原初全闭面积形式与双等距领](results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md)：各向异性为仍未解实体任务。"
+    },
+    {
+      "key": "r935-two-secondary-resonances-suffice-for-a-sixth-order-mixed-jet",
+      "message": "Derive the signed secondary residues and a pole-free fifth-work zero criterion",
+      "map": {
+        "results/R935-two-secondary-angular-crossings-force-a-sixth-order-mixed-bending.md": "0acc19d782ed29d52158778b4e4d59fa7a88809b"
+      },
+      "title": "H119两次模异侧过零给真六阶jet的条件定理",
+      "open": "- [两次模cubic非零的六阶充分条件](results/R935-two-secondary-angular-crossings-force-a-sixth-order-mixed-bending.md)：四模seed上两实际pairing非零时，次模pole余项−3c_L(j²−1)a_j²同号，保3/13取λ_k=tε、λ_l=−(1−t)ε，开段无pole且端异号，真第五work零后W5/W6存在。严格条件式，不是已找完整六阶输入。",
+      "log": "root唯一全文数学核：circular三strain消元与u³转换，真cofactor投影统一(j²−1)/j系数，三阶核留数−j a_jF_j，S2里3DC所生work留数平方同号；极端正则matching给空间导与integral有界余。H110四谱微分独立保3/13、mixed quartic非退化续原实根；ε开段两次模均非零及其余有限gap保留，无跨pole伪IVT。principal反射给angular work零，再两非零Hessian补第五，其余偶阶可逆接W6。必须真实四核和同一ray两非零a，不把普通浮数大inverse当证。",
+      "index": "- [双次级核的无pole六阶充分条件](results/R935-two-secondary-angular-crossings-force-a-sixth-order-mixed-bending.md)。"
+    },
+    {
+      "key": "r935-four-exact-modes-on-a-thick-meridian-with-three-simple-mixed-rays",
+      "message": "Construct thick four-mode analytic seeds retaining all three simple mixed quartic rays",
+      "map": {
+        "results/R935-four-prescribed-regular-modes-on-a-thick-meridian-retaining-three-simple-mixed-rays.md": "91ac9679d459d39de36972a7a09a1fd6056b1325"
+      },
+      "title": "H119真四核厚解析母线并保三简单混合射线",
+      "open": "- [四真核与三simple ray的厚输入](results/R935-four-prescribed-regular-modes-on-a-thick-meridian-retaining-three-simple-mixed-rays.md)：中央3/13加远离15/17两井，四Miranda真同核且去≤88其余有限角；加权border/parametrix给W1/W2和七quartic系数收敛。三原真实affine输入各保reach>.1D；两次模cubic pairings非零仍欠，未获全六阶或宏等距。",
+      "log": "root唯一全文独审91ac：central先保3/13去额外有限核且用H116自身.102D，远井目标15/17各去非目标共振，四个count/Miranda面严格gap。加权共轭resolvent用0<a<j，primary中央紧支border，分割导误O(T⁻¹)与势差o(1)给uniform逆；a=5/2控制W1，a=3/2<2控二阶全部12偶谐，0频常极值仅导不入work，七系数dominated极限。真polegraph Hess<7/2，affine乘<11/10<4给cap radius1/4；中央C²、远近分离/全normal一致保原初厚，D<11/5。证明是存在性非数算，最后a15/a17仍额外非零条件，与有限Chebyshev搜索无混同。",
+      "index": "- [真实厚四模且三非退化射线](results/R935-four-prescribed-regular-modes-on-a-thick-meridian-retaining-three-simple-mixed-rays.md)：剩真实次模cubic非零。"
+    },
+    {
+      "key": "r935-nine-four-mode-candidates-with-their-actual-quartic-and-cubic-pairings",
+      "message": "Search four-mode meridians and recompute the real quartic and secondary stresses on three refined grids",
+      "map": {
+        "scripts/r935_four_even_height_spectral_coordinates_near_the_double_octic.py": "e4d2faa5075a2aa32848796ced911d48422e7809",
+        "scripts/r935_recompute_the_quartic_and_two_secondary_works_on_four_mode_meridians.py": "d80118a161bc5a9b21b97e8ae239335dccfb248e",
+        "scripts/r935_find_and_measure_secondary_angular_crossings_on_real_analytic_meridians.py": "46527b993f4a7ad414216b98c3b59f2f670a6fed",
+        "computations/run-r935-two-extra-odd-crossings-with-their-actual-quartic-and-cubic-projections.json": "cdeea9c7a378dd602ac83ff28619736313de6a13",
+        ".github/workflows/visible-r935-two-extra-odd-crossings-with-their-actual-quartic-and-cubic-projections.yml": "16b553b7d77a2c2ba93f2dff87da036c632ecd41",
+        "results/R935-searching-for-two-secondary-cubic-couplings-on-the-same-four-mode-meridian.md": "caafe1f76dd4402b643e6f6d56511bc1538d4c2a"
+      },
+      "title": "H119九个四模候选与自身全quartic/cubic配对实算",
+      "open": "- [九四模候选真重算](results/R935-searching-for-two-secondary-cubic-couplings-on-the-same-four-mode-meridian.md)：H106真三root输入，9维正解析profile，四固定Sturm序号HF Newton，576/6→1152/6.5→2304/7各重新修g与12+0真quadratic/七quartic/所有ray双符号cubic；失败全保，浮数候选不当四核/六阶严证。",
+      "log": "六件2b0eaeb由finite唯一完整科学源+关键依赖审通过，root最终cfg/WF/静态官档与3件源hash核。官方15537688429/199890B/7e4c4050…/45d6e0f…，恢复3严格真异号框。Neumann半格首q末3q、固定Sturmordinal、HF−<y²,δ(V''/V)>，两循环基导含±2，12正偶+0、本征归一/三次J分部取消2z与cofactor归一均审；两Euler列拼quartic/root5与±q重算，普通float保留失败。group0新三层未改profile校准全半线/角应力，非重跑旧静态。3jobs×350min、所有source/pin/上传路径真实；新结果待官返，不能先称两couplings非零。",
+      "index": "- [自身四谱/七quartic/次模pairing数值入口](results/R935-searching-for-two-secondary-cubic-couplings-on-the-same-four-mode-meridian.md)。"
+    }
+  ]
+}
