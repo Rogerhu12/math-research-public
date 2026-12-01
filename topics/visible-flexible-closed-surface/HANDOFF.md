@@ -68,6 +68,6 @@ strong已完成46618879034：真实240/240/1024/13长翼双独网.29299/.31329pp
 
 本次恢复全部实际HEAD沿[拉取录](notes/2026-12-01-3f95-host-return-1106-pulls.md)。
 
-最新规则核对：2026-12-01 13:25 UTC，公开完整直接解runner实际公pull/rebase 4c0f2dd4e277a5cbfaf7878311b9bfc75511738b；私成功pull 37762f9363ba47dbd74390e6dd745b355c320621。三README无差异，本题QUEUE仍本会话进行中；run46629827745。
+最新规则核对：2026-12-01 13:27 UTC，公开完整直接解runner实际公pull/rebase 15748d2bdf6fc9a85d8460daf3ad7f6322998d37；私成功pull 9bcc48ede3c08c7bb2ed98616099795e93b7c03c。三README无差异，本题QUEUE仍本会话进行中；run46611757754。
 
-已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7；04:52全文变更沿快照。至少每小时真双pull，下一≤14:15 UTC；每pull只读差异立刻照做，HEAD入H。非FF普通pull --rebase循环推成、不force；独有index、PAT仅临时CLI、新agent根§16。H<10KB/md<100KB/topic<200MB；禁止生成数组/整证/网入Git/Release/Actions artifacts/cache，标准ubuntu≤6h/账号并发≤20。时长、环境或子题完成都不收尾。
+已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7；04:52全文变更沿快照。至少每小时真双pull，下一≤14:17 UTC；每pull只读差异立刻照做，HEAD入H。非FF普通pull --rebase循环推成、不force；独有index、PAT仅临时CLI、新agent根§16。H<10KB/md<100KB/topic<200MB；禁止生成数组/整证/网入Git/Release/Actions artifacts/cache，标准ubuntu≤6h/账号并发≤20。时长、环境或子题完成都不收尾。
