@@ -13,9 +13,14 @@
       "sha256": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77"
     },
     "cartesian-cap-basis.npz": {
-      "sha256": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      "sha256": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e",
+      "run": 46635492522,
+      "artifact": 15480168552,
+      "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
   "metric_relative_bound_source_R153": 5.590867e-07,
-  "source_is_finite_numeric_geometry": true
+  "source_is_finite_numeric_geometry": true,
+  "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
+  "first_mechanics_run": 46709564962
 }

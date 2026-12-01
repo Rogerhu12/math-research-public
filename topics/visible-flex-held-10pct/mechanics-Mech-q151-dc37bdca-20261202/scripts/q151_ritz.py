@@ -174,7 +174,7 @@ class Ritz:
         self.a,self.b,_,jac=forms(self.yN)
         a,b,c=self.a;det=jac**2
         self.ai=(c/det,-b/det,a/det);self.detai=1/det
-        self.weights=jac*grid.w[:,None]*2*np.pi/grid.nt
+        self.weights=jac*grid.w[:,None]*getattr(grid,'uw',2*np.pi/grid.nt)
         self.Cm=E*T/(2*(1-NU**2));self.Cb=E*T**3/(24*(1-NU**2))
         self.cache=cache;self.K=K;self.M=M
         self._last=None
@@ -214,9 +214,14 @@ class Ritz:
             disc=np.sqrt(np.maximum(.25*tr**2-self.detai*(a*c-b*b),0))
             return float(np.min(.5*tr-disc)),float(np.max(.5*tr+disc))
         z1=eigs(tuple(e+T*k/2 for e,k in zip(eps,kap)));z2=eigs(tuple(e-T*k/2 for e,k in zip(eps,kap)))
-        ie=np.argsort(abs(self.g.d-HALF))[:2]
+        ie=np.argsort(abs(self.g.d-HALF))[:getattr(self.g,'eqRepresentative',2)]
         rad=np.linalg.norm(y[0,ie,:,:2],axis=-1)
-        harmonic=2*np.mean(rad*np.exp(-2j*self.g.u))
+        if hasattr(self.g,'uw'):
+            # In a mirror-reduced quadrant the sin(2u) moment cancels under reflection.
+            phase=np.cos(2*self.g.u) if self.g.u[-1]<=np.pi/2+1.e-12 else np.exp(-2j*self.g.u)
+            harmonic=np.mean(np.sum(rad*phase*self.g.uw,axis=1))/np.pi
+        else:
+            harmonic=2*np.mean(rad*np.exp(-2j*self.g.u))
         return dict(U=float(um+ub),Um=float(um),Ub=float(ub),gradInf=float(abs(grad).max()),
                     phaseDeg=float(np.rad2deg(x[0])),lobeScale=float(1+x[1]),
                     equatorR2=float(abs(harmonic)),equatorR2AngleDeg=float(-np.angle(harmonic,deg=True)/2),
@@ -233,7 +238,7 @@ class Ritz:
             H[:,i]=(self.value(a)[1][ind]-self.value(b)[1][ind])/(2*h)
         return (H+H.T)/2
 
-    def conditioner(self,lock=False,symmetric=False,phase_symmetry=False):
+    def conditioner(self,lock=False,symmetric=False,phase_symmetry=False,a90=False):
         ind=np.arange(self.size)
         if lock:ind=ind[ind!=0]
         if self.held=='free':ind=ind[~np.isin(ind,[2,3,4])]
@@ -251,7 +256,19 @@ class Ritz:
                             allowed=((phase_symmetry or sine==(c==1)) and m%2==1 and j%2==0)
                         if allowed:keep.append(2+(h*self.K+j)*3+c)
             ind=ind[np.isin(ind,keep)]
-        key=f'H7s{int(symmetric)}p{int(phase_symmetry)}_{self.g.nr}_{self.g.nt}_{self.g.width:.6f}_{self.K}_{self.M}_{self.held}_{self.natural}_{int(lock)}_{self.preload}.npz'
+        if a90:
+            # All in-plane mirror-even modes (both meridian parities permit a
+            # one-pad fixture), free phase, and every low-m=1/2 Cartesian
+            # component up to meridian index 7 for independent perturbation.
+            keep=[0,1]+list(range(2+self.basis.size,self.size))
+            for h,m in enumerate(self.basis.m):
+                sine=h>0 and h%2==0
+                for j in range(self.K):
+                    for c in range(3):
+                        mirror=(c==2 and m%2==0 and not sine) or (c<2 and m%2==1 and sine==(c==1))
+                        if mirror or (m in (1,2) and j<8):keep.append(2+(h*self.K+j)*3+c)
+            ind=ind[np.isin(ind,keep)]
+        key=f'H7n{self.size}a{int(a90)}s{int(symmetric)}p{int(phase_symmetry)}_{self.g.nr}_{self.g.nt}_{self.g.width:.6f}_{self.K}_{self.M}_{self.held}_{self.natural}_{int(lock)}_{self.preload}.npz'
         path=Path(self.cache)/key if self.cache else None
         if path and path.exists():
             with np.load(path) as saved:H=saved['H']

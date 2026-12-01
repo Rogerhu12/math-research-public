@@ -1,0 +1,331 @@
+{
+  "method": "All material/shifted angle pairs on each ring, followed by a deterministic local 3D search. Sampled numerical evidence, no interval extremum proof.",
+  "height_mm": 150.0,
+  "wall_mm": 0.6,
+  "E_MPa": 1300.0,
+  "nu": 0.38,
+  "levels": [
+    {
+      "angles_per_half_turn": 72,
+      "radial_stride": 2,
+      "shoulder_radial_stations": 857,
+      "cap_radial_stations": 194,
+      "cap_sampled_peak_strain": 0.0007773952924483779,
+      "cap_sampled_peak_vm_MPa": 1.2460578102754345,
+      "strain": {
+        "grid_peak": 0.00955696390131212,
+        "polished_peak": 0.009568992164870657,
+        "s_model": 0.2856441784742544,
+        "u_rad": 1.6411133701430936,
+        "shifted_angle_rad": 0.21565456605971206,
+        "alpha_deg": 81.67277334374344,
+        "nearest_native_knot": 105,
+        "at_knot": true,
+        "reference_xyz_mm": [
+          -4.576016037723645,
+          57.62135004804017,
+          15.850737138808867
+        ],
+        "current_xyz_mm": [
+          -3.4810375816704324,
+          71.49739146052397,
+          17.071610202204003
+        ],
+        "both_faces_principal": [
+          [
+            0.0027867642386896867,
+            0.009568992163954085
+          ],
+          [
+            -0.009568992164870657,
+            -0.0027867642379042976
+          ]
+        ],
+        "both_faces_vm_MPa": [
+          14.085850252125619,
+          14.085850252797515
+        ],
+        "reflected_alpha_deg": 98.32722665625656,
+        "reflected_peak_difference": 0.0,
+        "radial_and_angle_one_sided_slopes": [
+          {
+            "coordinate": "s",
+            "step": 2e-07,
+            "left": 0.011246939560227709,
+            "right": -0.19270406242076488
+          },
+          {
+            "coordinate": "u",
+            "step": 2e-06,
+            "left": 1.5633327965502986e-08,
+            "right": -1.8452253613965297e-08
+          },
+          {
+            "coordinate": "v",
+            "step": 2e-06,
+            "left": 3.472309245688976e-08,
+            "right": -3.4632886836138965e-08
+          }
+        ],
+        "top_simplex_success": true,
+        "successful_simplexes": 3,
+        "seed_count": 10
+      },
+      "vm": {
+        "grid_peak": 15.356479405627733,
+        "polished_peak": 15.357178702760082,
+        "s_model": 0.032389921237038204,
+        "u_rad": 6.078146953828968e-08,
+        "shifted_angle_rad": 1.5707968587004193,
+        "alpha_deg": 89.99997300658013,
+        "nearest_native_knot": 22,
+        "at_knot": false,
+        "reference_xyz_mm": [
+          70.17199854737332,
+          3.701704304820465e-06,
+          1.9718634458815174
+        ],
+        "current_xyz_mm": [
+          51.82376546322873,
+          7.97861111278401e-06,
+          1.9715052511194722
+        ],
+        "both_faces_principal": [
+          [
+            -0.008616529037456194,
+            -0.005875758422588977
+          ],
+          [
+            0.005875758423643136,
+            0.008616531026407331
+          ]
+        ],
+        "both_faces_vm_MPa": [
+          15.35717640256951,
+          15.357178702760082
+        ],
+        "reflected_alpha_deg": 90.00002699341987,
+        "reflected_peak_difference": 0.0,
+        "radial_and_angle_one_sided_slopes": [
+          {
+            "coordinate": "s",
+            "step": 2e-07,
+            "left": 0.000453743709272203,
+            "right": -0.0007044587135851543
+          },
+          {
+            "coordinate": "u",
+            "step": 2e-06,
+            "left": 0.00019729995415218582,
+            "right": -0.0002226707707109199
+          },
+          {
+            "coordinate": "v",
+            "step": 2e-06,
+            "left": 2.800426557314495e-06,
+            "right": -1.4710899165493174e-05
+          }
+        ],
+        "top_simplex_success": true,
+        "successful_simplexes": 10,
+        "seed_count": 10
+      }
+    },
+    {
+      "angles_per_half_turn": 112,
+      "radial_stride": 1,
+      "shoulder_radial_stations": 1711,
+      "cap_radial_stations": 194,
+      "cap_sampled_peak_strain": 0.000777439138549138,
+      "cap_sampled_peak_vm_MPa": 1.2460578102754345,
+      "strain": {
+        "grid_peak": 0.009566319923946128,
+        "polished_peak": 0.009568992164879376,
+        "s_model": 0.2856441784742544,
+        "u_rad": 2.9259381085128897,
+        "shifted_angle_rad": 1.5004793243153693,
+        "alpha_deg": 81.67277220436752,
+        "nearest_native_knot": 105,
+        "at_knot": true,
+        "reference_xyz_mm": [
+          -70.23945446220412,
+          13.799045954531593,
+          17.071610219692857
+        ],
+        "current_xyz_mm": [
+          -56.35112509416257,
+          12.872862795366492,
+          15.850737133920115
+        ],
+        "both_faces_principal": [
+          [
+            -0.009568992163962984,
+            -0.0027867644754473184
+          ],
+          [
+            0.0027867644746627208,
+            0.009568992164879376
+          ]
+        ],
+        "both_faces_vm_MPa": [
+          14.085850404526768,
+          14.085850405198938
+        ],
+        "reflected_alpha_deg": 98.32722779563248,
+        "reflected_peak_difference": 0.0,
+        "radial_and_angle_one_sided_slopes": [
+          {
+            "coordinate": "s",
+            "step": 2e-07,
+            "left": 0.01124693852806724,
+            "right": -0.19270404782306683
+          },
+          {
+            "coordinate": "u",
+            "step": 2e-06,
+            "left": 3.3976294000481744e-08,
+            "right": -3.532937831174365e-08
+          },
+          {
+            "coordinate": "v",
+            "step": 2e-06,
+            "left": 1.7768772564430435e-08,
+            "right": -1.621792977690717e-08
+          }
+        ],
+        "top_simplex_success": true,
+        "successful_simplexes": 5,
+        "seed_count": 10
+      },
+      "vm": {
+        "grid_peak": 15.356479405627733,
+        "polished_peak": 15.357178702760788,
+        "s_model": 0.032389925061363026,
+        "u_rad": 3.1415925220543257,
+        "shifted_angle_rad": 1.5707958509156388,
+        "alpha_deg": 90.0000197294459,
+        "nearest_native_knot": 22,
+        "at_knot": false,
+        "reference_xyz_mm": [
+          -70.17199855132633,
+          8.010754109329662e-06,
+          1.97186367867543
+        ],
+        "current_xyz_mm": [
+          -51.82376547390255,
+          1.1136738202043713e-05,
+          1.9715054837020984
+        ],
+        "both_faces_principal": [
+          [
+            -0.00861652904118265,
+            -0.005875758417926112
+          ],
+          [
+            0.005875758418980274,
+            0.00861653103011256
+          ]
+        ],
+        "both_faces_vm_MPa": [
+          15.357176402594755,
+          15.357178702760788
+        ],
+        "reflected_alpha_deg": 89.9999802705541,
+        "reflected_peak_difference": 0.0,
+        "radial_and_angle_one_sided_slopes": [
+          {
+            "coordinate": "s",
+            "step": 2e-07,
+            "left": 0.0004312106227644108,
+            "right": -0.0007276046432025396
+          },
+          {
+            "coordinate": "u",
+            "step": 2e-06,
+            "left": 0.00024409541055092632,
+            "right": -0.00018951684666035362
+          },
+          {
+            "coordinate": "v",
+            "step": 2e-06,
+            "left": 1.5345058557159064e-05,
+            "right": -4.1309178300252825e-06
+          }
+        ],
+        "top_simplex_success": true,
+        "successful_simplexes": 10,
+        "seed_count": 10
+      }
+    }
+  ],
+  "polished_fine_minus_coarse": {
+    "strain": 8.718720190259432e-15,
+    "vm": 7.052136652418994e-13
+  },
+  "packing": [
+    {
+      "n_angle": 48,
+      "native_gauss_order": 1,
+      "enclosed_model_volume": 9.000034744258338,
+      "heights_mm": [
+        150.0,
+        300.0,
+        500.0
+      ],
+      "enclosed_liters": [
+        2.03087227640572,
+        16.24697821124576,
+        75.21749171873039
+      ],
+      "sampled_upright_extent_mm": [
+        [
+          152.78429333235562,
+          140.79984128135504,
+          150.0
+        ],
+        [
+          305.56858666471123,
+          281.5996825627101,
+          300.0
+        ],
+        [
+          509.2809777745187,
+          469.3328042711835,
+          500.0
+        ]
+      ]
+    },
+    {
+      "n_angle": 80,
+      "native_gauss_order": 2,
+      "enclosed_model_volume": 8.999972190941197,
+      "heights_mm": [
+        150.0,
+        300.0,
+        500.0
+      ],
+      "enclosed_liters": [
+        2.0308581611493697,
+        16.246865289194957,
+        75.21696893145814
+      ],
+      "sampled_upright_extent_mm": [
+        [
+          152.7846394381633,
+          140.79967945000388,
+          150.0
+        ],
+        [
+          305.5692788763266,
+          281.59935890000776,
+          300.0
+        ],
+        [
+          509.28213146054435,
+          469.33226483334624,
+          500.0
+        ]
+      ]
+    }
+  ]
+}

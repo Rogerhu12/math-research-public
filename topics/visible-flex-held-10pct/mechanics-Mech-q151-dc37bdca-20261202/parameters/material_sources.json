@@ -111,6 +111,20 @@
       "source": "Form Now, Nylon 12 SLS, DFM at a Glance",
       "url": "https://now.formlabs.com/resources/nylon-12-sls",
       "service_wall_min_mm": 0.8
+    },
+    {
+      "source": "Formlabs Fuse series technical specifications, Build Volume",
+      "url": "https://formlabs.com/global/3d-printers/fuse-1/tech-specs/",
+      "fuse_1_and_1_plus_xyz_mm": [
+        165,
+        165,
+        300
+      ],
+      "fuse_x1_xyz_mm": [
+        330,
+        330,
+        565
+      ]
     }
   ],
   "imperfection_buckling": {

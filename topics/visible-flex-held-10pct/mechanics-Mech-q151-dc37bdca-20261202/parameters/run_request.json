@@ -1,1 +1,7 @@
-{"revision": 1, "purpose": "first native quadrature and nonlinear release convergence matrix"}
+{
+  "revision": 1,
+  "purpose": "first native quadrature and nonlinear release convergence matrix",
+  "stage": "nonlinear_refinement",
+  "reason": "Exact archived cap basis; enriched Ritz clamping and release convergence; reject low-order apparent minima.",
+  "first_run": 46709564962
+}

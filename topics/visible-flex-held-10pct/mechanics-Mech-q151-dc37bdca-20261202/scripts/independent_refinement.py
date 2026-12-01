@@ -140,6 +140,29 @@ def run(geometry, n_angle, stride):
     return result
 
 
+def packing_screen(geometry, n_angle, order):
+    """Enclosed air+shell volume screens fit in a convex printer chamber."""
+    from phase_mechanics import quadrature
+    u = np.arange(n_angle)*2*np.pi/n_angle
+    volume = 0.
+    xy_min, xy_max = np.full(2, np.inf), np.full(2, -np.inf)
+    for chart in ('shoulder','cap'):
+        q, w = quadrature(geometry, chart, order)
+        for start in range(0, len(q), 24):
+            jets = geometry.jets(chart, q[start:start+24], u)
+            _, _, jac, normals = forms(jets)
+            support = np.sum(jets[0]*normals, axis=-1)
+            volume += 2*np.sum(w[start:start+24,None]*(2*np.pi/n_angle)*jac*support)/3
+            xy_min = np.minimum(xy_min, np.min(jets[0][...,:2], axis=(0,1)))
+            xy_max = np.maximum(xy_max, np.max(jets[0][...,:2], axis=(0,1)))
+    heights = np.array([150.,300.,500.])
+    scale = heights/geometry.height
+    spans = np.r_[xy_max-xy_min, geometry.height]
+    return dict(n_angle=n_angle, native_gauss_order=order, enclosed_model_volume=volume,
+                heights_mm=heights.tolist(), enclosed_liters=(volume*scale**3*1e-6).tolist(),
+                sampled_upright_extent_mm=(scale[:,None]*spans).tolist())
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--cache', type=Path, required=True)
@@ -153,6 +176,7 @@ def main():
                               vm_MPa=levels[-1]['vm']['polished_peak'])), flush=True)
     result = dict(method='All material/shifted angle pairs on each ring, followed by a deterministic local 3D search. Sampled numerical evidence, no interval extremum proof.',
                   height_mm=150.0, wall_mm=.6, E_MPa=1300., nu=.38, levels=levels)
+    result['packing'] = [packing_screen(geometry, n, order) for n, order in [(48,1),(80,2)]]
     result['polished_fine_minus_coarse']={k: levels[1][k]['polished_peak']-levels[0][k]['polished_peak']
                                          for k in ('strain','vm')}
     args.out.parent.mkdir(parents=True, exist_ok=True)

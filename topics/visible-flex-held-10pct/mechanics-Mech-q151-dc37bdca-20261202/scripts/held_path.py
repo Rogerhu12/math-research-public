@@ -14,9 +14,9 @@ from release_driver import LEVELS
 
 
 class HeldPath:
-    def __init__(self,s,phase_symmetry=False):
-        self.s=s
-        ie=np.argsort(abs(s.g.d-HALF))[:2]
+    def __init__(self,s,phase_symmetry=False,fix_amplitude=False):
+        self.s=s;self.fix_amplitude=fix_amplitude
+        ie=np.argsort(abs(s.g.d-HALF))[:getattr(s.g,'eqRepresentative',2)]
         self.ie=ie
         u=s.g.u
         self.er=np.stack([np.cos(u),np.sin(u),np.zeros_like(u)],axis=-1)
@@ -49,27 +49,36 @@ class HeldPath:
         orient=np.column_stack((cosProjected/cosNorm,null_space(cosProjected[None,:])))
         admissible=admissible@orient
         initialCos=co+ro@x
+        if self.fix_amplitude:
+            target,_=self.observable(0.,np.cos)
+            x[ind]+=admissible[:,0]*((target-initialCos)/cosNorm)
+            initialCos=target
         if initialCos<0:
             x[ind]-=admissible[:,0]*(initialCos/cosNorm)
             initialCos=0.
-        bounds=[(-initialCos/cosNorm,None)]+[(None,None)]*(admissible.shape[1]-1)
+        if self.fix_amplitude:
+            admissible=admissible[:,1:]
+            bounds=None
+        else:
+            bounds=[(-initialCos/cosNorm,None)]+[(None,None)]*(admissible.shape[1]-1)
         final,obs=s.relax(x,(ind,admissible,None),steps,bounds)
         f,g=s.value(final)
         cfinal=co+ro@final
-        active=cfinal<=1e-7
+        active=(not self.fix_amplitude) and cfinal<=1e-7
         projGrad=admissible.T@g[ind]
         if active:projGrad[0]=min(0.,projGrad[0])
-        constraintRows=[row,ro] if active else [row]
+        constraintRows=[row,ro] if active or self.fix_amplitude else [row]
         J=np.stack(constraintRows)[:,ind]@P
         lagrange=-np.linalg.solve(J@J.T,J@(P.T@g[ind]))
         h=1.e-5
         dc=[]
-        for trig in ([np.sin,np.cos] if active else [np.sin]):
+        for trig in ([np.sin,np.cos] if active or self.fix_amplitude else [np.sin]):
             cm,rm=self.observable(a-h,trig);cp,rp=self.observable(a+h,trig)
             dc.append(((cp+rp@final)-(cm+rm@final))/(2*h))
         nominal=float(g[0]);torque=nominal+lagrange@dc
         obs.update(controlRadialCosMm=float(cfinal),controlRadialSinMm=float(c+row@final),
                    zeroAmplitudeActive=bool(active),projectedGradientInf=float(abs(projGrad).max()),
+                   amplitudeReactionN=float(-lagrange[-1]) if self.fix_amplitude else None,
                    observableMultiplierN=float(lagrange[0]),positiveAmplitudeMultiplierN=float(-lagrange[-1]) if active else 0.,
                    nominalAnglePartialNmm=nominal,torqueNmmPerRad=float(torque))
         if hess:
@@ -86,19 +95,23 @@ def main():
     p.add_argument('--level',choices=LEVELS,default='coarse')
     p.add_argument('--width',type=float,default=.05);p.add_argument('--angles',default='0,15,30,45,60,75,90')
     p.add_argument('--hessian-angles',default='45,90');p.add_argument('--reverse',action='store_true')
-    p.add_argument('--phase-symmetry',action='store_true');p.add_argument('--basis');p.add_argument('--grid');p.add_argument('--oversample',type=int,default=2)
+    p.add_argument('--fix-amplitude',action='store_true');p.add_argument('--phase-symmetry',action='store_true');p.add_argument('--basis');p.add_argument('--grid');p.add_argument('--oversample',type=int,default=2)
     args=p.parse_args();nr,nt,K,M=LEVELS[args.level]
     if args.grid:nr,nt=map(int,args.grid.split(','))
     if args.basis:K,M=map(int,args.basis.split(','))
     degs=list(map(float,args.angles.split(',')))
     test=set(map(float,args.hessian_angles.split(','))) if args.hessian_angles else set()
     grid=Grid(args.cache,nr,nt,args.width,args.oversample)
+    if args.phase_symmetry:
+        from ritz_reduced import ReducedGrid
+        grid=ReducedGrid(grid)
     s=Ritz(grid,K,M,'both','q151',args.cache)
-    solver=HeldPath(s,args.phase_symmetry);x=np.zeros(s.size)
+    solver=HeldPath(s,args.phase_symmetry,args.fix_amplitude);x=np.zeros(s.size)
     out=Path(args.out);out.mkdir(exist_ok=True,parents=True)
     tag=f'heldPathPositive-{args.level}-s{nr}-u{nt}-k{K}-m{M}-w{args.width}'
     if args.phase_symmetry:tag+='-centralEven'
-    data=dict(centralEven=args.phase_symmetry,widthD=args.width,nr=nr,nt=nt,K=K,M=M,controlledDofs=len(solver.ind)-1,records=[])
+    if args.fix_amplitude:tag+='-fullLobe'
+    data=dict(fixAmplitude=args.fix_amplitude,centralEven=args.phase_symmetry,widthD=args.width,nr=nr,nt=nt,K=K,M=M,controlledDofs=len(solver.ind)-1-int(args.fix_amplitude),records=[])
     paths=[('forward',degs)]
     if args.reverse:paths.append(('return',degs[::-1]))
     for name,aa in paths:
