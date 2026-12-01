@@ -602,3 +602,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r935-smaller-radius-meridian-inverse-and-exact-two-jet-angular-work -->
 
 新5d19e508由root全文独立核。实际Green源码列支撑0..j与tail_green高输入范数下降均核：Q T=Q T Q，先解高频w后h−Aw严格低频多项式，以(R/r)^N转大ellipse已有逆；紧T与有限rank border使index0，右逆即真逆，统一参数矩形可用同界。几何式以H=sumκ约定，C=adj(N·Fij)/detG；真三阶度量系数消到t³，S1=2adjJ²/detg、S2=3adjJ³/detg。round cov Hessian去极点坐标除法，参考椭圆面detg=A+Bcos2φ>0；freq31+58/46+43≤89，M>178使N89乘权88无alias，给精确角积分而非分母截断近似。本文无新数值、无任何work符号/零值认定；后续径向证书和实际原输入仍须执行。
+
+
+## 2026-12-01 — H113零任务入口修复及原八次与邻近输入范围
+
+<!-- reviewed-publication-key: r935-h113-workflow-block-scalar-for-the-first-real-jobs -->
+
+实际H113 run46754274108/head8cd4d1350008aa97fa625db5ef1dd916f3c34aef在创建时即failure，官方jobs=[]；后继46754296513亦相同。没有科学job、没有新科学计算费或返回结论。核原WF43ca4df6发现pip命令为YAML plain scalar且含`--only-binary=:all: numpy`的冒号加空格，改为block scalar；命令、依赖版本、四任务、原计算源码/数据/hash均不变。GitHub当前连接未提供该无check-run的详细校验注释，不把源码定位描述成取得官方注释。等待修后真实四job；这是首次执行未执行过的输入，不重做旧结论。同步把HANDOFF全W1–4的范围明确为任意近保双核扰动，原octic仍待H113缺逆。
