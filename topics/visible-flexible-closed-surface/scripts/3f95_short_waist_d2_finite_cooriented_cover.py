@@ -29,8 +29,9 @@ def read_graph(o):
         if m['released_height']!=G.digest(file) or len(m['parent'])!=64:
             raise ValueError('height field or physical parent identity changed')
         height=np.fromfile(file,dtype='<f8').reshape(179,3,41)
-        if not np.isfinite(height).all() or np.any(height[[0,-1]]):
-            raise ValueError('height correction changes either clamped end')
+        free=m.get('inner_rim')=='reflection-native-2jet-v1'
+        if not np.isfinite(height).all() or np.any(height[-1]) or (not free and np.any(height[0])):
+            raise ValueError('height correction changes a clamped end')
         z=[height[:65],height[65:114],height[114:]]
         hs=[]
         for chart in z:
@@ -38,6 +39,14 @@ def read_graph(o):
             for row in chart:
                 a=np.zeros((3,81,1));a[:,:41,0]=row;cells.append(I(a))
             hs.append(cells)
+        if free:
+            edge=hs[0][0];lo=edge.l.copy();hi=edge.h.copy()
+            freq=np.r_[0,np.arange(1,41),np.arange(1,41)]
+            even=(freq%2==0);odd=~even
+            lo[0,even]=hi[0,even]=0.;lo[1,odd]=hi[1,odd]=0.
+            exact=rat(Q(-400,391))*edge[1]
+            lo[2,even]=exact.l[even];hi[2,even]=exact.h[even]
+            hs[0][0]=I(lo,hi)
         factors=[I(1),rat(Q(25,4))*I(2).sqrt(),rat(Q(625,8))]
         for j,index,other in ((0,-1,0),(2,0,-1)):
             flat=hs[1][other];a=[flat[k]*factors[k] for k in range(3)]
