@@ -502,3 +502,5 @@
 - [R294. Eight retained physical input directions on the complete grid mask](results/R294-eight-retained-physical-input-directions-on-the-complete-grid-mask.md)：在37组真低输入上增加4个精确物理根方向，8方向正交补的raw/各mean<.642254/.490564，负独项<.001217/.001999；原Q⁺L四行保持，全部八条伴随物理响应独立保留。
 
 - [R295. 原四个自然输入的真短端 Airy 剪切](results/R295-four-genuine-short-terminal-Airy-shears-from-the-complete-transfer.md)：在同一选定实参数上，逐一接收自然97至100的完整正短端参考方程。真势前13项、全复盘二阶导尾及176阶双列Wronskian转移把四个真剪切宽各压至2.12×10⁻¹⁰以内。
+
+- [R303. 同一真实Hardy归一化的最优L²双向界](results/R303-sharp-full-L2-normalizer-and-inverse-on-the-true-Hardy-space.md)：对K*=-K、0≤D≤aI证Id+KD及其逆的最优共同范数h(ac)；真B和B^-1均<1.180704，原完整V<.876。全部原raw可同输入解析重收，means/左B消去/完整Schur仍独立。

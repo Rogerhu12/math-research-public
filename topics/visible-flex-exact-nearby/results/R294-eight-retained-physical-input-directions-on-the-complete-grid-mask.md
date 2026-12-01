@@ -9,13 +9,13 @@ Use the R283 dyadic $Q$, $Q^+=(Q^TQ)^{-1}Q^T$, $P=QQ^+$. Let $A$ be the [four ad
 Subtract the original four-coordinate span exactly:
 $$
  X=(I-P)A,\qquad X^+=(X^TX)^{-1}X^T,\qquad
- J=XX^+,\\qquad K=I-P-J .
+ J=XX^+,\qquad K=I-P-J .
 $$
 Exact rational arithmetic gives $Q^TX=0$, $X^+X=I$, $P=P^T$, $J=J^T$, $K=K^T=K^2$, $KQ=KX=0$. Strict positive diagonal dominance after an exact rational congruence proves $.9999<\sigma_{\min}(X)\le\|X\|<1.0001$; hence $\|X^+\|<1.00011$. The actual matrix $Q^+A$ is retained with $\|Q^+A\|\le\|Q^+A\|_F<3.051\,10^{-8}$. Both original directions and all four added input sections vanish on the 32 original stable coordinates. Therefore every stable coordinate of the genuine low-target lift remains in $KL$.
 
 For each actual linear response $D$, with all its physical output rows,
 $$
- DL=DKL+(DQ)(Q^+L)+(DX)(X^+L),\\qquad DX=DA-(DQ)(Q^+A).
+ DL=DKL+(DQ)(Q^+L)+(DX)(X^+L),\qquad DX=DA-(DQ)(Q^+A).
 $$
 The old rows $Q^+L$ are exactly the ones received in R287 and R291. The new observation rows are $X^+L$; for a unit normalized low input their four norms are bounded by $7036.198,7437.796,3525.927,4431.802$, respectively. A bordered implementation retains $\lambda_0-Q^+Lh=0$ and $\lambda_1-X^+Lh=0$. To compute the new $DX$ via the dyadic sections $A$, the second displayed identity must be enforced, including the full $DQ$ on the same support. In particular taking $DX=DA$ would be a change in the physical operators even though the mixing matrix is small.
 
