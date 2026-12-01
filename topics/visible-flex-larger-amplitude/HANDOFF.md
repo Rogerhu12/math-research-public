@@ -78,7 +78,7 @@ root于2026-12-01T12:05:35.461379+00:00在公共Actions临时partial sparse clon
 
 - **Run159。** S=A1 bab735a6…/root46596944893九原设计继续；01科学rc0的真raw15478290571/941462B已上传，metadata GET404致缺receipt。完整三行政件62221B已登记，独立A2桥等旧全wave结束、核十二真raw后补映射再接剩余步骤；不打断旧workers。无冻g/F3，161 INACTIVE。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 62ba3829ae3754e66a139958ae09ffb450b4b575
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 4c3d808c6d1a15f105beb7aa13ecdf5e8b1307f0
 
 - **R1255/Run161。** 真四阶world-germ及三科学件、修正确request路径的十行政158927B已在位；264列/23496系数、三精度及32256全盒×98方向不减。159尚无F3，161 INACTIVE；保全部原父/三S/A/O。见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
