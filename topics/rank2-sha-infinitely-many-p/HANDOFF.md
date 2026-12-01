@@ -28,7 +28,7 @@
 
 ordinary ray p split KI、χ137=−：原ST测度A(−1)=Y，A²=C·两native Katz；A′0≠0或vY=1足够，后者等价原δ₂^(p−1)f(i)恰一位p。单marked Hida族J²=单位×原单Katz×B_k，真实St mod3/Tunnell411已证固定B1≠0，无穷p导数仍欠。移动A1 analytic rank1、whole usual有限、原GKS cc log与W=p MC不能跨tensor代原固定E；饱和B_p之dim Sha=d−2e仍待aux消失。[完整普通/角档](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)，[原两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)。
 
-SS原两变量整det给v_p c_p⁺≥整个usual维d，恰2充分但频率未知；raw Coleman保原p Euler。极小global列的真finite row与Cartier²已证所有充分大惰p均[z^p]K=[z^(2p−1)]K=0 modp，旧Fricke/全角/winding低unit门关闭。真正下一整读数R_p=[z^(2p)]K2+2Bp[z^p]K保Bp一次分母，bad d≥4迫零，rank2未自动迫零。完整系数a_(i+sN)、h_(i+sN)估价≥d−s。最新[真局部余行及原全局一次类](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)：D_j=a_(p+jN)、B_j=a_(1+(j+1)N)，R=D_(p+1)−D1−D_(2p)与D0为局部对偶基，R在usual线上为同构；R_X=(D_(p+2)−D2)/2−B_(p+1)^p+D1满足ΔγR_X=cγR。原完整g的此读数就是实际第二分点方向全局usual类κ_X的local Kummer坐标，非零⇒d=2⇒原whole Sha[p∞]=0。无穷p非零仍欠；所有旧SS式及全部137/平滑/周期保[完整原档](HANDOFF-before-api-original-ss-low-mixed-coefficients-always-vanish-20261201.md)。
+SS：原两变量整det给v_p c_p⁺≥whole usual维d。真finite行与Cartier²已证所有充分大惰p的K_p、K_(2p−1)恒0，旧低unit门关闭；R_p=[z^(2p)]K2+2BpK_p须保一次极项。完整Coleman/临界值估价≥d−s。[实际局部余行与全局κ_X](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)给原g的R_X非零⇒d=2⇒whole Sha[p∞]=0。更直接的[真正ψ算术点](results/R1082-the-genuine-arithmetic-point-taylor-expansion-of-the-complete-supersingular-elliptic-unit-on-its-first-division-disk.md)：原整最大余子式∈Iψ^(r−1)，local reciprocity再杀首行，r为usual余秩。原第一分点圆盘精确二阶积分C₂=pM_g″(0)/2，M_g为同g的primitive ST Mellin；零阶e有限且e≥r，C₂任意估价非零⇒r=2⇒原whole Sha有限。不知无穷p的C₂非零或e≤2；不把e有限当完成。全部旧SS式、137/周期/平滑与R_X原系数保[原档](HANDOFF-before-api-original-ss-true-arithmetic-taylor-disk-20261201.md)。
 
 原短惯性t₀/C保持不动。实际Hall深w_t偶且<e/2；旧t上真横截局部条件与新增导子全split已付，[whole Sha(A_C)=M²有限且len M≤w_t](results/R1082-the-full-usual-group-of-the-specified-short-inert-norm-kernel-is-finite-and-its-even-blocks-have-half-length-at-most-its-actual-hall-depth.md)，全块偶长、p灭。完整娘导数在最浅regular J变形的首值张满H=S(t₀)，故固定A_C的整个z-socle在同一regular合成域cap。反向可保A_J整个whole Sha在pure regular L单射，同时任指定正类D_J(x)在同一固定C L中cap；两箭头不能混同。旧指定末点、全私标遗漏面及w≤r_q+(d−4)/2的完整路线保[原档](HANDOFF-before-api-original-fixed-short-inert-entire-transverse-span-20261201.md)。
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-ss-true-arithmetic-taylor-disk-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-ss-primitive-mellin-exact-arithmetic-order-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-ss-true-arithmetic-taylor-disk](results/R1082-the-genuine-arithmetic-point-taylor-expansion-of-the-complete-supersingular-elliptic-unit-on-its-first-division-disk.md)：真正ψ算术点的原整余子式∈Iψ^(r−1)，local reciprocity再杀首行；真第一分点圆盘精确积分给二阶C₂，C₂≠0⇒r=2⇒原whole Sha有限，容任意估价。统一m=p^a尾已付，非零待。 正文cba7a1b16f1f9059356c4a921b74eb0cdc061c3a；执行端不可用期间依根8/17以Contents小文本发表。
+[original-ss-primitive-mellin-exact-arithmetic-order](results/R1082-the-primitive-supersingular-mellin-moment-and-the-finite-order-of-the-original-arithmetic-zero.md)：原全g的ST分布给精确C₂=pM_g″(0)/2；整个q点trace付真实p Euler，共同比例极限恰p。同一权盘U=1非零⇒零阶e有限且e≥usual余秩r；必须e≤2，有限阶本身不够。 正文28113ab43f6908f07a88eead10f7ec9dedea3a84；执行端不可用期间依根8/17以Contents小文本发表。
