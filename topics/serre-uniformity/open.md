@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1669](results/R1669-original-determinantal-Robert-digits-and-minimal-fixed-auxiliary-support.md)以原严格类群的 Frobenius 行列式 D_C 和增广 E_J，证明首两阶本位值分别为同一 κD_C²z_p、κE_J²U°；全部零端及基交换标量一致性已付。原加权行给 Σ_Br_iE_(C,i)=GD_C，t=0时任一已检出的c阶端点必由一个原B素数延伸非零。原S盲核Y₀维u时，只需且至少需u个固定外Q；Frey Selmer=Y₀⊕R(SQ)，其维数由原S子集的最大非零导数准确读取。c=1,t=0的Mordell/Sha结论明确另需非挠点，未误用有限本位非零的逆定理。
+
 [R1667](results/R1667-original-inert-Robert-primitivity-and-fixed-Frey-Selmer-endpoints.md)在原 s3/4 任意严格类群长度与维数下，对未除的原满导子 Euler 值证明首个非零阶恰为 c，且每个固定 I 都有 K_I≠0⇔K_I,p≠0⇔d(I)=0。Gras 的饱和基仅作系数参数，完整 Hilbert 90、惰性平方检测、类群阶不等式及切换后的 c₀² 递推逐项保留。原 Sel_p(F*) 维数恰 1+d(S)，d(S) 是使原端点本位非零所需的最少外部辅助数；固定 S 仍可全零，未用辅助存在替代指定值。
 
 [R1665](results/R1665-original-central-unit-trace-and-the-opposite-Pfaffian-endpoint.md)在原s3/4中心L值为单位支，用j=Λ_B|U锁定单位对偶z；对R1638.1的真实Id_V取迹得Σr_i b_i=−1/(eν)≠0，保每位e个共轭及Fr平方的二倍。普通Sel(E)=0给相反本位两线的全Pfaffian公式，所有奇阶投影导数的真实浅槽为零。原Frey Selmer=kerA，η=Σr_ix_i，η_p=−U°/(2e)；偶C含B且C⊂S全域K_C=0，奇满端为−2e c₀^(|S|−1)P_S²η，非零恰Sel(F*)=Fpη。未把原固定端非零或中心值单位当必然。

@@ -427,3 +427,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1668](results/R1668-original-whole-MW-corrected-negative-test-and-integral-Hecke-first-digits.md)把已确定的负 κ_pol 完整代入原 whole-MW 障碍：负测试及其导数同时减 η★D_tail、η★D_tail′，SS、三CM和∞ proper乘积全保。剩余 C⁰(GΩ) 由指定整 Hecke 元 a_(r,s) 的模p²坐标读取；只在完整和上除p，所有外系数不添σ。真实对照 G†=bX^(n−1) 给 C⁰(G†)=−y★/16 为单位，却严格不在 V_M，不能用它替换指定 whole 行。原高 G★、critical/top、inactive 与导数商仍在，实际 Ob 非零待证。
 - 原稿 c320c9c9692c69704e4c28cc17d379ac51e97822 经 global 独立全文复核，root 全文与 R1651 原留数式核对；η★正号、G†的−y★/16及三次分歧消因、真正Hecke整基和总和除p均逐项核准。未把ambient单位对照放进V_M。
 - H/open此前正文逐字归档，正文压缩不撤结论、运行pins或零支。R1667已推 b515c6e900685395f13b6502ab38550db1571f3d；全文纸证，无数学程序，O0–O6全OPEN。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1669 原前两阶平方及最小辅助集
+
+- [R1669](results/R1669-original-determinantal-Robert-digits-and-minimal-fixed-auxiliary-support.md)以原严格类群的 Frobenius 行列式 D_C 和增广 E_J，证明首两阶本位值分别为同一 κD_C²z_p、κE_J²U°；全部零端及基交换标量一致性已付。原加权行给 Σ_Br_iE_(C,i)=GD_C，t=0时任一已检出的c阶端点必由一个原B素数延伸非零。原S盲核Y₀维u时，只需且至少需u个固定外Q；Frey Selmer=Y₀⊕R(SQ)，其维数由原S子集的最大非零导数准确读取。c=1,t=0的Mordell/Sha结论明确另需非挠点，未误用有限本位非零的逆定理。
+- 发布前已修正旧草稿 c=1,t=0 对秩一逆定理的越界应用；准确修订 blob edb5a5c38977dfe5d3ec85ff64e60e6bb01739f0 经 O1 独立完整复核和 root 全文审核，旧 8aa875c0 稿不发布。首两阶行列式、共同κ、所有E=0端、最小Q与特选删除链证明均不依该错误应用。
+- H此前正文逐字归档。R1668已推 b2a7b1e9ba51ea1dd0730d7015205d46ff464067；全文纸证，无数学程序。当前固定原端仍可零，全部O0–O6 OPEN，持续工作。
