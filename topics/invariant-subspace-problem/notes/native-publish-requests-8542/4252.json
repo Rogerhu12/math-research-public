@@ -5,6 +5,10 @@
     [
       "- 外均值5",
       "- 外均值5：4252 strictsum2准确p0共同RNC一次头0整层付a1²；三polar辅助理想以真节点P/H及四mean返1，固定τ的4248同坐标物理纤维≤34992，余全28/56相容开。4251整𝒟0非零纯A h²/4249全P16保，余权/高PN/mean开；4247一般311整p0五Gram/Phi保。其余图/算子桥开，成功/冻尾不播。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库15:00:57真pull/read0d72be54491feeb09bc0d0d6e3bc55423e6c851d，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1500-8542.json)。"
     ]
   ],
   "openLines": [
@@ -17,13 +21,19 @@
   "logLines": [
     "4252完整809行登记；原807全文加一句同4248明列坐标/固定τ、不计未列矩阵轨道的范围澄清，(1)–(61)不改。原四低H给a1²K⊂J，不先倒a1。",
     "真i节点P/H在K给F多项式普通逆，完整三矩/六边/self/Ev及四mean给C、D两权二次，Bézout常数1863返1∈K，再正乘原a1²。全部平方/立方/δDδd/实际尺度费用明列，0新数学执行。",
-    "整a1开图闭，平方nil保；同4248的a1=0纤维≤17496经主平方零正合列给全厚固定τ纤维≤34992。J内F未付，全28/56/原K/余mean同点继续，不把有限必要核当物理解或整图空。"
+    "整a1开图闭，平方nil保；同4248的a1=0纤维≤17496经主平方零正合列给全厚固定τ纤维≤34992。J内F未付，全28/56/原K/余mean同点继续，不把有限必要核当物理解或整图空。",
+    "4251于14:55:31真推8ad5adfa0a7014335b38749dcca66919657d6aef，read3c82e6c479a9b360b50c64948f1fa7647e1a4691，两README不变。14:53仅取消两个未执行metadata run，jobs均无steps；未来非取消串行已恢复c3d77718…，0数学。私库15:00:57真pull/read0d72be54…，规则/QUEUE/clean准确，小回执附。"
   ],
   "files": [
     {
       "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-square-nil-and-complete-physical-Artin-fiber.md",
       "blob": "a04814f3f62612dbd27ae180a7ce540923036901",
       "sha256": "db2da4a858e3ab4ebcdbad52c18a5bdb61e496714ca5410f31f9ac98867229d9"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-readpull-1500-8542.json",
+      "blob": "74b7afcbf294313d04c4166edb59048f503be8ae",
+      "sha256": "b49440eeb1ed1727d8d59158e8625b2228742c3cd6e6c9c1c3d2b40bebe6e35a"
     }
   ]
 }

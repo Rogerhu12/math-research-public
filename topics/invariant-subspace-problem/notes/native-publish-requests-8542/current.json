@@ -1,48 +1,39 @@
 {
-  "number": 4251,
-  "message": "ISP prove complete projective first-jet fiber exclusion at one specialization and ordinary nonzero pure-A square source",
+  "number": 4252,
+  "message": "ISP prove first-translation square source and complete fixed-scale common-RNC-head physical Artin fiber bound",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4251整𝒟0全射影首jet位置族给非零纯A的h²原源；完整有限Macaulay/乘子仅定义未执行，余权/尺度/高PN/mean开。4249四框/五conic/全P16反演保。4250 strictsum2共同RNC头0的a1开图付F及ΘN，F零厚层闭；4248 a1=0的τ纤维≤17496。4247一般311整p0五Gram/Phi保、全25开。其余图/算子桥开，成功/冻尾不播。"
+      "- 外均值5：4252 strictsum2准确p0共同RNC一次头0整层付a1²；三polar辅助理想以真节点P/H及四mean返1，固定τ的4248同坐标物理纤维≤34992，余全28/56相容开。4251整𝒟0非零纯A h²/4249全P16保，余权/高PN/mean开；4247一般311整p0五Gram/Phi保。其余图/算子桥开，成功/冻尾不播。"
     ],
     [
       "- **执行环境：**",
-      "- **执行环境：** 本机14:00后中断，公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库14:24:27真pull/read54125a9e961c774c052868076b4664f21dda529e，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1424-8542.json)。"
+      "- **执行环境：** 本机14:00后中断，公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库15:00:57真pull/read0d72be54491feeb09bc0d0d6e3bc55423e6c851d，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1500-8542.json)。"
     ]
   ],
   "openLines": [
     [
-      "**4249一般311整个𝒟0",
-      "**4251一般311整个𝒟0已得非零纯marked位置多项式h(A)²原源；全原相容仍开。** [完整629行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-complete-projective-first-jet-fiber-and-nonzero-pure-position-polynomial.md)保J=I+(κδ²)全厚：首jet的完整P¹、二位置二次式的完整P²、五conic的平坦P⁴闭包都保，无穷/重根不删。A=1模3的整个射影纤维由有限β、β∞的两类二次因子及显式全局尾行左逆全部排除；固定42个Segre变量、所有三次齐次源和85次完整Macaulay定义C(A)，h=det(CCᵀ)在A=1为非零有理数。该大矩阵和h仅作有限定义，未执行或宣称模3 Gram非零。adj乘子、全部补单项式和实际非零向量来源明确给h=H_I+δHδ，故h²∈J，所有原误差/nil保；若deg h>0，A单坐标Artin度≤40·binom(126,85)，不计其他位置/权/尺度。4249真实四框、完整五conic/9×5全部126子式的Hpos²与P16十五步正常反演继续保N11/五mean/实际germ。4243整Jell普通1仅付ell，V/Xi/五Gram未付；旧Xi0及Jell内部细面不重开。继续真实高PN、其余权/位置/尺度和所有原支持的共同相容；所有成功及4215/4220/4233冻结尾不播。"
+      "**4250严格总和二",
+      "**4252严格总和二准确p0共同RNC一次头零整层已付a1²，固定τ的完整物理纤维≤34992；原相容仍开。** [完整809行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-square-nil-and-complete-physical-Artin-fiber.md)在J=I+(p)+(全部十个真实RNC一次头)保原厚度。原四低H先给a1J0、a1Li、a1²Ji，故a1²K⊂J，K=J+(J0,Li,Ji)。同一原i节点P/H和四mean在K内用无a1逆的真实F#恢复六边，完整self/Ev/矩/Γ及三次二次差给C=5t²−32t+8、D=35t²−2t−1；显示Bézout返1863，故1∈K，正乘得a1²∈J。整个a1开图已闭，不再研究其F零厚层；K内F单位不迁整个J。4248准确a1=0的同明列位置/比值/Gram/幅度纤维≤17496，主平方零正合列使全J在固定τ的Artin纤维≤34992，未列矩阵轨道不计，τ仍自由，未证J空。全部28真余式/FbarZ及Z倍56列、原高P/H/四mean/K/尺度/∞/nil保。4246有限位置核、4245全图首一Z、4244必要曲线仍按原范围；方向普通1不作实际RNC空性，两余式系数不得拆零。继续这个真实有限厚核及共同头之外的全原相容，成功/冻尾不播。"
     ]
   ],
-  "indexEntry": "- **4251. 已证明：整个𝒟0的完整射影首jet位置纤维与非零纯A平方原源。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-complete-projective-first-jet-fiber-and-nonzero-pure-position-polynomial.md)：A1模3整P¹×P²×P⁶纤维含β∞/位置∞全排；42变量完整三次/85次Macaulay有限定义给h(A)=det(CCᵀ)、h(1)≠0，adj及原误差返h²∈I+(κδ²)。只约束A，未称全图有限或空；大矩阵未运行，所有尺度/高PN/mean保。",
+  "indexEntry": "- **4252. 已证明：strictsum2共同RNC一次头零整层的a1²原源与完整物理纤维界34992。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-square-nil-and-complete-physical-Artin-fiber.md)：三polar辅助K中真实节点P/H、i mean及全四mean给两权二次和Bézout1863；原低H正乘返回a1²，全厚保。接4248同坐标a1=0有限恢复及平方零正合列，固定τ的物理Artin纤维≤34992；全28/FbarZ/K/尺度保，未证空。0数学执行。",
   "logLines": [
-    "4251登记完整629行：全射影β、全部二次位置因子和五conic平坦闭包在A1模3全空；有限β/β∞两类边界、全局尾行左逆与3200正清全部手写复核。",
-    "42个Segre变量的完整三次源/85次Macaulay只作有限定义，h=det(CCᵀ)由QQ Gram保证h(1)≠0；adj普通乘子与实际BN非零向量返回h=I+δ项、h²∈J，全厚保。没有大矩阵执行或新有限支撑空性断言。",
-    "自身publisher修回原唯一workflow路径；误触发的重复纯文本4250 run46664739424长期queued、4251 run46667967330 pending，临时仅本发布并发组cancel-in-progress替换两未执行元数据run，原证明/hash不变。无数学重播；每次actual pull规则号写H，NFF立即rebase。",
-    "4250于14:26:25真推efc89da732662c2438589ebffcb60deb8cddcaf8，四次actual pull、两次NFF即时rebase后第三推成功，最后read576036642f96c77d94f8ab805959ea662aff8329；全部数学步骤跳过。私库14:24:27真pull/read54125a9e…，根/QUEUE准确/clean，未写私库main。"
+    "4252完整809行登记；原807全文加一句同4248明列坐标/固定τ、不计未列矩阵轨道的范围澄清，(1)–(61)不改。原四低H给a1²K⊂J，不先倒a1。",
+    "真i节点P/H在K给F多项式普通逆，完整三矩/六边/self/Ev及四mean给C、D两权二次，Bézout常数1863返1∈K，再正乘原a1²。全部平方/立方/δDδd/实际尺度费用明列，0新数学执行。",
+    "整a1开图闭，平方nil保；同4248的a1=0纤维≤17496经主平方零正合列给全厚固定τ纤维≤34992。J内F未付，全28/56/原K/余mean同点继续，不把有限必要核当物理解或整图空。",
+    "4251于14:55:31真推8ad5adfa0a7014335b38749dcca66919657d6aef，read3c82e6c479a9b360b50c64948f1fa7647e1a4691，两README不变。14:53仅取消两个未执行metadata run，jobs均无steps；未来非取消串行已恢复c3d77718…，0数学。私库15:00:57真pull/read0d72be54…，规则/QUEUE/clean准确，小回执附。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-complete-projective-first-jet-fiber-and-nonzero-pure-position-polynomial.md",
-      "blob": "99fceef3c7bd561e02c00f35a711f8bc288b77a3",
-      "sha256": "70568854e914280c56d81e67c7720b058c14174034bed5517fbfc2292841cd11"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-square-nil-and-complete-physical-Artin-fiber.md",
+      "blob": "a04814f3f62612dbd27ae180a7ce540923036901",
+      "sha256": "db2da4a858e3ab4ebcdbad52c18a5bdb61e496714ca5410f31f9ac98867229d9"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-readpull-1424-8542.json",
-      "blob": "3fa543668567c1032f0c7f2bd844d558a80e0a49",
-      "sha256": "656056f5121f75a713f15b5b647032b0fc95d874695ef04e57b17608e8e58c30"
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-readpull-1500-8542.json",
+      "blob": "74b7afcbf294313d04c4166edb59048f503be8ae",
+      "sha256": "b49440eeb1ed1727d8d59158e8625b2228742c3cd6e6c9c1c3d2b40bebe6e35a"
     }
-  ],
-  "textPublicationQueueRecovery": {
-    "reason": "Cancel queued duplicate text-only 4250 and still-pending 4251 before execution; republish unchanged complete proof exactly once to main.",
-    "replacesMetadataRuns": [
-      46664739424,
-      46667967330
-    ],
-    "mathematicalExecutions": 0,
-    "proofUnchanged": true
-  }
+  ]
 }
