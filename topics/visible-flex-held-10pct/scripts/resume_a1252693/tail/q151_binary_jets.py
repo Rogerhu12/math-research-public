@@ -10,7 +10,7 @@ def main():
     p.add_argument('--audit-block',type=int,default=64)
     a=p.parse_args();assert 1<=a.audit_block<=1152;work=a.work.resolve();out=a.out.resolve();out.mkdir(parents=True,exist_ok=True);bind=json.loads((work/'binding.json').read_text());history=json.loads((a.root/'history.json').read_text());last=history[-1]
     assert last['fresh_jacobian'] and last['norm']==max(last['blocks'].values())<1e-9 and min(last['A'],last['D'])>0
-    state=a.root/'verified-state.npz';ns=work/'native';op=ns/'scripts/950f-tail-stage-port-v3.mjs';core=ns/'scripts/950f-tail-stage-core.mjs'
+    state=a.root/'verified-state.npz';ns=(work/'native').resolve();op=ns/'scripts/950f-tail-stage-port-v3.mjs';core=ns/'scripts/950f-tail-stage-core.mjs'
     M=len(bind['normalized_U']);assert M in (24,32)
     with np.load(state) as z:
         states=z['states'];G=z['graph'];assert states.shape==(144*json.loads((work/'runtime.json').read_text())['depth']+1,2*M) and G.shape==(M,M) and np.isfinite(states).all() and np.isfinite(G).all() and float(z['linear_backward_error'])<1e-11
@@ -33,6 +33,9 @@ const audit=dn.audit(sol,cfg.auditSteps??cfg.steps);fs.writeFileSync(process.arg
 '''
     driver=ns/'scripts/q151-verified-cut.mjs';driver.write_text(pre+fn+suffix);source=out/'state.json';source.write_text(json.dumps(dict(states=states.tolist(),graph=G.ravel().tolist()),separators=(',',':')))
     refroot=ns/'repro/source-root';env=dict(os.environ,VISIBLE_FLEX_SOURCE_ROOT=str(refroot),CLOSING_TAIL_CACHE=str(refroot/'topics/large-amplitude-twist-flex/scripts'),M3_FULL_GRAPH=str(work/'graph.json'),M3_FULL_GRAPH_SHA256=digest(work/'graph.json'),VISIBLE_FLEX_NATIVE_MANIFEST=str(ns/'native-manifest.json'),VISIBLE_FLEX_NATIVE_MANIFEST_SHA256=digest(ns/'native-manifest.json'),VISIBLE_FLEX_NATIVE_RUN_DIR=str(out/'unused-native'))
+    # The original native manifest forbids unreviewed loader overrides.
+    # Keep that guard; do not inject the parent Python toolchain into Node.
+    for key in ('LD_LIBRARY_PATH','LD_PRELOAD'):env.pop(key,None)
     results=[]
     def run_block(first,end):
         part=out/f'audit-{first:04d}-{end:04d}.json'

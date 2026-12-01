@@ -20,8 +20,11 @@ def main():
     assert final['fresh_jacobian'] and final['norm']==max(final['blocks'].values())<1e-9 and min(final['A'],final['D'])>0
     assert float(s['linear_backward_error'])<1e-11 and np.array_equal(raw['states'],s['states']) and np.array_equal(raw['graph'],s['graph'].ravel())
     assert s['states'].shape==(1+144*read(work/'runtime.json')['depth'],2*m)
-    model=work/'native';driver=model/'scripts/q151-verified-cut.mjs';ref=model/'repro/source-root';Jfile=source/'jets.json'
+    model=(work/'native').resolve();driver=model/'scripts/q151-verified-cut.mjs';ref=model/'repro/source-root';Jfile=source/'jets.json'
     env=dict(os.environ,VISIBLE_FLEX_SOURCE_ROOT=str(ref),CLOSING_TAIL_CACHE=str(ref/'topics/large-amplitude-twist-flex/scripts'),M3_FULL_GRAPH=str(work/'graph.json'),M3_FULL_GRAPH_SHA256=digest(work/'graph.json'),VISIBLE_FLEX_NATIVE_MANIFEST=str(model/'native-manifest.json'),VISIBLE_FLEX_NATIVE_MANIFEST_SHA256=digest(model/'native-manifest.json'),VISIBLE_FLEX_NATIVE_RUN_DIR=str(out/'unused-native'))
+    # The original native manifest forbids unreviewed loader overrides.
+    # Keep that guard; do not inject the parent Python toolchain into Node.
+    for key in ('LD_LIBRARY_PATH','LD_PRELOAD'):env.pop(key,None)
     with tempfile.TemporaryDirectory() as tmp:
         fresh=Path(tmp)/'cut.json'
         subprocess.run(['node','--max-old-space-size=300','--max-semi-space-size=4',driver,work/'runtime.json',source/'state.json',fresh,Path(tmp)/'first-audit.json','0','1'],env=env,check=True)
