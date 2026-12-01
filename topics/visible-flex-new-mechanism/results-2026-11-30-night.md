@@ -612,3 +612,5 @@
 - [B1原g正面积刚盘的真实执行](scripts/r940b_replace_both_sets_of_true_affine_obstruction_rays_with_open_original_metric_disks.py)：实际四端七向来源、整过渡领与严格端幅预算。
 
 - [H117原初误差和十六个双组实际轨道](results/R935-testing-and-moving-the-physical-initial-metric-on-eight-returned-spherical-motions.md)：分别释放或钉真初端，保护原输入与最终严证范围。
+
+- [三不同原g上的十八个实际加载路径](notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md)：严格幅与g/厚实观分开，后续固定载精化。
