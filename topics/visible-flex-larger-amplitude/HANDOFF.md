@@ -68,7 +68,7 @@ root于2026-12-01T07:14:16.368730+00:00在公共Actions临时partial sparse clon
 
 
 
-<!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull 81505890eea48518083cb59823d11e510aaccd3c
+<!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull 649a3fca0c9d234f8e2894965ad35a37c71fcec6
 
 - **R1253。** Run158两完整真核全t支持F·N>.61872、norm<1.28、曲率<2.87；真肩仅(u,q,T)四重叠图的Gram双PSD/无根式焦矩阵/支持与norm条件即可付whole closed嵌入及reach≥.26、D≤2.60和宏标。全seam/pole/clock覆盖及有限系数Taylor/Bernstein余项完整给出；尚无实际肩符号证，不变158原预算。
 
