@@ -4,13 +4,13 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：9e83523306d17183213eb228aab27991eceb27a1**（2026-12-01 09:53:13 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：aac51978461b4b890bab937bb5c2c5920b38533d**（2026-12-01 10:08:19 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 09:42:21至b5fd9d1f4e2300da390cc534092bac8e5467f592，两README相对b473e4ef70324adf4f657fa136323e76468bde1d空差异，完整实际日志已读；run46619150209/job142543986127，[回执](notes/2026-12-01-actions-rule-pull-receipt-0942.md)。13098 blobs/110961205B/无超限MD；距前次36分22秒。下一真实pull≤10:42:21（计划10:20）。
 
 执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，09:41重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-full-horizontal-roots.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-moving-isogeny-trace.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 
 ## O6：全部非CM的实际表示
@@ -19,23 +19,19 @@
 
 [R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
 
-下一直接消费原W类群商及(1724.25)全局单位；不能以固定CM的Selmer零群或小素密度代变化M的消失。1729已付actual同源商域及原a_q/p^n；global继续同一W商的实际Vélu单位。
+下一直接消费原W类群商及(1724.25)全局单位；不能以固定CM的Selmer零群或小素密度代变化M的消失。1729已付actual同源商域及原a_q/p^n；global继续原W商的实际Miller除法单位；Δ比的中央权为零，不冒作W*(1)。
 
 ## O1/O4：原whole、全部同余位与整返回
 
-[R1727](results/R1727-original-full-horizontal-zeros-and-tame-trace-of-the-integral-Abel-rows.md)在原p≡11 mod12的同一满六节点，GH的闭Frobenius交换两CM水平线，故全部真实p商满足完整F(v_C³)=0。逐Legendre层亏≤1、总亏O(log j)给实际加权盘的全Weierstrass分解；唯一w♯真有w♯(v_C)=w_C，不能把短F_<a也置零。物理λ_C=K·v_CG(v_C³)，真Tate判别式积锁∏λ_C=−p及同一K。x_C=v_C³的Eisenstein M=X^a+pL满足L̄=−A₁⁻²[F/G]_<a；原1699两整行是完整Lagrange域迹加正号p·j̄(L̄Q̄)返回。全部whole、G★、i=k、三源与I内整体除p仍保，不由全F零或trace代指定失配。
+[R1730](results/R1730-original-moving-isogeny-trace-coordinate-on-the-saturated-Abel-disk.md)把同一原源盘的全部移动p商锁为完整F(v³)−zvG(v³)=0；P_z=V^(p+1)+pL_z是实际整族。全p次幂和S_p/p²=zE(z³)整，原w_tr=−(S_p/p²)³/3给Z_p单位盘自同构，首位C_tr=−B₀³/[A₁⁶]·{1+3p(U+6V₁)/B₀}。完整边缘留数付全部高分母尾，原整M常项及NormG锁真K⁶。原whole的Möbius周期准确变成L̄_z^m−L̄₀^m的同一r系数；P2/P3两自由槽照留。换盘后的首位是N_y+(δ_tr+u_ℓw₀−e_trw₀)D，于I/pI全体同用一个Fp数字；D=0仍须N_y=0，未付指定失配。
 
-R1725从原高度二H_(p²)/p给V₂,t=−F modv^p，真ξ=vG/F=w_C/c、c³=−A₁³。全部核线整T_j投影同时读1275周期及1672完整Abel首层；原u_y³=3A₁³w₀，低carry/高返回/i=k/t=l第三源保留。
+R1727已锁全部CM真实商的完整F零、唯一加权w♯、物理λ_C=K·v_CG及∏λ_C=−p；原1699两整行有完整Lagrange迹及正号p·j̄(L̄Q̄)返回，单节点Hasse分母深>1，不准先删p²分子误差。R1725的真高度二V₂=−F短窗及全核投影仍保，1721锁G_l=(4A₁²)⁻¹和原相位，不代指定u_d。
 
-R1721原六标记三挠的真两composition及Lagrange短窗锁G_l=(4A₁²)^−1、Nκ_src=−4G_l、G_l³y₀=−3w₀/64；轴单位不代u_d。R1723真f=−pZ+Z^(p²)形式log的单位三角前缀付所有N≤e的S_p模p^N；p^iG_i整，t≥1才有S_p/p≡G₁整。R1720全圆分位预算给t=vη=vS_p≤(1/8+o)p，至少1/4−o的真实位深≤1但不指定a1；全核Vélu式无p−1除因子。原全公式及尾进位保归档链。
+R1723全N≤e的严格Hurwitz三角式保p^iG_i整；t≥1才有S_p/p≡G₁。1720全圆分位深度预算t≤(1/8+o)p，至少1/4−o的位浅，但不指定a1。1718原Smith a₁+a₂=t_A、a₂≤l−t_in；a₂≥2才双端直升p²，a₂1须pP。1715 t1全h个whole基的Nχ=F_</p−[ŪF̄_>]_<h仍须同一δ；h1且D非零的单因子总可配δ，零支保留。
 
-R1718原C=Iχ/zIχ的Smith长a₁+a₂=t_A、a₂≤l−t_in，pure模p^s可达λ(Y₀)g−λ(X₀)w，剩余维数#{a_i≥s}。a₂≥2才两端直升p²；a₂1须pP。l1<t,a₂>0迫(t−1,1)全活跃；根数界未排指定根。
+1714真整R_min,τ≅Aχ及BK余切给ηW=S_pW；1713全挠BK=W/(S_p)和七符号/Tsuji；1708两高零槽等价；1698–1701全LT/ray/Mackey/奇窗在归档保全。指定L_y必须whole全计后于I内除p、解wild再范数。1674四源、1673全primitive、1651全SS/三CM/∞、高Γ/critical/top/上尾、inactive及l=t或t−1、两导零均保；1635末门仍是E_M上末Abel行非包含。
 
-R1715在t1真H=z^h+pU、Iχ=z^jR付全h个whole基；Nχ=F_</p−[ŪF̄_>]_<h须共同δ∈Fp使Nχ+δDχ=0。h1,Dχ非零时单因子总能配δ；Iχ0/Dχ0及其余因子保。
-
-R1714真整R_min,τ≅Aχ、BK余切给ηW=S_pW；CDT/2、3、p/full-H₆及one-p Lie槽已付。1713全挠BK=W/(S_p)及真七符号/Tsuji比保；1708镜像两高零槽等价。1698–1701的LT两轴、全ray、Mackey无1/f、全ρ和严格奇左逆保持。
-
-指定L_y须whole全计后在I内除p、解wild再范数。1674四源、1673全primitive、1651全SS/三CM/∞、1642/1636高Γ/critical/top/上尾、inactive、l=t或t−1及两导零均保；1635末门仍为E_M上的末Abel行非包含，ambient独立不付。1727已终核单推；1730同一原Hensel盘/whole输入已冻且O2全审PASS，root待核。
+1730已终核单推；1732全q系数/原P2/P3/完整首位三CM迹已冻且O2全审PASS，root续核。下一消费必须落指定whole值。
 
 ## O0：反向/正向原点及四维包
 
@@ -49,7 +45,7 @@ R1717/1716原两包同E₀扭上为相反L字符的真实八维直和、各Gram�
 
 R1709/1710分别付P_A/P_F完整整数本原、有理挠零及各ℓⁿKummer阶；仅ℓ=p沿原φ运输。R1712用明确预印本WXX2611.29641v1秩一BSD与BH得Sha·C·Reg≪D^(7/8+ε)，仅增长窗排Sha[p]；β_F=aκW及所有Θ_i同一个a，高秩/全loc零不删。R1711真hat h_F=r²hat h(G)/4+O，s>0两Bernardi值相等需vp log|Z|=3s−1；无强制非等。
 
-R1663–1671全部未除Robert导数/Pfaffian/严格类群和原S最小辅助数量保完整前态；固定端全零、strict/ordinary/可除Sha区别保。1632四β至多一零；1695只在1686全假设的同指标全负支排单β_F零。1726及1728均已全文独审、root终核单推。O2继续实际β/单位的矛盾输入。
+R1663–1671全部未除Robert导数/Pfaffian/严格类群和原S最小辅助数量保完整前态；固定端全零、strict/ordinary/可除Sha区别保。1632四β至多一零；1695只在1686全假设的同指标全负支排单β_F零。1726及1728均已全文独审、root终核单推。O2继续1731固定邻点与原β的实际消费，附加大场类群不作矛盾。
 
 ## 永久边界、复核与接续
 
@@ -57,4 +53,4 @@ R1663–1671全部未除Robert导数/Pfaffian/严格类群和原S最小辅助数
 
 全部原探针DONE：R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗；run/job/source/outcome pins逐字在open归档链，不重跑。O2/O3所有Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093、h3/h4量词保。O5 R907 artifact404不按摘要重造；O6导子无关小素门仍开。
 
-1724/1726/1728/1729已分别独审单推，1727此次单推；所有提交号与复核详log。root独占main，非快进立即按最新父头/规则续推；1680重复撤出。下一真实pull≤10:42:21（计划10:20），原生恢复核763a73cf与stash。O0–O6全OPEN，继续原门，不等阶段回复。
+1724/1726/1728/1729/1727均独审单推，1730此次单推；所有提交号与复核详log。root独占main，非快进立即按最新父头/规则续推；1680重复撤出。下一真实pull≤10:42:21（计划10:20），原生恢复核763a73cf与stash。O0–O6全OPEN，继续原门，不等阶段回复。

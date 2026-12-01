@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原移动同源全族、整幂和坐标与同一Hensel数字**：[R1730](results/R1730-original-moving-isogeny-trace-coordinate-on-the-saturated-Abel-disk.md)把同一原源盘的全部移动p商锁为完整F(v³)−zvG(v³)=0；P_z=V^(p+1)+pL_z是实际整族。全p次幂和S_p/p²=zE(z³)整，原w_tr=−(S_p/p²)³/3给Z_p单位盘自同构，首位C_tr=−B₀³/[A₁⁶]·{1+3p(U+6V₁)/B₀}。完整边缘留数付全部高分母尾，原整M常项及NormG锁真K⁶。原whole的Möbius周期准确变成L̄_z^m−L̄₀^m的同一r系数；P2/P3两自由槽照留。换盘后的首位是N_y+(δ_tr+u_ℓw₀−e_trw₀)D，于I/pI全体同用一个Fp数字；D=0仍须N_y=0，未付指定失配。
+
 - **完整水平周期真核与原整Abel行的tame迹返回**：[R1727](results/R1727-original-full-horizontal-zeros-and-tame-trace-of-the-integral-Abel-rows.md)在原p≡11 mod12的同一满六节点，GH的闭Frobenius交换两CM水平线，故全部真实p商满足完整F(v_C³)=0。逐Legendre层亏≤1、总亏O(log j)给实际加权盘的全Weierstrass分解；唯一w♯真有w♯(v_C)=w_C，不能把短F_<a也置零。物理λ_C=K·v_CG(v_C³)，真Tate判别式积锁∏λ_C=−p及同一K。x_C=v_C³的Eisenstein M=X^a+pL满足L̄=−A₁⁻²[F/G]_<a；原1699两整行是完整Lagrange域迹加正号p·j̄(L̄Q̄)返回。全部whole、G★、i=k、三源与I内整体除p仍保，不由全F零或trace代指定失配。
 
 - **原p同源j域、首退出整数迹与相反理想类**：[R1729](results/R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)把1724同一首退出读回原a_q：每个好惰性q有c(Fr_Q)=−overline(a_q/(q p^n))·ρ̄(Fr_q)，故n=min v_p(a_q)，达到者密度(p−1)/(2p)，两反射类各(p−1)/(4p)。非CM使所有原p商j不同，定线反射域真为F₀=Q(j(E/C))；p局部零/无Tate支撑时p|h_F₀且p在F₀全驯分歧。对(−q/p)=1，两条norm q原理想在同一原Φ₀商互为相反；在q<p^(2n)/4窗内真实像全零。类群/非p射线读法另需1724的p局部零，纯cocycle与密度不用；未付该窗内理想生成或统一小q界。

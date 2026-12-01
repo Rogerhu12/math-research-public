@@ -235,3 +235,12 @@
 - Wronskian负号、g(v_C)/w_C首值及实际λ尺度逐核；Tate μp商的p¹²与其余ζ_p商Euler积给规范判别式全积，真实12次根由首位−1锁。M=X^a+pL的Eisenstein性来自真根赋值，B高项在W[x]/p逐项消，移位比给L̄=−A₁⁻²[F/G]_<a。
 - R1699原j±只读至n<a，完整D=MQ+R给j(D)=j(R)+p j(LQ)，前一项以全域Lagrange迹准确复原；两Q次数n/n−1和正返回符号核。单节点分母赋值(4k−1)/a>1，所以p²分子误差不得先删。原I内整体除p、G★、inactive和浅三源保，指定u_d仍待。
 - H前态逐字存handoff-archive-2026-12-01-before-full-horizontal-roots.md。1729单推69a63c5406acf8216db28e22a826e74ba817f801。最近实际pull09:42:21两README空差异，下一计划10:20、硬限10:42:21；O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1730 原移动同源迹与同一饱和盘
+
+- [R1730](results/R1730-original-moving-isogeny-trace-coordinate-on-the-saturated-Abel-disk.md)把同一原源盘的全部移动p商锁为完整F(v³)−zvG(v³)=0；P_z=V^(p+1)+pL_z是实际整族。全p次幂和S_p/p²=zE(z³)整，原w_tr=−(S_p/p²)³/3给Z_p单位盘自同构，首位C_tr=−B₀³/[A₁⁶]·{1+3p(U+6V₁)/B₀}。完整边缘留数付全部高分母尾，原整M常项及NormG锁真K⁶。原whole的Möbius周期准确变成L̄_z^m−L̄₀^m的同一r系数；P2/P3两自由槽照留。换盘后的首位是N_y+(δ_tr+u_ℓw₀−e_trw₀)D，于I/pI全体同用一个Fp数字；D=0仍须N_y=0，未付指定失配。
+- 冻结60eee1de878b3d3317b08df74708d91d8180e8ec；O2全文独审PASS，root全文终核。亲回读R1374.23–26a、R1682全文、R1672原r/P2/P3，结合已读R1486§4及GH原23.10/Prop23.11。实际对偶同源锁矩阵第二列和负号，闭盘全部商由有限平坦特征多项式及刚性恒等原理延续，不把固定w_C当变动CM挠参数。
+- 更大圆盘逐层亏界控制完整F/G与D_z，p次幂和留数j≥3全入p²。Eisenstein常项归约得L₀(0)=B₀⁻¹(1−pU/B₀)，NormG的负号给K^q=−B₀(1+p(U+3V₁)/B₀)，再用(K⁶)^p=[K̄⁶] modp²准确得C_tr中的U+6V₁。所有式连w=0成立。
+- 原Möbius换元外权为T b⁻²G⁻³/A₁，差项只读v³倍数，外窗至X^(k−1)；两ρ槽未求解。L₀(𝕋)=0严格来自yx₀−x₀y在I/pI的作用，不借ambient单射。首位的−e_trw₀及u_ℓw₀共修同一δ，D零、浅三端、inactive及完整G★保留。
+- H旧态逐字归档handoff-archive-2026-12-01-before-moving-isogeny-trace.md，压缩仅改入口；1727单推b704a20a5107fa1828b6a6e2350d54e65acee161。最近真实pull09:42:21、两README空差异，计划10:20/硬限10:42:21。1732待root全审；1731、1733继续原全局消费。O0–O6全OPEN，无数学程序。
