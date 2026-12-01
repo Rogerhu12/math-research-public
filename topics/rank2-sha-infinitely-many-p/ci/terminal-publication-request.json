@@ -1,23 +1,19 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "prepared_utc": "2026-12-01 04:37:25 UTC",
+  "prepared_utc": "2026-12-01 04:47:35 UTC",
   "capacity": {
-    "checked_utc": "2026-12-01 04:37:25 UTC",
-    "unfinished_jobs": 7,
+    "checked_utc": "2026-12-01 04:47:35 UTC",
+    "unfinished_jobs": 6,
     "new_jobs": 1,
     "checked_all_15_repositories": true,
     "errors": [],
     "details": [
       {
-        "run": 46576938227,
+        "run": 46578139330,
         "unfinished": 1
       },
       {
         "run": 46575635667,
-        "unfinished": 1
-      },
-      {
-        "run": 46575349529,
         "unfinished": 1
       },
       {
@@ -40,38 +36,16 @@
   },
   "conclusions": [
     {
-      "id": "regular-ring-complete-second-binomial-moment",
-      "path": "results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md",
-      "blob": "90b5b2810f37ef30c6808dafce18e4f14a7f6141",
-      "message": "Force the full second binomial moment to vanish and obtain an actual second integral difference at every regular ring prime",
-      "summary": "bad下原regular层y_t对每普通t均零，J²首负类由其正child和正tester互反杀掉；原A落J³，全部0/1/2 binomial矩在E(L)被d除。精确wrap给Norm零真点B、X²B=P；无三普通类零或盲迭代假设。",
-      "log": "根核J/J²及J²/J³全O自由、finite-flat torsor generic注入保持两p处usual、ordinary marks局部split的FS；修y_empty引用次序，rank4 tester及固定isogeny明列。逐项核XD₂=binom(d,2)−σD₁，cohom J³只宣实际X²根，保原full Hall/两32旗。",
+      "id": "regular-ring-complete-local-circle-and-oriented-edges",
+      "path": "results/R1082-the-complete-local-circle-and-oriented-gaussian-edges-at-a-regular-prime.md",
+      "blob": "5e9cda4e192f0d2a429db3dc7ffbf750cafe80ad",
+      "message": "Identify the full local first ring-class jet in a common Whittaker frame and retain the oriented Gaussian edges",
+      "summary": "真Whittaker矩阵由完整字符表给群环常一阶；全乘法律defect=((ℓ+1)/m)N_C，故mod(p^a,I^(p−1))为真表示，深2a给全圈。整split toric线为两水平边差；固定B7交叉嵌入ρ可处方primitive角，但增广一输入与双差I²代价明分，未宣原global非零。",
+      "log": "根读Helm §3原字符表并逐核trace公式、trivial specialization的PgP缺陷、全circle kernel p部、两个horizontal directions及Γ稳定子p′。补p∤hK假设。Kummerρ在5估值±1且I/K involution反向，独立原K关系；完整有向sum保所有torus元素，禁止把单endpoint塞进τ自身η-period。",
       "handoff_replace": [
         {
-          "old": "03:54 UTC只读探测仍无执行端；03:25至03:54 GitHub接口限额已恢复。公开终端run46574014583已逐推98，最后5e6e393a3d01e26e9c51ae468ef047fa2785b076（04:13:02）；至97的真实逐推回执均在旧档。",
-          "new": "04:35 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46575434896已逐推99–101，最后b40a29a52601b76338cc8b77e60950074df9a093（04:25:03）；至98的真实逐推回执均在旧档。"
-        }
-      ]
-    },
-    {
-      "id": "regular-ring-whole-positive-first-order-usual-lifts",
-      "path": "results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md",
-      "blob": "3afdc63864e87f41e3c4d08a90d2ed253d62b3c8",
-      "message": "Prescribe one regular ring prime that lifts every positive usual Selmer class through its first-order Artin deformation",
-      "summary": "每预定d=p^a可同时固定p-Frob生成、精确ℓ+1深度和旧局地χ，借全mixed Heisenberg中心指定使整个正Sel_d usual一阶提升。闭cochain含k_v∪Z−χ∪w；全unequal lengths、SS有限平坦与joint abelian radical成本均保，ℓ随a选。",
-      "log": "根读Milne I.4.10并核global H²障碍由all-place Sha¹=0解除（Cheb及central−1）；socle独立→真joint Kummer像和各mixed中心可调，保持额外abelian overF全部radicals。ℓ regular使旧类唯一coboundary，Fr_Q中心作用χKdet=1、平方2为单位；normalized tame slope由同δ*符号锁定，不把whole usual换残余群。"
-    },
-    {
-      "id": "regular-prescribed-cubic-integral-difference",
-      "path": "results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md",
-      "blob": "e2496794d1dfc84a8957a67e0bc02cc444da33f6",
-      "message": "Obtain a cubic integral difference of the complete original genus point at the prescribed regular primes",
-      "summary": "特殊regularℓ上用整个正usual一阶lift减真实z_t，保t处原FS奇异值与全部usual条件；负Z互反使第三首类0，A落J⁴。实际D₃ wrap给Norm零C、X³C=P。每a独立选ℓ，不把有限深度推广固定ℓ无限迭代。",
-      "log": "根核X²:R/J²≅J²/J⁴、c作用的末项误差经真负投影处理、subtract actual usual lift无新singular及两p处flat exactness；逐核D₃P=binom(d,3)Q−σD₂Q和D₂Q=binom(d,2)B−σD₁B，真点三次根并非formal cohom source替换。",
-      "handoff_replace": [
-        {
-          "old": "完整迹非零仍待；rank1参考、非零L、局地unit均不能冒充原读数。",
-          "new": "完整迹非零仍待。[整二阶矩](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)在每regularℓ的bad下给J³及真X²根；另[全positive一阶usual处方](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)经真实mixed Heisenberg中心选新ℓ，使[真三次差分](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)有X³C=P。每次仅预定有限a；原7读数与这些随ℓ类的实际非零仍欠。"
+          "old": "公开终端run46575434896已逐推99–101，最后b40a29a52601b76338cc8b77e60950074df9a093（04:25:03）；至98的真实逐推回执均在旧档。",
+          "new": "公开终端run46577069399已逐推102–104，最后41fd85111e8dfc5e62049fe45be2fae8edc549c4（04:38:26）；至101的真实逐推回执均在旧档。"
         }
       ]
     }
