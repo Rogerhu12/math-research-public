@@ -1,0 +1,350 @@
+{
+  "schema": "visible-larger-root-continuity216",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "recorded_utc": "2026-12-01 16:31:33 UTC",
+  "previous_checkpoint": {
+    "commit": "f844f841517174200357d9350ead4219668ec093",
+    "path": ".github/publication/visible-larger/session-checkpoint215.json",
+    "bytes": 10075,
+    "git_blob_sha": "60097cc05e6638b6a39c550ff83a921d34abde13",
+    "sha256": "fe5626539ff13ec0b59bca6ce95a9d67279a80c1471553eb01774d1a68c17a3f"
+  },
+  "actual215": {
+    "schema": "actual-publication215-and-independent-original-activations-v1",
+    "session": "Astra-larger-e4e2a2bf-20261126",
+    "original_publication": {
+      "control_commit": "f844f841517174200357d9350ead4219668ec093",
+      "run": 46683410172,
+      "job": 142770691270,
+      "status": "completed",
+      "conclusion": "success",
+      "completed_at": "2026-12-01T15:52:21Z",
+      "whole_log": {
+        "bytes": 23513,
+        "sha256": "548bfa4f24e7e86c14b86694404d82efb4d23ac6b3ef79395fe8cb01ff9a526c",
+        "read": "The actual immutable text was first HEAD-size checked then read in full; no log fragment or sampled scientific result.",
+        "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46683410172/job/142770691270"
+      }
+    },
+    "actual_items": [
+      {
+        "id": "NAV215",
+        "commit": "2d8119b92271f311e55666469b6ef87d41934218",
+        "parent": "937aa0618491fd49b83071c8abb2000359692e81",
+        "attempt": 2,
+        "pull_utc": "2026-12-01T15:51:48.850367+00:00",
+        "topic_before": 199975008,
+        "topic_after": 199975054
+      },
+      {
+        "id": "RET157A1",
+        "commit": "5b8e2350217f4d341121e6491ff51ba562643a4b",
+        "parent": "2d8119b92271f311e55666469b6ef87d41934218",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T15:51:54.070496+00:00",
+        "topic_before": 199975054,
+        "topic_after": 199760662
+      },
+      {
+        "id": "R1284",
+        "commit": "29a834bbf82a5fecbbed871f54458a02fc9c965f",
+        "parent": "5b8e2350217f4d341121e6491ff51ba562643a4b",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T15:52:09.034102+00:00",
+        "topic_before": 199760662,
+        "topic_after": 199771893
+      },
+      {
+        "id": "READ160U2",
+        "commit": "d6d6df3978a5f05a3065361f2c9b8d1272f667fb",
+        "parent": "29a834bbf82a5fecbbed871f54458a02fc9c965f",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T15:52:14.809998+00:00",
+        "topic_before": 199771893,
+        "topic_after": 199773327
+      }
+    ],
+    "original_non_fast_forward": {
+      "item": "NAV215",
+      "candidate": "5471dc256069a3bb9de79025166716275189773d",
+      "observed_utc": "2026-12-01T15:51:47.8613676Z",
+      "resolution": "Immediately actual git pull --rebase, both README identities checked, rebuild only owned pending item, then ordinary successful push on attempt2."
+    },
+    "readme_git_blobs": {
+      "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "root_local_pull": {
+      "actual_pull_utc": "2026-12-01T16:01:42.477650+00:00",
+      "head": "d3bed85ce6ddae96d8fc7d33abc6c05a5c3837e8",
+      "readmes_unchanged": true,
+      "repo": "/dev/shm/visible-larger-e4e2a2bf-public215"
+    },
+    "actual157": {
+      "receipt": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-actual-retirement.json",
+        "bytes": 3522,
+        "git_blob_sha": "73c44920000cc8c050a695299030b537fb15ef90"
+      },
+      "original_science_run": 46591744290,
+      "original_science_result": "Complete original A1 audit returned failure of the numerical gates; not topic completion.",
+      "gross_deleted": 265227,
+      "complete_recovery_recipe_added": 45936,
+      "actual_receipt_added": 3522,
+      "direct_net_bytes": 215769,
+      "item_actual_topic_reduction_including_navigation": 214392,
+      "all_other_source_parameters_original_failure_and_true_parents_preserved": true,
+      "older_retirements_not_recounted": true
+    },
+    "run164": {
+      "source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+      "admin_source_commit": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
+      "control_ref": "visible-larger-run164-control",
+      "control_at_exact_A": true,
+      "launch_ref": "visible-larger-run164-launch",
+      "launch_commit": "fb7d4104e9a0a4cf48e2152f8cd9019757258e19",
+      "launch_request": {
+        "role": "Sole original164 first-launch request bound to actual S/A; prepared only until real retirement capacity",
+        "path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
+        "name": "run164-first-launch-request.json",
+        "bytes": 1797,
+        "sha256": "f6978bf3d8431a7d75600ad4cf1d5dc74b37fae753ab11441578ce0e17ca94f4",
+        "git_blob_sha": "a0f0bdc22b8cc239a635f0b29d711f24732a589b"
+      },
+      "actual_bootstrap_run": 46687999549,
+      "observed_status": "queued",
+      "observed_conclusion": null,
+      "scientific_pid_or_design_dispatch_not_observed_yet": true,
+      "original_main_request": "INACTIVE_MAIN_SOURCE",
+      "all_original_science_full_budget_unchanged": true
+    },
+    "run160_original_unit2_reader": {
+      "published_base": "d6d6df3978a5f05a3065361f2c9b8d1272f667fb",
+      "independent_ref": "visible-larger-run160-unit2-original-report-read",
+      "onefile_control_commit": "99248895f25678981aecb2cbce708c0fd1b2f13b",
+      "active_config": {
+        "role": "Sole original unit2 reader activation; only status changed",
+        "path": ".github/administrative/visible-larger-run160/run160-original-unit2-reports-reader.json",
+        "name": "run160-original-unit2-reports-reader.json",
+        "bytes": 3960,
+        "sha256": "ae8b4c4856f39f8f23df78115fbcc97c04231c33fe19464248563d37586c166c",
+        "git_blob_sha": "ecaf346affb06789b5d24764a407b575a5f4e77f"
+      },
+      "actual_reader_run": 46688053755,
+      "observed_status": "queued",
+      "original_science_run": 46631625352,
+      "custodian_run": 46653663547,
+      "whole_original_archive": {
+        "artifact": 15491087013,
+        "bytes": 165522,
+        "sha256": "9c3db2d4ffe7402c4f96755ee51ca9de04650a7a188d212081d382b1983342f4"
+      },
+      "scope": "Only the three original small text paths to actual public logs; only their identities to Git. No science or dispatch.",
+      "original_exception_body_not_yet_observed": true
+    },
+    "activation_method": "The local host became unavailable while the temporary activation script was being prepared; no local launch command ran. Root created only fresh independent control refs and one-file activation commits through its connected Git controls. There was no API write to main. All scientific S, administrative A and reader source publications are the actual separate ordinary CLI commits above. The reviewed public bootstrap alone will issue the one original scientific CLI dispatch after its real checks.",
+    "next": "Read actual bootstrap/reader returns, retain real complete raw parents and all original budgets. Continue the unresolved whole common-g construction and original same-input refinement. No scientific success or whole-topic completion follows from these administrative outcomes.",
+    "topic_complete": false,
+    "activation_observation_clock_bracket_utc": [
+      "2026-12-01 16:10:53 UTC",
+      "2026-12-01 16:12:56 UTC"
+    ],
+    "recorded_utc": "2026-12-01 16:18:02 UTC"
+  },
+  "actual215_whole_public_log": {
+    "role": "Actual complete public215 administrative job log; HEAD metadata and full byte/hash checked",
+    "path": ".github/publication/visible-larger/public215-whole-job.log",
+    "name": "public215-whole-job.log",
+    "bytes": 23513,
+    "sha256": "548bfa4f24e7e86c14b86694404d82efb4d23ac6b3ef79395fe8cb01ff9a526c",
+    "git_blob_sha": "4c5ea98bd8583db959c3bc1051ef08f695b821d7"
+  },
+  "latest_root_actual_pull": {
+    "actual_pull_utc": "2026-12-01T16:01:42.477650+00:00",
+    "head": "d3bed85ce6ddae96d8fc7d33abc6c05a5c3837e8",
+    "readmes_unchanged": true,
+    "repo": "/dev/shm/visible-larger-e4e2a2bf-public215"
+  },
+  "original_readonly_observation": {
+    "path": ".github/publication/visible-larger/run159-run160-run163-read-only-observation-20261201t162214.json",
+    "bytes": 63691,
+    "git_blob_sha": "11b4a5acbdfb59e6b0eb21ca9dbdb7b8bd2edb80",
+    "sha256": "2849847c9d545bd8ff177ba514b4f4b3eaaede171cdf1365494539cab4f0bd29"
+  },
+  "later_bootstrap_observation": {
+    "recorded_utc": "2026-12-01 16:23:40 UTC",
+    "run164_bootstrap": {
+      "id": 46687999549,
+      "job": 142787220024,
+      "status": "completed",
+      "conclusion": "success",
+      "completed_at": "2026-12-01T16:12:38Z"
+    },
+    "run164_sole_actual_design": {
+      "id": 46688370893,
+      "head_sha": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
+      "created_at": "2026-12-01T16:12:33Z",
+      "status": "queued",
+      "scientific_pid_not_observed": true
+    },
+    "run160_original_unit2_reader": {
+      "id": 46688053755,
+      "job": 142787414412,
+      "status": "completed",
+      "conclusion": "success",
+      "completed_at": "2026-12-01T16:12:57Z",
+      "original_reports_text_not_yet_root_read": true
+    }
+  },
+  "pending216": {
+    "batch": {
+      "role": "Four separate ordinary216 CLI publications, with original run observations through16:23",
+      "path": ".github/publication/visible-larger/batch.json",
+      "name": "batch.json",
+      "bytes": 26086,
+      "sha256": "3ab16ebed86865092d83b343abcfb013df8390af811b52439f98fb13de226527",
+      "git_blob_sha": "449053a0895721d4c43425fab04c008621043236"
+    },
+    "ordinary_items": [
+      {
+        "id": "NAV216",
+        "message": "docs(visible-larger): preserve whole215 history and current original execution responsibilities",
+        "files": []
+      },
+      {
+        "id": "R1285",
+        "message": "math(visible-larger): closed inner-loop obstruction and revised four-mark thick torus",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md",
+            "bytes": 42902,
+            "git_blob_sha": "941596524cd51e7da87c50b1a20a211f861489d8",
+            "sha256": "96195c97bee8db6558182bf8a9b6471f620e2181576d2121b19157011caf18a5",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1286",
+        "message": "math(visible-larger): four material marks force a quantitative image gap",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md",
+            "bytes": 12274,
+            "git_blob_sha": "0ed085db92d799516cffb5fd5d8e6a52b40fdd56",
+            "sha256": "a985bcf5d0eeaf1995e67fc94d6e47b5ef23fc9557582057c129157b6ff886b5",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "ACTUAL215",
+        "message": "docs(visible-larger): record actual215 commits and the two independent original activations",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-actual-publication215-and-original-run164-launch.md",
+            "bytes": 7244,
+            "git_blob_sha": "fa0e8d857b61c6c98c5bfc8659dd2807b5853edc",
+            "sha256": "07f1664c58750f0782ce0a1112951f188fdfb343ec42aa3e4339a075ef399bd5",
+            "expected_sha": null
+          }
+        ]
+      }
+    ],
+    "planning_bounds": [
+      {
+        "id": "NAV216",
+        "topic_bytes_before_future_live_changes": 199773308,
+        "H": 7779,
+        "open": 18843
+      },
+      {
+        "id": "R1285",
+        "topic_bytes_before_future_live_changes": 199818742,
+        "H": 8096,
+        "open": 19666
+      },
+      {
+        "id": "R1286",
+        "topic_bytes_before_future_live_changes": 199833383,
+        "H": 8388,
+        "open": 20399
+      },
+      {
+        "id": "ACTUAL215",
+        "topic_bytes_before_future_live_changes": 199842072,
+        "H": 8710,
+        "open": 20823
+      }
+    ],
+    "base_main": "d6d6df3978a5f05a3065361f2c9b8d1272f667fb",
+    "complete_base_topic_tree": "9ec24f09099684bf565b300895a5ac32c4fbd2bb",
+    "complete_base_topic_bytes": 199773327
+  },
+  "mathematics": {
+    "R1285": {
+      "path": "results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md",
+      "bytes": 42902,
+      "git_blob_sha": "941596524cd51e7da87c50b1a20a211f861489d8",
+      "sha256": "96195c97bee8db6558182bf8a9b6471f620e2181576d2121b19157011caf18a5",
+      "root_whole_read": true,
+      "scope": "Closed inner-loop length/curvature obstruction excludes old rho=.46 exact/two-exact-row ppm target. Revised rho=.4,b=.73,n1024 coupled clock has whole tube, four marks and fixed-N full-neighborhood local inverse. Only small eta constructed; conditional N12000 eta>=1-1e-8 gives ppm. Old34433B paper not published; long-axis extra marks explicitly forbidden."
+    },
+    "R1286": {
+      "path": "results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md",
+      "bytes": 12274,
+      "git_blob_sha": "0ed085db92d799516cffb5fd5d8e6a52b40fdd56",
+      "sha256": "a985bcf5d0eeaf1995e67fc94d6e47b5ef23fc9557582057c129157b6ff886b5",
+      "root_whole_read": true,
+      "scope": "Three exact initial tube metrics, genuine positive-reach covering and whole meridian/half-annulus proof: full1ppm+terminal reach>=.30+four midpoint distance<=1.75 imply every E3 one-sided supdist>1e-4. Ten-wave independent initial tube has positive K total>4pi+.70. No terminal existence."
+    },
+    "next_input": "math_resume prepares a genuinely finite Laurent unit tangent and exact whole/half moments with fixed ten-wave F0; complete real angular degree and full Gram must be accounted, no numerical run number allocated or dispatch. exact_cap_closure supplies the real thick high-to-low-wave reference bridge and s scale L(t)/L0."
+  },
+  "next_retirements_prepared_not_consumed": {
+    "path": ".github/publication/visible-larger/run105-run108-run109-run124-completed-reports-retirement-delivery.json",
+    "bytes": 28494,
+    "git_blob_sha": "dc271badc958f0b1373d08e1adec147b72a31db9",
+    "sha256": "dc822ee3334c4a3a6cc57d873300a82ddc1ba92fb57a552781af6b3ef011dddb",
+    "root_delivery_whole_read": true,
+    "qualification_hook_specs_not_yet_root_reviewed": true,
+    "gross": 357407,
+    "new_recipes": 83711,
+    "net_before_receipts_nav": 273696,
+    "conservative_after_40000_receipt_reserve": 233696,
+    "scope": "105/108/109 true scientific exits zero; only124 standard-reverse/enriched-forward/enriched-reverse completed jobs.124 overall cancelled/standard-forward unknown remains protected;157alreadyretired not recounted."
+  },
+  "environment_and_rate": {
+    "local_host_became_unavailable_before_activation_script_execution": true,
+    "terminated_preparation_cell": "g76:58",
+    "local_activation_never_run": true,
+    "new_owned_control_refs_only_used_connector": true,
+    "no_API_main_writes": true,
+    "actual_PAT_logs_metadata_403": {
+      "observed_tool_time": "2026-12-01 16:29:46 UTC",
+      "remaining": 0,
+      "reset_unix": 1796143077
+    },
+    "next_read_only_retry": "After actual reset16:37:57 UTC; do not hammer exhausted PAT. Actual job log bodies remain unread until whole metadata <100KB."
+  },
+  "next": [
+    "Observe actual216 ordinaryCLI per-item returns and truepull/dualREADME; do not overwrite pending canonical payload.",
+    "Read full164 bootstrap and160 unit2 reader logs only after actual whole-size metadata; bind actual child/PID/full original exception without guessing.",
+    "Review next four-family retirement complete hook/specs/manifests; publish each distinct item and preserve124unknown.",
+    "Continue real nonlinear full common-g proof and new finite tangent input; no partial finish."
+  ],
+  "rules": {
+    "root_readme": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "hourly_actual_pull_required": true,
+    "private_queue_actual_commit": "e8b9eb054e26b3614e5a1b080c87b4ad35e74a47",
+    "science_only_public_actions": true,
+    "root_owns_refs": true,
+    "whole_small_texts_only": true,
+    "topic_max_bytes": 200000000,
+    "H_max_exclusive": 10000,
+    "open_max_exclusive": 30000,
+    "all_scientific_budgets_and_true_parents_preserved": true,
+    "completion": "One connected closed strongC2 movie, fixed SPDg, whole-point/all-t relativeGram<=1e-6; material E3 quotient>=.2diamF0, nonzero image quotient, all reach>=.1diamF0; actual same-input refinement to original numerical floor and multiple whole meshes."
+  },
+  "topic_complete": false
+}
