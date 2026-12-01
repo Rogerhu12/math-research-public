@@ -1,6 +1,6 @@
 {
   "schema": "run160-original-unit2-recovery-request-v1",
-  "authorize": "INACTIVE",
+  "authorize": "CONTINUE_ORIGINAL_RUN160_FROM_COMPLETE_UNIT1",
   "launcher_source_sha256": "ed3e702e9153cd6fd24a74f14634f00d760aea3da3382428795553acef2662be",
   "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
   "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
