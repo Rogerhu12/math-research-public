@@ -59,4 +59,4 @@ R457/R458及R460的54a7(U≤.079)全管/材/δE/三网已交；1962 U=.074、自
 
 原R262四场/三网已交，原厚度仅旧门。所有host中断均非结束；恢复先查场/日志真实终行与队列。API读取不代git pull。
 最新规则核对：2026-12-01 21:58 UTC，标准run46753877294实际公pull/rebase 0e1280fe12256b098b90e24359a2420195b7844d；私同次成功pull a8b9484c3f6c1c5b0afae3b29fb6e934f8754967。三README无差异/QUEUE正确，3d79e275回执根已核。
-已读blob：公根7995ed481ede27c17bd5bc67b80604612403a328；题0fcd0958b4c11d310601a8add083087d6c038b90；私ed9da425aff9f33396e31bb43abfdf086c20f3f7。19:15到首次20:16私真pull漏时约一分钟已明记；API读不代pull。22:43建议同步点未能真pull，宿主仍无且公37active/私0；硬限22:58，恢复即真pull，README变只读差异执行。
+已读blob：公根7995ed481ede27c17bd5bc67b80604612403a328；题0fcd0958b4c11d310601a8add083087d6c038b90；私ed9da425aff9f33396e31bb43abfdf086c20f3f7。19:15到首次20:16私真pull漏时约一分钟已明记；API读不代pull。22:59已过实际一小时：宿主失效且公39active/私0、无本组runner，未能双pull。22:58 API核三README原blob及QUEUE均未变，不代pull；首个执行入口即补真双pull并读规则差异。
