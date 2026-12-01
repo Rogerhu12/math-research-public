@@ -23,13 +23,11 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 [H47再真20](results/R935-twenty-meridian-shooting-steps-on-the-retained-annulus.md)run46554501758/job142326039948，档15445723420/2952731B/3321954290262ns，310新项；由本支H42真66+1续，不混H38真46。末独η1.134787/κτ6.102822/球−.336260，材有限下/采样D=.393176非连续比证。纬y=.605263的(L/(2π√G))²−1=−.754029，是理想等弧后的角Gram；非径长。内/外B−max(A,0)为−1110.0357/−.086764，有限端表未给真实二边K排除。同一g的完整真字段保档，g/reach仍未成。
 
-## R935 stadium：八丘固定g的两种真实大幅输入
+## R935 八丘外带：已证障碍及新的真实鞍面输入
 
-旧427e/6c85的两标终弦被单面正K预算严格排除；固定母双硬盘另有定性间隙，均未量化1e−6，H49未请求。原文/真态见open及[登记](open-r935-r940-registered-subproblems-20261201.md)。[H50真38](computations/r935-h50-eight-curvature-caps-thirty-eight-spatial-steps-20261201.md)run46557143296/档15445215183/680105605236ns，同7df575f1…g，η49.56/κτ478.57/球−.227725，未成；初reach>.509/D0<5.06。H48旧南极错法pair已正读，见原note。
+[旧7df5外带解析刚性](results/R935-the-rigid-exterior-of-the-eight-cap-stadium-along-analytic-isometric-paths.md)：凸补的无穷小刚性、平区Gauss第2j阶及JP完整直线给全部外带随同一刚体；两固定端的原图路径长得全材δmat≤1.04<.3D。覆盖C²空间值解析/有限分段解析，以及任意有限固定XYZ仿射空间内连续精确路径（有限闭Nash盖连通）。不授1e−6缺口，不排一般无限维C²时间连续族。
 
-[H51真实全九载荷](results/R935-a-full-two-witness-chord-with-nine-actual-loads-on-the-eight-cap-metric.md)run46561264342/档15446137435/37532402891ns，前8结各6共48跨路径修正；末选纯双平台0修正，不能称末48步。终材比下≥.30652035，全独η33.825847/κτ8.48959/球−.216493；.84结κ234.714，首平区Hess det10.346，完整g/reach未成。真全参数与S5物理钟保档，首次Path解析失败0科学另记。
-
-[H52真14空间](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)run46562960452/档15445734268/84266122146ns/407项，同7df5。独η9.467136/κτ1.001107/球+2.72e−13，材下/5.06=.33474296，双模型有理幅/标对初导均过。裸种reach>.508不授修后；完整g/reach未成。下一输入改成真实双曲脸与厚.8的全材料，旧H52仅作形状方向。
+旧427e/6c85两标、固定母双盘等限定结论和全部原态在open登记。7df5真H50 38、H51九载荷48跨结/终0、[H52真14](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)各独立；H52 run46562960452/档15445734268/84266122146ns，独η9.467136/κτ1.001107，材下/5.06=.334743但同g/reach未成。接新负K外带，不将旧收敛或计数转移。
 
 ## R940B：两支真实四元数末态与正尺度能量续算
 
