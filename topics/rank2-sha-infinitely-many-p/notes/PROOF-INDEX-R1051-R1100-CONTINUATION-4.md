@@ -263,3 +263,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：在原−55子射线，完整Z=S_Z(1+W)(β−β⁻¹)D5的同一整Hecke主除子给α*、α−∈Q(√35)范数1；真实q处下方p幂剩余本原，α*的指数比为4H′(0)，保留全q+1邻点与p^(2j)整修正。 [完整证明](../results/R1082-two-real-quadratic-primary-hecke-kernel-values.md)。
 
 已证明：固定Q(√35)中可把全部单位及任意预定有限S上的素理想权同时杀掉，并保原分母本原；原period恰为全水平有限理想和之比Bq(D*)=4H′ Bq(ND−)。式中无悬空垂直、单位或无穷修正。 [完整证明](../results/R1082-finite-ideal-ray-sum-for-the-complete-original-cm-period.md)。
+
+已证明：原分子在固定X0(32)全Pic及真2旗交上，权Φp的degree2p−2且单p分母下最小；两次1/2逐标保留，原−959无角读数零、−7比较本原。 [完整证明](../results/R1082-fixed-level-32-sharp-even-angular-weight.md)。

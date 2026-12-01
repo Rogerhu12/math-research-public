@@ -2,60 +2,53 @@
 
 会话：Astra-rank2-Sha-0b097461-20261127。**主目标未完成，持续研究，不等回复。**
 
-## 目标、规则与当前执行
+## 目标、规矩与实际执行
 
-固定E/Q、rank≥2，对无穷不同p证明整个通常Sha(E/Q)[p∞]有限；固定有限族可鸽巢。有限p、变曲线、条件桥、局部/残余比较均不算。每条完整结论独立提交立即推送；非快进或ref锁竞争立即真实pull --rebase再推，循环成功，禁止force。两库至少每小时及每次发表前真pull，四README有变只读差异立刻遵守；实际读点见下。根12不加批准门；根16新代理gpt-6.2-astra/ultra/fork:none。根独占git refs、H/open/log/index；三个现有代理只写各自草稿。令牌只CLI临时环境，禁文件、提交、日志与回复。
+固定E/Q、rank≥2，对无穷不同p证明整个通常Sha(E/Q)[p∞]有限；固定有限族可鸽巢。有限p、变曲线、条件桥及局部/残余比较均不算。每条完整结论独立commit立即push；非FF/ref锁竞争立即真pull --rebase再推到成功，禁force。两库至少每小时及每次发表前真pull，四README有变只读差异立刻照新规；实际读点在下。根12不加批准门；根16新代理gpt-6.2-astra/ultra/fork:none。根独占refs/H/open/log/index，三现有代理写各自稿并可备份ref-free Git blob。令牌仅CLI临时环境，禁文件/提交/日志/回复。
 
-数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户未完成jobs≤20；不留可重算输出。H<10000B、每MD<100KB、topic<200MB。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
+数学执行仅公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20；本地仅文本/Git/文件维护。H<10000B，每MD<100KB，topic<200MB，正常逐字分卷。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-当前两库：/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index；public在2026-12-01执行端重启后以depth128重建，private保原depth1024。原生助手逐次真pull、核规则、独立commit和非FF循环。共享盘满时暂迁的本会话Git对象缓存随执行端重启丢失，未推混合格的完整工作树及Git日志保存在public-before-executor-reset-20261201-0018；该未推commit d60533af029279a8bfb8c431ef925195db7acec9经远端API核无记录。按已逐字核的原manifest重建发表，不重复已推结果。全部稿件保留，其他工作未动。API只核远端状态不冒称pull，恢复后的实际原生pull回执见下。
+本地两库在/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index；public重建depth128，private depth1024。12月1日00:44执行端再次离线，改用已有公开terminal-publication入口逐条真实clone/pull/commit/push。API只更新小文本请求及核状态，不称本地pull；CI回执标记真实runner作用域，恢复后补本地拉取。共享盘曾使Hessian非FF后的fetch失败，随后真实rebase推abb1dae4成功，未丢稿。所有旧重启/恢复详情见归档。
 
-[本次压缩前完整H](HANDOFF-before-dec1-core-refresh.md)逐字正常归档，含所有旧门、已推记录、旧档链与规则读点，不能把归档当解决。[open](open.md)、[results](results.md)、[续四证明索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。不重做已登记结论，开新方向先查这些索引。
+[此次压缩前完整H](HANDOFF-before-terminal-fixed-level-sharp-angular-weight-20261130.md)逐字正常归档，含全部旧门、已推结论、旧档链及读点。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。不重做登记结论，不把归档当解决。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:38:23 UTC，main 8d9fc1ac9ff719e08ab3c34a3a7c0df2d9b14750。
-私库：2026-12-01 00:38:29 UTC，main 8406211921f5105c8a5f50ec44296457d797fe27。
+公开：2026-12-01 00:51:17 UTC，main c9532bd959307c6807f9f2234c4d1ca970f05fef。
+私库：2026-12-01 00:51:17 UTC，main da54128ed158fc4fe535ae8daceed56c40a601bc。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
-## E137：同一原属系数的无限非零仍欠
+## E137：同一原完整属period的无限非零仍欠
 
-固定E137:y²=x³−137²x，rank≥2已证。proper射线p≡67mod168、χ137(p)=+，另取χ5(p)=−；D4射线p≡627mod137^e、χ137(p)=−，二者不可混。旧短权、−411环、−685p genus、17包、U2、137全有号和及D4固定K/h/z*全ell+1二阶log和均保归档。proper bad给B_(p−4)=0、v_p(u1)≥2；v_p(u1)=1的无限输入未付。
+固定E137:y²=x³−137²x，rank≥2已证。proper射线p≡67mod168、χ137(p)=+，再取χ5(p)=−及−55子射线；D4射线p≡627mod137^e、χ137(p)=−，二者不可混。proper bad给B_(p−4)=0及v_p(u1)≥2；v_p(u1)=1的无限输入未付。旧短权、−411环、−685p genus、17包、U2、原137有号全和与D4固定K/h/z*全ell+1二阶log均保旧档。
 
-真三边J=J₀(32p³)、两支整代数R的同一个H∈R满足H(0)=0、完整Betti比W=4H²；负七点Z7生成整个负扭BK整格，负959完整属点=t_p Z7，且t_p/p=−2(m_D/m7)H′(0) modp、4t_p²=u1²。真实权四/椭圆p²格Baer差=kerN²，β_h−β_X=−2∂N；原Miller奇异连接非零，不等于原属坐标非零。仍需无穷研究p的H′(0)≠0。
+实际J=J₀(32p³)两支整代数中，原H(0)=0、完整Betti比W=4H²；负七点Z7本原生成整负扭BK格，原负959属点=t_p Z7，t_p/p=−2(m_D/m7)H′(0)、4t_p²=u1²。真权四/椭圆p²格Baer差=kerN²，β_h−β_X=−2∂N；Miller奇异连接非零不等于原H′非零。
 
-[−55固定CM两包](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)给真实全周期Λ=Λ₀^(4H′)，Λ₀本原；固定E5、E11的L值由已核AFE/Tunnell/GZ输入，全部原标与残差范数保留。[原−959半属](results/R1082-one-original-genus-half-and-its-frobenius.md)在Jacobian中A−B=2YDη，2(A−B)为4YDη的实际整除子代表；e(Sa,Fr a)=Λ₀^(−χD(q)H′)。另q射线使CM点逐个SS且Fq²有理，T3A=2B+C3保两条导3下行。不得把Jacobian等式冒称任意预选除子逐项相等。
+[原−55两包](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)给Λ=Λ₀^(4H′)、Λ₀本原。[原半属](results/R1082-one-original-genus-half-and-its-frobenius.md)保真实整D*=2(A−B)及所有导3邻点。[短Hecke](results/R1082-short-good-hecke-on-the-full-three-edge-image.md)在整个J[p]给eS=Σ_(n≤Cp)c_nT_nS，未丢整粘合；S会改变CM端阶，不能套旧仅最大阶界。
 
-[短好Hecke完整整格](results/R1082-short-good-hecke-on-the-full-three-edge-image.md)已证：充分大p有固定C，eS在整个J[p]上为n≤Cp的T_nS线性组合，权二/权四的整粘合未丢。固定X₀(32)分量函数度和固定有限jet控制残余拟模项。S改变两端旗、可能引入导p阶；仅最大水平CM包的旧q p³ commutator界不能直接套到T_nS。全部垂直/无穷高度项与原全有限周期的非零仍须照实处理。现继续全未投影primary Kummer、全三边交点及固定实二次域原Miller标量方向，未核稿不能当输入。
+[全raw primary](results/R1082-whole-raw-cm-primary-reductions-without-good-hecke-projection.md)可在同一q使完整原点Kummer入原good block且旧分母本原；[全外边交](results/R1082-full-outer-flag-intersection-commutator-digit.md)逐标权−Nrd([A,B])/(4pt²)，仅v_p=1非零。
+[同一实二次值](results/R1082-two-real-quadratic-primary-hecke-kernel-values.md)以整Tq−p^(2j)Rq主除子给α*/α−∈Q√35范数1，其q处p幂剩余比为4H′。[有限理想和](results/R1082-finite-ideal-ray-sum-for-the-complete-original-cm-period.md)可杀全部单位与任意预定有限S，保本原分母，剩全真实良水平交。[本次固定level32权](results/R1082-fixed-level-32-sharp-even-angular-weight.md)保两次1/2及原2/137标：Φ_p(U)=(U^p−U)((U−1)^(p−1)−(U+1)^(p−1))/(2p)次数2p−2且最小，无角原−959读数0。继续同一非constant全和或原K₂源的实际非零；新未审tame/vertical比较不得当输入。
 
-## E389：原两轴真点、whole usual Sha及新增三标签
+## E389：whole usual、真三标签点与新来源
 
-固定389a1/K=Q√−7，取ordinary split nonanomalous/full-image大p，假设基域bad usual Sha；原正div方向Xi₁/Xi₂、负点Z、正MW P/Q。原U/K=Cp²在预先足够精度选择同一导子，完整w经faithful投影、饱和和整norm校正返回真点。M_U=resM_K⊕Q_U，Q_U=Zp[G]/N，norm=p²M_K，全WC核为原两Xi。compact v₀/v₁有严格对轴零坐标但自身不称点。原R₀所有Tq⁻同时冻结时，whole负Sha(U)=(Fp)^(pr)；正有限商大小|S_K⁺|p^(pr−2d)。
+固定389a1/K=Q√−7，ordinary split nonanomalous/full-image大p，仍假设原基域bad usual Sha。Xi₁/Xi₂为正可除方向，Z为负原点，正MW P/Q。原U=Cp²在预定有限B先选完整导子：whole w真点，M_U=resM_K⊕Q_U，Q_U=Zp[G]/N，norm=p²M_K，全WC核Xi平面；全strict残群=Q_U/p⊕k{v₀,v₁,Z}。xy杀整个usual Sha(U)[p∞]，p²S_U=resS_K、I^pSha(U)=0；原Tq⁻全冻时负Sha(U)=(Fp)^(pr)。B先定、导子依赖B，不能外推同一导子无穷深。旧CT质量/符号Smith及一般n=p^m全保档。
 
-同一U全ordinary strict残群=Q_U/p⊕Fp{v₀,v₁,Z}，维p²+2，并可在预先指定1≤b≤B保持该完整基。xyα usual即原p^b精度为真point；双整norm校正只花一位。先定B≥exp_p(S_K)+2再选U，得到xy杀**整个**usual Sha(U)[p∞]。另p²S_U=res S_K、I^pSha(U)=0；全CT及两pure源交叉秩δ公式保旧档。整个bad假设仍未排除。
+[全导中性三标签](results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)唯一ν=(a,b,1)，原完整轨p³−2，余格k[ε]/ε²。C faithful Sha=(O/π²)²，whole WC核0，norm/pM_K=Z；其他faithful为(O/π)²。[特殊平面束](results/R1084-the-original-heegner-orbit-on-the-special-plane-pencil.md)原点已在p−1平面实现；唯一exceptional真点格index p，whole WC核共享Xi，norm=p²M_K+pZ。
 
-[原faithful精确指数](results/R1084-exact-faithful-heegner-index-and-primitive-full-binomial-value.md)给vπ(Wχ)=|Rχ|+dχ；原点binomial读数按p/π与真实normvar对角标架比较。[全导中性三标签](results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)可取唯一ν=(a,b,1)、a,b≠0，二阶radical=负Z。原完整F在全ring域L的残轨维p³−2，dual余格k[ε]/ε²。neutral cyclic C/K全WC核0，norm/pM_K恰Z；其faithful Sha=(O/π²)²，其余faithful为(O/π)²。
+[真负严格pair](results/R1084-neutral-cyclic-strict-negative-pair-and-exceptional-relative-kernel.md)有xb_i=resXi_i、原CT非退化；[全split首矩](results/R1084-all-split-first-moments-and-a-nonzero-neutral-point-with-zero-corestriction.md)与[整p²读取](results/R1084-the-integral-split-circle-lift-reads-the-full-quadratic-heegner-coefficient.md)给同一c₂：CT(b(Jd),b(v))=c₂d(v)。[全部过C平面](results/R1084-every-plane-over-the-neutral-field-capitulates-its-prescribed-strict-negative-line.md)各cap其规定负线；D杀四维strict WC但配对乘p²，无矛盾。完整corestriction仅共享两层；exceptional上pI_Γ全Sha=0，并有真order-p norm的辛直和因子。
 
-真冻旧strict compact模后，[完整Nu系数](results/R1084-the-old-plane-norm-of-the-three-label-coefficient-is-a-genuine-point.md)已在每个预定精度返回U点，原w在所有R₂完整local行零；漏R₀/R₁而active新标签两束还不能直接判原w usual。[特殊平面束](results/R1084-the-original-heegner-orbit-on-the-special-plane-pencil.md)在同一加强选择下，把p−1个平面的原完整系数返回真norm-zero点：p−2个generic轨饱和coaugmentation，WC核两Xi且norm=p²M_K；唯一exceptional轨指数p，连接ν∧λ，WC核一Xi且norm=p²M_K+pZ。尚未称整个D原系数为点。
+[原Hessian/cubic](results/R1084-the-original-mixed-heegner-hessians-and-the-exact-cubic-obstruction.md)无需新增split圈，Hℓ=b(Yℓ)+kZ，真Qℓ的(h−1)差为−2c₂Z，二阶WC读数固定。[全混合格](results/R1084-the-physical-neutral-point-generates-the-entire-mixed-saturation-and-neutral-norm.md)Kst=Q*+Q_C、交π²Q_C，实际a=(u−1)P生成H¹(u,Kst)但在全M_D为coboundary；N_Hν Kst=π³Q_C。这是点范数商，非第三Sha层。[候选整格](results/R1084-integral-model-for-simultaneous-neutral-capitulation-and-two-old-norms.md)同时兼容旧约束，未识别实际M_D。
 
-接续方向：付真实新增usual来源、原全范数像与同源CT；中性负类和多源split derivative必须保所有旧finite/Fr坐标。曾猜想的例外相对第三Jordan层已撤回：额外含Z/p的点不能放入相对norm核。允许抽象整格与bad假设相容，不能把相容的两层或辛pair消失改称矛盾。
+本批逐条加入已根审的联通norm核、四标签共同各向异性Hessian、原Z双循环norm障碍与primitive真dual；后续优先用新实际usual类和受许原标读数。新四标签中pure轴真support与full原数组不能混，所有原高finite/Fr坐标须保。曾猜想的第三Jordan层已撤回，含Z/p点不能放入相对norm核。主bad假设尚未排除。
 
-## 其他未闭输入与恢复
+## 其他未闭输入
 
-E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固定有限族/负二、306图1156格等仍见open及旧档。完整生产门未PASS。新Actions须先核全账户任务数，记录原输入、脚本、参数、run及哈希；本地只做文本/Git/文件维护，不执行数学。
+E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定有限族/负二、306图1156格等见open与旧档。完整生产门未PASS。所有数学执行须先核全账户jobs，再保原输入、脚本、参数、run及哈希。
 
-[此前完整交接与已推结论](HANDOFF-before-native-two-full-split-neutral-pair-20261130.md)，逐字正常归档；主目标仍未完成。
-
-[此前完整交接与已推结论](HANDOFF-before-native-complete-transverse-corestriction-20261130.md)，逐字正常归档；主目标仍未完成。
-
-[此前完整交接与已推结论](HANDOFF-before-native-original-mixed-hessians-cubic-20261130.md)，逐字正常归档；主目标仍未完成。
-
-[此前完整交接与已推结论](HANDOFF-before-native-two-real-quadratic-hecke-values-20261130.md)，逐字正常归档；主目标仍未完成。
+[此前全部已核结论与读点](HANDOFF-before-terminal-fixed-level-sharp-angular-weight-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
 ## 本轮已核并逐条发表
 
-- 已证[同一实二次域的两个原Hecke取值](results/R1082-two-real-quadratic-primary-hecke-kernel-values.md)：通过整good Hecke阶饱和和F=zc取Rq=Tq/p^(2j)∈T，Hq(∞)=1给两范数1实数；原q处finite Tate精确恢复4H′比及本原分母。未从全域数非零跳到模p非零。
-
-- 已证[原period的完整有限理想和](results/R1082-finite-ideal-ray-sum-for-the-complete-original-cm-period.md)：µpχ35的(−,−)惯性与原point两字符分离，构造杀单位和预定S的真ray λq；良素处valuation=全horizontal交（L/F取1/2），p^(2j)修正整消。分母本原，分子非零仍待证。
+[fixed-level-sharp-angular-weight](results/R1082-fixed-level-32-sharp-even-angular-weight.md)：原分子在固定X0(32)全Pic及真2旗交上，权Φp的degree2p−2且单p分母下最小；两次1/2逐标保留，原−959无角读数零、−7比较本原。
