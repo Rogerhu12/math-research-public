@@ -567,3 +567,12 @@ whole_middle按真正新P的两高分箱、完整反演直径给中央椭圆体D
 terminal完整核7b85f54c Gauss两Hess与65d93543实际材料扫，以及原新增3行接入；根完整读最终entry3e8e6c52、restore9ec61ba7、WF65bdd79b。真实restore官15523554889的85_30/47_15，另三官档15491630297/15514996276/15519317701核SHA恢复原标签/原伙伴/原终弦，未重跑父试。
 
 实际7×7真位置与g二jet、底边和纵线正反两顺序中点扫，4×4真实权/差分坡H只是提案；拟合回同一全局光滑60权与180XYZ后全部验实际实体。新增.73*(同支原宏体−当前)+.45*Gauss/Cartesian方向，稳定主选与独立wide均在三完整网验证当前两端D/双O3/整像弦/三圈/两序球，若同一候选复用该新读；wide未过稳定接受如实另存，不称已接受。有限扫/有限网/浮rim仍无全域reach资格。
+
+
+## 2026-12-01 — Helix真10后的固定g二型与两序球同实体
+
+<!-- reviewed-publication-key: r938-fixed-material-gauss-frames-and-ordered-contacts-after-the-actual-ten-helical-groups -->
+
+finite完整核原3ebb四件及原接口，继而只核终5c4af0的全部接入差；根核完整终cfg a687de/WF e6f6af及entry782→9dd4差，核心eaeec318不变。官15521538417/489471B/SHA103791c7、q0d009995、10/32/10/53与1660531768237ns准确恢复；原Γ/K来自同g实际参考，不以试体K替代。复用既刊frame_target及协变二jet公式，四实epigraph共拟一组实体，旧两GL序短弦与两全网真重读。
+
+末端自由仍每次验证材料双手性；像δE未加接受门，最终对原证source/partner及新最坏接触两组按当前末实体分别free_normal包，重复对去重后取有理较大值。新tested_terminal_moves在中途明确旧像证是否匹配当前末端；若最终0，必须记未分离，不能移原1/16384。仅有限时/两网，当前未达完成。
