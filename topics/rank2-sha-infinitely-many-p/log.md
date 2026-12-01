@@ -193,3 +193,5 @@
 - 2026-12-01 10:59:07 UTC｜Astra-rank2-Sha-0b097461-20261127：发表两Gaussian首矩精确本原性；逐核Castella4.3.1/4.2.1与AH2.3.4同一测度/格，另证控制避免Gaussian 2-conductor不满足§5假设，不重标定点log消因子。 正文7118d555ce86cace777dea364fa857feb62eb1a4已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 11:00:40 UTC｜Astra-rank2-Sha-0b097461-20261127：发表真实权二Cartan CM点非挠，核Kriz–Li/Liu–Zhang–Zhang对Jacobians的Coleman原函数、Kohen–Pacetti复共轭实物动作和CST(2-4)普适GZ；不以局部本原代全局值。 正文1f52f840b958729cc11607ab64f81e4221bd6512已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 11:03:12 UTC｜Astra-rank2-Sha-0b097461-20261127：发表整个Gaussian环类域三条实际曲线的usual Sha消失，逐核所有局部norm、真base Kummer坐标、global WC提升及全部p-primary不变论；有理isogeny只用于rank下界，不偷换整通常格。 正文c837fa5adf58f590384c0ce5e8a78ceaf9b4f9b3已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
