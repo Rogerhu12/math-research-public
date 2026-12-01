@@ -144,3 +144,21 @@ $$
  \tfrac12(\operatorname{tr}P+\operatorname{tr}Q)\le\sum_i u_i\cdot Y_i-\text{required lower level}.
 $$
 For completeness, an SVD $C=U\Sigma V^{\mathsf T}$ achieves the minimum trace with $P=U\Sigma U^{\mathsf T}$, $Q=V\Sigma V^{\mathsf T}$. Positivity tested on each pair of matching singular vectors with opposite sign gives the converse after summation. Choosing either direction independently is legitimate. Two positive levels at different times cannot be added. Finite labelled evaluations supply valid lower bounds for the complete labelled supremum. A small fitted residual supplies an upper bound only on the set actually covered, and conversion of a material lower bound to a lower bound divided by $D$ still requires an upper bound for the complete initial diameter.
+
+## 7. Reachable reverse load after a shared Cartesian displacement
+
+Consider fixed initial labels $X\in\mathbb R^{m\times 3}$ and a proposed terminal position $Y\in\mathbb R^{m\times 3}$. The same scalar material fields give every Cartesian component of a further displacement. Write $Y'=Y+Kq$, where $K\in\mathbb R^{m\times n}$ is their terminal value matrix and $q\in\mathbb R^{n\times3}$ contains their true spatial coefficients. Let $w\in\mathbb R^{m\times3}$ be any balanced load from Section 6. All calculations below use one time and one set of physical labels. Choose positive coefficient scales $m_i$, put $M=\operatorname{diag}(m_i)$ and $A=w^{\mathsf T}KM^{-1}$. Let $P$ be the orthogonal projection in $\mathbb R^3$ onto $\operatorname{im}A$. The projection is defined also for ranks zero, one and two.
+
+For the reverse material support and an arbitrary starting step $q_0$, put $C=w^{\mathsf T}(Y+Kq_0)$ and $b=\langle w,X\rangle_F$. The maximum possible value of this support over *all* coefficient changes is exactly
+$$
+  b-\|(I-P)C\|_* .
+$$
+Indeed, the mutable part of the covariance is precisely $AZ$ for $Z=M(q-q_0)$, and $(I-P)(C+AZ)=(I-P)C$. Multiplication by an orthogonal projection contracts the nuclear norm. Choosing $Z=-A^\dagger PC$ realizes equality. This assertion concerns all coefficients in the given linear field. A trust bound, another load, curvature, three Gram entries or a contact constraint can reduce the achievable support.
+
+If the present value $b-\|C\|_*$ is below a requested level which is at most this maximum, take the smallest $\lambda\in[0,1]$ such that
+$$
+ b-\|(I-P)C+(1-\lambda)PC\|_*
+$$
+reaches the level. This expression is continuous and nondecreasing in $\lambda$. The square of the singular-value matrix on the right is determined by $C^{\mathsf T}(I-P)C+(1-\lambda)^2 C^{\mathsf T}PC$, a decreasing positive-semidefinite matrix. Taking the trace of its positive square root gives the claim. The correction $-\lambda M^{-1}A^\dagger PC$ has the least $M$-weighted Frobenius norm among all corrections with that **chosen covariance change**, by orthogonal projection in coefficient space. No claim about the least correction among *all* covariances on the same nuclear-norm level is needed.
+
+For the forward orientation the support at $q_0$ is $s=\langle w,Y+Kq_0\rangle_F-\|w^{\mathsf T}X\|_*$. Its derivative in the weighted coordinates is the constant matrix $A^{\mathsf T}$. If the required level is $b_f>s$ and $A\ne0$, the least weighted change is $M^{-1}A^{\mathsf T}(b_f-s)/\|A\|_F^2$. When $A=0$ the support is constant. Each construction uses a single load controlling both components of the full orthogonal group. If $X$ also moves the reverse support has a varying first term and the forward one has a varying covariance, as in Section 6. In a numerical rank truncation the displayed maximum is a maximum over the retained image, while the proposed support must be read back on the true updated endpoint. It supplies a finite-label lower bound in length units. A whole-diameter upper bound is needed to certify the requested ratio.
