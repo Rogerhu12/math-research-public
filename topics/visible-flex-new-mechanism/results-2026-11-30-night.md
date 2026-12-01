@@ -664,3 +664,5 @@
 - [H101全图与剩余补频](results/R935-continuing-each-actual-principal-fifth-work-between-the-earlier-ground-faces.md)。
 
 - [H120六个有限次环](results/R935-six-finite-scaled-ring-searches-with-a-deflated-fifth-work-on-each-material.md)。
+
+- [C三真差四支各一次更新](notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md)。

@@ -114,6 +114,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H120六个有限次环](results/R935-six-finite-scaled-ring-searches-with-a-deflated-fifth-work-on-each-material.md)：三宽×双轴；每次加密先冻结par/x/实际binary q读同g，再新求quartic/几何，离散150bit Sturm不冒充连续证。
 
+- [C三真差四支各一次更新](notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md)：15546184250/新7785682791750ns，四accepted各真1、另四wider绑定；.29955881947仍<.3，κ用Dsample而材用DU，全为浮观察。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
