@@ -156,3 +156,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已付原短C的完整ordinary norm=ky_C，以及同一J的实际negative两槽norm测试；仅有ky_C为范数不自动给其负号提升。当前需使(g+ker cor)∩rad B_(J,C)非空（可解必y_C∈K1，且不会三槽提升），并保该源在所需第二transfer中的配对。[完整证明](results/R1082-the-fixed-short-inert-circle-supplies-an-ordinary-norm-with-a-two-slot-test-for-a-negative-faithful-norm.md)。
 
 新t的实际二阶有限读数已给δ_JZ在该C的真分裂（等价Z为JC/C点范数），其H恰K1；这同时令普通有限cor像正号落K1，故并未给与δ_JZ非零配对的同源范数。继续保同一实际点来源寻找该配对，不能挪用原t₀的u(t₀)单位。[完整证明](results/R1082-a-new-inert-prime-detects-the-second-finite-coefficient-and-makes-the-fixed-negative-point-a-true-norm.md)。
+
+原固定短C的整个负椭圆Sha已明确为忠实负群，且对z²保各偶长块一半；若原忠实首类y_C不等于严格正点X₀，则实际β_X₀≠0并有真正负CT对偶。下一门仍是该同一对偶从指定CJ的通常cor来源，不能以有限非退化替代norm。[完整证明](results/R1082-the-full-negative-elliptic-cassels-tate-group-over-the-original-short-inert-circle.md)。
