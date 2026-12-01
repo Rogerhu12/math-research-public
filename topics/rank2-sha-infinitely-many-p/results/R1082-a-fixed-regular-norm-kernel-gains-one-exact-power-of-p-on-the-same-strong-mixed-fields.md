@@ -1,0 +1,45 @@
+# A fixed regular norm kernel gains one exact power of p on the same strong mixed fields
+
+**已证明。** 固定一个短分裂辅助素数的度 $p$ 范数核 $A$，它在 $K$ 上的有限通常 $\Sha[p^\infty]$ 已被 $p$ 杀掉。保留原终端旧标和其后选定的强惯素数。对它们给出的每一条度 $p$ 混合射线，原有限群忠实限制到该射线的通常 $\Sha$ 模其最大可除子群，而且像恰等于该有限商的 $p$ 倍。原来的每个非零类都由同一辅助簇在此域的真实 $p^2$ 阶类除一次，其有限商不容许第二次除法。无须假设新出现的全部混合特征都有非挠点。
+
+Let $K=\mathbf Q(\sqrt{-7})$, $E=E_{137}$, $p$ and the old conductor $m$ be as in [the prescribed terminal construction](https://github.com/Rogerhu12/math-research-public/commit/2f13fa8dd30e9afabf7efb13752b210b332f6196). Let $t$ be the strong inert mark, and let $D/K$ be **one of the existing first-layer mixed fields** $D_{1,c}$, $c\ne0$. All $m,t$ are strongly marked, totally ramified in $D/K$. The simultaneous strict subgroup of $\operatorname{Sel}_p(E/K)$ on them is zero. In the transverse structure the group at this conductor is the single line $k\beta^-$, as in [the strong mixed lattice](https://github.com/Rogerhu12/math-research-public/commit/18e2c2a097ff0c528058a15762b639573a2ce71e). Here $k=\mathbf F_p$.
+
+Take a fixed, independent degree-$p$ regular circle $J/K$ of the short-split construction, with conductor disjoint from $mt$, and put $A=\ker(\operatorname{Res}_{J/K}E\to E)$. Use its genuine rank-one complete Heegner component and the finite $p$-annihilator for its whole usual $\Sha$ proved in [the integral short-circle length bound](R1082-the-complete-short-split-circle-heegner-point-bounds-the-length-of-its-faithful-usual-tate-shafarevich-group.md). The regular conductor has trivial local $H^1(K_v,E[p])$, and its unramified degree-$p$ base changes preserve absence of a Frobenius eigenvalue $1$: the residual Frobenius has order prime to $p$ and has no fixed vector. Each old rational mark and $t$ is inert and principal over $K$ and therefore splits completely in the regular ring circle $J$. All groups and point lattices are taken in their $p$-parts. For an abelian variety $B/M$ put
+$$
+\mathcal S_M(B)=\varprojlim_j\operatorname{Sel}_{p^j}(B/M),\qquad
+S_M(B)=\Sha(B/M)[p^\infty]/\Sha(B/M)[p^\infty]_{\rm div}.
+$$
+
+## The entire strict group for the fixed variety
+
+Write $z=\sigma^{1/2}-\sigma^{-1/2}$ for an odd uniformizer for $A$, where $\sigma$ generates $\operatorname{Gal}(J/K)$. The true $z$-Selmer group of $A$ is $\operatorname{Sel}_p(E/K)$ in the diagonal. At the regular conductor the entire residual cohomology vanishes. At other tame places the unramified norm kernel has the elliptic finite residual condition; at the study prime use the same integral unramified finite descent, and at the fixed bad places the components have prime-to-$p$ order. The coefficient inclusion $A[z]\hookrightarrow A[p]$ induces an injection on global $H^1$, since the quotient has a filtration by $E[p]$, with no global invariant vectors. The $z$-socle in $\operatorname{Sel}_p(A/K)$ is exactly the image of $\operatorname{Sel}_z(A/K)$: the Kummer conditions on a preimage agree by the common map into $H^1(K_v,A)$, and the coefficient exact sequence gives the assertion on the kernel of $z$. At each of $m,t$ the regular field splits, and the local inclusion on $H^1$ is injective, since it is induced by a split injection of constant label spaces. Thus a nonzero simultaneously strict subgroup in $\operatorname{Sel}_p(A/K)$ would have a nonzero $z$-socle yielding a strict class of $E$ on all $m,t$. This is impossible. The same proof applies to $A^\vee$. Indeed the map $\sigma^{1/2}-\sigma^{-1/2}$ from the coinvariant label to the augmentation label is an integral isomorphism over $K$ and its two diagonal residual frames differ by a unit. No additional Frobenius evaluations at the short prime and no further selection of $t$ have been used.
+
+For every $f\in\operatorname{Sel}_p(A/D)$ its corestriction is zero. It is finite everywhere, and at $m,t$ the point norm reduces to $p$ times the residue point. Here the regular circle splits and $A$ is a product of good elliptic curves, so all these local finite values are zero. Apply the strict vanishing just proved. This also holds for $A^\vee$. The complete compact corestriction has image $p\mathcal S_K(A)$, by divisibility in the actual inverse limit and by norms of restrictions, exactly as for the original elliptic curve. All varieties used in this descent have zero global rational $p$-torsion, by the filtrations of their labels in the compositum of the indicated $p$-extensions.
+
+## Restriction on the finite nondivisible quotient
+
+Put $R=\ker(N:\operatorname{Res}_{D/K}A\to A)$. Then
+$$
+ \mathcal S_D(A)=\operatorname{res}\mathcal S_K(A)\oplus\mathcal S_K(R).
+$$
+In fact the image of compact $\mathcal S_K(R)$ is saturated in $\mathcal S_D(A)$: the residual coefficient sequence $0\to R[p]\to\operatorname{Res}_{D/K}A[p]\to A[p]\to0$ is injective on the first cohomology term since $A[p](K)=0$, and compact reduction is injective modulo $p$. Rationally the norm kernel is the stated relative factor by the rational projection idempotents. The whole compact norm formula supplies the other integral summand.
+
+Now let $\alpha\in\Sha(A/K)[p]$ whose restriction belongs to the divisible subgroup over $D$. Choose $u\in\operatorname{Sel}_p(A/K)$ above $\alpha$. Then $\operatorname{res}u$ has a compact lift over $D$: lift the restricted divisible Weil–Châtelet class compatibly and adjust by a true point modulo $p$ using the compact Kummer sequence. By the displayed splitting some $u_0\in\mathcal S_K(A)/p$ has the property that $\operatorname{res}(u-u_0)$ comes from $\operatorname{Sel}_p(R/K)$. Its unique lift to $H^1(K,R[p])$ is the diagonal of $u-u_0$, since the diagonal has norm $p=0$ on coefficients. At a marked prime the image of this diagonal lift in $H^1(K_v,R)$ is the norm boundary of a point representing the finite elliptic-product Kummer $u-u_0$. A residual division $H$ of the point gives the norm preimage $\Delta H$ since $N\Delta H=pH$. Finiteness for $R$ therefore forces the local point to be a true norm, whose residue is a multiple of $p$. Thus $u-u_0$ is strict at all marked primes. By the first section $u=u_0$, so $\alpha$ was already divisible over $K$. Since $\Sha(A/K)[p^\infty]$ is finite elementary, this proves
+$$
+ \operatorname{res}:S_K(A)\hookrightarrow S_D(A).
+$$
+The same conclusion holds for the dual. Perfect Cassels–Tate duality on the finite quotients and adjunction now show $\operatorname{cor}:S_D(A)\twoheadrightarrow S_K(A)$ and similarly for $A^\vee$.
+
+## The integral group-ring identity
+
+Set $G=\operatorname{Gal}(DJ/K)\simeq C_p^2$. On $W=\operatorname{Res}_{D/K}(A_D)$ the integer group-ring label is the kernel of the norm for the $J$-direction in $\mathbf Z[G]$. Summing the norm operators for the $p+1$ order-$p$ subgroups $H\subset G$ gives $p+N_G$ integrally, by counting the identity and each nonidentity element. The term $N_G$ vanishes on $W$, as does the norm for $H=\operatorname{Gal}(DJ/D)$.
+
+For $H=\operatorname{Gal}(DJ/J)$ its norm is restriction composed with corestriction for $A/D$ over $K$. For any remaining $H$ let $C'=(DJ)^H$. The full $H$-norm on $W$ maps into the actual norm kernel $A_{C'}$ of $C'/K$, and the return arrow is the pullback of that subvariety. Concretely $H$ is complementary to the $J$-direction, so applying the $J$-norm after the $H$-norm sums all of $G$; in coordinates these are the sums along the $H$-fibers and then the sum of their $p$ values. The image has total zero. This gives the factorization integrally, without dividing by $p$. The conductor of $C'$ contains every old mark and $t$, with the same transverse condition, and the additional regular conductor with trivial residual cohomology. Thus $\operatorname{Sel}_{\sigma'-1}(A_{C'}/K)=k\beta$. The same rank-parity and even finite-quotient theorem of Mazur–Rubin used on the first-layer mixed fields implies the compact rank is one and the finite nondivisible quotient of $\Sha(A_{C'}/K)[p^\infty]$ is zero. This conclusion allows its entire $p$-primary group to be divisible when the faithful point component is absent. Every homomorphism carries divisible classes into divisible classes.
+
+Applying the integral identity on the actual usual Weil–Châtelet groups and passing to the finite quotients therefore gives
+$$
+ p\,\mathrm{id}_{S_D(A)}=\operatorname{res}_{D/K}\operatorname{cor}_{D/K}.
+$$
+By surjectivity of corestriction and injectivity of restriction, $pS_D(A)=\operatorname{res}S_K(A)$ and $p^2 S_D(A)=0$. Every nonzero $\alpha\in S_K(A)$ has a root $Y\in S_D(A)$ of order exactly $p^2$, and every such root with $pY=\operatorname{res}\alpha$ has $\operatorname{cor}Y=\alpha$. The corresponding assertion $pY=\operatorname{res}\alpha$ in the actual usual group follows by adjusting a representative of $Y$ by a divisible class. In particular no second $p$-division is possible there. The number of order-$p^2$ elementary factors of $S_D(A)$ is exactly $\dim_k S_K(A)$.
+
+The construction puts both the old finite class and its first ordinary root on the same fixed auxiliary abelian variety. The roots are over $D$. It gives no $p$-division of $\alpha$ over $K$ and no nondivisibility statement about the original elliptic $\xi$.
