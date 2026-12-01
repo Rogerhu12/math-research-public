@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：49eb4c2486559362fabafc5a506f0a499d629c55**（2026-12-01 03:56:08 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 03:24:20至5a7f0ab5，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0324.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：e432e35b995b038041a60f95490bdc122b888ccc**（2026-12-01 03:58:42 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 03:24:20至5a7f0ab5，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0324.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近03:24:20已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-actual-bad-prime-readout.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-integral-whole-Hecke-digits.md)、[完整open前态](open-archive-2026-12-01-before-integral-whole-Hecke-digits.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -32,15 +32,17 @@ R1631/34同L给原V或V_n的类群/Selmer下界，后者n=kp不冒代原V；R163
 
 [端点勘误](notes/2026-12-01-reflected-M-endpoints-correction.md)：新M固定M(0)=1，附加M(1)=χw(1)^p可零；R1655/57证明不用误句，旧变量规范不改。
 
-[R1664](results/R1664-original-actual-negative-Hasse-carry-and-complete-bad-prime-weight-four-readout.md)以真实整Bol差pX/36和两端全留数，确定自然负参考U_p/p的CM标量为−ξ⁻¹e_H(T)。接回同一actualΩ的Y首p和全SS双极，得到整条坏后级数ξ⁻¹j_b(KΩ−e_H−Z_T/A)；KΩ为真实∞槽，Z_T保所有θ_t^(p+1)。前m个实际坏槽共同检测纯格剩余类，原格内换lift不变。高权H₁²的全补偿另给KΩ−ℓ_H及(𝒥T−Z_T)/A，未从裸权四单射跳到高权或指定I/pI行。
+R1664完整Bol整差与两端全留数付自然负CM标量−ξ⁻¹e_H，actual坏后为ξ⁻¹j_b(KΩ−e_H−Z_T/A)。前m坏槽检测整个pure，未从裸权四单射推指定whole行。全部真实SS/CM项仍保；高权补偿由R1666接回。
 
-[R1662](results/R1662-original-weight-four-meromorphic-references-complete-divided-Hecke-law-and-CM-line.md)在同一字面Hasse整提升上证明所有正权四参考的整个U_p展开被p²整除；原负pure参考的U_p/p只余真实CM线，任意换lift可改变其标量。完整高度二Cartier保所有A根与附加1，普通点一阶亦由同一car输入读取；两次整除中的ghost、σ及反射尺度全付。尚未把字面参考代成actualΩ，原首p和SS极部必须接回；P2/P3零支独立保留。
+R1662字面正权四参考整个U_p∈p²，负pure参考除p仅余CM线；字面lift的该标量可变。原首p和SS全项由R1664/66接回，P2/P3零支独立保留。
 
 R1655完整弱Bol保唯一∞槽及附加1，真核偏置−135P₀/1792与补偿(6)不可删；R1657对全部有理代表给24d+82≥k（两自由低槽保留）。原物理低高度/全弱测试箭头仍待。R1650/53整权p+3两块前T_p/p同构、反Smith=(1,p,…,p)，真实平方共轭4Q_H²；小斜率1−1/(2d₀)重2d₀，d₀=1恰母Gram非零，不能假单位。P3的原D(r)、P2全偏置及全部零支独立保留。
 
 R1646/48原Witt两ghost、CM全−p³递推、全p倍槽和物理Hodge商沿前态；P2的完整除p伴随精确消去后只回原偏置，某惰性cℓ非零不代指定失配。R1641母与p²log四混合、R1637全端点块、R1633完整外Frob、R1629原函数全尾沿完整前态。全部真行/母Gram零支及原两尖固定槽保留；R1565九素DONE。
 
 ### O4：真实whole格与下一p障碍
+
+[R1668](results/R1668-original-whole-MW-corrected-negative-test-and-integral-Hecke-first-digits.md)把已确定的负 κ_pol 完整代入原 whole-MW 障碍：负测试及其导数同时减 η★D_tail、η★D_tail′，SS、三CM和∞ proper乘积全保。剩余 C⁰(GΩ) 由指定整 Hecke 元 a_(r,s) 的模p²坐标读取；只在完整和上除p，所有外系数不添σ。真实对照 G†=bX^(n−1) 给 C⁰(G†)=−y★/16 为单位，却严格不在 V_M，不能用它替换指定 whole 行。原高 G★、critical/top、inactive 与导数商仍在，实际 Ob 非零待证。
 
 [R1660](results/R1660-original-simple-pole-Cartier-reader-actual-Xi-kernel-and-complete-weighted-boundaries.md)把同一actual简单极的第p个jet写成deg≤p多项式W₁的全SS值/导数、H₀两项及完整Hodge卷积，直接代入R1651的a₋₁W+a₋₂W′。真实ΞΩ/12=zS/A在全曲线上满足完整Cartier核，保全部原Hecke标记；有极W±则保共同CM留数c_CM和负块唯一cusp槽。两测试首Cartier精确为(c_CM^(1/p)/2)dlogG²+3k₂,₀^(1/p)db，第二次回同一原fixed-P analytic源；先乘ν的db项及全Ob/𝓜限制未删。
 
@@ -54,4 +56,4 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1的R1664/66已付actual全坏槽、θnorm、整高权消失及负κ_pol全点式；正在把它代回原D★与真实整Hecke首digits；R1655/57弱测试高度界仍需原物理低次箭头，不能删真实核carry。global消费R1660同源简单极、原dlogG²与R1651全Ob，继续真实E_M限制；CM/cusp余项和ν先乘次序保持。O2的R1663全Pfaffian及原Selmer维数已付，继续中心单位与strict c>0的同原导数，固定S的指定非零仍待，原同B整塔/高阶零支保留。最近实际pull为Actions03:24:20，两README空差异；03:25 API限流已恢复，03:40回执全文核过。下一次实际pull不晚于04:24:20。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
+R1668已付原D★修正与指定整Hecke首digits，正在对真实饱和母/前驱向量读原总障碍；O1的R1664/66已付actual全坏槽、θnorm和整高权消失；R1655/57弱测试高度界仍需原物理低次箭头，不能删真实核carry。global消费R1660同源简单极、原dlogG²与R1651全Ob，继续真实E_M限制；CM/cusp余项和ν先乘次序保持。O2的R1663全Pfaffian及原Selmer维数已付，继续中心单位与strict c>0的同原导数，固定S的指定非零仍待，原同B整塔/高阶零支保留。最近实际pull为Actions03:24:20，两README空差异；03:25 API限流已恢复，03:40回执全文核过。下一次实际pull不晚于04:24:20。原生恢复即核未推763a73cf。持续工作，不等阶段回复。

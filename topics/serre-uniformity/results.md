@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实际 whole 负测试修正及整 Hecke 首位**：[R1668](results/R1668-original-whole-MW-corrected-negative-test-and-integral-Hecke-first-digits.md)把已确定的负 κ_pol 完整代入原 whole-MW 障碍：负测试及其导数同时减 η★D_tail、η★D_tail′，SS、三CM和∞ proper乘积全保。剩余 C⁰(GΩ) 由指定整 Hecke 元 a_(r,s) 的模p²坐标读取；只在完整和上除p，所有外系数不添σ。真实对照 G†=bX^(n−1) 给 C⁰(G†)=−y★/16 为单位，却严格不在 V_M，不能用它替换指定 whole 行。原高 G★、critical/top、inactive 与导数商仍在，实际 Ob 非零待证。
+
 - **原 Robert 系统的全阶本原性与固定 Frey 端点**：[R1667](results/R1667-original-inert-Robert-primitivity-and-fixed-Frey-Selmer-endpoints.md)在原 s3/4 任意严格类群长度与维数下，对未除的原满导子 Euler 值证明首个非零阶恰为 c，且每个固定 I 都有 K_I≠0⇔K_I,p≠0⇔d(I)=0。Gras 的饱和基仅作系数参数，完整 Hilbert 90、惰性平方检测、类群阶不等式及切换后的 c₀² 递推逐项保留。原 Sel_p(F*) 维数恰 1+d(S)，d(S) 是使原端点本位非零所需的最少外部辅助数；固定 S 仍可全零，未用辅助存在替代指定值。
 
 - **实际全纯格高权坏槽的二次整除及负regular余商全点式**：[R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)在同一actual节点同步Honda源/σ靶、level/Weil及物理Hodge，证明θ_t^(p+1)=1；R1560原正则整生成元齐次使KΩ*=ℓ_H=0，完整full-six各尖的Tate同源系数运输将U_p∈p²传遍实际P。故KΩ=ℓ_H(T)，裸权四U_p/p精确为2ξ⁻¹j_b(𝒲₂(𝒟T)/A)(ξs)。指定D_tail给原负κ_pol的全SS单/双极及三CM公式；actual regular商已定，其余指定whole收缩仍需读原整输入，不能用odd对应扩大𝓜。
