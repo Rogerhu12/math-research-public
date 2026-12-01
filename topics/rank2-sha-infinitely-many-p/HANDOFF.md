@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-inert-socle-one-step-norm-and-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-fixed-inert-mark-actual-depth-descent-exact-two-slots-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原短C首层同一步norm与cap](results/R1082-the-original-inert-socle-simultaneously-transfers-and-capitulates-over-one-regular-step.md)：pure L保整个基域Sha注入；原每个z-socle在JL/L既是真cor像又cap。全部ordinary冻结斜率（含父首值零）已付；真实dual b_L有a_J与res b_L非零配对，故dual仍存活，主矛盾尚欠。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[固定惯性t的真正深度下降](results/R1082-descent-of-the-actual-hall-depth-at-a-fixed-inert-mark-and-the-exact-whole-group-on-a-minimizing-mixed-circle.md)：若含长于2块，可在保t的regular混合圈真下降≥2；最小圈全usual Sha=(O/z²)^(d−2)、rank1，实际首类张满H。比较全在pure L上的同一Btheta进行；下降可改变global圈，不把原C长头当已消。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
