@@ -1,0 +1,50 @@
+# The two fixed ramified characters at 137 and the antisymmetric principal-series coefficient
+
+**已证明。** 在新环面 $H'=F(\sqrt{-137})$ 上，原 $137$ 标记的反对称部分有两个确定的全局环类特征来读取。两个特征分别来自 $\mathbf Q(\sqrt{-137})$ 和 $\mathbf Q(\sqrt{-959})$，精确导子均为环类导子 $137$。在真正的局地主系列中，两条剩余加性特征之间的归一矩阵元是 $(1-(j/l\mid137))/137$。取 $j=1,l=3$ 得 $2/137$。两个分歧均匀化元的完整平均保留该值的四分之一，另有下面列出的 Borel 质量。结论针对原试函数的这个局部系数。完整的带号 Hilbert 邻点和仍需要全局非零。
+
+Write $r=137,\ k=\mathbf F_r,\ I'=\mathbf Q(\sqrt{-r}),\ K'=\mathbf Q(\sqrt{-7r}),\ F=\mathbf Q(\sqrt7),\ H'=FI'=FK'$. We use the [physical two Cartan frames](R1082-a-primitive-quartic-fourier-coefficient-after-changing-the-torus-of-the-original-inert-shell.md) and the [actual Hilbert base-change representation](R1082-the-hilbert-base-change-representation-and-the-torus-of-the-complete-inert-angular-shell.md). All compact groups below have probability Haar. We specify left/right matrix conventions for the additive characters.
+
+## Global characters and their local exponents
+
+For $E=I',K'$, the prime $r$ is ramified, with $r\mathcal O_E=\mathfrak r^2$. The only roots of unity in $E$ are $\{\pm1\}$. The exact sequence of the ring class group of conductor $r$ has kernel
+$
+ (\mathcal O_E/r\mathcal O_E)^\times/k^\times\simeq(k,+).
+$
+In fact the local algebra is $k[\epsilon]/\epsilon^2$, and the map is $a+b\epsilon\mapsto b/a$. The class number of each maximal order is less than $r$: Minkowski's imaginary quadratic bound is at most $2\sqrt{959}/\pi<20$, and there are at most $\sum_{n=1}^{19}\tau(n)\le19(1+\log19)<76$ integral ideals to consider. Here $\tau(n)$ bounds the number of quadratic-field ideals of norm $n$ prime by prime. The $r$-Sylow of the ring class group identifies with this kernel, and its prime-to-$r$ subgroup is canonical. Every specified nontrivial character of $k^+$ extends uniquely to an order-$r$ character trivial on that subgroup. It is unramified outside $r$ and has exact local exponent two, since it is trivial on $1+\mathfrak r^2$ and nontrivial on $1+\mathfrak r$. It is anticyclotomic and trivial on rational ideles: these properties follow from the ring class quotient and $\mathfrak a\bar{\mathfrak a}=(N\mathfrak a)$. Idelic or ideal Artin conventions can simultaneously be inverted.
+
+Choose $s_0^2=7$ in $\mathbf Z_r^\times$. The field $F$ splits at $r$, as $r\equiv4\bmod7,\ r\equiv1\bmod4$. In both copies of $H'$, use the same generator $J=\sqrt{-r}$. Identify $K'_{\mathfrak r}$ with $I'_{\mathfrak r}$ by $\sqrt{-7r}\mapsto s_0J$, including the indicated unit in its additive character. On the two factors the norms to $I'$ and $K'$ are $h_1h_2$ and $h_1\bar h_2$, respectively. Thus, if the two global characters just constructed have coefficients $u,v$ on $1+tJ$ in these coordinates, their pullbacks multiplied have additive labels $(u+v,u-v)$. In the matrix convention with the second factor acting by the inverse, the target pair is $(j,l)=(u+v,v-u)$; reversing the second convention negates $l$. Both $(1,3)$ and $(1,-3)$ can be prescribed, and both $u,v$ are nonzero. These are fixed characters, independent of the study and ring primes $p,q$. They multiply the global characters of the [moving quartic construction](R1082-a-quartic-ring-character-with-exactly-the-moving-conductor-and-the-complete-toric-root-number.md). They are unramified at $q$, so their restrictions to its full **unit** circle are trivial. Their possible values on $q$-uniformizers remain part of those global characters. Their trivial restriction to rational ideles preserves the required central character over $F$; they change no infinity weight. At $r$ the remaining factors in that construction are unramified. The local representation there is principal series, so the finite-place toric multiplicity remains on the split quaternion algebra; we now compute the actual ramified test.
+
+## The marked compact coefficient
+
+In the split $r$-frame of the original two binary planes, put
+$
+ M=\begin{pmatrix}y_+&X_+\\ *&y_-\end{pmatrix}.
+$
+Fixed unit changes on the two off-diagonal entries do not affect the following tests. In the translated Gaussian frame with $X_+\in r\mathbf Z_r,\ X_-\in\mathbf Z_r$, the other plane has $y_\pm\in\mathbf Z_r^\times$ and coefficient $\mu(y_+/y_-)$, for the given quartic character $\mu$ on $k^\times$. This is exactly the support of the corresponding compact function
+$
+ f(M)=1_{\{\bar M\in B\}}\,\mu(\bar M_{11}/\bar M_{22}),\qquad M\in GL_2(\mathbf Z_r),
+$
+where $B$ is the Borel with upper-right entry zero in the displayed matrix. Every such matrix has determinant a unit; conversely the two units on this triangular reduction and the off-diagonal condition give the stated original support. In particular both $y$-components run through the original markings, with no choice of one genus subset. Inversion in the orthogonal model is the adjugate $M^\iota=\det(M)M^{-1}$. It preserves this support and exchanges the two diagonal entries. Thus $f^\iota$ has character $\mu^{-1}$, precisely the second term of its antisymmetrization. If one writes $B$ as the stabilizer of its eigenline $e_0$, $\mu$ may exchange with $\mu^{-1}$ depending on the order of that line and its quotient; this changes the overall sign of the antisymmetrization, fixed below by naming its two eigenlines. Other original local scalar normalizations multiply both sides linearly.
+
+Let $G=GL_2(k)$ and let $\pi^0$ be the $1+rM_2(\mathbf Z_r)$-invariants of the actual local representation. Since its two inducing characters are unramified twists of $\mu,\mu^{-1}$, Iwasawa decomposition identifies this space with the genuine finite principal series ${\rm Ind}_B^G(\mu\boxtimes\mu^{-1})$. The two characters are distinct. For the probability measure on $GL_2(\mathbf Z_r)$ the operators of $f$ and $f^\iota$ are the two Borel isotypic orthogonal projectors divided by $[G:B]=r+1$. Indeed integrating a character over its group selects its inverse isotype. The difference of the two primitive projectors will be denoted $D=P_+-P_-$, with the sign specified in the calculation below. The literal half-difference of the compact functions therefore acts as $\pm D/(2(r+1))$, a sign from the original ordering.
+
+The element $J=5i+4j$ in the original quaternion basis satisfies $J^2=-r$, and the reduction $N=\bar J$ is nonzero nilpotent, with kernel distinct from the old Borel eigenline: both off-diagonal entries of $J$ are units at $r$. Choose a primitive lift $e_0$ of that eigenline, and set $e_\infty=Je_0$. These vectors form an integral basis. The circle $1+tN$ acts by translation on the $r$ lines $[e_0+z e_\infty]$, fixing only $[e_\infty]$. The old Borel is upper triangular in this basis. Write $\lambda=\mu^2$, the Legendre character. A unitary model for $\pi^0$ comprises functions $v$ on $k^2\setminus\{0\}$ with $v(cx)=\lambda(c)v(x)$; $g$ acts by $\mu(\det g)v(g^{-1}x)$. Use the sum of squared values at $e_0+z e_\infty$ and $e_\infty$ as norm. The two Borel eigenlines have orthonormal representatives
+$
+ v_+=\delta_{[e_0]},\qquad v_-(x e_0+y e_\infty)=r^{-1/2}\lambda(y),\quad\lambda(0)=0.
+$
+Here $v_+(e_0)=1$. Direct substitution for a triangular matrix gives inverse Borel characters on the two lines. They exhaust the two indicated isotypes: the fixed point and its complement are the two Borel orbits, and the distinct diagonal characters force support on the stated orbit for each isotype.
+
+Fix a nontrivial additive character $\psi$ of $k$. For $j\ne0$, the isotype on which $1+tN$ acts by $\psi(jt)$ has a unit vector $w_j$ with values $r^{-1/2}\psi(-jz)$ on the affine lines and zero at $e_\infty$. Its dimension is one by the regular orbit and the trivial action on the fixed point. The coefficient on $v_+$ is $r^{-1/2}$; that on $v_-$ is $r^{-1}\lambda(j)\tau(\lambda,\psi)$, up to the common conjugate determined by the inner product convention. Since $|\tau(\lambda,\psi)|^2=r$, on these precise representatives we have
+$
+                  \langle w_j,Dw_l\rangle
+                   =\frac{1-\lambda(j/l)}{r},\qquad j,l\ne0 .
+$
+In particular the single-field additive choices $j=\pm l$ give zero, because $\lambda(-1)=1$. For $(j,l)=(1,3)$ the value is $2/r$: $137\equiv5\bmod12$ gives $(3/137)=-1$. Normalizations involving square roots cancel in this rational coefficient.
+
+## Full ramified torus, including its uniformizer
+
+Put $K_1=1+rM_2(\mathbf Z_r)$ and $T=I'_{\mathfrak r}{}^\times/\mathbf Q_r^\times$. Its units act on $\pi^{K_1}$ through the residue unipotent circle, since scalar units act trivially and $1+\mathfrak r^2$ acts trivially. The image of the units has index two in $T$, represented by $J$. For either extension $\Omega_j$ of the unit character, write $E_j$ for its entire probability torus projector. The projection to $\pi^{K_1}$ of $\pi(J)w_j$ is zero. To verify this without an epsilon-factor convention, use the compact model of the full principal series as sections on $\mathbf P^1(\mathbf Q_r)$. The support of $w_j$ excludes the residue ball of $e_\infty$. The matrix of $J$ in the above integral basis is $\left(\begin{smallmatrix}0&-r\\1&0\end{smallmatrix}\right)$, which sends all affine residue directions to that excluded ball. Multipliers in the induced model do not change support. As $J$ commutes with its torus, its $K_1$-projected vector would still have character $j$ and therefore be a multiple of $w_j$. Disjoint support makes this multiple zero. In the probability average $E_j w_j=(w_j+\Omega_j(J)^{-1}\pi(J)w_j)/2$. Since $D$, interpreted by its compact convolution, is bi-$K_1$-invariant, we obtain
+$
+   \langle E_jw_j,D E_lw_l\rangle=\frac{1-\lambda(j/l)}{4r}.
+$
+Thus the original half-difference with both full torus projectors gives $\pm1/(4r(r+1))$ at $(1,3)$, with the stated ordering sign. All these denominators are units at every study prime $p>137$. This local calculation supplies the integral ramified torus factor of the antisymmetric marked **compact** test. The complete global neighbor sum still includes its archimedean components, other finite components, angular characters and the specified Hilbert automorphic period.
