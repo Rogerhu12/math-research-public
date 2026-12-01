@@ -69,7 +69,7 @@ def main():
  required=["3f95_strong_waist_moving_equator_physical_cauchy.cjs","3f95_strong_waist_equator_bearing_physical.cjs","3f95_strong_waist_outer_metric_panel_taylor.cjs","3f95_strong_waist_equator_bearing_continuous_gram.cjs","3f95_short_waist_r433_opening_volterra.cjs","3f95_short_waist_d2_equator_metric_taylor.cjs","3f95_strong_waist_bearing_spacetime_production.cjs"]
  for file in required:(frozen/"scripts"/file).write_text(git(PUB,"show",source_head+":"+TOP+"scripts/"+file).stdout)
  out=ROOT/"physical";out.mkdir()
- command=["node",str(frozen/"scripts/3f95_strong_waist_moving_equator_hosted_refinements.cjs"),str(out)]
+ command=["node",str(frozen/"scripts/3f95_strong_waist_bearing_spacetime_production.cjs"),str(out)]
  status="running the actual two whole-domain bearing refinements";last_sync=time.monotonic()
  with (out/"compute.log").open("w") as stream:
   process=subprocess.Popen(command,cwd=frozen,stdout=stream,stderr=subprocess.STDOUT)
@@ -84,7 +84,8 @@ def main():
    for path in sorted(out.glob("layer-*.json")):
     raw=path.read_bytes();reports[path.name]={"sha256":hashlib.sha256(raw).hexdigest(),"result":json.loads(raw)}
    publish()
-   if process.returncode:raise RuntimeError(status)
+   if process.returncode:
+    print((out/"compute.log").read_text()[-9000:],flush=True);raise RuntimeError(status)
   finally:
    if process.poll() is None:process.terminate();process.wait(timeout=30)
 if __name__=="__main__":main()
