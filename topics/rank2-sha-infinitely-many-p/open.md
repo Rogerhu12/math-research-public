@@ -147,3 +147,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 同一mixed D上的两侧usual whole norm像已可非正交（j<a），不再只有条件性source；但它们在这个D均未进入可除核，点化δ的pure circles是别的域。下一步须在实际相同域保持该dual source又得到cap，不能把不同域的两结论拼接。[完整证明](results/R1082-nonorthogonal-whole-usual-norm-images-on-both-sides-of-the-same-mixed-extension.md)。
 
 原完整Hecke同一权已经同时携带所有p²−1|n的whole p^(1+v_p n)-Selmer下界，特殊p幂权限制已去。强迫坏因子总量与该标量阶乘arch主项仍差量级；须控制原标量额外算术消去或真正C2，不把任意m推广本身当infinitude。[完整证明](results/R1082-a-single-fixed-hecke-weight-carries-the-whole-integral-selmer-bounds-at-all-of-its-supersingular-arithmetic-primes.md)。
+
+原SS p的whole residual维数得p/2+O(p/logp)全局上界，真算术Mellin零阶得p²+O(p²/logp)，两者包含原固定函数所有标记。它们不达常数2，不得用误差项冒充严格半p。继续查原C2或首位的实际非零输入及可连到Hall深度的更强门。[完整证明](results/R1082-global-upper-bounds-for-the-original-supersingular-residual-selmer-dimension-and-arithmetic-mellin-order.md)。
