@@ -80,6 +80,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [双非凸芯刚体形状的凸替代刚性](results/R938-convex-replacement-rigidity-when-all-nonconvex-cap-pieces-move-rigidly.md)：同原g闭C²族若两芯各保持原标记形状，则换平盘成非负曲率闭浸入，凸性+Pogorelov使全族刚。此径向芯无标号盘等距均为O2环境运动，故两芯真形至少一处必须改变；不授近似1e−6隙。
 
+- [全闭原面积元且两领同g](results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md)：同原F0真实近竖层加长、两非全等负K芯各自等面积；总帽面积调平后显式相对散度流使全M逐点dA_s=dA0，带/双正K领原g精确保。全时reach>9/40与两幅保；剩Λ/Λ⁻¹，trace余未达ε²/(1+ε)。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
