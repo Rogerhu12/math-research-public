@@ -68,6 +68,8 @@ C10恢复三件85897cec全精确环，200角同时承旧8/25相位；四原系�
 
 [整转真22](notes/2026-12-01-r938-twenty-two-changes-of-the-translating-sphere-with-simultaneous-curvature-and-contact-constraints.md) run46584143276/档15457269048/1294169339284ns，承30再22/163试；η1.623589/κτ5.466889/球3.345693，κ峰91.1148而切λmin .935936，真二型需修，0整门。q096b437…的端幅须重证。原30[严格双幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md) δmat≥.2152456>.3D0、δE>.0842509仍保原绑定，不迁新q；全g/reach继续。
 
+整转后继五件50cc55e3直接承真22/原30严幅读数：窄真主曲率核+宽C²回程、原17时场和四真网，GL4/8全短弦，允许端标移动并对新q重证两幅/初reach.066短材链。新增核的端值严格用同一保存binary中心；全g/reach待返。
+
 ## R938独立螺旋g：真实101及两种时间场
 
 [真101更新](notes/2026-12-01-r938-one-hundred-and-one-changes-of-the-independently-moving-helical-keyframes.md) run46587020478，承72后101/928试，q d1f71a7…；档15457728670/1209518401958ns。独网η1.251748、κτ1.966927@.95748恶化、球1.828322；每网97全时间胞只覆1466/2773标。真正半弦材下.282256大于权证.277329，缩.564514不足.58像差充分例。全空间/同g/reach仍开。
