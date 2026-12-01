@@ -169,3 +169,5 @@
 已证明：两个原cyclic norm-Z见证(Ps,Pt)的真边际连接类阶p并推primitive δ_N Z；usual当且仅当每个旧mark的每个对轴split分支点余类可p除。若usual则与η_st配非零、与ξ_st配0；否则保指定非零local障碍。 [完整证明](results/R1084-two-cyclic-margin-witnesses-and-their-exact-local-and-cassels-tate-test.md)。
 
 已证明：同一完整标与q上，真特征零Hecke主函数特化给两个proper H¹(μp)类，geometric值各为负原Kummer；与原norm数杯及trace恰ζ⊗Λ^(2d₀u_p)，完整q+1边/Hecke修正保留。 [完整证明](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)。
+
+已证明：在同一惰q添一真边，上symbol两个DR分量分别是原下层两字符及全角色共轭的q·ψ(C)倍；全部q+1准典分支给c_q(1+T_q/(q+1))原M，p进整lift的specialization为c_q M_bar。 [完整证明](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)。

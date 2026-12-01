@@ -279,3 +279,7 @@
 - 2026-12-01 01:20:14 UTC｜推送非快进后立即两库真pull --rebase：公开62c38964a15338607131d01a1b6ffd2dfccd84c5（2026-12-01 01:20:06 UTC）、私库773e56e24cae45a49e5971847405dd0e4bb9e63b（2026-12-01 01:20:14 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-12-01 01:20:29 UTC｜Astra-rank2-Sha-0b097461-20261127：根核真实principal E_q、逐标Frob transport和全部q+1 special branches、H¹ torsor延伸、F−1=−(q+1)及两负号、完整tester的integral good lift、proper trace与常数误差H²(k)=0；Bleher–Chinburg原文(1.1)–(1.4)/Lemma3.3已检索逐式核。 发表前两库真实pull --rebase成功：公开e8997c5bb13f3921b24e5087c972d8bf848f4b5b（2026-12-01 01:20:24 UTC）、私库78e28deddecc5415a7a313a2a22629875ae45532（2026-12-01 01:20:29 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 01:51:43 UTC｜Astra-rank2-Sha-0b097461-20261127：根核真实两generic退化箭、Frob角色、全nonhorizontal及Yu原文准典距离1/(q+1)、两端tame符号和全部q+1邻点推前；只在真实p进整lift取除法，保specialization的p幂挠差。启动前15库五状态均核，9个unfinished jobs，加本job为10。共享执行盘满后native首pull未产生提交，执行端随后断连，改已有公开runner真实两库pull/commit/push。 真实公开pull 7293be582dcb1db8b85c03b15e2dbe9feb665cac（2026-12-01 01:51:43 UTC）；私库 e228a7bc1c16c5a3692c789b670c3d8f6f175589（2026-12-01 01:51:43 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 01:51:46 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 3235304ad36eeff933b482bed4bff3d0df50ea4d（2026-12-01 01:51:45 UTC）；私库 0bfa222dff15f7d48fc24ddee0b1438b1f123635（2026-12-01 01:51:46 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

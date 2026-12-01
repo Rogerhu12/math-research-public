@@ -8,15 +8,15 @@
 
 数学执行仅公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20；本地仅文本/Git/文件维护。H<10000B，每MD<100KB，topic<200MB，正常逐字分卷。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-两库在/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index；public depth128、private depth1024。12月1日00:44执行端离线时，公开run46548512280逐条真pull/commit/push五篇，00:51:29全部成功，实际runner回执已入H/log。00:54执行端恢复，已补两本地真pull，四README未变；现恢复原生逐条发表。API只作小文本请求和状态核查，不冒称本地pull。旧共享盘/重启恢复均保归档，未丢稿。
+两库在/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index；public depth128、private depth1024。12月1日00:44离线时公开run46548512280逐条真pull/commit/push五篇；00:54恢复后补本地真pull并发表十四篇，最后fbf7d14a。01:36共享盘写满阻断新批首pull，未产生新提交，随后执行端断连。现用同一已有公开终端入口逐条发表下批；API仅小文本请求及核状态，runner回执标明真实作用域，恢复后补本地pull。全部旧稿和恢复记录保归档。
 
 [此次压缩前完整H](HANDOFF-before-terminal-fixed-level-sharp-angular-weight-20261130.md)逐字正常归档，含全部旧门、已推结论、旧档链及读点。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。不重做登记结论，不把归档当解决。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:20:24 UTC，main e8997c5bb13f3921b24e5087c972d8bf848f4b5b。
-私库：2026-12-01 01:20:29 UTC，main 78e28deddecc5415a7a313a2a22629875ae45532。
+公开：2026-12-01 01:51:45 UTC，main 3235304ad36eeff933b482bed4bff3d0df50ea4d。
+私库：2026-12-01 01:51:46 UTC，main 0bfa222dff15f7d48fc24ddee0b1438b1f123635。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,3 +49,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 ## 本轮已核并逐条发表
 
 - 已证[原Hecke函数的proper三杯](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)：div barH=(q+1)C−p^(2j)sp RqC†，两个geometric类各=−κ(C)(Fq²)；trace为ζ⊗原Λ^(2d₀u_p)。函数域遗忘会丢此Pic类；本原ζ不证明原Λ非零。
+
+[inert-edge-two-component-divided-norm](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)：在同一惰q添一真边，上symbol两个DR分量分别是原下层两字符及全角色共轭的q·ψ(C)倍；全部q+1准典分支给c_q(1+T_q/(q+1))原M，p进整lift的specialization为c_q M_bar。
