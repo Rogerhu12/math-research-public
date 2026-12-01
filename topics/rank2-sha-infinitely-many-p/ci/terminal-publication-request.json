@@ -3,80 +3,80 @@
   "purpose": "Each independently reviewed conclusion is published with an actual two-repository pull and its own native commit and push.",
   "conclusions": [
     {
-      "id": "distinguished-study-ray-whole-usual-and-cm-ring",
-      "path": "results/R1082-a-distinguished-study-prime-ray-and-the-integral-cm-hecke-action-on-the-original-ring-derivative.md",
-      "blob": "5d994ee75475b827746a6be65799614e51da3ba7",
-      "message": "Preserve the whole usual criterion on the distinguished study ray and recover the integral CM ring by its actual ordinary operator",
-      "summary": "双负137/−7研究ray仍有原regular ℓ及whole-usual首矩判据；两个p位raw Fr=−shift，真√137扭框消号，Fr²/Coleman不变。真weight1两普通根±i Z^{±1/2}分离，Z^e=−U_p²；a_{p^r}给完整m维CM q-exp格的整坐标和饱和性。BD仅给各特征0点etale，不替ambient投影。",
-      "log": "根逐核两p位未分歧二次扭、137微分及normal basis通常条件、坏处和aux符号，明确固定parent零由原rank≥2与GZ–Kolyvagin而非仅bad假设。亲读BD Th1.1/Cor1.2，核整个群环U_p与高权Xi同余及系数饱和；未以特征0etale冒替整数格。H先全文逐字归档，旧细节与全部档链保入该档，再更新当前前沿。",
+      "id": "integral-137-pointwise-twist-complete-genus",
+      "path": "results/R1082-the-complete-136-term-genus-sum-is-an-integral-point-on-the-fixed-twist-at-level-32-times-137-squared.md",
+      "blob": "9dee70bc59ff20529ed52615633d9b882e3db5dc",
+      "message": "Identify every complete 136-term genus point with one fixed rational twist morphism and preserve its conductor phase",
+      "summary": "固定A(z)=Σχ(b)φ(z+b/137)给Φ137:X0(32·137²)→E137/Q，微分常数仍cφ；实际两有序水平边的其余136邻点逐个对齐。Weil框经degree f搬运给εf=ε1χ137(f)，故每个Artin标签的点群等式兼容真norm、全Hall及2(1−c)先行。",
+      "log": "根逐核n_bδn_b′⁻¹矩阵、完整Gauss和及零cusp的Galois下降；核实际32子群和水平两边、h−7=1环类积、固定Weil pairing导致χ(f)。所有等式先在真点群中成立，未把均值或高度代替原点。先将旧H全文逐字归档，保全部旧链；本地05:37只读探测仍无执行端，本批继续真实Actions终端。",
       "handoff_replace": [
         {
-          "old": "公开终端run46580713535已逐推106–108，最后e4b6cc4f9188413efaa5d7c3e1eab3fb11fd2cdc（05:08:55）；至105的真实逐推回执均在旧档。",
-          "new": "公开终端run46582309815已逐推109–113，最后573ffe53882802f813150906c95d5271c491873b（05:22:03）；至108的真实逐推回执均在旧档。"
+          "old": "04:35 UTC只读探测仍无执行端；",
+          "new": "05:37 UTC只读探测仍无执行端；"
         },
         {
-          "old": "当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。[全primitive Fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)有至多s_p坏层及真实Coleman p+z^-2；[原矩二次恢复](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)从同τ的1/j7双读数和reference平方给p^{2e}Wγ²，e≤s_p，无独立平方根号。完整迹非零仍待。[整二阶矩](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)在每regularℓ的bad下给J³及真X²根；另[全positive一阶usual处方](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)经真实mixed Heisenberg中心选新ℓ，使[真三次差分](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)有X³C=P。每次仅预定有限a。新[完整线性mixed周期](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)给(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p，reference可改Z^h；CFJ原preimage/全torus质量均保。新[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)去掉reference随ℓ移动：首矩只损s_p，原CFJ一端Hom(O,Λ)保完整N圈，同两个depth-zero类型给paired局部比ℓ²单位。真指定global投影/首矩非零仍欠。",
-          "new": "当前完整证明与旧读点保在下方全文档链。固定K=−959的[regular inert ℓ](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)任意预定深度可让研究p生成、ℓ处H¹=0，p处整正规基保持whole usual；原完整首矩任意非零即Sha[p∞]有限。bad下已付整二阶矩与真X²根；再以全positive usual一阶mixed Heisenberg处方选同ℓ，得真X³根及primitive endpoint。AO/高度、参考供者、双7读数及平方恢复均保旧档；没有给指定原矩非零。\n\n当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。"
+          "old": "公开终端run46582309815已逐推109–113，最后573ffe53882802f813150906c95d5271c491873b（05:22:03）；至108的真实逐推回执均在旧档。",
+          "new": "公开终端run46584289826已逐推114–118，最后afaf90976e9b5f8d0a35b3fdecee5587a253f01c（05:38:25）；至113的真实逐推回执均在旧档。"
         },
         {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-maximal-order-companion-original-first-ring-moment-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
+          "old": "当前推进真137 twisting map、同一物理Shimizu kernel及完整ordinary乘积，不能混同旧双负ray。",
+          "new": "真137 twisting map现已付；继续完整ordinary投影及原首矩非零，不能混同旧双负ray。"
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-distinguished-study-ray-whole-usual-and-cm-ring-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
           "new": ""
         },
         {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-two-depth-zero-types-and-single-moving-local-cost-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-linear-shimizu-complete-regular-orbit-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-full-marked-cubic-in-genuine-cuspidal-type-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-principal-study-translate-complete-marked-cubic-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-minus-seven-single-parent-complete-137-genus-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
           "new": ""
         }
       ]
     },
     {
-      "id": "negative-study-ray-gaussian-five-cancellation",
-      "path": "results/R1082-a-gaussian-prime-above-five-removes-the-extra-local-angle-from-the-negative-genus-study-ray.md",
-      "blob": "d44831dc899b1c6d8dd3ac5fe5e1484be10ae478",
-      "message": "Keep a single study-prime neighbor on the distinguished negative genus ray by a genuine Gaussian cancellation at five",
-      "summary": "负137/−7正密度ray选(π)=𝔭𝔯5并右除同mod5 kernel的Gaussian v，g=ι(π)v⁻¹ norm p且5整单位；ℓ的v逐字固定D新矢。联合处方d𝔭=1,d𝔯=0与ρ28 primitive兼容，full cubic单位保；2共轭线、两7及137真单位、完整p/∞类型均计，不宣JL投影。",
-      "log": "根核5两split矩阵同kernel的格除法与A28半三角性、Nπ=5p的全部CRT符号，ν𝔭=ν𝔯⁻¹=±i。核新增5 radical与ρ在同K两I分支估值差4，whole-usual处方沿本批负ray保留。保Gauss右除顺序、两个7标各自真实单位。"
+      "id": "split-regular-ring-prime-single-ray-theta",
+      "path": "results/R1082-a-split-regular-ring-prime-and-two-single-prime-theta-characters-for-the-class-number-one-input.md",
+      "blob": "865ae9943cf2ff066754ad914e448c98eb73136c",
+      "message": "Construct split regular ring primes preserving the full usual criterion and two actual conductor-one theta inputs",
+      "summary": "新ℓ split K−7、inert I、χ137ℓ=−且p^a∥ℓ−1；一侧ray对β/barβ digit=1/0，真环digit1。固定E137 split norm保两Fr，下降后−2（原136属模型+2），ℓ全H¹=0且usual首矩判据不变。χ1=νΛρ、χ2=ν(ρc)⁻¹给原γΛη及固定Λ；两theta ℓ-conductor恰1、Satake比−1为TW-distinct。",
+      "log": "根核Kummer两p估值与cyclotomic Sah注入、Frob抬升及exact depth；先保两horizontal Fr再在descended ordinary class用−2，不在点上偷换。核bad处/两个p/全inert testers通常条件；单素与环因子严格区分，所有原136及ℓ−1下降边保留。"
     },
     {
-      "id": "integral-ordinary-tangents-and-cartier-two-inputs",
-      "path": "results/R1082-integral-ordinary-tangents-and-the-two-input-refinements-of-the-gaussian-product.md",
-      "blob": "53ec11cc612ff3a804945047de0f12609686590b",
-      "message": "Bound every integral ordinary first tangent by two actual dihedral directions and compare both complete input refinements",
-      "summary": "可同ℓ要求实F单位为p^a次幂；ad⁰=χK⊕χF⊕χ−7的实际全ordinary一阶形变乘固定p^{s_F}后来自真K/F Artin族。F inert-p根不变，U_p′单位独读K。真Cartier恒等U(A·VB)=(UA)B使原C Gα与C Gβ普通输出相同，†首阶反实；不声称二output projection或原矩非零。",
-      "log": "根核K/F Kummer±独立与order2 lift、完整类域单位关系、p惯性ordinary矩阵两off线、ℓ split−7杀第三方向；有限系数证明不引R=T。逐系数核两p输入、模p^N高权SS关系及†。另查新Calonge Fabregat arXiv:2611.09192 §5.1，其H5=c2(p)≠0已承担Sha有限入口；Burungale–Disegni AIF70(2020) §1区分单点p-height非零与rank2 determinant，均不作无限p输入。"
+      "id": "three-fixed-finite-theta-tests-complete-genus",
+      "path": "results/R1082-the-three-fixed-finite-theta-tests-for-the-class-number-one-137-genus.md",
+      "blob": "e891aef98a69936e12607bdeb67671ef0fe8491b",
+      "message": "Normalize all three fixed finite theta vectors and retain both invariant coordinates at the ramified prime seven",
+      "summary": "固定137 split Hom(O,Λ)真双Whittaker值137/136与紧平均136/138给线性137·138/136²；恢复全136后p单位。7处完整两U不变坐标给平均1/4及+4倍数。2处保原length5旧箭和2⁻5/2 ξ+(2)^5，反旗交换坐标；全部相位明确。",
+      "log": "根发现未发表初稿漏7处第二U坐标，已要求重算并仅发表修订：J(v)=Gauss/7、|W(w)|²=1/7，两互补ψ相位共轭，平均(1+7/7)/8=1/4。核137真D线、Schur contraction及2的逐valuation和；亲读Dimitrov–Nyssen Th3真d(2⁻5)方向。"
     },
     {
-      "id": "minus-seven-single-parent-complete-137-genus",
-      "path": "results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md",
-      "blob": "bac17c483cf1baa6ffc61ddae7e2b22e3107f482",
-      "message": "Construct a new complete source on the class-number-one field with all 136 fixed genus flags and the original usual Selmer criterion",
-      "summary": "新K′=−7类数1，Pic(O137ℓ)=136标×完整ℓ圈；quartic ν²=γ真回E137。X0(32)四cusps与11/23/43 reductions证唯一max CM父的E7负部非挠；完整γ137父由GZ及固定rank≥2为挠。全部137/2/p/aux usual已核，首矩非零仍足以Sha有限；先2(1−c)后D，真全导数为2(1+c)Σγd x。",
-      "log": "根亲读Elkies 32-A真2-isogeny、Darmon Th3.20 primitive ring-class GZ与Th3.22；手核torsion gcd4、conductor137全136方向及χ137 norm。核classno1 radical、可选F splitting、ram137 scalar−1全H1零、两p usual及全部FS。按交叉审阅补明orientation projector与导数不交换、正号一阶式。新源独立证明，未替换旧K−959输入而套结论。",
+      "id": "fixed-level-shimizu-complete-marked-pair",
+      "path": "results/R1082-a-fixed-level-shimizu-integral-and-its-first-fourier-coefficients-for-the-complete-marked-cm-pair.md",
+      "blob": "e7bf8d8493314d1461f857fb7ea5ad7af797849c",
+      "message": "Give a fixed-level Shimizu integral for the entire marked pair with exact Hodge phases and determinant-shell coefficients",
+      "summary": "原全部136(ℓ+1)标和双方向以物理ξj/Hodge框进入固定Γ0(32) Nelson核；精确〈Θb,fκ〉=Σbij barFiFj。κ>4的cusp projection a_n=(κ−1)n^{κ−1}/(8π)Σdet=n barX⁻κ；首4κ系数给固定有理Hecke functional。壳内无穷复和不逐项mod p，原完整非零未付。",
+      "log": "根亲读Nelson Th5.2/B.5的一般N与同split f规范，独立核barX对zi反hol/zj hol及Cij相位。展开Poincare核用P+n=2|X|²精确得常数；核bounded-denominator cusp快速衰减、κ>4绝对收敛及exact conductor32的有理投影/Sturm 4κ。"
+    },
+    {
+      "id": "complete-gaussian-product-two-cartier-lattices",
+      "path": "results/R1082-the-complete-gaussian-product-on-a-fixed-quaternary-lattice-and-its-two-cartier-steps.md",
+      "blob": "49310e4a2a1a937e105f6e6ab2750173a9afc161",
+      "message": "Transport the entire marked Gaussian product through both Cartier steps on one fixed positive quaternary space",
+      "summary": "原C(qℓ)G^[p]逐项为固定I⊕K、Q=NI+NK的全标theta；一次U用Q/p中间H⊕pA，二次U用完整p-neighbors并保Φ(pw)。p²−1有效线各将1/barX在mod p^a改成真harmonic degree φ(p^a)−1，给tame level经典weight1+φ。全ordinary可在有限marked格模块计算；未给指定CM非零。",
+      "log": "根逐核p-neighbor lift独立、primitive唯一线及v/p重构、imprimitive权零；核全部137/ℓ原参数随真实pw搬运。Teich一维Fp残线给精确Euler次幂同余且非单位零，双线性dual isotropic保证harmonic。核Clifford F=Q√7全有限split、H=F(i)类数1的Minkowski与norm2元，不从此推目标系非零。"
+    },
+    {
+      "id": "integral-ordinary-theta-line-fixed-first-moment-cost",
+      "path": "results/R1082-an-integral-ordinary-theta-line-operator-with-a-fixed-first-moment-cost-at-the-split-regular-ring-prime.md",
+      "blob": "0fd8fe7a161619b9c13a299f29d513ee24e2add0",
+      "message": "Build an actual integral ordinary theta-line operator whose first-moment cost is independent of auxiliary prime and depth",
+      "summary": "真实单素ℓ theta ordinary模在A=Λ[Δ]上free：fine Δ-cover双H¹消失、cyclic Jordan与trace给整augmentation，Gram和残比−1排ℓ-new。实际q1Δ(v)=1使theta线及商free。BD在固定权1给分离T，商charpoly Q(T)整送theta线，aug Q(t)=固定c_p≠0；原aug0首矩只损v_p(c_p)，不替e_ord或原非零。",
+      "log": "根亲读Hida ASENS1986 Th3.1/Cor3.2及BD Th1.1/7.2。逐核cusps抛物stabilizer的Δ像1、ω^k(−cusps)双H¹=0、trace无除|Δ|、old Gram模p invertible、Λ rank/Nakayama及实际CM q-exp线饱和；只用固定primitive level的weight1 etale，不以char0结论直接代整格。",
       "handoff_replace": [
         {
-          "old": "真指定global投影/首矩非零仍欠。",
-          "new": "真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。当前推进真137 twisting map、同一物理Shimizu kernel及完整ordinary乘积，不能混同旧双负ray。"
+          "old": "真137 twisting map现已付；继续完整ordinary投影及原首矩非零，不能混同旧双负ray。",
+          "new": "真137 twisting map、split regularℓ single-ray及Λ[Δ]整theta投影现已付：原首矩只损固定c_p。另完整惯性ℓ输入的两步Cartier已在固定四元格给出。两种ℓ输入保各自完整标记；指定global ordinary首矩非零仍欠。"
         }
       ]
-    },
-    {
-      "id": "integral-quaternion-simultaneous-study-infinity-translate",
-      "path": "results/R1082-the-simultaneous-study-prime-and-archimedean-translate-on-the-integral-quaternionic-coefficient-lattice.md",
-      "blob": "e3c0f878dcb932ebf61758bd42d7d3a65121c1e2",
-      "message": "Compute the complete study-prime and archimedean translate in one actual integral quaternionic lattice",
-      "summary": "真整协变格A(y)给所有p角/∞权同一顶点数组B_t的DFT；原Gaussian q-exp同余的linked角权恰只读同一Fourier系数，不能覆盖其它角。完整G t⁻¹ adj(G)矩阵在t=1为pI，全角整分子p^m与共p^−m/2逐字保；不据单项单位给原全局非零。",
-      "log": "根核同一algebraic splitting的left invariance与right compact协变、rank1两列和中心Teich代表独立；核真finite Gaussian修正及inverse toric isotypic符号。完整binomial重组得到p^m，非central有限nonsplit t移开有理kernel，所有common scales及只modp的边界明确。"
     }
   ]
 }
