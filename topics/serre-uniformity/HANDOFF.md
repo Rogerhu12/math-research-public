@@ -4,13 +4,13 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：a2a8343cc6d679e80c982e30cbd3563b2d5e664f**（2026-12-01 09:41:03 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：a9dfd7953e1bed00d86ef585bcb2c0888a72e093**（2026-12-01 09:42:07 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
-最近真实pull为公开Actions 09:05:59至3ee9513a9e51f67546a6d167d1ed7b557f817301，两README相对4aeacfbd6a44034fcd9404dc60ad0756f65ad5c7空差异，完整实际日志已读；run46613117012/job142523126326，[回执](notes/2026-12-01-actions-rule-pull-receipt-0905.md)。13089 blobs/110851379B/无超限MD；距前次35分30秒。下一次真实pull≤10:05:59（计划09:45）。
+最近真实pull为公开Actions 09:05:59至3ee9513a9e51f67546a6d167d1ed7b557f817301，两README相对4aeacfbd6a44034fcd9404dc60ad0756f65ad5c7空差异，完整实际日志已读；run46613117012/job142523126326，[回执](notes/2026-12-01-actions-rule-pull-receipt-0905.md)。13089 blobs/110851379B/无超限MD；距前次35分30秒。下一次真实pull≤10:05:59；09:41已提交新请求Astra-serre-24b8836b-20261126-20261201094205，待实际日志，不能将请求当成功。
 
-执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，09:04重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，09:41重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-general-Cartan-exit.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-second-morning-rule-sync.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 
 ## O6：全部非CM的实际表示
@@ -23,9 +23,7 @@
 
 R1725真H_(p²)/p一次carry及PF拉回给V₂,t=−F(v³) modv^p；同核ξ=vG/F=w_C/c，c³=−A₁³。原T_j=[c]^j/(p+1)Σ_CA(C)/w_C^j为W值，低首p和第一次高返回均保；1275周期和1672完整Abel首层共用全核投影，u_y³=3A₁³w₀。i=k、t=l第三源及whole首p补项仍在，指定共同根未排。
 
-R1721从原标记三挠与真两composition得y=w_CY，Y(0)=−ρ⁻¹，Y=ρ⁻¹v₂,t、H_t=−ρ⁻²w_Cv₂,t modw_C^p。完整r<p Lagrange读数给3G_new=ε[τ^(p−2)](τ²P₃)'/V，首四次锁G_l=(4A₁²)^−1、Nκ_src=−4G_l、G_l³y₀=−3w₀/64；校准轴不代指定u_d。
-
-R1723同f=−pZ+Z^(p²)的log=Z·l(Z^e/p)，l=(1−T)l(p^eT(1−T)^e)且l≡1−T modp^e；G_i=[z^(j_*+ie)]wp的p^iG_i整，完整交错三角前缀付每N≤e的S_p modp^N。t≥1才有G₁本身整、S_p/p≡G₁ modp。R1720全圆分位实际预算给t=vη=vS_p≤(1/8+o)p，至少1/4−o的真实位深≤1，不指定a1。其全核Vélu式A_a=−⅓Σχ_a x_C(φ_CQ)=−Σχ_a/x(T)²无p−1除因子。
+R1721原六标记三挠的真两composition及Lagrange短窗锁G_l=(4A₁²)^−1、Nκ_src=−4G_l、G_l³y₀=−3w₀/64；轴单位不代u_d。R1723真f=−pZ+Z^(p²)形式log的单位三角前缀付所有N≤e的S_p模p^N；p^iG_i整，t≥1才有S_p/p≡G₁整。R1720全圆分位预算给t=vη=vS_p≤(1/8+o)p，至少1/4−o的真实位深≤1但不指定a1；全核Vélu式无p−1除因子。原全公式及尾进位保归档链。
 
 R1718任意t的C=Iχ/zIχ有Smith长a₁+a₂=t_A、a₂≤l−t_in；原pure端模p^s真像为λ(Y₀)g−λ(X₀)w，λ∈Hom(C,W/p^s)，剩余维数#{a_i≥s}。a₂≥2才两pure端直升p²，a₂1须pP。l1<t且a₂>0迫全活跃与(t−1,1)。实际P3只限共同非零根≤n−1/双端≤n−2，未排指定根。
 
@@ -37,9 +35,7 @@ R1714逐付CDT/原2、3、p型/full H₆/one-p Lie槽得整R_min,τ≅Aχ，真�
 
 ## O0：反向/正向原点及四维包
 
-[R1728](results/R1728-original-reverse-flex-halves-and-exact-two-primary-saturation-index.md)原反向Hurwitz格的精确二主饱和商为(Z/2)^2，不要求负质量。六分歧点的共同值给σ:𝓗→O/2=F₄，kerσ=D₄、𝓗⁺=½D₄；原X₆→C₃的V₄盖及恒等六标记H点使二除截面真在原H定义。任意附加étale属一盖上，反迹四除点的deck差仅二挠，故其两倍下降C₆，排全部第三二除方向；完整除点盖皆属≥2，Faltings付有限r。充分大r后原挠恰E₀[2](H)。加1726负质量门后整Smith为(1,1,2,2)；这些半点可约到非零二挠，不能径缩旧形式高度预算。
-
-[R1726](results/R1726-original-negative-mass-threshold-and-all-odd-saturation-of-the-reverse-flex-lattice.md)对原反向四格证明：任意固定δ>0，若μ(N₋)≥(c₋+δ)logB，c₋=2C<1，则独立充分大r,p下整个饱和指数为二幂，所有奇n同时给真实(Z/n)^4 Kummer像。C₆的四维Hom格由精确度数3|v|²和Hurwitz覆盖半径≤1/2证几何全饱和；原X₆→C₃为V₄ étale四盖，迹保所有奇ℓ。固定ℓ的实际除点盖分歧、各分支属≥2，以Faltings排有限r；变化ℓ用同一全Hecke列表。ℓ=i负位因超奇异还原无i挠而得深pm_i/2−1，和i≥r/2矛盾，不漏此位。全负分母适用；阈值未有效化、二主格及质量补集仍保。
+[R1728](results/R1728-original-reverse-flex-halves-and-exact-two-primary-saturation-index.md)给原反格精确二主饱和商(Z/2)^2，无质量假设。真六分歧评价kerσ=D₄、半格½D₄在原H有二除截面；任意étale盖的四除点反迹下降排进一步二除，Faltings付有限r，原挠恰E₀[2]。[R1726](results/R1726-original-negative-mass-threshold-and-all-odd-saturation-of-the-reverse-flex-lattice.md)在μ(N₋)≥(2C+δ)logB时付同时全部奇ℓ饱和，故整Smith(1,1,2,2)。真C₆ Hom度数3|v|²、Hurwitz覆盖半径、V₄四盖trace、固定小ℓ除点盖、变化大ℓ全Hecke列表及ℓ=i深pm_i/2−1逐项保。半点可能约成非零二挠，不能径缩形式质量界。
 
 R1722单反包不p饱和时，真三挠关系给Hurwitz四格。两反射全p+1核列表为Γ₀(3)真Hecke轨；混合向量精确积分C=√6{log(2+√3)+√3log2}/(4π)<½。全部上位权和一无1/64损失，μ(N₋)/logB≤2C+o<1。全负支迫指定反包p饱和及四方向全pⁿ像，未排完幂。一般不饱和候选须≫p个偶重正位、两CM指定标量、各>p⁴/16，不假L分裂。
 
