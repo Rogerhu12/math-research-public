@@ -285,3 +285,9 @@
 - 两人从真实MY/MW、完整Hhat及Euler元逐项重展ell L的M/ϑ0/ϑ1及Acom符号；aM真实regular trace→同HB旧Σ准确，定点回1d8与8bfd的全图Σ/D/Hg及B原RΛ费用。Hg真char/εH、PB rest质量n及ε2/3、ϑ恢复、M/B/S未平方差/HB/完整三N三mean反向核合，不用候选mean头或选H根。
 - 倒数b首一2来自Acom/(b²Δ²)，J3归一和ε²多项式交叉差商均核，k−Z²/eF差、Δ旧单位像及只倒初末分母完整。q36×整Φ先72后首一β2与纯常数支持局部化≤144；明列(t,α,b,ϑ,M/Z,B/Z,S/Z)，不计实际K绝对位置/尺度/全物理图。旧4095生成元及4127位置有限不重报，完整余N/mean/K续。
 - 4164实际push492abf3eefeb0866c730c6583bc5deb86fc0262a于00:59:04.887215，真pull/readbe47b7a2a7fd9b6d31fb08f241e8b8fd91a949b8于00:59:00.743855，两README无差异。00:59:08私库API根README1cc6a185未变，QUEUE1afc2803本题恰1且当前进行中精确；API不是gitpull，exec缺口仍如H。全Ψ下一入口仅纯设计，无注册或执行。
+
+2026-12-01 09:23 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4166 canonicalf6e1c09663e80c1145437984568d85dfc3dacc38，20319B/607换行，SHA2565f60a9bfdf44720a457f3bdf756e72d51d8eb93a8f4f411dac1539a29626cebd。root/literature各完整独审：root先全548与全部新增§10，lit全607；旧51数学display字节不动，仅F7范围4–7及末scope改文。0程序/import/AST/pilot，无新FIRST。
+- 两人从固定Kinv/C独推完整5×4表、全部E/A/B/C行运算、D/V与s±1准确倍率、B→p/A→q全乘积、7步Euc及±1/∞det2/3/6。N b=r9/Xi/ET/ER/ΔC/Δm/Ω/adj普通身份和原一般四权scope核合；齐次九次/Z_(7) primitive Gauss含∞，不把有限s gcd冒整线证书，不把检验线加到物理环。
+- 同一ideal的Frac唯一解、高度1各minor逆/UFD交集自足证ker=im，9/10/1秩和shift10/9最小分解、local depth/associated恰ht2、完整h-vector1..9及45和Hilbert四系数全手核；root/lit亲读Eisenbud Geometry of Syzygies2005 Thm3.2印刷33及35–36证明。仅必要位置scheme纯3/CM/45，物理C/权/尺度/P/其余mean不继承。
+- 4165首次push非快进后立即pull--rebase，01:03:55.968873读12c4e20b3a541d6e76f9fa3b816b5c1cd02b883b，两README仍无差异；attempt2于01:03:58.413946实际push659fa69113737d53038cb8e748e128ebcc2a275e，全部两次pull回执保。01:09:10 exec仍无环境/无私库pull，H明确缺口。wholeΨ新24列/全φ重数源仅未完成静态前缀d706审读；unit211未平方p18/七源仅静写，两者均未登记执行。
