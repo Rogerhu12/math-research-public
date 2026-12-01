@@ -32,4 +32,8 @@ R439再37→74径、8→12谐、2850真实XYZ八步至08c，自身全U.022688375
 
 [R440](results/R440-certified-twofold-equatorial-band-and-material-motion.md) 的同一 `bee1c044…` 在 $v\ge.54$ 两侧整带有连续 0.603 ppm 和自身曲率、材料界；有边实体的双侧法段 $|s|\le.3785$ 也已[全局注入](notes/2026-12-01-3f95-r440-two-sided-normal-map-and-complete-extension-witness.md)。[R442](results/R442-closed-geodesic-support-at-two-retained-waist-inlets.md) 另证明：保原 $v=.54$ 两标记切面及带内曲率见证的任何全闭扩充都需 $K D>10.04288366$；去掉一个原径片仍需 $KD>10.02026164$。全闭方案须改变这些实际入圈位置、切面、局部曲率见证或截口。退两片至 $v\approx.54410714$ 后，本项下界为 9.99802390；新截面仍须用自己的余带验全闭厚度、完整度量与材料位移。
 
+## 连接原 9ac 的两个实际截口
+
+[R443](results/R443-exact-material-margin-band-and-closed-diameter-bound.md) 已付原 0794 到 9ac 的逐字生产及 $v\ge0.5564285714285715$ 两侧全带的同度量上界、曲率、标记和法向段。以该精确截口继续时，完整闭体若有 $\mathrm{reach}\ge D/10$，须 $D>3.82532585$；从已知赤道四标，$D\le3.86$ 充分保留所需百分之五材料幅。补域需付各自与原截口的两阶接缝、全部新增本体及交叉法向段、原目标全域误差、正商像距和属同一闭族的真实精化。
+
 每条结论随写随推，每小时至少实际双pull、每次立即核三README差异并照做，读过HEAD入H。宿主不可用按根§8小文本API，恢复正常Git；容量、时限、输入失败或子问题完成都不是收尾理由。全部完成后继续更强变化目标。
