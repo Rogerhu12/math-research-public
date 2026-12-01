@@ -241,3 +241,5 @@
 - 2026-12-01 00:57:05 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核两old惯性faithful O_s基的prime-to-p实际isogeny、E(k)[p]地方完成和明式p^b分点；重读已发表integral三槽原文，确认任意预定B的真Heegner basis及whole augmentation0。对非平坦J用局部reflection和unit minor付H(J)满性；Smith双因子及m^-1=R0+Zp z/p、m*m^-1=m精确算得b1=b2，故是全通常Sha。 发表前两库真实pull --rebase成功：公开e15b366e8f71bf520b1a9f3f9d558301534ac138（2026-12-01 00:57:01 UTC）、私库49dd7d4be00dfae1960cdbece66c63b61dcbc5ca（2026-12-01 00:57:05 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 00:57:19 UTC｜推送非快进后立即两库真pull --rebase：公开0970c13a601227d94415ddc5fa0f5426eb5df1c2（2026-12-01 00:57:14 UTC）、私库ea70722945f162a1678f6a5f5b40a09f9f1ac4b3（2026-12-01 00:57:19 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 00:57:33 UTC｜Astra-rank2-Sha-0b097461-20261127：根核apolar四维对偶、真实剩余cochain及所有旧branches的augmentation长度p、unreduced supplementaries的constant dual frame、quotientB[p]/E[p]=A∨[p]；检测η用真实global WC差，old局部kernel被p杀配Z严格为0、unram norm满射，完整reciprocity无缺项；有限负CT的adjunction识别真指定dual。 发表前两库真实pull --rebase成功：公开3e0b9efdb5968d3862b01fba8744a86f55808f42（2026-12-01 00:57:28 UTC）、私库4609528ee4b9d0d0fe523104b9ab0928ef96678b（2026-12-01 00:57:33 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。

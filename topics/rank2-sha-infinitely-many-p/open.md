@@ -101,3 +101,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：旧T0†→T0的真kernel为原E[p]，目标所有global Kummer整零，三保护类真注入usual Sha(T0†)[p]；新中性连通norm两层生成元经真fiber product返回指定Z类。 [完整证明](results/R1084-the-neutral-norm-class-returns-to-the-old-double-norm-isogeny.md)。
 
 已证明：同一原两轴T0的whole usual Sha[p∞]=k²，index-p格T0†为k⁴；全β-kernel恰原Xi₁/Xi₂/Z三维，像一维非零。旧各处真Kummer与φ=0逐项相同，非平坦系数全图保持。 [完整证明](results/R1084-the-whole-usual-sha-of-the-two-original-double-norm-lattices.md)。
+
+已证明：原neutral图选ωQ=0、ωT=N_G后b=ωe1全旧mark严格零、supp singular恰对Z的diagonal；经B[p]→A∨[p]给真负usual η，I³η=0且CT(δZ,η)非零。 [完整证明](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)。

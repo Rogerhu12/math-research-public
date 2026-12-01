@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:57:14 UTC，main 0970c13a601227d94415ddc5fa0f5426eb5df1c2。
-私库：2026-12-01 00:57:19 UTC，main ea70722945f162a1678f6a5f5b40a09f9f1ac4b3。
+公开：2026-12-01 00:57:28 UTC，main 3e0b9efdb5968d3862b01fba8744a86f55808f42。
+私库：2026-12-01 00:57:33 UTC，main 4609528ee4b9d0d0fe523104b9ab0928ef96678b。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -57,6 +57,8 @@ E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定�
 
 [此前完整交接与已推结论](HANDOFF-before-native-whole-original-double-norm-sha-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-explicit-neutral-marked-dual-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[旧双norm两整格的全部usual Sha](results/R1084-the-whole-usual-sha-of-the-two-original-double-norm-lattices.md)：R0给k²、m=(x,y)给k⁴；真H(J)=J^(2d)以unit minor+composition旗证明，旧faithful local完成恰φ零。b=1,2相等排全部高阶和divisible，β核三保护类、像阶p。
+- 已证[原标记中的显式norm对偶](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)：ω∈I^(2p−5)付ωQ=0、ωT=N；b全旧严格且supp真Z对偶diagonal，经quotient给usual η。若η来自usual B则真实下层WC与Z的全local和非零违reciprocity，故CT(δZ,η)≠0；仅I b是N上usual。
