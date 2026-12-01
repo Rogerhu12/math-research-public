@@ -1,0 +1,38 @@
+{
+  "number": 4287,
+  "message": "ISP prove actual P4 position norm and whole same-block first-order weight recovery",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4287 strictsum2实际第二query/P4给完整一条二次余式与普通位置norm；同b整CRT的Ub纯位置一次恢复及三支持付，Σ不逆、其它块保。4285全三CRT/a2/Li/shifted头保。4286 AH6唯一0.057066s/1/0源初始化失败，原FIRST不播，续真余mean/K。4284整Xi共同M0纯权64/联合230400，五真源S32最终输入静备。4281 p0迹κ已纠，全25/33新尾未完。ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机20:06:48仍不可用；GitHub可用。AH6 run46728774617初始化失败，[准确回执](notes/2026-12-01-strictsum2-entire-AH-six-source-S48-FIRST-initialization-failure-receipt-8542.json)。每次新发布真pull并检查两README，读号见本H与各回执。私库run46727919431于19:45:07真pull/read109fb256a396f6d939a3e12b01c4d56d193942c6，README未变/QUEUE准确/clean；[运输回执](notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json)。next20:45:07，20:20–25单触发。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4285严格总和二",
+      "**4287严格总和二共同RNC一次头新增真实P4普通位置方程；原物理相容仍开。** [完整891行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-second-query-P4-position-norm-and-same-block-linear-weight-recovery.md)从三个实际第二query定义x/A/B/Σ/Π，保全部query/Γ/Ev误差；T=2Σ²−9Π的显式T#付款，完整首一qθ两根/nil保。原P4给唯一η0+η1x及普通norm η0²−q1η0η1+q0η1²，不拆系数。整b-CRT给Ub=(𝒦b−8T)/(2𝒦b)及Bb=9Π(𝒦b−8T)²−8T𝒦b(3𝒦b−8T)，付三真实位置支持；不反Σ、不迁其它两块。高query显式付3ΛLi−2χk3²，短P6保Γik−2和j−jK费用、只为旧P6改写。4285三rest/三权CRT及a2/Li/shifted头、4279 AH≤48/EK-EQ/实际i恢复/同固定tau≤1728均保。[4286 AH6失败](notes/2026-12-01-strictsum2-entire-AH-six-source-S48-FIRST-initialization-failure-8542.md)0.057066s/1/0源，六RAW/GB/列/S48/普通尾均未执行且不重播。续真实余mean/K；全部原P/H/四mean/四K/28-FbarZ/两primitive/尺度/nil同点保。"
+    ]
+  ],
+  "indexEntry": "- **4287. 已证明：strictsum2共同RNC头的实际第二query与原P4给完整一条二次余式、普通位置范数及整b-CRT的权一次恢复。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-second-query-P4-position-norm-and-same-block-linear-weight-recovery.md)显式付T及三实际位置支持；不反Σ、不拆η0/η1、不迁其它CRT块。高query/P6短写法保Γik−2与j−jK全部费用，全原余源/尺度/两primitive/nil保，未宣排空。",
+  "logLines": [
+    "4287完整891行纯证明349f34be307ad5dd758e139b3ca1a5461f1470b5：从实际第二query的全部Γ/低P定义差给x/A/B/Σ/Π。旧权二次运输到首一qθ，Ev完整平方差给T#=2(r−2)²/(9a2²r²)，保全部二次根/nil，不反Σ或未知norm。",
+    "原P4的ell/beta/真实omega_b尺度费用全返，五系数/短除给唯一η0+η1x；普通乘积身份给位置norm，不拆成两个零系数。三块整体保，整b-CRT另由实际theta匹配及P4付Ub=(𝒦b−8T)/(2𝒦b)、Bb和三个真实位置支持。",
+    "第四及高两query保b块f4补偿与全CRT误差，实际j、Da、Li来源给3ΛLi−2χk3²；Λ→Λ*显式付Γik−2，P6短写法与旧四K位置行之差保jactual−jK。只是已有P6改写，不算新独立来源；全P/H/四mean/四K/FbarZ/尺度/两primitive仍同点。",
+    "本篇0数学程序/导入/AST/pilot；不改不播4283失败AH6。继续真正余mean/K与共同M零面新五源输入、全p0新25/33尾。本机20:06:48仍无可用环境，按退避续推；实际发布pull记录已读两README提交。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-second-query-P4-position-norm-and-same-block-linear-weight-recovery.md",
+      "blob": "349f34be307ad5dd758e139b3ca1a5461f1470b5",
+      "sha256": "c0a252efd94db9d96be342d3b61e7e84d1645be3a33152117d58788fee86e96a"
+    }
+  ],
+  "publication_sequence": [
+    4287,
+    4288
+  ]
+}
