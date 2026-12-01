@@ -288,3 +288,11 @@
 - root回读R1061 §§6–8、§21相关原尺度，R1076全文(1–14)、R1275§§1–3、R1486§§1–4、R1498§§1–3/MC.5及R1730/32。相对Cartier外标量、μ′、反演奇性及三同源/同构不同箭头都核毕。有限负Newton和Z原函数全部p倍指数尾单独约束，未用导数零推出积分差常数。
 - R1731已单推3b79a09a21efdac3a514f22f8dd3ad5fb37fbee6；H前态逐字归档handoff-archive-2026-12-01-before-single-CM-primitive.md并实质压缩，全部旧零支/公式保可追溯。当前2026-12-01 10:49:27 UTC；最近真实pull10:18:22/ccd19ae1…，下一计划11:00且≤11:18:22。无数学程序；1735、1736继续全文根审，O0–O6仍全OPEN。
 
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1735 原Siegel/Kato整单位子格与首退出
+
+- [R1735](results/R1735-original-Siegel-Kato-integral-unit-index-and-first-Cartan-exit.md)在1733同一原非CM范围，以真full p²根g_(A/p)^12及左Galois转置得κ(u_A)=6det(v,Bv)。非p全整性和唯一p位保证e_V投影是真单位；原Siegel整格S在n=1恰等整个秩二U，n≥2则S⊂pU。非零S必为p^aU、指数p^(2a)，S=0另保且未证a=n−1。所有合法Kato平滑值的整格K精确等S：完整12p先保，c=1+6p给单位倍1+3p。n=1同一Miller退出与整个U本位Kummer零相容；没有从同源平滑产生独立本位非零。
+- global原稿38a165f6经O2全文独审PASS；按复核改整指标代表的乘子措辞，最终88dfa09a11372938b2eb1ccc95e84287939a1090。root全文终核，亲读Sutherland–Zywina Prop2.2/2.6、Lemma4.1完整乘积与左右作用，Bilu–Parent Prop4.2(i)全部非p整性，Lei–Loeffler–Zerbes Def2.2.1的Kato规范。full p²系数字段、真实特化、det扭、无V根单位、模p满像/Nakayama及M₂(Z_p)整像均付。
+- 完整12p等式先投无扭U才除p；保n≥2的S=0可能，不宣a=n−1或U本位零。e_V先杀唯一p位赋值，不把S-unit字面当unit。新内容是同一原单位格的精确整指数及全部平滑双包含，未重登记旧Δ范数。
+- R1734已单推8f571de0b5fd32c32ec0be861dc57b6c1b8ce339；root继续1736原Γ整升举、三块和实际两字符行全文审。最近真实pull10:18:22，11:00再拉；O0–O6全OPEN，无数学程序。
+

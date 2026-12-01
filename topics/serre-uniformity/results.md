@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Siegel/Kato整单位格、精确平滑双包含与首退出**：[R1735](results/R1735-original-Siegel-Kato-integral-unit-index-and-first-Cartan-exit.md)在1733同一原非CM范围，以真full p²根g_(A/p)^12及左Galois转置得κ(u_A)=6det(v,Bv)。非p全整性和唯一p位保证e_V投影是真单位；原Siegel整格S在n=1恰等整个秩二U，n≥2则S⊂pU。非零S必为p^aU、指数p^(2a)，S=0另保且未证a=n−1。所有合法Kato平滑值的整格K精确等S：完整12p先保，c=1+6p给单位倍1+3p。n=1同一Miller退出与整个U本位Kummer零相容；没有从同源平滑产生独立本位非零。
+
 - **原全Hecke双除子、单CM校正迹与真Ψ两读数**：[R1734](results/R1734-original-global-Hecke-divisor-single-CM-trace-and-marked-Psi-primitive.md)将原真实p对应下降至Fermat两曲线，截面双次数(q,q)、每个靶除子线性等价qQ；原微分迹为零。归一纤维函数的次首系数𝔞满足Tα=−d𝔞，且𝔞仅在真实反向CM除子有极。单Q的完整J以RR去极及明确留数r_J校正为df_J+r_J(1+pe_p/B₀)α，迹模p²恰J，全部积分的p倍指数尾另付；whole先总合再于I内/p。真正特纤维给𝔞̄=μ′⁻¹e_p𝒯和同一奇Ψ原函数，另一两真实CM标记准确读回原e、K₄，最高Z^p保留；未证指定共同根失配或两短系数非零。
 
 - **固定非挠三邻点、真相遇深度与原有理局部全部p层**：[R1731](results/R1731-original-fixed-nontorsion-flex-neighbours-and-all-local-Mobius-levels.md)把原正向六个非环面切线点锁到固定B_c=(−1/(4h_c²),−3e_c/(2√d h_c))的CM单位倍，距离恰pm_i、首系−6ξ²/(v₀−v₀⁻¹)。B_c三方向在K₀上独立非挠，区别于R1366倒数三同源原像。原F_*扭号在全部N为(d/i)，其原Q_i的pⁿ可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，b_i保真Tate周期单位；u_i<k_i给精确首非零层，u_i=k_i则全部层零。i≡3 mod4恒属后者；另一模四类的固定单位范数给小余因子实际检测，未证原N必含所需素数，高n不硬传仅模p的A标记。
