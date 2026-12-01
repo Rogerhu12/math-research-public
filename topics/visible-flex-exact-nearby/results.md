@@ -492,3 +492,5 @@
 - [R288. 四真自然根经原32混合稳定列的有符号接收](results/R288-four-signed-natural-root-returns-through-the-true-stable-columns.md)：同真正线性CG保H(t)−hG一次；物理>128 stable/负根>192及差height在原G完整右输入joint<7.36e−14。有限中心与H_l−C_l残差、真实负传播仍付。
 
 - [R289. Thirty-seven physical grid jobs on the actual normalized low lift](results/R289-thirty-seven-physical-grid-jobs-on-the-actual-low-lift.md)：承接R280/R283，新增4负8正整分片，覆盖32768负、65536正列格；37组共166912负、105213正，真L整raw<2.260826、各mean<1.725687，真四方向补空间<1.067725/.816408。
+
+- [R290. 真根窄窗完整自由试解体源及其物理零滞后对角](results/R290-complete-free-root-collar-volume-and-its-physical-diagonal.md)：在 R281 真输入规范下，完整接收真实根窄窗全频 free 体源、两次 J 非局部行和独立偶均值。分出有限预 J 物理零滞后对角以后，其余合界 0.018475156，与 R286 已付部分合计 0.708913117。
