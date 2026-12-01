@@ -53,7 +53,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保、1328804094663ns。仅旧q7f39be47…固定几何：两端任何共同g的op误差>1e−4，真短弦非零时窗reach<.048。全q/整D/两幅/原费保原证；新真3和后续实际实体另按自身场继续。
 
-[共材真3严格门→实球修形](results/R938-a-metric-and-a-reach-obstruction-for-the-attained-three-change-coherent-motion.md) q c654845a…/g c8b1ff33…；固定同标任g η>.46；真geot .7899847至.7900153的同像reach<1058/20225<.053，而.1D0>.065，纯重标仍败。setup46613903337/15467844066因list标签0试，费存原档待读不记0。四件a40e57复用原支持/零系数，恢复tuple；在真实坏点添可用XYZ并每试清零材图单查原物理两序球，须不恶化且全注册Gram降。原整D≤.8、两严幅/τ.08守同端；全g/厚仍开。
+[共材真3严格门→实球修形](results/R938-a-positive-image-distance-from-thick-shells-throughout-the-attained-three-change-contact.md) q c654845a…/g c8b1ff33…；同标任g η>.46，真geot .7899847至.7900153的reach<.053<.1D0；整个窗对任reach≥.060壳有一致正单向整像距离，未量化。setup46613903337/15467844066因list标签0试，费待原档读不记0。a40e57已接真3/原支持/零系数，tuple修复；清零材图单查两序物理坏球与注册Gram共同改XYZ。原整D≤.8、两严幅/τ.08守同端；全g/厚开。
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 
