@@ -386,3 +386,5 @@
 - [R234：完整local Ai源的长势展开与全无限输入](results/R234-complete-local-Ai-source-with-a-long-potential-enclosure.md)：原13系数加完整Cauchy系数盘至128，全部16×41新格有向成功；raw<.024980293058/right<.002050779001，∞已计且不移动投影。
 
 - [R235：原128列的连续正侧完整外段](results/R235-continuous-positive-exteriors-on-the-original-128-columns.md)：各真anchor后连续压零，整个余外段及两个真实端行全计；raw两组<6.516045e−7/1.734248e−8，合R231部分相对费<.487697。
+
+- [R236：两粗糙端点之间的真实解析内截面](results/R236-analytic-interior-long-trace-from-two-rough-endpoints.md)：保完整有限长反射核/非线性mean，S=L−16的P有宽7及全8193阶界、两输入L2列<.019；新的far gluing仍需单独闭合。

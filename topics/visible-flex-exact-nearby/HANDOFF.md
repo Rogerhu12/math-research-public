@@ -1,13 +1,13 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:21:42 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:25:07 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至eb847ffcf034f3771609051f8c40e01c481df414；相对前会话仅根新增环境中断继续工作条，已执行。私库根已核至ca75f5f3322883b7e53f7e6bcfbc140c992c4ffc；QUEUE本会话/2026-12-01已同提交终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
-已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。当前整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
+两仓库已部分克隆并实际pull。公开根/课题README已核至d83bb60510930daa342bc6ab0fb680e3eb26b9cb；相对前会话仅根新增环境中断继续工作条，已执行。私库根已核至ca75f5f3322883b7e53f7e6bcfbc140c992c4ffc；QUEUE本会话/2026-12-01已同提交终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
 
@@ -25,6 +25,8 @@ R233完整finite postJ两行raw<.003877/right<.000318265；local∞raw<.00403/ri
 R234新128项势enclosure全16×41真source闭格成功，全∞local raw<.024980293058/right<.002050779001，已含R233的local∞，不得重复加。其他独立项继续。
 
 R235原128列新连续positive taper，375425列×格全外段raw两组<6.516045e−7/1.734248e−8，原terminal两行零；合R231相对<.487697。216319个positive prefix列×格、negative余域、∞反馈待。
+
+R236真实全长两粗端之间S=L−16截面P：A7<19、A0<2e−11、H8193<2^100000，完整L2两输入列<.019；双端权直接构造、mean全留。截短far选择与新Γ/t桥仍须独立核，不冒充旧参数。
 
 ## 同一对象及全部完成门
 
@@ -63,4 +65,4 @@ R176/R198完整半球/镜像aux，aux incoming非prescribed；R180先匹配两ba
 
 三代理持续真正侧、实际全腰、完整物理供给。每条完成结论单独commit/push；所有ν/height/phase/normalizer/第四Robin/腰/Γ/位置period/两regular cap/tame迭代必须同解。继续open真正剩余任务，只有README全部标准成立才收尾。
 
-新负余域入口：本地3040..3072在算，CI独立[32,40)、[256,288)、[1536,1568)、[3008,3040)；原0..31和本地片不重复。新连续dyadic trial全128列/385态/384 residual、mean和端真实，输出只日志；未收完整terminal之前不登记数值结论。工作流通过公共blobless稀疏克隆、只读Actions token取原输入、每25分钟pull检查规则。
+新负余域run46635743898/1，event d83bb60510930daa342bc6ab0fb680e3eb26b9cb已实际开始；入口：本地3040..3072在算，CI独立[32,40)、[256,288)、[1536,1568)、[3008,3040)；原0..31和本地片不重复。新连续dyadic trial全128列/385态/384 residual、mean和端真实，输出只日志；未收完整terminal之前不登记数值结论。工作流通过公共blobless稀疏克隆、只读Actions token取原输入、每25分钟pull检查规则。
