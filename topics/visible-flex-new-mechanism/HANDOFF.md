@@ -4,14 +4,14 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:56:49 UTC / f576dad67a9e19fa716bf5fe52a7f6b1e5da4165**。
-私库最近实际终端 pull 为 **2026-12-01 18:56:49 UTC / bb092b58f66ffe7ba090b3767db23c0b5d2bc84b**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 19:08:27 UTC / e9489b1547d29fb785088bce8529d560bfab503f**。
+私库最近实际终端 pull 为 **2026-12-01 19:08:27 UTC / 11a946fc8855b5d1649893dec23beb43046d3b67**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
 每次部分克隆/实际pull（包括非快进重试）查根/题README，至少每小时；有变只读差异。每结论实际CLI push，拒绝即pull --rebase后查规则再推，不force。API仅暂存，Actions保存逐轮实际receipt；每次发布先真pull私库并查根/QUEUE。环境/限流/拒写时退避并继续数学或可用提交，恢复补交，真完成才停。本地执行失效后公开Actions持续，故障/恢复原账见日志。
 
-根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-evening.md)、open/notes/results保原未解，不重做。
+根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-late-evening.md)、open/notes/results保原未解，不重做。
 
 ## 当前完成标准
 
@@ -67,7 +67,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [螺旋14后真10](notes/2026-12-01-r938-ten-simultaneous-contact-and-tangent-changes-of-the-fourteen-update-helical-sphere.md) 46708540118/15521538417，10/32/10、53剪切、新1660531768237ns；η1.018592@.960257/κτ1.830042@.700437/球1.770632@.966213、λmin.265932。整D≤431093894299819/448600744132608、严材≥5313203921994959/18014398509481984>.3D、像≥1/16384。旧14/11/7及失败setup5745983ns全保notes，接真新峰/同g二型。
 
-[cubic真3/共享真2](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md) cubic15514922143真3/806800850700ns、η1.0253/κτ1.7672/球1.8608，467标906面严像>.0098、材>.3D。面积首读15518450025已付两网、0试维度错，bd747复用q/rows；全时未算。共享15522352612真2/57试/1905362307846ns，η.986836/κτ1.775462/球1.740149，node18真动、严材保/像0；旧双钟2/1724908893252及全祖先q费保notes。
+[cubic真9/共享真2](notes/2026-12-01-r938-nine-physical-updates-of-the-cubic-sphere-after-restoring-the-paid-area-grid.md) 46711554406/15525391693，新2010404932544ns、9/60/12、904面466标；同g/q与386旧面积行恢复，gain .0098。η1.031957/κτ1.775766/球1.857572，严材>.294>.3D上、严像>.0121；两有限材料全时谱包顶2.03218/2.03002，非全材料/未计roundoff，尚不合格。共享真2及各旧态/费保notes。
 
 
 ## 持续工作

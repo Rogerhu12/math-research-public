@@ -1,6 +1,6 @@
 # Open：大振幅可见柔性新机制
 
-**进行中，未完成。** 会话 Astra-new-mechanism-8cdb3418-20261128。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-evening.md](log-2026-12-01-evening.md)；此前完整日志为 [log-2026-12-01-afternoon.md](log-2026-12-01-afternoon.md)；此前完整日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
+**进行中，未完成。** 会话 Astra-new-mechanism-8cdb3418-20261128。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-late-evening.md](log-2026-12-01-late-evening.md)；此前完整日志为 [log-2026-12-01-evening.md](log-2026-12-01-evening.md)；此前完整日志为 [log-2026-12-01-afternoon.md](log-2026-12-01-afternoon.md)；此前完整日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
 
 ## 1. 必须完成的完整闭族
 
@@ -85,6 +85,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 - H102八源b31fff接15524026075实8/7/6/6，恢复每支held/wholeD巨大真峰和原history请求索引/载荷。单proper姿态贴同接触双核，完整C²窗过渡与两端高阶XYZ真六迹共求；两端分别whole包、双O3及末弦像差重证。原共享Jacobi首列/零首值首速保，不借中央全reach。
 
 - [H103解析覆盖](results/R935-continuing-the-octic-ground-and-both-cubic-roots-across-the-original-parameter-interval.md)：Qf=(f−端线性插值)/(1−z²)给旧极除的固定解析延拓，五旧逆只用复扰动转移；γ联合收缩若成功给β(d)。真实有理节点+Cauchy余+Bernstein包整I的c0/c2；失败则同定义二维tensor。所有所需数值尚待验证，不宣整I两C3/第五零。
+
+- [Cubic实际9](notes/2026-12-01-r938-nine-physical-updates-of-the-cubic-sphere-after-restoring-the-paid-area-grid.md)：恢复386旧面积行，实际9/60/12；全初D上<.961、双O3严材>.294、独立全像>.0121。η却升到1.031957，κτ1.775766/球1.857572；两有限材料全时谱包仍宽，面积下降不得代替Gram/厚度。下一构造接真实q/gain/.0098/两GL矩及全时包。
 
 ## 6. 其他保留的正向子问题与排除范围
 
