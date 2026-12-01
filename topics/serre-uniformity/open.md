@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 实际角数与相邻位的新增约束
 
+[R1702](results/R1702-original-bounded-index-ratio-and-four-Kummer-directions-on-one-CM-twist.md)对任定C及r≤Cp的原四域完幂输入，R1700同一E₀^(D)(H₃)上的每个P_S都不可p除，八标签及CM倍的Kummer像精确维4。原X_A(6)内点D有三阶极，每固定平方类的分歧双盖属≥2，Faltings给有限原指标；若除点存在，固定E₀上有界次数/高度的Northcott迫D仅有限平方类。Q₈中心−1及split时复共轭交换两CM因子，将一个非零类强为同格四维，Smith形给全部pⁿ层(Z/pⁿ)⁴。常数可依d,C；无界r/p及原β指定局部值仍另待，不以四维下界当矛盾。
+
 [R1700](results/R1700-original-sixfold-cover-flex-Prym-and-fixed-field-detection-of-the-Mobius-class.md)对原F的六次覆盖v⁶=f_F(x)，用八个真三挠拐点构造Φ_S=((s−x)/v²,L_S/v³)，扣除共同∞像二挠后得原始二维Prym的固定有理同源类。实际P_S仍在同一E₀^(D)(H₃)扭，Q₈作用与真环面位给精确K秩2。每个原i|Z，在未分歧24次域六个非环面标签满足ḡ_S=v̄_i²，原loc β_F=(1/2)φι∂g_S；C_S=g+g⁻¹=2+4(w/(s−x_U))³在固定H₃中。P_((i²⁴−1)/p)(C̄_S)=2恰判该原局部类为零，含p²整除余域群阶。允许全部局部值零，尚无全局矛盾。
 
 [R1697](results/R1697-independent-prime-index-fixed-CM-twist-Hessian-height-and-two-Selmer-classes.md)在同一独立r,p、混合号原输入中，反向P_A亦不可有理p除。固定指数2的ERS有限性给原奇m_i；该位真实二次扭惯性迫假定除点还原到指定二挠，全部位使f_A(x(V_A))为有理立方。固定A的Hessian点落入[r]ZG非零，故高度≥r²hhat(G)，但固定曲线高度比较给O_d(1+r²/p²)，矛盾。两原非零类在同一分母二次域L的相反字符，得Sel_p(A^(D_A)/L)维≥2；仅按真实本位值进一步称严格或满有限空间，未把维数下界当完幂排除。
