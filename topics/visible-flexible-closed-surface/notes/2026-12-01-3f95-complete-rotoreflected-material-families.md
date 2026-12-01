@@ -1,0 +1,14 @@
+# Fourfold projection of the complete moving surface
+
+Let $S(x,y,z)=(-y,x,-z)$ in world space. Use signed original normalized meridian arclength $s$, periodic about the outer equator, and longitude $u$. Reflection of the original meridian sends chart $j,x$ to $5-j,1-x$. The original axisymmetric arclength speeds on these paired charts agree after reversal, so the corresponding global material map is exactly $s\mapsto-s$. Set $TF(s,u,t)=S F(-s,u-\pi/2,t)$ and $F'=\frac14\sum_{i=0}^3 T^i F$. This defines a new complete $C^2$ physical position. Each term differentiates its own signed meridian argument. The native first meridian derivative and the mixed derivative acquire a minus sign in odd powers. The second pure derivatives keep their signs.
+
+The initial image diameter satisfies $D'\le D$ by the triangle inequality applied to the four rotated initial position differences for every pair of material labels. On the outer equator use the alternating sum $v=\frac14\sum_{j=0}^3(-1)^j F(0,(2j+1)\pi/4,t)$. Its image under the position operation is the average of $(-S)^i v$, hence exactly $(0,0,v_z)$. This gives $\delta'_{\rm mat}\ge |v_z(1)|-|v_z(0)|$ over every Euclidean alignment.
+
+| Source complete field | Exact new material lower numerator over $2^{112}$ | New initial diameter upper | New ratio lower |
+| --- | ---: | ---: | ---: |
+| 061c92e8d4c76e2b232286ef8358998d5b382b025ede4a300d65b41cd1c73058 | 984907194062477116165083956936859 | 3.737087721 | 0.05075776645081687 |
+| 832d0493fea5d5de94a5979ef81416e8b805d6fa4850f15c702e08ba9880269a | 984907194062477134795208977973403 | 3.733426867 | 0.05080753755360316 |
+
+The endpoint components come from the directed dyadic Fourier evaluation at `9ee834cbf3217f87f3b931786c19fc8c41244ddc`. The original two diameter proofs are in `1abeee99f55dd9c8bc1262ae0bea2e2d3bad5cc0`. Both new positions still require their own immersion, tube, image-distinction and metric tests.
+
+As an independent numerical check of the full native operator, we applied it to the separate uncorrected moving bearing and complete two-sided return using its original eight-degree donor time interpolation. Across the finest new 69,784-point complete grid (18 radial interior nodes per chart, 40 ordinary angles plus the four marks, 13 times), the largest observed position change was $6.69\times10^{-9}$. The pure native meridian second derivative changed by up to $1.12\times10^{-6}$. Its sampled paired Gram peak was 0.9276687592 and sampled absolute curvature 5.12406460 before and after the projection at the displayed precision. The uncorrected input is already nearly equivariant, so this test supplies no significant metric descent. The differentiated physical projection and exact endpoint subtraction are in `scripts/3f95_strong_waist_paired_rotoreflection.cjs` at `9c369f7f1117ab0a6a98b3cb9c2a600d0f28f354`.
