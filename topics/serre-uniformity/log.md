@@ -593,3 +593,10 @@
 - 主法R1803完整Dwork/J/K，逐p比较实际LT终槽，71/179另与原AH三个Lagrange槽整合比较；不设登记冻结门槛，R1803已单推890fbd48。
 - 新增本课题专用.github/workflows/serre-r1803-first-angle.yml，仅公开固定源数学计算，contents只读，源/参数/stdout哈希由实际日志支付；当前是请求。
 - 22:44:08双同步已消费，下一实际≤23:44:08；O1的整权2p/CM块证明及全格扩展、global反序primitive边界继续。
+
+## 2026-12-01 22:52:16 UTC — R1804 全格整Hecke原函数与CM块坏槽
+
+- 会话Astra-serre-24b8836b-20261126：满六S₃×A₄到Fermat的V₄商、正规A₃两角色及所有Weil组件付清，通常导数核连续两次被排；原整输入与N·C_N^ret确等变，CM权2p相位和二旧项保。
+- C_{p²}在有界整尖格保角，模p是exact/simple两块的投影；3B²−2B³给模p² Fitting首位。CM整个广义剩余块的ordinary像由分裂素迹及两个本位非平凡惯性角色排除。
+- root亲读Hida 2015 §4.1 Th4.1–4.2 pp15–16的p≥5、k≥2、任意实际nebentype、单位U_p与未歧商范围；先特征零提升及unit-root稳定，未以权二语境代2p或把I_p称绝对不可约。
+- 真canonical/Γ及fixed-P用原C_{p⁴}整输入计算，保正p补、全G★、非主I/块外φ与投影秩边界。完整证明单推；后继全格消ordinary继续，不等新χ1-only运行。

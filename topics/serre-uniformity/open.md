@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1804](results/R1804-original-integral-weight-two-p-Hecke-primitive-and-fourth-bad-slot-on-the-CM-residual-block.md)原全六覆盖的V₄商及纯mod2三循环同时保两臂，排通常导数的唯一常数核，故整权2p原函数在完整pure格上真与N·C_N^ret等变；原CM线准确是同标记F_{2p}。在CM剩余整个广义块，分裂素特征限制至G_{Q(ζ6)}，ordinary未歧商与两个非平凡惯性角色冲突。B=C_{p²}有B̄²=B̄，整投影3B²−2B³给canonical Z°=−C_{p⁴}H⁰/p的全部真槽。代回固定P、Γ及whole时保正p补/全G★；块外保φ(T)，六列投影后的秩未假定，指定总值非零尚开。
+
 [R1803](results/R1803-original-first-angle-Dwork-cancellation-sixfold-return-and-exact-multiplication-lift.md)第一奇角的A与δB完整合并后只余原整Dwork对数高前缀；经同一二同源返回R1795的F₆并保Lucas两个截断端。真实[−p]的Ξ_C在全部有限点（含分歧点）正则，全无穷主部给唯一J/K短表；六挠参考锁κ_p，非例外只需模p²的短Cartier窗。实际c的原τ与同一算术位均保，t系数为1不等于两个自由参数。旧RC.6/半点单位为同一约束，不重复当新global源；没有证明四指定点全p非零。
 
 R1797新五p原曲线分类DONE：179/191/227有原曲线非低阶奇3/5根（阶10/96/38），不能猜额外根全在扭支或原支仅低挠。131仅0±1、167额外扭根。四原c全非零，十个新的实际惰(p,d)同指标完幂组合被排；仅有限结论，第一角未计算。[运行与hash](notes/2026-12-01-r1797-signed-real-locus-outcome.md)，不重跑。
