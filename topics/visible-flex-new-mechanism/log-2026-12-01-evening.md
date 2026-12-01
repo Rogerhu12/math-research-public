@@ -603,3 +603,12 @@ finite完整核原3ebb四件及原接口，继而只核终5c4af0的全部接入�
 finite_angle_ultra唯一完整独核四新科学核心与两旧小差/入口/配置，根核cfg17a854/WF88f967及两旧实际main diff：read/history仅最后piece=Piece参数、各两构造点调用piece，旧调用默认保持。检索旧文件引用无具名workflow触发，新增仅新cfg/WF触发本次工作。已推paper4619e8不再重复入map。
 
 官15524026075/SHA d11d1eac、新父1905811770919ns、8/7/6/6与原15508651380/817954852940、独立donor15482456797/613678669210准确绑定。每支本来held/wholeD五Gram、两κ、双序±球和历史material pair/diameter/request编号按原leg/load恢复；新片优先真实坏位置，不回旧网宣修好。Chart实际六迹与窗product，双核同proper R/c；两腿高阶XYZ独立、共同原首Jacobi列、零窗口与O(t²)起控保原首速。t=1真位置、PatchedEnd有理两端包和各新全初D/双手性/终弦均同实体，过渡后仍全实际读，不授连续厚度。
+
+
+## 2026-12-01 — H103解析ground图与整段C3的可验证插值
+
+<!-- reviewed-publication-key: r935-a-holomorphic-ground-graph-and-certified-interpolation-of-both-cubic-coefficients -->
+
+根全文独核75c7a216：Q Cheb系数−(4−2δi0)Σj j a_(i+2j)与4r²/(r²−1)²范数正确；复域固定方程/规范给真graph上的原字段，离graph只作一致解析延拓。五旧逆M_k与Green范数给M_kG_k δV<1的新域转移，不重校旧谱；正平方根分支需同复域有向残差围。
+
+γ_b/s的统一偏差k<1及中心γ+rd supγd≤s(1−k)rb给每复d纤维圆盘收缩，统一迭代得holomorphic β。与原real唯一图须disk包全原B或中心辨认并靠原非零γb开闭延续。Cauchy节点误差M R/(R−1)[2/(R−1)]^(n+1)，各有向节点转Bernstein取系数全域界；必要二维余M(eb+Λb ed)从相同Q延拓取节点。仅当全I真c2≠0且0<−c0/c2<σ²才有连续两C3；再需同反射支两实际未平方第五异号/同13增广才给五阶零，当前未得到这些数值结论。H99中心/H101端面只在实际覆盖对应节点时复用。
