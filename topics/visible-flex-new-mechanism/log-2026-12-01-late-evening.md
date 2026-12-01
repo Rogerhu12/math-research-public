@@ -351,3 +351,12 @@ terminal_bvp_cont唯一全文核078e85全部7件、原Chart/historical_grid/read
 两独立有理切向covectors及其和的平方张成Sym²，三次分裂幸存父在p的值不变，独立XYZ子移动可设全部Cartesian Hessian；法向选取才对应保持p第一形而改真第二形，未偷换邻域固定g。其他锁的四阶零保证完整二jet不动，后续必须复制当前父。固定有限site/δ、共同h细化时v=O(h)，先前mask的有限乘积导O(h^-1/2)，故物理C¹改O(sqrt h)、控制凸包D只增O(h)；明说这些点条件不修整邻域。
 
 整数原质量m分成m−floor(mψ)/floor(mψ)，每分裂移动<1原单位；后续同非负Markov分裂不增加总变差，最终坐标range L的误差每次≤L/M，总误差用原base中心数+分裂次数。对应两手性/两个完整像同一有理评估；正分母允许原全对reach代数继续，实际新有限宽度与globally observed邻域仍必须验证。
+
+
+## 2026-12-01 — B1五真有理控制组同时改两切与三Hessian
+
+<!-- reviewed-publication-key: r940b1-five-actual-rational-jet-groups-with-locked-material-positions -->
+
+根唯一完整核3cb9末增段，e515原文逐字前缀不改。a_h=(h+ell)²/[2(h²+ell²)]在[0,1]，L/2正包两子±v的净位置恰φL h ell/(h²+ell²)v；p处0值、微分φL v⊗dell/h，锁点四阶消失。初分裂保至少半父权，按两独立covectors后接三平方mask，五组到6切向分量+9Hessian分量是可逆对角块的三角系统，二阶场不改已设两切。
+
+共同h→0的所需控制位移O(h)，但新slope场在p外Hess能O(1/h)，其C¹不沿用上一纯二次mask趋零的结论。正文明确有限点插值不授邻域曲率/空间相容。Lg LH^-1T的Gram恰g且det正、切平面定向同原；Gamma(g)T′+b n给目标二阶，detb=Kg detg只是一点Gauss关系，不保证给定有界b可达全reach。所有同场真实邻域/短弦与三Gram仍须回测。

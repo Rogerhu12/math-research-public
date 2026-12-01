@@ -522,3 +522,5 @@
 - R935 H108 [四实际八次轨迹的整球正核与双腿七件源](results/R935-affine-reproduction-and-positive-material-smoothing-of-the-four-returned-patched-octic-trajectories.md)：同固定g、真实历史热点和独立端复测。
 
 - R940B1 [正分片细化与真二jet锁定](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：原实体精确保留的自适应自由度及其有向误差。
+
+- R940B1 [五个正有理真jet组](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：保材料位置而改两切/三二阶的可逆构造及其范围。
