@@ -34,9 +34,10 @@
     "topics/visible-flex-new-mechanism/scripts/r938_whole_curvature_measure_and_mobile_caps_from_the_true_58_update_shear.py": "2b7f1a313a24c1fc200c22aae4aa52fe92ecb137d2ddd6aa9abfecf5889a55c3",
     "topics/visible-flex-new-mechanism/scripts/r938_bernstein_quadrature_transfer_for_all_partial_strong_spines.py": "88ad17f8dd4022a32319a515b5e9dca989cdb97fd368c6ecfe98cbced7f3513b",
     "topics/visible-flex-new-mechanism/scripts/r938_true_labels_and_interval_positions_on_the_33_change_signed_disk_sphere.py": "92e5d8f6092e3eccaa8cb2c458f930e5e2a9d1a651ca28c9d3791cda7c4e775e",
-    "topics/visible-flex-new-mechanism/scripts/r938_check_both_registered_components_at_the_true_33_change_material_supports.py": "c40bfe3d559eec55c2083e383d8e5b9cac3ec43b4c846159dee8f581c0962b74"
+    "topics/visible-flex-new-mechanism/scripts/r938_check_both_registered_components_at_the_true_33_change_material_supports.py": "7b58f457c3dc5063024b4698fd65c7b26de04615462678ba25bd0f227a333416"
   },
   "scope": "Read the real 33-change terminal coefficient array and the actual supports of the two rigid components. Independently enclose exact cubed-sphere radial roots, initial and terminal positions of every positively weighted label, and the complete initial diameter. Record all 246 quadrature moment differences, exact knot displacements and polynomial exponential remainders. Test the finite-position field, the exact polynomial-primitive companion and the analytic unit-speed companion separately. No angular-cell or whole-image search and no geometric optimization are repeated.",
   "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_check_both_registered_components_at_the_true_33_change_material_supports.py",
-  "workflow": ".github/workflows/visible-r938-strong-33-uniform-position-transfer-and-true-material-registration.yml"
+  "workflow": ".github/workflows/visible-r938-strong-33-uniform-position-transfer-and-true-material-registration.yml",
+  "reception_correction": "At the original zero phase, the three generator-difference features vanish identically in position and both spatial derivatives; their stored matrix equals the inherited seed amplitude times I. All static displacement coefficients remain zero."
 }

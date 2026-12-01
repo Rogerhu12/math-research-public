@@ -36,10 +36,18 @@ def main():
         if len(names)!=1:raise ValueError('expected one complete state')
         donor=json.loads(z.read(names[0]))
     q=np.asarray(donor['node_coefficients'],dtype='<f8')
-    if (donor['identity']!=cp['identity'] or donor['working_retained']!=cp['working_retained'] or
-        donor['total_exclusive_ns']!=cp['exclusive_ns'] or hashlib.sha256(q.tobytes()).hexdigest()!=cp['coefficient_sha256']
-        or donor['coefficient_sha256']!=cp['coefficient_sha256'] or donor['time_nodes'][0]!=0. or donor['time_nodes'][-1]!=1.
-        or np.any(q[0])):raise ValueError('parent identity, physical initial shell, endpoint or accounting mismatch')
+    receive={'identity':donor['identity']==cp['identity'],'work_count':donor['working_retained']==cp['working_retained'],
+             'exclusive_fee':donor['total_exclusive_ns']==cp['exclusive_ns'],
+             'coefficient_hash':hashlib.sha256(q.tobytes()).hexdigest()==cp['coefficient_sha256']==donor['coefficient_sha256'],
+             'time_endpoints':donor['time_nodes'][0]==0. and donor['time_nodes'][-1]==1.,
+             'zero_initial_static_displacements':not np.any(q[0,:-3]),
+             'stored_generator_matrix':np.array_equal(q[0,-3:],float(donor['transferred_coefficient_fraction'][1])*np.eye(3))}
+    # The final three features multiply (curved_base-finite_base), identically zero in all six traces at t=0.
+    # Their finite matrix is the stored turn amplitude times I at the initial node.
+    print('R938_NATIVE_INITIAL_COEFFICIENTS',json.dumps({'tests':{k:bool(v) for k,v in receive.items()},
+          'generator_matrix':q[0,-3:].tolist(),'nonzero_static_rows':np.flatnonzero(np.any(q[0,:-3]!=0.,axis=1)).tolist(),
+          'selected_seed':donor['transferred_coefficient_fraction']}),flush=True)
+    if not all(receive.values()):raise ValueError('parent fields differ: '+repr([k for k,v in receive.items() if not v]))
     start=time.perf_counter_ns();admin=0;fees={};progress={};rows=[];cases={}
     def pay(tag,action):
         t=time.perf_counter_ns()

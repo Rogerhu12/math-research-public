@@ -54,7 +54,7 @@ jobs:
           import ast, hashlib, json
           from pathlib import Path
           raw=Path('topics/visible-flex-new-mechanism/computations/request-r938-position-transfer-and-true-material-registration-on-the-33-change-sphere-20261201.json').read_bytes()
-          assert hashlib.sha256(raw).hexdigest()=='6d29ccbda22e744db601e8acfdef953834d9a9ae2e216e2fa2703d3669dcb7b9'
+          assert hashlib.sha256(raw).hexdigest()=='4908644da64fc637a90897038611c43a5e273c0950cc32d2a63272aed8923bee'
           for name,digest in json.loads(raw)['source_sha256'].items():
               s=Path(name).read_bytes()
               assert hashlib.sha256(s).hexdigest()==digest,name
