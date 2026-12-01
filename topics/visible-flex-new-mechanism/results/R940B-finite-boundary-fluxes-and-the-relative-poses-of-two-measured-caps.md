@@ -105,3 +105,36 @@ $$
  (1+\eta)q^2\le\eta(1+\eta-v_\perp^2).
 $$
 At zero error they read $q=0$ and $v_\perp=1$ by the matrix identity itself. The angle derivative of the *variable* material clock, including $h_p$, is present in these tests. Positive quadrature and a converged moment residual give the corresponding finite moments. Between angles, times or radial nodes, any specified finite positional interpolant has its own two-jets and must be checked as that same position.
+
+
+## 5. Finite changes of the two transverse metric entries with all meridian moments fixed
+
+Keep the physical unit tangent indicatrix $T(u,p,t)$, the prescribed meridian length, both physical ends and the background speed of §4. Write $\rho=w-w_0\geq0$ for the free part of an already closed positive-speed solution. It vanishes on the prescribed collars. [R938 on two meridian fields](R938-complete-marked-meridian-moments-and-two-spatial-fields.md) varies the positive density of a planar indicatrix, recomputes its moments and differentiates the material clock. Here a finite linear family preserves all three spatial displacement moments without another nonlinear solve. It can cross changes of affine rank in a smooth input.
+
+Let $b=(b_1,\ldots,b_d)^T$ be fixed smooth scalar functions with $|b(u)|_2\leq1$. Bernstein basis functions on the interval satisfy this because they are nonnegative and sum to one. For $m=(1,T^T)^T$ put
+$$
+ A=\int \rho\,m b^T\,du,\qquad G=AA^T,\qquad
+ P_\epsilon(A)=\frac{\det(G)I_d-A^T\operatorname{adj}(G)A}{\det(G)+\epsilon},
+ \qquad \epsilon>0 .
+$$
+The identity $G\operatorname{adj}(G)=\det(G)I_4$ gives $AP_\epsilon=0$. For rank four the operator is the orthogonal projection onto $\ker A$ times $\det(G)/(\det(G)+\epsilon)$. At lower rank its numerator vanishes: this follows by continuity from the full-rank formula and its norm bound when $d\ge4$. Equivalently, the columns of $\operatorname{adj}(G)$ lie in $\ker G=\ker A^T$ when $\det G=0$. Thus it is a smooth, symmetric positive contraction for every $A$, including at rank changes. Dividing the four rows by a common smooth positive mass or a fixed invertible normalization preserves the identity $AP_\epsilon=0$. This particular filter can discard directions at rank loss. An exactly known smooth lower-dimensional description may instead use its independent moment rows as in §4.
+
+Choose a smooth $c(p,t)\in\mathbb R^d$ with norm strictly below one and set
+$$
+ w_c=w+\rho\, b^T P_\epsilon c .
+$$
+Then $w_c\ge w_0+(1-\lVert c\rVert)\rho$, $\int w_c=\int w$, and $\int w_cT=\int wT$. The same physical collar positions and initial body persist if $c(\cdot,0)=0$. The background radius bound on curve curvature persists pointwise whenever it was present. On the full-rank set this explores every moment-null direction among the specified finite basis functions, up to scaling. A uniform positive residual density is unnecessary at a clamped end. If the speed, profiles and indicatrix are smooth in all parameters and the positive speed lower bound is uniform, the same is true for the inverse material clock and resulting position. The final two-dimensional immersion, principal curvatures and nonlocal ball conditions remain separate requirements.
+
+More explicitly, write $\delta w=\rho\, b^TP_\epsilon c$ for a direction, $Q(u)=\int_a^u\delta w$ and $u=u(s,p,t)$ for the unperturbed inverse clock. At fixed material labels the first derivatives of the position and the material radial column are
+$$
+ \delta Y=\int_a^u\delta w(v)\,[T(v)-T(u)]\,dv,\qquad
+ \delta Y_s=-l\,T_u(u)\,Q(u)/w(u).
+$$
+Indeed $\delta u=-Q(u)/w(u)$ while $Z_u=wT$ and $Y_s=lT$. Both boundary variations vanish. Differentiating the first formula in $p$ at fixed $s$ gives $\delta Y_p$, including the angular derivative of the inverse. Hence $\delta g_{sp}=\delta Y_s\cdot Y_p+Y_s\cdot\delta Y_p$ and $\delta g_{pp}=2Y_p\cdot\delta Y_p$. The finite reconstruction retains exactly $g_{ss}$ for a continuous unit indicatrix; the two remaining entries must be measured at the finite new speed instead of extrapolating their first derivatives.
+
+There is a consistent discrete version. Keep the common positive radial quadrature, and interpolate $V=wT$ and $w$ linearly between successive nodes. For an inverse evaluation between two nodes let $\tau=V/w$ denote the quotient of those two interpolants. Its norm can differ from one. The exact derivative of this *discrete* position at a fixed material radius is $\delta Y=\int\delta V-\tau\int\delta w$ with upper limit at the same unperturbed inverse. The radial derivative varies by
+$$
+ \delta Y_s=l\{(\delta V-\tau\,\delta w)/w
+            -(V_u-\tau w_u)(\int\delta w)/w^2\}.
+$$
+At knots one can use a one-sided directional model and check the recomputed finite candidate on both neighboring cells. These expressions use the same primitives as the discrete position. A common periodic angular interpolant supplies transverse rows on a chosen rule. Solving those rows, taking a toleranced numerical rank, or observing a reduction there is a construction of a candidate. Its actual global space-time representation still requires its own two-jets, metric, material-amplitude and rolling-ball measurements.
