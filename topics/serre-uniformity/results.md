@@ -1,5 +1,7 @@
 # 结论索引
 
+- **全部非CM的首整Cartan退出与原射影类群商**：[R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
+
 - **实际高度二水平短窗、核线周期与整组Abel读数**：[R1725](results/R1725-original-height-two-horizontal-period-and-full-kernel-line-Abel-readout.md)从原literal H_(p²)/p的一次carry逐项推出V₂,t=−F(v³) modv^p，保H^(p+1)整高阶；PF二次变换只到首共振2k前。真同源核线满足ξ=vG/F=w_C/c、c³=−A₁³。原整T_j=[c]^j/(p+1)Σ_CA(C)/w_C^j逐位正交给W值，低首p与第一次高返回均保；1275的周期及1672完整Abel首层同由该全核投影读取，指定有理权u_y³=3A₁³w₀。全部i=k、t=l第三源和whole首p补项保留，未付指定共同根非零。
 
 - **单反向包的真Hurwitz格与严格负分母质量缺口**：[R1722](results/R1722-original-reverse-flex-Hurwitz-lattice-and-strict-negative-denominator-mass-gap.md)在单反向包不p饱和的假设下，原三挠整关系付真实Hurwitz四元数格；两反射的全p+1核列表按Γ₀(3) Hecke轨等分布，真混合向量的精确积分给C=√6{log(2+√3)+√3log2}/(4π)<½。逐全部上位求和无群阶损失，故μ(N₋)/logB≤2C+o(1)<1。任意大r/p的全负支遂迫该指定包p饱和、四方向全pⁿ像；一般不饱和候选另须≫p个实际偶重正位，两CM指定标量、各>p⁴/16。不假L分裂、不假实际素位等分布，完幂本身仍未排。

@@ -187,3 +187,12 @@
 - 冻结2f8f79f0bd091ee6499bdf826c1e87a2632443f7；O2全文独审PASS，root全文终核并回读R1486、1488、1511、1275。H_(p²)的N=mp+m及4k−1/5k−1只一次进位、M的两真实相位和首值−1都核清；PF算子拉回的K″/K′/K三个系数分别核对，递推j(j−1/3)的首失效确为2k。
 - 真实W[w]基与全p+1个核的tame运输给T_j整，不以未截周期在挠点求值；y/c³与c³=−A₁³消尽ρ，原4/3与1672全端尺度一致。root补明H/v只知到v^(p−1)，仍足全部实际读数且三次筛权补回所需窗。整下一位的低carry、高返回及i=k不删。
 - H前态逐字存handoff-archive-2026-12-01-before-full-kernel-line-readout.md。最近实际pull09:05:59/3ee9513a9e51f67546a6d167d1ed7b557f817301，两README空差异，完整run46613117012/job142523126326日志已读，回执ff111385d74fe8a70428ee335fdfdedb69aa5320。下一次≤10:05:59计划09:45；原生09:04仍无环境，继续纸证/API。1722单推4aeacfbd6a44034fcd9404dc60ad0756f65ad5c7。O0–O6全OPEN。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1724 全曲线首整退出及原射影类群
+
+- [R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
+- 冻结7e6a216269ea623588da7070094bd6a4418be91b；O2全文独审PASS，root逐节终核。根亲读Volkov原稿§2.2.1–2及Proposition2.7、1998论文印117–118的唯一稳定格/完整二级惯性；原φ矩阵、真正未歧二次自扭及保实际格均核清。Deo–Wiese Th1.5/Prop3.17只作背景，其split ordinary结论未外推；Serre只用固定E开像。
+- 根重核最大整共轭闭集、p^(2n)主轴误差、1+p^n局部Cartan对齐与在G_M上严格零；pot-good仅实际有限p′商H¹为零，已在正文澄清完整I_q的H¹未宣零。Tate同一N_q的反轴非零付精确支撑；单位部分未删。
+- 类群商来自同一c，局部全部p分解群零、每坏惯性直线导子一；唯一p素的固定理想类亦被W杀。两个反射域的jN=1+s、Nj=2在有分歧时仍有效，签名和非同构已核；回读R27§4与R58§§1–4付p≡1 mod12范围和实际环类域关系。类群商存在尚非矛盾。
+- H/open逐字前态分别存handoff-archive-2026-12-01-before-general-Cartan-exit.md、open-archive-2026-12-01-before-general-Cartan-exit.md；当前入口保所有旧零支/运行pins归档链。1725单推b0d0a2daaeaf007c5d077bfb20c18fbf459f2b16。最新真实pull09:05:59无README变化，下次≤10:05:59计划09:45；原生09:04仍无环境，继续纸推/API。O0–O6全OPEN。

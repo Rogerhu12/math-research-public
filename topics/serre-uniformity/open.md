@@ -1,8 +1,14 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-12-01-before-ramified-period-lattice.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
+[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
+
+## O6：全部非CM的首整退出
+
+[R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
+
+实际所需是排原变化M的W类群商，或在(1724.25)同一Artin方向证明原单位失配。p位e3/4/6保留；actual同源商域和a_q/p^n读数续审，不以Chebotarev密度代小素数上界。
 
 ## 原全局点与实际局部输入
 
@@ -46,81 +52,33 @@ R1708 从原g,w实际双数与Savitt强可除族付t=v_pη≤v_pS_p；S_p保全p
 
 R1698–1701的真LT两轴、原整全局单位线、七平滑有限域符号、所有Mackey与实际L_y及两行，连同R1705/06的深Hurwitz条件/异常进位块沿原文和逐字前态完整保留。指定u_d非零尚未付。先whole合计、I内除p、wild除层再范数；不以导子、G_s/G_l单位、特征零S_p非零或高系数零条件替代该输入。
 
-## 当前原门
+## 仍须支付的原门与旧输入
 
-R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
+### O0：固定S及实际β
 
-### O0：四固定原点、全分母与零第二位
+R1663–1671的原未除Robert系统、全部Pfaffian/行列式公式、strict类群的全层与同一辅助q的留一端均已登记。浅s3/4中原Selmer维数由固定S各导数读出；深s≥5的η有真全层strict条件，ordinary切换须保有限线和可除部分。辅助存在不能代原S端点非零，c₀、调节子、中心L正赋值/精确零及固定S全盲支保留。
 
-[R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。
+R1620原P_F不可p²除及原有向r_i=3m_i a_i只在所列范围给定位；R1632四β至多一零，R1695只在R1686完整假设的同指标全负支排单β_F零。原两Möbius点和1722的四维饱和都是原对象输入，仍需接指定全局局部矛盾。反向/正向扭字符及L交域不能混同。
 
-[R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)在原 s≥5 的两种好扭上保未除 Robert 系统，证明所有 B⊂C⊂S 都有 η∈D(C)、K_C=0；每删一个活跃 i∈B，d(C) 恰降一。恰 d(C)−1 个共同外 Q 可保 η 并使 D(CQ)=Fpη，全部留一端 Z_i,p/r_i² 为同一非零向量，且全域 r_i²Z_j=r_j²Z_i−r_jt_j(Z_i)η。真双导数再精确恢复原 η。原普通有限线用单处自对偶互换重新判定：t_F≡c+t+|S|−d(S) mod2、dimSel(F*)=d(S)+t_F；没有用 η_p=0 偷加一，固定端是否非零仍待。
+### O1：实际whole与共同有理下一位
 
-[R1669](results/R1669-original-determinantal-Robert-digits-and-minimal-fixed-auxiliary-support.md)以原严格类群的 Frobenius 行列式 D_C 和增广 E_J，证明首两阶本位值分别为同一 κD_C²z_p、κE_J²U°；全部零端及基交换标量一致性已付。原加权行给 Σ_Br_iE_(C,i)=GD_C，t=0时任一已检出的c阶端点必由一个原B素数延伸非零。原S盲核Y₀维u时，只需且至少需u个固定外Q；Frey Selmer=Y₀⊕R(SQ)，其维数由原S子集的最大非零导数准确读取。c=1,t=0的Mordell/Sha结论明确另需非挠点，未误用有限本位非零的逆定理。
+R1682真α/相容Honda及完整CM两余锁ℓ=(β_src A◇³)^−1∈Zp modp²、ℓbar=−3A₁⁶，原N_lit=N_y+u_ℓw₀D且u_ℓ∈Fp。原下一位应由同一个δ同时支付所有N_i+δD_i；D_i零必须N_i零。1681二次未歧下降不自动升级有理下降；1676两个pure校准只锁实际相位。
 
-[R1667](results/R1667-original-inert-Robert-primitivity-and-fixed-Frey-Selmer-endpoints.md)在原 s3/4 任意严格类群长度与维数下，对未除的原满导子 Euler 值证明首个非零阶恰为 c，且每个固定 I 都有 K_I≠0⇔K_I,p≠0⇔d(I)=0。Gras 的饱和基仅作系数参数，完整 Hilbert 90、惰性平方检测、类群阶不等式及切换后的 c₀² 递推逐项保留。原 Sel_p(F*) 维数恰 1+d(S)，d(S) 是使原端点本位非零所需的最少外部辅助数；固定 S 仍可全零，未用辅助存在替代指定值。
+R1674实际第二whole含四个原周期及c_hLȷv、ηL³ȷv；l0<t且c_h∈p才有其所列独立性，其余原支保留。R1672真实M_sat对应的母/前驱组合，J=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))与固定H⁻³前缀保持；手算31证非恒零不排指定根。R1718完整Smith可达性控制哪些pure真正升p²，不能跳过。
 
-[R1665](results/R1665-original-central-unit-trace-and-the-opposite-Pfaffian-endpoint.md)在原s3/4中心L值为单位支，用j=Λ_B|U锁定单位对偶z；对R1638.1的真实Id_V取迹得Σr_i b_i=−1/(eν)≠0，保每位e个共轭及Fr平方的二倍。普通Sel(E)=0给相反本位两线的全Pfaffian公式，所有奇阶投影导数的真实浅槽为零。原Frey Selmer=kerA，η=Σr_ix_i，η_p=−U°/(2e)；偶C含B且C⊂S全域K_C=0，奇满端为−2e c₀^(|S|−1)P_S²η，非零恰Sel(F*)=Fpη。未把原固定端非零或中心值单位当必然。
+R1662/64/66的负参考U_p/p、同节点全高度二相位、三CM/SS双极和唯一∞槽只给原普通/负商，actualΩ的补偿必须保。R1655/57修正M(1)=χw(1)^p可零，弱高度24d+82≥k尚需whole到全弱测试箭头。R1650/53母Gram可以全零；平方Hecke母的单射不排指定I。r†仅保P2，所有P3、两个自由高槽、外Frob和原两jet均保持。
 
-[R1663](results/R1663-all-Robert-derivatives-as-Pfaffian-squares-and-the-marked-Frey-Selmer-rank.md)在原秩一支以唯一规范单素类构成实际交替矩阵A，证明所有满导子Robert类的完整Pfaffian公式及其本位平方。最小阶残差由同一辅助q的下一阶真实递推消除，全部零分支覆盖。对原S=split支撑，b=−Ar给Sel_p(F*)=Fpη⊕kerA且dim=1+corankA；全部秩由原S偶子集的K_C,p非零检验。偶满端K_S=c^|S|det(A)η，奇C且B⊂C⊂S全域K_C=0。固定S的行列式仍可零，未证明原候选不存在。
+### O4：完整共链和末非包含
 
-R1661、1659的原全满导子 pure transverse、同一q二导数及零单素补类已付；R1656/58保原反投影/J、Fr平方/2、真实Norm整塔与2b≥n门，不从辅助非零推固定B。R1654同根式塔给严格类群及实际Mordell点商；R1652同B升层恰n≤j_*且(n≤b或C_b=0)。完整各篇和运行pins逐字保于上列前态。
+R1673真ZΩ=Z₀(B)+b²Z₂(B)保所有SS原函数高尾与三CM常数；完整总收缩为τ(DT̃)/p−B★(T)+A★(ZΩ)，只在原I中整体除p。R1668负κ_pol修正同时改测试和导数；ambient对照G†=bX^(n−1)有单位却不在V_M，不能替指定whole。
 
-R1649原s4,c=0,t=1给唯一Mordell生成元及rank1、Sha[p∞]=0；c>0或t=0不能搬其本位非零假设。R1638–47原两高权、中心值、整Gras与AH完整读数已付，中心单位/正赋值/精确零、strict/ordinary/非finite及负根数分支全保；调节子和指定原B的全零不被类群下界排除。
+R1651原Bockstein合成−K◇(C★+pD★)，D★保所有SS值/导数，C★保同尖有限cusp行和三个CM相位；先全和可除p再除。R1642的critical真实1/4、top5/2和完整上尾J，R1636的低普通分子、真实full-Weil高Γ、加法carry、inactive及共源首p，只在完整导数商内才删共同项。
 
-R1620原P_F充分大p不可被p²除，β_F=0时R=P_F/p是原真非挠点，η奇异系数r_i=3m_i a_i非零，m_i<p；p定位非零恰s3/4。B非空并承载logZ−O(p^(1/3))质量，普通Sel(E)满足Σr_i b_i=0，但尚无指定读数必非零。R1632四原β至多一零；同指标全负且保R1686全部假设的单独β_F零现由R1695排除。R1631/34同L的类群或Selmer下界保原V/V_n之别；三整塔、全局除点及本位零支不混合。
+R1635原极像E_M及CM旗ω_h准确给I/pI≅E_M*；最终门为ω_(n−1)|E_M不在低行span。R1630全P/p²的真实亚纯cusp和1630/1622的ordinary负商实现保持，ambient极单射、原Q_P非零极、AS类非零均未支付该限定末行。R1608全Čech、两个CM接口、cusp和整trace保全部外系数而不添σ。
 
-R1594/1600稀疏、上Banach密度零和原j的o(√T)计数不代有限。R1614–28全部地方、原两Möbius点、二进与p塔交域、四挠差、反范数单位及CT条件沿前态；R1613指定Sel₄像零不代相反提升，四固定CM域不代全部无CM E/Q。
+### O2/O3/O5
 
-### O1：完整正块、原两jet与实际primitive
-
-[R1682](results/R1682-original-Frobenius-quotient-integral-cubic-phase-and-rational-Hensel-kernel.md)由原Q线闭相对Fr商的真实α及相容Honda框，逐Artin层ST给B₁³=(σκ_src)³；原同一raw节点的两深余迫θhat≡−1 modp^(p−1)。故ℓ=(β_src A◇³)^−1≡3/Norm(κ_src)³ modp²来自Zp，ℓbar=−3A₁⁶。取原有理y₀=ℓbar w₀的Teich核，Ψ/W±的全部有限系数在Zp；N_lit=N_y+u_ℓw₀D且u_ℓ∈Fp，所以原共同下一位iff N_y^p−N_yD^(p−1)=0于Sym(V)，无需κ_src首p。actualν、G★、全CM/SS、I内整体除p和D零支仍保。
-
-[R1681](results/R1681-original-good-CM-Honda-square-Frobenius-descent.md)对原标准Honda源逐式给[p]₀=Fr²、物理E₀的Fr²=−p，故原闭标记ι^(σ²)=−ι；实际[−1]使两marked形变基相同，完整v_src(u_H)逐系数在W(Fp²)。于是β_src、κ_src及b_src分别在原二次未分歧环/剩余域，不把框自身或全部Ω宣为下降。原有理下一位必要条件为N_T^(p²)−N_TD^(p²−1)=0于Sym(V)，D零仍须N_T零；只得Fp²共同比例，尚非有理充分条件。
-
-[R1676](results/R1676-original-two-pure-tests-and-residual-Honda-Abel-phase.md)对同一整积分选两个真实pure中心b、b(1−b³)，比较相邻单位槽，准确锁(β̄_src Ā◇³)^−1=−3A₁⁶及−C̄_*K̄◇=K_old∈Fp×。因此y=−3A₁⁶w；仅原有理盘w∈Zp才给y₀∈Fp，一般几何根不作下降。没有逐项认同两套Honda框，也未消去β_src真实首p、两period零支或原导数条件。
-
-[R1674](results/R1674-original-second-whole-test-normalized-Cartier-inverse-and-four-physical-sources.md)以原整格的规范自伴逆 L 构造第二条真 whole 输入 Φμ(r₂)，保四个实际周期与 c_hLȷv、ηL³ȷv。l=0<t且c_h∈p时两条剩余测试真独立；其余等深、c_h单位和参数相关支不外推。全中心由 π∞[−2W₂(S−B(g,j)S_e)]读取，四源及原D(r)固定；原共同导数在这两条允许行中消去，得到完整下一位行列式(8)。τ/p、c_h/η首位、全CM/SS、G★与两导皆零支均保，尚未证明指定行列式非零。
-
-[R1672](results/R1672-original-saturated-CM-test-affine-mother-and-nonzero-Abel-polynomial.md)构造原 M^sat 的实际CM测试，准确饱和阶为 l=min(vη,vb₀,vb₁)，包括t=l；t>l时首中心是原母与前驱的固定组合，全部Abel系数由同一r的J(T)=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))读取。原P3与固定H⁻³前缀迫该多项式对充分大p非恒零：Cauchy接触若成立会给次数≤5插值，却固定有理六阶差在31手算为18。仅得非零共同根至多n−1，未排指定根；t=l+1的第三源除p位、t=l全三源与共同导数商严格保留。
-
-[R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)在同一actual节点同步Honda源/σ靶、level/Weil及物理Hodge，证明θ_t^(p+1)=1；R1560原正则整生成元齐次使KΩ*=ℓ_H=0，完整full-six各尖的Tate同源系数运输将U_p∈p²传遍实际P。故KΩ=ℓ_H(T)，裸权四U_p/p精确为2ξ⁻¹j_b(𝒲₂(𝒟T)/A)(ξs)。指定D_tail给原负κ_pol的全SS单/双极及三CM公式；actual regular商已定，其余指定whole收缩仍需读原整输入，不能用odd对应扩大𝓜。
-
-[R1664](results/R1664-original-actual-negative-Hasse-carry-and-complete-bad-prime-weight-four-readout.md)以真实整Bol差pX/36和两端全留数，确定自然负参考U_p/p的CM标量为−ξ⁻¹e_H(T)。接回同一actualΩ的Y首p和全SS双极，得到整条坏后级数ξ⁻¹j_b(KΩ−e_H−Z_T/A)；KΩ为真实∞槽，Z_T保所有θ_t^(p+1)。前m个实际坏槽共同检测纯格剩余类，原格内换lift不变。高权H₁²的全补偿另给KΩ−ℓ_H及(𝒥T−Z_T)/A，未从裸权四单射跳到高权或指定I/pI行。
-
-[反射端点勘误](notes/2026-12-01-reflected-M-endpoints-correction.md)：R1655/57的M=[Hr]≤a满足M(0)=1；P3在附加1给M(1)=χw(1)^p，可为零。两文高度界及弱核偏置的证明不依赖误写的M(1)=1；其它旧M规范保留。
-
-[R1662](results/R1662-original-weight-four-meromorphic-references-complete-divided-Hecke-law-and-CM-line.md)在同一字面Hasse整提升上证明所有正权四参考的整个U_p展开被p²整除；原负pure参考的U_p/p只余真实CM线，任意换lift可改变其标量。完整高度二Cartier保所有A根与附加1，普通点一阶亦由同一car输入读取；两次整除中的ghost、σ及反射尺度全付。尚未把字面参考代成actualΩ，原首p和SS极部必须接回；P2/P3零支独立保留。
-
-R1655完整弱Bol保附加1和唯一∞槽，真实核上的P2偏置为−135P₀/1792，P3补偿不能删。R1657任意满足全弱测试的有理代表R=N/D都须24d+82≥k，两个自由低槽、N(0)=0、L=0/常数、p次自由及导数零分支均付。原whole/P2/P3到这种低高度全弱测试的箭头仍待，不能以单个Groth行代全部弱测试。
-
-R1650/53原整权p+3两块前向T_p/p同构，反向Smith=(1,p,…,p)，pT_p⁻¹整；真实平方共轭4Q_H²，斜率1−1/(2d₀)重2d₀。d₀=1恰原母Gram非零，全部Gram零、实际P3被平方杀及P2独立约束保留。R1646/48真实Miller母、两ghost、CM两尖及完整除p伴随仅回原全偏置，不增失配。
-
-R1621/24/29/33/37/41的完整H⁻³前缀、两自由高槽、P2有理原函数、全Cartier、附加B=1、外Frob和原两jet全部沿前态。r†只保P2不假保P3；M(0)=1而M(1)可零；所有内SS、CM、∞与物理Hodge相位保全。原低forcing、第32槽、7019、全部弱边界和母Gram零支保留，已付有限窗不扩扫。
-
-### O4：实际两投影、全共链及整格
-
-[R1673](results/R1673-original-global-first-p-primitive-and-complete-adjoint-contraction.md)由实际θnorm与KΩ=ℓ_H消全SS双极及唯一Cartier共振，构造唯一 ZΩ=Z₀(B)+b²Z₂(B)、两次数≤a−1/a−2，满足Y=BH(T)+(rZ′−b²Z)/(rA)。两pth歧义由三CM固定，SS的p阶原函数尾不删。完整总收缩为 C★/p+D★=τ(DT̃)/p−B★(T)+A★(ZΩ)，其中 A★=−A₁⁻¹CT(Ψ/G)(3X∂X+1)Z；保j=0及真ξ公式的i=k。参考与actual提升同步变化、原I内整体除p、G★和共同导数商均在，未由exactness推周期或Ob为零。
-
-[R1668](results/R1668-original-whole-MW-corrected-negative-test-and-integral-Hecke-first-digits.md)把已确定的负 κ_pol 完整代入原 whole-MW 障碍：负测试及其导数同时减 η★D_tail、η★D_tail′，SS、三CM和∞ proper乘积全保。剩余 C⁰(GΩ) 由指定整 Hecke 元 a_(r,s) 的模p²坐标读取；只在完整和上除p，所有外系数不添σ。真实对照 G†=bX^(n−1) 给 C⁰(G†)=−y★/16 为单位，却严格不在 V_M，不能用它替换指定 whole 行。原高 G★、critical/top、inactive 与导数商仍在，实际 Ob 非零待证。
-
-[R1660](results/R1660-original-simple-pole-Cartier-reader-actual-Xi-kernel-and-complete-weighted-boundaries.md)把同一actual简单极的第p个jet写成deg≤p多项式W₁的全SS值/导数、H₀两项及完整Hodge卷积，直接代入R1651的a₋₁W+a₋₂W′。真实ΞΩ/12=zS/A在全曲线上满足完整Cartier核，保全部原Hecke标记；有极W±则保共同CM留数c_CM和负块唯一cusp槽。两测试首Cartier精确为(c_CM^(1/p)/2)dlogG²+3k₂,₀^(1/p)db，第二次回同一原fixed-P analytic源；先乘ν的db项及全Ob/𝓜限制未删。
-
-[R1651](results/R1651-original-CM-Bockstein-full-SS-residues-and-finite-physical-cusp-row.md)把R1642第一行的同一actual Bockstein全域化为−K◇(C★+pD★)：D★含全部SS的a₋₁W+a₋₂W′，C★是原Θ_phys前m+2/m+3槽的有限cusp行。三个CM的和恰付z³分歧三，q₆与1/b未分歧，无额外除六。共同根直接在原I内使完整C★可除p，再与实际高度二/top/上尾同列(19–20)；不逐槽除p，也未证明该行在真实𝓜的导数商非零。
-
-[R1642](results/R1642-original-next-p-CM-residue-binomial-Bockstein-and-height-two-source.md)将原完整下一p障碍合成同CM的有限二项式residue(17)：实际critical仅形式ordinary延伸的1/4，top的5/2核恰补边；原上尾J完整保留。共同参考常数/源首p位只在原导数商删除，同CM高共振经R₀=0消去。实际display把非恒定修正接到全局v₂/h^(p+1)，给(25)具体必要条件，保θ^(−p−1)及whole ordinary首p正则项。未证Ob非零，未以AS母类非零代之。
-
-[R1636](results/R1636-original-all-low-next-p-Abel-coefficients-and-saturated-Hensel-obstruction.md)全部低next-p列共享同一实际CM参考导数Z_CM；(18)用原ordinary分子𝔅_N、完整full-Weil γ和真实高Γ读取，保首p regular与全图拼接。实际源w=β_src(δ/ε)³ modp²，β首p位只沿−p b_src w F̄′，在原导数商才可删除。结合R1423/HP中高列得同一I/pI完整Ob式(25)，低列总和先在I内除p，保加法carry/inactive。尚未证明指定Ob非零或原E_M末行非包含。
-
-[R1635](results/R1635-original-Abel-flag-physical-poles-and-saturated-period-ideal.md)原T由完整SS极R_s=−C_sT(s)唯一插回，CM旗为ω_h(R)=−Σ C_s⁻¹∂^h𝒟L_s(1)R_s。核最高阶h+2、首A₁(−1)^h(h+1)!(3h+4)；canonical Gram保s^p下标及全部相位。真M°=ιΦ(M^sat)饱和，极像E_M给原I/pI≅E_M*，末门恰ω_(n−1)|E_M不在低行span。完整period首层亦有同源核、首3^(−k)；单行核或ambient独立不代E_M，全部高p/inactive方向保留。
-
-[R1630](results/R1630-original-physical-meromorphic-cusp-realization-and-complete-fixed-P-Fourier-row.md)同一物理Θ=H·Centν_ord把整个P/p²实现为weight 2p+2的全局亚纯cusp：CM全纯，SS仅p倍简单极，真实Hecke/同尖相位及12p检测全付。完整log的Q_P与全部原Abel Q_j满足同源Fourier行(17–18)，j_j在Λ上、𝔧_j在P上。实际极映射为单位乘T(s)，像与全纯cusp交恰p倍像；原Q_P有真非零极。固定ε/γ校准给u♭∈1+pA^ev及z♭−z∈pI；未借ambient R/p，whole even M上的末非包含仍开。
-
-[R1622](results/R1622-original-global-cusp-reference-and-first-p-Hecke-polynomial-quotient.md)完整整weight p+3 cusp格恰Cent(W̃_poly)，三CM z²和∞次数全付。原K⁰=G/R、Kact=GR使bare +ν与外−2ν合为−ν；真ΔG属于W_poly。ν由全部AS主部与实际Tate −q_p(a)唯一恢复。负regular商c(ΔG)由同尖含返回相位的a_(pN)/p整差读取，并代入R1560实际κ_pol；whole V/V_M、meromorphic主部及R1608全总行仍保，末非包含未付。
-
-[R1611](results/R1611-original-height-two-isogeny-Artin-Schreier-and-pure-double-pole-detection.md)原真实首p同源系数给全局f的AS差与完整Hecke交换子；physical GM对H_(p²)的p²整除给W₂(DT)=−JT/2+(ℓ_H−e_H)A/2。实际Honda双极为单位乘T(s)，全A根检测整个V，故普通c_ord:V→Rbar/V亦单射，任何regular/whole V_M改动不能抵消。θ完整相位保留；R1630已付原完整行与Abel列的同源实现；真实V_M上的极对偶限制及I/pI末非包含仍开。
-
-R1608原全Čech、两CM接口、cusp及整trace先全计再化½/⅙；R1595/97/1602真实analytic/static及δC、全高Γ、old/top与FP首p尺度都保逐字前态。R1622付实际ordinary负商来源，不能删原总配对或V/V_M；R1423/R1438仍仅pureβ/单Q。
+O2/O3全good-mask、真实CM α/同源尺度、低forcing、Euler/Bernoulli零因子和共同twist纤维保持。p1019、K₂/K₈、3511、1093诸零支不删；h3十六域8788/run46212590954已付，h4仅(1012,43)候选不称存在。O5 R907原artifact404仍不可从摘要重构，需真正可访问原输入。
 
 ## 已付输入及永久边界
 
@@ -133,4 +91,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1继续同一完整r、原两尖、全P3/P2、actual whole及指定u_d；O2继续原大r的全局门和两包实际整格；global转O6与覆盖全部非CM E/Q的新全局输入，沿旧登记去重，fixed-P总行与Gram/Hensel边界交O1。四个或随动辅助类须保各自扭字符。子问题完成即接下一原门，不以局部类存在、密度零或有限窗替全部E的最终结论。
+O1继续同一完整r、原两尖、全P3/P2、actual whole与指定u_d，并核1727完整真核trace；O2消费大r的饱和格及原β，1726/1728已冻待root；global消费1724全部非CM的原W类群商与实际单位，沿旧登记去重。四个或随动辅助类须保各自扭字符。子问题完成即接下一原门，不以局部类存在、密度零或有限窗替全部E的最终结论。
