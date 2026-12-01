@@ -49,3 +49,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 148/150/151/152/153十五原workflow failed仅是工作流终态；十四末note未终态、150 signed无note、五artifact0，科学exit/异常/信号/最后后缀未知。134/136未知、141prepared、154/155完整未启和全部真恢复父继续保护。36拒删且37实用、39实用、46/48/49/旧R48与RET63/75不改；所有活输入、源参、唯一未知原件不删。
 
 根15已实际退件：194退125/132/135净325877B；205退38/40/41毛184107−recipe99286−实际receipt8387=净76434B，导航另2283B、实topic减74151B。两次收益分立，完整源参/历史独立输入/实际whole身份均保，旧收益不重计。继续按真实容量与consumer证据处理，不以删除未决原件腾空间。
+
+## R1272：整纵圈真实闭合，继续完整横向回程
+
+[完整证明](results/R1272-a-freely-steered-closed-longitude-and-a-two-sided-isometric-strip-on-the-moderate-tube.md)在原R1267单一g上固定每站geodesic/normal curvature，只放真混合II；两个归一紧支bump独立调quarter trace与轴向标量，有限y=1e−5由实际二阶界给exact world闭合及Z>1.29e−6。实光滑全q双向strict-hyperbolic发展、完整材料period与±.200全signed product已付；宽度仅统一正，缺其余v/正区与宏幅。继续两真实parabolic口和完整正负全bank，允许换新同g输入；小位移与一个闭纵圈不作完成。
