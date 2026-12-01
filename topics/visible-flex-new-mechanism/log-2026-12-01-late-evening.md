@@ -609,3 +609,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r935-h113-workflow-block-scalar-for-the-first-real-jobs -->
 
 实际H113 run46754274108/head8cd4d1350008aa97fa625db5ef1dd916f3c34aef在创建时即failure，官方jobs=[]；后继46754296513亦相同。没有科学job、没有新科学计算费或返回结论。核原WF43ca4df6发现pip命令为YAML plain scalar且含`--only-binary=:all: numpy`的冒号加空格，改为block scalar；命令、依赖版本、四任务、原计算源码/数据/hash均不变。GitHub当前连接未提供该无check-run的详细校验注释，不把源码定位描述成取得官方注释。等待修后真实四job；这是首次执行未执行过的输入，不重做旧结论。同步把HANDOFF全W1–4的范围明确为任意近保双核扰动，原octic仍待H113缺逆。
+
+
+## 2026-12-01 — B1两真端体七条精确材料径向及仿射类下界
+
+<!-- reviewed-publication-key: r940b1-seven-exact-physical-tangent-dyads-on-each-returned-endpoint -->
+
+两件fd6f195fc4c285d2abef42ef480e393d3b3ffbff由terminal_bvp_restore唯一全文及五物理依赖审通过，root最终WF全部五githash绑定、六checkout文件和官档读取已核。父run46739532659/15541932464/387437B/02b4cce381c0afd834e2130f9468369df3d810930bf62f995ee41756ecbe89b4，原3237758771524ns完整保。真实上平盘.305<r<1.13的材料径向在原g下为单位，公共π/LENGTH精确吸收进H；LP只提议，证书用整数Bareiss交替子式、2160M5误差和三精度检查。分别检查两体的两个物理端，不把有限提议或单时刻类障碍当全题排除；新科学结论待真实job。

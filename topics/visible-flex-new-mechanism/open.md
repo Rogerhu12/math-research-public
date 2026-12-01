@@ -96,6 +96,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H115逆范数与二jetwork](results/R935-transferring-meridian-inverses-and-integrating-the-radial-fifth-work-from-two-jets.md)：高频Neumann+低频多项式以已付大ellipse逆给小ellipse显式范数，Fredholm index0补唯一性，不重证旧逆。真三阶compat时C=adjJ/detg，S1/S2只需完整二jet；分子角频≤89，M>178的有限权精确消固定A+Bcos2φ分母。实际符号仍须完整径向有向积分。
 
+- [B1七真径向精确证](scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py)：对真best/独宽的两物理端，原B11平盘有理标签直接推真实dF，7×6交替子式精确消元并有向误差扣。仅限制该固定端体的统一空间线性后变换；不排一般非仿射修形。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -586,3 +586,5 @@
 - [H115跨ellipse逆和二jet精确五阶work](results/R935-transferring-meridian-inverses-and-integrating-the-radial-fifth-work-from-two-jets.md)：无需重证旧逆，角方向可精确消去，实际径向符号待证。
 
 - H113入口修复：原工作流未创建任何job；仅修YAML命令块，原输入与计算未变；原octic与邻近扰动的结论范围已澄清。
+
+- [B1两真实端体的七材料dyad证](scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py)：固定原g、精确消元，仅限统一空间伸张类。
