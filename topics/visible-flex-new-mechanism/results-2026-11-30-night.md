@@ -216,3 +216,5 @@
 - [R940B/C：实际B11诱导材的有限内禀群条件](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：用同一原标记盘与二维等温唯一延拓，要求全源正则；不冒数字误差缺口。
 
 - [H61实际精确三阶严格负号与4/11真空间后态](computations/r935-a-nonzero-cubic-stress-at-the-exact-twofold-root-and-two-measured-spatial-continuations-actual-20261201.md)：限制指定Taylor首速，独立新固定材输入继续。
+
+- [H62真实三重曲面的整个中体reach≥.30](computations/r935-the-actual-threefold-quartic-and-a-whole-midpoint-reach-of-three-tenths-20261201.md)：独立新固定g、真实5更新，有限宏幅全部几何缺口继续。
