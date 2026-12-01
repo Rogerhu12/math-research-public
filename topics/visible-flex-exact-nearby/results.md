@@ -488,3 +488,5 @@
 - [R286. 同一free试探的真两行根传播与全部2549接缝](results/R286-propagated-two-row-root-trace-and-all-free-trial-seam-impulses.md)：新97 gauge/GΓ第三primitive严格回接，真odd/even根及pre-J独立秩<.222150623，全部seams<.000001739619；连R285合计<.690437961，完整体/PC/CG等未付。
 
 - [R287. 33真格中四个有符号正体伴随方向的直接源](results/R287-first-signed-positive-companions-on-thirty-three-actual-cells.md)：原端点精确相接的新trial，真Q⁺L全符号Gram收到weak<.005071676/raw<.054011/mean<.041184，完整25其余方向保留、whole仍wide。
+
+- [R288. 四真自然根经原32混合稳定列的有符号接收](results/R288-four-signed-natural-root-returns-through-the-true-stable-columns.md)：同真正线性CG保H(t)−hG一次；物理>128 stable/负根>192及差height在原G完整右输入joint<7.36e−14。有限中心与H_l−C_l残差、真实负传播仍付。

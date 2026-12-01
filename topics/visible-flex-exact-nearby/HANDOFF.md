@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:24:58 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:27:30 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/0015bba81514bcc5366223016d3ad8ca74ada83f/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至9cb23f43e1e3d44c2002fb14070807d9e8a204c6（16:22实际pull）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至d0343834c122dbadaa8e4388491156d51541f33c（16:22实际pull）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53至14:50所有失联/满盘/旧GPR停止和原SHA恢复细账保上方不可变H。旧过期GPR没有完整认证，.217843只diagnostic；notes/astra-fa7bea82-physical-stopped-carrier-recovery.md全范围/源/日志继续有效，现沿真实输运估计推进。
 两克隆启用sparse-index以缩小索引；公开pack现持久.git目录并depth512恢复；私仓已换持久shallow/sparse clone（原14:22克隆保math-research-before-shallow-1505），新源Python禁pyc；已公开重复草稿移至workspace/research-drafts-archived保原文，正式proof和代码均在库。工作输入在workspace的waist-input、positive-input、physical-input；代码只在本topic/notes/astra-fa7bea82-{waist,positive,physical}-*，正式结论在results/R*.md；可重算载体均不入库。
@@ -28,6 +28,8 @@ R228–286及全部合同/参数/球、失败/lost/unknown和未付义务保上�
 - R276全正侧unforced t1、R282小H8真根/compact图/有限readout跨面continuum已成；全Γ无限indexed，未授全metric冻结或单值连续弧。
 
 - R287同33格/同4真Q⁺L，直接signed正体weak .005071676（旧同向upper .035563619），raw .054011/mean .041184；端点385态完全保，25整体其余仍付。
+
+- R288真97..100经原32 stable列，完整原G右映射下joint余项<7.36e−14；同β先合signed c=ΣtC−hG，保Σt(H−C)正体误差与真实负传播，R266 −hG不得重加。
 
 ## 正在闭合的主线
 
