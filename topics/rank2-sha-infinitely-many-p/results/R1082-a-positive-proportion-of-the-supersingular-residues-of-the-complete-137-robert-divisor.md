@@ -1,6 +1,8 @@
 # The complete 137 Robert divisor on the lemniscatic double cover has a positive proportion of nonzero supersingular residues
 
-**已证明。** 对每个充分大的惰研究素数，原来全部 $2,137$ 标记所给的混合系数是 $t=0$ 处一个显式有理微分的留数。分母的另 $p-3$ 个根都是单根，至少 $(p-C)/4$ 个根的留数非零，其中 $C$ 与 $p$ 无关。证明使用同一全除子在真二挠平移下的反号、逐个原标记的截断二项式值，以及有理函数的次数。投到贡献原第 $p$ 项的高斯单一角后，下到 $s=t^4$ 仍有至少 $(p-C)/16$ 个非零留数。$t=0$ 处的指定值还须控制各轨之间的抵消。
+**2026-12-01 后续结论。** [原完整局部行](R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md) 已证明本篇 $t=0$ 处的指定留数对每个充分大的惰素数都为零。因此不同移动轨及固定标记极点的总抵消在这个指定读数上确实发生。本文至少 $(p-C)/4$ 个非零移动留数、以及至少 $(p-C)/16$ 个非零高斯轨的下界不变。
+
+**已证明。** 对每个充分大的惰研究素数，原来全部 $2,137$ 标记所给的混合系数是 $t=0$ 处一个显式有理微分的留数。分母的另 $p-3$ 个根都是单根，至少 $(p-C)/4$ 个根的留数非零，其中 $C$ 与 $p$ 无关。证明使用同一全除子在真二挠平移下的反号、逐个原标记的截断二项式值，以及有理函数的次数。投到贡献原第 $p$ 项的高斯单一角后，下到 $s=t^4$ 仍有至少 $(p-C)/16$ 个非零留数。后续结论已证明 $t=0$ 处的指定值恒为零；下述非零留数之间确有总抵消。
 
 Take $E:y^2=x^3-d^2x$ with $d=137$, $t=-x/y$, $\omega=dx/(2y)$ and $k_0=4d^2$. Let $g=G/(G\circ[-1])$ be the actual smoothed Robert function with full conductor $(1+i)^3(137)$ of the [mixed critical value](R1082-one-mixed-critical-hecke-value-and-its-exact-supersingular-polar-term.md). Write $\eta=d\log g$ and $\operatorname{div}g=\sum n_T[T]$. All points and functions with fixed algebraic coefficients may be placed in one fixed number field. Reduction always excludes its finitely many bad denominator, collision and zero primes. Put $e_T=E_1^*(T)$ in the original Gaussian period frame. In particular $\sum_{\{T,-T\}}n_Te_T=0$ and $\eta/\omega$ has a zero of order at least two at $O$.
 
