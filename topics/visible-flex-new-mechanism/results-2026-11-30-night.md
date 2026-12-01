@@ -650,3 +650,5 @@
 - [两实际B1正定物理矩阵后态](notes/2026-12-01-r940b1-positive-spatial-matrices-on-both-actual-endpoint-returns.md)。
 
 - [B0完整端拟合与独立宽像的真实返回](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md)。
+
+- [无腰shortcut的新初g和双完整等距Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md)。

@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:07:22 UTC / 7ae3c8220430bef5f609580c91fd53c1c71e1bc4**。
-私库最近实际终端 pull 为 **2026-12-01 23:07:21 UTC / 5ad8bbcf5de08f9e3ebec17b20ab3e125cedf4d3**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:07:32 UTC / 2b9a0a1cc14c8ce78323389ed79e5376937b72ab**。
+私库最近实际终端 pull 为 **2026-12-01 23:07:28 UTC / 7da7ff5008d0d53ed9e7ece705e43ab861345fac**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -72,7 +72,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## 新闭椭圆输入
 
-[旧椭圆内蕴排除](results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md) 原g内蕴diam<2.77而真终腰长弦>2.79，任何配准/补帽均排该端；保缝更强。原全dA/双领构造成立但某处operator>51/49，不能继续修成原g；已换真实初帽与负K区域，须重证两幅/全厚/全Gram。
+[新初g/双Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md) 初D<2.29、全时reach≥.23、材>.718与独像正，腰/双正K领/双负K开芯全同g、全dA0；真初a0=.47保全部腰内距。深帽圈Gram仍开，旧g原终belt已排；A→∞近凸极限也不能收敛成宏柔性，须真有限非凸几何。
 
 ## 持续工作
 

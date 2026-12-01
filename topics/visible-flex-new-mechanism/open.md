@@ -100,6 +100,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B0两真端实返](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md)：46751783562/15546908534、新2685215424384ns、0新联合接受；两个完整实际q，wide严材/D上.666846、独像.361554但η3237.87，bestη1836.72。原ref五点K正只属参考g，当前候选工作.1D上失败与真D厚未证分开。
 
+- [新初g+真正Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md)：a0=.47且h=.01，初D<2.29/全reach≥.23/材>.718/独像正。1-Lip半球比较给任两腰标签全闭内距等平缸，各相所有腰弦无障碍；两个固定正面积负K芯从catenoid→helicoid全Gram同g。双正K领及全dA保，深帽圈仍未知。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
