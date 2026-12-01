@@ -1,0 +1,79 @@
+name: R940B large material swings across every donor patch with distributed Cartesian corrections
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_three_physical_fibre_translations_of_true_material_constellations.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_large_material_sphere_rotations_and_native_physical_two_jet_pullbacks.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_spatial_hessians_and_two_alignment_components_on_a_large_material_swing.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_continue_a_real_multitime_B11_return_with_large_material_rotations_and_joint_xyz.py'
+      - '.github/workflows/visible-r940b-full-material-sphere-swings-and-spatial-corrections.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 290
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the eleven-update material-labeled sphere including all actual neighboring-strip motions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-eleven-update-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15408949691/zip" -o "$p/parent.zip"
+          echo 'ced85b5d51149d72493c26f6213aee6e4389381300bfb34d2dad396eb2fb389e  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Receive the completed first energy orbit from its original scientific partial state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-first-original-energy-orbit"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15447934258/zip" -o "$p/body.zip"
+          echo '1ec8c4dd120e8ed4d8d78aed73cf4551911524d54dace03e1487974492fe7f33  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the real multi-time result for that first branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-first-multitime-body"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15454068681/zip" -o "$p/body.zip"
+          echo '59b25d917c78692cff717555fb0a291d8c015dfc994fccd9f5d08d2bb9364ba0  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Evaluate the original surface at rotated material labels and fit real spatial fields
+        timeout-minutes: 265
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_continue_a_real_multitime_B11_return_with_large_material_rotations_and_joint_xyz.py
+          "$RUNNER_TEMP/r940b-eleven-update-source" "$RUNNER_TEMP/r940b-first-original-energy-orbit" "$RUNNER_TEMP/r940b-first-multitime-body"
+          "$RUNNER_TEMP/r940b-global-swings"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-large-material-and-distributed-spatial-corrections
+          path: ${{ runner.temp }}/r940b-global-swings
+          if-no-files-found: warn
+          retention-days: 7
