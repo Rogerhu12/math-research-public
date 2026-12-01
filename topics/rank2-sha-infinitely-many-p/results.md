@@ -395,3 +395,5 @@
 已证明：真实level32q²模形式整同余fη≡f+q^(κ−1)Vq²f，把midpoint newvector映到原两端s0−s∞；绝不可约约化证同一实际curve上饱和。完整T迹除h(1−ε)(1−ε⁻¹)给本原r_g，其约化是全digit旧球和的共同单位倍，保所有136/双32及每父Artin原点。PT已付sameq参考使每个η的原max-CM值单位，未除T迹估值恰2/φ；target值modp非零恰原导数非零，不从平方取相位。 [完整证明](results/R1082-the-primitive-moving-gaussian-form-on-the-maximal-cartan-cm-packets.md)。
 
 已证明：新增p完全拆KI且χ137(p)=−的正密度射线，q仍双惰、pa∥q+1。分清全ring field无全局p扭、degree-pa residue非anomalous及任意unram Hall field的CM étale torsion提升；全136/双32/Hall后的log/p整格与usual桥保持。split normalizer及联合Kummer重付，同q参考W′单位。完整去p算子(1−T/u)为群环单位，精确消去得2c_j b_j^κ A_j=(p−uε_j Z⁻¹)P_j，原二阶为−(p+u)(p−u)WγW′/(4cγc0bγ^κb0^κ)。两p位可整交换单权端；目标全局非零仍欠。 [完整证明](results/R1082-a-split-ordinary-study-prime-and-the-complete-heegner-derivative-at-a-double-inert-ring-prime.md)。
+
+已证明：在新全split研究p射线上，原完整双星每角恰N²乘同一Ω-toric周期，保所有137/双32与零角。两p位的正反Borel普通向量v0−p^((κ−1)/2)U_v⁻¹π(t_v^±1)v0作用于原全群环，精确乘E_v(Z)=1−p^((κ−1)/2)U_v⁻¹Ω_Z(t_v)^±1；其增广模p为1或1±u⁻¹，四组合全为单位。原0/1角项零，二阶只乘增广单位，两平面角都适用；跨CM型Katz和目标非零未因此得到。 [完整证明](results/R1082-either-ordinary-orientation-at-each-split-study-place-preserves-the-complete-two-star-toric-test.md)。
