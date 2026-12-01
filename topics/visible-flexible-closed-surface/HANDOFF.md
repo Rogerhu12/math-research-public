@@ -52,8 +52,8 @@ R262新1a6/三STL各4471284B/47MB证已交，Gram<1ppm但reach/D>.031099仅旧�
 
 04:52读公1093ae4b4ede461bbf03f7dbf3d72c2e4e20a155/私d341fec2074b4180720122815792905a2015786a新增公§17/私§16：环境/API失败退避仍继续，未完成不停；题未变。新门3fff6fcd，旧冻结runner规则退出不冒数学失败。
 
-最新规则核对：2026-12-01 06:30 UTC，公开完整直接解runner实际公pull/rebase 2dd82c622218e624e195c72e1ea1e1779a07c57b；私成功pull ece119d23d000cee558577ca15e079d5e549fc8c。三README无差异，本题QUEUE仍本会话进行中；run46580867011。
+最新规则核对：2026-12-01 06:34 UTC，公开完整直接解runner实际公pull/rebase 823f90cb3bb07345df9d561e8b33ae4178db2d6a；私成功pull 09244ddfd5020d4207a1279ee57b6d97b8a154a8。三README无差异，本题QUEUE仍本会话进行中；run46589360338。
 
-另short05:54:19真pull公9a36010a88e4f3ab323aa33258ef60c277aad558/私e39d1ada439d60438e38c2cdf268cd907f20bfc9；recovery05:45:30公b01cfd3e07f66ba3affe240222b40b7b2310e9a6/私6537bc9139bd2fcc6fc3b2e971204f3d126c8a05，3README/自己QUEUE无差。每次只读规则差异立即照办，读HEAD入H，至少每小时真双pull，下一≤07:20 UTC。
+另short05:54:19真pull公9a36010a88e4f3ab323aa33258ef60c277aad558/私e39d1ada439d60438e38c2cdf268cd907f20bfc9；recovery05:45:30公b01cfd3e07f66ba3affe240222b40b7b2310e9a6/私6537bc9139bd2fcc6fc3b2e971204f3d126c8a05，3README/自己QUEUE无差。每次只读规则差异立即照办，读HEAD入H，至少每小时真双pull，下一≤07:24 UTC。
 
 已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。非FF普通pull --rebase循环推成、不force；PAT仅临时CLI、各独有index、新agent根§16。H<10KB/md<100KB/topic<200MB（上次精确Git树188476517B）；§15禁生成数组/整证/网入Git/Release/Actions artifacts或cache；ubuntu-latest≤6h/账号并发≤20。时长、环境、输入失败、子问题完成均不收尾。
