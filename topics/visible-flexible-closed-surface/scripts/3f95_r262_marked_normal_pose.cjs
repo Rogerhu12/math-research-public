@@ -123,7 +123,28 @@ function verify({q,anchors,r,diameterCap,weights}) {
           squared_gap_lower_numerator:gap[0].toString()};
 }
 
-module.exports={rows,physical,separate,verify};
+// Positive value excludes a pose independently of the not-yet-known normal.
+// Hold the selected nonnegative weights fixed while differentiating a trial.
+function eliminated(q, anchors, r, diameterCap, weights, dq=[0,0,0], variations=[]) {
+  const bank=rows(q,anchors,r,diameterCap);
+  let a=[0,0,0], da=[0,0,0], b=0, db=0;
+  for(const item of weights) {
+    const k=KINDS.indexOf(item.kind),i=item.anchor,w=item.weight;
+    if(k<0 || !Number.isInteger(i) || i<0 || i>=anchors.length ||
+        !Number.isSafeInteger(w) || w<0)throw Error('invalid frozen weight');
+    const change=variations[i] || {dp:[0,0,0],dn:[0,0,0]};
+    const dd=scaled(sub(dq,change.dp),1/r);
+    const v=add(change.dn,scaled(dd,k===2?-1:1));
+    const row=bank[3*i+k];
+    a=add(a,scaled(row.a,w));da=add(da,scaled(v,w));
+    b+=w*row.b;db+=w*(k===0?1:-1)*dot(row.a,v);
+  }
+  const mag=length(a);
+  return {violation:b-mag,directionalDerivative:db-(mag?dot(a,da)/mag:length(da)),
+    combined:a,right:b};
+}
+
+module.exports={rows,physical,separate,verify,eliminated};
 
 if(require.main===module) {
   if(process.argv[2]!=='--registered-fixture')throw Error('use --registered-fixture or import the module');
