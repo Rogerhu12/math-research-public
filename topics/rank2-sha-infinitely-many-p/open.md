@@ -139,3 +139,5 @@ true point-only转移把同域压回原degree p² plane，且所有projective方
 原二阶非零首位现可在完整global S_p上测试：精确最低v=3−2/N即whole通常Sha=0，下一可能值≥4−2/N。BK三次费用和Gauss/period全付，频度仍欠；继续真weight-one conjugate residual低度域中央输入，不能把裸有限angle非零充作此最低估价。[完整证明](results/R1082-the-first-genuine-arithmetic-digit-is-an-exact-valuation-of-the-fixed-cubic-torsion-fourier-sum.md)。
 
 原小p² plane现同时拥有nonzero usual dual norm与部分cap，二者由Q_b的互补u/v方向精确分开：u的two-slot cap，v-head由nonzero pairing强制survive。不是矛盾，不能把两组方向偷换；b=2得到exact common negative kernel。继续实际同场逆z donor或原arithmetic首位等号。[完整证明](results/R1082-nonzero-usual-norms-and-primitive-surviving-heads-on-every-mixed-field-of-the-same-small-pencil.md)。
+
+新C₁≠0 small plane把top socle全cap与真mixed norm span放在同一域；CT精确给norm⊂S[z^(b−1)]。下一闭门须真b-slot head norm，two-slot norm在b≥4仍可落于此annihilator，不算矛盾。b=2的C₁=0另一pencil只cap半组negative，不能混用。[完整证明](results/R1082-every-maximal-block-socle-capitulates-and-is-spanned-by-genuine-mixed-usual-norms-on-one-small-pencil.md)。
