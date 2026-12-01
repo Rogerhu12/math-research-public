@@ -331,3 +331,9 @@
 - 2026-12-01 02:31:35 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文独核整Bockstein head与实际self-adjoint mixed duality；node中Px/Py常数λ^(p−1)≠1保两head任意，Pfaffian boundary为真实level2可lift点变化，精确消整第三槽。齐次双Koszul证明初项非零/独立，top Frobenius配对与domain升次给完整ann，非只画associated graded。 发表前两库真实pull --rebase成功：公开46c1f465bd9b4bd7bed7a854948df87eed0c916b（2026-12-01 02:31:30 UTC）、私库ec1c744d92e9d98e9c93d945e3c24c69d1f0bb09（2026-12-01 02:31:35 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 02:31:49 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核top pairing的(bx−ay)^(p−1)符号及完整p+1方向；mixed node顶degree e的trace-zero单线与f0/l0独立迫两最底系数零，xy后degree≥e+1故所有proper projection真零，不用仅轴残余相等。 发表前两库真实pull --rebase成功：公开b0343c5478b4df7a512be449782abcc8d29f1031（2026-12-01 02:31:44 UTC）、私库e3096daa6e00ee9e7145ce80b56016eb36994d01（2026-12-01 02:31:49 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 02:32:03 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核strict level2扣实际deep point后lower-coefficient局部注入；mixed负relative核零给Γ真实cor，保护坐标常数D及τ有理式一致。xµ/yµ用真CT证明mixed核独立；对等式再乘x,y后ν线与pΓ平面直交为直和，消实际J误差，未把形式正图当全point。 发表前两库真实pull --rebase成功：公开5d9603c07383e0fadbe9fd6984c5cfa70709614e（2026-12-01 02:31:59 UTC）、私库64e28fde30e2e6b60a2dbbaafd9280dd9be298a4（2026-12-01 02:32:03 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 02:32:18 UTC｜推送非快进后立即两库真pull --rebase：公开72ee28e46e68d1aa88875e5110501d0c0fd94582（2026-12-01 02:32:12 UTC）、私库53510785c178b8ecc3516dd79ad711f3034629c4（2026-12-01 02:32:18 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 02:32:31 UTC｜推送非快进后立即两库真pull --rebase：公开b5b5231a27825d66371d3e2717460186bdaf3c24（2026-12-01 02:32:26 UTC）、私库3ae690199f8438e9ee735b16e9fe036f288c20d5（2026-12-01 02:32:31 UTC）；四README未变、QUEUE保持，重推同一结论。
