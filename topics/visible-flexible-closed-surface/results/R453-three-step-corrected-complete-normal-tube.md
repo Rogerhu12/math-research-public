@@ -104,3 +104,5 @@ Run 46619307316, job 142544617696, reproduced the exterior and full field SHA va
 A second complete enclosure of the same field uses the lower metric bound on each radial interval itself. It gives
 $$0.0039060547805734\ \leq\ \max_{v,u,h}\|I_h-g_*\|_{g_*}\ \leq\ 0.0048320357126238.$$
 The 2,499 terminal radial rows cover 34,546,176 angular-phase cells. Their exact total radial mass is eight. All 36 rows above the working cutoff .00465 contribute to the reported upper bound. The same job independently checked 240 evaluations of the separate discovery and fixed correction archives against their exact combined representation. The quantitative result above is for the original three-step position. Run 46621850634, job 142553350493, complete log SHA-256 `071ddd374b51885ca1006cf17946aa8f8518ea238df11cd2b1550df82161f814`. [Radial metric proof and replay parameters](../notes/2026-12-01-3f95-r453-local-rank-and-separate-fixed-archives.md).
+
+[R456](R456-area-obstruction-for-all-registrations-of-the-R453-images.md) proves that every registration preserving these two endpoint images has relative Gram error above 14.48908813295 ppm.
