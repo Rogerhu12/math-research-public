@@ -52,72 +52,8 @@
 
 本表是全部新输出身份。它们的准确原baseline和全部literal applications在三份完整plan内；不需要根据以下简称猜路径，也不把展开源当公共文件下载。
 
-| 角色 | 实际generated basename | bytes | SHA-256 |
-|---|---|---:|---|
-| complete112_two_worker_sampler | geometry_20261116_current_C_two_worker_joint_gzip_radial_sampling.py | 73294 | c90137cdb2da1159338838a68c04156dc24046d306798c1cada8da85df624f69 |
-| base_reader | root_20261116_current_C_parallel234_base_reader.py | 59182 | 398993423ef0465ade0ac3e3537260a488c3d6f8126743bedee730874c936cec |
-| first_worker | geometry_20261116_current_C_parallel234_first_worker.mjs | 19442 | 281cbb23d16d07ff415524fad93f4910f0d9b3b6fb9c0aeba2e20e8f4453ae2c |
-| first_client | geometry_20261116_current_C_parallel234_first_client.py | 23359 | 7a05067fc07989c610c8c93afa016424c749c5b233c0712a4391a136ba926eaa |
-| same_worker | geometry_20261116_current_C_parallel234_same_worker.mjs | 19826 | ed3597b6164a6358d6131f4a8eb2968a4a9abc12bfdb3a7506a674d40d1750b3 |
-| same_client | geometry_20261116_current_C_parallel234_same_client.py | 23420 | bcbeb808f41cbcb38163aec4b8a2dcf7e0fe4f1ee62d7f8f5c2475df80a05d67 |
-| union_worker | geometry_20261116_current_C_parallel234_union_worker.mjs | 19724 | 7e50640f4232783a685e6427b152f0169e37a6f1b60e75857a9f0ac00bf55aac |
-| union_client | geometry_20261116_current_C_parallel234_union_client.py | 23931 | d421c13fb159ac51856bad8466d176853c817da8c229710e7b31dd96a0b520d0 |
-| first_legacy | geometry_20261116_current_C_parallel234_first_legacy.py | 65394 | e01bd3c2c93f3cfd9eabb178f8eeca3f4008b966807cd291969bb09259b8b5ca |
-| candidate | geometry_20261116_current_C_parallel234_candidate.py | 34098 | 679ea7073599a2d739a0387bbbd0fe5ff4a6043e3ab223525f82ec94baf3818b |
-| first_hook | geometry_20261116_current_C_parallel234_first_hook.py | 10766 | ff3fde1abca8855eb8cd513f3f15cfe905dbffd5c824a570ed9e20b2b998cd6d |
-| first_driver | geometry_20261116_current_C_parallel234_first_driver.py | 34388 | e1a2c01438ad2f509d7dbc1c9055cbdc6e7065cc731025d003d2c8b571d183d1 |
-| first_launcher | geometry_20261116_current_C_parallel234_first_launcher.py | 20496 | 8fa38cfd2ccb69ed5da5356f0d0c5ddd15c26a7db23284f8eab0e46201910b01 |
-| pipeline | geometry_20261116_current_C_parallel234_pipeline.py | 32357 | 3d3cdf0f2bc8b3834e9cd8e05a75b4592f410949a22846f662722ab95c578f7e |
-| first_reader | root_20261116_current_C_parallel234_first_reader.py | 31353 | 5c819dc7e22716862f24b5c5bd14f233fb36e0daa0224f647330686b21d4e982 |
-| first_policy | geometry_20261116_current_C_parallel234_first_policy.py | 37983 | 4b02e39c8362944d565ce2bea2e957a47108c7fb6df6cdc12764386ca1198d8e |
-| same_sampler | geometry_20261116_current_C_parallel234_same_sampler.py | 52082 | 057cbd70d4ec5d23c096c015b7f5fa62b70746c9f9a1d9c2831281769f6b2188 |
-| 217_head | geometry_20261116_current_C_parallel234_same_C_head.py | 42250 | 914c4795c9da63b276d8b51c935698fba56e00e36a4fc84052a3385312addbd1 |
-| first_post | geometry_20261116_current_C_parallel234_first_post.py | 27137 | 6afea4a257bee6c3155b4da454433b5e97c8a3c39ed69583066086d8953118ff |
-| union_sampler | geometry_20261116_current_C_parallel234_union_sampler.py | 55365 | d6bdc7426ae832ca37de818c6fc99827fe67db88d713da2586112a9406a6c066 |
-| same_driver | geometry_20261116_current_C_parallel234_same_driver.py | 55233 | 5ac6639def98af081397b839cba1fd5daf977436c2c2f275d1ad9c80ce732e5c |
-| 217_leaf | geometry_20261116_current_C_parallel234_same_C_leaf.py | 35537 | 178d25d1ba08836c2579a30c5cbd3efa34bcdb3dc86b4e5cf4c42a592828ff19 |
-| first_postreader | root_20261116_current_C_parallel234_first_postreader.py | 11135 | 590a781487fd06503f3e88f03db0eecdd1f3a8e33ff808441997c49eaad67b9f |
-| union_checkpoint | geometry_20261116_current_C_parallel234_union_checkpoint.py | 55921 | 4fe091ad7e7f1e972c65aabd310cc6ea0c5613572c15eed3638b768ecaa9ea2d |
-| same_owner | geometry_20261116_current_C_parallel234_same_owner.py | 57125 | 0858d6ea639d233d0bdbe2014bee81ccc2d6664dbf90182cd51985adcf4bb934 |
-| 217_tail | geometry_20261116_current_C_parallel234_same_C_tail.py | 29692 | 83b6ef856edcf599f5df9c79ef20a479c91c9edcf8790e5276ba34262025c036 |
-| first_held | geometry_20261116_current_C_parallel234_first_held.py | 5653 | 72f24f777e73beb782dbca84f5d5dfa3f99e37b5c55d117175fd07a0c40fdcf0 |
-| union_driver | geometry_20261116_current_C_parallel234_union_driver.py | 51941 | 2fc90d299ef090e27d6ada14f3e6d87ca120fb9c9d808691ddf6d95b42b4c26b |
-| same_reader | root_20261116_current_C_parallel234_same_reader.py | 37560 | 93818ffd81ed3b0307c58bcc8f37237844e14fd9462173fbb92d0ee63ef5908f |
-| union_saved | geometry_20261116_current_C_parallel234_union_saved.py | 19269 | 6aa5cd4a0fb57bb4ae196c8e1e4a5691d77af4d0e75d773f091cbe74111a4b82 |
-| union_radial | geometry_20261116_current_C_parallel234_union_radial.mjs | 24152 | 279a2cff9f5d8c9abe5233d105b34ce50fe348e1301a7f281f43495f4f98372e |
-| same_post | geometry_20261116_current_C_parallel234_same_post.py | 65771 | 9db8d6e7b95aa8ed39a1796b18693cd0155fa6416386cb84c03c728b924cd0ee |
-| first_post_entry | geometry_20261116_current_C_parallel234_first_post_entry.py | 47269 | 192a9b986555dfee485361575f030dd966c3828f18a7f31f994d9e69709483dd |
-| union_owner | geometry_20261116_current_C_parallel234_union_owner.py | 77066 | dd538d057d2cebdec60d36ac92d7108f7bd485f9662342f81472e0a40566d6fb |
-| union_phase_reader | root_20261116_current_C_parallel234_union_phase_reader.py | 19709 | bf47bd0ca81cfa4845a30f2a49e37566b39962dde96032d36d7c994f15f795d4 |
-| union_prefix | geometry_20261116_current_C_parallel234_union_prefix.py | 32794 | b940a6d29c34c9a2b5f062ae5568f39febc1a57475c8fc4c65f511410469530a |
-| union_shared | geometry_20261116_current_C_parallel234_union_shared.py | 49536 | c7eacc10dbae45c93ce1ebb6ad897dc6710c2e4d05700d345c71cf2d177bd235 |
-| same_postreader | root_20261116_current_C_parallel234_same_postreader.py | 27502 | ee53ead56e6ccb781f8b7e728ca5eae429b01f3ce90b4abc8d811aa0c36f4ee0 |
-| same_held | geometry_20261116_current_C_parallel234_same_held.py | 44132 | 6a24ce61b1972ccb155feae9ecf7d4a678774de7bd4de476af810393937b5a8a |
-| union_reader | root_20261116_current_C_parallel234_union_reader.py | 34376 | d978674bdf330ff9ee05f45c962160889735881e8523b648d06d53aedf466acd |
-| union_cut | geometry_20261116_current_C_parallel234_union_cut.py | 26158 | 6be9713fcb90b77ed7a2857f0853abf6e7a193a16414705e27af5ac7fd4877a8 |
-| union_atlas | geometry_20261116_current_C_parallel234_union_atlas.py | 29486 | 663e72d3af05e57c992d0f9bb570c9b932015760e394293b29df89cca06ce82a |
-| union_caps | geometry_20261116_current_C_parallel234_union_caps.py | 23656 | 8ab42478a1b8366f18fa6fc81b6998d3c96b4cf34ae45958e158282ba963f001 |
-| union_material | geometry_20261116_current_C_parallel234_union_material.py | 38781 | 964e9e343ec8d26f5dc459ebfcaae3207d657a5516b70938b795c2cad430a891 |
-| 217_bridge | geometry_20261116_current_C_parallel234_same_C_bridge.py | 12283 | 3a883c84d6707583dc59dc1975aaea17aa5e416c0eac3ddff916ae3bb3e18df1 |
-| union_reach | geometry_20261116_current_C_parallel234_union_reach.py | 60470 | 8391de703357719e2f589cea75f59d78fdb3b391f3d40444c4e44bc18cb122c1 |
-| union_held_consumer | geometry_20261116_current_C_parallel234_union_held_consumer.py | 53794 | 6dc7a4e4b9d07139056126dcb9562d496f7733cffb2f424f035683596a622eae |
-| union_metric | geometry_20261116_current_C_parallel234_union_metric.py | 56236 | 4056101887c2beb422cbc083f8448e360688f87ea99e8de60999a568082d9de8 |
-| display | geometry_20261116_current_C_parallel234_display.py | 41702 | 6d2f677746dd4dfdb85519b030ebca5c3a01491e1e59611c65791a7cddc0ebfe |
-| 217_metric0 | geometry_20261116_current_C_parallel234_same_C_metric0.py | 57280 | ab0f43adbe6d0a16619e41477093095bc630c5181ba0a8ac115ae30eaa636f31 |
-| 217_metric1 | geometry_20261116_current_C_parallel234_same_C_metric1.py | 57307 | ce80e8651a71144c19187bcb9c2b3e8c47db2ffd1d49e6854064d6bddd06e844 |
-| 217_metric2 | geometry_20261116_current_C_parallel234_same_C_metric2.py | 57288 | 826dd3fa9d9dab5fe56ab90f940f5e562354d89ab8090a90ace7607dc830a24d |
-| union_block | geometry_20261116_current_C_parallel234_union_block.py | 45622 | 3a0d9305150da7b7bb1efef9cddeaf5f62c9ab6105fbac835c0be9d45510bfb7 |
-| evidence | geometry_20261116_current_C_parallel234_evidence.py | 63178 | bdc9e5c71eb0a5ebee72dac9ca02cd0bad64bb04c4693bd765727ed95a6f22f5 |
-| 217_evidence | geometry_20261116_current_C_parallel234_same_C_evidence.py | 65231 | fac00bcfe0836a94fa9752baaa9b6558f984be4a73b761a54c1ad91199cd7ed0 |
-| union_post | geometry_20261116_current_C_parallel234_union_post.py | 71904 | 411e330131ff32307f6595f15c635d4b58ed3426ffedde5c61d3718a358f8387 |
-| union_postreader | root_20261116_current_C_parallel234_union_postreader.py | 27545 | a4c59ddf0937e5302a67dfc1a5e1be5cea423613a66997bff043bd5dfd61879b |
-| union_held | geometry_20261116_current_C_parallel234_union_held.py | 44235 | 32575a730f9152a1de4439ac53b94d1051279488f1ab38dc035736c177069839 |
-| owner | geometry_20261116_request234_owned_roles.py | 25774 | 7573f0b4c77ddf8b577530b88066d211bf80632bd315584332ac4fcc02904fc6 |
-| runner | geometry_20261116_request234_joint_refinement.py | 48822 | 64f004a7fd5eabf365101688771d114d3d88f004fa2187e4ce9a411af41ce50b |
-| reader | root_20261116_request234_refinement_necessary.py | 44531 | 4bcccf33d946d0e8f1a1324c6655b11b2b632f9f7896c8a571db050faa5b4cb1 |
-| same_composer | root_20261116_request234_same_C_composition.py | 29435 | f798d3e324766900c7d3d6ea6b413f949995296c4b4d68d8df34a0f37f3b62cb |
-| same_runner | geometry_20261116_request234_same_C_refinement.py | 45661 | 947b4597aa05337f8364038cb9564962ebe94874941809646ac89bce52b9f401 |
-| same_reader | root_20261116_request234_same_C_necessary.py | 35746 | 5fe87fc2b3100f21bc5fba1eb7baaf83fc53b3b93303dbc47c0168c0439ca4ef |
+<!-- ended-admin-table 0 -->
+64 行行政来源身份与三份完整原计划共用：[sampler](r556-current-C-two-worker-complete112-source-plan.json)、[consumers](r557-current-C-two-worker-complete-consumer-source-plan.json)、[metadata](request234-complete-two-worker-metadata-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 R557的57消费者中，base_reader新增必要范围；其余数学组件保持原算法正文，仅将实际source basename/SHA及必要schema连到新的真实tuple。原first_owner和rule_reader不在这57新view中，它们原字节保留。六metadata的owner/runner/reader对应原完整精化，same_composer/same_runner/same_reader对应原same-C slots，不能互换。
 
@@ -327,3 +263,5 @@ workflow保workflow_dispatch并保当前request路径的push触发。root负责�
 七运行件的topic增量266984B，workflow91702B不计topic；加R557 proof19279B与本接口的实际bytes形成最终精确增量。R556已有99450B另计，不重复算成新R557文件。容量不能通过删原失败地址、减少科学行或拆必要正文解决；所有可执行源保持单件小于100000B。
 
 完整条件成功仅支付原各自责任；实际是否完成全112、数字代表、native、完整453/450、两级联合精化、metric/t及最终清理，统一留给actual234/R558的真实必要证据。
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/notes/r556-current-C-two-worker-complete112-source-plan.json","bytes":8472,"sha256":"d301a8511cf768df9092b46ef30e456e4bd38acaa0e787f6233852083e9b209b","git_blob_sha":"8277b876849d2ff53b5217259e525d83b6f770a4"},{"path":"topics/visible-flex-larger-amplitude/notes/r557-current-C-two-worker-complete-consumer-source-plan.json","bytes":56466,"sha256":"a440c02e8845ee3946a441b48918a6869ffff97019ec27b8e25bb0b465a36792","git_blob_sha":"8c5da690de57ea99314f3e5004761a6e17e0731d"},{"path":"topics/visible-flex-larger-amplitude/notes/request234-complete-two-worker-metadata-source-plan.json","bytes":8943,"sha256":"e4cbeba644b06d9628872938cd5f5a4ce94b8997947397bb1cc34e166e5a145b","git_blob_sha":"4705a5adeaa09ac39ce38778a269e57f07c61717"}],"original":{"bytes":35296,"sha256":"9dec44ca7596d60d558068ec93fce7b53c5e6113f00479e3276c82707a780f15","git_blob_sha":"b9671f651c496d4134d29658b30069bd9403f21b"},"tables":[{"groups":[[0,"views"],[1,"views"],[2,"views"]],"header":"| 角色 | 实际generated basename | bytes | SHA-256 |\n|---|---|---:|---|\n","row":"| {role} | {output.file} | {output.bytes} | {output.sha256} |\n"}]} -->
