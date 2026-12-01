@@ -74,7 +74,14 @@ jobs:
         git -C "$RUNNER_TEMP/rules" pull --rebase origin main
         git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
         git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
-    - name: Verify continuous all-angle metric and actual principal-curvature bounds on the fixed annular field
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15512078926'
+        run-id: '46691416299'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-annular
+    - name: Reuse the paid annular proof and measure the actual macro residual
       run: |
         python - <<'ANNULUS'
         import os,sys,json,hashlib,shutil,subprocess
@@ -96,22 +103,20 @@ jobs:
             assert digest(z)==manifest[str(z.relative_to(d))]
         def call(prog,*args):return run([sys.executable,'-u',prog,*args],r)
         out=r/'annular';out.mkdir();cert=out/'cartan.json'
-        assert call(t/'e459_exact_scalar_rim.py','--joint-artifact',d,'--out',out/'exact-scalar-rim.json')==0
-        with (out/'scalar-rim.json').open('w') as dest:
-            subprocess.run(['node',str(t/'e459_scalar_rim_certificate.mjs'),str(d/record['shoulder']/'joint-readback.json')],stdout=dest,check=True)
-        assert call(g/'affine_macro_cartan.py','--field',field,'--geometry',geom,'--bits',224,'--out',cert)==0
+        old=unique(p.parent for p in (r/'paid-annular').rglob('cartan.json'))
+        paid=read(old/'manifest.json')
+        assert set(('cartan.json','curvature.json','exact-scalar-rim.json','scalar-rim.json'))<=set(paid)
+        for name,checksum in paid.items():
+            assert Path(name).name==name and digest(old/name)==checksum
+            shutil.copyfile(old/name,out/name)
+        assert digest(cert)=='e9e0c0425066ab98464575f200481c62980903071ecd2fb9cc01660ccd05a702'
         assert read(cert)['field_sha256']==fs and read(cert)['geometry_sha256']==key
-        caps=[]
-        for sub,n in ((3,1024),(6,1536)):
-            dest=out/f'curvature-{sub}-{n}.json'
-            code=call(g/'affine_macro_curvature.py','--field',field,'--geometry',geom,'--metric',cert,'--out',dest,'--sub',sub,'--quarter',n)
-            if code:continue
-            cc=read(dest);assert cc['field_sha256']==fs and cc['cartan_sha256']==digest(cert)
-            caps.append((cc['continuous_actual_absolute_principal'],dest))
-            if caps[-1][0]<3.35:break
-        if caps:shutil.copyfile(min(caps)[1],out/'curvature.json')
-        write(out/'manifest.json',{x.name:digest(x) for x in out.iterdir() if x.is_file()})
-        assert caps,'All interval curvature attempts failed; the actual metric receipt is retained'
+        k=read(out/'curvature.json');assert k['field_sha256']==fs and k['cartan_sha256']==digest(cert)
+        assert call(g/'macro_residual_decomposition.py','--field',field,'--geometry',geom,'--cartan',cert,
+                    '--levels',2,'--out',out/'macro-residual.json')==0
+        assert call(t.parent/'tail/q151_frame_psd.py','--cartan',cert,'--curvature',out/'curvature.json','--out',out/'frame-psd.json')==0
+        write(out/'source-annular-artifact.json',dict(id=15512078926,run=46691416299,zip_sha256='86834a41cad91d0346f8184f1ef111e60a89f0a2473029353ab9351f8231ae55',manifest=digest(old/'manifest.json')))
+        write(out/'manifest.json',{x.name:digest(x) for x in out.iterdir() if x.is_file() and x.name!='manifest.json'})
         ANNULUS
     - name: Refresh and compare both rules before preserving the return
       if: always()

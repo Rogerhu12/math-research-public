@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from physical_port import audit, install
+from physical_port import audit, install, install_recorded
 from shoulder_dirichlet import read_tail, digest, write, R, W
 from short_ruled_disk import physical_angle_values
 
@@ -14,7 +14,10 @@ from short_ruled_disk import physical_angle_values
 def read_rim(source, packet, tail, angular):
     meta = json.loads((packet/'summary.json').read_text())
     if len(tail['physical_H']) > 24:
-        install(packet.parent/'regular-port-48.json')
+        path=packet.parent/'regular-port-48.json'
+        if not path.is_file():
+            install(path)
+        install_recorded(path,meta['port_file_sha256'])
     if not (meta['solver_success'] and meta['fixed'] and meta['terminal_kind']=='prescribed-physical-Dirichlet-height'
             and meta['annular_metric']==tail['metric'].item() and np.array_equal(meta['imposed_height'],tail['physical_H'])):
         raise ValueError('The fields must use precisely the same annular metric and Dirichlet height')

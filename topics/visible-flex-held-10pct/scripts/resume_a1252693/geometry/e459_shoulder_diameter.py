@@ -8,7 +8,8 @@ import numpy as np
 HERE=Path(__file__).resolve().parent
 SCRIPTS=HERE.parents[1]
 sys.path.insert(0,str(SCRIPTS));sys.path.insert(0,str(HERE.parent/'twofold'))
-from prepare_stage import install,prepare
+from prepare_stage import prepare
+from physical_port import install_recorded
 from bounded_development import mean
 from shoulder_dirichlet import R,digest
 import tensor_interval_geometry as iv
@@ -29,7 +30,8 @@ def build(packet,source,out,N,freq,splits):
     meta=json.loads((packet/'summary.json').read_text())
     assert meta['solver_success'] and meta['fixed'] and meta['terminal_kind']=='prescribed-physical-Dirichlet-height' and meta['modes']==32
     assert digest(packet/'state.npz')==meta['raw_sha256'] and digest(packet/'physical.npz')==meta['quintic_sha256']
-    install(packet.parent/'regular-port-48.json');_,obj,flow,sol=prepare.read_field(source.resolve(),packet)
+    install_recorded(packet.parent/'regular-port-48.json',meta['port_file_sha256'])
+    _,obj,flow,sol=prepare.read_field(source.resolve(),packet)
     obj.initial(sol.p);assert np.array_equal(obj._core.coefficients,np.asarray(meta['central_support']))
     sol.sol=prepare.SharedJetQuintic.from_ppoly(sol.sol);knots=sol.x.copy()
     for k in np.unique(np.r_[flow.breaks,flow.spline.x*flow.end,.75*flow.end,.04]):

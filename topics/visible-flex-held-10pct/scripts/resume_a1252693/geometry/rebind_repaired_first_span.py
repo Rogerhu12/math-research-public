@@ -69,7 +69,13 @@ def main():
     ce=dyad(F(cur['chi_over_r'])+chi/r0);ct=dyad(F(cur['dtheta_chi_over_r'])+chit/r0)
     ve=dyad(V/r0**2+sqrtE*ce/2);aet=FR*(Q+rim*h)/D+sqrtE*(ot+rim*ce)
     vt=dyad(Vt/r0**2+(aet*ce+sqrtE*ct)/2)
-    fe=dyad(2*(sqrtE*ce+ve)+ce+vt);formal=max(map(F,cur['micro_and_regular_formal_shape']))
+    # The radial-radial frame error vanishes. For a unit v the other two
+    # covariant slots contribute at most 2 b |v1*v2| + d*v2**2.
+    # A majorant lambda satisfies lambda>=d and lambda*(lambda-d)>=b*b.
+    b=sqrtE*ce+ve;d=ce+vt
+    vbound=min(d+b,d+b*b/d) if d else b
+    fe=dyad(vbound);assert fe>=d and fe*(fe-d)>=b*b
+    formal=max(map(F,cur['micro_and_regular_formal_shape']))
     if metric>=1:raise ArithmeticError('Actual incoming frame is too large for positive metric lower bound')
     K=dyad((formal+fe)/(1-metric))
     sm=F(seam['metric_upper_exact']);sk=F(seam['principal_upper_exact'])

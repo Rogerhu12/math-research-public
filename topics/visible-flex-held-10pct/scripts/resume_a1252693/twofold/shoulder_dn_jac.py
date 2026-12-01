@@ -10,7 +10,7 @@ from scipy.linalg import lu_solve, solve_triangular
 
 from paged_collocation import BlockRows, DiskQR
 from shoulder_dirichlet import attach, read_tail, R, W, digest, write, solve, regular_joint
-from physical_port import audit, install
+from physical_port import audit, install, install_recorded
 
 
 def local_jets(obj,f,y,p):
@@ -85,7 +85,10 @@ def main():
     tail=read_tail(a.tail,allow_linear=a.allow_linear_end); H=tail["physical_H"]; m=len(H)
     meta=json.loads((a.packet/"summary.json").read_text())
     if m>24:
-        install(a.packet.parent/"regular-port-48.json")
+        path=a.packet.parent/"regular-port-48.json"
+        if not path.is_file():
+            install(path)
+        install_recorded(path,meta["port_file_sha256"])
     if not (meta["solver_success"] and meta["fixed"] and meta["terminal_kind"]=="prescribed-physical-Dirichlet-height"
             and np.array_equal(H,meta["imposed_height"]) and tail["metric"].item()==meta["annular_metric"]):
         raise ValueError("The accepted shoulder is not for this exact nonlinear tail boundary height")

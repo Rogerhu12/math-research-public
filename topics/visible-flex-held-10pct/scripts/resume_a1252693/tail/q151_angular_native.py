@@ -24,6 +24,23 @@ def word_bytes(values):
     return np.asarray(values,dtype='<f8').tobytes()
 
 
+def checked_rim_dimensions(field,path,reference):
+    missing=[]
+    for name,expected in (('R',R),('W',W)):
+        if name in field.files:
+            assert float(field[name])==expected
+        else:
+            missing.append(name)
+    if missing:
+        # The pinned e459 replay predates the redundant R/W columns.
+        # Its original physical template and independently bound rim supply the units.
+        assert digest(path)=='5b492b4ea5841b54020f457b5661c1e27235af301bb8a9b428c1d48e50ac47cf'
+        assert field['geometry'].item()=='e4591df0fd113d235ea9f5f8cefab4a5aed3b6e2ebdc5048b73f3e230963ca6e'
+        assert reference['template']=='8269f46bb405ec999c17a462a305c7f2ad5e3d3a842bf96e0ac31499b061172d'
+        h=float(reference['h'])
+        assert h>0 and reference['physical_ri']==R*h and reference['physical_w']==1.1*h*W
+
+
 def check_graph_chain(template_graph, template_port, target_path, previous_paths, expected):
     target=read(target_path)
     target_graph=target_path.with_name('graph.json.gz')
@@ -109,7 +126,8 @@ def check_field(args,ds,saved,geom,port,field_sha,graph_chain):
         with np.load(path) as anchor:
             a=len(anchor['Hphysical'])
             assert a<M and a==len(ref['normalized_U']) and anchor['geometry'].item()==BASE
-            assert anchor['x'][0]==t[0] and anchor['x'][-1]==t[-1] and float(anchor['R'])==R and float(anchor['W'])==W
+            assert anchor['x'][0]==t[0] and anchor['x'][-1]==t[-1]
+            checked_rim_dimensions(anchor,path,ref)
             assert anchor['y'].shape==(2*a+1,len(anchor['x'])) and word_bytes(anchor['y'][:a,0])==word_bytes(ref['normalized_U'])
         germ_reference=dict(field=digest(path),metric=BASE,scope='Lower-order original graph and unaltered deep germ only')
     else:
@@ -138,7 +156,8 @@ def check_field(args,ds,saved,geom,port,field_sha,graph_chain):
             assert z['source_field'].item()==ar['field'] and az['geometry'].item()==z['geometry'].item()==ar['metric']
             if ar['metric']!=metric:
                 assert metric_key(cells)==BASE and (ar['metric']==BASE or metric_key(specification(cells,az['coefficients']))==ar['metric'])
-            assert az['x'][0]==t[0] and az['x'][-1]==t[-1] and float(az['R'])==R and float(az['W'])==W
+            assert az['x'][0]==t[0] and az['x'][-1]==t[-1]
+            checked_rim_dimensions(az,af,ref)
             U,P,J=[z[key].copy() for key in ('U','P','J')]
             am=len(U);assert 0<am<=M and ar['J_shape']==[3*am+2,am]
             assert U.shape==(am,) and P.shape==(am+1,) and J.shape==(am+1,am) and all(np.isfinite(q).all() for q in (U,P,J))

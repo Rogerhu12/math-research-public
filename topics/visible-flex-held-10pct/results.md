@@ -399,3 +399,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R163：全非轴Darboux度量源与有限场弱响应](results/R163-nonaxisymmetric-metric-shape-source.md)：固定物理f的准确δgF、全部原残差/切向残差和两端通量；非特征外圆的正定Fourier权重以及归一化(U,P)运动学变分，未将有限投影解当精确解。
 
 - [R164：完整转角守恒与有限谱均值残差](results/R164-turning-balance-and-finite-mean-rows.md)：稳定正权分解严格分离32保留模、未表示角项和真实绕数/发展误差；二阶余项与33/34有效设计行明确，未将有限投影解当完整接缝。原模板固定正平盘及新相位标记的条件另列。
+
+- [R166：同一.4实际有限环的PSD框曲率界](results/R166-macro04-actual-curvature-psd-frame.md)：保rr协变误差严格零，对已返Cartan/曲率包用精确有理PSD证明所有实际主曲率<3.349469；不重算场，圆参考框范围明确，metric/真实深框/整面及精化仍欠。
