@@ -105,6 +105,8 @@ B[能量文§5](results/R940B-energy-preserving-evolution-of-the-actual-closed-p
 
 [同7df5全弦加载](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)：H51六件用同g的真实H50整形作可选投影，不叠接受数；两面核心平移、平环χ过渡给δg初导0与真实种体积变化，flat二阶Gauss又排固定χ首速度，所以首XYZ不锁。九载荷直至真实终弦，独两极三射/全谱/坏峰邻点与每段三中时及全段有限Gram同求。所有几何load通过保存的全结S5物理钟成C²轨迹，四奇异标相对速度有理非零检查另给δE方向；全域g、reach、时空加密继续。
 
+[全部刚体配准的旋转胞下界](results/R938-registered-material-amplitude-from-rotation-cells-with-independent-active-labels.md)：固定旋转后最小包球等于最大加权方差，≤4个接触标足够；正确顺序min旋转max权，四RP³图及两手性全覆。每胞可用不同至多四标，27个有理Bernstein系数正即授有限材料下界；任0≤s<真实有限最小值均存在有限dyadic证，预算不足明记未定。两端全XYZ同时动时，删除非负增量方差得到逐胞仿射有限步下包，不固定旧端弦。初末真点误差分别扣e0+e1；有限上界不能作全曲面上界，未标像差另求。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
