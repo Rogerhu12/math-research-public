@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：756b8b6e68a88fff9fc35bcb54ff85d9379902a7**（2026-12-01 02:48:42 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:44:22至44673e89，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0244.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：556aa2f54b4a10c8a2b410608d2a242368d543a4**（2026-12-01 02:50:54 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:44:22至44673e89，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0244.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近02:44:22已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -30,11 +30,11 @@ R1631/34同L给原V或V_n的类群/Selmer下界，后者n=kp不冒代原V；R163
 
 ### O1：原全母、全部偏置与整Hecke
 
+[R1657](results/R1657-original-weak-kernel-rational-reader-height-and-horizontal-reconstruction.md)对原弱核全部留数测试的任意有理代表R=N/D（D(0)≠0，d=maxdeg），即使两未读低槽任意，仍强制24d+82≥k。真实Gauss第二解的∞项t^(p−1)dt阻止有理原函数，Sym²/⁴各只有一条K^p水平线；两次可逆观测重构与SS三阶极排除低高度。N(0)=0、L=0、常数L、p次自由及导数零分支均付。尚须原物理来源实际提供满足全弱测试的低次代表；不宣P2/P3或whole已满足它。
+
 [R1655](results/R1655-original-weak-Bol-boundary-and-ordinary-poles-of-the-affine-density.md)把原Bol₂及完整T_p/p扩至三尖极界<p的真弱格，唯一无穷Cartier槽和附加B=1皆保。原P2泛函在弱核取固定单位−135P₀/1792，不能整体经弱算子下传；P3只给低格，补偿式(6)必须保留。指定密度的普通极总阶t满足6t+13−5(a−degM)≥k，来自形式Sym⁴的五阶算子及真实前缀，非对所有同泛函代表自动唯一。未付原whole/弱测试箭头，未宣P2/P3矛盾。
 
-[R1653](results/R1653-original-reverse-divided-Hecke-and-marked-Igusa-Cartier-square.md)以同级整Bol₂提升计算完整反向Bockstein，内点/1/∞全部保留，得反臂Smith=(1,p,…,p)，故pT_p⁻¹在两格整。其平方经原全节点同构严格为4Q_H²，双σ及ε^(p+1)回程全付。原整个2k块斜率恰1−1/(2d₀)重2d₀、其余1；d₀是原Q_H²零处唯一Jordan长度，d₀=1恰母Gram非零。指定P3等价原D(r)被该平方杀，P2和母Gram零支均独立保留。
-
-[R1650](results/R1650-original-integral-divided-Hecke-isomorphism-and-Hermite-inverse.md)证明原整个权p+3块的T_p/p为两个秩k整格间的同构，原母是D=P一列。全部D的靶修正唯一潜在Cartier槽由全残数定理消去；同一Wronskian另给明确原函数。实际输出S(D)=rem_A(gw_D(B^p)/B)，全Hermite逆(5)保内根双数据与B=1值；对原全偏置恰S⁻¹D(r)=−9𝓛N_r。P2仍为完整(7)，同构不推出指定失配，也不除母Gram。
+R1650/53原整个权p+3两秩k整格：前臂T_p/p是同构，保全Hermite逆及同源S⁻¹D(r)=−9𝓛N_r；反臂Smith=(1,p,…,p)，pT_p⁻¹整。原全节点平方严格共轭4Q_H²，双σ及尖回程全付。斜率1−1/(2d₀)重2d₀、其余1；d₀是Q_H²零Jordan长度，d₀=1恰母Gram非零。原P3的指定D(r)和完整P2独立保留，不由块同构或母Gram假单位推矛盾。
 
 R1646/48原整Witt两ghost、CM全−p³递推、全部p倍槽和物理Hodge商K_p/P沿前态保留。P2的同一除p伴随全域精确项逐点消去后只回原全偏置；原ν读取每个惰性cℓ，某cℓ非零不代指定失配。
 
@@ -56,4 +56,4 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1沿R1650/53原整逆和4Q_H²继续消费真实r₀/P2；R1655真弱扩张已付，须补原问题到这些测试的箭头，核上的原非零carry不自动矛盾。global沿已付R1651同CM Bockstein的全SS/actual短cusp行，继续真正E_M限制非零。O2沿R1656原单素导数、R1652/54同B有限层及实际范数字符继续高层和单β_F零；各B全零/混合/相消与高阶整除支均保。最近实际pull为Actions02:44:22，两README空差异；下一次实际pull不晚于03:44:22。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
+O1沿R1650/53原整逆和4Q_H²继续消费真实r₀/P2；R1655真弱扩张及R1657全部代表高度界已付，须补原问题到这些测试的低次箭头，核上的原非零carry不自动矛盾。global沿已付R1651同CM Bockstein的全SS/actual短cusp行，继续真正E_M限制非零。O2沿R1656原单素导数、R1652/54同B有限层及实际范数字符继续高层和单β_F零；各B全零/混合/相消与高阶整除支均保。最近实际pull为Actions02:44:22，两README空差异；下一次实际pull不晚于03:44:22。原生恢复即核未推763a73cf。持续工作，不等阶段回复。

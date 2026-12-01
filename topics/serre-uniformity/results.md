@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全弱测试任意有理代表的统一高度界**：[R1657](results/R1657-original-weak-kernel-rational-reader-height-and-horizontal-reconstruction.md)对原弱核全部留数测试的任意有理代表R=N/D（D(0)≠0，d=maxdeg），即使两未读低槽任意，仍强制24d+82≥k。真实Gauss第二解的∞项t^(p−1)dt阻止有理原函数，Sym²/⁴各只有一条K^p水平线；两次可逆观测重构与SS三阶极排除低高度。N(0)=0、L=0、常数L、p次自由及导数零分支均付。尚须原物理来源实际提供满足全弱测试的低次代表；不宣P2/P3或whole已满足它。
+
 - **原单素Robert导数、跨位置平方与指定严格差类表示**：[R1656](results/R1656-original-single-prime-Robert-derivative-and-Mordell-square-reciprocity.md)在原s4秩一支、每个实际ℓ∈B上，以同一满pfℓ Robert轨的真范数一构造有理导数Kℓ；本位有限恰原Mordell余点可被p除，未省略v_p(ℓ+1)。规范ζ=e(JX,X)后所有非零p向量为bℓ²乘同一第二各向同性线，实际有限首量亦有同一平方尺度；完整交叉式(5)/(8)保相位和正号。原η−z严格分解为(9)的非零指标显式导数和零指标单素残类，双素导数生成对应真实根式类群商。全零、混合及高层分支均保，未据此排原候选。
 
 - **原弱Bol的尖槽、真实核偏置与普通极下界**：[R1655](results/R1655-original-weak-Bol-boundary-and-ordinary-poles-of-the-affine-density.md)把原Bol₂及完整T_p/p扩至三尖极界<p的真弱格，唯一无穷Cartier槽和附加B=1皆保。原P2泛函在弱核取固定单位−135P₀/1792，不能整体经弱算子下传；P3只给低格，补偿式(6)必须保留。指定密度的普通极总阶t满足6t+13−5(a−degM)≥k，来自形式Sym⁴的五阶算子及真实前缀，非对所有同泛函代表自动唯一。未付原whole/弱测试箭头，未宣P2/P3矛盾。
