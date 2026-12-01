@@ -522,3 +522,5 @@
 - [A physical four-column trial on 257 positive subcells and its normalized low head](results/R304-257-physical-subcells-and-the-supported-low-head.md)：257真实正格四伴改动，原37全L raw<.707142、各mean<.541908；并原全部root/terminal/pilot及R303，归一96头偏差<.824575，逆<5.701。
 
 - [A physical four-column trial on 321 positive subcells and its normalized low head](results/R305-321-physical-subcells-and-the-supported-low-head.md)：321真实正格四伴改动，原37全L raw<.705513、各mean<.540666；并原全部root/terminal/pilot及R303，归一96头偏差<.823148，逆<5.655。
+
+- [用原普通数论坐标筛接2548全无限真物理源](results/R306-infinite-adjacent-source-on-exactly-sieved-ordinary-directions.md)：原投影顺序下按真实二次无理率逐dyadic模4筛10560个候选；原7轴外另留0/64/256/631个普通轴后，2548全部∞本地、两次J及独立均值右费降至4.193/.267/.113/.079，保留完整有限反向反馈。
