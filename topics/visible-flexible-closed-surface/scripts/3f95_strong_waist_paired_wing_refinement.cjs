@@ -9,9 +9,10 @@ function embedded(from,oldNr,oldMu,nr,mu,td=2){
 }
 function equalities(grid,weights){
  const n=grid.b[0].length/6,N=weights.length,R=[];
+ const marks=grid.label.map(i=>Float64Array.from(P.getB(grid,i).subarray(0,n)));
  for(const t of [0,grid.time.length-1])for(let j=0;j<3;j++){
  const r=new Float64Array(N),tw=grid.time[t];
- for(let f=0;f<n;f++){const alt=grid.label.reduce((a,i,k)=>a+(k%2?-1:1)*grid.b[i][f]/4,0);
+ for(let f=0;f<n;f++){const alt=marks.reduce((a,row,k)=>a+(k%2?-1:1)*row[f]/4,0);
  for(let h=0;h<tw.length;h++)r[3*(h*n+f)+j]=alt*tw[h];}
  const v=Float64Array.from(r,(x,i)=>weights[i]*x);
  for(const q of R){const d=P.vdot(r,q.primal);
