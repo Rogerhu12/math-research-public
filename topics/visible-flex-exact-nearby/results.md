@@ -574,3 +574,5 @@
 - [连续二阶物理校正及全负外域的真弱背景差](results/R329-continuous-physical-second-correction-and-complete-weak-background-error.md)：在全3070格把校正中的Q_r改成完整真Codazzi向量场，2547真seam与额外腰端差均严格零；新增普通背景差weak≤.348291416M，原有限高低残差分付，完整未压缩model腰坐标<.335276。
 
 - [Signed low physical observation through the genuine densities and the eliminated return](results/R330-signed-low-physical-reception-and-the-eliminated-coordinate-and-free-action.md)：真双密度带符号低96行<.005390017，原全高经同一物理低头消元后，坐标+自由端距恒等<.715430346；保原首6/7轴全列及反向约束时<.398612664。全体源及双向有限方程保持。
+
+- [Genuine low physical read of both free waves after the actual density and mean rank](results/R334-genuine-low-observation-of-both-free-physical-waves.md)：两真自由波端点低1:96原全高<.142213850，保首6轴<.031217202，真实P0秩/两反射和自然无限尾齐。R330同96头消元后真坐标+free原全距恒等<.659852990，6/7轴补<.396644579。

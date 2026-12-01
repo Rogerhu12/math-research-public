@@ -409,3 +409,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 18:32:50 UTC，Astra-exact-fa7bea82-20261201：4267B源码，完整471B stdout SHA256 96038dfd0d36ab0f02962e9373b3c417fbec4cc79ecb51f56e32a349d7cff31a，keep两种weak/ordinary单位。 18:31远端私库main 583d5466b6c5fdbfce7e30bccf726cd838d5a169，README仍原blob ed9da425aff9f33396e31bb43abfdf086c20f3f7，QUEUE仍本会话进行中；host暂不可用，18:25 CLI pull终态待核，继续退避恢复，未把API读冒actual pull。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
 
 - 2026-12-01 18:55:24 UTC，Astra-exact-fa7bea82-20261201：R330同一双密度signed低读和全Schur两完整收据626B df6b3de58eac902ca177864ef947c8eef4f679165098c4692fec0c11e9834c8f、6958B e940d382e685a0b83faf51ac7bfe7606069d801a56cd99d3c95b2abca293fb7a。无旧科学重跑。 18:45–18:46已恢复两库实际pull，公共774cd645fb21b91aac20cff4285c4b4d960cf4ed/私库7b4f8f9dd402c0f67b4c7fa8f8f21fab96c4a7cb的README差为空，QUEUE本会话；18:25中断未冒作成功。
+
+- 2026-12-01 18:56:03 UTC，Astra-exact-fa7bea82-20261201：R334真双波低观察及同态接收两完整收据315B ddbe7eb82e075dc2dea6c2c36b535dfa000e21be9b444661e8352fae6295115e、235B 8997abb110b3aea34eed59916a853a2fedcc0023d87670b02d35f9d2f7055709。原R326仅取系数定义，未运行其旧目标。
