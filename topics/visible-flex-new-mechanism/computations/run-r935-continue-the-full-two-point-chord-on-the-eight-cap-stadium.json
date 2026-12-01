@@ -1,0 +1,249 @@
+{
+  "identity": "R935-H51-co-moving-two-label-chord-continuation-on-the-fixed-eight-cap-sphere",
+  "geometry_version": "stadium-material-v1, R=251/250, minor=9/10, outer=64/125, base side a=delta(t-2t^3+t^4), z=H(1-2S7), both real cap coordinates",
+  "training": [
+    [
+      18,
+      36,
+      0.353
+    ],
+    [
+      22,
+      43,
+      0.586
+    ]
+  ],
+  "validation": [
+    40,
+    77,
+    0.418
+  ],
+  "seconds": 2900,
+  "reserve": 180,
+  "physical_time": [
+    -1,
+    0,
+    -2,
+    1,
+    2
+  ],
+  "physical_centers": [
+    [
+      0.78,
+      0.92,
+      8
+    ],
+    [
+      1.49,
+      1.15,
+      10
+    ],
+    [
+      2.05,
+      1.27,
+      10
+    ]
+  ],
+  "physical_heights": [
+    -0.43,
+    0.43
+  ],
+  "physical_trust": 0.12,
+  "tangent_labels": 140,
+  "terrain": "eight broad hills",
+  "target": "7df575f19467a53a013b3ebb33e4c1878f09f692de66f39eb1023727b0bd39c2",
+  "parent_run": 46557143296,
+  "parent_artifact": 15445215183,
+  "parent_sha256": "7288356ca2ee55079cbe4e47776d0dc1e765a37670a51fb3d15b09a5e02dce20",
+  "sphere_maps": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0.65,
+      0,
+      0
+    ],
+    [
+      1.5,
+      0,
+      0
+    ],
+    [
+      2.3,
+      0,
+      0
+    ],
+    [
+      3.8,
+      0,
+      0
+    ],
+    [
+      5.5,
+      0,
+      0
+    ],
+    [
+      2.3,
+      0.4,
+      -0.25
+    ],
+    [
+      2.3,
+      -0.4,
+      0.25
+    ],
+    [
+      3.8,
+      0.35,
+      0.6
+    ],
+    [
+      1.5,
+      -0.5,
+      -0.45
+    ]
+  ],
+  "material_descriptor": {
+    "additional_lower_relief": "(−21/25,0), radius 9/50, same radial profile; transported with each original material point",
+    "angular_material": "initial marked immersion; original entire stadium charts at 34fb646dde8b215205aac8b33610ac304d170418",
+    "broad_graphs": "both faces above four supports centered at (±23/50,±13/25), radius 11/25, c=5/3, d=1/32, signed outward heights from the shared quintic integral",
+    "fixed_tensor": "g_ij=∂i X0 · ∂j X0 on the entire C2 closed sphere, actual transverse Cartesian coordinates at both poles",
+    "lower_centres": "old four distinct Hölder profiles at (−1±9/50,±13/100), radius 9/100, three heights 1e-9 and fourth 2e-9",
+    "rim": "δ=1/250; R_c=251/250; ellipse minor=9/10; h=1/500; ρ=64/125; original parallel meridian and face labels",
+    "version": "H50-20261201-closed-eight-cap-stadium-v1"
+  },
+  "parent_head": "5a5d7c8e03b90202054a0ffed13b522aa7b2693d",
+  "parent_accepted": 38,
+  "loads": [
+    0.016,
+    0.045,
+    0.1,
+    0.19,
+    0.32,
+    0.49,
+    0.69,
+    0.84,
+    1
+  ],
+  "projection_levels": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "extra_supports": [
+    [
+      -1.05,
+      -0.85,
+      0.49,
+      0.71
+    ],
+    [
+      -1.05,
+      0.85,
+      0.49,
+      0.71
+    ],
+    [
+      1.05,
+      -0.85,
+      0.49,
+      0.71
+    ],
+    [
+      1.05,
+      0.85,
+      0.49,
+      0.71
+    ],
+    [
+      -1.05,
+      -0.85,
+      -0.49,
+      0.71
+    ],
+    [
+      -1.05,
+      0.85,
+      -0.49,
+      0.71
+    ],
+    [
+      1.05,
+      -0.85,
+      -0.49,
+      0.71
+    ],
+    [
+      1.05,
+      0.85,
+      -0.49,
+      0.71
+    ],
+    [
+      0,
+      0,
+      0.47,
+      0.8
+    ],
+    [
+      0,
+      0,
+      -0.47,
+      0.8
+    ],
+    [
+      1.46,
+      0,
+      0,
+      0.76
+    ],
+    [
+      -1.46,
+      0,
+      0,
+      0.76
+    ],
+    [
+      0,
+      1.42,
+      0,
+      0.76
+    ],
+    [
+      0,
+      -1.42,
+      0,
+      0.76
+    ]
+  ],
+  "iterations_per_load": 6,
+  "active": 6,
+  "correction_l2": 2.8,
+  "correction_max": 0.62,
+  "ridges": [
+    0.0003,
+    0.008,
+    0.12
+  ],
+  "lengths": [
+    1,
+    0.45,
+    0.16,
+    0.055,
+    0.012
+  ],
+  "projection_ridge": 0.004,
+  "flat_weight": 0.018,
+  "flat_merit": 0.3,
+  "validation_inside": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "gram_time_parts": 8
+}

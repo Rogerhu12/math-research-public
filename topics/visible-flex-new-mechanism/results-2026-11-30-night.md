@@ -141,3 +141,5 @@
 - [能量文§5全位置正尺度](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：ε确保全时定义和原初形，改后曲率/球/幅仍在实际位置重测。
 
 - [八曲率丘与两个自由材料见证](results/R935-eight-intrinsic-curvature-caps-and-two-free-material-witnesses-on-a-closed-stadium.md)：独立新初g与全初厚度，实际穿丘点值/四标随动；同g全时求形另做。
+
+- [八丘固定g的全材料弦加载](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)：全域首δg零的真实种、flat二阶相容限制、完整XYZ/物理C²钟，终幅与共同g仍须同体求。

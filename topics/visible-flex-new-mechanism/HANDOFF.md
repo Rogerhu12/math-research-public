@@ -25,15 +25,13 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H47六源mapc0af7f4a直接全部真66与保存径表，每材角三向端闭合射线积分为同一C²位置；全三Gram/双球/原径路续。原冻结BPoly端三阶及所有Fourier alias有向读，真实接口二jet差另列，不据有限系数冒R911或1e−6排除。
 
-## R935 stadium：真实旧态、两点终弦排除与新输入
+## R935 stadium：旧两标排除、新八丘真38与完整加载
 
-stadium旧真态/费沿[已登记子问题](open-r935-r940-registered-subproblems-20261201.md)。427e/四丘6c85分别固定g；母厚度/幅已证，完整同g未成。
+旧427e/四丘6c85真态/费沿[已登记子问题](open-r935-r940-registered-subproblems-20261201.md)。[单面正K门](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)以R<3.672/μ<.11·2π排这两g指定终弦>4.129的任精确C²XYZ，不需reach；未量化1e−6。固定母双硬盘另有定性间隙。H49未实际请求。
 
-H48 run46553305367各70单位/27442699341及50885461812ns，独η59.082285；新丘旧南极法线写错，负球不能反驳母reach。完整固定母+双硬盘非零旋转的精确g及误差趋零已定性排，无1e−6数。
+[H50真38](computations/r935-h50-eight-curvature-caps-thirty-eight-spatial-steps-20261201.md)run46557143296/档15445215183/498调用/680105605236ns，新g7df575f1…固定。独η58.77→49.56，但κτ4.08→478.57/球−.227725，未成。初八丘母reach>.509/D<5.06，两标材比>.30652；新坏曲率在β2.758318/u3.682159/p5.973588。旧H48错南极pair的真法(-.028634,0,-.999590)两球正，详note，不混新失败。
 
-[单面正K门](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)：任上缘A有d_g(Q,A)<3.672，上面μ/(2π)<.11，故任精确C²同g浸入|P−Q|≤R/(1−μ/2π)，与指定半转>4.129矛盾。此排427e、6c85两旧g的指定两标动作，含任意XYZ，不需reach；不授1e−6近g排除。H49未实际请求。H50七件map729ed25e，独立新g7df575f1…上下各四丘(±.46,±.52)，初reach>.509/D<5.06，完整同g仍求。真实图点±(wβ,H+f(wβ))，只钳两值，原下凸/四标全随Ψ运输；首奇异标距只保一个标量，完整初一阶XYZ仍自由。10种真实开场/全3Gram/双球/真实极法及独立留出；旧H48只读一原坏pair，不作新g父。
-
-全材料短族与任意ε的上Gram平滑族保原证明，允许塌缩不授下Gram/嵌入；一般改终弦或改g继续求。
+[H51全弦加载](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)六件map32f7580c从真实H50投影方向/新双平环种接九载荷至终。种全δg首导零、精确误差d² dχ⊗dχ/4、体积增d∫χ；首速度flat Hess det非零不相容，允许全XYZ改初速度，不能缩载荷冒解。两极全谱/外法、坏峰15邻点、全段Gram与三中时同读。物理S5钟全结两阶flat并真入口回放；四奇异标相对速度非零只授小正时δE，完整同g/reach仍求。
 
 ## R940B：固定B11真初g的两支各新增1
 
