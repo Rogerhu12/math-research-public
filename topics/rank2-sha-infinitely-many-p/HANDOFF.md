@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-执行端20:51中断；最新真实pull尝试22:40:06私库、22:44:27公库均无环境无回执。四README按API明确提交复核：公de33ee91152ad50fb63fbc6c809f5e8ab5b4221f、私5892f4339fd93085ffc3055f8bfbda2f861dadb9，均未变；QUEUE保持。API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧publish进程，rebase/push防重复282。21:33:58全账户未完37，22:14仅两run仍24，禁新CI。旧执行/失败记录逐字归档。
+执行端20:51中断；最新真实pull尝试22:40:06私库、22:44:27公库均无环境无回执。四README按API明确提交复核：公de33ee91152ad50fb63fbc6c809f5e8ab5b4221f、私5892f4339fd93085ffc3055f8bfbda2f861dadb9，均未变；QUEUE保持。API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧publish进程，rebase/push防重复282。22:58:45公开15个active runs逐job实读未完38，账户总数至少38，禁新CI；21:33全账户37旧回执保档。旧执行/失败记录逐字归档。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-specified-original-divisible-direction-small-plane-exact-divisions-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-exact-old-inert-local-gate-for-regular-division-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[指定原Div方向的小plane与精确division](results/R1082-a-specified-original-divisible-direction-splits-on-one-small-plane-and-its-divisions-survive-exactly.md)：target x的真实even grade单轴给U=C Kχ split ξ，whole relative WC核被p灭，因此所有原p^n-divisions在同U精确survive。避开k[y_C]可得非零usual norm zβ_x；尚未得β_x的inverse-z norm。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[regular divided donor的原t₀精确门](results/R1082-the-exact-original-inert-place-gate-for-a-divided-elliptic-donor-from-an-actual-regular-circle.md)：nonpoint true rank-one regular J上，任意原p-division限制能以usual finite代表清全部原t₀ branches，iff整个primitive T(t₀)=0。证明用实际point norm分解、compact除p和Nakayama；不由底部strict偷推出全array0，也未声称此J存在。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
