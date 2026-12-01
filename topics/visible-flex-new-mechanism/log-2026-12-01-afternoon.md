@@ -563,3 +563,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根全文核41b02 note、实际job142756520226的原initial/23retained终态/整像有向证/两网SIGNED_MEAN_CURVATURE_ENDPOINTS/FINAL及正式上传。run46679476643/head53f007acb5e602f6228f900598285deb7f83fe8a，官15509296605/685340B/SHAf64af7c57bd06b8e82e1218f050db55f6a6a60304ffd5a3648421fe0154751cd，真新23/114/27、1959964826317ns与完整q9b8e8e7eec7a2fb7eb51f1d0b2265459955d130069a59105d011c56ece336557。
 
 同新物理网initialη1.082484→1.031128、κ1.784820→1.769050、球1.912309→1.863201；λmin.3146596，真峰时间1/.2698327/.7979531。真材10611878701558575/2^55仍过.3D；凸深770982718943811/2^53小于443/5000，混支持/周径也未给正整像下界。两求积末面积.56148477/.55496685对初.66201933/.65089845，同向约15%短缺可作物理方向；有号H差−.541116/−.0111594差异大，不冒连续积分。接真实23和原完整自由XYZ，面链降低旧方向锥网松且空间面积纠正同时真复测。
+
+
+## 2026-12-01 — 整条null profile消元及孤立闭纬极的精确障碍
+
+<!-- reviewed-publication-key: r940b-one-layer-null-profile-elimination-and-the-closed-level-obstruction -->
+
+根完整读43aac4新增§6，确认ea61原§1–5逐字prefix保存。自层regular向量(−iL+iLbar/2)dρ/ρ与E·E=0、E·Ebar=1给真(10)；Hilbert最小二乘ā=i U*CE/(U*U)且残量(I−Π_U)CE，整带实profile列V推广与deficient-rank正交投影无假唯一系数。M=C*(I−Π_V)C的单位null最小化等于实球最大nᵀAn−2v·n，phase由恢复幅抵消；旧层相互方程变化，不宣单步全残量单调。
+
+孤立活动极的完整正则level是圆；simple方程令dX(T)垂直ReE/ImE，只能沿固定实线且浸入非零，与闭圆坐标极值矛盾。C²标量2→1的Sard+连续性延伸到所有level；常ρ仅平移。其他pole在该level上皆常时同理，但横截pole有复regular切向，故不排除多极构造，也没有1e−6数值隙。下一真实B1父0b0d源才使用此构造，不改变已运行0973。

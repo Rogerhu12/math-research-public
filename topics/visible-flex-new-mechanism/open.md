@@ -92,6 +92,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 cubic又真23](notes/2026-12-01-r938-twenty-three-changes-after-the-cubic-endpoint-support-and-curvature-return.md)：15509296605/23/114/27、1959964826317ns/q9b8e8e7e…；η1.031128/κτ1.769050/球1.863201，严材仍≥.3D；凸深.085596<初上.0886、像下0。两网面积.561485/.554967对初.662019/.650898均短约15%；接真XYZ与整向有向面链，补物理面积。
 
+- [R940B可积分极§6](results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md)：C_j剔本层后E·T=E·C+iā dρ/(2ρ)；同整纬/带上先投去实profile列，再3×3Hermitian球面世俗求整null线与幅。单活动极精确等距会使闭正则纬切向全在一条实线，故必零；横截多极不受此排除，完整互馈仍须实解。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
