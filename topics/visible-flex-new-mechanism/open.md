@@ -107,6 +107,8 @@ B[能量文§5](results/R940B-energy-preserving-evolution-of-the-actual-closed-p
 
 [全部刚体配准的旋转胞下界](results/R938-registered-material-amplitude-from-rotation-cells-with-independent-active-labels.md)：固定旋转后最小包球等于最大加权方差，≤4个接触标足够；正确顺序min旋转max权，四RP³图及两手性全覆。每胞可用不同至多四标，27个有理Bernstein系数正即授有限材料下界；任0≤s<真实有限最小值均存在有限dyadic证，预算不足明记未定。两端全XYZ同时动时，删除非负增量方差得到逐胞仿射有限步下包，不固定旧端弦。初末真点误差分别扣e0+e1；有限上界不能作全曲面上界，未标像差另求。
 
+H51首次run46559856947/job142344236957于02:17:22因几何Path类遮蔽pathlib.Path在argparse退出；0新科学、无官档、H50真38完整保留。仅将该类及一次构造改LoadedPath（mapfb4d8a74），配置revision触发原同g/同九载荷真实计算；不把程序失败当数学排除。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
