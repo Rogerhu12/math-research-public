@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原第一角Dwork全消、六角返回与真实乘法提升**：[R1803](results/R1803-original-first-angle-Dwork-cancellation-sixfold-return-and-exact-multiplication-lift.md)第一奇角的A与δB完整合并后只余原整Dwork对数高前缀；经同一二同源返回R1795的F₆并保Lucas两个截断端。真实[−p]的Ξ_C在全部有限点（含分歧点）正则，全无穷主部给唯一J/K短表；六挠参考锁κ_p，非例外只需模p²的短Cartier窗。实际c的原τ与同一算术位均保，t系数为1不等于两个自由参数。旧RC.6/半点单位为同一约束，不重复当新global源；没有证明四指定点全p非零。
+
 - **新五p原奇根分类与十个实际输入**：R1797新五p原曲线分类DONE：179/191/227有原曲线非低阶奇3/5根（阶10/96/38），不能猜额外根全在扭支或原支仅低挠。131仅0±1、167额外扭根。四原c全非零，十个新的实际惰(p,d)同指标完幂组合被排；仅有限结论，第一角未计算。[运行与hash](notes/2026-12-01-r1797-signed-real-locus-outcome.md)，不重跑。
 
 - **原好Hecke完整首位的SS节点插值与whole校准**：[R1802](results/R1802-original-marked-Hecke-first-digits-from-companion-primitives-and-supersingular-interpolation.md)在同一规范pure提升上，整权2p的显式全纯原函数给全部好Hecke矩阵的真实首数字：先合完整对应再整除p，减同一CM端值后于全SS节点插值，保原标记/两臂/外系数。十二真尖积分与直接原函数读取给同一唯一解；模p导数盲常数由exact微分的Cartier零性消去。包含CM的全格只有一个even单位，须在真实whole整权和之后才抵；从而两Γ首位修正O_y可直接计算，正p补在可提升分支回到原fixed-P周期。仍保全部G★、临界/两同号upper与非主I实际lift，未证指定Ny非零。

@@ -8,4 +8,6 @@
 - 课题README blob：`6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7`。
 - 题tree：`f74ebd3fd40ae046bbe0620a19a6fc65029b8d9c`；13341 blobs、114241886字节；没有达到100000字节的Markdown。
 
-22.04备用 run46759868994/job143045314061 尚未消费成功日志，22:42日志接口临时404；后到仍读其真实差异。成功时间只据上述主任务实际回执。原生exec在22:40再次不可用，研究与小文本推送继续。
+22.04备用 [run46759868994](https://github.com/Rogerhu12/math-research-public/actions/runs/46759868994)/job143045314061 于 **22:44:08 UTC** 实际pull成功，HEAD `b8d7cea21337d8090d76f0507a57492db62324ff`；完整日志已读，相对同基线两README空差异、两个blob不变。题tree `37c2928379c92f11e562eb2e04bda4faf0f6990f`，13344 blobs/114274251字节，无超限Markdown。此前22:42日志404仅为尚未产生可读日志，没有记成同步失败；下一实际截止更新为23:44:08。
+
+原生exec在22:40再次不可用，研究与小文本推送继续。两次均为公开Actions只读部分clone及真实pull，没有把接口树比较记为实际pull。
