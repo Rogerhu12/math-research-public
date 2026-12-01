@@ -1,9 +1,9 @@
 {
   "schema": "run163-root-only-original-first-launch-request-v1",
-  "status": "INACTIVE_MAIN_SOURCE",
-  "authorize": "DO_NOT_START",
+  "status": "ACTIVE_ROOT_LAUNCH_COPY",
+  "authorize": "START_THE_COMPLETE_ORIGINAL_RUN163",
   "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
-  "admin_source_commit": "",
+  "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
   "admin_control_ref": "visible-larger-run163-control",
   "packet_manifest": {
     "path": ".github/administrative/visible-larger-run163/run163-packet-manifest.json",
