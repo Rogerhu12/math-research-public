@@ -90,7 +90,7 @@ root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow spar
 
 <!--run158-original-report-read--> Run158实际原audit 46603395507已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run158-original-reports-46603395507/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。
 
-<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 2aa45aff85b81074ab486fe627026d31ef71cd33
+<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 684e16063d6d7003f9288eada9a28631097a0f03
 
 - **R1257。** 真临界双翼全2jet与独立非共轴CK输入已证；两固定g未互焊，第二临界和全闭几何继续。
 
