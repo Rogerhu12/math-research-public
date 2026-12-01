@@ -99,3 +99,5 @@
 已证明：原q圈真实r<e/2不增的满导子迭代已证：先以无1/p的整消去式计至少e−r条混合阶≤r+1，再用各stage真二阶lift/commutator、p处filtered下降和Howard逐符号switch，选even阶≤旧r。若d=dim Sel_p(E137/Q)，d−1个实际aux初始段各有degree p原完整Heegner域；其本原socle类与一固定Q点合成整个正usual Selmer的基，WC像生成全Sha[p]，末支范数核whole Sha=0。d≤2、原无穷p有限性仍未证。 [完整证明](../results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)。
 
 已证明：原固定E137的两实际有理点由四个根差平方恒等式核定，其full二下降像(−1,2)、(−1,1)在四2挠像外独立；137≡1 mod8的Monsky 2×2矩阵全零，整个usual Sel2四维均由真点填满。因此exact rank2、whole Sha[2∞]=0，所列两点在自由MW中odd index。该有限素数结论不代无穷奇p主目标。 [完整证明](../results/R1082-exact-rational-rank-and-the-entire-two-primary-sha-of-the-original-curve.md)。
+
+已证明：同p原q_i圈若距半阶j_i=e/2−1−r_i在1到p^η，可用Weil完整加性和构造O(j_i)项真整群环乘子，任意指定socle标量；二次Gauss付精确p高度。任≤p^τ条且τ+2η<1/67时其WC像在原Sha[p]真线性无关：小整数倍与固定MW盒道去掉有理点、不同q正交，真p除点高度o(1)违Baker–Silverman。j=0只保完整2子集和界。窗口出现频率未证，不能由全q多重性代入。 [完整证明](../results/R1082-a-height-bound-for-independence-in-sha-of-near-midpoint-original-circle-classes.md)。
