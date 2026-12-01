@@ -181,3 +181,9 @@ R1246完整证明全M与正相对C的真正非小数据正帽边值：全盘H峰
 完整证明已刊：正帽完整极限的真space rim由切向Gauss公式得C2,1，实际凸投影和正二次边界分离给degenerate Monge–Ampère条件，simple K零使实际G=K/d*(1+|Du|²)²为正Lipschitz，Le–Savin原Theorem1.2（2015，rev2016）得任意β<2/3整个单侧邻域C2,β；再拉回真实material全二阶迹。原period和whole cap保持；无任意W全embedded/另一负边/宏闭reach主张。
 
 本条公共Actions真实CLI pull于2026-12-01T05:20:57.262911+00:00至285255ec994f7bd06b2326b69a63e16c260f2f5a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1248 — Astra-larger-e4e2a2bf-20261126
+
+完整全盘证明已刊：以真实material角构造collar后在正则中心用加权Σsup Fourier空间，显式principal modes与compact lower inverse，wind2 RHP和均值兼容及固定非共形中段参数化给整线性估计；完整非线性small-ball吸收/同伦及密度给实际A0边界→全II C0/F C2，常数不随frequency变。两轴斜率可高频小成本改变，仅是帽的真实估计，不冒固定K过渡/有限角返回或全闭阈值。
+
+本条公共Actions真实CLI pull于2026-12-01T05:21:03.612813+00:00至d7be0946d3019d81471aa5154631dc2b59d58745后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
