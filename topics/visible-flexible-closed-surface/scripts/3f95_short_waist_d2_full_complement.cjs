@@ -82,10 +82,17 @@ function full(options) {
      return Math.abs(half)*sum;
    };
    for(let i=0;i<n0;i++)lengths.push(lengths[i]+arc(start+i*step,start+(i+1)*step));
-   for(let i=0;i<=N;i++) {
-      const ratio=i===0?0:i===N?1:(i+(options.radialOffset||0))/N;
-      const v=start+(end-start)*ratio,k=Math.min(n0-1,Math.floor(ratio*n0));
-      const len=i===N?lengths[n0]:lengths[k]+arc(start+k*step,v);
+   const selected=options.chartRadii?.[j];
+   const vs=selected ? [start,...selected,end] : Array.from({length:N+1},(_,i)=>{
+     const fraction=i===0?0:i===N?1:(i+(options.radialOffset||0))/N;
+     return start+(end-start)*fraction;
+   });
+   for(let i=0;i<vs.length;i++) {
+      const v=vs[i],ratio=selected ? (v-start)/(end-start) :
+       i===0?0:i===N?1:(i+(options.radialOffset||0))/N;
+      if(ratio < -2e-14 || ratio > 1+2e-14)throw Error('requested radius outside chart');
+      const k=Math.max(0,Math.min(n0-1,Math.floor(ratio*n0)));
+      const len=(selected ? v===end : i===N)?lengths[n0]:lengths[k]+arc(start+k*step,v);
       rows.push({j,S:S+len,v,zz:ring(side,v,plane,flat),sgn,side,plane,flat});
    }
    S+=lengths[n0];
