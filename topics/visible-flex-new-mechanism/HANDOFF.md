@@ -33,7 +33,7 @@ f2ee及旧八丘全部q/费用/未解沿open登记保留；[7df5外带](results/
 
 [H59真连续根](computations/r935-the-true-twofold-ground-isolation-and-whole-quartic-reach-actual-20261201.md) run46580293290/档15454436986/8125883758ns，24严格符号给唯一横截b*的正宽有理区间，且b*−b#严格正。整个参数区间初reach≥.201/D2，79胞40叶0pending；偶m4全逆与完整W2存在因而在此真b*无条件适用。真实短路径g差O(t³)，宏幅及有限精度仍开。
 
-H60八件a2f7a8f1接H57两真12支，整极W2直接九列与双腿角共轭；初改真A，逐候选用其有限D，末有全空间D上包/两手性/更保守半径独读。同a295 g及两独立费用，全部全时g/reach/宏幅仍开。[双腿与整极式](results/R935-two-conjugate-legs-of-a-quartic-bending-and-its-unprojected-polar-correction.md)。
+[H60真双腿](computations/r935-the-unprojected-quartic-correction-and-two-measured-conjugate-continuations-actual-20261201.md) run46580547962/档15455330583/57682873969ns，同a295。未投影W2三网系数残差4–5e−11，原约1.14；两真末再+5/−13，独η.317193/.340786、κτ1.053539/1.089155及负球。初全D上2.559245/2.425830，严格材比.218079/.229320<.3。H61接这两真父，不复跑此前各12。
 
 H62六件26048272独立原生m3：b3/g自己三层校准后冻结，无旧q/费；全极0/6真W2、六档初reach和整个居中三阶体矩首导，双腿全XYZ共同惩罚g/κ/两球/幅，末全D/两手严格另证。新实际返回待续。
 
