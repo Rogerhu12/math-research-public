@@ -48,3 +48,10 @@
 - [R1706](results/R1706-original-Hurwitz-two-digit-carry-and-finite-deep-coordinate.md)对同一物理z(v)的积分给首p²分母以前的整窗；p=6k−1时准确保留F₀=f(t)A(t^p)+t^(5k−1)E(t^p)的异常进位块，E常数由Wilson显式给定。原G_d成为安全权n=(k−1)p+2k的完整多项式系数；在Fp[T,t]/(T^k,t^p−T)中等价两位读取及导数式。与1705合得p|η所需的同一系数零，未证明其恒非零；指定u_d仍待。
 - O2独审实际留数、进位/异常常数和首末Frobenius箭头，root全文终核含有限代数(13)–(15)。不得把分子/分母各一p的异常块当零，也不把整个kp窗称真实积分整。未进行数值扫描或数学程序。
 - R1705已单推968fb60d98e56cb62ef3ef500ddc242e2878b75f。两系数条件仅缩小原门；继续实际整局部形变及指定总行非零，O0–O6全OPEN。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1707 CM中心值与增长窗
+
+- [R1707](results/R1707-original-CM-central-value-squarefree-twist-lower-bound-and-Prym-saturation-window.md)同一β_F≠0在中心L≠0时经完整CM秩零BSD和交替Sha配对给p²|#Sha，全Tamagawa乘积保留。固定5/7的统一挠界、真实极小实周期及BH本原扭估计给D≳p^(16/7−δ)，另有有效Dlog(2D)≳p²。与1704奇切触预算合并，在r²hat h(G)/p²≤(16/7−δ)logp的增长窗，原同扭四方向pⁿ像为(Z/pⁿ)⁴，或同一L中心为零。负根数、全中心零及窗外均保，四方向不冒充β_F。
+- O1独审、root全文与BF/BH原定理及Addendum终核。极小全实周期≥c_d/√D，全局有限Sha的实际p²整除给大小下界；有效估计来自正根数Mellin，增强3/8来自固定f任意本原χ，允许共导子。δ/2留裕量，普通p奇切触在同一1704预算内合法消费。
+- R1706已单推7e24b9dbd5f26c1384ab5ea798402847922b95a4。H/open全文前态归档保全部旧式和pins；中心零支继续换输入，O0–O6全OPEN。无数学程序。

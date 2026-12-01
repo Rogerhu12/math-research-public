@@ -4,13 +4,13 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：b6be78a53b7491af61ec1f6fcc2412112c103df8**（2026-12-01 07:14:51 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：23dfc12487ac40449e2eab8f2a0935ddb6e9204b**（2026-12-01 07:18:18 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 07:07:10至3e148efe80c1f434fca414f856db734b04f44f73，两README相对7dc55aed0bb2ba71c2b78b3078d842edcd895fbf空差异，完整实际日志已读；run46595772251/job142464378596，[回执](notes/2026-12-01-actions-rule-pull-receipt-0707.md)。13054 blobs/110429040B/无超限MD；距前次42分09秒。下一次真实pull≤08:07:10（计划07:45）。
 
 执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，06:57:44重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-hurwitz-vanishing.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-common-flex-height.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-CM-central-value.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-CM-central-value.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -32,9 +32,11 @@ R1678/73 的完整τ(DT̃)/p−B★+A★Z先全P后限I，三CM/SS/fine尖、12d
 
 ### O0：两个原Möbius点、独立指标与固定Mordell群
 
-[R1704](results/R1704-original-common-flex-height-and-effective-denominator-and-tangency-budgets.md)原t_S=X(T_S)³恰在C₃陪集三尖各有六阶极；显式(x−x(C₃))⁶消极使h(t_S)=9h(x(Q−B))+O_d(1)，经真十二同源得各hat h(T_S)=r²hat h(G_d)/4+O_d(1)，四条线等长正交。若同扭点格p饱和失败，Q₈迫四点皆真p除。无剩余p挠的原分母集合B满足pΣ_Bm_i logi≤r²hat h(G)/p²+O_d(1)；其它真奇切触或无挠位的完整重数满足Σ_Js_q logq+e_p logp同上界。两预算不相加，r=p时B全空；普通p偶深不偷消费，未预设任一左边足大。
+[R1707](results/R1707-original-CM-central-value-squarefree-twist-lower-bound-and-Prym-saturation-window.md)同一β_F≠0在中心L≠0时经完整CM秩零BSD和交替Sha配对给p²|#Sha，全Tamagawa乘积保留。固定5/7的统一挠界、真实极小实周期及BH本原扭估计给D≳p^(16/7−δ)，另有有效Dlog(2D)≳p²。与1704奇切触预算合并，在r²hat h(G)/p²≤(16/7−δ)logp的增长窗，原同扭四方向pⁿ像为(Z/pⁿ)⁴，或同一L中心为零。负根数、全中心零及窗外均保，四方向不冒充β_F。
 
-[R1703](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)在原好本位s=v_p(c)>0、无r/p限制时，log_F U=−θz+O(z³)，log_E₀(T_S−T₂)=m_S z/(3θ)+O(z³)，实际首格比−m_S/(3θ²)。令b_s=⌊(s−1)/2⌋；用真二次反迹及split CM的原域étale挠唯一提升，证形式有限商单射。单上位两斜率独立给两个Smith指数b_s，全上位Q₈与共轭给四个，故pⁿ定位像分别(Z/p^max(n−b_s,0))²及⁴。s=1,2直接给原β非零与四维包；s≥3保β模p为零、首次四维在n=b_s+1。s=0未覆盖，尚无相反Selmer界。
+R1704以原三尖六阶极、真十二同源付各hat h(T_S)=r²hat h(G)/4+O_d(1)，四线等长正交。饱和失败时四点皆p除；分母无剩余p挠预算pΣ_Bm_i logi与差点奇切触预算Σ_Js_qlogq+e_p logp各≤r²hat h(G)/p²+O_d(1)，不可相加。r=p时B空，普通p偶深不消费；定义、有效常数与完整局部权均见前态。
+
+R1703在原好本位s=v_p(c)>0付真形式商注入与首格比−m_S/(3θ²)；b_s=⌊(s−1)/2⌋，单上位pⁿ像(Z/p^max(n−b_s,0))²，全上位同式⁴。普通CMétale挠在同域唯一提升，s1/2给β及四维非零；s≥3首非零层b_s+1，β模p仍零；s0未覆盖。完整坐标/Smith证明见前态。
 
 R1702：对固定C及r≤Cp，原D的三阶极给各固定平方类的Faltings有限性；固定E₀上有界次数/高度的除点Northcott迫D有限，故每个P_S非零Kummer。Q₈和共轭使同格像维4且各pⁿ层(Z/pⁿ)⁴。更广比值不外推，完整证明/条件沿前态。
 
@@ -52,4 +54,4 @@ R1671三整Tate塔、h1/h2、Sha可除部分、R1669/70辅助支撑及共同κ�
 
 O0–O6全OPEN。四固定CM域不代全部无CM E/Q；R1594/1600密度零和o(√T)不代有限。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，pins沿open/归档/outcome，不重跑扩扫。O2/O3全部Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093及h3/h4量词保留。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不套非整EDS；旧JKP/Zhang立方CM排支已撤，Selmer/Sha/类群下界不自成矛盾。
 
-root每条结论独审单推，非快进立即并最新父头/规则再推成功。R1680重复旧R1420/R1625撤出；R1692–1700各条（除撤回1680）已审推；1701固定七分Kummer与精确局部配对已全审，1702有界r/p同扭四维类已全审。1703实际本位首格与四方向定位已全审；1704精确高度与饱和质量界已全审；1705权二真实型与深系数已全审；1706低窗双块已全审；1707中心L与切触下界冻结待独立推送；1708整权二局部形变、1709全整数饱和续作。继续指定CM核本位向量非零及两真实类后的全局矛盾，不以可恢复、导子或维数下界收尾。下次真实pull≤08:07:10（计划07:45）；原生恢复核763a73cf与stash，环境中断续纸推/API。
+root每条结论独审单推，非快进立即并最新父头/规则再推成功。R1680重复旧R1420/R1625撤出；R1692–1700各条（除撤回1680）已审推；1701固定七分Kummer与精确局部配对已全审，1702有界r/p同扭四维类已全审。1703实际本位首格与四方向定位已全审；1704精确高度与饱和质量界已全审；1705权二真实型与深系数已全审；1706低窗双块已全审；1707中心L与切触下界已全审；1708整权二局部形变、1709反向整本原已冻结待根审；1710正向整本原续作。继续指定CM核本位向量非零及两真实类后的全局矛盾，不以可恢复、导子或维数下界收尾。下次真实pull≤08:07:10（计划07:45）；原生恢复核763a73cf与stash，环境中断续纸推/API。
