@@ -116,3 +116,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 
 已证明：同一任深strong t每条D_i,c/L_(i−1)到顶层，原E的whole usual Sel_p余限制恒0：旧所有fibers及t均总分歧p，norm逐处strict；pure层old-strict=kx且x(t)unit排余类。真compact Sel的norm恰pS_F、invariants恰res S_F且整直和。对任意斜率，整个通常Sha(E/F)[p∞]→Sha(E/D)[p∞]均注入：真正(h−1)-Kummer边界在每旧标及t由总分歧点的逐坐标p-array同时finite/transverse，故strict全零，无需long Hall条件。若该faithful支有非挠点，其整个辅助Sha=0使核compact norm恰真实点格J，进而原E两域的最大可除Sha经限制整同构。 [完整证明](results/R1082-vanishing-of-the-whole-elliptic-selmer-corestriction-and-integral-descent-on-every-mixed-branch.md)。
+
+已证明：共同p下固定同一short regular L，其原完整Heegner点经CH6.1/7.7在独立大系数素ℓ的真rank界给A_L(K)的O秩1。若本原y非点，保旧short首q严格，以原非零正P调x=y+κP，真实D=CL点格仅一份胶Q=T_C/z_s−T_L/z_t−P/p；若y是点，原ξ在L存活、无此胶。指定regular MW理想及uniserial交给每图whole norm严格为z_s^d忠实点格 ⊕(pE(K)_p+Z_pP_*)，d≤w<e，特别nonpoint情形正P各图可范而负Z各图不可范。完整WC限制核亦由实际分数点cochain证p杀，不将adjustment P丢掉或替换初始q。 [完整证明](results/R1082-the-original-mordell-weil-norm-line-on-every-graph-of-a-short-split-circle.md)。
