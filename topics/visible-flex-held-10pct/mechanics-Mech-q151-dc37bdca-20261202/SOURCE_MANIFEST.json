@@ -100,7 +100,7 @@
       "run": 46743470285,
       "source_commit": "d668f8874c7011b867d10476c495d52e560e0f06",
       "scope": "H150 constrained Newton/Krylov stationarity polish in K80 and K96",
-      "completion_and_convergence": "Continuation launched; final residuals, feasibility and adjacent native-grid metrics must be read before acceptance."
+      "completion_and_convergence": "Completed. Both K80/K96 and both 45/90-degree states satisfy original 2e-5 projected-stationarity tolerance. All adjacent energy/torque targets (1%) and signed-strain/VM targets (2%) pass. This is the original C2 trial space; a separate C1 clamp-edge enrichment checks its extra curvature trace constraint."
     },
     {
       "run": 46743470377,
@@ -113,6 +113,12 @@
       "source_commit": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
       "scope": "natural B fixed-patch release with C1 collar enrichment and global/local refinements",
       "completion_and_convergence": "Continuation launched; final residuals, feasibility and adjacent native-grid metrics must be read before acceptance."
+    },
+    {
+      "run": 46746909125,
+      "source_commit": "7de3167b384a8c292fe685a4f79ae086aef22887",
+      "scope": "H150 K96 90-degree controlled state with joint original/global and C1 clamp-edge degrees of freedom at 12 and 24 elements",
+      "completion_and_convergence": "Launched using actual converged H150 K96 state; read final residuals, fixed sensors, free-side curvature trace and original-span metrics before acceptance."
     }
   ],
   "rule_reads": {
@@ -128,5 +134,20 @@
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "last_actual_pull_verified_UTC": "2026-12-01T20:59:36Z"
   },
-  "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study."
+  "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
+  "derived_checks": [
+    {
+      "script": "scripts/scale_reference_clamp_path.py",
+      "source_commit": "e3bf16859701bf66b8e63688cdf2377ef795dc00",
+      "output": "results/reference_clamp_d150_scaling.json",
+      "sha256": "f876010cb5a2027b29fe92a7e3113312cf8c0c6aac3636177df26bdab1601ab5",
+      "scope": "Standard-library independent exact size scaling of the specified B clamp path; no equilibrium optimization."
+    },
+    {
+      "script": "scripts/compare_held_stationarity.py",
+      "source_commit": "9d2782f190c2c3b8c02f54b2b3f581795467a19d",
+      "output": "results/held_stationarity_crosscheck.json",
+      "scope": "Restored original field/residuals, independent natural sensor targets, Hessian-action finite differences, constraints and adjacent accepted observables."
+    }
+  ]
 }
