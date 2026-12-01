@@ -297,3 +297,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：ω₂Q=ω₂T₁=0、ω₂T₂=N_G给原E/N的全旧严格负usual类ξ；其在真实mixed dual中的WC像与η像独立非零，皆在pure度2socle，故ξ不在可除部。 [完整证明](../results/R1084-specified-old-strict-ordinary-class-over-the-neutral-plane.md)。
 
 已证明：同一完整物理z轨的三个顶配对乘子给res_N(X₁),res_N(X₂),res_N(Z)的实际双partial-norm-zero点；两正类同N cap而无cyclic cap，实际Y的两个部分范数均为Z，完整范数pZ。 [完整证明](../results/R1084-both-protected-classes-in-the-complete-neutral-heegner-point-orbit.md)。
+
+已证明：两active全usual群的严格有号Koszul分解给I² Sha(B_N)^+=0；原完整四block三矩经真正小lattice与Shapiro下降为该固定B_N的usual正类，二次差就是原res Xi。 [完整证明](../results/R1084-both-protected-positive-classes-capitulate-in-the-bicyclic-neutral-field.md)。
