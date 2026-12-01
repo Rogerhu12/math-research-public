@@ -1,0 +1,406 @@
+{
+  "geometry": "R152 marked q151, natural shape A, 150 mm pole separation, 0.6 mm wall",
+  "law": "Koiter face strains, plane stress, E 1300 MPa, nu 0.38",
+  "phase_step_deg": 0.1,
+  "independent_phases": "901 phases 0..90 deg, including endpoints; no interpolation between phases",
+  "extension": "reflection alpha -> -alpha, u -> -u and y -> -y; exact 180 deg period",
+  "location": "upper representative, lower counterpart reflects z; half-turn partner also exists. The two faces may be tied to source metric tolerance. Blank coordinates mean every point ties at zero.",
+  "scope": "numerical whole-surface extrema; radial and material-angle grids refined. No continuous upper certificate.",
+  "levels": {
+    "coarse": {
+      "real_radial_subdivisions_per_original_shoulder_span": 2,
+      "shoulder_radial_rows": 1711,
+      "cap_radial_rows": 193,
+      "source_angular_nodes_per_half_turn": 180,
+      "independent_full_ring_search_step_deg": 1.0,
+      "fine_angular_search_step_deg": 0.1,
+      "method": "In each block of 24 meridian stations independently sweep all material angles for each phase. Refine both nominated rings and their neighbors in angle. Fourier resample orthonormalized face tensors and inverse metric, then use original jets at each winner.",
+      "cap_treatment": "Original log-flattened cap scanned for both invariants, including seam. r<=1e-9 is exactly phase independent, giving zero face response.",
+      "cap_max_over_phases": {
+        "strain": 0.0007774476678409563,
+        "vm_MPa": 1.246057810275435
+      },
+      "max_cap_to_shoulder_ratio_over_nonzero_phases": {
+        "strain": 0.08235336797670201,
+        "vm": 0.08114215357321977
+      },
+      "Fourier_vs_original_jet_checks": {
+        "shoulder": {
+          "points": 336,
+          "max_abs_strain_difference": 1.3032977475013752e-14,
+          "max_abs_VM_difference_MPa": 1.5619505688846402e-11
+        },
+        "cap": {
+          "points": 240,
+          "max_abs_strain_difference": 9.431474698451403e-16,
+          "max_abs_VM_difference_MPa": 1.0406120409811592e-12
+        }
+      },
+      "max_recomputed_winner_discrepancies": {
+        "strain": 8.92081547521073e-16,
+        "vm": 2.2008173061749403e-11
+      },
+      "phase_grid_peaks": {
+        "strain": {
+          "alpha_deg": 81.60000000000001,
+          "value": 0.009568978959715525,
+          "chart": "shoulder",
+          "q": 0.2856441784742544,
+          "u": 94.0,
+          "face": "inner",
+          "signed": -0.009568978959715525,
+          "xyz": [
+            -3.439376909209761,
+            71.4932443188502,
+            17.070970634967836
+          ],
+          "resampling_error": 0.0
+        },
+        "vm": {
+          "alpha_deg": 90.0,
+          "value": 15.356479405614005,
+          "chart": "shoulder",
+          "q": 0.03295098683006274,
+          "u": 90.0,
+          "face": "outer",
+          "signed": 15.356479405614005,
+          "xyz": [
+            4.296831792166016e-15,
+            70.17258845828263,
+            2.0060164044259308
+          ],
+          "resampling_error": 1.376143643483374e-11
+        }
+      }
+    },
+    "fine": {
+      "real_radial_subdivisions_per_original_shoulder_span": 4,
+      "shoulder_radial_rows": 3421,
+      "cap_radial_rows": 385,
+      "source_angular_nodes_per_half_turn": 360,
+      "independent_full_ring_search_step_deg": 0.5,
+      "fine_angular_search_step_deg": 0.1,
+      "method": "In each block of 24 meridian stations independently sweep all material angles for each phase. Refine both nominated rings and their neighbors in angle. Fourier resample orthonormalized face tensors and inverse metric, then use original jets at each winner.",
+      "cap_treatment": "Original log-flattened cap scanned for both invariants, including seam. r<=1e-9 is exactly phase independent, giving zero face response.",
+      "cap_max_over_phases": {
+        "strain": 0.0007774793393553695,
+        "vm_MPa": 1.246057810275435
+      },
+      "max_cap_to_shoulder_ratio_over_nonzero_phases": {
+        "strain": 0.08235672287245686,
+        "vm": 0.08113848696923204
+      },
+      "Fourier_vs_original_jet_checks": {
+        "shoulder": {
+          "points": 336,
+          "max_abs_strain_difference": 1.0691100782445062e-14,
+          "max_abs_VM_difference_MPa": 1.2928325077155023e-11
+        },
+        "cap": {
+          "points": 240,
+          "max_abs_strain_difference": 1.0219689677848365e-15,
+          "max_abs_VM_difference_MPa": 1.3882228699912957e-12
+        }
+      },
+      "max_recomputed_winner_discrepancies": {
+        "strain": 9.34419642356632e-16,
+        "vm": 2.0554669077910148e-11
+      },
+      "phase_grid_peaks": {
+        "strain": {
+          "alpha_deg": 81.60000000000001,
+          "value": 0.009568978959715525,
+          "chart": "shoulder",
+          "q": 0.2856441784742544,
+          "u": 94.0,
+          "face": "inner",
+          "signed": -0.009568978959715525,
+          "xyz": [
+            -3.439376909209761,
+            71.4932443188502,
+            17.070970634967836
+          ],
+          "resampling_error": 4.163336342344337e-17
+        },
+        "vm": {
+          "alpha_deg": 90.0,
+          "value": 15.35717335654646,
+          "chart": "shoulder",
+          "q": 0.032347315537481,
+          "u": 0.0,
+          "face": "inner",
+          "signed": 15.35717335654646,
+          "xyz": [
+            51.82364668700451,
+            2.239250339268146e-15,
+            1.9689141081543795
+          ],
+          "resampling_error": 1.2972733998140029e-11
+        }
+      }
+    }
+  },
+  "coarse_fine_comparison": {
+    "strain": {
+      "max_absolute": 3.4661502694086077e-07,
+      "phase_deg_at_max_absolute": 27.8,
+      "max_relative_excluding_zero": 0.00020454003782346077,
+      "sample_phases": [
+        {
+          "deg": 0.1,
+          "coarse": 2.1497207840504963e-05,
+          "fine": 2.1497213572685515e-05
+        },
+        {
+          "deg": 1.0,
+          "coarse": 0.000214836056971291,
+          "fine": 0.00021487035301931686
+        },
+        {
+          "deg": 5.0,
+          "coarse": 0.001062476048937022,
+          "fine": 0.0010625541142676095
+        },
+        {
+          "deg": 15.0,
+          "coarse": 0.0029472091229200675,
+          "fine": 0.0029471724920120453
+        },
+        {
+          "deg": 30.0,
+          "coarse": 0.0050512923449944945,
+          "fine": 0.005051292344993646
+        },
+        {
+          "deg": 45.0,
+          "coarse": 0.007148297102128458,
+          "fine": 0.007148297102128458
+        },
+        {
+          "deg": 60.0,
+          "coarse": 0.008689368287649187,
+          "fine": 0.008689368287649187
+        },
+        {
+          "deg": 75.0,
+          "coarse": 0.00948465688975765,
+          "fine": 0.00948465688975765
+        },
+        {
+          "deg": 81.7,
+          "coarse": 0.009568974595922276,
+          "fine": 0.009568974595922276
+        },
+        {
+          "deg": 90.0,
+          "coarse": 0.009440387041133536,
+          "fine": 0.009440387041133536
+        }
+      ]
+    },
+    "vm": {
+      "max_absolute": 0.0010140276852546037,
+      "phase_deg_at_max_absolute": 60.2,
+      "max_relative_excluding_zero": 7.137806182548799e-05,
+      "sample_phases": [
+        {
+          "deg": 0.1,
+          "coarse": 0.03913338006681337,
+          "fine": 0.03913347286983224
+        },
+        {
+          "deg": 1.0,
+          "coarse": 0.39121149292694024,
+          "fine": 0.39121243068464057
+        },
+        {
+          "deg": 5.0,
+          "coarse": 1.9416694570346407,
+          "fine": 1.9416743230370266
+        },
+        {
+          "deg": 15.0,
+          "coarse": 5.521027922160748,
+          "fine": 5.521047736978026
+        },
+        {
+          "deg": 30.0,
+          "coarse": 9.696728937144474,
+          "fine": 9.696786860700302
+        },
+        {
+          "deg": 45.0,
+          "coarse": 12.490243243483631,
+          "fine": 12.490632188382333
+        },
+        {
+          "deg": 60.0,
+          "coarse": 14.188771595352613,
+          "fine": 14.189778070817095
+        },
+        {
+          "deg": 75.0,
+          "coarse": 15.08069883030128,
+          "fine": 15.081477311187879
+        },
+        {
+          "deg": 81.7,
+          "coarse": 15.27316936333677,
+          "fine": 15.273889733280276
+        },
+        {
+          "deg": 90.0,
+          "coarse": 15.356479405614005,
+          "fine": 15.35717335654646
+        }
+      ]
+    }
+  },
+  "local_polishing_selected_phases": [
+    {
+      "alpha_deg": 5.0,
+      "field": "strain",
+      "raw": 0.0010625541142676095,
+      "polished": 0.0010625567744126044,
+      "q": 0.12500865637430156,
+      "u_deg": 174.41217780958678,
+      "delta": 2.6601449949065215e-09
+    },
+    {
+      "alpha_deg": 5.0,
+      "field": "vm",
+      "raw": 1.9416743230370266,
+      "polished": 1.9416866174029443,
+      "q": 0.031742371703284526,
+      "u_deg": 14.342502897405106,
+      "delta": 1.2294365917764338e-05
+    },
+    {
+      "alpha_deg": 15.0,
+      "field": "strain",
+      "raw": 0.0029471724920120453,
+      "polished": 0.002947220678735718,
+      "q": 0.14137260689859243,
+      "u_deg": 178.21960792455323,
+      "delta": 4.81867236728703e-08
+    },
+    {
+      "alpha_deg": 15.0,
+      "field": "vm",
+      "raw": 5.521047736978026,
+      "polished": 5.521047736978026,
+      "q": 0.031742293696848174,
+      "u_deg": 173.60000000000002,
+      "delta": 0.0
+    },
+    {
+      "alpha_deg": 30.0,
+      "field": "strain",
+      "raw": 0.005051292344993646,
+      "polished": 0.005051296557586413,
+      "q": 0.28564417840498896,
+      "u_deg": 147.73722070991892,
+      "delta": 4.212592766804357e-09
+    },
+    {
+      "alpha_deg": 30.0,
+      "field": "vm",
+      "raw": 9.696786860700302,
+      "polished": 9.696856347332321,
+      "q": 0.03196946117056266,
+      "u_deg": 176.1314864109803,
+      "delta": 6.948663201988836e-05
+    },
+    {
+      "alpha_deg": 45.0,
+      "field": "strain",
+      "raw": 0.007148297102128458,
+      "polished": 0.007148301423410183,
+      "q": 0.28564417840498896,
+      "u_deg": 154.42947812167694,
+      "delta": 4.321281724811721e-09
+    },
+    {
+      "alpha_deg": 45.0,
+      "field": "vm",
+      "raw": 12.490632188382333,
+      "polished": 12.490824647327706,
+      "q": 0.03214247998551425,
+      "u_deg": 177.65019728485666,
+      "delta": 0.00019245894537256447
+    },
+    {
+      "alpha_deg": 60.0,
+      "field": "strain",
+      "raw": 0.008689368287649187,
+      "polished": 0.008689375152313014,
+      "q": 0.28564417840498896,
+      "u_deg": 160.3316567537077,
+      "delta": 6.864663826960937e-09
+    },
+    {
+      "alpha_deg": 60.0,
+      "field": "vm",
+      "raw": 14.189778070817095,
+      "polished": 14.189808912814586,
+      "q": 0.03227744557073198,
+      "u_deg": 178.6775789434924,
+      "delta": 3.084199749103789e-05
+    },
+    {
+      "alpha_deg": 75.0,
+      "field": "strain",
+      "raw": 0.00948465688975765,
+      "polished": 0.009484659373083272,
+      "q": 0.28564417840498896,
+      "u_deg": 165.51812398840667,
+      "delta": 2.4833256215273103e-09
+    },
+    {
+      "alpha_deg": 75.0,
+      "field": "vm",
+      "raw": 15.081477311187879,
+      "polished": 15.081480646100577,
+      "q": 0.032361589091117124,
+      "u_deg": 179.40911205661962,
+      "delta": 3.334912697994241e-06
+    },
+    {
+      "alpha_deg": 81.7,
+      "field": "strain",
+      "raw": 0.009568974595922276,
+      "polished": 0.009568990766943496,
+      "q": 0.28564417840498896,
+      "u_deg": 94.04762130785836,
+      "delta": 1.6171021220007242e-08
+    },
+    {
+      "alpha_deg": 81.7,
+      "field": "vm",
+      "raw": 15.273889733280276,
+      "polished": 15.273903978322293,
+      "q": 0.03238123468926137,
+      "u_deg": 179.6818189475644,
+      "delta": 1.4245042017080323e-05
+    },
+    {
+      "alpha_deg": 90.0,
+      "field": "strain",
+      "raw": 0.009440387041133536,
+      "polished": 0.00944039665699072,
+      "q": 0.28564417840498896,
+      "u_deg": 99.84067437611895,
+      "delta": 9.61585718516067e-09
+    },
+    {
+      "alpha_deg": 90.0,
+      "field": "vm",
+      "raw": 15.35717335654646,
+      "polished": 15.357178702761194,
+      "q": 0.03238989918456383,
+      "u_deg": 4.733452317730946e-06,
+      "delta": 5.346214734913701e-06
+    }
+  ],
+  "CSV": "3601 regularly spaced phase rows. Coordinates xyz_mm of the current material point in laboratory frame. The CSV contains the source-evaluated fine-grid winners. Separately polished extrema at selected phases appear only in this audit."
+}

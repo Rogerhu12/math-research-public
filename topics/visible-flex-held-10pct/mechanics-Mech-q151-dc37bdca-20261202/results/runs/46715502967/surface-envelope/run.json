@@ -1,0 +1,10 @@
+{
+  "run_id": "46715502967",
+  "job": "surface-envelope",
+  "source_sha": "aea054046006848468fbb1e70c2246b5cb61cb1f",
+  "hashes": {
+    "phase_surface_envelope_A.csv": "42ed0910adec63c6aa69b4c336ec8c7209d9df512723d0ad627d3b60c4f98797",
+    "phase_surface_envelope_audit.json": "1de8e37c99cc4df42e775be3c95b818665066af8d46af4f850d87276fd126cf7"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
