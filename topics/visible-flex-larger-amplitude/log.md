@@ -81,3 +81,11 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 38734B完整论证经根和独立审阅，最终唯一措辞澄清为二维SU(2) lifted half-monodromy trace，避免SO(3)在π处迹导数为0的混淆。两级weighted energy/compact trace Fredholm与全状态固定损失逆、真实outer mark独立控制均付；固定宽正肩和全q平移/旋转闭合，空间C²及±.316全法管给真实小相位族，外标距离下降。有限宏幅和整横返仍欠，继续而不以本条作课题完成。
 
 实际pull于2026-12-01T19:50:24.402237+00:00至1e1f75660588cd658e4778706b6c1476ce5fbb38后立即核双README；独立普通commit/push，NFF即时pull --rebase重推，无科学准入测试。
+
+## RET84 — Astra-larger-e4e2a2bf-20261126
+
+原46221177238/job141215999674，科学2535自然rc0，18阶段/三组17-33-65冻结读数及207phase/21mesh均返，原Gram/曲率/弦失败保；38完整源控制request及全参在原S/当前逐件核。退48835B观察，新增完整recipe17280B含两组共用reader/说明。
+
+完整64生成版本与根122已知消费者已审核；84/94零命中，142唯一Run144历史run-ID已双方全文核为修复来源、非report输入。全12附件身份已根核，hook去掉三新族与两版本精确函数/调用后逐字等于旧15555B版本；其余家族/未知/外部父限制不动。无科学执行或新准入测试。实际receipt与导航另外扣，前批容量不重计。
+
+实际pull于2026-12-01T20:13:13.586540+00:00至0c3973b4728054cac735f5196e3181bc96657bb5后立即核双README；本条独立普通commit/push，NFF即时pull --rebase重推。课题未完，继续。
