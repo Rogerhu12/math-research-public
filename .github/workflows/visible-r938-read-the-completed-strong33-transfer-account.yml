@@ -1,0 +1,40 @@
+name: R938 read the completed 33-change position comparison account
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-r938-read-the-completed-strong33-transfer-account.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  account:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Print the original account and the stored 246-moment table identity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15450586358/zip > original.zip
+          python - <<'PY'
+          from hashlib import sha256
+          from io import BytesIO
+          import json
+          from pathlib import Path
+          from zipfile import ZipFile
+          raw=Path('original.zip').read_bytes()
+          assert len(raw)==482197 and sha256(raw).hexdigest()=='3bde869fc353aa00039acbe9ef7745ba50f32310b8ac7f245140c957eb9324a0'
+          with ZipFile(BytesIO(raw)) as z:
+              def member(name):
+                  seq=[n for n in z.namelist() if Path(n).name==name]
+                  assert len(seq)==1
+                  return z.read(seq[0])
+              report=json.loads(member('summary.json'))
+              moments=member('all-246-signed-exact-Bernstein-moments.json')
+          assert report['parent']['coefficient_sha256']=='8db1578641ebbf1f5de2cf60ecb7a52ea63465db0e41461d55c0cf381c63ff01'
+          assert report['status']=='completed all two-chirality tests'
+          assert sum(report['fees'].values())==report['total_exclusive_ns']
+          print('R938_PAID_TRANSFER_ACCOUNT',json.dumps(dict(original_exclusive_ns=report['total_exclusive_ns'],
+              original_fees=report['fees'],original_246_table_sha256=sha256(moments).hexdigest(),
+              original_q_sha256=report['parent']['coefficient_sha256'],new_scientific_work=0)))
+          PY

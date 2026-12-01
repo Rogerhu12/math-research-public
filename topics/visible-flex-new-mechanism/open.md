@@ -54,6 +54,8 @@ B1真次支后继五件352680a9847c04a68297c7c843bcede0d629ab95：仅收实际15
 
 [强壳同一位置的真实两jet转移](results/R938-the-reported-spatial-two-jets-and-one-smooth-strong-sphere-position.md)：128GL位置与另报P/P′槽在圆整分片接点未必互为导数。以同系数P和准确e*=(rM+a)/2的C²积分定义一个完整伴随，直接比较p、p′、p″及P、P′、真实director到二阶，绝不微分E0；初/末/时域不同原函数或不同coef圆整须明分各自g与C²时间。权、锚、生成矩阵、全部真实Cartesian列逐项乘链式计误差。切矩误差e1<s、二阶e2给Gram≤2||T||e1+e1²及真实κ≤[Kb+(e2+||H||c)/s²]/(1−e1/s)²。只给明确有向转移条件，尚无整时空数值证，远对和短弦仍需同一实体。
 
+[强33实际三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/job142380868389/main18c61f0eb2578365e8982ffc19885eb6dbe5825c，03:44:43成功；档15450586358/482197B/SHA3bde869fc353aa00039acbe9ef7745ba50f32310b8ac7f245140c957eb9324a0。原q8db157…/33/1279507721243ns不变，全部246有符号矩转移给native、真单位速积分、真P40积分的完整初D<.991025以及两手性材料比>.3。没有g/reach资格；新费原档summary.total_exclusive_ns由纯metadata reader打印，0新科学。native单独报告V/H不替代真位置导数，coherent真积分从自身g推进。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
