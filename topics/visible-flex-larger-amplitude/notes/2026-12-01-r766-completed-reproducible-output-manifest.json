@@ -1,0 +1,823 @@
+{
+  "schema": "completed-r766-reproducible-scientific-output-retirement-v1",
+  "authority": {
+    "repository": "Rogerhu12/math-research-public",
+    "root_readme": {
+      "path": "README.md",
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "clause": 15
+    },
+    "operation": "Ordinary retirement of completed reproducible derived scientific reports; retain complete generation source, parameters, true inputs, actual run, whole output identities and all conclusions."
+  },
+  "basis": {
+    "main": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+    "root_tree": "f9934601adb42296814a85570319b2b2721b0dca"
+  },
+  "actual_run": {
+    "id": 46165595977,
+    "attempt": 1,
+    "job": 141042306386,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "43914b1da832b13ffc65f9f3074446217fc065b9",
+    "started_at": "2026-11-28T16:31:23Z",
+    "completed_at": "2026-11-28T16:55:09Z",
+    "rules_commit": "ad73bb14ba73d3d5b6e6f2d64c689a486084c358",
+    "branches": {
+      "alternating-130": 0,
+      "alternating-140": 0,
+      "forward-130": 0,
+      "forward-140": 0
+    },
+    "source": "Official actual run and attempt jobs API read independently; full original index and result note agree."
+  },
+  "scientific_generation": {
+    "source_commit": "43914b1da832b13ffc65f9f3074446217fc065b9",
+    "source_directory": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/",
+    "scientific_entry": "solve_r766_cyclic_pre_rolls_and_closed_caps.py",
+    "entry_arguments": [
+      [
+        "--pattern",
+        "forward",
+        "--retreat",
+        "0.13",
+        "--folder",
+        "FRESH_OUTPUT/forward-130"
+      ],
+      [
+        "--pattern",
+        "forward",
+        "--retreat",
+        "0.14",
+        "--folder",
+        "FRESH_OUTPUT/forward-140"
+      ],
+      [
+        "--pattern",
+        "alternating",
+        "--retreat",
+        "0.13",
+        "--folder",
+        "FRESH_OUTPUT/alternating-130"
+      ],
+      [
+        "--pattern",
+        "alternating",
+        "--retreat",
+        "0.14",
+        "--folder",
+        "FRESH_OUTPUT/alternating-140"
+      ]
+    ],
+    "inputs": "All thirteen complete retained Python files are the input closure: eleven analytical geometry/solver/audit sources and two original administration/controller sources. Every ring, reference metric, initial grid and parameter is defined there. All numerical arrays used by the actual solve entry are generated within its own current run; no archived JSON, previous-run coefficient, external array, unknown state or artifact is required.",
+    "fixed_target": {
+      "definition": "Exact induced metric of the complete zero-phase R764 corrugated reference, on the full marked cylinder, both pre-rolls, both standard rolls and both true curved cap disks.",
+      "pre_roll_length": 0.44,
+      "central_half_height": 0.88,
+      "corrugation_angle_amplitude": 0.0025,
+      "unchanged_initial_reach_lower": 0.132,
+      "initial_diameter_upper": 4.386,
+      "phase_interval": [
+        0,
+        0.9
+      ],
+      "marked_grip_angle_interval": [
+        0.18,
+        0.96
+      ],
+      "marked_grip_transverse_interval": [
+        -0.7,
+        0.7
+      ]
+    },
+    "parameters": {
+      "patterns": [
+        "forward",
+        "alternating"
+      ],
+      "guide_retreats": [
+        0.13,
+        0.14
+      ],
+      "signed_ends": [
+        -1,
+        1
+      ],
+      "levels_columns": [
+        "base_angular_intervals",
+        "full_pre_roll_intervals",
+        "physical_quadrature_order",
+        "cyclic_nonlinear_evaluations_per_pass"
+      ],
+      "levels": [
+        [
+          96,
+          12,
+          16,
+          16
+        ],
+        [
+          192,
+          24,
+          24,
+          24
+        ],
+        [
+          384,
+          48,
+          32,
+          32
+        ]
+      ],
+      "physical_reference_refinement": [
+        64,
+        96,
+        144
+      ],
+      "physical_reference_transverse_check": [
+        12,
+        18,
+        26
+      ],
+      "integrated_phases": [
+        0,
+        0.075,
+        0.15,
+        0.225,
+        0.3,
+        0.375,
+        0.45,
+        0.525,
+        0.6,
+        0.675,
+        0.75,
+        0.825,
+        0.9
+      ],
+      "independent_time_interpolation_phases": [
+        0.0375,
+        0.1125,
+        0.1875,
+        0.2625,
+        0.3375,
+        0.4125,
+        0.4875,
+        0.5625,
+        0.6375,
+        0.7125,
+        0.7875,
+        0.8625
+      ],
+      "initial_circle_branch_regularizations": [
+        0.001,
+        0
+      ],
+      "trf_linear_iterations": 180,
+      "trf_linear_atol_btol": 1e-11,
+      "circle_ftol_xtol_gtol": 1e-13,
+      "cartesian_ftol_xtol_gtol": 1e-12,
+      "cartesian_max_nfev": "twice corresponding original level budget",
+      "positive_boundary_preload": ".025+.975*exp(-(theta/.025)^2)",
+      "right_original_turn_cut": "pi-.38",
+      "smooth_cauchy_fields": "periodic cubic in section coordinate, clamped quintic in transverse coordinate, quintic interpolation in phase",
+      "full_audit_charts": 11
+    },
+    "runtime": {
+      "workflow_timeout_minutes": 355,
+      "python": "3.12",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "independent_processes": 4,
+      "threads_per_process": 1,
+      "rules_pull_seconds": 2700,
+      "source_revision": "GITHUB_SHA",
+      "rules_revision": "separately recorded true pulled main HEAD",
+      "publish": "ordinary push with non-fast-forward pull/rebase/retry, full topic tree byte count",
+      "runner_only": "Complete per-ring floating records and displacement words only on runner; publish complete per-resolution logical reports and whole identities; no raw, release or artifact upload."
+    },
+    "parameter_inventory": {
+      "path": "topics/visible-flex-larger-amplitude/computations/r766-complete-cyclic-metric-ring-launch-inventory.json",
+      "fixed": {
+        "commit": "43914b1da832b13ffc65f9f3074446217fc065b9",
+        "bytes": 6658,
+        "git_blob_sha": "4cd61e3663ba477cb494429f2767d42bafd8ae48",
+        "sha256": "9f7dd9bd6d4ecf6f7f508352348540a22e9695417882aa7958bcbb838254e9fd"
+      },
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 5191,
+        "git_blob_sha": "d02d52c968c0f8e015b4fef26692accbe14f26d9",
+        "sha256": "45baabde90c18796e38b712a31b97114c72f9a2d10829bb0b692c7b7f9ced0db"
+      },
+      "complete_nonwhitespace_tokens_equal": true,
+      "parameter_location": "All original constants, budgets, phase grids and tolerances remain literal in the complete frozen scientific source, with the complete launch inventory as an explicit binding."
+    },
+    "source_columns": [
+      "name",
+      "bytes",
+      "sha256",
+      "git_blob_sha"
+    ],
+    "complete_sources": [
+      [
+        "publish_r734_exact_conclusion.py",
+        10589,
+        "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc",
+        "c07d8a51f944dbacddabd127522d673174498839"
+      ],
+      [
+        "r740_rolled_disk_seed.py",
+        10834,
+        "b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f",
+        "72ef28649a33d115ef9a646a581f61dc3f3ddece"
+      ],
+      [
+        "r742_tilted_disk_two_jets.py",
+        9706,
+        "5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd",
+        "eacaa69d88eae15963aee90d948391abfb9c745a"
+      ],
+      [
+        "r744_extruded_closed_two_jets.py",
+        10327,
+        "35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24",
+        "729efd888029dbaf9953617edfde81c0c7394fdd"
+      ],
+      [
+        "r754_coherent_mirror_bowed_walls_two_jets.py",
+        9754,
+        "aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96",
+        "0f20d4a812f5f3c32526277548fc641b75864ddd"
+      ],
+      [
+        "r756_return_elbows_preloaded_exact_rolls.py",
+        8933,
+        "39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38",
+        "3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d"
+      ],
+      [
+        "r758_curved_outer_collars_and_fixed_elliptical_crowns.py",
+        6352,
+        "54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf",
+        "c88481deaffb78453316a31bd6e607ca774226ab"
+      ],
+      [
+        "r760_cartesian_curved_crown_and_lower_rate_walls.py",
+        10422,
+        "a20f2ee98d901cadb6290edbbb8ad1f8a52d5b6035e6507c171ddea93febf919",
+        "ec2e06753824f38d3c8ace40a8cf4deec0e51f23"
+      ],
+      [
+        "r764_corrugated_pre_roll_and_movable_complete_caps.py",
+        4270,
+        "17f6462df8b5760a187c0ba4fe9271ea11b19998701af5dc08f8e3891a3bcf9e",
+        "9e0082c53f021ad637ebdb1b71a636d750af5c82"
+      ],
+      [
+        "solve_r764_corrugated_whole_sphere.py",
+        18757,
+        "09cb262a9103d3350a9f51d65410238c63b05df5b6349c11028f8cb403d35a36",
+        "24a5484e5e06afa09f265730fa6017dfafbd35ba"
+      ],
+      [
+        "r766_positive_boundary_curvature_and_exact_signed_ribbons.py",
+        7769,
+        "df177787c3e825258d480a9a1134f3652ef2dfebe2eae3fe2aa3026b20f26454",
+        "b570f579890526fa8f72fff691589f83ceeadc4c"
+      ],
+      [
+        "solve_r766_cyclic_pre_rolls_and_closed_caps.py",
+        17628,
+        "d1f24002e6efcf31ec6cb32994da3633a9067164d49e5a76d77c72c26c12060f",
+        "cf7bde1f74306aae93401e528b647f30651823fe"
+      ],
+      [
+        "run_r766_all_cyclic_metric_rings.py",
+        11758,
+        "4bee0fc20ff2ca4fa522ce8837200d0d0680c7cbbd045fa16044b85fd52494df",
+        "59b3979bebba3091f3d4216b4fc3ddc6746b88f9"
+      ]
+    ],
+    "file_io_scope": "Actual main accepts --pattern forward|alternating, --retreat0.13|0.14 and --folder. All thirteen complete frozen sources remain, with eleven scientific sources and two original controller/publication files. integrate obtains the original ring/grid from retained analytical geometry and creates current-call signed displacement arrays. solve generates all original levels/phases and passes newly computed arrays in memory into the independent whole-surface audit. The only optional fitted_chart_jet input read is of the selected same-generated-branch level{idx}-phase{j}-side{side}.f64. That interface is not invoked by actual solve. None of the twenty-four archived JSON outputs are those binary words or a numerical parent. Original R740 JSON input is confined to its standalone main; imports for this producer execute no such read. Current R766 controller reads only fresh branch stage-{idx}-{rings|surface}.json, records the actual run/source and copies complete reports to public output paths. The one broad-prefix consumer-review match is that controller constructing its own actual archive output names. Its optional_blob read is conflict/idempotency handling for the publication of the same-run results; it is not part of scientific generation. Prepared Run154/155 and current Run156/157 scientific source and actual parent chains are preserved. The seven proposed A2 files bind the same fixed Run157 S/root and actual original artifacts, not any R766 archive report.",
+    "reproduction_execution": "A separately recorded future public Actions reproduction may execute all four original commands with the unchanged complete source/runtime/full budgets. Preserve its real new run and actual output; no new scientific replay is a retirement eligibility gate.",
+    "original_metadata_environment": {
+      "GITHUB_RUN_ID": "46165595977",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "R766_SOURCE_COMMIT": "43914b1da832b13ffc65f9f3074446217fc065b9",
+      "R766_RULES_COMMIT": "ad73bb14ba73d3d5b6e6f2d64c689a486084c358"
+    },
+    "old_labels_are_historical_not_new_run_claims": true
+  },
+  "retained_complete_evidence": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/R766-critical-curvature-zero-and-common-right-cauchy-ribbons.md",
+      "bytes": 21216,
+      "git_blob_sha": "cd5a00e4818f929d438f8c82f40100579a621cbc",
+      "sha256": "d9a8ce7dffcf3a87d3482d04db202438eb86c2cdbac73b67d27fe3b1389a2b4e"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-R766-common-rigid-sector-and-complete-cyclic-rings.md",
+      "bytes": 16065,
+      "git_blob_sha": "01515564d48859607af50093f0d68d3398ff779f",
+      "sha256": "abf152c50d3032416fb327e7879f3346c75e13c9b955a83303b462bf74af89bf"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-index.json",
+      "bytes": 11128,
+      "git_blob_sha": "72fdb9ba6597b7fd60f4338e784ab8acabcfa452",
+      "sha256": "8db6e248d65a0b37942d7039bd3eb4f363922711dc7e73da8472b2301fcfedc7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/r766-complete-cyclic-metric-ring-launch-inventory.json",
+      "bytes": 5191,
+      "git_blob_sha": "d02d52c968c0f8e015b4fef26692accbe14f26d9",
+      "sha256": "45baabde90c18796e38b712a31b97114c72f9a2d10829bb0b692c7b7f9ced0db"
+    },
+    {
+      "path": ".github/workflows/visible-larger-r766-cyclic-metric-rings.yml",
+      "bytes": 3885,
+      "git_blob_sha": "223dd094abca34db8dfab0bcbd462201ac01e3e8",
+      "sha256": "edf8f5680fe58821b1d1ded4627d27247799a5ebd28f8f213072e252a5fcafb6"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-130-level-0-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8319,
+        "git_blob_sha": "5b25b1400ad1b06b9a391d5de5ed261eeb580b32",
+        "sha256": "1504281fe97868f9164516391455771314ea73491dd784411bda36bf0f187936"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13899,
+        "git_blob_sha": "a64143e4e07c0bb250771cc92d2dcfa8115ecd53",
+        "sha256": "27c10e961dbe966436ec13406d88686ebacef94155570c2749d12308e8efefa4"
+      },
+      "branch": "alternating-130",
+      "level": 0,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-130-level-0-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24533,
+        "git_blob_sha": "d8bcee85f3424ab6e1c1eefef0b12e86ca8d6551",
+        "sha256": "cf4a179a161b6f30b177312f4cc301b3a34adc19bdb81e889c50a0cfc293b510"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48484,
+        "git_blob_sha": "58c4f8ec65316fb16fdb9fd07b46dcf6c323d040",
+        "sha256": "566182e5058fe7ebc702b970e74fca046931469f211b203dcff773ee8be4b17d"
+      },
+      "branch": "alternating-130",
+      "level": 0,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-130-level-1-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8439,
+        "git_blob_sha": "d49c8c14839ca24b46d5efeb955742a809016e7f",
+        "sha256": "cd4a546ba6ca6d1399b7b206c96b73d03592138b582b1977b0f94403aa344e00"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13965,
+        "git_blob_sha": "92c760d57da107a0d041cf289d4c1f65f3185b83",
+        "sha256": "d79a477ca3c76765f571e284c86684d7264e4f94bc306e9f8f1be02fef4c6abb"
+      },
+      "branch": "alternating-130",
+      "level": 1,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-130-level-1-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24354,
+        "git_blob_sha": "3030efd5bb02480763221b1ae410d8d7e90be945",
+        "sha256": "575114dd8c6276af0a29bb9fd6ec205eae53150dc36fd929ab9b1c706bb33864"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48309,
+        "git_blob_sha": "6aacbe6bd097b227a16e53f2f8a05aa9c1394673",
+        "sha256": "16f12f4f3c035a14f672c73f4977617570a610af1acae10504f8210c5a1ec890"
+      },
+      "branch": "alternating-130",
+      "level": 1,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-130-level-2-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8626,
+        "git_blob_sha": "339634132e97d65de82b95399518017341d9d3d6",
+        "sha256": "b6d3f9e388c16793f05e531209519a72be7703c47e4526b5559c6c514ebdbde1"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13976,
+        "git_blob_sha": "dabccf868a8d558e4f1b7c2e91265a1a6bebf09b",
+        "sha256": "9eb1ce510af33d0975f90b751ce63ad85627111cc27387ebf60bb599614c35f7"
+      },
+      "branch": "alternating-130",
+      "level": 2,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-130-level-2-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24229,
+        "git_blob_sha": "d79c9444c119aed797e7bf1d2e5e75288d0e79a1",
+        "sha256": "a21d0899cb0c50ea1c9f3662616ace2a91f6eb53f46c842e19f027a3ec1e2bab"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48489,
+        "git_blob_sha": "2021af26b07b1a6f79224c6975f1bcce44fe4536",
+        "sha256": "c598c65cc4aacddd43d303c8c6d55a9f8c4c292d747f9a3c54de0e80030b4da7"
+      },
+      "branch": "alternating-130",
+      "level": 2,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-140-level-0-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8296,
+        "git_blob_sha": "74bf67d8a6199dd02480f3157db143753de54291",
+        "sha256": "f19f9f1ff7cefed8a82e0eba12f02a4a988f80934dc02d6f26eef1df4c52ae02"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13902,
+        "git_blob_sha": "2cf366d25584f647624b3527032ef4b88abf5d04",
+        "sha256": "1c90b3593ed14c3454fdf9751d9972d8b14a26f9e035dcd3e5f717801492d40c"
+      },
+      "branch": "alternating-140",
+      "level": 0,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-140-level-0-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24517,
+        "git_blob_sha": "98407b3ec431b7d54b2e1ac2211615ffb21c1a1c",
+        "sha256": "78307b6ad71f695a9a15106480f2b408e684d893f3a9a99112ee0e74615456a3"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48468,
+        "git_blob_sha": "c3e5146ba0fa00f28b85574895bf6bec22bf450d",
+        "sha256": "915cac57428b7de28edcf6fb12bf31873a2433e8d03aaa7cfbe72650a926d9ac"
+      },
+      "branch": "alternating-140",
+      "level": 0,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-140-level-1-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8565,
+        "git_blob_sha": "275ff3bdffa2086adac44f1f4fc41991e0e069e2",
+        "sha256": "34e567b56603c48e5f5c6e7a22b957e51ac95294ae0db136b13841c7ce0edd34"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13960,
+        "git_blob_sha": "6ac21b25c935d3c63bf34ed8ba7533dc134f740c",
+        "sha256": "173fae673d3220eb3ef7d7d1d583982f0a2e7fe4226f3ffa8caa3bbccd3826d1"
+      },
+      "branch": "alternating-140",
+      "level": 1,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-140-level-1-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24320,
+        "git_blob_sha": "4c83924393e573f77cdd6c760a9ae034e92742e1",
+        "sha256": "4fb7aedbd02da26f3b90d5e3d7c93db5153b5c4cc9bfff44e27f0ba723acd859"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48275,
+        "git_blob_sha": "ed1b7db50de3e0f11c505cc9e63d7ea3a136e242",
+        "sha256": "fad73e5f19dee9c3b864695e57e60d9d3e39e9e7b9521a1e6a6e688122c41ab2"
+      },
+      "branch": "alternating-140",
+      "level": 1,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-140-level-2-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8585,
+        "git_blob_sha": "ad2eb95e78ef66ddac23206942b176c6dfcd0f95",
+        "sha256": "cd8ce1922975cbe3269904be9462529271f2821cfd53f900e39ed23437093592"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13989,
+        "git_blob_sha": "85c9ef44585d3464eda8c2194dd587aad5e1196b",
+        "sha256": "f3845fbba223eb9b0d84f902442b180c994a95df6417c896cd20c0916c86a387"
+      },
+      "branch": "alternating-140",
+      "level": 2,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-alternating-140-level-2-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24197,
+        "git_blob_sha": "8c161b2acf6b8a53bb14e655e2095690f35bebcf",
+        "sha256": "681bcc990f00a8417194152c5b1940c02c76ccb26b214fde760044940db46b05"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48457,
+        "git_blob_sha": "e10aa6e314a7fc4103cdbddfe8bc300d40fbbfad",
+        "sha256": "d040075328d74c304795448f3fb42d1ceb59d64683f5ad6f3e953fa0fbed454f"
+      },
+      "branch": "alternating-140",
+      "level": 2,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-130-level-0-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8282,
+        "git_blob_sha": "1f325859f71476415ce152a69095d3371b4ae25d",
+        "sha256": "7bb6e5f13a02916ec014c8769e4187bce6586dfac0987c9543f1552b9a13a7ab"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13885,
+        "git_blob_sha": "6ddd0dcec7336de09d7ab588f9ca11038e7ccc8d",
+        "sha256": "f3b2c1b0a3dea2db4c38dab5f86b9f12118006f551def1e511e0db10476a7ceb"
+      },
+      "branch": "forward-130",
+      "level": 0,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-130-level-0-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24531,
+        "git_blob_sha": "a6f9682037d90ee80c38ab854d7f582dc3bdf7c3",
+        "sha256": "8e8e73caf367da01bf96ac12e90a50ef6381b743f50c7ae31df6a6c8b1ff2978"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48482,
+        "git_blob_sha": "98c1fabb47451357ddc55c00add68786ffec45f3",
+        "sha256": "e4b7649ad90bc91effe59848cd09d242708cec127eb099c26943b8e5a91cce24"
+      },
+      "branch": "forward-130",
+      "level": 0,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-130-level-1-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8431,
+        "git_blob_sha": "9e655a69e54d0af48f403f790898327cc5ad7a94",
+        "sha256": "2fa261f6007709eb1fe91a80035dbda2d41515d780bf19e24718e1eeed68544a"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13935,
+        "git_blob_sha": "e9bc399a169ca35f708a3fab1c12948199dcb577",
+        "sha256": "9e9d6d05f191e5c1470f91369061dc5e90a6f65c92014847e07c3a9b16d11041"
+      },
+      "branch": "forward-130",
+      "level": 1,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-130-level-1-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24389,
+        "git_blob_sha": "1dddb0117733f36a28a1a896d5de69ea715ebba8",
+        "sha256": "3a44e55bbdf322d5ad035ef44a4c902961477e55382804736e526f0023f732ff"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48344,
+        "git_blob_sha": "33da2a742504de0108f024a7d3d4f0363e73a6e8",
+        "sha256": "24adc47480447b0d78506a3de66547fb26c1bda9eeee16975c2f30d77a58b902"
+      },
+      "branch": "forward-130",
+      "level": 1,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-130-level-2-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8636,
+        "git_blob_sha": "20608cf0f9daf38207faf606c7df5c4a89d88a19",
+        "sha256": "ff1f4e2ec4be06c5c9153e0c4ef38e783ec0fdf1005ea561f01dda8670a900e9"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13967,
+        "git_blob_sha": "c8d0ccab887097f8d053f031f2f7add470382746",
+        "sha256": "4b37a00773d7ba39893b0f3c266322bddc46190de9bfea2d935a238daa2780e7"
+      },
+      "branch": "forward-130",
+      "level": 2,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-130-level-2-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24287,
+        "git_blob_sha": "56fc0ffc188a1cc3ad095310c1a3d3c0c8d2d59c",
+        "sha256": "8a22c7372a72fa4c0a5927ad4016424dde662621dee31ed472816e94d1930312"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48547,
+        "git_blob_sha": "d4ae5a769e5b84388cf491a25fb7b5ce45c19dd5",
+        "sha256": "5a0a9964c22dcf02b0afbf89ca3adf025114d7891242e33e3d51231a86aae4c6"
+      },
+      "branch": "forward-130",
+      "level": 2,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-140-level-0-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8284,
+        "git_blob_sha": "6edbc982c1c821b9cf963c0e3dd55a0ade5e49a8",
+        "sha256": "950c8e05e936c57075b3dbaf942528b2bf87be78036659595fb2ec1825d1d909"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13885,
+        "git_blob_sha": "bfc274818a4eadf4408a8a1f826f978bf8c5082d",
+        "sha256": "ecb059f941700fae4b8c2f629bba4a5030a5a13bb0253de1e1c61116eb57349e"
+      },
+      "branch": "forward-140",
+      "level": 0,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-140-level-0-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24529,
+        "git_blob_sha": "1ab1b7dfd6044054a5d7668cc3942c79aa639de0",
+        "sha256": "07815b57af3b67af3212fb476531f4dd5a7ae22fb60e07ccefe729a2bfc467d7"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48480,
+        "git_blob_sha": "34b6c47966003998aebfabccb53d36ed635e341c",
+        "sha256": "e7014a0de1aa5b1b10c3ad1571dd7685d9cbdf11a11f205f4953bca9e3bd0efa"
+      },
+      "branch": "forward-140",
+      "level": 0,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-140-level-1-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8439,
+        "git_blob_sha": "6017daed7028a17fe8a400b8f5b779fda3f39f40",
+        "sha256": "2ca4e871a261f2a65338526d57688a7bb2f4afe02962db5bf652471afd618626"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13935,
+        "git_blob_sha": "90440265287c849fc83c4e03971c5777b7143063",
+        "sha256": "13784f045e5e70a27ef1f771f967665ac5bbd25f9b2c8c34bb59f2f35e90f911"
+      },
+      "branch": "forward-140",
+      "level": 1,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-140-level-1-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24379,
+        "git_blob_sha": "6b2d5982c287dce41cf1683daec7a4bd19180e6b",
+        "sha256": "f5c9292c7c7e53f427555d0a843b40aa4cc33525fcfb6577c8eec4c8c9eff014"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48334,
+        "git_blob_sha": "a407322da7e8d14f5be28d88592ab6351af0a8d2",
+        "sha256": "8c22b1441a22fa0fe5a4b4360a36f32b920fd28cb0408b3e4064db0d1665b50d"
+      },
+      "branch": "forward-140",
+      "level": 1,
+      "kind": "surface"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-140-level-2-rings.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 8640,
+        "git_blob_sha": "45fd6f72dad7d32f0b0bc3a7ef12b4055c2aada3",
+        "sha256": "d1c3d4754dcec0620e7e2ede5da60491a734032e90595c2d5def20f687d53a13"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 13955,
+        "git_blob_sha": "5a432bf98f2418fc1b22d0130dbc5ed1a0b8f3b5",
+        "sha256": "8db7d718df3a7d0ca66e293cecb06b78a18e56ab9eeeca8d3a52ab43e53290b6"
+      },
+      "branch": "forward-140",
+      "level": 2,
+      "kind": "rings"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-forward-140-level-2-surface.json",
+      "current": {
+        "commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+        "bytes": 24300,
+        "git_blob_sha": "961f2c81cb6f891c9b8acbe4483b62cc3fbed74e",
+        "sha256": "acb325f3c8db19f5459578b4298a34aac186e5244205a90c3e6712d095de44a9"
+      },
+      "original": {
+        "commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+        "bytes": 48560,
+        "git_blob_sha": "018a0cbc6f33135a2276944a522a4f035061e8f6",
+        "sha256": "8747ff4f2a33f6cf92e2ae4d998f8016c533a2a8c70ddaee74fb29a9961d0ccf"
+      },
+      "branch": "forward-140",
+      "level": 2,
+      "kind": "surface"
+    }
+  ],
+  "archive_recovery": {
+    "reader": "topics/visible-flex-larger-amplitude/scripts/restore_r766_completed_output.py",
+    "variants": [
+      "current",
+      "original"
+    ],
+    "current_commit": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+    "original_commit": "2e27068e0126f7079eb72cdcbb827a8e9d71f203",
+    "policy": "Whole original and current objects remain at exact public Git commits and paths. The optional complete reader checks metadata then whole bytes/SHA256/Git before writing a fresh file. No archive replay or numerical rerun is required before retirement."
+  },
+  "outcome_preservation": {
+    "complete_proof": "topics/visible-flex-larger-amplitude/results/R766-critical-curvature-zero-and-common-right-cauchy-ribbons.md",
+    "complete_actual_conclusion": "topics/visible-flex-larger-amplitude/notes/2026-11-28-R766-common-rigid-sector-and-complete-cyclic-rings.md",
+    "complete_index": "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-index.json",
+    "statement": "All four actual original branches naturally returned zero with all twelve levels and twenty-four reports complete. All13 ring phases and25 full-surface/interpolation phases remain in fixed historical objects. The complete original result and index retain the failed metrics/curvatures, Cartesian fallback counts, nonconvergence and qualified exact-domain facts. No full-topic solution or general impossibility theorem is asserted."
+  },
+  "consumer_review": {
+    "role": "Complete bounded R766301-entry consumer and actual input review",
+    "path": ".github/publication/visible-larger/r766-ended-reproducible-output-consumer-review.json",
+    "name": "r766-ended-reproducible-output-consumer-review.json",
+    "bytes": 89156,
+    "sha256": "1d45d68479c207bf107eeb914622f4cfae893ee9d04ddb4ad3aa8b91cffb6782",
+    "git_blob_sha": "a412773f14af7e8d583607e6c82072a3c99ae460"
+  },
+  "accounting": {
+    "target_files": 24,
+    "current_target_bytes": 394107,
+    "original_historical_bytes": 748482,
+    "previous_formatting_savings_recounted": 0
+  },
+  "protected_unchanged": [
+    "All thirteen complete original source files, original full literal parameters and analytical input chain",
+    "R766 complete proof, actual full result note, original launch inventory, index and workflow",
+    "All active Run156/157 science, original/raw recovery parents and observations",
+    "Prepared Run154/155 complete inputs",
+    "36,37,43,46,48,49,oldR48,RET63,RET75 and every true or unknown recovery parent",
+    "R771 consumed and R774/R764 separately pending retirement scopes"
+  ],
+  "execution_record": {
+    "scientific_execution": false,
+    "scientific_replay_required_before_retirement": false,
+    "large_body_or_binary_read": false,
+    "split_or_encoded_scientific_values": false,
+    "refs_mutation": false
+  }
+}
