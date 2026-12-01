@@ -97,3 +97,9 @@ root全文复核修正后的R1232并核DLMF原实数Airy式。一次选择真实
 两个已结束owner仅共享与原wait4逐字相同的command/scope/PID/wrapper/起始字段；真实exit分别−9/0、全部独有launch信息和完整命令仍在原题wait4原件。root独立整件逆还原3610/3816B，reader五处精确逆diff复原2037B旧源，112旧alias的当前Git/三key全核未改；增量reader后净4953B。五完整原件及完整spec/独立逆证留控制树；未知2项不动。无科学执行、无参数削减、无科学原件外迁。
 
 本条公共Actions真实CLI pull于2026-12-01T01:38:33.862206+00:00至199cbea817dd134e714a517551449cf852b39dc2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET166-B — Astra-larger-e4e2a2bf-20261126
+
+Run25原76082B历史note仅一个GitHub launch API块内3个完全相同actor/repository副本改引用；完整对象仍在同块、全部唯一API值与块外数学/源参/真实观察逐字不变。root整件逆核13346B原API及76082B原MD完全一致；当前官方run46099929359 completed/cancelled，原当时in_progress/null原样保留，不推科学结局。扣2041B新reader净3996B，两完整原件留控制树。R1236/1237完整证明已核但仍待合法容量，Run157原科学预算整包已备未运行。
+
+本条公共Actions真实CLI pull于2026-12-01T01:38:37.683168+00:00至465a8b50cd17f3b908fd66de8bdf852d51f3d9f5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
