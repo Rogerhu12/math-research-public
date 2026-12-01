@@ -503,3 +503,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：固定K素生成元α用2/7/137射类同余构造i″=ai+bj、a²+7b²=137，使新旧2环面在原双32标架稳定子内共轭且137试函数原样。仅添一个全分裂l分母，两F球各离新apartment一边；真(l−1)邻边式及固定残值2√l−z0−z0⁻¹证明全部p角的两个归一球比为单位（只排有限研究p）。真dyadic unit型由I′/K′角色分解实现，joint Kummer可避Mellin有限根。全局中心值和原有号收缩仍待。 [完整证明](../results/R1082-a-rational-change-of-embedding-matching-the-physical-dyadic-orientation-and-both-spherical-neighbors.md)。
 
 已证明：在真ST/BDP格保留反圆权W，完整horizontal trace为aug Pq=([π]²+[barπ]²)Pr；Hsieh在原Teich分支给固定Pr的μ=0，虽Pr(0)=0。归一四次Katz全阵列精确Qq=Pq²+((q−1)²/(qm))[q]²Pr²N_C，修正每系数被pa整除。以Pr局部化后由增广EP_r唯一选平方根，因Λ/pa上Pr无零因子再返回原整格，随后W=0恢复全部m个原Aq系数和首矩，无m除法或错误特化Pr⁻¹；仍未给q非零。 [完整证明](../results/R1082-recovering-the-full-elliptic-angle-array-from-the-vertically-deformed-quartic-katz-measure.md)。
+
+已证明：新q同时惰于K=−7、I=−1且pa∥q+1时，完整136属/两32旗/全部Hall的通常κq在whole usual bad假设下为零。直接由N_uP′=0、F_u²=[−u]和真下降cocycle得sing=F_u finite，两个本征线上±1，不套Darmon特设a_u条件；四维正tester在q,t双零后仍本原，第三u异号/异阶满配对矛盾，原a不损。原全log/p首矩非零即整个通常Sha有限；非零仍欠。 [完整证明](../results/R1082-an-inert-kolyvagin-prime-in-both-cm-fields-tests-the-entire-usual-sha-group.md)。
