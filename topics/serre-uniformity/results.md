@@ -1,5 +1,7 @@
 # 结论索引
 
+- **真实负列的有限Hecke唯一恢复与完整whole增广行列式**：[R1759](results/R1759-original-finite-good-Hecke-negative-numerator-and-whole-bordered-determinant.md)在v_pη≥2、固定权四Weston有限例外之外，原有界负C经Ha^(2p−1)降至实际级36权3p+1；好素ℓ≤24p+12、每行j≤18p+6，加原a_p=0和同一a_ℓ₀=1，已唯一决定整C_ray modp²。证明在真实剩余Hecke像用同级2/3去倍与θ/Sturm，再以固定h的非对角H¹维一及1699奇窗单射；模p²只用真实解存在和两次剩余核，不假整好代数饱和。真独立m−1行A与归一L₀给单位Δ，原完整Ny恰为指定增广det/(−pΔ)，三CM/物理尺度/G★/whole合计及共同δ全保。负端不再需要逐素Artin值作为外输入；该指定末行非零仍开，t1非齐次和浅第三端未删。
+
 - **全内SS双Hermite与整个正CM分子的唯一恢复**：[R1758](results/R1758-original-all-supersingular-Hermite-rows-and-unique-positive-CM-numerator.md)沿每个真实内SS节点的7同源链，以互素核逐项交换把原特征零T_p=0运输到同一已付Gauss对应。保未知p²低升，在n_i=2p−i−2的p+1行中逐项消去；n=2p与整体先除p的n=2p−1两真行，准确强迫剩余H在每个P根有双零。结合1757的B1值，degH≤2k−1只余(1−B)P²；原a₁=1杀最后B(1−B)P³标量，遂唯一恢复整个真实C_K modp²，包括旧节点未定的正则部。全部抽取只到t^(3p+2)，不输入高权其它Fourier槽；七核、微分、full-six及两异常binom均保。可直接代原whole正臂，但负臂/G★/第三端和指定Ny楔非零仍待支付。
 
 - **原Gaussian三高槽、完整粗盘中项及K₈本位零**：[R1756](results/R1756-original-Gaussian-canonical-carry-and-three-cuspidal-Hurwitz-slots.md)从原canonical log的Wilson进位与有限Padé/Vandermonde证共同κ=0，三个真高槽为G_(e−4p)=−D₁^p/(5β)、G_(e−8p)=−D₂^p/(9β)、G_(e−6p−2)=−S₄^p/(4β³)。D₁=δG_(p−5)、D₂=δG_(p−9)，S₄=(δ³G_(p−9)−25AδG_(p−9)/3)/126；中间槽以五次矩的Cartier和原σ的Kronecker热式全付，保所有微分/Weil/Frob尺度。已发表K₈=0的A_(ω⁻⁴)=0配Ribet使p|B_(p−5)时原整第二χ单位线本位零。两Bernoulli同时零下D₁非零排非中心；D₁0、D₂非零仍留真T_*=−9(S₄/D₂)^p/(2β²)，两quartic支合覆盖Fp，不能靠平方性删它。D₁D₂皆零仍看S₄；三个皆零及CM中心深盘保留。150项det非零仅有限证据，O6未关。

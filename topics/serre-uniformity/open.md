@@ -8,11 +8,15 @@
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
+[R1759](results/R1759-original-finite-good-Hecke-negative-numerator-and-whole-bordered-determinant.md)在v_pη≥2、固定权四Weston有限例外之外，原有界负C经Ha^(2p−1)降至实际级36权3p+1；好素ℓ≤24p+12、每行j≤18p+6，加原a_p=0和同一a_ℓ₀=1，已唯一决定整C_ray modp²。证明在真实剩余Hecke像用同级2/3去倍与θ/Sturm，再以固定h的非对角H¹维一及1699奇窗单射；模p²只用真实解存在和两次剩余核，不假整好代数饱和。真独立m−1行A与归一L₀给单位Δ，原完整Ny恰为指定增广det/(−pΔ)，三CM/物理尺度/G★/whole合计及共同δ全保。负端不再需要逐素Artin值作为外输入；该指定末行非零仍开，t1非齐次和浅第三端未删。
+
+[负端有限化前态](open-archive-2026-12-01-before-finite-negative-Hecke.md)逐字保旧1757长摘要及全部前文。
+
 [R1758](results/R1758-original-all-supersingular-Hermite-rows-and-unique-positive-CM-numerator.md)沿每个真实内SS节点的7同源链，以互素核逐项交换把原特征零T_p=0运输到同一已付Gauss对应。保未知p²低升，在n_i=2p−i−2的p+1行中逐项消去；n=2p与整体先除p的n=2p−1两真行，准确强迫剩余H在每个P根有双零。结合1757的B1值，degH≤2k−1只余(1−B)P²；原a₁=1杀最后B(1−B)P³标量，遂唯一恢复整个真实C_K modp²，包括旧节点未定的正则部。全部抽取只到t^(3p+2)，不输入高权其它Fourier槽；七核、微分、full-six及两异常binom均保。可直接代原whole正臂，但负臂/G★/第三端和指定Ny楔非零仍待支付。
 
 [全正则前态](open-archive-2026-12-01-before-all-CM-regular-slots.md)逐字保旧1753长摘要及本轮前文。
 
-[R1757](results/R1757-original-inert-Hecke-CM-trace-forcing-and-complete-affine-Pade-readout.md)由同一特征零CM的真T_p=0给整外行，旧k节点明确只恢复P3、χ与两尾，不重复计独立障碍。新增向下n=2p−3r（含r=a,n=p−1）逐槽迫原𝒫的前a项∈p³；n=2p因此消去未知p²低升，实际C_K(1)/(pα)=P(1)P₀²/B₀·[X^(a−1)]H₀²。在B1而非旧B0/内P节点，改变pαBP保旧行却使新行变化单位，故确多一真正则读数。另𝒫(0)/p³=−αP(1)^(2p+2)/(6B₀²)为单位，仅属特征零参考，不偷用于仅知modp²的whole。尚未由新读数排指定Ny，共δ/G★/第三端仍保。
+R1757的真正新增B1正则读数及参考𝒫(0)恰p³已付；1758进一步付整个正端。旧k节点只恢复P3，不计独立障碍；参考p³不得外推仅modp²的whole，全文与前态保原式。
 
 [R1755](results/R1755-original-second-layer-period-parameter-global-Cartier-and-whole-transpose.md)将1753真τ₂的辅助准备消去，实际低窗τ₂/c=E(pF/(tG))。在真反向环带控制全部Gauss负位后，相对Cartier逐普通/SS/t0/b0/三Tate尖给Eη/W=c₀−μR/(3P₀²P)；原Norm锁c₀=−μe_tr/3。因此τ₂/[μ]=Ξ(W(1−p(e_tr+R/(P₀²P))/3))模p²，所有高p倍槽均由已定R/P和物理首位决定。两整J的差/p经(8)转置，(9)准确回原Ny、G★及共同δ；先whole合并再I内/p，第三端及两导零支不撤。消除了辅助参数，不以全域留数单位、非恒R/P或第二层迹断指定失配。
 
