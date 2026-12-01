@@ -55,7 +55,7 @@ root于2026-12-01T19:50:24.402237+00:00在公共Actions临时partial sparse clon
 - **160 unit2。** 全25203B reader log已读：科学3861 rc0、上传HTTP404、真ledger1232896B及256新/总768盒分记，未完。完整原件receipt见下。
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
 
-<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull e03733003f02d6de5c12d4216403c4c91d28dc52
+<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull 949355b7005c7d2ea731ed27014c2da4a02da7dd
 
 - **R1288。** 精确同g且具原时间正则时，截圈曲率半周期对称迫全刚并有均曲率能量恒等式；无对称/C²仅连续未排。[全证索引](results/INDEX-after-R874.md)。
 
