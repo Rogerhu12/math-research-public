@@ -133,7 +133,10 @@ if __name__=="__main__":
     p.add_argument("packet",type=Path);p.add_argument("out",type=Path);p.add_argument("--expected")
     p.add_argument("--use-r440",action="store_true")
     p.add_argument("--geometry",type=Path);p.add_argument("--angles",type=int,default=1024)
+    p.add_argument("--radius",type=Q,default=RADIUS)
     p.add_argument("--split",type=int,default=4);p.add_argument("--tau",type=int,default=32)
     a=p.parse_args()
     if a.angles<64 or a.angles%4 or a.split<1 or a.tau<1:raise ValueError("invalid full grid")
+    if a.radius<=0:raise ValueError("positive offset radius required")
+    RADIUS=a.radius
     raise SystemExit(integrate(a))
