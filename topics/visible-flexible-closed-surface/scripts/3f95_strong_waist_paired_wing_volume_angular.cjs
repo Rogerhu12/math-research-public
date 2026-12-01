@@ -32,7 +32,7 @@ function radial(g,cap){
 }
 function anchor(rows,world,u,beta){
  const [c,b]=I.trig(u),er=[[c,b,zero],[n(b),c,zero]],Z=[[zero,zero,one],[zero,zero,zero]];
- const cap=nativeChart(5,q(16,25),false,beta),ends=rows.map(r=>r[32]),u0=ends[0][0],u1=ends[1][0];
+ const cap=nativeChart(0,q(9,25),false,beta),ends=rows.map(r=>r[32]),u0=ends[0][0],u1=ends[1][0];
  const A=[0,1].map(o=>vec(j=>s(k(.5,a(u0[o][j],u1[o][j])),m(er[o][j],cap.r[0]))));
  const B=[0,1].map(o=>vec(j=>s(d(s(u0[o][j],u1[o][j]),k(2,cap.z[0])),Z[o][j])));
  const base=(g,r,o,j,ab)=>a(a(m(er[o][j],g.r[r]),m(Z[o][j],g.z[r])),a(m(A[o][j],ab[0][r]),m(B[o][j],ab[1][r])));
