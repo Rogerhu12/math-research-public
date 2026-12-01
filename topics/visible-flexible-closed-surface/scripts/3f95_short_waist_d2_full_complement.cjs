@@ -52,9 +52,22 @@ function ring(side,v,plane,flat) {
  const w=Math.hypot(rv,zv),wv=(rv*rw+zv*zw)/w;
  return {r,z,rv,zv,rw,zw,w,wv};
 }
+function coefficientEnd(body,n,offset) {
+  const spectra=body.rows.at(-1);
+  return Array.from({length:n},(_,i)=>{
+    const angle=2*Math.PI*(i+offset)/n;
+    return Array.from({length:3},(_,order)=>Array.from({length:3},(_,axis)=>{
+      let value=0;
+      for(let k=0;k<spectra[axis][order].length;k++)value+=spectra[axis][order][k]*(axis===1?Math.sin(k*angle):Math.cos(k*angle));
+      return value;
+    }));
+  });
+}
 function full(options) {
- const {angles:n,delta}=options,b=1+delta,M=nativeRows(options),bg=M.native.at(-1).jets;
- const cut=resample(bg,n,options.offset||0);
+ const {angles:n,delta}=options,b=1+delta,provided=options.fixedBand;
+ if(provided && provided.knots.at(-1)!==b)throw Error('cut field does not end at this radius');
+ const M=provided ? {native:[],res:null} : nativeRows(options);
+ const cut=provided ? coefficientEnd(provided,n,options.offset||0) : resample(M.native.at(-1).jets,n,options.offset||0);
  const facets=[[1,b,0,-1,0],[1,1.12,1,-1,1],[-1,0,1,-1,0],[-1,1,0,1,0],[1,1,1.12,1,1],[1,0,b,1,0]];
  let S=0, rows=[];
  for(let j=0;j<facets.length;j++) {
@@ -133,7 +146,10 @@ function full(options) {
      for(let l=0;l<3;l++){
        const L=HH(1-x,[a[0][l],-a[1][l],a[2][l]]),R=HH(x,[b[0][l],b[1][l],b[2][l]]);
        const q=R.map((v,k)=>v+(k===1?-L[k]:L[k])),[s,sd,sw]=scalar(zz,row.sgn,l);
-       no[0][l]+=s*q[0];no[1][l]+=s*q[1]+sd*q[0];no[2][l]+=s*q[2]+2*sd*q[1]+sw*q[0];
+       const om=Math.PI/S,ph=Math.PI*x,si=Math.sin(ph),co=Math.cos(ph),alpha=options.innerRelease||0;
+       const g0=1-alpha*si**4,g1=-4*alpha*om*si**3*co,g2=-4*alpha*om**2*(3*si*si*co*co-si**4);
+       const t0=s*q[0],t1=s*q[1]+sd*q[0],t2=s*q[2]+2*sd*q[1]+sw*q[0];
+       no[0][l]+=g0*t0;no[1][l]+=g0*t1+g1*t0;no[2][l]+=g0*t2+2*g1*t1+g2*t0;
      }
      return no;
    });
@@ -141,4 +157,4 @@ function full(options) {
  }
  return {tables,S,band:M.res,native:M.native};
 }
-module.exports={full,ring,resample,nativeRows};
+module.exports={full,ring,resample,nativeRows,coefficientEnd};
