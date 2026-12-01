@@ -4,7 +4,7 @@
 
 ## 复现和文件
 
-脚本为 `scripts/resume_a1252693/geometry/phase_mesh.py`，输入参数 `--tensor`、`--field`、`--basis` 分别取 R153 的原肩、原全帽与本轮准确连接基；`--out` 指定外部输出目录。脚本核对三个完整 SHA-256 后才工作。NumPy 2.3.5、SciPy 1.17.0、mpmath 1.3.0。独立专用 Actions 工作流 `.github/workflows/held10-a1252693-q151-meshes.yml` 重取三个不可变原包、准确重建连接基并输出网格，因可重算数组不得提交仓库而新增此工作流。运行身份待真实回执后补记。
+脚本为 `scripts/resume_a1252693/geometry/phase_mesh.py`，输入参数 `--tensor`、`--field`、`--basis` 分别取 R153 的原肩、原全帽与本轮准确连接基；`--out` 指定外部输出目录。脚本核对三个完整 SHA-256 后才工作。NumPy 2.3.5、SciPy 1.17.0、mpmath 1.3.0。独立专用 Actions 工作流 `.github/workflows/held10-a1252693-q151-meshes.yml` 重取三个不可变原包、准确重建连接基并输出网格，因可重算数组不得提交仓库而新增此工作流。实际成功运行 [46635492522](https://github.com/Rogerhu12/math-research-public/actions/runs/46635492522)，job 142600762606，artifact **15480168552**，ZIP SHA-256 `caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735`。根已重新下载，完整summary逐项相同，并逐网格核验字节与SHA。该作业实际pull/read提交 `236d3224de52a01701abd2a89fd63816f095267a`、`eac761d3e3d82e6dcaab4ac8d48025cd1b50b53d`，每次根/题README差异为空。
 
 | t | 文件 | 字节 | SHA-256 |
 |---:|---|---:|---|
