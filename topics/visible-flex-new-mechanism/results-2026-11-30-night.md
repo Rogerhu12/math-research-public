@@ -75,3 +75,5 @@
 - [正K帽、法管与实际材料相对框](results/R938-positive-curvature-cap-control-from-the-normal-tube-and-the-relative-material-frame.md)：完整帽刚姿余量双积分界及两真实第一型/二jet连接版本，保自由两帽、严格区分C0近g。
 
 - [错位平行圆盘、完整厚球面与非旋转初始第一型](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)：全reach/材料幅/正像差已证，六源从真正新初g求完整全时三Gram。
+
+- [B两坐标旋转的真实0+0返回](notes/2026-12-01-r940b-two-coordinate-rotation-fields-on-both-real-positive-frame-paths.md)：保留两实际P/q，后继以两非交换有限旋转和Green材矩生成整球位置。
