@@ -113,11 +113,19 @@ jobs:
           set -euo pipefail
           "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_rich_curved_rotational_discriminant.py" "$W/waist-design/field.npz" --rad 512 --arc 8192 --depth 9 --out "$W/discriminant.json"
           sha256sum "$W/discriminant.json"
-      - name: Solve the cooriented threefold physical circular Cauchy front on each actual curved wall
+      - name: Construct two-sided physical positions at both curved-flat junctions with 36 angular frequencies
         if: ${{ always() && steps.metric.outcome == 'success' }}
         env:
           PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
         shell: bash
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_rich_curved_nonaxis_cauchy.py" "$W/waist-design/field.npz" "$W/curved-cauchy" --start .023 --ends .08 .18 .33 --alpha .04 --modes 36 --angles 192 --spacing .0012 --step .00065
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_rich_curved_join_cauchy.py" "$W/waist-design/field.npz" "$W/join36" --alpha .075 --frequency 2 --modes 36 --angles 168 --inward .06 --outward .05 .10 .18 .28 --step .0005 --spacing .0014
+      - name: Refine the same cooriented circular data to 72 angular frequencies and twice the radial resolution
+        if: ${{ always() && steps.metric.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_rich_curved_join_cauchy.py" "$W/waist-design/field.npz" "$W/join72" --alpha .075 --frequency 2 --modes 72 --angles 294 --inward .06 --outward .05 .10 .18 .28 --step .0003 --spacing .0007
