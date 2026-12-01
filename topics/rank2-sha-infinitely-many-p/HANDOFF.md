@@ -50,10 +50,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-exact-rank-two-primary-sha-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-sha-prescribed-heegner-fields-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-exact-rank-two-primary-sha](results/R1082-exact-rational-rank-and-the-entire-two-primary-sha-of-the-original-curve.md)：固定E137 exact rank2、whole Sha[2∞]=0；两真点full2下降填满Sel2，free MW中odd index。有限2处不闭无穷p门。 正文ae48d8576f9983077ab75ddd94a97f96e7b23b56；执行端不可用期间依根8/17以Contents小文本发表。
-
-[original-hall-height-sha-independence](results/R1082-a-height-bound-for-independence-in-sha-of-near-midpoint-original-circle-classes.md)：近半阶j=e/2−1−r∈[1,p^η]的原q圈WC像真独立（≤p^τ，τ+2η<1/67）；Weil短乘子+Gauss+小倍数MW高度证。j0仅子集和界；落窗频率未知。 正文9730f8fc71f19fef6f5325802498063ad154d056；执行端不可用期间依根8/17以Contents小文本发表。
+[original-sha-prescribed-heegner-fields](results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)：每个原Sha[p]类有固定strict q代表，可由无穷互相独立degree-p原满导Heegner域各单点socle实现，even阶≤初r。其Q上degree-p实子域也逐个分裂该类；仍兼容divisible Sha。 正文d49b9475b8837fcfee277a0ee97d2aced12db500；执行端不可用期间依根8/17以Contents小文本发表。
