@@ -1,0 +1,372 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registration": 4171,
+  "run": 46561771349,
+  "job": 142350737345,
+  "attempt": 1,
+  "execution": {
+    "invocation": "ISP-8542-20261201-unit211-whole-phi-zero-seven-original-p18-beta2-fixed-target-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "72ee28e46e68d1aa88875e5110501d0c0fd94582",
+    "sourceSha256": "0126d4f48efd80ac3c488d2af497c12d14d4839c19abed801591e74762953bd5",
+    "sourceBytes": 41880,
+    "inputSha256": "45816fce46fad7e67f0189010da6d349055baab2088754ed6941fd5240fb2e38",
+    "inputBytes": 18731,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-12-01T02:32:10.087183+00:00",
+    "endUTC": "2026-12-01T02:33:29.718484+00:00",
+    "elapsedSeconds": 79.63117359799992,
+    "returncode": -6,
+    "externalTimeout": false,
+    "peakRSSKiB": 1025560,
+    "stdoutBytes": 3242,
+    "stdoutSha256": "c4d34c66622ba56efa66c91adc0b554b33136f06339aefe82208e490210e7390",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualReturnedStages": [
+    {
+      "elapsed": 0.030464865999988433,
+      "goal": "a2*S0^18*S1^36",
+      "kind": "START",
+      "max_address_space": 1073741824,
+      "max_seconds": 120,
+      "phase": "whole QQ[alpha]/(alpha^2+alpha+1)",
+      "version": "unit211-whole-phi-zero-seven-original-p18-beta2-first-v1"
+    },
+    {
+      "checked_identities": 54,
+      "elapsed": 11.511662307999927,
+      "kind": "ALL_SEVEN_ORIGINAL_SOURCES",
+      "labels": [
+        "L_e",
+        "L_Y",
+        "L_W",
+        "H_B",
+        "q_Acom",
+        "epsilon_theta",
+        "Q_e",
+        "Q_Y",
+        "Q_W",
+        "P0_unsquared"
+      ],
+      "original_label_count": 10,
+      "phi_edges": 0,
+      "profiles": [
+        {
+          "degrees": [
+            1,
+            24,
+            1,
+            0,
+            0
+          ],
+          "sha256": "fcc50553ea90ef828ab82d5353a9a4a76b7fc21a90aea46b30c7c179fe08fe51",
+          "terms": 92
+        },
+        {
+          "degrees": [
+            1,
+            21,
+            6,
+            0,
+            0
+          ],
+          "sha256": "aebfa9e88b70d6c17f491812cd46f7d846d6803220efbe17c0b85f3480ffb5e4",
+          "terms": 294
+        },
+        {
+          "degrees": [
+            1,
+            24,
+            5,
+            0,
+            0
+          ],
+          "sha256": "a2a637808ad0a0d46bffe653cba6cd81c73a5922e1e619cd7d62002609e7e98c",
+          "terms": 276
+        },
+        {
+          "degrees": [
+            1,
+            40,
+            18,
+            0,
+            0
+          ],
+          "sha256": "ea761d48ff36c713dc40e65fa48367d2c94b0effad4fe4a5d721572cf4bf14db",
+          "terms": 936
+        },
+        {
+          "degrees": [
+            1,
+            42,
+            17,
+            0,
+            0
+          ],
+          "sha256": "8e314a8445e5e7a17d6cf8c0fefc9fcfad3dbb9556b685deb3ba64cca8bcff2c",
+          "terms": 902
+        },
+        {
+          "degrees": [
+            1,
+            43,
+            17,
+            0,
+            0
+          ],
+          "sha256": "8b85ba08ce2bbf6b88f9681b918e3c0ded5de6584ce44a05f75b9059f5b41632",
+          "terms": 902
+        },
+        {
+          "degrees": [
+            1,
+            18,
+            0,
+            0,
+            0
+          ],
+          "sha256": "c1eec005855edfafcccb76e44fb27a79d3a6498f8e2bb5227515572a1befea30",
+          "terms": 38
+        }
+      ],
+      "rational_nodes": 6699,
+      "source_count": 7,
+      "source_support_exponents": [
+        [
+          0,
+          12,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          6,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          7,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          12,
+          11,
+          2,
+          8,
+          3,
+          3
+        ],
+        [
+          2,
+          14,
+          11,
+          2,
+          8,
+          3,
+          3
+        ],
+        [
+          2,
+          14,
+          12,
+          2,
+          8,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "beta_quadratic": {
+        "degrees": [
+          4,
+          8,
+          2,
+          0,
+          0
+        ],
+        "sha256": "e90b9307d82e77dab5cc6e210386022b444e8058bee04bc90bfec01c6fe120c9",
+        "terms": 84
+      },
+      "elapsed": 11.515743896999993,
+      "kind": "P18_AND_FIXED_SUPPORTS",
+      "p18": {
+        "degrees": [
+          1,
+          18,
+          0,
+          0,
+          0
+        ],
+        "sha256": "e3cfecd94c3fc869dcf8ddb197c4e4051b7d6d6be4ac97e4ba7e2b19647b748d",
+        "terms": 37
+      },
+      "p18_P0_two_way": true,
+      "p18_Phi_forward": {
+        "degrees": [
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        "sha256": "84e54ee2e25a5d1cbb7c991de9ea661efa78cba2202be0ff50b1513b3d775404",
+        "terms": 19
+      },
+      "support0": {
+        "degrees": [
+          2,
+          6,
+          0,
+          0,
+          0
+        ],
+        "sha256": "28a0efe976b5df4ec6f7713b9bb4009bc1eff699767c4b912c434fba50672c82",
+        "terms": 18
+      },
+      "support1": {
+        "degrees": [
+          4,
+          8,
+          4,
+          0,
+          0
+        ],
+        "sha256": "ac8ea67100d0b010e3fb8769bd0e9b1818bdb12c8219e94f89b0e6f4f287c526",
+        "terms": 122
+      }
+    },
+    {
+      "Euclid_edges": 27,
+      "Euclid_returns": 2,
+      "bad": {
+        "degrees": [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "sha256": "56ebf96e9d29ef3adde121f95e8222e5ebfe5e0ca06a1dc60044e27e55f3bf02",
+        "terms": 3
+      },
+      "elapsed": 39.658046463000005,
+      "field_inverses": 29,
+      "full_multiplicity": true,
+      "good": {
+        "degrees": [
+          1,
+          16,
+          0,
+          0,
+          0
+        ],
+        "sha256": "e5b28071b62c03b7eaff128d14218b4c139a16c94ab25957b9c6a48de681b3c0",
+        "terms": 33
+      },
+      "kind": "PURE_SUPPORT_COMPLETE",
+      "planned_beta_dimension_over_phase": 32,
+      "pure_good_degree": 16
+    },
+    {
+      "QQ_dimension": 64,
+      "a2_positive_return": true,
+      "denominator_inverse_only_pure_support": true,
+      "elapsed": 39.68865864499992,
+      "field_dimension": 32,
+      "kind": "BETA_MONIC_ENVIRONMENT",
+      "monic_beta": {
+        "degrees": [
+          1,
+          15,
+          2,
+          0,
+          0
+        ],
+        "sha256": "031f8c807e1c4dfe479b60767c5405dbf1b6586007819babc3a11c9312e8c6d5",
+        "terms": 34
+      }
+    },
+    {
+      "QQ_dimension": 64,
+      "columns": 448,
+      "elapsed": 52.60943852499997,
+      "field_dimension": 32,
+      "full_columns_sha256": "297189ad72b10076657629852ff7375d9eb4403be976de1fc8cc62fb05a1029a",
+      "kind": "ALL_FINITE_COLUMNS_COMPLETE",
+      "order": "source,beta,t,phase",
+      "reduction_edges": 448,
+      "source_count": 7
+    }
+  ],
+  "lastReturnedStage": "ALL_FINITE_COLUMNS_COMPLETE",
+  "lastStageElapsedSeconds": 52.60943852499997,
+  "allColumns": 448,
+  "QQDimension": 64,
+  "phaseFieldDimension": 32,
+  "goodPolynomialDegree": 16,
+  "badPolynomialDegree": 2,
+  "terminalReturned": false,
+  "frozenUnreturned": [
+    "complete 36-step S1^36 target telescope",
+    "RREF source/augmented ranks",
+    "fixed target membership or nonmembership",
+    "ordinary nine-source return",
+    "unreduced-phase original ten-source terminal"
+  ],
+  "failureClassification": "SIGABRT (return code -6), peak RSS 1025560 KiB near the 1 GiB limit; no stderr or exact abort site. Treat as frozen failed original invocation; no implementation cause inferred.",
+  "noRerun": true,
+  "scope": "pure seven-source theorem stays valid; original HB/marked-Phi-zero graph remains open",
+  "publication": {
+    "status": "pushed",
+    "commit": "72ee28e46e68d1aa88875e5110501d0c0fd94582",
+    "utc": "2026-12-01T02:31:59.904465+00:00",
+    "attempts": 1,
+    "number": 4171,
+    "lastRulesReadCommit": "5d9603c07383e0fadbe9fd6984c5cfa70709614e",
+    "files": 13,
+    "Hbytes": 9908,
+    "Obytes": 28778
+  },
+  "preMathPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "72ee28e46e68d1aa88875e5110501d0c0fd94582",
+    "utc": "2026-12-01T02:32:09.927442+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  }
+}

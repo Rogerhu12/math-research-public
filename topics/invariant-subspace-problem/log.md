@@ -319,3 +319,9 @@
 - 原KM差商−2b²VΔ、LM与未平方HB线性行、ν旧单位付款、N0/Nϑ/Nv全部HB项、e/W与第三N反回逐手推；同4D Dtilde保真实dual与全mean二次交项，不给R/S添mean。p18=(α/c)Lpos+Φt18字面首一及P0反向同Φ理想，纯支持整gcd/全部重数；≤72只是同一新输入常数核，不另报微小度界，不迁物理K/位置/尺度。
 - 七源/十原标签全齐才有限消元；gcd(p18,S0^18)完整重数、全相位系数逆Phi余商、a2Qmon正清一次、全7×(1,α)t^iβ^j列及每个cofactor，固定36步S1/全RREF/唯一外目标a2S0^18S1^36。mixed=BQH+a2C与P18→P0/最后十未约原标签的全部Phi交项有限DAG保；系数payload只RAM。唯一ISP-8542-20261201-unit211-whole-phi-zero-seven-original-p18-beta2-fixed-target-first，Python3.12.14/flint0.9.0、120s/1GiB/外135含全部导入/形成/输出，准确main登记后一次，不预测结果、不重启旧尾。
 - 4170登记main466d980b88e0cecb94897a7e9f733821ffd21eca已由本地git证在origin/main且source/input完整SHA相符；登记pull/read8b57768a00ccce7a171e183ef1d27930d5d9c040于02:22:47.108880。run46560598931/job142346774008/attempt1已完成，实际数学退出/最终尾仍待日志：大日志MCP两次transport closed；CLI REST返回core额度0、reset02:37:17，尊重额度且不重跑数学。02:28:29.422782本地真pull/readdcb61a9f1e5dcd96d818cb935cc2de088151952e，两README无差异；把这些已读提交保本条小回执。
+
+2026-12-01 10:41 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4172只登记4171唯一真实结果及冻结，无新数学执行。main72ee28e46e68d1aa88875e5110501d0c0fd94582，run46561771349/job142350737345/attempt1；02:32:10.087183→02:33:29.718484，79.63117359799992秒，return−6(SIGABRT)，externalTimeout=false，RSS1025560KiB，stderr0。source/input与4171已登记SHA准确；未返回具体错误位置，不以接近内存上限猜实现原因。
+- 六真实记录：11.512s全7源/10原标签/54身份；11.516s真实p18/支持；39.658s全重数bad2/good16，27Euclid边/2返回/29系数逆；39.689s整相位32/QQ64；52.609s全448列和448短除边。完整stdout3242B/SHA256c4d34c66622ba56efa66c91adc0b554b33136f06339aefe82208e490210e7390。只保计数/profile/hash和小回执，不存系数payload。
+- 固定36步S1^36、全RREF秩及成员/非成员、九标签ordinary及最后十未约原源终端均未完整返，全部冻结；末checkpoint后具体做到哪步未知。没有FINAL，原HB/markedΦ0图未闭，纯七源证明仍保；不改算法/目标/资源或从448列续尾，不借未识别的实现错误重启。继续不同原输入。
+- 4171出版pull/read5d9603c07383e0fadbe9fd6984c5cfa70709614e于02:31:56.513589，02:31:59.904465实际push72ee28e46e68d1aa88875e5110501d0c0fd94582；执行前02:32:09.927442又实际pull/read同main，两README无差异。4170大日志接口仍待原回执，只读恢复不重跑；root/lit已完整审新不等基边635纯稿，下一继续新原方程，未付款Δ全球。

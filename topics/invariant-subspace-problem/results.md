@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211 七原源唯一 FIRST／全448列已返后的 SIGABRT 与未返尾冻结** — [2026-12-01-unit211-seven-original-full448-FIRST-abort-and-freeze-8542.md](notes/2026-12-01-unit211-seven-original-full448-FIRST-abort-and-freeze-8542.md)。run46561771349/job142350737345，79.631173598秒/−6/RSS1025560KiB；6阶段至全448列，未返回S1^36、秩/成员和最后普通十标签。没有FINAL，不重跑或续消元，原图仍开。
+
 - **unit211／同HB整marked ΦR0未平方七原条件与整相位p18×β²唯一 FIRST** — [R150-appendix-unit211-marked-cubic-entire-zero-seven-original-unsquared-conditions-and-whole-phase-p18-beta-two-finite-input.md](results/R150-appendix-unit211-marked-cubic-entire-zero-seven-original-unsquared-conditions-and-whole-phase-p18-beta-two-finite-input.md)；[输入](notes/r150-unit211-whole-phi-zero-seven-original-p18-beta2-first-8542-input.md)。真N的两行/原HB未平方一次行、完整四维D的三mean及旧regular-trace P0全原回返；十标签/七支持保相位与nil。完整支持重数及全7×QQ基，只解预定a2 S0^18 S1^36；静审已成，运行待唯一真实回执。
 
 - **unit311／整个等基边Ψ图、整R全字段24列与原重数唯一 FIRST 登记** — [r150-unit311-equal-base-whole-psi-entire-r-all-fields-24-columns-first-8542-input.md](notes/r150-unit311-equal-base-whole-psi-entire-r-all-fields-24-columns-first-8542-input.md)。全15实际源/8交理想、全76模数返回、整三维全24形成/全扫后唯一S³；expanded base、原幂/全积、六低源/actual inverse/同Gram v/u−v与16原标签完整DAG。精确双审已过，实际结果待唯一回执。
