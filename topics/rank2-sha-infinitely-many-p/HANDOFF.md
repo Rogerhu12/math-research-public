@@ -14,7 +14,7 @@
 
 根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，18:35:42重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。17:58:35全账户逐run补全全部jobs页后已知44未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，18:48:22重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。17:58:35全账户逐run补全全部jobs页后已知44未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-one-prime-tangent-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-pure-regular-full-selmer-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-one-prime-tangent-capitulation](results/R1082-one-regular-prime-prescribes-a-tangent-of-the-original-heegner-line-and-splits-a-selected-fixed-circle-class.md)：单q的真实Heegner切向由完整Frobenius两层值线性同构决定：任正x的固定δJ(x)可在pure Jq cap，原x在JJq cap；与Z非零CT的方向同时阻止Z usual norm。 正文be2a915f6529c66b5b9ec4b3f8d4e5c493f74c7b；执行端不可用期间依根8/17以Contents小文本发表。
+[original-pure-regular-full-selmer-norm](results/R1082-a-pure-regular-character-with-prescribed-marked-second-variation-and-surjective-finite-selmer-norm.md)：纯regular χ可保任允许二阶标记f而使whole通常Sel_p cor满；逐完整tensor清所有pure阶障碍至真k[Cp]，upper Sel自由。由此同χ给δJ0Z的usual辅助Sha cor；仍只Bχ=0。 正文caba9243312c3471e5c7c1f851c1a0752a014f92；执行端不可用期间依根8/17以Contents小文本发表。
