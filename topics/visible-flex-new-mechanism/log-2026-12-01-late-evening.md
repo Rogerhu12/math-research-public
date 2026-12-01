@@ -46,3 +46,12 @@
 根全文核新末节并与实际main9ccecc89bb22c7d5d20beed428086eacb49c1144逐字前缀相同，只加4097字符。独立核e~V1/|V1|~−e故degree0，Gauss–Bonnet给真闭C²浸入球Gauss degree1；若缺任一N=±e，直线归一同伦矛盾，连通路径必过b=0。真切投影给|e·dY|h逆²=1−b²，Loewner比较得(1±η)界。
 
 三差A逆与cofactor最小奇异值给pair横截下界σ3/(√3σ1)。实际一proper R/d同时贴源和伙伴两开片，Aw=Z−X0及一二次微分恢复真实2迹，故片内双方ordered正常球与该真参考一致；有限全局系数拟合/重叠必须再测，不把局部任意权当全局已实现。该新论以给定完整位置差为方向，与R809从给定frame出发的旧发展不同，已登记旧结果不重做。
+
+
+## 2026-12-01 — Cubic真9后完整隐面积根/动弦导数接真正度量下降
+
+<!-- reviewed-publication-key: r938-four-sources-for-the-nine-change-implicit-area-and-moving-chord-differential -->
+
+finite_angle_ultra唯一完整独核四件及AllTimeArea/TerminalArc/cover接口，并核最后两处修正。根核实际父15525391693/704238B/6080dd98、9/60/12/2010404932544ns、q2333cbd36b和原gain .0098/386行/两套companion，核cfg c0d861e8与WF3dada110下载5个已有真实归档并只由新request触发；最终core a3ed572f和entry b37c554a的目标代码亦核。
+
+局部T与终端chord单位e对全部系数共同求导，六物理jet及根导数同一实体；TerminalArc默认末GL表之外显式把其他GL表放末位再提其两序短弦导数，故GL4/8齐全。最终accept要求η<ref−1e−8、κ/球相对限、每套all_time_finite_material_covered且upper≤原upper/lower≥原lower，再新两端D/双O3/整像证明。旧网和两全时包直接恢复，不重做旧优化；新两网全部有限实体观察照付独占费。
