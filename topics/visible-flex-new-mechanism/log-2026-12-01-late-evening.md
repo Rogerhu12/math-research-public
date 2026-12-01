@@ -170,3 +170,12 @@ terminal_bvp_cont唯一完整核3科学核/原WF与Received/HomogeneousBank/Full
 finite_angle_ultra唯一完整核四件及Graft/short/906面必要接口通过；根核cfg1b32444b/WF7b8ccd3c的真实父15525609519/241700B/9a1c9e9b、4/22/2144369956488ns、qfb0996与七官档/argv。参数旧q4列保前缀、新峰XYZ补0，五次β/三时间权全部进入真实六迹，目标仍同原g。
 
 有限候选处以上谱真二次上支持、T0两正交切框下Loewner支持及有序法球锥回读；近弦同时运输U/F/B、GL4与GL8各自两序。所有提案裁剪后用完整实际场和新两端严界重验，保完整材料幅与独立全像，η须严格下降。仍没有全材料/全时机器精度结论。
+
+
+## 2026-12-01 — H103整I解析图与两C3插值的三个完整有向核心
+
+<!-- reviewed-publication-key: r935-three-sources-for-complex-ground-continuation-and-whole-interval-cubic-interpolation -->
+
+根唯一完整核三个科学文件及原BoxFamily/Data、dyadic Series、Plan/work接口。scalar的中心+e是复Banach球，乘/逆/正平方根残差均复域有效；at0/absmean端点表示实中心与复半径，在upper(abs)时给正确模上界。原五个同radius/stage逆用mid参数转移，固定Q极除延拓可在离真ground处定义而真ground上与原物理式一致。γ联合收缩用真旧root小box的中心误差/原正斜率，展开b盘包原全B。
+
+插值有理cardinal到分段Bernstein，符号在节点间恒定给Lebesgue上界，1D及2D Cauchy余按同一延拓，tensor误差M(eb+Λb ed)。真实中点和左右现有coeff只在同位置/费用/源吻合时恢复，新节点做有向root收缩及新cubic积分，不能用端面成功替全I。只公开已完整实现源码，等自然H101左右官方回执精确绑定cfg/WF；不另猜archive/不复算已有节点。
