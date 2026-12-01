@@ -1,9 +1,21 @@
 """Exploit the exact half-turn and equatorial symmetries of enriched subspaces."""
+from pathlib import Path
 import numpy as np
-from q151_ritz import components
+from q151_ritz import Grid,D,components
 
 
 class ReducedGrid:
+    @classmethod
+    def from_cache(cls,cache,nr,nt,width=.05,ss=2,quadrant=False):
+        path=Path(cache)/f'ritzgrid6_{nr}_{nt}_{width:.5f}_{ss}.npz'
+        if not path.exists():return cls(Grid(cache,nr,nt,width,ss),quadrant)
+        with np.load(path) as data:
+            class Source:
+                def __getattr__(self,key):return data[key]
+            src=Source();src.u=np.arange(nt)*2*np.pi/nt
+            src.nr=nr;src.ss=ss;src.width=width*D
+            return cls(src,quadrant)
+
     def __init__(self,full,quadrant=False):
         # Keep upper hemisphere; integrals of the invariant energy density
         # and derivatives along invariant directions are doubled exactly.
@@ -28,10 +40,15 @@ class ReducedGrid:
 
     def phase(self,a):
         if self.last is not None and self.last[0]==a:return self.last[1:]
-        val=self.spec*np.exp(-1j*self.k*a)[None,None,:,None]
-        def ev(y):
-            folded=y.reshape(6,len(self.q),self.ss,self.rawN,3).sum(axis=2)
-            real=np.fft.ifft(folded,axis=2).real[:,:,self.jj,:]*self.rawN
-            return components(real,self.u,True)
-        self.last=(a,self.y0 if abs(a)<1e-14 else ev(val),ev(val*(-1j*self.k[None,None,:,None])))
+        phase=np.exp(-1j*self.k*a)
+        def eval_batches(factor):
+            out=np.empty_like(self.y0)
+            for start in range(0,len(self.q),16):
+                sl=slice(start,start+16)
+                z=self.spec[:,sl,:,:]*factor[None,None,:,None]
+                folded=z.reshape(6,z.shape[1],self.ss,self.rawN,3).sum(axis=2)
+                real=np.fft.ifft(folded,axis=2).real[:,:,self.jj,:]*self.rawN
+                out[:,sl]=components(real,self.u,True)
+            return out
+        self.last=(a,self.y0 if abs(a)<1e-14 else eval_batches(phase),eval_batches(-1j*self.k*phase))
         return self.last[1:]

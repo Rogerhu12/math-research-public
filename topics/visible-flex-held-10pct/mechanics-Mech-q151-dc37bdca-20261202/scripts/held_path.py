@@ -95,16 +95,17 @@ def main():
     p.add_argument('--level',choices=LEVELS,default='coarse')
     p.add_argument('--width',type=float,default=.05);p.add_argument('--angles',default='0,15,30,45,60,75,90')
     p.add_argument('--hessian-angles',default='45,90');p.add_argument('--reverse',action='store_true')
-    p.add_argument('--fix-amplitude',action='store_true');p.add_argument('--phase-symmetry',action='store_true');p.add_argument('--basis');p.add_argument('--grid');p.add_argument('--oversample',type=int,default=2)
+    p.add_argument('--resume-template',help='initial state filename template with {deg} from a lower-order forward branch');p.add_argument('--fix-amplitude',action='store_true');p.add_argument('--phase-symmetry',action='store_true');p.add_argument('--basis');p.add_argument('--grid');p.add_argument('--oversample',type=int,default=2)
     args=p.parse_args();nr,nt,K,M=LEVELS[args.level]
     if args.grid:nr,nt=map(int,args.grid.split(','))
     if args.basis:K,M=map(int,args.basis.split(','))
     degs=list(map(float,args.angles.split(',')))
     test=set(map(float,args.hessian_angles.split(','))) if args.hessian_angles else set()
-    grid=Grid(args.cache,nr,nt,args.width,args.oversample)
     if args.phase_symmetry:
         from ritz_reduced import ReducedGrid
-        grid=ReducedGrid(grid)
+        grid=ReducedGrid.from_cache(args.cache,nr,nt,args.width,args.oversample)
+    else:
+        grid=Grid(args.cache,nr,nt,args.width,args.oversample)
     s=Ritz(grid,K,M,'both','q151',args.cache)
     solver=HeldPath(s,args.phase_symmetry,args.fix_amplitude);x=np.zeros(s.size)
     out=Path(args.out);out.mkdir(exist_ok=True,parents=True)
@@ -117,6 +118,12 @@ def main():
     for name,aa in paths:
         for deg in aa:
             a=np.deg2rad(deg)
+            if args.resume_template and name=='forward':
+                with np.load(args.resume_template.format(deg=f'{deg:g}')) as saved:
+                    old=saved['coeff'];oldx=saved['x']
+                x=np.zeros(s.size);x[:2]=oldx[:2]
+                z=x[2:].reshape(s.basis.shape)
+                nh,nk=np.minimum(z.shape[:2],old.shape[:2]);z[:nh,:nk]=old[:nh,:nk]
             x,obs=solver.step(x,a,900,name=='forward' and deg in test)
             data['records'].append(dict(branch=name,deg=deg,**obs))
             print(tag,name,deg,'U',obs['U'],'cos',obs['controlRadialCosMm'],'res',obs['projectedGradientInf'],

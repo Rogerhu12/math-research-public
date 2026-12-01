@@ -1,0 +1,352 @@
+{
+  "kind": "Local numerical cross-checks with original q151/M20 geometry and signed two-face stress. JSON receipts and independent console values are condensed here. No full-shell stability theorem is claimed.",
+  "originalA90": {
+    "run": 46709564962,
+    "artifact": 15523140543,
+    "zipSha256": "bca5320504152174b3538cc7bc62b2aacbb86b585285b73d3bf10052dcadbefe"
+  },
+  "preservedReleaseReceipts": [
+    {
+      "input": "q151-one-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-angles90.json",
+      "active": 684,
+      "initialEnergyNmm": 662.3553163076397,
+      "initialR2mm": 0.6781474747112181,
+      "initialWhitenedGradient": 32.39538924748135,
+      "finalEnergyNmm": 3.6621962286375024e-13,
+      "finalR2mm": 8.972832814234142,
+      "finalR2MaterialAngleDeg": -2.968711719989632e-9,
+      "finalMaxMaterialOffsetMm": 1.5577510687141033e-7,
+      "finalWhitenedGradient": 0.0000012013548145473817,
+      "finalIterations": 457,
+      "whiteHessianMin": null
+    },
+    {
+      "input": "q151-free-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json",
+      "active": 460,
+      "initialEnergyNmm": 44.29006175234693,
+      "initialR2mm": 0.6051911042605853,
+      "initialWhitenedGradient": 27.412905937156445,
+      "finalEnergyNmm": 2.5019781969817343e-13,
+      "finalR2mm": 8.97281502354245,
+      "finalR2MaterialAngleDeg": -8.231533526116827e-8,
+      "finalMaxMaterialOffsetMm": 5.854571701996613e-8,
+      "finalWhitenedGradient": 0.0000013276343031003495,
+      "finalIterations": 366,
+      "whiteHessianMin": null
+    },
+    {
+      "input": "q151-both-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json",
+      "active": 459,
+      "initialEnergyNmm": 63.43212006352557,
+      "initialR2mm": 0.72884980847548,
+      "initialWhitenedGradient": 30.396270364714805,
+      "finalEnergyNmm": 4.7061727647798756e-14,
+      "finalR2mm": 8.972814991090686,
+      "finalR2MaterialAngleDeg": 7.528694992399288e-9,
+      "finalMaxMaterialOffsetMm": 1.7910035805353266e-8,
+      "finalWhitenedGradient": 3.1925209054973784e-7,
+      "finalIterations": 358,
+      "whiteHessianMin": null
+    },
+    {
+      "input": "q151-one-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json",
+      "active": 460,
+      "initialEnergyNmm": 45.21978426191925,
+      "initialR2mm": 0.6414274204775725,
+      "initialWhitenedGradient": 28.702291686203665,
+      "finalEnergyNmm": 6.085553332924888e-13,
+      "finalR2mm": 8.972814754982874,
+      "finalR2MaterialAngleDeg": -2.3733391063584676e-9,
+      "finalMaxMaterialOffsetMm": 2.968247628867236e-7,
+      "finalWhitenedGradient": 9.288484501722034e-7,
+      "finalIterations": 265,
+      "whiteHessianMin": null
+    },
+    {
+      "input": "revolution-free-extra-s40-u128-k24-m14-w0.05-P0-sym-seed0-ANone-angles0.json",
+      "active": 265,
+      "initialEnergyNmm": 42.35530842854915,
+      "initialR2mm": 7.975528298300458,
+      "initialWhitenedGradient": 9.775985347330344,
+      "finalEnergyNmm": 1.1178359234647179e-15,
+      "finalR2mm": 4.2004695122777857e-10,
+      "finalR2MaterialAngleDeg": -90,
+      "finalMaxMaterialOffsetMm": 9.280146066305704,
+      "finalWhitenedGradient": 1.0095644857180315e-8,
+      "finalIterations": 78,
+      "whiteHessianMin": null
+    },
+    {
+      "input": "q151-free-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-seed0-ANone-angles90.json",
+      "active": 459,
+      "initialEnergyNmm": 44.29006175234693,
+      "initialR2mm": 0.6051911042605853,
+      "initialWhitenedGradient": 15.385274205685803,
+      "finalEnergyNmm": 14.601594491112152,
+      "finalR2mm": 6.758723492878077,
+      "finalR2MaterialAngleDeg": -1.1232977746817598e-7,
+      "finalMaxMaterialOffsetMm": 2.426699389677824,
+      "finalWhitenedGradient": 0.000002866880154367171,
+      "finalIterations": 211,
+      "whiteHessianMin": null
+    },
+    {
+      "input": "q151-one-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-seed0-ANone-angles90.json",
+      "active": 459,
+      "initialEnergyNmm": 45.21978426191925,
+      "initialR2mm": 0.6414274204775725,
+      "initialWhitenedGradient": 15.979965972428797,
+      "finalEnergyNmm": 14.161052845471248,
+      "finalR2mm": 6.832647982555945,
+      "finalR2MaterialAngleDeg": -7.1461725177198e-9,
+      "finalMaxMaterialOffsetMm": 2.364111469428339,
+      "finalWhitenedGradient": 0.0000033571321518440597,
+      "finalIterations": 215,
+      "whiteHessianMin": null
+    },
+    {
+      "input": "q151-both-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-seed0-ANone-angles90.json",
+      "active": 458,
+      "initialEnergyNmm": 63.43212006352557,
+      "initialR2mm": 0.72884980847548,
+      "initialWhitenedGradient": 16.266265135173168,
+      "finalEnergyNmm": 14.406956519340785,
+      "finalR2mm": 7.15471521717229,
+      "finalR2MaterialAngleDeg": -1.3572843648533845e-8,
+      "finalMaxMaterialOffsetMm": 2.0202001659025033,
+      "finalWhitenedGradient": 5.264926015852451e-7,
+      "finalIterations": 235,
+      "whiteHessianMin": null
+    },
+    {
+      "input": "revolution-free-fine-s28-u96-k8-m10-w0.05-P0-seed0-ANone-angles0.json",
+      "active": 502,
+      "initialEnergyNmm": 46.98531326028699,
+      "initialR2mm": 8.972814980638022,
+      "initialWhitenedGradient": null,
+      "finalEnergyNmm": 42.1158846514569,
+      "finalR2mm": 7.975508398604046,
+      "finalR2MaterialAngleDeg": -2.7479084842290106e-9,
+      "finalMaxMaterialOffsetMm": 1.0865637968249628,
+      "finalWhitenedGradient": 6.168044150226233e-8,
+      "finalIterations": 34,
+      "whiteHessianMin": 0.01776734580347877
+    },
+    {
+      "input": "revolution-free-fine-s28-u96-k32-m14-w0.05-P0-sym-seed0-ANone-angles0.json",
+      "active": 353,
+      "initialEnergyNmm": 46.98531326028699,
+      "initialR2mm": 8.972814980638022,
+      "initialWhitenedGradient": null,
+      "finalEnergyNmm": 1.1755196544097288e-15,
+      "finalR2mm": 2.7441406628507094e-8,
+      "finalR2MaterialAngleDeg": 0.0000014294763239517457,
+      "finalMaxMaterialOffsetMm": 9.280125257661993,
+      "finalWhitenedGradient": 2.7291278747345003e-8,
+      "finalIterations": 60,
+      "whiteHessianMin": null
+    }
+  ],
+  "sourceKnotPeakReceipts": [
+    {
+      "input": "heldPathPositive-fine-s28-u96-k24-m10-w0.05-centralEven-fullLobe-forward-90.npz",
+      "grid": [
+        256,
+        96,
+        256
+      ],
+      "chartedRadialSamples": 2234,
+      "byPhysicalFace": {
+        "exterior": {
+          "strainMin": -0.009564548663929398,
+          "strainMax": 0.009770421508911567,
+          "vmMaxMPa": 17.307705117204435,
+          "collarStrainMin": -0.0018357135999206623,
+          "collarStrainMax": 0.002241178335632056,
+          "collarVmMaxMPa": 3.0230021822253077
+        },
+        "interior": {
+          "strainMin": -0.008529610086528598,
+          "strainMax": 0.00953239695771481,
+          "vmMaxMPa": 15.588685138502981,
+          "collarStrainMin": -0.0019416753790581327,
+          "collarStrainMax": 0.0018191898081091114,
+          "collarVmMaxMPa": 2.6058492667171906
+        }
+      },
+      "peakVm": {
+        "MPa": 17.307705117204435,
+        "face": "exterior",
+        "side": -1,
+        "materialQ": 0.031743644244899255,
+        "geodesicPoleD": 0.731487805195245,
+        "uDeg": 0
+      },
+      "collarVm": 3.0230021822253077
+    },
+    {
+      "input": "heldPathPositive-extra-s40-u128-k32-m12-w0.1-centralEven-fullLobe-forward-90.npz",
+      "grid": [
+        256,
+        96,
+        256
+      ],
+      "chartedRadialSamples": 2282,
+      "byPhysicalFace": {
+        "exterior": {
+          "strainMin": -0.01007240398974771,
+          "strainMax": 0.009320199291986636,
+          "vmMaxMPa": 18.299224814767566,
+          "collarStrainMin": -0.0021049640536679676,
+          "collarStrainMax": 0.0026155420202627717,
+          "collarVmMaxMPa": 3.5372780097247136
+        },
+        "interior": {
+          "strainMin": -0.008593471557375484,
+          "strainMax": 0.010613660982619053,
+          "vmMaxMPa": 16.584595651655587,
+          "collarStrainMin": -0.0017110249469559622,
+          "collarStrainMax": 0.0021784218645322833,
+          "collarVmMaxMPa": 2.937361228830323
+        }
+      },
+      "peakVm": {
+        "MPa": 18.299224814767566,
+        "face": "exterior",
+        "side": 1,
+        "materialQ": 0.031743644244899255,
+        "geodesicPoleD": 0.731487805195245,
+        "uDeg": 0
+      },
+      "collarVm": 3.5372780097247136
+    },
+    {
+      "input": "heldPathPositive-extra-s40-u128-k32-m12-w0.05-centralEven-fullLobe-forward-90.npz",
+      "grid": [
+        256,
+        96,
+        256
+      ],
+      "chartedRadialSamples": 2282,
+      "byPhysicalFace": {
+        "exterior": {
+          "strainMin": -0.01010421105040581,
+          "strainMax": 0.009346718623976371,
+          "vmMaxMPa": 18.35267581209536,
+          "collarStrainMin": -0.0017794184184029883,
+          "collarStrainMax": 0.002361279699760272,
+          "collarVmMaxMPa": 3.1727032873212626
+        },
+        "interior": {
+          "strainMin": -0.008642468819411483,
+          "strainMax": 0.010666189049843785,
+          "vmMaxMPa": 16.638374532323866,
+          "collarStrainMin": -0.0016199807376058384,
+          "collarStrainMax": 0.0017937899080819994,
+          "collarVmMaxMPa": 2.3816704130863755
+        }
+      },
+      "peakVm": {
+        "MPa": 18.35267581209536,
+        "face": "exterior",
+        "side": 1,
+        "materialQ": 0.031743644244899255,
+        "geodesicPoleD": 0.731487805195245,
+        "uDeg": 0
+      },
+      "collarVm": 3.1727032873212626
+    },
+    {
+      "input": "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-fullLobe-forward-90.npz",
+      "grid": [
+        256,
+        96,
+        256
+      ],
+      "chartedRadialSamples": 2282,
+      "byPhysicalFace": {
+        "exterior": {
+          "strainMin": -0.0100989630839506,
+          "strainMax": 0.009363474818767838,
+          "vmMaxMPa": 18.34311177358795,
+          "collarStrainMin": -0.0019662212576868282,
+          "collarStrainMax": 0.0027514431660986723,
+          "collarVmMaxMPa": 3.7080146829326117
+        },
+        "interior": {
+          "strainMin": -0.00865719018787172,
+          "strainMax": 0.010670004277566671,
+          "vmMaxMPa": 16.64285377905764,
+          "collarStrainMin": -0.0015193864769465716,
+          "collarStrainMax": 0.0016226297635186862,
+          "collarVmMaxMPa": 2.1802016444610572
+        }
+      },
+      "peakVm": {
+        "MPa": 18.34311177358795,
+        "face": "exterior",
+        "side": 1,
+        "materialQ": 0.031743644244899255,
+        "geodesicPoleD": 0.731487805195245,
+        "uDeg": 0
+      },
+      "collarVm": 3.7080146829326117
+    }
+  ],
+  "furtherA90K32Seed881Offset0_5": {
+    "both": {
+      "UNmm": 2.4002636779194523e-13,
+      "maxMaterialOffsetMm": 4.633951275762802e-8
+    },
+    "one": {
+      "UNmm": 3.6621962286375024e-13,
+      "maxMaterialOffsetMm": 1.5577510687141033e-7
+    },
+    "free": {
+      "UNmm": 3.0562579842557503e-13
+    }
+  },
+  "mainWidthFullLobe": {
+    "K24M10": {
+      "U45": 91.24087261847954,
+      "torque45Nmm": 155.3969925313754,
+      "U90": 161.19951895616393,
+      "amplitudeForce90N": 18.193061839822725
+    },
+    "K32M12": {
+      "U45": 90.53126244664693,
+      "torque45Nmm": 155.23255217263088,
+      "constrainedWhiteHessianMin45": 0.0007768919621567948,
+      "constrainedWhiteHessianMin90": 0.00024721834675611623
+    },
+    "K48M14": {
+      "U45": 89.65308893885043,
+      "torque45Nmm": 154.1497636729171,
+      "U90": 159.64051576191184,
+      "amplitudeForce90N": 17.752936396342715,
+      "sourceKnotMin": -0.010044599200098267,
+      "sourceKnotMax": 0.010295842315132954,
+      "sourceKnotMaxVmMPa": 18.287299378821892,
+      "sourceKnotCollarVmMPa": 3.870339653398521
+    }
+  },
+  "angleOnly": {
+    "widthsD": [
+      0.025,
+      0.05,
+      0.1
+    ],
+    "K24measured45Mm": [
+      0.074,
+      0.077,
+      0.066
+    ],
+    "K32measured45Mm": [
+      0.06,
+      0.064,
+      0.055
+    ],
+    "allSixFirstSampleWithZeroAmplitudeDeg": 55,
+    "allSixAmplitudeAt90Mm": 0
+  }
+}
