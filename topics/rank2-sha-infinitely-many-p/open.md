@@ -153,3 +153,5 @@ true point-only转移把同域压回原degree p² plane，且所有projective方
 纯无穷补方向已有实际全p-slot residual norm，填上此前只mixed方向的空缺。后续inverse-z须沿原A_C真正ordinary old isogeny提升这个pure transverse full generator；fullpermutation及positive parity已证，不代表任意更深old lift。[完整证明](results/R1082-a-single-positive-transverse-line-reaches-the-full-permutation-norm-on-the-pure-small-pencil-field.md)。
 
 原same-field inverse-z已在312 pure L实现，uniform甚至full b-head，但此field只cap特定各向同性方向，故cap/norm并存相容。313 entire top-socle-cap field的构造精确停q=b−1（uniform），仍缺受annihilator禁止的b-head；不能移用312 source。继续从原Div实际compact输入补同域更强限制。[完整证明](results/R1082-an-actual-inverse-uniformizer-usual-norm-on-the-same-pure-field-of-the-two-generator-pencil.md)。
+
+原指定Div ξ的β_x本身已得same-U/C真实inverse-z norm并cap，不再只有zβ_x norm。但其真CT dual因此survive；不能把另一target pencil的dual cap混入同U。两tailored planes合成后保原norm需新lift，原point trace成本不能自动吸收base X₀。[完整证明](results/R1082-the-negative-inverse-of-any-strict-original-direction-is-a-genuine-norm-and-capitulates-on-its-own-small-plane.md)。
