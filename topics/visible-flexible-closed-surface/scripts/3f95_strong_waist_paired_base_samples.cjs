@@ -28,6 +28,7 @@ function atAngle(row,u){
 function orientAngle(x,u,d){return d===0?[Math.cos(u),Math.sin(u),0]:d===1?[-Math.sin(u),Math.cos(u),0]:[-Math.cos(u),-Math.sin(u),0];}
 const ZZ=[[0,0,1],[0,0,0],[0,0,0]],coords=[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]];
 function samples(model,t,p,opt={}){
+ const END=opt.end??.64;
  const cfg={end:END,N:64,M:22,degree:27,cells:45,sub:9,b4:.015,b8:0,six:0,...opt,...p};
  const generate=opt.generator||H.produce;
  const fields=[generate(model,t,-1,cfg),generate(model,t,1,cfg)],edge=profile(0,1-END,model.beta),r0=edge.r[0],z0=edge.z[0];
