@@ -327,3 +327,9 @@
 - 新付4z−3后真实N2/旧Y恢复同(f,z)上的Df/Hf/权/Gram/odd与所有使用支持；同D四查询迹及TD给完整七pure/七原行双向，八低/二次/nil/原高25-27与K/位置/尺度不省。
 - 公开唯一新S15计算已完整成功，小回执仅源码/参数/run/哈希和资源 metadata；整J0普通收束随后独立4268提交，未保存系数payload，成功不重播。
 - 私库1655真pull于16:57:22/read d47511299b81fbb37fa738903f7b5828704aae8a、规矩不变/QUEUE准确；4265在两次NFF后立即逐次rebase第三推8cf6d91a294fe36ca61d387c8a3bf6988136a331成功。
+
+2026-12-02 01:08 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4268完整464数学行加7行repo/run链接登记；source810980...23353B及650行完整input固定三RAW/S15，唯一run46696813146/job142818982523于16:55:03.591664–05.130170完成，1.53825795s/0/RSS24428KiB。
+- 全三输入、扫描16/6/4与三原整除、S15度540余0、四父标签及176bit实际QQ公分母双integer回乘均返；71checks/124records/4614452B RAM证书仅SHA abda3fa7938a9caa50387affec540f613607aa24d80647c5e2e872b562721ad8，0payload/重播。
+- 新建课题外.github/workflows/isp-8542-strictsum2-jzero-three-pure-s15-first-20261201.yml只供这一次实际数学运行，保trigger42a3bb101a06d4d7c373ee27d69d0f20d11d6fcf专支；launcher/source/input入本题notes，纯文本publisher数学0，不改共享入口。
+- 同D/原iP-H/Γ/δ/self/Ev/所有nil与十原支持逆给完整ordinary1，显式收J0系数付全J真实逆，原I0条件头不迁；续全J的H/mean/28/K/实际位置，不称ISP完成。数学前真pull/read693bac0b0911dad048aa73c256e9687210f78d67两README不变，后续逐条实际pull/rebase/push。

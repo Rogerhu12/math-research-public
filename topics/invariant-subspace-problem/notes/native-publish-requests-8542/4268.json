@@ -1,0 +1,45 @@
+{
+  "number": 4268,
+  "message": "ISP close entire exact J0-zero face by unique three-source S15 ordinary certificate and pay J0 globally",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4268 strictsum2准确J0=0整面由唯一S15原ordinary1排空，全J付J0；原I0条件头不迁全J。run46696813146/1.5383s/71检验及全父/QQ回乘保回执，成功不播；续J0已付图的全H/mean/28/K/位置/δ/Γ。4267一般311整p0付4z−3，八低恢复(f,z)/全七pure/整二次，F/1−2a/moment范数与25高源续。4266整𝒟0Xi0两头ell/旧pi消Z及七pure三变量，N4仅H4²；bε/K5/normal/双P-N续，未闭/未Artin。其它原图/算子桥开。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4265严格总和二",
+      "**4268严格总和二共同RNC一次头零层的准确J0=0整面已ordinary排空，整个原J付J0；余原图仍开。** [完整471行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-entire-translation-polar-zero-ordinary-exclusion.md)与[唯一实际小回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)：run46696813146/job142818982523、1.53825795s/0/RSS24428KiB，全部R16/D14/N34先形成，固定3次Euc和3原整除、字面S15成员/余0、实际4父及176bit QQ公分母的两次integer回乘全返，71检验/124records。规范RAM证书4614452B仅存SHA abda3fa7938a9caa50387affec540f613607aa24d80647c5e2e872b562721ad8，不存系数。完整10个原支持逆、Q/U/E/S的同D/原iP-H/全部self-Ev-Γ-δ费经有限乘积给字面1∈J+(J0)，显式收J0系数为全J普通逆；gcd仅准确degree4/3项/hash，不猜根因子。4265首一14/28-84界已被本整面排空取代；4263真实矩阵定义、旧错误未刊稿0执行停用仍保。原I0才付的C0/Θ等条件头不逐个迁至J；全J后继用真实J0逆接全P/H/四mean、28-FbarZ、两primitive、K/位置/幅度/∞及所有nil，未称整个strictsum2空。其它分支、4252已证厚度范围和全部旧成功/冻结尾保持，唯一本run不重播。"
+    ]
+  ],
+  "indexEntry": "- **4268. 已证明：strictsum2共同RNC一次头层整个准确J0零面ordinary排空，原J全图支付J0。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-entire-translation-polar-zero-ordinary-exclusion.md)：唯一run46696813146全三RAW/三扫描/S15/四父/实际QQ整数回乘返回；十个原支持逆及完整物理差组合成字面1和J0系数，71检验/1.5383s/0。全J其它条件头、K/位置/高源仍开，成功不重播。",
+  "logLines": [
+    "4268完整464数学行加7行repo/run链接登记；source810980...23353B及650行完整input固定三RAW/S15，唯一run46696813146/job142818982523于16:55:03.591664–05.130170完成，1.53825795s/0/RSS24428KiB。",
+    "全三输入、扫描16/6/4与三原整除、S15度540余0、四父标签及176bit实际QQ公分母双integer回乘均返；71checks/124records/4614452B RAM证书仅SHA abda3fa7938a9caa50387affec540f613607aa24d80647c5e2e872b562721ad8，0payload/重播。",
+    "新建课题外.github/workflows/isp-8542-strictsum2-jzero-three-pure-s15-first-20261201.yml只供这一次实际数学运行，保trigger42a3bb101a06d4d7c373ee27d69d0f20d11d6fcf专支；launcher/source/input入本题notes，纯文本publisher数学0，不改共享入口。",
+    "同D/原iP-H/Γ/δ/self/Ev/所有nil与十原支持逆给完整ordinary1，显式收J0系数付全J真实逆，原I0条件头不迁；续全J的H/mean/28/K/实际位置，不称ISP完成。数学前真pull/read693bac0b0911dad048aa73c256e9687210f78d67两README不变，后续逐条实际pull/rebase/push。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-entire-translation-polar-zero-ordinary-exclusion.md",
+      "blob": "9fae74671de22a3741acd6f8394f89d8a4f8522d",
+      "sha256": "4a63b9fbadf56ba3ad66d2d3e74ca339d0b72a810c6f220c8597321bfca7890a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-8542.py",
+      "blob": "81098076601cb43b4671e16fc737668b3ddda191",
+      "sha256": "e938433caff667c76ed9ab9dd3affaf7aafe3041ade83ca7c607bf121358a545"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-input-8542.md",
+      "blob": "c530258cae1c1c999a1e940d62f555d568e33b5c",
+      "sha256": "7b3280527e4a8b97a2816a1bc31f3e9a3821cc0c9f883ffa955c0f132d8309de"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-launcher-8542.py",
+      "blob": "01b2aa5fc79c15872a7c26525c98878ffc94ae17",
+      "sha256": "ff5e6996399d3cddcccdb44907a0116236adca5c81f8861af780c1b6de141c64"
+    }
+  ]
+}

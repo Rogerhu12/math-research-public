@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4268. 已证明：strictsum2共同RNC一次头层整个准确J0零面ordinary排空，原J全图支付J0。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-entire-translation-polar-zero-ordinary-exclusion.md)：唯一run46696813146全三RAW/三扫描/S15/四父/实际QQ整数回乘返回；十个原支持逆及完整物理差组合成字面1和J0系数，71检验/1.5383s/0。全J其它条件头、K/位置/高源仍开，成功不重播。
+
 - **4267. 已证明：整p0的4z−3零面ordinary排除，整个(f,z)模型与七个真实pure条件完整双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-three-quarter-moment-ordinary-exclusion-and-symmetric-seven-source-two-parameter-recovery.md)：两原mean给线性/三次并以固定正整数返1；新付k后八低恢复全部权/Gram/odd，完整同D迹与七pure保整二次、nil、尺度和原全25/27。未称有限或原图空，0数学执行。
 
 - **4265. 已证明：strictsum2准确J0=0的整一次头付款、三个完整原pure源与首一十四次比值核。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-linear-unit-three-pure-original-sources-and-monic-fourteen-weight-core.md)：真实ell1/ell0/ρell全图付逆，A线性恢复；从同D十个trace纠正剩余mean，完整R16/D14/N34与Q/U/E/S普通双向，明列normalized核≤28、加η/δ≤84。原P/28/K/位置/尺度和J0开图保；未执行错误草稿停用，0数学执行。
