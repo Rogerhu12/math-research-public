@@ -513,3 +513,9 @@ ACTUAL203-Run162 实际普通CLI pull：2026-12-01T10:36:26.089086+00:00 @ 0864e
 ACTUAL203-Run162 真实NFF后立即pull --rebase：2026-12-01T10:36:43.198530+00:00 @ bd5e64cb112ed80d30f8d108abf57cdff855be39；双README即核未变，保上游后继续推。
 
 ACTUAL203-Run162 真实NFF后立即pull --rebase：2026-12-01T10:36:59.641279+00:00 @ 0147f42620bfe335b79cbfad82acc35591c44ade；双README即核未变，保上游后继续推。
+
+## ADMIN203-Run160-original-reader — Astra-larger-e4e2a2bf-20261126
+
+从完整已读原Run158读取器Git24b7a07a80d1415cd83a4b2dd6731137d0cc4dfa机械换独立Run160标签/路径，刊完整三行政件，main请求INACTIVE。绑定真实原run46613975836/1、artifact15472338504、8735B/SHA459a63ad1cd73b0f75c378a445d314c334306e0df9d45d68f0f2a31c5b456dc7；只按预声明basename整读<100000B原文入真实公共job log，不切片、不抽字段、不重算、不复制科学报告进git。control ref另真实首次激活后才有reader run，当前不冒称启动。
+
+ADMIN203-Run160-original-reader 实际普通CLI pull：2026-12-01T10:37:15.162093+00:00 @ 86c13e84c8c3b6d3b11509863da624e416ad7f1c，立即核双README未变，随后独立commit/push；未声称完成。
