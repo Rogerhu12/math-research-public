@@ -413,3 +413,5 @@
 已证明：同q任意m=p^a的Gaussian L/I全usual结论：E1点格恰(Zp[G]/N)^2，E7/E959点格全从I来，三个曲线的整个Sha(L)[p∞]均零。E1用真实每阶Cartan点给rank下界、全球WC capitulation注入q处m²范数核给上界及整coaugmentation格，再杀全部不变Sha；秩一两曲以基点在q的双primitive Kummer坐标及PT得Sel_p不变，Jordan块排除增长。仅辅助域结论，固定E137尚未完成。 [完整证明](results/R1082-the-entire-gaussian-ring-field-of-the-companion-prime-and-its-three-usual-sha-groups.md)。
 
 已证明：真critical Gaussian F1,q的角增广Euler恰1+q^-1(1+W)^−b，b=log(q²)/log(1+p)，v b=a−1；固定E1基值单位使每角cyclotomic Weierstrass次数恰p^(a−1)。a=1时完整R中F1=(W−(W*/p)N)·unit，W*=(1+p)^−1/2−1；同一个正规一次因子整除原137行，故F137=F1·Jq整且Jq(1,0)=0。每非trivial角Jq(η,0)为两真cyclo导数比，参考unit；原首角矩仍欠。 [完整证明](results/R1082-an-integral-cyclotomic-quotient-on-the-full-tame-gaussian-circle-of-order-p.md)。
+
+已证明：固定E219有显式P=(−144,−1980)、Q=(8833/16,−762047/64)，完整二下降连同两2挠像独立，rank≥2。K−23类数3且2/3/73split；E73真Tunnell计数16/12给中心值≠0，E1679在Elkies已证Heegner非exceptional范围，中心导数≠0。因此E73在K的完整三class最大CM负迹非挠，提供固定reference；原E219导数未证。 [完整证明](results/R1082-two-independent-points-on-E219-and-its-fixed-rank-one-companion.md)。
