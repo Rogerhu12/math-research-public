@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T15:28:06.630604+00:00在公共Actions临时partial sparse clone真实git pull --rebase至497fed7c1165b8024cc982a1680c9323d8b61aeb；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T15:28:28.169813+00:00在公共Actions临时partial sparse clone真实git pull --rebase至65febf4a9010c80e4af98e46a93e59b9fa47c5e4；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。
 
@@ -64,6 +64,6 @@ root于2026-12-01T15:28:06.630604+00:00在公共Actions临时partial sparse clon
 
 - **R1282。** 每固定N≥1，真实全s/t的2N+1纵速函数、两整横Gram和六标值有全邻域smooth tame逆；完整ODE/全周期Gram与真正C0→C0近邻估计避免导损。原g、整tube/宏标/影像保持，真实整域L²严格下降且截圈非平；未付N统一尾界或全域ppm。 [证明](results/R1282-nonlinear-prescription-of-longitudinal-speed-harmonics-along-the-whole-marked-torus.md)。
 
-- **Run164科学已备。** 七新科学件+两原158依赖，R1280真正闭式短tube，仅两材料位置固定；全初字一次冻g和全部D/F/审计预算保留。等待独立行政A及唯一实际首启；未冒已执行。[原合同](computations/run164-rank-one-torus-joint-frozen-metric.md)。
+- **Run164科学/行政。** 原科学S 3c82e6c479a9b360b50c64948f1fa7647e1a4691已真刊；十一行政在本条独立发布，A取真实本提交。九原件/十二D1–3/唯一全初字冻g/F1–3与全部审计预算不变；main首启INACTIVE，接唯一新control/launch。尚无科学run/PID。[行政协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。
 
 - **R1283。** 两整横Gram已精确的真实C²闭候选，由全reach给|hφφ|≤(ρ/r)²h，再以正Jackson核精确矩界全部未指定角频，O(N⁻²)不需II导数。若N12000且η≥1−1e−7真实可达并保reach≥.261，则整域relativeGram<8.6e−7；目前只小η已构造，宏续接未付。条件投影序列仅给固定相位C¹,¹同g极限，非C²完成或floor。 [证明](results/R1283-a-thickness-bound-controls-the-entire-unprescribed-longitudinal-spectrum-of-the-marked-torus.md)。

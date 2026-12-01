@@ -1,0 +1,222 @@
+{
+  "schema": "run164-complete-reviewed-packet-identities-v1",
+  "prepared_utc": "2026-12-01 14:33:14 UTC",
+  "prepared_session": "Astra-larger-Run164-20261201",
+  "repository": "Rogerhu12/math-research-public",
+  "status": "SCIENCE_PUBLISHED_ADMIN_PREPARED_NO_SCIENTIFIC_EXECUTION",
+  "original_scientific_source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+  "scientific_files_in_topic": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_r1277_baseline.py",
+      "bytes": 4634,
+      "git_blob_sha": "b7ec3c6185e39cd45328855922cc63f01f5655e0",
+      "sha256": "2fed9488b0c58ce392833a3db46cf1c553abe9c2a420de7a6fc5353ce4232477"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_geometry.py",
+      "bytes": 5734,
+      "git_blob_sha": "628f9f68135f650e7bd96c19273af7780818542c",
+      "sha256": "bd3578b64083c759f1407ca0d9046b79db3966d8c7a4d55ee72a80f320886890"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py",
+      "bytes": 16545,
+      "git_blob_sha": "6ab6ce5a4d83646bc525c3f5a0b5682a16b7d7f9",
+      "sha256": "88740052dac7579c4078a3a5cf6067d50a5cb9cb257bc2333c0a625bbc1ad11b"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py",
+      "bytes": 27428,
+      "git_blob_sha": "11f5b0c3fe902826756852679c768d5702e61021",
+      "sha256": "a44c221c09ee2ede4f7ed9098dff5ab0592150a0629dd609dd571e3a7aea605d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-joint-frozen-metric.md",
+      "bytes": 13763,
+      "git_blob_sha": "5a08ecbe6cbf33017e4d165b9e3a553803bc6346",
+      "sha256": "24970ae2de08df8805048ad9b412e8b6162e58d43dfe7084dc4ae7decc848d84"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-parameters.json",
+      "bytes": 13550,
+      "git_blob_sha": "d104e3a6278efdd867805858b559a02e7c13921c",
+      "sha256": "f36b25dd0a7d5283eca0438f14015c88f250820e5843213863c69ab557d70a0b"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json",
+      "bytes": 22546,
+      "git_blob_sha": "f962dcafc92ec63512fa9d39e3ab8abca8f75668",
+      "sha256": "d124a09cf0afe4044d5f22d62abf909ec12c126dadf2e599c005a508cb56d713"
+    }
+  ],
+  "administrative_files": [
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_topic_metadata_census.py",
+      "bytes": 11970,
+      "git_blob_sha": "8c9804dd0e86bcee17dfde27a6249ae38ac9a87a",
+      "sha256": "42209101821417130d81def5523ec602387be2ae7c1251097455e22c6520b35d"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_admin.py",
+      "bytes": 21271,
+      "git_blob_sha": "6e36bdbdc1a456a7e81ca39933b153ddf4bd5808",
+      "sha256": "834460cdada01c651694165f9dd090f86eb754b5b3b1bd500d33649d69eeb775"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "48c9ee0223013a21a11b70cf235386d462614173",
+      "sha256": "532f308c36fdd1cfe41d64aa508015a0ac13d3b70979e0f672a36a02dd736a38"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_after_upload.py",
+      "bytes": 26628,
+      "git_blob_sha": "7ea5d81b13f27dd541111be67f5f410f4f6336df",
+      "sha256": "31f488457c8749c3ceec1f131cb483a27234ff4d3eda42fc46603e47d23514a6"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run164-rank-one-torus.yml",
+      "bytes": 18007,
+      "git_blob_sha": "5eefd0406ed8a06f559cf47d14aded9a333cc438",
+      "sha256": "ff34720b6774b46eae9fefff2ebf053def2c2bcc4c1cab0c22bf0493616090be"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-admin-config.json",
+      "bytes": 4513,
+      "git_blob_sha": "6c76a4bb0d98dbb7a55c5b7b79b8750e93c8c81b",
+      "sha256": "f50f6e175eca74f9d9a838c57b5ea8562abbb80dac25ff1d41ef76482eb40cda"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-administration.md",
+      "bytes": 14834,
+      "git_blob_sha": "a9682df293cbb0b225edf08a89268a8a43488420",
+      "sha256": "53d5846a7bd6b3e1571e2a3cc6577f297e0973479f57004318f85a4f03f9665a"
+    }
+  ],
+  "bootstrap_code_files": [
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_first_launch.py",
+      "bytes": 20341,
+      "git_blob_sha": "91998ac51ebf5ea4351a0c56c8f9bfa1ed660936",
+      "sha256": "4bf49ff38fc94aec248980ab080d4f3ef4a1f5d0fc99118aafa33b3c72ce070c"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run164-first-launch.yml",
+      "bytes": 3623,
+      "git_blob_sha": "490f91bb19c24b0f77b6cbfb92484e7c5d54a46e",
+      "sha256": "08f848d99cbb407e0f242c1931159e4bca86f1c4fa1f67fd2510ffd2a2edaea7"
+    }
+  ],
+  "scientific_topic_bytes": 150751,
+  "independent_new_scientific_bytes": 104200,
+  "administrative_execution_file_bytes": 115824,
+  "bootstrap_code_file_bytes": 23964,
+  "scientific_author_delivery": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-delivery.json",
+    "bytes": 3241,
+    "sha256": "f6d7ee19e17c500cec02dee23ff4d38aa7b3206d3d0ae4c5ee7c74a09c154483",
+    "git_blob_sha": "d9ad28051ac14811bbcfbaa2bf0368d1ce59b523",
+    "storage_role": "Independent detached whole identity inventory; not an extra scientific input."
+  },
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "source_publication": "The seven independent Run164 scientific originals were actually published by ordinary CLI in S=3c82e6c479a9b360b50c64948f1fa7647e1a4691; both pinned Run158 source dependencies remain byte-identical. This manifest/config/INACTIVE request bind that actual S. Root next publishes these eleven complete administrative files independently, records actual A, and only then activates the separate launch-ref request; main remains INACTIVE.",
+  "first_dispatch": {
+    "workflow": ".github/workflows/visible-larger-run164-rank-one-torus.yml",
+    "control_ref": "visible-larger-run164-control",
+    "bootstrap_workflow": ".github/workflows/visible-larger-run164-first-launch.yml",
+    "bootstrap_ref": "visible-larger-run164-launch",
+    "main_request": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
+    "source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+    "admin_source_commit": "Actual independent A, assigned after ordinary CLI publication; production workflow SHA must equal A.",
+    "root_run": "",
+    "phase": "design",
+    "parent_run": "",
+    "parent_attempt": "1",
+    "parent_phase": "",
+    "activation": "Root alone fills actual A and START_THE_COMPLETE_ORIGINAL_RUN164 in the dedicated launch-ref request after actual S is bound; main remains INACTIVE."
+  },
+  "acyclic_identity_scope": {
+    "manifest_self": "Exact whole identity is bound by the detached final delivery and INACTIVE first-launch request.",
+    "bootstrap_request": "Its exact prepared whole identity is bound by the final detached delivery. The actual active copy has a different whole bytes/Git/SHA identity recorded by the actual launcher.",
+    "bootstrap_code": "Both whole executable files are bound here and compared on current main, fixed A and actual push-event checkout."
+  },
+  "original_administrative_template": {
+    "run": 163,
+    "complete_delivery": {
+      "role": "Run163 final complete eleven-file independent administrative delivery",
+      "path": ".github/publication/visible-larger/run163-complete-administrative-delivery.json",
+      "name": "run163-complete-administrative-delivery.json",
+      "bytes": 12702,
+      "sha256": "ce6b047a887733185762fc8ca17878d69d8aadb7e181de3596dbef5ce401bf25",
+      "git_blob_sha": "7ac1f61155463290a8a4aadfcab531c303d32824"
+    },
+    "producer": {
+      "role": "Run163 original full-budget administrative producer",
+      "path": ".github/administrative/visible-larger-run163/run163_producer.py",
+      "name": "run163_producer.py",
+      "bytes": 18601,
+      "sha256": "2fae3e0fb7cf5af74bdc1dc22d1616e242db93316d6cc3fce99e27ef80b89edd",
+      "git_blob_sha": "e351974dcad969feb4713c0d20b28a91e43925a8"
+    },
+    "source_review_checkpoint": {
+      "role": "Run163 complete original administrative source-review checkpoint",
+      "path": ".github/publication/visible-larger/run163-admin-preparation-checkpoint.json",
+      "name": "run163-admin-preparation-checkpoint.json",
+      "bytes": 12072,
+      "sha256": "d3ec249c4a866fe8cb49d14057b4000334c01fc66206c321ff32df727d125a59",
+      "git_blob_sha": "33f2b18e909786e23f172c3f347721373fe7944c"
+    },
+    "producer_transformation": "Only Run163/run163/RUN163 namespace to Run164/run164/RUN164. Every original science command, budget, completion flag, parent-copy operation and 32-step engine call is unchanged.",
+    "other_changes": "Same independent namespace/path replacement throughout. First-launch whole scientific inventory changes8→9 and description6new→7new; the seven executor files and two bootstrap code files keep their roles. Current sources/manifest/config/protocol bind the independent Run164 closure and no old state."
+  },
+  "concrete_source_review": {
+    "complete_final_scientific_request_read": true,
+    "final_request_identity": {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json",
+      "bytes": 22546,
+      "git_blob_sha": "f962dcafc92ec63512fa9d39e3ab8abca8f75668",
+      "sha256": "d124a09cf0afe4044d5f22d62abf909ec12c126dadf2e599c005a508cb56d713"
+    },
+    "eight_request_complete_sources_match_scientific_delivery_excluding_request": true,
+    "exact_original_environment_matches_config": true,
+    "original_supervisor_whole_read_and_namespace_only": true,
+    "all_eleven_original_administrative_sources_whole_read": true,
+    "actual_whole_source_identity_and_GET_propagation_logic_preserved": true,
+    "actual_first_launch_source_prepared_without_execution": true,
+    "whole_request_and_manifest_bound_without_digest_cycle": true,
+    "no_scientific_import_AST_fixture_preflight_or_local_execution": true,
+    "actual_published_scientific_S_all_nine_paths_verified": true,
+    "actual_scientific_publication_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691"
+  },
+  "administrative_changes": [
+    "Independent Run164 workflow/control/bootstrap/artifact/note/environment namespace; all prior actual run and state identities remain separate.",
+    "Full nine-file scientific closure is checked on actual main and immutable S; seven execution files and two bootstrap code files are checked on main/A and executing bootstrap.",
+    "Known bounded GET propagation/404 and complete ZIP retries retained. POST occurs once after actual uploaded intent and actual no-prior-run check; ambiguous acceptance is reconciled, never blindly resent.",
+    "Current missing receipts can be recovered only from the same actual full raw and its unchanged worker-result; unknown gaps prevent dispatch, and a declared-parent gap never becomes fresh.",
+    "The complete subtree census counts only untruncated exact metadata, with nonrecursive fallback and no scientific body reads.",
+    "All new Run164 original NPZ physical constants, frozen initial data, full movie states, original failed work and meshes remain whole; no old heading or other scientific key is imposed administratively."
+  ],
+  "scope_limits": [
+    "All twelve D1-D3 design seeds, unique actual full-parent freeze, every F1-F3 step and complete original audit remain unchanged.",
+    "No Run159/160/163 state or result is a Run164 input; the only shared original numerical-code files are the two explicitly pinned Run158 dependencies.",
+    "No full raw, archive, numerical array or mesh is shortened or made subject to a new size acceptance threshold.",
+    "This source preparation records no actual new scientific run or PID, no completed numerical result, and no topic completion."
+  ],
+  "science_started": false,
+  "topic_complete": false
+}

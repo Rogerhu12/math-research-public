@@ -61,3 +61,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 两整横Gram已精确的真实C²闭候选，由全reach给|hφφ|≤(ρ/r)²h，再以正Jackson核精确矩界全部未指定角频，O(N⁻²)不需II导数。若N12000且η≥1−1e−7真实可达并保reach≥.261，则整域relativeGram<8.6e−7；目前只小η已构造，宏续接未付。条件投影序列仅给固定相位C¹,¹同g极限，非C²完成或floor。
 
 本条公共Actions真实CLI pull于2026-12-01T15:28:06.630604+00:00至497fed7c1165b8024cc982a1680c9323d8b61aeb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ADMIN164 — Astra-larger-e4e2a2bf-20261126
+
+按根README第2条为已真刊S=3c82e6c479a9b360b50c64948f1fa7647e1a4691新增Run164独立十一行政件/两workflow；scope只扩run164路径，完整8稳代码及3最终绑定均逐件整读。九科学原件、12D1–3、唯一冻g、全F1–3/审计/五mesh预算不变；main request DO_NOT_START，A由本独立真实普通提交确定。下一步仅新control/launch，完整intent上传后唯一CLI首派，旧父/旧ref不变。
+
+本条公共Actions真实CLI pull于2026-12-01T15:28:28.169813+00:00至65febf4a9010c80e4af98e46a93e59b9fa47c5e4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
