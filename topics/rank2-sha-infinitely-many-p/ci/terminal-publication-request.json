@@ -1,27 +1,23 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "prepared_utc": "2026-12-01 04:47:35 UTC",
+  "prepared_utc": "2026-12-01 04:58:20 UTC",
   "capacity": {
-    "checked_utc": "2026-12-01 04:47:35 UTC",
-    "unfinished_jobs": 6,
+    "checked_utc": "2026-12-01 04:58:20 UTC",
+    "unfinished_jobs": 5,
     "new_jobs": 1,
     "checked_all_15_repositories": true,
     "errors": [],
     "details": [
       {
-        "run": 46578139330,
+        "run": 46579463065,
+        "unfinished": 1
+      },
+      {
+        "run": 46578465338,
         "unfinished": 1
       },
       {
         "run": 46575635667,
-        "unfinished": 1
-      },
-      {
-        "run": 46574350052,
-        "unfinished": 1
-      },
-      {
-        "run": 46573662390,
         "unfinished": 1
       },
       {
@@ -36,18 +32,38 @@
   },
   "conclusions": [
     {
-      "id": "regular-ring-complete-local-circle-and-oriented-edges",
-      "path": "results/R1082-the-complete-local-circle-and-oriented-gaussian-edges-at-a-regular-prime.md",
-      "blob": "5e9cda4e192f0d2a429db3dc7ffbf750cafe80ad",
-      "message": "Identify the full local first ring-class jet in a common Whittaker frame and retain the oriented Gaussian edges",
-      "summary": "真Whittaker矩阵由完整字符表给群环常一阶；全乘法律defect=((ℓ+1)/m)N_C，故mod(p^a,I^(p−1))为真表示，深2a给全圈。整split toric线为两水平边差；固定B7交叉嵌入ρ可处方primitive角，但增广一输入与双差I²代价明分，未宣原global非零。",
-      "log": "根读Helm §3原字符表并逐核trace公式、trivial specialization的PgP缺陷、全circle kernel p部、两个horizontal directions及Γ稳定子p′。补p∤hK假设。Kummerρ在5估值±1且I/K involution反向，独立原K关系；完整有向sum保所有torus元素，禁止把单endpoint塞进τ自身η-period。",
+      "id": "regular-ring-one-mixed-linear-moment",
+      "path": "results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md",
+      "blob": "7ee5a04e5c17f54bdadf7eb82f1ac96741ba41a7",
+      "message": "Recover the complete first ring-class moment linearly from a single normalized mixed Shimizu period",
+      "summary": "逐CM标签Coleman给完整群环一阶(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p；reference可改Z^h。实际quarticν将两属乘积作同π的CFJ未平方mixed period，保两torus质量/dual相位/YZZ全域尺度；原unit-det Schwartz非整shell首权恰d(A/Ā)，不宣全局非零。",
+      "log": "根亲读CFJ Th3.2及YZZ §2.1，核ν²=γ的类群论与norm252关系、全群环coefficientwise Coleman而非残余Fourier注入。显式补YZZ ζ(2)/(2LAd)全域normalization成本；校准CFJ真preimage，不以任意JL生成元给p估价。审唯一nonintegral rank-one shell输入kernel/outputimage、全双torus质量。",
       "handoff_replace": [
         {
-          "old": "公开终端run46575434896已逐推99–101，最后b40a29a52601b76338cc8b77e60950074df9a093（04:25:03）；至98的真实逐推回执均在旧档。",
-          "new": "公开终端run46577069399已逐推102–104，最后41fd85111e8dfc5e62049fe45be2fae8edc549c4（04:38:26）；至101的真实逐推回执均在旧档。"
+          "old": "公开终端run46577069399已逐推102–104，最后41fd85111e8dfc5e62049fe45be2fae8edc549c4（04:38:26）；至101的真实逐推回执均在旧档。",
+          "new": "公开终端run46578293474已逐推105，最后78b3a15d51345e6bfe041b8fedab99a4a562ebce（04:48:43）；至104的真实逐推回执均在旧档。"
+        },
+        {
+          "old": "每次仅预定有限a；原7读数与这些随ℓ类的实际非零仍欠。",
+          "new": "每次仅预定有限a。新[完整线性mixed周期](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)给(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p，reference可改Z^h；CFJ原preimage/全torus质量均保。原全局读数非零仍欠。"
         }
       ]
+    },
+    {
+      "id": "regular-ring-primitive-endpoint-whole-usual-same-prime",
+      "path": "results/R1082-the-primitive-horizontal-endpoint-and-the-full-usual-selmer-prescription-at-one-regular-prime.md",
+      "blob": "8e23308dcdebfaa5bb5e610682aae4272a08a916",
+      "message": "Prescribe a primitive horizontal endpoint together with all positive usual Selmer lifts at one actual regular prime",
+      "summary": "ρ在同K之5素的两I分支赋值±1，区别任意K-radicands，故同ℓ可保研究p生成、指定endpoint primitive及整个正usual一阶lift。MS真commutators固定所有F上abelian radicals，bad下完整原点X³根与该角unit同ℓ；尚欠全局输入比较。",
+      "log": "根核F=K(E[p^a])真含I/µd，good5使F0全未分歧，估值差迫2n≡0不需旧radicands避5。原rational Fr反ρ反µ故平移作用正、平方2可调；联合Heisenberg commutators保持整个新增abelian域，并补p∤hK及前局部circle链接。"
+    },
+    {
+      "id": "original-cm-triple-spherical-arrows-exact-local-cost",
+      "path": "results/R1082-both-spherical-arrows-and-the-exact-local-period-factors-for-the-original-cm-triple.md",
+      "blob": "ef4b4ba941dd02e1fde5e5ea07729e1f9739ebbb",
+      "message": "Compute both original spherical arrows and all local mass and Euler factors of their CM triple",
+      "summary": "原双球在真实格中的幅为ΔfΔg，Δf单位、Δg=±(ℓ+1)/√ℓ；mid Weyl−与中心−给原Wℓ²+。全Hilbert质量后Ichinoβ=(ℓ+1)^−2、各toricβ=ℓ/(ℓ+1)²，raw双trace平方比ℓ²(ℓ+1)²。H⁺在ℓ²+17系数单位，仅判全product，指定CM投影仍待。",
+      "log": "根逐核finite G两orbit Hom与row/col全和零、真实球compact induction格、qN³ Hilbert–Schmidt及三Ad/完整triple L因子。补只用ℓ处给定adelic代表、其余真tame标不动。复核17惰K、Gaussian primary1±4i及高权a17≡2/17；不由首q项替代全globalperiod。"
     }
   ]
 }
