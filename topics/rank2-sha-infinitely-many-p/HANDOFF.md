@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-mellin-fixed-weight-cyclotomic-degree-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-block-multiplicities-integral-norm-divisibility-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原Mellin零阶的fixed-weight全局Norm界](results/R1082-a-fixed-weight-torsion-fourier-sum-bounds-the-order-of-the-original-arithmetic-zero-by-the-cyclotomic-degree.md)：同原U=2/N真Fourier S=Ω²G M非零，全部复共轭≤Cp³且localdegree≥2N；e_p≤(3/4+o1)φ(N)≤(1/4+o1)p²。每ε正密e<εp²，liminf e loglogp/p²≤3e^−γ/4。C₂非零的无限p门未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[全even块多重数推进真norm消失范围](results/R1082-the-multiplicities-of-the-original-even-blocks-give-higher-integral-norm-divisibility-on-every-complement.md)：L=max_m(m#{b_i≥m}+1_{有更长块})≤ℓ_C≤w_C，同所有补域cor Sel_zj=0至j=L。actual二参Q+A U+B^mV的primitive kernel无公因子/degree mr付新界；long块在旧原点再消一槽。pure trace深w_C仍相容，未得WC矛盾。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
