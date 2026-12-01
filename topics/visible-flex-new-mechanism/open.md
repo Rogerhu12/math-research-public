@@ -20,19 +20,7 @@ R935原材料、R940B/C固定输入、R938三材料的完整基线和限定障�
 
 原H56/H57、H55实际自由速度、C24实返及其后继的逐条记录已[逐字移存](open-progress-through-the-first-quartic-continuation-and-c24-20261201.md)。原全部参数、费用和未闭量词继续有效，当前实际状态以下接续。
 
-H58新静态轮廓八件b388e1ed32c69fc2a8f0391a3d98dca4e6b14985：U(v)三次Bernstein的四正控制[b,b+(1−b)c1,b+(1−b)c2,1]，36静态组合各真实m2校准和m4带符号反演，唯同负谱计数/gap>.015区间的cubic变号可作选形线索，非连续根证明。完整[二阶选择定理](results/R935-which-second-order-fields-can-change-the-twofold-cubic-obstruction.md)说明无正则偶m4核时cubic不随二阶选择变化。coarse/fine/last三层选择后冻结真binary控制构造全球及同g，初D=2、.201有理全球新算；旧H56只给一次新cubic参考及warm端数。两实际时间支的全XYZ/三网/极点/全时有限标签Gram与κ/双球/两O3材幅实际检查。选择失败和精化丢支均逐次保存实际费用和试形；无合格选形则如实结束该日程，继续换输入。宏幅仍开。
-
-H59[唯一连续四次校准与全球二阶弯曲](results/R935-a-unique-twofold-calibration-and-a-second-order-bending-of-the-whole-quartic.md)：Wronskian给(a/ρ)′<0，参数变分令所有ground零点沿c严格下穿，故唯一且横截。真b*若在[2/11,1/4]，左段均值零Poincaré与右ρ″<0使偶m4恰一负谱且无核；极盘解析相容解、切断源和极点正则全逆重建光滑W2。五件54d4140cd3bce8094efdd92190e2c901249d8c07用MP只提案有理A，准确Robin修复及除S，随后全[0,1]正Bernstein测试隔离连续b*并在整个b区间重做初.201球。原binary b#只作中心数，不复跑旧校准；同g*实际三阶应力/有限幅/全时reach继续开。
-
-H57实返run46576938227/job142401660071/main25b55f3f9e6fe23a88cd9d465ccbf3b0624ff6a9，04:38:01。档15453346469/71591B/188ca88ec0c86d66bcaee1a532ffd0e5d9996a921ee2f6c20c706aa73828850a，新69456866156ns；原a295 g、两支各12不并计。+独η.4444491796/κτ1.170970524/球−.2020574441/材.2489672815D；−.5187167505/1.141914999/−.2392133140/.2637087334D。全时间有限标签Bernstein同端η，空间全域未证。三formal二阶残差1.13727–1.14103，第一cubic .00650116–.00743451、第二约机器0；未解决LW2时不得称精确三阶阻碍。全极W2新显式公式已互核，将直接作为空间列而非回投低阶基底，接两真末。
-
-H59原WF的pip单行含 `--only-binary=:all: mpmath` 被YAML解析为映射，run46579228907无工作job，未入科学。仅把该命令用 `run: >-` 同义块表达（WF b89e6e4c55dabd649c19f2acfe601c7a11afd6c5），原全部参数/求根源/证书日程不变；直接执行未做过的原科学任务。
-
-H60[双共轭腿与未投影全极W2](results/R935-two-conjugate-legs-of-a-quartic-bending-and-its-unprojected-polar-correction.md)，八件a2f7a8f1d2991bf284d2b382b91dca7af7ede4be直接收真实H57官档15453346469，两支各12独立保。A→X→QαA∘R−α由两S5钟在X真C²接，第二腿度量为同旋转g的等距拉回、reach同像；幅比较两真A端，D必须取初A，X的2不用。显式ζ全极W2/70阶H0真原函数从同一个全位置得两jet，三标量×XYZ九自由列免degree8投影；高30/211/289分离解是新付计算，原b#/A校准不重跑。每trial真实网D及其导参与κ/双序±球，最终每支有理全A直径盒、双方Davenport及新τ=.1D上包的独网实测；有限网D只是下界，最后D证不冒全时球证。根核完整证明、finite_angle全读8源及旧依赖互核一致，所有真实结果继续等原run。
-
-[螺旋局部二jet再真186](notes/2026-12-01-r938-186-helical-keyframe-changes-and-the-remaining-ordered-contact.md)：run46565630732/job142363714896/head6d1bc53c6ea4615457135d89766d4c8faed3c751于03:22:04 success，186工作/510试/186访/1125647260566ns。q54445e03b047d7b3590165b9e0801c431e35114c64704ab37d697c125456ac65；官档15447934337/266709B/SHA17f56df77e2f7ed5ac15da7255af2373fc961d0b06bcb3ea577edbda3db2d291。两网全η1.249123@末、κτ1.930641@末、有序球1.889066@几何.616493304。末采样D.652732非上界，半弦下.282013/.282164、双手weighted.276586/.277274，整缩.564028/.564330不足旧.58前提。保真全部节点与空间列，接实际时间胞内部的共同XYZ方向，全部g/reach/真实幅资格未成。
-
-螺旋真186四件f3c1f26ac1c378671699cccd30d8e722217d7e2e从全q及10旧二jet接：每真实时间胞以共同物理S5钟的仿射分数为变量，曲率标的两个RP1图覆盖所有非零切方向，真实符号式 |N|²h(v,v)²−τ²(N·H(v,v))² 次数(8,4)；Gram用(8,2)，每真实分离接触两序的 |N|²|d|⁴−4τ²(N·d)² 覆盖两符。实际系数及其共同XYZ导只给求形方向，浮拟合不作有向证；选定两实际步差对导、截断步重算全系数并原全网实际比较。只按选中材料标，不充整域reach；必要原138仅重建非线性端，不重做其优化。
+H58静态择形、H59真根证明/原YAML修复、H57实返、H60全极双腿源和螺旋186/整时间胞的完整早期进展已[逐字移存](open-progress-through-the-exact-root-and-helical-time-cells-20261201.md)。全部旧q、费用、限定结论与未闭条件保留；以下接各自真实新返回。
 
 [H58实际第二静态材](computations/r935-a-second-frozen-meridian-and-two-full-load-paths-actual-20261201.md) run46579146403/job142409020170/main87029d1fbf4e36a93861f03769fe81a17afb555e于04:57:28成功；档15453713670/89966B/731ab3ef5a59669b18906e7a408a3cbcb6263064fc8c76eef48ae0e641ab499e，新133600309298ns。c1=.2/c2=.03后冻结四实际hex，新g b883ce5aa7d213fa4ccffb3a2ab2ff669f535daa4a6247206ae9a7a6762451c9；真direct cubic−.2719332012，原quartic−.4041208660，m4两实谱−27.50007/39.01480，未测零。两支各12由双设计网跨材料优先接，独η2468.732326/14553.193675、κτ397.208970/191.092225、球−.998794/−.998498；超大材比1.04/2.67伴严重伸形不授任何资格。初.201球25000次后11495pending，V正性2601pending，未证未排。H60仍原a295真两12，另外换m3初材，宏形续算同时修全部真实几何债。
 
@@ -69,6 +57,8 @@ B1真次支后继五件352680a9847c04a68297c7c843bcede0d629ab95：仅收实际15
 [C10实际缺材料标签中断](notes/2026-12-01-r940c-the-first-timed-hermite-neighbourhood-stopped-at-a-missing-material-site.md)：run46578465338/job142406771908/head37b8df76e9c57a8032a5a534735aa3164b4c6585，05:19:28；档15455820070/34264B/b3c266c3a48bfb7b5b1493f13c2a5f078cea27036d7ec67559d87ce4ece19ba6，新1782638033510ns。两原训练网及合并初径已实测，四完整时空field及实际sphere/time jets已存；第一Gallery邻域lookup的跨网材料点不在其网，ValueError后没有候选/winding/独网完成。原物理24，0新空间/材料更新；未执行者不算拒绝。只恢复两网全部精确raw/material环和已付四field，缺失的真实六迹/权重/核分解按新实际费补，原两摘要不丢。
 
 C10精确材料环恢复三件85897ceca99c356ca1ef07c9b3f39b3f09a372ef：helper0223914c、entry4feae8bd、WF2783b135均root全读。真partial15455820070固定SHA收取，原四系数与两摘要直接恢复；全部active raw/material及旧orderedpairs并入八规则，200角包含原8/25两相位网，逐点校验shift→raw与初sphere同标。旧未存的完整六迹、原核分解和双方权重只补必要恢复，额外七相位供波场。未做的Gallery/moment/完整reference/全球剪切、每类真全候选、全部7网及独216角材料m0±1±2±3仍同原固定g执行；新augmented baseline与旧摘要分记，初D如新体改变按同体再取。所有已有parent/cost明确，原失败不收费为0，不授finite flags全域资格。
+
+[H62原生三重实返](computations/r935-the-actual-threefold-quartic-and-a-whole-midpoint-reach-of-three-tenths-20261201.md)：run46582505188/job142420288346/head474963ba1e4134d928cf5a3de43723b0484ec692，05:23:53；新39914301427ns，档15456035464/57406B/5cd71ce42dbee6ac48a630244058d07a4948d39e933de8bc16e5635b5f98a04a。实际静态b#=0x1.31778073e918ep-2，新g e122d4843cd0b77b04ca55e38f424fb77ca1f7aa12bff4e0f1dcc7de7479049e。整旋转中体六档初球至.30全域过且D2、真首场正性过，独首/二阶系数1.36105e−12/7.08929e−10；6模有限首两谱−23.85485/+62.18844，cubic−.64378954/2.77e−14，未据此说exactb3被排。正种.065、decimalturn.16666666666666666再真5；非圆实际初D采样1.960207/全上2.275810、材料样比.221545/严格.190809，η.3161908、κτ1.011286、球−.000671261，整时间有限标签同η。中体全初reach不授非圆初/整个运动，完整全族未成；从真实5接未做过的静态宽度与全XYZ修形，m2独立父和费用不混。
 
 ## 6. 其他保留的正向子问题与排除范围
 
