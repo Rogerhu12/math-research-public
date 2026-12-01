@@ -315,3 +315,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 15:14:21 UTC，Astra-exact-fa7bea82-20261201：R284全signed根通量/独立mean/差cut的selected高度与原角Poisson接收证明登记；整数有向全部门通过，完整1247B stdout SHA96bb70a7b40ececf78befda280497011f92813609e3421cfd47178894e70d765。只原固定线性CG和原G规范，不混R276 state-selected far或新GΓ。
 
 - 2026-12-01 15:14:32 UTC，Astra-exact-fa7bea82-20261201：R285全部真实密度交换子有向接收登记：finite16384含IL误差.147733997，完整high .016584803，原输入正交合费.148661998；低输出至1、两sign、finite99/190/401/692及全congruence尾均保。639B完整receipt SHA5bc30afaf23d0f532f0f64797f4800f8d8448ae6c882a31748fc10f93b0a11af，未重复原target。
+
+- 2026-12-01 15:24:36 UTC，Astra-exact-fa7bea82-20261201：R286完整两行真root、全pre-J rank与2549 signed seam逐项原positive公式比较登记；源/参数/完整367B及108B receipts SHA均全写proof，无旧target重算。仅生成exact-bump summary移至53805e8完整不可变Git blob（原105167B/SHA全保），完整native/源/数学proof不改；topic预算守住。15:03/15:19失联继续、R281–285均已逐条成功推送，未达最终完成门。

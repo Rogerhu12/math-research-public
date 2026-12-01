@@ -24,11 +24,7 @@
 native 逻辑文件为
 `native/exact-bump-and-continuous-Z-source-pilot.json.gz`，
 11802184 bytes，repo 以 6 个原字节片保存，完整原件保留在 Actions artifact。
-summary 为
-`evidence/exact-bump-and-continuous-Z-source-pilot-summary.json`。
-该原件实际为 105167 bytes，超过集成传输文件限制，保持原件不删改；
-后续只能在公开 Actions 中读取，或由新消费者导出小于 60 KB 的精简文本，
-不再通过集成搬运这份完整 summary。
+summary 原件为[不可变提交中的完整105167字节](https://github.com/Rogerhu12/math-research-public/blob/53805e8bb4708f3727fc725f384b61dc81678349/topics/visible-flex-exact-nearby/notes/exact_bump_Z_source_ci/run-43610523058-1-exact-bump-and-continuous-Z-source-pilot/evidence/exact-bump-and-continuous-Z-source-pilot-summary.json)，完整SHA与上表相同。2026-12-01只将当前生成副本退回此Git历史，完整native及原过程保留；[存储接续记录](../notes/2026-12-01-exact-bump-generated-summary-history.md)保全部身份、范围与未付义务，科学目标没有重算。
 process 的 SHA 明确指本次已读 repo snapshot，不能冒称下载 artifact
 内可能多记录一次 publication checkpoint 的同名过程字节。
 

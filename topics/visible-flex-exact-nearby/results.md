@@ -484,3 +484,5 @@
 - [R284. 完整正CG的共同稳定根通量与原频尾接收](results/R284-common-stable-root-flux-in-the-complete-positive-CG-correction.md)：同t的H−h精确根t/2消去，弱根<1.370911T，joint<21.729T含一次差高度；原G规范全自然CG原≥8625<.130/≥8700<.093/≥8749<.075，低段仍开。
 
 - [R285. 改入射规范的完整真密度shear交换子](results/R285-complete-true-density-shear-commutator-on-the-changed-incoming-chart.md)：双sign、全部j≥1/k≥97真密度commutator<.148661998，R281坐标+free腰端<.468285598；有向有限/全无穷tail/low outputs均付，真root/体/CG等独立。
+
+- [R286. 同一free试探的真两行根传播与全部2549接缝](results/R286-propagated-two-row-root-trace-and-all-free-trial-seam-impulses.md)：新97 gauge/GΓ第三primitive严格回接，真odd/even根及pre-J独立秩<.222150623，全部seams<.000001739619；连R285合计<.690437961，完整体/PC/CG等未付。

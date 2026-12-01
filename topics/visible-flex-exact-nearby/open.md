@@ -160,9 +160,10 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 10. 2026-12-01 当前真正剩余任务
 
-[本节至R279等的完整实际记录](https://github.com/Rogerhu12/math-research-public/blob/baee484a8390dfade931ee4cedb2c29d21a426d7/topics/visible-flex-exact-nearby/open.md)保留旧§10及R250等原支持；§1–9、所有原失败/参数/完整义务均有效。
+[本节至R280的完整记录](https://github.com/Rogerhu12/math-research-public/blob/53805e8bb4708f3727fc725f384b61dc81678349/topics/visible-flex-exact-nearby/open.md)保旧§10及全部历史支持；§1–9、所有原失败/参数/范围和完整义务继续有效。
 
-1. R242是真normalized低提升，R275已收21jobs的部分校准high .528465/mean .531340。R280新4job全收后联合25的raw上界1.038063/each mean .792390，不能以该宽upper授逆或断言奇异。R283保4个共同有符号输入方向重计真实正体源，其他方向用原已成列费；所有root/negative/mean及反向feedback保留。两full grids仍仅消费完整terminal；全部96⊕∞、Θ、mean/ν/finite Schur未闭。
-2. R277完整真CG原|k|≥8750 joint .135661，≥9216 .017423，q_F≥1024 .063927；97..8749须真正接收。R266真四根列连续负传播及新的短端根盒继续。R265整负free trial所有root/ordinary/nonlocal/mean/seam须同试探全付。R274/278已有完整腰第一/第三及真尾；R279新的有符号ordinary模型全gap还须R281真实角/gauge/完整SW差回接。原R252坐标费.042294和门b<.957706只原inverse，不无证迁到新GΓ。
-3. **R276已得真正全正侧t1**：同一R240 split construction、selected interior metric和prescribed非均值even root，真实根/谷/外pointwise与独立L²门全部严格；R159两pinned扰动有共同s0>0，每s有连接集到原无强迫端。它的far参数是本身同解split选择，未给单值连续分支，也未解决负帽/腰/period。R282接真实根参数及同域差分/selection接口；不得把这块正侧存在性冒README最终族。
-4. 最终ν*/Γ*/η/metric仅一次冻结；Robin/scalar/phase/normalizer/高腰/两mean/位置period/frame/两regular cap须同解，再交README全部C²精确闭族/握窗/held/δE/reach门。子问题完成后继续实际未付项。
+1. R242真normalized低lift及R260完整96⊕∞/Θ/两mean/ν/ports/双反馈不删。R280全25job raw1.038063/mean .792390只是wide upper；R283把4真signed方向保在方程，补空间raw .299732/mean .229452，全部32stable仍在补空间。R287直接合成4方向真实正体源已取得33格，R291真4×4 Gram继续；四DQ(Q⁺L)未付部分必须保。新增12完整CI jobs进入R289，未入账不消费为门。
+2. R281/285已把新GΓ的真正97 gauge/角/完整SW基准、低跨界、two means及finite row operation闭合，坐标+free腰端<.468285598。R286同一free trial真root两行/pre-J rank<.222150623及全部2549 seam<.000001739619，总<.690437961。真实ordinary/nonlocal/独立mean源、e⁺PC−PFhG、正耦合及finite列仍独立；原R252旧G坐标/门不能无证移用。
+3. R284同固定线性selected CG的共同flux精确消去含一次差height；原G规范全自然CG原≥8625 .130、≥8700 .093、≥8749 .075。原97..8624以及新GΓ接收仍待。R288将97..100真实stable双sign/root maps放回原R200 32列，同一真实联合径向残差仍付；R266原四列负传播只从未成功格接续。
+4. R276真正全正侧unforced t1存在，R282小H8指定偶根/compact upper-semicontinuous graph和有限readout跨面连通纤维已证；Γ是无限indexed设计，有限纤维不是全metric固定，也不提供单值连续弧。其余负侧、腰、period、完整同态选择继续。
+5. 最终ν*/Γ*/η/metric仅一次冻结，Robin/scalar/phase/normalizer/高腰/两mean/位置period/frame/两regular cap须同解，再交README全部C²精确闭族/握窗/held/δE/reach门。子问题完成后继续实际未付项。
