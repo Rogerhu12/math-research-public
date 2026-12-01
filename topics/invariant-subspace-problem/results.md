@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4295. 已证明：整个Xi面两个simple质量同时为半已普通排除；真实低源的不可约权二次与完整weighted mean给有理范数Bézout原1，仅付两偏离半质量共同cover。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-simultaneous-simple-half-masses-quadratic-weight-and-actual-weighted-mean-ordinary-exclusion.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
+
 - **4294. 已证明：整个𝒟0面上的simple半质量与自身三次偏导共同零面普通排除；整个c半原P/N对真C仿射，唯一五次C、十余系数和Θ20与全原P16/N11普通双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-square-zero-simple-half-mass-own-cubic-derivative-exclusion-and-global-affine-PN-return.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
 
 - **4293. 已证明：真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
