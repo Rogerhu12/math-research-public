@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原首p全局有界原函数与完整总伴随收缩**：[R1673](results/R1673-original-global-first-p-primitive-and-complete-adjoint-contraction.md)由实际θnorm与KΩ=ℓ_H消全SS双极及唯一Cartier共振，构造唯一 ZΩ=Z₀(B)+b²Z₂(B)、两次数≤a−1/a−2，满足Y=BH(T)+(rZ′−b²Z)/(rA)。两pth歧义由三CM固定，SS的p阶原函数尾不删。完整总收缩为 C★/p+D★=τ(DT̃)/p−B★(T)+A★(ZΩ)，其中 A★=−A₁⁻¹CT(Ψ/G)(3X∂X+1)Z；保j=0及真ξ公式的i=k。参考与actual提升同步变化、原I内整体除p、G★和共同导数商均在，未由exactness推周期或Ob为零。
+
 - **原饱和CM测试的准确除数与非恒零Abel首层**：[R1672](results/R1672-original-saturated-CM-test-affine-mother-and-nonzero-Abel-polynomial.md)构造原 M^sat 的实际CM测试，准确饱和阶为 l=min(vη,vb₀,vb₁)，包括t=l；t>l时首中心是原母与前驱的固定组合，全部Abel系数由同一r的J(T)=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))读取。原P3与固定H⁻³前缀迫该多项式对充分大p非恒零：Cauchy接触若成立会给次数≤5插值，却固定有理六阶差在31手算为18。仅得非零共同根至多n−1，未排指定根；t=l+1的第三源除p位、t=l全三源与共同导数商严格保留。
 
 - **原非分裂单位高层与真正Frey严格整塔**：[R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。

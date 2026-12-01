@@ -457,3 +457,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - 原稿 bb79a8f77aaf43ad9e916c634570ad9864e8e5c2 经 O2 独立全文复核并回读1269/70/73/79、1570/1589、1651；root 全文核整恒等与本原性、附加1端及留数/Jacobian尺度、全部Cauchy极与次数，并手核模31的H、r、d、v及Δ⁶=18。只修一处缺失数学定界符；没有运行数学程序。
 - 全部等深、B₀=0、两真实周期为零及t=l+1第三源分支保留，非恒零不等于指定w★非零；总除p仍在原I内，共同导数倍数不能逐测试另选。
 - R1671已推6066ce41ac8cb9abe7b5ef9bfb2cf513a7d766c7。全部O0–O6仍OPEN，最近真实pull04:03:49两README空差异，持续推进。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1673 实际全局首p原函数及CM有限jet
+
+- [R1673](results/R1673-original-global-first-p-primitive-and-complete-adjoint-contraction.md)由实际θnorm与KΩ=ℓ_H消全SS双极及唯一Cartier共振，构造唯一 ZΩ=Z₀(B)+b²Z₂(B)、两次数≤a−1/a−2，满足Y=BH(T)+(rZ′−b²Z)/(rA)。两pth歧义由三CM固定，SS的p阶原函数尾不删。完整总收缩为 C★/p+D★=τ(DT̃)/p−B★(T)+A★(ZΩ)，其中 A★=−A₁⁻¹CT(Ψ/G)(3X∂X+1)Z；保j=0及真ξ公式的i=k。参考与actual提升同步变化、原I内整体除p、G★和共同导数商均在，未由exactness推周期或Ob为零。
+- 精确原稿 e068a693b2463360c76bf45ae01c609d0a8f640f 经 O1 全文独审，O2 另窄核；root 全读并重新展开 BH 的双/单极、两角色歧义、三CM规范、原Igusa各极界及K(U)恒等；再核两deck三点换元、正负分部号、CT与真ξ的m+1槽。未删SS的pth尾或CM有极测试的regular源。
+- 真实W线性参考与逐输入Teich参考严格区分；τ/p和Z的变化必须同步，原I内完整总和才可除p。全文纸证，无数学程序；H前态逐字归档，O0–O6仍OPEN，下一真实pull不晚于05:03:49。

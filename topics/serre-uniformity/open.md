@@ -55,6 +55,8 @@ R1621/24/29/33/37/41的完整H⁻³前缀、两自由高槽、P2有理原函数�
 
 ### O4：实际两投影、全共链及整格
 
+[R1673](results/R1673-original-global-first-p-primitive-and-complete-adjoint-contraction.md)由实际θnorm与KΩ=ℓ_H消全SS双极及唯一Cartier共振，构造唯一 ZΩ=Z₀(B)+b²Z₂(B)、两次数≤a−1/a−2，满足Y=BH(T)+(rZ′−b²Z)/(rA)。两pth歧义由三CM固定，SS的p阶原函数尾不删。完整总收缩为 C★/p+D★=τ(DT̃)/p−B★(T)+A★(ZΩ)，其中 A★=−A₁⁻¹CT(Ψ/G)(3X∂X+1)Z；保j=0及真ξ公式的i=k。参考与actual提升同步变化、原I内整体除p、G★和共同导数商均在，未由exactness推周期或Ob为零。
+
 [R1668](results/R1668-original-whole-MW-corrected-negative-test-and-integral-Hecke-first-digits.md)把已确定的负 κ_pol 完整代入原 whole-MW 障碍：负测试及其导数同时减 η★D_tail、η★D_tail′，SS、三CM和∞ proper乘积全保。剩余 C⁰(GΩ) 由指定整 Hecke 元 a_(r,s) 的模p²坐标读取；只在完整和上除p，所有外系数不添σ。真实对照 G†=bX^(n−1) 给 C⁰(G†)=−y★/16 为单位，却严格不在 V_M，不能用它替换指定 whole 行。原高 G★、critical/top、inactive 与导数商仍在，实际 Ob 非零待证。
 
 [R1660](results/R1660-original-simple-pole-Cartier-reader-actual-Xi-kernel-and-complete-weighted-boundaries.md)把同一actual简单极的第p个jet写成deg≤p多项式W₁的全SS值/导数、H₀两项及完整Hodge卷积，直接代入R1651的a₋₁W+a₋₂W′。真实ΞΩ/12=zS/A在全曲线上满足完整Cartier核，保全部原Hecke标记；有极W±则保共同CM留数c_CM和负块唯一cusp槽。两测试首Cartier精确为(c_CM^(1/p)/2)dlogG²+3k₂,₀^(1/p)db，第二次回同一原fixed-P analytic源；先乘ν的db项及全Ob/𝓜限制未删。
