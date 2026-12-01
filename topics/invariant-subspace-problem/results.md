@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211整ΦR0／三原N行唯一恢复标记B/S与联合144常数核心** — [R150-appendix-unit211-marked-cubic-entire-zero-three-original-N-diagonal-rows-recover-marked-B-S-by-old-unit-linear-head.md](results/R150-appendix-unit211-marked-cubic-entire-zero-three-original-N-diagonal-rows-recover-marked-B-S-by-old-unit-linear-head.md)。真实regular trace回旧Σ付线性头，三条零对角N给M/B/S普通方向恢复，真B节点给ϑ；完整六行与HB双向保。实际交换源给1/b首一二次，接整q36×Φ后必要常数核≤144，保全部nil/两R/尺度范围，不宣物理总长或空。
+
 - **311整个等基边Ψ图／两真minor、原七列与保厚228核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-two-polynomial-compatibilities-monic-cubic-and-finite-two-hundred-twenty-eight-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-two-polynomial-compatibilities-monic-cubic-and-finite-two-hundred-twenty-eight-core.md)。由真N1完整系数修复后的两原多项式，首一y4/非零Rm≤76及整5m−2付款给首一y3；纯Artin支持后核心≤228，再κ±及η/δ首一恢复初始≤912生成。保所有原厚度及物理边界，不称等边空。
 
 - **四邻唯一2+2总和二面／真P16与同九元三十二行模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-P-sixteen-and-shared-nine-coordinate-thirty-two-row-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-P-sixteen-and-shared-nine-coordinate-thirty-two-row-model.md)。用真实五列共同平移对偶及旧g，把完整十六P系数接到原H/四mean的同九c；全部独立定义、raw m、尺度和普通正反费用明列，不扩一般四权，不称新秩或空。

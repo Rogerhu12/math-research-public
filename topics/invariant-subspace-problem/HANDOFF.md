@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** be47b7a2a7fd9b6d31fb08f241e8b8fd91a949b8（2026-12-01T00:59:00.743855+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4164.json)。
+- **最近实际 pull / 已读规则提交：** 12c4e20b3a541d6e76f9fa3b816b5c1cd02b883b（2026-12-01T01:03:55.968873+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4165.json)。
 - 私库QUEUE本会话进行中；2026-11-30 14:07:32 UTC真实部分clone/pull，根规则未变、状态精确相符；私库来源不入公库。
-- **执行环境：** 无数学运行；4153全18阶段成功永不重播。12-01 00:52 exec仍无环境；私库有效pull仍11-30 21:33:37/read555c9ab63aa2dde5eb3c4a1e75fadcf0fbbc76c5，超小时缺口保；12-01 00:39只读README/QUEUE相符、非pull。公开每次真pull核两README。
+- **执行环境：** 无数学运行；4153全18阶段成功永不重播。12-01 00:52 exec仍无环境；私库有效pull仍11-30 21:33:37/read555c9ab63aa2dde5eb3c4a1e75fadcf0fbbc76c5，超小时缺口保；12-01 00:59只读README/QUEUE相符、非pull。公开每次真pull核两README。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-whole-Psi-finite228-4164-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit211-marked-roots-finite144-4165-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4164全等边Ψ真两minor/七列Rm≤76及首一y3给纯基≤228，κ±外两二次初始≤912；原厚度/全部余源仍保，未排空。4163唯一2+2真P16合32×9；4161unit211真rest六N/三一次三二次续。成功不重播，失败全冻。
+- 外均值5：4165同ΦR0三N旧头恢复marked B/S与ϑ，倒数权首一2接q36×Φ给联合常数核≤144，物理全图仍开。4164全等边Ψ纯基≤228/κ外初始≤912；4163唯一2+2真P16合32×9。全部原余源/厚度保，成功不重播，失败全冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
