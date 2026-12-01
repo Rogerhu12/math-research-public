@@ -30,7 +30,7 @@
 
 原11空间/3图官档15408949691、两固定g分支与早期实际返回保[原记录](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)。原B g与真F0诱导g*独立，不合步；原相位R892限制、指定纬叶精确排除、固定N多项式刚性均保原范围，不能改名规避。
 
-[二次空间出发](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)与闭球H/全位置/全材料登记已经实际续算，最新origin_0/accepted_1两父见HANDOFF。全材料登记/真位置导均0后，正框实返1/0，原q/P整段保留，接联合弦方向与严格幅上包；旧真实材料与坏对保留，不重付旧样本。现用[非仿射场与时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)，F0固定、三Gram/双谱/两序球/两手性材料幅同一个实体。三次Bernstein只包已观测空间标签的全时间，真正全空间、幅≥.3D及δE>0仍须补齐；新增208×21不能代连续证。五标文§5给联合设计≤28点的全域刚距/平方弦差界；真实空间基的全材/全时幅上界已有§5公式，数值使用须有向包围全部常数；不等待它才作物理续算。
+[二次空间出发](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)与闭球H/全位置/全材料登记已经实际续算，最新origin_0/accepted_1两父见HANDOFF。全材料登记/真位置导均0后，正框实返1/0，原q/P整段保留，联合弦实际又0+0；首支严格全域幅上界<.3仅排此动作，次支上界未定。接全二维SO(3)微分场/实际位置恢复，旧真实材料与坏对保留，不重付旧样本。现用[非仿射场与时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)，F0固定、三Gram/双谱/两序球/两手性材料幅同一个实体。三次Bernstein只包已观测空间标签的全时间，真正全空间、幅≥.3D及δE>0仍须补齐；新增208×21不能代连续证。五标文§5给联合设计≤28点的全域刚距/平方弦差界；真实空间基的全材/全时幅上界已有§5公式，数值使用须有向包围全部常数；不等待它才作物理续算。
 
 
 闭旋转微分的整球Hodge恢复及曲率/双球充分条件已完整证明；仍需在真实同g的全二维R场上得到足够小的强curl与足够材料幅，有限弱解不授连续界。见[完整位置与误差](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)。
