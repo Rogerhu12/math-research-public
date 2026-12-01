@@ -129,3 +129,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## ACTUAL200 — original Run162 launch and continued complete budgets
 
 真实bootstrap46620522862以CLI派发46620596408；PID3330于09:51:47开始原完整audit，三S/A/O、原父15465355615、固定g及字串保持。最初normal-pairs=0只表示首个真实观察，不是终态。Run160已unit0→unit1；Run159原十二分支09:56仅06/07完整D1–3，尚无F3。完整事实及身份见[实际首启说明](notes/2026-12-01-run162-actual-original-audit-continuation-launch.md)，原任务继续；后续实际终态另逐条登记。
+
+## R1263 — actual closed curvature-preserving centers; one torsion function remains
+
+完整11493B证明给不同的真空间中心族，固定逐点曲率与全Frenet周期；全tube reach≥.225、初D<1.927、八真固定标记δmat>.49，曲率最小点的挠率零/非零区分终态，故δE>0。原面积与Gauss密度逐点固定，唯一变化为纵函数η(l+δ)−η(l)，零均值、周期primitive |Ω|<3π/2，但其真实规范剪切终幅>40/B。真实角注册只把误差集中到一个纵Gram，未给ppm或固定g收敛；下一步须真改截面/中心吸收该项并付全返回。[完整证明](results/R1263-a-closed-physical-center-deformation-preserves-curvature-magnitude-and-leaves-one-longitudinal-torsion-shear.md)。

@@ -477,3 +477,9 @@ R1262 实际普通CLI pull：2026-12-01T10:01:33.305198+00:00 @ 8977550d8c647db7
 ACTUAL200真实本地恢复续记：10:19:41实际pull至b899ed705968c9b0d49a048ec3e12862247051e0并即核双README不变；随后完整Git-tree容量API实际HTTP403，未提交。改用已完整核定的同一topic tree c8ec84bb61afe508d325cc8bde4c422ffd2b31c4 / 13363 blob / 199357155B及完整Git diff-tree元数据推进；没有读大科学原件。原工作区随后实际index.lock写盘不足，根仅搬本会话owned checkout及完整payload到有空间的/dev/shm；保所有上游和原件，再真实pull后普通提交。未冒称中断的原session已推送。
 
 ACTUAL200-Run162 实际普通CLI pull：2026-12-01T10:26:27.808298+00:00 @ ef4a797ceb58be0464f56a9d14aa6d6327741883，立即核双README未变，随后独立commit/push；未声称完成。
+
+## R1263 — Astra-larger-e4e2a2bf-20261126
+
+完整11493B纯数学证明逐点固定中心曲率并真正全闭，whole tube reach≥.225、δmat>.49/δE>0；余纵torsion剪切有有界primitive但本身>40/B，角注册后仅一个纵Gram且未近1。没有把降维或符号积分当共同g的数值/存在证明；继续实际空间修正。每结论独立普通commit/push。
+
+R1263 实际普通CLI pull：2026-12-01T10:26:54.803009+00:00 @ a8585859de07fe2d725f74ccb633bd505bf2d85c，立即核双README未变，随后独立commit/push；未声称完成。
