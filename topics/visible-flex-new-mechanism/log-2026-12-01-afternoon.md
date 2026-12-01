@@ -143,3 +143,14 @@ Rodrigues轴导r·δQav=δa·[sinθ(v×r)+(1−cosθ)((a·v)r+(a·r)v)]，δa切
 c967f2552161e7b9747d69c8bb0a977caeb03b8a是已核ba0e逐字前缀后新增，根逐式完整读。W_e(d)=Q_(e+d)/sqrt(1+d²) Q_-e的四元数首虚部给sinθ d+(1−cosθ)e×d；d±=(U∓e×V)/2合两W得到任U,V⊥e，两常轴平面覆盖全部三空间分量。四对共8因子有限步全球光滑单位且真时间degree8。左材旋转变分真外导三项含∂ω，不省现有curl项；正定whitening按det L转面积密度，未把坐标系变更作独立可积性。
 
 在原degreeN上，线性化curl≤N+1、有限新curl≤N+8，分别2(N+1)+1与2(N+8)+1均角数仅对固定材点平方范积分精确（数值另有roundoff）。实际curl步后必须重新拟合全局XYZ并读全物理g/κ/双序球/端，不以curl均值下降授完成。八源后继等待H89真实官档，未新派重复诊断。
+
+
+## 2026-12-01 — H91接同一真八次g的两个六更新位置并放全部低阶
+
+<!-- reviewed-publication-key: r935-continue-both-actual-octic-returns-with-unrestricted-rational-numerators -->
+
+根逐源核10件d8346e0041f8ebb8389b9b99162240b6a9cf7093。六件共用已核H89核心，唯一入口18ba4eb3272a6c6ba0038e7d4fd69020561fb92a只增加endpoint_type注入、通用input标题及可选stdouttag，H88默认行为不动。新恢复8b0416addc6372a57f1a586fffef6e2129ce8670保H84descriptor SHA、8×完整dim每支、三原H79 donor每份九坐标，独立比原6/6与两档真费971468407252/613678669210ns，先实际恢复每完整空间字段。
+
+真端6ad0df26a10f1864ee55ebce544d86b46f28fa26与H84原Transferred/NewBody逐行对照：B.rad只移去reference z，横向reference从来不进入纯displacement自定义radial；原Jacobi、所有polar、三原donor完整差及H因子均保。特殊kX/k²X六标独立按octic P(z)与H包，二进制powers逐项转Fraction后求和，非把B直接当另一全body再加X。
+
+cfg f430d5f0c1765066b6476f48151237fc8b090aca用两原官SHA和真实a574…；工作9×23/13×31、独29×61，17heldloads，各全A/B1…9次与有限保护/有界种分开；circular/rigid-latitude列表空，无新偷换H88输入。WF88423aeaa20f0b4e52786266cd55e5cb3def749d只在自身cfg/WF改变触发，恢复两官zip逐SHA，完整源由真实main commit绑定，公开Actions完成新科学记独占费。未授全时/全材或完整reach结论。

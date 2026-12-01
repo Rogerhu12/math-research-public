@@ -125,6 +125,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B真curl八轴步](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)§5续：δC=ω×C+ω1×A2−ω2×A1；四对±ez/±ex单位轴使首导为sinθ U+(1−cosθ)V的任真全XYZ材场，有限幅仍精确SO3且所有归一分母≥1。curl本身及真实位置投影同时改，再以实际g/两κ/两序球/幅验收；N+1/N+8两阶仅有限材标全时均值，不授全材curl界。
 
+- H91 [两真octic后态继续](scripts/r935_continue_the_two_returned_octic_states_by_free_positive_temporal_numerators.py)：完整接15498889077真6/6及15482456797三旧donor九XYZ列，无新静态择形/第五重算；同ga574…两完整A/B独立放1…9阶。真octic全端包显式去第二场参考X、保H×B和各旧donor位移，重读整D/两O3/全时有限coframe及独格物理量；新结果待官返。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
