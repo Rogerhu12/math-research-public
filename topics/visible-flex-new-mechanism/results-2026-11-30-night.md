@@ -426,3 +426,5 @@
 - R938 [螺旋真2及实际末端接触](notes/2026-12-01-r938-two-interior-changes-and-the-attained-terminal-contact-of-the-nonlinear-helical-sphere.md)：同网基线回档、未决盒继续及真正释放末端。
 
 - R935 [两静态谱可控与第五自功的次共振](results/R935-a-secondary-polar-resonance-and-the-sign-of-the-fifth-self-work.md)：有界补空间前提下的平方残数和合法同分支取零。
+
+- R938 [真端四点、厚初像和完整binary位置转移](results/R938-terminal-helical-points-and-every-rigid-copy-of-the-thick-initial-surface.md)：自由法向精确盒与两O3整像分离。
