@@ -25,7 +25,9 @@ function fullLineSupport(x,shell){
 }
 function section(first,last,r,axis,outer,depth){
  const s=T.shell(r,axis),x=hull(first,last),g=Sparse.shapeGate(x,'tube',s,r);
- if(outer){const rho=sqrt(norm(x[0].slice(0,2)));g.ray=Math.min(x[1][2][0],I.sub(rho,s.axis)[0]);}
+ const rho=sqrt(norm(x[0].slice(0,2)));
+ g.rad=I.sub(rho,s.rad)[0];
+ if(outer)g.ray=Math.min(x[1][2][0],I.sub(rho,s.axis)[0]);
  if(g.k<=0)g.k=Math.max(g.k,Bernstein.bound(first,last,r));
  if(g.normal<=0)g.normal=Math.max(g.normal,fullLineSupport(x,s));
  if(depth<=0||Object.values(g).every(v=>v>0))return g;
