@@ -39,41 +39,53 @@ jobs:
           env.update(GIT_CONFIG_COUNT='2',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',GIT_CONFIG_KEY_1='credential.helper',
            GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',GIT_TERMINAL_PROMPT='0')
           def run(cwd,*args,check=True):
-           p=subprocess.run(['git',*args],cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
-           if check and p.returncode:raise RuntimeError('git '+args[0]+' returned '+str(p.returncode))
+           visible=args[0] in ('clone','fetch','pull','push')
+           if visible:print('GIT_BEGIN',args[0],utc(),flush=True)
+           p=subprocess.run(['git',*args],cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,timeout=240)
+           if visible:print('GIT_END',args[0],p.returncode,utc(),flush=True)
+           if check and p.returncode:raise RuntimeError('git '+args[0]+' returned '+str(p.returncode)+' '+p.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:])
            return p
           def git(cwd,*args):return run(cwd,*args).stdout.strip()
           report={'run_id':os.environ['GITHUB_RUN_ID'],'staged_branch':stage,'started_at':utc(),'scientific_evaluations':0,'rounds':[],'pushed':False}
+          def checkpoint():
+           Path('publication-receipt.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
           try:
            if not env.get('MR_TOKEN'):raise RuntimeError('Authorized repository token is unavailable')
            public=base/'public';private=base/'private'
            git(base,'clone','--filter=blob:none','--depth=256','--sparse','--branch',stage,'https://github.com/Rogerhu12/math-research-public.git',str(public))
            report['staged_commit']=git(public,'rev-parse','HEAD')
-           paths=git(public,'diff-tree','--no-commit-id','--name-only','-r','HEAD').splitlines()
-           if not paths or any(not(p.startswith(TOPIC+'/') or p.startswith('.github/workflows/visible-')) for p in paths):raise ValueError('Staged publication escaped the authorized topic')
-           git(public,'sparse-checkout','set','--no-cone','/README.md','/'+TOPIC+'/README.md','/'+TOPIC+'/HANDOFF.md',*('/'+p for p in paths))
            git(public,'config','user.name','Astra-new-mechanism-8cdb3418-20261128')
            git(public,'config','user.email','math-research-astra@users.noreply.github.com')
            git(public,'fetch','--filter=blob:none','--depth=256','origin','main')
            while run(public,'merge-base','HEAD','FETCH_HEAD',check=False).returncode:
             git(public,'fetch','--filter=blob:none','--deepen=256','origin','main',stage)
+           fork=git(public,'merge-base','HEAD','FETCH_HEAD')
+           paths=git(public,'diff','--name-only',fork,'HEAD').splitlines()
+           if not paths or any(not(p.startswith(TOPIC+'/') or p.startswith('.github/workflows/visible-')) for p in paths):raise ValueError('Staged publication escaped the authorized topic')
+           git(public,'sparse-checkout','set','--no-cone','/README.md','/'+TOPIC+'/README.md','/'+TOPIC+'/HANDOFF.md',*('/'+p for p in paths))
            git(base,'clone','--filter=blob:none','--depth=1','--sparse','--branch','main','https://github.com/Rogerhu12/math-research.git',str(private))
            git(private,'sparse-checkout','set','--no-cone','/README.md','/QUEUE.md')
+           private_pull=run(private,'pull','--rebase','--no-autostash','origin','main',check=False)
+           phead=git(private,'rev-parse','HEAD');pblob=git(private,'rev-parse','HEAD:README.md');ptime=utc()
+           report['private_pull']={'private_after_actual_pull':phead,'private_utc':ptime,'private_root_blob':pblob}
+           checkpoint()
+           if pblob!=PRIVATE:raise ValueError('Private root README changed; read its actual private diff before publishing')
+           if private_pull.returncode:raise RuntimeError('Private pull failed after checking its README: '+private_pull.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:])
+           rows=[l for l in (private/'QUEUE.md').read_text().splitlines() if l.lstrip().startswith('|') and 'visible-flex-new-mechanism' in l]
+           if len(rows)!=1 or '进行中' not in rows[0] or 'Astra-new-mechanism-8cdb3418-20261128' not in rows[0]:raise ValueError('Queue no longer records this ongoing session')
+           own_unpublished_sync_commit=False
            while True:
             before=git(public,'rev-parse','HEAD')
-            git(public,'pull','--rebase','--no-autostash','origin','main')
+            public_pull=run(public,'pull','--rebase','--no-autostash','origin','main',check=False)
             after=git(public,'rev-parse','HEAD')
             blobs={p:git(public,'rev-parse','HEAD:'+p) for p in EXPECTED}
             pubtime=utc()
             row={'before':before,'after_actual_pull':after,'public_utc':pubtime,'public_readme_blobs':blobs}
-            report['rounds'].append(row)
+            row.update(report['private_pull']);row['queue_current_session_ongoing']=True
+            report['rounds'].append(row);checkpoint()
+            print('ACTUAL_PULL_ROUND '+json.dumps(row,ensure_ascii=False,separators=(',',':')),flush=True)
             if blobs!=EXPECTED:raise ValueError('Public README changed; read the actual diff before publishing')
-            git(private,'pull','--rebase','--no-autostash','origin','main')
-            phead=git(private,'rev-parse','HEAD');pblob=git(private,'rev-parse','HEAD:README.md');ptime=utc()
-            row.update(private_after_actual_pull=phead,private_utc=ptime,private_root_blob=pblob)
-            if pblob!=PRIVATE:raise ValueError('Private root README changed; read its actual private diff before publishing')
-            rows=[l for l in (private/'QUEUE.md').read_text().splitlines() if l.lstrip().startswith('|') and 'visible-flex-new-mechanism' in l]
-            if len(rows)!=1 or '进行中' not in rows[0] or 'Astra-new-mechanism-8cdb3418-20261128' not in rows[0]:raise ValueError('Queue no longer records this ongoing session')
+            if public_pull.returncode:raise RuntimeError('Public pull failed after checking both READMEs: '+public_pull.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:])
             h=public/TOPIC/'HANDOFF.md';content=h.read_text()
             content,n=re.subn(r'公开最近成功的终端 pull／双 README 检查为 \*\*[^*\n]+\*\*。',
                 '公开最近成功的终端 pull／双 README 检查为 **'+pubtime+' / '+after+'**。',content,count=1)
@@ -82,18 +94,22 @@ jobs:
                 '私库最近实际终端 pull 为 **'+ptime+' / '+phead+'**',content,count=1)
             if n!=1 or len(content.encode())>=10000:raise ValueError('Handoff private record missing or 10KB limit exceeded')
             h.write_text(content);git(public,'add','--',TOPIC+'/HANDOFF.md')
-            if run(public,'diff','--cached','--quiet',check=False).returncode:git(public,'commit','-m','Record actual Actions terminal pulls and unchanged rules')
+            if run(public,'diff','--cached','--quiet',check=False).returncode:
+             if own_unpublished_sync_commit:git(public,'commit','--amend','--no-edit')
+             else:git(public,'commit','-m','Record actual Actions terminal pulls and unchanged rules');own_unpublished_sync_commit=True
             row['queue_current_session_ongoing']=True
             p=run(public,'push','origin','HEAD:main',check=False)
             if p.returncode==0:
              report.update(pushed=True,pushed_commit=git(public,'rev-parse','HEAD'));break
+            report['last_push_stderr']=p.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:];checkpoint()
+            print('PUSH_REJECTION '+report['last_push_stderr'],flush=True)
             if any(s in p.stderr.lower() for s in ('non-fast-forward','fetch first','[rejected]','cannot lock ref')):
              print('Concurrent main: immediately actual git pull --rebase, compare both rules, retry.',flush=True);continue
             raise RuntimeError('Authorized git push failed without a non-fast-forward response')
           except Exception as exc:
            report['error']=str(exc)
           finally:
-           report['completed_at']=utc();Path('publication-receipt.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+           report['completed_at']=utc();checkpoint()
            print('ACTUAL_PUBLICATION_FINISHED '+json.dumps(report,ensure_ascii=False,separators=(',',':')),flush=True)
           if not report['pushed']:raise SystemExit(1)
           PY
