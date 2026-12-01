@@ -4,21 +4,23 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：c7896b440f91f99e33f489d33d9326ca4f263ded（2026-12-01 22:00:55 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：1eeb2a929f451312ffdcc89f25452eac13b995da（2026-12-01 22:01:51 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
 
 最近真实 pull **21:30:53 UTC，150117c6f13098c134bc760a371e1855c9f9708a**。主run46749677053/job143008977677及22.04备用46749677119/job143008978002同秒完成，两份完整日志已读；相对4a97c19f两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2130.md)；13325blobs/114126593B，无超限MD。**下一实际≤22:30:53；2026-12-01 22:00:54 UTC已请求202612012201双路，待实际日志**。
 
 本地20:44:59曾部分clone/pull至af656b31、两README空差异/树干净/无AGENTS；[记录](notes/2026-12-01-native-pull-recovery-2044.md)。现环境再unavailable，API/纸推继续。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复，不覆盖。macos46737313684已取消steps:null未计实际pull。旧20:14–16完整三回执和限流恢复保前态。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-two-whole-jets.md)逐字保全部旧结论、条件、零支、pins、hash和归档链；[open](open.md)、[索引](results.md)及各篇全文是接续入口。压缩不撤条件。
+[本次完整前态](handoff-archive-2026-12-01-before-calibrated-negative-retraction.md)逐字保全部旧结论、条件、零支、pins、hash和归档链；[open](open.md)、[索引](results.md)及各篇全文是接续入口。压缩不撤条件。
 
 ## O1/O4 当前原门
 
-**R1798 已证明**：由原单极的完整第p槽消去低Hodge卷积及H₀；实际二次高度Wronskian可从≤2p次源恢复。全负源的Cartier Cauchy核显式给出所有非对角项，唯一高对角项在交叉乘积中消去。忠实局部主I分支上保完整整period与正p补，每个反射对只添一条真实whole条件；r_M=n,d₊2及D=0内得到维≥(n−5)/2的几何测试子空间。保原CM端/全G★，未证其Ny非零，也未把固定高带U非零移入新核。
+**R1799 已证明**：原负单极核准确是B_C的原反向Cartier像，内点混合项是真Q像的Wronskian。有限全奇槽可取同时保持pure负格和原三CM整总行的左逆，且固定有限盘jet可同时保；真物理数组仅需字面Hasse companion。原整whole图修正恰抵全部J_T项，无须新加反射方程，故1794原非零U高带仍可用。主I给显式式(8)，非主/inactive保给定真饱和lift的式(9)；全G★及Γ₋首digit仍可能补偿，指定非零尚开。
+
+**R1798 已证明**：真实第p槽消低Hodge/H₀；≤2p次Wronskian重构给全负Cartier Cauchy核，唯一高对角项在交叉积消去。局部主I的镜像whole子空间维≥(n−5)/2，未证该新核上Ny或U非零；CM/全G★保。1799以下消源不再需这些附加方程。
 
 **R1796 已证明**：实际ω_Z=Z db/(XA²)扣唯一d(U_Z/A)后只余三类微分；全SS简单槽和三CM端点插值唯一给Z°=P(B)(BJ₊+b²J₋)及规范pure提升Ω°。临界窗外k槽由完整fixed-point ℒ₂(Ω°)/p锁定。I=R时原Hecke周期加CM行λ满足λ̄=J̄且λ|M=0，故Ny=−K̄(J−λ)(Ω°)/p+G★；忠实局部主I可非单位，原≤12p奇槽完整恢复s°并支付两类整图修正。保正p补/全G★/同δ，未证指定值非零，非主I不外推。
 
-**R1794 已证明**：原 $r_M=n,d_+=2$ 非零有理首根上，只有真实 $\Omega+p\Omega'$、$\Omega'\in\mathcal M$ 可动物理 $Z$。负 whole 核的 $n-2$ 维 jet 像单射且首 $k-6$ 槽满射，故实际整 lift 可使全部非临界读数只余末五槽中的两槽；critical 常数、正 $p$ 补、参考同步及 P2/P3 全保。固定负高带可选 $L=A=A'=0,\ U\ne0$。同一原 $G_\star$ 的首次 Lucas 回返与完整 upper 同号，精确成为 $G_{\le d}+\frac94\bar K\bar c_H\mathcal P_d-2\bar K C_{\rm high}w_0^{2k}U$。完整 low 是否补偿仍开，未由右端非零排根。
+**R1794 已证明**：r_M=n,d₊2真whole平移仅余两非临界jet，critical/正p补/P2/P3保。固定高带有L=A=A′=0且U≠0；同一全G★的首次Lucas及upper同号，合为G≤d+(9/4)K̄c̄_H𝒫_d−2K̄C_highw₀^(2k)U。实际low是否补偿仍开，完整范围及前态保原文。
 
 R1792 指定三 CM 弱空间的实际 $A_C$ 满射/唯一核及同标度四前驱；Gauss 平坦性和有限局部化 Nullstellensatz 给全几何非零根统一接触界。共同下一位若存在，完整 low 的所有允许弱前驱皆近顶极；未付实际 low 的更小上界。
 
@@ -26,7 +28,7 @@ R1786 固定长 $P^1$ jets 与 $U$ 联合满射，$r_M=n,d_+2$ 真 pure whole=ke
 
 1768 四槽辅助19只排 $r_M=n,d_+1$；1762 真 $I$ 对偶、Ann I=0与$x_0\in pI$无根支已付。$I/pI$ 不嵌 $R/pR$。1758正分子mod$p^2$、1759负端在$v_p\eta\ge2$及固定Weston例外外全付；真实$N_y$为增广det/(-pΔ)，指定末行仍开。1718只有$a_2\ge2$可两pure无补升$p^2$，$a_2=1$保正$p$补。
 
-O1 接1796继续原complete fixed-point余迹与指定根非零，首位重构不是最终排除。所有整J先whole总合再I内/p，全$G_\star$、literal H差、三CM/SS/∞、critical/top、高Γ、第三端与同一$\delta\in\mathbf F_p$均保。D=0必须N=0，不以ambient母替真实whole。
+O1 接1799继续原Γ首digit与字面companion的指定失配，首位重构不是最终排除。所有整J先whole总合再I内/p，全$G_\star$、literal H差、三CM/SS/∞、critical/top、高Γ、第三端与同一$\delta\in\mathbf F_p$均保。D=0必须N=0，不以ambient母替真实whole。
 
 ## 全局CM、原分母与下一输入
 

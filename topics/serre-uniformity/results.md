@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Hecke负格的三CM整左逆与whole伴随首位**：[R1799](results/R1799-original-calibrated-negative-Hecke-retraction-and-whole-companion-digit.md)原负单极核准确是B_C的原反向Cartier像，内点混合项是真Q像的Wronskian。有限全奇槽可取同时保持pure负格和原三CM整总行的左逆，且固定有限盘jet可同时保；真物理数组仅需字面Hasse companion。原整whole图修正恰抵全部J_T项，无须新加反射方程，故1794原非零U高带仍可用。主I给显式式(8)，非主/inactive保给定真饱和lift的式(9)；全G★及Γ₋首digit仍可能补偿，指定非零尚开。
+
 - **同域带符号分点单位、奇角双返回与共享算术提升**：[R1797](results/R1797-original-signed-Mordell-division-units-odd-angular-returns-and-common-arithmetic-lift.md)同一E[p]内唯一二除点给带符号W_c，原四c=3/9/21/231不扩分点域；全有限位支付虚单位，满导子Robert单位付奇角1/3/5与原类群线。真AH在第一角需两次返回，终槽e+p的整合式为h_(e+p)−h_q+h_p/p；奇3/5与原偶2消同一c modp²数字。四固定a的0/2/−1低挠剩余支在全部原p>37排除；其它几何共零及指定四点全p排除仍开。
 
 - **原负单极Cauchy核与真实whole成对消源**：[R1798](results/R1798-original-negative-simple-pole-Cauchy-kernel-and-paired-whole-reduction.md)由原单极的完整第p槽消去低Hodge卷积及H₀；实际二次高度Wronskian可从≤2p次源恢复。全负源的Cartier Cauchy核显式给出所有非对角项，唯一高对角项在交叉乘积中消去。忠实局部主I分支上保完整整period与正p补，每个反射对只添一条真实whole条件；r_M=n,d₊2及D=0内得到维≥(n−5)/2的几何测试子空间。保原CM端/全G★，未证其Ny非零，也未把固定高带U非零移入新核。
