@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H78新轮廓真存→续两腿](results/R935-the-selected-sextic-and-its-retained-first-spatial-branch.md) 46625670471/15474033772，实际a=.225/σ=.72/q=.0623010、g88cbb7…，有限五阶−3.389/−3.388；真middle τ=.275及affine厚>.1，非加载F0。首腿已算全q/试步/费在档，端界I除法错；五件332a05只修有理乘法，恢复原选材/首腿直接端证再第二腿，非重扫。H75/78二维静材真四阶及H76真20逆≤4/12/48、σ∈[.73,1.4]保原证。全g/宏幅/全厚开。
+[H78真7/5→斜相全位置](results/R935-both-actual-spatial-branches-after-the-sextic-endpoint-restoration.md) 46630000445/15476924359，同g88cbb7…；原首支7/13及18222903992ns保留，第二支5新，新215931734009ns。严材.218064/.213235，η.257859/.270828、κτ1.09068/1.18049、球负。八件ee8e504接两全父，单一两角逆/零频swirl选斜相，另立真实五阶斜种；H81降阶功两积分格与直接功差另记，非真第五符号。H75/78真二维四阶及H76真20逆/σ全段保原证；全g/宏幅/全厚开。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 

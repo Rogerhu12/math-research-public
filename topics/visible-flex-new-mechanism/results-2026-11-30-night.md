@@ -416,3 +416,5 @@
 - R935 [解析极点可除和可验证系数逆](results/R935-a-validated-inverse-on-analytic-polar-coefficients.md)：真实局部张量、Chebyshev尾及共振中心规范。
 
 - R935 [同一真相容曲线上的有向第五功](results/R935-a-validated-inverse-on-analytic-polar-coefficients.md)：解析W2/W3、四次离曲延拓和真两轴区间。
+
+- R935 [真实六次7/5两支](results/R935-both-actual-spatial-branches-after-the-sextic-endpoint-restoration.md)及[斜首速全位置](results/R935-oblique-first-velocities-on-the-retained-elliptic-sextic.md)：保同g实父与完整两角场。
