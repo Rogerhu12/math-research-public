@@ -673,3 +673,12 @@ bank0_free_.025虽η.0506148830略降但κ1.32738736升、材下微降故未接�
 根全文独立核62bea826：AᵀA=P正、真N法变A^-T N，plane gap=a/√(NᵀP^-1N)，Schur补4×4块与半径条件等价；P≤M²I后把r替r+M(e_s+e_v)付全部真实源/伙伴误差。正链cover由globalproper A保，不要求旧深度已超初上。弦dᵀPd两侧各线性，trueℓ0上下界方向逐项正确；等长可proper整体姿态固定两标，实际float系数仍重包。
 
 G=TPTᵀ，j=√detG；j的hypograph是||(2y,2G12,G11−G22)||≤trG且y≥0，Σ正w y≥Alo给有限面积下界精凸域，连续积分另需误差。根指出的上下同时同目标陷阱已正文明确：旧upper tangent与lower都等靶迫每个正权G与旧G成比例；改只用下目标/正上容差，再实标量根。U=(nᵀP^-1n)^−1/2的平方为min_{n·v=1}vᵀPv，故U凹；正upper tangent代两序ball与±II各方向的绝对值给充分线性/矩阵支持。原曲率/ball构造引用已刊结果，本次新增整像、弦、面积同场联合；所有实际time延拓、整D和连续条件仍另解。
+
+
+## 2026-12-01 — B0真DQS0后的全部骨转/平移与两实时间权
+
+<!-- reviewed-publication-key: r940b-all-local-rotations-and-translations-on-the-actual-zero-return-with-both-time-controls -->
+
+fixed_metric_cont独立全文核原1a4de五源及原Bank/FullWeights/deformed/compact，并实际读B0原官日志核真实父：accepted=null保原稳定，bank9_transport0_1唯一另宽.5264912但坏κ1.4845e10，原42平移乘D、180XYZ完整恢复。新14骨各3rotation+3translation两时权合168，加180XYZ；原正半球real分量凸权ΣW cos(zθ/2)>0，旋转归一/绕真pivot/dual商同一位置，全部切/二迹与系数Jac一致。
+
+三完整格把所有原material labels/伙伴放回各自原clocks，实际训练只三个当前稳定曲率坏时，未称全部历史行均进LS。peer指出原单次FD在t=1使内权84列为0，作者在尚未推的新入口改为ts最接近.5并保存实际t；根逐行比对c2f6a相对1c3ddb，仅此差异及消息字段，其他四源原字节，无额外运行。真实非线性有限候选三网物理回读决定接受，凸约束仅微分模型；旧1993177785312ns与各新科学成本另计。
