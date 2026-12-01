@@ -344,3 +344,5 @@
 - [两极四阶真修复及第五阶数值工作](results/R935-two-polar-fourth-order-errors-and-the-measured-fifth-order-works.md)：三个真实末态继续，理想参数另列。
 
 - [独立纬线bearing与全载正闭合旋转](results/R935-independent-latitude-bearings-and-a-globally-regular-closing-rotation.md)：H≥1/1024、极点C²与整角纯G，承两实际不同g的父态；完整E/F、reach和幅度仍须实际求解。
+
+- [螺旋真实20改与严格登记材幅](notes/2026-12-01-r938-twenty-terminal-helical-changes-and-a-strict-registered-material-amplitude.md)：同材半弦与整初D外包共同证δmat≥.3D，δE下0，完整g/厚仍开。
