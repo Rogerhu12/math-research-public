@@ -1,0 +1,163 @@
+{
+  "request": {
+    "size": "H150",
+    "run": 46743470285,
+    "artifact": 15541145852,
+    "sha256": "d6ab1c89c10a7ff746e514639a871944295d8bee9b55d703d9a3d8a6866a4ae1",
+    "state": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+    "state_sha256": "b7f1884ca177018575570ee08f43e6164cb83da9189ebe0a1248516c7f90c8ff",
+    "path": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json",
+    "peak": "held_K96_G4.json",
+    "scope": "At fixed 90-degree full-amplitude sensors, admit twelve then twenty-four one-sided C1 edge elements jointly with all previous K96 modes."
+  },
+  "control": {
+    "branch": "forward",
+    "deg": 90,
+    "U": 157.15476309763346,
+    "Um": 5.168904905960448,
+    "Ub": 151.985858191673,
+    "gradInf": 172.50660664809365,
+    "phaseDeg": 90.0,
+    "lobeScale": 0.3230574967676326,
+    "equatorR2": 8.97159604002716,
+    "equatorR2AngleDeg": -89.99999999998651,
+    "maxDispMm": 18.433398658858508,
+    "minAreaRatio": 0.9985618123627599,
+    "faceStrainMin": -0.009988900487896439,
+    "faceStrainMax": 0.010208857897511836,
+    "midStrainMin": -0.0018074978489986985,
+    "midStrainMax": 0.0013772114941208934,
+    "iterations": 1,
+    "converged": true,
+    "message": "Analytic Hessian constrained Newton correction",
+    "whitenedGradInf": 2.595327680809915e-06,
+    "activeGradInf": 156.6245280723328,
+    "newton": {
+      "initialResidual": 0.0005102225767379609,
+      "finalResidual": 2.595327680809915e-06,
+      "hessianActionCenteredRelative": 1.4967389267008948e-08,
+      "materialMetricSpectrum": [
+        -1.2054236736423852e-09,
+        243.10557946599963,
+        2.431055794659996e-09
+      ],
+      "history": [
+        {
+          "outer": 0,
+          "previousResidual": 0.0005102225767379609,
+          "energyNmm": 157.15476309763346,
+          "projectedResidual": 2.595327680809915e-06,
+          "cgIterations": 4,
+          "cgRelative": 5.86432211819356e-05,
+          "negativeCurvature": false,
+          "stepScale": 1.0,
+          "accepted": true
+        }
+      ]
+    },
+    "controlRadialCosMm": 8.97742695708788,
+    "controlRadialSinMm": 8.697316006495495e-14,
+    "zeroAmplitudeActive": false,
+    "projectedGradientInf": 2.595327680809915e-06,
+    "amplitudeReactionN": 17.44648438161642,
+    "observableMultiplierN": -4.509486379528278e-08,
+    "positiveAmplitudeMultiplierN": 0.0,
+    "nominalAnglePartialNmm": -2.294217880182533e-08,
+    "torqueNmmPerRad": 5.344563575384995e-07,
+    "initialSourceEnergy": 157.15526443203444,
+    "optimizationPasses": [
+      {
+        "mode": "Newton",
+        "U": 157.15476309763346,
+        "residual": 2.595327680809915e-06,
+        "iterations": 1,
+        "detail": {
+          "initialResidual": 0.0005102225767379609,
+          "finalResidual": 2.595327680809915e-06,
+          "hessianActionCenteredRelative": 1.4967389267008948e-08,
+          "materialMetricSpectrum": [
+            -1.2054236736423852e-09,
+            243.10557946599963,
+            2.431055794659996e-09
+          ],
+          "history": [
+            {
+              "outer": 0,
+              "previousResidual": 0.0005102225767379609,
+              "energyNmm": 157.15476309763346,
+              "projectedResidual": 2.595327680809915e-06,
+              "cgIterations": 4,
+              "cgRelative": 5.86432211819356e-05,
+              "negativeCurvature": false,
+              "stepScale": 1.0,
+              "accepted": true
+            }
+          ]
+        }
+      }
+    ],
+    "residualTargetReached": true
+  },
+  "peak": {
+    "input": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+    "widthD": 0.05,
+    "bodyDivisions": 256,
+    "collarDivisions": 96,
+    "azimuths": 256,
+    "reintegrationGaussOrder": 4,
+    "UmembraneNmm": 5.169090381390113,
+    "UbendingNmm": 151.96408605945135,
+    "UNmm": 157.13317644084145,
+    "chartedRadialSamples": 5934,
+    "includedSourceKnots": true,
+    "byPhysicalFace": {
+      "exterior": {
+        "strainMin": -0.010168773040658751,
+        "strainMax": 0.010084641607001031,
+        "vmMaxMPa": 18.480569542253352,
+        "collarStrainMin": -0.0023431850757932573,
+        "collarStrainMax": 0.003189217499796818,
+        "collarVmMaxMPa": 4.254581567095063
+      },
+      "interior": {
+        "strainMin": -0.008600772932071976,
+        "strainMax": 0.01037733179571648,
+        "vmMaxMPa": 16.228176972353374,
+        "collarStrainMin": -0.0024495335792244005,
+        "collarStrainMax": 0.0020944313444399244,
+        "collarVmMaxMPa": 3.2623574877660926
+      }
+    },
+    "faceVmMax": {
+      "MPa": 18.480569542253352,
+      "face": "exterior",
+      "side": 1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0
+    },
+    "collarVmMaxMPa": 4.254581567095063,
+    "collarFaceMin": -0.0024495335792244005,
+    "collarFaceMax": 0.003189217499796818,
+    "faceMin": {
+      "strain": -0.010168773040658751,
+      "face": "exterior",
+      "side": 1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0,
+      "collarFraction": 12.62979236064762
+    },
+    "faceMax": {
+      "strain": 0.01037733179571648,
+      "face": "interior",
+      "side": -1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0,
+      "collarFraction": 12.62979236064762
+    },
+    "midMin": -0.001808225110602042,
+    "midMax": 0.001377366171306129
+  }
+}

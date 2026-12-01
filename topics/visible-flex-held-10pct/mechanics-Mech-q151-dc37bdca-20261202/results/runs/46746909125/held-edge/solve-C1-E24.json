@@ -1,0 +1,101 @@
+{
+  "size": "H150",
+  "globalK": 96,
+  "M": 20,
+  "localElements": 24,
+  "activeLocalAzimuthalOrder": 10,
+  "activeDofs": 3609,
+  "fieldSupportPoleD": [
+    0.1,
+    0.4
+  ],
+  "retained": "All original symmetric K96 modes and the selected Cartesian local modes are jointly relaxed.",
+  "analyticControl": "Same C2-clamped original F90 preload, sine zero and full cosine amplitude.",
+  "initialUNmm": 157.13464797001387,
+  "initialLocalRawGradientInf": 0.9901235495976348,
+  "passes": [
+    {
+      "mode": "Newton",
+      "U": 157.1319892008894,
+      "residual": 3.7111852292552972e-06,
+      "numericalHistory": {
+        "initialResidual": 0.01320659538736167,
+        "finalResidual": 3.7111852292552972e-06,
+        "hessianActionCenteredRelative": 2.224226900185186e-08,
+        "materialMetricSpectrum": [
+          1.1529516582014575e-10,
+          243.9711958726193,
+          2.439711958726193e-09
+        ],
+        "history": [
+          {
+            "outer": 0,
+            "previousResidual": 0.01320659538736167,
+            "energyNmm": 157.1319892008894,
+            "projectedResidual": 3.7111852292552972e-06,
+            "cgIterations": 4,
+            "cgRelative": 8.828789340993634e-05,
+            "negativeCurvature": false,
+            "stepScale": 1.0,
+            "accepted": true
+          }
+        ]
+      }
+    }
+  ],
+  "final": {
+    "U": 157.1319892008894,
+    "Um": 5.162016647598649,
+    "Ub": 151.96997255329075,
+    "gradInf": 167.50420550664248,
+    "phaseDeg": 90.0,
+    "lobeScale": 0.32099689343970716,
+    "equatorR2": 8.971596097723474,
+    "equatorR2AngleDeg": 89.99999999864572,
+    "maxDispMm": 18.43338599034448,
+    "minAreaRatio": 0.9985629331167343,
+    "faceStrainMin": -0.009988780349401224,
+    "faceStrainMax": 0.010212067266350225,
+    "midStrainMin": -0.0018073149844751715,
+    "midStrainMax": 0.0013769803422287578,
+    "iterations": 1,
+    "converged": true,
+    "message": "Analytic Hessian constrained Newton correction",
+    "whitenedGradInf": 3.7111852292552972e-06,
+    "activeGradInf": 156.56911347481127,
+    "newton": {
+      "initialResidual": 0.01320659538736167,
+      "finalResidual": 3.7111852292552972e-06,
+      "hessianActionCenteredRelative": 2.224226900185186e-08,
+      "materialMetricSpectrum": [
+        1.1529516582014575e-10,
+        243.9711958726193,
+        2.439711958726193e-09
+      ],
+      "history": [
+        {
+          "outer": 0,
+          "previousResidual": 0.01320659538736167,
+          "energyNmm": 157.1319892008894,
+          "projectedResidual": 3.7111852292552972e-06,
+          "cgIterations": 4,
+          "cgRelative": 8.828789340993634e-05,
+          "negativeCurvature": false,
+          "stepScale": 1.0,
+          "accepted": true
+        }
+      ]
+    },
+    "controlRadialCosMm": 8.977426957087902,
+    "controlRadialSinMm": -1.0968409204980753e-13,
+    "zeroAmplitudeActive": false,
+    "projectedGradientInf": 3.7111852292552972e-06,
+    "amplitudeReactionN": 17.44031257604013,
+    "observableMultiplierN": 9.011226983691353e-09,
+    "positiveAmplitudeMultiplierN": 0.0,
+    "nominalAnglePartialNmm": -9.40014847360221e-09,
+    "torqueNmmPerRad": -7.124029669391305e-08,
+    "maxDistanceToNaturalMaterialMm": 18.43338599034448
+  },
+  "stationarityTargetMet": true
+}

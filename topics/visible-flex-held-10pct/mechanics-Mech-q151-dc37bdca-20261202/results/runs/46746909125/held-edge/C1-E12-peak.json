@@ -1,0 +1,107 @@
+{
+  "input": "H150-s96-u224-edge12.npz",
+  "widthD": 0.05,
+  "bodyDivisions": 256,
+  "collarDivisions": 96,
+  "azimuths": 256,
+  "reintegrationGaussOrder": 4,
+  "UmembraneNmm": 5.163057344970452,
+  "UbendingNmm": 151.94989988005662,
+  "UNmm": 157.11295722502706,
+  "chartedRadialSamples": 6046,
+  "includedSourceKnots": true,
+  "byPhysicalFace": {
+    "exterior": {
+      "strainMin": -0.01017040491819675,
+      "strainMax": 0.01008509316701574,
+      "vmMaxMPa": 18.482322519107825,
+      "collarStrainMin": -0.0022422786404331938,
+      "collarStrainMax": 0.0029343453160581984,
+      "collarVmMaxMPa": 3.918694048868203
+    },
+    "interior": {
+      "strainMin": -0.008599356515281724,
+      "strainMax": 0.010377349933529244,
+      "vmMaxMPa": 16.228286461763368,
+      "collarStrainMin": -0.0027839231651172053,
+      "collarStrainMax": 0.0022422786404331938,
+      "collarVmMaxMPa": 3.698198008509867
+    }
+  },
+  "faceVmMax": {
+    "MPa": 18.482322519107825,
+    "face": "exterior",
+    "side": 1,
+    "materialQ": 0.031738242052694925,
+    "geodesicPoleD": 0.7314896180323811,
+    "uDeg": 0.0
+  },
+  "collarVmMaxMPa": 3.918694048868203,
+  "collarFaceMin": -0.0027839231651172053,
+  "collarFaceMax": 0.0029343453160581984,
+  "faceMin": {
+    "strain": -0.01017040491819675,
+    "face": "exterior",
+    "side": 1,
+    "materialQ": 0.031738242052694925,
+    "geodesicPoleD": 0.7314896180323811,
+    "uDeg": 0.0,
+    "collarFraction": 12.62979236064762
+  },
+  "faceMax": {
+    "strain": 0.010377349933529244,
+    "face": "interior",
+    "side": -1,
+    "materialQ": 0.031738242052694925,
+    "geodesicPoleD": 0.7314896180323811,
+    "uDeg": 0.0,
+    "collarFraction": 12.62979236064762
+  },
+  "midMin": -0.0018079613254844845,
+  "midMax": 0.0013771995809520048,
+  "oneSidedClampTraces": {
+    "1/exterior/free": {
+      "strainMin": -0.002242278604391034,
+      "strainMax": 0.0027839231765260275,
+      "vmMaxMPa": 3.6981980245732773
+    },
+    "1/interior/free": {
+      "strainMin": -0.0027839230421692882,
+      "strainMax": 0.0022422785433222877,
+      "vmMaxMPa": 3.69819784609212
+    },
+    "1/exterior/fixed": {
+      "strainMin": 0.0,
+      "strainMax": 0.0,
+      "vmMaxMPa": 0.0
+    },
+    "1/interior/fixed": {
+      "strainMin": 0.0,
+      "strainMax": 0.0,
+      "vmMaxMPa": 0.0
+    },
+    "-1/exterior/free": {
+      "strainMin": -0.002242278604391034,
+      "strainMax": 0.0027839231765260275,
+      "vmMaxMPa": 3.6981980245732773
+    },
+    "-1/interior/free": {
+      "strainMin": -0.0027839230421692882,
+      "strainMax": 0.0022422785433222877,
+      "vmMaxMPa": 3.69819784609212
+    },
+    "-1/exterior/fixed": {
+      "strainMin": 0.0,
+      "strainMax": 0.0,
+      "vmMaxMPa": 0.0
+    },
+    "-1/interior/fixed": {
+      "strainMin": 0.0,
+      "strainMax": 0.0,
+      "vmMaxMPa": 0.0
+    }
+  },
+  "traceOffsetD": 1e-10,
+  "localElements": 12,
+  "commonLocalIntegrationElements": 24
+}
