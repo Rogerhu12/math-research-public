@@ -180,7 +180,7 @@ def solve_direction(gs,obs,c,regularization,hot,iterations):
     solve_direction.contact_riesz = PhysicalContactRiesz(s,c,scale,inverse)
     del blocks
     gc.collect()
-    ell = (s.registration(c,True)[1]*scale[...,None]).ravel()
+    ell = (getattr(s,'optimization_material',s.registration)(c,True)[1]*scale[...,None]).ravel()
     ell2 = float(ell@ell)
     if ell2 < 1e-25:
         raise ArithmeticError('degenerate material gradient in preconditioner')

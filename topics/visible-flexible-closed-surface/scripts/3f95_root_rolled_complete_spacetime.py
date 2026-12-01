@@ -88,6 +88,7 @@ class Space(B.Space):
                     triple_lower=triple, singular_values=singular.tolist(),
                     optimal_orthogonal_determinant=determinant,
                     material_floor=self.material_floor, diameter_search=self.diameter_search,
+                    material_headroom=getattr(self,'material_headroom',.00015),
                     ratio_search=lower/self.diameter_search, C0_bound=self.value_bound(c),
                     exact_weights='six times 49/300 and six times 1/300', directed=False)
 
@@ -118,7 +119,7 @@ def load_field(path, s, observe=False):
 
 def geometry_ok(s, rows, material):
     return (np.isfinite(material['C0_bound'])
-            and material['weighted_all_O3_rms'] > s.material_floor
+            and material['material_lower'] > s.material_floor
             and max(r['K'] for r in rows) < s.curvature_search
             and min(r['support'] for r in rows) > .373
             and max(r['offset'] for r in rows) < s.offset_search
@@ -128,8 +129,9 @@ def geometry_ok(s, rows, material):
 
 def differential(s, c, direction, grid=None, observation=None):
     eps = 2e-5/max(1., s.value_bound(direction))
-    a, grad = s.registration(c, True)
-    fd = (s.registration(c+eps*direction)[0]-s.registration(c-eps*direction)[0])/(2*eps)
+    material = getattr(s,'optimization_material',s.registration)
+    a, grad = material(c, True)
+    fd = (material(c+eps*direction)[0]-material(c-eps*direction)[0])/(2*eps)
     analytic = float(np.sum(grad*direction))
     error = abs(fd-analytic)
     metric_error = None
@@ -139,6 +141,7 @@ def differential(s, c, direction, grid=None, observation=None):
         exact = grid.tangent(direction, observation[2], observation[3])
         metric_error = float(np.max(abs((plus-minus)/(2*eps)-exact)))
     emit('actual-rolled-spacetime-differential', field=sha(c), material=a,
+         material_witness=getattr(s,'material_witness','weighted-all-O3-rms'),
          material_signal=analytic, material_error=error, metric_error=metric_error,
          **s.identity())
     if error > 3e-7 or (metric_error is not None and metric_error > 3e-7):
@@ -155,6 +158,7 @@ def main():
                           ('steps', 3), ('iterations', 180)]:
         p.add_argument('--'+name, type=int, default=default)
     p.add_argument('--material-floor', type=float, default=.1855)
+    p.add_argument('--material-headroom', type=float, default=.00015)
     p.add_argument('--diameter-search', type=float, default=3.70)
     p.add_argument('--curvature-search', type=float, default=2.701)
     p.add_argument('--offset-search', type=float, default=1.8)
@@ -167,12 +171,13 @@ def main():
     p.add_argument('--exchange-angles', type=int, default=115)
     p.add_argument('--exchange-phases', type=int, default=15)
     o = p.parse_args()
-    if not (o.material_floor > .05*o.diameter_search and 0 < o.offset_search < 2
+    if not (o.material_floor > .05*o.diameter_search and o.material_headroom >= 0
+            and np.isfinite(o.material_headroom) and 0 < o.offset_search < 2
             and 0 < o.curvature_search < 1/(.1*o.diameter_search)):
         raise ValueError('search guards must retain the current geometric goals')
     o.out.mkdir(parents=True, exist_ok=True)
     s = Space(o.shoulder, o.parent, o.spans, o.modes, o.time_degree)
-    for name in ('material_floor', 'diameter_search', 'curvature_search', 'offset_search'):
+    for name in ('material_floor','material_headroom','diameter_search','curvature_search','offset_search'):
         setattr(s, name, getattr(o, name))
     c = np.zeros(s.shape)
     if o.observe or o.warm:

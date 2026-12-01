@@ -21,6 +21,7 @@ def digest(path):
 
 def install(R,reference,parent,overlay):
     Compatible = module('3f95_strong_waist_rich_revolution_family')
+    Triangle = module('3f95_root_material_triangle_witness')
     physical = Compatible.Family(parent,reference,overlay)
     reference_id,parent_id,overlay_id = map(digest,(reference,parent,overlay))
     instances = []
@@ -37,7 +38,14 @@ def install(R,reference,parent,overlay):
                            (4,0.,np.arange(3)*2*np.pi/3))
             self.weights = np.r_[np.full(6,49/300),np.full(6,1/300)]
             self.weights /= self.weights.sum()
+            self.time_endpoint = R.END
+            self.material_witness = dict(kind='literal-outer-equator-triangle',
+                                         source=digest(Triangle.__file__))
             instances.append(self)
+        def material_angular_basis(self,u):
+            return R.B.angular(u,self.modes)
+        def optimization_material(self,c,gradient=False):
+            return Triangle.witness(self,c,gradient)
         def identity(self):
             return dict(parent_kind='complete-compatible-rich-Cartesian-time',
                 parent_archive=parent_id,parent_coefficients=physical.original.field_id,

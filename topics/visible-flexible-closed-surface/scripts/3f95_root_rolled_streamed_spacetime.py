@@ -94,12 +94,13 @@ def solve_direction(gs, obs, c, regularization, hot, iterations):
     symmetry_error = abs(a-b0)/max(abs(a), abs(b0), 1.)
     if symmetry_error > 3e-11:
         raise ArithmeticError(('complete streamed normal adjoint', symmetry_error))
-    delta, gradient = s.registration(c, True)
+    delta, gradient = getattr(s,'optimization_material',s.registration)(c, True)
     ell = (gradient*scale[..., None]).ravel()
     ell2 = float(ell@ell)
     if ell2 < 1e-25:
         raise ArithmeticError('degenerate complete material gradient')
-    target = s.material_floor+.00015-delta
+    material_target = s.material_floor+getattr(s,'material_headroom',.00015)
+    target = material_target-delta
 
     def project(x):
         return x-ell*float(ell@x)/ell2
@@ -109,6 +110,7 @@ def solve_direction(gs, obs, c, regularization, hot, iterations):
         field=R.sha(c), shape=s.shape, regularization=float(regularization).hex(),
         hot=float(hot).hex(), scale=ah(scale), material_gradient=ah(ell),
         material_target=float(target).hex(),
+        material_witness=getattr(s,'material_witness','weighted-all-O3-rms'),
         preconditioner=getattr(solve_direction,'preconditioner_identity','original-diagonal'),
         sources=[hashlib.sha256(Path(q.__file__).read_bytes()).hexdigest() for q in (R,R.B,R.C)],
         solver_source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), grids=[])
@@ -147,7 +149,7 @@ def solve_direction(gs, obs, c, regularization, hot, iterations):
             matvec=lambda v: project(normal(project(v))), dtype=float)
         shifted = project(b-normal(particular))
         R.emit('streamed-material-inequality-active', **raw,
-               projected_target=s.material_floor+.00015)
+               projected_target=material_target)
         z, info, count = iterate(projected, shifted)
         x = particular+project(z)
         denominator = max(float(np.linalg.norm(shifted)), 1e-300)
@@ -162,7 +164,7 @@ def solve_direction(gs, obs, c, regularization, hot, iterations):
         row = g.tangent(direction, z[2], z[3])+z[1]
         residual2 += float(np.sum(w[..., None]*row**2))
     predicted = delta+float(ell@x)
-    if constrained and abs(predicted-s.material_floor-.00015) > 1e-9:
+    if constrained and abs(predicted-material_target) > 1e-9:
         raise ArithmeticError('projected affine material constraint failed')
     R.emit('actual-streamed-complete-material-direction', solver='normal-CG',
            info=info, iterations=count, constrained=bool(constrained),

@@ -209,7 +209,8 @@ class Contacts:
         entries = list(self.metric.values())+list(self.walls.values())
         nmetric = len(self.metric)
         entries.append((csr_matrix(-gradient.reshape(1, -1)),
-                        self.gs[0].s.material_floor+.00015-material))
+                        self.gs[0].s.material_floor+
+                        getattr(self.gs[0].s,'material_headroom',.00015)-material))
         jac = vstack([x[0] for x in entries], format='csr')
         bias = np.asarray([x[1] for x in entries])
         n = len(bias)
@@ -260,7 +261,7 @@ def solve_direction(gs, obs, c, regularization, hot, iterations):
     peak = max(old)
     diagonal = sum(g._diagonal for g in gs)/len(gs)
     scale = 1/np.sqrt(diagonal+regularization**2)
-    material, gradient = s.registration(c, True)
+    material, gradient = getattr(s,'optimization_material',s.registration)(c, True)
     contacts = Contacts(gs, c, s.curvature_search-.006)
     contacts.add(c)
     best = None
@@ -283,7 +284,9 @@ def solve_direction(gs, obs, c, regularization, hot, iterations):
                        radius=radius, alpha=alpha, predicted=predicted,
                        newton_weight=newton_weight, peaks=[row['peak'] for row in rows],
                        curvature=max(row['K'] for row in rows),
-                       material=mm['weighted_all_O3_rms'], accepted_search=bool(accept),
+                       material=mm['material_lower'],
+                       weighted_all_O3_rms=mm['weighted_all_O3_rms'],
+                       triple_lower=mm['triple_lower'], accepted_search=bool(accept),
                        whole_continuous_proof=False)
                 score = max(row['peak'] for row in rows)
                 if accept and (best is None or score < best[0]):
