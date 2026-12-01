@@ -244,3 +244,12 @@
 - 更大圆盘逐层亏界控制完整F/G与D_z，p次幂和留数j≥3全入p²。Eisenstein常项归约得L₀(0)=B₀⁻¹(1−pU/B₀)，NormG的负号给K^q=−B₀(1+p(U+3V₁)/B₀)，再用(K⁶)^p=[K̄⁶] modp²准确得C_tr中的U+6V₁。所有式连w=0成立。
 - 原Möbius换元外权为T b⁻²G⁻³/A₁，差项只读v³倍数，外窗至X^(k−1)；两ρ槽未求解。L₀(𝕋)=0严格来自yx₀−x₀y在I/pI的作用，不借ambient单射。首位的−e_trw₀及u_ℓw₀共修同一δ，D零、浅三端、inactive及完整G★保留。
 - H旧态逐字归档handoff-archive-2026-12-01-before-moving-isogeny-trace.md，压缩仅改入口；1727单推b704a20a5107fa1828b6a6e2350d54e65acee161。最近真实pull09:42:21、两README空差异，计划10:20/硬限10:42:21。1732待root全审；1731、1733继续原全局消费。O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1732 同批原商的全P2/P3与完整首位
+
+- [R1732](results/R1732-original-integral-affine-quotient-pencil-and-three-CM-trace-of-the-complete-first-digit.md)证明实际P_z全部非首系数至mod p³为仿射，L_z=[L₀(1−zΞ)]_<q modp²。原字面Hasse测试在全部同源商的迹为d(0)−pℓ_r(d)/B₀，故完整r的P2及全P3同在此族读取，保一个χ、全部SS及β=1；d₂差非零不代其余行。1699两真实整J用同一L_z/L₀读取，完整G★只在原有理点集降次。有限负部Π_J给∂_zΣΠ_J=J modp²，Newton有限log另锁全部积分常项；原whole总合后于I内/p才是N_y。单CM的明确余数Σc_i[τ^i]F²/(i+1)仍待，不能删另两CM或宣称指定失配。
+- 冻结dbfc219a7f511fce24b460e3e04238549c3bd4f2，O2全文独审PASS，root全文终核；亲回读R1629.1、R1502的Padé单位、R1612§三、1699§§4/6/7、1651.15–20与1683.7–9/§四。全q系数归约保第一次分母零边界，上参两个p付其整性；原Wronskian的(1−q)F_a给+ B₀v^q，准确消常数迹多出的p。
+- 原P3仍同一个χ含β=1，d₂只付固定差非零。负幂Newton有限log将迹差锁为次数<p的真整多项式，不能仅凭导数与原点零值删除可能pth项。原G★的两个整括号、临界与上尾均入Jtot；z^(p+1)=z²只在原Fp输入点集降取值。
+- 最终文字明确用(6)第一行的完整源导数，whole全计后于I内/p才给Ny；浅第三输入用其自身实际两deck数据同读后合，未被前两C列代掉。单CM留数Σc_i[τ^i]F²/(i+1)尚未消，不把三点总留数零当单点零。
+- H前态逐字归档handoff-archive-2026-12-01-before-affine-quotient-pencil.md，旧全部条件及pins沿链保全。R1730单推733f21eaa721b9502105c36dc7714e4fe63583ee。1731/1733已冻且独审PASS，root继续；1734续真实对应的单Q消费。最近pull09:42:21，计划10:20/硬限10:42:21，O0–O6全OPEN，无数学程序。
