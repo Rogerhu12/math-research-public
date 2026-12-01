@@ -42,6 +42,8 @@ ordinary ray：p全split KI、χ137(p)=−，q双惰、pa∥q+1。完整usual检
 
 Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一格、中心非零已付；Castella每η判据可用，原GKS仍欠。新固定F:y²=x³+35x由严格AFE得analytic rank1；sameq四点真检测。g=θuvη、h=θwvcη⁻¹给137/7η²/5η⁻²/4795；h′=θwvη⁻¹给1/959η²/685η⁻²/35全部中心非零。两137标属于不同tensor，非零不可挪给原类。共轭h′四refinements的真GKS分别单支非晶且独立，含精确Katz临界Euler与2处cond2显式test；原h四exp*仍全0。另由完整Gaussian格AFE及Möbius本原筛，原137真Cartan genus点对几乎所有q的大odd本原角非挠；p>q^(2/3+δ)时全纯p角同样成立，q/137/双32/7测试全付。但特征0高度不能付ϖ-index或原Wγ模p，moving Kummer交集未证。固定−1 mod28筛已给≫x/logx个q/p、p>x^.67；删AFE异常后真纯p角原137点非挠，p无界。此筛仍未付p普通、χ137(q)负或moving Kummer。
 
+原K−7环类域同正比例q/p还有真整格结果：全136/32/Hall迹S非挠，r=vX(S)<(p−1)/2；q一层quasi-canonical与Gauss高度排半阶。首存二项D_(r+1)S唯一下降非零正usual类，r偶；两固定±点在同q读满有限面，真transverse cocycle经PT迫strict q。第一阶r=0及其Sha像未付，不能以长轨道替代。详本轮证明及完整原Hall档链。
+
 ## E219：较小原扭曲地方
 
 E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。另已付两cubic λ父及同q首矩unit：A=E1⊗AugC3的正usual恰一维，F_E⊗1真配对消Jα而检测独立类。固定C0=ξν73λ使旋转比Γλ⁻¹阶6，原Γ槽非零仍待。3处真实ST切差与8cusps/8SS divisor另证E3 cubic非挠；同q三参考unit，单腿coef-conjugate读(γ3λ,γ73)二阶unit，不能挪给(Γ,λ)。
@@ -52,8 +54,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-hall-long-residual-orbit-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-hall-first-surviving-usual-class-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-hall-long-residual-orbit](results/R1082-a-long-residual-orbit-for-the-complete-hall-trace-on-the-original-elliptic-curve.md)：原E137/K−7全136/32/Hall迹对正比例q、p>x^.67非挠，整残余轨道≥(p+1)/2；真正q一层变形与Gauss高度给r=vX(S)<(p−1)/2，r=0仍待。 正文6b61d65c9ad4632946cc5c7c80d2307d1f5c8ff3；执行端不可用期间依根8/17以Contents小文本发表。
+[original-hall-first-surviving-usual-class](results/R1082-the-first-surviving-original-hall-binomial-is-positive-usual-and-strict-at-q.md)：原Hall首存D_(r+1)唯一降非零正usual类，r偶且<半阶；同q两固定±点读满有限面，实际transverse cocycle经PT被迫strict q。尚欠r=0。 正文3d9f87faab7e6eaf720e39cb4f6c2873bf83ea41；执行端不可用期间依根8/17以Contents小文本发表。
