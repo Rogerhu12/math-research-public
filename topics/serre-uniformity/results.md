@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **中心单位支的规范非零迹与相反Pfaffian端点**：[R1665](results/R1665-original-central-unit-trace-and-the-opposite-Pfaffian-endpoint.md)在原s3/4中心L值为单位支，用j=Λ_B|U锁定单位对偶z；对R1638.1的真实Id_V取迹得Σr_i b_i=−1/(eν)≠0，保每位e个共轭及Fr平方的二倍。普通Sel(E)=0给相反本位两线的全Pfaffian公式，所有奇阶投影导数的真实浅槽为零。原Frey Selmer=kerA，η=Σr_ix_i，η_p=−U°/(2e)；偶C含B且C⊂S全域K_C=0，奇满端为−2e c₀^(|S|−1)P_S²η，非零恰Sel(F*)=Fpη。未把原固定端非零或中心值单位当必然。
+
 - **自然负参考的实际CM标量与完整pure坏后检测**：[R1664](results/R1664-original-actual-negative-Hasse-carry-and-complete-bad-prime-weight-four-readout.md)以真实整Bol差pX/36和两端全留数，确定自然负参考U_p/p的CM标量为−ξ⁻¹e_H(T)。接回同一actualΩ的Y首p和全SS双极，得到整条坏后级数ξ⁻¹j_b(KΩ−e_H−Z_T/A)；KΩ为真实∞槽，Z_T保所有θ_t^(p+1)。前m个实际坏槽共同检测纯格剩余类，原格内换lift不变。高权H₁²的全补偿另给KΩ−ℓ_H及(𝒥T−Z_T)/A，未从裸权四单射跳到高权或指定I/pI行。
 
 - **全部原Robert导数的Pfaffian与原Frey Selmer准确维数**：[R1663](results/R1663-all-Robert-derivatives-as-Pfaffian-squares-and-the-marked-Frey-Selmer-rank.md)在原秩一支以唯一规范单素类构成实际交替矩阵A，证明所有满导子Robert类的完整Pfaffian公式及其本位平方。最小阶残差由同一辅助q的下一阶真实递推消除，全部零分支覆盖。对原S=split支撑，b=−Ar给Sel_p(F*)=Fpη⊕kerA且dim=1+corankA；全部秩由原S偶子集的K_C,p非零检验。偶满端K_S=c^|S|det(A)η，奇C且B⊂C⊂S全域K_C=0。固定S的行列式仍可零，未证明原候选不存在。
