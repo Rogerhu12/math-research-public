@@ -1,0 +1,95 @@
+name: R940B two noncommuting rotation fields with Green material moments
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_two_noncommuting_rotation_fields_from_desingularized_green_material_loads.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_continue_the_real_two_coordinate_rotations_using_finite_green_material_loads.py'
+      - '.github/workflows/visible-r940b-finite-green-moments-and-two-physical-rotation-fields.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the eleven-update material-labeled sphere including all actual neighboring-strip motions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-eleven-update-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15408949691/zip" -o "$p/parent.zip"
+          echo 'ced85b5d51149d72493c26f6213aee6e4389381300bfb34d2dad396eb2fb389e  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Restore both actual 192-angle mean-path returns and their retained contacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-closed-registered-mean"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15433772365/zip" -o "$p/parent.zip"
+          echo '8317c3a255fe45263e449e4c2cd2698f2be8416957e15e1e748c4aa8bce9b6a1  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Restore the real accepted positive frame and the independently retained second motion
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-accepted-positive-frames"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15434269279/zip" -o "$p/parent.zip"
+          echo '6f6404fc1f4d32bcc800a7e22b88cd7171f240e1e9f4bed538cf2bc1399c6789  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Read the two actual joint endpoint continuations before recovering the next physical motions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-current-joint-endpoints"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15436367946/zip" -o "$p/parent.zip"
+          echo 'f77c96b60753bb1adfe61df23e72f1e184f313f57c1318c5d9acd12023acb90a  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Restore both physical positions returned by the two-coordinate rotation field
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-current-spin-positions"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15439330143/zip" -o "$p/parent.zip"
+          echo 'abfdba523fd75119b3e83fbd78fbd02ac4ebcc4de3c67057cbc7cadf78a4d90e  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Integrate the Green material moments and recover two noncommuting physical rotations
+        timeout-minutes: 108
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_continue_the_real_two_coordinate_rotations_using_finite_green_material_loads.py "$RUNNER_TEMP/r940b-eleven-update-source" "$RUNNER_TEMP/r940b-closed-registered-mean" "$RUNNER_TEMP/r940b-accepted-positive-frames" "$RUNNER_TEMP/r940b-current-joint-endpoints" "$RUNNER_TEMP/r940b-current-spin-positions" "$RUNNER_TEMP/r940b-finite-Green-rotations"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-finite-Green-moments-and-two-real-rotations
+          path: ${{ runner.temp }}/r940b-finite-Green-rotations
+          if-no-files-found: warn
+          retention-days: 7
