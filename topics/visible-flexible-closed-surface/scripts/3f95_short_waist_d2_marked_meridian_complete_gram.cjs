@@ -23,16 +23,20 @@ function grid(n){const nodes=trig(n),m=n/2+1,cs=[],sn=[];let err=0;
 }
 function spectrum(co,odd,order,T){
  const {m,cs,sn,err}=T,out=new Float64Array(m),tab=(Number(odd)+order)%2?sn:cs;
+ const nodeError=T.spread?new Float64Array(m):null;
  let round=0,amplitude=0;
  for(let k=0;k<co.length;k++){let v=scale(k**order,co[k]);
   if((odd&&order===2)||(!odd&&order>0))v=neg(v);
   const center=midpoint(v);
   round=ua(round,up(Math.max(center-v[0],v[1]-center)));amplitude=ua(amplitude,abs(v));
-  const wk=tab[k];for(let i=0;i<m;i++)out[i]+=center*wk[i];}
+  const wk=tab[k];for(let i=0;i<m;i++)out[i]+=center*wk[i];
+  if(nodeError){const vk=((Number(odd)+order)%2?T.spread.sn:T.spread.cs)[k];
+   for(let i=0;i<m;i++)nodeError[i]+=Math.abs(center)*vk[i];}}
  // At most 41 products and accumulations. The trigonometric node boxes
  // already contain the true node. The additive tiny term covers underflow.
  round=ua(ua(round,um(amplitude,ua(err,2**-44))),1e-300);
- return Array.from(out,x=>[down(x-round),up(x+round)]);
+ return Array.from(out,(x,i)=>{const delta=nodeError?ua(round,ua(um(nodeError[i],1+2**-44),1e-300)):round;
+   return [down(x-delta),up(x+delta)];});
 }
 function physicalControls(l,r,span){
  return l.map((axis,a)=>axis[0].map((_,k)=>{
@@ -252,7 +256,7 @@ function proof(field,physical,chart,options){
  return {angles,steps,goal,history,allowance,total_mass_2m112:String(total),complete:!rows.length,
    full_upper:rows.length?null:Math.max(up(.000000598751),ua(goal,allowance.extra)),remaining_rows:rows};
 }
-module.exports={create,mvt,markAllowance,proof,pointWitness};
+module.exports={create,mvt,markAllowance,proof,pointWitness,geometry:{physicalControls,native,graph,height,groupsSpectra,intervalDiv,sq,Vdot}};
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),
     native=require('./3f95_short_waist_d2_whole_meridian_mark_fit.cjs');
