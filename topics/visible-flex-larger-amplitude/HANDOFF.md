@@ -78,7 +78,7 @@ root于2026-12-01T13:07:27.952129+00:00在公共Actions临时partial sparse clon
 
 - **Run159。** 原S/A1 bab735a6…，A2 fe6afcfe18e6db362f2c8a18f69064d9e00a2439；真桥46643222034完整恢复十二原raw后派续接46643373209。01/07原完成返回、11真PID3253继续原D2，其余等实际；无冻g/F3，161 INACTIVE。不重跑旧设计。[完整实际记录](notes/2026-12-01-actual-run159-recovery-and-run163-scientific-launch.md)。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 1e189731cae89e490d990181ce23453f55f6fe27
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 1523b6457865604b749bdff1c2e4a325e8e61422
 
 - **Run161。** 原科学/十行政完整在位，264列/23496系数、三精度及32256×98全预算不减。等159真F3，INACTIVE；保原三S/A/O及真父。[合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
