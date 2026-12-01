@@ -165,3 +165,12 @@ finite_angle_ultra全文核原cf8e49七件和真实3官档15514922143：q0779dd1
 根全文核24a1fee note和job142791363516实际完整JSON：run46689141948/head29e6d34fea0ccb60ed8af8cd20f277bfb07e0d20，new_physical1、accepted b0_q0、wide_actual=null。真同观察原η.04464494585340284/κ1.3422586042562714/ball5.1655438507570064e−6/材.025839827676763565；末η.04466713953888379/κ1.3420022235108657/ball5.159771070672016e−6/材.025832787560477247。降κ/ball却Gram增加，paper如实分开。
 
 实际b1_q0η5.626465037777413/κ1.644027206514623/ball.06683319295062351/材.2869961896955749；b1_q2η5.627683552776086/κ30.781960304842684/ball.04772062368572538/材.2895084905302584。这些均有限材料/样D观察，无连续reach/整像/真D商证，也没有new wide selected。新费3677399629644ns，官15515782323/786578B/SHA6afb31d2a6d1b9daae08babd0044d4427ab88c82af95aba705f3f1bde2e59e85在17:18:26上传，原所有父费另保。
+
+
+## 2026-12-01 — B1真1/独立实大形的两sheet与可积分极全列
+
+<!-- reviewed-publication-key: r940b-the-actual-covariance-return-with-coupled-null-residues-and-two-material-sheets -->
+
+新四核c63dd831已由terminal_bvp_cont全文核及SharedFields/FullWeights接口：同ρ的反射材对用native到ρ的真J逆，M=h+ +h−的共同Cholesky归一；同两层ΔT的二次自乘严格相消，有限Gram差=sym((T+−T−)ΔTᵀ)，程序记录roundoff并保每张自己的原g双谱/真实三frame。37对×两plane、两sweeps36列只是proposal，真实dq回送原252XYZ全部列，三网各旧clock与有序伙伴及两parity全回读。原恢复71bb逐字不改。
+
+§7混合simple residue与degree4m−2/4m−1个实际time点及Q′(iu)=2iuΠ(ρl²−u²)²一致，仅float值，不冒外舍；只在真实stationary四pole种记录。根旧0b0d三核曾全文核，新四核peer完成，不重复已审源。最终92b0ea仅新增WFf54904；根全文核十原档下载/全SHA，其中15515782323新实际官末档及父46689141948/十输入路径/单out正确。trueaccepted、实b1_q0、同g静种各自分开，wide=null不伪造；原已付费恢复、新科学费独立记。
