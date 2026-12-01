@@ -1,0 +1,16 @@
+{
+  "number": 4168,
+  "message": "ISP: record restored actual private main pull and verified queue status",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-private-pull-restored-4168-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 无数学运行；两新FIRST仅静写，旧成功不重播。私库12-01 01:50:31真partial clone/pull/read4288f92faeffa91a537427ff0cb32b1080187ba9，README无差异/QUEUE状态准确且clean；run46526258157/attempt2。此前超小时缺口保归档。01:33本地exec仍无环境；公开每次真pull核两README。"
+    ]
+  ],
+  "logLines": [
+    "仅执行回执维护，无新数学结论、无数学调用。原私库只读pull工作流的失败job142227969763在01:48:04重试，run46526258157/attempt2的新job142331777210成功；实际partial clone/pull --rebase于01:50:31.516902结束，read4288f92faeffa91a537427ff0cb32b1080187ba9。私库README无差异，唯一QUEUE目标状态准确且工作树clean；仅用Actions自动只读token，没有使用或保存用户PAT，没有写私库main/QUEUE。",
+    "前11-30 21:33至本次的真实pull缺口完整保既有H/log，不把00:59 API检查追认为pull。首次失败原因未确定；本次正常成功恢复真实git动作，私库全文/QUEUE内容及日志不进公库。4167公库run46555904421/job142330752301，01:45:54.219631 pull/read5790aae2d3b4c916638a2afe3e6c8369642103ad，两README无差异；01:45:57.336913实际push27bbdab5a895c1fbd554f2bef3a4cf27be49ba9f。"
+  ],
+  "files": []
+}
