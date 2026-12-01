@@ -31,7 +31,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H68三实12](results/R935-actual-three-nonlinear-unit-latitude-continuations-on-their-own-material-spheres.md) 46596502805：m2/m3/new3各12，η.332097/.422736/.165874；严格材比.240720/.201743/.133168，κτ1.0371/1.0591/1.0097、球均失守。new3 g4f0ad941…/d−.42，整G恒等；两圆中体矩有向非零，new3未证像差。三全q/官档/各费见note；m2/new3两真态分别继续自由纬姿。
 
-[H69倾斜实中体](results/R935-the-rigid-first-meridian-channel-and-antipodal-return-of-a-tilted-threefold-material.md)最终fea1b414：新xz强迫1/5/7与正则首谐双反导，三次新增c_v|P_hz|²；真正材料antipode而非失效半转。原H63与实H65七态分种，每个新L选形后冻结g，完整自由三阶XYZ、两腿同材、整D/两手及任首速三矩有向证另算；原even谱直接收，odd谱新证，不授族达标。
+[H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086/400805026386ns，g83d13766…；odd5/7有向通过，真antipode两腿。η.244709/wholeD2.459687/严格材.156717、κτ1.202352/球−.517815；middle厚下界约.0898未达.1，只能未定。任真首速矩有向非零给局部像差；所有全族条件仍开。
 
 ## R940B：两个原支分别续算
 
