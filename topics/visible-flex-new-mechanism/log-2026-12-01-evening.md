@@ -301,3 +301,14 @@ fixed_metric_cont独立全文核9f9a/8bd575/50cc/9ead及Slabs/ShearPath/Released
 terminal_bvp_cont全文核paper20330及新a01995核/fit增量，根全文核数学：横投影A和轴u给Gram=AᵀA+uuᵀ，rank-one交错同时迫minλ≤b≤maxλ，补最小方向或u0精确达|b−1|。w的maxsingval²凸故连续值域[convexmin,两端max]，但边界值的全邻域标量会额外限制dw，文内明确只是必要pointjet界。
 
 R=g−BᵀPB的det degree≤4、R PSD⇔b=1；rank1时只有(±r−Bᵀe)/|V|两nativecovector，rank0唯一。simple root branch真正dw=−fi/fw由g与两源二jet给，不因逐点root就授integrability。Ri里两P导、Rw、cofactor与二根sign均正确；V0或multipleroot仍用未除tensor方程，不能设置阻碍自由全XYZ的先决门。全域10二次tetra权×3时间实际φV列恢复值/梯，拟完同场全测，非离散根拼装冒C²。新C七核正在等待原真实三圈返回才绑官档，不提前派重复父算。
+
+
+## 2026-12-01 — C两独立空间差的开放点态Gram补全与真实两curl
+
+<!-- reviewed-publication-key: r940c-two-independent-physical-differences-and-the-complete-material-gram-jet -->
+
+根完整纸面推导3279878627，9.2KB。读旧R809全文确认其为已登记frame/两个联络PDE发展，当前以三个现成完整Cartesian场之两独立物理差作输入，不重做原frame结论。U张成V的plane、e⊥V，原实际dY=B+V Dw，白化Gram=aᵀa+(C0+K Dw G)ᵀ(C0+K Dw G)。任Dw给任2×2plane矩，故η最优max(0,|a|²−1)可直接构造达到；固定值的可行区域|a(w)|≤1为凸二次域，边界全邻域value限制可另限导，不能把pointjet界冒全域可行。
+
+R=√(I−aᵀa)时所有exactplane=C=OR、O∈O2，两component皆保，K⁻¹(OR−C0)G⁻¹给全真实native导。最邻近plane归一切矩用SVD(C0 R)，明确不是一般Dw欧氏最短。严格区域将O局部写θ，四一阶方程Dw=Θ；两curl式完整含Θp、ΘwΘ、Θθdθ，若其中dθ矩可逆仍须其自身curl/全局period。完整Yij含2个一阶w×一阶V项；退化V或S沿未除原方程保完整物理候选，不立新禁门。
+
+finite_angle_ultra已将此新作用接尚未触发的同一C宏观输入：另一真实宏体与四个真实native bend变体供V1/V2，各其全6jet列已经存在，不重读祖档新算一遍。两组同30全球权拟值/梯、180XYZ不锁；旧现成strict两幅不能给新体，所有初D/两O3/整像弦/三Gram/双序球按实际重取。该纯proof单条先push，代码后随上一真正运行回档一次配源。

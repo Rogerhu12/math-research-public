@@ -144,6 +144,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [C两空间斜率消元](results/R940C-the-two-material-slopes-of-an-interpolation-between-two-macroscopic-spatial-positions.md)：Y=X0+wV，V≠0，横投影A给min_dw||Gram−I||op=|λmax(AᵀA)−1|。w区间最大谱平方凸，exact位置必要值为det(g−BᵀPB)=0且PSD的四次根；实际dw=−f_i/f_w还须等±native covector，才是同chart真等距。将值/梯拟同一30全域参数只是新位置提案，之后同体两幅/厚/全g。
 
+- [C两真实差Gram补全](results/R940C-two-independent-physical-differences-and-the-complete-material-gram-jet.md)：Y=X0+Vw、rankV2时min_Dwη=max(0,|eᵀBG|²−1)，values可行域是凸二次盘逆像；全Dw=K⁻¹[O√(I−aᵀa)−C0]G⁻¹，两O2分量和两curl完整保。当前宏体/真展宽场同60权拟实值/梯后回全XYZ，局部完成不冒全域C²等距。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
