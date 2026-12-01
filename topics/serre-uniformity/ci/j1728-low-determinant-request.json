@@ -1,0 +1,8 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-j1728-low-determinant-20261201",
+  "session": "Astra-serre-24b8836b-20261126",
+  "requested_at_utc": "2026-12-01 14:23:47 UTC",
+  "min_p": 41,
+  "max_p": 2003,
+  "scope": "New necessary determinant 40 G_(p-3) delta G_(p-9)+21 G_(p-7) delta G_(p-5) at (a,b)=(1,0), for p=3 mod4. Finite evidence, not a proof of nonvanishing or of the two original high coefficients. Original formulas remain under paper derivation."
+}

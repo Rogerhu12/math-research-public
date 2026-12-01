@@ -1,0 +1,29 @@
+name: Serre new j1728 low Hurwitz determinant
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-j1728-low-determinant.yml"
+      - "topics/serre-uniformity/scripts/j1728_low_determinant.py"
+      - "topics/serre-uniformity/ci/j1728-low-determinant-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-j1728-low-determinant
+  cancel-in-progress: false
+jobs:
+  exact-low-determinant:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Partial clone of exact source and new low determinant probe
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_J1728_ROOT="$RUNNER_TEMP/serre-j1728-low-determinant"
+          git -c maintenance.auto=false clone --filter=blob:none --sparse --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git "$SERRE_J1728_ROOT"
+          git -C "$SERRE_J1728_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/scripts/j1728_low_determinant.py' '/topics/serre-uniformity/ci/j1728-low-determinant-request.json'
+          git -C "$SERRE_J1728_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_J1728_ROOT" checkout --detach --quiet "$GITHUB_SHA"
+          python3 "$SERRE_J1728_ROOT/topics/serre-uniformity/scripts/j1728_low_determinant.py" --params "$SERRE_J1728_ROOT/topics/serre-uniformity/ci/j1728-low-determinant-request.json" --source-commit "$GITHUB_SHA"
