@@ -68,6 +68,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [闭椭圆与两真实标记](results/R938-two-nonconvex-caps-and-two-true-material-markings-of-the-thick-changing-oval.md)：严格闭嵌入、同初D<9/4、全时reach>9/40及两幅；两负K帽/同g带可重建。标记1保带全g，标记2保全θθ，完整帽Gram均未合。新公开Actions仅检验真实位置/导数，浮数不替代严证。
 
+- [B1端点零损失真芯](results/R940B-zero-loss-endpoint-certificates-for-a-connected-rigid-region-inside-the-returned-control-hulls.md)：修改仅U(.305,1.13)且各端留原控制凸包，则全部真实四阶标签、D上界、两手性材与独像证均保；含h外包预算。原g开芯可造，过渡领全g/全reach仍开；πa²和闭球2πa²给已有管体积必要约束。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

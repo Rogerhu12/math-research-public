@@ -618,3 +618,5 @@
 - [十八真载固定g/载/区间的三Gram联合精化](results/R935-a-coupled-three-gram-correction-at-unchanged-load-on-eighteen-octic-trajectories.md)：真实频率/空间/时间三级和独立held，不混来源。
 
 - [严格厚闭椭圆与两真实材料标记](results/R938-two-nonconvex-caps-and-two-true-material-markings-of-the-thick-changing-oval.md)：全厚/两幅通过，深帽全g仍开。
+
+- [原g芯的端点零损失与必要面积](results/R940B-zero-loss-endpoint-certificates-for-a-connected-rigid-region-inside-the-returned-control-hulls.md)：旧全两幅证与原材料绑定。
