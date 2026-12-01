@@ -524,3 +524,5 @@
 - R940B1 [正分片细化与真二jet锁定](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：原实体精确保留的自适应自由度及其有向误差。
 
 - R940B1 [五个正有理真jet组](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：保材料位置而改两切/三二阶的可逆构造及其范围。
+
+- R935 [混合四次的较宽横截根条件](results/R935-two-genuine-angular-jacobi-modes-and-a-degree-five-equation-for-a-mixed-cubic-compatible-velocity.md)：取消整段正b假设，仅用原系数。

@@ -360,3 +360,12 @@ terminal_bvp_cont唯一全文核078e85全部7件、原Chart/historical_grid/read
 根唯一完整核3cb9末增段，e515原文逐字前缀不改。a_h=(h+ell)²/[2(h²+ell²)]在[0,1]，L/2正包两子±v的净位置恰φL h ell/(h²+ell²)v；p处0值、微分φL v⊗dell/h，锁点四阶消失。初分裂保至少半父权，按两独立covectors后接三平方mask，五组到6切向分量+9Hessian分量是可逆对角块的三角系统，二阶场不改已设两切。
 
 共同h→0的所需控制位移O(h)，但新slope场在p外Hess能O(1/h)，其C¹不沿用上一纯二次mask趋零的结论。正文明确有限点插值不授邻域曲率/空间相容。Lg LH^-1T的Gram恰g且det正、切平面定向同原；Gamma(g)T′+b n给目标二阶，detb=Kg detg只是一点Gauss关系，不保证给定有界b可达全reach。所有同场真实邻域/短弦与三Gram仍须回测。
+
+
+## 2026-12-01 — H106无需整条b(s)>0的唯一横截混合根
+
+<!-- reviewed-publication-key: r935-a-broader-transverse-mixed-quartic-root-without-a-positive-cross-square -->
+
+根唯一核c0eba增段，已发布3c40及待发e105前文逐字保留。对于s>0，镜像比较迫最小点x反D号，y=−signD x>0满足4cy³+2by=|D|s，所以y²>max(0,−b/(2c))；在此左侧从0严格递增，Pxx>0且最小点唯一。c仿射在两端正即全段coercive，b0≥0或b0²<4a0c0等价所需左端m(0)>0；b0<0时m0=a0−b0²/(4c0)。
+
+m(s)仍是仿射族下包络而凹，s0端P0=0、Px0=Ds0非0⇒m(s0)<0，唯一内零；根特查正确secant为m′≤−m(0)/s*而非−a0/s*，故Jac=m′Pxx<0。只放宽原充分条件，不宣实际新coefficient已经满足，不增加任何旧七work或谱计算。
