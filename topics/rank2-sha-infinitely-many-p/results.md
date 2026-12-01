@@ -407,3 +407,5 @@
 已证明：同一split研究p、双惰q可另施Gaussian p处完全split并同时检测E7/E959两实际点，保原K环digit与E1 relaxed参考。原Robert smoothing(11)恰−132单位；native rank1有限–奇异及PT迫真正critical Katz首矩估价bD=sD−tD≥0，独立q和深度。保全部tame p商后Yager–Coleman真整同构无1/p^a损失；a>max sD时至多bD个完整order层消失，足够深共同中央角非零。 [完整证明](results/R1082-two-simultaneous-gaussian-katz-first-moments-on-the-complete-double-inert-circle.md)。
 
 已证明：对E7/E959原未缩放点格，共轭把两connected局部指数同一为t。strict-w/relaxed-v通常变体由PT恰有p^(2t)阶，独立证明Γ控制与无coinvariants；Castella已发表4.3.1（不套§5 conductor-exact假设）给同一noncritical Katz值估价2t。AH真实Coleman值估价s+t，故s=t；a>max t时两完整critical阵列均X·unit，每个非平凡η精确一uniformizer，仍未给固定E137角。 [完整证明](results/R1082-exact-primitivity-of-both-gaussian-first-moments-on-the-double-inert-ray.md)。
+
+已证明：同一q每非平凡η的真weight2 primitive Cartan微分模λ恰原全neighbor digit和；去p的Coleman恒等在真实Jacobian给(p+1−εj ap)log/p≡固定单位×Wj。参考W′单位迫每个真max-K Heegner点非挠，W32与q normalizer双负给有理正向；普适GZ及原q根号给L′(gη,1)L(gηχ−7,1)非零。原136目标点同模λ读Wγ，仍欠非零。 [完整证明](results/R1082-a-nontorsion-weight-two-cartan-heegner-point-in-every-nontrivial-gaussian-component-on-the-same-ring-prime.md)。
