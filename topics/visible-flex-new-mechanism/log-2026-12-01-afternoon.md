@@ -691,3 +691,12 @@ fixed_metric_cont独立全文核原1a4de五源及原Bank/FullWeights/deformed/co
 根全文核原c2712，并要求连续S与C²资料区分及原C²拓扑连续传递，作者e8dce48已只补该真实正则限定。实际终两点给一固定世界轴a/e贯穿time，不要求中间这对材料标签分离；λ0=1、全局仿射正，故F0和终端真弦保持。跨形参数导包括真实e、a与λ隐导，绝不冻结轴当全Jac。
 
 原每time胞真cubic切向的cross≤6阶，固定λ下模平方≤12阶；正求积+每点有向控制包、旧S区间、上A(λ−)≤S−与下A(λ+)≥S+给整个胞根包。固定控制余差足够小时有限分割收紧严格裕量，非无条件消除浮控制误差。Gram=TeeᵀTᵀ+λ²TΠTᵀ对λ²Loewner增，固定两界的6阶真Gram包给两谱，无需把隐根轨迹假设多项式。曲率/球用同一实际A和A^-T，真实曲面面积仍需积分余差。
+
+
+## 2026-12-01 — H96全真盒even逆、负Wronskian与真实第五功缩放
+
+<!-- reviewed-publication-key: r935-the-entire-even-thirteenth-harmonic-inverse-and-a-signed-pole-regular-green-work -->
+
+根完整独立核e6f5d4：原广有理盒在z≤1/4给.34<P<.37、|P′|<.19、P″>.51，故ρ″/ρ>.5；H1帽v=(1−16z²)+导能/范40给λ13,0<−44，与已付严格index1正整盒谱联合全even无0，无新谱重跑。奇端42/x²对应7/−6、limit-point与紧resolvent；Dirichlet穷尽保持一负其它正，L有且仅一simple零，L近极负，L=αR+D R∫R^-2且RJ~x^-6/13故D严格负。
+
+G=L(min)R(max)的导jump=−D，H13G=Dδ，双三角对称加载公式符号正确。极角包保x_s^7/x_l^6≤x_s，不独立拆两个发散/消失因子。L²数据核有界可延极；V→V*逆由Fredholm与无零给，弱导载荷要真实边界/对角distribution项或先减正规极lift，不能用点wise核界冒其导界。原V/W固定后第四强迫对U仿射，第五投影对U仿射，真实所有其它channel/gauge可用才写Wrem+Σe(H^-1F)；乘D反号及面连续均按同规范。已付浮两号不升级整面真符号，不授空间路径完成。

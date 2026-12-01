@@ -120,6 +120,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938全时保端弦面积](results/R938-prescribing-the-area-of-every-time-slice-about-one-terminal-material-chord.md)：固定真实终弦的世界轴，各时正面积唯一λ(t)，F0/终两标保。连续S仅λ连续，C^r数据才λ C^r且保原C²拓扑连续。原cubic法叉6/被开方量12，单调两端λ包与Loewner的degree6三Gram界同场；有限正面积规则不冒连续面积。
 
+- [H96真13 Green核](results/R935-the-zero-energy-Green-kernel-of-the-thirteenth-meridian-harmonic-on-the-returned-octic-rectangle.md)：原整盒index1正加纸面帽试λ0<−44，整even无核；左Neumann零能解恰1零，正规R~(1−z)^7给D=L′R−LR′<0。D·W5用双三角核无除小λ，原奇端幂一起包；primary/C3/真第五整面误差仍待实证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
