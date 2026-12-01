@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-full4-Hankel-FIRST-4231-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-full-four-Hankel-unit-return-4232-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4231严格总和二固定K全四Hankel唯一1 FIRST已登记，未有数学结果；全原相容仍开。** [完整753行输入/普通桥](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md)绑定517行源码和94行exactJSON；全部六K回乘、四有限/四∞源先成，再按012/013/023/123全标签QQ[w] Euclid，gcd1也继续全四，四行除尽后仅检验字面1。成功须同120s/1GiB内实际展开两primitive图四源普通1及常数DEN并返FINAL；非成员保整个g/重数/标签，不选根或追加域扫描。只机器核固定四源层；全Sym3子式、八头1、X+C原R/QX恢复和raw K/双self/mean/公共尺度为预写有限普通桥，不冒机器全物理消元。4229原四曲线↔八R、同QX全13行/26列、F开恢复与整Φ15/N厚层继续有效；原i位置/幅度/κ的1=W0k+θ不取范数。4226–27全部33行/高PN/四mean/双方曲线/支持、Djet²及k3零头均保，五P已消费不复计rho二次。无成员/满秩/全局F单位/原位置有限或空结论，所有冻尾不播；只待本次真实返回后按准确边界继续。
+**4232严格总和二全四Hankel已普通生成1，全部primitive图唯一恢复最后查询；整原相容仍开。** [完整回返证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md)及[唯一实际回执](notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json)。4231 run46623813759/job142560176752，0.615125483s/0/RSS23232、72checks；全部六K/四有限及四∞源先成，固定全四gcd次数15/0/0/0及四行除尽/字面1完整返。有限乘子度14/14/−1/−1，齐次幂29，∞乘子420/420/−1/−1，真实DEN212bits与两图普通1全展开；RAM558363B/hash保，0系数数据落库。完整实际Sym3四子式与逐列差商给八头ordinary1，X+C=ΣσR+QX T，全原xi/Γ/κ及W0k+θ返回；没有单minor/F/范数新逆。整八头零层及任意联合N厚层普通闭，4229十五次保留层被本证覆盖，未把F单独付单位。全primitive胶合正幂29/435、463次有限二项式纯证保nil/∞。原五P已消费，4226–27全33同点余源/五低PH/全45子式/高PN/四mean/双方曲线/支持/Djet²/k3零头仍在同一恢复点联立；不称整图空/总位置有限。成功源不播，续曲线自生二次和剩余真实低查询/高源。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 

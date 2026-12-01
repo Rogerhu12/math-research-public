@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **全四真实Hankel普通单位与全primitive最后查询恢复** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md)。4231唯一实际0.615125483s/0、72checks，全四有限/∞源与两图普通1/真实DEN完整返。全Sym与八头普通1付全X/xi/幅度，整个共同头零及厚层闭；29/435正幂胶合保∞/nil。原33/高PN/mean/曲线继续，未称整分支空；源码与[小回执](notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json)准确保留，不重播。
+
 - **严格总和二固定K全四Hankel子式的唯一1 FIRST输入及完整普通回返** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md)。753行定义绑定517行源码/94行exactJSON；全四先形成并扫描，完整两primitive图四乘子及常数DEN在同120s/1GiB预算，唯一目标1。预写全Sym→八头→X/实际曲线/原mean费用；登记时无数学结果，不预报成员或空性。
 
 - **311整交差平方零且simple交边零的完整节点、Gram单位与两参数相对四维恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md)。完整1269行纯证；实际节点差/Gram、整h1/a0及所有新分母有原ordinary证书。真mean和含全trace费用唯一恢复Y，初始free4保Θ²与两U根；原15/高PN/K/germ及实际M匹配继续。非零纯基必要曲线与Q0/GM/GE保，不称绝对有限或空，0执行。

@@ -1,0 +1,41 @@
+{
+  "number": 4232,
+  "message": "isp: record complete four Hankel ordinary unit and recover last query on all primitive strictsum2 frames (4232)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-full-four-Hankel-unit-return-4232-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-full-four-Hankel-unit-return-4232-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4232 strictsum2全四Hankel唯一1完整返，0.615125483s/72checks；两primitive原八头单位，X/xi/幅度全图恢复，整共同头及厚层闭；原33/高PN/mean续，未空。4230 311整𝒟/ell0条件单位/两参数相对free4，Θ²/全15/高源保。4228全311 BN/三重mean、p0全10位置minor；4225全25/Hwt/4215冻、4224两头/4221 C66保。新两A S81及真E2/N2输入续。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4231唯一run46623813759/job142560176752完整0.615125483s/0，两图普通1/72checks/[全回执](notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json)，不重播。4220 φ62/φ2及原尾冻，4214不播/4215冻。终端09:51仍无环境，API+Actions续。私库10:07:34.308382真pull/read1801c623257f2d12d1fd6a848dedafdb7f1077d5，规则/QUEUE准确；10:02超时不计成功。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4231严格总和二固定K全四Hankel唯一1 FIRST已登记，未有数学结果；全原相容仍开。**",
+      "**4232严格总和二全四Hankel已普通生成1，全部primitive图唯一恢复最后查询；整原相容仍开。** [完整回返证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md)及[唯一实际回执](notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json)。4231 run46623813759/job142560176752，0.615125483s/0/RSS23232、72checks；全部六K/四有限及四∞源先成，固定全四gcd次数15/0/0/0及四行除尽/字面1完整返。有限乘子度14/14/−1/−1，齐次幂29，∞乘子420/420/−1/−1，真实DEN212bits与两图普通1全展开；RAM558363B/hash保，0系数数据落库。完整实际Sym3四子式与逐列差商给八头ordinary1，X+C=ΣσR+QX T，全原xi/Γ/κ及W0k+θ返回；没有单minor/F/范数新逆。整八头零层及任意联合N厚层普通闭，4229十五次保留层被本证覆盖，未把F单独付单位。全primitive胶合正幂29/435、463次有限二项式纯证保nil/∞。原五P已消费，4226–27全33同点余源/五低PH/全45子式/高PN/四mean/双方曲线/支持/Djet²/k3零头仍在同一恢复点联立；不称整图空/总位置有限。成功源不播，续曲线自生二次和剩余真实低查询/高源。"
+    ]
+  ],
+  "indexEntry": "- **全四真实Hankel普通单位与全primitive最后查询恢复** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md)。4231唯一实际0.615125483s/0、72checks，全四有限/∞源与两图普通1/真实DEN完整返。全Sym与八头普通1付全X/xi/幅度，整个共同头零及厚层闭；29/435正幂胶合保∞/nil。原33/高PN/mean/曲线继续，未称整分支空；源码与[小回执](notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json)准确保留，不重播。",
+  "logLines": [
+    "4232完整成功回执blob7779da7338e476e0eacef11024ffd6212a557171，13379B/SHA59e4c2a9842f497df8c2d522b639da834997247825ce69571c2fbbf53b3c9fc8；root完整回返证明blob2e96199747c5db7c82dbae1b6ca18d0eb157e61c，10119B/287/SHAdbae2ba6713b9f8aa8f2b4212f4a57e3093892ccbb0b4c6ed736e98558ee6ed9。唯一run46623813759/job142560176752，10:10:19.887097→10:10:20.502544，0.6151254830000141s/0/RSS23232KiB，stdout5421B SHA340e76fe9890a66a2922c5db0ebbe7abb01b2c4180c8fe36d04cd21b8b161837，stderr0。",
+    "全部6K/4有限+4∞源先形成；固定全4步gcd度15/0/0/0，常数后仍全扫，四行除尽/唯一字面1返回。有限4乘子度14/14/−1/−1、N29；∞4乘子420/420/−1/−1，两图实际expanded普通1与212bit真实DEN全部通过。FINAL allDeclared/72checks/resourceTailfalse/restartedfalse；RAM558363B SHAfe3ad53a8ec1c2f38f1077f4b3f3de7bc85a257899b36b88f6cd1b8725846ebd，不落系数载荷。数学真实成功，不只workflow绿色。",
+    "接执行前已核I20–33：全16 Sym3子式/逐列Hankel差商得八头ordinary1，原X+C=ΣσR+QX T及实际xi/Γ/κ全primitive恢复。两图29/435正幂与463次有限二项式给原primitive普通胶合，这是纯证不冒机器展开。整个八头零与任意幂厚层闭，但F单独单位/原理想1未声称。全K/两self/mean平方交叉/同mγωχ和有理叶费用返原；原33/高PN/mean/曲线/支持仍联立，成功不播。",
+    "登记main05e394daf0d8773ae108d099bf336002d4b75581/10:10:12.100293，发布前真read a0002d3a26d77a084a52028782ec0d62808b9f1b；数学前又真pull/read05e394daf0d8773ae108d099bf336002d4b75581/10:10:19.550532，根7995ed4/题5fbd905都不变，全部见本回执。私库1007真10:07:34.308382/read1801c623/rooted9/QUEUE准确，1002网络timeout不计成功。下一全两A/all10位置S81及𝒟/ell0真E2/N2与curve-only恢复继续；普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md",
+      "blob": "2e96199747c5db7c82dbae1b6ca18d0eb157e61c",
+      "sha256": "dbae2ba6713b9f8aa8f2b4212f4a57e3093892ccbb0b4c6ed736e98558ee6ed9"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json",
+      "blob": "7779da7338e476e0eacef11024ffd6212a557171",
+      "sha256": "59e4c2a9842f497df8c2d522b639da834997247825ce69571c2fbbf53b3c9fc8"
+    }
+  ]
+}
