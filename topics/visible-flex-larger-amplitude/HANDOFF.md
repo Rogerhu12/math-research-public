@@ -75,3 +75,5 @@ root于2026-12-01T16:12:47.062551+00:00在公共Actions临时partial sparse clon
 - **160 unit2原件reader已备。** 独立三件/分支，main INACTIVE；完整核真实wrapper15491087013后只读三精确路径到公共job log，仅receipt身份入Git，无POST/科学重跑。
 
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
+
+<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull 14623382f01a4be5f82495296f34ab4e241e2ba1
