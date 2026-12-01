@@ -1,8 +1,12 @@
 # Serre 一致性：尚未完成的原问题
 
+[本次完整前态](open-archive-2026-12-01-before-effective-CM-units.md)保旧1764长摘要及全原条件。
+
+[R1765](results/R1765-original-four-CM-elliptic-unit-effective-reflection-and-exact-congruence-depth.md)对四固定A_d、p>37惰性、仅留(d,p)=(163,181)，在同一全球L构造真fα([c]P)/fα(P)单位。原CM四jet给U₂/U₃非零、完整V单位定位同构；两平滑与完整导子η的两半分布逐因子付Rubin9.8，先斩Cl(L)^χ，再经保(1)的Kummer虚单位斩原射影M的ad⁰类群商。给定全球F[p]≅A[p]即由Raynaud迫F在p真好SS；任意指定局部mark可整升，逐层全局伴随障碍全零。故同一mark的最高可升层恰s=min_{v_qj<0}v_p(−v_qj)。s∞时F只为A或−d扭，整数j非CM分支有效排除；非整Frey仍s=1，未排。增量为明确例外与全层双向结论，不重复1426旧充分大p结论，也不将四固定表示当全部E/Q。
+
 [本次完整前态](open-archive-2026-12-01-before-joint-CM-fibres.md)逐字保全部旧内容和归档链；这里只缩短重复归档入口，未撤任何量词或零支。
 
-[R1764](results/R1764-original-joint-rational-fibres-of-two-forced-CM-labels-via-Kronecker-moments.md)对原两forced高角色保同一t与同一b_p，首一逆多项式的完整系数来自固定CM Kronecker矩；四源及十二二商的次高G_(7p−1)也为单位。特征零两固定级数的格线原子给各自、乘积、比及对数导数的非有理性；逐固定Hankel子式跨p读取，证明任意两目标下同一Fp×中同时不命中两行的位置数一致趋无穷，共同几何纤维次数≤m−4−ω(1)，单行在每平方半陪集亦剔除ω(1)位置。预定有限低角色可同一t一起避开。只限制原联合纤维，不排一个给定t；成对非有理二商保未歧标架，未把几何根全当Fp根。
+R1764原两高χ同一t/b_p的完整顶窗为固定Kronecker矩；任意两目标同时miss的Fp位置数一致趋无穷，共同纤维次数再缺ω(1)，固定低列表可同参避开。未排指定t，非有理二商仅未歧basechange，几何根未冒称全Fp。
 
 [R1763](results/R1763-original-supersingular-Cartier-Kronecker-moments-and-four-marked-CM-Hasse-digits.md)在任一原好SS整模型以P=−D^(p−2)x/β及整η=(ω−dP̂)/p锁真实θ；q3的唯一simple极排q2常数，得到θ^p=−βG_(p−1)及全q≤p−2的实际Cartier–Kronecker矩。归一Vélu严格运输β′=degφ·β、θ′=degφ·θ−Σx(T)。四个固定A_d的θ=U_d为非零有理常数，三个二商为2U_d−e_i；全周期E2*及原三次性证明它们均非零。除固定有限集，原4+12模型的G_(p−1)皆单位、constant-one E_(p−1)赋值恰1，非任意Hasse多项式的首位。原三个D_i与各自真实扭提升的θ给带尺度仿射等式；未把E_(p−1)零提升等同Jacobian挠提升，三个实际D_i同零及τQ0仍未排。
 
