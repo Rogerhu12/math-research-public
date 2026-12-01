@@ -41,3 +41,15 @@ For every complementary angle and every normal offset \(|s|\le.3833\), the direc
 The diameter bound includes both sides and all markers. The unchanged true opposite material chord on the retained equator gives \(\delta_{\rm mat}\ge890055401587249083/4611686018427387904\); this follows by the triangle inequality for any orthogonal registration. At the marker supports the absolute vertical component of the normal exceeds .9886061. The four distinct regularity exponents therefore still identify the same material centers in any endpoint congruence. The actual distance between the identified second and third centers differs between phases 0 and \(\pi/2\) by more than .13563932410. This excludes endpoint congruence even after reflections.
 
 The reproduction entry point is `3f95_short_waist_d2_finite_cooriented_run.py`. The proof source is `3f95_short_waist_d2_finite_cooriented_cover.py`; the independent finite position source is `3f95_short_waist_d2_finite_cooriented_positions.cjs`. The earlier mesh receipts for R445 refer to that earlier physical surface. The new surface's mesh files require evaluation of the projected heights before adding the static markers.
+
+## Three embedded mesh frames of the cooriented surface
+
+Run 46588801949, job 142441195294, regenerated the complete graph manifest `736d84bf8cd9d4679b2e3e9ed3578bb2f7092cc30c7fd5e282f2e4b5de34009f` and evaluated its projected positions at the three material phases. The mesh writer adds the four fixed material heights after the graph evaluation. The first run 46588276557 stopped when the mesh reader received an interval from a separately loaded class. The repaired reader copies both original bounds into its own interval type.
+
+| Phase | ASCII STL | Bytes | SHA-256 | Oriented volume |
+|---|---|---:|---|---:|
+| 0π | `R448-cooriented-graph-0.stl` | 3751339 | `28325f2215160a74f7a9947dbdbecd8bbf793fdeca7918bc3a6f7212c8cb2163` | 15.729427589439242 |
+| 1/4π | `R448-cooriented-graph-1.stl` | 3746764 | `6e38054c05e023c58a73f641dc9ea5a20ff89c60afba07f1b14eb58e27965919` | 15.729422600986544 |
+| 1/2π | `R448-cooriented-graph-2.stl` | 3757154 | `9d5c85e0f3ded9e8333874ddf0c28af9a2d3186f0a79eaa47ec5b46691eab09a` | 15.72946986203685 |
+
+Each frame has 6,120 vertices, 18,360 edges and 12,240 oriented triangles. The edge-incidence, vertex-link and connectivity tests give a connected closed oriented mesh of Euler characteristic zero. The separate checker parsed all decimal coordinates as integers on a common lattice, using exponents 40, 44 and 40 respectively. It obtained strictly positive facet transversality and one preimage of the regular ray in each case. The two-angle map consequently has degree one and yields the embedded mesh certificate. Reproduce the frames with `3f95_short_waist_d2_r448_meshes.py BAND GRAPH OUT` from the source tree at `a1e67de20be10b4b67516a0714a1ecb79ac1ff4c`. The workflow kept the generated meshes in temporary storage.
