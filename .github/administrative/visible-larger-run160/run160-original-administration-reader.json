@@ -1,6 +1,6 @@
 {
   "schema": "run160-whole-original-small-report-reader-input-v1",
-  "status": "INACTIVE_PREPARED_ACTUAL_ORIGINAL_ARTIFACT_BOUND",
+  "status": "ACTIVE_ACTUAL_ORIGINAL_ARTIFACT",
   "original_scientific_source": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
   "original_admin_source": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
   "underlying_original_run158_source": "e60877cbff16c65cc24cad2903319a8ec06de575",
@@ -33,5 +33,6 @@
     "original_complete_workflow": "72d37f11356d890c357902571b8bf10f8f2fb10f",
     "change": "Only explicit original-run labels, new independent administrative paths and the fully bound real original artifact; no original source, numerical input or budget is run or changed."
   },
-  "repository_storage": "Only actual original whole file identities and reading receipt; all original complete numerical/administrative text is emitted in this actual public job log, never a reconstructed report copied into git."
+  "repository_storage": "Only actual original whole file identities and reading receipt; all original complete numerical/administrative text is emitted in this actual public job log, never a reconstructed report copied into git.",
+  "actual_reader_source_base": "3ac1a90a975785ee9335bdbe44fbc14687e22e2a"
 }
