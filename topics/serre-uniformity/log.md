@@ -287,3 +287,8 @@
 - 原split好素的联合Chebotarev极限在闭的even整Hecke像给E₂=5−Tr(Fr₂²)。special平方迹5、spherical的9−a₂²非零、CM值9；Fr lift的幺幂项不改迹。
 - 回读1268原Q的CM唯一核、两deck本原同构和实际乘子格J。E₂核Λ秩2g、R秩g，r_M=n时真whole整核g，d₊2及原D再切后≥g−3方向。
 - 每条方向先取E₂Ω=0的真实整提升，再合并原全G★和正p补于I内/p，未宣布Ny非零、整类型直分或任意period理想的Smith平坦。完整结论单独推送，1774的进一步约束另续。
+
+## 2026-12-01 18:17:00 UTC — 提前请求下一次真实规则pull
+
+- 最近实际pull17:54:08；为覆盖runner排队，主与ubuntu24.04备用现在同时请求，基线e67a9ba35210e3e2501ecc3fa70d672f54ce5f89，实际截止18:54:08。
+- 每个完成run分别读实际git pull回执、两README差异和topic清单；请求不冒充已经pull。数学纸推与1774/1775原输入继续。

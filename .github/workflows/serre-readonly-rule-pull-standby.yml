@@ -71,6 +71,4 @@ jobs:
           print("SERRE_TOPIC_INVENTORY " + json.dumps(inventory, ensure_ascii=False))
           PY
 
-# Current read-only request: Astra-serre-24b8836b-20261126-202612011720
-
-# Request trigger: Astra-serre-24b8836b-20261126-202612011750
+# Request trigger: Astra-serre-24b8836b-20261126-202612011817

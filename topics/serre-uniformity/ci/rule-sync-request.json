@@ -1,11 +1,11 @@
 {
-  "request_id": "Astra-serre-24b8836b-20261126-202612011750",
+  "request_id": "Astra-serre-24b8836b-20261126-202612011817",
   "session": "Astra-serre-24b8836b-20261126",
-  "requested_at_utc": "2026-12-01 17:51:08 UTC",
-  "last_rules_read": "92c23cb15c37bef957840ae8292e84444c2e7d60",
+  "requested_at_utc": "2026-12-01 18:17:00 UTC",
+  "last_rules_read": "e67a9ba35210e3e2501ecc3fa70d672f54ce5f89",
   "original_workspace_last_pull": {
     "head": "17b2f57a32983fedd64eb11cb7579549c7271ad1",
     "at_utc": "2026-12-01 00:43:54 UTC"
   },
-  "purpose": "Read-only partial clone and actual git pull --rebase; compare both READMEs and inventory topic. No mathematical computation. Latest actual pull 17:22:22 UTC; next actual pull due by 18:22:22 UTC."
+  "purpose": "Read-only partial clone and actual git pull --rebase; compare both READMEs and inventory topic. No mathematical computation. Latest actual pull 17:54:08 UTC; next actual pull due by 18:54:08 UTC. Request early to allow runner queue delays."
 }
