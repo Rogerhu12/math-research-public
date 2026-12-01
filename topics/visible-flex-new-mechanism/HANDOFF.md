@@ -60,7 +60,7 @@ C10恢复三件85897cec全精确环，200角同时承旧8/25相位；四原系�
 
 [33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，新费从官summary取；native报告导需真位置二jet转移，g/reach仍开。
 
-[整转真30](notes/2026-12-01-r938-thirty-translating-sphere-changes-and-the-ordered-contact-at-.781.md) run46571795931/档15452062058，固定原g/D0<.600/τ=.060；30新/188试/31访，η1.560724/κτ3.424867/球4.789210，末半弦.215640/.216123，0整门。四件61136229接17时间/8patch联合有限锥；四件01ac1058在真解析位置/真材料逆/全空间列包两端，native128GL另列。早26/47/78全q及每笔费用沿原notes，不合计或重做。
+[整转真30](notes/2026-12-01-r938-thirty-translating-sphere-changes-and-the-ordered-contact-at-.781.md) run46571795931/档15452062058，固定原g/D0<.600/τ=.060；30新/188试/31访，η1.560724/κτ3.424867/球4.789210，末半弦.215640/.216123，0整门。四件61136229接17时间/8patch联合有限锥；[真端严格双幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md) run46584257144/档15456047977/1751143205ns，真积分实体δmat≥.2152456>.3D0、δE>.0842509；全g/reach仍开，native128GL另列。早26/47/78全q及每笔费用沿原notes，不合计或重做。
 
 ## R938独立螺旋g：真186与全时间胞
 

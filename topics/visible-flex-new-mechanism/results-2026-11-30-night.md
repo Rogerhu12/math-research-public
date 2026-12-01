@@ -220,3 +220,5 @@
 - [H62真实三重曲面的整个中体reach≥.30](computations/r935-the-actual-threefold-quartic-and-a-whole-midpoint-reach-of-three-tenths-20261201.md)：独立新固定g、真实5更新，有限宏幅全部几何缺口继续。
 
 - [静态经线宽度的全三阶响应与最新父的完整续形](results/R935-selecting-a-meridian-width-from-the-full-cubic-response-of-a-closed-bending-mode.md)：地态不重调，度量先静选；全母D精确、全双球及非圆端幅单独验证。
+
+- [实际整转30的严格材料与像幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md)：同真实q与D0<.600，真连续位置δmat≥.2152456、δE>.0842509，全g/reach仍未成。
