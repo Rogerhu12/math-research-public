@@ -54,7 +54,7 @@ $$
 $$
 实因 (3) 之 $u_m=0$，且 $e^4 bs^2/(XP)=e^4b/(sP)=d^{p-1}e^{p+3}b^2$ 在同一 Tate 约化；故还原 $\sigma$ 后为一个不依 $U$ 的标量乘所列 $\mathsf Y$ 基。取 $U=1$，由 $E(1_{\rm pol})\ne0$ 和 R1650.(6)、R1653.(2) 即锁该标量为 $-A_p/9$。$\mathcal L$ 在次数 $\le m-1$ 上三角，对角 $-(i+1/2)^2$ 全单位，于是 (4) 的像为全 $\bar{\mathsf Y}$，核 $\mathcal L(A\,\mathbf F_p[B]_{\le a-2})$。在 $\deg\le m$ 上最高对角为零，$\mathcal LH=0$（原 Jacobi 方程），故此时唯一核为 $\langle H\rangle$。
 
-写原 $r=[H^{-3}]_{<k}+u_1B^k+u_2B^{k+1},\ M=[Hr]_{\le a},\ \ell_r(U)=[B^a]rX^{a-1}U$。原标记 $M(1)=1$ 仍保；若已用 R1575 的两尖且 $p\nmid7019$ 则 $u_i$ 取该文所定的同一对数。下述结论对任意这两个高槽成立，无须排 $7019$。P2 当且仅当存在唯一泛函 $\lambda_r$ 于 $\deg\le m-1$ 使 $\lambda_r(\mathcal L U)=\ell_r(U)$ 对所有 $\deg U\le m$ 成立；这是刚证的满射和完整核。在 (4) 的真核上
+写原 $r=[H^{-3}]_{<k}+u_1B^k+u_2B^{k+1},\ M=[Hr]_{\le a},\ \ell_r(U)=[B^a]rX^{a-1}U$。前缀固定 $M(0)=1$；在施原 P3 时，附加点 $B=1$ 的条件是 $M(1)=\chi w(1)^p$，不预设它非零；若已用 R1575 的两尖且 $p\nmid7019$ 则 $u_i$ 取该文所定的同一对数。下述结论对任意这两个高槽成立，无须排 $7019$。P2 当且仅当存在唯一泛函 $\lambda_r$ 于 $\deg\le m-1$ 使 $\lambda_r(\mathcal L U)=\ell_r(U)$ 对所有 $\deg U\le m$ 成立；这是刚证的满射和完整核。在 (4) 的真核上
 $$
  \lambda_r(\mathcal L(AW))=P_0[B^a]MW\qquad(\deg W\le a-2).          \tag{5}
 $$

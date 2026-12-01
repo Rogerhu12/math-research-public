@@ -67,6 +67,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[反射端点勘误](notes/2026-12-01-reflected-M-endpoints-correction.md)：R1655/57的M=[Hr]≤a满足M(0)=1；P3在附加1给M(1)=χw(1)^p，可为零。两文高度界及弱核偏置的证明不依赖误写的M(1)=1；其它旧M规范保留。
+
 [R1662](results/R1662-original-weight-four-meromorphic-references-complete-divided-Hecke-law-and-CM-line.md)在同一字面Hasse整提升上证明所有正权四参考的整个U_p展开被p²整除；原负pure参考的U_p/p只余真实CM线，任意换lift可改变其标量。完整高度二Cartier保所有A根与附加1，普通点一阶亦由同一car输入读取；两次整除中的ghost、σ及反射尺度全付。尚未把字面参考代成actualΩ，原首p和SS极部必须接回；P2/P3零支独立保留。
 
 [R1657](results/R1657-original-weak-kernel-rational-reader-height-and-horizontal-reconstruction.md)对原弱核全部留数测试的任意有理代表R=N/D（D(0)≠0，d=maxdeg），即使两未读低槽任意，仍强制24d+82≥k。真实Gauss第二解的∞项t^(p−1)dt阻止有理原函数，Sym²/⁴各只有一条K^p水平线；两次可逆观测重构与SS三阶极排除低高度。N(0)=0、L=0、常数L、p次自由及导数零分支均付。尚须原物理来源实际提供满足全弱测试的低次代表；不宣P2/P3或whole已满足它。
