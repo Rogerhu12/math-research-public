@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-pure-positive-transverse-line-full-permutation-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-genuine-inverse-uniformizer-norm-on-the-same-pure-pencil-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[pure L全permutation真norm](results/R1082-a-single-positive-transverse-line-reaches-the-full-permutation-norm-on-the-pure-small-pencil-field.md)：313小pencil的pure endpoint e_(2r)是真usual socle norm，并cap。逐有限CT exact sequences核到p槽，positive line凭symmetry/c-sign全survive；Shapiro给真transverse R⊕J_b^(dimH−1)。原t₀的transverse不换ordinary。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[同pure field真实inverse-z norm](results/R1082-an-actual-inverse-uniformizer-usual-norm-on-the-same-pure-field-of-the-two-generator-pencil.md)：312 C₁=0 pencil可升d₀槽，uniform给full b-head；313 fullsocle-cap另一field仅q=min(d₀,b−1)，uniform sharp。完整actual rectangle、permutation Shapiro和Γ-balanced finite CT证全generator升槽；不混两域。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
