@@ -6,7 +6,7 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## O6：全部非CM的首整退出
 
-[R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：BFL全像给K_n=1+p^nM₂，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
+[R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：原首退出W与真实局部Cartan满主单位逐层给G=π_n⁻¹N_n，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
 
 [R1735](results/R1735-original-Siegel-Kato-integral-unit-index-and-first-Cartan-exit.md)在1733同一原非CM范围，以真full p²根g_(A/p)^12及左Galois转置得κ(u_A)=6det(v,Bv)。非p全整性和唯一p位保证e_V投影是真单位；原Siegel整格S在n=1恰等整个秩二U，n≥2则S⊂pU。非零S必为p^aU、指数p^(2a)，S=0另保且未证a=n−1。所有合法Kato平滑值的整格K精确等S：完整12p先保，c=1+6p给单位倍1+3p。n=1同一Miller退出与整个U本位Kummer零相容；没有从同源平滑产生独立本位非零。
 

@@ -13,11 +13,40 @@ K_j=1+p^jM_2(\mathbf Z_p),\qquad
 L_j=\mathbf Q(E[p^j]),\qquad L_\infty=\bigcup_j L_j.
 \tag{1737.1}
 $$
-令 n 为 R1724 的实际最大整 Cartan 层。本篇使用一个比首层非零更强的原像定理：
+令 n 为 R1724 的实际最大整 Cartan 层，故在同一个最优整基中 G mod p^n⊂N_n。这里不把 2026 年预印本的全局像分类作为前提。下节由原本位二次自扭和经典秩一晶体字符理论证明局部满像 (5)，不使用本节的全局核结论。该满像的模 p^j 像与 N_j 同阶；对 j≤n 结合全局包含，先得到
+$$
+\Gamma_j=\rho(G_{\mathbf Q})\bmod p^j=N_j
+       =\rho(G_{\mathbf Q_p})\bmod p^j
+       \quad(1\le j\le n).
+\tag{1737.1a}
+$$
 
-Bisatt–Furio–Lombardo，*Explicit p-adic Hodge theory for elliptic curves and non-split Cartan images*，2026 年 6 月 8 日 v2，Theorem 1.1 = Theorem 9.1：非 CM、p>7、剩余像包含于非分裂 Cartan 正规化子时，完整 p 进像是某层正规化子的**完整逆像**。该原定理是全局像的结论，不能用仅有局部共轭的句子替代。
+现在只用首退出类证明完整核。R1724 §2 已在此最优基中构造非零
+[c]∈H^1(Q,W)；在 G_{L_n} 上它准确是
+pr_W((ρ(g)−I)/p^n mod p)。有
+$$
+H^1(N_n,W)=0.
+\tag{1737.1b}
+$$
+为付此式，取 P=ker(N_n→N_1)，它是主 Cartan 同余群的有限商，且对 W 作用平凡。N_1 的阶素于 p；其 Teich Cartan 对 P 的共轭平凡，对 W 却无不变量。因此
+Hom(P,W)^{N_1}=0；inflation–restriction 与有限群平均给 (1b)，包括 n=1 的 P=1 情形。故非零 [c] 在 G_{L_n} 上不可能为零。该限制的像是 W 的非零 N_1 子模，由不可约性等于 W。
 
-所给层恰为原最大 n。若其为 n_0，则 K_{n_0}⊂G；在下一层的核有四维 M_2(F_p)，而任何整 Cartan 正规化子的下一层核只有二维 Cartan 代数，所以无法再置入任一层 n_0+1 的正规化子。反之在层 n_0 本就包含其中。K_{n_0} 在整 GL_2 中正规，因而换回原最优整基不丢这个完整核。结合下节实际局部满像，在该原基中准确有
+令
+$$
+\mathcal L_n=
+ \left\{\frac{g-I}{p^n}\bmod p:g\in G\cap K_n\right\}
+ \subset M_2(\mathbf F_p).
+\tag{1737.1c}
+$$
+它是 N_1 稳定的线性子空间，且上段证明 pr_W(\mathcal L_n)=W。共轭表示的分解为
+M_2(F_p)=\bar C⊕W，其中 \bar C 是平凡角色与正规化子二次符号角色之和，W 是与它们不同的二维不可约型，重数为一。因为 p∤|N_1|，半单性使 W⊂\mathcal L_n。另一方面，下节实际局部群包含 1+p^nC′，且 C′ mod p=\bar C；故 \bar C⊂\mathcal L_n。于是 \mathcal L_n=M_2(F_p)。
+
+对 k≥n 及 g=I+p^kX∈G∩K_k，
+$$
+g^p\equiv I+p^{k+1}X\pmod {p^{k+2}M_2(\mathbf Z_p)}.
+\tag{1737.1d}
+$$
+p≥3、k≥1 保证所有更高项具有所需深度。由第 n 层满性归纳，每个 G∩K_k 都满射 K_k/K_{k+1}。逐级校正任一 K_n 元并使用 G 的闭性，得到 K_n⊂G。结合 (1a)，在原最优基中准确有
 $$
 G=\pi_n^{-1}(N_n),\qquad
 \operatorname{Gal}(L_\infty/L_n)=K_n,\qquad
@@ -25,8 +54,7 @@ G=\pi_n^{-1}(N_n),\qquad
  \simeq M_2(\mathbf Z/p^n).
 \tag{1737.2}
 $$
-N_n 是原固定 Cartan 代数 C_n 的单位群正规化子。这里不是从“首层 anti-Cartan 非零”自行推出满 M_2 核，而是明确使用上述全局原定理。
-
+N_n 是原固定 Cartan 代数 C_n 的单位群正规化子。这是本篇原范围的直接整群论证明：首退出负责 W，真实本位主单位负责 \bar C，两者共同给满核；仅有前一项并不足够。
 下文置
 $$
 m=p^n,\qquad R_n=\mathbf Z/p^n,\qquad
@@ -44,7 +72,12 @@ $$
 
 ## 2. 真本位 Cartan 只在所需模 p^n 层对齐
 
-BFL Lemma 2.20 给本局部范围内一个实际整 étale 二次代数 C′⊂M_2(Z_p)，使
+R1724 §3 已从 Volkov 的 D_c^*(1;0) 原晶体得到真实二次未分歧自扭交织 J′：J′ 保持实际 T_pE、J′² 是非平方单位，且
+C′=Z_p[J′]≅Z_{p²}。在未分歧二次域 F=Q_{p²} 上，原表示成为一维 F 值字符；T_pE 是 C′ 上的有限无挠秩一模，故自由秩一。这一步发生在实际 Tate 整格中。
+
+先取好超奇异的二次扭 E_0。其上述一维字符在 F 上晶体，两个标号 Hodge–Tate 权为 0、1，至多交换两个嵌入（采用对偶约定时同时反号）。经典 Tate–Serre 的局部代数性及晶体字符分类因此给：在 local Artin 的单位群上，它是 F 的一个嵌入或其逆，即一个 Lubin–Tate 字符的惯性限制。可直接说明其中的“整个惯性”精度：按两个标号权选同权 Lubin–Tate 字符；两者之比是权全零的晶体字符，因而未分歧。因此不是仅在一个未指定的开主单位群上相等。本文亲读 Conrad Appendix B.3–B.4 的该经典定理完整证明；其原来源为 Serre 的 Tate 附录与 Fontaine 的晶体理论，不以 2026 年分类为前提。
+
+Lubin–Tate 的 local reciprocity 在惯性上满射 O_F×。故 E_0 的整惯性像是 C′×。若原 E 与 E_0 相差二次扭，主单位像不变；可能的非平凡 tame 二次扭在剩余 C′×=F_{p²}× 上将 a 送到 a^{1+(p²−1)/2}。由于 p²−1 被 8 整除，该指数与 p²−1 互素，tame 像仍满。未歧二次扭在惯性上本就平凡。于是原 E 的惯性同样满 C′×。原未歧 Frobenius 对 C′ 作非平凡共轭，由 R1724 的自扭交织式可见；故整个本位像充满正规化子：
 $$
 \rho(G_{\mathbf Q_p})=N(C′).
 \tag{1737.5}
@@ -345,6 +378,7 @@ R1733 的首退出模 p 读数现在提升为 (29) 的整 p^n 读数，且同一
 1. [R1724](R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)：原最优层、anti-Cartan、真实本位二次自扭、潜在好有限惯性及反射类群规范。
 2. [R1729](R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)：同一原 cyclic 核线与商 j 的忠实性；本篇将此几何论证保到 p^n。
 3. [R1733](R1733-original-Miller-units-first-Cartan-exit-and-full-primary-unit-component.md)：原四个 Miller 方向、S-单位的垂直消去、中央 determinant 角色。本文另写完整 m=p^n 的函数根构造，未从只读 mod p 的式子反除 p。
-4. Bisatt–Furio–Lombardo，[arXiv:2603.04021v2](https://arxiv.org/html/2603.04021v2)，Theorem 1.1 / 9.1 的**全局完整逆像**与 Lemma 2.20 的**局部整 Cartan 正规化子**；两处原文已分别亲读。
+4. M. Volkov，*Les représentations ℓ-adiques associées aux courbes elliptiques sur Q_p*，J. Reine Angew. Math. 535 (2001)，§2.2.1–2、Proposition 2.7；实际自扭与整交织已在 R1724 §3 写出。经典秩一晶体字符分类使用 Serre，*Abelian ℓ-adic Representations and Elliptic Curves*，Chapter III 的 Tate 附录；可读的完整证明见 B. Conrad，[Lifting global representations with local properties](https://virtualmath1.stanford.edu/~conrad/papers/locchar.pdf)，Appendix B.3–B.4，印刷页33–36。本文 §2 明确其从晶体字符到整个惯性像的使用，§1 另给所需全局满核的完整证明。
+4a. 初版曾以 Bisatt–Furio–Lombardo 2026 预印本 Theorem 9.1 及 Lemma 2.20 支持 (2)、(5)。本修订把这两处替换为上文独立证明；不以该预印本或其 Furio 2026 依赖作为本篇结论的前提。
 5. Schaefer–Stoll，*How to do a p-descent on an elliptic curve*，[作者长版本](https://www.mathe2.uni-bayreuth.de/stoll/papers/p-descent-long.pdf)，§5 的配对槽与 good divisor 评价。本文 (25)–(27) 直接以 Weil 平移定义证明其 p^n 版本。
-6. (7)–(22)、(25)–(33) 为上文完整纸面证明。没有运行新数学探针。
+6. (1a)–(2)、(5)、(7)–(22)、(25)–(33) 为上文完整纸面证明。修订没有改任何 Miller、射影、反射类群或最大商的公式；没有运行新数学探针。

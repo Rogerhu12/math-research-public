@@ -23,7 +23,7 @@ $$
 \quad(j\ge1).
 \tag{1733.2}
 $$
-可直接用 Bisatt–Furio–Lombardo, *Explicit p-adic Hodge theory for elliptic curves and non-split Cartan images*, Lemma 2.20 / Theorem 1.3(i)；该处引用 Volkov 原分类，涵盖二次扭而不另选一条全局 CM 曲线。也可接 R1724 的真实未分歧二次自扭：在未分歧二次域上，原 rank-one 晶体角色的两个标记 Hodge–Tate 权为 0、1，因而在惯性上是相应 Lubin–Tate 角色；未分歧扭不改其满单位像，剩余非 Cartan 元补出正规化子。
+此处使用 [R1737 §2](R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md) 已补全的经典字符证明：R1724 的真实未分歧二次自扭在实际整格给 rank-one O 字符，其标号 Hodge–Tate 权为 0、1；除以同权 Lubin–Tate 字符后是权零晶体字符，故未分歧，整个惯性像满 O×。二次扭对 principal 部不变，对 tame 部为指数 1+(p²−1)/2 的双射；原 Frobenius 补出整个正规化子。初版曾旁引 BFL2026 Lemma 2.20 / Theorem 1.3(i)，现不以该新预印本为证明输入，也没有另选一条全局 CM 曲线。
 
 在上述已固定的最优全局基中，n 的定义给出 j≤n 时的包含 Γ_j⊂N_j；(2) 又给其局部分解群的阶等于 |N_j|，故仅在这些层可以得字面相等。于是对 j≤n，
 $$
