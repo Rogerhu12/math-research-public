@@ -1,0 +1,50 @@
+name: Serre R1797 signed angular lifts
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-r1797-signed-angular-lifts.yml"
+      - "topics/serre-uniformity/probes/r1797_signed_angular_lifts.py"
+      - "topics/serre-uniformity/ci/r1797-signed-angular-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-r1797-signed-angular-lifts
+  cancel-in-progress: false
+jobs:
+  signed-angles:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    steps:
+      - name: Fetch exact source and compute the new signed angular input
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_ODD_ROOT="$RUNNER_TEMP/serre-r1797"
+          export SERRE_ODD_ROOT
+          git init --quiet "$SERRE_ODD_ROOT"
+          git -C "$SERRE_ODD_ROOT" remote add origin https://github.com/Rogerhu12/math-research-public.git
+          git -C "$SERRE_ODD_ROOT" sparse-checkout init --no-cone
+          git -C "$SERRE_ODD_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/probes/r1797_signed_angular_lifts.py' '/topics/serre-uniformity/ci/r1797-signed-angular-request.json'
+          git -C "$SERRE_ODD_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_ODD_ROOT" checkout --detach --quiet FETCH_HEAD
+          python3 - <<'PY'
+          import datetime, hashlib, json, os, pathlib, subprocess, sys
+          root = pathlib.Path(os.environ["SERRE_ODD_ROOT"])
+          script = root / "topics/serre-uniformity/probes/r1797_signed_angular_lifts.py"
+          param_file = root / "topics/serre-uniformity/ci/r1797-signed-angular-request.json"
+          raw = param_file.read_bytes()
+          params = json.loads(raw)
+          head = subprocess.check_output(["git", "-C", str(root), "rev-parse", "HEAD"], text=True).strip()
+          assert head == os.environ["GITHUB_SHA"]
+          identity = {"kind":"r1797_signed_angular_identity", "source":head, "utc":datetime.datetime.now(datetime.timezone.utc).isoformat(), "script_sha256":hashlib.sha256(script.read_bytes()).hexdigest(), "params_sha256":hashlib.sha256(raw).hexdigest(), "parameters":params}
+          print(json.dumps(identity, ensure_ascii=False), flush=True)
+          command = [sys.executable, str(script), "--primes", *map(str, params["primes"]), "--direct-primes", *map(str, params["direct_primes"])]
+          result = subprocess.run(command, cwd=root, text=False, capture_output=True)
+          print(result.stdout.decode(), end="", flush=True)
+          print(result.stderr.decode(), end="", file=sys.stderr, flush=True)
+          print(json.dumps({"kind":"r1797_signed_angular_output", "exit_code":result.returncode, "stdout_bytes":len(result.stdout), "stdout_sha256":hashlib.sha256(result.stdout).hexdigest(), "utc":datetime.datetime.now(datetime.timezone.utc).isoformat()}), flush=True)
+          if result.returncode:
+              raise SystemExit(result.returncode)
+          PY

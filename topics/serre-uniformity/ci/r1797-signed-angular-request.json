@@ -1,0 +1,14 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-r1797-odd-20261201",
+  "primes": [
+    47,
+    59,
+    71,
+    83,
+    107
+  ],
+  "direct_primes": [
+    47
+  ],
+  "scope": "R1797 odd angles 3 and 5 only; original even scan is not repeated; first angle two-return test is not computed here."
+}

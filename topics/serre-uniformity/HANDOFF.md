@@ -4,7 +4,7 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：ed41f7b562629ff6819edf79ee365cf726645ef4（2026-12-01 21:53:59 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：ff3659b8b420c1376df4642dc29f42ce21251936（2026-12-01 21:56:24 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
 
 最近真实 pull **21:30:53 UTC，150117c6f13098c134bc760a371e1855c9f9708a**。主run46749677053/job143008977677及22.04备用46749677119/job143008978002同秒完成，两份完整日志已读；相对4a97c19f两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2130.md)；13325blobs/114126593B，无超限MD。**下一实际≤22:30:53，约22:00提前请求**。
 
@@ -51,6 +51,8 @@ global R1779 保留编号，原Gaussian D普遍非零尚未证明。Baker已刊�
 1763/64真全SS矩/Vélu/固定高χ满窗不把constant-one Hasse零提升当Jacobian挠提升；D_i/τQ同零保。1752/54原Fricke三共零全尺度保，未排指定根。原小母全盲、调节子、Bernoulli/Wieferich及固定m/增长m量词不撤。
 
 ## 新有限请求与已完成输入
+
+R1797 新奇3/5输入47/59/71/83/107已请求；47独立模p²低槽核，遍历奇几何根及同一算术提升，旧even不重跑。[请求](notes/2026-12-01-r1797-signed-angular-request.md)，待实际日志，不计完成。
 
 R1795首次角输入47/59/71/83/107 **DONE**：run46746509221/job142997624032，21:13:52/source b3ecd227；各完整Fp共根恰0/2/−1，47全a三K原式direct吻合。六原惰(p,d)=(59,19/163),(71,19/43),(107,19/163)确排同指标完幂；前三角已付显式p>37、p∤6da范围。[回执/hash](notes/2026-12-01-r1795-angular-common-roots-outcome.md)；数据留公开日志，不外推、不重跑。
 
