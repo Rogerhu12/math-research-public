@@ -74,7 +74,7 @@ def nested_actual(C,space,c):
         space,c=fine,new
     return dict(transfers=history,physical_marker_neighborhood_correction_norms=mark_signal)
 
-def run(C,normal,g,c):
+def run(C,normal,g,c,check_nesting=True):
     s=g.s;B=C.B
     rate=float(getattr(s,'basis_rotation_rate',1.5))
     if rate!=1.5 and float(s.identity()['basis_rotation_rate'])!=rate:
@@ -141,4 +141,4 @@ def run(C,normal,g,c):
         six_jet_covector_rows=rows,tangent_adjoint_dot_error=adjoint,metric_true_FD=metric,
         all_O3_FD=ograd,optimization_material_FD=mgrad,
         normal_independent_matvec=hessian,direct_solve_relative_residual=inv,
-        forced_material_KKT=kkt,per_phase_reference_material_KKT=reference_result,nested_actual=nested_actual(C,s,c),all_meridians_all_angles_all_XYZ=True,certified_continuous=False)
+        forced_material_KKT=kkt,per_phase_reference_material_KKT=reference_result,nested_actual=nested_actual(C,s,c) if check_nesting else None,all_meridians_all_angles_all_XYZ=True,certified_continuous=False)
