@@ -424,3 +424,5 @@
 - R940B [总转角逆钟和有上限正速度四矩](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：完整矩范围、relint构造及变曲率限定。
 
 - R938 [螺旋真2及实际末端接触](notes/2026-12-01-r938-two-interior-changes-and-the-attained-terminal-contact-of-the-nonlinear-helical-sphere.md)：同网基线回档、未决盒继续及真正释放末端。
+
+- R935 [两静态谱可控与第五自功的次共振](results/R935-a-secondary-polar-resonance-and-the-sign-of-the-fifth-self-work.md)：有界补空间前提下的平方残数和合法同分支取零。
