@@ -1,0 +1,23 @@
+{
+  "kind": "actual-private-git-pull-read-metadata-only",
+  "session": "Astra-ISP-8542378f-20261127",
+  "runId": 46681693122,
+  "jobId": 142764511335,
+  "publisherPin": "0a7fa9b40a90efe5b8a6b46d18916eb4af55d5e1",
+  "pullStartUTC": "2026-12-01T15:39:41.891657+00:00",
+  "pullEndUTC": "2026-12-01T15:39:42.236143+00:00",
+  "readUTC": "2026-12-01T15:39:42.237628+00:00",
+  "readHead": "fd10e0b78154af7c856edd969beda9a364fb6635",
+  "rootReadmeBlob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "rootReadmeUnchanged": true,
+  "queueBlob": "df906fad8df01a6f373ebe1686f522309a116115",
+  "targetQueueRowCount": 1,
+  "targetQueueStatusExact": true,
+  "branch": "main",
+  "clean": true,
+  "sparseIndexBytesBeforePull": 1133,
+  "sparseIndexBytesAfterPull": 1133,
+  "mainOrQueueWritten": false,
+  "userPATUsed": false,
+  "mathematicalExecutionCount": 0
+}

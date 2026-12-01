@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 13830752c37ae7c4815061c575897d6ad20dbfc9（2026-12-01T15:28:01.097409+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4252.json)。
+- **最近实际 pull / 已读规则提交：** 5a071f624d2fc7fe586eb157041ad05261aa2e87（2026-12-01T15:46:06.510120+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4253.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 本机14:00后中断，公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库15:00:57真pull/read0d72be54491feeb09bc0d0d6e3bc55423e6c851d，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1500-8542.json)。
+- **执行环境：** 本机14:00后中断，公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库15:39:42真pull/readfd10e0b78154af7c856edd969beda9a364fb6635，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1535-8542.json)。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4252 strictsum2准确p0共同RNC一次头0整层付a1²；三polar辅助理想以真节点P/H及四mean返1，固定τ的4248同坐标物理纤维≤34992，余全28/56相容开。4251整𝒟0非零纯A h²/4249全P16保，余权/高PN/mean开；4247一般311整p0五Gram/Phi保。其余图/算子桥开，成功/冻尾不播。
+- 外均值5：4253整𝒟0真P3/N3给XiV·qA(x/y)及(XiV H3(A))²原源；XiV条件开部付q2/Phi/五Gram，整δ校正保，Xi0/V0不迁。4251纯A h²与4249全P16保。4252 strictsum2共同RNC头0付a1²、固定τ同坐标纤维≤34992，余全28/56开；4247一般311 p0五Gram保。其余图/算子桥开，成功/冻尾不播。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

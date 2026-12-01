@@ -245,3 +245,9 @@
 - 真i节点P/H在K给F多项式普通逆，完整三矩/六边/self/Ev及四mean给C、D两权二次，Bézout常数1863返1∈K，再正乘原a1²。全部平方/立方/δDδd/实际尺度费用明列，0新数学执行。
 - 整a1开图闭，平方nil保；同4248的a1=0纤维≤17496经主平方零正合列给全厚固定τ纤维≤34992。J内F未付，全28/56/原K/余mean同点继续，不把有限必要核当物理解或整图空。
 - 4251于14:55:31真推8ad5adfa0a7014335b38749dcca66919657d6aef，read3c82e6c479a9b360b50c64948f1fa7647e1a4691，两README不变。14:53仅取消两个未执行metadata run，jobs均无steps；未来非取消串行已恢复c3d77718…，0数学。私库15:00:57真pull/read0d72be54…，规则/QUEUE/clean准确，小回执附。
+
+2026-12-01 23:46 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4253刊779行：全文768数学式不改，新增4197精确leaf/blob及mraw0/νraw²0+旧kB的去重范围；canonical normal及固定位置多项式不再称首次，68次仅保守结构界。
+- 实际P3/N3保γλ³、EP3、BN(T1,T2)、qN(T1)全部原费用，显示两个组合给XiV qA(x/y)；无单头逆伪余商H3非零，完整δ平方返回(XiV H3)²∈J，未付款Xi/V。
+- XiV条件开部以整系数内容付q2，原x/y用一次δ正反校正，完整范数差给Phi nil逆与实际五Gram；P4/P5/N4/N5保所有低polar，不当免费零。Xi0/V0全厚、高原PN/mean/尺度继续，0程序/FIRST。
+- 4252于15:28:03真推497fed7c1165b8024cc982a1680c9323d8b61aeb，非快进即rebase重推，末read13830752c37ae7c4815061c575897d6ad20dbfc9、两README不变。私库15:39:42真pull/readfd10e0b7…，规则/QUEUE/clean准确。当前metadata runner按4253–4260顺序，各结论分别真pull/commit/push，不执行数学。
