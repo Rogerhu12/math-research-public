@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T06:14:12.451274+00:00在公共Actions临时partial sparse clone真实git pull --rebase至630e6f9c9c698ca5fd44177cae7e7916e9d23edb；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T06:23:57.731284+00:00在公共Actions临时partial sparse clone真实git pull --rebase至c94b8077f5a962ebde426636d514903f8c683a51；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -44,7 +44,7 @@ root于2026-12-01T06:14:12.451274+00:00在公共Actions临时partial sparse clon
 
 - Run157原12父恢复46583030452 success，control15455324443的1367完整member保留；独立refine46583103916/job142422358876继续。完整note05:58:55实录冻g e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11和F2 160/192；全freeze/质量报告尚未root读，未报误差。
 
-- 已读作者5188aa23新增根17实际diff；04:55 runtime reset已从cp176恢复，05:37:38仍No usable，截至06:01:20再次实试pwd为exec-server No such file。持续退避重试，同时公共CLI/证明继续。
+- 根17恢复继续：06:16:36显式workdir=/后pwd成功，旧cwd确已丢；新partial clone落/workspace因磁盘100%不能写config，只迁自己3.5MB克隆至/tmp。06:20:59.272211本地真实pull至3bcabd8eacfe079d1069b169d38ffc23a49aa18b，随即核HEAD/origin双README均7995/ae89未变；未本地科学运行。
 
 - pub177/178原导航归档失败已实查修复；179实际run46582185308 success，五证明及七行政文件共13件核准main cd1b1887；真pull05:21:15.179062@f4cbaa0f，当前双README已核。
 
@@ -69,3 +69,5 @@ root于2026-12-01T06:14:12.451274+00:00在公共Actions临时partial sparse clon
 - **R1252。** R1025真固定外collar可实际移植到R1243厚闭受体：先定物理半径/小正坡，再在真存在区间选非零设计；全相位同g、D<2.44、完整signed管reach≥.327，四固定Hölder标记排全E3且δE>0。宏核逐点静止，δmat≤2ε，未借比较位移；继续宏clock和整肩返回。
 
 <!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull 70fc4fb411aa00c1a3a495a5473a9f55720f54f4
+
+- **R1253。** Run158两完整真核全t支持F·N>.61872、norm<1.28、曲率<2.87；真肩仅(u,q,T)四重叠图的Gram双PSD/无根式焦矩阵/支持与norm条件即可付whole closed嵌入及reach≥.26、D≤2.60和宏标。全seam/pole/clock覆盖及有限系数Taylor/Bernstein余项完整给出；尚无实际肩符号证，不变158原预算。

@@ -253,3 +253,9 @@ R766原46165595977/1、job141042306386真实ended/success，四个原有限计�
 真实pub183成功、19全文件身份、独立S=A/C与唯一first-launch均核。Bootstrap46588007737/job142438549273的21541B全log与两实际artifact ID/digest保存；原design46588052099十二jobs全in_progress，26020B完整note核实际源/请求及D1步数（某些worker尚无报告，未冒同步全快照）。Run157原42906B完整note确认自身冻结g和F2原进度，不臆造数值。更新HANDOFF真实状态且保持所有上游runner marker；继续原全预算/全域证明。
 
 本条公共Actions真实CLI pull于2026-12-01T06:14:12.451274+00:00至630e6f9c9c698ca5fd44177cae7e7916e9d23edb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1253 — Astra-larger-e4e2a2bf-20261126
+
+完整28079B纯证明R1253，直接绑定已发布原Run158 S=e60877cb。核心B_a(v)严格单调给支持>.61872，连同原norm/曲率连续余量；真肩六jet的无根式焦矩阵、双PSD谱metric和支持/norm全三变量谓词，经已有R1182/85整signed-offset径投影完整支付条件性的全t嵌入/reach .26和D≤2.60，宏material/R1251像变化接实际前提。4图完整覆盖和原全部频率，保c/w/a真实相关性的有限Taylor/Bernstein余项、椭圆积分级数全尾，不用采样或巨大未定高导数界冒证明。只主张条件证书与实际核，尚无实际肩证，158原科学不变、无新准入。另按根17恢复本地terminal/partialclone：06:20:59.272211真pull至3bcabd8eacfe079d1069b169d38ffc23a49aa18b，立刻核HEAD/origin双README未变；工作区磁盘满，仅自有3.5MB克隆迁/tmp，科学仍仅公共Actions。184实际run46588724000 success，完整观察note已核main b37aed4a。
+
+本条公共Actions真实CLI pull于2026-12-01T06:23:57.731284+00:00至c94b8077f5a962ebde426636d514903f8c683a51后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

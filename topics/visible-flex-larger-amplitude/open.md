@@ -57,3 +57,5 @@ Run158完整新输入已按原预算发布：两exact spindle核与全Hermite肩
 R1252已把R1025真实双尾donor接到同一含宏spindle核的厚闭面，外open collar全部jets固定、整相位精确g及完整normal product已付。物理缩尺→小正坡→固定输入真实非零设计的次序不要求统一IFT半径，D<2.44/reach≥.327，四固定标记与真内盘倾角给每个正相位δE>0。宏核在此族逐点静止且δmat≤2ε，故仍须全局材料clock或新的真宏关节输入；小族本身不满足本题幅度标准，继续。
 
 Run158首次完整启动已实成：S=A e60877cbff16c65cc24cad2903319a8ec06de575，bootstrap46588007737成功后唯一派发原design46588052099，十二原job运行，完整note已出现D1原步数。Run157独立refine46583103916已有原冻g e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11/F2进度；未读全质量报告不声称误差达标。继续全部原预算、连续证明与新宏关节；完整实际身份见notes/2026-12-01-run158-original-twelve-branch-launch-and-run157-frozen-progress.md。
+
+R1253已对Run158两exact核付全域支持>.61872，并把整闭面连续验证落实到真实lower shoulder的三变量四重叠tan半角图：同frozen g双PSD、unnormalized II对应Δ²G−r²B adj(G)B正定、F·N>r和norm≤1.30，r=.26。完整signed-offset径投影从regular immersion即给嵌入/全normal product，继承真core/mouth/midpoint/upper/pole/全T覆盖。有限原系数的有理展开、椭圆积分显式余项及局部Taylor/Bernstein账本可消费真实final state；尚未对实际肩完成任何连续符号覆盖，也未证明machinefloor/精化。原十二分支和全部审计不变，后证程序正在接真实原输入准备。
