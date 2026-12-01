@@ -34,7 +34,7 @@ node scripts/3f95_short_waist_d2_open_outer_band_certificate.cjs tube INPUT INPU
 
 ## Whole-domain spectral bound and the three physical frames
 
-The 54a7 spatial field satisfies \(\epsilon(54a7)\le .079 < .08254469523163 < \epsilon(2352)\). Start with 392 original meridian intervals, including all 216 former R443 intervals. The directed proof pays 226, 129, 33, 537, 416 and 4 terminal intervals at six successive resolutions. Their count is 1,345. Eight receive the full stationary-marker allowance. The unpaid frontier is empty and the exact total mass is \(15576890575604482885591488987660288/2^{112}=3\). Thus the complete comparison includes the full modified outer band at every angle and phase. The terminal transcript SHA-256 is `3274a1ac1b19251b2eae6b39f835ac713bf77bb5cc7881838efa0dfd81322f1a`.
+The 54a7 spatial field satisfies \(\epsilon(54a7)\le .07900000000000001 < .08254469523163 < \epsilon(2352)\). Start with 392 original meridian intervals, including all 216 former R443 intervals. The directed proof pays 226, 129, 33, 537, 416 and 4 terminal intervals at six successive resolutions. Their count is 1,345. Eight receive the full stationary-marker allowance. The unpaid frontier is empty and the exact total mass is \(15576890575604482885591488987660288/2^{112}=3\). Thus the complete comparison includes the full modified outer band at every angle and phase. The terminal transcript SHA-256 is `3274a1ac1b19251b2eae6b39f835ac713bf77bb5cc7881838efa0dfd81322f1a`.
 
 | Phase | Bytes | STL SHA-256 |
 |---|---:|---|

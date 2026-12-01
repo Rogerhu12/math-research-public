@@ -1,6 +1,6 @@
 # R460. A closed refinement that moves the former outer annulus
 
-For the original R395 material metric, the closed 54a7 family has relative Gram error at most **0.079** at every material point and time. Its direct predecessor 2352 has a verified error of at least **0.08254469523163153**. The new family has reach at least **0.3833**, initial diameter at most **3.82614733744075**, material motion at least **0.1930000000066398** modulo all Euclidean isometries, and distinct endpoint images modulo Euclidean isometry. The metric target of \(10^{-6}\) remains open for this closed family.
+For the original R395 material metric, the closed 54a7 family has relative Gram error at most **0.07900000000000001** at every material point and time. Its direct predecessor 2352 has a verified error of at least **0.08254469523163153**. The new family has reach at least **0.3833**, initial diameter at most **3.826147337440751**, material motion at least **0.1930000000066398** modulo all Euclidean isometries, and distinct endpoint images modulo Euclidean isometry. The metric target of \(10^{-6}\) remains open for this closed family.
 
 ## The actual change in position
 
