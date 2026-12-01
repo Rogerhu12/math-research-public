@@ -401,3 +401,5 @@
 已证明：以HT真正各层ray测度及原Euler/Artin平移定义允许137零坐标的整Dq，逐stratum保全部轴。实际136²剪切f_t=χ(u(u+tv))的平均Euler=(1−t1)(137t2−1)/136、增广单位；原参考Katz二矩单位因此使同表无权和单位，固定一对可用于无限p。χ(tt′)加权和恰原γ二矩。双St对称测试另有真实分子3584=2⁹·7；未以St轨非零替代指定γ线。 [完整证明](results/R1082-a-primitive-double-steinberg-component-at-the-two-fixed-primes-over-137.md)。
 
 已证明：逐真137剪切施原χ投影恰−χ(a)χ(uv)/136，双投影只给原目标的单位倍；未投影仍含真实order68角色，Jacobi系数p单位。保持原外tame标、用Gaussian-only规范代表时，四单位地方型迫θ=θ′、ordθ|4，只得y²=x³−137^e x四类；odd e完整2同源下降给秩≤1，e1点(−4,22)非挠，唯一可rank≥2者仍原e2。另同时改变两侧属扭是新source，未被该局部分类排除。 [完整证明](results/R1082-the-elliptic-components-of-the-137-shear-tests.md)。
+
+已证明：原双惰q及完全split研究p下，交换后的critical Gaussian型HT边界逐真实η分解为L(πd,η,1)L(πd,ηχ−7,1)，level=32·137^(0或2)·q^(0或2)给根号比−1，d=1/137与平凡η全覆盖。因此完整整Katz阵列恰零；原K型noncritical测度并未同一化，ordinary reduction也不能把不同CM场的椭圆平方等源。 [完整证明](results/R1082-the-critical-gaussian-katz-row-vanishes-at-every-angle-after-the-plane-swap.md)。
