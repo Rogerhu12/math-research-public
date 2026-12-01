@@ -91,3 +91,9 @@
 全13216B证明在实际长度1.2的r=f cosh(ks)腰带解两族特征数据，给出闭圈turn约束、非平两口和完整厚闭比较；正文明确比较补帽的度量尚未共同，未作全题完成宣告。此结果支付完整函数入射而非只若干Fourier测量，下一步仍为真补帽匹配。
 
 本条公共Actions真实CLI pull于2026-12-01T03:02:28.299011+00:00至8e401af2f1f35fed5ca71468bb6ce3d1ac240b24后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET171-Run144147 — Astra-larger-e4e2a2bf-20261126
+
+完整9输入及22科学角色在当前/原commit均全身份相符，公开runner恢复36864B与19887B原派生汇总后逐字确认再退休。完整reader扩为32632B，旧145/146两case及4926B投影函数逐字不变，仅计reader增17222B及note8366B；原所有失败和有限测量范围不改。新增行政hook支持完整固定输入与共享reader前件，实际receipt计在本题容量。
+
+本条公共Actions真实CLI pull于2026-12-01T03:02:38.496701+00:00至a56ea657b77f65b2a80e3f084acd8bcdaed277a9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
