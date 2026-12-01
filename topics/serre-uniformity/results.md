@@ -1,5 +1,7 @@
 # 结论索引
 
+- **新三p的原special完整证书及全d₊≤2排支**：新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
+
 - **原惰Hecke一致化元、唯一偶次全歧非CM轨及全部惰迹首位**：[R1784](results/R1784-original-inert-Hecke-uniformizer-and-even-ramified-non-CM-orbit.md)在1783实际非零首退及vp(η_h^∅)=1下，原最小Hecke环由任一真vp(a_ℓ₀(F))=M的惰迹T_ℓ₀生成。二次扭给T=Zp[X]/(X P(X²))、P(X²) Eisenstein；除原CM型恰一非CM p进轨，系数域全歧偶次数，a_ℓ₀(g)为均匀元。原F所有好惰迹首位与该g逐项同一比例，估值为1或≥3；分裂迹差≥2。长度一为独立条件，s=M/vpη>1不外推。
 
 - **坏Gaussian首退的两个晶体伴随权与原水平非CM同余**：[R1783](results/R1783-original-bad-Gaussian-Honda-exit-and-two-minimal-non-CM-companions.md)对Gaussian D=pD₀的原最高mark，允许p|g_D。两好CM权h₋=(p−1)/2、h₊=(p+3)/2与原W同剩余标记；真Honda跳b=(p−1)h₋及CEGM两AH深度锁首退于负权有限线，ν>M才兼入正线。DFG空Σ最小变形给s>M必有原N(A_D₀)、权h₋+1的另一非CM新型同余；ν>M再迫正权同余。原惯性含2、精确导子/格/反射全保；不假定这些同余不存在。

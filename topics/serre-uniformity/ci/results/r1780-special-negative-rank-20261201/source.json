@@ -1,0 +1,10 @@
+{
+  "dependency_sha256": {
+    "r1223_actual_cm_cross_gram_probe.py": "bbe1f1ebd43018eddf7175628990d812002c41c52c919078c7ac2e885d926ca0",
+    "r1233_actual_whole_mw_cm_flag_probe.py": "54f0ddfe59be5caf43a0bea243854486b6bc36c52e774f88da99af6975f213c2"
+  },
+  "params_sha256": "372817e95aa0521021ee890181b7255134421622ecd98b1fef2a9225ee278b09",
+  "request_id": "Astra-serre-24b8836b-20261126-r1780-negative-special-rank-20261201",
+  "source_commit": "99257bc1727239e61889655b0bb81ce526009870",
+  "source_sha256": "e92942f5d5e2ce0f66484393424735911d138bdb616a5866b3905b8294b72cc1"
+}

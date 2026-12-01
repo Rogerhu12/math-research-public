@@ -1,10 +1,12 @@
 # Serre 一致性：尚未完成的原问题
 
+新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
+
 [R1784](results/R1784-original-inert-Hecke-uniformizer-and-even-ramified-non-CM-orbit.md)在1783实际非零首退及vp(η_h^∅)=1下，原最小Hecke环由任一真vp(a_ℓ₀(F))=M的惰迹T_ℓ₀生成。二次扭给T=Zp[X]/(X P(X²))、P(X²) Eisenstein；除原CM型恰一非CM p进轨，系数域全歧偶次数，a_ℓ₀(g)为均匀元。原F所有好惰迹首位与该g逐项同一比例，估值为1或≥3；分裂迹差≥2。长度一为独立条件，s=M/vpη>1不外推。
 
 [R1783](results/R1783-original-bad-Gaussian-Honda-exit-and-two-minimal-non-CM-companions.md)对Gaussian D=pD₀的原最高mark，允许p|g_D。两好CM权h₋=(p−1)/2、h₊=(p+3)/2与原W同剩余标记；真Honda跳b=(p−1)h₋及CEGM两AH深度锁首退于负权有限线，ν>M才兼入正线。DFG空Σ最小变形给s>M必有原N(A_D₀)、权h₋+1的另一非CM新型同余；ν>M再迫正权同余。原惯性含2、精确导子/格/反射全保；不假定这些同余不存在。
 
-[R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
+R1782原三倍精度给阶p^t严格类，t=min(2M,s−M)，primitive伴随长度vp(g_D)。整j各p^{2n}同除g_D；v1仅留M=s/s−1，t=v>0才全群循环，bad-p/s=M不套。全部原格/周期/局部因子及联合界见完整正文与前态。
 
 R1780原E₂整商/完美对偶及真尖差−96/−384付两Abel首层单射；Γ±系数张满、函数域各单位。共同根在I_s内迫真乘法rank≤d₊,s；全G★/共同δ给modp²的U₊y_s−U₋x_s及双Smith/Bockstein条件。非恒等不排指定根，正p补/其它活跃因子同δ保全文。
 
@@ -14,7 +16,7 @@ R1778真p^{2n} Baer/Cartan差和类数一给整j分裂迹两倍同余，含p|Dg_
 
 R1777真整E₂核补齐全部2^v u Fourier槽，保d(r)/χ₂/ζ₆及p倍真零；两单位三角恢复给全C±及J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀))。companion首p并入原分子，whole仍I内/p再加全G★；真实Ny未证非零。
 
-[本次完整前态](open-archive-2026-12-01-before-bad-Gaussian-companions.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-negative-special-probe-receipt.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1775/76真Honda原W首退跳q−eδ−p与Dwork全部根式、同Norm η两槽给好坏惰p∤g_D最高恰s_T，整j同源。hex r1曾留的浅槽已付；β/Teich/多p位和p|g_D/非整浅Tate保全文/前态。
 
