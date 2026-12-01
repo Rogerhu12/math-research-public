@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "dependency_sha256": {
+      "r1223_actual_cm_cross_gram_probe.py": "bbe1f1ebd43018eddf7175628990d812002c41c52c919078c7ac2e885d926ca0",
+      "r1233_actual_whole_mw_cm_flag_probe.py": "54f0ddfe59be5caf43a0bea243854486b6bc36c52e774f88da99af6975f213c2"
+    },
+    "params_sha256": "161cf00dda4763ef9191546af78722e6b14d52516347778ab3e362addaa5a93b",
+    "request_id": "Astra-serre-24b8836b-20261126-r1762-hankel-20261201",
+    "source_commit": "273f660c22daecd37762278d1c8b5e8f11b8cbed",
+    "source_sha256": "3546b333b2d90f221cb828e63cf823a6f4c40f37c8b7418b0bf6da2d92ddf905"
+  },
+  "run_id": 46695115441,
+  "job_id": 142812832666,
+  "rows": [
+    {
+      "Gcan_s1_to_s4": [
+        102,
+        79,
+        30,
+        23
+      ],
+      "adjacent_2_by_2_minors": [
+        29,
+        61
+      ],
+      "endpoint_terms_over_6m2": [
+        8,
+        19,
+        63,
+        101
+      ],
+      "interior_beta": 17,
+      "marked_b_nodes": 52,
+      "nodes_and_physical_weights_sha256": "eb5b5b7d78b37bc85192ef643e8a118d6b44bf721c28d912f165845c0734670c",
+      "p": 107,
+      "rank_one_full_rank_common_nonzero_root_branch_excluded": true
+    },
+    {
+      "Gcan_s1_to_s4": [
+        17,
+        13,
+        85,
+        32
+      ],
+      "adjacent_2_by_2_minors": [
+        97,
+        3
+      ],
+      "endpoint_terms_over_6m2": [
+        48,
+        11,
+        70,
+        7
+      ],
+      "interior_beta": 21,
+      "marked_b_nodes": 64,
+      "nodes_and_physical_weights_sha256": "636595f8cbbc001edecf12fc826b322c46d103123dcf01f41dce589c7772c5f7",
+      "p": 131,
+      "rank_one_full_rank_common_nonzero_root_branch_excluded": true
+    },
+    {
+      "Gcan_s1_to_s4": [
+        49,
+        114,
+        3,
+        12
+      ],
+      "adjacent_2_by_2_minors": [
+        10,
+        23
+      ],
+      "endpoint_terms_over_6m2": [
+        35,
+        19,
+        14,
+        17
+      ],
+      "interior_beta": 27,
+      "marked_b_nodes": 82,
+      "nodes_and_physical_weights_sha256": "f1503d0328d363fba78ecf2dd1c3eb502ea05e2af180bc7b3b9ff3c862709d88",
+      "p": 167,
+      "rank_one_full_rank_common_nonzero_root_branch_excluded": true
+    },
+    {
+      "Gcan_s1_to_s4": [
+        107,
+        226,
+        151,
+        108
+      ],
+      "adjacent_2_by_2_minors": [
+        39,
+        18
+      ],
+      "endpoint_terms_over_6m2": [
+        203,
+        118,
+        152,
+        160
+      ],
+      "interior_beta": 37,
+      "marked_b_nodes": 112,
+      "nodes_and_physical_weights_sha256": "4f57a7cc05935373d3935b1ba44ecf225def283731af5922755af084608476eb",
+      "p": 227,
+      "rank_one_full_rank_common_nonzero_root_branch_excluded": true
+    }
+  ],
+  "summary": {
+    "all_prime_claim": false,
+    "completed": true,
+    "count": 4,
+    "result_sha256": "d0201ae5798ebe39ce50e3932fe6072b83051077ec7dbfa3122eec8ba4d86b24"
+  }
+}
