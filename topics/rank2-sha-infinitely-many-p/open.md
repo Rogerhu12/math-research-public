@@ -126,3 +126,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：固定一次k≡1 mod8及B_k≠0，取真实ordinary CM族g_s的全dyadic/137测试后固定θ^k评价J_p。逐Satake配对、变权Petersson/raising、真实p-Euler与周期给J_p(s)^2=C′K_p(R_k^-1)K_p((ψγD_p^s)^-1)；整个第一因子在充分大p为单位。故原单Katz增广阶=2ordJ_p，完整单侧J′_p(0)≠0或v_pJ_p(−1)=1即付原whole usual Sha[p∞]有限。已知非零特化只保J非零函数，不保导数；无穷p条件仍欠。 [完整证明](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)。
 
 已证明：真满导子j轴Hall点的每个degree-p商可用固定整群环∏(t−s^a)及cyclotomic unit逐轴除z，得到P_C/z^(j−1)的实际点与全Euler族，whole usual Sha(A_C)=J⊕J上界改进为length J≤w_C=r_C−j+1。新标至少e−w低枝w′≤w；同sign则严格降阶，交替可稳定。两轴真Kummer恒等给全局首项b_c=Σ_(i=1)^ρc^iv_i、无常数，ρ≤w+1；稳定阶v1有非零新sing。未宣称所有稳定轨道可排。 [完整证明](results/R1082-integral-removal-of-the-conductor-factors-in-the-complete-hall-system.md)。
+
+已证明：固定j标全部满方向首项b_c=(c₂⋯c_j)P(c₂,…,c_j)，P为总次数≤w<p−2的真H_n值多项式；p^(j−1)W=ΣB_c中逐项整除p^(j−2)后作Kummer，故至少(p−1)^(j−2)(p−1−w)方向取最小阶。稳定加标时c⁻¹权抽取v1、同时字面消Σc a_c b_c，得到其旧系数z²真lift且新sing非零。若父群有独立同号z²-test，commutator+通常PT即强制某子w下降，允许任意维旧反号群；平衡群是否供给该test仍欠。 [完整证明](results/R1082-the-global-leading-polynomial-and-the-inactive-endpoint-lift.md)。
