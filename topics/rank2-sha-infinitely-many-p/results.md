@@ -423,3 +423,5 @@
 已证明：原E219参数化经虚Gauss扭同构精确为E73两真3下降之差，完整h=3父类及全部q Hall均保。原32旗给γ(n)=−1，Fricke及digit双负迫cV+=V−、cW=W；全四3邻迹a3=0给V++V−=−2W，原有号目标4εχ(q)(V+−V−)。故target零可与参考unit相容。base两3-sheet在固定消挠后均=−Y0真实非挠点；移动差仍待。 [完整证明](results/R1082-the-two-signed-descending-three-isogenies-for-the-twist-from-E73-to-E219.md)。
 
 已证明：K−23显式α=23+2√−23的quadratic ξ真导为一3位及ram23，ξξc=γ3；D4 signed-permutation同时AI_K ξ=AI_I′ ϑ，I′=−3、ϑ精确cond23的C8中quartic角色，level3·23²。取χ1=ξcΛη、χ2=ξ固定，在每moving角保同低theta，原二阶正WγW′。ε=(25+3√69)/2与原p/2/73 radicals及两真实Kummer类joint独立，sameq可兼ε digit及参考W′本原；尚无ε到原下降差的几何等式。 [完整证明](results/R1082-the-discriminant-minus23-quadratic-character-and-the-class-number-one-quartic-theta-form-at-23.md)。
+
+已证明：K−23的X0(32)最大CM三点有两非挠cubic分量：CM torsion的S3交仅quadratic，(r−1)x若tors则落K[3]而3处无tors。真实A=E1⊗Aug(C3)、J=r−r⁻¹给正点JY；native FS为F_E⊗1，实际配对矩阵[[0,2],[6,0]]在Jα线上恰零、独立类可检测，故正usual Selp=FpJα。p≡7 mod8、2 mod3、splitK时同q两完整cubic一阶log/p皆unit，可兼ε/p/2/73 digits。固定C0=ξν73λ的旋转比Γλ⁻¹阶6，原Γ与unit λ两toric因子保全；仍未给原Γ矩非零。 [完整证明](results/R1082-a-primitive-cubic-hilbert-class-reference-for-the-discriminant-minus23-system.md)。
