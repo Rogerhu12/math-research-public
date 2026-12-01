@@ -391,3 +391,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R160：固定 e459 微环的连续相对度量](results/R160-e459-continuous-annular-metric.md)：1329 物理结点定义的 C² 场，经完整有理/向外 dyadic 复算，全角全半径 metric <4.795829e−8；保留正半径初框两项，不代付深尾共同框或整面接缝。
 
 - [R161：同一 e459 微环的连续实际主曲率](results/R161-e459-continuous-actual-curvature.md)：同R160物理C²场，以有理角点/整数PSD及全角补间、实际水平框二阶误差，证明所有实际主曲率绝对值<3.309；根完整独立复算。
+
+- [R162：Darboux共法向互易性与宏观形变核](results/R162-darboux-conormal-reciprocity.md)：完整非轴高度线性化的D^(-3/2)散度形式及真实残差项；两端通量、旋转Robin斜率的紧支w变分均有直接证明。
