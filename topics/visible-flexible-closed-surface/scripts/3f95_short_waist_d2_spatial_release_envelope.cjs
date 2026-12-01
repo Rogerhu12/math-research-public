@@ -75,5 +75,21 @@ function prove(ctrl,reduced=1/128) {
     offsetSupport:C,offsetRho:rho,radius:.3833,initialDiameterUpper:diameter,
     materialLower:mat,markerChordLower:.13905592924,fullSupremumExactlyEqualToE7c:true};
 }
-module.exports={row,node,envelope,prove};
-if(require.main===module)console.log(JSON.stringify(prove(closed.paths())));
+
+function nonplanarity(ctrl) {
+  const initial=closed.phase(ctrl,0), final=closed.phase(ctrl,Math.PI/2);
+  // At the outer equator only odd displacements have nonzero position.
+  // For u=pi/6 the odd multiples of 3 give a literal zero cosine.
+  let sum=pt(0), rest=0;
+  for(let k=1;k<=final.cut;k+=2) {
+    const c=div(sub(pt(final.rows[0][2][0][k]),pt(initial.rows[0][2][0][k])),pt(128));
+    sum=add(sum,c);if(k%3!==0)rest=inc(rest,abs(c));
+  }
+  const z0=Math.max(sum[0],-sum[1]), dx=.0000800;
+  const determinant=dn(dn(1.38-dx)*dn(dn(dn(.8-dx)*z0)-up(up(1.70+dx)*rest)));
+  if(!(determinant>0))throw Error('three material directions fail spatial test');
+  return {z0Lower:z0,zPiOver6AbsoluteUpper:rest,tripleProductLower:determinant};
+}
+
+module.exports={row,node,envelope,prove,nonplanarity};
+if(require.main===module)console.log(JSON.stringify((c=>({...prove(c),nonplanarity:nonplanarity(c)}))(closed.paths())));
