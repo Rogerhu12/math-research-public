@@ -524,3 +524,5 @@
 - [A physical four-column trial on 321 positive subcells and its normalized low head](results/R305-321-physical-subcells-and-the-supported-low-head.md)：321真实正格四伴改动，原37全L raw<.705513、各mean<.540666；并原全部root/terminal/pilot及R303，归一96头偏差<.823148，逆<5.655。
 
 - [用原普通数论坐标筛接2548全无限真物理源](results/R306-infinite-adjacent-source-on-exactly-sieved-ordinary-directions.md)：原投影顺序下按真实二次无理率逐dyadic模4筛10560个候选；原7轴外另留0/64/256/631个普通轴后，2548全部∞本地、两次J及独立均值右费降至4.193/.267/.113/.079，保留完整有限反向反馈。
+
+- [真实高自然投影下的完整密度余项与低普通输入泄漏](results/R307-high-natural-projection-of-the-true-density-error-and-low-ordinary-inputs.md)：在真正高自然投影上把R293密度差压至3.2e−7；真角条带排清普通k≤945804对该高尾的泄漏。R306的631轴只需另收490个，128/256/490个新排序原普通轴后整2548∞费用低于.062537/.031670/.018912。
