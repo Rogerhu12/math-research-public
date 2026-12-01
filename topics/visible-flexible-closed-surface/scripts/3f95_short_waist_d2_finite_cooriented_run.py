@@ -32,9 +32,14 @@ def point(source,out,location,tag,bare):
         for k in range(1,100):
             t=knots[-1]*k/100
             if j==4 and Q(7,120)<t<Q(13,120):continue
-            p,v=M.piece(knots,rows,t)
+            i=next(i for i,(l,r) in enumerate(zip(knots,knots[1:])) if l<=t<=r)
+            l,r=knots[i:i+2];width=proof.rat(r-l);z=proof.rat((t-l)/(r-l))
+            H=G.hermite(l,r,rows[i],rows[i+1])
+            V0=[a*q/width for a,q in enumerate(H) if a]
+            A0=[a*q/width for a,q in enumerate(V0) if a]
+            p,v,a=(G.at(T,z) for T in (H,V0,A0))
             data=[[bank.eval(p,0)],[bank.eval(v,0)],[bank.eval(p,1)],
-                  [bank.eval(p,0)],[bank.eval(v,1)],[bank.eval(p,2)]]
+                  [bank.eval(a,0)],[bank.eval(v,1)],[bank.eval(p,2)]]
             _,V,U,*_=proof.graph_jets(data,proof.I(0),j,t,t)
             e,g,*_=proof.C.metric(target,j,t,t);e=proof.I(e.l,e.h);g=proof.I(g.l,g.h)
             a=proof.old.norm(V)/e-1;b=proof.old.dots(V,U)/(e*g).sqrt();d=proof.old.norm(U)/g-1
