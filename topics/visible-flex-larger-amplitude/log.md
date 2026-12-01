@@ -91,3 +91,9 @@ root全文复核修正后的R1232并核DLMF原实数Airy式。一次选择真实
 已证明真实内平端口与完整两指数加权逆、有限m donor、零模自由高度、锚定gate控制及独立Hamilton残差；真实标盘四个||II|| Hölder点排除含反射的全部全等。一个固定g的闭C²电影有δE>0与实际δmat≥4f|σ|；未证宏幅/归一reach。原156最新实测依原输入继续，R1236厚小支另稿待刊。
 
 本条公共Actions真实CLI pull于2026-12-01T01:25:10.203915+00:00至e0d09b6cb32f4a0b289e7a2875c41d6087d1e7b9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET166-A — Astra-larger-e4e2a2bf-20261126
+
+两个已结束owner仅共享与原wait4逐字相同的command/scope/PID/wrapper/起始字段；真实exit分别−9/0、全部独有launch信息和完整命令仍在原题wait4原件。root独立整件逆还原3610/3816B，reader五处精确逆diff复原2037B旧源，112旧alias的当前Git/三key全核未改；增量reader后净4953B。五完整原件及完整spec/独立逆证留控制树；未知2项不动。无科学执行、无参数削减、无科学原件外迁。
+
+本条公共Actions真实CLI pull于2026-12-01T01:38:33.862206+00:00至199cbea817dd134e714a517551449cf852b39dc2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
