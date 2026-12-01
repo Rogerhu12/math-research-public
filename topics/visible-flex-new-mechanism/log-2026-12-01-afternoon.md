@@ -280,3 +280,14 @@ Hardy在两个半区给∫u²/S≤2||u||||u′||，h0≤||A0||∞²+supB0；Youn
 新内扇六cube面每胞两三角，全部432正锥覆盖单位球，每锥同一个真实终端伙伴；source/partner都由同一proof.values整层给向外位置，不由sample点代证。1296仿射行将Box导系数与正/负步分拆为安全support下界；depth逐候选重新证，max(0,(depth−443/5000)/2)才增未标像。单独为支撑点加7个实际局部空间列，和原8最坏材点/全外部partners同在真实XYZ；非单独量测运行。
 
 恢复Cubic8官575672B/SHA11aa1de…、q4c991d…、1930715205113ns、原8/48/10及所有14/19/24/6层和138端输入；直接从同g、同τ.097、同physical clock接。真实最坏κ时间.6750247665241869及其余旧峰在新times，全部真实空间控制与有限材全时Bernstein浮读并存。深度步只作提议且最终全谱/曲率/球/真D与两O3材料幅再读；36访1800秒后全部状态/独占费官方保存，不授连续全族。
+
+
+## 2026-12-01 — 单高度移动共轭极的任意有限分子精确族在两实际中体均刚性
+
+<!-- reviewed-publication-key: r935-rigidity-of-a-single-height-dependent-conjugate-pole-pair-on-planar-latitudes -->
+
+根独立从null留数推导开始完整复核df8dd5全文；H88实际Z并非z，最终d67c2acc269a5bd8fcd324a9fe99920aeed291a3仅改为L33(z−α)/(1−αz)，导恒正，H91原Z=z。前次代理误报41位sha被422拒，重新create_blob实回执40位后根实际fetch并逐行diff，未猜改sha。
+
+完整证明：精确三metric在开实t区间给全实轴有理恒等，真实材弦被固定g内距界控，所有正次商仅全局平移；去除后Ez四极给r·r=0，Gpp二极给rp·rp=0及r·rp=0，在C³的null Witt维1迫rp∥r，角解析跨孤立零保每纬同null线。实t的复分式圆参数化使每纬是真刚转/常留数平移，三非共线真标建立跨退化的C¹ proper R(z,t)，无需随z选null轴。
+
+F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωxγy−ωyγx)²=Z′²，连通与非共线迫ωxy=0，时间连续取vz=Z′，遂Rz=0且Y=R(t)X+b(t)，两极连续延拓。该结论只排所列单h精确表示；独立有限测量和原真实末态/费用全部保，无定量1e−6隙，也不排H89另一多轴有限谐或后继两个横截材level真分母。

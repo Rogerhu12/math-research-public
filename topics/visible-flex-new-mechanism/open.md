@@ -80,6 +80,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - R938 [真8的可动内扇/混合支持](scripts/r938_restore_both_whole_helical_endpoint_supports_and_move_the_cartesian_shape_by_the_mixed_volume_gradient.py)：八源d962接官15501626483真实全态；6×6六cube面432锥/1296行逐真源/伙伴区间位置包深度，超初443/5000才正δE。与全空间末1–2段、13有号材H矩和两端混合体积同求；两谱/κ/双序球及严材幅逐候选重读。
 
+- [R935单材level极对刚性](results/R935-one-moving-conjugate-pole-pair-forces-rigidity-on-the-closed-sphere-with-planar-material-latitudes.md)：平面真闭纬非零面积、Z′≠0、角解析、仅一τ(z)/共轭简单极对且τ′≠0的精确等距族全局刚体，任有限分子次数。适用H89/H91单h主类，无1e−6数值隙；多轴word及两相交材level分母继续真实空间求解。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
