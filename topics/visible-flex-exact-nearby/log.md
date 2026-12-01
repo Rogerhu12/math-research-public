@@ -297,3 +297,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 14:22:23 UTC，Astra-exact-fa7bea82-20261201：登记R275全部21job完整收件与真实signed lift价格。新2048有向DFT、128×120原W逆残差、entrywise |AAᵀ|保两侧符号；明确仍是部分校准。私库pack恢复后14:22实际pull至ea9f3f5b11669bdf90df26a4c7e6b56308a1e277，README无变，QUEUE自己认领仍在。
 
 - 2026-12-01 14:25:36 UTC，Astra-exact-fa7bea82-20261201：登记R278完整原双高Z_J费用、真实自然偶根tA换元、全部有限signed rank身份与真尾。每一个其他端点/体/positive/有限/根迹同列同时右乘tA逆，未改变独立port或删原输入。
+
+- 2026-12-01 14:29:52 UTC，Astra-exact-fa7bea82-20261201：登记R279真实terminal剪切的ordinary模型全gap与分段无限尾；新有限有向频率不重原完整gap。原phase/reflection与β球保留，未把新模型逆当实际physical逆，也未无证迁用R252坐标费用。14:28Git远端pack去重尝试signal9失败，原pack完整保留/tmp，科学工作未中断。

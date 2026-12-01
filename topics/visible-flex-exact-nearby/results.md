@@ -466,3 +466,5 @@
 - [R275：21个完整物理网格任务的有符号校准](results/R275-signed-calibration-of-twenty-one-complete-physical-grid-jobs.md)：全125952负列格及15101正列格通过原128行signed L费用raw<.178660、each mean<.137245；已收支持累计normalized<.408944、校准high<.528465/mean<.531340，仍非全部网格。
 
 - [R278：完整双高腰项与真有符号有限输入修正](results/R278-complete-double-high-waist-term-and-signed-finite-input-correction.md)：原第三腰项<1.27515e−7；真实偶根换元tA后第一项<.168238722、第二项自然≥2^20尾<.000019903，全部有限signed rank及每条反向反馈保留。
+
+- [R279：真实terminal有符号剪切的全Cayley gap](results/R279-complete-Cayley-gap-with-the-true-signed-terminal-shear.md)：ordinary反射模型精确|qΓ|=√(1+t²)|sin x+γcos x|；全j≥97 gΓ<1.275676、gΓ/n<.000593962、gΓ³/n<.000539119。真实特征角/密度中的差另付。
