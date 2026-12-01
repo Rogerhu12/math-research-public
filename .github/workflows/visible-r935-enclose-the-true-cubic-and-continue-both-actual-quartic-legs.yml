@@ -1,0 +1,72 @@
+name: R935 the continuous cubic obstruction and both finite spatial continuations
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-enclose-the-true-cubic-and-continue-both-actual-quartic-legs.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-enclose-the-true-cubic-and-continue-both-actual-quartic-legs.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [physical, certificate]
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-enclose-the-true-cubic-and-continue-both-actual-quartic-legs.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install locked scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Restore the actual parent polynomial fields for this job
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ matrix.mode }}
+        run: |
+          cfg="$PROJECT/computations/run-r935-enclose-the-true-cubic-and-continue-both-actual-quartic-legs.json"
+          sides=(parent)
+          if [[ "$MODE" = certificate ]]; then sides+=(root); fi
+          for side in "${sides[@]}"; do
+            artifact=$(jq -r --arg side "$side" '.[$side + "_artifact"]' "$cfg")
+            sum=$(jq -r --arg side "$side" '.[$side + "_sha256"]' "$cfg")
+            curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "$side.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
+            echo "$sum  $side.zip" | sha256sum --check
+            mkdir -p "$side"
+            unzip -p "$side.zip" summary.json > "$side/summary.json"
+            test -s "$side/summary.json"
+          done
+      - name: Run the independent fixed binary path or the directed continuum cubic calculation
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          python "$PROJECT/scripts/r935_enclose_the_continuum_cubic_or_continue_both_full_spatial_legs.py" --config "$PROJECT/computations/run-r935-enclose-the-true-cubic-and-continue-both-actual-quartic-legs.json" --parent parent --root root --mode "$MODE" --output "cubic-$MODE"
+          sha256sum "cubic-$MODE/summary.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Persist the exact source arrays, charges and independent outcome
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cubic-${{ matrix.mode }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: cubic-${{ matrix.mode }}/
+          retention-days: 7
+          if-no-files-found: warn

@@ -11,9 +11,7 @@
 
 每次实际部分克隆/pull的全部重试轮检查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push，非快进循环pull --rebase/push，不force；API仅暂存，Actions publisher保真实CLI receipt。私库同轮实际pull，QUEUE保持本会话进行中。
 
-04:49:42实际pull0985f5d9134c628e085a1f50d5219e66463203c3发现根99c5ad8→7995ed4，唯一新增§17差异已读：环境失效/限流/拒写时退避并继续推导或可用渠道提交，恢复补交，真完成才收尾。题54ea未变。本地执行自11-30中断，公开Actions/文本渠道持续；本轮未推，更新已读hash后续推。
-
-私根同义§16在04:53:28实际pulldefe5ea1bb3dfc655289b30277d0965995f8fb29只读差异后执行。
+根新增§17于12-01 04:49:42实际pull0985f5d9134c628e085a1f50d5219e66463203c3、私根同义§16于04:53:28实际pulldefe5ea1bb3dfc655289b30277d0965995f8fb29只读差异后执行：环境/限流/拒写时退避并继续数学或可用渠道提交，恢复补交，真完成才停。11-30起本地执行失效，公开Actions/文本持续；两次当轮停推及恢复详见早日志。
 
 根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算实记费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-dawn.md)、open/notes/results保原未解，不重做。
 
@@ -25,7 +23,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 ## R935：新的完整固定度量输入
 
-f2ee及旧八丘全部q/费用/未解沿open登记保留；[7df5外带](results/R935-the-rigid-exterior-of-the-eight-cap-stadium-along-analytic-isometric-paths.md)仅解析/有限仿射类已排，任意无限维C²时间路径和1e−6缺口未排。[H53/H54鞍面](results/R935-twenty-five-finite-saddle-corrections-after-the-fifteen-step-spin.md)原15+新25与[H55自由初速38](results/R935-eight-material-loads-chosen-from-the-initial-saddle-velocity-spectrum.md)是同cd1b不同支，材门过而完整g/reach失败；所有q/费/像条件在各note，不重跑。
+旧f2ee/八丘/鞍面各完整q、费用和未解范围沿[原基线](open-baselines-and-retained-obstructions-before-the-threefold-input-20261201.md)及各note保留。旧解析/有限仿射外带排除不涵盖一般C²时间路径；两个同cd1b鞍面分支只过材门，完整g/reach失败，不重跑。
 
 [H56四次初材](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) b#=0x1.9e85e8d73ff6ap-3、g a295233b…，全初D2/reach≥.201；与真b*分列。53/59步后[H57各真12](computations/r935-two-full-time-polynomial-continuations-of-the-measured-quartic-actual-20261201.md)都未过g/reach/宏幅；二阶有限拟合残差约1.14不构成精确cubic障碍。原完整q/两支费用沿note保存，后续H60接各自真父。
 
@@ -37,6 +35,8 @@ f2ee及旧八丘全部q/费用/未解沿open登记保留；[7df5外带](results/
 
 H62六件26048272独立原生m3：b3/g自己三层校准后冻结，无旧q/费；全极0/6真W2、六档初reach和整个居中三阶体矩首导，双腿全XYZ共同惩罚g/κ/两球/幅，末全D/两手严格另证。新实际返回待续。
 
+H61八件7c91ed78两个独立job：H59真根+A0/H60真W0以全域Wronskian误差、m4带符谱逆和完整cubic有向积分判三阶；原a295两真+5/−13父直接加2/6频真极场/九XYZ列再续，原/保端/直接三阶同网竞争。连续判别不挡数值修形，两者未借资格。
+
 ## R940B：两个原支分别续算
 
 [B1稳定实返](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) run46573662390/档15453543988/新2870738357140ns，次支7试1接受；首支原7/0及2886603261346ns全保不重跑。独81504标全时浮η.0461353/κτ.9810449，最大球5.49e−15在同一焊口双图；真有限材下.273987长度、仅.026737×sampleD，宏幅不足。次支五件352680a9接真父作大材料旋动/全世界缩弦，全部原态/能量及首导见note。
@@ -44,9 +44,9 @@ H62六件26048272独立原生m3：b3/g自己三层校准后冻结，无旧q/费�
 
 B0九图45d630ef/run46575635667接原首支完整父，固定g，全XYZ有限宽双号波/六物理时共步、自由初速和全能尺度；12轮真实球/曲率凸支持后独网复测。波后总能不称常量、有限初D非全上。大材料旋动及世界缩弦接各自真父，所有整族门仍开。
 
-## R940C：固定显式g与真实强场返回
+## R940C：固定显式g与全XYZ后继
 
-[C24强场实际完成](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md) run46558820235/档15451807773/新7768277591982ns；4原剩余选择全完、0接受，原24保。旧5515891248508ns/六网12FD及中断未存尾费未知仍沿原note。200角独η.123711758/κτ1.091573517/负号肩球+ .000270918；材下.5157088是长度，仅.0525222×采样D，幅不足。十图e999d723接两端Hermite/全reference/全XYZ/整体可逆剪切，始形改变时D同体重算。每一实空间候选及原母共读m=0,±1,±2,±3完整材料旋标，所有图含标盘真shift/target，同一m贯穿七网；纯图另计且δE独立false。材料全径<14.2与C有限Isom/定性像差见open；4.261充分门需初全h≤(1+1e−6)g且扣真实位置误差。全族全部门仍开。
+[C24真实末态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md) run46558820235/档15451807773/7768277591982ns，4余项0接受，原24全保；旧partial费/六网12FD/未知尾费沿note。独η.123711758/κτ1.091573517/负号球亏.000270918，材下.515709长度仅.052522×sampleD。十图e999d723真两端Hermite/全XYZ/全球可逆剪切，每实形全材料m=0,±1,±2,±3同标同g；初形变动重读真D，纯改标δE不继承。材料全径14.2与4.261充分门的原完整h及误差前提沿open，全族门仍开。
 
 ## R938强初g：真36、自由见证与整端约束
 

@@ -1,0 +1,128 @@
+{
+  "identity": "R935-H61-the-cubic-resonance-at-the-unique-continuum-root-and-the-two-binary-spatial-continuations",
+  "parent_run": 46580547962,
+  "grids": [
+    [
+      15,
+      33,
+      0.281
+    ],
+    [
+      19,
+      39,
+      0.562
+    ],
+    [
+      32,
+      73,
+      0.331
+    ]
+  ],
+  "train_loads": [
+    0,
+    0.26,
+    0.57,
+    0.82,
+    1
+  ],
+  "held_loads": [
+    0,
+    0.076,
+    0.177,
+    0.309,
+    0.416,
+    0.519,
+    0.626,
+    0.739,
+    0.863,
+    0.938,
+    1
+  ],
+  "cuts": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "goal_fraction": 0.3,
+  "macro_margin": 0.002,
+  "steps": [
+    1,
+    0.62,
+    0.34,
+    0.17,
+    0.082,
+    0.037
+  ],
+  "active": 18,
+  "peak_weight": 0.68,
+  "curvature_weight": 5,
+  "ball_weight": 6,
+  "ball_margin": 0.00009,
+  "knee": 0.95,
+  "amplitude_weight": 10,
+  "ridge": 0.013,
+  "trust": 0.21,
+  "rounds": 19,
+  "diameter_cells": [
+    20,
+    48
+  ],
+  "seconds": 2550,
+  "reserve": 110,
+  "parent_artifact": 15455330583,
+  "parent_sha256": "d22088d14488b214a6c8419134470fd5cc1292236c3351fe5ab1084e76bd389c",
+  "root_run": 46580293290,
+  "root_artifact": 15454436986,
+  "root_sha256": "4786a6b166bd3a5c1910b36d1d91fa55e561a6be0e0a2f3cccbf67ad378336af",
+  "metric": "a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1",
+  "certificate": {
+    "initial_bins": 12,
+    "refinement_depths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "cubic": [
+    27,
+    226,
+    315,
+    68
+  ],
+  "scales": [
+    0.58,
+    0.78,
+    0.92,
+    1,
+    1.07
+  ],
+  "iterations": 16,
+  "levels": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      8
+    ]
+  ]
+}
