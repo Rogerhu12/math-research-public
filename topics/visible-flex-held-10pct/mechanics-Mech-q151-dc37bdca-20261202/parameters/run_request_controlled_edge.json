@@ -1,11 +1,11 @@
 {
-  "size": "H150",
-  "run": 46743470285,
-  "artifact": 15541145852,
-  "sha256": "d6ab1c89c10a7ff746e514639a871944295d8bee9b55d703d9a3d8a6866a4ae1",
-  "state": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
-  "state_sha256": "b7f1884ca177018575570ee08f43e6164cb83da9189ebe0a1248516c7f90c8ff",
-  "path": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json",
-  "peak": "held_K96_G4.json",
-  "scope": "At fixed 90-degree full-amplitude sensors, admit twelve then twenty-four one-sided C1 edge elements jointly with all previous K96 modes."
+  "size": "D150",
+  "run": 46743470377,
+  "artifact": 15544035672,
+  "sha256": "2d2c072df4b193e79564c964f0e9110fc2b7cf92591978da831b67149f50eaff",
+  "state": "D150-normalized-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+  "state_sha256": "45dab548430e530e3a378690c37717b021a3c09cf312cfe74b852021f32fcc3a",
+  "path": "D150-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json",
+  "peak": "D150-K96-G4.json",
+  "scope": "The verified stationary 90-degree D150 state meets its K80/96 energy and face criteria. Open the one-sided clamp curvature through 12 and 24 local elements in the D150 material model."
 }
