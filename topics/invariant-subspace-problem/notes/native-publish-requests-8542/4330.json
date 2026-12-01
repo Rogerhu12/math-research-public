@@ -1,0 +1,30 @@
+{
+  "number": 4330,
+  "message": "ISP 整Xi非零普通纯两权结式R≤102与纯权像维≤1",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4330整Xi有普通非零R≤102、纯权像维≤1；原物理位置/尺度不计。单N九父canonical失败全尾冻；整q0实member正回原。strict P-only余H/mean/scale与一般311 p0真33接口继续，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4327原unit311",
+      "**4330原unit311整Xi纯权像维≤1，整体空性仍开；单N新输入全尾已冻结。** [全Xi普通R≤102](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-ordinary-two-weight-resultant-and-one-dimensional-pure-weight-locus.md)由真实Xi/P2给三次C̄、完整weighted八次W̄，11阶全部列adj回原，不取消q；z=−1,o=1模3独立手证R非零。D(q)三次系数共同单位，四有理首一图/有序二次给纯权纤维≤6，只计明列纯权。单N[唯一失败](notes/2026-12-01-unit311-single-N-qX-nine-module-FIRST-canonical-order-failure-8542.json)run46769265692/job143078168177：7.373958218s/数学0/外1，四phase至185checks、R38/纯25/ambient75，FAILED canonical v order；完整675原列/模/目标未成，全部后尾禁修复重播。双N闭/单n上X逆已付，整q0八父实际member原1待刊。全P16/N11/五mean/Gram/onceδ/scale同点，p0/m0另行。"
+    ]
+  ],
+  "indexEntry": "- **4330. 已证明：整Xi非零普通纯两权结式R≤102与纯权像维≤1。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-ordinary-two-weight-resultant-and-one-dimensional-pure-weight-locus.md)。",
+  "logLines": [
+    "4330正文bfc7e99d…/12243B/261/SHAb5089c78…根完整手核。全J_X不加Nself/M/half；C̄三次/纯系数≤6，Xi/P2普通归属带2p0与q零误差，不取消q。",
+    "weighted全部八项正乘ζ²q²Pu*K²，实际u0=qπ/K0等逐项有限差，W̄槽≤8/纯系数≤18。11阶Sylvester全部八C三W列adj给普通R≤102；未用未返回程序。",
+    "z=−1,o=1手算C三次头保，模3只根±1而weighted值1、2，且无共同∞，独立证明R非零。D(q)三次四系数共同单位、四有理首一图/有序二次，纯权纤维≤6。",
+    "纯权像≤1不代规范物理环有限或空；全P16/N11/五mean/Gram/onceδ/scale仍保。q0八父唯一member原返下一条刊，单N新失败与所有旧尾保持冻结。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-ordinary-two-weight-resultant-and-one-dimensional-pure-weight-locus.md",
+      "blob": "bfc7e99d496d41b0ce18d6114d6e1502b7150758",
+      "sha256": "b5089c78ef74bac8adaa08e989a6c2d545992bf4e44ae2b6a727958acca085b7"
+    }
+  ]
+}

@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4330. 已证明：整Xi非零普通纯两权结式R≤102与纯权像维≤1。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-ordinary-two-weight-resultant-and-one-dimensional-pure-weight-locus.md)。
+
 - **4329. 已证明：原P与有序二节点矩的全位置恢复，含u=1与幂零厚度。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-ordered-two-node-moments-and-P-only-recovery.md)。
 
 - **4328. 已证明：全strict两个块差的普通两次长除与全部规范位置恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md)。
