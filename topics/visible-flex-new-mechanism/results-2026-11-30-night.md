@@ -350,3 +350,5 @@
 - [重叠材料姿的度量恒等式与完整空间修正](results/R940B-overlapping-material-charts-finite-rigid-poses-and-the-complete-spatial-correction.md)：两姿闭纬压缩；四非共面权的单点二jet、多点升阶、整球C²逼近及精确保终弦，非存在结论。
 
 - [兼容曲线上的五阶八次选择式](results/R935-the-eighth-degree-selection-equation-on-the-elliptic-cubic-curve.md)：固定线性等变逆给两相P4±Q2^(3/2)B1；一新静态g的实际三轨续形，未声称真五阶或宏观解。
+
+- [八个正则逆与精确椭圆的四阶全局弯曲](results/R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md)：原八有理中心包加凸性排核；同g双相全极光滑、全Gram O(t⁵)、短程厚与真中心矩像差，宏幅仍未证。
