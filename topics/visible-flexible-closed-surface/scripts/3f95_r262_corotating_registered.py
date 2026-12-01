@@ -1,4 +1,5 @@
 """Run the registered full-field solver in a physical co-rotating correction basis."""
+import argparse
 import importlib.util
 from pathlib import Path
 import sys
@@ -17,9 +18,12 @@ def main():
     adapter=load('3f95_r262_corotating_spacetime')
     checks=load('3f95_r262_corotating_spacetime_fixture')
     require_fixture='--physical-fixture' in sys.argv
-    grouped='--grouped-normal' in sys.argv
-    if grouped:
-        sys.argv.remove('--grouped-normal')
+    parser=argparse.ArgumentParser(add_help=False,allow_abbrev=False)
+    parser.add_argument('--basis-rotation-rate',type=float,choices=(1.,1.5))
+    parser.add_argument('--grouped-normal',action='store_true')
+    options,rest=parser.parse_known_args()
+    sys.argv=[sys.argv[0],*rest]
+    grouped=options.grouped_normal
     original=driver.module
     runtime={}
     def module(name):
@@ -32,6 +36,8 @@ def main():
             C,N=runtime['contacts'],runtime['normal']
             world_class=N.CompleteNormal
             adapter.install(C,N,value)
+            if options.basis_rotation_rate is not None:
+                load('3f95_r262_corotating_rate').install(C,value,options.basis_rotation_rate)
             if grouped:
                 load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture)
             if require_fixture:
