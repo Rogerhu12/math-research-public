@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-mixed-inert-exact-arbitrary-usual-height-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-same-mixed-field-nonorthogonal-whole-norm-images-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原A_J障碍的mixed域精确p高度](results/R1082-the-old-usual-negative-norm-obstruction-has-exact-arbitrarily-high-divisibility-on-mixed-inert-fields.md)：任a及1≤j≤a，两不同二槽读数的p^a惯性标上所有双满D使resδ∈p^j Sha\p^(j+1)Sha；true dual有恰p^(j+1)阶非正交norm源，所有≤p^j源正交。由整群Sel lift及两处实际点领先数证明，不把辅助高可除性当主完成。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[同一mixed D的两侧whole norm非正交](results/R1082-nonorthogonal-whole-usual-norm-images-on-both-sides-of-the-same-mixed-extension.md)：j<a时旧δJZ本身也是真Sha norm，兼有292的对偶非正交源；paired旧dual若res进Div，其compact范数actual bT的局部正首项将撞负U1，故不可能。两类在D均survive modulo Div，无cap/norm矛盾。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
