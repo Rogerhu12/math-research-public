@@ -51,3 +51,5 @@
 - [正交真平盘的完整厚闭族与双极障碍](results/R935-a-thick-rounded-sphere-with-perpendicular-planar-material-disks.md)：全reach/大材料幅/正像差已证；新同g未成，零种η>.6，首轮35大空间实体继续。
 
 - [正纬钟与真实26新增空间更新](results/R935-an-angular-registration-and-twenty-six-spatial-changes-on-the-retained-rounded-profile.md)：同f2ee独立至36，仍有真实纬长亏和曲率/球缺口，不与斜中段46合步。
+
+- [两条真实B11路径的全材料全时间上界](notes/2026-12-01-r940b-global-material-upper-bounds-for-two-returned-motions.md)：首支严格幅不足，第二支上界未定；两真父接完整两材料坐标旋场和单一闭位置。
