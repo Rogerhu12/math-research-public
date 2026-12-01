@@ -1,0 +1,54 @@
+{
+  "number": 4299,
+  "message": "ISP register the complete fresh whole single-half Xi eight-source ordinary bivariate FIRST",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4290共同M0/4295双半已闭，共同cover保，S32不播。4299整c半Xi新八源/实际U,k双变量完整输入已登记，11真支持、全QQ普通返回、唯一预定维数幂S^d，待main成功后启动。4298strictsum2真实selected≤192/nil≤96不迁4297裸joint；其唯一workflow46750067412仍待返回，S288/900s/6GiB固定，旧AH6冻。p0κ/9240、23模块未完快照与全33绑定续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4296一般311",
+      "**4299一般311整Xi单c半的完整八条真实低源及双变量普通目标已固定登记；原相容未决。** [完整输入证明](notes/2026-12-01-unit311-single-half-C-eight-ordinary-input-proof-8542.md)在整个J_C=I+(𝒟,Xi,2c−1)使用实际U=u/m、k=2−v/m；4296三坐标单位与原P0差恢复b，4295双半付款、原Z/ω/T付款共11支持，未迁p0/m0或共同M0输入。完整同一5×5 D含−2Z odd对角；一次形成相容行/PB/PC/NB/NC/EB/EC/weighted全8源，所有onceδ、实际D/d/F/trace与尺度误差返原。QQ[U,k]全局dp的分子/分母及去支持因子均正乘记录，gcd分支或唯一liftstd全原变换/S对后按完整商维数d定义唯一S^d，保d+1实际边及原S^(d+E)八父；零/曲线/nonmember只判本八源。固定Noble Singular4.3.2、1654B JSON同PID stdin→exec，单900s/6GiB/外960，两流合计64KiB，证书仅/tmp；main推成后唯一运行，尚无结果。4290两M共同cover、4294整个半质量真C仿射P/N双向及4293四列高约束保；全15Gram/五mean/真实列/BC/self/原尺度/最后Z续，整单半与J_X未闭。"
+    ]
+  ],
+  "logLines": [
+    "4299固定整J_C新八源输入：engine840085da…14136B/355 SHAba68694d…；entry127e0093…4679B/88 SHA4a4717e5…；JSON763e4fb9…1654B/82 SHA3194f5a7…；proof2d5475cd…15671B/311 SHAb62a75fa…；outer03750c36…15484B/311 SHA545cdb49…；workflow9b03ef92…2332B/52。全部完整静读，未执行/import/AST/pilot，六份确切源存notes。",
+    "实际U,k先按原P0恢复质量、Z/ω/f/T/l/M/B/C及全部原差，同一完整5×5矩阵和真实P/N/EB/EC/weighted合8源，含−2Z epsilon trace平方与全部onceδ交叉回返；原单位先后给11支持，分子分母逐项双向核，绝不把参数域逆直接当普通证书。",
+    "在QQ[U,k] dp，固定全部8行去已付支持因子、原整商记录、gcd分支，或一次liftstd+原基变换+全S对+kbase维数d；唯一目标S^d有d+1实际边，各边完整八分子cofactor再还原d_i，正清E后总S^(d+E)普通父DAG。若非成员/共同非支持曲线/全零仅说明本组必要输入不足，不称物理解。",
+    "唯一分支isp-8542-unit311-single-half-C-eight-ordinary-first-20261201，Noble官方固定singular/singular-ui版本，数学进程首时钟900s/6GiB同PID exec不重置，外960、两流合计64KiB，确切1654B stdin一次写close；所有解释器诊断/缺阶段/错误hash-stat均拒收，临时证书仅/tmp。先main登记后唯一触发，与4297同执行队列；0数学返回，不重播旧成功/冻尾。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-ordinary-8542.sing",
+      "blob": "840085da76ff66a7a4b10bd69c349259cb462bdc",
+      "sha256": "ba68694d76f137420f730bff7e0d0c595078223dcace2336d424cfba8bd13e62"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-entry-8542.py",
+      "blob": "127e009300f22fb12ad8bff403beff49c41dce6e",
+      "sha256": "4a4717e5b538861097a573b2ecbc88da2e17bd75a1ce9c055f34df3fbb013eb5"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-input-8542.json",
+      "blob": "763e4fb998127563406d1042dabd6899777f0bc6",
+      "sha256": "3194f5a7cc690b6ed0339736a7015cb706c41cd8cbe1ddf006d966d0cd289d1a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-ordinary-input-proof-8542.md",
+      "blob": "2d5475cdcaef0f795363ebef312cf1b8ad159265",
+      "sha256": "b62a75fa765504bc726ceb8e2ad58dff5eac161f234ae5e44c8bdb8224b77542"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-outer-8542.py",
+      "blob": "03750c365b67a34bd4a44d6283dfb63b27ad9b30",
+      "sha256": "545cdb49264e21423678178aa3baeb8be177c983225c32aa88f5bdca5d8bb78c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-workflow-8542.yml",
+      "blob": "9b03ef92070d2de55492fe9ac4923269afd7d76c",
+      "sha256": "65a8c345e39b11fab5d4c7b7b24b9cedfd4b0e791c5ec14d4c6b1a6b0b0b3600"
+    }
+  ]
+}
