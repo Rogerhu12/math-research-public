@@ -1,5 +1,7 @@
 # 结论索引
 
+- **全部圆分素位的原深度预算与真三挠截面读数**：[R1720](results/R1720-original-all-cyclotomic-places-and-marked-three-torsion-congruence-budget.md)将同一个A_p^s在K_s全部p位的真实首U份额逐位扣出：Σ_(a≡1 mod3)(1−a/s)=φ(s)/4+∏_(ℓ|s,ℓ≠3)(1−χ₋₃(ℓ))/6。全部S_a保高p进位，原t=vη=vS_p≤ΣvS_a≤(1/8+o(1))p；至少1/4−o(1)的真实素位深≤1，但不指定原a1。原Q=(0,±1)与j=√−3的两Vélu式另给A_a=−⅓Σ_Cχ_a(C)x_C(φ_CQ)=−Σ_(T≠0)χ_a(T)/x(T)²，全p+1核且不除p−1。仍缺原周期随p的强制下界或指定whole深轴非零。
+
 - **双包可除迫原分母多重标量位，单反向包的扩大饱和窗**：[R1719](results/R1719-original-two-packet-divisibility-and-many-double-scalar-denominator-primes.md)若两个原四维切线格均不p饱和，真共同次数≤64域上固定负位三维盒给μ(N₋)≪r²p^(-1/3)。除O(1+r²/p²)外正位均为两个CM的指定标量、m_i偶且L分裂；真六列还原核各承μ≪r²p^(-4/3)，故原Z须有≫p^(4/3)个不同此类素数，每个≥p⁴/16。单反向包不饱和已由ERS奇重位和G约化阶r迫r²≫p³log r，故r≳p^(3/2)√log p；这推进实际饱和窗，但任意大r仍留。全三标记同步亦排除1704条件例中的跨号位。
 
 - **完整周期理想的两个Smith长度与逐阶真实CM端点**：[R1718](results/R1718-original-period-Smith-lengths-and-exact-whole-CM-socles.md)对任意t=vη=vS_p，以原Iχ=(X₀,Y₀)和C=Iχ/zIχ付(M_sat/p^s)[z]=Hom_W(C,W/p^s)，纯两端的真像恰λ(Y₀)g−λ(X₀)w。C的两Smith长a₁≥a₂满足a₁+a₂=t_A、a₂≤l−t_in；模p可无补升至p^s的维数为#{a_i≥s}。故a₂≥2才可直接用两纯端作1699的整首位，a₂=1须保pP补项；l1<t且a₂>0迫全活跃及(a₁,a₂)=(t−1,1)。在实际P3及固定例外外，任意活跃端的Abel非零共同根≤n−1，两端可用时≤n−2，仍未排原指定根。

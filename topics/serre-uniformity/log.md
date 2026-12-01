@@ -146,3 +146,11 @@
 - 冻结来源00c74283fe6fc7a31edbcea16409020ba43e951a；global §§1/3及全盒量词、O1 §§2/4全文独审PASS；root全文终核，并回读R1396 §4固定点分母估计与R1553 §3已有双CM整数迹。真选定位权≥1/64、三个/六个全局独立方向、唯一除点Galois公式、先求全盒异点对再交换求和、各实际核组同一短差全部核清。
 - root将固定2/3及无穷下界统一入常数，不借一般潜在好位的非负措辞；补明p⁴/16比较机制复用1553。新增单反向包(7)由O2再次独核PASS，奇重位确来自原ERS、i₀≥r/2来自原G准确阶r；不把1709不同曲线上的本原点混入。R1704附录标明原跨号条件例为空。
 - H前态逐字归档handoff-archive-2026-12-01-before-double-packet-mass.md；R1718已单推933cb758237d905917856225f6d20e5d3a559173。最近真实pull08:30:29，两README空差异；下一次≤09:30:29计划09:10。global转原O6及全部非CM覆盖；O1/O2分别续指定whole与无界r，O0–O6全OPEN。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1720 全圆分素位预算与原三挠水平值
+
+- [R1720](results/R1720-original-all-cyclotomic-places-and-marked-three-torsion-congruence-budget.md)将同一个A_p^s在K_s全部p位的真实首U份额逐位扣出：Σ_(a≡1 mod3)(1−a/s)=φ(s)/4+∏_(ℓ|s,ℓ≠3)(1−χ₋₃(ℓ))/6。全部S_a保高p进位，原t=vη=vS_p≤ΣvS_a≤(1/8+o(1))p；至少1/4−o(1)的真实素位深≤1，但不指定原a1。原Q=(0,±1)与j=√−3的两Vélu式另给A_a=−⅓Σ_Cχ_a(C)x_C(φ_CQ)=−Σ_(T≠0)χ_a(T)/x(T)²，全p+1核且不除p−1。仍缺原周期随p的强制下界或指定whole深轴非零。
+- 冻结a89a801de1fae3bb51aca8dbcf0ea0badc4b7778；global全文独审PASS，root全文终核。K_s每p位唯一取a≡1 mod3的固定CM嵌入；拓到p挠后的重标只乘s次单位根，A₁^s的该共轭确为A_a^s。两倍剩余次数、未歧整深度、全首U质量及Möbius和逐式核清，未用另一素位替换原whole。
+- 同一个Q及j=√−3的微分归一使短式x(jT)=−(x+4/x²)/3；C与jC求和后系数−1/3，无缺p−1，目标各真三挠值非零仍不排加权和的p整除。只改原t上界及同一值的标记读数，未给l的正线性下界。
+- H前态逐字存handoff-archive-2026-12-01-before-all-cyclotomic-places.md，旧全部公式/零支沿归档链保留。R1719已单推c6ce9144ccc19d30e1904d91e00d63778910ef13。最近真实pull08:30:29，两README空差异；下一次≤09:30:29计划09:10。O1实际whole、O2大r、global全部非CM门继续，O0–O6全OPEN。无数学程序。
