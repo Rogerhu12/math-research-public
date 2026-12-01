@@ -223,3 +223,5 @@
 已证明：一次真实第五块选择保原三完整横轨及四support局部脸，使三元Q/T1/T2为(2,3,3)regular；每实际cyclic conductor深仅2或3、whole faithful Sha被p杀。 [完整证明](results/R1084-three-neutral-directions-with-a-regular-quadratic-and-two-regular-cubics.md)。
 
 已证明：三元W真free rank18且m⁶=0；全marked整coker tors=k³⁴，actual cor/res在共同Koszul框为(a,b,pc)/(pa,pb,c)。whole usual负Sha(M)另有p⁴界，两群未混。 [完整证明](results/R1084-integral-transverse-torsion-for-the-three-neutral-directions-and-change-of-plane.md)。
+
+已证明：真实B′=Res_Cu B新标strict usual群k³⁶，旧B全部restriction核和该strict norm像同为A e0长5；P_N两线同时cap且p阶norm，res Γx/Γy为真p阶辛平面。 [完整证明](results/R1084-true-five-dimensional-norm-and-capitulation-on-the-two-direction-abelian-variety.md)。
