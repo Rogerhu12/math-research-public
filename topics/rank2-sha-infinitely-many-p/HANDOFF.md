@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-study-primary-finite-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-whole-sha-length-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-specified-split-study-primary-finite](results/R1082-the-faithful-short-split-circle-factor-has-finite-usual-tate-shafarevich-group-at-the-study-prime.md)：指定原短split L的忠实A_L在同一研究p有whole usual Sha[p∞]有限，含超奇异；CH抽象7.3、完整原character点及所有研究位unramified norm真实Kummer已逐项付。原E的Sha另待。 正文c45ec601502cbf492d5fcc4dfad1bb637572eec2；执行端不可用期间依根8/17以Contents小文本发表。
+[original-specified-split-whole-sha-length](results/R1082-the-complete-short-split-circle-heegner-point-bounds-the-length-of-its-faithful-usual-tate-shafarevich-group.md)：指定短split L的原完整Y=z^wT_L给whole Sha(A_L/K)[p∞]=M²、len_O M≤w+1≤e，故p灭；真实raw κ₁深w+1，双惰逐label Frobenius零等价及Howard有限层stub已核。原E usual另待。 正文696663a3b7c971531e81b00e110515037e0f5028；执行端不可用期间依根8/17以Contents小文本发表。
