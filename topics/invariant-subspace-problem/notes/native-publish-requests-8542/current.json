@@ -1,32 +1,36 @@
 {
-  "number": 4223,
-  "message": "isp: preserve the whole critical double layer and derive an ordinary nonzero position source (4223)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-critical-double-layer-4223-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-critical-double-layer-4223-8542.md",
+  "number": 4224,
+  "message": "isp: prove m and p units on the whole zero-cross-square layer and retain its full high-source thickness (4224)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-whole-Dzero-two-head-4224-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-whole-Dzero-two-head-4224-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4221 m0 C66=φ62φ2²原必要式，每固定QQ r仅m0付R−r，R=-1整面闭，4220尾冻。4222 p0真N5/同K R6/S9及两θ/两A给非零纯权Hwt；4218唯一YC、全七/高PN/mean/尺度同点保，4215尾冻。4223 strictsum2整Δρ0保Djet²/T30²，三同点K查询/七步正乘伪除/四阶adj给非零保留基必要式；接4219 Djet开图，未付头/全部35行仍保。各一般图仍开。"
+      "- 外均值5：4224 311整𝒟0保δx²nil，原m/p单位、真P2两头(A,B)普通1、全PN十六偶奇及HiHj厚度，两图高源续。4221 m0 C66必要式/每固定QQ R面闭，4220尾冻。4222 p0 N5同K R6/S9给非零Hwt，4218唯一YC及全七/余PN保，4215尾冻。4223 strictsum2整Δρ0三同点K/正乘伪除adj给非零位置必要式，Djet²/T30²及4219全35行保。各一般图未空。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4220仅φ3/16全330/八源base返；φ62只全输入，φ2及全积/原16/hash未返冻，[120.051s/−14原回执](notes/2026-12-01-unit311-C85-all-fields-FIRST-timeout-8542.json)。4221仅纸面普通桥，4214不播/4215冻。终端失效由API+Actions续；私库08:56:40真pull/read e6870fb913a160a50d4a19401df68c1d6023ca4d，规则/QUEUE准确。"
     ]
   ],
   "openLines": [
     [
-      "**4219原strictsum2互补各分量的Djet开图有真P3–5恢复、三mean首一二次与同点Nw相容；临界层仍开。**",
-      "**4223严格总和二互补分量的整临界二重层得到非零保留位置必要式；全图仍开。** [完整921行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md)接4216四CRT与[4219 Djet开图](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md)。临界Δρ0只保Djet²0；原P3=T30+Djet W3及4Djet²=Δρ+4A P2hat给T30²完整普通源，不取T30=0。P1恢复ρb时矩Ev费及跨块系数额外Ev LE分开保。同一真实xb的Fb=κ4−ρb*κ、Db=(B²−4AC°)κ−4AΛκ3、Hb=Λκ2+Mκ3+Nκ分别返P1、Δρ、T30；Λ旧单位，tb只得(tb−tb°)²，原P3耦合仍保。固定Db/TDb/T²Db/Hb²四列、从10到4七步正乘伪除及adj(C)e0，给detC原普通来源；H=K44未付，全H0/降头/nil保，无根/norm/新头逆。实际w=3变帧K、u=1,v=3及xb/xc/xd=1/0/3的mod7完整表给detC=4，故必要式在保留基u,v,xc,xd,w非零；未称独立于其它位置/mean源、有限或空。Djet开图4219三真实jet恢复、同点X首一QX/原Nw一次行与全35行仍保；整临界图保三条Djet耦合、高P/H/四mean/四RNC/自项二次费及原公共三次尺度。只取同一A+XB不拆零系数，ℓ1/最高头均未付。继续不反Djet的实际b列全P1…5恢复及所有高源，不重开旧JΦ/冻尾。"
+      "**一般不等311继续：**",
+      "**4224一般不等311的整𝒟=κδx²=0层已付原m/p，并有真P2两头覆盖和完整高PN偶奇桥；该层仍开。** [完整768行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md)接原[三minor/六低源/九一次𝒟](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md)。u/v/Δ旧单位，真实Rη/Rk给q²/ν²的𝒟及全平方费，接4188/4205原证得1∈I+(𝒟,p)、1∈I+(𝒟,m)；仅本层付m/p/z，不迁其它图单位。真P2保−9mκp²+3Qodd，完整Qodd费返𝒟/Rη/Rk；H=uv−2V+2mL、A=H−L²、B=VH，字面普通1∈I+(𝒟,A,B)。两图分别恢复实际ell/F并让D/d/trace全部随动，非纯基Bezout，不把A/B/V/L单独付全局。偶块明确局部eA基，T1=−2pε保；mean偏差4κp²ε²及全N2/E2已返。原查询Q=Y+ωε的完整P16/N11给十六Hi−δxOi原源及全部κHiHj−𝒟OiOj，不把Hi²换Hi或δx²换δx。原九余式、δxΨ、全部simple/mean/K/位置条件同点保。旧“Ψ+五D头单位”反例撤回仍有效；本篇不依赖4214/4220程序或冻尾，继续两头后的全部高源，未称有限/空。"
     ]
   ],
-  "indexEntry": "- **严格总和二互补分量：整临界二重层、三真实K查询及非零保留位置普通来源** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md)。完整921行纯证，原P3只给T30²并保Djet²；固定四列/七步正乘伪除/四阶adj覆盖未付H与全降头。实际同K变帧的mod7全表给det4，必要式非零；原Nw/mean首一/全PN/曲线/尺度同点联立，未称独立、有限或空。0执行。",
+  "indexEntry": "- **311整交差平方零层：原m/p单位、P2两头覆盖与完整高PN偶奇桥** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md)。完整768行纯证，原六低费+4188/4205证书给整𝒟0上的m/p；真P2两个头普通1及实际ell/F恢复。保非零T1、偶块mean偏差、完整N2/E2和原P16/N11的十六行/所有HiHj厚度。未称纯基有限、整图空或把nil取根；0执行。",
   "logLines": [
-    "4223 canonical10818297fab615df6c3e4e56440d13005ccec6f5，18825B/921/SHAd3ca49b8cd38352b7be774196f1504c4751afa483d34ec9d15f3dbfe7680cd60。root全文读原c2ab921行并精确单点换4216已刊引用4452575，其余数学字节同；0数学程序/import/AST/FIRST。手核额外P1跨块Ev LE、Λ/A/B/C及完整Djet²/P3平方；不是从约化点删nil。",
-    "同一xb三查询Fb/Db/Hb²分别返原P1/Δρ/T30²，sb由旧AΛ恢复，tb保平方与原P3耦合。固定Db,TDb,T²Db,Hb²四列，七步H正乘伪除及adj(C)e0给detC普通源；H=K44、所有降头/非约化层不反。root手核Sym5(M3)全六列、所需K'查询列、实际三点K/κ/ρ/s/t、全原P2/P3、四余式/4×4行列式及H7倍率，mod7det4。只证保留基u,v,xc,xd,w非零，未证与既有位置/mean独立或原图有限/空。",
-    "4219 Djet开图及整临界原三jet均保；原Nw一次、三mean首一QX、全35行、实际4K(W,W)自项/二次Gram费及全公共尺度继续同点。未付ℓ1/最高头不迁单位，不拆A+XB，不把Tb平方或Djet平方取根。geometry续整个互补分量不反Djet的实际b列P1…5依序恢复；general Dcal0全原m/p及两头稿待续核，p0真N6/N7高源继续，无旧运行重放。",
-    "4222实际mainbfff88801e968aa3dec399f21941adc54aaa8e3e/08:47:52.481083，真pull/readd230907e5d253ebc90060734d10cc4e951b81852/08:47:48.338387，两个README不变，题196833050B。私库08:17:04真read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b/规则QUEUE准；新0857只读真实pull已发helper4df0e1752dbab39ef299a5c71b1141efdac50f13待回执。普通ISP完成标准未达，继续open。"
+    "4224 canonical221bc7ba591aa206e6add3cd81f4ec57f793e388，22871B/768/SHA9815cd1c6354663237875248109c2787c25b731e2cfe72bcfed4ca0f99725158。root全文读de279原764行，最终仅明确偶块局部eA=(1;0;0)、τeA=a和全局单位eA+eB+eC，精确差之外数学字节同；0数学程序/import/AST/FIRST。实际六低差返q²/ν²，4188整p=q0及4205整m=ν²0原证普通平方复合付本𝒟0的p/m，全部nil与父inverse费保。",
+    "root手核完整Qodd差、M恢复、纯moment恒等式与两头ordinary1；真P2头A=H−L²、B=VH共同覆盖而非单头单位/纯基Bezout，原F/ell恢复令D/d/trace随动。独立从原BN(T0,T2)+N(T1)全展开核N2，从原Casimir核E2与4κp²ε² mean差，T1=-2pε未删；m/p单位不迁p0或m0内部其它单位。literature仅(17)到(20)局部显示收项核，如正文注明。",
+    "原完整查询Q=Y+ωε在固定K/实际五列上给P16/N11字面偶奇桥；root核D−D0全交项、Λ0P−3A_QN的奇平方抵消、十六原Hi−δxOi与所有κHiHj−𝒟OiOj。只保理想平方零，不取Hi或δx的约化；全部九低余源、δxΨ、全mean/simple/高PN/原位置仍保。继续两头后的实际高源相容；4220/4215及其它失败尾、已闭支和成功程序一律未重开。",
+    "4223已推main80e132178a01ed65b3102f8d32f9ee5de2d22c0d/08:57:47.689251，真pull/read2c475e500f17260f8eda2ba9bf38118e2560f1ea/08:57:42.946791，两README未变，题196899805B。私库run46611602547/job142517971965真pull08:56:38.723936→08:56:40.516965，reade6870fb913a160a50d4a19401df68c1d6023ca4d，根ed9da未变、QUEUE准确/clean/main，未写私库main。p0真N6/N7完整稿及strictsum2实际b列恢复继续，普通ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md",
-      "blob": "10818297fab615df6c3e4e56440d13005ccec6f5",
-      "sha256": "d3ca49b8cd38352b7be774196f1504c4751afa483d34ec9d15f3dbfe7680cd60"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md",
+      "blob": "221bc7ba591aa206e6add3cd81f4ec57f793e388",
+      "sha256": "9815cd1c6354663237875248109c2787c25b731e2cfe72bcfed4ca0f99725158"
     }
   ]
 }
