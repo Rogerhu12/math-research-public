@@ -223,7 +223,7 @@ class Contacts:
             riesz_method = 'original-scalar-diagonal'
         else:
             gram, combine = context.contact_map(jac, self.c, scale)
-            riesz_method = 'actual-complete-normal-meridian-blocks'
+            riesz_method = getattr(context,'method','actual-complete-normal-meridian-blocks')
         error = np.max(abs(gram-gram.T))/max(1., np.max(abs(gram)))
         if error > 3e-11:
             raise ArithmeticError(('actual Riesz Gram symmetry', error))
