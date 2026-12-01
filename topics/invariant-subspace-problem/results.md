@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **平方列有限位置之后：全真实权及五幅度相对值的有限普通核心** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md)。实际矩/Vand/Δ0给gamma/Λ，原m与全矩差给权差线性恢复及三系数共同单位的η二次；完整Artin零头/nil准备保≤2倍。原P9和全部三次差接真实相对幅度，必要core≤3594240（χ0≤4608），共同Λ保留，完整N/H/四mean和所有定义同步；原相容未闭、0执行。
+
 - **m0平方零面：真实N3/P3、六列Gram普通付款与非零纯A平方来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)。保ν²全部线性费用，真实六列det单位经g=A+νB付五列Gram与G；同K完整normal二次保simple∞，两真导数余商定义非零R_A≤62。全原差给R_A²成员，纯A基≤124；不计其余变量/不称整图有限空，0执行。
 
 - **整个平方列JΦ的全部有序必要位置有限，保全部平方厚度** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md)。实际成对极式→Hankel固定Ω普通相容，原K有限手表与两个Gauss论证证Ω不含不可约k；固定115阶伴随得非零R(w)≤2080、R²完整原返。全重数/支撑Fitting/r6/24根给纯位置core≤599040，条件χ0旧≤768另保；不计权/五幅度，不声称原图空，0数学执行。

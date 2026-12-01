@@ -1,0 +1,36 @@
+{
+  "number": 4198,
+  "message": "isp: recover actual weights and all relative amplitudes over the finite square-column position core (4198)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strict-sum2-relative-physical-core-4198-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strict-sum2-relative-physical-core-4198-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4198 strictsum2 JΦ在4196全nil位置核上，真权eta二次全零头+实际相对gamma三次给core≤3594240/χ0≤4608；共同Λ保，原相容/外秩4续。4197 m0/X0真N3P3付detG5/G，R_A≤62平方全ν²原返/pure-A≤124，kB已付/续N4。4195 Fm整闭，a/A/q/J/F−m仅p0付，A2,-6高源续；4186纯t/4181/4177保；4175等边闭/4171冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4193/4196整个平方列JΦ：",
+      "**4196/4198整个平方列JΦ：必要位置、真实权与五幅度相对数据有限，完整原相容未闭。** [4196真实Hankel/全nil位置](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md)的固定Ω原返、双Gauss/115阶非零R≤2080、R²及完整r6/24根/Fitting保，五点必要core≤599040，χ0旧≤768。[4198全物理恢复](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md)由真实第一矩/Vand恢复四gamma/Λ，Δ0真头付款，η=a∞/b∞；原m/两半权及E2/E3全平方立方费给h*=3(X−Y/η)/2与qη三系数单位。全Artin各头零分量/有限nil Newton保厚，权基≤2倍，不冒全free2。实际P9/旧k3头与完整三次差恢复γw/Λ，全部相对core≤3594240/χ0≤4608。共同Λ=h1/b∞始终保，完整P16/H11/四mean及D/d/F/K/全gamma误差同返；未称整图有限或空，无新FIRST，续剩余全系数/双厚及外秩4。"
+    ],
+    [
+      "**4192/4197整个m0/X0：",
+      "**4192/4197整个m0/X0：kB及真实Gram头已付，pure-A全厚必要基≤124。** [真N3/P3/六列Gram/位置源](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)保ν²及全部五步原差。实际第六列det旧单位，g=A+νB和Δ6 block保所有ν²/交项付detG5及G=(C−tB)²+4tFell；不单付F/ell。p/f与同K normal完整齐次二次保simple∞，原w/r导数和两全余商给非零R_A≤62（A4/mod7真表值2）。仅R_A∈J+(ν)，全平方普通返R_A²；必要纯A基≤124不计其它变量。4192 kB常数证书/4186纯t/八even及原高系数全部保正文归档，ν²不改ν0，0执行，续N4/尺度，整图未闭。"
+    ]
+  ],
+  "indexEntry": "- **平方列有限位置之后：全真实权及五幅度相对值的有限普通核心** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md)。实际矩/Vand/Δ0给gamma/Λ，原m与全矩差给权差线性恢复及三系数共同单位的η二次；完整Artin零头/nil准备保≤2倍。原P9和全部三次差接真实相对幅度，必要core≤3594240（χ0≤4608），共同Λ保留，完整N/H/四mean和所有定义同步；原相容未闭、0执行。",
+  "logLines": [
+    "4198刊geometry完整711稿533bd58c7bc2e5cee4bcea035b7eba67513dadeb，19136B/711/SHA46b5b5c9e2c3f85a90941e0dd2447157d5dae8514560be8057101247e3c4a65e。root全读手核真实矩/Vand、gamma符号/Δ0单位、U与rawm、两个半权及eta²−1误差、原E2/E3完整差和显示矩收项/系数单位、Artin三分支及全尺度/mean差；回读5e207b65589d747188fdeef0d2cdb9f02228a350 §2确认原同图h/k/A−B付款。stable只局部核显示矩尾，0程序/import/AST/pilot/FIRST。",
+    "由真实第一矩和四点Vand恢复ci，其每个旧unit来源保epsilon；Δ0=ΣAB ci ki由实际a∞/Λ付款，Λ=h1/b∞、η=a∞/b∞都是真幅度坐标。全部gamma/Λ及归一U的四值恢复，rawm/T0/总和二和两个半权费用明列。原Ew/Pw全二次三次差给h*=3(X−Y/η)/2，原Δwt及epsilonk²付eta²−1；qη=(1−12X²)η²+16XYη+1−12Y²的三系数字面unit。完整Artin局部分量保二次/有限nil Newton一次/单位多项式零商，eta支撑Fitting保，权必要长度≤2位置长度。",
+    "实际P9的旧k3³单位及完整P三次差恢复ζ=γw/Λ首一三次，只作同有限核的原运输，不重复旧尺度三次/另登记FIRST。故全部相对物理数据core≤3594240，χ0≤4608；实际共同Λ始终保为unit变量。N的G一次/Z二次、独立D/d/F费用、mR²、四mean的e/Dd/d²/Fd完整交项全随同一恢复，原P16/H11/四mean/五点/全部旧支持继续施，未称图空。",
+    "4197实际pull/readba49bc50909479e759f08d85d8bc6a9bc35db3c9于05:34:34.037610，root7995/topic5fbd无差异；首推e4b5013189eaef5daeff1adf56fe38c2395e3e78于05:34:36.668209成功，run46583937288/job142425079487，topic194761228B/H9686/open30093。当前无数学运行。续平方列全原P的精确e0及nil提升候选（未预判）、m0X0全N4/ell0和p0 χ0完整高源；已成不播、冻尾不续，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md",
+      "blob": "533bd58c7bc2e5cee4bcea035b7eba67513dadeb",
+      "sha256": "46b5b5c9e2c3f85a90941e0dd2447157d5dae8514560be8057101247e3c4a65e"
+    }
+  ]
+}
