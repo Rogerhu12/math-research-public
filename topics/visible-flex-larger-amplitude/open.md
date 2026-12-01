@@ -61,3 +61,5 @@ Run158首次完整启动已实成：S=A e60877cbff16c65cc24cad2903319a8ec06de575
 R1253已对Run158两exact核付全域支持>.61872，并把整闭面连续验证落实到真实lower shoulder的三变量四重叠tan半角图：同frozen g双PSD、unnormalized II对应Δ²G−r²B adj(G)B正定、F·N>r和norm≤1.30，r=.26。完整signed-offset径投影从regular immersion即给嵌入/全normal product，继承真core/mouth/midpoint/upper/pole/全T覆盖。有限原系数的有理展开、椭圆积分显式余项及局部Taylor/Bernstein账本可消费真实final state；尚未对实际肩完成任何连续符号覆盖，也未证明machinefloor/精化。原十二分支和全部审计不变，后证程序正在接真实原输入准备。
 
 - **R1254 已付固定有限物理带。** 见[R1254](results/R1254-a-finite-physical-oscillator-band-with-a-real-turn-bounded-curvature-and-one-signed-normal-product.md)：256实际块/255真正接段、全normal product及真实经线turn；两端圆仍平行。下一未付量是实际非圆inlet/outlet返回、宏clock和接帽后的全闭共同g/厚度；不能把经线turn当δmat或whole-line块谱隙当有限全传递谱隙。
+
+- **Run157 原完整预算结果已明确失败。** [原完整audit与冻结/细化/mesh依据](notes/2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md)：12 D3零通过，seed11固定g F1/2/3公共A1误差虽减仍>1.12，dense帽max1.3194853790517107；全点对厚度样本未过。全部原件保留；不把腰带≤3.8409558955621037e-7或五张真实mesh当全题通过。继续158原计算与159独立free-cap/标记portal输入，补整体共同g、全管、宏见证及真实收敛。

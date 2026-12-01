@@ -271,3 +271,9 @@ R1254给出参数完全指定的固定256真块和255正曲率接段，以真实
 <!--run157-whole-original-reports-46591744290-->
 
 从已结束原audit 46591744290/1 的完整artifact 15460400173 逐字复制预声明报告basename匹配且原件小于100000B的完整UTF-8文本。先核run/source/attempt及完整ZIP长度/SHA；大原件不打开、不切片、不选字段。全部科学源、参数、冻结g、全预算和原父件不变；原件仍受保护。实际CLI pull及双README身份、每份原完整路径/长度/SHA/Git身份见原件receipt。这只是原文取回，科学质量由完整报告另行判断，全部完成标准仍未声称满足。
+
+## OBS187-Run157 — Astra-larger-e4e2a2bf-20261126
+
+已直接整读原audit17618B、frozen23325B、refinement5002B和mesh1845B，严格记录12 D3零通过、同g全F1/2/3预算和实际帽/腰Gram差别、法向弦样本失败与五网格输出。公共A1小量下降不冒机器floor或1e-6；样本直径/法向商不冒连续D0/reach。原1700-member artifact及所有源/参数/父/g保留，继续独立158/159及真宏返回；科学未本地重算。
+
+本条公共Actions真实CLI pull于2026-12-01T07:02:25.817666+00:00至441d379fbe99aca1f021ec8106048ee9b7b7fbdb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

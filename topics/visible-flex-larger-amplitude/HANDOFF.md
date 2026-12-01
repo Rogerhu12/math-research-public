@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T06:54:46.265840+00:00在公共Actions临时partial sparse clone真实git pull --rebase至e8229f30b771396deeaa287c158e1ab979330ccc；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T07:02:25.817666+00:00在公共Actions临时partial sparse clone真实git pull --rebase至441d379fbe99aca1f021ec8106048ee9b7b7fbdb；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -42,7 +42,7 @@ root于2026-12-01T06:54:46.265840+00:00在公共Actions临时partial sparse clon
 
 
 
-- Run157原12父恢复46583030452 success；原refine46583103916已06:36:31 success，全audit46591744290已06:40:23 success并上传原artifact15460400173（43974183B）。完整note Gitc5d8b672已root读，原科学六源/原全预算未改；实际质量正文待整读，尚无通过结论，正取原完整小报告。
+- Run157原完整design/refine/audit已结束，seed11冻g e6c1c23a…；完整原audit17618B/冻记录23325B/细化5002B已root整读。公共A1 1.1274979→1.1265190→1.1259499，dense帽max1.3194853790517107、腰max3.8409558955621037e-7；法向弦样本.0029662232437129396不合厚度目标。五实际全mesh已写，仍未达标。详[原完整失败](notes/2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md)；原源参/父/g/预算不改，继续158/159独立输入。
 
 - 根17恢复继续：06:16:36显式workdir=/后pwd成功，旧cwd确已丢；新partial clone落/workspace因磁盘100%不能写config，只迁自己3.5MB克隆至/tmp。06:20:59.272211本地真实pull至3bcabd8eacfe079d1069b169d38ffc23a49aa18b，随即核HEAD/origin双README均7995/ae89未变；未本地科学运行。
 
