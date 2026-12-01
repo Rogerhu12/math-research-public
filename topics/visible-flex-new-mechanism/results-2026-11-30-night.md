@@ -448,3 +448,5 @@
 - R935 [斜相三真实后态与H77最终原账](computations/2026-12-01-r935-three-oblique-sextic-paths-and-the-two-original-bicycle-receipts.md)：各自整D/有向材、物理亏损和真实费用。
 
 - R938 [又20真空间更新及未动末接触](notes/2026-12-01-r938-twenty-spatial-updates-and-the-terminal-contact-of-the-translating-sphere.md)：实际新两网、完整q、独占账与真末峰。
+
+- R935 [真22解析逆及首次真实第五功包围](results/R935-the-first-analytic-fifth-work-enclosures-at-the-compatible-quartic-threefold-ground.md)：全部原整数、真未分号范围与独占费用。
