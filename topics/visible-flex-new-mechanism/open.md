@@ -127,6 +127,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - H91 [两真octic后态继续](scripts/r935_continue_the_two_returned_octic_states_by_free_positive_temporal_numerators.py)：完整接15498889077真6/6及15482456797三旧donor九XYZ列，无新静态择形/第五重算；同ga574…两完整A/B独立放1…9阶。真octic全端包显式去第二场参考X、保H×B和各旧donor位移，重读整D/两O3/全时有限coframe及独格物理量；新结果待官返。
 
+- [R938强共材真10](notes/2026-12-01-r938-six-physical-changes-and-four-material-registrations-on-the-attained-strong-sphere.md)：6实际XYZ+4再标，46664287234/15500757262，1108670953057ns。新标签网起κ2.495438/球2.426538→末2.083321/1.979868；同网η.63805555仍物理0，不能将旧网2.083321起峰混成新网起值。四材图与q42ab6857…共同重建，整D和两真幅新严格分数通过；全g/厚开，直接接初端下谱簇。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

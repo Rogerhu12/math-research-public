@@ -154,3 +154,12 @@ c967f2552161e7b9747d69c8bb0a977caeb03b8a是已核ba0e逐字前缀后新增，根
 真端6ad0df26a10f1864ee55ebce544d86b46f28fa26与H84原Transferred/NewBody逐行对照：B.rad只移去reference z，横向reference从来不进入纯displacement自定义radial；原Jacobi、所有polar、三原donor完整差及H因子均保。特殊kX/k²X六标独立按octic P(z)与H包，二进制powers逐项转Fraction后求和，非把B直接当另一全body再加X。
 
 cfg f430d5f0c1765066b6476f48151237fc8b090aca用两原官SHA和真实a574…；工作9×23/13×31、独29×61，17heldloads，各全A/B1…9次与有限保护/有界种分开；circular/rigid-latitude列表空，无新偷换H88输入。WF88423aeaa20f0b4e52786266cd55e5cb3def749d只在自身cfg/WF改变触发，恢复两官zip逐SHA，完整源由真实main commit绑定，公开Actions完成新科学记独占费。未授全时/全材或完整reach结论。
+
+
+## 2026-12-01 — 强共材真6XYZ与四再标完整返回
+
+<!-- reviewed-publication-key: r938-six-actual-position-changes-and-four-material-registrations -->
+
+根全文核a6f960a808fa1693d7647c0b8a049cc3c3e985b2及原job142701865581所有实际接受/FINAL/官上传。run46664287234/实际main55189af8f893e68a5363056fa55eaebf17529f67；继原17，36访155试只新增6XYZ和4材料再标，四图不改变当时整像但会改固定标签张量，不能丢图只存q。新费1108670953057ns，官15500757262/32563B/SHA2609da0c75e7f1dba2accf284cd472e13fb10c93540ef83e2ec8e12cb76808e8、q42ab685700eb91417642d7f2f034816a3809d9bc47ef2f815b80d28e99c0f798。
+
+同新增过渡标签网起末η均.6380555521776028，物理0，材标[2,-1,-.482637348420343,-.44410131959895205]的两谱.36194444782239726/.9824804856743261。κτ2.495437567244952→2.0833209352300694@物理.32，球2.4265379567381236→1.9798684656897867@.23；原伙伴逐字note，0有限重合。末端strict_endpoint_supports按新实体给完整D、δmat、δE分数及qualifiedtrue，连续解仍false。旧36拒207activeGram/9endbounds/原532088814734ns只读回拒账，无新重算。
