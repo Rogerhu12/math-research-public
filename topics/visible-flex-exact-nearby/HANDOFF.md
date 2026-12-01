@@ -1,40 +1,21 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:51:25 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:57:44 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至4ef82297e49b53c14544bc8c905eb15ac0adbbe4；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至25b53b00c6abf3be6fb7e5a89312eed4088a3cef；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
 
-R228同一R200/R225实际两侧root unions、原两terminal行与R179选高一次，\|EW^-1\|<.586091；原128方阵及32块可逆，有限96 Schur最小奇异值>2.99515e-5。仅这些支持的真实部分响应；其余径向/无限反馈/独立means与最终族仍待。
-R229已逐式核：raw Cphys≤5.5是合法充分门；R209/R222的原输入界已含右归一，不能再乘.1。归一后的完整物理高作用须<.559（或另付更尖coordinate/有符号逆），各独立源、positive和∞仍须同算子。三路继续positive、全腰及完整物理收端。
+[R228–237、R239/R243/R245完整记录](https://github.com/Rogerhu12/math-research-public/blob/25b53b00c6abf3be6fb7e5a89312eed4088a3cef/topics/visible-flex-exact-nearby/HANDOFF.md)及各proof保全部合同/数值/失败范围。当前最强接续：R231原128腰的真共同root双侧+端/选高raw<1.515826e−5，相对<.477684；R235新增连续positive外段375425列格，两组raw<6.516045e−7/1.734248e−8，合并相对<.487697，216319 prefix列格仍待。R237实际signed lift后raw高误差/low target<4.34e−15，两density mean另留，归一主高项不可删。
 
-R230保原1/64正宽逐项重付根能量，全部weak receiver乘.571，strong<.01409；R209+R222原输入local全∞费<4.572491358575（仍未过R229归一总门.559）。独立postJ/nonlocal/其余外域/positive不免。
+R229单位门：raw Cphys≤5.5或已完整右归一物理作用<.559；后者不能再乘.1。R230原1/64宽传播weak乘.571；R233/234/245把根collar全部local、finite/infinite nonlocal及独立mean按同natural输入分组全付，ordinary collar raw<.064190005188/right<.005269734601。其余外域、端/seam、positive及耦合逆未免。R239全外域regular moment/成对wave四transport项符号取消，非零λ保留；旧源新receiver只有natural宽upper<3,781,691,000，不给小性/下界。
 
-R231真实根共同位置u<.64547，完整原65 root panels+terminal+同选高raw<1.515826e−5<原Wgap；同逆相对费<.477684，余扰动可用8.73545e−6。未计域/∞不免。
-
-R232在R224新域重付真实物理两阶能量/终端H3/2，低输出Green+真高尾给Z_R<5.34e−10；排除terminal退出，仅raw8e−7、hybrid8e−8或t1。未将旧R219解域外推。
-
-R233完整finite postJ两行raw<.003877/right<.000318265；local∞raw<.00403/right<.000331；∞独立mean另付<2.22e−59。∞首nonlocal、外域、seam/端/positive仍待。
-
-R234新128项势enclosure全16×41真source闭格成功，全∞local raw<.024980293058/right<.002050779001，已含R233的local∞，不得重复加。其他独立项继续。
-
-R235原128列新连续positive taper，375425列×格全外段raw两组<6.516045e−7/1.734248e−8，原terminal两行零；合R231相对<.487697。216319个positive prefix列×格、negative余域、∞反馈待。
-
-R236真实全长两粗端之间S=L−16截面P：A7<19、A0<2e−11、H8193<2^100000，完整L2两输入列<.019；双端权直接构造、mean全留。截短far选择与新Γ/t桥仍须独立核，不冒充旧参数。
-
-R237原W精确消97..128的signed lift：129..∞raw primitive <4.69e−18/low target<4.34e−15；两density mean亦核。全归一Ve误差<4.297e−15，主项P_H VE0 f保留，非完整高匹配。
-
-R243完整实Lipschitz Hilbert commutator≤4.22||a′||∞，含zero row；真角共轭≤4.23ε（ε≤1e−6），原完整signed drift≤6.18||a′||∞。仅分析引理，点值域扩张和t1仍须另证。
-
-R239全外域两射线首校正的regular moments及成对波恒等式，完整transport四项在Uφ系数前精确抵消；原λ∈[4.664883387833184,4.665329214437577]不删。旧whole-source新receiver的natural宽界<3,781,691,000，不作小性或下界。
-
-R245完整root collar无限postJ首行raw<.053470433942/right<.004389702027；合R233/234有限与无限分natural输入正交平方，全ordinary collar raw<.064190005188/right<.005269734601，全部local/独立means计入，余域和端另付。
+R232新无slope域真实端Z_R<5.34e−10，仅raw/cut/t1；R236真实全长两粗端的S=L−16截面P A7<19、A0<2e−11、H8193<2^100000、两输入L2列<.019；新far Γ/gluing待。R243完整Lipschitz Hilbert commutator≤4.22||a′||∞（含zero row）、真角共轭≤4.23ε、signed drift≤6.18||a′||∞；pointwise延拓另证。
 
 ## 同一对象及全部完成门
 
@@ -67,4 +48,6 @@ R176/R198完整半球/镜像aux，aux incoming非prescribed；R180先匹配两ba
 
 三代理持续真正侧、实际全腰、完整物理供给。每条完成结论单独commit/push；所有ν/height/phase/normalizer/第四Robin/腰/Γ/位置period/两regular cap/tame迭代必须同解。继续open真正剩余任务，只有README全部标准成立才收尾。
 
-CI pilot run46635743898/1（event d83bb60510930daa342bc6ab0fb680e3eb26b9cb）首[32,40) job142601635850成功且根全收8格source/chain/terminal，两raw组<1.853341e−9/6.123756e−10。其余[256,288)、[1536,1568)、[3008,3040)仍运行；本地仅3040..3045六完整格，后续空/被杀不消费。新full-grid用48独立job、每job≤64格、顺序四组32列，精确覆盖余2931格×128=375168列格；排除原0..31及上述所有pilot/local142格，含3046..3072。全16并发；源/规则锁不改pilot，每25分钟实际pull比对。源码输出只日志，完整terminal收回才记科学结论。
+CI pilot run46635743898/1（event d83bb60510930daa342bc6ab0fb680e3eb26b9cb）首[32,40) job142601635850成功且根全收8格source/chain/terminal，两raw组<1.853341e−9/6.123756e−10。其余[256,288)、[1536,1568)、[3008,3040)仍运行；本地仅3040..3045六完整格，后续空/被杀不消费。新full-grid run46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）已运行48独立job、每job≤64格、顺序四组32列，精确覆盖余2931格×128=375168列格；排除原0..31及上述所有pilot/local142格，含3046..3072。全16并发；源/规则锁不改pilot，每25分钟实际pull比对。源码输出只日志，完整terminal收回才记科学结论。
+
+11:53UTC环境重连，仓库与workspace文件保留、旧终端会话及/tmp失效，立即重建CLI并继续纸证/CI。旧可重算9份summary按原hash退回历史，详notes/2026-12-01-nine-generated-summaries-history.md；不删证明/过程/失败，当前运行锁源不动。

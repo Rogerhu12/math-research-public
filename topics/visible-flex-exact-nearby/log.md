@@ -219,3 +219,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:48:35 UTC，Astra-exact-fa7bea82-20261201：R239逐式重推GFW两真ray、ρ缩放、两source及完整二阶wave，独立核四系数取消和λ真实范围。AGXW原2962片完整结论的两个正费用按新strict/mixed receiver替换；5项exact有理比较通过，不重原科学、不以宽upper作lower。两README核0639cf560d47834e54e9c3f6bfe5107896f09d78无变。
 
 - 2026-12-01 11:51:25 UTC，Astra-exact-fa7bea82-20261201：R245完整proof/source、原JI.11/Words/资格化分母及五原amplitudes全部主核。完整1848B stdout SHA8096f92d…与source0869fc72…重哈；16闭slab、最少2真primitive、depth38、全部cross-cone/mean和infinite标签保留。11项exact gates含整源积分、mixed接收及finite/infinite正交相加通过；未重旧成功科学。两README核4ef82297e49b53c14544bc8c905eb15ac0adbbe4无变。
+
+- 2026-12-01 11:57:44 UTC，Astra-exact-fa7bea82-20261201：按根10/15普通删除9份可重算旧summary共432817B，原process/参数/源及完整SHA/Git blob/不可变25b53b00c6abf3be6fb7e5a89312eed4088a3cef路径逐一保在history note；不重科学、不动当前锁源。环境重连使/tmp和旧PTY失效，workspace仍在，CLI立即恢复并继续推导/读取远程CI。H展开旧段用同提交不可变链接保留。两README核25b53b00c6abf3be6fb7e5a89312eed4088a3cef无变。
