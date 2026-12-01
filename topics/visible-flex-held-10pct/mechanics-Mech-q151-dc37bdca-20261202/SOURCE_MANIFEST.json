@@ -95,6 +95,24 @@
       "source_commit": "f9a88049c3c5556e033da71073d529d797ae6bb0",
       "scope": "phase figure external driving torque dU/dalpha correction and pointwise data audit",
       "completion_and_convergence": "Completed; both 3601-point plotted torque series match their source CSV columns pointwise. Figure SHA-256 5cac6fc7601282381deacace7921f9af8311c9eacd6240786bdca4a25b453ee3."
+    },
+    {
+      "run": 46743470285,
+      "source_commit": "d668f8874c7011b867d10476c495d52e560e0f06",
+      "scope": "H150 constrained Newton/Krylov stationarity polish in K80 and K96",
+      "completion_and_convergence": "Continuation launched; final residuals, feasibility and adjacent native-grid metrics must be read before acceptance."
+    },
+    {
+      "run": 46743470377,
+      "source_commit": "d668f8874c7011b867d10476c495d52e560e0f06",
+      "scope": "D150 independently optimized controlled branch in K80 and K96",
+      "completion_and_convergence": "Continuation launched; final residuals, feasibility and adjacent native-grid metrics must be read before acceptance."
+    },
+    {
+      "run": 46743339795,
+      "source_commit": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
+      "scope": "natural B fixed-patch release with C1 collar enrichment and global/local refinements",
+      "completion_and_convergence": "Continuation launched; final residuals, feasibility and adjacent native-grid metrics must be read before acceptance."
     }
   ],
   "rule_reads": {
@@ -104,10 +122,11 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "0ea9591960708245d08a64a2513cef34f45d3eef",
-    "last_actual_pull_private_main": "0963954cff758a55dc4ad7deba1eec963fd8db53",
-    "last_actual_pull_context": "Both repositories partially cloned into independent temporary checkouts and pulled during the 2026-12-01 20:25–20:35 UTC executor recovery interval; root/topic README blobs unchanged.",
-    "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+    "last_actual_pull_public_main": "d668f8874c7011b867d10476c495d52e560e0f06",
+    "last_actual_pull_private_main": "5fe5afc5925a888904aec80fb6311a96d064e2cb",
+    "last_actual_pull_context": "Fresh independent partial sparse clones; checkout and pull main succeeded for both repositories; working trees clean; all recorded README blobs unchanged.",
+    "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+    "last_actual_pull_verified_UTC": "2026-12-01T20:59:36Z"
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study."
 }
