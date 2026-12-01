@@ -62,6 +62,7 @@ class Waist:
     def __init__(self,graph,band,group,mode):
         o=SimpleNamespace(patch=graph,band=band,expected_entity=OLD,expected=BARE,expected_band=BAND)
         xs,ys,_,_=C.read_graph(o)
+        self.polar=False
         self.exchange=False
         self.release=False
         self.graph=graph;self.xs=[np.array(a,dtype=float) for a in xs];self.poly=[];self.height_poly=[]
@@ -169,6 +170,18 @@ class Grid:
                 inner=lambda u,v:np.einsum('ua,uac->uc',u,v)
                 return np.stack([2*inner(v,dv)/e,(inner(u,dv)+inner(v,du))*np.sqrt(2/(e*g)),2*inner(u,du)/g],axis=1)
             G0=quadr(V0,U0);G1=quadr(V1,np.zeros_like(V1))
+            if F.polar and probe is None:
+                # Find the two singular values of the actual whitened 3-by-2 tangent frame.
+                W=np.stack((v/np.sqrt(e),u/np.sqrt(g)),axis=2)
+                metric=np.einsum('uai,uaj->uij',W,W)
+                eig,basis=np.linalg.eigh(metric)
+                if np.min(eig)<=0:raise ArithmeticError('singular physical tangent frame')
+                sigma=np.sqrt(eig);band=.32*peak
+                clipped=np.clip(sigma,np.sqrt(max(0.,1-band)),np.sqrt(1+band))
+                change=np.einsum('uik,uk,ujk->uij',basis,1-clipped/sigma,basis)
+                res=np.einsum('uai,uij->uja',W,change).reshape(len(u),6)
+                G0=np.concatenate((V0/np.sqrt(e),U0/np.sqrt(g)),axis=1)
+                G1=np.concatenate((V1/np.sqrt(e),np.zeros_like(V1)),axis=1)
             ii=np.where(np.any(rt!=0.,axis=0))[0]
             if not len(ii):continue
             ix=(ii[:,None]*F.nc+nz).ravel()
@@ -315,8 +328,11 @@ def main(o):
     hist=[dict(accepted=0,entity=OLD,bare=BARE,delta=json.loads((o.graph/'graph.json').read_text())['position_increment'])]
     for it in range(o.steps):
         best=None
-        for opt in ((30,3e-5),(150,4e-6),(12,2e-4)):
-            D=A.step(c,old['gram'],*opt)
+        methods=[(30,3e-5,False),(150,4e-6,False),(12,2e-4,False)]
+        if o.polar_trials:methods=[(30,3e-5,True),*methods,(140,8e-6,True)]
+        for opt in methods:
+            F.polar=opt[2]
+            D=A.step(c,old['gram'],opt[0],opt[1])
             for gain in (1.,.5,.25,.1,.04,.015,.006,.002,.0007):
                 cc=c+gain*D;q=A.gram(cc)
                 if q['gram']>=old['gram'] or q['K']>=1/.3833 or q['D']>=3.833 or q.get('positive_flat_branch',1.)<=0:continue
@@ -338,6 +354,6 @@ def main(o):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('graph',type=Path);p.add_argument('band',type=Path);p.add_argument('out',type=Path)
     p.add_argument('--group',type=int,default=6);p.add_argument('--mode',type=int,default=8);p.add_argument('--steps',type=int,default=6)
-    p.add_argument('--release-height',action='store_true');p.add_argument('--contact-exchange',action='store_true')
+    p.add_argument('--release-height',action='store_true');p.add_argument('--contact-exchange',action='store_true');p.add_argument('--polar-trials',action='store_true')
     p.add_argument('--expected-entity',default=OLD);p.add_argument('--expected-bare',default=BARE)
     main(p.parse_args())
