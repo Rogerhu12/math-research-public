@@ -265,3 +265,5 @@
 已证明：固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。 [完整证明](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)。
 
 已证明：固定weight2 F在辅助ℓ≡−1 modp的primitive norm系数严格化为完整Frob幂迹；Serre统一homothety与真实Kummer/Chebotarev共同给正密p及任意深ℓ同余，D_{p^k}≡A(ℓ)非零。所得E959全HK参考非p倍；此ℓ在移动K分裂，不冒regular惰标或原属非零。 [完整证明](results/R1082-full-rank-one-genus-references-on-powers-of-a-prescribed-auxiliary-hecke-prime.md)。
+
+已证明：B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。 [完整证明](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)。

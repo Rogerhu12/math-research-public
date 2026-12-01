@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:24:59 UTC，main 79525428fd79c0d119daee7e56451f02b335f71f。
-私库：2026-12-01 04:24:59 UTC，main 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a。
+公开：2026-12-01 04:25:01 UTC，main bff8ef3f7931cbfe8289782a4ec67c183c29281b。
+私库：2026-12-01 04:25:02 UTC，main 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -28,7 +28,7 @@
 
 [最大CM Hilbert桥](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)、[全Frob同源类](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)及真canonical unramified label均付实际完整class和双旗。非零原ΣγdU给usual Sha=0，但零阶计数与generic微分不替代首迹。[固定权整norm](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)在同weight p²−1上给N(T)/p≡−wΣγdU；norm估价1仍待。
 
-当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。参考moment阶≥p^(a−s_p)，但原137带符号moment仍未获非零；rank1参考、非零L、局地unit均不能冒充原读数。
+当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。[全primitive Fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)有至多s_p坏层及真实Coleman p+z^-2；[原矩二次恢复](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)从同τ的1/j7双读数和reference平方给p^{2e}Wγ²，e≤s_p，无独立平方根号。完整迹非零仍待；rank1参考、非零L、局地unit均不能冒充原读数。
 
 ## E389：原bad下同一通常整群
 
@@ -51,3 +51,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 [regular-ring-full-primitive-fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)：固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。
 
 [auxiliary-hecke-prime-full-reference](results/R1082-full-rank-one-genus-references-on-powers-of-a-prescribed-auxiliary-hecke-prime.md)：固定weight2 F在辅助ℓ≡−1 modp的primitive norm系数严格化为完整Frob幂迹；Serre统一homothety与真实Kummer/Chebotarev共同给正密p及任意深ℓ同余，D_{p^k}≡A(ℓ)非零。所得E959全HK参考非p倍；此ℓ在移动K分裂，不冒regular惰标或原属非零。
+
+[quadratic-full-original-moment-from-local-seven-tests](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)：B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。

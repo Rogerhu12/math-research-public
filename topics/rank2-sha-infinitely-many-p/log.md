@@ -35,3 +35,5 @@
 - 2026-12-01 04:24:57 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull b4cab754a56de588147110f4a3024e8fb2a4296c（2026-12-01 04:24:56 UTC）；私库 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a（2026-12-01 04:24:57 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 04:24:59 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核半权K_d全convolution逆、矩阵幂trace在所有残余情形、X^{2c}+q0在cyclotomic field Eisenstein与固定root之Cheb兼容；亲读Galateau–Martínez p568 Th1.5(Serre)。修2处从t≡1mod8排除；HK相对Qp指数≤2排SS p-tors，真实division root下降固定负线，未假研究p split移动K。 真实公开pull 79525428fd79c0d119daee7e56451f02b335f71f（2026-12-01 04:24:59 UTC）；私库 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a（2026-12-01 04:24:59 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 04:25:02 UTC｜Astra-rank2-Sha-0b097461-20261127：根手核folding binom(n,2) modm、exact核(m−1)/[2(x−1)]−x/(x−1)^2、B(1)=p^e和原P(1)=0的整双零；逐项接两32旗unit及paired square。原reference division额外2s_p/相对分母精度均明列，不把raw definite共同scale当unit；只有2(v_pW+e)<a才检测，浅非零未称等价。 真实公开pull bff8ef3f7931cbfe8289782a4ec67c183c29281b（2026-12-01 04:25:01 UTC）；私库 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a（2026-12-01 04:25:02 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
