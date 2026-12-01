@@ -34,7 +34,7 @@ SS p≡3mod8原F=θψ^p：完整St/137p³真读−[T²]L⁺；原137p²全部Fri
 
 原Hall首r_q偶且<e/2，忠实范数核O秩1、whole Sha=J⊕J。j标真整除z^(j−1)，全mixed多项式和signed CT给控制w。指定原usual类x可达真H_n=kx；y=x时用actual κ_z²T socle，w加≤1；同x至多一mixed slope真二阶升，终w≤r_q+(d−4)/2<3e/4，d−2≤r_q。d=2、w=0均未证。[真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。同一组d−1私标全遗漏面C_i实现原正usual基；完整D的负β每私标sing、首q strict，原whole usual注入D；U/D=(Cp)^(d−1)处处不歧且所有标记全裂，DC_i/D联合无交并逐一分裂原基类。
 
-同一任深strong inert t，原全Hall高支/长多项式和old fibers给mixed D_c/L_(i−1)的whole WC核非usual，原usual全注入；原ξ在good D_c存活、U=C L_i分裂。pure L_i到顶a仍保ξ，old-strict usual S_i=k res x；N_(U/L_i)M=pM、真点格直和，整个usual限制核恰res ξ线。另一箭头U/D_c处处不歧，负Z地方norm却非全域；δ_DZ∈whole辅助Sha(A_C/D)[π]且所有层均π本原：真faithful compact源与负Z的CT仅t处χ·正余点一项非零，含top；present时源是本原Hall点。原div lift另由整Kummer方图入核，不能换成原ξ非可除。[纯层全核](results/R1082-the-only-usual-class-lost-from-each-pure-deep-layer-is-the-prescribed-class.md)。
+同一任深strong inert t，原全Hall高支/长多项式和old fibers给mixed D_c/L_(i−1)的whole WC核非usual，原usual全注入；原ξ在good D_c存活、U=C L_i分裂。pure L_i到顶a仍保ξ，old-strict usual S_i=k res x；N_(U/L_i)M=pM、真点格直和，整个usual限制核恰res ξ线。另一箭头U/D_c处处不歧，负Z地方norm却非全域；δ_DZ∈whole辅助Sha(A_C/D)[π]且所有层均π本原：真faithful compact源与负Z的CT仅t处χ·正余点一项非零，含top；present时源是本原Hall点。对whole第一输入，父层正值res u恰是此B的usual π² lift右核；原x无须div也升层，原div时另有整Kummer方图。不能换成原ξ非可除。[纯层全核](results/R1082-the-only-usual-class-lost-from-each-pure-deep-layer-is-the-prescribed-class.md)。
 
 最新同一strong t整紧Sel格S_i=O T⊕O[X]/F_i·v，F_i=(X^(p^i)−1)/(X−1)，其norm到下层第二summand整满。MR6.1/6.3付每mixed residual1支的Sel corank1；顶层只用真实finite G_a（transverse在此不必G稳定）。实际MW由缺角monic积D_i给出，辅助Sha全可除、corank B_i=deg D_i；完整norm到present D_c恰pure N_(L_i/L_(i−1))M ⊕π_i^(1+B_i)J_c。更强，同一完整W_a的所有层零角因子到首ζ_p^b各真费一z，加首norm一z≤w+1，故全塔无非挠分量的原B_(h,c)总数≤w，任意深仍同一界；不能据此抹原Sha可除部分。
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-whole-sha-length-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-entire-pairing-positive-lift-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-specified-split-whole-sha-length](results/R1082-the-complete-short-split-circle-heegner-point-bounds-the-length-of-its-faithful-usual-tate-shafarevich-group.md)：指定短split L的原完整Y=z^wT_L给whole Sha(A_L/K)[p∞]=M²、len_O M≤w+1≤e，故p灭；真实raw κ₁深w+1，双惰逐label Frobenius零等价及Howard有限层stub已核。原E usual另待。 正文696663a3b7c971531e81b00e110515037e0f5028；执行端不可用期间依根8/17以Contents小文本发表。
+[original-mixed-entire-pairing-positive-lift](results/R1082-the-mixed-cassels-tate-pairing-on-all-elliptic-inputs-and-its-transverse-class.md)：同一mixed B首CT对whole Sel_p(E/D)第一变量及父层res u全算出，秩1且仅t正T(f)对u；res u有usual π² lift iff t值正。原x无须div也在右核，负Z无lift；保护类与faithful本原检测源严格不同。 正文b5fdda3bd1a63fd1d86d15b944cbd776028bce0f；执行端不可用期间依根8/17以Contents小文本发表。
