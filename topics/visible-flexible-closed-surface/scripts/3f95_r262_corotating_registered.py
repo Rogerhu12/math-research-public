@@ -23,11 +23,14 @@ def main():
     parser.add_argument('--grouped-normal',action='store_true')
     parser.add_argument('--compact-edge',action='store_true')
     parser.add_argument('--discover-common-fixture',action='store_true')
+    parser.add_argument('--discover-common-metric',action='store_true')
     options,rest=parser.parse_known_args()
     sys.argv=[sys.argv[0],*rest]
-    discovery=load('3f95_r262_discover_common_metric') if options.discover_common_fixture else None
-    if discovery and (not require_fixture or '--coorientation' in rest or '--component-coorientation' in rest):
-        raise ValueError('free initial metric fixture requires physical geometry without old-reference curvature cones')
+    discovery=load('3f95_r262_discover_common_metric') if options.discover_common_fixture or options.discover_common_metric else None
+    if options.discover_common_fixture and not require_fixture:
+        raise ValueError('--discover-common-fixture requires --physical-fixture')
+    if discovery and any(arg in rest for arg in ('--coorientation','--component-coorientation')):
+        raise ValueError('discovery uses both actual surfaces and excludes fixed-reference curvature cones')
     grouped=options.grouped_normal or options.compact_edge or discovery is not None
     original=driver.module
     runtime={}
@@ -54,6 +57,9 @@ def main():
                     def __init__(self,gs,c,*args,**kwargs):
                         super().__init__(gs,c,*args,**kwargs)
                         if discovery:
+                            if runtime.get('checking_paired_physics'):
+                                return
+                            runtime['checking_paired_physics']=True
                             C.R.emit('actual-free-initial-complete-metric-fixture',
                                      **discovery.fixture(C,N,gs[0],c))
                             return
