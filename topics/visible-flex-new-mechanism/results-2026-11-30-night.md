@@ -470,3 +470,5 @@
 - R940C [保纬公共Gauss图的全局刚性](results/R940C-one-normal-sphere-map-at-several-material-inverse-images.md#a-single-normal-sphere-map-preserving-a-family-of-parallels-is-rigid-on-every-closed-embedded-input)：支持点trace与两pole排除单一保纬子类。
 
 - R938 [双动全像的混合体积距离证](results/R938-a-mixed-volume-test-for-two-complete-images-with-simultaneous-endpoint-motion.md)：真内体积与全外支持给O(3)不变严格下界，并兼容两端实际移动。
+
+- R940B [曲率面积Hamiltonian与全相位闭合](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md)：光滑材片穿K=0的正则流及真实等距旋转候选。

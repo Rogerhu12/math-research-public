@@ -150,3 +150,40 @@ $$
 In the sphere coordinates of Section 5 the updated connection source is therefore $\zeta'=\zeta-F(q)dw$. There is no need to smooth a numerically differentiated curvature measure. For composed finite rotations the one-forms add in their actual order with each $q_i=a_i\cdot N_{i-1}$ evaluated at the preceding normal. The shift in log-scale is determined by the coexact part of the sum. In particular each window satisfying $dq\wedge dw=0$ on the active region preserves signed area, and the connection change is then exact on the sphere. Starting from the reference normal, its normalized log-scale stays zero. The branch-supported examples with different constants on material components separated by an inactive band are included in the cited R935 result. A general material window incurs the displayed signed change; its values at two distinct material preimages of the same normal need not coincide.
 
 For a finite two-potential fit in Section 5 the full curl at the best constant phase has a particularly simple decomposition even if the two tangential equations have a nonzero residual. Put $V=*_g dA_0$, $V^\top=V-(V\cdot N)N$. Differentiating $A_1=N\times A_0$ gives the tangent part of $*_g dA_1$ equal to $N\times V^\top$, since both $dN$ and $A_0$ are tangent to $N^\perp$. The squared norm of the tangential curl of $A_c$ is thus $|V^\top|^2$ for every constant $c$. The least full integrated squared curl of the fixed trial functions is exactly $\int|V^\top|^2+\lambda_{\min}(S)$ with the same measure in both terms. A positive quadrature gives the same algebraic relation for its actual samples. Neither this quadrature minimum nor the finite normal rotations prove a global metric or reach bound on a reconstructed position.
+
+
+## 7. Labelled Hamiltonian motion through a regular parabolic curve
+
+The [signed-curvature transport result](R938-conformal-transport-of-the-common-labelled-signed-curvature-measure.md) controls the conformal factor from the curvature measure. The [angular rotation-field equations](R677-second-order-rotation-field-and-tilt-cokernel-conditions.md) give first and second-order compatibility for a spatial bending. Here a smooth material motion provides a finite normal field, a spatial lift preserving the reference tangent connection, and one remaining scalar closure equation. The construction allows transport *along* the parabolic set. A common map on the target normal sphere is not required.
+
+Take an oriented smooth part of the reference sphere, with Gauss map $n$, area form $dA$, shape operator $S=-dn$ expressed using $dX$, $Jv=n\times v$ on its tangent plane, and $\mu=n^*\Omega=K\,dA$. The following smooth constructions can be made with compact support in such parts, including on a surface with only $C^2$ regularity elsewhere. On the unchanged part use the identity. In particular the argument does not require differentiating the curvature of a $C^2$ piecewise-defined reference across its seams.
+
+For a smooth real $h$ of compact support choose $F=K^2h$ and define $V$ by
+$$
+    \iota_V dA=2h\,dK+K\,dh .
+$$
+Then $\iota_V\mu=dF$ even at critical points of $K$. Hence $\mathcal L_V\mu=0$ and the complete material flow $\phi_t$ preserves the signed form. The expression uses no division by $K$. On a regular zero curve, $V$ is tangent to that curve and can be nonzero there. Conversely, locally at such a point let $V$ be *any* smooth field preserving $\mu$. The closed form $\iota_V\mu$ has a local potential $F$ whose differential vanishes along $K=0$. Use coordinates $(r,p)$ with $r=K$. The function $F(0,p)$ is a constant $c$ on the connected arc, and $\partial_rF(0,p)=0$. Taylor's formula with integral remainder gives $F=c+r^2h$ with smooth $h$. Dividing on $r\ne0$ and extending by continuity gives the formula for $\iota_VdA$ above. Constants on different arcs are not required to coincide. If locally $K=r^m k$ with $k$ smooth and nonzero and $r$ a defining coordinate, the analogue is $F=c+r^{m+1}h$: $\iota_VdA=((m+1)h\,dr+r\,dh)/k$. The converse follows by integrating $\partial_rF=r^m k(\iota_VdA)_r$. No regular-zero description is asserted for arbitrary singular zero sets.
+
+Set $N(t,p)=n(\phi_t(p))$. For this autonomous flow, $\partial_t N=dN(V)$ and $N^*\Omega=\mu$. Lift the normal at *each original material label* by a spatial rotation
+$$
+ R(0,p)=I,\qquad \partial_tR=[W]_\times R,\qquad
+ W=N\times\partial_tN+FN .
+$$
+Thus $Rn=N$. The scalar $F$ is evaluated on the original label and is constant on each trajectory. In any oriented reference frame rotating with $R$, let $e_2=N\times e_1$. Differentiation gives
+$$
+ \partial_t\langle e_2,d e_1\rangle=N\cdot dW
+       =dF-\Omega(\partial_t N,dN)=dF-\iota_V\mu=0.
+$$
+The lift therefore preserves the actual tangent connection for the entire flow. The prescribed orthonormal tangent-valued one-form $P=R\,dX$ has zero tangential exterior derivative by the reference torsion-free equation. The normalized conformal scale in Section 5 is identically one. In particular, without solving the two Hodge potential equations, set $P_0=P$, $P_1=N\times P$, and define $c_i=N\cdot *_g dP_i$. For any spatially constant angle $\alpha$ the full curl of $P_\alpha=\cos\alpha\,P_0+\sin\alpha\,P_1$ is $N(c_0\cos\alpha+c_1\sin\alpha)$. The least squared curl is the smaller eigenvalue of the $2\times 2$ matrix $\int c_i c_j\,dA$. A zero produces an exact differential on the whole sphere and an isometric immersion by integration. For a time-dependent family the constant phase must be chosen continuously with the required time regularity and with the specified initial differential. This condition and global embedding, displacement and reach are separate from the matrix test. The same construction can be composed in time on a current normal with the same signed area, using its own current frame at the start of the next subinterval.
+
+For the initial derivative with $\alpha=0$ write $W_T=W-Fn$. In positively oriented orthonormal coordinates at a point,
+$$
+  n\cdot *_g d(W\times dX)
+     = \sum_{i=1}^2 \langle e_i,D_{e_i}W\rangle
+     = \operatorname{div}_g W_T-(\operatorname{tr}S)F .
+$$
+Here $W_T=-JSV$ is regular even at $K=0$. At an invertible shape operator $\nabla_g F=KJV$ and $JSJ=-\operatorname{cof}S$ give $W_T=-S^{-1}\nabla_g F$. Thus the normal residual there is
+$$
+ -\operatorname{div}_g(S^{-1}\nabla_g F)-(\operatorname{tr}S)F .
+$$
+At a regular parabolic line the expression using $V$ supplies both the field and its weak formulation: test the divergence term by $-\int\langle\nabla_g v,W_T\rangle\,dA$ on the compact support. This form avoids differentiating an inverse singular matrix. Finite fitted normals and discrete material flows do not by themselves satisfy the connection identity for the original surface; an actual globally defined reconstructed position must supply its own two derivatives and its own full geometric measurements.

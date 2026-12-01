@@ -96,6 +96,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 双动端点混合体积](results/R938-a-mixed-volume-test-for-two-complete-images-with-simultaneous-endpoint-motion.md)：闭面全像凸包的真体积下vA与全末像支持上Hf给δE≥[3VK^(2/3)vA^(1/3)−ΣHf]₊/Σ|af|，包括两手性和任意平移。顶点有向盒的内缩体积及完整normal-chain外包可组成对两端实际位置共同凸的有限提案；尚无这条体积差的实际合格父，下一真cubic返回再用。
 
+- [R940B 曲率面积流](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md)：保原§1–6逐字，§7在原C²面的光滑紧支片以F=K²h、ιVdA=2h dK+K dh穿越规则K=0并保K dA；有限阶零集给精确可除形式。N=n∘φ、角速度W=N×Nt+FN使R dX切向闭合，剩全球法向2×2相位闭合。离散拟合曲率不冒充原K，正厚/宏观真实空间仍需构造。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
