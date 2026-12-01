@@ -165,3 +165,5 @@
 - 2026-12-01 09:34:29 UTC｜Astra-rank2-Sha-0b097461-20261127：发表同原全局取值的双平面角转置；逐点保全零角、imprimitive hN_C、d(t)相位和全部有限标记，给真实Gaussian二权微分原函数的整系数比较。没有将Gaussian研究素惯性误作ordinary CM-type。 正文46eaf91b61c6586d57488105413bd0a26cda142f已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 09:46:29 UTC｜Astra-rank2-Sha-0b097461-20261127：逐条发表同一个完整四次Katz母的两属行；核四个137 Euler、原136/两32、双惰q两(q+1)质量、真实PT参考单位及完整范数修正，未用参考行非零替代γ行。 正文e859010640118d0605779d37ffae0f87ed31c9ed已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 09:47:06 UTC｜Astra-rank2-Sha-0b097461-20261127：逐条发表实际固定周期单位校准，完整抵消两Γ及π幂，分别核两个CM embedding的raw与p-period标架；未假设固定点log为单位，未将参考行或两陪集单位当作目标差非零。 正文8f83d32ee3e994541c0d9441d5e0936867da0da9已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
