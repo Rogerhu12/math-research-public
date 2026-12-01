@@ -156,3 +156,12 @@ finite_angle_ultra全文核原cf8e49七件和真实3官档15514922143：q0779dd1
 端隐根/投影对binary端表差用真基函数直径做全域振荡，分别扣δmat/δE/内深；6P仅正面积下限与允许余量，单弦、活动谱、两序球和全部906面共同参与。degree6 Bernstein给λ端Loewner双谱只在冻结binary四控制与两有限材料格，roundoff_to_native_observers_included=false，不称全材连续证。
 
 根提醒初规则同样ε平滑，普通对普通实际偏差须含初ε和本λ ε及阻尼后的smooth residual。finite指出多面体表省共同translation仅能模平移；最后365d80 entry相对61de仅新gauge/permitted_use字段、ordinary总误差说明及title改23→3，根完整LCS差分逐项核；其他四核字节不变，cfg/WF只同步绑定。世界坐标点盒必须绝对anchor，此表限制用于translation-invariant convex-hull/radius/width/depth比较；两幅判定本身原已有效。最终6f1af3七件实际求解，不加旧诊断门。
+
+
+## 2026-12-01 — B1全协方差真1与两个独立大位移实际场
+
+<!-- reviewed-publication-key: r940b-one-actual-unrestricted-covariance-update-and-its-distinct-macroscopic-alternatives -->
+
+根全文核24a1fee note和job142791363516实际完整JSON：run46689141948/head29e6d34fea0ccb60ed8af8cd20f277bfb07e0d20，new_physical1、accepted b0_q0、wide_actual=null。真同观察原η.04464494585340284/κ1.3422586042562714/ball5.1655438507570064e−6/材.025839827676763565；末η.04466713953888379/κ1.3420022235108657/ball5.159771070672016e−6/材.025832787560477247。降κ/ball却Gram增加，paper如实分开。
+
+实际b1_q0η5.626465037777413/κ1.644027206514623/ball.06683319295062351/材.2869961896955749；b1_q2η5.627683552776086/κ30.781960304842684/ball.04772062368572538/材.2895084905302584。这些均有限材料/样D观察，无连续reach/整像/真D商证，也没有new wide selected。新费3677399629644ns，官15515782323/786578B/SHA6afb31d2a6d1b9daae08babd0044d4427ab88c82af95aba705f3f1bde2e59e85在17:18:26上传，原所有父费另保。
