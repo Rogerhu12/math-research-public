@@ -497,3 +497,14 @@ C¹时间取值C²空间由统一线性空间平滑及时间平滑合法把已�
 新7d90d15c3126f5ffe430f2b85e8e465cceb2cbf7全文核。endpoint q c≥0时单位axes小圆半径sqrt(2c/(1+c))，q=(1,0)全消、c0半转两lift分别保；imag(q_s)=[s(1−s)(a+b)+2s²v]/(1+s²)。R矩阵χ度2，因初polar两行旋转Frobenius norm恒定，平方拟合仍度2而不是4；5定相可读，导数半角quartic五系数逐项推核。浮点roots只作提议，无严格最小声明。
 
 同时间分母(1+s²)²的五矩阵先degree7升阶再除正weights，得八端切框控制；真实拟合把所有邻边共享节点和两实际网放进同一全球Cartesian列，初节点增量0。任材点独立轴选择不授连续/闭合，真实拟合位置的全部六迹/时间Gram/κ/两序球/两宏幅才是后继选择对象。此稿未声称后继已实际运行。
+
+
+## 2026-12-01 — 两个真cap材料包在全空间二阶代价下的自由协方差与方差续解
+
+<!-- reviewed-publication-key: r940b-full-packet-variance-directions-on-the-returned-transverse-clock-sphere -->
+
+最终15d2648d00ec480c2d8d5bc6e37771dc9397383b五件全部根读，fixed_metric_cont独立全文审查并核最终修复。ad8983明确导入centered；ceb4b2在独立gg1/gg2先合入全部真实low-grid标签，避免later packet extrema未索引；每组新权/新时间都对同稳定donors[0]重算双O3，再比较真实新位置，不能把权重改进误算物理变化。
+
+Packet用C R^-1 SVD得≤9维cross空间与H正交余核，核内B半正定精确secular目标增量以logdelta读，top hardcase两向号都保，浮SVD阈值及实际cross漂移/两手性增量差报告。三个真包的cross0/.55/1实际他父及.2收缩为有限外部菜单，未称全外优化。完整H由真3Gram、II含−2κδg、原有序短弦及全部协Hess正代价形成；XYZ按scalar-column×3一致。
+
+恢复官15488927599/SHA6c4ceffe…与原七实父完整层；FullWeights(四axis,1.6,3,3)在物理0硬零；有图体另以同source.mp重读物理/材料，不混世界。三网61×89/83×127/111×163及新实时间，8序符球、两端注册及按相同标记权的material lower读取；sampleD明确非连续上界。WF345min、science独占checkpoint与原费分别记，尚待真实运行无资格声明。
