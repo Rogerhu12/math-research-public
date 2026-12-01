@@ -137,3 +137,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 true point-only转移把同域压回原degree p² plane，且所有projective方向含pure χ、源D=C均成立；relative H¹全被p灭。因此禁止源现在只是此指定plane上split的p²阶WC类。根新增top-pair single-axis L=br，未从原Sel_p(C) free block自动提取点或p² split类。[完整证明](results/R1082-the-original-two-generator-pencil-alone-bounds-genuine-point-norms-in-every-direction.md)。
 
 原二阶非零首位现可在完整global S_p上测试：精确最低v=3−2/N即whole通常Sha=0，下一可能值≥4−2/N。BK三次费用和Gauss/period全付，频度仍欠；继续真weight-one conjugate residual低度域中央输入，不能把裸有限angle非零充作此最低估价。[完整证明](results/R1082-the-first-genuine-arithmetic-digit-is-an-exact-valuation-of-the-fixed-cubic-torsion-fourier-sum.md)。
+
+原小p² plane现同时拥有nonzero usual dual norm与部分cap，二者由Q_b的互补u/v方向精确分开：u的two-slot cap，v-head由nonzero pairing强制survive。不是矛盾，不能把两组方向偷换；b=2得到exact common negative kernel。继续实际同场逆z donor或原arithmetic首位等号。[完整证明](results/R1082-nonzero-usual-norms-and-primitive-surviving-heads-on-every-mixed-field-of-the-same-small-pencil.md)。
