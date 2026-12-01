@@ -104,6 +104,11 @@ def integrate(o):
                 lower("edge_top_clearance",-q[2])
                 lower("edge_monotonicity",qu[2]*det(q,n)-n[2]*angle)
     norm_proof=None
+    if o.use_r440:
+        if head["sha256"]!="bee1c044cb35078b57ba952377308f6a259f870e02d08288ad357f6e359ba8fa":
+            raise ValueError("R440 did not cover these coefficients")
+        norm_proof="57bd5f0da499296d23406891b8dd96029000e0a954c90bdbebbb91d4679ca5fa"
+        assert Q(2641,1000)*RADIUS<1 and Q(3.7830798429126995)<10*RADIUS
     if o.geometry:
         previous=json.loads(o.geometry.read_text())
         if (previous["identity"]!=head["sha256"] or previous["mode"]!="geometry" or not previous["whole"]
@@ -126,6 +131,7 @@ def integrate(o):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("packet",type=Path);p.add_argument("out",type=Path);p.add_argument("--expected")
+    p.add_argument("--use-r440",action="store_true")
     p.add_argument("--geometry",type=Path);p.add_argument("--angles",type=int,default=1024)
     p.add_argument("--split",type=int,default=4);p.add_argument("--tau",type=int,default=32)
     a=p.parse_args()
