@@ -21,8 +21,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 06:39:38 UTC，main 3ba8075142e058b34cf30c8a0b9bd1688e132795。
-私库：2026-12-01 06:39:38 UTC，main 606bc5bd76f89d966eac90662c1782435ffe52a2。
+公开：2026-12-01 06:39:40 UTC，main 0bde9e0b8c5f2c280fde1fb11805c6266df98b69。
+私库：2026-12-01 06:39:40 UTC，main 606bc5bd76f89d966eac90662c1782435ffe52a2。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -36,7 +36,7 @@
 
 当前完整证明与旧读点保在下方全文档链。固定K=−959的[regular inert ℓ](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)任意预定深度可让研究p生成、ℓ处H¹=0，p处整正规基保持whole usual；原完整首矩任意非零即Sha[p∞]有限。bad下已付整二阶矩与真X²根；再以全positive usual一阶mixed Heisenberg处方选同ℓ，得真X³根及primitive endpoint。AO/高度、参考供者、双7读数及平方恢复均保旧档；没有给指定原矩非零。
 
-当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。真137 twisting map、split regularℓ single-ray及Λ[Δ]整theta投影已付，原首矩只损固定c_p；split源有uniform finite ordinary及完整一/二步fixed-norm neighbor。inertℓ源两步Cartier已付，反指标reference使高theta固定并由全raw trace去ℓ+1分母，第二Fourier壳首digit在有界指标真零。level32 W四分之一平移trace仅留Gaussian f⊗f且无需D。两种ℓ均保原全标；指定完整neighbor/CM值非零仍欠。
+当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。真137 twisting map及split regularℓ全通常桥已付。普通谱投影只损固定c_p，至原椭圆首矩的Shimizu/Petersson/无穷处归一仍须付。split两single-rays真S²差全指标零增广，第一层为Y u Uℓ²Gℓ，Gℓ是保136/两32的固定层完整角加权neighbor和；原根倍数单位。inertℓ取inverse reference使上theta固定，全raw trace去ℓ+1分母，两p-Cartier及固定模给同一有限Fourier读数。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。指定完整角和的global投影非零、以及至原moment的全部归一尚欠。
 
 ## E389：原bad下同一通常整群
 
@@ -56,6 +56,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-full-quaternary-neighbor-relation-every-fourier-index-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-conjugate-split-rays-entire-first-order-fixed-form-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[full-quaternary-neighbor-relation-every-fourier-index](results/R1082-the-full-nonsplit-quaternary-neighbor-operator-at-every-fourier-index.md)：完整q²+1邻居保真标与F(qx)=sF(x)；三类向量所见邻数分别q+1、1、q²+1，故每个指标均有(Tq^O−q)Θ=s⁻1Tq²Θ。split/inert两源真实s和det分别保留；在固定上theta处给单位，但不与加权首边或移动primitive投影交换。
+[conjugate-split-rays-entire-first-order-fixed-form](results/R1082-the-two-conjugate-split-rays-give-one-fixed-level-angular-form-through-the-entire-first-order.md)：同q两single-ray的真S²差在所有n零增广；逐向量两digits差−d(Nt)去path scale，全部端点交数消去得S²(h+−h−)=Y u Uq²Gq，Gq=(1/8)Σd(Nt)Θ(Mt)在固定层。固定原根系数uα³/(α−β)单位；crossed toric输出含原torsion parent而零，仍保全局归一缺口。

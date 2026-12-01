@@ -329,3 +329,5 @@
 已证明：inertℓ取ref Z⁻¹使高θνΛ固定。原End(O+ℓOs)经真距离2球，even含v0的frame给ℓ²；binary尺度−ℓ⁻1及low完整norm修与两(ℓ+1)裸质量合成−raw Tr_{ℓ²/1}，无ℓ+1分母。两coset壳中Fourier项首digit在固定有界指标按完整circle乘积rational而零；余原完整angular neighbor，不宣其非零。 [完整证明](results/R1082-the-inverse-reference-angle-and-the-complete-trace-to-the-fixed-upper-theta-form.md)。
 
 已证明：完整q²+1邻居保真标与F(qx)=sF(x)；三类向量所见邻数分别q+1、1、q²+1，故每个指标均有(Tq^O−q)Θ=s⁻1Tq²Θ。split/inert两源真实s和det分别保留；在固定上theta处给单位，但不与加权首边或移动primitive投影交换。 [完整证明](results/R1082-the-full-nonsplit-quaternary-neighbor-operator-at-every-fourier-index.md)。
+
+已证明：同q两single-ray的真S²差在所有n零增广；逐向量两digits差−d(Nt)去path scale，全部端点交数消去得S²(h+−h−)=Y u Uq²Gq，Gq=(1/8)Σd(Nt)Θ(Mt)在固定层。固定原根系数uα³/(α−β)单位；crossed toric输出含原torsion parent而零，仍保全局归一缺口。 [完整证明](results/R1082-the-two-conjugate-split-rays-give-one-fixed-level-angular-form-through-the-entire-first-order.md)。
