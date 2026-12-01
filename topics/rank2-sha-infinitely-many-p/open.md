@@ -114,3 +114,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 
 已证明：同F的−p与−137p在ST2022 Th9.2同2/∞型、同真rational quaternion line给b_137p=b_p r_p²，b_p≡−1/4unit而b_137p≡0 ⇒r_p∈pZ_(p)。原endpoint J=d^(p−1)√d L(Fχd,p)/L(F,p)∈p²，2U≡χd(p)J/p²−(r_p/p)²。完整固定d除点/∂^(p−2)wp式与原CLS normalizing J=d^h c_p⁺(E137)/c_p⁺(E1)；真σ(5z)/σ(z)^25、SS D^p=0与Wilson给参考c_p⁺(E1)≡1/4，故非平方c_p⁺(E137)/p²即原whole Sha有限。无穷非平方未付。 [完整证明](results/R1082-a-square-obstruction-from-fixed-gaussian-torsion-for-the-supersingular-quadratic-coefficient.md)。
+
+已证明：补#202可早停而非已到末点的缺口：指定原ξ代表x，当y=x时冻结x、探独立正类，并用同一primitive T的真κ_z²交换子在新t留非零socle；旧全数组顶少一位，完整pW=ΣBc与整导子除法给新w≤w+1。y≠x照常检测不增w。首q全部Sha socle正，odd CT迫socle⊂zS，故d−2≤r_q；初步x≠y零费，最多d−3次加1，总w≤r_q+d−3≤e−3。真实到j=d−1、H_n=kx；无穷私标可避，未证明ξ不存在。 [完整证明](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。
