@@ -65,7 +65,7 @@ H40双环run46538497875/官档15434139742/15547589764ns，1/4/16子格已测两�
 
 9源main22a7f0df保真85，6真spin/18×3广XYZ和中心动，原12角全留；旧固定轴圆筒+轴相ψ类η>1.6仅限该类。
 
-[真螺旋g的闭测地纬圈演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)：Xs=vT±HB，曲率/挠率一阶周期CK给正宽、全角、全部三Gram精确的非平面环带及两号.094点法球；非整壳reach。全径/帽/跨远片仍须接。若整个正曲率纬叶保持平面，强迫同半径圆/原圆螺旋管刚性；当前非平面XYZ保留。
+[真螺旋g的闭测地纬圈演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)：Xs=vT±HB，曲率/挠率一阶周期CK给正宽、全角、全部三Gram精确的非平面环带及两号.094点法球；非整壳reach。全径/帽/跨远片仍须接；新正K帽相对框二重积分界保两帽自由刚姿，近g版本必须实际两jet连接/形算子，不能微分C0误差。若整个正曲率纬叶保持平面，强迫同半径圆/原圆螺旋管刚性；当前非平面XYZ保留。
 
 ## 持续工作
 
