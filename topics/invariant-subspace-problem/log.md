@@ -249,3 +249,9 @@
 - HB−HC=η(1+2eL)、θ²−1及ieta恢复全字面；θ1星值全部真五行/D含nu/q核准，C行r0=0使完整PC/EC无D。2gm²EC=hE5六次与8gm4PC=P8精确比例、全模5系数和4短除终常数3全手核，固定13列adj给原EC/PC ordinary1。
 - BC同时交换η/δ/θ符号，真实nu/q不变；θ±1单位证与θ²−1普通产品拼合保全nil。全部L/η/旧星支持差和D(θ−1)、D(θ−1)^2费用、4150全恢复/trace/D/v尺度均保。只付共同头ideal1，不倒单头、不依赖eta0或δ逆、不宣整Ψ/311空性。
 - 4158已真push2d9f7f71a3d853d563edb48835d2c0fb4ca84a47于12-01 00:19:08.742310，真pull/read444f080f1e11082036a4b713ca3bfc44d1607dba于00:19:05.342098，两README无差异。完整Ψ-P2/D与其余ξ相容、unit211原N/rest和四邻点迹free九元续；未登记新FIRST，私库真pull缺口如H。
+
+2026-12-01 08:29 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4160 canonical533c62caaef78b7772111a318271896f5459802c，15171B/467换行，SHA256c5959353200477430964f98dfe7e8c5508cc06fe0b7f3a44d8ff9a7367e270dc。root/literature各全文独审，前置c73/3935完整已核；0程序/import/AST/pilot，未改稿。
+- 全BG收缩、r4最高恒等、R/S两个齐次四次及primitive全∞反向全核；固定Kinv00项付trace常数−1/64、九基和完整ET/ER/Xi/ΔC/E费用。原Crem六对角手核trace，四det1、六pivot−2/末行双负给固定D9=5mod7；旧D10为九minor线性组合，普通adj保全nil。
+- 真实CW nw六整列lambda=2mγw²Dw及独立m/primitive选择误差全核；只辅助系数归一得16×9、增广minor全原尾，实际CW定义保时才双向，原P16/Ew/同m/K/尺度继续。open原63474B完整归档，再压rankH4历史与R271/Haar重复接口为约26KB；保每个开放/冻结范围与精确来源链，特别P_K∞保E∞仍开，省略不关闭。
+- 4159首push非快进后立即真实pull --rebase，再核两README未变、第二次成功d550cb5458133377b8522b882a9ce0eef50ab895于00:22:04.665331；两实际pull分别2820dc904007d9bfb529653ff010931f19b788c9/00:21:59.103081和3055df19ac48ddc70ecdee11d44986b7390130d7/00:22:02.126642，均入回执/H。私库执行环境缺口仍如H；新N/rest及整Ψ全P2/ξ稿在审/续，无新FIRST。
