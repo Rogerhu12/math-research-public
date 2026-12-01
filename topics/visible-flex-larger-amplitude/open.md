@@ -165,3 +165,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1269：完整空间截圈两函数已打开，继续真实全bank
 
 [完整证明](results/R1269-exact-spatial-transverse-closure-from-three-unique-translation-controls-and-the-full-bank-interface.md)对Y=Uη+Z、||Z||∞≤.001用严格凸的整圈距离势之唯一三维平移控制a，得U=(Y−a)/|Y−a|的真实平均零，再积分成完整闭截圈；横长ρ、两端材料均值r(0)+r(π)=0精确。||Zv||≤.001时p>.95，投影单调保持嵌入。四quarter使用d=Γ(π/2)−SΓ(0)，无需raw镜对称；两高角频函数分别调p/b，六低period约束及旋转gauge明确。这里只闭合每个实际截圈，并接全真实CK/二jet接口，未闭全纵bank，未给新截圈旧reserve或全reach常数，亦无共同g收敛。继续非平三维全period物理bank，不回到R1268已排的两横行精确平面类；Run163全三维有限位置输入正在准备真实原预算科学执行。
+
+## Run163：完整双period三维实际输入，立即接原全预算执行
+
+[完整科学合同](computations/run163-periodic-torus-joint-frozen-metric.md)、[参数](computations/run163-periodic-torus-parameters.json)及[完整请求](computations/run163-periodic-torus-request.json)已登记；实际有限位置与π单位heading的共同C² Hermite通过四个真实S变换闭合，三空间分量都放开，仅八材料位置用cardinal投影固定。每个checkpoint携同一knots/P/d/dd/heading/a/k二进制原表；十二D1–3设计后只选一次、冻完整19200初始词与其真Gram，F1–3保持同一个g。原outer96/128/160/160/192/224、Krylov64/96/128/160/192/224、所有holdout/33+33+33+65+17及五整mesh不减。对实际有限初始面用全有理控制包络与八标签给D0上界/材料下界；解析R1267的reach和δE不自动继承。尚未科学启动，不以源码准备冒成功。接独立公共行政首次启动并继续整体非平bank/全连续共同g与管证书。

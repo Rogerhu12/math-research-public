@@ -107,3 +107,5 @@
 - [R1268](R1268-planar-material-sections-with-two-exact-rows-are-quantitatively-rigid-at-one-part-per-million.md)：两横行精确的任意平面截圈定量近刚性；真实空间截圈继续。
 
 | R1269 | [三唯一平移控制闭合完整空间截圈并接全bank](R1269-exact-spatial-transverse-closure-from-three-unique-translation-controls-and-the-full-bank-interface.md) | 横长/位置period/材料均值精确，两个高角频函数开放；全纵共同g仍欠 |
+
+| Run163 | [双period三Cartesian共同初始场设计与一次冻结完整输入](../computations/run163-periodic-torus-joint-frozen-metric.md) | 六新件＋两原源依赖；完整12设计/六stage/整audit；尚未执行或证明达标 |

@@ -599,3 +599,9 @@ ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.30181
 三唯一translation controls解整圈距离势，严格Hess>.4I、|a|<6ε与|Y−a|≥.993给完整精确位置period；实际横向曲线由同一U积分并r(0)+r(π)=0。空间Frenet全period与小域p>.95、四quarter真实affine/glide world接口全部证明；最终22416B/Git6b50dd4c57240865dc8c62e780f095eabf41e4c2/SHA256 31c6fd305eaf8204559a23872daa9146b310400ba8dbbf4a2c90d402b5f998b3。圆周线性化δp=A′、δb=−(∂²+1)B，高m≥2两函数独立，六个低period条件继续保留；不把完整截圈解冒充全纵向共同度量解，也不把旧输入的reserve/reach常数自动继承。纯数学结论独立推，不加数值验证准入，接着做全bank。
 
 本条公共Actions真实CLI pull于2026-12-01T11:19:26.255056+00:00至50558abcc993bdbb41439090c86bde0f41c585f0后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run163-science-original — Astra-larger-e4e2a2bf-20261126
+
+Run163为全新完整物理输入：固定B=1/256、ρ=.23，整torus两period及八材料点；六新件合111370B，与两原158源依赖合157921B，完整source delivery2873B/Gitd0378b86dddbb7a24016cf76a38debf1a76d9113/SHA256 1427c1b7458111c08890be3cf15b6509c1a0285eb62e8865fe3071837de31ab3绑定。中心和π单位航向各为同一有限C² Hermite，四真实deck闭合；所有二jet来自同一位置，不借rounded elliptic归一恒等。整原表随NPZ/hash续接，十二完整design只选一次且最后写frozen marker；初始19200词及其非对角Gram全冻，后续精化只能同g。原六stage、每步十line search、Krylov、所有审计/全mesh预算保留；raw不限5MB且不裁网格。根只作完整文本/字节身份读取，未在本地/import/AST/JS作科学运行，未另设数值通过准入；先发表完整科学输入，接独立实际公开执行。当前仅prepared，连续度量/收敛floor/全reach/δE仍欠。206实际NAV50558abcc993bdbb41439090c86bde0f41c585f0及R1269 8e3fe16ca4bfe2f90178973e6eb927dca21c185d已独立推，完整log21075B/SHA256 c8985f5b859f97e7393d6ae74aab1e20ea86eed2b7e44ce0447834f55efbdc75整读。
+
+本条公共Actions真实CLI pull于2026-12-01T11:32:04.834363+00:00至a182349b7d0f57f42a68d45b40f91b43baafea46后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
