@@ -124,37 +124,8 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 [此前完整未闭门与新结论](OPEN-before-api-original-fixed-short-inert-two-point-readings-20261201.md)，逐字正常分卷，保留全部证明和旧档链。
 
+[此前完整未闭门及本卷新结论](OPEN-before-api-original-full-depth-supersingular-critical-selmer-bound-20261201.md)，逐字正常归档；旧未闭问题不作已解。
+
 ## 本卷新结论
 
-
-已证明：保持已供应的同一短惯性t不变，借全部最浅正则父点的真有限张成选择J使u(t)、Z(t)同时非零。其首惯性导出v_t为非零正号通常严格类、B_J(v_t,Z)非零。对同一全部137标与双32旗的整点Y，原Hall分解和实际增广格给res_J v_t=κ_zC(Σ binom(−i,r−1)s^iY)，以及δ_J(v_t)在固定C_t上由实际A_J点表示；两向共用同一Y和同一类。坏素假设经原完整Kolyvagin消失真正给短Hall的z_C整除，再显式扣除整迹项使第一点同时具两条零范数。未借增强精度更换原短t。 [完整证明](results/R1082-the-specified-short-inert-circle-and-a-least-depth-regular-circle-give-two-integral-point-readings-of-the-same-derivative.md)。
-
-已证明：原完整超奇异Coleman两分支的每个系数及未变形临界值均满足v_p a_(i+sN)、v_p h_(i+sN)≥d_p−s（i=1,p）。Γ−1的整上三角作用提高混合估价一格，原global有限首行补齐缺因子，真LT对数与逆代换保此估价。前p项的指数母函数确由第二分点群的c、c^p两个真实加性角色给出；在同一完整Galois复形加真局部行，其首可存项是残核到余核的一阶Bockstein行列式。未证明该原行列式的非零频率。 [完整证明](results/R1082-integral-weights-and-the-two-additive-characters-of-the-second-gaussian-division-field.md)。
-
-已证明：在原第二分点方向上，实际LT形式群到(p+2)圈给R=D_(p+1)−D₁−D_(2p)的Γ不变性；用真norm coherent多项式单位及互异q-Frobenius指数轨证明(D₀,R)是完整剩余局部对偶基，R在usual Kummer直线上为同构。R_X=(D_(p+2)−D₂)/2−B_(p+1)^p+D₁满足ΔγR_X=cγR。原完整g的极小global向量确可除第一次变形变量，所得κ_X的所有usual局部条件均成立，R_X(g)就是其local Kummer坐标；非零即d_p=2、原整个Sha(E137/Q)[p∞]=0。仍须证明无穷p上原g的该读数非零。 [完整证明](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)。
-
-已证明：对原给定短惯性圆C，真实A_C残余局部条件在旧t正是横截平面，整个Sel_z=严格正超平面H。新增惯性导子域H_n在旧t完全分裂，故原完整137/32标Kolyvagin点在旧位降下仍保持真正点条件，无额外z费。实际初Kummer深w_t+1给O秩1及whole usual Sha(A_C/K)=M²有限；H全正与整signed CT迫全部非零有限块偶长，故half length≤w_t<(p−1)/2，整个群被p杀，且d−2≤length M。此为同一指定短C的完整辅助群，不宣称原E/Q已完成。 [完整证明](results/R1082-the-full-usual-group-of-the-specified-short-inert-norm-kernel-is-finite-and-its-even-blocks-have-half-length-at-most-its-actual-hall-depth.md)。
-
-已证明：固定原短惯性t₀及其C，不抬高p∥t₀+1：原最浅J的横截Selmer有一个长度h+1的长块及d−2个真二槽短块，h≥e−r，故其实际三槽底恰kv₀。新正则χ可保持全部普通一级/二级矩阵，而任处方真正横截混合二阶行；原全部Hall导数在每个η+aχ上的深度统一≥r−1，最低项P_t(a)为次数≤r−1的实际多项式。真三槽配对的次数<p恒等式令其导数模kv₀遍历H/kv₀。因此任指定x∈整个严格H可在单个新增正则平面中由实际首导出值张成，原固定A_C的整个z-Sha socle在一个正则合成域点化。未把短t的长块冒称满p块。 [完整证明](results/R1082-spanning-the-whole-transverse-space-with-the-original-derivative-at-one-fixed-short-inert-prime.md)。
-
-已证明：保持同一最浅regular J和原短惯性C，对任正号D_J(x)可选pure regular L，使整个通常Sha(A_J/K)[p∞]在L上单射而该类在固定CL上消失。真实t₀惯性作用于横截二槽上项sσ，和严格负底平移的一次交换子处方横截行，同时固定全部ordinary A_J^∨[p]及完整box治理资料；full finite norm因此对旧整dual Sel_p满，CT给整个旧群单射。原完整娘点在CL基变后则给同一D_J(x)的真点化。多类可在共同regular合成域同步，未把水平保留与竖直消失移到不同强素数。 [完整证明](results/R1082-preserving-the-old-faithful-group-and-splitting-a-specified-class-after-adjoining-the-fixed-inert-circle.md)。
-
-已证明：同一指定短C、同一真实regular J、同一完整137/32/Hall点Y的导出v_t，在CJ所有p个异于C的度p子域上都给实际A_C点。对h=gs^a、ab=−1，整点Q_a=z_h(b_j(s)Y/z_g−b_j(g^b)Y/z_g)由真Kummer不变性和b_j(1)∈p证明整，且(p/z_h)Q_a=(p/z_g)b_j(s)Y−pR_a；无需bad或v_t来自基域点。其真实norm=(b_j(1)−b_j(g^b))N_sY保原Euler。结合已证固定t张成，在一个regular F中每个与C互补的D都使固定A_C整个z-socle cap，真正dual cor像因此落z_C^∨Sha(A_C^∨/K)。未提供该像外的dual norm。 [完整证明](results/R1082-the-same-inert-derivative-is-represented-by-an-integral-point-on-every-complementary-cyclic-graph.md)。
-
-已证明：在真正ψ算术点，原全局relaxed类由非挠点局部log和完整互反均为usual，原最大余子式整向量∈I_ψ^(r−1)，r为整个原usual Selmer余秩。第一分点圆盘s=w^(p²−1)/p上真norm给F(1)=(p+1)F(0)、LT给L=(1−s)V且V(0)=V(1)=1。原未剪临界值的精确归一A_m=p^(m−1)h_(1+Nm)/binom(qm−1,m−1)有逐阶统一尾估，首行A₀=(p+1)a₁；原g前r阶恒消。其真实二阶C₂为保全部2/137标的显式收敛对数积分，C₂非零即可r=2、原whole usual Sha[p∞]有限，允许任何有限估价；未证无穷p非零。 [完整证明](results/R1082-the-genuine-arithmetic-point-taylor-expansion-of-the-complete-supersingular-elliptic-unit-on-its-first-division-disk.md)。
-
-已证明：由Schneider–Teitelbaum真正局部Fourier同构，原f=dlog g/dz给唯一Φ-解析分布μ；完整q点norm严格给μ|pO=−p⁻¹[−p]_*μ。原primitive M_g(U)在同一个闭权盘解析，实际Euler因子与factorial/Ω/binomial比例J_(p^a)的极限恰p，故原C₂=pM_g″(0)/2=pN²μ(1_O×log²〈x〉)/2。辅助真实norm-fixed β−w只校准共同因子，不代原g。U=1的完整h_(p²)由绝对Euler积非零，故原真算术点零阶e有限，且e≥usual余秩r。仍须无穷p的e≤2或C₂非零。 [完整证明](results/R1082-the-primitive-supersingular-mellin-moment-and-the-finite-order-of-the-original-arithmetic-zero.md)。
-
-已证明：同一原完整g的权p²最高临界值h_q=a_q总在p²内，且真算术二阶满足C₂/p²≡h_q/p²≡a_(1+3N)/2≡−a_(1+2N)/(3p) modp，比例严格为1。由F(1)=0、已证低系数消失及真一次积分=0，F/p³的残多项式被迫为c·s(1−s)(1/2−s)；完整过收敛尾与log端点的两次分母均已控制。于是v_p h_(p²)=2给原C₂非零及usual Sha有限，但零digit仍允许char0 C₂非零，频率未证。 [完整证明](results/R1082-the-value-of-weight-p-squared-and-the-leading-digit-of-the-true-arithmetic-point-second-derivative.md)。
-
-已证明：原h_(p²)/p²（亦C₂/p²）的首位严格满足2·(h_q/p²)^(1/p)=A²([z^(3p−1)]K₂+2B_p[z^(2p−1)]K+B_p²h_p) modp。三项实际对应同标L(barψ^(3p+2),3p)、L(barψ^(2p+1),2p)、L(barψ^p,p)，所有2/137、周期与平滑因子沿原公式保留。真实LT群律混项指数皆被p整除，且总度1 modp²−1，延长H比较至3p；未知纯p次系数恰由原两个普遍整除消掉，两处分母都已付。没有证明指定三项剩余和在无穷p非零。 [完整证明](results/R1082-three-mixed-gaussian-critical-values-of-linear-weight-read-the-first-digit-at-weight-p-squared.md)。
-
-已证明：在原lemniscatic参数t、真二挠平移A(P)=Z(P+T₀)、Frobenius变量w=t^p中，特征零椭圆对数的整个p²以下整截断满足z(t)≡A(P)+a(1/(2w)−S(w)) mod(p,t^(p²))。每个被p除的原系数由一进位付分母，Wilson精确给(c_r/p)c_m=2及c_r/p=−ka，故Frobenius校正的尺度和符号均保原differential。p²项恰首次估价−1。本式不宣称原Selmer判据已非零。 [完整证明](results/R1082-a-frobenius-expansion-of-the-original-lemniscatic-logarithm-up-to-its-first-nonintegral-degree.md)。
-
-已证明：保持p∥t+1的原短t：所有t分支的global relaxed局部像L=L^⊥，finite交F₀=Rlocg⊕kZ使横截余商A为单循环J_e。L/F₀是A→A^∨的交替图，实际G和c皆等距；在c本征循环生成元上不变性与交替性强迫整图恒0，所以全部A都是真transverse局部像。global不变元必须降至严格H，故生成元为满p块；原浅娘保留的≥3槽已足以读其真norm=kv_t，整个M^t=R⊕J₂^(d−2)。同一δ_C(v_t)还得到来自Sha(A_C/J)[z_C]的真实cor源。此处不再需268的更深精度。 [完整证明](results/R1082-dihedral-duality-gives-the-full-transverse-finite-norm-even-at-the-original-shallow-inert-prime.md)。
-
-已付原短C的完整ordinary norm=ky_C，以及同一J的实际negative两槽norm测试；仅有ky_C为范数不自动给其负号提升。当前需使(g+ker cor)∩rad B_(J,C)非空（可解必y_C∈K1，且不会三槽提升），并保该源在所需第二transfer中的配对。[完整证明](results/R1082-the-fixed-short-inert-circle-supplies-an-ordinary-norm-with-a-two-slot-test-for-a-negative-faithful-norm.md)。
-
-新t的实际二阶有限读数已给δ_JZ在该C的真分裂（等价Z为JC/C点范数），其H恰K1；这同时令普通有限cor像正号落K1，故并未给与δ_JZ非零配对的同源范数。继续保同一实际点来源寻找该配对，不能挪用原t₀的u(t₀)单位。[完整证明](results/R1082-a-new-inert-prime-detects-the-second-finite-coefficient-and-makes-the-fixed-negative-point-a-true-norm.md)。
-
-原固定短C的整个负椭圆Sha已明确为忠实负群，且对z²保各偶长块一半；若原忠实首类y_C不等于严格正点X₀，则实际β_X₀≠0并有真正负CT对偶。下一门仍是该同一对偶从指定CJ的通常cor来源，不能以有限非退化替代norm。[完整证明](results/R1082-the-full-negative-elliptic-cassels-tate-group-over-the-original-short-inert-circle.md)。
+原输入已加强为整个p^B层估价：同一A_(p^(B−1))的v≥2B+log_p|Sha[p^B]|。只需无穷p各存在某B满足v<4B即可whole有限，v≤2B+1即可whole为零；原h_(p²)估价2或3均充分。C₂任意有限非零估价又界整个Sha阶≤p^(vC₂−2)。需原g的实际估价上界或C₂非零，有限阶存在和改选unit仍不能代替。[完整证明](results/R1082-one-complete-supersingular-critical-value-bounds-the-full-usual-selmer-group-at-every-prescribed-integral-depth.md)。
