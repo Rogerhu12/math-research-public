@@ -1,6 +1,6 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 17:09:32 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 17:11:06 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/1ea90b7b8fd3204e18d4bc25afb9a7fafd0b0e7e/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
@@ -32,6 +32,8 @@ geometry43584188751/26仅在同η0 wholecore+caps C0≤1e−4、|δν|≤1e−5�
 
 - 原2548有限p试探已对71频带、两个真实切口和不变全∞付费；其中内端新增费用小于.113308797，∞小于22.86534；有限体和外端宽，其他负区、正侧和完整反向回馈仍待。
 
+- 全32893改列格同一正负原trial，左B高<.704264、各真mean<.718714，同一96头逆后分别<4.015及<4.097。其余格、逆腿、高输入与闭面未付。
+
 ## 正在闭合的主线
 
 POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCHARTS/RAW96已成。R154五负根、R169负particular、R164/R162 DtN onto/逆61375、R179齐次height返回均保；它们不免真正96⊕∞物理Schur与非线性同解匹配。
@@ -44,7 +46,7 @@ R276在新split域重付全部scalar/Gram/high频/compactness与真根-谷-外�
 ## 正在运行和接收的实际CI
 
 negative full46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）48job/16并发，覆盖余2931×128、排除142已有/pilot；positive full46647515267/1（event12479506d591ce4ef08139a7d710cd668818a088）93job/177组，覆盖余213948列格。源/CUTS/385态不变，任务每25分钟pull核规则。
-17:12实际重读48/93全job页：负44success/4running，正82success/9running/2queued。16:17新增39原完整日志（root10负、positive29正）已全部原字节/SHA持久接回，R311接完整76job；新成功任务另作接收，旧成功科学不重跑。所有stream/terminal/identity与准入齐才消费；原pilot/逐片记录保历史。
+17:09实际重读48/93全job页：负44success/4running，正82success/9running/2queued。16:17新增39原完整日志（root10负、positive29正）已全部原字节/SHA持久接回，R311接完整76job；新成功任务另作接收，旧成功科学不重跑。所有stream/terminal/identity与准入齐才消费；原pilot/逐片记录保历史。
 R266完整3073格及全部旧right接收已成，R312新GΓ独立收费全稿亦成，均有原字节/SHA/Git blob待逐条登记。R292另一joined目标1350+52格持久，失联只续缺失。R304/305/306/307/308全稿已Git blobs；R309新有限Hermite、R310四强正列、R311全76接收、R314新低lift继续。17:08实际exec重试仍不可用，API逐差/提交继续，恢复须两仓actual pull。
 
 ## 其余路线
@@ -59,4 +61,5 @@ R266完整3073格及全部旧right接收已成，R312新GΓ独立收费全稿亦
 
 
 
-<!-- astra-api-read --> 接口逐差已核至b2f933e82e3ffe4f10b08825ff6c4e8fa224ae5c；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
+
+<!-- astra-api-read --> 接口逐差已核至77d3c2631e6729e9171282035603a50d810e348a；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。

@@ -518,3 +518,5 @@
 - [R302. 四个自然根方向仅需九至十二个真实正混合列的径向误差](results/R302-four-signed-natural-returns-with-nine-to-twelve-positive-graph-columns.md)：保持R288全部32列合成负根中心及同号hG，在同一有限stable切片中精确消除真态与试探共有的t/2。保留九、十、十二个正径向列时，余下原列在整个右输入上的联合腰费用分别低于.023、.005056、.00001499。
 
 - [真实负相邻片2548的十二阶试探和完整双端费用](results/R300-complete-degree-twelve-trial-on-the-actual-adjacent-negative-cubic.md)：在真实2548负片保留原相位、两次J与独立均值，完整接收新十二阶有限试探、两端状态增量及原无限尾；新试探两端/普通体源均有实际有向价，wide上界尚不足全门。
+
+- [A physical four-column trial on 257 positive subcells and its normalized low head](results/R304-257-physical-subcells-and-the-supported-low-head.md)：257真实正格四伴改动，原37全L raw<.707142、各mean<.541908；并原全部root/terminal/pilot及R303，归一96头偏差<.824575，逆<5.701。
