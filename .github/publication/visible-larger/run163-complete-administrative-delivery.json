@@ -1,0 +1,251 @@
+{
+  "schema": "run163-final-independent-administrative-delivery-v1",
+  "prepared_utc": "2026-12-01 11:37:16 UTC",
+  "repository": "Rogerhu12/math-research-public",
+  "original_scientific_source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+  "status": "COMPLETE_ADMINISTRATION_PREPARED_MAIN_REQUEST_INACTIVE",
+  "files": [
+    {
+      "role": "Run163 complete immutable topic metadata census",
+      "path": ".github/administrative/visible-larger-run163/run163_topic_metadata_census.py",
+      "name": "run163_topic_metadata_census.py",
+      "bytes": 11970,
+      "sha256": "cea92c598ce9a8586da4ca8977160724eab44fcffb707f81e9eb070e568327db",
+      "git_blob_sha": "da249ae90dbaac714f44463768065d41a47e8a2e"
+    },
+    {
+      "role": "Run163 complete administrative common source",
+      "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+      "name": "run163_admin.py",
+      "bytes": 21271,
+      "sha256": "cc4c9325e385783b083f45f94fadfe36efbb4b4dc7946528084d1518bf0bb303",
+      "git_blob_sha": "f686ab4c46a328961150a30add5f5551ba2c6f38"
+    },
+    {
+      "role": "Run163 original full-budget administrative producer",
+      "path": ".github/administrative/visible-larger-run163/run163_producer.py",
+      "name": "run163_producer.py",
+      "bytes": 18601,
+      "sha256": "2fae3e0fb7cf5af74bdc1dc22d1616e242db93316d6cc3fce99e27ef80b89edd",
+      "git_blob_sha": "e351974dcad969feb4713c0d20b28a91e43925a8"
+    },
+    {
+      "role": "Run163 complete actual artifact receipt and continuation source",
+      "path": ".github/administrative/visible-larger-run163/run163_after_upload.py",
+      "name": "run163_after_upload.py",
+      "bytes": 26628,
+      "sha256": "1653d6e67f4fef1ed361b751f7865b57113499182c1f10a90fa60eb7f2d2f03d",
+      "git_blob_sha": "6724204ab2bcb64b00b773f207f544c0b99bcf86"
+    },
+    {
+      "role": "Run163 full original independent public workflow",
+      "path": ".github/workflows/visible-larger-run163-periodic-torus.yml",
+      "name": "visible-larger-run163-periodic-torus.yml",
+      "bytes": 18007,
+      "sha256": "4c5451d4ac3b07d067c1bac00bad4ade97428503bd9fb2c64d9cd8bd21f0a0e7",
+      "git_blob_sha": "88a339c07e7bfa42b402927e361ab1567316408b"
+    },
+    {
+      "role": "Run163 complete reviewed administrative configuration",
+      "path": ".github/administrative/visible-larger-run163/run163-admin-config.json",
+      "name": "run163-admin-config.json",
+      "bytes": 3472,
+      "sha256": "3a705c299be8185e6625f53f99e65c9ed71597d1aff2ff4460df39c1f0475d0c",
+      "git_blob_sha": "7abbc39f2431c24c7c6f2f96d47ad0f5961a03fd"
+    },
+    {
+      "role": "Run163 complete original administrative protocol",
+      "path": ".github/administrative/visible-larger-run163/run163-administration.md",
+      "name": "run163-administration.md",
+      "bytes": 14247,
+      "sha256": "74b4d8488a20acc4633be9cb2885a2e50fcf9cffaf2a80b1fcd407515d66b3b8",
+      "git_blob_sha": "d32e88dd57b0fcb477d886b19f17ac472b0995b3"
+    },
+    {
+      "role": "Run163 complete once-only original CLI first-launch source",
+      "path": ".github/administrative/visible-larger-run163/run163_first_launch.py",
+      "name": "run163_first_launch.py",
+      "bytes": 20340,
+      "sha256": "4908b0e82aaa5e8249e55f460a34cce66b6ad5f6dede046916078cca78d7559e",
+      "git_blob_sha": "9698b4a0ec82b6642d21ce27878769bd9021827b"
+    },
+    {
+      "role": "Run163 independent public once-only first-launch workflow",
+      "path": ".github/workflows/visible-larger-run163-first-launch.yml",
+      "name": "visible-larger-run163-first-launch.yml",
+      "bytes": 3623,
+      "sha256": "980a6a158158c62efe3b13dcd635d6812e9ac0ac249a018fb75be0219fbf0dd6",
+      "git_blob_sha": "8400cca71ca404b1a54198a03c2ecf80304a869f"
+    },
+    {
+      "role": "Run163 complete original packet manifest",
+      "path": ".github/administrative/visible-larger-run163/run163-packet-manifest.json",
+      "name": "run163-packet-manifest.json",
+      "bytes": 11447,
+      "sha256": "e2ce5a21d31fe4995c1ad48bd615053a18c39d809bb19e5551653450c0f08915",
+      "git_blob_sha": "54e8c74c0e8e600ccbcf3f8a12dce6159904017d"
+    },
+    {
+      "role": "Run163 INACTIVE main first-launch request",
+      "path": ".github/administrative/visible-larger-run163/run163-first-launch-request.json",
+      "name": "run163-first-launch-request.json",
+      "bytes": 1481,
+      "sha256": "b333061161578485bc6bd513613eca46ef831b3527a757781e74af0445456622",
+      "git_blob_sha": "fbb958bdea9a40468c9920a94201a8368eb1cee6"
+    }
+  ],
+  "administrative_file_count": 11,
+  "administrative_whole_bytes": 151087,
+  "scientific_files_already_published": [
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_geometry.py",
+      "bytes": 15794,
+      "sha256": "ca9d474c9811e450ba445c68ef11579f38adcadaacff386a0a72166a7480b09a",
+      "git_blob_sha": "4000c94cf90a49e3304635703218354391d4a812"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+      "bytes": 16411,
+      "sha256": "35489d7fe9fb0d3e8f36153d340835bfca2d1af4c8b777d53c8332c3086ca02c",
+      "git_blob_sha": "83256b9aaa29ae09cf9977d702e746d56f4d6519"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_audit.py",
+      "bytes": 26874,
+      "sha256": "04c4773dba99a1738a5ecfd2b79fb9d131bb2314c7a94e0fef5ba1dd31f94dca",
+      "git_blob_sha": "fd060be68a2063e43690756933780c85e58eb91c"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-joint-frozen-metric.md",
+      "bytes": 16780,
+      "sha256": "b6ec423ea61c07a141ef0db7f8f7009293522358684ac4cab1b9dc31b8980d7e",
+      "git_blob_sha": "38bc5a576d913b43fc516e56e152cab3440eeb33"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-parameters.json",
+      "bytes": 13487,
+      "sha256": "36872980c0ae043d5f2a52f13b80812a761fee3671ed3492f95541a72a9dfd68",
+      "git_blob_sha": "68a124a331e0259ae51590d32d55504a96d4dd3f"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "name": "request",
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json",
+      "bytes": 22024,
+      "sha256": "1ddd4f7286019ea69e98682d452e940407d9bd5a2420939fbf1425937b29e5ef",
+      "git_blob_sha": "ad867426fd1f69b9b3b35f19359f0e5991a883fe"
+    }
+  ],
+  "scientific_author_final_delivery": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-delivery.json",
+    "bytes": 2873,
+    "sha256": "1427c1b7458111c08890be3cf15b6509c1a0285eb62e8865fe3071837de31ab3",
+    "git_blob_sha": "d0378b86dddbb7a24016cf76a38debf1a76d9113"
+  },
+  "packet_manifest": {
+    "role": "Run163 complete original packet manifest",
+    "path": ".github/administrative/visible-larger-run163/run163-packet-manifest.json",
+    "name": "run163-packet-manifest.json",
+    "bytes": 11447,
+    "sha256": "e2ce5a21d31fe4995c1ad48bd615053a18c39d809bb19e5551653450c0f08915",
+    "git_blob_sha": "54e8c74c0e8e600ccbcf3f8a12dce6159904017d"
+  },
+  "inactive_main_request": {
+    "role": "Run163 INACTIVE main first-launch request",
+    "path": ".github/administrative/visible-larger-run163/run163-first-launch-request.json",
+    "name": "run163-first-launch-request.json",
+    "bytes": 1481,
+    "sha256": "b333061161578485bc6bd513613eca46ef831b3527a757781e74af0445456622",
+    "git_blob_sha": "fbb958bdea9a40468c9920a94201a8368eb1cee6"
+  },
+  "source_review_checkpoint": {
+    "role": "Run163 complete original administrative source-review checkpoint",
+    "path": ".github/publication/visible-larger/run163-admin-preparation-checkpoint.json",
+    "name": "run163-admin-preparation-checkpoint.json",
+    "bytes": 12072,
+    "sha256": "d3ec249c4a866fe8cb49d14057b4000334c01fc66206c321ff32df727d125a59",
+    "git_blob_sha": "33f2b18e909786e23f172c3f347721373fe7944c"
+  },
+  "source_preparation_basis": {
+    "head": "54f18cf610b378db327376639c85a0028306f793",
+    "tree": "073d12d12a26635af47b3a8e1a675746fa46ce4b"
+  },
+  "ordinary_cli_publication": {
+    "required_scope": "All eleven .github files listed here, byte-identical; the six Run163 scientific originals are already published at S and are not modified by this administrative packet.",
+    "new_paths_to_authorize": [
+      ".github/administrative/visible-larger-run163/",
+      ".github/workflows/visible-larger-run163-periodic-torus.yml",
+      ".github/workflows/visible-larger-run163-first-launch.yml"
+    ],
+    "root_exclusively_owns_refs": true,
+    "main_first_launch_request_remains": "INACTIVE / DO_NOT_START",
+    "administrative_A": "Actual commit after root's ordinary CLI publication; not guessed in this delivery."
+  },
+  "actual_launch": {
+    "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+    "control_ref": "visible-larger-run163-control",
+    "launch_ref": "visible-larger-run163-launch",
+    "workflow": ".github/workflows/visible-larger-run163-periodic-torus.yml",
+    "bootstrap_workflow": ".github/workflows/visible-larger-run163-first-launch.yml",
+    "request_path": ".github/administrative/visible-larger-run163/run163-first-launch-request.json",
+    "root_activation_edits": [
+      "Set admin_source_commit to the actual independently published A.",
+      "Keep exact published S, manifest whole identity and launcher_source_sha256 from this request.",
+      "Set authorize to START_THE_COMPLETE_ORIGINAL_RUN163 only in the dedicated launch-ref copy.",
+      "Point the separate control ref at A; ordinary push the active request on the launch ref. Main stays INACTIVE."
+    ],
+    "initial_inputs": {
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "actual A",
+      "root_run": "",
+      "phase": "design",
+      "parent_run": "",
+      "parent_attempt": "1",
+      "parent_phase": ""
+    },
+    "first_cli": "gh workflow run visible-larger-run163-periodic-torus.yml --repo Rogerhu12/math-research-public --ref visible-larger-run163-control --json",
+    "attempt_semantics": "Upload the actual intent first. One POST only. Preserve actual returned run URL/stdout/return code; never infer child PID or completed science."
+  },
+  "final_source_review": {
+    "original_producer_namespace_only": true,
+    "complete_original_scientific_budget_unchanged": true,
+    "request_environment_equals_config": true,
+    "eight_final_science_file_identities_bound": true,
+    "workflow_has_only_two_original_Run158_source_dependencies": true,
+    "common_HANDOFF_literal_is_163": true,
+    "GET_retries_only_no_POST_retries": true,
+    "full_raw_NPZ_heading_mesh_parents_untrimmed": true,
+    "missing_receipt_recovery_uses_actual_full_raw_and_original_worker_result": true,
+    "unresolved_current_gap_cannot_become_fresh_design": true,
+    "complete_topic_census_no_truncated_contribution": true,
+    "no_science_local_AST_fixture_preflight_or_replay": true
+  },
+  "final_revision_notice": [
+    "The final common is 21271 bytes / f686ab4c46a328961150a30add5f5551ba2c6f38: correct 163 HANDOFF literal plus complete GET IncompleteRead handling.",
+    "The final census is 11970 bytes / da249ae90dbaac714f44463768065d41a47e8a2e; original complete subtree counting plus IncompleteRead fallback.",
+    "The final after source is 26628 bytes / 6724204ab2bcb64b00b773f207f544c0b99bcf86; original artifact administrative head is distinct from the current reader A, and fresh input is limited to actual root attempt 1.",
+    "The final first launcher is 20340 bytes / 9698b4a0ec82b6642d21ce27878769bd9021827b and additionally binds the actual already-published scientific S from this manifest.",
+    "Earlier preliminary administrative source IDs were supplied only for review; this complete delivery is authoritative."
+  ],
+  "science_started": false,
+  "scientific_run_or_PID_invented": false,
+  "topic_complete": false
+}

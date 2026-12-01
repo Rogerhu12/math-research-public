@@ -1,0 +1,51 @@
+{
+  "schema": "run159-original-missing-receipt-administrative-recovery-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "original_scientific_and_first_administrative_source": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+  "root_run": "46596944893",
+  "root_attempt": "1",
+  "expected_dedicated_ref": "visible-larger-run159-control",
+  "files": [
+    {
+      "path": ".github/workflows/visible-larger-run159-free-caps.yml",
+      "git_blob_sha": "4708f991e4de7f8fdf6a86b2650823d692afc4a5",
+      "bytes": 24758,
+      "sha256": "f7a61c8e23cd0560f038c5b988f06a826d2444ec575187b69075409b0195e2ac"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_after_upload.py",
+      "git_blob_sha": "badd436b7d4686eb39f841f4aa638f330b2cbc7c",
+      "bytes": 27873,
+      "sha256": "6827520bd11cdaa8fac66df03b57ae8f048ed2c93333bf2d09b591b3cbae6942"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_initial_receipt_recovery.py",
+      "git_blob_sha": "764f75154582d1d74d88f432bab7ed99c7a09ca3",
+      "bytes": 9590,
+      "sha256": "4d8900f5d56770e4531da3caf3312b3438fe79da3a68b22bc95d959a7272dfec"
+    }
+  ],
+  "total_bytes": 62221,
+  "actual_problem": {
+    "job": 142468334879,
+    "source_phase": "design",
+    "source_task": "seed-01",
+    "complete_source_job_log": {
+      "bytes": 55909,
+      "sha256": "dbc7c7539ed301a75c449fa0d1ac796f2b6a81ff48f6ce0bd8508822f8726dcf"
+    },
+    "raw_id": 15478290571,
+    "raw_bytes": 941462,
+    "raw_sha256": "9bb659ab8ec02fa2c9f36db5d0aebfeb83b705ed5e940ad60730263c8a3548aa",
+    "d3_completion_bytes": 942,
+    "d3_completion_sha256": "b2c9d12066e4ae4735cc3b87aae95fd8e23023131b894138e33525466f43b188",
+    "trace": "Whole raw finalized at 10:36:48.773678 UTC. Immediate metadata GET returned HTTP 404 at 10:36:49.411319. record exited 1 before writing control-receipt.json, so the receipt uploader found no file."
+  },
+  "activation": [
+    "Install these complete administrative files by ordinary git on the existing dedicated Run159 ref before the initial wave's next dispatch. Do not alter, cancel, or rerun the immutable original workers. All other original administration and science remain at their original paths.",
+    "Original coordinator dispatching its A1 inputs to the now-A2 dedicated ref enters the exclusive metadata recovery job, with the original worker and coordinate jobs skipped. That recovery checks the actual old run is completed, verifies all twelve original full raw ZIP identities, restores all members on disk, derives completion exclusively from original worker-result fields, includes any additional existing receipt/map stop flags, uploads its new authentic control map and dispatches the remaining true phase using the actual A2 SHA and unchanged S.",
+    "If and only if the completed original coordinator issued no successor, first reconcile the real run list/dispatch logs, then manually dispatch the same workflow once to the A2 ref with source_commit=admin_source_commit=original S, root_run=parent_run=46596944893, phase=design, parent_phase=design, parent_attempt=1. The bridge records original A1 and actual A2 separately. Never start a second bridge over an already accepted or ambiguous dispatch.",
+    "Missing original raw yields diagnostics with no fresh design. In later A2 waves GET 404 propagation delays are retried, missing receipts are recovered from the original full raw, and an unrecovered gap does not authorize another scientific wave. The original solver skips every restored complete design stage and resumes only outstanding steps. No science, fixture, or validation run was performed to prepare this delivery."
+  ],
+  "topic_completion_claimed": false
+}
