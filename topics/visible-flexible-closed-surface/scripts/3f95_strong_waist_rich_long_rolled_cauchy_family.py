@@ -26,6 +26,7 @@ def axis(r,z,u):
 class Whole(S.Family):
     def __init__(self,parent,metric,inputs=(),inside=.48,outside=1.44):
         super().__init__(parent,metric)
+        self.rf=self.m.rf;self.flat=self.m.flat;self.width=self.m.width;self.bs=self.m.bs
         self.sleeves=[];self.rb=R0;self.inside=inside;self.outside=outside
         if not .45<inside<.85 or not 1.35<outside<1.47:raise ValueError('outside complete material rings')
         self.identity.update(whole_source=S.sha(__file__),trace_source=S.sha(H.__file__),inside=inside.hex(),outside=outside.hex())
@@ -173,7 +174,6 @@ def main():
     # Actual checks on all six charts and both sides of each physical join.
     result=S.diagnostics(f,False)
     result.pop('exact_extension_six_seam');result.pop('spatial_six_fd')
-    f.bs=f.m.bs;f.width=f.m.width;f.flat=f.m.flat
     result['actual_complete_chart_seams']=H.checks(f)
     result['independent']=phase_score(f)
     az=np.array([-.17,.018,.49,1.23]);worst=0.
