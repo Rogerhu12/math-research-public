@@ -120,3 +120,22 @@
 - 第二次push非快进亦立即pull --rebase，00:30:00远端13531e599fbbf29a97658523ad9f683a7eec6e84、重放7f6d0546；两README及本题相对0c35370d差异均空，H已同步。
 
 - 连续非快进恢复：2026-12-01 00:31:20 UTC实际pull --rebase至远端a6af2343a541429f04a4d271819e52067239b902，重放7af7a069409bd6b7662d2dab6328797fbc72f184；相对13531e599fbbf29a97658523ad9f683a7eec6e84两README及本题差异均空，按原规更新H并立即再推，不force。
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1631 同原Z根域的自然Selmer、类群与单位互反
+
+- ηℓ=φμ_*(3aℓ[Z])使一个L=Q(Z^(1/p))消全部split奇异支；在标记挠域D上的满V扩张与同Z的μ_p扩张无交。s≥5原类在T给处处未分歧且p全裂的V商；s3/4保满本位惯性，未冒称普通类群。
+- 同一个WC类给指定Sha或原仿射群的准确秩跳恒等式。去掉一个B素后，当地有限范数满、全球Selmer核限制的B值却全零；这是实际全局条件，未构造一个与它冲突的类。
+- 原D的p-unit互反式明确算术Artin、Hilbert负号、每个实际Tate嵌入及p项；Dirichlet等变格/素于p表示说明自然V恰一份。未用反配型、附加二扭Robert单位或有理单位零式替代它。
+- 主代理独核全文与补段，并直接重读Milne CFT V.5/单位等变格、ANT 5.9/5.11及CM 6.10/6.12。R1630已成功原生推9ceab6fd；每次非快进均立即真实pull--rebase并检查两README/本题空差。无数学程序、无重跑，全部原门仍开。
+
+- R1631非快进恢复：2026-12-01 00:35:55 UTC实际pull --rebase至远端7abd8d4d8b7f1134c945299d74771af242ace9ea，重放204b13e229b4a9e56ca12af6f26576c5b423b714；相对9ceab6fd6b85526fe57262fd6f361ae835d097de两README及本题差异均空，H已同步后立即再推，不force。
+
+- R1631非快进恢复：2026-12-01 00:36:11 UTC实际pull --rebase至远端b9cf5e17e263f4df275c1de0350a20e084b55c46，重放49fb58ca93ef0cb6a7899a4f170d1148609a1a6d；相对7abd8d4d8b7f1134c945299d74771af242ace9ea两README及本题差异均空，H已同步后立即再推，不force。
+
+- R1631非快进恢复：2026-12-01 00:37:10 UTC实际pull --rebase至远端abb1dae4e289f3f2a475a038c152be6a269a1e23，重放dac356e1f78b913cf32ce6b73a42dbee408ccaea；相对b9cf5e17e263f4df275c1de0350a20e084b55c46两README及本题差异均空，H已同步后立即再推，不force。
+
+- R1631非快进恢复：2026-12-01 00:37:22 UTC实际pull --rebase至远端6f5324909676e245b0b67b1bdee261e19fabeeba，重放3f0d6df5b4219d8fd1febb75497364ca9698a664；相对abb1dae4e289f3f2a475a038c152be6a269a1e23两README及本题差异均空，H已同步后立即再推，不force。
+
+- R1631非快进恢复：2026-12-01 00:37:39 UTC实际pull --rebase至远端34fb646dde8b215205aac8b33610ac304d170418，重放47d42e49c9655a86aa1fbf56956b0a74a5676b37；相对6f5324909676e245b0b67b1bdee261e19fabeeba两README及本题差异均空，H已同步后立即再推，不force。
+
+- R1631非快进恢复：2026-12-01 00:37:52 UTC实际pull --rebase至远端b0f36219b23f058c4fe84d958224070d80e5a446，重放792863565c807a9c8907c1963bfb9f5b5c92d8b6；相对34fb646dde8b215205aac8b33610ac304d170418两README及本题差异均空，H已同步后立即再推，不force。

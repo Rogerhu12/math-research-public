@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同原分母根域、指定自然类群商与单位互反行**：[R1631](results/R1631-original-denominator-radical-field-Selmer-and-natural-unit-reciprocity.md)同一个L=Q(Z^(1/p))消去η全部split奇异位，给非零普通Sel_p；s≥5在T=Q(V,Z^(1/p))给原V类群商、p位全裂，s3/4则p惯性满V。原WC类在L非零即指定Sha[p]，否则rank_J−rank_k=(p−1)(rank_L−rank_Q)≥p−1。去一B素的局部有限范数虽满，全球Selmer核限制在全部B却零。原D的p-unit互反保−3ma残值及本位项，自然V分量恰一份；未有指定单位非零，也未回填原有理对偶行。
+
 - **整个原P的物理亚纯cusp实现与完整周期/Abel同源Fourier行**：[R1630](results/R1630-original-physical-meromorphic-cusp-realization-and-complete-fixed-P-Fourier-row.md)同一物理Θ=H·Centν_ord把整个P/p²实现为weight 2p+2的全局亚纯cusp：CM全纯，SS仅p倍简单极，真实Hecke/同尖相位及12p检测全付。完整log的Q_P与全部原Abel Q_j满足同源Fourier行(17–18)，j_j在Λ上、𝔧_j在P上。实际极映射为单位乘T(s)，像与全纯cusp交恰p倍像；原Q_P有真非零极。固定ε/γ校准给u♭∈1+pA^ev及z♭−z∈pI；未借ambient R/p，whole even M上的末非包含仍开。
 
 - **完整P2原函数与半次数两支全标记方程**：[R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)原P2恰为完整r微分的唯一两端有理原函数E，给与截短Miller的全部高差；r†只保P2，不假保前缀/P3。t=4B(1−B)半域保全增长窗；P2全部权λ_j/λ₀=(-a)_j(-2a)_j/(3g)_j²逐项为单位。完整P3为各g行两支，中央t=1、附加B=1、x^(p+1)和外Frob全保；未据权单位判指定和非零。
