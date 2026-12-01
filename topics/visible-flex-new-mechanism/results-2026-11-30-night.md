@@ -192,3 +192,5 @@
 - [R935：同新鞍面初径严格小于5.63](results/R935-two-independent-saddle-bendings-and-a-spatial-correction-for-all-three-metric-errors.md)：整球剪切直径公式，原实际15步后继按同g/.563半径接完整双向修正。
 
 - [R940B：首能量支真0与第二支未完](notes/2026-12-01-r940b-one-complete-energy-orbit-and-the-unfinished-second-gradient-factorization.md)：保全部已付候选/原形/费用，稳定恢复尚未运行的第二支。
+
+- [R938：强球面再真36](notes/2026-12-01-r938-thirty-six-spatial-changes-with-free-rigid-registration-witnesses.md)：自由见证覆盖双手性有限门，完整同g/reach仍开。
