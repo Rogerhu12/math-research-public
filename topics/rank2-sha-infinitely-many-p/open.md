@@ -133,3 +133,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：同一完整标与q上，真特征零Hecke主函数特化给两个proper H¹(μp)类，geometric值各为负原Kummer；与原norm数杯及trace恰ζ⊗Λ^(2d₀u_p)，完整q+1边/Hecke修正保留。 [完整证明](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)。
 
 已证明：在同一惰q添一真边，上symbol两个DR分量分别是原下层两字符及全角色共轭的q·ψ(C)倍；全部q+1准典分支给c_q(1+T_q/(q+1))原M，p进整lift的specialization为c_q M_bar。 [完整证明](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)。
+
+已证明：同一split r可逐标读取全部未norm上层tame数的q估值到p^(j+1)，并保原两参考点本原Weil读数；split Hecke真函数需取special-fiber p^s根，全q+1分支的p^j成本精确付清，输出仍原H′。 [完整证明](results/R1082-second-split-prime-unnormed-inert-edge-boundary-at-extra-digit.md)。

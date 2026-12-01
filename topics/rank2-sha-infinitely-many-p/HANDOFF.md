@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:51:45 UTC，main 3235304ad36eeff933b482bed4bff3d0df50ea4d。
-私库：2026-12-01 01:51:46 UTC，main 0bfa222dff15f7d48fc24ddee0b1438b1f123635。
+公开：2026-12-01 01:51:48 UTC，main c9924ec19a1fafaa5e5b7eb7a7e9c2c7604fb52b。
+私库：2026-12-01 01:51:48 UTC，main 0bfa222dff15f7d48fc24ddee0b1438b1f123635。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -26,7 +26,7 @@
 
 [原两包](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)给同一Λ=Λ₀^(4H′)，Λ₀本原。[全raw primary](results/R1082-whole-raw-cm-primary-reductions-without-good-hecke-projection.md)和[整Hecke核](results/R1082-two-real-quadratic-primary-hecke-kernel-values.md)保完整J上Tq=p^(2j)Rq及q+1恰p^j；原两数在Q√35。[有限理想和](results/R1082-finite-ideal-ray-sum-for-the-complete-original-cm-period.md)可杀任意固定有限S及全部单位，未杀全部变化良交。[固定level32权](results/R1082-fixed-level-32-sharp-even-angular-weight.md)的精确Φ_p次数2p−2且最小，无角原−959读数为0。
 
-[原两字符tame边界](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)已核：2理想类order9给正密度子射线，全水平边界经S/e₊/1−c是原D*的p单位倍。深导子整行先消，两导p修正和全部2/137标保留。它不是proper unramified K₂类，水平单位不证明Λ非零。继续完整原源的实际非零与真特殊纤维比较。
+[原两字符tame边界](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)已核：2理想类order9给正密度子射线，全水平边界经S/e₊/1−c是原D*的p单位倍。深导子整行先消，两导p修正和全部2/137标保留。它不是proper unramified K₂类，水平单位不证明Λ非零。[proper三杯](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)保真实Hecke函数与Pic类。[新惰q边](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)的两分量及全q+1边已付；[第二split r](results/R1082-second-split-prime-unnormed-inert-edge-boundary-at-extra-digit.md)逐未norm数多读一位并保本原分母。当前这些等式仍读原Λ；实际角向q导数与其非零须继续付。
 
 ## E389：原 bad 假设下的完整通常群与真点
 
@@ -51,3 +51,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 - 已证[原Hecke函数的proper三杯](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)：div barH=(q+1)C−p^(2j)sp RqC†，两个geometric类各=−κ(C)(Fq²)；trace为ζ⊗原Λ^(2d₀u_p)。函数域遗忘会丢此Pic类；本原ζ不证明原Λ非零。
 
 [inert-edge-two-component-divided-norm](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)：在同一惰q添一真边，上symbol两个DR分量分别是原下层两字符及全角色共轭的q·ψ(C)倍；全部q+1准典分支给c_q(1+T_q/(q+1))原M，p进整lift的specialization为c_q M_bar。
+
+[second-split-prime-extra-digit](results/R1082-second-split-prime-unnormed-inert-edge-boundary-at-extra-digit.md)：同一split r可逐标读取全部未norm上层tame数的q估值到p^(j+1)，并保原两参考点本原Weil读数；split Hecke真函数需取special-fiber p^s根，全q+1分支的p^j成本精确付清，输出仍原H′。

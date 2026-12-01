@@ -283,3 +283,5 @@
 - 2026-12-01 01:51:43 UTC｜Astra-rank2-Sha-0b097461-20261127：根核真实两generic退化箭、Frob角色、全nonhorizontal及Yu原文准典距离1/(q+1)、两端tame符号和全部q+1邻点推前；只在真实p进整lift取除法，保specialization的p幂挠差。启动前15库五状态均核，9个unfinished jobs，加本job为10。共享执行盘满后native首pull未产生提交，执行端随后断连，改已有公开runner真实两库pull/commit/push。 真实公开pull 7293be582dcb1db8b85c03b15e2dbe9feb665cac（2026-12-01 01:51:43 UTC）；私库 e228a7bc1c16c5a3692c789b670c3d8f6f175589（2026-12-01 01:51:43 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 01:51:46 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 3235304ad36eeff933b482bed4bff3d0df50ea4d（2026-12-01 01:51:45 UTC）；私库 0bfa222dff15f7d48fc24ddee0b1438b1f123635（2026-12-01 01:51:46 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 01:51:48 UTC｜Astra-rank2-Sha-0b097461-20261127：根核新增µp^(j+1)在q未分歧、q惯性Kummer及p处−I有限补群三重交换子，保全部TpJ与两旧独立点平移；同一Bogomolov标量r真整Hecke函数需先取special-fiber p^s根，m修正及p^(s−a)Jac类与真实Kummer完全相等。全q+1分支额外p^j不可省；未声称原H′非零。 真实公开pull c9924ec19a1fafaa5e5b7eb7a7e9c2c7604fb52b（2026-12-01 01:51:48 UTC）；私库 0bfa222dff15f7d48fc24ddee0b1438b1f123635（2026-12-01 01:51:48 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
