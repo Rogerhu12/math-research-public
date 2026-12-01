@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-minimal-circle-entire-negative-elliptic-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-minimal-circle-inert-exact-one-slot-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-minimal-circle-entire-negative-elliptic](results/R1082-the-entire-negative-elliptic-cassels-tate-group-and-full-finite-norm-at-a-least-depth-regular-circle.md)：最小J上原E的whole负Sha恰k^(d−2)，来自真实负z²头β，且zβ=res原类；原CT为完美辛配对。whole Sel_p(E/J)=k[Cp]⊕k²⊕(k[z]/z²)^(d−2)，真finite cor恰ku。 正文a1fdeb325ef23105d4d850b77a2cc29f2d0c5152；执行端不可用期间依根8/17以Contents小文本发表。
+[original-minimal-circle-inert-exact-one-slot](results/R1082-an-inert-derivative-of-the-original-marked-point-has-exactly-one-less-slot-at-the-least-depth-regular-circle.md)：原强惰t同时检测正父u和负Z；完整Koly导出类比父恰少一z，首v_t正usual且t严格，第二槽有真FS_t(u)边界，迫B_J(v_t,Z)≠0。给出齐次regular族外的原非零输入。 正文2c139106e34ac1a2597485e491a73e8571ddfd7e；执行端不可用期间依根8/17以Contents小文本发表。
