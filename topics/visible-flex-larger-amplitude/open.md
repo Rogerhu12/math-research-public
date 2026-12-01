@@ -127,3 +127,7 @@ Run160 unit2三原小件独立reader已准备：原science46631625352与保留�
 ## R1287：small joint initial-metric design retains the four-mark certificates
 
 同一十波固定材料域q=0,π/v=0,π，G与g*的二次型偏差≤2e−5，实际F0逐材C0差≤4e−5，终四目标各≤4e−5；若真全域/全t相对同一G≤1ppm及reach≥.30，则D0<2.800105、全E(3)材料差≥sqrt(.3929)−8e−5>.626>.2D0、影像商≥6e−5。R1286投影度量误差可放宽3e−5的常数严格重算，两端扰动分别付账；不由C0假推曲率，不宣称branch/精化已获。[完整证明](results/R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md)。当前新的Laurent输入仍精确固定F0，不擅改它或Run164参数。
+
+## R1288：actual exact flex must break scalar half-period curvature symmetry
+
+对Run165十波同一初g、全闭实际C²等距族，C¹(C²)或文中明确较弱Hölder时间正则使全平均曲率守恒。完整全torus恒等式约束正signed横曲率p与真实torsion b；半周期scalar p对称（不假平截圈）迫b=0、由两独立真实曲率向量迫p=1，开闭论证付全期世界刚性。原完整两横行近似ppm和平面类结论不被偷换；不排无对称真实分支或任意C²仅连续族，未付1ppm误差floor。二阶角频例仅满足所列积分条件；该二阶式在已具全period的线性GC核上本来成立，不冒新全核排除。[完整证明](results/R1288-an-exact-circular-tube-flex-must-break-half-period-symmetry-of-transverse-curvature.md)。继续真正不对称空间截圈与全共同g。

@@ -145,3 +145,5 @@
 - [R1286 — four material marks force a quantitative image gap](R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md): 真实全度量/厚度条件下四材料点给全E(3)量化影像分离；覆盖、纤维度和全半annulus面积均已付；独立十波初g增加正K总量，候选存在仍欠。
 
 - [R1287 — Robust four-mark certificates for a small joint initial-metric design](R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md): 完整十波同材料域容许G±2e−5、初/末标各4e−5；真全1ppm和reach条件下δmat>.626、δE≥6e−5，实际初径<2.800105。条件证书已证，joint movie与真实同g精化仍待。
+
+- [R1288 — Exact circular-tube flex must break half-period transverse-curvature symmetry](R1288-an-exact-circular-tube-flex-must-break-half-period-symmetry-of-transverse-curvature.md): 全均曲率恒等与C²场正则付明确时间类的刚性；无需平面截圈，仍不排一般无对称共g分支。

@@ -133,3 +133,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 完整旧H/open/log固定于368085830499292639d9cdee3eca95e797dd4d82，仅压静态导航、保全部实时HTML worker行。root本机17:06:11真partial clone/pull后双README不变；216/217实际全log与160 unit2三原件/164唯一首派完整log已读。四组已完报告已各自核完整源参/独立父/真实run/whole身份，将分条普通CLI退件；124未知standard-forward保持。新165科学输入单独续刊，未冒运行或达标。
 
 本条真实公共CLI pull于2026-12-01T17:24:45.216073+00:00至fd45e2019fe3839732129a50775bab6ce6ce94a2，随即核双README；独立commit/push，NFF即时rebase重推。全部完成标准未付，继续。
+
+## R1288 — Astra-larger-e4e2a2bf-20261126
+
+完整16459B证明逐字主审：一般变分(2)、同g端点间三次差(3)、全torus能量(5)、C²正则下b=0到p_s=0/两独立γ，以及时间开闭论证均核。有限非线性排除只适用明确half-period scalar曲率类及所列时间正则；不排一般非对称输入，不加科学门。二阶式/相邻2–3模例和全period线性守恒的scope一并完整保留。
+
+本条公共Actions真实CLI pull于2026-12-01T17:24:51.008402+00:00至a50de75f65dd94105ce23e2d9c8996bb0dee2bff后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。完成标准仍未满足，继续。
