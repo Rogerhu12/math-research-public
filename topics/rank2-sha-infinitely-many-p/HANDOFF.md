@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean且占648MB、workspace满而/tmp可用；建立隔离目录前transport断开，10:16:04又无执行端，尚无新成功pull。10:01:48全账户23未完jobs，未追加CI。最近真实两库pull在下节。小时拉取受执行端与容量双阻，按根8/17依Contents仅发表小文本，API不冒充pull/rebase；每条正文与H/open/results/log/index都独立写回main，四README API哈希及QUEUE持续复核。环境或容量恢复即补真双pull与终端推送；不停止数学工作。
+10:11:51原生短暂恢复，只核旧两库clean；隔离目录建立前transport断开，10:47:55仍无执行端，未有新成功pull，旧/tmp副本已不存在。10:49全账户已知25未完jobs并有run计数竞争，未追加CI。依根8/17仅Contents发表小文本，每条同步全记录、四README哈希及QUEUE；API不冒充pull。原生或容量恢复立即真双pull，数学持续。
 
 ## 最后成功真实拉取
 
@@ -30,7 +30,7 @@
 
 当前K=−7类数一源：完整136属标及whole usual桥已付；研究p>137、p≡7(mod8)、χ−7(p)=+、χ137(p)=−。参考是单一max CM父的非挠E7负部。先施2(1−c)再导数，原首矩成为2(1+c)Σγd x。γ父属为挠，不能当非零参考。137 twisting map与split/inert regular q、正常基、q处H¹=0、usual测试者桥已核，原首矩任意有限深非零便给整个usual Sha有限。
 
-普通谱只损固定c_p。split两single-rays真S²差在全部Fourier指标零增广，首阶Y u Uq²Gq；Gq保136/两32的固定层完整角加权neighbor和，原根倍数单位。inert q取inverse reference使上θνΛ固定，全raw trace去q+1分母，两p-Cartier及固定模给同一有限Fourier读数。one-sided目标Petersson/Katz的7/137/q质量和两删q Euler已付，γ增广是固定非零单位log；Gaussian原linear共同Cκ已付双向固定p估值界：固定f₂两测试、2/5/7/137真向量、star后各自ordinary根与∞因子全部核清；split首矩回返费用独立q/深度，不声称Cκ单位或单位部收敛。
+普通谱与全137/两32、两p-Cartier、Gaussian Cκ的双向固定p成本已付；split/inert原完整角weighted neighbor均保，未声称Cκ单位或单位部收敛。所有常数、局部向量和原始相位见[完整普通谱档](HANDOFF-before-api-actual-137-shear-elliptic-components-20261201.md)，指定原评值非零仍欠。
 
 旧inert/H′四次角、全2/7/137/∞局部测试、单固定l嵌入及level32四分之一整核均已付，但原Π周期/指定identity仍欠；[完整此前证明链](HANDOFF-before-api-true-two-neighbor-whittaker-scale-20261201.md)逐字保全部条件与档链，不重做。
 
@@ -46,8 +46,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-actual-137-shear-elliptic-components-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-critical-gaussian-katz-row-identically-zero-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[actual-137-shear-elliptic-components](results/R1082-the-elliptic-components-of-the-137-shear-tests.md)：137剪切原γ投影逐项只是原槽单位倍；实际ord68成分尚存。原外标的四Gaussian规范Q曲线中odd e秩≤1，不能用未投影pair非零直接换出第二个rank2曲线。 正文681d63d86f8ca94cac170d0b5e60eaad05d93d5a；执行端不可用期间依根8/17以Contents小文本发表。
+[critical-gaussian-katz-row-identically-zero](results/R1082-the-critical-gaussian-katz-row-vanishes-at-every-angle-after-the-plane-swap.md)：交换后的critical Gaussian型在两genus所有真实角均被根号迫零，不能代原K型noncritical阵列；须真实normal derivative或另一个原类输入。 正文3e2969e39135b09cfb9a4cd2c9f6580d33ee2233；执行端不可用期间依根8/17以Contents小文本发表。
