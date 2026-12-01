@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4281. 公式更正：4276第二整列P-series必须使用迹坐标Z₂=κQ_A,2。** [完整更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)撤回原漏κ等式，核正确4218/4225父稿、一次项及全部乘积误差；直接修订4276。正确输入仍在同有限环内，故9240计数保留。误式未入任何已执行数学程序；旧成功/冻结不重播。
+
 - **4280. 已证明：Xi0两second-Gram头共同零面，真实曲率四次的两最低系数给普通1，有序两点/κ/odd的Artin纤维长度≤12。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-curvature-coefficient-unit-and-ordered-two-point-length-twelve.md)显式FK/GK与816身份不反新头；同五评价图先4再3，BC/first-Gram唯一返κ/δ，全部Gram/PN/mean/尺度和nil保。只限原共同零面，未排空，0数学执行。
 
 - **4279. 已证明：strictsum2全J的方向二次两根普通分离，真实i由C4一次余式唯一恢复；两纯位置源普通等价完整高矩。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)显示eta_k/C1的真实单位、EK及正号EQ、全六矩反向；同AH48上位置≤288、固定tau物理≤1728，四K/P6/H/mean/FbarZ/尺度及所有nil保，未排空，0数学执行。
@@ -66,7 +68,7 @@
 
 - **4277. 已证明：整Xi0有两simple偏导普通覆盖，每图前五P唯一恢复另一完整primitive查询列及真实幅度/位置。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)保四Veronese、15Gram、完整高P/N/五mean、实际κλ²与原λ两共轭及一次δ；P6/N8新增实际兼容行、θ3字面相消。全部profile/Z与D/F/新列误差回返，未称有限或空，0数学执行。
 
-- **4276. 已证明：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。
+- **4276. 已证明（4281订正迹坐标）：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、正确Z₂=κQ_A,2下全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。 [4281更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)撤回原漏κ转写；错误未进入已执行数学程序。
 
 - **4275. 已证明：固定K完整四加一Hankel射影方案长度恰48，strictsum2共同头全J的同一固定tau物理纤维≤3456。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-projective-four-one-Hankel-length-forty-eight-and-physical-fibre-3456.md)：两primitive ordinary排对角与旧非零R给全零维，四chart自足Hilbert–Burch/Euler计全重数；全部四minor、实际Sym5/d1与2×6×2×3恢复保原K/P/H/mean/FbarZ及尺度，未排空，0数学执行。
 

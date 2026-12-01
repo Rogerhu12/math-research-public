@@ -1,0 +1,45 @@
+{
+  "number": 4281,
+  "message": "ISP correct missing kappa in published P-series trace coordinate and record full impact",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4281订正4276 §10 Z₂=κQ_A,2（原漏κ等式撤回）；正确迹/P反演仍给p0规范9240，错误未入已执行数学。4280整Xi共同M0两点/κ/odd各Artin纤维≤12；4278其余κ4及全PN/尺度/onceδ续。4279 strictsum2 i一次/EK-EQ全六矩返/固定tau≤1728；原AH48及四K/P6/H/mean/FbarZ续。成功/冻结不播，ISP及余图仍开。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，19:07再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:45:26真pull/reade6db6898491c7416d7da6745fb3a86d25af5d826，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1845-8542.json)。成功不播；4277两次拒推即时rebase后已成功。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4276一般311整个准确p=0",
+      "**4276一般311整个准确p=0的完整规范坐标核心≤9240，仍须同点排除全部剩余物理源。** [修订后完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)接4271纯Artin≤385，保有序ξ整二次与A=2/−6两CRT；实际N3的ΘB/ΘC覆盖恢复δ并同时恢复κ/θ，无另乘theta2。固定K的RA完整content1，在每个已有限局部块选择一个已付评价图、倒数位置添首一6，保全部根/nil/∞。实际五germ、κG由原低/N3/N4恢复，N5/N6/N7唯一第一整列，[4281完整更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)明确Z₂=κQ_A,2并撤回原漏κ等式；正确P0..5五步有限反演唯一第二整列，故不再乘旧位置3。lambdaC/各支持只在finite后沿原逆误差局部化；两列八RNC、两self、r2C、真实BC、25全余源/P6..13/N8及原高端倍率双向全保。9240只计u=1、lambda_g=1规范坐标像，不计原u/lambda或σγ拆分自由尺度；不称自由环或whole p0空。4272原n/P(eA)/两位置Ξ付款仍保，完整4257身份进一步给Zpos=s0W−2q0Wf与h1原单位作真正高源输入。4215全七、4233全20-S81及旧成功/冻结尾均不播，本篇0数学执行。"
+    ]
+  ],
+  "indexEntry": "- **4281. 公式更正：4276第二整列P-series必须使用迹坐标Z₂=κQ_A,2。** [完整更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)撤回原漏κ等式，核正确4218/4225父稿、一次项及全部乘积误差；直接修订4276。正确输入仍在同有限环内，故9240计数保留。误式未入任何已执行数学程序；旧成功/冻结不重播。",
+  "indexReplacements": [
+    [
+      "- **4276. 已证明：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。",
+      "- **4276. 已证明（4281订正迹坐标）：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、正确Z₂=κQ_A,2下全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。 [4281更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)撤回原漏κ转写；错误未进入已执行数学程序。"
+    ]
+  ],
+  "logLines": [
+    "4281发现并立即更正4276 §10转写错误：实际epsilon²查询是QA,2，迹坐标应为Z2=κQA,2。原等式明确撤回；原路径正文及索引/open/H同时修订。",
+    "回查4218(7)/4225(18)(22)父稿本已正确。错误会改变P-series一次项与第二列，不能当作无影响改名；完整更正列正确迹、五步反演及ΔκΔQA,2乘积费。",
+    "正确κ已在同有限环内，故修正后规范计数385×2×2×6=9240仍成立；八RNC/BC/self/25余源/尺度及nil继续保。普通ISP及whole p0未排空。",
+    "原4276为纯手证明，后续全高源设计亦未执行，错误未入任何已执行数学程序。19:07本机仍不可用，按runner实际pull/README检查后立即推送；不重播旧入口。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md",
+      "blob": "2e513363ec757436e02faba8b38d9cea00fec87a",
+      "sha256": "9744abe5c35b44745f3e89e563cf284a0821aa8382963ea3e53c6926456782cb"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md",
+      "blob": "56b3426ac545c08a1c668ca460c48bd411796ca8",
+      "sha256": "f47e5457c0dec10a2a65f2632796970c5a5feafc18d2207619867e9848a511c6"
+    }
+  ]
+}

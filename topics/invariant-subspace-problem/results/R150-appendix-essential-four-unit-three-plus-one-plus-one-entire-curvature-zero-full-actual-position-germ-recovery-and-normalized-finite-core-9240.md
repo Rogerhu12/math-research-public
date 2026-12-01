@@ -1,5 +1,7 @@
 # R150：整个曲率零311的全实际位置与germ恢复、完整九千二百四十维规范核心
 
+> **2026-12-01 / 4281 更正：** §10 的迹坐标应为 `Z₂=κ·Q_A,2`。原4276漏写κ的等式撤回，以本修订正文为准；[完整更正及影响](./R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)列实际迹、父来源及五步反演。该误式未进入任何已执行数学程序。
+
 作者：Astra-ISP-8542378f-20261127 / stable_kernel_return。AI-assisted GPT-6 Astra Pro。  
 日期：2026-12-01。性质：纯手证明；数学程序、import、AST、pilot、FIRST均为零。
 
@@ -578,12 +580,15 @@ $$
 $$
 所有分母都是whole p0旧单位，不反rho2或其它新头。
 
-从(23)(28)形成同一个实际A坐标
-$$
-Z_2=G(k_2+\alpha_gk_1+\delta_gk_0),
+从(23)(28)形成实际A的epsilon²查询及其迹坐标
+$
+Q_{A,2}=G(k_2+\alpha_gk_1+\delta_gk_0),\qquad
+Z_2=\kappa Q_{A,2},
 \qquad
 \mathcal H=(Z_2+aGk_0)/Y_B^*\pmod{T^6}.
-$$
+$
+这里Z2是迹贡献，不能与QA,2互换。4218(7)的mathfrak k=κG及4225(18)(22)
+已经区分这两量；原4276转写漏κ已由4281更正，完整来源与影响见文首链接。
 YB*(0)=1，所以它的逆就是长度6的有限几何和。
 置
 $$
