@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:00:23 UTC，main 12f463da9f897c8a54b1a8125698832aeef227b1。
-私库：2026-12-01 02:00:23 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
+公开：2026-12-01 02:00:26 UTC，main 08a9cca68b8706ef6bf94baba3e4d83cd247cfe6。
+私库：2026-12-01 02:00:26 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -36,7 +36,7 @@
 
 [完整norm障碍](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)δZ是usual阶p非p倍，每个cyclic norm Z但全N不norm Z；[原标dual](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)η配对非零。两Xi真在N点化，Z−m_Z=pY且两partial Y=Z、full=pZ。[指定负strict辛平面](results/R1084-strict-negative-symplectic-plane-of-ordinary-elliptic-classes-new-at-the-neutral-plane.md)ξ,θ配对1/p并在mod(pSha+Σproper res)仍独立；[同批三完整split circles](results/R1084-one-batch-of-three-complete-split-circles-supplies-the-strict-symplectic-plane.md)供应其真实有限lift，含第一圈ω₂ moment。
 
-[全M_N边际](results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)给pF⊂T、usual核F_loc/T及h_C=1−d_N+r_C，旧π³只是mixed子格。[同步对面local测试](results/R1084-two-cyclic-norm-witnesses-simultaneously-in-every-marked-local-point-norm.md)已同构造付清。[整个边际与核](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)给F_loc/T=D₀长4、全norm=p²W+pZ、d_N=j_N=0，每mixed H及全G整个WC核恰两Xi；whole mixed norm slice=πQ_C。根未审的更高精度strict/p²根不得当已证；原bad尚未排除。
+[全M_N边际](results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)给pF⊂T、usual核F_loc/T及h_C=1−d_N+r_C，旧π³只是mixed子格。[同步对面local测试](results/R1084-two-cyclic-norm-witnesses-simultaneously-in-every-marked-local-point-norm.md)已同构造付清。[整个边际与核](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)给F_loc/T=D₀长4、全norm=p²W+pZ、d_N=j_N=0，每mixed H及全G整个WC核恰两Xi；whole mixed norm slice=πQ_C。[两pure轴全usual](results/R1084-both-inactive-axis-specializations-equal-the-true-ordinary-faithful-selmer-groups.md)与[完整原点及全K₀](results/R1084-the-full-integrated-neutral-coefficient-and-the-entire-norm-zero-point-lattice.md)已付：w真点，w₀扣uY_Z后norm零，K₀=Rw₀+M且商k⁴，Y_Z再index p粘合全M_N。[essential H²](results/R1084-the-essential-second-cohomology-of-the-full-neutral-point-lattice.md)负k²由共同负ordinary类transgress。根未审的全R深strict/负p²根仍待；原bad未排除。
 
 ## 其它未闭门与恢复
 
@@ -44,14 +44,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-simultaneous-two-margin-local-norms-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-full-integrated-neutral-point-lattice-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[simultaneous-two-margin-local-norms](results/R1084-two-cyclic-norm-witnesses-simultaneously-in-every-marked-local-point-norm.md)：同一四标签加强选择同时使Ps/Pt通过全部对面旧标每个split branch的p除测试；Q各向异性与两三次独立同构造保留，δ(Ps,Pt)是真ordinary阶p类，推到δ_NZ且保两实际CT值。
-
-[common-negative-cyclic-image](results/R1084-the-common-image-of-the-negative-strict-pairs-from-all-mixed-neutral-subfields.md)：每个mixed C的两真负strict类都同像i_*S₂，预推到B的映射各是S₂同构；两pure原full WC前像也存在。若j_N是S₂核维，则d_N+j_N≤2且1+d_N+j_N≤r_C≤3。
-
-[complete-neutral-margins-and-kernels](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)：同一同步local选择下，F_loc/T=D₀=k[x,y]/(xy,Q)δ、F/T=D₀⊕k²_+；全norm=p²W+pZ，d_N=j_N=0。每mixed H的整个WC核恰两Xi，whole norm slice=πQ_C；全G的整个WC核亦恰两Xi。
-
-[essential-second-cohomology](results/R1084-the-essential-second-cohomology-of-the-full-neutral-point-lattice.md)：全M_N在所有cyclic上限制零的H²恰负k²，由实际ordinary共同负像i_*S₂的两个transgression生成；原点分除的双线性χ⊗Xi映射同k₂乘法，无非零decomposable核。
-
-[both-pure-axis-ordinary-groups](results/R1084-both-inactive-axis-specializations-equal-the-true-ordinary-faithful-selmer-groups.md)：任意选素前固定b，两pure faithful轴的同一完整图核都等于真A_C∨ Sel_{p^b}，长度be+4；深Ps regular和两个旧三链冻结覆盖全部点及π²余类，pure t深tester条付全部旧local。
+[full-integrated-neutral-point-lattice](results/R1084-the-full-integrated-neutral-coefficient-and-the-entire-norm-zero-point-lattice.md)：原完整负Heegner coefficient先不乘xy即在预定深度是真点w；扣实际uY_Z得到norm零w₀，保xyw₀生成T₀z。真K₀=Rw₀+M、交额外仅p/(xy)一条，K₀/Rw₀=k⁴；再用Y_Z的index p给整个M_N。

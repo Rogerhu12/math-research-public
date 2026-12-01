@@ -191,3 +191,5 @@
 已证明：全M_N在所有cyclic上限制零的H²恰负k²，由实际ordinary共同负像i_*S₂的两个transgression生成；原点分除的双线性χ⊗Xi映射同k₂乘法，无非零decomposable核。 [完整证明](results/R1084-the-essential-second-cohomology-of-the-full-neutral-point-lattice.md)。
 
 已证明：任意选素前固定b，两pure faithful轴的同一完整图核都等于真A_C∨ Sel_{p^b}，长度be+4；深Ps regular和两个旧三链冻结覆盖全部点及π²余类，pure t深tester条付全部旧local。 [完整证明](results/R1084-both-inactive-axis-specializations-equal-the-true-ordinary-faithful-selmer-groups.md)。
+
+已证明：原完整负Heegner coefficient先不乘xy即在预定深度是真点w；扣实际uY_Z得到norm零w₀，保xyw₀生成T₀z。真K₀=Rw₀+M、交额外仅p/(xy)一条，K₀/Rw₀=k⁴；再用Y_Z的index p给整个M_N。 [完整证明](results/R1084-the-full-integrated-neutral-coefficient-and-the-entire-norm-zero-point-lattice.md)。
