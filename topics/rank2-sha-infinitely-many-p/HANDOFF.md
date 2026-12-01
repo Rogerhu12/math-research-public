@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 06:02:34 UTC，main 7721c4feb941b43e320ad140597473f12cf5bc99。
-私库：2026-12-01 06:02:34 UTC，main 5647f653a8ae61e59198ecae57932400419e2d59。
+公开：2026-12-01 06:02:36 UTC，main d1125283ba8957a7f09f9e08e73ba67ce5b4f798。
+私库：2026-12-01 06:02:37 UTC，main 5647f653a8ae61e59198ecae57932400419e2d59。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -48,8 +48,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-uniform-finite-ordinary-projection-two-angular-layers-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-split-linear-maximal-reference-complete-norm-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[uniform-finite-ordinary-projection-two-angular-layers](results/R1082-a-uniform-finite-ordinary-projection-for-the-first-angular-coefficient-at-the-split-regular-prime.md)：固定p/精度/高权后Sℓ=Uℓ²−ε(ℓ)ℓ^{k−2}在bottom ℓ-new真零，整image rank≤2d。全two-jet matrix平方保任意mixed B，image size≤|O/p^b|^{6d}，故固定J给Sℓ²e_ord=T_p^JSℓ²。目标Sℓ≡−2单位；真实系数仍含ℓ⁴p^Jn/ℓ²p^Jn动指标，不能直接fixed-ideal Chebotarev。
-
-[complete-hermitian-incidence-first-angular-coefficient](results/R1082-the-first-angular-coefficient-on-the-full-hermitian-line-circle-incidence-module.md)：原inertℓ四元theta局部φ=1_{a=0,b≠0}Z^{d(b)/2}；全部ℓ²+1真SL2框给全R和hN或ℓZ^{-d/2}+Z^{d/2}。mod(p^a,X²)恰为2(φZ−φ1)。完整circle incidence残kernel仅constant，U平均证首digit脱旧像；非平凡角Smith有ℓ²单位项及恰一ζ−1。保原137/2/p标；无global非零推断。
+[split-linear-maximal-reference-complete-norm](results/R1082-the-split-regular-prime-in-the-linear-maximal-reference-comparison.md)：原split Shimizu row→column经gᵗ=det(g)Jg⁻¹J⁻¹，双腿同时J；真w′全降边L_{−1/u}与horizontal e′正确。Tℓfκ=0，两个输出bare分别λℓ AℓAmax+S A1Amax、AℓAmax−λℓS A1Amax/ℓ；完整ℓ−1质量消，S=hN两jet零。Τ明确定义toric-output，全球Shimizu及Pet norm未偷设单位。
