@@ -428,3 +428,5 @@
 - R935 [两静态谱可控与第五自功的次共振](results/R935-a-secondary-polar-resonance-and-the-sign-of-the-fifth-self-work.md)：有界补空间前提下的平方残数和合法同分支取零。
 
 - R938 [真端四点、厚初像和完整binary位置转移](results/R938-terminal-helical-points-and-every-rigid-copy-of-the-thick-initial-surface.md)：自由法向精确盒与两O3整像分离。
+
+- R940B [同一物理标架的测地带和零曲率穿越](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：两取向输运和孤立零点修正。
