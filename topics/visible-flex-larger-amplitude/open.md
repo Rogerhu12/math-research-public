@@ -179,3 +179,7 @@ seed01 science rc0，原raw15478290571/941462B/SHA256 9bb659ab8ec02fa2c9f36db5d0
 [完整手证](results/R1270-a-strict-two-test-characterization-of-thickness-and-a-terminating-path-graph-certificate-for-the-frozen-run163-torus.md)补齐R37/R241两门的严格与弱界必要性：真Kr<1、短材料路<π/K或空间弦>2r等价于嵌入/reach>r；无第三normal门。稠密方向wrap图与全位置盒对真全变metric统一收敛，强C²全时严格余量使有限覆盖终止。163实例保所有初态NPZ/heading/P/d/dd、两组实际warp、八基数和全二jet，并可收紧整D0。当前无实际frozen/F3、无厚度通过断言；继续原预算及共同g/δE。
 
 Run163 独立11件行政链151087B已登记：全topic固定tree census、完整raw和heading恢复、真实缺receipt只从本轮原raw补、缺父不fresh、GET有界重读/POST不盲重试、真hourly pull核双README；main首启保持INACTIVE。取得真实A后独立launch副本绑定S/A，实际intent上传后仅一次原完整design CLI派发；继续读取真实PID/全预算结果。
+
+## R1271：有限163完整体积的一维独立后验
+
+[完整证明](results/R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md)与独立source将真实F3全256横片精确写成六基函数/90反对称moment，余u积分用逐Hermite片的Arb全覆盖。保两warp、八基数、初始完整系数、heading及全原NPZ绑定。只在两个实际嵌入的绝对体积区间分离后给δE>0，当前无F3或实际体积结论；原163全部预算不动。继续whole bank/common g。

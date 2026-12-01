@@ -111,3 +111,5 @@
 | Run163 | [双period三Cartesian共同初始场设计与一次冻结完整输入](../computations/run163-periodic-torus-joint-frozen-metric.md) | 六新件＋两原源依赖；完整12设计/六stage/整audit；尚未执行或证明达标 |
 
 | R1270 | [真实厚度两门等价与有限wrap路径图完备性](R1270-a-strict-two-test-characterization-of-thickness-and-a-terminating-path-graph-certificate-for-the-frozen-run163-torus.md) | 严格/弱边界、全时余量和有限163逐片接口；实际F3/共同g/全reach仍待 |
+
+| R1271 | [真实163全横圈消元与严格连续体积](R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md) | 六函数/90moments/全u严包及独立原件后验；尚无实际F3或正差 |

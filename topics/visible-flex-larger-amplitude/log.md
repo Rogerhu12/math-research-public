@@ -629,3 +629,9 @@ Run163为全新完整物理输入：固定B=1/256、ρ=.23，整torus两period�
 Run163独立行政完整delivery12702B/Git7ac1f61155463290a8a4aadfcab531c303d32824/SHA256 ce6b047a887733185762fc8ca17878d69d8aadb7e181de3596dbef5ce401bf25，共11件151087B，真实科学S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e。root全文/最终四差异全读，未执行本地科学/AST/fixture。完整原科学预算不变，sourceS和adminA分离；所有初始字/原NPZ/原表/mesh保留。完整固定子树census拒截断贡献，GET重试含404/IncompleteRead、POST单次；缺receipt仅真实本轮raw恢复，缺父不fresh。真实CLI首次启动先核8 science/7 admin/2 bootstrap、真实control与未有run、全manifest；上传真intent后单次gh workflow run --json，保存实际返回/收据，不把接受当PID。main请求INACTIVE，实际A以本条成功commit为准，随后立即接专有首启。
 
 本条公共Actions真实CLI pull于2026-12-01T12:05:25.493840+00:00至4bd32081834eaf37870b9f0cde607eed87b8a8a3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1271 — Astra-larger-e4e2a2bf-20261126
+
+针对真实163有限Cartesian/Hermite词而非mesh或横向采样：每横片1/ξ/ξ²/ξ³/cos/sin六函数，90个Dikj反对称triple常数用有限复指数递推精确消元，余下唯一u积分以实际逐片两jet/两warp/八cardinals及Arb有向端点求全coverage。完整证明13260B/Gitd2b3a6317f43455b2cf4457eb13deb245422868d/SHA256 3310632b74a94141a30783e5173e4672943b62c6e3414f2738f9c9d34cb5288a；独立后验19863B/Gitf7eb9df554f68bd858da778d446b173de6013e78/SHA256 cdff5a0807e03275c48c0076e28950dc1ef1dbcdf8ac9b67ef53727d222c6705。Root两件全文读，未执行科学/AST/fixture；无真实F3、无实际正差、无embedding通过。两个嵌入之绝对体积区间分离才充分排全部E3，重叠不判等距或无解。科学原163八件和全预算不改，单次有限δE亦不冒极限族共同g完成。
+
+本条公共Actions真实CLI pull于2026-12-01T12:05:31.818089+00:00至a3010f44b1cf3d61b83774b1273dd241142edb03后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
