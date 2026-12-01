@@ -306,3 +306,5 @@
 - [从真实45起的全监测Gram峰值下降](computations/request-r938-reduce-the-worst-gram-error-of-the-45-change-translating-sphere-20261201.json)：真实两端及两幅保持。
 
 - [两真实纬姿返回与六重中体的严格像矩](results/R935-actual-whole-latitude-poses-on-the-twofold-and-sixfold-middle-spheres.md)：0/14更新分别绑定两种g和各自原账。
+
+- [B0双材料坐标实际零接受](notes/2026-12-01-r940b0-actual-two-coordinate-spatial-frame-return.md)：原选体未变，完整新试史及独占费用保本档。
