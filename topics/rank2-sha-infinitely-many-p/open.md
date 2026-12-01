@@ -151,3 +151,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 原SS p的whole residual维数得p/2+O(p/logp)全局上界，真算术Mellin零阶得p²+O(p²/logp)，两者包含原固定函数所有标记。它们不达常数2，不得用误差项冒充严格半p。继续查原C2或首位的实际非零输入及可连到Hall深度的更强门。[完整证明](results/R1082-global-upper-bounds-for-the-original-supersingular-residual-selmer-dimension-and-arithmetic-mellin-order.md)。
 
 原global C的whole S[z4]已由真四阶form、真实整盒和末槽q修正点化；q在附加域前已定义，后点化不代替下降。待查任意高偶槽归纳及所有complementary graph上的实际点重标，同时仍须保同源非零norm，不能以四槽/辅助cap冒充原E/Q有限性。[完整证明](results/R1082-the-full-four-slot-group-on-the-original-fixed-inert-circle-capitulates-over-regular-fields.md)。
+
+原global短C的整个usual faithful Sha现已可在有限pure regular合成域真正点化，原长头门已解。下一要核其all-complementary-domain加强并接actual非零dual norm；所选纯正则点化域的whole dual norm必与所有原群正交，不能宣称已有矛盾或主E/Q有限性。[完整证明](results/R1082-the-whole-usual-group-of-the-original-fixed-short-inert-norm-kernel-capitulates-over-a-finite-purely-regular-compositum.md)。
