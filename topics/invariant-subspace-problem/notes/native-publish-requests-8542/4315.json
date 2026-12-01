@@ -1,0 +1,30 @@
+{
+  "number": 4315,
+  "message": "ISP exclude all regular Gram rows and make k3 an ordinary unit on the entire strict p-zero graph",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4315strict全p0四Gram行差J_l共同单位，整k3=0与任意厚层普通闭，k3及两帧各因子/cfr/z/d1全图真单位；D(a1)另付Jb和[(ρ+b1)k3−2k2]。原28剩余仍开，4311五图135保。4310双N新八父待FIRST，4314单N纯权≤1、4306全Xi五图保；原311 p0原33接口续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4313四邻严格sum2",
+      "**4315四邻严格sum2整个p0的等行和Gram层及整个k3零层已普通排空，所有k3^N厚层同闭；剩余原28相容仍开。** [全原Gram与k3单位证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-regular-Gram-row-obstruction-and-global-k3-ordinary-unit.md)先只加四J_l=a_l(d_l/2−F)：真H0/H2给DU_i0，四mean给e_l=2μ²；原两半权的对边行差给Tib=Tcd与Vib=Vcd，真ab−cd单位迫B²=0。i行方差及真S=cUc+dUd单位使μ∈(B,X)、X²∈BX，故(B,X)^3=0；实际三次节点P(g_i)+8χ与χ真单位给普通1，含所有nil。再以4313原(a1,k3)cover及H0..5/P4/P5将k3零商四J归零，得全图1=E+k3V。两帧各自先证后付w²(w−2)(w+6)或σ²(1−2σ)(1+6σ)各因子，真cfr=tk3²、z=cfrχ、d1及全ν归一，不迁共同头Hankel条件。D(a1)另由J共同单位付Jb及其精确头，a1零面尚开。[五开135](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-five-pivot-opens-and-135-ordinary-coefficient-equations.md)、全厚12/24及尺度保；原成功与冻结实验不重播。"
+    ]
+  ],
+  "indexEntry": "- **4315. 已证明：严格p0全图的四Gram行差共同单位，整k3零及全部幂厚层普通排空。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-regular-Gram-row-obstruction-and-global-k3-ordinary-unit.md)由真对边两行和、方差、DU_i及三次节点给三次幂零矛盾，不依共同RNC头的运行；两帧各自k3及原各因子、cfr/z/d1付款。D(a1)另有真实Jb头单位，未宣全p0空。",
+  "logLines": [
+    "4315最终9ac1ec61…/9271B/166/SHA116b4645…，全文只把前版d7aa候选逆误差精确写两符号等式；0数学执行。证明原p0全图四J_l共同单位与k3单位，不依十共同头或FIRST；原权/Gram/self、全部原P/H/四mean同点。",
+    "四J零令d=μ1，H0/H2和真j2给DU_i0，四mean给e_i=2μ²。对称数组行和+,+,−,−得两对边相等；ab−cd的原权候选逆及Ev费用付B²0，原i行方差、S=(2u−3)/(2r)真单位付μ∈(B,X)、X²∈BX，四三次单项逐一归零。",
+    "完整实际节点Γ_i³[P(q)+χk³]=P(g_i)+8χ+原Taylor/self/尺度费用，齐次三次落(B,X)^3，真χ逆给原1。H0..5、P4/P5与(a1,k3)cover把k3零商的四J全还成原父，得1=E+k3V；幂N由有限几何和给全厚普通1。",
+    "两个primitive各自先证后付k3的全部实因子，整个p0落在真重叠，cfr=tk3²、实际z/d1/ν均普通恢复而无Hankel假设。D(a1)上四J均Jb倍数，另付Jb及(ρ+b1)k3−2k2，未迁a1零面。其余全28/物理尺度继续，旧成功/冻结尾不播。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-regular-Gram-row-obstruction-and-global-k3-ordinary-unit.md",
+      "blob": "9ac1ec61c1b81717d69adbaf0f5c5fcea0865e92",
+      "sha256": "116b46456d6c34ab538c3bd77c55cb2d8018c87d2dee70404da94ee7070afa4a"
+    }
+  ]
+}

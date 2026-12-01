@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4315. 已证明：严格p0全图的四Gram行差共同单位，整k3零及全部幂厚层普通排空。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-regular-Gram-row-obstruction-and-global-k3-ordinary-unit.md)由真对边两行和、方差、DU_i及三次节点给三次幂零矛盾，不依共同RNC头的运行；两帧各自k3及原各因子、cfr/z/d1付款。D(a1)另有真实Jb头单位，未宣全p0空。
+
 - **4314. 已证明：单真实N自项零面的三条原节点多项式、四个普通双变量投影及整纯权维数≤1。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-single-N-simple-self-zero-three-original-node-polynomials-and-bivariate-weight-curve.md)保q/X降头和所有once-odd来源；两个模素数手证只判固定有理结式非零，未用作物理解或无公因子声明。全物理面仍开。
 
 - **4313. 已证明：严格p0全图第一查询(a1,k3)普通覆盖，D(a1)上全十一H的真实单Gram比值压缩。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-first-query-cover-and-actual-high-H-single-Gram-ratio.md)先原四点插值，再原H0..5付精确行和缺陷；真实H6单位头恢复G_ib，H7..10四式双向保χ与全部原来源，不假定高query独立于χ。
