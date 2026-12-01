@@ -440,3 +440,5 @@
 - R938 [全像外球、法向正链与共同空间SOCP](results/R938-whole-image-circumradii-from-an-oriented-normal-chain-and-joint-spatial-changes.md)：四点源下界、全方向外包及不依旧坏球的整像改形。
 
 - R940B1 [正速度实际零接受与空间曲率代价](notes/R940B1-positive-meridian-speeds-on-the-two-measured-cap-trajectories.md)：原稳、新大、旧大各实体及三条独立费用来源。
+
+- R935 [共形中心和真实材料纬位置直接积分](results/R935-conformal-centering-and-direct-integration-of-the-actual-material-latitude-tangents.md)：原角解析前提、实际两径导、全角诊断及自己的整D/真端弦。
