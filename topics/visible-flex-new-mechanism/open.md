@@ -97,6 +97,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938二次材钟伴随恒等](results/R938-companion-time-identities-on-the-material-level-curves-of-a-quadratic-helical-clock.md)：旧同双极Y(t+t(1−t)a,p)+任有限XYZ多项式若精确g，整实t chord有界排非平移多项式商，留同g的X∞。a/da非零处两实反解强制Tᵀb与TᵀT的显式da秩一式；正则等值圈只能副法速度，正则a0处点轨迹常。无1e−6隙；后继明确取消旧高商并加另一材变proper有理XYZ，避开此受限类。
 
+- [R940B全k阶与真双留数](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)新增两节：两常轴各k自由+k反向因子，有限差Vandermonde给3k实右逆，IFT及统一缩时用≤4k个全材轴精确匹配真相容kjet；余全材curl/周期仍须解。原单实移动极被正平方排，真空间加独立W/Z使W∓iZ可null；已纳同一实际XYZ和Gram10/regular20/curv50/双球40全时式，浮点采材估计不授全域。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

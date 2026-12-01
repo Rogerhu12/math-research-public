@@ -496,3 +496,5 @@
 - R935 [材变正分母下的完整自由双分子](results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md)§3–4：修掉固定高次障碍，真实首二阶与全部旧残量可动，严格端含H。
 
 - R938 [平移物理框后的逐材正时间钟](results/R938-translating-the-frame-before-a-material-dependent-time-change-of-the-helical-surface.md)：真实空间修正、共同V的点wise双cone条件及纯刚轨单类的显式幅界。
+
+- R940B [全部有限阶相容jet的4k轴截面与两真实移动极留数](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：完整余closure未省，实际空间的Gram/曲率/两序球统一清分母。

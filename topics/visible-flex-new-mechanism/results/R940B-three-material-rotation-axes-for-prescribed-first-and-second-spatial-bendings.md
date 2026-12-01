@@ -63,3 +63,51 @@ $$
  Y_t=X+\sum_{j=1}^6\cos^{6-j}(t/2)\sin^j(t/2)\,B_j
 $$
 has exactly the desired coframe. A numerical projection uses actual globally defined $B_j$ in the spatial dictionary. Its position is differentiable by construction; the residual between $dB_j$ and the desired differential remains to be controlled. The endpoint at $t=\pi$ is $X+B_6$, so a genuine accepted spatial endpoint can enter the joint solve together with the other, completely material-dependent position fields. Continuous embedding, reach and both rigid-removed amplitudes remain separate requirements.
+
+
+## Matching any finite number of true rotation jets with increasing temporal degree
+
+For each fixed positive integer $k$, at most $4k$ global unit-axis elementary rotations suffice, locally about the constant rotation path, to prescribe an arbitrary rotation jet through order $k$. This is a local assertion about time jets; it imposes no solution of the remaining global material closure equations.
+
+For a fixed unit vector $e$, use the word
+$$
+ B_e(\theta)=Q_{a_0}(\theta)\cdots Q_{a_{k-1}}(\theta)Q_{-e}(\theta)^k.
+$$
+Its value is identically the identity when all $a_j=e$. Parametrize each variable axis by $a_j=(e+d_j)/\sqrt{1+|d_j|^2}$ with $d_j\perp e$. At the base point, a first variation of $a_j$ produces the left angular variation
+$$
+ Q_e(j\theta)\big(\sin\theta\, d_j+(1-\cos\theta)e\times d_j\big).
+$$
+This follows by differentiating its Rodrigues factor and multiplying the product by its inverse. Identify $e^\perp$ with an oriented complex line, so that $e\times d=i d$. The coefficient is $-i(e^{i(j+1)\theta}-e^{ij\theta})d_j$. Its $\ell$-th time derivative at zero is $-i\,i^\ell((j+1)^\ell-j^\ell)d_j$. For $\ell=1,\ldots,k$ the real finite differences are polynomials in $j$ of degrees $0,\ldots,k-1$ with respective leading coefficients $1,\ldots,k$. Evaluation at $j=0,\ldots,k-1$ is therefore an invertible Vandermonde change of basis. The $k$ freely varying axes cover every ordered set of the first $k$ infinitesimal rotation derivatives in $e^\perp$.
+
+Now multiply two words, one for $e=e_z$ and one for $e=e_x$. Coordinates on the rotation-jet group at the identity are the first $k$ axial Taylor derivatives of the matrix logarithm. The preceding first variation is unchanged in these coordinates, since the base path is the identity for every time. For an arbitrary list of $k$ real three-vectors, put its horizontal components on the first plane and its remaining vertical components on the second. Invert the two fixed complex Vandermonde matrices. This specifies a real linear subspace of dimension $3k$ in the axis parameters on which the full jet map has identity differential in the indicated coordinates. The real analytic inverse function theorem on that subspace gives a single real analytic section in a neighborhood of the zero rotation jet. Every factor is globally defined in the material when this section is evaluated on a global jet field contained in that neighborhood. There are $2k$ elementary rotation factors per word, including the $k$ fixed ones.
+
+For a global $k$-jet of actual positions satisfying the prescribed Gram equation through order $k$, orient an initial tangent frame locally and form the relative frame by adjoining the transported unit cross product. Over the truncated Taylor algebra a positive unit normal exists because the zeroth order immersion is regular. The Gram identities through order $k$ give an orthogonal proper relative frame through that same order. It is independent of the choice of material tangent basis and so defines a global rotation jet. For an approximate input its symmetric Gram error must instead be measured; a best orthogonal frame does not remove that physical defect. Replacing time by $\alpha\theta$ multiplies the $\ell$-th logarithmic derivative by $\alpha^\ell$. Compactness gives a common $\alpha>0$ putting the entire material field in the section's neighborhood. Applying the section therefore matches every one of the $k$ supplied physical differential coefficients exactly when they were compatible. The unprescribed coefficients of the resulting finite Fourier coframe must still be closed and, in positive genus, have zero periods. The degree bound increases with $k$; an unchanged degree-two trajectory cannot be used for this construction at all orders.
+
+## A real physical numerator at a conjugate pair of material-dependent poles
+
+The following choice in the full Cartesian position allows a genuinely non-polynomial time dependence even at a single additional conjugate pair. Let $u=\tan(\theta/2)$ and $a(p)=(3+n_z(p))/8$ on the material unit sphere. In particular $1/4\le a\le1/2$. Set $d=1+a\sin^2(\theta/2)$. The positive real-time denominator becomes
+$$
+ d=\frac{1+(1+a)u^2}{1+u^2},
+ \qquad \zeta_\pm(p)=\pm i/\sqrt{1+a(p)}.
+$$
+Suppose that the rest of the physical position is a real trigonometric polynomial in $\theta$, hence is regular at these two values of $u$. At a regular value of $a$ a nonzero residue $C(p)/(u-\zeta(p))$ contributes $C\,d\zeta/(u-\zeta)^2$ to the material differential. Exact time-independent Gram forces $C\cdot C=0$ by the coefficient of $(u-\zeta)^{-4}$, with the complex bilinear dot product. A scalar real-vector field times just one real time numerator (and therefore a complex scalar times a real vector as its residue) must vanish there. Continuity extends this across the two material poles when the only material critical points are those of $n_z$. A single such numerator cannot provide nonzero pole freedom for an exact trajectory.
+
+Use instead two independent real Cartesian fields in the actual position:
+$$
+ F_\theta=Y^{(3)}_\theta+
+ \frac{\sin^4(\theta/2)}{d}\Big(\sin\theta\, Z(p)
+       +(1-\cos\theta)\sqrt{1+a(p)}\,W(p)\Big).
+$$
+Here $Y^{(3)}$ is a real position with independently released third-harmonic spatial fields as well as the lower harmonics. At $\zeta_\pm$ the residues are nonzero scalar multiples of $W\mp iZ$, since $\sin\theta/(1-\cos\theta)=1/u$. The highest pole condition can now hold nontrivially, namely $W\cdot Z=0$ and $|W|=|Z|$. In particular $Z=f e_x$, $W=f e_y$ satisfies it for any real material scalar $f$, nonzero wherever $f\ne0$. On a material tangent $l$ to a regular level of $a$, the next required self-pairing is $d_l C\cdot d_l C=0$. Combined with $C\cdot d_l C=0$, this places $d_l C$ on the same complex null line when $C\ne0$; an isotropic plane for the complex dot product in dimension three has dimension at most one. The displayed fixed-direction seed satisfies this tangential leading condition too. Lower pole coefficients and the real Gram residual remain independent equations. Neither cancellation establishes an exact physical family.
+
+Both added real fields vanish in the initial position and through the second time derivative there. At $u=\infty$ the actual position is finite and its value and material derivatives are freely affected at $\theta=\pi$ by the released Fourier and even numerator fields. At $u=\pm i$, where $\cos\theta$ and $\sin\theta$ themselves have poles, the physical degree-three Fourier part has two independent real highest-harmonic coefficients. The added fraction has order at most two there. Thus the real inputs can vary both components of the leading third-harmonic coefficient, which must still satisfy the complex Gram equations of the full trajectory. No finite-degree convergence assertion is inferred from counting these coefficients.
+
+For a fixed material site, $d^2T$ is a trigonometric polynomial of degree at most five for the actual tangent matrix $T$, and $d^3F_{ij}$ has degree at most six. Write $U=d^2 T$ with tangent rows, $G=UU^\top$, $N=U_1\times U_2$, and $B_{ij}=N\cdot(d^3F_{ij})$. At a regular site $\det G=|N|^2>0$. The two-sided principal-curvature bound $|\kappa_i|\le1/\tau$ is equivalent to
+$$
+  (\det G)^2G-\tau^2 d^2 B\,\operatorname{adj}(G)\,B\succeq0 .
+$$
+This is obtained by squaring the whitened real symmetric shape operator $d\,G^{-1/2}B G^{-1/2}/|N|$. The matrix numerator has degree at most fifty. For the true ordered pair $(i,j)$ of distinct material labels put $d_{ij}=d_i d_j$ and $C=d_{ij}(F_j-F_i)$. Both signs of the rolling-ball inequality for source $i$ are equivalent to
+$$
+ |C|^4 |N_i|^2-4\tau^2 d_{ij}^2 (C\cdot N_i)^2\ge0 .
+$$
+Distinct image positions and the reverse ordered pair require separate checks. The displayed scalar numerator has degree at most forty. These degrees concern the complete time circle at fixed material labels. In the implementation one position and its six spatial data supply the Gram, regularity, shape and contact polynomials. Fourier interpolation with a second-derivative remainder gives time-cell estimates on those labels. Without outward error control and a proof for all material points, the numerical values remain floating estimates on the stated material sites.

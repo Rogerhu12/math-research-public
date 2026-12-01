@@ -11,3 +11,14 @@
 <!-- reviewed-publication-key: continue-the-afternoon-log-after-the-actual-two-batches-and-new-rational-classes -->
 
 为遵守单Markdown小于100KB，后续逐条记录转入本卷；上午日志留在原路径，完整正文、引用、原q与全部失败/未知费用不改。HANDOFF/open只更新当前日志链接，本课题仍进行中；真CLI pull/README检查、非快进即时rebase再push及逐结论push照常。有限曲面测量、固定函数类排除、正向输入、真正连续合格族分清，不以转卷或阶段证明算完成。
+
+
+## 2026-12-01 — 随真实jet阶增长的全局旋转截面及双实移动极留数
+
+<!-- reviewed-publication-key: r940b-all-finite-compatible-rotation-jets-and-two-real-moving-pole-residues -->
+
+4ce8ffdbdbc1d107aa08065830e8deb220c016e1新增§§3–4根逐式读，前f960完整前缀保。B_e=∏Qaj Q−e^k在基点恒I；第j轴左变分−i(e^{i(j+1)θ}−e^{ijθ})d_j，l阶差(j+1)^l−j^l为l−1次，Vandermonde可逆。两互补实平面的固定右逆image为3k参数截面，解析IFT与compact统一缩时给≤4k全材轴；只匹配真兼容jet，近似Gram残量仍在，未解余closure。
+
+新真实分式sin⁴(θ/2)[sinθ Z+(1−cosθ)√(1+a)W]/d，a=(3+nz)/8，d=1+a sin²。移动极±i/√(1+a)留数为复倍(W∓iZ)，故两独立实向量可同长正交而非零；原仅一个实Z必归零。等a切上的留数导须落同null线，固定方向f ex/f ey真种亦满足最高切条件，低极系数未解。实∞有限，±i处独立第三谐两实最高列仍保留。
+
+根核同一六迹的U=d²T、G=UUᵀ、N=U1×U2、B=N·d³Fij：曲率detG²G−τ²d²B adjG B⪰0且detG>0，双号有序球|C|4|N|²−4τ²(didj)²(N·C)²≥0且C≠0/反序另查；真实最高度10/20/50/40。128相和二导余项仍是floating finite-label估计，不给完整材/全时严格号。实际polepair源已进待真正H88父的统一后继，非另起诊断任务。
