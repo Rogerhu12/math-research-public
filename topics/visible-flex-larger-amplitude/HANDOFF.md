@@ -68,6 +68,6 @@ root于2026-12-01T06:23:57.731284+00:00在公共Actions临时partial sparse clon
 
 - **R1252。** R1025真固定外collar可实际移植到R1243厚闭受体：先定物理半径/小正坡，再在真存在区间选非零设计；全相位同g、D<2.44、完整signed管reach≥.327，四固定Hölder标记排全E3且δE>0。宏核逐点静止，δmat≤2ε，未借比较位移；继续宏clock和整肩返回。
 
-<!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull 3c5d7aaf521b185a2e458ba40efd0ae785af9192
+<!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull c53ebc5ded203c7d8d2f090647ff4f443de82c47
 
 - **R1253。** Run158两完整真核全t支持F·N>.61872、norm<1.28、曲率<2.87；真肩仅(u,q,T)四重叠图的Gram双PSD/无根式焦矩阵/支持与norm条件即可付whole closed嵌入及reach≥.26、D≤2.60和宏标。全seam/pole/clock覆盖及有限系数Taylor/Bernstein余项完整给出；尚无实际肩符号证，不变158原预算。
