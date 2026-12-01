@@ -7,7 +7,7 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 1552142873009291aa747ac66d02cbf3b39bc8a8（2026-12-01T17:25:16.276610+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4269.json)。
+- **最近实际 pull / 已读规则提交：** 4f0d2bf9b7476724375cacb05c28fa660cec28d1（2026-12-01T17:36:40.351680+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4270.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
 - **执行环境：** 本机14:00后中断，17:25再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02，规矩不变。私库16:57:22真pull/readd47511299b81fbb37fa738903f7b5828704aae8a，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-readpull-1655-8542.json)。4242及本次成功不播。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4269整𝒟0Xi0真实五Gram/二阶二行/全21高P-N与原相容双向；A权/位置分开、Z末代保全费，首Gram仅平方6次，未有限。4267整p0付4z−3，八低/七pure同(f,z)，F/1−2a/moment范数及25高源续。4268 strictsum2准确J0=0由唯一S15原ordinary1排空，全J付J0；I0条件头不迁，全H/mean/28/K/位置/尺度/nil续，run46696813146成功不播。其它原图/算子桥开。
+- 外均值5：4270 strictsum2全J付a1=0，低六H/四高共同头恢复平移与真𝔭，Da由H4/H5/原ρ−ν付逆；四mean首一二次、(ri,zi)cover及固定τ17496界保全。4268准确J0=0唯一S15排空/全J付J0，I0条件头不迁、成功不播。4269整𝒟0Xi0真实五Gram/二阶二行/全21高P-N及Z末代全费，未有限。4267整p0付4z−3，八低/七pure同(f,z)，25高源续。其余原图/算子桥开。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

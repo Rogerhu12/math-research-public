@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4270. 已证明：strictsum2全J的a1普通为零，完整十一H恢复平移与同一真实Gram方向，Da普通付逆。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-complete-eleven-H-actual-Gram-direction-recovery-and-ordinary-query-unit.md)：显式D/self费与真N方向，齐次对偶/四共同高头及更短H4-H5付款保∞和尺度；四mean首一𝔭二次与(ri,zi)cover，固定τ完整界17496。五高残行及全部原P/mean/K/28继续，0数学执行。
+
 - **4269. 已证明：整Xi零面真实五列Gram恢复、两普通二阶行及全部21高P/N原相容双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-actual-five-Gram-recovery-second-ordinary-rows-and-complete-high-PN-input.md)：实际K与homogeneous查询保15Gram/同D-F和所有odd费用；先实际Z后末步P0差商评价，首Gram仅平方六次，真实det/Phi不逆。仍保原尺度/位置/全部nil，未称有限或整图空，0数学执行。
 
 - **4268. 已证明：strictsum2共同RNC一次头层整个准确J0零面ordinary排空，原J全图支付J0。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-entire-translation-polar-zero-ordinary-exclusion.md)：唯一run46696813146全三RAW/三扫描/S15/四父/实际QQ整数回乘返回；十个原支持逆及完整物理差组合成字面1和J0系数，71检验/1.5383s/0。全J其它条件头、K/位置/高源仍开，成功不重播。

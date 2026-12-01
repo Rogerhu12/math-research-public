@@ -339,3 +339,9 @@
 - 实际homogeneous查询保常数，P3–P15/N3–N10全21高源与原相容双向；权𝒜wt/位置A区分，Z仅末步由P0差商代入，sph/κsharp/逆/trace全部同步，尺度二次与真实幅度不删。
 - 首Gram为Qpos平方六次而非一次零，实际投影JA为四次；真实detK/Phi关系保完整odd费、不逆Phi或g。4266纯底、4262normal/双primitive及其余原图继续，未称Artin或图空。
 - 17:25本机退避重试仍无环境；用已读纯文本publisher实际部分clone/pull、逐次两README差异与NFF即时rebase推送，数学执行0，不重播旧成功或冻结尾。
+
+2026-12-02 01:36 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4270完整879行登记：承4268全J的J0逆，原H1直接付a1；真实D0+𝔭D1每列与全部四self/Ev费用显式，低六H有限逆恢复a，四共同高头普通恢复𝔭并保五残行。
+- 同一原齐次五次插值给真实query右逆，raw/current尺度与Sym5同步、涵盖∞；完整H4/H5及P4/P5消项保n/eL/δ3/e3等费用，原ρ−ν给UD并付Da逆，四短乘子与χ/j物理比例同点保。
+- 两个原weighted mean的𝔭²头差16λ给首一二次，原iP+8χ给(ri,zi)cover；准确a1完整模型覆全J，固定τ明列坐标界17496，原四mean/全部P-H/28-FbarZ/K/位置/幅度/nil不删。
+- 完整纯手推导，无数学执行或旧成功/冻结尾重播。每条由现有纯文本runner真实partial pull、README差异核对与即时NFF rebase推送；原I0条件单位不搬至全J。
