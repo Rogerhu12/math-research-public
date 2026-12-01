@@ -585,3 +585,12 @@ finite完整核原3ebb四件及原接口，继而只核终5c4af0的全部接入�
 根只完整独核新增7726节，确认b506已推旧正文逐字前缀，终9cce仅将误易混的twice differentiated metric改为second-order position，未声称控制g二导。|a|1两O2支在同一切框圆相合；M三项对cos/sin仿射，M=0后任满足Gauss的对称h经V⁺给兼容真实二jet；有限角扫描不是全圆根证。
 
 对任|a|≤1，消去三Hess列后精确残差e(M−bh)，白化Frobenius投影正交最优。固定特征值可对齐/交换特征轴；驻点bλ⁴−m1λ³+K m2λ−bK²=0，|K|/κ≤|λ|≤κ的正负端与实根全覆盖。b=0、K=0、κ=0及|K|>κ²另列，无从近零b除法虚增精度。仅是Gauss点态二jet与有界物理候选，不替Codazzi/两个权函数的全域可积；新增实现须真正改同全局实体。
+
+
+## 2026-12-01 — 固定g有限宽曲率窗与η≤2e−6的定量面积冲突
+
+<!-- reviewed-publication-key: r938-a-finite-material-curvature-patch-excludes-a-prescribed-positive-reach-at-small-gram-error -->
+
+根全文独核15b3a167及两正严格余量；实际打开Aamari et al. arXiv1705.04565，Prop A.1(ii)确认intrinsic inj≥πτ。闭曲面平滑近似仅需|κ|≤1/τ+o，Klingenberg最短cut给真正闭测地线、Fenchel排小闭环，无需误用带角loop或假设近似reach。球含关系与面积密度1±η给球面下/双曲上比较；正K有cut仍可上包，负K单图边界距离与Gauss–Bonnet无二角形保证小球无cut。
+
+取s=τ/64后的正/负无量纲gap分别1/196608−2η−25/(16·360·64⁴)及1/196608−2.01η−η/(3·64²)−1/(175·64⁴)，在η≤2e−6严格正。C²参考用实际immersion平滑及半径递增处理，不从C0误差点微分。尚未将任何实际冻结g判出；若初端自由，须整允许类共同D下或明确只排当前尺度。附open精确连续12501B进展原样归档，保留全部原未解事项和引用，未重分类完成。
