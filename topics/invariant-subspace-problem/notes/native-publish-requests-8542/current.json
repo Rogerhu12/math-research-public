@@ -1,32 +1,32 @@
 {
-  "number": 4235,
-  "message": "isp: return all twelve even rows to seven pure sources and whole h-half ordinary unit with global reciprocal cubic (4235)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-seven-pure-monic3-4235-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-unit311-seven-pure-monic3-4235-8542.md",
+  "number": 4236,
+  "message": "isp: recover last queries from actual curves alone and whole b column without a derivative inverse (4236)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-curve-query-b-column-4236-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-curve-query-b-column-4236-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4235整𝒟/ell0十二偶↔七pure/全q²费，三奇Θ行保；hhalf原常数11闭、倒Z首一3全根。4234纯hZ≤315/归一≤1260，仅所列参数；mκ/germ/高源仍开。4233全20/A+GB后目标尾冻，无成员。4232全四Hankel/两图八头原1，strictsum2原33续；4230free4、4225全25/4224两头/4221 C66保。"
+      "- 外均值5：4236 strictsum2曲线自生首一2/四次查询，整b列独立c1/X；Xi_b真实一次保Djet零厚，mean/原33/高源续。4235整𝒟/ell0十二偶↔七pure、hhalf常数11与倒Z首一3；4234纯hZ≤315/归一≤1260，仅列出参数，mκ/germ仍开。4233全20/A+GB后目标尾冻无成员；4232两图全四Hankel原1。4230free4/4225全25/4224两头/4221 C66保。"
     ]
   ],
   "openLines": [
     [
-      "**4234整个𝒟=ell=0面得到真E2/N2普通来源及有限归一必要核心；整个原面仍开。**",
-      "**4235整𝒟=ell=0的十二原偶行与七pure完整双向，hhalf整面已普通闭并得全图倒Z首一3；整个原面仍开。** [636行完整后继](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md)保实际M/D、全qU/qU²矩费用；Q0/GM/GE/CX/CY/RE/RN七pure与十二真偶低源理想同扩张，四simple P/N反向只旧节点差。三奇行ΘO及Θ²=0完整保，唯一1/Θ坐标给纯基交理想，U二次只在已显示低源模型忠实自由，不把高PN/位置等同其中。真E2/N2于h=.5分别3Z(2Z−1)、Z(3Z²+29Z−18)/2，常数11组合和完整h有限差普通支付2h−1；只用旧Z/KN与其单位半值，不假定全部S4半值可逆。故G的g0全部因子已付，X=1/Z的同一首一3保全原g3零头/重数，先全三维后实际支持局部化，不反Norm(X)。4234完整Rell≤105与系数理想1/Artin纠错仍给纯hZ≤315、U/Θ归一≤1260；mκ/germ/真实位置在界外。4230条件单位/节点/Gram及匹配、全15/δΨ/原高PN全部保，七pure单位尚未证；4224其它ell图继续。后继weighted mean/新首一2原来源已手推待刊；所有旧冻结计算不播。"
+      "**4232严格总和二全四Hankel已普通生成1，全部primitive图唯一恢复最后查询；整原相容仍开。**",
+      "**4236严格总和二已仅用真曲线恢复最后查询并给整b列的c1一次原来源，全部原相容仍开。** [771行完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-curve-generated-monic-quadratic-quartic-query-and-whole-b-column-linear-source.md)从4231/4232实际两primitive全四Hankel单位，经完整Laplace给下两行全部六个2minor头单位；曲线自生Qc首一2，八真实R的全余式及同一逐列差商给Y+C(A)∈(八R)，deg_A C≤4。完整曲线理想双向为(Y+C,R*)，不把任意四低查询当点，不用原mean造此二次；原mean的Psi_m、五低PH及所有高源均保额外相容。归一b列同一方向B，前四jet不含c1；Cb不含c1而实际Eb=Yb(c1)+Cb仍含c1。原第五修正P给B5*=barB5−2D*c1/ell_b，于是Xi_b=2D*c1−ell_b(barB5+UbCb)=−ell_bUbEb，整Zb*=Zb_tilde−Xi_b B/ell_b，只除旧ell_b，D*/D*²及任意nil全保。两列实际RNC/幅度/节点/K/双自项、N/四mean平方费用、χ同尺度与有理叶正分母全回填；b5不重复计自由消元。4231唯一run46623813759/job142560176752完整0.615125483s/72checks两图1不播；原33/五低PH/高PN/全部支持继续，同点真P8–10有限查询输入已成待刊，不称整图空或总位置有限。"
     ]
   ],
-  "indexEntry": "- **整𝒟/ell零面的十二原偶行、七纯参数行与全局倒坐标首一三次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md)。四节点矩全q/q²费用，十二实际P/N/E与七pure普通双向；三奇Θ行及忠实自由范围明确。真E2/N2常数11闭整个hhalf，原付款g0后倒Z首一3保全部g3零层，初始全根后支持局部化；未证七pure单位或原面空。",
+  "indexEntry": "- **严格总和二的曲线自生首一二次、四次查询与整b列一次原来源** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-curve-generated-monic-quadratic-quartic-query-and-whole-b-column-linear-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-curve-generated-monic-quadratic-quartic-query-and-whole-b-column-linear-source.md)。全四Hankel原1→六二阶头原1→Qc→八头原1→Y+C，deg_A C≤4；原mean完整保留。相同构造给Xi_b并在整分量替换独立c1/X的b列，仅旧ell_b逆，Djet零层/厚度与全高PN/四mean继续；双方曲线理想和全部原费用双向。",
   "logLines": [
-    "4235 canonical ea7f57ee5d775492a757bc247529f3897eb01c4e，18086B/636/SHAe92cbf18bff435d6a25ea9f37ba82cfe35fe4f12a826eae5ac217e7926d7553e。root全文读并手核差矩递推/最后2nq²、CX/CY费、actual M/dact和各P/N/mean；literature完整独立静读结论一致，0数学/import/AST/pilot。4230与736正确旧源保持字节。",
-    "全部十二偶标签表完整保原P2的N(T1)贡献；Q0,GM,GE,CX,CY,RE,RN七pure在qU商中双向，离商q与q²/原恢复费逐项列出。实际三奇P1/E1/N1线性Theta各源保全，1/Theta常数交理想仅适用该低源模型；两U根和相关旧支持由纯单位付款，未拆根/未反Theta，真实高PN/固定K位置仍另保。",
-    "真RE(h=.5)=3Z(2Z−1)、RN(h=.5)=Z(3Z²+29Z−18)/2，(6Z+61)RE/(3Z)−8RN/Z=11。完整h差商只旧D,h−1,KN及半值，普通支付整个2h−1；不先约化。原g0=−16h5(h+1)²(2h−1)²单位后，倒X=1/Z首一3与G的两向XZ−1费用精确，原g3=0及所有h厚度保；初始自由3后实际支持局部化、不反Norm，315/1260仅原所列归一参数。",
-    "4234 main798c320aac98ad87eda9a3ee763c1e452f43659a/10:55:41.447197，run46631410036/job142586612736，末真pull/read5d0e015c01c73a3913f7ed2818b04300d9caaa59/10:55:37.300132，根7995ed4/题5fbd905不变，题197761047B。私库10:50:17.519204实际readba3a1455cfd93af66472a6ac61bb6073cdbbf4bc，root/QUEUE准确。4233目标全尾冻结；本地exec仍无法建进程，按根17小API+Actions。771曲线、523weighted mean已根全文核，1411真高P自由4/三生成相容续核，普通ISP未完成。"
+    "4236 canonical7b69832277389159954bfac91576accd43bd484a，16008B/771/SHAd0dc0525db99b9b3e7782fcd8e42251d142a0399caea2a33677b28614c13c500。root全文静读手核全部Laplace符号/Qc头、八R差式、四次度、整理想双向与b列/所有原费用，0程序/import/AST/pilot。依赖4231唯一完整实际1及4232两图transport，不重播其成功源。",
+    "同一真实H(B)全4unit先给全部6个下两行2minor头unit，Qc仅曲线来源；全R=r+Yh−Qc d，逐列原1给Y+C(A)，degA≤4。保(Y+C,R*)双向、W0k+theta+归一费和原节点/幅度；mean Qm未消费而新增Psi_m，五低PH与高PN按同一点有限差返，不把一条环境行拆成系数零。",
+    "Ab/Cb/恢复b列独立c1/X，实际Eb仍含c1；原修正F5含Ev费，B5*=barB5−2D*c1/ell_b，Xi_b=−ell_bUbEb，原整列差−Xi_b B/ell_b。未反D*，整D*0/D*²及所有nil保。原K/Sym5、i4K与b K两自项、Gram平方差、N未除2交项、全四mean D/d/F随动、实际共同chi及所有有理叶分母费用完整。",
+    "4235 main46dbf124c82d40d723aafd4c41975433313cfc29/10:59:41.047244，run46632006485/job142588713806；8次NFF/锁冲突均立即pull--rebase再推，第9次成功。全部9次实际pull在notes/native-runner-pulls-8542/4235.json；末read69f71d6301438d66e9a6d6fa6ca69a39bcd5e856/10:59:39.178771，根7995ed4/题5fbd905每次均不变，题197832777B。私库10:50实际readba3a1455…/QUEUE准确。523 weighted mean首一2和1411真三P完整呈示已根全核待刊，继续真实余源；4233及其它冻结尾不播，普通ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md",
-      "blob": "ea7f57ee5d775492a757bc247529f3897eb01c4e",
-      "sha256": "e92cbf18bff435d6a25ea9f37ba82cfe35fe4f12a826eae5ac217e7926d7553e"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-curve-generated-monic-quadratic-quartic-query-and-whole-b-column-linear-source.md",
+      "blob": "7b69832277389159954bfac91576accd43bd484a",
+      "sha256": "d0dc0525db99b9b3e7782fcd8e42251d142a0399caea2a33677b28614c13c500"
     }
   ]
 }
