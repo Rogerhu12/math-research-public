@@ -29,3 +29,8 @@
 - [R1704](results/R1704-original-common-flex-height-and-effective-denominator-and-tangency-budgets.md)原t_S=X(T_S)³恰在C₃陪集三尖各有六阶极；显式(x−x(C₃))⁶消极使h(t_S)=9h(x(Q−B))+O_d(1)，经真十二同源得各hat h(T_S)=r²hat h(G_d)/4+O_d(1)，四条线等长正交。若同扭点格p饱和失败，Q₈迫四点皆真p除。无剩余p挠的原分母集合B满足pΣ_Bm_i logi≤r²hat h(G)/p²+O_d(1)；其它真奇切触或无挠位的完整重数满足Σ_Js_q logq+e_p logp同上界。两预算不相加，r=p时B全空；普通p偶深不偷消费，未预设任一左边足大。
 - O1§§1–2/4、global§§3–4分别独审，root全文终核及R1336真标记回读。9h(x)与degree12同源给1/4主项，固定B平移确消随r线性误差；显式固定有理式使O_d(1)可有效估计。
 - 预算分别加四点/用差点，局部权先逐上位再求和、环面线只付一次。保r=p的空筛、固定S_d和普通p偶深；从未先假局部质量为正。R1703已单推4f57106f06c63f49747d7c6f3c77c298ab4e724c。H/open全文前态归档守限；1705/06/07各另审推，继续原门。无数学程序。
+
+
+### 2026-12-01 07:07 UTC — 每小时真实拉取
+
+- run46595772251/job142464378596实际部分clone及pull成功，head 3e148efe80c1f434fca414f856db734b04f44f73；两README相对7dc55aed0bb2ba71c2b78b3078d842edcd895fbf空差异，root已读完整执行日志。[完整回执](notes/2026-12-01-actions-rule-pull-receipt-0707.md)保两blob与完整tree盘点。距前次42分09秒；下次≤08:07:10（计划07:45）。原生06:57:44仍无环境，原本地与stash继续保留，按根规8/17续纸推/API。
