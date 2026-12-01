@@ -38,7 +38,7 @@
 
 新双惰q射线：q惰K/I、pa∥q+1、F=Q√7在qsplit。native FS=F_q·finite（两±1）给whole usual bad⇒完整κq=0；原log/p首矩非零足够。E1 relaxed β与E7负点联合sameq，PT使参考W′单位，完整Coleman二阶=固定单位·WγW′。两star真raw trace角K=A−B/Gauss=A+B−const，全行列迹0使两原二阶仅差负号，保136/双32和Hall不增N分母。实际HT两genus行、c_p=0参考二矩单位均已付，bad下两真实陪集同为单位且同余modpa，指定差Wγ仍欠。diagonal两轨恰多损N=q+1，Norm37可恰损a，不可切Euler消掉。导28ξ中心L≠0和GU+全标传输已付，不能代指定全局评值。双q Weil与归一Whittaker所有z精确匹配；moving Gaussian Cartan整cη=m/((1−ε)(1−ε⁻¹))，primitive newvector端digit差与经典Shimizu尺度qN均保。同双sphere对两Cartan的平方比较估值4/φ，单幅度2/φ；全局137/∞相位未消。完整式与每原始格见[全双惰证明档](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)。
 
-新增普通射线：p完全拆KI、χ137(p)=−，q仍双惰且pa∥q+1；split normalizer与全usual、sameq参考W′单位已重新核。全CM étale提升保每标log/p整性，先Hall及136迹再回degree-pa非anomalous域。完整去p单位1−T/u消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶为单位×WγW′。原完整双星的四种p普通方向已全局核为Hσ=E1E2H，Ei整群环单位且二阶只乘增广单位；同Ω/原137双32及两primitive L不变。跨CM型Katz和目标非零仍未付。Gaussian p处可另完全split；同q联合检测E7/E959实际点，完整critical单阵列首矩的固定估值sD−tD已证为0：unbalanced usual Selmer阶p^(2t)，同一整MC及原Coleman给s=t。a>max t时两阵列各X·unit；tame p商不可提前丢弃。每非trivial Gaussianη的实际weight2 Cartan max-K点由原W′单位迫非挠，双normalizer号给有理正向，GZ给L′gη·Lgηχ−7≠0；原136目标点仍读Wγ。
+新增普通射线：p完全拆KI、χ137(p)=−，q仍双惰且pa∥q+1；split normalizer与全usual、sameq参考W′单位已重新核。全CM étale提升保每标log/p整性，先Hall及136迹再回degree-pa非anomalous域。完整去p单位1−T/u消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶为单位×WγW′。原完整双星的四种p普通方向已全局核为Hσ=E1E2H，Ei整群环单位且二阶只乘增广单位；同Ω/原137双32及两primitive L不变。跨CM型Katz和目标非零仍未付。Gaussian p处可另完全split；同q联合检测E7/E959实际点，完整critical单阵列首矩的固定估值sD−tD已证为0：unbalanced usual Selmer阶p^(2t)，同一整MC及原Coleman给s=t。a>max t时两阵列各X·unit；tame p商不可提前丢弃。每非trivial Gaussianη的实际weight2 Cartan max-K点由原W′单位迫非挠，双normalizer号给有理正向，GZ给L′gη·Lgηχ−7≠0；原136目标点仍读Wγ。同Gaussian圈a=1的真cyclo参考F1=(W−(W*/p)N)unit，原137行可整除为F1·Jq、Jq aug0；每非trivial角给两真实导数比，尚欠其首角与原Wγ的比较/非零。
 
 ## E389 与其他原门
 
@@ -46,8 +46,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-whole-gaussian-ring-field-three-usual-sha-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-integral-gaussian-cyclotomic-quotient-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[whole-gaussian-ring-field-three-usual-sha](results/R1082-the-entire-gaussian-ring-field-of-the-companion-prime-and-its-three-usual-sha-groups.md)：同Gaussian L/I=m，真实Cartan点+WC/q范数核精确给E1点格(R/N)^2且全usual Sha=0；E7/E959由同q两基点+PT/Jordan点格不增长、全Sha=0。辅助域结论不计主完成。 正文c837fa5adf58f590384c0ce5e8a78ceaf9b4f9b3；执行端不可用期间依根8/17以Contents小文本发表。
+[integral-gaussian-cyclotomic-quotient](results/R1082-an-integral-cyclotomic-quotient-on-the-full-tame-gaussian-circle-of-order-p.md)：a=1真Gaussian cyclo参考在全R中F1=(W−(W*/p)N)unit，原F137同因子，整商Jq aug0；非trivial角为真实cyclo导数比，分母unit。仍欠Jq首角与原Wγ比较/非零。 正文79ba836fb8f52c359198a827445a791ab0ce2b65；执行端不可用期间依根8/17以Contents小文本发表。
