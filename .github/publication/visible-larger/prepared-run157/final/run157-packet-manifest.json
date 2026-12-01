@@ -1,0 +1,120 @@
+{
+  "schema": "run157-complete-reviewed-packet-identities-v1",
+  "prepared_utc": "2026-12-01 01:31:51 UTC",
+  "prepared_session": "Astra-larger-Run157-20261201",
+  "repository": "Rogerhu12/math-research-public",
+  "status": "PREPARED_COMPLETE_PACKET_NO_SCIENTIFIC_EXECUTION",
+  "scientific_files_in_topic": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_world_geometry.py",
+      "git_blob_sha": "b0811e868f2ed223ec14f0a4198cc0ad37920d74",
+      "bytes": 30838,
+      "sha256": "ed30dbd6023d08a8efc55ccfe487aea2824590c961bb3dbe8ca1b12ccef86206"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_joint_solver.py",
+      "git_blob_sha": "d9ef82740df166270173b3c56252c1528e1e9d70",
+      "bytes": 28088,
+      "sha256": "6e572d1a53455b6b0230085d305da9d6f1a64ee021f85204bf808febed2e7521"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_world_audit.py",
+      "git_blob_sha": "5a64327cc8fcaaeb5aba8cbb9885418dcff86515",
+      "bytes": 44842,
+      "sha256": "6c2df517ce1f6f0925ca4e691cdb43fc718ad6edba2b67c8c7fa387f4f904212"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-joint-frozen-metric.md",
+      "git_blob_sha": "4776df6d93d905300aae54791494406d14f5c954",
+      "bytes": 28838,
+      "sha256": "aa02c57e5144e5769630e9f2709b60894dd735f799ee0d9cd0b6b33e2eb81c38"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-parameters.json",
+      "git_blob_sha": "e64ee00f3b20ca6f126fd73049c5566cd26498a7",
+      "bytes": 10819,
+      "sha256": "497bb5f8c1fb338b515682e91d4d06762d929fc96d9861ee113feacdce773c33"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json",
+      "git_blob_sha": "26744c83ed870f9f23e2740790f594342bf3ae0c",
+      "bytes": 4535,
+      "sha256": "c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8"
+    }
+  ],
+  "administrative_files": [
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_topic_metadata_census.py",
+      "git_blob_sha": "b8f18e62985439097693e9f513268fd03b524ae9",
+      "bytes": 10399,
+      "sha256": "502ebee0268e86102b1d4325e3bfe7e7c51029aca84ac54775f8b8fe0c71159e"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_admin.py",
+      "git_blob_sha": "58a857bf058dde4af42a43e06440601c11436e4b",
+      "bytes": 16801,
+      "sha256": "939ce2127100d676f204e29409b2cbdfad94e489df00bb55e259cd990e82fae3"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_producer.py",
+      "git_blob_sha": "739f23daaea8e8a91ac2dcde4e51c0129f33d1c4",
+      "bytes": 18601,
+      "sha256": "f2caac83bad352a3d62bece5a5f89db91af9bdd17b951d8ccac7d6e900f1dd8c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_after_upload.py",
+      "git_blob_sha": "76d309066f69fb565cffca244246901e1aa17cf3",
+      "bytes": 17441,
+      "sha256": "61ce62295e1d5f4dff5b24726bd6c515be995b7a4dc1f422131de3de11213f5c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-admin-config.json",
+      "git_blob_sha": "c5464b725fd7dac4efd21ea4d5121b24194377f2",
+      "bytes": 1483,
+      "sha256": "16f5f9f95d9106c809156dd24930b46db52287451346cfa53b5ef89be24c3e52"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-administration.md",
+      "git_blob_sha": "13b525ccec38976f7745c4245db999a3feb7fe66",
+      "bytes": 5859,
+      "sha256": "a426a7c7a4f5e96d542c7ba9ce4959e6404d3baac5e00f2ec603cbe0a36a1286"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run157-curved-caps.yml",
+      "git_blob_sha": "46a9f871c0ea0cf5ebeb09451ea45540f5d21aad",
+      "bytes": 17043,
+      "sha256": "f74fb2a1108a11b5ff3b9df99a843b8d40017995ce4c4e6c7b4195137e88cc52"
+    }
+  ],
+  "scientific_topic_bytes": 147960,
+  "administrative_file_bytes": 87627,
+  "source_publication": "All entries are complete small UTF-8 files. These detached blobs do not alter a ref. Root publishes them by ordinary partial clone, pull, commit and non-force push, keeping all required original scientific inputs in the topic.",
+  "first_dispatch": {
+    "workflow": ".github/workflows/visible-larger-run157-curved-caps.yml",
+    "control_ref": "A dedicated reviewed Run157 control ref; never main or visible-larger-root-recovery",
+    "source_commit": "Actual immutable commit containing the five original scientific inputs and request",
+    "admin_source_commit": "Actual immutable commit containing the seven administrative files, also the actual dispatched workflow SHA",
+    "phase": "design",
+    "root_run": "",
+    "parent_run": "",
+    "parent_attempt": "1",
+    "parent_phase": "",
+    "semantics": "A new complete input schedules every original seed. After actual raw artifacts and the control map are uploaded, continuation preserves the original source/root/parameters and all remaining budgets."
+  },
+  "approved_readmes": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "important_boundaries": [
+    "No local scientific execution, source import, small-budget preflight or reduced-budget launch was performed.",
+    "All twelve complete D3 outputs precede the sole selection. Failed best attempts remain explicitly failed and still receive the original F1-F3 and whole audit.",
+    "Each authoritative stage anchor is built once, persisted and bound by actual archive/vector hashes; original ap survives every refinement.",
+    "Every complete audit time persists immediately; resume requires identical full source, actual frozen record/input, actual state/anchor, budget and continuous original time prefix.",
+    "Administrative rules pulls use a separate owned publication checkout. Scientific source remains immutable. Actual pull failures do not reset successful-pull timing.",
+    "The main note keeps current identities and actual parent pointers; full original science and cumulative histories remain in complete public artifacts.",
+    "Run156 is independent and none of its sources, workers, artifacts, input words or scientific results are changed.",
+    "All numerical statuses remain below topic completion. Continuous geometry, true same-input machine-floor refinement and noncongruence proofs remain mandatory."
+  ],
+  "science_started": false,
+  "topic_complete": false
+}
