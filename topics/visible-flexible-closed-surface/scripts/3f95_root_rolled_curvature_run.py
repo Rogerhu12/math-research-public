@@ -19,7 +19,7 @@ import time
 import numpy as np
 
 TOPIC='topics/visible-flexible-closed-surface'
-RULES=('99c5ad8d06e939e6cfbbab1afdeffa5463f15f18','0fcd0958b4c11d310601a8add083087d6c038b90','1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a')
+RULES=('7995ed481ede27c17bd5bc67b80604612403a328','0fcd0958b4c11d310601a8add083087d6c038b90','ed9da425aff9f33396e31bb43abfdf086c20f3f7')
 CANON=('8f1922a2cd9526e599822677a83f1127a10264f355a454e85ec058b9da371e42','9f09643cfa49631c23047149661c6581c37d0348bf437d43de031588aeb78d64')
 PUBLIC_HELPER='!f() { printf "username=x-access-token\\npassword=%s\\n" "$PUBLIC_WRITE_TOKEN"; }; f'
 PRIVATE_HELPER='!f() { printf "username=x-access-token\\npassword=%s\\n" "$MR_TOKEN"; }; f'
