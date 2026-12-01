@@ -558,3 +558,5 @@
 - [正有理全时间metric/reach与保初加密](results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md)：完整条件性认证定理；实际合格族仍待构造。
 
 - [H106精确双母线的三个严格投影射线](notes/2026-12-01-r935-three-certified-mixed-first-rays-at-the-exact-double-meridian-root.md)：三条各自固定g，12even逆与四选定投影严格成立，完整非线性族仍开。
+
+- [H106六实际双腿空间后态](notes/2026-12-01-r935-six-finite-two-leg-spatial-continuations-of-the-double-mode-octic.md)：均有真实更新、均未通过全部指标，与三条严格投影射线分别记账。

@@ -511,3 +511,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 <!-- reviewed-publication-key: r935-three-strictly-certified-projected-rays-at-the-exact-double-root -->
 
 原run46736333906/head45d6e0f62120b3f1c20c37bb383cc519c7781bf0，selectjob142961103274成功；官15537688429（199890B，sha2567e4c40500ad2e77038cda38aa2c75a5340d6fcee0eeb1f0dfa114a5f2126fa78），新1591161247252ns。root已读全文note、原literal的三轮strict_double_meridian_root/positive_ground真、12even逆proved、实际七系数和三个B非零/resultant异号区间，并核官方artifact；此前代码全文已审不重复。三真根各s>0且在角幅允许内，不是同一个g上的三个运动。P=P_x=0与反射给选定3/13四投影零；尚不能据此断言所有未选odd可逆或全三阶解存在。正根全局极小用已发更宽判据，负根仍是合法投影驻点。没有迁入H109不同极井面的reach=.298。
+
+
+## 2026-12-01 — H106六个真实双腿空间后态及其未通过的全指标
+
+<!-- reviewed-publication-key: r935-six-actual-finite-two-leg-continuations-of-the-double-octic -->
+
+同原run的shapejob142979307453成功；官15537163410（275895B，sha256a9177266f85c0e63540445f5a94a0d91be87600158a0a36e359bdc3d402ca6b0），新152781633074ns独立于select费。root已读六个literal实际返回、全过程费用/官archive及全文note。每态真6次空间更新，x=.12288828800820213在load.37时样材.39285397但η288.41297、κτ39430.0081、球约−.999982；其严材下界仍<.3。其余同样未达，不能以正射线证书替.08/−.24赋予kernel投影性质。六当前真实父态完整保官档；接下来的原octic定量源应测真实三射线，而不是复跑这些比较值。
