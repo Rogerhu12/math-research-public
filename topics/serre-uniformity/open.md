@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 实际角数与相邻位的新增约束
 
+[R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)采用明确标注的新预印本WXX2611.29641v1秩一全BSD；BH经小圆/函数方程/Cauchy给L′≪D^(3/8+ε)，故Sha·C·Reg≪D^(7/8+ε)。固定A二次点Northcott只在秩一给Reg正下界，D_F≤p^(16/7−δ)时排Sha[p]；同一β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]的有向有限域式。反向P_A真生成元给r²Sha_A C_A≪D_A^(7/8+ε)，故D_A≤r^(16/7−δ)迫解析秩≥2。所有高秩和全定位零支保留。
+
 [R1711](results/R1711-original-two-Mobius-points-local-height-identity-and-Bernardi-depth-three-s.md)付两原点的全有限位高度差：仅i|Z贡献pm_i logi/4，其余含2/3/d/p精确相消。真泛高度除子Λ/2−C/4在Pic⊗Q为3B₀，得hat h_F(P_F)=r²hat h(G)/4+O_d(1)。固定各自原短式的半Bernardi规范下，s=v_p(c)>0时H_A−H_F=¼log_p B_r+b/(20x_A³)+O(p^(4s))，非分母首差恰深3s；相等须v_p(log_p|Z|)=3s−1及所列首位。s0仅用准确差式，等深相消支保留。
 
 [R1710](results/R1710-original-Frey-Mobius-point-full-integral-primitivity-and-geometric-division-covers.md)在原四固定d、独立充分大r,p和混合分母号下，正向P_F在F^(D_F)(Q)完整MW格整本原且有理挠为零。大素除点的三次值/Hessian及Tate中点高度先限至固定小素；真X_A(6)泛截面在二次盖的Shioda自配对恰12，十二个奇分歧点迫任何奇除点配对≥12，排所有几何一次分支。各小素除法盖均在属一基底分歧，Faltings付有限专化；原奇重分母排2除。逐ℓ^n Kummer阶恰ℓ^n，仅ℓ=p沿原φ运输到A。未排完幂或付β_F的指定局部非零。

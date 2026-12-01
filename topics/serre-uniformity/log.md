@@ -102,3 +102,10 @@
 - [R1714](results/R1714-original-minimal-deformation-ring-and-exact-CM-congruence-ideal.md)逐付CDT强可容许/全局假设及原2/3/p有限型，双向保full H₆图和真实one-p Lie槽，再以同good迹元组及p进闭性得R_min,τ≅A_χ整同构。本位W[[B]]真切线恰整BK线，ε_K全局项由h_K=1消；余切双对偶遂为1713全挠群。原A_χ=W[q]/f，f′(0)W=ηW，故ηW=S_pW，p|η⇔G_new=0⇔G_d=0。此为原深度的等式，仍不把指定L_y当任意本原元。
 - global §§1–3及原有限型/几何独审，O2 §§1/4/5独审，root全文和CDT主源终核；保持strong acceptability、限制二次域绝对不可约及prime-to-p最小条件。full H₆对每π一固定线，几何分支两张量只证new未消。
 - 反向完整generic系先由原Serre tensor/像/Lie保留，整order再由共同good traces及T₂联合Chebotarev闭合确定；两者不可合为泛纤维等格。W[[B]]切向残非零给本原有限线，全torsion条件与1713一致；单生成余切准确读f′(0)而非估值下界。R1711已单推d9978048c1cebe26b0ffa9897c1547730116bf64；继续原period饱和与指定u_d，O0–O6全OPEN。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1712 秩一实际生成元与全分母同一标量
+
+- [R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)采用明确标注的新预印本WXX2611.29641v1秩一全BSD；BH经小圆/函数方程/Cauchy给L′≪D^(3/8+ε)，故Sha·C·Reg≪D^(7/8+ε)。固定A二次点Northcott只在秩一给Reg正下界，D_F≤p^(16/7−δ)时排Sha[p]；同一β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]的有向有限域式。反向P_A真生成元给r²Sha_A C_A≪D_A^(7/8+ε)，故D_A≤r^(16/7−δ)迫解析秩≥2。所有高秩和全定位零支保留。
+- O1 §§1–3、global全文独审，root主源及完整证明终核。WXX标新预印本输入；BH小圆半径1/(10log2D)，PL及FE使圆上统一界成立，Cauchy多出的log吸于ε；完整BSD保全部坏素/Tamagawa及周期，绝非只用p部分推实大小。
+- 真P_A整本原而非旧p本原给秩一全生成元；另一个E_F的β只在Sha[p]=0后识别为同一有理点的Kummer。Fr_i²⁴−1杀A[p]后才因子化为[p]Θ_i，正向g幂和1/2同步原标记，p²群阶及全部loc零均保。R1714单推baa7b22d482a954558e5f9bbd6caf3f793c4fd37。O0–O6全OPEN，无数学程序。
