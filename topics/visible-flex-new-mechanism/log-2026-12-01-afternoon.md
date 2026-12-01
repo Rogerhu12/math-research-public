@@ -466,3 +466,12 @@ finite_angle_ultra作者核后由独立fixed_metric_cont逐五件交叉读，根
 根完整核13fc6正内伸长证明，finite_angle_ultra独立全文核原七科学输入；根另全文核8828历史材料恢复与两极/伙伴接口。最终5225328八件图只采用修正入口483c924：旧未发布稿的grids_and_times多余右括号在启动前去掉，没有因此产生新科学费用。
 
 g_f=g0+4fD_e u_s²/(3γ)，D_e≥a_e²ρ²与γ>0给f=1时内伸长≥γ/4；同一Bernstein中心原函数、same-binary有理power端位、两端u_s=u_ss=0保C²。正Jac仅种子局部条件，新增自由XYZ后的全域厚度仍实际求。完整H90真9/4官15505469314绑定原q和真终费，原0/9/4全部历史两谱/曲率/有序接触/真物质图及时间载入。新13pose、所有原XYZ及独立center-only三种种子均同位形重读。
+
+
+## 2026-12-01 — 真7初端独立固定g、两端自由XYZ与全域正面积图
+
+<!-- reviewed-publication-key: r938-independent-fixed-initial-metric-and-two-free-endpoints-with-positive-marked-area-charts -->
+
+finite_angle_ultra独立全文交叉核44bb4e六件与Observed/Recharted/TimeBands/whole_end/material_point依赖，未见阻断；根采用此独立核读并检查数学限定，不重复增设审批门。新的固定g由实际强端真7档之原初位置一次geometry(1,False).copy()/reference确定，后续所有端XYZ/材图均不改变它。原q和25图（旧4+新21）完整SHA绑定，旧wide-g输入独立保存。
+
+两端确实自由并分别付位移，正角图P²+正floor、两正交真有理轴及隐式逆的全两迹；每个图同时固定全部原材幅/像幅标。原D上加2δ0，两个幅界各扣两端位移。源未把换g冒充达标、未把有限正图密度当全材误差证、未冻结已知坏初接触。
