@@ -1,30 +1,39 @@
 {
-  "number": 4279,
-  "message": "ISP recover actual i linearly and two full pure position sources with physical fibre bound 1728",
+  "number": 4280,
+  "message": "ISP prove actual curvature coefficient unit and full ordered two-point length twelve on Xi-zero common second-Gram head",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4279 strictsum2全J原矩付QB两根分离/C1单位、i一次恢复；两个纯(w,ν)源EK/EQ与六矩全返，固定tau≤1728，四K/P6/四高H/四mean/28-FbarZ续；4275整Hankel48保。4278整Xi0真RNC/BC首一4仅各Artin底纤维界，4277全高PN/尺度/onceδ续；4276整p0规范9240/25全余源。4268及全部成功/冻尾不播，原图及ISP仍开。"
+      "- 外均值5：4280整Xi0的M_B=M_C0面，真曲率四次两coeff普通1/两点4×3给各Artin底纤维≤12，BC返κ、first-Gram返δ，不额外乘4或2；4278其余两偏导κ4/4277全PN/尺度/onceδ续。4279 strictsum2全J i一次/EK-EQ全六矩返、固定tau≤1728/原AH48及四K/P6/H/mean/FbarZ续；4276整p0规范9240/25余源。成功/冻尾不播，ISP及余图仍开。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，18:47再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:45:26真pull/reade6db6898491c7416d7da6745fb3a86d25af5d826，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1845-8542.json)。成功不播；4277两次拒推即时rebase后已成功。"
     ]
   ],
   "openLines": [
     [
-      "**4275严格总和二",
-      "**4279严格总和二共同RNC一次头全J的实际i已一次恢复，两个纯(w,ν)原源与完整六矩双向；固定tau物理纤维≤1728，原相容仍开。** [完整927行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)在4275完整四minor AH≤48上保实际Delta递推；h/k余式的primitive核直接付eta_k，fi/rho纯底恢复而不倒未知范数。原B(g4)与i/rest差付QB两根分离及判别式；C4的前四矩误差全列，实际cj·gphys′与三rest Lagrange给C4(ξ′)单位，故一次余式C1付款、ξ=−C0/C1。两真源EQ=C0²+S C0C1+P C1²与EK=n0·coef(Tg4)正向保全第3/4/5矩，反向逐条恢复全部六矩；未称独立或排空。原rest有序6/权2/eta3给同明列固定tau1728，所有nil/活动∞/实际Gamma和raw尺度保。4274四K/P6/四高H/四mean及完整P/低费/self/28-FbarZ继续同点。下一新输入为全四AH子式加这两完整纯源与已付支持，不重算4232/4268成功或旧冻结尾，0数学执行。"
+      "**4278一般311整个𝒟0",
+      "**4280一般311整个𝒟0的Xi零面两second-Gram头共同零层已有真实有序两点/κ/odd的各Artin纤维≤12环境；整Xi及其余头开面仍未闭。** [完整690行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-curvature-coefficient-unit-and-ordered-two-point-length-twelve.md)逐项保M_B/M_C、profile、eB/eC及δ²费用，真QA=d²JA四次来自原K三裸列投影；两个最低系数由FK/GK、A²+8及固定816恒等式给ordinary1，未反t=A+1或任一单头。五评价头同用于两点，先首一4再以原x−y差商首一3，全根/nil/∞保；原BC唯一返κ、first-Gram返δ，故不另乘κ4或δ2。全部15Gram/同D/F/全P16/N11/五mean及最后Z/原λ两共轭尺度双向续，正维底不冒称全局finite。4278的[两偏导κ四次覆盖](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)及4277完整单列/真实P6-N8高相容仍处理其它范围；其中十RNC/BC系数ordinary1不是原值排空，55头只覆盖。共同M0后续继续使用真实δ平方和两点条件；所有旧成功/冻结尾不播，0数学执行。"
     ]
   ],
-  "indexEntry": "- **4279. 已证明：strictsum2全J的方向二次两根普通分离，真实i由C4一次余式唯一恢复；两纯位置源普通等价完整高矩。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)显示eta_k/C1的真实单位、EK及正号EQ、全六矩反向；同AH48上位置≤288、固定tau物理≤1728，四K/P6/H/mean/FbarZ/尺度及所有nil保，未排空，0数学执行。",
+  "indexEntry": "- **4280. 已证明：Xi0两second-Gram头共同零面，真实曲率四次的两最低系数给普通1，有序两点/κ/odd的Artin纤维长度≤12。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-curvature-coefficient-unit-and-ordered-two-point-length-twelve.md)显式FK/GK与816身份不反新头；同五评价图先4再3，BC/first-Gram唯一返κ/δ，全部Gram/PN/mean/尺度和nil保。只限原共同零面，未排空，0数学执行。",
   "logLines": [
-    "4279完整927行登记：h/k首一短除与primitive方向核用实际k(xi)付eta_k，fi/rho降为纯(w,ν)；不把自动的余式比例当新约束，不反未知范数。",
-    "真实B(g4)及全递推给QB另一根在rest，i/rest原点差付根分离与判别式。完整C4四矩误差与实际cj·gphys′的Lagrange见证付C1，原i=−C0/C1一次恢复。",
-    "两真纯源EQ=C0²+S C0C1+P C1²、EK=n0·coef(Tg4)全部原费正向返回，逐项d3/d4/d5反向恢复六矩。完整AH48×rest6×权2×eta3给同fixed-tau≤1728，所有原高P/H/四K/四mean/FbarZ续。",
-    "直接父4244中cj=lambda_j Gamma_j/(Dcd f4)均为原单位，原尺度因子保。数学执行0；继续全四AH与两新纯源/真支持的普通目标定义，不重播旧成功或冻结尾。"
+    "4280完整690行登记：两actual second-Gram保profile/odd平方全部父费；原K三裸列投影给曲率四次，d/e/f及两个最低系数全列。",
+    "FK/GK经RK/BK、A²+8及固定816恒等给完整ordinary1，只用旧k/A逆，不把t或单coeff免费倒置。五头同时用于两实际点，原差单位给4×3全nil环境。",
+    "真实BC恢复κ、first-Gram恢复δ而不额外乘κ4或δ2；全15Gram仅两显示余项，D/d/F随动，全P16/N11/五mean/最后Z/原尺度回返。长度12仅限共同M零面各Artin底纤维。",
+    "私库18:45:26实际pull/read e6db689…，README未变、本题QUEUE唯一且exact/main clean；小回执入notes。18:47本机仍中断，纯推导及runner实际拉取推送持续；数学执行0。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md",
-      "blob": "399731b5d7db3d8fcbaeb73ae96d57689e991d59",
-      "sha256": "cdf23818b7271dfc8aa8ab64a5197d3474859d105c6052c5a38ebbd9e0bfa3d3"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-curvature-coefficient-unit-and-ordered-two-point-length-twelve.md",
+      "blob": "5a5b1e7ee147afe677fbabd9db1d5a428ec3a245",
+      "sha256": "813f0cc1770898bf3d6d8077b5a66771541eb8a6a19ff6aaab8cde83e72898c3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-readpull-1845-8542.json",
+      "blob": "87736fdcba59ecaf7565d192a581837b112e356a",
+      "sha256": "f64527c48b0a406bdfa1706e1f4c7cb100a3aef42f231adfb27f221b0ed7a463"
     }
   ]
 }
