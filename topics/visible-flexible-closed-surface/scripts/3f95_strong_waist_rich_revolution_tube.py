@@ -53,7 +53,11 @@ def main():
     p=argparse.ArgumentParser()
     for n in ('native','reference','field','report'):p.add_argument(n,type=Path)
     p.add_argument('--rad',type=int,default=256);p.add_argument('--angles',type=int,nargs='+',default=[192,256,512,768,1024])
-    p.add_argument('--arc',type=int,default=32768);o=p.parse_args()
+    p.add_argument('--arc',type=int,default=32768)
+    p.add_argument('--checkpoint',type=Path);o=p.parse_args()
+    if o.checkpoint:
+        from functools import lru_cache
+        T.Arc=lru_cache(maxsize=1)(T.Arc)
     f=F.Family(o.native,o.reference,o.field,o.arc)
     polys={side:D.flat(f.ref,side) for side in (True,False)}
     root=S.F.Bound();base=C.rat(S.R+S.a)+C.box(S.F.lo,S.F.hi)
@@ -71,7 +75,15 @@ def main():
              for half in (0,1) for l,h in zip(edges,edges[1:])]
     best=[float('inf'),float('inf'),0.,0.,float('inf'),0.,float('inf'),float('inf')]
     paid=Q(0);history=[]
-    for n in o.angles:
+    ids=dict(native=F.sha(o.native),reference=F.sha(o.reference),archive=F.sha(o.field),
+             source=F.sha(__file__),rad=o.rad,arc=o.arc,angles=o.angles)
+    if o.checkpoint and o.checkpoint.exists():
+        state=json.loads(o.checkpoint.read_text())
+        if state['identity']!=ids:raise ValueError('foreign geometry checkpoint')
+        best=state['best'];paid=Q(state['paid']);history=state['history']
+        pending=[(a,b,c,Q(l),Q(h)) for a,b,c,l,h in state['pending']]
+    for n in o.angles[len(history):]:
+        if paid+sum((h-l for _,_,_,l,h in pending),Q(0))!=8:raise ArithmeticError('invalid checkpoint cover')
         if not pending:break
         missed=[];started=len(pending)
         for half in (0,1):
@@ -102,6 +114,11 @@ def main():
         history.append(dict(angles=n,rows=started,unpaid=len(missed),paid=str(paid),bounds=best[:]))
         print(json.dumps(history[-1]),flush=True)
         pending=[(a,b,c,x,y) for a,b,c,l,h in missed for x,y in ((l,(l+h)/2),((l+h)/2,h))]
+        if o.checkpoint:
+            temp=o.checkpoint.with_suffix('.tmp')
+            temp.write_text(json.dumps(dict(identity=ids,best=best,paid=str(paid),history=history,
+                pending=[(a,b,c,str(l),str(h)) for a,b,c,l,h in pending])))
+            temp.replace(o.checkpoint)
     result=dict(parent=F.sha(o.native),metric=f.ref.sha,field=f.corr.sha,archive=F.sha(o.field),base=f.amp,
                 whole=not pending,static_gap=static_gap,history=history,radius='.370',squared_diameter_limit='13.69')
     o.report.write_text(json.dumps(result));print(json.dumps(result),flush=True)
