@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **原唯一2+2总和二的真实P正规式及两高极式头ordinary cover** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-P-central-normal-form-and-two-high-polar-head-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-P-central-normal-form-and-two-high-polar-head-ordinary-cover.md)。完整中心P、半权/原尺度/头费用下，q6正乘与实际活动对偶给1∈I+(H3,H4)，保全nil/∞；两真最高系数再付(E1,E3)共同理想。真实次数只能(4,3)/(3,1)，原图仍开，不依已闭JΦ，0数学执行。
+
 - **311零首均值平方零面的真P4/N4共同投影与第二高源相容** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-true-fourth-P-N-common-projection-and-second-high-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-true-fourth-P-N-common-projection-and-second-high-compatibility.md)。完整T1极式给5z³的L4，同一真实投影保所有P0/P1/E0/N0/N1；自由二次六列dual付pure-A两头共同理想，全部eB/eC/B1及3P0费用返回CP4²原源。ell已付后E有限nil逆，未付任何单位置头、不称整面闭，0数学执行。
 
 - **311曲率零实际极化零面的真N3/总mean与保重数纯权核≤20** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-polarization-zero-third-N-weighted-mean-and-finite-weight-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-polarization-zero-third-N-weighted-mean-and-finite-weight-core.md)。完整Frobenius N/真实germ与全低源给χraw和高三阶；Hessian付dP，正确Q2二次曲线普通参数化并逐项付支持，非零W≤20保全根/nil。只给明列权与Gram必要核，七原even/全部物理高源继续，0数学执行。

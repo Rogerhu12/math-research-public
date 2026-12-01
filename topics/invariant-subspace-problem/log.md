@@ -121,3 +121,9 @@
 - 在J=I+(mraw,nu_raw²)原图，裸M4正交V0/V1/V2，H4=A4−u0−u1L、Jtilde4=J4−u1B1；完整自由QQ[A]二次Q保两根/nil，六列Wdet=Z−barZ且χ4(M4perp)=1，明确K逆adj(W)给1=a*H4+b*Jtilde4。B1²=RA²/(rho^10 norm²)接旧普通来源，经1=(1−vB1)(aH4+bJ4)+v²B1²付两头共同理想。S4=βJ4−2H4同cover，不反任一H4/J4/S4。
 - 真实T1=−2pε不为0，完整P4极式给L4=(3/2)[5z³+bHB²+ctHC²−2M2(3z²+bHB+ctHC)]。原P/N同一个实际GA投影，Π4/Θ4含K4*=κ²a13/z+SA/(2z)，P0/P1/E0/N0/N1全部字面乘子。m0真实N梯度为bk(RB−RC/t)+E0(bRB+cRC)/2+2N0RC/t；cB+tcC=−3Vz+3P0费用保。原germY4=γλ⁴[M4+(3r+α)NA]给实际εB/C含−u1B1Z及QH*/K0，完整正乘消τ得CP4并平方返J。4200 ell付款后E以εell²有限逆，仅此J，不将nu0当whole。
 - 4202已实推053ada440e5e70f9f6a18744c92032f415d93df6于05:59:38.813210；此前真pull/read e655c3d7b53f0a56548cbfc5987852986f3aed47于05:59:34.946350，两README无差异；run46587003034/job142435237579，topic195093857B/H9701/open29712。旧必要界/精确来源均保完整H/open快照；继续真五阶普通排除推导、原rank4完整P/H及χ0全九行新输入，当前无数学运行，普通ISP未完成。
+
+2026-12-01 14:08 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4204刊geometry/root集中增强541稿a7a9ef78978f40da2557334b3ff152d8ea1f700e，16053B/541/SHA3736fb7a713cd52baa210fa7b36eabc460b09344afe84f68c6c19e86caf811ff。root全读原523并核所有更改：完整P系数3/2/2、εwt符号/H5/Q10/V5旧见证、q6伪除与有限逆、全部raw费用。root另指出实际zA+zB的E内容3(a+b)，作者独核并写成更强双头完整乘子；旧309567三头nil稿未单独刊，不把较小低度面列为后续目标。0程序/import/AST/pilot/FIRST。
+- 原I上P=QE+(8AB/Δ)H²V+R°³+Eall；H=hξ+kwυ、V=kwυ−hξ、E=3dblk−2kwυ+(8Akw²/Δ)H。Ak²−Bh²=Δ/4+εwt，半权/原q/R全部二三次差、m/U/H5和Q10/V5见证明列。H3/H4共同零时H≤2，余两项≤9，真实P16经六步q6正乘只用旧q见证返E全六系数。实际ζ=zA+zB给ξ(ζ)=υ(ζ)=0及E(ζ)=3/2+3εA，1=(2/3)ζᵀcoefE−2εA；正文(19)(20)给ρ3/ρ4和每条原费的确切有限操作数。
+- 原全图E4/E5来源、H4=0面E2/E3来源保；真P13/P11给qE3+cV5H4²∈I与qE1+cV5H3²∈I+(H4)。故H4开图E3付，H4=0面H3/E1付；两次有限平方再给1∈I+(E1,E3)，不倒任一新单头、不约化/选根。保所有半权/全nil/换六R图的实际仿射三角运输；真实次数只(4,3)/(3,1)。整原I未闭，续这两个真实图的完整P/H/mean，禁止回已闭H≤2或JΦ子面。
+- 4203三次NFF均即时actual pull --rebase/规则检查再推，第四次main333ba921c4f3cd4f78e157767f3ad587b9925d65于06:02:43.402137成功；最后真pull/read7d782155112acfef8d8e8f922ff8077db68c569b于06:02:41.201117，两README无差异；run46587391432/job142436486351，topic195159928B/H9718/open29763。06:04本地pwd退避重试仍无环境，继续API小文本和runner。χ0全九行新源/证明已交但未登记/执行，m0X0真P5/N5全原排除稿在写；普通ISP未完成。
