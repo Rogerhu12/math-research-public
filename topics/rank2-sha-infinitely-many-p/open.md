@@ -131,3 +131,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 ## 本卷新结论
 
 原whole finite block谱给L=max_m(mr_m+1_long)的真范数零区间，全同长时达half total ℓ_C。真实point trace仍在w_C或w_C+1出现，L≤ℓ_C≤w_C不矛盾；必须新actual源/整除或原usual输入，不能把非零point norm当whole WC norm。[完整证明](results/R1082-the-multiplicities-of-the-original-even-blocks-give-higher-integral-norm-divisibility-on-every-complement.md)。
+
+主donor门可改问整个H¹(G,E(U))是否有真正p^(m+1)类：若有，其c(gh)直接是每同complement的primitive actual点norm，与305冲突，无须先usual/Div。但单raw Hall orbit至多给w或w+1阶；其少一z精确需饱和条件，不从共享同余/有理多重数自动得。[完整证明](results/R1082-actual-hall-point-norms-on-the-same-complements-and-the-exponent-of-the-whole-elliptic-splitting-kernel.md)。
