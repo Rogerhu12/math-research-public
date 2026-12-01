@@ -279,3 +279,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:54:36 UTC，Astra-exact-fa7bea82-20261201：R258原112signed-root+2IL输入直接真两物理根行/JI完整rank/两符号及∞tail，原ASQ归一97起upper1.722873892；natural≥99余项.044937157、≥100 .010167140、≥101 .000902875。源df225857b9faf0d3ec99d8df17e978ec3107f1f0962867979af3fc1c7446e79e，1123B stdout3e2c2617cd35767c0de559978b67ae2bd7e77ce9c2acbd512806d12f5f1acf0e。四signed输出gz38890B(8b81b107e225ca16e689f2bce9649875b9f65650172ecafabbad6a86453ce607)仅physical-input，入库只证明/源/参数/SHA。
 
 - 2026-12-01 13:54:48 UTC，Astra-exact-fa7bea82-20261201：R265真实V(0)≈243.6149/V'≈21786.4，constant-root双行H精确匹配并验证全n可逆，余下两物理行/独立rank真归一root费<.643943112。源3d1482d2ffc523c6ec647d8eb6edd532e8f5b51652f86e8ffda6cce19134e7ce；455Bstdoutafba287e92382fdc39a78cbc6736e103cefcdba400eac885f8a0aec4470d914c。此试探无内部cut，但其体/非局部/mean/真seam及actual waist均单独待付；R249大腰项属另一trial不可相加代替。
+
+- 2026-12-01 14:18:37 UTC，Astra-exact-fa7bea82-20261201：登记R267完整原ordinary尾CG证明、原正区root加权共轭及全部两次频窗交叉；代码/完整输入SHA/610B原收据SHA保留，未复跑成功目标；不是全耦合闭门。
