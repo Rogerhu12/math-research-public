@@ -446,3 +446,5 @@
 - R940 [共同XYZ基底内反向载荷的完整可达值](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：缺秩、单调补偿和实际终端回读。
 
 - R935 [斜相三真实后态与H77最终原账](computations/2026-12-01-r935-three-oblique-sextic-paths-and-the-two-original-bicycle-receipts.md)：各自整D/有向材、物理亏损和真实费用。
+
+- R938 [又20真空间更新及未动末接触](notes/2026-12-01-r938-twenty-spatial-updates-and-the-terminal-contact-of-the-translating-sphere.md)：实际新两网、完整q、独占账与真末峰。

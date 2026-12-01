@@ -1,0 +1,9 @@
+# Twenty spatial changes on the translating sphere with a movable terminal contact
+
+Run 46633042358, job 142592290219, at commit `4405c9d47c9b8b2ea09a098a0e2a06ea6c65ef04` finished on 2026-12-01. It retained twenty new working changes from 48 trials in twenty visits. This is a continuation of the earlier twenty-change field. The new table has SHA-256 `c6ac94cb2251c5576ed4705ed83329784d8ce5d7864896f07a033894eb07a466`.
+
+At radius $0.060$, the new two-grid starting maxima of the relative Gram error, absolute principal curvature times radius, and ordered ball ratio were 0.9318654197986116, 5.176808925569238 and 3.605960723866461 at times 0.5415, 0.774 and 0.765. The restored observations used seven bounded spatial frames and 5704 material integration labels. The corresponding final maxima were **0.7849432447690328, 3.0300067589950856 and 3.0135030255446713**. No measured pair coincided.
+
+The final strain occurred at time 0.806, label `[2,1,0.127139180050361,0.438466306227425]`, with relative eigenvalues 0.6685285452210041 and 1.7849432447690328. Both geometric maxima occurred at time one. The curvature label was `[2,-1,0.25061282893105374,0.07454379950645984]`. The positive ordered ball comparison used `[2,-1,0.252525584273263,-0.229248171433151]` as source and `[2,-1,0.248385964912281,-0.222222222222222]` as target.
+
+The measured reductions took place before the terminal phase. The returned uniform endpoint displacement bound remained zero. Thus the complete material and unlabelled image lower bounds remain $21538749/10^8$ and $8430253/10^8$, with complete initial diameter upper bound $3/5$. The field still exceeds the metric and thickness thresholds. The new charge was **2001460303281 exclusive ns**. Official artifact 15482702033 contains 82833 bytes with SHA-256 `bdcde1120726576e7780c09e0a6d46dd1ff5a594dfef0b250db62545ed12c076`.
