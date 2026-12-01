@@ -1,0 +1,36 @@
+{
+  "number": 4201,
+  "message": "isp: exclude entire strict two-pair sum-two square-column degeneration with full original P and nil lift (4201)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-entire-square-column-degeneration-exclusion-4201-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-entire-square-column-degeneration-exclusion-4201-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4201 strictsum2整个JΦ普通排空，含两厚CRT/Jcrit；全P两次首一/三奇行/原e²提升，原四列共同unit及4×11左逆，续外秩4全P/H，条件有限界不迁。4200 m0/X0整ell0闭，kB/detG5/G已付，4197 pure-A≤124/4199真N4平方保/续余高源。4195 Fm闭，a/A/q/J/F−m仅p0付，A2,-6高源续；4186/4181/4177保，4175闭/4171冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4187/4189平方列退化JΦ的两厚面：**",
+      "**4201整个平方列退化JΦ已普通排空，转原四列秩4。** [全P奇次坐标与完整nil提升](results/R150-appendix-essential-four-unit-four-reduced-points-unique-two-pair-sum-two-entire-square-column-degeneration-full-P-odd-coordinate-ordinary-exclusion.md)保原唯一2+2半权/总和二全部条件。真实H/两极式付u/v/s/t矩阵det，k=e+(T−r)L且k3仅J已付；完整P中心式保γw³，先首一(T−r)²商、再真实L二次free2取T坐标，Z1/3/5三原系数只用旧γw逆返c0/E0。dC与s#显示有限乘子返1∈J+(e)，半权/σ/H/原K/gamma所有费用保，原e²再给1∈J，无radical/选根/新头倒置。J_M/J_L/Jcrit及其全部厚度一起闭，不再计算。原I仅得四列(ξ²,2ξυ,υ²,k²)最大子式共同unit与显示4×11普通左逆，不付单minor或原I空；继续该秩4图的完整P/H/mean。"
+    ],
+    [
+      "**4196/4198平方列JΦ的必要相对核心有限，原相容未闭。**",
+      "**已关闭JΦ的历史有限核与厚面来源保留。** 4187/4189全部两厚CRT/真P12/eχ/eE8、4193实际g4恢复、4196保nil位置≤599040/χ0≤768、4198真实权与相对幅度≤3594240/χ0≤4608及全部尺度/定义费用保原正文和本次完整快照。4201排整个JΦ不依赖4196/4198；这些必要界不迁移到外四列秩4或一般四权，成功不播/旧尾不续。"
+    ]
+  ],
+  "indexEntry": "- **唯一2+2总和二的平方列退化整面已普通排空，原四列共同付款** — [R150-appendix-essential-four-unit-four-reduced-points-unique-two-pair-sum-two-entire-square-column-degeneration-full-P-odd-coordinate-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-unique-two-pair-sum-two-entire-square-column-degeneration-full-P-odd-coordinate-ordinary-exclusion.md)。完整P保实际γw³，两次首一有限变换的三奇系数返c0/E0，显示s#与半权常数链给1∈J+(e)，原e²有限提升给1∈J。两厚CRT/Jcrit全部关闭；原I得到完整4×11左逆/最大子式共同unit，不付单minor、不称原I空，0数学执行。",
+  "logLines": [
+    "4201刊geometry完整676稿d16fb9f67eea38afda244443427f9d2d727956ec，16668B/676/SHA5ead5831c6a0136007190c4a84d876d4c1367c7775b66494ccaa8d27470e5480。root全读且独推中心P倍率3/2/2、真实逆矩阵/含e两极式、ell²商公式/n≤13的完整二次递推、奇行/c0/E0、s#及完整εwt终端；E∞交项/epsilonσ/H、rawk/r/e、真实P3立方费、条件逆下降和4×11左逆全核。0程序/import/AST/pilot/FIRST，不依赖4196/4198有限核，不续旧尾。",
+    "原J=I+11条Dphi残差（普通等价完整11×4最大子式闭面）。整J已付σ/h1/k3、e²；真实L2×2逆给ξ=ell(u+vL²)+Eξ、υ=ell(s+tL²)+Eυ，det=b∞/(2σ)旧unit，全部线性e费保。完整Pτ=3Dblk(Aξ²−Bυ²)+2Ahξ³+2Bkwυ³及γw³k³，除首一ell²后deg≤13；在L二次free2基的T坐标，D1 degree≤2使Z1/3/5系数3d1c0、3d1c2+γw³、3d1c4为原源。只用γw³逆普通返c0/E0，不倒d1/c2或挑根。",
+    "显示s#=(B/A·s t²−2uvt+v²s)/det²、epss=t²c0/(A det²)保1−ss#=epss；E0−2hu c0=2Bs²Z给Z的有限平方费返回，J*=A(hu−kw s)Z−h²c0=−Δwt s²/4加完整半权εwt。末常数链不反s，给1=AJ+eBe；原e²来源再用1=AJ(2−AJ)+Be²e²返整个J。全部σ/h1/k3条件逆按显示(38)换原见证，原∞/所有nil均保。故整个JΦ及JM/JL/Jcrit厚面关闭，转原四列秩4；Rec与残差共同系数给4×11普通左逆/全部最大子式共同unit，不冒单minorunit或原I空。",
+    "4200实际pull/readf1f5916dc77722ac30af2d4aa16309376deb3445于05:42:53.644681，root7995/topic5fbd无差异；首推72bff9c8a8b4e9376da595a17db30b07bb4c1afa于05:42:57.244669成功，run46584957254/job142428469437，topic194955007B/H9648/open30031。历史4187–4198此闭面必要式/有限界/全原费用保原文和完整H/open快照，不迁外图；禁止再跑已闭J子面。续原秩4完整P/H、m0X0已付ell的剩余真高源、p0 χ0全残余；普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-unique-two-pair-sum-two-entire-square-column-degeneration-full-P-odd-coordinate-ordinary-exclusion.md",
+      "blob": "d16fb9f67eea38afda244443427f9d2d727956ec",
+      "sha256": "5ead5831c6a0136007190c4a84d876d4c1367c7775b66494ccaa8d27470e5480"
+    }
+  ]
+}

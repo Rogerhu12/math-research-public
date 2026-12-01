@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-Xzero-entire-ellzero-exclusion-4200-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-entire-square-column-degeneration-exclusion-4201-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,9 +28,9 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，全部27原系数/K/共同尺度/primitive、ρ0三篇更正优先及L*0/零斜率/根/∞/nil保。4163同C全P16双向、[4174正乘伪除14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)全费保，裸14不含self/block。4179真第二N列与固定DM1260内容左逆付无C恢复；[4181全H/四mean实际幅度呈示](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)给Hrem11/真实尺度1/四mean共16显示源，保所有原P/两mixed、rawm/二次误差与实际位置；kerW只split projective，不称系数独立。全部精确父来源/费用/冻尾保本次完整快照及正文，幅度三次去重4148；一般此图未闭。
 
-**4187/4189平方列退化JΦ的两厚面：** [真实六点/普通CRT](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md)保四列I4精确来源、DM付σ/H线性/k3/h1、真实双chart/四差/frame全费。e=k(r)只付e²，r可0；Hermite与真N给(J,M²)×(J,Lfr²)，前支付Lfr/x/y、后支付M。[4189真P12后继](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md)仅JL付X/Y/Tdot与eχ/eE8，两N0法向/full H1保γ/m费用，不付款e/χ/E8单因子；Jcrit=(J,χ)才给E8²与初始(w,r)32。所有原nil/余P/H及外四列秩4保，均未闭。
+**4201整个平方列退化JΦ已普通排空，转原四列秩4。** [全P奇次坐标与完整nil提升](results/R150-appendix-essential-four-unit-four-reduced-points-unique-two-pair-sum-two-entire-square-column-degeneration-full-P-odd-coordinate-ordinary-exclusion.md)保原唯一2+2半权/总和二全部条件。真实H/两极式付u/v/s/t矩阵det，k=e+(T−r)L且k3仅J已付；完整P中心式保γw³，先首一(T−r)²商、再真实L二次free2取T坐标，Z1/3/5三原系数只用旧γw逆返c0/E0。dC与s#显示有限乘子返1∈J+(e)，半权/σ/H/原K/gamma所有费用保，原e²再给1∈J，无radical/选根/新头倒置。J_M/J_L/Jcrit及其全部厚度一起闭，不再计算。原I仅得四列(ξ²,2ξυ,υ²,k²)最大子式共同unit与显示4×11普通左逆，不付单minor或原I空；继续该秩4图的完整P/H/mean。
 
-**4196/4198平方列JΦ的必要相对核心有限，原相容未闭。** [4196位置](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md)保真实Hankel Ω、双Gauss/固定115阶R≤2080及R²，全部nil/r6/有序24根与旧支撑/Fitting，位置≤599040、χ0≤768。[4198真实权/幅度恢复](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md)保全Vand/Δ0单位、rawm/两半权/E2/E3费，三系数共同unit的η二次含所有零头/有限nil准备，再原P9三次给全部相对core≤3594240/χ0≤4608；共同Λ=h1/b∞不设1。完整P16/H11/四mean、D/d/F/K/所有γ原差继续；未称整图有限空，0执行，续全P的e0及平方厚度，外四列秩4开。
+**已关闭JΦ的历史有限核与厚面来源保留。** 4187/4189全部两厚CRT/真P12/eχ/eE8、4193实际g4恢复、4196保nil位置≤599040/χ0≤768、4198真实权与相对幅度≤3594240/χ0≤4608及全部尺度/定义费用保原正文和本次完整快照。4201排整个JΦ不依赖4196/4198；这些必要界不迁移到外四列秩4或一般四权，成功不播/旧尾不续。
 
 **一般四活动位置：** 4155/4160完整H/mean/trace/primitive与六R覆盖保，4166原必要Jpos纯三维CM/degree45已成，不再把旧Jpos自身作待降维输入。4167四次余式原同九元13/14行与六零列普通双向，4169同K/Sym5标记∞使全13行对四次系数线性；两最高R项、完整ΔC/Xi/Δm/尺度/∞/nil都保。它们只给必要位置输入，未证有限/height5/空，原P/权/幅度/实际C仍须同点。
 
