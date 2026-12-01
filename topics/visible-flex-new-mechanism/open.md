@@ -78,6 +78,8 @@ coherent固定g十一件d2086d83直接恢复24/300/0真partial及已匹配compac
 
 [H69带xz的倾斜中体与真实antipode两腿](results/R935-the-rigid-first-meridian-channel-and-antipodal-return-of-a-tilted-threefold-material.md) fea1b414最终源：P新增权±1使W2强迫k1/5/7，首谐以f(0)=f′(0)=0双原函数消rigid，不套Dirichlet；5/7在已付真b3括号上各作新的odd有向Barta/单负谱判。三次仅五个spin-zero组合，包含c_v(Pxz²+Pyz²)，正定约束与全奇异值中体厚界各算。xz后旧bearing半转不再是g对称；用完整antipode和ambient−I接两腿。同一次静选择允许原H63及真实H65七态两个不同空间种，各自度量/费用保留；选后冻结唯一实际g。全部三个载荷XYZ自由，真实任意首速的复三矩导从同一各频源有向算，不借指定Jacobi像差。
 
+[B1双帽实际3探索/0接受](notes/2026-12-01-r940b-the-two-cap-packets-on-the-returned-second-trajectory.md)：46592585446/142453805255，设计0真实三XYZ，η5.656521/κτ1.253083/球+.080728、有限材.281726×sampleD。两独体积矩差−.056510/−.066294均含实际修形，无有向积分误差，不能迁纯twist像差定理。原307746783734ns，档15460307187/66056B/b2d9765c…；root读官最终结果。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

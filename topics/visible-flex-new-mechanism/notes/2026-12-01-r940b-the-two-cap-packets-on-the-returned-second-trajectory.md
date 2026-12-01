@@ -1,0 +1,7 @@
+# The two complete cap packets on the returned second B11 trajectory
+
+[Run 46592585446, scientific job 142453805255](https://github.com/Rogerhu12/math-research-public/actions/runs/46592585446/job/142453805255) completed at 06:48:28 UTC on 2026-12-01, at head `338e56a3fa925d7f642438f086d0cfc1781c9e2d`. The new scientific work took 307,746,783,734 ns. Artifact 15460307187 has 66,056 bytes and SHA-256 `b2d9765cec9ad638053e47c2ed531e7b0215498546de3660664e169eef40d763`.
+
+The whole-height twist and subsequent Cartesian corrections used the second branch's original B11 material metric. The selected design 0 retained three exploratory spatial updates and recorded zero accepted physical updates. Across its measured rules the relative metric error was 5.656521261329239, the curvature ratio was 1.2530829661137697, the worst signed normal-ball defect was +0.08072796216122635, and the displacement lower bound divided by the sampled initial diameter was 0.2817255830637371.
+
+Two independent volume integrations at time 1 returned changes of −0.056509677395373714 and −0.06629382442347165 in the normalized centered second moment. Both readings include the three Cartesian updates. The analytical three-axis-center argument for an uncorrected pure twist does not transfer automatically to this corrected surface. The integrations have no verified quadrature errors. The new readings do not certify a positive unlabelled gap, the required normalized displacement, a continuous normal tube, or a converged common metric.
