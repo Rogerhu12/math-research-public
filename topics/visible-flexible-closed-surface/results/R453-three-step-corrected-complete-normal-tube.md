@@ -91,3 +91,12 @@ python scripts/3f95_r262_r447_candidate_normal_tube.py \
 ```
 
 The complete normal-tube reader has SHA-256 `3dfdcda6180ab88e0520654019aa55eea37e845b73c0869f2ce860d97b277db0`. The six-label reader has SHA-256 `6310898480d250a69b3dea502cc4487c2cc5775bf5acb86bada69abd7a88335f`. The independent initial diameter, full-rank and four-mark computation was run `46607881990`, job `142505202147`, log SHA-256 `8359e7fba3e033bd1a17a9ab8f88574d383152e5d8398fe233de27a08e0b7297`. The pair of completed computations identifies one field. The normal-tube and material estimates apply to that field over the complete phase interval. Future positions obtained by optimizing for its frozen metric require their own geometric estimates.
+
+## Complete strain on the frozen initial metric
+
+For these same coefficients and the same complete frozen $g_*=$ `03bc2d7e…`, a subsequent operator comparison gives
+$$0.0034420002596136\ \le\ \max_{v,u,h}\|I_h-g_*\|_{g_*}
+\ \le\ 0.0074871665376451.$$
+The earlier upper bound $0.5493208118865647$ and the new interval refer to the unchanged family above. At fixed rotating longitude the physical Gram entries have time degree four. At fixed material longitude the initial form instead has a shifted angular argument. A six-node time interpolant, an outward sixth-derivative remainder for this shift, and all-angle trigonometric norming give the complete time and angle bounds. Radial mean-value bounds include all second physical jets. Four native material marks use the certified whole-disk derivative error. Across the eight radial pieces, the three passes retained 1,956, 263, and 2 terminal intervals, with final mass eight and zero pending. The 2,221 intervals cover 30,703,104 angular-time cells. All 240 independent physical comparisons lay within the point intervals.
+
+Run 46619307316, job 142544617696, reproduced the exterior and full field SHA values established above. The kernel is `3fab5ac27f791749e29fad2f089fa5c5679d5ce6`, the driver `92d8c555f545add3fb4f48d88751f84ecf4ec9aa`, the workflow `6a22843e6a2be4bea2183c3436c0b6af3ff775c5`, and the complete log SHA-256 `c3f290b7a5f6b0fbb0d74900107e41aba40662502f3b42b3e915b44a6f79d8cd`. The remaining $10^{-6}$ threshold requires further position refinement, as witnessed by the positive lower bound above. The complete derivation and exact replay parameters are in [the frozen-metric comparison](../notes/2026-12-01-3f95-r453-tight-complete-frozen-gram.md).
