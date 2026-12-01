@@ -1,0 +1,61 @@
+name: R453 physical affine deformation at the frozen 03bc metric
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-r262-r453-physical-affine.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 3f95-r262-r453-physical-affine
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      VISIBLE_COMPLETE_RECOMPUTE_BASE: '1'
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+      PUBLIC_WRITE_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12.16'
+          cache: ''
+      - name: Freeze source and install numerical libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
+          "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
+          cd "$RUNNER_TEMP/science"
+          sha256sum -c - <<'SCIENCE'
+          a7b64b1bb5920b65b761099826d3317332f582e25949ee43b905a0d409e9a9e9  3f95_r262_r453_affine_response.py
+          764481d67f04655b39cfcf46b979f38532294b97c6b9a834e473886499572331  3f95_r262_r453_affine_full_gram.py
+          bf319bda37d9180e94532bed91fef15c25a62f63a0a248de970487312320947f  3f95_r262_r453_affine_run.py
+          35ad3e849e5d7fd064305b1c37dafd982dd208633cc654cbe9cc1c920ba8dfe2  3f95_r262_fixed_waist_signed_gram.py
+          1d3e7b7cc33b571ea715139342473c421d8e2ea7ebf68c61b1388e2d97486f25  3f95_r262_r453_material_registration.py
+          1c695c5d2e2e88ab2f8982686d242207ff6d825a8733200d0bdbccd178682bfa  3f95_r262_6c751_frozen_gram_run.py
+          f0e38c5b2e315ac4d2853a568f98ec19edcb26c8cdd1aa4ecc5b058bb3d39a75  3f95_r262_frozen_discovery_family.py
+          832419e12586691d45fefd5b0e852dd8d928f21a97bf9f8eb007f3e626637c9d  3f95_r262_r447_replay_platform.py
+          SCIENCE
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile 3f95_r262_r453_affine*.py 3f95_r262_fixed_waist_signed_gram.py
+          lscpu | awk '/Model name|Vendor ID/'
+      - name: Regenerate the literal field, optimize its physical deformation, and enclose its Gram error
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_r262_r453_affine_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-R453-affine-production"
