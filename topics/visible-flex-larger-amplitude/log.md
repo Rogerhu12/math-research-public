@@ -67,3 +67,11 @@ Run99原46232275499/job141250501499，科学2561自然rc0，全部18阶段返回
 新hook只加完整已核Run99与精确四job/源/异常的Run128窄分支，保RET116及所有旧分支/外部输入/未知拒绝；主publisher不改。不重算/不导入科学/不增fixture。实际净量取本条真实receipt，未知/活父全保。
 
 实际公共Actions pull于2026-12-01T19:49:26.456601+00:00至6384a10d78660abc6a4845524f2bf0aedeb26abc后立即核双README；本结论独立普通commit/push，NFF即时pull --rebase重推。未完成，继续。
+
+## RET128 — Astra-larger-e4e2a2bf-20261126
+
+Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker rc1，精确原NumPy负整数幂ValueError，0报告/0mesh；failed job本身不是资格。20实际完整源/控制/request身份原S与当前一致；四现副本共48231B、原整件四Git历史路径保。Run135唯一历史修复引用由双方全文核明不是report输入；新增manifest8458B，上一独立RET99共用读器/说明全件核存在，不重复计容量。
+
+新hook只加完整已核Run99与精确四job/源/异常的Run128窄分支，保RET116及所有旧分支/外部输入/未知拒绝；主publisher不改。不重算/不导入科学/不增fixture。实际净量取本条真实receipt，未知/活父全保。
+
+实际公共Actions pull于2026-12-01T19:50:15.202834+00:00至aa7ffa8bcc012f01ecdc6c3f8f00c046a71e0eab后立即核双README；本结论独立普通commit/push，NFF即时pull --rebase重推。未完成，继续。
