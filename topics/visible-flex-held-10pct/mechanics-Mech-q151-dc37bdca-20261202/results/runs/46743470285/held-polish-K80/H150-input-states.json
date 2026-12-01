@@ -1,0 +1,16 @@
+{
+  "heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-45.npz": {
+    "run": 46720253136,
+    "artifact": 15538386624,
+    "archive_sha256": "39860511516c97eb2b417e5a8b0a82e2e177ae46968d3e0e6fbd7972b2a60d07",
+    "member": "q151-output/held-ultrafine/heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-45.npz",
+    "state_sha256": "0f2d2dcf2462878135934ed1be3cfac5a146e34625f260b11972487564e5c0f2"
+  },
+  "heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-90.npz": {
+    "run": 46720253136,
+    "artifact": 15538386624,
+    "archive_sha256": "39860511516c97eb2b417e5a8b0a82e2e177ae46968d3e0e6fbd7972b2a60d07",
+    "member": "q151-output/held-ultrafine/heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-90.npz",
+    "state_sha256": "6d8533044881483eae9e38add679ad8dfe7e18b962c0a6ce21f751e3c2e651d1"
+  }
+}
