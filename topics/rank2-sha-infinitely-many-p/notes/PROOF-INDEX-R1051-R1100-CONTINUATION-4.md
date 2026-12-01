@@ -395,3 +395,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：正密p、充分大偶k下，B7纯四元conjugation及四元格coset theta供≫p^((1/2−ε)p^k)不同最大CM域；唯一Gaussian惰判别素7，保137一次、两32旗、[p]与规范log精确p^k阶。原完整toric norm估价1仍待。 [完整证明](../results/R1082-deep-maximal-hilbert-packets-with-one-gaussian-inert-discriminant-prime.md)。
 
 已证明：固定尖点F=θ16·g°959的真首迹A(1103)=2，经Bogomolov共同标量、Deligne短值与有限校正多项式筛，正密p的p^(p^k)壳有完整E959参考属点全Hilbert母非p除。去squarefactor保K/β；原p类精确阶、log首位和137首迹未由此推出。 [完整证明](../results/R1082-a-nondivisible-full-rank-one-genus-point-on-deep-frobenius-norm-shells.md)。
+
+已证明：D=−959s允许额外Gaussian惰素；四阶Artin ξ修中央字符后，两全primitive RankinL互换，双Waldspurger比逐处消全部变Euler及global adjoint。原两full periods的平方比等同一τ在1/j7的对偶乘积比，指定p位保留；两个值不被局地unit或global normalizer自动等同。 [完整证明](../results/R1082-two-full-hilbert-genera-on-the-same-definite-gaussian-test.md)。

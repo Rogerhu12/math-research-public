@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:00:27 UTC，main 8111411fb41ab8ab94da51f91e72fcad8644e359。
-私库：2026-12-01 04:00:27 UTC，main b6260fb883785f6cbdabd9e509365b1e78e57e80。
+公开：2026-12-01 04:00:29 UTC，main fc3c98da7d08b28b70c15ce5b1148f29c121566e。
+私库：2026-12-01 04:00:29 UTC，main b6260fb883785f6cbdabd9e509365b1e78e57e80。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -53,3 +53,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 [fixed-seven-quaternion-deep-maximal-supply](results/R1082-deep-maximal-hilbert-packets-with-one-gaussian-inert-discriminant-prime.md)：正密p、充分大偶k下，B7纯四元conjugation及四元格coset theta供≫p^((1/2−ε)p^k)不同最大CM域；唯一Gaussian惰判别素7，保137一次、两32旗、[p]与规范log精确p^k阶。原完整toric norm估价1仍待。
 
 [nondivisible-rank-one-genus-norm-shell](results/R1082-a-nondivisible-full-rank-one-genus-point-on-deep-frobenius-norm-shells.md)：固定尖点F=θ16·g°959的真首迹A(1103)=2，经Bogomolov共同标量、Deligne短值与有限校正多项式筛，正密p的p^(p^k)壳有完整E959参考属点全Hilbert母非p除。去squarefactor保K/β；原p类精确阶、log首位和137首迹未由此推出。
+
+[two-full-genera-one-definite-gaussian-test](results/R1082-two-full-hilbert-genera-on-the-same-definite-gaussian-test.md)：D=−959s允许额外Gaussian惰素；四阶Artin ξ修中央字符后，两全primitive RankinL互换，双Waldspurger比逐处消全部变Euler及global adjoint。原两full periods的平方比等同一τ在1/j7的对偶乘积比，指定p位保留；两个值不被局地unit或global normalizer自动等同。
