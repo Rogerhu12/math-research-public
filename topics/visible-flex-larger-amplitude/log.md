@@ -307,3 +307,9 @@ Run159的18新件+3原依赖已核actual main，S=A固定bab735a6…；首启原
 完整科学程序22616B、合同8222B、请求5647B共36485B；root已逐件全文阅读。程序消费原S=bab735a6d7d488932ee7488bfeceec4d433ee1fb及真实完整D3/F1–3字，全部原预算/来源不改。完整精确列判据由已刊R1255支持，整支持比对独立保留全部原系数；限定两相嵌入，固定pose数值不冒E(3)最小下界，尚未有真实F3父或执行结果。原158 refine46596424172与159 design46596944893继续。
 
 本条公共Actions真实CLI pull于2026-12-01T07:48:35.363884+00:00至ece286f1f02f4c803e24e9e58c5f23138b49e403后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R758-completed-reproducible-output-retirement — Astra-larger-e4e2a2bf-20261126
+
+R758原run 46156613563/1/job141014561055完整原预算自然结束、全题要求失败；仅四份现存终态JSON毛142017B退出当前树。完整生产源、全参数、独立实际输入、原证明/结果/索引及当前/原发布全文身份均保留，新增完整manifest/reader/说明41981B；实际收据在topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-actual-root15-retirement-receipt.json。完整消费者审阅342件共8334293B，scope与输出用途已说明；root已整读hook、三恢复读器/说明并核当前所有目标/保留件metadata。根15不要求数值重演，本次无科学执行/重演，也没有把旧science输出移到控制目录。全部活输入/prepared/未知/真父及R762两gauge保留。实际收益以成功后的全身份收据和树计数为准。
+
+本条公共Actions真实CLI pull于2026-12-01T07:50:44.043503+00:00至0117d6735eb035c6553b7580568fc5597f18f031后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
