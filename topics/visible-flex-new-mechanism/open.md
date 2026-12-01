@@ -88,6 +88,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H87两真2](results/R935-two-returned-time-dependent-spatial-transformations.md)：run46679357325两独立job，各真2，末费17742925807/90005814344ns；η.338695/.281071、严材.27569689/.19333495，wholeDκ1.079869/1.068524与球负。两材/原父5与11/全pose时段分别保，接各自新2而非重做H86。
 
+- [H92真正次级谱与6/6](results/R935-a-positive-secondary-eigenvalue-and-the-physical-cost-of-fifth-order-cancellation.md)：官15508651380、g8d119a6e…、817954852940ns；定点/整b,d盒Sturm各1/2nodes给k13/index1严格正。primary/C3/真实第五面仍未证；保护6巨大D、自由6严材.09500020/g厚仍败。仅对新实盒补primary两脸，原两真6自由XYZ/高阶饱和继续。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

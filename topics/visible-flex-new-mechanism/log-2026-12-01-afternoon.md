@@ -545,3 +545,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根实际读取job142756083888/142756084472的ACTUAL_TIME_RESOLVED_COMMON_WINDOW及正式上传，head dac5615b8ebce67f560f450b67ae3e227bf031ca。m2/0实际2/144、17742925807ns，官15507050808/110352B/SHA0bc0caa85d67f43fbba5de9889a6ce332eb80d3c4f884b3eb1a3815a85660b80；new3/1实际2/156、90005814344ns，官15507181133/111449B/SHA744c6eafeff05623bf528ada2406e21526a30cf258ffe598b85e9366e133478d。
 
 两真实固定材料独立、两手性定向端界和有限配准是不同证可任意先后；全D半径重读κ/有序球均不合格。新严材下十进制分别向下.27569689与.19333495，不能把后者四舍五入到.19333496作严格下界；原两独立parent5/11与原科学费保留。
+
+
+## 2026-12-01 — H92真整盒正次级谱与两真实6步物理代价
+
+<!-- reviewed-publication-key: r935-the-actual-positive-secondary-spectral-box-and-both-six-step-physical-responses -->
+
+根全文核672714 note与job142756247466全部SECONDARY_STATIC_MATERIAL/两RETURN/TRUE_SELECTED_SECONDARY_SPECTRA/FINAL_SECONDARY_PROFILE_FEE及官上传。run46679401190/head13830752c37ae7c4815061c575897d6ad20dbfc9，官15508651380/166432B/SHAbb7c52cd72f614a1fe78805460d4905cd8393400aee40e7e3a9f1ec3e0d7e55a，精确新末费817954852940ns。
+
+同一个g8d119a6e…，定点与全b,d盒两端能量3709889932544991/1180591620717411303424和25969229527814937/1180591620717411303424的有向Sturm真1/2零数均闭，故所选次级谱全正且不跨极。有限同侧第五两值−.02799350159/+ .35961584238与两个拟合第五−.0017434/−.0016384仍不证明primary/C3/第五整面。三阶导11767.74、lower-strain3.06227实际非小量；middle2200胞仅368闭，reach下0。保护6全D约56680/应变1.14e11，另自由6η.46232760、整Dκτ2.282536/ball负、严材.09500020。两完整实体/费不混，下一真饱和/全部原XYZ从这两实际6继续。
