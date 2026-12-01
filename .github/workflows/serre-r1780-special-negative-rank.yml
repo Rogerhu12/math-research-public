@@ -1,0 +1,51 @@
+name: Serre special negative Abel rank certificates
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-r1780-special-negative-rank.yml"
+      - "topics/serre-uniformity/scripts/r1780_special_negative_rank_probe.py"
+      - "topics/serre-uniformity/ci/r1780-special-negative-rank-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-r1780-special-negative-rank
+  cancel-in-progress: false
+jobs:
+  exact-rank-certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Partial clone at exact source for the three special negative matrices
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_R1780_ROOT="$RUNNER_TEMP/serre-r1780-special-negative-rank"
+          export SERRE_R1780_ROOT
+          git -c maintenance.auto=false clone --filter=blob:none --sparse --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git "$SERRE_R1780_ROOT"
+          git -C "$SERRE_R1780_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/scripts/r1780_special_negative_rank_probe.py' '/topics/serre-uniformity/scripts/r1223_actual_cm_cross_gram_probe.py' '/topics/serre-uniformity/scripts/r1233_actual_whole_mw_cm_flag_probe.py' '/topics/serre-uniformity/ci/r1780-special-negative-rank-request.json'
+          git -C "$SERRE_R1780_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_R1780_ROOT" checkout --detach --quiet "$GITHUB_SHA"
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, subprocess, sys
+          root = pathlib.Path(os.environ["SERRE_R1780_ROOT"]) / "topics/serre-uniformity"
+          source = root / "scripts/r1780_special_negative_rank_probe.py"
+          params = root / "ci/r1780-special-negative-rank-request.json"
+          dependencies = ["r1223_actual_cm_cross_gram_probe.py", "r1233_actual_whole_mw_cm_flag_probe.py"]
+          request = json.loads(params.read_text())
+          assert request["primes"] == [47, 59, 83]
+          meta = {"source_commit": os.environ["GITHUB_SHA"], "source_sha256": hashlib.sha256(source.read_bytes()).hexdigest(), "params_sha256": hashlib.sha256(params.read_bytes()).hexdigest(), "dependency_sha256": {name: hashlib.sha256((root/"scripts"/name).read_bytes()).hexdigest() for name in dependencies}, "request_id": request["request_id"]}
+          print("SERRE_R1780_SOURCE " + json.dumps(meta, sort_keys=True), flush=True)
+          result = subprocess.run([sys.executable, str(source)], capture_output=True, text=True)
+          if result.returncode:
+              print(result.stdout, flush=True)
+              print(result.stderr, file=sys.stderr, flush=True)
+              raise SystemExit(result.returncode)
+          rows = [json.loads(line) for line in result.stdout.splitlines() if line.strip()]
+          assert [row["p"] for row in rows] == request["primes"]
+          for row in rows:
+              print("SERRE_R1780_ROW " + json.dumps(row, sort_keys=True, separators=(",", ":")), flush=True)
+          encoded = json.dumps(rows, sort_keys=True, separators=(",", ":")).encode()
+          print("SERRE_R1780_SUMMARY " + json.dumps({"completed": True, "count": len(rows), "result_sha256": hashlib.sha256(encoded).hexdigest(), "all_prime_claim": False}, sort_keys=True), flush=True)
+          PY

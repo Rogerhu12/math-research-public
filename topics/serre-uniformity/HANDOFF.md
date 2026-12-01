@@ -4,7 +4,7 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：ac3f8f8c7bace13985b66f2cba9a0e15c42925e9**（2026-12-01 19:21:14 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：4d5c5beb3846db1f53d1badd0ad86c10da3c307e**（2026-12-01 19:23:26 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **18:54:48至56b95c3bd1989349f3b7f86a690c35db1058c21a**；主46718514642/job142897160292与备用46718514443/job142897159845（18:54:40至c20fe9ae）完整日志分别读。两README相对9040ed9e空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1854.md)。13258blobs/113282567B无超限MD；距前次37分25秒，下一实际≤19:54:48；19:21请求Astra-serre-24b8836b-20261126-202612011921已发，尚未算实际pull。
 
@@ -34,7 +34,7 @@ R1780原E₂整商/完美对偶及真尖差−96/−384付两Abel首层单射；
 
 [R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
 
-新47/59/83 special三行minor公开探针源码已备、未运行；global原Gaussian D留1779；bad Gaussian1783源已交待核，系数域1784/hex1785由O2续推；O1原P¹端点1786在推。下一自由号1787。
+新47/59/83 special三行minor探针已触发、待真实输出；global原Gaussian D留1779；bad Gaussian1783源已交待核，系数域1784/hex1785由O2续推；O1原P¹端点1786在推。下一自由号1787。
 
 ## O1/O4：真实whole、负超平面和下一位
 

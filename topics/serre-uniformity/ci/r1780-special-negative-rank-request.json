@@ -1,0 +1,12 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-r1780-negative-special-rank-20261201",
+  "primes": [
+    47,
+    59,
+    83
+  ],
+  "question": "Over the algebraic closure, compute the full polynomial maximal-minor gcd of the three negative special Abel rows A_y/y, A_y Q^2/y and A_y Q^4/y. Also read the three corresponding constant rows of the actual negative period on special and on the full negative deck.",
+  "conventions": "R1774.(7) full unaveraged cubic trace, R1233.(10) both marked Cartier blocks, R1768.(1-2) original negative period and Abel coordinates, R1780.(6-7). Matrices/coefficients use increasing monomial degree and all irreducible cubic fibers count. A nonconstant gcd leaves candidates only.",
+  "requested_at_utc": "2026-12-01 19:23:25 UTC",
+  "last_rules_read": "4d5c5beb3846db1f53d1badd0ad86c10da3c307e"
+}
