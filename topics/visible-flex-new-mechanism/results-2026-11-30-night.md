@@ -598,3 +598,5 @@
 - [Cubic全四元组共享两O3取向的后继](scripts/r938_fit_the_signed_tetrahedra_and_the_true_cubic_metric_after_five_position_updates.py)：真实五形来源、完整伙伴格与物理体积方向。
 
 - [H116各真octic初形的完整法球与曲率](results/R935-initial-thickness-on-the-three-separately-stretched-octic-spheres.md)：真初端可保持与否将由它自己的wholeD/reach决定。
+
+- [原g刚芯与真宽体端余量](results/R940B-exact-original-metric-disks-on-the-wide-returned-sphere-with-complete-endpoint-budgets.md)：正面积全时精确、其余全曲面条件继续。

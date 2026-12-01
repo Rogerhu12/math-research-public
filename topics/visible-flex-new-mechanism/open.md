@@ -108,6 +108,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H116三射线各自初reach](results/R935-initial-thickness-on-the-three-separately-stretched-octic-spheres.md)：精确根矩形与实际binary初形分开；八次P的无除法双差商降为两height，双角端和两法向符号全覆盖、极点/对角严格缩放处理；真principalκ给reach上界、整初D各自有向归一。全覆盖失败仅未决。
 
+- [B1原g正面积芯](results/R940B-exact-original-metric-disks-on-the-wide-returned-sphere-with-complete-endpoint-budgets.md)：旧七方向真材料点可各放完整开盘刚芯，全时Gram精确且κ0；从实际有理端P,h_min和原盘到球对应给正半径，支持不交取max，整D与材/像两余量全扣。只修这些开盘，领圈及全局仍需实证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
