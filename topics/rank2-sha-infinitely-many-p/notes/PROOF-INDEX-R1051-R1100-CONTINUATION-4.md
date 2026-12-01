@@ -67,3 +67,5 @@
 已证明：原ψ137/ψ959的真实odd/even AFE用完整Gaussian格线平均；任意H=Q^(1/3−ε)小index同时删O(Q^(1−c))异常，α^h−barα^h的短方向总权H²Y，长方向H/Y及off-row H/√Q皆衰减。精确Möbius本原筛保全部Hall，给q3mod8最大odd阶每角L′137≠0且L959≠0；p>Q^(2/3+δ)时同给全order-p角。完整137的136邻居Gauss test、原双32、q Cartan及7ram torus均非零，GZ作用于同一真实genus divisor，全Galois角点非挠。仅特征0非零，未付研究p归一log的ϖ-index或随p Kummer交集。 [完整证明](../results/R1082-the-original-137-genus-cartan-heegner-point-at-large-gaussian-orders.md)。
 
 已证明：对每固定M，用固定残类−1的mean Brun–Titchmarsh于Mℓ、BV小模与KPS积分∫_.5^.6759 C<.49999，严格得≫_M x/logx个q≡−1(M)有p=P⁺(q+1)>x^.67。M28迫q惰I/K；删原AFE O(x^(1−c))异常后，真全Hall纯p商每η均ord Lψ137η=1、Lψ959η(1)≠0，原136/双32 Cartan genus点非挠，p∥q+1且无界。筛未给χ137(q)负、研究p普通或moving Kummer处方，ϖ-index/原首矩仍欠。 [完整证明](../results/R1082-infinitely-many-prime-order-angles-of-the-original-137-genus-heegner-point.md)。
+
+已证明：固定F35共轭h′的四普通branch真GKS分别落ψ1/ψ959η²/ψ685η⁻²/ψ35，三个非选usual分量全零，故四类独立。逐Katz临界ν⁻¹插值含两相等非零p Euler，W1=W2=0；2处g principal cond2、f/h′ supercuspidal，显式diag(2^(2−n),1)新section支集K0(2^n)直接unfold非零，补足Hsieh打印cond≤1缺口。Castella5.1.1在(1,1)真exp*给实际类非晶；原h的所有该局部读数仍零，未推原strict κ非零。 [完整证明](../results/R1082-four-noncrystalline-diagonal-classes-in-the-conjugate-137-tensor.md)。
