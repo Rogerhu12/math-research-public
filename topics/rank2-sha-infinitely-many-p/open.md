@@ -179,3 +179,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：中性C的两条全旧标strict负usual类成非退化CT平面，x给两正Xi。例外V/C的真实两层WC核精确挑出共享b，独立b存活且非可除。全负usual范数为共享b正交补，在该显式平面内恰为共享线，给真实norm lift及严格排除另一条norm。 [完整证明](results/R1084-neutral-cyclic-strict-negative-pair-and-exceptional-relative-kernel.md)。
 
 已证明：每个充分大研究p及依p足够大的j可选正密度q，使全J(Fq²)[p∞]=J[p^j]、原−959两半属及−7指定点的准素约化均已在e分量、两旧点本原；κ_{p^j}=−(q+1)/p^j乘整个群的准素投影，无需对有限域点施好Hecke算子。 [完整证明](results/R1082-whole-raw-cm-primary-reductions-without-good-hecke-projection.md)。
+
+已证明：全导中性C的任意指定strict负b、xb=resξ可由完整原单圈系数B_r给NB_r=a resξ、TB_r=−ab，a为单位；相等发生在有限H¹，保全部旧标、两个新圈与各p个split branches，CT非零pair由两个原一阶矩实现。 [完整证明](results/R1084-two-full-split-heegner-derivatives-recover-the-neutral-strict-negative-pair.md)。

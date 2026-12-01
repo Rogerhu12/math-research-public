@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:22:42 UTC，main d550cb5458133377b8522b882a9ce0eef50ab895。
-私库：2026-12-01 00:22:46 UTC，main 5e5a3de2ec93a7f103a56f039dc163c709869f94。
+公开：2026-12-01 00:23:12 UTC，main 7c026e73a088292593c680d7a32498aa59b45b2e。
+私库：2026-12-01 00:23:17 UTC，main 29d699da0461398ca113fe86e0d32fc09c1c1a4e。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -46,10 +46,8 @@
 
 E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固定有限族/负二、306图1156格等仍见open及旧档。完整生产门未PASS。新Actions须先核全账户任务数，记录原输入、脚本、参数、run及哈希；本地只做文本/Git/文件维护，不执行数学。
 
+[此前完整交接与已推结论](HANDOFF-before-native-two-full-split-neutral-pair-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[三标签真实混合点格](results/R1084-three-label-mixed-point-lattice-its-two-digit-saturation-and-the-actual-relative-norm.md)：同一原Nu系数真点整生成旧Q_U；xyw在D完整usual，p⁴ faithful投影及饱和、双norm校正给真P。Q*=Zp[G]P在双norm核Kst中商为k[ε]/ε²，G按全导ν剪切，指数p²；其真正旧轴范数NuKst=xyQ_U，余指标p。尚未计算全M_D范数。
-
-- 已证[中性循环的完整strict负pair](results/R1084-neutral-cyclic-strict-negative-pair-and-exceptional-relative-kernel.md)：faithful π²层给真usual且所有旧标strict的b₁,b₂，x b_i=res Xi_i、原CT在其负平面非退化。完整Fr0群=R_c⊕(R_c/x²)²。例外V/C真WC核只有两层，共享负b及正Xi；独立b存活。全负usual norm恰共享b的CT正交补，其与该辛平面相交只共享线；共享b有真实norm lift，独立b无。无第三Jordan层矛盾。
-
-- 已证[whole-raw-cm-primary](results/R1082-whole-raw-cm-primary-reductions-without-good-hecke-projection.md)：每个充分大研究p及依p足够大的j可选正密度q，使全J(Fq²)[p∞]=J[p^j]、原−959两半属及−7指定点的准素约化均已在e分量、两旧点本原；κ_{p^j}=−(q+1)/p^j乘整个群的准素投影，无需对有限域点施好Hecke算子。
+- 已证[two-full-split-neutral-pair](results/R1084-two-full-split-heegner-derivatives-recover-the-neutral-strict-negative-pair.md)：全导中性C的任意指定strict负b、xb=resξ可由完整原单圈系数B_r给NB_r=a resξ、TB_r=−ab，a为单位；相等发生在有限H¹，保全部旧标、两个新圈与各p个split branches，CT非零pair由两个原一阶矩实现。
