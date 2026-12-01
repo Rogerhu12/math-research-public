@@ -1,0 +1,85 @@
+name: R938 four physical spherical corners and their polar tips on the complete 113-change sphere
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/request-r938-four-measured-corner-frames-and-whole-meridians-on-the-new-strong-state-20261201.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-four-measured-corner-frames-and-whole-meridians-on-the-new-strong-state-20261201.json
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_and_horizontal_layer_directions_on_a_graded_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_rounded_material_strip_and_its_whole_cartesian_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_closed_arclength_phase_on_the_complete_stadium_section.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_spatial_directions_on_the_complete_rounded_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_two_complete_bending_strip_families_on_their_common_initial_form.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_shear_the_complete_strong_turn_and_measure_signed_curvature_area.py
+            /topics/visible-flex-new-mechanism/scripts/r938_curvature_area_and_height_support_steps_on_the_released_strong_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_103_changes_on_a_globally_sheared_section.py
+            /topics/visible-flex-new-mechanism/scripts/r938_axial_compression_and_transverse_area_recovery_on_the_original_strong_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_whole_curvature_measure_and_mobile_caps_from_the_true_58_update_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_area_transverse_chord_and_gaussian_recovery_on_the_strong_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_area_preserving_rounded_sphere_from_the_genuine_58_update_parent.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_supersemicircular_primitive_and_full_tip_to_tip_meridians.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_area_matched_generators_and_the_actual_93_change_cartesian_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_meridian_stretch_curvature_area_and_whole_diameter_recovery.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_93_change_strong_sphere_with_a_full_supersemicircular_generator.py
+            /topics/visible-flex-new-mechanism/scripts/r938_four_actual_round_corners_and_their_independent_relative_frames_on_the_long_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_polar_frame_and_position_variations_on_the_four_spherical_corners.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_measured_long_turn_with_four_mobile_frame_fields_and_true_meridians.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Receive the common material and both spatial inputs
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json
+          from pathlib import Path
+          req=Path('topics/visible-flex-new-mechanism/computations/request-r938-four-measured-corner-frames-and-whole-meridians-on-the-new-strong-state-20261201.json')
+          assert hashlib.sha256(req.read_bytes()).hexdigest()=='dd0a3e18dbb2beabe7c5d37e643a48235e915ffeb255e8b611228fb37f3bc34e'
+          for name,digest in json.loads(req.read_bytes())['source_sha256'].items():
+              raw=Path(name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest,name
+              ast.parse(raw,filename=name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Receive the genuine 113-change full-length turn result
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15437704167/zip > actual-113.zip
+      - name: Fit the whole closed sphere
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_continue_the_measured_long_turn_with_four_mobile_frame_fields_and_true_meridians.py' 'topics/visible-flex-new-mechanism/computations/request-r938-four-measured-corner-frames-and-whole-meridians-on-the-new-strong-state-20261201.json' actual-113.zip actual-four-corners
+      - name: Retain the actual spatial coefficients, source labels and exclusive costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-four-corners-after-113-${{ github.run_id }}
+          path: actual-four-corners/
+          if-no-files-found: warn
