@@ -1,32 +1,32 @@
 {
-  "number": 4222,
-  "message": "isp: derive a nonzero ordinary pure-weight source from true N5 and full position rows (4222)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-pzero-N5-pure-weight-4222-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-unit311-pzero-N5-pure-weight-4222-8542.md",
+  "number": 4223,
+  "message": "isp: preserve the whole critical double layer and derive an ordinary nonzero position source (4223)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-critical-double-layer-4223-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-critical-double-layer-4223-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4221 m0 C66=φ62φ2²原普通必要式；每固定QQ r仅m0付R−r，R=-1整面闭，4220其余/机器尾冻。4222 p0真N5含C01x0Z1，原N3/N4及P3/P4给同K R6/S9，固定15阶齐次adj/两θ/两A成非零纯权Hwt普通必要式；4218唯一YC及全七/高P/N/mean/尺度同点保，4215尾冻。4219 strictsum2 Djet开图全35行/mean首一/Nw，Δρ0厚层续。均未称全图空。"
+      "- 外均值5：4221 m0 C66=φ62φ2²原必要式，每固定QQ r仅m0付R−r，R=-1整面闭，4220尾冻。4222 p0真N5/同K R6/S9及两θ/两A给非零纯权Hwt；4218唯一YC、全七/高PN/mean/尺度同点保，4215尾冻。4223 strictsum2整Δρ0保Djet²/T30²，三同点K查询/七步正乘伪除/四阶adj给非零保留基必要式；接4219 Djet开图，未付头/全部35行仍保。各一般图仍开。"
     ]
   ],
   "openLines": [
     [
-      "**4218整个p0的真P0…5双向唯一第二列与三个参数的完整相容呈示已成；仍未排空。**",
-      "**4222整个p0由真实N5得到同K六次/九次位置行及非恒等零纯(m,t)普通必要式；整相容仍开。** [完整896行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md)接4218真P0…5唯一YC及三参数输入。N5保首次C01x0Z1与ek/RN、全部P2/P3/P4和germ/Gram费；χq*δ²旧单位头给w=B_A(u,δ,v)，加权次数≤3且v一次。原N3两θ图/真N4给R6(x),S9(x)，其中d/e/f/g3都为同固定K；θ³界针对实际父乘子。17真实系数分母只正清，固定15列齐次Sylvester及全部伴随给θB³H_AB；所有降头/∞/nil保，不反新头。正确低参数点(m,t)=(5,4) mod7两A各有完整恢复/真K表与短除末常数5、2，R/S最高头(5,2)/(6,5)均非零，证明两H_AB非恒零；C图用真交换及(3,2)见证。两θ五次组合与原A差8拼合得四因子乘积Hwt∈I+(p)，QQ纯参数环非零，未称独立余维/有限或空。原R/S不可被结果式替代；全七、四Veronese/Rell、P6…15、N6…10、五mean/原尺度及r2C费仍同点。4215唯一120秒冻结的PC起/目标/Cclear/原尾不使用；继续真实N6/N7及全部剩余相容。"
+      "**4219原strictsum2互补各分量的Djet开图有真P3–5恢复、三mean首一二次与同点Nw相容；临界层仍开。**",
+      "**4223严格总和二互补分量的整临界二重层得到非零保留位置必要式；全图仍开。** [完整921行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md)接4216四CRT与[4219 Djet开图](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md)。临界Δρ0只保Djet²0；原P3=T30+Djet W3及4Djet²=Δρ+4A P2hat给T30²完整普通源，不取T30=0。P1恢复ρb时矩Ev费及跨块系数额外Ev LE分开保。同一真实xb的Fb=κ4−ρb*κ、Db=(B²−4AC°)κ−4AΛκ3、Hb=Λκ2+Mκ3+Nκ分别返P1、Δρ、T30；Λ旧单位，tb只得(tb−tb°)²，原P3耦合仍保。固定Db/TDb/T²Db/Hb²四列、从10到4七步正乘伪除及adj(C)e0，给detC原普通来源；H=K44未付，全H0/降头/nil保，无根/norm/新头逆。实际w=3变帧K、u=1,v=3及xb/xc/xd=1/0/3的mod7完整表给detC=4，故必要式在保留基u,v,xc,xd,w非零；未称独立于其它位置/mean源、有限或空。Djet开图4219三真实jet恢复、同点X首一QX/原Nw一次行与全35行仍保；整临界图保三条Djet耦合、高P/H/四mean/四RNC/自项二次费及原公共三次尺度。只取同一A+XB不拆零系数，ℓ1/最高头均未付。继续不反Djet的实际b列全P1…5恢复及所有高源，不重开旧JΦ/冻尾。"
     ]
   ],
-  "indexEntry": "- **整个p0的真实N5、同K R6/S9及非恒等零纯权普通来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md)。完整896行纯证，N5交项/原P与N父费保；固定15阶齐次伴随、两A的实际mod7见证与两θ普通拼合给非零Hwt(m,t)。所有降头/∞/nil、4218唯一YC及全部同点余源保，不称独立余维、有限或原图空；0执行，4215冻结尾不重开。",
+  "indexEntry": "- **严格总和二互补分量：整临界二重层、三真实K查询及非零保留位置普通来源** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md)。完整921行纯证，原P3只给T30²并保Djet²；固定四列/七步正乘伪除/四阶adj覆盖未付H与全降头。实际同K变帧的mod7全表给det4，必要式非零；原Nw/mean首一/全PN/曲线/尺度同点联立，未称独立、有限或空。0执行。",
   "logLines": [
-    "4222 canonicalb342926f077f9b5c7f3eb81189ea23dc65f3b746，27027B/896/SHA4dabda6449e6ef6f27b45f048942205106360a03c9b7d4fe9da8f5fba927f4ac。root全文读896，手核完整N5卷积（含ek/RN/C01x0Z1）、h3/h4的aGk0正负号、N4代δ差、χq*δ²头及加权≤3、theta³父费界和完整15阶齐次adj；0程序/import/AST/resultant执行/FIRST。stable只旧normal-form卷积、geometry只两短除尾的局部核按正文准确记录，不扩大为全文。",
-    "真实N5+P3/P4+N3/N4成同K R6/S9，g3=-q0X5+b3X4−4r0X3−8X2仍实际第三列。只正清17实际分母，完整齐次Sylvester声明6/9及全部adj保所有降头/∞/nil；θB³H_AB是实际父乘子界，不从余式系数猜幂。C图用完整t,m,δ,D,q*,χ,Γ/θ真交换，两个θ的五次单位组合和原(A−2)(A+6)给Hwt=H2B H2C H−6B H−6C普通来源，无新det/norm/最高头逆。",
-    "root逐项重收(m,t)=(5,4)mod7的b/c/V/J/F/D/q*/χ/θ/ρ/C0/C02/C01表；完整重乘两R6、两S=dT+(... )R、两首T除式，并核两N5在u=0的常数和v系数。尾短除至5/2和固定d/e Bezout均保，六/九最高头5/2与6/5非零；C图(3,2)真换回原点。故四纯参数多项式分别非零，整环乘积非零；不称独立于全七余式或物理解。原R/S、四Hj/Rell、P6…15、N6…10、五mean、实际尺度及4218 r2C二阶费全同点，继续N6/N7高源。",
-    "4221已推main6b5b4693aa4d4eee6528c7b9c1a6e2107098acd5/08:40:25.066885，真pull/read4b1ba7c61a9c934896474550640c3a1db3911b19/08:40:20.871744，两README未变，题196758310B。C66纯proof/4220完整失败回执已存；私库最近08:17:04/read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b/规则QUEUE准。general𝒟0和strictsum2整临界源继续，旧失败/闭支不回播，普通ISP完成标准未达。"
+    "4223 canonical10818297fab615df6c3e4e56440d13005ccec6f5，18825B/921/SHAd3ca49b8cd38352b7be774196f1504c4751afa483d34ec9d15f3dbfe7680cd60。root全文读原c2ab921行并精确单点换4216已刊引用4452575，其余数学字节同；0数学程序/import/AST/FIRST。手核额外P1跨块Ev LE、Λ/A/B/C及完整Djet²/P3平方；不是从约化点删nil。",
+    "同一xb三查询Fb/Db/Hb²分别返原P1/Δρ/T30²，sb由旧AΛ恢复，tb保平方与原P3耦合。固定Db,TDb,T²Db,Hb²四列，七步H正乘伪除及adj(C)e0给detC普通源；H=K44、所有降头/非约化层不反。root手核Sym5(M3)全六列、所需K'查询列、实际三点K/κ/ρ/s/t、全原P2/P3、四余式/4×4行列式及H7倍率，mod7det4。只证保留基u,v,xc,xd,w非零，未证与既有位置/mean独立或原图有限/空。",
+    "4219 Djet开图及整临界原三jet均保；原Nw一次、三mean首一QX、全35行、实际4K(W,W)自项/二次Gram费及全公共尺度继续同点。未付ℓ1/最高头不迁单位，不拆A+XB，不把Tb平方或Djet平方取根。geometry续整个互补分量不反Djet的实际b列P1…5依序恢复；general Dcal0全原m/p及两头稿待续核，p0真N6/N7高源继续，无旧运行重放。",
+    "4222实际mainbfff88801e968aa3dec399f21941adc54aaa8e3e/08:47:52.481083，真pull/readd230907e5d253ebc90060734d10cc4e951b81852/08:47:48.338387，两个README不变，题196833050B。私库08:17:04真read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b/规则QUEUE准；新0857只读真实pull已发helper4df0e1752dbab39ef299a5c71b1141efdac50f13待回执。普通ISP完成标准未达，继续open。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md",
-      "blob": "b342926f077f9b5c7f3eb81189ea23dc65f3b746",
-      "sha256": "4dabda6449e6ef6f27b45f048942205106360a03c9b7d4fe9da8f5fba927f4ac"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md",
+      "blob": "10818297fab615df6c3e4e56440d13005ccec6f5",
+      "sha256": "d3ca49b8cd38352b7be774196f1504c4751afa483d34ec9d15f3dbfe7680cd60"
     }
   ]
 }
