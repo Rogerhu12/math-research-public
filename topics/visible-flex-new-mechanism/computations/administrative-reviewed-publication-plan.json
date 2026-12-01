@@ -1,0 +1,45 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-the-finite-thirteenth-defect-square-and-one-dimensional-regular-correction",
+      "message": "R935: express the full thirteenth response as a squared forcing and regular one-dimensional correction",
+      "map": {
+        "results/R935-a-square-residue-and-one-regular-meridian-correction-for-the-full-thirteenth-response.md": "7ba6d2abbcb5e969fa81927640e88d21c737aa2b"
+      },
+      "title": "H105有限十三阶defect的平方留数与正规一维修正",
+      "open": "- [H105平方留数](results/R935-a-square-residue-and-one-regular-meridian-correction-for-the-full-thirteenth-response.md)：原T0 border Au=γe，真mode13余应力γT；Schläfli互易与实际LS旋转给γFtrue=(27/4)l²J+γ[Freg+(27/4)l(lE+Hr−HM)]。J/E/Hr/HM皆正则一维积分；整13项严格q⁴、两反射轴共用。新核仅3/8/13并恢复旧各节点reg；不宣γ=0能解受迫或J已有符号。",
+      "log": "作者已上传a65c54f；GitHub connector于19:10:23达到主REST额度后，根从作者缓存原文两半完整独核，未为旧科学开新run。独立微分Czz=(Xz×Xp)·Xpp/detg，重得一般(ξ,ν,h)公式及Z的(k²−1)f/ρ+γDb(1/2−b)。闭Schläfli一形式外微分给<DZC,LXUr>=<DUrC,LXZ>，以LXUr=−M−lT和LXZ=γT导出有限γ互易。\n\n原正交LS旋转的任strain分解、δII及cofactor线性给圆主框的应力差恰γb²DMzz/2；原ff9325代码的3dZ与9/4正curl、旧Stokes约定给−27/4，故boxed正平方系数27/4一致。Hr极权C*与HM=ak/4<RS^k m/K²>逐项核对，无除S极点；k13仅3+8+2可达，因此l/Ur13/M13/Hr/HM皆q²，整个13贡献q⁴含有限γ校正并共两轴。仅数学恒等式与新正规有向算法，仍须实际原节点界，不把γ=0当解、不假设J正。\n\n发前作者增末段为7ba6d2ab，原a65c全文逐字保留；根只核新段：真强式H_k f=γk(k+1)s^(k−1)的Rayleigh商给同平方结构，不将此商当精确特征值。精确Cheb权m0及m_(n+2)/m_n由所写三角导数积分逐项成立，谱尾m0·e的界正确。新数值尚未运行。"
+    },
+    {
+      "key": "r938-four-actual-updates-of-the-joined-helical-and-cubic-position-field",
+      "message": "R938: record four physical updates of the joined helical and cubic sphere with both strict amplitudes",
+      "map": {
+        "notes/2026-12-01-r938-four-updates-of-the-joined-helical-and-cubic-sphere.md": "58768136dfe7951b585b058bca49ee8ced98388f"
+      },
+      "hLabel": "cubic真9/共享真2",
+      "h": "[cubic真9/拼接真4](notes/2026-12-01-r938-four-updates-of-the-joined-helical-and-cubic-sphere.md) Cubic9官15525391693/2010404932544ns，严两幅保但η1.031957/κτ1.775766、两有限材料全时包顶>2。拼接46715106804/15525609519，新2144369956488ns、4/22，η.961483/κτ1.769120/球1.733144；D上<.961、严材>.2977>.3D上、像>.00968。共享2/57/13与原q/费保notes，后继都用各自实体。",
+      "title": "真实共享节点与Cubic拼接场的四次新物理更新",
+      "open": "- [拼接真4](notes/2026-12-01-r938-four-updates-of-the-joined-helical-and-cubic-sphere.md)：新4/22/2144369956488ns，η1.034703→.961483、κτ1.815961→1.769120、球1.912309→1.733144；新906面456标整链给像>.00968、材>.2977>.3D上。λmin反降至.3099315，仍非完整解；继续真正峰与两网，不拼取Cubic9别支指标。",
+      "log": "根全文核58768136并亲读run46715106804/job142884930978的初值、四个PHYSICAL_CHANGE与GRAFT_RESULT；head56cbe830bb64c77ad32024105a650ffd55edbc96，19:04:30完。官15525609519/241700B/SHA256 9a1c9e9bd66ff8cb167808021d13de56ce698bc8212f950f36ac860282ddb294。新2144369956488ns、4接受/22试，qfb099604c8a14c327c33a1423429aa47a81b521f98a0921f861cc2c73470fa00；原shared是2接受/57试/13visits/1905362307846ns，原双钟1724908893252另记，不把13visits写成13接受。\n\n同真初g/材料位置拼接，最终η.9614832889300842@1、κ*.097 1.769119908379871@.86、球1.733143780178898@.967604303017547、λmin .30993149945414034@.9799469301472918，coincidences0。保D上431093894299819/448600744132608，真材5363989029887837/18014398509481984>.3D上；906有向三角456标/边残0深度下、原深度上443/5000及两端位置误差给实际整像下1115765850846136020507689410101194076956830660799963/115164257810138097413238901642736950350763094179840000。两幅strict且radius_097_suffices，但whole_solution=false。"
+    },
+    {
+      "key": "r938-nine-actual-time-dependent-spatial-matrix-updates-on-the-rolling-sphere",
+      "message": "R938: record nine physical matrix updates on the rolling sphere and the new whole endpoint bounds",
+      "map": {
+        "notes/2026-12-01-r938-nine-time-dependent-spatial-matrix-changes-on-the-attained-rolling-sphere.md": "369872dd54c7fc81e9029241c5dbae7198c75f9f"
+      },
+      "hLabel": "整转真5后剪切0",
+      "h": "[整转矩阵真9](notes/2026-12-01-r938-nine-time-dependent-spatial-matrix-changes-on-the-attained-rolling-sphere.md) 46715301652/15527695059，9/159/28、8次全峰变，新2112901398682ns；η.784601@.86/κτ3.204272@.767/球3.094166@.748，终移<.009保D≤.6、严材>.204/像>.0736。原90拒/2713304567092ns与各原态费保notes；续全环境多频真实横剪。",
+      "title": "滚动球上九次时变真空间矩阵更新与新终幅",
+      "open": "- [滚动矩阵真9](notes/2026-12-01-r938-nine-time-dependent-spatial-matrix-changes-on-the-attained-rolling-sphere.md)：9/159/28，8次改变全峰，η.784601/κτ3.204272/球3.094166。终移实际包<.009，当前D≤.6/严材>.204/像>.0736，非旧端收据；新2112901398682ns。Gram主峰已换为上谱，真实短弦仍坏，后继多频剪切按新态做。",
+      "log": "根全文核369872dd，并亲读run46715301652/job142885630426的9个实际change与ROLLING_MATRIX_RETURN。head97430dafb947221f49c92ac67fe87b74143296e8，19:05:03完；官15527695059/91780B/SHA256 16ef8f3ee5bce3406a69229650e25e1daf7fed7ee9b266b5ac66a91d99018839。新2112901398682ns、9接受/159试/28visits/8全峰变化；maps4d18ecbbc20417ddab2e13d23e977318edddf39cb763364473fb80eac2efa142。旧90拒在原历史读取：三门74、Gram10、Gram+κ2、Gram+球4，旧2713304567092ns不重付。\n\n初(.7849501689735018,3.3285771180015042,3.115546748038922)→末(.7846013302920549,3.204271957750793,3.0941660497673746)，末时(.86,.767,.748)，原Gram下谱主峰换为[2,1,.4,−.2]上谱1.78460133、同点下谱.49978709；原真极短ordered pair仍限制球。末移动有向上10371703516394997/1152921504606846976，whole初D≤3/5，两手性材下830455004483128695435164420289334089843/4056481920730334084789450257203200000000，独立像下298711234163469681143902724901862905971/4056481920730334084789450257203200000000；新端证明不是原端照抄，厚度和g仍失败。"
+    }
+  ]
+}
