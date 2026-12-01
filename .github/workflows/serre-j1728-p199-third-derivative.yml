@@ -1,0 +1,43 @@
+name: Serre p199 third Gaussian derivative and coarse root
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-j1728-p199-third-derivative.yml"
+      - "topics/serre-uniformity/scripts/j1728_p199_third_derivative.py"
+      - "topics/serre-uniformity/ci/j1728-p199-third-derivative-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-j1728-p199-third-derivative
+  cancel-in-progress: false
+jobs:
+  exact-new-third-slot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Partial clone of exact source and new p199 coefficient
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_THIRD_ROOT="$RUNNER_TEMP/serre-j1728-p199-third"
+          export SERRE_THIRD_ROOT
+          git -c maintenance.auto=false clone --filter=blob:none --sparse --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git "$SERRE_THIRD_ROOT"
+          git -C "$SERRE_THIRD_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/scripts/j1728_p199_third_derivative.py' '/topics/serre-uniformity/ci/j1728-p199-third-derivative-request.json'
+          git -C "$SERRE_THIRD_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_THIRD_ROOT" checkout --detach --quiet "$GITHUB_SHA"
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, subprocess, sys
+          root = pathlib.Path(os.environ["SERRE_THIRD_ROOT"]) / "topics/serre-uniformity"
+          source = root / "scripts/j1728_p199_third_derivative.py"
+          params = root / "ci/j1728-p199-third-derivative-request.json"
+          request = json.loads(params.read_text())
+          assert request["p"] == 199
+          print("SERRE_P199_SOURCE " + json.dumps({"source_commit": os.environ["GITHUB_SHA"], "source_sha256": hashlib.sha256(source.read_bytes()).hexdigest(), "params_sha256": hashlib.sha256(params.read_bytes()).hexdigest(), "request_id": request["request_id"]}, sort_keys=True), flush=True)
+          result = subprocess.run([sys.executable, str(source)], check=True, capture_output=True, text=True)
+          row = json.loads(result.stdout)
+          encoded = json.dumps(row, sort_keys=True, separators=(",", ":")).encode()
+          print("SERRE_P199_ROW " + encoded.decode(), flush=True)
+          print("SERRE_P199_SUMMARY " + json.dumps({"completed": True, "count": 1, "result_sha256": hashlib.sha256(encoded).hexdigest(), "bernoulli_conditions_tested": False}, sort_keys=True), flush=True)
+          PY

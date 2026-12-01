@@ -4,13 +4,13 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：53805e8bb4708f3727fc725f384b61dc81678349**（2026-12-01 15:14:49 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：7384e2ed4b0acff67df3faf499d735622ee0b1f5**（2026-12-01 15:19:17 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械复核前置；具体数学疑点照查。topic要求未公认来源须库内完整证明。
 
 最近真实pull为公开Actions **15:02:48至41e90bfd5e2fa1d249a5ec11bfba83778986c955**，相对e7918308bd7f9424e8e81afbffe3dcd367fee4f9两README空差异；run46668273591/job142716097863完整实际日志已读，[回执](notes/2026-12-01-actions-rule-pull-receipt-1502.md)，13170 blobs/111887600B/无超限MD。间隔56分29秒；备用run46673653517仍queued，后到也核规则。下一实际≤16:02:48，约15:25提前请求。
 
-原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，14:44 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
+原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，15:16 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
 [完整H前态](handoff-archive-2026-12-01-before-original-Fricke-cubic.md)逐字保留原全部公式及历史链；[完整open前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
 
@@ -68,4 +68,4 @@
 
 新j1728低det探针DONE：[回执](notes/2026-12-01-j1728-low-determinant-finite-probe.md)，run46666993986/job142711556234。43..2003全部150个p≡3mod4中D=40G_(p−3)δG_(p−9)+21G_(p−7)δG_(p−5)非零；p103第二δ零、p199第一δ零，逐项单位不可用。原两高槽/粗盘中间项另须完整纸证，有限D非零不排全p或整盘。不重跑。R1755真τ₂的R/P/Norm校准已登记。
 
-[本轮H完整前态](handoff-archive-2026-12-01-before-Gaussian-three-slots.md)逐字保压缩段。root独占main，非快进按最新头/规则立即续推；1680重复撤出。1753–1757已登记；[本轮H前态](handoff-archive-2026-12-01-before-Hecke-regular-slot.md)逐字保原摘要。1756三槽已付，1758全内SS正则稿与实际余根继续。全局深部及指定三向余式继续。15:02真实pull已读无差异，备用仍待实际日志；下次实际pull≤16:02:48；所有结论完成即单推，O0–O6全OPEN，持续研究。
+[本轮H完整前态](handoff-archive-2026-12-01-before-Gaussian-three-slots.md)逐字保压缩段。root独占main，非快进按最新头/规则立即续推；1680重复撤出。1753–1757已登记；[本轮H前态](handoff-archive-2026-12-01-before-Hecke-regular-slot.md)逐字保原摘要。1756三槽已付；p199新S₄探针已请求未完成，1758全SS正则稿续读。全局深部及指定三向余式继续。15:02真实pull已读无差异，备用仍待实际日志；下次实际pull≤16:02:48；所有结论完成即单推，O0–O6全OPEN，持续研究。
