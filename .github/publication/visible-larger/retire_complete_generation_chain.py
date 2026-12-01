@@ -1,0 +1,150 @@
+"""Ordinary root15 retirement from a complete unchanged scientific generation chain.
+Only metadata and whole-byte identities are evaluated. No science or replay runs.
+"""
+import json
+import os
+import subprocess
+
+KEY = "retire_reproducible_outputs"
+SCHEMA = "completed-reproducible-scientific-outputs-root15-retirement-v1"
+PREFIX = "topics/visible-flex-larger-amplitude/notes/r771-convex-meridian-46171324381-1-"
+
+def prepared(item, publisher):
+    cfg = item[KEY]
+    spec = json.loads(publisher.source(cfg["spec"]))
+    rows = spec.get("delete_entries", [])
+    if spec.get("schema") != SCHEMA or len(rows) != 18:
+        raise ValueError("The reviewed complete R771 retirement scope differs")
+    targets = {publisher.path_ok(x["path"]): x for x in rows}
+    if (len(targets) != 18 or sum(x["expected_bytes"] for x in rows) != 385275 or
+        any(not p.startswith(PREFIX) or not p.endswith(".json") for p in targets)):
+        raise ValueError("Only the eighteen ended original R771 outputs are selected")
+    for x in rows:
+        if not 0 < x["expected_bytes"] < 100000:
+            raise ValueError("Expected complete small original text outputs")
+    if (spec["actual_terminal_run"]["id"] != 46171324381 or
+        spec["actual_terminal_run"]["status"] != "completed" or
+        spec["actual_terminal_run"]["conclusion"] != "success" or
+        spec["actual_input_closure"]["external_scientific_files"] or
+        spec["actual_input_closure"]["artifact_required"] or
+        spec["actual_input_closure"]["unique_unknown_or_unreturned_state_required"]):
+        raise ValueError("The actual completed source and independent input chain differs")
+    for wanted in spec["ordinary_cli_files"]:
+        found = [x for x in item.get("files", []) if x["path"] == wanted["path"]]
+        if len(found) != 1 or any(found[0][k] != wanted[k] for k in ("bytes", "git_blob_sha", "sha256")):
+            raise ValueError("The complete generation manifest, reader and explanation must be retained")
+    for attachment in spec["required_control_attachments"]:
+        publisher.source(attachment)
+    for row in [*spec["complete_source_closure"], *spec["retained_files"]]:
+        if publisher.path_ok(row["path"]) in targets:
+            raise ValueError("An original scientific input or conclusion cannot be retired")
+    receipt = publisher.path_ok(cfg["receipt_path"])
+    if not receipt.startswith(publisher.TOPIC + "notes/") or cfg["receipt_max_bytes"] != 10000:
+        raise ValueError("The actual identity receipt must use its declared topic allowance")
+    return cfg, spec, targets
+
+def prepare(item, publisher):
+    cfg, spec, targets = prepared(item, publisher)
+    item["_reproducible_retirement_paths"] = [*targets, cfg["receipt_path"]]
+
+def whole_identity(repo, ref, path, row, publisher):
+    actual = publisher.line(repo, "rev-parse", ref + ":" + path)
+    if actual != row["git_blob_sha"]:
+        raise ValueError("A retained complete fixed path differs: " + path)
+    size = int(publisher.line(repo, "cat-file", "-s", actual))
+    if size != row["bytes"] or not 0 < size < 100000:
+        raise ValueError("A complete original text size differs: " + path)
+    # The authenticated size lookup above has materialized this whole Git blob.
+    raw = subprocess.run(["git", "cat-file", "blob", actual], cwd=repo,
+                         check=True, stdout=subprocess.PIPE,
+                         stderr=subprocess.PIPE, timeout=600).stdout
+    publisher.identity(raw, {"path":path, "bytes":row["bytes"],
+                            "git_blob_sha":row["git_blob_sha"], "sha256":row["sha256"]})
+    return raw
+
+def check(repo, item, head, when, publisher):
+    cfg, spec, targets = prepared(item, publisher)
+    originals = {}
+    for path, x in targets.items():
+        if publisher.file_at(repo, head, path) != x["expected_git_blob_sha"]:
+            raise ValueError("A named complete derived output changed before ordinary retirement")
+        raw = publisher.safe_destination(repo, path).read_bytes()
+        originals[path] = publisher.identity(raw, {
+            "path":path, "bytes":x["expected_bytes"], "git_blob_sha":x["expected_git_blob_sha"],
+            "sha256":x["expected_sha256"]})
+    if publisher.file_at(repo, head, cfg["receipt_path"]) is not None:
+        raise ValueError("Receipt already exists outside this idempotent item")
+    retained = {}
+    for x in spec["complete_source_closure"]:
+        a, b = x["current"], x["fixed"]
+        if any(a[key] != b[key] for key in ("bytes", "git_blob_sha", "sha256")):
+            raise ValueError("An original scientific source changed")
+        retained[x["path"]] = a
+    for x in spec["retained_files"]:
+        if x["path"] in retained and any(retained[x["path"]][key] != x[key]
+                                         for key in ("bytes", "git_blob_sha", "sha256")):
+            raise ValueError("Conflicting complete retained evidence identities")
+        retained[x["path"]] = x
+    for path, row in retained.items():
+        whole_identity(repo, head, path, row, publisher)
+    commits = set(spec["history_restore_commits"].values())
+    for x in spec["complete_source_closure"]:
+        commits.add(x["fixed"]["commit"])
+    commits.add(spec["parameter_inventory"]["fixed"]["commit"])
+    for commit in sorted(commits):
+        publisher.call(repo, "fetch", "--filter=blob:none", "--depth=1", "origin", commit)
+    for x in spec["complete_source_closure"]:
+        whole_identity(repo, x["fixed"]["commit"], x["path"], x["fixed"], publisher)
+    pin = spec["parameter_inventory"]
+    whole_identity(repo, pin["fixed"]["commit"], pin["path"], pin["fixed"], publisher)
+    if publisher.file_at(repo, head, pin["path"]) != pin["current"]["git_blob_sha"]:
+        raise ValueError("The complete current parameter inventory changed")
+    manifest = json.loads(publisher.source(spec["optional_exact_history_recovery"]["manifest"]))
+    if len(manifest["outputs"]) != len(targets):
+        raise ValueError("Complete historical output binding count differs")
+    for entry in manifest["outputs"]:
+        path = entry["path"]
+        if path not in targets:
+            raise ValueError("Historical archive target differs")
+        for variant in ("current", "original"):
+            row = entry[variant]
+            if (publisher.line(repo, "rev-parse", row["commit"] + ":" + path) != row["git_blob_sha"] or
+                int(publisher.line(repo, "cat-file", "-s", row["git_blob_sha"])) != row["bytes"]):
+                raise ValueError("A complete independently retained historical output differs")
+        if any(entry["current"][key] != targets[path]["expected_" + key]
+               for key in ("bytes", "git_blob_sha", "sha256")):
+            raise ValueError("The manifest and actual current output differ")
+    rows = [{"path":p, "bytes":len(raw), "git_blob_sha":publisher.gitsha(raw),
+             "sha256":publisher.sha(raw)} for p, raw in originals.items()]
+    receipt = {
+        "schema":"actual-root15-complete-generation-chain-retirement-v1",
+        "classification":spec["classification"],
+        "actual_public_run":os.environ["GITHUB_RUN_ID"],
+        "actual_attempt":os.environ["GITHUB_RUN_ATTEMPT"],
+        "actual_control_commit":os.environ["GITHUB_SHA"],
+        "actual_main_before_ordinary_commit":head,
+        "actual_pull_utc":when,
+        "actual_identity_checks_completed_utc":publisher.timestamp(),
+        "complete_qualification_specification":cfg["spec"],
+        "complete_generation_and_output_manifest":spec["optional_exact_history_recovery"]["manifest"],
+        "actual_retired_complete_outputs":rows,
+        "complete_source_roles_verified_current_and_fixed":len(spec["complete_source_closure"]),
+        "complete_current_source_and_evidence_files_verified":len(retained),
+        "fixed_and_current_parameter_inventory_full_identities_verified":True,
+        "fixed_history_commits":spec["history_restore_commits"],
+        "actual_original_scientific_run":spec["actual_terminal_run"]["id"],
+        "actual_original_scientific_job":spec["actual_terminal_run"]["jobs"][0]["id"],
+        "gross_topic_bytes_retired":sum(len(raw) for raw in originals.values()),
+        "new_complete_topic_recipe_bytes":sum(x["bytes"] for x in spec["ordinary_cli_files"]),
+        "scientific_execution":False,"scientific_replay":False,"archive_reader_execution":False,
+        "eligibility":"Complete unchanged analytical source, original full parameters, real finished run and independent actual input chain; no new numerical replay was required.",
+        "recording_stage":"Prepared after actual pull and whole identity checks, before the ordinary deletion commit. The actual resulting main commit and topic size are recorded by the publisher and root's subsequent real main observation.",
+        "original_conclusions_full_sources_inputs_and_all_other_files_unchanged":True
+    }
+    data = (json.dumps(receipt, ensure_ascii=False, separators=(",",":"), allow_nan=False) + "\n").encode()
+    if len(data) > cfg["receipt_max_bytes"]:
+        raise ValueError("The complete actual administrative receipt exceeds its reserved bytes")
+    publisher.emit("completed_scientific_generation_chain_retirement",
+                   files=len(rows), bytes=sum(x["bytes"] for x in rows),
+                   original_run=46171324381, scientific_execution=False)
+    return {p:(len(raw),publisher.sha(raw)) for p,raw in originals.items()}, {cfg["receipt_path"]:data}

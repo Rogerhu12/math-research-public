@@ -36,6 +36,9 @@ def specification(item, publisher):
 
 def prepare(item, publisher):
     spec = json.loads(publisher.source(item[KEY]["spec"]))
+    if spec.get("schema") == "completed-reproducible-scientific-outputs-root15-retirement-v1":
+        from retire_complete_generation_chain import prepare as generation_prepare
+        return generation_prepare(item, publisher)
     if spec.get("schema") == "readme15-completed-derived-terminal-summary-retirement-v1":
         if "cases" in spec["reproduction"]:
             from retire_derived_families import prepare as derived_prepare
@@ -48,6 +51,9 @@ def prepare(item, publisher):
 
 def check(repo, item, head, when, publisher):
     spec = json.loads(publisher.source(item[KEY]["spec"]))
+    if spec.get("schema") == "completed-reproducible-scientific-outputs-root15-retirement-v1":
+        from retire_complete_generation_chain import check as generation_check
+        return generation_check(repo, item, head, when, publisher)
     if spec.get("schema") == "readme15-completed-derived-terminal-summary-retirement-v1":
         if "cases" in spec["reproduction"]:
             from retire_derived_families import check as derived_check
