@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原正根数支排除首高权单次整除**：[R1644](results/R1644-original-positive-sign-excludes-simple-divisibility-of-the-first-high-CM-value.md)s3若首高权L_a恰被p除一次，则原(c,t)只能(1,0)或(0,1)，故根数为负；正根数+非零普通Selmer迫p²|L_a且p|L_(a+e)。关键是同χ完成单位可除时，完整对数尾后首读数为4h_j/p，给真单位代表在实际B非零；原Rubin上界按Oχ长度得c≤1。负根数及首值更深整除仍保留。
+
 - **原Robert单位的双向Selmer判据与相邻高权真同余**：[R1643](results/R1643-original-Robert-unit-Selmer-equivalence-and-next-CM-value.md)以适用于坏p的原CM有理秩零BSD及任意p的逆定理，给c=t=0恰中心值p单位；非零中心赋值是Sha[p∞]阶的偶指数。s3/4原B的同一Robert加权和非零恰普通Sel_p零，正根数零读数迫c≥1。s3若首高权L_a∈p，下一相邻权整且L_(a+e)≡−3L_a/(2p)；若首值单位，下一权赋值−1。未把第二权单位转作第一权单位，全部中心零与正赋值支保留。
 
 - **原全母的高度二身份与两真实标记的三个短槽**：[R1641](results/R1641-original-height-two-logarithm-and-complete-marked-mother-polynomial.md)原母D_*=2W(1−B)，W为同物理p² log的完整Cartier块，附加点与Frob全付。两真实CM标记由实际四混合项的三个短槽(10)读取；(4a)只需真3p整数分子，固定3的carry不删。Fermat商分部恢复全部内点PL_w，混合投影虽只含w(1),w(1/2)，不代全母低秩。安全Taylor窗与全r₀/两偏置行保留，指定失配仍开。
