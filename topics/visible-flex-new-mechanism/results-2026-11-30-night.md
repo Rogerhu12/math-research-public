@@ -478,3 +478,5 @@
 - R940B11 [固定协方差下最小空间代价](results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md)：两O3同步的完整有限变分与secular硬例。
 
 - R935 [共同P的最优角误差和真共形交段](results/R935-the-optimal-common-linear-anisotropy-and-an-exact-Euclidean-conformal-realization.md)：有限凸孔与Euclidean二次约束分清，附合法全空间实现。
+
+- R938 [有限时间Gram的均曲率总量预算](results/R938-total-mean-curvature-of-a-closed-near-isometric-motion-with-polynomial-material-gram-matrices.md)：C²闭面变分身份与πAgηΣd/τ型全域必要界。

@@ -108,6 +108,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H87 先消角误差再真实共形](results/R935-the-optimal-common-linear-anisotropy-and-an-exact-Euclidean-conformal-realization.md)：同P=LᵀL下每材两切相对角误差为齐次SOC；给定P后真Gram、两κ和全部有序源极值成(a,b,c)凸孔。a有正界的紧孔内h=c−|b|²/a两号见证的线段二次根恰给真实M；δ网的LP上下误差≤amax δ²。加入真实整D标弦和合法cutoff的|b|界，按逆饱和参数实现，正矩阵/实际参数平滑时域仍须全新重测。
 
+- [R938 全闭均曲率变化预算](results/R938-total-mean-curvature-of-a-closed-near-isometric-motion-with-polynomial-material-gram-matrices.md)：C=∫trS dA，闭Schläfli给2C′=∫(Hh−II):h′；全g误差η<1、|κ|≤1/τ且每段Gram次数d_i时|ΔC|≤πAg η(1+η)Σd_i/[τ(1−η)]。三次XYZ按原段参数d≤6，S5重钟不再叫六次。另给同六迹的离散完整积分导，有限网读数不能冒充完整C上下界。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
