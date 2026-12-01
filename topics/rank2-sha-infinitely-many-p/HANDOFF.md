@@ -28,7 +28,7 @@
 
 ordinary ray p split KI、χ137=−：原ST测度A(−1)=Y，A²=C·两native Katz；A′0≠0或vY=1足够，后者等价原δ₂^(p−1)f(i)恰一位p。单marked Hida族J²=单位×原单Katz×B_k，真实St mod3/Tunnell411已证固定B1≠0，无穷p导数仍欠。移动A1 analytic rank1、whole usual有限、原GKS cc log与W=p MC不能跨tensor代原固定E；饱和B_p之dim Sha=d−2e仍待aux消失。[完整普通/角档](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)，[原两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)。
 
-SS：原两变量整det给v_p c_p⁺≥whole usual维d。真finite行与Cartier²已证所有充分大惰p的K_p、K_(2p−1)恒0，旧低unit门关闭；R_p=[z^(2p)]K2+2BpK_p须保一次极项。完整Coleman/临界值估价≥d−s。[实际局部余行与全局κ_X](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)给原g的R_X非零⇒d=2⇒whole Sha[p∞]=0。更直接的[真正ψ算术点](results/R1082-the-genuine-arithmetic-point-taylor-expansion-of-the-complete-supersingular-elliptic-unit-on-its-first-division-disk.md)：原整最大余子式∈Iψ^(r−1)，local reciprocity再杀首行，r为usual余秩。原第一分点圆盘精确二阶积分C₂=pM_g″(0)/2，M_g为同g的primitive ST Mellin；零阶e有限且e≥r，C₂任意估价非零⇒r=2⇒原whole Sha有限。不知无穷p的C₂非零或e≤2；不把e有限当完成。全部旧SS式、137/周期/平滑与R_X原系数保[原档](HANDOFF-before-api-original-ss-true-arithmetic-taylor-disk-20261201.md)。
+SS：原c_p⁺整det估价≥whole usual维d；K_p、K_(2p−1)对所有大惰p恒零，旧低unit门关闭。R_p=[z^(2p)]K₂+2B_pK_p须保一次极项；原R_X≠0给d=2、whole Sha=0。真正ψ算术点上原余子式∈Iψ^(r−1)，reciprocity付r阶消失；同一原primitive Mellin的C₂=pM_g″(0)/2，零阶有限且≥r，但无穷p二阶非零仍未证。新[每个完整p^B层估价](results/R1082-one-complete-supersingular-critical-value-bounds-the-full-usual-selmer-group-at-every-prescribed-integral-depth.md)：B=a+1、m=p^a时v_p A_m≥2B+log_p|Sha[p^B]|。因此某B有vA_m<4B即whole有限，≤2B+1即whole为0；特别原h_(p²)估价2或3均给0。若C₂≠0，整个有限群阶满足log_p|Sha[p∞]|≤v_pC₂−2。原全CM/137/周期/平滑、R_X和二阶积分均保[此前全式](HANDOFF-before-api-original-ss-true-arithmetic-taylor-disk-20261201.md)及本次归档；未证明所需无穷p上界。
 
 原短惯性t₀/C保持不动。局地PT的c等距交替图在单循环商上恒0，原浅t已给整个横截M^t=R⊕J₂^(d−2)、真cor=kv_t，无需p²惯性精度。实际Hall深w_t偶且<e/2；旧t上真横截局部条件与新增导子全split已付，[whole Sha(A_C)=M²有限且len M≤w_t](results/R1082-the-full-usual-group-of-the-specified-short-inert-norm-kernel-is-finite-and-its-even-blocks-have-half-length-at-most-its-actual-hall-depth.md)，全块偶长、p灭。完整娘导数在最浅regular J变形的首值张满H=S(t₀)，故固定A_C的整个z-socle在同一regular合成域cap。反向可保A_J整个whole Sha在pure regular L单射，同时任指定正类D_J(x)在同一固定C L中cap；两箭头不能混同。旧指定末点、全私标遗漏面及w≤r_q+(d−4)/2的完整路线保[原档](HANDOFF-before-api-original-fixed-short-inert-entire-transverse-span-20261201.md)。
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-short-inert-entire-negative-elliptic-group-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-full-depth-supersingular-critical-selmer-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原短C整个负椭圆群](results/R1082-the-full-negative-elliptic-cassels-tate-group-over-the-original-short-inert-circle.md)：Sha(A_C)^−≅Sha(E/C)^−=ΣJ_(b_i/2)对z²，维ell_C、p灭且CT完美；原实际严格正点X₀给z的唯一可能核kβ_X₀。真dual存在，但其CJ通常norm来源仍待。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原临界值控制每个whole通常层](results/R1082-one-complete-supersingular-critical-value-bounds-the-full-usual-selmer-group-at-every-prescribed-integral-depth.md)：v A_(p^(B−1))≥2B+log_p|Sha[p^B]|；<4B有限、≤2B+1为零。原h_(p²)估价三亦给全群零；C₂非零时完整有限阶≤p^(vC₂−2)。无穷p门仍开。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
