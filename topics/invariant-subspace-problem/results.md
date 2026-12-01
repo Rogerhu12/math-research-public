@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4334. 已证明：整Xi两图八真父、全局三阶范数及完整一元系数模。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-two-monic-charts-eight-true-parents-global-three-by-three-norm-and-complete-module-targets.md)。
+
 - **4333. 已证明：原H0/H1与四mean的全权首一二次Gram模型。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-first-H-rows-and-four-means-quadratic-Gram-model.md)。
 
 - **4332. 已证明：整Xi第一节点矩零八父普通排除及全局q=1−Z单位。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-first-moment-zero-eight-ordinary-exclusion-and-global-q-unit.md)。
