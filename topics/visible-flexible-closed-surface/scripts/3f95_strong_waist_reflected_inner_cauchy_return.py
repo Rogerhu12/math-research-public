@@ -62,7 +62,7 @@ def quadrature(n):return leggauss(n)
 class Family(D.Family):
     def __init__(self,parent,path,cut,flip,width=.52):
         super().__init__(parent,path,cut)
-        self.flip=bool(flip);self.width=width;self.H=parent.base.e.collar.height
+        self.flip=bool(flip);self.fade_width=width;self.H=parent.base.e.collar.height
         self.identity.update(reflect_marked_annulus=self.flip,arc='fixed true meridian length',
                              registration_source=C.sha(__file__),fade=width.hex())
         self.physical=S.identity(self.identity)
@@ -75,9 +75,9 @@ class Family(D.Family):
         x=np.asarray(x);u=np.asarray(u);h=float(h)
         if j not in (2,3):
             z=self.base.six(j,x,u,h)
-            return reflection(self,j,x,z,self.width) if self.flip else z
+            return reflection(self,j,x,z,self.fade_width) if self.flip else z
         neutral=self.base.base.six(j,x,u,h)
-        z=reflection(self,j,x,neutral,self.width) if self.flip else neutral.copy()
+        z=reflection(self,j,x,neutral,self.fade_width) if self.flip else neutral.copy()
         v=x if j==2 else 1-x
         keep=v<=self.cut+2e-15
         pose=self.pose(h)*(sg if self.flip else np.ones(3))
