@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:08:51 UTC，main 68c146056e1173a85efc66620b4d0ec6b5923366。
-私库：2026-12-01 05:08:52 UTC，main bf138744c6035275b6b505a723306e1267825bb0。
+公开：2026-12-01 05:08:54 UTC，main d184ca576b1e55f42a528fd60149ce7b52bff699。
+私库：2026-12-01 05:08:54 UTC，main bf138744c6035275b6b505a723306e1267825bb0。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -52,6 +52,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-regular-ring-primitive-endpoint-whole-usual-same-prime-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-original-cm-triple-spherical-arrows-exact-local-cost-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[regular-ring-primitive-endpoint-whole-usual-same-prime](results/R1082-the-primitive-horizontal-endpoint-and-the-full-usual-selmer-prescription-at-one-regular-prime.md)：ρ在同K之5素的两I分支赋值±1，区别任意K-radicands，故同ℓ可保研究p生成、指定endpoint primitive及整个正usual一阶lift。MS真commutators固定所有F上abelian radicals，bad下完整原点X³根与该角unit同ℓ；尚欠全局输入比较。
+[original-cm-triple-spherical-arrows-exact-local-cost](results/R1082-both-spherical-arrows-and-the-exact-local-period-factors-for-the-original-cm-triple.md)：原双球在真实格中的幅为ΔfΔg，Δf单位、Δg=±(ℓ+1)/√ℓ；mid Weyl−与中心−给原Wℓ²+。全Hilbert质量后Ichinoβ=(ℓ+1)^−2、各toricβ=ℓ/(ℓ+1)²，raw双trace平方比ℓ²(ℓ+1)²。H⁺在ℓ²+17系数单位，仅判全product，指定CM投影仍待。
