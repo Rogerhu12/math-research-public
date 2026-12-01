@@ -1,33 +1,39 @@
 {
-  "number": 4250,
-  "message": "ISP prove actual F ordinary unit on first-translation-open common-RNC-head strict-sum-two layer",
+  "number": 4251,
+  "message": "ISP prove complete projective first-jet fiber exclusion at one specialization and ordinary nonzero pure-A square source",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4250 strictsum2准确p0共同RNC一次头0的a1开图，由四低H/真i节点付F及ΘN；所有F零厚层闭，余kρ/全28开。4248 a1=0位置≤2916、τ纤维≤17496，厚a1界保。4249整𝒟0四框/五conic/Hpos²及P16反演保、高源开；4247一般311整p0五Gram/Phi/两A头保、全25开。其余图/算子桥未付；成功/冻尾不播。"
+      "- 外均值5：4251整𝒟0全射影首jet位置族给非零纯A的h²原源；完整有限Macaulay/乘子仅定义未执行，余权/尺度/高PN/mean开。4249四框/五conic/全P16反演保。4250 strictsum2共同RNC头0的a1开图付F及ΘN，F零厚层闭；4248 a1=0的τ纤维≤17496。4247一般311整p0五Gram/Phi保、全25开。其余图/算子桥开，成功/冻尾不播。"
     ],
     [
       "- **执行环境：**",
-      "- **执行环境：** 14:00本机再中断，转公开runner原生Git；本次actual pull/read见上。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库最近真pull13:35/read9e43e21d5a34888236659d8eedf01f3b4295a6af，根/QUEUE准确/clean；[记录](notes/2026-12-01-native-recovery-pulls-1335-8542.json)。4249新恢复稿已刊；本次仅发布文本，0数学执行。"
+      "- **执行环境：** 本机14:00后中断，公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库14:24:27真pull/read54125a9e961c774c052868076b4664f21dda529e，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1424-8542.json)。"
     ]
   ],
   "openLines": [
     [
-      "**4248严格总和二",
-      "**4250严格总和二准确p0共同RNC一次头零层的a1开图已普通支付F；剩余同点相容仍开。** [完整708行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-open-four-low-H-and-whole-F-unit.md)：原四低H普通换成H0/J/Li/Ji，完整trace给di=2F、τ(dU)=2F、(DU)i=0及全部self/定义费用。三rest U和为2，H0再给第三矩；在旧Vand/权支持上恢复整i行G_i=F R+原误差。真实i节点完整P乘Γi³及全部三次差返回F³P(R)+8χ=原源，F#=−F²P(R)/(8χ)；因此本a1开图的所有F零厚层已闭，不再研究此前未刊F0有限弱输入。H4另付ΘN=Lb−ell F/3，H5保a1(Jb+ΘN)=2φΘN；不付Jb/Lb/φ或kρ单头。T=−ρ处两条完整P/H给kρ²(Fkρ−Cρ)原源，保平方因子、两原行、全部28/FbarZ/四mean/固定K与尺度。4248的准确a1=0五位置≤2916、τ-Artin纤维≤17496和规定a1^N位置≤13122N^4仍保；它们不使整个p0有限或空。4246有限(w,ν,i)核、4245全图首一Z/χ一次/28余式及Z倍56列、4244纯位置必要曲线与48/144均保。继续F已付后的真实kρ开/闭及余高P/H/mean相容；所有成功及冻结输入不播。"
+      "**4249一般311整个𝒟0",
+      "**4251一般311整个𝒟0已得非零纯marked位置多项式h(A)²原源；全原相容仍开。** [完整629行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-complete-projective-first-jet-fiber-and-nonzero-pure-position-polynomial.md)保J=I+(κδ²)全厚：首jet的完整P¹、二位置二次式的完整P²、五conic的平坦P⁴闭包都保，无穷/重根不删。A=1模3的整个射影纤维由有限β、β∞的两类二次因子及显式全局尾行左逆全部排除；固定42个Segre变量、所有三次齐次源和85次完整Macaulay定义C(A)，h=det(CCᵀ)在A=1为非零有理数。该大矩阵和h仅作有限定义，未执行或宣称模3 Gram非零。adj乘子、全部补单项式和实际非零向量来源明确给h=H_I+δHδ，故h²∈J，所有原误差/nil保；若deg h>0，A单坐标Artin度≤40·binom(126,85)，不计其他位置/权/尺度。4249真实四框、完整五conic/9×5全部126子式的Hpos²与P16十五步正常反演继续保N11/五mean/实际germ。4243整Jell普通1仅付ell，V/Xi/五Gram未付；旧Xi0及Jell内部细面不重开。继续真实高PN、其余权/位置/尺度和所有原支持的共同相容；所有成功及4215/4220/4233冻结尾不播。"
     ]
   ],
-  "indexEntry": "- **4250. 已证明：strictsum2共同RNC一次头零层的a1开图整个F普通可逆。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-open-four-low-H-and-whole-F-unit.md)：四原低H给完整三矩/Vand恢复G_i=FR+原费用，真实P节点返F³P(R)+8χ，直接给F逆并闭所有F零厚层。H4联合头ΘN、H5和T=−ρ完整两行/kρ²因子保，原28/self/mean/尺度全部回返。取代尚未发布的F0有限弱输入；未称整图空，0新数学执行。",
+  "indexEntry": "- **4251. 已证明：整个𝒟0的完整射影首jet位置纤维与非零纯A平方原源。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-complete-projective-first-jet-fiber-and-nonzero-pure-position-polynomial.md)：A1模3整P¹×P²×P⁶纤维含β∞/位置∞全排；42变量完整三次/85次Macaulay有限定义给h(A)=det(CCᵀ)、h(1)≠0，adj及原误差返h²∈I+(κδ²)。只约束A，未称全图有限或空；大矩阵未运行，所有尺度/高PN/mean保。",
   "logLines": [
-    "4250登记完整708行：四低H及全部self费用给整i行FR，真实节点P/Γ³/完整三次差给F普通逆；本a1开图全部F零厚层闭。ΘN/H5/两原PρHρ及kρ²保，余全28/mean/K相容继续。",
-    "14:00本机执行环境再次不可用，已刊4246–4249与全文checkpoint保；本结论由公开runner真实partial clone/pull/原生git push，0数学执行，不重跑已成功或冻结来源。",
-    "仅自身helper分支的发布workflow收为纯文本、移除数学步骤；驱动补首次push前pull/规则检查、90秒网络超时与已刊提交不amend。NFF立即pull--rebase循环，每次read号写H。"
+    "4251登记完整629行：全射影β、全部二次位置因子和五conic平坦闭包在A1模3全空；有限β/β∞两类边界、全局尾行左逆与3200正清全部手写复核。",
+    "42个Segre变量的完整三次源/85次Macaulay只作有限定义，h=det(CCᵀ)由QQ Gram保证h(1)≠0；adj普通乘子与实际BN非零向量返回h=I+δ项、h²∈J，全厚保。没有大矩阵执行或新有限支撑空性断言。",
+    "自身纯文本publisher修回原唯一workflow路径，删除误加的重复文件而保留历史；4250曾触发两元数据发布run，无数学步骤。每次actual pull读两README差异/提交号写H，NFF立即pull--rebase循环。",
+    "4250于14:26:25真推efc89da732662c2438589ebffcb60deb8cddcaf8，四次actual pull、两次NFF即时rebase后第三推成功，最后read576036642f96c77d94f8ab805959ea662aff8329；全部数学步骤跳过。私库14:24:27真pull/read54125a9e…，根/QUEUE准确/clean，未写私库main。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-open-four-low-H-and-whole-F-unit.md",
-      "blob": "59f86acebe84cce2c23730f8e1c899ef07c97419",
-      "sha256": "ed9ff2c20bcf62e385062ca2b7931b35e954a1b7faca0cb2b807e94d834c270b"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-complete-projective-first-jet-fiber-and-nonzero-pure-position-polynomial.md",
+      "blob": "99fceef3c7bd561e02c00f35a711f8bc288b77a3",
+      "sha256": "70568854e914280c56d81e67c7720b058c14174034bed5517fbfc2292841cd11"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-readpull-1424-8542.json",
+      "blob": "3fa543668567c1032f0c7f2bd844d558a80e0a49",
+      "sha256": "656056f5121f75a713f15b5b647032b0fc95d874695ef04e57b17608e8e58c30"
     }
   ]
 }
