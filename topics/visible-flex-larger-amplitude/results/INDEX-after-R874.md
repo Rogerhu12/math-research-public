@@ -79,3 +79,5 @@
 - [R1254：固定有限物理oscillator带、真实转角和跨全部接段signed normal product](R1254-a-finite-physical-oscillator-band-with-a-real-turn-bounded-curvature-and-one-signed-normal-product.md)；非圆宏返回和全闭共同g未付。
 
 - [R1255](R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md)：实际自由帽口外四阶世界法向芽与dyadic列精确扫描付两相嵌入后的δE>0；不依exact g，未付全闭嵌入/厚度/宏位移。
+
+- [R1256](R1256-two-material-heights-develop-a-finite-embedded-mixed-curvature-wave-patch.md)：真双高度有限全相位混合曲率嵌入补片与全Cartesian二jet；非闭体，保四边实际出入波。

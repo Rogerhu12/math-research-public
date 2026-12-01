@@ -325,3 +325,9 @@ R760原run 46158942274/1/job141021685138完整原预算自然结束、全题要�
 R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要求失败；仅四份现存终态JSON毛238162B退出当前树。完整生产源、全参数、独立实际输入、原证明/结果/索引及当前/原发布全文身份均保留，新增完整manifest/reader/说明48055B；实际收据在topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-actual-root15-retirement-receipt.json。完整消费者审阅342件共8334293B，scope与输出用途已说明；root已整读hook、三恢复读器/说明并核当前所有目标/保留件metadata。根15不要求数值重演，本次无科学执行/重演，也没有把旧science输出移到控制目录。全部活输入/prepared/未知/真父及R762两gauge保留。实际收益以成功后的全身份收据和树计数为准。
 
 本条公共Actions真实CLI pull于2026-12-01T07:51:03.804014+00:00至62d387d224ccf72e89f4e30a59cfbcc152f5e17d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1256 — Astra-larger-e4e2a2bf-20261126
+
+完整13779B证明：三Darboux系数实式等价实际标量双曲PDE；给全世界显式闭1形式及跨p=0可去表达。实际1/50双脉冲的特征积分全方块收缩、全场正负K与全相位嵌入手证，真材料II变化；没有科学数值执行或预跑。四边单波迹/完整2jet保留，闭帽、临界投影与宏全闭管继续，不把局部补片冒完成。
+
+本条公共Actions真实CLI pull于2026-12-01T08:18:35.448607+00:00至7da38ed1144b7b9428869c496b6d760e2b2674ff后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

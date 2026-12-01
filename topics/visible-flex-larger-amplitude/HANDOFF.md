@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T07:51:03.804014+00:00在公共Actions临时partial sparse clone真实git pull --rebase至62d387d224ccf72e89f4e30a59cfbcc152f5e17d；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T08:18:35.448607+00:00在公共Actions临时partial sparse clone真实git pull --rebase至7da38ed1144b7b9428869c496b6d760e2b2674ff；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -16,9 +16,9 @@ root于2026-12-01T07:51:03.804014+00:00在公共Actions临时partial sparse clon
 
 ## 当前研究
 
-- Run156原source c8679fd6782edf31091678283fa924faa130f31a，run46519269848/job142203280356原12stage/256步自然exit0；冻g8909573a后九阶段零接受、末doubled196800误差.08233166046527529，未达标。完整artifact15444643626已上传；host job后来03:45:56 cancelled，科学/upload已success，行政末步未完、取消原因未直接见原log。原源参/报告/字/网格保留，详新上传观察及原完整失败说明。
-- Run155/154完整prepared未启仍保控制eb05d393ff85a5918b2912d407b0a681913d0b07/69267023a345d1920fcf9ad66a7f73d89ab887fc，不补造PID/g/结果。未来156行政元数据优化仅全源备稿，须真实完整parent与独立行政身份后续，活source不动。
-- **R1217–29及pub177–81完整导航。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/05719f1fb0f638125a78215e9e47b4b8477d56c2/topics/visible-flex-larger-amplitude/HANDOFF.md)（9684B；Git07486c40127fed46a065f4e279b0ba389467b0ec）逐字保全部原结论范围、真实pull及R774/R764/R766已消费净数；各科学原件、recipe/receipt和保护件原位。旧结果不重做，已退容量不重计。
+- **Run156/155/154完整历史。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/1eff0d715c7101bd2821a64eab9f6ba4213a654f/topics/visible-flex-larger-amplitude/HANDOFF.md)（9464B；Gitb4191783e569bbc2ff1da220b89806bdffb525fa）逐字保156原完成预算/失败、后来host取消的准确未知范围及155/154全部prepared身份。所有原源参/字/网格/父仍保护；156未达标，不重做已登记结果或编造失败原因。
+
+- **R1217–41与pub177–81完整导航。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/1eff0d715c7101bd2821a64eab9f6ba4213a654f/topics/visible-flex-larger-amplitude/HANDOFF.md)（9464B；Gitb4191783e569bbc2ff1da220b89806bdffb525fa）逐字保各原结果的已付/未付范围、原runner历史及R774/R764/R766已消费净数。全部原证明、源参、recipe/receipt与保护件在原位；非平宏腰、无穷函数返回、小幅闭焊不冒全题完成。
 
 
 
@@ -28,7 +28,7 @@ root于2026-12-01T07:51:03.804014+00:00在公共Actions临时partial sparse clon
 
 148–156的全部既有marker、实际pull与范围逐字保存在[本次更新前完整HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/bf1a3a39f2ca0cf4e8fa8404b0bcc838c4303202/topics/visible-flex-larger-amplitude/HANDOFF.md)（9626B；Git33a4529a57922535e74f164c05d99663b41f5659），各原note/未知原件仍原位保护。这里只缩导航，不退科学数据。
 
-- **R1230–41完整既有结论。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/cd7cc025bdf36d306f84b799a4370b7cd38abb8e/topics/visible-flex-larger-amplitude/HANDOFF.md)（9520B；Git9cc33d319818cccee8d2cf55e93e5f96d59f4e1e）及各原证明逐字保留。小幅闭焊、有限谱障碍、非平宏腰、全函数返回的限定范围均不重做；R1239/40两帽共同g与R1241之外无限谱输入继续。Run156原预算已完未达标，Run157原十二分支按全预算继续。
+
 
 - **R1242–49完整既有输入。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/d7a7505f170af73623b73f18f221bae5de3cb8e4/topics/visible-flex-larger-amplitude/HANDOFF.md)（9481B；Git635ad499cabcba6901b123cf5a2c1d5876dde24b）逐字保真非圆口负K带、宏spindle厚闭比较、正帽全bank及simple零跨越的准确已付/未付范围；各原证明/源参仍在，任意远bank、共同g补面和全闭tube不由短肩结果替代。
 
@@ -83,3 +83,5 @@ root于2026-12-01T07:51:03.804014+00:00在公共Actions临时partial sparse clon
 - **R1255及159独立后处理。** 真世界portal四阶法向芽的完整有限字判据已证明；三件完整后处理已发布，逐一核264列/23496系数、40/160/640位芽区间及32256整面盒×98支持方向。等待真实完整F3父，尚未执行。条件为两相嵌入；有限字非零不冒极限正间隔，整体共同g/全reach/宏幅/floor仍须付。见[合同](computations/run159-portal-shape-posterior-certificate.md)。
 
 - **根15完整旧报告退件。** R758/R760/R762各四份已结束可再生报告按真实普通CLI逐组退；完整源参、原结论/索引、独立输入及whole历史恢复链保留，R762两gauge不动。实际净值扣全新recipe/receipt及导航，旧收益不重计。见[本批完整责任](notes/2026-12-01-r762-completed-reproducible-output-retirement.md)。
+
+- **R1256。** 真双高度全三坐标闭1形式，固定1/50双脉冲与全方块收缩<.022给每相t∈[π/4,3π/4]嵌入、共同整Gram、正负K、全世界2jet和位置/frame零period；真标号II变化。四边保实际非刚单波迹；尚非闭体，帽/临界投影回接、全tube和宏δmat继续。
