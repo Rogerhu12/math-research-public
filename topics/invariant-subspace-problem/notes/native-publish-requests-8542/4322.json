@@ -1,0 +1,30 @@
+{
+  "number": 4322,
+  "message": "ISP prove whole strict graph ordinary polar unit and exact hyperbolic recovery of all eleven H coefficients",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4322strict全图j已普通付逆，真实四维Gram双曲平面使11H等价n+五真平移比较+五尾；不在自由载体提前反j。4321 D(p)四参数24/72、全28+尺度保。4319全p0/4310双N唯一在跑、4320整q0待触发；一般311 p0原33接口未完续，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4321严格sum2",
+      "**4322严格sum2整个原图j普通可逆，全部十一H有真实五平移恢复；D(p)四参数余相容仍开。** [全Gram来源与双曲分解](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-translation-polar-unit-hyperbolic-splitting-and-all-eleven-H.md)逐叶重建仅用n=j=Li=0的纯Gram/mean/两节点链与原S15身份，得到1=E+un n+uj j+uL Li；全原H1给pLi∈I+(j)，用全p0已付1=E0+pA+jB反推Li∈I+(j)，故全图j逆，无需先排空p0。真实(1,U)双曲直和与Ei/Eb正交余项给H=jAD+Q+χkhat²，D(0)=1；有限几何截逆使十一行精确等价n、五个a−a*系数及五高尾。先正向全原理想加j支撑，反向恢复全部H后撤，不冒充自由载体真逆。[4321真p24/72](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-invertible-rest-four-parameters-five-jets-global-24-72.md)保四参数、9P/四mean/四RNC及独立pz+2k3³χ尺度，RNC原恢复z不反k3；不丢同点平移比较/原28与nil。"
+    ]
+  ],
+  "indexEntry": "- **4322. 已证明：整个严格四点原图的j普通逆、Gram双曲直和与十一H精确恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-translation-polar-unit-hyperbolic-splitting-and-all-eleven-H.md)经实际H1与逐叶纯Gram父衔接，跨所有p零/非零/幂零；低五H恢复五平移，高五尾同点保，全部原源普通双向。",
+  "logLines": [
+    "4322新d41455e4…/11077B/112/SHAea890f29…全文核完，0执行。纯Gram三polar与4256–68源链的准确条件只有n=j=Li=0，表逐叶保所有四self/四mean/两真节点及十支持；H3给a1=0并未被下游纯Gram用到。",
+    "全原H1−2b1H0=a1j+j1Li+f1Lb，原P1左逆给f1=0、βj1=p，故pLi∈I+(j)。将既成全p0式1=E0+pA+jB乘Li，先得Li∈I+(j)，再代纯Gram普通1与n=H0，全图1=EI+jV。旧自由S15只同态评价，未运行或借小图方向源。",
+    "真实N1=NU=0、C(1,U)=j，Ei=e_i−(Li/j)1−(Ji/j)U与Eb给全底正交直和；余二次形不要求非退化。H=jAD+Q+χkhat²与原式差精确b²n。D0=1的五次几何逆给五a−a*比较、五原高尾连n共十一，正反全部乘子保。",
+    "即使p/k3幂零均适用；a1=−pLi/(βj)准确。j支撑只能从全原系统正向添加，恢复高H后按普通来源撤除，不能在仅低H自由载体先反。D(p)24/72与全28加尺度继续，原两primitive/同点查询/Γ与原leading定义不省；ISP未解。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-translation-polar-unit-hyperbolic-splitting-and-all-eleven-H.md",
+      "blob": "d41455e4a21543ffc614d6696f1d09ddae162c46",
+      "sha256": "ea890f294ac50ee1f0eb20a63b85ef9be553dd0f8c12ff81f4d92eb833590394"
+    }
+  ]
+}
