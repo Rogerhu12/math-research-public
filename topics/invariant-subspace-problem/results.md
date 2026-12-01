@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整交差平方零且simple交边零面的真E2/N2、非零h覆盖与有限归一核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-original-E2-N2-necessary-h-cover-and-finite-normalized-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-original-E2-N2-necessary-h-cover-and-finite-normalized-core.md)。完整原T1/actual M及qU/qY/RM/e0/n0费用；固定9列adj给Rell≠0/度≤105，G系数理想1与有限Artin幂零纠正给纯hZ≤315、U/Θ归一核心≤1260。先有限后旧支持局部化，不倒未知头、不丢重数；m/κ/germ/高PN仍保且未闭。附4233唯一S81实际超时回执，目标与第二端全尾冻，无成员结论。
+
 - **整个p0两实际A位置平面的全二十子式与固定S81 FIRST完整输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-two-whole-position-planes-all-twenty-minors-fixed-S81-first-input-and-ordinary-return.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-two-whole-position-planes-all-twenty-minors-fixed-S81-first-input-and-ordinary-return.md)。882行源/89行exactJSON/612行定义；全20先形成、常数正规化、全源QQ[s,pi]基与两套81精确边/十个原cofactor DAG。S81条件界保所有g重数/Artin厚度，原adj/三旧支持/双A CRT全返规则预写。登记时0数学执行、无成员结论；共120s/1GiB，旧尾不播。
 
 - **全四真实Hankel普通单位与全primitive最后查询恢复** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md)。4231唯一实际0.615125483s/0、72checks，全四有限/∞源与两图普通1/真实DEN完整返。全Sym与八头普通1付全X/xi/幅度，整个共同头零及厚层闭；29/435正幂胶合保∞/nil。原33/高PN/mean/曲线继续，未称整分支空；源码与[小回执](notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json)准确保留，不重播。

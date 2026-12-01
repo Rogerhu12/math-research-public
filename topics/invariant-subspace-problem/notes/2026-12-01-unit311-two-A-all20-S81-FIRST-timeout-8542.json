@@ -1,0 +1,216 @@
+{
+  "kind": "registered-unique-FIRST-partial-return-and-frozen-tail",
+  "session": "Astra-ISP-8542378f-20261127",
+  "number": 4233,
+  "repository": "Rogerhu12/math-research-public",
+  "runId": 46630031386,
+  "jobId": 142581807459,
+  "runAttempt": 1,
+  "helperCommit": "56f5f0e97cb7f97edffbc23afcaebedf558a1e2c",
+  "publication": {
+    "status": "pushed",
+    "commit": "8af7a8eb389dc0d3c5ed18c00a2675f08f1f48ee",
+    "utc": "2026-12-01T10:47:20.046507+00:00",
+    "attempts": 2,
+    "number": 4233,
+    "lastRulesReadCommit": "c99392aa3909559f5af02667f96e7c9ff6cf35d3",
+    "files": 11,
+    "Hbytes": 9876,
+    "Obytes": 29763
+  },
+  "publicationPulls": [
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "710e3bd7956d307b6ad185e860234bb1e629d642",
+      "after": "710e3bd7956d307b6ad185e860234bb1e629d642",
+      "afterLocalHead": "710e3bd7956d307b6ad185e860234bb1e629d642",
+      "utc": "2026-12-01T10:47:13.890526+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46630031386",
+      "actionsRunAttempt": "1",
+      "publisherPin": "56f5f0e97cb7f97edffbc23afcaebedf558a1e2c"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "c2c3dfaf7fc6dd8a658a986a04669c763aeff03b",
+      "after": "c99392aa3909559f5af02667f96e7c9ff6cf35d3",
+      "afterLocalHead": "be63195b7c08fef42bb8e591584e9deb208b30a5",
+      "utc": "2026-12-01T10:47:17.475044+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46630031386",
+      "actionsRunAttempt": "1",
+      "publisherPin": "56f5f0e97cb7f97edffbc23afcaebedf558a1e2c"
+    }
+  ],
+  "mathematicalPrePull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "9ea4c4368d5e27a915682c55cf5d7a1d47237cc6",
+    "utc": "2026-12-01T10:47:26.620928+00:00",
+    "rules": {
+      "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261201-unit311-two-A-all-ten-position-S81-FIRST",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "8af7a8eb389dc0d3c5ed18c00a2675f08f1f48ee",
+    "sourceSha256": "df81c912e6ce43e7bf8e2d1d74482e5fa1f7c1ac1f8c436e4f18f3b1d5ae9361",
+    "sourceBytes": 34284,
+    "inputSha256": "47d78e029e1b6bc64fbb86cf65cf8c6d45b10271a05cfaa3c410185481ab2080",
+    "inputBytes": 2895,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "fixedParameterTransport": "hash-verified bytes passed directly to stdin",
+    "precedingInputFailureSeconds": 0,
+    "effectiveChildTimeoutSeconds": 135,
+    "cumulativeChildWallLimitSeconds": null,
+    "initializedMathematicalAttempt": 1,
+    "startUTC": "2026-12-01T10:47:26.787289+00:00",
+    "endUTC": "2026-12-01T10:49:26.855887+00:00",
+    "elapsedSeconds": 120.06845292000001,
+    "returncode": -14,
+    "externalTimeout": false,
+    "peakRSSKiB": 493276,
+    "stdoutBytes": 885,
+    "stdoutSha256": "e8e59eff685c38d50c908c72ea30a4e227e584dcddc5d51c5fa5221c0f28b6dd",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true,
+    "combinedChildElapsedSeconds": 120.06845292000001,
+    "processAttempt": 1,
+    "precedingInputFailureRun": null
+  },
+  "temporaryFiles": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1440,
+      "sha256": "a2317fa7a2e8fb49135a64bcfd842a07eba7a252f9d0d1336f85ca5ee67e1525"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 885,
+      "sha256": "e8e59eff685c38d50c908c72ea30a4e227e584dcddc5d51c5fa5221c0f28b6dd"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "returnedMathematicalRecords": [
+    {
+      "chart": "A_plus_2",
+      "checks": 418,
+      "original_source_degrees": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "phase": "WHOLE_CHART_FORMED",
+      "seconds": 0.1316060979999918,
+      "whole_minor_count": 10
+    },
+    {
+      "chart": "A_minus_6",
+      "checks": 722,
+      "original_source_degrees": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "phase": "WHOLE_CHART_FORMED",
+      "seconds": 0.2489316239999937,
+      "whole_minor_count": 10
+    },
+    {
+      "chart_count": 2,
+      "checks": 722,
+      "formation": {
+        "bytes": 95389,
+        "path": "/tmp/r150-unit311-triple-A-all-ten-S81/formation.json",
+        "sha256": "d9870434189971e2b9560f7168bff42ed58d8819835d3cdd86e808c760fcc36e"
+      },
+      "original_source_count": 20,
+      "phase": "ALL_TWENTY_ORIGINAL_POSITION_SOURCES",
+      "seconds": 0.25560727099998815
+    },
+    {
+      "basis_count": 10,
+      "chart": "A_plus_2",
+      "checks": 951,
+      "initial_source_count": 10,
+      "pair_count": 45,
+      "phase": "WHOLE_CHART_GROEBNER_RETURNED",
+      "reduction_steps": 2172,
+      "seconds": 1.6551343160000016
+    }
+  ],
+  "sourceDefinition": {
+    "sourceBlob": "3b8f4d6c1bed7e4a12521d1d5fb68a240c790f8f",
+    "inputBlob": "2f01e446087a74f81fd65601a940c462b1f66258",
+    "definitionBlob": "817732f2c163e2829fd746aef51fd08485671432"
+  },
+  "scope": {
+    "allTwentyOriginalMinorsFormed": true,
+    "APlusWholeGroebnerReturned": true,
+    "AMinusWholeGroebnerReturned": false,
+    "anyFixedS81MembershipResultReturned": false,
+    "anyNonmembershipResultReturned": false,
+    "anyComplete81EdgeOriginalCofactorCertificateReturned": false,
+    "anyCompleteOriginalChartUnitReturned": false,
+    "wholePzeroClosed": false
+  },
+  "frozenUnreturned": [
+    "A_plus_2 fixed S81 target result, complete 81 exact multiplication/telescope/original-ten-coordinate DAG certificate and original return",
+    "A_minus_6 complete Groebner stage, fixed S81 target and full original cofactor certificate",
+    "combined two-chart final certificate, final serialization/hash, old-support inverse return and two-A CRT original unit"
+  ],
+  "replayPolicy": "No replay, resumed target, changed algorithm, expanded budget, or subdivided repeat of this same input; continue genuinely different original input or pure deductions only.",
+  "rawCoefficientArtifactsPersisted": false,
+  "sourceOfRecords": "Actual Actions job metadata and four returned JSON records; no mathematical process executed to prepare this receipt.",
+  "controlFlowBoundary": {
+    "reviewedSourceBlob": "3b8f4d6c1bed7e4a12521d1d5fb68a240c790f8f",
+    "sourceLines": 882,
+    "allTwentyFormationBeforeAnySolver": true,
+    "APlusWholeGroebnerStatusFlushed": true,
+    "unreturnedInterval": "After A_plus_2 whole Groebner status and before its complete ordinary-return status; target-81 loop and cofactor projection have no intermediate status, so the precise interrupted operation and number of completed edges are unknown.",
+    "AMinusSolverNotEnteredBecauseAPlusOrdinaryStatusWasNotReturned": true,
+    "APlusGroebnerOnlyReturnedStatisticsNotPersistedFullCertificate": true,
+    "onlyReturnedMathematicalArtifactHash": "formation.json",
+    "noInferenceFromSilentTarget": true
+  }
+}
