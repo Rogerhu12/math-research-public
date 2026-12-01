@@ -14,7 +14,7 @@
 
 根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，17:43:35重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:59:32全账户逐run补全全部jobs页后已知57未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，17:56:49重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。17:58:35全账户逐run补全全部jobs页后已知44未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-signed-length-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-short-circle-same-residual-flats-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-specified-split-signed-length](results/R1082-complex-conjugation-measures-the-length-of-the-original-faithful-short-circle-group.md)：真实双旗符号＋anti-selfdual z：w奇s_+≤w+1，w偶s_+≤w+2；原短圆w≤1即原E/Q whole Sha[p∞]=0。负Z的有限块在w偶时为奇长≤w−s_++3；无穷浅圆未证。 正文4d2197a37ff45208e68c94d0d99e60ec1f5852ac；执行端不可用期间依根8/17以Contents小文本发表。
+[original-fixed-short-circle-same-residual-flats](results/R1082-the-same-residual-kummer-class-on-arbitrarily-large-affine-families-through-a-specified-short-split-circle.md)：固定short L₀与w₀保原点：全Θ逐π首向量经diagonal Kummer落固定维原usual Sel，CW给任大过L₀ flat且同深同完整残类；每faithful whole Sha p灭，原E/J usual上rescor=p。新轴尚未降w₀。 正文49762662a8831a426c8e46f22798220f4f44e97f；执行端不可用期间依根8/17以Contents小文本发表。
