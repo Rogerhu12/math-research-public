@@ -1,0 +1,17 @@
+{
+  "run_id": "46760602972",
+  "job": "held-trace",
+  "source_sha": "712fe2dc6e670efa5dd9e789fabb058b0b4130a9",
+  "hashes": {
+    "C1-E96-peak.json": "565221253b5336bad349c6b0060da54c25de36aa095a6f6082ca82e8a634ecf1",
+    "solve-C1-E96.json": "dd0917201681ec162cfc620fba8f96b1f173023ffb16e014ef2d45f5fd21094d",
+    "solve-C1-E48.json": "1c6aefe6451ac7f70dca489ac0abd0c338d87d9838028a0179a80c430f211a62",
+    "C1-E48-peak.json": "d6e1322d20f58a7a248f2f864cefe4d3eaaf2a74f755a710d77323cacf593842",
+    "C1-E96.npz": "60b14fbfcc4035a2e383f5d1a6af94a5ece4a7c876ab05f90407474b5f192e5b",
+    "C1-E48.npz": "2ed6a862611face773f88c8d3c9a7730c96bc9e8e864b3f0dc744f7d2fb5bb69",
+    "controlled-C2-source.json": "7749ba22fe9862e7be50e5cede56a4cb0d59109656e99116d7b0e99840770742",
+    "C1-controlled-comparison.json": "2c714ae415b8d53ab82ddf06da0843dd66fb24fdd299a3f3917a9ea01e815729",
+    "C1-E24.npz": "7832951ff151db808726f2b508e49a25ff2389b03fc8b86907611ec248c4ef19"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}

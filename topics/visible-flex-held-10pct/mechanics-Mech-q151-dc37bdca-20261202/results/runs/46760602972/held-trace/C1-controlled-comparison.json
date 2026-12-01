@@ -1,0 +1,417 @@
+{
+  "size": "D150",
+  "phaseDeg": 90,
+  "source": {
+    "size": "D150",
+    "run": 46743470377,
+    "artifact": 15544035672,
+    "sha256": "2d2c072df4b193e79564c964f0e9110fc2b7cf92591978da831b67149f50eaff",
+    "state": "D150-normalized-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+    "state_sha256": "45dab548430e530e3a378690c37717b021a3c09cf312cfe74b852021f32fcc3a",
+    "path": "D150-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json",
+    "peak": "D150-K96-G4.json",
+    "scope": "The verified stationary 90-degree D150 state meets its K80/96 energy and face criteria. Open the one-sided clamp curvature through 12 and 24 local elements in the D150 material model."
+  },
+  "C2Global": {
+    "G4UNmm": 155.1281631349081,
+    "surfaceMin": -0.012629200405014737,
+    "surfaceMax": 0.012779785317907424,
+    "surfaceVonMisesMPa": 22.632452350809743,
+    "collarMin": -0.0027578349500110154,
+    "collarMax": 0.003438982261112006,
+    "collarVonMisesMPa": 4.5871338038120575,
+    "amplitudeReactionN": 20.680489252526588
+  },
+  "unchangedFixedPatchRadiusD": 0.1,
+  "exactC2EdgeMoment": "The C2 trial displacement has zero second derivative on the clamp edge.",
+  "levels": [
+    {
+      "elements": 12,
+      "activeLocalM": 8,
+      "metrics": {
+        "G4UNmm": 155.10991962558282,
+        "surfaceMin": -0.012629801242645027,
+        "surfaceMax": 0.012777120298746301,
+        "surfaceVonMisesMPa": 22.633022902747374,
+        "collarMin": -0.002983970023537486,
+        "collarMax": 0.0031782853941376265,
+        "collarVonMisesMPa": 4.2412812986917725,
+        "amplitudeReactionN": 20.675184010849204
+      },
+      "relativeToC2": {
+        "G4UNmm": 0.000117616651271082,
+        "surfaceMin": 4.757300758312302e-05,
+        "surfaceMax": 0.00020857744928522647,
+        "surfaceVonMisesMPa": 2.52088260628269e-05,
+        "collarMin": 0.07578329264125391,
+        "collarMax": 0.08202437309602117,
+        "collarVonMisesMPa": 0.0815443449192968,
+        "amplitudeReactionN": 0.0002565994902197667
+      },
+      "adjacentRelativeToFiner": null,
+      "projectedGradientInf": 1.6705287633632573e-09,
+      "sineMm": -1.3698472159727423e-14,
+      "cosineMm": 7.4225378624482765,
+      "minAreaRatio": 0.9983161197837882,
+      "nativeVsG4Relative": 0.00011627224802055674,
+      "oneSidedClampTraces": {
+        "1/exterior/free": {
+          "strainMin": -0.002646954575642309,
+          "strainMax": 0.002983970049431855,
+          "vmMaxMPa": 3.9639427679772896
+        },
+        "1/interior/free": {
+          "strainMin": -0.002983969907698968,
+          "strainMax": 0.002646954507281283,
+          "vmMaxMPa": 3.963942579697567
+        },
+        "1/exterior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "1/interior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "-1/exterior/free": {
+          "strainMin": -0.002646954575642309,
+          "strainMax": 0.002983970049431855,
+          "vmMaxMPa": 3.9639427679772896
+        },
+        "-1/interior/free": {
+          "strainMin": -0.002983969907698968,
+          "strainMax": 0.002646954507281283,
+          "vmMaxMPa": 3.963942579697567
+        },
+        "-1/exterior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "-1/interior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        }
+      },
+      "globalHotspot": {
+        "MPa": 22.633022902747374,
+        "face": "exterior",
+        "side": 1,
+        "materialQ": 0.031738242052694925,
+        "geodesicPoleD": 0.7314896180323811,
+        "uDeg": 0.0
+      },
+      "clampTrace": {
+        "freeMin": -0.002983969907698968,
+        "freeMax": 0.002983970049431855,
+        "freeVm": 3.9639427679772896,
+        "fixedVm": 0.0
+      }
+    },
+    {
+      "elements": 24,
+      "activeLocalM": 10,
+      "metrics": {
+        "G4UNmm": 155.10765056482418,
+        "surfaceMin": -0.012626314801907249,
+        "surfaceMax": 0.012777833833323442,
+        "surfaceVonMisesMPa": 22.628936506660086,
+        "collarMin": -0.0030637573054021474,
+        "collarMax": 0.0031972662385679005,
+        "collarVonMisesMPa": 4.261902083487649,
+        "amplitudeReactionN": 20.674739214789145
+      },
+      "relativeToC2": {
+        "G4UNmm": 0.0001322473134576327,
+        "surfaceMin": 0.00022853882171960127,
+        "surfaceMax": 0.00015272421049122235,
+        "surfaceVonMisesMPa": 0.00015536939390069107,
+        "collarMin": 0.0998520198880364,
+        "collarMax": 0.07560084287893813,
+        "collarVonMisesMPa": 0.07631140133052076,
+        "amplitudeReactionN": 0.0002781189971832527
+      },
+      "adjacentRelativeToFiner": {
+        "G4UNmm": 1.4628941579430498e-05,
+        "surfaceMin": 0.00027612496539779706,
+        "surfaceMax": 5.58415914972856e-05,
+        "surfaceVonMisesMPa": 0.0001805827722432134,
+        "collarMin": 0.02604229836481403,
+        "collarMax": 0.005936585512120438,
+        "collarVonMisesMPa": 0.004838399473270331,
+        "amplitudeReactionN": 2.1513986485521246e-05
+      },
+      "projectedGradientInf": 4.167341393993917e-06,
+      "sineMm": 4.703401460182909e-15,
+      "cosineMm": 7.42253786244756,
+      "minAreaRatio": 0.9983173875299556,
+      "nativeVsG4Relative": 0.00011548758827891786,
+      "oneSidedClampTraces": {
+        "1/exterior/free": {
+          "strainMin": -0.00266749862817307,
+          "strainMax": 0.0030637573309355037,
+          "vmMaxMPa": 4.069933180834541
+        },
+        "1/interior/free": {
+          "strainMin": -0.003063757139245578,
+          "strainMax": 0.002667498534849767,
+          "vmMaxMPa": 4.069932926191271
+        },
+        "1/exterior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "1/interior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "-1/exterior/free": {
+          "strainMin": -0.00266749862817307,
+          "strainMax": 0.0030637573309355037,
+          "vmMaxMPa": 4.069933180834541
+        },
+        "-1/interior/free": {
+          "strainMin": -0.003063757139245578,
+          "strainMax": 0.002667498534849767,
+          "vmMaxMPa": 4.069932926191271
+        },
+        "-1/exterior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "-1/interior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        }
+      },
+      "globalHotspot": {
+        "MPa": 22.628936506660086,
+        "face": "exterior",
+        "side": 1,
+        "materialQ": 0.031738242052694925,
+        "geodesicPoleD": 0.7314896180323811,
+        "uDeg": 0.0
+      },
+      "clampTrace": {
+        "freeMin": -0.003063757139245578,
+        "freeMax": 0.0030637573309355037,
+        "freeVm": 4.069933180834541,
+        "fixedVm": 0.0
+      }
+    },
+    {
+      "elements": 48,
+      "activeLocalM": 10,
+      "metrics": {
+        "G4UNmm": 155.0998049091885,
+        "surfaceMin": -0.012602938370676818,
+        "surfaceMax": 0.012762724123851552,
+        "surfaceVonMisesMPa": 22.601425527193182,
+        "collarMin": -0.0027774611925935645,
+        "collarMax": 0.0033579929499765165,
+        "collarVonMisesMPa": 4.472929181872039,
+        "amplitudeReactionN": 20.67339521337555
+      },
+      "relativeToC2": {
+        "G4UNmm": 0.00018283856473074407,
+        "surfaceMin": 0.002083802488396079,
+        "surfaceMax": 0.0013367987813814645,
+        "surfaceVonMisesMPa": 0.0013727817114557754,
+        "collarMin": 0.007066252675243443,
+        "collarMax": 0.02411836842482227,
+        "collarVonMisesMPa": 0.025532401094761112,
+        "amplitudeReactionN": 0.00034314823848811
+      },
+      "adjacentRelativeToFiner": {
+        "G4UNmm": 5.058456160073724e-05,
+        "surfaceMin": 0.0018548397637823842,
+        "surfaceMax": 0.0011838937616501885,
+        "surfaceVonMisesMPa": 0.0012172231983245186,
+        "collarMin": 0.1030783485191534,
+        "collarMax": 0.047863921635017126,
+        "collarVonMisesMPa": 0.04717872557420407,
+        "amplitudeReactionN": 6.501116046610277e-05
+      },
+      "projectedGradientInf": 8.40851364101886e-09,
+      "sineMm": -1.1226375337618985e-12,
+      "cosineMm": 7.422537862448688,
+      "minAreaRatio": 0.9983183153390971,
+      "nativeVsG4Relative": 0.00011436783055756876,
+      "oneSidedClampTraces": {
+        "1/exterior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "1/exterior/free": {
+          "strainMin": -0.0023890525057382807,
+          "strainMax": 0.002777461332283379,
+          "vmMaxMPa": 3.6896140306560725
+        },
+        "1/interior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "1/interior/free": {
+          "strainMin": -0.0027774610812504553,
+          "strainMax": 0.0023890524195267753,
+          "vmMaxMPa": 3.6896136971808287
+        },
+        "-1/exterior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "-1/exterior/free": {
+          "strainMin": -0.0023890525057382807,
+          "strainMax": 0.002777461332283379,
+          "vmMaxMPa": 3.6896140306560725
+        },
+        "-1/interior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "-1/interior/free": {
+          "strainMin": -0.0027774610812504553,
+          "strainMax": 0.0023890524195267753,
+          "vmMaxMPa": 3.6896136971808287
+        }
+      },
+      "globalHotspot": {
+        "MPa": 22.601425527193182,
+        "face": "exterior",
+        "side": 1,
+        "materialQ": 0.031738242052694925,
+        "geodesicPoleD": 0.7314896180323811,
+        "uDeg": 0.0
+      },
+      "clampTrace": {
+        "freeMin": -0.0027774610812504553,
+        "freeMax": 0.002777461332283379,
+        "freeVm": 3.6896140306560725,
+        "fixedVm": 0.0
+      },
+      "traceAdjacentRelativeToFiner": {
+        "freeMin": 0.10307833291627182,
+        "freeMax": 0.1030783022339173,
+        "freeVm": 0.10307830223391728
+      }
+    },
+    {
+      "elements": 96,
+      "activeLocalM": 10,
+      "metrics": {
+        "G4UNmm": 155.0882933138719,
+        "surfaceMin": -0.01256558152304273,
+        "surfaceMax": 0.012742102556085487,
+        "surfaceVonMisesMPa": 22.557612253345184,
+        "collarMin": -0.00271648625517944,
+        "collarMax": 0.003391966450841894,
+        "collarVonMisesMPa": 4.516252582090532,
+        "amplitudeReactionN": 20.67167507486543
+      },
+      "relativeToC2": {
+        "G4UNmm": 0.0002570782112839168,
+        "surfaceMin": 0.005062947692101882,
+        "surfaceMax": 0.0029573425308793287,
+        "surfaceVonMisesMPa": 0.003317731354898198,
+        "collarMin": 0.015221389304929238,
+        "collarMax": 0.013860930215993881,
+        "collarVonMisesMPa": 0.015694698299782713,
+        "amplitudeReactionN": 0.00042638913533789974
+      },
+      "adjacentRelativeToFiner": {
+        "G4UNmm": 7.422607516412411e-05,
+        "surfaceMin": 0.0029729501627587685,
+        "surfaceMax": 0.0016183803006840983,
+        "surfaceVonMisesMPa": 0.0019422833124326494,
+        "collarMin": 0.022446252874596992,
+        "collarMax": 0.01001587172448158,
+        "collarVonMisesMPa": 0.009592776185790523,
+        "amplitudeReactionN": 8.32123426809783e-05
+      },
+      "projectedGradientInf": 1.6547679655138378e-08,
+      "sineMm": 1.035189006181239e-12,
+      "cosineMm": 7.422537862450003,
+      "minAreaRatio": 0.9983193964182142,
+      "nativeVsG4Relative": 0.00011461631819480253,
+      "oneSidedClampTraces": {
+        "1/exterior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "1/exterior/free": {
+          "strainMin": -0.0023291086214675093,
+          "strainMax": 0.0027164864435732655,
+          "vmMaxMPa": 3.608614233363639
+        },
+        "1/interior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "1/interior/free": {
+          "strainMin": -0.002716486174612688,
+          "strainMax": 0.00232910853311394,
+          "vmMaxMPa": 3.6086138760730773
+        },
+        "-1/exterior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "-1/exterior/free": {
+          "strainMin": -0.0023291086214675093,
+          "strainMax": 0.0027164864435732655,
+          "vmMaxMPa": 3.608614233363639
+        },
+        "-1/interior/fixed": {
+          "strainMin": 0.0,
+          "strainMax": 0.0,
+          "vmMaxMPa": 0.0
+        },
+        "-1/interior/free": {
+          "strainMin": -0.002716486174612688,
+          "strainMax": 0.00232910853311394,
+          "vmMaxMPa": 3.6086138760730773
+        }
+      },
+      "globalHotspot": {
+        "MPa": 22.557612253345184,
+        "face": "exterior",
+        "side": 1,
+        "materialQ": 0.031738242052694925,
+        "geodesicPoleD": 0.7314896180323811,
+        "uDeg": 0.0
+      },
+      "clampTrace": {
+        "freeMin": -0.002716486174612688,
+        "freeMax": 0.0027164864435732655,
+        "freeVm": 3.608614233363639,
+        "fixedVm": 0.0
+      },
+      "traceAdjacentRelativeToFiner": {
+        "freeMin": 0.02244624221084461,
+        "freeMax": 0.02244623338885765,
+        "freeVm": 0.0224462333888576
+      }
+    }
+  ],
+  "E24ExtensionSource": {
+    "run": 46753183206,
+    "artifact": 15547396962,
+    "sha256": "eefe10a94ce58caf8a1570a75abac1cc5da7f7b3bb39c22932384bb1178e5f3b",
+    "state_sha256": "7832951ff151db808726f2b508e49a25ff2389b03fc8b86907611ec248c4ef19"
+  },
+  "edgeTraceAccepted": false
+}

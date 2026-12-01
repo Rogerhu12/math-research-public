@@ -1,0 +1,191 @@
+{
+  "request": {
+    "size": "D150",
+    "run": 46743470377,
+    "artifact": 15544035672,
+    "sha256": "2d2c072df4b193e79564c964f0e9110fc2b7cf92591978da831b67149f50eaff",
+    "state": "D150-normalized-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+    "state_sha256": "45dab548430e530e3a378690c37717b021a3c09cf312cfe74b852021f32fcc3a",
+    "path": "D150-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json",
+    "peak": "D150-K96-G4.json",
+    "scope": "K96 global and local M=10 fixed. Refine E24 to E48, and E96 only if the joint energy, global or collar peak, or one-sided nonzero trace target has not been met.",
+    "edge_source": {
+      "run": 46753183206,
+      "artifact": 15547396962,
+      "sha256": "eefe10a94ce58caf8a1570a75abac1cc5da7f7b3bb39c22932384bb1178e5f3b",
+      "state_sha256": "7832951ff151db808726f2b508e49a25ff2389b03fc8b86907611ec248c4ef19"
+    }
+  },
+  "control": {
+    "U": 155.14606168583973,
+    "Um": 5.378447443628021,
+    "Ub": 149.7676142422117,
+    "gradInf": 162.97787152225024,
+    "phaseDeg": 90.0,
+    "lobeScale": 0.1819071049371196,
+    "equatorR2": 7.4175328953396935,
+    "equatorR2AngleDeg": -89.99999999990187,
+    "maxDispMm": 15.246007681441643,
+    "minAreaRatio": 0.9983168366578379,
+    "faceStrainMin": -0.012425045838869145,
+    "faceStrainMax": 0.012587498366590726,
+    "midStrainMin": -0.0020447768428346973,
+    "midStrainMax": 0.0016238138560673784,
+    "iterations": 1,
+    "converged": true,
+    "message": "Analytic Hessian constrained Newton correction",
+    "whitenedGradInf": 4.577804279315093e-06,
+    "activeGradInf": 153.50168181546127,
+    "newton": {
+      "initialResidual": 0.0002375839977452359,
+      "finalResidual": 4.577804279315093e-06,
+      "hessianActionCenteredRelative": 1.1392941194785138e-08,
+      "materialMetricSpectrum": [
+        1.2225242797366262e-09,
+        179.68366284251687,
+        1.7968366284251685e-09
+      ],
+      "history": [
+        {
+          "outer": 0,
+          "previousResidual": 0.0002375839977452359,
+          "energyNmm": 155.14606168583973,
+          "projectedResidual": 4.577804279315093e-06,
+          "cgIterations": 3,
+          "cgRelative": 0.0001850365285323082,
+          "negativeCurvature": false,
+          "stepScale": 1.0,
+          "accepted": true
+        }
+      ]
+    },
+    "controlRadialCosMm": 7.4225378624481,
+    "controlRadialSinMm": 6.441034222563073e-14,
+    "zeroAmplitudeActive": false,
+    "projectedGradientInf": 4.577804279315093e-06,
+    "amplitudeReactionN": 20.680489252526588,
+    "observableMultiplierN": 1.6686875793652465e-07,
+    "positiveAmplitudeMultiplierN": 0.0,
+    "nominalAnglePartialNmm": 5.780916948062677e-09,
+    "torqueNmmPerRad": -1.9797779915169073e-06,
+    "maxDistanceToNaturalMaterialMm": 15.246007681441643,
+    "branch": "forward",
+    "deg": 90,
+    "residualTargetReached": true,
+    "optimizationPasses": [
+      {
+        "budget": 400,
+        "iterations": 400,
+        "U": 155.14714687351017,
+        "projectedGradientInf": 0.00023758399775613754,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "newton": null
+      },
+      {
+        "budget": "Newton",
+        "iterations": 1,
+        "U": 155.14606168583973,
+        "projectedGradientInf": 4.577804279315093e-06,
+        "message": "Analytic Hessian constrained Newton correction",
+        "newton": {
+          "initialResidual": 0.0002375839977452359,
+          "finalResidual": 4.577804279315093e-06,
+          "hessianActionCenteredRelative": 1.1392941194785138e-08,
+          "materialMetricSpectrum": [
+            1.2225242797366262e-09,
+            179.68366284251687,
+            1.7968366284251685e-09
+          ],
+          "history": [
+            {
+              "outer": 0,
+              "previousResidual": 0.0002375839977452359,
+              "energyNmm": 155.14606168583973,
+              "projectedResidual": 4.577804279315093e-06,
+              "cgIterations": 3,
+              "cgRelative": 0.0001850365285323082,
+              "negativeCurvature": false,
+              "stepScale": 1.0,
+              "accepted": true
+            }
+          ]
+        }
+      }
+    ],
+    "initialCheck": {
+      "physicalU": 155.15467678619038,
+      "independentlyScaledU": 155.15467678619038,
+      "UrelativeError": 0.0,
+      "amplitudeGradientNmm": 153.4719894338968,
+      "amplitudeCenteredFDNmm": 153.47199003485912,
+      "amplitudeDerivativeRelativeError": 3.915778529514781e-09,
+      "admissibleWhitenedGradientL2": 0.12110936831950912
+    }
+  },
+  "peak": {
+    "input": "D150-physical-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+    "widthD": 0.05,
+    "bodyDivisions": 256,
+    "collarDivisions": 96,
+    "azimuths": 256,
+    "reintegrationGaussOrder": 4,
+    "UmembraneNmm": 5.378630778951884,
+    "UbendingNmm": 149.74953235595623,
+    "UNmm": 155.1281631349081,
+    "chartedRadialSamples": 5934,
+    "includedSourceKnots": true,
+    "byPhysicalFace": {
+      "exterior": {
+        "strainMin": -0.012629200405014737,
+        "strainMax": 0.011978374246740246,
+        "vmMaxMPa": 22.632452350809743,
+        "collarStrainMin": -0.0027578349500110154,
+        "collarStrainMax": 0.003438982261112006,
+        "collarVmMaxMPa": 4.5871338038120575
+      },
+      "interior": {
+        "strainMin": -0.010008952048188247,
+        "strainMax": 0.012779785317907424,
+        "vmMaxMPa": 19.98117063300473,
+        "collarStrainMin": -0.0027521197885951474,
+        "collarStrainMax": 0.002534257387102942,
+        "collarVmMaxMPa": 3.665405196510443
+      }
+    },
+    "faceVmMax": {
+      "MPa": 22.632452350809743,
+      "face": "exterior",
+      "side": 1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0
+    },
+    "collarVmMaxMPa": 4.5871338038120575,
+    "collarFaceMin": -0.0027578349500110154,
+    "collarFaceMax": 0.003438982261112006,
+    "faceMin": {
+      "strain": -0.012629200405014737,
+      "face": "exterior",
+      "side": 1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0,
+      "collarFraction": 12.62979236064762
+    },
+    "faceMax": {
+      "strain": 0.012779785317907424,
+      "face": "interior",
+      "side": -1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0,
+      "collarFraction": 12.62979236064762
+    },
+    "midMin": -0.0020455587014907867,
+    "midMax": 0.0016245384350191813,
+    "scale": 0.8268001397201997,
+    "physicalThicknessMm": 0.6,
+    "deg": 90,
+    "normalizedState": "D150-normalized-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz"
+  }
+}
