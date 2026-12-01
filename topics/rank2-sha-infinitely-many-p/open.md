@@ -130,3 +130,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：固定j标全部满方向首项b_c=(c₂⋯c_j)P(c₂,…,c_j)，P为总次数≤w<p−2的真H_n值多项式；p^(j−1)W=ΣB_c中逐项整除p^(j−2)后作Kummer，故至少(p−1)^(j−2)(p−1−w)方向取最小阶。稳定加标时c⁻¹权抽取v1、同时字面消Σc a_c b_c，得到其旧系数z²真lift且新sing非零。若父群有独立同号z²-test，commutator+通常PT即强制某子w下降，允许任意维旧反号群；平衡群是否供给该test仍欠。 [完整证明](results/R1082-the-global-leading-polynomial-and-the-inactive-endpoint-lift.md)。
 
 已证明：在含所有合法新素和低阶满方向、保持Selmer总维数D的真Heegner树取最小w_*。端点z²插值迫每个最小结点同号可lift群仅真实point line；CT给a−1≤b，任一低子反号再给b≤a−1。故a=b+1且socle配对完美，U∩zS=0推出整个usual Sha(A_C)=(O/z)^(D−1)，w_*≥(D−1)/2；所有后续合法低枝稳定如此。两符号可都非零，未据此排原bad。 [完整证明](results/R1082-the-least-excess-and-the-perfect-residual-pairing-on-the-original-norm-kernel.md)。
+
+已证明：四个真实3-isogeny给Sym²F3≅四line置换的sum-zero部分；E1[3]惯性order8排3-new，故原weight4 minus residual eigensymbol恰一维。中央137-cycle的真P_a=Y(137X−aY)映至−χ−411 weight2符号；固定Néron/imaginary period3-unit，Tunnell原公式及手核r8(411)=72,r32(411)=40给period-normalized值4。故L(θψ³χ137,2)≠0且primitive中央符号3-unit，单Hida比较可明确取k=1；原变p权零导数仍欠。 [完整证明](results/R1082-the-first-fixed-gaussian-weight-from-four-actual-three-isogenies-and-tunnells-411-coefficient.md)。
