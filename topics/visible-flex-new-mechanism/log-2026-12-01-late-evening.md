@@ -62,3 +62,10 @@ finite_angle_ultra唯一完整独核四件及AllTimeArea/TerminalArc/cover接口
 <!-- reviewed-publication-key: r940b0-the-actual-homogeneous-spatial-pose-return-on-the-two-clocks -->
 
 根完整核d1463932、run46711604228/job142872299624实际终JSON及官15525327727/348218B/SHA256 05569d26713fe68b6623d0eced49787fcdf5694b88d5b703ab22f4c6f3634968，head628cb656974ccd5f627770b0005028896bffd955，18:51:24结束。新2429134509400ns，原两钟2989991486361ns不并记；actual_selected保η.05061596345711816/κ1.327254345485982/球−1.755795167427054e−13，0物理0材料。第一个新least-squares η仅微降而κ增；第二独立试η140.02337828901008/κ35706982.693191394/球1.0501168725147945，材/sampleD .6382583858353547。严格标sampleD分母，未得全D幅或全reach。
+
+
+## 2026-12-01 — H89双物理端独立两腿的684标实际零接受
+
+<!-- reviewed-publication-key: r940b-the-actual-return-with-two-independent-physical-endpoint-legs -->
+
+根完整核7f49a0af、run46715321483/job142885701048的ACTUAL_WIDE_PROJECTIVE_LEGS 684/1/152/6.673195915797454与RETURNED_FREE_PHYSICAL_LEGS 0/同分/732077759664。head2105152cba39f429918ec9fbd3717a8d7d5f2f1d，18:42:14完；官15525691409/339256B/SHA256 032098acff0f16e5302879c16af647c446d5ed491b7a3c471b476b34e56dfc62。实际恢复共同中球两条物理腿的原宽4、第二捐场、word1保存场；原word0接受不能误写1个新接受。旧七支2745663715883ns由本次stdout确认，旧word836479137100另记。stdout没各trial细项，不凭空补拒因；下一真实求形恢复官summary历史并用真正两端/整D包。
