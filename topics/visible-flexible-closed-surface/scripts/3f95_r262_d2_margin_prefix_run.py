@@ -32,6 +32,14 @@ def prove(source, out):
     if registered and (identity != "9ac327348a5202ed7e4d8b4f9da5cd5fdc16b34e10a05f955d6578b3f2ce2b3e"
                        or meta["parent_coefficient_sha256"] != "0794feadba4ff5329b44aac1698a2b74bee83e206838422fbf2ca7a612591f1e"):
         raise RuntimeError("registered prefix or complete parent differs")
+    if os.environ.get("R262_ALL_INDIVIDUAL_ANCHORS") == "1":
+        if not registered:
+            raise ValueError("individual-anchor comparison requires the registered field")
+        subprocess.run(["node", "--require", str(source / "3f95_r262_d2_trig_preload.cjs"),
+                        str(source / "3f95_r262_marked_normal_pose.cjs"), "--registered-fixture"], check=True)
+        return subprocess.run([sys.executable, "-u",
+                               str(source / "3f95_r262_all_individual_anchor_caps.py"),
+                               str(field), str(out / "individual-anchors.json")]).returncode
     cover = source / "3f95_r262_d2_planar_band_cover.py"
     reports = {}
     for mode, partitions in (
