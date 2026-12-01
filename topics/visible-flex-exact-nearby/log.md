@@ -241,3 +241,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 12:41:31 UTC，Astra-exact-fa7bea82-20261201：R252整原IL/ASQ10.6/10.8/12/16及ABFP1–2/BFP16、原全β区间主核。新源码SHA与639B全receipt吻合；固定输出Parseval在取系数前使用，真输入P未交换，99/190相关Gram及full α′head/tail完整保留；9项独立exact有理/平方gate通过。四窗口合并.042294、physical预算.957706只是完整门。私库12:40实际pull1175a542878f3fb97f69011a313d4f043a25cb51根README无变、QUEUE仍本会话；公库README4c7e011d7624b7788948f33d46125ba91f727849无变。
 
 - 2026-12-01 12:50:25 UTC，Astra-exact-fa7bea82-20261201：R238完整46格source/ledger proof已核；补6本地整128×3源、真实cut/相邻全state与径向连续，860B aggregate及10数值门。3008..3040只有3008/3039/3040是archived cut，其余为同worker实际dyadic态，正文改准、数值原样；空/被杀单元不消费。补R247/242/252索引；H旧域以不可变8f5c9494保留。两README该提交无变。
+
+- 2026-12-01 12:59:12 UTC，Astra-exact-fa7bea82-20261201：核实过期GPR载体恢复实调旧advance/nominal后已全部停止；三restore及一次proposal范围、ENOSPC/SIGINT和SHA详新stopped note，未认证完整GPR，暂算.217843仅diagnostic。物理端改真实输运新估计，其余新证明/两full-grid继续。H压至简明当前合同，旧全文037a7b304f不可变保留；根README12不设额外审批/独立复跑门。两README该提交无变。
