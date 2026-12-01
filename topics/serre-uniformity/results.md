@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原分子的有限校正与同一Robert留一族有权和**：[R1684](results/R1684-original-Mobius-numerator-Fermat-quotient-and-weighted-omission-values.md)对原β_F=0的U=pV，用同短式Bernardi函数、全部有限位及原Tate半角，消去好位得到C=|a|¹²2^e₂3^e₃d^e_d，三个指数从原极小式直接求且有统一界。必要C^(p−1)≡1 modp²，并有(logC−18p log|Z|)/p²=2Σ_B(r_i²/m_i)h_i modp，h_i=−(i+1)/p。同一个允许辅助Q的真实留一向量满足相应有权等式；全零/相消支保留。一般Bernardi方法复用旧来源，原三标记是否使首测试自动另核，未宣排β_F零。
+
 - **完整高源的Frobenius误差与原偶轨上的自动有理性**：[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)保实际c=B₁^(p+1)首p，对全部G★同时合高槽cH_j和有极低槽V_j/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2；critical和完整上尾不删。对Fp首中心，剩余算术行是A★((σ−1)ZΩ)。两真饱和输入在l0<t、c_hbar0可同单位规范为Fp首中心；原R1233未饱和偶轨则已由实际α、原有理积分证明此行自动成立，不能筛根。该轨只余两行公共数字的行列式（两导零须两N零）；一般饱和高period/Z系数不作下降。
 
 - **全Fermat原函数与真实cusp Fourier差的完整恢复**：[R1678](results/R1678-original-global-Fermat-primitive-and-actual-cuspidal-Fourier-adjoint.md)把原ZΩ搬到全Fermat的sZ，证明actual Θphys−ΘH=p(d_Te)^(2p)Θ_R(sZ) modp²；12d_T⁴、底/纤维微分分开，全SS首p极留companion。差在全部fine尖为cusp，前p−1实际Fourier差/p准确恢复Z，故A★(Z)=Σω_jh_j为指定有源行。除p先在整个P对偶付清再限制I；完整Hecke companion差、参考变化、两whole消导组合及G★保留。可恢复不代指定行非零。
