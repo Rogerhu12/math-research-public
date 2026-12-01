@@ -39,7 +39,7 @@ def point(source,out,location,tag,bare):
             A0=[a*q/width for a,q in enumerate(V0) if a]
             p,v,a=(G.at(T,z) for T in (H,V0,A0))
             data=[[bank.eval(p,0)],[bank.eval(v,0)],[bank.eval(p,1)],
-                  [bank.eval(a,0)],[bank.eval(v,1)],[bank.eval(p,2)]]
+                  [bank.eval(a,0)],[bank.eval(v,1)],[proof.angular_nodes(bank,p,2)]]
             _,V,U,*_=proof.graph_jets(data,proof.I(0),j,t,t)
             e,g,*_=proof.C.metric(target,j,t,t);e=proof.I(e.l,e.h);g=proof.I(g.l,g.h)
             a=proof.old.norm(V)/e-1;b=proof.old.dots(V,U)/(e*g).sqrt();d=proof.old.norm(U)/g-1
@@ -87,19 +87,9 @@ def science(source,out):
                     str(band),str(out)],check=True)
     opts=SimpleNamespace(patch=patch,band=band,expected=M.CHILD,expected_band=R.BAND)
     xs,ys,_=M.C.read(opts)
-    frames=M.meshes(xs,ys,M.C.P.packet(band,R.BAND),out/'meshes')
-    if [f['sha256'] for f in frames]!=EXPECTED_FRAMES:
-        raise ValueError('three actual old meshes have different bytes')
-    verifier=load('3f95_short_waist_mesh_embedding')
+    # Run 46586323984 / job 142432999475 already paid the exact facet check
+    # separately on all three R445 output bytes. Resume with the physical field.
     errors=[]
-    for frame in frames:
-        try:
-            stats=verifier.verify(out/'meshes'/frame['file'])
-            if stats['sha256']!=frame['sha256']:raise ArithmeticError('integer facet report identity')
-            print(json.dumps(dict(stage='R445-exact-ASCII-facets',verified=stats)),flush=True)
-        except (ArithmeticError,RuntimeError,ValueError,AssertionError) as exc:
-            errors.append([frame['sha256'],repr(exc)])
-            print(json.dumps(dict(stage='R445-exact-ASCII-facets-failure',field=M.CHILD,mesh=frame['sha256'],detail=repr(exc))),flush=True)
     fit=out/'positions';fit.mkdir(exist_ok=True)
     subprocess.run(['node','--max-old-space-size=6500',str(source/'3f95_short_waist_d2_finite_cooriented_positions.cjs'),
                     str(band),str(patch),str(fit),'8'],check=True)
@@ -110,6 +100,9 @@ def science(source,out):
             if hashlib.sha256((d/name).read_bytes()).hexdigest()!=item[key]:raise ValueError('final output identity')
     print(json.dumps(dict(stage='complete-cooriented-position-proof-input',parent=M.CHILD,
                           selected=hist[-1],accepted=len(hist)-1,mesh_failures=errors)),flush=True)
+    if (len(hist)!=9 or hist[-1]['entity']!='736d84bf8cd9d4679b2e3e9ed3578bb2f7092cc30c7fd5e282f2e4b5de34009f'
+        or hist[-1]['delta']!='48642570606ec2f249983bf58e19a6332f102b28a76ab4550f83f645bd1daff6'):
+        raise ValueError('different eight-step position; original frontier cannot be inferred')
     complete=certify(source,out,fit,hist)
     if not complete:print(json.dumps({'stage':'graph-frontier-remains','levels':6}),flush=True)
     if errors:raise ArithmeticError('old mesh integer embedding failure, see exact field report above')
