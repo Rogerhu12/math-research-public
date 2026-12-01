@@ -43,7 +43,7 @@ function speed(a,j,x,h,early,n,P){
  }
  return root(E);
 }
-function integrate(a,j,left,right,early,P,S,n=4){
+function integratedCoefficients(a,j,left,right,early,P,S,n=4){
  const {rational:F,add,sub,mul,div,max,mag,z,one}=a,h=sub(right,left),cell=[left[0],right[1]];
  let at,all;
  if(j===5){
@@ -53,33 +53,59 @@ function integrate(a,j,left,right,early,P,S,n=4){
    at=a.derivatives(J,P,S,h,n-1)[0];all=a.derivatives(W,ph,mul(W.F[0],bh),h,n)[0];
  }
  const w=speed(a,j,left,h,early,n-1,at),rem=speed(a,j,cell,h,early,n,all)[n];
- return mul(h,[...w,rem].reduce((s,q,k)=>add(s,div(q,F(k+1))),z));
+ return [...w,rem].map((q,k)=>mul(h,div(q,F(k+1))));
 }
+function integrate(a,j,l,r,early,P,S,n=4){return integratedCoefficients(a,j,l,r,early,P,S,n).reduce(a.add,a.z);}
 const to112=x=>[x[0]>>288n,-((-x[1])>>288n)],to400=x=>x.map(v=>v<<288n);
 function integrator(a,advance,transport,order=7){
  const {rational:F,add,sub,mul,div,z,one,mag,SCALE}=a;
  const end=F(1,1n<<45n),J=a.jets([0n,end[1]],z,true,0),
   le=mul(end,[0n,mag(J.A[0])]),er=div(le,sub(one,le))[1];
- let sum=mul(end,speed(a,5,[0n,end[1]],z,true,0,[[SCALE-er,SCALE+er]])[0]),recent=null;
+ const start=mul(end,speed(a,5,[0n,end[1]],z,true,0,[[SCALE-er,SCALE+er]])[0]);
+ let sum=start,recent=null,parts=[{left:to112(z),right:to112(end),prefix:to112(z),coeff:[to112(start)]}],stored=[];
  const next=transport(a,(aa,l,r,P,S,early,nn)=>{
-   sum=add(sum,integrate(a,5,l,r,early,P,S));return advance(aa,l,r,P,S,early,nn);
+   const coeff=integratedCoefficients(a,5,l,r,early,P,S);
+   parts.push({left:to112(l),right:to112(r),prefix:to112(sum),coeff:coeff.map(to112)});
+   sum=add(sum,coeff.reduce(add,z));return advance(aa,l,r,P,S,early,nn);
  },order);
- function endpoint(...args){const s=next(...args);recent=to112(sum);sum=z;return s;}
+ function endpoint(...args){const s=next(...args);recent=to112(sum);stored=parts;parts=[];sum=z;return s;}
  endpoint.integral=(j,left,right,early)=>{
    if(j===5){if(!recent)throw Error('missing outer arclength increment');const q=recent;recent=null;return q;}
-   return to112(integrate(a,j,to400(left),to400(right),early));
+   const cs=integratedCoefficients(a,j,to400(left),to400(right),early);
+   stored=[{left,right,prefix:to112(z),coeff:cs.map(to112)}];return to112(cs.reduce(add,z));
  };
- return endpoint;
+ endpoint.parts=()=>stored;return endpoint;
 }
 function augmented(base,raw){
  const where='const qn=add(q,increment);';
  const old=base.augmented(raw);if(old.split(where).length!==2)throw Error('invalid common meridian source');
- return old.replace(where,`if(endpoint && endpoint.integral){
+ const lookup='qr=[low>qr[0]?low:qr[0],high<qr[1]?high:qr[1]];';
+ const head='result[j-3].push({x,h,a,q,qn,...m,';
+ const evaluate=`function partial(cell,t){
+   let result=null;
+   for(const p of cell.arc){
+     if(p.right[1]<t[0]||p.left[0]>t[1])continue;
+     const v=div(sub(t,p.left),sub(p.right,p.left));
+     const clamp=x=>x<0n?0n:x>S?S:x;
+     const theta=[clamp(v[0]),clamp(v[1])];
+     const distance=add(p.prefix,mul(theta,p.coeff.reduceRight((n,k)=>add(k,mul(theta,n)),zero)));
+     result=result?trim(result,distance):distance;
+   }
+   return result&&add(cell.q,result);
+ }`;
+ if(old.split(head).length!==2||old.split(lookup).length!==2)throw Error('different reference lookup layout');
+ return old.replace(head,'result[j-3].push({x,h,a,q,qn,arc:endpoint?.parts?.(),...m,')
+ .replace('function lookup(tab,j,t0,t1)',evaluate+'\nfunction lookup(tab,j,t0,t1)')
+ .replace(lookup,lookup+`if(left.arc && right.arc){
+    const vl=partial(left,l),vr=partial(right,r);
+    if(vl&&vl[0]>qr[0])qr[0]=vl[0];if(vr&&vr[1]<qr[1])qr[1]=vr[1];
+   }`)
+ .replace(where,`if(endpoint && endpoint.integral){
        const ix=endpoint.integral(j,a,b,first);increment=[ix[0]>increment[0]?ix[0]:increment[0],ix[1]<increment[1]?ix[1]:increment[1]];
        if(increment[0]>increment[1])throw Error("disjoint arclength quadratures");
      }\n     `+where);
 }
-module.exports={algebra,speed,integrate,integrator,augmented};
+module.exports={algebra,speed,integratedCoefficients,integrate,integrator,augmented};
 function install(steps){
  if(!Number.isSafeInteger(steps)||steps<64||steps>8192)throw Error('invalid arclength resolution');
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),vm=require('node:vm');
@@ -95,6 +121,7 @@ function install(steps){
    if(!cache.has(k))cache.set(k,m.exports.table(1,n,true,pointwise,integrator(t.a,t.advance,base.transport)));
    return cache.get(k);
  };
+ ref.lookup=(tab,...args)=>m.exports.lookup(tab,...args);
  return ref;
 }
 module.exports.install=install;
