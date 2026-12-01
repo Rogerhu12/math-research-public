@@ -1,0 +1,12 @@
+# The two radial registrations and the lower material pole
+
+Both jobs of [run 46553305367](https://github.com/Rogerhu12/math-research-public/actions/runs/46553305367) completed on main `4778f9a2f823442bdef1918c8474cb9b490cf5c4`. Each selected the basic projective action among five complete registrations; neither accepted a subsequent Cartesian coefficient. The full controls and finite trials are in the following returns.
+
+| Material | Job | Exclusive science | Artifact | SHA-256 |
+|---|---:|---|---|---|
+| Original, `427efa34…` | 142321962754 | 70 units, 27,442,699,341 ns | 15441568538, 29,400 bytes | `28a65beb1c7cdabd640b9ebb4758d043de44a584e47a670f4def062960f020ba` |
+| Four wide hills, `6c85bcd0…` | 142321962565 | 70 units, 50,885,461,812 ns | 15441962873, 29,003 bytes | `3c4129966c92ab0e4acd451ecda142f2aa9c269530d858490d9f09aa2e0b5e10` |
+
+Both independent meshes attained relative three-Gram error $59.0822845833$ at $(\beta,u,p)=(2.36561926815,2.77306818182,3.13324376352)$, against $17.50885$ and $19.83395$ on the work meshes. There the first form entries were $(586.60457,-0.044028,9.731066)$ against $(9.763353,0,4.757857)$. Both specimens had curvature times tested radius $0.9871414544$ and analytical hard material lower bound $0.30652035D_0$. Shared-chord violations on the independent samples were $1.57283212$ and $1.56261622$, respectively. The signed-side diagnostic also records a source of the strain: a label on the initially elliptic rim reaches a planar patch on the original specimen. The all-time fixed-metric condition is unmet.
+
+The original job reported minimum signed squared-ball gap $-1.52\cdot10^{-13}$. The four-hill job reported $-0.00097767452$ from the south material pole $(u,p)=(5,0)$ to $(4.81852272727,0.03468662574)$ on its plus-normal side. The inherited sampler hard-coded $-e_z$ as the normal at that pole. The pole has horizontal location $(-1,0)$, which lies strictly inside the additional lower relief centered at $(-.84,0)$ of radius $.18$. Its true normal has a horizontal component. Consequently this measured pair used an incorrect source normal. It supplies no counterexample to the continuous two-sided reach estimate for the actual pure moving image. H46's earlier height shear has a different worst pair and retains its original independent reading. The next spatial input evaluates this archived pair with the actual two transverse chart tangents and tracks the true pole normal under deformation. No whole-grid continuous qualification follows from these finite observations.

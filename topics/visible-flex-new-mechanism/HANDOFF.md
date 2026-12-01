@@ -35,7 +35,7 @@ H47六源mapc0af7f4a直接全部真66与保存径表，每材角三向端闭合�
 
 已证全材料短连续族及任意ε的C²空间/光滑时上度量族，保真首形/双盘/材幅；允许塌缩，下Gram/嵌入/reach/像差另求，不把几何母或短映射算完成。
 
-[H45/H46真0+0](computations/r935-h45-h46-two-physical-shears-on-distinct-fixed-stadium-metrics-20261201.md)run46551130092；原427e档15441645382/15659996891ns，新四丘g6c85bcd0档15440908560/17897185021ns。两支独η16.081731/κτ12.529137，共点E/F大剪切、G准，球约−.256，原/新g均未排。H48八源mapb777dd1a从各真0的同g开始，全星形L⁻¹RβL图保硬盘二jet与完整母像，五个真单图开场保厚度/幅；混合XYZ另重测。
+[H45/H46真0+0](computations/r935-h45-h46-two-physical-shears-on-distinct-fixed-stadium-metrics-20261201.md)run46551130092；原427e档15441645382/15659996891ns，新四丘g6c85bcd0档15440908560/17897185021ns。两支独η16.081731/κτ12.529137，球约−.256。H48真0+0 run46553305367各70单位/27442699341及50885461812ns，独η59.082285；新丘南极法线旧写错，负球读数不能反驳母reach。完整固定母+双硬盘非零旋转的精确g与误差趋零均已排，只定性无1e−6数。见open/真实note；释放盘与XYZ仍另问。
 
 [四宽负K环完整证](results/R935-physical-height-shears-and-four-broad-negative-curvature-annuli-on-a-fixed-stadium.md)：新初g真负K总>1.3，完整几何母reach>.509/D0<5.06/材比>.30652/δE>0；原g高度剪切全域op误差<17。各改形/混合重读厚度，同g未成。
 

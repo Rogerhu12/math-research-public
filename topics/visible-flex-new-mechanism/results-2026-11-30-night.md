@@ -131,3 +131,5 @@
 - [闭端经线与原冻结边系数](results/R935-endpoint-closed-space-meridians-and-the-actual-frozen-rim-coefficients.md)：保真66完整场，以同一三维位置射击完整经线，端系数诊断不冒全域排除。
 
 - [多时真实能量轨道与首速度自由](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：完整跨时Gram可达、最近物理解及释放旧逐相能量偏差。
+
+- [固定母双硬盘动作的内在间隙](results/R935-two-prescribed-disk-rotations-cannot-be-intrinsic-isometries-of-the-fixed-stadium-mother.md)：非零旋转不可能为母自等距，固定相位有定性正间隙；未量化1e−6。
