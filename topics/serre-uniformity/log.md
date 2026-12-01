@@ -260,3 +260,13 @@
 - 2026-12-01 10:18:22 UTC公开Actions真实pull成功至ccd19ae1efc5bccda4e3a09f241c8abe602b187f，相对已读a10fb47856aafe3f607a018d39c46d1131d133cb两README空差异；root读完整job142565001203日志（run46625210850），[回执](notes/2026-12-01-actions-rule-pull-receipt-1018.md)保原JSON、blob、topic tree和明确独立检出范围。距前次36分01秒。
 - 13106 blobs/111054270B，无超限MD；本轮前已核workflow仍为bbe2c074269374841781bef2f52bc3616baf400d。原生10:17仍无可用环境，按根规8/17继续纸推与小文本；无数学程序。
 - 下一实际pull计划11:00、硬限11:18:22。R1732已单推a10fb47856aafe3f607a018d39c46d1131d133cb，1733正在root全审，已纠正局部像共轭与固定全局基相等的范围；1731/1734另审。O0–O6全OPEN。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1733 原Miller单位和完整V分量
+
+- [R1733](results/R1733-original-Miller-units-first-Cartan-exit-and-full-primary-unit-component.md)在整数j、p至多二次好SS的原非CM分支，从E[p^(n+1)]四个实际Miller评价精确抽出1724首退出的两独立Kummer类。非p好模型的垂直项在比中相消；中央a²角色及唯一p位将它们变成同类的真全局单位，原p位均为p次幂。局部像任意层只说共轭，j≤n才与全局基中字面N_j相等。n=1时整V=W*(1)的Dirichlet重数一、无根单位块，故这两类穷尽整个二维V单位分量，其局部Kummer映射全零。未给原V非零局部单位；n>1不偷范数/p下降，Δ线单位中央权0不代V。
+- 冻结d64399b9c42b0bba4dfe6dead5c9b43340ad8e2b；O1全文独审、O2主体与§6独审均PASS，root全文终核。亲读SS作者长版§5的wθ配对次序及good除子原句、BFL2603.04021v2 Remark2.6/Lemma2.20/Th1.3(i)。原Volkov分类及唯一整格在1724审中已核。
+- 正文实修(2)为任意层‘局部像共轭于N_j、同阶’，仅j≤n由全球包含推出Γ_j=N_j。首退出之后不偷同步两轴。补D_T−D′=div h、Weil互反f_R(div h)=(h(R)/h(O))^p，付n=1时不同R各自T与全槽good评价的严格同类。
+- 四Weil号给A11、−A21、A12、−A22；真实J反共轭投影给2x、−2δy，主轴det已删。非p截面不交且同垂直常数相消给真S-unit；H¹(N_n,W)=0与不可约给满W，中央a²和唯一p位把整数赋值消成全局单位而不换原Kummer类。
+- n=1整幂等元给V单位格rank2、复共轭固定维1、μp为det不入V，两实际类恰穷尽全块；原p局部c上边界在G_L上严格零，故全块局部Kummer零。该零映射尚未排，n>1无未经支付的积分下降。无数学程序。
+- 真实pull10:18:22、两README空差异，回执b89a26240e8694b261ac034bda2fba1626d2dfc1；下一计划11:00/硬限11:18:22。1731和1734继续全文核原点/原全域输入，O0–O6全OPEN。

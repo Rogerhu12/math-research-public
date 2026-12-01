@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## O6：全部非CM的首整退出
 
+[R1733](results/R1733-original-Miller-units-first-Cartan-exit-and-full-primary-unit-component.md)在整数j、p至多二次好SS的原非CM分支，从E[p^(n+1)]四个实际Miller评价精确抽出1724首退出的两独立Kummer类。非p好模型的垂直项在比中相消；中央a²角色及唯一p位将它们变成同类的真全局单位，原p位均为p次幂。局部像任意层只说共轭，j≤n才与全局基中字面N_j相等。n=1时整V=W*(1)的Dirichlet重数一、无根单位块，故这两类穷尽整个二维V单位分量，其局部Kummer映射全零。未给原V非零局部单位；n>1不偷范数/p下降，Δ线单位中央权0不代V。
+
 [R1729](results/R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)把1724同一首退出读回原a_q：每个好惰性q有c(Fr_Q)=−overline(a_q/(q p^n))·ρ̄(Fr_q)，故n=min v_p(a_q)，达到者密度(p−1)/(2p)，两反射类各(p−1)/(4p)。非CM使所有原p商j不同，定线反射域真为F₀=Q(j(E/C))；p局部零/无Tate支撑时p|h_F₀且p在F₀全驯分歧。对(−q/p)=1，两条norm q原理想在同一原Φ₀商互为相反；在q<p^(2n)/4窗内真实像全零。类群/非p射线读法另需1724的p局部零，纯cocycle与密度不用；未付该窗内理想生成或统一小q界。
 
 [R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
