@@ -1,0 +1,101 @@
+name: R940B opposing complete cap packets and the full physical-height twist
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_opposite_cap_packets_and_complete_physical_height_twist_controls.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_continue_the_second_trajectory_by_full_cap_rotations_and_volume_moments.py'
+      - '.github/workflows/visible-r940b-opposing-cap-packets-and-the-terminal-volume-moment.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read-saved-gaussian:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Report the saved scientific outcome without rerunning its physical source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15457776941/zip" -o gaussian-receipt.zip
+          echo '47defb4fcfb37d8714155e37650eb1a3f1b2685d5e8eccda1d0e1855802a7c72  gaussian-receipt.zip' | sha256sum -c -
+          python - <<'PY'
+          import json,zipfile
+          with zipfile.ZipFile('gaussian-receipt.zip') as archive:
+              key,=[p for p in archive.namelist() if p.split('/')[-1]=='summary.json']
+              s=json.loads(archive.read(key))
+          fields=('complete','error','selected_seed','selected_exploratory_steps','accepted_physical','material','sampled_D',
+                  'sampled_geometric_conditions','final_union','exclusive_scientific_ns','science',
+                  'handle_integration_at_true_physically_extremal_labels')
+          out={k:s.get(k) for k in fields}
+          out['proposals']=[dict(index=v['index'],error=v.get('error'),union=v.get('observed',{}).get('union')) for v in s['proposals']]
+          out['stages']=[dict(seed=r['seed'],updates=r.get('updates'),chosen=[t.get('chosen') for t in r['rounds']]) for r in s['stages']]
+          print(json.dumps(out,separators=(',',':')),flush=True)
+          PY
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 290
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the eleven-update material-labeled sphere including all actual neighboring-strip motions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-eleven-update-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15408949691/zip" -o "$p/parent.zip"
+          echo 'ced85b5d51149d72493c26f6213aee6e4389381300bfb34d2dad396eb2fb389e  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Restore the complete accepted second trajectory and its defining energy scale
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-second-stable-energy"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15453543988/zip" -o "$p/body.zip"
+          echo '4ecf4038105d0416bcf4a1f12dcd9a22afb6ddc050f6ddfecce4318b650ce6b5  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the completed Gaussian trajectory and its original ordered contacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-second-gaussian-donor"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15457776941/zip" -o "$p/body.zip"
+          echo '47defb4fcfb37d8714155e37650eb1a3f1b2685d5e8eccda1d0e1855802a7c72  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Fit the actual physical height profile and update the entire Cartesian time surface
+        timeout-minutes: 270
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_continue_the_second_trajectory_by_full_cap_rotations_and_volume_moments.py
+          "$RUNNER_TEMP/r940b-eleven-update-source" "$RUNNER_TEMP/r940b-second-stable-energy" "$RUNNER_TEMP/r940b-second-gaussian-donor" "$RUNNER_TEMP/r940b-cap-packets-and-volume"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-cap-packets-and-volume-on-the-second-stable-trajectory
+          path: ${{ runner.temp }}/r940b-cap-packets-and-volume
+          if-no-files-found: warn
+          retention-days: 7
