@@ -67,3 +67,5 @@ Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense
 219六个真实ordinary提交及67次NFF即时rebase、165唯一CLI首派/十二实际科学PID、159最后05原D3、160unit6→7原链及164真实D1全身份见[本次完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。220三证明全blob/独立main commit已核，220原全log待native恢复后先metadata再整读；不得虚写读完或据job绿灯判断原预算完成。
 
 Run163恢复A2已实际普通提交96ce38cab865a4000eeed9e8f08cc569c87fe857，六完整文件身份逐一核齐；public221实际46716800336/job142890987784 success，事实note实际22304e45e40e3ce13e38221c6ee6e2f25ab0a3b5。独立首启B保main DO_NOT_START，仅root在未曾尝试native CLI时可用专用branch一次gh CLI恢复原00；实际intent先上传、接收不明不重试，A2与八原源不变。00原状态已失，十一真父不重算，真十二完才原唯一freeze和全部refine。
+
+Run116Repaired仅原46255233533/1自然完结的一份50007B派生报告退件，完整原52554B身份/历史恢复链、21全源参及失败结论保；原失败前版和全部未知/活父不退。122完整实际/准备输入版本无该报告消费命中；真实净量见[本次receipt](notes/2026-12-01-run116-repaired-completed-report-actual-retirement-receipt.json)，[全恢复说明](notes/2026-12-01-run116-repaired-completed-report-retirement.md)。Run163唯一恢复实际46722271888已于19:05:18启动，不重复首派；science PID及CLI原件仍待实际整读。
