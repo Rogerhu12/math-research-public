@@ -94,6 +94,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [Cubic全像伙伴图真求形](scripts/r938_fit_both_metric_and_unlabelled_image_after_eighteen_rejected_cubic_area_steps.py)：五源7ef3c接真18试0档；7真末点对448/1248完整初材盒，同胞可复用、整数弦区间、预算未决，实测目标.025/.04D。未决伙伴进入同一隐面积/全时XYZ方向，两幅同端重证；新形图增益须越过恢复父图与旧证max，不能把旧图新算作物理改善。
 
+- [H108整球正核重建](results/R935-affine-reproduction-and-positive-material-smoothing-of-the-four-returned-patched-octic-trajectories.md)：七源078e85以真H102 7/7/3/3全历史场起步，同旧8d119a…；正权整球逼近精确再现affine，双独立六次时域XYZ与保首速/放首速大形两支。旧真热点/两序/load完整回测，thin切向另开，端整D/两O3/独立弦和有限材全时谱另检。未将正核逼近当完整等距或厚度。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

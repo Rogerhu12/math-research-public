@@ -331,3 +331,12 @@ H106原3c40全文逐字保留，根只核新增§5。作者实际读Trotsenko官
 finite_angle_ultra唯一全文核0cd464五源与原完整材料图/实际隐导/端转移依赖；最终7ef3c仅修原图增益基线并由同一reviewer核差。初u∈[−(L/2+R+σ),…]、p∈[−4,4]覆盖所有初材料，448/1248盒在2^24整数格包弦距离，无溢/无注入配对假设；DFS预算尽是未决、源点转移误差付actual transfer_oscillation和真初3771/2^53。7个实际末点的未知伙伴始终取完整初像，不拿906凸包面代替整表面。
 
 完整隐面积/移动弦导与原真实XYZ时间场共同求形，添热点和邻点六jet；新候选重做两GL规则、两有限材料全时谱及自己的严格双幅。原当前父图若已有正界，最终entry b13464把received_bounds留原档并将原图与旧界max作为实际baseline；无0步伪改进，新增图幅至少D上/500才算此路径的实际进步并守指定Gram预算。根只最终cfg c472/WF5eb8及官父核，源hash约束实际三新核；绑定run46723323889/job142914363935/15530134736/digest3623…/2030460217484ns、0/18/3与原两q。原18逐条拒因从官history直接读，不再求原trial。无全材等距或连续reach资格声明。
+
+
+## 2026-12-01 — H108四真八次轨迹的整球正核重建与独立双腿七件源
+
+<!-- reviewed-publication-key: r935-seven-sources-for-positive-material-reconstruction-of-four-actual-octic-paths -->
+
+terminal_bvp_cont唯一全文核078e85全部7件、原Chart/historical_grid/read/两序历史/有向End/edges依赖并通过；根只最后cfg/WF及实际父回执核。正归一核商法二jet的两个mixed项、affine精确再现及End矩阵行列正确，protected首速B1=V/K与物理中点S5/R的两导匹配。四实际父各自保首速与free-broad-chord是真不同物理全域位置；初端与末端独立、同原固定g，不把旧局部patch边缘高曲率擦掉后冒原实体不变。
+
+原H102官15531051727/SHA c8d991cd…、新2041986052059ns/7,7,3,3与真head f576dad6根已亲读原log；另外coupled15524026075/1905811770919、original15508651380/817954852940、donor15482456797/613678669210原归档各自验证，不重算旧量。旧历史索引前缀、双腿native loads与每对两序均保留；双手性与另一真材弦的max同端有效，整D用有向包。六次时间位置/12次Gram的Bernstein仅有限独立material labels浮包，明确不计全材料严证。根核f7b8cfg、6e6aWF四独SHA与四科学源hash及两独pair jobs；仅新连续物理重建/实际更新，返回前不报改善或费用。
