@@ -549,3 +549,9 @@ ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.30181
 原reader46628837427的17537B整job日志及原2378B异常已整读：HTTP404位于run160_after_upload.py line207，未写intent/未POST。原完整unit1父15472037947/26754317B/SHAcc18c1…和完整ledger917504B/SHA278374…绑定到唯一unit2继承。新独立bootstrap只有metadata GET传播重试、完整原输入身份核验、真实双README pull、原workflow完整dispatch inventory去重与gh CLI单次分派；main请求INACTIVE，原S/A/O/科学算法/预算不改，源与workflow不执行science。control另真实激活后才可称运行。
 
 本条公共Actions真实CLI pull于2026-12-01T10:54:21.327240+00:00至d0cdde6ee2b0e7f64b6ac70b793c264a0c5c05ba后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1267 — Astra-larger-e4e2a2bf-20261126
+
+新固定B=1/256整曲线四quarter centered误差<.05，全部短中远normal chord付center reach≥.445，真整tube D0<1.975/reach≥.215/八标δmat>.4999/δE>0；R1262模数径调在新h>.534、Cr>.639上重付，µ仍欠，无数值执行。
+
+本条公共Actions真实CLI pull于2026-12-01T11:09:27.026241+00:00至939df4034488b965bf9dffceaed90539458ce8dd后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

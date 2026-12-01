@@ -149,3 +149,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1266 — corrected clock and actual Cartesian quarter-bank input
 
 [完整手证](results/R1266-a-regular-section-clock-and-complete-Cartesian-quarter-bank-data-for-the-four-spatial-collars.md)排除原sin t clock的特定解析末相匹配，采用η=t/(50π)及正确.15η² reserve；四阶affine world return、真相邻chart比例及全二jet、任意三维bubble场均写明。求(36)固定g或一次设计(37)并冻结，继续付全bank嵌入/厚度；仅cutjets不冒保留整个未知正宽collar。
+
+## R1267 — 固定B=1/256全几何管与实际conformal reduction，µ未解
+
+新固定B=1/256整曲线四quarter centered误差<.05，全部短中远normal chord付center reach≥.445，真整tube D0<1.975/reach≥.215/八标δmat>.4999/δE>0；R1262模数径调在新h>.534、Cr>.639上重付，µ仍欠，无数值执行。 [完整手证](results/R1267-a-moderate-fixed-parameter-gives-a-complete-thick-tube-and-the-same-conformal-reduction.md)。继续实际全三维共同g方程。

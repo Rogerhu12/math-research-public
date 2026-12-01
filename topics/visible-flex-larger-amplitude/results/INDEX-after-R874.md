@@ -101,3 +101,5 @@
 - [R1265](R1265-finite-physical-section-flattening-strictly-lowers-the-whole-film-gram-maximum.md)：真实椭圆截面和中心缩短给同初g整film Gram最大值严格下降；全厚度/两商保留，但非ppm、非收敛。
 
 - [R1266](R1266-a-regular-section-clock-and-complete-Cartesian-quarter-bank-data-for-the-four-spatial-collars.md)：正则截圈钟与全部实际Cartesian quarter-bank数据；全metric/管未付。
+
+- [R1267](R1267-a-moderate-fixed-parameter-gives-a-complete-thick-tube-and-the-same-conformal-reduction.md)：固定B=1/256全几何管与实际conformal reduction，µ未解。
