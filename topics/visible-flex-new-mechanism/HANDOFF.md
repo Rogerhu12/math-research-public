@@ -33,7 +33,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H67纬线实返](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md) 46592240352：m3真1形2纬，η.172755/严格材.230374/κτ1.08385/球−.316845，261545299265ns，G纯场1.55e−15。m2旧实角误套新clock门中断；五件595c2096直接读原账，原h全XYZ保持，仅非线性修正用独立γh；不重算m3。
 
-[H68真三维纬场](results/R935-two-polar-regular-unit-tangent-fields-on-an-entire-quartic-sphere.md)七件a7524e53：两类极正则Rodrigues轴、完整有限Fourier原函数，所有有限角G解析精确，无旧clock/slope门；全E/F/全reach独立。m2承H64真负2，m3承H67真1形2纬；另选非零六重中体后冻结新g。每径场第一/二/三载荷自由，原首速/三次障碍仅指定子类。三支各记拟合损失/原父/新费/有向初D两手及真实两腿全六迹，不授合格族。
+[H68三实12](results/R935-actual-three-nonlinear-unit-latitude-continuations-on-their-own-material-spheres.md) 46596502805：m2/m3/new3各12，η.332097/.422736/.165874；严格材比.240720/.201743/.133168，κτ1.0371/1.0591/1.0097、球均失守。new3 g4f0ad941…/d−.42，整G恒等；两圆中体矩有向非零，new3未证像差。三全q/官档/各费见note；m2/new3两真态分别继续自由纬姿。
 
 [H69倾斜实中体](results/R935-the-rigid-first-meridian-channel-and-antipodal-return-of-a-tilted-threefold-material.md)最终fea1b414：新xz强迫1/5/7与正则首谐双反导，三次新增c_v|P_hz|²；真正材料antipode而非失效半转。原H63与实H65七态分种，每个新L选形后冻结g，完整自由三阶XYZ、两腿同材、整D/两手及任首速三矩有向证另算；原even谱直接收，odd谱新证，不授族达标。
 
