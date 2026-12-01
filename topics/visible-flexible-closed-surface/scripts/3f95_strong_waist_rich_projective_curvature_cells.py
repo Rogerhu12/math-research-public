@@ -119,12 +119,13 @@ class Spline:
         if not np.isfinite(res).all():raise ValueError('uncovered radial height evaluation')
         return [[I(a[0],a[1]) for a in p] for p in res]
 
-def transform(spl,ray,phys,extra,upper,angle,cut=False):
+def transform(spl,ray,phys,extra,upper,angle,cut=False,correction=False):
     cn,sn,ct,st=angle;ep=co(S.eps)
     r,rv,rvv,z,zv,zvv,B,Bv,Bvv,H,Hv,Hvv=phys
     rows=[(r-3*ep*B*cn,ep*B*sn,z+ep*H*cn),(rv-3*ep*Bv*cn,ep*Bv*sn,zv+ep*Hv*cn),(8*ep*B*sn,r,-3*ep*H*sn),
           (rvv-3*ep*Bvv*cn,ep*Bvv*sn,zvv+ep*Hvv*cn),(8*ep*Bv*sn,rv,-3*ep*Hv*sn),(24*ep*B*cn-r,8*ep*B*sn,-9*ep*H*cn)]
     x,y,z=[Jet(tuple(a[k]+b[k] for a,b in zip(rows,extra))) for k in range(3)]
+    vertical=Jet.fixed(0)
     rho=(x*x+y*y).sqrt();ri=rho.inv()
     h=spl[not upper]
     if np.any((rho.q[0].l<h.edges[-1])&(rho.q[0].h>h.edges[0])):
@@ -134,13 +135,17 @@ def transform(spl,ray,phys,extra,upper,angle,cut=False):
         a=Jet.fixed(1);b=Jet.fixed(0);powers=[(a,b)]
         for k in range(max(map(abs,h.k))):
             a,b=a*e-b*f,a*f+b*e;powers.append((a,b))
-        for k,vals in zip(h.k,terms):z=z+rho.compose(*vals)*powers[abs(k)][int(k<0)]
+        for k,vals in zip(h.k,terms):vertical=vertical+rho.compose(*vals)*powers[abs(k)][int(k<0)]
+        z=z+vertical
     center,width,amp,left,right=map(I,ray)
     s=z*ri
     q=compact(s,center,width,amp)
+    delta=Jet.fixed(0)
     if max(abs(q.q[0].l).max(),abs(q.q[0].h).max())>0:
-        factor=(1+rho*step(rho,left,right)*q).inv()
-        x=x*factor;y=y*factor;z=z*factor
+        ell=rho*step(rho,left,right)*q
+        delta=-ell*(1+ell).inv()
+    if correction:return x*delta,y*delta,vertical+z*delta
+    x=x+x*delta;y=y+y*delta;z=z+z*delta
     if cut:return x,y,z
     P,V,U,A,B,D=list(zip(x.q,y.q,z.q))
     n=S.cross(U,V) if upper else S.cross(V,U)
