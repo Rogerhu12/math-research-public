@@ -405,3 +405,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：固定weight2 F在辅助ℓ≡−1 modp的primitive norm系数严格化为完整Frob幂迹；Serre统一homothety与真实Kummer/Chebotarev共同给正密p及任意深ℓ同余，D_{p^k}≡A(ℓ)非零。所得E959全HK参考非p倍；此ℓ在移动K分裂，不冒regular惰标或原属非零。 [完整证明](../results/R1082-full-rank-one-genus-references-on-powers-of-a-prescribed-auxiliary-hecke-prime.md)。
 
 已证明：B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。 [完整证明](../results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)。
+
+已证明：bad下原regular层y_t对每普通t均零，J²首负类由其正child和正tester互反杀掉；原A落J³，全部0/1/2 binomial矩在E(L)被d除。精确wrap给Norm零真点B、X²B=P；无三普通类零或盲迭代假设。 [完整证明](../results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)。
