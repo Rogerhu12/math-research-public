@@ -1,0 +1,28 @@
+{
+  "run_id": "46713691421",
+  "job": "held-narrow",
+  "source_sha": "5698e89dfe47e1263895e5d98c57f4ebf5b88e45",
+  "hashes": {
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-fullLobe-forward-90.npz": "2372ccbee90b14ae65128332461915a0413e9741c26874563f721a9a415f2fcd",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-fullLobe-forward-0.npz": "dfe5d051707fe33f8d4a4edbc9bd05e9f676add59de7495e516020a346724154",
+    "heldPathPositive-fine-s28-u96-k24-m10-w0.025-centralEven-fullLobe-forward-0.npz": "2f94e92d78b5df3c576a12f08ea3d48ec74124a93fce28041c8fe1e71ad1ec91",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-forward-30.npz": "184ea57796cf031826ac6489bc57f31ddb2ccde8e1974f663c917babd16170fc",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-fullLobe-forward-30.npz": "d0393b2e5f3d36a7ce34d43f3a3f76c64dd6646b2e85caaf0d13d746c91de8cf",
+    "peak-K24.json": "13e5018fa0b7635f07a05efaca3b6fccf162a7d592906f08254a7dc4df61a93f",
+    "heldPathPositive-fine-s28-u96-k24-m10-w0.025-centralEven-fullLobe-forward-60.npz": "d20bcea44cd34c13f3d448ddf3280b83f53e2f928072d76bfd5ba00e870816e9",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-fullLobe-forward-45.npz": "a79e95c0e5522f3d4165634bab3c30d8682301cd300e54406751eeded4216c6e",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-forward-45.npz": "895b40218a0456996776727bbc51854fac2314ef8bd9fa64678d584ed3264064",
+    "heldPathPositive-fine-s28-u96-k24-m10-w0.025-centralEven-fullLobe.json": "b2acff9ad54787fa463dde6702b0e4499162949bda45a28b50593055c22ceabc",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-fullLobe-forward-60.npz": "ab1c39f76345c1de9f4fcfb12534002dcb8d69743a16134cb39dd38ab737802d",
+    "heldPathPositive-fine-s28-u96-k24-m10-w0.025-centralEven-fullLobe-forward-30.npz": "44133bc9cb9d26d148208211bb4aec3d1517a0eeb4adb11cec0b2da987735a24",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven.json": "f457275259b24c021e8a7ef37af1550142f81f2bc3b6be36a331e1275f568681",
+    "heldPathPositive-fine-s28-u96-k24-m10-w0.025-centralEven-fullLobe-forward-90.npz": "51fb9a6ef61b4656e009b22188742e8c8360fbd6fb758cc53422c1601b7e423e",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-forward-0.npz": "dfe5d051707fe33f8d4a4edbc9bd05e9f676add59de7495e516020a346724154",
+    "heldPathPositive-fine-s28-u96-k24-m10-w0.025-centralEven-fullLobe-forward-45.npz": "fab96a32a8461209134ff2fdea49792e7174a5e1adf78b76e395ac2167619d53",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-forward-90.npz": "e0ff71c8278f07c9cc2c5b26cefeb9bb22eae3cd2aed424b3d4164d98b69b837",
+    "peak-K32.json": "1b4443b343f64ff2b87e14fba2c68740278ecce83fc785137e0e67653cd58d53",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-fullLobe.json": "b0c0cb5b7e8538d5bc58a7c3bee3528989a76ff252484b21c08ce1a72c9b45fc",
+    "heldPathPositive-extra-s40-u128-k32-m12-w0.025-centralEven-forward-55.npz": "f7a6f9b6230d8b24a198ff831c0d78b82b53e255a8dc2f34925bc3840078958b"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
