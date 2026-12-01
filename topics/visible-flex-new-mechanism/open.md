@@ -88,6 +88,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940C 单一保纬图刚性](results/R940C-one-normal-sphere-map-at-several-material-inverse-images.md#a-single-normal-sphere-map-preserving-a-family-of-parallels-is-rigid-on-every-closed-embedded-input)：旧多原像正文全保。每个正则法向的支持点有定号S，使det A=1且AS对称推出|tr A|≥2；全局选号后保纬连接du=−q dθ给[(1−q²)(1−cosu)]两半球的单调性，端点强迫θ常。无需三原像独立或解析性；一般材片/非共轴/XYZ方向不在此类。
 
+- [H83 真四支0](results/R935-four-direct-centered-material-latitude-trials-on-the-retained-bicycle-bodies.md)：46642137337两job自然成功，四个父皆无新空间步；整D上后κ比1.07784/2.00468/1.43493/1.28834、严材比.25839/.14502/.16216/.16578，全未合格。321角浮Fourier诊断仍仅已测圈；新方向从完整真实父和拒因续。最后分支费不是最终summary，已接H84只读原件，未知不作0。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

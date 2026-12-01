@@ -286,3 +286,10 @@ b3270457d3f6861dc3e6380c5d5667db62457de7全文逐式核。h=X*e为C1且两空间
 最终9e19161babfdc1f992aa2bf26fe84d3e20c41399已完整逐式读，并与实际main旧8c8454bf508dbe59146889875c5ab8372ea98139核对逐字前缀。新增是单一全Gauss球图保一族纬圆（可送到另一轴）时的严格排除，旧三原像相容不重证为新结论。任正则ν的高度最大支持点S半定且det S≠0，H=±S正定；AS对称令H^-1/2 A H^1/2实对称，det A=1给|tr A|≥2，C1 Gauss Sard的稠密正则值延至全球。SO2平行lift整体相位可吸收一个π使tr A≥2。
 
 保纬面积映射为(q,φ+θ(q))，真平行比较满足du=−q dθ，tr A=2cosu−(1−q²)θ′sin u。v=1−cosu≥0在q正半给[(1−q²)v]′≥0，负半≤0，两pole由0≤v≤2自然端值0，故v0、θ常；不要求极点/赤道是正则值。异轴情况先用固定proper旋转对齐，面积与圆周degree给目标高度±q。trA≥2−ε版本同积分给v≤ε/2，但小Gram误差本身不授该trace前提。一般材窗可分同N的不同原像、非共轴复合和全XYZ继续。
+
+
+## 2026-12-01 — H83四个真实纬线输入均零新增，保留独立全几何读数
+
+<!-- reviewed-publication-key: r935-four-returned-centered-latitude-trials-with-zero-new-physical-changes -->
+
+两个原job142623751625/142623751105日志逐条核对note四行和两官档。各二真父实际accepted=0，故新的独格/全D比读数仍属原四个形，不能记作四新形。m2/new3的两固定g 74adb7…/4f0ad9…互不混。官档15484903832/251683B/4a13267…，15486107413/250801B/ffb1f762…；最后branch stdout费69822696121与44166374240ns之后仍有finalsave，最终费待原档exclusive_science_ns，只读步骤已加入必要H84新输入job不另跑旧science。四份η、两κ、全部有序ball和两O3严格材比均失败，转真实空间形变并保单一位置/固定g复测。
