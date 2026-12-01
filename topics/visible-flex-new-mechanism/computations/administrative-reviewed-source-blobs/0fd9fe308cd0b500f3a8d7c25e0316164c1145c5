@@ -1,0 +1,18 @@
+# Eighteen proposed changes of the moving chord and area-corrected cubic surface
+
+The run returned **zero accepted positions in three visits and eighteen actual trials**. The restored input came from nine accepted physical changes in twelve visits and sixty trials, charged separately at 2,010,404,932,544 ns. The new search charged **2,030,460,217,484 ns** for the differential of the moving physical chord axis and positive area root, candidate positions, and their actual tests. The old acceptances and fees remain assigned to their original jobs. The new official archive carries each trial and its recorded rejection reason in `state.json/history`; the terminal stdout only gives the aggregate count. The next physical job reads those reasons from the archive without replaying any trial.
+
+The frozen material metric and the complete cubic helical motion at the end of this run coincide with the received nine-change state. The raw control SHA-256 is `2333cbd36b1e0ae9c837514c0e16020001cf429698337c1c45794fd50abcd2ad`. The terminal area-transformed control SHA-256 is `2fb3709f8ba8d1697d9639a4b2f8551d7303357888c926a36dc33d4a3f54a5a4`. The implicit area gain remains 0.0098. On the two actual terminal quadratures the ordinary area ratios to their respective initial values are 0.8755772935182444 and 0.8799565041584564.
+
+| Quantity on the measured material/time sets | Value | Geometric time | Physical time |
+| --- | ---: | ---: | ---: |
+| Maximum fixed-metric operator error | 1.0319569793861882 | 1 | 1 |
+| Maximum principal curvature times 0.097 | 1.775766120813929 | .969 | 0.9733135689750736 |
+| Maximum ordered normal-ball ratio | 1.8575715620729398 | 0.7979530595138264 | 0.7979530595138264 |
+| Minimum relative Gram eigenvalue | 0.31407261764290423 | 1 | 1 |
+
+The terminal metric maximum occurs at [2,1,0.591473428408184,-0.811519402963939]. The curvature maximum occurs at [1,-1,0.6794095682990244,-0.14887433898163122]. The ordered-ball pair is [[2,-1,0.6794095682990244,0.14887433898163122],[2,-1,0.673053299436861,0.196192199932138]]. The independent full-parameter covers of the two finite label sets retained spectral intervals $[0.3140664349625522,2.0321731113029675]$ and $[0.3140664349625522,2.030019239656131]$. Both covers have zero undecided parameter cells. They concern the specified companion at those material labels; their output explicitly excludes transfer of floating roundoff into the native observer. No continuous full-material isometry or reach passed.
+
+The strict endpoint receipts survived because the physical positions stayed unchanged. The whole initial diameter is at most $431093894299819/448600744132608$, the registered endpoint lower bound is $3681506312996920759432591907052097315757302684148141382223733117511943417983486326273108238637/12515549038599082514033330309587219421500221810683512323908446920833318705745940722790793478144$, and the independent unregistered endpoint lower bound is $83368623047320314317734289888357120006178456727673707409384238998482017262032017713979471520287170398270353586299498500345321247/6856646483145208628220850657251947248514738158293388181299080890192054378390719935590177312970948249389278716249016275786792960000$. Thus the registered amplitude remains greater than $0.3D_0$, and the unregistered bound exceeds .0121. The global curvature and metric requirements remain open.
+
+[Scientific run 46723323889, job 142914363935](https://github.com/Rogerhu12/math-research-public/actions/runs/46723323889/job/142914363935) completed at 19:45:01 UTC on December 1, 2026, at main `e8d56ea80b960d412964d840bcd5a23817a9d010`. The 686,263-byte artifact `15530134736` has SHA-256 `3623eba39a8c7bea977520f3d56b606f34eb07a9f1b290ef5fa9e85e4107295a`.

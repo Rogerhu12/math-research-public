@@ -1,0 +1,94 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-the-constant-border-forces-a-nonzero-resonant-meridian-moment",
+      "message": "R935: prove a nonzero meridian moment from the same constant border and identify the mixed coupling",
+      "map": {
+        "results/R935-the-constant-border-gives-a-nonzero-meridian-moment-at-an-exact-angular-resonance.md": "4b17f381a0cb8073a0183130c2ce61ec1d7ed910"
+      },
+      "title": "同一常数border给真共振积分非零及混合系数",
+      "open": "- [真共振的非零带权积分](results/R935-the-constant-border-gives-a-nonzero-meridian-moment-at-an-exact-angular-resonance.md)：同一T0 border真可逆即迫使m=⟨u,1⟩非零，二次能量给有限γ的有向绝对值下界，M/r亦给显式正下界；新3/13真双根的混合D=−ellJ，故D≠0等价单位traceless强迫ell≠0。旧单侧λ及有限近根不冒真双根，实际ell和四次各号仍待回档。",
+      "log": "根独立全文核dfc824d。L=−J对S^k dz/2对称，Au=γ1、ψ(y)=⟨Lu,y⟩给ψA=γk(k+1)⟨1,·⟩、ψB=k(k+1)(γ⟨1,·⟩+mφ)。取y=B^-1u并用严格正的ψu，重得|m|≥(⟨u²⟩+⟨Su′²⟩/[k(k+1)])/(M||u||r)−m0|γ|。γ=0时常数border满射已排m=0，允许真模有内零，未假设正ground。\n\nMarkov n²及Cr=r(r+1)/(r−1)^3给归一u(0)=1的小区u≥1/2，重得d(1−d²)^k/(4M²)；非零γ的δ版及直积分更锐界条件正确。H106共物理cofactor规范下，v方向导数是⟨DZC,M13⟩，原H105互易在真γ=0给D=−ellJ，J=(k²−1)(k+1)m/k，未混不同k的独立工作归一。固定端类沿静态v参数的Hellmann–Feynman给λ′⟨Su,u⟩k=γ′k(k+1)m，需实际导数符号才判m号。此为新严格论证，无新科学运行/费用；不会凭其把旧正13谱输入当双零。\n\n发前唯一新末段4b17f381保持原dfc824全文逐字，根只核增量：对同一新RHS y=B^-1u，m y(0)=E−γ⟨1,y⟩k。真γ=0右边严格正，故m与y0同号；整盒右边有严格正下且y0区间避0时除法有向包m。沿用原已证逆，不重算谱，未暗授实际y0号。",
+      "index": "- R935 [常数border的非零共振积分及混合D](results/R935-the-constant-border-gives-a-nonzero-meridian-moment-at-an-exact-angular-resonance.md)：二次能量有向界、显式M/r下界和D=−ellJ。"
+    },
+    {
+      "key": "r938-a-two-sided-distance-graph-on-the-entire-unlabelled-physical-images",
+      "message": "R938: prove a two-sided complete-image distance graph obstruction with movable physical endpoints",
+      "map": {
+        "results/R938-a-distance-graph-of-unlabelled-landmarks-on-two-complete-physical-images.md": "ec3480564581ee5fd3f8f35edf35389114b4c836"
+      },
+      "title": "两完整未标记实体的双向距离图及可动端阻断",
+      "open": "- [两完整像的双向弦图](results/R938-a-distance-graph-of-unlabelled-landmarks-on-two-complete-physical-images.md)：每真landmark在另一整像任意胞选伙伴，颜色可复用同胞；两侧真弦区间扩2e无交即删边，全彩团穷尽为空证明所有O(3)/平移的δE>e。双向密点细胞对某个正e有限完备，但不保证任给e<δE可检出。四面体显式相姿界和双可动实体SOC阻断用于新Cubic真实父；未把凸包面代替实际整末表面。",
+      "log": "根全文独核ec348056。紧致正像上最小刚体姿态存在；任同一姿态Hausdorff≤e会给所有颜色伙伴且每对弦差≤2e，故全彩团不存在严格推δE>e，允许反射、任材料伙伴及同胞重复。盒端点整数距离给有向区间；预算尽只记未决，参数改变必须重包位置。正δE的有限可检出证明以双向稠密landmarks、真非空细胞和所有区间超额→0，紧性产生零distortion对应并由极化延为O(3)，未误称任给阈值完备。\n\n四锚S的最小奇值s>0、双径≤D时，TT−SS条目≤3Dγ，k=9Dγ/s²<1给极因子Q及||T−QS||≤||S||k/(1+sqrt(1−k))；根逐步核其余伙伴误差和双向ell-net补项。宽胞的边区间相交不被当作同一实际伙伴选择。两物理端共享仿射列时，用完整胞内long chord支持下与short chord凸包+余球上给SOC阻断；必须覆盖所有赋值、原二进制数据再验整图，初末都可动。仅数学新证；下一真实实体计算将实做整数图，未称已有新δE证或完整厚度/等距。",
+      "index": "- R938 [双向整像弦图及移动实体的阻断步](results/R938-a-distance-graph-of-unlabelled-landmarks-on-two-complete-physical-images.md)：独立O(3)未标记下证与有限正分离可检出。"
+    },
+    {
+      "key": "r935-eight-sources-for-a-new-simultaneous-meridian-and-two-independent-physical-legs",
+      "message": "R935: select a genuine double meridian and continue two separately moving complete physical endpoints",
+      "map": {
+        "scripts/r935_both_augmented_meridians_on_a_new_simultaneous_octic_root_box.py": {
+          "blob": "da5523b10f68428c2c19743192e630a2d32d934f",
+          "bytes": 7771,
+          "sha256": "383a99613169b4b02097a1609b222d2375a6bfa0df340e7d729f97dc8909eb2d"
+        },
+        "scripts/r935_quartic_work_of_two_actual_regular_octic_jacobi_modes.py": {
+          "blob": "37626e6da63206c6100dd18813f8d628f4826f14",
+          "bytes": 7143,
+          "sha256": "29c2567f1918e92b067f390f8c359fbc742d6b07d61083d3ae1ffa91bcc417a0"
+        },
+        "scripts/r935_select_an_exact_simultaneous_third_and_thirteenth_meridian_and_its_mixed_cubic_ray.py": {
+          "blob": "12b46caeacaefa35d5b570f5b983c59ab4d33689",
+          "bytes": 5560,
+          "sha256": "e37b17bbd12d572118923170f17a54dc6589bdd5fb948720bf9e53d8cb1c8bf6"
+        },
+        "scripts/r935_analytic_first_three_meridian_position_fields_at_the_exact_ground.py": {
+          "blob": "0e990cafeaf2a851b4cecbd92fe812a64c8300ec",
+          "bytes": 5666,
+          "sha256": "e8ed02aac4857b30a216134bf8e2628188e83a5bcd10b9dd2af45ec3230de6e3"
+        },
+        "scripts/r935_the_complete_two_legged_binary_octic_for_the_simultaneous_meridians.py": {
+          "blob": "b5888d0147202baf49fef58485bbe8a69c29b374",
+          "bytes": 7705,
+          "sha256": "4137fd58e8011df59c35bfff45b012eb6202aeb83cf13e95ee8cda272755fe45"
+        },
+        "scripts/r935_move_both_complete_physical_ends_of_the_new_double_meridian_octic.py": {
+          "blob": "56f2ace9daea410575f37dfd361e6fbf8ec31ecd",
+          "bytes": 10823,
+          "sha256": "4f3d4db313049090f26d49a353bc28d67c7abf29a713bf3f312c55da3a7b1512"
+        },
+        "computations/run-r935-simultaneous-third-and-thirteenth-meridians-and-their-mixed-octic-motion.json": {
+          "blob": "21a91ea72e64bd7b8251857ac3ee4f9a67332105",
+          "bytes": 4273,
+          "sha256": "6b1fb46e07d425411dc2f8329f26da83dc4f6e93bb832645331c02b8504d3578"
+        },
+        ".github/workflows/visible-r935-simultaneous-third-and-thirteenth-meridians-and-their-mixed-octic-motion.yml": {
+          "blob": "211fea0f991340ba194c8f89bebea25eb5d3942b",
+          "bytes": 6582,
+          "sha256": "b22a6b0938053a8f017e32940a680074e3b022b2f0a066de35d30a1f1d4e66e5"
+        }
+      },
+      "title": "H106新真3/13输入与两个独立完整物理端的八件源",
+      "open": "- [H106新双模输入与真两腿](scripts/r935_select_an_exact_simultaneous_third_and_thirteenth_meridian_and_its_mixed_cubic_ray.py)：八源c2048c以真H99/六新odd归档起步，真二维收缩和12偶响应之后测混合四次；未证双零时仅保存实际二进制有限场，不授真模。新binary中体仅一次冻结g，两独立完整Cartesian端和S5+固定R拼接给同一C²时间位置；每端自己的整D、两O3及独立末径像差另真包。尚无新实际返回。",
+      "log": "稳定四核c878由terminal唯一整核：同T0两border、域外严格norm转移/失败新残差、加权二维自映收缩、12偶新真逆与zero primitive、极化三响应、两cofactor工作反次序/Euler及无平方根五次相容；已核711a weighted_mean(k−2)接口，analysis和selection实际physical_degree均54。根仅核cfg/WF与新增两物理核，不重复已核科学图。\n\n根全文读b5888d与eb41b6，并对Chart/jd/unary、read/anchor、FourierBody/true_diameter/squared_lower实际依赖逐项核。新径因子先严格正；Cheb/Fourier全材球盘二jet同一字段，自由Legendre×球谐和三W分量皆双端独立；同一二进制系数的有理径向包、整初D、归一有向Davenport两奇偶、真实末弦−整初D给独立全像下。训练采样D只用于提案，held以全初D向上取.1D重测自己的κ/球；参数全保存，新旧费用分开。根指出二腿必须空间R对齐后，最终56f2ace只补实际F(s,n)=Y0(1−S5(2s),n)和R Y1(S5(2s−1),Rn)，R=diag(−1,−1,1)，双方中点同X(n)、两时间jet为0；cfg21a91只改同entry SHA。\n\nWF211fea固定真H99 46708516823/15520706023/SHA84457…/302911723755ns与独立odd真15523974636/15605683690ns；source sha256绑定当前H106 Plan0e990与实际H105 weighted711。select保存真实静态/有限系数/费用档，shape只恢复同run正确档，失败也保已完成字段；双零未证不得称成功。八件仅新科学输入，无先验实际改进、有限完整等距、reach或两幅达标结论。",
+      "index": "- R935 H106 [真双模选择与双独立物理端八件源](scripts/r935_move_both_complete_physical_ends_of_the_new_double_meridian_octic.py)：真实新中体冻结g，完整S5/R拼接及各自有向端证。"
+    },
+    {
+      "key": "r938-eighteen-actual-moving-chord-and-implicit-area-trials-with-zero-retained-positions",
+      "message": "R938: record eighteen actual moving-chord and area trials with the physical endpoint unchanged",
+      "map": {
+        "notes/2026-12-01-r938-eighteen-proposed-changes-of-the-moving-chord-and-area-corrected-cubic-surface.md": "0fd9fe308cd0b500f3a8d7c25e0316164c1145c5"
+      },
+      "title": "Cubic9移动弦与隐面积的18真试0接受",
+      "open": "- [Cubic移动弦真18试0](notes/2026-12-01-r938-eighteen-proposed-changes-of-the-moving-chord-and-area-corrected-cubic-surface.md)：46723323889/15530134736，新2030460217484ns、3访18试0接受。原q2333cbd3/outer2fb3709f/gain.0098及两严幅完全未变，η1.031957/κτ1.775766/球1.857572仍失败。全时谱cover只覆盖指定有限材料且未计roundoff。后继从此实际档读18原拒因、将双向整像弦图接真位置大形，不重放旧试。",
+      "log": "根全文核0fd9fe30，并亲读run46723323889/job142914363935的R938_IMPLICIT_PULLBACK_FINAL及官方档。head e8d56ea80b960d412964d840bcd5a23817a9d010，19:45:01 success；官15530134736/686263B/SHA2563623eba39a8c7bea977520f3d56b606f34eb07a9f1b290ef5fa9e85e4107295a。实际3visits、18trials、0retained、新2030460217484ns，旧9/60/12的2010404932544ns独记。q2333cbd36b1e0ae9c837514c0e16020001cf429698337c1c45794fd50abcd2ad与outer2fb3709f8ba8d1697d9639a4b2f8551d7303357888c926a36dc33d4a3f54a5a4实际均不变。\n\n真两面积比.875577293518/.879956504158；η1.031956979386@1、κ*.097 1.775766120814@几何.969/物理.973313568975、球1.857571562073@.797953059514、minλ.314072617643。两有限label全时包[.3140664349625522,2.0321731113029675]/[.3140664349625522,2.030019239656131]无未决时间cell，但roundoff_to_native_observers_included=false且非全材料。因实体未动，整初D、真实两O3材>.3D及独立像>.0121的原分数证真实保留；根逐字比对输出三exact bounds与note。全部18逐次拒因在官state/history，stdout只总数，后继真实求形顺便原样读回，不捏造各分类或重算旧候选。全g/厚仍开。",
+      "index": "- R938 [移动弦/隐面积18实际试0接受](notes/2026-12-01-r938-eighteen-proposed-changes-of-the-moving-chord-and-area-corrected-cubic-surface.md)：两实体数组与严幅未变，完整原账和失败范围保留。"
+    }
+  ]
+}
