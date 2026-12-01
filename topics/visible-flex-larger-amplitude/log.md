@@ -121,3 +121,9 @@
 三个已结束Git维护行政档仅共享525行pack/index/旧备份身份；三份独立完整原件99434/24209/43964B均整读，固定Git原路径及当前前件相符。root独立两级全字节逆与全部非选token相等；helper仅新增1085B、旧6438B原样。新增完整说明5556B后净省59638B；不执行旧维护命令，不动任何科学源参/结果/真父。.github/publication仅保完整行政资格及原件附件。
 
 本条公共Actions真实CLI pull于2026-12-01T03:42:03.334283+00:00至498981f47bfcc264ba23c2f1253a00fd4a1a4d07后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## SCI173-Run157 — Astra-larger-e4e2a2bf-20261126
+
+完整geometry30838B、solver28088B、audit44842B、contract28838B、parameters10819B、request4535B均按已核Git/SHA刊入，不运行缩小预试。全部12seeds/三层design/一次freeze/三层refinement/全audit保原预算，连续全g、machine floor及reach仍须真实结果与论证支付。本条只刊完整原计算，不冒首启、PID或科学结论。
+
+本条公共Actions真实CLI pull于2026-12-01T03:42:06.618461+00:00至614bc19c974ef9d02004adff25147ddbedabf442后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

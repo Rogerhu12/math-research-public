@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T03:42:03.334283+00:00在公共Actions临时partial sparse clone真实git pull --rebase至498981f47bfcc264ba23c2f1253a00fd4a1a4d07；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T03:42:06.618461+00:00在公共Actions临时partial sparse clone真实git pull --rebase至614bc19c974ef9d02004adff25147ddbedabf442；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -48,7 +48,7 @@ root于2026-12-01T03:42:03.334283+00:00在公共Actions临时partial sparse clon
 
 - **R1232。** 原Airy帽全偶m≠2银行及真实Robin 2k/m；全阶formal静态共设计未证收敛/宏幅。
 
-- **R1234–37。** R1234真oscillator小幅静态非轴闭焊；R1235真平端口/标盘固定g电影δE>0。R1236指定有限腰的小支完整管reach>.80、D<5.36、δmat≥4f|σ|，宏幅未付。R1237光学均值判别非小角势的压缩非零偶模L² Fredholm，非全帽tame逆或宏幅可达。Run157全13件核阅完，行政与首启模板已main，科学六件待容量；Run156全原预算已完而误差未达标。
+- **R1234–37。** R1234真oscillator小幅静态非轴闭焊；R1235真平端口/标盘固定g电影δE>0。R1236指定有限腰的小支完整管reach>.80、D<5.36、δmat≥4f|σ|，宏幅未付。R1237光学均值判别非小角势的压缩非零偶模L² Fredholm，非全帽tame逆或宏幅可达。Run157全13件、manifest与首启器现均main；待以真实S/A一次首启，尚无实际科学run；Run156全原预算已完而误差未达标。
 
 - **R1238。** 全局旋转g/两真极的C²整球，真实II若统一有限角谱则轴对称；最高谐波单调量证毕。精确同极角有限F亦排；不排有限参数近似。继续无限谱真实宏幅返回。
 
