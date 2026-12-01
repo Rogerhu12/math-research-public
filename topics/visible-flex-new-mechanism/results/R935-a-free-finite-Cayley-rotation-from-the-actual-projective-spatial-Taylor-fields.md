@@ -83,3 +83,31 @@ $$
 The last coefficient is one since $h-Hf=1$. Thus each fixed rotation numerator supplies exact affine coframe rows in both complete XYZ numerators, including both position terms. The real first and second material derivatives of the whole field are obtained from the product and quotient rules for that same position. With numerator degree nine and the rotation vector of degree $m$, a common all-time polynomial degree $2m+11$ suffices for the full coframe numerator and its positive denominator. This count includes $h$ times both spatial derivatives and the two value terms. The denominator is still $(1+|u|^2)h^2\ge1/16$.
 
 At load one the two endpoints on the two conjugate legs are evaluated from $X+A(1)+HB(1)$. In the direct full-diameter calculation the two separately archived lists are summed after exact binary-to-rational conversion. The interval enclosure then multiplies the second displacement by $(3+n_z)/4$ on the actual latitude cell. The same position is used for all marked witnesses. An endpoint with a spatially varying $H$ is never identified with a single sum of the old Cartesian coefficients.
+
+
+## 5. Bounded circular proposals and exact angular Gram along a rotating latitude
+
+Take $z=n_z$, $\ell=1-3Ht/2$ and $k=\sqrt{3H-9H^2/4}$. The entire closed domain satisfies
+$$
+ k^2=(63-6z-9z^2)/64\ge 3/4,\qquad h=\ell^2+k^2t^2 .
+$$
+The two roots of $h$ are simple nonreal conjugates. At an interior latitude with $dH\ne0$, if $Y=X+Z/h$ has exact fixed Gram on any open time interval, clearing its real denominator is a polynomial identity. At a simple complex root $t_*$ the leading term of a material derivative in a direction with $dH\ne0$ is proportional to $Z(t_*)/(t-t_*)^2$, since $d_nh=f(t_*)dH\ne0$. Its squared Euclidean bilinear norm gives the necessary identity $Z(t_*)\cdot Z(t_*)=0$. A tangent $v$ along the same level has $d_vh=0$, so its corresponding pole condition is $(d_v Z(t_*))\cdot(d_v Z(t_*))=0$. Lower orders and cross terms impose further conditions.
+
+A first proposal has numerator $Z=t\ell V+t^2W$, with
+$$
+ V=z(0,-n_y,n_x),\quad W=z(e(1-z^2),(c+dz)n_x,(c+dz)n_y),
+$$
+where $c=(2\sqrt3+\sqrt{15})/8$, $d=(2\sqrt3-\sqrt{15})/8$ and $e=(\sqrt{30}-\sqrt6)/8$. The identity $(c+dz)^2+e^2(1-z^2)=k^2$ gives $V\cdot W=0$ and $W\cdot W=k^2 V\cdot V$. At a complex root $\ell=\pm ikt$, the value is therefore null. At fixed $z$, however,
+$$
+ (\partial_p W\mathbin{\pm}ik\partial_p V)^2=-e^2 z^2(1-z^2)^2 .
+$$
+This identifies an angular Gram obstruction for the symbolic first proposal before free XYZ changes. Binary approximations to its surds are read as the actual finite coefficients. The symbolic vanishing of the first residue is not a directed certificate about these rounded controls.
+
+A second proposal preserves the complete actual angular Gram. Fix a horizontal Cartesian unit vector $e_0$ and a sign $\epsilon=\pm1$, and set
+$$
+ U=X-e_0(e_0\cdot X),\qquad
+ V=2\epsilon k(e_0\times X),\qquad W=-2k^2 U .
+$$
+Then $X+(t\ell V+t^2W)/h$ is exactly the rotation of $X$ about $e_0$ with cosine $(\ell^2-k^2t^2)/h$ and sine $2\epsilon k t\ell/h$. This map has the original middle at zero, is bounded for every real $t$, and is smooth at both poles. Each genuine material latitude rotates rigidly, so $|Y_p(t,z,p)|^2=|X_p(z,p)|^2$ at every time. For either choice of pole sign, $W\pm ikV$ and its angular derivative lie in the same fixed complex null line in $e_0^\perp\otimes\mathbb C$. The trigonometric coefficients are globally smooth functions of $t,z$ since $h>0$. In a local continuous lift $\omega$ of their argument, $Y_z=Q(X_z+\omega_z e_0\times X)$ and $Y_p=Q X_p$. The remaining two Gram components acquire the terms $\omega_z(e_0\times X)\cdot X_p$ and $2\omega_z(e_0\times X)\cdot X_z+\omega_z^2|e_0\times X|^2$, respectively. Horizontal axes reverse under the previously prescribed half-turn, so both conjugate legs and their endpoints are evaluated on their own material labels. Material discrepancy, full curvature and both ordered normal-ball conditions still require those actual positions.
+
+The extra scalar functions are precisely $kX_i$ and $k^2 X_i$ for the frozen middle coordinates $i=1,2,3$. Their first and second derivatives use the positive square root of the same $k^2$. In the whole-domain endpoint enclosure the interval for $k^2$ uses both endpoint values and its unique possible interior maximum at $z=-1/3$. This multiplies the existing directed latitude enclosure for the actual coordinate $X_i$. The rotational seed uses only the exact binary integers $\pm2$ and $-3/2$ to combine these functions. Both proposals are subsequently allowed to change all six Cartesian derivatives through the same position dictionary, and along with those changes their initially known angular identities are measured again.

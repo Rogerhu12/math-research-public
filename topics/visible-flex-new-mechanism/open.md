@@ -101,6 +101,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938固定有限字典正隙](results/R938-rigidity-of-the-eight-control-helical-position-with-a-common-temporal-double-pole.md)追加：固定有限C²空间基、时间次数/胞数及g，任一刚体商幅≥d>0的共同双极类存在严格正的全g误差下确界。中心化近g弦界→有限时插值→有限维C²紧性和幅连续，限族与双谐刚性矛盾。未给数值，空间基/次数增长不在该统一界内。
 
+- [H89有界整纬新种](results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md)§5：k²=(63−6z−9z²)/64≥.75、h=ℓ²+k²t²。多项式V/W种仅付留数null而沿纬仍有明确负平方；另取V=2εk(e×X)、W=−2k²(X−e(e·X))为全实t有界真纬刚转，整个G精确但E/F仍实算。kXi/k²Xi真六迹和端区间入完整自由XYZ；不锁纬形或把刚轨材钟当精确柔性。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -29,3 +29,12 @@
 <!-- reviewed-publication-key: r938-positive-error-gap-for-the-fixed-finite-common-double-pole-class -->
 
 cc60f248cda1913b76789ec677a509b39b266483新节root全文手核：逐时扣同一个固定label的平移不改两幅；近g给整M位置C0统一界，m+1个时间点与固定正分母Vandermonde界中心化分子场。有限空间函数商去线性依赖后C2范数被C0控制，有限胞和系数取C2子序列，端拼接/精确g保留；两刚体商幅对整时间C0一致扰动连续。极限正幅与精确双谐刚性矛盾，仅得此固定类的某正隙，无机器精度或1e−6数值结论，后继实际全材正分母扩域继续。
+
+
+## 2026-12-01 — 有界真极点种与整纬角Gram精确的独立空间起形
+
+<!-- reviewed-publication-key: r935-bounded-pole-pairs-and-the-true-angular-gram-of-a-rotating-latitude -->
+
+e61bda04ec0c049cb6ad07d1b6381a8a785dd473仅追加§5，8ba7前缀逐字保。root核k²全域min .75，唯一内部max z=−1/3；h=ℓ²+k²t²。普通surds多项式种V/W同长正交只解首留数平方，实际沿纬下一条件为−e²z²(1−z²)²，binary实际系数仍单量。新的非截断kX字段把Y写为确切纬刚转cos=(ℓ²−k²t²)/h、sin=2εktℓ/h，因此固定纬G全时精确、同一pole的值/纬导落固定null线；E/F加项明确保留，非整g证明。
+
+新字典直接包含kXi/k²Xi和其同位置两导，区间取k²端值及−1/3最大后乘原严格X整纬包。所有字段和实际首二阶都可在主支继续变化；纯纬刚转不是连续柔性的完成证，宏幅/厚/整g仍开放。
