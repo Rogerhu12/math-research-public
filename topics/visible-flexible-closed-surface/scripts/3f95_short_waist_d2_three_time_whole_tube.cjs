@@ -46,8 +46,10 @@ function run(dir,fieldFile,out,radius,panels,budget,levels,timeCuts){
    Number.isInteger(timeCuts)&&timeCuts>=0&&timeCuts<=6))throw Error('invalid proof configuration');
  const hash=b=>crypto.createHash('sha256').update(b).digest('hex'),sources=Object.fromEntries(Object.keys(require.cache)
    .filter(k=>path.basename(k).startsWith('3f95_')).sort().map(k=>[path.basename(k),hash(fs.readFileSync(k))]));
- if(process.env.R395_TAYLOR_MERIDIAN){const kernel='3f95_short_waist_d2_equator_metric_taylor.cjs';sources[kernel]=hash(fs.readFileSync(path.join(__dirname,kernel)));}
- const identity={fields:d.tags,manifest:hash(raw),controls:g.sha,nodes:g.ids,material:N.id(d.chart.c),sources,panels,radius,axis,timeCuts};
+ const taylorArc=Number(process.env.R395_TAYLOR_ARC??0),taylorEndpoint=Number(process.env.R395_TAYLOR_MERIDIAN??0);
+ if(taylorArc&&taylorEndpoint)throw Error('choose one reference preload');
+ if(taylorArc||taylorEndpoint){const kernel='3f95_short_waist_d2_equator_metric_taylor.cjs';sources[kernel]=hash(fs.readFileSync(path.join(__dirname,kernel)));}
+ const identity={fields:d.tags,manifest:hash(raw),controls:g.sha,nodes:g.ids,material:N.id(d.chart.c),sources,panels,radius,axis,timeCuts,taylorArc,taylorEndpoint};
  const key=hash(JSON.stringify(identity)),rows=d.field.charts.flatMap((ch,j)=>ch.knots.slice(1).map((b,i)=>[j+3,i,ch.knots[i],b,[[0,64]]]));
  let state={key,identity,rows,alwaysDouble:true,progress:null,history:[{level:-1,angles:64,paid_numerator:'0',paid_bounds:{k:Infinity,normal:Infinity,rad:Infinity,ray:Infinity}}]};
  if(fs.existsSync(out)){state=JSON.parse(fs.readFileSync(out));if(state.key!==key)throw Error('different tube proof tree');}
