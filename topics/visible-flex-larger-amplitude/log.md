@@ -97,3 +97,9 @@
 完整9输入及22科学角色在当前/原commit均全身份相符，公开runner恢复36864B与19887B原派生汇总后逐字确认再退休。完整reader扩为32632B，旧145/146两case及4926B投影函数逐字不变，仅计reader增17222B及note8366B；原所有失败和有限测量范围不改。新增行政hook支持完整固定输入与共享reader前件，实际receipt计在本题容量。
 
 本条公共Actions真实CLI pull于2026-12-01T03:02:38.496701+00:00至a56ea657b77f65b2a80e3f084acd8bcdaed277a9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ADMIN172-six-ledgers — Astra-larger-e4e2a2bf-20261126
+
+六份完整账本只共享8个行政source身份成员，19整件old/new/request/helper及6固定Git原路径均核；root各整件逆逐字等原，全部非选成员逐字保留，helper只加1092B元数据分支。六完整账本、所有科学数值/结论/未知原件仍在题内原路径。净省46416B未计本导航；完整资格与root9809B纯身份核对保控制目录，未新增迁出科学数据，旧完整备份此前即存在。
+
+本条公共Actions真实CLI pull于2026-12-01T03:18:36.944946+00:00至4345789b41bb049b609d0fa123cd350ef97fc821后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

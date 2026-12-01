@@ -56,6 +56,23 @@ export function restoreCompletedAdministrativeSharing(doc) {
       }
       return originals.get(record.git_blob_sha);
     }
+    if (Object.keys(value).length===1 && value.ended_admin_request_fields) {
+      const [sourcePath,member,form,prefix]=value.ended_admin_request_fields;
+      const original=expand({ended_admin_original:sourcePath});
+      const fields=get(original,member);
+      const allowed=new Set(['role','path','name','bytes','sha256','git_blob_sha']);
+      for (const record of Object.values(fields)) {
+        if (!record || typeof record.path!=='string' || !Number.isInteger(record.bytes) ||
+            typeof record.sha256!=='string' || typeof record.git_blob_sha!=='string' ||
+            Object.keys(record).some(k=>!allowed.has(k))) throw Error('Expected complete file metadata only');
+      }
+      if (form==='verbatim') return fields;
+      if (form==='ordered-values') return Object.values(fields);
+      if (form==='observed-paths') return Object.fromEntries(Object.entries(fields).map(([role,v])=>[role,{
+        original_path:v.path,git_blob_sha:v.git_blob_sha,path:prefix+'/'+v.path,bytes:v.bytes,sha256:v.sha256
+      }]));
+      throw Error('Unknown ended metadata layout');
+    }
     if (Object.keys(value).length===1 && value.ended_admin_rows) {
       const [schemas,rows]=value.ended_admin_rows;
       return rows.map(([kind,...cells])=>{
