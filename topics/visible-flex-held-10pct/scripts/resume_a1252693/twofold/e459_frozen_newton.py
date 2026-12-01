@@ -30,6 +30,7 @@ def main():
     p.add_argument('--verified-outer',type=Path,help='A newly verified composite outer-dn.npz at the exact current pole input')
     p.add_argument('--native-binding',type=Path,help='Current composite native binding.json signed by the verified outer operator')
     p.add_argument('--allow-affine-anchor',action='store_true',help='Permit a predictor at the signed earlier native anchor and mark it as such')
+    p.add_argument('--factor-work',type=Path,help='Independent regenerable workspace for the complete shoulder QR')
     p.add_argument('--fractions',default='.25,.5,1')
     a=p.parse_args()
     if bool(a.verified_outer)!=bool(a.native_binding):
@@ -127,7 +128,7 @@ def main():
     read_tail(outer,allow_linear=not fresh)
     tj=a.out/'shoulder-tangent'
     cmd=[sys.executable,'-u',str(HERE/'shoulder_dn_jac.py'),'--source',str(a.source),'--packet',str(packet),
-         '--tail',str(outer),'--out',str(tj),'--workspace',str(a.out/'factor-scratch'),'--stream-boundary']
+         '--tail',str(outer),'--out',str(tj),'--workspace',str(a.factor_work or a.out/'factor-scratch'),'--stream-boundary']
     if not fresh:cmd.append('--allow-linear-end')
     subprocess.run(cmd,check=True)
     tf=tj/'shoulder-dn.npz';tr=json.loads(tf.with_suffix('.json').read_text())
