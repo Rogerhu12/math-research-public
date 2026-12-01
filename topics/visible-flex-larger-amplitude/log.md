@@ -85,3 +85,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 任意真实C²闭空间torus、两横Gram精确和reach≥.261时，Π1000 h在常数1附近的整个Cφ²半径.004邻域不可达；平行体/等周给M>8，Minkowski下界与全尾核界矛盾。两个真实端点的低模中点为1，真同周非圆截圈路径绕过禁区，reach>.29/δmat≥.60/δE>0均付；纵向共同g仍欠，非完成。
 
 本条公共Actions真实CLI pull于2026-12-01T15:52:09.034102+00:00至5b8e2350217f4d341121e6491ff51ba562643a4b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## READ160U2 — Astra-larger-e4e2a2bf-20261126
+
+按根README2新增Run160独立unit2 reader/config/workflow三件30170B，完整逐件已读；不改原unit1。全wrapper run/head/ZIP身份和原unit2 science单独核，恰三完整路径：原异常、ledger身份与worker状态。每件先metadata<100KB再逐字原文入真实public log，只实际身份receipt入Git，不放科学数据或Release。仅GET有界退避，无POST/dispatch/科学重算；完整topic census与每pull双README、NFF即时rebase保上游。main request INACTIVE，root待普通发布后只新独立分支status激活。
+
+本条公共Actions真实CLI pull于2026-12-01T15:52:14.809998+00:00至29a834bbf82a5fecbbed871f54458a02fc9c965f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -1,0 +1,67 @@
+{
+  "schema": "run160-unit2-three-original-small-reports-reader-input-v1",
+  "status": "INACTIVE_PREPARED_ACTUAL_ORIGINAL_ARTIFACT_BOUND",
+  "independent_branch": "visible-larger-run160-unit2-original-report-read",
+  "original_scientific_source": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "original_admin_source": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "underlying_original_run158_source": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_phase": "unit2-original-science-returned-administrative-binding-failure",
+  "original_run": 46631625352,
+  "original_attempt": 1,
+  "original_run_conclusion": "failure",
+  "original_raw_artifact": {
+    "artifact_id": 15484443081,
+    "archive_bytes": 27337342,
+    "archive_sha256": "0fd5272104096caf6696ce01e950af79083e635a2a907f37731c701366d61f25",
+    "scope": "Original complete unit2 raw; preserved, not fetched or reexecuted by this three-report reader."
+  },
+  "custodian_run": 46653663547,
+  "custodian_attempt": 1,
+  "custodian_head_sha": "bac92fb0c32ff273c6e5d31c8f927cf7e3c54d77",
+  "custodian_run_conclusion": "success",
+  "artifact_id": 15491087013,
+  "artifact_name": "run160-unit3-recovery-receipt-46653663547-1",
+  "archive_bytes": 165522,
+  "archive_sha256": "9c3db2d4ffe7402c4f96755ee51ca9de04650a7a188d212081d382b1983342f4",
+  "original_members": [
+    {
+      "path": "original-unit2-exception.json",
+      "bytes": null,
+      "sha256": null,
+      "identity_scope": "Exact complete member authenticated by the entire fixed original-preserving archive; its actual bytes, SHA-256 and Git blob identity are recorded at reading."
+    },
+    {
+      "path": "original-unit2-small-reports/certificate/actual_ledger_identity.json",
+      "bytes": 1186,
+      "sha256": "cd5967ef5ba3a1736dec25d6e7deece3112eaeafdf337c6ee323e34a9bec5bdc"
+    },
+    {
+      "path": "original-unit2-small-reports/certificate/worker_status.json",
+      "bytes": 1831,
+      "sha256": "4982cd24ce866e6608c8015e8dc05d2166c3d5b52657a11140ed51f57f1848d1"
+    }
+  ],
+  "destination_directory": "notes/run160-unit2-original-reports-46631625352",
+  "readme_git_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "root_pull_ledger_template": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。",
+  "source_adaptation": {
+    "original_complete_reader": {
+      "bytes": 18747,
+      "git_blob_sha": "fab9219f2e6c0ebe5fe64b3aba0697b13da8c3a3"
+    },
+    "original_complete_config": {
+      "bytes": 2495,
+      "git_blob_sha": "c38cf68325877effd8cff2bc5e8c6f62574532c7"
+    },
+    "original_complete_workflow": {
+      "bytes": 1628,
+      "git_blob_sha": "e6170cdd5480e84941174c3a121ca80a133fe41a"
+    },
+    "change": "Independent unit2 names/branch/marker; original unit2 and custodian wrapper separated; exact three paths; complete ZIP plus two declared member identities; bounded read-only GET retries; no POST or dispatch; complete topic-subtree census. The old unit1 reader is unchanged."
+  },
+  "repository_storage": "Only actual whole-original identities and reading receipt. Every selected original text byte is emitted in the actual public job log; no numerical report, ledger or archive is committed or released.",
+  "activation": "Root alone may publish these inactive files and activate the independent branch by changing status to ACTIVE_ACTUAL_ORIGINAL_ARTIFACT. No scientific unit is started, restarted or dispatched."
+}

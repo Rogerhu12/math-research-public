@@ -109,3 +109,5 @@ Run157三份已完成A1派生副本依根15精确退件，源参、原失败结�
 ## R1284：完整厚空间类的有限低模禁区
 
 任意真实C²闭空间torus、两横Gram精确和reach≥.261时，Π1000 h在常数1附近的整个Cφ²半径.004邻域不可达；平行体/等周给M>8，Minkowski下界与全尾核界矛盾。两个真实端点的低模中点为1，真同周非圆截圈路径绕过禁区，reach>.29/δmat≥.60/δE>0均付；纵向共同g仍欠，非完成。 [完整证明](results/R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md)。继续原非平靶与新的共同g设计，不能把低模线性插值的局部可达外推穿过禁区。
+
+Run160 unit2三原小件独立reader已准备：原science46631625352与保留原件wrapper46653663547严格分开；恰读异常原件、1186B ledger身份、1831B worker状态。全ZIP165522B/SHA9c3db2d4…先核，两个已知原件另核whole SHA；异常内容仍待实际观察，未猜404。main INACTIVE，新分支仅改status激活；原unit1不变，不会派任何科学任务。
