@@ -94,3 +94,9 @@
 - 真实K^-1整b列/Γb旧像和xb的普通差、四RNC递推及两线性+平方self费、完整N/mean/Gram差、原实际m/γω/χ/公共三次均核。原P1…5已消费，特别不再把P2算独立rho二次；余10P+11H+4mean+4b曲线=29行连原定义/支持与原全系统双向，不称位置有限。
 - root核全部阶梯依赖及四偏导−2D*/ell_b，整Zb*不含X；i/b两self同时用完整二次Gram差，不漏交叉项。真实Gflat=G0+2XH，原三rest mean的共同旧单位头给整分量QX首一2；root直接重推N_H(U)含−αμEv/r²，原Nw一次及无逆norm保双零/厚度。33同X行只取AF+XBF，未拆两系数，不迁Djet逆。stable仅(25)–(27)有限逆/分母界局部核范围如实留正文。
 - 4225已推main0c7a795c9fca7b7f65be5ecb0187ad07a67e182c/09:10:19.112912，真pull/read874eafcc5d796102ed2f4d3ee78af919cad8a572/09:10:15.620206，两README未变，题197043612B。私库08:56:40真reade6870fb913a160a50d4a19401df68c1d6023ca4d/规则QUEUE准。general D0的ell0原节点/高源与p0真实triple-A mean/固定K全minor接口并行继续，所有旧执行冻尾保持，普通ISP完成标准未达。
+
+2026-12-01 17:32 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4227 canonicaldfcb0d5f4403f4c5ab958037d991aceb284f83a0，17905B/883/SHA66b78cef5b35629ee325b44d30481f5c638ff1b113b195fd41170d1de353fe63。root全文1–450/451–883读，0数学程序/import/AST/FIRST。逐项核原H0…H4表、全P6 Taylor及同χ的P6−k3H4一次行；不反k3或D*，未商Ev低P5费保。核同QX的完整2×10理想模和全部45二阶子式Cij/Dij/bCij的显式ordinary式，不拆任何一次行。
+- root复用4223已全核的真实Sym5(M3) K'，新重核保留点i4/c0/d3全部K/κ/幅度；直接从两半权三次推ξ/upsilon/J式，重卷C/A/B及y²/y³全部五P回收，乘K'核Zb*、C2=3与self=1。重核实际G6、d/F/DU、τ-gradient及N_H(U)和DN，H0=1+X/H1=2+4X，cross2mod7。所有本cross叶分母非零，gb*=0明确不用于QX/物理解/头付款。
+- 原i/b两个self、原列差平方、完整P/H/mean的D/d/F/trace及同m/γω/χ尺度费保；其余33行、曲线/旧支持/共同三次继续同点。非零cross只是在明确不含gb逆的保留系数基上必要，未称对既有曲线/Jpos独立或完整模满秩/1成员。stable仅给定G/N末表局部核范围留正文。下一步联合全五行与原曲线/高源，旧冻结计算与已闭支不回播。
+- 4226已推maince8d4b8f6865ebc84cc14c0da494bc9e59b4c781/09:14:39.457089，真pull/reade74847f1709a2e5434241dccec2af81d3a4c1a53/09:14:36.142169，两README不变，题197117448B。私库08:56:40真reade6870fb913a160a50d4a19401df68c1d6023ca4d/规则QUEUE准。09:20:42只读pwd探针仍无可用环境，按根17继续纯推/API小文本+Actions真实git，不等环境；全311 BN/实际Hermite及三重A全10minor新桥、D0/ell0真实节点恢复继续。普通ISP未完成。

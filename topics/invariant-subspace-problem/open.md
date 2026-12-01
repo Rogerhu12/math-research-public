@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-full-b-column-4226-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-five-low-PH-4227-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4226严格总和二整互补分量已唯一恢复真实b列，并将原mean首一二次扩至全分量；原相容仍开。** [完整1168行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md)接4216四CRT，不倒Djet。原Ev修正保DP差，五个P1…5均以旧ell_b=3(2u−3)/(2r²)头依序恢复Bj；固定六项有限逆保任意nil，ell_b分母至多9。K^-1全列、Gamma_b实际像、xb、四RNC及完整self平方双向返；余10P+11H+4mean+4曲线共29行，另保Ev/定义/支撑/公共三次。P2已用于恢复B2，不再计独立rho二次。阶梯性给整Zb*不含最后查询X，四偏导为−2D*/ell_b且不倒D*。保i四低查询后真实Gflat=G0+2XH，i/b两个self及mean全部交叉费保；三个rest mean仍以旧单位组合给QX=X²+aX+b，无新单头/norm逆。原Nw为ell0+ell1X，ell1未付，完整无逆norm保双零厚面。辅助33行只除同一QX为AF+XBF，不拆系数；初始free2仅相对u,v,c1,c2,c3,rho,xc,xd,w，物理商非free且未称全位置有限。原实际chi/公共三次/γw、全部尺度和高P/H继续同点。4219开图及4223整临界Djet²/T30²三K/正乘adj非零必要式仍保；继续全高H/mean/真实曲线相容，旧JΦ及所有冻尾不重开。
+**4227严格总和二整互补新增五条真实低P/H一次行、完整2×10模及非零保留位置cross；全相容仍开。** [完整883行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md)承接4226整b列五P恢复；P2已消费，不复计rho二次。原H0…H3=Aj+XBj，H4另含χk3²，原P6=C6+2D*X+χk3³；同一实际χ给第五行P6−k3H4，全k3零面及D*厚度保。对整分量原mean首一QX，五行Lj及XLj形成固定2×10全模，全部45个二阶子式均有原普通乘子；Cij=bjLi−biLj、Dij=(aj−a bj)Li−biXLj+bibjQX，不反一次头/norm，不拆a+Xb。实际同K的w3帧/u1v3/保留点4,0,3全表、五P恢复及G/N给H0=1+X,H1=2+4X，cross=2mod7，故该保留基必要式非恒零。见证gb*=0，只评无gb逆的cross，不评QX/物理解或付款任何头；未称与曲线/Jpos独立。4226实际29/辅助33行、i/b双self/全Gram误差、其余高P/H、四mean、双方八曲线、全部支持及公共三次仍同一点联立；初始free2仅相对保留低查询/位置。续完整五线性与原曲线/高源，目标付款实际余头或排整层，旧JΦ及全部冻尾保。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 

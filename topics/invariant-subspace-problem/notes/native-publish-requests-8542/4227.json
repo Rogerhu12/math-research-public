@@ -1,0 +1,32 @@
+{
+  "number": 4227,
+  "message": "isp: derive five actual low P H linear rows and their complete ordinary two-dimensional module (4227)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-five-low-PH-4227-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-five-low-PH-4227-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4227 strictsum2五低P/H一次行及2×10全45ordinary子式，无gb逆cross非零；4226整b恢复/全QX/33同点余行与厚度保。4225 p0两真列/25余源与原PN五mean双向，4222 Hwt保、4215尾冻。4224 311整𝒟0 m/p、P2两头/十六偶奇续。4221 m0 C66及固定QQ R面闭、4220尾冻。全311 BN系数/三重A位置桥与D0/ell0节点恢复正续；各一般图未空。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4226严格总和二整互补分量已唯一恢复真实b列，并将原mean首一二次扩至全分量；原相容仍开。**",
+      "**4227严格总和二整互补新增五条真实低P/H一次行、完整2×10模及非零保留位置cross；全相容仍开。** [完整883行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md)承接4226整b列五P恢复；P2已消费，不复计rho二次。原H0…H3=Aj+XBj，H4另含χk3²，原P6=C6+2D*X+χk3³；同一实际χ给第五行P6−k3H4，全k3零面及D*厚度保。对整分量原mean首一QX，五行Lj及XLj形成固定2×10全模，全部45个二阶子式均有原普通乘子；Cij=bjLi−biLj、Dij=(aj−a bj)Li−biXLj+bibjQX，不反一次头/norm，不拆a+Xb。实际同K的w3帧/u1v3/保留点4,0,3全表、五P恢复及G/N给H0=1+X,H1=2+4X，cross=2mod7，故该保留基必要式非恒零。见证gb*=0，只评无gb逆的cross，不评QX/物理解或付款任何头；未称与曲线/Jpos独立。4226实际29/辅助33行、i/b双self/全Gram误差、其余高P/H、四mean、双方八曲线、全部支持及公共三次仍同一点联立；初始free2仅相对保留低查询/位置。续完整五线性与原曲线/高源，目标付款实际余头或排整层，旧JΦ及全部冻尾保。"
+    ]
+  ],
+  "indexEntry": "- **严格总和二互补的五条真实低P/H一次行、全2×10模与非零位置cross** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md)。完整883行纯证，P6−k3H4只正乘匹配实际尺度，保全k3零面；全部45二阶子式有原ordinary乘子。真实K/五P恢复/G/N全表给无gb逆cross非零，gb0见证不评QX或物理解；完整33同点源继续保，不称独立余维/有限/空，0执行。",
+  "logLines": [
+    "4227 canonicaldfcb0d5f4403f4c5ab958037d991aceb284f83a0，17905B/883/SHA66b78cef5b35629ee325b44d30481f5c638ff1b113b195fd41170d1de353fe63。root全文1–450/451–883读，0数学程序/import/AST/FIRST。逐项核原H0…H4表、全P6 Taylor及同χ的P6−k3H4一次行；不反k3或D*，未商Ev低P5费保。核同QX的完整2×10理想模和全部45二阶子式Cij/Dij/bCij的显式ordinary式，不拆任何一次行。",
+    "root复用4223已全核的真实Sym5(M3) K'，新重核保留点i4/c0/d3全部K/κ/幅度；直接从两半权三次推ξ/upsilon/J式，重卷C/A/B及y²/y³全部五P回收，乘K'核Zb*、C2=3与self=1。重核实际G6、d/F/DU、τ-gradient及N_H(U)和DN，H0=1+X/H1=2+4X，cross2mod7。所有本cross叶分母非零，gb*=0明确不用于QX/物理解/头付款。",
+    "原i/b两个self、原列差平方、完整P/H/mean的D/d/F/trace及同m/γω/χ尺度费保；其余33行、曲线/旧支持/共同三次继续同点。非零cross只是在明确不含gb逆的保留系数基上必要，未称对既有曲线/Jpos独立或完整模满秩/1成员。stable仅给定G/N末表局部核范围留正文。下一步联合全五行与原曲线/高源，旧冻结计算与已闭支不回播。",
+    "4226已推maince8d4b8f6865ebc84cc14c0da494bc9e59b4c781/09:14:39.457089，真pull/reade74847f1709a2e5434241dccec2af81d3a4c1a53/09:14:36.142169，两README不变，题197117448B。私库08:56:40真reade6870fb913a160a50d4a19401df68c1d6023ca4d/规则QUEUE准。09:20:42只读pwd探针仍无可用环境，按根17继续纯推/API小文本+Actions真实git，不等环境；全311 BN/实际Hermite及三重A全10minor新桥、D0/ell0真实节点恢复继续。普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md",
+      "blob": "dfcb0d5f4403f4c5ab958037d991aceb284f83a0",
+      "sha256": "66b78cef5b35629ee325b44d30481f5c638ff1b113b195fd41170d1de353fe63"
+    }
+  ]
+}
