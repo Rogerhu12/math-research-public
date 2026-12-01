@@ -1,0 +1,73 @@
+{
+  "number": 4205,
+  "message": "isp: exclude entire m-zero nu-square-zero face using true fifth P/N and actual six-column dual (4205)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-entire-mzero-nu-square-zero-fifth-source-exclusion-4205-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-entire-mzero-nu-square-zero-fifth-source-exclusion-4205-8542.md",
+  "priorPullReceipts": [
+    {
+      "kind": "local-environment-recovered-actual-pull",
+      "session": "Astra-ISP-8542378f-20261127",
+      "before": "dcb61a9f1e5dcd96d818cb935cc2de088151952e",
+      "startUTC": "2026-12-01T06:09:56.838136+00:00",
+      "priorRulesRead": "8366c9ba1b373c63ac2430b2575a6338b22c8f89",
+      "pullReturncode": 0,
+      "pullEndUTC": "2026-12-01T06:10:19.240251+00:00",
+      "after": "681d2cc1d3e6b84a85b6e044c4c4a016c20646fd",
+      "afterLocalHead": "681d2cc1d3e6b84a85b6e044c4c4a016c20646fd",
+      "utc": "2026-12-01T06:10:19.240251+00:00",
+      "partialCloneFilter": "blob:none",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "rulesDiffReturncode": 0,
+      "rulesDiff": "",
+      "clean": true
+    }
+  ],
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 无数学运行；4194/4190/4184/4170全成不播，旧尾冻。私库05:57:34真pull/read0bfe1194ec3d3e0cf0470de74902e5366d81e98c，规则/QUEUE准确。终端恢复后盘满，06:20本会话两部分克隆迁/tmp留入口；本地NFF逐次pull，现同一结论由Actions终端续推。[本地已读记录](notes/2026-12-01-unit311-Xzero-4205-local-pull-history-before-terminal-relay-8542.json)。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4205整m0/X0由真P5/N5/原N*六列dual普通排空，ν只在全m0付款；旧X0 k/ell/E/Gram不迁，续m0 ν开。4204 strictsum2原P正规式付(H3,H4)/(E1,E3)共同理想/次数(4,3)/(3,1)，4201整JΦ闭/四列左逆保，续原P/H。4202 p0/q开χraw0保nil纯权核≤20，九原新输入待登记；4195 Fm闭及a/A/q/J/F−m仅p0付。旧必要源/4175闭/4171冻全保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4203 m0/X0真P4/N4同一Gram投影与第二高源相容；整面仍开。**",
+      "**4205整个m0/X0已普通排除，新ν仅在整个mraw0图付款。** [真P5/N5与实际六列dual](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-square-zero-true-fifth-P-N-six-column-dual-ordinary-exclusion.md)保全部非零T1及原D/trace：H3=T3−u3T0+a13T1/(2p)就是旧N*评价，五gi原N3/P3来源全保。真实T5常数−a14−a23及同一Gram投影π2给a14+p(π2+u3)=−δa；完整P5/N5未取ν商Taylor误差EP/EN保每项，EN含−2z(F+z)δa。两simple真实梯度保E0/N0/P0，以旧3bkVz正乘给RB/RC普通来源，不倒新移位行列式。Ω见证用真实六列det与gi平方，N*修正后的六配对全保g2/εΩ；显示原K dual及χ5(Z5)=γAλ⁵返1=A+νrawR，末1=A(2−A)+νraw²R²闭全厚度/∞。独立于4203 P4/4199 N4/4200 ell0/pure-A曲线。故只新付全m0的ν，旧条件k/ell/E/Gram单位不迁；停止一切X0子面后继，续ν开m0原N1/P2/八even/高PN。0数学执行，整个m0/311/ISP仍开。"
+    ],
+    [
+      "**4186整个m0/X0的纯t及三整参数面：**",
+      "**已关闭m0/X0的独立历史必要式保留。** 4186纯t≤280与三整参数面、4192 kB、4197 pure-A≤124/六列Gram、4199真N4、4200整ell0及4203真P4/N4第二相容/两头cover的全原费用保正文与本次完整快照。4205整X0排除仅依原五恢复、4192与4197实际N3/P3/六列；旧t2/t半/K、kB、ell/E和有限核不迁m0 ν开，成功不播/旧尾不续。"
+    ]
+  ],
+  "indexEntry": "- **整个311零首均值nu平方零面由真实第五P/N及六列dual普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-square-zero-true-fifth-P-N-six-column-dual-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-square-zero-true-fifth-P-N-six-column-dual-ordinary-exclusion.md)。完整未取ν商Taylor保T1/δa，旧单位正乘解两simple，原N*全部五误差与真实六列dual返常数1；最终平方提升保全部nil/∞。仅在整个mraw0付ν，不迁旧X0条件单位；整m0及ISP仍开，0数学执行。",
+  "logLines": [
+    "4205刊stable/root完整663稿，原5b58946f482ca8be1a5435aa9dcb34dcb3164077仅将两单$展示行改$$；canonical d18597051163b6ccac46a8f1b12420d97c91a225，16740B/663/SHA998cdd300b4e6bfe312428dceb2229aac2bdcd6e27d137fbcc52bcc894484c97。root全读且独推完整P5/EN各Taylor项、δa负号、显式EP/BN(T2,ε²及1C)、full m0 N梯度、3bkVz正乘、Ω/六pair及χ5/dual与末ν²提升。数学程序/import/AST/pilot/FIRST全0，整X0后继停止。",
+    "完整实际H3=T3−u3T0+c3T1的五gi保原N3/P3；真实T5/π2给a14+p(π2+u3)=−δa。全文(18)/(24)为未取ν商的EP/EN字面操作数，原D/d/F同动，EN余项−2z(F+z)δa和(q,w,r)差商全保；真实Π/Θ含原P5/N5及全部P0/P1/P2/N0/N1/N2/E0乘子。cB+tcC=−3Vz+3P0，(34)只用已付3bkVz给RB/RC，不倒带P0的det，也不把T1设零。",
+    "实际Ω见证ωΩ=d6detG5、εΩ=E6+d6 gᵀadjG5g属于J，全ν²乘积保。Z5=Y5−ωΩa5N*的六配对完整列明，W2项是−θg2非字面0；同一六列改N*三角det不变，完整原K dual及χ5(Z5)=γAλ⁵给显示常数1。全部旧条件逆正清回原后1=A+νrawR，末A(2−A)+νraw²R²整排I+(mraw,νraw²)。只付全m0 ν，不迁旧X0 k/ell/E/Gram；不依新P4/N4/ell0/pureA。所有历史必要界保归档，不再沿已空面计算。",
+    "4204实推4bb975fe410a0a225dae344c3894b6cb27e0ae47于06:08:40.885658，实际pull/read8366c9ba1b373c63ac2430b2575a6338b22c8f89于06:08:38.048514无规则差，run46588163299/job142439061424，topic195225377B/H9705/open29766。终端06:09恢复，现有blob:none部分克隆06:10:19.240251真pull/read681d2cc1d3e6b84a85b6e044c4c4a016c20646fd，两README无差异/clean；恢复终端git并提交小型本地出版驱动，凭证仅命令运行环境。九原χ0新源/输入尚未登记执行；续全m0 ν开/原strictsum2 P/H/χ0九原，普通ISP未完成。 本地容量metadata API返回403后未重做结论；容量核验改从已完整审计的4204树作全部git原对象大小差，精确保200MB/100KB限制，再继续既有未推提交的pull/rebase/push。 06:19工作盘满使一次rebase写index失败；06:20只迁本会话public/private部分克隆到有空间/tmp并留原路径符号入口，原提交/全部历史保留，续即时pull/rebase/push；数学从未启动。 本地31次已完成actual pull记录截至06:24:51.098518/read5f50720c09a6122086652ec175efadd756013c35均无规矩差，完整小metadata已保；高并发NFF仍即时循环，同一结论改由既有公开Actions终端续推，helper分支亦由本地git push上传，无API主分支写/无force/无数学重跑。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-square-zero-true-fifth-P-N-six-column-dual-ordinary-exclusion.md",
+      "blob": "d18597051163b6ccac46a8f1b12420d97c91a225",
+      "sha256": "998cdd300b4e6bfe312428dceb2229aac2bdcd6e27d137fbcc52bcc894484c97"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-local-terminal-publication-driver-8542.py",
+      "blob": "45c83dad0621738f04fb62e3f07f2ef20d5276ba",
+      "sha256": "4faa3272881d378839b5719919a54960c661231b1e5b718afc3ee32422b1ab43"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-Xzero-4205-local-pull-history-before-terminal-relay-8542.json",
+      "blob": "d9e83bfaa551720ccb64c2bf64e90cd13db43b37",
+      "sha256": "59f6ebed3815dd0abca4c6bf198d8f9cd2ae1f4f0b50a271df628bf85b71d280"
+    }
+  ]
+}
