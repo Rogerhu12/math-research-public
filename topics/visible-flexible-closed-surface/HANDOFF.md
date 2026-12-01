@@ -52,7 +52,7 @@ R262新1a6/三STL各4471284B/47MB证已交，Gram<1ppm但reach/D>.031099仅旧�
 
 04:52读公1093ae4b4ede461bbf03f7dbf3d72c2e4e20a155/私d341fec2074b4180720122815792905a2015786a新增公§17/私§16：环境/API失败退避仍继续，未完成不停；题未变。新门3fff6fcd，旧冻结runner规则退出不冒数学失败。
 
-最新规则核对：2026-12-01 06:22 UTC，公开完整直接解runner实际公pull/rebase 4e800548ce5f69f4a289c73f38c2865fb8d8aa53；私成功pull 09244ddfd5020d4207a1279ee57b6d97b8a154a8。三README无差异，本题QUEUE仍本会话进行中；run46589360338。
+最新规则核对：2026-12-01 06:22 UTC，公开完整直接解runner实际公pull/rebase a5202bf7f948fc8e0736fd7834e503b06716a39a；私成功pull 44d03e364e72279f4dbe2b774fdedcdba7a7ad39。三README无差异，本题QUEUE仍本会话进行中；run46584822968。
 
 另short05:54:19真pull公9a36010a88e4f3ab323aa33258ef60c277aad558/私e39d1ada439d60438e38c2cdf268cd907f20bfc9；recovery05:45:30公b01cfd3e07f66ba3affe240222b40b7b2310e9a6/私6537bc9139bd2fcc6fc3b2e971204f3d126c8a05，3README/自己QUEUE无差。每次只读规则差异立即照办，读HEAD入H，至少每小时真双pull，下一≤07:12 UTC。
 
