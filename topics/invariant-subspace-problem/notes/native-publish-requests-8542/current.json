@@ -1,32 +1,52 @@
 {
-  "number": 4230,
-  "message": "isp: recover entire Dzero ellzero311 nodes and actual Gram in relative free-four core with ordinary units (4230)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-Dzero-ellzero-free4-4230-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-unit311-Dzero-ellzero-free4-4230-8542.md",
+  "number": 4231,
+  "message": "isp: register unique complete fixedK four Hankel minors literal-one FIRST and all ordinary return inputs (4231)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-full4-Hankel-FIRST-4231-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-full4-Hankel-FIRST-4231-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4230 311整𝒟/ell0节点差/Gram/整h1与a0普通闭，实际mean唯一Y、两参数相对free4，Θ²/全15/高PN保，整层未空。4229 strictsum2八曲线/全13行/首一15与厚层，4226–27全QX/高源续。4228全311 BN/三重mean、p0全10位置minor/三支持；4225全25/Hwt/4215冻保。4224整𝒟0两头、4221 m0 C66保。新两A位置及全四Hankel输入续。"
+      "- 外均值5：4231 strictsum2固定K全四Hankel唯一1 FIRST已登记，待真实回执，未预报成员；4229八曲线/13行/首一15及厚层、4226–27同点高源保。4230 311整𝒟/ell0节点/Gram/整h1与a0闭，mean唯一Y/两参数相对free4，Θ²/全15/高PN保，整层未空。4228全311 BN/mean、p0全10位置minor；4225全25/Hwt/4215冻、4224两头/4221 C66保。新两A S81输入续。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4231按已修stdin launcher登记唯一全四源FIRST，实际回执未返；4220 φ62/φ2及全尾冻，[回执](notes/2026-12-01-unit311-C85-all-fields-FIRST-timeout-8542.json)，4214不播/4215冻。终端09:51仍失效，API+Actions续。私库10:02 pull超时不计成功；10:07:34.308382真pull/read1801c623257f2d12d1fd6a848dedafdb7f1077d5，根/QUEUE准确。"
     ]
   ],
   "openLines": [
     [
-      "**4224一般不等311的整𝒟=κδx²=0层已付原m/p，并有真P2两头覆盖和完整高PN偶奇桥；该层仍开。**",
-      "**4230一般不等311的整𝒟=ell=0面已付节点差/实际Gram并完成两参数相对四维恢复；整个该面仍开。** [完整1269行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md)只在I+(𝒟,ell)使用新单位；4224整𝒟0的m/p、P2两头和十六高PN偶奇桥保留。真P2给V·K*=3mz²，节点同值以常数25普通证书闭，五行Gram含全odd平方误差付款。共同节点三次付n/h/(3h−1)/(h+1)，两真N节点恢复F/M且不反F−m；整h1由两固定3/4次及全误差闭，整a0用两个端点普通1相乘接βγ源闭，nil保。真实矩恢复n/F/σ/π及明确S(h,Z)逐因子旧像；全D/d2/trace先用实际M，再保匹配行。两个实际mean和含4R_M费用唯一恢复Y，保两U根与Θ²=0；初始基1,U,Θ,UΘ仅相对(h,Z,m,κ)，未知βγ逆只在原qY源后付款。全十五真实源、δΨ、固定K/germ、所有高PN与κHiHj厚度继续，不删Θ/Hi。非零纯基曲线及Q0/GM/GE都有原ordinary身份，未倒任何未知头/必要式，未声称独立或全局有限/空。整𝒟0其它ell图仍按4224两头继续，4214/4220/4215旧冻尾不回播。"
+      "**4229严格总和二整互补的八条真实曲线余式、Hankel方向与完整十五次头零层；全相容仍开。**",
+      "**4231严格总和二固定K全四Hankel唯一1 FIRST已登记，未有数学结果；全原相容仍开。** [完整753行输入/普通桥](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md)绑定517行源码和94行exactJSON；全部六K回乘、四有限/四∞源先成，再按012/013/023/123全标签QQ[w] Euclid，gcd1也继续全四，四行除尽后仅检验字面1。成功须同120s/1GiB内实际展开两primitive图四源普通1及常数DEN并返FINAL；非成员保整个g/重数/标签，不选根或追加域扫描。只机器核固定四源层；全Sym3子式、八头1、X+C原R/QX恢复和raw K/双self/mean/公共尺度为预写有限普通桥，不冒机器全物理消元。4229原四曲线↔八R、同QX全13行/26列、F开恢复与整Φ15/N厚层继续有效；原i位置/幅度/κ的1=W0k+θ不取范数。4226–27全部33行/高PN/四mean/双方曲线/支持、Djet²及k3零头均保，五P已消费不复计rho二次。无成员/满秩/全局F单位/原位置有限或空结论，所有冻尾不播；只待本次真实返回后按准确边界继续。"
     ]
   ],
-  "indexEntry": "- **311整交差平方零且simple交边零的完整节点、Gram单位与两参数相对四维恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md)。完整1269行纯证；实际节点差/Gram、整h1/a0及所有新分母有原ordinary证书。真mean和含全trace费用唯一恢复Y，初始free4保Θ²与两U根；原15/高PN/K/germ及实际M匹配继续。非零纯基必要曲线与Q0/GM/GE保，不称绝对有限或空，0执行。",
+  "indexEntry": "- **严格总和二固定K全四Hankel子式的唯一1 FIRST输入及完整普通回返** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md)。753行定义绑定517行源码/94行exactJSON；全四先形成并扫描，完整两primitive图四乘子及常数DEN在同120s/1GiB预算，唯一目标1。预写全Sym→八头→X/实际曲线/原mean费用；登记时无数学结果，不预报成员或空性。",
   "logLines": [
-    "4230 canonical194b40f021977bfd8df309dfd851096988284d67，34041B/1269/SHA6d01c63f6da5f702013ff0142e5d94707ee8cda43612671222c9c83583257dc4。root全文1–345/346–675/676–1020/1021–1269读，0数学程序/import/AST/FIRST。逐项重核真PB/EB/NB的D/trace与ell/odd费用、实际τ(TB DTB)、V·K*来源、节点同值常数25普通证书和原五Gram行列式，保δ²全厚度。",
-    "核移心三次、n/h/(3h−1)/(h+1)全部单位和两真N节点的F/M线性误差，不反F−m。核整h1所有support矩/mean/P2费用至固定F3/G4、完整模5三除及七列adj普通1；只整数矩阵取模不把含1/25原环取模。整a0核40a、两端点40b相乘接βγ普通来源、h1先付避免循环；a/β/γ/B/C及新纯因子只在I+(𝒟,ell)付款。",
-    "核h/Z全部矩恢复与KN/JN/PiN/DuN/S逐因子实际旧像，free8先用Mact形成D/d2/trace并保RM。核纯基曲线C=AK+BL全qU/qY误差与(1/2,1)非零23/64。最终mean和精确4RM−2σqY，Y唯一恢复/TN付款、Q0/GM/GE全普通式及84–85反向。初始free4只计U/Θ，未先倒βγ新像，原15/固定K/germ/高PN及HiHj厚度全保，未称整层有限/空。",
-    "4229已推main352253bd453f32d6263d5c31841880d143ae486a/09:56:03.769809，run46621452343/job142551952161，1次非快进后立即pull--rebase/再推成功；末真readbdc26a2bc7f1a0ec6e16ea91e04d80b5988a65f8/09:56:01.806027，规则根7995ed4/题5fbd905不变，题197328981B。私库09:34:48.959428真readb584c900/root/QUEUE准确。09:51环境仍失效，按根17续API小文本/Actions实际git。新全两A位置S81及全四方向Hankel普通输入静态准备，旧冻结身份不播；普通ISP未完成。"
+    "4231新输入统一登记：源码c9a27f7f9876e58fec068d47628d6adb809e7858，18536B/517/SHAf894f697da0cf088d99e76484bb4682790cd763df5941f30e84dd74a26c0ffe9；exactJSON51ec7e2bb60974426b161094b2a9e2e810e5d97a，1285B/94/SHA4a2a76acf57fd18f3c302a8ccb92e3b5a1981688739c7cb1bcf20f4959035a2d；完整定义c91ca35ca78b8ed813e4d307d8029a907fd1ffb7，18052B/753/SHA867c86fdba07131037eba278690c95822290294795d6bdb1473c22adf8e8fd7e。root全文逐行静读源码/JSON/定义，未import/AST/pilot/数学执行。",
+    "唯一invocation ISP-8542-20261201-strictsum2-fixedK-all-four-Hankel-one-FIRST，stem r150-strictsum2-fixedK-all-four-Hankel-one-first-8542。源码/stdin字节由既有2072281 launcher验SHA，JSON精确存-input.md；全部真实六K回乘/四有限及四∞minor在Euclid前形成，全四固定顺序和完整四标签，即使常数gcd也扫完，逐行除尽后唯一字面1。120s/1GiB/外135共含导入/全构造/两图普通回返/序列化，预装Python3.12.14/flint0.9在预算前，数学源只stdlib Fraction。",
+    "root核QQ多项式/divmod/extended-gcd标签不变量、degree15完整反转、固定坐标幂和有限几何级数、两图实际四乘子/真实DEN全展开回核；stdout≤64KiB仅短元数据，完整系数/标签/商余/RAM JSON仅临时及hash。核全16 Sym3子式运输、primitive普通胶合、八头1与X+C完整R/QX桥及原K/双self/mean/同尺度费用。机器层仅固定四源，后桥为预写有限纯证。失败/非成员/资源尾按真实范围保，不续任何旧冻结输入，不把workflow绿色作数学成功。",
+    "4230已推maine5ee6fec2d8dc1c8bb32061a126f71f94e52f048/10:01:15.149932，真pull/read2ebe598ea025e0345ea4e9863c96cb3ddd4d1e04/10:01:10.691337，根7995ed4/题5fbd905不变，题197411088B。私库1002 run46622550189/job142555774765 actualpull150sTimeout未成功；退避后1007 run46623386506/job142558675211于10:07:34.308382真pull/read1801c623257f2d12d1fd6a848dedafdb7f1077d5，rooted9/QUEUE准确。终端09:51失效按根17续。一般311新两A S81及𝒟/ell0真实E2/N2续，普通ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md",
-      "blob": "194b40f021977bfd8df309dfd851096988284d67",
-      "sha256": "6d01c63f6da5f702013ff0142e5d94707ee8cda43612671222c9c83583257dc4"
+      "path": "topics/invariant-subspace-problem/notes/r150-strictsum2-fixedK-all-four-Hankel-one-first-8542.py",
+      "blob": "c9a27f7f9876e58fec068d47628d6adb809e7858",
+      "sha256": "f894f697da0cf088d99e76484bb4682790cd763df5941f30e84dd74a26c0ffe9"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-strictsum2-fixedK-all-four-Hankel-one-first-8542-input.md",
+      "blob": "51ec7e2bb60974426b161094b2a9e2e810e5d97a",
+      "sha256": "4a2a76acf57fd18f3c302a8ccb92e3b5a1981688739c7cb1bcf20f4959035a2d"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md",
+      "blob": "c91ca35ca78b8ed813e4d307d8029a907fd1ffb7",
+      "sha256": "867c86fdba07131037eba278690c95822290294795d6bdb1473c22adf8e8fd7e"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "r150-strictsum2-fixedK-all-four-Hankel-one-first-8542",
+    "invocation": "ISP-8542-20261201-strictsum2-fixedK-all-four-Hankel-one-FIRST",
+    "sourceSha256": "f894f697da0cf088d99e76484bb4682790cd763df5941f30e84dd74a26c0ffe9",
+    "inputSha256": "4a2a76acf57fd18f3c302a8ccb92e3b5a1981688739c7cb1bcf20f4959035a2d"
+  }
 }
