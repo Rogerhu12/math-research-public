@@ -50,6 +50,7 @@ class Run(P.Run):
         logfile=self.directory/(label+'.log')
         selected,tail,last_linear=deque(maxlen=5),deque(maxlen=5),None
         self.last_zero=None
+        fixture_receipts={}
         env={k:v for k,v in os.environ.items()
              if k not in ('MR_TOKEN','PUBLIC_WRITE_TOKEN','GH_TOKEN','GITHUB_TOKEN')}
         child=subprocess.Popen(argv,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,
@@ -68,6 +69,9 @@ class Run(P.Run):
                 if not isinstance(row,dict):
                     continue
                 stage=str(row.get('stage',''))
+                if stage in ('actual-corotating-all-couplings-fixture',
+                             'actual-compact-edge-nonempty-physical-fixture'):
+                    fixture_receipts[stage]=row
                 if stage=='actual-registered-family-zero-complete-fixture':
                     self.last_zero=row['observation']
                 if stage=='actual-literal-complete-periodic-normal-direction':
@@ -81,7 +85,8 @@ class Run(P.Run):
                                'actual-complete-feasibility-restoration-start',
                                'assembled-literal-complete-periodic-normal',
                                'factorized-literal-complete-periodic-normal',
-                               'actual-corotating-all-couplings-fixture'):
+                               'actual-corotating-all-couplings-fixture',
+                               'actual-compact-edge-nonempty-physical-fixture'):
                     self.publish('Actual complete computation '+stage+' in '+label,row)
                 elif stage=='actual-complete-periodic-normal-assembly' and time.monotonic()-last_assembly>180:
                     self.publish('Actual full matrix assembly in '+label,row)
@@ -95,6 +100,13 @@ class Run(P.Run):
                     selected.append(row)
         code=child.wait()
         self.child=None
+        if code==0 and '--physical-fixture' in argv:
+            required={'actual-corotating-all-couplings-fixture',
+                      'actual-compact-edge-nonempty-physical-fixture'}
+            if set(fixture_receipts)!=required or any(
+                'per_phase_reference_material_KKT' not in json.dumps(row)
+                for row in fixture_receipts.values()):
+                raise ArithmeticError('missing real complete compact/corotating material KKT fixture')
         if report:
             self.publish('Actual scientific stage '+label,dict(returncode=code,
                 records=list(selected),tail=list(tail),log_sha256=B.digest(logfile)))
@@ -145,7 +157,7 @@ class Run(P.Run):
         solve='3f95_r262_corotating_registered.py'
         common=['--parent',parent,'--reference',reference,
                 '--family-factory',factory,'--family-inputs',parent,reference,
-                '--basis-rotation-rate',1,'--grouped-normal',
+                '--basis-rotation-rate',1,'--compact-edge',
                 '--component-coorientation','--normal-pose',
                 '--material-witness','triangle',
                 '--material-floor',.1846,'--material-headroom',.00003,
