@@ -1,0 +1,212 @@
+{
+  "schema": "ended-request234-administrative-source-table-sharing-v1",
+  "basis": "4fa2d26b6fe7d1e6086bcd6a4e61c2a9a781aef5",
+  "ordinary_cli_files": [
+    {
+      "role": "Share only an ended request's duplicate64-row administrative source identity table",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request234-two-worker-complete-chain-interface.md",
+      "name": "2026-11-16-request234-two-worker-complete-chain-interface.md",
+      "bytes": 27363,
+      "sha256": "efa676ac768ba96156c27e23fe0efdfd3a2a4034d7213f2336cce88dcd7c708b",
+      "git_blob_sha": "d3330eae14b5f666045ba6cce2f02c57cc24c693",
+      "expected_sha": "b9671f651c496d4134d29658b30069bd9403f21b"
+    }
+  ],
+  "required_existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs",
+    "bytes": 2828,
+    "sha256": "db6955a051a19a48d06b3f9db4e678b984e225a6fca09593908cd350c1bc926c",
+    "git_blob_sha": "939e156bde6c44af2aa8e0995488d9d725f9221d"
+  },
+  "required_control_attachments": [
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-16-request234-two-worker-complete-chain-interface.md",
+      "bytes": 35296,
+      "sha256": "9dec44ca7596d60d558068ec93fce7b53c5e6113f00479e3276c82707a780f15",
+      "git_blob_sha": "b9671f651c496d4134d29658b30069bd9403f21b",
+      "role": "Complete unchanged original interface Markdown; all scientific text remains in topic",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request234-two-worker-complete-chain-interface.md",
+      "name": "2026-11-16-request234-two-worker-complete-chain-interface.md"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/r556-current-C-two-worker-complete112-source-plan.json",
+      "bytes": 8472,
+      "sha256": "d301a8511cf768df9092b46ef30e456e4bd38acaa0e787f6233852083e9b209b",
+      "git_blob_sha": "8277b876849d2ff53b5217259e525d83b6f770a4",
+      "role": "Complete unchanged independent source plan; only identity rows are read, no source is generated or executed",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/r556-current-C-two-worker-complete112-source-plan.json",
+      "name": "r556-current-C-two-worker-complete112-source-plan.json"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/r557-current-C-two-worker-complete-consumer-source-plan.json",
+      "bytes": 56466,
+      "sha256": "a440c02e8845ee3946a441b48918a6869ffff97019ec27b8e25bb0b465a36792",
+      "git_blob_sha": "8c5da690de57ea99314f3e5004761a6e17e0731d",
+      "role": "Complete unchanged independent source plan; only identity rows are read, no source is generated or executed",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/r557-current-C-two-worker-complete-consumer-source-plan.json",
+      "name": "r557-current-C-two-worker-complete-consumer-source-plan.json"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/request234-complete-two-worker-metadata-source-plan.json",
+      "bytes": 8943,
+      "sha256": "e4cbeba644b06d9628872938cd5f5a4ce94b8997947397bb1cc34e166e5a145b",
+      "git_blob_sha": "4705a5adeaa09ac39ce38778a269e57f07c61717",
+      "role": "Complete unchanged independent source plan; only identity rows are read, no source is generated or executed",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/request234-complete-two-worker-metadata-source-plan.json",
+      "name": "request234-complete-two-worker-metadata-source-plan.json"
+    }
+  ],
+  "original_note": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request234-two-worker-complete-chain-interface.md",
+    "bytes": 35296,
+    "sha256": "9dec44ca7596d60d558068ec93fce7b53c5e6113f00479e3276c82707a780f15",
+    "git_blob_sha": "b9671f651c496d4134d29658b30069bd9403f21b"
+  },
+  "complete_independent_original_plans": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r556-current-C-two-worker-complete112-source-plan.json",
+      "bytes": 8472,
+      "sha256": "d301a8511cf768df9092b46ef30e456e4bd38acaa0e787f6233852083e9b209b",
+      "git_blob_sha": "8277b876849d2ff53b5217259e525d83b6f770a4"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r557-current-C-two-worker-complete-consumer-source-plan.json",
+      "bytes": 56466,
+      "sha256": "a440c02e8845ee3946a441b48918a6869ffff97019ec27b8e25bb0b465a36792",
+      "git_blob_sha": "8c5da690de57ea99314f3e5004761a6e17e0731d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/request234-complete-two-worker-metadata-source-plan.json",
+      "bytes": 8943,
+      "sha256": "e4cbeba644b06d9628872938cd5f5a4ce94b8997947397bb1cc34e166e5a145b",
+      "git_blob_sha": "4705a5adeaa09ac39ce38778a269e57f07c61717"
+    }
+  ],
+  "scope": "Only section4's64-row administrative source identity catalog is shared with its three complete independently published source plans. The four displayed fields are role, generated basename, stored source bytes and SHA256. Every scientific claim, actual parameter, source-generation contract, error, unresolved readback and every non-table byte remains literal in the same topic Markdown. No actual plan, source, scientific record, parent or prepared input changes.",
+  "ended_role_proof": {
+    "official_run": {
+      "id": 43888839185,
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "a04e5a75a147fdfe273542b2126003001c62ae93",
+      "event": "workflow_dispatch",
+      "run_attempt": 1,
+      "workflow_id": 420236967,
+      "created_at": "2026-11-16T14:44:05Z",
+      "updated_at": "2026-11-16T14:46:20Z",
+      "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/43888839185"
+    },
+    "retained_complete_evidence": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/results/R558-actual234-source-schema-preflight-stop-and-complete-readback-overflow.md",
+        "bytes": 21068,
+        "sha256": "35da0a1c797fb85d989bc41160d6c3d3fac80d1069880c3f7dec0dde8dc180fa",
+        "git_blob_sha": "06e0cdde03bb8e38a68f7dfcb27f5fa3eb870da9",
+        "unchanged_in_topic": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request234-official-run-binding.md",
+        "bytes": 2028,
+        "sha256": "61a215b672e59804af669d6df010a94b3050d014349006f05c04e36c2b60c6e8",
+        "git_blob_sha": "b6f8e70b61d43f40e3417a65d57c10278bbeab73",
+        "unchanged_in_topic": true
+      }
+    ],
+    "original_final_scope": "R558 explicitly records that request234 ended: source materialization returned0, then the old sampler schema assertion stopped before scientific input restoration; scientific work did not start. The107643-byte complete generation necessary object exceeded the original90000-byte limit and its body did not return. Those unknowns and failure records stay unchanged.",
+    "documentary_copy": "The exact64 identity rows are derived solely from the complete current plans' views entries, in original1+57+6 order. No baseline source, literal patch, application, output generation or scientific function is executed. The independent plans and their complete data remain unchanged in topic.",
+    "source_roles": "Source plan identity data may still be used by later source reconstruction; the actual complete plans are therefore retained unchanged. This proposal changes only their duplicated administrative display in the already-ended234 interface, and verifies its full original byte inverse."
+  },
+  "verified": {
+    "path": "notes/2026-11-16-request234-two-worker-complete-chain-interface.md",
+    "old": {
+      "bytes": 35296,
+      "sha256": "9dec44ca7596d60d558068ec93fce7b53c5e6113f00479e3276c82707a780f15",
+      "git_blob_sha": "b9671f651c496d4134d29658b30069bd9403f21b"
+    },
+    "sources": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/r556-current-C-two-worker-complete112-source-plan.json",
+        "bytes": 8472,
+        "sha256": "d301a8511cf768df9092b46ef30e456e4bd38acaa0e787f6233852083e9b209b",
+        "git_blob_sha": "8277b876849d2ff53b5217259e525d83b6f770a4"
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/r557-current-C-two-worker-complete-consumer-source-plan.json",
+        "bytes": 56466,
+        "sha256": "a440c02e8845ee3946a441b48918a6869ffff97019ec27b8e25bb0b465a36792",
+        "git_blob_sha": "8c5da690de57ea99314f3e5004761a6e17e0731d"
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/request234-complete-two-worker-metadata-source-plan.json",
+        "bytes": 8943,
+        "sha256": "e4cbeba644b06d9628872938cd5f5a4ce94b8997947397bb1cc34e166e5a145b",
+        "git_blob_sha": "4705a5adeaa09ac39ce38778a269e57f07c61717"
+      }
+    ],
+    "source_paths": [
+      "notes/r556-current-C-two-worker-complete112-source-plan.json",
+      "notes/r557-current-C-two-worker-complete-consumer-source-plan.json",
+      "notes/request234-complete-two-worker-metadata-source-plan.json"
+    ],
+    "table": {
+      "groups": [
+        [
+          0,
+          "views"
+        ],
+        [
+          1,
+          "views"
+        ],
+        [
+          2,
+          "views"
+        ]
+      ],
+      "header": "| 角色 | 实际generated basename | bytes | SHA-256 |\n|---|---|---:|---|\n",
+      "row": "| {role} | {output.file} | {output.bytes} | {output.sha256} |\n"
+    },
+    "original_table": {
+      "bytes": 9571,
+      "sha256": "eb121df4da3d53bc0ab54b15e8082193dd3438b75275ee9d2cc80ed1e73f9214",
+      "rows": 64
+    },
+    "new_bytes": 27363,
+    "saved": 7933,
+    "whole_inverse": true,
+    "non_table_bytes": 25725,
+    "non_table_sha256": "898eb5b8ec9295d53ba335cca3b44437aaec4e6a544c996f8b868b494661e40d",
+    "every_non_table_byte_identical": true
+  },
+  "reconstruction": {
+    "command": "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs topics/visible-flex-larger-amplitude/notes/2026-11-16-request234-two-worker-complete-chain-interface.md",
+    "original_table_rows": 64,
+    "whole_original_inverse": true,
+    "every_non_table_byte_identical": true,
+    "reader_growth_bytes": 0,
+    "details": "The existing reader checks each entire independent plan's known small byte length, SHA256 and Git identity, parses JSON only, formats role/output.file/output.bytes/output.sha256, and validates the entire original Markdown. It never interprets or executes source-plan applications."
+  },
+  "accounting": {
+    "old_note_bytes": 35296,
+    "new_note_bytes": 27363,
+    "new_reader_bytes": 0,
+    "net_topic_bytes_saved_before_H_log": 7933,
+    "not_recounted": "All prior158 capacity and NAV savings are excluded."
+  },
+  "protected_unchanged": [
+    "36/37/46/48/49/oldR48/RET63/75",
+    "All true recovery parents including the three retention65 volumes",
+    "All scientific sources, parameters, actual reports, original data and unique unknown state",
+    "All activeRun156 inputs, outputs and child108982; all prepared sources including155",
+    "All three complete plans, their literal patches, baselines and output descriptors",
+    "The complete original R558 failure/overflow report and official run binding",
+    "Every non-table byte and allH/open/log/index navigation"
+  ],
+  "operation": "Root retains the four complete original control attachments and applies only the complete Markdown replacement through ordinary terminal git with the exact expected_sha guard. The existing939e156 reader is required and is not rewritten. Root alone controls refs/main/H/log.",
+  "not_done": [
+    "No ref/QUEUE mutation",
+    "No scientific arithmetic, source generation, fixture, AST, compile, preflight or replay",
+    "No body at or above100000 bytes; no binary body, new split or scientific re-encoding",
+    "No original scientific or prepared file is changed or moved"
+  ]
+}

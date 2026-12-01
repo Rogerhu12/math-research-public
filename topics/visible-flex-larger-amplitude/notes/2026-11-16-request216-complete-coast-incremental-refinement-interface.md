@@ -106,21 +106,8 @@ receipt目录为 `source-views-coast483`。其中 original、resolution、modes 
 
 其plan完整记录每一个baseline的basename/bytes/SHA、精确替换前后文字、唯一出现次数、生成输出身份、schema与帧。源计划是公开源码说明，不是大科学结果的编码。
 
-|键|实际生成文件|bytes|SHA256|
-|---|---|---:|---|
-|union_metric|geometry_20261116_current_C_incremental_M_coast_live_query_complete_metric.py|56260|577a206b72456bedf54249350faa405ddef3e609fd2b385fdd3d207df62f6c46|
-|union_evidence|geometry_20261116_incremental_M_coast_fixed_target_metric_evidence.py|63173|38cb0a67efe0fd2da358c569fff67e019a659a6c4e438b025d82dfdabb190f68|
-|first_base|geometry_20261116_current_C_coast_ten450_original_or_refined_block_postsolve.py|67003|c2a9399489aa8bc66098a6bee1977faad7ac6a02735a294772e5e1aaddb3f751|
-|first_post|geometry_20261116_actual202_coast_ten450_parameter_block_postsolve.py|27101|5660378eed3f8c308c5765370e6521beefb46e7620e9e10240796fb203a35e74|
-|first_reader|root_20261116_actual202_coast_ten450_parameter_block_postsolve_necessary.py|11054|81d810566362dd7b8b307c378b94a26f423dd1ba2aff4cfed0f45b12b6e304af|
-|first_held|geometry_20261116_actual202_coast_ten450_parameter_block_postsolve_held.py|5609|eb13fc3039c4751149e5638807c7aae98e564da2cd27522bf1750be361c98873|
-|orchestrator|geometry_20261116_request216_actual202_coast_closed_postsolve.py|47243|a22d0bca225407702ecddf91991a59955008b8a3696232160a24bffa13861fd5|
-|resolution_post|geometry_20261116_current_C_same_far450_coast_postsolve_geometry.py|65740|3f0c4eb314528a07029b11c4f2fb3fb590da3506471ad70195aefcd5aed78454|
-|resolution_reader|root_20261116_current_C_same_far450_coast_postsolve_necessary.py|27459|02ea18ab6dce352c28332205cfc87a2d6927d864c730b665f36726c814936444|
-|resolution_held|geometry_20261116_current_C_same_far450_coast_postsolve_held.py|44092|653e6039fe79012575442678fc420015bbc87664fdcc121d165e6f85ad5cf8c1|
-|union_post|geometry_20261116_current_C_incremental_M_coast_postsolve_geometry.py|71899|419638c896ef6e14bc8b6faf937224545ed52fa48e42974cbca7dabe09c9d135|
-|union_reader|root_20261116_current_C_incremental_M_coast_postsolve_necessary.py|27491|6d2026f288edbb504f20a49edf58d41e9342e9dd5ba35c854f329a9353f6fb15|
-|union_held|geometry_20261116_current_C_incremental_M_coast_postsolve_held.py|44204|c99c7f58a451c12d229ef79ca02fdb610b61c6e81cb30361f50e5c6d55691466|
+<!-- ended-admin-table 0 -->
+13 行行政来源身份与完整原计划共用：[request216-complete-coast-union-source-plan.json](../computations/request216-complete-coast-union-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 新generator与原两generator都写实际 checkout 的 computations；所有目标必须原先不存在。不会改原文件，不用一棵缺少传递依赖的private导入树，也不把执行文件的HERE仍指回旧source。receipt目录为 `source-views-coast216`。
 
@@ -296,3 +283,5 @@ workflow report与reader使用相同实际帧；各原初始科学必要scope保
 本入口不把后置包围改善冒初点域证书，不改变原有限trace/native算法，不让metric/held成功成为新的精化前门，也不承诺三层足以使完整误差达到机器精度。真实完成、严格反证、unresolved、未起和资源/工程/运输失败均由未来R488按原记录承担。
 
 本批只有上表八件与R487 proof、本接口共十个公开文件。scratch manifest、完整diff和review展开源不作为科学数据额外归档。所有源单件<100KB；不复制原251文件，不将生成的33个完整视图重复入Git。
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/request216-complete-coast-union-source-plan.json","bytes":43828,"sha256":"2f6e33df0ffd858f925cff2b2484ec00f06c2da7e456fef14f55dc432a06f676","git_blob_sha":"858101cc59d4271dd52d7c8ba533f00d1f0587ad"}],"original":{"bytes":27739,"sha256":"b741632db5972cb1275ba1928f996fe3110727710835ecb832431e530a7a9475","git_blob_sha":"8ce62d968ccda2753c6025944884de240519ed58"},"tables":[{"header":"|键|实际生成文件|bytes|SHA256|\n|---|---|---:|---|\n","row":"|{key}|{output.file}|{output.bytes}|{output.sha256}|\n","groups":[[0,"views"]]}]} -->

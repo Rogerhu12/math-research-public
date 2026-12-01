@@ -1,0 +1,720 @@
+{
+  "schema": "four-ended-request-administrative-source-table-sharing-v1",
+  "basis": "47ff6a6c5362776d8a502f39acee8e8497221be5",
+  "ordinary_cli_files": [
+    {
+      "role": "Share only ended-request duplicate administrative source identity rows",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md",
+      "name": "2026-11-16-request239-same-call-cubic-complete-chain-interface.md",
+      "bytes": 23364,
+      "sha256": "c319a3f3351e16475dcb3b58d55fd18083971d7c3e9e2e95c5c2559a9dc7d170",
+      "git_blob_sha": "31db7e753a63007c903e56a89c23449d324bd880",
+      "expected_sha": "38b0e8f108759ff3b63306e703eb801c546ec3f0"
+    },
+    {
+      "role": "Share only ended-request duplicate administrative source identity rows",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md",
+      "name": "2026-11-16-request220-explicit-coast-base-complete-chain-interface.md",
+      "bytes": 37403,
+      "sha256": "b82f87e20868ffbe17902aa34d3e84972441bcbc9added0c302ef718b5f79faf",
+      "git_blob_sha": "c4eddbdfdbf35bca8c1eaf05a89ec256dc27edab",
+      "expected_sha": "fde857b06b97f6327bd7ea6dff6b236d460429c9"
+    },
+    {
+      "role": "Share only ended-request duplicate administrative source identity rows",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md",
+      "name": "2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md",
+      "bytes": 31618,
+      "sha256": "b0b24e4446a95436b6f5f25113609ebe6c885d8dbbddf7d5080e35c03cabece3",
+      "git_blob_sha": "5413e492ffefee92b521a8d8904dd61a06a7f4d6",
+      "expected_sha": "ec46967cfd84e4309cf2add464181c7ad9109b21"
+    },
+    {
+      "role": "Share only ended-request duplicate administrative source identity rows",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request216-complete-coast-incremental-refinement-interface.md",
+      "name": "2026-11-16-request216-complete-coast-incremental-refinement-interface.md",
+      "bytes": 26614,
+      "sha256": "ec67d89c8a3bd49a02d8ba113b46e6eb27c650690fa223b831ed7f019af2d7ee",
+      "git_blob_sha": "f9c14f7463f1b1dcf4986af1c05d1522c569b4ca",
+      "expected_sha": "8ce62d968ccda2753c6025944884de240519ed58"
+    }
+  ],
+  "required_existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs",
+    "bytes": 2828,
+    "sha256": "db6955a051a19a48d06b3f9db4e678b984e225a6fca09593908cd350c1bc926c",
+    "git_blob_sha": "939e156bde6c44af2aa8e0995488d9d725f9221d"
+  },
+  "required_control_attachments": [
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-16-request239-same-call-cubic-complete-chain-interface.md",
+      "bytes": 32770,
+      "sha256": "7e8bd4b3802863175751d292785e20c4dcf96deff33158f13c86ad0ad62e6c93",
+      "git_blob_sha": "38b0e8f108759ff3b63306e703eb801c546ec3f0",
+      "role": "Complete unchanged original interface; all non-table scientific text remains in topic",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md",
+      "name": "2026-11-16-request239-same-call-cubic-complete-chain-interface.md"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md",
+      "bytes": 41174,
+      "sha256": "8f9b1668760f47cddc228f0eccbf3a8562e9db7ae01dca3d8b0eec0307d671aa",
+      "git_blob_sha": "fde857b06b97f6327bd7ea6dff6b236d460429c9",
+      "role": "Complete unchanged original interface; all non-table scientific text remains in topic",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md",
+      "name": "2026-11-16-request220-explicit-coast-base-complete-chain-interface.md"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md",
+      "bytes": 34152,
+      "sha256": "78fad96f113b3027d7b328bb7dd9f33b813cc24e7d21a64f6c430ffb425b67f0",
+      "git_blob_sha": "ec46967cfd84e4309cf2add464181c7ad9109b21",
+      "role": "Complete unchanged original interface; all non-table scientific text remains in topic",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md",
+      "name": "2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-16-request216-complete-coast-incremental-refinement-interface.md",
+      "bytes": 27739,
+      "sha256": "b741632db5972cb1275ba1928f996fe3110727710835ecb832431e530a7a9475",
+      "git_blob_sha": "8ce62d968ccda2753c6025944884de240519ed58",
+      "role": "Complete unchanged original interface; all non-table scientific text remains in topic",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request216-complete-coast-incremental-refinement-interface.md",
+      "name": "2026-11-16-request216-complete-coast-incremental-refinement-interface.md"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/r570-same-call-cubic-complete-source-plan.json",
+      "bytes": 71198,
+      "sha256": "05513054b03e64c1d82c16db2458ec270e5364198dfa382c39fb81fed3128504",
+      "git_blob_sha": "a26e72326e6c6b4511cc0ed853309ff81c96f9b7",
+      "role": "Complete unchanged independently published original source plan; no applications are executed",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/r570-same-call-cubic-complete-source-plan.json",
+      "name": "r570-same-call-cubic-complete-source-plan.json"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/request220-complete-coast-base-native-source-plan.json",
+      "bytes": 65284,
+      "sha256": "6a74b9ba6746a2500314c38db5f6d6b5397c2d31daee23cf170bc8ca8a803d78",
+      "git_blob_sha": "8be3f90326c78a0bf6d1a1c5c31363725479de24",
+      "role": "Complete unchanged independently published original source plan; no applications are executed",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/request220-complete-coast-base-native-source-plan.json",
+      "name": "request220-complete-coast-base-native-source-plan.json"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/request218-complete-gzip-native-source-plan.json",
+      "bytes": 59344,
+      "sha256": "e641e3dd9a8362a019a26200941aaa187cc8847497f7b031f2615dd1deafc26d",
+      "git_blob_sha": "22b09960a23374ba45ca444485d2916a18ba1eb4",
+      "role": "Complete unchanged independently published original source plan; no applications are executed",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/request218-complete-gzip-native-source-plan.json",
+      "name": "request218-complete-gzip-native-source-plan.json"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/request218-current-C-zero-linear-source-plan.json",
+      "bytes": 75994,
+      "sha256": "75e231c1fef34d38e8bd80cc2ff296d9f104ced99b89a819879c24965674ab40",
+      "git_blob_sha": "f6993e1a91d4b3b31a2a999d64636da50cb74c89",
+      "role": "Complete unchanged independently published original source plan; no applications are executed",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/request218-current-C-zero-linear-source-plan.json",
+      "name": "request218-current-C-zero-linear-source-plan.json"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/request216-complete-coast-union-source-plan.json",
+      "bytes": 43828,
+      "sha256": "2f6e33df0ffd858f925cff2b2484ec00f06c2da7e456fef14f55dc432a06f676",
+      "git_blob_sha": "858101cc59d4271dd52d7c8ba533f00d1f0587ad",
+      "role": "Complete unchanged independently published original source plan; no applications are executed",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/computations/request216-complete-coast-union-source-plan.json",
+      "name": "request216-complete-coast-union-source-plan.json"
+    }
+  ],
+  "original_notes": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md",
+      "bytes": 32770,
+      "sha256": "7e8bd4b3802863175751d292785e20c4dcf96deff33158f13c86ad0ad62e6c93",
+      "git_blob_sha": "38b0e8f108759ff3b63306e703eb801c546ec3f0"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md",
+      "bytes": 41174,
+      "sha256": "8f9b1668760f47cddc228f0eccbf3a8562e9db7ae01dca3d8b0eec0307d671aa",
+      "git_blob_sha": "fde857b06b97f6327bd7ea6dff6b236d460429c9"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md",
+      "bytes": 34152,
+      "sha256": "78fad96f113b3027d7b328bb7dd9f33b813cc24e7d21a64f6c430ffb425b67f0",
+      "git_blob_sha": "ec46967cfd84e4309cf2add464181c7ad9109b21"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request216-complete-coast-incremental-refinement-interface.md",
+      "bytes": 27739,
+      "sha256": "b741632db5972cb1275ba1928f996fe3110727710835ecb832431e530a7a9475",
+      "git_blob_sha": "8ce62d968ccda2753c6025944884de240519ed58"
+    }
+  ],
+  "complete_independent_original_plans": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/r570-same-call-cubic-complete-source-plan.json",
+      "bytes": 71198,
+      "sha256": "05513054b03e64c1d82c16db2458ec270e5364198dfa382c39fb81fed3128504",
+      "git_blob_sha": "a26e72326e6c6b4511cc0ed853309ff81c96f9b7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/request220-complete-coast-base-native-source-plan.json",
+      "bytes": 65284,
+      "sha256": "6a74b9ba6746a2500314c38db5f6d6b5397c2d31daee23cf170bc8ca8a803d78",
+      "git_blob_sha": "8be3f90326c78a0bf6d1a1c5c31363725479de24"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/request218-complete-gzip-native-source-plan.json",
+      "bytes": 59344,
+      "sha256": "e641e3dd9a8362a019a26200941aaa187cc8847497f7b031f2615dd1deafc26d",
+      "git_blob_sha": "22b09960a23374ba45ca444485d2916a18ba1eb4"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/request218-current-C-zero-linear-source-plan.json",
+      "bytes": 75994,
+      "sha256": "75e231c1fef34d38e8bd80cc2ff296d9f104ced99b89a819879c24965674ab40",
+      "git_blob_sha": "f6993e1a91d4b3b31a2a999d64636da50cb74c89"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/request216-complete-coast-union-source-plan.json",
+      "bytes": 43828,
+      "sha256": "2f6e33df0ffd858f925cff2b2484ec00f06c2da7e456fef14f55dc432a06f676",
+      "git_blob_sha": "858101cc59d4271dd52d7c8ba533f00d1f0587ad"
+    }
+  ],
+  "scope": "Only six administrative role/basename/byte/SHA identity tables in four already-ended request interfaces are shared with five complete independently published source plans. All129 identity rows reproduce exactly. Every scientific argument, actual parameter, source-generation contract, actual result, failure, unresolved scope, unknown state and all non-table bytes stay verbatim in the same topic documents. The actual plans and all scientific sources remain unchanged.",
+  "ended_role_proof": {
+    "216": "R488 and official43819978588 completed/failure preserve actual completed sampler scope, BVP startup storage failure,98410-byte rules overflow and cleanup skipped. Only section4.3's13 generated-file identity rows change display. All real numerical observations and every unresolved/unknown scope are unchanged.",
+    "218": "R507 and official43830433500 completed/failure identify the original syntax/source-binding stop after successful five-layer source generation and before science. Only section3's16+13 source identity rows change display. Original literal display role labels are retained where they differ from source-plan role names.",
+    "220": "R506 and official43833995131 completed/failure identify the JSON-as-code dependency classification stop before the sixth layer's46views. Only section4's25 current-source identity rows plus6 reused identity rows change display. No candidate or scientific input is formed or changed.",
+    "239": "R571 and official43891863925 completed/failure identify the current-reader name mismatch during metadata initialization, before eleven-layer materialization and scientific input restoration. Only section11's56 planned source identity rows change display; the actual initialization failure and every later unstarted scope remain untouched.",
+    "retained_complete_evidence": [
+      {
+        "request": 239,
+        "path": "topics/visible-flex-larger-amplitude/results/R571-actual239-source-reader-binding-stop-and-complete-metadata-boundary.md",
+        "bytes": 18985,
+        "sha256": "ce1a4e7c05e227642fe8d627806ff14497730fc0131b5aaf4ba4bf83b841af75",
+        "git_blob_sha": "b7752836e64c1cccd1821127bceb30e00879335a",
+        "unchanged_in_topic": true,
+        "official_run": {
+          "request": 239,
+          "id": 43891863925,
+          "status": "completed",
+          "conclusion": "failure",
+          "head_sha": "e396395de8ed0c124cd481d85a32e795aa795812",
+          "event": "workflow_dispatch",
+          "run_attempt": 1,
+          "created_at": "2026-11-16T15:00:58Z",
+          "updated_at": "2026-11-16T15:01:23Z",
+          "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/43891863925"
+        }
+      },
+      {
+        "request": 220,
+        "path": "topics/visible-flex-larger-amplitude/results/R506-actual220-policy-JSON-source-classification-stop.md",
+        "bytes": 14881,
+        "sha256": "0fde227ace9b7e6a7cf49b13bccfd03a9bd77dc2d1f1021f07552bc9ca631695",
+        "git_blob_sha": "596df2d90c0401f468b00efbb64dc2cdc3ef917a",
+        "unchanged_in_topic": true,
+        "official_run": {
+          "request": 220,
+          "id": 43833995131,
+          "status": "completed",
+          "conclusion": "failure",
+          "head_sha": "3ea0620a199e08deb542eaca10b4cee2db5dd45b",
+          "event": "workflow_dispatch",
+          "run_attempt": 1,
+          "created_at": "2026-11-16T08:46:39Z",
+          "updated_at": "2026-11-16T08:49:35Z",
+          "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/43833995131"
+        }
+      },
+      {
+        "request": 218,
+        "path": "topics/visible-flex-larger-amplitude/results/R507-actual218-source-binding-stop-before-science.md",
+        "bytes": 18208,
+        "sha256": "5f33d33062ff4f3cc52599c59af6889e7db9efc65d9e2c284795f27a418775b5",
+        "git_blob_sha": "831e67a73f2cf0143fbdb457f93cb9c3d595bcbd",
+        "unchanged_in_topic": true,
+        "official_run": {
+          "request": 218,
+          "id": 43830433500,
+          "status": "completed",
+          "conclusion": "failure",
+          "head_sha": "0f101b697beb04db9bf6c225a488755e191f3a54",
+          "event": "workflow_dispatch",
+          "run_attempt": 1,
+          "created_at": "2026-11-16T08:20:32Z",
+          "updated_at": "2026-11-16T08:22:30Z",
+          "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/43830433500"
+        }
+      },
+      {
+        "request": 216,
+        "path": "topics/visible-flex-larger-amplitude/results/R488-actual216-complete-far-sampling-storage-stop-and-readback-scope.md",
+        "bytes": 26748,
+        "sha256": "8f85ed9e8605a18d66f123560d8c6dd9f2b3c6ffa1b18176e57297f370e45d01",
+        "git_blob_sha": "c33327c49fd1692eb68acc1d1eee4cbc7a0234e3",
+        "unchanged_in_topic": true,
+        "official_run": {
+          "request": 216,
+          "id": 43819978588,
+          "status": "completed",
+          "conclusion": "failure",
+          "head_sha": "634c4c85dbdb402965d5dc0bbc1ab756878ce87d",
+          "event": "push",
+          "run_attempt": 1,
+          "created_at": "2026-11-16T06:54:14Z",
+          "updated_at": "2026-11-16T10:20:05Z",
+          "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/43819978588"
+        }
+      }
+    ],
+    "original_source_plans": "The five complete source plans remain exactly at their current paths and full Git identities. They may still support later source reconstruction, so none is retired, rewritten or executed. Only their duplicated identity display in these ended interfaces is represented.",
+    "format_only": "The existing metadata-only reader formats role/key/output.file/output.bytes/output.sha256 and literal original display labels. It does not evaluate baselines, source patches, replacements, applications, generated programs or mathematics."
+  },
+  "verified": [
+    {
+      "path": "notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md",
+      "old": {
+        "bytes": 32770,
+        "sha256": "7e8bd4b3802863175751d292785e20c4dcf96deff33158f13c86ad0ad62e6c93",
+        "git_blob_sha": "38b0e8f108759ff3b63306e703eb801c546ec3f0"
+      },
+      "sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r570-same-call-cubic-complete-source-plan.json",
+          "bytes": 71198,
+          "sha256": "05513054b03e64c1d82c16db2458ec270e5364198dfa382c39fb81fed3128504",
+          "git_blob_sha": "a26e72326e6c6b4511cc0ed853309ff81c96f9b7"
+        }
+      ],
+      "source_paths": [
+        "notes/r570-same-call-cubic-complete-source-plan.json"
+      ],
+      "tables": [
+        {
+          "header": "| role | 实际新basename | bytes | SHA256 |\n|---|---|---:|---|\n",
+          "rows": 56,
+          "bytes": 10364,
+          "sha256": "5f009a6481646d498ef1fdbb9af7d1ca9f712515a8dfcf7121225fa6eb04e2bc",
+          "render": {
+            "header": "| role | 实际新basename | bytes | SHA256 |\n|---|---|---:|---|\n",
+            "row": "| {role} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n",
+            "groups": [
+              [
+                0,
+                "views"
+              ]
+            ]
+          }
+        }
+      ],
+      "new_bytes": 23364,
+      "saved": 9406,
+      "whole_inverse": true,
+      "every_non_table_byte_identical": true,
+      "non_table_bytes": 22406,
+      "non_table_sha256": "3b33bbc2e250c75fe1c327831f4a95302a9bbdc2da9edc5e00242f609c1cc3bc"
+    },
+    {
+      "path": "notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md",
+      "old": {
+        "bytes": 41174,
+        "sha256": "8f9b1668760f47cddc228f0eccbf3a8562e9db7ae01dca3d8b0eec0307d671aa",
+        "git_blob_sha": "fde857b06b97f6327bd7ea6dff6b236d460429c9"
+      },
+      "sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/request220-complete-coast-base-native-source-plan.json",
+          "bytes": 65284,
+          "sha256": "6a74b9ba6746a2500314c38db5f6d6b5397c2d31daee23cf170bc8ca8a803d78",
+          "git_blob_sha": "8be3f90326c78a0bf6d1a1c5c31363725479de24"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/request218-complete-gzip-native-source-plan.json",
+          "bytes": 59344,
+          "sha256": "e641e3dd9a8362a019a26200941aaa187cc8847497f7b031f2615dd1deafc26d",
+          "git_blob_sha": "22b09960a23374ba45ca444485d2916a18ba1eb4"
+        }
+      ],
+      "source_paths": [
+        "notes/request220-complete-coast-base-native-source-plan.json",
+        "notes/request218-complete-gzip-native-source-plan.json"
+      ],
+      "tables": [
+        {
+          "header": "| 角色 | 实际生成 basename | bytes | SHA256 |\n|---|---|---:|---|\n",
+          "rows": 25,
+          "bytes": 4725,
+          "sha256": "fa5952e07ae0e787ee5ca96e82bcfabfa8230da44a998dac5c85c269447d7166",
+          "render": {
+            "header": "| 角色 | 实际生成 basename | bytes | SHA256 |\n|---|---|---:|---|\n",
+            "row": "| {role} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n",
+            "groups": [
+              [
+                0,
+                "views"
+              ]
+            ],
+            "select": [
+              6,
+              7,
+              8,
+              9,
+              4,
+              18,
+              21,
+              36,
+              37,
+              38,
+              39,
+              5,
+              12,
+              15,
+              13,
+              14,
+              16,
+              23,
+              25,
+              26,
+              27,
+              32,
+              33,
+              34,
+              35
+            ]
+          }
+        },
+        {
+          "header": "| 角色 | basename | bytes | SHA256 |\n|---|---|---:|---|\n",
+          "rows": 6,
+          "bytes": 1047,
+          "sha256": "bd94140eb4a97710afe211cc114a9ca795d2e0b3c47a5874b9c667eea7ca4375",
+          "render": {
+            "header": "| 角色 | basename | bytes | SHA256 |\n|---|---|---:|---|\n",
+            "row": "| {role} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n",
+            "groups": [
+              [
+                1,
+                "views"
+              ]
+            ],
+            "select": [
+              0,
+              1,
+              6,
+              7,
+              9,
+              10
+            ]
+          }
+        }
+      ],
+      "new_bytes": 37403,
+      "saved": 3771,
+      "whole_inverse": true,
+      "every_non_table_byte_identical": true,
+      "non_table_bytes": 35402,
+      "non_table_sha256": "73e413f690e981f45cecdf9aa6c52a1ff328b05ab418c9a4752327b2933c8d57"
+    },
+    {
+      "path": "notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md",
+      "old": {
+        "bytes": 34152,
+        "sha256": "78fad96f113b3027d7b328bb7dd9f33b813cc24e7d21a64f6c430ffb425b67f0",
+        "git_blob_sha": "ec46967cfd84e4309cf2add464181c7ad9109b21"
+      },
+      "sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/request218-complete-gzip-native-source-plan.json",
+          "bytes": 59344,
+          "sha256": "e641e3dd9a8362a019a26200941aaa187cc8847497f7b031f2615dd1deafc26d",
+          "git_blob_sha": "22b09960a23374ba45ca444485d2916a18ba1eb4"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/request218-current-C-zero-linear-source-plan.json",
+          "bytes": 75994,
+          "sha256": "75e231c1fef34d38e8bd80cc2ff296d9f104ced99b89a819879c24965674ab40",
+          "git_blob_sha": "f6993e1a91d4b3b31a2a999d64636da50cb74c89"
+        }
+      ],
+      "source_paths": [
+        "notes/request218-complete-gzip-native-source-plan.json",
+        "notes/request218-current-C-zero-linear-source-plan.json"
+      ],
+      "tables": [
+        {
+          "header": "| 真实角色 | 文件 | 字节 | SHA256 |\n|---|---|---:|---|\n",
+          "rows": 16,
+          "bytes": 2948,
+          "sha256": "876099486aaec4af7c5c6563f7f5a5abc9dc97d39e6adbe28eaa0b47d0168279",
+          "render": {
+            "items": [
+              [
+                0,
+                "views",
+                6
+              ],
+              [
+                0,
+                "views",
+                0
+              ],
+              [
+                0,
+                "views",
+                1
+              ],
+              [
+                0,
+                "views",
+                9
+              ],
+              [
+                0,
+                "views",
+                10
+              ],
+              [
+                0,
+                "views",
+                11
+              ],
+              [
+                0,
+                "views",
+                12
+              ],
+              [
+                0,
+                "views",
+                13
+              ],
+              [
+                0,
+                "views",
+                14
+              ],
+              [
+                1,
+                "views",
+                12
+              ],
+              [
+                0,
+                "views",
+                23
+              ],
+              [
+                0,
+                "views",
+                26
+              ],
+              [
+                0,
+                "views",
+                41
+              ],
+              [
+                0,
+                "views",
+                44
+              ],
+              [
+                0,
+                "views",
+                7
+              ],
+              [
+                0,
+                "views",
+                8
+              ]
+            ],
+            "labels": [
+              "首次采样",
+              "首次 worker",
+              "首次 client",
+              "实际 legacy / full453",
+              "与该 legacy 成对的 hook",
+              "实际202准确十候选",
+              "首次两阶段 driver",
+              "首次两阶段 launcher",
+              "construction / binding pipeline",
+              "原 owned helper 的新来源",
+              "首次两阶段必要 reader",
+              "首次构造 policy",
+              "首次闭面 runner",
+              "首次闭面总入口",
+              "原采样必要 reader 的 gzip 视图",
+              "规则必要 reader 的当前 owner 视图"
+            ],
+            "header": "| 真实角色 | 文件 | 字节 | SHA256 |\n|---|---|---:|---|\n",
+            "row": "| {$label} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n"
+          }
+        },
+        {
+          "header": "| 角色 | 文件 | 字节 | SHA256 |\n|---|---|---:|---|\n",
+          "rows": 13,
+          "bytes": 2385,
+          "sha256": "0f9093675ebf9d4c95766a8a2a56df96c25444e8265247d3fa55ea1369a647a8",
+          "render": {
+            "labels": [
+              "same_far_owner",
+              "same_far_reader",
+              "same_far_post",
+              "same_far_post_reader",
+              "same_far_held",
+              "modes_owner",
+              "modes_reader",
+              "modes_post",
+              "modes_post_reader",
+              "modes_held",
+              "common_material",
+              "evidence",
+              "display"
+            ],
+            "header": "| 角色 | 文件 | 字节 | SHA256 |\n|---|---|---:|---|\n",
+            "row": "| {$label} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n",
+            "groups": [
+              [
+                0,
+                "views"
+              ]
+            ],
+            "select": [
+              20,
+              24,
+              45,
+              46,
+              47,
+              21,
+              25,
+              48,
+              49,
+              50,
+              37,
+              39,
+              40
+            ]
+          }
+        }
+      ],
+      "new_bytes": 31618,
+      "saved": 2534,
+      "whole_inverse": true,
+      "every_non_table_byte_identical": true,
+      "non_table_bytes": 28819,
+      "non_table_sha256": "e1c907d222e0a0e7862e9eadb30c5e33a84716471ab53124c68bced4244a8012"
+    },
+    {
+      "path": "notes/2026-11-16-request216-complete-coast-incremental-refinement-interface.md",
+      "old": {
+        "bytes": 27739,
+        "sha256": "b741632db5972cb1275ba1928f996fe3110727710835ecb832431e530a7a9475",
+        "git_blob_sha": "8ce62d968ccda2753c6025944884de240519ed58"
+      },
+      "sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/request216-complete-coast-union-source-plan.json",
+          "bytes": 43828,
+          "sha256": "2f6e33df0ffd858f925cff2b2484ec00f06c2da7e456fef14f55dc432a06f676",
+          "git_blob_sha": "858101cc59d4271dd52d7c8ba533f00d1f0587ad"
+        }
+      ],
+      "source_paths": [
+        "computations/request216-complete-coast-union-source-plan.json"
+      ],
+      "tables": [
+        {
+          "header": "|键|实际生成文件|bytes|SHA256|\n|---|---|---:|---|\n",
+          "rows": 13,
+          "bytes": 2091,
+          "sha256": "83e7fa26198f681a3d0853d6a94a7e50803e731b3457e57a31182d85234ef2eb",
+          "render": {
+            "header": "|键|实际生成文件|bytes|SHA256|\n|---|---|---:|---|\n",
+            "row": "|{key}|{output.file}|{output.bytes}|{output.sha256}|\n",
+            "groups": [
+              [
+                0,
+                "views"
+              ]
+            ]
+          }
+        }
+      ],
+      "new_bytes": 26614,
+      "saved": 1125,
+      "whole_inverse": true,
+      "every_non_table_byte_identical": true,
+      "non_table_bytes": 25648,
+      "non_table_sha256": "4bf0a8eaa2870e3851561dd6e2c45c33a9c3532419ca123ac6f9e60edf863c15"
+    }
+  ],
+  "reconstruction": {
+    "reader": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs",
+    "commands": [
+      "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs topics/visible-flex-larger-amplitude/notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md",
+      "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md",
+      "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md",
+      "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs topics/visible-flex-larger-amplitude/notes/2026-11-16-request216-complete-coast-incremental-refinement-interface.md"
+    ],
+    "full_original_inverses": 4,
+    "identity_tables": 6,
+    "identity_rows": 129,
+    "every_non_table_byte_identical": true,
+    "reader_growth_bytes": 0
+  },
+  "accounting": {
+    "notes": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md",
+        "old": 32770,
+        "new": 23364,
+        "saved": 9406
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md",
+        "old": 41174,
+        "new": 37403,
+        "saved": 3771
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md",
+        "old": 34152,
+        "new": 31618,
+        "saved": 2534
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-request216-complete-coast-incremental-refinement-interface.md",
+        "old": 27739,
+        "new": 26614,
+        "saved": 1125
+      }
+    ],
+    "net_topic_bytes_saved_before_H_log": 16836,
+    "new_reader_bytes": 0,
+    "not_recounted": "Prior158 packages, request234 sixth package and all NAV savings excluded."
+  },
+  "protected_unchanged": [
+    "36/37/46/48/49/oldR48/RET63/75",
+    "All true recovery parents including the three retention65 volumes",
+    "All scientific sources, parameters, actual reports, original data and unique unknown state",
+    "All activeRun156 inputs, outputs and child108982; all prepared sources including155",
+    "Every non-table byte and allH/open/log/index navigation",
+    "All five complete plans and all four original terminal result papers",
+    "Every scientific argument, parameter table, numerical observation, failure and unresolved/unknown scope"
+  ],
+  "operation": "Root retains all nine whole original control attachments and applies only these four Markdown replacements through ordinary terminal git with exact expected_sha guards. The existing939e156 reader is required and unchanged. Root alone controls refs/main/H/log.",
+  "not_done": [
+    "No ref/QUEUE mutation",
+    "No scientific arithmetic, source generation, fixture, AST, compile, preflight or replay",
+    "No body at or above100000 bytes; no binary body, new split or scientific re-encoding",
+    "No original scientific or prepared file is changed or moved"
+  ]
+}

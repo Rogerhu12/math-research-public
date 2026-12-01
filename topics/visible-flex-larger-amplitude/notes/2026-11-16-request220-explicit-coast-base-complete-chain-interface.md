@@ -127,44 +127,13 @@ prepare 写 actual202-coast-base-accurate-ten-model-recipe.json；binding 在真
 
 下面列出真正跨来源边界的输出；完整46件与六个未改角色由新计划及 request.native_registration.current_roles 定义。表中的文件不是新增 Git全文文件。
 
-| 角色 | 实际生成 basename | bytes | SHA256 |
-|---|---|---:|---|
-| candidate | `geometry_20261116_actual202_coast_base_zero_linear_gzip_accurate_ten_candidate.py` | 34123 | `237882e9fee9943e11b897c52118087753eb1d63e5c917e7382f14b5e8cb9399` |
-| first_driver | `geometry_20261116_actual202_coast_base_zero_linear_gzip_ten_full453_frozen450.py` | 34462 | `b754fc536d00e90e8e18ecb1f160bb01f635b0ba2b77b2f685a942b7df942d6c` |
-| first_launcher | `geometry_20261116_actual202_coast_base_zero_linear_gzip_ten_full453_frozen450_launch.py` | 20522 | `b3ce2f2ae7b018236d5a20e1d3177d1cfc337dc698e2939539a560e474bba08f` |
-| pipeline | `geometry_20261116_actual202_coast_base_zero_linear_gzip_ten_pipeline.py` | 32411 | `9eb74f161475e9822de5e9cdf2f2a813d2758e0e075a4b669f1d478bde7ecac8` |
-| first_owner | `geometry_20261116_actual202_coast_base_zero_linear_closed_owned_process.py` | 14823 | `9e0286e556bc7035c4254e1e5d3f09d1f96164a497e63e337cd38b6ab28db9b3` |
-| first_reader | `root_20261116_actual202_coast_base_zero_linear_gzip_two_phase_necessary_readout.py` | 31483 | `24722f29928729363dfb15c6518bdc03b9dcb1d1b401ffe85d64d7b1ad717fd9` |
-| first_policy | `geometry_20261116_actual202_coast_base_zero_linear_gzip_ten450_closed_parameter_policy.py` | 37983 | `b53971d929519f2a5367e8f77dce969e5faf11eb8e7bdb248fadb098bc612a26` |
-| first_post | `geometry_20261116_actual202_coast_base_zero_linear_gzip_coast_ten450_parameter_block_postsolve.py` | 27226 | `4c53c7008ea5744fecbf5e35f5c9a037ecd587395d26aff963b9d2d77d0e55f7` |
-| first_postreader | `root_20261116_actual202_coast_base_zero_linear_gzip_coast_ten450_parameter_block_postsolve_necessary.py` | 11213 | `8075d7e5f19d4144889da3465a2efd5fe183f70f77a9ffe9b07771dd75ffed46` |
-| first_held | `geometry_20261116_actual202_coast_base_zero_linear_gzip_coast_ten450_parameter_block_postsolve_held.py` | 5745 | `fc6bceb11912270c2a408bf9dc764926471b5b1d1680b24d8a54fb17954b2282` |
-| first_post_entry | `geometry_20261116_request220_actual202_coast_base_zero_linear_gzip_coast_closed_postsolve.py` | 47489 | `9c7af17273844fc221aeb923ada60b194f5a64bab4cb87d8bb2ff0bf11942b62` |
-| rule_reader | `root_20261116_coast_base_zero_linear_gzip_rule_resource_readback.py` | 17304 | `37c7015817f3b54ec9274d729b5f64330f0a130048190f857eaab724ea873de2` |
-| same_driver | `geometry_20261116_continuous_ten_coast_base_zero_linear_gzip_same_far_refinement.py` | 55367 | `1c475d152e8dba6374b51740a301b2c3daf4df053486fc515d1a5eaf67850595` |
-| same_owner | `geometry_20261116_current_C_coast_base_zero_linear_gzip_same_far_owned_launch.py` | 57287 | `f1aa0531ad774af5387439ac363c737611db4ac4e85966702b49e00b355ff7b8` |
-| union_checkpoint | `geometry_20261116_continuous_ten_coast_base_zero_linear_gzip_incremental_M_checkpoint.py` | 56007 | `0c2a3f1b3dd5abb456b486a7096bcf519548749fec04159f3e427c70b51d68fe` |
-| union_driver | `geometry_20261116_continuous_ten_coast_base_zero_linear_gzip_incremental_M_refinement.py` | 52056 | `5720889de98f1de7bd831e8129de99c024ddbdb3d5a175ddb49b2784f8b925d0` |
-| union_owner | `geometry_20261116_current_C_coast_base_zero_linear_gzip_incremental_M_owned_launch.py` | 77443 | `b8ff8aaa33704c17b263e688a98bd1ee711a5e02e59bdac1043d8de261ab0d86` |
-| union_prefix | `geometry_20261116_continuous_ten_coast_base_zero_linear_gzip_incremental_M_prefix_metric.py` | 32866 | `61fd16d0ad6d8c2b2ca3219145c1c0c32c8d831517619181b408dd805afcc76a` |
-| union_shared | `geometry_20261116_current_C_coast_base_zero_linear_gzip_incremental_M_shared_field.py` | 49595 | `ec325c73548b6408a2e27caaa16c357f218d743312e9ddf33cf8ad70268533ff` |
-| union_cut | `geometry_20261116_current_C_coast_base_zero_linear_gzip_incremental_M_accurate_cut_patch.py` | 26215 | `9ba570e3a82895f587606fd3476e3bad5c9aba7a56836eaace4436f3f16394e4` |
-| union_atlas | `geometry_20261116_current_C_coast_base_zero_linear_gzip_incremental_M_original_cuff_atlas.py` | 29536 | `a4fa054f4356656b2f092116d2f619e4cfe515fef4df74a76ffd7c7cd9388312` |
-| union_material | `geometry_20261116_current_C_coast_base_zero_linear_gzip_incremental_M_common_material_phase.py` | 38920 | `b3ea0f79b22aba21a6ced38888c03183ebd2a173aaa3a94b545168e538e84af1` |
-| union_metric | `geometry_20261116_current_C_coast_base_zero_linear_gzip_incremental_M_coast_live_query_complete_metric.py` | 56384 | `79e54ac8aeff419456fe262fe0a9d978439e0f790114ceded29a10694e28ad57` |
-| evidence | `geometry_20261116_coast_base_zero_linear_gzip_incremental_M_coast_fixed_target_metric_evidence.py` | 63265 | `ed224dad8729a56985e55fdf1ec502390ced932ca8f98af2cbef4db8b603d9fe` |
-| display | `geometry_20261116_current_C_coast_base_zero_linear_gzip_incremental_M_multitime_display.py` | 41881 | `a303b6520c34fed36dfdb2528fa59fc3a1cba93c26662cd6cc725e41dc55bff9` |
+<!-- ended-admin-table 0 -->
+25 行行政来源身份与完整原计划共用：[request220-complete-coast-base-native-source-plan.json](request220-complete-coast-base-native-source-plan.json)、[request218-complete-gzip-native-source-plan.json](request218-complete-gzip-native-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 六个完整复用实际218字节的当前角色如下。它们仍实际绑定并位于 current graph 内，而不是与两个失效历史 owner 混在一起：
 
-| 角色 | basename | bytes | SHA256 |
-|---|---|---:|---|
-| first_worker | `geometry_20261116_current_C_zero_linear_gzip_joint_native_worker.mjs` | 19447 | `3a048bc2c2e18f19516171f420510a2383519c1a0912aee237463c05f0eb778e` |
-| first_client | `geometry_20261116_current_C_zero_linear_gzip_joint_tail_client.py` | 23360 | `3870315a04182550272001150d4faf0b2511846a31643a592df2af54f85cfbdb` |
-| first_sampler | `geometry_20261116_current_C_joint_gzip_radial_sampling.py` | 71361 | `21032e3c4fef44b022a7d91394ff0269dcfd3f94f8ee1a9cab9a0696b2530eb6` |
-| base_reader | `root_20261116_current_C_gzip_sampling_scope_necessary_readout.py` | 57097 | `47a1c4438a2f1d66733daf46f10da2cbb0f65c4912822e0e42402033d05a4149` |
-| first_legacy | `geometry_20261116_current_C_zero_linear_gzip_joint_full453_physical_dn.py` | 65419 | `bf5e988d5bc40e3777533bc2e3abfc137b3609333fff9c923df55a0a76f0ad17` |
-| first_hook | `geometry_20261116_actual202_zero_linear_gzip_ten_live_full_DN_hooks.py` | 10766 | `503232498df942ff818c79e7f96d4a9e4c9d68d27fe91b9f8c1c1db1bee06516` |
+<!-- ended-admin-table 1 -->
+6 行行政来源身份与完整原计划共用：[request220-complete-coast-base-native-source-plan.json](request220-complete-coast-base-native-source-plan.json)、[request218-complete-gzip-native-source-plan.json](request218-complete-gzip-native-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 首 phase checkpoint 沿原43f动态 writer，实际 driver_source 是本次 b754fc53…；same-far phase 沿 bf7d writer，实际当前driver为1c475d15…；union-M 使用真正新0c2a3f1b… writer和5720889d… driver。实际native source closure、config、完整十词/数组与当前来源均逐层传递，schema相同本身不能授权旧loader吞入新client。
 
@@ -357,3 +326,5 @@ rules necessary和composition necessary分别为独立always步骤，规则读�
 本文件成文时不存在实际220结果。其实际结论预留R506，唯一终态日志读取责任归amplitude，运行中只低频jobs元数据。原211/R475与215/R486职责独立；已完成218/R507不重取日志。本次源文件、原参数、原规则与完整读回合同一经发布保持冻结，未来修订另立真实入口。
 
 主要来源：原205完整请求06ae0670…及97406字节子合同；实际218完整八件及R507；已刊R503准确新点政策；R494/R496真实三层noJ来源；R498完整账本存储；R499原规则必要表示；R442/R456/R457/R462/R463/R464真父和M合同；R437/R452首构造、R443/R447材料、R459准确测量与R461显示；R481准确coast域量词与R491原fullDN门。每个实际文件的完整来源身份由本次request/源计划直接约束，文内短前缀不替代该完整记录。
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/notes/request220-complete-coast-base-native-source-plan.json","bytes":65284,"sha256":"6a74b9ba6746a2500314c38db5f6d6b5397c2d31daee23cf170bc8ca8a803d78","git_blob_sha":"8be3f90326c78a0bf6d1a1c5c31363725479de24"},{"path":"topics/visible-flex-larger-amplitude/notes/request218-complete-gzip-native-source-plan.json","bytes":59344,"sha256":"e641e3dd9a8362a019a26200941aaa187cc8847497f7b031f2615dd1deafc26d","git_blob_sha":"22b09960a23374ba45ca444485d2916a18ba1eb4"}],"original":{"bytes":41174,"sha256":"8f9b1668760f47cddc228f0eccbf3a8562e9db7ae01dca3d8b0eec0307d671aa","git_blob_sha":"fde857b06b97f6327bd7ea6dff6b236d460429c9"},"tables":[{"header":"| 角色 | 实际生成 basename | bytes | SHA256 |\n|---|---|---:|---|\n","row":"| {role} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n","groups":[[0,"views"]],"select":[6,7,8,9,4,18,21,36,37,38,39,5,12,15,13,14,16,23,25,26,27,32,33,34,35]},{"header":"| 角色 | basename | bytes | SHA256 |\n|---|---|---:|---|\n","row":"| {role} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n","groups":[[1,"views"]],"select":[0,1,6,7,9,10]}]} -->
