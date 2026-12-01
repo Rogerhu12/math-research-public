@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **一般311不等非零基边：三minor共同覆盖、六原低源普通恢复与九条一次𝒟余式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md)。在条件Δ可逆图保全15原源及κ，六低源↔(P0,εB,εC,Rη,Rk,δxΨ)；完整九Ai+𝒟Bi及自由二次交理想(九行,𝒟Ψ)，不删δ²厚度、不付单minor、不宣有限或空。
+
 - **unit211 七原源唯一 FIRST／全448列已返后的 SIGABRT 与未返尾冻结** — [2026-12-01-unit211-seven-original-full448-FIRST-abort-and-freeze-8542.md](notes/2026-12-01-unit211-seven-original-full448-FIRST-abort-and-freeze-8542.md)。run46561771349/job142350737345，79.631173598秒/−6/RSS1025560KiB；6阶段至全448列，未返回S1^36、秩/成员和最后普通十标签。没有FINAL，不重跑或续消元，原图仍开。
 
 - **unit211／同HB整marked ΦR0未平方七原条件与整相位p18×β²唯一 FIRST** — [R150-appendix-unit211-marked-cubic-entire-zero-seven-original-unsquared-conditions-and-whole-phase-p18-beta-two-finite-input.md](results/R150-appendix-unit211-marked-cubic-entire-zero-seven-original-unsquared-conditions-and-whole-phase-p18-beta-two-finite-input.md)；[输入](notes/r150-unit211-whole-phi-zero-seven-original-p18-beta2-first-8542-input.md)。真N的两行/原HB未平方一次行、完整四维D的三mean及旧regular-trace P0全原回返；十标签/七支持保相位与nil。完整支持重数及全7×QQ基，只解预定a2 S0^18 S1^36；静审已成，运行待唯一真实回执。

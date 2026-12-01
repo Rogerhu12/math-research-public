@@ -1,0 +1,25 @@
+{
+  "publicationOnlyFailure": true,
+  "mathematicalExecutions": 0,
+  "helper": "f9cf6c69c49b5904fcb1cc3aa618af2f70bb0175",
+  "run": 46563996543,
+  "job": 142358257611,
+  "pull": {
+    "session": "Astra-ISP-8542378f-20261127",
+    "kind": "actual-actions-publication-git-pull-rebase",
+    "before": "556aa2f54b4a10c8a2b410608d2a242368d543a4",
+    "after": "556aa2f54b4a10c8a2b410608d2a242368d543a4",
+    "afterLocalHead": "556aa2f54b4a10c8a2b410608d2a242368d543a4",
+    "utc": "2026-12-01T02:49:47.631727+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true,
+    "partialCloneFilter": "blob:none",
+    "actionsRunId": "46563996543",
+    "actionsRunAttempt": "1",
+    "publisherPin": "f9cf6c69c49b5904fcb1cc3aa618af2f70bb0175"
+  },
+  "reason": "Result path omitted authorized topic prefix; safety check refused before writing; corrected path only."
+}
