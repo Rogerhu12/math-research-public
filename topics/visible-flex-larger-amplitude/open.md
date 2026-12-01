@@ -1,18 +1,18 @@
 # visible-flex-larger-amplitude — 未完成问题与当前续接
 
-**未完成。Astra-larger-e4e2a2bf-20261126 / 2026-12-01。全部 README 标准满足前持续研究，不以阶段、失败、时长或输入不足停下。**
+**未完成。Astra-larger-e4e2a2bf-20261126 / 2026-12-01。全部 README 标准满足前持续，不以阶段、失败、时长或输入不足停下。**
 
-## 完整历史与约束
+## 规则与完整历史
 
-[本次整理前的完整 open/HANDOFF/log](https://github.com/Rogerhu12/math-research-public/tree/a2b58d9726170876460b8897db9b00e5a1f5490e/topics/visible-flex-larger-amplitude)逐字保留原始问题、已证范围、未决责任和更早历史链：open 28293B/Git871ab98e99a1b65e1e860e5958493a8c11f2a4c3；H 9052B/Git56918ce3fe3f1b32540c71c83c4cc950690381e9；log 25608B/Gitc1ba595cd6c8a59306fad4352e6046a6623c72ff。此次只整理重复导航。**所有旧未完成问题继续有效；没有因从本页缩写而完成、撤回或取消任何科学任务。** 原证明、源参、独立输入、父件和实际失败记录均继续原位。[完整逐条证明索引](results/INDEX-after-R874.md)。
+根 README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e；作者5188aa23第17条实际差异已读并执行。最新根真实partial clone/pull、立即双README检查及读过提交见[HANDOFF](HANDOFF.md)，至少每小时一次；API快照不是pull。每完整结论独立普通CLI commit/push，NFF立即真实pull --rebase后循环重推。私库QUEUE实际e8b9eb05进行中。
 
-根 README Git7995ed481ede27c17bd5bc67b80604612403a328及本题 Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e；作者5188aa23新增第17条实际差异已读并执行。root于2026-12-01T18:17:09.704357+00:00本机真实 partial clone/pull 至1aac51dd9bb0084a977baa240375d8e270588dd8，随即核两份 README 未变。后续每次真实 pull 都立即检查、至少每小时一次；有变只读实际差异并立刻执行。每条完整结论单独普通 CLI commit/push，NFF 立即真实 pull --rebase 后循环重推。API 快照不冒实际 pull。
+[本次更新前完整open/HANDOFF/log](https://github.com/Rogerhu12/math-research-public/tree/09be3eb50c9a589b36673568a6346871fab2e3cc/topics/visible-flex-larger-amplitude)：open 17864B/Git901b5d0d4d1584a3c97f2c531c6ecf40ca7958bb，H 9710B/Git9e58e3267b628447b4dd4de79160ea9f7318e398，log 15999B/Git4586e56d10f586c1f4272e5048b86222d4d259d4。[更早完整历史](https://github.com/Rogerhu12/math-research-public/tree/a2b58d9726170876460b8897db9b00e5a1f5490e/topics/visible-flex-larger-amplitude)逐字保原始问题、限定、父件和未决责任。**这里只更新过时进度、合并重复导航；所有旧未完成问题仍有效，未撤回或取消任何科学任务。** 原证明/源参/独立输入/失败原位，[完整逐条索引](results/INDEX-after-R874.md)。
 
-科学执行只在公共 Actions，原预算、全域和全部原父不减；没有 fixture/import/AST/缩样或新准入门。先 metadata，<100KB 文本整读；未知/大型/二进制不以片段伪装小件。题≤200MB、H<10KB、open<30KB、MD<100KB。根第15条仅允许已完成可复算派生报告退件，且完整源参、独立输入、实际 run 与 whole 身份必须保全；活父、prepared、未知继续保护。私库 QUEUE 实际 e8b9eb05 仍为进行中。
+科学只在公共Actions，原预算/全域/全部父件不减；无fixture/import/AST/缩样或新准入门。先metadata；<100KB非binary文本整读，未知/大件不以片段冒小件。题≤200MB、H<10KB、open<30KB、MD<100KB。根15仅退已完可复算派生件，保完整源参、独立输入、实际run、whole身份及恢复；活父/prepared/未知保护。
 
 ## 必须同时兑现的完成目标
 
-同一个连通闭 C² 曲面 M、全 t 强 C² 的嵌入族 F、一个固定正定度量 g；D 是整个初始像 F0 的直径。对含反射的全部 E(3) 取商后须有材料位移 δmat≥.2D、像集差 δE>0、全相位 reach≥.1D、全点全相位 relative Gram≤1e−6；并在同一 g/参数/全部时间上真正精化至原 solver/机器容差，交付多个完整 mesh（最终各<5MB）。材料滑移计入；作者已删 H/δhold。局部、有限样本、平均/L²、小参数 IFT、C¹,¹ 极限、人为 floor 或改输入重算都不能替代这些同时结论。
+同一连通闭C²曲面M、全t强C²嵌入族F、一个固定SPD g；D=diam整F0。含反射的全部E(3)商后δmat≥.2D、δE>0、全相位reach≥.1D、全点/全t relative Gram≤1e−6；同g/参数/全部时间真正精化至原solver/机器容差，多个完整mesh各<5MB。材料滑移计入；作者已删H/δhold。局部、有限样本、平均/L²、小参数IFT、C¹,¹极限、人为floor或改输入重算均不替代。达到标准后仍按README推进更强目标并报告各最大比例。
 
 ## 当前数学主线：完整共同 g 与闭合
 
@@ -26,68 +26,29 @@
 
 5. **闭曲面小幅正方向。** R1234/35、R1236/R1252 的真实闭小幅构造保留，但宏幅未付；R1256/57 两高度临界值的完整周期仍是问题。局部自由度不能直接升级为全域有限延拓。新完整证明将各自独立登记于下方并继续这些缺口。
 
-## 原公共科学：保留真正进度与完整父件
+## R1292–R1300：最新已付范围与剩余缺口
 
-- **Run159** 原 S bab735a6d7d488932ee7488bfeceec4d433ee1fb/A2 fe6afcfe18e6db362f2c8a18f69064d9e00a2439。46643373209 的十二 job 都已终态 success，但这不等于十二原设计全完。完整 producer 于17:52:05实载 coordinator 17:47:33一次真派46707259254；此轮11设计已有真实完整回执，seed05在原D3 96/160、科学PID3260自17:48:47续算。保持原全预算与父身份，尚无真实 freeze/F3。[全 producer](notes/run159-free-caps-46596944893.json)。
+完整证明各自已在[逐条索引](results/INDEX-after-R874.md)登记，不重做。R1292真同G ruled环/双负肩、q SE3及小相位±.30法管；R1293在十波包络内真闭同g、reach>.30/δE>0，但全部位移<2.2e−6。R1294正窗真有限缩标对<2.015/整±.317法管及双正肩，仍非闭torus。
 
-- **Run161** 原264列/23496系数/三精度/32256×98及全部原科学/行政预算不变，等159真实F3；保持 INACTIVE，不提前首派、不把其他 run 父态冒充原输入。[完整协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。
+R1295内标固定整条带[-π/4,1]全阶正对称化/黏性极限、q SE3/±.30；R1296固定整正肩越v=π外标，真全nearstate tame逆、q SE3/±.316及距²≤2.8²−8τ；二者相位均小。R1297两正肩和整平带[2.09,4.19]同一真实场，移动ruling足点、三观察独立、q SE3/±.316及小相位外标下降。
 
-- **Run160** 原S/A2/O与root46608349857不变。unit6已保存真full15518117561/29709166B与ledger2461696B；17:38:43实际只派unit7/46705551959，科学3924于17:40:07.580490续算。原父1792评/1316负/476未决/256待不是unit7新增值；完整算法仍未完。旧unit1/2原异常/reader身份和全父保。[全producer](notes/run160-continuous-certificate-46608349857.json)。
+R1298两整mixed各由一整函数正端height给全域非线性响应，负端不加边值；R1299真正半角可控，实际simple解析特征传播只用在严格负区、不跨double fold，半周平方消旋转/平移。R1300各负端真实Cauchy数据经过整内肩/无限flat过渡到同一材料圈，保持q闭/±.316。**共圈两形状函数(d,z)的全函数匹配、相对frame/point返回、完整横返与宏幅仍须同时解决。** d_flat与参考1/L_*明确区分；不把分别可解拼作已闭同一族。
 
-- **Run163** 原 S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e/A1 a3010f44b1cf3d61b83774b1273dd241142edb03、root46643287633。十一设计真正完整，00/job142627816135没有full raw；旧PID7793不再冒活。原check完整3100B、annotation完整467B已读，平台实际报告托管runner失联，不能据此臆定CPU/OOM/网络具体原因或科学退出码。原协调器保control15515051505、dispatch receipt15515151403而未续派。正编独立A2行政恢复：只对缺失00从相同原输入完整D1–3重建，明确不是96/160检查点恢复；十一完成原件保留，后续仅用真实新00父态续接，直到十二真完才走原refine。[全producer](notes/run163-periodic-torus-46643287633.json)。
+## 原公共科学：实际续接
 
-- **Run164** 原S3c82e6c4…/A0e3a44e3…不变。唯一46688370893在18:28:46全producer中，各科学rc仍null：00/01/02/03/04/06/09/10原D1末32/96、11末64/96，05/07/08原步骤报告仍null。没有完整设计或freeze；main首启INACTIVE、原所有预算继续。[全producer](notes/run164-rank-one-torus-46688370893.json)。
+- **Run159。** 原S bab735a6d7d488932ee7488bfeceec4d433ee1fb/A2 fe6afcfe18e6db362f2c8a18f69064d9e00a2439不变；19:08全producer确认十二设计真完，05原raw15525289806保。唯一freeze后实际refine46722581554/PID2985自19:08:13续原预算；F3未完。[完整producer](notes/run159-free-caps-46596944893.json)。
+- **Run161。** 原264列/23496系数/三精度/32256×98、全部源参和预算保，等159真实F3，INACTIVE，不提前派发。[协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。
+- **Run160。** 原S/A2/O及root46608349857保；真unit10/46735761010/PID3834自20:20:04。父unit9 raw15535311828/31332235B、ledger3260416B，C1累计2560评/256split、1595负/709未决；完整C1–3仍未完。[完整producer](notes/run160-continuous-certificate-46608349857.json)。
+- **Run163。** 原S ec15f4cf…/A1 a3010f44…/root46643287633保。原00/job142627816135托管runner失联，无full raw/科学退出码；不臆定原因。十一真完成父保，原check/annotation和协调器control15515051505/receipt15515151403保。A2实际96ce38ca…与首启B 3cc7e5d7…后，唯一bootstrap46721360622在19:05:15–19真CLI派46722271888；后者20:23实见PID6430/D2 96/128。此次从同原输入完整重建00，已付本次D1，不是丢失96/160检查点恢复；十一父不重算，十二全真完才原refine/freeze。main首启INACTIVE，**不可再次首派**。[producer](notes/run163-periodic-torus-46643287633.json)、[完整恢复协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。
+- **Run164。** 唯一46688370893/原S3c82e6c4…A0e3a44e3…；20:25全producer：00/01/03/04/06/09/10/11 D1 64/96，其余32/96，十二设计均未完/rc null，无freeze；main首启INACTIVE，原预算保。[producer](notes/run164-rank-one-torus-46688370893.json)。
+- **Run165。** 原S2d1ef93e…/A3d7c6d82…，唯一46708577809；bootstrap46708501803整21999B log已读，唯一真CLI首派与intent15520511815/receipt15519667261保。19:18全producer十二D1微状态，完整非线性迭代仍0，04/08 Krylov1、其余0；完整raw/六数组身份和全部12D1–3/原freeze/F/audit/五mesh预算保。main首启INACTIVE。[producer](notes/run165-closed-laurent-sections-46708577809.json)。
 
-- **Run165** 实际 S2d1ef93eab63b63fc9ae9751b0b72ac724137d1b、独立A3d7c6d8267eb38764f2658dc20238c0598672e27。新control精确A，新launch1d8a1827…先上完整intent15520511815，再由真实CLI唯一首派46708577809；bootstrap46708501803完整21999B log已读，真实receipt15519667261。17:57:53完整producer实见12个科学子PID、rc均null、原步骤/stream尚无报告；18:16 API仍12job运行。11全源参、12D1–3、一次原固定g、全部F/audit/五mesh与零outer微轨迹恢复均不减。bootstrap成功不冒科学成功，main首启request仍INACTIVE。[全producer](notes/run165-closed-laurent-sections-46708577809.json)。
-
-## 已失败、未知与退件责任继续保留
+## 失败、未知、原件读取及实际发布责任
 
 Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense帽1.319485、158完整F3 .5617568648、162原3×33+65+17与五整mesh全付而dense约.5617565/floor=false，均是原失败，不复算为准入门。162原科学3330 rc0、raw15472967036/33569442B与158父15465355615/26057739B保护。148/150/151/152/153十五job failed而真实科学exit/信号/异常/末完整态未知；134/136未知、141prepared、154/155未启、36/37/39的真实消费链、46/48/49/旧R48、RET63/75及其他全部活父继续保护。完整身份与逐项责任见本页历史链，不能因导航压缩删除。
 
-159旧control误触13push已由真实cleanup46643827144纠正：七pending实际取消，六终态未动，全13终态；正式dispatch及main未动，后续独立control。旧194净325877B、205直接净76434/整题74151B、157直接净215769/整题214392B各分立；218四退仅105/108/109/124六已完成派生报告，实际直接净261428/整题净256726B，124未知standard-forward保留。净量仅按各实际receipt，不重计，完整源参、父态、失败与恢复入口原位。
+Run160 unit1原异常已整读；unit2完整25203B reader log实载科学3861 rc0而上传HTTP404，真ledger1232896B、256新增/768累计盒（564负/204未决/1280待）分记，未复算。原[unit1 receipt](notes/run160-original-dispatch-46613975836/original-retrieval-receipt.json)、[unit2 receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)及Run162[原件receipt](notes/run162-original-reports-46620596408/original-retrieval-receipt.json)均保；读取receipt不代替科学完成。
 
-219六条已实际分别普通CLI推：NAV99ae4402、ADMIN165 3d7c6d82、R1289 0027675a、R1290 d3481c3c、R1291 f543c081、ACTUAL218 02ce2b5b。完整62198B log已读；ADMIN165发生66次NFF、R1289一次，每次紧随真实pull与双README检查后重推成功。没有改用API写main。
+159旧control误触13push已真cleanup46643827144纠正：七取消六未动、全13终态，正式dispatch/main未动。219六实际CLI提交和整62198B log已读，ADMIN165 66次NFF/R1289一次，均立即真pull/双README核后重推成功。[完整219事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。220–225各实际main/文件身份已核；这些publisher及163 bootstrap整原job log仍须先取得metadata再整读，不冒已读。
 
-## R1292 — 已付范围和继续缺口
-
-同一R1291 G：固定真实球弧长的非刚有限母线族精确三Gram、三world矩和全q周期；自含Wiener全解析Cauchy引理给双真实负K肩、共同正宽与全seam jet。只在足够小非零相位付完整法管±.30；没有完成全torus横向返回或宏观族。[完整证明](results/R1292-finite-isometric-motion-of-the-closed-ruled-annulus-and-its-two-negative-curvature-shoulders.md)。原其他未决问题继续有效。
-
-## R1293 — 已付范围和继续缺口
-
-在真实十波外凸图上一次受控平面插入，正确正平顶高度、整旧图回接、全有序normal chord给reach≥4/13；固定尺度donor原定理在该真实初面完成闭同g非刚族。四标固定、全reach>.30、含反射E(3)像差>0；全位移<2.2e−6，远未付δmat≥.2D。[完整证明](results/R1293-a-controlled-planar-insertion-and-a-nonrigid-closed-family-in-the-ten-wave-metric-envelope.md)。原其他未决问题继续有效。
-
-## R1294 — 已付范围和继续缺口
-
-完整正窗同G族使用真实f(l)及原q标签，球stadium/正解析卷积/精确周长给初>2.55到终<2.015的真实标对；全Gauss角凸投影壳及高度单调证明整个±.317 signed管单射。两个实际正K肩在所有相位有共同正宽并保±.316全管；只是带边annulus，2.089仅外四标必要阈值，完整曲肩/横返/目标四标与宏闭族尚未付。[完整证明](results/R1294-a-finite-positive-window-contraction-with-global-signed-normal-injectivity.md)。原其他未决问题继续有效。
-
-## Run163 — 独立单00恢复行政A2
-
-六个最终行政件已完整静阅：原A1/S/十一完成父独立核，第一次只重建真实丢失00的全部D1–3，不冒原96/160恢复。公共executor先整核十一原ZIP/全check注解，随后仅接实际00父；全部十二真完才原standard refine/唯一freeze。新增checks:read已逐字核，common仅NFF立即pull先于journal；长原件读取也实际每小时核规则。main spec仍INACTIVE，A2由本真实ordinary commit确定后才独立新ref/唯一CLI首派；尚无child/PID新声明。[完整协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。
-
-219六个真实ordinary提交及67次NFF即时rebase、165唯一CLI首派/十二实际科学PID、159最后05原D3、160unit6→7原链及164真实D1全身份见[本次完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。220三证明全blob/独立main commit已核，220原全log待native恢复后先metadata再整读；不得虚写读完或据job绿灯判断原预算完成。
-
-Run163恢复A2已实际普通提交96ce38cab865a4000eeed9e8f08cc569c87fe857，六完整文件身份逐一核齐；public221实际46716800336/job142890987784 success，事实note实际22304e45e40e3ce13e38221c6ee6e2f25ab0a3b5。独立首启B保main DO_NOT_START，仅root在未曾尝试native CLI时可用专用branch一次gh CLI恢复原00；实际intent先上传、接收不明不重试，A2与八原源不变。00原状态已失，十一真父不重算，真十二完才原唯一freeze和全部refine。
-
-Run116Repaired仅原46255233533/1自然完结的一份50007B派生报告退件，完整原52554B身份/历史恢复链、21全源参及失败结论保；原失败前版和全部未知/活父不退。122完整实际/准备输入版本无该报告消费命中；真实净量见[本次receipt](notes/2026-12-01-run116-repaired-completed-report-actual-retirement-receipt.json)，[全恢复说明](notes/2026-12-01-run116-repaired-completed-report-retirement.md)。Run163唯一恢复实际46722271888已于19:05:18启动，不重复首派；science PID及CLI原件仍待实际整读。
-
-R1295已给同一R1291 G、整内标条带v∈[-π/4,1]的固定宽有限真实等距族，显式正对称化与全阶H能量/黏性极限覆盖两负Kbank，保留实际极小p*>0；C1相位和全q SE3平移/旋转回归、全部±.30法管已付。小统一λ*不外推宏幅；接着做正肩/两mixed及完整横返、真实宏幅。[完整证明](results/R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)。
-
-Run99仅原自然rc0的50081B派生观察退件，原18阶段9complete/9数值失败及末端不足保；完整53源/控制+request、全参和原/现整件历史链已核。122已知输入版本无目标命中；[全恢复说明](notes/2026-12-01-run99-run128-completed-report-retirement.md)。Run159十二设计真完，原g唯一freeze后实际refine46722581554；Run160原unit9真续，164/165全部未完。
-
-Run128只退四个已知自然rc1的原观察，各保同一整数负幂ValueError/0报告/0mesh，不冒成功或未知退出。122完整输入中唯一Run135历史run-ID修复引用已根和独立整读，0目标报告输入；完整原S/19源控制+request/参数与原失败全保，共用整件读器和说明核上一实际提交，不重复计字节。
-
-R1296完整固定正肩[π−.02,5π/4+d]跨实际v=π外标：归一化径势方程的全nearstate tame逆、flat seam真实C²、SU(2)半周单值控制及径势消平移给精确q闭；全±.316法管，外标距²≤2.8²−8τ（小τ>0）。不冒1.46终态或横向闭torus；接着两正肩/两mixed的同一实际world焊接与宏幅。[全证](results/R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)。
-
-Run84仅已自然返回的派生报告依根15退役；完整原源/参数/失败结论与whole原/现Git恢复均保，活父及未知不动。[完整恢复说明](notes/2026-12-01-run84-run94-run142-completed-report-retirement.md)。
-
-Run94仅已自然返回的派生报告依根15退役；完整原源/参数/失败结论与whole原/现Git恢复均保，活父及未知不动。[完整恢复说明](notes/2026-12-01-run84-run94-run142-completed-report-retirement.md)。
-
-Run142仅已自然返回的派生报告依根15退役；完整原源/参数/失败结论与whole原/现Git恢复均保，活父及未知不动。[完整恢复说明](notes/2026-12-01-run84-run94-run142-completed-report-retirement.md)。
-
-R1297：两实际rim trace共同接触平面与移动ruling足点，归一Darboux全近态weighted Fredholm/真tame逆，三真实观察独立；同一固定材料域、C²位置/三Gram、真q SE3与全±.316法管，小相位外标距离下降。没有用截断傅里叶替代函数条件，完整mixed及横返/宏幅仍欠。 [全证](results/R1297-joining-two-fixed-positive-shoulders-through-a-whole-flat-band-with-moving-rulings.md)。
-
-R1298：真实高度方程的全状态散度微分、整mixed symmetric-positive黏性L²解、正端真实Dirichlet与负端无额外边值，完整normal/angular prolongation和固定损失全graded逆已证明。由一整函数正端数据得到同一G整走廊高度；当前只为developing immersion，角返回/实际world焊接不是本条结论。 [全证](results/R1298-nonlinear-boundary-response-through-both-complete-mixed-type-corridors.md)。
-
-R1299：真水平cofactor curl给角微分与对偶；实际fold的>.90高差、π/5井宽和<1.26斜率迫每条严格负区simple ray接已知解析邻域。只在real-simple域用Bony–Schapira，不跨双特征偷用，实际角观察非零；有限控制使每条整mixed圆柱q世界闭、全法管。完整横向接合/宏幅仍欠。 [全证](results/R1299-the-actual-world-angle-is-controllable-on-both-complete-mixed-corridors.md)。
-
-R1300：以d=1/IIqq、z=IIqv/IIqq重写真实Gauss–Codazzi，p+δ正化的唯一奇异时间项上界可控并耗散，所有q grade的统一能量及原无奇异方程恢复全部v jet。强极限跨无限平坦rim及整flat band；保原纵world period和完整法管。真实共同圈两函数与相对空间位姿必须再同时归零，未冒已解。最终区分几何半宽d_flat与参考逆曲率d_*。 [全证](results/R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md)。
+根15旧净量分别保：194净325877；205直接76434/整题74151；157直接215769/整题214392；218四组105/108/109/124直接261428/整题256726B，124未知standard-forward保。223仅Run116Repaired自然完成报告，直接净29530B；224 Run99/128直接合69368B（128真实rc1/整数负幂ValueError保）；225 Run84/94/142三组直接净95180B，七独立CLI已推，末R1300 a579e927…于20:14:12。每批仅按实际receipt计一次，完整生成链/原现历史恢复、失败结论及全部未知/活父保。[116恢复](notes/2026-12-01-run116-repaired-completed-report-retirement.md)、[99/128恢复](notes/2026-12-01-run99-run128-completed-report-retirement.md)、[84/94/142恢复](notes/2026-12-01-run84-run94-run142-completed-report-retirement.md)。

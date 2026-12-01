@@ -1,0 +1,193 @@
+{
+  "schema": "completed-run68-run82-reproducible-report-retirement-v1",
+  "run_number": 68,
+  "repository": "Rogerhu12/math-research-public",
+  "basis": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+  "scope": "Original supervisor PID 2799 and its four original independent processes naturally returned 0, each with 15 original reports. All three full original levels, 13/25/49 audit phases and 60 whole OBJ identities returned. Every fine physical branch failed its relative metric and curvature requirements; no exact isometry or whole continuous reach was certified. The complete original terminal remains unchanged.",
+  "original_scientific_source_commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+  "original_complete_request": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json",
+    "bytes": 30265,
+    "git_blob_sha": "4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883",
+    "sha256": "71a4816a63780c17bb9a979dffc33fd9c33567488058102a55001749a4ccdd74"
+  },
+  "original_complete_parameters": {
+    "role": "Frozen full R810 worker and level budget with finite conclusion addresses",
+    "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+    "name": "run68-joint-periodic-quarters-design-v1.json",
+    "bytes": 10652,
+    "sha256": "e3ac6e1ce107266f9bad08efee001ff1b8fe50af1998a8500d2035cae72511e7",
+    "git_blob_sha": "a3d47a20a360324cf8184613e2db5e45dacb35c4"
+  },
+  "complete_generation_inventory": {
+    "file": "original_complete_request above",
+    "actual_inventory_entries": 23,
+    "including_request": 24,
+    "inventory_definition": "Every complete path/bytes/Git/SHA object under scientific_inputs and control_only, deduplicated by full path, plus the complete request. All are retained at current main and original S.",
+    "current_and_fixed_whole_request_identical": true,
+    "current_and_fixed_source_policy": "Every current source/parameter/request has the original fixed complete identity. No source or parameter is retired; no version exception is needed."
+  },
+  "actual_terminal": {
+    "id": 46203673392,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+    "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46203673392",
+    "official_created_at": "2026-11-28T23:52:28Z",
+    "official_updated_at": "2026-11-29T04:21:44Z",
+    "jobs": [
+      {
+        "id": 141161320727,
+        "name": "finite_amplitude",
+        "status": "completed",
+        "conclusion": "success",
+        "scientific_step": {
+          "name": "Run the four original quarter and central fits",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 2799,
+          "worker_exit": 0,
+          "started_utc": "2026-11-28T23:52:53Z",
+          "returned_utc": "2026-11-29T04:21:37Z",
+          "original_independent_processes": {
+            "plain-metric": {
+              "pid": 2824,
+              "started_utc": "2026-11-28T23:52:53.489438+00:00",
+              "finished_utc": "2026-11-29T04:06:00.802789+00:00",
+              "returncode": 0,
+              "reports_returned": 15,
+              "expected_reports": 15
+            },
+            "plain-tube": {
+              "pid": 2825,
+              "started_utc": "2026-11-28T23:52:53.490481+00:00",
+              "finished_utc": "2026-11-29T04:07:40.832888+00:00",
+              "returncode": 0,
+              "reports_returned": 15,
+              "expected_reports": 15
+            },
+            "prebent-metric": {
+              "pid": 2826,
+              "started_utc": "2026-11-28T23:52:53.492772+00:00",
+              "finished_utc": "2026-11-29T04:21:01.036827+00:00",
+              "returncode": 0,
+              "reports_returned": 15,
+              "expected_reports": 15
+            },
+            "prebent-tube": {
+              "pid": 2827,
+              "started_utc": "2026-11-28T23:52:53.493986+00:00",
+              "finished_utc": "2026-11-29T04:21:31.042981+00:00",
+              "returncode": 0,
+              "reports_returned": 15,
+              "expected_reports": 15
+            }
+          }
+        }
+      }
+    ]
+  },
+  "retained_original_conclusion": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-R810-run68-whole-natural-receipt-and-finite-results.json",
+    "bytes": 4296,
+    "git_blob_sha": "ccf73b036bb53053a5fce27648785e57d0a09635",
+    "sha256": "6c66d431740502d620dfa79016c716f0bc9a255044a3893ff81cd4be3e689ae0"
+  },
+  "outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-46203673392-1.json",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 34284,
+        "git_blob_sha": "4c8d785e6586f9e509dc61aff83e170561a833d8",
+        "sha256": "e1a59643b1f379f07886a03a46267f3d89d31e11f2a2fa9f1cd1213769312438"
+      },
+      "original": {
+        "commit": "688c2943e246f9ffdbaccca9bc98853f41fc79f8",
+        "bytes": 81572,
+        "git_blob_sha": "4a5a4e9a08c3ff84ca8eb8ab6909e95f5e886c01",
+        "sha256": "760c10482b925404353415484d768e1d4420943d373f1e6a0bbe36b033bf4e18"
+      }
+    }
+  ],
+  "full_scientific_reproduction": {
+    "requires_scientific_execution": true,
+    "executed_in_this_retirement": false,
+    "source_commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+    "independent_checkout": [
+      "git",
+      "worktree",
+      "add",
+      "--detach",
+      "<NEW_SOURCE_CHECKOUT>",
+      "1f76f9b90902814d6884d57f986b56df4156e08a"
+    ],
+    "working_directory": "<NEW_SOURCE_CHECKOUT>",
+    "argv": [
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run68_four_periodic_quarter_fits.py",
+        "--params",
+        "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+        "--solver-source",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r810_periodic_darboux_and_shared_central.py",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+      ]
+    ],
+    "environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "R810_SOURCE_COMMIT": "1f76f9b90902814d6884d57f986b56df4156e08a",
+      "R810_RULES_COMMIT": "<ACTUAL_RULES_COMMIT_CHECKED_ON_THE_NEW_PUBLIC_RUN>"
+    },
+    "python": "3.12.14",
+    "dependencies": [
+      "numpy==2.2.6",
+      "scipy==1.15.3"
+    ],
+    "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+    "actual_original_numeric_versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "full_budget_authority": {
+      "request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json",
+        "bytes": 30265,
+        "git_blob_sha": "4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883",
+        "sha256": "71a4816a63780c17bb9a979dffc33fd9c33567488058102a55001749a4ccdd74"
+      },
+      "parameters": {
+        "role": "Frozen full R810 worker and level budget with finite conclusion addresses",
+        "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+        "name": "run68-joint-periodic-quarters-design-v1.json",
+        "bytes": 10652,
+        "sha256": "e3ac6e1ce107266f9bad08efee001ff1b8fe50af1998a8500d2035cae72511e7",
+        "git_blob_sha": "a3d47a20a360324cf8184613e2db5e45dacb35c4"
+      }
+    },
+    "budget_policy": "Keep the complete original source, parameters, arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. Reproduction is optional future public scientific work, not a retirement admission gate.",
+    "numerical_inputs": "Only complete original source and parameters. Analytical initial data, random starts and every same-invocation subsequent state are generated by the original programs. No previous fitted numerical file, old report, predecessor checkpoint or expiring artifact is required.",
+    "observation_identity": "Original PID, UTC, exceptions and exact report bytes are recovered from fixed whole Git history. Future public reproduction has its own genuine run, attempt, PID and UTC; never spoof the historical runtime bindings.",
+    "public_execution": "Scientific reproduction, if requested later, runs only on the actual public GitHub Actions runner with its real GITHUB_ACTIONS/GITHUB_REPOSITORY/run/attempt and immediate checked README pull."
+  },
+  "whole_history_recovery": {
+    "variants": "original = complete actual scientific-return observation at its fixed original publication; current = complete selected representation at the fixed basis.",
+    "method": "Fetch the selected entry's exact commit, authenticate commit:path and metadata size, then recover the complete Git blob to an exclusive new file with full byte/SHA256/Git checks. No artifact or scientific replay is required.",
+    "retained_pointers": "The existing unchanged terminal JSON Pointers resolve against the restored full original primary report. Current representation is separately recoverable."
+  },
+  "protected": "Every complete original source, parameter, terminal conclusion, proof, scientific raw NPZ/mesh/state and real active/prepared/unknown recovery parent remains unchanged. Only the single named ended derivative observation is selected.",
+  "inventory_caveat": "The original generic root-level whole_runner_field_files count is 0. The original scientific_documents separately contains all four naturally completed subdirectory processes, all 60 original logical report identities and all 60 whole OBJ identities. Exact history preserves these original facts without replacing or interpreting the generic counter."
+}
