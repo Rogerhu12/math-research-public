@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:10:09 UTC / 945abaf7c6f357c48bd727321a1f1ed5047d48fb**。
-私库最近实际终端 pull 为 **2026-12-01 18:10:08 UTC / 01f009eb6b08f4901a8b1d15cea39b1c899e46e8**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:19:08 UTC / fb88256dde5bd46eaf7a6d1841c5418466fe9243**。
+私库最近实际终端 pull 为 **2026-12-01 18:19:07 UTC / f5f1799fa1c9a2bbb3d690d83c0c42dd0a10f33c**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -27,7 +27,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028…，46691910519/15515433977；首39η.603095/严材.178354/wholeκ1.514932/球−.816435，32保Jacobi像、16另equatorial。新prep11427223109ns，末print3349285357518非closing待官读；旧H91真2/2/0/6/2和原各q保note，旧final1815120684502+prep7552075016已只读。继续各真实体，不迁两幅。
 
-[H95八次四真6/8/10/8](results/R935-four-returned-bounded-high-order-paths-on-the-shared-octic-material.md) g8d119a6e/15518940523，新1978048584171ns；保护0样材.404597而整严格5254354747341/17770780249052<.3且η17453.75/wholeκ193905。父1两支η1.219/.894、wholeκ2.068/1.990、球负，四支各续H97混合m3/m13+全XYZ。原6/6及817954852940、donor613678669210保原档；primary/C3/第五仍开。
+[H99整图/窄C3](results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md) 46708516823/15520706023、新302911723755ns；原B×I真w>0、γb>0、两face异号，唯一b(d)。J=dc±2^-170两C3简单根±q≈.0726961119；C5继续。准确曲线的g随d，不能借给旧固定g8d119a6e的H95四真6/8/10/8；其全态费保open/原note，H97续实体。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
