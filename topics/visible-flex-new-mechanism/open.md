@@ -92,6 +92,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [Strong两芯真7](notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md)：46754179473/15548490122、新2271857117794ns；7/22/7、安装1加六初改/一末改，新g c6ab5d70。η4.35017明显失败，.082曲率285/球244亦败但不拿D上冒充真.1D否定；严格两幅保。安装本身严重恶化，真实领/原全g仍未成。
 
+- [真二阶极系数与局部5核正配对](results/R935-a-signed-quadratic-pole-coefficient-and-a-resonant-cap-with-positive-two-three-five-work.md)：H106整区A3>0给H3ground，H2=3/8 H3+5/8(−∂²+1)>0；平方源正Green推出三ray W2-k2极齐次系数非零。显式环κ=−1的5核完整2–3–5积分内>6.2/外尾<6，光滑化保横截/其余≤88gap/Hess<2；还须完整远帽匹配。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
