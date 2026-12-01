@@ -446,3 +446,5 @@
 - [R249：真实角特征的anchored外域试探及两物理端](results/R249-anchored-physical-exterior-cut-and-waist-endpoints.md)：全真实3027步端点导数界给cut归一.374491457；腰端比较宽upper186919.205，未付源/seam/mean和旧principal仍保。
 
 - [R258：真实自然输入的完整低根物理两行及尾费用](results/R258-true-natural-root-head-columns-and-complete-tail-prices.md)：原全归一97起upper1.722873892；保自然97/98有限行后≥99余项.044937157，含非带J、完整低列及∞尾。
+
+- [R265：整负侧free试探与完整真实根差](results/R265-global-free-trial-and-complete-physical-root-mismatch.md)：全两行constant-root匹配H可逆，原全右归一propagated root差<.643943112；新free体/非局部/mean/seams/腰项仍待。
