@@ -1,0 +1,72 @@
+name: R938 complete terminal image of the actual 47-change strong sphere
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/request-r938-enclose-the-complete-terminal-image-of-the-47-update-strong-state-20261201.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-enclose-the-complete-terminal-image-of-the-47-update-strong-state-20261201.json
+            /topics/visible-flex-new-mechanism/scripts/r938_outward_binary_intervals_for_the_actual_registered_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_whole_position_boxes_for_the_registered_47_change_strong_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_complete_corrected_terminal_image_of_the_actual_47_change_state.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_rounded_material_strip_and_its_whole_cartesian_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_supersemicircular_primitive_and_full_tip_to_tip_meridians.py
+            /topics/visible-flex-new-mechanism/scripts/r938_shear_the_complete_strong_turn_and_measure_signed_curvature_area.py
+            /topics/visible-flex-new-mechanism/scripts/r938_axial_compression_and_transverse_area_recovery_on_the_original_strong_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_spatial_directions_on_the_complete_rounded_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_four_actual_round_corners_and_their_independent_relative_frames_on_the_long_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_registered_material_support_and_two_unlocked_polar_chords_of_the_strong_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_closed_arclength_phase_on_the_complete_stadium_section.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_area_matched_generators_and_the_actual_93_change_cartesian_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_whole_curvature_measure_and_mobile_caps_from_the_true_58_update_shear.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the registered position and all interval sources
+        run: |
+          python - <<'PY'
+          import ast, hashlib, json
+          from pathlib import Path
+          raw=Path('topics/visible-flex-new-mechanism/computations/request-r938-enclose-the-complete-terminal-image-of-the-47-update-strong-state-20261201.json').read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='8f233c2d321f91b36247533d4c6423ca09b3fd0fce87c2fcaaf4992442b20cc8'
+          for name,digest in json.loads(raw)['source_sha256'].items():
+              s=Path(name).read_bytes()
+              assert hashlib.sha256(s).hexdigest()==digest,name
+              ast.parse(s,name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Read the completed strong sphere
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api repos/${{ github.repository }}/actions/artifacts/15442958606/zip > strong-47.zip
+      - name: Cover all material positions
+        run: python 'topics/visible-flex-new-mechanism/scripts/r938_enclose_the_complete_corrected_terminal_image_of_the_actual_47_change_state.py' 'topics/visible-flex-new-mechanism/computations/request-r938-enclose-the-complete-terminal-image-of-the-47-update-strong-state-20261201.json' strong-47.zip r938-whole-image
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r938-strong-47-whole-image-${{ github.run_id }}
+          path: r938-whole-image/
+          if-no-files-found: warn

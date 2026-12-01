@@ -151,3 +151,5 @@
 - B真实两支四元数末态的完整7源：正ε全位置尺度、自由首速度、同3维能量平面/双Cayley与全几何回读，见当日日志；实际计算前未把旧非零能偏锁死。
 
 - [R938整转：真实再47及中间时间误差](notes/2026-12-01-r938-forty-seven-time-cell-minimax-changes-on-the-translating-sphere.md)：η/κ峰在.79，双球峰在.5775，完整真实状态继续。
+
+- [R938：真47完整位置界、两真实quarter及初全径](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)：同原有限位置表达式的有向全域求界，点幅和整像分开记实际结论。
