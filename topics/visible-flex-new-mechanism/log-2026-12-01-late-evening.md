@@ -658,3 +658,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r940b-positive-area-exact-original-metric-cores-and-two-endpoint-budgets -->
 
 e51a255cad68240705d3cf1d5d60b55d3b055057由root唯一全文独审通过。真实原B11上盘.305<r<1.13的笛卡儿材料g=I，不重新定义目标g；C² cutoff内芯用原长度正交二架，整时光滑材料接合。端体正权有理核的|dlogk|≤3/√h_min、原盘到球导≤π/Lambda给B_e，实际控制凸包直径限每P−F；不交supports的uniform端扰动≤(1+B_e)h，不随芯数累加。整初D增2ε0，材/像各损ε0+ε1，.3D余量分母K0+K1+.6K0及独像预算均核。真正宽体双严格余量给正芯半径；只有旧七标签局部障碍消失，不宣称过渡领正则、全g或reach已达。没有科学数值计算。
+
+
+## 2026-12-01 — H112八个原g实体各新七形及两网端证
+
+<!-- reviewed-publication-key: r935-seven-new-physical-changes-in-each-of-the-eight-returned-spherical-octic-fits -->
+
+root全文核3a91c038及两个原job143018276581/143018276894全部八个REOPENED_SPHERICAL_PATH_RETURN真实行、费用和官方上传回执；两组新7/7/7/7确为有限物理改形，非D包细分数。pair0官15544181035/799340B/93e0549e40232733779691e1df86f76539ac610aaf13273bcc90c47da23a770d，225045131893ns；pair1官15544841084/759893B/9d2f20e26b0bfc9d6a3d107a2b370fd902dc69ff7dfc3e3ac7a9613d5f279e13，241287315898ns。头c5a41e335b5e1d410b8b3013917af5e9aaa6b076，各旧118502715917/116257191300ns完整保。两张表先held后saved不能颠倒；protected2/3仍小材，free0/1材sample过但strict lower未到.3且厚失败；任何不足目标的lower不当upper排除。初物理端是protected leg0/native1，当前allload peak不自动指定该端；继续各实际保存q/phase，不宣称全题闭合。

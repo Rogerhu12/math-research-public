@@ -110,6 +110,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B1原g正面积芯](results/R940B-exact-original-metric-disks-on-the-wide-returned-sphere-with-complete-endpoint-budgets.md)：旧七方向真材料点可各放完整开盘刚芯，全时Gram精确且κ0；从实际有理端P,h_min和原盘到球对应给正半径，支持不交取max，整D与材/像两余量全扣。只修这些开盘，领圈及全局仍需实证。
 
+- [H112八体各新7](notes/2026-12-01-r935-seven-new-physical-changes-in-each-of-eight-spherical-octic-fits.md)：46752256062两真job分别225045131893/241287315898ns，官15544181035/15544841084。protected2/3两网厚采样过而材小；free0/1样本>.3但有向下<.3且κ/球违。原g8d119a6e及完整时间/空间场各保，续读实际physical0，不由全载最大猜初端误差。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
