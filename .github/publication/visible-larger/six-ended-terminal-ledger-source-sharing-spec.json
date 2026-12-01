@@ -1,0 +1,829 @@
+{
+  "schema": "ended-administrative-request-identity-member-sharing-v1",
+  "classification": "Only eight duplicate administrative source-identity members are shared. No scientific output or ledger is retired, and every nonselected member remains byte-identical in the topic.",
+  "basis": {
+    "main": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+    "topic_tree": "26b3f153a8be0119cf86521ee1a1226427a1143c",
+    "root_README": {
+      "bytes": 10649,
+      "git_blob_sha": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18"
+    },
+    "topic_README": {
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    }
+  },
+  "entries": [
+    {
+      "run": 50,
+      "original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run50-complete-terminal-identities.json",
+        "bytes": 22930,
+        "git_blob_sha": "52de0552373e91a4aee62abed873bb5a8108d357",
+        "sha256": "ddbc1e4e0063a6e4ec10ab1e5033df5a9c75daad9c4f5fc68ea4bd2ca14981d4",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run50-short-tube-request.json",
+        "bytes": 25116,
+        "git_blob_sha": "88015da9c4acdc5ffe4e35e14caffc5c1b22ced6",
+        "sha256": "7910c856e05ca46dc95705b1ffb9a0072ab0d722bbc15a3a06b197b07bc2469c",
+        "restore_commit": "9e39ae795946bff651e68b576291512e8c7a2028"
+      },
+      "selected": [
+        {
+          "key": "complete_original_inputs",
+          "form": "verbatim",
+          "rows": 19,
+          "original_member_bytes": 6188
+        },
+        {
+          "key": "actual_frozen_inputs",
+          "form": "observed-paths",
+          "rows": 19,
+          "original_member_bytes": 8290,
+          "prefix": "/home/runner/work/_temp/run50-short-tube-46176264056-1/source"
+        }
+      ],
+      "new_bytes": 9562,
+      "gross_saved": 13368,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_canonical_bytes": 8399,
+      "nonselected_sha256": "73d352fc2c0baf538194cc02a11d4cafc57c8b9cf2e2e64c351aacd2456602d8",
+      "replacement": {
+        "role": "Ended Run50 administrative source identity sharing; all scientific fields unchanged",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run50-complete-terminal-identities.json",
+        "name": "2026-11-28-run50-complete-terminal-identities.json",
+        "bytes": 9562,
+        "sha256": "27a34e6cb0ef9131dfc8889c7b0c5c1355647807f322ea242a553443436e1922",
+        "git_blob_sha": "ac1d080874577340b14b9d1f2bc0a747821282a0",
+        "expected_sha": "52de0552373e91a4aee62abed873bb5a8108d357"
+      },
+      "independent_complete_original": {
+        "path": ".github/publication/visible-larger/blobs/52de0552373e91a4aee62abed873bb5a8108d357",
+        "bytes": 22930,
+        "git_blob_sha": "52de0552373e91a4aee62abed873bb5a8108d357",
+        "sha256": "ddbc1e4e0063a6e4ec10ab1e5033df5a9c75daad9c4f5fc68ea4bd2ca14981d4",
+        "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+        "existing_independent_complete_original": true
+      },
+      "nonselected_members": [
+        "schema",
+        "run_number",
+        "run",
+        "attempt",
+        "source_commit",
+        "child_pid",
+        "child_returncode",
+        "child_returned_utc",
+        "complete_original_stages",
+        "actual_record_retained",
+        "original_request",
+        "numerical_versions",
+        "whole_recomputable_output_identities",
+        "necessary_terminal_conclusions",
+        "scope",
+        "retirement"
+      ],
+      "source_role_qualification": "Each selected record consists exclusively of role/path/name/bytes/SHA-256/Git metadata. No model coefficient, scientific parameter value, numerical array, measured result, uncertainty or scientific interpretation is shared or altered.",
+      "source_request_current_path_unchanged": true,
+      "source_request_fixed_metadata_proof": {
+        "run": 50,
+        "source": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run50-short-tube-request.json",
+          "bytes": 25116,
+          "git_blob_sha": "88015da9c4acdc5ffe4e35e14caffc5c1b22ced6",
+          "sha256": "7910c856e05ca46dc95705b1ffb9a0072ab0d722bbc15a3a06b197b07bc2469c",
+          "restore_commit": "9e39ae795946bff651e68b576291512e8c7a2028"
+        },
+        "fixed_metadata_equal": true,
+        "current_full_unchanged": true
+      },
+      "whole_reconstruction": "Expand the selected member(s) from the complete independently retained original request. Preserve ordered field construction and the observed worktree prefix. The full compact JSON plus LF equals the old entire source body; all bytes, SHA-256 and original Git identity match.",
+      "complete_current_scientific_content_preserved": true
+    },
+    {
+      "run": 51,
+      "original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run51-complete-terminal-identities.json",
+        "bytes": 22584,
+        "git_blob_sha": "23b9fa40a13938a1a4d0e6e5ef53b47bd048b8e5",
+        "sha256": "8979167aa041d785c66326fa88669508130fa684c47953369f37427d490fd90d",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run51-circular-free-ring-request.json",
+        "bytes": 25490,
+        "git_blob_sha": "0c1ac0f8315aeefcbb8760ac730971f1fe01b581",
+        "sha256": "4970e3a9642a4d5d17421f96ea52811447d244de51d534d06aca9426099397ee",
+        "restore_commit": "a1ada65fca2f77740f7021e4337c6a2840f211e7"
+      },
+      "selected": [
+        {
+          "key": "complete_original_inputs",
+          "form": "verbatim",
+          "rows": 18,
+          "original_member_bytes": 5902
+        },
+        {
+          "key": "actual_frozen_inputs",
+          "form": "observed-paths",
+          "rows": 18,
+          "original_member_bytes": 8033,
+          "prefix": "/home/runner/work/_temp/run51-circular-free-ring-46178008636-1/source"
+        }
+      ],
+      "new_bytes": 9775,
+      "gross_saved": 12809,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_canonical_bytes": 8596,
+      "nonselected_sha256": "12fa41d9a56d551c8035fbe727b02ac0ae6a5c2fe6429776d0c1051f2b9b45da",
+      "replacement": {
+        "role": "Ended Run51 administrative source identity sharing; all scientific fields unchanged",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run51-complete-terminal-identities.json",
+        "name": "2026-11-29-run51-complete-terminal-identities.json",
+        "bytes": 9775,
+        "sha256": "21b6c0e942b0ee1d410aa44e8b14921a819234c23cb55b1ff89cf433dc1b6494",
+        "git_blob_sha": "18ba2a813cd50aad04f3774bb012144bc978bfdd",
+        "expected_sha": "23b9fa40a13938a1a4d0e6e5ef53b47bd048b8e5"
+      },
+      "independent_complete_original": {
+        "path": ".github/publication/visible-larger/blobs/23b9fa40a13938a1a4d0e6e5ef53b47bd048b8e5",
+        "bytes": 22584,
+        "git_blob_sha": "23b9fa40a13938a1a4d0e6e5ef53b47bd048b8e5",
+        "sha256": "8979167aa041d785c66326fa88669508130fa684c47953369f37427d490fd90d",
+        "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+        "existing_independent_complete_original": true
+      },
+      "nonselected_members": [
+        "schema",
+        "run_number",
+        "run",
+        "attempt",
+        "source_commit",
+        "child_pid",
+        "child_returncode",
+        "child_returned_utc",
+        "complete_original_stages",
+        "actual_record_retained",
+        "original_request",
+        "numerical_versions",
+        "whole_recomputable_output_identities",
+        "necessary_terminal_conclusions",
+        "scope",
+        "retirement"
+      ],
+      "source_role_qualification": "Each selected record consists exclusively of role/path/name/bytes/SHA-256/Git metadata. No model coefficient, scientific parameter value, numerical array, measured result, uncertainty or scientific interpretation is shared or altered.",
+      "source_request_current_path_unchanged": true,
+      "source_request_fixed_metadata_proof": {
+        "run": 51,
+        "source": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run51-circular-free-ring-request.json",
+          "bytes": 25490,
+          "git_blob_sha": "0c1ac0f8315aeefcbb8760ac730971f1fe01b581",
+          "sha256": "4970e3a9642a4d5d17421f96ea52811447d244de51d534d06aca9426099397ee",
+          "restore_commit": "a1ada65fca2f77740f7021e4337c6a2840f211e7"
+        },
+        "fixed_metadata_equal": true,
+        "current_full_unchanged": true
+      },
+      "whole_reconstruction": "Expand the selected member(s) from the complete independently retained original request. Preserve ordered field construction and the observed worktree prefix. The full compact JSON plus LF equals the old entire source body; all bytes, SHA-256 and original Git identity match.",
+      "complete_current_scientific_content_preserved": true
+    },
+    {
+      "run": 52,
+      "original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run52-original-cancelled-return-identities.json",
+        "bytes": 27756,
+        "git_blob_sha": "1ae6b9deedc64ab62843a4be4c8d6dfd4b832868",
+        "sha256": "f66a08f4f7bca9f124e4ea797f231af4cc8e00d2932add0203244c9c8572380b",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run52-mild-cap-stress-request.json",
+        "bytes": 33441,
+        "git_blob_sha": "4320d4b44f890b52ff9279c92163df72753bab04",
+        "sha256": "2b2efd29dde800fe4403429b2e7095d75a4c4e460a0697bd6c66ca46850dd6f7",
+        "restore_commit": "7e9758e066a242d9d362cac388969c9941d68017"
+      },
+      "selected": [
+        {
+          "key": "sources",
+          "form": "ordered-values",
+          "rows": 24,
+          "original_member_bytes": 7536
+        }
+      ],
+      "new_bytes": 21147,
+      "gross_saved": 6609,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_canonical_bytes": 20208,
+      "nonselected_sha256": "6bf30d84e1ccc860039f39de6be26ee4f17686c78a19ae92b004adbfe813c63d",
+      "replacement": {
+        "role": "Ended Run52 administrative source identity sharing; all scientific fields unchanged",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run52-original-cancelled-return-identities.json",
+        "name": "2026-11-29-run52-original-cancelled-return-identities.json",
+        "bytes": 21147,
+        "sha256": "807ce1bbeb58779fada71b0644ffbc9477b6b87b8c4e79608b0be43d6d352c29",
+        "git_blob_sha": "efa2d5c88796252d092e5ff28bf9b7d7515ab789",
+        "expected_sha": "1ae6b9deedc64ab62843a4be4c8d6dfd4b832868"
+      },
+      "independent_complete_original": {
+        "path": ".github/publication/visible-larger/blobs/1ae6b9deedc64ab62843a4be4c8d6dfd4b832868",
+        "bytes": 27756,
+        "git_blob_sha": "1ae6b9deedc64ab62843a4be4c8d6dfd4b832868",
+        "sha256": "f66a08f4f7bca9f124e4ea797f231af4cc8e00d2932add0203244c9c8572380b",
+        "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+        "existing_independent_complete_original": true
+      },
+      "nonselected_members": [
+        "n",
+        "run",
+        "attempt",
+        "job",
+        "source_commit",
+        "official_start",
+        "official_end",
+        "official_conclusion",
+        "log",
+        "explicit_shutdown_lines",
+        "original_process",
+        "original_request",
+        "runtime",
+        "preserved_original_process_note",
+        "published_observations",
+        "current_source_tree",
+        "total_published_bytes",
+        "returned_stage_count",
+        "returned_stage_conclusions",
+        "family_terminal_outputs",
+        "directed_consumers",
+        "scope",
+        "official_run_conclusion",
+        "field_and_phase_identities"
+      ],
+      "source_role_qualification": "Each selected record consists exclusively of role/path/name/bytes/SHA-256/Git metadata. No model coefficient, scientific parameter value, numerical array, measured result, uncertainty or scientific interpretation is shared or altered.",
+      "source_request_current_path_unchanged": true,
+      "source_request_fixed_metadata_proof": {
+        "run": 52,
+        "source": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run52-mild-cap-stress-request.json",
+          "bytes": 33441,
+          "git_blob_sha": "4320d4b44f890b52ff9279c92163df72753bab04",
+          "sha256": "2b2efd29dde800fe4403429b2e7095d75a4c4e460a0697bd6c66ca46850dd6f7",
+          "restore_commit": "7e9758e066a242d9d362cac388969c9941d68017"
+        },
+        "fixed_metadata_equal": true,
+        "current_full_unchanged": true
+      },
+      "whole_reconstruction": "Expand the selected member(s) from the complete independently retained original request. Preserve ordered field construction and the observed worktree prefix. The full compact JSON plus LF equals the old entire source body; all bytes, SHA-256 and original Git identity match.",
+      "complete_current_scientific_content_preserved": true
+    },
+    {
+      "run": 53,
+      "original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run53-original-cancelled-return-identities.json",
+        "bytes": 24349,
+        "git_blob_sha": "6e956166a5d2c4470c6e98e66f0726721a5c75c0",
+        "sha256": "9b6c10f331d54fd533f6fa4473f01fafe786b1a4604b3675981da7c20a7f3553",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run53-shared-rim-transport-request.json",
+        "bytes": 26162,
+        "git_blob_sha": "e114a6c6bb2c095eefc74a0a4a9e702c8eb7c034",
+        "sha256": "f271b7031c8c0ad694bb14d479d36e7fb17227feda74ce4f8bcabdfef803328d",
+        "restore_commit": "8b7e069ba67b38cbad5454a391f18a9bebb5d4f5"
+      },
+      "selected": [
+        {
+          "key": "sources",
+          "form": "ordered-values",
+          "rows": 27,
+          "original_member_bytes": 9823
+        }
+      ],
+      "new_bytes": 15458,
+      "gross_saved": 8891,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_canonical_bytes": 14514,
+      "nonselected_sha256": "e0558e84f08d5357161ead3e79d0574be223aece6c3ed5632c274b2102e58e42",
+      "replacement": {
+        "role": "Ended Run53 administrative source identity sharing; all scientific fields unchanged",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run53-original-cancelled-return-identities.json",
+        "name": "2026-11-29-run53-original-cancelled-return-identities.json",
+        "bytes": 15458,
+        "sha256": "84e9709f92df69b62f00f557bc83bd6714e6fb925ee9027666fd6c4010c189e1",
+        "git_blob_sha": "e70c48604e26ca9a334ddad7ede7e76d7538afb2",
+        "expected_sha": "6e956166a5d2c4470c6e98e66f0726721a5c75c0"
+      },
+      "independent_complete_original": {
+        "path": ".github/publication/visible-larger/blobs/6e956166a5d2c4470c6e98e66f0726721a5c75c0",
+        "bytes": 24349,
+        "git_blob_sha": "6e956166a5d2c4470c6e98e66f0726721a5c75c0",
+        "sha256": "9b6c10f331d54fd533f6fa4473f01fafe786b1a4604b3675981da7c20a7f3553",
+        "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+        "existing_independent_complete_original": true
+      },
+      "nonselected_members": [
+        "n",
+        "run",
+        "attempt",
+        "job",
+        "source_commit",
+        "official_start",
+        "official_end",
+        "official_conclusion",
+        "log",
+        "explicit_shutdown_lines",
+        "original_process",
+        "original_request",
+        "runtime",
+        "preserved_original_process_note",
+        "published_observations",
+        "current_source_tree",
+        "total_published_bytes",
+        "returned_stage_count",
+        "returned_stage_conclusions",
+        "family_terminal_outputs",
+        "directed_consumers",
+        "scope",
+        "field_and_phase_identities",
+        "official_run_conclusion",
+        "targeted_original_return_and_field_references"
+      ],
+      "source_role_qualification": "Each selected record consists exclusively of role/path/name/bytes/SHA-256/Git metadata. No model coefficient, scientific parameter value, numerical array, measured result, uncertainty or scientific interpretation is shared or altered.",
+      "source_request_current_path_unchanged": true,
+      "source_request_fixed_metadata_proof": {
+        "run": 53,
+        "source": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run53-shared-rim-transport-request.json",
+          "bytes": 26162,
+          "git_blob_sha": "e114a6c6bb2c095eefc74a0a4a9e702c8eb7c034",
+          "sha256": "f271b7031c8c0ad694bb14d479d36e7fb17227feda74ce4f8bcabdfef803328d",
+          "restore_commit": "8b7e069ba67b38cbad5454a391f18a9bebb5d4f5"
+        },
+        "fixed_metadata_equal": true,
+        "current_full_unchanged": true
+      },
+      "whole_reconstruction": "Expand the selected member(s) from the complete independently retained original request. Preserve ordered field construction and the observed worktree prefix. The full compact JSON plus LF equals the old entire source body; all bytes, SHA-256 and original Git identity match.",
+      "complete_current_scientific_content_preserved": true
+    },
+    {
+      "run": 54,
+      "original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run54-original-and-retired-output-identities.json",
+        "bytes": 37970,
+        "git_blob_sha": "11739b263202ef16839e3c6b0c49c676816f4237",
+        "sha256": "b90dfa20eddbfce15d884c55f04c175acfc7553a81ade1e181020d4b99e259a0",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run54-prebent-waist-request.json",
+        "bytes": 26959,
+        "git_blob_sha": "9ea19201b3eb80bb84fca6f63cdaf7f6033da73d",
+        "sha256": "a9dcf1952383786ad1c4aa7f1c642b28a7b95d86f68540b53ba61b777d0d1c8c",
+        "restore_commit": "98df101c0538fa9d6e6a8efc035564c88a6cc8f8"
+      },
+      "selected": [
+        {
+          "key": "sources",
+          "form": "ordered-values",
+          "rows": 16,
+          "original_member_bytes": 4965
+        }
+      ],
+      "new_bytes": 33930,
+      "gross_saved": 4040,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_canonical_bytes": 32993,
+      "nonselected_sha256": "935dc294127c20277aeb4e6b3fef3308b28140666043bc00349d6a247cc88646",
+      "replacement": {
+        "role": "Ended Run54 administrative source identity sharing; all scientific fields unchanged",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run54-original-and-retired-output-identities.json",
+        "name": "2026-11-29-run54-original-and-retired-output-identities.json",
+        "bytes": 33930,
+        "sha256": "0731ad2f86c1786741691d26eb1439e2a18641de9b02394a44ca5348ec42d993",
+        "git_blob_sha": "0909af91c21ddc3146f27c57f1a5decf3779b52c",
+        "expected_sha": "11739b263202ef16839e3c6b0c49c676816f4237"
+      },
+      "independent_complete_original": {
+        "path": ".github/publication/visible-larger/blobs/11739b263202ef16839e3c6b0c49c676816f4237",
+        "bytes": 37970,
+        "git_blob_sha": "11739b263202ef16839e3c6b0c49c676816f4237",
+        "sha256": "b90dfa20eddbfce15d884c55f04c175acfc7553a81ade1e181020d4b99e259a0",
+        "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+        "existing_independent_complete_original": true
+      },
+      "nonselected_members": [
+        "n",
+        "run",
+        "attempt",
+        "job",
+        "source_commit",
+        "official_start",
+        "official_end",
+        "official_conclusion",
+        "log",
+        "explicit_shutdown_lines",
+        "original_process",
+        "original_request",
+        "runtime",
+        "preserved_original_process_note",
+        "published_observations",
+        "current_source_tree",
+        "total_published_bytes",
+        "returned_stage_count",
+        "returned_stage_conclusions",
+        "family_terminal_outputs",
+        "original_scientific_file_data_if_present",
+        "directed_consumers",
+        "scope",
+        "field_and_phase_identities",
+        "targeted_original_return_and_field_references",
+        "official_run_conclusion",
+        "original_complete_scientific_stdout",
+        "terminal_families",
+        "official_scientific_step",
+        "post_checkout_at_wrapper_termination"
+      ],
+      "source_role_qualification": "Each selected record consists exclusively of role/path/name/bytes/SHA-256/Git metadata. No model coefficient, scientific parameter value, numerical array, measured result, uncertainty or scientific interpretation is shared or altered.",
+      "source_request_current_path_unchanged": true,
+      "source_request_fixed_metadata_proof": {
+        "run": 54,
+        "source": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run54-prebent-waist-request.json",
+          "bytes": 26959,
+          "git_blob_sha": "9ea19201b3eb80bb84fca6f63cdaf7f6033da73d",
+          "sha256": "a9dcf1952383786ad1c4aa7f1c642b28a7b95d86f68540b53ba61b777d0d1c8c",
+          "restore_commit": "98df101c0538fa9d6e6a8efc035564c88a6cc8f8"
+        },
+        "fixed_metadata_equal": true,
+        "current_full_unchanged": true
+      },
+      "whole_reconstruction": "Expand the selected member(s) from the complete independently retained original request. Preserve ordered field construction and the observed worktree prefix. The full compact JSON plus LF equals the old entire source body; all bytes, SHA-256 and original Git identity match.",
+      "complete_current_scientific_content_preserved": true
+    },
+    {
+      "run": 56,
+      "original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run56-original-and-retired-output-identities.json",
+        "bytes": 33981,
+        "git_blob_sha": "f052824e26b1f6a423fbe98f1f073a3b922a7224",
+        "sha256": "f2ce8028ec2ba73956f5a740128fe2f602fdad73739a1658056e41581ef57be3",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run56-half-transfer-flare-request.json",
+        "bytes": 32263,
+        "git_blob_sha": "2e533c1a2799ea35d16a128cffde2a0672b5f4ca",
+        "sha256": "d3f83c9134cb041e72b49879eeb5af36f06396ce16f25f6c3e73535d1e342152",
+        "restore_commit": "e3267ada9a3fec4df947da7ff7dccb01fe270884"
+      },
+      "selected": [
+        {
+          "key": "original_scientific_inputs",
+          "form": "ordered-values",
+          "rows": 21,
+          "original_member_bytes": 6648
+        }
+      ],
+      "new_bytes": 28264,
+      "gross_saved": 5717,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_canonical_bytes": 27302,
+      "nonselected_sha256": "b94eae17c31863b98461384d0fe65827fbe5e60e07520f5884516ad00dd02a0a",
+      "replacement": {
+        "role": "Ended Run56 administrative source identity sharing; all scientific fields unchanged",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run56-original-and-retired-output-identities.json",
+        "name": "2026-11-29-run56-original-and-retired-output-identities.json",
+        "bytes": 28264,
+        "sha256": "44ee50b44ba8a286b5f1dc8f6d2fef156d9bdd69f8350da0b778b5ce6e49a131",
+        "git_blob_sha": "a74415177d0b1b411100126a15005561ed3f0342",
+        "expected_sha": "f052824e26b1f6a423fbe98f1f073a3b922a7224"
+      },
+      "independent_complete_original": {
+        "path": ".github/publication/visible-larger/blobs/f052824e26b1f6a423fbe98f1f073a3b922a7224",
+        "bytes": 33981,
+        "git_blob_sha": "f052824e26b1f6a423fbe98f1f073a3b922a7224",
+        "sha256": "f2ce8028ec2ba73956f5a740128fe2f602fdad73739a1658056e41581ef57be3",
+        "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+        "existing_independent_complete_original": true
+      },
+      "nonselected_members": [
+        "scope",
+        "run",
+        "attempt",
+        "job",
+        "source_commit",
+        "initial_readme_commit",
+        "latest_checked_readme_commit",
+        "official_job",
+        "process",
+        "request",
+        "command",
+        "command_identity_sha256",
+        "environment",
+        "preserved_public_terminal",
+        "original_scientific_log",
+        "actions_log_decoded",
+        "original_field_inventory",
+        "notes_tree",
+        "targeted_consumers",
+        "generated_output_count",
+        "generated_output_total_bytes",
+        "generated_documents",
+        "terminal_families"
+      ],
+      "source_role_qualification": "Each selected record consists exclusively of role/path/name/bytes/SHA-256/Git metadata. No model coefficient, scientific parameter value, numerical array, measured result, uncertainty or scientific interpretation is shared or altered.",
+      "source_request_current_path_unchanged": true,
+      "source_request_fixed_metadata_proof": {
+        "run": 56,
+        "source": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run56-half-transfer-flare-request.json",
+          "bytes": 32263,
+          "git_blob_sha": "2e533c1a2799ea35d16a128cffde2a0672b5f4ca",
+          "sha256": "d3f83c9134cb041e72b49879eeb5af36f06396ce16f25f6c3e73535d1e342152",
+          "restore_commit": "e3267ada9a3fec4df947da7ff7dccb01fe270884"
+        },
+        "fixed_metadata_equal": true,
+        "current_full_unchanged": true
+      },
+      "whole_reconstruction": "Expand the selected member(s) from the complete independently retained original request. Preserve ordered field construction and the observed worktree prefix. The full compact JSON plus LF equals the old entire source body; all bytes, SHA-256 and original Git identity match.",
+      "complete_current_scientific_content_preserved": true
+    }
+  ],
+  "reader": {
+    "role": "Exact ended administrative metadata sharing with complete original request fields",
+    "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+    "name": "completed_administrative_sharing.mjs",
+    "bytes": 5364,
+    "sha256": "d478e220264ecf0271e8b81276c1436000c5c17978548399733080762c0705d3",
+    "git_blob_sha": "d1ac52a1e827c2ddfd4ff20b9fdc2f0345728480",
+    "expected_sha": "5d2d4440a3a9312dc0ee7c06bfaaa2958bbb5fe7",
+    "previous_bytes": 4272,
+    "new_bytes": 5364,
+    "incremental_bytes": 1092,
+    "backward_compatibility": "Removing exactly the new 1092-byte ended_admin_request_fields branch gives the complete original 4272-byte helper byte for byte. No old expansion branch or format is changed.",
+    "metadata_guard": "Selected fields must consist only of role/path/name/bytes/sha256/git_blob_sha identity entries; otherwise reject.",
+    "invocation": [
+      "node",
+      "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "{complete_updated_ledger_path}"
+    ],
+    "output": "The complete exact original JSON on stdout; every input request and whole output identity is checked."
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "Exact ended administrative metadata sharing with complete original request fields",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 5364,
+      "sha256": "d478e220264ecf0271e8b81276c1436000c5c17978548399733080762c0705d3",
+      "git_blob_sha": "d1ac52a1e827c2ddfd4ff20b9fdc2f0345728480",
+      "expected_sha": "5d2d4440a3a9312dc0ee7c06bfaaa2958bbb5fe7"
+    },
+    {
+      "role": "Ended Run50 administrative source identity sharing; all scientific fields unchanged",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run50-complete-terminal-identities.json",
+      "name": "2026-11-28-run50-complete-terminal-identities.json",
+      "bytes": 9562,
+      "sha256": "27a34e6cb0ef9131dfc8889c7b0c5c1355647807f322ea242a553443436e1922",
+      "git_blob_sha": "ac1d080874577340b14b9d1f2bc0a747821282a0",
+      "expected_sha": "52de0552373e91a4aee62abed873bb5a8108d357"
+    },
+    {
+      "role": "Ended Run51 administrative source identity sharing; all scientific fields unchanged",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run51-complete-terminal-identities.json",
+      "name": "2026-11-29-run51-complete-terminal-identities.json",
+      "bytes": 9775,
+      "sha256": "21b6c0e942b0ee1d410aa44e8b14921a819234c23cb55b1ff89cf433dc1b6494",
+      "git_blob_sha": "18ba2a813cd50aad04f3774bb012144bc978bfdd",
+      "expected_sha": "23b9fa40a13938a1a4d0e6e5ef53b47bd048b8e5"
+    },
+    {
+      "role": "Ended Run52 administrative source identity sharing; all scientific fields unchanged",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run52-original-cancelled-return-identities.json",
+      "name": "2026-11-29-run52-original-cancelled-return-identities.json",
+      "bytes": 21147,
+      "sha256": "807ce1bbeb58779fada71b0644ffbc9477b6b87b8c4e79608b0be43d6d352c29",
+      "git_blob_sha": "efa2d5c88796252d092e5ff28bf9b7d7515ab789",
+      "expected_sha": "1ae6b9deedc64ab62843a4be4c8d6dfd4b832868"
+    },
+    {
+      "role": "Ended Run53 administrative source identity sharing; all scientific fields unchanged",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run53-original-cancelled-return-identities.json",
+      "name": "2026-11-29-run53-original-cancelled-return-identities.json",
+      "bytes": 15458,
+      "sha256": "84e9709f92df69b62f00f557bc83bd6714e6fb925ee9027666fd6c4010c189e1",
+      "git_blob_sha": "e70c48604e26ca9a334ddad7ede7e76d7538afb2",
+      "expected_sha": "6e956166a5d2c4470c6e98e66f0726721a5c75c0"
+    },
+    {
+      "role": "Ended Run54 administrative source identity sharing; all scientific fields unchanged",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run54-original-and-retired-output-identities.json",
+      "name": "2026-11-29-run54-original-and-retired-output-identities.json",
+      "bytes": 33930,
+      "sha256": "0731ad2f86c1786741691d26eb1439e2a18641de9b02394a44ca5348ec42d993",
+      "git_blob_sha": "0909af91c21ddc3146f27c57f1a5decf3779b52c",
+      "expected_sha": "11739b263202ef16839e3c6b0c49c676816f4237"
+    },
+    {
+      "role": "Ended Run56 administrative source identity sharing; all scientific fields unchanged",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run56-original-and-retired-output-identities.json",
+      "name": "2026-11-29-run56-original-and-retired-output-identities.json",
+      "bytes": 28264,
+      "sha256": "44ee50b44ba8a286b5f1dc8f6d2fef156d9bdd69f8350da0b778b5ce6e49a131",
+      "git_blob_sha": "a74415177d0b1b411100126a15005561ed3f0342",
+      "expected_sha": "f052824e26b1f6a423fbe98f1f073a3b922a7224"
+    },
+    {
+      "role": "Exact qualification of ended administrative source-identity sharing",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-six-ended-terminal-ledger-source-identities.md",
+      "name": "2026-12-01-six-ended-terminal-ledger-source-identities.md",
+      "bytes": 3926,
+      "sha256": "4140de488bf0d550c12d35edf9e7f1966c9077bc65991acc2ebaddeb9bda70dd",
+      "git_blob_sha": "51ea59a6c0ba1e15600143c7a7ec1728ede83523",
+      "expected_sha": null
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "role": "Complete bounded consumer review of nine ended source-identity duplicate ledgers",
+      "path": ".github/publication/visible-larger/nine-ended-source-identity-ledger-consumer-review.json",
+      "name": "nine-ended-source-identity-ledger-consumer-review.json",
+      "bytes": 71522,
+      "sha256": "6d196b07af709ddcdad484c18c8d1dcd5e153cca5cf1695be4fb37ec308c141c",
+      "git_blob_sha": "e5445ddacc0a166dfae4f74241d8f2498053d560"
+    },
+    {
+      "path": ".github/publication/visible-larger/blobs/52de0552373e91a4aee62abed873bb5a8108d357",
+      "bytes": 22930,
+      "git_blob_sha": "52de0552373e91a4aee62abed873bb5a8108d357",
+      "sha256": "ddbc1e4e0063a6e4ec10ab1e5033df5a9c75daad9c4f5fc68ea4bd2ca14981d4",
+      "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+      "existing_independent_complete_original": true
+    },
+    {
+      "path": ".github/publication/visible-larger/blobs/23b9fa40a13938a1a4d0e6e5ef53b47bd048b8e5",
+      "bytes": 22584,
+      "git_blob_sha": "23b9fa40a13938a1a4d0e6e5ef53b47bd048b8e5",
+      "sha256": "8979167aa041d785c66326fa88669508130fa684c47953369f37427d490fd90d",
+      "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+      "existing_independent_complete_original": true
+    },
+    {
+      "path": ".github/publication/visible-larger/blobs/1ae6b9deedc64ab62843a4be4c8d6dfd4b832868",
+      "bytes": 27756,
+      "git_blob_sha": "1ae6b9deedc64ab62843a4be4c8d6dfd4b832868",
+      "sha256": "f66a08f4f7bca9f124e4ea797f231af4cc8e00d2932add0203244c9c8572380b",
+      "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+      "existing_independent_complete_original": true
+    },
+    {
+      "path": ".github/publication/visible-larger/blobs/6e956166a5d2c4470c6e98e66f0726721a5c75c0",
+      "bytes": 24349,
+      "git_blob_sha": "6e956166a5d2c4470c6e98e66f0726721a5c75c0",
+      "sha256": "9b6c10f331d54fd533f6fa4473f01fafe786b1a4604b3675981da7c20a7f3553",
+      "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+      "existing_independent_complete_original": true
+    },
+    {
+      "path": ".github/publication/visible-larger/blobs/11739b263202ef16839e3c6b0c49c676816f4237",
+      "bytes": 37970,
+      "git_blob_sha": "11739b263202ef16839e3c6b0c49c676816f4237",
+      "sha256": "b90dfa20eddbfce15d884c55f04c175acfc7553a81ade1e181020d4b99e259a0",
+      "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+      "existing_independent_complete_original": true
+    },
+    {
+      "path": ".github/publication/visible-larger/blobs/f052824e26b1f6a423fbe98f1f073a3b922a7224",
+      "bytes": 33981,
+      "git_blob_sha": "f052824e26b1f6a423fbe98f1f073a3b922a7224",
+      "sha256": "f2ce8028ec2ba73956f5a740128fe2f602fdad73739a1658056e41581ef57be3",
+      "control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+      "existing_independent_complete_original": true
+    }
+  ],
+  "complete_original_control_commit": "a4721f24c0b86e0e2ab77b9f64ec6774d54287ab",
+  "ended_official_runs": [
+    {
+      "run_number": 50,
+      "run": "46176264056",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "9e39ae795946bff651e68b576291512e8c7a2028",
+      "updated_at": "2026-11-28T21:06:09Z"
+    },
+    {
+      "run_number": 51,
+      "run": "46178008636",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "a1ada65fca2f77740f7021e4337c6a2840f211e7",
+      "updated_at": "2026-11-28T21:45:29Z"
+    },
+    {
+      "run_number": 52,
+      "run": 46182901571,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "head_sha": "7e9758e066a242d9d362cac388969c9941d68017",
+      "updated_at": "2026-11-29T01:51:25Z"
+    },
+    {
+      "run_number": 53,
+      "run": 46183731999,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "head_sha": "8b7e069ba67b38cbad5454a391f18a9bebb5d4f5",
+      "updated_at": "2026-11-29T02:01:14Z"
+    },
+    {
+      "run_number": 54,
+      "run": 46184263875,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "head_sha": "98df101c0538fa9d6e6a8efc035564c88a6cc8f8",
+      "updated_at": "2026-11-29T02:07:26Z"
+    },
+    {
+      "run_number": 56,
+      "run": "46188700000",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "e3267ada9a3fec4df947da7ff7dccb01fe270884",
+      "updated_at": "2026-11-29T01:16:52Z"
+    }
+  ],
+  "consumer_review": {
+    "complete_review": {
+      "role": "Complete bounded consumer review of nine ended source-identity duplicate ledgers",
+      "path": ".github/publication/visible-larger/nine-ended-source-identity-ledger-consumer-review.json",
+      "name": "nine-ended-source-identity-ledger-consumer-review.json",
+      "bytes": 71522,
+      "sha256": "6d196b07af709ddcdad484c18c8d1dcd5e153cca5cf1695be4fb37ec308c141c",
+      "git_blob_sha": "e5445ddacc0a166dfae4f74241d8f2498053d560"
+    },
+    "files": 258,
+    "whole_bytes": 7208950,
+    "matching_files": 0,
+    "scope": "209 complete request/followup files; 39 complete prepared Run154/155/157 files; 10 complete Run156 scientific inputs. This is a bounded current/provided closure check, not a claim about every future or historical consumer.",
+    "searched_candidates": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "identity_terms": "Each candidate's whole basename, fixed Git blob and full SHA-256.",
+    "universal_consumer_absence_claimed": false,
+    "historical_replay": "Restore the complete original representation before replaying a reader that needs it. All actual science inputs remain full unchanged objects."
+  },
+  "verification": {
+    "whole_old_and_new_small_text_read": true,
+    "all_old_bodies_compact_JSON_plus_LF": true,
+    "all_six_whole_inverses_equal": true,
+    "all_nonselected_member_tokens_equal": true,
+    "scientific_execution": false,
+    "scientific_arithmetic": false,
+    "only_administrative_identity_metadata": true,
+    "AST_or_fixture_or_numerical_preflight": false,
+    "standalone_CLI_executed": false,
+    "public_apply": "Root independently verifies old/new/source bodies and whole inverses; ordinary-CLI publication must reject stale old target or reader Git identities."
+  },
+  "accounting": {
+    "old_target_bytes": 169570,
+    "new_target_bytes": 118136,
+    "gross_topic_saving": 51434,
+    "new_reader_growth": 1092,
+    "new_note_bytes": 3926,
+    "net_topic_saving_before_root_navigation_and_actual_receipt": 46416,
+    "old_savings_counted_again": 0
+  },
+  "protected_unchanged": [
+    "All nonselected fields of all six current ledgers, including every measured value, scientific conclusion, raw output identity and unknown suffix",
+    "All complete original request/source/parameter/first-hand-note files",
+    "36,37,43,46,48,49,oldR48,RET63,RET75 and all true recovery parents",
+    "Active156 complete current source/note/parameter/budget",
+    "Prepared154/155/157 complete original source and inputs",
+    "H/open/log/INDEX and all other mathematical text/arrays"
+  ],
+  "operation": "No deletion. Apply the eight complete files through root's ordinary CLI publisher after reviewing exact inverse proof. This agent prepared detached small text blobs and changed no refs/main/QUEUE."
+}
