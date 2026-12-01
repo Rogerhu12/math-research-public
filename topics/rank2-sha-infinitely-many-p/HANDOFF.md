@@ -38,7 +38,7 @@ SS充分大p≡3mod4：原两变量unit ω₂^p支整方阵、JLK在特殊化前
 
 最新同一strong t整紧Sel格S_i=O T⊕O[X]/F_i·v，F_i=(X^(p^i)−1)/(X−1)，其norm到下层第二summand整满。MR6.1/6.3付每mixed residual1支的Sel corank1；顶层只用真实finite G_a（transverse在此不必G稳定）。实际MW由缺角monic积D_i给出，辅助Sha全可除、corank B_i=deg D_i；完整norm到present D_c恰pure N_(L_i/L_(i−1))M ⊕π_i^(1+B_i)J_c。更强，同一完整W_a的所有层零角因子到首ζ_p^b各真费一z，加首norm一z≤w+1，故全塔无非挠分量的原B_(h,c)总数≤w，任意深仍同一界；不能据此抹原Sha可除部分。
 
-regular split K新轴H¹(q,V)=0、真Euler单位保旧惰标；全affine首类deg≤r≤w，Chevalley–Warning给任意维constant非零flat，真MW=O[U]、whole辅助Sha0、所有graph整norm满。[完整regular格](results/R1082-a-whole-affine-family-of-split-auxiliary-directions-and-surjective-relative-norms-for-the-original-prescribed-class.md)。指定原短split L的full Hall Y=z^wT_L非挠，same study-p含SS：whole Sha(A_L/K)=M²、len_O M≤w+1≤e，真raw κ₁多一z、逐label双惰Frob和Howard stub无漏。复共轭细化w奇⇒s_+≤w+1，w偶⇒s_+≤w+2；w≤1即原E/Q whole Sha[p∞]=0，无穷浅圆仍欠。固定A_L在既定strong D：基finite群向上nd商仍单，p S_D=res S_K、p²S_D0，每个原非零类有真order-p²根于D；根降K的old地方费用未消。[完整长度](results/R1082-the-complete-short-split-circle-heegner-point-bounds-the-length-of-its-faithful-usual-tate-shafarevich-group.md)。
+regular新轴局地H¹=0、真Euler单位保原137/32。指定短J的whole Sha(AJ)=M²且len M≤w+1<e，w≤1即原whole Sha[p∞]=0；可选任意秩V使原本原点为整Norm、全MW=O[G]P且whole WC限制单。实际一级障碍Bq可任处方，浅奇深严格下降；最小深w偶、B0≠0。真二阶点变形与全usual三槽反射给[最小圆精确群](results/R1082-the-full-second-variation-of-the-marked-split-circle-point-and-the-exact-two-slot-faithful-group.md)：whole Sha(AJ)=(O/z)^2⊕(O/z²)^(d−2)，负δZ唯一长1。真实切向D=L·(Bq(u,Z),Cq)是同构；单q可使任指定正x的δJ(x)在pure Jq cap，原x在JJq cap。若B0(x,Z)≠0则必Bq(u,Z)≠0，Z不能同时是pure usual norm。偶深0与基域whole有限仍欠。原constant flats、全fiber整Norm及所有强惰D上的pS_D=resS_K、p²S_D0/完整old-local Smith费用保[此前全regular记录](HANDOFF-before-api-original-one-prime-tangent-capitulation-20261201.md)。
 
 ## E219：较小原扭曲地方
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-minimal-circle-exact-two-slot-group-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-one-prime-tangent-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-minimal-circle-exact-two-slot-group](results/R1082-the-full-second-variation-of-the-marked-split-circle-point-and-the-exact-two-slot-faithful-group.md)：最小偶深原圆的真二阶点变形给whole有限Sha(AJ)=(O/z)^2⊕(O/z²)^(d−2)；同深实际正首类在一有限regular合成域张成全部原usual并分裂Sha[p]。原基域有限仍未证。 正文8b6dac6d1142dbe9cfe7c964958560866bdd1cd1；执行端不可用期间依根8/17以Contents小文本发表。
+[original-one-prime-tangent-capitulation](results/R1082-one-regular-prime-prescribes-a-tangent-of-the-original-heegner-line-and-splits-a-selected-fixed-circle-class.md)：单q的真实Heegner切向由完整Frobenius两层值线性同构决定：任正x的固定δJ(x)可在pure Jq cap，原x在JJq cap；与Z非零CT的方向同时阻止Z usual norm。 正文be2a915f6529c66b5b9ec4b3f8d4e5c493f74c7b；执行端不可用期间依根8/17以Contents小文本发表。
