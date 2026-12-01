@@ -205,3 +205,5 @@
 已证明：同一B=0选择，原mixed三slot图中g₃恒等0的真usual子空间长2e+5、真point交长2e−5，故满射整个k¹⁰ Sha(B)。真实xy inclusion令全部旧branch strict；全group上任意Sha并未都称B像。 [完整证明](results/R1084-the-whole-ordinary-sha-group-on-the-two-direction-norm-variety-has-representatives-in-just-the-two-positive-horizontal-slots.md)。
 
 已证明：任意前置有限j，同一完整R_j三slot核逐branch等于old-strict usual Sel_{p^j}且不损位。两pure全圈核阶p^{j(p+2)+2}由真strict点和原Xi/b_i填满；残WC正6负4，负部恰mixed像。 [完整证明](results/R1084-the-entire-marked-residual-kernel-on-the-neutral-field-is-strict-ordinary.md)。
+
+已证明：真实full node functionals给两正strict类，其两partial cores为(+X,−X)；加真Div同向两类与mixed正两类恰六维。它们在B∨的真实像独立并辛对偶于mixed正像，四维有限非退商与两维Div radical均确定。 [完整证明](results/R1084-two-strict-positive-classes-with-opposite-traces-on-the-two-cyclic-axes.md)。

@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:17:03 UTC，main e507ad01d6753b268923973d5c148927e094672a。
-私库：2026-12-01 02:17:03 UTC，main de3e5059de779589765a2b5c664b11048feda0a4。
+公开：2026-12-01 02:17:06 UTC，main 9faa88998e1605ff378ed9448090348df431629f。
+私库：2026-12-01 02:17:06 UTC，main de3e5059de779589765a2b5c664b11048feda0a4。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -54,6 +54,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-entire-neutral-strict-usual-kernel-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-opposite-two-axis-positive-traces-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[entire-neutral-strict-usual-kernel](results/R1084-the-entire-marked-residual-kernel-on-the-neutral-field-is-strict-ordinary.md)：任意前置有限j，同一完整R_j三slot核逐branch等于old-strict usual Sel_{p^j}且不损位。两pure全圈核阶p^{j(p+2)+2}由真strict点和原Xi/b_i填满；残WC正6负4，负部恰mixed像。
+[opposite-two-axis-positive-traces](results/R1084-two-strict-positive-classes-with-opposite-traces-on-the-two-cyclic-axes.md)：真实full node functionals给两正strict类，其两partial cores为(+X,−X)；加真Div同向两类与mixed正两类恰六维。它们在B∨的真实像独立并辛对偶于mixed正像，四维有限非退商与两维Div radical均确定。
