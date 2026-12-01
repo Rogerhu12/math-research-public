@@ -56,8 +56,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-norm-label-integral-local-descent-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-heegner-many-mixed-cyclic-fields-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[norm-label-integral-local-descent](results/R1082-integral-study-prime-local-descent-and-signed-duality-on-the-faithful-norm-label.md)：p处真实filtered Kummer等式经整正规基/无H0证明，可合法插值二阶slope；−Tr(w/(pz))在socle非零。有限whole Sha上CT′对称且c反号，正socle⊂zS。 正文8868453811b957f745e954113b090532baf1eb02；执行端不可用期间依根8/17以Contents小文本发表。
+[original-heegner-many-mixed-cyclic-fields](results/R1082-most-mixed-cyclic-fields-over-one-study-prime-have-a-nonzero-original-heegner-point.md)：原qt全Hall点在至少e−r条混合p次域非挠；若全可除r+1，则真正根的t归约为deg≤r、常数非零多项式，q端最高项由负点PT读出。没有预指定slope非零结论。 正文db7551a0c8ea4ce7af7e4fb274f21dcf3a90eff3；执行端不可用期间依根8/17以Contents小文本发表。
