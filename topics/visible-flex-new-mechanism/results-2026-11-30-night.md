@@ -396,3 +396,5 @@
 - R940B1 [正速入口实失败与原档变量修复](notes/2026-12-01-r940b1-the-positive-speed-entry-stopped-before-the-parent-read.md)：7284ns、零科学候选后续算。
 
 - R935 [不用四阶场的第五相容功](results/R935-the-fifth-compatibility-work-from-spatial-fields-through-order-three.md)：精确消元、闭面积分降导及原投影归一。
+
+- R938 [平移真20及终端坏球](notes/2026-12-01-r938-twenty-updates-along-the-translating-bend-and-an-attained-terminal-contact.md)：真实同网改进，终实体须变。
