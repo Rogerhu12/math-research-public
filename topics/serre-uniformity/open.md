@@ -44,6 +44,8 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 ## 原最低型和完整整格
 
+[R1736](results/R1736-original-integral-Hecke-lift-of-the-Miller-kernel-and-marked-character-pair.md)把原特征零Γ的本原截面精确刚化为σ^q J(T,R)，两真实标记图都是−F，μ′=μ，e_p/δ=−γ^(p+1)/(4c_y²)。完整整RR矩阵分三单位方块；mixed jet至p阶全有显式非零式，p+1阶消失不代指定行。原e与16v₀e+4δ²K₄分别是同一E₀(Fp)上χ(U)·θ(T)加权的Ψ(T+Q)及完整四阶Bell和，所有尺度/第三类修正保真。反向全部导子p CM点给𝔞/x的准确单极权，另有modp²双截迹及全尾界；这些真权、满秩和连续jet均未证明两个指定和至少一项非零。
+
 [R1734](results/R1734-original-global-Hecke-divisor-single-CM-trace-and-marked-Psi-primitive.md)将原真实p对应下降至Fermat两曲线，截面双次数(q,q)、每个靶除子线性等价qQ；原微分迹为零。归一纤维函数的次首系数𝔞满足Tα=−d𝔞，且𝔞仅在真实反向CM除子有极。单Q的完整J以RR去极及明确留数r_J校正为df_J+r_J(1+pe_p/B₀)α，迹模p²恰J，全部积分的p倍指数尾另付；whole先总合再于I内/p。真正特纤维给𝔞̄=μ′⁻¹e_p𝒯和同一奇Ψ原函数，另一两真实CM标记准确读回原e、K₄，最高Z^p保留；未证指定共同根失配或两短系数非零。
 
 [R1732](results/R1732-original-integral-affine-quotient-pencil-and-three-CM-trace-of-the-complete-first-digit.md)证明实际P_z全部非首系数至mod p³为仿射，L_z=[L₀(1−zΞ)]_<q modp²。原字面Hasse测试在全部同源商的迹为d(0)−pℓ_r(d)/B₀，故完整r的P2及全P3同在此族读取，保一个χ、全部SS及β=1；d₂差非零不代其余行。1699两真实整J用同一L_z/L₀读取，完整G★只在原有理点集降次。有限负部Π_J给∂_zΣΠ_J=J modp²，Newton有限log另锁全部积分常项；原whole总合后于I内/p才是N_y。单CM的明确余数Σc_i[τ^i]F²/(i+1)仍待，不能删另两CM或宣称指定失配。
