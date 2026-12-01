@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：cb701331d4492bcf96bc0623703717b7fda1753d**（2026-12-01 04:07:10 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：48325141f27727bee30d7e68e9edc09162242b79**（2026-12-01 04:08:39 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近04:03:49已完成；04:03原生重试仍无环境。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -13,6 +13,8 @@
 ## 当前原门
 
 ### O0：同一原点、原分母与本位零支
+
+[R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。
 
 [R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)在原 s≥5 的两种好扭上保未除 Robert 系统，证明所有 B⊂C⊂S 都有 η∈D(C)、K_C=0；每删一个活跃 i∈B，d(C) 恰降一。恰 d(C)−1 个共同外 Q 可保 η 并使 D(CQ)=Fpη，全部留一端 Z_i,p/r_i² 为同一非零向量，且全域 r_i²Z_j=r_j²Z_i−r_jt_j(Z_i)η。真双导数再精确恢复原 η。原普通有限线用单处自对偶互换重新判定：t_F≡c+t+|S|−d(S) mod2、dimSel(F*)=d(S)+t_F；没有用 η_p=0 偷加一，固定端是否非零仍待。
 
@@ -48,6 +50,6 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1正在核原饱和CM母/前驱整输入的准确除数、全部Abel首行及actual next-p，保等深和只差一层第三项；global把实际Cartier核转成原全CM/SS/∞总收缩，继续真实M限制。O2的R1670已覆盖深支零端与留一判据，继续同Z非分裂高层读数和原Frey全Selmer strict提升，并寻原固定端必非零。原同B整塔、rank/Sha与所有高层零分支仍保。
+O1正在核原饱和CM母/前驱整输入的准确除数、全部Abel首行及actual next-p，保等深和只差一层第三项；global把实际Cartier核转成原全CM/SS/∞总收缩，继续真实M限制。O2的R1670已覆盖深支零端与留一判据，R1671已付同Z非分裂高层与原Frey全strict提升；正把原B标签的点高限制接回实际留一导数，寻固定端必非零。原同B整塔、rank/Sha与所有高层零分支仍保。
 
 最近实际pull为Actions04:03:49，run46573004283/job142388473160，两README空差异已逐读；topic109709942字节、12995文件、无超限MD。下一次实际pull不晚于05:03:49。原生04:03仍不可用，恢复即核未推763a73cf。每条结论独审、单推；非快进立即读最新父头及规则差异再推到成功。持续工作，不等阶段回复。

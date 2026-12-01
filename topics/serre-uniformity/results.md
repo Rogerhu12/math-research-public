@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原非分裂单位高层与真正Frey严格整塔**：[R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。
+
 - **深本位原严格Mordell类、全部留一端及普通有限线**：[R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)在原 s≥5 的两种好扭上保未除 Robert 系统，证明所有 B⊂C⊂S 都有 η∈D(C)、K_C=0；每删一个活跃 i∈B，d(C) 恰降一。恰 d(C)−1 个共同外 Q 可保 η 并使 D(CQ)=Fpη，全部留一端 Z_i,p/r_i² 为同一非零向量，且全域 r_i²Z_j=r_j²Z_i−r_jt_j(Z_i)η。真双导数再精确恢复原 η。原普通有限线用单处自对偶互换重新判定：t_F≡c+t+|S|−d(S) mod2、dimSel(F*)=d(S)+t_F；没有用 η_p=0 偷加一，固定端是否非零仍待。
 
 - **原前两阶行列式、实际分母延伸与最小固定辅助支撑**：[R1669](results/R1669-original-determinantal-Robert-digits-and-minimal-fixed-auxiliary-support.md)以原严格类群的 Frobenius 行列式 D_C 和增广 E_J，证明首两阶本位值分别为同一 κD_C²z_p、κE_J²U°；全部零端及基交换标量一致性已付。原加权行给 Σ_Br_iE_(C,i)=GD_C，t=0时任一已检出的c阶端点必由一个原B素数延伸非零。原S盲核Y₀维u时，只需且至少需u个固定外Q；Frey Selmer=Y₀⊕R(SQ)，其维数由原S子集的最大非零导数准确读取。c=1,t=0的Mordell/Sha结论明确另需非挠点，未误用有限本位非零的逆定理。

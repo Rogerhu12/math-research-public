@@ -441,3 +441,11 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)在原 s≥5 的两种好扭上保未除 Robert 系统，证明所有 B⊂C⊂S 都有 η∈D(C)、K_C=0；每删一个活跃 i∈B，d(C) 恰降一。恰 d(C)−1 个共同外 Q 可保 η 并使 D(CQ)=Fpη，全部留一端 Z_i,p/r_i² 为同一非零向量，且全域 r_i²Z_j=r_j²Z_i−r_jt_j(Z_i)η。真双导数再精确恢复原 η。原普通有限线用单处自对偶互换重新判定：t_F≡c+t+|S|−d(S) mod2、dimSel(F*)=d(S)+t_F；没有用 η_p=0 偷加一，固定端是否非零仍待。
 - 原稿 da0c232f71830cd38c10f524563817a9ed75055c 经 O1 独立全文复核；root 全读并回读 R1620 全篇，核全部深度奇偶、原未除Euler系统、保η的共同辅助、双翻转c₀²和混合负号、真实finite本位奇偶。没有借浅支η_p非零或逆定理。
 - 新实际partial clone/pull在04:03:49完成，head2aa3885e9850cddb5132225bb6c6bb6131e89cea，两README diff空；回执已读并归档。原生04:03仍无环境。H前态逐字归档守限；全部O0–O6仍OPEN，全篇纸证。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1671 同Z非分裂高层和原strict整塔
+
+- [R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。
+- 原稿 aa8c5d23736e5657b66ee8eca4653faf45c0cf53 经 global 独立全文审核；root 全读，并亲读 Poonen–Stoll 作者原文第2页 §1 的椭圆曲线除可除后交替、非退化结论。原2R的Frobenius符号、n≤v_q^+−1边界、有限Sha商的p秩偶性、Sel∞与有限层相容、奇偶反号log格起点及全B的Z/p完备点群逐项核准。
+- (1671.7) 的明示特例：h=1，仅要求p和非空B′严格时，核阶p^{min(a,n−1)}。h=2的H∞允许来自可除Sha，不冒称有理点。原固定端与实际小q的存在仍未付。
+- R1670已推5b82e0f2c6d0109aa4edaf1f286f955839ff2673。全部纸证，无数学程序；最近真实pull04:03:49两README空差异，O0–O6全OPEN。
