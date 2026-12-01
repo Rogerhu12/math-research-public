@@ -5,6 +5,7 @@ The caller must provide the actual full normal operator, all retained contact
 rows, and the original nonlinear observers. No ridge is added to the dual.
 """
 from pathlib import Path
+from types import SimpleNamespace
 import hashlib
 import numpy as np
 from scipy.optimize import minimize
@@ -19,7 +20,7 @@ def constrained_step(inverse, normal, rhs, D, r, A, b, field,
         raise ValueError("the actual complete normal inverse and field are required")
     rhs = np.asarray(rhs, dtype=float).ravel()
     D, r = np.asarray(D, dtype=float), np.asarray(r, dtype=float).ravel()
-    A, b = csr_matrix(A, dtype=float), np.asarray(b, dtype=float).ravel()
+    A, b = csr_matrix(A, dtype=float, copy=True), np.asarray(b, dtype=float).ravel()
     n = len(rhs)
     if D.shape != (len(r), n) or A.shape != (len(b), n):
         raise ValueError("different complete coefficient coordinates")
@@ -82,20 +83,26 @@ def constrained_step(inverse, normal, rhs, D, r, A, b, field,
     literal_zero = np.diff(A.indptr) == 0
     if np.any(literal_zero & (b < 0)):
         raise ArithmeticError("an original literal zero row has a negative bound")
-    if np.any((~literal_zero) & (diagonal <= 0)):
-        raise ArithmeticError(
-            "a nonzero row with nonpositive contact norm remains unresolved")
+    # A nonpositive computed norm is never proof that the row vanishes.
+    # Provisionally hold its dual multiplier at zero. The original row is
+    # still present in A and every primal/dual/KKT check below. If it needs a
+    # multiplier the full original checks fail and no direction is returned.
+    fixed_zero_dual = diagonal <= 0
     row_scale = np.ones(len(b))
-    row_scale[~literal_zero] = 1/np.sqrt(diagonal[~literal_zero])
+    row_scale[~fixed_zero_dual] = 1/np.sqrt(diagonal[~fixed_zero_dual])
     Hn = H*row_scale[:, None]*row_scale[None, :]
     gap = (b-np.asarray(A @ e).ravel())*row_scale
     gap_scale = max(float(np.max(abs(gap))), 1e-30)
     q = gap/gap_scale
     objective = lambda z: (float(.5*z@(Hn@z)+q@z), Hn@z+q)
-    result = minimize(objective, np.zeros(len(b)), jac=True, method="L-BFGS-B",
-        bounds=[(0., None)]*len(b),
-        options=dict(maxiter=maxiter, maxls=80, ftol=1e-15,
-                     gtol=tolerance/10, maxcor=30))
+    if np.all(fixed_zero_dual):
+        result = SimpleNamespace(x=np.zeros(len(b)),success=True,
+            message="all contact multipliers provisionally zero; original KKT pending",nit=0)
+    else:
+        result = minimize(objective, np.zeros(len(b)), jac=True, method="L-BFGS-B",
+            bounds=[(0.,0.) if fixed else (0.,None) for fixed in fixed_zero_dual],
+            options=dict(maxiter=maxiter, maxls=80, ftol=1e-15,
+                         gtol=tolerance/10, maxcor=30))
     z = np.asarray(result.x)
     multipliers = row_scale*gap_scale*z
     d = e - qrows.T @ multipliers
@@ -119,6 +126,7 @@ def constrained_step(inverse, normal, rhs, D, r, A, b, field,
                       stationarity, retained_period, gradient_consistency)
     report = dict(field=field, full_normal_method=inverse.method, unknowns=n,
         original_contact_rows=len(b), literal_zero_contact_rows=int(sum(literal_zero)),
+        provisionally_zero_dual_rows=int(sum(fixed_zero_dual)),
         period_rows=len(r), retained_period_rank=int(sum(keep)),
         period_cutoff=cutoff, period_eigenvalues=eigen.tolist(),
         requested_period_fraction=float(fraction),
