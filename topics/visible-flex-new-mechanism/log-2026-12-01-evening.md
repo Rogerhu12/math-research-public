@@ -203,3 +203,14 @@ finite_angle_ultra全文核原cf8e49七件和真实3官档15514922143：q0779dd1
 根比较最终7a0f248与已刊5d6fbc8：旧文件全部字节是新文件原prefix，只追加一段原账receipt。job142801328059实际ARCHIVED_OCTIC_ORIGINAL_FEE印7552075016 7551988655 1815120684502；CROSSED_CLOCK_RESTORED再记官15509006477/SHA91f125e…的continuation exclusive1815120684502。第一数为原prepare总、第二为其named blocks、第三为原真正closing continuation，非此次新科学。
 
 原H91五条分枝最后print1815120551283仍保为print，不抹原不确定说明；现在有实际官读补齐1815120684502，prep7552075016另列。旧static971468407252和oblique613678669210各来源独立，H93新prep/新续算按本代另计。本项是读取已付档和编辑，不重新求任何几何、谱或参数。
+
+
+## 2026-12-01 — 双钟真2后的共享内结XYZ与两侧真实68次谱
+
+<!-- reviewed-publication-key: r938-move-the-actual-shared-rational-junctions-and-their-adjacent-physical-fields -->
+
+finite_angle_ultra独立全文核e2c97四件与原sample/EdgeData/MarkedField/receive_clock：实际15516740434两步87试1724908893252ns及前3/六旧场完整SHA恢复，原g/两positive material clocks/旧q保持，新增共享even slots C和odd slots V进入每段同一全XYZ。z=2h²/(1+h²)为端Kronecker权，C由邻边共同使用；原物理S5各拼口双平给C²连接，总体首末新coeff为0，因此原材证仍保、原image0也仍是0，不冒Cubic3的像界。
+
+原两条真极值同geo.9574756833395314，旧actual active=[12,16,17,18]。新入口对四类实际峰的bracket(e)无条件纳e−1/e/e+1，bracket side=right；任内部该结两侧都活动且共享C自由。原stdout未印nodes数组，不捏造具体node17/18编号；下一真实状态打印slots。只有整个activated并集外边界共享点固定，内部连接自由。root读新core确认weights和同一global table两侧取法，raw/base旧coeffcache不偷换。
+
+材料二jet与G4/G8每条原实际短段同一新B，双序分别含整积分列；原G³切分母增(1+h²)²、Gram正分母68次两谱伴随只管固定binary被选材迹，原coarse剩余上界保。LP中一共享slot的导按真实h权合进所有邻边，有限步全实体再读。真实末端锁定意味着它原有约.987的Gram峰是本支的下限，下一自然返回与Cubic真末端真实混合/保弦面积/P等一起释放端位形，不能宣内部解锁即可完成。
