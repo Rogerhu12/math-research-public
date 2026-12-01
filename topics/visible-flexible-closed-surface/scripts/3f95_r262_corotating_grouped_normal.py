@@ -4,7 +4,7 @@ import time
 import numpy as np
 
 
-def install(normal, world_class, compare=False, compact_module=None):
+def install(normal, world_class, compare=False, compact_module=None, phase_products=None):
     reference_class = normal.CompleteNormal
     emit = normal.R.emit
 
@@ -73,7 +73,10 @@ def install(normal, world_class, compare=False, compact_module=None):
                         small = left.swapaxes(1, 2) @ right
                         blocks = (times @ small.reshape(len(g.h), -1)).reshape(nt,nt,na*nc,na*nc)
                         return blocks.transpose(0,2,1,3).reshape(m,m)
-                    vv, vu, uu = lift(jv,jv), lift(jv,ju), lift(ju,ju)
+                    if phase_products is None:
+                        vv, vu, uu = lift(jv,jv), lift(jv,ju), lift(ju,ju)
+                    else:
+                        vv, vu, uu = phase_products.blocks(g,phi,dphi,av,au,sw,jv,ju)
                     r, dr = g.R[0][x], g.R[1][x]
                     for ip, p in enumerate(indices):
                         for q in indices[:ip+1]:
@@ -101,7 +104,8 @@ def install(normal, world_class, compare=False, compact_module=None):
             emit('corotating-all-phase-products-complete', variables=count, writes=writes,
                  literal_per_phase_writes=legacy_writes, bytes=self.bytes,
                  actual_points=sum(g.npoints for g in gs), elapsed=time.monotonic()-start,
-                 compact_border_couplings=bool(compact_module))
+                 compact_border_couplings=bool(compact_module),
+                 paired_free_initial_first_forms=phase_products is not None)
             if compare:
                 if count > 2100:
                     raise ValueError('reference side-by-side fixture size')
