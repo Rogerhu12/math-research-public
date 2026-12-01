@@ -19,9 +19,9 @@
 
 D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反射、固定真实标签、沿像滑动计入。须δmat≥.3D、单独未标记整像δE>0、全时reach≥.1D；达标继续.5D及三个最大比例。旧H/diamH/δhold已删除，旧宏值不能改名δmat。有限样本不是连续上界，幅扣位置误差；时间/输入失败不停止。
 
-## R935 f2ee：真86空间及1材料图
+## R935 f2ee：原态保留
 
-[H47真20](results/R935-twenty-meridian-shooting-steps-on-the-retained-annulus.md)接本支真66+1，run46554501758/档15445723420；独η1.134787/κτ6.102822、角Gram亏−.754029，0合格。旧全态/费/未解在note及open，不混另一46。
+[H47真20](results/R935-twenty-meridian-shooting-steps-on-the-retained-annulus.md)接本支66+1，run46554501758/档15445723420；g/reach未过。原完整状态/费用/未解在note和open，不混另支46。
 
 ## R935 八丘外带：已证障碍及新的真实鞍面输入
 
@@ -29,17 +29,17 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧八丘/母双盘全部已登记状态和障碍沿open及[H52真14](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)，不混新鞍面g。
 
-[H53新鞍g](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md) cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad；负K穿两肩，初reach>.60/D0<5.63，双幅过。原真spin15与独立ruled24/费均沿[H53实返](results/R935-fifteen-spatial-changes-on-the-thick-saddle-spin-and-twenty-four-on-its-ruled-seed.md)。[H54再真25](results/R935-twenty-five-finite-saddle-corrections-after-the-fifteen-step-spin.md) run46572670074/档15450948795/84982009697ns，同支40，不能合ruled。独η5.504246/κ×.563=1.095146、序球+4.77e−13、跨时弦债.885208，真材下/5.63=.302573及两初标δE过；0完整同g/reach。全三Gram右逆/两自由鞍方向与混合二阶完整证明见[同一记录](results/R935-two-independent-saddle-bendings-and-a-spatial-correction-for-all-three-metric-errors.md)，实际874控六迹共一位置，有限两脸exactg不抹侧带错误。
+[H53负K鞍g](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md) cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad，初reach>.60/D<5.63。两自由鞍核与全三Gram右逆见[完整推导](results/R935-two-independent-saddle-bendings-and-a-spatial-correction-for-all-three-metric-errors.md)。原spin15后[H54真25](results/R935-twenty-five-finite-saddle-corrections-after-the-fifteen-step-spin.md) run46572670074/档15450948795/84982009697ns，本支40；独η5.504246/κτ1.095146/弦债.885208，真材比.302573及像初导过，0完整g/reach。原ruled24独立，全部前态/费沿note，不合计。
 
 [H55自由初速度](results/R935-a-material-load-continuation-chosen-by-the-nonrigid-initial-velocity-of-the-entire-saddle-sphere.md)，七图ce3307a6。同cd1b初形精确q=0起，实际双网三Gram/球面强力谱去6刚体；不预设两脸对转。8个真O(3)负载到.3D×1.0004，4导向/全XYZ修正、真实S5段与全时Gram重读，真两手有理矩及初标导分记。H53官档仅取已测坏标签，不继承旧q/步数；低谱不冒精确核，完整g/reach待实返。
 
 [H56新四次闭球](results/R935-a-calibrated-second-angular-bending-of-a-closed-quartic-sphere-and-its-finite-spatial-path.md)，七图7b77ee1c。P=(1−z²)(b+(1−b)z²)，全初D=2；一阶m=2地态过零有真全局核且两极光滑，惯性重根分裂给像变化。理论b*与两阶Galerkin实际b#明确分开；后者单独冻结g/hex/SHA，从真初形两方向7负载到.3D。全部XYZ及第一段线性V/二次纠正共一位置，三网/两极/全时Gram实读；双法球降真两经线变量有向覆盖，不先冒reach过门。无旧父/旧费混用，有限同g/厚度仍开。
 
-## R940B：两支真实四元数末态与正尺度能量续算
+## R940B：两个原支分别续算
 
-[四元数真1+1](notes/2026-12-01-r940b-two-separate-updates-from-the-full-quaternion-calculation.md)run46551835164/档15444785667/2822385257461ns，各支1空间/0图。独η.050556/.046481、κτ.989179/.971945；有限材下.089217/.279604是长度非D比，首动作全域材比上<.3已排，次未定。原态/网/费沿note。
+[四元数真1+1](notes/2026-12-01-r940b-two-separate-updates-from-the-full-quaternion-calculation.md)原run46551835164及全部原态/费保note。[B7实际首7候选/0及次支白化中断](notes/2026-12-01-r940b-one-complete-energy-orbit-and-the-unfinished-second-gradient-factorization.md)run46561892234/档15447934258/整费2886603261346ns：首held η.050573/κτ.969884/材下.089785，幅不足。B1三图f2349fe8只用直接高矩阵SVD/QR恢复未完第二，不截原XYZ/不重做第一。
 
-[B7真首支/第二中断](notes/2026-12-01-r940b-one-complete-energy-orbit-and-the-unfinished-second-gradient-factorization.md)run46561892234/档15447934258/整费2886603261346ns。首7候选/0接受，held η.050573/κτ.969884、材下.089785，幅不足；第二白化失败未提案。三图f2349fe8直接加权高矩阵SVD/两QR仅恢复第二，原全部XYZ/第一支NPZ不截；旧新费用分记，原同g/全时资格继续。
+B0九图45d630ef接首支完整真实父，固定原g，全XYZ有限宽双号波/六实际时共步、自由初速/原全能尺度。已有R935有限曲率与两序双号球凸支持共迭12次；所有新候选重读两主曲率/球/全三Gram及独网，原时间间隔界未决单记。非正交波加在尺度后，总能不称守恒；有限初径不是全径，所有资格仍开。大材料球旋动及C共同核接自然真末态。
 
 ## R940C：固定显式g与真实未完成强场续算
 
