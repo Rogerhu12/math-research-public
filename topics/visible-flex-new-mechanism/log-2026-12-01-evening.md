@@ -194,3 +194,12 @@ finite_angle_ultra全文核原cf8e49七件和真实3官档15514922143：q0779dd1
 根全文核88df498note和job142801328059 actual CROSSED_CLOCK_RETURN：run46691910519/headd337e0dd1213d31391a72748c954bf7b14147176，原分枝0真2与3真6及同g单独equatorial种分别续，新接受39/32/16。首η.6030950285865639/heldκ1.0200556610734008/球−.008205043613802143/样材.2649501947767454，按该同体wholeD半径后κ1.5149317278656516/球−.8164351929037685、材比.17835414009722583。32η1.293913679598317/wholeκ2.7482897594516102/材比.10484245309041666、Jacobi flag True；16η.9279048376977168/wholeκ3.884170519116372/材比.055827429123405894，stdout False仅Jacobi flag，另equatorial witness在原archive保留。
 
 新prep实print11427223109ns，三个续算累print1933943349156/2924981948243/3349285357518，最后complete save在末print之后；精确closing由下一真实恢复读summary，不以print或wall time顶替。官15515433977/257834B/SHA52de231450f103b2980832bb4524e4e0b9f5982ce66382012d36c07c5942754b于17:27:03正式上传。旧H91/static/oblique各原费用独立只读，两个H93(octic/projective)输入不混；各支全时空g/reach/幅仍未成。
+
+
+## 2026-12-01 — H91原真末费及准备费由H93官档只读补齐
+
+<!-- reviewed-publication-key: r935-the-original-octic-final-continuation-and-preparation-fees-read-without-recomputation -->
+
+根比较最终7a0f248与已刊5d6fbc8：旧文件全部字节是新文件原prefix，只追加一段原账receipt。job142801328059实际ARCHIVED_OCTIC_ORIGINAL_FEE印7552075016 7551988655 1815120684502；CROSSED_CLOCK_RESTORED再记官15509006477/SHA91f125e…的continuation exclusive1815120684502。第一数为原prepare总、第二为其named blocks、第三为原真正closing continuation，非此次新科学。
+
+原H91五条分枝最后print1815120551283仍保为print，不抹原不确定说明；现在有实际官读补齐1815120684502，prep7552075016另列。旧static971468407252和oblique613678669210各来源独立，H93新prep/新续算按本代另计。本项是读取已付档和编辑，不重新求任何几何、谱或参数。
