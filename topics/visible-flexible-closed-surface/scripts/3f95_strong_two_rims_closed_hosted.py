@@ -73,9 +73,11 @@ def main():
  archive.stdout.close()
  if archive.wait()!=0:raise RuntimeError("exact public source archive failed")
  sci=frozen/TOP/"scripts";out=ROOT/"physical";out.mkdir()
- subprocess.run([sys.executable,"-m","pip","install","--disable-pip-version-check","--quiet","numpy==2.2.6","scipy==1.15.3"],check=True)
+ subprocess.run([sys.executable,"-m","pip","install","--disable-pip-version-check","--quiet","--only-binary=:all:","numpy==2.2.6","scipy==1.15.3"],check=True)
  subprocess.run(["node",str(sci/"3f95_strong_waist_closed_bearing_trace_io.cjs"),str(out)],check=True)
  manifest=json.loads((out/"parents.json").read_text());reports["actual-collar-inputs"]={"result":manifest}
+ bound=subprocess.run(["node",str(sci/"3f95_strong_waist_closed_bearing_initial_support.cjs"),str(out)],check=True,text=True,stdout=subprocess.PIPE)
+ reports["initial-physical-diameter"]={"result":json.loads(bound.stdout)}
  command=[sys.executable,"-u",str(sci/"3f95_strong_waist_two_bearing_rims_normal.py"),str(out/"parents.json"),str(out)]
  status="running the nested complete physical normal equations";publish();last_sync=time.monotonic()
  with (out/"compute.log").open("w") as stream:
