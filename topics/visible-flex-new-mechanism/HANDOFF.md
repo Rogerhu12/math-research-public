@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 22:50:29 UTC / 6e7452cedf398f027be46eadabd51986074c1c1b**。
-私库最近实际终端 pull 为 **2026-12-01 22:50:25 UTC / 0e0e0d806ae077d94c5e216454f929d2cead867f**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:02:47 UTC / 3957477811d792789896d2c0b1469a808746f2b0**。
+私库最近实际终端 pull 为 **2026-12-01 23:02:46 UTC / 7982ce169bbbb818f22c0f90b1a6423d03d90e4d**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -72,7 +72,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## 新闭椭圆输入
 
-[全闭原面积元](results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md) 同原F0、全时reach>9/40>.1D/两幅；带和两个正K领真正同g，深帽真实变形且相对面积流保全dA。剩余Gram谱Λ,1/Λ，各向异性尚未消；固定旧fillet或两芯仅刚动均已排。
+[旧椭圆内蕴排除](results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md) 原g内蕴diam<2.77而真终腰长弦>2.79，任何配准/补帽均排该端；保缝更强。原全dA/双领构造成立但某处operator>51/49，不能继续修成原g；已换真实初帽与负K区域，须重证两幅/全厚/全Gram。
 
 ## 持续工作
 

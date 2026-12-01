@@ -638,3 +638,5 @@
 - [真实厚四模且三非退化射线](results/R935-four-prescribed-regular-modes-on-a-thick-meridian-retaining-three-simple-mixed-rays.md)：剩真实次模cubic非零。
 
 - [自身四谱/七quartic/次模pairing数值入口](results/R935-searching-for-two-secondary-cubic-couplings-on-the-same-four-mode-meridian.md)。
+
+- [初g全部内蕴距离排除原真终带](results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md)：已换真实输入，不重复修旧帽。
