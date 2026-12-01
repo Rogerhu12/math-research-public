@@ -300,3 +300,5 @@ function correlatedDiameter(field,groups,ref,n=512,steps=2048) {
    charts,angles:n,panels_per_reference_regime:steps,reference_length:ref.asNumber(table.Q)};
 }
 module.exports.correlatedDiameter=correlatedDiameter;
+
+module.exports.interval={bit,up,down,c,constant,add,neg,sub,mul,div,scale,abs,sum,um,ua,sqrtUp,sqrtLo,norm,hull,one,zero,trig,normalized,normalizedQ,basisBox};
