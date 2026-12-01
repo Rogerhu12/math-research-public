@@ -1,0 +1,10 @@
+# R940C, two actual Cartesian updates after fitting two physical differences
+
+The completed science run [46710436102](https://github.com/Rogerhu12/math-research-public/actions/runs/46710436102), job 142868112391, used main `7262daf73cea6872544a02bcee0741eb121f4ab4`. It ended at 18:32:05 UTC on 2026-12-01. The received official archive was 15519317701. The closing mathematical charge for this new run was 1,633,050,582,228 ns. Official artifact 15523554889 is 175,894 bytes, SHA-256 `8adb6520f3d4e2921669c1a11f36f02d23a4318751e4a206ef3e0cfeaeb7b100`.
+
+| Physical donor | Accepted array | New Cartesian updates | Held relative Gram error | Maximum sampled $0.1 D_{\rm sample}\lvert\kappa\rvert$ | Maximum sampled ordered ball defect | Sampled initial $D$ | Material lower estimate / whole initial diameter upper bound | Eligible marker-rim gap |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 85 | `85_candidate_30` | 1 | 0.8699449882 | 3.001208283 | +0.7051454755 | 9.661256417 | 0.1349667183 | +0.0008204888 |
+| 47 | `47_candidate_15` | 1 | 1.216568657 | 1.974854111 | +0.4484999433 | 9.661256417 | 0.0978892221 | +0.0022746363 |
+
+Each row continues its own saved macroscopic position against the original R940C material. There were zero new material charts. Branch 85 reduced its preceding sampled curvature ratio of 38.27449, while its reported material lower estimate divided by the initial-diameter bound dropped from 0.27630454. Branch 47 reduced the preceding sampled curvature ratio of 2.10011, with its corresponding material ratio dropping from 0.11549349. The predecessor and current observers use different grids and retained named labels. Each accepted update was compared against its own restored position on common grids. Both branches returned zero for the terminal-chord lower bound on unlabelled image separation. The marker-rim gaps are floating estimates conditional on correct singular-rim identification and embedding. The sampled Gram, curvature and ball results leave the metric and reach requirements open. The two accepted arrays belong to separate lineages.

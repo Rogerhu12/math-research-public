@@ -1,0 +1,90 @@
+name: R940C moving-plane Gauss Hessians and two material sweeps on measured physical alternatives
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_fit_two_integrable_material_hessians_to_the_gauss_equation_of_moving_spatial_planes.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_recover_both_coupled_spatial_positions_and_their_measured_native_pairs.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_continue_both_measured_macroscopic_positions_with_the_gauss_equation_and_all_cartesian_fields.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_sweep_native_material_rectangles_in_the_moving_planes_through_three_physical_surfaces.py'
+      - '.github/workflows/visible-r940c-moving-plane-gauss-hessians-and-two-material-sweeps-on-actual-macro-surfaces.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the completed physical and material decision with every measured position and coefficient
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-final-seventeen"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15491630297/zip" -o "$p/body.zip"
+          echo '6cffb9f9372bf1bad8b2f2c880130b0932d123bb660582bf650a421856b674f3  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Read the two actual coefficient bodies from the completed run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-chord-180-input"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15514996276/zip" -o "$p/body.zip"
+          echo '0005874225408242ed17dbb972d1ee90806d967d7f86cfab8068fb8bf6146985  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive both retained macroscopic marker-rim coefficient bodies
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-current-marker-positions"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15519317701/zip" -o "$p/body.zip"
+          echo '0daee9571f2ec18a1c26d4d30edf31f089d7d9682de9311dff03b78488e86072  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the two actual coupled physical updates and their native extrema
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-received-coupled"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15523554889/zip" -o "$p/body.zip"
+          echo '8adb6520f3d4e2921669c1a11f36f02d23a4318751e4a206ef3e0cfeaeb7b100  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Fit true physical differences and full-space fields on the two returned macroscopic surfaces
+        timeout-minutes: 327
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940c_continue_both_measured_macroscopic_positions_with_the_gauss_equation_and_all_cartesian_fields.py
+          "$RUNNER_TEMP/r940c-received-coupled" "$RUNNER_TEMP/r940c-current-marker-positions" "$RUNNER_TEMP/r940c-chord-180-input" "$RUNNER_TEMP/r940c-final-seventeen" "$RUNNER_TEMP/r940c-moving-plane"
+          --parent-run 46710436102 --parent-artifact 15523554889
+          --parent-digest 8adb6520f3d4e2921669c1a11f36f02d23a4318751e4a206ef3e0cfeaeb7b100
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940c-moving-plane-hessians-and-both-macroscopic-positions
+          path: ${{ runner.temp }}/r940c-moving-plane
+          if-no-files-found: warn
+          retention-days: 7

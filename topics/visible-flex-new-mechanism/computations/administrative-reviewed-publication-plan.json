@@ -1,0 +1,70 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-one-proper-central-material-copy-on-both-neighborhoods-of-an-actual-contact",
+      "message": "R935: repair the actual contact pair and both source jets with one properly placed central material copy",
+      "map": {
+        "results/R935-two-contact-neighborhoods-replaced-by-one-properly-placed-copy-of-the-actual-central-material.md": "4619e8f544f0399ed6b9f2d05d26f8d72850e978"
+      },
+      "title": "H102两真实接触邻域共享同一中央刚姿",
+      "open": "- [H102同刚姿双核](results/R935-two-contact-neighborhoods-replaced-by-one-properly-placed-copy-of-the-actual-central-material.md)：H97四真态旧g8d119a6e，Z=Y+v[1−∏(1−wi)](QX+c−Y)。双开核真Gram、两主κ、两序双号球全等同一真实X；过渡C²窗两导、两独立端D/幅另实读，不能借中央全reach。",
+      "log": "根全文读e89fa477，唯一要改处为额外全空间字段保midpoint像不变量需C(0)=∂tC(0)=0，作者终4619e8明确O(t²)，根核唯一文字差。一个proper Q/同平移给两真实材料开核，Gram与有向两κ不变，跨核两顺序/两符号法球表达式在同τ精确等于真实中央X；无需推断新实体其余地方。窗用全球|n−ni|²、S5环及正load时窗，端一/二导平滑，叠patch依保存次序。\n\n后继父仅H97真8/7/6/6及原g8d119a6e，非独立H100旧39。新实体两端不能借旧共轭公式，须分别whole包、双O3及真终弦−全初D像证；过渡两导和整g/reach全未免。"
+    },
+    {
+      "key": "r940c-two-actual-coupled-macro-body-updates-with-decreased-material-amplitudes",
+      "message": "R940C: record both actual coupled-space updates and their reduced material amplitudes",
+      "map": {
+        "notes/2026-12-01-r940c-two-measured-macro-surfaces-after-the-two-integrable-physical-differences.md": "a2182857b55d4e09bc258b519a23246d0dc6e3d8"
+      },
+      "title": "C双差实际各1及材幅下降的真实读数",
+      "hLabel": "C两宏体各真1",
+      "h": "[C双差各真1](notes/2026-12-01-r940c-two-measured-macro-surfaces-after-the-two-integrable-physical-differences.md) 46710436102/15523554889、新1633050582228ns；85_30/47_15各1独立。η.869945/1.216569、κ样3.001208/1.974854，材/fullD浮.134967/.097889；两整像弦0，rim浮.000820/.002275非严证。原宏亲体材.276305/.115493及全q费保note，续真Gauss/Hess/扫积分并独留大幅实体。",
+      "open": "- [C双差真各1](notes/2026-12-01-r940c-two-measured-macro-surfaces-after-the-two-integrable-physical-differences.md)：15523554889/1633050582228ns，85_30η.869945/κ样3.001208/浮材.134967，47_15η1.216569/κ1.974854/浮材.097889；正ball与整像弦0均未过。保原大幅亲体为独立同量实体候选，不能用改善曲率掩掉材幅退缩。",
+      "log": "根全文核a2182857及实际job142868112391最终完整JSON、官方API官15523554889/175894B/SHA8adb6520f3d4e2921669c1a11f36f02d23a4318751e4a206ef3e0cfeaeb7b100。run46710436102/head7262daf73cea6872544a02bcee0741eb121f4ab4，新closing1633050582228ns；两支各1真实XYZ、零新材料图，85_candidate_30与47_candidate_15独立。\n\nη.8699449882/1.2165686571、κ(样D/10)3.0012082833/1.9748541110、ball+.7051454755/+.4484999433；样初D9.661256416717249。材下估/全初D上浮.1349667183/.0978892221，比亲.27630454/.11549349缩小；旧新observer不同，每个接受均与自己恢复体同网比，不把跨网下降作单项改善证。两full_image_chord_lower=0；rim浮.0008204888/.0022746363依识别/embedding，不授严像。继续当前两真实体及同祖更大幅候选。"
+    },
+    {
+      "key": "r940c-the-two-actual-macro-returns-with-material-gauss-hessians-and-two-direction-sweeps",
+      "message": "R940C: continue the two actual macro returns with complete Gauss Hessians and real material sweeps",
+      "map": {
+        "scripts/r940c_fit_two_integrable_material_hessians_to_the_gauss_equation_of_moving_spatial_planes.py": "7b85f54c5b934524b1f71a89219b495f3ef889bb",
+        "scripts/r940c_recover_both_coupled_spatial_positions_and_their_measured_native_pairs.py": "9ec61ba7a29b34e526b7dd37e92b14fe9f06b650",
+        "scripts/r940c_continue_both_measured_macroscopic_positions_with_the_gauss_equation_and_all_cartesian_fields.py": "3e8e6c52511dd64b9ec0530e4387be86f40681b0",
+        "scripts/r940c_sweep_native_material_rectangles_in_the_moving_planes_through_three_physical_surfaces.py": "65d93543b6a840d3fe05e104aea2ea64cf79cb3c",
+        ".github/workflows/visible-r940c-moving-plane-gauss-hessians-and-two-material-sweeps-on-actual-macro-surfaces.yml": "65bdd79b5698e44bd9cce0062f754c7e5202e9e7"
+      },
+      "title": "C真两返后的Gauss双Hess/双向扫与大幅同量实体",
+      "open": "- C五源2797ad接官15523554889真两1：完整Gauss双Hess及实际7²材料片两顺序中点扫，4²梯/H再拟合同一60权+180XYZ。保存稳定与wide两种真正实体；.73同支宏亲差+.45真实修形提案，各自三全网/当前初D/两幅/两序球重读，无跨候选挪证。",
+      "log": "terminal完整核7b85f54c Gauss两Hess与65d93543实际材料扫，以及原新增3行接入；根完整读最终entry3e8e6c52、restore9ec61ba7、WF65bdd79b。真实restore官15523554889的85_30/47_15，另三官档15491630297/15514996276/15519317701核SHA恢复原标签/原伙伴/原终弦，未重跑父试。\n\n实际7×7真位置与g二jet、底边和纵线正反两顺序中点扫，4×4真实权/差分坡H只是提案；拟合回同一全局光滑60权与180XYZ后全部验实际实体。新增.73*(同支原宏体−当前)+.45*Gauss/Cartesian方向，稳定主选与独立wide均在三完整网验证当前两端D/双O3/整像弦/三圈/两序球，若同一候选复用该新读；wide未过稳定接受如实另存，不称已接受。有限扫/有限网/浮rim仍无全域reach资格。"
+    },
+    {
+      "key": "r938-fixed-material-gauss-frames-and-ordered-contacts-after-the-actual-ten-helical-groups",
+      "message": "R938: fit fixed material Gauss frames and ordered contacts on the actual ten-group helical return",
+      "map": {
+        "scripts/r938_common_gauss_frames_and_ordered_contact_steps_on_the_retained_helical_surface.py": "eaeec3187e44ae3db9ce351cd6699006492aee9e",
+        "scripts/r938_fit_the_fixed_material_gauss_equation_and_two_ordered_partners_after_ten_accepted_helical_groups.py": "9dd4c2d2ecf51f3770171c8d6efbebc420ceea50",
+        "computations/request-r938-fixed-gauss-and-two-contacts-on-the-ten-group-helical-motion-20261201.json": "a687de82e9edbff4def10af5aa9e0f8083893399",
+        ".github/workflows/visible-r938-gauss-and-two-contacts-after-ten-helical-groups.yml": "e6f6af8ff8108735a24dae758b458019a603610a"
+      },
+      "title": "Helix真10后的固定g二型与两序球同实体",
+      "open": "- Helix四源5c4af0收15521538417真10/53场；真原g Γ/K与两网T/H联求，四epigraph共约束上下Gram/κ/两序球，超cap仅计数裁剪提案。末可动，材证每接受重包；最终原像证对/新坏球对各按当前末像重证择大，save标像证是否对应当前端q。",
+      "log": "finite完整核原3ebb四件及原接口，继而只核终5c4af0的全部接入差；根核完整终cfg a687de/WF e6f6af及entry782→9dd4差，核心eaeec318不变。官15521538417/489471B/SHA103791c7、q0d009995、10/32/10/53与1660531768237ns准确恢复；原Γ/K来自同g实际参考，不以试体K替代。复用既刊frame_target及协变二jet公式，四实epigraph共拟一组实体，旧两GL序短弦与两全网真重读。\n\n末端自由仍每次验证材料双手性；像δE未加接受门，最终对原证source/partner及新最坏接触两组按当前末实体分别free_normal包，重复对去重后取有理较大值。新tested_terminal_moves在中途明确旧像证是否匹配当前末端；若最终0，必须记未分离，不能移原1/16384。仅有限时/两网，当前未达完成。"
+    },
+    {
+      "key": "r940c-the-tangential-moving-plane-and-the-bounded-gauss-second-jet-on-both-sides",
+      "message": "R940C: complete the tangential plane case and bound the true Gauss second jet without division by its normal projection",
+      "map": {
+        "results/R940C-the-Gauss-equation-and-both-material-Hessians-in-a-moving-plane-of-physical-positions.md": "9ccecc89bb22c7d5d20beed428086eacb49c1144"
+      },
+      "title": "C切平面边界及跨b零的有界真二jet拟合",
+      "open": "- C证明新增b=0闭区：|a|1的τa=e/τJa=d为同一圆，三M(χ)=0及det h=Kg detg才有兼容二jet。统一最小真残差‖M̂−b ĥ‖F、|ĥ|≤κ、det ĥ=Kg，无1/b；谱quartic+两负正区间端/换配及b0/K0/κ0/不可行情形齐全。仍点态提案，必须回真实全局位置及验证。",
+      "log": "根只完整独核新增7726节，确认b506已推旧正文逐字前缀，终9cce仅将误易混的twice differentiated metric改为second-order position，未声称控制g二导。|a|1两O2支在同一切框圆相合；M三项对cos/sin仿射，M=0后任满足Gauss的对称h经V⁺给兼容真实二jet；有限角扫描不是全圆根证。\n\n对任|a|≤1，消去三Hess列后精确残差e(M−bh)，白化Frobenius投影正交最优。固定特征值可对齐/交换特征轴；驻点bλ⁴−m1λ³+K m2λ−bK²=0，|K|/κ≤|λ|≤κ的正负端与实根全覆盖。b=0、K=0、κ=0及|K|>κ²另列，无从近零b除法虚增精度。仅是Gauss点态二jet与有界物理候选，不替Codazzi/两个权函数的全域可积；新增实现须真正改同全局实体。"
+    }
+  ]
+}
