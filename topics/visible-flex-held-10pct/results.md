@@ -395,3 +395,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R162：Darboux共法向互易性与宏观形变核](results/R162-darboux-conormal-reciprocity.md)：完整非轴高度线性化的D^(-3/2)散度形式及真实残差项；两端通量、旋转Robin斜率的紧支w变分均有直接证明。
 
 - [R163：全非轴Darboux度量源与有限场弱响应](results/R163-nonaxisymmetric-metric-shape-source.md)：固定物理f的准确δgF、全部原残差/切向残差和两端通量；非特征外圆的正定Fourier权重以及归一化(U,P)运动学变分，未将有限投影解当精确解。
+
+- [R164：完整转角守恒与有限谱均值残差](results/R164-turning-balance-and-finite-mean-rows.md)：稳定正权分解严格分离32保留模、未表示角项和真实绕数/发展误差；二阶余项与33/34有效设计行明确，未将有限投影解当完整接缝。原模板固定正平盘及新相位标记的条件另列。
