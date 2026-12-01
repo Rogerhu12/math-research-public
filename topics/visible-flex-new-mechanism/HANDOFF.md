@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H75真四阶与H73真新材](results/R935-twenty-true-meridian-energy-gaps-and-an-interval-of-thick-cubic-compatible-ellipses.md) H76真46621977708/15473612764、新689085850745ns：20个所需k均有真能量逆≤4/12/48，k3去ground；三真C界给每σ∈[.73,1.4]唯一正q(σ)，自身中体厚>.1D、任首相完整四阶/短程正像正材，无宏幅。二进.732真q与旧H73浮q区分。旧H73/74末完整账678603324849/226882836512/321538460269ns已读，独立不相加。第五非共振通道至23已控，真三折第五两work/全g/宏幅/全厚仍开。
+[H75四阶→H78新轮廓](results/R935-a-two-parameter-family-of-thick-elliptic-materials-with-fourth-order-threefold-bending.md) ρ²=(1−z²)[b+(1−b)z²+az²(1−z²)]：真ground横截调b(a)、三次IFT调q(a,σ)，开放二维静态材各自同g任首相四阶/短厚/正像正材，无宏幅。七件2726b9新四轮廓真ground/三五阶与独立高阶筛材，冻后两全腿继续；只温用H73实际4/5/2通用XYZ，不混旧g。H76真20逆≤4/12/48、σ∈[.73,1.4]真厚四阶段已得，原H73/74全q与账保原文。五阶真相容/全g/宏幅/厚尚开。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
