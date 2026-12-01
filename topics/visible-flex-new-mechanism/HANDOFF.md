@@ -35,13 +35,13 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R940B：两个原支分别续算
 
-[B1稳定真1](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 46573662390：η.046135/κτ.981045、材仅.026737×sampleD。46582365525大种0接受、材.348159但g/κ/球皆败；原q/费用均在note，支分列。
+[B1稳定/大幅两原父](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 46573662390真1、η.046135/材仅.026737×sampleD；46582365525大幅.348159但g/κ/球失败。两完整q与费用各保原note，后继不混支。
 
 
 [B1真双帽及后继](notes/2026-12-01-r940b-the-two-cap-packets-on-the-returned-second-trajectory.md) 46592585446/15460307187/307746783734ns，真3探索0接受、η5.656521/κτ1.253083/球+.080728/材.281726×sampleD。e54833四件恢复完整XYZ与稳定父分列：全S²非交换材料剪切/真逆+同步物理XYZ，两网原接触和新图接触并读，末17时/122角及全O3。首非零四标体积导有向核含所有真实XYZ，仍需原source数学归一/嵌入；不借浮体积矩。首run46598820064在main前缺mpmath，无新候选/档；WF锁1.3.0直接续原父。
 
 
-[B0整材弯实返](notes/2026-12-01-r940b-the-returned-whole-surface-bends-on-the-first-large-trajectory.md) 46596933758/15461992088/279382922981ns，0新空间0图；稳定η.050542/κτ.989179/材.008139×sampleD，大父−1/0修幅.309942但η33.499/κτ11.686/球1.050116。6074点闭mesh winding1，D≤10.381714仅条件于独立初reach≥1/真点误≤.001及内法球身份；未授整资格。全q/八新案及两真父留档，新多轴/多材坐标继续。
+[B0真双坐标续算](notes/2026-12-01-r940b-the-returned-whole-surface-bends-on-the-first-large-trajectory.md) 父46596933758/15461992088/279382922981ns，0空间0图；稳定η.050542/材.008139，大父幅.309942但η33.499/κτ11.686。八件b01eed收全父及八试，第一u25全球coeff+第二w50独立coeff，三非交换空间轴/率真27频primitive；w在两开锚带恒0，两势真实楔积另读。两网全XYZ/κ/两序球同实体续，条件D10.381714仍只条件界。
 
 ## R940C：固定显式g与全XYZ后继
 
@@ -55,7 +55,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [双端实选真28](notes/2026-12-01-r938-the-joint-endpoint-fit-kept-its-original-wide-reference.md) 46596415636/15463116577/1221932792188ns，28访112试0保；compact真125/128收缩，wide实体未动，新描述hash不授新g。η.653149/κτ2.287145/球2.255670；真wholeD<.8、两严格幅保留。原档拒因随新一阶空间场续读；两端一导和转接二导自由，τ.080需每候选守D≤.8。
 
-[33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，原转移新费1677088274ns已取；native报告导需真位置二jet转移，g/reach仍开。
+[33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 
 [整转22恢复](notes/2026-12-01-r938-the-principal-curvature-setup-stopped-before-the-first-shape-trial.md) 原真22/q096b437…/1294169339284ns不变；46593367017在非终相误取末弦字段，0试/0新q，小档15459444955有独立setup费未先报数。四件b3623503只读两原网t=1弦及原全部极值标，不重复已付12窗选择；严格窄核用同一binary中心/宽。原30严格两幅只属旧q，修端需重证，全g/κ/双球继续。
 
