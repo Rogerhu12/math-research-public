@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4312. 已证明：严格p0四原RNC头的任意联合幂厚度由前j2十二元模型完整恢复，Artin12/固定τ36。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-four-original-heads-thick-physical-query-recovery-and-12-36.md)用真qB和三个实际jet付残值，再有限二项式与原正分母给j2,z；全原28及H^N全部单项双向，不能将厚层误作准确头零。
+
 - **4311. 已证明：严格p0剩余大图的五个固定真头开图和完整135系数相容，给实际局部闭浸入。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-five-pivot-opens-and-135-ordinary-coefficient-equations.md)以真实虚二次Plücker及四头闭商相反列付λ★，不取消可能零因子；原Q/24剩余行及所有真实支持双向恢复，含全nil与两帧。未宣大图空。
 
 - **4309. 已证明：严格p0大图的真rest分支选择、相对无分歧及每个实际Artin局部因子T_L/I_L。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-virtual-rest-selector-unramified-physical-Artin-local-factors.md)原Δ方向与虚二次导数、相反根rest值给普通覆盖及选择；各完整首一塔导数由真支持支付，所有余约束保为I_L。没有平坦性或全图空性断言，不增加/删除底nil。
