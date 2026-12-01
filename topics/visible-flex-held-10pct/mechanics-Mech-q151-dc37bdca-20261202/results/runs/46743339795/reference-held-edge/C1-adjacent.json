@@ -1,0 +1,160 @@
+{
+  "sourceRun": 46729156350,
+  "sourceArtifact": 15536244446,
+  "sourceStateSha256": "b50dafffe9f2f026ccf76984993743d00ddfc465ec4bd422be5dd1ae4c161e2b",
+  "model": "Exact same two fixed q151 polar patches, .05D C2 global enrichment plus local C1 cubic functions on 0<d/D-.1<.30.",
+  "targets": {
+    "energy": 0.01,
+    "eachSurfacePeak": 0.02,
+    "whitenedGradInf": 2e-06
+  },
+  "levels": [
+    {
+      "K": 40,
+      "edgeElements": 12,
+      "localM": 8,
+      "nativeG4": {
+        "U": 3.2798715964742042,
+        "strainMin": -0.0033441353825227633,
+        "strainMax": 0.0030707269128196343,
+        "vmMPa": 4.621004317006179
+      },
+      "deltaRelativeToFiner": {},
+      "optimizer": {
+        "U": 3.2798671292082915,
+        "Um": 1.6217256363621626,
+        "Ub": 1.658141492846129,
+        "gradInf": 30.260358416621653,
+        "phaseDeg": 0.0,
+        "lobeScale": 0.0006484246318307907,
+        "equatorR2": 0.0029850769366292435,
+        "equatorR2AngleDeg": -0.0,
+        "maxDispMm": 9.278176561517796,
+        "minAreaRatio": 0.9994426710419764,
+        "faceStrainMin": -0.0033363725229808208,
+        "faceStrainMax": 0.002824694765991324,
+        "midStrainMin": -0.0005509304272999745,
+        "midStrainMax": 0.0005463306398037977,
+        "iterations": 6,
+        "converged": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "whitenedGradInf": 6.904459076663443e-08,
+        "activeGradInf": 9.164115252346467e-06
+      },
+      "fullGrid": {
+        "UNmm": 3.2798671292082773,
+        "allCoefficientGradInf": 0.0014297471287094102,
+        "activeCoefficientGradInf": 9.164118842661063e-06,
+        "omittedCoefficientGradInf": 0.0014297471287094102,
+        "mirrorOddGradInf": 5.3087729760037044e-12,
+        "phaseTorqueNmmPerRad": 4.783708627571053e-17,
+        "completeCoefficientCount": 5222
+      },
+      "solverQuadratureRelative": 1.3620246346065766e-06
+    },
+    {
+      "K": 56,
+      "edgeElements": 24,
+      "localM": 10,
+      "nativeG4": {
+        "U": 3.2737850012821017,
+        "strainMin": -0.0034592582274577165,
+        "strainMax": 0.003063146855290096,
+        "vmMPa": 4.759529504843092
+      },
+      "deltaRelativeToFiner": {
+        "U": 0.001859192094080355,
+        "strainMin": 0.03327963319453011,
+        "strainMax": 0.002474598146167119,
+        "vmMPa": 0.02910480703942613
+      },
+      "optimizer": {
+        "U": 3.273708161343557,
+        "Um": 1.6169455764890677,
+        "Ub": 1.6567625848544891,
+        "gradInf": 30.20369512073843,
+        "phaseDeg": 0.0,
+        "lobeScale": 0.0006882213295038575,
+        "equatorR2": 0.002411859159040801,
+        "equatorR2AngleDeg": -0.0,
+        "maxDispMm": 9.278728069242254,
+        "minAreaRatio": 0.9994016236534145,
+        "faceStrainMin": -0.0034437087984466605,
+        "faceStrainMax": 0.0027895185224515425,
+        "midStrainMin": -0.0005916749798826471,
+        "midStrainMax": 0.0005468097501495219,
+        "iterations": 4,
+        "converged": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "whitenedGradInf": 7.259990839238362e-08,
+        "activeGradInf": 1.5513213406440074e-05
+      },
+      "fullGrid": {
+        "UNmm": 3.273708161343543,
+        "allCoefficientGradInf": 0.00018931221846819703,
+        "activeCoefficientGradInf": 1.5513211688175654e-05,
+        "omittedCoefficientGradInf": 0.00018931221846819703,
+        "mirrorOddGradInf": 7.792373117106932e-12,
+        "phaseTorqueNmmPerRad": 4.334119682067757e-16,
+        "completeCoefficientCount": 9902
+      },
+      "solverQuadratureRelative": 2.347128431305388e-05
+    },
+    {
+      "K": 72,
+      "edgeElements": 48,
+      "localM": 12,
+      "nativeG4": {
+        "U": 3.2731967112556077,
+        "strainMin": -0.003474282007699625,
+        "strainMax": 0.003068668626406843,
+        "vmMPa": 4.773093306250429
+      },
+      "deltaRelativeToFiner": {
+        "U": 0.0001797295055536993,
+        "strainMin": 0.004324283465940111,
+        "strainMax": 0.0017994028645617888,
+        "vmMPa": 0.0028417214030939868
+      },
+      "optimizer": {
+        "U": 3.273093113039203,
+        "Um": 1.6164337789595171,
+        "Ub": 1.656659334079686,
+        "gradInf": 30.19380514017155,
+        "phaseDeg": 0.0,
+        "lobeScale": 0.0003336144788798068,
+        "equatorR2": 0.002101420905699896,
+        "equatorR2AngleDeg": -0.0,
+        "maxDispMm": 9.279030463151347,
+        "minAreaRatio": 0.999411918529035,
+        "faceStrainMin": -0.0034620618170046968,
+        "faceStrainMax": 0.002787488329503056,
+        "midStrainMin": -0.0005822656405106454,
+        "midStrainMax": 0.0005467364756908549,
+        "iterations": 17,
+        "converged": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "whitenedGradInf": 6.798947908856388e-08,
+        "activeGradInf": 3.048035756659205e-06
+      },
+      "fullGrid": {
+        "UNmm": 3.273093113038999,
+        "allCoefficientGradInf": 4.3974125062501536e-05,
+        "activeCoefficientGradInf": 3.048037968953355e-06,
+        "omittedCoefficientGradInf": 4.3974125062501536e-05,
+        "mirrorOddGradInf": 3.3577043802721117e-10,
+        "phaseTorqueNmmPerRad": 2.074777717084378e-16,
+        "completeCoefficientCount": 16238,
+        "symmetricTangent": {
+          "dofs": 1775,
+          "whitenedMin": 0.0036688023037938842,
+          "whitenedMax": 1.060198909035595,
+          "negative": 0,
+          "nearZero": 0
+        }
+      },
+      "solverQuadratureRelative": 3.1650470638795924e-05
+    }
+  ],
+  "accepted": true
+}

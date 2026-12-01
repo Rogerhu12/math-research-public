@@ -1,0 +1,57 @@
+{
+  "globalK": 56,
+  "M": 16,
+  "edgeElements": 24,
+  "localAngularOrder": 10,
+  "initial": {
+    "U": 3.279867664160075,
+    "Um": 1.621725121670545,
+    "Ub": 1.6581425424895295,
+    "gradInf": 30.265026601296142,
+    "phaseDeg": 0.0,
+    "lobeScale": 0.0006484246318307907,
+    "equatorR2": 0.002985078410201148,
+    "equatorR2AngleDeg": -0.0,
+    "maxDispMm": 9.278179555081717,
+    "minAreaRatio": 0.9994169114729083,
+    "faceStrainMin": -0.0033395497147513946,
+    "faceStrainMax": 0.0028915592784408673,
+    "midStrainMin": -0.0005738677991837086,
+    "midStrainMax": 0.0005463914786441768
+  },
+  "final": {
+    "U": 3.273708161343557,
+    "Um": 1.6169455764890677,
+    "Ub": 1.6567625848544891,
+    "gradInf": 30.20369512073843,
+    "phaseDeg": 0.0,
+    "lobeScale": 0.0006882213295038575,
+    "equatorR2": 0.002411859159040801,
+    "equatorR2AngleDeg": -0.0,
+    "maxDispMm": 9.278728069242254,
+    "minAreaRatio": 0.9994016236534145,
+    "faceStrainMin": -0.0034437087984466605,
+    "faceStrainMax": 0.0027895185224515425,
+    "midStrainMin": -0.0005916749798826471,
+    "midStrainMax": 0.0005468097501495219,
+    "iterations": 4,
+    "converged": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "whitenedGradInf": 7.259990839238362e-08,
+    "activeGradInf": 1.5513213406440074e-05
+  },
+  "history": [
+    {
+      "U": 3.273708161343557,
+      "iterations": 4,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "whitenedGradInf": 7.259990839238362e-08,
+      "activeGradInf": 1.5513213406440074e-05
+    }
+  ],
+  "initialLocalGradInf": 7.334283551352391,
+  "dofs": 1053,
+  "radialGlobalSpans": 72,
+  "angular": 144,
+  "solved": true
+}

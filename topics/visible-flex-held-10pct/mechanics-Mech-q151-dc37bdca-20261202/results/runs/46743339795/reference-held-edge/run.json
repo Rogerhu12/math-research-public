@@ -1,0 +1,18 @@
+{
+  "run_id": "46743339795",
+  "job": "reference-held-edge",
+  "source_sha": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
+  "hashes": {
+    "C1-adjacent.json": "3fe36153a29858974d23e856758de9def4561604fb54dc0e06352868cbe76cc5",
+    "solve-C1-K56.json": "d61f0b7a4c425353c85b51f2c769666f6de03bb0e75b1609b59a1f2c9ed581fc",
+    "C1-G4-K72.json": "070aa62b278ce201a38df9a5a4b9022c5e492376914464a4b535467810d42509",
+    "solve-C1-K40.json": "36bc48f6e04ece1eed3704f9814e96ec2e4d1ae6e84d8d99b507d0321c2849c5",
+    "C1-K72.npz": "a007bf9218543783b22a7c50eb44cf06e344efd2de4d5176500ce92e6a4db06e",
+    "solve-C1-K72.json": "c707342569c32a1faf5a653415bef428f11b63f5b67b4d04ad6cb6bc02972adf",
+    "C1-K40.npz": "1132eba5daa10a2ab8671362117429f9a0a510337afd8dc8ecbf0b74e7c62f9e",
+    "C1-G4-K40.json": "9565c8a013156367f739d0f3ea5f871efe224167b1b01b9e12538bb7cd7ed0e8",
+    "C1-G4-K56.json": "85dac788671d7fd10022113e015ed1a7b4d27927a87fc18cfd57f92a8969bbe5",
+    "C1-K56.npz": "d55c48136c33a0077e6a16fce6a1b1ccbd2564664e34649c6fb5709a262bde90"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
