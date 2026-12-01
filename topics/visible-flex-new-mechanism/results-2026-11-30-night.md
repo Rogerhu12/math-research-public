@@ -63,3 +63,5 @@
 - [正交硬盘球首轮真实9步](results/R935-nine-spatial-changes-on-the-sphere-with-perpendicular-planar-ports.md)：材料幅可严格下估，但独曲率/全g未达标；35大种均未选，继续真正解除双极短路的空间输入。
 
 - [全面积与两序法管强迫终像直径](results/R938-a-terminal-diameter-forced-by-the-whole-area-and-the-two-ordered-normal-balls.md)：同强材料达标每相D_t>.46，有限点径不冒上界。
+
+- [同逐标有号曲率的三标共形输运](results/R938-conformal-transport-of-the-common-labelled-signed-curvature-measure.md)：截断Green核定量控osc u，真实两tip给母像输运必要下门。

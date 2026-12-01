@@ -145,6 +145,8 @@ H40实际双环比较在已测的两极窗口/三细化层均未给反转；固�
 
 [9π/8恒长整母](results/R938-a-supersemicircular-generator-with-two-mobile-caps-and-a-full-normal-tube.md)新证端帽法锥与整个生成弧reach，给同原强初g的全厚/两幅/总面积几何输入；裸母负K不同，不能冒同g。真93后的全XYZ/全3×3段与八极路继续恢复主伸长，首相保持同一binary位置，有限原函数另测。
 
+[三标共形坐标下有号曲率输运](results/R938-conformal-transport-of-the-common-labelled-signed-curvature-measure.md)已给等面积/同逐标K dA下的osc u上界与真实两tip下门；保持原标签曲率不等于对齐共形测度。真实全XYZ改变后须另测，不将母像障碍扩成所有g解。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
