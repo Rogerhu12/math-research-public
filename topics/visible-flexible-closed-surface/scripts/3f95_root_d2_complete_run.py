@@ -77,15 +77,23 @@ class Run(P.Run):
         self.execute('actual-complete-family-six-jets',command(factory.name,
             '--fixture',parent,reference,manifest))
         inputs=[parent,reference,manifest]
+        guards=['--component-coorientation','--normal-pose'] if self.component_geometry else ['--coorientation']
         common=['--parent',parent,'--reference',reference,'--family-factory',factory,
                 '--family-inputs',*inputs,'--material-witness','opposite-chord',
-                '--coorientation','--material-floor',.1926,'--material-headroom',.00003,
+                *guards,'--material-floor',.1926,'--material-headroom',.00003,
                 '--diameter-search',3.85,'--curvature-search',2.5968]
         solve='3f95_root_registered_family_spacetime.py'
         fixture=fields/'physical-fixture'
         self.execute('actual-full-physical-contact-fixture',command(solve,*common,
             '--physical-fixture','--out',fixture))
         self.clean_cache(fixture)
+        if self.fixture_only:
+            self.publish('Actual D2 full geometry fixture completed',dict(
+                parent=B.digest(parent),reference=B.digest(reference),manifest=B.digest(manifest),
+                complete_parent=True,component_coorientation=True,moving_normal_pairs=True,
+                whole_continuous_proof=False))
+            self.stop.set()
+            return
         previous=None
         levels=((24,13,3,32,173,11,6),
                 (48,17,4,38,211,13,6),
@@ -121,8 +129,12 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--source',required=True,type=Path)
     p.add_argument('--out',required=True,type=Path)
+    p.add_argument('--geometry-fixture',action='store_true')
+    p.add_argument('--component-geometry',action='store_true')
     o=p.parse_args()
     run=Run(o.source,o.out)
+    run.fixture_only=o.geometry_fixture
+    run.component_geometry=o.geometry_fixture or o.component_geometry
     try:
         run.main()
     finally:
