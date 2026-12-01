@@ -31,19 +31,19 @@ H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open
 
 [H67真面积排除](results/R935-actual-initial-area-exclusion-at-the-cubic-compatible-twofold-width.md) 46592137124/15460225553/1704861ns：64有理胞严格反向，任意初h≥(1−2e−6)g均排除含唯一三次宽精确圆中体的该分支。其他中形/首速及一般C²仍开。
 
-H67空间2638730d保持真z、修改整纬水平原函数，G连续精确，所有E/F/曲率/双球仍需。真负2父与H66父各自恢复；whole初D另有向。
+[H67纬线实返](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md) 46592240352：m3真1形2纬，η.172755/严格材.230374/κτ1.08385/球−.316845，261545299265ns，G纯场1.55e−15。m2旧实角误套新clock门中断；五件595c2096直接读原账，原h全XYZ保持，仅非线性修正用独立γh；不重算m3。
 
 [H68真三维纬场](results/R935-two-polar-regular-unit-tangent-fields-on-an-entire-quartic-sphere.md)七件a7524e53：两类极正则Rodrigues轴、完整有限Fourier原函数，所有有限角G解析精确，无旧clock/slope门；全E/F/全reach独立。m2承H64真负2，m3承H67真1形2纬；另选非零六重中体后冻结新g。每径场第一/二/三载荷自由，原首速/三次障碍仅指定子类。三支各记拟合损失/原父/新费/有向初D两手及真实两腿全六迹，不授合格族。
 
 ## R940B：两个原支分别续算
 
-[B1稳定真1](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) run46573662390，原7/0及全部q/费保note，独网η.0461353/κτ.981045、球同焊口浮噪；真有限材仅.026737×sampleD。大形46582365525真0，幅.348159×sampleD但g/曲率/球严重失败，只作独立空间种。
+[B1稳定真1](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 46573662390：η.046135/κτ.981045、材仅.026737×sampleD。46582365525大种0接受、材.348159但g/κ/球皆败；原q/费用均在note，支分列。
 
 
 B1 Gaussian46587462699已保存档15457776941/48664B，末print误把flush传json致failure，原summary/费待纯reader，不重算。新三件5a1b1c81接真实已存状态：全物理高度帽反旋/率与二型区间/全XYZ和真实体积惯量；旧付费summary短job独立并行。全g/双球/材宏继续。
 
 
-[B0真大摆](notes/2026-12-01-r940b-large-material-rotations-and-whole-space-motions-on-the-first-trajectory.md) 46586296460/档15459006910/1710905442748ns，真0空间0材料；原父η.050573/材比.008410。已存大种[25,0,1]幅.309942×sampleD但η33.499/κτ11.266/球1.05；另纯重标η32924.87。后续承真实大种与稳定父分列，不授宏族资格。
+[B0真大摆](notes/2026-12-01-r940b-large-material-rotations-and-whole-space-motions-on-the-first-trajectory.md) 46586296460/15459006910/1710905442748ns，0空间0材料。稳定η.050573/材.008410；种[25,0,1]材.309942×sampleD但η33.499/κτ11.266/球1.05。两实源完整恢复，不授宏族。
 
 ## R940C：固定显式g与全XYZ后继
 

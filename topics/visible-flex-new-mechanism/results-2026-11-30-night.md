@@ -254,3 +254,5 @@
 - [两极正则的完整四次曲面单位切向量场](results/R935-two-polar-regular-unit-tangent-fields-on-an-entire-quartic-sphere.md)：有限大角闭圈与精确周向Gram、自由首速、完整极二jet和独立六重中体。
 
 - [三维移动端架的全空间流与两阶微分](results/R940B11-moving-spatial-frames-and-their-two-jets-on-the-whole-closed-trajectory.md)：独立帧、完整Gaussian矩正性、同RK4位置六迹与转向弦球投影，定量整厚仍待真实实体。
+
+- [H67实际三重纬线与保留原宏载荷的两重恢复](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md)：真1形2纬原结果和m2新增内部修正尺度，所有旧费用保留。
