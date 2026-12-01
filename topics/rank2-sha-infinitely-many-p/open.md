@@ -143,3 +143,5 @@ true point-only转移把同域压回原degree p² plane，且所有projective方
 新C₁≠0 small plane把top socle全cap与真mixed norm span放在同一域；CT精确给norm⊂S[z^(b−1)]。下一闭门须真b-slot head norm，two-slot norm在b≥4仍可落于此annihilator，不算矛盾。b=2的C₁=0另一pencil只cap半组negative，不能混用。[完整证明](results/R1082-every-maximal-block-socle-capitulates-and-is-spanned-by-genuine-mixed-usual-norms-on-one-small-pencil.md)。
 
 新的实际analytic输入：指定原共轭残余的权一中心值在惰素数密度一非零，whole residual d≤φ(p+1)/4+o(p)，liminf d/p=0。它未给d=2或原C₂首位unit；若bad原Div能迫d≥固定正比例p则可接此闭门，现尚无此下界。继续固定CM self-isogeny的共振或真同域b-slot donor。[完整证明](results/R1082-the-distinguished-weight-one-central-twist-on-the-original-conjugate-residual-character-is-nonzero-at-density-one-of-the-inert-primes.md)。
+
+原Div坏方向现在无需扩whole-cap field即可落在targeted原p² plane；原division均精确survive，存在真正非零zβ_x usual norm。需要在同一U/C再取inverse-z并控制ker z，现有division norm属于原Div，不可与有限CT非零配对偷换。[完整证明](results/R1082-a-specified-original-divisible-direction-splits-on-one-small-plane-and-its-divisions-survive-exactly.md)。
