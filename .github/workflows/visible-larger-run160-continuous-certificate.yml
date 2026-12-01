@@ -1,0 +1,224 @@
+# JSON syntax is a YAML subset; this independent workflow changes no scientific budget.
+{
+  "name": "Run160 complete posterior continuous certificate",
+  "run-name": "${{ format('Run160 unit {0} original {1}', inputs.unit, inputs.root_run || github.run_id) }}",
+  "on": {
+    "workflow_dispatch": {
+      "inputs": {
+        "source_commit": {
+          "description": "Immutable reviewed posterior-certificate scientific source S",
+          "required": true,
+          "type": "string"
+        },
+        "admin_source_commit": {
+          "description": "Immutable reviewed independent executor and workflow source A",
+          "required": true,
+          "type": "string"
+        },
+        "root_run": {
+          "description": "Actual first Run160 workflow run; blank only at initial launch",
+          "required": false,
+          "type": "string"
+        },
+        "unit": {
+          "description": "Actual certificate unit ordinal; no scientific budget override",
+          "required": true,
+          "default": "0",
+          "type": "string"
+        },
+        "activation": {
+          "description": "Inactive until root binds the real complete original parent",
+          "required": true,
+          "default": "INACTIVE",
+          "type": "choice",
+          "options": [
+            "INACTIVE",
+            "BOUND_ACTUAL_PARENT"
+          ]
+        },
+        "parent_receipt_json": {
+          "description": "Whole actual original-refine or uploaded-certificate parent receipt JSON",
+          "required": true,
+          "type": "string"
+        }
+      }
+    }
+  },
+  "permissions": {
+    "contents": "write",
+    "actions": "write"
+  },
+  "concurrency": {
+    "group": "${{ format('run160-continuous-chain-{0}', inputs.root_run || github.run_id) }}",
+    "cancel-in-progress": false
+  },
+  "env": {
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "GITHUB_TOKEN": "${{ github.token }}",
+    "RUN160_SOURCE_COMMIT": "${{ inputs.source_commit }}",
+    "RUN160_ADMIN_SOURCE_COMMIT": "${{ inputs.admin_source_commit }}",
+    "RUN160_ROOT_RUN": "${{ inputs.root_run || github.run_id }}",
+    "RUN160_UNIT": "${{ inputs.unit }}",
+    "RUN160_ACTIVATION": "${{ inputs.activation }}",
+    "RUN160_PARENT_RECEIPT_JSON": "${{ inputs.parent_receipt_json }}",
+    "RUN160_ADMIN_DISPATCH_REF": "${{ github.ref_name }}",
+    "RUN160_ADMIN_WORKFLOW_NAME": "visible-larger-run160-continuous-certificate.yml",
+    "RUN160_ORIGINAL_CHECKOUT": "${{ github.workspace }}/original-run158",
+    "RUN160_OUTPUT": "${{ github.workspace }}/scientific/run160-output",
+    "RUN160_LIVE": "${{ github.workspace }}/run160-live",
+    "RUN160_AFTER": "${{ github.workspace }}/run160-after",
+    "RUN160_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run160-continuous-certificate.yml",
+    "RUN160_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run160/run160-admin-config.json"
+  },
+  "jobs": {
+    "worker": {
+      "if": "${{ inputs.activation == 'BOUND_ACTUAL_PARENT' }}",
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 360,
+      "steps": [
+        {
+          "name": "Check out unchanged complete posterior science S",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "${{ inputs.source_commit }}",
+            "path": "scientific",
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json\n/topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-contract.md\n/topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/"
+          }
+        },
+        {
+          "name": "Check out separately identified administrative executor A",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "${{ inputs.admin_source_commit }}",
+            "path": "administrative",
+            "sparse-checkout": "/.github/administrative/visible-larger-run160/\n/.github/workflows/visible-larger-run160-continuous-certificate.yml"
+          }
+        },
+        {
+          "name": "Check out original immutable Run158 source O independently",
+          "id": "original",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "e60877cbff16c65cc24cad2903319a8ec06de575",
+            "path": "original-run158",
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json\n/topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/"
+          }
+        },
+        {
+          "name": "Select the unchanged declared Python environment",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Restore the true complete parent and execute one original driver unit",
+          "id": "science",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && steps.original.outcome == 'success' }}",
+          "timeout-minutes": 330,
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "PYTHON_SETUP": "${{ steps.python.outcome }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run160/run160_executor.py --request topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run160/run160-admin-config.json --setup-conclusion \"$PYTHON_SETUP\""
+        },
+        {
+          "name": "Preserve a quiescent actual state even after interruption",
+          "id": "prepare",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && steps.original.outcome == 'success' }}",
+          "timeout-minutes": 20,
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run160/run160_after_upload.py prepare-upload --request topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run160/run160-admin-config.json"
+        },
+        {
+          "name": "Upload the whole original state before any successor is considered",
+          "id": "raw",
+          "if": "${{ always() && steps.prepare.outcome == 'success' && steps.prepare.outputs.upload_ready == 'true' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ steps.prepare.outputs.artifact_name }}",
+            "path": "scientific/run160-output/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        },
+        {
+          "name": "Bind the actual uploaded artifact and actual scientific conclusion",
+          "id": "record",
+          "if": "${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "RUN160_ARTIFACT_ID": "${{ steps.raw.outputs.artifact-id }}",
+            "RUN160_ARTIFACT_DIGEST": "${{ steps.raw.outputs.artifact-digest }}",
+            "RUN160_ARTIFACT_URL": "${{ steps.raw.outputs.artifact-url }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run160/run160_after_upload.py record-upload --request topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run160/run160-admin-config.json"
+        },
+        {
+          "name": "Upload complete real upload and ordinary-git receipts",
+          "id": "receipt",
+          "if": "${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run160-receipt-{0}-unit-{1}-{2}-{3}', env.RUN160_ROOT_RUN, inputs.unit, github.run_id, github.run_attempt) }}",
+            "path": "run160-after/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        },
+        {
+          "name": "Dispatch only from the real published parent and unchanged full budget",
+          "id": "dispatch",
+          "if": "${{ always() && steps.record.outcome == 'success' && steps.record.outputs.dispatch_needed == 'true' && steps.receipt.outcome == 'success' && steps.receipt.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "RUN160_RECEIPT_ARTIFACT_ID": "${{ steps.receipt.outputs.artifact-id }}",
+            "RUN160_RECEIPT_ARTIFACT_DIGEST": "${{ steps.receipt.outputs.artifact-digest }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run160/run160_after_upload.py dispatch --request topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run160/run160-admin-config.json"
+        },
+        {
+          "name": "Preserve actual dispatch acknowledgement or failure",
+          "id": "administration",
+          "if": "${{ always() && steps.dispatch.outcome != 'skipped' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run160-administration-{0}-unit-{1}-{2}-{3}', env.RUN160_ROOT_RUN, inputs.unit, github.run_id, github.run_attempt) }}",
+            "path": "run160-after/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        }
+      ]
+    }
+  }
+}

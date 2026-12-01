@@ -1,0 +1,30 @@
+{
+  "schema": "run160-inactive-initial-launch-template-v1",
+  "activation": "INACTIVE",
+  "source_commit": null,
+  "admin_source_commit": null,
+  "root_run": "",
+  "unit": "0",
+  "parent_receipt_json": {
+    "schema": "run160-actual-uploaded-parent-v1",
+    "kind": "original_refine",
+    "source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "admin_source_commit": null,
+    "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "original_root_run": 46588052099,
+    "run_id": null,
+    "run_attempt": null,
+    "artifact_id": null,
+    "artifact_name": null,
+    "archive_bytes": null,
+    "archive_sha256": null
+  },
+  "expected_actual_frozen_metric_sha256": "08aab08f43f9546bff9186b1b2f0e383a2093de1dc26a57b737165bf855070d4",
+  "expected_actual_frozen_record": {
+    "bytes": 21866,
+    "sha256": "a3aeec95726c4413c04fe7f81bf58acd5d43a2dafde8144e7ff8ccb00eccd022"
+  },
+  "activation_rule": "Root alone binds real completed F3 parent metadata after the immutable science and administration sources are published; replace INACTIVE with BOUND_ACTUAL_PARENT only in that actual dispatch payload. Null values are absence, never guessed identities.",
+  "known_current_refinement_run_observed": 46596424172,
+  "current_scope": "The observed refinement run is not used as a completed parent without its actual complete output."
+}

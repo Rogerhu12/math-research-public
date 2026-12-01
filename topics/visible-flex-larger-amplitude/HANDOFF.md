@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T08:18:35.448607+00:00在公共Actions临时partial sparse clone真实git pull --rebase至7da38ed1144b7b9428869c496b6d760e2b2674ff；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T08:18:39.781374+00:00在公共Actions临时partial sparse clone真实git pull --rebase至89f0b9eed45183cd717a58d8c8be1e516e983d45；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -62,7 +62,7 @@ root于2026-12-01T08:18:35.448607+00:00在公共Actions临时partial sparse clon
 
 
 
-- Run158原S=A e60877cbff16c65cc24cad2903319a8ec06de575，design46588052099十二分支均完成；原协调07:12:03实际派发refine46596424172，冻g08aab08f…实际记录21866B/SHAa3aeec95…，原note完整28378B已读。原F1–3及全audit继续，不把冻g或job成功当达标；详[实际冻结](notes/2026-12-01-run159-original-twelve-branch-launch-and-run158-frozen-progress.md)。
+- Run158原S=A e60877cbff16c65cc24cad2903319a8ec06de575，原refine46596424172已完整返回，25,521,166B全原artifact15465091214/SHA108e2301…；冻g08aab08f…不变。随后原audit46603395507子进程08:04:41 exit1，全原artifact15465355615保留；目前仅知原wrapper错误，正在取原内部log修复，不能把该运行错误当几何否证。
 
 
 
@@ -70,7 +70,7 @@ root于2026-12-01T08:18:35.448607+00:00在公共Actions临时partial sparse clon
 
 <!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull c339fc86cf3c707838d197e8a51a824b7cd85c84
 
-- **R1253/Run160。** 158真核支持/曲率与整肩三变量Gram、焦矩阵、支持及norm条件已完整证明。独立连续证书六件133356B已发布：全原F3系数、256项椭圆尾、闭四图/全部seam/实t、2048初盒及C1/2/3全预算、每256完整盒真实artifact续；未科学执行，等待真实F3父。实际冻g08aab08f…不改；正证仍不冒原精化机器floor。详[合同](computations/run158-continuous-certificate-contract.md)。
+- **R1253/Run160。** 158原F3连续证书六科学及十行政件130522B已发布。三独立S/A/O、实际整ZIP/member/全账本256盒单元、先真实全raw再receipt再派发；拒推即时rebase/双README。原refine完整父15465091214（SHA108e2301…）已上传，首启按真父绑定；尚无160科学结果。全域足够条件原预算不减，不冒原精化floor。见[科学合同](computations/run158-continuous-certificate-contract.md)与[执行合同](../../.github/administrative/visible-larger-run160/run160-administration.md)。
 
 - **R1254。** 固定256真oscillator+255完整正接段的实际旋转图：r从1/2到<7/8，Δz<2/5，净经线turn>0.3、|κ|<3.3；同一全图signed normal product覆盖τ∈[−.3,.3]及全部跨段点对。全边界/接段jets、固定物理输入已付；辅助whole-line整数谱隙与真实有限transfer严格分开，非倾斜内盘/宏δmat，继续非圆返回。
 

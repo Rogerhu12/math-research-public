@@ -1,0 +1,118 @@
+{
+  "schema": "run160-reviewed-independent-administration-v1",
+  "session_name": "Astra-larger-Run160-20261201",
+  "dedicated_control_ref": "visible-larger-run160-control",
+  "workflow_file": ".github/workflows/visible-larger-run160-continuous-certificate.yml",
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "publication_interval_seconds": 3000,
+  "publication_retry_seconds": 60,
+  "max_rule_pull_age_seconds": 3600,
+  "worker_soft_seconds": 14400,
+  "dependencies": [
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+    "torch==2.5.1+cpu",
+    "matplotlib==3.9.2",
+    "--extra-index-url",
+    "https://download.pytorch.org/whl/cpu"
+  ],
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_root_run": 46588052099,
+  "certificate_scientific_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_arithmetic.py",
+      "git_blob": "b928cad3cf991bd6079e6553cc02844f6b7c79a9",
+      "bytes": 20769,
+      "sha256": "acf8e213cbd75d9c9a721d606887050e47581597e96058ec84783221046b8b19"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_geometry.py",
+      "git_blob": "0969d6b5a98f6a0320323130b92426b09a52f8ac",
+      "bytes": 22333,
+      "sha256": "e82e31eda936bf497e7ef36e11b11407b39777a97742d03fcb9a94ed31c3e007"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+      "git_blob": "3fe7ed5c54ef65795d8630a543ae01c113b2499e",
+      "bytes": 36141,
+      "sha256": "2b2ad6aa18cb500dba1e0e436791312c1a8b290276f3d522df80fac3cc61f635"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+      "git_blob": "2dad7d224c1cdf96edecfb6987f2be4513a3d486",
+      "bytes": 12461,
+      "sha256": "38d8a3f763758f6de5f477bf02af6f3879f25c4eb39c26ff52b2e42ee4d01e05"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-contract.md",
+      "git_blob": "6babce5a4346af3c2d890191decb963633e6fbe2",
+      "bytes": 28193,
+      "sha256": "9c6a47210d147f9f25f7bcf38a457c50e63a065e75de7daeebc07b637bd5d4b3"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json",
+      "git_blob": "65e2618761f7254c59ed233fc5013529877a32a9",
+      "bytes": 13459,
+      "sha256": "b1f7bc7608c8daa1b36a50e8b6c7bb1c2cad5eb005633b846d9fbe8dac736222"
+    }
+  ],
+  "original_run158_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "git_blob": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md",
+      "bytes": 22079,
+      "git_blob": "bdf59a25380d52ac0a2a064012c078588f069542",
+      "sha256": "d68c27edd436d26dba86509d4302c98a0f81ac1ab97cd2f8413a8ef79624dfa2"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json",
+      "bytes": 11858,
+      "git_blob": "131cb75f05808bd4abc0db7a86d767e08e0dbbf1",
+      "sha256": "809447cd7b62716d03fd444b5722f549418282fc479831fd845d8376e02a59ce"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json",
+      "bytes": 18140,
+      "git_blob": "492051b8d8fcb5a4c5f8d540abd8946cae70e0a9",
+      "sha256": "bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db"
+    }
+  ],
+  "science_request": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json",
+  "driver_unit": "Exactly one invocation of the reviewed unchanged driver; up to its original 256 complete boxes. A later unit uses a genuinely uploaded public predecessor.",
+  "no_scientific_budget_override": true,
+  "source_separation": "Certificate scientific S, administrative executor/workflow A and original Run158 O have three independently checked immutable actual HEADs.",
+  "initial_parent": "Only the actual complete original refinement artifact, verified by actual run/attempt/admin source/name/id/ZIP size/digest and completed original F1-F3 state bytes.",
+  "continuation_parent": "An actually uploaded entire Run160 output, with the actual entire scientific ledger identity. No locally fabricated artifact or run is accepted.",
+  "raw_state": "All original archive members and the complete scientific ledger remain in the uploaded output. Actual per-worker histories are retained in artifacts; the repository note contains current identities and immutable pointers.",
+  "deadline": "SIGTERM asks the unchanged driver to finish its current complete box. No administrative 20-second kill or reduced box budget exists. A true platform interruption is explicitly retained as incomplete.",
+  "completion_scope": "A positive or negative/unresolved complete scientific cover, a runtime failure and an infrastructure retry are separate actual outcomes. No Actions job conclusion is itself scientific acceptance.",
+  "handoff_marker": "<!--run160-continuous-certificate-->",
+  "preserve_all_existing_handoff_markers": true,
+  "actual_reviewed_rule17": {
+    "author_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "previous": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "current": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "scope": "Only new rule17: environmental interruptions require backoff/retry and concurrent continued research; preserve full inputs and record interruptions/recovery in HANDOFF. Scientific source and budget remain unchanged.",
+    "difference_read_before_utc": "2026-12-01 04:58:44 UTC"
+  }
+}
