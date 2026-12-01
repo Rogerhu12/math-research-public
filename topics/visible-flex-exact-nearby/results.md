@@ -480,3 +480,5 @@
 - [R282. 真正无强迫正体的指定偶根与有限读出连通纤维](results/R282-prescribed-even-root-data-and-connected-fibers-of-finite-positive-readouts.md)：小H8偶根任意指定，admitted graph紧/上半连续；m根参数对d<m有限连续读出有跨对面连通纤维。全Γ是无限indexed向量，未冻结全metric或给连续弧。
 
 - [R283. 四个保留物理方向与完整真实低lift补空间](results/R283-four-retained-physical-directions-and-the-complete-low-lift-complement.md)：同25jobs真signed L在四dyadic方向补空间raw<.299732/mean<.229452；四DQ及实际Q⁺L行13355.226/7579.847/5343.283/4970.163全部保留，非整算子已小。
+
+- [R284. 完整正CG的共同稳定根通量与原频尾接收](results/R284-common-stable-root-flux-in-the-complete-positive-CG-correction.md)：同t的H−h精确根t/2消去，弱根<1.370911T，joint<21.729T含一次差高度；原G规范全自然CG原≥8625<.130/≥8700<.093/≥8749<.075，低段仍开。
