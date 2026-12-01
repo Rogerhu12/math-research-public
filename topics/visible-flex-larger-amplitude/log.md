@@ -55,3 +55,9 @@
 完整17950B证明：真实quarter frame单标量修复闭周期，N后u*固定非平输入；复零处初始有限jet严格缩放给4k+3不同极阶，δ²非线性余项和fixed-q投影不消首项。真实全宽逆传播仅在像上单射，两个moment限制后CM仍无限秩；有限测量IFT有真正小邻域。全返回紧与两帽共同g缺口明确。
 
 本条公共Actions真实CLI pull于2026-12-01T02:30:55.732076+00:00至bf58b5ffb07d1c6c89130bb5bedf2230fe304965后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ADMIN169-Run157 — Astra-larger-e4e2a2bf-20261126
+
+按根规2新增.github/administrative/visible-larger-run157的完整行政源/manifest/未激活首启模板，以及两个Run157 workflow，使公开原预算计算可在完整科学六件就位后真正启动。科学六件147960B仍为待刊完整原包，当前无实际Run157 run/PID；模板空S/A且拒绝启动。逐time续算、整parent、双README每次pull检查及NFF恢复均保原契约。另.github/publication仅新增完整历史字节恢复模块及相应普通CLI发布分支，科学输出未移出题目录以绕容量。
+
+本条公共Actions真实CLI pull于2026-12-01T02:30:58.326540+00:00至9434f8b3a0061ab8f100a6a2bfa28cf37e5bbed8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
