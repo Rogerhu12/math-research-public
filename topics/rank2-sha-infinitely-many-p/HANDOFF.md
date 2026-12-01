@@ -38,7 +38,7 @@ Gaussian三tuple原E137及三aux whole usual/中心非零已付；固定F35 anal
 
 固定q0/η0后换split研究p，原Teich A1=barψχ137τ分量analytic rank1、整个Q/I Sha有限。实际原GKS在(2,2,2)的cc log非零：Heegner双局部log、reversed Selmer零、原ψ137 MC在W=p控制均已付；W=0的原strict类和整深度仍缺。饱和B_p整模模p=E137[p]，p外Kummer全同、p两轴互反，得dim Sha(B_p)[𝔓]=d−2e；也是真O2p环域固定E137的τ分量。其消失足令原Sha[p∞]=0，尚未证。[完整三篇及档链](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)。
 
-原K−7大素因子q圈全迹S非挠，真实r=vX(S)<e/2且r偶；首存二项给非零正usual类strict q。真实范数核A的全Hall系统给O秩一、whole usual ShaA=J⊕J且length J≤r；p杀辅助Sha，原Sha(E/Lq)有X^(r+1)Θ=0、NΘ=pΘ。原qt混合full traces至少e−r条非挠；二阶真lift、q惯性交换子与整p处Kummer下降排至多1条奇阶，bad时给各独立旧类的正usual类。迭代的精确低阶计数及Selmer基见本轮正文，所有新素均保旧local条件；d=2与r=0仍未证。[完整原Hall/局部档链](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)。
+原K−7大素因子q圈全迹S非挠，真实r=vX(S)<e/2且r偶。范数核A的完整Hall系统给O秩一和whole usual ShaA=J⊕J；整p处Kummer/CT、q惯性交换子及全混合点已给正usual Selmer基，并能逐个指定原Sha类由无穷jointly disjoint真degree-p Heegner字段分裂（含Q实子域）。j导子每条满方向的原点可由固定整消除子真除z^(j−1)，全Euler族一并除，长度上界改善为w=r_C−(j−1)。加标至少e−w个低枝w′≤w；同号必降w、交替可不降。全局首项b_c=Σ_(i=1)^ρ c^i v_i、ρ≤w+1，在ρ=w+1时v1新sing非零。d=2、w=0和原全Sha有限仍待。[完整旧Hall/局部档链](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[Selmer基](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)，[指定类](results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)。
 
 ## E219：较小原扭曲地方
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-one-marked-hida-katz-branch-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-integral-conductor-removal-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-one-marked-hida-katz-branch](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)：固定一次k和非零B_k，真实marked ordinary Hida族经θ^k的J_p满足J_p²=单位×原单Katz；原增广阶=2ordJ_p。J′_p(0)≠0或vJ_p(−1)=1足付原全Sha有限；无穷p仍待。 正文97378f9b8aafc3d93ed8cbc07d3463760d445cf3；执行端不可用期间依根8/17以Contents小文本发表。
+[original-integral-conductor-removal](results/R1082-integral-removal-of-the-conductor-factors-in-the-complete-hall-system.md)：全j轴完整原点有真整P_C/z^(j−1)及同一归一Euler族，usual ShaA长度≤2w。新标≥e−w条w不增，same-sign必降；全局b_c多项式无常数且稳定阶v1新sing非零。交替稳定未排。 正文5a08bb97c4bfa47aee880aa936610fd711b9e4fd；执行端不可用期间依根8/17以Contents小文本发表。
