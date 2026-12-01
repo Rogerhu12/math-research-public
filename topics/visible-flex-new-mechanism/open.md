@@ -68,6 +68,8 @@ coherent固定g十一件d2086d83直接恢复24/300/0真partial及已匹配compac
 
 [H67 m3真实1形2纬及m2保全载荷](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md)：46592240352的m3独网η.1727553855、wholeD2.122584504/两手材下比.2303743314、κτ1.083845789/球−.3168448403，261545299265ns；档15459384243/71868B/cf69577d…。m2在原未改Cartesian父上误套新隐clock/slope门，档15458739965/8242B/ff4ea5f2…保存原费用；595c2096五件直接收该账，真实父全hV/XYZ不缩，只有非线性excess按γh且导乘γ，整D同样区分原载荷/修正载荷。最大可行dyadic γ每branch新选，原真宏父两手/两腿/全g按新候选测；绝不重跑m3。
 
+[B0整材弯曲实际输入](../visible-flex-new-mechanism/scripts/r940b_restore_the_first_large_trajectory_with_an_integrable_material_bending_field.py)五件e175459c：原15459006910内真实[25,0,1]的全部XYZ/空间centers和完整stable0接受父分别恢复。全S²单值u含两个正面积端带，C′=dQe与真正二jet，端弦d sincα按实际宏弦定；3个u系数初拟、8个不同实体种、实际几何选出的候选共同继续。三宽真实时间Hermite在Gram/κ/近远两序球实际峰，允许端切向和Hessian变化，只选用锁位置版本或完全自由版本；最终独立83×118/15时全读。闭tri-cycle有理winding和初D核只输出独立reach/真节点误差假设下的条件界。全g/reach/两手whole幅未通过。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

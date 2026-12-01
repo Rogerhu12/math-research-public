@@ -43,15 +43,13 @@ H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open
 B1 Gaussian46587462699已保存档15457776941/48664B，末print误把flush传json致failure，原summary/费待纯reader，不重算。新三件5a1b1c81接真实已存状态：全物理高度帽反旋/率与二型区间/全XYZ和真实体积惯量；旧付费summary短job独立并行。全g/双球/材宏继续。
 
 
-[B0真大摆](notes/2026-12-01-r940b-large-material-rotations-and-whole-space-motions-on-the-first-trajectory.md) 46586296460/15459006910/1710905442748ns，0空间0材料。稳定η.050573/材.008410；种[25,0,1]材.309942×sampleD但η33.499/κτ11.266/球1.05。两实源完整恢复，不授宏族。
+[B0真实源与整材弯曲](notes/2026-12-01-r940b-large-material-rotations-and-whole-space-motions-on-the-first-trajectory.md) 原46586296460/15459006910/1710905442748ns，0空间0材料；大种[25,0,1]幅.309942×sampleD但η33.499，稳定材.008410。五件e175459c直接恢复全部q/centers：二维全球u、真圆弯/轴spin及完整六迹，真实端弦解析sinc；再按实际Gram/曲率/双球峰修XYZ三宽Hermite。稳定与大种分列，端点锁只锁位置。mesh/winding初D仍条件于独立全reach及节点误差，未授新资格。
 
 ## R940C：固定显式g与全XYZ后继
 
 [C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md)及全部原费/全材料条件保note；η.123712/κτ1.09157/球正亏，材.052522×sampleD，未成。
 
-[C10缺真实标签中断](notes/2026-12-01-r940c-the-first-timed-hermite-neighbourhood-stopped-at-a-missing-material-site.md) run46578465338/档15455820070/1782638033510ns，0新更新/未选winding；两实原网摘要和四完整系数已保存。跨网Active.material未在gallery内致ValueError，恢复须补所有raw/material精确环、读原四场，只续未完成邻域/整形/七网和独立材料测试。
-
-C10恢复三件85897cec全精确环，200角同时承旧8/25相位；四原系数/两摘要直接读，缺六迹/权重另付，续真实未做候选，不重复已完成选择。
+[C10中断及恢复](notes/2026-12-01-r940c-the-first-timed-hermite-neighbourhood-stopped-at-a-missing-material-site.md) 46578465338/15455820070/1782638033510ns，0新形/无winding；四全系数、两真原网已存。85897cec承原账补跨网所有raw/material精确环、200角/8与25相位，只续缺六迹/未做候选/七网，不重跑原选择。
 
 ## R938强初g与整转g：分别接真实末态
 
@@ -61,9 +59,7 @@ C10恢复三件85897cec全精确环，200角同时承旧8/25相位；四原系�
 
 [33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，新费从官summary取；native报告导需真位置二jet转移，g/reach仍开。
 
-[整转真22](notes/2026-12-01-r938-twenty-two-changes-of-the-translating-sphere-with-simultaneous-curvature-and-contact-constraints.md) run46584143276/档15457269048/1294169339284ns，承30再22/163试；η1.623589/κτ5.466889/球3.345693，κ峰91.1148而切λmin .935936，真二型需修，0整门。q096b437…的端幅须重证。原30[严格双幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md) δmat≥.2152456>.3D0、δE>.0842509仍保原绑定，不迁新q；全g/reach继续。
-
-整转后继五件50cc55e3直接承真22/原30严幅读数：窄真主曲率核+宽C²回程、原17时场和四真网，GL4/8全短弦，允许端标移动并对新q重证两幅/初reach.066短材链。新增核的端值严格用同一保存binary中心；全g/reach待返。
+[整转真22](notes/2026-12-01-r938-twenty-two-changes-of-the-translating-sphere-with-simultaneous-curvature-and-contact-constraints.md) 46584143276/15457269048/1294169339284ns，22/163、q096b437…；η1.623589/κτ5.466889/球3.345693，需真实二型修。原30的[严格两幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md) 材≥.2152456>.3D0、δE>.0842509仅属旧q。五件50cc55e3承真22，窄核/宽回程、4网17时、全GL4/8，改端需重证两幅；全g/reach未成。
 
 ## R938独立螺旋g：真实101及两种时间场
 
