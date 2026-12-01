@@ -1,6 +1,8 @@
 # Serre 一致性：尚未完成的原问题
 
-[R1786](results/R1786-original-projective-Abel-jets-and-independent-complete-upper-tail.md)原负period核对任意固定长P¹除子（含0/∞/重根）及同一Abel积分U_a联合满射，充分大界仅依D、点可随p变。递推加积分后用非代数Gauss/有限齐次Hankel证书和Cauchy余支完整证明。r_M=n,d₊2原共根y₀支的真pure whole等于ker(L,H_y₀)，杀D后仍能全定有限jets及U。原1642/1683字面尺度给G★high=−K◇·3^{2k+1}A₁²w₀^{2k}U/4单位；全Ny成立迫其余真项在该核上补偿，不宣补偿不可能，正p补与I内总/p保留。
+[R1787](results/R1787-original-full-even-Abel-multipliers-and-seven-isogeny-separation.md)以原(eη√s)^p·H_j尖式及固定有效T₇，O_{7^r}唯一上升链的不同半整数极证明固定最高带全部有限迭代独立。任意固定小维Hecke不变pure空间无固定次数Abel轮廓；R1699真奇槽全整左逆给整个R的Γ±转置，两首层系数生成单位理想（不称线性张满），故各在κ(y)可逆。原共同根在完整I/pI迫实际乘法rank≤d±，全G★/共同δ在I/p²I给U₊y_P−U₋x₀及双层Smith必要条件；inactive/整粘合/正p补全保，泛单位仍不排指定根。
+
+R1786原负period核对任意固定长P¹ jets（含两端/重根）及Abel积分U_a联合满；界仅依D。r_M=n,d₊2共根真pure whole=ker(L,H)，杀D仍独立指定jets/U。G★high=−K◇·3^{2k+1}A₁²w₀^{2k}U/4，完整Ny只迫其余项补偿，正p补/I内总除p保留。
 
 R1785 hex bad r1/2原ε及两好权共精确N*；真Honda经sharp/Hensel成同标记AS单项，AH留数连r1浅槽亦杀，含p未歧次数用Witt范数/迹降回。s>M迫负权非CM同余，M<ν再迫正权；p|g_D/指数三/原格/反射全保，未排两同余皆有。
 
@@ -12,15 +14,15 @@ R1783 Gaussian D=pD₀允许p|g_D，真Honda与CEGM锁原首退于负h₋有限�
 
 R1782原三倍精度给阶p^t严格类，t=min(2M,s−M)，primitive伴随长度vp(g_D)。整j各p^{2n}同除g_D；v1仅留M=s/s−1，t=v>0才全群循环，bad-p/s=M不套。全部原格/周期/局部因子及联合界见完整正文与前态。
 
-R1780原E₂整商/完美对偶及真尖差−96/−384付两Abel首层单射；Γ±系数张满、函数域各单位。共同根在I_s内迫真乘法rank≤d₊,s；全G★/共同δ给modp²的U₊y_s−U₋x_s及双Smith/Bockstein条件。非恒等不排指定根，正p补/其它活跃因子同δ保全文。
+R1780原special两Abel单射且Γ±系数线性张满，真共同根的I_s内rank与双Smith/Bockstein保全文；此强于仅单位理想，所有正p补/共同δ与活跃因子仍保。
 
 R1781好惰原模次数vp(deg)=vp(g_D)+Σvp(q−εK(q))及平方同除g_DE_D保全文；全部小素/Manin/同源单位已付，bad-p不套ARS，1782再消E_D。
 
-R1778真p^{2n} Baer/Cartan差和类数一给整j分裂迹两倍同余，含p|Dg_D；原三新型同N，复合惰奇槽全保，Sturm给p^{2n}≤4√B及R²∏(1+1/q)≫p^{4n}。排R=pR₀、R₀≤p^{1−η}的大p支，全部平方整除真隔离c_A；大R/非整j仍开。
+R1778原Baer/Cartan差给整j分裂迹modp^{2n}，含p|Dg_D；同原N及复合惰奇槽付Sturm p^{2n}≤4√B，排R=pR₀/R₀≤p^{1−η}大p支，大R/非整j仍开。
 
-R1777真整E₂核补齐全部2^v u Fourier槽，保d(r)/χ₂/ζ₆及p倍真零；两单位三角恢复给全C±及J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀))。companion首p并入原分子，whole仍I内/p再加全G★；真实Ny未证非零。
+R1777真special核补全部2^v u槽并转置两C±，保全部相位/p倍真零；原J=−dζ pr_sp υ(Γ₊y_P−Γ₋x₀)，companion并原分子，whole先I内/p再加G★。
 
-[本次完整前态](open-archive-2026-12-01-before-projective-jets-upper-tail.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-full-even-seven-separation.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1775/76真Honda原W首退跳q−eδ−p与Dwork全部根式、同Norm η两槽给好坏惰p∤g_D最高恰s_T，整j同源。hex r1曾留的浅槽已付；β/Teich/多p位和p|g_D/非整浅Tate保全文/前态。
 

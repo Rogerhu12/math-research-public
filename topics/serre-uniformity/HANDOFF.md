@@ -4,13 +4,13 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：fbd6266f3b64b873407db3ba30675c358e5d5589**（2026-12-01 19:42:49 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：103396185e0f59a929ecdbddb3357b709b87e70e**（2026-12-01 19:47:20 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **19:25:40至6fd6ddab74634f869e31a1c37b350f49edac4e0f**；主46725359869/job142921685704及备用46725359724/job142921685964（19:25:33）完整日志分别读，两README相对bc4d7593空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-1925.md)。13272blobs/113467207B无超限MD；下次实际≤20:25:40，约19:50请求。
 
 原生16:40 partial clone后失联，17:44恢复中executor再次变更；[记录](notes/2026-12-01-native-recovery-interruption-1744.md)。19:17只读pwd仍无可用环境，旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-projective-jets-upper-tail.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-full-even-seven-separation.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局CM输入、最高标记与本轮伴随结论
 
@@ -50,7 +50,9 @@ R1758整个正C_K modp²已付；1759负C_ray在vpη≥2及固定h四Weston例�
 
 始终whole合计后I内/p、同一Fp δ，D0须Ny0。1718仅a₂≥2可两pure升p²，a₂1保正p补；1753/55真第二Gauss/全Cartier/τ₂已付。critical/top/高Γ/第三端、三CM/SS/∞、l=t,t−1和两导零保；1635末门仍Abel行非包含。
 
-[R1786](results/R1786-original-projective-Abel-jets-and-independent-complete-upper-tail.md)原负period核对任意固定长P¹除子（含0/∞/重根）及同一Abel积分U_a联合满射，充分大界仅依D、点可随p变。递推加积分后用非代数Gauss/有限齐次Hankel证书和Cauchy余支完整证明。r_M=n,d₊2原共根y₀支的真pure whole等于ker(L,H_y₀)，杀D后仍能全定有限jets及U。原1642/1683字面尺度给G★high=−K◇·3^{2k+1}A₁²w₀^{2k}U/4单位；全Ny成立迫其余真项在该核上补偿，不宣补偿不可能，正p补与I内总/p保留。
+R1786原负period核对任意固定长P¹ jets（含两端/重根）及Abel积分U_a联合满；界仅依D。r_M=n,d₊2共根真pure whole=ker(L,H)，杀D仍独立指定jets/U。G★high=−K◇·3^{2k+1}A₁²w₀^{2k}U/4，完整Ny只迫其余项补偿，正p补/I内总除p保留。
+
+[R1787](results/R1787-original-full-even-Abel-multipliers-and-seven-isogeny-separation.md)以原(eη√s)^p·H_j尖式及固定有效T₇，O_{7^r}唯一上升链的不同半整数极证明固定最高带全部有限迭代独立。任意固定小维Hecke不变pure空间无固定次数Abel轮廓；R1699真奇槽全整左逆给整个R的Γ±转置，两首层系数生成单位理想（不称线性张满），故各在κ(y)可逆。原共同根在完整I/pI迫实际乘法rank≤d±，全G★/共同δ在I/p²I给U₊y_P−U₋x₀及双层Smith必要条件；inactive/整粘合/正p补全保，泛单位仍不排指定根。
 
 ## O0/O2/O6：三标记与原Gaussian低母
 
@@ -73,7 +75,7 @@ global1779原Gaussian D的三二商/Hasse商及Ramanujan流仍未付单位；不
 
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
-1787/88/89原稿待核推，global1779继续原D。下一自由号1790。
+1788/89原稿待root核推，O1继续指定根/原球形周期，global1779继续D。下一自由号1790。
 
 1712 BSD1未付、16/7窗条件性；旧JKP/Zhang立方排支及反扭秩零撤回，非整EDS不套B₁1，Euler/Bernoulli/调节子/Wieferich零支、h3/h4及p1019/K₂/K₈/3511/1093量词全部保留。O0–O6全OPEN，继续原未付方向。
 
