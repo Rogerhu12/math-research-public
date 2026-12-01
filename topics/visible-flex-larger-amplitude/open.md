@@ -105,3 +105,7 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 Run164实际科学S 3c82e6c479a9b360b50c64948f1fa7647e1a4691、十一行政A 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae已真刊。先完整核源参/main/已注册workflow与专用新control，intent实际上传后唯一首派；main request仍INACTIVE，原父/完成语义/GET退避与NFF重推保持，不给raw/mesh添加尺寸准入门。
 
 Run157三份已完成A1派生副本依根15精确退件，源参、原失败结论、所有实际父和whole raw保留；[全manifest/历史恢复说明](notes/2026-12-01-run157-completed-a1-reports-retirement.md)。退件只恢复容量，原科学结果仍失败，不能当新构造或达标。
+
+## R1284：完整厚空间类的有限低模禁区
+
+任意真实C²闭空间torus、两横Gram精确和reach≥.261时，Π1000 h在常数1附近的整个Cφ²半径.004邻域不可达；平行体/等周给M>8，Minkowski下界与全尾核界矛盾。两个真实端点的低模中点为1，真同周非圆截圈路径绕过禁区，reach>.29/δmat≥.60/δE>0均付；纵向共同g仍欠，非完成。 [完整证明](results/R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md)。继续原非平靶与新的共同g设计，不能把低模线性插值的局部可达外推穿过禁区。

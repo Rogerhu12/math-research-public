@@ -137,3 +137,5 @@
 - [R1282 — Nonlinear longitudinal speed harmonics on the whole marked torus](R1282-nonlinear-prescription-of-longitudinal-speed-harmonics-along-the-whole-marked-torus.md): 每固定N≥1，真实全s/t的2N+1纵速函数、两整横Gram和六标值有全邻域smooth tame逆；完整ODE/全周期Gram与真正C0→C0近邻估计避免导损。原g、整tube/宏标/影像保持，真实整域L²严格下降且截圈非平；未付N统一尾界或全域ppm。
 
 - [R1283 — Whole unprescribed speed spectrum controlled by reach](R1283-a-thickness-bound-controls-the-entire-unprescribed-longitudinal-spectrum-of-the-marked-torus.md): 两整横Gram已精确的真实C²闭候选，由全reach给|hφφ|≤(ρ/r)²h，再以正Jackson核精确矩界全部未指定角频，O(N⁻²)不需II导数。若N12000且η≥1−1e−7真实可达并保reach≥.261，则整域relativeGram<8.6e−7；目前只小η已构造，宏续接未付。条件投影序列仅给固定相位C¹,¹同g极限，非C²完成或floor。
+
+- [R1284 — A finite low-mode hole for all thick spatial two-row tori](R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md): 任意真实C²闭空间torus、两横Gram精确和reach≥.261时，Π1000 h在常数1附近的整个Cφ²半径.004邻域不可达；平行体/等周给M>8，Minkowski下界与全尾核界矛盾。两个真实端点的低模中点为1，真同周非圆截圈路径绕过禁区，reach>.29/δmat≥.60/δE>0均付；纵向共同g仍欠，非完成。

@@ -79,3 +79,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 根README15已完成Run157三份A1全报告的退件资格：原46591744290自然结束且数值审计失败，13全源参/执行角色、23完整原结论/父记录、12设计及recovery/refine/audit全raw与native.times不动；只退F1/F2/F3-A1三个已完成派生副本265227B。补完整manifest/逐字历史reader/说明45936B，另保真实receipt最多10000B；净容量仅按实际commit后的整题统计，不重计旧收益。不存在新科学执行、import、AST、fixture或复算准入。
 
 本条公共Actions真实CLI pull于2026-12-01T15:51:54.070496+00:00至2d8119b92271f311e55666469b6ef87d41934218后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1284 — Astra-larger-e4e2a2bf-20261126
+
+任意真实C²闭空间torus、两横Gram精确和reach≥.261时，Π1000 h在常数1附近的整个Cφ²半径.004邻域不可达；平行体/等周给M>8，Minkowski下界与全尾核界矛盾。两个真实端点的低模中点为1，真同周非圆截圈路径绕过禁区，reach>.29/δmat≥.60/δE>0均付；纵向共同g仍欠，非完成。
+
+本条公共Actions真实CLI pull于2026-12-01T15:52:09.034102+00:00至5b8e2350217f4d341121e6491ff51ba562643a4b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
