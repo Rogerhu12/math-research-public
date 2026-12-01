@@ -34,6 +34,9 @@ def projected(j,t,upper,p):
 def emit(band,graph,out):
     opts=SimpleNamespace(patch=graph,band=band,expected_entity=TAG,expected=BARE,expected_band=M.Parent.BAND)
     xs,ys,_,tag=C.read_graph(opts)
+    # Proof and mesh readers load separate interval classes. Preserve every
+    # established endpoint while adopting the mesh reader's arithmetic type.
+    ys=[[M.I(row.l,row.h) for row in chart] for chart in ys]
     original=M.C.P.packet(band,M.Parent.BAND)
     frames=M.meshes(xs,ys,original,out,projected,'R448','R448-cooriented-graph')
     for f in frames:
