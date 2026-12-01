@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:51:53 UTC，main c51a2803642776175e8fbf1c02d57aeebfbcbae7。
-私库：2026-12-01 01:51:54 UTC，main 8acfb2a84fc753af46c10200400ecf6f6dae09b4。
+公开：2026-12-01 01:51:56 UTC，main dc775c448a8d1448305ca0638cb088e33ef2e37e。
+私库：2026-12-01 01:51:56 UTC，main 8acfb2a84fc753af46c10200400ecf6f6dae09b4。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -50,6 +50,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-complete-split-moment-new-neutral-class-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-three-complete-circles-new-symplectic-source-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[complete-split-moment-new-neutral-class](results/R1084-complete-split-heegner-derivative-detects-the-neutral-plane-new-elliptic-class.md)：冻结原Rb₂且保X₂/Z单位的真split r，完整单圈B_r的ω₂ moment恰u b₂、u为even R单位；完整第二圈全p² local互反经极化给Rω₂ B_r⊂Rb₂，非零旧norm钉住u(0)。
+[three-complete-circles-new-symplectic-source](results/R1084-one-batch-of-three-complete-split-circles-supplies-the-strict-symplectic-plane.md)：一批三真split circles的2单/3双/1三导数给mixed relaxed全六基；ξ由首圈ω₂ moment，θ由同六原导数的xy倍组合给出，保真实old strict、全部usual与互配1/p。

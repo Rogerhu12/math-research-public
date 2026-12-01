@@ -139,3 +139,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：原E/N有两个负usual阶p类ξ,θ配对1/p，均有全旧mark严格零的真实Sel_p lift且都来自Bst；其辛平面注入Sha(N)/(pSha+Σproper res)，θ全proper WC cor=0，ξ有限lift cor亦0。 [完整证明](results/R1084-strict-negative-symplectic-plane-of-ordinary-elliptic-classes-new-at-the-neutral-plane.md)。
 
 已证明：冻结原Rb₂且保X₂/Z单位的真split r，完整单圈B_r的ω₂ moment恰u b₂、u为even R单位；完整第二圈全p² local互反经极化给Rω₂ B_r⊂Rb₂，非零旧norm钉住u(0)。 [完整证明](results/R1084-complete-split-heegner-derivative-detects-the-neutral-plane-new-elliptic-class.md)。
+
+已证明：一批三真split circles的2单/3双/1三导数给mixed relaxed全六基；ξ由首圈ω₂ moment，θ由同六原导数的xy倍组合给出，保真实old strict、全部usual与互配1/p。 [完整证明](results/R1084-one-batch-of-three-complete-split-circles-supplies-the-strict-symplectic-plane.md)。
