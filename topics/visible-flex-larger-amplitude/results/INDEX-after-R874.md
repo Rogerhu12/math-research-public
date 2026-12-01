@@ -39,3 +39,5 @@
 - [R1234：已证完整小幅静态闭焊；非宏幅/δE完成](R1234-a-whole-small-static-cap-to-cap-weld-from-a-physical-oscillator-a-flat-half-cylinder-and-a-nonlinear-midpoint-boundary.md)。
 
 - [R1235：真平端口与固定g的闭像变形；宏幅仍开放](R1235-an-inward-flat-end-on-the-oscillator-cap-gives-a-genuine-shape-change-for-one-closed-rotational-weld.md)。
+
+- [R1238：旋转g整球的非轴真实II必须有无限角谱](R1238-a-nonaxisymmetric-static-isometric-sphere-with-rotational-metric-needs-infinitely-many-angular-frequencies-in-its-second-fundamental-form.md)。两极C²全局排类及精确有限F推论；不排有限参数近似。
