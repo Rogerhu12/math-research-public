@@ -73,3 +73,52 @@ $$
  Z=(w-w^3/3,\ i(w+w^3/3),\ w^2).
 $$
 Then $dZ=(1-w^2,i(1+w^2),2w)\,dw$ has bilinearly null differential and a varying isotropic line. This is an example for the *leading coefficient equation alone*. A complete isometric family would also need all the lower Gram and spatial closure equations. No nonrigid isometric closed sphere, quantitative error floor for multiple harmonics, or positive reach and amplitude claim follows here.
+
+## 4. A global quaternion polynomial across the degree-drop sets
+
+Assume the material surface is connected. The pair of oriented tangent frames $dX,A_\theta$ determines a unique orientation-preserving ambient isometry $R_\theta(p)$ taking one to the other. In any positively oriented material basis it sends both tangents and their **unit** cross product to the corresponding three vectors. This definition is independent of the basis, remains regular across drops of temporal degree, and gives $R_0=I$.
+
+At each $p$ the number of factors furnished by Section 1 equals the actual temporal degree $m(p)$. Indeed $k$ rotations of this type give a coframe of degree at most $k$, so $m(p)\le k$ as well as $k\le m(p)$. Lift $R_\theta(p)$ to a unit quaternion starting at $1$ at time zero. The lift is continuous in the material point by the covering homotopy property, and has the material regularity of the frame. A factor rotates through the full angle $\theta$ with lift $(c,sn)$, where $c=\cos(\theta/2)$ and $s=\sin(\theta/2)$. Consequently the terminal sign of the unique lift at $2\pi$ is $(-1)^{m(p)}$. It is constant on the connected surface. Temporal degree can drop across material points **only by an even number**.
+
+Let $N$ now be the actual maximum degree. At each point the lift is a homogeneous quaternion polynomial in $(c,s)$ of degree $m(p)$. Multiply it by $(c^2+s^2)^{(N-m(p))/2}$, which equals one on the time circle. This gives a unique homogeneous polynomial $q_p(c,s)$ of degree $N$. Uniqueness follows by homogeneity from its values on a half circle, or by ordinary polynomial uniqueness in $s/c$ on $c\ne0$. Its coefficients vary with the regularity of the original material coframe, since they can be recovered by a single fixed linear interpolation from $N+1$ distinct half-angle slopes. In particular local rotation axes may fail to extend across a degree drop while this polynomial remains globally regular. It satisfies
+$$
+ q_p(1,0)=1,\qquad |q_p(c,s)|^2=(c^2+s^2)^N
+$$
+for all real $(c,s)$. Conversely any such global polynomial defines a rotation of temporal degree at most $N$ by quaternion conjugation on the physical time circle, and hence a pointwise isometric coframe. Section 2 gives its additional material closure equations. This formulation uses one common fixed maximum degree and the particular lift selected by the initial value. Arbitrary signs chosen independently at different material points would break interpolation.
+
+When the maximum degree is exactly two, every point has degree two or zero. There are global spatial vector fields $w,v$ with
+$$
+ q(c,s)=\big(1-\tfrac12 s^2|w|^2,\ cs\,w+s^2v\big),\qquad
+ w\cdot v=0,\qquad |v|^2=|w|^2(1-|w|^2/4)
+$$
+on $c^2+s^2=1$. On the degree-two set multiply $(c,sa)(c,sb)$ to obtain $w=a+b$, $v=a\times b$. At a degree-zero point both are zero. Equivalently $[w]_\times=\dot R_0$ and $[v]_\times=\ddot R_0-[w]_\times^2$, by differentiating the displayed quaternion action. This identifies the fields globally without extending either axis. Conversely the two scalar constraints make the displayed quaternion unit for all phases. At every point with $w=0$ the coframe then stays fixed throughout the cycle. At $|w|=2$ necessarily $v=0$, corresponding to two identical axes. A family of maximum degree one belongs to the odd parity class and is covered by the previous single-harmonic result.
+
+## 5. Starting from a genuine infinitesimal bending and its acceleration
+
+Suppose a true infinitesimal isometry $V$ is given along $X$ and $dV=w\times dX$. A compatible second derivative $W$ obeys
+$$
+ dW=\big([w]_\times^2+[v]_\times\big)dX
+$$
+for some angular acceleration $v$. Equivalently the second temporal Gram coefficient is zero, given the first-order equation. To see sufficiency of that coefficient for this pointwise representation, subtract $[w]_\times^2 dX$ from $dW$. The result has zero symmetric tangential part. For two independent real tangents the kernel of the symmetric Gram linearization is exactly the three-dimensional image of $\omega\mapsto \omega\times dX$. This equivalence concerns the actual position derivatives $V,W$. It assigns no second derivative to a field supplied only to first order.
+
+Time scaling and an ambient rigid time path allow the following precise change of gauge at time zero:
+$$
+ w'=c_0+\alpha w,\qquad
+ v'=d_0+\alpha c_0\times w+\alpha^2v+\beta w.
+$$
+Here $\alpha,\beta$ are the first and second derivatives of the time reparametrization and $c_0,d_0$ the initial spatial angular velocity and acceleration of the extra left rigid rotation starting at the identity. The equations follow from the product of the two rotations. If desired $\alpha>0$ and the required local jet can be extended to a positive time clock on a short interval. This calculation specifies an initial jet and makes no assertion that a separately proposed clock preserves a prescribed finite temporal degree.
+
+For a first-order seed choose $|c_0|=1$ and $\alpha>0$ small enough that $0<|w'|<2$ and its directions lie in a common open hemisphere avoiding a fixed pair of antipodes. A global smooth unit perpendicular $e$ is obtained by projecting a fixed unit vector transverse to that cap and normalizing. If $w$ is nonconstant, $c_0$ may also be chosen so $|w'|$ is nonconstant: choose two labels, take $c_0$ nonorthogonal to the difference of their original velocities, and then take sufficiently small $\alpha$. With any global smooth real angle $\psi$, put
+$$
+ h=w'/|w'|,\quad q_\perp=\sqrt{1-|w'|^2/4}\big(\cos\psi\,e+\sin\psi\,h\times e\big),\qquad
+ a=w'/2+q_\perp,\quad b=w'/2-q_\perp .
+$$
+Both axes are unit and $a+b=w'$, so the first curl vanishes for the actual first-order seed, including the applied spatial rigid motion. The second angular acceleration offered by these two axes is $v_{\rm axes}=a\times b=-w'\times q_\perp$. To match a prescribed $v'$ without changing the time gauge requires the pointwise orthogonality and length conditions of Section 4. On $0<|w'|<2$ they are also sufficient: take $q_\perp=w'\times v'/|w'|^2$. A general incompatible acceleration is a measured residual. One can still vary a single smooth material angle $\psi$ and project the resulting forms onto actual positions.
+
+For clarity write $W_1=[w']_\times$, $W_2=[v_{\rm axes}]_\times$ and $k_0=1-|w'|^2/2$. In the half-angle **slope** $t=\tan(\theta/2)$ the numerator coefficients above take the global form
+$$
+ M_1=2W_1,\quad M_2=2I+2W_2+2W_1^2,\quad
+ M_3=2k_0W_1+2(W_1W_2+W_2W_1),\quad
+ M_4=I+2k_0W_2+2W_2^2 .
+$$
+These follow by using the numerator quaternion $(1+t^2 k_0,t w'+t^2v_{\rm axes})$ in the rotation formula. A true compatible first velocity closes $M_1dX$. If the prescribed actual second-position derivative is also matched then $M_2 dX=2dX+2dW'$ is closed as well. Only the two full material equations $d(M_3dX)=d(M_4dX)=0$ remain in that two-jet-matched family. If either true initial matching condition is approximate, its curl and positional residual remain among the quantities to estimate. A low-mode numerical Jacobi field, a small collection of curl values and a finite spatial projection by themselves settle none of the global reach, displacement or exact-closure conditions.

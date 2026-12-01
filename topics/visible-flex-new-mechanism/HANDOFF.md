@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 14:25:59 UTC / 2b04a9083908ef80fa97c7b6f73acd2eaa1b4230**。
-私库最近实际终端 pull 为 **2026-12-01 14:25:59 UTC / 82f012f2f5b6bf946e7dbc0d355556938ce331ed**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 14:26:04 UTC / 356a95d54ffeda70bdc1f9867e95842d1f1492e4**。
+私库最近实际终端 pull 为 **2026-12-01 14:26:03 UTC / 8655fc23bd4c6c231db4f37153ea0af3e5eb9b01**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
