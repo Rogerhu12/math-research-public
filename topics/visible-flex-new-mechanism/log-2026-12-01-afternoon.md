@@ -682,3 +682,12 @@ G=TPTᵀ，j=√detG；j的hypograph是||(2y,2G12,G11−G22)||≤trG且y≥0，�
 fixed_metric_cont独立全文核原1a4de五源及原Bank/FullWeights/deformed/compact，并实际读B0原官日志核真实父：accepted=null保原稳定，bank9_transport0_1唯一另宽.5264912但坏κ1.4845e10，原42平移乘D、180XYZ完整恢复。新14骨各3rotation+3translation两时权合168，加180XYZ；原正半球real分量凸权ΣW cos(zθ/2)>0，旋转归一/绕真pivot/dual商同一位置，全部切/二迹与系数Jac一致。
 
 三完整格把所有原material labels/伙伴放回各自原clocks，实际训练只三个当前稳定曲率坏时，未称全部历史行均进LS。peer指出原单次FD在t=1使内权84列为0，作者在尚未推的新入口改为ts最接近.5并保存实际t；根逐行比对c2f6a相对1c3ddb，仅此差异及消息字段，其他四源原字节，无额外运行。真实非线性有限候选三网物理回读决定接受，凸约束仅微分模型；旧1993177785312ns与各新科学成本另计。
+
+
+## 2026-12-01 — 全时正面积的同一隐λ与两谱真实时间包
+
+<!-- reviewed-publication-key: r938-prescribe-every-time-slice-area-and-bound-both-metric-eigenvalues-with-the-same-implicit-scale -->
+
+根全文核原c2712，并要求连续S与C²资料区分及原C²拓扑连续传递，作者e8dce48已只补该真实正则限定。实际终两点给一固定世界轴a/e贯穿time，不要求中间这对材料标签分离；λ0=1、全局仿射正，故F0和终端真弦保持。跨形参数导包括真实e、a与λ隐导，绝不冻结轴当全Jac。
+
+原每time胞真cubic切向的cross≤6阶，固定λ下模平方≤12阶；正求积+每点有向控制包、旧S区间、上A(λ−)≤S−与下A(λ+)≥S+给整个胞根包。固定控制余差足够小时有限分割收紧严格裕量，非无条件消除浮控制误差。Gram=TeeᵀTᵀ+λ²TΠTᵀ对λ²Loewner增，固定两界的6阶真Gram包给两谱，无需把隐根轨迹假设多项式。曲率/球用同一实际A和A^-T，真实曲面面积仍需积分余差。
