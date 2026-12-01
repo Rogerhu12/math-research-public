@@ -356,3 +356,5 @@
 - [全空间正密度与两个帽的真实径向度量](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：新增§4给相对凸包条件、正反钟、全帽二jet及两剩余谱判据，rank变与全几何条件明确。
 
 - [共同3真实场的度量与reach严格障碍](results/R938-a-metric-and-a-reach-obstruction-for-the-attained-three-change-coherent-motion.md)：固定标签任g误差>.46；正宽时窗reach<.053<.1D0，任纯重标保此物理障碍。
+
+- [R935真实新椭圆与三个分别延续](results/R935-actual-selection-of-a-horizontal-ellipse-and-three-spatial-continuations.md)：σ=.732、新g5937b32…，独立五阶未抵消，真4/5/2仍未满足全标准；原档及原账完整保留。
