@@ -32,11 +32,9 @@ K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导�
 
 原完整136属、双32/Hall、native双惰FS与通常Selmer检测均保；bad迫原κq/首矩Wγ零，sameq参考W′unit，而全二阶=unit·WγW′。普通谱、两p-Cartier、两星/Cartan cη及原Gaussian Cκ双向费用均已付，指定原槽非零仍欠。真Uq=5/q、BDP/HT两标frame费用0、KS任意深换权保全标；diagonal可恰多损a。136²shear无权二矩unit却未付χ(tt′)槽；每shear仅乘原γ单位。旧inert四次、导28中心和GU传输未识别原Π。所有原式、局部条件和旧档链逐字保[完整Hall/几何档](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)。
 
-ordinary ray p全split KI、χ137=−、q双惰及pa∥q+1，whole usual检测、sameq W′unit、log/p整性及四普通方向均已付；原二阶仍单位×WγW′。两个Gaussian参考经整MC/JLK全等变Robert determinant给所有a的X·unit，relative核whole usual零；weight2真Cartan各η非挠。a1参考cyclo=(W−(W*/p)N)unit，原137乘Jq aug0，缺原Wγ的比较/非零。全部矩阵、Cκ费用和原式保[完整普通及Gaussian档](HANDOFF-before-api-original137-exact-opposite-local-selmer-20261201.md)。
+ordinary ray p split KI、χ137=−：whole usual检测、sameq W′unit、log/p整性、四ordinary方向及Gaussian MC/JLK参考X·unit均付，原二阶仍unit·WγW′。原三tuple137/7η²/5η⁻²/4795与共轭h′的四GKS不可跨tensor。改研究p后A1=barψχ137τ analytic rank1、whole Q/I Sha有限，原GKS(2,2,2)cc log非零、reversed Selmer和W=p MC均付；饱和B_p有dim Sha(B_p)[𝔓]=d−2e，aux消失即原零但未知。[完整普通/角档链](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)。
 
-Gaussian三tuple原E137及三aux whole usual/中心非零已付；固定F35 analytic rank1。原h给137/7η²/5η⁻²/4795，共轭h′给1/959η²/685η⁻²/35并有四个独立非晶GKS；不能跨tensor挪用。Gaussian格AFE及固定−1 mod28筛给≫x/logx个q/p、p>x^.67原137全本原Cartan角非挠，仍不付原Wγ模p或moving Kummer。[全部固定扭曲、全角和局部test](HANDOFF-before-api-original137-exact-opposite-local-selmer-20261201.md)。
-
-固定q0/η0后换split研究p，原Teich A1=barψχ137τ分量analytic rank1、整个Q/I Sha有限。实际原GKS在(2,2,2)的cc log非零：Heegner双局部log、reversed Selmer零、原ψ137 MC在W=p控制均已付；W=0的原strict类和整深度仍缺。饱和B_p整模模p=E137[p]，p外Kummer全同、p两轴互反，得dim Sha(B_p)[𝔓]=d−2e；也是真O2p环域固定E137的τ分量。其消失足令原Sha[p∞]=0，尚未证。[完整三篇及档链](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)。
+固定原136/全dyadic微分的ST整测度A满足A(−1)=真Y及A²=C·两native Katz，原MC给A′0非零或vY=1即usual Sha有限；vY=1等价单δ₂^(p−1)f(i)恰一位p。单marked Hida族θ^k评价J²=单位×原单Katz，另一因子固定临界B_k。真实3-neighbor/St mod3与Tunnell411=(r8,r32)=(72,40)已证B1≠0，故固定k=1可用。完整J′0非零或vJ(−1)=1足够，但无穷p导数仍未证。[两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)，[单族](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)。
 
 原K−7大素因子q圈全迹S非挠，真实r=vX(S)<e/2且r偶。范数核A的完整Hall系统给O秩一和whole usual ShaA=J⊕J；整p处Kummer/CT、q惯性交换子及全混合点已给正usual Selmer基，并能逐个指定原Sha类由无穷jointly disjoint真degree-p Heegner字段分裂（含Q实子域）。j导子每条满方向的原点可由固定整消除子真除z^(j−1)，全Euler族一并除，长度上界改善为w=r_C−(j−1)。加标至少e−w个低枝w′≤w；同号必降w、交替可不降。全局首项b_c=Σ_(i=1)^ρ c^i v_i、ρ≤w+1，在ρ=w+1时v1新sing非零。d=2、w=0和原全Sha有限仍待。[完整旧Hall/局部档链](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[Selmer基](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)，[指定类](results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)。
 
@@ -50,8 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-least-excess-perfect-residual-pairing-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original137-first-complementary-weight-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-least-excess-perfect-residual-pairing](results/R1082-the-least-excess-and-the-perfect-residual-pairing-on-the-original-norm-kernel.md)：完整合法低枝树取最小w_*后，必a=b+1、整个usual ShaA=(O/z)^(D−1)且残余对号配对完美，w_*≥(D−1)/2。此稳定最小态已精确识别但可非零；须额外真实输入破除。 正文455313c33a7a1ad8c04cea3187d1aa9a3a10518e；执行端不可用期间依根8/17以Contents小文本发表。
+[original137-first-complementary-weight](results/R1082-the-first-fixed-gaussian-weight-from-four-actual-three-isogenies-and-tunnells-411-coefficient.md)：原固定weight4 θψ³χ137的中央值由四3-neighbor/St/真137-cycle与Tunnell411归一值4证明非零，故单Hida比较可取最小k=1。全原J′0的无穷p非零仍未证。 正文84f0b7e98f2575c28265965a443305d9b5cfc3b8；执行端不可用期间依根8/17以Contents小文本发表。
