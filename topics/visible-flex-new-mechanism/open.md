@@ -94,6 +94,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940 反向载荷可达§7](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：Y′=Y+Kq，同一balanced w及正系数尺度M，A=wᵀKM⁻¹、P=proj imA。其反向载荷最大恰⟨w,X⟩−||(I−P)C||_*；−M⁻¹A†PC达到，沿PC缩放单调升支持。对指定covariance变化给最小权Frobenius修正，含rank0/1/2；不冒有曲率/接触/trust后仍可达。数值rank仅提案，真实全端核范数与整D另验。
 
+- B0 七件8d3365bd接15479822638真稳/大后态，原g/F0固定。物理1/.625/.643真峰及native两侧邻域送全Fermi反图/圆柱映射，中央保圆/轴弧，偏柱倍率和S5窗两导完整；另接自由XYZ与精确反向载荷可达补偿。源p/反p接触全部回读，109×163未参与选步细格及新时点检验。所有world bound仅浮unit-frame提案，整D/厚/全g均未授；真实新run才报更新。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
