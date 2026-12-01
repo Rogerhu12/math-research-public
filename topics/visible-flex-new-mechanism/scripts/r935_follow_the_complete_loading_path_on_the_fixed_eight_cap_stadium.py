@@ -42,7 +42,7 @@ def exact_marker_velocities(W,q):
             'binary_marker_centers':evaluate([(dy(x),dy(y)) for x,y,*_ in MARKS],False)}
 
 
-class Path:
+class LoadedPath:
     def __init__(self,W,knots,coefficients):
         self.W=W;self.t=np.asarray(knots);self.q=coefficients
         self.clock=self.t.copy()
@@ -198,7 +198,7 @@ def main(cfg,src,out):
         checkpoint()
         print('CHORD_KNOT',index,t,rec['selected_seed'],rec['accepted'],small(rec['validation']),rec['time_gram_bound'],flush=True)
     times=np.unique(np.r_[knots,[(1-w)*a+w*b for a,b in zip(knots[:-1],knots[1:]) for w in cfg['validation_inside']]])
-    hold.W=Path(W,knots,qs)
+    hold.W=LoadedPath(W,knots,qs)
     doc['physical_time_clock']=dict(physical_knots=hold.W.clock.tolist(),load_knots=knots,
         bernstein_controls_per_normalized_piece=[0,0,0,1,1,1],endpoint_time_first_and_second_derivatives=[0,0],
         measured_load_to_physical_time=[dict(load=t,physical_time=hold.W.time_at(t)) for t in times])

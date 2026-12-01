@@ -31,7 +31,7 @@ H47六源mapc0af7f4a直接全部真66与保存径表，每材角三向端闭合�
 
 [H50真38](computations/r935-h50-eight-curvature-caps-thirty-eight-spatial-steps-20261201.md)run46557143296/档15445215183/498调用/680105605236ns，新g7df575f1…固定。独η58.77→49.56，但κτ4.08→478.57/球−.227725，未成。初八丘母reach>.509/D<5.06，两标材比>.30652；新坏曲率在β2.758318/u3.682159/p5.973588。旧H48错南极pair的真法(-.028634,0,-.999590)两球正，详note，不混新失败。
 
-[H51全弦加载](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)六件map32f7580c从真实H50投影方向/新双平环种接九载荷至终。种全δg首导零、精确误差d² dχ⊗dχ/4、体积增d∫χ；首速度flat Hess det非零不相容，允许全XYZ改初速度，不能缩载荷冒解。两极全谱/外法、坏峰15邻点、全段Gram与三中时同读。物理S5钟全结两阶flat并真入口回放；四奇异标相对速度非零只授小正时δE，完整同g/reach仍求。
+[H51全弦加载](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)六件map32f7580c从真实H50接九载荷至终；首run46559856947参数解析前失败0科学，无档。仅类名改LoadedPath，补2件fb4d8a74重接。种全δg首导零、精确误差d² dχ⊗dχ/4、体积增d∫χ；首速度flat Hess det非零不相容，允许全XYZ改初速度，不能缩载荷冒解。两极全谱/外法、坏峰15邻点、全段Gram与三中时同读。物理S5钟全结两阶flat并真入口回放；四奇异标相对速度非零只授小正时δE，完整同g/reach仍求。
 
 ## R940B：固定B11真初g的两支各新增1
 
