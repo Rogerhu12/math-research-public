@@ -438,3 +438,5 @@
 - [R261：真实CG正反馈的Gevrey权能量与全自然远尾](results/R261-gevrey-weighted-genuine-positive-return-and-full-natural-tail.md)：保原高图/非带根J/Robin/CG/height/means；natural quarter≥2^49即M≥2^51，joint<1e−98。
 
 - [R263：真实自然频标16383以上的完整正反馈尾](results/R263-plateau-weighted-positive-return-above-natural-label-16383.md)：M0=6144、σ=.45全跨块平台权；2516真闭格及非带J全计，natural j≥16384全原右输入joint<3e−14。
+
+- [R264：真实周期核给67/64至外端全点值界](results/R264-periodic-true-cap-kernel-and-pointwise-exterior-from-67-over-64.md)：同R244解[67/64,25/8]全点值<5.526e−7；同R257四cut、两真角、双端Hardy及完整mean保留。
