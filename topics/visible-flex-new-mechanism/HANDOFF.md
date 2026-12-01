@@ -29,7 +29,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
-[H70真0/14→独立bearing](results/R935-independent-latitude-bearings-and-a-globally-regular-closing-rotation.md) 分别承46602988046的m2零改与sixfold14真改，原两g/全姿/费用保[实返](results/R935-actual-whole-latitude-poses-on-the-twofold-and-sixfold-middle-spheres.md)。六件5b5f逐层独立转轴，明确H≥1/1024授全载闭合、纯G及全极C²；保两真middle和小载像差检验。原态及非零bearing新种各自真拟合，完整两腿三Gram/wholeD/两手性/κ/球同读；不授E/F/全厚/宏幅。
+[H74真4/7与9/10](results/R935-actual-independent-bearing-fields-on-the-twofold-and-sixfold-middle-materials.md) 46614888145两独g/两个原父12与26；m2两start新4/7，sixfold新9/10不相加。末科学stdout226882692700/321538355526ns，官档15469837419/15468659885。最佳严材.240187；四条真纯G近机器、首矩严非零，但η.336/.380/.284/.288、κτ>1且球负，完整族未成。大bearing的wholeD包3.767仅宽界，不作实际变大排除。原失败0试准确费用384799883/23838013ns已从原档读回。
 
 [H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086，g83d13766…；实际q/费/odd谱及首速矩保原note。η.244709/严材.156717；middle reach/D保守下界.0898不足仅未定，完整族未成。
 
