@@ -8,15 +8,15 @@
 
 数学执行仅公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20；本地仅文本/Git/文件维护。H<10000B，每MD<100KB，topic<200MB，逐字正常分卷。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}为blob:none/单main/cone+sparse-index，depth128/1024。01:36共享盘满阻断下批首pull，未产生提交，随后断连；现仍用原公开terminal-publication入口。run46556553925在01:52:01逐条真pull/commit/push六篇全成功，最后7e1055ff；此前run46548512280与恢复后十四篇保旧档。API仅小文本请求和状态核查，不称本地pull；恢复后补本地真pull。
+本地/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}为blob:none/单main/cone+sparse-index，depth128/1024。01:36共享盘满后离线；公开run46556553925于01:52逐推六篇，run46557618125于02:00:35逐推八篇，最后54617959。恢复后02:05/02:06补两本地pull成功；02:14新原生批在私库pull再次ENOSPC，首项尚未提交。公开本地最后64a25265，私库最后c24a89dc；现用同一公开runner逐条实际发表。清理只删逐字相同可重建副本，所有不同稿保留；API不冒称pull。
 
 本次runner先将压缩前H逐字归档，保全部结论、旧门、实际读点及旧档链。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。不重做登记结论，不把归档当解决。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:00:33 UTC，main 7f907cd35a3834db2e8766108943fe6afd1b6ba8。
-私库：2026-12-01 02:00:34 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
+公开：2026-12-01 02:16:55 UTC，main f7eaf312327dec799d78e83f5e9078e1d8f3f7bd。
+私库：2026-12-01 02:16:55 UTC，main 99fd8f690d602d80df34d31207c847f633d3fe72。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -46,10 +46,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-full-integrated-neutral-point-lattice-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-one-integral-elliptic-order-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[full-integrated-neutral-point-lattice](results/R1084-the-full-integrated-neutral-coefficient-and-the-entire-norm-zero-point-lattice.md)：原完整负Heegner coefficient先不乘xy即在预定深度是真点w；扣实际uY_Z得到norm零w₀，保xyw₀生成T₀z。真K₀=Rw₀+M、交额外仅p/(xy)一条，K₀/Rw₀=k⁴；再用Y_Z的index p给整个M_N。
-
-[actual-angular-inert-edge-derivative](results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)：原q上未norm各tame值的Fr_q²读取是同一affine斜率；起端全部消，终端给完整Σkσ^k原Heegner导数。输出1+c保原输入负属，全部constant、p′分支和起点变化已在真J中付清。
-
-[fixed-elliptic-angular-usual-bridge](results/R1082-fixed-elliptic-quotient-angular-derivative-and-usual-selmer-bound.md)：实际N旧箭把原角向读数送固定X₀(32)/χ137的一次Heegner c_q；若此指定类非零，则两额外惰测试和完整局部比较给dim Sel_p(E137/Q)≤2、整个usual Sha[p∞]=0。此类无穷p非零仍未证。
+[one-integral-elliptic-order](results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md)：固定q的原全属α_q∈kerN/(σ−1)kerN独立于所有child起点；同一W_q modp非零等价α_q的p部满v_p(q+1)，supersingular及ordinary研究p均给usual Sha[p∞]=0。有限成功p会迫正密度q的真4Y=(σ−1)Z、NZ0与reflection式。
