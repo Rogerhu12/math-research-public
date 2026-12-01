@@ -286,3 +286,5 @@
 - [Record the actual tilted threefold metric and two antipodal physical legs](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md)：实际已付状态和全部限定见正文。
 
 - [Record the zero retained changes of the actual joint endpoint metric fit](notes/2026-12-01-r938-the-joint-endpoint-fit-kept-its-original-wide-reference.md)：实际已付状态和全部限定见正文。
+
+- [B0双全局势、非交换三维转架与真实空间修复](scripts/r940b_fit_three_spatial_rotation_rates_and_a_common_bending_coordinate_on_the_measured_surface.py)：原完整已付状态直接续算。
