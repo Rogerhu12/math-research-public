@@ -2,8 +2,8 @@
 
 Each unmarked raw Gram is polynomial in normalized time in the rotating angle.
 The frozen Gram is evaluated at the shifted angle of the same material point.
-Use a symmetric six-node time interpolant; only the sixth angular derivative
-of the frozen target contributes a time interpolation remainder.
+Use even-order symmetric time interpolation. Its remainder contains only
+angular derivatives of the fixed target.
 """
 import argparse
 from fractions import Fraction as Q
@@ -39,8 +39,8 @@ def lagrange(nodes,x):
     return ans
 
 
-def time_rows():
-    nodes=range(-2,4);degree=5
+def time_rows(m=3):
+    nodes=range(1-m,m+1);degree=2*m-1
     powers=[]
     for j in nodes:
         p=[Q(1)]
@@ -77,31 +77,38 @@ def spec(a,b,c):
 
 
 class Gram:
-    def __init__(self,source,arc,field,n,nt):
+    def __init__(self,source,arc,field,n,nt,reference_controls=None):
         self.native=N.Shape(source,arc,field.controls)
         self.n,self.nt=n,nt
         self.degree=len(field.controls)-1
-        if field.rate!=1 or self.degree>2 or n%(6*nt) or nt<8:
-            raise ValueError('expected rate one, time degree at most two, and divisible angular grid')
+        if field.rate!=1 or self.degree>8 or n%(6*nt) or nt<max(8,self.degree+1):
+            raise ValueError('expected rate one, time degree at most eight, and divisible angular grid')
         self.modes=(field.controls.shape[2]-1)//2
-        self.order=2*max(4,len(self.native.c.ks),self.modes)
+        self.reference_space=None if reference_controls is None else N.PeriodicSpace(reference_controls)
+        rf=self.modes if self.reference_space is None else len(self.reference_space.ks)
+        self.order=2*max(4,len(self.native.c.ks),self.modes,rf)
+        self.reference_order=2*max(4,len(self.native.c.ks),rf)
+        self.half_order=max(3,self.degree+1)
         self.az=M.table(n,self.native.c.ks)
         self.caz=M.table(n,self.native.correct.ks)
+        if self.reference_space is not None:self.raz=M.table(n,self.reference_space.ks)
         self.cn=M.trig(n,3,True);self.sn=M.trig(n,3,False)
         self.layers=[N.PeriodicSpace(a[None,...]) for a in field.controls]
-        self.nodes=list(range(-2,nt+3))
+        self.nodes=list(range(1-self.half_order,nt+self.half_order))
         self.shifts=np.remainder(np.arange(n)[None,:]+np.asarray(self.nodes)[:,None]*(n//(6*nt)),n)
-        self.samples=[Q(j,4) for j in range(5)]
+        self.samples=[Q(j,max(1,2*self.degree)) for j in range(2*self.degree+1)]
         self.blend=[]
         weights=[lagrange(self.samples,Q(k,nt)) for k in self.nodes]
-        for j in range(5):
+        for j in range(len(self.samples)):
             v=np.asarray([float(w[j]) for w in weights])[:,None,None]
             self.blend.append(I(np.nextafter(v,-np.inf),np.nextafter(v,np.inf)))
-        self.rows=time_rows()
+        self.rows=time_rows(self.half_order)
         self.norm=1-Q(1,2)*(Q(355,113)*self.order/n)**2
-        self.time_remainder=Q(225,64)*Q(5,4)*(Q(355,339)*self.order/nt)**6/factorial(6)
+        m=self.half_order;product=Q(1)
+        for j in range(m):product*=Q(2*j+1,2)**2
+        self.time_remainder=product*Q(5,4)*(Q(355,339)*self.reference_order/nt)**(2*m)/factorial(2*m)
         self.endpoint_error=Q(5,4)*self.order*Q(1,2**48)
-        if self.norm<=0 or not np.all(np.isfinite(field.controls)):raise ArithmeticError('invalid angular degree')
+        if self.norm<=0 or (field.controls.dtype!=object and not np.all(np.isfinite(field.controls))):raise ArithmeticError('invalid angular degree')
         if float(max(abs(float(S.D.PI.l)/3-float(field.space.time_endpoint)),
                      abs(float(S.D.PI.h)/3-float(field.space.time_endpoint))))>2**-49:
             raise ArithmeticError('unexpected phase endpoint')
@@ -129,18 +136,25 @@ class Gram:
                     for k in [3,4,5]:phys[k]=-phys[k]
             baseline=[[I(0)]*3 for _ in range(6)]
         qp,qpp=N.expand(qp),N.expand(qpp)
-        layers=[]
-        for layer in self.layers:
-            slots=[layer.radial(q,layer.temporal(0,0)) for q in qs]
+        def layer_jets(layer,angle):
+            ctl=layer.temporal(0,0)
+            slots=[layer.radial(q,ctl) for q in qs]
             c,cv,cvv=[T.stack(s) for s in zip(*slots)]
-            layers.append(T.jets((c,cv*qp,cvv*qp.square()+cv*qpp),self.caz))
+            return T.jets((c,cv*qp,cvv*qp.square()+cv*qpp),angle)
+        layers=[layer_jets(layer,self.caz) for layer in self.layers]
         src=[]
         for t in self.samples:
             correction=vector_weights(layers,pweights(self.degree,t))
             dm=[B.H.plus(a,b) for a,b in zip(baseline,correction)]
             errs,e,g=M.sheet(phys,cn,sn,dm,None,der)
             src.append(errs)
-        self.initial_residual=src[0]
+        frozen_jet=None
+        if self.reference_space is None:
+            self.initial_residual=src[0]
+        else:
+            frozen_jet=layer_jets(self.reference_space,self.raz)
+            fr=[B.H.plus(a,b) for a,b in zip(baseline,frozen_jet)]
+            self.initial_residual=M.sheet(phys,cn,sn,fr,None,der)[0]
         if j in (6,7) and der and getattr(self,'self_rank',False):
             # Each Legendre factor is bounded by one. For each angular node,
             # bound the Euclidean operator norm on unit plane directions
@@ -149,6 +163,8 @@ class Gram:
             for jet in layers:
                 layer_sizes.append((S.norm2(jet[1])/e+S.norm2(jet[2])/g).sqrt())
             self.disk_delta_grid=float(np.max(sum(layer_sizes,I(0)).h))
+            self.disk_reference_grid=self.disk_delta_grid if frozen_jet is None else float(np.max(
+                (S.norm2(frozen_jet[1])/e+S.norm2(frozen_jet[2])/g).sqrt().h))
         values=[]
         for k in range(3):
             at0=src[0][k]
@@ -156,8 +172,10 @@ class Gram:
             tz=I(tr,np.broadcast_to(at0.h,(n,self.n)))
             # The reference at every ghost or real node has the same frozen
             # field and the same material point. Only a cyclic angle shifts.
-            result=tz-shift(tz,self.shifts)
-            for j0 in range(1,5):
+            target=self.initial_residual[k]
+            ref=I(np.broadcast_to(target.l,(n,self.n)),np.broadcast_to(target.h,(n,self.n)))
+            result=tz-shift(ref,self.shifts)
+            for j0 in range(1,len(self.samples)):
                 result=result+self.blend[j0]*(src[j0][k]-tz)
             values.append(result)
         return values,e,g
@@ -174,14 +192,15 @@ class Gram:
         nodes=[nodes[0]/e,nodes[1]/(e*g).sqrt(),nodes[2]/g]
         physical=np.zeros(len(sub))
         for weights in self.rows:
-            coeff=[weigh([p[z:z+self.nt] for z in range(6)],weights) for p in nodes]
+            coeff=[weigh([p[z:z+self.nt] for z in range(2*self.half_order)],weights) for p in nodes]
             upper=spec(*coeff).h
             physical=np.maximum(physical,np.max(upper,axis=(0,2)))
         # Each midpoint residue below is a true point matrix on the
         # unmarked portion. Correct for the tiny binary/true-pi shift.
         lows=0.
         if j not in (6,7):
-            lows=max(0.,M.raylow(center[0][2:-2]/e0,center[1][2:-2]/(e0*g0).sqrt(),center[2][2:-2]/g0)
+            s=slice(self.half_order-1,self.half_order+self.nt)
+            lows=max(0.,M.raylow(center[0][s]/e0,center[1][s]/(e0*g0).sqrt(),center[2][s]/g0)
                      -float(self.endpoint_error))
         if getattr(self,'self_rank',False):
             # The reference's angular derivatives annihilate B itself, so
@@ -201,7 +220,8 @@ class Gram:
                 # For all phi/time and unit tangents, apply angular norming
                 # to a fixed dual vector of the true derivative tensor.
                 mu=I(self.disk_delta_grid)/rat(self.norm)
-                out=out+4*mark*mu+2*(mu+mark)*dz+dz.square()
+                mr=I(self.disk_reference_grid)/rat(self.norm)
+                out=out+2*mark*(mu+mr)+2*(mu+mark)*dz+dz.square()
                 s=lower.sqrt()-mark
                 if np.any(s.l<=0):raise ArithmeticError('marked initial rank not separated')
                 lower=s.square()
@@ -242,13 +262,13 @@ def direct_check(model,field):
                     return np.array([v@v,v@w,w@w])
                 raw=gram(field.six(j,[x],[u],h))-gram(field.original.six(j,[x],[u]))
                 for l,a in enumerate(raw):
-                    z=vals[l][k+2,0,t]
+                    z=vals[l][k+model.half_order-1,0,t]
                     dis=max(float(z.l)-a,a-float(z.h),0.)
                     maximum=max(maximum,dis);overlap+=int(dis==0.);count+=1
     if maximum>1e-7:
         raise ArithmeticError(('actual pointwise independent field mismatch',maximum,count))
     return dict(comparisons=count,binary_observation_max_distance_to_directed_box=maximum,
-                numerical_observations_inside=overlap,measured_field=CHILD)
+                numerical_observations_inside=overlap,measured_physical=field.physical)
 
 
 def prove(factory,exterior,reference,candidate,rad,nt,angles,arc,levels,goal,fixture=False,self_rank=False):
@@ -261,6 +281,14 @@ def prove(factory,exterior,reference,candidate,rad,nt,angles,arc,levels,goal,fix
     obj.self_rank=self_rank
     if fixture:
         return direct_check(obj,field)
+    identities=dict(field=CHILD,archive=ARCH,fixed_metric=OWN,physical=field.physical,
+        canonical_parent=field.space.parent.physical)
+    return cover(obj,rad,levels,goal,identities)
+
+
+def cover(obj,rad,levels,goal,identities):
+    if rad<16 or levels<1 or Q(goal)<=0:raise ValueError('invalid radial cover or goal')
+    self_rank=getattr(obj,'self_rank',False)
     cuts=sorted({Q(k,rad) for k in range(rad+1)}|{S.d,Q(1,10),Q(21,100),Q(1,4),
                          Q(1,2),Q(706,1000),Q(3,4),Q(906,1000)})
     pending={j:list(zip(cuts,cuts[1:])) for j in range(8)}
@@ -293,10 +321,9 @@ def prove(factory,exterior,reference,candidate,rad,nt,angles,arc,levels,goal,fix
         if not pending:break
     return dict(all_charts=True,all_phases=True,satisfies_goal=not pending,
         whole_operator_upper=history[-1]['whole_operator_upper'],point_lower=history[-1]['actual_point_lower'],
-        initial_rank_lower=str(RANK),rank_comparison='direct-per-row' if self_rank else 'uniform-R453',pieces=8,time_cells=nt,angles=angles,
+        initial_rank_lower=None if self_rank else str(RANK),rank_comparison='direct-per-row' if self_rank else 'uniform-R453',pieces=8,time_cells=obj.nt,angles=obj.n,
         interpolation_remainder_old_units=D.rank.decimal(obj.time_remainder,True),angular_factor=str(obj.norm),
-        field=CHILD,archive=ARCH,fixed_metric=OWN,physical=field.physical,
-        canonical_parent=field.space.parent.physical,history=history,source=D.rank.file_sha(__file__))
+        **identities,history=history,source=D.rank.file_sha(__file__))
 
 
 if __name__=='__main__':
