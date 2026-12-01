@@ -9,6 +9,8 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -144,7 +146,15 @@ def main():
     p.add_argument('--observer-quadrature', type=int)
     p.add_argument('--save-potentials', type=Path)
     q = p.parse_args()
-    f = read_module(q.factory).load_family(*q.inputs)
+    # The complete factory imports its streamed-grid module, which reads
+    # --out during import even when this observer constructs no training grid.
+    original_argv = sys.argv
+    with tempfile.TemporaryDirectory(prefix='period-observer-') as tmp:
+        sys.argv = [*original_argv, '--out', tmp]
+        try:
+            f = read_module(q.factory).load_family(*q.inputs)
+        finally:
+            sys.argv = original_argv
     times = q.phases
     shifts = [q.shift_rate*h for h in times]
     run = Rule(q.radial,q.angles,q.degree,q.quadrature or q.degree+2)
