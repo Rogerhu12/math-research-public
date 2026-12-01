@@ -106,3 +106,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 
 已证明：双惰q使F=√7在q分裂，完整raw trace在特征零O[C]恰等于所有(q+1)²个isotropic q-neighbor之和，全Fourier指标/零角/非本原范数不删。真实双端像核标满足d(y)=d(a)−d(b)，两Hilbert球Satake(1,−1)分别零行列迹；HY rational scalar−1抵原outer−，故二阶精确−Σd(a)d(b)B(g_a,g_b)，无q+1除法并保原137/两32。给原指定全局读数，未证其非零。 [完整证明](results/R1082-the-complete-two-star-trace-at-a-ring-prime-inert-in-both-cm-fields.md)。
+
+已证明：更正原完整Katz比较的精确固定实质量：对primitive toric测试β_v=v/(v−χK(v))²，乘完整Pic两质量(v−χK(v))²后恰v。惰素5必须保6邻，故Uq实因子5/q（旧15/(2q)纠正）、Ur固定5；所有估值、中心矩和垂直范数式保持，Ur/augUq=q[q]²固定改正全约。新增HT原文Th5.1(5.6a)支持同母imprimitive测试，全文含零范数项处理。 [完整证明](results/R1082-the-second-angular-coefficient-of-a-single-quartic-katz-measure-on-the-original-split-ray.md)。
