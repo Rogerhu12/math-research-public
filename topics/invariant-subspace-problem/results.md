@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4296. 已证明：整个Xi单c半图的U−3/W−2/W+1分别为原单位；两个二次域真实weighted排除并保k²(k−3)厚度，直接用实际U/W恢复b及原P0误差。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-single-half-mass-three-node-coordinate-units-and-direct-two-node-parameters.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
+
 - **4295. 已证明：整个Xi面两个simple质量同时为半已普通排除；真实低源的不可约权二次与完整weighted mean给有理范数Bézout原1，仅付两偏离半质量共同cover。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-simultaneous-simple-half-masses-quadratic-weight-and-actual-weighted-mean-ordinary-exclusion.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
 
 - **4294. 已证明：整个𝒟0面上的simple半质量与自身三次偏导共同零面普通排除；整个c半原P/N对真C仿射，唯一五次C、十余系数和Θ20与全原P16/N11普通双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-square-zero-simple-half-mass-own-cubic-derivative-exclusion-and-global-affine-PN-return.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
