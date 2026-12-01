@@ -55,3 +55,7 @@ Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense
 ## R1293 — 已付范围和继续缺口
 
 在真实十波外凸图上一次受控平面插入，正确正平顶高度、整旧图回接、全有序normal chord给reach≥4/13；固定尺度donor原定理在该真实初面完成闭同g非刚族。四标固定、全reach>.30、含反射E(3)像差>0；全位移<2.2e−6，远未付δmat≥.2D。[完整证明](results/R1293-a-controlled-planar-insertion-and-a-nonrigid-closed-family-in-the-ten-wave-metric-envelope.md)。原其他未决问题继续有效。
+
+## R1294 — 已付范围和继续缺口
+
+完整正窗同G族使用真实f(l)及原q标签，球stadium/正解析卷积/精确周长给初>2.55到终<2.015的真实标对；全Gauss角凸投影壳及高度单调证明整个±.317 signed管单射。两个实际正K肩在所有相位有共同正宽并保±.316全管；只是带边annulus，2.089仅外四标必要阈值，完整曲肩/横返/目标四标与宏闭族尚未付。[完整证明](results/R1294-a-finite-positive-window-contraction-with-global-signed-normal-injectivity.md)。原其他未决问题继续有效。

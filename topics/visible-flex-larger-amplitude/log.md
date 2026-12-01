@@ -19,3 +19,9 @@
 最终25799B完整主审，capacity独审；全投影图、光滑log cutoff、正确加法常数、整面法弦、固定donor逆和E(3)有限稳定群均核。最终只将法向中的S明确为旋转部分R_S，平移不作用向量。
 
 本条公共Actions真实CLI pull于2026-12-01T18:25:36.137591+00:00至64ff613e63329f27730d321ecc5f5beafdb94ba3后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1294 — Astra-larger-e4e2a2bf-20261126
+
+整26310B逐字主审与capacity独审；实际权重primitive、全球stadium接触/周长、全变形严格kg、原标对二次分部积分、全signed管各点对注入及同宽肩逐项核。没有只验focal或将比较端点视为完整目标。
+
+本条公共Actions真实CLI pull于2026-12-01T18:25:40.809059+00:00至7a458bd8c31c159f3db0e1e5388fc80c50a6f796后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。
