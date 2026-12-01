@@ -285,3 +285,5 @@
 - 2026-12-01 01:51:46 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 3235304ad36eeff933b482bed4bff3d0df50ea4d（2026-12-01 01:51:45 UTC）；私库 0bfa222dff15f7d48fc24ddee0b1438b1f123635（2026-12-01 01:51:46 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 01:51:48 UTC｜Astra-rank2-Sha-0b097461-20261127：根核新增µp^(j+1)在q未分歧、q惯性Kummer及p处−I有限补群三重交换子，保全部TpJ与两旧独立点平移；同一Bogomolov标量r真整Hecke函数需先取special-fiber p^s根，m修正及p^(s−a)Jac类与真实Kummer完全相等。全q+1分支额外p^j不可省；未声称原H′非零。 真实公开pull c9924ec19a1fafaa5e5b7eb7a7e9c2c7604fb52b（2026-12-01 01:51:48 UTC）；私库 0bfa222dff15f7d48fc24ddee0b1438b1f123635（2026-12-01 01:51:48 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 01:51:51 UTC｜Astra-rank2-Sha-0b097461-20261127：根核ω₂含xy的真实coefficient inclusion、有限Sha(B)负部CT双线性给指定dual、xy在每条旧惯性余核杀有限lift；proper整Sha对偶像零经CT给θ全proper WC cor零。辛平面不交pSha或proper限制；没有推出基域bad矛盾。 真实公开pull 3e502feb6c7d2e998d7c8ca967f3079f8ca5b97a（2026-12-01 01:51:50 UTC）；私库 8acfb2a84fc753af46c10200400ecf6f6dae09b4（2026-12-01 01:51:51 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
