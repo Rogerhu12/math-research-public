@@ -117,3 +117,7 @@ Run160 unit2三原小件独立reader已准备：原science46631625352与保留�
 ## R1285：closed inner-loop obstruction and revised four-mark thick torus
 
 真实闭材料圈的长度/曲率/投影宽给ℓ≥2w+2(π−2)R，完整排旧ρ=.46四标厚目标（exact及两横行精确的1ppm）；旧/新额外长轴标分别有>.27/>.20全Gram硬障碍。改ρ=.40,b=.73,n1024与耦合a=1−cosα后，全闭参考及实际小η空间修正有reach≥.3175、Dall<3.121、δmat>.626、局部δE>.153；四值及任意固定N全纵低模/两整横行有真实全邻域tame逆。全时各对与内闭圈必要检查通过；不是共同g存在。N12000且η≥1−1e−8若真实可达才给全Gram<9.5e−7，宏延拓/全C²/floor仍欠；现有科学不改。 [完整证明](results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md)。
+
+## R1286：four material marks force a quantitative image gap
+
+固定初管C=(cosq,sinq,.005sinnq)，主(n,ρ)=(2,.40)，另独立(10,.40)及旧(2,.46)；任实际C²终嵌入满足整g0相对误差≤1e−6、reach≥.30、两对标点中点距≤1.75时，对所有E(3)单侧supdist>1e−4，故Hausdorff商≥1e−4。完整正reach投影/覆盖、meridian同伦与长度饱和、真实面积primitive和四值全部付；新末距1.46适用。十波真实初g另有∫K+>4π+.70。旧.46目标仍受R1285厚圈排除，定理不宣称候选存在；joint/free F0须另证同一真实g，不能自动继承。 [完整证明](results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md)。

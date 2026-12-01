@@ -141,3 +141,5 @@
 - [R1284 — A finite low-mode hole for all thick spatial two-row tori](R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md): 任意真实C²闭空间torus、两横Gram精确和reach≥.261时，Π1000 h在常数1附近的整个Cφ²半径.004邻域不可达；平行体/等周给M>8，Minkowski下界与全尾核界矛盾。两个真实端点的低模中点为1，真同周非圆截圈路径绕过禁区，reach>.29/δmat≥.60/δE>0均付；纵向共同g仍欠，非完成。
 
 - [R1285 — closed inner-loop obstruction and revised four-mark thick torus](R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md): 旧四标厚圈及额外长标硬障碍；修订.40/.73真厚闭宏比较与四值/全部固定N局部逆。全共同g与精化尚未完成。
+
+- [R1286 — four material marks force a quantitative image gap](R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md): 真实全度量/厚度条件下四材料点给全E(3)量化影像分离；覆盖、纤维度和全半annulus面积均已付；独立十波初g增加正K总量，候选存在仍欠。
