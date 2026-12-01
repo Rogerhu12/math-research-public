@@ -280,3 +280,9 @@
 - 原父按H8monic、rest常数/一次/二次三行；从真实全p0 H3/P5四点余式与六rest矩给E=T²G−(dx X−nx)gN，三四次恒零也核。13实际支持均由本全图新j/k3/点差/幅度/六矩付，未施旧共同RNC头或借小图方向Hankel子式。
 - QQ[w]八完整基×三真行24列全原四多项式cofactor，所有w闭合及实际余基S边，固定唯一S8全自由环回乘；即余维0仍须四父终端。每支持前缀与总乘积普通正清，成员再经八项几何和返回全J0，非成员只必要商不空。原其它28/物理尺度不删，所有旧成功/失败后尾不重播。
 - 新唯一分支isp-8542-strictsum2-whole-pzero-octic-three-rest-factor-s8-first-20261201，固定Python3.12.14/flint0.9.0，限额在数学import前，同进程900s/6GiB/外960、双流各64KiB、4099B stdin一次close；真main pull后两规比对，不收诊断或截断成功，不上传RAM系数。完成main登记后才触发一次，当前不报数学结果。
+
+2026-12-02 06:53 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4320整q=1−Z=0新输入六件根全文静读/零执行：engine df4fb0bb…/16856B/387/SHA48df2fb4…；entry2eeacddb…/4557B/85/SHA663fb221…；JSON5daaf232…/1564B/72/SHA2c4e2c41…；proof4422db15…/10234B/207/SHAf97ac909…；outerda73991e…/15515B/306/SHA5925b4ac…；workflow7182a450…/2370B/52/SHAc768bec2…。不是单N或双N条件图。
+- 4316原全图正付2+3o及真矩支持，完整D两节点P/N/mean给六系数合P2/weighted八父。Fbar二次/Hbar三次5×5 Sylvester全部Cramer列检查，真实r=caFbar+cbHbar为非零纯o、deg≤36；只从前三已付支持剪除r，保所有剩余重数，gcd给首一P二次及原结构回返。
+- 十行一次liftstd且原八标签始终保：全部转移列/十原行回零/所有S对、完整kbase与dim≤2d。固定目标S^(2d)，2d+1每条真实边只同一个outerPay正回八父，最后望远镜也是一次outerPay；d0常数/零商均分明。原o/π有序塔≤72/144只是界，非成员仅必要八源不足。
+- 唯一分支isp-8542-unit311-first-moment-zero-eight-ordinary-first-20261201，先main完整登记后只触发一次，且不以新pending替掉同组未运行输入。Noble Singular精确包、Python3.12.14、同PID900s/6GiB/外960、合流64KiB、1564B stdin写毕close；五阶段/两终端严格匹配，任何诊断拒收，系数仅/tmp/hash/stat。4310双N与4319严格全p0新输入分别保持各自未执行状态。

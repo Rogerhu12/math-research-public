@@ -1,0 +1,387 @@
+// R150 whole Xi first simple moment zero, fixed finite ordinary target.
+int checkCount=0;
+proc insist(int ok,string label)
+{
+  if(ok==0) { print("FAILED "+label); quit; }
+  checkCount++;
+}
+proc phase(string label) { print("PHASE "+label+" checks="+string(checkCount)); }
+proc saveEntry(string label,string value) { write(":a "+jCertificate,label+" "+value); }
+write(":w "+jCertificate,"R150-QZERO-FINITE-EIGHT-v1 "+jIdentity);
+ring Fr=(0,oo,pp),(xx),dp;
+short=0;
+number zz=1;
+number ff=-oo/4;
+number sq2=2*(1-oo);
+number sq3=4-6*oo;
+number sig=sq3/sq2;
+number qq=sig-2;
+number piv=pp;
+number nm=-sq2/piv;
+number ma=1-nm;
+number disc=sig^2-4*piv;
+number detm=-sq2^2/piv;
+number xmoment=2*ff-1-oo;
+number hh=qq*xmoment+2*(ff-1)*oo;
+number a0=2*sig-sig^2-2*oo;
+number t0=-2*xmoment/qq;
+number t1=2*(hh+sq2*oo)/qq;
+number tn=t0*piv+t1;
+number mn=tn+hh;
+number tv=tn/piv;
+number mv=mn/piv;
+number lm=-disc*tn/sq2^2;
+number linearMean=xmoment/sq2;
+number constantMean=-mn/sq2;
+number mTwo=(xmoment^2-piv*mv^2)/sq2;
+number dv=2*ff-ma-mv;
+number ss=2*(ff-mv-ma+tv);
+number massPair=4*detm/disc-2*nm+1;
+number gP=(piv+a0)*tn-piv*(6-2*oo*(ff+1))-2*oo*hh;
+number gW=piv*(1-4*ff+4*ff^2)+4*mn-2*piv*xmoment^2/sq2+2*mn^2/sq2-
+         disc*tn^2/sq2^2-2*sig*tn+2*sq2*oo;
+insist(qq==-2*oo/sq2,"actual P0 separation head");
+insist((qq*tv)==2*(hh/piv+ma*oo-2*(ff-1/2)),"actual Xi T recovery");
+insist(mv==hh/piv+tv,"actual N0");
+insist(lm==disc*tv/detm,"true simple pairing");
+insist(gP==piv*((piv+a0)*tv-(6-2*oo*(ff+1-hh/piv))),"true P2 parent");
+insist(t0==(2+3*oo)/qq,"paid quadratic head");
+poly wv=sig-xx;
+ideal quad=xx^2-sig*xx+piv;
+ideal nodeBasis=std(quad);
+proc nr(poly v) { return(reduce(v,nodeBasis)); }
+proc sameNode(poly a,poly b) { return(nr(a-b)==0); }
+poly mc=nr((nm*sig*xx+2*sq2)/disc);
+poly mb=nr(nm-mc);
+poly bb=nr(linearMean*xx+constantMean);
+poly cc=nr(linearMean*wv+constantMean);
+poly hb=nr(bb-ma*xx-mc*lm);
+poly hc=nr(cc-ma*wv-mb*lm);
+insist(sameNode(xx*wv,piv),"ordered quadratic");
+insist(sameNode(mb*xx+mc*wv,0) and sameNode(mb*xx^2+mc*wv^2,sq2),"two true mass moments");
+insist(sameNode(mb*xx^3+mc*wv^3,sq3),"actual third mass moment");
+insist(sameNode(mb*mc*disc,detm) and sameNode(mb*mc*lm,tv),"true BC and mass");
+insist(sameNode((2*mb-1)*(2*mc-1),massPair),"two actual half inverses");
+insist(sameNode(mb*bb+mc*cc,mv) and sameNode(mb*xx*bb+mc*wv*cc,xmoment),"true two mean moments");
+insist(sameNode(mb*bb^2+mc*cc^2,mTwo),"true two mean squares");
+matrix evenD[5][5]=zz,0,0,mb*xx,mc*wv,
+                    0,-2*zz,0,0,0,
+                    ma*zz+ss,0,zz,mb*hb,mc*hc,
+                    ma*xx+hb,0,xx,0,mc*lm,
+                    ma*wv+hc,0,wv,mb*lm,0;
+matrix oneCol[5][1]=1,0,0,1,1;
+matrix dCol=evenD*oneCol;
+matrix expectedD[5][1]=1,0,dv,bb,cc;
+matrix nodeB[5][1]=xx,0,hb,0,lm;
+matrix nodeC[5][1]=wv,0,hc,lm,0;
+int ii;
+for(ii=1;ii<=5;ii++)
+{
+  dCol[ii,1]=nr(dCol[ii,1]);
+  insist(dCol[ii,1]==expectedD[ii,1],"all five actual D one coordinates");
+}
+proc tauNN(matrix col)
+{
+  return(nr(ma*col[1,1]+col[3,1]+mb*col[4,1]+mc*col[5,1]));
+}
+proc mulEven(matrix leftCol,matrix rightCol)
+{
+  insist(sameNode(leftCol[2,1],0) and sameNode(rightCol[2,1],0),"full even operands");
+  matrix resultCol[5][1]=nr(leftCol[1,1]*rightCol[1,1]),0,
+    nr(leftCol[1,1]*rightCol[3,1]+leftCol[3,1]*rightCol[1,1]),
+    nr(leftCol[4,1]*rightCol[4,1]),nr(leftCol[5,1]*rightCol[5,1]);
+  return(resultCol);
+}
+proc pNode(matrix col)
+{
+  matrix sq=mulEven(col,col);
+  poly tr=tauNN(col);
+  return(nr(tauNN(mulEven(sq,col))/2-3*tr*tauNN(sq)/2+tr^3));
+}
+proc nNode(matrix col)
+{
+  matrix sq=mulEven(col,col);
+  matrix od=dCol-ff*oneCol;
+  matrix dc=evenD*col;
+  poly tr=tauNN(col);
+  return(nr(tauNN(mulEven(od,sq))/2-tr*tauNN(mulEven(dCol,col))+
+           ff*tr^2+tauNN(mulEven(col,dc))/4));
+}
+proc eNode(matrix col,int iNode)
+{
+  matrix dd=evenD*dCol;
+  return(nr(tauNN(mulEven(col,col))-2*dd[iNode,1]-2*dCol[iNode,1]^2+4*ff*dCol[iNode,1]));
+}
+insist(sameNode(tauNN(dCol),2*ff),"F from actual D");
+matrix squaredD=evenD*evenD;
+poly traceS=nr(squaredD[1,1]+squaredD[2,2]+squaredD[3,3]+squaredD[4,4]+squaredD[5,5]);
+poly wx=nr((traceS-4*tauNN(mulEven(dCol,dCol))+8*ff^2)/2);
+insist(piv*wx==gW,"actual full weighted mean equals cleared cubic");
+matrix nodePairs[2][3]=pNode(nodeB),nNode(nodeB),eNode(nodeB,4),
+                       pNode(nodeC),nNode(nodeC),eNode(nodeC,5);
+proc checkClosed(poly xv,poly ov,poly cv,poly bm,poly cm,poly hv,int ix)
+{
+  poly sB=nr(ma*xv^2+2*xv*hv+cv*lm^2);
+  poly cB=nr(ma*xv^3+3*xv^2*hv+cv*lm^3);
+  poly kv=nr(2*xv*bm+ss*xv^2+2*cv*lm*(ov*bm+xv*cm-ma*piv-xv));
+  poly pv=nr(bm^3-3*bm*sB/2+cB/2);
+  poly nv=nr(((1-ff)*sB+dv*xv^2+cv*(cm-1)*lm^2)/2+
+     (ff-1)*bm^2-dv*xv*bm-cv*lm*(cm-1)*bm+kv/4);
+  poly ev=nr(-2*bm^2+(2*(xv-1)+4*ff)*bm+2*xv*mv-4*xv*ff+
+      ma*xv*(2-xv)+cv*lm*(lm-2*xv+2-2*cm));
+  insist(pv==nodePairs[ix,1],"4266 actual P"); insist(nv==nodePairs[ix,2],"4266 actual N");
+  insist(ev==nodePairs[ix,3],"4266 actual node mean");
+}
+checkClosed(xx,wv,mc,bb,cc,hb,1); checkClosed(wv,xx,mb,cc,bb,hc,2);
+matrix rawRows[1][8]; rawRows[1,1]=gP; rawRows[1,8]=gW;
+poly linearPart; poly constantPart;
+for(ii=1;ii<=3;ii++)
+{
+  linearPart=nr((nodePairs[1,ii]-nodePairs[2,ii])*(xx-wv)/disc);
+  constantPart=nr(nodePairs[1,ii]-xx*linearPart);
+  insist((deg(linearPart)<=0) and (deg(constantPart)<=0),"both ordered conjugates give rational coefficients");
+  insist(sameNode(constantPart+xx*linearPart,nodePairs[1,ii]) and
+         sameNode(constantPart+wv*linearPart,nodePairs[2,ii]),"complete two parent return");
+  rawRows[1,2*ii]=constantPart; rawRows[1,2*ii+1]=linearPart;
+}
+saveEntry("actual-D",string(evenD)); saveEntry("B-C-node-parents",string(nodePairs)); saveEntry("eight-rows",string(rawRows));
+phase("TRUE_EIGHT_OVER_FIRST_MOMENT_ZERO_QUADRATIC");
+matrix numFr[1][8]; matrix denFr[1][8];
+number rr;
+for(ii=1;ii<=8;ii++)
+{
+  if(rawRows[1,jOrder[ii]]==0) { rr=0; } else { rr=leadcoef(rawRows[1,jOrder[ii]]); }
+  numFr[1,ii]=numerator(rr); denFr[1,ii]=denominator(rr);
+  insist((denFr[1,ii]!=0) and (numFr[1,ii]==rawRows[1,jOrder[ii]]*denFr[1,ii]),"eight exact raw numerators");
+}
+matrix actualSupports[1][8]=oo,sq2,2+3*oo,piv,disc,detm,tv,massPair;
+matrix supNFr[1][8]; matrix supDFr[1][8];
+for(ii=1;ii<=8;ii++)
+{
+  rr=leadcoef(actualSupports[1,jSupport[ii]]);
+  insist(rr!=0,"nonzero original unit");
+  supNFr[1,ii]=numerator(rr); supDFr[1,ii]=denominator(rr);
+  insist(supNFr[1,ii]==rr*supDFr[1,ii],"exact original support values");
+}
+number fPhysical=gP*oo*sq2^2;
+number wPhysical=gW*oo^2*sq2^4;
+matrix fwNumFr[1][2]=numerator(fPhysical),numerator(wPhysical);
+matrix fwDenFr[1][2]=denominator(fPhysical),denominator(wPhysical);
+ring Pr=0,(pp,oo),dp;
+short=0;
+matrix originalNum=imap(Fr,numFr); matrix originalDen=imap(Fr,denFr);
+matrix supNum=imap(Fr,supNFr); matrix supDen=imap(Fr,supDFr);
+matrix fwNum=imap(Fr,fwNumFr); matrix fwDen=imap(Fr,fwDenFr);
+setring Fr;
+matrix backN=imap(Pr,originalNum); matrix backD=imap(Pr,originalDen);
+matrix backSN=imap(Pr,supNum); matrix backSD=imap(Pr,supDen);
+matrix backFN=imap(Pr,fwNum); matrix backFD=imap(Pr,fwDen);
+insist((backN==numFr) and (backD==denFr) and (backSN==supNFr) and (backSD==supDFr)
+       and (backFN==fwNumFr) and (backFD==fwDenFr),"every ordinary polynomial round trip");
+setring Pr;
+proc splitPaid(poly v,poly supporting)
+{
+  poly remaining=v;
+  poly removed=1;
+  poly complement=1;
+  poly shared;
+  poly left;
+  poly right;
+  int steps=0;
+  insist((v!=0) and (supporting!=0),"nonzero paid division inputs");
+  shared=gcd(remaining,supporting);
+  while(deg(shared)>0)
+  {
+    left=remaining/shared; right=supporting/shared;
+    insist((left*shared==remaining) and (right*shared==supporting),"positive exact common divisions");
+    remaining=left; removed=removed*shared; complement=complement*right;
+    steps++;
+    shared=gcd(remaining,supporting);
+  }
+  insist((v==remaining*removed) and (supporting^steps==removed*complement),"positive split reconstruction");
+  return(list(remaining,removed,complement,steps));
+}
+poly paid=1;
+list splitRow;
+poly pureSupport;
+for(ii=1;ii<=8;ii++)
+{
+  splitRow=splitPaid(supDen[1,ii],paid);
+  insist(deg(splitRow[1])==0,"each support denominator covered before its numerator");
+  saveEntry("support-"+string(ii),string(supNum[1,ii])+" // "+string(supDen[1,ii]));
+  saveEntry("prior-support-return-"+string(ii),string(splitRow));
+  paid=paid*supNum[1,ii];
+  if(ii==3) { pureSupport=paid; }
+}
+intvec degrees;
+for(ii=1;ii<=8;ii++)
+{
+  splitRow=splitPaid(originalDen[1,ii],paid);
+  insist(deg(splitRow[1])==0,"raw parent denominator fully paid");
+  degrees[ii]=deg(originalNum[1,ii]);
+  saveEntry("original-"+string(ii),string(originalNum[1,ii])+" // "+string(originalDen[1,ii]));
+  saveEntry("original-den-return-"+string(ii),string(splitRow));
+}
+insist((paid!=0) and (pureSupport!=0) and (subst(pureSupport,pp,0)==pureSupport),"actual scalar pure support");
+saveEntry("pure-support",string(pureSupport)); saveEntry("all-support",string(paid));
+print("NUMERATOR_DEGREES "+string(degrees)+" supportDegree="+string(deg(paid)));
+phase("ALL_EIGHT_ORDINARY_SUPPORT_RETURNS");
+insist((deg(fwDen[1,1])==0) and (deg(fwDen[1,2])==0),"proved physical positive clearings");
+poly fbar=fwNum[1,1]/leadcoef(fwDen[1,1]);
+poly wbar=fwNum[1,2]/leadcoef(fwDen[1,2]);
+poly fscale=fbar/originalNum[1,1]; poly wscale=wbar/originalNum[1,8];
+insist((fscale*originalNum[1,1]==fbar) and (wscale*originalNum[1,8]==wbar),"two labelled original parents");
+poly f0=subst(fbar,pp,0); poly f1=subst(diff(fbar,pp),pp,0);
+poly f2=subst(diff(diff(fbar,pp),pp),pp,0)/2;
+poly w0=subst(wbar,pp,0); poly w1=subst(diff(wbar,pp),pp,0);
+poly w2=subst(diff(diff(wbar,pp),pp),pp,0)/2;
+poly w3=subst(diff(diff(diff(wbar,pp),pp),pp),pp,0)/6;
+insist((f2!=0) and (fbar==f0+f1*pp+f2*pp^2) and (deg(f0)<=6) and (deg(f1)<=6) and (deg(f2)<=6),"quadratic exact coefficients");
+insist((wbar==w0+w1*pp+w2*pp^2+w3*pp^3) and (deg(w0)<=9) and (deg(w1)<=9) and (deg(w2)<=9) and (deg(w3)<=9),"cubic exact coefficients");
+matrix syl[5][5]=f0,0,0,w0,0,
+                 f1,f0,0,w1,w0,
+                 f2,f1,f0,w2,w1,
+                 0,f2,f1,w3,w2,
+                 0,0,f2,0,w3;
+poly resultPoly=det(syl);
+insist((resultPoly!=0) and (subst(resultPoly,pp,0)==resultPoly) and (deg(resultPoly)<=36),"actual nonzero eliminant and proved degree");
+matrix repl[5][5]; matrix cof[5][1]; int jj;
+for(ii=1;ii<=5;ii++)
+{
+  repl=syl;
+  for(jj=1;jj<=5;jj++) { repl[jj,ii]=0; }
+  repl[1,ii]=1;
+  cof[ii,1]=det(repl);
+}
+matrix rhs[5][1]=resultPoly,0,0,0,0;
+insist(syl*cof==rhs,"five full ordinary Cramer rows");
+poly ca=cof[1,1]+pp*cof[2,1]+pp^2*cof[3,1];
+poly cb=cof[4,1]+pp*cof[5,1];
+insist(resultPoly==ca*fbar+cb*wbar,"actual eliminant Bezout with physical parents");
+saveEntry("sylvester",string(syl)); saveEntry("cramer",string(cof)); saveEntry("resultPoly",string(resultPoly));
+list rsplit=splitPaid(resultPoly,pureSupport);
+number rlc=leadcoef(rsplit[1]);
+poly rbase=rsplit[1]/rlc;
+int rdegree=deg(rbase);
+int stripCount=rsplit[4];
+poly outerPay=pureSupport^stripCount;
+poly cr=rsplit[3]/rlc;
+insist((rdegree>=0) and (rdegree<=36) and (outerPay*rbase==cr*resultPoly) and
+       (deg(gcd(rbase,pureSupport))==0),"supported eliminant removal and previous physical parents");
+matrix liftRows[10][8];
+liftRows[1,1]=cr*ca*fscale; liftRows[1,8]=cr*cb*wscale;
+poly phi=0;
+if(rdegree>0)
+{
+  list ext=extgcd(f2,rbase);
+  insist((deg(ext[1])==0) and (ext[1]==ext[2]*f2+ext[3]*rbase),"actual quadratic head inverse on finite pure base");
+  poly iu=ext[2]/leadcoef(ext[1]);
+  poly rlo=iu*f0-(iu*f0/rbase)*rbase;
+  poly rhi=iu*f1-(iu*f1/rbase)*rbase;
+  phi=pp^2+rhi*pp+rlo;
+  poly phiR=(phi-iu*fbar)/rbase;
+  insist((deg(rlo)<rdegree) and (deg(rhi)<rdegree) and (phi==iu*fbar+phiR*rbase),"actual monic quadratic with coefficients in pure basis");
+  liftRows[2,1]=iu*outerPay*fscale+phiR*liftRows[1,1];
+  liftRows[2,8]=phiR*liftRows[1,8];
+  saveEntry("quadratic-head-extgcd",string(ext)); saveEntry("phi-return",string(iu)+" "+string(phiR));
+}
+else
+{
+  insist(rbase==1,"unit eliminant branch");
+}
+for(ii=1;ii<=8;ii++) { liftRows[ii+2,ii]=outerPay; }
+matrix allRows[1][10];
+allRows[1,1]=rbase; allRows[1,2]=phi;
+for(ii=1;ii<=8;ii++) { allRows[1,ii+2]=originalNum[1,ii]; }
+matrix allReturn=liftRows*transpose(originalNum);
+insist(allReturn==outerPay*transpose(allRows),"both finite defining rows and all eight original source edges");
+saveEntry("resultPoly-support-split",string(rsplit)); saveEntry("pure-base",string(rbase)); saveEntry("pi-base",string(phi));
+saveEntry("full-common-positive-payment",string(outerPay)); saveEntry("ten-by-eight-parents",string(liftRows));
+int bound=2*rdegree;
+print("FINITE_BASE resDegree="+string(deg(resultPoly))+" pureDegree="+string(rdegree)+" rankBound="+string(bound)+" purePayExponent="+string(stripCount));
+phase("ACTUAL_FINITE_PURE_BASE_AND_TWO_ORDINARY_LIFTS");
+int activeCount=0; intvec activeRows;
+ideal basisInput;
+for(ii=1;ii<=10;ii++)
+{
+  if(allRows[1,ii]!=0)
+  {
+    activeCount++; activeRows[activeCount]=ii; basisInput[activeCount]=allRows[1,ii];
+  }
+}
+matrix transition;
+ideal basisG=liftstd(basisInput,transition);
+insist((nrows(transition)==activeCount) and (ncols(transition)==ncols(basisG)),"actual finite and original lift dimensions");
+insist(matrix(basisInput)*transition==matrix(basisG),"tracked standard basis full polynomial identity");
+saveEntry("active-original-order",string(activeRows)); saveEntry("basis",string(basisG)); saveEntry("transition",string(transition));
+for(ii=1;ii<=activeCount;ii++) { insist(reduce(basisInput[ii],basisG)==0,"each finite or original input returns"); }
+poly leadI; poly leadJ; poly gcdLead; poly critEdge;
+for(ii=1;ii<=ncols(basisG);ii++)
+{
+  insist(basisG[ii]!=0,"nonzero basis row"); leadI=leadmonom(basisG[ii]);
+  for(jj=ii+1;jj<=ncols(basisG);jj++)
+  {
+    leadJ=leadmonom(basisG[jj]); gcdLead=gcd(leadI,leadJ);
+    critEdge=(leadJ/gcdLead)*basisG[ii]/leadcoef(basisG[ii])-(leadI/gcdLead)*basisG[jj]/leadcoef(basisG[jj]);
+    insist(reduce(critEdge,basisG)==0,"full original Buchberger critEdge");
+  }
+}
+int dimensionQQ;
+if(reduce(1,basisG)==0) { dimensionQQ=0; }
+else
+{
+  insist(dim(basisG)==0,"finite quotient mandated by pure monics");
+  dimensionQQ=vdim(basisG);
+  insist((dimensionQQ>0) and (dimensionQQ<=bound),"actual dimension bounded by full two-times-d ambient");
+  ideal mons=kbase(basisG);
+  insist(ncols(mons)==dimensionQQ,"complete finite ordinary monomial basis");
+  saveEntry("standard-monomials",string(mons));
+}
+print("STANDARD_BASIS rows="+string(ncols(basisG))+" ordinaryDimension="+string(dimensionQQ));
+phase("VERIFIED_FINITE_STANDARD_BASIS");
+proc targetEdge(poly incoming,int indexEdge)
+{
+  matrix rawCoefs[1][8];
+  poly outPoly=0;
+  if(incoming!=0)
+  {
+    list divs=division(ideal(incoming),basisG);
+    matrix ccBasis=divs[1]; ideal rrIdeal=divs[2]; matrix correction=divs[3];
+    insist((nrows(correction)==1) and (ncols(correction)==1) and (correction[1,1]==1),"global ordinary division");
+    outPoly=rrIdeal[1];
+    matrix prodBasis=matrix(basisG)*ccBasis;
+    insist((incoming==outPoly+prodBasis[1,1]) and (reduce(outPoly,basisG)==outPoly),"full fixed edge with canonical normal form");
+    matrix actCoef=transition*ccBasis;
+    int i1; int j1;
+    for(i1=1;i1<=activeCount;i1++)
+    {
+      for(j1=1;j1<=8;j1++)
+      { rawCoefs[1,j1]=rawCoefs[1,j1]+actCoef[i1,1]*liftRows[activeRows[i1],j1]; }
+    }
+  }
+  matrix originalSum=rawCoefs*transpose(originalNum);
+  insist(originalSum[1,1]==outerPay*(incoming-outPoly),"ordinary positive return to exactly eight original numerators");
+  saveEntry("edge-in-"+string(indexEdge),string(incoming)); saveEntry("edge-out-"+string(indexEdge),string(outPoly));
+  int jj2;
+  for(jj2=1;jj2<=8;jj2++)
+  {
+    saveEntry("edge-num-"+string(indexEdge)+"-"+string(jj2),string(rawCoefs[1,jj2]));
+    saveEntry("edge-full-parent-"+string(indexEdge)+"-"+string(jj2),string(rawCoefs[1,jj2]*originalDen[1,jj2]));
+  }
+  return(outPoly);
+}
+poly powerTail=targetEdge(1,0);
+for(ii=1;ii<=bound;ii++) { powerTail=targetEdge(paid*powerTail,ii); }
+saveEntry("support-target-exponent",string(bound)); saveEntry("pure-payment-exponent",string(stripCount));
+saveEntry("final-normal-form",string(powerTail));
+print("ALL_FINITE_EDGES count="+string(bound+1)+" supportExponent="+string(bound)+" pureExponent="+string(stripCount));
+phase("EVERY_FIXED_POWER_EDGE_RETURNED_TO_EIGHT_PARENTS");
+string outcome;
+if(powerTail==0) { outcome="MEMBER_FULL_EIGHT_ORDINARY_PARENT_DAG"; }
+else { outcome="NONMEMBER_FINITE_ORDINARY_NORMAL_FORM"; }
+saveEntry("outcome",outcome); saveEntry("checks",string(checkCount));
+print("CERTIFICATE_HASH_AND_BYTES");
+int hashStatus=system("sh","/usr/bin/sha256sum "+jCertificate+" && /usr/bin/wc -c "+jCertificate);
+if(hashStatus!=0) { print("FAILED certificate hash"); quit; }
+print("TERMINAL "+outcome+" checks="+string(checkCount));
+quit;

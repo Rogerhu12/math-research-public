@@ -1,0 +1,54 @@
+{
+  "number": 4320,
+  "message": "ISP register the entire unit311 zero-first-moment finite eight-parent ordinary FIRST input",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4319strict全p0新四父S8、4310双N八父、4320整q0八父有限输入均已登记待各唯一FIRST；不预报结果。新全p0 j/k3单位、a1=0及96/288保；q0纯72/144、单N曲线保。一般311 p0原33接口/50模块未完续，原28/尺度/∞不省；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4316原unit311",
+      "**4320原unit311整首矩q=1−Z=0新完整八父有限输入已登记，4310双真实N自项零八父也已登记；两者尚无FIRST返回，整J_X仍开。** [q0完整来源与固定输入](notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-input-proof-8542.md)保完整5×5D/odd−2Z，原两节点P/N/mean的六系数加P2/weighted共八父；整q0不施Nself零。真P2二次/weighted三次的5×5 Sylvester五列普通adj得纯o结式≤36，按已付o/s/(2+3o)剪除后度d；正付二次首项后两结构行全原八cofactor，十行一次liftstd保转移、全S-pair/各原行回零。唯一目标S^(2d)、固定2d+1实际边，各边共同outerPay一次回八原父，证书仅/tmp；首一环境长≤72/有序≤144不代结论。Noble固定Singular/900s/6GiB/外960、1564B stdin一次write/close、严格五阶段，先main登记再唯一触发。[4310双N定义](notes/2026-12-01-unit311-double-N-self-eight-ordinary-input-proof-8542.md)仍用新J_X+(nB,nC)及已付两半头推B=C=f、十真支持与QQ[z]八前缀extgcd，唯一S^deg(g)普通八父目标；纯84/168不代排空。4302两单半已闭及全Xi五恢复图保，4314单N纯权≤1，所有P16/N11/五mean/Gram/onceδ/尺度仍同点；旧成功/冻结尾不播，p0/m0另行。"
+    ]
+  ],
+  "logLines": [
+    "4320整q=1−Z=0新输入六件根全文静读/零执行：engine df4fb0bb…/16856B/387/SHA48df2fb4…；entry2eeacddb…/4557B/85/SHA663fb221…；JSON5daaf232…/1564B/72/SHA2c4e2c41…；proof4422db15…/10234B/207/SHAf97ac909…；outerda73991e…/15515B/306/SHA5925b4ac…；workflow7182a450…/2370B/52/SHAc768bec2…。不是单N或双N条件图。",
+    "4316原全图正付2+3o及真矩支持，完整D两节点P/N/mean给六系数合P2/weighted八父。Fbar二次/Hbar三次5×5 Sylvester全部Cramer列检查，真实r=caFbar+cbHbar为非零纯o、deg≤36；只从前三已付支持剪除r，保所有剩余重数，gcd给首一P二次及原结构回返。",
+    "十行一次liftstd且原八标签始终保：全部转移列/十原行回零/所有S对、完整kbase与dim≤2d。固定目标S^(2d)，2d+1每条真实边只同一个outerPay正回八父，最后望远镜也是一次outerPay；d0常数/零商均分明。原o/π有序塔≤72/144只是界，非成员仅必要八源不足。",
+    "唯一分支isp-8542-unit311-first-moment-zero-eight-ordinary-first-20261201，先main完整登记后只触发一次，且不以新pending替掉同组未运行输入。Noble Singular精确包、Python3.12.14、同PID900s/6GiB/外960、合流64KiB、1564B stdin写毕close；五阶段/两终端严格匹配，任何诊断拒收，系数仅/tmp/hash/stat。4310双N与4319严格全p0新输入分别保持各自未执行状态。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-8542.sing",
+      "blob": "df4fb0bbe475660b3e2f74b1ffc09383cc683182",
+      "sha256": "48df2fb4ffb2ae7e51e7614ef35cb7c92c3ce8b02ede03b79c76b0bbfba6a2b5"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-entry-8542.py",
+      "blob": "2eeacddb85821df7bbb893c6e0924d57ff1f54ef",
+      "sha256": "663fb22109341bef7b0f4f29bb169e0603fa2f666adfa1395eeb04122cce166d"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-input-8542.json",
+      "blob": "5daaf2325f00e763a36c7a05c4eb95dc45017321",
+      "sha256": "2c4e2c411af6321c24640e97b431320e8b591fee7f7ea050dee1cabf9f35fd9c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-input-proof-8542.md",
+      "blob": "4422db15f881928876ba8d90e248f2e7ccf9d274",
+      "sha256": "f97ac909bce21bc35b7d83668fd3c8ccb0a41bd076d3d5c7d02e61d26485187b"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-outer-8542.py",
+      "blob": "da73991e70b08af6e02f3cee719bcdde8ac67f1e",
+      "sha256": "5925b4ac847c987672b476536e4f83188088edb2ddd5b99cfb92c73849076a80"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-workflow-8542.yml",
+      "blob": "7182a4509d919b13e981287fc5ab1fa0ca2329d3",
+      "sha256": "c768bec2fb52fa8d6a9295c9debed789b746c3a8b38c9ddc74e45af81144fa8c"
+    }
+  ]
+}

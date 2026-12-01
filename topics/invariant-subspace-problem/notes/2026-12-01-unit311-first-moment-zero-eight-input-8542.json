@@ -1,0 +1,72 @@
+{
+  "schema": "R150-qzero-finite-eight-v1",
+  "chart": "I+(Dcal,Xi,1-Z)",
+  "variables": [
+    "o=omega",
+    "P=pi",
+    "U^2-sigma*U+pi=0"
+  ],
+  "rows": [
+    "pi_P2",
+    "P_constant",
+    "P_linear",
+    "N_constant",
+    "N_linear",
+    "E_constant",
+    "E_linear",
+    "pi_weighted"
+  ],
+  "ordered_row_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "support": [
+    "omega",
+    "2(1-omega)",
+    "2+3omega",
+    "pi",
+    "disc",
+    "detm",
+    "T",
+    "mass_pair"
+  ],
+  "ordered_support_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "target": "S_to_twice_stripped_pure_resultant_degree",
+  "platform": {
+    "ubuntu": "24.04",
+    "architecture": "amd64",
+    "package": "singular",
+    "version": "1:4.3.2-p10+ds-1.1build1"
+  },
+  "budget": {
+    "seconds": 900,
+    "address_space_bytes": 6442450944,
+    "outer_seconds": 960
+  },
+  "engine_blob": "df4fb0bbe475660b3e2f74b1ffc09383cc683182",
+  "engine_sha256": "48df2fb4ffb2ae7e51e7614ef35cb7c92c3ce8b02ede03b79c76b0bbfba6a2b5",
+  "entry_blob": "2eeacddb85821df7bbb893c6e0924d57ff1f54ef",
+  "entry_sha256": "663fb22109341bef7b0f4f29bb169e0603fa2f666adfa1395eeb04122cce166d",
+  "parents": {
+    "even_profile": "50eea3e6063ea276eaeda99f5ddf0fa5c8ca678f",
+    "full_gram": "09459053b7a9176420d1ded73afd159bcf72b6c9",
+    "two_half_units": "3befb7e4ebbba156ca22147c1138b3a63b82a515",
+    "whole_qzero_finite_core": "b6428ab4553c873e74a81ea2c606b35f8b3fcc7a"
+  },
+  "certificate": "/tmp/R150-first-moment-zero-eight-full-finite-certificate.txt"
+}
