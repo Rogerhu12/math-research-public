@@ -67,3 +67,9 @@ root全文复核修正后的R1232并核DLMF原实数Airy式。一次选择真实
 仅18件已结束行政元数据的542个身份路径共享完整前后缀；root独立整逆全部前件，未选token与旧绑定逐字不变。新增省19011B扣完整2101B逆读器净16910B，不重计旧收益；完整前件、spec a5cb944b保控制树，科学内容原位。
 
 本条公共Actions真实CLI pull于2026-12-01T01:03:31.872675+00:00至d31a91f2d855782b3f9a09c34e611fad91caee79后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1234 — Astra-larger-e4e2a2bf-20261126
+
+完整证明真实oscillator帽/半圆柱的小幅静态闭焊，strict gate异图估计、canonical逆、独立Hamilton残差与C²全发展均付。δE=0、宏幅与归一管仍未付。163工作流46547370299已failed且论文未入main，失败具体原因未由原日志确认；本条按实际容量重交同一完整稿。Run156真实183步/固定g与不足已入当前H/open，原预算继续。
+
+本条公共Actions真实CLI pull于2026-12-01T01:03:40.561357+00:00至3c6e1c1ce732b0185ef5ccc87a1dfacb65ba71ba后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -35,3 +35,5 @@
 - [R1231](R1231-a-reciprocal-paraboloid-cap-through-the-complete-turn-and-the-nonlinear-flat-waist-weld.md) — 真盘经完整turn、全空间函数焊与同g全二阶修正；有限闭族未付。
 
 - [R1232](R1232-a-single-physical-cap-with-a-uniform-even-mode-weld-inverse-and-one-remaining-amplitude-equation.md) — 同一真帽全偶频参考逆与正确2k/m银行；固定L仍余一个真实幅度方程。
+
+- [R1234：已证完整小幅静态闭焊；非宏幅/δE完成](R1234-a-whole-small-static-cap-to-cap-weld-from-a-physical-oscillator-a-flat-half-cylinder-and-a-nonlinear-midpoint-boundary.md)。
