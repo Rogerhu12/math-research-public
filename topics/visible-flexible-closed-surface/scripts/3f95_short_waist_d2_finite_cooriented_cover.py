@@ -15,7 +15,8 @@ def read_graph(o):
     manifest=o.patch/'graph.json'
     tag=G.digest(manifest);m=json.loads(manifest.read_text())
     if (tag!=o.expected_entity or m['schema']!='R395-physical-cooriented-graph-v1'
-        or m['parent'] not in (parent,'736d84bf8cd9d4679b2e3e9ed3578bb2f7092cc30c7fd5e282f2e4b5de34009f')
+        or m['parent'] not in (parent,'736d84bf8cd9d4679b2e3e9ed3578bb2f7092cc30c7fd5e282f2e4b5de34009f',
+                               '2aec58b4b9396700e2b197b8b6dcb8cee49ee435533c1430e243745feeb626cf')
         or m['underlying_table']!=o.expected or m['retained']!=o.expected_band
         or m['configuration']!=['3/125','27/50','11/20','299/250','21/20']
         or m['phase_over_pi']!=['0','1/2'] or m['position_increment']!=G.digest(o.patch/'delta.f64le')
