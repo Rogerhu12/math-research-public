@@ -111,3 +111,5 @@
 已证明：同一三标签中每个V′⊃C的完整Frobenius零群核限制像为R_c(u,0,Y²)⊕R_c(Y^(p−2),0,0)，有限系数维数p，WC恰共享b_a及其正导数；原一阶矩T_C整杀完整像。 [完整证明](results/R1084-complete-transverse-corestriction-on-the-exceptional-plane.md)。
 
 已证明：原例外平面Γ上p I_Γ Sha(E/V)[p∞]=0，包含可除部。非中性循环域的真dual-transfer杀增广；中性域真实负norm的导数是已cap共享正线，所有循环norm经Burnside恒等式相加。 [完整证明](results/R1084-exceptional-plane-p-multiples-are-galois-invariant.md)。
+
+已证明：例外平面的真负通常Sha中有z∈Sha(E/V)^−[p]且cor z=b_a；z与res b_b形成阶p²、指数p的非退化辛直和因子，res b_b在全通常群也不可被p除。 [完整证明](results/R1084-an-order-p-negative-norm-and-symplectic-summand-on-the-exceptional-plane.md)。

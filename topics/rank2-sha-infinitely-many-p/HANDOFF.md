@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:30:40 UTC，main a0cb68f0b81a17c56198c52243abd049fb79b3cc。
-私库：2026-12-01 00:30:44 UTC，main 9de6b7ebe33030c57db8d69e708323f7f615936a。
+公开：2026-12-01 00:30:54 UTC，main 8a578feb40849687b6a9186c6af673465de01178。
+私库：2026-12-01 00:30:59 UTC，main 2ff668145031da6cf29efc22dd2077f0a7f39df6。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -55,3 +55,5 @@ E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固�
 - 已证[所有过中性域平面的完整核限制](results/R1084-complete-transverse-corestriction-on-the-exceptional-plane.md)：实际Shapiro专门化U→u(Y)∈Y³给两段p−2与2；第一段为真点Y²P，第二段恰共享b_a、res X_a。适用p+1个平面，无需其Heegner轨道先为点；T_C整杀有限系数像。
 
 - 已证[例外平面全Sha的p倍不变性](results/R1084-exceptional-plane-p-multiples-are-galois-invariant.md)：p I_Γ Sha[p∞]=0，保全部可除类；中性负norm借真CT正交精确落共享正线后限制为0，非中性由真faithful对偶，Σ_H N_H=p+N_Γ。
+
+- 已证[真实阶p负norm与辛直和因子](results/R1084-an-order-p-negative-norm-and-symplectic-summand-on-the-exceptional-plane.md)：若res Y∈pB则pI_Γ=0迫〈Y,b_a〉=0；有限完美CT在B/pB上延拓函数给z[p]、cor z=b_a，〈z,res b_b〉≠0。尚未指定其旧mark有限Kummer值。
