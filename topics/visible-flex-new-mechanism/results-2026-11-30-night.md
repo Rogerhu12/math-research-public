@@ -244,3 +244,5 @@
 - [隐式材料球的应变、曲率与有序法球](results/R938-whole-material-strain-curvature-and-ordered-normal-balls-on-an-implicit-sphere.md)：允许ambient导数奇异的切面PSD测试、跨图近弦的准确消项及真正level残差。
 
 - [任意初球面在指定三次相容宽处的真实面积排除](results/R935-actual-initial-area-exclusion-at-the-cubic-compatible-twofold-width.md)：64有理格严格反向，初相三分量容差安全转ηop=2e−6，其他机制继续开放。
+
+- [Prove the whole-section metric cost of pure axial chord bends](results/R940C-closed-sections-and-the-metric-cost-of-an-axial-chord-contraction.md)：完整已证明范围见正文，仍继续整闭族求形。
