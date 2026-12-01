@@ -199,7 +199,8 @@ class Run(P.Run):
             subsequent_jacobian_is_Jh_only=True,whole_continuous_proof=False))
         fixed=['--parent',previous,'--reference',previous,
                '--family-factory',frozen_source,
-               '--family-inputs',factory,previous,reference,parent,parent,reference,*physical]
+               '--family-inputs',factory,previous,reference,parent,parent,reference,*physical,
+               '--component-coorientation']
         fixture=fields/'frozen-fixture'
         self.execute('actual-frozen-complete-R447-fixture',command(solve,*fixed,
             '--physical-fixture','--out',fixture))
@@ -209,7 +210,8 @@ class Run(P.Run):
         self.clean_cache(fixture)
         restoration=(zero['K']>=2.7118 or zero['diameter_sample']>=3.6875
             or zero['support']<=.373 or zero['offset']>=1.8 or zero['rho_min']<=.40
-            or zero.get('normal_pose_max_debt',0.)>1e-8)
+            or zero.get('normal_pose_max_debt',0.)>1e-8
+            or zero.get('coorientation_max_debt',0.)>1e-8)
         if restoration:
             fixed.append('--feasibility-restoration')
         self.publish('Actual frozen input geometry selects subsequent fixed solver',dict(
