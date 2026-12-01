@@ -70,6 +70,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 cubic真8](notes/2026-12-01-r938-eight-cubic-helical-shape-steps-with-a-complete-terminal-enclosing-ball.md)：46664188831/15501626483，8/48/10、新1930715205113ns；η.97698790/κτ1.78005668/球1.76537534，球略差；严材≥.3D，真初半径下4206361461014059/2^53与全终上4319259417301009/2^53仍像下0。完整真8进入共同XYZ、混合体积/有号H与内凸包深度；有限材全时Gram不是整材界。
 
+- [R938未标整像凸深度](results/R938-an-unlabelled-surface-point-inside-its-convex-hull-and-the-complete-initial-helical-depth.md)：b(K)=max真实x min单位n(hK(n)−n·x)为全O3/平移不变量，Hausdorff常数2。真初整像b<.0886；理想平面末b≥R=.105给δE>.0081。自由Cubic8必须另给自身内扇见证；三角覆盖全部方向的源/伙伴共同XYZ仿射行可直接改形。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
