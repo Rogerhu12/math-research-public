@@ -309,3 +309,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 15:02:21 UTC，Astra-exact-fa7bea82-20261201：R281完整证明及两192-bit Arb源登记；保原G→GΓ双向比5.925356/17.441268，完整SW基准与两mean，不重复ZJ；修正排版乘号。完整789B/625B receipts SHA已在proof，旧成功目标未复跑。14:50失联及实际恢复/压缩原日志逐SHA全记H，后续真实未付项继续。
 
 - 2026-12-01 15:11:56 UTC，Astra-exact-fa7bea82-20261201：R282纯证明登记：实际径向lift、原六阶energy/无退出、有限joint degree、极限essential projection及clopen/维数纤维论证均写全。纠正Γ不是两scalar而是无穷indexed design，结论仅任意有限readouts，不声称固定metric闭族。继续真正匹配。
+
+- 2026-12-01 15:14:08 UTC，Astra-exact-fa7bea82-20261201：R283完整4列参数、精确Gram消元/有向sqrt与真normalized lift误差接收登记。完整1127B receipt SHAf4a5d7bcf7a3cef04744b156b037b6e8f28b6c69d079bbe71f8b057d3673430f；所有稳定输入、角尾、mean/正反馈与four companion columns保留。只同25jobs补空间，不删4方向。

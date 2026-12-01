@@ -478,3 +478,5 @@
 - [R281. 真实角密度与完整97根规范下的改Cayley接收](results/R281-changed-Cayley-reception-in-the-true-angular-densities-and-full-root-gauge.md)：完整坐标+free腰端≤.303330096+1.109601 LΓ，97低跨界、两mean和finite row operation全保；其余真实物理源与CG未付。
 
 - [R282. 真正无强迫正体的指定偶根与有限读出连通纤维](results/R282-prescribed-even-root-data-and-connected-fibers-of-finite-positive-readouts.md)：小H8偶根任意指定，admitted graph紧/上半连续；m根参数对d<m有限连续读出有跨对面连通纤维。全Γ是无限indexed向量，未冻结全metric或给连续弧。
+
+- [R283. 四个保留物理方向与完整真实低lift补空间](results/R283-four-retained-physical-directions-and-the-complete-low-lift-complement.md)：同25jobs真signed L在四dyadic方向补空间raw<.299732/mean<.229452；四DQ及实际Q⁺L行13355.226/7579.847/5343.283/4970.163全部保留，非整算子已小。
