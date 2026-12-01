@@ -78,6 +78,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H106邻近全四阶](results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md)：HF独立性保3/13并去k≤58其余共振，三个严格resultant根随小解析偶变持续；k0显式原函数、k1全刚体尾、k≥2一复Fredholm缺陷等于真cofactor，得到三个各自g的全W3/W4、O(t⁵)及短载独像差。未证明原octic全部odd逆、五阶兼容、收敛、宏幅或厚界；继续这些原义务。
 
+- [B1新两端实返](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md)：46739532659/15541932464，新3237758771524ns，2构造/0接受。宽真体在自身全D上严材>1.42、独立整像>1.07，η2014.10；bestη2583.42。D_U/10半径的κ/球值不能单独排除真reach；metric已不合。完整真两体及原变pole真1分列，后继同原g续进。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

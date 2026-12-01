@@ -539,3 +539,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 <!-- reviewed-publication-key: r935-three-complete-fourth-order-mixed-jets-near-the-actual-double-meridian -->
 
 新完整证明直接写results，无新科学数值或重跑。root全文独立核HF指数尾的独立性及有限参数IFT、12even逆/七quartic系数连续性、原三个有向resultantface/B/s严格裕量的持续。极点图解析strain的cofactor Hessian方程以CK给局部particular，cutoff后圆柱每k的二阶range完整；k0两原函数与k1 b''=0的平移/转动尾均无额外积分障碍，k≥2至多一复缺陷由非零闭cofactor完全刻画。奇三阶到43、偶四阶到58，故有限额外共振去除足够；所有selected3/13投影使用同一实际W2与各自q/g。原三模正ground的中心三阶体矩导保证短载独像差，包括反射商。仅formal四阶与O(t^5)，未偷称原octic无额外odd，未借H109极井reach，也未称有限等距族已成。
+
+
+## 2026-12-01 — B1两实际自由端与严整像大幅分支的真实返回
+
+<!-- reviewed-publication-key: r940b1-two-actual-absolute-endpoints-and-a-large-certified-unlabelled-image -->
+
+root已独读全文bb432646、原job142972540976在21:30:37.974的最终JSON及官方artifact/run元数据：run46739532659、head16171ffadca0e9338c5f8c77f5b013a593bcdda4，官15541932464/387437B/SHA25602b4cce381c0afd834e2130f9468369df3d810930bf62f995ee41756ecbe89b4，新3237758771524ns。两独立绝对端构造而相对父接受0；best b0_material_control_samples η2583.4184228、κD_U/10=952.0727947、球/D_U²=.0099999433、材下.0221568、像下0。独宽b1_direct_fit_both_endpoint_shapes_1.0 η2014.1016138、κD_U/10=8673214.6536、球/D_U²=.0099999973、严材1.4223387126、独像1.0727759235。严格两幅是当前真初端全直径证书，非样本D或换标签；曲率/球用了保守D_U半径仅当前充分门未过，不能单独排真实reach。原变量极真1及2422250914522ns/其独宽完整另保，未拼接不同父结论。

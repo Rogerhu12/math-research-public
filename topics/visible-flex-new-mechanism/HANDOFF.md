@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 21:44:48 UTC / 33d3fdae572b945905494f0b49f672b3bcd21b76**。
-私库最近实际终端 pull 为 **2026-12-01 21:44:47 UTC / e4e0816af11a9aaaf2d7782bc92dea3c6274fa2c**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 21:44:54 UTC / be59e18a3fa31b0871cb26766458ce26e2a52913**。
+私库最近实际终端 pull 为 **2026-12-01 21:44:53 UTC / 8a403acfaad2d5f85b8a4e42ca7693ef4047044e**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -40,7 +40,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [B1原两支](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 原完整q/费保。新增[全时有理证书](results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md)：固定真F0，近对差商/远对全法球、正分母及精确保初加密；严格裕量嵌入可有限认证，不宣称等距族存在或优化收敛。
 
 
-[B1变pole真1](notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md) 46727691711/15536210622，新2422250914522ns、真1，η.044826/κτ1.338345/球+5.0873e−6/材.025676×sampleD；独宽材.44310却η545.58/κ1.97e6。原physical0两读κτ1.277772，须放真F0；全q/费保原谱系，下一正有理整两端保原g。
+[B1真两端/独像大幅](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md) 46739532659/15541932464，新3237758771524ns、2构造/0接受。广体严材>1.42D且独像>1.07D，但η2014.10；bestη2583.42/严材.02216。D上半径的厚测试不排真reach；原变pole真1/2422250914522ns和完整父保。继续原g真体。
 
 
 [B0局部体变真0](notes/2026-12-01-astra-r940b0-local-volume-rotations-and-the-retained-initial-curvature-peak.md) 46727719789/15535197208，新2632548224048ns、0形0材；保η.050616/κτ1.327254/材.008490×sampleD。独宽材.64128却η3408.89/κ2328.67。原time0网0/2皆κτ1.273565，继续原g下自由两端；旧完整q/费各自保留。
