@@ -118,6 +118,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B可积分材极](results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md)：相异正材level的简单coframe极满足dρ∧U=dU=0；全球profile给单值log真位置/两迹。多极可插任有限time jets并联合C²密逼，不给数值收敛。固定已知null线后simple余式对全部profile实仿射，真g误差全时界4Σ|a|‖dρ‖‖E·Treg‖/ρ；全材覆盖/厚/两幅另付。
 
+- [H94正内伸长](results/R935-a-positive-inner-stretch-for-two-returned-projective-centerlines.md)：真H90的9/4完整父另加正因子，内主伸长≥γ/4、同一中心Bernstein原函数/真六迹；局部正Jac不代全厚。全部旧31/11011曲率峰、Gram标签和双序伙伴在原真时刻重读；13姿态及全XYZ继续，尚无新实返。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

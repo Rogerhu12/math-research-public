@@ -457,3 +457,12 @@ finite_angle_ultra作者核后由独立fixed_metric_cont逐五件交叉读，根
 精确Gram全部常/double/simple残量与曲率20m矩阵度逐项核；异材弦含log不拿多项式κ代全reach。多同向2k实profile的时间空间正好p₂ₖ/q、p(0)=0，Hermite根数维数论给指定真jet；Gaussian紧扩展/全纯Taylor+空间ridge幂span+远极q→1给联合C²密度，初X精确保，有限ridge时间值可精确插。远极病态/实际算法无保证。
 
 给定随自身level变化的null E，double项恒零；Treg含全部上/下极及本共轭，E·Treg是耦合实仿射，inactive处保未除对称张量。Gram误差精确2ReΣKB及|K|≤1/ρ给4倍全时界，只有实际统一材界才是全曲面结论。最优共享null线P_n=(I−nnᵀ+i[n]×)/2给球面quadratic，添加σ|n|²成正定后可用球secular，方向对该实际measure最优不授兼容方程可解。真B1新source用其24列与原180XYZ，同场physics另计。
+
+
+## 2026-12-01 — H94真9/4父的正内伸长与全部已见伙伴
+
+<!-- reviewed-publication-key: r935-restore-both-real-centerline-bodies-with-positive-inner-stretch-and-all-historical-contacts -->
+
+根完整核13fc6正内伸长证明，finite_angle_ultra独立全文核原七科学输入；根另全文核8828历史材料恢复与两极/伙伴接口。最终5225328八件图只采用修正入口483c924：旧未发布稿的grids_and_times多余右括号在启动前去掉，没有因此产生新科学费用。
+
+g_f=g0+4fD_e u_s²/(3γ)，D_e≥a_e²ρ²与γ>0给f=1时内伸长≥γ/4；同一Bernstein中心原函数、same-binary有理power端位、两端u_s=u_ss=0保C²。正Jac仅种子局部条件，新增自由XYZ后的全域厚度仍实际求。完整H90真9/4官15505469314绑定原q和真终费，原0/9/4全部历史两谱/曲率/有序接触/真物质图及时间载入。新13pose、所有原XYZ及独立center-only三种种子均同位形重读。
