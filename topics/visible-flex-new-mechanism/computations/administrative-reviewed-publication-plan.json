@@ -1,0 +1,128 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-afternoon.md",
+  "conclusions": [
+    {
+      "key": "r940b-the-returned-zero-update-local-pose-field-and-its-measured-wide-spatial-proposal",
+      "message": "R940B: record the actual local-pose zero return and the separate wide physical trial",
+      "map": {
+        "notes/2026-12-01-r940b-distributed-physical-poses-and-the-global-cartesian-field-returned.md": "e2a3d089b10733c09bde9a729ad38702cfe49a88"
+      },
+      "title": "B0全局局部位姿真0与严重失厚的实际宽形",
+      "hLabel": "B0法相位真1",
+      "h": "[B0局部位姿真0](notes/2026-12-01-r940b-distributed-physical-poses-and-the-global-cartesian-field-returned.md) 46685847468/15511442020，0XYZ/0图，新1993177785312ns；原留η.050615963/κτ1.327254/球负、新网有限材.00824310×sampleD。独立bank9宽材.526491却η156.312/κ1.48e10/球正，未成。原法相位1/原费保原note，接真bank全骨旋转/平移及全XYZ。",
+      "open": "- [B0局部位姿真0](notes/2026-12-01-r940b-distributed-physical-poses-and-the-global-cartesian-field-returned.md)：46685847468/15511442020、新1993177785312ns，0XYZ/0图。原实体新三网η.05061596/κτ1.327254/有限材.00824310；bank0略降g却升κ，独立bank9样材.526491伴η156.312、κ1.4845e10/球1.050119。接完整真实bank9与稳定体，放所有骨转角/两钟平移。",
+      "log": "根完整核e2a3note和job142779491239最后实际JSON/正式上传：run46685847468/head63621cbb12d5c2b45fde5eed1682bb3df9bbcebb；官15511442020/271778B/SHAf2180bc4461adc9a271cc6754220f9ecdbf266294bbb2158e44a34ead3e3aadc，真实0/0与1993177785312ns。actual_selected η.05061596345711861/κτ1.3272543454859824、球负；有限材.008243104945876734使用新联合sampleD，不能把分母变化误认原实体减幅。\n\nbank0_free_.025虽η.0506148830略降但κ1.32738736升、材下微降故未接受。完整bank9_transport0_1严格只是独立真实提议：有限材.52649120、η156.31248199/κ14845180035.67542/球1.050118648。两个finite_results均完整存档，下一全部局部转动和平移加原180XYZ从真末父接，旧父原法相位1和已付费不重算。"
+    },
+    {
+      "key": "r938-one-positive-metric-matrix-for-whole-convex-depth-marked-chord-and-physical-area",
+      "message": "R938: combine whole-image facet depth, a marked chord and physical area in one positive metric matrix",
+      "map": {
+        "results/R938-moving-an-entire-marked-inner-hull-and-its-terminal-area-with-one-Cartesian-metric-matrix.md": "62bea826732b87ab72ceff32273c1067375cc9b9"
+      },
+      "title": "同一真空间P的整像深度/材料弦/面积凸步",
+      "open": "- [R938同一P真整像/面积](results/R938-moving-an-entire-marked-inner-hull-and-its-terminal-area-with-one-Cartesian-metric-matrix.md)：正面链各块[[P,rN],[rNᵀ,a²]]⪰0精给新中心球，真实点误差付M(e_s+e_v)。真弦两侧各线性，有限正面积下界由j≥0的2×2det SOC精表示；上切仅足够条件，不能双边同靶冒一般等面积凸域。",
+      "log": "根全文独立核62bea826：AᵀA=P正、真N法变A^-T N，plane gap=a/√(NᵀP^-1N)，Schur补4×4块与半径条件等价；P≤M²I后把r替r+M(e_s+e_v)付全部真实源/伙伴误差。正链cover由globalproper A保，不要求旧深度已超初上。弦dᵀPd两侧各线性，trueℓ0上下界方向逐项正确；等长可proper整体姿态固定两标，实际float系数仍重包。\n\nG=TPTᵀ，j=√detG；j的hypograph是||(2y,2G12,G11−G22)||≤trG且y≥0，Σ正w y≥Alo给有限面积下界精凸域，连续积分另需误差。根指出的上下同时同目标陷阱已正文明确：旧upper tangent与lower都等靶迫每个正权G与旧G成比例；改只用下目标/正上容差，再实标量根。U=(nᵀP^-1n)^−1/2的平方为min_{n·v=1}vᵀPv，故U凹；正upper tangent代两序ball与±II各方向的绝对值给充分线性/矩阵支持。原曲率/ball构造引用已刊结果，本次新增整像、弦、面积同场联合；所有实际time延拓、整D和连续条件仍另解。"
+    },
+    {
+      "key": "r940b-all-local-rotations-and-translations-on-the-actual-zero-return-with-both-time-controls",
+      "message": "R940B: release every local rotation and translation on the complete returned spatial pose banks",
+      "map": {
+        "scripts/r940b_change_every_local_pose_rotation_and_translation_in_one_global_dual_quaternion_sphere.py": {
+          "blob": "8bcaae9310816fab91b89755c9fbcf34b75c0b26",
+          "bytes": 3653
+        },
+        "scripts/r940b_coupled_clock_and_cartesian_rotation_steps_of_the_returned_local_pose_sphere.py": {
+          "blob": "ef8b7f1d891ae71db8ff2e4c79a7dfa4b6461f8d",
+          "bytes": 4454
+        },
+        "scripts/r940b_restore_the_received_complete_local_pose_and_cartesian_surface_coefficients.py": {
+          "blob": "103db2e0a3e2eb1882c9988379e8802a7d7ab92e",
+          "bytes": 3393
+        },
+        "scripts/r940b_continue_the_full_spatial_pose_banks_with_two_independent_material_rotation_and_translation_controls.py": {
+          "blob": "c2f6a25830dfebf217b1c5a4db9bfc5e98b1602e",
+          "bytes": 12730
+        },
+        ".github/workflows/visible-r940b-full-local-pose-rotations-and-translations-on-the-measured-sphere.yml": {
+          "blob": "78f68e41bcf3c774d6569b5e7bc5699d007e25dd",
+          "bytes": 11900
+        }
+      },
+      "title": "B0真DQS0后的全部骨转/平移与两实时间权",
+      "open": "- R940B真DQS0后继：最终97bb8五件同15511442020真实稳定与bank9宽体，原14骨42平移/180XYZ完整继承；每骨3转3移×两时间权全放（宽体168+180列）。四元数凸权实部全时正、同一商位置/六迹及全Jac，所有旧材标/伙伴在各旧clock三网重读；LS只当前三坏时不冒全旧峰已入训练。",
+      "log": "fixed_metric_cont独立全文核原1a4de五源及原Bank/FullWeights/deformed/compact，并实际读B0原官日志核真实父：accepted=null保原稳定，bank9_transport0_1唯一另宽.5264912但坏κ1.4845e10，原42平移乘D、180XYZ完整恢复。新14骨各3rotation+3translation两时权合168，加180XYZ；原正半球real分量凸权ΣW cos(zθ/2)>0，旋转归一/绕真pivot/dual商同一位置，全部切/二迹与系数Jac一致。\n\n三完整格把所有原material labels/伙伴放回各自原clocks，实际训练只三个当前稳定曲率坏时，未称全部历史行均进LS。peer指出原单次FD在t=1使内权84列为0，作者在尚未推的新入口改为ts最接近.5并保存实际t；根逐行比对c2f6a相对1c3ddb，仅此差异及消息字段，其他四源原字节，无额外运行。真实非线性有限候选三网物理回读决定接受，凸约束仅微分模型；旧1993177785312ns与各新科学成本另计。"
+    },
+    {
+      "key": "r938-prescribe-every-time-slice-area-and-bound-both-metric-eigenvalues-with-the-same-implicit-scale",
+      "message": "R938: prescribe area at every time and enclose both metric eigenvalues with the same implicit physical scale",
+      "map": {
+        "results/R938-prescribing-the-area-of-every-time-slice-about-one-terminal-material-chord.md": "e8dce48d7600b9ef70f503c1fc6884601f470c05"
+      },
+      "title": "全时正面积的同一隐λ与两谱真实时间包",
+      "open": "- [R938全时保端弦面积](results/R938-prescribing-the-area-of-every-time-slice-about-one-terminal-material-chord.md)：固定真实终弦的世界轴，各时正面积唯一λ(t)，F0/终两标保。连续S仅λ连续，C^r数据才λ C^r且保原C²拓扑连续。原cubic法叉6/被开方量12，单调两端λ包与Loewner的degree6三Gram界同场；有限正面积规则不冒连续面积。",
+      "log": "根全文核原c2712，并要求连续S与C²资料区分及原C²拓扑连续传递，作者e8dce48已只补该真实正则限定。实际终两点给一固定世界轴a/e贯穿time，不要求中间这对材料标签分离；λ0=1、全局仿射正，故F0和终端真弦保持。跨形参数导包括真实e、a与λ隐导，绝不冻结轴当全Jac。\n\n原每time胞真cubic切向的cross≤6阶，固定λ下模平方≤12阶；正求积+每点有向控制包、旧S区间、上A(λ−)≤S−与下A(λ+)≥S+给整个胞根包。固定控制余差足够小时有限分割收紧严格裕量，非无条件消除浮控制误差。Gram=TeeᵀTᵀ+λ²TΠTᵀ对λ²Loewner增，固定两界的6阶真Gram包给两谱，无需把隐根轨迹假设多项式。曲率/球用同一实际A和A^-T，真实曲面面积仍需积分余差。"
+    },
+    {
+      "key": "r935-the-entire-even-thirteenth-harmonic-inverse-and-a-signed-pole-regular-green-work",
+      "message": "R935: prove the whole even thirteenth inverse and scale the true fifth work by its signed Green determinant",
+      "map": {
+        "results/R935-the-zero-energy-Green-kernel-of-the-thirteenth-meridian-harmonic-on-the-returned-octic-rectangle.md": "e6f5d4df3ca0c4405ab5e69e64481506341cbb79"
+      },
+      "title": "H96全真盒even逆、负Wronskian与真实第五功缩放",
+      "open": "- [H96真13 Green核](results/R935-the-zero-energy-Green-kernel-of-the-thirteenth-meridian-harmonic-on-the-returned-octic-rectangle.md)：原整盒index1正加纸面帽试λ0<−44，整even无核；左Neumann零能解恰1零，正规R~(1−z)^7给D=L′R−LR′<0。D·W5用双三角核无除小λ，原奇端幂一起包；primary/C3/真第五整面误差仍待实证。",
+      "log": "根完整独立核e6f5d4：原广有理盒在z≤1/4给.34<P<.37、|P′|<.19、P″>.51，故ρ″/ρ>.5；H1帽v=(1−16z²)+导能/范40给λ13,0<−44，与已付严格index1正整盒谱联合全even无0，无新谱重跑。奇端42/x²对应7/−6、limit-point与紧resolvent；Dirichlet穷尽保持一负其它正，L有且仅一simple零，L近极负，L=αR+D R∫R^-2且RJ~x^-6/13故D严格负。\n\nG=L(min)R(max)的导jump=−D，H13G=Dδ，双三角对称加载公式符号正确。极角包保x_s^7/x_l^6≤x_s，不独立拆两个发散/消失因子。L²数据核有界可延极；V→V*逆由Fredholm与无零给，弱导载荷要真实边界/对角distribution项或先减正规极lift，不能用点wise核界冒其导界。原V/W固定后第四强迫对U仿射，第五投影对U仿射，真实所有其它channel/gauge可用才写Wrem+Σe(H^-1F)；乘D反号及面连续均按同规范。已付浮两号不升级整面真符号，不授空间路径完成。"
+    },
+    {
+      "key": "r940b-quantitative-transverse-layer-load-and-rigidity-of-analytic-poles-in-one-material-plane",
+      "message": "R940B: quantify transverse pole interaction and prove the planar-material pole class rigid",
+      "map": {
+        "results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md": "5495d14cc0b22db6559175cc5bdcc61a9bf787fa"
+      },
+      "title": "移动极整纬有限η约束与两材料方向闭类刚性",
+      "open": "- [R940B可积极§§7–8](results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md)：真闭纬极值给σmin与横极干涉B；混合Gram仅j-simple，degree4m−2实多项式的4m−1真可达节点给ηH≥|dρj|(σ−|Lj|B)+。全部active材level只跨≤2维且profile解析时双sheet迫固定物理坐标，闭面刚性；当前4tetra/自由XYZ未排，双sheet有限差可作真仿射约束。",
+      "log": "根完整核5495d14新增§§7–8，43aac4原§1–6逐字prefix保。在n·X闭level极值，unit-g真dX(T)在Re/Im Lj的面，故≥σmin，null时|Lj|/sqrt2；其余pole在iu的真系数u/ρl(1/|u−ρl|+1/(u+ρl))给干涉上界。dρj(T)=0消本double，Qj度4m−2、P(iu)=2iuΠ(ρl²−u²)²·dρj(N)Lj·Areg(T)，真实时间可达节点Lagrange给(12)，无miss2或degree。大H/小余式可能不给数值隙，额外非stationary底需自己的时间项。\n\n新闭类精限所有ρj正仿射、方向span≤2、profile单变量实解析。两真实sphere-sheet位移G相同，Gram相减消G²，每simple residue迫Lj·dδX=0；嵌入使δX内非零/边0，选dδX非零开矩形并避有限analytic零集。两独立pole的共同实法线分别仅依u/v故恒线；所有非恒定仿射ρj在矩形取开值区间，解析延拓给全部Lj在同物理平面。根读取并核对所引用R938全闭固定坐标路径定理（C²浸入、dFt时间连续已足，无凸性要求）后沿用，不重做/重刊旧定理。有限式(13)以M=g++g−白化，双误差差的Loewner和精给η而非2η；固定不同背景后仿射常项补齐。四tetra跨3维和额外XYZ不受该子类排除。"
+    },
+    {
+      "key": "r938-two-actual-updates-on-the-independent-compact-metric-before-a-candidate-cholesky-failure",
+      "message": "R938: preserve two actual compact-metric updates and the later candidate factorization failure",
+      "map": {
+        "notes/2026-12-01-r938-two-updates-on-the-induced-compact-metric-before-a-candidate-tangent-factorization-failed.md": "578f84cf3464343254e47f8f7cc9d9f46d21622b"
+      },
+      "title": "独立h0真2后新候选Cholesky失败与完整存态",
+      "hLabel": "共材又真7XYZ",
+      "h": "[共材真7/独立h0真2](notes/2026-12-01-r938-two-updates-on-the-induced-compact-metric-before-a-candidate-tangent-factorization-failed.md) 原wide-g真7/877256162251ns/25图沿原note保。新h0=4182bbaf…，46691875209/15512519630真2后试图Cholesky失败，官留q/图/费待恢复只读；末η1.817735/κτ2.083273/球1.984017，初g匹配机器精度但κ1.658/球1.685仍败。两端真XYZ继续自由，g不改。",
+      "open": "- [R938独立h0真2后失败](notes/2026-12-01-r938-two-updates-on-the-induced-compact-metric-before-a-candidate-tangent-factorization-failed.md)：15512519630保真实两步及未印原fee，g4182bbaf…；初g本身到机器精度而初κτ1.658/球1.685坏，末真2η1.817735/κτ2.083273/球1.984017。临时候选切向Gram浮Cholesky非正不证精确失秩；从真2恢复缩图/纯XYZ，固定g不加ridge、两端幅约束保留。",
+      "log": "根全文核578f84 note及job142801209359：新target4182bbaffbfedec443f872404712fc80b7bceb1eb48034f31abf8390b064a5dc由原七步/25图 physical0一次冻结，实际两网初g误差4.996e−15/6.883e−15，初κτ1.65813584/ball1.68488990已坏。两真实保留分别visit6/12，最后η1.8177354739119451/κτ2.083273334011713/ball1.9840174770117598、minλ.4591156416747066，真实峰physical .75/.2401/.22，0有限重合。\n\n随后272行net.observe真候选在evaluate Cholesky中np LinAlgError；其当前label、trial系数hash和科学费未印，不能以wall时长填账或断言真实rankloss。exception最后保存后官上传15512519630/69235B/SHAe82a7da03921bee2061d5ad9fbe49ec53c7e2693ad3dc22b4a3d3a983005943c成功，run46691875209/headf8e78dfcfbcdc836df952cf38a2c9fad9b3cd3ee。后继先官档读q/旧图/费再新求解，不重复原2；固定g不加ridge，数值失稳trial只缩其新图或纯XYZ。"
+    },
+    {
+      "key": "r938-restore-the-two-real-induced-metric-updates-and-free-the-interior-material-charts",
+      "message": "R938: restore both actual compact-metric updates and release the interior material chart steps",
+      "map": {
+        "scripts/r938_restore_two_compact_metric_updates_and_move_free_interior_area_charts_with_both_physical_endpoints.py": "13b948e0c941b5524befeed1a967733cd6b93bea",
+        "computations/request-r938-restore-two-compact-metric-updates-and-move-free-interior-area-coordinates-20261201.json": "9070bd3a0ccfd0e2d9091b37453b0b8f78625094",
+        ".github/workflows/visible-r938-restore-two-induced-compact-metric-updates-and-free-interior-area-coordinates.yml": "658745f4582dae975fe18e27be3556ce54496007"
+      },
+      "title": "独立h0真2完整恢复与内时图步降幅",
+      "open": "- R938独立h0恢复：116a558三件直接读15512519630，先用原七步/25图冻结两网同g4182bbaf…，再恢复真2末q/全部maps/旧观测/各fee。内节点无端锁，真两端保旧严幅；新图步1/.25/.0625/0或纯XYZ，候选不稳定不换g。",
+      "log": "finite_angle_ultra独立全文核86d120原三件及其父来源：新g先由原七步/25 material_changes的geometry(1)逐网copy冻结，再恢复15512519630真2末appended_controls、全部末maps、所有原observation/clocks/旧fee；新accepted/trials/各科学费独立起零，不重做已付两次优化。真实内节点端权为零，不加138端锁；仅0/last两真节点保原锁和两真端球幅证。图步按1,.25,.0625,0或去图纯XYZ，完整实体重新观察，不向g加ridge。\n\n尚未stage的最终116a558相对已核原版仅删setup中被prior strict_endpoint_supports覆盖的重新ends(Q)/qualification，入口13b948e用已在收档时校验qualified的原真2证；根逐行对照该唯一数学diff，cfg9070bd/WF658745只同步源绑定。此前失败trial精确q/费不可凭空补，本轮从官方保存档只读其已付账。"
+    },
+    {
+      "key": "r938-five-actual-shape-changes-reduce-all-three-global-measured-peaks-on-the-translating-sphere",
+      "message": "R938: record five retained translating-sphere changes and all three reduced measured peaks",
+      "map": {
+        "notes/2026-12-01-r938-five-changes-reduce-the-global-measured-metric-curvature-and-contact-peaks-of-the-translating-sphere.md": "17e2c4c6d0b0efb922d420ca326501aa307efb4a"
+      },
+      "title": "整转接真15再真5的三峰同降与近邻新坏点",
+      "hLabel": "整转法向真15",
+      "h": "[整转接15又真5](notes/2026-12-01-r938-five-changes-reduce-the-global-measured-metric-curvature-and-contact-peaks-of-the-translating-sphere.md) 46688101203/15512649451，5/128/22、24新图，新2636111744675ns、maps21f1d690…；同观察η.787001→.784950/κτ3.242141→3.177498/球3.023502→3.001918。峰.781/.758/.765，近邻曲率/接触仍坏；端移0，整D≤.600、严材≥.3D/像>0保。旧15/20全态费沿原note，不重跑，续全XYZ/实体剪切。",
+      "open": "- [R938整转又真5](notes/2026-12-01-r938-five-changes-reduce-the-global-measured-metric-curvature-and-contact-peaks-of-the-translating-sphere.md)：官15512649451完整继承15图，再24图/5保/128试，新2636111744675ns；同观察三峰.787001/3.242141/3.023502→.784950/3.177498/3.001918。真两幅及D≤.600保；.758/.765曲率和有向球在近邻标签，接真实体切平面剪切，非仅再做同一材料normal field。",
+      "log": "根全文读17e2c4 note并实际核job142787583405：run46688101203/head9ba0deb3e5c9684fcf55b15075551dd16fc4dad5，原15完整保留，22访128试新增5接受/24物理图，全部每次全三峰改善。新独占2636111744675ns。原同一扩大观察三峰.7870008189263022/3.2421414520062606/3.0235020577697687；末.7849501689735017/3.177498045927465/3.001918343632843。末Gram physical .781、两谱.2150498310264983/1.261737057932633；κ/负号ordered球峰.758/.765，源和伙伴邻近，0有限重合。\n\n末端整位移上0，继承整D≤3/5、材下866947192054717579450692857639734089843/4056481920730334084789450257203200000000、独立像下335203421735058565159431162252262905971/4056481920730334084789450257203200000000，均保持有向证；三全时物理条件尚未成。map SHA21f1d69010ce30f503653d88bbbb4e2397c9a24f9d2dfc4b6fae975e2aed5fe4，官15512649451/91699B/ZIP SHA31e90ffe337e55711b79bef181353dd35d177e5abb8a3ccde96bf12ecdb6c1c3，16:57:16上传。原15及20代各费保原档，后继接此真5的实体近邻II/短弦共修。"
+    }
+  ]
+}
