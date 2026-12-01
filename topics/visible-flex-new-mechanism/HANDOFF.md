@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 16:16:20 UTC / 29e6d34fea0ccb60ed8af8cd20f277bfb07e0d20**。
-私库最近实际终端 pull 为 **2026-12-01 16:16:19 UTC / ede155fe2edb2b1016a7a864785a5df48be7abf3**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 16:18:58 UTC / c16276f4f6b45970ddf3fc195b82ea2141190dcf**。
+私库最近实际终端 pull 为 **2026-12-01 16:18:57 UTC / 937c1ee436676cf5b44e3d8c7409cbdaa798d39a**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -63,7 +63,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R938独立螺旋g：真实101及两种时间场
 
-[螺旋真7两幅已证](results/R938-both-displacement-inequalities-for-the-attained-seven-update-nonlinear-helical-sphere.md) 46638419678/15486282053，7/13/60，新1999076211526ns，q8524f465…；全D上与真弦给严材≥.3D，初像C0伴随误差3771/2^53及3真终端法球带精确八顶点给δE≥1/524288。η1.082110、κτ1.876179/球1.807842仍败；不得锁这组坏接触，继续真空间剪切并重证终像。
+[螺旋剪切又真11](notes/2026-12-01-r938-eleven-physical-shear-updates-on-the-repaired-seven-change-helical-shell.md) 46674411965 attempt2/15505792434，11/168/36，新568416703527ns，maps64c587ad…；η1.079296/κτ1.867525/球1.795127，下谱.267479。整D上431093894299819/448600744132608、严材≥.3D、两真像证各1/524288保；旧7全q/费原note，列表异常5745983ns只读补。τ.097，全g/厚继续。
 
 [cubic真8/双极真0](notes/2026-12-01-r938-eight-cubic-helical-shape-steps-with-a-complete-terminal-enclosing-ball.md) cubic46664188831/15501626483真8/10/48，新1930715205113ns，q4c991d02…；η.97698790/下谱.31708571/κτ1.78005668/球1.76537534。严材≥.3D仍保，整终半径上4319259417301009/2^53给像下0；接完整真8做混合体积/有号H/凸深度与自由XYZ。独立双极46664591549仍真0/32/192、新519650462211ns，接两proper材变分母；两支不混q/费/像界。
 

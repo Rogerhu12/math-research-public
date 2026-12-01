@@ -428,3 +428,12 @@ finite_angle_ultra作者核后由独立fixed_metric_cont逐五件交叉读，根
 根实际读取job142753673085所有接受与final物理行、REGISTERED_PHYSICAL_BANDS_FINAL及官上传。note2be0/官15507107906/40753B/SHA8717227e61ac33386a077f353df6f34ae038463026521df507cbc3fe033cd33f逐项核对；新877256162251ns，q2abd916540ac3e096013f5d5ca754e54fed22435570465f12d4414b8e5e14640。实际7空间中3步含材料图、4纯空间，3材步加21图不是21次独立接受；原4与新21共同重建。
 
 新两完整网起峰和原run末峰不同，严格使用新起.6416834127561529/2.117968352767507/2.1012231711119513。最终g峰物理0/几何1，不能倒标；两谱.36295236674690723/.9197524096310382，κ.32/ball.23未过。strict_endpoint_supports完整分数及qualified true按同q存，全时continuous_solution false。原wide g支保留，新冻结实际h0是另输入且不能自动治原初厚度；两端真实XYZ与全g/reach继续。
+
+
+## 2026-12-01 — 真7剪切后又真11，原异常费恢复、两像证保留
+
+<!-- reviewed-publication-key: r938-eleven-actual-shear-steps-after-the-paid-seven-body-setup-repair -->
+
+根实际读attempt2/job142768939997的R938_PRIOR_SHEAR_SETUP及QUADRATIC_HELICAL_SEVEN完整JSON/官上传。原列表异常真正已付5745983ns、原状态sha2bcd9e…经不可变档只读恢复，非本次新费；attempt1下载503在science前，专用failed-job retry后同源码41e90bfd…正常继续原真7。官15505792434/483368B/SHAbae68963227fc2e0ba9db9c89823307e9a2a763610fdfb5e385fbecd12820c6c。
+
+本次真11/168/36、568416703527ns、map64c587ad330f471f10f1f277cf449be76b4ba6f5619c0a40efc8b5d197e91151；两个最坏κ/最小谱在物理.988835917245197而g与ball在t1。完整严材分数10560473227074163/2^55及两独立整像比较各1/524288与原F0伴误3771/2^53保持；当前κ/g/ball均未过，未用0碰撞授嵌入。
