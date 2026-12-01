@@ -62,7 +62,10 @@ def run(packet, out, radius):
     lp=g.GreenLP(bank,j@newton,get('epigraph'),get('rhs'))
     lp.full_row_fallback=lp.solve
     # Off-diagonal real material sites, the whole mean, and the final physical wall.
-    ids=np.unique(np.r_[np.linspace(0,j.shape[0]-1,13,dtype=int),np.flatnonzero(lp.epigraph)])
+    soft_ids=np.flatnonzero(lp.epigraph)
+    if soft_ids.size>17:
+        soft_ids=soft_ids[np.linspace(0,soft_ids.size-1,17,dtype=int)]
+    ids=np.unique(np.r_[np.linspace(0,j.shape[0]-1,13,dtype=int),soft_ids])
     dense_source=j[ids].T.toarray()
     scale_columns=scale[:,None]*projection.apply(dense_source,True)
     expected=scale_columns.T@factor(scale_columns)

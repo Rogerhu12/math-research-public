@@ -106,6 +106,8 @@ def run(C,a,physical_geometry,ceiling):
                     if ih!=0:raise ValueError('retained row refers to a future phase')
                     margins.append(C.curvature_functional(jets[ir,iu],pq,sg)-floor)
         accepted=stats['physical'] and max(stats['peaks'])<=ceiling and min(margins)>=0 and stats['maximum']<=old['maximum'] and stats['mean']<old['mean']*(1-1e-8)
+        if a.require_paired_decrease:
+            accepted=bool(accepted and max(stats['peaks'])<max(old['peaks'])*(1-1e-8))
         C.R.emit('literal-fixed-initial-nonlinear-trial',parent=C.R.sha(c),proposal=C.R.sha(d),field=C.R.sha(y),
                  fraction=alpha,rounding=rounding,old=old,new=stats,retained_min=float(min(margins)),accepted=bool(accepted))
         if accepted:
@@ -120,6 +122,7 @@ def main():
     p=argparse.ArgumentParser(add_help=False,allow_abbrev=False)
     p.add_argument('--projected-packet',required=True,type=Path)
     p.add_argument('--radius',type=float,default=2.)
+    p.add_argument('--require-paired-decrease',action='store_true')
     a,rest=p.parse_known_args()
     e=import_module('3f95_r262_corotating_registered')
     source=e.load
