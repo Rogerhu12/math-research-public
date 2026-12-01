@@ -84,6 +84,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H113真三射线/原缺逆](results/R935-three-separate-reference-endpoints-for-the-actual-mixed-octic-rays.md)：各自真实根框的binary中心/q/g，完整物理F0=X而仅动另一腿，旧六polarized二阶场复用，0.003至.75六载各接上级三/四阶真场。整初D由中心对称四次最大界，实际binary第三体矩导有向积分给短载像证。另job在原精确矩形补K3/K4所需height-even逆，12旧even不重证；数值中点不冒精确Taylor核。
 
+- [B1正定空间矩阵路](scripts/r940b_fit_real_time_dependent_spatial_stretches_on_both_returned_B1_images_at_the_fixed_material.py)：接15541932464的best和独宽完整系数，五真时点SPD矩阵以quintic连成实空间场，原同g全切向Gram/双κ/两序球四网重读；两端正有理控制精确乘积误差扣后重证wholeD/两幅。joint_improvement只对比父原三网与新四网，不当共同域严格改善。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

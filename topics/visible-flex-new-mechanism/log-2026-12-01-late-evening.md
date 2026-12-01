@@ -560,3 +560,10 @@ finalfive 5ba2b65e9ce481f0fe4492d5142c8e818ac22fce由finite_angle_restore完成�
 <!-- reviewed-publication-key: r935-original-double-octic-missing-harmonics-and-three-true-reference-initial-rays -->
 
 五件914ecfae6abd585e270cc6d5815d6ab7cceb54d7由root完整独审，含两新脚本、cfg/WF/完整说明，三关键Data/regular inverse/GeometryEnd接口逐一核。以实际15537688429/199890B/7e4c4050…/1591161247252ns和其三异号框为来源，三个真负/正根分别冻结binaryg，没有.08/−.24比较种冒名。Geometry初侧所有V/P清零、native0移动侧无常数，故物理F0真X诱导同g；新载仅改p1/p2负载及t³/t⁴高阶修形。全初D=2max|X|的中心对称四次式、actual truncated harmonic3体矩导的k2/4/3角积分与中心化零项已独立推核；所有严格值待公开新job，有限标签time hull明确浮数。原mean W2记录已含(sigma,sigma,1)，由Mixed.quartics直接产生，故x^j组合正确，不暗假定sigma=1。缺逆只补新迫使height-even channels；pole正则解在稍大零自由ellipse解析，既有逆排所有该正则核的论证完整。四任务独立记费，不重跑原static选择或12已证逆。
+
+
+## 2026-12-01 — B1两实际端体的正定空间矩阵全时间后继
+
+<!-- reviewed-publication-key: r940b1-positive-spatial-matrix-paths-on-the-two-actual-rational-endpoint-bodies -->
+
+三件4375ec5d8d7d9cc7297c440a0a452bba75b9bcb7已由terminal_bvp_restore唯一全文+依赖审查通过；root全文读最终WF13官档、原g链及最新自然真父15541932464/387437B/02b4cce3…对应run46739532659，新任务不重跑该旧3237758771524ns。空间正定矩阵直接改真实XYZ，Loewner切、Sylvester正性、五结点quintic路径保持所有真实材料标签；两端有理控PA的真实值与浮乘误差完整扣除再证材/像/fullD。四网真实测量和旧独宽分别保留；改进字段的父三网与新四网范围显式区分，不用它声称同观测域的严格下降。没有本次科学数值返回。
