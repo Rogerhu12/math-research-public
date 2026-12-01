@@ -1,0 +1,111 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r940b1-real-original-metric-disks-at-the-four-certified-affine-obstructions",
+      "message": "Replace actual affine obstruction labels with positive-area original-metric physical disks",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r940b_rigorous_radii_for_disjoint_upper_disk_replacements_on_the_actual_wide_endpoint_body.py": "1a0d525c53ada9d195f6ebff6333f9316475bee9",
+        "topics/visible-flex-new-mechanism/scripts/r940b_open_rigid_material_disks_and_their_complete_spatial_transition_jets_on_the_B11_motion.py": "e95a97f74b2e9e5d915d8ac822f5d8dab35bb571",
+        "topics/visible-flex-new-mechanism/scripts/r940b_replace_both_sets_of_true_affine_obstruction_rays_with_open_original_metric_disks.py": "8a762c6280f05d973871e45312c3dda585be5fec",
+        ".github/workflows/visible-r940b-original-metric-rigid-disks-on-the-two-certified-affine-obstructions.yml": "1323689f345d2a6d77497eed0ff9694b4fd929a2"
+      },
+      "title": "B1四真障碍后的原g开盘与真实过渡领",
+      "newLogPath": "log-2026-12-01-night.md",
+      "oldLogPath": "log-2026-12-01-late-evening.md",
+      "newLogIntroduction": "# 2026-12-01 夜间续作日志\n\n会话 Astra-new-mechanism-8cdb3418-20261128。接 [此前完整晚间日志](log-2026-12-01-late-evening.md)，所有旧结论、费用和未解完成条件保留；每条结论仍单独实际 CLI pull/rebase、检查双 README、核私库 QUEUE 并 push。\n",
+      "open": "- [B1真原g开盘执行](scripts/r940b_replace_both_sets_of_true_affine_obstruction_rays_with_open_original_metric_disks.py)：接实际15543718862四端七方向，把两端标签并集换为互不交正面积原g刚芯；两半径、全六jet/过渡领、四同网前后实测及最多四组未触及新七标，严格宽端余量保。局部精确不代替全域/全时检验。",
+      "log": "四件fbf6afd87c3de73d2d02cd239c71482d6058774b已由terminal_bvp_restore唯一全文与关键依赖审过，root最终WF全文、14真官档和新实际15543718862/4870B/25cf0b81…/20187099470ns核实。旧两体15541932464原3237758771524ns和全部祖先保。Machin/Taylor有向atan核真实球标签到原盘，圆盘半径/不交/plateau精确；实际P控制凸包与h_min定真端扰动，proper polar两端姿经短quaternion物理钟，所有真实六jet和两登记一致。四同网、两半径及全领重新读，最多四组互异未触及真七方向证只限定各自旧端A类。源码只给该新真实改形入口，尚无新数值或全曲面合格声明。日志按尺寸轮转，旧全文不改。",
+      "index": "- [B1原g正面积刚盘的真实执行](scripts/r940b_replace_both_sets_of_true_affine_obstruction_rays_with_open_original_metric_disks.py)：实际四端七向来源、整过渡领与严格端幅预算。"
+    },
+    {
+      "key": "r935-original-endpoint-strain-and-sixteen-real-two-group-trajectories",
+      "message": "Read the true initial strain and continue sixteen actual octic paths with separate normalized spatial groups",
+      "map": {
+        "scripts/r935_two_kernel_groups_and_the_certified_initial_metric_at_the_eight_returned_octic_paths.py": {
+          "blob": "8e8e750d8d2504f13ce3733176f1df528528fe43",
+          "sha256": "3a77626df1a428e2636acf4a84c524657a5276ae14ebeb157bb5fbd354354fe6",
+          "bytes": 5948
+        },
+        "scripts/r935_release_or_restore_the_physical_initial_endpoint_on_eight_real_double_group_spheres.py": {
+          "blob": "27c613f000979b03196d2cf9a6a4fe09fdbe87f0",
+          "sha256": "5931de42149c5bdda6a51b04e4ec3e7951e8af063391ebda46f99970e6d009da",
+          "bytes": 13837
+        },
+        "computations/run-r935-eight-actual-endpoint-strains-and-sixteen-two-group-spherical-trajectories.json": {
+          "blob": "7c44f88eafcfcdd5c521510f084718360b584c93",
+          "sha256": "dbf1aa821fca386696b1d273f22b29dfcf96b8aca17ae16bf4c013a23048a81a",
+          "bytes": 5206
+        },
+        ".github/workflows/visible-r935-eight-actual-endpoint-strains-and-sixteen-two-group-spherical-trajectories.yml": {
+          "blob": "8f2badeaad890572876cf9f346e4a11b5cc8613b",
+          "sha256": "45726fefb8d093252d1896e4d914e6da3bb4a03afc9005e19b2d61920d2a8fe7",
+          "bytes": 3491
+        },
+        "results/R935-testing-and-moving-the-physical-initial-metric-on-eight-returned-spherical-motions.md": {
+          "blob": "dfac457f19ff72fc33f4d3ebe378c8209e3a04f9",
+          "sha256": "cf4af2b5d847446681d745851dd1f75e853735d1f36f92abf4b71d68eede5862",
+          "bytes": 4166
+        }
+      },
+      "title": "H117八真初端误差与十六个双组实空间后继",
+      "open": "- [H117真初端与十六双组态](results/R935-testing-and-moving-the-physical-initial-metric-on-eight-returned-spherical-motions.md)：真H112八体各自两种后继，释放物理初端或恢复X，24新正核与旧核分母各保；端初八斜切向有向e0、最终wholeD/两手性/独像/两网厚全部重证。候选采样半径不当最终有向全D；旧一阶像证不冒两末端像差。",
+      "log": "五件25949fe04c1d6dd71c5b3847122b43a1837d8230经finite_angle_restore唯一全文/关键依赖审通过，root最终cfg/WF及旧/新官方源绑定核。真父run46752256062/headc5a41e335b5e1d410b8b3013917af5e9aaa6b076，pair0官15544181035/93e0549e…/225045131893ns，pair1官15544841084/9d2f20e2…/241287315898ns，各4×7不重做。独立两kernel分母、SumEnd−I重加reference防偷换旧态；真实leg0/load1初端有理切向含P八次R'和正分母；回缩−βt²F(q_last)保中体一阶，固定支q[0,-1]恒0。四jobs(pair×anchor)各四体，最终各实际两端全部有向重证；每候选内部的采样或训练半径不作同强度严证，旧一阶像见证是族某时刻而不是两个末端，actual image_gap另计。全g/全时reach依旧未达。",
+      "index": "- [H117原初误差和十六个双组实际轨道](results/R935-testing-and-moving-the-physical-initial-metric-on-eight-returned-spherical-motions.md)：分别释放或钉真初端，保护原输入与最终严证范围。"
+    },
+    {
+      "key": "r935-eighteen-actual-fixed-reference-paths-from-three-certified-mixed-rays",
+      "message": "Record eighteen actual fixed-reference ray paths with separate metric thickness and amplitude outcomes",
+      "map": {
+        "notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md": "0a33d99d0ebaa0e44f37ca176aafb35baab9ec7b"
+      },
+      "title": "H113三各自g的十八真载与大幅小载各自缺口",
+      "hLabel": "H106四阶/五阶两轴",
+      "h": "[H106/H113三真射线](notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md) 任意近保双核扰动有全W1–4，原octic余逆待返；两主轴work至少一真零才接W5。H113十八真载中.37/.75各严材>.3D，.75各独像正但g/厚失败；小负根.003误差4.27017e−6/材小。H116初reach待返；H112各新7及H117续；H100/H101自然返。",
+      "open": "- [H113十八真载](notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md)：三真g固定、0.003到.75各六载，非同载加密；.37/.75三者严材>.3D，.75独像全正/.37两者正但g和厚失败。最小小负根.003误差4.2701678e−6、样本厚裕量正而材仅约.0014。后继须同载空间时频真加密及真实宏载修形。",
+      "log": "root全文核0a33d99d及run46755681116/head a0152d3a487cf257fc82f604bcfda5d3c01e3080的三原job143030450966/143030451296/143030450744全部18条TRUE_OCTIC_MIXED_RAY_RETURN，三个不同g hash、接受数、两幅有理下界与实观均一致。官ray0 15545293463/104455B/d914d344c1db50df55c97a0575c52d73ba00ee67d4695195a72985a35a23f863，新75863032095ns；ray1 15545298882/98513B/053479383b347df940e1aa3b022604e4a60d25227b4d2d77da309ef93947ad2c，63331649000ns；ray2 15544857944/103433B/c349277515a16cc0859314a650e242655f5ff57471d07ce0c4c4dafaed0b65ee，77339455096ns。原static1591161247252ns另保；inverse任务另账。各0接受只是新载测量，不能当零计算；降低载不充加密。宏幅仍η18至2645及κ/球失败，小载最小η仍超1e−6；zero像下只未决，短载矩与有限标签timehull存各summary，不混为表内径差像证。尚无共同全部条件族。",
+      "index": "- [三不同原g上的十八个实际加载路径](notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md)：严格幅与g/厚实观分开，后续固定载精化。"
+    },
+    {
+      "key": "r935-fixed-load-spacetime-gram-refinement-on-eighteen-actual-octic-paths",
+      "message": "Refine all three Gram directions at fixed load and metric on the eighteen actual octic paths",
+      "map": {
+        "scripts/r935_material_and_time_newton_products_on_a_signed_octic_ray.py": {
+          "blob": "4de8d241ef8b8bfb324e49f06c8ca0c45ecbe170",
+          "bytes": 7464,
+          "sha256": "bf4f938dc4a4bbb202d8e2845f23bb532af33b3cfb8b0020b80a3eb3d4e401da"
+        },
+        "scripts/r935_refine_the_eighteen_true_octic_loads_with_all_coupled_gram_directions.py": {
+          "blob": "b5c0c23497414afe0b13cda91c2f7297d2fdd4c6",
+          "bytes": 12103,
+          "sha256": "1d04a8ab6801d5618b84c929a858e715a899a1fe0289f2fe67b38c786daaa7d1"
+        },
+        "computations/run-r935-eighteen-true-octic-loads-with-separate-metrics-and-coupled-spacetime-gram-refinement.json": {
+          "blob": "fd7dc7a01b26fa0556c3c9c195db4b539a150580",
+          "bytes": 5275,
+          "sha256": "ba185e4688e8f82dd3ad4b79fddbbdaf47fb569475b8c507154335edfde16f54"
+        },
+        ".github/workflows/visible-r935-eighteen-true-octic-loads-with-separate-metrics-and-coupled-spacetime-gram-refinement.yml": {
+          "blob": "cd89a05b01a1fdc02c1e95337237d83f6eb47f01",
+          "bytes": 3237,
+          "sha256": "ebc375e18dae07d6a09a5dcdef2a8c7b116224597732cae7fa2727768b92aa10"
+        },
+        "results/R935-a-coupled-three-gram-correction-at-unchanged-load-on-eighteen-octic-trajectories.md": {
+          "blob": "3dc451de4814c7dcc55443383f0d948aeff38e58",
+          "bytes": 4038,
+          "sha256": "b85c33d90f7bb9bee6277cfd768fdd5fcc0d9bcd4988f0e07409286bd09bdcb5"
+        }
+      },
+      "title": "H118十八真载各自g的空间时间频率真正加密",
+      "open": "- [H118同载三Gram精化](results/R935-a-coupled-three-gram-correction-at-unchanged-load-on-eighteen-octic-trajectories.md)：接三官档的18真态、各g/λ/[0,1]固定，径5→9→14、角20→29→44、时5→6→7和独网/时点同步加密，J/Jᵀ用所有XYZ列；宏载可另用保低二jet真实有理饱和，仍须实际材>.3D。连续时间hull限有限标签且为浮数。",
+      "log": "五件ec41a4bf641726e616d13d0c0b4c835abebe6ce9经finite_angle_restore唯一全文/关键依赖审通过，root最终cfg/WF和三最新自然官档逐核：15545293463/104455B/d914d344…/75863032095ns，15545298882/98513B/05347938…/63331649000ns，15544857944/103433B/c3492775…/77339455096ns，head a0152d3a，三独立g/各六个load、base/free字段准确。前缀嵌入高频列保旧真实态，J=zBᵀ+Bzᵀ、transpose的√2混合行/space-time scaling和权相符；六jobs分别三g×small/large，不借另一g。α=0原体，α=2^j−1的真分母只改二阶以上且低二jet不变，端系数dyadic保证重证对象一致；宏候选每改端真重证≥.3D，同一个@end才合旧证。三层真空间/频率/时间degree及LSMR容差加密，held网/时间另测，有限标签实timeBernstein只浮数范围。当前入口未有新精化结果，不以减载当成功或全M严证。",
+      "index": "- [十八真载固定g/载/区间的三Gram联合精化](results/R935-a-coupled-three-gram-correction-at-unchanged-load-on-eighteen-octic-trajectories.md)：真实频率/空间/时间三级和独立held，不混来源。"
+    }
+  ]
+}
