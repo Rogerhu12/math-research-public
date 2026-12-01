@@ -40,7 +40,9 @@ K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导�
 
 ordinary ray p全split KI、χ137=−、q双惰及pa∥q+1，whole usual检测、sameq W′unit、log/p整性及四普通方向均已付；原二阶仍单位×WγW′。两个Gaussian参考经整MC/JLK全等变Robert determinant给所有a的X·unit，relative核whole usual零；weight2真Cartan各η非挠。a1参考cyclo=(W−(W*/p)N)unit，原137乘Jq aug0，缺原Wγ的比较/非零。全部矩阵、Cκ费用和原式保[完整普通及Gaussian档](HANDOFF-before-api-original137-exact-opposite-local-selmer-20261201.md)。
 
-Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一格、中心非零已付；Castella每η判据可用，原GKS仍欠。新固定F:y²=x³+35x由严格AFE得analytic rank1；sameq四点真检测。g=θuvη、h=θwvcη⁻¹给137/7η²/5η⁻²/4795；h′=θwvη⁻¹给1/959η²/685η⁻²/35全部中心非零。两137标属于不同tensor，非零不可挪给原类。共轭h′四refinements的真GKS分别单支非晶且独立，含精确Katz临界Euler与2处cond2显式test；原h四exp*仍全0。另由完整Gaussian格AFE及Möbius本原筛，原137真Cartan genus点对几乎所有q的大odd本原角非挠；p>q^(2/3+δ)时全纯p角同样成立，q/137/双32/7测试全付。但特征0高度不能付ϖ-index或原Wγ模p，moving Kummer交集未证。固定−1 mod28筛已给≫x/logx个q/p、p>x^.67；删AFE异常后真纯p角原137点非挠，p无界。此筛仍未付p普通、χ137(q)负或moving Kummer。
+Gaussian三tuple原E137及三aux whole usual/中心非零已付；固定F35 analytic rank1。原h给137/7η²/5η⁻²/4795，共轭h′给1/959η²/685η⁻²/35并有四个独立非晶GKS；不能跨tensor挪用。Gaussian格AFE及固定−1 mod28筛给≫x/logx个q/p、p>x^.67原137全本原Cartan角非挠，仍不付原Wγ模p或moving Kummer。[全部固定扭曲、全角和局部test](HANDOFF-before-api-original137-exact-opposite-local-selmer-20261201.md)。
+
+固定q0/η0后换split研究p，原Teich A1=barψχ137τ分量analytic rank1、整个Q/I Sha有限。实际原GKS在(2,2,2)的cc log非零：Heegner双局部log、reversed Selmer零、原ψ137 MC在W=p控制均已付；W=0的原strict类和整深度仍缺。饱和B_p整模模p=E137[p]，p外Kummer全同、p两轴互反，得dim Sha(B_p)[𝔓]=d−2e；也是真O2p环域固定E137的τ分量。其消失足令原Sha[p∞]=0，尚未证。[完整三篇及档链](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)。
 
 原K−7环类域同正比例q/p还有真整格结果：全136/32/Hall迹S非挠，r=vX(S)<(p−1)/2；q一层quasi-canonical与Gauss高度排半阶。首存二项D_(r+1)S唯一下降非零正usual类，r偶；两固定±点在同q读满有限面，真transverse cocycle经PT迫strict q。第一阶r=0及其Sha像未付，不能以长轨道替代。详本轮证明及完整原Hall档链。
 
@@ -54,8 +56,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-minus23-split-q-distinct-euler-factors-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[minus23-octic-katz-complete-fourth-moments](results/R1082-two-complete-angular-moments-after-base-change-to-the-real-quadratic-field-of-discriminant-69.md)：八次Katz同q全标Artin乘积已整标定：λ行四阶unit，γ73行=unit·原Γ首矩平方，二行不可互换；E219 exact rank2且Sha[2∞]=0。 正文a92d3c82fe4a753093df4de63374c82a42022aae；执行端不可用期间依根8/17以Contents小文本发表。
+[minus23-split-q-distinct-euler-factors](results/R1082-a-split-auxiliary-prime-with-different-euler-factors-for-the-target-and-its-cubic-reference.md)：E219有sameq split KI的全标regular检测：原Γ两处whole H1零，bad迫其一阶0；三次参考真det FS两轴unit并由PT保λ或λ⁻¹本原。原Γ非零及HZ认同未付。 正文4f18a94cb20f5f2fc8b7ba3b9c047289524c4b40；执行端不可用期间依根8/17以Contents小文本发表。
