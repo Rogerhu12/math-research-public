@@ -105,3 +105,42 @@ For these labels put $\Delta_{ij}=|X_i-X_j|^2-|Y_i-Y_j|^2$, $W=\operatorname{dia
 **From $S$ to all labels.** Choose a rigid alignment attaining the weighted minimum, including the optimal translation. Its residual at any label has the form $L(z-\bar z)$ for a single linear map $L:\mathbb R^r\to\mathbb R^3$. The weighted mean squared residual equals $\|LC^{1/2}\|_F^2$, while the uniform squared residual is at most $r\|LC^{1/2}\|_F^2$ by the leverage inequality. This proves the stated bound. The more precise bound with $(\sum_{ij}w_iw_j\Delta_{ij}^2)^{1/2}$ in place of the maximum also follows. The known Euclidean isometric-approximation problem is treated in Alestalo, Trotsenko and Väisälä, *Isometric approximation* (2001). [Original paper](https://doi.org/10.1007/BF02773375).
 
 **Use on actual poses.** For an arbitrary full affine-span set of finite design weights, the same argument gives $\frac12 L_*\sqrt r(\sum_{ij}w_iw_j\Delta_{ij}^2)^{1/2}$ as a squared upper bound wherever $(z-\bar z)^\top C^{-1}(z-\bar z)\le L_*$. A leverage maximum checked only on one sampled cloud gives an upper bound only there. For a candidate motion of both true endpoint positions, the differential of the signed squared chord change $|Y_i-Y_j|^2-|X_i-X_j|^2$ contains $2(Y_i-Y_j)\cdot(\delta Y_i-\delta Y_j)-2(X_i-X_j)\cdot(\delta X_i-\delta X_j)$. Along a Cartesian line the additional finite term is exactly $|\delta Y_i-\delta Y_j|^2-|\delta X_i-\delta X_j|^2$. These rows can monitor possible macroscopic motion on the actual embedding. Exceeding the small necessary pair threshold alone supplies neither a $0.3D$ alignment lower bound nor a conclusion about the unlabelled images.
+
+## 6. Two affine contractions on the same labels
+
+Let $M$ be any compact label set, let $X,Y:M\to\mathbb R^3$ be continuous, and set $D=\operatorname{diam}X(M)>0$. Write $\delta=d_{\rm rig}(X,Y)$ and define
+$$
+ e_f=\min_{\|A\|_{\rm op}\le1,\ c\in\mathbb R^3}\|Y-AX-c\|_\infty,\qquad
+ e_b=\min_{\|B\|_{\rm op}\le1,\ d\in\mathbb R^3}\|X-BY-d\|_\infty .
+$$
+The translations in these independent fits may differ. The matrix balls are compact. Bounding the residual at one label also bounds the translation, so both minima exist. An orthogonal fit and its inverse show $\max(e_f,e_b)\le\delta$. In the other direction,
+$$
+ \boxed{\quad
+ \delta\le e_f+\sqrt{\frac38}\,
+ \sqrt{D^2-\big[D-2(e_f+e_b)\big]_+^2}.\quad}
+$$
+The same estimate with the two ends exchanged uses $\operatorname{diam}Y(M)$ and $e_b$ in the corresponding places. No surface regularity or thickness enters these inequalities.
+
+To prove the displayed estimate, take minimizing affine maps. For any two labels let $u$ be their difference at $X$ and $v$ their difference at $Y$. Then $|v-Au|\le2e_f$, $|u-Bv|\le2e_b$ and $|Bv|\le|v|$. In particular $|Au|\ge[|u|-2(e_f+e_b)]_+$. Take an orthogonal polar factor $Q$ of $A$, extending it orthogonally across its kernel when needed. In singular coordinates $0\le\sigma_i(A)\le1$ and $(1-\sigma_i)^2\le1-\sigma_i^2$, hence
+$$
+ |(Q-A)u|^2\le |u|^2-|Au|^2
+ \le |u|^2-\big[|u|-2(e_f+e_b)\big]_+^2 .
+$$
+The last expression is nondecreasing in $|u|$. This bounds the squared diameter of $(Q-A)X(M)$ by the expression under the square root. Any compact set of diameter $d_*$ in $\mathbb R^3$ has enclosing radius at most $\sqrt{3/8}\,d_*$. Indeed, the center of a smallest enclosing ball belongs to the convex hull of its contact points, by separation and translation of the center. Choose at most four such points with barycentric weights $\lambda_i$. Their common squared radius is $\frac12\sum_{i,j}\lambda_i\lambda_j|p_i-p_j|^2\le\frac12(1-\sum_i\lambda_i^2)d_*^2\le3d_*^2/8$. Incorporating the enclosing center into the rigid translation proves the estimate.
+
+Thus both contraction errors vanish exactly when the labelled configurations agree up to $O(3)$ and translation. For $0\le\epsilon\le1/4$ and $e_f,e_b\le\epsilon D$, one has $\delta/D\le\epsilon+\sqrt{3\epsilon-6\epsilon^2}$. At $\epsilon=1/40$ this gives $(1+\sqrt{114})/40<3/10$. Consequently $\delta\ge .3D$ requires **at least one contraction error strictly greater than $D/40$**. A value just above this necessary threshold leaves the requested amplitude undecided. A small forward error alone can coexist with a large rigid discrepancy, for example when $Y=\lambda X$ with $0<\lambda<1$.
+
+There is a finite form useful for spatial optimization. For vector loads $u_i$ at any finite set of labels impose $\sum_i u_i=0$ and $\sum_i|u_i|\le1$. Write $X_i=X(p_i)$, $Y_i=Y(p_i)$ and use the nuclear norm $\|\cdot\|_*$. Every such load gives the lower bound
+$$
+ e_f\ \ge\ \sum_i u_i\cdot Y_i-\left\|\sum_i u_iX_i^{\mathsf T}\right\|_* .
+$$
+The translation cancels and the support of the operator-norm unit ball at the indicated matrix is its nuclear norm, by singular value decomposition. This single support includes both orthogonal components. The same formula with $X,Y$ exchanged estimates $e_b$.
+
+If $e_f>0$, equality can be attained by at most thirteen labels. To see this, take a minimizing $(A,c)$. At its active labels put $n(p)=(Y(p)-AX(p)-c)/e_f$. The convex subdifferential of the maximum residual is the convex hull of $(-n(p)X(p)^{\mathsf T},-n(p))$ over the active set. Indeed the directional derivative is the maximum of the active directional derivatives, by compactness and the ordinary derivative of the norm at nonzero residuals. The displayed compact convex hull has that support function. Optimality under the closed matrix-ball constraint gives a convex combination of these vectors whose negative is a normal to the constraint; the objective is continuous on the entire finite-dimensional parameter space. The translation component of the normal is zero. Carathéodory's theorem in the twelve matrix and translation coordinates gives at most thirteen active labels and nonnegative weights $\lambda_i$ summing to one. With $u_i=\lambda_i n(p_i)$, the matrix $C=\sum_i u_i X_i^{\mathsf T}$ lies in the normal cone of the matrix ball at $A$. Thus $\langle C,A\rangle=\|C\|_*$, and the weighted residual identity gives equality. The zero load suffices for $e_f=0$. This also proves the reverse-direction finite characterization.
+
+For a spatial control with both endpoints affine, a fixed load gives a **concave** lower bound for the rigid discrepancy: the endpoint-dependent nuclear norm must change with the current positions. A prescribed lower level is a convex constraint. Equivalently require the linear inequality for every orthogonal matrix in the support; its most violated matrix is obtained by a $3$-by-$3$ singular value decomposition. A positive-semidefinite formulation uses symmetric matrices $P,Q$ with
+$$
+ \begin{pmatrix}P&C\\ C^{\mathsf T}&Q\end{pmatrix}\succeq0,\qquad
+ \tfrac12(\operatorname{tr}P+\operatorname{tr}Q)\le\sum_i u_i\cdot Y_i-\text{required lower level}.
+$$
+For completeness, an SVD $C=U\Sigma V^{\mathsf T}$ achieves the minimum trace with $P=U\Sigma U^{\mathsf T}$, $Q=V\Sigma V^{\mathsf T}$. Positivity tested on each pair of matching singular vectors with opposite sign gives the converse after summation. Choosing either direction independently is legitimate. Two positive levels at different times cannot be added. Finite labelled evaluations supply valid lower bounds for the complete labelled supremum. A small fitted residual supplies an upper bound only on the set actually covered, and conversion of a material lower bound to a lower bound divided by $D$ still requires an upper bound for the complete initial diameter.

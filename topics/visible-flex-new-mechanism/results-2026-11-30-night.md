@@ -400,3 +400,5 @@
 - R938 [平移真20及终端坏球](notes/2026-12-01-r938-twenty-updates-along-the-translating-bend-and-an-attained-terminal-contact.md)：真实同网改进，终实体须变。
 
 - R938 [两序短弦矩的空间传递与可动终端全幅预算](results/R938-both-normalized-short-chord-moments-after-a-spatial-change-of-shape.md)：完整公式、误差、全弦/厚度条件及严格两幅余量。
+
+- R940 [§6 双向仿射收缩误差、宏观必要阈值和13标最优载荷](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：完整自足证明。
