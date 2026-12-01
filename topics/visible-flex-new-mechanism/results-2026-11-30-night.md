@@ -298,3 +298,5 @@
 - [双势可积输运与外螺旋的精确物理切导消元](results/R940B11-two-material-gradient-branches-for-a-bending-frame-on-the-entire-surface.md)：完整局部定理及全局/实际曲面适用界。
 
 - [真实28后两端切平面与全监测最大Gram共同修复](computations/request-r938-repair-the-attained-tangent-frames-of-the-28-visit-coherent-sphere-20261201.json)：各实际后继条件和所有原拒因保留。
+
+- [实际非线性螺旋39与三个真末点峰](notes/2026-12-01-r938-thirty-nine-updates-of-the-nonlinear-helical-time-arcs.md)：完整两系数数组与原新账分列。
