@@ -99,3 +99,5 @@
 - [R1264](R1264-every-exact-single-frequency-circle-pencil-on-a-closed-surface-is-a-rigid-movie.md)：闭面单时间频率圆笔全部刚性；含退化中心、rank变化与全部材料标签，非一般flex阻碍。
 
 - [R1265](R1265-finite-physical-section-flattening-strictly-lowers-the-whole-film-gram-maximum.md)：真实椭圆截面和中心缩短给同初g整film Gram最大值严格下降；全厚度/两商保留，但非ppm、非收敛。
+
+- [R1266](R1266-a-regular-section-clock-and-complete-Cartesian-quarter-bank-data-for-the-four-spatial-collars.md)：正则截圈钟与全部实际Cartesian quarter-bank数据；全metric/管未付。

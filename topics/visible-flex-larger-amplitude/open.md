@@ -145,3 +145,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## ACTUAL203 — original Run162 audit is complete and fails its own predicates
 
 真实science3330于09:54:20 rc0，3×33+65+17及五整mesh完成；同g dense约.5617565、原normal quotient样本未过，machine floor/global reach/δE/全时证书均未成立。原完整raw15472967036及旧父15465355615、源/字/g/预算全保；原audit不再重复，继续159和新真实空间输入。详[完整实际结论](notes/2026-12-01-run162-original-complete-audit-failure-and-retained-full-state.md)。
+
+## R1266 — corrected clock and actual Cartesian quarter-bank input
+
+[完整手证](results/R1266-a-regular-section-clock-and-complete-Cartesian-quarter-bank-data-for-the-four-spatial-collars.md)排除原sin t clock的特定解析末相匹配，采用η=t/(50π)及正确.15η² reserve；四阶affine world return、真相邻chart比例及全二jet、任意三维bubble场均写明。求(36)固定g或一次设计(37)并冻结，继续付全bank嵌入/厚度；仅cutjets不冒保留整个未知正宽collar。
