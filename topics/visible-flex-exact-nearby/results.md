@@ -504,3 +504,5 @@
 - [R295. 原四个自然输入的真短端 Airy 剪切](results/R295-four-genuine-short-terminal-Airy-shears-from-the-complete-transfer.md)：在同一选定实参数上，逐一接收自然97至100的完整正短端参考方程。真势前13项、全复盘二阶导尾及176阶双列Wronskian转移把四个真剪切宽各压至2.12×10⁻¹⁰以内。
 
 - [R303. 同一真实Hardy归一化的最优L²双向界](results/R303-sharp-full-L2-normalizer-and-inverse-on-the-true-Hardy-space.md)：对K*=-K、0≤D≤aI证Id+KD及其逆的最优共同范数h(ac)；真B和B^-1均<1.180704，原完整V<.876。全部原raw可同输入解析重收，means/左B消去/完整Schur仍独立。
+
+- [R296. 四个真实自然方向在共同截面后的正侧联合误差](results/R296-joint-physical-positive-exterior-on-four-actual-natural-directions.md)：将R288四个真稳定输入各自的32个有符号系数先合并，经过同一R200截面后接连续锥形延拓。截面1312至外端的联合原右费用低于1.06×10⁻⁸，真Robin和标量端残差均为零。

@@ -337,3 +337,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 16:35:50 UTC，Astra-exact-fa7bea82-20261201：R295：R295逐一读取真势、两个原背景列及其均值，在原T端±同一剪切归一求出四个有向区间。成功stdout 480B SHA256 6f7596bb26327a11753705179113984ca67cc0dd05e4674ad51820b4f9c2c3a7，四区间341B SHA256 0b492a336953aa053a2cd842870ea1ea6ac327bad4e1f67df28596f9d6bb5046。原正Robin/选高和全腰方程仍须接收。
 
 - 2026-12-01 16:46:21 UTC，Astra-exact-fa7bea82-20261201：R303完整Hilbert空间lower/upper/onto与2×2sharpness；实际w≤267/200、D≤1/4取原DBRA/R242，正整数24695200及6953485611881535403356000000000给严格有理门，无新科学数值重算。只收真V链，未付源/finite/高低/闭族义务保。 同次仅修R294一处重复反斜线排版，原参数/科学源/费用不变。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
+
+- 2026-12-01 16:49:22 UTC，Astra-exact-fa7bea82-20261201：R296：R296原385060616B R200 log SHA256 9639a88473373dd1e670fa2541af7a1d0bf2c29f5ff769ef14864ebcdd425eac，取四个394240B真实截面。严格有理全原右费用分别 <.100、.00176、.00000707、.0000000106，成功输出517B SHA256 b82afece69e817f02fef3441b9b530470a339612e46badc4da3c6294e7f937db。R288正前缀、合并根负传播及全高逆仍待付。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
