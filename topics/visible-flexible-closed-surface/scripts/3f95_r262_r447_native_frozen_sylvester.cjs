@@ -15,11 +15,11 @@ const flat=rationalAndBinary(3,25,.12);
 const rc=rationalAndBinary(101,100,1.01);
 const rf=rationalAndBinary(28,25,1.12);
 const hex=a=>crypto.createHash('sha256').update(a).digest('hex');
-function physicalNative(j,r,u){
+function physicalNative(j,r,u,flatSheet){
   const [s,c]=C.sincos(u),er=[c,s,Z],et=[I.neg(s),c,Z];
   const v=j===4?flat:I.neg(flat);
-  return [undefined,I.scale(er,v),I.scale(et,r),[Z,Z,Z],I.scale(et,v),
-          I.scale(er,I.neg(r))];
+  const tangents=[undefined,I.scale(er,v),I.scale(et,r)];
+  return flatSheet?tangents.concat([[Z,Z,Z],I.scale(et,v),I.scale(er,I.neg(r))]):tangents;
 }
 function receipt(field,rank){
   const bytes=Buffer.alloc(8*field.coefficients.length);
@@ -30,8 +30,8 @@ function receipt(field,rank){
   const arc=A.canonicalArc(A.gauss32(),I.real(field.root_outer)),delta=C.make(field);
   const endpoint=I.real(field.phase_end),split=(n,k)=>I.mul(endpoint,I.rat(k,n));
   const times=Array.from({length:8},(_,i)=>[split(8,i)[0],split(8,i+1)[1]]);
-  function query(j,x,u,r,h){
-    const q=arc.jets(j,x),n=physicalNative(j,r,u);
+  function query(j,x,u,r,h,flatSheet=true){
+    const q=arc.jets(j,x),n=physicalNative(j,r,u,flatSheet);
     return {nativeLater:n,nativeZero:n,changeLater:delta.six(q,u,h).world,
             changeZero:delta.six(q,u,Z).world};
   }
@@ -41,9 +41,9 @@ function receipt(field,rank){
     const x=j===4?I.div(I.sub(rc,O),flat):I.div(I.sub(rf,rc),flat);
     let upper=0n;
     for(const h of times){
-      const data=query(j,x,u,rc,h);
+      const data=query(j,x,u,rc,h,false);
       // Only position tangents are used at a marked center. Its coincident
-      // native tangent derivatives agree at all phases after frame alignment.
+      // native tangents agree at all phases after frame alignment.
       const box=G.GramOnBox(data),val=G.upperNumerator(box,den);
       if(val>upper)upper=val;
     }
