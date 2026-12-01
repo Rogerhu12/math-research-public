@@ -32,11 +32,11 @@
 
 - **Run161** 原264列/23496系数/三精度/32256×98及全部原科学/行政预算不变，等159真实F3；保持 INACTIVE，不提前首派、不把其他 run 父态冒充原输入。[完整协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
-- **Run160** 原 S ab0349d391b7007facf9c58a3c7d96ca6a8e3343/A2 a3082b5003d74d56ed3424229675ed5da7918225/O e60877cb…，root46608349857。unit5真完整 raw15511752435与ledger2150400B保留，唯一unit6/46694146659自16:43:35科学PID3389续算；1536已评/1128负/408未决/512待只是原父计数，不能称证书完。原unit1、unit2报告均已通过独立公共reader完整读：unit2科学PID3861 rc0、上传HTTP404、真实ledger1232896B、256新/总768盒等分别记录，未重算或据job绿灯推断。[全producer](notes/run160-continuous-certificate-46608349857.json)。
+- **Run160** 原S/A2/O与root46608349857不变。unit6已保存真full15518117561/29709166B与ledger2461696B；17:38:43实际只派unit7/46705551959，科学3924于17:40:07.580490续算。原父1792评/1316负/476未决/256待不是unit7新增值；完整算法仍未完。旧unit1/2原异常/reader身份和全父保。[全producer](notes/run160-continuous-certificate-46608349857.json)。
 
 - **Run163** 原 S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e/A1 a3010f44b1cf3d61b83774b1273dd241142edb03、root46643287633。十一设计真正完整，00/job142627816135没有full raw；旧PID7793不再冒活。原check完整3100B、annotation完整467B已读，平台实际报告托管runner失联，不能据此臆定CPU/OOM/网络具体原因或科学退出码。原协调器保control15515051505、dispatch receipt15515151403而未续派。正编独立A2行政恢复：只对缺失00从相同原输入完整D1–3重建，明确不是96/160检查点恢复；十一完成原件保留，后续仅用真实新00父态续接，直到十二真完才走原refine。[全producer](notes/run163-periodic-torus-46643287633.json)。
 
-- **Run164** S3c82e6c479a9b360b50c64948f1fa7647e1a4691/A0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae；唯一原46688370893，17:14全producer实见12科学PID、尚无完整步骤报告。main首启request保持INACTIVE，全部原D/F/audit/五mesh预算继续；不重复首派。[全协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。
+- **Run164** 原S3c82e6c4…/A0e3a44e3…不变。唯一46688370893在18:28:46全producer中，各科学rc仍null：00/01/02/03/04/06/09/10原D1末32/96、11末64/96，05/07/08原步骤报告仍null。没有完整设计或freeze；main首启INACTIVE、原所有预算继续。[全producer](notes/run164-rank-one-torus-46688370893.json)。
 
 - **Run165** 实际 S2d1ef93eab63b63fc9ae9751b0b72ac724137d1b、独立A3d7c6d8267eb38764f2658dc20238c0598672e27。新control精确A，新launch1d8a1827…先上完整intent15520511815，再由真实CLI唯一首派46708577809；bootstrap46708501803完整21999B log已读，真实receipt15519667261。17:57:53完整producer实见12个科学子PID、rc均null、原步骤/stream尚无报告；18:16 API仍12job运行。11全源参、12D1–3、一次原固定g、全部F/audit/五mesh与零outer微轨迹恢复均不减。bootstrap成功不冒科学成功，main首启request仍INACTIVE。[全producer](notes/run165-closed-laurent-sections-46708577809.json)。
 
@@ -63,3 +63,5 @@ Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense
 ## Run163 — 独立单00恢复行政A2
 
 六个最终行政件已完整静阅：原A1/S/十一完成父独立核，第一次只重建真实丢失00的全部D1–3，不冒原96/160恢复。公共executor先整核十一原ZIP/全check注解，随后仅接实际00父；全部十二真完才原standard refine/唯一freeze。新增checks:read已逐字核，common仅NFF立即pull先于journal；长原件读取也实际每小时核规则。main spec仍INACTIVE，A2由本真实ordinary commit确定后才独立新ref/唯一CLI首派；尚无child/PID新声明。[完整协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。
+
+219六个真实ordinary提交及67次NFF即时rebase、165唯一CLI首派/十二实际科学PID、159最后05原D3、160unit6→7原链及164真实D1全身份见[本次完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。220三证明全blob/独立main commit已核，220原全log待native恢复后先metadata再整读；不得虚写读完或据job绿灯判断原预算完成。

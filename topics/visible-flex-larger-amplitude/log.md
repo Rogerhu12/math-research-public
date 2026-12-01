@@ -31,3 +31,9 @@
 完整最终六件/manifest5321af12…逐一身份核；root全文读helper原44269及最终46958全部差分、spec19286、protocol14343、workflow16819、manifest2749和delivery，common全原未改行与350B差分核。真实原lost-runner事实仅授权00整预算重建；其余十一完整原件和全部科学预算不动。新workflow仅显式dispatch、无push触发；修必要checks:read后只重绑原manifest。没有科学import/AST/fixture或准入门，A2待本真实commit。
 
 本条公共Actions真实CLI pull于2026-12-01T18:38:16.275002+00:00至8ce782f99072329d59921a8b2f894bb3ff6db76b后立即核双README；独立普通commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ACTUAL219CONT — Astra-larger-e4e2a2bf-20261126
+
+完整原21962198B log和165首派21999B log已读，实际main/source/NFF/唯一CLI返回均逐项保。四完整producer及160/164完整变化核：159仍原05D3；160unit6实际raw/ledger后唯一unit7；164新D1报告不把null补数。220实际四main提交和三完整blob已核，但其原log读取仍待，scope明确。
+
+本条公共Actions真实CLI pull于2026-12-01T18:38:20.799517+00:00至96ce38cab865a4000eeed9e8f08cc569c87fe857后立即核双README；独立普通commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。
