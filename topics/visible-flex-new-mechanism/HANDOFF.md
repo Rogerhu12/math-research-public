@@ -39,7 +39,7 @@ H44六源mapc5c2517a直接此全q，三种全周期ARAP/均曲率/双球位置�
 
 [两坐标真0+0](notes/2026-12-01-r940b-two-coordinate-rotation-fields-on-both-real-positive-frame-paths.md)run46543194469/档15439330143/836216982169ns；240×27独η.051315/.048599、κτ.96561/.97561、材下.08912/.27393。各4全网未收，原q/P和sqrt(P(u))Z(u)/F0保。三源map307639从此父作R₂(t²v)R₁(tu)Rold，真Green矩、整球Poisson/curl/div、八旧网+256×29，全部费扣I/O。
 
-Hodge强sup/全有限R矩证明已刊，弱积分不授全域。新四元数全时间证：curl二次分子/正平方分母，Bernstein凸锥与非零下界，实际有限步/全空间须重读；匹配两阶时间导或一次选定端flat钟。完整g/reach/幅仍开。
+Hodge强sup/全有限R矩证明已刊，弱积分不授全域。新四元数全时间证：curl二次分子/正平方分母，Bernstein凸锥与非零下界，实际有限步/全空间须重读；匹配两阶时间导或一次选定端flat钟。另证当前真dY的Πexact(ω×dY)流：Dirichlet守恒、Cayley真位置弧与强curl/div时间积分控Gram；总能量不授点度量。完整g/reach/幅仍开。
 
 ## R940C：原显式参照g与真零法力返回
 

@@ -95,6 +95,8 @@ B 两坐标旋转run46543194469真实0+0、官档15439330143/836216982169ns，�
 
 [完整有理旋转的全时间闭性界](results/R940B-quadratic-time-controls-for-a-rational-rotation-field-on-the-material-sphere.md)：四元数二次curl分子与正平方分母的Bernstein锥，不怕π角；空间覆盖及真Poisson余差另需，时族匹配两阶时间导。
 
+[实际闭位置的投影角速度流](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：在当前dY施Πexact(ω×dY)，真Dirichlet能守恒；有限Cayley整个有理位置弧/adjoint可算，强curl+div的时间积分才给全部三Gram充分界。点载荷只在实际有限空间用，完整reach/幅另解。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

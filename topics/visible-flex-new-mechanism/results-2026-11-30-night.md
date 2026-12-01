@@ -97,3 +97,5 @@
 - [整个stadium材料的非扩张周期运动](results/R935-a-nonexpanding-motion-of-the-full-stadium-material-with-both-disk-boundary-values.md)：真实双盘/首形保留，任意ε的光滑上度量族；下度量和全部嵌入厚度仍独立求。
 
 - [H43首真实34次修形](computations/r935-h43-initial-stadium-fixed-form-34-spatial-updates-20261201.md)与[全周期空间位置求解](results/R935-a-periodic-global-position-solve-with-a-free-intermediate-upper-disk-translation.md)：从真末q接完整ARAP与C²时空场，放中间上盘平移、保首相和半转材料。
+
+- [实际闭位置的能量守恒角速度演化](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：精确与Galerkin全族、Cayley连续位置、有限材锚adjoint及强误差时间积分。
