@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p0上mathfrakA=t+1−3m零面普通排除，权头可逆** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md)。唯一全七原QQ[c]计算22低身份、30除法/七整除、gcd3而固定S14成员及两完整ordinary身份；全原支持/恢复/两个互素CRT/实际BC/q下降返1。0.114281667s/0/RSS23228KiB，成功不播；其余p0仍开。
+
 - **整个p0 q开图mathfrakA=t+1−3m零面：普通两块CRT与全七原单变量输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-t-plus-one-minus-three-m-zero-ordinary-CRT-seven-original-univariate-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-t-plus-one-minus-three-m-zero-ordinary-CRT-seven-original-univariate-input.md)。原P0两互素块与实际BC运输给m1/t2整c线；真N2/P2恢复F/D并付所有支持因子。rho4统一全七分子度≤14，固定S14，原低/高/尺度/两CRT厚度全保；唯一新FIRST登记，尚不预判整面排除。
 
 - **平方列第二厚面真P1/P2：切向单位、e k′与eE8普通来源；整临界面初始两位置32维** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md)。完整ψ²与有限差商付X/Y、平方误差付Tdot；真P1保γ³给eχ，原固定K判别式给eE8。两厚N0法向及全H1保；另Jcrit仅由E8²和首一二次给(w,r)初始32，全部物理余源继续，0执行。

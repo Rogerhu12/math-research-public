@@ -7,11 +7,11 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 6ba7ffff481ce01097289451a559835d80dc0be6（2026-12-01T04:53:56.776841+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4190.json)。
+- **最近实际 pull / 已读规则提交：** 45746a3766ab229347af7165b9daf3730a8c7673（2026-12-01T05:04:31.518183+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4191.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 4190新A0七原S14 FIRST登记后唯一运行；源4ab1cd0/输入701371，未预跑。4184/4170全成不播；4171及旧冻尾不续。本地不可用，私库04:02:53真pull/reada2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，规则/QUEUE准确。
+- **执行环境：** 无数学运行。4190唯一全成0.114281667s/0，七源gcd3/S14成员/全原返，成功不播；4184/4170同，4171旧尾冻。私库05:00:40真pull/read7abce6dfaf53f165683ecbbfffcb6ad8be6bf996，新16已读/QUEUE准确；本地不可用，API/runner续。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-Azero-seven-original-FIRST-4190-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-Azero-seven-ordinary-exclusion-4191-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4190新A0七原c源全14次/固定S14首次登记；整pq0已4188闭，q仅p0付，4185 Junit，实际A2,-6高源续。4189 strictsum2 JL真P12付X/Y/Tdot/eχ/eE8，Jcrit保E8²/两位置初始32，双厚/外秩4续。4186 m0/X0首一y3/非零纯t≤280，整t2/t半/K2闭，ν²/八源/kB0续。4181/4177旧呈示保；4175等边闭；4171冻。
+- 外均值5：4191整A=t+1−3m零面七原S14普通闭，A/q/J只p0已付，续一般权/实际A2,-6高源。4189 strictsum2 JL真P12付X/Y/Tdot/eχ/eE8，Jcrit保E8²/两位置初始32，双厚/外秩4续。4186 m0/X0首一y3/非零纯t≤280，整t2/t半/K2闭，ν²/八源/kB0续。4181/4177旧呈示保；4175等边闭；4171冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

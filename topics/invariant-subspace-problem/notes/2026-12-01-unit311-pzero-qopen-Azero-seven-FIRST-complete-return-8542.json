@@ -1,0 +1,119 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "publication": 4190,
+  "runId": 46579028942,
+  "jobId": 142408634762,
+  "runAttempt": 1,
+  "registration": {
+    "status": "pushed",
+    "commit": "3eff33bf5030230123dfc0bed265d153ed949244",
+    "utc": "2026-12-01T04:54:00.627087+00:00",
+    "attempts": 1,
+    "number": 4190,
+    "lastRulesReadCommit": "6ba7ffff481ce01097289451a559835d80dc0be6",
+    "files": 13,
+    "Hbytes": 9626,
+    "Obytes": 29831
+  },
+  "preMathPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "3eff33bf5030230123dfc0bed265d153ed949244",
+    "utc": "2026-12-01T04:54:09.340285+00:00",
+    "rules": {
+      "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261201-unit311-pzero-qopen-Azero-seven-full-original-S14-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "3eff33bf5030230123dfc0bed265d153ed949244",
+    "sourceSha256": "5ef3a0072cf1eb54ad55c62d458ce4c3dfb66444701854af92cebb9c9683195b",
+    "sourceBytes": 9690,
+    "inputSha256": "600fa6adfe9142e2ab908adeead316f9dfbdfabf77dbf76e53a7b0e12edbecd3",
+    "inputBytes": 4909,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-12-01T04:54:09.540338+00:00",
+    "endUTC": "2026-12-01T04:54:09.654779+00:00",
+    "elapsedSeconds": 0.1142816670000002,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 23228,
+    "stdoutBytes": 1066,
+    "stdoutSha256": "8357378f240cafd57014d766934e911e542087f6bfd630d029022a432e4700e0",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "returnedMetadata": [
+    {
+      "elapsedSeconds": 0.04677466500004357,
+      "fixedTarget": "(b*c*Jp*Zp)^14",
+      "invocation": "ISP-8542-20261201-unit311-pzero-qopen-Azero-seven-full-original-S14-first",
+      "lowIdentities": 22,
+      "originalDenominatorPowers": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "rawDegrees": [
+        13,
+        13,
+        14,
+        14,
+        14,
+        13,
+        13
+      ],
+      "rhoPower": 4,
+      "rows": 7,
+      "stage": "ALL_SEVEN_ORIGINAL_QQ_C_ROWS_AND_COMPLETE_LOW_IDENTITIES_RETURNED"
+    },
+    {
+      "allSevenDivisibilities": true,
+      "allSevenRowsProcessed": true,
+      "certificateBytes": 25435,
+      "certificateSha256": "b91cb4c1c4001e6dc199f142182f786f2aee21b8a4ff0be88676842b91ee9278",
+      "coefficientPayloadSaved": false,
+      "elapsedSeconds": 0.07493472100003373,
+      "fixedTarget": "(b*c*Jp*Zp)^14",
+      "gcdDegree": 3,
+      "invocation": "ISP-8542-20261201-unit311-pzero-qopen-Azero-seven-full-original-S14-first",
+      "ordinaryGcdReturn": true,
+      "ordinaryTargetReturn": true,
+      "originalReturn": "4183 full six low recovery; 4185 J unit; whole A CRT; F/D profiles; old support units; all seven originals",
+      "peakRSSKiB": 23228,
+      "polynomialDivisions": 30,
+      "stage": "FINAL_ENTIRE_PZERO_QOPEN_AZERO_ORIGINAL_ORDINARY_UNIT",
+      "targetMember": true,
+      "targetRemainderDegree": -1
+    }
+  ],
+  "proofInputBlob": "baaca929cd1de245781fe19e1d315df2494dde23",
+  "proofInputSHA256": "365f29eb07b0056460b9f25f7a5cadd6eefc5aadc609ab302d95860409d30d5d",
+  "sourceBlob": "4ab1cd009a1fe2dcdf51bf285e76eba2f9253522",
+  "inputBlob": "70137110efb2f8b155afb2561b294934d42c9766",
+  "mathematicalExecutions": 1,
+  "complete": true,
+  "noUnreturnedMathematicalTail": true,
+  "neverReplay": true,
+  "ordinaryResult": "fixed S^14 is a literal member of all seven original cleared QQ[c] rows; gcd degree3, not asserted1; original paid support and whole CRT return1",
+  "coefficientDataSaved": false,
+  "priorRegistrationStop": {
+    "runId": 46578683118,
+    "jobId": 142407482399,
+    "reason": "new root rule17 diff; before publication/Python setup/math; zero mathematical invocation"
+  }
+}

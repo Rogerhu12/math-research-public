@@ -1,0 +1,40 @@
+{
+  "number": 4191,
+  "message": "isp: exclude whole A-zero weight face with full seven-source S14 ordinary return (4191)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-Azero-seven-ordinary-exclusion-4191-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-Azero-seven-ordinary-exclusion-4191-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 无数学运行。4190唯一全成0.114281667s/0，七源gcd3/S14成员/全原返，成功不播；4184/4170同，4171旧尾冻。私库05:00:40真pull/read7abce6dfaf53f165683ecbbfffcb6ad8be6bf996，新16已读/QUEUE准确；本地不可用，API/runner续。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4191整A=t+1−3m零面七原S14普通闭，A/q/J只p0已付，续一般权/实际A2,-6高源。4189 strictsum2 JL真P12付X/Y/Tdot/eχ/eE8，Jcrit保E8²/两位置初始32，双厚/外秩4续。4186 m0/X0首一y3/非零纯t≤280，整t2/t半/K2闭，ν²/八源/kB0续。4181/4177旧呈示保；4175等边闭；4171冻。"
+    ]
+  ],
+  "openReplacements": [
+    [
+      "**4183整个p0 q开图及4190新mathfrakA0输入：** [六低仿射/真N2](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)用已付δ恢复B/C/ell同Y线、κq=q*δ与w=βδ，全部六低普通双向；真N2=D(J0−JF)，真P2保T1²，J已由4185付。七余/原p/rawD/尺度/∞及实际A2,-6全保。[4190整个mathfrakA=t+1−3m零面的新七源输入](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-t-plus-one-minus-three-m-zero-ordinary-CRT-seven-original-univariate-input.md)用真P0的(m−1)(2m−1)普通CRT和实际BC运输，只剩m1/t2整个c线。Jp12c²−6c+1付，N2恢复F，真P2付D=−bZp/(2Jp)，Zp16c²−18c+1因此付；全部七原源同时用rho4清分母得QQ[c]全次数≤14，固定目标(bcJpZp)^14。源4ab1cd0/输入701371/证明baaca929预先完整登记，首次运行中；未预判成员/空性，不续4184或其它旧尾，完整原差/两CRT厚度/真实高系数保。",
+      "**4183/4190/4191整个p0的新权头mathfrakA=t+1−3m已付款：** [六低仿射与真N2](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)全普通恢复保D/d/F/mean/T1²，J由4185付，q由4188仅整个p0付。[4191整mathfrakA0七原源普通排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md)用真P0两互素块和实际BC运输给m1/t2整c线；N2/P2真实恢复F/D并付Jp/Zp，rho4全七QQ[c]分子degree13,13,14,14,14,13,13。唯一run46579028942/job142408634762 0.114281667s/0，22低身份/30除法/七整除，gcd三次但固定(bcJpZp)^14成员，两个全raw ordinary身份完整；RAM25435B/SHA b91cb4c1c4001e6dc199f142182f786f2aee21b8a4ff0be88676842b91ee9278。源4ab1cd0/输入701371/[回执](notes/2026-12-01-unit311-pzero-qopen-Azero-seven-FIRST-complete-return-8542.json)，成功永不重播。原支持逆/全部差/两个CRT/nil/q下降给1∈(I,p,mathfrakA)，头只在p0付，仍续其余权及真实A2,-6全高源；未称p0/一般311空。"
+    ]
+  ],
+  "indexEntry": "- **整个p0上mathfrakA=t+1−3m零面普通排除，权头可逆** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md)。唯一全七原QQ[c]计算22低身份、30除法/七整除、gcd3而固定S14成员及两完整ordinary身份；全原支持/恢复/两个互素CRT/实际BC/q下降返1。0.114281667s/0/RSS23228KiB，成功不播；其余p0仍开。",
+  "logLines": [
+    "4191刊整mathfrakA0 ordinary排除7f66aef1813126262cab9063ba2ffb3c34f1d398，7762B/245/SHA5cc042468ce3dfb2fbce9e655bf92933f65e3190430bcce4a5571b2631821aec，完整小回执cf6ff545fea1bace4c0fad5bf1f7bf5976dd065a。4190源4ab1cd0/输入701371/证明baaca929原字节不变；run46579028942/job142408634762/attempt1于04:54:09.540338→04:54:09.654779，0.114281667s/0/RSS23228KiB/stderr0。",
+    "唯一调用全22低原身份、全7raw degree13,13,14,14,14,13,13/den4,4,4,4,3,3,3完整，30poly divisions/全部七整除。monic gcd次数3，不称gcd1；固定S14=(bcJpZp)^14余数0，g及target全部七raw QQ[c] cofactor字面验证。RAM完整25435B/SHA b91cb4c1c4001e6dc199f142182f786f2aee21b8a4ff0be88676842b91ee9278，stdout1066B/8357378f240cafd57014d766934e911e542087f6bfd630d029022a432e4700e0，两小完成记录；系数不保存，成功绝不重播。",
+    "原N2/P2恢复的Jp/Zp支持和完整F/D差给S逆，有限S14几何和全部七原源返ordinary1；真P0两互素块/实际BC运输与完整乘子拼回保nil，4188 q旧逆再下降整个p0，得1∈(I,p,A)。原Araw=u+v−3mraw与规范A按原p/旧u的完整尺度费用返回，未关闭其它p0权/实际高源。4190最初run46578683118因新root17在注册/Python/math前退出41，已读93371差及更新helper两pin；之后才唯一数学，不列旧重试。",
+    "4190注册pull/read6ba7ffff481ce01097289451a559835d80dc0be6于04:53:56.776841，首推3eff33bf5030230123dfc0bed265d153ed949244于04:54:00.627087；pre-math真pull/read同3eff于04:54:09.340285，新root7995ed4/topic5fbd905无差异。私库04:58:38真pull/read71cbf8c仅新16已只读差，更新只读helper后05:00:40.642472真pull/read7abce6dfaf53f165683ecbbfffcb6ad8be6bf996，README ed9da425不变/目标QUEUE精确且clean，run46579823853/job142411257535。继续m0X0真kB整面稿、strictsum2真实位置和p0高源；ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md",
+      "blob": "7f66aef1813126262cab9063ba2ffb3c34f1d398",
+      "sha256": "5cc042468ce3dfb2fbce9e655bf92933f65e3190430bcce4a5571b2631821aec"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-pzero-qopen-Azero-seven-FIRST-complete-return-8542.json",
+      "blob": "cf6ff545fea1bace4c0fad5bf1f7bf5976dd065a"
+    }
+  ]
+}
