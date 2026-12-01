@@ -1,0 +1,206 @@
+{
+  "schema": "run99-run128-complete-original-generation-retirement-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "detached_only": true,
+  "basis": {
+    "main": "1955a85822d97744fc8836a19d5e734b38490518",
+    "root_tree": "526e8b899e3f6db706bb6d5e30af7ec0a2ade64f"
+  },
+  "instruction": "Root owns ordinary CLI publication and all refs. These are prepared complete detached texts, not actual consumed capacity.",
+  "attachments": [
+    {
+      "role": "root15 generation-chain hook: preserved Run116 plus exact Run99 and four known-natural-failure Run128 outputs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 15555,
+      "sha256": "1a9ef48c1541961377bcb897397b5b85790fa8ef75f997e2f26492d314ea18e9",
+      "git_blob_sha": "3a3cec50a18591ec7175dc725f55a053df2eb7fc"
+    },
+    {
+      "role": "Complete Run99/Run128 actual generating-source and natural-return qualification",
+      "path": ".github/publication/visible-larger/run99-run128-generating-source-review.json",
+      "name": "run99-run128-generating-source-review.json",
+      "bytes": 39710,
+      "sha256": "117cf8e34d494bb2a46e980936ca3f44be1293273488b2c6570c9d08d7d5b615",
+      "git_blob_sha": "77cdafd75e83f6c631218d5bf4261996a92460d7"
+    },
+    {
+      "role": "Root's complete122-version current/prepared consumer scan and whole Run135 role review",
+      "path": ".github/publication/visible-larger/run99-run128-complete-consumer-review.json",
+      "bytes": 93564,
+      "git_blob_sha": "1e3884882b51e4c4de639c193b01b8359091d3f0",
+      "sha256": "9b461f6abecee09e37ad6216932fa663f277b7f1284ac6fb2cb21d345a8263a7"
+    },
+    {
+      "role": "Complete bounded real-consumer scope and independent Run135 historical-role supplement",
+      "path": ".github/publication/visible-larger/run99-run128-consumer-role-supplement.json",
+      "name": "run99-run128-consumer-role-supplement.json",
+      "bytes": 38876,
+      "sha256": "7449f599f12f671341c51f15d14abbe29b42d204f5c6be4c6dacd2203326921c",
+      "git_blob_sha": "898118b758683afdd3e4e3e7115b1011e147aae3"
+    },
+    {
+      "role": "Run99 complete unchanged generation binding and original/current whole history manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json",
+      "name": "2026-12-01-run99-completed-reports-manifest.json",
+      "bytes": 5858,
+      "sha256": "181577e52d821a58c65f82e7a5de589dad00f8dd383bbd5ec44d31c3a94544b6",
+      "git_blob_sha": "5590139e672146e1376ec9f08d4c87f68c64e486"
+    },
+    {
+      "role": "Run128 complete unchanged generation binding and original/current whole history manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-reports-manifest.json",
+      "name": "2026-12-01-run128-completed-reports-manifest.json",
+      "bytes": 8458,
+      "sha256": "345c6b446d3f2919cf1552e24ca118e20454009293aa7328fda1170881d97436",
+      "git_blob_sha": "143fa0642c319142e748ee3b67ea8264ed78e1a0"
+    },
+    {
+      "role": "Shared optional exact whole Git-history reader for Run99 and Run128; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run99_run128_completed_reports.py",
+      "name": "restore_run99_run128_completed_reports.py",
+      "bytes": 3669,
+      "sha256": "dde14163a9206ef98c96ac436e4b341b0daa647a9f75c7d3b4cc1dd102a0a0c6",
+      "git_blob_sha": "5b306ec65283c1622cd97df06e76d135e6d5517d"
+    },
+    {
+      "role": "Shared complete Run99/Run128 original input, actual outcome and whole-history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-run128-completed-report-retirement.md",
+      "name": "2026-12-01-run99-run128-completed-report-retirement.md",
+      "bytes": 4095,
+      "sha256": "4e4ac9b3eb941bc52b94c15978423291f9794521acbd438860153c01066b9f12",
+      "git_blob_sha": "037838c5d4107e423ee0c80566faf8964fa14123"
+    },
+    {
+      "role": "Run99 complete source/parameter and exact historical-output root15 retirement qualification",
+      "path": ".github/publication/visible-larger/run99-completed-report-retirement-spec.json",
+      "name": "run99-completed-report-retirement-spec.json",
+      "bytes": 53252,
+      "sha256": "02c126943822ddf72e6d5959ae385d66f80980e319396ea07af15fc862a4ad89",
+      "git_blob_sha": "3629c107044eadbe9f5ce01aa0b5c34f7e8dc2be"
+    },
+    {
+      "role": "Run128 complete source/parameter and exact historical-output root15 retirement qualification",
+      "path": ".github/publication/visible-larger/run128-completed-report-retirement-spec.json",
+      "name": "run128-completed-report-retirement-spec.json",
+      "bytes": 42120,
+      "sha256": "f7ae1196078985fac6590e219d5d94b4747fe722e73646180ae397f071ed069c",
+      "git_blob_sha": "f8492ee4dfb4ebe775608a9d133a2a857dfb8393"
+    }
+  ],
+  "ordered_publication_items": [
+    {
+      "name": "Run99 original ended-report root15 retirement",
+      "files": [
+        {
+          "role": "Run99 complete unchanged generation binding and original/current whole history manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json",
+          "name": "2026-12-01-run99-completed-reports-manifest.json",
+          "bytes": 5858,
+          "sha256": "181577e52d821a58c65f82e7a5de589dad00f8dd383bbd5ec44d31c3a94544b6",
+          "git_blob_sha": "5590139e672146e1376ec9f08d4c87f68c64e486"
+        },
+        {
+          "role": "Shared optional exact whole Git-history reader for Run99 and Run128; no science",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run99_run128_completed_reports.py",
+          "name": "restore_run99_run128_completed_reports.py",
+          "bytes": 3669,
+          "sha256": "dde14163a9206ef98c96ac436e4b341b0daa647a9f75c7d3b4cc1dd102a0a0c6",
+          "git_blob_sha": "5b306ec65283c1622cd97df06e76d135e6d5517d"
+        },
+        {
+          "role": "Shared complete Run99/Run128 original input, actual outcome and whole-history recovery explanation",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-run128-completed-report-retirement.md",
+          "name": "2026-12-01-run99-run128-completed-report-retirement.md",
+          "bytes": 4095,
+          "sha256": "4e4ac9b3eb941bc52b94c15978423291f9794521acbd438860153c01066b9f12",
+          "git_blob_sha": "037838c5d4107e423ee0c80566faf8964fa14123"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "Run99 complete source/parameter and exact historical-output root15 retirement qualification",
+          "path": ".github/publication/visible-larger/run99-completed-report-retirement-spec.json",
+          "name": "run99-completed-report-retirement-spec.json",
+          "bytes": 53252,
+          "sha256": "02c126943822ddf72e6d5959ae385d66f80980e319396ea07af15fc862a4ad89",
+          "git_blob_sha": "3629c107044eadbe9f5ce01aa0b5c34f7e8dc2be"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-report-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "ordering": "First: publishes the one shared whole-history reader and explanation."
+    },
+    {
+      "name": "Run128 original ended-report root15 retirement",
+      "files": [
+        {
+          "role": "Run128 complete unchanged generation binding and original/current whole history manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-reports-manifest.json",
+          "name": "2026-12-01-run128-completed-reports-manifest.json",
+          "bytes": 8458,
+          "sha256": "345c6b446d3f2919cf1552e24ca118e20454009293aa7328fda1170881d97436",
+          "git_blob_sha": "143fa0642c319142e748ee3b67ea8264ed78e1a0"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "Run128 complete source/parameter and exact historical-output root15 retirement qualification",
+          "path": ".github/publication/visible-larger/run128-completed-report-retirement-spec.json",
+          "name": "run128-completed-report-retirement-spec.json",
+          "bytes": 42120,
+          "sha256": "f7ae1196078985fac6590e219d5d94b4747fe722e73646180ae397f071ed069c",
+          "git_blob_sha": "f8492ee4dfb4ebe775608a9d133a2a857dfb8393"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-report-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "ordering": "Second: verifies those exact complete shared files in actual current main; no duplicate byte credit."
+    }
+  ],
+  "child_hook": {
+    "source": {
+      "role": "root15 generation-chain hook: preserved Run116 plus exact Run99 and four known-natural-failure Run128 outputs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 15555,
+      "sha256": "1a9ef48c1541961377bcb897397b5b85790fa8ef75f997e2f26492d314ea18e9",
+      "git_blob_sha": "3a3cec50a18591ec7175dc725f55a053df2eb7fc"
+    },
+    "previous_generation_hook": {
+      "bytes": 13449,
+      "git_blob_sha": "f7848001c06ea9f655bcd437dd6123db4ae6cbc6",
+      "sha256": "dca130c49245b8011d611ce472e6ce09f54cebbb7b39ef3e6e5207a091727e58"
+    },
+    "root_Run116_mapping_preserved": {
+      "run": 46255233533,
+      "family": "Run116Repaired",
+      "count": 1,
+      "bytes": 50007,
+      "prefix": "topics/visible-flex-larger-amplitude/notes/run116-signed-area-normal-spheres-"
+    },
+    "additions": "Run99 success only and four exact Run128 natural failures with fixed original source/attempt/job/mode/worker+supervisor return/exception/zero-output scope.",
+    "prior_eighteen_branches_and_zero_external_input_rejection_unchanged": true,
+    "existing_dispatcher_and_98939_byte_main_publisher_unchanged": true
+  },
+  "evidence": {
+    "source_roles_current_fixed": 74,
+    "distinct_whole_original_source_control_and_request_files": 65,
+    "original_and_current_output_whole_files": 10,
+    "parent_bounded_complete_consumer_versions": 122,
+    "run135_match": "One original run-ID historical-provenance hit, independently whole-role-reviewed by root and capacity_finish; zero selected report input hits.",
+    "no_scientific_execution_import_AST_fixture_replay": true,
+    "run76_unqualified_saving": 0
+  },
+  "accounting": {
+    "gross_removed_current_bytes": 98312,
+    "new_complete_topic_recipe_bytes": 22080,
+    "net_before_two_actual_receipts_and_navigation": 76232,
+    "two_maximum_receipt_reserves": 20000,
+    "conservative_net_after_maximum_receipts_before_navigation": 56232,
+    "shared_reader_and_explanation_counted_once": true,
+    "earlier_retirements_recounted": false,
+    "actual_main_retirement_observed": false
+  },
+  "protected": "All full sources/parameters/retained conclusions, all raw scientific NPZ/mesh/state, current/prepared/unknown states and true recovery parents remain; no scientific data is moved outside the topic."
+}

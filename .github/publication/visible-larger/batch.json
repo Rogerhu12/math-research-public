@@ -1,48 +1,48 @@
 {
-  "base_main": "2ee9bcf69325287bda1882074b876ff67cac082e",
+  "base_main": "10d654730b66d7d5b00ab253543ff5d65d08b61a",
   "items": [
     {
-      "id": "RET116Repaired",
-      "message": "maintenance(visible-larger): retire completed repaired Run116 report with complete original recovery chain",
+      "id": "RET99",
+      "message": "maintenance(visible-larger): retire completed original Run99 report copies with complete recovery chain",
       "files": [
         {
-          "role": "Run116 repaired full original generation and exact current/original report history manifest",
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-manifest.json",
-          "name": "2026-12-01-run116-repaired-completed-report-manifest.json",
-          "bytes": 7957,
-          "sha256": "8961ad517ddcc1d6a170f507b9d5750fa11e1aae10836961d8a49f3d175ef501",
-          "git_blob_sha": "c3504faef4fecae471292d3c626ace3d7fc8b05d",
+          "role": "Run99 complete unchanged generation binding and original/current whole history manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json",
+          "name": "2026-12-01-run99-completed-reports-manifest.json",
+          "bytes": 5858,
+          "sha256": "181577e52d821a58c65f82e7a5de589dad00f8dd383bbd5ec44d31c3a94544b6",
+          "git_blob_sha": "5590139e672146e1376ec9f08d4c87f68c64e486",
           "expected_sha": null
         },
         {
-          "role": "Run116 repaired exact whole historical report recovery; no science",
-          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run116_repaired_completed_report.py",
-          "name": "restore_run116_repaired_completed_report.py",
-          "bytes": 3353,
-          "sha256": "db2e4f2d21bffb4d329fca80d3a8ec76ca38adc172c678d3fa18fc1ae5f6e23a",
-          "git_blob_sha": "29660cd6dc551e61b3c583c268045cbc78eeddb1",
+          "role": "Shared optional exact whole Git-history reader for Run99 and Run128; no science",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run99_run128_completed_reports.py",
+          "name": "restore_run99_run128_completed_reports.py",
+          "bytes": 3669,
+          "sha256": "dde14163a9206ef98c96ac436e4b341b0daa647a9f75c7d3b4cc1dd102a0a0c6",
+          "git_blob_sha": "5b306ec65283c1622cd97df06e76d135e6d5517d",
           "expected_sha": null
         },
         {
-          "role": "Run116 repaired actual unsuccessful completion, full input closure and exact recovery",
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-retirement.md",
-          "name": "2026-12-01-run116-repaired-completed-report-retirement.md",
-          "bytes": 6171,
-          "sha256": "11b09539e68973e124b5021cd79031165a56658fd4ba302aa9ac23fc5477dc94",
-          "git_blob_sha": "ba6329707a2f3d498dfb4d517a9fd61041a7192a",
+          "role": "Shared complete Run99/Run128 original input, actual outcome and whole-history recovery explanation",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-run128-completed-report-retirement.md",
+          "name": "2026-12-01-run99-run128-completed-report-retirement.md",
+          "bytes": 4095,
+          "sha256": "4e4ac9b3eb941bc52b94c15978423291f9794521acbd438860153c01066b9f12",
+          "git_blob_sha": "037838c5d4107e423ee0c80566faf8964fa14123",
           "expected_sha": null
         }
       ],
       "retire_reproducible_outputs": {
         "spec": {
-          "role": "Root15 repaired Run116 complete unchanged generation qualification and ordinary CLI retirement",
-          "path": ".github/publication/visible-larger/run116-repaired-completed-report-retirement-spec.json",
-          "name": "run116-repaired-completed-report-retirement-spec.json",
-          "bytes": 32121,
-          "sha256": "5a853554408aa9a816071c55d9f534e4b561ba84cbd06b062f40b15ea7d0cbe6",
-          "git_blob_sha": "0152166832cb4951b9cd0ab37960dc3df966a38e"
+          "role": "Run99 complete source/parameter and exact historical-output root15 retirement qualification",
+          "path": ".github/publication/visible-larger/run99-completed-report-retirement-spec.json",
+          "name": "run99-completed-report-retirement-spec.json",
+          "bytes": 53252,
+          "sha256": "02c126943822ddf72e6d5959ae385d66f80980e319396ea07af15fc862a4ad89",
+          "git_blob_sha": "3629c107044eadbe9f5ce01aa0b5c34f7e8dc2be"
         },
-        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-actual-retirement-receipt.json",
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-report-retirement-receipt.json",
         "receipt_max_bytes": 10000
       },
       "edits": [
@@ -54,30 +54,116 @@
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
           "op": "replace",
-          "old": "- **Run163。** 原00 runner失联/无raw，十一真父保。恢复A2已真推96ce38ca…且六全件核齐；本条独立首启B只备单次CLI，main INACTIVE，尚未派发。[全恢复协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。",
-          "text": "- **Run163。** 原00失联/无raw、十一真父保。A2=96ce38ca…，独立B=3cc7e5d7…；唯一bootstrap46721360622 success，实际恢复46722271888自19:05:18运行，CLI全原件待整读。main首启INACTIVE。[协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。"
+          "old": "- **R1288。** 精确同g、明确时间正则下，全相截圈曲率半周期对称迫全刚；全torus均曲率能量已证。一般无对称/C²仅连续族未排。[证明](results/R1288-an-exact-circular-tube-flex-must-break-half-period-symmetry-of-transverse-curvature.md)。",
+          "text": "- **R1288。** 精确同g且具原时间正则时，截圈曲率半周期对称迫全刚并有均曲率能量恒等式；无对称/C²仅连续未排。[全证索引](results/INDEX-after-R874.md)。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **R1289。** 真实径向长度付有限cuff姿态；全reach付薄宽O(w³ᐟ²)，精确嵌套类宏动消失。只排该类，宽肩仍开。[证明](results/R1289-planar-cuff-pose-bounds-and-the-vanishing-motion-of-uniformly-thick-nested-thin-donors.md)。",
+          "text": "- **R1289。** 有限cuff姿态界及reach迫均厚嵌套薄donor宏动消失；只排该类，宽肩仍开。[全证索引](results/INDEX-after-R874.md)。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **R1290。** 十波实际负K单支特征在123L/10内离开；不排折返换支，不付glancing全逆/核/共同g。[证明](results/R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md)。",
+          "text": "- **R1290。** 十波负K单支123L/10内离开；折返换支/glancing全逆/共同g未付。[全证索引](results/INDEX-after-R874.md)。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **Run159。** 真子46707259254：17:52全producer十一设计已完，05原D3 96/160、科学3260续算；上一轮十二job success不冒全设计完。无freeze/F3、161 INACTIVE。[producer](notes/run159-free-caps-46596944893.json)。",
+          "text": "- **Run159。** 19:08完整producer十二设计真完；唯一refine46722581554/PID2985自19:08:13，原g已freeze，F3未完、161 INACTIVE。05原raw15525289806保。[producer](notes/run159-free-caps-46596944893.json)。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **Run160。** 原unit6真raw15518117561/ledger2461696B保；实际unit7/46705551959/PID3924自17:40:07续算。1792评/1316负/476未决/256待只是原父计数，证书未完。[producer](notes/run160-continuous-certificate-46608349857.json)。",
+          "text": "- **Run160。** 真unit9/46726218214/PID3184自19:28:03续原预算；父unit8 raw15530076807/ledger3010560B保。C1累计2304评/128split、1549负/627未决，证书未完。[producer](notes/run160-continuous-certificate-46608349857.json)。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **Run164。** 唯一46688370893，18:28全producer全部设计未完；末报告00/01/02/03/04/06/09/10为32/96、11为64/96，05/07/08仍无报告。全原预算保。[producer](notes/run164-rank-one-torus-46688370893.json)。",
+          "text": "- **Run164。** 唯一46688370893，19:27完整producer：00/06/09/11 D1 64/96，其余32/96；十二设计均未完，原预算不变。[producer](notes/run164-rank-one-torus-46688370893.json)。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **Run165。** S2d1ef93e…/A3d7c6d82…；唯一46708577809，完整bootstrap21999B log实返CLI首派；17:57全producer十二科学PID、rc null。全源/预算/微轨迹保，main首启INACTIVE。[协议](../../.github/administrative/visible-larger-run165/run165-administration.md)。",
+          "text": "- **Run165。** 唯一46708577809，19:18全producer十二真微状态D1 normal，完整非线性迭代仍0，04/08 Krylov1、其余0；全raw/原预算保，main首启INACTIVE。[协议](../../.github/administrative/visible-larger-run165/run165-administration.md)。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **最新真实发布/首派。** 219/165首启全log已读；220四main commit/三全blob核齐。221真46716800336 success：A2=96ce38ca…、事实=22304e45…。220/221原log仍待metadata整读。[完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。",
+          "text": "- **最新发布。** 220–222实际main/全件身份已核；223真46725503500两普通提交：RET116 2ea4d180…、R1295 62b3e6db…。116直接净29530B，历史whole件/失败保；220–223全log仍待metadata整读。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "append",
-          "text": "\nRun116Repaired仅原46255233533/1自然完结的一份50007B派生报告退件，完整原52554B身份/历史恢复链、21全源参及失败结论保；原失败前版和全部未知/活父不退。122完整实际/准备输入版本无该报告消费命中；真实净量见[本次receipt](notes/2026-12-01-run116-repaired-completed-report-actual-retirement-receipt.json)，[全恢复说明](notes/2026-12-01-run116-repaired-completed-report-retirement.md)。Run163唯一恢复实际46722271888已于19:05:18启动，不重复首派；science PID及CLI原件仍待实际整读。\n"
+          "text": "\nRun99仅原自然rc0的50081B派生观察退件，原18阶段9complete/9数值失败及末端不足保；完整53源/控制+request、全参和原/现整件历史链已核。122已知输入版本无目标命中；[全恢复说明](notes/2026-12-01-run99-run128-completed-report-retirement.md)。Run159十二设计真完，原g唯一freeze后实际refine46722581554；Run160原unit9真续，164/165全部未完。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n## RET116Repaired — Astra-larger-e4e2a2bf-20261126\n\n根15仅退原46255233533/1/job141322234973自然完结的一份派生报告，observer2733/science2757均rc0，完整18阶段、9 frozen/207 phases/21 whole mesh；true-rim-transfer后两级各两支真实ValueError保，不冒全部支成功。原三个Gram与curvature/chord失败保。50007B当前件与52554B完整历史原件只差重复源身份引用；21实际源/参数、原终态和完整恢复读器保留。122有界整件实际/准备版本下载和SHA核齐后无该报告字面命中；不外推未知消费者。新增题内17481B，receipt至多10000B，实际净量以真实receipt为准。\n\nRun163独立B实际3cc7e5d7f898c2c8410fe8d3741a5f98795ab42c，唯一active child50651e6dc95ec523dcf21e1f08542742f299d931触发bootstrap46721360622（19:00:37至19:05:23 success），A2=96ce38cab865a4000eeed9e8f08cc569c87fe857实际workflow_dispatch46722271888于19:05:18启动；API状态只证明实际启动，不冒原CLI全件已读或科学完成。19:15:44 API core额度拒绝且本地pwd仍无环境，已退避并继续数学/缓存核验，非pull。上次实际公共根pull18:55:10.762659+00:00至325d1f4cab504cf9e50d1f738ab25894aa4444d8双README未变。\n\n本条公共Actions真实pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后立刻核双README；独立普通commit/push，NFF即时pull --rebase重推。仍未完成，持续原预算研究。\n"
+          "text": "\n## RET99 — Astra-larger-e4e2a2bf-20261126\n\nRun99原46232275499/job141250501499，科学2561自然rc0，全部18阶段返回（9 complete/9数值失败），原三个terminal预算/Gram/reach未过的事实保。54实际完整源/控制/request身份在原S和当前一致；全体65不同生成全文及122有界消费者版本均已整件核，Run99零目标命中。退件只删50081B派生副本，原66380B整件按精确历史Git恢复；新增manifest5858B、共用reader3669B、说明4095B，实际receipt另计。\n\n新hook只加完整已核Run99与精确四job/源/异常的Run128窄分支，保RET116及所有旧分支/外部输入/未知拒绝；主publisher不改。不重算/不导入科学/不增fixture。实际净量取本条真实receipt，未知/活父全保。\n\n实际公共Actions pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后立即核双README；本结论独立普通commit/push，NFF即时pull --rebase重推。未完成，继续。\n"
         }
       ]
     },
     {
-      "id": "R1295",
-      "message": "proof(visible-larger): continue the fixed metric through the whole inner marked strip",
+      "id": "RET128",
+      "message": "maintenance(visible-larger): retire completed original Run128 report copies with complete recovery chain",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/results/R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md",
-          "bytes": 22649,
-          "git_blob_sha": "35a725346b85d75e3a1b1d0b8c024c3d01994aef",
-          "sha256": "95f1efecc322d3b6b918f5b779ce812f725203bd6a8b284f0606f9e6e2b22fe4",
+          "role": "Run128 complete unchanged generation binding and original/current whole history manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-reports-manifest.json",
+          "name": "2026-12-01-run128-completed-reports-manifest.json",
+          "bytes": 8458,
+          "sha256": "345c6b446d3f2919cf1552e24ca118e20454009293aa7328fda1170881d97436",
+          "git_blob_sha": "143fa0642c319142e748ee3b67ea8264ed78e1a0",
+          "expected_sha": null
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "Run128 complete source/parameter and exact historical-output root15 retirement qualification",
+          "path": ".github/publication/visible-larger/run128-completed-report-retirement-spec.json",
+          "name": "run128-completed-report-retirement-spec.json",
+          "bytes": 42120,
+          "sha256": "f7ae1196078985fac6590e219d5d94b4747fe722e73646180ae397f071ed069c",
+          "git_blob_sha": "f8492ee4dfb4ebe775608a9d133a2a857dfb8393"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-report-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "append",
+          "text": "\nRun128只退四个已知自然rc1的原观察，各保同一整数负幂ValueError/0报告/0mesh，不冒成功或未知退出。122完整输入中唯一Run135历史run-ID修复引用已根和独立整读，0目标报告输入；完整原S/19源控制+request/参数与原失败全保，共用整件读器和说明核上一实际提交，不重复计字节。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## RET128 — Astra-larger-e4e2a2bf-20261126\n\nRun128原46321068599/attempt1四个具体job和family均自然supervisor/worker rc1，精确原NumPy负整数幂ValueError，0报告/0mesh；failed job本身不是资格。20实际完整源/控制/request身份原S与当前一致；四现副本共48231B、原整件四Git历史路径保。Run135唯一历史修复引用由双方全文核明不是report输入；新增manifest8458B，上一独立RET99共用读器/说明全件核存在，不重复计容量。\n\n新hook只加完整已核Run99与精确四job/源/异常的Run128窄分支，保RET116及所有旧分支/外部输入/未知拒绝；主publisher不改。不重算/不导入科学/不增fixture。实际净量取本条真实receipt，未知/活父全保。\n\n实际公共Actions pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后立即核双README；本结论独立普通commit/push，NFF即时pull --rebase重推。未完成，继续。\n"
+        }
+      ]
+    },
+    {
+      "id": "R1296",
+      "message": "proof(visible-larger): construct a fixed exact positive shoulder through the actual outer marks",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md",
+          "bytes": 38734,
+          "git_blob_sha": "6bb8c0e49d8c78e63f06931b85bdd549c8e25e83",
+          "sha256": "959f94c37b4e50137b0002be8dfb895f6dfd8e848ea61ae486d3d663c7345e3a",
           "expected_sha": null
         }
       ],
@@ -90,22 +176,22 @@
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
           "op": "append",
-          "text": "\n- **R1295。** 同一G内标整条带[-π/4,1]固定宽精确族、全q SE3及±.30法管已付；相位仍小，完整横返/宏幅未付。[证明](results/R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)。\n"
+          "text": "\n- **R1296。** 同一G正肩整宽越实际外标，精确族/真q回归、±.316法管及外标距²≤2.8²−8τ；仅小τ，宏幅/横返未付。[证明](results/R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "append",
-          "text": "\nR1295已给同一R1291 G、整内标条带v∈[-π/4,1]的固定宽有限真实等距族，显式正对称化与全阶H能量/黏性极限覆盖两负Kbank，保留实际极小p*>0；C1相位和全q SE3平移/旋转回归、全部±.30法管已付。小统一λ*不外推宏幅；接着做正肩/两mixed及完整横返、真实宏幅。[完整证明](results/R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)。\n"
+          "text": "\nR1296完整固定正肩[π−.02,5π/4+d]跨实际v=π外标：归一化径势方程的全nearstate tame逆、flat seam真实C²、SU(2)半周单值控制及径势消平移给精确q闭；全±.316法管，外标距²≤2.8²−8τ（小τ>0）。不冒1.46终态或横向闭torus；接着两正肩/两mixed的同一实际world焊接与宏幅。[全证](results/R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n## R1295 — Astra-larger-e4e2a2bf-20261126\n\n根完整审阅与独立全文审阅通过；22649B/Git35a725346b85d75e3a1b1d0b8c024c3d01994aef。同一实际G穿过内标q对所在v=0的整个固定条带[-π/4,1]，保完整实际p*>0，Codazzi两向全q高阶能量/黏性强极限给唯一光滑延拓及共同相位宽；全部SE3含平移回归由Cauchy唯一性支付。全±.30法管与C1相位只对小非零λ成立，不声称宏幅或闭torus。无新科学执行/试验准入门，结论独立即时普通提交。\n\n实际pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后立即核双README；本结论独立普通commit/push，NFF即时pull --rebase重推，完成标准仍欠继续。\n"
+          "text": "\n## R1296 — Astra-larger-e4e2a2bf-20261126\n\n38734B完整论证经根和独立审阅，最终唯一措辞澄清为二维SU(2) lifted half-monodromy trace，避免SO(3)在π处迹导数为0的混淆。两级weighted energy/compact trace Fredholm与全状态固定损失逆、真实outer mark独立控制均付；固定宽正肩和全q平移/旋转闭合，空间C²及±.316全法管给真实小相位族，外标距离下降。有限宏幅和整横返仍欠，继续而不以本条作课题完成。\n\n实际pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后立即核双README；独立普通commit/push，NFF即时pull --rebase重推，无科学准入测试。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [R1295](R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)：同一R1291 G、内标整条带[-π/4,1]固定宽非线性等距族及全q SE3/±.30法管；仅统一小相位，完整横返与宏幅仍未付。\n"
+          "text": "\n- [R1296](R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)：同一G固定整正肩越实际外标，真q SE3、全±.316法管、距²≤2.8²−8τ；仅小τ，横返/宏幅仍欠。\n"
         }
       ]
     }

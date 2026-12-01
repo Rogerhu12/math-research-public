@@ -1,0 +1,486 @@
+{
+  "schema": "visible-larger-exact-continuation-224",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "recorded_utc": "2026-12-01 19:35:34 UTC",
+  "previous_checkpoint": {
+    "role": "Exact continuation: reviewed Run116 and R1295 ordinary publication; actual sole Run163 recovery; full original budgets",
+    "path": ".github/publication/visible-larger/session-checkpoint223.json",
+    "name": "session-checkpoint223.json",
+    "bytes": 14162,
+    "sha256": "8e1f50e8c8cb9254b74bd6751cab41c7b11a42d7f3128674cf9bdb2d5608cd0e",
+    "git_blob_sha": "234cb90c99d46760cd9770175db924019deeb8b8"
+  },
+  "topic_complete": false,
+  "rules": {
+    "root_git": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "latest_actual_public_root_pull": {
+      "utc": "2026-12-01T19:26:55.218135+00:00",
+      "head": "2ea4d180af676618b7dac1e8733e59ec82ae1ac0",
+      "readmes_immediately_checked": true
+    },
+    "latest_native_attempt": {
+      "utc": "2026-12-01T19:21:10Z",
+      "outcome": "No usable execution environment, not a pull"
+    },
+    "actual_api_backoff": "19:15:44 core403, normal single GET resumed19:21:10; no credential change",
+    "metadata_snapshot": {
+      "head": "10d654730b66d7d5b00ab253543ff5d65d08b61a",
+      "topic_bytes": 199985992,
+      "readmes_unchanged": true,
+      "is_git_pull": false
+    }
+  },
+  "actual223": {
+    "control": {
+      "commit": "3435deb84208cf30ab0bd382005723b991f793c4",
+      "tree": "a602e19ea5e65cb153f433942fcd9b63f6e5f88c",
+      "previous": "02649f53993e1944a2d19139022c122e390726e5",
+      "batch": {
+        "role": "Two independent ordinary conclusions: repaired completed Run116 retirement and whole inner marked-strip R1295",
+        "path": ".github/publication/visible-larger/batch.json",
+        "name": "batch.json",
+        "bytes": 9912,
+        "sha256": "d27e2900f1f4039af8980be42a4cb82c503198e36b1b5013c1d689926cf64b37",
+        "git_blob_sha": "ca15397c248cc63770be386f95c96f28f31a6e70"
+      },
+      "checkpoint": {
+        "role": "Exact continuation: reviewed Run116 and R1295 ordinary publication; actual sole Run163 recovery; full original budgets",
+        "path": ".github/publication/visible-larger/session-checkpoint223.json",
+        "name": "session-checkpoint223.json",
+        "bytes": 14162,
+        "sha256": "8e1f50e8c8cb9254b74bd6751cab41c7b11a42d7f3128674cf9bdb2d5608cd0e",
+        "git_blob_sha": "234cb90c99d46760cd9770175db924019deeb8b8"
+      },
+      "ref_update": {
+        "success": true
+      }
+    },
+    "run": 46725503500,
+    "job": 142922215907,
+    "status": "completed",
+    "conclusion": "success",
+    "completed_utc": "2026-12-01T19:27:01Z",
+    "ordinary_commits": {
+      "RET116Repaired": "2ea4d180af676618b7dac1e8733e59ec82ae1ac0",
+      "R1295": "62b3e6db53239329607fa0b82ef041da4c681c82"
+    },
+    "receipt": {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-actual-retirement-receipt.json",
+      "bytes": 2996,
+      "git_blob_sha": "455b19813c76e046fde5022310e711e51efff9a5",
+      "sha256": "1fce647701292d481a222260779f98c55cfbbb5765400990cf699a7f52df5684",
+      "root_whole_read": true
+    },
+    "direct_retirement_net": 29530,
+    "whole_topic_net": "Do not confuse current snapshot change with this individual ordinary commit; after-commit census/log remains to read.",
+    "whole_logs_220_through223": "Metadata prerequisite unresolved, not claimed read; actual ordinary commits and complete payload identities checked."
+  },
+  "current_producers": [
+    {
+      "run": "159",
+      "path": "topics/visible-flex-larger-amplitude/notes/run159-free-caps-46596944893.json",
+      "bytes": 30225,
+      "git_blob_sha": "5893ff6e614fa0c66950eae1056af64b68957ab9",
+      "sha256": "4a6dc230fd188b591e2a687bd1a659b3bae2e283ce01baaabfa4226f7a393b10",
+      "observed_utc": "2026-12-01T19:08:14.939746+00:00",
+      "whole_base_and_all_actual_changes_read": true,
+      "rule_pull": {
+        "actual_checked_commit": "522ca3ea9a1bdb41f027d7a095a03b1f9e2dd9cc",
+        "actual_main_head": "522ca3ea9a1bdb41f027d7a095a03b1f9e2dd9cc",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:08:14.144151+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46722581554"
+      }
+    },
+    {
+      "run": "160",
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 23008,
+      "git_blob_sha": "a2ff688f0d5c58b6b7ed46040cf78423f36e42d9",
+      "sha256": "8707068e46fd1f1fc18b60adde26c649c02ac16dfe672d37349f59462cb5d2aa",
+      "observed_utc": "2026-12-01T19:28:05.625578+00:00",
+      "whole_base_and_all_actual_changes_read": true,
+      "rule_pull": {
+        "actual_checked_commit": "5f82cbee8d71334f171217c3aaa652fa828a159e",
+        "actual_main_head": "5f82cbee8d71334f171217c3aaa652fa828a159e",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:28:04.569157+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46726218214"
+      }
+    },
+    {
+      "run": "164",
+      "path": "topics/visible-flex-larger-amplitude/notes/run164-rank-one-torus-46688370893.json",
+      "bytes": 33186,
+      "git_blob_sha": "1d7d01138691424bbbaedb8f7b03f503974aca22",
+      "sha256": "a30824ee937952f68cdb5865e6b416e76a0d9f665a564350d3a08d75d816ccc2",
+      "observed_utc": "2026-12-01T19:27:08.746851+00:00",
+      "whole_base_and_all_actual_changes_read": true,
+      "rule_pull": {
+        "actual_checked_commit": "31ed02402d31f03679d57e9490d212d368422a1f",
+        "actual_main_head": "31ed02402d31f03679d57e9490d212d368422a1f",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:27:07.737509+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46688370893"
+      }
+    },
+    {
+      "run": "165",
+      "path": "topics/visible-flex-larger-amplitude/notes/run165-closed-laurent-sections-46708577809.json",
+      "bytes": 44189,
+      "git_blob_sha": "46893c5d966f4dc53a68b2565b196445e6ae79f5",
+      "sha256": "71c1f15fd3f41e06c26173b3b15977b809c5d0409c180f0b9519023d7fd4770c",
+      "observed_utc": "2026-12-01T19:18:28.310715+00:00",
+      "whole_base_and_all_actual_changes_read": true,
+      "rule_pull": {
+        "actual_checked_commit": "cc88f32317a3f65e90f5534db72885b85ab73629",
+        "actual_main_head": "cc88f32317a3f65e90f5534db72885b85ab73629",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:18:26.977916+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46708577809"
+      }
+    }
+  ],
+  "Run159": {
+    "all_twelve_designs_actual_complete": true,
+    "seed05_original_raw": {
+      "actual_uploaded_utc": "2026-12-01T19:06:02.801760+00:00",
+      "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+      "attempt": "1",
+      "digest": "sha256:fc1899a9246d0808090835840d44160fef6bdd05127846bc6d9218996375a8a1",
+      "id": 15525289806,
+      "name": "run159-full-46596944893-seed-05-46707259254-1",
+      "phase": "design",
+      "root_run": "46596944893",
+      "size_in_bytes": 1276036,
+      "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "task": "seed-05",
+      "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46707259254/artifacts/15525289806",
+      "workflow_run": "46707259254"
+    },
+    "refine_actual_run": 46722581554,
+    "refine_PID": 2985,
+    "started_utc": "2026-12-01T19:08:13.848156+00:00",
+    "frozen_metric_digest": "8ce9766d5a0d377f0663b7ac617b01f5fadcf91597d1ec4594d51523e537fee1",
+    "whole_freeze": {
+      "bytes": 20361,
+      "sha256": "cbd463259eb576041852ee9357cbf8fef201f4579c63f55431b405e74013e239"
+    },
+    "F3_not_complete": true,
+    "Run161": "Still inactive until actual original159 F3"
+  },
+  "Run160": {
+    "actual_unit": 9,
+    "run": 46726218214,
+    "PID": 3184,
+    "started_utc": "2026-12-01T19:28:03.424488+00:00",
+    "original_parent_raw": {
+      "actual_input_ready": true,
+      "actual_upload_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46716606583/artifacts/15530076807",
+      "actual_uploaded_utc": "2026-12-01T19:25:37.642978+00:00",
+      "admin_source_commit": "a3082b5003d74d56ed3424229675ed5da7918225",
+      "archive_bytes": 30822981,
+      "archive_sha256": "4a33775119e18162497d1e276d582fee24afb7cc5a16eae9c91e7f92807febbf",
+      "artifact_id": 15530076807,
+      "artifact_name": "run160-full-46608349857-unit-8-46716606583-1",
+      "has_scientific_ledger": true,
+      "kind": "certificate",
+      "ledger_identity": {
+        "bytes": 3010560,
+        "sha256": "97fd079fca6330f2c4952179cb3157e517a171a49e9f661170ffa19a830d2742"
+      },
+      "original_root_run": 46588052099,
+      "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+      "root_run": "46608349857",
+      "run_attempt": 1,
+      "run_id": 46716606583,
+      "schema": "run160-actual-uploaded-parent-v1",
+      "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "unit": 8
+    },
+    "actual_parent_accounting": {
+      "C1_evaluations": 2304,
+      "C1_used_splits": 128,
+      "negative": 1549,
+      "unresolved": 627
+    },
+    "all_original_budgets_unchanged": true,
+    "certificate_complete": false
+  },
+  "Run164": {
+    "run": 46688370893,
+    "observation": "19:27 whole original producer:00/06/09/11D1 64/96; remaining8D1 32/96; every design still incomplete",
+    "all_original_budgets_unchanged": true
+  },
+  "Run165": {
+    "run": 46708577809,
+    "observation": "19:18 whole producer has all12 true D1 micro states; normal mode, completed nonlinear iterations0;04/08 actual Krylov1, others0; independent complete NPZ whole identity and all six component hashes preserved",
+    "all_original_budgets_unchanged": true,
+    "no_new_launch": true
+  },
+  "Run163": {
+    "original_root": 46643287633,
+    "original_loss_source": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+    "A2": "96ce38cab865a4000eeed9e8f08cc569c87fe857",
+    "B": "3cc7e5d7f898c2c8410fe8d3741a5f98795ab42c",
+    "sole_bootstrap": {
+      "run": 46721360622,
+      "job": 142907361380,
+      "conclusion": "success",
+      "intent": {
+        "id": 15527189169,
+        "bytes": 2160,
+        "sha256": "18934b06728af32964f2c219bc0546a391fec3f37ad221576ba1ca4ab28e5e60"
+      },
+      "receipt": {
+        "id": 15525879617,
+        "bytes": 8569,
+        "sha256": "0610d83e081219ebd1b498d0651f9cda0a65159bc062fffdf6e0df0d5f8fe8a3"
+      }
+    },
+    "actual_recovery": {
+      "run": 46722271888,
+      "job": 142910632259,
+      "started_utc": "2026-12-01T19:05:18Z",
+      "unchanged_original_producer_step_started": "2026-12-01T19:06:42Z",
+      "status": "in_progress"
+    },
+    "native_dispatch_never_attempted": true,
+    "bootstrap_whole_CLI_log": "not yet metadata-qualified/read",
+    "producer_latest": {
+      "bytes": 29299,
+      "git_blob_sha": "2de9e66ab68664e6482958334ac552f0298a5db0",
+      "state": "whole fetched, root still needs whole read of new admin/task evidence"
+    },
+    "rule": "Do not duplicate first launch. Only original00 loss reconstruction/full continuation,11 actual parents retained."
+  },
+  "pending224": {
+    "accounting": {
+      "before": 199985992,
+      "retired": 98312,
+      "new_recipe": 22080,
+      "reserve_receipts": 20000,
+      "new_proof": 38734,
+      "nav_delta": 3831,
+      "planned_max": 199972325,
+      "H": 9565,
+      "open": 15283,
+      "log": 10442,
+      "index": 22913
+    },
+    "ordered_items": [
+      {
+        "id": "RET99",
+        "message": "maintenance(visible-larger): retire completed original Run99 report copies with complete recovery chain",
+        "files": [
+          {
+            "role": "Run99 complete unchanged generation binding and original/current whole history manifest",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json",
+            "name": "2026-12-01-run99-completed-reports-manifest.json",
+            "bytes": 5858,
+            "sha256": "181577e52d821a58c65f82e7a5de589dad00f8dd383bbd5ec44d31c3a94544b6",
+            "git_blob_sha": "5590139e672146e1376ec9f08d4c87f68c64e486",
+            "expected_sha": null
+          },
+          {
+            "role": "Shared optional exact whole Git-history reader for Run99 and Run128; no science",
+            "path": "topics/visible-flex-larger-amplitude/scripts/restore_run99_run128_completed_reports.py",
+            "name": "restore_run99_run128_completed_reports.py",
+            "bytes": 3669,
+            "sha256": "dde14163a9206ef98c96ac436e4b341b0daa647a9f75c7d3b4cc1dd102a0a0c6",
+            "git_blob_sha": "5b306ec65283c1622cd97df06e76d135e6d5517d",
+            "expected_sha": null
+          },
+          {
+            "role": "Shared complete Run99/Run128 original input, actual outcome and whole-history recovery explanation",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-run128-completed-report-retirement.md",
+            "name": "2026-12-01-run99-run128-completed-report-retirement.md",
+            "bytes": 4095,
+            "sha256": "4e4ac9b3eb941bc52b94c15978423291f9794521acbd438860153c01066b9f12",
+            "git_blob_sha": "037838c5d4107e423ee0c80566faf8964fa14123",
+            "expected_sha": null
+          }
+        ],
+        "retirement": {
+          "spec": {
+            "role": "Run99 complete source/parameter and exact historical-output root15 retirement qualification",
+            "path": ".github/publication/visible-larger/run99-completed-report-retirement-spec.json",
+            "name": "run99-completed-report-retirement-spec.json",
+            "bytes": 53252,
+            "sha256": "02c126943822ddf72e6d5959ae385d66f80980e319396ea07af15fc862a4ad89",
+            "git_blob_sha": "3629c107044eadbe9f5ce01aa0b5c34f7e8dc2be"
+          },
+          "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-report-retirement-receipt.json",
+          "receipt_max_bytes": 10000
+        }
+      },
+      {
+        "id": "RET128",
+        "message": "maintenance(visible-larger): retire completed original Run128 report copies with complete recovery chain",
+        "files": [
+          {
+            "role": "Run128 complete unchanged generation binding and original/current whole history manifest",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-reports-manifest.json",
+            "name": "2026-12-01-run128-completed-reports-manifest.json",
+            "bytes": 8458,
+            "sha256": "345c6b446d3f2919cf1552e24ca118e20454009293aa7328fda1170881d97436",
+            "git_blob_sha": "143fa0642c319142e748ee3b67ea8264ed78e1a0",
+            "expected_sha": null
+          }
+        ],
+        "retirement": {
+          "spec": {
+            "role": "Run128 complete source/parameter and exact historical-output root15 retirement qualification",
+            "path": ".github/publication/visible-larger/run128-completed-report-retirement-spec.json",
+            "name": "run128-completed-report-retirement-spec.json",
+            "bytes": 42120,
+            "sha256": "f7ae1196078985fac6590e219d5d94b4747fe722e73646180ae397f071ed069c",
+            "git_blob_sha": "f8492ee4dfb4ebe775608a9d133a2a857dfb8393"
+          },
+          "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-report-retirement-receipt.json",
+          "receipt_max_bytes": 10000
+        }
+      },
+      {
+        "id": "R1296",
+        "message": "proof(visible-larger): construct a fixed exact positive shoulder through the actual outer marks",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md",
+            "bytes": 38734,
+            "git_blob_sha": "6bb8c0e49d8c78e63f06931b85bdd549c8e25e83",
+            "sha256": "959f94c37b4e50137b0002be8dfb895f6dfd8e848ea61ae486d3d663c7345e3a",
+            "expected_sha": null
+          }
+        ]
+      }
+    ],
+    "delivery": {
+      "path": ".github/publication/visible-larger/run99-run128-retirement-delivery.json",
+      "bytes": 11186,
+      "git_blob_sha": "dd2946790ca1d3fcd40365ebc94bc5362d5f5b4b",
+      "sha256": "e65ea454b1289a6dae2caf12789d38d7628005329115043328468a3c1b927509"
+    },
+    "root_control_review": "Entire new hook/readers/manifests/explanation and source-role review (middle tool truncation fully recovered); all spec54/20 source versions exactly match full source review; target identities match both manifests. Old13449 hook remainder identical after removing only3 explicit tuples and one exact4-job128 failure branch. No main publisher change."
+  },
+  "mathematics": {
+    "R1296": "Full root+independent review; this batch publishes38734B final SU2-clarified proof",
+    "R1297": {
+      "whole_read": true,
+      "git_blob_sha": "bf0650adc48a8fb322ff38f2aec98eef5d0b6b0c",
+      "bytes": 32685,
+      "sha256": "b2c295fb2350d8126708b60b0c7a7e25bde05e3cf2db61b201990c25a923ce7a",
+      "review": "Physical two-trace contacts, whole fixed flat-band coordinates, state-dependent material tangent and true normalized inverse, Fredholm transmission, three independent observations, actual quaternion world period, continuous flat connection to C2 and whole signed product checked. Small phase only; no full torus or macroscopic motion."
+    },
+    "R1298": {
+      "whole_read": true,
+      "git_blob_sha": "33df645634b8036ee8ee1f9ad21fb187d423aa65",
+      "bytes": 29617,
+      "sha256": "9c928aa1fb537cefeb495f2020babe5638eafc4eaf9fa53774309f0c7cbfcc5b",
+      "review": "All four original text sections fully read; exact all-state weighted divergence linearization and A/B signs, full monotonicity, symmetric positive viscous existence, interior high-order cutoffs, limit angular recovery, actual endpoint regularity and all-nearstate tame inverse checked. Gives height response and genuine cover immersion; world angle/transverse matching not yet imposed."
+    },
+    "R1299": {
+      "whole_read": true,
+      "bytes": 13796,
+      "git_blob_sha": "01fba6944df067390cba64c53f8e2a33e34e0dac",
+      "sha256": "6ff51dc5b7c2a510f70e207013d129a08693f72e9ef07fde7405ac51c2f568b1",
+      "primary_reference": "https://numdam.org/articles/10.5802/aif.601/",
+      "reference_read": "Original journal landing complete theorem description: regular involutive characteristic manifold, exact principal vanishing order, analytic WF propagates along characteristic leaves. Full article PDF not claimed read.",
+      "review": "Actual cofactor flux/angle identity; adjoint prescribed incoming traces, symmetry pairing; analytic coefficients, non-glancing Holmgren; alternating fold extrema and monotone real characteristic bound excluding glancing-glancing, every strict sheet reaches known analytic neighborhood; analytic propagation applied only to regular strict-negative sheets; half-deck closes affine period. Small parameter cylinders only."
+    },
+    "R1300": {
+      "path": "topics/visible-flex-larger-amplitude/results/R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md",
+      "bytes": 21583,
+      "git_blob_sha": "779b6995f08d25114eef05ca53e539b22f353d70",
+      "sha256": "0532aedc9bb599591b3600e15903fade24badfb311e42ef3ff52cf260d1773d8",
+      "root_review": "not yet fetched/read"
+    },
+    "active_next": "Same-origin radial potential full mixed/positive transmission and real finite-dimensional obstructions; finite physical-width large-tilt donor remains separate active route. No macro or whole torus result invented."
+  },
+  "capacity_next": {
+    "bounded84_94_142_review": {
+      "role": "Complete bounded Run84 Run94 Run142 consumer scan with whole Run144 repair-provenance role",
+      "path": ".github/publication/visible-larger/run84-run94-run142-complete-consumer-review.json",
+      "name": "run84-run94-run142-complete-consumer-review.json",
+      "bytes": 76443,
+      "sha256": "767524aeefb509365e146e44eef55305231dd2df10532cea6dd4e25335509dd4",
+      "git_blob_sha": "cf649aa5ff214b62d229ef516ee285a765ed100d"
+    },
+    "candidate_gross": 143123,
+    "actual_qualified_or_consumed": false,
+    "Run142_note": "Two original source paths changed in later main; preserve exact originalS and current versions, only narrowly checked pair permitted if whole generation closure qualifies. Do not label repaired source original.",
+    "protected": "Run76 unqualified external parent;98/110/112/118/121/100/102/95/96/97/123 unknown actual exits and all current/prepared true input parents protected"
+  },
+  "next": [
+    "Actual ordinary-push each224 item separately; NFF immediate actual pull/rebase, keep real README ledger.",
+    "Publish reviewed R1297/98/99 immediately as actual capacity permits; then fully reviewR1300 and continue same-field full world matching and macro branch.",
+    "Finish qualified84/94/142 with actual complete source/input/consumer closure and exact retained original versions; never credit before true retirement.",
+    "Read new163 original full producer and bootstrap CLI receipt; no repeated first launch.",
+    "Keep original159 refinement/160 full certificate/163 recovery/164/165 full budgets running; real hourlypull required; no partial final."
+  ]
+}

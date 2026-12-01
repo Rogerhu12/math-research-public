@@ -41,6 +41,10 @@ FAMILIES = {
         "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F"),
     46255233533: ("Run116Repaired", 1, 50007,
         "topics/visible-flex-larger-amplitude/notes/run116-signed-area-normal-spheres-"),
+    46232275499: ("Run99", 1, 50081,
+        "topics/visible-flex-larger-amplitude/notes/run99-safe-five-arc-physical-torus-"),
+    46321068599: ("Run128NaturalFailure", 4, 48231,
+        "topics/visible-flex-larger-amplitude/notes/run128-concave-grip-and-cartesian-closed-torus-"),
     46235375156: ("Run105", 1, 62146,
         "topics/visible-flex-larger-amplitude/notes/run105-finite-polynomial-core-torus-"),
     46240685107: ("Run108", 1, 66472,
@@ -55,6 +59,38 @@ def terminal_scope(spec, original_run):
     run = spec["actual_terminal_run"]
     if run["status"] != "completed":
         return False
+    if original_run == 46321068599:
+        # These four original processes naturally returned the same recorded
+        # numerical exception. An outer failed job alone never qualifies.
+        expected = {
+            141529067491: "standard-reverse",
+            141529067641: "enriched-forward",
+            141529067785: "enriched-reverse",
+            141529067812: "standard-forward",
+        }
+        jobs = run["jobs"]
+        if (run["conclusion"] != "failure" or run.get("attempt") != 1 or
+            run.get("source_commit") != "eb072389ea2317712b00db422d63def2e1f55a94" or
+            len(jobs) != 4 or {j["id"] for j in jobs} != set(expected)):
+            return False
+        for job in jobs:
+            result = job.get("original_scientific_return", {})
+            if (job["status"] != "completed" or job["conclusion"] != "failure" or
+                job.get("mode") != expected[job["id"]] or
+                result.get("terminal") is not True or
+                result.get("phase") != "scientific-return" or
+                result.get("supervisor_exit") != 1 or result.get("worker_exit") != 1 or
+                result.get("exception") !=
+                    "ValueError: Integers to negative integer powers are not allowed." or
+                result.get("returned_reports") != 0 or
+                result.get("verified_whole_meshes") != 0):
+                return False
+        paths = {
+            "topics/visible-flex-larger-amplitude/notes/"
+            "run128-concave-grip-and-cartesian-closed-torus-" + mode +
+            "-46321068599-1.json" for mode in expected.values()
+        }
+        return {row["path"] for row in spec["delete_entries"]} == paths
     if original_run != 46296788551:
         return run["conclusion"] == "success"
     # Only the three original successful jobs are ended. The fourth scientific

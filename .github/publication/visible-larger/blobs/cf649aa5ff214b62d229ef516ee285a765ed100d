@@ -1,0 +1,1863 @@
+{
+  "targets": [
+    [
+      "run84-wide-periodic-lip-reach-46221177238-1.json",
+      "14333c5eec90cb5d2318e2605140b97a7b34f4e1",
+      "dcb0dd12383d390bd7a2e60d6835428c99654d85"
+    ],
+    [
+      "run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+      "c73637fc1467fd7ab21f27c5ddf3cb857ed6d9bb",
+      "b60b292b96cd3e9d0e026b82718c91278e04a56b"
+    ],
+    [
+      "run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json",
+      "21477dd6c044da09ce0bb1a96d44ca6ff35e9ff5",
+      "21477dd6c044da09ce0bb1a96d44ca6ff35e9ff5"
+    ],
+    [
+      "run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json",
+      "4fdfbd91ac455f36e28e8c25a23ebeb1b7fc70a6",
+      "4fdfbd91ac455f36e28e8c25a23ebeb1b7fc70a6"
+    ],
+    [
+      "run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json",
+      "f9857a3c43264f5d941324827c0f3c7a60b896e2",
+      "f9857a3c43264f5d941324827c0f3c7a60b896e2"
+    ]
+  ],
+  "versions": 122,
+  "scope": "same122 complete immutable versions, fresh literal check of all target basenames/fullpaths/current-originalGit/runIDs",
+  "hits": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json",
+      "git_blob_sha": "5171acbb3c2504fcff0098bcd452715501ca7f69",
+      "matches": [
+        "46397415599"
+      ]
+    }
+  ],
+  "whole_versions": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-request.json",
+      "git_blob_sha": "08862e9592299d6768a15662e42ea04d345d2599",
+      "bytes": 44144,
+      "sha256": "e6e68ed1ea881d74316c04cf7559b4646191607c6d9f389423a52240124f0259"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run106-nonparallel-middle-and-long-shoulders-request.json",
+      "git_blob_sha": "9c5fdfbf7b9e4810afad02fe816aca3c91e8dd6f",
+      "bytes": 78381,
+      "sha256": "c88d14f65180a2f8019102d4d61b3593eefe3507f2a7ba39572a87465efa7581"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run107-calibrated-physical-rolling-request.json",
+      "git_blob_sha": "ebfa158bf5873a8755d299cc531b15aea5021a99",
+      "bytes": 78020,
+      "sha256": "ffce8a090232ef857e9d2907d7db686e45397726ba965202a79a33df12fcf26b"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-request.json",
+      "git_blob_sha": "5412703f0f4837d35e8f81624de5e7f6642c0fcd",
+      "bytes": 47327,
+      "sha256": "f43b2533a1e4654fc2c7908309a50c07b1139181151d43f3862269f6239202b3"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-request.json",
+      "git_blob_sha": "ccca762afe4ad6ae8836ae9767055c114f6f0682",
+      "bytes": 49420,
+      "sha256": "3418c3e914081171a25d77a8d980feb13f8ac2dcd509748e0bfc540174572e75"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run110-continuous-material-dwell-torus-request.json",
+      "git_blob_sha": "182e15b27935549c49dcb0ccb575a46ebf27ef2a",
+      "bytes": 49078,
+      "sha256": "abdbf3ab807803f6b640a6575c7afef81676537bff1fbf1b7f7757c8ee894244"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run112-prescribed-exit-shoulders-request.json",
+      "git_blob_sha": "6fc016758969c198b9c20639683bc3886c5aab8b",
+      "bytes": 49005,
+      "sha256": "a41dd3f6e2ed01edeb74fe4a4334db57e051b8a94691fb66a82ccf37afc617b1"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run115-nonplanar-arclength-counterdwells-request.json",
+      "git_blob_sha": "8debdf1b9293d2ae335ffb89399c9173f0f88339",
+      "bytes": 53945,
+      "sha256": "5a33fbe16bada7d32adbf0026c65218f9fe35e66d08ef0f9146cd0917b1c5f31"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-request.json",
+      "git_blob_sha": "8e92ae1ef0869310ff91aba497c70f7c1adc6db4",
+      "bytes": 14387,
+      "sha256": "1da602746ca55e55b0c6d0114fc09ab87e2a19a3d2db2cc16ad5de6ac50cdb9d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-request.json",
+      "git_blob_sha": "c251f133dd192e80f8f2e2ae525cf5f322762cb5",
+      "bytes": 11254,
+      "sha256": "c7cdf0507ed528df168246499c4ac85aa3f16e7fb299a1d48305b243ba2a0374"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run118-signed-return-positive-island-spheres-request.json",
+      "git_blob_sha": "9abcd1c5cdd9053195e9ddbb16b5320013ff8c26",
+      "bytes": 12804,
+      "sha256": "461b7b9b83ec16a75f6a31eb66658edd246dcc929f58e7cf9ce87647ec3d0d24"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run119-symmetric-tail-physical-extreme-gram-request.json",
+      "git_blob_sha": "e06ed5b4c5e7a872cfa6b9203cc42a74acdf43f5",
+      "bytes": 41967,
+      "sha256": "56d3ce6f7355640d7b29cd7354516bdf5732b58cfa51c085e65777c86641b6f5"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run120-null-moment-straight-intervals-request.json",
+      "git_blob_sha": "c00f559ad43383942d16f3d51f413841f2f3c3c4",
+      "bytes": 49144,
+      "sha256": "aef0675e95f8420c8a4ad5d1af19d61dcc48532f3c6d61140d005162d3b06292"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run121-compensated-common-rotation-request.json",
+      "git_blob_sha": "4b31d11e48ceeee221a23a9655ce8600b39796d3",
+      "bytes": 51112,
+      "sha256": "fd2c7b5fff2f6df767a801f86dbf79c30ad414f4e509a9aaf2afc6bc6fade0da"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run122-curved-dwell-true-metric-triples-request.json",
+      "git_blob_sha": "e57fb4c09991d779b8009a5c12027654371d411d",
+      "bytes": 57247,
+      "sha256": "2fd5384c43648da4558d0c50bb2a595f76cc455873e0cece031291dcdff304bf"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run123-strong-end-expanded-affine-annuli-request.json",
+      "git_blob_sha": "be7de79ea0d055bb829798c07ae0471b79a72003",
+      "bytes": 56737,
+      "sha256": "c7c0ebec137b3e0902969dee009901f208b35f1227d2eea24c84e899172d92c7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run124-fixed-analytic-guide-complete-spheres-request.json",
+      "git_blob_sha": "0e5f7ed69a4715b6bc2b5d7fdf7d1520c743ebc0",
+      "bytes": 16394,
+      "sha256": "46d073e70ed5bfc692e7c54982bcb5f550302791887f57b4054f5b34ec0c8f4d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run125-two-height-finite-static-spheres-request.json",
+      "git_blob_sha": "8a5e069957b7f6d82729bf6faa49eafcfe86e8c5",
+      "bytes": 14289,
+      "sha256": "71010724845cef9ba5a6de7d044029c256df0c1b323b2dcf9c0113b6aaebf88e"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run128-concave-grip-and-cartesian-closed-torus-request.json",
+      "git_blob_sha": "1cd39a4accf65def513169d22ae159296d8bb05f",
+      "bytes": 14771,
+      "sha256": "55f64f1bf17635c7cb8129881c32263726f54645cbcc59dbb25cc264da8a9ff3"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run132-phase-dependent-fixed-initial-spheres-request.json",
+      "git_blob_sha": "2d347807deeedb7b82901cdb98123248756a758b",
+      "bytes": 19384,
+      "sha256": "2beb9fcf8c43f28a2e6a6cf1ddb6ee7fb801b04e5b7fe499e0c30a6f7ae115a5"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-request.json",
+      "git_blob_sha": "333f05e1985365336a37a782e8c3f347b7d1b7ec",
+      "bytes": 17770,
+      "sha256": "5edbc40906120e64c3cb16ac54b6da927ac92771a433697ca2b943f00cb6be00"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json",
+      "git_blob_sha": "ca87dbc60ca58bdd20e0e64b0b4478bc904cd88f",
+      "bytes": 13894,
+      "sha256": "d571945d9e5c3b10128e77307003532df827a1fd18f61c1ba56c2827a31016c2"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run136-rigid-sleeve-chord-mast-spheres-request.json",
+      "git_blob_sha": "c7e0b13c76e958b5257f7df5c526c74941cb8818",
+      "bytes": 19526,
+      "sha256": "db64aeb0b3e7ff0b8630d36d406729460f8ea840d0e35b8ace85f1d9416217a6"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run137-full-gram-newton-request.json",
+      "git_blob_sha": "55285c398ced8b2c96c22e53f368e7d4cad52554",
+      "bytes": 5430,
+      "sha256": "c122b46e586ea44f80fc511e70c11ec61446487f54f8a2ca7b6620ffeba35ebd"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run138-full-grid-spectral-minimax-request.json",
+      "git_blob_sha": "8107ea585ef1a1c513429b1fb037379e1e88d2b6",
+      "bytes": 10398,
+      "sha256": "dedc5daac295bffb67954c34c7ce99c109c071316c0346b791a1a2668fa19e23"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run139-exact-parent-spectral-minimax-request.json",
+      "git_blob_sha": "ec75d1cd24e97f5c0b12f3c23fbeed8fe605c571",
+      "bytes": 16582,
+      "sha256": "986b49fdb97f32816e3824a4591202eefcdc0a4e82748d58f7fae484b826222d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run140-exact-parent-spectral-minimax-request.json",
+      "git_blob_sha": "1845442bbd77cae925e80be61547601021f0f180",
+      "bytes": 18144,
+      "sha256": "e0a0212d158a98449bbccd30a4918d092f9739dc4c851de1ed05d16337604a9c"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+      "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+      "bytes": 11886,
+      "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run143-r1152-moving-parallel-thick-spheres-request.json",
+      "git_blob_sha": "3ca7e3d2283de5541cbd9e66d2d6b1b8a9289c5a",
+      "bytes": 19808,
+      "sha256": "f9b2d9f7906ce509839af0358a898a095bb2ceee4653e4a6c26240d2f3adec55"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json",
+      "git_blob_sha": "5171acbb3c2504fcff0098bcd452715501ca7f69",
+      "bytes": 12874,
+      "sha256": "03561bbac48c5c91470e26d85bfa08a05a00e0109eb55822debb0458ad9f5d03"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json",
+      "git_blob_sha": "b6a70a00b2520bacf345bddaa3ffe49f47173cc3",
+      "bytes": 21123,
+      "sha256": "7ec937e436e4a46bed91f9febee3ee7eefb305e0be65a136096cdcb0a5bfb402"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json",
+      "git_blob_sha": "be6a88fc9e9707a0aa5be804104a1eb06e298969",
+      "bytes": 18298,
+      "sha256": "ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run147-r1155-finite-geometry-request.json",
+      "git_blob_sha": "a476a02b1ad8c1375aebf0e1788145a35614bd7a",
+      "bytes": 18948,
+      "sha256": "c9617ed578b2bc995a5dc14c6ea1a1158f26dd707be7303b5ba0a94342fb9304"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run148-r1165-full-cartesian-request.json",
+      "git_blob_sha": "dda395f4591c2172f96429b3d4673777acac9590",
+      "bytes": 23869,
+      "sha256": "34afe9c327d0468f9f29448d2d30f975c51228bff409d38c047f773e365b427b"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-request.json",
+      "git_blob_sha": "15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e",
+      "bytes": 12344,
+      "sha256": "e100ee9681c8eb805cca08c7134070fd1325154d9f4917bd757d0defedb30347"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run150-r1165-temporal-block-request.json",
+      "git_blob_sha": "89fdaa2855f842cede75f1254f0f24f903911488",
+      "bytes": 26709,
+      "sha256": "8a7ed2c1ddc8f3b268784288b33d2eb10d7d1f51b88447d479693e9ce826a94d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run151-r1165-geometry-bundle-request.json",
+      "git_blob_sha": "1445d3c8d6c3680fbe3b6d20c95e7ae0cd060f85",
+      "bytes": 33226,
+      "sha256": "5b7cad5055a41f417f6e94875b78524b1aa14dee801637625fcae861ff3360e4"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run152-r1193-whole-fixed-metric-request.json",
+      "git_blob_sha": "83cde2560251d332ff99f3bb32ca2662fff9f413",
+      "bytes": 32852,
+      "sha256": "111b51d1dccb14216062af75e7234f238fa6ddb978dc508f050de5624f957506"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run153-r1193-whole-fixed-metric-request.json",
+      "git_blob_sha": "dcada8192caa3b777d572f9506349ded7d2833ba",
+      "bytes": 37702,
+      "sha256": "024fdaa279183c6aa521e68ac75a18b74df127cf68a1e84b70e102237a513bc8"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-request.json",
+      "git_blob_sha": "47d903dabfac74701d2228a07555c4e8d8e0968b",
+      "bytes": 8414,
+      "sha256": "fa31f64dc0c9d6aa218e88c162609ad673de6b9545d0c3de94980ae981c515e3"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_ellipse_static_seed.py",
+      "git_blob_sha": "a2d9fd14c214f06c2617239ba650ed54840f8641",
+      "bytes": 8717,
+      "sha256": "6131ae57e420b02cd7806262aa2c9cedc77e49a3080f84ac6721b74b3e47c905"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_static_gram_model.py",
+      "git_blob_sha": "2a84cd8e5614bb7ba03f99e8d9d6c2f088fc1c09",
+      "bytes": 18141,
+      "sha256": "0045e56e1567ec31e56f3c59469d2ad38c5bd4c377b1bf9bad712a3fb38984f7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_static_geometry_reports.py",
+      "git_blob_sha": "f99da2e208da18fb490673e5a905e56a759d47ed",
+      "bytes": 12902,
+      "sha256": "e896e5c547ac0fd01f218e04747dfaacee920b9a1f3a250db5c0d9cf5c25b3ff"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_run154_static_ellipse.py",
+      "git_blob_sha": "214d533ea52463e35dd15e6bd081bbb87ad4accd",
+      "bytes": 12168,
+      "sha256": "9ff6b2f8c8d519188ebbd432b226865d386ebde3b7ff626bc9e721e5d1622249"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run154_static_ellipse.py",
+      "git_blob_sha": "417a3a536827fe2cadcfd3ab148105724d1935db",
+      "bytes": 16361,
+      "sha256": "ec4ccf5b8d6b3bb80a489a32648d4227a4c65c1d59560fc603c6cb731466ceb4"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/run154_after_upload.py",
+      "git_blob_sha": "2f98534860a2407d7688230e99c993c690785a45",
+      "bytes": 4279,
+      "sha256": "569835c835e832fd0c9042d7b68c4d27d2990e370fdcf8c64f194fd4f33f87c5"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run154-static-ellipse.yml",
+      "git_blob_sha": "4d64ea01f9e6818e7cf555d1ead4907a16d63b2e",
+      "bytes": 5780,
+      "sha256": "269c99484956c80d2b2a18d9e4bbd735a145c0fdf216c3778fa1f9d6432706d4"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run154-static-ellipse-parameters.json",
+      "git_blob_sha": "df70f73ea019547a5399dc64e3af21dcc12bce18",
+      "bytes": 5846,
+      "sha256": "9f9af70ad3d0d1e2cc98b8aead447baacb6e453ebe388cac277cb86df1b04428"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_tall_ellipse_static_seed.py",
+      "git_blob_sha": "ed226f478dc1b59fec4077a64844c86cae913b6c",
+      "bytes": 9513,
+      "sha256": "be302a070c7363498552eebc9676060fcb1b558b4a01a2d6be4f9ebfef584f01"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_gram_model.py",
+      "git_blob_sha": "b2615e4019e82216d48e426a63d28493818b0153",
+      "bytes": 18146,
+      "sha256": "89537158afb28dd444fa41857da54ea75dd7dc46958e46059cced2b7b7a07851"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_geometry_reports.py",
+      "git_blob_sha": "45ccea1c26acc5f55628255a644b14424fc2d5d4",
+      "bytes": 17232,
+      "sha256": "0519dce66b9e6c90f85afebfcbbb4b9b656ebfa83ee38dbcc17b7bb021dac9dc"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_run155_static_ellipse.py",
+      "git_blob_sha": "198b2575662ac266f1a9732fb24bd67b4f83dbb3",
+      "bytes": 12256,
+      "sha256": "82f1c2067edef226868d46a17e7afd27eaf1b44007e081324c3a97aa7f1c190e"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run155_static_ellipse.py",
+      "git_blob_sha": "c980f21d8e7cb3be586a1ecfb8b2337acbaa1e3e",
+      "bytes": 18230,
+      "sha256": "4337528b792c50bca706d5e408dfded2fc001e56737138acdad4c14ba81a16b5"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/run155_after_upload.py",
+      "git_blob_sha": "108312d02b4f4c0ba3022a48cc2dffa28ff76638",
+      "bytes": 4279,
+      "sha256": "3eaa899548db38a802f9cdef030c38e804aa4033bb66663ce6976ea9dddb908a"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run155-static-ellipse.yml",
+      "git_blob_sha": "f2f89ea21a7205eaa270a743969885851286b0c9",
+      "bytes": 5785,
+      "sha256": "091bf9b718ac2ae247663af1b7dee917e8dc771248ac2bae5787b5e74bf29152"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-parameters.json",
+      "git_blob_sha": "b41ae6d3cacbcf6b4003a7c2b7cfd745ca7a0acb",
+      "bytes": 6869,
+      "sha256": "e9163bf58df0584c6a461e3bf022f5067ae775b050cf2e9cec466a9a27fedd62"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-request.json",
+      "git_blob_sha": "8202edfc594a9be71caeea6adab232958d7d1a69",
+      "bytes": 6736,
+      "sha256": "ccad1807f7c7f2b6625e84a699470ff692fc26e4d5d4eca53f79204e3f94b71b"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-complete-delivery.json",
+      "git_blob_sha": "7dc606757d9e78c231e6c59a294b1f62e8307032",
+      "bytes": 16709,
+      "sha256": "241a14ec5ab0fa35008a210afc16b353643523b84c5971d783ceb0e2c46389cd"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run155_static_ellipse.py",
+      "git_blob_sha": "db11c79c4fb373c499394743dab586fbc9973752",
+      "bytes": 16361,
+      "sha256": "e6a903d7bc5f7a5e48f341329a7b42a9f0066e36f4eca9f29b6b063ac86692f8"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run155_static_ellipse.py",
+      "git_blob_sha": "2c32a5a4e0e23aa753182453d6bc44de1d218905",
+      "bytes": 18041,
+      "sha256": "effdb1cfc71b5f6e5ea6147a65f2a3c39d6e3902b16bb48e0dc166718fae455a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_geometry_reports.py",
+      "git_blob_sha": "137c517e583e10d193741d7dd45d9f41bead7949",
+      "bytes": 16065,
+      "sha256": "e5d96f62218faf1e3d55c408ccf1efb11be0ee0712e30387a76dd832acbea5b8"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_geometry_reports.py",
+      "git_blob_sha": "00b6cb41449ad854a5ed73a7d90908177b621214",
+      "bytes": 17219,
+      "sha256": "37a9e7c538dd4396d884ab74532e64c473c7d6586f4ef3d36784d3050e5ec74e"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-parameters.json",
+      "git_blob_sha": "ee782075170e97a0dceeb873c2b76a3d2d1ab05f",
+      "bytes": 6413,
+      "sha256": "069ed080b8c9d8b48e8f82db35b1e649c9eca75a3e280b83f1f67006b7c1634c"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_run155_static_ellipse.py",
+      "git_blob_sha": "588dcb2cba657e68a9a09b1566949d21a46d623a",
+      "bytes": 12173,
+      "sha256": "c39608dc4c8c0e0fa53499f364db613c7c0af5b91555bb2f10891379db96b082"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-request.json",
+      "git_blob_sha": "c509ce8e5d47b5e4c4c717773028dc97a75fb8b4",
+      "bytes": 6209,
+      "sha256": "70e5babdf3d72e6d3f147fd2965dc05284fc3a66f09403849ec51471842a0c98"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-complete-delivery.json",
+      "git_blob_sha": "089f5d47fcc735787f7c621b82593eaaec18457a",
+      "bytes": 13806,
+      "sha256": "22a595c3beafa2911e9b6fb3e5b5d742798a4c52b00b2e3acc9f6608bd53f9b3"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-admin-config.json",
+      "git_blob_sha": "bd6aacac61fe015081e536a4d202237299726030",
+      "bytes": 1994,
+      "sha256": "eef40bb05fa31ee1e2dec89da20a17948d0561f371960b552d02315f94904951"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-first-launch-request.json",
+      "git_blob_sha": "f57c686ee14aaa758201ea0e638c6fa3d02a833d",
+      "bytes": 902,
+      "sha256": "91580355944776c27777dc2193300807bdf53b154fd111d260a3eb8f4468f80a"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-admin-config.json",
+      "git_blob_sha": "916748ef002c3edf59c5415f0fa4db5ff6326435",
+      "bytes": 1994,
+      "sha256": "82c6f8903b440e02ebca6517aaaaeb28d206deb9d6a25f9a9fe5465246e1a5c0"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-first-launch-request.json",
+      "git_blob_sha": "f15e1614777894cfb33d0e8ee2151e2286ffb609",
+      "bytes": 908,
+      "sha256": "8d1f032050b1534d8a6950ecf5f16bfb8a2947ff791d4775917bdb73c1ae6c82"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-admin-config.json",
+      "git_blob_sha": "ba2192e5240b4e0e1c2e80099afc03724c1bb9c1",
+      "bytes": 2015,
+      "sha256": "f33721e4a45ce4fa8810e8ef7a6855c017c74f73799696147c21d5622565ee21"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-first-launch-request.json",
+      "git_blob_sha": "6df172b245f6acc68ebef5469c9c801dd2ec0b8f",
+      "bytes": 971,
+      "sha256": "f6451da1794855cc9be91637909d6a96dc26386e7747f9049f5bb570dbc5ceba"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-admin-config.json",
+      "git_blob_sha": "1f39b5a4c1a2b605b8740287bf260b2238c135d8",
+      "bytes": 7850,
+      "sha256": "4bd0a932cb0e3b3e0c14eb9fbc4613edb675acedbcb06d7c128eced5754aaa40"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-unit2-recovery-request.json",
+      "git_blob_sha": "858eface7e5ea9361e10f0cbfab8e65278fb4246",
+      "bytes": 2658,
+      "sha256": "dcf917ceb6d45caa6c0f1c3794179a7922c4b18b236144d2a8330f3ce7f5a821"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-unit3-recovery-request.json",
+      "git_blob_sha": "045de8a344c5a03e91796f0370933bab5c665d3e",
+      "bytes": 3973,
+      "sha256": "61ba0f00c9fa8b46a0db925a453e357ab862801a7c08d4fa06b23a4b5c4e1cdd"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161-admin-config.json",
+      "git_blob_sha": "24df593a53b30df5288083490bc549da557a485e",
+      "bytes": 9064,
+      "sha256": "bec95b9a5462d891226450d7bd1bee6967d7768c6ef45c01d77932e12f05e803"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-admin-config.json",
+      "git_blob_sha": "1ffdd001fe023811992165777390105ec0667655",
+      "bytes": 10754,
+      "sha256": "19e69cbf20e84b6feb510b431c6f224bb53dd1fd528bc09a2e14655c0c1b9998"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-first-launch-request.json",
+      "git_blob_sha": "1c68637168c92a79ef971e653a0aa97d42e40cd9",
+      "bytes": 2568,
+      "sha256": "c57248fb491f386031687185889c456306bae640f825b0b1b13a1e2d019f4c40"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-admin-config.json",
+      "git_blob_sha": "7abbc39f2431c24c7c6f2f96d47ad0f5961a03fd",
+      "bytes": 3472,
+      "sha256": "3a705c299be8185e6625f53f99e65c9ed71597d1aff2ff4460df39c1f0475d0c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-first-launch-request.json",
+      "git_blob_sha": "fbb958bdea9a40468c9920a94201a8368eb1cee6",
+      "bytes": 1481,
+      "sha256": "b333061161578485bc6bd513613eca46ef831b3527a757781e74af0445456622"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json",
+      "git_blob_sha": "26744c83ed870f9f23e2740790f594342bf3ae0c",
+      "bytes": 4535,
+      "sha256": "c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json",
+      "git_blob_sha": "65e2618761f7254c59ed233fc5013529877a32a9",
+      "bytes": 13459,
+      "sha256": "b1f7bc7608c8daa1b36a50e8b6c7bb1c2cad5eb005633b846d9fbe8dac736222"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json",
+      "git_blob_sha": "492051b8d8fcb5a4c5f8d540abd8946cae70e0a9",
+      "bytes": 18140,
+      "sha256": "bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json",
+      "git_blob_sha": "416b01788533dbf4ecdc52b365760b31ae4c4512",
+      "bytes": 24172,
+      "sha256": "64fda085d17032ba54acd3f7f0c3a12d1f0ea35be90212337e7c7eb27687f0a5"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json",
+      "git_blob_sha": "264800ce0f27c3639a5c1feaa913d8ba18588f2a",
+      "bytes": 5647,
+      "sha256": "1dca432295b06a0b854f3a71e0182c7d27350376ddd8a0cc803beae3515a7f6c"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json",
+      "git_blob_sha": "b4d7ed6989cf2c6db104f76edc1dc52edf7a8fd0",
+      "bytes": 10405,
+      "sha256": "8c1aed6572b10ad336674a22f51cfc7e47c28e925c376639712eb9c91fc2c046"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json",
+      "git_blob_sha": "ad867426fd1f69b9b3b35f19359f0e5991a883fe",
+      "bytes": 22024,
+      "sha256": "1ddd4f7286019ea69e98682d452e940407d9bd5a2420939fbf1425937b29e5ef"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json",
+      "git_blob_sha": "f962dcafc92ec63512fa9d39e3ab8abca8f75668",
+      "bytes": 22546,
+      "sha256": "d124a09cf0afe4044d5f22d62abf909ec12c126dadf2e599c005a508cb56d713"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-admin-config.json",
+      "git_blob_sha": "6c76a4bb0d98dbb7a55c5b7b79b8750e93c8c81b",
+      "bytes": 4513,
+      "sha256": "f50f6e175eca74f9d9a838c57b5ea8562abbb80dac25ff1d41ef76482eb40cda"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
+      "git_blob_sha": "34a3444392fa21eebf78ac0081872612e367d0a4",
+      "bytes": 1588,
+      "sha256": "a917a2d5c775ad2c652a9a6d86d374ccfb425ebc17a4d1fe7f8371dd04fede91"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_reference.py",
+      "git_blob_sha": "62d22afd5dd7b39b6ce2dcc39e67f75af05fde2e",
+      "bytes": 4641,
+      "sha256": "dc9903b0004f7ffb6a1dae6dbd0d99f0a2b2b29ded72948d8f7154b919b829e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_section.py",
+      "git_blob_sha": "ffddcd4d232b73a15c3d34ee287f091c8e82c1a3",
+      "bytes": 9256,
+      "sha256": "e0051389dd486e3e34d99578732dd1f65c18eeb022c45cfd51fb23a389284809"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_geometry.py",
+      "git_blob_sha": "ac3c94584b990fb7ae86f438e5f1f0e8b9d1cc3c",
+      "bytes": 6944,
+      "sha256": "0616058f2f3e0bdef9c8f2a11bcf1e443f9f165886480eee2c8d681a51e1ddc6"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py",
+      "git_blob_sha": "f5cb2f0ff141b8745ec1e8f4e8801e875ea1811c",
+      "bytes": 17609,
+      "sha256": "9d73eb73aa52ad3b219977c11e91f735504b27052f5b923789018a6ededbbde5"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_stream.py",
+      "git_blob_sha": "bfe50197edfc610e096a03a81bf4739af57faf12",
+      "bytes": 12617,
+      "sha256": "314345d5a4e008897fa66ed87e91877c6bc38bccce96c35cfa6111d9b20a0766"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_audit.py",
+      "git_blob_sha": "4154b5cd99f6d2a477ae6a5e1b04204406e4c8ac",
+      "bytes": 31516,
+      "sha256": "1cbe45b7cb8e34564d5c17e5d2c5e1e7b7218184d94631c07e0a82594ce71868"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-parameters.json",
+      "git_blob_sha": "59141cf027d6069a17f6889d80027b37c940ed59",
+      "bytes": 15392,
+      "sha256": "c109ce31972de5760e14a19e31cbc3f9c42c3bc539c77cd9c6eefac8f694daa9"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-joint-frozen-metric.md",
+      "git_blob_sha": "948459529fcfb165380809ab95fb1ede92728ce8",
+      "bytes": 21391,
+      "sha256": "a1f71c070e39803d9b357221a26f955a6e6603fee047c844b70203f140ef88e4"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-request.json",
+      "git_blob_sha": "4948f9582544980724109a17e3a4eb5498ef4008",
+      "bytes": 23130,
+      "sha256": "c33ccd517606ceb6bb49c78b0d64a1e0a33f19808213609b272559bb69cd2233"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-delivery.json",
+      "git_blob_sha": "b7bf2570b14df0fbfc2c1d6657e990fdda9dff3c",
+      "bytes": 4068,
+      "sha256": "4956eb13b25c094954f55fd722dd2778ace565a585e9b9fbaa8088d3b9a76db6"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_topic_metadata_census.py",
+      "git_blob_sha": "2be97fc4eae54c558149654401e635a294a664c0",
+      "bytes": 11970,
+      "sha256": "acbc1d23495568e2f38500182a7336da75bd795d92270be90115648a0bce2f42"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_admin.py",
+      "git_blob_sha": "d9023203fcfdf22145b21b899e8b20304f7bc474",
+      "bytes": 21289,
+      "sha256": "0a2678eddf36443064ef17a67a2030a8c048d6ce0d869644b2dbebca7fc7e792"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_producer.py",
+      "git_blob_sha": "f45a14dddfdf1492803f78215bf86dd4fd9b40ff",
+      "bytes": 21296,
+      "sha256": "7f87d04b8e75bb88e35be25f0ad7d8ed795acacb479cb2cc6a8661d2e4c2475c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_after_upload.py",
+      "git_blob_sha": "9ae99bd5608dcbe41ac2ee4b5929616269748ef9",
+      "bytes": 27539,
+      "sha256": "fa7da180777060efa54d0b26832a2596094df38a8eefb0259e96bf3da5342742"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run165-closed-laurent-sections.yml",
+      "git_blob_sha": "ce61f8eed37aa5cb09f7ab3b5faed467cf473501",
+      "bytes": 18223,
+      "sha256": "4626db897b15ed1ca150392efa2563e109b897606d8ed6ae24053f8acdfbf9c4"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_first_launch.py",
+      "git_blob_sha": "f587a638a5b6ab1384d1dd87d7ea7d6183b86a91",
+      "bytes": 20352,
+      "sha256": "ebd8d4c829f11a61ee9463198850376297b21d2ad2aeaf9297d72de1089163d0"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run165-first-launch.yml",
+      "git_blob_sha": "c22167c668a869e182687100e04a4b4287a77af6",
+      "bytes": 3623,
+      "sha256": "0985ec6a40b333286f5f4c51e44fe014588c41166ee3beb54895271077e49d2b"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-administration.md",
+      "git_blob_sha": "9c960cd0a7b4e91f3e747e502d1465715688d313",
+      "bytes": 6889,
+      "sha256": "21db2f397f1c3adf5c00d7e24c60fb60fb06fcf76d1eb77a450bf8d27d32077d"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-admin-config.json",
+      "git_blob_sha": "fa6398af358c4f568fc3e874be5f4f8341833e42",
+      "bytes": 3690,
+      "sha256": "fbdb1b4ec76aba6ee684bf3f10d7ce5bfbf24c4fa25254ea2ee1d526b2dc6d5c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-packet-manifest.json",
+      "git_blob_sha": "434aa053cd4b911da8cbc8061aa8fa6ded8c7d5d",
+      "bytes": 9104,
+      "sha256": "c90c6305a5302128172ad69ca2ba13f21f051dfca1efb35402f76b8feaab78d0"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-first-launch-request.json",
+      "git_blob_sha": "a67fe56ff9fe18cff0f41582e888233b53b77b49",
+      "bytes": 1504,
+      "sha256": "41d2dbd8d0206cf3064825f438fe0bb37c0abd47ce1a7311cf111a23c23be6a9"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+      "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+      "bytes": 21621,
+      "sha256": "47c4e886c6b4690fc981d0dfac88f558b43a88a7d8c89b1a7ba00c23ecf3e7e0"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
+      "git_blob_sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+      "bytes": 46958,
+      "sha256": "99ecd2ead961cd327e31cf73ffd9d6d710476a345034e2a401e4f4acfd6440f1"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+      "git_blob_sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+      "bytes": 16819,
+      "sha256": "2060a3dee504b76e1acb5fecb2faecbaf7d861810b77cf27f63b172b0c71e134"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
+      "git_blob_sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+      "bytes": 19286,
+      "sha256": "6bd596eb54253bb040921cebc2de0c2e13409fb7ac8fcb3eae56612b75993cd7"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
+      "git_blob_sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+      "bytes": 14343,
+      "sha256": "a456a5debd9c19c64aad4a8ba35e3eacc98fc3e9c974370d523e14cd380ff92c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+      "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
+      "bytes": 2749,
+      "sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_lost_runner_first_launch.py",
+      "git_blob_sha": "8b87a7468e3d8bfb75203e28bc51616e5f6298c0",
+      "bytes": 23716,
+      "sha256": "86e07ee02b8403700eada4ba77adab85268dc7552ff27ed88db949b774868524"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-lost-runner-first-launch.yml",
+      "git_blob_sha": "042d72795dedddbf7a0298b3fa86dd2276c4fe7c",
+      "bytes": 3897,
+      "sha256": "75fd6e0d1af026f73e913df58ef4ea9b4706aabfa63591d07b00dbebb7211cce"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-first-launch-request.json",
+      "git_blob_sha": "cbde3725e4547663298876bcf1b600e3cbfc0f9a",
+      "bytes": 2890,
+      "sha256": "d7561d3a93135a01d0ab45ea450132707c84339f0c381cae7d7fd854db7d3ac1"
+    }
+  ],
+  "basis_full_prior_review": {
+    "role": "Complete Run116 generating source, input and bounded actual/prepared consumer qualification",
+    "path": ".github/publication/visible-larger/run116-repaired-source-and-consumer-review.json",
+    "name": "run116-repaired-source-and-consumer-review.json",
+    "bytes": 48458,
+    "sha256": "055eb04bd6efa680460357e2075fb68e889447a4fc7581bea62f4ff323d02b81",
+    "git_blob_sha": "eb5f5828747d1189d7975e4ef1811d3c77d00a22"
+  },
+  "current_metadata_checks": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-request.json",
+      "original_git": "08862e9592299d6768a15662e42ea04d345d2599",
+      "current": {
+        "git_blob_sha": "08862e9592299d6768a15662e42ea04d345d2599",
+        "bytes": 44144,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run106-nonparallel-middle-and-long-shoulders-request.json",
+      "original_git": "9c5fdfbf7b9e4810afad02fe816aca3c91e8dd6f",
+      "current": {
+        "git_blob_sha": "9c5fdfbf7b9e4810afad02fe816aca3c91e8dd6f",
+        "bytes": 78381,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run107-calibrated-physical-rolling-request.json",
+      "original_git": "ebfa158bf5873a8755d299cc531b15aea5021a99",
+      "current": {
+        "git_blob_sha": "ebfa158bf5873a8755d299cc531b15aea5021a99",
+        "bytes": 78020,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-request.json",
+      "original_git": "5412703f0f4837d35e8f81624de5e7f6642c0fcd",
+      "current": {
+        "git_blob_sha": "5412703f0f4837d35e8f81624de5e7f6642c0fcd",
+        "bytes": 47327,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-request.json",
+      "original_git": "ccca762afe4ad6ae8836ae9767055c114f6f0682",
+      "current": {
+        "git_blob_sha": "ccca762afe4ad6ae8836ae9767055c114f6f0682",
+        "bytes": 49420,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run110-continuous-material-dwell-torus-request.json",
+      "original_git": "182e15b27935549c49dcb0ccb575a46ebf27ef2a",
+      "current": {
+        "git_blob_sha": "182e15b27935549c49dcb0ccb575a46ebf27ef2a",
+        "bytes": 49078,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run112-prescribed-exit-shoulders-request.json",
+      "original_git": "6fc016758969c198b9c20639683bc3886c5aab8b",
+      "current": {
+        "git_blob_sha": "6fc016758969c198b9c20639683bc3886c5aab8b",
+        "bytes": 49005,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run115-nonplanar-arclength-counterdwells-request.json",
+      "original_git": "8debdf1b9293d2ae335ffb89399c9173f0f88339",
+      "current": {
+        "git_blob_sha": "8debdf1b9293d2ae335ffb89399c9173f0f88339",
+        "bytes": 53945,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-request.json",
+      "original_git": "8e92ae1ef0869310ff91aba497c70f7c1adc6db4",
+      "current": {
+        "git_blob_sha": "8e92ae1ef0869310ff91aba497c70f7c1adc6db4",
+        "bytes": 14387,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-request.json",
+      "original_git": "c251f133dd192e80f8f2e2ae525cf5f322762cb5",
+      "current": {
+        "git_blob_sha": "c251f133dd192e80f8f2e2ae525cf5f322762cb5",
+        "bytes": 11254,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run118-signed-return-positive-island-spheres-request.json",
+      "original_git": "9abcd1c5cdd9053195e9ddbb16b5320013ff8c26",
+      "current": {
+        "git_blob_sha": "9abcd1c5cdd9053195e9ddbb16b5320013ff8c26",
+        "bytes": 12804,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run119-symmetric-tail-physical-extreme-gram-request.json",
+      "original_git": "e06ed5b4c5e7a872cfa6b9203cc42a74acdf43f5",
+      "current": {
+        "git_blob_sha": "e06ed5b4c5e7a872cfa6b9203cc42a74acdf43f5",
+        "bytes": 41967,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run120-null-moment-straight-intervals-request.json",
+      "original_git": "c00f559ad43383942d16f3d51f413841f2f3c3c4",
+      "current": {
+        "git_blob_sha": "c00f559ad43383942d16f3d51f413841f2f3c3c4",
+        "bytes": 49144,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run121-compensated-common-rotation-request.json",
+      "original_git": "4b31d11e48ceeee221a23a9655ce8600b39796d3",
+      "current": {
+        "git_blob_sha": "4b31d11e48ceeee221a23a9655ce8600b39796d3",
+        "bytes": 51112,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run122-curved-dwell-true-metric-triples-request.json",
+      "original_git": "e57fb4c09991d779b8009a5c12027654371d411d",
+      "current": {
+        "git_blob_sha": "e57fb4c09991d779b8009a5c12027654371d411d",
+        "bytes": 57247,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run123-strong-end-expanded-affine-annuli-request.json",
+      "original_git": "be7de79ea0d055bb829798c07ae0471b79a72003",
+      "current": {
+        "git_blob_sha": "be7de79ea0d055bb829798c07ae0471b79a72003",
+        "bytes": 56737,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run124-fixed-analytic-guide-complete-spheres-request.json",
+      "original_git": "0e5f7ed69a4715b6bc2b5d7fdf7d1520c743ebc0",
+      "current": {
+        "git_blob_sha": "0e5f7ed69a4715b6bc2b5d7fdf7d1520c743ebc0",
+        "bytes": 16394,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run125-two-height-finite-static-spheres-request.json",
+      "original_git": "8a5e069957b7f6d82729bf6faa49eafcfe86e8c5",
+      "current": {
+        "git_blob_sha": "8a5e069957b7f6d82729bf6faa49eafcfe86e8c5",
+        "bytes": 14289,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run128-concave-grip-and-cartesian-closed-torus-request.json",
+      "original_git": "1cd39a4accf65def513169d22ae159296d8bb05f",
+      "current": {
+        "git_blob_sha": "1cd39a4accf65def513169d22ae159296d8bb05f",
+        "bytes": 14771,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run132-phase-dependent-fixed-initial-spheres-request.json",
+      "original_git": "2d347807deeedb7b82901cdb98123248756a758b",
+      "current": {
+        "git_blob_sha": "2d347807deeedb7b82901cdb98123248756a758b",
+        "bytes": 19384,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-request.json",
+      "original_git": "333f05e1985365336a37a782e8c3f347b7d1b7ec",
+      "current": {
+        "git_blob_sha": "333f05e1985365336a37a782e8c3f347b7d1b7ec",
+        "bytes": 17770,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json",
+      "original_git": "ca87dbc60ca58bdd20e0e64b0b4478bc904cd88f",
+      "current": {
+        "git_blob_sha": "ca87dbc60ca58bdd20e0e64b0b4478bc904cd88f",
+        "bytes": 13894,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run136-rigid-sleeve-chord-mast-spheres-request.json",
+      "original_git": "c7e0b13c76e958b5257f7df5c526c74941cb8818",
+      "current": {
+        "git_blob_sha": "c7e0b13c76e958b5257f7df5c526c74941cb8818",
+        "bytes": 19526,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run137-full-gram-newton-request.json",
+      "original_git": "55285c398ced8b2c96c22e53f368e7d4cad52554",
+      "current": {
+        "git_blob_sha": "55285c398ced8b2c96c22e53f368e7d4cad52554",
+        "bytes": 5430,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run138-full-grid-spectral-minimax-request.json",
+      "original_git": "8107ea585ef1a1c513429b1fb037379e1e88d2b6",
+      "current": {
+        "git_blob_sha": "8107ea585ef1a1c513429b1fb037379e1e88d2b6",
+        "bytes": 10398,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run139-exact-parent-spectral-minimax-request.json",
+      "original_git": "ec75d1cd24e97f5c0b12f3c23fbeed8fe605c571",
+      "current": {
+        "git_blob_sha": "ec75d1cd24e97f5c0b12f3c23fbeed8fe605c571",
+        "bytes": 16582,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run140-exact-parent-spectral-minimax-request.json",
+      "original_git": "1845442bbd77cae925e80be61547601021f0f180",
+      "current": {
+        "git_blob_sha": "1845442bbd77cae925e80be61547601021f0f180",
+        "bytes": 18144,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+      "original_git": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+      "current": {
+        "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+        "bytes": 11886,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run143-r1152-moving-parallel-thick-spheres-request.json",
+      "original_git": "3ca7e3d2283de5541cbd9e66d2d6b1b8a9289c5a",
+      "current": {
+        "git_blob_sha": "3ca7e3d2283de5541cbd9e66d2d6b1b8a9289c5a",
+        "bytes": 19808,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json",
+      "original_git": "5171acbb3c2504fcff0098bcd452715501ca7f69",
+      "current": {
+        "git_blob_sha": "5171acbb3c2504fcff0098bcd452715501ca7f69",
+        "bytes": 12874,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json",
+      "original_git": "b6a70a00b2520bacf345bddaa3ffe49f47173cc3",
+      "current": {
+        "git_blob_sha": "b6a70a00b2520bacf345bddaa3ffe49f47173cc3",
+        "bytes": 21123,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json",
+      "original_git": "be6a88fc9e9707a0aa5be804104a1eb06e298969",
+      "current": {
+        "git_blob_sha": "be6a88fc9e9707a0aa5be804104a1eb06e298969",
+        "bytes": 18298,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run147-r1155-finite-geometry-request.json",
+      "original_git": "a476a02b1ad8c1375aebf0e1788145a35614bd7a",
+      "current": {
+        "git_blob_sha": "a476a02b1ad8c1375aebf0e1788145a35614bd7a",
+        "bytes": 18948,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run148-r1165-full-cartesian-request.json",
+      "original_git": "dda395f4591c2172f96429b3d4673777acac9590",
+      "current": {
+        "git_blob_sha": "dda395f4591c2172f96429b3d4673777acac9590",
+        "bytes": 23869,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-request.json",
+      "original_git": "15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e",
+      "current": {
+        "git_blob_sha": "15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e",
+        "bytes": 12344,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run150-r1165-temporal-block-request.json",
+      "original_git": "89fdaa2855f842cede75f1254f0f24f903911488",
+      "current": {
+        "git_blob_sha": "89fdaa2855f842cede75f1254f0f24f903911488",
+        "bytes": 26709,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run151-r1165-geometry-bundle-request.json",
+      "original_git": "1445d3c8d6c3680fbe3b6d20c95e7ae0cd060f85",
+      "current": {
+        "git_blob_sha": "1445d3c8d6c3680fbe3b6d20c95e7ae0cd060f85",
+        "bytes": 33226,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run152-r1193-whole-fixed-metric-request.json",
+      "original_git": "83cde2560251d332ff99f3bb32ca2662fff9f413",
+      "current": {
+        "git_blob_sha": "83cde2560251d332ff99f3bb32ca2662fff9f413",
+        "bytes": 32852,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run153-r1193-whole-fixed-metric-request.json",
+      "original_git": "dcada8192caa3b777d572f9506349ded7d2833ba",
+      "current": {
+        "git_blob_sha": "dcada8192caa3b777d572f9506349ded7d2833ba",
+        "bytes": 37702,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-request.json",
+      "original_git": "47d903dabfac74701d2228a07555c4e8d8e0968b",
+      "current": {
+        "git_blob_sha": "47d903dabfac74701d2228a07555c4e8d8e0968b",
+        "bytes": 8414,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_ellipse_static_seed.py",
+      "original_git": "a2d9fd14c214f06c2617239ba650ed54840f8641",
+      "current": {
+        "git_blob_sha": "a2d9fd14c214f06c2617239ba650ed54840f8641",
+        "bytes": 8717,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_static_gram_model.py",
+      "original_git": "2a84cd8e5614bb7ba03f99e8d9d6c2f088fc1c09",
+      "current": {
+        "git_blob_sha": "2a84cd8e5614bb7ba03f99e8d9d6c2f088fc1c09",
+        "bytes": 18141,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_static_geometry_reports.py",
+      "original_git": "f99da2e208da18fb490673e5a905e56a759d47ed",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_run154_static_ellipse.py",
+      "original_git": "214d533ea52463e35dd15e6bd081bbb87ad4accd",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run154_static_ellipse.py",
+      "original_git": "417a3a536827fe2cadcfd3ab148105724d1935db",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/run154_after_upload.py",
+      "original_git": "2f98534860a2407d7688230e99c993c690785a45",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run154-static-ellipse.yml",
+      "original_git": "4d64ea01f9e6818e7cf555d1ead4907a16d63b2e",
+      "current": {
+        "not_present": true,
+        "error": "Error: Missing .github/workflows/visible-larger-run154-static-ellipse.yml"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run154-static-ellipse-parameters.json",
+      "original_git": "df70f73ea019547a5399dc64e3af21dcc12bce18",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_tall_ellipse_static_seed.py",
+      "original_git": "ed226f478dc1b59fec4077a64844c86cae913b6c",
+      "current": {
+        "git_blob_sha": "ed226f478dc1b59fec4077a64844c86cae913b6c",
+        "bytes": 9513,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_gram_model.py",
+      "original_git": "b2615e4019e82216d48e426a63d28493818b0153",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_geometry_reports.py",
+      "original_git": "45ccea1c26acc5f55628255a644b14424fc2d5d4",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_run155_static_ellipse.py",
+      "original_git": "198b2575662ac266f1a9732fb24bd67b4f83dbb3",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run155_static_ellipse.py",
+      "original_git": "c980f21d8e7cb3be586a1ecfb8b2337acbaa1e3e",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/run155_after_upload.py",
+      "original_git": "108312d02b4f4c0ba3022a48cc2dffa28ff76638",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run155-static-ellipse.yml",
+      "original_git": "f2f89ea21a7205eaa270a743969885851286b0c9",
+      "current": {
+        "not_present": true,
+        "error": "Error: Missing .github/workflows/visible-larger-run155-static-ellipse.yml"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-parameters.json",
+      "original_git": "b41ae6d3cacbcf6b4003a7c2b7cfd745ca7a0acb",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-request.json",
+      "original_git": "8202edfc594a9be71caeea6adab232958d7d1a69",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-complete-delivery.json",
+      "original_git": "7dc606757d9e78c231e6c59a294b1f62e8307032",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run155_static_ellipse.py",
+      "original_git": "db11c79c4fb373c499394743dab586fbc9973752",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run155_static_ellipse.py",
+      "original_git": "2c32a5a4e0e23aa753182453d6bc44de1d218905",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_geometry_reports.py",
+      "original_git": "137c517e583e10d193741d7dd45d9f41bead7949",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_geometry_reports.py",
+      "original_git": "00b6cb41449ad854a5ed73a7d90908177b621214",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-parameters.json",
+      "original_git": "ee782075170e97a0dceeb873c2b76a3d2d1ab05f",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_run155_static_ellipse.py",
+      "original_git": "588dcb2cba657e68a9a09b1566949d21a46d623a",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-request.json",
+      "original_git": "c509ce8e5d47b5e4c4c717773028dc97a75fb8b4",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-complete-delivery.json",
+      "original_git": "089f5d47fcc735787f7c621b82593eaaec18457a",
+      "current": {
+        "not_present": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-admin-config.json",
+      "original_git": "bd6aacac61fe015081e536a4d202237299726030",
+      "current": {
+        "git_blob_sha": "bd6aacac61fe015081e536a4d202237299726030",
+        "bytes": 1994,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-first-launch-request.json",
+      "original_git": "f57c686ee14aaa758201ea0e638c6fa3d02a833d",
+      "current": {
+        "git_blob_sha": "f57c686ee14aaa758201ea0e638c6fa3d02a833d",
+        "bytes": 902,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-admin-config.json",
+      "original_git": "916748ef002c3edf59c5415f0fa4db5ff6326435",
+      "current": {
+        "git_blob_sha": "916748ef002c3edf59c5415f0fa4db5ff6326435",
+        "bytes": 1994,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-first-launch-request.json",
+      "original_git": "f15e1614777894cfb33d0e8ee2151e2286ffb609",
+      "current": {
+        "git_blob_sha": "f15e1614777894cfb33d0e8ee2151e2286ffb609",
+        "bytes": 908,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-admin-config.json",
+      "original_git": "ba2192e5240b4e0e1c2e80099afc03724c1bb9c1",
+      "current": {
+        "git_blob_sha": "ba2192e5240b4e0e1c2e80099afc03724c1bb9c1",
+        "bytes": 2015,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-first-launch-request.json",
+      "original_git": "6df172b245f6acc68ebef5469c9c801dd2ec0b8f",
+      "current": {
+        "git_blob_sha": "6df172b245f6acc68ebef5469c9c801dd2ec0b8f",
+        "bytes": 971,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-admin-config.json",
+      "original_git": "1f39b5a4c1a2b605b8740287bf260b2238c135d8",
+      "current": {
+        "git_blob_sha": "1f39b5a4c1a2b605b8740287bf260b2238c135d8",
+        "bytes": 7850,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-unit2-recovery-request.json",
+      "original_git": "858eface7e5ea9361e10f0cbfab8e65278fb4246",
+      "current": {
+        "git_blob_sha": "858eface7e5ea9361e10f0cbfab8e65278fb4246",
+        "bytes": 2658,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-unit3-recovery-request.json",
+      "original_git": "045de8a344c5a03e91796f0370933bab5c665d3e",
+      "current": {
+        "git_blob_sha": "045de8a344c5a03e91796f0370933bab5c665d3e",
+        "bytes": 3973,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161-admin-config.json",
+      "original_git": "24df593a53b30df5288083490bc549da557a485e",
+      "current": {
+        "git_blob_sha": "24df593a53b30df5288083490bc549da557a485e",
+        "bytes": 9064,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-admin-config.json",
+      "original_git": "1ffdd001fe023811992165777390105ec0667655",
+      "current": {
+        "git_blob_sha": "1ffdd001fe023811992165777390105ec0667655",
+        "bytes": 10754,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-first-launch-request.json",
+      "original_git": "1c68637168c92a79ef971e653a0aa97d42e40cd9",
+      "current": {
+        "git_blob_sha": "1c68637168c92a79ef971e653a0aa97d42e40cd9",
+        "bytes": 2568,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-admin-config.json",
+      "original_git": "7abbc39f2431c24c7c6f2f96d47ad0f5961a03fd",
+      "current": {
+        "git_blob_sha": "7abbc39f2431c24c7c6f2f96d47ad0f5961a03fd",
+        "bytes": 3472,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-first-launch-request.json",
+      "original_git": "fbb958bdea9a40468c9920a94201a8368eb1cee6",
+      "current": {
+        "git_blob_sha": "fbb958bdea9a40468c9920a94201a8368eb1cee6",
+        "bytes": 1481,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json",
+      "original_git": "26744c83ed870f9f23e2740790f594342bf3ae0c",
+      "current": {
+        "git_blob_sha": "26744c83ed870f9f23e2740790f594342bf3ae0c",
+        "bytes": 4535,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json",
+      "original_git": "65e2618761f7254c59ed233fc5013529877a32a9",
+      "current": {
+        "git_blob_sha": "65e2618761f7254c59ed233fc5013529877a32a9",
+        "bytes": 13459,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json",
+      "original_git": "492051b8d8fcb5a4c5f8d540abd8946cae70e0a9",
+      "current": {
+        "git_blob_sha": "492051b8d8fcb5a4c5f8d540abd8946cae70e0a9",
+        "bytes": 18140,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json",
+      "original_git": "416b01788533dbf4ecdc52b365760b31ae4c4512",
+      "current": {
+        "git_blob_sha": "416b01788533dbf4ecdc52b365760b31ae4c4512",
+        "bytes": 24172,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json",
+      "original_git": "264800ce0f27c3639a5c1feaa913d8ba18588f2a",
+      "current": {
+        "git_blob_sha": "264800ce0f27c3639a5c1feaa913d8ba18588f2a",
+        "bytes": 5647,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json",
+      "original_git": "b4d7ed6989cf2c6db104f76edc1dc52edf7a8fd0",
+      "current": {
+        "git_blob_sha": "b4d7ed6989cf2c6db104f76edc1dc52edf7a8fd0",
+        "bytes": 10405,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json",
+      "original_git": "ad867426fd1f69b9b3b35f19359f0e5991a883fe",
+      "current": {
+        "git_blob_sha": "ad867426fd1f69b9b3b35f19359f0e5991a883fe",
+        "bytes": 22024,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json",
+      "original_git": "f962dcafc92ec63512fa9d39e3ab8abca8f75668",
+      "current": {
+        "git_blob_sha": "f962dcafc92ec63512fa9d39e3ab8abca8f75668",
+        "bytes": 22546,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-admin-config.json",
+      "original_git": "6c76a4bb0d98dbb7a55c5b7b79b8750e93c8c81b",
+      "current": {
+        "git_blob_sha": "6c76a4bb0d98dbb7a55c5b7b79b8750e93c8c81b",
+        "bytes": 4513,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
+      "original_git": "34a3444392fa21eebf78ac0081872612e367d0a4",
+      "current": {
+        "git_blob_sha": "34a3444392fa21eebf78ac0081872612e367d0a4",
+        "bytes": 1588,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_reference.py",
+      "original_git": "62d22afd5dd7b39b6ce2dcc39e67f75af05fde2e",
+      "current": {
+        "git_blob_sha": "62d22afd5dd7b39b6ce2dcc39e67f75af05fde2e",
+        "bytes": 4641,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_section.py",
+      "original_git": "ffddcd4d232b73a15c3d34ee287f091c8e82c1a3",
+      "current": {
+        "git_blob_sha": "ffddcd4d232b73a15c3d34ee287f091c8e82c1a3",
+        "bytes": 9256,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_geometry.py",
+      "original_git": "ac3c94584b990fb7ae86f438e5f1f0e8b9d1cc3c",
+      "current": {
+        "git_blob_sha": "ac3c94584b990fb7ae86f438e5f1f0e8b9d1cc3c",
+        "bytes": 6944,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py",
+      "original_git": "f5cb2f0ff141b8745ec1e8f4e8801e875ea1811c",
+      "current": {
+        "git_blob_sha": "f5cb2f0ff141b8745ec1e8f4e8801e875ea1811c",
+        "bytes": 17609,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_stream.py",
+      "original_git": "bfe50197edfc610e096a03a81bf4739af57faf12",
+      "current": {
+        "git_blob_sha": "bfe50197edfc610e096a03a81bf4739af57faf12",
+        "bytes": 12617,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_audit.py",
+      "original_git": "4154b5cd99f6d2a477ae6a5e1b04204406e4c8ac",
+      "current": {
+        "git_blob_sha": "4154b5cd99f6d2a477ae6a5e1b04204406e4c8ac",
+        "bytes": 31516,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-parameters.json",
+      "original_git": "59141cf027d6069a17f6889d80027b37c940ed59",
+      "current": {
+        "git_blob_sha": "59141cf027d6069a17f6889d80027b37c940ed59",
+        "bytes": 15392,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-joint-frozen-metric.md",
+      "original_git": "948459529fcfb165380809ab95fb1ede92728ce8",
+      "current": {
+        "git_blob_sha": "948459529fcfb165380809ab95fb1ede92728ce8",
+        "bytes": 21391,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "original_git": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "current": {
+        "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+        "bytes": 23003,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "original_git": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "current": {
+        "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+        "bytes": 23548,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-request.json",
+      "original_git": "4948f9582544980724109a17e3a4eb5498ef4008",
+      "current": {
+        "git_blob_sha": "4948f9582544980724109a17e3a4eb5498ef4008",
+        "bytes": 23130,
+        "unchanged": true
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-delivery.json",
+      "original_git": "b7bf2570b14df0fbfc2c1d6657e990fdda9dff3c",
+      "current": {
+        "git_blob_sha": "b7bf2570b14df0fbfc2c1d6657e990fdda9dff3c",
+        "bytes": 4068,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_topic_metadata_census.py",
+      "original_git": "2be97fc4eae54c558149654401e635a294a664c0",
+      "current": {
+        "git_blob_sha": "2be97fc4eae54c558149654401e635a294a664c0",
+        "bytes": 11970,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_admin.py",
+      "original_git": "d9023203fcfdf22145b21b899e8b20304f7bc474",
+      "current": {
+        "git_blob_sha": "d9023203fcfdf22145b21b899e8b20304f7bc474",
+        "bytes": 21289,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_producer.py",
+      "original_git": "f45a14dddfdf1492803f78215bf86dd4fd9b40ff",
+      "current": {
+        "git_blob_sha": "f45a14dddfdf1492803f78215bf86dd4fd9b40ff",
+        "bytes": 21296,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_after_upload.py",
+      "original_git": "9ae99bd5608dcbe41ac2ee4b5929616269748ef9",
+      "current": {
+        "git_blob_sha": "9ae99bd5608dcbe41ac2ee4b5929616269748ef9",
+        "bytes": 27539,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run165-closed-laurent-sections.yml",
+      "original_git": "ce61f8eed37aa5cb09f7ab3b5faed467cf473501",
+      "current": {
+        "git_blob_sha": "ce61f8eed37aa5cb09f7ab3b5faed467cf473501",
+        "bytes": 18223,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_first_launch.py",
+      "original_git": "f587a638a5b6ab1384d1dd87d7ea7d6183b86a91",
+      "current": {
+        "git_blob_sha": "f587a638a5b6ab1384d1dd87d7ea7d6183b86a91",
+        "bytes": 20352,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run165-first-launch.yml",
+      "original_git": "c22167c668a869e182687100e04a4b4287a77af6",
+      "current": {
+        "git_blob_sha": "c22167c668a869e182687100e04a4b4287a77af6",
+        "bytes": 3623,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-administration.md",
+      "original_git": "9c960cd0a7b4e91f3e747e502d1465715688d313",
+      "current": {
+        "git_blob_sha": "9c960cd0a7b4e91f3e747e502d1465715688d313",
+        "bytes": 6889,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-admin-config.json",
+      "original_git": "fa6398af358c4f568fc3e874be5f4f8341833e42",
+      "current": {
+        "git_blob_sha": "fa6398af358c4f568fc3e874be5f4f8341833e42",
+        "bytes": 3690,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-packet-manifest.json",
+      "original_git": "434aa053cd4b911da8cbc8061aa8fa6ded8c7d5d",
+      "current": {
+        "git_blob_sha": "434aa053cd4b911da8cbc8061aa8fa6ded8c7d5d",
+        "bytes": 9104,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-first-launch-request.json",
+      "original_git": "a67fe56ff9fe18cff0f41582e888233b53b77b49",
+      "current": {
+        "git_blob_sha": "a67fe56ff9fe18cff0f41582e888233b53b77b49",
+        "bytes": 1504,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+      "original_git": "b32213490215562f2865c6738dd3878ee4e08b7b",
+      "current": {
+        "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+        "bytes": 21621,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
+      "original_git": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+      "current": {
+        "git_blob_sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+        "bytes": 46958,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+      "original_git": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+      "current": {
+        "git_blob_sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+        "bytes": 16819,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
+      "original_git": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+      "current": {
+        "git_blob_sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+        "bytes": 19286,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
+      "original_git": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+      "current": {
+        "git_blob_sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+        "bytes": 14343,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+      "original_git": "07af4a327e4631278033244a9179c929d5e64f62",
+      "current": {
+        "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
+        "bytes": 2749,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_lost_runner_first_launch.py",
+      "original_git": "8b87a7468e3d8bfb75203e28bc51616e5f6298c0",
+      "current": {
+        "git_blob_sha": "8b87a7468e3d8bfb75203e28bc51616e5f6298c0",
+        "bytes": 23716,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-lost-runner-first-launch.yml",
+      "original_git": "042d72795dedddbf7a0298b3fa86dd2276c4fe7c",
+      "current": {
+        "git_blob_sha": "042d72795dedddbf7a0298b3fa86dd2276c4fe7c",
+        "bytes": 3897,
+        "unchanged": true
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-first-launch-request.json",
+      "original_git": "cbde3725e4547663298876bcf1b600e3cbfc0f9a",
+      "current": {
+        "git_blob_sha": "cbde3725e4547663298876bcf1b600e3cbfc0f9a",
+        "bytes": 2890,
+        "unchanged": true
+      }
+    }
+  ],
+  "positive_hit_role_review": {
+    "identity": {
+      "path": "topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json",
+      "bytes": 12874,
+      "git_blob_sha": "5171acbb3c2504fcff0098bcd452715501ca7f69",
+      "sha256": "03561bbac48c5c91470e26d85bfa08a05a00e0109eb55822debb0458ad9f5d03",
+      "source_scope": "Prior reviewed immutable consumer version",
+      "target_literal_hits": []
+    },
+    "root_whole_text_read": true,
+    "path": "/repair_of/public_run",
+    "role": "Historical Run142 scan-result interface repair provenance; no selected report numerical input",
+    "source_commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+    "actual_scientific_inputs": "Ten complete source/parameter files only; path arguments two source directories; all old scientific sources/parameters retained",
+    "original_scan": {
+      "bytes": 8080,
+      "git_blob_sha": "871e1b92853eadcd2711fac0138c48cafa784d5a"
+    },
+    "corrected_scan": {
+      "bytes": 7994,
+      "git_blob_sha": "43d3f34791dbdebc254d24f06c1cf7859c179c9a"
+    },
+    "no_target_report_inputs": true
+  },
+  "created_at": "2026-12-01 19:29:42 UTC"
+}
