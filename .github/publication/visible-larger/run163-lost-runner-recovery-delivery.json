@@ -1,0 +1,61 @@
+{
+  "schema": "run163-lost-runner-recovery-detached-complete-delivery-v1",
+  "files": [
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+      "bytes": 21621,
+      "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+      "sha256": "47c4e886c6b4690fc981d0dfac88f558b43a88a7d8c89b1a7ba00c23ecf3e7e0"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
+      "bytes": 46958,
+      "git_blob_sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+      "sha256": "99ecd2ead961cd327e31cf73ffd9d6d710476a345034e2a401e4f4acfd6440f1"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+      "bytes": 16819,
+      "git_blob_sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+      "sha256": "2060a3dee504b76e1acb5fecb2faecbaf7d861810b77cf27f63b172b0c71e134"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
+      "bytes": 19286,
+      "git_blob_sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+      "sha256": "6bd596eb54253bb040921cebc2de0c2e13409fb7ac8fcb3eae56612b75993cd7"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
+      "bytes": 14343,
+      "git_blob_sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+      "sha256": "a456a5debd9c19c64aad4a8ba35e3eacc98fc3e9c974370d523e14cd380ff92c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+      "bytes": 2749,
+      "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
+      "sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635"
+    }
+  ],
+  "status": "complete_prepared_packet_root_refs_and_initial_dispatch_only",
+  "original_scientific_source": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+  "original_admin": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+  "current_A2": null,
+  "original_run": "46643287633",
+  "original_attempt": 1,
+  "original_failed_job": 142627816135,
+  "initial_CLI_inputs": {
+    "admin_source_commit": "ACTUAL_A2_AFTER_ORDINARY_PUBLICATION",
+    "recovery_manifest_sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635",
+    "authorize_recovery": "RECONSTRUCT_ONLY_ORIGINAL_RUN163_SEED00",
+    "parent_run": "",
+    "parent_attempt": "1"
+  },
+  "actual_source_change": {
+    "common_NFF_journal_order_only": true,
+    "helper_rule_monitor": "Original ordinary partial-clone pull/README protocol also runs during potentially long full administrative reads; no science runs during it."
+  },
+  "full_scientific_budgets_unchanged": true,
+  "local_science_import_AST_fixture_or_pretest": false
+}

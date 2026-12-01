@@ -1,0 +1,462 @@
+{
+  "schema": "run163-one-lost-runner-seed00-recovery-spec-v1",
+  "status": "INACTIVE_UNTIL_EXPLICIT_ROOT_WORKFLOW_DISPATCH",
+  "scope": "Administrative recovery of only original seed00; no new scientific input, approximation, probe, budget, freeze rule, or acceptance rule.",
+  "original_source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+  "original_admin_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+  "original_root_run": "46643287633",
+  "original_attempt": "1",
+  "lost_job": {
+    "id": 142627816135,
+    "conclusion": "failure",
+    "completed_at": "2026-12-01T15:33:31Z",
+    "require_actual_check_annotation_substrings": [
+      "hosted runner",
+      "lost communication"
+    ],
+    "complete_actual_annotation_pages_required": true
+  },
+  "lost_progress": {
+    "last_observed_outer_step": 96,
+    "declared_stage_total": 160,
+    "actual_full_seed00_raw_available": false,
+    "recoverable_checkpoint": false,
+    "rule": "This observation is not a checkpoint. Reconstruct the whole original seed00 D1-D3 from the original exact input; never invent or transplant the lost 96 steps."
+  },
+  "original_artifacts": {
+    "control": {
+      "id": 15515051505,
+      "name": "run163-control-46643287633-46643287633-1",
+      "size_in_bytes": 6364,
+      "digest": "sha256:cfc6f29512010ccd37653b943f4b841b2879e0e30426652094925972908f7611",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "coordinator"
+    },
+    "dispatch": {
+      "id": 15515151403,
+      "name": "run163-dispatch-46643287633-46643287633-1",
+      "size_in_bytes": 8673,
+      "digest": "sha256:e160646efe6a2a890c8478657caffcb2c9ecd95ae9317c78a2989ef4a14e55bc",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "coordinator"
+    }
+  },
+  "original_completed_raw": {
+    "seed-01": {
+      "id": 15508185133,
+      "name": "run163-full-46643287633-seed-01-46643287633-1",
+      "size_in_bytes": 4841429,
+      "digest": "sha256:dfed9c348a51b3f657ea443f99d1a10d4d2ba3c5e4d0d154464902ecb57ca126",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-01"
+    },
+    "seed-02": {
+      "id": 15507641276,
+      "name": "run163-full-46643287633-seed-02-46643287633-1",
+      "size_in_bytes": 4834113,
+      "digest": "sha256:b1b0a122158c295ab6e43ff637fd0f229e57d9bf5547bdfff037ed71879e2220",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-02"
+    },
+    "seed-03": {
+      "id": 15500627022,
+      "name": "run163-full-46643287633-seed-03-46643287633-1",
+      "size_in_bytes": 4841246,
+      "digest": "sha256:3aba1e461b3709563e3100830d03767fb3a46637d2405a14a6f093d17b14f780",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-03"
+    },
+    "seed-04": {
+      "id": 15506631388,
+      "name": "run163-full-46643287633-seed-04-46643287633-1",
+      "size_in_bytes": 4841852,
+      "digest": "sha256:573d3ce97297304ce202c91e2bf0142e303524a7c19a0bd256d177712a15050f",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-04"
+    },
+    "seed-05": {
+      "id": 15514900678,
+      "name": "run163-full-46643287633-seed-05-46643287633-1",
+      "size_in_bytes": 4851807,
+      "digest": "sha256:623cd700e0825d1a3bdf6bf175ab3ec416370b37801f6cd9286879682ff23265",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-05"
+    },
+    "seed-06": {
+      "id": 15505276578,
+      "name": "run163-full-46643287633-seed-06-46643287633-1",
+      "size_in_bytes": 4841352,
+      "digest": "sha256:9eed4d1d40e1f9fa8049ccaa20877dc2639ad1ff12d38625b17168b300c480f7",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-06"
+    },
+    "seed-07": {
+      "id": 15507385085,
+      "name": "run163-full-46643287633-seed-07-46643287633-1",
+      "size_in_bytes": 4845651,
+      "digest": "sha256:72de5040d7ff07ca700d1eed5386b94a6ae4068640c7d9da58a4623c97a7426c",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-07"
+    },
+    "seed-08": {
+      "id": 15507340224,
+      "name": "run163-full-46643287633-seed-08-46643287633-1",
+      "size_in_bytes": 4853045,
+      "digest": "sha256:fa333db67094c2b59865196aeed5af33c7b304948e835f7367d6f7d7338c2a90",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-08"
+    },
+    "seed-09": {
+      "id": 15505557024,
+      "name": "run163-full-46643287633-seed-09-46643287633-1",
+      "size_in_bytes": 4895262,
+      "digest": "sha256:e71b9bc4d959cff264bb0c7b7cce78d6e1aa989aad12f5b90407ea457e23920a",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-09"
+    },
+    "seed-10": {
+      "id": 15505371106,
+      "name": "run163-full-46643287633-seed-10-46643287633-1",
+      "size_in_bytes": 4848178,
+      "digest": "sha256:498dc06f211fd770a98d351b754d44e2c993788b4bbc5eec21a2dddb4dd4b415",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-10"
+    },
+    "seed-11": {
+      "id": 15503108920,
+      "name": "run163-full-46643287633-seed-11-46643287633-1",
+      "size_in_bytes": 4843871,
+      "digest": "sha256:96a4bc51ef93100e6014985e4a33d0c6d9f6e649e1b1b0acfc1ebb69231f3641",
+      "workflow_run": "46643287633",
+      "attempt": "1",
+      "root_run": "46643287633",
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "phase": "design",
+      "task": "seed-11"
+    }
+  },
+  "original_scientific_files": [
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_geometry.py",
+      "bytes": 15794,
+      "sha256": "ca9d474c9811e450ba445c68ef11579f38adcadaacff386a0a72166a7480b09a",
+      "git_blob_sha": "4000c94cf90a49e3304635703218354391d4a812"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+      "bytes": 16411,
+      "sha256": "35489d7fe9fb0d3e8f36153d340835bfca2d1af4c8b777d53c8332c3086ca02c",
+      "git_blob_sha": "83256b9aaa29ae09cf9977d702e746d56f4d6519"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_audit.py",
+      "bytes": 26874,
+      "sha256": "04c4773dba99a1738a5ecfd2b79fb9d131bb2314c7a94e0fef5ba1dd31f94dca",
+      "git_blob_sha": "fd060be68a2063e43690756933780c85e58eb91c"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-joint-frozen-metric.md",
+      "bytes": 16780,
+      "sha256": "b6ec423ea61c07a141ef0db7f8f7009293522358684ac4cab1b9dc31b8980d7e",
+      "git_blob_sha": "38bc5a576d913b43fc516e56e152cab3440eeb33"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-parameters.json",
+      "bytes": 13487,
+      "sha256": "36872980c0ae043d5f2a52f13b80812a761fee3671ed3492f95541a72a9dfd68",
+      "git_blob_sha": "68a124a331e0259ae51590d32d55504a96d4dd3f"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json",
+      "bytes": 22024,
+      "git_blob_sha": "ad867426fd1f69b9b3b35f19359f0e5991a883fe",
+      "sha256": "1ddd4f7286019ea69e98682d452e940407d9bd5a2420939fbf1425937b29e5ef"
+    }
+  ],
+  "original_request_complete_sources": [
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_geometry.py",
+      "bytes": 15794,
+      "sha256": "ca9d474c9811e450ba445c68ef11579f38adcadaacff386a0a72166a7480b09a",
+      "git_blob_sha": "4000c94cf90a49e3304635703218354391d4a812"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+      "bytes": 16411,
+      "sha256": "35489d7fe9fb0d3e8f36153d340835bfca2d1af4c8b777d53c8332c3086ca02c",
+      "git_blob_sha": "83256b9aaa29ae09cf9977d702e746d56f4d6519"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_audit.py",
+      "bytes": 26874,
+      "sha256": "04c4773dba99a1738a5ecfd2b79fb9d131bb2314c7a94e0fef5ba1dd31f94dca",
+      "git_blob_sha": "fd060be68a2063e43690756933780c85e58eb91c"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-joint-frozen-metric.md",
+      "bytes": 16780,
+      "sha256": "b6ec423ea61c07a141ef0db7f8f7009293522358684ac4cab1b9dc31b8980d7e",
+      "git_blob_sha": "38bc5a576d913b43fc516e56e152cab3440eeb33"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-parameters.json",
+      "bytes": 13487,
+      "sha256": "36872980c0ae043d5f2a52f13b80812a761fee3671ed3492f95541a72a9dfd68",
+      "git_blob_sha": "68a124a331e0259ae51590d32d55504a96d4dd3f"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    }
+  ],
+  "original_administrative_files": [
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+      "bytes": 21271,
+      "git_blob_sha": "f686ab4c46a328961150a30add5f5551ba2c6f38",
+      "sha256": "cc4c9325e385783b083f45f94fadfe36efbb4b4dc7946528084d1518bf0bb303"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "e351974dcad969feb4713c0d20b28a91e43925a8",
+      "sha256": "2fae3e0fb7cf5af74bdc1dc22d1616e242db93316d6cc3fce99e27ef80b89edd"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_after_upload.py",
+      "bytes": 26628,
+      "git_blob_sha": "6724204ab2bcb64b00b773f207f544c0b99bcf86",
+      "sha256": "1653d6e67f4fef1ed361b751f7865b57113499182c1f10a90fa60eb7f2d2f03d"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_topic_metadata_census.py",
+      "bytes": 11970,
+      "git_blob_sha": "da249ae90dbaac714f44463768065d41a47e8a2e",
+      "sha256": "cea92c598ce9a8586da4ca8977160724eab44fcffb707f81e9eb070e568327db"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-admin-config.json",
+      "bytes": 3472,
+      "git_blob_sha": "7abbc39f2431c24c7c6f2f96d47ad0f5961a03fd",
+      "sha256": "3a705c299be8185e6625f53f99e65c9ed71597d1aff2ff4460df39c1f0475d0c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-administration.md",
+      "bytes": 14247,
+      "git_blob_sha": "d32e88dd57b0fcb477d886b19f17ac472b0995b3",
+      "sha256": "74b4d8488a20acc4633be9cb2885a2e50fcf9cffaf2a80b1fcd407515d66b3b8"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-periodic-torus.yml",
+      "bytes": 18007,
+      "git_blob_sha": "88a339c07e7bfa42b402927e361ab1567316408b",
+      "sha256": "4c5451d4ac3b07d067c1bac00bad4ade97428503bd9fb2c64d9cd8bd21f0a0e7"
+    }
+  ],
+  "current_unchanged_administrative_files": [
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "e351974dcad969feb4713c0d20b28a91e43925a8",
+      "sha256": "2fae3e0fb7cf5af74bdc1dc22d1616e242db93316d6cc3fce99e27ef80b89edd"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_after_upload.py",
+      "bytes": 26628,
+      "git_blob_sha": "6724204ab2bcb64b00b773f207f544c0b99bcf86",
+      "sha256": "1653d6e67f4fef1ed361b751f7865b57113499182c1f10a90fa60eb7f2d2f03d"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_topic_metadata_census.py",
+      "bytes": 11970,
+      "git_blob_sha": "da249ae90dbaac714f44463768065d41a47e8a2e",
+      "sha256": "cea92c598ce9a8586da4ca8977160724eab44fcffb707f81e9eb070e568327db"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-admin-config.json",
+      "bytes": 3472,
+      "git_blob_sha": "7abbc39f2431c24c7c6f2f96d47ad0f5961a03fd",
+      "sha256": "3a705c299be8185e6625f53f99e65c9ed71597d1aff2ff4460df39c1f0475d0c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-administration.md",
+      "bytes": 14247,
+      "git_blob_sha": "d32e88dd57b0fcb477d886b19f17ac472b0995b3",
+      "sha256": "74b4d8488a20acc4633be9cb2885a2e50fcf9cffaf2a80b1fcd407515d66b3b8"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-periodic-torus.yml",
+      "bytes": 18007,
+      "git_blob_sha": "88a339c07e7bfa42b402927e361ab1567316408b",
+      "sha256": "4c5451d4ac3b07d067c1bac00bad4ade97428503bd9fb2c64d9cd8bd21f0a0e7"
+    }
+  ],
+  "current_common_minimal_repair": {
+    "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+    "bytes": 21621,
+    "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+    "sha256": "47c4e886c6b4690fc981d0dfac88f558b43a88a7d8c89b1a7ba00c23ecf3e7e0"
+  },
+  "authority": {
+    "first_dispatch": "Root-only explicit workflow_dispatch at the real reviewed A2 ref, with exact complete recovery-manifest SHA256 and authorization string.",
+    "authorization": "RECONSTRUCT_ONLY_ORIGINAL_RUN163_SEED00",
+    "main_remains_inactive": true,
+    "no_automatic_start_from_push": true,
+    "admin_source_commit_A2": "Assigned only after root ordinary-CLI publication; no prepared or guessed commit is an execution identity."
+  },
+  "workflow_contract": {
+    "single_design_seed": 0,
+    "original_design_steps": [
+      {
+        "name": "D1",
+        "nr": 12,
+        "nm": 12,
+        "nt": 3,
+        "outer_steps": 96,
+        "krylov_steps": 64,
+        "metric_free": true
+      },
+      {
+        "name": "D2",
+        "nr": 24,
+        "nm": 24,
+        "nt": 4,
+        "outer_steps": 128,
+        "krylov_steps": 96,
+        "metric_free": true
+      },
+      {
+        "name": "D3",
+        "nr": 40,
+        "nm": 40,
+        "nt": 5,
+        "outer_steps": 160,
+        "krylov_steps": 128,
+        "metric_free": true
+      }
+    ],
+    "producer_unchanged": true,
+    "all_remaining_original_grids_parameters_and_counts_unchanged": true,
+    "original_environment": {
+      "python": "3.12.14",
+      "dtype": "IEEE-754 float64",
+      "maximum_torch_blas_threads": 4,
+      "pip_arguments": [
+        "numpy==1.26.4",
+        "scipy==1.13.1",
+        "torch==2.5.1+cpu",
+        "matplotlib==3.9.2",
+        "mpmath==1.3.0",
+        "--extra-index-url",
+        "https://download.pytorch.org/whl/cpu"
+      ],
+      "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+    },
+    "fresh_parent_receipts": [],
+    "first_start_requires_no_actual_original_seed00_raw_or_receipt": true,
+    "read_eleven_complete_original_ZIPs_before_first_science": true,
+    "soft_handoff": "Restore the actual complete new seed00 raw and original worker-result; run only its remaining original budget.",
+    "missing_current_state": "An administrative gap without automatic fresh replay and without inferred scientific failure.",
+    "successor_after_actual_complete_seed00": "Original standard Run163 refine workflow at exact same A2, complete twelve original D3 artifacts, unique original freeze, original F1-F3 and all original audits.",
+    "dispatch": "Upload and verify complete control first; exactly one POST; ambiguous acceptance must be reconciled, never POST-retried.",
+    "old_completed_seeds_reexecuted": false
+  },
+  "science_executed_during_preparation": false,
+  "fixture_import_AST_or_reduced_scientific_test": false,
+  "topic_complete": false
+}

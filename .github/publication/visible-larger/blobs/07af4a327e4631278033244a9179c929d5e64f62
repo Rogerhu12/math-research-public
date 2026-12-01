@@ -1,0 +1,49 @@
+{
+  "schema": "run163-lost-runner-recovery-whole-packet-v1",
+  "status": "PREPARED_INACTIVE_NO_DISPATCH",
+  "original_source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+  "original_administrative_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+  "original_root_run": "46643287633",
+  "original_attempt": "1",
+  "only_reconstructed_seed": 0,
+  "recovery_files": [
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+      "bytes": 21621,
+      "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+      "sha256": "47c4e886c6b4690fc981d0dfac88f558b43a88a7d8c89b1a7ba00c23ecf3e7e0"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
+      "bytes": 46958,
+      "git_blob_sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+      "sha256": "99ecd2ead961cd327e31cf73ffd9d6d710476a345034e2a401e4f4acfd6440f1"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+      "bytes": 16819,
+      "git_blob_sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+      "sha256": "2060a3dee504b76e1acb5fecb2faecbaf7d861810b77cf27f63b172b0c71e134"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
+      "bytes": 19286,
+      "git_blob_sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+      "sha256": "6bd596eb54253bb040921cebc2de0c2e13409fb7ac8fcb3eae56612b75993cd7"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
+      "bytes": 14343,
+      "git_blob_sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+      "sha256": "a456a5debd9c19c64aad4a8ba35e3eacc98fc3e9c974370d523e14cd380ff92c"
+    }
+  ],
+  "manifest_self_binding": "This complete file is bound by the actual root CLI recovery_manifest_sha256 input and separately by the full delivery; it does not contain its own hash.",
+  "A2_binding": "The actual root-reviewed A2 is assigned after ordinary publication, then actual workflow SHA, both actual checkout HEADs and the independent original A1 checkout are verified. No guessed execution commit is stored here.",
+  "original_scientific_sources_budgets_environment_or_acceptance_rules_changed": false,
+  "original_eleven_complete_designs_reexecuted": false,
+  "common_change": "Only NFF rebase+immediate README checks precede the fallible refusal-journal write; old A1 source remains independently pinned.",
+  "administrative_full_read_scope": "Exact full file, original run/job/check/annotations and actual complete ZIP identity checks, not scientific preflight or new acceptance criteria.",
+  "science_executed_during_preparation": false,
+  "topic_completion_claimed": false
+}

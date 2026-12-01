@@ -1,0 +1,455 @@
+{
+  "schema": "visible-larger-session-checkpoint221-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "recorded_utc": "2026-12-01T18:36:00Z",
+  "previous_checkpoint": {
+    "role": "Exact ongoing continuation through actual219 and sole165, pending complete proof ordinary220",
+    "path": ".github/publication/visible-larger/session-checkpoint220.json",
+    "name": "session-checkpoint220.json",
+    "bytes": 70680,
+    "sha256": "3f4c0f22fe08b838aeada32c51982951575f10836d5bf3bc6e9fc8561bc337c2",
+    "git_blob_sha": "ec5f813cd95fa59f68e0035aa940c4ffa5f5cae2",
+    "control_commit": "5391ad35fa538c2d4091c94a77ac9f06cd41a964"
+  },
+  "topic_complete": false,
+  "rules": {
+    "root_readme": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "hourly_actual_pull_required": true,
+    "private_queue_actual_commit": "e8b9eb054e26b3614e5a1b080c87b4ad35e74a47",
+    "science_only_public_actions": true,
+    "root_owns_refs": true,
+    "whole_small_texts_only": true,
+    "topic_max_bytes": 200000000,
+    "H_max_exclusive": 10000,
+    "open_max_exclusive": 30000,
+    "all_scientific_budgets_and_true_parents_preserved": true,
+    "completion": "One connected closed strongC2 movie, fixed SPDg, whole-point/all-t relativeGram<=1e-6; material E3 quotient>=.2diamF0, nonzero image quotient, all reach>=.1diamF0; actual same-input refinement to original numerical floor and multiple whole meshes."
+  },
+  "private_queue_actual": "e8b9eb054e26b3614e5a1b080c87b4ad35e74a47",
+  "latest_root_actual_local_pull": {
+    "actual_pull_utc": "2026-12-01T18:17:09.704357+00:00",
+    "head": "1aac51dd9bb0084a977baa240375d8e270588dd8",
+    "repo": "/dev/shm/visible-larger-e4e2a2bf-public220",
+    "before": "e67a9ba35210e3e2501ecc3fa70d672f54ce5f89",
+    "readmes_unchanged": true,
+    "readme_git_blobs": {
+      "root": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topic": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    }
+  },
+  "latest_environment_attempt": {
+    "observed_utc": "2026-12-01T18:31:00Z",
+    "operation": "pwd",
+    "actual_pull": false
+  },
+  "actual220": {
+    "run": 46714389989,
+    "job": 142882344757,
+    "outer_conclusion": "success",
+    "completed_at": "2026-12-01T18:25:47Z",
+    "actual_commits_from_API": [
+      {
+        "sha": "69750810573235c5a22e21cc5c5777fe2c5559a6",
+        "message": "math(visible-larger): R1294 complete proof with exact full-surface scope retained\n\nVisible-Larger-Payload: b0e32dff06e72ce741c11a4af08963dc60025757ebf4590067d4d25f7ea779a9",
+        "date": "2026-12-01T18:25:41Z"
+      },
+      {
+        "sha": "7a458bd8c31c159f3db0e1e5388fc80c50a6f796",
+        "message": "math(visible-larger): R1293 complete proof with exact full-surface scope retained\n\nVisible-Larger-Payload: 9badf79ce84d381524bdec1f11f7c49c76a3d5c0416fdfcd2bf69b957c8da269",
+        "date": "2026-12-01T18:25:37Z"
+      },
+      {
+        "sha": "64ff613e63329f27730d321ecc5f5beafdb94ba3",
+        "message": "math(visible-larger): R1292 complete proof with exact full-surface scope retained\n\nVisible-Larger-Payload: b726357a11578768ea181c4031faac5c1d8febf92ea6313b7aa59b72d69ddda3",
+        "date": "2026-12-01T18:25:32Z"
+      },
+      {
+        "sha": "c9041a08f527a0ef3de2e3adc912b41674e5e665",
+        "message": "docs(visible-larger): preserve complete history and current original continuation before new proofs\n\nVisible-Larger-Payload: e5d6d1b45957cef96563f727959743b5e3f080b322995a81f1c047ab2a923b74",
+        "date": "2026-12-01T18:25:26Z"
+      }
+    ],
+    "all_three_published_full_proof_blobs_exact": true,
+    "whole_log_metadata_not_yet_read": true,
+    "whole_log_body_not_yet_read": true,
+    "no_unobserved_NFF_count_claimed": true
+  },
+  "pending221": {
+    "batch": {
+      "role": "Two separate ordinary CLI items: isolated original Run163 recovery A2 and actual original continuations",
+      "path": ".github/publication/visible-larger/batch.json",
+      "name": "batch.json",
+      "bytes": 11966,
+      "sha256": "76b66bd4c67a74044fc629784149c8bf80f03b13957f250d0f3266ebb5efb064",
+      "git_blob_sha": "22b200b285aa2398bd0c8b8b60b837d45adf1b62"
+    },
+    "items": [
+      {
+        "id": "RECOVERY163A2",
+        "files": [
+          {
+            "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+            "bytes": 21621,
+            "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+            "sha256": "47c4e886c6b4690fc981d0dfac88f558b43a88a7d8c89b1a7ba00c23ecf3e7e0",
+            "expected_sha": "f686ab4c46a328961150a30add5f5551ba2c6f38"
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
+            "bytes": 46958,
+            "git_blob_sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+            "sha256": "99ecd2ead961cd327e31cf73ffd9d6d710476a345034e2a401e4f4acfd6440f1",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+            "bytes": 16819,
+            "git_blob_sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+            "sha256": "2060a3dee504b76e1acb5fecb2faecbaf7d861810b77cf27f63b172b0c71e134",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
+            "bytes": 19286,
+            "git_blob_sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+            "sha256": "6bd596eb54253bb040921cebc2de0c2e13409fb7ac8fcb3eae56612b75993cd7",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
+            "bytes": 14343,
+            "git_blob_sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+            "sha256": "a456a5debd9c19c64aad4a8ba35e3eacc98fc3e9c974370d523e14cd380ff92c",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+            "bytes": 2749,
+            "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
+            "sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "ACTUAL219CONT",
+        "files": [
+          {
+            "role": "Actual219 whole log and sole Run165 launch, complete original159/160/164/165 returns, and documented163 loss",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md",
+            "name": "2026-12-01-actual-publication219-run165-launch-and-original-continuations.md",
+            "bytes": 13176,
+            "sha256": "8320cbe4af0e48a7f15eacba045fdea8cedb32111497770c34f608a731b29614",
+            "git_blob_sha": "bfae4702942462117bc039cdb989d5c0f5617e45",
+            "expected_sha": null
+          }
+        ]
+      }
+    ],
+    "only_planned_topic_accounting": [
+      {
+        "id": "RECOVERY163A2",
+        "planned_topic": 199953587,
+        "delta": 1456,
+        "H": 9211,
+        "open": 12308
+      },
+      {
+        "id": "ACTUAL219CONT",
+        "planned_topic": 199967760,
+        "delta": 14173,
+        "H": 9425,
+        "open": 12502
+      }
+    ],
+    "main_snapshot": "4a2562c1470c4aa8e83335e5c70bdfe92e9b052d",
+    "actual_continuations_note": {
+      "role": "Actual219 whole log and sole Run165 launch, complete original159/160/164/165 returns, and documented163 loss",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md",
+      "name": "2026-12-01-actual-publication219-run165-launch-and-original-continuations.md",
+      "bytes": 13176,
+      "sha256": "8320cbe4af0e48a7f15eacba045fdea8cedb32111497770c34f608a731b29614",
+      "git_blob_sha": "bfae4702942462117bc039cdb989d5c0f5617e45"
+    }
+  },
+  "run163_recovery": {
+    "delivery": {
+      "schema": "run163-lost-runner-recovery-detached-complete-delivery-v1",
+      "files": [
+        {
+          "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+          "bytes": 21621,
+          "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+          "sha256": "47c4e886c6b4690fc981d0dfac88f558b43a88a7d8c89b1a7ba00c23ecf3e7e0"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
+          "bytes": 46958,
+          "git_blob_sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+          "sha256": "99ecd2ead961cd327e31cf73ffd9d6d710476a345034e2a401e4f4acfd6440f1"
+        },
+        {
+          "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+          "bytes": 16819,
+          "git_blob_sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+          "sha256": "2060a3dee504b76e1acb5fecb2faecbaf7d861810b77cf27f63b172b0c71e134"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
+          "bytes": 19286,
+          "git_blob_sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+          "sha256": "6bd596eb54253bb040921cebc2de0c2e13409fb7ac8fcb3eae56612b75993cd7"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
+          "bytes": 14343,
+          "git_blob_sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+          "sha256": "a456a5debd9c19c64aad4a8ba35e3eacc98fc3e9c974370d523e14cd380ff92c"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+          "bytes": 2749,
+          "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
+          "sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635"
+        }
+      ],
+      "status": "complete_prepared_packet_root_refs_and_initial_dispatch_only",
+      "original_scientific_source": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "original_admin": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "current_A2": null,
+      "original_run": "46643287633",
+      "original_attempt": 1,
+      "original_failed_job": 142627816135,
+      "initial_CLI_inputs": {
+        "admin_source_commit": "ACTUAL_A2_AFTER_ORDINARY_PUBLICATION",
+        "recovery_manifest_sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635",
+        "authorize_recovery": "RECONSTRUCT_ONLY_ORIGINAL_RUN163_SEED00",
+        "parent_run": "",
+        "parent_attempt": "1"
+      },
+      "actual_source_change": {
+        "common_NFF_journal_order_only": true,
+        "helper_rule_monitor": "Original ordinary partial-clone pull/README protocol also runs during potentially long full administrative reads; no science runs during it."
+      },
+      "full_scientific_budgets_unchanged": true,
+      "local_science_import_AST_fixture_or_pretest": false
+    },
+    "complete_root_review": {
+      "complete": true,
+      "files": [
+        {
+          "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+          "bytes": 21621,
+          "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+          "sha256": "47c4e886c6b4690fc981d0dfac88f558b43a88a7d8c89b1a7ba00c23ecf3e7e0"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
+          "bytes": 46958,
+          "git_blob_sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+          "sha256": "99ecd2ead961cd327e31cf73ffd9d6d710476a345034e2a401e4f4acfd6440f1"
+        },
+        {
+          "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+          "bytes": 16819,
+          "git_blob_sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+          "sha256": "2060a3dee504b76e1acb5fecb2faecbaf7d861810b77cf27f63b172b0c71e134"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
+          "bytes": 19286,
+          "git_blob_sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+          "sha256": "6bd596eb54253bb040921cebc2de0c2e13409fb7ac8fcb3eae56612b75993cd7"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
+          "bytes": 14343,
+          "git_blob_sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+          "sha256": "a456a5debd9c19c64aad4a8ba35e3eacc98fc3e9c974370d523e14cd380ff92c"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+          "bytes": 2749,
+          "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
+          "sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635"
+        }
+      ],
+      "helper_review": "Full original44269 plus lossless entire final46958 difference",
+      "protocol_whole_read": true,
+      "workflow_whole_read": true,
+      "final_checks_read_permission_diff_whole_read": true,
+      "manifest_and_delivery_whole_final_diffs_read": true,
+      "all_source_budgets_preserved": true,
+      "science_not_executed": true
+    },
+    "actual_A2": null,
+    "first_run": null,
+    "first_dispatch_done": false,
+    "next": "After real independent ordinary A2 commit, create new previously absent visible-larger-run163-recovery-control-a2 ref EXACT A2. Root CLI gh workflow run original recovery workflow once with exact final five inputs. Never use guessed A2, old-rerun job, or re-execute eleven completed raw designs.",
+    "original_source": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+    "original_admin": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+    "original_root": "46643287633",
+    "original_lost_job": 142627816135,
+    "final_manifest_sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635",
+    "original_source_and_budgets_unchanged": true,
+    "all_eleven_original_complete_parents_preserved": true
+  },
+  "current_producers": [
+    {
+      "run": "159",
+      "path": "topics/visible-flex-larger-amplitude/notes/run159-free-caps-46596944893.json",
+      "bytes": 28835,
+      "git_blob_sha": "ae1c84c063fb8390a6d5ca0d0bae914d3e5b9656",
+      "sha256": "269744c710158b48c98488d14130ec309e4cc01bf3c7d15a9bf6a9ccde1340c3",
+      "observed_utc": "2026-12-01T17:52:05.387317+00:00",
+      "root_whole_base_and_all_actual_changes_read": true,
+      "rule_pull": {
+        "actual_checked_commit": "b4217c81277d52fe42bc34903da0973af43f73c1",
+        "actual_main_head": "b4217c81277d52fe42bc34903da0973af43f73c1",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T17:52:04.682246+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46707259254"
+      }
+    },
+    {
+      "run": "160",
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 23019,
+      "git_blob_sha": "dbc417daf162824ca47a02da92bc1d54815e8f9d",
+      "sha256": "ee93fc969a20a766d3f71f05ac138ff646d21b87ea2a434aae8f44fbc7114d49",
+      "observed_utc": "2026-12-01T18:30:21.701049+00:00",
+      "root_whole_base_and_all_actual_changes_read": true,
+      "rule_pull": {
+        "actual_checked_commit": "c692ee7d6e6665a32613a15cc72bc0adf573b6ab",
+        "actual_main_head": "c692ee7d6e6665a32613a15cc72bc0adf573b6ab",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T18:30:21.667693+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46705551959"
+      }
+    },
+    {
+      "run": "164",
+      "path": "topics/visible-flex-larger-amplitude/notes/run164-rank-one-torus-46688370893.json",
+      "bytes": 31863,
+      "git_blob_sha": "e69166faa3a7aa1620810e7eff1558b088ff6e9a",
+      "sha256": "2f7c097b323473bde016f0432bcff801ff747f0e39be37209df0abed7f9ae4e5",
+      "observed_utc": "2026-12-01T18:28:46.065740+00:00",
+      "root_whole_base_and_all_actual_changes_read": true,
+      "rule_pull": {
+        "actual_checked_commit": "d6a04d5c148fecde6c781615e5f50b8b0c7897bf",
+        "actual_main_head": "d6a04d5c148fecde6c781615e5f50b8b0c7897bf",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T18:28:44.652578+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46688370893"
+      }
+    },
+    {
+      "run": "165",
+      "path": "topics/visible-flex-larger-amplitude/notes/run165-closed-laurent-sections-46708577809.json",
+      "bytes": 29256,
+      "git_blob_sha": "f2bdf344c4e42e23dd549a3a913c2751b340d012",
+      "sha256": "b76c4a4af5cfe9f5bb4fa2d0cfd1874593c7a2e65aba85b709a33fb4338cc22e",
+      "observed_utc": "2026-12-01T17:57:53.859425+00:00",
+      "root_whole_base_and_all_actual_changes_read": true,
+      "rule_pull": {
+        "actual_checked_commit": "61eeb0951833f12c5fae464401fc3acc2dd97cc9",
+        "actual_main_head": "61eeb0951833f12c5fae464401fc3acc2dd97cc9",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T17:57:52.529082+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46708577809"
+      }
+    }
+  ],
+  "run160_actual_unit7": {
+    "run": 46705551959,
+    "pid": 3924,
+    "started_utc": "2026-12-01T17:40:07.580490+00:00",
+    "scientific_exit": null,
+    "parent_run": 46694146659,
+    "parent_full_artifact": 15518117561,
+    "parent_whole_bytes": 29709166,
+    "parent_sha256": "220ad519b59192465d51bd57781d61792326bccd009565061f1892836aba76d5",
+    "ledger_bytes": 2461696,
+    "ledger_sha256": "6dd57fabdc39b55c97301e3d1de8acf718d843a96a67d5c9a5f7303e7daa6b0e",
+    "algorithm_complete": false
+  },
+  "mathematics": {
+    "published": "R1292/R1293/R1294 exact three ordinary commits in actual220; their whole scope remains limited",
+    "R1295_owner": "capacity_finish",
+    "R1295_scope": "SameG negative shoulder across flat window to actual fixed band[-pi/4,1] containing original inner marks; small uniform lambda only; draft ongoing",
+    "R1296_owner": "math_resume",
+    "R1296_scope": "Full-width positive-shoulder degenerate Robin/Wentzell/Darboux with real flat rim and actual q holonomy; draft not yet complete or macro",
+    "exact_cap_closure": "After completed recovery packet, wide donor/collar finite macro closure under true reach; avoid redoing thin-nested exclusion or small IFT"
+  },
+  "next": [
+    "Read actual220 whole eligible log once native metadata access recovers.",
+    "Confirm actual221 A2 exact final six source blobs and independent actual commit before sole initial recovery dispatch.",
+    "Root native actual pull deadline19:17:09 UTC; public publication pulls separately recorded. Retry unavailable native with backoff and parallel math, never claim failed pull.",
+    "Continue new complete R1295/R1296 into whole surface and macro closure; topic completion is still false."
+  ]
+}

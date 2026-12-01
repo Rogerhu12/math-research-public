@@ -1,0 +1,321 @@
+# JSON syntax is a valid complete YAML workflow.
+{
+  "name": "Run163 only original seed00 lost-runner recovery",
+  "run-name": "${{ format('Run163 seed00 reconstruction or continuation; parent {0}', inputs.parent_run || 'documented original loss') }}",
+  "on": {
+    "workflow_dispatch": {
+      "inputs": {
+        "admin_source_commit": {
+          "description": "Actual root-reviewed immutable A2 containing this recovery executor",
+          "required": true,
+          "type": "string"
+        },
+        "recovery_manifest_sha256": {
+          "description": "Root-reviewed complete recovery manifest SHA256",
+          "required": true,
+          "type": "string"
+        },
+        "authorize_recovery": {
+          "description": "Explicit root authorization for this one documented original seed00 reconstruction",
+          "required": true,
+          "type": "string"
+        },
+        "parent_run": {
+          "description": "Blank only for first reconstruction; otherwise the actual preceding recovery control run",
+          "required": false,
+          "default": "",
+          "type": "string"
+        },
+        "parent_attempt": {
+          "description": "Actual preceding recovery attempt; reruns are not implicit new work",
+          "required": false,
+          "default": "1",
+          "type": "string"
+        }
+      }
+    }
+  },
+  "permissions": {
+    "contents": "write",
+    "actions": "write",
+    "checks": "read"
+  },
+  "concurrency": {
+    "group": "run163-original-chain-46643287633",
+    "cancel-in-progress": false
+  },
+  "env": {
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "RUN163_SOURCE_COMMIT": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+    "RUN163_ADMIN_SOURCE_COMMIT": "${{ inputs.admin_source_commit }}",
+    "RUN163_ROOT_RUN": "46643287633",
+    "RUN163_PHASE": "design",
+    "RUN163_SEED": "0",
+    "RUN163_ADMIN_DISPATCH_REF": "${{ github.ref_name }}",
+    "RUN163_ADMIN_WORKFLOW_NAME": "visible-larger-run163-lost-runner-recovery.yml",
+    "RUN163_RECOVERY_MANIFEST_SHA256": "${{ inputs.recovery_manifest_sha256 }}",
+    "RUN163_RECOVERY_AUTHORIZATION": "${{ inputs.authorize_recovery }}",
+    "RUN163_PARENT_RUN": "${{ inputs.parent_run }}",
+    "RUN163_PARENT_ATTEMPT": "${{ inputs.parent_attempt }}",
+    "RUN163_PARENT_PHASE": "${{ inputs.parent_run != '' && 'design' || '' }}"
+  },
+  "jobs": {
+    "worker": {
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 360,
+      "env": {
+        "GITHUB_TOKEN": "${{ github.token }}",
+        "RUN163_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+        "RUN163_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run163/run163-admin-config.json",
+        "RUN163_ORIGINAL_ADMIN_DIR": "${{ github.workspace }}/original-administrative",
+        "RUN163_PARENT_RECEIPTS_DIR": "${{ github.workspace }}/incoming-receipts",
+        "RUN163_DESIGN_PARENTS_DIR": "${{ github.workspace }}/incoming-designs",
+        "RUN163_OUTPUT": "${{ github.workspace }}/scientific/run163-output"
+      },
+      "steps": [
+        {
+          "name": "Check out the immutable complete scientific input",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+            "path": "scientific",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json\n/topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py"
+          }
+        },
+        {
+          "name": "Check out the separately identified administrative executor",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ inputs.admin_source_commit }}",
+            "path": "administrative",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run163/\n/.github/workflows/visible-larger-run163-periodic-torus.yml\n/.github/workflows/visible-larger-run163-lost-runner-recovery.yml"
+          }
+        },
+        {
+          "name": "Read the independently pinned complete original A1 administrative files",
+          "id": "original_admin",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+            "path": "original-administrative",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run163/\n/.github/workflows/visible-larger-run163-periodic-torus.yml"
+          }
+        },
+        {
+          "name": "Select the exact original Python runtime",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Verify the documented loss and all eleven complete originals; prepare only seed00",
+          "id": "prepare",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run163/run163_lost_runner_recovery.py prepare --work run163-recovery-prepare",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && steps.original_admin.outcome == 'success' && steps.python.outcome == 'success' }}"
+        },
+        {
+          "name": "Execute the unchanged producer for all original remaining seed00 D1-D3",
+          "id": "science",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run163/run163_producer.py --request topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json --config ../administrative/.github/administrative/visible-larger-run163/run163-admin-config.json --setup-conclusion \"$PYTHON_SETUP\"",
+          "if": "${{ steps.prepare.outcome == 'success' && steps.python.outcome == 'success' }}",
+          "timeout-minutes": 330,
+          "env": {
+            "RUN163_PARENT_RUN": "${{ steps.prepare.outputs.parent_run }}",
+            "RUN163_PARENT_ATTEMPT": "${{ steps.prepare.outputs.parent_attempt || '1' }}",
+            "RUN163_PARENT_PHASE": "${{ steps.prepare.outputs.parent_phase }}",
+            "PYTHON_SETUP": "${{ steps.python.outcome }}"
+          }
+        },
+        {
+          "name": "Preserve the entire actual seed00 raw before interpreting its result",
+          "id": "raw",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run163-full-{0}-seed-00-{1}-{2}', env.RUN163_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run163-output/",
+            "if-no-files-found": "warn",
+            "retention-days": 90,
+            "compression-level": 6
+          }
+        },
+        {
+          "name": "Read the actual uploaded whole raw and write its original scientific receipt",
+          "id": "record",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run163/run163_lost_runner_recovery.py record --work run163-recovery-record",
+          "if": "${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' && steps.python.outcome == 'success' }}",
+          "env": {
+            "RUN163_PARENT_RUN": "${{ steps.prepare.outputs.parent_run }}",
+            "RUN163_PARENT_ATTEMPT": "${{ steps.prepare.outputs.parent_attempt || '1' }}",
+            "RUN163_PARENT_PHASE": "${{ steps.prepare.outputs.parent_phase }}",
+            "RUN163_ARTIFACT_ID": "${{ steps.raw.outputs.artifact-id }}",
+            "RUN163_ARTIFACT_DIGEST": "${{ steps.raw.outputs.artifact-digest }}",
+            "RUN163_ARTIFACT_URL": "${{ steps.raw.outputs.artifact-url }}"
+          }
+        },
+        {
+          "name": "Preserve the actual small receipt separately",
+          "if": "${{ always() && steps.raw.outputs.artifact-id != '' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run163-receipt-{0}-seed-00-{1}-{2}', env.RUN163_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run163-output/administrative/control-receipt.json",
+            "if-no-files-found": "warn",
+            "retention-days": 90,
+            "compression-level": 6
+          }
+        },
+        {
+          "name": "Preserve all actual preparation and after-upload administrative evidence",
+          "if": "${{ always() }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run163-lost-runner-worker-{0}-{1}-{2}', env.RUN163_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run163-recovery-prepare/\nscientific/run163-recovery-record/\nscientific/run163-output/administrative/\nscientific/run163-output/lost-runner-recovery/",
+            "if-no-files-found": "warn",
+            "retention-days": 90,
+            "compression-level": 6
+          }
+        }
+      ]
+    },
+    "coordinate": {
+      "needs": "worker",
+      "if": "${{ always() }}",
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 60,
+      "env": {
+        "GITHUB_TOKEN": "${{ github.token }}",
+        "RUN163_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+        "RUN163_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run163/run163-admin-config.json",
+        "RUN163_ORIGINAL_ADMIN_DIR": "${{ github.workspace }}/original-administrative",
+        "RUN163_PARENT_RECEIPTS_DIR": "${{ github.workspace }}/incoming-receipts",
+        "RUN163_DESIGN_PARENTS_DIR": "${{ github.workspace }}/incoming-designs",
+        "RUN163_OUTPUT": "${{ github.workspace }}/scientific/run163-recovery-control"
+      },
+      "steps": [
+        {
+          "name": "Check out the immutable complete scientific input",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+            "path": "scientific",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json\n/topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py"
+          }
+        },
+        {
+          "name": "Check out the separately identified administrative executor",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ inputs.admin_source_commit }}",
+            "path": "administrative",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run163/\n/.github/workflows/visible-larger-run163-periodic-torus.yml\n/.github/workflows/visible-larger-run163-lost-runner-recovery.yml"
+          }
+        },
+        {
+          "name": "Read the independently pinned complete original A1 administrative files",
+          "id": "original_admin",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+            "path": "original-administrative",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run163/\n/.github/workflows/visible-larger-run163-periodic-torus.yml"
+          }
+        },
+        {
+          "name": "Select the exact original Python runtime",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Merge only the current real seed00 result with the unchanged eleven originals",
+          "id": "coordinate",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run163/run163_lost_runner_recovery.py coordinate --work run163-recovery-control",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && steps.original_admin.outcome == 'success' && steps.python.outcome == 'success' }}"
+        },
+        {
+          "name": "Upload the entire actual twelve-parent control before any successor mutation",
+          "id": "new_control",
+          "if": "${{ always() && steps.coordinate.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run163-control-{0}-{1}-{2}', env.RUN163_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run163-recovery-control/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6
+          }
+        },
+        {
+          "name": "Issue at most one seed00 continuation or the unchanged original refine",
+          "id": "dispatch",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run163/run163_lost_runner_recovery.py dispatch --work run163-recovery-control",
+          "if": "${{ steps.new_control.outcome == 'success' && steps.new_control.outputs.artifact-id != '' }}",
+          "env": {
+            "RUN163_CONTROL_ARTIFACT_ID": "${{ steps.new_control.outputs.artifact-id }}",
+            "RUN163_CONTROL_ARTIFACT_DIGEST": "${{ steps.new_control.outputs.artifact-digest }}"
+          }
+        },
+        {
+          "name": "Preserve the actual dispatch response or ambiguous failure without POST retry",
+          "if": "${{ always() }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run163-dispatch-{0}-{1}-{2}', env.RUN163_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run163-recovery-control/",
+            "if-no-files-found": "warn",
+            "retention-days": 90,
+            "compression-level": 6
+          }
+        }
+      ]
+    }
+  }
+}
