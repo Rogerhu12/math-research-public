@@ -13,6 +13,20 @@ const matrixPositive=g=>positive(g[0])&&positive(g[2])&&
   positive(I.sub(I.mul(g[0],g[2]),I.sq(g[1])));
 const cube=x=>I.mul(I.sq(x),x);
 
+// A second sufficient test uses only polynomial invariants. For G=det(g),
+// T=G*g^{ij}Q_ij and B=det(Q), the shape operator has
+// trace T/G^(3/2) and determinant B/G^2. Trace and both determinant
+// signs are retained; the determinant product alone is insufficient.
+function curvaturePolynomial(metric,Q,areaSquared,radius){
+  const [E,F,H]=metric,[L,M,N]=Q,G=areaSquared,r2=I.sq(radius);
+  const traceNumerator=I.sub(I.add(I.mul(H,L),I.mul(E,N)),I.mul(T,I.mul(F,M)));
+  const secondDet=I.sub(I.mul(L,N),I.sq(M));
+  const sum=I.add(I.sq(G),I.mul(r2,secondDet));
+  const traceSquare=I.mul(r2,I.sq(traceNumerator));
+  return positive(I.sub(I.mul(I.rat(4),cube(G)),traceSquare))&&
+    positive(sum)&&positive(I.sub(I.sq(sum),I.mul(traceSquare,G)));
+}
+
 function assess(jets,options={}){
   if(jets.length!==6||jets.some(v=>v.length!==3))
     throw Error('the one position and its five actual derivatives are required');
@@ -38,7 +52,9 @@ function assess(jets,options={}){
   const normal=areaVector.map(x=>I.div(x,area));
   const W=I.plus(p,I.scale([p[0],p[1],Z],I.neg(I.div(major,rho))));
   const support=I.dot(W,normal),radialMargin=I.sub(rho,radius);
-  out.curvature_pass=cones.every(matrixPositive);
+  out.curvature_sylvester_pass=cones.every(matrixPositive);
+  out.curvature_polynomial_pass=curvaturePolynomial(metric,secondNumerator,areaSquared,radius);
+  out.curvature_pass=out.curvature_sylvester_pass||out.curvature_polynomial_pass;
   out.support_pass=positive(I.sub(support,radius));
   out.radial_pass=positive(radialMargin);
   out.area=area;out.rho=rho;out.support=support;
@@ -70,7 +86,7 @@ function degreeHomotopyMargin(parentAxisDistance,parentCoreDistance,displacement
     requires_parent_degree_one:true};
 }
 
-module.exports={assess,cross,matrixPositive,degreeHomotopyMargin};
+module.exports={assess,cross,matrixPositive,curvaturePolynomial,degreeHomotopyMargin};
 if(require.main===module){
   const fs=require('fs'),crypto=require('crypto');
   const input=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
