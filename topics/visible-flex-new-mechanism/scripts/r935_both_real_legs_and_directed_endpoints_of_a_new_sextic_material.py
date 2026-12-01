@@ -18,9 +18,14 @@ def charts(model,axis,modes,fields,grid):
         u=np.eye(3)[np.argmin(abs(n),axis=1)];u-=n*np.sum(n*u,axis=1)[:,None];u/=np.linalg.norm(u,axis=1)[:,None]
         x,y,z=np.stack((n,u,np.cross(n,u),-n,np.zeros_like(n),-n),axis=1).transpose(2,0,1)
         one=z*0;one[:,0]=1;v=jd(z,z);S=one-v
-        b=model['b'];a=model['a'];U=b*one+(1-b)*v+a*jd(v,S);R0=np.sqrt(U[:,0])
+        b=model['b'];a=model['a'];U=b*one+(1-b)*v+a*jd(v,S)
+        bias=model.get('secondary_bias',0.)
+        if bias:U+=bias*jd(jd(v,S),2*v-one)
+        R0=np.sqrt(U[:,0])
         Rj=unary(U,R0,.5/R0,-.25/R0**3);inv=unary(U,1/R0,-.5/R0**3,.75/R0**5)
-        Rp=jd(jd(z,(1-b+a)*one-2*a*v),inv)
+        Uv=(1-b+a)*one-2*a*v
+        if bias:Uv+=bias*(-one+6*v-6*jd(v,v))
+        Rp=jd(jd(z,Uv),inv)
         A0=Legendre(model['A']);at=lambda f:unary(z,f(z[:,0]),f.deriv()(z[:,0]),f.deriv(2)(z[:,0]))
         A=at(A0);Ap=at(A0.deriv());cc=(12*jd(jd(z,Rj),A)-jd(S,jd(Rj,Ap)+8*jd(Rp,A)))/9
         zeta=x+1j*y;z2=jd(zeta,zeta);z3=jd(z2,zeta);z4=jd(z2,z2)
@@ -36,7 +41,7 @@ def charts(model,axis,modes,fields,grid):
 class Body(AbstractBody):
     def __init__(self,model,axis,modes,fields,power):
         self.ax=list(map(F,axis));x,y,z=self.ax
-        self.b=F(model['b']);self.a=F(model['a']);self.rad={}
+        self.b=F(model['b']);self.a=F(model['a']);self.bias=F(model.get('secondary_bias',0.));self.rad={}
         T=basis(max(max(i for i,k,t in modes)+1,len(model['A'])),'L')
         self.A=combine(map(F,model['A']),T);self.Ap=[i*self.A[i] for i in range(1,len(self.A))] or [0]
         q=[sum(F(t[j]) for t in power) for j in range(len(power[0]))];self.h=q[0]
@@ -59,11 +64,12 @@ class Body(AbstractBody):
         term(2,0,0,[0,z]);self.maxk=max(k for d,k,t in self.rad)
 
     def radial(self,l,r):
-        z=I(l,r);S=1-z.sq();v=z.sq();U=prange([self.b,0,1-self.b+self.a,0,-self.a],l,r)
+        z=I(l,r);S=1-z.sq();v=z.sq();d=self.bias
+        U=prange([self.b,0,1-self.b+self.a-d,0,-self.a+3*d,0,-2*d] if d else [self.b,0,1-self.b+self.a,0,-self.a],l,r)
         R=U.sqrt();ir=I(1/R.b,1/R.a);s=S.sqrt();sp=[I(1)]
         for k in range(self.maxk):sp.append(sp[-1]*s)
         A=prange(self.A,l,r);ap=prange(self.Ap,l,r)
-        Rp=z*(1-self.b+self.a-2*self.a*v)*ir
+        Rp=z*(1-self.b+self.a-2*self.a*v+d*(-1+6*v-6*v.sq()))*ir
         C=(12*z*R*A-S*(R*ap+8*Rp*A))*Q(1,9)
         vals={key:prange(f,l,r) for key,f in self.rad.items()}
         for key,t in (((0,1,0),self.ax[0]),((1,1,1),self.ax[1])):
@@ -74,10 +80,12 @@ class Body(AbstractBody):
 
 def middle(model,axis,tau,limit):
     b=F(model['b']);a=F(model['a']);x,y,z=map(F,axis)
-    u=[b,b+(1-b+a)/3,b+2*(1-b)/3+a/3,Q(1)]
-    if min(u)<Q(1,16) or max(u)>1:raise ValueError('new meridian needs wider positive Bernstein bounds')
+    d=F(model.get('secondary_bias',0.))
+    u=[b,b+(1-b+a-d)/3,b+2*(1-b)/3+(a+d)/3,Q(1)]
+    if min(u)<=0 or (not d and (min(u)<Q(1,16) or max(u)>1)):
+        raise ValueError('positive Bernstein profile required by the meridian cover')
     cert=certified_geometry(u,tau,limit)
-    p=[b,1-2*b+a,b-1-2*a,a];h=max(x,y);D2=add(mul(p,h*h),[0,z*z])
+    p=[b,1-2*b+a-d,b-1-2*a+4*d,a-5*d,2*d] if d else [b,1-2*b+a,b-1-2*a,a];h=max(x,y);D2=add(mul(p,h*h),[0,z*z])
     D=2*ceiling_sqrt(max(prange(D2,Q(i,64),Q(i+1,64)).b for i in range(64)))
     rad=tau*min(x,y,z)**2/max(x,y,z) if cert['whole_initial_reach'] else Q(0)
     # For the binary finite field the actual pulled-back first derivative reduces by parts
@@ -111,7 +119,7 @@ def certified_geometry(c,tau,budget):
             v=X[2];s=1-v
             u=c
             A=(s*s*s)*Q(u[0])+3*(s*s*v)*Q(u[1])+3*(s*v*v)*Q(u[2])+(v*v*v)
-            return BallI(max(Q(0),s.a*max(Q(1,16),A.a)),s.b*min(Q(1),A.b))
+            return BallI(max(Q(0),s.a*max(min(Q(1,16),min(c)),A.a)),s.b*min(max(Q(1),max(c)),A.b))
         Pz,Pw=P(Z),P(W)
         g=(4*Pz+pp.sq()).sqrt().a
         if g<=h:return False

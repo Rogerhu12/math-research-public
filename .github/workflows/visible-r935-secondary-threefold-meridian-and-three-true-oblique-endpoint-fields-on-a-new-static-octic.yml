@@ -1,0 +1,79 @@
+name: R935 a secondary meridian mode and three actual oblique endpoint fields
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-secondary-threefold-meridian-and-three-true-oblique-endpoint-fields-on-a-new-static-octic.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-secondary-threefold-meridian-and-three-true-oblique-endpoint-fields-on-a-new-static-octic.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 115
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-secondary-threefold-meridian-and-three-true-oblique-endpoint-fields-on-a-new-static-octic.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install locked scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Read the original analytic budget before selecting the new physical profile
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o strict.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15483931235/zip"
+          echo "78c94365d48c14eb723f3e3e73f3aa011e05b86af188d2a748e7f41e82790d13  strict.zip" | sha256sum --check
+          unzip -p strict.zip summary.json | jq -c '{true_ground_interval,mean,positive_root,exclusive_science_ns,attempts:[.attempts[]|{name,normalized_ground_error,inverse_rows:[.inverse_attempts[]|{k,stage,upper:.attempts[-1].augmented_inverse_upper}]}]}'
+      - name: Read the four completed centered-ring trial ledgers
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for pair in '15484903832 4a13267b8d435e17e99f8c7f60a584693e96181d6faaa562f1901b9d40e83ac5' '15486107413 ffb1f762d5c268f8f51f3fbcdd4b3528d9da1013b466026bb64878e5c5f17fd3'; do
+            read -r artifact sum <<< "$pair"
+            curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o rings.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
+            echo "$sum  rings.zip" | sha256sum --check
+            unzip -p rings.zip summary.json | jq -c '{mode,exclusive_science_ns,rows:[.branches[]|{accepted,total:(.trials|length),errors:([.trials[]|select(.error)|.error]|group_by(.)|map({reason:.[0],n:length})),initial:[.initial[].metrics],best:([.trials[]|select(.merit)]|sort_by(.merit)|.[0:2]|map({name,controls,budget,merit,metrics})),full:[.trials[]|select(.all_angle)|{budget,metrics,angular:[.all_angle[]|map(.fourier_l1_upper_in_floating_arithmetic)|max]}]}]}'
+          done
+      - name: Restore the actual parent polynomial fields for this job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cfg="$PROJECT/computations/run-r935-secondary-threefold-meridian-and-three-true-oblique-endpoint-fields-on-a-new-static-octic.json"
+          artifact=$(jq -r '.source.artifact' "$cfg")
+          sum=$(jq -r '.source.sha256' "$cfg")
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o parent.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
+          echo "$sum  parent.zip" | sha256sum --check
+          unzip -p parent.zip summary.json > parent.json
+          test -s parent.json
+      - name: Select a new static octic and continue two actual physical paths
+        run: |
+          python "$PROJECT/scripts/r935_choose_a_new_octic_by_a_secondary_mode_and_continue_the_entire_closed_physical_body.py" --config "$PROJECT/computations/run-r935-secondary-threefold-meridian-and-three-true-oblique-endpoint-fields-on-a-new-static-octic.json" --inputs parent.json --output "secondary-material"
+          sha256sum "secondary-material/summary.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Persist the exact source arrays, charges and independent outcome
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: secondary-material-${{ github.run_id }}-${{ github.run_attempt }}
+          path: secondary-material/
+          retention-days: 7
+          if-no-files-found: warn

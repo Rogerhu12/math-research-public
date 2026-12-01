@@ -72,6 +72,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 真20后法压32](computations/request-r938-terminal-normal-compression-and-the-independent-moving-strain-after-twenty-spatial-updates-20261201.json)：直接接46633042358的c6ac94…实体与最终2001460303281ns；每步按两个整网的真实末端曲率、末端法球或中段Gram峰更新冻结dyadic框，单一有界空间位置同步给六迹和分段8节点两加权短弦矩。全局三峰不得上升，允许局部峰下降而同高的另一峰未动；真实完整位移预算保留两端距，F0/g/τ=.060不改。
 
+- [H84 新八次材与次级模](results/R935-a-secondary-meridian-mode-and-three-oblique-endpoint-fields-on-a-new-static-profile.md)：d≠0的ρ²八次型面跟踪k=3基模，同时在k=5/7/9/11/13保持各径模索引和带号本征值；新固定g两实际时间腿接H79三个完整端位移的27个XYZ列及新次级正则极场。新实体逐一付全D、两O3材幅、两主曲率/有序balls。H80原22证预算随该必要作业只读，未充重验门槛。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -29,6 +29,11 @@ def ground(a,cfg):
 def meridian(model,z):
     b=model['b'];a=model['a'];v=z*z;S=1-v;s=np.sqrt(S)
     U=b+(1-b)*v+a*v*S;Up=2*z*((1-b)+a*(1-2*v));Upp=2*(1-b+a)-12*a*v
+    if 'secondary_bias' in model:
+        d=model['secondary_bias']
+        U=U+d*v*S*(2*v-1)
+        Up=Up+2*d*z*(-1+6*v-6*v*v)
+        Upp=Upp+d*(-2+36*v-60*v*v)
     R=np.sqrt(U);Rp=Up/(2*R);Rpp=Upp/(2*R)-Up**2/(4*R**3)
     rho=s*R;rp=(-z*R+S*Rp)/s;pot=-1/S**2-2*z*Rp/(S*R)+Rpp/R
     f=Legendre(model['A']);A=f(z);Ap=f.deriv()(z);App=f.deriv(2)(z);B=-4*z*A+S*Ap

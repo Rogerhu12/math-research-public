@@ -454,3 +454,5 @@
 - R938 [有限法向压缩及精确短弦公式](results/R938-a-finite-normal-compression-of-the-attained-contact-on-the-translating-sphere.md)：冻结空间方向的真位置变换，含反向法球和完整幅度预算。
 
 - R938 [真末端法压与中段应变32访问](computations/request-r938-terminal-normal-compression-and-the-independent-moving-strain-after-twenty-spatial-updates-20261201.json)：完整新20作为父，分段精确多项式公式用于实际空间和短弦。
+
+- R935 [新八次材、次级模及27真实端场列](results/R935-a-secondary-meridian-mode-and-three-oblique-endpoint-fields-on-a-new-static-profile.md)：旧三个完整空间端场作为新固定g上的位置输入，带号相容和全几何分开。
