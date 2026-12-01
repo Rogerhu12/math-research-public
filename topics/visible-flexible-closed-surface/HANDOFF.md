@@ -52,8 +52,8 @@ R434/R435同53d真正整证到50.963955ppm，各自管/材料/三网包已交；
 
 ## 6. 实际pull与固定纪律
 
-最新规则核对：2026-12-01 04:02 UTC，公开完整直接解runner实际公pull/rebase c5cd9d30f3c4da28d17fca4830a6c05503f7b39d；私成功pull 5483865d9531c0526d5131fbd3ffbab1564d7ad3。三README无差异，本题QUEUE仍本会话进行中；run46567697350。
+最新规则核对：2026-12-01 04:15 UTC，公开完整直接解runner实际公pull/rebase 9a8fce897b849be8f6b7a84324a67a8342eae1de；私成功pull 4cc2df838a4d9f4d89790ecfbf06bea383a5d422。三README无差异，本题QUEUE仍本会话进行中；run46574350052。
 
-原本地02:12两pull完整收据沿前H。已读blob：公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18，题0fcd0958b4c11d310601a8add083087d6c038b90，私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。至少每小时真双pull，下一≤04:52 UTC；每次立即只读差异照新规、读过HEAD入H。非FF普通pull --rebase循环推成，绝不force。
+原本地02:12两pull完整收据沿前H。已读blob：公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18，题0fcd0958b4c11d310601a8add083087d6c038b90，私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。至少每小时真双pull，下一≤05:05 UTC；每次立即只读差异照新规、读过HEAD入H。非FF普通pull --rebase循环推成，绝不force。
 
 root主index，agents独有index；PAT仅临时CLI，新agent按根§16。H<10KB/md<100KB/topic<200MB；实际untruncated Git树11058文件188476517B，不把du分配量当字节超限。§15禁生成数组/整证/mesh入Git、Release、Actions artifacts/cache。公开ubuntu-latest≤6h/总并行≤20。/home和/tmp会丢，实体/证/断点保持久workspace或已交；只清自己的可重生缓存，不删Git对象。容量、时限、输入失败、子问题完成均不是收尾理由。
