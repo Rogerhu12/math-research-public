@@ -1,0 +1,27 @@
+{
+  "schema": "run163-root-only-original-first-launch-request-v1",
+  "status": "INACTIVE_MAIN_SOURCE",
+  "authorize": "DO_NOT_START",
+  "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+  "admin_source_commit": "",
+  "admin_control_ref": "visible-larger-run163-control",
+  "packet_manifest": {
+    "path": ".github/administrative/visible-larger-run163/run163-packet-manifest.json",
+    "bytes": 11447,
+    "git_blob_sha": "54e8c74c0e8e600ccbcf3f8a12dce6159904017d",
+    "sha256": "e2ce5a21d31fe4995c1ad48bd615053a18c39d809bb19e5551653450c0f08915"
+  },
+  "launcher_source_sha256": "4908b0e82aaa5e8249e55f460a34cce66b6ad5f6dede046916078cca78d7559e",
+  "scope": "Activate only the separately committed launch-ref copy after actual publication of every complete manifest file. Main remains INACTIVE. Root fills actual administrative A and authorize START_THE_COMPLETE_ORIGINAL_RUN163.",
+  "inputs_when_active": {
+    "root_run": "",
+    "phase": "design",
+    "parent_run": "",
+    "parent_attempt": "1",
+    "parent_phase": ""
+  },
+  "original_budget": "12 complete seeds; D1/D2/D3 96/128/160; one whole-parent freeze; F1/F2/F3 160/192/224; all declared audit points and five complete meshes. No local science or shortened gate.",
+  "existing_run_policy": "Never rerun an ambiguous first-launch POST. Read actual intent/dispatch receipts and existing workflow runs; continue complete actual original parents.",
+  "science_started": false,
+  "actual_scientific_run": null
+}
