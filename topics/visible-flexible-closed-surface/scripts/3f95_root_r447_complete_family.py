@@ -80,6 +80,18 @@ class Family(F.Family):
             registered_factory=digest(__file__),native_physical=native_physical,
             numerical_reference=reference(self))
         self.physical=F.S.identity(self.identity)
+        # Keep all existing complete-grid sites, then add actual patch cores,
+        # transition circles and interior transition sites. No material point
+        # or coefficient is frozen by this quadrature enrichment.
+        offsets=np.array([0.,.0015,.003,.0031,.0045,.0065,.0085,.0099])
+        signed=np.unique(np.r_[offsets,-offsets])
+        radii=1.01+signed
+        self.material_radial_nodes={
+            1:(self.m.rf-radii)/self.m.flat,
+            4:(radii-1.)/self.m.flat}
+        self.material_angular_nodes=np.concatenate([
+            angle+np.arcsin(signed/1.01)
+            for angle in 2*np.pi*np.arange(3)/3])
 
 
 def load_family(parent,metric_reference):
@@ -110,7 +122,7 @@ def main():
             reference_archive=digest(options.fixture_reference),
             physical=family.physical,identity=family.identity,
             all_six_original_charts=True,static_mark_neighborhoods_free_in_full_solver=True,
-            inherits_registered_exterior_theorem=family.identity['registered_exterior'],
+            coefficient_digest_matches_registered_exterior=family.identity['registered_exterior'],
             whole_complete_nonlinear_convergence=False)),flush=True)
 
 
