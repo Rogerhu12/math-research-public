@@ -52,10 +52,10 @@ R262新1a6/三网各4471284B/47MB证已交，Gram<1ppm但reach/D>.031099仅旧�
 
 ## 5. 实际pull和纪律
 
-最新规则核对：2026-12-01 07:38 UTC，公开完整直接解runner实际公pull/rebase 884be2a1fc73e06b219e9f2216dd64e0913fc6bf；私成功pull d44efb68307530bc0c4c45ec05692f19ead43770。三README无差异，本题QUEUE仍本会话进行中；run46594979824。
+最新规则核对：2026-12-01 07:39 UTC，公开完整直接解runner实际公pull/rebase fbaede33721901dfc9460a3c1a7832526665f7f4；私成功pull b1b16e4c0d8267fdcd3cd1afb5aa22b17134665a。三README无差异，本题QUEUE仍本会话进行中；run46599202076。
 
 04:52已读新增公§17/私§16，全文及两HEAD在前快照：环境/API失败退避继续，未完成不停；题未变，守门3fff6fcd。
 
 06:48独立真pull公9deb6c5e9d99707cd934fcae273a810fdfd558da/私d7ff2e94572136ead3d15613e48919b6ead286e5，三规/自己QUEUE未变。旧HEAD见前快照。
 
-已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤08:28 UTC；每pull只读规则差异立即照办、HEAD入H。非FF普通pull --rebase循环推成、不force；各独有index、PAT仅临时CLI、新agent根§16。H<10KB/md<100KB/topic<200MB（上次精确树188476517B）；§15禁生成数组/整证/网入Git/Release/Actions artifacts或cache，ubuntu-latest≤6h/并发≤20。时长、环境、输入失败、子问题完成均不收尾。
+已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤08:29 UTC；每pull只读规则差异立即照办、HEAD入H。非FF普通pull --rebase循环推成、不force；各独有index、PAT仅临时CLI、新agent根§16。H<10KB/md<100KB/topic<200MB（上次精确树188476517B）；§15禁生成数组/整证/网入Git/Release/Actions artifacts或cache，ubuntu-latest≤6h/并发≤20。时长、环境、输入失败、子问题完成均不收尾。
