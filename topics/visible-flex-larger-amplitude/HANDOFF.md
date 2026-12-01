@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T00:14:04.868547+00:00在公共Actions临时partial sparse clone真实git pull --rebase至e1d15d82170e38a97889aee608f65c7d94c471d3；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T00:31:36.499960+00:00在公共Actions临时partial sparse clone真实git pull --rebase至9ceab6fd6b85526fe57262fd6f361ae835d097de；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。活输入、prepared、真父、唯一未知原件不退，原raw留实际runner并保完整源参/run/whole身份。
 
@@ -47,3 +47,5 @@ root于2026-12-01T00:14:04.868547+00:00在公共Actions临时partial sparse clon
 - **R1231。** 真实互反抛物盘在一固定g经完整turn达竖直geodesic口；完整空间焊等价两个函数。m2真根与同g实际盘m4控制付全二阶，三阶/全非线性/宏幅未付。无平圆接口可偷用，继续。
 
 - **R1232。** 一个真实正长Airy帽输入同时付全偶m≠2银行，真Robin为D+(2k/m)Y，两列高模∼e^(mI)m^−1/6；m2固定L仍留三阶scalar。全部有限阶静态共设计非收敛/非同g电影，真实近态逆与宏幅继续。
+
+- **当前新稿与新计算。** R1234小幅静态闭焊稿正在补实际异图接合与near-state inverse；R1235真平端口/δE稿随后。Run157整world坐标几何28529B/dbedca09与全原预算solver17426B/023c1a67已全文读，audit/全参数/runner仍准备，未启动；原Run156继续。
