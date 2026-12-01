@@ -159,3 +159,5 @@
 - [R935：H47真实再20与角向长度亏](results/R935-twenty-meridian-shooting-steps-on-the-retained-annulus.md)：本支真86+1保存，独立g/reach失败，冻结边表未证全g排除。
 
 - [R935：H51九实际载荷与完整终弦](results/R935-a-full-two-witness-chord-with-nine-actual-loads-on-the-eight-cap-metric.md)：材比下≥.30652035，48更新分属前八结，终g/reach失败。
+
+- [R938强g：真实33、活动材料见证与有号圈差](notes/2026-12-01-r938-thirty-three-normal-loop-changes-and-the-two-free-material-witnesses.md)：全材两手性有限下越门，完整g/reach仍失败；真实旋转胞后继保旧状态。
