@@ -36,16 +36,43 @@ class ExactPositions:
     def __init__(self,quadrature,nodes,frame):
         self.q=quadrature;self.nodes=nodes;self.P=to_matrix(frame)
         S=quadrature.U;weights=quadrature.w;self.segments=len(nodes)-1
-        H=np.einsum('n,nim,nik->mk',weights,S,S,optimize=True);val,X=eigh(H)
-        # Physical donor deformations and the large scalar modes share one measured gradient range.
-        raw=np.column_stack((X[:,-18:],nodes[1:].transpose(1,0,2).reshape(H.shape[0],-1)))
-        val,V=eigh(raw.T@H@raw);keep=val>max(1.e-12,1.e-10*val[-1])
-        self.lift=(raw@V[:,keep])/np.sqrt(val[keep]);self.g=S@self.lift;self.m=self.g.shape[-1]
-        self.phi=quadrature.B0@self.lift
-        self.mean_error=float(np.max(abs(self.lift.T@H@self.lift-np.eye(self.m))))
-        if self.mean_error>5.e-8:raise ArithmeticError('ill-conditioned measured exact-gradient space')
-        self.from0=np.einsum('n,nim,nic->mc',weights,self.g,quadrature.T,optimize=True)
-        self.fromq=self.lift.T@H
+        if not np.all(np.isfinite(weights)) or np.min(weights)<=0:
+            raise ArithmeticError('defining gradient quadrature must have positive finite weights')
+        rootw=np.sqrt(weights)[:,None,None]
+        design=(rootw*S).reshape(-1,S.shape[2])
+        _,s,V=np.linalg.svd(design,full_matrices=False)
+        raw=np.column_stack((V[:min(18,len(s))].T,nodes[1:].transpose(1,0,2).reshape(S.shape[2],-1)))
+        # Apply precisely the old squared singular-value cutoff directly to the weighted gradient design.
+        # Only the search subspace is reduced. The donor always uses its full original position coefficients.
+        initial_design=design@raw
+        _,singular,V=np.linalg.svd(initial_design,full_matrices=False)
+        threshold=max(1.e-6,1.e-5*singular[0])
+        requested=int(np.count_nonzero(singular>threshold))
+        attempts=[]
+        for rank in range(requested,0,-1):
+            lift=(raw@V[:rank].T)/singular[None,:rank]
+            for k in range(3):
+                G=(rootw*(S@lift)).reshape(-1,rank)
+                error=float(np.max(abs(G.T@G-np.eye(rank))))
+                attempts.append((rank,k,error))
+                if np.isfinite(error) and error<=5.e-8:break
+                if k<2:
+                    _,R=np.linalg.qr(G,mode='reduced')
+                    if not np.isfinite(R).all() or np.min(abs(np.diag(R)))<=np.finfo(float).eps:break
+                    lift=np.linalg.solve(R.T,lift.T).T
+            if np.isfinite(error) and error<=5.e-8:break
+        else:raise ArithmeticError('weighted exact-gradient design has no verified orthonormal direction')
+        self.lift=lift;self.g=S@lift;self.m=rank
+        self.mean_error=error;self.phi=quadrature.B0@self.lift
+        self.from0=G.T@(rootw*quadrature.T).reshape(-1,3)
+        self.fromq=G.T@design
+        residual=initial_design-G@(G.T@initial_design)
+        self.gradient_factorization=dict(raw_singular_values=singular,cutoff=threshold,
+            requested_rank=requested,retained_rank=rank,true_orthogonality_history=attempts,
+            full_candidate_column_norms=np.linalg.norm(initial_design,axis=0),
+            projected_residual_of_every_original_search_column=np.linalg.norm(residual,axis=0),
+            spectral_norm_of_weighted_discarded_search_block=float(np.linalg.norm(residual,ord=2)),
+            donor_body_position_coefficients_truncated=False)
         self.generator=[]
         for spin in quadrature.H[:,1:].T:
             A=np.einsum('n,nim,nik->mk',weights*spin,self.g,self.g,optimize=True)
