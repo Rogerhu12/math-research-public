@@ -212,3 +212,5 @@
 - [连续根的三阶相容误差与两完整三阶物理场](results/R935-a-signed-continuum-cubic-solvability-test-and-two-physical-third-order-fields.md)：带符号全逆和有向cubic误差；独立接H60真实双腿继续完整求形。
 
 - [R938：同一完整原函数的真实空间两jet](results/R938-the-reported-spatial-two-jets-and-one-smooth-strong-sphere-position.md)：明确报告槽到真实C²位置的二阶误差，初g和时间圆整分别处理。
+
+- [R940B/C：实际B11诱导材的有限内禀群条件](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：用同一原标记盘与二维等温唯一延拓，要求全源正则；不冒数字误差缺口。

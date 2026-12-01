@@ -56,6 +56,8 @@ B1真次支后继五件352680a9847c04a68297c7c843bcede0d629ab95：仅收实际15
 
 [强33实际三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/job142380868389/main18c61f0eb2578365e8982ffc19885eb6dbe5825c，03:44:43成功；档15450586358/482197B/SHA3bde869fc353aa00039acbe9ef7745ba50f32310b8ac7f245140c957eb9324a0。原q8db157…/33/1279507721243ns不变，全部246有符号矩转移给native、真单位速积分、真P40积分的完整初D<.991025以及两手性材料比>.3。没有g/reach资格；新费原档summary.total_exclusive_ns由纯metadata reader打印，0新科学。native单独报告V/H不替代真位置导数，coherent真积分从自身g推进。
 
+[B11实际诱导材的同三标](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：真实source的upper-disk在r≤.305与C同浅标图，外到1.13同平盘，g*=dYᵀdY而非旧轴对称目标。若全Y是正则C²浸入，同标间唯一弧给恒等开盘；局部C¹g的harmonic u与dv=*du构等温图，保向距离等距满足弱CR而全纯，连通唯一延拓给全域恒等，无需另假全局Γ Lipschitz。紧群身份元孤立故有限；先前exact与近g厚路径的定性像差遂条件适用。没有用有限初网假定全域正则，也没有1e−6显式η*。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
