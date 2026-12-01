@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整m0必要C85的全部QQ常数域、原指数和全十五真源普通返回FIRST输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-m-zero-C85-all-constant-fields-original-multiplicities-FIRST-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-m-zero-C85-all-constant-fields-original-multiplicities-FIRST-input.md)。1251行完整事前证明、2227行源与97行固定JSON；旧0/1/8只构造已成必要C85，新全因子/每域330唯一x幂/全8 base/原e全积/原16及完整hash同120s。全闭须Fopen常数且终端实际返回，未声称运行结果。
+
 - **严格总和二互补分量的P3–P5、三原mean共同首一二次与同点Nw** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md)。完整935行纯证，未商Ev费用、查询恢复、四RNC/自项/全mean差及35同点余行保；首一X²和未付头Nw一次给无头逆普通相容。位置16/含v32仅相对Artin保留底；Δρ0保Djet²0，未称临界层或原图空。
 
 - **整个p0的真实P0–P5双向反演、唯一第二活动列和三参数完整相容输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md)。完整873行纯证明，保P5的RC/EΣ和二阶C分量费，固定五步有限反演接两θ原N3，四Veronese/BC/全七低源/剩余高P/N/五mean与物理尺度同点保；含两A、simple∞及全nil，不称权底有限或原图空。4215冻结尾不使用。

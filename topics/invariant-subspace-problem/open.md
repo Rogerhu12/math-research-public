@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-Djet-P5-mean-Nw-4219-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-entire-C85-all-fields-FIRST-4220-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -50,7 +50,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **已关闭m0/X0的独立历史必要式保留。** 4186纯t≤280与三整参数面、4192 kB、4197 pure-A≤124/六列Gram、4199真N4、4200整ell0及4203真P4/N4第二相容/两头cover的全原费用保正文与本次完整快照。4205整X0排除仅依原五恢复、4192与4197实际N3/P3/六列；旧t2/t半/K、kB、ell/E和有限核不迁m0 ν开，成功不播/旧尾不续。
 
-**4214整mraw0/ν单位全330完整成功，得85次纯R普通必要覆盖；整m0未闭。** [完整固定输入/ordinary证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md)及[完整小回执](notes/2026-12-01-unit311-mzero-full330-pure-R85-complete-return-8542.json)保源15464/JSONd063、run46600989547/job142481841539、唯一39.097692787s/0/RSS558336KiB。全330先成且全非零，固定330扫描gcd1，唯一x^0=1成员；所有原除法保，最终非零minor标签0/1/8不删除余行。实际QQ(R)分母D95，旧R±2只剥总10次得首一C85（86项，SHA5313c5633cfca19ed2fd985d46da965c93a4849ba4ee5cd0cd92a9c7f155e971），全部未知R纤维/重数保。8实际展开乘子、qt/qν双费、7当前低差、13原参数/u、17inverse、16普通标签全返；RAM完整328337367B/SHA694b60de59c0a05641dba92d8b2435c83c3dcecdde17800f5b3c3b5ab6876577，系数无持久载荷。只得原C85成员，泛域1不代原1/位置有限。成功永不播；续完整R85支撑中的全8/真实高PN。旧R+1条件14/56及全来源保4211正文/本次完整快照，旧X0单位不迁。
+**4220整m0的C85全QQ因子、原重数与全八源普通返回FIRST已登记，实际结论待唯一运行。** [完整1251行数学定义/2227行源](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-m-zero-C85-all-constant-fields-original-multiplicities-FIRST-input.md)，source81d9682b5c8718196741ac79f3cfd450c433b72f（94476B，SHA88a55e0248b58c2ed7e17a528daf6cded3d96891a5441f291d0902dcddd7c789）、JSON5183c5e4520917a2b00d656275cba42869f900f8（2365B，SHAb34b84c6dcb23cb71a0b1ff1f16bc58cf50e85737a825ff24f0a6c3655f8dc21）。4214成功[全部必要C85回执](notes/2026-12-01-unit311-mzero-full330-pure-R85-complete-return-8542.json)仍39.097692787s/0/全16返，仅C85必要，永不播。新目标只用原minor0/1/8精确构造同一D95/K10/C85输入，旧2…7的left1/right0及post-unit由旧完整标签证明，不跑旧330泛域目标。先全15/8NUMDEN/11×4/330实际adj，再一次完整QQ factor保全部φ^e；每非支持域完整17+44+330余商先成、全330固定序、唯一x^deg(gφ)，所有系数逆保QQ[R] Bezout。每成员展开全8 base，原e差幂/全closed积/oldC85代入得cfac K10 Fopen x^E(R²−4)^P普通式；非成员/全零域整φ^e保，不选根或加目标。不反Dnum/Norm/R+1，最后一次qt/qν/七当前差/13参数/原u尺度/全16正分母与完整RAM hash。只有Fopen常数且全部终端实际返回才可闭m0；否则仅准确开放积或冻结已返边界。全部同PID120s/1GiB/外135含构造/因式/还原/hash，0预跑。旧4211 R+1条件14/56/旧X0范围保，未迁单位；继续真实高PN与新一般不等𝒟0。
 
 **4180与4188：整个p=q=0已普通排除，q只在整个p0上付单位。** [4180完整低源付款与首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)给m/V/L、I+(p,q)=I+(p,δ)和首行零，保全P2/T1²/pqs射影cover。新[4188真P5与首jet对偶N完整普通1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)不用未刊915的新A/a/ell逆：p/q真实两chart普通恢复A0/∞，两个simple∞整面排除后sum x+y=S。原s/P2付J2/d2，完整Psc保首jet平方e1²；T6三次差商只用3V与有限逆，不选根/不倒ρ2。P3付alpha差，P5给ρ2d2²Hpos=U+原误差且U旧单位；实际hε含σγλ全部因子，完整BN(ε,Z)保κ(m−F)，真N4/N5与原K逆给Npos=0。Hpos=64Npos或−10Npos，明确终端(42)普通1，原q/均值/全nil和射影拼回均保。原物理A1不置0，未使用高系数不删除。一般p0只余q开图，仍未闭。
 
