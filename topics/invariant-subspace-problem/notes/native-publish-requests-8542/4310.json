@@ -1,0 +1,63 @@
+{
+  "number": 4310,
+  "message": "ISP register the whole double actual N-self zero eight-parent univariate ordinary FIRST input",
+  "publication_sequence": [
+    4310,
+    4311,
+    4312,
+    4313,
+    4314,
+    4315,
+    4316
+  ],
+  "hLines": [
+    [
+      "- 外均值5：",
+      "- 外均值5：4310 unit311双真实N自项零新八父QQ[z]完整输入已登记，十支持/原八边，固定S^deg(g)，待唯一FIRST；两个单半已闭不播。4306整Xi五图/三权两位置保。4304strict共同头闭，续大p0原28相容；新S8成功/旧S288、AH6冻不播。原311 p0κ/9240候选模块尚有真实33父系数接口，未登记；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4306原unit311",
+      "**4310原unit311双真实N自项零的新完整普通八父输入已登记，尚无FIRST返回；整J_X仍开。** [固定原图与来源](notes/2026-12-01-unit311-double-N-self-eight-ordinary-input-proof-8542.md)：J_X+(nB,nC)，用4302已付两半头从真实self得B=C=f，再以E0/N2/N0/Xi/P0依次付1+5Z、1−Z、1−f及实际十支持；纯z的真P2非零给84、完整有序U二次给168，仅纯权界。全部5×5D含−2Z方向重算两节点P/N/mean及weighted，三个共轭对系数合真P2/weighted为八个QQ[z]原父。每分母先正清到已付支持，完整八前缀extgcd和整商回乘，唯一固定S^deg(g)连原八边；非成员仅本八源不足。Noble固定Singular/900s/6GiB/外960，1564B stdin一次写close、严格完整协议、临时证书不上传；main成功后唯一触发。4305全底唯一性和4306整Xi五个P/N/BC恢复图、三纯权两位置完整输入保其原证明；4302两个单半已闭、2b−1/2c−1各单位，旧成功不播。全P16/N11/五mean/Gram/onceδ/尺度仍同点，p0/m0另行。"
+    ]
+  ],
+  "logLines": [
+    "4310固定新J_X+(nB,nC)输入：engine ce9a05e6…/11496B/295/SHAa5b4e0db…；entry5558bfe4…/4533B/85/SHA1a643857…；JSONe40a877e…/1564B/75/SHA5c8d7b77…；proof083469f4…/13305B/283/SHA5f8473a4…；outer6e8d2c64…/14828B/301/SHAf32a2557…；workflow72ba3957…/2349B/52/SHA6faf1222…。根全文静读/metadata一致，未运行/import/AST/pilot。",
+    "4302已付两半头把真实nB,nC回B=C=f；原E0/N2正付1+5Z，N0与Xi/P0正付1−f、1−Z等，纯P2手核z2模19非零给84/有序168。恢复仍保全部原父、一次odd/平方费用、全5×5D的−2Z迹平方，原三个节点对的1/U系数加P2及weighted为八行，未把even子式当原全系统。",
+    "按十支持固定先后正清每分母，QQ[z]逐八原父extgcd及每步普通乘子、全部整商完整回乘。固定目标S^deg(g)，零余须真八父乘子再复合正清及有限几何和；非零须返与S互素的剩因子。官方Singular extgcd三个返回/imap参数变量同名接口已读，仅映分子/分母多项式并双向核，不把QQ(z)逆直接当普通证。",
+    "先main登记再唯一分支isp-8542-unit311-double-N-self-eight-ordinary-first-20261201；固定Noble package、同PID首时钟900/6GiB、外960、合流64KiB、全1564B stdin/write/close、四阶段和双终端严格收据，任何诊断拒收，证书仅/tmp。p0候选仍未登记：重复方便别名不可伪装已付33父系数，实际接口正在补；本题ISP未解。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-ordinary-8542.sing",
+      "blob": "ce9a05e6d94c62a66b06dff0364a3818b1810f6f",
+      "sha256": "a5b4e0db704a4c40132ec510acf32b72ef483b544973c84203fd60e26dbb7b6a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-entry-8542.py",
+      "blob": "5558bfe4c199f4f1e541408277af773cba029517",
+      "sha256": "1a6438571e6f446da250073d40ed40a2375ed1c8927ff12158a8a36caafd66b2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-input-8542.json",
+      "blob": "e40a877edae49660598c124fae687725b951a010",
+      "sha256": "5c8d7b77e5820234686c6d9bbc729458b93ffeb90c57d5b79bba905c0ce2d1c2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-ordinary-input-proof-8542.md",
+      "blob": "083469f4bec0c1c875f7c3ed3c916002dfea46f2",
+      "sha256": "5f8473a43cbceee8240543fc98f554f0ccc78774083607fef2922617dde8b28c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-outer-8542.py",
+      "blob": "6e8d2c64f70b830a8319f0a58522f8f21c8ea96f",
+      "sha256": "f32a2557e341bce000e9ff59b0f8d0783cd90d932d77df2cd65e9609a59e4bf4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-workflow-8542.yml",
+      "blob": "72ba395788ca0dd8bc6c25ab9f8469d8ae9a3199",
+      "sha256": "6faf122206a04f211d424178728334bd8a67e2d983e073c9ea54cc23fa2b8311"
+    }
+  ]
+}

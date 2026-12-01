@@ -1,0 +1,30 @@
+{
+  "number": 4314,
+  "message": "ISP prove the genuine single-N-self bivariate weight curve from three complete original node polynomials",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4314 unit311单真实nC0整纯权超越度≤1，三/五/四次原源及4个双变量混合结式完整父已付，未宣该面空；4310双N新八父待FIRST。4306全Xi五图/两半单位保。strict4313两头/全11H压缩、4311五图135与4304共同头闭保；原311 p0原33接口续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4310原unit311",
+      "**4314原unit311单真实nC自项零的整纯权维数≤1；双nB/nC零的4310新八父输入已登记待唯一FIRST。** [单N三原行/双变量曲线]( results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-single-N-simple-self-zero-three-original-node-polynomials-and-bivariate-weight-curve.md)：先用真实P0及两moment付L=s−qU、P=s²−qt，W=(t−sU)/L；nC0与已付半头仅令C=f，B−f=X(UL−J)/P不反X。原Xi、P2、weighted减两simple mean分别给U三/五/四次G,F,H；清4z后8×8矩阵det(G,F+θH)的四系数全有原adjugate父。两手核只证R0非零及R3在ω0非零，不预称局部化后互素；X0用双N手证有限，X≠0按q0/非0头控U代数，整个单N纯权每分量trdeg≤1，物理位置/尺度不计。完整P/N/mean/Gram/onceδ/忠实λ原输入仍保，B/C对称另支同结论。4310完整八父QQ[z]及十支持、固定S^deg(g)/900s/6GiB无执行返回；4302两单半闭和4306整Xi五图三权两位置恢复保既刊全证，一般J_X仍开。"
+    ]
+  ],
+  "indexEntry": "- **4314. 已证明：单真实N自项零面的三条原节点多项式、四个普通双变量投影及整纯权维数≤1。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-single-N-simple-self-zero-three-original-node-polynomials-and-bivariate-weight-curve.md)保q/X降头和所有once-odd来源；两个模素数手证只判固定有理结式非零，未用作物理解或无公因子声明。全物理面仍开。",
+  "logLines": [
+    "4314完整f9644d50…/10393B/230/SHA0a626210…，0数学运行。原P0/三moment给W=(t−sU)/(s−qU)和P=s²−qt单位，实际两有序点不删q0；nC0仅恢复C=f，B−f=X(UL−J)/P保全部原费用、不倒X。",
+    "真实Xi三次G、P2五次F及weighted−(bEB+cEC)/2四次H全写，最后Tl相消，完整−2Z方向迹平方与onceδ费用保。清4z及其平方到QQ[z,ω,U]，8阶Sylvester三后列含θ，四系数由adjugate首列一并普通返原三父。",
+    "z2/ω−16模5：三次g的商五次p余U(3U+1)，g两根值非零，R0非零；ω0原G/F共U0，而z3/ω0三真根H均非零，R3不含该因素。仅固定多项式非零，不宣真实支持局部化后互素。",
+    "每实际纯权素点X0归双N手证有限；X≠0的q非零三次头qX，q0二次头−2sX旧单位，U代数。故全单nC0各纯权分量trdeg≤1，全部nil仍保普通源而不从维数预称空。B/C交换保Xi及Dcal已付平方倍率，另一单N同论。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-single-N-simple-self-zero-three-original-node-polynomials-and-bivariate-weight-curve.md",
+      "blob": "f9644d501aeb063e23c0240eb009d4a2a0bee653",
+      "sha256": "0a626210689083b116b8d18cb2f3d8945167a3cd13ac3ed5813c871f95043736"
+    }
+  ]
+}

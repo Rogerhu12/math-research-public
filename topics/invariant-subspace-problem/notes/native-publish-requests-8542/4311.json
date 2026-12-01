@@ -1,0 +1,30 @@
+{
+  "number": 4311,
+  "message": "ISP prove five genuine p-zero pivot opens and the exact 135 coefficient equations",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4311strict大p0由四原R0j头+固定λ★五开覆盖，全135系数/真实支持给局部闭浸入；原相容仍开。4304共同头闭，成功/冻尾不播。4310 unit311双N自项零完整八父QQ[z]已登记待FIRST，4306全Xi五图/两半已闭保；原311 p0全33原系数接口续，候选未登记；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4309四邻严格唯一2+2总和二",
+      "**4311四邻严格唯一2+2总和二整个J0已压到五个固定原头开图与135个完整系数相容；全图未排空。** [五开及准确原呈示]( results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-five-pivot-opens-and-135-ordinary-coefficient-equations.md)：在原首一Q的虚二次中逐系数取真实Plücker，得W′0ℓab=W′aℓ0b−W′bℓ0a，绝不取消ζ−z。四原头H零商上由4304十头共同单位得W′0=W′1=0、(2z+α)B0=Γi；固定λ★=k2²ℓ12+2k2k3ℓ13+k3²(ℓ14+ℓ23)给(2z+α)λ★=4，故四R0j头加λ★五开覆盖，H^N上保有限几何逆。每图原Q给5个正范数、10头交叉与5×24原余行交叉，共135；真正z支撑积余s0+s1z给g_i=λ_i s0−c_i s1。完整模型恰V(135)∩∪D(λ_i g_i)，四RNC+8P+11H+4mean+FbarZ及尺度同点双向、两帧/nil全保。4307–4309独立conductor、全底对角、Artin24/固定τ72与T_L/I_L结构保原证明，不宣平坦；只续完整真实剩余相容。"
+    ]
+  ],
+  "indexEntry": "- **4311. 已证明：严格p0剩余大图的五个固定真头开图和完整135系数相容，给实际局部闭浸入。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-five-pivot-opens-and-135-ordinary-coefficient-equations.md)以真实虚二次Plücker及四头闭商相反列付λ★，不取消可能零因子；原Q/24剩余行及所有真实支持双向恢复，含全nil与两帧。未宣大图空。",
+  "logLines": [
+    "4311新纯手稿20ecc9c8…/9002B/127/SHA8ebcb763…全文读完，0数学执行。只把4304十头共同单位用于原四头闭商，不迁共同零面的任何条件逆；原Q和RNC余项固定来自4244/4245/4246。",
+    "虚二次自由基取ζ系数给原Plücker，四头零商上W′0=0、由kTW′=2正乘W′1得W′1=0。真实Γ付(2z+α),B0；固定平方组合λ★给(2z+α)λ★=4，五开及H^N有限逆全部普通。六个未组合头的覆盖另由a²=0,b²=ac的四次正乘给1。",
+    "五原Q正范数+十头交叉+五乘24条实际余式交叉=135；每条原商/乘子显式，真实支撑积只用原因子，其Q余s0+s1z给g_i，完整模型恰V135交∪D(λ_i g_i)。反向z=−c_i/λ_i恢复4RNC、8P、11H、4mean、FbarZ及支持。",
+    "全部非零nil、两primitive和η³/物理尺度保；前z完整系数模型局部闭浸入而非全局满射。较大p0仍开，4304已空共同头和所有成功/冻结实验不重开；4310新双N八父仍待唯一FIRST。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-five-pivot-opens-and-135-ordinary-coefficient-equations.md",
+      "blob": "20ecc9c80e1f697f8cdbb7839ab058dcf1ff3cfd",
+      "sha256": "8ebcb763ce8e2304c305fe40c7dade3ca222db23d9682757d172ab3486f61bd8"
+    }
+  ]
+}

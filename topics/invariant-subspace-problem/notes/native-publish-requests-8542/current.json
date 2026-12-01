@@ -1,37 +1,63 @@
 {
-  "number": 4305,
-  "message": "ISP prove root-free global actual fifth-column recovery on D(n) and full-nil diagonal uniqueness",
+  "number": 4310,
+  "message": "ISP register the whole double actual N-self zero eight-parent univariate ordinary FIRST input",
   "publication_sequence": [
-    4305,
-    4306,
-    4307,
-    4308,
-    4309
+    4310,
+    4311,
+    4312,
+    4313,
+    4314,
+    4315,
+    4316
   ],
   "hLines": [
     [
-      "- 外均值5",
-      "- 外均值5：4304strict共同RNC头零整面已闭，只续大p0十ℓ开/28原相容，S8成功与旧S288/AH6冻不播。4302unit311两单半闭/两头各付单位；4305真N自项开上120次有限式恢复位置/C，并以n^120和n-adic普通差证给整个J_X固定四列的唯一性；n0已有4301。一般J_X及原311 p0κ/9240/28模块未完输入续；ISP未解。"
+      "- 外均值5：",
+      "- 外均值5：4310 unit311双真实N自项零新八父QQ[z]完整输入已登记，十支持/原八边，固定S^deg(g)，待唯一FIRST；两个单半已闭不播。4306整Xi五图/三权两位置保。4304strict共同头闭，续大p0原28相容；新S8成功/旧S288、AH6冻不播。原311 p0κ/9240候选模块尚有真实33父系数接口，未登记；ISP未解。"
     ]
   ],
   "openLines": [
     [
-      "**4302原unit311",
-      "**4305原unit311整J_X的固定四列数据对实际第五列有全底普通唯一性；D(nC)另有无选根全局恢复式。** [完整新证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-actual-N-simple-self-unit-global-ordered-location-recovery-and-whole-face-fifth-column-uniqueness.md)用S_i(H²)=H(i)^9H的普遍五阶恒等、六评价值偶次120单项有限组合，构造仅依四列的D*,T*，正回原N11且D*=(2nCs(y−x))^120。D(nC)上真BC/幅度付D*，y=T*/D*恢复实际曲线列。两副本共享原数据时nC^120(C−C′)=0，4301五头正清与伪除又给w=nCMw，固定120次普通望远差证w=0，含非零nil、无需闭开点集拼合；不主张无条件存在。4302两单半面已闭/2b−1、2c−1分别全图单位，成功半八不播；4301 nC0全局恢复、4290两M共同cover保。全P16/N11/五mean/15Gram/onceδ/BC/尺度仍同点，一般J_X和另行p0/m0未闭。"
+      "**4306原unit311",
+      "**4310原unit311双真实N自项零的新完整普通八父输入已登记，尚无FIRST返回；整J_X仍开。** [固定原图与来源](notes/2026-12-01-unit311-double-N-self-eight-ordinary-input-proof-8542.md)：J_X+(nB,nC)，用4302已付两半头从真实self得B=C=f，再以E0/N2/N0/Xi/P0依次付1+5Z、1−Z、1−f及实际十支持；纯z的真P2非零给84、完整有序U二次给168，仅纯权界。全部5×5D含−2Z方向重算两节点P/N/mean及weighted，三个共轭对系数合真P2/weighted为八个QQ[z]原父。每分母先正清到已付支持，完整八前缀extgcd和整商回乘，唯一固定S^deg(g)连原八边；非成员仅本八源不足。Noble固定Singular/900s/6GiB/外960，1564B stdin一次写close、严格完整协议、临时证书不上传；main成功后唯一触发。4305全底唯一性和4306整Xi五个P/N/BC恢复图、三纯权两位置完整输入保其原证明；4302两个单半已闭、2b−1/2c−1各单位，旧成功不播。全P16/N11/五mean/Gram/onceδ/尺度仍同点，p0/m0另行。"
     ]
   ],
-  "indexEntry": "- **4305. 已证明：真实N自项可逆图上的无选根全局有序位置/C恢复，及整个J_X对给定四列数据的全nil普通唯一性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-actual-N-simple-self-unit-global-ordered-location-recovery-and-whole-face-fifth-column-uniqueness.md)六点偶次120固定构造返回N11；全图两副本的n^120消去与n-adic矩阵望远相接。保实际BC/尺度/全部原源，不假设所有数据有解，不迁原p0/m0。",
   "logLines": [
-    "4305根完整核后仅补既定unit311范围、正确负号κsharp与4301修正版前件；最终73aa9c40b60b719605ef711f0e7de20d6ce5fe05，14329B/289，SHA850749dc…；原静稿c81f…全部数学保，0执行。",
-    "定义S_i(P)有限五阶二项式，普遍S_i(H²)=H(i)^9H；H²−Δ=4nN全十一原系数保。六变量偶次120每次提奇9+1或偶18+1+1，若卡住原总度≤118矛盾，按固定小标号规则组合A^120/A^119B，得e^120−D*和ye^120−T*的全原N乘子。",
-    "D(n)原e=2ns(y−x)真单位付D*，不选根不倒单评价头；以实际v/d_A(y)恢复幅度/Veronese列并完整重算D/d/F/Gram/P/N/mean与尺度。全J_X两副本先n^120w0，再五头29次/六步伪除给w=nMw，固定120次普通差接原父，含所有nil而非点集闭开论证。",
-    "本篇只固定原unit311已付支持，κsharp=−M_B/(U J_A)仅在有序M_B开；未迁p0/m0、未宣一般J_X闭。4304共同RNC已由独立新S8闭，所有成功/冻结程序不播。"
+    "4310固定新J_X+(nB,nC)输入：engine ce9a05e6…/11496B/295/SHAa5b4e0db…；entry5558bfe4…/4533B/85/SHA1a643857…；JSONe40a877e…/1564B/75/SHA5c8d7b77…；proof083469f4…/13305B/283/SHA5f8473a4…；outer6e8d2c64…/14828B/301/SHAf32a2557…；workflow72ba3957…/2349B/52/SHA6faf1222…。根全文静读/metadata一致，未运行/import/AST/pilot。",
+    "4302已付两半头把真实nB,nC回B=C=f；原E0/N2正付1+5Z，N0与Xi/P0正付1−f、1−Z等，纯P2手核z2模19非零给84/有序168。恢复仍保全部原父、一次odd/平方费用、全5×5D的−2Z迹平方，原三个节点对的1/U系数加P2及weighted为八行，未把even子式当原全系统。",
+    "按十支持固定先后正清每分母，QQ[z]逐八原父extgcd及每步普通乘子、全部整商完整回乘。固定目标S^deg(g)，零余须真八父乘子再复合正清及有限几何和；非零须返与S互素的剩因子。官方Singular extgcd三个返回/imap参数变量同名接口已读，仅映分子/分母多项式并双向核，不把QQ(z)逆直接当普通证。",
+    "先main登记再唯一分支isp-8542-unit311-double-N-self-eight-ordinary-first-20261201；固定Noble package、同PID首时钟900/6GiB、外960、合流64KiB、全1564B stdin/write/close、四阶段和双终端严格收据，任何诊断拒收，证书仅/tmp。p0候选仍未登记：重复方便别名不可伪装已付33父系数，实际接口正在补；本题ISP未解。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-actual-N-simple-self-unit-global-ordered-location-recovery-and-whole-face-fifth-column-uniqueness.md",
-      "blob": "73aa9c40b60b719605ef711f0e7de20d6ce5fe05",
-      "sha256": "850749dccb562ae77bf9ffa9571e6a58d60af93e5ef853c3a782db318e36fb40"
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-ordinary-8542.sing",
+      "blob": "ce9a05e6d94c62a66b06dff0364a3818b1810f6f",
+      "sha256": "a5b4e0db704a4c40132ec510acf32b72ef483b544973c84203fd60e26dbb7b6a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-entry-8542.py",
+      "blob": "5558bfe4c199f4f1e541408277af773cba029517",
+      "sha256": "1a6438571e6f446da250073d40ed40a2375ed1c8927ff12158a8a36caafd66b2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-input-8542.json",
+      "blob": "e40a877edae49660598c124fae687725b951a010",
+      "sha256": "5c8d7b77e5820234686c6d9bbc729458b93ffeb90c57d5b79bba905c0ce2d1c2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-ordinary-input-proof-8542.md",
+      "blob": "083469f4bec0c1c875f7c3ed3c916002dfea46f2",
+      "sha256": "5f8473a43cbceee8240543fc98f554f0ccc78774083607fef2922617dde8b28c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-outer-8542.py",
+      "blob": "6e8d2c64f70b830a8319f0a58522f8f21c8ea96f",
+      "sha256": "f32a2557e341bce000e9ff59b0f8d0783cd90d932d77df2cd65e9609a59e4bf4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-workflow-8542.yml",
+      "blob": "72ba395788ca0dd8bc6c25ab9f8469d8ae9a3199",
+      "sha256": "6faf122206a04f211d424178728334bd8a67e2d983e073c9ea54cc23fa2b8311"
     }
   ]
 }
