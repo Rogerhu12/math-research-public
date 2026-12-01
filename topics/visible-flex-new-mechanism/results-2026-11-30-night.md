@@ -352,3 +352,5 @@
 - [兼容曲线上的五阶八次选择式](results/R935-the-eighth-degree-selection-equation-on-the-elliptic-cubic-curve.md)：固定线性等变逆给两相P4±Q2^(3/2)B1；一新静态g的实际三轨续形，未声称真五阶或宏观解。
 
 - [八个正则逆与精确椭圆的四阶全局弯曲](results/R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md)：原八有理中心包加凸性排核；同g双相全极光滑、全Gram O(t⁵)、短程厚与真中心矩像差，宏幅仍未证。
+
+- [全空间正密度与两个帽的真实径向度量](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：新增§4给相对凸包条件、正反钟、全帽二jet及两剩余谱判据，rank变与全几何条件明确。

@@ -65,3 +65,43 @@ If the initial distance of the same two labels is $l_0$, any terminal distance $
 At each actual time, take the original fixed metric and the true boundary traces at that time. For a chart change, pull the metric and the material curves back together, or integrate over the actual preimage annulus. A fixed finite angular rule and a mass matrix computed by floating quadrature can select a trial. The asserted inequality for every candidate requires enclosures of the actual integrals and a positive inverse bound for $G$ before such computations can certify exclusion.
 
 One can choose any $e$ with $e^THe>0$ and use the explicit boundary-vector proposal $v=\pm\sqrt q\,He/\sqrt{e^THe}$. The two finite rigid poses, the connecting whole-surface field, its three metric entries, both principal curvatures, every ordered normal-ball test, and its full material correspondence must be evaluated together. The end poses alone do not provide a regular annulus spanning them. The interior Cartesian degrees of freedom remain available if a rigid-cap choice obstructs continuation.
+
+
+## 4. Completing a spatial meridian with a positive speed and testing the remaining two metric components
+
+The planar tangent-angle construction in [R938 on marked meridian moments](R938-complete-marked-meridian-moments-and-two-spatial-fields.md) uses a lower turning radius, positive residual length and two displacement moments. [R823 on spatial closure](R823-convex-three-component-world-closure-on-the-true-meridians.md) adjusts unit tangent directions at fixed speed. Here the prescribed indicatrix is any spatial curve on the unit sphere; its traversal speed varies. The material on the two-dimensional B annulus can have a mixed metric term and can depend on the full material angle. The cap positions may be different proper rigid motions of their original *material* cap traces.
+
+Use coordinates $(s,p)\in[a,b]\times S^1$, put $l=\sqrt{g_{ss}}>0$, $h(s,p)=\int_a^s l(\xi,p)d\xi$, $L(p)=h(b,p)$. Fix a unit vector field $T(u,p)$ on a second copy of $[a,b]\times S^1$, two prescribed spatial ends $A(p),B(p)$, and $d=B-A$. Write $w=ds_{\rm arc}/du$ for physical length per auxiliary parameter. Choose a positive background $w_0$ equal to the prescribed speed on both open collars, and a nonnegative smooth density $b_0$ supported away from the collars. Let $K$ be the closed convex hull of the support of the pushforward of $b_0(u,p)du$ by $T(\cdot,p)$. Its affine hull is understood. At each angle and physical time set
+
+$$
+ M=L-\int_a^b w_0,\qquad v=\big(d-\int_a^b w_0T\big)/M .
+$$
+
+For $M>0$, existence of $w=w_0+M f$, where $f$ is a probability density positive relative to $b_0du$ on its support, with $\int w=L$ and $\int wT=d$, is equivalent to $v\in\operatorname{ri} K$. Indeed a supporting linear functional nonconstant on the support has strict inequality at such a mean. For sufficiency choose
+
+$$
+ f=\frac{b_0 e^{\lambda\cdot T}}{\int b_0e^{\lambda\cdot T}}.
+$$
+
+On the linear space parallel to $\operatorname{aff}K$ the Hessian of $\log\int b_0e^{\lambda\cdot T}-\lambda\cdot v$ is the covariance of $T$ and is positive definite. Its coercivity follows from the same interior argument as in R938: the support exceeds $e\cdot v$ by a common positive amount in every unit direction $e$ of that space. For each $e$ this holds on a set of positive measure and persists for a neighborhood of $e$. A finite cover supplies a common positive lower mass, and hence a linear lower bound along all sufficiently long rays. The unique minimizer gives the desired mean. For zero affine dimension any normalized positive density does the job and the multiplier space is zero. At $M=0$ the only nonnegative excess with that total is zero and the original background displacement must itself match. An outside-hull exclusion applies only to this chosen tangent indicatrix and speed floor.
+
+Assume enough smoothness of the inputs to take the derivatives below. On a parameter region of constant affine rank with a smooth local basis and a strict interior margin, the implicit function theorem supplies all required derivatives. Periodicity of the density follows from uniqueness. A change of affine rank needs an additional argument. For example, if $T=c+D\widetilde T$ and $v=c+D\tilde v$ in world coordinates, with smooth $(c,D,\widetilde T,\tilde v)$ and a uniformly nondegenerate strict moment problem for $\widetilde T$, solve that normalized problem even at parameters where $D$ loses rank. The resulting density still has physical mean $v$, since the displayed affine identities hold there as well. A tiny covariance eigenvalue of a sampled curve does not prove such a smooth factorization. To retain the exact initial body at time zero, choose $T=X_{0,u}/l$ there and arrange $w_0+M b_0/\int b_0=l$ pointwise there; then the zero multiplier gives the original density. A proposed speed floor incompatible with this identity requires a different floor or a different construction.
+
+Put $H(u,p)=\int_a^u w$, $Z(u,p)=A(p)+\int_a^u wT$, and let $u(s,p)$ solve $H(u,p)=h(s,p)$. Positive $w$ gives one true inverse. The spatial position $Y=Z(u(s,p),p)$ has $Y_s=lT$, so the actual radial Gram entry is exactly $g_{ss}$. Suppose on each prescribed open collar $w_0=l$ and $T$ equals the derivative of the prescribed cap divided by $l$ in the auxiliary coordinate. Then $u=s$ follows there from $w=l$ and the two end total lengths. The displacement equation gives both original cap positions, hence the full position and all five first and second material derivatives agree there. If $w_0\ge r|T_u|$ everywhere, the physical curvature of each entire meridian is at most $1/r$ since its arclength derivative of tangent is $T_u/w$. This is a sufficient bound for the meridional curve; the principal curvatures in arbitrary surface directions and the nonlocal ordered normal balls still require evaluation.
+
+For an explicit test of the remaining first form let $\beta=g_{sp}/l$, $m=(g_{pp}-\beta^2)^{1/2}$, and take all derivatives $Z_p,H_p$ at fixed $u$, evaluated at the inverse. Then
+$$
+ Y_p=Z_p+T(h_p-H_p),\qquad
+ q=\frac{T\cdot Z_p+h_p-H_p-\beta}{m},\qquad
+ v_\perp=\frac{|Z_p-(T\cdot Z_p)T|}{m}.
+$$
+In the orthonormal material directions $l^{-1}\partial_s$ and $m^{-1}(\partial_p-\beta l^{-1}\partial_s)$ the actual Gram is exactly
+$$
+ \begin{pmatrix}1&q\\ q&q^2+v_\perp^2\end{pmatrix}.
+$$
+The two $2\times2$ determinant tests, also used for angular registration in R937, give for $0<\eta<1$ the equivalent inequalities
+$$
+ (1-\eta)q^2\le\eta(v_\perp^2-1+\eta),\qquad
+ (1+\eta)q^2\le\eta(1+\eta-v_\perp^2).
+$$
+At zero error they read $q=0$ and $v_\perp=1$ by the matrix identity itself. The angle derivative of the *variable* material clock, including $h_p$, is present in these tests. Positive quadrature and a converged moment residual give the corresponding finite moments. Between angles, times or radial nodes, any specified finite positional interpolant has its own two-jets and must be checked as that same position.
