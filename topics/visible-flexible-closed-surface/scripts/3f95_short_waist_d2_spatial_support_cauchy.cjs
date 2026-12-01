@@ -48,7 +48,7 @@ function repair(body,v,u,width=1/8) {
     return [0,1,2].map(d=>w.reduce((s,c,l)=>s+c*(A[l][b][d]-old[l][b][d]),0));
   });
 }
-function observe(body,angles=192,radialFactor=2,shift=.37) {
+function observe(body,angles=256,radialFactor=2,shift=.37,width=Math.min(1/8,1-body.end)) {
   if ((angles&(angles-1))!==0 || angles<=2*body.cut)throw Error('independent FFT grid');
   const cache=Array.from({length:angles},(_,i)=>{
     const u=2*Math.PI*(i+shift)/angles,A=rim.trace(u,body.a);
@@ -58,7 +58,8 @@ function observe(body,angles=192,radialFactor=2,shift=.37) {
   });
   let Gmax=0,Kmax=0,rmax=0,gs,ks;
   const pairs=[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]],dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
-  const width=Math.min(1/8,1-body.end), prefixes=[];
+  if (!(width>0 && width<=1-body.end))throw Error('correction width');
+  const prefixes=[];
   for(let l=0;l<body.panels;l++)for(let j=l?1:0;j<=radialFactor;j++){
     const t=j/radialFactor,v=body.knots[l]+t*(body.knots[l+1]-body.knots[l]),g=field.target(body,l,t);
     const coords=observer.radialSix(body,l,t,angles,2*Math.PI*shift/angles);
