@@ -40,7 +40,7 @@ R1270已付严格/弱两门厚度等价及全变metric的wrap路径图距离统�
 
 原158 F3/root46588052099/S原e60877cbff16c65cc24cad2903319a8ec06de575；160科学S=A1 ab0349d391b7007facf9c58a3c7d96ca6a8e3343，root46608349857。unit2/run46631625352科学3861于11:52:50 rc0，付原256盒、总768；算法未完成。真raw15484443081/27337342B及939B failure receipt全保，binding失败、POST skipped；[原完整事实](notes/2026-12-01-run160-unit2-science-return-and-actual-binding-gap.md)。当前unit2 ledger必须从这份完整raw/snapshot推定，不能用旧unit1的917504B ledger代替。
 
-真A2 a3082b5003d74d56ed3424229675ed5da7918225十件已普通CLI推；修复仅GET退避、metadata传播及完整子树census。原executor/science workflow/S/O/全部预算不动。新control-a2和launch bac92fb0…独立于旧A1；全unit2恢复引导46653663547成功，唯一原unit3 child46654721853于13:17:11建立，观察queued，未见其科学PID；main request仍INACTIVE。继续读实际exception/当前ledger与unit3真返回，不重算unit2或重复首派。[完整实际记录](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)。
+真A2 a3082b5003d74d56ed3424229675ed5da7918225已刊；唯一unit3/run46654721853真科学PID3391于13:32:13.293670启动，原完整producer观察时rc null。继承unit2完整raw15484443081/27337342B及真实ledger1232896B/SHA256 f3e7c58f836a3f982dc8845d9c47332ab35416ddae36f0865d4c6d1b12917140；原S/O/预算不变。bootstrap全log120380B未分段读，原receipt15491087013待公共runner逐件整读小原件。不重做unit2或首派，见[实际记录](notes/2026-12-01-actual-publication211-and-run160-third-unit-science.md)。
 
 ## 六、已完整失败输入与保护责任
 

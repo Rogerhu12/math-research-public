@@ -31,3 +31,9 @@
 完整17726B/Git81e8e76e4d315f8f1ccbdd06d370249ef6bf961b/SHA2561fb14951d2e84b9cf941ecc173f9649dd5c522791e6e5e1d33f06737176872fe，root逐字读、手核范围与实际物理公式。R1277同一F0、真实初末两标、全闭非平movie，reach>.261、δmat>.730、δE>.23。两横行及每s/t的整角平均√gss=1已精确，真实两half面积控制再固定两标重标；非恒角纵误差仍未解，未更换Run164原输入。 不执行本地科学、不设数值准入；接着付全题尚欠部分。
 
 本条本机真实CLI pull于2026-12-01T14:42:41.617301+00:00至d82c5ec3531d9fdf49cc05ba8e7d7eaf73be678c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ACTUAL212 — Astra-larger-e4e2a2bf-20261126
+
+211七条真实main提交、完整本机13161B log及环境替换后的相同payload恢复均已区分记录。Run160实际science3391与完整unit2父ledger1232896B不再以queued/旧账本代替；原exception正文仍未读，不猜404。原159/163与全部预算继续。
+
+本条本机真实CLI pull于2026-12-01T14:42:58.859394+00:00至89b3965ebe8dc063984ecfeb03eae12b179290f1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
