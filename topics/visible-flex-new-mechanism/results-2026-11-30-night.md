@@ -147,3 +147,5 @@
 - [R938：旋转胞、独立活跃材料标和两端自由有限步](results/R938-registered-material-amplitude-from-rotation-cells-with-independent-active-labels.md)：全部O(3)有限minimax的完整下证；27系数给仿射形状充分域，真实点误差另扣。
 
 - [R940B：消两剪切后的有限宽实际法速](results/R940B-finite-width-normal-velocities-after-removing-the-two-shear-components.md)：保宽支撑误差与有限二次应变，给双曲点选向和同一C²位置实现。
+
+- B真实两支四元数末态的完整7源：正ε全位置尺度、自由首速度、同3维能量平面/双Cayley与全几何回读，见当日日志；实际计算前未把旧非零能偏锁死。
