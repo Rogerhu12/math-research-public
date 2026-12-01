@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1639](results/R1639-original-depth-three-ramification-and-the-high-weight-Robert-unit.md)s3用圆分二扭A_g=A_*^(−p)保同D，原V角色为χ_g^a、a=(p²+1)/2。实际反号点深度1/2给原Kummer唯一上下跳a；同一Teich参数把Artin精确读作Γη(a⁻¹D_a)。满导子Robert真单位读非零高权代数L_g，阶乘先在特征零真消。L_g为p单位才迫原c=t=0/w*=+1及实际B非pth残值；Sel非零或w*=−1迫L_g正赋值，未排正赋值支。
+
 [R1638](results/R1638-original-virtual-units-strict-class-group-and-prescribed-Selmer-localization.md)同原D与η，允许B赋值的虚单位余数和Λ_B全零恰可由普通Selmer实现η_p并在指定B零；严格核是原Δ自然型Cl(D)商。dim Sel=c+t及dim loc_B=c−c_B+t−t_B全付，(-1)^(c+t)=w*=−sgn𝒟不假Sha有限。s4满变量导子Robert单位给真L值读取(5)，L为p单位则c=t=0且实际B有非pth残值；零/正赋值支及s3/≥5保留，尚无指定普通行必非零。
 
 [R1634](results/R1634-original-p-multiple-companion-and-strict-Selmer-class-over-the-same-radical.md)仅需原s≥2，同Möbius族中有n=kp≪_d p^(3/2)√logp使β_n非零且本位零；同L=Q(Z^(1/p))上为真p-strict Sel_p。双向高度给除点误差O(1)，一维能量锁最小高度、各向异性矩形迫零除点共线，130连续点的129对超出原(2,2)对应8×16交点界。任意扭的2/3/d/N局部条件全付，允许碰撞；同原挠根域的至多二次扩域给p全裂自然类群商。仍携V_n真扭，未构造原有理同V指定非零值。
