@@ -1,0 +1,52 @@
+# A primitive norm point and the whole integral Mordell–Weil lattice over selected regular extensions of any rank
+
+**已证明。** 固定原 $E_{137}$、$K=\mathbf Q(\sqrt{-7})$、同一研究素数 $p$ 和已选的短分裂环类域 $J_0/K$，记 $A_0=\ker(N:\mathrm{Res}_{J_0/K}E\to E)$。对每个 $k_0\ge1$，存在由新正则环类圆组成、群为 $(\mathbf Z/p)^{k_0}$ 的扩域 $V/K$，及一个 $P\in A_0(V)\otimes\mathbf Z_p$，使其整范数等于预定的原始 Heegner 生成元 $T_0$，且 $P$ 的完整轨恰为 $A_0(V)\otimes\mathbf Z_p$ 的整群环基。下面的除法均作用于同一原始全标记数组的实际点范数。
+
+## Full marked input
+
+Write $s_0$ for the selected generator of $\operatorname{Gal}(J_0/K)$, $O=\mathbf Z_p[\zeta_p]$ and $z=\zeta_p-1$; the same letter on points means $s_0-1$. The centered generator differs by a unit. The signed Hall point of the original genus, including both degree-$32$ flags, has exact depth $w_0$ in the rank-one lattice $A_0(K)_p=O T_0$, where a subscript $p$ denotes $p$-completion. The initial sign and a fixed unit in $O$ can be absorbed in $T_0$. The trivial-character trace of that original parent vanishes in $E(K)_p$. Equivalently, projecting by $s_0-1$ gives precisely a unit times $z^{w_0+1}T_0$. We use the [exact short-circle theorem](R1082-the-complete-short-split-circle-heegner-point-bounds-the-length-of-its-faithful-usual-tate-shafarevich-group.md), together with the [power lower bound for the original modular orbit](R1082-a-power-lower-bound-for-the-modular-orbit-of-the-complete-signed-137-genus-hall-trace.md), to obtain $w_0+1<p-1$ for all sufficiently large primes in the common short family. Indeed if $w_0\ge p-2$, then $zY\in pA_0(K)_p$, so the image of the entire $s_0$-orbit of $Y$ modulo $p$ has dimension at most one, contrary to that lower bound.
+
+Choose $N$ distinct new regular split auxiliary primes as in the full marked construction, all disjoint from the fixed data. They can be chosen splitting in $K,I,\mathbf Q(\sqrt{137})$ with $p\parallel q-1$ and $a_q(E)\not\equiv 2\bmod p$. Over $K$ their order-$p$ ring-class fields are independent by ramification. The admissible Frobenius classes exist at these fixed $p$ by the Gaussian Cartan prescription in the complete split-circle construction. Write $U$ for the compositum of these new fields alone and $G=\operatorname{Gal}(U/K)=\mathbf F_p^N$. Let $Y\in E(J_0U)_p$ be the original complete signed $137$ genus point with every new mark and both old flags; use the entire prime-to-$p$ Hall traces. Set $W=(s_0-1)Y\in M(U)=A_0(U)_p$. The two split horizontal arrows give the genuine norm $a_q(E)-[\mathfrak q]-[\overline{\mathfrak q}]$ for each omitted mark, with value $a_q(E)-2\ne0\bmod z$. Consequently
+$$
+                 N_{U/K}W = u z^{w_0+1}T_0,\qquad u\in O^\times .
+$$
+This equality holds for every finite $N$. Normalize $W$ by $u^{-1}$, once only. This does not change any of its orbit lattices. We use $M(F)=A_0(F)_p$ for each intermediate field $F$, and write the norms on these lattices additively.
+
+## One step of physical division
+
+Put $k=\mathbf F_p$, $d_0=\dim_k\mathrm{Sel}_p(E/K)$. For every elementary abelian quotient field $F$ of $U$, with group $G_F$, one has
+$$
+ \dim_k (M(F)/zM(F))^{G_F}\le d_0 .
+ \tag{1}
+$$
+Here is the local verification. Global $z$-Kummer, with $A_0[z]$ identified with the diagonal $E[p]$, maps $M(F)/z$ into $H^1(F,E[p])$. Its values belong to the ordinary finite Kummer subspaces. At the original regular ramification $q_0$, the local residual group vanishes, also over a $p$-power residue extension: the Frobenius eigenvalues have prime-to-$p$ orders and neither is one, and the residue-size eigenvalue for the ramified local line is also excluded. At the new regular primes the same assertion applies. At good unramified places for the extension $FJ_0/F$, the local elliptic norm is onto, by finite-field Lang and formal trace, including at $p$. Local Tate duality gives vanishing of the restriction kernel in local Weil–Châtelet. For the cyclic local algebra this says that each sum-zero point is $(s_0-1)B$; its diagonal $z$-Kummer is the ordinary $p$-Kummer of minus the trace of $B$. The split algebra has the same formula. At the two fixed bad rational primes the residual local groups vanish for the allowed large $p$ and over these $p$-extensions (a nonzero finite module for a $p$-group has nonzero invariants, and the fixed component groups and potential good inertia have prime-to-$p$ orders). For descent from $F$ to $K$, restriction on $H^1(K,E[p])$ is an isomorphism onto invariants, since $E(F)[p]=0$. All ramified primes for $F/K$ are regular. At the unramified good primes the same norm and local duality reflect the finite condition. This proves (1). Equivalently one can use the explicit usual reflection and diagonal Kummer formula for the same marked array. All global divisions by $z$ below are unique in the completed point lattice since $A_0(F)[z]=E(F)[p]=0$.
+
+Every finite $k[G_F]$-module $B$ whose invariant subspace has dimension at most $d_0$ embeds in $k[G_F]^{d_0}$. Choose linear functionals $\ell_j$ separating the invariants and use the maps $b\mapsto\sum_g\ell_j(g^{-1}b)g$. Their joint restriction to the invariant subspace is injective. A nonzero kernel would have nonzero invariants, since the augmentation ideal is nilpotent.
+
+Let $G_F=k^n$ and $Q\in M(F)$ be an actual completed point with $N_{F/K}Q\in zM(K)$. Embed $B=M(F)/z$ as above and let $f_j\in k[G_F]$ be the coordinates of the image of $\bar Q$. Since $N_{G_F}\bar Q=0$, one has $\sum_g f_j(g)=0$ for every $j$. For every desired $h\ge1$, provided $n$ is sufficiently large in terms of $h,p,d_0$, there is a rank-$h$ quotient $\phi:G_F\to k^h$ on which all the group-ring pushforwards of the $f_j$ vanish. To check this, successively choose the coordinate linear forms $v_1,\ldots,v_h$ of $\phi$. For each $j$ impose
+$$
+     \sum_g f_j(g)\prod_{i=1}^l v_i(g)^{b_i}=0
+        \quad(0\le b_i\le p-1)
+$$
+at the $l$th stage. The constant equations and the equations with $b_l=0$ are already satisfied. The others are homogeneous equations of degrees $b_l$ on a fixed complement of the previously chosen forms; their total degree is at most $d_0 p^{l-1}p(p-1)/2$. If the complement dimension is larger, Chevalley–Warning gives a nonzero simultaneous solution, so the new coordinate is independent. For example $n\ge h+1+d_0 p^{h-1}p(p-1)/2$ suffices. At stage $h$, the monomials with each exponent $<p$ span all functions on $k^h$, so every fiber sum vanishes, including the zero fiber.
+
+For $H=\ker\phi$, multiplication by $N_H$ in the ambient group ring reads exactly those fiber sums at every group element. Thus $N_H\bar Q=0$ in $M(F)/z$. Let $F'=F^H$. The genuine norm $Q_1=N_{F/F'}Q$ in $M(F')$ restricts to $zM(F)$; its $z$-Kummer restriction is therefore zero. Since $E(F)[p]=0$, global restriction on $H^1(F',E[p])$ is injective, and $Q_1=zQ'$ for a unique $Q'\in M(F')$. In particular $N_{F'/K}Q'=z^{-1}N_{F/K}Q$ in $M(K)$.
+
+## Primitive norm, faithful point ranks and saturation
+
+Apply this step $w_0+1$ times, choosing the successive input ranks backwards from $k_0$. This takes finitely many new regular marks for each $k_0$, all in the single initial field $U$. It gives a quotient field $V\subset U$ with $G_V=k^{k_0}$ and a true completed point $P\in M(V)$ with
+$$
+                 z^{w_0+1}P=N_{U/V}W,\qquad N_{V/K}P=T_0 .
+ \tag{2}
+$$
+The $O[G_V]$-linear orbit map $O[G_V]\to M(V)$, $1\mapsto P$, is injective modulo $z$. Indeed the only simple submodule of $k[G_V]$ is the line $kN_{G_V}$, whose image is $T_0$ modulo $z$ and is nonzero by $z$-Kummer restriction from $K$. Thus the orbit lattice is saturated and free of rank one over $O[G_V]$.
+
+For each $v\in G_V^\vee$, let $H_v=\{s_0^{-v(g)}g:g\in G_V\}$ in $\operatorname{Gal}(J_0V/K)$, and let $C_v$ be its fixed field. Put $T_v=N_{H_v}P$, viewed as a point of $E(J_0V)_p$ by identifying $M(V)$ with its $s_0$-norm kernel. It lies in $A_{C_v}(K)_p$. It is primitive: in $M(V)/z$ it equals $N_{G_V}P=T_0\bmod z$ because $s_0=1\bmod z$. A $z$-division in $A_{C_v}(K)_p$ would give one in $M(V)$. The same calculation gives the precise residual class. Restrict to $J_0V$ and apply elliptic $p$-Kummer to $(p/z)T_v$. Since $T_v-T_0\in zM(V)$, this gives the same value as $(p/z)T_0$. The diagonal $A_{C_v}[z]\simeq E[p]$ identifies it with the restriction of $\kappa_z(T_v)$. Global restriction is injective. Hence at the common level the Kummer classes are literally equal; removing an absent mark multiplies by its explicit Euler unit.
+
+In (2) the left side after $N_{H_v}$ equals $z^{w_0+1}T_v$. The right side is the complete trace along the kernel of the character with value $\zeta_p$ on $s_0$ and values $\zeta_p^{v(g)}$ on the new coordinates, applied to the original $(s_0-1)Y$ with the common normalization. At the minimal conductor one removes only the listed split Euler units. The complete faithful projected point on $C_v$ is therefore nonzero and has the original depth. Apply the short-circle rank and finiteness proof to this finite-order anticyclotomic character: the complete Heegner input is nonzero, and the extra ramified primes all have zero residual local cohomology. It gives $O$-rank one for $A_{C_v}(K)_p$ and finite usual $p$-primary Tate–Shafarevich group. Over $\mathbf Q_p$, the faithful-$s_0$ component consists exactly of these $|G_V|$ rational character orbits, one for each $v$ since the value on $s_0$ normalizes representatives. Thus $\operatorname{rank}_O M(V)=|G_V|$. The saturated orbit already has this rank, proving the entire equality
+$$
+                         M(V)=O[G_V]P .
+$$
+The same rational isogeny decomposition, applied to the usual Selmer groups, also proves that the entire $\Sha(A_0/V)[p^\infty]$ is finite: every displayed faithful factor has Selmer corank equal to its actual Mordell–Weil rank. This finiteness assertion is invariant under the rational isogenies in the decomposition.
+
+For every subgroup $H\le G_V$ the lattice is a direct sum of regular $\mathbf Z_p[H]$-modules. Hence $H^1(H,M(V))=0$ and its norm to $M(V)^H=A_0(V^H)_p$ is onto. By inflation–restriction the $p$-primary kernel of $H^1(V^H,A_0)\to H^1(V,A_0)$ is zero: the relative kernel is $H^1(H,A_0(V))$, whose $p$-part is computed on its $p$-completion as the point group is finitely generated. In particular every class of the fixed $\Sha(A_0/K)[p^\infty]$ remains nonzero on these selected extensions if it was nonzero initially. The construction selects the quotient $V$. A prior requirement that a designated direction survive in $V$ imposes additional equations on the fiber sums.
