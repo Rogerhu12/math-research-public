@@ -185,3 +185,12 @@ finite_angle_ultra全文核原cf8e49七件和真实3官档15514922143：q0779dd1
 任源伙伴d′=d+a nΔ，U·d′=N·d+a(N·n)(Δ−df·d)，两符号球⇔|d′|4ν−4τ²(U·d′)²≥0最高6。反序取伙伴自身U/ν/df，源不可代替；零物理弦额外collision不以多项式0通过。短弦的Δ−df·d和reverse分别用∫(1−s)/∫s实际Hess余式，沿圆柱边界根分片，旧两矩完整保。所有被记录的旧物理点/伙伴/clock同一幅s取a=w(t)s，全根分区若精确给有限判定；现浮根仍须实体全回读，坏父目标可行集允许空。
 
 第一腿loaded端固定、第二端可动且共同middle两clock0，w=O(t²)仅在本来有first-image证的支保持首速证；全实体双腿和新端D/两O3回读。ambient可逆只继承已证embedding，不把有限坏父的曲率读数当reach证。证明同样允许非单位真dyadic方向，只需精确df(n)=0，实际实现避免以浮近正交冒全diffeo。
+
+
+## 2026-12-01 — H93旧八次真39/32/16与同体全D后的厚度
+
+<!-- reviewed-publication-key: r935-three-actual-transverse-clock-returns-on-the-earlier-octic-and-their-whole-diameter-defects -->
+
+根全文核88df498note和job142801328059 actual CROSSED_CLOCK_RETURN：run46691910519/headd337e0dd1213d31391a72748c954bf7b14147176，原分枝0真2与3真6及同g单独equatorial种分别续，新接受39/32/16。首η.6030950285865639/heldκ1.0200556610734008/球−.008205043613802143/样材.2649501947767454，按该同体wholeD半径后κ1.5149317278656516/球−.8164351929037685、材比.17835414009722583。32η1.293913679598317/wholeκ2.7482897594516102/材比.10484245309041666、Jacobi flag True；16η.9279048376977168/wholeκ3.884170519116372/材比.055827429123405894，stdout False仅Jacobi flag，另equatorial witness在原archive保留。
+
+新prep实print11427223109ns，三个续算累print1933943349156/2924981948243/3349285357518，最后complete save在末print之后；精确closing由下一真实恢复读summary，不以print或wall time顶替。官15515433977/257834B/SHA52de231450f103b2980832bb4524e4e0b9f5982ce66382012d36c07c5942754b于17:27:03正式上传。旧H91/static/oblique各原费用独立只读，两个H93(octic/projective)输入不混；各支全时空g/reach/幅仍未成。

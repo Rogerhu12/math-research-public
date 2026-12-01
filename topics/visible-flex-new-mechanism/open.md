@@ -122,6 +122,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H98同一有限幅](results/R935-a-common-physical-shear-step-for-the-curvature-and-contact-partners-of-the-projective-centerlines.md)：全ambient shear的ν>0、detI′=detI·ν，双主κ帽等价三真多项式6/4/8次，双符号法球为6次；每一旧label/load/伙伴同一步幅交区间。源/反序各用真normal/grad，极短弦保两Taylor矩，零弦另拒；浮根只提案，真H94九步/保像五步原全体再读。
 
+- [H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md)：官15515433977，同a5741028，首39η.603095/样材.264950但整比.178354、wholeκ1.514932/球−.816435；32保Jacobi首像，16用另equatorial机制，stdout Jacobi False不否定后者。新prep11427223109，末print3349285357518不是closing，后继官读补；各完整两腿q分别继续。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

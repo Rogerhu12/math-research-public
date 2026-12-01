@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:39:40 UTC / eb32122d61b3b715c346bc4d719b86c1857363dc**。
-私库最近实际终端 pull 为 **2026-12-01 17:39:40 UTC / 5ba56dff4af675c36992c3ad4a17ed34a197a9ae**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:39:45 UTC / efec5b4f46f50a7c99ee73cb72a76ee9147dd04d**。
+私库最近实际终端 pull 为 **2026-12-01 17:39:45 UTC / 2a9920decd6a5fafbf22dfb54d0262a15b92dfd8**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H91八次g真2/2/0/6/2](results/R935-five-returned-rational-trajectories-of-the-octic-material.md) ga5741028…/15509006477，完整2/6严材.139584/.068906且球负；末print1815120551283ns非closing，H93读同档prep/末费。原H84真6/6及费保原note。
+[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028…，46691910519/15515433977；首39η.603095/严材.178354/wholeκ1.514932/球−.816435，32保Jacobi像、16另equatorial。新prep11427223109ns，末print3349285357518非closing待官读；旧H91真2/2/0/6/2和原各q保note，旧final1815120684502+prep7552075016已只读。继续各真实体，不迁两幅。
 
 [H92新八次g真6/6](results/R935-a-positive-secondary-eigenvalue-and-the-physical-cost-of-fifth-order-cancellation.md) g8d119a6e…/15508651380，新817954852940ns；k13/index1真整盒λ>0，primary/C3/第五面未证。自由6 η.462328/严材.09500020/κτ2.282536/球负，保护6巨大场失败；接两真6做空间饱和及新primary面。
 
