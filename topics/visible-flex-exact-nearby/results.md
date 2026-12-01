@@ -556,3 +556,5 @@
 - [Complete physical low head on all 141 radial grid jobs](results/R321-complete-physical-low-head-on-all-141-radial-grid-jobs.md)：48负375168与93正213948原列格全mask相等，首根/142负/2371正pilot/每列taper/终端两组完整回入。真低头偏差<.708221676、逆<3.427260，真左高<.621088537、各mean<.644205223。
 
 - [Selected negative root subtraction on both complete high domains](results/R322-selected-root-subtraction-on-the-original-and-changed-high-domains.md)：同一δ*公共Λ在两套原根右式均单次齐次；旧图整高<.004748920，raw<.012485718，新GΓ整高<.001936950，raw<.006478691，两组均含所有∞。
+
+- [Complete strong low-to-high waist column after the true head inverse](results/R325-complete-strong-low-to-high-waist-column-after-the-true-head-inverse.md)：真低odd H^{1/3}源tent、独立mean和高stable同一energy disk，加真实强WPL两条源路，全正负/PDE/taper/height/终端/完整mean真左高<.144634211，右真实96头逆后<.495698957。

@@ -160,10 +160,10 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 10. 2026-12-01 当前真正剩余任务
 
-[本节至R280的完整记录](https://github.com/Rogerhu12/math-research-public/blob/53805e8bb4708f3727fc725f384b61dc81678349/topics/visible-flex-exact-nearby/open.md)保旧§10及全部历史支持；§1–9、所有原失败/参数/范围和完整义务继续有效。
+[本节此前全部记录](https://github.com/Rogerhu12/math-research-public/blob/c854043b884730a22e353696bce2c7ba575b6669/topics/visible-flex-exact-nearby/open.md)及其递归历史保旧§10；§1–9、全部原参数/失败/lost/unknown/范围和未付义务继续有效。下列只更新实际入口，不重复科学。
 
-1. R242真normalized低lift及R260完整96⊕∞/Θ/两mean/ν/ports/双反馈不删。R280全25job raw1.038063/mean .792390只是wide upper；R283把4真signed方向保在方程，补空间raw .299732/mean .229452，全部32stable仍在补空间。R287直接合成4方向真实正体源已取得33格，R291真4×4 Gram继续；四DQ(Q⁺L)未付部分必须保。新增12完整CI jobs进入R289，未入账不消费为门。
-2. R281/285已把新GΓ的真正97 gauge/角/完整SW基准、低跨界、two means及finite row operation闭合，坐标+free腰端<.468285598。R286同一free trial真root两行/pre-J rank<.222150623及全部2549 seam<.000001739619，总<.690437961。真实ordinary/nonlocal/独立mean源、e⁺PC−PFhG、正耦合及finite列仍独立；原R252旧G坐标/门不能无证移用。
-3. R284同固定线性selected CG的共同flux精确消去含一次差height；原G规范全自然CG原≥8625 .130、≥8700 .093、≥8749 .075。原97..8624以及新GΓ接收仍待。R288将97..100真实stable双sign/root maps放回原R200 32列，同一真实联合径向残差仍付；R266原四列负传播只从未成功格接续。
-4. R276真正全正侧unforced t1存在，R282小H8指定偶根/compact upper-semicontinuous graph和有限readout跨面连通纤维已证；Γ是无限indexed设计，有限纤维不是全metric固定，也不提供单值连续弧。其余负侧、腰、period、完整同态选择继续。
-5. 最终ν*/Γ*/η/metric仅一次冻结，Robin/scalar/phase/normalizer/高腰/两mean/位置period/frame/两regular cap须同解，再交README全部C²精确闭族/握窗/held/δE/reach门。子问题完成后继续实际未付项。
+1. **低物理列已全覆盖。** R314新真实lift独立证明原输入chart逆<.140673；R321全48负/93正、375168/213948原列格与全部root/142负/2371正pilot/逐列taper/terminal/height/两mean齐后，96头逆<3.427260。R325真实强根/自由mean/全stable/全负source接收使完整low→真左high在同头逆后<.495698957。继续同一完整96⊕∞/ΘΓ、high→low、高内、两mean/ν/phase/边界Schur，不能只消费已成一个方向。
+2. **高负侧继续全原域。** R316真selected Λ逆<1.374329只替原对应因子；R317九自然front和完整106∞、R322新图整负根扣除high<.001936950。R320坐标+free腰、两根、全seam、整2549有限无穷与2548全无穷已付subtotal：无新增普通轴<.910474767，保7原轴<.589139082。仍须2548有限、其余全外负域、正接根及所有保留原轴的完整双向finite；R309/R313新有限试探宽上界不授门。全外域新试探须从真实完整状态/primitive/mean/所有seam逐式收费。
+3. **正耦合继续同一全图。** R288/308全32stable与97:100四真自然输入、R319新GΓ/T97四真有符号行整joint<.967338，原99入有限后补<.062269，原99仍保完整双反馈。R292原signed c³²联合负传播只续未完成格，其内已有−P_FhG不得另加R322。原G的R284尾不能替新图；完整新GΓ的CG全部natural、近中原频、独立selected height一次、两mean、反向low仍各按真算子结算。
+4. R276全正unforced t1与R282小H8根紧图/有限readout continuum保原scope；Γ1/Γ2是无限indexed设计，有限纤维不等固定metric，也不给单值连续弧。真正全core/参数与未知高入口、非线性同态迭代和连续选择继续。
+5. 最终ν*/Γ*/η/metric仅一次冻结，Robin/scalar/phase/normalizer/高腰/两mean/位置period/frame/两regular cap须同解；再消费原geometry同η0全core+caps C0≤1e−4及|δν|≤1e−5，交README全部C²精确闭族/H内部逐点固定/held/δE/reach。只有全标准实际完成才收尾。
