@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:20:54 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:32:11 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至9871fb32835b4a5dcbcede83e0047367500b4389；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至8d3f29be3e8684494338673726b99b91df4107fd；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
@@ -24,6 +24,8 @@ R241真实terminal bridge b_t=(1−t)b_b+t b^sp(Z)连接Qb；所有内cut门移�
 R244新原角逐点域只有component-sup和5.6e−7或t1；真oriented form>.82Hb，mean<6.667889e−9、端Z<5.52e−10。R243逐点Lipschitz、有限GN链和dyadic核替代未知Wiener控制，H6 compactness/degree保；未用任意raw状态DF逆。
 
 R246两原pinned bridge都得到共同s0>0：每个s∈[0,s0]原cut支或新pointwise split支各自同源同起点续；用全零集uniform H6紧性重付mean/端/slope三strict门，端Z<5.9e−10。仅正长度小s区间的原替代，不称t1、固定Γ族或宏观幅值。
+
+R247在整个真外域给新constant-input旋转试探、两端完整height/physical行差及全z>0的Airy误差和导数，真实λ与Z顺序保留。leading行多一阶输入衰减，genuine输入factor<1.018；level-set仅无物理导数L2，不偷作负阶乘子。整源/端数值尚待。
 
 ## 同一对象及全部完成门
 
@@ -51,8 +53,8 @@ R176/R198完整半球/镜像aux，aux incoming非prescribed；R180先匹配两ba
 
 三代理持续真正侧、实际全腰、完整物理供给。每条完成结论单独commit/push；所有ν/height/phase/normalizer/第四Robin/腰/Γ/位置period/两regular cap/tame迭代必须同解。继续open真正剩余任务，只有README全部标准成立才收尾。
 
-CI pilot run46635743898/1（event d83bb60510930daa342bc6ab0fb680e3eb26b9cb）首[32,40) job142601635850成功且根全收8格source/chain/terminal，两raw组<1.853341e−9/6.123756e−10。其余[256,288)、[1536,1568)、[3008,3040)仍运行；本地仅3040..3045六完整格，后续空/被杀不消费。新full-grid run46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）已运行48独立job、每job≤64格、顺序四组32列，精确覆盖余2931格×128=375168列格；排除原0..31及上述所有pilot/local142格，含3046..3072。全16并发；源/规则锁不改pilot，每25分钟实际pull比对。源码输出只日志，完整terminal收回才记科学结论。
+[原CI全部分片/历史及环境中断记录](https://github.com/Rogerhu12/math-research-public/blob/268235731253942dbea0b047797fe103ffc0a606/topics/visible-flex-exact-nearby/HANDOFF.md)保留。negative pilot46635743898/1中[32,40)、[3008,3040)完整8+32格已根全核；另6本地格3040..3045待独立ledger整合，1536..1567成功待收，256..287状态待核。full-grid46639875865/1覆盖余2931×128=375168列格，48job/16并发，排除142既收/在跑格；完成日志/terminal前不消费，锁源不改。
 
-11:53UTC环境重连，仓库与workspace文件保留、旧终端会话及/tmp失效，立即重建CLI并继续纸证/CI。旧可重算9份summary按原hash退回历史，详notes/2026-12-01-nine-generated-summaries-history.md；不删证明/过程/失败，当前运行锁源不动。
+positive prefix46642429524/1的四pilot2368列格均success，完整decoded logs已根接收并SHA，正在全链/全部fee审；本地(63,64,125,128)3列格已有完整receipt。余213948列格网格待pilot接收后发，原R235 cuts不变。只入source/proof，不入可重算输出。
 
-Positive prefix新四pilot覆盖2368列格：(32,40,0,32)、(256,288,96,128)、(1536,1568,0,32)、(4384,4416,0,2)。与本地已收(63,64,125,128)三列格不交，全在R235真cut之前，余213948列格。首1374B完整row/1506B receipt已根重哈；四pilot仅完整terminal才消费。当前negative/full-grid锁文件不改。
+物理全域必须显列：ra=.2381968742994、rc=.2383930596021344之间67原格尚未由R245覆盖；R245只[rc,r*]。外域[0,ra]完整free源/非局部/mean、ra真cut跳、腰端真比较各付。原2549 seam可继承需连续新差证明。根为e_PC⁺−P_F hG加独立Δ_h(a)；CG正平方→负WPL整耦合是另一未付项，不能只付negative ordinary。新R249端/新R253全反馈正核对，未预消费。两仓至少每小时pull仍执行；九可重算summary按history note退回已存Git历史，不删证明或失败。

@@ -167,3 +167,5 @@ R229保正确units：raw Cphys≤5.5充分，已归一完整物理高作用须<.
 R240已在新独立内截面seed上核94步、actual Γ₂、Nash与full-long返回：新b^sp(Z)真实存在且H23 L2列≤2^-31223222；不认旧Γ。R241用b_t桥删内cut门，R243完整逐点Lipschitz引理让R244再改为唯一原角component-sup和5.6e−7退出或t1，mean/端和H6 compactness重付。R246供两个原pinned bridge共同s0>0，每个s保自己的实际构造。继续排这唯一幅值退出，或另证t1；旧R214/R219数值不得外推新解域。
 
 R176/R198 aux半球、R201 Fix(UR)、R212有限腰、R215 reference全线性逆与R220内域正则仍不替实际非零全边界逆。最终同一M/g/C²连续精确嵌入族、同ν*/Γ*/η/metric一次冻结、全部frame/period/两cap、真静开H、像集held≥.05D、含反射δE>0、reach≥.03D须同解；只有全README标准完成才收尾。
+
+R247已给全外域常输入旋转和两端真差的解析恒等式；真λ/Z/mean/physical derivatives全部保留。只得输入factor<1.018及Airy差多一阶，整源、ra跳、腰端与67格[ra,rc]仍需实付，不以此消Cphys。
