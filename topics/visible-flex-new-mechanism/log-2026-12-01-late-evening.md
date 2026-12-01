@@ -665,3 +665,10 @@ e51a255cad68240705d3cf1d5d60b55d3b055057由root唯一全文独审通过。真实
 <!-- reviewed-publication-key: r935-seven-new-physical-changes-in-each-of-the-eight-returned-spherical-octic-fits -->
 
 root全文核3a91c038及两个原job143018276581/143018276894全部八个REOPENED_SPHERICAL_PATH_RETURN真实行、费用和官方上传回执；两组新7/7/7/7确为有限物理改形，非D包细分数。pair0官15544181035/799340B/93e0549e40232733779691e1df86f76539ac610aaf13273bcc90c47da23a770d，225045131893ns；pair1官15544841084/759893B/9d2f20e26b0bfc9d6a3d107a2b370fd902dc69ff7dfc3e3ac7a9613d5f279e13，241287315898ns。头c5a41e335b5e1d410b8b3013917af5e9aaa6b076，各旧118502715917/116257191300ns完整保。两张表先held后saved不能颠倒；protected2/3仍小材，free0/1材sample过但strict lower未到.3且厚失败；任何不足目标的lower不当upper排除。初物理端是protected leg0/native1，当前allload peak不自动指定该端；继续各实际保存q/phase，不宣称全题闭合。
+
+
+## 2026-12-01 — 有限多项式弧加任意正横缩放的严格刚性
+
+<!-- reviewed-publication-key: r938-rigidity-of-finite-polynomial-arcs-with-one-positive-transverse-scale -->
+
+97925ab2由root唯一全文数学审及两个实际实现关键函数核。选真非零横切定h=λ²的有理延拓；清分母的所有真切向恒等在整个实轴成立，ker dz的正g迫h>0，于是每个轴向导多项式全实有界而恒定。各横投影秩1/2均给复多项式b_p，b_p bar b_p同P且b_p(s*)=1的谱因子有限；材料连通及系数连续迫公共b，再积分只得刚移。rank切换、极点及时间无需可微均覆盖。真world为四Bernstein控，AllTimeArea弦轴/anchor在一整个轨道固定、正标量含任意隐根，确实在适用类。额外C1系数紧/正scale uniform limit才推幅度趋零；未声称任意近似或提高degree均不行。已与普通无scale多项式、H87及Fourier≤2旧结论区分。

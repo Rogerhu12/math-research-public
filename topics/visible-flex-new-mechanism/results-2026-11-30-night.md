@@ -602,3 +602,5 @@
 - [原g刚芯与真宽体端余量](results/R940B-exact-original-metric-disks-on-the-wide-returned-sphere-with-complete-endpoint-budgets.md)：正面积全时精确、其余全曲面条件继续。
 
 - [H112八原g实体的各七真步](notes/2026-12-01-r935-seven-new-physical-changes-in-each-of-eight-spherical-octic-fits.md)：两个原日志/官档全核，各端证与费用分开保。
+
+- [有限多项式弧加任意正横伸张的全刚性](results/R938-rigidity-of-polynomial-arcs-with-one-positive-transverse-area-stretch.md)：覆盖实际Cubic表示，需改真实时间表示。
