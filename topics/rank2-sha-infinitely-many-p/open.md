@@ -131,3 +131,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 原输入已加强为整个p^B层估价：同一A_(p^(B−1))的v≥2B+log_p|Sha[p^B]|。只需无穷p各存在某B满足v<4B即可whole有限，v≤2B+1即可whole为零；原h_(p²)估价2或3均充分。C₂任意有限非零估价又界整个Sha阶≤p^(vC₂−2)。需原g的实际估价上界或C₂非零，有限阶存在和改选unit仍不能代替。[完整证明](results/R1082-one-complete-supersingular-critical-value-bounds-the-full-usual-selmer-group-at-every-prescribed-integral-depth.md)。
 
 原完整div g的有限Gaussian算术augmentation解释已排除：显式L对每个拉回eigenα，原值24h(n₀²−n₀)非零，故不能以任何有限差分分解解释其真实Mellin二阶零。该L在研究p塔不有界；当前仍需原completed二阶的非零，有限除子专化不直接给它。[完整证明](results/R1082-the-full-marked-robert-divisor-survives-simultaneous-arithmetic-specialization-under-every-prime-to-conductor-gaussian-pullback.md)。
+
+不同新t的次有限比例已把实际norm域完全分开：δ_JZ在每个pure C_i消失，在所有含两个不同rho的mixed degree-p图域存活。不能把pure的point norm搬至mixed图域。实际Xi−Xj给mixed图域的z^(e−2)T_J norm，须保该精确费用再找同源配对。[完整证明](results/R1082-distinct-second-finite-readings-separate-the-actual-norm-fields-in-an-inert-pencil.md)。
