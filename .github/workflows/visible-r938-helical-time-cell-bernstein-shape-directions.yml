@@ -1,0 +1,115 @@
+name: R938 whole-time-cell helical shape corrections
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/request-r938-helical-time-cell-bernstein-shape-directions-20261201.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-helical-time-cell-bernstein-shape-directions-20261201.json
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_and_horizontal_layer_directions_on_a_graded_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_rounded_material_strip_and_its_whole_cartesian_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_closed_arclength_phase_on_the_complete_stadium_section.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_spatial_directions_on_the_complete_rounded_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_circular_helical_tube_and_the_shared_area_and_curvature_density.py
+            /topics/visible-flex-new-mechanism/scripts/r938_all_cartesian_controls_and_the_helical_axial_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_full_spatial_metric_curvature_and_helical_shear_direction.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_closed_helical_sphere_to_its_own_fixed_initial_form.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_whole_unit_sphere_rotations_and_their_real_closed_polynomial_primitive.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_rounded_helical_sphere_with_full_two_rotation_and_cartesian_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_mixed_helical_metric_and_geodesic_direction_with_moving_transverse_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_helical_sphere_with_two_real_nonplanar_transverse_modes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_integrated_two_jet_normal_chords_on_genuinely_distinct_helical_material_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r938_spatial_spin_and_eighteen_cartesian_section_modes_on_the_helical_plateau.py
+            /topics/visible-flex-new-mechanism/scripts/r938_integrated_ordered_balls_after_spatial_spin_of_the_helical_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_spinning_nonplanar_helical_shell_and_its_complete_cartesian_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_axial_mixed_curvature_and_sphere_directions_for_the_spinning_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_true_85_step_helical_end_with_section_and_center_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r938_all_real_helical_geodesic_latitudes_their_binormals_and_true_cross_section_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_complete_weighted_binormal_equation_to_both_sides_of_the_helical_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_mobile_helical_sections_with_the_fixed_metric_frenet_equation.py
+            /topics/visible-flex-new-mechanism/scripts/r938_coupled_interval_positions_and_frenet_updates_on_the_mobile_helical_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_81_update_helical_shell_with_two_moving_nodes_and_an_open_interval.py
+            /topics/visible-flex-new-mechanism/scripts/r938_finite_curvature_and_ordered_ball_polynomials_for_registered_Cartesian_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_free_chord_comparisons_and_both_rigid_parities_on_the_entire_material_sample.py
+            /topics/visible-flex-new-mechanism/scripts/r938_piecewise_cartesian_positions_from_two_complete_helical_endpoint_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r938_all_fraction_metric_minors_and_ordered_short_chords_of_the_moving_keyframes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_physical_keyframes_of_the_fitted_helical_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_helical_shell_by_refining_its_complete_cartesian_position_path.py
+            /topics/visible-flex-new-mechanism/scripts/r938_independent_local_cartesian_jets_on_the_actual_helical_contact_disks.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_148_change_helical_keyframes_with_local_gauss_and_contact_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r935_gauss_principal_pairs_and_joint_cartesian_jet_recovery.py
+            /topics/visible-flex-new-mechanism/scripts/r935_whole_core_sparse_cartesian_spline_differential.py
+            /topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r932_common_closed_phase_flow_and_visible_stationary_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r925_complete_time_flow_and_actual_metric_at_fixed_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r912_displaced_circular_meridian_and_folded_sheet.py
+            /topics/visible-flex-new-mechanism/scripts/r925_complete_marked_shell_and_both_ordered_phase_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r932_released_two_hard_ports_and_whole_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r926_stationary_nonaxisymmetric_cap_and_both_normal_partners.py
+            /topics/visible-flex-new-mechanism/scripts/r925_nonrigid_mixed_harmonic_waist_and_asymmetric_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r912_two_whole_caps_and_one_free_connector_at_fixed_material.py
+            /topics/visible-flex-new-mechanism/scripts/r912_entire_displaced_and_folded_closed_shell_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r912_original_three_component_material_on_the_whole_connector.py
+            /topics/visible-flex-new-mechanism/scripts/r885_whole_closed_shell_and_budget_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r885_true_parallel_cap_world_and_polar_registration.py
+            /topics/visible-flex-new-mechanism/scripts/r938_time_cell_shape_derivatives_of_the_helical_normal_curvature_and_ordered_ball_polynomials.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_keyframe_shapes_from_the_actual_helical_contact_time_intervals.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Receive the common material and both spatial inputs
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json
+          from pathlib import Path
+          req=Path('topics/visible-flex-new-mechanism/computations/request-r938-helical-time-cell-bernstein-shape-directions-20261201.json')
+          assert hashlib.sha256(req.read_bytes()).hexdigest()=='9ad28e591a22f9fa50c59bc0949659431d2a3f30ce051b093cf93026bb9edd5b'
+          for name,digest in json.loads(req.read_bytes())['source_sha256'].items():
+              raw=Path(name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest,name
+              ast.parse(raw,filename=name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Receive the complete contact-keyframe return and its original nonlinear endpoint
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15447934337/zip > helical-contact-parent.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15442339593/zip > helical-endpoint-138.zip
+      - name: Fit the whole closed sphere
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_joint_keyframe_shapes_from_the_actual_helical_contact_time_intervals.py' 'topics/visible-flex-new-mechanism/computations/request-r938-helical-time-cell-bernstein-shape-directions-20261201.json' helical-contact-parent.zip helical-endpoint-138.zip r938-helical-bernstein-shapes
+      - name: Retain the actual spatial coefficients, source labels and exclusive costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-helical-bernstein-shapes-${{ github.run_id }}
+          path: r938-helical-bernstein-shapes/
+          if-no-files-found: warn
