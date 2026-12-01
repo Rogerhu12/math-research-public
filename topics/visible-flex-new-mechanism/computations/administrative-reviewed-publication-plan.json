@@ -1,0 +1,104 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r938-four-actual-physical-updates-of-the-compact-reference-with-the-two-restored-endpoints",
+      "message": "R938: record four actual compact-reference updates and the original two-update closing cost",
+      "map": {
+        "notes/2026-12-01-r938-four-physical-updates-and-an-interior-area-map-after-the-compact-reference-recovery.md": "807abdc57f27c255f10751f88fe766f6337a89da"
+      },
+      "title": "h0原真2后又真4及前费378952032386",
+      "hLabel": "共材真7/独立h0真2",
+      "h": "[h0恢复后真4](notes/2026-12-01-r938-four-physical-updates-and-an-interior-area-map-after-the-compact-reference-recovery.md) 46699726784/15517467768，4/79/24、3纯形+1耦合、25→26图；新646184566284ns、原真2费378952032386。η1.785050/κτ2.079693/球1.976774，端未动保各严两幅。原g4182bbaf不换；初端κ约1.658仍坏，后继须松两真端并重包D/两幅。原wide7全态费保notes。",
+      "open": "- [h0恢复后真4](notes/2026-12-01-r938-four-physical-updates-and-an-interior-area-map-after-the-compact-reference-recovery.md)：15517467768，4/79/24、新646184566284ns，原2步378952032386只读；η1.785050@.875/κτ2.079693@.32/球1.976774@.22。双端0移保各严幅，初端本身仍厚度失败；继续同时松初/末真XYZ，冻结原g，newD/两幅重证。",
+      "log": "根全文核807abdc及job142829563795实际R938_COMPACT_TWO_CONTINUATION_FINAL和分次两网读：run46699726784/head50af1a8fa1b99ad7eebc6d1e0bb9575ed4de45a9，4新物理（3pure/1coupled）、1materialmap、25→26、79试24访，exclusive646184566284；原failed h0真2旧费378952032386/42试15访实际恢复，不重算。q653f6afa6da53b6389075540ef892e837554afddd563393f236e32e96b8c2409，官15517467768/103550B/SHA24724333217b7043010ab639423b58b469eda7e993f75631110e82209c1ad94f。\n\nη1.81773547→1.78505007、κτ2.08327333→2.07969263、球1.98401748→1.97677376，真实末峰.875/.32/.22；minimum.45783836917880544、finite coincidences0。两端physical/marked displacement均0，原有向D/δmat/δE三分数与qualified true全在note，仍非连续g/reach。原初端κτ约1.658/球约1.685若继续锁定绝不可能达全时门，已将初/末XYZ同时放开要求交后继；新D和两幅必须随同体重取，不跨g承袭。"
+    },
+    {
+      "key": "r938-the-actual-two-grid-area-start-and-its-single-terminal-frame-comparison-error",
+      "message": "R938: preserve the actual two-grid area setup and its terminal-frame shape error",
+      "map": {
+        "notes/2026-12-01-r938-the-first-implicit-area-grid-read-and-the-terminal-matrix-shape-error.md": "e205917f0ca3019546e58b839a5470e5ef04bbc7"
+      },
+      "title": "Cubic3面积初读实存两网、末矩维度错误",
+      "open": "- [Cubic3面积首读失败](notes/2026-12-01-r938-the-first-implicit-area-grid-read-and-the-terminal-matrix-shape-error.md)：46704298369/15518450025已付两网、扩展字典/paddedq/细账；0试0新步，drift把全时间控制张量误收为单末矩。old whole-time尚未算，不能称复用；恢复真q[-1]比真末表、原两网逐条复用后继续首次时间包。",
+      "log": "根全文核e205917note及actual142846030949 traceback：head4b32898b682d7a94322c4cdfd2bad2ccb8a8abbb，17:33:52 endpoint→drift→size strict zip第46行不等长。op.terminal给单ncoeff×3，而入口initial3给全ncontrol×ncoeff×3；主循环0试0新接受。官15518450025/626318B/SHAad0f68b47f9b93270eba4006c5bf19bdf5c0f80b2eec2ee22f68803a9db962e8已上传。\n\n实际保存扩展centers、完整padded controls及两网所有选时rows和itemized fee，旧console没有exclusive；原费下一真正恢复读原账，绝不拿约80秒walltime代替。whole-parameter比较在错误之后，旧并未支付，先前工作短讯提早说已付已改正。原Cubic3双幅结论范围原样，不将setup异常当几何排除。"
+    },
+    {
+      "key": "r938-restore-the-paid-area-grids-and-compare-one-actual-cubic-terminal-frame",
+      "message": "R938: resume the paid area grids and compare matching physical terminal coefficient matrices",
+      "map": {
+        "scripts/r938_resume_the_actual_cubic_area_setup_with_a_single_physical_terminal_frame.py": "04f6510ac772baf8b796ef17359c971d2ba463c6",
+        "computations/request-r938-recover-the-two-finite-physical-grids-and-compare-the-actual-terminal-frame-20261201.json": "e14aeca90a620cd9d16267b4d3abdd1d9b87f795",
+        ".github/workflows/visible-r938-resume-the-actual-helical-area-setup-and-its-terminal-matrix.yml": "d0a737ba22303f4a8393d647d066579d578cdd92"
+      },
+      "title": "Cubic3最小恢复：真单末表、复用两网、继续首次整窗",
+      "hLabel": "cubic真3/双钟真2",
+      "h": "[cubic真3/双钟真2](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md) cubic15514922143真3/806800850700ns、η1.0253/κτ1.7672/球1.8608，467标906面严δE>.0098、材>.3D。面积首读15518450025两网已付、0试因末表维度错，bd747复用q/rows修后续；全时包原未算。独立双钟15516740434真2/1724908893252ns、η.98724、严材保/像0，接真共享node18；旧父全态费保notes。",
+      "open": "- Cubic恢复三源bd747：真实failed15518450025原fee/rows/zero-state/来源全核；initial_terminal=paddedq[-1]，与candidate真末2D表同shape，旧constraint核不动。保存两grid×同times完整复用，重建未存模型才新记，未做过的whole-time/new端包继续实际算；不新开父重跑。",
+      "log": "根逐行比新04f651与已核旧365d80入口，唯一功能为接failed官档、核旧0trial/0working/history空及源q/initial/clock/centers/完整账和新qSHA、复用两网rows、initial_terminal=q[-1].copy()及同shape三列guard；其他旧面积/6P/全窗核心不变。rows长度为两shell×原sorted time list，逐time容差2e−14核对，无重读旧observations调用。原old_src需在已存expanded centers，padded原q3与saved全array_equal，不重求原choose centers。\n\ncfg e14aeca明确failed identity/run46704298369/job142846030949/626318B/SHAad0f68…；WFd0a737 hash核配置与103源、五官档各原确认链、实CLI参数顺序包含failed输入，下载网络重试仅接档。旧paid exclusive和逐项加和在恢复时真实打印并与newfee分列；full_parameter_companion原空，第一次整时包、新directed端包均作为新科学。"
+    },
+    {
+      "key": "r935-four-actual-transverse-clock-trajectories-on-the-projective-material",
+      "message": "R935: record all four actual crossed-clock projective trajectories and their whole-diameter bounds",
+      "map": {
+        "results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md": "1a5ddad3d8bfa893734eaef7cc9e89d710e5d252"
+      },
+      "title": "H93projective真37/34/29/20同材分别返回",
+      "hLabel": "H89七支/H94五支",
+      "h": "[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048；37η.557754/wholeκ1.288884/严材.204712，34保Jacobi像；29样材.321177而严材.184927。新prep1072395479、末print3653700038652非closing待读。H89七支/旋转0、H94真9/5及各费保原notes；H98接9/5，H100接本四实末，各g/两幅独立。",
+      "open": "- [H93proj四真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md)：官15517824048同889aa8ff，37η.557754/wholeκ1.288884/球−.445216/严材.204712；34首Jacobi像保、29sample .321177却严材.184927，20另equator机制。prep1072395479，末print3653700038652非closing；H100接四真q，不重原钟。",
+      "log": "根全文核1a5ddad与job142816945751实际四CROSSED_CLOCK_RETURN：run46696248281/head86db565a757a65aeddd68763e65205e12aaa7dcd，37/34/29/20各独立真实场；官15517824048/279431B/SHA520d8a14240f7b19d8c3dd45ea95c2502b4705bfe21a95017e6adb461777c355。37η.5577541008/wholeκ1.2888844484/球−.4452157891/严材.2047120742；34η.5899161605/wholeκ1.5544261607/严材.1852949251/保Jacobi True。29η1.6922264496/sample材.3211771209而directed .1849272622、wholeκ2.3471044806；20η.9833344405/wholeκ4.0521864286/严材.0462359124，False是Jacobi专旗不是另equator存在否定。\n\n新preparation1072395479；四actual累计print1178179622050/2180762077730/3353560211899/3653700038652，末print之后仍closing，后继真正恢复读准确final费。原joint shared996975276/freeCayley2745663715883/twoaxes75903532385、原projective itemized474343865371+closing7441=474343872812在16:57:47 ARCHIVED_JOINT_H89_EXACT_CHARGES实际只读，分别保；不混此次新增费。"
+    },
+    {
+      "key": "r940b-zero-actual-updates-of-the-two-physical-local-pose-clocks",
+      "message": "R940B0: record the actual zero two-clock return and the separate broad physical trajectory",
+      "map": {
+        "results/R940B0-actual-two-clock-local-pose-return-on-the-measured-closed-sphere.md": "a187be62488d3d981fb679dd9e7064c00dd693bd"
+      },
+      "title": "B0双真位姿钟实际0与另大形有限商",
+      "hLabel": "B0局部位姿真0",
+      "h": "[B0双钟真0](results/R940B0-actual-two-clock-local-pose-return-on-the-measured-closed-sphere.md) 46699630824/15521325252，0形/0材，新2989991486361ns；η.050615963/κτ1.327254/材.00823233×sampleD。另真m0_transport1_1.0样材.642697却η141.893/κ4.07e7，未成。原局部/法相位全q费保notes；eff36接两实际场，双clock全齐次四元数+180XYZ。",
+      "open": "- [B0双钟真0](results/R940B0-actual-two-clock-local-pose-return-on-the-measured-closed-sphere.md)：15521325252/2989991486361ns，0形/0材；m1_free_.03仅η稍降/κ更坏未收。独立真m0_transport1_1.0样材.642697伴η141.893/κ4.07e7；sampleD非整D。后继完整两场均从真q续齐次旋/移与180XYZ。",
+      "log": "根全文核a187be及job142829202468实际finalJSON：run46699630824/head63e3d1f740165661425487a54fdfcbf07b52b10e，new_physical0/new_material0/accepted null；exclusive2989991486361，官15521325252/317936B/SHAe6698d57db5495784cdea4bac2f91d1a0a263e439256038637a6959413e89b47。retained η.0506159634571175、κτ1.3272543454859824、ball−1.7494766929062652e−13、材/sampleD .008232333009021875。\n\nm1_free_.03 η.05061468396045643但κτ1.3274094071473825，实际不选；m0_transport1_1.0是另外完整宽场，η141.89296653469438/κτ40688913.01935578/ball1.0501170301784077/样材.6426967456404704。不能借大材比成为小误差体，也不把sampleD当wholeD。原局部pose已付1993177785312ns等各源在新输入只读，不重算。"
+    },
+    {
+      "key": "r940b-homogeneous-physical-poses-on-both-clocks-of-the-actual-two-returned-fields",
+      "message": "R940B0: use homogeneous finite pose steps on both clocks of the actual retained and broad fields",
+      "map": {
+        "scripts/r940b_full_homogeneous_quaternion_pose_controls_on_both_physical_clocks.py": {
+          "blob": "c940902d35b4b510dcc86403b93f180897c22fb6",
+          "bytes": 3654
+        },
+        "scripts/r940b_true_two_jet_and_finite_step_polynomials_for_homogeneous_spatial_poses.py": {
+          "blob": "d6ab083505554d5270a321f6a88a95cdb3ec10bb",
+          "bytes": 5543
+        },
+        "scripts/r940b_solve_shared_material_loads_and_actual_curvature_on_homogeneous_pose_steps.py": {
+          "blob": "11760db40bb4acdc8cc2cb5640980dd33acda309",
+          "bytes": 6503
+        },
+        "scripts/r940b_restore_the_two_measured_physical_pose_clocks_before_homogeneous_spatial_updates.py": {
+          "blob": "569178b5defa232d3a50db929bbe2e1d8f9d2ae0",
+          "bytes": 4692
+        },
+        "scripts/r940b_continue_with_homogeneous_local_rotations_and_finite_polynomial_steps_of_the_full_position.py": {
+          "blob": "8c3dd8aec7393edd1f11a627534ac2dda7617460",
+          "bytes": 11421
+        },
+        ".github/workflows/visible-r940b-homogeneous-whole-sphere-spatial-poses-on-both-physical-clocks.yml": {
+          "blob": "9c10e1f51a3b012071b5eac57ce1e683ab0b9772",
+          "bytes": 12739
+        }
+      },
+      "title": "B0实际双钟后齐次全旋移/180XYZ六源",
+      "open": "- B0六源eff36：15521325252原真0/另宽完整末态，五核406547逐字未改已独审；每骨两钟quaternion3/dual4及180XYZ全放，正real qscalar保，真实N3/B2全二jet/有限多项式步，.413/中间钟FD及三网旧phase/伙伴/两O3全部实体重读。只新增14档WF，不重旧父。",
+      "log": "fixed_metric_cont先前已全文核原五科学源406547：c940902/d6ab083/11760db/569178b/8c3dd8与必要原接口，root将最终eff36逐blob比较五项全同，无新增科学核审核门。齐次quaternion每骨两真实钟带3imag+4dual，全body同180XYZ；N3/B2位置与六material迹、有限lambda上的Gram/主κ/双序球多项式候选同一实体，浮root只提案，全部old点/phase/两O3和真.413/中间clockFD有限验证仍执行。\n\n根全文核唯一新增WF9c10e1：十四实际官档按STATES原依赖顺序分别解zip/全SHA，最后15521325252/e6698d57…接真的46699630824；retained与独立large分支各完整q可恢复，原所有费只读、新scientific fee独立记录。新run仅从这次实际末态继续，不重原双钟或任何早期pose候选。"
+    }
+  ]
+}
