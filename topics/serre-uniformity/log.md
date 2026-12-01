@@ -639,3 +639,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1695](results/R1695-original-Hessian-point-and-fixed-Mordell-formal-depth-exclude-zero-Frey-Kummer-class.md)在R1686–94原四固定域、同指标、全负及p≡11 mod12等全部原假设下，无条件排β_F=0，不限s或#N。真除点的全部有限赋值使f(x(V))=w³∈Q×³；二元Hessian恒等式把它送到固定M_d的有理点。真active i处新点形式深度m_i d_i，0<d_i<p；固定完整秩一基与G在i约化恰阶p，却迫它是[p]G整数倍、深度≥p m_i，矛盾。由R1614，s≥3时原同L上现在有两条独立严格类；这些类的存在仍不矛盾。O0及全部E目标未闭，独立指标/混合号另审。
 - O1/global全文独审，root全文与1335/37、1686、1694、1614原证明终核；准确disc尺度、Hessian三同源目标、全有限位有理立方、H首4−3=1、完整MW基/挠项及形式深度均独立付清。首段明列R1686–94全部假设，避免隐性扩大同余范围。
 - 这一条关闭上述原β_F零支，HANDOFF/open即时更新；非零普通/严格Selmer类仍不提供矛盾，O0–O6全OPEN。独立r,p和混合号F端R1696、固定A端R1697正在另审；R1693已单推622bf75ecd7aaf0cb902745525e7cc3d50bece0c。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1696 独立指标与任意原分母符号
+
+- [R1696](results/R1696-independent-prime-index-Frey-twist-nondivisibility-for-all-denominator-signs.md)对四固定d的独立充分大r,p及裸B_r=|Z|^p>1，在R1336同一真六/模p标记上无条件证P_F不可有理p除、β_F为非零普通类；分母正负可混合、无r/p或#N限制。根差判别式比使两Möbius值均为有理立方，全部好位、N与固定2/3/d的ψ₂比较把立方性传给假定除点。若全部角中点，一个1≤b≤10的共同复角选择与有限位同规范高度迫hhat(2bV)≥c h(j)−O(1)，抵触O_d(r²/p²)。真active位的Hessian点深m_i d_i，又与固定[r]G深p m_i矛盾。正一位Kummer值仅需未分歧，允许非零；尚无普通群消失定理。
+- O1全文独审、global深审3–4及Silverman §7，root全文与原文终核。根审补入直接j/Δ/c4/c6/三根交比的高度界；实际κ=0及全部有限/无穷规范一致，未假r/p有界或删除正一未分歧类。
+- R1695已单推043418de650e440b48e1c02fcc393b29878bdb8e。H/open前态逐字归档守限，旧已消费的β_F零必要式转归档；四固定域之外与非零Selmer门继续。1697另行审推，无数学程序。
