@@ -103,3 +103,5 @@
 已证明：全导中性C的任意指定strict负b、xb=resξ可由完整原单圈系数B_r给NB_r=a resξ、TB_r=−ab，a为单位；相等发生在有限H¹，保全部旧标、两个新圈与各p个split branches，CT非零pair由两个原一阶矩实现。 [完整证明](results/R1084-two-full-split-heegner-derivatives-recover-the-neutral-strict-negative-pair.md)。
 
 已证明：同一C的全部真实split辅助素均满足W_r=l_r z_r Jd_r、TB_r=l_r(−z_r b(Jd_r)+e_r(Jd_r)Z)，J为固定非退化交替映射。可冻结整个M_C同时令d,e独立，得真实strict usual B_r、core=0而第一矩为Z单位倍。 [完整证明](results/R1084-all-split-first-moments-and-a-nonzero-neutral-point-with-zero-corestriction.md)。
+
+已证明：在原C与例外平面上，真实parent V=x²f(σ)P、NP=Z，原中性全数组的二阶系数c₂=f(1)≠0精确给CT_C(b(Jd),b(v))=c₂d(v)。原E[p²]导数T⁻整零于全部旧marks，仅新split circle的一次除p贡献。 [完整证明](results/R1084-the-integral-split-circle-lift-reads-the-full-quadratic-heegner-coefficient.md)。

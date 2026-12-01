@@ -195,3 +195,5 @@
 - 2026-12-01 00:23:17 UTC｜推送非快进后立即两库真pull --rebase：公开7c026e73a088292593c680d7a32498aa59b45b2e（2026-12-01 00:23:12 UTC）、私库29d699da0461398ca113fe86e0d32fc09c1c1a4e（2026-12-01 00:23:17 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-12-01 00:23:30 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐项核first-lift与两circle同一局部标量、两处完整reciprocity、二维交替恒等式和开放超平面上任意λ；以special-pencil原parent的实际点性与中性全strict群核新增r和全部旧marks usual，没有称全D母类已下降为点。 发表前两库真实pull --rebase成功：公开6b85f3f8b7649b25b9cae9fe36877141ac12dc5d（2026-12-01 00:23:26 UTC）、私库bb3fe97934bbd609b9a7f65ea9784095ba3f92fa（2026-12-01 00:23:30 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:23:47 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核对负号真点P及norm核xP饱和、原ζ⁻¹傅里叶标架的二阶首项、T⁻增广严格0及xT⁻公式、旧全分歧地方φ/τ^p作用的p³预算、新split处一次coefficient inclusion除p及全部p个branches与两共轭素；原c₂和完整CT精确同源。仅将Poonen–Stoll引用改为链接，保明确符号约定。 发表前两库真实pull --rebase成功：公开07e1875826444c35b21e9cc27e15ab43187f950a（2026-12-01 00:23:42 UTC）、私库2deb4d409a39afb96fca819fc8e02696673efce2（2026-12-01 00:23:47 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
