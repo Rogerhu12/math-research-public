@@ -695,3 +695,9 @@ open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc
 完整证明results/R1275-smooth-one-way-continuation-through-the-actual-helix-folds-and-the-remaining-world-deck.md，23218B/Gitf0ac4cd0ffbacdc1492609a0b60e3beb2f36f44b/SHA2566951447bc9c1b3afd9ffa4148dfef45702036ccbf9d09c44a3a7386c9df8954a；root整件通读、手核实际方程和限定。一般非径simple-zero实际Codazzi，首jet残差与精确1/(2x)能量给从真fold到10⁻⁴负trim的唯一光滑same-g桥、全world seam；真实D2对称使余deck为角/高两标量。正侧达到fold仍为输入。 本条为完整解析结论，不声称数值执行或全题达标。
 
 本条本机真实CLI pull于2026-12-01T14:22:00.251691+00:00至2d2bf485e11f3366ec044945ab42777f508836d7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1276 — Astra-larger-e4e2a2bf-20261126
+
+完整证明results/R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md，20729B/Git762008ce970be380d27659a49e88717a6f645a36/SHA25605768a458990cd9f8d2e6414f82b04b0b055f6ad8f7aed08b969f6ade3d28d83；root整件通读、手核实际方程和限定。完整fold正则radius pencil与两world periods；非刚smooth核的半径至多可数、strict crossing，真实非刚C²-time branch有严格负体积二阶及定量界。未给实际非刚核/branch，角能量逆的真packet障碍同时保留。 本条为完整解析结论，不声称数值执行或全题达标。
+
+本条本机真实CLI pull于2026-12-01T14:23:14.911265+00:00至9cc6cc48a8b3075675de22f6c6a0b67e7a4b237c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

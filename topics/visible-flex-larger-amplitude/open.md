@@ -65,3 +65,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1275：Smooth one-way continuation through the actual folds and the remaining Euclidean deck
 
 [完整证明](results/R1275-smooth-one-way-continuation-through-the-actual-helix-folds-and-the-remaining-world-deck.md)。首jet Gauss精确比较、完整d_q源、x0^(-1/2)能量和正常法向bootstrap付真实光滑fold→负侧桥，参考A>1/800可用既定10⁻⁴；全Cartesian二jet与完整q world period继承。正侧C∞到真fold是实在假设，R1274 buffered图尚未付。全v回程仍须真SE3=I；只有实际两half-turn的D2类才精确减到相对轴角/高度两标量，不能事后重置坐标抹去。
+
+## R1276：The physical radius pencil, both periods, and a strict second-order volume witness
+
+[完整证明](results/R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md)。同中心ρ∈[.34,.35]的完整线性isometry域含fold正则与两个真实world periods，radius pencil自伴配对和角能量给不同半径非刚核正交、最多可数，strict radius crossing。若真非刚regular closed same-g branch存在，已证−Vol″≥ρ(1/κmax−ρ)b>0，因此其影像确变；这不是branch存在或宏幅。保持全部v periods和一条s period的真实packet排除该角能量范数中的紧余项逆；实际double-fold周期ray也不冒全核。继续实际核、正负全bank与非线性继续。

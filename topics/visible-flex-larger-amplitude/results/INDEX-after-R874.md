@@ -121,3 +121,5 @@
 - [R1274 — The complete buffered positive cylinder has an exact nonlinear two-bank graph](R1274-the-buffered-positive-helix-cylinder-has-an-exact-nonlinear-two-bank-graph.md) — 实际固定g、trim10⁻⁴的整正区，已证AA*/A*A真实Dirichlet逆、闭半阶Cauchy空间、非线性全宽两口图与穷尽。true-fold正侧光滑及与负回传/两桥/SE3交点仍欠。
 
 - [R1275 — Smooth one-way continuation through the actual folds and the remaining Euclidean deck](R1275-smooth-one-way-continuation-through-the-actual-helix-folds-and-the-remaining-world-deck.md) — 一般非径simple-zero实际Codazzi，首jet残差与精确1/(2x)能量给从真fold到10⁻⁴负trim的唯一光滑same-g桥、全world seam；真实D2对称使余deck为角/高两标量。正侧达到fold仍为输入。
+
+- [R1276 — The physical radius pencil, both periods, and a strict second-order volume witness](R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md) — 完整fold正则radius pencil与两world periods；非刚smooth核的半径至多可数、strict crossing，真实非刚C²-time branch有严格负体积二阶及定量界。未给实际非刚核/branch，角能量逆的真packet障碍同时保留。
