@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-pure-regular-full-selmer-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-specified-compact-regular-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-pure-regular-full-selmer-norm](results/R1082-a-pure-regular-character-with-prescribed-marked-second-variation-and-surjective-finite-selmer-norm.md)：纯regular χ可保任允许二阶标记f而使whole通常Sel_p cor满；逐完整tensor清所有pure阶障碍至真k[Cp]，upper Sel自由。由此同χ给δJ0Z的usual辅助Sha cor；仍只Bχ=0。 正文caba9243312c3471e5c7c1f851c1a0752a014f92；执行端不可用期间依根8/17以Contents小文本发表。
+[original-specified-compact-regular-norm](results/R1082-a-specified-compact-elliptic-class-as-a-norm-from-a-regular-cyclic-degree-p-extension.md)：任指定原正compact底或负Z可成为某pure regular度p域的exact compact norm，faithful compact秩1且finite cor像恰该线；由真混二阶交替处方与MR奇偶给出，未称actual点。 正文4c53926b81ca8af8d92e0ded2f6ba4e0f822ab3c；执行端不可用期间依根8/17以Contents小文本发表。
