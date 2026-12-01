@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:38:21 UTC，main 26e0fa7c7acf8fdca6f4c0c7ee1209062eff343c。
-私库：2026-12-01 04:38:21 UTC，main 832e82f6a2e05a2a38b60e5c3da0755dc6fcfdbf。
+公开：2026-12-01 04:38:23 UTC，main 2342621a5c488a3ce22734a9ceef9e05d4234414。
+私库：2026-12-01 04:38:23 UTC，main 87a36f6419a5e7b10a69b6e1c82d52cef00e633f。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -55,3 +55,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 [quadratic-full-original-moment-from-local-seven-tests](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)：B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。
 
 [regular-ring-complete-second-binomial-moment](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)：bad下原regular层y_t对每普通t均零，J²首负类由其正child和正tester互反杀掉；原A落J³，全部0/1/2 binomial矩在E(L)被d除。精确wrap给Norm零真点B、X²B=P；无三普通类零或盲迭代假设。
+
+[regular-ring-whole-positive-first-order-usual-lifts](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)：每预定d=p^a可同时固定p-Frob生成、精确ℓ+1深度和旧局地χ，借全mixed Heisenberg中心指定使整个正Sel_d usual一阶提升。闭cochain含k_v∪Z−χ∪w；全unequal lengths、SS有限平坦与joint abelian radical成本均保，ℓ随a选。

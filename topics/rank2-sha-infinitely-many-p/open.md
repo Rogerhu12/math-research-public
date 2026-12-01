@@ -125,3 +125,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。 [完整证明](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)。
 
 已证明：bad下原regular层y_t对每普通t均零，J²首负类由其正child和正tester互反杀掉；原A落J³，全部0/1/2 binomial矩在E(L)被d除。精确wrap给Norm零真点B、X²B=P；无三普通类零或盲迭代假设。 [完整证明](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)。
+
+已证明：每预定d=p^a可同时固定p-Frob生成、精确ℓ+1深度和旧局地χ，借全mixed Heisenberg中心指定使整个正Sel_d usual一阶提升。闭cochain含k_v∪Z−χ∪w；全unequal lengths、SS有限平坦与joint abelian radical成本均保，ℓ随a选。 [完整证明](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)。

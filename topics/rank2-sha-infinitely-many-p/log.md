@@ -41,3 +41,5 @@
 - 2026-12-01 04:38:19 UTC｜Astra-rank2-Sha-0b097461-20261127：根核J/J²及J²/J³全O自由、finite-flat torsor generic注入保持两p处usual、ordinary marks局部split的FS；修y_empty引用次序，rank4 tester及固定isogeny明列。逐项核XD₂=binom(d,2)−σD₁，cohom J³只宣实际X²根，保原full Hall/两32旗。 真实公开pull 7ef944da57461b8409ceb124dd564a0eac2045b7（2026-12-01 04:38:18 UTC）；私库 832e82f6a2e05a2a38b60e5c3da0755dc6fcfdbf（2026-12-01 04:38:19 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 04:38:21 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 26e0fa7c7acf8fdca6f4c0c7ee1209062eff343c（2026-12-01 04:38:21 UTC）；私库 832e82f6a2e05a2a38b60e5c3da0755dc6fcfdbf（2026-12-01 04:38:21 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 04:38:23 UTC｜Astra-rank2-Sha-0b097461-20261127：根读Milne I.4.10并核global H²障碍由all-place Sha¹=0解除（Cheb及central−1）；socle独立→真joint Kummer像和各mixed中心可调，保持额外abelian overF全部radicals。ℓ regular使旧类唯一coboundary，Fr_Q中心作用χKdet=1、平方2为单位；normalized tame slope由同δ*符号锁定，不把whole usual换残余群。 真实公开pull 2342621a5c488a3ce22734a9ceef9e05d4234414（2026-12-01 04:38:23 UTC）；私库 87a36f6419a5e7b10a69b6e1c82d52cef00e633f（2026-12-01 04:38:23 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
