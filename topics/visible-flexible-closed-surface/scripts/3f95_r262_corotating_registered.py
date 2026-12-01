@@ -25,6 +25,7 @@ def main():
     parser.add_argument('--compact-edge',action='store_true')
     parser.add_argument('--discover-common-fixture',action='store_true')
     parser.add_argument('--discover-common-metric',action='store_true')
+    parser.add_argument('--discover-own-coorientation',action='store_true')
     options,rest=parser.parse_known_args()
     sys.argv=[sys.argv[0],*rest]
     discovery=load('3f95_r262_discover_common_metric') if options.discover_common_fixture or options.discover_common_metric else None
@@ -32,6 +33,9 @@ def main():
         raise ValueError('--discover-common-fixture requires --physical-fixture')
     if discovery and any(arg in rest for arg in ('--coorientation','--component-coorientation')):
         raise ValueError('discovery uses both actual surfaces and excludes fixed-reference curvature cones')
+    if options.discover_own_coorientation and discovery is None:
+        raise ValueError('own initial curvature branch requires free initial form discovery')
+    own_branch=load('3f95_root_discovery_own_initial_branch') if options.discover_own_coorientation else None
     grouped=options.grouped_normal or options.compact_edge or discovery is not None
     def install_archive_reader(R):
         original_reader=R.load_field
@@ -64,6 +68,8 @@ def main():
                 load('3f95_r262_corotating_rate').install(C,value,options.basis_rotation_rate)
             if discovery:
                 discovery.install(C,value)
+                if own_branch:
+                    own_branch.install(C,value)
             if grouped:
                 edge=load('3f95_r262_corotating_compact_edge') if options.compact_edge else None
                 load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture and not discovery,compact_module=edge,phase_products=discovery)
@@ -78,6 +84,9 @@ def main():
                             runtime['checking_paired_physics']=True
                             C.R.emit('actual-free-initial-complete-metric-fixture',
                                      **discovery.fixture(C,N,gs[0],c))
+                            if own_branch:
+                                C.R.emit('actual-discovery-own-initial-branch-fixture',
+                                         **own_branch.fixture(C,gs[0],c))
                             fixed_check=load('3f95_r262_frozen_discovery_fixture')
                             C.R.emit('actual-separate-frozen-candidate-round-trip',
                                      **fixed_check.run(load,C,gs[0],c,original_arguments))
