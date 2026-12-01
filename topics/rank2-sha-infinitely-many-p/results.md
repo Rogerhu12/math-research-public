@@ -453,3 +453,5 @@
 已证明：E219/K−23的正密ordinary p≡1 mod12射线删O(√X logX)异常，逐深m取q全split KI、class Frob r、Gaussian根ζ(1+m),ζ⁻¹(1+m)，故p^a∥q−1。原Γ两q处整个H1零；保全marked横边的aug=(a_q−2)κ_S，先三aux再J除法及p normal basis证明原usual坏⇒原一阶矩零。三次参考在两q处真FS为(a_q−R−qR⁻¹)Y/m=−R⁻¹det(F_E−R)Y/m，两个轴均单位；joint affine PT迫λ或λ⁻¹至少一个首矩unit。p处log/p及d([p])=1均整兼容。满足ACR辅助素集，未把其HZ类或rank定理移给原Γ。 [完整证明](results/R1082-a-split-auxiliary-prime-with-different-euler-factors-for-the-target-and-its-cubic-reference.md)。
 
 已证明：原split研究p的秩一137分量已在固定E1/I全136属、真dyadic test及完整p−1非水平点上实现；Waldspurger给完整ST微分a0=0，Cartier给a_(p−1)∈p，真Teich Gauss除法给Y∈p及Y/p的有限第二位式（必须先取a_(p−1)/p）。第二位无穷p非零和GKS整生成元比较未证。 [完整证明](results/R1082-the-complete-split-prime-heegner-logarithm-on-the-fixed-gaussian-curve-through-two-integral-digits.md)。
+
+已证明：原K−7、p次Lq真范数核A上的完整Hall导数族直接落在A，增广格zR与余商经z整同构、z/p逆different给Howard对称扭曲自对偶及全部usual Kummer；真FS两端为−((ℓ+1)/p^d)B及其可逆行Frob像，原stub归纳给A(K)^∧p为O秩一、整个通常Sha(A/K)[p∞]=J⊕J且length_O J≤r<(p−1)/2。故p杀此全辅助Sha，原Sha(E/L)满足X^(r+1)Θ=0、NΘ=pΘ；r=0的无穷p未付。 [完整证明](results/R1082-the-complete-original-hall-orbit-bounds-the-full-usual-group-of-the-prime-degree-norm-kernel.md)。
