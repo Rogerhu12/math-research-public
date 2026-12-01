@@ -203,11 +203,9 @@ def proof(args):
     model = SimpleNamespace(controls=values,rate=1.,space=native.space)
     obj = SignedGram(args.exterior,args.arc,model,args.angles,args.nt,reference_controls=native.controls)
     obj.self_rank = True
-    obj.threshold = Fraction(args.goal)
     obj.angular_fourth = getattr(args, 'angular_fourth', False)
     obj.direct_rayleigh = getattr(args, 'direct_rayleigh', False)
-    if not 0 < obj.threshold < 1:
-        raise ValueError('positive relative error threshold below one required')
+    obj.literal_time_anchor = getattr(args, 'literal_time_anchor', False)
     if getattr(args,'witness_row',None):
         rows = []
         for request in args.witness_row:
@@ -222,8 +220,12 @@ def proof(args):
         if getattr(args,'compare_parent',False):
             parent = SignedGram(args.exterior,args.arc,native,args.angles,args.nt,
                                 reference_controls=native.controls)
+            parent.literal_time_anchor = obj.literal_time_anchor
             answer['discovery_parent'] = dict(physical=native.physical,**observer(parent))
         return answer
+    if args.goal is None or not 0 < Fraction(args.goal) < 1:
+        raise ValueError('full-domain comparison requires a positive --goal below one')
+    obj.threshold = Fraction(args.goal)
     with np.load(args.fixed,allow_pickle=False) as z:
         position = T.TwoArchivePosition(native,z['c'].copy(),physical)
     point = G.direct_check(obj,position)
@@ -234,6 +236,7 @@ def proof(args):
                       signed_fixed_metric_comparison=True,signed_threshold=str(obj.threshold),
                       angular_fourth=obj.angular_fourth,
                       direct_rayleigh=obj.direct_rayleigh,
+                      literal_time_anchor=obj.literal_time_anchor,
                       signed_source=G.D.rank.file_sha(__file__))
     return G.cover(obj,args.rad,args.levels,args.goal,identities)
 
@@ -245,9 +248,10 @@ if __name__ == '__main__':
     p.add_argument('--expected-metric',required=True)
     for k,v in [('rad',256),('angles',576),('nt',48),('arc',16000),('levels',5)]:
         p.add_argument('--'+k,type=int,default=v)
-    p.add_argument('--goal',required=True)
+    p.add_argument('--goal')
     p.add_argument('--angular-fourth', action='store_true')
     p.add_argument('--direct-rayleigh', action='store_true')
     p.add_argument('--witness-row', action='append', metavar='CHART:LOCAL_FRACTION')
     p.add_argument('--compare-parent',action='store_true')
+    p.add_argument('--literal-time-anchor',action='store_true')
     print(json.dumps(proof(p.parse_args()),allow_nan=False),flush=True)

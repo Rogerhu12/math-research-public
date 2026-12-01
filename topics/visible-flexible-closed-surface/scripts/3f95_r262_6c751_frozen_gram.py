@@ -177,6 +177,26 @@ class Gram:
             result=tz-shift(ref,self.shifts)
             for j0 in range(1,len(self.samples)):
                 result=result+self.blend[j0]*(src[j0][k]-tz)
+            if getattr(self,'literal_time_anchor',False):
+                # The interpolation weights sum to one at each requested time.
+                # A fixed dyadic scalar for each spatial observation lets
+                # every interval-valued source enter the expression just once.
+                anchor=I(tz.l+(tz.h-tz.l)/2)
+                target=shift(ref,self.shifts)
+                centered=anchor-target
+                for j0 in range(len(self.samples)):
+                    centered=centered+self.blend[j0]*(src[j0][k]-anchor)
+                low=np.maximum(result.l,centered.l)
+                high=np.minimum(result.h,centered.h)
+                for j0,t in enumerate(self.samples):
+                    index=t*self.nt
+                    if index.denominator!=1:continue
+                    row=int(index)+self.half_order-1
+                    value=src[j0][k]-target[row]
+                    low[row]=np.maximum(low[row],value.l)
+                    high[row]=np.minimum(high[row],value.h)
+                if np.any(low>high):raise ArithmeticError('equivalent time enclosures disagree')
+                result=I(low,high)
             values.append(result)
         return values,e,g
 
