@@ -161,3 +161,5 @@
 - [R935：H51九实际载荷与完整终弦](results/R935-a-full-two-witness-chord-with-nine-actual-loads-on-the-eight-cap-metric.md)：材比下≥.30652035，48更新分属前八结，终g/reach失败。
 
 - [R938强g：真实33、活动材料见证与有号圈差](notes/2026-12-01-r938-thirty-three-normal-loop-changes-and-the-two-free-material-witnesses.md)：全材两手性有限下越门，完整g/reach仍失败；真实旋转胞后继保旧状态。
+
+- [R938螺旋：真实148与终端法球接触](notes/2026-12-01-r938-148-helical-keyframe-changes-and-the-terminal-ordered-ball-contact.md)：全物理钟保C²、旧.58整缩条件未过；新的真实局部XYZ两jet直接续。
