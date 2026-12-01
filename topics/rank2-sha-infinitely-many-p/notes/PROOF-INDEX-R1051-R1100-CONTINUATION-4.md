@@ -301,3 +301,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：两active全usual群的严格有号Koszul分解给I² Sha(B_N)^+=0；原完整四block三矩经真正小lattice与Shapiro下降为该固定B_N的usual正类，二次差就是原res Xi。 [完整证明](../results/R1084-both-protected-positive-classes-capitulate-in-the-bicyclic-neutral-field.md)。
 
 已证明：真实M_B=I⁻¹z且I I⁻¹=I，M_B/Λz=A∨z；预定J≥4真图用|G|=p²平均保整同构。H¹(G,M_B)为正2负1，WC像恰原两Xi，负线由实际Y消；每mixed H的H¹=k²且N_H M_B=π³Q_C。 [完整证明](../results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md)。
+
+已证明：指定原E/N负strict ξ在Sha(N)/(pSha(N)+Σproper C res Sha(C))非零，且所有proper C的finite corestriction为0；每个C的整个p-primary像在同一mixed target都由真点消去。 [完整证明](../results/R1084-specified-strict-class-survives-all-proper-cyclic-restrictions.md)。
