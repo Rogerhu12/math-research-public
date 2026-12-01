@@ -53,3 +53,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1272：整纵圈真实闭合，继续完整横向回程
 
 [完整证明](results/R1272-a-freely-steered-closed-longitude-and-a-two-sided-isometric-strip-on-the-moderate-tube.md)在原R1267单一g上固定每站geodesic/normal curvature，只放真混合II；两个归一紧支bump独立调quarter trace与轴向标量，有限y=1e−5由实际二阶界给exact world闭合及Z>1.29e−6。实光滑全q双向strict-hyperbolic发展、完整材料period与±.200全signed product已付；宽度仅统一正，缺其余v/正区与宏幅。继续两真实parabolic口和完整正负全bank，允许换新同g输入；小位移与一个闭纵圈不作完成。
+
+## R1273：A thick torsion-signed helix torus and complete negative-bank scattering
+
+[完整证明](results/R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md)。实际新中心γ=(1+¼cos2q)e_r+¼sin2q e_z，ρ=.345；中心reach>.70、tube初D=3.19、reach≥.345。τ全负及总turn给两个真fold非特征、无trapped负特征；flattened全宽双曲same-g散射、真实闭q银行和小邻域normal product已付。比较电影有δmat≥1.1825/δE≥.0125且两Gram行精确，但qq仍欠，不能把比较幅度/厚度赋给未构造的全same-g面。继续真实正区、两fold及完整横period。

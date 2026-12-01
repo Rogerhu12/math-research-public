@@ -115,3 +115,5 @@
 | R1271 | [真实163全横圈消元与严格连续体积](R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md) | 六函数/90moments/全u严包及独立原件后验；尚无实际F3或正差 |
 
 - [R1272：固定原g的自由整纵圈、真实轴向量与双侧等距条带](R1272-a-freely-steered-closed-longitude-and-a-two-sided-isometric-strip-on-the-moderate-tube.md)。
+
+- [R1273 — A thick torsion-signed helix torus and complete negative-bank scattering](R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md) — 实际b=1/4、ρ=.345闭厚管，两个K零口非特征、整个负区双向same-g散射。真实闭纵圈输入与全signed product稳定已付；宏比较只两Gram行精确，qq与全正区/闭横period仍欠。

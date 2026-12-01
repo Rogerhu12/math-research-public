@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T13:52:41.955385+00:00在本机临时partial sparse clone真实git pull --rebase至942c9bab397678bf9c0e57bfdf63c71ba7f82918；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T13:53:25.071572+00:00在本机临时partial sparse clone真实git pull --rebase至6934438f1b0f07fc1a2e79d8ef68d04f4b32f34d；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。
 
@@ -49,3 +49,5 @@ root于2026-12-01T13:52:41.955385+00:00在本机临时partial sparse clone真实
 - **误触已纠正。** 159旧control跨main快进触13push；cleanup46643827144七pending实际取消、六终态不动，全13终态，未碰main/正式dispatch。后续只新建独立control；[完整回执](notes/2026-12-01-run159-control-unintended-pushes-and-actual-undo.md)。
 
 - **根15实际退件。** 194净325877B；205毛184107−recipe99286−receipt8387=净76434B，导航另2283、实topic减74151B；两次分立，不重计旧收益。全源参/独立输入/run/whole身份保留。
+
+- **R1273。** 实际b=1/4、ρ=.345闭厚管，两个K零口非特征、整个负区双向same-g散射。真实闭纵圈输入与全signed product稳定已付；宏比较只两Gram行精确，qq与全正区/闭横period仍欠。 [完整证明](results/R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md)。
