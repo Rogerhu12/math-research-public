@@ -1,5 +1,11 @@
 {
-  "request": "Advance a94b with independent physical height and certify the whole fixed metric and reach.",
-  "science": "1dbefddcea266667a4ff202fb4da6df4989756f9",
-  "workflow": "b3982767fe679802a38309c215050f8981989287"
+  "request": "Retain the original R450 third field and bind the actual compact direction, then solve all physical heights and certify the selected field.",
+  "prior": {
+    "run": 46596949542,
+    "verified_parent": "fb1bba80",
+    "independent_compact": "78722e9e",
+    "accepted_released_steps": 0
+  },
+  "science": "8318c129c9c3533d670cc55941b134d890b48b48",
+  "workflow": "dbacf5abf8300bc4002d9bee524add749a3ae72d"
 }
