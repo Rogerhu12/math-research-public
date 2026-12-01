@@ -635,3 +635,12 @@ WFba833c全文核：三官ZIP各SHA，shared.json恢复三组独立原费；核o
 根此前完整核原1d39九科学源，现逐项比对8cbdd十一图，仅入口由8678替0c5、另加真实cfg/WF，其余八核原字节。入口差只把旧按综合loss选小形改为明确原实测class/index/accepted检验，读取官方第3项bounded whole-latitude rotation seed/真4，不把先前中体两个0的幅迁来。
 
 cfg4128指定同g889aa8ff…三真实cases，root逐行核；WF7229同时SHA校原H88、七支summary与shared记录，source真实exclusive_fee从shared一致读取，不把末stdout2745663601053当官终费。case1/3放首速及真端，case2保真首速/端且八轴curl；sign-free quaternion qqᵀ、完整G含原C、两真切向、全高阶投影和实际同六迹均沿已核八核。每个候选实际F0/全D/双O3材料、独立真整像矩及全时间有限材料κ/球重读；只保有限严格限定，不授宏幅达标。
+
+
+## 2026-12-01 — 真Cubic23的保弦面积空间步与整向面链
+
+<!-- reviewed-publication-key: r938-move-the-actual-twenty-three-step-cubic-body-with-chord-fixed-area-and-positive-facet-depth -->
+
+finite_angle_ultra独立全文交叉核b217五件及EndCurvature/terminal_table_maps，根已完整证明85019ec保弦任正面积与7d5bade正degree面链。实际G+Bq两标确定轴和anchor，两个中央差方向各自完整重求λ，常数第6行与qK两份K令两个真标位移同时为0，固定原g/F0及D。五层/真23全部q与旧独占费按SHA恢复，不重付原计算。
+
+中心差的implicit tangent本轮作记录，实际非线性trial另解λ后乘f·.42阻尼；因此日志只称未阻尼单规则末端根，不写两规则共同相等，更不写全时总面积已匹配。每trial原全部XYZ/两谱/两κ/双序球真实复测，末端材料弦和整像另有向重证。facet每片真dyadic点N·(a−s)>0、整数所有边抵消给正degree，半径真整sqrt下包，源L1误差加最大伙伴L1全扣；与初深上比较除2得到单独δE。新几何若暂未证整像仍允许物理继续。
