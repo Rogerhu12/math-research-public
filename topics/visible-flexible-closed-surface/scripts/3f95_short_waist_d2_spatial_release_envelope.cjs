@@ -91,5 +91,39 @@ function nonplanarity(ctrl) {
   return {z0Lower:z0,zPiOver6AbsoluteUpper:rest,tripleProductLower:determinant};
 }
 
-module.exports={row,node,envelope,prove,nonplanarity};
+
+function bandSix(ctrl,h,v,u) {
+  const base=ctrl.parent, k=h<=Math.PI/4?0:1;
+  if(!(h>=0&&h<=Math.PI/2 && v>=base.end && v<=1))throw Error('actual material coordinates');
+  const x=4*h/Math.PI-k,lambda=x**3*(10-15*x+6*x*x);
+  const first=closed.phase(ctrl,0),near=k?closed.phase(ctrl,Math.PI/4):first,
+    far=closed.phase(ctrl,(k+1)*Math.PI/4);
+  const collar=require('./3f95_short_waist_d2_analytic_equator_collar.cjs'),
+        f=require('./3f95_r262_d2_planar_band_field.cjs');
+  const X=collar.add(collar.sample(base,v,u),collar.collar(base,{f:1.4946461230302153,K:-.6032701818743864},v,u,5/16));
+  let lo=0,hi=base.panels;while(hi-lo>1){const m=(hi+lo)>>1;if(v<=base.knots[m])lo=m;else hi=m;}
+  const step=base.knots[hi]-base.knots[lo],t=(v-base.knots[lo])/step;
+  const pairs=[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]];
+  const delta=(b,i,d,j,m)=>{
+    const raw=o=>b.rows[i][d][o][m]-first.rows[i][d][o][m];
+    if(i!==0)return raw(j);
+    if(j===0)return m%2?raw(0):0;
+    if(j===1)return m%2?0:raw(1);
+    return m%2?raw(2)-(400/391)*raw(1):(400/391)*raw(1);
+  };
+  pairs.forEach(([j,b],i)=>{
+    const w=f.radialWeights(t,j,step);
+    for(let d=0;d<3;d++)for(let m=0;m<=first.cut;m++){
+      let value=0;
+      for(let l=0;l<6;l++){
+        const a0=delta(near,l<3?lo:hi,d,l%3,m),a1=delta(far,l<3?lo:hi,d,l%3,m);
+        value+=w[l]*(a0+lambda*(a1-a0));
+      }
+      const q=m*u+b*Math.PI/2;X[i][d]+=value*m**b*(d===1?Math.sin(q):Math.cos(q))/128;
+    }
+  });
+  return X;
+}
+
+module.exports={row,node,envelope,prove,nonplanarity,bandSix};
 if(require.main===module)console.log(JSON.stringify((c=>({...prove(c),nonplanarity:nonplanarity(c)}))(closed.paths())));
