@@ -84,6 +84,10 @@ function prove(body) {
   const [p,n]=rim(body),mP=p.map(neg),mN=n.map(neg);
   const q=[fixed(-1,1),fixed(168599,168601),fixed(-93901,-93899)];
   const D=rat(389,100),r=rat(3825,10000);
+  // If both retained parallel tangent planes choose the same spatial unit
+  // normal, their inner centers remain 2P apart even at radius D/10.
+  const equalNormals=pay('equal spatial normals would exceed D',
+    sub(mul(rat(2),p[1]),mul(rat(4,5),D)));
   const orientation=pay('opposite outward side would exceed D',
     sub(mul(rat(2),add(r,add(p[1],mul(r,n[1])))),D));
   const [far,alpha]=caps(q,mP,mN,r,D)[0];
@@ -98,7 +102,8 @@ function prove(body) {
   const pair=caps(mP,p,n,rt,d).map(([v,t])=>pay('retained antipodes',sub(dot(v,mN),t)));
   return {diameter_strictly_over:'3.89', reach_condition:'reach >= D/10',
     box_center:['0','1.686','-.939'], box_half_side:'.00001',
-    separate_pair_test_D:'3.86', orientation_margin_lower:orientation,
+    separate_pair_test_D:'3.86', equal_spatial_normals_gap_lower:equalNormals,
+    orientation_margin_lower:orientation,
     common_normal_positive_gap_lower:dual, independent_normal_margins_lower:singles,
     retained_anchor_pair_margin_lower:Math.min(...pair), centered_position_squared_margin:inside};
 }
