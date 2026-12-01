@@ -76,3 +76,14 @@ fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/tempor
 根全文核3b8bff note及job142801135447实际五条ACTUAL_POSITIVE_STRETCH_CENTER/末fee：run46691854931/head2cba8b458f3ee9fe69057238cf420a1d65f37835；同固定g889aa8ffd227a88426a19bd92392f78805174b23ffba02fbb721aba369df2f0b。五独立新接受0/9/0/6/5，不把它们叠作一父。真9η1.3417593710857303/样κ1.5911286699138079/样材.2823621134532598，真整D上12332482419157/4398046511104、有向材比3082188080636/12332482419157；wholeκ1.7975989096202103/球−.6132667956615514。保像5唯一个first-image保留flag=True，wholeκ2.6513571953342385/球−.611205245665961、有向材3528078324305/15528874811746，其余四未获此flag。
 
 全五实际完结后末fee1662932036411ns，不用末分枝print1662931979919替closing。官15512869924/665014B/SHA0b39753a2f06959945e87c4fc4cae40da76a852a559839f794cbbe00f9f172a3正式17:01:54上传，run17:01:58success。原H90三支727836944678ns及中体474343872812ns另账。旧坏点各自labels/load的二谱/双κ/四符号球保存summary，终stdout未逐点打印，不把新网峰冒原11011点修复值。
+
+
+## 2026-12-01 — H97真13模全域一阶8.9e−7与两独立实体幅
+
+<!-- reviewed-publication-key: r935-the-actual-thirteenth-eigenmode-is-a-uniform-near-kernel-with-independent-spatial-amplitude -->
+
+根全文核3b8f724b。真实Z=u cos(kp)e_r−u sin(kp)e_φ/k+H cos(kp)e_z，H=−[ρu′+(k²−1)ρ′u]/k²；逐式算角导给F/G线性严格0，H′与真H_k u=λu给E=2λρu cos/k²。L X与L^-T Z的交叉积不变，物理z就是高度故真g^{zz}≤1。两极用ζ=s exp(ip)、u=s^{k+1}A写出横向ζ^{k+1}/S·barζ^{k−1}及竖向Reζ^k，正规解A analytic确保真全极，而非删掉极帽。
+
+原已证整盒λ<23e−6，真实U及其导的有理粗界给ρ″/ρ<3.14、||u′||²<528，偶/半区积分和极端零迹给||u||∞<4.8；原P系数的x4≤x3界给ρ<.68，于是2·23e−6·.68·4.8/169<8.9e−7。这是单位whole-L2幅的真一阶量，完整有限Gram另有s²正项和真拟合残差，绝不宣达标。
+
+新实体Y+tV+sZ+t²W20+tsW11+s²W02保持原已付W20。混合8/10/12/14/16/18和纯0/2/24/26/28频来自3/13与水平tracefree权±2，全三strain一起拟合。固定时T0+sT1+s²T2给Gram4次/平方能量8次/导7次，实根只给浮提案，选统一三次clock后再读同场双腿；各旧高场/饱和本体保留。该纯解析新证无新数值费，后续待H95真实全末态绑定。

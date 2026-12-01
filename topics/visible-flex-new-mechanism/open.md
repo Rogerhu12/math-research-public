@@ -100,6 +100,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H94五真返回](results/R935-five-returned-positive-stretch-centerline-trajectories-on-the-projective-material.md)：官15512869924/1662932036411ns，同889aa8ff固定g，0/9/0/6/5分别；真9严材.249924/wholeκ1.797599/球−.613267，保像5严材.227195/wholeκ2.651357。原旧11011/31峰各label/load原位记录已存，stdout只有新网极值，不凭此宣旧点降到这些值。接真9/5实体剪切与真实有限步。
 
+- [H97真近核](results/R935-a-uniformly-small-metric-derivative-from-the-thirteenth-mode-and-its-coupled-finite-spatial-correction.md)：原octic真even index1单位L2模构造完整XYZ，δG=δF=0、δE=2λρu cos(13p)/169；全极光滑，真整盒E/ρ/u粗有理界给相对一阶op<8.9e−7。有限s²Gram仍大，新增t·s和s²全XYZ二阶响应/独立真幅钟，原高场/已付W20不删，不把微分阈值当有限族达标。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
