@@ -28,6 +28,30 @@ def eigen_upper(a, b, c):
     return largest.h, norm.h
 
 
+def cubic_angular_upper(coeff, largest, norm, degree, count, second_factor):
+    """Enclose the signed largest eigenvalue between equiangular observations."""
+    remainder = Fraction(9, 384) * (2 * Fraction(355, 113) * degree / count)**4
+    differences = []
+    for entry in coeff:
+        previous = I(np.roll(entry.l, 1, axis=2), np.roll(entry.h, 1, axis=2))
+        following = I(np.roll(entry.l, -1, axis=2), np.roll(entry.h, -1, axis=2))
+        differences.append(previous - 2*entry + following)
+    negative_curvature, curvature_norm = eigen_upper(*[-x for x in differences])
+    node_norm = I(np.max(norm, axis=2))
+    second_norm = node_norm / rat(second_factor)
+    whole_norm = second_norm
+    if remainder < 1:
+        cubic_norm = (node_norm + I(np.max(curvature_norm, axis=2))/8) / rat(1-remainder)
+        whole_norm = I(np.minimum(second_norm.h, cubic_norm.h))
+    # The two second-difference weights in the four-point interpolant
+    # are nonpositive and their absolute sum is t(1-t)/2 <= 1/8.
+    pair_peak = np.maximum(largest, np.roll(largest, -1, axis=2))
+    pair_bend = np.maximum(0., np.maximum(negative_curvature,
+                                          np.roll(negative_curvature, -1, axis=2)))
+    cell = (I(pair_peak) + I(pair_bend)/8).h
+    return (I(np.max(cell, axis=2)) + rat(remainder)*whole_norm).h
+
+
 class SignedGram(G.Gram):
     def batch(self, j, intervals):
         midpoints = [((a+b)/2, (a+b)/2) for a,b in intervals]
@@ -62,7 +86,11 @@ class SignedGram(G.Gram):
                 # Norm first bounds the second derivative of every Rayleigh quotient.
                 norm_grid = I(np.max(norm, axis=2))
                 maximum = I(np.max(largest,axis=2)) + rat((1-self.norm)/self.norm)*norm_grid
-                local = np.maximum(local,np.max(maximum.h,axis=0))
+                bound = maximum.h
+                if getattr(self, 'angular_fourth', False):
+                    fourth = cubic_angular_upper(coeff, largest, norm, self.order, self.n, self.norm)
+                    bound = np.minimum(bound, fourth)
+                local = np.maximum(local,np.max(bound,axis=0))
             weight = abs(Fraction(sign)+self.threshold)
             remainder = eta*rat(weight*(self.time_remainder+2*self.endpoint_error)*Fraction(4,5))
             peak = np.maximum(peak,(I(local)+remainder).h)
@@ -108,6 +136,7 @@ def proof(args):
     obj = SignedGram(args.exterior,args.arc,model,args.angles,args.nt,reference_controls=native.controls)
     obj.self_rank = True
     obj.threshold = Fraction(args.goal)
+    obj.angular_fourth = getattr(args, 'angular_fourth', False)
     if not 0 < obj.threshold < 1:
         raise ValueError('positive relative error threshold below one required')
     with np.load(args.fixed,allow_pickle=False) as z:
@@ -118,6 +147,7 @@ def proof(args):
     identities = dict(field=field,archive=ids['fixed_archive'],physical=physical,
                       fixed_metric=ids['fixed_metric'],original_inputs=ids,
                       signed_fixed_metric_comparison=True,signed_threshold=str(obj.threshold),
+                      angular_fourth=obj.angular_fourth,
                       signed_source=G.D.rank.file_sha(__file__))
     return G.cover(obj,args.rad,args.levels,args.goal,identities)
 
@@ -130,4 +160,5 @@ if __name__ == '__main__':
     for k,v in [('rad',256),('angles',576),('nt',48),('arc',16000),('levels',5)]:
         p.add_argument('--'+k,type=int,default=v)
     p.add_argument('--goal',required=True)
+    p.add_argument('--angular-fourth', action='store_true')
     print(json.dumps(proof(p.parse_args()),allow_nan=False),flush=True)
