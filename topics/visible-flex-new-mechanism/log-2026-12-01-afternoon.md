@@ -700,3 +700,12 @@ fixed_metric_cont独立全文核原1a4de五源及原Bank/FullWeights/deformed/co
 根完整独立核e6f5d4：原广有理盒在z≤1/4给.34<P<.37、|P′|<.19、P″>.51，故ρ″/ρ>.5；H1帽v=(1−16z²)+导能/范40给λ13,0<−44，与已付严格index1正整盒谱联合全even无0，无新谱重跑。奇端42/x²对应7/−6、limit-point与紧resolvent；Dirichlet穷尽保持一负其它正，L有且仅一simple零，L近极负，L=αR+D R∫R^-2且RJ~x^-6/13故D严格负。
 
 G=L(min)R(max)的导jump=−D，H13G=Dδ，双三角对称加载公式符号正确。极角包保x_s^7/x_l^6≤x_s，不独立拆两个发散/消失因子。L²数据核有界可延极；V→V*逆由Fredholm与无零给，弱导载荷要真实边界/对角distribution项或先减正规极lift，不能用点wise核界冒其导界。原V/W固定后第四强迫对U仿射，第五投影对U仿射，真实所有其它channel/gauge可用才写Wrem+Σe(H^-1F)；乘D反号及面连续均按同规范。已付浮两号不升级整面真符号，不授空间路径完成。
+
+
+## 2026-12-01 — 移动极整纬有限η约束与两材料方向闭类刚性
+
+<!-- reviewed-publication-key: r940b-quantitative-transverse-layer-load-and-rigidity-of-analytic-poles-in-one-material-plane -->
+
+根完整核5495d14新增§§7–8，43aac4原§1–6逐字prefix保。在n·X闭level极值，unit-g真dX(T)在Re/Im Lj的面，故≥σmin，null时|Lj|/sqrt2；其余pole在iu的真系数u/ρl(1/|u−ρl|+1/(u+ρl))给干涉上界。dρj(T)=0消本double，Qj度4m−2、P(iu)=2iuΠ(ρl²−u²)²·dρj(N)Lj·Areg(T)，真实时间可达节点Lagrange给(12)，无miss2或degree。大H/小余式可能不给数值隙，额外非stationary底需自己的时间项。
+
+新闭类精限所有ρj正仿射、方向span≤2、profile单变量实解析。两真实sphere-sheet位移G相同，Gram相减消G²，每simple residue迫Lj·dδX=0；嵌入使δX内非零/边0，选dδX非零开矩形并避有限analytic零集。两独立pole的共同实法线分别仅依u/v故恒线；所有非恒定仿射ρj在矩形取开值区间，解析延拓给全部Lj在同物理平面。根读取并核对所引用R938全闭固定坐标路径定理（C²浸入、dFt时间连续已足，无凸性要求）后沿用，不重做/重刊旧定理。有限式(13)以M=g++g−白化，双误差差的Loewner和精给η而非2η；固定不同背景后仿射常项补齐。四tetra跨3维和额外XYZ不受该子类排除。

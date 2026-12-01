@@ -164,3 +164,61 @@ More generally require one constant generator on a band and set $a(u)=\sum_\ell 
 Define the positive Hermitian $3\times3$ matrix $M=C^*(I-\Pi_V)C=A+i[v]_\times$. Optimizing the unit null direction as well is exactly the minimization of $\operatorname{tr}(P_nM)$ from the preceding section. Its minimum is obtained by **maximizing** $n^TAn-2v\cdot n$ on the real unit sphere. Form the generator from that normal and recover all complex amplitudes through (11). Its choice of unit complex phase is canceled by the recovered amplitude. This optimizes the chosen layer's equation with the other physical profiles held fixed. Replacing it changes the equations for the other layers. One can update their regular tensors and then refit all layers and all endpoint position rows in one system. No monotone decay or exact solution for the full system follows from the one-layer formula.
 
 There is an obstruction to using an isolated moving pole on a complete regular level. Suppose $X$ is a real immersion of a closed surface and only one group $L(\rho)$ occurs. If the exact metric equals $dX^TdX$ on a time interval and $L(u)\ne0$ for a regular value $u$ in the image, the unit null line at $u$ is fixed along any component of $\rho^{-1}(u)$. Evaluate the simple equation on its tangent to obtain $E\cdot dX(T)=0$. The real vector $dX(T)$ must lie in the fixed real line perpendicular to both $\operatorname{Re} E$ and $\operatorname{Im} E$. A regular immersed circle cannot have its derivative everywhere a nonzero scalar multiple of a fixed real vector, by the maximum principle for its coordinate on that line. Thus $L$ vanishes at every regular value in the image of a nonconstant $C^2$ scalar $\rho$. Sard's theorem and continuity give $L=0$ on the full interval of values of $\rho$ when the surface is connected. If $\rho$ is constant then $d\rho=0$ and its primitive changes only the translation. The same level-circle argument applies if every other pole coordinate is constant on that level component, since then $C_j(T)=dX(T)$. It does not apply to transverse pole coordinates, whose contribution to $C_j(T)$ generally has a nonzero imaginary part. This obstruction concerns the exact fixed-metric class and does not quantify a finite tolerance gap.
+
+
+## The size of the transverse layers on a closed latitude
+
+Assume (1) with $g=dX^T dX$, where $X$ is a real $C^2$ immersion. Give the material sphere its actual metric $g$. Fix a regular value $u$ of $\rho_j$ and one closed component $\Gamma$ of its level. Choose either unit tangent $T$ and let $N=\nabla_g\rho_j/|d\rho_j|_g$ there. The real $2\times3$ matrix with rows $\operatorname{Re}L_j(u)$ and $\operatorname{Im}L_j(u)$ has smaller singular value $\sigma_j(u)$. If its rank is two, let $e$ be a real unit normal to the row plane. At an extremum of $e\cdot X$ on $\Gamma$, $dX(T)$ belongs to that plane and has length one. Thus
+$$
+ |L_j(u)\cdot dX(T)|\geq \sigma_j(u).
+$$
+In rank at most one the lower bound is zero and needs no plane choice. A nonzero null residue has two perpendicular real rows of the same length, so $\sigma_j(u)=|L_j(u)|/\sqrt2$, using the Hermitian vector norm.
+
+At this material point define
+$$
+ B_j(T)=\sum_{\ell\ne j}\frac{u}{\rho_\ell}
+ \left(\frac1{|u-\rho_\ell|}+\frac1{u+\rho_\ell}\right)
+ |L_\ell(\rho_\ell)|\,|d\rho_\ell(T)|.
+$$
+The $j$-th derivative in the $T$ direction vanishes at every time because $d\rho_j(T)=0$. Substituting $s=iu$ in each other pole pair of $A(s)(T)-dX(T)$ gives coefficients $-iu/[\rho_\ell(u-\rho_\ell)]$ and $iu/[\rho_\ell(u+\rho_\ell)]$. Hence the norm of their sum is bounded by $B_j(T)$. For a nonzero exactly null residue an exactly isometric path must have $B_j(T)\ge1/\sqrt2$ at the stated extremum. This is a constraint on how much the other material coordinates change around a complete level.
+
+There is a finite-error version that also covers a profile whose two real rows are not a null pair. Take any $4m-1$ distinct real parameters $s_d$ reached by the actual path, with Lagrange interpolation polynomials $\ell_d$. At the chosen material point set
+$$
+ Q_j(s)=(s^2+u^2)\prod_{\ell\ne j}(s^2+\rho_\ell^2)^2,\qquad
+ H_j=\frac{\sum_d|\ell_d(iu)|Q_j(s_d)}
+ {2u\prod_{\ell\ne j}|\rho_\ell^2-u^2|^2}.
+$$
+Let $\eta$ bound the operator norm of $A(s_d)^TA(s_d)-g$ in a $g$-orthonormal frame at these times and this material point. The mixed component $r(s)=A(s)(N)\cdot A(s)(T)-g(N,T)$ has simple poles at $\pm iu$ and at most double poles at every other pair. Here and below “at most” includes vanishing residues. Since $r$ is bounded at infinity, $P=Q_jr$ is a polynomial of degree at most $4m-2$. Its residue at $iu$ before multiplication was $d\rho_j(N)L_j\cdot A_j^{\rm reg}(T)$. Interpolating $P$ at the real nodes gives
+$$
+ \eta H_j\ \ge\
+ |d\rho_j(N)|\,|L_j\cdot A_j^{\rm reg}(T)|
+ \ \ge\ |d\rho_j|_g\,\big(\sigma_j-|L_j|B_j(T)\big)_+.                 \tag{12}
+$$
+The first inequality holds at every regular point for its true mixed residue. The second displayed estimate uses the selected level extremum. One may take the infimum of its nonnegative right side divided by $H_j$ over the whole level if only bounds uniform on the circle are available. A computed small residue or a very large $H_j$ may give no useful numerical separation. The time-polynomial step is specific to (1). Extra moving backgrounds require their own time terms.
+
+## When all pole coordinates lie in one material plane
+
+Here $n$ denotes the standard material coordinate on $S^2$. Suppose $X:S^2\to\mathbb R^3$ is a $C^2$ embedding. Take in (1) finitely many affine material functions $\rho_j=m_j+a_j\cdot n$ with disjoint positive ranges, and suppose all the nonconstant active vectors $a_j$ span a subspace of dimension at most two. Assume each complex vector profile $L_j$ is real analytic in the interior of its interval of values and continuous to its ends. Polynomial profiles satisfy this assumption. If the path has exactly the metric $dX^TdX$ throughout a time interval, its members differ by rigid motions. The following proof imposes no reflection symmetry on $X$ or on its metric.
+
+Discard identically zero profiles and absorb constant-coordinate layers into translations. With no remaining layer the assertion follows directly. If the material directions lie on one line, all the other pole coordinates are constant on any complete regular level of a given layer. The last paragraph of the preceding single-layer proof applies to each such level, forcing each active profile to vanish.
+
+For span two let $P$ be the plane of the active material directions. Orthogonal projection from the material sphere onto the open unit disk in $P$ has two smooth inverse sheets $n_\pm(q)$. Both sheets extend continuously to the same points of the boundary circle. Write $X_\pm(q)=X(n_\pm(q))$. The displacement $G_s=Y_s-X$ is a single function of $q$ on both sheets up to the same translation. On each sheet the exact metric equation reads
+$$
+ dX_\pm^TdG_s+dG_s^TdX_\pm+dG_s^TdG_s=0 .
+$$
+Subtracting eliminates the last term. At each upper pole the residue of the difference is
+$$
+ 2\operatorname{Sym}\!\left[(d(X_+-X_-)^TL_j)\otimes d\rho_j\right]=0 .
+$$
+A symmetric product of a complex covector with a nonzero real covector can vanish only when the complex covector vanishes, as one sees in coordinates with the real covector along the first axis. Each active $d\rho_j$ is nonzero on the open disk. Thus $L_j\cdot d(X_+-X_-)=0$ for every $j$. The double residue on either sheet separately gives $L_j\cdot L_j=0$.
+
+The vector $\delta X=X_+-X_-$ is nonzero everywhere on the open disk because $X$ is injective, and tends to zero on its boundary. At least one derivative of $\delta X$ is nonzero on some interior open neighborhood. The zero set of any nonidentically zero analytic one-variable profile is discrete in its interval, so one can shrink to a connected open set on which all the profiles and one particular derivative of $\delta X$ are nonzero. The real and imaginary parts of each $L_j$ span a plane perpendicular to that derivative. Their real normal lines therefore coincide at each point of this open set. Take coordinates $u=\rho_1,v=\rho_2$ from two independent active directions and restrict further to a product rectangle. The common normal line of $L_1(u)$ and $L_2(v)$ depends only on $u$ and only on $v$. It is a fixed line over the rectangle. Choose a real unit vector $e$ on it. For every $j$, $e\cdot L_j$ vanishes on a nonempty interval of $\rho_j$ values since every active affine function maps the rectangle to an open interval. Analytic continuation in just this one real variable, followed by endpoint continuity, gives $e\cdot L_j=0$ everywhere on its range.
+
+Equation (1) now gives $e\cdot(Y_s-X)=0$ on the entire material sphere, allowing a common translation if a different primitive was chosen. Apply the closed fixed-coordinate isometric-path theorem in [R938](R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md). This proves rigid congruence for the full time interval. It gives no numerical value for a finite-error gap. A tetrahedral set of four active material directions spans three dimensions and falls outside this result. Additional independent Cartesian fields can also distinguish the two projected sheets.
+
+A finite estimate uses the same two genuine material sheets without analyticity. At a regular projected label let $M=(dX_+)^TdX_++(dX_-)^TdX_-$. For a common displacement $G_s$, the difference of the two actual Gram errors equals $d(\delta X)^TdG_s+dG_s^Td(\delta X)$ exactly. If each relative error is bounded by $\eta$ against its own positive material metric, adding the two Loewner bounds gives
+$$
+ \left\|M^{-1/2}\!\left[d(\delta X)^TdG_s+dG_s^Td(\delta X)\right]M^{-1/2}\right\|_{\mathrm{op}}
+ \le \eta .                                                               \tag{13}
+$$
+For a general physical candidate decompose its position into two possibly different background positions $Z_\pm$ and a shared increment $G_s$. In (13) add the known difference of the background Gram errors and replace $\delta X$ inside the brackets by $Z_+-Z_-$. The same derivation applies. With the backgrounds fixed this difference is an affine function of the full finite common update. Both individual Gram errors and the separate geometry and amplitude conditions still require evaluation on the resulting positions.
