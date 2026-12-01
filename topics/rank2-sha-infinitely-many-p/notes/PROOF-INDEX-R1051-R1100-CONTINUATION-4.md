@@ -313,3 +313,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一split r可逐标读取全部未norm上层tame数的q估值到p^(j+1)，并保原两参考点本原Weil读数；split Hecke真函数需取special-fiber p^s根，全q+1分支的p^j成本精确付清，输出仍原H′。 [完整证明](../results/R1082-second-split-prime-unnormed-inert-edge-boundary-at-extra-digit.md)。
 
 已证明：原E/N有两个负usual阶p类ξ,θ配对1/p，均有全旧mark严格零的真实Sel_p lift且都来自Bst；其辛平面注入Sha(N)/(pSha+Σproper res)，θ全proper WC cor=0，ξ有限lift cor亦0。 [完整证明](../results/R1084-strict-negative-symplectic-plane-of-ordinary-elliptic-classes-new-at-the-neutral-plane.md)。
+
+已证明：冻结原Rb₂且保X₂/Z单位的真split r，完整单圈B_r的ω₂ moment恰u b₂、u为even R单位；完整第二圈全p² local互反经极化给Rω₂ B_r⊂Rb₂，非零旧norm钉住u(0)。 [完整证明](../results/R1084-complete-split-heegner-derivative-detects-the-neutral-plane-new-elliptic-class.md)。
