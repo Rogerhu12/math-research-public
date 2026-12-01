@@ -6,7 +6,7 @@ D\le3.6685086914405443,\qquad
 \frac{\operatorname{reach}(X_h)}{D}>.10004065,\qquad
 \frac{\delta_{\rm mat}}{D}>.05091816,\qquad \delta_E>0 .
 $$
-The frozen complete metric is the actual initial first fundamental form $g_*=X_0^*\delta$. The available full operator-error upper bound for this field on $g_*$ is $.5493208118865647$. The $10^{-6}$ accuracy and the required converging refinements of this one metric remain open.
+The frozen complete metric is the actual initial first fundamental form $g_*=X_0^*\delta$. The complete relative strain of this field on $g_*$ lies between $.0039060547805734$ and $.0048320357126238$. The three bounds obtained during the computation are recorded below. The field exceeds the $10^{-6}$ threshold. Convergence under refinement of this fixed metric remains open.
 
 ## The physical field and its fixed metric
 
