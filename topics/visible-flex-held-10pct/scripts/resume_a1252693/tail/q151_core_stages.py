@@ -41,7 +41,12 @@ def main():
         result=folder/'continuous.json'
         run('q151_core_hull.py','--work',nn[0],'--circles',folder,'--collar',collar,'--geometry',geo,
             '--template-certificate',cert,'--out',result)
-        z=read(result);statuses[depth]={'available':True,'return_sha256':digest(result),
+        splice=folder/'repaired-first-span.json'
+        comparison=out/'depth-8/repaired-first-span.json'
+        extra=['--compare',comparison] if depth==10 and comparison.is_file() else []
+        run('q151_splice_first_span.py','--field',r/'joint/ring-target-002/field-008.npz','--geometry',geo,
+            '--deep-frame',result,'--circles',folder,'--cut-jets',jj[0],'--work',nn[0],'--out',splice,*extra)
+        z=read(result);statuses[depth]={'available':True,'repaired_first_span_sha256':digest(splice),'return_sha256':digest(result),
             'source_state':src['source_state'],'maxima':z['maxima'],'positive_horizontal_projection':z['positive_horizontal_projection']}
     if all(statuses[d]['available'] for d in (8,10)):
         vals=[read(out/f'depth-{d}/continuous.json') for d in (8,10)]
