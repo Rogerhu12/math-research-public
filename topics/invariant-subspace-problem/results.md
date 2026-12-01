@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个unit311首均值零面的原两mean恢复与首一ν三次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)。只在mraw0用已付p/t±1/z/V，真BP2=3z/2；原P2一次F与N1乘积普通双向为(εF,ν³−γν)。完整八余源、三基自由环境/even交理想和γ0/D0全厚度保，未付纯基有限或面空。
+
 - **四邻真实活动Gram的三minor单位与三位置头共同覆盖** — [R150-appendix-essential-four-unit-four-reduced-points-active-Gram-third-minor-unit-and-marked-infinity-three-quadratic-position-head-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-active-Gram-third-minor-unit-and-marked-infinity-three-quadratic-position-head-cover.md)。完整原P/H八节点、真实六帧与五次正乘，普通I+I3(G)=1；Jacobi两向准确I3(G)=(fK⁻¹f,fK⁻¹t,tK⁻¹t)。一般四权/四Ui/m图，保全部nil与定义费用，不反单头，不付位置有限/空。
 
 - **一般unit311首均值与曲率共同零面普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)。保完整低/高原源、全射影三jet及真实D/trace，有限误差下降将κE2−4b(PB−PC)=32F²返为1∈(I,mraw,p)。只付共同头；mraw0中的p和p0中的mraw有条件逆，整个两单面仍开。

@@ -40,6 +40,8 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4176一般311的首均值/曲率共同零面已普通排除：** [完整原来源与32F²终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)证明1∈(I311,mraw,p)，仅付两个头共同理想，不付任何单头全图逆。保独立历史路径：旧等边m0整证付本面的Δ，4136全u/v给同Gram缩放u1；P0带m/p误差返v+1、c−b，完整even/odd身份bκq=N1−P1/3−(ν/2−δ/4)E0−(w−r)N0给q。全射影(p,q,s)=(1)与κ²s=2aF−4N0只在共同面付a/F，再原P1/E1付w/r/ν0，真P2返F+bℓ/2。恢复后的真实D/d/τF给κE2−4b(PB−PC)=32F²，所有finite替换/旧逆/平方误差回原J，含germ/∞/nil。故mraw0面可付p，p0面可付mraw；两面及一般311尚未整体闭，继续各自真实剩余原行。0程序，不依赖4170结果或重播旧源。
 
+**4178整个mraw0厚面的新原首一ν三次：** [完整两mean、P2一次F回填与八真实余源](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)以4176条件p和原P0付t±1/z/V，不付a/n/F/ν。前三even恢复b=−ct³、C=t²B−t(t−1)/2及真实ell，P1/E1保εP全部交项并给w=ων、r=ρν。完整N1含bc ell交项给(9z/2)ν(F−F♯)；两simple mean准确给κν²−D*(F)，D*二次头(t−1)/(ct²)。真BP2=3z/2，P2一次恢复F=F♭−κν²/(t+1)，与N1普通双向给ν³−[(t+1)(F♭−F♯)/κ]ν。初始B[ν]/q3自由三基，八余原源同步回填，D²−D♯D=κ²νq3与完整even交理想保；γ0保ν³nil，D0保ν²nil，不选非零根。基仍有t/c/B，不能称QQ有限/物理长度/空。未刊2a8249的错F三次/Q2/四生成已撤，不作已刊结论或执行；所有原高源/K/位置继续。
+
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。
