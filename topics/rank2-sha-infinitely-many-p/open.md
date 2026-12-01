@@ -165,3 +165,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：若p^j∥q+1且b=v_p ordα_q>0，固定E137有rank2且p^(j−b)Sha[p∞]=0。全精度原Hall圈与两tester保b′≥b和d=j−b+1；只需整阶有任一p因子。有限成功p将迫整条Dirichlet射线4Y=δZ，无需平方自由。 [完整证明](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)。
 
 已证明：同一B=0选择，原mixed三slot图中g₃恒等0的真usual子空间长2e+5、真point交长2e−5，故满射整个k¹⁰ Sha(B)。真实xy inclusion令全部旧branch strict；全group上任意Sha并未都称B像。 [完整证明](results/R1084-the-whole-ordinary-sha-group-on-the-two-direction-norm-variety-has-representatives-in-just-the-two-positive-horizontal-slots.md)。
+
+已证明：任意前置有限j，同一完整R_j三slot核逐branch等于old-strict usual Sel_{p^j}且不损位。两pure全圈核阶p^{j(p+2)+2}由真strict点和原Xi/b_i填满；残WC正6负4，负部恰mixed像。 [完整证明](results/R1084-the-entire-marked-residual-kernel-on-the-neutral-field-is-strict-ordinary.md)。

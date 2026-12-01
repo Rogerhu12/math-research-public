@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:17:01 UTC，main fdd0e0ef9c06e6a952e389c235246729148d6eb9。
-私库：2026-12-01 02:17:01 UTC，main 48ac9f00c1dbee2c23aa3c73e9374f3f9f972dd4。
+公开：2026-12-01 02:17:03 UTC，main e507ad01d6753b268923973d5c148927e094672a。
+私库：2026-12-01 02:17:03 UTC，main de3e5059de779589765a2b5c664b11048feda0a4。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -52,6 +52,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-whole-mixed-sha-two-horizontal-slots-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-entire-neutral-strict-usual-kernel-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[whole-mixed-sha-two-horizontal-slots](results/R1084-the-whole-ordinary-sha-group-on-the-two-direction-norm-variety-has-representatives-in-just-the-two-positive-horizontal-slots.md)：同一B=0选择，原mixed三slot图中g₃恒等0的真usual子空间长2e+5、真point交长2e−5，故满射整个k¹⁰ Sha(B)。真实xy inclusion令全部旧branch strict；全group上任意Sha并未都称B像。
+[entire-neutral-strict-usual-kernel](results/R1084-the-entire-marked-residual-kernel-on-the-neutral-field-is-strict-ordinary.md)：任意前置有限j，同一完整R_j三slot核逐branch等于old-strict usual Sel_{p^j}且不损位。两pure全圈核阶p^{j(p+2)+2}由真strict点和原Xi/b_i填满；残WC正6负4，负部恰mixed像。
