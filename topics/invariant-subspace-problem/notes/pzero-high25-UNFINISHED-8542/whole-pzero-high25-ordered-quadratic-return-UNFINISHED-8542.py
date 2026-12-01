@@ -56,6 +56,8 @@ def make_true_xi_parent(runtime,ordinary,scales,pure,lower_substitution,model_co
               dict(physicalZ=z,physicalE=e,actualXi=xi,actualEta=eta,
                    clearedWeight=Aparent,quadraticP0=D0,originalP0=pzero,
                    actualDb=Db,H=H,g=g,k=k,exactPolynomial=numerator))
+    pure_frame["trueOrderedNumerator"]=dict(UParent=Aparent,rawU=U,rawXi=xi,rawEta=eta,
+                    weightedU=Au,originalRf=Rf,oldM=data["mPayment"],oldR=data["rPayment"])
     paid_Db=Db_unit(lower_substitution(dbcp),dbcp,pure_frame)
     runtime["remember"]("PHYSICAL_CLEARED_XI_AND_TRUE_M_R_P_FEES",
                         dict(Hxi=root,DbUnit=paid_Db,Rf=Rf,A=Aparent,D0=D0,p0=pzero))

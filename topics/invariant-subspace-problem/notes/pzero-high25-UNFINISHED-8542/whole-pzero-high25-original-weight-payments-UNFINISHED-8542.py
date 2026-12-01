@@ -76,6 +76,15 @@ def make_original_weight_payments(runtime,ordinary,scales,pure):
         return original("Db",operand,dict(polynomial=polynomial,
                      role="literal four-variable positive 2r*Db=Df in (5)"),{})
     def scoped(name,operand,role,scope,currentValues):
+        if name in ("b","c"):
+            traced=make_actual_trace_coefficients(runtime,ordinary,scales,pure,scope,currentValues,False)
+            true=frame["parameters"][name]
+            witness=frame["primitiveUnits"][name]
+            fee=-traced[name].scale(witness)
+            fee.bind(scope.E*(one-witness*operand),(scope.kernel.label,"physical-trace-unit",name),
+                   "two actual moment differences and the original primitive trace inverse",
+                   dict(physicalTrace=true,primitive=witness,twoMomentFee=traced[name]))
+            return witness,fee,dict(kind="actual-native-trace",physical=true,moments=traced)
         pay=original(name,operand,role,currentValues)
         h=scope.idem_error
         entries=[zero for g in h.generators]

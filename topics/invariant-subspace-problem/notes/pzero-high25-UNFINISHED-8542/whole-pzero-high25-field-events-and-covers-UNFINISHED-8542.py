@@ -137,12 +137,17 @@ def complete_split_cover(runtime,ordinary,bridge,prefix,field_id,A,leaves):
         count(balance,p.i,-1);count(balance,cp.i,1);count(balance,cn.i,1)
         fees.append(fee);events.append(dict(parent=p,children=(cp,cn),split=record,fee=fee))
     assert leaves
-    base=leaves[0]["parent"]
+    base=leaves[0].get("parent")
+    if base is None:base=leaves[0]["scope"].idem_error
     result=ordinary["Certificate"](base.generators,base.labels)
     for fee in fees:result=result+fee
     for item in leaves:
         p=item["projector"]
-        assert item["parent"].value.i==p.i
+        if "parent" in item:
+            assert item["parent"].value.i==p.i
+        else:
+            assert not item["scanned"]["member"] and item["scanned"]["nonmemberDual"] is not None
+            assert item["scope"].E.i==p.i
         count(balance,p.i,-1)
     assert not balance,("missing or duplicated physical support branch",balance)
     total=ordinary["sumx"](v["projector"] for v in leaves)

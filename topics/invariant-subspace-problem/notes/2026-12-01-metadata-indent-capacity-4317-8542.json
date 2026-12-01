@@ -1,0 +1,120 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T22:52:48.094353+00:00",
+  "sourceCommit": "6361b75704da58c22fad1fa4fa7d1ec626fb71f4",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-full15-fixed7-FIRST-complete-return-8542-metadata.json",
+      "beforeBlob": "3c26f9726f32d96891d3bbb1bbed2799aea9f590",
+      "beforeBytes": 144497,
+      "beforeSHA256": "6741ef13302620c6cac94c53244ef85ce8a2a20a139af650e69d8cbb956b7953",
+      "afterBytes": 92339,
+      "afterSHA256": "743fa9e2dc8a89861a934462c2cc9f074be3eeecbc1bed85f327ce2e6cc87c32",
+      "bytesSaved": 52158,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "number": 4129,
+        "session": "Astra-ISP-8542378f-20261127",
+        "workflowRunId": 46516845938,
+        "workflowJobId": 142194634858,
+        "workflowAttempt": 1
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-Jzero-full15-fixed8-FIRST-metadata-8542.json",
+      "beforeBlob": "e51ad81216454c98f20c90b9dd4cb82e63dce7e1",
+      "beforeBytes": 125853,
+      "beforeSHA256": "67ba71011ef32d8b5811d3402f1c2a5423d4ccda8237b29c8d7967966ad7e2fd",
+      "afterBytes": 80023,
+      "afterSHA256": "f1648df27ef6c2d10a17af8504ba1fb7806782532f385f24a270e384eb07c4eb",
+      "bytesSaved": 45830,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "kind": "actual-bounded-FIRST-metadata",
+        "number": 4052,
+        "actionsRunId": 46423690984,
+        "actionsJobId": 141865087734,
+        "actionsRunAttempt": 1
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-plus-two-pzero-Kzero-nine-first-actual-8542-metadata.json",
+      "beforeBlob": "75ea67c6680dad74970e4861f2a4101d0bf199ad",
+      "beforeBytes": 121765,
+      "beforeSHA256": "6aaa80d5afa04bd1c78a84383b975e2e9ba9555f92844cc5c84093de3fddc256",
+      "afterBytes": 81143,
+      "afterSHA256": "ad0c2a897a40b29a0c8558a6ddca8817f1afd1cfbbd4c8370e9e8cc8b091b3ee",
+      "bytesSaved": 40622,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "number": 3984,
+        "actionsRunId": 46375719302,
+        "actionsJobId": 141702640145,
+        "runAttempt": 1
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-entire-gamma-zero-fixed8-FIRST-metadata-8542.json",
+      "beforeBlob": "0f5078247000a032506e26c9cc1ea5c6f3e3e0e1",
+      "beforeBytes": 119258,
+      "beforeSHA256": "b53eee683956c3e439b4b7882ebc941afb6331dbae294d847b985c1678c5307d",
+      "afterBytes": 74994,
+      "afterSHA256": "9f4eaf3bba9e3f86ffccbfa66ec669028d4c0ce5ae7b5142e130fea89f7f1f36",
+      "bytesSaved": 44264,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "conclusion": 4031,
+        "runId": 46407488773,
+        "jobId": 141809498242,
+        "attempt": 1
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-A1-positive-unimodular-mean-Lb-q2-R6-full-mod1009-8542-execution.json",
+      "beforeBlob": "f07bfb9d3601131d0b571fedb25d3884325a32f1",
+      "beforeBytes": 129031,
+      "beforeSHA256": "e61d8855a63419980c462e8bd19a0c36bf5a424d6955d0201e683d1ea2273546",
+      "afterBytes": 94445,
+      "afterSHA256": "e1224a1f2aa08665e7ab0cb77d5053664e3096659521ab1af3f6f0b5b913fb67",
+      "bytesSaved": 34586,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "session": "Astra-ISP-8542378f-20261127",
+        "sourceGitBlob": "0d5718d6dd197768bd39d2b9c9a9b31eb0535d13",
+        "sourceExitCode": -14
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-nzero-lambda-B38-all-fields-first-actual-8542-metadata.json",
+      "beforeBlob": "95c61b86bf3eecadd9f2999da11eed3cc6e4b231",
+      "beforeBytes": 95677,
+      "beforeSHA256": "e1eea9a0441632823ed077d1039fc22dfa89f98f6f03520c2a324c51417569c6",
+      "afterBytes": 71141,
+      "afterSHA256": "a2433d5996fda722792ce34d0839362a0df34d27a5a0b09ce356460e40fdde35",
+      "bytesSaved": 24536,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "actionsRunId": 46319528001,
+        "actionsJobId": 141524166730,
+        "actionsAttempt": 1
+      },
+      "catalogueFormat": null
+    }
+  ]
+}

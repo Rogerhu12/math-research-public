@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4317. 已证明：整个严格p0原图三Gram polar共同单位、j普通可逆及准确a1=0。** [完整新范围证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-unconditional-Gram-polar-unit-and-exact-first-translation-zero.md)独立重建所有旧自由恒等式所需的真实Gram/节点/mean输入，十支撑正清后评价既有S15；不重播、不从小图成员直接外推。原D(a1)现闭，全p0余相容仍开。
+
 - **4316. 已证明：整Xi面第一simple矩零分支的普通二次头单位及纯72、有序144全厚有限核心。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-simple-moment-whole-P2-weighted-ordinary-finite-core-72-and-ordered-144.md)真实P2/完整weighted给二三次和非零五阶结式，降头用真实有理点与有限差排除；不附加N自项、不反未来共轭norm、未宣整个分支空。
 
 - **4315. 已证明：严格p0全图的四Gram行差共同单位，整k3零及全部幂厚层普通排空。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-regular-Gram-row-obstruction-and-global-k3-ordinary-unit.md)由真对边两行和、方差、DU_i及三次节点给三次幂零矛盾，不依共同RNC头的运行；两帧各自k3及原各因子、cfr/z/d1付款。D(a1)另有真实Jb头单位，未宣全p0空。
