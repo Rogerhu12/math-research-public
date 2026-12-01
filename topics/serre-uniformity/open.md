@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原最低型的完整整格门
 
+[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)保实际c=B₁^(p+1)首p，对全部G★同时合高槽cH_j和有极低槽V_j/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2；critical和完整上尾不删。对Fp首中心，剩余算术行是A★((σ−1)ZΩ)。两真饱和输入在l0<t、c_hbar0可同单位规范为Fp首中心；原R1233未饱和偶轨则已由实际α、原有理积分证明此行自动成立，不能筛根。该轨只余两行公共数字的行列式（两导零须两N零）；一般饱和高period/Z系数不作下降。
+
 [R1678](results/R1678-original-global-Fermat-primitive-and-actual-cuspidal-Fourier-adjoint.md)把原ZΩ搬到全Fermat的sZ，证明actual Θphys−ΘH=p(d_Te)^(2p)Θ_R(sZ) modp²；12d_T⁴、底/纤维微分分开，全SS首p极留companion。差在全部fine尖为cusp，前p−1实际Fourier差/p准确恢复Z，故A★(Z)=Σω_jh_j为指定有源行。除p先在整个P对偶付清再限制I；完整Hecke companion差、参考变化、两whole消导组合及G★保留。可恢复不代指定行非零。
 
 [R1679](results/R1679-original-unquotiented-Abel-digit-and-single-rational-Hensel-scalar.md)在原I/pI未取商前核−3wF′与+3wF′准确相消，保literal β_src，得N=C̄_*⁻¹F([w₀])/p=N_T−b_src w₀D。一个原有理下一数字存在恰N^p−ND^(p−1)=0于Sym^p(I/pI)，所有whole共用同一Fp数字；D零仍须N零。双真输入给纯次与行列式混合槽，相关/一导零/两导零支全保；此iff仅到模p²I，未得实际障碍非零。

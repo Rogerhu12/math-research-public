@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **完整高源的Frobenius误差与原偶轨上的自动有理性**：[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)保实际c=B₁^(p+1)首p，对全部G★同时合高槽cH_j和有极低槽V_j/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2；critical和完整上尾不删。对Fp首中心，剩余算术行是A★((σ−1)ZΩ)。两真饱和输入在l0<t、c_hbar0可同单位规范为Fp首中心；原R1233未饱和偶轨则已由实际α、原有理积分证明此行自动成立，不能筛根。该轨只余两行公共数字的行列式（两导零须两N零）；一般饱和高period/Z系数不作下降。
+
 - **全Fermat原函数与真实cusp Fourier差的完整恢复**：[R1678](results/R1678-original-global-Fermat-primitive-and-actual-cuspidal-Fourier-adjoint.md)把原ZΩ搬到全Fermat的sZ，证明actual Θphys−ΘH=p(d_Te)^(2p)Θ_R(sZ) modp²；12d_T⁴、底/纤维微分分开，全SS首p极留companion。差在全部fine尖为cusp，前p−1实际Fourier差/p准确恢复Z，故A★(Z)=Σω_jh_j为指定有源行。除p先在整个P对偶付清再限制I；完整Hecke companion差、参考变化、两whole消导组合及G★保留。可恢复不代指定行非零。
 
 - **实际靶商的整三次相位与原有理下一位的源常数消元**：[R1682](results/R1682-original-Frobenius-quotient-integral-cubic-phase-and-rational-Hensel-kernel.md)由原Q线闭相对Fr商的真实α及相容Honda框，逐Artin层ST给B₁³=(σκ_src)³；原同一raw节点的两深余迫θhat≡−1 modp^(p−1)。故ℓ=(β_src A◇³)^−1≡3/Norm(κ_src)³ modp²来自Zp，ℓbar=−3A₁⁶。取原有理y₀=ℓbar w₀的Teich核，Ψ/W±的全部有限系数在Zp；N_lit=N_y+u_ℓw₀D且u_ℓ∈Fp，所以原共同下一位iff N_y^p−N_yD^(p−1)=0于Sym(V)，无需κ_src首p。actualν、G★、全CM/SS、I内整体除p和D零支仍保。

@@ -4,7 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：2bda2885f3e2dc41eaf308111238f2cc4a873c86**（2026-12-01 04:46:13 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:43:31至1ce65973，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0443.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：25988a3d768a8e54679bb8747bb283a38bd7b3bc**（2026-12-01 04:58:46 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:43:31至1ce65973，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0443.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+
+根README新增第17条差异已于04:58逐读（5b317e2ab4546caafeac33b42069a86032a7bb1e）：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；已立即执行，课题README无变。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近04:43:31已完成；04:43原生重试仍无环境。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -46,6 +48,8 @@ R1666 同步实际Honda/level/Hodge付θnorm=1，全六级各尖付whole pure高
 
 ### O4：真实whole格与下一p障碍
 
+[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)保实际c=B₁^(p+1)首p，对全部G★同时合高槽cH_j和有极低槽V_j/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2；critical和完整上尾不删。对Fp首中心，剩余算术行是A★((σ−1)ZΩ)。两真饱和输入在l0<t、c_hbar0可同单位规范为Fp首中心；原R1233未饱和偶轨则已由实际α、原有理积分证明此行自动成立，不能筛根。该轨只余两行公共数字的行列式（两导零须两N零）；一般饱和高period/Z系数不作下降。
+
 [R1678](results/R1678-original-global-Fermat-primitive-and-actual-cuspidal-Fourier-adjoint.md)把原ZΩ搬到全Fermat的sZ，证明actual Θphys−ΘH=p(d_Te)^(2p)Θ_R(sZ) modp²；12d_T⁴、底/纤维微分分开，全SS首p极留companion。差在全部fine尖为cusp，前p−1实际Fourier差/p准确恢复Z，故A★(Z)=Σω_jh_j为指定有源行。除p先在整个P对偶付清再限制I；完整Hecke companion差、参考变化、两whole消导组合及G★保留。可恢复不代指定行非零。
 
 [R1679](results/R1679-original-unquotiented-Abel-digit-and-single-rational-Hensel-scalar.md)在原I/pI未取商前核−3wF′与+3wF′准确相消，保literal β_src，得N=C̄_*⁻¹F([w₀])/p=N_T−b_src w₀D。一个原有理下一数字存在恰N^p−ND^(p−1)=0于Sym^p(I/pI)，所有whole共用同一Fp数字；D零仍须N零。双真输入给纯次与行列式混合槽，相关/一导零/两导零支全保；此iff仅到模p²I，未得实际障碍非零。
@@ -58,6 +62,6 @@ R1668 原负whole及导数补偿、真实Hecke首p和所有源沿前态；ambien
 
 O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j的o(√T)计数不代有限；四固定CM域不代全部无CM E/Q。所有pins沿归档/open/outcome保留。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗均DONE，不重跑扩扫。O2/O3保Euler/Bernoulli/调节子/Wieferich所有零支、p1019/K₂/K₈/3511/1093和h3/h4量词。O5 R907 artifact404不凭摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不可套非整EDS，JKP/Zhang立方CM排支已撤；Selmer/Sha或类群下界不自成矛盾。
 
-待复核/接续：R1679未商首位与R1681原source的σ²下降已推；R1682真实靶商/原节点整相位与有理y核已独审推送；O1接R1683完整G★的Frob误差，须保实际whole首p源。R1678全Fermat与真实Fourier来源已付；global继续消费actual (σ−1)Z与指定Ob。R1680旧稿因重叠R1420/R1625撤出发布队列，不重复本原质量或q下界；O2另追同固定点strong elliptic Wieferich的可消费条件。
+待复核/接续：R1679未商首位与R1681原source的σ²下降已推；R1682真实靶商/原节点整相位与有理y核已独审推送；R1683完整G★误差及未饱和轨的自动有理性已付；R1685正核整个饱和格的Fp结构并转公共数字楔积。R1678全Fermat与真实Fourier来源已付；global继续消费actual (σ−1)Z与指定Ob。R1680旧稿因重叠R1420/R1625撤出发布队列，不重复本原质量或q下界；O2另追同固定点strong elliptic Wieferich的可消费条件。
 
 最近真实Actions pull04:43:31，run46577782576/job142404507983，两README空差异已逐读；topic109883975字节、13011文件、无超限MD。下一次真实pull不晚于05:43:31（计划05:23）。原生04:43重试仍不可用，恢复即核未推763a73cf。每条独审单推，非快进立即合最新父头/规差再推到成功。持续工作，不等阶段回复。
