@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 18:18:34 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 18:19:30 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/913cb84897e42cf2dc72d4aa9de62b3ed9556577/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已部分克隆并实际pull。公开根/课题README已核至ab418b2d9d5af8eb9123135dd6c4ae0e9bddd8be（18:09恢复actual pull，两README无变；每次推前再次pull--rebase）；私库17:30 actual pull/read-diff已核至a6289cae4e191aa511d9ecd1e4752d8009376315，README同blob ed9da425aff9f33396e31bb43abfdf086c20f3f7。QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已部分克隆并实际pull。公开根/课题README已核至3ba65fb8447a73c551efc17485954ae6127fd704（18:09恢复actual pull，两README无变；每次推前再次pull--rebase）；私库17:30 actual pull/read-diff已核至a6289cae4e191aa511d9ecd1e4752d8009376315，README同blob ed9da425aff9f33396e31bb43abfdf086c20f3f7。QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53至14:50所有失联/满盘/旧GPR停止和原SHA恢复细账保上方不可变H。旧过期GPR没有完整认证，.217843只diagnostic；notes/astra-fa7bea82-physical-stopped-carrier-recovery.md全范围/源/日志继续有效，现沿真实输运估计推进。
 两克隆启用sparse-index以缩小索引；公开pack现持久.git目录并depth512恢复；私仓17:30已重建持久no-tags/treeless/shallow/sparse clone，新源Python禁pyc；已公开重复草稿移至workspace/research-drafts-archived保原文，正式proof和代码均在库。工作输入在workspace的waist-input、positive-input、physical-input；代码只在本topic/notes/astra-fa7bea82-{waist,positive,physical}-*，正式结论在results/R*.md；可重算载体均不入库。
@@ -38,6 +38,8 @@ geometry43584188751/26仅在同η0 wholecore+caps C0≤1e−4、|δν|≤1e−5�
 
 - R328新真实全域积分与mean下界给固定metric背景1e−4球的Λ逆<1.375及两阶变化；不授全composition/CG/gauge/物理逆连续，也不替ν或metric变化。
 
+- R277四阶实际特征流导数<367.542，R274端点全输出<.276421，含完整Γ密度交换及ASQ真低行。严格Schur剩余为(P−MR)A_further P，原高.571不可转收反向low。
+
 ## 正在闭合的主线
 
 POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCHARTS/RAW96已成。R154五负根、R169负particular、R164/R162 DtN onto/逆61375、R179齐次height返回均保；它们不免真正96⊕∞物理Schur与非线性同解匹配。
@@ -50,7 +52,7 @@ R276在新split域重付全部scalar/Gram/high频/compactness与真根-谷-外�
 ## 原始CI与当前计算
 
 negative full46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）48/48成功，positive full46647515267/1（event12479506d591ce4ef08139a7d710cd668818a088）93/93成功；全原日志、group/terminal/identity、状态连续与强admission均齐。R321接全375168负+213948正列格和全部原pilot/root/taper，旧科学不重算。最后17负/37正/11正的完整准入SHA在R321。
-R292 joined negative仅续未完格，已完约2445/3073；完整负项不和R322重复。R322同一selected Λ双根接收已登记；R325完整强low→high已登记（同低头逆后<.495698957）；R326真high→low、R327新GΓ全自然CG远端已成待逐条登记。R313新有限试探完整结果已成但界宽；R323全严格负二阶模型已成宽界，后继R329以完整Codazzi+真残差去人工seams，R330真低signed/Θ反馈及R331中频全CG继续。
+R292 joined negative仅续未完格，已完约2445/3073；完整负项不和R322重复。R322同一selected Λ双根接收已登记；R325完整强low→high已登记（同低头逆后<.495698957）；R326坐标+直接free的真high→low已登记<.902398127，消同一低头的相应高误差<.915603409；R327新GΓ全自然CG远端已成待登记。R313新有限试探完整结果已成但界宽；R323全严格负二阶模型已成宽界，后继R329以完整Codazzi+真残差去人工seams，R330真低signed/Θ反馈及R331中频全CG继续。
 18:06 executor断开后R320经Git API成功；18:09恢复actual pull至ee161b750c02695f18837449c7577168f8f860da，两README差为空，未把API写入当CLI pull。此前满盘/失败/未知细账全在上方不可变H，已成科学不重跑。
 
 ## 其余路线
