@@ -8,15 +8,15 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。03:54 UTC只读探测仍无执行端；03:25至03:54 GitHub接口限额已恢复。公开终端run46572495415已逐推93–97，最后dcbf58f2ba0b9b07d0e5693d38fd73cfff151bce（04:00:31）；至92的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。03:54 UTC只读探测仍无执行端；03:25至03:54 GitHub接口限额已恢复。公开终端run46574014583已逐推98，最后5e6e393a3d01e26e9c51ae468ef047fa2785b076（04:13:02）；至97的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:13:01 UTC，main e45cf696047b2d000a04060bc683d4d340cba540。
-私库：2026-12-01 04:13:01 UTC，main 7f80361ce41dc9509e8d2bd947958001771f8310。
+公开：2026-12-01 04:24:56 UTC，main b4cab754a56de588147110f4a3024e8fb2a4296c。
+私库：2026-12-01 04:24:57 UTC，main 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -44,16 +44,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-full-bounded-hall-trivial-stabilizer-height-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-regular-ring-full-primitive-fourier-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[full-bounded-hall-trivial-stabilizer-height](results/R1082-the-full-bounded-hall-packet-and-the-heights-of-its-integral-laplacian-points.md)：固定−959全有界Hall经四条真7/137退化映射与Pila–Tsimerman证明每非平凡奇圈(g−1)Y_q非挠；Baker–Silverman给原Lap整点平均高度≫最大prime-power³。全球高度不冒充q处阶下界。
-
-[original-genus-moving-prime-independence](results/R1082-the-original-genus-packet-modulo-moving-study-primes.md)：完整模多项式轨道Mahler平均给hhat(Y_q)≪logq，故p≫√logq时每(g−1)Y_q在X(Dab)非p倍；固定r的真圈平移在p≫(logq)^(r/2)时独立，Linnik给无穷实际p。其它p′Hall与顶层导数仍须另证。
-
-[fixed-seven-quaternion-deep-maximal-supply](results/R1082-deep-maximal-hilbert-packets-with-one-gaussian-inert-discriminant-prime.md)：正密p、充分大偶k下，B7纯四元conjugation及四元格coset theta供≫p^((1/2−ε)p^k)不同最大CM域；唯一Gaussian惰判别素7，保137一次、两32旗、[p]与规范log精确p^k阶。原完整toric norm估价1仍待。
-
-[nondivisible-rank-one-genus-norm-shell](results/R1082-a-nondivisible-full-rank-one-genus-point-on-deep-frobenius-norm-shells.md)：固定尖点F=θ16·g°959的真首迹A(1103)=2，经Bogomolov共同标量、Deligne短值与有限校正多项式筛，正密p的p^(p^k)壳有完整E959参考属点全Hilbert母非p除。去squarefactor保K/β；原p类精确阶、log首位和137首迹未由此推出。
-
-[two-full-genera-one-definite-gaussian-test](results/R1082-two-full-hilbert-genera-on-the-same-definite-gaussian-test.md)：D=−959s允许额外Gaussian惰素；四阶Artin ξ修中央字符后，两全primitive RankinL互换，双Waldspurger比逐处消全部变Euler及global adjoint。原两full periods的平方比等同一τ在1/j7的对偶乘积比，指定p位保留；两个值不被局地unit或global normalizer自动等同。
-
-[regular-inert-ring-prime-usual-comparison](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)：固定K=−959用真Kummer/Chebotarev给任意m=p^a环类商，p处Frob生成而aℓ为单位及ℓ处H¹=0。普通三辅助类加一次J-cohomology除法保两p处全usual；原一次moment任意非零即Sha[p∞]有限。参考moment阶≥p^(a−s_p)，未传原属。
+[regular-ring-full-primitive-fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)：固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。

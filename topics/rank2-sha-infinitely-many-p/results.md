@@ -261,3 +261,5 @@
 已证明：D=−959s允许额外Gaussian惰素；四阶Artin ξ修中央字符后，两全primitive RankinL互换，双Waldspurger比逐处消全部变Euler及global adjoint。原两full periods的平方比等同一τ在1/j7的对偶乘积比，指定p位保留；两个值不被局地unit或global normalizer自动等同。 [完整证明](results/R1082-two-full-hilbert-genera-on-the-same-definite-gaussian-test.md)。
 
 已证明：固定K=−959用真Kummer/Chebotarev给任意m=p^a环类商，p处Frob生成而aℓ为单位及ℓ处H¹=0。普通三辅助类加一次J-cohomology除法保两p处全usual；原一次moment任意非零即Sha[p∞]有限。参考moment阶≥p^(a−s_p)，未传原属。 [完整证明](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)。
+
+已证明：固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。 [完整证明](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)。

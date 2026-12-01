@@ -27,3 +27,9 @@
 - 2026-12-01 04:12:58 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核K×/m注入、Teich commutator给额外cyclotomic步独立、完整Pic商关系和aℓ非零；核ordinary triple的异号有限—奇异配对及小阶类检测、J唯一提升、所有坏点与两p处整正规基。删除未逐项核的moving-D泛化句，明确p∤h_K。保所有Hall及两32旗，未以参考非零替原moment。最新文献2611.09192的Hyp5.1(H5)已假c₂(p)≠0，不把其派生结论用于填本门。 真实公开pull f243f1f7803697a96737f49b6b2741d43411c560（2026-12-01 04:12:58 UTC）；私库 f008647d5c4cbf9f6440e3b2b5b060b245d7a32b（2026-12-01 04:12:58 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 04:13:01 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull e45cf696047b2d000a04060bc683d4d340cba540（2026-12-01 04:13:01 UTC）；私库 7f80361ce41dc9509e8d2bd947958001771f8310（2026-12-01 04:13:01 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 04:24:53 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核normal trace单位、每exception斜率贡献≥1、固定class根/Hodge frames及任意N整q展开；亲读Kriz–Li Th3.8及§3.6(14)前真实primitive/stabilization。原型f虽SS但source CM ordinary canonical，Frob不偷换target isogeny；full反演除数≤1/(p−1)。补可读作者PDF、修导子阶用词。 真实公开pull 697764879e5761f0081c7c5481461f53171a54ca（2026-12-01 04:24:53 UTC）；私库 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a（2026-12-01 04:24:53 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 04:24:55 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 2b1d9e475f4c908b92ee0283090c92ea43ebad8a（2026-12-01 04:24:55 UTC）；私库 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a（2026-12-01 04:24:55 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 04:24:57 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull b4cab754a56de588147110f4a3024e8fb2a4296c（2026-12-01 04:24:56 UTC）；私库 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a（2026-12-01 04:24:57 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
