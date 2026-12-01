@@ -1,0 +1,7 @@
+{
+  "run_id": "46767031361",
+  "job": "held-d150-45",
+  "source_sha": "1daeb711917cda6e68314ee64b75ae41b029d2b8",
+  "hashes": {},
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
