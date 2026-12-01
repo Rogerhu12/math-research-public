@@ -127,3 +127,12 @@ fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/tempor
 三interval Newton真ground收缩、新386阶极响应残差与五node原档保留，旧22个逆的窄schedule11真常数直接复用不重算。末新费10672181602548ns实际FINAL印；原918351665804ns另账。官15515287071/31676B/SHAeecc0c17402753ffeabfca778d22f016433942a18c276456225fdac80ae80efe于17:12:29上传，run17:12:31success。限定子问题已闭，下一实际octic primary/cubic/有限实体继续。
 
 尚未stage的最终385f0733逐字保原1c0774、只插低阶核代表段，根核prefix/suffix完全相同并全读新证。F(v)=LX+Σ1..4 Uj(v)在每条二维首速射线Gram无≤4项，故多项式恒无这些项；逐阶v(t)=tw+t²w2+t³w3+t⁴w4和时变欧氏刚体吸收所有所述fundamental/rigid自由。grade5只留E5(w)，新增第五位置是linearized range，stress不变。若存在其他独立齐次核仍不覆盖，不把已知两维fundamental假装全核。
+
+
+## 2026-12-01 — H95实际两主根面正传成功但连接区间未分零
+
+<!-- reviewed-publication-key: r935-the-actual-two-primary-face-enclosures-remain-unresolved -->
+
+根全文核020f329note和实际job142818768990/源693bac0b0911dad048aa73c256e9687210f78d67：PRIMARY_ZERO_ENERGY_FACES [0,0] False，lower/upper b脸各63条、深5。印出的同一高d叶两半positive_half_steps[16,17]，连接lower区间[−2240474083474215918567235899/2596148429267413814265248164610048,8441451147280289909734945195/10384593717069655257060992658440192]及upper区间[−14998151182849377407856363271/20769187434139310514121985316880384,19808543778821623346721492405/20769187434139310514121985316880384]都跨0。
+
+因此正传成功不能推全脸符号，更不能当primary根不存在；有条件零点横截结论仍保。新primary费70873124170ns，官15514439330/16285B/SHA1cb7ae33c2ea5e07c7ad17040de0c370e15efa67d82cefb75dd1d2c80a3aa991；H92源817954852940ns及独立H95实体费分列。不重复已付两脸同样诊断，利用后返真实m3增广逆换相关primary函数及新残差输入。
