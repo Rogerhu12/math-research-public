@@ -22,6 +22,7 @@ def run(C,mean,near,physical_geometry,ceiling,retained_step,start_path):
         p.add_argument('--'+name,type=float,default=default)
     p.add_argument('--additional-fit',nargs=3,type=int,action='append',default=[])
     p.add_argument('--retained-grid-count',type=int,default=3)
+    p.add_argument('--bridge-observe-only',action='store_true')
     p.add_argument('--bridge-scales',nargs='+',type=float,
                    default=[1.,.75,.625,.5,.375,.25,.125,.0625])
     o,_=p.parse_known_args()
@@ -73,7 +74,14 @@ def run(C,mean,near,physical_geometry,ceiling,retained_step,start_path):
                   all(r['minimum_area']>1e-4 and r['normal_pose_max_debt']<=1e-8 for r in rows) and min(margins)>=0.)
         return {'branch':near.objective(rows),'peaks':[r['peak'] for r in rows],'K':max(r['K'] for r in rows),
                 'minimum_retained':min(margins),'material':mat['material_lower'],'normal_pose':max(r['normal_pose_max_debt'] for r in rows),
-                'all_physical_guards':hard,'paired_budget_met':bool(peak<=ceiling)}
+                'all_physical_guards':hard,'paired_budget_met':bool(peak<=ceiling),
+                'observations':rows,'material_observation':mat}
+    if o.bridge_observe_only:
+        trial=evaluate(c)
+        C.R.emit('actual-complete-joined-grid-observation',field=C.R.sha(c),
+                 physical_acceptance=bool(trial['all_physical_guards'] and trial['paired_budget_met']),
+                 old_rays_retained=len(retained),grid=sig,**trial)
+        return
     old=evaluate(earlier)
     C.R.emit('actual-grid-extension-ancestor',**old)
     if not old['paired_budget_met']:
