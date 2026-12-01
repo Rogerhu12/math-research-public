@@ -1,0 +1,156 @@
+name: 3f95 exact fitted targets across real flat-to-curved joins and the complete twofold metric bound
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/3f95-strong-fitted-curved-cauchy-from-actual-twofold-rims.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-strong-fitted-curved-cauchy-from-actual-twofold-rims
+  cancel-in-progress: false
+jobs:
+  rich:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cd8d6655e1db749f21d694f1d8bd37584ab953d7
+          fetch-depth: 1
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flexible-closed-surface/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Pull both rule repositories and prepare the frozen position source
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          S="$GITHUB_WORKSPACE/$topic/scripts"
+          W="$RUNNER_TEMP/physical"
+          printf 'S=%s\nW=%s\n' "$S" "$W" >> "$GITHUB_ENV"
+          mkdir -p "$W" "$RUNNER_TEMP/ancestor"
+          test -n "$PRIVATE_READ_TOKEN"
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          pub="$RUNNER_TEMP/public-rules"
+          priv="$RUNNER_TEMP/private-rules"
+          env -u PRIVATE_READ_TOKEN git clone --quiet --filter=blob:none --single-branch -b main --sparse "https://github.com/$GITHUB_REPOSITORY.git" "$pub"
+          env -u PRIVATE_READ_TOKEN git -C "$pub" sparse-checkout set --no-cone /README.md "/$topic/README.md"
+          git -c credential.helper= -c credential.helper="$helper" clone --quiet --filter=blob:none --single-branch -b main --sparse https://github.com/Rogerhu12/math-research.git "$priv" >/dev/null 2>&1
+          git -C "$priv" -c credential.helper= -c credential.helper="$helper" sparse-checkout set --no-cone /README.md /QUEUE.md >/dev/null 2>&1
+          cat > "$RUNNER_TEMP/guard" <<'BASH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          pub="$RUNNER_TEMP/public-rules"
+          priv="$RUNNER_TEMP/private-rules"
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          rules() {
+            env -u PRIVATE_READ_TOKEN git -C "$pub" -c merge.stat=false pull --quiet --rebase origin main
+            test "$(git -C "$pub" rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+            test "$(git -C "$pub" rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$priv" rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+            git -C "$priv" -c credential.helper= -c credential.helper="$helper" -c merge.stat=false pull --quiet --rebase origin main >/dev/null 2>&1
+            date -u
+            git -C "$pub" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
+            git -C "$priv" rev-parse HEAD HEAD:README.md
+            test "$(git -C "$pub" rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+            test "$(git -C "$pub" rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$priv" rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+            grep -q 3f95e8ce "$priv/QUEUE.md"
+          }
+          rules
+          if (( $#==0 )); then exit 0; fi
+          setsid env -u PRIVATE_READ_TOKEN "$@" &
+          child=$!
+          trap 'kill -- -"$child" 2>/dev/null || true' EXIT
+          tick=$((SECONDS+2200))
+          while kill -0 "$child" 2>/dev/null; do
+            if (( SECONDS>=tick )); then
+              rules
+              tick=$((SECONDS+2200))
+            fi
+            sleep 8
+          done
+          wait "$child"
+          trap - EXIT
+          BASH
+          chmod +x "$RUNNER_TEMP/guard"
+          "$RUNNER_TEMP/guard"
+          env -u PRIVATE_READ_TOKEN python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          original=8f8b860e7158eb6816fb7bb905f89090819f41d4
+          env -u PRIVATE_READ_TOKEN git -C "$pub" fetch --quiet --depth=1 origin "$original"
+          env -u PRIVATE_READ_TOKEN git -C "$pub" archive "$original" "$topic/scripts" | tar -x -C "$RUNNER_TEMP/ancestor"
+          O="$RUNNER_TEMP/ancestor/$topic/scripts"
+          "$RUNNER_TEMP/guard" python -u "$O/3f95_short_waist_outer_rotating_solve.py" --spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out "$W/r395-16"
+          "$RUNNER_TEMP/guard" python -u "$O/3f95_short_waist_outer_rotating_solve.py" --spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm "$W/r395-16/field.npz" --out "$W/r395-32"
+          "$RUNNER_TEMP/guard" python -u "$O/3f95_short_waist_outer_metric_design.py" --spans 32 --degree 16 --sample 42 --angles 90 --warm "$W/r395-32/field.npz" --steps 24 --out "$W/waist-design"
+          sha256sum "$W/waist-design/field.npz"
+      - name: Actual twofold upper material field
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_fitted_twofold_compensated_cauchy.py" "$W/waist-design/field.npz" "$W/twofold-upper" --entry twofold --side upper --modes 72 --angles 304 --cells 144 --step .00032 --observe 521
+      - name: Actual twofold lower material field
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_fitted_twofold_compensated_cauchy.py" "$W/waist-design/field.npz" "$W/twofold-lower" --entry twofold --side lower --modes 72 --angles 304 --cells 144 --step .00032 --observe 521
+      - name: Solve from the upper curved Cauchy inlet with 24 physical angular modes
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_fitted_curved_wall_cauchy.py" "$W/waist-design/field.npz" "$W/twofold-upper" "$W/real-curved-upper-24.npz" --vend .12 --panels 256 --angles 112 --mode 24 --cells 160 --max-step .0003 --observe 263
+      - name: Solve from the lower curved Cauchy inlet with 24 physical angular modes
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_fitted_curved_wall_cauchy.py" "$W/waist-design/field.npz" "$W/twofold-lower" "$W/real-curved-lower-24.npz" --vend .12 --panels 256 --angles 112 --mode 24 --cells 160 --max-step .0003 --observe 263
+      - name: Solve from the upper curved Cauchy inlet with 48 physical angular modes
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_fitted_curved_wall_cauchy.py" "$W/waist-design/field.npz" "$W/twofold-upper" "$W/real-curved-upper-48.npz" --vend .12 --panels 256 --angles 208 --mode 48 --cells 160 --max-step .0003 --observe 263
+      - name: Solve from the lower curved Cauchy inlet with 48 physical angular modes
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_fitted_curved_wall_cauchy.py" "$W/waist-design/field.npz" "$W/twofold-lower" "$W/real-curved-lower-48.npz" --vend .12 --panels 256 --angles 208 --mode 48 --cells 160 --max-step .0003 --observe 263
+      - name: Certify the entire upper twofold fitted shoulder with the directed physical frame
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_fitted_compensated_rolled_whole_gram.py" "$W/waist-design/field.npz" "$W/twofold-upper" --entry twofold
+      - name: Certify the entire lower twofold fitted shoulder with the directed physical frame
+        if: ${{ !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_fitted_compensated_rolled_whole_gram.py" "$W/waist-design/field.npz" "$W/twofold-lower" --entry twofold
