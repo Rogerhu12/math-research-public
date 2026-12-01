@@ -626,3 +626,12 @@ WFba833c全文核：三官ZIP各SHA，shared.json恢复三组独立原费；核o
 根已经实际读取共job142753585930的TWO_MATERIAL_AXES_H88_RETURN，两分枝stable/amplitude各0，训练与独网η2.3510972868567848e−7/2.3630361944970701e−7、有限材料7.908405529742395e−9/9.383449903684289e−9，两个同实体。官15512141537/113325B/SHA8739724b14ada16ba9edaeb5305d82e1f71a1b31a68bbad23c0a0a5eb82d98bb与另一七支官/共同prepare分开。
 
 真实输出75903532385ns为该独立双轴科学账；实际entry保存后print，不把shared或另七支费重复算。η小仅有限网结果，材下界极小既非宏幅证也不是整材幅上界；原小shape可重建继续留档，后继明确换为同g另真实宽态全位置，重新付自己的F0/D/两手性幅与整像条件。
+
+
+## 2026-12-01 — 真宽圈4实体的全旋转/可积全位置
+
+<!-- reviewed-publication-key: r940b-whole-rotation-and-actual-position-on-the-returned-broad-projective-latitude -->
+
+根此前完整核原1d39九科学源，现逐项比对8cbdd十一图，仅入口由8678替0c5、另加真实cfg/WF，其余八核原字节。入口差只把旧按综合loss选小形改为明确原实测class/index/accepted检验，读取官方第3项bounded whole-latitude rotation seed/真4，不把先前中体两个0的幅迁来。
+
+cfg4128指定同g889aa8ff…三真实cases，root逐行核；WF7229同时SHA校原H88、七支summary与shared记录，source真实exclusive_fee从shared一致读取，不把末stdout2745663601053当官终费。case1/3放首速及真端，case2保真首速/端且八轴curl；sign-free quaternion qqᵀ、完整G含原C、两真切向、全高阶投影和实际同六迹均沿已核八核。每个候选实际F0/全D/双O3材料、独立真整像矩及全时间有限材料κ/球重读；只保有限严格限定，不授宏幅达标。
