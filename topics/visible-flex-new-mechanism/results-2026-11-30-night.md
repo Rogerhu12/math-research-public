@@ -668,3 +668,5 @@
 - [C三真差四支各一次更新](notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md)。
 
 - [B1四真hull原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md)。
+
+- [新宏负K两环](results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md)。

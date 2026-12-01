@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:32:16 UTC / 3c524a8d3c7b0779abd99e1fffde64d6b189aef9**。
-私库最近实际终端 pull 为 **2026-12-01 23:32:15 UTC / 3b6cac386c16d72c5a770081b092025c7c5deff8**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:32:19 UTC / 5e5e7bde259ca6311d3450db0455cadca44d8df3**。
+私库最近实际终端 pull 为 **2026-12-01 23:32:19 UTC / 875f4317c191bd965bfd3bc9bb1bfb1a3d36d1ae**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -72,7 +72,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## 新闭椭圆输入
 
-[新初g/双Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md) 初D<2.29、全时reach≥.23、材>.718与独像正，腰/双正K领/双负K开芯全同g、全dA0；真初a0=.47保全部腰内距。深帽圈Gram仍开，旧g原终belt已排；A→∞近凸极限也不能收敛成宏柔性，须真有限非凸几何。
+[新真负K双环](results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md) 初两宏K<−1环、负K积分>π，固定四点排所有凸内距极限；全时reach>.23、D<2.29、材>.718/独像正、腰内距及全dA保。两整环全时Gram可真法向严降，深帽全tensor仍开，旧完整rim留着必败。
 
 ## 持续工作
 

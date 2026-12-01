@@ -118,6 +118,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B1四真hull原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md)：15549446854/502549174ns；各真8顶点半径2141041197/1073741824，全时环面积708603π/800000原g精确，两幅/D证零损，领圈/全g/全reach仍开。
 
+- [新宏负K两环](results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md)：初两开环K<−1，负K积分>π，固定四点内距排所有凸极限；全时reach>.23、初D<2.29、材>.718/独像正，同dA但全g未成。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
