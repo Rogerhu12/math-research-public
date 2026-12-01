@@ -1,0 +1,118 @@
+'use strict';
+// Cartesian physical displacements on one full meridian. The underlying
+// field is already re-labelled by the independently recorded material map.
+const fs=require('node:fs'),crypto=require('node:crypto');
+const reference=require('./3f95_short_waist_d2_whole_meridian_mark_fit.cjs');
+const mark=require('./3f95_short_waist_d2_whole_meridian_mark.cjs');
+const exchange=require('./3f95_short_waist_d2_prefix_position_exchange.cjs');
+const F=require('./3f95_short_waist_d2_prefix_finite.cjs');
+const Gr=require('./3f95_short_waist_d2_cooriented_graph.cjs');
+const rings=require('./3f95_short_waist_d2_full_complement.cjs');
+const si=require('./3f95_short_waist_d2_prefix_six.cjs');
+const metric=require('./3f95_short_waist_d2_periodic_cauchy_positions.cjs');
+const target=reference.target;
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+const mul=(v,t)=>v.map(x=>x*t);
+const sub=(a,b)=>a.map((x,i)=>x-b[i]);
+const cross=(u,v)=>u.map((_,i)=>u[(i+1)%3]*v[(i+2)%3]-u[(i+2)%3]*v[(i+1)%3]);
+function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative) {
+ const rows=[],targ=[];
+ 
+for(const [j,n,end] of [[3,NX,1],[4,Math.ceil(NX/4),1],[5,NX,.5564285714285715]]){
+ for(let i=0;i<=n;i++){
+ const t=end*i/n,g=target(j,t),o={j,t,g,q:0,dt:end/n,N:[],X:[]},a=F.fieldAt(field,j,j===5&&i===n?t-Number.EPSILON:t);
+ if(i===0&&rows.length)o.q=rows.at(-1).q;else if(rows.length){const mid=target(j,t-end/(2*n));o.q=rows.at(-1).q+end/n/6*(Math.sqrt(rows.at(-1).g[0])+4*Math.sqrt(mid[0])+Math.sqrt(g[0]));}
+ for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,x=Gr.jets(si.six(a,j,t,u,0,false),j,t,.024,.54,.55,1.196),[P,Vt,U,At,Bt,C]=x;const v=mul(Vt,1/Math.sqrt(g[0])),b=mul(Bt,1/Math.sqrt(g[0])),E=dot(v,v),Fv=dot(v,U),G=dot(U,U),L=Math.sqrt(E),Lu=dot(v,b)/L;o.N.push([E,Fv,G,L,Lu]);
+ const ww=Math.sqrt(g[0]);if(typeof o.wt==='undefined'){if(analyticDerivative){if(j===3)o.wt=-rings.ring(-1,1-t,-1,false).wv;else if(j===5){const vs=Math.max(t,1e-9);o.wt=metric.metric(vs,...metric.inletShooting(1400,vs)).wv;}else {const rr=1+.12*t,x=Math.max(0,(rr-1.02)/.1),pa=1.12**4,C=pa*1.12/3,D=3*pa,A=3*8*.8*pa/1.12,p3=10*C-.4*D+.005*A,p4=-15*C+.7*D-.01*A,p5=6*C-.3*D+.005*A,Cp=x*x*(3*p3+x*(4*p4+5*x*p5))/.1,Cpp=x*(6*p3+x*(12*p4+20*x*p5))/.01;o.wt=.12**2*Cp*Cpp/(320000*Math.sqrt(1+Cp*Cp/320000));}} else {let h=5e-6,t0=Math.max(0,t-h),t1=Math.min(end,t+h);o.wt=(Math.sqrt(target(j,t1)[0])-Math.sqrt(target(j,t0)[0]))/(t1-t0);}}
+ o.X.push([P,v,U,sub(mul(At,1/(ww*ww)),mul(v,o.wt/(ww*ww))),b,C].flat());}
+ rows.push(o);if(i!==0||!targ.length)targ.push(o);
+ }}
+const Q=rows.at(-1).q;
+function fOf(q){if(q<=0)return targ[0].g[1];if(q>=Q)return targ.at(-1).g[1];let l=0,r=targ.length-1;while(r-l>1){let m=(l+r)>>1;if(targ[m].q>q)r=m;else l=m;}let a=targ[l],b=targ[r],h=b.q-a.q,v=(q-a.q)/h,w=1-v;return w*w*((1+2*v)*a.g[1]+v*h*a.g[2]/Math.sqrt(a.g[0]))+v*v*((3-2*v)*b.g[1]-w*h*b.g[2]/Math.sqrt(b.g[0]));}
+
+ 
+const mapper=mark.mark(13,6,controls.c,controls.Q);
+const nr=R-3,nc=3*M+2,ncoef=nr*nc,Kern=exchange,sites=[],base=[];
+function spl(x) {const t=Math.abs(x);if(t<=1)return[2/3-t*t+t**3/2,-2*x+1.5*x*t,-2+3*t];if(t<2)return[(2-t)**3/6,-Math.sign(x)*(2-t)**2/2,2-t];return [0,0,0];}
+for(const r of rows){const br=[];for(let i=0;i<nr;i++){const [b,bs,bss]=spl(R*r.q/Q-(i+2));if(b||bs||bss)br.push([i,b,bs*R/Q,bss*(R/Q)**2]);}
+ for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,x=r.q/Q,phi=mapper.evaluate(x,u),d=phi[0],a=phi[1],XX=d[1],XY=d[2]*Q,YX=a[1]/Q,YY=a[2],den=XX*YY-YX*XY,f=fOf(d[0]*Q),iv=[YY/den,-XY/(den*f),-YX/den,XX/(den*f)];
+ const az=[];for(let ax=0;ax<3;ax++)for(let m=(ax===1?1:0);m<=M;m++){const c=Math.cos(m*u),s=Math.sin(m*u),v=ax===1?s:c,du=ax===1?m*c:-m*s;az.push([ax,v,du,-m*m*v]);}
+ const S={j:r.j,t:r.t,q:r.q,u,iv,br,az};sites.push(S);base.push(r.X[k]);}}
+function delta(c){return sites.map(s=>{const x=new Float64Array(18);for(let [i,b,h,g] of s.br)for(let z=0;z<nc;z++){const a=c[i*nc+z];if(a===0)continue;const [n,ca,cp,cpp]=s.az[z];x[n]+=a*b*ca;x[3+n]+=a*h*ca;x[6+n]+=a*b*cp;x[9+n]+=a*g*ca;x[12+n]+=a*h*cp;x[15+n]+=a*b*cpp;}return x;});}
+function ev(X,D,al,cuts,Kcap=1/.3833){let G=0,K=0,Dm=0,flat=-1e50,at=[],gcomp=[0,0,0],bins=new Map();
+ for(let i=0;i<X.length;i++){const s=sites[i],xt=X[i],y=D?xt.map((v,j)=>v+al*D[i][j]):xt;
+ const p=y.slice(0,3),v=y.slice(3,6),u=y.slice(6,9),a=y.slice(9,12),b=y.slice(12,15),cc=y.slice(15,18);
+ const e=dot(v,v),f=dot(v,u),g=dot(u,u),[i0,i1,i2,i3]=s.iv,
+ aa=i0*i0*e+2*i0*i2*f+i2*i2*g-1,bb=i0*i1*e+(i0*i3+i1*i2)*f+i2*i3*g,dd=i1*i1*e+2*i1*i3*f+i3*i3*g-1;
+ const er=.5*(Math.abs(aa+dd)+Math.hypot(aa-dd,2*bb)),di=2*Math.hypot(...p),nn=cross(v,u),area=Math.hypot(...nn),n=mul(nn,1/area),l=dot(a,n),m=dot(b,n),o=dot(cc,n),z=g-f*f/e,
+ ll=l/e,mm=(m-f*l/e)/Math.sqrt(e*z),oo=(o-2*f*m/e+f*f*l/(e*e))/z,
+ st=Math.hypot(ll-oo,2*mm),klo=(ll+oo-st)/2,khi=(ll+oo+st)/2,kabs=Math.max(khi,-klo);
+ if(er>G){G=er;at=[s.j,s.t,s.u,aa,bb,dd];}gcomp[s.j-3]=Math.max(gcomp[s.j-3],er);K=Math.max(K,kabs);Dm=Math.max(Dm,di);
+ if(s.j===4&&s.t>=1/6)flat=Math.max(flat,khi);
+ if(cuts){function put(type,sg,val,x1,x2){const key=[type,sg,Math.min(31,Math.floor(32*s.q/Q)),Math.floor(18*Math.acos(Math.cos(s.u))/Math.PI)].join('/');let prev=bins.get(key);if(!prev||prev.val<val)bins.set(key,{type,sg,val,x1,x2,s,p,v,u,a,b,cc,area,n});}
+ for(let sg of [-1,1]){let th=.5*Math.atan2(sg*2*bb,sg*(aa-dd)),x=Math.cos(th),z1=Math.sin(th);put('G',sg,sg*(x*x*aa+2*x*z1*bb+z1*z1*dd),i0*x+i1*z1,i2*x+i3*z1);
+ th=.5*Math.atan2(sg*2*mm,sg*(ll-oo));x=Math.cos(th);z1=Math.sin(th);
+ let x1=x/Math.sqrt(e)-z1*f/(e*Math.sqrt(z)),x2=z1/Math.sqrt(z);put('K',sg,sg*((sg<0)?klo:khi),x1,x2);
+ if(sg>0&&s.j===4&&s.t>=1/6)put('B',sg,khi,x1,x2);}
+ put('D',1,di,0,0);}}
+ return {G,K,D:Dm,flat,at,gcomp,bins};}
+function makeCuts(old){let rows=[];for(let type of ['G','K','D','B']){const candidates=[...old.bins.values()].filter(q=>q.type===type).sort((a,b)=>b.val-a.val).slice(0,type==='G'?120:type==='B'?24:32);
+ for(const z of candidates){const {sg,val,x1,x2,s,p,v,u,a,b,cc,area,n}=z;let fac;
+ const t=v.map((c,i)=>x1*c+x2*u[i]),empty=()=>[0,0,0];let rr=Array.from({length:6},empty);
+ if(type==='G'){fac=1;rr[1]=mul(t,2*sg*x1);rr[2]=mul(t,2*sg*x2);}
+ else if(type==='D'){fac=1;rr[0]=mul(p,2/Math.hypot(...p));}
+ else{fac=type==='B'?2:.4;const k=sg*val,acc=a.map((v,i)=>x1*x1*v+2*x1*x2*b[i]+x2*x2*cc[i]),tg=sub(acc,mul(n,k)),v1=sub(mul(cross(u,tg),1/area),mul(t,2*k*x1)),u1=sub(mul(cross(tg,v),1/area),mul(t,2*k*x2));rr[1]=mul(v1,sg);rr[2]=mul(u1,sg);rr[3]=mul(n,sg*x1*x1);rr[4]=mul(n,sg*2*x1*x2);rr[5]=mul(n,sg*x2*x2);}
+ let J=new Float64Array(ncoef);for(let [i,B,H,F] of s.br)for(let k=0;k<nc;k++){const [axis,C,Cp,Cpp]=s.az[k];J[i*nc+k]=fac*(rr[0][axis]*B*C+rr[1][axis]*H*C+rr[2][axis]*B*Cp+rr[3][axis]*F*C+rr[4][axis]*H*Cp+rr[5][axis]*B*Cpp);}
+ const offset=type==='G'?val:old.G+fac*(val-(type==='K'?(faceMargin?2.6055:1/.3833):type==='D'?3.833:(faceMargin?-.008:-1e-6)));rows.push({kind:type==='B'?'K':type,b:offset,J});}}
+ return rows;}
+const brief=({G,K,D,flat,at,gcomp})=>({G,K,D,flat,at,gcomp});
+let c=existing??Array(ncoef).fill(0),co=delta(c),X=base.map((v,i)=>v.map((z,k)=>z+co[i][k])),old=ev(X,null,0,true),hist=[brief(old)];
+for(let it=0;it<STEPS;it++){let cuts=makeCuts(old),best=null;
+ const inv=row=>row.map((v,k)=>{const j=k%nc,m=j<=M?j:j<2*M+1?j-M:j-(2*M+1);return v/(1+.015*m**4);});
+ for(let trust of [.035,.12,.3]){const st=Kern.direction(cuts,inv,trust),d=delta(st);for(let a of [1,.5,.25,.1,.04,.015]){const n=ev(X,d,a,false);if(n.G<old.G&&n.K<(faceMargin?2.6065:1/.3833)&&n.D<3.833&&n.flat<(faceMargin?-.003:0)&&(!best||n.G<best.n.G))best={n,a,st,d,trust};}}
+ if(!best)break;const {n,a,st,d,trust}=best;c=c.map((v,i)=>v+a*st[i]);X=X.map((v,i)=>v.map((z,k)=>z+a*d[i][k]));old=ev(X,null,0,true);hist.push({...brief(old),a,trust});}
+return {hist,c,Q};
+
+}
+
+// Independent body-frame evaluator in the parent unit meridian coordinate q.
+// Descending charts use their signed q_t and q_tt before physical phase rotation.
+function positionSix(q,u,length,R,M,c) {
+ if(c.length!==(R-3)*(3*M+2))throw Error('incorrect physical coefficient count');
+ const jets=Array.from({length:6},()=>[0,0,0]);
+ for(let i=0;i<R-3;i++){
+   let [b,d,dd]=mark.cubic(R*q/length-(i+2));d*=R/length;dd*=(R/length)**2;
+   let k0=i*(3*M+2);
+   for(let axis=0;axis<3;axis++)for(let k=axis===1?1:0;k<=M;k++){
+     const a=c[k0++],co=Math.cos(k*u),si=Math.sin(k*u),v=axis===1?si:co;
+     const vu=axis===1?k*co:-k*si;
+     const w=[b*v,d*v,b*vu,dd*v,d*vu,-k*k*b*v];
+     for(let j=0;j<6;j++)jets[j][axis]+=a*w[j];
+   }
+ }
+ return jets;
+}
+function digestControls(c) {
+ const bytes=Buffer.alloc(8*c.length);
+ c.forEach((x,i)=>bytes.writeDoubleLE(x,8*i));
+ return crypto.createHash('sha256').update(bytes).digest('hex');
+}
+module.exports={run,positionSix};
+if(require.main===module){
+ const [dir,parent,controlFile,out]=process.argv.slice(2);
+ if(!dir||!out||!parent)throw Error('usage: node physical_step native-dir parent-sha material-chart.json output.json');
+ const field=reference.readField(dir,parent),desc=JSON.parse(fs.readFileSync(controlFile,'utf8'));
+ if(desc.parent!==parent||digestControls(desc.coefficients)!==desc.controls||desc.radial!==13||desc.angular!==6)
+   throw Error('material chart does not belong to this input');
+ const controls={c:desc.coefficients,Q:desc.chart_length},a=run(field,controls,30,46,.3,14,7,6,null,false,false);
+ const b=run(field,controls,65,100,.49,14,7,4,a.c.map(z=>.62*z),true,false);
+ const checks=[];
+ for(const [nr,nu,offset] of [[93,146,.113],[129,211,.307]]) {
+   checks.push({grid:[nr,nu,offset],
+     parent:run(field,controls,nr,nu,offset,14,7,0,null,true,true).hist[0],
+     child:run(field,controls,nr,nu,offset,14,7,0,b.c,true,true).hist[0]});
+ }
+ const report={parent,material:desc.controls,source:crypto.createHash('sha256').update(fs.readFileSync(__filename)).digest('hex'),
+   controls:digestControls(b.c),radial_spans:14,angular_order:7,first:a.hist,refit:b.hist,checks};
+ fs.writeFileSync(out,JSON.stringify({...report,coefficients:b.c})+'\n');console.log(JSON.stringify(report));
+}
