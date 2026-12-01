@@ -14,7 +14,7 @@
 
 04:59:29真实公开pull在71c0647d61c4c68ede0dfcd8d0d57c61316d4cc3读根17；私根16在933e3011c52ab8edfff84b3634d0208c4f8c4c49读同文，仅读差异并照做。06:10/06:16容量21且原生不可用时依根8/17以Contents小文本发表128（6076d580d59acb038a215a6a42125d5fef1826f1及全元数据），未冒称pull。06:32:25容量15后恢复公开终端真双pull与逐条push。最近run46592999517已逐推136/137：6eb681bf81494983243180c3af783845d2bb43a9、6912c231560cde9ffb70d20961b6b931bd87d673（06:47:13）。
 
-07:05原生恢复；workspace盘满，完整保留/workspace/scratch/0b097461a16b/rank2-work-20261130-2008并复制至/tmp/rank2-work-20261201-0708，两库仍blob:none/单main/cone+sparse-index。已补真pull并四README/QUEUE核验。138原生两次非FF后均真pull --rebase；最后push/续推会话返回network approval was cancelled before a decision was returned，未获成功回执。远端精确核138仍缺，未冒称已推。随后执行端再次不可用；07:26:34全账户24未完成jobs，不另开Actions。依根8/17将同一已核小文本138以Contents发表，正文commit b9266be9d2107866654098f22a04f96e5810b3a9。四README最新API复核未变、QUEUE保持；API不冒充pull/rebase。环境/容量恢复即接回真实双pull及终端逐条push，不丢旧稿或未推对象。
+07:05原生恢复；workspace盘满，完整保留/workspace/scratch/0b097461a16b/rank2-work-20261130-2008并复制至/tmp/rank2-work-20261201-0708，两库仍blob:none/单main/cone+sparse-index。已补真pull并四README/QUEUE核验。138原生两次非FF后均真pull --rebase；最后push/续推会话返回network approval was cancelled before a decision was returned，未获成功回执。远端精确核138仍缺，未冒称已推。随后执行端再次不可用；07:26:34全账户24未完成jobs，不另开Actions。依根8/17将同一已核小文本138以Contents发表，正文commit b9266be9d2107866654098f22a04f96e5810b3a9。四README最新API复核未变、QUEUE保持；API不冒充pull/rebase。环境/容量恢复即接回真实双pull及终端逐条push，不丢旧稿或未推对象。08:14:45原生仍无可用执行端，08:15:00全账户23未完jobs，未追加CI；小时拉取目前受执行端与配额双阻，继续恢复并依根8/17发表小文本，未将API读头记作真pull。
 
 ## 最后成功真实拉取
 
@@ -32,7 +32,7 @@
 
 普通谱只损固定c_p。split两single-rays真S²差在全部Fourier指标零增广，首阶Y u Uq²Gq；Gq保136/两32的固定层完整角加权neighbor和，原根倍数单位。inert q取inverse reference使上θνΛ固定，全raw trace去q+1分母，两p-Cartier及固定模给同一有限Fourier读数。one-sided目标Petersson/Katz的7/137/q质量和两删q Euler已付，γ增广是固定非零单位log；Gaussian原linear共同Cκ已付双向固定p估值界：固定f₂两测试、2/5/7/137真向量、star后各自ordinary根与∞因子全部核清；split首矩回返费用独立q/深度，不声称Cκ单位或单位部收敛。
 
-完整inert角壳已逐标识别为F=Q√7上同一Hilbert基变Π的邻居评价；H=F(i) torus的真实质量q²−1、2/7/137标记、∞协变及两个完整L因子已付。局部Gauss为qZ^(−d(u))−hN；canonical u=1首阶0，固定u=4+s可Kummer定单位首阶。局部值不能替代原global投影。新H′=F√−137真实换轴时纯p角全灭；加四次χ=ωNorm，原许可q射线可令每个primitive p^j的换基系数估值=e/φ(p^j)，奇1≤e≤p−2；该q四次角已用I′精确q导C4角色、K′真实p环类角色全局化；固定窄射类筛保joint，八次CM完整L根数+。对应原标记Π周期及全角收缩尚欠。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。
+完整inert角壳已逐标识别为F=Q√7上同一Hilbert基变Π的邻居评价；H=F(i) torus的真实质量q²−1、2/7/137标记、∞协变及两个完整L因子已付。局部Gauss为qZ^(−d(u))−hN；canonical u=1首阶0，固定u=4+s可Kummer定单位首阶。局部值不能替代原global投影。新H′=F√−137真实换轴时纯p角全灭；加四次χ=ωNorm，原许可q射线可令每个primitive p^j的换基系数估值=e/φ(p^j)，奇1≤e≤p−2；该q四次角已用I′精确q导C4角色、K′真实p环类角色全局化；固定窄射类筛保joint，八次CM完整L根数+。137反对称标已有来自I′/K′的两个真阶137角色；完整主系列双torus系数±1/(4·137·138)是p单位。对应原标记Π周期及全角收缩尚欠。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。
 
 固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
 
@@ -42,14 +42,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-api-fixed-ramified-137-antisymmetric-coefficient-20261201.md)，逐字正常归档并保全部旧读点与档链。
+
 ## 本轮已核并逐条发表
 
-[Hilbert基变与完整inert角壳](results/R1082-the-hilbert-base-change-representation-and-the-torus-of-the-complete-inert-angular-shell.md)：同一个真实表示、全torus质量、角色与全部标记已付；原global投影非零仍欠。正文b9266be9d2107866654098f22a04f96e5810b3a9；当前为执行中断下根8许可的API小文本发表。
-
-[adelic-quarter-translation-negative-genus-calibrations](results/R1082-an-adelic-quarter-translation-and-two-negative-genus-periods-on-the-same-upper-line.md)：全adelic四分之一自扭、同Haar完整周期及导子4d负属迹2[i]Yd已付；固定上根、下根变号，原137首矩仍欠。 正文d557846987dcfa979adc9e9008f66b1707b0b91d；执行端不可用期间依根8/17以Contents小文本发表。
-
-[fixed-two-test-gaussian-linear-calibration](results/R1082-a-fixed-two-test-calibration-of-the-gaussian-linear-comparison-on-the-minus-seven-ray.md)：Gaussian原linear共同Cκ有与q和深度无关的双向估值界，全部固定测试/∞/p归一已付。全[Δ]不除m；指定Gq真实CM投影非零仍欠。 正文60b5c5af714d92276df84221de630f8ee9940dae；执行端不可用期间依根8/17以Contents小文本发表。
-
-[primitive-quartic-fourier-second-torus](results/R1082-a-primitive-quartic-fourier-coefficient-after-changing-the-torus-of-the-original-inert-shell.md)：第二torus真实换轴的纯p角全灭，四次×p角有精确e/φ(p^j)估值并可joint选q；实际Π周期及原全角收缩仍欠。 正文77c3ec99fec9e06f34db7bc2ad7b40f32c862e62；执行端不可用期间依根8/17以Contents小文本发表。
-
-[quartic-exact-conductor-global-toric-root](results/R1082-a-quartic-ring-character-with-exactly-the-moving-conductor-and-the-complete-toric-root-number.md)：固定窄射类筛与原Gaussian/Kummer兼容，I′真q导C4和K′真p环类给同一局部角；所有∞/finite及八次CM完整L根数+，原标记周期未证非零。 正文4ae703d289642b7364f99935ce867af169bae118；执行端不可用期间依根8/17以Contents小文本发表。
+[fixed-ramified-137-antisymmetric-coefficient](results/R1082-the-two-fixed-ramified-characters-at-137-and-the-antisymmetric-principal-series-coefficient.md)：原137反对称标可由两个真全局ramified角色读取；完整局部系数±1/(4·137·138)是p单位，保两分歧素元及Borel质量。原全局投影仍欠。 正文32b438852d9d92e6f50a0c19fe994a5f210a1c50；执行端不可用期间依根8/17以Contents小文本发表。
