@@ -679,3 +679,10 @@ root全文核3a91c038及两个原job143018276581/143018276894全部八个REOPENE
 <!-- reviewed-publication-key: r938-exact-isometric-rounded-ellipse-annulus-with-two-amplitudes-and-reach -->
 
 eea71a8d由root唯一全文数学审。真实support曲线H_s=(1−s+sr)+scH_E、rho≥r保证嵌入及joint光滑弧长逆，perimeter固定2π，乘[-1/4,1/4]给精确原g。整平面内外r滚球和nearest唯一性完整，再用Cartesian积到含边界环带全reach≥r。反射quarterarc保两个真材标签，垂直弦减给全O3材下；另用横直径增加对所有刚体给Hausdorff像下；全D√17/2、4≤L≤21/5与有理π/根号粗界已足严格两门槛。与R885固定ellipse滑移、R834其他材料环带及R1221静ellipse颈部区分，这是改变真实截面的宏观像变化。两边界真实帽仍缺，不迁其D/reach到未知闭曲面，不称本题完成；需要cap内距至少覆盖新横弦并满足C2接缝。
+
+
+## 2026-12-01 — B1四真实端体的严格七向障碍与必需非仿射导改动
+
+<!-- reviewed-publication-key: r940b1-four-actual-exact-obstructions-to-every-global-physical-matrix -->
+
+root全文独审d1594e82并核job143031886670最终R940B1_EXACT_ANNULUS_STRETCH_WITNESSES全四行、专属费用、官方上传ID/size/hash：mainfa00e28042a42d8fcbea16ab8bed5abc30c0cad6，官15543718862/4870B/25cf0b8105ef078c9a16988ecb4a089136567d8a2bcda1d79f8273b7b662c3ce，新20187099470ns。原两体3237758771524ns完全保。四有理下界分别96699356135367/1e14、12052051537959/12500000000000、98285530799063/1e14、89420599192941/1e14，对每独立A含singular/反射成立。真cofactor权归一后∑a_i s_i s_iT=0，展开|dZ|²−|A dX|²和CS给ρ≤η+2√(1+η)E+E²，新增量化非仿射切向必要改动严格。不是每种空间修形均不可能；新原g开盘构造与两端原幅余量继续。
