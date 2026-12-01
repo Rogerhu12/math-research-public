@@ -1,0 +1,35 @@
+{
+  "number": 4326,
+  "message": "ISP prove entire strict p-zero ordinary exclusion from four actual rest-factor parents and global p inverse",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4326整个strict p0已普通闭，新四父S8全返，两帧/全nil给全图p真逆；p图四参数24/72现覆盖整strict，原28+尺度仍开。4325双N已闭/单n上X逆，4320整q0唯一在跑；九父新源与原33接口续，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4319四邻严格sum2",
+      "**4326四邻严格sum2整个p0已普通排除，p在全strict原图真可逆；不再继续任何p0旧面。** [全图原1与两帧p逆](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-whole-p-zero-ordinary-unit-and-global-p-inverse.md)及[唯一实回执](notes/2026-12-01-strictsum2-whole-pzero-four-S8-FIRST-complete-return-8542.json)：run46764654938/job143062009651，4.688725059s/0/RSS155764，四raw度8/214/215/216、全24列/scan、rank8/余维0，实际S边0；自由S8四cofactor度213/7/−1/−1，全部13支持前缀/总乘积正清及八项几何和回同一I+(p)，不以dim0代恒等。246多项式/180记录RAM hash保回执不重播。另一帧先由自身p0付σ再运输，收集1=E+pV，任意p^N亦普通闭。j1/f2遂全图真单位，4321四参数24/72现覆盖整strict；原28和pz+2k3³χ尺度仍待同点判定。旧p0的k3逆/a1=0不迁全I，k3零与a1零一般分支仍按其原范围。七父小图成功、S288/AH6与所有旧尾保持冻结。"
+    ]
+  ],
+  "indexEntry": "- **4326. 已证明：整个严格四点p=0原图普通排除，p全图单位。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-whole-p-zero-ordinary-unit-and-global-p-inverse.md)使用唯一新四父S8自由终端、13实际支持与两primitive原回返，包含所有非约化厚层；全strict归入真实p单位24/72模型，余28与尺度仍开。",
+  "logLines": [
+    "4326新四父唯一run46764654938/job143062009651/attempt1/helperf5c8abbf…；真pull22:55:09.445309→.615548读48b355e1…两规未变。数学22:55:10.591628→15.280689，4.6887250590000065s/0/RSS155764KiB/stdout2795/stderr0，4099B完整stdin；回执f4b8e585…/11043B/SHAa420aac7…。源五pin全部匹配。",
+    "四原父H8monic,E0,E1,E2度8,214,215,216，13真头度1,3,4,15,19,4,102,106,349,447,498,76,14。全部24列及24scan/全部w闭合返，rank8/余维0、实际S边0。最终自由S8四父回乘真成功，乘子度213,7,−1,−1，246polynomials/180records，RAM SHAe8c85e5676660be95f9a984411eb081c5c91d18890cdfae97d3ceaf736050502；不下载或重构/播。",
+    "新564636b1…/8272B/80/SHA2b2436b1…根全文核。全J0新j/k3支持及a1=0→原H3/P5完整H8，六真rest矩与两原根多项式的三个系数父→13单位，全部前缀与总积正清S#及八项几何和给普通1。另帧先由自身全p0付σ再真实Sym5/jet/scale运输，所有候选误差保。",
+    "收集1=E+pV使p全strict逆，任意p^N皆普通闭，j1=p/β与f2也真单位。新结论不把已空p0的k3或a1结论迁全I；只将整strict置入4321 p图四参数模型，原28+独立尺度及一般k3/a1面继续。旧成功及所有冻尾不复跑，普通ISP未解。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-whole-p-zero-ordinary-unit-and-global-p-inverse.md",
+      "blob": "564636b1ef468e3dc6374a176db3982d53d67fad",
+      "sha256": "2b2436b159bcb67b7d9d793a8f36788f67e3909394cb0a8dd6efcf3f3008f212"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-whole-pzero-four-S8-FIRST-complete-return-8542.json",
+      "blob": "f4b8e585724f0d4b7b04aa4267510466b59ecb91",
+      "sha256": "a420aac74d2696b274e3114bc602321d68428a29f81de6b9a35c4627eca6894b"
+    }
+  ]
+}
