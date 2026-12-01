@@ -428,3 +428,5 @@
 - [R262：真实变型根的全角点值严格界](results/R262-full-angular-pointwise-estimate-at-true-turning-circle.md)：R244真根component-sup<5.562e−7<5.6e−7；退化半盘核、真实角特征、独立根mean和完整Gram全付。
 
 - [R253：原共同输入经完整正反馈CG的真实接收](results/R253-complete-common-input-positive-feedback-through-the-actual-CG-system.md)：展开完整源/affine端、zero-stable正逆、两mean及selected-height负返回；宽joint归一<5.739e37，源分辨公式保留。
+
+- [R255：2371个正侧原列格经完整Gram对偶接收](results/R255-original-positive-prefix-residuals-through-the-full-Gram-dual.md)：四完整pilot与本地3格，同lift归一加.007838017，各mean加.006036850；已付总.229852，leftB finite→high .178199。
