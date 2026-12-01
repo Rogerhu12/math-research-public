@@ -527,3 +527,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 <!-- reviewed-publication-key: archive-open-through-the-actual-projective-middle-and-first-independent-clock-inputs -->
 
 将open从R938双极真0至B0法相位真1之前的原文逐字移入open-progress-through-the-actual-projective-middle-and-first-independent-clock-inputs-20261201.md。所有真实返回与输入、材料/系数/费用绑定、失败范围及未闭量词原样保存；当前新返回仍在open/HANDOFF。此为容量整理，无科学重算。
+
+
+## 2026-12-01 — 真11后完整空间projective与六对称方向
+
+<!-- reviewed-publication-key: r938-global-projective-and-symmetric-spatial-fields-on-the-eleven-returned-helical-shears -->
+
+根全文核9e5d26全空间H/slab及短弦传播、27a054完整恢复/真实位形/接受/保存、cfgc5ee/WF7def；长输出截断处另读全部entry尾与完整配置（仅省静态旧hash表）。旧fields函数确认第四值是负λmin，接受保护99%下谱方向正确。
+
+原Helix11官15505792434/483368B/SHAbae68963…，全部11maps64c587ad…/568416703527ns和失败前setup原费完整同档继承，无科学重算。新6个对称B与λ由同一LP联合，|λ|≤.5且B行和<1给globaldiffeo，实际位置+六迹与前后两GLmoment同变；先真实峰、再所有受影响旧/新time×两整网，全部端材料有向Box重读，真终像若改另算free_normal。论文的精确分段三点Gauss恒等不当浮GL4/8误差证。

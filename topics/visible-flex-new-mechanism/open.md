@@ -84,6 +84,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938物理总面积](results/R938-a-physical-area-correction-outside-the-material-amplitude-witnesses.md)：Ψ=x+sχ(x−o)固定全部幅标邻域；A′≥2A−D‖2H‖area(holes)>0，标量IFT纠小真面积差，|A″|≤38M²A。配marked area图可使det(g^-1h)=1，剩trace-free应变/厚度仍真解；有限求积不作连续面积证。
 
+- R938真11后projective输入：官15505792434/64c587ad…完整11map及原费，七新自由量同改实际三Gram/两主κ/双序球；全time旧峰和新增band两网复读，两个GL短弦moment用真商式继续。严格材幅逐接受有向重证，终像不锁旧薄接触，另按当前真实端位重算。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
