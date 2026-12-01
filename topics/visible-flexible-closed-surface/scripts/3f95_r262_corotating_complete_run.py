@@ -15,6 +15,9 @@ class Run(native.Run):
     discover_common=False
 
     def publish(self,title,summary):
+        if self.discover_common and title=='Actual D2 full geometry fixture completed':
+            summary={**summary,'component_coorientation':False,'old_metric_for_units':True,
+                     'new_metric_frozen':False,'paired_initial_differential':True}
         # The accepted production roots and their full SHA are still written
         # by the native producer. This fixture only records bounded log rows.
         print(json.dumps(dict(stage='r262-corotating-D2-observation',title=title,
