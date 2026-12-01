@@ -116,6 +116,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 双极点八正权时间](results/R938-a-double-time-pole-and-eight-positive-rational-controls-on-the-helical-sphere.md)：D(s)=(1+s²)²，cubic+四端零有理空间场恰等于degree7八控制；旧cubic精确包含。Gram经正权齐次细分成degree14，二号球/两κ有degree≤56真实时间判据。单极点归旧单谐闭面刚性，双极点仅突破表示限制，双非交换刚旋不是非刚正例；全材与求积误差仍另证。
 
+- [R940B 多谐coframe与材料轴](results/R940B-finite-temporal-Fourier-coframes-and-their-material-rotation-axes.md)：最高系数null线ℓ及次高行消除使Q_n^-1同时去最高两项，局部≤N个单位角旋转因子，n=−iξ×ξ̄/(ξ·ξ̄)且Qnξ=zξ。零集跨越不默认延轴；正向直接选全球C²轴，2k+1个全材curl方程即可全球积分。两轴为四个d(M_jdX)=0，与真双极点一致，共用核同一个全空间拟合复原全部六迹；无非刚正例声明。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

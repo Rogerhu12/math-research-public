@@ -424,3 +424,14 @@ C¹时间取值C²空间由统一线性空间平滑及时间平滑合法把已�
 9d499aa1f6e21cc5e921694533bd5c3bee9c705d全文核，canonical标题采用eight-positive-rational-controls，未另建错误seven-controls文件。w_i=1+2 C(i,2)/C(7,2)+C(i,4)/C(7,4)>0；将任七次分子除D再减端差线性插值，余子恰s(1−s) times cubic，故八维位置与旧cubic+四端零场互相精确包含。真实6迹全随同位置，物理拼接S5时间钟不改空间g定义。
 
 主文引用旧R940B单谐，root已对照真main原定理明确只需闭浸入，不需全相嵌入；简单极点的长除法与无穷远有界切向剔除非恒空间多项式部后确可调用。双极点准许第二谐与双非交换刚旋，只说明更大表示类。全时Gram正权15个系数、齐次de Casteljau与既刊S/D有限步支撑一致；法球及任切向κ清分母为degree≤56，源面积及真异点必须另正。方向Gram P14/D²的导子degree≤17，至多18单调片，均曲率预算据真实18而非错用6。所有“完整时间”只对所给材料系数，不把有限材格或短路求积变成整面证。
+
+
+## 2026-12-01 — 有限时间coframe局部降阶与两全球材料轴的真实位置接口
+
+<!-- reviewed-publication-key: r940b-local-fourier-degree-removal-and-two-global-material-axis-closure-fields -->
+
+全文2b0fef9b4ee3ba8eb525b2d3e330d367145ac9e0及5661B共用源114c59ddb28619610bb38c9d13d4d74431b86fdd逐式/逐源读。复bilinear全Gram最高行令A_m列落同一null线，次最高aᵀb+bᵀa=0强迫ξᵀA_m−1=0；用Hermitian Pℓ/Pbarℓ和正确n符号去正两项，实共轭同时去负两项。所有因子在z1为I，尾项等dX；仅在实际谱阶与非零最高系数稳定的开片保空间正则，不声称跨零集全球必分解。关联lossless polynomial matrix背景明确引用，不把古典一般思想重记为本题成功。
+
+全球自选C²单位轴后时间degree≤k，闭合当且仅当2k+1相的curl在整个S²皆零；H¹(S²)=0逐Fourier系数积分给一族真C²位置。近闭合Dirichlet插值Lk≤sqrt(2k+1)接已刊round directional Green bound，完整真实curl/divergence才给全g误差，有限quad/fit不够。两非交换常轴仍刚体；仅constant outer轴的两因子可按旧单谐排除，一般多谐留开。
+
+共用源以同轴值/两导生成M0..4及真curl，阶2/4目标各减2dX/dX后用同全球scalar basis加三真坐标，12个rhs一次同权LS；4个恢复空间场按cos³(θ/2)sin、cos²sin²、cos sin³、sin⁴有界权给同一位置六迹，时零精确保原X。未启动额外科学诊断；由实际新父接完整物理回读。

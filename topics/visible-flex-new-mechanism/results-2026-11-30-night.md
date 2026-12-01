@@ -484,3 +484,5 @@
 - R940B11 [至多9维的完整空间幅外层](results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md#freeing-the-covariance-in-at-most-nine-dimensions)：释放旧九式，完整有限加权最优的半球网界。
 
 - R935 [非偶射影母的精确Jacobi与三Gram转移](results/R935-a-non-even-projective-meridian-with-the-same-jacobi-calibration.md)：同真root、旧even与新odd范围分清，附未加L全厚与非中央像见证。
+
+- R940B [多谐coframe的局部轴分解与四闭合式](results/R940B-finite-temporal-Fourier-coframes-and-their-material-rotation-axes.md)：全局正向条件与相应真实六迹恢复源。
