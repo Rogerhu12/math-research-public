@@ -1,0 +1,298 @@
+{
+  "schema": "visible-larger-full-continuation209-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "complete": false,
+  "as_of": "2026-12-01 12:03 UTC",
+  "prior_complete_checkpoint": {
+    "role": "Full continuation208: actual207, final163admin,159 recovery and R1270",
+    "path": ".github/publication/visible-larger/session-checkpoint208.json",
+    "name": "session-checkpoint208.json",
+    "bytes": 64827,
+    "sha256": "e98b15abf440d970a667b9d8627b08f315b56dd5191deea49656fc2987178b9e",
+    "git_blob_sha": "dc8f4cbbccb52a22c5d58e364e4d68f5ba5d79e8",
+    "control_commit": "01f81fef72f4f1b5a8456620b7df42a6d55cb218"
+  },
+  "publication208_actual": {
+    "run": 46640034244,
+    "job": 142616466220,
+    "control": "01f81fef72f4f1b5a8456620b7df42a6d55cb218",
+    "whole_log_bytes": 21157,
+    "whole_log_sha256": "de0d7dd0bd3c3bc504f3a3967d5067146fd351f7b8bfd993d1ead4982248222c",
+    "root_whole_log_read": true,
+    "actual_exception": "ValueError: invalid runner marker in first NAV208 install; replace payload remove_marker with ordinary exact text replacement",
+    "main_items_committed": 0,
+    "scope": "No conclusion or administration was yet committed by this failed batch."
+  },
+  "last_true_root_pull": {
+    "utc": "2026-12-01T11:56:55.450801+00:00",
+    "head": "40e5670173b8a267b083efe9a322376fc868c4ef",
+    "both_readmes_unchanged": true
+  },
+  "root_control_parent": {
+    "commit": "01f81fef72f4f1b5a8456620b7df42a6d55cb218",
+    "tree": "19cfef95e653bb2169bb9a1e73987886d6118629",
+    "parent": "1e9b2025d2716822d2108b4c31a360e9f4725eb7",
+    "branch": "visible-larger-root-recovery",
+    "batch": {
+      "role": "Four independent ordinary CLI publications208",
+      "path": ".github/publication/visible-larger/batch.json",
+      "name": "batch.json",
+      "bytes": 19268,
+      "sha256": "c7fbb15a498051e70369cb39fa7d40550d676a87fe733442855d4b356b96d1a5",
+      "git_blob_sha": "2a678d6fd6214ca991cc839de9d2448756b46f14"
+    },
+    "checkpoint": {
+      "role": "Full continuation208: actual207, final163admin,159 recovery and R1270",
+      "path": ".github/publication/visible-larger/session-checkpoint208.json",
+      "name": "session-checkpoint208.json",
+      "bytes": 64827,
+      "sha256": "e98b15abf440d970a667b9d8627b08f315b56dd5191deea49656fc2987178b9e",
+      "git_blob_sha": "dc8f4cbbccb52a22c5d58e364e4d68f5ba5d79e8"
+    },
+    "publisher": {
+      "role": "Root ordinary CLI publisher: authorized Run163 admin paths only",
+      "path": ".github/publication/visible-larger/publish.py",
+      "name": "publish.py",
+      "bytes": 98931,
+      "sha256": "fc4958c272ada6e852f903c83208c02aab8778b6ca3aeb052c301b364ebf66a7",
+      "git_blob_sha": "3e7ec8bdb8160c84a4e7f99ab89fc62a371a50b7"
+    }
+  },
+  "publication209_prepared": {
+    "batch": {
+      "role": "Immediate repaired ordinary batch209, 159 bridge first",
+      "path": ".github/publication/visible-larger/batch.json",
+      "name": "batch.json",
+      "bytes": 28415,
+      "sha256": "ab497af586bd875c03db47320ab2cb659c11936ade097957b0e604d9c1c4f049",
+      "git_blob_sha": "031348dd7792564d7eb26351a265a6fda2f61bc5"
+    },
+    "items": [
+      {
+        "id": "Run159-initial-receipt-recovery-admin",
+        "files": [
+          {
+            "path": ".github/workflows/visible-larger-run159-free-caps.yml",
+            "bytes": 24758,
+            "git_blob_sha": "4708f991e4de7f8fdf6a86b2650823d692afc4a5",
+            "sha256": "f7a61c8e23cd0560f038c5b988f06a826d2444ec575187b69075409b0195e2ac",
+            "expected_sha": "86a4b2945087d3b2dfe0a6c150d34eb5b1447644"
+          },
+          {
+            "path": ".github/administrative/visible-larger-run159/run159_after_upload.py",
+            "bytes": 27873,
+            "git_blob_sha": "badd436b7d4686eb39f841f4aa638f330b2cbc7c",
+            "sha256": "6827520bd11cdaa8fac66df03b57ae8f048ed2c93333bf2d09b591b3cbae6942",
+            "expected_sha": "a80166876adf3365be7ed233c9db98009550e964"
+          },
+          {
+            "path": ".github/administrative/visible-larger-run159/run159_initial_receipt_recovery.py",
+            "bytes": 9590,
+            "git_blob_sha": "764f75154582d1d74d88f432bab7ed99c7a09ca3",
+            "sha256": "4d8900f5d56770e4531da3caf3312b3438fe79da3a68b22bc95d959a7272dfec",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "NAV208",
+        "files": []
+      },
+      {
+        "id": "R1270",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1270-a-strict-two-test-characterization-of-thickness-and-a-terminating-path-graph-certificate-for-the-frozen-run163-torus.md",
+            "bytes": 19545,
+            "git_blob_sha": "3ab96cbaf6732d23ce88de6b37c330fc9cea0074",
+            "sha256": "c77e95951e55876cc67c958fff7ef088d2f25b211163a268be49aae6bb5cfe8c",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "Run163-independent-administration",
+        "files": [
+          {
+            "path": ".github/administrative/visible-larger-run163/run163_topic_metadata_census.py",
+            "bytes": 11970,
+            "git_blob_sha": "da249ae90dbaac714f44463768065d41a47e8a2e",
+            "sha256": "cea92c598ce9a8586da4ca8977160724eab44fcffb707f81e9eb070e568327db",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+            "bytes": 21271,
+            "git_blob_sha": "f686ab4c46a328961150a30add5f5551ba2c6f38",
+            "sha256": "cc4c9325e385783b083f45f94fadfe36efbb4b4dc7946528084d1518bf0bb303",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163_producer.py",
+            "bytes": 18601,
+            "git_blob_sha": "e351974dcad969feb4713c0d20b28a91e43925a8",
+            "sha256": "2fae3e0fb7cf5af74bdc1dc22d1616e242db93316d6cc3fce99e27ef80b89edd",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163_after_upload.py",
+            "bytes": 26628,
+            "git_blob_sha": "6724204ab2bcb64b00b773f207f544c0b99bcf86",
+            "sha256": "1653d6e67f4fef1ed361b751f7865b57113499182c1f10a90fa60eb7f2d2f03d",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/workflows/visible-larger-run163-periodic-torus.yml",
+            "bytes": 18007,
+            "git_blob_sha": "88a339c07e7bfa42b402927e361ab1567316408b",
+            "sha256": "4c5451d4ac3b07d067c1bac00bad4ade97428503bd9fb2c64d9cd8bd21f0a0e7",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163-admin-config.json",
+            "bytes": 3472,
+            "git_blob_sha": "7abbc39f2431c24c7c6f2f96d47ad0f5961a03fd",
+            "sha256": "3a705c299be8185e6625f53f99e65c9ed71597d1aff2ff4460df39c1f0475d0c",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163-administration.md",
+            "bytes": 14247,
+            "git_blob_sha": "d32e88dd57b0fcb477d886b19f17ac472b0995b3",
+            "sha256": "74b4d8488a20acc4633be9cb2885a2e50fcf9cffaf2a80b1fcd407515d66b3b8",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163_first_launch.py",
+            "bytes": 20340,
+            "git_blob_sha": "9698b4a0ec82b6642d21ce27878769bd9021827b",
+            "sha256": "4908b0e82aaa5e8249e55f460a34cce66b6ad5f6dede046916078cca78d7559e",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/workflows/visible-larger-run163-first-launch.yml",
+            "bytes": 3623,
+            "git_blob_sha": "8400cca71ca404b1a54198a03c2ecf80304a869f",
+            "sha256": "980a6a158158c62efe3b13dcd635d6812e9ac0ac249a018fb75be0219fbf0dd6",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163-packet-manifest.json",
+            "bytes": 11447,
+            "git_blob_sha": "54e8c74c0e8e600ccbcf3f8a12dce6159904017d",
+            "sha256": "e2ce5a21d31fe4995c1ad48bd615053a18c39d809bb19e5551653450c0f08915",
+            "expected_sha": null
+          },
+          {
+            "path": ".github/administrative/visible-larger-run163/run163-first-launch-request.json",
+            "bytes": 1481,
+            "git_blob_sha": "fbb958bdea9a40468c9920a94201a8368eb1cee6",
+            "sha256": "b333061161578485bc6bd513613eca46ef831b3527a757781e74af0445456622",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1271",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md",
+            "bytes": 13260,
+            "git_blob_sha": "d2b3a6317f43455b2cf4457eb13deb245422868d",
+            "sha256": "3310632b74a94141a30783e5173e4672943b62c6e3414f2738f9c9d34cb5288a",
+            "expected_sha": null
+          },
+          {
+            "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_transverse_volume_certificate.py",
+            "bytes": 19863,
+            "git_blob_sha": "f7eb9df554f68bd858da778d446b173de6013e78",
+            "sha256": "cdff5a0807e03275c48c0076e28950dc1ef1dbcdf8ac9b67ef53727d222c6705",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "ACTUAL209-Run160-unit2",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run160-unit2-science-return-and-actual-binding-gap.md",
+            "bytes": 3519,
+            "git_blob_sha": "895805104c361426015589d1bbcf295e8a077628",
+            "sha256": "3ef9dff65988bb6643af7938223d22d0b2f6b09c58c6962e7ce6e2951adaa0da",
+            "expected_sha": null
+          }
+        ]
+      }
+    ],
+    "main_items_already_written": 0,
+    "publisher_same_as208": true,
+    "fix": "Only replace proof-navigation remove_marker requests with exact ordinary text replacements. 159 admin first to retain real parents before old coordinator nextdispatch."
+  },
+  "run160_unit2_actual": {
+    "run": 46631625352,
+    "job": 142587391538,
+    "producer": {
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 23273,
+      "git_blob_sha": "ba7ed4d73a8f6f49eea5698bf7dbf8bb4a6435c4",
+      "sha256": "b10d4b54e7c38469c3ac63450d902d71ab0d0aafbe6b8084f846a24409e29796"
+    },
+    "conclusion_note": {
+      "role": "Actual Run160 complete unit2 and retained parent, before exact recovery",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run160-unit2-science-return-and-actual-binding-gap.md",
+      "name": "2026-12-01-run160-unit2-science-return-and-actual-binding-gap.md",
+      "bytes": 3519,
+      "sha256": "3ef9dff65988bb6643af7938223d22d0b2f6b09c58c6962e7ce6e2951adaa0da",
+      "git_blob_sha": "895805104c361426015589d1bbcf295e8a077628"
+    },
+    "source_and_admin_A1": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "original_O": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "science_PID": 3861,
+    "science_returncode": 0,
+    "returned_utc": "2026-12-01T11:52:50.624690+00:00",
+    "extra_box_evaluations": 256,
+    "total_C1_evaluations": 768,
+    "counts": {
+      "negative": 564,
+      "unresolved": 204,
+      "pending": 1280
+    },
+    "raw": {
+      "id": 15484443081,
+      "bytes": 27337342,
+      "sha256": "0fd5272104096caf6696ce01e950af79083e635a2a907f37731c701366d61f25"
+    },
+    "receipt": {
+      "id": 15484502877,
+      "bytes": 939,
+      "sha256": "762b720a106b2c157d68b7d23e8c26a8bbf197fc0fef4addb5a708d0135f2be7"
+    },
+    "binding_failed": true,
+    "dispatch_step": "skipped",
+    "exact_exception_not_yet_read": true,
+    "current_ledger_must_come_from_unit2": true,
+    "capacity_agent": "Prepare new A2 repair and once-only complete unit2 recovery/real unit3 dispatch. Never replay oldunits; maintainallbudgets."
+  },
+  "R1271": {
+    "proof": {
+      "path": "topics/visible-flex-larger-amplitude/results/R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md",
+      "bytes": 13260,
+      "git_blob_sha": "d2b3a6317f43455b2cf4457eb13deb245422868d",
+      "sha256": "3310632b74a94141a30783e5173e4672943b62c6e3414f2738f9c9d34cb5288a"
+    },
+    "code": {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_transverse_volume_certificate.py",
+      "bytes": 19863,
+      "git_blob_sha": "f7eb9df554f68bd858da778d446b173de6013e78",
+      "sha256": "cdff5a0807e03275c48c0076e28950dc1ef1dbcdf8ac9b67ef53727d222c6705"
+    },
+    "root_read": true,
+    "scientific_execution": false
+  },
+  "pending": [
+    "Finish actual209 ordinary pushes; update159control to actualA2 immediately after159commit, no manualbridgewhileoldwaveactive.",
+    "Obtain real163A, create dedicatedrefs after404 checks, activate launchcopy only and read actualfull firstCLI/child.",
+    "Continue actual159and160 completebudgets,161onlyafterrealF3.",
+    "Math agents continue whole nonlinearbank/common-g; R1270/71 do not pay actualwholecandidate or taskcompletion."
+  ]
+}
