@@ -1,0 +1,33 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-afternoon.md",
+  "conclusions": [
+    {
+      "key": "r940b0-the-actual-positive-scale-normal-phase-return-one-spatial-update",
+      "message": "R940B0: record the actual one-step normal-phase return and retain its independent wide proposal",
+      "map": {
+        "results/R940B0-one-spatial-update-after-the-positive-scale-and-normal-phase-fits.md": "73e283883f3a4b16cc436987e8d2253687922bb9"
+      },
+      "title": "B0正标度/法相位后真1形0图，宽提议严重失真独立保留",
+      "hLabel": "B0 Fermi真1",
+      "h": "[B0法相位真1](results/R940B0-one-spatial-update-after-the-positive-scale-and-normal-phase-fits.md) 46667418507/15503297546，新1634805183069ns，1XYZ/0图；末η.05061596/κτ1.32725435/球负/有限材.00838434×sampleD。独立宽材.40063979却η113.67696/κτ4359707.91，非接受。原Fermi1及原费沿note保；接完整两态做真局部proper位姿与全XYZ，F0/g不换。",
+      "open": "- [B0法相位真1](results/R940B0-one-spatial-update-after-the-positive-scale-and-normal-phase-fits.md)：46667418507/15503297546，1XYZ/0图、新1634805183069ns；κτ1.33269539→1.32725435而η.05057266→.05061596，有限材.00838434×sampleD。独立宽材.40063979伴η113.67696/κτ4359707.91，非被保步；完整两q分开接，真D/全g/厚/整像仍开。",
+      "log": "根实际读取job142713069257终JSON及原官上传；run46667418507/headc05e86dc…，15:24 UTC正常返回。selected parent在新格材.00836682667935222，accepted model2_free_0.25/mixture0材.008384342664734238；不能混旧Fermi格.00824128。真1XYZ/0图及独占1634805183069ns与note73e逐项一致。官15503297546/340638B/SHAb201db26481e8205914fed67bb49059ff0f1a1641020958e329f183d9b886c31。\n\n宽model35_load0_1/mixture1和model11_free_0.013各保原实测，不混 accepted。所有D仍sampleD，宏材比/整像/连续三Gram及reach不授；新后继仅从此实际全态接。"
+    },
+    {
+      "key": "r940b-sign-independent-relative-quaternion-curl-and-two-transverse-material-pole-levels",
+      "message": "R940B: fit sign-free relative polar projectors while retaining the complete old material curl",
+      "map": {
+        "results/R940B-quadratic-time-controls-for-a-rational-rotation-field-on-the-material-sphere.md": "fc7d58ae45c8745345b425afd986ca09d00b51a1"
+      },
+      "title": "正分母相对四元数的完整curl、双材level和真实位置投影",
+      "open": "- [R940B正相对四元数§4](results/R940B-quadratic-time-controls-for-a-rational-rotation-field-on-the-material-sphere.md)：半转无奇点的qqᵀ投影拟合真实两切向proper帧；G=dC+2(u₁−u×u₁)×A₂−2(u₂−u×u₂)×A₁保原curl，d=1+|u|²。两个横截材level显式给真两极对；有理目标独格角采样，投影位置仍真有限Fourier，全g/厚/两幅另付。",
+      "log": "根实读主canonical bde9043c2446c6ec596c8ccd2f2c44cd9f2eb44d并确认fc7d58全部原§1–3逐字prefix不变，仅新增§4。独立复核P(S)=qqᵀ全半转公式、||(I−P)(1,u)||²=d||R−S||F²/8、含真实旧C的完整外微分和一阶LS。02ec正相对核已全文核，8678真实入口重读确认if rational / elif curlbank互斥，避免旧4k轴导与新8轴word错配；新源码等待H89真实parent再绑定公开求解。\n\n以u=f(1−cosθ)eₓ+g sinθeᵧ给(1+4f²)s⁴+(2+4g²)s²+1；f≈1,g≈2两负s²根不同且非−1，其和/积反解两材level。根上M非零且MᵀM=MMᵀ=0迫rank1的null行不能消两独立实切向，确有两极对，但非等距位置存在。Kato投影传输提供真实全局lift和共同单值monodromy符号。真有理目标不冒2N+1角点精确积分，位置有限Fourier依自身度续整时控制。"
+    }
+  ]
+}
