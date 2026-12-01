@@ -48,7 +48,7 @@ short另一不除N的Codazzi矩量/全SE3路线也继续；归一框架与真478
 
 ## 6. 实际pull与固定纪律
 
-最新规则核对：2026-12-01 02:28 UTC，公普通pull/rebase dcb61a9f1e5dcd96d818cb935cc2de088151952e；私最近成功pull b9cd6c4c475192ca92b82c6765be00872614f2cb。三README blob无差异。
+最新规则核对：2026-12-01 02:30 UTC，公普通pull/rebase 140823ee3dff48bd0c6ccf9806ad097b9091809b；私最近成功pull b9cd6c4c475192ca92b82c6765be00872614f2cb。三README blob无差异。
 
 根02:12:11公普通pull13226c0fad9c250e31953b6ae355badad93be24b、02:12:26私pullb9cd6c4c475192ca92b82c6765be00872614f2cb；每次后核全部三README无差异，自己QUEUE仍本会话进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a；历史01:32与01:58等已合前H。至少每小时双pull，下一≤03:02 UTC；每次立即只读差异照新规，非FF即普通pull --rebase循环到推成，绝不force。
 
