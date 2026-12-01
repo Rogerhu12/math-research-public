@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 实际角数与相邻位的新增约束
 
+[R1700](results/R1700-original-sixfold-cover-flex-Prym-and-fixed-field-detection-of-the-Mobius-class.md)对原F的六次覆盖v⁶=f_F(x)，用八个真三挠拐点构造Φ_S=((s−x)/v²,L_S/v³)，扣除共同∞像二挠后得原始二维Prym的固定有理同源类。实际P_S仍在同一E₀^(D)(H₃)扭，Q₈作用与真环面位给精确K秩2。每个原i|Z，在未分歧24次域六个非环面标签满足ḡ_S=v̄_i²，原loc β_F=(1/2)φι∂g_S；C_S=g+g⁻¹=2+4(w/(s−x_U))³在固定H₃中。P_((i²⁴−1)/p)(C̄_S)=2恰判该原局部类为零，含p²整除余域群阶。允许全部局部值零，尚无全局矛盾。
+
 [R1697](results/R1697-independent-prime-index-fixed-CM-twist-Hessian-height-and-two-Selmer-classes.md)在同一独立r,p、混合号原输入中，反向P_A亦不可有理p除。固定指数2的ERS有限性给原奇m_i；该位真实二次扭惯性迫假定除点还原到指定二挠，全部位使f_A(x(V_A))为有理立方。固定A的Hessian点落入[r]ZG非零，故高度≥r²hhat(G)，但固定曲线高度比较给O_d(1+r²/p²)，矛盾。两原非零类在同一分母二次域L的相反字符，得Sel_p(A^(D_A)/L)维≥2；仅按真实本位值进一步称严格或满有限空间，未把维数下界当完幂排除。
 
 [R1696](results/R1696-independent-prime-index-Frey-twist-nondivisibility-for-all-denominator-signs.md)对四固定d的独立充分大r,p及裸B_r=|Z|^p>1，在R1336同一真六/模p标记上无条件证P_F不可有理p除、β_F为非零普通类；分母正负可混合、无r/p或#N限制。根差判别式比使两Möbius值均为有理立方，全部好位、N与固定2/3/d的ψ₂比较把立方性传给假定除点。若全部角中点，一个1≤b≤10的共同复角选择与有限位同规范高度迫hhat(2bV)≥c h(j)−O(1)，抵触O_d(r²/p²)。真active位的Hessian点深m_i d_i，又与固定[r]G深p m_i矛盾。正一位Kummer值仅需未分歧，允许非零；尚无普通群消失定理。
