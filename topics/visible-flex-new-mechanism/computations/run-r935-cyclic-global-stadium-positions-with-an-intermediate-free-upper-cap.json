@@ -1,0 +1,122 @@
+{
+  "identity": "R935-H44-the-complete-periodic-local-global-position-field-on-the-fixed-stadium-material",
+  "geometry_version": "stadium-material-v1, R=251/250, minor=9/10, outer=64/125, base side a=delta(t-2t^3+t^4), z=H(1-2S7), both real cap coordinates",
+  "radial": 8,
+  "angular": 3,
+  "temporal": [
+    1,
+    -1,
+    2,
+    -2
+  ],
+  "xyz_trust": 0.061,
+  "training": [
+    [
+      18,
+      35,
+      0.29
+    ],
+    [
+      24,
+      43,
+      0.513
+    ]
+  ],
+  "validation": [
+    44,
+    73,
+    0.397
+  ],
+  "training_phases": [
+    0.12,
+    0.31,
+    0.5,
+    0.72,
+    0.89,
+    1,
+    1.33,
+    1.68,
+    1.91
+  ],
+  "independent_phases": [
+    0.047,
+    0.138,
+    0.251,
+    0.373,
+    0.487,
+    0.559,
+    0.641,
+    0.753,
+    0.878,
+    1,
+    1.098,
+    1.219,
+    1.346,
+    1.514,
+    1.679,
+    1.788,
+    1.93
+  ],
+  "rows": 6,
+  "step_norm": 20,
+  "ridge": 0.018,
+  "iterations": 28,
+  "seconds": 3350,
+  "reserve": 95,
+  "scales": [
+    1,
+    0.6,
+    0.32,
+    0.16,
+    0.075,
+    0.035,
+    0.012
+  ],
+  "parent_run": 46546731059,
+  "parent_steps": 34,
+  "actual_target": "427efa34d5891117c4f1a5aca76e3d7edd9cc28c535d5d54c03eda6f65ab60fe",
+  "arap_mesh": [
+    9,
+    48,
+    16
+  ],
+  "cycles": [
+    [
+      0.0015,
+      0.014,
+      8
+    ],
+    [
+      0.008,
+      0.04,
+      9
+    ],
+    [
+      0.022,
+      0.015,
+      8
+    ]
+  ],
+  "fit_modes": [
+    [
+      4,
+      9,
+      0.00012
+    ],
+    [
+      6,
+      13,
+      0.000024
+    ]
+  ],
+  "fit_radial": 23,
+  "contact_weight": 1.7,
+  "arap_mix": 0.68,
+  "global_trust": 0.65,
+  "cyclic_opening_scales": [
+    1,
+    0.65,
+    0.32,
+    0.15
+  ]
+}

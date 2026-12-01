@@ -95,3 +95,5 @@
 - [有理材料旋转的全时间二次闭性控制](results/R940B-quadratic-time-controls-for-a-rational-rotation-field-on-the-material-sphere.md)：全有限四元数场、Bernstein时间锥、真实Green载荷与C²时域匹配。
 
 - [整个stadium材料的非扩张周期运动](results/R935-a-nonexpanding-motion-of-the-full-stadium-material-with-both-disk-boundary-values.md)：真实双盘/首形保留，任意ε的光滑上度量族；下度量和全部嵌入厚度仍独立求。
+
+- [H43首真实34次修形](computations/r935-h43-initial-stadium-fixed-form-34-spatial-updates-20261201.md)与[全周期空间位置求解](results/R935-a-periodic-global-position-solve-with-a-free-intermediate-upper-disk-translation.md)：从真末q接完整ARAP与C²时空场，放中间上盘平移、保首相和半转材料。
