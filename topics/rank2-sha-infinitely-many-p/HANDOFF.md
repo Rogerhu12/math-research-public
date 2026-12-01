@@ -30,11 +30,11 @@
 
 当前K=−7类数一源：完整136属标及whole usual桥已付；研究p>137、p≡7(mod8)、χ−7(p)=+、χ137(p)=−。参考是单一max CM父的非挠E7负部。先施2(1−c)再导数，原首矩成为2(1+c)Σγd x。γ父属为挠，不能当非零参考。137 twisting map与split/inert regular q、正常基、q处H¹=0、usual测试者桥已核，原首矩任意有限深非零便给整个usual Sha有限。
 
-普通谱只损固定c_p。split两single-rays真S²差在全部Fourier指标零增广，首阶Y u Uq²Gq；Gq保136/两32的固定层完整角加权neighbor和，原根倍数单位。inert q取inverse reference使上θνΛ固定，全raw trace去q+1分母，两p-Cartier及固定模给同一有限Fourier读数。one-sided目标Petersson/Katz的7/137/q质量和两删q Euler已付，γ增广是固定非零单位log；Gaussian全局线性比较仍待发表的完整核对。
+普通谱只损固定c_p。split两single-rays真S²差在全部Fourier指标零增广，首阶Y u Uq²Gq；Gq保136/两32的固定层完整角加权neighbor和，原根倍数单位。inert q取inverse reference使上θνΛ固定，全raw trace去q+1分母，两p-Cartier及固定模给同一有限Fourier读数。one-sided目标Petersson/Katz的7/137/q质量和两删q Euler已付，γ增广是固定非零单位log；Gaussian原linear共同Cκ已付双向固定p估值界：固定f₂两测试、2/5/7/137真向量、star后各自ordinary根与∞因子全部核清；split首矩回返费用独立q/深度，不声称Cκ单位或单位部收敛。
 
 完整inert角壳已逐标识别为F=Q√7上同一Hilbert基变Π的邻居评价；H=F(i) torus的真实质量q²−1、2/7/137标记、∞协变及两个完整L因子已付。局部Gauss为qZ^(−d(u))−hN；canonical u=1首阶0，固定u=4+s可Kummer定单位首阶。局部值不能替代原global投影。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。
 
-固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量仍须付，非零校准不替原137首矩。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
+固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
 
 ## E389 与其他原门
 
@@ -47,3 +47,5 @@ E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图11
 [Hilbert基变与完整inert角壳](results/R1082-the-hilbert-base-change-representation-and-the-torus-of-the-complete-inert-angular-shell.md)：同一个真实表示、全torus质量、角色与全部标记已付；原global投影非零仍欠。正文b9266be9d2107866654098f22a04f96e5810b3a9；当前为执行中断下根8许可的API小文本发表。
 
 [adelic-quarter-translation-negative-genus-calibrations](results/R1082-an-adelic-quarter-translation-and-two-negative-genus-periods-on-the-same-upper-line.md)：全adelic四分之一自扭、同Haar完整周期及导子4d负属迹2[i]Yd已付；固定上根、下根变号，原137首矩仍欠。 正文d557846987dcfa979adc9e9008f66b1707b0b91d；执行端不可用期间依根8/17以Contents小文本发表。
+
+[fixed-two-test-gaussian-linear-calibration](results/R1082-a-fixed-two-test-calibration-of-the-gaussian-linear-comparison-on-the-minus-seven-ray.md)：Gaussian原linear共同Cκ有与q和深度无关的双向估值界，全部固定测试/∞/p归一已付。全[Δ]不除m；指定Gq真实CM投影非零仍欠。 正文60b5c5af714d92276df84221de630f8ee9940dae；执行端不可用期间依根8/17以Contents小文本发表。
