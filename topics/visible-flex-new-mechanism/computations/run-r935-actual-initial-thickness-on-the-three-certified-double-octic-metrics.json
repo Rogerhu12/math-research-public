@@ -1,0 +1,29 @@
+{
+  "identity": "R935 complete ordered initial ball cover and principal curvatures on the three actual double-octic stretches",
+  "original_identity": "R935 two genuine static octic meridians and two independently movable physical ends",
+  "static": {
+    "run": 46736333906,
+    "job": 142961103274,
+    "head": "45d6e0f62120b3f1c20c37bb383cc519c7781bf0",
+    "artifact": 15537688429,
+    "bytes": 199890,
+    "sha256": "7e4c40500ad2e77038cda38aa2c75a5340d6fcee0eeb1f0dfa114a5f2126fa78",
+    "fee": 1591161247252
+  },
+  "cover": {
+    "diameter_tiles": 1024,
+    "curvature_tiles": 512,
+    "cells": 22000,
+    "ratio_trials": [
+      "51/500",
+      "1/10",
+      "9/100",
+      "7/100",
+      "1/20"
+    ]
+  },
+  "source_sha256": {
+    "scripts/r935_two_height_variables_for_the_initial_reach_on_three_actual_double_octic_materials.py": "494c0d4a523e923d7278f966851b0767f74454dd0962daa708db397967a8167d",
+    "scripts/r935_missing_regular_harmonics_at_the_certified_double_octic.py": "ce03179ebb2d3de7779e965f6827e6273e4e8b4e376a9bc5f369c4d9e81e8f42"
+  }
+}

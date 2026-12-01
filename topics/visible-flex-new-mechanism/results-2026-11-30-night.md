@@ -596,3 +596,5 @@
 - [十四图整转的实际有理径向场](scripts/r938_change_the_spatial_radius_near_the_three_actual_peaks_of_the_fourteen_map_rolling_motion.py)：有全局变形预算和双有序短弦公式。
 
 - [Cubic全四元组共享两O3取向的后继](scripts/r938_fit_the_signed_tetrahedra_and_the_true_cubic_metric_after_five_position_updates.py)：真实五形来源、完整伙伴格与物理体积方向。
+
+- [H116各真octic初形的完整法球与曲率](results/R935-initial-thickness-on-the-three-separately-stretched-octic-spheres.md)：真初端可保持与否将由它自己的wholeD/reach决定。

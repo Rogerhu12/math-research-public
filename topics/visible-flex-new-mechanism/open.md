@@ -106,6 +106,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [Cubic共同手性四面体](scripts/r938_fit_the_signed_tetrahedra_and_the_true_cubic_metric_after_five_position_updates.py)：从15540306941的真5/42/9继续，七地标全部35四元组共享一个proper/improper取向；完整初端区间格、任意重复伙伴及真实转移预算均保，未穷尽保持未决。以真实体积导和度量/κ/两球一起更改位置。
 
+- [H116三射线各自初reach](results/R935-initial-thickness-on-the-three-separately-stretched-octic-spheres.md)：精确根矩形与实际binary初形分开；八次P的无除法双差商降为两height，双角端和两法向符号全覆盖、极点/对角严格缩放处理；真principalκ给reach上界、整初D各自有向归一。全覆盖失败仅未决。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
