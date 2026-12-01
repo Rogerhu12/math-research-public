@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1658](results/R1658-original-integral-Robert-tower-and-higher-single-prime-generators.md)用原满导子Robert范数塔和只在G_Dn等变的同一整A，corestriction得到相容Z_n=λ∞δ_nW，不反除任何p度数。原ℓ上n≤v_p(ℓ+1)的导数保完整Fr平方，p-finite恰2bℓ≥n。若0<bℓ<∞，n=bℓ+1校p后真阶p，并经V₁真实包含反降生成原单素零指标残类；2bℓ≤jℓ时得全部层的整生成元。bℓ=∞仍不由此单导数覆盖，未从表示或类群大小推出原支不存在。
+
 [R1656](results/R1656-original-single-prime-Robert-derivative-and-Mordell-square-reciprocity.md)在原s4秩一支、每个实际ℓ∈B上，以同一满pfℓ Robert轨的真范数一构造有理导数Kℓ；本位有限恰原Mordell余点可被p除，未省略v_p(ℓ+1)。规范ζ=e(JX,X)后所有非零p向量为bℓ²乘同一第二各向同性线，实际有限首量亦有同一平方尺度；完整交叉式(5)/(8)保相位和正号。原η−z严格分解为(9)的非零指标显式导数和零指标单素残类，双素导数生成对应真实根式类群商。全零、混合及高层分支均保，未据此排原候选。
 
 [R1654](results/R1654-original-radical-tower-class-groups-and-the-prescribed-Mordell-character.md)在同一原S⊂N的全部pⁿ根式塔上，p-strict/S-relaxed群严格等于Hom_Gn(Cl(T_n,S),E[pⁿ])；中央−I消H¹/H²，p惯性非零像含二维V，不能经循环根式被杀。非p先到D₁付全部finite反下降。秩一支得到整个Mordell局部点商的对偶(6)，单素长度恰min(n,jℓ,bℓ)；原η−z字符沿实际理想范数的升层恰等价R1652原行。全部未知类群零/非零支保留，类群或Selmer下界不构成矛盾。

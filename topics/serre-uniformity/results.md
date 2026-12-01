@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Robert整塔、双倍有限阈值及严格单素类的真生成元**：[R1658](results/R1658-original-integral-Robert-tower-and-higher-single-prime-generators.md)用原满导子Robert范数塔和只在G_Dn等变的同一整A，corestriction得到相容Z_n=λ∞δ_nW，不反除任何p度数。原ℓ上n≤v_p(ℓ+1)的导数保完整Fr平方，p-finite恰2bℓ≥n。若0<bℓ<∞，n=bℓ+1校p后真阶p，并经V₁真实包含反降生成原单素零指标残类；2bℓ≤jℓ时得全部层的整生成元。bℓ=∞仍不由此单导数覆盖，未从表示或类群大小推出原支不存在。
+
 - **原全弱测试任意有理代表的统一高度界**：[R1657](results/R1657-original-weak-kernel-rational-reader-height-and-horizontal-reconstruction.md)对原弱核全部留数测试的任意有理代表R=N/D（D(0)≠0，d=maxdeg），即使两未读低槽任意，仍强制24d+82≥k。真实Gauss第二解的∞项t^(p−1)dt阻止有理原函数，Sym²/⁴各只有一条K^p水平线；两次可逆观测重构与SS三阶极排除低高度。N(0)=0、L=0、常数L、p次自由及导数零分支均付。尚须原物理来源实际提供满足全弱测试的低次代表；不宣P2/P3或whole已满足它。
 
 - **原单素Robert导数、跨位置平方与指定严格差类表示**：[R1656](results/R1656-original-single-prime-Robert-derivative-and-Mordell-square-reciprocity.md)在原s4秩一支、每个实际ℓ∈B上，以同一满pfℓ Robert轨的真范数一构造有理导数Kℓ；本位有限恰原Mordell余点可被p除，未省略v_p(ℓ+1)。规范ζ=e(JX,X)后所有非零p向量为bℓ²乘同一第二各向同性线，实际有限首量亦有同一平方尺度；完整交叉式(5)/(8)保相位和正号。原η−z严格分解为(9)的非零指标显式导数和零指标单素残类，双素导数生成对应真实根式类群商。全零、混合及高层分支均保，未据此排原候选。
