@@ -42,8 +42,8 @@ run46540081865/job142276170632的另一完整g04b6e22d5f6adc4ced49b4ea78287a853d
 
 ## 5. 规则、实际pull与执行纪律
 
-最新规则核对：2026-12-01 02:20 UTC，公普通pull/rebase 8a2dacbcab8ff0528e50d7e7c72a2df659236071；私最近成功pull b9cd6c4c475192ca92b82c6765be00872614f2cb。三README blob无差异。
+最新规则核对：2026-12-01 02:21 UTC，公开完整直接解runner实际公pull/rebase f48f85a6819eb0e8959d01fd9262892d3954464f；私成功pull 3e0dfdf9fd3b9f30c0cf40469a447af5d767c6d8。三README无差异，本题QUEUE仍本会话进行中；run46560405952。
 
-根00:56:07公pull9ddf8932485f4d58ea2632851c019514b364beee、00:56:31私pulld97f7df07813ff7b4bc95342ca7c30a9ff234cbf；每次均核全部三README及自己的QUEUE仍进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。历史00:35/00:58云双pull完整身份在前H，后续不覆盖。每次pull立即读差异照做，至少每小时双pull，下一≤03:13 UTC；非FF立即普通pull --rebase循环推到成功，绝不force。
+根00:56:07公pull9ddf8932485f4d58ea2632851c019514b364beee、00:56:31私pulld97f7df07813ff7b4bc95342ca7c30a9ff234cbf；每次均核全部三README及自己的QUEUE仍进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。历史00:35/00:58云双pull完整身份在前H，后续不覆盖。每次pull立即读差异照做，至少每小时双pull，下一≤03:11 UTC；非FF立即普通pull --rebase循环推到成功，绝不force。
 
 根拥有主index，3原agents独有index/worktree持续。执行器可用仅正常Git；令牌仅临时CLI。新代理按根§16。H<10KB、md<100KB、题<200MB；§15禁生成数组/整证/mesh入Git、Release、Actions artifacts/cache，公开ubuntu-latest最长6h且总并行≤20。私Git输出全捕获，仅允许HEAD/根README/本题QUEUE。共享/tmp和/home为RAM盘、宿主会重启丢失；真场/已付片/断点保workspace；只删自身可重生缓存。不得因容量/时限/子问题结束收尾。
