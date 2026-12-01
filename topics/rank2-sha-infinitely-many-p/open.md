@@ -105,3 +105,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：原neutral图选ωQ=0、ωT=N_G后b=ωe1全旧mark严格零、supp singular恰对Z的diagonal；经B[p]→A∨[p]给真负usual η，I³η=0且CT(δZ,η)非零。 [完整证明](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)。
 
 已证明：同一完整W与res S固定后，(W+res S)∩Re₁=kN_Ge₁；显式norm tester的两一次及两二次差给四个独立全旧严格usual坐标，可在真split transvection素处逐一指定。 [完整证明](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)。
+
+已证明：正密度子射线上，原j端点两字符K₂的全水平tame估值经原S、偶反转和负共轭投影等于原−959完整属除子的p单位倍；全部p²/p³导子行在除p前整消，两导p修正保留。 [完整证明](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)。

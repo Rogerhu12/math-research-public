@@ -249,3 +249,5 @@
 - 2026-12-01 01:08:25 UTC｜推送非快进后立即两库真pull --rebase：公开d6ae24f53ed3a3f7f24eca5fee79ccb9238e056e（2026-12-01 01:08:20 UTC）、私库d78a12010b3e8e395a28cda9fd4ddb96478d9095（2026-12-01 01:08:25 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-12-01 01:08:38 UTC｜推送非快进后立即两库真pull --rebase：公开e665d1139e2b1abe43da0e5f752a5aed2f152107（2026-12-01 01:08:34 UTC）、私库0fa2dbfa79a4fb981536791f38c62d8624bd40f0（2026-12-01 01:08:38 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 01:08:52 UTC｜Astra-rank2-Sha-0b097461-20261127：根核2理想类order9/真类域相容、Goren–Kassaei原文Prop4.2.1及isogeny ST配对、全三边导子分层/整row-column消、两单端符号、W再1−c的顺序和单位常数；引用改为已实读Numdam原PDF，不声称proper unramified K₂或非零period。 发表前两库真实pull --rebase成功：公开9160fc0b339b712e9266680225078ed27bb3bd62（2026-12-01 01:08:48 UTC）、私库5ed28ff3d0bc66e9ee2492e8d86b25fe38901964（2026-12-01 01:08:52 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
