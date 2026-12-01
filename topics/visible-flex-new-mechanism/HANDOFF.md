@@ -29,7 +29,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧427e/6c85两标、固定母双盘等限定结论和全部原态在open登记。7df5真H50 38、H51九载荷48跨结/终0、[H52真14](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)各独立；H52 run46562960452/档15445734268/84266122146ns，独η9.467136/κτ1.001107，材下/5.06=.334743但同g/reach未成。接新负K外带，不将旧收敛或计数转移。
 
-[H53真新鞍面](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md)八件a639c37c，gSHA cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad。ρ=.8/H=.802/丘曲率1，全T:z+xy/25使负K带过两侧接圈；完整自转种全reach>.60、D0<5.75、八r1.3材比>.31、δE>0，种的g仍需修。另一族用单位速球曲线u和C_x=u×u_s、D=√(1+κ²x²)u给整鞍脸exact(E,F,G)；真实18GL primitive的两导同步微分，接带/地形/微stretch全纳实检。两支各自由XYZ首O(t)，取旧H52方向但新g/计数全分开；达标仍未成。
+[H53真新鞍面](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md)八件a639c37c及编码修复19df4788（首次run46566788996在描述SHA校验停、0科学；±统一UTF-8），gSHA cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad。ρ=.8/H=.802/丘曲率1，全T:z+xy/25使负K带过两侧接圈；完整自转种全reach>.60、D0<5.75、八r1.3材比>.31、δE>0，种的g仍需修。另一族用单位速球曲线u和C_x=u×u_s、D=√(1+κ²x²)u给整鞍脸exact(E,F,G)；真实18GL primitive的两导同步微分，接带/地形/微stretch全纳实检。两支各自由XYZ首O(t)，取旧H52方向但新g/计数全分开；达标仍未成。
 
 ## R940B：两支真实四元数末态与正尺度能量续算
 
@@ -47,7 +47,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 强初g a0=.03/D0<.993/reach≥.102，完整母几何与全部旧状态沿open。真71→47→[Gauss环真33](notes/2026-12-01-r938-thirty-three-normal-loop-changes-and-the-two-free-material-witnesses.md)run46557803212/档15445637129/1279507721243ns。末独η.677371/κτ1.495927/球1.584332；全κ2.203897/球2.046398在.79，0全门。旧两半弦.244071/.297828皆<.2979，而真两手性材下.298753/.298700已越该有限门；连续点误差另扣。负K及圈弧补仍有限估。
 
-七图bd677010保真33全部q/所有Gauss盘/三末生成矩阵，新活跃材料支撑增整XYZ；每手四RP³图独立权/27有理系数/显式有理上姿/未定胞，选中仿射方向再真全场读。finite修旧Meridians.blocks列宽缓存，旧错误版未跑。真47[整像实证](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)run46562889946/档15447160502/1540485691ns：1299全盖叶/0待定，末球R≤.493661078，δE≥.0010358869；全初D≤.990652514、真quarter半弦≥.2979048309，δmat/D≥.3007157675。仅同一冻结128GL/P40完整端位置，两幅通过，完整g/reach仍开；不混真33。33真支撑六件77e39056以246有理Bernstein矩差控制全上限原函数，逐真实径根/帽锚/末三生成块包初末点，分别测冻结/多项式/真单位速模型与全初D；g/reach另开。
+七图bd677010保真33全部q/所有Gauss盘/三末生成矩阵，新活跃材料支撑增整XYZ；每手四RP³图独立权/27有理系数/显式有理上姿/未定胞，选中仿射方向再真全场读。finite修旧Meridians.blocks列宽缓存，旧错误版未跑。真47[整像实证](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)run46562889946/档15447160502/1540485691ns：1299全盖叶/0待定，末球R≤.493661078，δE≥.0010358869；全初D≤.990652514、真quarter半弦≥.2979048309，δmat/D≥.3007157675。仅同一冻结128GL/P40完整端位置，两幅通过，完整g/reach仍开；不混真33。33真支撑六件77e39056包真实径根/两端点/全初D，246精确矩差给三原函数模型；g/reach另开。
 
 整转原g/D0<.600/τ=.0600，至[真78](notes/2026-12-01-r938-seventy-eight-integrated-contact-updates-of-the-translating-sphere.md)run46553245763/档15443831602；全部真父/原费保note。近标两序积分消直接相减假峰，别对仍失败。接下述真47。
 
