@@ -57,7 +57,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 
-[整转22恢复](notes/2026-12-01-r938-the-principal-curvature-setup-stopped-before-the-first-shape-trial.md) 原真22/q096b437…/1294169339284ns不变；46593367017在非终相误取末弦字段，0试/0新q，小档15459444955有独立setup费未先报数。四件b3623503只读两原网t=1弦及原全部极值标，不重复已付12窗选择；严格窄核用同一binary中心/宽。原30严格两幅只属旧q，修端需重证，全g/κ/双球继续。
+[整转真45](notes/2026-12-01-r938-forty-five-retained-translating-sphere-changes-on-the-four-principal-stencils.md) 46597249629/15462749437，45访583试45工作保；1279312179956ns，原setup912689ns另列。qfab1fd88…、末η1.517696/κτ5.232518/球3.034357；36步η1.247067更低，末非最优。实际末两严格幅≥.21538749/.08430253、D初<.600；全g/reach未过，从完整45续且守全网峰值。
 
 ## R938独立螺旋g：真实101及两种时间场
 
