@@ -12,13 +12,13 @@
 
 ## 执行与恢复
 
-最后成功真实pull仍为19:19:56公开、19:20:46私库（下列读点），其后执行端消失。20:09、20:16再试均无环境；20:19:00已再次提交两库完整partial-clone/pull --rebase命令，但执行端在启动前拒绝 No usable execution environment，未完成本小时真pull。20:20后四README仅API复核未变，QUEUE正确，不冒充终端拉取。完整旧恢复保[HANDOFF-before-hourly-retry-20261201-2020.md](HANDOFF-before-hourly-retry-20261201-2020.md)。19:56:43已覆盖15自有仓库、75状态、17run全部jobs：42未完、零错误/漏页，未新增CI。继续恢复重试，并依根8/17小文本例外逐条发表。
+20:35终端恢复，首次clone又遇重置；随后/dev/shm/rank2-native-20261201-2042以blob:none/depth1/cone+sparse-index成功部分克隆两库，20:38:13/20:38:34真实pull并核四README/QUEUE。发表282前public又真pull20:43:52及20:48:49；private出现fetch-pack invalid index-pack，清除本次113604129B临时包后重试，20:51执行端再不可用，未取得此次commit/push回执。最后成功读点如下。恢复后先检查旧publish进程和工作树，避免重复写；继续真实pull重试。API四README未变且QUEUE正确；API不计pull。19:56:43全账户42未完jobs，未新增CI。旧全记录已保归档。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 19:19:56 UTC，main 842f3a11e429a6147397b0c46e28bd7ad974edfc。
-私库：2026-12-01 19:20:46 UTC，main 9e4e4fb63258b7ce81f38e716244491f36f59585。
+公开：2026-12-01 20:48:49 UTC，main 131d41413d2ff6bf469b487458f7cd9ee48c4427。
+私库：2026-12-01 20:38:34 UTC，main a51e9afc2ef9e7c1bae3a7f2d965a92d9c035682。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-shallow-inert-full-transverse-dihedral-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-short-inert-ordinary-norm-two-slot-test-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-shallow-inert-full-transverse-dihedral-norm](results/R1082-dihedral-duality-gives-the-full-transverse-finite-norm-even-at-the-original-shallow-inert-prime.md)：已解除268的深精度门：原浅t上真正PT+c图在单循环A恒零，整个横截Selmer满p块、cor=kv_t。只用原娘≥3槽，δ_C(v_t)另有同J实际usual Sha cor源；dual非零norm仍待。 正文7661c7b42d71cad4ad0cf2d8969ee6a4b2b1718f；执行端不可用期间依根8/17以Contents小文本发表。
+[原短惯性整个通常范数与两槽测试](results/R1082-the-fixed-short-inert-circle-supplies-an-ordinary-norm-with-a-two-slot-test-for-a-negative-faithful-norm.md)：M_C=R⊕ΣJ_(b_i)⊕k²，cor=ky_C；同一J负norm的真实两槽测试≤ell_C+1标量，可解性未证。终端执行已恢复，已核全部局部norm、PT、符号和field-change条件。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
