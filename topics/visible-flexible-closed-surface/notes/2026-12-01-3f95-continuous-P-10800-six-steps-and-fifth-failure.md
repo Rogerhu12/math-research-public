@@ -60,7 +60,7 @@ python root-complementarity/run_actual.py --observe \
   --radial 13 --angles 89 --phases 5
 ```
 
-原日志/home/agent/3f95-independent424440-afe73d-1918.log已由等待包装器复制到root-complementarity/independent424440-afe73d-complete.log；恢复再核其同一实体/终行。不是把旧场日志改名。
+原日志/home/agent/3f95-independent424440-afe73d-1918.log的独观终行已实际读取。等待包装器在正常退出时复制到root-complementarity/independent424440-afe73d-complete.log；中断前未另外核验这次复制的落盘状态，恢复须核其同一实体/终行。不是把旧场日志改名。
 
 ## 4. 接着进行的实质工作
 
