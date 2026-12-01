@@ -1,0 +1,77 @@
+{
+  "settings": {
+    "radialSpansPerShoulder": 40,
+    "angles": 128,
+    "meridianFunctionsPerOrder": 32,
+    "maxAngularOrder": 14,
+    "phaseOversampling": 2,
+    "blendD": 0.05,
+    "retained": "both",
+    "natural": "revolution",
+    "initiallyBoth": false,
+    "reflectionSymmetricSubspace": false,
+    "A90Enrichment": true,
+    "referenceMode": false,
+    "level": "extra"
+  },
+  "runs": [
+    {
+      "angle": 0.0,
+      "seed": 881,
+      "startLobe": null,
+      "initial": {
+        "U": 678.0163297795846,
+        "Um": 675.324361429617,
+        "Ub": 2.691968349967467,
+        "gradInf": 1565.545836153053,
+        "phaseDeg": 0.5000010805924509,
+        "lobeScale": -0.012010979486163587,
+        "equatorR2": 0.018692368763802664,
+        "equatorR2AngleDeg": 17.455991342066643,
+        "maxDispMm": 9.26303903104325,
+        "minAreaRatio": 0.9895101860198735,
+        "faceStrainMin": -0.012209923155724306,
+        "faceStrainMax": 0.03758980570451076,
+        "midStrainMin": -0.011182012841268608,
+        "midStrainMax": 0.036865194341628896
+      },
+      "final": {
+        "U": 3.498599784908853,
+        "Um": 1.675775571872463,
+        "Ub": 1.82282421303639,
+        "gradInf": 2.7239447353881144e-05,
+        "phaseDeg": 7.509763078951248e-05,
+        "lobeScale": -0.0026671687040165093,
+        "equatorR2": 0.00269943024923171,
+        "equatorR2AngleDeg": -0.0006522086323471847,
+        "maxDispMm": 9.278433464214046,
+        "minAreaRatio": 0.9994153293389881,
+        "faceStrainMin": -0.003243471175528265,
+        "faceStrainMax": 0.0026130347317464024,
+        "midStrainMin": -0.00058622545430808,
+        "midStrainMax": 0.0005578335333067863,
+        "iterations": 370,
+        "converged": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "whitenedGradInf": 8.25994695724519e-08,
+        "activeGradInf": 2.7239447353881144e-05
+      },
+      "dofs": 778,
+      "initialProjectedGradInf": 25.768638059080672,
+      "restStiffnessMin": 0.07801301826871414,
+      "restStiffnessMax": 734651.0156191322,
+      "naturalAreaMm2": 85842.52341591255,
+      "fdRelative": 1.1211637449464857e-11,
+      "seconds": 29.28250274300001,
+      "hessian": {
+        "min": 0.11190408796675158,
+        "max": 734052.7788407656,
+        "whitenedMin": 0.0022291886644173566,
+        "whitenedMax": 239.64196944336692,
+        "negative": 0,
+        "nearZero": 0
+      },
+      "phaseDerivativeAtFixedCoefficients": 3.166389980218981e-07
+    }
+  ]
+}

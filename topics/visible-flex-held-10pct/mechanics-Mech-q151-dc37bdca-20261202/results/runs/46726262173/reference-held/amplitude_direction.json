@@ -1,0 +1,60 @@
+[
+  {
+    "radialSpans": 28,
+    "angles": 96,
+    "initial_U_Nmm": 46.985313260286986,
+    "dU_dAmplitude_Nmm": 94.46033323135075,
+    "directions": [
+      {
+        "amplitude_increment": -0.01,
+        "U_Nmm": 46.51848223419219,
+        "delta_U_Nmm": -0.46683102609479477
+      },
+      {
+        "amplitude_increment": -0.0001,
+        "U_Nmm": 46.97591594660832,
+        "delta_U_Nmm": -0.009397313678668695
+      },
+      {
+        "amplitude_increment": 0.0001,
+        "U_Nmm": 46.99480803239002,
+        "delta_U_Nmm": 0.00949477210303229
+      },
+      {
+        "amplitude_increment": 0.01,
+        "U_Nmm": 48.42682432840688,
+        "delta_U_Nmm": 1.441511068119894
+      }
+    ],
+    "meaning": "q151 material patches are fixed; natural reference is revolution at the same metric scale."
+  },
+  {
+    "radialSpans": 40,
+    "angles": 128,
+    "initial_U_Nmm": 47.297919173077055,
+    "dU_dAmplitude_Nmm": 95.09109358184958,
+    "directions": [
+      {
+        "amplitude_increment": -0.01,
+        "U_Nmm": 46.824822761171056,
+        "delta_U_Nmm": -0.47309641190599905
+      },
+      {
+        "amplitude_increment": -0.0001,
+        "U_Nmm": 47.28845878760395,
+        "delta_U_Nmm": -0.009460385473104793
+      },
+      {
+        "amplitude_increment": 0.0001,
+        "U_Nmm": 47.30747702545614,
+        "delta_U_Nmm": 0.009557852379082021
+      },
+      {
+        "amplitude_increment": 0.01,
+        "U_Nmm": 48.745780444536436,
+        "delta_U_Nmm": 1.4478612714593808
+      }
+    ],
+    "meaning": "q151 material patches are fixed; natural reference is revolution at the same metric scale."
+  }
+]

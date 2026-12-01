@@ -1,0 +1,17 @@
+{
+  "run_id": "46726262173",
+  "job": "reference-held",
+  "source_sha": "878b3f26fa73a05c61b9b631aeece4cb593258e6",
+  "hashes": {
+    "amplitude_direction.json": "630e114bc633104e6639c9a35362bdb328cefe73744d3bf7388149b73ed8dbee",
+    "perturbed/revolution-both-extra-s40-u128-k32-m14-w0.05-P0-a90enrich-offset0.5-seed881-ANone-a0.npz": "50a5793728dd60ac5e0bc9eb48ae3651074743136a610a85a3c607a945641c96",
+    "perturbed/revolution-both-extra-s40-u128-k32-m14-w0.05-P0-a90enrich-offset0.5-seed881-ANone-angles0.json": "6ad6d4e68fe7db19d9905e5ead3c3981dc96cf48395ab88c39588b88563ae3f3",
+    "k24/revolution-both-fine-s28-u96-k24-m14-w0.05-P0-a90enrich-seed0-ANone-a0.npz": "e36bb38bf539cb51e95bab004fe3d507c0b36eca3737817d890524bd0b1a6fd9",
+    "k24/revolution-both-fine-s28-u96-k24-m14-w0.05-P0-a90enrich-seed0-ANone-angles0.json": "a07e83fbd1909ab3355a7307ba37f7a393e345e30455d01ae535ceb0dd677e08",
+    "small-amplitude/revolution-both-extra-s40-u128-k32-m14-w0.05-P0-a90enrich-seed0-A0.0-a0.npz": "a8d91a5d0927ee35fc49e79613121eb07c57c1329c4a1829e71bf0489a30eaad",
+    "small-amplitude/revolution-both-extra-s40-u128-k32-m14-w0.05-P0-a90enrich-seed0-A0.0-angles0.json": "2ff1e9103b2741ab898f20dd048f7caf22bc0f46de2c5c35dd8282e8390f09b1",
+    "k32/revolution-both-extra-s40-u128-k32-m14-w0.05-P0-a90enrich-seed0-ANone-a0.npz": "68b36be0646f12c84d9012e2e7b3b648dd6af229c2fc7366f219ba95dff00887",
+    "k32/revolution-both-extra-s40-u128-k32-m14-w0.05-P0-a90enrich-seed0-ANone-angles0.json": "63a811bf3996c691858aa40b2ee259b176c8373984adcf438a1dbcf28d1a27f3"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
