@@ -24,6 +24,7 @@ def main():
     parser.add_argument('--grouped-normal',action='store_true')
     parser.add_argument('--compact-edge',action='store_true')
     parser.add_argument('--green-column-pricing',action='store_true')
+    parser.add_argument('--implicit-green',action='store_true')
     parser.add_argument('--discover-common-fixture',action='store_true')
     parser.add_argument('--discover-common-metric',action='store_true')
     parser.add_argument('--discover-own-coorientation',action='store_true')
@@ -40,7 +41,7 @@ def main():
     if options.release_initial_curvature and not options.discover_own_coorientation:
         raise ValueError('initial curvature release requires the actual own-initial branch observer')
     own_branch=load('3f95_root_discovery_own_initial_branch') if options.discover_own_coorientation else None
-    column_pricing=load('3f95_r262_green_column_generation') if options.green_column_pricing else None
+    column_pricing=load('3f95_r262_green_column_generation') if options.green_column_pricing or options.implicit_green else None
     grouped=options.grouped_normal or options.compact_edge or discovery is not None
     def install_archive_reader(R):
         original_reader=R.load_field
@@ -62,7 +63,7 @@ def main():
         if name=='3f95_root_complete_spacetime_curvature_contacts':
             runtime['contacts']=value
         elif name=='3f95_root_full_feasibility_restoration' and column_pricing:
-            column_pricing.install(runtime['contacts'],value)
+            column_pricing.install(runtime['contacts'],value,implicit=options.implicit_green)
         elif name=='3f95_root_complete_spacetime_banded_normal':
             runtime['normal']=value
         elif name=='3f95_root_complete_spacetime_time_sliced_grid':
@@ -83,7 +84,7 @@ def main():
                 edge=load('3f95_r262_corotating_compact_edge') if options.compact_edge else None
                 load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture and not discovery,compact_module=edge,phase_products=discovery)
             if column_pricing:
-                column_pricing.install(C)
+                column_pricing.install(C,implicit=options.implicit_green)
             if require_fixture:
                 underlying=C.Contacts
                 class WithPhysicalCheck(underlying):
@@ -92,7 +93,7 @@ def main():
                         # enclosing pose and branch constructors have completed.
                         if column_pricing and not runtime.get('checked_green_fixture'):
                             runtime['checked_green_fixture']=True
-                            result=column_pricing.physical_fixture(C,N,self,g,self.c)
+                            result=column_pricing.physical_fixture(C,N,self,g,self.c,options.implicit_green)
                             C.R.emit('actual-complete-Green-column-generation-fixture',**result)
                         return super().check(g,at,row,function)
                     def __init__(self,gs,c,*args,**kwargs):

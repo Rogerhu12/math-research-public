@@ -1,10 +1,16 @@
 """All-row column generation for the complete signed Green contact LP."""
 from time import monotonic
+from importlib.util import module_from_spec, spec_from_file_location
+from pathlib import Path
 
 import numpy as np
 from scipy.optimize import linprog
 from scipy.sparse import csr_matrix, vstack
 
+
+_spec=spec_from_file_location('r262_implicit_green',Path(__file__).with_name('3f95_r262_implicit_green.py'))
+BANK=module_from_spec(_spec)
+_spec.loader.exec_module(BANK)
 
 PENALTY = 1.e-5
 
@@ -12,7 +18,7 @@ PENALTY = 1.e-5
 class GreenLP:
     """Original metric/wall rows, all signed Green columns and the full Newton ray."""
     def __init__(self, green, newton, epigraph, rhs):
-        self.green = np.asarray(green)
+        self.green = green if hasattr(green,"transpose_multiply") else BANK.DenseGreen(green)
         self.newton = np.asarray(newton)
         self.epigraph = np.asarray(epigraph)
         self.rhs = np.asarray(rhs)
@@ -26,7 +32,7 @@ class GreenLP:
         self.warm = np.array([],dtype=int)
 
     def columns(self, indices):
-        return self.green[:,indices]
+        return self.green.columns(indices)
 
     def dense(self, radius):
         """Literal unrestricted comparator for small real physical fixtures."""
@@ -54,7 +60,7 @@ class GreenLP:
                 z = z*(radius/norm)*(1.-2e-14)
                 norm = float(np.sum(abs(z)))
             theta = float(np.clip(theta,-1.,1.))
-            value = self.green @ z + self.newton*theta - self.rhs
+            value = self.green.multiply(z) + self.newton*theta - self.rhs
             hard = float(np.max(value[~soft],initial=0.))
             if hard > 5e-10:
                 return False
@@ -111,7 +117,7 @@ class GreenLP:
                 lam /= max(1.,np.sum(lam))
             else:
                 lam /= max(1.,lam@self.epigraph)
-            products=self.green.T@lam
+            products=self.green.transpose_multiply(lam)
             cost=0. if slack else PENALTY
             mu=max(0.,float(np.max(np.abs(products)))-cost)
             dual=float(-lam@self.rhs-radius*mu-abs(lam@self.newton))
@@ -148,7 +154,7 @@ class GreenLP:
         return best,status
 
 
-def pricing(C, contacts, newton, scale, material, gradient, unit, restoring, *, fixture_context=None):
+def pricing(C, contacts, newton, scale, material, gradient, unit, restoring, *, fixture_context=None, implicit=False):
     entries=list(contacts.metric.values())
     nmetric=len(entries)
     if nmetric==0 or unit<=0:
@@ -167,24 +173,29 @@ def pricing(C, contacts, newton, scale, material, gradient, unit, restoring, *, 
     context=fixture_context or getattr(C.S.solve_direction,'contact_riesz',None)
     if context is None:
         raise ValueError('all-column pricing requires the actual complete normal inverse')
-    gram,combine=context.contact_map(jac,contacts.c,scale)
-    norm=np.sqrt(np.maximum(np.diag(gram),1e-22))
-    normalizer=unit/np.median(norm[:nmetric])/norm
+    if implicit:
+        bank=BANK.ImplicitGreen(C,context,jac,contacts.c,scale,unit,nmetric)
+        normalizer=bank.normalizer
+        combine=lambda w:context.apply(jac.T@w)
+    else:
+        gram,combine=context.contact_map(jac,contacts.c,scale)
+        norm=np.sqrt(np.maximum(np.diag(gram),1e-22))
+        normalizer=unit/np.median(norm[:nmetric])/norm
+        gram*=normalizer[None,:]
+        gram/=unit
+        bank=gram
     ep=np.ones(len(bias))
     if not restoring:
         ep[nmetric:]=0.
-    # Reuse the returned Gram buffer. Each stored entry is the same two
-    # binary operations used for the old dense positive column. Its
-    # negative counterpart is formed only when that column is selected.
-    gram *= normalizer[None,:]
-    gram /= unit
-    lp=GreenLP(gram,np.asarray(jac@newton.ravel()).ravel()/unit,ep/unit,-bias/unit)
+    lp=GreenLP(bank,np.asarray(jac@newton.ravel()).ravel()/unit,ep/unit,-bias/unit)
     if fixture_context is not None:
         return lp,jac,normalizer,combine
     def propose(radius):
         best,status=lp.solve(radius)
         C.R.emit('actual-complete-signed-Green-column-pricing',radius=radius,restoring=restoring,
-                 metric_rows=nmetric,original_unknowns=contacts.c.size,**status)
+                 metric_rows=nmetric,original_unknowns=contacts.c.size,
+                 implicit_complete_Green=implicit,
+                 stored_positive_columns=len(bank.cached) if implicit else len(bias),**status)
         if best is None:
             return None
         d=combine(best['weights']*normalizer).reshape(contacts.c.shape)+best['theta']*newton
@@ -192,10 +203,10 @@ def pricing(C, contacts, newton, scale, material, gradient, unit, restoring, *, 
     return propose
 
 
-def install(C, restoration=None):
+def install(C, restoration=None, *, implicit=False):
     if restoration is None:
         def price(self,newton,scale,material,gradient,peak):
-            return pricing(C,self,newton,scale,material,gradient,peak,False)
+            return pricing(C,self,newton,scale,material,gradient,peak,False,implicit=implicit)
         C.Contacts.price=price
         # The original discovery fixture obtains its restoration wrapper
         # through C.module; the main production driver loads it separately.
@@ -203,7 +214,7 @@ def install(C, restoration=None):
         def with_pricing(name):
             value=load(name)
             if name=='3f95_root_full_feasibility_restoration':
-                install(C,value)
+                install(C,value,implicit=implicit)
             return value
         C.module=with_pricing
     else:
@@ -211,7 +222,7 @@ def install(C, restoration=None):
         def contact_class(contact_module):
             class Restored(original(contact_module)):
                 def price_restore(self,newton,scale,material,gradient,merit):
-                    return pricing(contact_module,self,newton,scale,material,gradient,merit,True)
+                    return pricing(contact_module,self,newton,scale,material,gradient,merit,True,implicit=implicit)
             return Restored
         restoration.contact_class=contact_class
 
@@ -223,7 +234,7 @@ def exact_dual(lp, lam, radius):
     l = [max(Q(), q(x)) for x in lam]
     total = sum(a*q(b) for a,b in zip(l,lp.epigraph))
     l = [x/max(Q(1),total) for x in l]
-    price = max(abs(sum(x*q(y) for x,y in zip(l,col))) for col in lp.green.T)
+    price = max(abs(sum(x*q(y) for x,y in zip(l,col))) for col in lp.columns(lp.all).T)
     mu = max(Q(),price-q(PENALTY))
     return -sum(x*q(y) for x,y in zip(l,lp.rhs))-q(radius)*mu-abs(
         sum(x*q(y) for x,y in zip(l,lp.newton)))
@@ -240,7 +251,7 @@ def exact_primal(lp, answer, radius):
     norm = sum(abs(x) for x in z)
     shrink = min(Q(1), q(radius)/norm) if norm else Q(1)
     raw = [sum(q(x)*y for x,y in zip(row,z))+q(d)*theta
-           for row,d in zip(lp.green,lp.newton)]
+           for row,d in zip(lp.columns(lp.all),lp.newton)]
     # A positive budget contracts to the original zero direction. A negative
     # right hand side can impose the opposite bound on the same factor.
     minimum = Q()
@@ -260,7 +271,7 @@ def exact_primal(lp, answer, radius):
     return shrink*q(PENALTY)*norm+e
 
 
-def physical_fixture(C,N,contacts,g,c):
+def physical_fixture(C,N,contacts,g,c,implicit=False):
     from types import SimpleNamespace
     obs=g.evaluate(c,True)
     weights,scale=N.P.weights_and_scale([g],[obs],.003,15.)
@@ -284,18 +295,37 @@ def physical_fixture(C,N,contacts,g,c):
         lp,j,normalizer,combine=pricing(C,owners,newton,scale,material,gradient,unit,restoring,
                                        fixture_context=rr)
         sol=lp.dense(2.)
+        comparison={}
+        if implicit:
+            stored=lp
+            lp,j,normalizer,combine=pricing(C,owners,newton,scale,material,gradient,unit,restoring,
+                                           fixture_context=rr,implicit=True)
+            w=np.cos(np.arange(len(lp.rhs))*.319)
+            dense_columns=stored.columns(stored.all)
+            dual_price=float(np.max(abs(lp.green.transpose_multiply(w)-dense_columns.T@w))/
+                             max(1.,np.max(abs(dense_columns.T@w))))
+            if dual_price>2e-10:
+                raise ArithmeticError(('unmaterialized complete-bank price',dual_price))
+            comparison=dict(full_dual_product_relative_error=dual_price)
         ans,report=lp.solve(2.,seconds=50.,rounds=32,batch=7,gap_tolerance=1.e-10)
+        if implicit:
+            comparison['cached_before_independent_dense_check']=len(lp.green.cached)
+            real_columns=lp.columns(lp.all)
+            error=float(np.max(abs(real_columns-dense_columns))/max(1.,np.max(abs(dense_columns))))
+            if error>2e-10:
+                raise ArithmeticError(('implicit vs direct complete columns',error))
+            comparison['all_columns_relative_error']=error
         if not sol.success:
             if sol.status!=2 or ans is not None:
                 raise ArithmeticError(('inconsistent dense and priced linear feasibility',sol.message,report))
-            tests.append(dict(restoring=restoring,dense_status=sol.status,feasible=False))
+            tests.append(dict(restoring=restoring,dense_status=sol.status,feasible=False,**comparison))
             continue
         if ans is None or not report['priced_gap_within_tolerance']:
             raise ArithmeticError(('missing a feasible full-bank optimum in the fixture',report))
         z=ans['weights']
         direction=combine(z*normalizer).reshape(c.shape)+ans['theta']*newton
         physical=float(np.max(abs(np.asarray(j@direction.ravel()).ravel()/unit
-                                  -(lp.green@z+lp.newton*ans['theta']))))
+                                  -(lp.green.multiply(z)+lp.newton*ans['theta']))))
         dual=exact_dual(lp,lp.dual if lp.dual is not None else np.zeros(len(lp.rhs)),2.)
         upper=exact_primal(lp,ans,2.)
         gap=float(upper-dual) if upper is not None else ans['objective']-float(dual)
@@ -307,7 +337,7 @@ def physical_fixture(C,N,contacts,g,c):
                     rational_primal_upper=float(upper) if upper is not None else None,
                     rational_both_bounds=upper is not None,
                     priced_objective=ans['objective'],exact_dual_float=float(dual),
-                    direct_full_J_direction_error=physical,duality_gap=gap))
+                    direct_full_J_direction_error=physical,duality_gap=gap,**comparison))
     if not tests[-1]['feasible']:
         raise ArithmeticError('the true restoration fixture should have a feasible common epigraph')
     return dict(actual_nonzero_coefficients=int(np.count_nonzero(c)),unknowns=c.size,
