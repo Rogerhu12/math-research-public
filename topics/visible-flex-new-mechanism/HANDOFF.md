@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 16:53:59 UTC / 00af1c28fb4c4399b96777be87aa693fca3c1ef2**。
-私库最近实际终端 pull 为 **2026-12-01 16:53:58 UTC / 6b5b17ffc80d4aec1658c5ed87ba152dd3689567**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:08:07 UTC / 51dc09672b35cf5ae111426a145908a8ded32556**。
+私库最近实际终端 pull 为 **2026-12-01 17:08:02 UTC / bb2af8050c08205968f7a18d5561c74cb7cc6078**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -43,7 +43,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [B1八场真0](results/R940B1-eight-finite-packet-trajectories-after-the-transverse-clock-decision.md) 46667391498/15508671459，新5453286642549ns，0XYZ/0图。原稳η.04464495/κτ.9886389/球负/有限材.02586884×sampleD；真b3_q0材.28453770但η5.62709/κ1.22110/球.066895，只是提案。旧横钟0全q/费保原note；接完整稳父与该实中幅，释放协方差/四向可积分极/全XYZ；全D/g/厚/像仍开。
 
 
-[B0法相位真1](results/R940B0-one-spatial-update-after-the-positive-scale-and-normal-phase-fits.md) 46667418507/15503297546，新1634805183069ns，1XYZ/0图；末η.05061596/κτ1.32725435/球负/有限材.00838434×sampleD。独立宽材.40063979却η113.67696/κτ4359707.91，非接受。原Fermi1及原费沿note保；接完整两态做真局部proper位姿与全XYZ，F0/g不换。
+[B0局部位姿真0](notes/2026-12-01-r940b-distributed-physical-poses-and-the-global-cartesian-field-returned.md) 46685847468/15511442020，0XYZ/0图，新1993177785312ns；原留η.050615963/κτ1.327254/球负、新网有限材.00824310×sampleD。独立bank9宽材.526491却η156.312/κ1.48e10/球正，未成。原法相位1/原费保原note，接真bank全骨旋转/平移及全XYZ。
 
 [双谐闭面刚性](results/R940B-rigidity-of-closed-isometric-surfaces-with-two-temporal-Fourier-harmonics.md)：任闭连通C²浸入，实际等距coframe共同时间degree≤2仅刚体；跨轴退化用全局lift与C¹直线叶延拓，非仅球面。无1e−6数值隙。正向已放真第三谐和材变正时间分母，整材闭合/真g加密/全厚两幅仍开。
 

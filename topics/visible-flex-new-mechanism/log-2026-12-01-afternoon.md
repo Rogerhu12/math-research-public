@@ -655,3 +655,12 @@ finite_angle_ultra独立全文核原七源002941及OcticWorld/Endpoint/Transferr
 H92每真实leg的五Gram/两κ/两序±球源目标、原held meridian_load与at_full_upper各ordinal保留；leg1先由R还原公共材标，再选原leg1图，原33×69/.721优先精提取，否则原完整三donor在真实label重建。两分支端径/宏弦4标全在anchor pdist，实际新长度进入每轮求形（输出新的max，不伪称单列旧弦证）。候选与新wholeD之后原位回读，只有新字段构造成本，不重跑旧H92。
 
 真正两6全coeff与三donor各9响应/固定材料恢复、饱和两迹和坐标单调有向端已独立核；自由与保首速分支各实际求。primary独立job正规A两面仅新k3face传递/正域/符号叶，原整盒k13有向谱读原档；提交输入本身不授面符号，未解primary/C3/第五/初厚不作为停止空间后继的门。
+
+
+## 2026-12-01 — B0全局局部位姿真0与严重失厚的实际宽形
+
+<!-- reviewed-publication-key: r940b-the-returned-zero-update-local-pose-field-and-its-measured-wide-spatial-proposal -->
+
+根完整核e2a3note和job142779491239最后实际JSON/正式上传：run46685847468/head63621cbb12d5c2b45fde5eed1682bb3df9bbcebb；官15511442020/271778B/SHAf2180bc4461adc9a271cc6754220f9ecdbf266294bbb2158e44a34ead3e3aadc，真实0/0与1993177785312ns。actual_selected η.05061596345711861/κτ1.3272543454859824、球负；有限材.008243104945876734使用新联合sampleD，不能把分母变化误认原实体减幅。
+
+bank0_free_.025虽η.0506148830略降但κ1.32738736升、材下微降故未接受。完整bank9_transport0_1严格只是独立真实提议：有限材.52649120、η156.31248199/κ14845180035.67542/球1.050118648。两个finite_results均完整存档，下一全部局部转动和平移加原180XYZ从真末父接，旧父原法相位1和已付费不重算。
