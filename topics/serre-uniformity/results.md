@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **整个原整除p Hecke块的同构与全Hermite逆**：[R1650](results/R1650-original-integral-divided-Hecke-isomorphism-and-Hermite-inverse.md)证明原整个权p+3块的T_p/p为两个秩k整格间的同构，原母是D=P一列。全部D的靶修正唯一潜在Cartier槽由全残数定理消去；同一Wronskian另给明确原函数。实际输出S(D)=rem_A(gw_D(B^p)/B)，全Hermite逆(5)保内根双数据与B=1值；对原全偏置恰S⁻¹D(r)=−9𝓛N_r。P2仍为完整(7)，同构不推出指定失配，也不除母Gram。
+
 - **原秩一Mordell行、整Frobenius与同B交叉余数**：[R1649](results/R1649-rank-one-Mordell-generator-and-cross-residues-at-the-actual-negative-primes.md)在s4、h₀非单位且B₄≠0的原支，由好超奇CM逆定理得同一E有理/解析秩一且Sha[p∞]=0。唯一全局λ把普通类写成λδW；原所有负位的整Frobenius平方为−ℓ，故实际余数读作−λ[(ℓ+1)/p]W̄，回有理线除二。c=0给同B的交叉幂剩余式(4)，保有向Artin均匀元。三系数塔的精确full H¹深度与另两普通Selmer入口均已付；所有B倍点同时零及非CM Sha支仍保留。
 
 - **原除p Hecke母对P2全行的精确伴随及消去边界**：[R1648](results/R1648-original-divided-Hecke-adjoint-for-P2-and-global-residue-cancellations.md)把原整U_p/p直接施于P2和全部仿射偏置，严格付原物理Hodge商K_p/P、系数σ、Tate缩放及两次分歧三。额外Hodge项成为多项式微分，靶导数项由实际R1604 Wronskian成为全域精确微分；内SS根与B=1留数全保，最终回到原全标记泛函(8)。该路径没有新增P2/P3失配，不能删端项或以母范数非零代替。
