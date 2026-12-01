@@ -1,0 +1,31 @@
+name: Serre new Gaussian fixed determinant counterexample search
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-j1728-fixed-det-new-primes.yml"
+      - "topics/serre-uniformity/scripts/j1728_fixed_det_new_primes.py"
+      - "topics/serre-uniformity/ci/j1728-fixed-det-new-primes-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-j1728-fixed-det-new-primes
+  cancel-in-progress: false
+jobs:
+  new-primes-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Exact source checkout and original fixed determinant
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_GAUSSIAN_ROOT="$RUNNER_TEMP/serre-j1728-fixed-det-new-primes"
+          git -c maintenance.auto=false clone --filter=blob:none --sparse --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git "$SERRE_GAUSSIAN_ROOT"
+          git -C "$SERRE_GAUSSIAN_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/scripts/j1728_fixed_det_new_primes.py' '/topics/serre-uniformity/ci/j1728-fixed-det-new-primes-request.json'
+          git -C "$SERRE_GAUSSIAN_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_GAUSSIAN_ROOT" checkout --detach --quiet "$GITHUB_SHA"
+          python3 -m venv "$SERRE_GAUSSIAN_ROOT/.venv"
+          "$SERRE_GAUSSIAN_ROOT/.venv/bin/python" -m pip install --only-binary=:all: python-flint==0.8.0
+          "$SERRE_GAUSSIAN_ROOT/.venv/bin/python" "$SERRE_GAUSSIAN_ROOT/topics/serre-uniformity/scripts/j1728_fixed_det_new_primes.py" --params "$SERRE_GAUSSIAN_ROOT/topics/serre-uniformity/ci/j1728-fixed-det-new-primes-request.json" --source-commit "$GITHUB_SHA" --outdir "$SERRE_GAUSSIAN_ROOT/gaussian-det-new-output"

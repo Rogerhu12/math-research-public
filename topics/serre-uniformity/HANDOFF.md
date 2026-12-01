@@ -4,9 +4,9 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准；持续推进，不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开根/课题全部规则已读。
 
-**公开两README已检提交：bc0667f3e94070a30da6f23d96a88d7c72d1effb**（2026-12-01 17:22:08 UTC；API固定父头，已读比较中两README及本题无差异）。根README第17条在5b317e2a、04:58已逐读：环境/限流/拒绝不停止，退避时继续纸推，并依第8条固定父头API小文本。第12条不设冻结/独审/机械测试前置；第16条新代理显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，非快进立即取最新头、读规则差异、重基再推，绝不force。
+**公开两README已检提交：60356c832385850ae0696e48655ba058385a5550**（2026-12-01 17:32:28 UTC；API固定父头，已读比较中两README及本题无差异）。根README第17条在5b317e2a、04:58已逐读：环境/限流/拒绝不停止，退避时继续纸推，并依第8条固定父头API小文本。第12条不设冻结/独审/机械测试前置；第16条新代理显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，非快进立即取最新头、读规则差异、重基再推，绝不force。
 
-最近真实pull **16:46:48至b1fa5c7752d1bf2ff75ab891b546ef17bcf70282**；主run46689621298/job142793088069，根/课题README相对4eb054b8均空差异，[回执](notes/2026-12-01-actions-rule-pull-receipt-1646.md)。备用16:19:59也独立消费。库存13200blobs/112276004B/无超限MD。下一实际≤17:46:48；17:20主/备用已提前请求，待各实际输出及规则差异。
+最近真实pull **17:22:22至591e12c46a809324eab4af9bcf6f68be94b84ea3**；主run46702341260/job142838997392在17:22:21、备用46702340749/job142838996173在17:22:22，实际日志均已独立读。两README相对14667aff均空差异，[双回执](notes/2026-12-01-actions-rule-pull-receipt-1722.md)。距上次35分33秒；13209blobs/112392612B/无超限MD。下一实际≤18:22:22，约17:50提前请求。
 
 原生16:36短暂恢复：旧workspace及旧/dev/shm目录均无，旧763a73cf与stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未找回。工作盘满后16:40在/dev/shm/serre-24b8836b87e3/math-research-public成功部分clone，尚无checkout/pull即再次unavailable；[记录](notes/2026-12-01-native-recovery-and-partial-clone-1636.md)。不把clone记为pull。PAT仅CLI；数学程序只在公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
@@ -20,7 +20,7 @@ R1764原两forced高χ用同一t/b_p，其完整顶窗为固定CM Kronecker矩�
 
 R1763一般真SS整模型锁θ^p=−βG_(p−1)、全Cartier矩及Vélu θ′=degφ·θ−Σx(T)。四CM及十二二商θ固定非零；原constant-one E_(p−1)恰p一阶。其零提升不等于Jacobian挠提升，原D_i仿射比较不排四τ全零。
 
-待root读/单推：R1766七类数一域推广blob3113b7f047ca71549b99d91ceaa16b1c6a410a69；R1767固定Gaussian/hexagonal完整导子平移单位blob9b295368fec15841ce0962bf3875bca286478734；R1768纯负period超平面与固定jet分离blobf515f9e5d0abf8e317f8ef1598c20bed019cd215。这些尚未登记，不从代理消息冒作已付。下自由号1769。
+待root读/单推：R1766七类数一域推广blob3113b7f047ca71549b99d91ceaa16b1c6a410a69；R1767固定Gaussian/hexagonal完整导子平移单位blob9b295368fec15841ce0962bf3875bca286478734；R1768纯负period超平面与固定jet分离blob67b3a05b3d368a497c8622955eb4c357884e33b6。这些尚未登记，不从代理消息冒作已付。R1769变化twist的真素积界在审读；下自由号1770。
 
 ## O1/O4：原whole与指定下一位
 
@@ -52,6 +52,6 @@ R1753真第二Gauss层保全部Dwork末带；1755全域Cartier/Norm付原τ₂�
 
 三Cartier43素数/Fricke18素数531边均DONE；前者p191一差真零，后者仅p59固定边零。全部旧R1565九素、自然/新扭p131、p1019、PL至743、full47/4513whole/全Cartier/41–47均DONE，不重复；精确pins/hash见本次前态与各回执。O5 R907 artifact404不据摘要重造。
 
-global已交新det反例搜索源码db3bb361132514b7dc84e770eb00d75f5e2a5ad8、参数57ca0586cc6e5db6e62dc632088f306b15863d89，限定2003<p≤100003、首零停并原wp独核，尚未提交运行；不得记已跑或复用旧150。O1继续真饱和低位；O2扩已核完整CM单位，不把变化twist界当绝对排除；root读完整新稿并单推。
+新det反例搜索已提交请求：2003<p≤100003，原D=40G_(p−3)δG_(p−9)+21G_(p−7)δG_(p−5)，最多600秒扫描，首零停且用原wp及其b导数独立核；首个新p也校四值。仅公开Actions执行，python-flint固定0.8.0，逐行乘积逆证书、完整分页与哈希均输出；尚未记实际结果，不重复旧150。O1继续真饱和低位；O2完整CM单位和同D素积界，不把变化twist界当绝对排除。
 
 1712 BSD1未付，两个16/7窗仍条件性；旧JKP/Zhang立方排支与反扭秩零撤回，非整EDS不套B₁1，h3/h4及p1019/K₂/K₈/3511/1093全部保持。所有完整结论每条单推，O0–O6全OPEN。

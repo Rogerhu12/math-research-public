@@ -1,0 +1,14 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-Gaussian-fixed-det-new-primes-20261201",
+  "session": "Astra-serre-24b8836b-20261126",
+  "min_p": 2004,
+  "max_p": 100003,
+  "stop_at_first_verified_zero": true,
+  "python_flint_version": "0.8.0",
+  "scan_seconds": 600,
+  "compile_seconds": 30,
+  "verification_seconds": 180,
+  "total_seconds": 840,
+  "page_payload_bytes": 70000,
+  "scope": "Necessary counterexample search for the original fixed D=40 G_(p-3) delta G_(p-9)+21 G_(p-7) delta G_(p-5). Only new primes p=3 mod4 with 2003<p<=100003. Stop at first zero and independently verify by original wp recurrence. No p<=2003 repetition; no Bernoulli computation or all-p conclusion."
+}
