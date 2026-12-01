@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 03:03:30 UTC，main 1d9ee0558412da3e70f82b6c96810244ef0a70e5。
-私库：2026-12-01 03:03:30 UTC，main 79079317d9a9fc695f2a8dff79cbfcdf9fbc1ed8。
+公开：2026-12-01 03:03:33 UTC，main 69a44e0530435bc82e1ae0958b00533eb11dfc76。
+私库：2026-12-01 03:03:33 UTC，main 79079317d9a9fc695f2a8dff79cbfcdf9fbc1ed8。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -45,12 +45,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前完整交接与已推结论](HANDOFF-before-native-exact-usual-norm-intersections-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-e137-integral-laplacian-whole-ray-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-已证明：同M的旧负strict全restriction核及whole ordinary norm交都恰L=kµ⊕pΓ(维3)，已由p阶strict源实现；whole正ordinary norm交=J⊕D。M有真六维p辛直因子，但ν/真正p²根绝非任何usual norm。 [完整证明](results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)。
-
-已证明：原−959全属迹由一个固定tame模曲线到X0(32)的真map读出；满q标完整Σkσ^k的微分在每个physical p位/每个component皆有unit尖点系数。指定最大CM值仍待证不p除。 [完整证明](results/R1082-e137-integral-genus-map-and-the-primitive-differential-of-its-all-line-derivative.md)。
-
-已证明：每大p有≫2^(p/2)真不同最大CM域保137属标，2类恰p；任意p-primary classgroup的双B迹恢复原完整Hilbert导数，任一非零即fixed E137 usual Sha[p∞]=0。仍欠指定属Hall非零。 [完整证明](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)。
-
-[full-signed-hilbert-spherical-hecke-test](results/R1082-the-complete-signed-hilbert-class-moments-as-a-spherical-hecke-image-test.md)：每大p的指数多最大CM包中，完整原137属一次迹同零等价真实F属于Σim(Lℓ−2γℓ)；用整个有限étale类代数、两32旗及全局唯一常数的η_d，无逐Frob轨重设原点。任一包违反包含式即原E137整个usual Sha[p∞]=0；无限失败仍待。
+[e137-integral-laplacian-whole-ray](results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md)：cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。
