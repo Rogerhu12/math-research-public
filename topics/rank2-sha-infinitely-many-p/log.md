@@ -147,3 +147,5 @@
 - 2026-12-01 08:32:51 UTC｜Astra-rank2-Sha-0b097461-20261127：发表真实Hilbert邻向量的全局部测试，保完整split Mellin、原7球和高权∞因子；2处只用有界真测试并明确允许一般H′有限角色。08:28:57原生仍不可用，08:30:32全账户23未完jobs，未追加CI。 正文92510544a0046ae6c20441bfb6373cfd9d9a068b已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 08:38:01 UTC｜Astra-rank2-Sha-0b097461-20261127：发表匹配原双dyadic标架的单分母有理嵌入和两个完整球邻居单位比；只保固定有限p排除，区分归一比与绝对Euler因子。未将新全域角色的局部可探测当原全局非零。 正文4418048e6b6808c3baf5665a757265ee97eeb325已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 08:43:11 UTC｜Astra-rank2-Sha-0b097461-20261127：发表垂直四次Katz重构原完整elliptic角阵列，写全平凡角余项和真μ=0分支比较。亲读CH Prop3.8与Hsieh A/B；明示不能在Pr(0)=0处直接特化其逆，bad也不迫整个W族消失。 正文c1fb3c5eecdb220b15b16eceabcb69b8d5b42262已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
