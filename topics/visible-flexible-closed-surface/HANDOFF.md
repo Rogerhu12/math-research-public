@@ -44,7 +44,7 @@ r262_recovery已串行重起原SciPy单带native，原第1场b6425243454a6a019d0
 
 并行云runner 00:58 UTC实际双pull公acf43d33976faa3eb83ded02d79b28e85bd18679、私b99c5509416e4707e6d8e850fcc064792cca6932，三README无差异，私输出捕获。
 
-最新规则核对：2026-12-01 01:06 UTC，公普通pull/rebase c6ad5954d1db3ef55e2a5aeec18271b5028a4b8f；私最近成功pull d97f7df07813ff7b4bc95342ca7c30a9ff234cbf。三README blob无差异。
+最新规则核对：2026-12-01 01:11 UTC，公普通pull/rebase d2eaa42ed1e688979179115bca4841f714a9e4d8；私最近成功pull d97f7df07813ff7b4bc95342ca7c30a9ff234cbf。三README blob无差异。
 
 00:56:07公、00:56:31私每次pull后均核全部3README及自己的QUEUE仍进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次pull立即核差异并照做，至少每小时双pull，下一≤01:45 UTC。非FF立即普通pull --rebase再推到成功，绝不强推。
 
