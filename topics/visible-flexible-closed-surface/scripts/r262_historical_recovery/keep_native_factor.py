@@ -20,7 +20,7 @@ class RetainedFactor:
 
 def resume(assembly,journal,rows):
     path=journal.root/'native-factor-complete.json'
-    if not path.is_file():
+    if not path.is_file() or (journal.root/'checked-original-direction-six-trials-missed.json').is_file():
         return False
     saved=json.loads(path.read_text())
     if not journal.band.exists():
