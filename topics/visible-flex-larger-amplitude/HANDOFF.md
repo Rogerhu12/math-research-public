@@ -24,7 +24,7 @@ root于2026-12-01T14:24:47.075049+00:00在本机临时partial sparse clone真实
 
 - **Run160。** 原unit2/run46631625352科学3861 rc0，总768盒、算法未终；raw15484443081/27337342B与939B失败回执全保。真A2 a3082b5003d74d56ed3424229675ed5da7918225，NEW control-a2独立；全unit2恢复引导46653663547成功，唯一真unit3为46654721853，已观察queued，尚未见其科学PID，不重算unit2。S/A1/O及原executor、原预算不变。
 
-<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 179c86dffc9574f57fff7df045f0285642e9e09e
+<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 44193338cf7727d333502e31589eb3e32e573c93
 
 - **Run162完整失败。** 原audit全部3×33+65+17及五整mesh已付，科学3330 rc0；dense Gram约.56176、厚度样本未过、floor=false。真raw15472967036及158旧父15465355615全保；不再重复原audit。[完整结论](notes/2026-12-01-run162-original-complete-audit-failure-and-retained-full-state.md)。
 
