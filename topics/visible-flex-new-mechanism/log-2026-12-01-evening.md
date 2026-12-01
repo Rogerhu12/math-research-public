@@ -312,3 +312,14 @@ R=g−BᵀPB的det degree≤4、R PSD⇔b=1；rank1时只有(±r−Bᵀe)/|V|两
 R=√(I−aᵀa)时所有exactplane=C=OR、O∈O2，两component皆保，K⁻¹(OR−C0)G⁻¹给全真实native导。最邻近plane归一切矩用SVD(C0 R)，明确不是一般Dw欧氏最短。严格区域将O局部写θ，四一阶方程Dw=Θ；两curl式完整含Θp、ΘwΘ、Θθdθ，若其中dθ矩可逆仍须其自身curl/全局period。完整Yij含2个一阶w×一阶V项；退化V或S沿未除原方程保完整物理候选，不立新禁门。
 
 finite_angle_ultra已将此新作用接尚未触发的同一C宏观输入：另一真实宏体与四个真实native bend变体供V1/V2，各其全6jet列已经存在，不重读祖档新算一遍。两组同30全球权拟值/梯、180XYZ不锁；旧现成strict两幅不能给新体，所有初D/两O3/整像弦/三Gram/双序球按实际重取。该纯proof单条先push，代码后随上一真正运行回档一次配源。
+
+
+## 2026-12-01 — H100两侧管平移与真6旋位形的全局C²法向修形
+
+<!-- reviewed-publication-key: r935-signed-parallel-distance-and-a-globally-defined-six-rotation-spatial-correction -->
+
+根全文核7134a847完整证明。旧已证signedtube中level距离由signed-distance 1-Lipschitz与同normalray达到；另最近脚必另一原ray，原tube唯一性排除。X_s回移−s合法反用同结论，得两最大open tube半径精确平移；s≥0由support点outnormal=u及n·u≤1得h_s=h+s，负s从X_s逆用，故D_s=D+2s而非任意坏父可用。h−2sII+s²III/II−sIII与双符号法球quadratic符号按dn=−dXh⁻¹II一致。
+
+实际新纠正另取同material sphere三个轴各±有理小旋的六完整位形，D_j=[Y(O+n)−Y(O−n)]/(2sin h)，J=Σcyclic n_i D_j×D_k，极限Jacobi determinantΣn_i²=1。ε>0使N=J/√(J²+ε²)全C²，即使原未证immersion亦定义；固定6旋并不等于true unitnormal，不能借理想tube/D等号。物理初D仅无条件上界oldD+2|s0|或重包。原点及六旋真frame的一阶/covHess转移Q由球isometry给，cross及positiveinvroot取同jet；独立全XYZ在取N前加入则6处同时变化。
+
+有向端包只需原七真实位置，以rational旋映射原sphere标签，longitude跨pole则trig[-1,1]保严格，J²用interval square再正sqrt。不把fieldgauss估计代物理二型；新D/两O3/整像弦各根据同一Z。新程序正在接H93已付39/32/16原空间，并非重复原clock求解。
