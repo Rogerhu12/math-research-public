@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:32:33 UTC，main 74c7de5d82050b317c37a7a53abe170d545d80f7。
-私库：2026-12-01 00:32:43 UTC，main a3f3b8d52635012135c3bb6ddc85f41b852f3987。
+公开：2026-12-01 00:36:00 UTC，main b9cf5e17e263f4df275c1de0350a20e084b55c46。
+私库：2026-12-01 00:36:13 UTC，main 625fb9baa3092a1b342a1320a68eac1cd454bba8。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -50,12 +50,8 @@ E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固�
 
 [此前完整交接与已推结论](HANDOFF-before-native-complete-transverse-corestriction-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-original-mixed-hessians-cubic-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[所有过中性域平面的完整核限制](results/R1084-complete-transverse-corestriction-on-the-exceptional-plane.md)：实际Shapiro专门化U→u(Y)∈Y³给两段p−2与2；第一段为真点Y²P，第二段恰共享b_a、res X_a。适用p+1个平面，无需其Heegner轨道先为点；T_C整杀有限系数像。
-
-- 已证[例外平面全Sha的p倍不变性](results/R1084-exceptional-plane-p-multiples-are-galois-invariant.md)：p I_Γ Sha[p∞]=0，保全部可除类；中性负norm借真CT正交精确落共享正线后限制为0，非中性由真faithful对偶，Σ_H N_H=p+N_Γ。
-
-- 已证[真实阶p负norm与辛直和因子](results/R1084-an-order-p-negative-norm-and-symplectic-summand-on-the-exceptional-plane.md)：若res Y∈pB则pI_Γ=0迫〈Y,b_a〉=0；有限完美CT在B/pB上延拓函数给z[p]、cor z=b_a，〈z,res b_b〉≠0。尚未指定其旧mark有限Kummer值。
-
-- 已证[全部过C平面上的真负线cap](results/R1084-every-plane-over-the-neutral-field-capitulates-its-prescribed-strict-negative-line.md)：完整原W_V双socle、split全矩律及真core给res b共享∈W_V；I²杀该类，I^(p+2)包含于三实际惯性差积，真faithful p³成本后整点饱和。D杀四维严格WC，但配对乘p²故无矛盾。
+- 已证[原混合Hessian与确切cubic读数](results/R1084-the-original-mixed-heegner-hessians-and-the-exact-cubic-obstruction.md)：未加split圈的Hℓ直接给b(Yℓ)+kZ；H_(ℓ+aν)=Hℓ−2ac₂Z。真Qℓ三次矩的惯性差为−2c₂Z，任意点解(h−1)m=Z在C的二阶WC值固定非零，仍不构成第三Sha层。

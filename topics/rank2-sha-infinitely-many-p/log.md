@@ -207,3 +207,7 @@
 - 2026-12-01 00:30:59 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核对负Sha有限性、pI增广对res Y∈pB的实际推论、A的CT函数在B/pB上的线性延拓、伴随性给确切cor z=b_a，以及阶p双生成元的非退化配对确给正交直和因子；未把抽象norm原像当作已冻结旧地方的原Heegner类。 发表前两库真实pull --rebase成功：公开8a578feb40849687b6a9186c6af673465de01178（2026-12-01 00:30:54 UTC）、私库2ff668145031da6cf29efc22dd2077f0a7f39df6（2026-12-01 00:30:59 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 00:32:44 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核对2维原orbit annihilator和正负socle、完整图的三阶专门化、对W_V商所有真实transvection函数的可选性、I²核最高次数、三真实惯性差局部零的深度和积分faithful分子Σ=p²−N、点格饱和及Gorenstein双零化子I^(p+2)包含；未把非usual身份系数先当点。 发表前两库真实pull --rebase成功：公开74c7de5d82050b317c37a7a53abe170d545d80f7（2026-12-01 00:32:33 UTC）、私库a3f3b8d52635012135c3bb6ddc85f41b852f3987（2026-12-01 00:32:43 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:33:01 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整逐项重索引核对Hessian平移、ν²与binomial首项和点歧义、真实三惯性深度及V/C在全部旧marks分裂、CT同原c₂标架；cubic的三个精确式及任意另解的usual下降借x_C²全Sha=0，未丢点Kummer或误把其为新三层。 发表前两库真实pull --rebase成功：公开419a7d659a8a3211e459bca89f123511da0f0235（2026-12-01 00:32:56 UTC）、私库498de7c91af274e6c6b623f6533cf4f93abd35d1（2026-12-01 00:33:01 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:36:14 UTC｜恢复未获完整成功回执的原提交：先两库真pull --rebase，核同一完整证明与提交信息，再重推；本次复核公开b9cf5e17e263f4df275c1de0350a20e084b55c46（2026-12-01 00:36:00 UTC）、私库625fb9baa3092a1b342a1320a68eac1cd454bba8（2026-12-01 00:36:13 UTC）；四README未变、QUEUE保持，不force。

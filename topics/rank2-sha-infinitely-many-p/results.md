@@ -115,3 +115,5 @@
 已证明：例外平面的真负通常Sha中有z∈Sha(E/V)^−[p]且cor z=b_a；z与res b_b形成阶p²、指数p的非退化辛直和因子，res b_b在全通常群也不可被p除。 [完整证明](results/R1084-an-order-p-negative-norm-and-symplectic-summand-on-the-exceptional-plane.md)。
 
 已证明：原D中全部p+1个V⊃C各使规定共享负严格线cap；完整原W_V=A/(X^(p−1)Y^(p−2))的真socle为共享Xi与Z，完整core一阶矩零迫res b共享∈W_V，再以三实际惯性差的点饱和实现。 [完整证明](results/R1084-every-plane-over-the-neutral-field-capitulates-its-prescribed-strict-negative-line.md)。
+
+已证明：无新增split圈的完整原点混合Hessian Hℓ=−Σνℓgw直接降为b(Yℓ)+kZ并给原非退化CT；真平面cubic Qℓ满足(h−1)Qℓ=−2c₂Z、(t−1)²Qℓ=2Yℓ，任意点解(h−1)m=Z的二阶WC读数均−Yℓ/c₂。 [完整证明](results/R1084-the-original-mixed-heegner-hessians-and-the-exact-cubic-obstruction.md)。
