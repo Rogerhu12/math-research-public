@@ -20,6 +20,8 @@ R1696/97在四固定d、独立充分大r,p及混合号原输入下，已分别�
 
 ## 原最低型的完整整格门
 
+[R1705](results/R1705-original-weight-two-CM-congruence-and-deep-Hurwitz-vanishing.md)在原固定Weston有限例外外，以实际权二good-Hecke同余邻点造有向非裂Ribet格。固定权四Selmer消失给c_R(U_d)≠0，原潜在BT型经DS/CEGM给c_R(U_s)=0；同一五平滑全局单位的互反关系遂迫p|η⇒[z^(p²−3p)]℘=0，深度一亦可。实际深分离支的完整楔积化为u_d/u◦_d，分母单位；指定u_d非零、浅支及两导零仍待。未用高权表示替代真实权二型。
+
 [R1701](results/R1701-original-fixed-seven-division-Kummer-symbols-and-exact-local-leading-pairing.md)固定α=2+√−3的七平滑，原θ=ω/λ射线类由V_j=(x(P_j)³−a₇)⁻¹直接给出。真实corestriction/Mackey把每个惰ℓ的原C_ℓ写为Δ₂/〈Fr〉的加权有限域幂符号，仅除|Δ₁|，允许p|f而无1/f。原整奇窗ρ聚成M_ℓ，保全部G★得同一H(x)∈pO及H/(pCℓ₀)=−x·N。另在实际LT坐标以截对数及Steinberg顶层锁定深轴尺度−s₀A/(νσ₀(d_p)^p)，故[z^(4p−4)]℘为单位。此单位只校准原泛函；指定H(x)/p非零仍待。
 
 [R1698](results/R1698-original-ray-wedge-local-conductor-and-two-equianharmonic-Hurwitz-coordinates.md)在原固定权四晶体型中逐CEGM轴确定本位导子恰a=(p+1)/3。原p点经严格整Lubin–Tate坐标U^(p²−1)=p，先取整范数再取log，固定五平滑的全局单位线精确为G_s·ε₁t+6G_d·ε₀t^(a−1)，G_s=[z^(3p−5)]℘为单位，G_d=[z^(p²−3p)]℘保零支。非OK格的商判别式恒等由完整正弦积直接证明，未误用理想范数。原指定两行的负值为(u_d−6G_d u_s/G_s)/(u◦_d−6G_d u◦_s/G_s)，分母单位；仍须证实际加权分子非零，不能用导子或浅系数单位代替。

@@ -34,3 +34,10 @@
 ### 2026-12-01 07:07 UTC — 每小时真实拉取
 
 - run46595772251/job142464378596实际部分clone及pull成功，head 3e148efe80c1f434fca414f856db734b04f44f73；两README相对7dc55aed0bb2ba71c2b78b3078d842edcd895fbf空差异，root已读完整执行日志。[完整回执](notes/2026-12-01-actions-rule-pull-receipt-0707.md)保两blob与完整tree盘点。距前次42分09秒；下次≤08:07:10（计划07:45）。原生06:57:44仍无环境，原本地与stash继续保留，按根规8/17续纸推/API。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1705 真实权二型与深Hurwitz消失
+
+- [R1705](results/R1705-original-weight-two-CM-congruence-and-deep-Hurwitz-vanishing.md)在原固定Weston有限例外外，以实际权二good-Hecke同余邻点造有向非裂Ribet格。固定权四Selmer消失给c_R(U_d)≠0，原潜在BT型经DS/CEGM给c_R(U_s)=0；同一五平滑全局单位的互反关系遂迫p|η⇒[z^(p²−3p)]℘=0，深度一亦可。实际深分离支的完整楔积化为u_d/u◦_d，分母单位；指定u_d非零、浅支及两导零仍待。未用高权表示替代真实权二型。
+- O2§§2–3、global全文及canonical源独审，root全文与原geometry/DS原文终核。q为原good-Hecke的odd元素，排从指定K诱导后做有向Ribet格；泛纤维邻点不被假定有p²同余深度。DS取a=(0,1)、J={1}、比权−(p−2),p−2，五平滑同一物理等式在t=1仍可用。
+- H前态逐字归档守限。R1704单推7dc55aed0bb2ba71c2b78b3078d842edcd895fbf；最新真实pull07:07:10，回执28327a8354cbbd691d510ad455f604e9043368c9。继续实际指定u_d和全局点格门，O0–O6全OPEN。无数学程序。

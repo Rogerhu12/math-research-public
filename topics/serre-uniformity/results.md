@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原权二同余迫深Hurwitz坐标消失**：[R1705](results/R1705-original-weight-two-CM-congruence-and-deep-Hurwitz-vanishing.md)在原固定Weston有限例外外，以实际权二good-Hecke同余邻点造有向非裂Ribet格。固定权四Selmer消失给c_R(U_d)≠0，原潜在BT型经DS/CEGM给c_R(U_s)=0；同一五平滑全局单位的互反关系遂迫p|η⇒[z^(p²−3p)]℘=0，深度一亦可。实际深分离支的完整楔积化为u_d/u◦_d，分母单位；指定u_d非零、浅支及两导零仍待。未用高权表示替代真实权二型。
+
 - **四拐点精确高度与原分母、切触重数预算**：[R1704](results/R1704-original-common-flex-height-and-effective-denominator-and-tangency-budgets.md)原t_S=X(T_S)³恰在C₃陪集三尖各有六阶极；显式(x−x(C₃))⁶消极使h(t_S)=9h(x(Q−B))+O_d(1)，经真十二同源得各hat h(T_S)=r²hat h(G_d)/4+O_d(1)，四条线等长正交。若同扭点格p饱和失败，Q₈迫四点皆真p除。无剩余p挠的原分母集合B满足pΣ_Bm_i logi≤r²hat h(G)/p²+O_d(1)；其它真奇切触或无挠位的完整重数满足Σ_Js_q logq+e_p logp同上界。两预算不相加，r=p时B全空；普通p偶深不偷消费，未预设任一左边足大。
 
 - **原本位首格与四方向的全部有限层定位**：[R1703](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)在原好本位s=v_p(c)>0、无r/p限制时，log_F U=−θz+O(z³)，log_E₀(T_S−T₂)=m_S z/(3θ)+O(z³)，实际首格比−m_S/(3θ²)。令b_s=⌊(s−1)/2⌋；用真二次反迹及split CM的原域étale挠唯一提升，证形式有限商单射。单上位两斜率独立给两个Smith指数b_s，全上位Q₈与共轭给四个，故pⁿ定位像分别(Z/p^max(n−b_s,0))²及⁴。s=1,2直接给原β非零与四维包；s≥3保β模p为零、首次四维在n=b_s+1。s=0未覆盖，尚无相反Selmer界。
