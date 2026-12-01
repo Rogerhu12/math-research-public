@@ -666,3 +666,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 
 - [回执](notes/2026-12-01-actions-rule-pull-receipt-0624.md)：run46590243492/job142446029421 completed/success；实际06:25:01至20f7c8400fe0c5ecec3edcef2dcd145e6fe4ddcc，相对dfc3799两README空差异，完整执行日志已读并通知三代理。距前次35分26秒；下次≤07:25:01，计划07:05。
 - 13039 blobs/110241471B/无超限MD；原生06:24仍无环境，按根规8/17继续纸证及API小文本。H前态逐字归档以守10KB，所有旧链/pins/浅与零支仍保。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1698 精确导子与全局单位两坐标
+
+- [R1698](results/R1698-original-ray-wedge-local-conductor-and-two-equianharmonic-Hurwitz-coordinates.md)在原固定权四晶体型中逐CEGM轴确定本位导子恰a=(p+1)/3。原p点经严格整Lubin–Tate坐标U^(p²−1)=p，先取整范数再取log，固定五平滑的全局单位线精确为G_s·ε₁t+6G_d·ε₀t^(a−1)，G_s=[z^(3p−5)]℘为单位，G_d=[z^(p²−3p)]℘保零支。非OK格的商判别式恒等由完整正弦积直接证明，未误用理想范数。原指定两行的负值为(u_d−6G_d u_s/G_s)/(u◦_d−6G_d u◦_s/G_s)，分母单位；仍须证实际加权分子非零，不能用导子或浅系数单位代替。
+- O2§§1–4、global全文/原文独审，root全文及原LT/CEGM/Viguié/Robert终审。根审澄清barω(x)=x²及J=C★+pD★预除p，作者确认；规范、Teich相位、24次及half-norm、高项积分性各自付清。
+- 06:25真实pull回执已单推fce554f50cde2e2f2ed47b9dd978b8bbb170d29b；两README空差异，下次≤07:25:01。1700/1701/1702另行审推，继续原指定向量，不以公式显式化收尾。无数学程序。

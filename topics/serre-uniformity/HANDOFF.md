@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：fdcdac2a3bb08d330d1bc59cf6a93e720eba10cf**（2026-12-01 06:33:55 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：87521137e44c2a803e0cc1c13baf01b0c7a53c41**（2026-12-01 06:35:11 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 06:25:01至20f7c8400fe0c5ecec3edcef2dcd145e6fe4ddcc，两README相对dfc3799da5a4f7cb8d0ab3e7681f9bcbda4ece87空差异，完整实际日志已读；run46590243492/job142446029421，[回执](notes/2026-12-01-actions-rule-pull-receipt-0624.md)。13039 blobs/110241471B/无超限MD；距前次35分26秒。下一次真实pull≤07:25:01（计划07:05）。
 
@@ -15,6 +15,8 @@
 ## 当前原门
 
 ### O1/O4：原共同根的指定整格测试
+
+[R1698](results/R1698-original-ray-wedge-local-conductor-and-two-equianharmonic-Hurwitz-coordinates.md)在原固定权四晶体型中逐CEGM轴确定本位导子恰a=(p+1)/3。原p点经严格整Lubin–Tate坐标U^(p²−1)=p，先取整范数再取log，固定五平滑的全局单位线精确为G_s·ε₁t+6G_d·ε₀t^(a−1)，G_s=[z^(3p−5)]℘为单位，G_d=[z^(p²−3p)]℘保零支。非OK格的商判别式恒等由完整正弦积直接证明，未误用理想范数。原指定两行的负值为(u_d−6G_d u_s/G_s)/(u◦_d−6G_d u◦_s/G_s)，分母单位；仍须证实际加权分子非零，不能用导子或浅系数单位代替。
 
 [R1699](results/R1699-original-integral-odd-short-window-and-whole-CM-Artin-row.md)从同一半平移b↔s得到正/负奇多项式tV+Vrev、V+tVrev；t+1在q₆阶3且首单位，用整复合逆和二项式平移在模p²完整恢复两分子，仅需奇槽≤9m+4、9m−4。转置得到完整CM核的真实整ρ，不减companion或逐项/p；原总向量L_y=K(x₊J_CM L◦+x₋Σρ_NL_N)−p(x₊G★₊+x₋G★₋)L◦在共同根属pAλ，/p坐标恰负原两行，与R1692同一向量。其本位全局单位商非零仍待；浅支与两导零保留。
 
@@ -42,4 +44,4 @@ R1671三整Tate塔、h1/h2、Sha可除部分、R1669/70辅助支撑及共同κ�
 
 O0–O6全OPEN。四固定CM域不代全部无CM E/Q；R1594/1600密度零和o(√T)不代有限。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，pins沿open/归档/outcome，不重跑扩扫。O2/O3全部Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093及h3/h4量词保留。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不套非整EDS；旧JKP/Zhang立方CM排支已撤，Selmer/Sha/类群下界不自成矛盾。
 
-root每条结论独审单推，非快进立即并最新父头/规则再推成功。R1680重复旧R1420/R1625撤出；R1692–97/99各已审推。1698原本位两坐标已审待推，1700原六阶cover及固定域检验、1701固定七分Kummer与精确局部配对、1702有界r/p的同扭四维类已冻结并交审。继续指定CM核本位向量非零及两真实类后的全局矛盾，不以可恢复、导子或维数下界收尾。下次真实pull≤07:25:01（计划07:05）；原生恢复核763a73cf与stash，环境中断续纸推/API。
+root每条结论独审单推，非快进立即并最新父头/规则再推成功。R1680重复旧R1420/R1625撤出；R1692–97/99各已审推。1698原本位两坐标已全审，1700原六阶cover及固定域检验、1701固定七分Kummer与精确局部配对、1702有界r/p的同扭四维类已冻结并交审。继续指定CM核本位向量非零及两真实类后的全局矛盾，不以可恢复、导子或维数下界收尾。下次真实pull≤07:25:01（计划07:05）；原生恢复核763a73cf与stash，环境中断续纸推/API。
