@@ -259,3 +259,14 @@ finite_angle_ultra独立全文核e2c97四件与原sample/EdgeData/MarkedField/re
 原H97证明3b8f724根已全文核、三核b288f5/f6d66f3/62cb0f3由terminal_bvp_cont全文独审，包含混合m3/m13源、原实际m13 normalization、八次完整能量与双腿同clock、真实H95恢复历史行/全XYZ接口；不再重复已核源。最终六件012eb4只新增cfgfa51ae4/WFe71a5b7，根全文核source/original/donor三官档及SHA/分列exclusive：新actual15518940523真[6,8,10,8]1978048584171，原15508651380真[6,6]817954852940，donor15482456797/613678669210。
 
 一个新科学run分别接四真实场，不从原父重启；留所有旧伙伴/原样两谱/全始D、两O3与各已有首像证。工作三网/双腿loads与held位置独立读，归档新完整q/mixed/pure/原g和新费用。small first variation仅给新方向，不隐去s²、有限曲率和整像义务。
+
+
+## 2026-12-01 — H98真9/5共同幅剪切与13中心线/全XYZ
+
+<!-- reviewed-publication-key: r935-physical-shear-step-cells-with-thirteen-centerline-and-full-cartesian-controls -->
+
+terminal_bvp_cont已全文核H98原四核及祖State/target接口、cfg/WF：2ab8e73的全ambient剪切，abc038e的真实两腿端label，原dbd86的13中心线/全XYZ导及a1549e5实际执行。最后84b871相对3ca37d7唯一差异dbd86→86bce8：归一ball=(2τ|projection|−length²)/scale的导补−ball*dscale/scale，length²大于floor时dscale=2d·δd，floor支取其常数侧。根逐字比只这三行且其余六blob不动；无需重复老审。
+
+论文f3c421新增最后一节，根全文核实际四次positive cutoff给C³，所有二jet控制导取同Hess/third；rational stereographic两切和方向严格正交，浮评价/端interval同公式，不能近正交冒diffeo。13原centerline+全XYZ解冻，底体一变8/6多项式即重建；ambient单独不可解除坏父自交。初端真的改变即重取整D再叠shear，不能承袭原初D；保首像支t²及原load-linear不动。
+
+cfg38a242/WFd781640根全文核三真实档15512869924/15505469314/15501995012、三SHA/各新旧费、真实parents1/4。三网和所有旧label/load/四signed partners全保，一完整有限candidate回读才接受。sharednode新事实另记：原actualjob142415035432 05:29:46.8632863Z的R938_KEYFRAME_GRAM_INTERVALS显示edge17结束和edge18起点同.9574756833395314，因此该旧峰确为node18、共享slot36，两邻17/18均已纳活动；只是只读原证，不新增科学计算。
