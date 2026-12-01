@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T08:53:42.868665+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b88b5a3091a8513b2ebd227b05dcdcfbbad51aa6；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T09:13:31.073282+00:00在已恢复本地执行端的partial shallow sparse clone真实git pull --rebase至13623fea2c93bfd2d6181f02066e9e125915bfda；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；至少每小时真pull、每次立即核规则并只读差异，NFF立即rebase重推。root环境已恢复，磁盘中断后保全临时检出继续；科学仍只在公共Actions运行，未满足全标准继续。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -80,7 +80,7 @@ root于2026-12-01T08:53:42.868665+00:00在公共Actions临时partial sparse clon
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 5de4d5cf4ebaa0eea2ef2799e60c287a68962133
 
-- **R1255/Run161。** 真四阶world-germ证明及三完整科学件在位；十独立行政件159023B发布，三独立S/A/O、全原父/六member/真实producer绑定。264列/23496系数、40/160/640位、32256全盒×98方向原预算不减；159尚无F3，161仍INACTIVE。两相嵌入条件、全reach/宏幅/floor仍未付，见[完整执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
+- **R1255/Run161。** 真四阶world-germ及三科学件在位；十行政件158927B，已修正确原request路径（无certificate），科学字节/预算不改。三独立S/A/O、全原父/六member/真producer绑定；264列/23496系数、40/160/640位、32256全盒×98方向不减。159尚无F3，161仍INACTIVE；见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)及[实际修复](notes/2026-12-01-local-execution-recovery-and-run161-request-path.md)。
 
 - **根15完整旧报告退件。** 194实际普通CLI已退Run125/132/135十终态报告，完整recipe+实际receipt后净325877B（仍扣导航），此前退件不重计。全部完整源参/原结论/独立输入/历史恢复保留，详[责任](notes/2026-12-01-run135-completed-reproducible-output-retirement.md)。
 

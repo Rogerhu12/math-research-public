@@ -54,7 +54,7 @@
       "sha256": "288a6815160b5d820c1c7b95c8c13b2adff3fe952a586f8d0e900d21c93e020a"
     },
     {
-      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json",
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json",
       "bytes": 5647,
       "git_blob": "264800ce0f27c3639a5c1feaa913d8ba18588f2a",
       "sha256": "1dca432295b06a0b854f3a71e0182c7d27350376ddd8a0cc803beae3515a7f6c"
@@ -124,7 +124,7 @@
   ],
   "original_parameters": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
   "original_solver": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
-  "science_request": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json",
+  "science_request": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json",
   "science_executable": "topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py",
   "complete_original_budget": {
     "expected_stage": "F3",

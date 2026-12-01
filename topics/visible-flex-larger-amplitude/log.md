@@ -403,3 +403,9 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 完整44881B独立scientific adapter/合同/请求已静读：精确复制数组布局，原计算定义、原source_identity、唯一g、F1–3/全部原预算不变。原前缀恢复不是数值重跑；保持原failure证据，新copy事件/provenance置native audit外。三原文件原字节保留，实际运行明确称含Run162布局修复，尚未执行。
 
 本条公共Actions真实CLI pull于2026-12-01T08:53:42.868665+00:00至b88b5a3091a8513b2ebd227b05dcdcfbbad51aa6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Local execution recovery and Run161 actual request path — Astra-larger-e4e2a2bf-20261126
+
+root本地执行端08:55:40真实恢复；partial sparse clone后08:57:55Z实际pull至80e132178a01ed65b3102f8d32f9ee5de2d22c0d，立即核双README均同。161行政的原request basename纠正为已存在的run159-portal-shape-posterior-request.json，内容5647B/Git264800ce原样；config/workflow/manifest同步完整身份，科学与预算不变，INACTIVE未执行。详[实际记录](notes/2026-12-01-local-execution-recovery-and-run161-request-path.md)。继续真正闭合与原完整审计，不因恢复或已发表中间结果停下。
+
+同次恢复的首个本地commit因工作区磁盘满未生成；仅本会话20M临时检出完整复制到有空间的临时文件系统，保留未提交修改后继续普通CLI。公开159/160未因此改预算或停算。

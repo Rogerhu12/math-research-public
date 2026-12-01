@@ -91,7 +91,7 @@
             "sparse-checkout-cone-mode": false,
             "ref": "${{ inputs.source_commit }}",
             "path": "scientific",
-            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py\n/topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate.md\n/topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json\n/topics/visible-flex-larger-amplitude/results/R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md"
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py\n/topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate.md\n/topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json\n/topics/visible-flex-larger-amplitude/results/R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md"
           }
         },
         {
@@ -140,7 +140,7 @@
           "env": {
             "PYTHON_SETUP": "${{ steps.python.outcome }}"
           },
-          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_executor.py --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json --setup-conclusion \"$PYTHON_SETUP\""
+          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_executor.py --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json --setup-conclusion \"$PYTHON_SETUP\""
         },
         {
           "name": "Preserve all original and partial attempt bytes after actual quiescence",
@@ -149,7 +149,7 @@
           "timeout-minutes": 20,
           "working-directory": "scientific",
           "shell": "bash",
-          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py prepare-upload --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
+          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py prepare-upload --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
         },
         {
           "name": "Upload the whole original state and every attempt before any retry",
@@ -176,7 +176,7 @@
             "RUN161_ARTIFACT_DIGEST": "${{ steps.raw.outputs.artifact-digest }}",
             "RUN161_ARTIFACT_URL": "${{ steps.raw.outputs.artifact-url }}"
           },
-          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py record-upload --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
+          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py record-upload --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
         },
         {
           "name": "Upload complete real upload and ordinary-git receipts",
@@ -202,7 +202,7 @@
             "RUN161_RECEIPT_ARTIFACT_ID": "${{ steps.receipt.outputs.artifact-id }}",
             "RUN161_RECEIPT_ARTIFACT_DIGEST": "${{ steps.receipt.outputs.artifact-digest }}"
           },
-          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py dispatch --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
+          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py dispatch --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
         },
         {
           "name": "Preserve the actual retry acknowledgement or administrative failure",
