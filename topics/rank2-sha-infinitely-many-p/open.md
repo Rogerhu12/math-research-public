@@ -143,3 +143,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：固定685四次Katz边界K0≠0：一般weight2 BCST/BDP函数的非零椭圆log边界与KHT在raw CM周期比较，A⊗OF至OH的2/7次isogeny及同一代数微分给逐权p单位比，连续性保非零。c_p=vK0−vB0有限；中心二矩Lm精确杀范数且(B0/K0)Lm(Kq)≡Uq(1)M1(Aq)² mod pa，无q−1或m除法。实际Lm估值<a+c_p即可排usual bad，所需q仍待。 [完整证明](results/R1082-a-nonzero-quartic-katz-boundary-value-and-the-centered-moment-of-the-original-split-ray.md)。
 
 已证明：原split固定层Gq在真有理Gaussian轴J=(3i+j)/4有全部邻点恒等式，两个新轴权±d(7)及旧极点均保。四次Hall×p角系数精确为−(Z^(−2d7)−1)(Jχ(Z)+6d2−d7)，Jχ(1)=−6d2，故首阶−2d7²；原Kummer/二进条件可同时令d7单位，每primitive p^h值估1/φ(p^h)。exact-q四次角色来自I(⁴√−q)，但原完整全角收缩与CM投影非零未证。 [完整证明](results/R1082-a-rationally-conjugate-gaussian-torus-and-the-square-of-the-discrete-logarithm-of-seven-in-the-split-angular-shell.md)。
+
+已证明：实际Π_q=Ind(1,1)球邻居等于q⁻¹1+(q²−1)q⁻¹δ_z，故完整torus Fourier的q²−1分母精确抵消；开轨道向量完整split Mellin值1，每primitive p^j仍估e/φ(p^j)。真实7球、137双ram测试、两∞权1的binomial²与Γ比已付单位；固定原2向量至少一有限unit型全Mellin非零，真全域角色及joint K′dyadic Kummer可避其有限根。仍需octic中心值与原有号全角收缩非零。 [完整证明](results/R1082-full-local-toric-tests-for-a-primitive-quartic-component-of-the-inert-hilbert-neighbor-vector.md)。
