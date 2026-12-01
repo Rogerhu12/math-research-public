@@ -578,3 +578,5 @@
 - [Genuine low physical read of both free waves after the actual density and mean rank](results/R334-genuine-low-observation-of-both-free-physical-waves.md)：两真自由波端点低1:96原全高<.142213850，保首6轴<.031217202，真实P0秩/两反射和自然无限尾齐。R330同96头消元后真坐标+free原全距恒等<.659852990，6/7轴补<.396644579。
 
 - [Complete physical low-head inverse and recalibrated high and mean rows](results/R338-complete-physical-head-inverse-and-recalibrated-high-and-mean-rows.md)：同一141格/物理伴随/根与余源全收，R230真实强投影与弱全腰分别给A_L误差<.353855、逆<1.547638、M<.143895，各mean校正<.523466。原坐标+free消低<.504864，6/7轴补<.320156。
+
+- [真双特征Langer折叠的全负段角导和物质导数](results/R332-global-angular-and-material-bounds-for-the-true-two-label-Langer-fold.md)：全3073格含动根的真双label定量：ωφ/ω<.284442，Tφ/T<.189628，ρ/(−T)<.627815；沿同一d流抵消G的一阶1/ρ，完整w0前二角导及一阶物质导数均已收。
