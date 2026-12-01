@@ -165,3 +165,5 @@
 - [R938螺旋：真实148与终端法球接触](notes/2026-12-01-r938-148-helical-keyframe-changes-and-the-terminal-ordered-ball-contact.md)：全物理钟保C²、旧.58整缩条件未过；新的真实局部XYZ两jet直接续。
 
 - [R940C参考文末节：内在全径与材幅充分条件](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：D0<14.2√(1+η)须全初h条件，有限幅另扣双端点位误差。
+
+- [R938：强47完整端位置同时满足两幅阈值](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)：δmat/D≥.3007157675、δE≥.0010358869；共同g及全时reach仍开。
