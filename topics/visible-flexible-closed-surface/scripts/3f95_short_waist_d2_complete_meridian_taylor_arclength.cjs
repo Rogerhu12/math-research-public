@@ -43,14 +43,16 @@ function speed(a,j,x,h,early,n,P){
  }
  return root(E);
 }
-function integratedCoefficients(a,j,left,right,early,P,S,n=4){
+function integratedCoefficients(a,j,left,right,early,P,S,n=4,keep=null){
  const {rational:F,add,sub,mul,div,max,mag,z,one}=a,h=sub(right,left),cell=[left[0],right[1]];
  let at,all;
  if(j===5){
    const J=a.jets(left,h,early,n-1),W=a.jets(cell,h,early,n),B=div(S,J.F[0]);
    const weight=mul(h,[0n,mag(W.A[0])]),cap=div([0n,max(mag(P),mag(B))],sub(one,weight))[1],err=mul(weight,[cap,cap])[1];
    const ph=[P[0]-err,P[1]+err],bh=[a.min(B[0],ph[0]),max(B[1],ph[1])];
-   at=a.derivatives(J,P,S,h,n-1)[0];all=a.derivatives(W,ph,mul(W.F[0],bh),h,n)[0];
+   const low=a.derivatives(J,P,S,h,n-1),whole=a.derivatives(W,ph,mul(W.F[0],bh),h,n);
+   at=low[0];all=whole[0];
+   if(keep)for(let i=0;i<2;i++)keep.push([...low[i],whole[i][n]].map(to112));
  }
  const w=speed(a,j,left,h,early,n-1,at),rem=speed(a,j,cell,h,early,n,all)[n];
  return [...w,rem].map((q,k)=>mul(h,div(q,F(k+1))));
@@ -64,8 +66,8 @@ function integrator(a,advance,transport,order=7){
  const start=mul(end,speed(a,5,[0n,end[1]],z,true,0,[[SCALE-er,SCALE+er]])[0]);
  let sum=start,recent=null,parts=[{left:to112(z),right:to112(end),prefix:to112(z),coeff:[to112(start)]}],stored=[];
  const next=transport(a,(aa,l,r,P,S,early,nn)=>{
-   const coeff=integratedCoefficients(a,5,l,r,early,P,S);
-   parts.push({left:to112(l),right:to112(r),prefix:to112(sum),coeff:coeff.map(to112)});
+   const state=l[0]>=SCALE/1024n?[]:null,coeff=integratedCoefficients(a,5,l,r,early,P,S,4,state);
+   parts.push({left:to112(l),right:to112(r),prefix:to112(sum),coeff:coeff.map(to112),state});
    sum=add(sum,coeff.reduce(add,z));return advance(aa,l,r,P,S,early,nn);
  },order);
  function endpoint(...args){const s=next(...args);recent=to112(sum);stored=parts;parts=[];sum=z;return s;}
@@ -81,13 +83,28 @@ function augmented(base,raw){
  const old=base.augmented(raw);if(old.split(where).length!==2)throw Error('invalid common meridian source');
  const lookup='qr=[low>qr[0]?low:qr[0],high<qr[1]?high:qr[1]];';
  const head='result[j-3].push({x,h,a,q,qn,...m,';
- const evaluate=`function partial(cell,t){
+ const evaluate=`function clippedFraction(p,t){
+   const v=div(sub(t,p.left),sub(p.right,p.left)),clamp=x=>x<0n?0n:x>S?S:x;return [clamp(v[0]),clamp(v[1])];
+ }
+ function tighterState(cell,j,t){
+   const old=[cell.PS,cell.BS];if(j!==5||!cell.arc)return old;
+   let both=null;
+   for(const p of cell.arc){
+     const x=[p.left[0]>t[0]?p.left[0]:t[0],p.right[1]<t[1]?p.right[1]:t[1]];
+     if(x[0]>x[1])continue;if(!p.state)return old;
+     const theta=clippedFraction(p,x),v=p.state.map(c=>c.reduceRight((s,k)=>add(k,mul(theta,s)),zero));
+     const f=parts(x,cell.first).F;if(f[0]<=0n)return old;v[1]=div(v[1],f);
+     both=both?both.map((z,i)=>trim(z,v[i])):v;
+   }
+   if(!both)return old;
+   return both.map((z,i)=>{const lo=z[0]>old[i][0]?z[0]:old[i][0],hi=z[1]<old[i][1]?z[1]:old[i][1];
+     if(lo>hi)throw Error('disjoint Volterra state polynomials');return [lo,hi];});
+ }
+ function partial(cell,t){
    let result=null;
    for(const p of cell.arc){
      if(p.right[1]<t[0]||p.left[0]>t[1])continue;
-     const v=div(sub(t,p.left),sub(p.right,p.left));
-     const clamp=x=>x<0n?0n:x>S?S:x;
-     const theta=[clamp(v[0]),clamp(v[1])];
+     const theta=clippedFraction(p,t);
      const distance=add(p.prefix,mul(theta,p.coeff.reduceRight((n,k)=>add(k,mul(theta,n)),zero)));
      result=result?trim(result,distance):distance;
    }
@@ -96,6 +113,9 @@ function augmented(base,raw){
  if(old.split(head).length!==2||old.split(lookup).length!==2)throw Error('different reference lookup layout');
  return old.replace(head,'result[j-3].push({x,h,a,q,qn,arc:endpoint?.parts?.(),...m,')
  .replace('function lookup(tab,j,t0,t1)',evaluate+'\nfunction lookup(tab,j,t0,t1)')
+ .replace("if(tab.pointwise==='whole-cell'){","if(tab.pointwise==='whole-cell'||(tab.pointwise&&leftHasArc())){")
+ .replace("const a=edge(l);let f=cells[a];","const a=edge(l);const leftHasArc=()=>!!cells[a].arc;let f=cells[a];")
+ .replace("const z=metric(j,piece,cell.first,cell.PS,cell.BS);","const z=metric(j,piece,cell.first,...tighterState(cell,j,piece));")
  .replace(lookup,lookup+`if(left.arc && right.arc){
     const vl=partial(left,l),vr=partial(right,r);
     if(vl&&vl[0]>qr[0])qr[0]=vl[0];if(vr&&vr[1]<qr[1])qr[1]=vr[1];
