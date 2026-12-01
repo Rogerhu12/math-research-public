@@ -540,3 +540,5 @@
 - [Receive the four signed natural rows on the original ordinary space](results/R310-four-signed-natural-rows-and-the-positive-graph-off-the-original-99th-axis.md)：原Ḡ/T1024及两sign的四条真实自然根行，在整个原ordinary去99上H^{-4/3}<.004845411。原32正图joint<.473942、每mean<.242808，原≥106的joint<.040240。
 
 - [Seventy-six original grid jobs on the same physical low waist](results/R311-seventy-six-original-grid-jobs-on-the-same-physical-low-waist.md)：原76全同321改格，244736负/184061正列格，完整raw<.715428380、各mean<.558057139；并此前root/terminal/pilot后头偏差<.831834、逆<5.947。
+
+- [Nine natural labels on the changed physical root input](results/R317-nine-natural-root-labels-on-the-complete-changed-high-input.md)：新GΓ/T97的97:105同一IY九维预算：四真全负列并五原odd+原完整γ短even，106∞奇/偶<9.536e−8/9.176e−9。完整高<.014954920、raw<.050021076、各mean<.004711412。
