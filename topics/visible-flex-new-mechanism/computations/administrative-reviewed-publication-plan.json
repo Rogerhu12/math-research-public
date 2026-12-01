@@ -1,0 +1,54 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-afternoon.md",
+  "conclusions": [
+    {
+      "key": "r935-two-transverse-material-clock-seed-with-a-true-unlabelled-volume-moment",
+      "message": "R935: move the whole closed image with two transverse clocks and use the complete Gram polynomial for shape updates",
+      "map": {
+        "results/R935-two-transverse-material-clocks-and-a-genuine-volume-moment-of-a-closed-elliptical-shell.md": "0b8118e3c247648789ab25a4ed4fefbfcabee394"
+      },
+      "title": "两横截材钟的真闭嵌入整像种与全部时间Gram改形方程",
+      "open": "- [R935两横截材钟](results/R935-two-transverse-material-clocks-and-a-genuine-volume-moment-of-a-closed-elliptical-shell.md)：h1=1−3Ht(1−t)、h2=1+K²t²ᵐ两正真分母，H高度/K横坐标；固定非圆闭纬seed全段嵌入，真三阶体矩J′≠0排全O3整像轨道。五组独立1…9 XYZ分子及原首速保支同求，Gram完整时间多项式进入GN/有限四次步；全材g、reach、.3D仍待。",
+      "log": "根全读最终0b8118正文及其六科学核（b5c9/157e/f744/075d/39bf/cce147），最新正文相对891844仅将Gauss积分区间改为每条native leg的load[0,1/2]和[1/2,1]，避免将t的多项式误叫S5后的物理u。种H∈[1/2,1]、K∈(0,2)给分母严格正，两pole集合不碰且在n_y≠0横截；全闭纬bearing导≥min(a/b,b/a)−2c>0、Z′>0与两极真导给种自身全段嵌入。\n\n根独立验J′(0)=iπc(a²−b²)/2 ∫Z′ρ⁵√(1−z²)dz非零；居中第三体积张量的O3紧轨道为嵌入子流形，J灭其全部刚体切向而该真首速不灭，故near-middle整像不全同构，不能把微小配准数当整像证。修正保首速只保局部像见证，整段reach/嵌入仍须另付。\n\nN=dY、T=dN_i−Nd_i、U完整商二阶、W两切向叉积给同一真实位置；v·W>0和两PSD曲率/两号两序ball的Bernstein充分多项式均正确。固定钟的Gram余R随XYZ为二次，时间平方度≤4(n+m_d)，2(n+m_d)+1 Gauss点仅在理想精确算术积分每load胞；浮六迹权D(t)^4/D(mid)^4正好还原该多项式，全部四次步由同一列读。有限材行/非有向算术不能授连续阈值。科学源码留待H89/H91真实官方全态再绑定入口，不伪造父归档。"
+    },
+    {
+      "key": "r935-a-true-octic-primary-crossing-and-full-face-conditions-for-fifth-work",
+      "message": "R935: prove primary-root uniqueness on an octic parameter domain and state full-face compatibility conditions",
+      "map": {
+        "results/R935-a-regular-secondary-meridian-inverse-for-the-fifth-work-and-the-physical-endpoint-fields.md": "fe90170ab98ffded9c82eba931ef841c3d6846e4"
+      },
+      "title": "新octic参数域的主根唯一与联合第五的整面条件",
+      "open": "- [R935 octic主根/整面](results/R935-a-regular-secondary-meridian-inverse-for-the-fifth-work-and-the-physical-endpoint-fields.md)末节：1−b>3|a|+7|d|、1−2b+a−d>0和正U给ρ″唯一次+→−；在每真λ3零点λ3,b>0，故每d主根至多一而不宣全区间导正。要存在/连续b(d)仍需真b双面符号；2D/3D第五Miranda须全脸及共同规约/二级隙，当前盒未证。",
+      "log": "根从原octic展开独立推P'''和R'=2PP'''后与代理交叉核：P三次导余式a乘−2+5x、d乘4−25x+28x²全区间绝对上3/7；R0=4b(1−2b+a−d)>0，R1=−4。新含d参数域非重复旧quartic/H78 d=0条件。u为真正则even ground、λ3=0时v=u/ρ满足(ρ²v′)'=−9ρρ″v，头尾0而一负一正迫v′<0；w_b′<0、HF分部得λ3,b=16∫uρv′w_b′>0，极点正则边界项消。\n\n最终fe90170全部011a0ac11f2c3185279a659d5ec89907c19ecf44旧正文逐字prefix保留。每根向上穿越给固定d至多一，只有完整b脸异号才授存在/连续分支；不上升推成全b区间单调。共同简单主模投影规约和全部必要有界逆使work延拓连续，二/三维Poincare–Miranda全脸异号才给同零；采样符号或跨secondary pole均不满足。此仍不授实际路径/全g/厚/两幅完成。"
+    },
+    {
+      "key": "r938-finite-mark-fixing-angular-area-flattening-by-spherical-harmonic-degrees",
+      "message": "R938: flatten positive polynomial area densities with finitely many whole-sphere angular maps fixing every mark",
+      "map": {
+        "results/R938-finite-positive-angular-changes-for-a-marked-spherical-polynomial-area-density.md": "d0d49eabc81cf51a2fd4480d18731d91ddaa38d0"
+      },
+      "title": "锁全体材料标的有限正角图逐次数消整球面积密度",
+      "open": "- [R938有限锁标正角图](results/R938-finite-positive-angular-changes-for-a-marked-spherical-polynomial-area-density.md)：每图把ρ真推为轴平均Πaρ且Hermite一维c锁任有限标；相邻轴取Pℓ根，度d正多项式至多d+1图全域变常。泛型避等高/平行退化，三generic轴再给所有标独立SL2框架；实际float轴/根/密度残余和原h0/g因子全保。",
+      "log": "根独立核图角u=L_a^-1(ρ/Πaρ−1)、正Jac和推前密度恒等；通过固定一维c的标高插值锁所有标。旋转平均在每ℓ为zonal一维投影，Πb Pℓ(a·p)=Pℓ(a·b)Pℓ(b·p)，根实读NIST DLMF14.30.E9加法定理及18.2(vi)763行所有正交多项式实内根，引用经典谱事实而非冒新定理。\n\n根指出相邻轴dot0时若旧轴平行标差可能整个选择圆落等高面；正文加入每步同时避有限平行方向/标高等同/极点，保证归纳可选。先平均再按ℓ=1…d杀各degree，旧已杀degree不会重生；任有限标不改实际image，三generic轴各Hermite导数独立，三rank1对称矩的Vandermonde给全部标的SL2局部IFT。正交双轴仅给所述有限密度H^s余量，不宣图导的无限收敛。真实h0≠targetg时area原因子dAh0/dAg不删，正多项式拟合/浮轴要实际残差。"
+    },
+    {
+      "key": "r938-both-principal-stretches-and-the-true-normal-after-the-fifteen-map-return",
+      "message": "R938: continue the real fifteen-map sphere with simultaneous tangent and normal spatial changes",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_three_true_principal_directions_for_the_returned_translating_sphere.py": "ac746b235cbab36d4ef7ccc6d881745d5672ba43",
+        "topics/visible-flex-new-mechanism/scripts/r938_repair_both_stretches_and_normal_curvature_after_fifteen_physical_rolling_maps.py": "3646f58da6fa397e429b4ff5dfec8d8c0fd301ba",
+        "topics/visible-flex-new-mechanism/computations/request-r938-simultaneous-principal-stretches-and-normal-curvature-after-fifteen-rolling-changes-20261201.json": "8e197603a3077cd98d1d7510672f490967c6d6bb",
+        ".github/workflows/visible-r938-two-tangent-stretches-and-normal-curvature-after-fifteen-rolling-changes.yml": "9f73dee3707299fa2751f3120e00eb68be16e06a"
+      },
+      "title": "真15后同时改两主切和法向，完整双网及短弦逐图推",
+      "open": "- R938 [真15后的三方向空间步](scripts/r938_repair_both_stretches_and_normal_curvature_after_fifteen_physical_rolling_maps.py)：四源4fca绑定15503327149全部15有序map/原独占费，真两主方向+法向生成正空间复合，同一全六迹及两短弦矩逐图传；两全网与.744/.81新时点全峰判，包bundle数与map数分记，严格两幅每候选重扣。",
+      "log": "根读ac746共dyadic四元数帧、3646全部恢复/真实循环、cfg8e197科学参数与72源码pin及WF9f73。全部15实际maps原JSON摘要dfea9fbd…和官档81303B/bd5d7…、2051585148398ns被完整恢复一次；旧20/14/24/45各q/费和原whole端支撑保持独立原账。新增.744/.81附近时点和两完整网的所有旧峰、两序短材弦都进入新场。\n\n整数四元数给正交且共同dyadic长度的3行，幅按实length²取使核心两伸与法向比例为设计值；全域正单方向图按真实位置依次复合，曲率缩率只作候选，全部实际six和短弦矩同源。每候选严格端位移sup扣额先保真材/像，再读两全网三个峰及全部旧伙伴；可同时作用不同最坏源点，计bundle与map分别保存。公开真实求形最多42访/2100秒，下载503有限退避，不重算旧159trial做新成绩，不授连续全族。"
+    }
+  ]
+}
