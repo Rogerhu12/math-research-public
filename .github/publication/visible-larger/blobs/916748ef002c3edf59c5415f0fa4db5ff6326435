@@ -1,0 +1,31 @@
+{
+  "schema": "run158-reviewed-administration-v1",
+  "session_name": "Astra-larger-Run158-20261201",
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "publication_interval_seconds": 3000,
+  "publication_retry_seconds": 60,
+  "max_rule_pull_age_seconds": 3600,
+  "worker_soft_seconds": 17400,
+  "dependencies": [
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+    "torch==2.5.1+cpu",
+    "matplotlib==3.9.2",
+    "--extra-index-url",
+    "https://download.pytorch.org/whl/cpu"
+  ],
+  "rule_changes": "Store only actual README differences; retain every original checkpoint; root must read the actual differences and explicitly update the administrative binding before further execution.",
+  "source_separation": "All scientific sources and original parameters stay in the immutable topic checkout. This administrative checkout and its actual workflow SHA must equal the independently declared immutable administrative commit.",
+  "completion_scope": "A time limit only hands the unchanged remaining budget to an actual artifact-backed continuation. This administration cannot claim topic completion.",
+  "publication_scope": "Full actual pull histories, worker histories, raw scientific arrays and entire original parent files remain in complete public artifacts. The topic note keeps current task identities and immutable actual parent pointers.",
+  "actual_reviewed_rule17": {
+    "author_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "previous": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "current": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "scope": "Only new rule17: environmental interruptions require backoff/retry and concurrent continued research; preserve full inputs and record interruptions/recovery in HANDOFF. Scientific source and budget remain unchanged.",
+    "difference_read_before_utc": "2026-12-01 04:58:44 UTC"
+  }
+}
