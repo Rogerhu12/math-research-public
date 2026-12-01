@@ -70,3 +70,5 @@ jobs:
           inventory = {"kind": "serre_topic_text_inventory", "head": head, "tree": topic_sha, "blob_count": len(entries), "total_bytes": sum(item["size"] for item in entries), "limit_bytes": 200000000, "oversized_markdown": oversized_md}
           print("SERRE_TOPIC_INVENTORY " + json.dumps(inventory, ensure_ascii=False))
           PY
+
+# Current read-only request: Astra-serre-24b8836b-20261126-202612011550
