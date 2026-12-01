@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-robert-divisor-simultaneous-arithmetic-survival-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-inert-pencil-distinct-second-readings-norm-fields-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原Robert除子的有限算术专化](results/R1082-the-full-marked-robert-divisor-survives-simultaneous-arithmetic-specialization-under-every-prime-to-conductor-gaussian-pullback.md)：显式L对全部Gaussian拉回eigenα而在原完整div g非零，排除有限(Sα−α)分解；p塔估价1−j使其不提供completed C₂非零。原二阶无穷p仍待。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[新惯性pencil的真实范数域](results/R1082-distinct-second-finite-readings-separate-the-actual-norm-fields-in-an-inert-pencil.md)：不同rho_i=Z(t_i)/U₁(t_i)使δ_JZ恰在pure C_i cap、mixed D存活；同一旧OT_J格首位给矛盾。两个真源之差在mixed D另给z^(e−2)T_J真point norm；主门未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
