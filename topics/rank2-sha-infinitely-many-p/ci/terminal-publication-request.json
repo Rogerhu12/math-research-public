@@ -1,69 +1,76 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "prepared_utc": "2026-12-01 04:58:20 UTC",
-  "capacity": {
-    "checked_utc": "2026-12-01 04:58:20 UTC",
-    "unfinished_jobs": 5,
-    "new_jobs": 1,
-    "checked_all_15_repositories": true,
-    "errors": [],
-    "details": [
-      {
-        "run": 46579463065,
-        "unfinished": 1
-      },
-      {
-        "run": 46578465338,
-        "unfinished": 1
-      },
-      {
-        "run": 46575635667,
-        "unfinished": 1
-      },
-      {
-        "run": 46567697350,
-        "unfinished": 1
-      },
-      {
-        "run": 46560405952,
-        "unfinished": 1
-      }
-    ]
-  },
+  "purpose": "Five individually reviewed conclusions; each requires its own actual two-repository pull, commit, and successful push.",
   "conclusions": [
     {
-      "id": "regular-ring-one-mixed-linear-moment",
-      "path": "results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md",
-      "blob": "7ee5a04e5c17f54bdadf7eb82f1ac96741ba41a7",
-      "message": "Recover the complete first ring-class moment linearly from a single normalized mixed Shimizu period",
-      "summary": "逐CM标签Coleman给完整群环一阶(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p；reference可改Z^h。实际quarticν将两属乘积作同π的CFJ未平方mixed period，保两torus质量/dual相位/YZZ全域尺度；原unit-det Schwartz非整shell首权恰d(A/Ā)，不宣全局非零。",
-      "log": "根亲读CFJ Th3.2及YZZ §2.1，核ν²=γ的类群论与norm252关系、全群环coefficientwise Coleman而非残余Fourier注入。显式补YZZ ζ(2)/(2LAd)全域normalization成本；校准CFJ真preimage，不以任意JL生成元给p估价。审唯一nonintegral rank-one shell输入kernel/outputimage、全双torus质量。",
+      "id": "maximal-order-companion-original-first-ring-moment",
+      "path": "results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md",
+      "blob": "bf04177c8d68afa083d5cd5cd908d319dd2e35c6",
+      "message": "Pair the complete original ring derivative with a fixed maximal-order companion and compute its one-step local cost",
+      "summary": "原目标全环类与最大阶完整参考给(AℓAmax)'=unit·ℒ(Y′0)Wγ，只损固定s_p。CFJ真单侧Hom(O,Λ)与u∈ℓ⁻¹O×同时移动；rank1首权d(A/B̄)。同两depth-zero类型的Ichinoβ=1/ℓ，恢复唯一裸圈后paired比ℓ²；不省全域Shimizu/Petersson/CM尺度，不宣原矩非零。",
+      "log": "根逐核coefficientwise Coleman、两物理Hodge frames、最大阶两旗完整reference。亲读CFJ Lem2.1–2.3/Prop2.7/Th3.2的similitude与|u|²测度，改正原引用位置；核三L因子、CST Prop2.1的Whittaker配对并明确全域ζ(2)/(2LAd)仍计入。H全文先逐字归档，再将旧档链折入此新档，保全部旧读点与结论。",
       "handoff_replace": [
         {
-          "old": "公开终端run46577069399已逐推102–104，最后41fd85111e8dfc5e62049fe45be2fae8edc549c4（04:38:26）；至101的真实逐推回执均在旧档。",
-          "new": "公开终端run46578293474已逐推105，最后78b3a15d51345e6bfe041b8fedab99a4a562ebce（04:48:43）；至104的真实逐推回执均在旧档。"
+          "old": "公开终端run46578293474已逐推105，最后78b3a15d51345e6bfe041b8fedab99a4a562ebce（04:48:43）；至104的真实逐推回执均在旧档。",
+          "new": "公开终端run46580713535已逐推106–108，最后e4b6cc4f9188413efaa5d7c3e1eab3fb11fd2cdc（05:08:55）；至105的真实逐推回执均在旧档。"
         },
         {
-          "old": "每次仅预定有限a；原7读数与这些随ℓ类的实际非零仍欠。",
-          "new": "每次仅预定有限a。新[完整线性mixed周期](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)给(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p，reference可改Z^h；CFJ原preimage/全torus质量均保。原全局读数非零仍欠。"
+          "old": "原全局读数非零仍欠。",
+          "new": "新[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)去掉reference随ℓ移动：首矩只损s_p，原CFJ一端Hom(O,Λ)保完整N圈，同两个depth-zero类型给paired局部比ℓ²单位。真指定global投影/首矩非零仍欠。"
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-full-bounded-hall-trivial-stabilizer-height-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-regular-ring-full-primitive-fourier-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-regular-prescribed-cubic-integral-difference-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-regular-ring-primitive-endpoint-whole-usual-same-prime-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-original-cm-triple-spherical-arrows-exact-local-cost-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n\n",
+          "new": ""
         }
       ]
     },
     {
-      "id": "regular-ring-primitive-endpoint-whole-usual-same-prime",
-      "path": "results/R1082-the-primitive-horizontal-endpoint-and-the-full-usual-selmer-prescription-at-one-regular-prime.md",
-      "blob": "8e23308dcdebfaa5bb5e610682aae4272a08a916",
-      "message": "Prescribe a primitive horizontal endpoint together with all positive usual Selmer lifts at one actual regular prime",
-      "summary": "ρ在同K之5素的两I分支赋值±1，区别任意K-radicands，故同ℓ可保研究p生成、指定endpoint primitive及整个正usual一阶lift。MS真commutators固定所有F上abelian radicals，bad下完整原点X³根与该角unit同ℓ；尚欠全局输入比较。",
-      "log": "根核F=K(E[p^a])真含I/µd，good5使F0全未分歧，估值差迫2n≡0不需旧radicands避5。原rational Fr反ρ反µ故平移作用正、平方2可调；联合Heisenberg commutators保持整个新增abelian域，并补p∤hK及前局部circle链接。"
+      "id": "two-depth-zero-types-and-single-moving-local-cost",
+      "path": "results/R1082-two-depth-zero-theta-factors-and-the-single-moving-torus-normalization.md",
+      "blob": "2bb39343e2f3169bd3a364a124cca8bc3bde6e19",
+      "message": "Compute the full midpoint tensor for two moving theta types and isolate the exact finite resonance obstruction",
+      "summary": "不同深零角的真Borel intertwiner给全q+1方向：两I水平值1、余值−2/(q−1)，full torus保N/(q−1)。h2的paired费用仍q²N²；finite Hom维1−r/2使(3/2,−1/2)无τ1或τ2商，不能拼接单型三阶坐标。h0同型Schur费精确q²单位。",
+      "log": "根核Borel Whittaker整数帧、唯一全H映射与概率格Hilbert–Schmidt N²(q−1)，非水平项未删。以完整PGL2类和核resonance维数及所有Euler因子；h0复核Schur1/(q−1)与Ltriple=q/|Δ|²。"
     },
     {
-      "id": "original-cm-triple-spherical-arrows-exact-local-cost",
-      "path": "results/R1082-both-spherical-arrows-and-the-exact-local-period-factors-for-the-original-cm-triple.md",
-      "blob": "ef4b4ba941dd02e1fde5e5ea07729e1f9739ebbb",
-      "message": "Compute both original spherical arrows and all local mass and Euler factors of their CM triple",
-      "summary": "原双球在真实格中的幅为ΔfΔg，Δf单位、Δg=±(ℓ+1)/√ℓ；mid Weyl−与中心−给原Wℓ²+。全Hilbert质量后Ichinoβ=(ℓ+1)^−2、各toricβ=ℓ/(ℓ+1)²，raw双trace平方比ℓ²(ℓ+1)²。H⁺在ℓ²+17系数单位，仅判全product，指定CM投影仍待。",
-      "log": "根逐核finite G两orbit Hom与row/col全和零、真实球compact induction格、qN³ Hilbert–Schmidt及三Ad/完整triple L因子。补只用ℓ处给定adelic代表、其余真tame标不动。复核17惰K、Gaussian primary1±4i及高权a17≡2/17；不由首q项替代全globalperiod。"
+      "id": "linear-shimizu-complete-regular-orbit",
+      "path": "results/R1082-linear-shimizu-multiplier-of-the-complete-regular-prime-orbit.md",
+      "blob": "3c52c1a94a5b243272c06c97ccd3cbe931aa4d0f",
+      "message": "Fix the unsquared Shimizu multiplier on every angular branch including the depleted trivial specialization",
+      "summary": "同原CFJ Hom(O,Λ)在双W(d(q⁻¹))的真实orbital值为+q/N；非平凡两新矢compact平均读数1，恢复full裸N后线性+q。平凡角是纯St，双W=(q−1)/q、θ倍数q²/[N(q−1)]；两真实depletion三线(q−1)a_f/q²补N精确回a_f。全局固定处与非零仍待。",
+      "log": "根由CFJ Lem2.3的|a|φ(ax,u/a)核三个支持及norm valuation，完整equal-norm单位概率1/N；核SL2类型自twist、Whittaker全部q−1条线相位及平凡St的q维平均。独立重算两个旧邻和/异邻三线与depletion，未平方求相位，不用绝对值代原值。"
+    },
+    {
+      "id": "full-marked-cubic-in-genuine-cuspidal-type",
+      "path": "results/R1082-a-third-angular-coefficient-in-the-full-marked-cm-divisor-with-both-slots-in-the-genuine-cuspidal-type.md",
+      "blob": "7e8180311ce5e756f7e7b6e28688177805b0b0f8",
+      "message": "Detect a primitive cubic coordinate of the complete flagged CM divisor inside the genuine depth-zero type",
+      "summary": "137 nilpotent线与完整两32旗在满proper包中选±A0，属值相同；真实Whittaker插值无一次项，missing η±迫S_h=−(h²−1)k²X²。类型内部(M(u0)−1)输入和所有真Artin偏移给全signed三次2γh(h²−1)k³，h2单位。仍是marked divisor坐标，非指定JL eigenperiod。",
+      "log": "根核max-order所有嵌入的137小minor界、central stabilizer、ram7满packet与属norm平方类；逐核N_C误差在(d,X^{p−1})消失、真实τ/dual D线与完整T重索引、±A0 signed相加。与h2两型无商结论分清，保global谱识别门。"
+    },
+    {
+      "id": "principal-study-translate-complete-marked-cubic",
+      "path": "results/R1082-a-study-prime-principal-generator-realizes-the-complete-marked-cubic-by-a-global-translate-with-only-tame-study-angles.md",
+      "blob": "66b7676f61613d5ed620a5c2cd8fa98286cc1428",
+      "message": "Realize the full marked cubic by one rational study-prime translate and retain all tame and archimedean components",
+      "summary": "正密度principal study ray给norm p的真g，ρ28在5的±2保持原joint ℓ处方；全cubic用d(g)=±1。对1/j7同一真值，ℓ平移等于2/p/∞联动；2转真实共轭toric线，p恰p+1温和投影且1/(p+1)单位。∞完整Sym^m保共p^−m/2；双指标尚独立，未识别global eigenprojection。",
+      "log": "根核principal ray和norm p，A28的137 isolated标、ρ28/K radicals估值差4；核有理左平移在j7的conjugate stabilizer、2处1+4End及primary conductor、p邻vertex全部温和角和∞矩阵。明确2处不是原线固定，未用linked holomorphic family冒读完整双指标。"
     }
   ]
 }
