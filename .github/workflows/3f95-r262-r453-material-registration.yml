@@ -44,7 +44,8 @@ jobs:
           cd "$RUNNER_TEMP/science"
           sha256sum -c - <<'SCIENCE'
           1d3e7b7cc33b571ea715139342473c421d8e2ea7ebf68c61b1388e2d97486f25  3f95_r262_r453_material_registration.py
-          6eb753b5ecac8ebc2ff48983fce821f0824051b1f3566e9b25017a950463283e  3f95_r262_r453_material_run.py
+          ee9a0109a1852b96472cb572b20c3f976848dae42a1a112013713af0766cd5c4  3f95_r262_r453_material_run.py
+          287a80029ad2cb5cbadc6bf1ec5e5e2a8ae68115a37c79c11a661eb8097a70e9  3f95_r262_r453_registered_area_cover.py
           8384e16006d1006ca698aca095d3a50eaa9c2316fe7ea10d83d534337279286c  3f95_r262_r453_material_area.py
           1c695c5d2e2e88ab2f8982686d242207ff6d825a8733200d0bdbccd178682bfa  3f95_r262_6c751_frozen_gram_run.py
           f0e38c5b2e315ac4d2853a568f98ec19edcb26c8cdd1aa4ecc5b058bb3d39a75  3f95_r262_frozen_discovery_family.py

@@ -22,6 +22,10 @@ class Run(original_driver()):
             '--discovery', discovery, '--out', fields / 'material-controls',
             '--spans', 8, '--modes', 7, '--degree', 3, '--steps', 4,
             '--rad', 15, '--angles', 63, '--phases', 7)
+        run('R453-area-and-fixed-seam-enclosure', '3f95_r262_r453_registered_area_cover.py',
+            '--factory', factory, '--exterior', exterior, '--reference', reference,
+            '--discovery', discovery, '--phase', '1', '--radial', 512, '--angles', 2048,
+            '--arc', 16000)
 
 
 if __name__ == '__main__':
