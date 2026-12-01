@@ -1,0 +1,80 @@
+# The original 137-genus Cartan Heegner point at large Gaussian orders
+
+**已证明。** 固定 $I=\mathbf Q(i)$、$K=\mathbf Q(\sqrt{-7})$、原 $137$ 属角色。令 $q\equiv3\bmod8$ 在 $K$ 惰。在 $Q<q\le2Q$ 中除 $O(Q^{1-c})$ 个例外外，对阶恰为 $(q+1)/4$ 的每个 Gaussian 环类角色 $\eta$，真实权二新形式 $g_\eta$ 在 $K$ 的全部 $136$ 个导子 $137$ 标记上的有号 Heegner 点非挠。此射线本身有正密度，也可施加相容的固定算术级数条件。另对任意固定 $\delta>0$，若素数 $p\mid q+1$ 且 $p>Q^{2/3+\delta}$，则除 $O_\delta(Q^{1-c_\delta})$ 个例外 $q$ 外，同一结论对每个阶 $p$ 的角色成立，这一部分仅需 $q$ 在两域惰。第一条的本原阶一般为合数；第二条的例外估计不建立与随 $p$ 变化的 Kummer 处方的交集。非挠性未给出此点在研究素处原归一化对数的单位性。
+
+## The two genuine central factors
+
+Put $g_\eta=\theta_I(\psi\eta)$ for the Gaussian character of $E_1:y^2=x^3-x$ and a nontrivial odd-order character of the ring class group of conductor $q$. Here $q\ne 2,7,137$ is inert in both fields. The true character group is the character group of $\mathbf F_{q^2}^{\times}/(\mathbf F_q^\times\mu_4)$. The projective torus before quotient by Gaussian units has size $q+1$. Let $D=137,959$ and $\psi_D=\psi(\chi_D\circ N_I)$, using $\chi_{-7}\chi_{137}$ for the latter (the $-4$ self-twist is trivial on Gaussian ideals). The target derivative over $K$ is exactly
+$$
+ L'(g_\eta/K,\gamma,1)
+     =L'(\psi_{137}\eta,1)L(\psi_{959}\eta,1),\qquad
+ \gamma=\chi_{137}\circ N_K.
+ \tag{1}
+$$
+The sign of the first factor is $-$, that of the second is $+$. The base curves have signs $+$ and $-$ respectively. The unramified data at all fixed bad primes retain their epsilon contributions: the prime above $2$ is fixed by conjugation and the angular character on it is trivial by odd order; at $7$ the rational Gaussian prime has trivial angular value; at the two conjugate primes above $137$ the unramified twists have reciprocal values and the two conductor exponents agree. At the new place the unitary Gaussian unramified character takes value $-1$ on $q$. The normalized angular Gauss sum is $1$: summing the trace additive character on each $\mathbf F_q^\times$-line gives $-1$ except on the trace-zero line, where it gives $q-1$. Its angular value on that line, represented by $i$, is one. This gives the sign change for both $D$. Even for lower nontrivial angular orders the conductor is exactly $q$ locally at $(q)$. Globally the arithmetic conductor of the theta form for $\psi_D\eta$ is $N_Dq^2$, with $N_D$ fixed.
+
+Write $A_D=q\sqrt{N_D}/(2\pi)$, $V_+(x)=e^{-x}$ and $V_-(x)=\int_x^\infty e^{-t}dt/t$. For the sign $+$ use the value and for the sign $-$ the first derivative. In arithmetic weight-two normalization the exact formulas are respectively
+$$
+ {\cal L}_D(\eta)=2\sum_{(\mathfrak a,\mathfrak f_Dq)=1}
+ \frac{\psi_D(\mathfrak a)\eta(\mathfrak a)}{N\mathfrak a}\,
+ V_\pm(N\mathfrak a/A_D).                                      \tag{2}
+$$
+Indeed split the Mellin integral for the completed theta form at its central symmetry point; the weight-two functional equation combines the two halves. For sign $-$ the vanished central value removes the derivative of the gamma/conductor multiplier. Integrating the positive half with the inserted logarithm gives $V_-$ by parts, whereas the constant insertion gives $V_+$. All sums are absolutely convergent with these weights. This argument uses the original $\psi_{137}$ and its actual companion, including their fixed bad Euler deletions.
+
+The rational ideal terms in (2) are $\mathfrak a=(k)$, $k>0$, $(k,2Dq)=1$, with coefficient $\chi_{-4}(k)/k$. For every allowed $D$ put
+$$
+ C_D=2L(1,\chi_{-4})\prod_{\ell\mid D}(1-\chi_{-4}(\ell)/\ell)>0 .
+$$
+Their contribution is $C_D+o(1)$ for the positive sign and $C_D\log A_D+O_D(1)$ for the negative sign, uniformly as $q\to\infty$. In fact the rational coefficients before $1/k$ have bounded partial sums (remove the finitely many fixed factors by inclusion-exclusion). Summation by parts first gives $2\sum\chi_{-4}(k)e^{-k^2/A_D}/k=C_D+O_D(A_D^{-1/2}\log(2A_D))$ with the fixed deletions understood. The $q$ deletion changes this by an exponentially small amount. For $V_-$ integrate this estimate against $du/u$ from $1$ to $A_D$, using $dV_-(k^2/u)/d\log u=e^{-k^2/u}$. Integrating the omitted $q$-multiples costs exponentially little. The diagonal includes all Gaussian associates only once, since (2) is an ideal sum.
+
+### Estimates for the complete angular fibers
+
+Use a subgroup of characters of order $d\mid q+1$ killing the Gaussian units, and set $h=(q+1)/d$. Its normalized orthogonality condition places $\mathfrak a=(\alpha)$ on precisely $h$ projective lines modulo $q$. In the unit-circle realization the condition is
+$$
+ (\alpha/\bar\alpha)^h\equiv1\pmod{(q)} .                     \tag{3}
+$$
+Define $S_{D,d}$ as the resulting normalized average of the right side of (2), including the trivial character with the same displayed weight. This formal summand will be removed when using the exact primitive-character sieve. For all $d$ it has the bound $O_D(\sqrt Q\log^3(2Q))$ individually at the trivial character by absolute summation on the Gaussian lattice. One can truncate the entire lattice at Euclidean radius $B=\sqrt Q\log Q$ with error $O_{D,A}(Q^{-A})$ for any fixed $A$.
+
+The preimage of each projective line is a planar lattice of covolume $q$. Write $\lambda$ for the norm (Euclidean length) of its shortest nonzero vector. This vector is primitive as an ordinary integer pair, since $\lambda\ll\sqrt q<q$. The mass $\sum1/|\alpha|$ at $|\alpha|\le B$ off its rational span is $O(B/q)$, uniformly in the line. To check this, every parallel row is at distance at least $q/\lambda$, and successive rows are spaced by $q/\lambda$. In a disk of radius $t\ge q/\lambda$, the noncentral rows contain $O((t\lambda/q)(1+t/\lambda))=O(t^2/q)$ vectors; for $t<q/\lambda$ they contain none. Integrate this counting bound against $dt/t^2$, or sum dyadic disks. The central row contributes $O(\log(2Q)/\lambda)$. Both weights $V_\pm$ are $O_D(\log(2Q))$ on the truncated disk. For different projective lines their primitive shortest directions are distinct. The disk count $O(T^2)$ of integer vectors of length $\le T$ gives
+$$
+ \sum_{\text{$h$ lines}}\lambda^{-1}\ll \sqrt h,\qquad
+ |S_{D,d}|\ll_D(\sqrt h+h/\sqrt Q)\log^3(2Q).                   \tag{4}
+$$
+The line containing ordinary integers and the line containing $i$ together account for just the rational ideals already counted in (2), up to their off-row error. The other possible torsion directions have $\alpha/\bar\alpha=\pm i$. Every integral point on these directions is a multiple of $1+i$ or an associate and contributes zero at the original conductor.
+
+There is a single exceptional set that works simultaneously for every small index $h$. Fix $0<\epsilon<1/3$, put $H=Q^{1/3-\epsilon}$, $Y=Q^{1/3-\epsilon/2}$. For primitive $\alpha$ with $|\alpha|\le Y$ and $\alpha/\bar\alpha$ not a root of unity, the number of $q\in(Q,2Q]$ for which (3) holds for some $1\le h\le H$ is
+$$
+ \ll H^2\log(2|\alpha|)/\log Q .
+$$
+Indeed each such $(q)$ divides the nonzero Gaussian integer $\alpha^h-\bar\alpha^h$ for one $h$; sum the logarithms of the absolute norms of these integers. Thus, summing the weights $1/|\alpha|$ over these short primitive directions and then over all $q$ costs $O(H^2Y\log(2Q))$. Outside $O_\epsilon(Q^{1-\epsilon})$ exceptional primes, the complete weighted sum for all these directions is $O_\epsilon(Q^{-\epsilon/4})$, by Markov's inequality. Including the radial multiples and the analytic weights costs at most two further logarithms. For the remaining shortest directions of length $>Y$ the total weighted contribution is $O_D(H\log^2 Q/Y)$ before the off-row bound. The off-row bound for the entire packet is $O_D(HB\log Q/Q)$. Consequently, for each nonexceptional $q$ the full average $S_{D,d}$ differs from its rational diagonal by $O_{D,\epsilon}(Q^{-c_1})$ for some $c_1>0$, simultaneously for both $D$ and **all** allowed $h\le H$. All these bounds include the complete Hall subgroup; no single slope is selected as a replacement for its sum.
+
+### Primitive angle and Galois orbit
+
+When $p\mid q+1$, $p>Q^{2/3+\delta}$, apply the estimate with $d=p$ and $\epsilon$ chosen smaller than $\delta$ (and $1/3$). Removing the trivial summand, whose individual bound follows from (2), costs $O_D(\sqrt Q\log^3(2Q)/p)$ in the average. The primitive mean thus has main term $C_{137}\log A_{137}+O(1)$ for the derivative and $C_{959}+o(1)$ for the value. Both are nonzero for large $Q$.
+
+For an unconditional infinite family within a fixed ray, restrict $q$ to $3\bmod8$ and put $n=(q+1)/4$, its maximal odd projective quotient. For $q$ large $n>1$. The mean over its characters of **exact** order $n$ is
+$$
+ \frac{n}{\varphi(n)}\sum_{k\mid n}\frac{\mu(k)}{k}\,S_{D,n/k}.       \tag{5}
+$$
+The artificial trivial summand in (2) cancels identically because $\sum_{k\mid n}\mu(k)=0$ before division by $\varphi(n)$. Every other summand has its correct conductor. For instance take $T=Q^{1/12}$ and fix $\epsilon=1/12$. When $k\le T$, the Hall index is $4k\le H$, so all the small-index estimates above apply. For $k>T$ the total remaining error from (4) and the diagonals is
+$$
+ \ll_D\frac n{\varphi(n)}\tau(n)\log^4 Q
+         \left(T^{-1/2}+Q^{-1/2}\right)=o(1).
+$$
+Here the $h=4k$ term divided by $k\sqrt Q$ is $4/\sqrt Q$. The standard bounds $\tau(n)=n^{o(1)}$ and $n/\varphi(n)=n^{o(1)}$ also absorb the accumulated power-saving errors for $k\le T$. The coefficient of the common rational diagonal is exactly one. This proves the same two nonzero means as above. The fixed conditions $q\equiv3\bmod8$ and $(\frac{-7}{q})=-1$ contain fixed reduced progressions, with $\gg Q/\log Q$ primes. They still contain fixed reduced progressions after imposing $(\frac{137}{q})=-1$ if desired. The excluded power-saving set cannot exhaust any one of these progressions.
+
+In each case the primitive characters form one Galois orbit after fixing $I$, since their order is odd and $\mathbf Q(\mu_n)\cap I=\mathbf Q$ (and the same for $n=p$). Their weight-two theta series are Galois conjugates. Shimura's algebraicity and Galois equivariance of the critical modular-symbol value show that nonvanishing of one central $959$ value gives nonvanishing of all. Equivalently the rational modular-symbol vector in the relevant modular quotient projects nontrivially at every embedding of its eigenvalue field as soon as it does at one. The nonzero derivative mean then gives a nonzero product (1) for some character in the very same orbit. No algebraicity of an archimedean first derivative is used. [G. Shimura, *On the periods of modular forms*, Math. Ann. 229 (1977), Theorem 1](https://doi.org/10.1007/BF01391466)
+
+### The original 136 marked parents
+
+Take the $\Gamma_0(32)$ curve with the oriented nonsplit Cartan at $q$ and the original positive horizontal $32$ flag for $K$. The genus divisor is the $\gamma$-weighted sum of the entire $\operatorname{Pic}(\mathcal O_{137})$ of size $136$, with the original descending $137$ lattices. The local toric matrix-coefficient factors on the indicated $g_\eta$-quotient are all nonzero:
+
+* At $q$, the depth-zero cuspidal representation of $\mathrm{PGL}_2(\mathbf F_q)$ belonging to the regular character $\eta$ has a one-dimensional invariant space under the nonsplit Cartan. Its character on noncentral elliptic classes is $-(\eta+\eta^{-1})$, and its dimension is $q-1$, so averaging over the torus of size $q+1$ gives $1$. The chosen line on the modular curve is exactly this invariant line. The quotient $K_q^\times/\mathbf Q_q^\times$ is compact and fixes it, and its character is trivial there. The normalized local toric integral of its own matrix coefficient is the volume times its positive squared norm.
+* At $137$ the torus is split, the cusp representation is spherical, and the character on its quotient is the primitive quadratic character of $\mathbf Z_{137}^\times$. In a Whittaker model the period of the translate $n(1/137)$ of the spherical new vector is its split Mellin integral. On $137^k\mathbf Z_{137}^\times$ for $k<0$ the spherical Whittaker function is zero; for $k\ge1$ the additive twist is trivial and the ramified quadratic integral is zero. At $k=0$ the integral is a nonzero primitive quadratic Gauss sum since $W(1)=1$. The vertex represented by $n(1/137)$ is one edge off the split torus apartment: relative to the apartment vertex represented by $\langle e_1,137e_2\rangle$ its line modulo $137$ has both coordinates nonzero. The torus permutes all $136$ off-apartment neighbors at this apartment vertex; moving along the apartment rescales its toric functional by a nonzero character value. This is the same orbit defining the marked genus divisor.
+* At $2$ the torus splits and is aligned with the horizontal $32$ flag. The local angular twist is trivial there because the class of $1+i$ has order at most two and $\eta$ has odd order. The split Mellin period of the original newvector is nonzero: the supercuspidal Whittaker newvector restricted to the diagonal is supported on units and has value $1$ there; the toric character is unramified. At $7$ the spherical Hecke eigenvalue is $0$ since $7$ is inert in $I$. For the ramified quadratic torus modulo the center and units the second coset translates the vertex to its neighbor. Its normalized matrix coefficient is $0$ by that Hecke eigenvalue; the unit coset contributes nonzero mass. All other finite places give their unramified local factors, and at infinity take the holomorphic weight-two vector and its polarization dual.
+
+The Gross–Zagier formula for this very divisor now identifies its height at the nonzero product (1) up to nonzero factors. The degree-zero normalization can be made by the cuspidal class as in the weight-two Cartan construction. The genus character is quadratic, so the projected point is a vector defined over a fixed number field in the rational newform isotypic quotient, paired with its polarization. Once this rational point is nontorsion, its span under the totally real eigenvalue field is a copy of that field, and the real Néron–Tate form is positive definite on this span. All eigen-embeddings have positive weight in this height pairing. The preceding local nonvanishing for every primitive character in the Galois orbit and the same Gross–Zagier formula then show (1) is nonzero for every such character. [L. Cai, J. Shu and Y. Tian, *Explicit Gross–Zagier and Waldspurger formulae*, 2014, §2, especially equation (2-4) and the local test-vector formula](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf) [Yuan–Zhang–Zhang, *The Gross–Zagier formula on Shimura curves*, Th. 1.2](https://press.princeton.edu/books/hardcover/9780691155913/the-gross-zagier-formula-on-shimura-curves)
+
+### What is still needed at the study prime
+
+The moving newform projection and the original mod-$p$ reader have different precision requirements. When the split-study, Artin and Kummer prescriptions also hold, the genuine congruence for the complete marked divisor identifies its normalized Coleman logarithm modulo the maximal ideal with a unit times $W_\gamma$. The argument above computes positivity of its real height. It does not bound the valuation of that particular logarithm. Even for a nontorsion point $P$, the point $[p]P$ has nonzero real height and a logarithm divisible by one additional $p$. In this family the character field degree grows as well, and multiplication by a cyclotomic uniformizer is an additional possible index. To use the large-prime alternative along the previously prescribed probe would also require a lower bound for the number of those jointly prescribed pairs exceeding the explicit exceptional-count bound. Baker and Harman's Theorem 2 gives $P^+(q+1)>q^{0.677}$ for infinitely many unrestricted primes; it does not impose the moving Kummer conditions used by that probe. [Baker–Harman, *Shifted primes without large prime factors*, Th. 2, §7](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/en/publishing-house/journals-and-series/acta-arithmetica/all/83/4/110107/shifted-primes-without-large-prime-factors)
