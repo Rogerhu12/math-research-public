@@ -53,3 +53,5 @@
 已证明：真Gaussian (2,1,1)三tuple λ0=ψ137uη, λ1=v, λ2=uvη整分成E137、E1、E7η²、E959η²；p-distinguished和各finite signs逐核。后两真relative norm核用global trace点商及q处残曲线检测使整个usual Sel零，整Tate轴无需角色分母；两moving q-Tamagawa各O/π，全部三aux usual Sel严格零，中央值皆非零。Castella已接受Theorem B适用每η；指定原GKS类非零仍欠，未以局部成本或形式直和代替。 [完整证明](../results/R1082-a-gaussian-diagonal-triple-with-the-fixed-rank-two-summand-and-zero-auxiliary-usual-selmer-groups.md)。
 
 已证明：同q两Gaussian辅助真usual Sel(A)=Sel(A′)=0使locétale:H¹global(T)→H¹local(T)整同构，唯一q贡献H²global=O/π。JLK已发表等变整主猜想的原Robert determinant，保全tame p群并derived specialization，给真实cη恰πH¹；AH同格Coleman得每η critical值恰一π。故所有a≥1（包括p∥q+1）两完整阵列皆X·unit，与同q cyclo整商兼容，无原点log深度限制。 [完整证明](../results/R1082-exact-gaussian-katz-valuation-at-every-positive-tame-depth.md)。
+
+已证明：原E219参数化经虚Gauss扭同构精确为E73两真3下降之差，完整h=3父类及全部q Hall均保。原32旗给γ(n)=−1，Fricke及digit双负迫cV+=V−、cW=W；全四3邻迹a3=0给V++V−=−2W，原有号目标4εχ(q)(V+−V−)。故target零可与参考unit相容。base两3-sheet在固定消挠后均=−Y0真实非挠点；移动差仍待。 [完整证明](../results/R1082-the-two-signed-descending-three-isogenies-for-the-twist-from-E73-to-E219.md)。
