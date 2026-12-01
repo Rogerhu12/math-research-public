@@ -1,5 +1,7 @@
 # 结论索引
 
+- **四原CM的44单位主元、完全Beta行与实际Q强源**：[R1749](results/R1749-original-unit-44-pivot-and-two-complete-beta-rows-at-the-four-marked-CM-points.md)在四原CM标记证明44主元κ−b^k为单位：κ=16^k/4、κ³=1/4且(b^k)³=b，原s≠1/2。故44精确锁真实U_n=C_n(1+Σ₀ⁿbinom(2j,j)b^j)/2，余下对称及反对称行完全由(8)的端点Beta矩给出，保实际值而非可任选周期。原Q强行以1748同一F_H接回：全域(1−4B)^mG^p=D_BF_H+C_eL_e/64，G仅在1/4、−2有m、p−2阶极且∞零，原两盘长p截log主部唯一给G。三差加τQ0与(5)(8)(10)(11)双向等价，费马商零支、所有有限补及原四d量词均保；未证指定值不同时零。
+
 - **指定三CM差的有理j障碍与原第四阶端**：[R1748](results/R1748-original-rational-j-osculating-Frobenius-obstruction-and-physical-fourth-jet.md)在同一属四C:w³=2z(1−z⁴)取实际平方Frobenius差，原三carry同零等价于真密切行列式K的前三jet零。八面体×μ₃下降给F=K/D∈Fp(J)，唯一J1极阶(p²−2p−3)/2、∞零，全部主部由原J1分支S_A和截log锁定。真Q行F_H满足6J(J−1)F_H′+(5J−2)F_H=−1/144；原τQ0给−864(J−1)F_H=3q_p(xP_d)。原共同零的重数为三或四：费马商零时F⁽⁴⁾=−5/(864²J³(J−1)²)非零。两段长度<p有限和精确给F_H；J0、J1正则分支均保，不以极阶、末系数或四阶非零排共同零。
 
 - **有限Honda一阶Baer和、全部地方主核及实际全球指数**：[R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
