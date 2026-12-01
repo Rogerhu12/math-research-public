@@ -36,11 +36,11 @@ K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导�
 
 固定d=5,685的完整genus Yd及quarter导4d校准均非挠，全部原32标和共同Gaussian Cκ的固定p费用已付，详细条件在[完整旧交接](HANDOFF-before-api-primitive-gaussian-max-cartan-cm-reference-20261201.md)。原split四次Katz式B0Kq=K0UqAq²、Uq真实5/q乘原相位（旧15/(2q)已纠正），bad迫Aq∈X²。固定K0≠0且原BDP/HT两标架完整抵消给vK0−vB0=0；垂直变量可先局部化再降整格恢复全Aq，未给非零。KS原g=1/(tσs)取modp(1,p)槽，任意深可整换低critical(2,1)；共轭J=(3i+j)/4局部−2d7²单位也未付全角收缩。**指定原CM投影/首矩非零仍是主门。** 含137全轴的真实136²剪切表已给无权二矩单位，原γ是同表χ(tt′)槽；有限pair非零尚未回该槽。逐剪切真γ投影仅原槽单位倍，且ord68成分不消；原外标的四Gaussian规范曲线中odd e秩≤1，只有原e2可rank≥2。
 
-新双惰q射线：q惰K/I、pa∥q+1、F=Q√7在qsplit。native FS=F_q·finite（两±1）给whole usual bad⇒完整κq=0；原log/p首矩非零足够。E1 relaxed β与E7负点联合sameq，PT使参考W′单位，完整Coleman二阶=固定单位·WγW′。两star真raw trace角K=A−B/Gauss=A+B−const，全行列迹0使两原二阶仅差负号，保136/双32和Hall不增N分母。实际HT两genus行、c_p=0参考二矩单位均已付，bad下两真实陪集同为单位且同余modpa，指定差Wγ仍欠。diagonal两轨恰多损N=q+1，Norm37可恰损a，不可切Euler消掉。导28ξ中心L≠0和GU+全标传输已付，不能代指定全局评值。双q Weil与归一Whittaker所有z精确匹配；moving Gaussian Cartan整cη=m/((1−ε)(1−ε⁻¹))，primitive newvector端digit差与经典Shimizu尺度qN均保。同双sphere对两Cartan的平方比较估值4/φ，单幅度2/φ；全局137/∞相位未消。完整式与每原始格见[全双惰证明档](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)。
+双惰q的native FS在两±1线上检测whole usual，bad⇒完整κq=0；原log/p首矩非零足够。E1 relaxed β/E7负点联合PT给W′unit，完整二阶=unit·WγW′。双star raw trace的K=A−B/Gauss=A+B−const，全行列迹0给原二阶仅差负号，保136/双32/Hall。HT两genus参考c_p=0已付；bad只迫两个unit陪集同余，Wγ仍欠。diagonal多损N=q+1且可恰损a；导28固定中心非零、GU+全标传输不能代原评值。真Weil/Whittaker匹配、Cartan cη=m/((1−ε)(1−ε⁻¹))及newvector digit均已付；两sphere/两Cartan单幅度估值2/φ，137/∞相位保留。[全部原式与条件](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)。
 
 ordinary ray：p全split KI、χ137(p)=−，q双惰、pa∥q+1。完整usual检测、sameq参考W′单位、CM étale提升log/p整性及Hall/136回度pa域均已证。去p单位后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，二阶仍单位×WγW′；同原137/双32的四普通方向只乘整群环单位，跨CM型比较未付。两Gaussian参考先由整MC得s=t，继由JLK全等变Robert determinant及真实relative核usual零、H²=O/π，得所有a≥1完整阵列X·unit。weight2 Cartan max-K点每η非挠，GZ给L′gη·Lgηχ−7≠0；原136投影仍Wγ。a1真cyclo参考F1=(W−(W*/p)N)unit，原137行F1·Jq、Jq aug0；真导数比与Wγ比较/非零未付。[全部原式与整格证明](HANDOFF-before-api-minus23-quartic-theta-fixed-real-unit-20261201.md)。
 
-Gaussian三tuple已整拆原E137与E1、E7η²、E959η²；后两真实relative trace核全usual Sel=0，两q Tamagawa各一格，三aux中心值非零。Castella判据对每η可用，原GKS specialization非零仍欠。
+Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一格、中心非零已付；Castella每η判据可用，原GKS仍欠。新固定F:y²=x³+35x由严格AFE得analytic rank1；sameq四点真检测。g=θuvη、h=θwvcη⁻¹给137/7η²/5η⁻²/4795；h′=θwvη⁻¹给1/959η²/685η⁻²/35全部中心非零。两137标属于不同tensor，非零不可挪给原类。
 
 ## E219：较小原扭曲地方
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-minus23-primitive-cubic-hilbert-reference-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-fixed-quartic-rank-one-two-137-triples-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[minus23-primitive-cubic-hilbert-reference](results/R1082-a-primitive-cubic-hilbert-class-reference-for-the-discriminant-minus23-system.md)：−23两cubic父真非挠；A=E1⊗AugC3正usual恰一维，原native FS与relaxed β给同q两cubic首矩unit。固定C0旋转比Γλ⁻¹阶6，原Γ矩仍欠。 正文1b99555a25d0fc948fc51d5a92953f8f51dfa415；执行端不可用期间依根8/17以Contents小文本发表。
+[fixed-quartic-rank-one-two-137-triples](results/R1082-a-fixed-rational-quartic-twist-of-analytic-rank-one-and-its-two-gaussian-triples-at-137.md)：固定quartic F35真analytic rank1（严格AFE），新g/h两triple同q全aux usual零；交换137一支使全4中心非零，原唯一中央零E137的GKS仍欠。 正文6b20567a4f9b9818adc32f43abb5b5ee87b56724；执行端不可用期间依根8/17以Contents小文本发表。
