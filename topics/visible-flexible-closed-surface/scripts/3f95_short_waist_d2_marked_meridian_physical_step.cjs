@@ -24,9 +24,10 @@ function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDeri
  if(!(cap>0&&kGoal>0&&kGoal<=cap))throw Error('invalid proposal curvature bounds');
  if(![begin,endAngle].every(Number.isInteger)||begin<0||begin>=endAngle||endAngle>NU||
     (angleRange&&STEPS!==0))throw Error('angular block must be a valid observation range');
- const rows=[],targ=[],angular=[];
+ const rows=[],targ=[],angular=[],phase=extra?.phase,marks=phase===undefined?null:require('./3f95_short_waist_d2_physical_phase_marks.cjs');
+const siteAngle=k=>extra?.angles?extra.angles[k]:2*Math.PI*(k+ANG)/NU;
  const ancestors=previous?(Array.isArray(previous)?previous:[previous]):[];
- for(let k=begin;k<endAngle;k++){const u=2*Math.PI*(k+ANG)/NU,az=[];
+ for(let k=begin;k<endAngle;k++){const u=siteAngle(k),az=[];
    for(let ax=0;ax<3;ax++)for(let m=(ax===1?1:0);m<=M;m++){const c=Math.cos(m*u),s=Math.sin(m*u),v=ax===1?s:c,du=ax===1?m*c:-m*s;az.push([ax,v,du,-m*m*v]);}
    angular[k]=az;
  }
@@ -47,7 +48,7 @@ for(const [j,n,end] of [[3,NX,1],[4,Math.ceil(NX/4),1],[5,NX,openBand?1:cut]]){
    // The historical uniform entry retains its literal operation order.
    const weight=extra?dt/6:end/n/6;
    o.q=rows.at(-1).q+weight*(Math.sqrt(rows.at(-1).g[0])+4*Math.sqrt(mid[0])+Math.sqrt(g[0]));}
- for(let k=begin;k<endAngle;k++){const u=2*Math.PI*(k+ANG)/NU,x=Gr.jets(si.six(a,j,t,u,0,false),j,t,.024,.54,.55,1.196),[P,Vt,U,At,Bt,C]=x;const v=mul(Vt,1/Math.sqrt(g[0])),b=mul(Bt,1/Math.sqrt(g[0])),E=dot(v,v),Fv=dot(v,U),G=dot(U,U),L=Math.sqrt(E),Lu=dot(v,b)/L;o.N.push([E,Fv,G,L,Lu]);
+ for(let k=begin;k<endAngle;k++){const u=siteAngle(k),x=Gr.jets(si.six(a,j,t,u,0,false),j,t,.024,.54,.55,1.196),[P,Vt,U,At,Bt,C]=x;const v=mul(Vt,1/Math.sqrt(g[0])),b=mul(Bt,1/Math.sqrt(g[0])),E=dot(v,v),Fv=dot(v,U),G=dot(U,U),L=Math.sqrt(E),Lu=dot(v,b)/L;o.N.push([E,Fv,G,L,Lu]);
  const ww=Math.sqrt(g[0]);if(typeof o.wt==='undefined'){if(analyticDerivative){if(j===3)o.wt=-rings.ring(-1,1-t,-1,false).wv;else if(j===5){const vs=Math.max(t,1e-9);o.wt=metric.metric(vs,...metric.inletShooting(1400,vs)).wv;}else {const rr=1+.12*t,x=Math.max(0,(rr-1.02)/.1),pa=1.12**4,C=pa*1.12/3,D=3*pa,A=3*8*.8*pa/1.12,p3=10*C-.4*D+.005*A,p4=-15*C+.7*D-.01*A,p5=6*C-.3*D+.005*A,Cp=x*x*(3*p3+x*(4*p4+5*x*p5))/.1,Cpp=x*(6*p3+x*(12*p4+20*x*p5))/.01;o.wt=.12**2*Cp*Cpp/(320000*Math.sqrt(1+Cp*Cp/320000));}} else {let h=5e-6,t0=Math.max(0,t-h),t1=Math.min(end,t+h);o.wt=(Math.sqrt(target(j,t1)[0])-Math.sqrt(target(j,t0)[0]))/(t1-t0);}}
  o.X.push([P,v,U,sub(mul(At,1/(ww*ww)),mul(v,o.wt/(ww*ww))),b,C].flat());}
  rows.push(o);if(i!==0||!targ.length)targ.push(o);
@@ -56,16 +57,17 @@ const Q=rows.at(-1).q,oldQ=openBand?rows.find(r=>r.j===5&&r.t===cut).q:Q;
 function fOf(q){if(q<=0)return targ[0].g[1];if(q>=Q)return targ.at(-1).g[1];let l=0,r=targ.length-1;while(r-l>1){let m=(l+r)>>1;if(targ[m].q>q)r=m;else l=m;}let a=targ[l],b=targ[r],h=b.q-a.q,v=(q-a.q)/h,w=1-v;return w*w*((1+2*v)*a.g[1]+v*h*a.g[2]/Math.sqrt(a.g[0]))+v*v*((3-2*v)*b.g[1]-w*h*b.g[2]/Math.sqrt(b.g[0]));}
 
  
+const flatQ=rows.find(z=>z.j===4).q;
 const mapper=mark.mark(controls.R??13,controls.M??6,controls.c,controls.Q);
 const nr=innerFree?R-1:R-3,nc=3*M+2,ncoef=nr*nc,Kern=exchange,sites=[],base=[];
 function spl(x) {const t=Math.abs(x);if(t<=1)return[2/3-t*t+t**3/2,-2*x+1.5*x*t,-2+3*t];if(t<2)return[(2-t)**3/6,-Math.sign(x)*(2-t)**2/2,2-t];return [0,0,0];}
 const rim=innerFree?require('./3f95_short_waist_d2_inner_equator_controls.cjs'):null;
 const byParity=rim?angular.map(az=>rim.angles(az,M)):null;
 for(const r of rows){const br=rim?rim.radial(r.q,Q,R):[];for(let i=0;!rim&&i<nr;i++){const [b,bs,bss]=spl(R*r.q/Q-(i+2));if(b||bs||bss)br.push([i,b,bs*R/Q,bss*(R/Q)**2]);}
- for(let k=begin;k<endAngle;k++){const u=2*Math.PI*(k+ANG)/NU,x=r.q/oldQ,phi=mapper.evaluate(x,u),d=phi[0],a=phi[1],XX=d[1],XY=d[2]*oldQ,YX=a[1]/oldQ,YY=a[2],den=XX*YY-YX*XY,f=fOf(d[0]*oldQ),iv=[YY/den,-XY/(den*f),-YX/den,XX/(den*f)];
+ for(let k=begin;k<endAngle;k++){const u=siteAngle(k),x=r.q/oldQ,phi=mapper.evaluate(x,u),d=phi[0],a=phi[1],XX=d[1],XY=d[2]*oldQ,YX=a[1]/oldQ,YY=a[2],den=XX*YY-YX*XY,f=fOf(d[0]*oldQ),iv=[YY/den,-XY/(den*f),-YX/den,XX/(den*f)];
  const az=angular[k];
  const active=rim?br.map(([i,b,d,dd,parity])=>[i,b,d,dd,parity===null?az:byParity[k][parity]]):br;
- const S={j:r.j,t:r.t,q:r.q,u,iv,br:active,az};sites.push(S);let value=r.X[k-begin];for(const p of ancestors){if(openBand&&!p.complete_meridian&&r.q>oldQ)continue;const old=positionSix(r.q,u,p.complete_meridian?Q:oldQ,p.radial_spans,p.angular_order,p.coefficients,p.inner_equator_free).flat();value=value.map((x,i)=>x+old[i]);}base.push(value);}}
+ const S={j:r.j,t:r.t,q:r.q,u,iv,br:active,az};let value=r.X[k-begin];for(const p of ancestors){if(openBand&&!p.complete_meridian&&r.q>oldQ)continue;const old=positionSix(r.q,u,p.complete_meridian?Q:oldQ,p.radial_spans,p.angular_order,p.coefficients,p.inner_equator_free).flat();value=value.map((x,i)=>x+old[i]);}if(marks){for(const q of marks.copies(S,value,phase,d[0]*oldQ,a[0],flatQ,f)){sites.push(q.site);base.push(q.x);}}else{sites.push(S);base.push(value);}}}
 function delta(c){return sites.map(s=>{const x=new Float64Array(18);for(let [i,b,h,g,angular] of s.br)for(let z=0;z<nc;z++){const a=c[i*nc+z];if(a===0)continue;const [n,ca,cp,cpp]=(angular??s.az)[z];x[n]+=a*b*ca;x[3+n]+=a*h*ca;x[6+n]+=a*b*cp;x[9+n]+=a*g*ca;x[12+n]+=a*h*cp;x[15+n]+=a*b*cpp;}return x;});}
 function ev(X,D,al,cuts,Kcap=1/.3833){let G=0,K=0,Dm=0,flat=-1e50,at=[],kAt=[],dAt=[],gcomp=[0,0,0],bandPeak=0,bins=new Map();
  for(let i=0;i<X.length;i++){const s=sites[i],xt=X[i],y=D?xt.map((v,j)=>v+al*D[i][j]):xt;

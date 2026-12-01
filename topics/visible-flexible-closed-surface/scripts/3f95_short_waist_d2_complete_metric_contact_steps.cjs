@@ -5,7 +5,45 @@ const Open=require('./3f95_short_waist_d2_open_outer_band_positions.cjs');
 const XYZ=require('./3f95_short_waist_d2_marked_meridian_physical_step.cjs');
 const hash=c=>crypto.createHash('sha256').update(Buffer.from(Float64Array.from(c).buffer)).digest('hex');
 
+
+function streamDirect(o,tau,lambda,power){
+ const {sites,X,ncoef,nc,R,Q,old}=o,width=4*nc,band=new Float64Array(ncoef*width);
+ const rhs=new Float64Array(ncoef),regular=new Float64Array(ncoef),acc=new Float64Array(ncoef);
+ const ids=new Int32Array(8*nc),a=new Float64Array(ids.length),b=new Float64Array(ids.length),c=new Float64Array(ids.length);
+ function rows(fn){let weight=0,sparse=0;
+  for(let i=0;i<sites.length;i++){
+   const s=sites[i],[i0,i1,i2,i3]=s.iv,z=X[i],v=z.slice(3,6).map((x,j)=>i0*x+i2*z[6+j]),u=z.slice(3,6).map((x,j)=>i1*x+i3*z[6+j]),
+    E=v.reduce((s,t)=>s+t*t,-1),F=v.reduce((s,t,i)=>s+t*u[i],0),G=u.reduce((s,t)=>s+t*t,-1),
+    peak=(Math.abs(E+G)+Math.hypot(E-G,2*F))/2,w=Math.sqrt(1-tau+tau*(peak/old.G)**power);let n=0;
+   for(const [row,B,H,unused,ao]of s.br)for(let k=0;k<nc;k++){const [axis,C,Cu]=(ao??s.az)[k],dV=i0*H*C+i2*B*Cu,dU=i1*H*C+i3*B*Cu;
+    if(!dV&&!dU)continue;if(n>=ids.length)throw Error('too many support entries');
+    ids[n]=row*nc+k;a[n]=2*w*v[axis]*dV;b[n]=w*Math.SQRT2*(u[axis]*dV+v[axis]*dU);c[n]=2*w*u[axis]*dU;n++;
+   }
+   weight+=w*w;sparse+=n;fn(n,w*E,w*Math.SQRT2*F,w*G);
+  }
+  return {weight,sparse};
+ }
+ const count=rows((n,e,f,g)=>{for(let i=0;i<n;i++){const r=ids[i],ai=a[i],bi=b[i],ci=c[i];
+  rhs[r]-=ai*e+bi*f+ci*g;for(let j=0;j<=i;j++){const k=ids[j],d=Math.abs(r-k);if(d>=width)throw Error('excess scalar bandwidth');
+  band[Math.max(k,r)*width+d]+=(k===r&&i!==j?2:1)*(ai*a[j]+bi*b[j]+ci*c[j]);}
+ }});
+ for(let i=0;i<ncoef;i++){const j=i%nc,k=j<=o.M?j:j<=2*o.M?j-o.M:j-2*o.M-1;regular[i]=lambda*count.weight*(1+(.09*k)**4+(.04*R/Q)**4);band[i*width]+=regular[i];}
+ let minPivot=Infinity;
+ for(let i=0;i<ncoef;i++){const ii=i*width;let v=band[ii];for(let k=1;k<=Math.min(i,width-1);k++)v-=band[ii+k]**2;
+  if(!(v>0))throw Error('nonpositive complete normal pivot');band[ii]=Math.sqrt(v);minPivot=Math.min(minPivot,band[ii]);
+  for(let j=i+1;j<Math.min(ncoef,i+width);j++){const jj=j*width,l=j-i;let x=band[jj+l];for(let k=1;k<=Math.min(i,width-1-l);k++)x-=band[jj+l+k]*band[ii+k];band[jj+l]=x/band[ii];}
+ }
+ const x=Float64Array.from(rhs);
+ for(let i=0;i<ncoef;i++){let v=x[i];for(let d=1;d<=Math.min(i,width-1);d++)v-=band[i*width+d]*x[i-d];x[i]=v/band[i*width];}
+ for(let i=ncoef-1;i>=0;i--){let v=x[i];for(let j=i+1;j<Math.min(ncoef,i+width);j++)v-=band[j*width+j-i]*x[j];x[i]=v/band[i*width];}
+ for(let i=0;i<ncoef;i++)acc[i]=regular[i]*x[i];
+ rows(n=>{let a0=0,b0=0,c0=0;for(let j=0;j<n;j++){const X=x[ids[j]];a0+=a[j]*X;b0+=b[j]*X;c0+=c[j]*X;}for(let j=0;j<n;j++)acc[ids[j]]+=a[j]*a0+b[j]*b0+c[j]*c0;});
+ let e2=0,b2=0;for(let i=0;i<ncoef;i++){e2+=(acc[i]-rhs[i])**2;b2+=rhs[i]**2;}
+ return {x,res:Math.sqrt(e2/b2),sites:sites.length,sparse_entries:count.sparse,unknowns:ncoef,half_bandwidth:width-1,minPivot};
+}
+
 function fullMetric(o,tau,lam,power,iters){
+ if(iters==='direct')return streamDirect(o,tau,lam,power);
  const {sites,X,ncoef,nc,nr,R,Q,old}=o,N=sites.length,offs=new Int32Array(N+1),idx=[],j0=[],j1=[],j2=[],rhs=new Float64Array(ncoef),D=new Float64Array(ncoef);
  let wsum=0;
  for(let i=0;i<N;i++){
@@ -33,15 +71,15 @@ function fullMetric(o,tau,lam,power,iters){
  return {x,res:Math.sqrt(dot(r,r))/start,iterations:it,sites:N,sparse_entries:ids.length};
 }
 
-function restoreContactStep(o,initial){
+function restoreContactStep(o,initial,options={}){
  const dot=(x,y)=>{let z=0;for(let i=0;i<x.length;i++)z+=x[i]*y[i];return z;};
  const pool=[],records=[];let best=null,x=Float64Array.from(initial);
- const caps={G:o.old.G-.002,K:2.601,D:3.829,B:-.006};
+ const caps={G:o.old.G-.002,K:2.601,D:3.829,B:-.006,...options.targets};
  for(let rep=0;rep<11;rep++){
   const dv=o.delta(x),v=o.observe(dv,1);records.push({rep,G:v.G,K:v.K,D:v.D,B:v.flat,contacts:pool.length});
   for(const al of [1,.85,.65,.45,.25,.125]){
    const y=(al===1?v:o.observe(dv,al));
-   if(y.G<o.old.G&&y.K<2.606&&y.D<3.8315&&y.flat<-.0006&&(!best||y.G<best.y.G))best={y,al,rep,step:x.map(a=>a*al)};
+   if(y.G<o.old.G&&y.K<(options.maximumK??2.606)&&y.D<(options.maximumD??3.8315)&&y.flat<(options.maximumFlat??-.0006)&&(!best||y.G<best.y.G))best={y,al,rep,step:x.map(a=>a*al)};
   }
   if(v.G<caps.G&&v.K<caps.K&&v.D<caps.D&&v.flat<caps.B)break;
   const rr=o.contacts(dv);let add=0;
