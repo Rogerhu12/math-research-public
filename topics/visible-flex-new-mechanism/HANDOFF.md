@@ -41,7 +41,7 @@ H45/H46七源map4f7c4436及[完整证明](results/R935-physical-height-shears-an
 
 两坐标真实0+0沿原note；[两Green真0+0](notes/2026-12-01-r940b-two-finite-green-rotation-fields-on-the-true-positive-frame-motions.md)run46546835910/档15439919192/1500424249208ns，独256×29/63232标，η.051347/.049857、κτ.959348/.972826、材下.088957/.264447。四元数三源map30879eeb从此全真q/P，有限Green极分解目标/分段二次curl/全位置恢复，九旧网与272×31留出；空间全域未证，首旧动作全时幅上<.3仍仅排旧动作。
 
-Hodge强sup/全有限R矩证明已刊，弱积分不授全域。新四元数全时间证：curl二次分子/正平方分母，Bernstein凸锥与非零下界，实际有限步/全空间须重读；匹配两阶时间导或一次选定端flat钟。另证当前真dY的Πexact(ω×dY)流：Dirichlet守恒、Cayley真位置弧与强curl/div时间积分控Gram；总能量不授点度量。完整g/reach/幅仍开。
+Hodge强sup/全有限R矩证明已刊，弱积分不授全域。新四元数全时间证：curl二次分子/正平方分母，Bernstein凸锥与非零下界，实际有限步/全空间须重读；匹配两阶时间导或一次选定端flat钟。另证当前真dY的Πexact(ω×dY)流：Dirichlet守恒、Cayley真位置弧与强curl/div时间积分控Gram；总能量不授点度量。真实有限核的Z⊗R³全SO(3dimZ)轨道保指定jet，各相能量守恒；一权材矩可达球/球面及最小有限转角已证，另作真实候选，未声称就是点角速度子流。完整g/reach/幅仍开。
 
 ## R940C：原显式参照g与真零法力返回
 

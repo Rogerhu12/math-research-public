@@ -109,3 +109,5 @@
 - [两有限Green旋转的真实零返回](notes/2026-12-01-r940b-two-finite-green-rotation-fields-on-the-true-positive-frame-motions.md)：真实两支完整位置保留，齐次四元数在各实际时段继续。
 
 - [保留环带的三十次闭纬空间更新](computations/r935-h42-thirty-spatial-updates-on-the-retained-tangent-integrated-annulus-20261201.md)：同f2ee本支达66空间+1登记，全部连续条件仍未达到。
+
+- [真实有限能量轨道上的全材矩](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：新增保jet的SO(3dimZ)构造和达到阈值的实际有限转角。
