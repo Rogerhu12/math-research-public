@@ -96,6 +96,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H120无条件全六阶厚闭输入](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md)：中央W2真极系数+完整2–3–5正配对，经三真实matching保3/13/5、两detuned宽同work符号与单pole同侧过零，再保谱解析化得实际固定g W1–6。全初reach>.1D/短时独像非零；未证宏幅、收敛级数或固定非零载g精化，后续新实算绑定各ε独立g。
 
+- [B1真正定矩阵回传](notes/2026-12-01-r940b1-positive-spatial-matrices-on-both-actual-endpoint-returns.md)：46754306346/15546093560，新2657373722204ns；wide真四网η1.750046、严材/D上1.422647/独像1.072776，工作.1D上曲率7.88e6。另体η1.790664；old三网对new四网flag不可称同网单降。实际初D的全时厚仍待证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

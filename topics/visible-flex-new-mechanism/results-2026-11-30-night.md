@@ -646,3 +646,5 @@
 - [真实W2极系数与局部三模正积分](results/R935-a-signed-quadratic-pole-coefficient-and-a-resonant-cap-with-positive-two-three-five-work.md)：远帽匹配前置严格条件。
 
 - [无条件厚解析同g完整六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md)：仍需非零固定载精化与宏延拓。
+
+- [两实际B1正定物理矩阵后态](notes/2026-12-01-r940b1-positive-spatial-matrices-on-both-actual-endpoint-returns.md)。
