@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 16:29:45 UTC / 2cba8b458f3ee9fe69057238cf420a1d65f37835**。
-私库最近实际终端 pull 为 **2026-12-01 16:29:45 UTC / 3f0614d77ae73e343834b8287ea9fedd01ef8d5b**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 16:29:50 UTC / f8e78dfcfbcdc836df952cf38a2c9fad9b3cd3ee**。
+私库最近实际终端 pull 为 **2026-12-01 16:29:50 UTC / 33828b3e7a0b4b74296c1ac43d657c5f0e47c4a5**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H84新八次g真6/6](results/R935-returned-secondary-mode-and-two-endpoint-families-on-the-octic-material.md) 46664106136/15498889077，新971468407252ns，ga5741028…，两支各真6不合计；η.135314/.317682、整D上2.390224/2.503115、严材比.146480/.106143、真半径κ1.34935/1.94857/球负。k13真λ−.654814与第五−4.101994非近零根；middle1473胞未证。旧H79完整2/2/3与原谱/费用保原档，接这两全q另求自由空间后继。
+[H91八次g真2/2/0/6/2](results/R935-five-returned-rational-trajectories-of-the-octic-material.md) ga5741028…、46678594053/15509006477；五支不合计，原完整父各真2/6、η.163842/.549397、严材.139584/.068906、whole球均负。末print1815120551283ns非保存终费，H93读同档closing/prep；原H84真6/6与971468407252ns保原note。接真完整2/6自由双材钟。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 

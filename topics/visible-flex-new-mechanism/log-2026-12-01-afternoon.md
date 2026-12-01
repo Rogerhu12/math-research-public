@@ -475,3 +475,12 @@ g_f=g0+4fD_e u_s²/(3γ)，D_e≥a_e²ρ²与γ>0给f=1时内伸长≥γ/4；同
 finite_angle_ultra独立全文交叉核44bb4e六件与Observed/Recharted/TimeBands/whole_end/material_point依赖，未见阻断；根采用此独立核读并检查数学限定，不重复增设审批门。新的固定g由实际强端真7档之原初位置一次geometry(1,False).copy()/reference确定，后续所有端XYZ/材图均不改变它。原q和25图（旧4+新21）完整SHA绑定，旧wide-g输入独立保存。
 
 两端确实自由并分别付位移，正角图P²+正floor、两正交真有理轴及隐式逆的全两迹；每个图同时固定全部原材幅/像幅标。原D上加2δ0，两个幅界各扣两端位移。源未把换g冒充达标、未把有限正图密度当全材误差证、未冻结已知坏初接触。
+
+
+## 2026-12-01 — H91原八次g真2/2/0/6/2分别回返
+
+<!-- reviewed-publication-key: r935-five-actual-octic-rational-returns-and-their-separate-directed-endpoint-bounds -->
+
+根完整核真实job142753307585五条ACTUAL_OCTIC_FULL_RATIONAL_NUMERATORS及官方上传：run46678594053/head46dd43255a03889b25503baaa96a2512e074410d，官15509006477/346559B/SHA91f125e29a4639e05cd8101d871d9c378f4deed42c185f1faf9f31fb1f6300da。原固定g a5741028…与所有donor位移不变；五条实际新更新2/2/0/6/2逐支列。
+
+原父0完整自由η.16384208、样κ1.02019406、严材.13958441，原父1完整自由η.54939690、样κ1.18132765、严材.06890618；各自wholeD重定τ后球均负，sampleD材比不作证。原protected第五支0次不误称完整新父。最后1815120551283ns是保存前print，不编造closing；后续恢复脚本读取同一hash summary.json和restore.json并打印精确末账，原H84和donor费用另保。
