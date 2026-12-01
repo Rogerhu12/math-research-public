@@ -103,3 +103,9 @@
 - 4288唯一run46737835154/job142966454929已完整成功：20:27:17.767554→20:28:19.054596，wall61.287051461999994s/0/RSS104156KiB/stderr0；2246B精确stdin写闭。全5源度8/32/32/33/32、全160列、32实际S边/395消元/六父ordinary返回/6082检查；证书66238013B SHA e140bf69e5e13be49fd0ac537c50ff5a93eb353a24b50bd99a830591dcab60fa仅/tmp。完整小回执保，成功不播；全J_M闭合正文4290接续。
 - 私库run46736357687/job142961190760于20:20:29.138111→.386890实际pull exit0/read04f83ad0…，README未变/QUEUE唯一准确/main clean/index1133B；safe小回执无私正文/PAT。S32前20:27:17真pull/read3fd7e735…两README未变。20:51新本机环境恢复又断开，旧子agent/临时内存中断；已刊与immutable源/回执恢复，三个Astra ultra agent继续原任务，不重做已刊数学。
 - 三大FIRST元数据文件只删JSON行首缩进：固定原blob和kind/number或session/registrationNumber，全部JSON值/非缩进字符保，旧数学不执行；publisher仅把format检查泛化为明确键值身份，缺键即拒绝。完整旧results索引归档，新索引保最近30项及归档链；无结论或失败边界删除。
+
+2026-12-02 05:05 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4290完整原排除稿a33872c61a707e003fab444fb07f681ac60c644f（14721B/308，SHA9aba1beb…）将唯一61.287051462s/0/6082检查的全五源、160列、32真实S边与六父DAG写成原普通恒等。全160列扫描rank32、395操作；证书66238013B SHA e140bf69…只/tmp，小回执已4289保存。
+- 明确六cofactor h_P B_P+h R_P、c'_0+h R_K及四C_d c_i；保R8²的PK交项与真实N4平方，不付K一次。实际EV/三mean全部ΔD/Δd/ΔF/odd平方、两个评价端点与旧单位误差按固定有限差商回返；新cofactor≤876以w900正清，再六支持几何和普通合成1。
+- 同原J_X上只得u_B M_B+u_C M_C=1；单M不全图反，𝒟/Xi条件不迁。全部原P16/N11/五mean/15Gram、onceδ、最后Z、m/γ/κ及λ忠实秩二层均保，必要时常数系数投影返原环。4282/4284共同M0旧必要核转已闭历史，成功不播，继续真实M开图。
+- 私库20:55:14实际pull --ff-only --no-stat/read5edcb05c…成功，README未变/QUEUE目标唯一准确/main clean/index1133B，run46743066365/job142985179008小回执保存；下期限21:55:14。4289已真实20:56:06读60c9ef15…两README不变，metadata纯缩进保存656408B，所有值和非缩进字符不变。
