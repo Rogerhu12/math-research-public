@@ -98,6 +98,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938整转真15](notes/2026-12-01-r938-fifteen-normal-changes-of-the-translating-sphere-and-the-remaining-interior-extrema.md)：46664084310/15503327149，15/159/30、新2051585148398ns；同两网η.804740/κτ3.976160/球3.694736→.785004/3.052585/3.004518。新峰t.744/.744/.81，最大g点两谱1.365798/1.785004均需缩；初D≤3/5和原端位移扣额后的严材/像均保，接实际15有序maps做双主切/法向共同空间改形。
 
+- [R935两横截材钟](results/R935-two-transverse-material-clocks-and-a-genuine-volume-moment-of-a-closed-elliptical-shell.md)：h1=1−3Ht(1−t)、h2=1+K²t²ᵐ两正真分母，H高度/K横坐标；固定非圆闭纬seed全段嵌入，真三阶体矩J′≠0排全O3整像轨道。五组独立1…9 XYZ分子及原首速保支同求，Gram完整时间多项式进入GN/有限四次步；全材g、reach、.3D仍待。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
