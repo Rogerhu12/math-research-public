@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二整互补：真实b列五P-jet唯一恢复与全分量mean首一二次** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md)。完整1168行纯证，旧ell_b头/有限逆保全nil，真实K列/支撑/四曲线双向；29完整余行及全尺度。恢复列不含X，双self全费使三mean共同首一QX扩至整分量，33行同一free2环境及原Nw一次，不复计已消费P2、不称全图有限/空，0执行。
+
 - **整个p0的完整N6/N7、两实际K列唯一恢复与全高P/N普通压缩** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md)。完整636行纯证，C00/C01交项及原P5父费全保；旧头恢复两列最后系数，八RNC/双自项/r2C/真实BC边付款。全齐次节点差把高N归单N8、高P归八行，25显示余源连原尺度/支撑与全P16/N11/五mean双向；未称有限/空，0执行。
 
 - **311整交差平方零层：原m/p单位、P2两头覆盖与完整高PN偶奇桥** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md)。完整768行纯证，原六低费+4188/4205证书给整𝒟0上的m/p；真P2两个头普通1及实际ell/F恢复。保非零T1、偶块mean偏差、完整N2/E2和原P16/N11的十六行/所有HiHj厚度。未称纯基有限、整图空或把nil取根；0执行。

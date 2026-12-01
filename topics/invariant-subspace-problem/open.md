@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-pzero-full-N6-N7-4225-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-full-b-column-4226-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4223严格总和二互补分量的整临界二重层得到非零保留位置必要式；全图仍开。** [完整921行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md)接4216四CRT与[4219 Djet开图](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md)。临界Δρ0只保Djet²0；原P3=T30+Djet W3及4Djet²=Δρ+4A P2hat给T30²完整普通源，不取T30=0。P1恢复ρb时矩Ev费及跨块系数额外Ev LE分开保。同一真实xb的Fb=κ4−ρb*κ、Db=(B²−4AC°)κ−4AΛκ3、Hb=Λκ2+Mκ3+Nκ分别返P1、Δρ、T30；Λ旧单位，tb只得(tb−tb°)²，原P3耦合仍保。固定Db/TDb/T²Db/Hb²四列、从10到4七步正乘伪除及adj(C)e0，给detC原普通来源；H=K44未付，全H0/降头/nil保，无根/norm/新头逆。实际w=3变帧K、u=1,v=3及xb/xc/xd=1/0/3的mod7完整表给detC=4，故必要式在保留基u,v,xc,xd,w非零；未称独立于其它位置/mean源、有限或空。Djet开图4219三真实jet恢复、同点X首一QX/原Nw一次行与全35行仍保；整临界图保三条Djet耦合、高P/H/四mean/四RNC/自项二次费及原公共三次尺度。只取同一A+XB不拆零系数，ℓ1/最高头均未付。继续不反Djet的实际b列全P1…5恢复及所有高源，不重开旧JΦ/冻尾。
+**4226严格总和二整互补分量已唯一恢复真实b列，并将原mean首一二次扩至全分量；原相容仍开。** [完整1168行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md)接4216四CRT，不倒Djet。原Ev修正保DP差，五个P1…5均以旧ell_b=3(2u−3)/(2r²)头依序恢复Bj；固定六项有限逆保任意nil，ell_b分母至多9。K^-1全列、Gamma_b实际像、xb、四RNC及完整self平方双向返；余10P+11H+4mean+4曲线共29行，另保Ev/定义/支撑/公共三次。P2已用于恢复B2，不再计独立rho二次。阶梯性给整Zb*不含最后查询X，四偏导为−2D*/ell_b且不倒D*。保i四低查询后真实Gflat=G0+2XH，i/b两个self及mean全部交叉费保；三个rest mean仍以旧单位组合给QX=X²+aX+b，无新单头/norm逆。原Nw为ell0+ell1X，ell1未付，完整无逆norm保双零厚面。辅助33行只除同一QX为AF+XBF，不拆系数；初始free2仅相对u,v,c1,c2,c3,rho,xc,xd,w，物理商非free且未称全位置有限。原实际chi/公共三次/γw、全部尺度和高P/H继续同点。4219开图及4223整临界Djet²/T30²三K/正乘adj非零必要式仍保；继续全高H/mean/真实曲线相容，旧JΦ及所有冻尾不重开。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 
