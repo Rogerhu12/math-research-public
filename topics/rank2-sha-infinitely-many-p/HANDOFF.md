@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，13:41:55重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。13:09发表前全账户已知至少73未完jobs（两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，13:54:32重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。13:44:30全账户已知至少67未完jobs（两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-fixed-st-two-katz-criterion-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original137-one-marked-hida-katz-branch-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-fixed-st-two-katz-criterion](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)：固定ST测度A(−1)=真Y，A²=固定代数p-unit×两native Katz。原MC使A′(0)非零或Y/p unit⇒整个原Sha[p∞]有限；后者等价固定原微分δ₂^(p−1)f(i)恰一位p。无穷p测试未知。 正文2cdf7a95893e222b65f69238d9c74781815dc494；执行端不可用期间依根8/17以Contents小文本发表。
+[original137-one-marked-hida-katz-branch](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)：固定一次k和非零B_k，真实marked ordinary Hida族经θ^k的J_p满足J_p²=单位×原单Katz；原增广阶=2ordJ_p。J′_p(0)≠0或vJ_p(−1)=1足付原全Sha有限；无穷p仍待。 正文97378f9b8aafc3d93ed8cbc07d3463760d445cf3；执行端不可用期间依根8/17以Contents小文本发表。
