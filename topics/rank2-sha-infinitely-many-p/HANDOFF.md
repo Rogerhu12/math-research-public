@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:00:21 UTC，main d86a4d51937055c1974fa01bc4a9b3f131031f2b。
-私库：2026-12-01 02:00:21 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
+公开：2026-12-01 02:00:23 UTC，main 12f463da9f897c8a54b1a8125698832aeef227b1。
+私库：2026-12-01 02:00:23 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -53,3 +53,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 [complete-neutral-margins-and-kernels](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)：同一同步local选择下，F_loc/T=D₀=k[x,y]/(xy,Q)δ、F/T=D₀⊕k²_+；全norm=p²W+pZ，d_N=j_N=0。每mixed H的整个WC核恰两Xi，whole norm slice=πQ_C；全G的整个WC核亦恰两Xi。
 
 [essential-second-cohomology](results/R1084-the-essential-second-cohomology-of-the-full-neutral-point-lattice.md)：全M_N在所有cyclic上限制零的H²恰负k²，由实际ordinary共同负像i_*S₂的两个transgression生成；原点分除的双线性χ⊗Xi映射同k₂乘法，无非零decomposable核。
+
+[both-pure-axis-ordinary-groups](results/R1084-both-inactive-axis-specializations-equal-the-true-ordinary-faithful-selmer-groups.md)：任意选素前固定b，两pure faithful轴的同一完整图核都等于真A_C∨ Sel_{p^b}，长度be+4；深Ps regular和两个旧三链冻结覆盖全部点及π²余类，pure t深tester条付全部旧local。

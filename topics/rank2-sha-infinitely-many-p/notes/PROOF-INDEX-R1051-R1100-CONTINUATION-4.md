@@ -327,3 +327,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一同步local选择下，F_loc/T=D₀=k[x,y]/(xy,Q)δ、F/T=D₀⊕k²_+；全norm=p²W+pZ，d_N=j_N=0。每mixed H的整个WC核恰两Xi，whole norm slice=πQ_C；全G的整个WC核亦恰两Xi。 [完整证明](../results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)。
 
 已证明：全M_N在所有cyclic上限制零的H²恰负k²，由实际ordinary共同负像i_*S₂的两个transgression生成；原点分除的双线性χ⊗Xi映射同k₂乘法，无非零decomposable核。 [完整证明](../results/R1084-the-essential-second-cohomology-of-the-full-neutral-point-lattice.md)。
+
+已证明：任意选素前固定b，两pure faithful轴的同一完整图核都等于真A_C∨ Sel_{p^b}，长度be+4；深Ps regular和两个旧三链冻结覆盖全部点及π²余类，pure t深tester条付全部旧local。 [完整证明](../results/R1084-both-inactive-axis-specializations-equal-the-true-ordinary-faithful-selmer-groups.md)。
