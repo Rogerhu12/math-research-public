@@ -61,3 +61,9 @@
 按根规2新增.github/administrative/visible-larger-run157的完整行政源/manifest/未激活首启模板，以及两个Run157 workflow，使公开原预算计算可在完整科学六件就位后真正启动。科学六件147960B仍为待刊完整原包，当前无实际Run157 run/PID；模板空S/A且拒绝启动。逐time续算、整parent、双README每次pull检查及NFF恢复均保原契约。另.github/publication仅新增完整历史字节恢复模块及相应普通CLI发布分支，科学输出未移出题目录以绕容量。
 
 本条公共Actions真实CLI pull于2026-12-01T02:30:58.326540+00:00至9434f8b3a0061ab8f100a6a2bfa28cf37e5bbed8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET170-Run143 — Astra-larger-e4e2a2bf-20261126
+
+原三份完整first-hand notes和原request均保留；公开runner用完整12958B字面字段恢复源重建42711B派生汇总，逐字/SHA/Git相等后只退该汇总。原11科学源参、全部数值失败及未知范围不改，旧unpublished writer未找到的事实明确；新源不冒旧源。新增.github/publication/retire_derived_terminal.py只负责该完整原件恢复与普通CLI退件，支持本题容量而不更动科学预算。
+
+本条公共Actions真实CLI pull于2026-12-01T02:55:00.548947+00:00至1666d2738802eeb64b7afd799028ab945ea9eb07后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
