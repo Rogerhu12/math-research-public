@@ -210,11 +210,11 @@ function level(o,rows,goal){
 
 
 
-function pointWitness(o,step){
- const t=.2187667887667888,n=16384,k=step% n,circle=trig(n),m=1,cs=[],sn=[];let err=0;
+function pointWitness(o,step,t=.2187667887667888,keepPosition=false){
+ const n=16384,k=step% n,circle=trig(n),m=1,cs=[],sn=[];let err=0;
  for(let a=0;a<=40;a++){const tab=circle[(a*k)%n];cs.push([midpoint(tab[0])]);sn.push([midpoint(tab[1])]);
    err=Math.max(err,up(tab[0][1]-tab[0][0]),up(tab[1][1]-tab[1][0]));}
- o={...o,T:{m,n,cs,sn,err},physical:o.physical.map(g=>({...g,c:g.c.map(()=>0)}))};
+ o={...o,T:{m,n,cs,sn,err},physical:keepPosition?o.physical:o.physical.map(g=>({...g,c:g.c.map(()=>0)}))};
  const i=o.spans[2].findIndex(p=>p.a<=t&&p.b>=t),a=rawRows(o,5,i,t,t,false),z=a.z,
    [I0,I1,I2,T0,T1,T2]=a.out[0],dat=groupsSpectra([o.chart],z,o.T,true),d=dat[0][0][0],
    uq=dat[1][1][0],uu=add(one,dat[1][2][0]),qshift=add(z.q,d),seam=R.lookup(o.ref,5,0,0).q;

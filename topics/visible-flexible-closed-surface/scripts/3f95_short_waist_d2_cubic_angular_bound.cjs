@@ -23,7 +23,7 @@ function cubicAngularBound(nodes, degree) {
     const row = nodes[i < 0 ? -i : n - i];
     return [row[0], neg(row[1]), row[2]];
   }
-  let maximum = -Infinity, fullNorm = 0, difference = 0;
+  let maximum = -Infinity, fullNorm = 0, difference = 0, fourthDifference = 0;
   for (let i = 0; i <= half; i++) {
     const row = nodes[i], plus = directional(row), minus = directional(row.map(neg));
     maximum = Math.max(maximum, plus);
@@ -31,10 +31,19 @@ function cubicAngularBound(nodes, degree) {
     const left = reflected(i - 1), right = reflected(i + 1);
     const second = row.map((value, j) => sub(add(left[j], right[j]), scale(2, value)));
     difference = Math.max(difference, directional(second), directional(second.map(neg)));
+    const l2 = reflected(i-2), r2 = reflected(i+2);
+    const fourth = row.map((value,j) => sub(add(add(l2[j],r2[j]),scale(6,value)),scale(4,add(left[j],right[j]))));
+    fourthDifference = Math.max(fourthDifference, directional(fourth), directional(fourth.map(neg)));
   }
   const secondTerm = um(.125, difference);
   const wholeNorm = up(ua(fullNorm, secondTerm) / down(1 - loss));
-  return {upper: ua(ua(maximum, secondTerm), um(loss, wholeNorm)), wholeNorm, maximum, difference, loss};
+  const d2Node = down(1-up(step2/8)), d2Average = down(1-up(step2/6));
+  let remainder = um(loss,wholeNorm);
+  if (d2Node>0 && d2Average>0) {
+    const averaged = up(up(fourthDifference/d2Node)/d2Average);
+    remainder = Math.min(remainder,um(9/384,averaged));
+  }
+  return {upper:ua(ua(maximum,secondTerm),remainder),wholeNorm,maximum,difference,fourthDifference,remainder,loss};
 }
 
 module.exports = {cubicAngularBound, directional};
