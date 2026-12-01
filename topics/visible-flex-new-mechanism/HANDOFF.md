@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H75真四阶与H73新材](results/R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md) 原46608818879/15467462605八中心有理界均0<r<1/20，后半H<0与ff′>0排9/11/13及10/12/14/16/18正则核，无新科学重算；偶5/7据频8预算勘误。精确b3*/q*同一g两相全极W1–W4、全Gram O(t⁵)，短程厚>.1及中心化三矩严格像变，仍无宏幅。H73六件50d1沿固定谱逆八次式选择另一个binary g后续三真3/9/5完整父及两新相；原空间费489872231585ns、实5work−5.927/−6.021只属旧g，见[原返](results/R935-two-polar-fourth-order-errors-and-the-measured-fifth-order-works.md)。
+[H75真四阶与H73新材](results/R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md) 原46608818879/15467462605八中心有理界均0<r<1/20，后半H<0与ff′>0排9/11/13及10/12/14/16/18正则核，无新科学重算；偶5/7据频8预算勘误。精确b3*/q*同一g任首相全极W1–W4、全Gram O(t⁵)，短程厚>.1及中心化三矩严格像变，仍无宏幅。H73六件50d1沿固定谱逆八次式选择另一个binary g后续三真3/9/5完整父及两新相；原空间费489872231585ns、实5work−5.927/−6.021只属旧g，见[原返](results/R935-two-polar-fourth-order-errors-and-the-measured-fifth-order-works.md)。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
