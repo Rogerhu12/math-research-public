@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:15:04 UTC / 1e4ed03136f8d98d9a3a499c847a063e8111482f**。
-私库最近实际终端 pull 为 **2026-12-01 17:15:04 UTC / e7f17802c72e7a765f7a4f202f199eff04bdd31f**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:15:07 UTC / a8191b0e34f4299c115c91079e5280356d22d6c0**。
+私库最近实际终端 pull 为 **2026-12-01 17:15:07 UTC / e7f17802c72e7a765f7a4f202f199eff04bdd31f**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -51,7 +51,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md)及全部原费/全材料条件保note；η.123712/κτ1.09157/球正亏，材.052522×sampleD，未成。
 
-[C25真返为刚参照](notes/2026-12-01-r940c-complete-winding-choice-is-the-rigid-marked-reference.md) 46625469817/15491630297，5缺格+final新12234239177818ns，旧未存尾仍unknown。真17提议选index10/gain1/九权[1,0,…]、winding0，实际Fβ=QβZ+bβ，故δmat=δE=0；η4.22e−15不算柔性。官pose和完整原参考六迹直接恢复，后继另施真实宏幅XYZ并保大形种，不再优化刚解归零。
+[C180真0/两实坏体](results/R940C-actual-return-of-the-periodic-bend-and-180-spatial-coordinates.md) 46668094973/15514996276，116筛/6全union/0保，新6145228594878ns，原count25。真85样材.311817×sampleD/η1.033390/κτ684.385；真47像float.394048但材.196304/η3.348163/κτ51.159；两形分存不可混幅。原C25刚参照η4.44e−15/δ=0及旧尾unknown保原note，接两真180XYZ/native场。
 
 ## R938强初g与整转g：分别接真实末态
 

@@ -38,3 +38,12 @@ finite_angle_ultra全文核d87b39的五源及旧三基础接口；terminal_bvp_c
 fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/temporal/witness_budget：官15512649451/SHA31e90…的5保/24新图/128试/2636111744675ns，先15原图/2051585148398ns另账，按真顺序39图复合全部六迹及两短弦moment，旧g/q及每代两网原峰原时刻恢复。新F=x+v φ(E(x−c))，二元φ=½uᵀHu χ1χ2，整数四元数架除2^30保证Ev=0；真原点φ=dφ=0、J=I，源g不变，II精确增(n·v)BHBᵀ。Cholesky谱clip和B逆/投影因子公式根另逐式核实。
 
 所有当前实体伙伴都实际复合；伙伴rank1只在两真lateral芯内才精确消源法弦，其他仍作方向、不冒已消。两端真梯度及∫(1−t)/∫t Hess完整，±1/±2分片后的加权被积degree≤11，GL8只给相同浮实体伴随、不冒有向连续证。新lift全严格内时，旧端图仍扣原witness预算，每个新候选再读三Gram、κ和双序球；没有据局部clip或全空间同胚宣reach≥.1D。
+
+
+## 2026-12-01 — C180真0与85宽体/47像体两个独立坏候选
+
+<!-- reviewed-publication-key: r940c-zero-accepted-updates-and-the-two-distinct-spatial-alternatives-after-180-coordinates -->
+
+根全文核de353c note和实际job142715483891末JSON：run46668094973/head1014d67ffb98d414c36f3c307caf7415810982c0，complete=true/accepted0/screened116/shortlisted[0,2,26,25,85,47]，新独占6145228594878ns。原parentη4.440892098500626e−15/κτ.8075251348790663、浮材约5.5e−16×sampleD/image0，是已登记刚参照，不是宏柔性。
+
+额外独立规则后真85η1.033389675944521/κτ684.3847964236608/ball违规.9333864762089865、材浮下/sampleD.31181729291721805/image0；真47η3.3481631093732727/κτ51.15915147849739/ball违规.895063489602432、材/sampleD.19630416679315435/imagefloat.3940479477254968。sampleD均9.661193086664724，不是整D上界；两形的幅不得合并。官15514996276/195831B/ZIP0005874225408242ed17dbb972d1ee90806d967d7f86cfab8068fb8bf6146985在17:04:51正式完成。新返完整参数分别续；原祖各费和旧未登记tail按原unknown保留，未接受形不加物理parent数25。
