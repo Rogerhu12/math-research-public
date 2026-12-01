@@ -90,6 +90,25 @@ export function restoreCompletedAdministrativeSharing(doc) {
         return row;
       });
     }
+    if (Object.keys(value).length===1 && value.ended_admin_git_pack_rows) {
+      const [sourcePath,form,options]=value.ended_admin_git_pack_rows;
+      const original=expand({ended_admin_original:sourcePath});
+      if(form==='pack') return original.registered_before.map(r=>{
+        if(!/^pack-[0-9a-f]{40}\.pack$/.test(r.pack)) throw Error('Invalid original pack identity');
+        return [r.pack.slice(5,-5),r.objects,r.bytes,r.index_sha256];
+      });
+      if(form==='index') return original.before.records.map(r=>[r.index,r.objects,r.pack_bytes,r.index_sha256]);
+      if(form==='backup') {
+        const [prefix,backupSuffix,reportSuffix]=options;
+        return original.files.map(r=>{
+          const stamp=r.path.slice(prefix.length,-backupSuffix.length);
+          if(r.path!==prefix+stamp+backupSuffix || r.completed_report!==prefix+stamp+reportSuffix)
+            throw Error('Original completed backup association differs');
+          return [stamp,r.sha256,r.bytes,r.report_sha256];
+        });
+      }
+      throw Error('Unknown completed Git metadata form');
+    }
     if (Object.keys(value).length===1 && value.ended_admin_rows) {
       const [schemas,rows]=value.ended_admin_rows;
       return rows.map(([kind,...cells])=>{
