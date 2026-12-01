@@ -217,3 +217,12 @@ Dq²wv非零时相锁v=rx exp(3iα)，真四投影等价P=P′=0；五次多项�
 根全文核0fac9200并亲读run46720641258/job142904789672四条RETURNED_PAIRED_OPEN_PATCHES及最终fee，headf576dad67a9e19fa716bf5fe52a7f6b1e5da4165。官15531051727/539162B/SHA256 c8d991cd250aff0615ec5dba9417bd9469ab54f70bb8c6e68babdaef4057f23e；新2041986052059ns，旧四态1905811770919ns另记；同冻结g8d119a6e265cde426e86611ad8d29efbf5c33ba99adb5348ee8a4836213fa32c。
 
 旧8/7/6/6实际各新7/7/3/3；前两leg片1+2/2+1，held[η,κτ]为[5672.43766,54122.42369]/[15860.15534,506421.70205]，原命名峰/伙伴仍κ19298/22041；后两0片、仅真XYZ更新，heldη.64199097/.71257870、κ1.92426445/1.85484414。四条有号ball gap仍负。独立33×71+两极/两腿各15载荷，半径用本次整D上导尺；四wholeD与严材分数逐条核日志，均<.3。像flag false/true/false/true，仅保存的原导数条件或新端像严下所覆盖范围，不将false判为零、不将有限样比当严格全比。
+
+
+## 2026-12-01 — Helix真9后同入射六迹的整步长可行区与真末幅
+
+<!-- reviewed-publication-key: r938-four-sources-for-full-feasible-line-steps-after-the-nine-helical-gauss-updates -->
+
+finite_angle_ultra唯一完整核4件及所需旧frame/moment恢复，最终只核c16→fc0ddf修正：训练网原gain·delta(step)换成与其它网/存档相同已舍入trial组重新计算六迹和GL4/8矩，去掉不一致cache；cfg b139e75f/WF8b71d808同步。根核最后cfg/WF准确绑定官15528937532/507764B/086ac9a1、真9/34/9/2149956251292ns、qa1115c9，原19组126标量完整还原。
+
+记K=|Tu×Tv|²、S=(Tu×Tv)·H、T=tr(adjG S)、d=detS、k=α²K²；K>0时k±d≥0及(k+d)²−α²KT²≥0恰等价两主曲率帽，零a同式且度≤16。双谱trace/det与双序法球同一实际单步多项式；浮根/可行区只作候选，真双网全物理时段重读并逐改末重证材料/整像，两者未过不得留。新binary系数全空间扰动导上<1才给该步真实双Lipschitz，不能据此跳过完整族reach和机器精度g。
