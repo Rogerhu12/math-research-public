@@ -12,7 +12,7 @@
 
 ## 执行端中断、恢复与发表
 
-根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
+根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
 
 10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，16:08:58重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:06:35全账户补全两大run的93/48个jobs页后已知83未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
@@ -46,18 +46,20 @@ ordinary p split KI、χ137=−：原二阶unit·WγW′仍待Wγ。换研究p�
 
 同一deep inert U=C L_j、每mixed D中固定负点Z地方均norm而全局非norm；δ_DZ∈whole usual Sha(A_C/D)[p]。原J/p^j在t全p支数组单射，唯一constant socle正而Z负；若δ_DZ=p^(j+1)η，构造真实Sel_{p^(j+1)} norm preimage，经s−1与Sha(A_C/K)=0成真Y，再整多项式(p−N)/(s−1)消p，回同数组矛盾。因此δ_DZ不p^(j+1)可除，CT真有限阶检测；这是辅助A_C，未证明原ξ非可除。
 
+同一pure L_i直到顶i=a，原ξ仍非零：末度p norm-kernel点的真(h−1) Kummer在Fr_t²零，若ξ成点则下层点余值正unit，与p^a冻结及norm矛盾。old-strict usual S_i的socle仅res x且t值非零，故整个S_i=k res x。于是全部旧fiber联合检测MW/p，N_(C L_i/L_i)M=pM、真格直和；整个通常限制核恰k res ξ（所有i≤a）。
+
 ## E219：较小原扭曲地方
 
 E219:y²=x³−219²x exact rank2、Sha[2∞]=0。K−23类数3全3/73/32/非水平q−1标记已付；E73和cubic λ参考首矩unit，原Γ差仍未知。真det1 kernel可调unit，指定Gaussian θψ^(κ−1)在任高权倍数列无限非零，但权零阶未证0。权零G有4(p−1)真简单极/Miller式，每深p^a极度≤4(p−1)J（a≤p−2时J=a），仍无全Γ和非零。[全部原标及旧档](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)。
 
 ## E389 与其他原门
 
-E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A⊕A∨=k¹⁰、A=k[[x,y]]/(Q,m³)；负usual S=k²⊕(Z/p²)²、pS proper两线。第五块全usual norm交恰L=kµ+pΓ，旧正交J+D；ν及真正p²根都非任何该M的usual norm。须原同N whole usual源迫再除或新基域输入；formal群、上层六维辛因子不闭主门。
+E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第五whole norm交L=kµ+pΓ，ν及真正p²根不在旧M之norm。须同一N的whole usual源或新基域，formal辛模型不能闭主门。完整原格及其他原门保open/旧档链。
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-unramified-finite-norm-obstruction-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-pure-deep-whole-usual-kernel-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-mixed-unramified-finite-norm-obstruction](results/R1082-a-fixed-negative-point-fails-the-global-norm-in-every-mixed-unramified-extension.md)：同一mixed unramified U/D：负Z地方norm却非全局；usual δ_DZ在整个辅助Sha中不p^(j+1)可除（顶层亦然），给真CT有限阶检测。原ξ在good D仍存活，不能换成其非可除性。 正文70580af0ebc8678cf23de5112e0e197f7f2e3005；执行端不可用期间依根8/17以Contents小文本发表。
+[original-pure-deep-whole-usual-kernel](results/R1082-the-only-usual-class-lost-from-each-pure-deep-layer-is-the-prescribed-class.md)：原ξ在pure L_i一直存活至顶a；old-strict usual S_i=k res x，CL_i/L_i整norm=pM、真点格直和，整个usual Sha限制核恰同一res ξ线。 正文acd70c4aa1bd0b354c51285457ff909e05305328；执行端不可用期间依根8/17以Contents小文本发表。
