@@ -13,6 +13,11 @@ spec = importlib.util.spec_from_file_location("original_run", here / "3f95_r262_
 P = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(P)
 B = P.B
+# Both new root READMEs add the December 1 interruption/backoff rule.
+# All subsequent literal pulls must still match all three reviewed files.
+B.RULES = ("7995ed481ede27c17bd5bc67b80604612403a328",
+           "0fcd0958b4c11d310601a8add083087d6c038b90",
+           "ed9da425aff9f33396e31bb43abfdf086c20f3f7")
 
 
 def prove(source, out):
