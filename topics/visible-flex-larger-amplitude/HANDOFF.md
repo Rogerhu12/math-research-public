@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T07:22:36.188734+00:00在公共Actions临时partial sparse clone真实git pull --rebase至58a1d38198c4789d0ed53c4fedf4e9b8677ed854；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T07:22:39.210731+00:00在公共Actions临时partial sparse clone真实git pull --rebase至472605047fa4b4756dcaa39d8beaf7e9d0cc2c73；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -62,7 +62,7 @@ root于2026-12-01T07:22:36.188734+00:00在公共Actions临时partial sparse clon
 
 
 
-- Run158实际S=A e60877cbff16c65cc24cad2903319a8ec06de575；首launch子C ec0d1d3596bfd0b19df258d4d3bc382447ae624f，bootstrap46588007737/job142438549273 success并实际CLI派发design46588052099。十二原job均已运行，原D1/2/3→onefreeze→F1/2/3→全audit不变；未有达标结论。完整身份/原证见notes/2026-12-01-run158-original-twelve-branch-launch-and-run157-frozen-progress.md。
+- Run158原S=A e60877cbff16c65cc24cad2903319a8ec06de575，design46588052099十二分支均完成；原协调07:12:03实际派发refine46596424172，冻g08aab08f…实际记录21866B/SHAa3aeec95…，原note完整28378B已读。原F1–3及全audit继续，不把冻g或job成功当达标；详[实际冻结](notes/2026-12-01-run159-original-twelve-branch-launch-and-run158-frozen-progress.md)。
 
 
 
@@ -76,7 +76,7 @@ root于2026-12-01T07:22:36.188734+00:00在公共Actions临时partial sparse clon
 
 <!--run157-original-report-read--> Run157实际原audit 46591744290已整取合格小原报告，逐字路径/身份见[原件receipt](notes/run157-original-reports-46591744290/original-retrieval-receipt.json)；未重算、未凭job绿灯判达标。
 
-- Run159完整独立输入已发布，尚待实际首启：六新文件加三逐字旧Python依赖，完整九件闭包；两帽/整回程自由，s=.090开始可调先于.100基形弯曲，保真平面标记接环。真实五点含反射下界比较同初像连续D上界；12原D→一次冻g→原F1–3及全audit预算不减。详[完整合同](computations/run159-free-cap-joint-frozen-metric.md)；执行身份后记，不把prepared当达标。
+- Run159实际S=A bab735a6d7d488932ee7488bfeceec4d433ee1fb，唯一首launch子C61d1080e0affccd3ca1c73e96c8fd1e30609a82b；bootstrap46596906594/job142468163942 success并07:15:55真实CLI派发design46596944893。十二原worker已运行，完整源/预算不变，尚无冻g或质量结论；详[真实首启](notes/2026-12-01-run159-original-twelve-branch-launch-and-run158-frozen-progress.md)。
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull f9d59a8057ed6395a1e7afb3f7dbc3433c57d62c
 
