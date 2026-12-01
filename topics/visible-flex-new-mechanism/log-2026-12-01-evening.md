@@ -223,3 +223,12 @@ finite_angle_ultra独立全文核e2c97四件与原sample/EdgeData/MarkedField/re
 根全文核a9e11cda与实际job142831728210，17:26:33 ACTUAL_ROTATION_WORD_POSITIONS为0、6.664840563616172、6.664840563616172、836479137100。官15515284062/1156425B/SHAe18d861d7f89516f3b27bd40df8a62da921334d0efcb0f7ad07e04a05f817113成功上传，headbd19469dab3c39bfad680ca8cf4eefe4645ba89a。原material889aa8ff的record3四真空间更新、双腿/全部旧标签沿源接，真实candidate仍全XYZ，不用不选当类别不可能。
 
 真实ARCHIVED_SEVEN_BRANCH_EXCLUSIVE_NS=2745663715883，先前最后print2745663601053不是closing；旧shared/source实值一致，新旧费用分列。本轮最终stdout只给combined objective及选择数，没有个别Gram/κ/球/两O3数，note明确该限制。此后改变输入，避免重跑同一word。
+
+
+## 2026-12-01 — 螺旋11后真projective14及原整D两幅
+
+<!-- reviewed-publication-key: r938-fourteen-actual-projective-helical-shape-updates-and-their-separate-amplitude-bounds -->
+
+根全文核7320f83note及actualjob142829249388最终R938_ELEVEN_TO_PROJECTIVE_HELICAL_SHAPE：run46693879712 attempt2/head02a7c08b6be3242c67260ecfc1dc0eb12505cf15，14/84/21，transform05900ac06087131fcab79498849c3a0c26de65ec049f53b5ca531241f5869303，新独占1563128482755ns。官15518105972/486016B/SHA68ceeb89c25e89bf729d68ba847e1a4bf397bda9f92b33f4605160f1ddc911cc。第一attempt仅HTTP503拿档失败，未做科学，不重跑已付实体。
+
+原同网η1.0792960813→1.0551496682、κτ1.8675246993→1.8558067513、球1.7951273206→1.7902197502，新三峰全1；下谱.2674793847→.2595419161位geo.9771287401/physical.9808459172。真材1327957322295921/4503599627370496、始D上431093894299819/448600744132608，sameactual material_proved True；两独立实际像证各1/524288/56终位。有限回读不冒全时g/曲率/reach，继续实体末端控制。
