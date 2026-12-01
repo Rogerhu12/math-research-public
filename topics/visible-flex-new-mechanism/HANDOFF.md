@@ -29,7 +29,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
-[H77四支真9](results/R935-four-actual-closed-bicycle-continuations-on-the-two-frozen-materials.md) 46624784055两job，各原4/7、9/10分别+9（1实种+8修形），独g/全q/原费保留。官档15475006261/15474139272；末stdout242495362140/290087287040ns，最终存档账待后继顺读。最佳严材.253023，四支η.332/.359/.284/.278、G误差.143–.262，真实拟合未守理想G；κτ>1/球负。接实际闭圈全位置和新空间自由，不能借理想变换恒等式，三Gram/宏幅/厚未成。
+[H77真9→H83直接纬积分](results/R935-conformal-centering-and-direct-integration-of-the-actual-material-latitude-tangents.md) 四真实父15475006261/15474139272各[9,9]、两独g/旧史保。七件5799d9用原角有限Fourier的无原子切向测度，共形中心后的理想整纬G恒；实际固定161角/15步/零模去除再积分，同一位置直接传两径导，无径重拟合。两作业各两父真三网/17负载、321角全速差浮读/全3Gram/各自整D与两O3端弦；不能把理想G授实际离散。旧最佳严材.253023，宏g/厚仍开。
 
 [H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086，g83d13766…；实际q/费/odd谱及首速矩保原note。η.244709/严材.156717；middle reach/D保守下界.0898不足仅未定，完整族未成。
 
