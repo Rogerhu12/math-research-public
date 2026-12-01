@@ -1,6 +1,6 @@
 {
   "schema": "run160-unit2-three-original-small-reports-reader-input-v1",
-  "status": "INACTIVE_PREPARED_ACTUAL_ORIGINAL_ARTIFACT_BOUND",
+  "status": "ACTIVE_ACTUAL_ORIGINAL_ARTIFACT",
   "independent_branch": "visible-larger-run160-unit2-original-report-read",
   "original_scientific_source": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
   "original_admin_source": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
