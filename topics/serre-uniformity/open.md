@@ -26,17 +26,19 @@ R1688 原角数H在合条件q|b、p²|q−1的真Miller配对及−6u_q𝒱读�
 
 ## 原最低型的完整整格门
 
+[R1713](results/R1713-original-weight-two-torsion-Selmer-group-and-full-isogeny-derivative.md)在同一真实权二比值、固定Weston例外外，付H_f¹(K,V)=H_f¹(K,T)=0及全部挠Selmer群W/(S_p)；各p^j层长度min(j,v_pS_p)。原同余W/(η)沿实际全局类嵌入，余长v_pS_p−v_pη，未预设反向R=T。所有2/3未歧条件、真实本原商与未取赋值Tsuji比均保；v_pS_p本身≤(1/6+o(1))p。S_p又恰为原Q₋全部p+1核枝的χ(C)加权Vélu判别式导数，权2(p−1)，不是指定L_y深轴非零。
+
 [R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。
 
 R1685实际Zp整下降和Fp公共数字、R1687真高权CM首p、R1689有向二层ray前驱已完成；全Hecke、companion/G★与wild除p顺序、浅/两导零/Weston例外均沿前态和原文保留。高权迹相容不替代1705的真实权二型。
 
-[R1706](results/R1706-original-Hurwitz-two-digit-carry-and-finite-deep-coordinate.md)对同一物理z(v)的积分给首p²分母以前的整窗；p=6k−1时准确保留F₀=f(t)A(t^p)+t^(5k−1)E(t^p)的异常进位块，E常数由Wilson显式给定。原G_d成为安全权n=(k−1)p+2k的完整多项式系数；在Fp[T,t]/(T^k,t^p−T)中等价两位读取及导数式。与1705合得p|η所需的同一系数零，未证明其恒非零；指定u_d仍待。
+R1706 用原z(v)积分保 F₀=fA+t^(5k−1)E 的异常进位块及Wilson常数，将真G_d写成安全有限代数内指定系数，未证恒非零。[全文](results/R1706-original-Hurwitz-two-digit-carry-and-finite-deep-coordinate.md)及逐字前态保全部系数、尾界与导数等式。
 
-[R1705](results/R1705-original-weight-two-CM-congruence-and-deep-Hurwitz-vanishing.md)在原固定Weston有限例外外，以实际权二good-Hecke同余邻点造有向非裂Ribet格。固定权四Selmer消失给c_R(U_d)≠0，原潜在BT型经DS/CEGM给c_R(U_s)=0；同一五平滑全局单位的互反关系遂迫p|η⇒[z^(p²−3p)]℘=0，深度一亦可。实际深分离支的完整楔积化为u_d/u◦_d，分母单位；指定u_d非零、浅支及两导零仍待。未用高权表示替代真实权二型。
+R1705 在固定Weston例外外，由真实权二Ribet格、DS/CEGM另一有限轴及五平滑全局互反付 p|η⇒G_d=0（t1亦可）。深分离原楔积因而是u_d/u◦_d，分母单位，指定分子、浅/两导零支仍待。[全文](results/R1705-original-weight-two-CM-congruence-and-deep-Hurwitz-vanishing.md)及前态保真实型和原whole/p顺序。
 
-[R1701](results/R1701-original-fixed-seven-division-Kummer-symbols-and-exact-local-leading-pairing.md)固定α=2+√−3的七平滑，原θ=ω/λ射线类由V_j=(x(P_j)³−a₇)⁻¹直接给出。真实corestriction/Mackey把每个惰ℓ的原C_ℓ写为Δ₂/〈Fr〉的加权有限域幂符号，仅除|Δ₁|，允许p|f而无1/f。原整奇窗ρ聚成M_ℓ，保全部G★得同一H(x)∈pO及H/(pCℓ₀)=−x·N。另在实际LT坐标以截对数及Steinberg顶层锁定深轴尺度−s₀A/(νσ₀(d_p)^p)，故[z^(4p−4)]℘为单位。此单位只校准原泛函；指定H(x)/p非零仍待。
+R1701 七平滑实际ray类的全Mackey有限域符号无1/f，允许p|f；同ρ和全部G★给H(x)∈pO及原两行。精确Hilbert配对尺度付G_l单位，仅为泛函校准，指定H/p非零仍待。[全文](results/R1701-original-fixed-seven-division-Kummer-symbols-and-exact-local-leading-pairing.md)及前态保根单位/符号。
 
-[R1698](results/R1698-original-ray-wedge-local-conductor-and-two-equianharmonic-Hurwitz-coordinates.md)在原固定权四晶体型中逐CEGM轴确定本位导子恰a=(p+1)/3。原p点经严格整Lubin–Tate坐标U^(p²−1)=p，先取整范数再取log，固定五平滑的全局单位线精确为G_s·ε₁t+6G_d·ε₀t^(a−1)，G_s=[z^(3p−5)]℘为单位，G_d=[z^(p²−3p)]℘保零支。非OK格的商判别式恒等由完整正弦积直接证明，未误用理想范数。原指定两行的负值为(u_d−6G_d u_s/G_s)/(u◦_d−6G_d u◦_s/G_s)，分母单位；仍须证实际加权分子非零，不能用导子或浅系数单位代替。
+R1698 原LT/CEGM轴及先Norm后log给G_sU_s+6G_dU_d，G_s单位且G_d保零。指定商为(u_d−6G_du_s/G_s)/(u◦_d−6G_du◦_s/G_s)，分母单位，完整非OK正弦积/整格见[全文](results/R1698-original-ray-wedge-local-conductor-and-two-equianharmonic-Hurwitz-coordinates.md)及前态；不以浅单位代指定分子。
 
 [R1699](results/R1699-original-integral-odd-short-window-and-whole-CM-Artin-row.md)从同一半平移b↔s得到正/负奇多项式tV+Vrev、V+tVrev；t+1在q₆阶3且首单位，用整复合逆和二项式平移在模p²完整恢复两分子，仅需奇槽≤9m+4、9m−4。转置得到完整CM核的真实整ρ，不减companion或逐项/p；原总向量L_y=K(x₊J_CM L◦+x₋Σρ_NL_N)−p(x₊G★₊+x₋G★₋)L◦在共同根属pAλ，/p坐标恰负原两行，与R1692同一向量。其本位全局单位商非零仍待；浅支与两导零保留。
 

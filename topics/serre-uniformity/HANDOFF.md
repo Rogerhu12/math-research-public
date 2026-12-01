@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：27ba2b691aa70655c9d855782aec4665bba43a3a**（2026-12-01 07:50:35 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：74f12769814f38f76f0cb48e15cce2ca5cf6ea69**（2026-12-01 07:56:13 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 07:48:54至d5c62d9e1de239a4913ead71cf3a9f02511dfff4，两README相对23e27b600a024a8a4f5e82971302d71f22a92bec空差异，完整实际日志已读；run46601453186/job142483415231，[回执](notes/2026-12-01-actions-rule-pull-receipt-0748.md)。13068 blobs/110622722B/无超限MD；距前次41分44秒。下一次真实pull≤08:48:54（计划08:30）。
 
@@ -16,21 +16,23 @@
 
 ### O1/O4：原共同根的指定整格测试
 
+[R1713](results/R1713-original-weight-two-torsion-Selmer-group-and-full-isogeny-derivative.md)在同一真实权二比值、固定Weston例外外，付H_f¹(K,V)=H_f¹(K,T)=0及全部挠Selmer群W/(S_p)；各p^j层长度min(j,v_pS_p)。原同余W/(η)沿实际全局类嵌入，余长v_pS_p−v_pη，未预设反向R=T。所有2/3未歧条件、真实本原商与未取赋值Tsuji比均保；v_pS_p本身≤(1/6+o(1))p。S_p又恰为原Q₋全部p+1核枝的χ(C)加权Vélu判别式导数，权2(p−1)，不是指定L_y深轴非零。
+
 [R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。
 
-R1706用原z(v)积分两位进位保F₀=fA+t^(5k−1)E；首p²分母前的安全窗将真实G_d写成Fp[T,t]/(T^k,t^p−T)内指定系数。异常块、Wilson常数及导数式完整已付；未证该系数或指定u_d非零。所有式见原文/前态。
+R1706 已保真实两位积分的异常进位块 F₀=fA+t^(5k−1)E，给G_d完整有限系数；未证它或指定u_d非零。
 
 R1705已由真实权二邻点的Ribet格、DS/CEGM另一有限轴和固定权四Selmer消失，证p|η⇒G_d=0，深度一也可；实际深分离支原楔积化u_d/u◦_d，指定u_d非零仍待。固定Weston例外、whole在I除p/野Norm及浅/两导零条件见原文和前态。
 
-R1701以α=2+√−3七平滑将原θ射线类写成Δ₂/〈Fr〉加权有限域符号，无1/f且保p|f；同真ρ/G★得完整H(x)∈pO及H/(pCℓ₀)=−x·N。截log与Steinberg顶层校准深轴、给[z^(4p−4)]℘单位；仅泛函尺度已付，指定H/p非零仍待，原常数/ζ和全部Mackey见前态。
+R1701 七平滑真ray类及全Mackey（无1/f）付原完整H(x)∈pO、深轴配对尺度和G_l单位；指定H/p非零仍待。
 
-R1698已按原严格整LT坐标、先Norm后log读出五平滑单位线G_s U_s+6G_d U_d，G_s=[z^(3p−5)]℘单位、G_d=[z^(p²−3p)]℘保零；CEGM精确轴和非OK格正弦积均已审付。一般局部商仍为(u_d−6G_du_s/G_s)/(u◦_d−6G_du◦_s/G_s)，原whole/p、野层再范数及浅/零支不变，详见前态和原文。
+R1698 实际LT/CEGM轴与先Norm后log给五平滑线G_sU_s+6G_dU_d，G_s单位，G_d保零。一般指定商及原whole/p、野层顺序全部保原文/前态。
 
-R1699已以原半平移的整奇左逆恢复完整ρ，保companion/首p位，将两行与全部G★合成同一L_y∈pAλ；先在原I内whole/p，再解野层、范数，本位商非零仍待。完整式、单位因子和两导零分支见前态。
+R1699 同一半平移的整奇左逆保companion/首p位和全部G★，合为原L_y∈pAλ；/p是原两行，指定局部商非零仍待。
 
-R1692固定权四Weston/DFG与BK给原切向非晶体、同向两层类群零、实际局部商秩一；R1689的θ=ω/λ对偶平滑不与λ全局单位混用。R1693实际低次C±及三CM全常数项、R1699整奇左逆保全部12d_T^K、companion及首p位；先whole合计后在原I除p，旧独立不代指定核非零。
+R1692 固定权四Weston/BK付原切向非晶体、两层类群零及实际局部商秩一；原高常数、CM周期和先whole后在I除p条件详原文/前态。
 
-R1678/73 的完整τ(DT̃)/p−B★+A★Z先全P后限I，三CM/SS/fine尖、12d_T⁴、critical、高尾、旧period与companion均保。R1674第二whole含g,w,g₂,w₂,c_hLȷv、ηL³ȷv；R1672的非恒零母和指定支两行独立不代实际根非零。R1679未商I/pI的两首carry消，完整Fp数字条件N^p−ND^(p−1)=0仍保全部pure/mixed槽。t=l、t=l+1、l=1等不擅丢第三源。
+R1678/73 全τ(DT̃)/p−B★+A★Z、R1674第二whole及全部CM/SS/fine尖/companion保原文/前态；t=l、t=l+1、l1和两D零均不省第三源。
 
 ### O0：两个原Möbius点、独立指标与固定Mordell群
 
@@ -60,4 +62,4 @@ R1671三整Tate塔、h1/h2、Sha可除部分、R1669/70辅助支撑及共同κ�
 
 O0–O6全OPEN。四固定CM域不代全部无CM E/Q；R1594/1600密度零和o(√T)不代有限。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，pins沿open/归档/outcome，不重跑扩扫。O2/O3全部Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093及h3/h4量词保留。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不套非整EDS；旧JKP/Zhang立方CM排支已撤，Selmer/Sha/类群下界不自成矛盾。
 
-root每条结论独审单推，非快进立即并最新父头/规则再推成功。R1680重复旧R1420/R1625已撤；R1692–1710已逐条独审推送（保编号非时序）；1713全torsion BK群冻结 b460a131c9744691146761ac57f60edf99f32372，双独审通过待根核；1711真p高度、1712阶一中心支、1714原R=T续作。继续指定CM核本位向量非零及两真实类后的全局矛盾，不以导子/维数下界收尾。下次真实pull≤08:48:54（计划08:30）；原生恢复核763a73cf与stash，环境中断续纸推/API。
+root每条结论独审单推，非快进立即并最新父头/规则再推成功。R1680重复旧R1420/R1625已撤；R1692–1710已逐条独审推送（保编号非时序）；1713全torsion BK群已全文审推；1711真p高度、1712阶一中心支、1714原R=T冻结待根核、1715浅同余整饱和、1716三真实p高度组合续作。继续指定CM核本位向量非零及两真实类后的全局矛盾，不以导子/维数下界收尾。下次真实pull≤08:48:54（计划08:30）；原生恢复核763a73cf与stash，环境中断续纸推/API。

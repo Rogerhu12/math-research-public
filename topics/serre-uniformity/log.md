@@ -81,3 +81,10 @@
 ### 2026-12-01 07:48 UTC — 每小时真实拉取
 
 - run46601453186/job142483415231实际部分clone及pull成功，head d5c62d9e1de239a4913ead71cf3a9f02511dfff4；两README相对23e27b600a024a8a4f5e82971302d71f22a92bec空差异，root立即读取完整执行日志。[完整回执](notes/2026-12-01-actions-rule-pull-receipt-0748.md)保两blob与完整tree盘点。距前次41分44秒，下次≤08:48:54（计划08:30）。原生07:49仍无环境，原本地与stash保留，按根规8/17持续纸推/API。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1713 原权二全挠有限群
+
+- [R1713](results/R1713-original-weight-two-torsion-Selmer-group-and-full-isogeny-derivative.md)在同一真实权二比值、固定Weston例外外，付H_f¹(K,V)=H_f¹(K,T)=0及全部挠Selmer群W/(S_p)；各p^j层长度min(j,v_pS_p)。原同余W/(η)沿实际全局类嵌入，余长v_pS_p−v_pη，未预设反向R=T。所有2/3未歧条件、真实本原商与未取赋值Tsuji比均保；v_pS_p本身≤(1/6+o(1))p。S_p又恰为原Q₋全部p+1核枝的χ(C)加权Vélu判别式导数，权2(p−1)，不是指定L_y深轴非零。
+- global全文及R1491原两列独审、O2 §§1–3独审、root全文和原物理导数终核。全H¹=Ec/Wc，局部有限商用本原b_ref而非假exp*整满，rW=S_pW后直接求E/W上的核；有限层始终取A的逆像条件。
+- 所有核的χ(C)权只消生成元依赖，未漏p−1；两次导数分别为base与fiber，12及负号遵R1491原式。未预设R=T，1714反向另审。R1710单推23e27b600a024a8a4f5e82971302d71f22a92bec；最新真实pull07:48:54，回执0117d6735eb035c6553b7580568fc5597f18f031。O0–O6全OPEN，无数学程序。
