@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1784](results/R1784-original-inert-Hecke-uniformizer-and-even-ramified-non-CM-orbit.md)在1783实际非零首退及vp(η_h^∅)=1下，原最小Hecke环由任一真vp(a_ℓ₀(F))=M的惰迹T_ℓ₀生成。二次扭给T=Zp[X]/(X P(X²))、P(X²) Eisenstein；除原CM型恰一非CM p进轨，系数域全歧偶次数，a_ℓ₀(g)为均匀元。原F所有好惰迹首位与该g逐项同一比例，估值为1或≥3；分裂迹差≥2。长度一为独立条件，s=M/vpη>1不外推。
+
 [R1783](results/R1783-original-bad-Gaussian-Honda-exit-and-two-minimal-non-CM-companions.md)对Gaussian D=pD₀的原最高mark，允许p|g_D。两好CM权h₋=(p−1)/2、h₊=(p+3)/2与原W同剩余标记；真Honda跳b=(p−1)h₋及CEGM两AH深度锁首退于负权有限线，ν>M才兼入正线。DFG空Σ最小变形给s>M必有原N(A_D₀)、权h₋+1的另一非CM新型同余；ν>M再迫正权同余。原惯性含2、精确导子/格/反射全保；不假定这些同余不存在。
 
 [R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
