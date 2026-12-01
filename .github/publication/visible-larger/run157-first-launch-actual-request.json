@@ -1,0 +1,14 @@
+{
+  "schema": "run157-first-launch-request-v1",
+  "authorize": "START_THE_COMPLETE_ORIGINAL_RUN157",
+  "source_commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+  "admin_source_commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+  "admin_control_ref": "visible-larger-run157-control",
+  "launcher_source_sha256": "60504f8204dd5d458c8fef5c59d61d9b1b1221c70bd4f9176b5a1d5c34a69e0b",
+  "packet_manifest": {
+    "git_blob_sha": "0de835fade9d3ef74cad0849c85404fc868806f6",
+    "bytes": 7051,
+    "sha256": "329c47bdf2cbea14eac71f28a9d636edf68ddb527b2b71bbd3841412bed290a7"
+  },
+  "root_fill_instruction": "After the complete packet is genuinely published to main, root fills the two actual immutable commits, points the dedicated control ref to the reviewed admin commit and changes authorize to START_THE_COMPLETE_ORIGINAL_RUN157. Root alone pushes this populated request to visible-larger-run157-launch. No scientific input, original budget or parameter is changed."
+}
