@@ -345,3 +345,12 @@ finite_angle_ultra已将此新作用接尚未触发的同一C宏观输入：另�
 terminal_bvp_cont已经全文核原六核1de005、single根a01995/fit7a9a增量，再核新rank2核7495bd及终fit4777ac增量；原MaterialXYZ/Rule/UnitSpeedBend接口也已读。true6jets原两宏形独立恢复，四tetra仿射权与10quadratic权partition1故inherited parent准确重现；每个全真实bend变体/每组common time权只组合真实Cartesian，无材料滑动。点态rank1四次与rank2ellipse/Procrustes两O2均回同实体全30或60权，秩弱处原自由XYZ继续。
 
 根全文核最后唯一新增WFf4de08：三官档15491630297、15514996276、最新15519317701各有全SHA/各独立路径，entry真实parent-run46702058799/parent-artifact15519317701/parent-digest0daee957...；不从旧85/47重启。所有旧九网/工作和留出伙伴及新增107+相角同q独立复读；初D全界与采样radius各有范围，未宣finite圈gap已成rigid-unlabelled证。真正新科学run从此完整末态作一次前向选择，不设新diagnostic或待祖证门。
+
+
+## 2026-12-01 — h0原真2后又真4及前费378952032386
+
+<!-- reviewed-publication-key: r938-four-actual-physical-updates-of-the-compact-reference-with-the-two-restored-endpoints -->
+
+根全文核807abdc及job142829563795实际R938_COMPACT_TWO_CONTINUATION_FINAL和分次两网读：run46699726784/head50af1a8fa1b99ad7eebc6d1e0bb9575ed4de45a9，4新物理（3pure/1coupled）、1materialmap、25→26、79试24访，exclusive646184566284；原failed h0真2旧费378952032386/42试15访实际恢复，不重算。q653f6afa6da53b6389075540ef892e837554afddd563393f236e32e96b8c2409，官15517467768/103550B/SHA24724333217b7043010ab639423b58b469eda7e993f75631110e82209c1ad94f。
+
+η1.81773547→1.78505007、κτ2.08327333→2.07969263、球1.98401748→1.97677376，真实末峰.875/.32/.22；minimum.45783836917880544、finite coincidences0。两端physical/marked displacement均0，原有向D/δmat/δE三分数与qualified true全在note，仍非连续g/reach。原初端κτ约1.658/球约1.685若继续锁定绝不可能达全时门，已将初/末XYZ同时放开要求交后继；新D和两幅必须随同体重取，不跨g承袭。
