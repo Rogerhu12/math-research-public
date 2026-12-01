@@ -157,3 +157,5 @@ true point-only转移把同域压回原degree p² plane，且所有projective方
 原指定Div ξ的β_x本身已得same-U/C真实inverse-z norm并cap，不再只有zβ_x norm。但其真CT dual因此survive；不能把另一target pencil的dual cap混入同U。两tailored planes合成后保原norm需新lift，原point trace成本不能自动吸收base X₀。[完整证明](results/R1082-the-negative-inverse-of-any-strict-original-direction-is-a-genuine-norm-and-capitulates-on-its-own-small-plane.md)。
 
 b=2同域inverse-z已可放预指mixed D；所cap各向同性subspace与该norm相容，未cap非正交dual，也未得到主目标。 [完整证明](results/R1082-a-prescribed-mixed-field-of-one-small-two-slot-pencil-supplies-a-genuine-inverse-uniformizer-norm.md)。
+
+原finite twist最低digit化为两中央jet的显式组合，必须继续证明无穷p的noncancellation/最低估价；单项、复正性、任意formal线性化都不代替这一频度。 [完整证明](results/R1082-the-first-two-resonances-of-the-actual-isogeny-row-are-two-central-cm-jets-of-linear-weight.md)。
