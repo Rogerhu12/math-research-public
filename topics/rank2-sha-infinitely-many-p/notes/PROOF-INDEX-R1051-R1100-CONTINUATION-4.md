@@ -357,3 +357,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同N六维正strict群的所有proper cyclic traces恰X(c0+τχc1)，τχ遍历k2 norm-one；全共同核为真mixed正两线，其每一真有限代表可取全部coefficient projections字面零。 [完整证明](../results/R1084-the-simultaneous-traces-of-all-positive-strict-classes-to-the-proper-neutral-fields.md)。
 
 已证明：在同一原N的usual WC中，规范真weight-four根满足xΓ(v)−yΓ(λv)=res Xi(v)^(2)；全正strict六维由负深1/2的odd differences生成。未给负P_N任何第二除法。 [完整证明](../results/R1084-exact-odd-differences-of-the-elliptic-roots-give-the-protected-divisible-classes.md)。
+
+已证明：一次真实第五块选择保原三完整横轨及四support局部脸，使三元Q/T1/T2为(2,3,3)regular；每实际cyclic conductor深仅2或3、whole faithful Sha被p杀。 [完整证明](../results/R1084-three-neutral-directions-with-a-regular-quadratic-and-two-regular-cubics.md)。

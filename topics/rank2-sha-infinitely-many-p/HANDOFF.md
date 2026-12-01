@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:32:26 UTC，main b5b5231a27825d66371d3e2717460186bdaf3c24。
-私库：2026-12-01 02:32:31 UTC，main 3ae690199f8438e9ee735b16e9fe036f288c20d5。
+公开：2026-12-01 02:37:27 UTC，main 3f68e60ee1bdbce5f00272d294bf64b87fbedb22。
+私库：2026-12-01 02:37:32 UTC，main 6d9e956f7a4cc7fcb1ac2597848e808ac25324e4。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -52,3 +52,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 已证明：同N六维正strict群的所有proper cyclic traces恰X(c0+τχc1)，τχ遍历k2 norm-one；全共同核为真mixed正两线，其每一真有限代表可取全部coefficient projections字面零。 [完整证明](results/R1084-the-simultaneous-traces-of-all-positive-strict-classes-to-the-proper-neutral-fields.md)。
 
 已证明：在同一原N的usual WC中，规范真weight-four根满足xΓ(v)−yΓ(λv)=res Xi(v)^(2)；全正strict六维由负深1/2的odd differences生成。未给负P_N任何第二除法。 [完整证明](results/R1084-exact-odd-differences-of-the-elliptic-roots-give-the-protected-divisible-classes.md)。
+
+已证明：一次真实第五块选择保原三完整横轨及四support局部脸，使三元Q/T1/T2为(2,3,3)regular；每实际cyclic conductor深仅2或3、whole faithful Sha被p杀。 [完整证明](results/R1084-three-neutral-directions-with-a-regular-quadratic-and-two-regular-cubics.md)。
