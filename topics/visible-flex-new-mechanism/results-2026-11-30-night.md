@@ -374,3 +374,5 @@
 - R938 [共材五十向三百试零保留](notes/2026-12-01-r938-fifty-registered-and-physical-directions-from-the-unchanged-three-change-sphere.md)：真实两份费用、原实体和独立严格障碍保留。
 
 - R935 H77 [真实纬线上的闭圈前后 bicycle 与全空间拟合](results/R935-closed-forward-and-backward-bicycle-transforms-of-the-two-actual-latitude-families.md)：完整闭圈证明、两实际固定材料的后继源。
+
+- R935 H76 [20真能量逆与σ∈[.73,1.4]的严格厚四阶材料族](results/R935-twenty-true-meridian-energy-gaps-and-an-interval-of-thick-cubic-compatible-ellipses.md)：完整实际有向回执及连续区间证明。
