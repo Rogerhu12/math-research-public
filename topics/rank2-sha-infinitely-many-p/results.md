@@ -135,3 +135,5 @@
 已证明：在同一最浅正则J和一枚检测u、Z的强惯性t上，若实际精度满足a(p−1)−r+1≥p−1，普通椭圆Selmer有限局部像为R·loc(g)⊕k·resZ，严格核为(R/z²)^(d−2)⊕k·resv_t；每个原负号通常Sha类都可用真点Kummer修正为同一严格代表。完整导数给横截像的p−2槽，Mazur–Rubin真实自对偶奇偶补最后一槽，从而整个横截Selmer为R·g_t⊕(R/z²)^(d−2)，其实际cor像精确为kv_t，与普通cor像ku独立。未把原短t的不足精度混作此完整结果。 [完整证明](results/R1082-the-full-transverse-norm-of-the-original-elliptic-selmer-group-at-the-marked-inert-prime.md)。
 
 已证明：保持已供应的同一短惯性t不变，借全部最浅正则父点的真有限张成选择J使u(t)、Z(t)同时非零。其首惯性导出v_t为非零正号通常严格类、B_J(v_t,Z)非零。对同一全部137标与双32旗的整点Y，原Hall分解和实际增广格给res_J v_t=κ_zC(Σ binom(−i,r−1)s^iY)，以及δ_J(v_t)在固定C_t上由实际A_J点表示；两向共用同一Y和同一类。坏素假设经原完整Kolyvagin消失真正给短Hall的z_C整除，再显式扣除整迹项使第一点同时具两条零范数。未借增强精度更换原短t。 [完整证明](results/R1082-the-specified-short-inert-circle-and-a-least-depth-regular-circle-give-two-integral-point-readings-of-the-same-derivative.md)。
+
+已证明：原完整超奇异Coleman两分支的每个系数及未变形临界值均满足v_p a_(i+sN)、v_p h_(i+sN)≥d_p−s（i=1,p）。Γ−1的整上三角作用提高混合估价一格，原global有限首行补齐缺因子，真LT对数与逆代换保此估价。前p项的指数母函数确由第二分点群的c、c^p两个真实加性角色给出；在同一完整Galois复形加真局部行，其首可存项是残核到余核的一阶Bockstein行列式。未证明该原行列式的非零频率。 [完整证明](results/R1082-integral-weights-and-the-two-additive-characters-of-the-second-gaussian-division-field.md)。
