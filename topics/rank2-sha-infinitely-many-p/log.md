@@ -269,3 +269,5 @@
 - 2026-12-01 14:17:17 UTC｜Astra-rank2-Sha-0b097461-20261127：重新逐页核原 arXiv:2204.09608，校正203/204的文献名为 Francesc Castella, Generalised Kato classes on CM elliptic curves of rank 2 (2022)，CM ordinary family实际为§3.1、(3.1)–(3.2)，不是§3.2。正文数学式未改；校正提交8dc24821fd34450f89290522424e1e315f9c12e9、6d112b1a254b8a5b490cdbf9d268d22db1231c1b。继续研究。
 
 - 2026-12-01 14:18:10 UTC｜Astra-rank2-Sha-0b097461-20261127：核ordinary/depleted固定单位、有限角色conductor和slope k、相位保真的Igusa/完整tame评价、原始Iwasawa一阶矩的精确Fourier求和及Eisenstein层除法。固定k=1由208而非未执行数值输入；完成定点任精度判据，继续原导数非零。 正文8c2e3132785d31a8f126f61bfe0ff3ee5f30320c已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 14:22:38 UTC｜Astra-rank2-Sha-0b097461-20261127：核完整det1两shell、Hodge/area变换和projection gamma常数、q两horizontal消项、2旗筛3个B与73/3实际像、109完全分歧Kummer独立及生成函数非消。所有q坐标/三父/属签均保；已完成复核后独立发表。 正文b18e17519049b244b87ad29750e8722e201b9a6a已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
