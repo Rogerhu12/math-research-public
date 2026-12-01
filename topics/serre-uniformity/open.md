@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原全局点与实际局部输入
 
+[R1722](results/R1722-original-reverse-flex-Hurwitz-lattice-and-strict-negative-denominator-mass-gap.md)在单反向包不p饱和的假设下，原三挠整关系付真实Hurwitz四元数格；两反射的全p+1核列表按Γ₀(3) Hecke轨等分布，真混合向量的精确积分给C=√6{log(2+√3)+√3log2}/(4π)<½。逐全部上位求和无群阶损失，故μ(N₋)/logB≤2C+o(1)<1。任意大r/p的全负支遂迫该指定包p饱和、四方向全pⁿ像；一般不饱和候选另须≫p个实际偶重正位，两CM指定标量、各>p⁴/16。不假L分裂、不假实际素位等分布，完幂本身仍未排。
+
 [R1719](results/R1719-original-two-packet-divisibility-and-many-double-scalar-denominator-primes.md)若两个原四维切线格均不p饱和，真共同次数≤64域上固定负位三维盒给μ(N₋)≪r²p^(-1/3)。除O(1+r²/p²)外正位均为两个CM的指定标量、m_i偶且L分裂；真六列还原核各承μ≪r²p^(-4/3)，故原Z须有≫p^(4/3)个不同此类素数，每个≥p⁴/16。单反向包不饱和已由ERS奇重位和G约化阶r迫r²≫p³log r，故r≳p^(3/2)√log p；这推进实际饱和窗，但任意大r仍留。全三标记同步亦排除1704条件例中的跨号位。
 
 [R1717](results/R1717-original-reverse-flex-packet-and-two-Bernardi-pairings-over-one-quadratic-field.md)把反向四flex点放到同一E₀，逐位得H₀,A的分母份额为½log_p B。s>0时H₀,A−2H₀,F=a/(36x_A²)+b/(30x_A³)+O(p^(4s))恰深2s，(H_A−H_F)−(H₀,A−H₀,F)=b/(18x_A³)+O恰深3s。原L=Q√(D_AD_F)在奇重分母分歧而H未歧，两包在同一E₀^(D_A)(HL)为相反二次本征空间；Q₈付真实八维直和及两个标量Gram。至少一四维Bernardi配对非退化；H_A=H_F时八维全部非退化。尚未推出这些高度必须为零或原指定局部失配。

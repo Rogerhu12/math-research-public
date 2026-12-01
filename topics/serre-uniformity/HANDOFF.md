@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：7433b229ef67b89d70e5de5d7eabaf5b5503e4c6**（2026-12-01 08:57:26 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：e55132791722a31cbecc8243f9cd25a081b4810f**（2026-12-01 09:03:56 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 08:30:29至ccb657fb262adb0850d292639eaea8128fc4b4b0，两README相对41be4160ee2f0a4eadd5809f152775dc134bd670空差异，完整实际日志已读；run46607554526/job142504103630，[回执](notes/2026-12-01-actions-rule-pull-receipt-0830.md)。13077 blobs/110731459B/无超限MD；距前次41分35秒。下一次真实pull≤09:30:29（计划09:10）。
 
@@ -31,6 +31,8 @@ R1698–1701保真LT/CEGM、五/七平滑原ray、全Mackey无1/f、严格奇左
 
 ## O0：原全局点、两包与无界指标
 
+[R1722](results/R1722-original-reverse-flex-Hurwitz-lattice-and-strict-negative-denominator-mass-gap.md)在单反向包不p饱和的假设下，原三挠整关系付真实Hurwitz四元数格；两反射的全p+1核列表按Γ₀(3) Hecke轨等分布，真混合向量的精确积分给C=√6{log(2+√3)+√3log2}/(4π)<½。逐全部上位求和无群阶损失，故μ(N₋)/logB≤2C+o(1)<1。任意大r/p的全负支遂迫该指定包p饱和、四方向全pⁿ像；一般不饱和候选另须≫p个实际偶重正位，两CM指定标量、各>p⁴/16。不假L分裂、不假实际素位等分布，完幂本身仍未排。
+
 [R1719](results/R1719-original-two-packet-divisibility-and-many-double-scalar-denominator-primes.md)双包不p饱和时固定负位三维盒给μ(N₋)≪r²p^(-1/3)；除O(1+r²/p²)外，正位均为两CM指定标量、m_i偶且L分裂。每个真六列核组μ≪r²p^(-4/3)，故原Z有≫p^(4/3)个不同此类素数，各≥p⁴/16。单反向包不饱和已由ERS奇重位及G约化阶r迫r²≫p³log r、r≳p^(3/2)√log p。任意大r仍留。原完整三标记同步排1704跨号条件例，该预算本身保持。
 
 [R1717](results/R1717-original-reverse-flex-packet-and-two-Bernardi-pairings-over-one-quadratic-field.md)反向四flex的分母份额½log_p B；s>0时H₀,A−2H₀,F=a/(36x_A²)+b/(30x_A³)+O(p^(4s))恰深2s，(H_A−H_F)−(H₀,A−H₀,F)=b/(18x_A³)+O恰深3s。L=Q√(D_AD_F)在原奇重位分歧而H未歧，两包同一扭上为真实八维相反本征直和、各Gram标量。至少一四维Bernardi非退化，H_A=H_F时八维全非退化。1716同域迹、2/3常数及真sigma首项保原文；未推出高度必零。
@@ -49,4 +51,4 @@ R1709/1710分别付原反向/正向Möbius点完整整数本原、有理挠零�
 
 全部原探针DONE不重跑：R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗，完整run/job/source/outcome pins沿open与归档链。O2/O3全部Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093、h3/h4量词保。O5 R907 artifact404不按摘要重造；O6导子无关小素门仍开。
 
-R1692–1721及1723已逐条独审单推（编号不表示时序）；1722单反包Hurwitz格负份额临界已冻续审。O1续原whole/u_d；O2续大r真整格；global续全部非CM的O6/实际整表示，不能用四CM成果冒总目标。root独占main，非快进即时按最新父头/规则续推；R1680重复撤出。O0–O6全OPEN，持续工作。下次真实pull≤09:30:29（计划09:10）；原生恢复核763a73cf与stash，环境中断续纸推/API。
+R1692–1723已逐条独审单推（编号不表示时序）；1724全部非CM首整退出、1725物理period短窗、1726奇部格与大除数续审。O1续原whole/u_d；O2续大r真整格；global续全部非CM的O6/实际整表示，不能用四CM成果冒总目标。root独占main，非快进即时按最新父头/规则续推；R1680重复撤出。O0–O6全OPEN，持续工作。下次真实pull≤09:30:29（计划09:10）；原生恢复核763a73cf与stash，环境中断续纸推/API。
