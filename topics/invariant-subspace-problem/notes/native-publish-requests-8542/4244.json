@@ -1,0 +1,38 @@
+{
+  "number": 4244,
+  "message": "ISP 4244: recover strict sum-two p=0 model and prove nonzero pure position constraint",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-pzero-position-4244-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-pzero-position-4244-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4244 strictsum2准确p0已真实rest pencil/全24恢复、χ≤2及尺度≤144 Artin纤维，正乘Z=σ⁵χ/整48 norm给非零纯位置曲线，未有限/空；4241三低头整厚层闭，p开图/全部高P/H/mean/RNC/尺度续。4243整I+(𝒟,ell)闭，整𝒟0只付ell，V等旧条件单位不迁；一般311其余图开。成功/旧冻尾均不播。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4242唯一61.94487917800001s/0/RSS904196，原17/正清/hash全返；[小回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。临时目录丢失后13:05重建partial clone/真pull，源hash均保。私库13:05:54.940806真read7a67c6e2a7bb20acb398f9ba17f19b066be5a28a，根/QUEUE准确，持久sparse-index1031B；此前超时/丢失未算成功，旧失败范围保归档。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4241严格总和二",
+      "**4244严格总和二准确p=0已有完整真实恢复及非零纯位置必要式；原相容仍开。** [1449行完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)接4241整D=(p²,pq,q²−tp)普通1，在准确I+(p)上付q。实际五次c/d极式给a(z),b(z)，三rest列落在Kw^-1(e1+ρe0)的真实pencil；Hankel行列式是原幅度/三点差旧单位，整三次全部6个有序根与v/j2的两完整二次构成24元恢复。θ=(ωc−ωd)/(3ωb)、v²(1−θ²)=2及j2²完整返原；i列A+χD、四RNC/全P/H/四mean与自项/尺度/全部Ev和定义费双向保。保留位置/τ底的Artin纤维规范≤48、η³=χ后物理≤144，不计底维。整σ0全24 norm非零由共同aρ极点120证，正清给R∞(ρ)及该面≤72degR∞；σ²厚层≤288degR∞。一般新Z=σ⁵χ、FZ=Z+σ⁵W(P(qZ))保原EZ/全部有限差；全24再添整首一Z二次(泛域a2只adj、所有分母最终正乘)的48范数，在σ0准确为Norm24(R2(A)/a2)、全24×两根极点96，故非零纯C(σ,ρ)∈I+(p)。所有分母零面及原重数保留，两primitive同点正乘运输；只把保留二维位置底限制至多一维，未证原图有限/空。4241既成D(p)/D(q²−pt)真覆盖、p开图/J7仍保；本p0全部8高P、11H、4mean、4真实i-RNC及原尺度共同相容继续。全部成功与旧冻结数学输入不播。"
+    ]
+  ],
+  "indexEntry": "- **严格总和二 p=0 的真实 rest pencil、完整物理恢复与非零纯位置必要式** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)。准确p0由4241付q；三rest整三次6根×v²×j2²、i列/χ与全部原27源双向，任意位置Artin纤维规范≤48、含实际三次尺度≤144。新正乘Z=σ⁵χ与原P内容、完整24再添两Z根的48 norm，σ0全支极点96给非零纯C(σ,ρ)∈I+(p)，所有泛域分母正清保零纤维。仅位置必要曲线，未证全部有限或空；全文0数学执行。",
+  "logLines": [
+    "4244完整稿blob a02e6861c63883f962f72029da60f17d1b73de73，37340B/1449/SHAfed57e68c91d26037709a05a95a59ddc67861b595054c80ee492eb6f2589a906。前1201逐字e0866655…/SHA3ba9b8ce…已全文核，新增§14逐式核(78)/(83)/(86)/(93)/(94)；0数学程序/import/AST/pilot/FIRST。环境丢失后按前1201及§14原文本恢复，完整bytes/SHA一致，不重做结论。",
+    "准确I+(p)由4241三头整厚层普通1付q；实际c/d五次给rest pencil，原Hankel=幅度/三点差unit使整三次全部有序6根回原，真实ω/θ及v²、j2²两整平方恢复权和Γ，i列A+χD与4 RNC保。同点8高P/11H/4mean/4RNC及全部self/Gram/BN/halfweight/γ6−χm3/Ev/raw定义费给完整双向；只位置Artin底后规范≤48、尺度≤144，τ仍自由。σ0全24/极点120正清R∞及σ²厚层界保。",
+    "一般纯位置不是把σ0特化硬外推：D=σ⁵B，Z=σ⁵χ、FZ=Z+σ⁵W(P(qZ))有整原P/EZ三次差商。全24泛代数乘法adj首一化R2(A+ZB)，保持两根组成整48；a2的Norm只泛域用，所有分母连最终det分母按固定顺序正乘。σ0 B=−6K0^-1e0/q、a2=−36/(128²q²)、FZ=Z，norm=Norm24(R2(A)/a2)全支极点96非零。故纯C(σ,ρ)普通入I+(p)，不反σ/χ/a2、不删零分母纤维；两图真变帧正清，保留位置底至多一维而非全位置有限/空。",
+    "4243已原生推main238aae2c25c3036bc54756ab5d5c46fdeb66c957/12:56:13.546538，2NFF均即pull--rebase再推，末真readf9a9859296434dfd6a4c1349fbd7fb749f205241/12:56:06.624103；题198552909B。12:58真read56ba06a21ae7d827f7666816a7938f2f1fb903f9后临时目录丢失；13:05重partialclone/真read4a1a280f1c3cd1f556832fa32b19336e6333af3c，根7995ed4/题5fbd905未变。私库持久sparse-index修复曾把index108MB变1031B，但12:58:43→12:59:28认证pull超时，未冒成功；仅helper分支747c7c85780ec6a3d1225b897f432f64a22ca468改只读入口为持久sparse-index/干净ff-only，main/QUEUE未写。一般311/strictsum2/原ISP继续。 新只读run46652703067/job142660834360实际13:05:54.738162→13:05:54.939462真pull、13:05:54.940806 read7a67c6e2a7bb20acb398f9ba17f19b066be5a28a，根ed9da425未变/本题QUEUE准确/clean，index前后1031B；此前超时导致间隔超过小时，全部失败时间保留，不伪记成功。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md",
+      "localSource": "/tmp/isp-8542-native-drafts-20261201/geometry-pzero-rest-pencil-pure-position48-draft-8542.md",
+      "sha256": "fed57e68c91d26037709a05a95a59ddc67861b595054c80ee492eb6f2589a906",
+      "bytes": 37340,
+      "gitBlob": "a02e6861c63883f962f72029da60f17d1b73de73"
+    }
+  ]
+}

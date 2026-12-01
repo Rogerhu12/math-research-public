@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二 p=0 的真实 rest pencil、完整物理恢复与非零纯位置必要式** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)。准确p0由4241付q；三rest整三次6根×v²×j2²、i列/χ与全部原27源双向，任意位置Artin纤维规范≤48、含实际三次尺度≤144。新正乘Z=σ⁵χ与原P内容、完整24再添两Z根的48 norm，σ0全支极点96给非零纯C(σ,ρ)∈I+(p)，所有泛域分母正清保零纤维。仅位置必要曲线，未证全部有限或空；全文0数学执行。
+
 - **311整个交差平方/交边零层普通排除及 ell 在整𝒟0的原逆** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-entire-ordinary-exclusion-and-ell-inverse.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-entire-ordinary-exclusion-and-ell-inverse.md)。唯一4242 FIRST 61.94487917800001s/0，H34次六原因子全部原指数、degree8全14列/唯一S²、214模数商与原17/正清/rho-free/完整RAM hash齐返；Fopen=1，普通1∈I+(𝒟,ell)。由第17系数及旧费用得Lell=w0B16+Eell，范围仅整𝒟0；Jell全部旧细面闭，V等条件单位不迁一般311。完整[小回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)，不重播。
 
 - **311整交差平方/交边零面的新全H40七原源、固定十四列FIRST与完整原17返回定义** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-whole-H40-fields-fourteen-columns-FIRST-definition-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-whole-H40-fields-fourteen-columns-FIRST-definition-input.md)。固定源dfe19185…/JSON80db8ce0…，全不可约因子与原重数、每字段全14列及唯一S²；qt/H40字面源、NUM/DEN/phi商与全厚度乘积，同D全15、七源/qU/ell/odd²和全部参数回返、实际无ρ下降与完整RAM hash。120秒/1GiB/外135秒唯一执行，尚无实际结果，不预报整面排除。

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-entire-Jell-exclusion-4243-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-pzero-position-4244-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4241严格总和二三低P头整退化厚层已普通排空，继续两张真实余图。** [1043行完整原1证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-entire-degenerate-thick-layer-ordinary-exclusion-and-two-real-charts.md)对实际p/q与前五P，以旧ell/β/Dcd的完整两行左逆给V1、V2∈span(1,U)加全Ev/原低源费；用真实c,d整极式定义a(z)、b(z)，完整Taylor和显式b²逆模z6使整个五次Eb逐系数普通返回。实际K逆、Γb与原两点差给Lcd(Λ)=DcdΓb(xb−xc)(xb−xd)旧unit，故1∈I+(p,q)；固定(Ap+Bq)³完全返回D=(p²,pq,q²−tp)，关闭整个退化厚度。完整两primitive帧p/q/t含a0=−6aiEv/r²及平方交费，原权/尺度/γw³/K/RNC/全部raw定义保。旧4239十八生成及未刊27模型仅历史，不再做该层/子面计算。原分量现由D(p)、D(s=q²−pt)普通覆盖，Yp=−R5/p、Xp=(qR5−pR6)/p²；Xs=(tR6−qR7)/s、Ys=(pR7−qR6)/s，同J7=p²P7−pqP6+sF5完整剩余来源。各图只反明确头，未付单p/q/s为全局unit；全部P/H/四mean/双方真实RNC、共同χ/尺度同点相容仍开。4238高P/N与4236曲线/整b列、全旧来源保，成功/冻结输入不播。
+**4244严格总和二准确p=0已有完整真实恢复及非零纯位置必要式；原相容仍开。** [1449行完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)接4241整D=(p²,pq,q²−tp)普通1，在准确I+(p)上付q。实际五次c/d极式给a(z),b(z)，三rest列落在Kw^-1(e1+ρe0)的真实pencil；Hankel行列式是原幅度/三点差旧单位，整三次全部6个有序根与v/j2的两完整二次构成24元恢复。θ=(ωc−ωd)/(3ωb)、v²(1−θ²)=2及j2²完整返原；i列A+χD、四RNC/全P/H/四mean与自项/尺度/全部Ev和定义费双向保。保留位置/τ底的Artin纤维规范≤48、η³=χ后物理≤144，不计底维。整σ0全24 norm非零由共同aρ极点120证，正清给R∞(ρ)及该面≤72degR∞；σ²厚层≤288degR∞。一般新Z=σ⁵χ、FZ=Z+σ⁵W(P(qZ))保原EZ/全部有限差；全24再添整首一Z二次(泛域a2只adj、所有分母最终正乘)的48范数，在σ0准确为Norm24(R2(A)/a2)、全24×两根极点96，故非零纯C(σ,ρ)∈I+(p)。所有分母零面及原重数保留，两primitive同点正乘运输；只把保留二维位置底限制至多一维，未证原图有限/空。4241既成D(p)/D(q²−pt)真覆盖、p开图/J7仍保；本p0全部8高P、11H、4mean、4真实i-RNC及原尺度共同相容继续。全部成功与旧冻结数学输入不播。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 
