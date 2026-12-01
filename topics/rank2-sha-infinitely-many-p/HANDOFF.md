@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，14:09:27重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。13:44:30全账户已知至少67未完jobs（两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，14:24:34重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。14:26:46全账户已知至少60未完jobs（run计数变动、两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -40,7 +40,7 @@ ordinary ray p split KI、χ137=−：whole usual检测、sameq W′unit、log/p
 
 ## E219：较小原扭曲地方
 
-E219:y²=x³−219²x有两真独立有理点；Monsky矩阵已给exact rank2、Sha[2∞]=0。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。另已付两cubic λ父及同q首矩unit：A=E1⊗AugC3的正usual恰一维，F_E⊗1真配对消Jα而检测独立类。固定C0=ξν73λ使旋转比Γλ⁻¹阶6，原Γ槽非零仍待。3处真实ST切差与8cusps/8SS divisor另证E3 cubic非挠；同q三参考unit，单腿coef-conjugate读(γ3λ,γ73)二阶unit，不能挪给(Γ,λ)。
+E219:y²=x³−219²x exact rank2、Sha[2∞]=0。K−23类数3、2/3/73split；E73负迹及cubic λ父非挠、whole usual参考和sameq first moment unit已付。原3-twist真正两descending支V++V−=−2W而目标4εχ(q)(V+−V−)，原差未知。split q完整q−1非水平数组、octical Katz第四矩/ε√69及sameq两λ之一unit均付，Γ槽仍欠。真det1 kernel完整三signed maps可用109-Kummer调成unit。更强地，完整原Γ数组在**指定Gaussian θψ^(κ−1)**上任预定高权倍数列无限非零，去p权函数非恒零，权零阶有限却未证0。Mumford真theta格、全有限prime图及Heisenberg nil均保全部标记。[完整E219旧记录](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)。
 
 ## E389 与其他原门
 
@@ -53,3 +53,5 @@ E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图11
 ## 本轮已核并逐条发表
 
 [split-marked-determinant-one-kernel](results/R1082-a-nonzero-coefficient-in-the-determinant-one-kernel-of-the-two-marked-split-cm-packets.md)：E219全标det1 kernel有真coefficient c_q(U*) unit：全格恰三signed maps，109独立Kummer调二次首项−2Σsign。完整holprojection任深高权无限非零；原Gaussian权零值还需额外比较。 正文b18e17519049b244b87ad29750e8722e201b9a6a；执行端不可用期间依根8/17以Contents小文本发表。
+
+[specified-gaussian-complete-array-high-weights](results/R1082-nonvanishing-in-arbitrarily-deep-weights-on-the-specified-gaussian-theta-line-of-the-complete-split-cm-array.md)：指定Gaussian本征线而非仅整个kernel：全原Γ/3父/32/3/73/q数组任深高权无穷非零，p-depletion仍成立，权函数非恒零且权零阶有限。尚无r=0/整unit；继续原权零函数。 正文15305173abf99df746eafff8799a080ca3cde3fb；执行端不可用期间依根8/17以Contents小文本发表。
