@@ -560,3 +560,5 @@
 - [H106精确双母线的三个严格投影射线](notes/2026-12-01-r935-three-certified-mixed-first-rays-at-the-exact-double-meridian-root.md)：三条各自固定g，12even逆与四选定投影严格成立，完整非线性族仍开。
 
 - [H106六实际双腿空间后态](notes/2026-12-01-r935-six-finite-two-leg-spatial-continuations-of-the-double-mode-octic.md)：均有真实更新、均未通过全部指标，与三条严格投影射线分别记账。
+
+- [B0两完整端的同g新入口](scripts/r940b_change_both_observed_B0_endpoint_images_on_their_original_material_metric.py)：真实volume后态接续，KD退化仅影响伙伴提案，不放松实际几何门。

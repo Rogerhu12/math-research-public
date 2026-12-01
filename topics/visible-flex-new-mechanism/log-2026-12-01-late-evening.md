@@ -518,3 +518,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 <!-- reviewed-publication-key: r935-six-actual-finite-two-leg-continuations-of-the-double-octic -->
 
 同原run的shapejob142979307453成功；官15537163410（275895B，sha256a9177266f85c0e63540445f5a94a0d91be87600158a0a36e359bdc3d402ca6b0），新152781633074ns独立于select费。root已读六个literal实际返回、全过程费用/官archive及全文note。每态真6次空间更新，x=.12288828800820213在load.37时样材.39285397但η288.41297、κτ39430.0081、球约−.999982；其严材下界仍<.3。其余同样未达，不能以正射线证书替.08/−.24赋予kernel投影性质。六当前真实父态完整保官档；接下来的原octic定量源应测真实三射线，而不是复跑这些比较值。
+
+
+## 2026-12-01 — B0真两体的原g自由实体端与安全伙伴提案
+
+<!-- reviewed-publication-key: r940b0-both-actual-endpoints-on-the-original-material-with-safe-proposal-neighborhoods -->
+
+四件finalmap8b4e1cd229ecd7b91262849c38cb94bebf1b878d。旧terminal_bvp_cont已全文审7ad5四件及依赖；finite仅修单KD背景伙伴提案在seed中时rankcollapse的异常，terminal_bvp_restore逐字比两entry，hunk前后完全相同、其余3SHA相同。异常捕获退回oldpairs保该t全部真实dataset，独立每q全门重测未改，不作第二轮全文门禁。root全文读最终WF并核原run46727719789官15535197208/255902B/SHA2561a6f542e4e35d5a65b1a7f2ddcb00ec090f7e385707abffd4d1d96497ea8f21b；新计算直接接其完整实际体，旧独占2632548224048ns不重报为新费。源码准备未有本次科学输出。恢复三代理也已逐一答无下级，继续用户指定模型/ultra。
