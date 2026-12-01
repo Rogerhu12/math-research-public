@@ -8,7 +8,7 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。04:35 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46582309815已逐推109–113，最后573ffe53882802f813150906c95d5271c491873b（05:22:03）；至108的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。05:37 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46584289826已逐推114–118，最后afaf90976e9b5f8d0a35b3fdecee5587a253f01c（05:38:25）；至113的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:38:23 UTC，main 1d11763b50360a070ada942d385f453c52174fc5。
-私库：2026-12-01 05:38:23 UTC，main c3cefe6b6304bbbda73fc4983014b6e68cb0773e。
+公开：2026-12-01 05:55:37 UTC，main 152e8c4dfaeb11e32ba4f06007f142d48bbeb721。
+私库：2026-12-01 05:55:37 UTC，main 6acd661c55f5ce04edf38e368bf85540985ef8e1。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -32,7 +32,7 @@
 
 当前完整证明与旧读点保在下方全文档链。固定K=−959的[regular inert ℓ](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)任意预定深度可让研究p生成、ℓ处H¹=0，p处整正规基保持whole usual；原完整首矩任意非零即Sha[p∞]有限。bad下已付整二阶矩与真X²根；再以全positive usual一阶mixed Heisenberg处方选同ℓ，得真X³根及primitive endpoint。AO/高度、参考供者、双7读数及平方恢复均保旧档；没有给指定原矩非零。
 
-当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。当前推进真137 twisting map、同一物理Shimizu kernel及完整ordinary乘积，不能混同旧双负ray。
+当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。真137 twisting map现已付；继续完整ordinary投影及原首矩非零，不能混同旧双负ray。
 
 ## E389：原bad下同一通常整群
 
@@ -46,12 +46,8 @@
 
 E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open和原证明；生产门未PASS。本次压缩前全文保全部曾读提交、旧前沿与档链，主目标未完成。
 
-[此前全部已核结论与读点](HANDOFF-before-terminal-distinguished-study-ray-whole-usual-and-cm-ring-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-minus-seven-single-parent-complete-137-genus-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+[此前全部已核结论与读点](HANDOFF-before-terminal-integral-137-pointwise-twist-complete-genus-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
 ## 本轮已核并逐条发表
 
-[minus-seven-single-parent-complete-137-genus](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)：新K′=−7类数1，Pic(O137ℓ)=136标×完整ℓ圈；quartic ν²=γ真回E137。X0(32)四cusps与11/23/43 reductions证唯一max CM父的E7负部非挠；完整γ137父由GZ及固定rank≥2为挠。全部137/2/p/aux usual已核，首矩非零仍足以Sha有限；先2(1−c)后D，真全导数为2(1+c)Σγd x。
-
-[integral-quaternion-simultaneous-study-infinity-translate](results/R1082-the-simultaneous-study-prime-and-archimedean-translate-on-the-integral-quaternionic-coefficient-lattice.md)：真整协变格A(y)给所有p角/∞权同一顶点数组B_t的DFT；原Gaussian q-exp同余的linked角权恰只读同一Fourier系数，不能覆盖其它角。完整G t⁻¹ adj(G)矩阵在t=1为pI，全角整分子p^m与共p^−m/2逐字保；不据单项单位给原全局非零。
+[integral-137-pointwise-twist-complete-genus](results/R1082-the-complete-136-term-genus-sum-is-an-integral-point-on-the-fixed-twist-at-level-32-times-137-squared.md)：固定A(z)=Σχ(b)φ(z+b/137)给Φ137:X0(32·137²)→E137/Q，微分常数仍cφ；实际两有序水平边的其余136邻点逐个对齐。Weil框经degree f搬运给εf=ε1χ137(f)，故每个Artin标签的点群等式兼容真norm、全Hall及2(1−c)先行。
