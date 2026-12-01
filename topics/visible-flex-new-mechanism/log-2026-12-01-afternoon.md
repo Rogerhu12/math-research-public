@@ -520,3 +520,10 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根完整独立核4d5afdc物理面积证明：有限标的移动小球补集cutoff使全空间DV/D²V有界，|s|M<1全空间contraction逆保diffeo。闭面分部积分去掉∇χ，统一嵌入紧性与材料面积连续性使holes面积一致趋0，故可取m>0；C(s)叉积范的下1/4、导3M、二导2M²给38M²A，b=min(1/(2M),m/(76M²A+))给真连续目标的唯一C²小s(t)。
 
 整个标邻域原位置/两迹不变，全部材料O(3)双分支弦证保持；整像位移≤|s|D、D上界及两端像差分别付误差。真已知reach r经二点球+二阶Taylor得(1−|s|M)²r/(1+|s|M+|s|Nr)，没有旧reach就重新解当前全接触。配光滑marked密度注册只消det分量，reciprocal谱令op=λmax−1；C²输入密度仅C¹须付平滑残差，有限正求积的面积修正不冒连续。
+
+
+## 2026-12-01 — open逐字保留中体与双钟原账
+
+<!-- reviewed-publication-key: archive-open-through-the-actual-projective-middle-and-first-independent-clock-inputs -->
+
+将open从R938双极真0至B0法相位真1之前的原文逐字移入open-progress-through-the-actual-projective-middle-and-first-independent-clock-inputs-20261201.md。所有真实返回与输入、材料/系数/费用绑定、失败范围及未闭量词原样保存；当前新返回仍在open/HANDOFF。此为容量整理，无科学重算。
