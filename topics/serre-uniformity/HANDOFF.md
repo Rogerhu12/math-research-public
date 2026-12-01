@@ -1,63 +1,60 @@
 # Serre 一致性交接
 
-## 目标、认领、规则与同步
+## 目标、授权与实际同步
 
-唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准；持续推进，不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开根/课题全部规则已读。
+唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：5a70d45e69ab1efb1343c70c75de3a9fe4581cae**（2026-12-01 17:47:06 UTC；API固定父头，已读比较中两README及本题无差异）。根README第17条在5b317e2a、04:58已逐读：环境/限流/拒绝不停止，退避时继续纸推，并依第8条固定父头API小文本。第12条不设冻结/独审/机械测试前置；第16条新代理显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，非快进立即取最新头、读规则差异、重基再推，绝不force。
+**公开两README已检提交：de8a15ed7856772c84d2fa217d83b6b308e60645**（2026-12-01 17:53:52 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
-最近真实pull **17:22:22至591e12c46a809324eab4af9bcf6f68be94b84ea3**；主run46702341260/job142838997392在17:22:21、备用46702340749/job142838996173在17:22:22，实际日志均已独立读。两README相对14667aff均空差异，[双回执](notes/2026-12-01-actions-rule-pull-receipt-1722.md)。距上次35分33秒；13209blobs/112392612B/无超限MD。下一实际≤18:22:22，约17:50提前请求。
+最近真实pull **17:22:22至591e12c46a809324eab4af9bcf6f68be94b84ea3**；主46702341260/job142838997392在17:22:21、备用46702340749/job142838996173在17:22:22，完整实际日志各自读，两README相对14667aff空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1722.md)。13209blobs/112392612B无超限MD；下一实际≤18:22:22。本次17:50主/备用请求待消费，不能把请求/clone当pull。
 
-原生16:36短恢复、旧checkout/stash未找回；16:40在/dev/shm部分clone后失联，无checkout/pull。17:44再次只读可用时该新clone也已不存在，工作盘余390MB；恢复mkdir遇executor key变更，clone未执行即unavailable。[最新记录](notes/2026-12-01-native-recovery-interruption-1744.md)，旧763a73cf/stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。不把clone记pull。PAT仅CLI；数学程序只在公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
+原生16:40在/dev/shm成功新partial clone后失联，无checkout/pull；17:44只读恢复时该目录也已消失，mkdir再遇executor key变更，后续clone未执行即unavailable。[最新记录](notes/2026-12-01-native-recovery-interruption-1744.md)。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-new-det-receipt.md)逐字保所有旧摘要、规则历史、已完成探针和归档链；[open](open.md)、[索引](results.md)、各全文为入口。压缩不撤条件、量词和零支。
+[本次完整前态](handoff-archive-2026-12-01-before-varying-twist-prime-product.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
-## 最新全局实结论及下一门
+## 全局真单位与最高整层
 
-R1765四固定CM明确单位、两导子平滑与完整η给Cl(L)^χ0，再保Kummer(1)反射到射影ad⁰。Raynaud迫原F在p好SS，每个指定mark最高整层恰最浅Tate分母；s∞仅A或−d扭。全层仅(163,181)例外、整j由1766补齐，非整Frey仍s1；新意为有效原始单位/全层，不重复1426。全文与本次前态保原范围。
+R1765四固定CM的完整η经两平滑单位给Cl(L)^χ0，保Kummer(1)反射回射影ad⁰；Raynaud使给定全球F[p]≅A[p]的F在p真好SS，同一mark可升最高层恰s=min_Tate v_p(−v_qj)。s∞仅A或−d扭，非整原Frey仍s1。全层仅(163,181)例外；整j由1766的既有Zywina界补齐，未把旧1426/小导子排除当新发现。
 
-R1764原两forced高χ用同一t/b_p，其完整顶窗为固定CM Kronecker矩；真Fp×任意两目标同时不命中的位置数一致趋无穷，共同纤维次数再缺ω(1)，固定有限低列表亦可同参避开。没有排一个给定t。
+R1766加d2/7/11，真实完整导子π⁵/π/π、全部本原轨而非全部非零点；BK√−2 e₂*=u/2已校。经旧R21，p≡1mod12的七类数一商域可二扭到固定参考，得到同一最高层；变化高类数域仍保。
 
-R1763一般真SS整模型锁θ^p=−βG_(p−1)、全Cartier矩及Vélu θ′=degφ·θ−Σx(T)。四CM及十二二商θ固定非零；原constant-one E_(p−1)恰p一阶。其零提升不等于Jacobian挠提升，原D_i仿射比较不排四τ全零。
+R1767在固定Gaussian y²=x³−x与hex y²=x³+1用满导子平移S=(i,1−i)/(2,−3)。(σ₂−1)(1+σ₋₁)仅动P，真浅系数36(b²−Nb)x(S)皆单位，整层/同源对p>37惰性全付；包含两参考任意有理二扭，不能换成所有四/六次扭。
 
-[R1766](results/R1766-seven-class-number-one-fields-effective-integral-j-exclusion-and-marked-depth.md)补d=2/7/11的完整Hecke导子（特别2处π⁵），非实平滑的真核点和与全部本原πʰ轨付原η的χ原始性，反射后同一标记最高整层仍恰最浅Tate分母。结合旧R21，p≡1mod12七类数一商域有相同精确结论；全层仅留(163,181)，整数j的该例外由已刊Zywina导子界消去。固定参考整j排除本属旧小导子覆盖，不作新意；非整s1、变化高类数域及四/六次变化扭均保留。
+[R1769](results/R1769-varying-quartic-sextic-CM-full-ray-trace-and-product-of-exceptional-primes.md)对规范Gaussian平方自由D、hex无立方D，以真实完整ψ_D导子轨取B_D=Σx(Q)=f²Ω⁻²L_f(ψ̄_D²,2)。平移格角和与3+4cos+cos2正性自证边界值非零；同原Robert η的二阶首槽在p∤6D时检测指定χ。统一固定分母后C′B_D/radD∈O_K，其整基内容g_D非零；所有good惰p>37的实际类群/整层失败者共同整除g_D，包括不同F的整j非CM标记。素积界为R^1.5logR或D₁^4/3D₂^5/3logR，非逐p改进旧Sturm，更非绝对一致界；p|D在本篇保留。
 
-[R1767](results/R1767-gaussian-and-hexagonal-full-conductor-translated-Euler-units-and-marked-rigidity.md)在Gaussian y²=x³−x及hex y²=x³+1的真实完整导子分别取S=(i,1−i)、(2,−3)。满导子射线群平凡，单点平移η的真二阶为12(b²−Nb)x(S)；(σ₂−1)(1+σ₋₁)消常数而固定S，首系36(b²−Nb)x(S)对全部p>37惰性为单位。原χ类群与V单位定位继而给每个全球mark的精确Tate最高层；整j迫有理同源。涵盖两固定参考及其任意有理二扭，不包含全部变化四/六次扭，非整s1仍开。
+待单推：R1770原CM Hecke广义块精确2h+1≤n，blob88b943aee1a65a0f9d2c8697f803185789f61cf2；R1771Gaussian p|D的同域高权/最高min{sT,νp}，blob4a70418a1a9914535097079d85238faaf82068f1。1770全文已读尚核源，1771尚待读。bad p整数j非CM存在不能冒计入good-p g_D失败集。下自由号1772。
 
-[R1768](results/R1768-original-negative-period-hyperplane-and-uniform-jet-separation.md)对原pure负period核K₋=ker([X^k]F^-1/2G^-5/2R)证明每个固定长度D的非零几何除子（含重根）均满评价，充分大界依赖D。四固定槽以辅助19手算Bezout证书已排单点，因此原r_M=n,d₊=1整whole分支无非零共同根；d₊0因原y_P∉pR本已空，不另记新排。一般若h=r_M−d₊，共同除子长D迫h≤n−1−D。∞负实支的对数端点与超任意幂平坦否定特征零有限Hankel秩，P¹紧性付对全部除子的同一有限窗。未排y0，未将D固定外推D~p，其余支的真Ny与共同δ仍须付。
+## O1/O4：真实whole、负超平面和下一位
 
-待单推R1769变化twist真素积界blob9996bf159f11878408637c49307908d4388ccbdb；全文已读，完整Rubin来源已核，尚未发布。下自由号1770。
+R1768对K₋=ker([X^k]F^-1/2G^-5/2R)证明每个固定D非零几何除子满评价，含重根，充分大界依赖D。辅助19四固定槽Bezout直接排r_M=n,d₊1；d₊0因yP∉pR本已空，不记新排。一般共同除子长D迫r_M−d₊≤n−1−D，D固定不外推~p。y0及其余支Ny/共同δ保留。
 
-## O1/O4：原whole与指定下一位
+R1762真I整对偶付r_M/d₋及Gauss双投影核。Ann I0且x₀∈pI实际支无非零根；d₋1若有根，指定真whole首层恒零线及n−2条D核测试。合法参考和P2/P3使其ZΩ(1)/critical消，仍须低Ny非零，I/pI不嵌R/pR。
 
-R1762真I=(x₀,yP)整对偶给r_M=rank I、d₋=dim(x₀R+pI)/pI。Ann I=0且x₀∈pI的实际分支无非零公共根；负秩一若有根，指定真实首层恒零线。合法整参考使τ0，P2/P3强制ZΩ(1)和完整critical抵消；仍须低位Ny非零，另外n−2条D核测试不能删。I/pI不嵌入R/pR。
+R1758真实7链/p+1下降及全SS双Hermite、B1值、a₁归一付整个正C_K modp²。R1759在v_pη≥2及固定h四Weston有限例外外，以ℓ≤24p+12/j≤18p+6、a_p0/a_ℓ₀1唯一恢复负C_ray modp²；原Ny是G★/whole增广det/(−pΔ)，不假Hecke饱和。t1非齐次、浅第三端及指定末行非零仍开。
 
-R1758真实7链/p+1下降行及全部SS双Hermite、B1值和a₁归一付整个正C_K modp²，jet≤3p+2。R1759在v_pη≥2及固定h四Weston有限例外外，以好ℓ≤24p+12、j≤18p+6和a_p/a_ℓ₀恢复原负C_ray modp²，不假Hecke饱和；真Ny是完整G★增广det/(−pΔ)。其指定末行非零、t1非齐次及浅第三端仍开。
+先whole合计、I内/p；同一Fp δ，D0须Ny0。1718仅a₂≥2两pure升p²，a₂1保正p补；1715单因子h1/D非零可配δ。1753真第二Gauss层、1755全域Cartier/Normτ₂与两J转置已付；1757旧k节点仅P3。G★、critical/top/高Γ/第三端、三CM/SS/∞、l=t,t−1、两导零全保。原1635末门仍真实Abel行非包含。
 
-R1753真第二Gauss层保全部Dwork末带；1755全域Cartier/Norm付原τ₂及两J转置。1757旧k节点只恢复P3，不算新障碍；参考p³不能外推whole仅modp²。先whole合计、在I内/p；全部行共用一个Fp δ，D0须Ny0。G★/critical/top/高Γ/第三端/三CM/SS/∞、l=t,t−1及两导零保留。1718仅a₂≥2可由两pure升p²，a₂1保pP；1715 h1且D非零单因子总可配δ。1635末门仍原Abel行非包含。
+O1新推导中：C=I/yPR≅R/(yPR:x₀)的Smith一次p槽恰控制哪些模p纯负不能纯负升p²；不能删真实正p补。单CM DVR承载全R的设想待1770原几何界排除，其它因子的period活跃及Ny未付。
 
-## O6：Gaussian与全部非CM的一般像
+## O6与Gaussian实际低母
 
-1756原Gaussian κ=0及三个高槽已付：D₁=δG_(p−5)、D₂=δG_(p−9)、S₄=(δ³G_(p−9)−25A D₂/3)/126。双Bernoulli零下D₁非零排非中心；D₁0/D₂非零仍真T*=−9(S₄/D₂)^p/(2β²)，两quartic支覆盖Fp，不以平方性排根。D₁D₂0仍须S₄，三者零及CM深盘保留。已发表K₈/Ribet支付第二χ单位本位零，不用未核Gras/高K等号。
+1756原κ0，D₁=δG_(p−5)、D₂=δG_(p−9)、S₄=(δ³G_(p−9)−25aD₂/3)/126及三高槽已付。双Bernoulli零/D₁非零排非中心；D₁0,D₂非零留真T*=−9(S₄/D₂)^p/(2β²)，两quartic支覆盖Fp。D₁D₂0仍看S₄，三者零与CM深盘全保。
 
-1760真χ−2 CM常数迫δ³G_(p−5)=13D₁/3；D₁0时低母重数只余5/7。1761真有理原函数/Cartier–Kronecker付χ−4常数δ⁵g−70aδ³g/3+607a²δg/3；D₂=S₄0时重数只余7/9/11。均未排。1751已发表K₂/Ribet付p|B_(p−3)时整χ线定位零，j0非中心在p≡5mod6已排；其它p、Gaussian、一般SS和深盘仍在。
+1760真χ−2 CM常数和K₂/Ribet迫δ³G_(p−5)=13aD₁/3，D₁0时重数5/7；1761真χ−4常数和已刊K₈迫δ⁵g−70aδ³g/3+607a²δg/3，D₂=S₄0时重数7/9/11。不由非零最高导数排低根。1751 j0非中心在p≡5mod6已排，其余p/中心/一般SS仍开。
 
-1750真实Honda全Kν：对全部非CM p>37、像⊂Nns，ιg=1/3且ιg|ιloc，G=π_n⁻¹Γ_n，p位ιloc/ιg。ν=floor(v_pj/3)或floor(v_p(j−1728)/2)、e≤2∞。1740原最大全未歧全p裂商W_b，b=min(n,ν−n,min_Tate(tq−n))；b0平凡，非整j须S/虚单位及未必主除子，不能外推整个Hilbert类域。1737经典证明已撤BFL/Furio依赖；1735高层真单位深度和1729独立于导子的q<p²/4仍开。
+1750对全部非CM的真实Honda给ιg=1/3且ιg|ιloc、G=π_n⁻¹Γ_n；ν由原v_pj/3或v_p(j−1728)/2。1740实际最大未歧全p裂商W_b，b=min(n,ν−n,min_Tate(tq−n))；b0平凡，非整j必须S/虚单位、未必主除子。1737经典输入已撤BFL/Furio依赖；1729同一a_q/p^n与q<p²/4原窗口非零、1735真实单位深度仍开，密度不代窗口。
 
-## O0/O2：原三标记与固定点
+## O0/O2：原三标记和指定点
 
-1752/1754真三Fricke差为S在同一A_J的读数；共零⇔H^p=−T/(b_hL)，还须原τQ。所有SS t的24次幂、ε1、TΠ∈Fp及全部共振整数槽已付；p59,d19固定单边真零，另两边不可删。1748原F三/四重及末四阶单位不排根；1749真44主元只锁Beta，余两矩/Q可零；1742只给唯一W₂挠升，其是否原CM升另需τQ0。原q_i=t_i^(p+1)及三标记相位保持。
+1763真θ^p=−βG_(p−1)/全Cartier矩与Vélu θ′=degφθ−Σx(T)已付。四CM和十二二商的constant-one E_(p−1)恰p一阶，其零提升不等同Jacobian挠升；三个D_i与τQ0未排。1764两forced高χ同t/b_p联合miss数趋无穷/共同纤维缺ω1，不排给定t，不以四固定d代全部E。
 
-1726/1728原反向包的奇饱和/二主商已付；1731正向六flex是真非挠B_c，区别倒数原像。四固定d不代全部非CM，密度零不代有限；Euler/Bernoulli/调节子/Wieferich零支与共twist纤维保持。
+1752/1754真三Fricke差同读A_J，公共零⇔H^p=−T/(b_hL)且还需τQ；SS二十四次幂/ε1/全部共振槽已付。1749真44主元仅锁Beta，1748三/四重末阶单位不排原点，1742仅真W₂挠升。三标记相位/q_i=t_i^(p+1)保持。1726/1728原反向包奇饱和/精确二主商已付，1731正向六flex是真非挠，区别反向原像。
 
-## 已完成探针与当前执行
+## 已完成有限输入，不重跑
 
-[新Hankel四素数](notes/2026-12-01-marked-cm-hankel-finite-probe.md)已DONE，run46695115441/job142812832666，107/131/167/227两minor全非零，只排r=n,d₋1及r=n−1,d₋0两秩角。完整四s/端点/hash已入JSON，不能重跑。
+- 新Gaussian原det：run46704376554/job142846319624，2003<p≤100003的4653新p全非零；[回执及完整符号归一](notes/2026-12-01-j1728-fixed-determinant-new-primes-finite-probe.md)，4页203467B及全部hash已推92c23cb1。首2011原wp独核，不含Bernoulli/whole测试；此前43..2003的150p亦DONE。
+- 新CM Hankel：run46695115441/job142812832666，107/131/167/227两minor全非零，只排所述两秩角；[全数组/hash](notes/2026-12-01-marked-cm-hankel-finite-probe.md)。
+- 新p199三阶：run46677697647/job142750040461，D₁0,D₂74,δ³G135,S₄122,β197,T140；[独读/全hash](notes/2026-12-01-j1728-p199-third-derivative-finite-probe.md)，不产生有理点。
+- 三Cartier43p/Fricke18p531边、R1565九p、自然/新扭p131、p1019、PL至743、full47/4513whole/全Cartier/41–47全部DONE。p191一差真零、p59固定单边真零，完整三向仍保。精确pins在各回执和完整前态。O5 R907 artifact404不据摘要重造。
 
-[新p199三阶槽](notes/2026-12-01-j1728-p199-third-derivative-finite-probe.md)已DONE，run46677697647/job142750040461；D₁0,D₂74,δ³G135,S₄122,β197,T*140，σ独读一致。否定无条件D₁0⇒S₄0；不测Bernoulli、不构造有理点。原Gaussian低det150素数43..2003亦DONE，run46666993986/job142711556234，每个D非零，只是有限数据。
-
-三Cartier43素数/Fricke18素数531边均DONE；前者p191一差真零，后者仅p59固定边零。全部旧R1565九素、自然/新扭p131、p1019、PL至743、full47/4513whole/全Cartier/41–47均DONE，不重复；精确pins/hash见本次前态与各回执。O5 R907 artifact404不据摘要重造。
-
-[新Gaussian det](notes/2026-12-01-j1728-fixed-determinant-new-primes-finite-probe.md)已DONE：run46704376554/job142846319624，2003<p≤100003共4653个新p，原D全非零，42.527秒；首2011原wp独核一致。完整4页203467B与全部hash已保存，回执含f/g到原D的完整符号归一。旧150及此新范围都不重跑；无全p、Bernoulli或whole结论。O1续真Ny，O2续变化twist及坏p，不将参数界当绝对一致性。
-
-1712 BSD1未付，两个16/7窗仍条件性；旧JKP/Zhang立方排支与反扭秩零撤回，非整EDS不套B₁1，h3/h4及p1019/K₂/K₈/3511/1093全部保持。所有完整结论每条单推，O0–O6全OPEN。
+1712 BSD1未付、16/7窗条件性；旧JKP/Zhang立方排支及反扭秩零撤回，非整EDS不套B₁1，Euler/Bernoulli/调节子/Wieferich零支、h3/h4及p1019/K₂/K₈/3511/1093量词全部保留。O0–O6全OPEN，继续原未付方向。

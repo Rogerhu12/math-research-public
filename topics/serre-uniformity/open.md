@@ -1,6 +1,8 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-negative-jet-separation.md)逐字保旧长摘要、原条件及全部归档链。
+[本次完整前态](open-archive-2026-12-01-before-varying-twist-prime-product.md)逐字保旧长摘要、全部原条件及归档链。
+
+[R1769](results/R1769-varying-quartic-sextic-CM-full-ray-trace-and-product-of-exceptional-primes.md)对规范Gaussian平方自由D、hex无立方D，以真实完整ψ_D导子轨取B_D=Σx(Q)=f²Ω⁻²L_f(ψ̄_D²,2)。平移格角和与3+4cos+cos2正性自证边界值非零；同原Robert η的二阶首槽在p∤6D时检测指定χ。统一固定分母后C′B_D/radD∈O_K，其整基内容g_D非零；所有good惰p>37的实际类群/整层失败者共同整除g_D，包括不同F的整j非CM标记。素积界为R^1.5logR或D₁^4/3D₂^5/3logR，非逐p改进旧Sturm，更非绝对一致界；p|D在本篇保留。
 
 [R1768](results/R1768-original-negative-period-hyperplane-and-uniform-jet-separation.md)对原pure负period核K₋=ker([X^k]F^-1/2G^-5/2R)证明每个固定长度D的非零几何除子（含重根）均满评价，充分大界依赖D。四固定槽以辅助19手算Bezout证书已排单点，因此原r_M=n,d₊=1整whole分支无非零共同根；d₊0因原y_P∉pR本已空，不另记新排。一般若h=r_M−d₊，共同除子长D迫h≤n−1−D。∞负实支的对数端点与超任意幂平坦否定特征零有限Hankel秩，P¹紧性付对全部除子的同一有限窗。未排y0，未将D固定外推D~p，其余支的真Ny与共同δ仍须付。
 
@@ -40,7 +42,7 @@ R1756原κ0和三个高槽、两完整粗盘式已付；D₁/ D₂/S₄及全部
 
 R1751原已发表A_(ω⁻²)=0、Ribet及主p素全裂付p|B_(p−3)时整个χ单位线本位零，原R1067全部p-only标签可消费；p≡5mod6的j0非中心盘已排，一般SS仅≤3盘，中心深盘/其它素数/b0均保。完整原文及长摘要在CM常数前态，不能将modp零迭代高层。
 
-[R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
+R1750原有限Honda付全部SS类型的一阶差/深度，全球ιg=1或3且ιg|ιloc、G=π_n⁻¹Γ_n；ν由原j。真最大全未歧全p裂商仍W_b，b=min(n,ν−n,min_Tate(tq−n))；b0平凡，非整j须S/虚单位，不能扩大到整个Hilbert域。原式、全部标架/分歧和零支见全文及前态。
 
 R1743已付e3/4/6全部真实有限Honda深度与ν≥2整核；ν1由1750补齐。完整式及全部零支见本轮前态与原文。
 
@@ -54,7 +56,7 @@ R1735原Siegel格在n1等整U、n≥2⊂pU；若非零为p^aU且Kato格同S，a=
 
 [R1754](results/R1754-original-integral-Chebyshev-primitive-and-supersingular-edge-Frobenius-equation.md)从1752真H_i共振和作Vandermonde/分部及Wilson进位，付全部S系数为binom(N+j,2j+1)/(j+¾)的Zp整约化，非任选约化ODE解。真Fourier两尾给S(2+Y)=−2(LH^p+εT/b_h)。Auer–Top原Prop3.1的−u、−(1−u)八次幂与原立方性合成t的二十四次幂，故全部SS几何边ε=1、T_Π^p=T_Π。原三差同零⇔同一A_J剩余代数中H^p=−T/(b_hL)，仍须原τQ行；p59,d19真实固定边可零，完整三向不能删，未排四指定J。
 
-[R1752](results/R1752-original-reciprocal-Lattes-Chebyshev-polynomial-and-three-marked-CM-edges.md)从同一E₀的真[-p]商映射得到c_p及其全部pth常数。原三倒数差精确为𝓑(t_i)=3t_i^(p²)D_i；𝓑除去0/1的精确阶后得互反R=t^(N−1)S(t+t⁻¹)，n=(p²−1)/6、N=n/2。三原边的Z_i是同一个A_J的根，真实t_i^n=1迫每个零准确二重，故三差全零⇔A_J²|S。方程(Z−2)S′+¾S=U_(N−1)(Z/2)给全部非共振槽，(8)的<p实际有限和付约p/12个共振槽；(9)给两低块加真W。源τQ仍须原整数费马商行(3)，三根的Frobenius/两负号及固定有限例外全保，未证四指定J的余向量非零。
+R1752原[-p]商映射、reciprocal Lattès与同一A_J付三真Fricke差的全部pth常数/实际共振槽。三差共零⇔A_J²|S，并有完整端点有限和及W；还须τQ原整数费马商行。三根Frob、两负号、固定有限例外和四d量词保留；完整式见全文/前态，不由指定零的二重性排除它。
 
 [R1749](results/R1749-original-unit-44-pivot-and-two-complete-beta-rows-at-the-four-marked-CM-points.md)在四原CM标记证明44主元κ−b^k为单位：κ=16^k/4、κ³=1/4且(b^k)³=b，原s≠1/2。故44精确锁真实U_n=C_n(1+Σ₀ⁿbinom(2j,j)b^j)/2，余下对称及反对称行完全由(8)的端点Beta矩给出，保实际值而非可任选周期。原Q强行以1748同一F_H接回：全域(1−4B)^mG^p=D_BF_H+C_eL_e/64，G仅在1/4、−2有m、p−2阶极且∞零，原两盘长p截log主部唯一给G。三差加τQ0与(5)(8)(10)(11)双向等价，费马商零支、所有有限补及原四d量词均保；未证指定值不同时零。
 
