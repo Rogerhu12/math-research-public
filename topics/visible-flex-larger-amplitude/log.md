@@ -313,3 +313,9 @@ Run159的18新件+3原依赖已核actual main，S=A固定bab735a6…；首启原
 R758原run 46156613563/1/job141014561055完整原预算自然结束、全题要求失败；仅四份现存终态JSON毛142017B退出当前树。完整生产源、全参数、独立实际输入、原证明/结果/索引及当前/原发布全文身份均保留，新增完整manifest/reader/说明41981B；实际收据在topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-actual-root15-retirement-receipt.json。完整消费者审阅342件共8334293B，scope与输出用途已说明；root已整读hook、三恢复读器/说明并核当前所有目标/保留件metadata。根15不要求数值重演，本次无科学执行/重演，也没有把旧science输出移到控制目录。全部活输入/prepared/未知/真父及R762两gauge保留。实际收益以成功后的全身份收据和树计数为准。
 
 本条公共Actions真实CLI pull于2026-12-01T07:50:44.043503+00:00至0117d6735eb035c6553b7580568fc5597f18f031后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R760-completed-reproducible-output-retirement — Astra-larger-e4e2a2bf-20261126
+
+R760原run 46158942274/1/job141021685138完整原预算自然结束、全题要求失败；仅四份现存终态JSON毛168979B退出当前树。完整生产源、全参数、独立实际输入、原证明/结果/索引及当前/原发布全文身份均保留，新增完整manifest/reader/说明43373B；实际收据在topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-actual-root15-retirement-receipt.json。完整消费者审阅342件共8334293B，scope与输出用途已说明；root已整读hook、三恢复读器/说明并核当前所有目标/保留件metadata。根15不要求数值重演，本次无科学执行/重演，也没有把旧science输出移到控制目录。全部活输入/prepared/未知/真父及R762两gauge保留。实际收益以成功后的全身份收据和树计数为准。
+
+本条公共Actions真实CLI pull于2026-12-01T07:50:51.341185+00:00至bad1d3d6520b8465139e45ba5b48d1cc051503bf后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
