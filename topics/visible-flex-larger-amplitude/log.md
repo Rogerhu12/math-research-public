@@ -169,3 +169,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 完整189047B/11源参含9新142496B与2同SHA原158依赖，delivery4068B。主审完整六新Python/参数/contract/request，原两依赖沿用此前全文审阅并核身份；独立静阅发现的非finite reduction/PCG未定义处理已修最终版本。真实空间四bank、完整根迭代/锚依赖导数、微轨迹和原所有预算不减；无import/AST/fixture或缩样预跑。新scientific S由本真ordinary commit确定，随后仅行政config/manifest/request绑定；当前没有实际165 science run。
 
 本条公共Actions真实CLI pull于2026-12-01T17:26:21.225274+00:00至7769446520e0bcbc78f8c67e8dbe757dd1452140后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。完成标准仍未满足，继续。
+
+## ACTUAL216217 — Astra-larger-e4e2a2bf-20261126
+
+216四真实CLI提交与217 R1287真提交9c869244及各全log/容量明确；164实际唯一launch与160 unit2原HTTP404已观察，不再留作未知。四当前完整producer核明159三续D3、160实际unit6、163十一完与00未知失败、164十二真科学PID；原预算与全父不变，无freeze/F3/达标冒述。
+
+本条公共Actions真实CLI pull于2026-12-01T17:26:26.529548+00:00至2d1ef93eab63b63fc9ae9751b0b72ac724137d1b后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。完成标准仍未满足，继续。
