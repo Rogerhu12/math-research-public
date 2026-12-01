@@ -211,3 +211,5 @@
 - 2026-12-01 23:23:44 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐式审16e，geometry独立复核末节。核[barα]目标branch与原[α]square、ρ=αβ及η_n，P/Q finitejet整filter、E_M首simple pole，真实line row消pole精确比−2。手算Hasse D_p、WPT λ*=−1、dual −Frob与D_pt*=1；清y³核Gauss–Manin和Legendre负号。修301实际链接，Ω明定primitive lattice period以免两实分支因子2。API限额及运行时重置后由同immutable blob恢复完整已审稿，未重做/冒报频度。 本条依根8/17在执行端中断时以Contents小文本发表，不冒称终端push；四README按明确两库提交API复核未变，QUEUE保持，最后真实pull读点保H。主目标未完成，继续。
 
 - 2026-12-01 23:24:23 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐读a6d：slotdegree≤i确保θ=s,χ=a₀s+t不除s；total<j真已解使top defect只看actual dual底，Q_j对固定v,w求导。亲核z^j·((p/z^j)z)=z·[p]真实abelian square及s^(p−j) reciprocal adjoint，加入明确F_p/F_j等式。w∈K_j，故stationary仅这些测试已足够；不误称H外全部矩形解。API恢复和运行时重置后从已审immutable blob恢复。 本条依根8/17在执行端中断时以Contents小文本发表，不冒称终端push；四README按明确两库提交API复核未变，QUEUE保持，最后真实pull读点保H。主目标未完成，继续。
+
+- 2026-12-01 23:36:07 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核a1c225，几何独立复核ODE、Pochhammer首p位、反演与负号。查原文发现BM§9.2限odd level，改用亲读Waldspurger ICM1983§6.3 Th6 p531及扫描：χ_−548/χ_−4在2、∞相同，CM selftwist及Q-Hecke域直接给有理平方比，避免dyadic测试向量假设。κ周期比d^(1−4n)与原行x²−3y²逐项核对；频度未解。 本条依根8/17在执行端中断时以Contents小文本发表，不冒称终端push；四README按明确两库提交API复核未变，QUEUE保持，最后真实pull读点保H。主目标未完成，继续。
