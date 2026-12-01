@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R165：仅用C²的四固定平盘曲率标记](results/R165-smooth-curvature-markers-on-fixed-flat-disks.md)：已证明显式C³局部图用四个互异的严格高斯曲率极大点排除全部E(3)同余，保共同g、嵌入、材料位移和reach的统一预算；镜像加倍的唯一赤道截面严格证明像差。条件定理，新e459整面假设及同g收敛仍待同场支付。
+
 - [R151：q120固定平极与完整握持相位族](results/R151-planar-poles-held-q120-phase-family.md)：同一固定新g下全时闭C²嵌入、reach≥5/16、metric<7.582e−7、Hdiam>2.47143、hold/D>.0802168、含反射δE>0；固定log平化仅付有限误差，准确区分新g加密缺口，未称10%或第5条完成。
 
 - [R150：平面凸赤道与reach给完整族未对齐位移](results/R150-convex-equator-reach-and-whole-family-displacement.md)：完整正反向首次到达、凸投影和法向管证明hold≥min{全族reach,末初平面凸赤道Hausdorff}，无需约束外肩水平极值；同R149原160模准确有理法球给hold>.00478175249999993，仍不足10%。
