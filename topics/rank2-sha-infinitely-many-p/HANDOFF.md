@@ -36,7 +36,7 @@ ordinary ray p split KI、χ137=−：whole usual检测、sameq W′unit、log/p
 
 固定原136/全dyadic微分的ST整测度A满足A(−1)=真Y及A²=C·两native Katz，原MC给A′0非零或vY=1即usual Sha有限；vY=1等价单δ₂^(p−1)f(i)恰一位p。单marked Hida族θ^k评价J²=单位×原单Katz，另一因子固定临界B_k。真实3-neighbor/St mod3与Tunnell411=(r8,r32)=(72,40)已证B1≠0，故固定k=1可用。完整J′0非零或vJ(−1)=1足够，但无穷p导数仍未证。[两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)，[单族](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)。
 
-另SS p≡3mod8：原F=θψ^p全St/137p³转移精确读−[T²]L⁺；usual→signed/PR给非零即原whole Sha有限。两真实临界值以Ω=−4L(F,1)归一，χ137(p)=+时分子实正。ST同rational JL线给2U≡4c_p⁺(E137)/p²−平方，真固定137²除点/SS derivation付c_p⁺(E1)≡1/4；无穷非平方或二阶unit仍欠。
+另SS p≡3mod8：原F=θψ^p全St/137p³转移精确读−[T²]L⁺；usual→signed/PR给非零即原whole Sha有限。两真实临界值以Ω=−4L(F,1)归一，χ137(p)=+时分子实正。ST同rational JL线给2U≡4c_p⁺(E137)/p²−平方，真固定137²除点/SS derivation付c_p⁺(E1)≡1/4；minus另由全部137p² Fricke端点差B_r恢复mod(p,T^(p+1))，central逐对真消。无穷非平方或原正/负二阶unit仍欠。
 
 原K−7全136/双32/Hall迹S非挠，首q真r_q<e/2且r_q偶。忠实范数核O秩一、whole Sha=J⊕J；整p Kummer、signed CT和完整mixed arrays已付正usual基及指定原Sha类由真degree-p域分裂。j标整点真除z^(j−1)，额外阶w；全多项式与真升给同号降w及minimum residual pairing。最新补齐指定类提前重合：若y=x，以实际κ_(z²)(T)在新t留socle而冻结x，w最多加1；首q socle全正给d−2≤r_q，故真正直到H_n=kx、w≤r_q+d−3≤e−3。任深同一t真高Hall至少e−w支π阶≤p^(a−1)(w+1)，旧transverse全保，长首项多项式次数≤w+2，各中间层cor像非零嵌套，t横向cor同构而oldsplit须逐支。指定x真末点再选deep t，可由一个old全split fiber检测全部free块；≥e−w−1真mixed高支whole WC核恰此非usual块，usual Sha全注入且point norm=pM，原ξ存活而旧C分裂。d=2、w=0和原whole Sha有限仍待。[完整旧Hall/局部档](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[Selmer基](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)，[指定早停类](results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)，[继续到真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-deep-mixed-full-wc-kernel-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-minus-fricke-endpoints-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-deep-mixed-full-wc-kernel](results/R1082-one-old-place-detects-the-full-restriction-kernel-in-the-deep-mixed-fields-of-a-prescribed-class.md)：指定ξ的深pure L_i上全nt横向为一free块，固定old完整split fiber检测；≥e−w−1真mixed高支的whole WC核正是该非usual块，usual Sha全注入、整point norm=pM。ξ这些域存活而旧C分裂，仍未排原ξ。 正文2f13fa8dd30e9afabf7efb13752b210b332f6196；执行端不可用期间依根8/17以Contents小文本发表。
+[original-supersingular-minus-fricke-endpoints](results/R1082-the-supersingular-minus-quadratic-coefficient-from-the-full-fricke-paired-array-of-endpoint-values.md)：原SS minus整个mod(p,T^(p+1))由完整Fricke paired endpoint B_r恢复；central逐对精确消，真B_r整p²除法已付。指定ΣrB_r unit仍未证无穷p。 正文76e93bcf2a584065fdca0e5b489d64cf5e3b380a；执行端不可用期间依根8/17以Contents小文本发表。
