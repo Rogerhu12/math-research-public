@@ -24,6 +24,8 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 ## 原最低型和完整整格
 
+[R1723](results/R1723-original-all-congruence-digits-and-integral-Hurwitz-triangular-test.md)对同一f(Z)=−pZ+Z^(p²)，真形式log为Z·l(Z^e/p)，l(T)=(1−T)l(p^eT(1−T)^e)，故l整且l≡1−T mod p^e。令G_i=[z^(j_*+ie)]wp，真单槽单位三角反演给p^iG_i整；每N≤e的S_p modp^N由完整交错二项前缀(10)准确给出，1720上界使此窗覆盖全部真实t。t≥1支G₁本身整且S_p/p≡G₁ modp，严格检验t≥2；未在非零挠点评log，未宣称该新槽必非零。
+
 [R1721](results/R1721-original-marked-flex-height-two-Cartier-and-deep-axis-calibration.md)在原Q₋的满六真实同源节点，规范Vélu三挠值X_C与z_C=(γU)^(p−1)满足y=z_CY、Y(0)=−ρ⁻¹；真高度二两支给Y=ρ⁻¹v₂,t、H_t=−ρ⁻²z_Cv₂,t mod z_C^p。原三挠根P₃及Lagrange反演付全部r<p槽，特别3G_new=ε[τ^(p−2)](τ²P₃)'/V。首四次项严格锁G_l=binom(m,k)^−2=(4A₁²)^−1、Nκ_src=−4G_l及G_l³y₀=−3w₀/64。每个实际X_C深4/(p+1)，全部配对核值之积深2；这校准原深轴泛函，仍不代指定whole向量。
 
 [R1720](results/R1720-original-all-cyclotomic-places-and-marked-three-torsion-congruence-budget.md)将同一个A_p^s在K_s全部p位的真实首U份额逐位扣出：Σ_(a≡1 mod3)(1−a/s)=φ(s)/4+∏_(ℓ|s,ℓ≠3)(1−χ₋₃(ℓ))/6。全部S_a保高p进位，原t=vη=vS_p≤ΣvS_a≤(1/8+o(1))p；至少1/4−o(1)的真实素位深≤1，但不指定原a1。原Q=(0,±1)与j=√−3的两Vélu式另给A_a=−⅓Σ_Cχ_a(C)x_C(φ_CQ)=−Σ_(T≠0)χ_a(T)/x(T)²，全p+1核且不除p−1。仍缺原周期随p的强制下界或指定whole深轴非零。

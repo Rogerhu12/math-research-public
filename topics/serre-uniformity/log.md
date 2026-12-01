@@ -162,3 +162,11 @@
 - 冻结96238572f4737c2156f80031f7e74dcd910ac2d6；O2全文独审PASS，root全文终核并亲回读R1516.(1–15)、R1698.(2–3)的严格源和实际微分。原核乘积给y/z_C的负号，源literal H整零与真实两composition给完整短窗；未反除零的h，实际(v₂+1)/h正则。
 - 根逐项核r=d的V^p/负号及ρ⁶、目标三挠四次方程、D₀多项式系数和6k≡1。普通反演只到r<p；G_l仍为校准轴单位，实际L_y与wild除层未被替换。f8dbd450旧合稿未挂用；全深度段拆1723另独推。
 - H完整前态逐字归档handoff-archive-2026-12-01-before-marked-height-two-reader.md，重新整理当前入口，旧全部公式和pins保归档链。R1720单推726eedb44a99146b4f5d30bec10d4c728ec1b5c4。最近真实pull08:30:29两README空差异，下一次≤09:30:29计划09:10；O0–O6全OPEN。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1723 原同余全部整数位的有限Hurwitz判定
+
+- [R1723](results/R1723-original-all-congruence-digits-and-integral-Hurwitz-triangular-test.md)对同一f(Z)=−pZ+Z^(p²)，真形式log为Z·l(Z^e/p)，l(T)=(1−T)l(p^eT(1−T)^e)，故l整且l≡1−T mod p^e。令G_i=[z^(j_*+ie)]wp，真单槽单位三角反演给p^iG_i整；每N≤e的S_p modp^N由完整交错二项前缀(10)准确给出，1720上界使此窗覆盖全部真实t。t≥1支G₁本身整且S_p/p≡G₁ modp，严格检验t≥2；未在非零挠点评log，未宣称该新槽必非零。
+- 冻结6c3cfd38598360d3fb36d8982f1cf747e77ef4b7；O2全文独审PASS，root全文终核并回读R1698.(2–3)同一个π=−p源。未知l_n仅乘1−p^(en)单位，单槽式的三角反演独立于S累计；j_*−e<−2排低串，交错前缀和及每个p分母因子全部保。
+- root补明p进整数措辞及有理G_i与未歧整数环的交，t≥1才把G₁本身判为整；S_p非零与深度上界来自此前1714/1720，未由形式截断另造非零。1721几何留数与此处G₀规范相同，实际whole/wild指定值仍开。
+- R1721已单推0f0ee445bc0d346950a55d04a15dd82a58a58180。最近真实pull08:30:29，两README空差异；下一次≤09:30:29计划09:10。1722正在逐地方权、真Hurwitz格和Hecke测度独核；O0–O6全OPEN。全文纸证，无数学程序。

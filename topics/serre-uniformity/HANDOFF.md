@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：bcf289603d9a0121f8c4d4b4eb94dcba2de262c0**（2026-12-01 08:56:28 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：7433b229ef67b89d70e5de5d7eabaf5b5503e4c6**（2026-12-01 08:57:26 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 08:30:29至ccb657fb262adb0850d292639eaea8128fc4b4b0，两README相对41be4160ee2f0a4eadd5809f152775dc134bd670空差异，完整实际日志已读；run46607554526/job142504103630，[回执](notes/2026-12-01-actions-rule-pull-receipt-0830.md)。13077 blobs/110731459B/无超限MD；距前次41分35秒。下一次真实pull≤09:30:29（计划09:10）。
 
@@ -14,6 +14,8 @@
 
 
 ## O1/O4：指定 whole、原同余与整格
+
+[R1723](results/R1723-original-all-congruence-digits-and-integral-Hurwitz-triangular-test.md)对同一f(Z)=−pZ+Z^(p²)，真形式log为Z·l(Z^e/p)，l(T)=(1−T)l(p^eT(1−T)^e)，故l整且l≡1−T mod p^e。令G_i=[z^(j_*+ie)]wp，真单槽单位三角反演给p^iG_i整；每N≤e的S_p modp^N由完整交错二项前缀(10)准确给出，1720上界使此窗覆盖全部真实t。t≥1支G₁本身整且S_p/p≡G₁ modp，严格检验t≥2；未在非零挠点评log，未宣称该新槽必非零。
 
 [R1721](results/R1721-original-marked-flex-height-two-Cartier-and-deep-axis-calibration.md)在原Q₋的满六真实同源节点，规范Vélu三挠值X_C与z_C=(γU)^(p−1)满足y=z_CY、Y(0)=−ρ⁻¹；真高度二两支给Y=ρ⁻¹v₂,t、H_t=−ρ⁻²z_Cv₂,t mod z_C^p。原三挠根P₃及Lagrange反演付全部r<p槽，特别3G_new=ε[τ^(p−2)](τ²P₃)'/V。首四次项严格锁G_l=binom(m,k)^−2=(4A₁²)^−1、Nκ_src=−4G_l及G_l³y₀=−3w₀/64。每个实际X_C深4/(p+1)，全部配对核值之积深2；这校准原深轴泛函，仍不代指定whole向量。
 
@@ -47,4 +49,4 @@ R1709/1710分别付原反向/正向Möbius点完整整数本原、有理挠零�
 
 全部原探针DONE不重跑：R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗，完整run/job/source/outcome pins沿open与归档链。O2/O3全部Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093、h3/h4量词保。O5 R907 artifact404不按摘要重造；O6导子无关小素门仍开。
 
-R1692–1721已逐条独审单推（编号不表示时序）；1723全同余Hurwitz位已冻双审待根推，1722单反包Hurwitz格负份额临界已冻续审。O1续原whole/u_d；O2续大r真整格；global续全部非CM的O6/实际整表示，不能用四CM成果冒总目标。root独占main，非快进即时按最新父头/规则续推；R1680重复撤出。O0–O6全OPEN，持续工作。下次真实pull≤09:30:29（计划09:10）；原生恢复核763a73cf与stash，环境中断续纸推/API。
+R1692–1721及1723已逐条独审单推（编号不表示时序）；1722单反包Hurwitz格负份额临界已冻续审。O1续原whole/u_d；O2续大r真整格；global续全部非CM的O6/实际整表示，不能用四CM成果冒总目标。root独占main，非快进即时按最新父头/规则续推；R1680重复撤出。O0–O6全OPEN，持续工作。下次真实pull≤09:30:29（计划09:10）；原生恢复核763a73cf与stash，环境中断续纸推/API。
