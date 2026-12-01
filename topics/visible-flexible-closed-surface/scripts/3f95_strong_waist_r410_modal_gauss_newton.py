@@ -111,7 +111,7 @@ class System:
             if np.linalg.norm(res)<1e-8*np.linalg.norm(rhs):break
         return c,history
 
-    def solve_banded(self):
+    def solve_banded(self,return_factor=False):
         # H[i+d,i] is a full Fourier-by-Fourier block. The quintic local
         # support has d<=5, also beside the triple knot at the equator.
         nr,nm=self.shape
@@ -158,8 +158,9 @@ class System:
         fac=cholesky_banded(band,lower=True,overwrite_ab=True,check_finite=False)
         dc=(scale*cho_solve_banded((fac,True),rhs.ravel()*scale,check_finite=False)).reshape(self.shape)
         residual=np.linalg.norm(rhs-self.normal(dc))/np.linalg.norm(rhs)
-        return dc,dict(relative_quadratic_difference=float(defect),relative_normal_residual=float(residual),
+        info=dict(relative_quadratic_difference=float(defect),relative_normal_residual=float(residual),
                        unknowns=nr*nm,stored_lower_diagonals=6*nm)
+        return (dc,info,scale,fac) if return_factor else (dc,info)
 
     def check(self):
         rng=np.random.default_rng(411)
