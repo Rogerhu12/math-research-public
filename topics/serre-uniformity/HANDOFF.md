@@ -4,13 +4,13 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：dd25a1204f60c32011a92b40b4fa8b1abd88555f**（2026-12-01 12:13:50 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：268235731253942dbea0b047797fe103ffc0a606**（2026-12-01 12:22:08 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12不设冻结/独审/机械复核前置，完整证明直接登记；具体数学疑点照查。新代理显式gpt-6.2-astra/ultra。根规17环境中断不停止，根规8允许仅API可用时固定父头小文本提交。topic要求未公认来源须库内完整证明，不能只标预印本便直接采用。
 
-最近真实pull为公开Actions **11:41:09至e50153433f5b91a96f1b03dde031878160409941**，相对75a7b5b4e10fb426d00fbc35e87114680dd483ae两README空差异；run46638804917/job142612241887完整实际日志已读，[回执](notes/2026-12-01-actions-rule-pull-receipt-1141.md)，13121 blobs/111258022B/无超限MD。下一真实pull **12:20计划、≤12:41:09**。
+最近真实pull为公开Actions **11:41:09至e50153433f5b91a96f1b03dde031878160409941**，相对75a7b5b4e10fb426d00fbc35e87114680dd483ae两README空差异；run46638804917/job142612241887完整实际日志已读，[回执](notes/2026-12-01-actions-rule-pull-receipt-1141.md)，13121 blobs/111258022B/无超限MD。下一真实pull **12:22已发请求、≤12:41:09**。
 
-原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，11:39 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
+原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，12:21 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
 [完整H前态](handoff-archive-2026-12-01-before-node-Frobenius-reader.md)内接全历史链；[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
 
@@ -50,4 +50,4 @@ whole必须先总合再在I内/p；Ny+δD全行同一Fp数字，D0须Ny0。1718 
 
 新R1745三Cartier共同零探针已请求：scripts/three_cartier_readers.py、ci/three-cartier-readers-request.json，47≤p≤1100且p≡11mod12，待run/实际日志；非旧Gauss/whole重跑，只作有限证据。
 
-root独占main，非快进按最新头/规则立即续推；1680重复撤出。1742留O2、1743留global，1744后继续原门。下一真实pull12:20≤12:41:09；所有结论完成即单推，O0–O6全OPEN，持续研究。
+root独占main，非快进按最新头/规则立即续推；1680重复撤出。1742留O2、1743留global，1744后继续原门。下一真实pull12:22请求已发、≤12:41:09；所有结论完成即单推，O0–O6全OPEN，持续研究。
