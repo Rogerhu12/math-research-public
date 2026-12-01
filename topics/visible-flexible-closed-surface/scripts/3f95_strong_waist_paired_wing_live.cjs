@@ -107,4 +107,4 @@ function run(opts={}){
   if(!won)break;}
  return {cfg,spec,model,initial,history,nc,coefficients:all,certificate:false};
 }
-module.exports={run};
+module.exports={run,data,scan,row,actions,move,brief,vdot,material};
