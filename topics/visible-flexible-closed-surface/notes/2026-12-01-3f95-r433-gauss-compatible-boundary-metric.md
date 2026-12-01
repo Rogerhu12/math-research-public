@@ -71,3 +71,29 @@ node scripts/3f95_short_waist_high_mode_codazzi_collar.cjs --auxiliary 128
 ~~~
 
 [Original fixed metric](../results/R395-single-outer-wall-all-phase-thick-held-family.md) · [Retained physical field and tube](../results/R437-closed-complement-retaining-the-sub-ppm-equatorial-annulus.md) · [Directed meridian bounds](2026-12-01-3f95-r433-high-mode-codazzi-moment-collar.md)
+
+## Actual local isometric continuation at the noncharacteristic angular points
+
+Let \(\Gamma(u)\) be the actual spatial opening curve of 4788, \(s=|\Gamma_u|\) and \(T=\Gamma_u/s\). In its actual tangent plane let \(V_\perp\) be the unit normalization of \(X_q-(F/G)X_u\). The matching first-order boundary data give
+\[
+ |T_u\cdot V_\perp|=
+ {|F_u-G_q/2-(F/G)G_u/2|\over \sqrt{\det I_X}}<.39.
+\]
+For the numerical inequality use \(|F_u|\le1.63(330\eta)\), \(|G_q|\le 2(1.63)(.375)(1+\eta)+2.63J\), \(|G_u|\le 2.63(330\eta)\), \(|F/G|\le1.63\eta/[2.5(1-\eta)]\), and \(\sqrt{\det I_X}\ge1.58(1-\eta)\).
+
+The true normal component \(T_u\cdot n\) cannot vanish identically. One direct proof uses only Fourier orthogonality. At fixed \(q=b\), \(s^2=f^2(1+H_{22})\), so \(|s_u|/f\le330\eta/(2\sqrt{1-\eta})\). The integral of \(\Gamma_u\) vanishes. Its real Fourier series gives \(\int|\Gamma_{uu}|^2du\ge\int|\Gamma_u|^2du\). If the normal component of \(T_u\) were everywhere zero, the identity \(\Gamma_{uu}=s_u T+sT_u\) and the previous bound would give
+\[
+ {1\over2\pi f^2}\int|\Gamma_{uu}|^2du
+ \le{(330\eta)^2\over4(1-\eta)}+(1+\eta)(.39)^2
+ <.153
+ <1-\eta\le {1\over2\pi f^2}\int|\Gamma_u|^2du .
+\]
+Consequently \(\det(X_v,X_u,X_{uu})\) is a nonzero real trigonometric polynomial of degree at most 495. The true \(II_{uu}\) can vanish at no more than 990 distinct material angles, by multiplication with \(e^{495iu}\) and the root count for an ordinary polynomial of degree at most 990.
+
+At each angle outside this finite set, the metric \(\widetilde g\) is analytic in a one-sided collar neighborhood. Its cutoffs there are polynomials in \(q\), and all angular boundary entries have positive analytic Gram denominators. Write \(h_{ij}\) for the second form in the same material coordinates. The Gauss equation uniquely supplies
+\[
+ h_{qq}=(\widetilde R_{ququ}+h_{qu}^2)/h_{uu}.
+\]
+The two covariant Codazzi equations put \(\partial_q h_{uu},\partial_q h_{qu}\) in Cauchy–Kowalevski form in \(u,h_{qu},h_{uu},\partial_u h_{qu},\partial_u h_{uu}\), with analytic known metric coefficients. The actual \(h_{uu},h_{qu}\) on the opening are analytic and \(h_{uu}\ne0\) on a neighborhood of the angle. This gives a true analytic solution on a positive neighborhood toward the complement. At the rim the supplied \(h_{qq}\) agrees with the actual normal component by the scalar Gauss correction above. Integration of the Gauss–Weingarten equations with the actual boundary frame and point then gives a local physical immersion realizing \(\widetilde g\). Its tangents and all three second derivatives on the opening are the literal R433 ones. The exact surface therefore joins \(C^2\) to the retained 4788 band there. Its Gram discrepancy from the original target is bounded by the auxiliary metric estimate above.
+
+For any closed subarc avoiding the exceptional set, uniqueness of the analytic Cauchy development and compactness give a common positive width on that subarc. Rotation of the material data gives the corresponding patches for every family phase. This argument does not give a certified numerical width, continue through any actual characteristic points, or join the full inner complement.
