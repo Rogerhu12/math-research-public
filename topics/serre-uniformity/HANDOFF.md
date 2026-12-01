@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：02b1c45195532b41bcbb5fa14b7c6f85679e6744**（2026-11-30 23:59:51 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本ddb7674d0bb617289815b5e86ab535cf925f483c /23:52:06，run46540352667/job142277094352；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：56610af8b8a859b14606ec526d52da009f7699f1**（2026-12-01 00:03:24 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本ddb7674d0bb617289815b5e86ab535cf925f483c /23:52:06，run46540352667/job142277094352；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，23:50复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108760835字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
@@ -15,6 +15,8 @@
 R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1627](results/R1627-original-moving-companion-count-and-prime-indices-in-CM-Selmer.md)同一Möbius族的随动P_n高度统一O(p²+n²)。对固定C，零Kummer指标在n≤2Cp只占至多三平方类；每类的真实分量簇及全有序能量给总零指标O_d(p/logp)，主常数独立于先定C。取固定大C的素指标Cp<n≤2Cp，每个原负素只删一个，遂有≫p/logp个指标给真非零CM Sel_p；满足原p深条件时严格。计数是指标，非不同类或独立类，不合并各扭角色。
 
 [R1626](results/R1626-original-four-dimensional-height-exclusion-and-four-specified-Kummer-classes.md)同一原分母的四维Fejér格给：有界次数域上不可能有四个独立有界高度点。原X_A(6)→X_A(2)非尖étale，x(U),x(2U),x(3U)的七个固定分歧双盖经Faltings只留有限参数，故真实三个扭平方类独立。P_F及这三个指定伴随点的β至少一条非零且各属真CM Sel_p；β_F=β_U=0时新类在次数16域的另字符且p-strict，未放回原L。两点同时可除又排任何ℓ≡1 mod4且bℓ=0。未指定哪一β非零，全部其它支撑保留。
 

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **随动伴随点计数与真CM局部条件的素指标**：[R1627](results/R1627-original-moving-companion-count-and-prime-indices-in-CM-Selmer.md)同一Möbius族的随动P_n高度统一O(p²+n²)。对固定C，零Kummer指标在n≤2Cp只占至多三平方类；每类的真实分量簇及全有序能量给总零指标O_d(p/logp)，主常数独立于先定C。取固定大C的素指标Cp<n≤2Cp，每个原负素只删一个，遂有≫p/logp个指标给真非零CM Sel_p；满足原p深条件时严格。计数是指标，非不同类或独立类，不合并各扭角色。
+
 - **原两尖偏置的完整分部与Jacobi有理解**：[R1624](results/R1624-original-two-cusp-bias-summation-and-Jacobi-rational-solution.md)同一H⁻³三极的普通矩y_i给全段三对角分部，两个负下标补项和两自由槽的三个上漏项全保。真实两尖消元后的原P2残差为(6)，未预判非零。实际Jacobi有理解Z₀满足LZ₀=D⁻¹−K，精确C²补偿及R_c差商把全低窗降为同一简单极和两初值；裸W₀不代wW₀的原母，P3全部约束仍在。
 
 - **原四维高度排斥及四个指定Kummer类择一**：[R1626](results/R1626-original-four-dimensional-height-exclusion-and-four-specified-Kummer-classes.md)同一原分母的四维Fejér格给：有界次数域上不可能有四个独立有界高度点。原X_A(6)→X_A(2)非尖étale，x(U),x(2U),x(3U)的七个固定分歧双盖经Faltings只留有限参数，故真实三个扭平方类独立。P_F及这三个指定伴随点的β至少一条非零且各属真CM Sel_p；β_F=β_U=0时新类在次数16域的另字符且p-strict，未放回原L。两点同时可除又排任何ℓ≡1 mod4且bℓ=0。未指定哪一β非零，全部其它支撑保留。

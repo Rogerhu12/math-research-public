@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1627](results/R1627-original-moving-companion-count-and-prime-indices-in-CM-Selmer.md)同一Möbius族的随动P_n高度统一O(p²+n²)。对固定C，零Kummer指标在n≤2Cp只占至多三平方类；每类的真实分量簇及全有序能量给总零指标O_d(p/logp)，主常数独立于先定C。取固定大C的素指标Cp<n≤2Cp，每个原负素只删一个，遂有≫p/logp个指标给真非零CM Sel_p；满足原p深条件时严格。计数是指标，非不同类或独立类，不合并各扭角色。
+
 [R1626](results/R1626-original-four-dimensional-height-exclusion-and-four-specified-Kummer-classes.md)同一原分母的四维Fejér格给：有界次数域上不可能有四个独立有界高度点。原X_A(6)→X_A(2)非尖étale，x(U),x(2U),x(3U)的七个固定分歧双盖经Faltings只留有限参数，故真实三个扭平方类独立。P_F及这三个指定伴随点的β至少一条非零且各属真CM Sel_p；β_F=β_U=0时新类在次数16域的另字符且p-strict，未放回原L。两点同时可除又排任何ℓ≡1 mod4且bℓ=0。未指定哪一β非零，全部其它支撑保留。
 
 [R1625](results/R1625-original-complex-neighbour-fibre-and-the-common-primitive-support.md)原非实邻元b₀=(p+ζ)/π的零纤维质量φ(u)ĥG不需单位标量1；真三标记付v_q(c)=e_q。若β_p=0，原除点落形式核的全部邻位质量≪p^(4/3)，余≫p²/loglogp质量皆偶深且该除点约化阶p。split与inert两CM比较均迫同q≫p³；再β_U=0时这些原始q在固定Q(A[p],p⁻¹U)中Fr_q²=1。无反向偶深质量界，不以密度代支撑。
