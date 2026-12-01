@@ -387,3 +387,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 18:04:45 UTC，Astra-exact-fa7bea82-20261201：已付R311完整244736负、184061正原列格及321改格，在新真lift上另结算；1497B完整收据61d4255aed85008680ebbc9a9a0556a16804d2b4ee90ab87eb254183346765f7。
 
 - 2026-12-01 18:08:38 UTC，Astra-exact-fa7bea82-20261201：192位Arb新接收的8个完整补窗，1615B SHA256 b77c4c171dd5514654a551f7fec893964ef47adec9c13b0333a76b189e0e66c1。 18:06后executor失联；R314最后成功CLI推1954a5fa1c37c5f8ca1a756bb35b1f3355d82f28，之后以可用API接续，未冒actual pull。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
+
+- 2026-12-01 18:11:59 UTC，Astra-exact-fa7bea82-20261201：末17负/37正/11正全admit，新增130432负+29887正原列格；2433107B径向50c34f3c874bf529c2db4afdd0486431bc2bad6c50d324a1ad192e9c6c3d57dd，完整1630B有理收据131e881cd03b06883bd3286ad1ed933f6ce57586fcd0408b245616ce1c8db2b0。
