@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-执行端20:51中断，23:18/23:19仍无环境。23:12:44 API限额403，退避至23:18:29恢复；23:19临时运行时重置，已核321未写、H仍320后恢复。最新真pull尝试私22:40:06、公22:44:27均无回执。本次四README按API公d26c48e172bd3d03fb8bd5e5254c12e60b6e0f5f、私b6fdc91920a8681bd583290cbbb478914d8d1f40核未变，QUEUE保持；API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧70050发表进程，勿重复282。22:58:45公开15 runs未完jobs38（账户下界），禁新CI。旧记录保档。
+执行端20:51中断，23:18/23:19仍无环境。23:12:44 API限额403，退避至23:18:29恢复；23:19临时运行时重置，已核321未写、H仍320后恢复。最新真pull尝试私22:40:06、公22:44:27均无回执。本次四README按API公aa89be42ca64444d72466f3c8325ba7d4461bc94、私0301e375b0537766af20b3c1940572f6571a9811核未变，QUEUE保持；API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧70050发表进程，勿重复282。22:58:45公开15 runs未完jobs38（账户下界），禁新CI。旧记录保档。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-stationary-two-slot-mixed-complement-genuine-inverse-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-first-two-actual-isogeny-resonances-explicit-central-jets-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[完整新结论](results/R1082-a-prescribed-mixed-field-of-one-small-two-slot-pencil-supplies-a-genuine-inverse-uniformizer-norm.md)：预指mixed D的真inverse-z norm与同plane全complement cap已付；用真实stationary square及全部ordinary singleton，非正交dual未cap，不混其他pencil。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[完整新结论](results/R1082-the-first-two-resonances-of-the-actual-isogeny-row-are-two-central-cm-jets-of-linear-weight.md)：M=p+1的两真中央共振已精确定标：κ_M∈pO、κ_2M∈O，D_p⁴(H/p²)≡3D_p²κ_M/p+κ_2M；两个局部unit全消，非零给whole Sha0，仍缺无穷频度。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
