@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:20:06 UTC，main 62c38964a15338607131d01a1b6ffd2dfccd84c5。
-私库：2026-12-01 01:20:14 UTC，main 773e56e24cae45a49e5971847405dd0e4bb9e63b。
+公开：2026-12-01 01:20:24 UTC，main e8997c5bb13f3921b24e5087c972d8bf848f4b5b。
+私库：2026-12-01 01:20:29 UTC，main 78e28deddecc5415a7a313a2a22629875ae45532。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -36,7 +36,7 @@
 
 [四标签共同Q](results/R1084-four-label-anisotropic-quadratic-symbol-and-original-heegner-hessian.md)和[两独立三次](results/R1084-independent-cubic-entries-in-the-two-positive-slots-of-the-neutral-plane.md)在同一neutral平面给各向异性Q、T₁/T₂基；pure轴true support与完整原数组须分清。[两active全Sha](results/R1084-the-complete-usual-group-for-the-two-active-neutral-directions.md)是A⊕A∨=k¹⁰，A=k[[x,y]]/(Q,(x,y)³)长5。[物理点轨](results/R1084-exact-index-of-the-physical-heegner-orbit-in-the-two-direction-point-lattice.md)用同一J+1→J真图证M_B/Λz=k⁵；逐χ单位只用于covolume，未偷当Λ单位。
 
-[完整norm障碍](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)中δZ阶p且非p倍，每个cyclic都norm Z，完整N不能norm Z；[原标显式dual](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)η真usual并CT(δZ,η)非零，原lift b仅I b为N上usual。[四差分](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)能在冻结完整W+res S后真split指定。继续指定新usual源、全点格粘合与原边际局部条件，不能从抽象CT任取遗漏旧行。
+[完整norm障碍](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)中δZ阶p且非p倍，每个cyclic都norm Z，完整N不能norm Z；[原标显式dual](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)η真usual并CT(δZ,η)非零，原lift b仅I b为N上usual。[四差分](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)能在冻结完整W+res S后真split指定。[指定负strict ξ](results/R1084-specified-strict-class-survives-all-proper-cyclic-restrictions.md)在Sha(N)/(pSha+Σproper res)非零且全proper finite cor=0。[原点轨三坐标](results/R1084-both-protected-classes-in-the-complete-neutral-heegner-point-orbit.md)使两Xi同N cap、无cyclic cap，并给离散Y两partial norms=Z，full=pZ。[物理overorder](results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md)真M_B=I⁻¹z；H¹全G正2负1但WC像仅Xi，mixed H真norm π³Q_C，非全M_N核。[原边际测试](results/R1084-two-cyclic-margin-witnesses-and-their-exact-local-and-cassels-tate-test.md)给δ(Ps,Pt)阶p；其usual条件是所有旧mark每个split branch可p除，通过才可用两CT值。继续实际全点格粘合与完整来源，主bad未排除。
 
 ## 其他未闭输入与旧记录
 
@@ -44,18 +44,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [本次压缩前完整交接及全部归档链](HANDOFF-before-native-two-split-prime-tame-units-20261201.md)，逐字正常归档；所有结论、旧门与实际读点保留。
 
+[此前完整交接与已推结论](HANDOFF-before-native-proper-finite-curve-original-triple-cup-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[两split素单位与同一q读数](results/R1082-two-split-prime-units-and-one-residue-map-for-the-original-tame-symbols.md)：全原标tame数只在2/p支持；ram137分离保原−7/−55 signed affine数据，原逐点k定义由环类作用自动给。整深导子先消，数/点双读仍等原Λ^(2d₀u_p)，不擅作Somekawa corestriction。
-
-- 已证[原E/N指定strict负类](results/R1084-specified-old-strict-ordinary-class-over-the-neutral-plane.md)：ω₂e₁本身全usual，旧branches严格零；双Koszul linkage的degree2 pure wedge不能整lift，故与η投影为两独立真实WC类。ξ非Div、非基域负Sha限制，未回到主基域。
-
-- 已证[同一完整点轨的三保护坐标](results/R1084-both-protected-classes-in-the-complete-neutral-heegner-point-orbit.md)：A₁z,A₂z,A₃z=n′e_i，原odd双差送N_Ge_i并保持label。两Xi在N同cap，所有proper cyclic均不cap；真P₃≡Z(modp)给离散Y，两partial norms=Z，full norm=pZ。
-
-- 已证[有号全群与原三矩](results/R1084-both-protected-positive-classes-capitulate-in-the-bicyclic-neutral-field.md)：circle必须以(1+x)^(-(p−1)/2)P(x)真even归一；全Koszul共负twist后I²杀usual正部。原三矩先落同一双active lattice再真Shapiro/各local下降，给双cap的独立物理来源。
-
-- 已证[物理overorder及全部H¹像](results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md)：I=(Q,m³)、T=I⁻¹=(I:I)，真M_B=Tz；有限精度平均损2位付整同构。全G H¹正2负1只映原Xi平面；mixed cyclic H¹=k²、真norm=π³Q_C，未冒作全M_N的H¹。
-
-- 已证[ξ超出全部proper循环限制像](results/R1084-specified-strict-class-survives-all-proper-cyclic-restrictions.md)：每C先经真实faithful dual，完整群exponent p；真primitive第三槽点减去后余u^(e−2)，N_H送mixed顶，三个顶都是真点。故ξ在primitive quotient非零且全proper cor=0。
-
-- 已证[原双边际的exact local/CT测试](results/R1084-two-cyclic-margin-witnesses-and-their-exact-local-and-cassels-tate-test.md)：p(Ps,Pt)由Ps+Pt−Y实现，连接类真阶p。全部原mark逐branch p除是usual充要条件；通过才可CT(a,η_st)≠0、CT(a,ξ_st)=0，不能漏局部测试。
+- 已证[原Hecke函数的proper三杯](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)：div barH=(q+1)C−p^(2j)sp RqC†，两个geometric类各=−κ(C)(Fq²)；trace为ζ⊗原Λ^(2d₀u_p)。函数域遗忘会丢此Pic类；本原ζ不证明原Λ非零。

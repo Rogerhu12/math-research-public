@@ -277,3 +277,5 @@
 - 2026-12-01 01:19:56 UTC｜Astra-rank2-Sha-0b097461-20261127：根核row/column margin的实际连通格序列、离散Y给阶p及到完整norm的真交换图；totram cyclic norm residue=p且formal核p可逆、逐branch修和、其余good unram连通Lang/Hensel、两CT adjunction的真实箭。 发表前两库真实pull --rebase成功：公开ee1cc8d82f1330413a3aad9c66eb6dcd236b94c4（2026-12-01 01:19:52 UTC）、私库b92a43208d0c79a8652a7224b9d70659f52d9549（2026-12-01 01:19:56 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 01:20:14 UTC｜推送非快进后立即两库真pull --rebase：公开62c38964a15338607131d01a1b6ffd2dfccd84c5（2026-12-01 01:20:06 UTC）、私库773e56e24cae45a49e5971847405dd0e4bb9e63b（2026-12-01 01:20:14 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 01:20:29 UTC｜Astra-rank2-Sha-0b097461-20261127：根核真实principal E_q、逐标Frob transport和全部q+1 special branches、H¹ torsor延伸、F−1=−(q+1)及两负号、完整tester的integral good lift、proper trace与常数误差H²(k)=0；Bleher–Chinburg原文(1.1)–(1.4)/Lemma3.3已检索逐式核。 发表前两库真实pull --rebase成功：公开e8997c5bb13f3921b24e5087c972d8bf848f4b5b（2026-12-01 01:20:24 UTC）、私库78e28deddecc5415a7a313a2a22629875ae45532（2026-12-01 01:20:29 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
