@@ -46,7 +46,7 @@ jobs:
           pull_rules
       - uses: actions/checkout@v4
         with:
-          ref: 835f12382522a9e1dfabef94a50fa666713d75a2
+          ref: b3af395b663fdf75b75829e6b901358fdf516324
           fetch-depth: 1
           filter: blob:none
           persist-credentials: false
@@ -69,5 +69,5 @@ jobs:
           set -euo pipefail
           d=topics/visible-flexible-closed-surface/scripts/r262_historical_recovery
           python "$d/use_direct_journal_io.py" --fixture
-          python "$d/lean_native_assembly_fixture.py"
-          python "$d/native_factor_resume_fixture.py"
+          python "$d/native_band_file_columns_fixture.py"
+          R262_TILED_NATIVE_FACTOR=1 python "$d/native_factor_resume_fixture.py"
