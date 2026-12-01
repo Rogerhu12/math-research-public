@@ -37,3 +37,21 @@ $$
  0.9943128595391293\,\bar g\preceq g_*\preceq 1.0056879592060690\,\bar g .
 $$
 Other selected discovery families on this native input use their own initial controls in the same comparison. Run 46596407964 reached the same exterior parent and stopped when the standalone legacy basis loader requested its cache path; the successful run executed the full proof through the six-chart conclusion.
+
+## Full-time comparison for the same actual family
+
+Run [46601357890](https://github.com/Rogerhu12/math-research-public/actions/runs/46601357890), job 142483084420, workflow `e7f1b226aba71359878af8efb12a123faf14bb4c`, used the same native archive `ad723dcf…`, complete corrected family `949abd73…` and frozen form `eab8b5d7…`. The tool is `scripts/3f95_r262_frozen_waist_all_phase_comparison.py` at commit `f30016088951713cd8b9a3b170aff753e4071c6a`; it accepts the preceding rank command arguments and `--time-panels 4`.
+
+The native comparison with $\bar g$ holds at every phase. On the unmarked exterior, physical rotation in space and the simultaneous shift $u-h$ preserve the full-angle bounds and the diagonal rotational reference. The two inner walls stay fixed. R447 supplies the local bound on each of the four moving replacement disks over the complete phase interval. The independently rechecked active exterior therefore gives $e\le0.0055417276443119$ for the later native field as well.
+
+For time variable $t=h/h_{\rm end}$, expand the exact polynomial
+$$
+ P_\ell(2t-1)=\sum_{p=0}^\ell(-1)^{\ell-p}\binom{\ell}{p}\binom{\ell+p}{p}t^p
+$$
+on each of four equal subintervals. Convert the restricted polynomials to Bernstein coefficients of the common time degree by rational arithmetic. Every time slice is a convex combination of its resulting spatial control tensors. Meridian derivative differences and angular derivatives commute with this fixed linear combination. Applying the same directed trigonometric norming separately on each time panel yields absolute derivative bounds $0.0000433007108991$ per unit meridian arclength and $0.0000279849435573$ per angular radian. The correction operator on an old-metric unit vector has norm at most $B=0.0000752579344490$ on every panel. The frame rotation preserves this bound and the shifted angular argument traverses the whole circle.
+
+Writing $a_0\bar g\preceq g_*\preceq b_0\bar g$ for the preceding initial estimate, the Rayleigh quotient $I_h(v,v)/g_*(v,v)$ lies between $(\max(0,\sqrt{1-e}-B))^2/b_0$ and $(\sqrt{1+e}+B)^2/a_0$ at every nonzero material tangent vector. For this complete field the resulting directed bounds are
+$$
+ 0.9886845822176129\,g_* \preceq I_h \preceq 1.0114448948451459\,g_* .
+$$
+Thus the complete first form stays positive on every material chart at every physical phase. The fixed-target relative operator error is at most $0.0114448948451459$. This is a full-domain upper bound for this specific finite nonzero control field. Its optimizer acceptance count is zero.
