@@ -1,0 +1,136 @@
+{
+  "identity": "R935-H58-once-chosen-positive-Bernstein-meridian-and-its-real-cubic-compatible-spatial-path",
+  "grids": [
+    [
+      16,
+      37,
+      0.312
+    ],
+    [
+      21,
+      41,
+      0.719
+    ],
+    [
+      35,
+      70,
+      0.119
+    ]
+  ],
+  "radial_degree": 8,
+  "formal_ridges": [
+    0.000002,
+    0.0002,
+    0.005
+  ],
+  "formal_stress_weight": 6,
+  "stress_weight": 3.5,
+  "active": 17,
+  "peak_weight": 0.57,
+  "curvature_weight": 3.1,
+  "knee": 0.94,
+  "ball_margin": 0.00008,
+  "ball_weight": 3.5,
+  "amplitude_weight": 11,
+  "rounds": 16,
+  "seconds": 2300,
+  "reserve": 120,
+  "iterations": 12,
+  "shortlist": 4,
+  "trust": 0.32,
+  "ridge": 0.012,
+  "radial_family": "once-selected new positive cubic Bernstein U(z^2) with retained exact binary controls; original numerical root and control arrays are read only as reference/warm numbers",
+  "train_loads": [
+    0.23,
+    0.52,
+    0.77,
+    1
+  ],
+  "hold_loads": [
+    0.067,
+    0.174,
+    0.318,
+    0.435,
+    0.613,
+    0.714,
+    0.879,
+    0.961
+  ],
+  "goal_fraction": 0.3,
+  "largest_seed": 2,
+  "reference_amplitudes": [
+    0.12,
+    0.25,
+    0.4,
+    0.57,
+    0.7,
+    0.84,
+    1.05
+  ],
+  "step_sizes": [
+    1,
+    0.6,
+    0.28,
+    0.12,
+    0.045
+  ],
+  "bernstein_cuts": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "parent_run": 46574327854,
+  "parent_artifact": 15452471066,
+  "parent_sha256": "5f96576fca108b244e45060ff84901c16ff585194b0ac6915c8679cfd5ad421e",
+  "target_metric": "a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1",
+  "coarse": [
+    10,
+    72,
+    10,
+    88,
+    100
+  ],
+  "fine": [
+    16,
+    120,
+    16,
+    135,
+    161
+  ],
+  "last": [
+    20,
+    182,
+    21,
+    191,
+    248
+  ],
+  "axis_one": [
+    0.04,
+    0.2,
+    0.333,
+    0.47,
+    0.72,
+    0.97
+  ],
+  "axis_two": [
+    0.03,
+    0.25,
+    0.51,
+    0.667,
+    0.84,
+    0.98
+  ],
+  "gap_cutoff": 0.015,
+  "gap_penalty": 0.0005,
+  "residual_weight": 0.8,
+  "edge_budget": 5,
+  "edge_steps": 9,
+  "finalists": 5,
+  "interval_budget": 25000
+}
