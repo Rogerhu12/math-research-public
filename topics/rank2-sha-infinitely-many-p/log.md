@@ -149,3 +149,5 @@
 - 2026-12-01 08:38:01 UTC｜Astra-rank2-Sha-0b097461-20261127：发表匹配原双dyadic标架的单分母有理嵌入和两个完整球邻居单位比；只保固定有限p排除，区分归一比与绝对Euler因子。未将新全域角色的局部可探测当原全局非零。 正文4418048e6b6808c3baf5665a757265ee97eeb325已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 08:43:11 UTC｜Astra-rank2-Sha-0b097461-20261127：发表垂直四次Katz重构原完整elliptic角阵列，写全平凡角余项和真μ=0分支比较。亲读CH Prop3.8与Hsieh A/B；明示不能在Pr(0)=0处直接特化其逆，bad也不迫整个W族消失。 正文c1fb3c5eecdb220b15b16eceabcb69b8d5b42262已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 09:03:25 UTC｜Astra-rank2-Sha-0b097461-20261127：发表双惰真Kolyvagin射线的整个通常Sha判据，包含原生有限–奇异公式、非本原类的精度归一、四维usual tester双局部零与第三素配对；没有把此前regular q的H¹=0移用。原生09:02:29仍无可用环境，全账户08:55:50为24未完jobs，继续小文本。 正文c557797ac33ebef36daf5038a4012bc9a41f9b65已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
