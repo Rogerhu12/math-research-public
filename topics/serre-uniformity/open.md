@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1809](results/R1809-original-integral-divided-inert-Hecke-operator-and-the-common-second-layer-trace-kernel.md)完整W非普通格L使原C_p/p整定；真尖相位由全部good交换与q²本原性锁定，返回恰−q(1+pd₁)，保even单位修正。原全部whole均有整pure的q前像，故(9a)以一次pN真实槽读取同一Ny；整核/余核各一条CM、其余2n个Smith因子为单位。fixed-P可提升支只保实际L₂(aqY)及全正p补，非主/无该行仍用真整前驱。第二高度的CM正则部准确为−R/(3P₀²P)−logG−τ；与1755二层整迹合成R(1+θ)核，两个完整GH/critical/两同号upper全保，尚未证指定总值非零。
+
 [R1808](results/R1808-original-Coleman-norm-all-eleven-unit-angles-and-double-Cartier.md)原有向W_c沿[−p]的真实Coleman范数以固定六挠参考校准；Newton无限迹逐项给整估值，j=p先归一再读三层AH，所有费马商和两次返回完整相消。原六角与五互补角共用一个H_*=(c−Φ(c))/p=hτ(P_*)及同一实际X盘的双Cartier微分；两相邻互补斜率的单位组合消H_*，得(10)的全剩余条件与一个原整数算术条件。保末槽q(p+1)−1、外系数/双逆Frobenius和真实r，不换全域p次本原；尚未证四指定点全素不相容。
 
 [R1807](results/R1807-original-all-height-derivatives-and-the-complete-Gross-Hopkins-rows-from-simple-Cartier-inputs.md)由1805的双Cartier与1798真负单极逐点比较，恢复全部SS的实际二次高度导数（含s=0）及canonical两臂；一阶Wronskian、三CM残数与有限对数重构完整物理f₂。CM留数锁λ=−1/3及pF_a=−A₁²，正阶转为全SS的Cauchy矩，六指定列只用前六矩。两个GH整括号的极部提升独立性在同一整数括号内付清，固定有理M首导、critical/两同号upper、全canonical残数及真实positive-p补合为(17)。仍须证某个实际总值非零，不以三角单位或独立矩代替。
