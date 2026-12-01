@@ -114,6 +114,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [B0局部位姿真0](notes/2026-12-01-r940b-distributed-physical-poses-and-the-global-cartesian-field-returned.md)：46685847468/15511442020、新1993177785312ns，0XYZ/0图。原实体新三网η.05061596/κτ1.327254/有限材.00824310；bank0略降g却升κ，独立bank9样材.526491伴η156.312、κ1.4845e10/球1.050119。接完整真实bank9与稳定体，放所有骨转角/两钟平移。
 
+- [R938同一P真整像/面积](results/R938-moving-an-entire-marked-inner-hull-and-its-terminal-area-with-one-Cartesian-metric-matrix.md)：正面链各块[[P,rN],[rNᵀ,a²]]⪰0精给新中心球，真实点误差付M(e_s+e_v)。真弦两侧各线性，有限正面积下界由j≥0的2×2det SOC精表示；上切仅足够条件，不能双边同靶冒一般等面积凸域。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

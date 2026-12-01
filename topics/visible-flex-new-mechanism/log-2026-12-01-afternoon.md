@@ -664,3 +664,12 @@ H92每真实leg的五Gram/两κ/两序±球源目标、原held meridian_load与a
 根完整核e2a3note和job142779491239最后实际JSON/正式上传：run46685847468/head63621cbb12d5c2b45fde5eed1682bb3df9bbcebb；官15511442020/271778B/SHAf2180bc4461adc9a271cc6754220f9ecdbf266294bbb2158e44a34ead3e3aadc，真实0/0与1993177785312ns。actual_selected η.05061596345711861/κτ1.3272543454859824、球负；有限材.008243104945876734使用新联合sampleD，不能把分母变化误认原实体减幅。
 
 bank0_free_.025虽η.0506148830略降但κ1.32738736升、材下微降故未接受。完整bank9_transport0_1严格只是独立真实提议：有限材.52649120、η156.31248199/κ14845180035.67542/球1.050118648。两个finite_results均完整存档，下一全部局部转动和平移加原180XYZ从真末父接，旧父原法相位1和已付费不重算。
+
+
+## 2026-12-01 — 同一真空间P的整像深度/材料弦/面积凸步
+
+<!-- reviewed-publication-key: r938-one-positive-metric-matrix-for-whole-convex-depth-marked-chord-and-physical-area -->
+
+根全文独立核62bea826：AᵀA=P正、真N法变A^-T N，plane gap=a/√(NᵀP^-1N)，Schur补4×4块与半径条件等价；P≤M²I后把r替r+M(e_s+e_v)付全部真实源/伙伴误差。正链cover由globalproper A保，不要求旧深度已超初上。弦dᵀPd两侧各线性，trueℓ0上下界方向逐项正确；等长可proper整体姿态固定两标，实际float系数仍重包。
+
+G=TPTᵀ，j=√detG；j的hypograph是||(2y,2G12,G11−G22)||≤trG且y≥0，Σ正w y≥Alo给有限面积下界精凸域，连续积分另需误差。根指出的上下同时同目标陷阱已正文明确：旧upper tangent与lower都等靶迫每个正权G与旧G成比例；改只用下目标/正上容差，再实标量根。U=(nᵀP^-1n)^−1/2的平方为min_{n·v=1}vᵀPv，故U凹；正upper tangent代两序ball与±II各方向的绝对值给充分线性/矩阵支持。原曲率/ball构造引用已刊结果，本次新增整像、弦、面积同场联合；所有实际time延拓、整D和连续条件仍另解。
