@@ -24,13 +24,15 @@ R1753真循环p²层、完整Dwork末带、P2/P3及原whole回读已付；1755�
 
 ## O6：全部非CM的首整退出
 
+[R1761](results/R1761-original-Gaussian-rational-Cartier-Kronecker-moments-and-second-CM-constant.md)在原Gaussian曲线上构造唯一极在O的有理原函数P=−D^(p−2)x/β，并以截断Ξ给真Z=P+Ξ^p/β，与canonical log至p²一致。真实Cartier/Appell逐极和逐常数归纳付q≤6的整Kronecker矩；Ξ的首非整槽及全部外Frob严格控制。原χ−4 CM常数遂为−(δ⁵g−70aδ³g/3+607a²δg/3)^p/(15120β⁵)，g=G_(p−9)。1756的K₈单位线本位零使p|B_(p−5)时真分子0；若D₂=S₄0，g被b⁷除。反向θ⁹迫实际重数仅7/9/11，三支均未排。与1760同属原CM常数的新必要约束，不以一般Wronskian或单个导数单位跳过余根。
+
 [R1760](results/R1760-original-Gaussian-CM-constant-and-exact-low-Eisenstein-multiplicity.md)读取原χ=ω⁻²在有理Gaussian CM点的真常数。新窗口pk+k明确只补普通B_k、E仍≤k−1，原Q₅给G_((p+1)(p−3))=−(δ³G_(p−5)−13δG_(p−5)/3)/(60β³)，扩域保Frob。1751原单位本位零遂使p|B_(p−3)时该分子为零。若粗盘D₁亦零，整个低母b⁵可除；同一反向θ⁵、有限GM参数U准确给[U²]H⁻⁵G=16/(21β⁸)单位，故重数只能5或7。常数来源不是再表达同一余根；但两重数、原非中心候选和中心深盘均仍保留。
 
 [CM常数前态](open-archive-2026-12-01-before-Gaussian-CM-constants.md)逐字保1756完整摘要及本次前文。
 
 R1756原κ0和三个高槽、两完整粗盘式已付；D₁/ D₂/S₄及全部β/Frob/source尺度在原文。已发表K₈配Ribet付第二χ单位线定位零。双Bernoulli零时D₁非零排非中心；D₁0、D₂非零仍留T_*=−9(S₄/D₂)^p/(2β²)，双quartic支覆盖Fp。D₁D₂0仍看S₄，三者0及CM中心深盘保留，有限det不代全p。
 
-[R1751](results/R1751-original-Wolstenholme-cuspidal-local-zero-and-noncentral-CM-disk-exclusion.md)以已发表Kurihara的A_(ω⁻²)=0及Ribet在p|B_(p−3)时的A_(ω³)≠0，构造原Hilbert扩张的真χ单位；唯一p素主而全劈，Dirichlet一维迫整χ单位线本位零。R1067原p-only标签因此全部χ=ω⁻²本位零，不借Vandiver/Gras、不由圆单位零猜全单位零。与1071/1075真bare斜率合，在p≡5mod6、p|B_(p−3)时确排原j0分量全部T≠0圆盘，只留CM中心T0深盘；一般SS j≠0,1728只余至多三原盘。保其它素数、j1728、深部及b0，不将modp定位零迭代为高层零；O6仍OPEN。
+R1751原已发表A_(ω⁻²)=0、Ribet及主p素全裂付p|B_(p−3)时整个χ单位线本位零，原R1067全部p-only标签可消费；p≡5mod6的j0非中心盘已排，一般SS仅≤3盘，中心深盘/其它素数/b0均保。完整原文及长摘要在CM常数前态，不能将modp零迭代高层。
 
 [R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
 
