@@ -37,6 +37,8 @@ R1594/1600稀疏、上Banach密度零和原j的o(√T)计数不代有限。R1614
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1674](results/R1674-original-second-whole-test-normalized-Cartier-inverse-and-four-physical-sources.md)以原整格的规范自伴逆 L 构造第二条真 whole 输入 Φμ(r₂)，保四个实际周期与 c_hLȷv、ηL³ȷv。l=0<t且c_h∈p时两条剩余测试真独立；其余等深、c_h单位和参数相关支不外推。全中心由 π∞[−2W₂(S−B(g,j)S_e)]读取，四源及原D(r)固定；原共同导数在这两条允许行中消去，得到完整下一位行列式(8)。τ/p、c_h/η首位、全CM/SS、G★与两导皆零支均保，尚未证明指定行列式非零。
+
 [R1672](results/R1672-original-saturated-CM-test-affine-mother-and-nonzero-Abel-polynomial.md)构造原 M^sat 的实际CM测试，准确饱和阶为 l=min(vη,vb₀,vb₁)，包括t=l；t>l时首中心是原母与前驱的固定组合，全部Abel系数由同一r的J(T)=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))读取。原P3与固定H⁻³前缀迫该多项式对充分大p非恒零：Cauchy接触若成立会给次数≤5插值，却固定有理六阶差在31手算为18。仅得非零共同根至多n−1，未排指定根；t=l+1的第三源除p位、t=l全三源与共同导数商严格保留。
 
 [R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)在同一actual节点同步Honda源/σ靶、level/Weil及物理Hodge，证明θ_t^(p+1)=1；R1560原正则整生成元齐次使KΩ*=ℓ_H=0，完整full-six各尖的Tate同源系数运输将U_p∈p²传遍实际P。故KΩ=ℓ_H(T)，裸权四U_p/p精确为2ξ⁻¹j_b(𝒲₂(𝒟T)/A)(ξs)。指定D_tail给原负κ_pol的全SS单/双极及三CM公式；actual regular商已定，其余指定whole收缩仍需读原整输入，不能用odd对应扩大𝓜。

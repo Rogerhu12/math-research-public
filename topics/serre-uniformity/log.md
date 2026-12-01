@@ -464,3 +464,11 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1673](results/R1673-original-global-first-p-primitive-and-complete-adjoint-contraction.md)由实际θnorm与KΩ=ℓ_H消全SS双极及唯一Cartier共振，构造唯一 ZΩ=Z₀(B)+b²Z₂(B)、两次数≤a−1/a−2，满足Y=BH(T)+(rZ′−b²Z)/(rA)。两pth歧义由三CM固定，SS的p阶原函数尾不删。完整总收缩为 C★/p+D★=τ(DT̃)/p−B★(T)+A★(ZΩ)，其中 A★=−A₁⁻¹CT(Ψ/G)(3X∂X+1)Z；保j=0及真ξ公式的i=k。参考与actual提升同步变化、原I内整体除p、G★和共同导数商均在，未由exactness推周期或Ob为零。
 - 精确原稿 e068a693b2463360c76bf45ae01c609d0a8f640f 经 O1 全文独审，O2 另窄核；root 全读并重新展开 BH 的双/单极、两角色歧义、三CM规范、原Igusa各极界及K(U)恒等；再核两deck三点换元、正负分部号、CT与真ξ的m+1槽。未删SS的pth尾或CM有极测试的regular源。
 - 真实W线性参考与逐输入Teich参考严格区分；τ/p和Z的变化必须同步，原I内完整总和才可除p。全文纸证，无数学程序；H前态逐字归档，O0–O6仍OPEN，下一真实pull不晚于05:03:49。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1674 原第二测试和完整导数消元
+
+- [R1674](results/R1674-original-second-whole-test-normalized-Cartier-inverse-and-four-physical-sources.md)以原整格的规范自伴逆 L 构造第二条真 whole 输入 Φμ(r₂)，保四个实际周期与 c_hLȷv、ηL³ȷv。l=0<t且c_h∈p时两条剩余测试真独立；其余等深、c_h单位和参数相关支不外推。全中心由 π∞[−2W₂(S−B(g,j)S_e)]读取，四源及原D(r)固定；原共同导数在这两条允许行中消去，得到完整下一位行列式(8)。τ/p、c_h/η首位、全CM/SS、G★与两导皆零支均保，尚未证明指定行列式非零。
+- 原稿83771609df46de34ec6104ee1671e4a9fdecdde5经O2全文独审；root全文核并回读R1269全篇，重新推q:kerℓ→g⊥整逆、自伴、b₂/b₃及Lȷv/L³ȷv、两整关系和严格独立条件。物理Π∞最高槽、四源尺度、U_n/V_n换元和l>0双period零、两whole上的全首p与共同导数消去逐项核准。
+- 这里没有将L或q自由施于whole而假定保持格；两行均通过原μ给出成员性。c_h估值一、η估值一、等深、两导皆零及实际低支行列式为零的分支全部仍在。
+- R1673已推3c91aa4d057c9578331a094ecc09583e83c4a302；全篇纸证，无数学程序，全部O0–O6仍OPEN，最近实际pull04:03:49两README空差异。
