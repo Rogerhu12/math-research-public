@@ -1,0 +1,271 @@
+"""Directed full Gram error of the actual three-step, rate-one corrected waist.
+
+Each unmarked raw Gram is polynomial in normalized time in the rotating angle.
+The frozen Gram is evaluated at the shifted angle of the same material point.
+Use a symmetric six-node time interpolant; only the sixth angular derivative
+of the frozen target contributes a time interpolation remainder.
+"""
+import argparse
+from fractions import Fraction as Q
+from functools import lru_cache
+from importlib.util import module_from_spec,spec_from_file_location
+from math import comb,factorial
+import json
+from pathlib import Path
+import numpy as np
+
+
+def local(name):
+    p=Path(__file__).with_name(name+'.py')
+    spec=spec_from_file_location(name,p)
+    m=module_from_spec(spec);spec.loader.exec_module(m);return m
+
+
+N=local('3f95_r262_r447_candidate_normal_tube')
+D,B,M,T,S,I,rat=N.D,N.B,N.M,N.T,N.S,N.I,N.rat
+CHILD='6c751f8eb9be239372b9fbcdb15af6c74a0fac2b4f0509f8b5ca5459ded57a8b'
+ARCH='bdd15e2baa605206c9b9285f0998a571ae6bbe490cdd6821b4118987f5634e90'
+OWN='03bc2d7ef056acbce66da6d86b30b187797835bc23e1ea6def54d9b08f6e43b8'
+RANK=Q('.7959661018438684')
+
+
+def lagrange(nodes,x):
+    ans=[]
+    for i,a in enumerate(nodes):
+        num=Q(1)
+        for j,b in enumerate(nodes):
+            if j!=i:num*=Q(x-b,a-b)
+        ans.append(num)
+    return ans
+
+
+def time_rows():
+    nodes=range(-2,4);degree=5
+    powers=[]
+    for j in nodes:
+        p=[Q(1)]
+        for a in nodes:
+            if a==j:continue
+            b=[Q(0)]*(len(p)+1)
+            for k,x in enumerate(p):
+                b[k]-=Q(a,j-a)*x;b[k+1]+=x/(j-a)
+            p=b
+        powers.append(p)
+    return [[sum(c*Q(comb(i,k),comb(degree,k)) for k,c in enumerate(p[:i+1]))
+             for p in powers] for i in range(degree+1)]
+
+
+def pweights(degree,x):
+    return [sum((-1)**(l-k)*comb(l,k)*comb(l+k,k)*x**k for k in range(l+1))
+            for l in range(degree+1)]
+
+
+def weigh(rows,weights):
+    return sum((rat(c)*p for c,p in zip(weights,rows) if c),I(0))
+
+
+def vector_weights(components,weights):
+    return [[weigh([g[t][k] for g in components],weights) for k in range(3)] for t in range(6)]
+
+
+def shift(z,indices):
+    return I(np.moveaxis(z.l[:,indices],1,0),np.moveaxis(z.h[:,indices],1,0))
+
+
+def spec(a,b,c):
+    return ((a+c).square().sqrt()+((a-c).square()+4*b.square()).sqrt())/2
+
+
+class Gram:
+    def __init__(self,source,arc,field,n,nt):
+        self.native=N.Shape(source,arc,field.controls)
+        self.n,self.nt=n,nt
+        self.degree=len(field.controls)-1
+        if field.rate!=1 or self.degree>2 or n%(6*nt) or nt<8:
+            raise ValueError('expected rate one, time degree at most two, and divisible angular grid')
+        self.modes=(field.controls.shape[2]-1)//2
+        self.order=2*max(4,len(self.native.c.ks),self.modes)
+        self.az=M.table(n,self.native.c.ks)
+        self.caz=M.table(n,self.native.correct.ks)
+        self.cn=M.trig(n,3,True);self.sn=M.trig(n,3,False)
+        self.layers=[N.PeriodicSpace(a[None,...]) for a in field.controls]
+        self.nodes=list(range(-2,nt+3))
+        self.shifts=np.remainder(np.arange(n)[None,:]+np.asarray(self.nodes)[:,None]*(n//(6*nt)),n)
+        self.samples=[Q(j,4) for j in range(5)]
+        self.blend=[]
+        weights=[lagrange(self.samples,Q(k,nt)) for k in self.nodes]
+        for j in range(5):
+            v=np.asarray([float(w[j]) for w in weights])[:,None,None]
+            self.blend.append(I(np.nextafter(v,-np.inf),np.nextafter(v,np.inf)))
+        self.rows=time_rows()
+        self.norm=1-Q(1,2)*(Q(355,113)*self.order/n)**2
+        self.time_remainder=Q(225,64)*Q(5,4)*(Q(355,339)*self.order/nt)**6/factorial(6)
+        self.endpoint_error=Q(5,4)*self.order*Q(1,2**48)
+        if self.norm<=0 or not np.all(np.isfinite(field.controls)):raise ArithmeticError('invalid angular degree')
+        if float(max(abs(float(S.D.PI.l)/3-float(field.space.time_endpoint)),
+                     abs(float(S.D.PI.h)/3-float(field.space.time_endpoint))))>2**-49:
+            raise ArithmeticError('unexpected phase endpoint')
+        # Exact bound for either pi/3 or its registered binary endpoint.
+        h=Q(float(field.space.time_endpoint))
+        if max(abs(Q(float(S.D.PI.l))/3-h),abs(Q(float(S.D.PI.h))/3-h))>Q(1,2**49):
+            raise ArithmeticError('time endpoint outside its rational enclosure')
+
+    def intervals(self,j,sub,der):
+        az=self.az;cn,sn=self.cn,self.sn;n=len(sub)
+        l,h=sub[0];up=j in (0,1,2,6);flat=j in (1,4,6,7);active=j in (0,1,4,5)
+        v=S.rows([S.box(a,b) for a,b in sub])
+        raw,qs,qp,qpp,_=self.native.native(j,sub,az,cn,sn)
+        if active:
+            phys=M.parts(self.native.root,sub,up,flat,h<=S.d)
+            a=T.jets(self.native.c.params(sub,phys,up,flat),az)
+            b=B.physical(B.extra(phys,v,flat,h<=Q(21,100),l>=Q(706,1000) and h<=Q(906,1000)),cn,sn)
+            baseline=[B.H.plus(x,y) for x,y in zip(a,b)]
+        else:
+            if flat:
+                phys=[1+rat(Q(1,50))*v,rat(Q(1,50)),I(0),rat(S.c*S.fz)*(1 if up else -1),I(0),I(0)]+[I(0)]*6
+            else:
+                phys=list(S.physical(v,I(0),I(0),False,h<=S.d))
+                if not up:
+                    for k in [3,4,5]:phys[k]=-phys[k]
+            baseline=[[I(0)]*3 for _ in range(6)]
+        qp,qpp=N.expand(qp),N.expand(qpp)
+        layers=[]
+        for layer in self.layers:
+            slots=[layer.radial(q,layer.temporal(0,0)) for q in qs]
+            c,cv,cvv=[T.stack(s) for s in zip(*slots)]
+            layers.append(T.jets((c,cv*qp,cvv*qp.square()+cv*qpp),self.caz))
+        src=[]
+        for t in self.samples:
+            correction=vector_weights(layers,pweights(self.degree,t))
+            dm=[B.H.plus(a,b) for a,b in zip(baseline,correction)]
+            errs,e,g=M.sheet(phys,cn,sn,dm,None,der)
+            src.append(errs)
+        values=[]
+        for k in range(3):
+            at0=src[0][k]
+            tr=np.broadcast_to(at0.l,(n,self.n))
+            tz=I(tr,np.broadcast_to(at0.h,(n,self.n)))
+            # The reference at every ghost or real node has the same frozen
+            # field and the same material point. Only a cyclic angle shifts.
+            result=tz-shift(tz,self.shifts)
+            for j0 in range(1,5):
+                result=result+self.blend[j0]*(src[j0][k]-tz)
+            values.append(result)
+        return values,e,g
+
+    def batch(self,j,sub):
+        mid=[((l+h)/2,(l+h)/2) for l,h in sub]
+        center,e0,g0=self.intervals(j,mid,False)
+        d,e,g=self.intervals(j,sub,True)
+        width=S.rows([rat((h-l)/2) for l,h in sub])
+        delta=I(-width.h,width.h)
+        nodes=[c+delta*dv for c,dv in zip(center,d)]
+        nodes=[nodes[0]/e,nodes[1]/(e*g).sqrt(),nodes[2]/g]
+        physical=np.zeros(len(sub))
+        for weights in self.rows:
+            coeff=[weigh([p[z:z+self.nt] for z in range(6)],weights) for p in nodes]
+            upper=spec(*coeff).h
+            physical=np.maximum(physical,np.max(upper,axis=(0,2)))
+        # Each midpoint residue below is a true point matrix on the
+        # unmarked portion. Correct for the tiny binary/true-pi shift.
+        lows=0.
+        if j not in (6,7):
+            lows=max(0.,M.raylow(center[0][2:-2]/e0,center[1][2:-2]/(e0*g0).sqrt(),center[2][2:-2]/g0)
+                     -float(self.endpoint_error))
+        out=(I(physical)+rat(self.time_remainder+2*self.endpoint_error))/rat(self.norm)
+        if j in (6,7):
+            # Marked native minus the plane is a Cartesian displacement with
+            # ambient derivative norm <= .000696. At zero and at the other
+            # phase the fictitious plane plus the *same* correction has
+            # derivative norm <=1+.11 on flat unit vectors.
+            dmark=Q(696,10**6)
+            out=(out+rat(2*(2*Q(111,100)*dmark+dmark*dmark)))/rat(Q(999,1000)**2)
+        out=out/rat(RANK)
+        if not np.isfinite(out.h).all():raise ArithmeticError('nonfinite full matrix bound')
+        return out.h,lows
+
+
+def direct_check(model,field):
+    from math import pi
+    maximum=0.;overlap=0;count=0
+    for j,v,x,slope in [(0,Q(9,25),.64,-1.),(1,Q(2,5),.5,-5/6),
+                        (2,Q(3,8),.375,1.),(4,Q(2,5),.5,5/6),
+                        (5,Q(7,20),.35,1.)]:
+        # Upper flat starts at r=1.12, lower at r=1. The active strip
+        # r=1.02+v/10 is only the outer 5/6 of either complete chart.
+        vals,_,_=model.intervals(j,[(v,v)],False)
+        for k in (0,1,model.nt//2+1,model.nt):
+            h=field.space.time_endpoint*k/model.nt
+            for t in (0,7,model.n//3+1,model.n-1):
+                ph=2*pi*t/model.n
+                u=ph+h
+                def gram(y):
+                    v,w=y[1,0,0]*slope,y[2,0,0]
+                    return np.array([v@v,v@w,w@w])
+                raw=gram(field.six(j,[x],[u],h))-gram(field.original.six(j,[x],[u]))
+                for l,a in enumerate(raw):
+                    z=vals[l][k+2,0,t]
+                    dis=max(float(z.l)-a,a-float(z.h),0.)
+                    maximum=max(maximum,dis);overlap+=int(dis==0.);count+=1
+    if maximum>1e-7:
+        raise ArithmeticError(('actual pointwise independent field mismatch',maximum,count))
+    return dict(comparisons=count,binary_observation_max_distance_to_directed_box=maximum,
+                numerical_observations_inside=overlap,measured_field=CHILD)
+
+
+def prove(factory,exterior,reference,candidate,rad,nt,angles,arc,levels,goal,fixture=False):
+    if rad<16 or levels<1 or Q(goal)<=0:raise ValueError('invalid radial cover or goal')
+    field=D.load_field(factory,exterior,reference,candidate)
+    if (D.rank.file_sha(candidate)!=ARCH or field.original.definition['full_c_sha256']!=CHILD or
+        field.original.metric_id!=OWN or field.physical!='56068180b6287e7441fd8de105dd050d167ec7a41bfb9a2abecaff470f28428e'):
+        raise ValueError('the recorded global comparison bounds belong to actual 6c751')
+    obj=Gram(exterior,arc,field,angles,nt)
+    if fixture:
+        return direct_check(obj,field)
+    cuts=sorted({Q(k,rad) for k in range(rad+1)}|{S.d,Q(1,10),Q(21,100),Q(1,4),
+                         Q(1,2),Q(706,1000),Q(3,4),Q(906,1000)})
+    pending={j:list(zip(cuts,cuts[1:])) for j in range(8)}
+    mass=Q(0);paid_upper=Q(0);lower=Q(0);history=[]
+    for level in range(levels):
+        children={};left=Q();paid=0;worst=None;pending_rows=0;full_upper=paid_upper
+        for j,rows in pending.items():
+            groups={}
+            for l,h in rows:
+                groups.setdefault((h<=S.d,h<=Q(21,100),l>=Q(706,1000) and h<=Q(906,1000)),[]).append((l,h))
+            for grp in groups.values():
+                for k in range(0,len(grp),6):
+                    sub=grp[k:k+6]
+                    upper,lo=obj.batch(j,sub)
+                    lower=max(lower,(Q(lo)-2*obj.endpoint_error)/Q('1.2272717964759067'))
+                    for (l,h),y in zip(sub,upper):
+                        current=Q(float(y));full_upper=max(full_upper,current)
+                        if worst is None or float(y)>worst[0]:worst=[float(y),j,str(l),str(h)]
+                        if current<=Q(goal):
+                            mass+=h-l;paid+=1;paid_upper=max(paid_upper,current)
+                        else:
+                            m=(l+h)/2
+                            children.setdefault(j,[]).extend(((l,m),(m,h)));left+=h-l;pending_rows+=1
+        if mass+left!=8:raise ArithmeticError('missing complete material radial interval')
+        row=dict(level=level,paid_new=paid,pending_radial_rows=pending_rows,paid_mass=str(mass),
+            remaining_mass=str(left),whole_operator_upper=D.rank.decimal(full_upper,True),
+            actual_point_lower=D.rank.decimal(max(Q(),lower)),worst=worst)
+        history.append(row);print(json.dumps(row,allow_nan=False),flush=True)
+        pending=children
+        if not pending:break
+    return dict(all_charts=True,all_phases=True,satisfies_goal=not pending,
+        whole_operator_upper=history[-1]['whole_operator_upper'],point_lower=history[-1]['actual_point_lower'],
+        initial_rank_lower=str(RANK),pieces=8,time_cells=nt,angles=angles,
+        interpolation_remainder_old_units=D.rank.decimal(obj.time_remainder,True),angular_factor=str(obj.norm),
+        field=CHILD,archive=ARCH,fixed_metric=OWN,physical=field.physical,
+        canonical_parent=field.space.parent.physical,history=history,source=D.rank.file_sha(__file__))
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    for k in ('factory','exterior','reference','candidate'):p.add_argument('--'+k,required=True,type=Path)
+    for k,v in [('rad',256),('nt',48),('angles',288),('arc',16000),('levels',5)]:
+        p.add_argument('--'+k,type=int,default=v)
+    p.add_argument('--goal',default='.008')
+    p.add_argument('--fixture',action='store_true')
+    result=prove(**vars(p.parse_args()))
+    print(json.dumps(result,allow_nan=False),flush=True)
