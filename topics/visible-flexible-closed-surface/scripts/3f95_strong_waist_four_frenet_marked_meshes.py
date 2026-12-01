@@ -5,12 +5,12 @@ from collections import Counter
 import numpy as np
 def module(name):
     sp=importlib.util.spec_from_file_location(name,Path(__file__).with_name(name+'.py'));m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m);return m
-F=module('3f95_strong_waist_four_frenet_marked_positions')
+patches=module('3f95_strong_waist_four_frenet_marked_positions')
 embedding=module('3f95_short_waist_mesh_embedding')
 def main():
     opt=argparse.ArgumentParser();opt.add_argument('out',type=Path);opt.add_argument('--packet',type=Path)
     opt.add_argument('--rad',type=int,default=11);opt.add_argument('--nu',type=int,default=30)
-    o=opt.parse_args();m=F.Family(o.packet)
+    o=opt.parse_args();m=patches.Family(o.packet)
     area=o.out;area.mkdir(exist_ok=True,parents=True)
     # Resolve all four radius .003 material patches in both directions. ASCII preserves their sub-float32 heights.
     us=list(np.arange(o.nu)*2*np.pi/o.nu)
