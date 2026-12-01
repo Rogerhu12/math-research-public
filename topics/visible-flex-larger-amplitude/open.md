@@ -135,3 +135,5 @@ Run160 unit2三原小件独立reader已准备：原science46631625352与保留�
 Run105按根15只退已完可复算报告：仅原自然完整退出的一个派生报告；原数值失败结论保留。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run105-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
 
 Run108按根15只退已完可复算报告：仅原自然完整退出的一个派生报告；原数值失败结论保留。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run108-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
+
+Run109按根15只退已完可复算报告：仅原自然完整退出的一个派生报告；原数值失败结论保留。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run109-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
