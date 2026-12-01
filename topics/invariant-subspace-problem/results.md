@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4311. 已证明：严格p0剩余大图的五个固定真头开图和完整135系数相容，给实际局部闭浸入。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-five-pivot-opens-and-135-ordinary-coefficient-equations.md)以真实虚二次Plücker及四头闭商相反列付λ★，不取消可能零因子；原Q/24剩余行及所有真实支持双向恢复，含全nil与两帧。未宣大图空。
+
 - **4309. 已证明：严格p0大图的真rest分支选择、相对无分歧及每个实际Artin局部因子T_L/I_L。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-virtual-rest-selector-unramified-physical-Artin-local-factors.md)原Δ方向与虚二次导数、相反根rest值给普通覆盖及选择；各完整首一塔导数由真支持支付，所有余约束保为I_L。没有平坦性或全图空性断言，不增加/删除底nil。
 
 - **4308. 已证明：整个严格p0图的最后规范坐标对完整前系数具有任意底普通对角唯一性，全Artin规范长度≤24lenT、固定τ物理≤72lenT。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-normalized-diagonal-monomorphism-and-full-Artin-fiber-24.md)小图全重数分母消去后提升到大图，双副本原支持差与conductor给单态射及Artin系数像相等；不宣一般底闭浸入或大图排空。
