@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 83bf3cfa7eed7e986b3583697f99a0a3ee7714e4（2026-12-01T04:22:21.483228+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4184.json)。
+- **最近实际 pull / 已读规则提交：** 1ef105c76d2ce8f5a5af327ae99079a9755ab121（2026-12-01T04:27:04.617833+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4185.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 4184全新J零七源F4唯一FIRST登记待runner，120s/1GiB/外135；未预执行。4170成功/4171中止绝不重派。本地不可用；私库04:02:53真pull/reada2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，规则/QUEUE准确。
+- **执行环境：** 无数学运行。4184唯一新FIRST完整0.214445107s/0，全七gcd1/F4原返回；成功永不重播。4170成功/4171中止亦不重派。本地不可用；私库04:02:53真pull/reada2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，规则/QUEUE准确。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-qopen-Jzero-seven-FIRST-4184-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-qopen-Jzero-ordinary-exclusion-4185-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4184 p0 q开图J零完整φ2/F单元/真七源输入，唯一FIRST目标F4待实际；4183完整仿射恢复与全部原费用保。pq0实际高源仍开。4182 m0非零R(t,c)必要/八源ν厚度续，4178首一ν3保。4181严格sum2全H/四mean无C，实际幅度/全P/两mixed及位置开；4177三头共同cover。4175等边闭/u,v,Δ付；4171尾冻。
+- 外均值5：4185 p0 q开图整J零闭/Junit，全七真源唯一完整FIRST；续F=J0/J、真P2及原高K。4183六低仿射/全费保，pq0实际高源续。4182 m0非零R(t,c)必要/八源ν厚度续，4178首一ν3保。4181严格sum2全H/四mean无C，实际幅度/全P/两mixed及位置开；4177三头共同cover。4175等边闭/u,v,Δ付；4171尾冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

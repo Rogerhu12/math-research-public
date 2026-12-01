@@ -1,0 +1,39 @@
+{
+  "number": 4185,
+  "message": "isp: close entire p-zero q-open N2-head-zero face with complete seven-source ordinary return (4185)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-pzero-qopen-Jzero-ordinary-exclusion-4185-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 无数学运行。4184唯一新FIRST完整0.214445107s/0，全七gcd1/F4原返回；成功永不重播。4170成功/4171中止亦不重派。本地不可用；私库04:02:53真pull/reada2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，规则/QUEUE准确。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4185 p0 q开图整J零闭/Junit，全七真源唯一完整FIRST；续F=J0/J、真P2及原高K。4183六低仿射/全费保，pq0实际高源续。4182 m0非零R(t,c)必要/八源ν厚度续，4178首一ν3保。4181严格sum2全H/四mean无C，实际幅度/全P/两mixed及位置开；4177三头共同cover。4175等边闭/u,v,Δ付；4171尾冻。"
+    ]
+  ],
+  "openReplacements": [
+    [
+      "**4184整个p0 q开图的N2一次头J0输入已成，唯一新FIRST登记：** [二次参数域、真七余源及全部普通费用](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-quadratic-field-and-seven-original-univariate-input.md)用完整J0−(V/m)J=q*²(m²−V)/m付V=m²，再原P0/mean给t2m²及b/c/a；全J=−Lφ/(4m²s²)、φ=4m²+m+2，原六次为L²φ且L旧付，不丢厚度。真P2给D=−2m(t−1)²F和F旧单位。全部七PB/PC/NB/NC/κE2/EB/EC落完整QQ[m]/φ的F一变量，尚未判空。源ad16ddb/完整proof69deb/输入e7b516见notes同stem；先全七未约QQ[m,F]和11低恒等，再固定七次gcd、全七整除与目标F4，所有系数逆φ费及最后literal原标签cofactor全RAM/hash，0预试。唯一调用登记后执行，120s/1GiB/外135；未返尾按实际记录，绝不借该输入称一般p0闭。",
+      "**4184/4185整个p0 q开图的N2一次头J零面已普通排除，J现付单位：** [全七源未约化返回与原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整保原六低恢复、J0−(V/m)J、t2m²/权、J=−Lφ/(4m²s²)、φ=4m²+m+2及真P2/D/F费用。唯一run46575238405/job142395958600/attempt1，0.214445107s/0/RSS23028KiB/stderr0，全七原PB/PC/NB/NC/κE2/EB/EC及11低恒等齐，24除法/12系数逆见证，整二次域gcd=1、固定F4成员；全raw QQ[m,F]与φ ordinary cofactor字面验证，RAM62831B/SHA8d11a41a27c6a9a465d24930663935aec9732f3079955bdf2b888b95f8a2ff60。源ad16ddb/输入e7b516和[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)保完整身份，只此一次成功永不重播。最终1∈(I,p,J)D(q)，J逆仅本开图；可用F=J0/J续真P2/七余/实际A2,−6高源，整个q开图仍未闭。"
+    ]
+  ],
+  "indexEntry": "- **p0且q开图的整个N2一次头零面普通排除，J在该图为单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)。唯一0.214445107秒精确全七源返回，完整二次域gcd1与固定F4成员；原raw+φ、11低源、12系数逆及完整原十五标签/尺度回填给1∈(I,p,J)D(q)。只付本图J，不称整个p0或311闭，成功不重播。",
+  "logLines": [
+    "4185刊整J零原普通排除，proof72db9039868562c9d611782b88a94ae55d0eb225，8173B/213/SHA25681110edfa360cfd6b57f9623e70e3f882eca8f151640232e90c86f1205d64c6c。4184唯一main e08d52a3d52382e5ee24c0272322fbbb06631551，run46575238405/job142395958600/attempt1，04:22:34.517588→04:22:34.732237，0.21444510700000308s/0/RSS23028KiB/stderr0。源ad16ddb/输入e7b516与事前SHA完全同，0重执行。",
+    "全七未约QQ[m,F]形成后11真低恒等和φ商全返，F度4/4/4/4/3/3/3、m最大31。七次顺序扩展gcd及全部七整除商，24次division、12逆的literalφ费完成；gcd monic1，固定目标F4余0。完整gcd/target raw+φ ordinary字面验证，RAM证书62831B/SHA8d11a41a27c6a9a465d24930663935aec9732f3079955bdf2b888b95f8a2ff60；stdout1063B/SHA37aa68c8281df1b2cdb8bdbd2646d85cd4a4b4f7323b9072a678be9fda33ae44。无系数payload入库/Release，小回执29c04e9保准确两记录/预算。",
+    "全ordinary1接4183实际五恢复差及4184原N2、V/S2/P0/t/b/c、J/φ、P2/D/F与em/es全费用，D/d/F始终随动，原p和u尺度全返，给1∈(I311,p,J)D(q)，仅本q开图付款J。其完整二次域/七源/所有F4尾已全部完成，不再列待算也不重播。后续使用真实F=J0/J继续P2纯权头、全部七余与真实A2/−6，不以本面闭冒全图闭。",
+    "4184登记前真pull/read83bf3cfa7eed7e986b3583697f99a0a3ee7714e4于04:22:21.483228，04:22:25.169678首推e08d52a成功；数学前另真pull/readf15eba615096eccbb2961e207f7564cb1c9dd6cb于04:22:34.257476，两README均无差异。m0/X0的完整pure-t稿已全文读；pq0继续完整真高源矛盾，strictsum2继续真实六点两厚CRT。每条单独登记，原其他失败尾仍冻，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md",
+      "blob": "72db9039868562c9d611782b88a94ae55d0eb225",
+      "sha256": "81110edfa360cfd6b57f9623e70e3f882eca8f151640232e90c86f1205d64c6c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json",
+      "blob": "29c04e9ae90a3cec5fab3f56b4d9b8ab200e0790"
+    }
+  ]
+}
