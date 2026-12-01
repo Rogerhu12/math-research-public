@@ -444,3 +444,5 @@
 - [R268：真实Gram收费周期核与半径1/2起的全正侧点值界](results/R268-charged-periodic-kernel-and-full-positive-exterior-from-one-half.md)：同R244解[21/64,49/128]<4.473e−7，[1/2,67/64]<4.595e−7；合R264覆盖[1/2,25/8]，全Gram仅用一次。
 
 - [R249：真实角特征的anchored外域试探及两物理端](results/R249-anchored-physical-exterior-cut-and-waist-endpoints.md)：全真实3027步端点导数界给cut归一.374491457；腰端比较宽upper186919.205，未付源/seam/mean和旧principal仍保。
+
+- [R258：真实自然输入的完整低根物理两行及尾费用](results/R258-true-natural-root-head-columns-and-complete-tail-prices.md)：原全归一97起upper1.722873892；保自然97/98有限行后≥99余项.044937157，含非带J、完整低列及∞尾。
