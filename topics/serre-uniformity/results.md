@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实邻点的偶切触质量、本位预算与扭的平方自由核**：[R1677](results/R1677-original-real-CM-neighbour-mass-local-depth-and-squarefree-twist-kernel.md)在原β_F=0、同一有理R下，把全部形式邻位和本位放入同一高度预算：Σ_E t_q logq+(s−2)logp≪p^(4/3)。故扭D_F的平方自由核lograd≪p^(4/3)；实a0邻点的偶切触、实际R约化阶p质量为H₀(p)+O(p^(4/3))。非实两臂作为同式推论，复用R1625已付本原质量/q下界；固定L与变化局部扭分开，固定坏位、原N及p贡献全部处理。该必要条件未排β_F零。
+
 - **两个真实pure测试锁定原有理盘的Abel相位**：[R1676](results/R1676-original-two-pure-tests-and-residual-Honda-Abel-phase.md)对同一整积分选两个真实pure中心b、b(1−b³)，比较相邻单位槽，准确锁(β̄_src Ā◇³)^−1=−3A₁⁶及−C̄_*K̄◇=K_old∈Fp×。因此y=−3A₁⁶w；仅原有理盘w∈Zp才给y₀∈Fp，一般几何根不作下降。没有逐项认同两套Honda框，也未消去β_src真实首p、两period零支或原导数条件。
 
 - **原标签质量新界与真正不同的留一本位向量**：[R1675](results/R1675-original-component-label-mass-and-distinct-Robert-values-at-the-same-denominator.md)对同一有理除点的全部有序差聚簇，统一得到每个标签质量D_a≪p^(1/3)（含a=0），故不同非零标签≫p^(2/3)。保实际m_i后，同一r_i²的质量≪p^(2/3)/logp，所以不同r_i²≫p^(1/3)logp。深支d(C)−1、浅支d(C)个共同保η辅助后，同一原留一族恰有这么多不同本位向量；仅相应原核维数条件允许Q空。全部向量仍同线，其数目未超过可容上限，未由此排β_F零。

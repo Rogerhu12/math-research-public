@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1677](results/R1677-original-real-CM-neighbour-mass-local-depth-and-squarefree-twist-kernel.md)在原β_F=0、同一有理R下，把全部形式邻位和本位放入同一高度预算：Σ_E t_q logq+(s−2)logp≪p^(4/3)。故扭D_F的平方自由核lograd≪p^(4/3)；实a0邻点的偶切触、实际R约化阶p质量为H₀(p)+O(p^(4/3))。非实两臂作为同式推论，复用R1625已付本原质量/q下界；固定L与变化局部扭分开，固定坏位、原N及p贡献全部处理。该必要条件未排β_F零。
+
 [R1675](results/R1675-original-component-label-mass-and-distinct-Robert-values-at-the-same-denominator.md)对同一有理除点的全部有序差聚簇，统一得到每个标签质量D_a≪p^(1/3)（含a=0），故不同非零标签≫p^(2/3)。保实际m_i后，同一r_i²的质量≪p^(2/3)/logp，所以不同r_i²≫p^(1/3)logp。深支d(C)−1、浅支d(C)个共同保η辅助后，同一原留一族恰有这么多不同本位向量；仅相应原核维数条件允许Q空。全部向量仍同线，其数目未超过可容上限，未由此排β_F零。
 
 [R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。
