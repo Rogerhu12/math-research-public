@@ -6,7 +6,7 @@
 
 作者eeaa0f4ced1396b825ddea76b4c06404c33b4160取消H/held。δmat=max_t min_{A∈E(3)}max_p|Ft(p)−AF0(p)|≥.05D，含反射、可材料滑动；闭连通C²、时间C²连续、全时嵌入、δE>0、reach≥.1D，同一个完整g全材料/时间相对Gram算子误差≤1e−6。固定g/参数/时间域，真增加空间/角/时间未知并实际求到机器/求解容差，不是构造缺陷渐近；多真STL各<5MB。更强δmat≥.2D、δE≥.05D继续。线性KKT不冒非线性准确收敛；有限扫描和有边结果不冒全闭证明。
 
-宿主02:49后不可用，04:29仍无环境；按根§8仅API保存小UTF8源/结论。恢复立即正常Git，先保护本地同名未跟踪源码再pull。旧notes工作区/备份必须留到R262三原网完成。三agents持续，执行待验证源不冒pass。
+宿主02:49后不可用，04:53仍无环境；按根§8仅API保存小UTF8源/结论。恢复立即正常Git，先保护本地同名未跟踪源码再pull。旧notes工作区/备份必须留到R262三原网完成。三agents持续，执行待验证源不冒pass。
 
 ## 1. 同53d完整直接时空四次真实更新
 
@@ -58,8 +58,10 @@ short新闭体0097真63→126空间六步，独立Gram.067105244/K2.91910/D3.803
 
 ## 6. 实际pull与固定纪律
 
+04:52根按公1093ae4b4ede461bbf03f7dbf3d72c2e4e20a155/私d341fec2074b4180720122815792905a2015786a，只读新增公§17/私§16：环境/API失败须退避并并行推进，未完成不停；题无变。根runner规则门已更新3fff6fcd，旧任务规则退出不冒数学失败。
+
 最新规则核对：2026-12-01 04:53 UTC，D2带证书runner实际公pull/rebase 9bfb35a541115c9cc4032ff48071e0919ae96785；私成功pull ad0294564f2b4e714a176985b7860499874ac4d8。三README无差异，本题QUEUE仍本会话进行中；run46578892372。
 
-原本地02:12两pull完整收据沿前H。已读blob：公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18，题0fcd0958b4c11d310601a8add083087d6c038b90，私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。至少每小时真双pull，下一≤05:43 UTC；每次立即只读差异照新规、读过HEAD入H。非FF普通pull --rebase循环推成，绝不force。
+原本地02:12两pull完整收据沿前H。已读blob：公根7995ed481ede27c17bd5bc67b80604612403a328，题0fcd0958b4c11d310601a8add083087d6c038b90，私根ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤05:43 UTC；每次立即只读差异照新规、读过HEAD入H。非FF普通pull --rebase循环推成，绝不force。
 
 root主index，agents独有index；PAT仅临时CLI，新agent按根§16。H<10KB/md<100KB/topic<200MB；实际untruncated Git树11058文件188476517B，不把du分配量当字节超限。§15禁生成数组/整证/mesh入Git、Release、Actions artifacts/cache。公开ubuntu-latest≤6h/总并行≤20。/home和/tmp会丢，实体/证/断点保持久workspace或已交；只清自己的可重生缓存，不删Git对象。容量、时限、输入失败、子问题完成均不是收尾理由。
