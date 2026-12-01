@@ -77,3 +77,5 @@
 | R1253 | [实际Run158核支持与三变量连续证书](results/R1253-exact-spindle-core-support-and-a-three-variable-continuous-certificate-for-the-frozen-Run158-world.md) | 两核全t支持>.61872；真实全肩条件付reach .26及宏标，实际符号覆盖/精化仍待 |
 
 - [R1254：固定有限物理oscillator带、真实转角和跨全部接段signed normal product](R1254-a-finite-physical-oscillator-band-with-a-real-turn-bounded-curvature-and-one-signed-normal-product.md)；非圆宏返回和全闭共同g未付。
+
+- [R1255](R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md)：实际自由帽口外四阶世界法向芽与dyadic列精确扫描付两相嵌入后的δE>0；不依exact g，未付全闭嵌入/厚度/宏位移。

@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T07:14:16.368730+00:00在公共Actions临时partial sparse clone真实git pull --rebase至1dbefddcea266667a4ff202fb4da6df4989756f9；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T07:22:36.188734+00:00在公共Actions临时partial sparse clone真实git pull --rebase至58a1d38198c4789d0ed53c4fedf4e9b8677ed854；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -79,3 +79,5 @@ root于2026-12-01T07:14:16.368730+00:00在公共Actions临时partial sparse clon
 - Run159完整独立输入已发布，尚待实际首启：六新文件加三逐字旧Python依赖，完整九件闭包；两帽/整回程自由，s=.090开始可调先于.100基形弯曲，保真平面标记接环。真实五点含反射下界比较同初像连续D上界；12原D→一次冻g→原F1–3及全audit预算不减。详[完整合同](computations/run159-free-cap-joint-frozen-metric.md)；执行身份后记，不把prepared当达标。
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull f9d59a8057ed6395a1e7afb3f7dbc3433c57d62c
+
+- **R1255。** 对159实际有限字，只要初/四分之一相嵌入，x坐标任一m非4倍的正弦/余弦Cheb列非零即δE>0：真世界graph在.090口外四阶法向芽不具quarter不变性；四独一曲率Hölder标记排尽E3。有理半径超越性给逐字精确判据，附自足Gaussian整数积分证明；不依exact g，未付嵌入/宏位移/全reach。
