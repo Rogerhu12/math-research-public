@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 16:11:02 UTC / 248cf0ccf2fc80250637f64545e2ec54e1f91b95**。
-私库最近实际终端 pull 为 **2026-12-01 16:10:58 UTC / a519506a37d4ad105dcc01e1e480edc1ae9e35f0**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 16:16:11 UTC / 4279745409ab50de924f722e9254b875c8320b69**。
+私库最近实际终端 pull 为 **2026-12-01 16:16:08 UTC / fc3d4fe512e2b8705192e02099638d893c83bffd**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -38,7 +38,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [B1原两支](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 旧46573662390/46582365525的完整q、费用和失败范围保原note；各自接下述真实末态。
 
 
-[B1横钟真0](notes/2026-12-01-r940b-transverse-clock-stable-and-large-spatial-return.md) 46642597618/15488927599，新2553390839439ns，0XYZ；实际稳η.04463092641/κτ.988638903/球−6.18e−12/有限材.02591761×sampleD。大meridian .3伴η5.62624/κτ1.31625/球.07048，非达标。接完整稳/大各实体与cap材料包，在共同真实二阶空间代价下联求自由协方差与方差；F0/g不换，全g/厚/两幅开。
+[B1八场真0](results/R940B1-eight-finite-packet-trajectories-after-the-transverse-clock-decision.md) 46667391498/15508671459，新5453286642549ns，0XYZ/0图。原稳η.04464495/κτ.9886389/球负/有限材.02586884×sampleD；真b3_q0材.28453770但η5.62709/κ1.22110/球.066895，只是提案。旧横钟0全q/费保原note；接完整稳父与该实中幅，释放协方差/四向可积分极/全XYZ；全D/g/厚/像仍开。
 
 
 [B0法相位真1](results/R940B0-one-spatial-update-after-the-positive-scale-and-normal-phase-fits.md) 46667418507/15503297546，新1634805183069ns，1XYZ/0图；末η.05061596/κτ1.32725435/球负/有限材.00838434×sampleD。独立宽材.40063979却η113.67696/κτ4359707.91，非接受。原Fermi1及原费沿note保；接完整两态做真局部proper位姿与全XYZ，F0/g不换。

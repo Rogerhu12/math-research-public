@@ -106,6 +106,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - R938 [真15后的三方向空间步](scripts/r938_repair_both_stretches_and_normal_curvature_after_fifteen_physical_rolling_maps.py)：四源4fca绑定15503327149全部15有序map/原独占费，真两主方向+法向生成正空间复合，同一全六迹及两短弦矩逐图传；两全网与.744/.81新时点全峰判，包bundle数与map数分记，严格两幅每候选重扣。
 
+- [B1八场真0](results/R940B1-eight-finite-packet-trajectories-after-the-transverse-clock-decision.md)：46667391498/15508671459，新5453286642549ns；0XYZ/0图，稳η.04464495/κτ.98863890/材.02586884×sampleD。实b3_q0材.28453770与κ1.221104保作独立完整提案；wide b0_q3材1.104673却η1359.125/κ465224，不能计接受或宏达标。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
