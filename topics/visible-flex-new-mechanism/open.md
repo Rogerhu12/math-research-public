@@ -96,6 +96,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938保弦任意正面积](results/R938-prescribing-the-entire-area-by-an-affine-physical-change-fixing-a-material-chord.md)：真标弦为轴，(z,v)→(z+d·v,λKv)，K∈SL2；J=λ√(λ²n∥²+|K^-T(n⊥−dn∥)|²)严格从0到∞，任正总面积唯一λ。初K=I/d=0令λ0=1，真初D/弦幅保；两shear与3个SL2方向仍自由，真实g/厚/整像另求。
 
+- [H95有界位形/主根面](results/R935-a-bounded-Cartesian-continuation-of-the-near-resonant-field-and-the-primary-ground-faces.md)：U/［1+(dt^k)²ᵐ+λᵐ|U|²ᵐ］^(1/2m)，(k,m)=(3,1)/(2,2)改动从9/10阶起，保原七阶且|高场|≤λ^-1/2；全XYZ可另解锁。实际新八次盒ρ″仅一换号，primary正规A=f/S²左右正解的log-derivative差决定ground符号；两真面尚待返回。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
