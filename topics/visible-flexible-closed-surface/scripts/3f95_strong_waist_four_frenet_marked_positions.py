@@ -174,8 +174,8 @@ def fixture(f):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('archive',nargs='?',type=Path);p.add_argument('--whole',action='store_true');a=p.parse_args()
-    f=Family(a.archive);fixture(f)
-    if a.whole:
+    p=argparse.ArgumentParser();p.add_argument('archive',nargs='?',type=Path);p.add_argument('--whole',action='store_true');options=p.parse_args()
+    f=Family(options.archive);fixture(f)
+    if options.whole:
         H=load('3f95_strong_waist_rich_long_rolled_cauchy_family')
         print(json.dumps(dict(stage='complete-four-local-Frenet-marks',id=f.physical,joins=H.H.checks(f),observed=H.phase_score(f,61,151,13))),flush=True)
