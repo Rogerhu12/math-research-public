@@ -49,7 +49,7 @@ class Family:
         # The original marker support and retained cut are material labels used
         # only for selecting observer sites. The six physical jets always include
         # the complete time-dependent discovery displacement, including there.
-        for label in ('mark','collar','rf','flat','manifest'):
+        for label in ('mark','collar','rf','flat','manifest','material_radial_nodes','material_angular_nodes'):
             if hasattr(space.parent,label):
                 setattr(self,label,getattr(space.parent,label))
 
