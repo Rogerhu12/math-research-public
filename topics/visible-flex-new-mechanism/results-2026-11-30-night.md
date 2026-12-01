@@ -542,3 +542,5 @@
 - R940B1 [变pole真1及初形实际reach样本](notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md)。
 
 - R940B0 [局部体变真0及初时曲率峰](notes/2026-12-01-astra-r940b0-local-volume-rotations-and-the-retained-initial-curvature-peak.md)。
+
+- R940B1 [两独立完整物理端及同原g求解六源](scripts/r940b_change_both_entire_spatial_endpoints_on_the_frozen_registered_B11_material.py)。
