@@ -1,4 +1,4 @@
-"""Bind the original physical cut jets and 74 by 24 DN to a fresh binary root."""
+"""Bind the original physical cut jets and (3M+2) by M DN to a fresh binary root."""
 import argparse,gzip,json,os,subprocess
 from pathlib import Path
 import numpy as np
@@ -11,7 +11,7 @@ def main():
     a=p.parse_args();assert 1<=a.audit_block<=1152;work=a.work.resolve();out=a.out.resolve();out.mkdir(parents=True,exist_ok=True);bind=json.loads((work/'binding.json').read_text());history=json.loads((a.root/'history.json').read_text());last=history[-1]
     assert last['fresh_jacobian'] and last['norm']==max(last['blocks'].values())<1e-9 and min(last['A'],last['D'])>0
     state=a.root/'verified-state.npz';ns=(work/'native').resolve();op=ns/'scripts/950f-tail-stage-port-v3.mjs';core=ns/'scripts/950f-tail-stage-core.mjs'
-    M=len(bind['normalized_U']);assert M in (24,32)
+    M=len(bind['normalized_U']);assert M in (24,32,40,42,44,48)
     with np.load(state) as z:
         states=z['states'];G=z['graph'];assert states.shape==(144*json.loads((work/'runtime.json').read_text())['depth']+1,2*M) and G.shape==(M,M) and np.isfinite(states).all() and np.isfinite(G).all() and float(z['linear_backward_error'])<1e-11
         assert np.allclose(states[0,:M]*R**4,bind['computational_H'],rtol=1e-11,atol=max(abs(states[0,:M]))*R**4*1e-15)

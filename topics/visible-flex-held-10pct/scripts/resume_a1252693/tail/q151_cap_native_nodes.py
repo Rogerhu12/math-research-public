@@ -8,7 +8,7 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     for k in ('work','source','out'):ap.add_argument('--'+k,type=Path,required=True)
     ap.add_argument('--root',type=Path,help='Verified binary all-node Newton solve, if the original cloud packet is absent');ap.add_argument('--substeps',type=int,default=8);a=ap.parse_args();work=a.work.resolve();source=a.source.resolve();out=a.out.resolve();out.mkdir(exist_ok=True,parents=True)
-    bind=json.loads((work/'binding.json').read_text());cfg=json.loads((work/'runtime.json').read_text());stages=144*cfg['depth'];assert 1<=a.substeps<=32 and cfg['spacing']==2 and cfg['modes'] in (24,32)
+    bind=json.loads((work/'binding.json').read_text());cfg=json.loads((work/'runtime.json').read_text());stages=144*cfg['depth'];assert 1<=a.substeps<=32 and cfg['spacing']==2 and cfg['modes'] in (24,32,40,42,44,48)
     if a.root:
         st=a.root/'verified-state.npz';raw=np.load(st)['states'];last=json.loads((a.root/'history.json').read_text())[-1];assert last['fresh_jacobian'] and last['norm']==max(last['blocks'].values())<1e-9
     else:
@@ -26,6 +26,7 @@ for(const {n,state} of fspec.states){
 }
 fs.writeFileSync(process.argv[4],JSON.stringify({rows,nodes,cuff:h*physical.parameters.rCuff,lo:h*physical.cells[cfg.depth].profiles[0](0).r}));'''
     driver=sc/'q151-complete-node-readback.mjs';driver.write_text(pre+f+suf);ref=ns/'repro/source-root';graph=source/'graph.json';env=dict(os.environ,VISIBLE_FLEX_SOURCE_ROOT=str(ref),CLOSING_TAIL_CACHE=str(ref/'topics/large-amplitude-twist-flex/scripts'),M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=digest(graph),VISIBLE_FLEX_NATIVE_MANIFEST=str(ns/'native-manifest.json'),VISIBLE_FLEX_NATIVE_MANIFEST_SHA256=digest(ns/'native-manifest.json'),VISIBLE_FLEX_NATIVE_RUN_DIR=str(out/'unused-native'));key=digest(st);results=[]
+    for key_name in ('LD_LIBRARY_PATH','LD_PRELOAD'):env.pop(key_name,None)
     for b in range(0,stages+1,80):
         target=out/f'{key[:10]}-s{a.substeps}-{b:04d}.json';inp=out/'request.json';end=min(stages+1,b+80)
         if not target.exists():

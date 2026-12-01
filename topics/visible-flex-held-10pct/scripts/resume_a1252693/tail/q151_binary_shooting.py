@@ -30,11 +30,16 @@ class Batch:
             # require its source-recorded fingerprint, full bytes and native output.
             original=next(v for v in map(json.loads,(root/'events.jsonl').read_text().splitlines()) if v['event']=='batch_start' and v['call']==1 and v['withJac'])
             run=read(first_output.with_suffix(first_output.suffix+'.parallel.json'));assert run['success'] and run['parent_returncode']==0 and run['with_jacobian'] and run['stages']==self.n and run['original_input']['sha256']==original['input']['sha256']
-            assert run['complete_output']['sha256']==file_sha(first_output) and run['native_cli']['sha256']==file_sha(work/'batch') and run['source']['sha256']==file_sha(work/'native-source-template/parallel_native_batch.py')
+            assert run['complete_output']['sha256']==file_sha(first_output) and run['native_cli']['sha256']==file_sha(work/'batch')
+            parent=file_sha(work/'native-source-template/parallel_native_batch.py')
+            if run['source']['sha256']!=parent:
+                assert run['source']['sha256']==file_sha(Path(__file__).with_name('q151_resume_batch.py'))
+                assert run['parent_parallel_source']['sha256']==parent and run['all_original_stage_payloads_verified'] is True
+                assert run['completed_original_records']+run['computed_additional_records']==self.n
             assert file_sha(root/'0001-jac-input.bin')==original['input']['sha256']
             self.record=dict(payload_token=original['token'],input=original['input'],output={'sha256':file_sha(first_output)});self.init={'request':{'height':read(work/'binding.json')['computational_H']}}
         self.q=np.asarray(self.init['request']['height'],float)/self.zero**4
-        N=self.n;self.m=len(self.q);assert self.m in (24,32) and self.m==read(work/'runtime.json')['modes'];assert len(self.graph['graphs'])==N+1 and len(self.graph['gains'])==N
+        N=self.n;self.m=len(self.q);assert self.m in (24,32,40,42,44,48) and self.m==read(work/'runtime.json')['modes'];assert len(self.graph['graphs'])==N+1 and len(self.graph['gains'])==N
         self.g=np.asarray(self.graph['graphs'][-1]);self.scale=np.ones(N+1);self.scale[0]=max(1e-250,max(abs(self.q)));gains=np.asarray(self.graph['gains'])[:,0]
         for n in range(N):self.scale[n+1]=self.scale[n]/abs(gains[n])
         if first_output is not None:
@@ -100,7 +105,7 @@ class Batch:
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--work',type=Path,required=True);p.add_argument('--out',type=Path,required=True);p.add_argument('--graph-qr',action='store_true',help='Solve every original node by low-memory orthogonal propagation of the far subspace');p.add_argument('--wire-dir',type=Path,help='Separate storage for reproducible wire inputs/outputs and transient native shards');p.add_argument('--first-output',type=Path,help='Complete authentic native first output matching the original saved wire input if its Node driver exited');p.add_argument('--all-tangents',action='store_true',help='Save complete actual all-node transfer for later same-metric continuation');a=p.parse_args();a.out.mkdir(parents=True,exist_ok=False)
-    batch=Batch(a.work.resolve(),a.out.resolve(),a.first_output,a.wire_dir);batch.graph_qr=a.graph_qr or batch.m==32;Y=np.asarray(batch.init['checkpoint']['states'],float);assert Y.shape==(batch.n+1,2*batch.m) and np.isfinite(Y).all()
+    batch=Batch(a.work.resolve(),a.out.resolve(),a.first_output,a.wire_dir);batch.graph_qr=a.graph_qr or batch.m>=32;Y=np.asarray(batch.init['checkpoint']['states'],float);assert Y.shape==(batch.n+1,2*batch.m) and np.isfinite(Y).all()
     ev=batch.run(Y,True,True)
     if a.first_output is None:assert ev['norm']==batch.init['row']['norm']
     base=ev['J'];used=0

@@ -122,7 +122,20 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     for k in ['work','chord','factory','template','annulus','history']:parser.add_argument('--'+k,type=Path,required=True)
     parser.add_argument('--workers',type=int,default=2)
-    parser.add_argument('--angular-port',type=Path,help='Source-checked full 32-mode zero-height graph on the same depth')
+    parser.add_argument('--angular-port',type=Path,help='Source-checked zero-height graph at the requested order and fixed depth')
+    parser.add_argument('--angular-modes',type=int,choices=(32,40,42,44,48),default=32)
+    parser.add_argument('--physical-depth',type=int,default=8,help='Explicit native depth at this same angular order and fixed physical metric')
+    parser.add_argument('--depth-reference-port',type=Path,help='Genuine same-order native port at the separately recorded shorter depth')
+    parser.add_argument('--depth-reference-field',type=Path,help='Its original field with identical material rim, radial scale and continuous metric')
+    parser.add_argument('--angular-prefix-port',type=Path,action='append',default=[],help='Previously represented port, starting at verified M32')
+    parser.add_argument('--angular-reference-binding',type=Path,help='Lower-order genuine native binding at the identical metric and physical cut')
+    parser.add_argument('--angular-field-angles',type=int,help='Actual high annular field projection quadrature')
+    parser.add_argument('--angular-germ-reference-field',type=Path,help='Explicit lower-order pure e459 reference for an identical analytic germ and genuine prefix graphs only')
+    parser.add_argument('--fixed-u-depth-boundary',type=Path,help='Genuine shorter-depth nonlinear boundary at this identical accepted annular field and U')
+    parser.add_argument('--fixed-u-depth-root',type=Path,help='Its matching original fresh verified-state.npz')
+    parser.add_argument('--angular-field-port',type=Path,help='If different, the actual enclosing-order port used when the accepted field was solved')
+    parser.add_argument('--angular-anchor-field',type=Path,help='Original accepted field of the finite boundary used by the annular solver')
+    parser.add_argument('--angular-anchor-boundary',type=Path,help='Optional source-bound finite-nonlinear endpoint employed solely to reconstruct the accepted annular subsystem')
     parser.add_argument('--geometry',type=Path,help='Individual fixed geometry accompanying a separately accepted implicit field history')
     parser.add_argument('--depth-port',type=Path,help='Same physical metric with a longer original stable graph')
     parser.add_argument('--export-input-only',action='store_true',help='Stop the original physical process group once its complete authentic first F/J input and immutable stages are on disk; no root or output is asserted')
@@ -132,27 +145,53 @@ def main():
     args=parser.parse_args();assert not (args.export_input_only and args.export_first_batch);assert 1<=args.workers<=32;work=args.work.resolve();work.mkdir(parents=True);events=work/'events';events.mkdir()
     cfg=native.read(data(args.template,'design.json',CONFIG));graph_file=data(args.template,'graph.json.gz',GRAPH)
     data(args.template,'geometry.json',GEOMETRY);port=native.read(graph_file.parent/'linear-port.json')
+    chain=[]
+    if not cfg['depth']<=args.physical_depth<=32:raise ValueError('Invalid requested physical depth')
+    deeper=args.physical_depth>cfg['depth']
+    validate_field=deeper or args.angular_modes>32
+    assert bool(args.fixed_u_depth_root)==bool(args.fixed_u_depth_boundary)
+    if args.fixed_u_depth_boundary:assert deeper and not args.angular_germ_reference_field
+    if args.angular_germ_reference_field:assert args.angular_modes>32 and not deeper
+    if not deeper and (args.depth_reference_port or args.depth_reference_field):raise ValueError('Depth reference requires a longer physical depth')
+    if validate_field and not (args.angular_port and args.geometry):raise ValueError('Missing actual high physical field/port')
+    if not validate_field and (args.angular_prefix_port or args.angular_reference_binding or args.angular_anchor_boundary or args.angular_anchor_field or args.angular_field_port or args.angular_field_angles):raise ValueError('High-field options require explicit --angular-modes')
     if args.depth_port and args.angular_port:raise ValueError('Supply one resolved refinement before a simultaneous refinement')
     if args.angular_port:
         refined=native.read(args.angular_port);graph_file=args.angular_port.with_name('graph.json.gz')
-        assert refined['config_sha256']==CONFIG and refined['verified_prefix_graph_sha256']==GRAPH and refined['graph_sha256']==digest(graph_file) and refined['modes']==32 and refined['steps']==cfg['linearSteps'] and refined['stages']==144*cfg['depth'];port=refined
+        assert refined['config_sha256']==CONFIG and refined['graph_sha256']==digest(graph_file) and refined['modes']==args.angular_modes and refined['steps']==cfg['linearSteps'] and refined['stages']==144*args.physical_depth
+        if deeper:
+            from q151_depth_graph_chain import check_depth_chain
+            chain=check_depth_chain(args.angular_port,args.angular_prefix_port,args.angular_modes,args.physical_depth,cfg,CONFIG,GRAPH)
+            cfg['depth']=args.physical_depth
+        else:
+            assert refined['verified_prefix_graph_sha256']==GRAPH
+        if args.angular_modes>32 and not deeper:
+            from q151_angular_native import check_graph_chain
+            chain=check_graph_chain(data(args.template,'graph.json.gz',GRAPH),port,args.angular_port,args.angular_prefix_port,args.angular_modes)
+        port=refined
     if args.depth_port:
         refined=native.read(args.depth_port);graph_file=args.depth_port.with_name('graph.json.gz')
         if not (refined['config_sha256']==CONFIG and refined['original_graph_sha256']==GRAPH and refined['graph_sha256']==digest(graph_file) and refined['modes']==24 and 8<refined['depth']<=32 and refined['linear_far']==cfg['linearFar'] and refined['steps']==cfg['linearSteps'] and refined['stages']==144*refined['depth']):raise ValueError('Refined graph does not have the same physical metric and far field')
         port=refined;cfg['depth']=refined['depth']
-    depth=cfg['depth'];stage_count=144*depth;M=len(port['D']);assert M in (24,32)
+    depth=cfg['depth'];stage_count=144*depth;M=len(port['D']);assert M in (24,32,40,42,44,48)
     report=native.read(args.history);field_sha=digest(args.annulus);records=report if args.geometry else report['history']
     saved=next(x for x in records if x.get('field_sha256')==field_sha and x.get('accepted') and x.get('modes')==M)
-    affine_info={}
+    affine_info={};angular_info={}
     with np.load(args.annulus) as ds:
         if args.geometry:
             from q151_annulus import SOURCES
             geom=native.read(args.geometry)
-            if 'macro_affine' in geom:
+            if args.fixed_u_depth_boundary:
+                from q151_fixed_u_depth import validate
+                saved,angular_info=validate(args,ds,saved,geom,port,field_sha,chain)
+            elif validate_field:
+                from q151_angular_native import check_field
+                saved,angular_info=check_field(args,ds,saved,geom,port,field_sha,chain)
+            elif 'macro_affine' in geom:
                 saved,affine_info=check_affine_annulus(args,ds,saved,geom,port,field_sha)
             else:
                 assert hashlib.sha256(json.dumps(geom['geometry'],separators=(',',':')).encode()).hexdigest()==ds['geometry'].item();assert list(SOURCES)==saved['source_sha256']==geom['source_sha256'];gref=next(r for r in geom['history'] if r['metric']==ds['geometry'].item() and r['scale']==saved['scale'] and r['accepted']);saved={**saved,'metric':gref['metric']}
-            assert saved['port_sha256']==digest(args.angular_port) and saved['radial_nodes']==len(ds['x']) and np.isfinite(ds['dy']).all()
+            assert saved['port_sha256']==digest((args.angular_field_port or args.angular_port) if validate_field else args.angular_port) and saved['radial_nodes']==len(ds['x']) and np.isfinite(ds['dy']).all()
         assert ds['y'].shape==(2*M+1,len(ds['x'])) and ds['geometry'].item()==saved['metric'] and float(ds['scale'])==saved['scale'] and np.isfinite(ds['y']).all()
         length=float(ds['x'][-1]);U=ds['y'][:M,0].copy()
     h=np.exp(-length);w=1.1*h*W
@@ -161,8 +200,9 @@ def main():
     source=dict(annulus_sha256=field_sha,annulus_geometry=saved['metric'],annulus_scale=saved['scale'],normalized_U=U.tolist(),
                 h=h,physical_ri=R*h,physical_w=w,computational_H=target.tolist(),height_physical=(h*target).tolist(),template=CONFIG,graph=GRAPH)
     if affine_info:source['affine_validation']=affine_info
+    if angular_info:source['angular_validation']=angular_info
     if args.angular_port:source.update(angular_modes=M,actual_graph=digest(graph_file),accepted_geometry=digest(args.geometry) if args.geometry else None)
-    if args.depth_port:source.update(physical_depth=depth,stage_count=stage_count,depth_graph_sha256=port['graph_sha256'])
+    if args.depth_port or deeper:source.update(physical_depth=depth,stage_count=stage_count,depth_graph_sha256=port['graph_sha256'])
     native.dump(work/'binding.json',source)
     packed=json.loads(gzip.decompress(graph_file.read_bytes()));graph=work/'graph.json'
     native.dump(graph,{k:[np.frombuffer(base64.b64decode(row),dtype='<f8').tolist() for row in packed[k]] for k in ['graphs','gains']})
@@ -197,6 +237,10 @@ physical.parameters={...physical.parameters,constructor:'q151_original_deep_DN_u
     with subprocess.Popen(['node','--max-old-space-size=3800',ns/'scripts/950f-tail-stage-port-v3.mjs',run],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,start_new_session=args.export_input_only) as proc:
         ready=json.loads(proc.stdout.readline());native.dump(work/'ready.json',ready)
         assert ready['parameters']['depth']==stage_count and ready['parameters']['physicalDepth']==depth
+        if validate_field:
+            from fractions import Fraction as Q
+            expected_cuff=Q(float(.295))-Q(float(.245))
+            assert Q(ready['parameters']['rCuff'])==expected_cuff and expected_cuff>0
         assert abs(ready['cut']['radius']/R-1)<1e-13 and abs(ready['cut']['backgroundSlope']/w-1)<5e-13
         assert np.max(abs(np.array(ready['linearSlope'])-np.array(port['D']))/np.maximum(1,abs(np.array(port['D']))))<1e-9
         req=dict(height=target.tolist(),jacobian=True,audit=True);print('physical U2',U[0],'uniform H2',target[0],flush=True)

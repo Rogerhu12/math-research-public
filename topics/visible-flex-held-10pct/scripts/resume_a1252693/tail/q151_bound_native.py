@@ -22,7 +22,7 @@ def bound_batch(work, out, wire):
     b.off=[s['initialOffset'] for s in stages];b.ratio=np.asarray([s['portRatio'] for s in stages])
     bind=read(work/'binding.json'); b.zero=read(work/'ready.json')['cut']['radius']
     b.q=np.asarray(bind['computational_H'])/b.zero**4; b.m=len(b.q)
-    assert b.n==144*cfg['depth'] and b.m==cfg['modes'] in (24,32)
+    assert b.n==144*cfg['depth'] and b.m==cfg['modes'] in (24,32,40,42,44,48)
     b.graph=read(work/'graph.json');b.g=np.asarray(b.graph['graphs'][-1])
     b.scale=np.empty(b.n+1);b.scale[0]=max(1e-250,max(abs(b.q)))
     gains=np.asarray(b.graph['gains'])

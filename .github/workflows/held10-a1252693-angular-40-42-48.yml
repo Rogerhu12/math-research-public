@@ -1,0 +1,970 @@
+name: Held10 genuine angular rings, shoulders and free trace corrections
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-angular-40-42-48.yml']
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 'Frozen complete metric: macro04, original e459, or both separately'
+        type: choice
+        options: [macro04, e459, both]
+        default: macro04
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-angular-40-42-48-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  graph40:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15371560027'
+        run-id: '46401640368'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/template
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Recompute and bind the entire 1152-stage native graph at order 40
+      run: |
+        python - <<'GRAPH'
+        import hashlib,json,os,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts';g=s/'resume_a1252693/geometry';tail=g.parent/'tail'
+        sys.path.insert(0,str(s/'resume_605683e0/q20'));from new_metric_dn import install_physical
+        sys.path.insert(0,str(g));from run_angular_refinement import run,rules
+        cfg=next(x for x in (r/'template').rglob('design.json') if hashlib.sha256(x.read_bytes()).hexdigest()=='8269f46bb405ec999c17a462a305c7f2ad5e3d3a842bf96e0ac31499b061172d')
+        f=r/'factory/bundle/topics/visible-flexible-closed-surface';w=r/'extension-install';w.mkdir();install_physical(f,w)
+        port32=r/'design/port32/linear-port.json';assert hashlib.sha256(port32.read_bytes()).hexdigest()=='7bde99a871b4abac6fc398c49c2d60843b80fdb1518145c56d407461a716e81c'
+        graphs=r/'graphs';graphs.mkdir(exist_ok=True)
+        prev=[graphs/f'm{x}'/'linear-port.json' for x in []]
+        dest=graphs/'m40';cmd=['node','--no-use-std-math-pow','--expose-gc','--max-old-space-size=160','--max-semi-space-size=4',tail/'q151_extension.mjs',f,cfg.parent,dest,'40','8',port32,*prev]
+        assert run(cmd,r)==0
+        z=json.loads((dest/'linear-port.json').read_text());assert z['modes']==40 and z['stages']==1152 and z['steps']==2048 and len(z['D'])==40
+        print('ACTUAL_GRAPH',40,z['graph_sha256'],hashlib.sha256((dest/'linear-port.json').read_bytes()).hexdigest())
+        GRAPH
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-graph40-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+        retention-days: 90
+        if-no-files-found: error
+  order40:
+    needs: [graph40]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(github.event_name == 'push' && '["macro04"]' || inputs.branch == 'both' && '["macro04","e459"]' || inputs.branch == 'e459' && '["e459"]' || '["macro04"]') }}
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      ANGULAR_BRANCH: ${{ matrix.branch }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15496657017'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/returned-shoulder
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15504422526'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/complete-deep
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-graph40-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Restore and hash-bind the original shoulder then solve both sides and every trace column
+      run: |
+        s="$TOPIC/scripts/resume_a1252693"
+        python -u "$s/twofold/restore_sources.py" --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/native-shoulder"
+        python -u "$s/geometry/run_angular_refinement.py" --branch "$ANGULAR_BRANCH" --modes 40 --root "$RUNNER_TEMP"
+    - name: Save exact current artifact hashes
+      if: always()
+      run: |
+        python - <<'HASH'
+        import hashlib,json,os
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);out=r/('angular-'+os.environ['ANGULAR_BRANCH']);out.mkdir(exist_ok=True)
+        m={str(p.relative_to(out)):hashlib.file_digest(p.open('rb'),'sha256').hexdigest() for p in (out/'m40').rglob('*') if p.is_file()}
+        (out/'m40-sha256.json').write_text(json.dumps(m,indent=2)+'\n')
+        HASH
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-${{ matrix.branch }}-m40-${{ github.run_id }}
+        path: ${{ runner.temp }}/angular-${{ matrix.branch }}
+        retention-days: 90
+        if-no-files-found: error
+  graph42:
+    needs: graph40
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15371560027'
+        run-id: '46401640368'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/template
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-graph40-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Recompute and bind the entire 1152-stage native graph at order 42
+      run: |
+        python - <<'GRAPH'
+        import hashlib,json,os,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts';g=s/'resume_a1252693/geometry';tail=g.parent/'tail'
+        sys.path.insert(0,str(s/'resume_605683e0/q20'));from new_metric_dn import install_physical
+        sys.path.insert(0,str(g));from run_angular_refinement import run,rules
+        cfg=next(x for x in (r/'template').rglob('design.json') if hashlib.sha256(x.read_bytes()).hexdigest()=='8269f46bb405ec999c17a462a305c7f2ad5e3d3a842bf96e0ac31499b061172d')
+        f=r/'factory/bundle/topics/visible-flexible-closed-surface';w=r/'extension-install';w.mkdir();install_physical(f,w)
+        port32=r/'design/port32/linear-port.json';assert hashlib.sha256(port32.read_bytes()).hexdigest()=='7bde99a871b4abac6fc398c49c2d60843b80fdb1518145c56d407461a716e81c'
+        graphs=r/'graphs';graphs.mkdir(exist_ok=True)
+        prev=[graphs/f'm{x}'/'linear-port.json' for x in [40]]
+        dest=graphs/'m42';cmd=['node','--no-use-std-math-pow','--expose-gc','--max-old-space-size=160','--max-semi-space-size=4',tail/'q151_extension.mjs',f,cfg.parent,dest,'42','8',port32,*prev]
+        assert run(cmd,r)==0
+        z=json.loads((dest/'linear-port.json').read_text());assert z['modes']==42 and z['stages']==1152 and z['steps']==2048 and len(z['D'])==42
+        print('ACTUAL_GRAPH',42,z['graph_sha256'],hashlib.sha256((dest/'linear-port.json').read_bytes()).hexdigest())
+        GRAPH
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-graph42-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+        retention-days: 90
+        if-no-files-found: error
+  order42:
+    needs: [graph42, order40]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(github.event_name == 'push' && '["macro04"]' || inputs.branch == 'both' && '["macro04","e459"]' || inputs.branch == 'e459' && '["e459"]' || '["macro04"]') }}
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      ANGULAR_BRANCH: ${{ matrix.branch }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15496657017'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/returned-shoulder
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15504422526'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/complete-deep
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-graph42-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-${{ matrix.branch }}-m40-${{ github.run_id }}
+        path: ${{ runner.temp }}/angular-${{ matrix.branch }}
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Restore and hash-bind the original shoulder then solve both sides and every trace column
+      run: |
+        s="$TOPIC/scripts/resume_a1252693"
+        python -u "$s/twofold/restore_sources.py" --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/native-shoulder"
+        python -u "$s/geometry/run_angular_refinement.py" --branch "$ANGULAR_BRANCH" --modes 42 --root "$RUNNER_TEMP"
+    - name: Save exact current artifact hashes
+      if: always()
+      run: |
+        python - <<'HASH'
+        import hashlib,json,os
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);out=r/('angular-'+os.environ['ANGULAR_BRANCH']);out.mkdir(exist_ok=True)
+        m={str(p.relative_to(out)):hashlib.file_digest(p.open('rb'),'sha256').hexdigest() for p in (out/'m42').rglob('*') if p.is_file()}
+        (out/'m42-sha256.json').write_text(json.dumps(m,indent=2)+'\n')
+        HASH
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-${{ matrix.branch }}-m42-${{ github.run_id }}
+        path: ${{ runner.temp }}/angular-${{ matrix.branch }}
+        retention-days: 90
+        if-no-files-found: error
+  graph48:
+    needs: graph42
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15371560027'
+        run-id: '46401640368'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/template
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-graph42-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Recompute and bind the entire 1152-stage native graph at order 48
+      run: |
+        python - <<'GRAPH'
+        import hashlib,json,os,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts';g=s/'resume_a1252693/geometry';tail=g.parent/'tail'
+        sys.path.insert(0,str(s/'resume_605683e0/q20'));from new_metric_dn import install_physical
+        sys.path.insert(0,str(g));from run_angular_refinement import run,rules
+        cfg=next(x for x in (r/'template').rglob('design.json') if hashlib.sha256(x.read_bytes()).hexdigest()=='8269f46bb405ec999c17a462a305c7f2ad5e3d3a842bf96e0ac31499b061172d')
+        f=r/'factory/bundle/topics/visible-flexible-closed-surface';w=r/'extension-install';w.mkdir();install_physical(f,w)
+        port32=r/'design/port32/linear-port.json';assert hashlib.sha256(port32.read_bytes()).hexdigest()=='7bde99a871b4abac6fc398c49c2d60843b80fdb1518145c56d407461a716e81c'
+        graphs=r/'graphs';graphs.mkdir(exist_ok=True)
+        prev=[graphs/f'm{x}'/'linear-port.json' for x in [40,42]]
+        dest=graphs/'m48';cmd=['node','--no-use-std-math-pow','--expose-gc','--max-old-space-size=160','--max-semi-space-size=4',tail/'q151_extension.mjs',f,cfg.parent,dest,'48','8',port32,*prev]
+        assert run(cmd,r)==0
+        z=json.loads((dest/'linear-port.json').read_text());assert z['modes']==48 and z['stages']==1152 and z['steps']==2048 and len(z['D'])==48
+        print('ACTUAL_GRAPH',48,z['graph_sha256'],hashlib.sha256((dest/'linear-port.json').read_bytes()).hexdigest())
+        GRAPH
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-graph48-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+        retention-days: 90
+        if-no-files-found: error
+  order48:
+    needs: [graph48, order42]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(github.event_name == 'push' && '["macro04"]' || inputs.branch == 'both' && '["macro04","e459"]' || inputs.branch == 'e459' && '["e459"]' || '["macro04"]') }}
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      ANGULAR_BRANCH: ${{ matrix.branch }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15496657017'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/returned-shoulder
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15504422526'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/complete-deep
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-graph48-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-${{ matrix.branch }}-m42-${{ github.run_id }}
+        path: ${{ runner.temp }}/angular-${{ matrix.branch }}
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Restore and hash-bind the original shoulder then solve both sides and every trace column
+      run: |
+        s="$TOPIC/scripts/resume_a1252693"
+        python -u "$s/twofold/restore_sources.py" --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/native-shoulder"
+        python -u "$s/geometry/run_angular_refinement.py" --branch "$ANGULAR_BRANCH" --modes 48 --root "$RUNNER_TEMP"
+    - name: Save exact current artifact hashes
+      if: always()
+      run: |
+        python - <<'HASH'
+        import hashlib,json,os
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);out=r/('angular-'+os.environ['ANGULAR_BRANCH']);out.mkdir(exist_ok=True)
+        m={str(p.relative_to(out)):hashlib.file_digest(p.open('rb'),'sha256').hexdigest() for p in (out/'m48').rglob('*') if p.is_file()}
+        (out/'m48-sha256.json').write_text(json.dumps(m,indent=2)+'\n')
+        HASH
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-${{ matrix.branch }}-m48-${{ github.run_id }}
+        path: ${{ runner.temp }}/angular-${{ matrix.branch }}
+        retention-days: 90
+        if-no-files-found: error
+  native40:
+    needs: [graph40, order40]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(github.event_name == 'push' && '["macro04"]' || inputs.branch == 'both' && '["macro04","e459"]' || inputs.branch == 'e459' && '["e459"]' || '["macro04"]') }}
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      ANGULAR_BRANCH: ${{ matrix.branch }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15371560027'
+        run-id: '46401640368'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/template
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15504422526'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/complete-deep
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-graph40-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-${{ matrix.branch }}-m40-${{ github.run_id }}
+        path: ${{ runner.temp }}/angular-${{ matrix.branch }}
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Re-evaluate the original high angular native map at this actual full U
+      run: |
+        python -u "$TOPIC/scripts/resume_a1252693/geometry/run_angular_native.py" --branch "$ANGULAR_BRANCH" --modes 40 --root "$RUNNER_TEMP"
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-${{ matrix.branch }}-native40-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/actual-native
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: error
+  native42:
+    needs: [graph42, order42]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(github.event_name == 'push' && '["macro04"]' || inputs.branch == 'both' && '["macro04","e459"]' || inputs.branch == 'e459' && '["e459"]' || '["macro04"]') }}
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      ANGULAR_BRANCH: ${{ matrix.branch }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15371560027'
+        run-id: '46401640368'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/template
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15504422526'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/complete-deep
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-graph42-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-${{ matrix.branch }}-m42-${{ github.run_id }}
+        path: ${{ runner.temp }}/angular-${{ matrix.branch }}
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Re-evaluate the original high angular native map at this actual full U
+      run: |
+        python -u "$TOPIC/scripts/resume_a1252693/geometry/run_angular_native.py" --branch "$ANGULAR_BRANCH" --modes 42 --root "$RUNNER_TEMP"
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-${{ matrix.branch }}-native42-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/actual-native
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: error
+  native48:
+    needs: [graph48, order48]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(github.event_name == 'push' && '["macro04"]' || inputs.branch == 'both' && '["macro04","e459"]' || inputs.branch == 'e459' && '["e459"]' || '["macro04"]') }}
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      ANGULAR_BRANCH: ${{ matrix.branch }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15371560027'
+        run-id: '46401640368'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/template
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15504422526'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/complete-deep
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-graph48-${{ github.run_id }}
+        path: ${{ runner.temp }}/graphs
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-${{ matrix.branch }}-m48-${{ github.run_id }}
+        path: ${{ runner.temp }}/angular-${{ matrix.branch }}
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Re-evaluate the original high angular native map at this actual full U
+      run: |
+        python -u "$TOPIC/scripts/resume_a1252693/geometry/run_angular_native.py" --branch "$ANGULAR_BRANCH" --modes 48 --root "$RUNNER_TEMP"
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-angular-${{ matrix.branch }}-native48-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/actual-native
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: error

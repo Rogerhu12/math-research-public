@@ -7,7 +7,7 @@ import {gzipSync,gunzipSync} from 'node:zlib';
 import {pathToFileURL} from 'node:url';
 import {PackedPointCache} from '../../resume_605683e0/q20/packed_cache.mjs';
 import {stableGraphs} from '../../resume_605683e0/q20/new_metric_columns.mjs';
-const [factory,template,output,modeArgument,depthArgument]=process.argv.slice(2);
+const [factory,template,output,modeArgument,depthArgument,...prefixPorts]=process.argv.slice(2);
 const modes=Number(modeArgument??32),hash=v=>createHash('sha256').update(v).digest('hex');
 const cfgPath=path.join(template,'design.json'),oldPath=path.join(template,'graph/graph.json.gz');
 const cfgBytes=fs.readFileSync(cfgPath),oldBytes=fs.readFileSync(oldPath);
@@ -55,3 +55,31 @@ if(depth===config.depth)summary.verified_prefix_graph_sha256=hash(oldBytes);
 else Object.assign(summary,{depth,linear_far:config.linearFar,original_graph_sha256:hash(oldBytes),shared_relative_changes:shared,cuff:physical.parameters.rCuff,far_circle:stages.cells.at(-1).profiles[0](0).r});
 summary.scope='Complete zero-height linear response at the original physical template only.';
 fs.writeFileSync(path.join(dir,'linear-port.json'),JSON.stringify(summary,null,2));
+
+if(prefixPorts.length){
+ const prior=prefixPorts.map(p=>{
+  const ps=fs.readFileSync(p),meta=JSON.parse(ps),gb=fs.readFileSync(path.join(path.dirname(p),'graph.json.gz'));
+  const archived=depth===config.depth ? (meta.verified_prefix_graph_sha256===hash(oldBytes)) : (meta.original_graph_sha256===hash(oldBytes)&&meta.depth===depth&&meta.linear_far===config.linearFar);
+  if(meta.config_sha256!==hash(cfgBytes)||meta.graph_sha256!==hash(gb)||!archived||meta.steps!==summary.steps||meta.stages!==summary.stages||meta.cut_radius!==r||meta.w!==w)throw Error('Prior graph has different physical scope');
+  return {meta,packed:JSON.parse(gunzipSync(gb)),port:hash(ps),graph:hash(gb)};
+ });
+ const tested=[];
+ let last=depth===config.depth?24:0;
+ if(depth!==config.depth&&prior[0].meta.modes!==24)throw Error('A greater-depth angular chain starts with a genuine same-depth M24 graph');
+ for(const t of prior){
+  const m=t.meta.modes;
+  if(!Number.isInteger(m)||!(last<m&&m<modes)||t.meta.D.length!==m)throw Error('Supply increasing represented orders below the true target');
+  if(!t.meta.D.every((v,j)=>Object.is(v,D[j])))throw Error('Represented physical D differs');
+  for(const key of ['graphs','gains']){
+   if(t.packed[key].length!==packed[key].length)throw Error('Different stage count');
+   for(let i=0;i<packed[key].length;i++){
+    const prefix=Buffer.from(t.packed[key][i],'base64'),full=Buffer.from(packed[key][i],'base64');
+    if(prefix.length!==8*m||full.length!==8*modes||!full.subarray(0,prefix.length).equals(prefix))throw Error('Full angular prefix differs: '+key+' '+i);
+   }
+  }
+  tested.push({modes:m,port_sha256:t.port,graph_sha256:t.graph});last=m;
+ }
+ const product={modes,depth,stages:summary.stages,configuration:hash(cfgBytes),target_graph:hash(b),target_port:hash(fs.readFileSync(path.join(dir,'linear-port.json'))),represented_prefixes:tested,
+  generated_new_modes: Array.from({length:modes-last},(_,i)=>2*(last+i+1)),scope:'All target modes computed in the original stableGraphs call; every listed physical mode/row was checked word for word.'};
+ fs.writeFileSync(path.join(dir,'full-angular-prefix.json'),JSON.stringify(product,null,2));
+}

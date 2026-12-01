@@ -5,7 +5,7 @@
 ## 授权、规则与读头
 
 - 最新实际公开 pull/规则检查：**f6a1c584087a4c5f2010ecda83401ed301df220e**，2026-12-01 16:05:19 UTC；根/题 README 差异为空。
-- 16:09 API再读 **3d51c220ed3db53a16c75ecccc63c1f765c09220**，从已发表e418cc126完整4提交/7路径比较，双README/本题无改动；API不是pull。宿主13:59失联、15:55恢复、16:07再失联；恢复期间补公开真pull/终端push，私库拉取因磁盘满和信号9未完成，未冒成功。下一可用规则复查不晚16:20 UTC；恢复立即补双仓实际pull。
+- 16:12 API读 **9ba0deb3e5c9684fcf55b15075551dd16fc4dad5**，从3d51c220完整21提交/27路径比较，双README/本题无改动；API不是pull。宿主13:59失联、15:55恢复、16:07再失联；恢复期间补公开真pull/终端push，私库拉取因磁盘满和信号9未完成，未冒成功。下一可用规则复查不晚16:20 UTC；恢复立即补双仓实际pull。
 - 私库最后完整实际pull **d007082cd92609705080fa213d195d8439e991d5** /13:46:30 UTC；15:25:46 API读 **6cf3e57698b39f2b2bf1bcdb99bbaa229d64f051**，根README仍blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**、本题README不存在、QUEUE认领正确。新恢复克隆16:06根blob仍同；尚未完成pull。QUEUE已经普通推送 **2a2759d7fa07fd3732d772d3e4357be995708499** 为“进行中（Astra-held10-a1252693-20261201 / 2026-12-01）；在 math-research-public”。
 - 已真实部分clone/sparse并读接手 **6cbf3e00cc78b6273a0515f5ed1598fb516ebadb** 全部根/题规则、母题和H/open/log/notes；根授权正常main写，不force。新材料δmat定义含反射，删除旧H/hold要求。每pull检查双README差异、每条结论立即push。令牌仅CLI环境。子代理按作者gpt-6.2-astra/ultra。生成数组/证书只Actions；源码/参数/run/SHA入仓，H<10KB。私库Actions停用，只用公开本仓。
 - 完整前会话和本轮历史分别在[接手H](https://github.com/Rogerhu12/math-research-public/blob/6cbf3e00cc78b6273a0515f5ed1598fb516ebadb/topics/visible-flex-held-10pct/HANDOFF.md)与[16:05 H](https://github.com/Rogerhu12/math-research-public/blob/e418cc126a4fc761e73f30c0505e2c47cbf143fa/topics/visible-flex-held-10pct/HANDOFF.md)。压缩索引不撤销旧结论，不重做已登记项。
@@ -36,7 +36,7 @@
 ## 继续顺序和恢复位置
 
 1. 跟当前.4真实新U反馈到同g全32坡联合根，保全角/均值/二阶/公共水平框实际缺口。不能把旧仿射端标签改真。
-2. 同一g/β/13幅/ri/相位下40→42→48原全节点QR、真实自由H肩、完整全列及新高U原1152段。**H/q是内部未知量，可随同g离散阶重求**。原高M固定低H失败不当障碍。
+2. 已部署九作业 `held10-a1252693-angular-40-42-48.yml`：同一.4 g/β/13幅/ri/相位下40→42→48原全节点QR、真实自由H肩、完整全列及新高U原1152段。**H/q是内部未知量，可随同g离散阶重求**。原高M固定低H失败不当障碍。
 3. 新输入自己的末领、完整深度8→10、径格/频率/时间精化和连续整面metric/K/支撑/D；固定平盘半径 $h\,900719925474099/2^{54}>0$ 不随深度，标记在其一半内。不得借.375末领或异场R160。
 4. 达所有题README门才完成；随后更新QUEUE。旧.35/.34/.516未公开完整状态仍保，不猜向量不删。
 
