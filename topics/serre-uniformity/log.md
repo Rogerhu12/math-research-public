@@ -589,3 +589,11 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1690](results/R1690-original-exact-joint-depth-of-denominator-angles-and-actual-neighbour-product.md)对同一U=pV逐全部位证明b=p²b_VB_*，B_*为所有且仅真实偶深阶p相邻位的乘积。保精确Tate角c_i²=(p−k_i)²及全部p²幂因子，H_*=B_*^(2p)/∏_N i^[m_i(p²−1+3c_i²)]在1+pZp且v_p(H_*−1)=2s−3，其首位准确为(J−1)/p^(2s)的1/5非零。s3全部高尾已付；旧h_i全零仍有下一层同支撑关系。若全i+1被p^(2s−2)整除，则v_p(B_*−1)=2s−4并迫真相邻位不太深；未迫深正一位或排原β_F零。
 - O1全文独审，root全稿逐位终核：2/3/d有界剩余群及等距、其余好位完整二分、全部角的整数代表、正有理乘法式的12根、精确log消元及s3全尾均付。原A_F单位及−A_F/15乘原Möbius首项给−3A/5，直接对上J的同一τ平方。
 - 这给旧逐项第一权全零支的真实非零新约束，未把两个支撑的补偿当矛盾；所有相邻位均保±1两类。R1687已单推345f4c3d69b5cd66aaa201915033f5a79db420a6，继续原零支反向输入与指定楔，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1689 原前驱的完整二阶射线源
+
+- [R1689](results/R1689-original-divided-Hecke-predecessor-and-two-layer-ray-unit-wedge.md)在t=v_pη≥2使真实前驱的同Hasse高权奇投影成为level36的O[ε] Hecke二阶模；固定权四Weston（保有限例外）与split迹给full H¹(K,W/p²(λ))自由秩一。有限Gras满群、原两层Robert范数及θ=ω/λ反投影构成唯一整类，commutator读惰Frob无1/2或除剩余度，有限全尖Sturm恢复原负列。与R1687正列共同进入完整N_i/D_i；未知1+p单位仅在共同首根并全行同缩后消去。指定楔非零、Fp公共数字与两导零支及浅支修正仍待。
+- global独审1/2/4/5节，O2独审3/4节，root全文及关键primary定点回读。补全Hasse升权逐邻居比值R_h^(2p)≡1 modp²，不由单尖q展开猜Hecke交换；有限Gras只在p不除6[D1:K]的全群使用，p位不加未证Selmer条件。
+- 同一个Robert平滑的一层本原由满群等号保证，二层不除p²范数次数，θ≠ω排掉限制核；实际有向迹/commutator全部核清。给两列真实来源仍未得指定根非零，继续原两端低次表示与原完整楔。
+- R1690已推ba49bc50909479e759f08d85d8bc6a9bc35db3c9；原规则及05:14真实pull记录保留。全文纸证，无数学程序。

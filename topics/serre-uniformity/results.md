@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原非CM前驱的二阶Hecke源与完整两层射线单位**：[R1689](results/R1689-original-divided-Hecke-predecessor-and-two-layer-ray-unit-wedge.md)在t=v_pη≥2使真实前驱的同Hasse高权奇投影成为level36的O[ε] Hecke二阶模；固定权四Weston（保有限例外）与split迹给full H¹(K,W/p²(λ))自由秩一。有限Gras满群、原两层Robert范数及θ=ω/λ反投影构成唯一整类，commutator读惰Frob无1/2或除剩余度，有限全尖Sturm恢复原负列。与R1687正列共同进入完整N_i/D_i；未知1+p单位仅在共同首根并全行同缩后消去。指定楔非零、Fp公共数字与两导零支及浅支修正仍待。
+
 - **原分母与全部真实相邻位乘积的精确非零首位**：[R1690](results/R1690-original-exact-joint-depth-of-denominator-angles-and-actual-neighbour-product.md)对同一U=pV逐全部位证明b=p²b_VB_*，B_*为所有且仅真实偶深阶p相邻位的乘积。保精确Tate角c_i²=(p−k_i)²及全部p²幂因子，H_*=B_*^(2p)/∏_N i^[m_i(p²−1+3c_i²)]在1+pZp且v_p(H_*−1)=2s−3，其首位准确为(J−1)/p^(2s)的1/5非零。s3全部高尾已付；旧h_i全零仍有下一层同支撑关系。若全i+1被p^(2s−2)整除，则v_p(B_*−1)=2s−4并迫真相邻位不太深；未迫深正一位或排原β_F零。
 
 - **原CM线的完整首p与实际高权全局参考**：[R1687](results/R1687-original-CM-first-p-coefficients-and-global-high-weight-reference.md)以原同嵌入Teich消去得α[redα]²≡α^(2p²+1) modp²；真权K=2p²+2、三二商矩阵及2^K旧项构造完整graph CM形式F_K。literal H1^(2p)清全部原p倍SS极、保持所有fine尖与Hecke，good/U_p/纯mod-two new条件给全局H1^(2p)Θphys(Ω_g)=u_gF_K modp²。前p−1实际差/p连原companion准确读Z_g。深支l≥2,t≥l+2,v(c_h)≥2且系数矩阵可逆时g,w各有whole模p²提升；真正N/D楔仍需原前驱除Hecke，浅支全部修正保留。

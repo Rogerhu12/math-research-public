@@ -12,6 +12,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原最低型的完整整格门
 
+[R1689](results/R1689-original-divided-Hecke-predecessor-and-two-layer-ray-unit-wedge.md)在t=v_pη≥2使真实前驱的同Hasse高权奇投影成为level36的O[ε] Hecke二阶模；固定权四Weston（保有限例外）与split迹给full H¹(K,W/p²(λ))自由秩一。有限Gras满群、原两层Robert范数及θ=ω/λ反投影构成唯一整类，commutator读惰Frob无1/2或除剩余度，有限全尖Sturm恢复原负列。与R1687正列共同进入完整N_i/D_i；未知1+p单位仅在共同首根并全行同缩后消去。指定楔非零、Fp公共数字与两导零支及浅支修正仍待。
+
 [R1687](results/R1687-original-CM-first-p-coefficients-and-global-high-weight-reference.md)以原同嵌入Teich消去得α[redα]²≡α^(2p²+1) modp²；真权K=2p²+2、三二商矩阵及2^K旧项构造完整graph CM形式F_K。literal H1^(2p)清全部原p倍SS极、保持所有fine尖与Hecke，good/U_p/纯mod-two new条件给全局H1^(2p)Θphys(Ω_g)=u_gF_K modp²。前p−1实际差/p连原companion准确读Z_g。深支l≥2,t≥l+2,v(c_h)≥2且系数矩阵可逆时g,w各有whole模p²提升；真正N/D楔仍需原前驱除Hecke，浅支全部修正保留。
 
 [R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。
