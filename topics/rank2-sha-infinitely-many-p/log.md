@@ -115,3 +115,5 @@
 - 2026-12-01 06:39:38 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 3ba8075142e058b34cf30c8a0b9bd1688e132795（2026-12-01 06:39:38 UTC）；私库 606bc5bd76f89d966eac90662c1782435ffe52a2（2026-12-01 06:39:38 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 06:39:40 UTC｜Astra-rank2-Sha-0b097461-20261127：根亲核所有q|n递归、共同ω及固定项平方、二步非返回与唯一邻线双向；核全部系数确定Y层、self-dual Schwartz固定层、两old根和Q/projector导数零。cross用同target而非换projector，真row保全136/两32/旧norm；未将toric输出等同未校准普通分子。 真实公开pull 0bde9e0b8c5f2c280fde1fb11805c6266df98b69（2026-12-01 06:39:40 UTC）；私库 606bc5bd76f89d966eac90662c1782435ffe52a2（2026-12-01 06:39:40 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 06:39:43 UTC｜Astra-rank2-Sha-0b097461-20261127：根核normalizer与固定两cusps、真实cyclic16同源和参数曲线auto区分；核2adic multiplier/flag、field product和原群环投影次序。ordinary special fibre用有限étale T2/32和除2^n实际endomorphism factorization保标order，也涵盖奇degree含p；非零原digit仍欠。 真实公开pull c1f0e73b9dead67969f102797aae0e4a7943b2da（2026-12-01 06:39:43 UTC）；私库 606bc5bd76f89d966eac90662c1782435ffe52a2（2026-12-01 06:39:43 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

@@ -21,8 +21,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 06:39:40 UTC，main 0bde9e0b8c5f2c280fde1fb11805c6266df98b69。
-私库：2026-12-01 06:39:40 UTC，main 606bc5bd76f89d966eac90662c1782435ffe52a2。
+公开：2026-12-01 06:39:43 UTC，main c1f0e73b9dead67969f102797aae0e4a7943b2da。
+私库：2026-12-01 06:39:43 UTC，main 606bc5bd76f89d966eac90662c1782435ffe52a2。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -58,6 +58,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-conjugate-split-rays-entire-first-order-fixed-form-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-marked-dyadic-conductor-four-entire-genus-packet-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[conjugate-split-rays-entire-first-order-fixed-form](results/R1082-the-two-conjugate-split-rays-give-one-fixed-level-angular-form-through-the-entire-first-order.md)：同q两single-ray的真S²差在所有n零增广；逐向量两digits差−d(Nt)去path scale，全部端点交数消去得S²(h+−h−)=Y u Uq²Gq，Gq=(1/8)Σd(Nt)Θ(Mt)在固定层。固定原根系数uα³/(α−β)单位；crossed toric输出含原torsion parent而零，仍保全局归一缺口。
+[marked-dyadic-conductor-four-entire-genus-packet](results/R1082-the-marked-conductor-four-correspondence-on-the-complete-genus-packet.md)：S±在X0(32)为[±i]，原奇导子CM双2格斜率±a/d mod4，marked end order恰O4c；H4c=Hc(i)。完整D′=D(1−e)给D′2(1+c)[i]x=2[i]D2(1−c)x。奇Hecke保持dyadic conductor，原packet与twisted fixed locus在char0及split-p ordinary reduction均不交。
