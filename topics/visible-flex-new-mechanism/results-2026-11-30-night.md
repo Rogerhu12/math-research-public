@@ -506,3 +506,5 @@
 - R935 H106 [真双模选择与双独立物理端八件源](scripts/r935_move_both_complete_physical_ends_of_the_new_double_meridian_octic.py)：真实新中体冻结g，完整S5/R拼接及各自有向端证。
 
 - R938 [移动弦/隐面积18实际试0接受](notes/2026-12-01-r938-eighteen-proposed-changes-of-the-moving-chord-and-area-corrected-cubic-surface.md)：两实体数组与严幅未变，完整原账和失败范围保留。
+
+- R940C [两支实际移动平面更新](notes/2026-12-01-astra-r940c-two-actual-spatial-updates-from-the-moving-plane-sweeps.md)：各1物理接受及独宽记录，整像下证仍0。
