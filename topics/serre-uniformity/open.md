@@ -26,6 +26,8 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 ## 原最低型和完整整格
 
+[R1725](results/R1725-original-height-two-horizontal-period-and-full-kernel-line-Abel-readout.md)从原literal H_(p²)/p的一次carry逐项推出V₂,t=−F(v³) modv^p，保H^(p+1)整高阶；PF二次变换只到首共振2k前。真同源核线满足ξ=vG/F=w_C/c、c³=−A₁³。原整T_j=[c]^j/(p+1)Σ_CA(C)/w_C^j逐位正交给W值，低首p与第一次高返回均保；1275的周期及1672完整Abel首层同由该全核投影读取，指定有理权u_y³=3A₁³w₀。全部i=k、t=l第三源和whole首p补项保留，未付指定共同根非零。
+
 [R1723](results/R1723-original-all-congruence-digits-and-integral-Hurwitz-triangular-test.md)对同一f(Z)=−pZ+Z^(p²)，真形式log为Z·l(Z^e/p)，l(T)=(1−T)l(p^eT(1−T)^e)，故l整且l≡1−T mod p^e。令G_i=[z^(j_*+ie)]wp，真单槽单位三角反演给p^iG_i整；每N≤e的S_p modp^N由完整交错二项前缀(10)准确给出，1720上界使此窗覆盖全部真实t。t≥1支G₁本身整且S_p/p≡G₁ modp，严格检验t≥2；未在非零挠点评log，未宣称该新槽必非零。
 
 [R1721](results/R1721-original-marked-flex-height-two-Cartier-and-deep-axis-calibration.md)在原Q₋的满六真实同源节点，规范Vélu三挠值X_C与z_C=(γU)^(p−1)满足y=z_CY、Y(0)=−ρ⁻¹；真高度二两支给Y=ρ⁻¹v₂,t、H_t=−ρ⁻²z_Cv₂,t mod z_C^p。原三挠根P₃及Lagrange反演付全部r<p槽，特别3G_new=ε[τ^(p−2)](τ²P₃)'/V。首四次项严格锁G_l=binom(m,k)^−2=(4A₁²)^−1、Nκ_src=−4G_l及G_l³y₀=−3w₀/64。每个实际X_C深4/(p+1)，全部配对核值之积深2；这校准原深轴泛函，仍不代指定whole向量。

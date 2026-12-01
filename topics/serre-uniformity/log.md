@@ -179,3 +179,11 @@
 - root亲读Eskin–Oh原arXiv0409507与作者Yale镜像Th1.2：任意bounded continuous、固定基点、Comm元度趋∞；本篇a=diag(√p,1/√p)、deg=p+1和实际指数三交标记逐项适用。Fricke域面积2π/3、混合候选、积分原函数及两个端值独算；精确C以有理粗界严格<½，无数学程序/数值外推。
 - 整列表的norm平方和2p(p+1)(C+o)乘真实h_R，再以每个i全部地方权之和一得½μ不等式；无1/64损失或素位分布假设。补明p奇使Λ∩2Z²=2Λ。正位数量后件才用一个所选上位的固定度权，无L分裂假设。此为全负支反包饱和，未宣称排原完幂。
 - R1723单推2c475e500f17260f8eda2ba9bf38118e2560f1ea，1721单推0f0ee445bc0d346950a55d04a15dd82a58a58180。最近真实pull08:30:29两README空差异，下一次≤09:30:29计划09:10。O0–O6仍全OPEN，续实际全局失配与全部非CM接口。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1725 真核线周期与完整Abel首层
+
+- [R1725](results/R1725-original-height-two-horizontal-period-and-full-kernel-line-Abel-readout.md)从原literal H_(p²)/p的一次carry逐项推出V₂,t=−F(v³) modv^p，保H^(p+1)整高阶；PF二次变换只到首共振2k前。真同源核线满足ξ=vG/F=w_C/c、c³=−A₁³。原整T_j=[c]^j/(p+1)Σ_CA(C)/w_C^j逐位正交给W值，低首p与第一次高返回均保；1275的周期及1672完整Abel首层同由该全核投影读取，指定有理权u_y³=3A₁³w₀。全部i=k、t=l第三源和whole首p补项保留，未付指定共同根非零。
+- 冻结2f8f79f0bd091ee6499bdf826c1e87a2632443f7；O2全文独审PASS，root全文终核并回读R1486、1488、1511、1275。H_(p²)的N=mp+m及4k−1/5k−1只一次进位、M的两真实相位和首值−1都核清；PF算子拉回的K″/K′/K三个系数分别核对，递推j(j−1/3)的首失效确为2k。
+- 真实W[w]基与全p+1个核的tame运输给T_j整，不以未截周期在挠点求值；y/c³与c³=−A₁³消尽ρ，原4/3与1672全端尺度一致。root补明H/v只知到v^(p−1)，仍足全部实际读数且三次筛权补回所需窗。整下一位的低carry、高返回及i=k不删。
+- H前态逐字存handoff-archive-2026-12-01-before-full-kernel-line-readout.md。最近实际pull09:05:59/3ee9513a9e51f67546a6d167d1ed7b557f817301，两README空差异，完整run46613117012/job142523126326日志已读，回执ff111385d74fe8a70428ee335fdfdedb69aa5320。下一次≤10:05:59计划09:45；原生09:04仍无环境，继续纸证/API。1722单推4aeacfbd6a44034fcd9404dc60ad0756f65ad5c7。O0–O6全OPEN。
