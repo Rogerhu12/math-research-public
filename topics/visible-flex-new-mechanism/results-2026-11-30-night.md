@@ -340,3 +340,5 @@
 - [真24整转路径的三峰共同修复](computations/request-r938-reduce-the-three-attained-geometric-peaks-on-the-twenty-four-change-translating-path-20261201.json)：完整父场、同一两网及真物理几何下降。
 
 - [B0两材料势的真实零接受](notes/2026-12-01-r940b-first-two-material-potentials-and-their-horizontal-screw-metric-return.md)：稳定原体与失稳探索分列。
+
+- [两极四阶真修复及第五阶数值工作](results/R935-two-polar-fourth-order-errors-and-the-measured-fifth-order-works.md)：三个真实末态继续，理想参数另列。
