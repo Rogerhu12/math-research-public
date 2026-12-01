@@ -1,0 +1,57 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T20:56:05.267731+00:00",
+  "sourceCommit": "60c9ef15f62d3cc9c156ff6f3aa8b0c5d5d4f29e",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-chi0-whole-C54-all-fields-FIRST-metadata-8542.json",
+      "beforeBlob": "1cccf01cc397798af0d5809faa79d65c01dd01ba",
+      "beforeBytes": 832242,
+      "beforeSHA256": "da44d41af79772fc709a9e58b62af8614e87e41d317222cf7b16888ac0f62ff3",
+      "afterBytes": 508356,
+      "afterSHA256": "e72ffd3ae871457e30aec8722acad7ec495b47a7da250ee7b155ebaa4ee058f2",
+      "bytesSaved": 323886,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "kind": "bounded-complete-FIRST-metadata-with-ordinary-profiles-and-finite-DAG",
+        "number": 4046
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-delta-zero-finite-m-full64-FIRST-complete-return-8542-metadata.json",
+      "beforeBlob": "358b779d64e85c8f602125800ce65362c1ed236d",
+      "beforeBytes": 392034,
+      "beforeSHA256": "d94c9978d3d2492d02c0ae286e61c34d5db66fe4f50197b795fa63f8742c3894",
+      "afterBytes": 217530,
+      "afterSHA256": "444f5a0ce012f21aa47604b930d9832b7032e2784adbd12aea45ad2960b75824",
+      "bytesSaved": 174504,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "registrationNumber": 4153
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-wholeC40-all-fields-FIRST-complete-return-8542-metadata.json",
+      "beforeBlob": "0d83efd5a099de299ed2cc10bec42346d01deb18",
+      "beforeBytes": 379312,
+      "beforeSHA256": "9fbdadaf9d2421b732abfee8414ba7c08ef1b9b6ca473cbbfc29675479271b14",
+      "afterBytes": 221294,
+      "afterSHA256": "63c395d1fcd808c23b21114b2bb66452aac55f5b6b25d4f78f9b3313c8196240",
+      "bytesSaved": 158018,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "registrationNumber": 4134
+      },
+      "catalogueFormat": null
+    }
+  ]
+}

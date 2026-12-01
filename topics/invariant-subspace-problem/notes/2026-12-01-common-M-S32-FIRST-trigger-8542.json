@@ -1,0 +1,42 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registrationNumber": 4288,
+  "registrationMain": "e54ea039f0392deb0ea1f7fee3829ec23bfd6df4",
+  "registrationPushUTC": "2026-12-01T20:22:18.626105+00:00",
+  "helper": {
+    "branch": "isp-8542-unit311-common-M-actual-three-means-S32-first-20261201",
+    "commit": "17116e1a156909b92eed4d179e21c016b4fd721f",
+    "tree": "fac74393c771f4724e5ebb4f8cdda629fcbeaa92",
+    "workflow": "1a2b3cbac440d1bf053095920bb6a85f307c00b2",
+    "workflowMetadata": {
+      "bytes": 2836,
+      "sha256": "a179e06c7cf4363566340a4a3245db63f4e1d23e3765114ac7ac75a24e509fc7"
+    },
+    "parent": "09112787f954f92a7e6eb37640c8edfff63496ce",
+    "registered": true,
+    "triggered": true
+  },
+  "runId": 46737835154,
+  "jobId": 142966454929,
+  "attempt": 1,
+  "observedUTC": "2026-12-01T20:28:04Z",
+  "observedStatus": "in_progress",
+  "terminalReceived": false,
+  "sourceBlob": "8c380e723c5452537408476044a3fe288a90b918",
+  "inputBlob": "84fb34a183c1b738132021a05d215ad5ca19ee8e",
+  "proofBlob": "2533fef7ffbbcc87dd984e39322dff0813d986e8",
+  "launcherBlob": "212021216dd731ca67735c4516609b17b6e43fe5",
+  "budget": {
+    "innerSeconds": 900,
+    "memoryBytes": 6442450944,
+    "outerSeconds": 960
+  },
+  "certificatePolicy": "Transient runner /tmp only; repository receives definitions, source, exact JSON, run receipt and hashes",
+  "mathematicalCallsTriggered": 1,
+  "registeredPaths": {
+    "source": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-source.py",
+    "input": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-input.json",
+    "proof": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-input-8542.md",
+    "launcher": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-launcher.py"
+  }
+}

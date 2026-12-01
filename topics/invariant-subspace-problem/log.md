@@ -97,3 +97,9 @@
 - 先由真实六变量even矩阵形成EB/EC/weighted，保−2Z trace和实际V定义独立行；五分子全正清且K²保平方。完整R16/Pbar二次32维中全部160列、全行变换、32支持乘法列和32实际S边；零代数/降秩/重根不删。六父ordinary有限DAG、全部新cofactor≤876以w900正清、旧六支持及全部ΔD/ΔF/onceδ费用复合。
 - 唯一完整预算900s/6GiB/外960，导入/全行/全列/扫描/父返回/证书hash全部计入；精确JSON经stdin一次write-close，无额外API探针/AST/pilot。成功需完整终端与hash；非成员仅此必要五源不含目标，不推物理非空。失败保实测阶段，固定目标/列/支持不续播。
 - 独立课题外workflow仅作此注册输入的运输：固定Python3.12.14、partial/sparse main checkout、真实pull/read两README/全部pins后一次子进程；launcher SHA先核，凭运行时可用权限触发，无PAT入文件。完整证书只在runner/tmp，公库仅源/定义/run/小回执/hash。4287新P4/四mean和全p0新25/33尾继续，普通ISP未完成。
+
+2026-12-02 04:56 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4289只记运输/容量维护，无新数学结论。4287 main54effdb9…20:22:13与4288 maine54ea039…20:22:18各自pull/commit/push成功；20:22:15已读54effd…，根7995ed4/课题5fbd905均未变。4286拒推后已即时rebase至97d04a…并第二次成功。
+- 4288唯一run46737835154/job142966454929已完整成功：20:27:17.767554→20:28:19.054596，wall61.287051461999994s/0/RSS104156KiB/stderr0；2246B精确stdin写闭。全5源度8/32/32/33/32、全160列、32实际S边/395消元/六父ordinary返回/6082检查；证书66238013B SHA e140bf69e5e13be49fd0ac537c50ff5a93eb353a24b50bd99a830591dcab60fa仅/tmp。完整小回执保，成功不播；全J_M闭合正文4290接续。
+- 私库run46736357687/job142961190760于20:20:29.138111→.386890实际pull exit0/read04f83ad0…，README未变/QUEUE唯一准确/main clean/index1133B；safe小回执无私正文/PAT。S32前20:27:17真pull/read3fd7e735…两README未变。20:51新本机环境恢复又断开，旧子agent/临时内存中断；已刊与immutable源/回执恢复，三个Astra ultra agent继续原任务，不重做已刊数学。
+- 三大FIRST元数据文件只删JSON行首缩进：固定原blob和kind/number或session/registrationNumber，全部JSON值/非缩进字符保，旧数学不执行；publisher仅把format检查泛化为明确键值身份，缺键即拒绝。完整旧results索引归档，新索引保最近30项及归档链；无结论或失败边界删除。

@@ -1,0 +1,75 @@
+{
+  "number": 4289,
+  "message": "ISP record current actual pulls and sole S32 run; compact metadata indentation without changing content",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机新恢复后20:51再次断开；GitHub/runner可用。S32数学前20:27:17真pull/read3fd7e7354e80027bb6ec652317eaf3e3d0bad0ec，两README未变；唯一run46737835154/job142966454929完整成功，[小回执](notes/2026-12-01-common-M-S32-FIRST-complete-return-8542.json)。私库20:20:29真pull/read04f83ad0f907f5527eb639085ec527f109722322，README未变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2020-8542.json)，next21:20:29。例行2055单触发由stable负责；发布仍每次实际pull。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4288新五源S32唯一实际61.287051462s/0/RSS104156，6082检查、全160列/32实际S边/六父ordinary返回完整；小回执4289保存，全J_M闭合正文4290接续，不播成功。4287 strictsum2真实P4/同b权一次恢复保，续P4+四mean全11源×6新输入；4286 AH6初始化0源失败不播。p0正确迹κ/9240保，全25/33新尾未完。Xi其余M开面及其它一般支继续，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4288一般311整个𝒟0",
+      "**4288一般311整个𝒟0的Xi零面共同M_B=M_C0层：新五真源S32唯一完整返回成员，六父ordinary链已成。** [完整输入与普通返回](notes/2026-12-01-unit311-common-M-actual-three-means-S32-input-8542.md)先在QQ[g,b,c,U,W,ell]保a=1−b−c、Z=1−bU−cW及ε对角−2Z，形成原EB/EC/weighted三mean与真实V定义。固定五行K²、Dclear EV/EL/E0lin/EΣ，Dclear=8r⁴t³En²；全R8²首一16和Pbar首一Z2给完整32维，保原平方/nil，全部160列/行变换及32实际S乘法边后唯一S32。支持仅rZtΠnDnEn，每因子原图付款；成员时六父DAG/w900正清→实际原J_M，非成员不推原图非空。[4289完整小回执](notes/2026-12-01-common-M-S32-FIRST-complete-return-8542.json)：run46737835154/job142966454929，61.287051462s/0/RSS104156，6082检查、全160列及32边/六父返回；证书66238013B仅临时/hash。全J_M普通闭合正文4290接续，成功不播。[4284纯权64/联合230400](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-N4-square-weight-core-64-and-joint-core-230400.md)及4282位置3600保；只在同共同M0范围，λ忠实二次和m/γ/κ物理尺度外保。其余M开面、全部15Gram/PN/五mean/最后Z/onceδ均继续，单M不免费倒置，旧成功/冻结不播。"
+    ]
+  ],
+  "archiveResults": "notes/2026-12-01-results-before-common-M-S32-return-4289-8542.md",
+  "compactJsonIndent": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-chi0-whole-C54-all-fields-FIRST-metadata-8542.json",
+      "blob": "1cccf01cc397798af0d5809faa79d65c01dd01ba",
+      "identity": {
+        "kind": "bounded-complete-FIRST-metadata-with-ordinary-profiles-and-finite-DAG",
+        "number": 4046
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-delta-zero-finite-m-full64-FIRST-complete-return-8542-metadata.json",
+      "blob": "358b779d64e85c8f602125800ce65362c1ed236d",
+      "identity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "registrationNumber": 4153
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-wholeC40-all-fields-FIRST-complete-return-8542-metadata.json",
+      "blob": "0d83efd5a099de299ed2cc10bec42346d01deb18",
+      "identity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "registrationNumber": 4134
+      }
+    }
+  ],
+  "compactJsonReceipt": "topics/invariant-subspace-problem/notes/2026-12-01-large-FIRST-metadata-indentation-receipt-8542.json",
+  "logLines": [
+    "4289只记运输/容量维护，无新数学结论。4287 main54effdb9…20:22:13与4288 maine54ea039…20:22:18各自pull/commit/push成功；20:22:15已读54effd…，根7995ed4/课题5fbd905均未变。4286拒推后已即时rebase至97d04a…并第二次成功。",
+    "4288唯一run46737835154/job142966454929已完整成功：20:27:17.767554→20:28:19.054596，wall61.287051461999994s/0/RSS104156KiB/stderr0；2246B精确stdin写闭。全5源度8/32/32/33/32、全160列、32实际S边/395消元/六父ordinary返回/6082检查；证书66238013B SHA e140bf69e5e13be49fd0ac537c50ff5a93eb353a24b50bd99a830591dcab60fa仅/tmp。完整小回执保，成功不播；全J_M闭合正文4290接续。",
+    "私库run46736357687/job142961190760于20:20:29.138111→.386890实际pull exit0/read04f83ad0…，README未变/QUEUE唯一准确/main clean/index1133B；safe小回执无私正文/PAT。S32前20:27:17真pull/read3fd7e735…两README未变。20:51新本机环境恢复又断开，旧子agent/临时内存中断；已刊与immutable源/回执恢复，三个Astra ultra agent继续原任务，不重做已刊数学。",
+    "三大FIRST元数据文件只删JSON行首缩进：固定原blob和kind/number或session/registrationNumber，全部JSON值/非缩进字符保，旧数学不执行；publisher仅把format检查泛化为明确键值身份，缺键即拒绝。完整旧results索引归档，新索引保最近30项及归档链；无结论或失败边界删除。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py",
+      "blob": "3c2dd6023a18b80c393dd8b855224dcc18edaf98",
+      "sha256": "9448e745296c2b7307b08a7959f64cd81acf63c171509fc7e6788f228bf201e3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-readpull-2020-8542.json",
+      "blob": "deb4df036f4b56e6c525bd6077c5bcd90acf3ce2",
+      "sha256": "b67db212d316ffaf537901f64c01e02171755e2e67bc75552b4a6f67da07b558"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-common-M-S32-FIRST-trigger-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"registrationNumber\": 4288,\n  \"registrationMain\": \"e54ea039f0392deb0ea1f7fee3829ec23bfd6df4\",\n  \"registrationPushUTC\": \"2026-12-01T20:22:18.626105+00:00\",\n  \"helper\": {\n    \"branch\": \"isp-8542-unit311-common-M-actual-three-means-S32-first-20261201\",\n    \"commit\": \"17116e1a156909b92eed4d179e21c016b4fd721f\",\n    \"tree\": \"fac74393c771f4724e5ebb4f8cdda629fcbeaa92\",\n    \"workflow\": \"1a2b3cbac440d1bf053095920bb6a85f307c00b2\",\n    \"workflowMetadata\": {\n      \"bytes\": 2836,\n      \"sha256\": \"a179e06c7cf4363566340a4a3245db63f4e1d23e3765114ac7ac75a24e509fc7\"\n    },\n    \"parent\": \"09112787f954f92a7e6eb37640c8edfff63496ce\",\n    \"registered\": true,\n    \"triggered\": true\n  },\n  \"runId\": 46737835154,\n  \"jobId\": 142966454929,\n  \"attempt\": 1,\n  \"observedUTC\": \"2026-12-01T20:28:04Z\",\n  \"observedStatus\": \"in_progress\",\n  \"terminalReceived\": false,\n  \"sourceBlob\": \"8c380e723c5452537408476044a3fe288a90b918\",\n  \"inputBlob\": \"84fb34a183c1b738132021a05d215ad5ca19ee8e\",\n  \"proofBlob\": \"2533fef7ffbbcc87dd984e39322dff0813d986e8\",\n  \"launcherBlob\": \"212021216dd731ca67735c4516609b17b6e43fe5\",\n  \"budget\": {\n    \"innerSeconds\": 900,\n    \"memoryBytes\": 6442450944,\n    \"outerSeconds\": 960\n  },\n  \"certificatePolicy\": \"Transient runner /tmp only; repository receives definitions, source, exact JSON, run receipt and hashes\",\n  \"mathematicalCallsTriggered\": 1,\n  \"registeredPaths\": {\n    \"source\": \"topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-source.py\",\n    \"input\": \"topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-input.json\",\n    \"proof\": \"topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-input-8542.md\",\n    \"launcher\": \"topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-launcher.py\"\n  }\n}\n"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-common-M-S32-FIRST-complete-return-8542.json",
+      "blob": "c9713bfd3100a19f8708ae7c692b8db77021c7a8",
+      "sha256": "907e5b5352b2195f9974ecb5539131b019c617ef73fbf014ff9e3892dd053775"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "format": "R150-common-M-S32-complete-ordinary-return-small-receipt-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "registrationNumber": 4288,
+  "registrationMain": "e54ea039f0392deb0ea1f7fee3829ec23bfd6df4",
+  "runId": 46737835154,
+  "jobId": 142966454929,
+  "attempt": 1,
+  "helperCommit": "17116e1a156909b92eed4d179e21c016b4fd721f",
+  "workflowBlob": "1a2b3cbac440d1bf053095920bb6a85f307c00b2",
+  "sourceBlob": "8c380e723c5452537408476044a3fe288a90b918",
+  "inputBlob": "84fb34a183c1b738132021a05d215ad5ca19ee8e",
+  "proofBlob": "2533fef7ffbbcc87dd984e39322dff0813d986e8",
+  "launcherBlob": "212021216dd731ca67735c4516609b17b6e43fe5",
+  "pull": {
+    "input": {
+      "bytes": 2246,
+      "sha256": "0a42fa14932ba2a49a7ec7b41d1408e0f3d53400d6b0ac28effd431dbe500d31"
+    },
+    "main": "3fd7e7354e80027bb6ec652317eaf3e3d0bad0ec",
+    "phase": "REGISTERED_PULL_AND_READ_COMPLETE",
+    "proof": {
+      "bytes": 20422,
+      "sha256": "6686325605c31a018536b1ec9c48784cc7f33d94fd79e838203568a10f669cfa"
+    },
+    "pull_completed_utc": "2026-12-01T20:27:17.767171+00:00",
+    "pull_output": "Already up to date.\n",
+    "pull_started_utc": "2026-12-01T20:27:17.420964+00:00",
+    "readmes": [
+      {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "bytes": 11330,
+        "expected_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "path": "README.md",
+        "read_utc": "2026-12-01T20:27:17.764941+00:00",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2"
+      },
+      {
+        "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "bytes": 5097,
+        "expected_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "path": "topics/invariant-subspace-problem/README.md",
+        "read_utc": "2026-12-01T20:27:17.766979+00:00",
+        "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed"
+      }
+    ],
+    "source": {
+      "bytes": 35771,
+      "sha256": "129ad4e3c54da0bb2d45102b7d5f6ea88bf7ce750e52a5687cedf5f0a73d3697"
+    },
+    "utc": "2026-12-01T20:27:17.767223+00:00"
+  },
+  "phases": [
+    {
+      "checks": 28,
+      "elapsed_seconds": 0.028069306999995547,
+      "phase": "ALL_ACTUAL_EVEN_MEANS_FORMED",
+      "universal_bytes": 4103
+    },
+    {
+      "S_old_total_degree": 26,
+      "checks": 62,
+      "elapsed_seconds": 0.7443279270000005,
+      "model_bytes": 69474,
+      "phase": "ALL_FIVE_ORIGINAL_NUMDEN_FORMED",
+      "raw_numerator_total_degrees": [
+        8,
+        32,
+        32,
+        33,
+        32
+      ],
+      "raw_poles": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "Pbar_Z_degree": 2,
+      "R16_degree": 16,
+      "checks": 69,
+      "dimension": 32,
+      "elapsed_seconds": 0.7619526529999945,
+      "phase": "FULL_NILPOTENT_ENVIRONMENT"
+    },
+    {
+      "checks": 550,
+      "column_certificate_bytes": 6307673,
+      "columns": 160,
+      "elapsed_seconds": 24.082731939,
+      "phase": "ALL_160_ORDINARY_COLUMNS_RETURNED"
+    },
+    {
+      "checks": 712,
+      "elapsed_seconds": 55.576354075,
+      "phase": "ACTUAL_S32_ALL_EDGES_RETURNED",
+      "target_normal_terms": 32,
+      "target_power": 32
+    },
+    {
+      "checks": 5867,
+      "elapsed_seconds": 55.92111598000001,
+      "elimination_operations": 395,
+      "member": true,
+      "phase": "FULL_160_COLUMN_MEMBERSHIP_RETURNED",
+      "rank": 32
+    },
+    {
+      "all_160_columns": true,
+      "all_32_target_edges": true,
+      "all_five_original_sources": true,
+      "certificate_bytes": 66238013,
+      "certificate_path": "/tmp/R150-unit311-common-M-actual-three-means-S32-certificate.json",
+      "certificate_sha256": "e140bf69e5e13be49fd0ac537c50ff5a93eb353a24b50bd99a830591dcab60fa",
+      "checks": 6082,
+      "elapsed_seconds": 60.899557734,
+      "input_sha256": "0a42fa14932ba2a49a7ec7b41d1408e0f3d53400d6b0ac28effd431dbe500d31",
+      "maximum_RSS_KiB": 104156,
+      "member": true,
+      "phase": "COMPLETE_FIXED_S32_MEMBER_ORIGINAL_PARENT_DAG",
+      "rank": 32,
+      "source_sha256": "129ad4e3c54da0bb2d45102b7d5f6ea88bf7ce750e52a5687cedf5f0a73d3697"
+    }
+  ],
+  "process": {
+    "end_utc": "2026-12-01T20:28:19.054596+00:00",
+    "input": {
+      "bytes": 2246,
+      "sha256": "0a42fa14932ba2a49a7ec7b41d1408e0f3d53400d6b0ac28effd431dbe500d31"
+    },
+    "main": "3fd7e7354e80027bb6ec652317eaf3e3d0bad0ec",
+    "maximum_RSS_KiB": 104156,
+    "outer_killed": false,
+    "payload_policy": "certificate is only in this runner's /tmp; no artifact or repository upload",
+    "process_attempt": 1,
+    "proof": {
+      "bytes": 20422,
+      "sha256": "6686325605c31a018536b1ec9c48784cc7f33d94fd79e838203568a10f669cfa"
+    },
+    "readmes": [
+      {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "bytes": 11330,
+        "expected_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "path": "README.md",
+        "read_utc": "2026-12-01T20:27:17.764941+00:00",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2"
+      },
+      {
+        "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "bytes": 5097,
+        "expected_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "path": "topics/invariant-subspace-problem/README.md",
+        "read_utc": "2026-12-01T20:27:17.766979+00:00",
+        "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed"
+      }
+    ],
+    "returncode": 0,
+    "schema": "R150-common-M-S32-single-process-receipt-v1",
+    "source": {
+      "bytes": 35771,
+      "sha256": "129ad4e3c54da0bb2d45102b7d5f6ea88bf7ce750e52a5687cedf5f0a73d3697"
+    },
+    "start_utc": "2026-12-01T20:27:17.767554+00:00",
+    "stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdin_close_succeeded": true,
+    "stdin_error": null,
+    "stdin_payload_bytes": 2246,
+    "stdin_write_returned": 2246,
+    "stdout": {
+      "bytes": 1513,
+      "sha256": "21f8b58fc0259686f96cd30755872a3bd792b4de926fe09d3eb0c3f9cc4c8272"
+    },
+    "system_seconds": 0.18497999999999998,
+    "terminal": {
+      "all_160_columns": true,
+      "all_32_target_edges": true,
+      "all_five_original_sources": true,
+      "certificate_bytes": 66238013,
+      "certificate_path": "/tmp/R150-unit311-common-M-actual-three-means-S32-certificate.json",
+      "certificate_sha256": "e140bf69e5e13be49fd0ac537c50ff5a93eb353a24b50bd99a830591dcab60fa",
+      "checks": 6082,
+      "elapsed_seconds": 60.899557734,
+      "input_sha256": "0a42fa14932ba2a49a7ec7b41d1408e0f3d53400d6b0ac28effd431dbe500d31",
+      "maximum_RSS_KiB": 104156,
+      "member": true,
+      "phase": "COMPLETE_FIXED_S32_MEMBER_ORIGINAL_PARENT_DAG",
+      "rank": 32,
+      "source_sha256": "129ad4e3c54da0bb2d45102b7d5f6ea88bf7ce750e52a5687cedf5f0a73d3697"
+    },
+    "user_seconds": 61.06869,
+    "wall_seconds": 61.287051461999994
+  },
+  "mathematicalInvocations": 1,
+  "replayed": false,
+  "expandedCertificateUploaded": false
+}
