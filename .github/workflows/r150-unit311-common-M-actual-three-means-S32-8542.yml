@@ -1,0 +1,54 @@
+name: R150 4288 unit311 common-M actual three means S32
+on:
+  push:
+    branches:
+      - isp-8542-unit311-common-M-actual-three-means-S32-first-20261201
+permissions:
+  contents: read
+concurrency:
+  group: r150-8542-registered-mathematics
+  cancel-in-progress: false
+jobs:
+  one_registered_input:
+    if: ${{ github.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout the registered main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/invariant-subspace-problem/README.md
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-source.py
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-input.json
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-launcher.py
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-input-8542.md
+      - name: Pin the Python interpreter
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Select the actual main branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git switch -C main origin/main
+      - name: Pull read verify and run exactly one mathematical child
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' 'ff126e029af243082edad1f5836f60e2a521ec8f9aef934dcf03b6b622458469' 'topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-launcher.py' | sha256sum --check --strict
+          python3 topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-launcher.py \
+            --repo "$GITHUB_WORKSPACE" \
+            --source topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-source.py \
+            --input topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-8542-input.json \
+            --proof topics/invariant-subspace-problem/notes/2026-12-01-unit311-common-M-actual-three-means-S32-input-8542.md \
+            --source-sha256 129ad4e3c54da0bb2d45102b7d5f6ea88bf7ce750e52a5687cedf5f0a73d3697 \
+            --input-sha256 0a42fa14932ba2a49a7ec7b41d1408e0f3d53400d6b0ac28effd431dbe500d31 \
+            --proof-sha256 6686325605c31a018536b1ec9c48784cc7f33d94fd79e838203568a10f669cfa \
+            --root-readme-blob 7995ed481ede27c17bd5bc67b80604612403a328 \
+            --topic-readme-blob 5fbd905291dd044c88d35bd9c07ac0e586ff795a
