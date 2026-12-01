@@ -394,3 +394,5 @@
 - [R243：逐点Lipschitz的完整Hilbert交换子与角共轭](results/R243-pointwise-Lipschitz-Hilbert-commutator-and-angle-conjugation.md)：自证C_H=√(3+2e²)<4.22，全zero输出与mean保留；小Jacobian共轭≤4.23ε、signed drift≤6.18||a′||∞，不需Wiener导数。
 
 - [R239：全支撑外域首校正的真实成对方程](results/R239-paired-physical-first-correction-equations-on-the-support-exterior.md)：regular moment消去leading显式负幂，完整wave四项transport先符号抵消；原非零λ与两参考/两符号保留。旧whole-source在新receiver仅给natural宽界3,781,691,000，尚非小性。
+
+- [R245：根附近完整无穷非局部首物理行](results/R245-complete-infinite-nonlocal-first-physical-row-on-the-root-collar.md)：两真J、五内部mean及双参考列通过频率锥和64次真实circle导数全付；合原finite/local后整ordinary collar raw<.064190005188/right<.005269734601。
