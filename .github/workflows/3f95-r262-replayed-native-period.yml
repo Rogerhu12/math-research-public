@@ -1,0 +1,51 @@
+name: 3f95 regenerated native five-grid period and contact solve
+on:
+  push:
+    paths:
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-r262-new-native-period.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 3f95-r262-new-native-period
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+      VISIBLE_COMPLETE_RECOMPUTE_BASE: '1'
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+      PUBLIC_WRITE_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 768507f24650daa374747734144cff4dc0b22182
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12.16'
+          cache: ''
+      - name: Freeze source and install numerical libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          test "$(git rev-parse HEAD)" = '768507f24650daa374747734144cff4dc0b22182'
+          cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
+          "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_regenerated_native_period_run.py" "$RUNNER_TEMP/science/3f95_r262_regenerated_native_family.py" "$RUNNER_TEMP/science/3f95_r262_fresh_native_period_rays.py" "$RUNNER_TEMP/science/3f95_root_period_preserving_contact_qp.py" "$RUNNER_TEMP/science/3f95_root_marked_period_full_riesz.py"
+      - name: Rebuild the six-chart native and solve the two actual five-grid spaces
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_r262_regenerated_native_period_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/replayed-native-period"
