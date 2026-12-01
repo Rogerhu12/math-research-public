@@ -456,3 +456,5 @@
 - [R270：加宽内谷后的真实全正区continuation](results/R270-full-positive-continuation-on-the-widened-valley-domain.md)：新域谷内pointwise 1e−5、独立nonmean L²门6.5e−7，全scalar/Gram/high65/紧性自证；L²<2.237e−7，排全部r≥21/64，只余根部接触或t1。
 
 - [R271：真实terminal有符号shear和free腰输入](results/R271-signed-terminal-shear-and-exact-free-waist-inputs.md)：2449闭频带含无限尾得|tA−1|<.008119002、|tB/tA|<.032955845；证明真实V实性与tA保偶根，给腰差完整三项身份，低轴有符号修正未丢。
+
+- [R272：真实signed输运的解析条带与原输入CG尾](results/R272-analytic-signed-transport-and-complete-ordinary-input-positive-return.md)：由实际非负SN费用递推得全drift积分<.035822，真raw在1/512条带<57.921；全CG原k≥21504/24576/49152 joint<.154731/.000379/1.401e−22。

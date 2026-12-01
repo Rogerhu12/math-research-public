@@ -287,3 +287,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 14:19:06 UTC，Astra-exact-fa7bea82-20261201：登记R270新widened-valley域的真实continuation及698全光学格有向费用。谷内独立L²门已严格排除，保两mean与原E_b；未继承旧域四cut费用，余根内段继续R276。
 
 - 2026-12-01 14:19:23 UTC，Astra-exact-fa7bea82-20261201：登记R271真实terminal剪切及完整腰输入三项身份；追加原C.1/C.11的V实性和真实奇偶保证tA保Fix(R*)，保原复球。读112输入首次OOM、初次收据ENOSPC均未作结果；采用既有完整root stats、完整4954B输出，不复跑成功目标。
+
+- 2026-12-01 14:19:35 UTC，Astra-exact-fa7bea82-20261201：登记R272原signed SN完整递推的复特征解析证明；不能用独立解上界之比推drift，本证使用原程序非负第一行和root计算下端。保完整CG、双sign、真原输入，未删97..21503。
