@@ -72,12 +72,15 @@ class Run(D.Run):
                 stage = str(row.get('stage', ''))
                 if stage == 'actual-literal-complete-periodic-normal-direction':
                     last_linear = row
-                if stage == 'accepted-complete-registered-family-spacetime-step':
-                    self.publish('Actual full family step '+str(row['step'])+' in '+label,
+                if stage in ('accepted-complete-registered-family-spacetime-step',
+                             'accepted-complete-feasibility-restoration-step'):
+                    title = 'Actual feasibility restoration step ' if 'restoration' in stage else 'Actual full family step '
+                    self.publish(title+str(row['step'])+' in '+label,
                         dict(row, actual_linear_solve=last_linear,
                              linear_role='full Newton normal solve before contact pricing'))
                 if (stage in ('complete-registered-family-spacetime-terminal',
                               'independent-complete-registered-family-spacetime-field',
+                              'independent-complete-feasibility-restoration-field',
                               'actual-registered-family-zero-complete-fixture',
                               'actual-registered-family-full-physical-fixture',
                               'literal-registered-complete-family-source',
