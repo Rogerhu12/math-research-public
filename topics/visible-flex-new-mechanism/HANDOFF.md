@@ -29,7 +29,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
-[H74真4/7与9/10](results/R935-actual-independent-bearing-fields-on-the-twofold-and-sixfold-middle-materials.md) 46614888145两独g/两个原父12与26；m2两start新4/7，sixfold新9/10不相加。末科学stdout226882692700/321538355526ns，官档15469837419/15468659885。最佳严材.240187；四条真纯G近机器、首矩严非零，但η.336/.380/.284/.288、κτ>1且球负，完整族未成。大bearing的wholeD包3.767仅宽界，不作实际变大排除。原失败0试准确费用384799883/23838013ns已从原档读回。
+[H74真4/7、9/10→闭圈双变换](results/R935-closed-forward-and-backward-bicycle-transforms-of-the-two-actual-latitude-families.md) 46614888145两原父12/26各接新4/7与9/10，独g/完整q/原费保留。七件0fdba381以经典bicycle ODE、前后收缩帽真闭圈/逆变换，纬向理想G守恒；紧支差长度O(t²)保首速与极帽。将真实位移拟合一个全球C²六jet场，重读三Gram，旧场全部续作。两独job各从完整真父接三种长度形和真实XYZ修正，自己的D/两O3/两序球再测；未把理想G转授数值拟合，全g/厚/宏幅开。
 
 [H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086，g83d13766…；实际q/费/odd谱及首速矩保原note。η.244709/严材.156717；middle reach/D保守下界.0898不足仅未定，完整族未成。
 
