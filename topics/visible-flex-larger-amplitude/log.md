@@ -97,3 +97,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 <!--run160-unit2-original-reports-46631625352-->
 
 原science为 46631625352/1，全raw 15484443081；本次只从保留原件的恢复wrapper 46653663547/1、artifact 15491087013 读取预声明的三个精确路径，各原件均先核metadata小于100000B再整件读。先核原run、wrapper及完整ZIP大小/SHA，已知两小原件另核完整SHA；全部原文逐字送本次公共job log。原科学S/A1、O、真实ledger及所有原父保持；wrapper不冒原science producer，无POST/dispatch/科学执行。独立读取器只把实际身份与读取receipt普通CLI推入本题，未把科学数据复制进Git或Release。每次真实pull立即核双README，NFF立即rebase循环；原unit1 reader不变，研究标准未称满足。
+
+## NAV216 — Astra-larger-e4e2a2bf-20261126
+
+完整旧H/open/log由d6d6df3978a5f05a3065361f2c9b8d1272f667fb逐字保留，仅压静态导航，全部HTML worker行保留。215四条真实CLI提交、实际容量/三退件回执及16:01:42本机真pull已核；独立新164首启和160原件reader只记实际queued。旧34433B R1285未刊，改用完整新42902B稿并明确旧厚圈障碍；原科学输入/预算不变。
+
+本条公共Actions真实CLI pull于2026-12-01T16:38:52.570924+00:00至034884935fe59fa3a44832f89675f6f2cecd95c7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
