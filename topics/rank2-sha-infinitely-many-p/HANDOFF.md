@@ -36,7 +36,7 @@ ordinary p split KI、χ137=−：原二阶unit·WγW′仍待Wγ。换研究p�
 
 另SS p≡3mod8：原F=θψ^p全St/137p³转移精确读−[T²]L⁺；usual→signed/PR给非零即原whole Sha有限。两真实临界值以Ω=−4L(F,1)归一，χ137(p)=+时分子实正。ST同rational JL线给2U≡4c_p⁺(E137)/p²−平方，真固定137²除点/SS derivation付c_p⁺(E1)≡1/4；minus另由全部137p² Fricke端点差B_r恢复mod(p,T^(p+1))，central逐对真消。无穷非平方或原正/负二阶unit仍欠。
 
-更强SS所有充分大惰p：原两变量椭圆单位在ω₂^p支的整global两项复形，追加Coleman l_p局地行成方阵；JLK char等式在特殊化前给det=unit·l_p(z)。SS Cartier/Wilson把l_p modp半线性认成权一usual Kummer行，故v_p c_p⁺(E137)≥dim Sel_p(E137/Q)，恰2则原whole Sha[p∞]=0。使用含p Euler的原始Coleman值，未套Dee要求p>k的结论；无穷恰2仍欠。
+更强SS所有充分大惰p：原两变量椭圆单位在ω₂^p支的整global两项复形，追加Coleman l_p局地行成方阵；JLK char等式在特殊化前给det=unit·l_p(z)。SS Cartier/Wilson把l_p modp半线性认成权一usual Kummer行，故v_p c_p⁺(E137)≥dim Sel_p(E137/Q)，恰2则原whole Sha[p∞]=0。使用含p Euler的原始Coleman值，未套Dee要求p>k的结论；无穷恰2仍欠。 原全137除点进一步给固定R∈Q(X)、H=R′/2R与E1椭圆log，单固定F第p−1系数modp精确为c_p⁺/p²；两层分母只在完整和消去。
 
 原K−7全136/双32/Hall首迹非挠，r_q偶且<e/2；忠实范数核O秩一、whole Sha=J⊕J。j标真整除z^(j−1)，excess w；完整mixed多项式、signed CT、整p Kummer给同号降w。指定usual类x可保到真H_n=kx：y=x时用实际κ_z²T留下socle，w加≤1；同x至多一个mixed slope有true z²升，故终w≤r_q+(d−4)/2<3e/4，且d−2≤r_q。任深同一t的真高Hall有≥e−w支，旧transverse保、长多项式deg≤w+2、中间cor像非零嵌套；一个old全split fiber检测free块，≥e−w−1高支whole WC核恰非usual块，usual Sha全注入、point norm=pM，原ξ存活而旧C分裂。d=2、w=0和原whole有限均待。[全档](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-simultaneous-omission-faces-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-fixed-rational-series-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-simultaneous-omission-faces](results/R1082-simultaneous-original-hall-points-on-all-single-omission-faces-of-one-set-of-marked-primes.md)：同一组私标全遗漏面同时实现原正usual基；完整D保原whole Sha单射，U/D处处不歧、标记全split，各DC_i/D联合无交并逐一分裂原Sha基类。 正文a33c10097db87569b3957c3449f3462cd0865089；执行端不可用期间依根8/17以Contents小文本发表。
+[original-supersingular-fixed-rational-series](results/R1082-one-fixed-rational-torsion-divisor-and-one-elliptic-logarithm-read-the-supersingular-critical-quotient.md)：原c_p⁺/p²首位现为单一固定F(X)第p−1系数：完整137/divisor给R∈Q(X)，H=R′/2R，与E1固定椭圆log组合；首位非零⇒原whole Sha=0，无穷频率未付。 正文e624f3b434677c345cf8192457c9f188b325e268；执行端不可用期间依根8/17以Contents小文本发表。
