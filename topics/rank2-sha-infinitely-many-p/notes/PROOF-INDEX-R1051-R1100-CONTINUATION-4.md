@@ -479,3 +479,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：d=5,685的Tian图各一棵树给analytic/rational rank1；35/4795完整Monsky矩阵核0，BT rank0二逆给L(1)≠0。CST精确GZ保同水平32旗、全部6/816点及deg f，故Y5,Y685非挠且同c+、各本地log非零。原上νΛ、下νχ5真cuspidal给两genus校准；5处test与common scalar尚须付。 [完整证明](../results/R1082-two-nonzero-fixed-genus-periods-with-the-original-upper-theta-character.md)。
 
 已证明：原完整inert角壳逐项是F=Q√7上Π=JL(BCθνΛ)同一表示的邻居评价；t↔z=−s/bar t及χI similitude、2/7/137全部标记已付。H=F(i) torus给精确(ℓ²−1)全和及两全L因子；局部Gauss为ℓZ^(−d(u))−hN，u=1首阶零，固定u=4+s的独立Kummer可定单位首阶，仍不等原global投影非零。 [完整证明](../results/R1082-the-hilbert-base-change-representation-and-the-torus-of-the-complete-inert-angular-shell.md)。
+
+已证明：高斯全adelic新向量R(n₂(∓1/4))φ=±i χI(det)φ：2处Kirillov 1_units及全部奇处/∞Whittaker给精确相位。相同Haar与CM frame保全群环，P_gu(Ωδ)=±iχI(det g)P_g(Ω)。全导子4d属迹为2[±i]Yd（d5/685，12/1632标记）非挠c−；上theta和所选α_H保持，下refinement α_h变−α_h，不能自行换已规范的2向量或原137矩。 [完整证明](../results/R1082-an-adelic-quarter-translation-and-two-negative-genus-periods-on-the-same-upper-line.md)。
