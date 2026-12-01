@@ -159,3 +159,5 @@ true point-only转移把同域压回原degree p² plane，且所有projective方
 b=2同域inverse-z已可放预指mixed D；所cap各向同性subspace与该norm相容，未cap非正交dual，也未得到主目标。 [完整证明](results/R1082-a-prescribed-mixed-field-of-one-small-two-slot-pencil-supplies-a-genuine-inverse-uniformizer-norm.md)。
 
 原finite twist最低digit化为两中央jet的显式组合，必须继续证明无穷p的noncancellation/最低估价；单项、复正性、任意formal线性化都不代替这一频度。 [完整证明](results/R1082-the-first-two-resonances-of-the-actual-isogeny-row-are-two-central-cm-jets-of-linear-weight.md)。
+
+stationary mixed inverse现覆盖nonuniform blocks，但cap subspace仍与该norm正交。不同fullsocle-cap pencil上的受annihilator禁止head仍未构造。 [完整证明](results/R1082-the-stationary-mixed-inverse-norm-for-arbitrary-original-even-block-lengths.md)。
