@@ -1,5 +1,7 @@
 # 结论索引
 
+- **三个真实Bernardi高度的深度二首差**：[R1716](results/R1716-original-three-Bernardi-heights-exact-depth-two-s-and-flex-regulator.md)在原s=v_p(c)>0，按同一全域迹平均四个真flex点，逐位付N的¼log_p B、2/3常数及其余零项；真二挠σ盘给H₀=¼log_p B−a_F/(36x_F²)−2b_F/(45x_F³)+O(p^(4s))。于是H_A−H_F−H₀=a/(36x_A²)+4b/(45x_A³)+O(p^(4s))恰深2s，三个真实Bernardi值不能全零。若两原值全零，Q₈使真四方向Gram=H₀I₄非退化；各既定短式的规范不混，未推完幂矛盾。
+
 - **浅同余实际分歧格与全部whole首位**：[R1715](results/R1715-original-ramified-period-lattice-and-all-shallow-whole-Bockstein-rows.md)在vη=vS_p=1的原活跃因子，H=z^h+pU为Eisenstein，真实Iχ=z^jR，M_sat=R(Y,−X)及全部h个整whole基可显式读取。含t=l=1的顶行在P3和固定有限例外外Abel非恒零，但不排指定根。首p总行Nχ=F_</p−[ŪF̄_>]_<h保真正乘法进位；全h项须Nχ+δDχ=0且δ为同一原Fp数字。Iχ=0及Dχ=0支保留；h1且Dχ非零时该因子单独总能配δ，需其它真实失配。
 
 - **原CM解析秩一、调节子与全分母共同标量**：[R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)采用明确标注的新预印本WXX2611.29641v1秩一全BSD；BH经小圆/函数方程/Cauchy给L′≪D^(3/8+ε)，故Sha·C·Reg≪D^(7/8+ε)。固定A二次点Northcott只在秩一给Reg正下界，D_F≤p^(16/7−δ)时排Sha[p]；同一β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]的有向有限域式。反向P_A真生成元给r²Sha_A C_A≪D_A^(7/8+ε)，故D_A≤r^(16/7−δ)迫解析秩≥2。所有高秩和全定位零支保留。

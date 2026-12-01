@@ -116,3 +116,10 @@
 - [R1715](results/R1715-original-ramified-period-lattice-and-all-shallow-whole-Bockstein-rows.md)在vη=vS_p=1的原活跃因子，H=z^h+pU为Eisenstein，真实Iχ=z^jR，M_sat=R(Y,−X)及全部h个整whole基可显式读取。含t=l=1的顶行在P3和固定有限例外外Abel非恒零，但不排指定根。首p总行Nχ=F_</p−[ŪF̄_>]_<h保真正乘法进位；全h项须Nχ+δDχ=0且δ为同一原Fp数字。Iχ=0及Dχ=0支保留；h1且Dχ非零时该因子单独总能配δ，需其它真实失配。
 - global/O2全文独审，global另核顶行Abel非恒零扩展，root全文/原R1268–69、R1651/R1683线性和R1672有限证书终核。h1边界明确，原Fp共同数字不放宽为截断多项式乘子。
 - H/open逐字前态归档守限；I活跃与否、j的实际period来源、h全基、原Frobenius系数误差和一次−pU进位保留。t=l=1顶行不再借删H_v取得；P3及固定证书有限例外不可略。R1712已单推2ed1ea3bd41775711b0fe084b2bc333b11f7893a。1718继续任意t的真socle；O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1716 三实际高度的非零首差
+
+- [R1716](results/R1716-original-three-Bernardi-heights-exact-depth-two-s-and-flex-regulator.md)在原s=v_p(c)>0，按同一全域迹平均四个真flex点，逐位付N的¼log_p B、2/3常数及其余零项；真二挠σ盘给H₀=¼log_p B−a_F/(36x_F²)−2b_F/(45x_F³)+O(p^(4s))。于是H_A−H_F−H₀=a/(36x_A²)+4b/(45x_A³)+O(p^(4s))恰深2s，三个真实Bernardi值不能全零。若两原值全零，Q₈使真四方向Gram=H₀I₄非退化；各既定短式的规范不混，未推完幂矛盾。
+- global全文、O1 §§3–4重点独审，root全文终核。全域迹/平行四边形律先付，使四线平均真等于每点全球值；2处局部log2/3与判别式项相消，3处以真仿射根迫x_F极并给实际好框整性。
+- 二挠σ常数−log_p3/4与剩余项再消；g系数1/18、7/324、91/7290和三除多项式四根均值给1/36、2/45，继得2s首差。Q₈只作用真实同扭包，不移给原β或whole。R1715已单推7fb66443441a2f25faa62669439370715eeced18；O0–O6全OPEN，无数学程序。
