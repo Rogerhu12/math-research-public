@@ -491,3 +491,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：I′=Q√−137、K′=Q√−959各有精确137环类导子的固定阶137角色，能指定真实两F处加性标签(1,3)。原相邻Gaussian球的Borel四次半差在实际有限主系列给(1−(j/l|137))/137；两个完整分歧torus的素元投影各付1/2，连同原Borel质量得±1/(4·137·138)，为全部研究p单位。全局带号邻居和非零仍未证。 [完整证明](../results/R1082-the-two-fixed-ramified-characters-at-137-and-the-antisymmetric-principal-series-coefficient.md)。
 
 已证明：将原137两中点向量移回新线时Gaussian真为d(137⁻¹)v，对应完整矩阵试函数1_{M12=0}μ(M11/M22)且det必为单位。两个ramified单位的(1,3)投影有逐矩阵Salié公式；n非平方、C≠0时全部为研究p单位，n平方全灭，C=0例外精确保留。实际Hilbert有限型与同一标记相容，两素元投影各保1/2范数；全局有号周期非零仍欠。 [完整证明](../results/R1082-the-adjacent-gaussian-ball-at-137-and-the-two-ramified-characters-on-its-full-toric-projection.md)。
+
+已证明：原split射线有单一四次CM域H的整Katz阵列Kq，和完整原elliptic阵列满足B0 Kq=K0 Uq Aq²，其中B0为真685非零log平方、Uq为15/(2q)乘真实Fricke/Artin单位。逐处导子、两个study Euler、周期4(j+1)/体积2(j+1)、平凡q角两删Euler及γ父属零均已付，特征零下消去全部范数项。usual bad迫Aq真属X²O[C]，从而B0Kq在模(pa,X³)全灭；实际二阶角矩非零仍待。 [完整证明](../results/R1082-the-second-angular-coefficient-of-a-single-quartic-katz-measure-on-the-original-split-ray.md)。
