@@ -31,6 +31,7 @@ def main():
     parser.add_argument('--positive-branch-mean',action='store_true')
     parser.add_argument('--branch-mask-exchange',action='store_true')
     parser.add_argument('--near-physical-stage',nargs=2,metavar=('produce-or-observe','FOLDER'))
+    parser.add_argument('--bridge-from-field',type=Path)
     parser.add_argument('--near-physical-radius',type=float,default=2.)
     parser.add_argument('--near-physical-separate',nargs=2,metavar=('PRICED_DIRECTION','ALPHA'))
     parser.add_argument('--branch-mask-probe',nargs=2,metavar=('DIRECTION','FRACTION'))
@@ -110,6 +111,11 @@ def main():
                     value.main=lambda installed:load('3f95_r262_positive_branch_mean').probe(installed,near)
                 if options.branch_mask_probe:
                     value.main=lambda installed:load('3f95_r262_branch_mask_events').probe(installed,*options.branch_mask_probe)
+                if options.bridge_from_field:
+                    if not options.retained_step or not options.positive_branch_mean:
+                        raise ValueError('grid extension requires retained rays and the complete positive mean')
+                    value.main=lambda C:load('3f95_r262_material_grid_bridge').run(C,load('3f95_r262_positive_branch_mean'),near,
+                        runtime['physical_geometry'],options.near_metric_discovery,options.retained_step,options.bridge_from_field)
                 if options.near_metric_fixture:
                     value.main=lambda C:near.fixture(C,run_direction,options.near_metric_discovery)
             else:
