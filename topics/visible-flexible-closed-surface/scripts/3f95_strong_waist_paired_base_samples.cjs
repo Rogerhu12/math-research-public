@@ -29,7 +29,8 @@ function orientAngle(x,u,d){return d===0?[Math.cos(u),Math.sin(u),0]:d===1?[-Mat
 const ZZ=[[0,0,1],[0,0,0],[0,0,0]],coords=[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]];
 function samples(model,t,p,opt={}){
  const cfg={end:END,N:64,M:22,degree:27,cells:45,sub:9,b4:.015,b8:0,six:0,...opt,...p};
- const fields=[H.produce(model,t,-1,cfg),H.produce(model,t,1,cfg)],edge=profile(0,1-END,model.beta),r0=edge.r[0],z0=edge.z[0];
+ const generate=opt.generator||H.produce;
+ const fields=[generate(model,t,-1,cfg),generate(model,t,1,cfg)],edge=profile(0,1-END,model.beta),r0=edge.r[0],z0=edge.z[0];
  for(let d=0;d<3;d++)for(let j=0;j<3;j++){const side=fields[1].rows[0].row[d][j],neg=fields[0].rows[0].row;for(let k=0;k<side.length;k++)side[k]=d===0?neg[0][j][k]:d===1?-neg[1][j][k]:neg[2][j][k]+800/391*fields[1].rows[0].row[1][j][k];}
  const nr=opt.rad||13,nu=opt.ang||27,ar=opt.alpha??3.5,br=opt.beta??1,st=[];
  for(let j=0;j<6;j++){for(const x of [...new Set([0,1,...Array.from({length:nr},(_,i)=>(i+(opt.rs??.347))/nr),...(j===0?[1-END]:j===5?[END]:[])])].sort((a,b)=>a-b)){
