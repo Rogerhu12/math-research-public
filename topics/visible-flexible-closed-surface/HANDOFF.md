@@ -59,5 +59,5 @@ R457/R458旧指定场各自全管/材/δE/三网已证已交。R460的54a7全U�
 ## 5. 同步与恢复
 
 原R262四场/三网已交，原厚度仅旧门。新.64证明run46745400865因driver命令仍指旧脚本而失败，completed_layers为空；上述真pull有效，strong已修命令重投，不冒科学层完成。
-最新规则核对：2026-12-01 21:35 UTC，根普通Git实际公pull/rebase 7a595101d5a37fee7753d0ee4297546443e02fc0；私2026-12-01 21:33 UTC成功pull 6291bf92f855de1dc52f72e9c27accf704f9dfd5。三README无差异，本题QUEUE仍本会话进行中。
+最新规则核对：2026-12-01 21:36 UTC，根普通Git实际公pull/rebase 9d6b6d0a7e1493a4a2cf8f39e5d14a28dc3d06ae；私2026-12-01 21:33 UTC成功pull 6291bf92f855de1dc52f72e9c27accf704f9dfd5。三README无差异，本题QUEUE仍本会话进行中。
 已读blob：公根7995ed481ede27c17bd5bc67b80604612403a328；题0fcd0958b4c11d310601a8add083087d6c038b90；私ed9da425aff9f33396e31bb43abfdf086c20f3f7。19:15到首次20:16私真pull漏时约一分钟已明记；API读不代pull。下一≤22:23 UTC；恢复即普通Git，README变则只读差异立即执行。
