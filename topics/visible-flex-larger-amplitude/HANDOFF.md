@@ -40,7 +40,7 @@ root于2026-12-01T00:31:36.499960+00:00在公共Actions临时partial sparse clon
 <!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull bb8c1dd71b74544ceafb37eb2bddbbf6db490494
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull b228800d71e41b6b940847abb5aa9e182bd9e77a
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull e02ece0499a8e65c2132b11c722d8c95422ce308
-<!--run156-static-ellipse-->156 [原完整实测](notes/run156-static-ellipse-46519269848.json) 双README真pull 8877530aed5b8f0fc643e9f6df4447cb6492a06f
+<!--run156-static-ellipse-->156 [原完整实测](notes/run156-static-ellipse-46519269848.json) 双README真pull 7792fd80a7ac9f03b349d94a62e96949b61bc2b5
 
 - **R1230。** 真紧凑光滑闭参考D<3.60/reach>.41，完整m2无穷小场在两真口及曲极闭合；单个横截根含三段实际ramp。物理II响应∼ε^−2，小幅结论不供宏幅；完整有限返回/全频仍继续。
 
