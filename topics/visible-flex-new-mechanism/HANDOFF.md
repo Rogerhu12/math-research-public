@@ -29,6 +29,8 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧427e/6c85两标、固定母双盘等限定结论和全部原态在open登记。7df5真H50 38、H51九载荷48跨结/终0、[H52真14](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)各独立；H52 run46562960452/档15445734268/84266122146ns，独η9.467136/κτ1.001107，材下/5.06=.334743但同g/reach未成。接新负K外带，不将旧收敛或计数转移。
 
+[H53真新鞍面](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md)八件a639c37c，gSHA cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad。ρ=.8/H=.802/丘曲率1，全T:z+xy/25使负K带过两侧接圈；完整自转种全reach>.60、D0<5.75、八r1.3材比>.31、δE>0，种的g仍需修。另一族用单位速球曲线u和C_x=u×u_s、D=√(1+κ²x²)u给整鞍脸exact(E,F,G)；真实18GL primitive的两导同步微分，接带/地形/微stretch全纳实检。两支各自由XYZ首O(t)，取旧H52方向但新g/计数全分开；达标仍未成。
+
 ## R940B：两支真实四元数末态与正尺度能量续算
 
 [四元数真1+1](notes/2026-12-01-r940b-two-separate-updates-from-the-full-quaternion-calculation.md)run46551835164/档15444785667/2822385257461ns，每支5全候选、各1空间/0图，不合步。独73168标/31相η.050556/.046481、κτ.989179/.971945，材有限下长度.089217/.279604非D比；首全域材比上<.3排该动作，次>.3未定。全部旧Green/框/原g状态沿notes。
@@ -47,7 +49,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 七图bd677010保真33全部q/所有Gauss盘/三末生成矩阵，新活跃材料支撑增整XYZ；每手四RP³图独立权/27有理系数/显式有理上姿/未定胞，选中仿射方向再真全场读。finite修旧Meridians.blocks列宽缓存，旧错误版未跑。真47[整像实证](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)run46562889946/档15447160502/1540485691ns：1299全盖叶/0待定，末球R≤.493661078，δE≥.0010358869；全初D≤.990652514、真quarter半弦≥.2979048309，δmat/D≥.3007157675。仅同一冻结128GL/P40完整端位置，两幅通过，完整g/reach仍开；不混真33。
 
-整转原g/D0<.600/τ=.0600，123→145→118→102→1各真态保原notes；[短弧积分再真78](notes/2026-12-01-r938-seventy-eight-integrated-contact-updates-of-the-translating-sphere.md)run46553245763/档15443831602/1343870996806ns，独全时η.769138@.625、κτ3.655399/球3.091614@.79。末真两序短弧比.115992，GL4/8差1.67e−16解释直接相减6.77e15假峰，仍仅有限诊断；末别的球2.174636/κ2.288992。材二手下.215098/.213430，末有限D.768915/.769202只作下界。
+整转原g/D0<.600/τ=.0600，至[真78](notes/2026-12-01-r938-seventy-eight-integrated-contact-updates-of-the-translating-sphere.md)run46553245763/档15443831602；全部真父/原费保note。近标两序积分消直接相减假峰，别对仍失败。接下述真47。
 
 再真47见新note：run46557432245/档15444009656/1284984612463ns；全η.950163/κ3.719095在.79，球2.659754在.5775，有限二手材下.216732/.215683，末采样D.772053非全上界。未达标；四新源328fe97e保全部13行并添.79/.5775两个C²值/斜率窗，整XYZ联动邻时、第三网选步/第四网独读；旧近标两序积分保留。
 

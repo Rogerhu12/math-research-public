@@ -171,3 +171,5 @@
 - [R935：对向八标真14修正](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)：真幅通过，独η9.467136、κτ1.001107；同g/reach未成。
 
 - [R935：八丘旧g的全外带解析刚性](results/R935-the-rigid-exterior-of-the-eight-cap-stadium-along-analytic-isometric-paths.md)：指定解析及有限XYZ仿射路径类全材δmat≤1.04；无近似阈值或一般族排除。
+
+- [R935：H53过肩负K厚鞍面与两个完整新输入](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md)：种全reach>.60/D0<5.75，两幅过门；整脸有限exactg提供真实空间方向，全壳g仍待收敛。
