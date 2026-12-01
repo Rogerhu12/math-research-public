@@ -6,7 +6,7 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原最低型的完整整格门
 
-原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；原T₁/old u_N/actual γ下一位的指定输入及wholeΩ仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
+原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；R1636已将全部低next-p列用同一actual分子和高Γ完整读取；这些有限输入在wholeΩ上的指定障碍非零仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 
 ## 当前原门
@@ -46,6 +46,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 R1607/09–12原good窗唯一线、低Up核N_w、完整坏槽/∞六维壳、母范数零支、P2全部幂基行及原偏置仍须同时满足；R1621未替这些指定失配。R1575–89两尖唯一输入/第32槽、r₀、7019及全低forcing均保逐字前态。R1565九素探针已DONE，不重跑扩扫。
 
 ### O4：实际两投影、全共链及整格
+
+[R1636](results/R1636-original-all-low-next-p-Abel-coefficients-and-saturated-Hensel-obstruction.md)全部低next-p列共享同一实际CM参考导数Z_CM；(18)用原ordinary分子𝔅_N、完整full-Weil γ和真实高Γ读取，保首p regular与全图拼接。实际源w=β_src(δ/ε)³ modp²，β首p位只沿−p b_src w F̄′，在原导数商才可删除。结合R1423/HP中高列得同一I/pI完整Ob式(25)，低列总和先在I内除p，保加法carry/inactive。尚未证明指定Ob非零或原E_M末行非包含。
 
 [R1635](results/R1635-original-Abel-flag-physical-poles-and-saturated-period-ideal.md)原T由完整SS极R_s=−C_sT(s)唯一插回，CM旗为ω_h(R)=−Σ C_s⁻¹∂^h𝒟L_s(1)R_s。核最高阶h+2、首A₁(−1)^h(h+1)!(3h+4)；canonical Gram保s^p下标及全部相位。真M°=ιΦ(M^sat)饱和，极像E_M给原I/pI≅E_M*，末门恰ω_(n−1)|E_M不在低行span。完整period首层亦有同源核、首3^(−k)；单行核或ambient独立不代E_M，全部高p/inactive方向保留。
 

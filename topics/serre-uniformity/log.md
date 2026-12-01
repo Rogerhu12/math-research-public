@@ -161,3 +161,9 @@
 - 写R1635时workspace空间耗尽，仅新文件生成零字节，正文/四索引未改；将本会话完整repo连同.git与stash无损移到/dev/shm/serre-24b8836b87e3/math-research-public，原工作路径以链接保持。核HEAD仍c8f2a730、stash仍edb85c55，未删他题或用户数据，随后重写完整稿。
 
 - R1635原生首推非快进，已立即pull--rebase；00:43:54实际读取远端6a7b301bc3000af4bbe63acbf12fccb143445ae2，重放17b2f57a32983fedd64eb11cb7579549c7271ad1，两README/本题相对c8f2a730差异空，更新H后的本地提交763a73cf待推。随后pack-objects被信号9杀、远端连接中断，执行环境再次不可用；完整稿保于本会话文本状态，按根规8回API固定父树非force续推，不冒称此次原生push成功。
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1636 全部低next-p Abel列与饱和Hensel障碍
+
+- 全部低列的N+j−1=m−1使其读取同一actual CM参考导数，严格Taylor因子与两个pure kernel的m+2比值逐式核。R1563实际old/top消去给(18)，保full-Weil系数、整阶乘carry、原ordinary首p regular及高Γ，不任挑whole lift。
+- 同Honda与物理μ₃给w=β_src(δ/ε)³ modp²，tame角色只容旧及下一p normal；j<p的积分不回流高分母。HP全尾、R1423临界、真正I限制亲读后给同I/pI完整(25)。低行总和先在I内除p，source首p位仅在导数商可消；未证明Ob非零。
+- root/global/O2独立纸核范围见正文，无数学程序/重跑探针。R1635已推4a092cea0b362daedcf9b8744270701eb09c5791；00:43:54最近实际pull与两README空差异保留，原生复试仍明确无环境，按根规8 fixed-parent/expected-head非force API续推。H前态逐字归档，O0–O6全OPEN继续。
