@@ -1,5 +1,9 @@
 # 结论索引
 
+- [R433：全角双侧赤道有边带的完整1ppm与准确镜接](results/R433-sub-ppm-two-sided-equatorial-annulus.md)（已证明的带边输入）：同原R395g，实际21谐0628加精确Zvv补偿在v≥.56两侧C²合缝，U<5.424261e−7，严格胜原13谐真点；自己的全角/时曲率与支撑已付，材料位移>.19049999957。独立4788复算U<5.755678e−7且已交包，完整闭合继续。
+
+- [R434：同完整53d度量的两次严格精化及末场整法管](results/R434-two-refinements-of-the-fixed-53d-waist.md)（已证明，未1ppm）：9a7f真L258.5413213ppm>b8ee全U144.9230470ppm，b8ee真L111.2133122ppm>c493全U57.9981673ppm；c493自己reach/D>.10018856、δmat/D>.05306598、δE>0、三真STL整数嵌入及117项包已交付。不同于796a/04b6，不混目标。
+
 - [R431：四个已登记完整厚腰的新全部刚体材料门](results/R431-registered-material-motion-of-four-fixed-metric-waists.md)（已证明）：R400两场、R406、R410分别自己的六材点和完整静圆给新δmat/D>.0528，含反射；最近的原796a/1547已有全U<3.530607470284088e−5、reach≥.370及δE>0，成为更近1ppm的新续算固定问题，不改名旧held。
 
 - [R432：准确纬向闭族的第二次完整严格精化](results/R432-sixfold-parallels-second-closed-refinement.md)（已证明）：同R395 g，3962→b857全U .008159642246798297<父真L .008191894940590581；58448640闭胞全部已付，自己reach/D>.1002989、δmat/D>.0564464、δE>0及三真STL整数证，包已交付，仍未1ppm。

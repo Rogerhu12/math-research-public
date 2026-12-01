@@ -194,13 +194,18 @@ def solve_direction(gs,obs,c,regularization,hot,iterations):
         preconditioner = LinearOperator(operator.shape,matvec=action,dtype=float)
         R.emit('actual-complete-block-preconditioned-cg',constrained=constrained,
                original_solver_tolerance=kwargs.get('rtol'),original_iteration_limit=kwargs.get('maxiter'))
-        return cg(operator,rhs,M=preconditioner,**kwargs)
+        return S.Checkpoint.cg(operator,rhs,M=preconditioner,**kwargs)
     original_cg = S.cg
+    S.solve_direction.preconditioner_identity = dict(
+        method='literal-complete-meridian-blocks',
+        source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        factors=[S.Checkpoint.array_hash(f[0]) for f in inverse.factors])
     S.cg = preconditioned_cg
     try:
         return S.solve_direction(gs,obs,c,regularization,hot,iterations)
     finally:
         S.cg = original_cg
+        S.solve_direction.preconditioner_identity = 'original-diagonal'
 
 
 def contact_fixture():

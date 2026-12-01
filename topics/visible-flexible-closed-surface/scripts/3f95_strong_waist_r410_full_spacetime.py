@@ -96,6 +96,7 @@ def main():
     p.add_argument('--reference',type=Path,required=True)
     p.add_argument('--parent',type=Path,required=True)
     p.add_argument('--endpoint-observation',action='store_true')
+    p.add_argument('--time-sliced',action='store_true')
     o, rest = p.parse_known_args()
     sys.argv=[sys.argv[0],'--shoulder',str(o.reference),'--parent',str(o.parent),*rest]
     C=module('3f95_root_complete_spacetime_curvature_contacts')
@@ -108,8 +109,16 @@ def main():
         if '--observe' in rest:
             R.B.Grid=module('3f95_root_rolled_streamed_observer').TimeSliceGrid
         else:
-            R.B.Grid=C.S.DiskGrid
-            C.S.solve_direction=module('3f95_root_complete_spacetime_block_preconditioner').solve_direction
+            Blocks=module('3f95_root_complete_spacetime_block_preconditioner')
+            C.S.solve_direction=Blocks.solve_direction
+            if o.time_sliced:
+                Sliced=module('3f95_root_complete_spacetime_time_sliced_grid')
+                R.B.Grid=Sliced.Grid
+                C.S.mapped=Blocks.S.mapped=Sliced.existing_cache_or_map
+                original_scores=C.scores
+                C.scores=lambda g,c:g.contact_scores(c,original_scores)
+            else:
+                R.B.Grid=C.S.DiskGrid
             R.C.solve_direction=C.solve_direction
     R.main()
 

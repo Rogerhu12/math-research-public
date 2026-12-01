@@ -14,7 +14,7 @@ import resource
 import sys
 
 import numpy as np
-from scipy.sparse.linalg import LinearOperator, cg
+from scipy.sparse.linalg import LinearOperator
 
 
 def module(name):
@@ -25,9 +25,11 @@ def module(name):
 
 
 R = module('3f95_root_rolled_complete_spacetime')
+Checkpoint = module('3f95_root_complete_spacetime_checkpointed_cg')
+cg = Checkpoint.cg
 OriginalGrid = R.B.Grid
 output = Path(sys.argv[sys.argv.index('--out')+1])
-CACHE = output/'local-linear-cache'
+CACHE = Path(os.environ.get('VISIBLE_COMPLETE_LINEAR_CACHE', output/'local-linear-cache'))
 CACHE.mkdir(parents=True, exist_ok=True)
 counter = 0
 
@@ -102,15 +104,34 @@ def solve_direction(gs, obs, c, regularization, hot, iterations):
     def project(x):
         return x-ell*float(ell@x)/ell2
 
+    ah = Checkpoint.array_hash
+    binding = dict(physical_problem=s.identity() if hasattr(s,'identity') else str(type(s)),
+        field=R.sha(c), shape=s.shape, regularization=float(regularization).hex(),
+        hot=float(hot).hex(), scale=ah(scale), material_gradient=ah(ell),
+        material_target=float(target).hex(),
+        preconditioner=getattr(solve_direction,'preconditioner_identity','original-diagonal'),
+        sources=[hashlib.sha256(Path(q.__file__).read_bytes()).hexdigest() for q in (R,R.B,R.C)],
+        solver_source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(), grids=[])
+    for g,z,w in zip(gs,obs,weights2,strict=True):
+        binding['grids'].append(dict(label=g.label, points=g.npoints,
+            arrays=[ah(q) for q in (g.T,g.U[0],g.U[1],g.R[0],g.R[1],
+                                    g.l,g.b,g.m,z[2],z[3],w)]))
+        if hasattr(g,'release_linear'):
+            g.release_linear(z)
+    solve_number = [0]
     def iterate(op, rhs):
         calls = [0]
+        kind = 'unconstrained' if solve_number[0] == 0 else 'material-projected'
+        solve_number[0] += 1
+        state = Checkpoint.State(output/'linear-checkpoints',dict(binding,kind=kind),R.emit)
         def callback(x):
             calls[0] += 1
             if calls[0] % 60 == 0:
-                R.emit('actual-streamed-normal-cg-iteration', iteration=calls[0],
+                R.emit('actual-streamed-normal-cg-iteration', new_iterations_since_resume=calls[0],
                        max_rss_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
-        x, info = cg(op, rhs, atol=0., rtol=2e-9, maxiter=iterations, callback=callback)
-        return x, int(info), calls[0]
+        x, info = cg(op, rhs, atol=0., rtol=2e-9, maxiter=iterations,
+                     callback=callback, checkpoint=state)
+        return x, int(info), state.last_iteration
 
     R.emit('begin-streamed-complete-material-direction', unknowns=s.size,
            actual_points=sum(g.npoints for g in gs), regularization=regularization,
