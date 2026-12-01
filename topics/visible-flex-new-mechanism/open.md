@@ -122,6 +122,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H101归一五阶](results/R935-a-normalized-fifth-compatibility-using-the-full-forced-thirteenth-meridian-at-the-true-octic-ground.md)：同域可逆B=A+eφ，u=B⁻¹e、w=B⁻¹y、g=1−φu、l=φw，完整真U=Ur+(l/g)Uu；gFtrue=gF(Ur)+lDUF[Uu]。两face需同连续C3支/同augmentation；新实际odd逆及定号继续。中央体整D/两高两序球单独算，不能授给有限loaded路径。
 
+- 整转四源55b2f9接15522670085原39图/90试0增，10真时节点六分量P，初恒I、末可动。ρ(P)≤(1+nᵀPn)/2约束真主方向/两序弦；S5正组合与节点∞范<.8保SPD，饱和全空间变形Lip余量保可逆。每次末位移≤3B‖P1−I‖∞扣两严格幅，实际六迹/两GL矩及两网全量重算。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

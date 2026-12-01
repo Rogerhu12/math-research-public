@@ -484,3 +484,12 @@ finite_angle_ultra完整交叉核三核心（含后加真实β及双面积observ
 根全文核H101原3e895和终986cbf，定点核已刊8b78d6§3及2be73b球面curl，完整13模pole归一恢复及一阶响应对应真Cartesian场。A有既证even无kernel，B同域可逆⇒g非零且同连通域定号；不能以一根拟合模替代真实强迫。保其他channels/gauges，既有reduced fifth对U仿射，3dU取同self-ray t导；−9/16乘两平均因子得−9/4，∂zn×∂pn=−n变+9/4。所归一函数只在连续C3支给真work；隔离face两C3根不自动连成支，有限flex尚未得到。
 
 新增实际八次中央椭圆体D²=4max[z²+MP(z)]（中央反演）；两高商F/J是真P多项式，真实法协量下界√(4P/M+P′²)，对所有角向弦用x≥x0≥0及max{1/A,|J−x0|/(1+Ax0)}包双序球。根要求补x0与0取max、两不同极点两半径0时取lower0，终稿明确修正，代码同守。只给中央像静态定理，未把其D/reach借给后续载荷实体。
+
+
+## 2026-12-01 — 整转真90拒后完整P时场与两幅扣除
+
+<!-- reviewed-publication-key: r938-whole-positive-spatial-matrices-after-the-actual-ninety-rejected-rolling-trials -->
+
+finite_angle_ultra完整交叉读89206062/8bc33179/cfg15743d/WF286aac及实际90归档恢复；根完整核最终cfg/WF官15522670085/SHA0553f31a、2713304567092ns与原90/15/0，39映射/旧两完整obs直接还原，不重算旧试。
+
+对同真实P，ρ(P)=1/√(nᵀP⁻¹n)≤√(nᵀPn)≤1+nᵀ(P−I)n/2，方向性主曲率和两序短/长弦使用该共同上界；LP有限方向且有惩罚松弛，接纳仍按新实体两网真Gram/κ/ball。10节点正S5钟、‖Hnode‖∞<.8保证全时SPD，初端恒I。全局饱和剪切坐标各分量Lip≤1及余量保全空间可逆；新候选的六迹与两个GL短弦矩都真重读。终端位移≤Σ3B‖Hend‖∞分别从两个原严格幅扣除，初D不变。仍continuous_solution=false，无从有限LP授reach。
