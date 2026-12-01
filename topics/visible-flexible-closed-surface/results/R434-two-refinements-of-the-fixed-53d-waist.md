@@ -48,3 +48,7 @@ The ASCII meshes evaluate the final field at phases 0, \(\pi/6\) and \(\pi/3\), 
 | π/3 | 3624779 | `d0f603fc3bb64639fd3f1ddae582e257cf14e86eb01eea9f3e898943c5f26a48` |
 
 The deliverable includes the literal reference and physical arrays, the source and commands for all three certificate types, the original producer and solver receipts, the three mesh files and the mesh verifier's output. The exact coupled native solver is archived at `ecd7aca77e894d9ce647ff7a9ce4e3cc3fdc5a6a`.
+
+## Independent geometry of the first refinement
+
+The same complete two-jet geometry consumer was applied to the literal first child `b8ee13149f544c5bc41a88107aab37ac5271ce6c6cd2977c71ebe164949abdfa` and the frozen 53d reference. Successive radial subdivisions at 512, 1024 and 2048 left 552, 252 and zero unresolved radial rows. Thus the first refinement has its own complete radius-.370 normal-offset certificate as well. The R434 package includes the corresponding receipts and material witness. To reproduce these results, run the verification loop in `REPRODUCE.md` with `positions/modal64.npz`.
