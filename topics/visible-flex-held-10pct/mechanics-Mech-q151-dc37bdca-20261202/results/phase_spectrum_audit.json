@@ -1,0 +1,34 @@
+{
+  "schema": "q151-resolved-phase-torque-audit-v1",
+  "input": {
+    "source_run_id": "46709564962",
+    "source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
+    "source_job": "phase-fine",
+    "file": "phase_q151_n512_g4.csv",
+    "sha256": "bc98b1a588a998f18849288eb805edc723bf4865e59b60c564ee5f4f4daa7bd9",
+    "column": "dU_dalpha_Nm",
+    "units": "N m (dU/dalpha, energy in J and phase in radians)"
+  },
+  "grid": {
+    "source_angle_count": 512,
+    "native_span_gauss_order": 4,
+    "csv_rows": 3601,
+    "distinct_phases": 3600,
+    "step_deg": 0.1,
+    "omitted_duplicate_deg": 360,
+    "max_abs_mode": 256
+  },
+  "method": "Direct trigonometric DFT of published external torque, including mode 256. Project onto even angular modes, sine component only, using the half-turn period and reflection symmetry of the ideal reference-A prescribed path.",
+  "sin2_coefficient_Nm": 0.1670919992950169,
+  "lower_coefficient_Nm": 0.10248101704977193,
+  "lower_coefficient_through_m34_Nm": 0.10248106620786485,
+  "m36_to_256_weighted_penalty_Nm": 4.9158092923139286e-08,
+  "odd_modes_amplitude_sum_Nm": 1.7043336037693056e-14,
+  "even_modes_cosine_amplitude_sum_including_dc_Nm": 1.2529769967229617e-14,
+  "discarded_components_uniform_upper_estimate_Nm": 2.957310600492267e-14,
+  "max_abs_full_DFT_vs_csv_at_3600_points_Nm": 1.0103029524088925e-14,
+  "max_abs_projected_vs_csv_at_3600_points_Nm": 2.858824288409778e-15,
+  "domain": "0 < alpha < pi/2 in radians. Half-turn/quarter-interval extension by symmetry.",
+  "inequality": "For the symmetry-projected resolved trigonometric polynomial, tau(alpha) >= L sin(2 alpha), where L = s_2 - sum_even_m>=4 (m/2)|s_m|. Uses |sin(kx)| <= k sin(x) for k integer, 0 <= x <= pi.",
+  "scope": "Numerical certificate for this symmetry-projected, resolved Fourier polynomial. Ordinary double arithmetic, without interval rounding or a bound on unrepresented continuum harmonics. Only applies to the uniform prescribed reference-A path."
+}

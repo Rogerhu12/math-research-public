@@ -1,0 +1,12 @@
+{
+  "run_id": "46729639370",
+  "source_sha": "d5a42112d1b088e7353d5129b863d6a6bef97ef4",
+  "python": "3.12",
+  "input_runs": [
+    46709564962
+  ],
+  "outputs": {
+    "scripts/check_phase_spectrum.py": "9fdfedd00b9a3f917cfcfa7dce633ebfb36eb848a9d355c7dd59d1ca0f366604",
+    "results/phase_spectrum_audit.json": "3e95fa31ebe7f0c15e7707c0c8b99b0bc5048096f646b32cd1a016ac030f7e34"
+  }
+}
