@@ -354,3 +354,5 @@
 - [八个正则逆与精确椭圆的四阶全局弯曲](results/R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md)：原八有理中心包加凸性排核；同g双相全极光滑、全Gram O(t⁵)、短程厚与真中心矩像差，宏幅仍未证。
 
 - [全空间正密度与两个帽的真实径向度量](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：新增§4给相对凸包条件、正反钟、全帽二jet及两剩余谱判据，rank变与全几何条件明确。
+
+- [共同3真实场的度量与reach严格障碍](results/R938-a-metric-and-a-reach-obstruction-for-the-attained-three-change-coherent-motion.md)：固定标签任g误差>.46；正宽时窗reach<.053<.1D0，任纯重标保此物理障碍。
