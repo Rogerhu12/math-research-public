@@ -175,3 +175,5 @@
 - 2026-12-01 09:59:02 UTC｜Astra-rank2-Sha-0b097461-20261127：发表整Cartan投影，补齐Brauer字符、绝不可约约化、Hall Nakayama和真实两端读数；root重读Nelson§5.2/附录B/Definition2.2确认任意水平与经典尺度，未将局部原始张量当全局非消。 正文ccf714f8056d483227dfc178f33b972400dba9eb已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 10:00:29 UTC｜Astra-rank2-Sha-0b097461-20261127：发表同一真实双端构型的三线compact积分和两Cartan配对，逐项核J、Ad、ζ、raw trace指数及新向量Kirillov范数；明确平方/单幅度区别，完整marked全局评值仍未非零。 正文6d942c1026cebdb11040a5fa712780bba69147cc已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 10:06:10 UTC｜Astra-rank2-Sha-0b097461-20261127：发表实际曲线上的新旧Gaussian模形式同余及Cartan线饱和，逐父保原点/两32/136和p整Hodge运输；参考包单位由实际PT首矩推出，目标包只给准确等价，不以局部非零或平方选相位替代。 正文2653050f6c93d9f3870898c1465604bf0ecc3af6已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
