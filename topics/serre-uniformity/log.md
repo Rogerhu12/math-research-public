@@ -632,3 +632,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1693](results/R1693-original-low-degree-CM-pair-and-whole-CM-constant-term.md)原literal Hasse整分解A=bP̂(B)，真实两角色ν的唯一全域分子次数≤m、m−1，负角色在b=0无假极。两实际高权CM/theta与射线前驱共享e^K s(BX)^(4k−1)P̂^(2p−1)，各带C_K和b²C_ray。原全SS、无穷及三CM总测试准确为同一短CM常数项J；三支只抵一次3、dB=−dX给正号。只在原I的完整和内除p，N=−K◇J/p+G★，深支两列给指定楔(19)。所有GH/critical/尾、inactive与浅whole组合保留，低次数和可恢复不代指定核非零。
 - O1全文独审，root全文及R1651回源终核；literal整因子逐项、b=0角色与全部全域界、两同源高权源、三CM唯一三倍/正号及原I除p全部核清。整jet而非仅约化，whole输入而非任意同次数多项式。
 - R1694已单推bf3cc60fac3a5db469297b6b3c66c2e44ad931dc；继续指定总核至本位非晶体轴的实际比较与R1695固定群反证，不据秩一宣布总测试非零。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1695 原零支的固定群反证
+
+- [R1695](results/R1695-original-Hessian-point-and-fixed-Mordell-formal-depth-exclude-zero-Frey-Kummer-class.md)在R1686–94原四固定域、同指标、全负及p≡11 mod12等全部原假设下，无条件排β_F=0，不限s或#N。真除点的全部有限赋值使f(x(V))=w³∈Q×³；二元Hessian恒等式把它送到固定M_d的有理点。真active i处新点形式深度m_i d_i，0<d_i<p；固定完整秩一基与G在i约化恰阶p，却迫它是[p]G整数倍、深度≥p m_i，矛盾。由R1614，s≥3时原同L上现在有两条独立严格类；这些类的存在仍不矛盾。O0及全部E目标未闭，独立指标/混合号另审。
+- O1/global全文独审，root全文与1335/37、1686、1694、1614原证明终核；准确disc尺度、Hessian三同源目标、全有限位有理立方、H首4−3=1、完整MW基/挠项及形式深度均独立付清。首段明列R1686–94全部假设，避免隐性扩大同余范围。
+- 这一条关闭上述原β_F零支，HANDOFF/open即时更新；非零普通/严格Selmer类仍不提供矛盾，O0–O6全OPEN。独立r,p和混合号F端R1696、固定A端R1697正在另审；R1693已单推622bf75ecd7aaf0cb902745525e7cc3d50bece0c。无数学程序。

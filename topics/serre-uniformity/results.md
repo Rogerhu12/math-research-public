@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Hessian点的固定秩一深度矛盾，排同指标全负β_F零**：[R1695](results/R1695-original-Hessian-point-and-fixed-Mordell-formal-depth-exclude-zero-Frey-Kummer-class.md)在R1686–94原四固定域、同指标、全负及p≡11 mod12等全部原假设下，无条件排β_F=0，不限s或#N。真除点的全部有限赋值使f(x(V))=w³∈Q×³；二元Hessian恒等式把它送到固定M_d的有理点。真active i处新点形式深度m_i d_i，0<d_i<p；固定完整秩一基与G在i约化恰阶p，却迫它是[p]G整数倍、深度≥p m_i，矛盾。由R1614，s≥3时原同L上现在有两条独立严格类；这些类的存在仍不矛盾。O0及全部E目标未闭，独立指标/混合号另审。
+
 - **实际两列低次分子与原whole总CM读取**：[R1693](results/R1693-original-low-degree-CM-pair-and-whole-CM-constant-term.md)原literal Hasse整分解A=bP̂(B)，真实两角色ν的唯一全域分子次数≤m、m−1，负角色在b=0无假极。两实际高权CM/theta与射线前驱共享e^K s(BX)^(4k−1)P̂^(2p−1)，各带C_K和b²C_ray。原全SS、无穷及三CM总测试准确为同一短CM常数项J；三支只抵一次3、dB=−dX给正号。只在原I的完整和内除p，N=−K◇J/p+G★，深支两列给指定楔(19)。所有GH/critical/尾、inactive与浅whole组合保留，低次数和可恢复不代指定核非零。
 
 - **原三平移整性与消去全部邻位的活跃角**：[R1694](results/R1694-original-integral-halfpoint-translates-linear-angle-product-and-forced-active-prime.md)逐三实际二挠平移证U+E_j、V+E_j在q∤6d整，排掉Tate中点纵坐标相消；全部有限位给y(U)²b³/(y(V)²b_V³)=∏i i^(6m_i d_i)。一次角L=∏i i^(2m_i d_i)/B_*使H_N=H_*L^(2p)完全消真实邻位，p首位深2s−3且等于J首位；在3处原active行Σm_i d_i(4p−3d_i)log₃(−i)/3^(2k)=−1，故无条件迫同一真active位不全深及其三进交换子非零。两旧Möbius单位列实际重合，已明排其虚假独立性。

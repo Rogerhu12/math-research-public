@@ -6,6 +6,10 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 实际角数与相邻位的新增约束
 
+[R1695](results/R1695-original-Hessian-point-and-fixed-Mordell-formal-depth-exclude-zero-Frey-Kummer-class.md)在R1686–94原四固定域、同指标、全负及p≡11 mod12等全部原假设下，无条件排β_F=0，不限s或#N。真除点的全部有限赋值使f(x(V))=w³∈Q×³；二元Hessian恒等式把它送到固定M_d的有理点。真active i处新点形式深度m_i d_i，0<d_i<p；固定完整秩一基与G在i约化恰阶p，却迫它是[p]G整数倍、深度≥p m_i，矛盾。由R1614，s≥3时原同L上现在有两条独立严格类；这些类的存在仍不矛盾。O0及全部E目标未闭，独立指标/混合号另审。
+
+本节旧β_F零必要式在R1695所列范围内已消费为反证，不再以该零支作为待解门；其余原假设和更广分支仍须独立处理。
+
 [R1694](results/R1694-original-integral-halfpoint-translates-linear-angle-product-and-forced-active-prime.md)逐三实际二挠平移证U+E_j、V+E_j在q∤6d整，排掉Tate中点纵坐标相消；全部有限位给y(U)²b³/(y(V)²b_V³)=∏i i^(6m_i d_i)。一次角L=∏i i^(2m_i d_i)/B_*使H_N=H_*L^(2p)完全消真实邻位，p首位深2s−3且等于J首位；在3处原active行Σm_i d_i(4p−3d_i)log₃(−i)/3^(2k)=−1，故无条件迫同一真active位不全深及其三进交换子非零。两旧Möbius单位列实际重合，已明排其虚假独立性。
 
 [R1691](results/R1691-original-three-adic-leading-digit-of-the-joint-angle-product-and-active-support.md)沿同一H_*，在3处完整保2p²log₃p并消去、合偶项后才除p²−1；原三标记2挠好盘给r=k+u−1，得v₃(H_*−1)=3k+2u，首位=(Z_*−1)/3^k=−(p+1)/3^k≠0。原active角乘积G₃使(2p log₃B_*−3log₃G₃)/3^(2k)=−1 mod3；因此实际邻位或原p-active分母位至少一边不全深。若邻位全深，同一active位另给指定三进Tate交换子非零。r3/j6/全尾均付；浅层补偿、p正负号与深正一存在仍未排。
@@ -65,7 +69,7 @@ R1661、1659的原全满导子 pure transverse、同一q二导数及零单素补
 
 R1649原s4,c=0,t=1给唯一Mordell生成元及rank1、Sha[p∞]=0；c>0或t=0不能搬其本位非零假设。R1638–47原两高权、中心值、整Gras与AH完整读数已付，中心单位/正赋值/精确零、strict/ordinary/非finite及负根数分支全保；调节子和指定原B的全零不被类群下界排除。
 
-R1620原P_F充分大p不可被p²除，β_F=0时R=P_F/p是原真非挠点，η奇异系数r_i=3m_i a_i非零，m_i<p；p定位非零恰s3/4。B非空并承载logZ−O(p^(1/3))质量，普通Sel(E)满足Σr_i b_i=0，但尚无指定读数必非零。R1632四原β至多一零，不排单独β_F零。R1631/34同L的类群或Selmer下界保原V/V_n之别；三整塔、全局除点及本位零支不混合。
+R1620原P_F充分大p不可被p²除，β_F=0时R=P_F/p是原真非挠点，η奇异系数r_i=3m_i a_i非零，m_i<p；p定位非零恰s3/4。B非空并承载logZ−O(p^(1/3))质量，普通Sel(E)满足Σr_i b_i=0，但尚无指定读数必非零。R1632四原β至多一零；同指标全负且保R1686全部假设的单独β_F零现由R1695排除。R1631/34同L的类群或Selmer下界保原V/V_n之别；三整塔、全局除点及本位零支不混合。
 
 R1594/1600稀疏、上Banach密度零和原j的o(√T)计数不代有限。R1614–28全部地方、原两Möbius点、二进与p塔交域、四挠差、反范数单位及CT条件沿前态；R1613指定Sel₄像零不代相反提升，四固定CM域不代全部无CM E/Q。
 
