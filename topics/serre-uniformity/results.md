@@ -1,5 +1,7 @@
 # 结论索引
 
+- **同一Mordell分点的虚单位与多角纯剩余障碍**：[R1795](results/R1795-original-Mordell-division-virtual-units-and-simultaneous-angular-residue-obstructions.md)在原四固定Mordell列r=p≡11 mod12、B_p=Z^p>1上，同一真p分点的U_a=1−a/x(T)有增长窗j=2k的虚单位角；完整Robert单位的浅槽为单位，逐角类群消失并给与U₂的确切全球比例。原LT/Artin–Hasse读数保jp及e+j返回；j=2/4/6用同一U₋₁，消同一Fermat商得K₄(a)−aK₂(a)=K₆(a)−a²K₂(a)=0，另保首行锁定a modp²。两个形式多项式非零不排四个指定a共零，未宣全p排除。
+
 - **真whole两槽原函数与同号Lucas高尾**：[R1794](results/R1794-original-whole-lift-two-surviving-jets-and-doubled-Lucas-upper-tail.md)原r_M=n,d₊2的非零有理首根上，真实whole平移使物理Z全部非临界读数只余末五槽中的两槽，保固定critical、正p补及参考同步。固定负高带有L=A=A′=0且U≠0的真输入；同一完整G★的首次Lucas回返和upper同号，给G≤d+(9/4)K̄c̄_H𝒫_d−2K̄C_high w₀^(2k)U。左侧实际low仍可能补偿，未排指定根。
 
 - **同一Frey曲线的合模标记与完整Mordell完幂指数界**：[R1793](results/R1793-original-composite-Frey-marking-and-maximal-Mordell-denominator-power.md)在原四Mordell列定义完整指数m_u=gcd v_ℓB_u，同一F_r的所有大素幂标记可CRT合并。保留H_p>δlogm的真实射线商，核指数≥m^{3/8}；固定域的Zaman本原二次型界与大H格计数筛去全部scalar条件，再用无序素理想乘积/复格比较得log rad B_r≫log²m_r/log(2+logm_r)。故任意指标u、r=P⁺(u)有m_u≪_d r²loglog(3r)/log²(3r)。ERS小素有限性使全常数不宣有效；不将不同F合模，m=p,r=p仍未排。
