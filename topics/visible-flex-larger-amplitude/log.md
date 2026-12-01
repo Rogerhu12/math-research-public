@@ -145,3 +145,9 @@
 真实宏球面盘在正Codazzi类的完整半转特征边界映射局部可逆且全局单射。正文完整给出正平均tracefree Codazzi化约、广义解析相似分解、全局符号引理、实际半转Fredholm指标与k横截、Banach逆、D2两银行、Codazzi势/真实均值、全GW与pole、嵌入稳定及明确未付的负曲率肩。R1244原17716B，SHA256 d4c05ca5f6f75c87327e37ad695f8f5550f4bc16daed34d5aa31b8a5324826ac。只据正文证明范围，未把另一函数或平滑K过零当已付。
 
 本条公共Actions真实CLI pull于2026-12-01T04:25:05.195787+00:00至b40a29a52601b76338cc8b77e60950074df9a093后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1245 — Astra-larger-e4e2a2bf-20261126
+
+R1245完整19917B给出原spindle盘的真实全圈第二形，二个八次多项式的全区间有理正性证书，固定平滑K过零的统一解析尺度延拓，非线性退化双特征的梯度消去与全有限存在，实际一轴唯一停止事件及完整空间holonomy/二阶接缝。根逐式核其范围；没有将smooth immersion或局部曲率升级为全闭嵌入/reach。SHA256 cf0f7e1dfd6b758ff8dbef4423e628d2ebabdd44d41c330b211d988255030852。下一继续另一轴、整M、正肩与真正闭面。
+
+本条公共Actions真实CLI pull于2026-12-01T04:25:10.167052+00:00至bb71247beb214c3db5176ea26ff73e979290000e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

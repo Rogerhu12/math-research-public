@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T04:25:05.195787+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b40a29a52601b76338cc8b77e60950074df9a093；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T04:25:10.167052+00:00在公共Actions临时partial sparse clone真实git pull --rebase至bb71247beb214c3db5176ea26ff73e979290000e；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -51,3 +51,5 @@ root于2026-12-01T04:25:05.195787+00:00在公共Actions临时partial sparse clon
 <!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull e30d3b4f92c20ee14d4a2d4974f60373994f3159
 
 - **R1244。** 真实宏球面盘的正Codazzi帽，半转全函数P=(M+k)/C在实际非小输入处局部全逆，正类全局唯一；k支付均值，另一特征迹由真帽决定。完整GW周期/真pole付清；未声称任意远P可达或正负K跳接，继续真实平滑肩与两端全函数。
+
+- **R1245。** 实际a=.68,R=1.10真盘经一次固定平滑K过零接K=−(61/40)²整角肩，长度.011–.014，|S|op<4.22、负Gauss量>.14；一轴确返π/2，整world/period/二阶接缝已付。仅更大盘smooth immersion，另一轴/全M/闭reach与完整补帽继续。

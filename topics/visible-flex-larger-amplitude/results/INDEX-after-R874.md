@@ -57,3 +57,5 @@
 - [R1243](R1243-an-oblique-spherical-spindle-disk-on-a-thick-nonconvex-closed-comparison.md)：真实非圆球面盘、五材标号宏位移与同一非凸厚闭比较；补面共同g仍待求。
 
 [R1244 — Full periodic characteristic boundary value on the actual macroscopic spindle cap](R1244-a-full-periodic-characteristic-boundary-value-for-the-macroscopic-spindle-cap.md).
+
+[R1245 — A finite all-angle negative shoulder on the actual macroscopic spindle disk](R1245-a-finite-all-angle-negative-shoulder-on-an-actual-macroscopic-spindle-disk.md).
