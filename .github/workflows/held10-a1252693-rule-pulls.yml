@@ -1,0 +1,69 @@
+name: Held10 actual public and private rule pulls
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-a1252693-rule-pulls.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read-pulls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      PRIVATE_README_BLOB: ed9da425aff9f33396e31bb43abfdf086c20f3f7
+      MR_RULES_TOKEN: ${{ secrets.MR_TOKEN }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - name: Actual public pull and both rule differences
+      run: |
+        git fetch --filter=blob:none --depth=1 origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/public-rules" HEAD
+        git -C "$RUNNER_TEMP/public-rules" sparse-checkout set --cone --sparse-index "$TOPIC"
+        git -C "$RUNNER_TEMP/public-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/public-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/public-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        python - <<'PUBLIC'
+        import datetime,json,os,subprocess
+        from pathlib import Path
+        p=Path(os.environ['RUNNER_TEMP'])/'public-rules'
+        def git(*a):return subprocess.check_output(['git','-C',str(p),*a],text=True).strip()
+        print('PUBLIC_ACTUAL_RULE_PULL',json.dumps(dict(head=git('rev-parse','HEAD'),time=datetime.datetime.now(datetime.timezone.utc).isoformat(),root_blob=git('rev-parse','HEAD:README.md'),topic_blob=git('rev-parse','HEAD:'+os.environ['TOPIC']+'/README.md'),readme_difference='empty')))
+        PUBLIC
+    - name: Actual private partial checkout and pull with existing repository secret
+      run: |
+        python - <<'PRIVATE'
+        import datetime,json,os,subprocess
+        from pathlib import Path
+        if not os.environ.get('MR_RULES_TOKEN'):
+            raise RuntimeError('Repository MR_TOKEN is unavailable; no private pull has been performed')
+        p=Path(os.environ['RUNNER_TEMP'])/'private-rules'
+        auth=['git','-c','credential.helper=!f() { echo username=x-access-token; echo password="$MR_RULES_TOKEN"; }; f',
+              '-c','pack.threads=1','-c','pack.windowMemory=16m','-c','index.threads=1']
+        subprocess.run(auth+['clone','--depth=1','--filter=blob:none','--sparse','--no-checkout',
+                            'https://github.com/Rogerhu12/math-research.git',str(p)],check=True)
+        subprocess.run(auth+['-C',str(p),'sparse-checkout','set','--cone','--sparse-index'],check=True)
+        subprocess.run(auth+['-C',str(p),'checkout','main'],check=True)
+        def git(*a):return subprocess.check_output(['git','-C',str(p),*a],text=True).strip()
+        base=git('rev-parse','HEAD')
+        subprocess.run(auth+['-C',str(p),'pull','--rebase','--no-stat','origin','main'],check=True)
+        head=git('rev-parse','HEAD')
+        subprocess.run(['git','-C',str(p),'diff','--quiet',base,head,'--','README.md',os.environ['TOPIC']+'/README.md'],check=True)
+        root=git('rev-parse','HEAD:README.md')
+        topic=subprocess.run(['git','-C',str(p),'cat-file','-e','HEAD:'+os.environ['TOPIC']+'/README.md'],capture_output=True).returncode==0
+        rows=[x for x in (p/'QUEUE.md').read_text().splitlines() if 'topics/visible-flex-held-10pct' in x]
+        claim=len(rows)==1 and '进行中（Astra-held10-a1252693-20261201 / 2026-12-01）' in rows[0]
+        rec=dict(base=base,head=head,time=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                 root_blob=root,root_unchanged_from_read=root==os.environ['PRIVATE_README_BLOB'],
+                 topic_readme_exists=topic,queue_claim_matches=claim)
+        print('PRIVATE_ACTUAL_RULE_PULL',json.dumps(rec),flush=True)
+        if root!=os.environ['PRIVATE_README_BLOB'] or topic or not claim:
+            raise RuntimeError('Private rules or claim changed; read the relevant private difference before proceeding')
+        PRIVATE
