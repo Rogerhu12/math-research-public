@@ -376,3 +376,5 @@
 - R935 H77 [真实纬线上的闭圈前后 bicycle 与全空间拟合](results/R935-closed-forward-and-backward-bicycle-transforms-of-the-two-actual-latitude-families.md)：完整闭圈证明、两实际固定材料的后继源。
 
 - R935 H76 [20真能量逆与σ∈[.73,1.4]的严格厚四阶材料族](results/R935-twenty-true-meridian-energy-gaps-and-an-interval-of-thick-cubic-compatible-ellipses.md)：完整实际有向回执及连续区间证明。
+
+- R940C [17场真实保存态及未完材料规则](notes/2026-12-01-r940c-seventeen-position-fields-at-the-255-minute-checkpoint.md)：原档/实际费用和明确未测集合保留。

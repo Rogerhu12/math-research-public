@@ -1,0 +1,37 @@
+name: R940C complete the saved seventeen physical fields on the five remaining material rules
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r940c-complete-the-seventeen-real-spatial-fields.yml'
+      - '.github/workflows/visible-r940c-finish-one-recovered-material-rule.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_restore_the_seventeen_fields_and_their_common_reported_diameters.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_finish_the_saved_time_fields_one_material_rule_at_a_time.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  one:
+    uses: ./.github/workflows/visible-r940c-finish-one-recovered-material-rule.yml
+    with:
+      stage: '5'
+  two:
+    needs: one
+    uses: ./.github/workflows/visible-r940c-finish-one-recovered-material-rule.yml
+    with:
+      stage: '1'
+  three:
+    needs: two
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: ['3', '2', '4']
+    uses: ./.github/workflows/visible-r940c-finish-one-recovered-material-rule.yml
+    with:
+      stage: ${{ matrix.stage }}
+  final:
+    needs: three
+    uses: ./.github/workflows/visible-r940c-finish-one-recovered-material-rule.yml
+    with:
+      stage: 'final'

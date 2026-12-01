@@ -47,7 +47,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md)及全部原费/全材料条件保note；η.123712/κτ1.09157/球正亏，材.052522×sampleD，未成。
 
-[C10中断及恢复](notes/2026-12-01-r940c-the-first-timed-hermite-neighbourhood-stopped-at-a-missing-material-site.md) 46578465338/15455820070/1782638033510ns，0新形/无winding；四全系数、两真原网已存。85897cec承原账补跨网所有raw/material精确环、200角/8与25相位，只续缺六迹/未做候选/七网，不重跑原选择。
+[C17实中断→余网分块](notes/2026-12-01-r940c-seventeen-position-fields-at-the-255-minute-checkpoint.md) 46584717945/15473041422在255min停，真存17新候选/6初D，未终选；旧1782638033510ns、本段14964205654680ns分别存，未存尾费未知。实读46623615549：5候选在6/0各保赚，父0/5/6已做。四件05110只补5候选格5、顺序格1及余3/2/4独立并行，再原七格合并与139×216/27相hold；原17场/十行/六D/全费不重做。
 
 ## R938强初g与整转g：分别接真实末态
 
