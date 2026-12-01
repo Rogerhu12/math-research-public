@@ -52,10 +52,21 @@ function solve(body,second,prior,save) {
 
 function main() {
  const body=prefix.build(),sha=observer.coefficientDigest(body);
- if(sha!==prefix.registered)throw Error('unexpected original 216-interval field');
- const args=process.argv.slice(2);
- const result=solve(body,false,null,args.includes('--save')?'waist-prefix-91.f64le':null);
- console.log(JSON.stringify({parent:sha,stage:1,...result.report}));
+ const args=process.argv.slice(2),flag=args.indexOf('--new-prefix');
+ const independent=flag>=0,expected=independent?args[flag+1]:prefix.registered;
+ if(typeof expected!=='string'||!/^[a-f0-9]{64}$/.test(expected)||sha!==expected)
+   throw Error('unexpected original 216-interval field, actual '+sha);
+ if(independent&&args.includes('--second'))throw Error('independent manifest currently covers the first 91 controls');
+ const save=args.includes('--save');
+ const result=solve(body,false,null,save?'waist-prefix-91.f64le':null);
+ const output={parent:sha,stage:1,...result.report};
+ if(independent){
+   const auth=require('./3f95_short_waist_d2_prefix_manifest.cjs');
+   const raw=bytes(result.coefficients),manifest=auth.record(body,expected,raw,result.report);
+   auth.verify(body,raw,manifest,expected);output.manifest=manifest;
+   if(save)require('node:fs').writeFileSync('waist-prefix-91.manifest.json',JSON.stringify(manifest,null,2)+'\n');
+ }
+ console.log(JSON.stringify(output));
  if(args.includes('--second')){
    if(result.report.coefficientSHA!==firstSHA)throw Error('different first-stage coefficient bytes');
    const next=solve(body,true,result.coefficients,args.includes('--save')?'waist-prefix-enlarged.f64le':null);
