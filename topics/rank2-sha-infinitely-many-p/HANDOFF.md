@@ -36,6 +36,8 @@ ordinary ray p split KI、χ137=−：whole usual检测、sameq W′unit、log/p
 
 固定原136/全dyadic微分的ST整测度A满足A(−1)=真Y及A²=C·两native Katz，原MC给A′0非零或vY=1即usual Sha有限；vY=1等价单δ₂^(p−1)f(i)恰一位p。单marked Hida族θ^k评价J²=单位×原单Katz，另一因子固定临界B_k。真实3-neighbor/St mod3与Tunnell411=(r8,r32)=(72,40)已证B1≠0，故固定k=1可用。完整J′0非零或vJ(−1)=1足够，但无穷p导数仍未证。[两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)，[单族](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)。
 
+另SS p≡3mod8：原F=θψ^p全St/137p³转移精确读−[T²]L⁺；usual→signed/PR给非零即原whole Sha有限。两真实临界值分子p²U以Ω=−4L(F,1)归一，χ137(p)=+时实正，但无穷p估价恰2仍欠。
+
 原K−7大素因子q圈全迹S非挠，真实r=vX(S)<e/2且r偶。范数核A的完整Hall系统给O秩一和whole usual ShaA=J⊕J；整p处Kummer/CT、q惯性交换子及全混合点已给正usual Selmer基，并能逐个指定原Sha类由无穷jointly disjoint真degree-p Heegner字段分裂（含Q实子域）。j导子每条满方向的原点可由固定整消除子真除z^(j−1)，全Euler族一并除，长度上界改善为w=r_C−(j−1)。加标至少e−w个低枝w′≤w；同号必降w、交替可不降。全局首项b_c=Σ_(i=1)^ρ c^i v_i、ρ≤w+1，在ρ=w+1时v1新sing非零。另同一t任深p^a真高Hall至少e−w支π阶≤p^(a−1)(w+1)，全部浅transverse保留；整段长度p^(a−1)首项为次数≤w+2全局多项式。每个同t中间层cor像非零嵌套，t横向cor同构而旧split需逐支。d=2、w=0和原全Sha有限仍待。[完整旧Hall/局部档链](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[Selmer基](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)，[指定类](results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)。
 
 ## E219：较小原扭曲地方
@@ -48,8 +50,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-full-steinberg-plus-coefficient-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-two-critical-values-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-supersingular-full-steinberg-plus-coefficient](results/R1082-the-supersingular-steinberg-symbol-of-the-full-wild-circle-and-the-original-plus-second-coefficient.md)：SS p≡3mod8原F=θψ^p全St/137p³转移精确读−[T²]L⁺_p，真实usual+PR给非零即whole原Sha有限；同F两中央参考unit仍不能替代指定二阶。 正文9d1ea48c46c24dbd6f0ea0a8fd5e9543b7dc4ce8；执行端不可用期间依根8/17以Contents小文本发表。
+[original-supersingular-two-critical-values](results/R1082-two-critical-values-on-one-supersingular-gaussian-eigenform-detect-the-original-plus-quadratic-coefficient.md)：原SS plus二阶是同一F/同Ω两临界值整差p²U，χ137(p)=+时分子严格实正；还须v_p分子=2在无穷p成立。 正文2b8e64a4ef38d294786f79d7478f30664b5b6cb0；执行端不可用期间依根8/17以Contents小文本发表。
