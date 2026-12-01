@@ -648,3 +648,5 @@
 - [无条件厚解析同g完整六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md)：仍需非零固定载精化与宏延拓。
 
 - [两实际B1正定物理矩阵后态](notes/2026-12-01-r940b1-positive-spatial-matrices-on-both-actual-endpoint-returns.md)。
+
+- [B0完整端拟合与独立宽像的真实返回](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md)。

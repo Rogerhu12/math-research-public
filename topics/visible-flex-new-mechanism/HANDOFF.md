@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:07:15 UTC / bf61b3b5ffd90d47e13afc8203334bfd3073da4b**。
-私库最近实际终端 pull 为 **2026-12-01 23:07:15 UTC / b3374b76dbadc9b0b5f8433546e10a4a14d8c253**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:07:22 UTC / 7ae3c8220430bef5f609580c91fd53c1c71e1bc4**。
+私库最近实际终端 pull 为 **2026-12-01 23:07:21 UTC / 5ad8bbcf5de08f9e3ebec17b20ab3e125cedf4d3**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -43,7 +43,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [B1真两端/独像大幅](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md) 46739532659/15541932464，新3237758771524ns、2构造/0接受。广体严材>1.42D且独像>1.07D，但η2014.10；bestη2583.42/严材.02216。D上半径的厚测试不排真reach；原变pole真1/2422250914522ns和完整父保。继续原g真体。
 
 
-[B0局部体变真0](notes/2026-12-01-astra-r940b0-local-volume-rotations-and-the-retained-initial-curvature-peak.md) 46727719789/15535197208，新2632548224048ns、0形0材；保η.050616/κτ1.327254/材.008490×sampleD。独宽材.64128却η3408.89/κ2328.67。原time0网0/2皆κτ1.273565，继续原g下自由两端；旧完整q/费各自保留。
+[B0双真端实返](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md) 46751783562/15546908534，新2685215424384ns、0联合接受；两全q保，wide严材>.6668D上/独像>.3615D上但η3237.87，bestη1836.72，.1D上曲率/球皆败，真.1D厚未证。原volume0各费与原g保note，现接finite距离要求真物理变化。
 
 [双谐闭面刚性](results/R940B-rigidity-of-closed-isometric-surfaces-with-two-temporal-Fourier-harmonics.md)：任闭连通C²浸入，实际等距coframe共同时间degree≤2仅刚体；跨轴退化用全局lift与C¹直线叶延拓，非仅球面。无1e−6数值隙。正向已放真第三谐和材变正时间分母，整材闭合/真g加密/全厚两幅仍开。
 
