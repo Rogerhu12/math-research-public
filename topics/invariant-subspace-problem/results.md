@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4305. 已证明：真实N自项可逆图上的无选根全局有序位置/C恢复，及整个J_X对给定四列数据的全nil普通唯一性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-actual-N-simple-self-unit-global-ordered-location-recovery-and-whole-face-fifth-column-uniqueness.md)六点偶次120固定构造返回N11；全图两副本的n^120消去与n-adic矩阵望远相接。保实际BC/尺度/全部原源，不假设所有数据有解，不迁原p0/m0。
+
 - **4304. 已证明：严格总和二的整个共同RNC一次头零面普通排空，较大p0图由十个真实一次头主开覆盖。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-seventh-parent-octic-ordinary-unit-and-p-zero-cover.md)把唯一新H3/P5八次S8的七父自由环回乘、16实际支持前缀商及两帧费用复合到原1，保全部幂零厚度。大图十头共同为单位而非任一单头；所有28原相容及真实支持仍开。新成功与旧冻结输入均不播。
 
 - **4302. 已证明：原unit311整个Xi图的两单半质量面分别普通排空，2b−1与2c−1分别全图付单位。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-entire-two-single-half-mass-faces-ordinary-exclusion-and-global-head-units.md)将唯一完整八父S68证书、全部11支持和原尺度/一次odd费用复合到普通1；实际B/C交换保Xi并以原单位运输𝒟。全nil保、不迁p0/m0、不宣一般J_X或ISP完成；成功输入永久不播。
