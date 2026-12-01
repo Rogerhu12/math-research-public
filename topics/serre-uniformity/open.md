@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1800](results/R1800-original-six-column-high-band-and-rational-companion-first-digit.md)同一j=2,…,7六个原负单项已足在每个非零几何y分离L、A、D、U；两个固定四列子式以辅助19的整消分母及单首有限商付全p有限例外。真实whole的四列余子输入有L=A=D=0且至少一组U≠0。字面Hasse展开给六个固定Q(u)[y]的M_j，合计J_H/p精确为Σe_j∂uM_j(0,y)，不逐项非法/p、不任配Teich首位。原period正p补、全G★/临界及两同号upper仍留，指定两个总等式是否可同时成立尚开。
+
 R1797新奇角五p输入DONE：47/59/83/107只C=0/±1，71另有17/54及真提升940/4101；该a4由旧even排，故不得猜奇两行本身全p只有低挠。全部原c奇条件非零，适用的六惰组合与旧even同一批；第一角未算、不重跑、不外推。 [回执/hash](notes/2026-12-01-r1797-signed-angular-outcome.md)。
 
 [R1799](results/R1799-original-calibrated-negative-Hecke-retraction-and-whole-companion-digit.md)原负单极核准确是B_C的原反向Cartier像，内点混合项是真Q像的Wronskian。有限全奇槽可取同时保持pure负格和原三CM整总行的左逆，且固定有限盘jet可同时保；真物理数组仅需字面Hasse companion。原整whole图修正恰抵全部J_T项，无须新加反射方程，故1794原非零U高带仍可用。主I给显式式(8)，非主/inactive保给定真饱和lift的式(9)；全G★及Γ₋首digit仍可能补偿，指定非零尚开。
