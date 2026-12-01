@@ -1,0 +1,111 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-afternoon.md",
+  "conclusions": [
+    {
+      "key": "r938-eight-actual-cubic-shape-steps-and-the-whole-terminal-enclosing-radius",
+      "message": "R938: preserve eight actual cubic shape updates and both complete endpoint radius bounds",
+      "map": {
+        "notes/2026-12-01-r938-eight-cubic-helical-shape-steps-with-a-complete-terminal-enclosing-ball.md": "5b0f6d8448dfeda8a0a5d383a4e05aedd5cde084"
+      },
+      "hLabel": "cubic后双极真0",
+      "h": "[cubic真8/双极真0](notes/2026-12-01-r938-eight-cubic-helical-shape-steps-with-a-complete-terminal-enclosing-ball.md) cubic46664188831/15501626483真8/10/48，新1930715205113ns，q4c991d02…；η.97698790/下谱.31708571/κτ1.78005668/球1.76537534。严材≥.3D仍保，整终半径上4319259417301009/2^53给像下0；接完整真8做混合体积/有号H/凸深度与自由XYZ。独立双极46664591549仍真0/32/192、新519650462211ns，接两proper材变分母；两支不混q/费/像界。",
+      "title": "Cubic完整终包之后真8空间更新，球比未随Gram一起改善",
+      "open": "- [R938 cubic真8](notes/2026-12-01-r938-eight-cubic-helical-shape-steps-with-a-complete-terminal-enclosing-ball.md)：46664188831/15501626483，8/48/10、新1930715205113ns；η.97698790/κτ1.78005668/球1.76537534，球略差；严材≥.3D，真初半径下4206361461014059/2^53与全终上4319259417301009/2^53仍像下0。完整真8进入共同XYZ、混合体积/有号H与内凸包深度；有限材全时Gram不是整材界。",
+      "log": "根全读5b0f6d8448dfeda8a0a5d383a4e05aedd5cde084，并实际读run46664188831/job142701517176。main5e8e00d0a68dafac95b67e7bc9ebd428607e1171；8接受/48试/10访，新独占1930715205113ns，q4c991d029c20973ae7d8e82ff2f028d6238e765715df1a84c191dfe765c3a8c2。官15501626483/575672B/SHA11aa1de2718d675aab79aeec9b2accd39ce43dde8fdf5fa413f27cbd5a29ce7a全部原log核。\n\n同两有限材格上全时Bernstein浮读η1.0039640904235685→.9769879002011939，下谱.3208150412052152→.31708570565529803；κτ1.7810406882096852→1.7800566752344638（物理t=.6750247665241869），球1.7652615982910262→1.7653753435048216（t=1）略恶化，0观察重合。严材10539478134523681/2^55≥.3×431093894299819/448600744132608；初包半径下4206361461014059/2^53，全终8192原胞/764顶点后包上4319259417301009/2^53，像下仍0，不推出同像。原14/19等全部层/费独立保留。\n\nopen容量维护仅逐字移存旧闭截面/首双谐/材钟等登记，原限定结论、真实输入、费用和全部未闭条件保留，未重复科学计算。",
+      "openArchive": {
+        "path": "open-progress-through-the-first-two-frequency-and-material-clock-results-20261201.md",
+        "title": "首个双谐刚性与逐材时钟结果之前的逐条原登记",
+        "introduction": "从open.md逐字移存，保留所有原输入、实际状态、费用、限定范围和未闭条件。移存不重做科学计算，不改变完成状态；当前实体沿HANDOFF.md与open.md继续。",
+        "start": "[闭截面强制的单轴Gram代价]",
+        "end": "- [R938双极真0]",
+        "replacement": "闭截面Gram代价、H79/H83及前两发布批次、双谐刚性、有限kjet、共同双极正隙与逐材时钟的逐条原登记已[逐字移存](open-progress-through-the-first-two-frequency-and-material-clock-results-20261201.md)。全部原q/g/费用/限定结论及未闭条件继续保留；以下从各自实际后态接续，不重做旧结论。"
+      }
+    },
+    {
+      "key": "r938-an-unlabelled-point-deep-in-the-convex-hull-of-the-whole-helical-image",
+      "message": "R938: prove a whole-image convex depth invariant and affine inner supports for actual shape changes",
+      "map": {
+        "results/R938-an-unlabelled-surface-point-inside-its-convex-hull-and-the-complete-initial-helical-depth.md": "40b690754204120e95c278beed2c85efc0f77749"
+      },
+      "title": "完整螺旋初像的凸深度上界与真末内支持充分行",
+      "open": "- [R938未标整像凸深度](results/R938-an-unlabelled-surface-point-inside-its-convex-hull-and-the-complete-initial-helical-depth.md)：b(K)=max真实x min单位n(hK(n)−n·x)为全O3/平移不变量，Hausdorff常数2。真初整像b<.0886；理想平面末b≥R=.105给δE>.0081。自由Cubic8必须另给自身内扇见证；三角覆盖全部方向的源/伙伴共同XYZ仿射行可直接改形。",
+      "log": "根完整复核40b690754204120e95c278beed2c85efc0f77749三节：半空间支持刻画与两向Hausdorff比较给2-Lipschitz；原螺旋中心投影A/μ/转角上界给整中心径<.0804，侧点投影与帽的轴向正/负两分支给理想初b<.0885。独立读取官run46638419678/job142610919029实际11:41:38 companion e0=3771/9007199254740992，转移到真冻结初像得b<.0886。\n\n理想平面末每方向的中心支持最大点若内部则侧圈供R，端点则真实半帽供R，故convK含convC+R球。中心内侧真点由两端中心中点与du−r_b dθ非负落在convC，给b≥R；仅该理想末与真初的刚体商δE>.0081，不把这一界迁到自由末壳。实际全XYZ对每个球面正锥三角选真伙伴并令v_i·(y−x)≥r|v_i|，三角不等式扩到全方向；位置/范数须外向包。这些是同一空间求解的充分行，无新科学数值、未宣称完整族。"
+    },
+    {
+      "key": "r935-actual-two-ambient-parents-through-shared-spatial-anisotropy-and-real-conformal-windows",
+      "message": "R935: continue two actual ambient returns through common spatial anisotropy and realized conformal windows",
+      "map": {
+        "scripts/r935_linear_anisotropy_cones_and_true_euclidean_conformal_scalar_windows.py": "5bf0ea52d391b28a329addc0b2d5e3919f4dc0dd",
+        "scripts/r935_time_resolved_affine_and_conformal_motions_of_the_complete_shell.py": "49211d47b4915a6683142c19198185d12961c58a",
+        "scripts/r935_supports_and_two_endpoints_after_time_resolved_linear_and_conformal_motion.py": "d271934707509e0e4b19636116a49450b86dd41d",
+        "scripts/r935_continue_returned_ambient_shells_by_time_resolved_anisotropy_and_conformal_windows.py": "c50e2f69bb64f9ae8c111efb23140075e862b2e2",
+        "computations/run-r935-time-resolved-common-spatial-anisotropy-and-conformal-windows-on-two-returned-shells.json": "70276dd3baf0edd581c2aa842c766cc287996231",
+        ".github/workflows/visible-r935-time-resolved-common-spatial-anisotropy-and-conformal-windows-on-two-returned-shells.yml": "5785b1b5cb45d67f87f94916c5bf532c30424030"
+      },
+      "title": "H87从H86真5/真11恢复的两条全空间后继",
+      "open": "- R935 [H87实际两父](scripts/r935_continue_returned_ambient_shells_by_time_resolved_anisotropy_and_conformal_windows.py)：六源093411接H86 m2/0真5与new3/1真11，各自身三官档/g/完整q/原费。三时间节点共SPD各向异性、真实Euclidean共形窗口与六独立剪切列，全XYZ两腿重读；初端全D和两O3材界重新严包，12held载荷仍有限采样。",
+      "log": "根逐件完整审09341177fa89d925f3c14ccd2166b10a6b042327六件及原504d0f/972bd6真ambient/全D函数。共同P的半定特征向量分离与切向各向异性锥只作浮proposal；h(a,b,c)=c−|b|²/a实正/负见证经凸线段择点后强制c=a|w|²，真实全行重读，不把放松当欧氏map。\n\n源49211将L SPD、尺度和可逆cutoff共形/六剪切作真实位置复合，S5节点插值保空间/时间C²；可变cut半径的全域Lipschitz经rΦ(Lx/r)比例消去，d2719再全材区间包两相并对两O3重配准。初D按自身原D×对称L行范数×全共形剪切Lipschitz与完整支持上界取小；不使用sampleD授半径。\n\n实际父分别run46664442486/job142702411392，官15500833493/SHA2159e641…、真5/13169949713ns；与job142702411375，官15500548007/SHA13164790…、真11/91477687123ns。六文件的cfg/WF全部读，分别恢复original/centered/ambient完整三官档，原cost和q在自己的g下继续。工作7×19/11×27、held27×63及12loads，3节点/3sweeps/12双符剪切、4000秒含440秒终包；未授整材/全时证明，whole_path_qualification=false。"
+    },
+    {
+      "key": "r940c-the-six-full-circle-distances-of-three-moving-singular-rims",
+      "message": "R940C: distinguish two moving complete images by three intrinsic regularity strata and six full-circle distances",
+      "map": {
+        "results/R940C-unlabelled-image-separation-from-three-moving-spatial-curves.md": "1721d0a9283028f49048cdf04498f8d0c3940eda"
+      },
+      "title": "两端均变形的三圈整像判别与全角覆盖",
+      "open": "- [R940C三动圈整像](results/R940C-unlabelled-image-separation-from-three-moving-spatial-curves.md)：真嵌入且三圈外C²,¹、整圈detB/detDtan非零时，三不同II Hölder阈值命名圈；六个圈间最大距离为刚体不变量。每角胞l²M/8包覆盖全部曲线，两端严格区间分离给δE>0。与180真XYZ同求，未替代宏材料幅/全厚；根已修bend Hessian中一项λ²→λ。",
+      "log": "根全读原53158后发现最后K的bφ_u项漏一λ：真实b=2λh/(1+λ²h²)、φ_u=2πh/I1，故需4πλ/I1而非4πλ²/I1。finite代理明确核原UnitSpeedBend并同步纸1721d0a9283028f49048cdf04498f8d0c3940eda、核8a09f5007423ed44cff3dc918e9421d9be135876；根逐字diff确认纸只改该项，并完整审修后核。疑点版本未入main。\n\ndet(B[e1,e2]+DW,Be3)=detB det(I2+Ph B^-1 DW)给奇异法向系数非零；C²,¹余项保三阈值j/8，刚体包括反射逐圈保，不要求两端仍圆或逐角标匹配。角胞二阶弦误差l²M/8加有限顶点最大距给整圈上下界；任一不相交区间排精确刚体，compact O3/有界平移再给最小Hausdorff距离严格正（未给其数值）。核把两相位/全部60标量×XYZ以及sag梯度一起入实体，浮读的 directed_roundoff_verified/global_embedding_verified 明确false；正命名/全嵌入仍须真包。"
+    },
+    {
+      "key": "r935-the-regular-fifth-response-on-a-new-single-side-secondary-meridian",
+      "message": "R935: solve the full finite-eigenvalue radial response on new same-side materials and enclose the selected L2 spectrum",
+      "map": {
+        "results/R935-a-regular-secondary-meridian-inverse-for-the-fifth-work-and-the-physical-endpoint-fields.md": "011a0ac11f2c3185279a659d5ec89907c19ecf44",
+        "scripts/r935_the_full_radial_projection_in_the_regular_secondary_meridian_inverse.py": "a101e809ee273dcd63071631f6c380640d3b6415",
+        "scripts/r935_enclose_two_whole_cartesian_meridian_fields_on_the_selected_octic_metric.py": "363c0f66720ddcbac2d2fe086d7b49fb33220166",
+        "scripts/r935_a_same_side_fifth_work_search_at_a_coupled_secondary_meridian_eigenvalue.py": "f2652aa000e868a7e99e598e60b69de9ad64d62f",
+        "scripts/r935_choose_a_new_octic_by_a_secondary_mode_and_continue_the_entire_closed_physical_body.py": "fa1b063177a6cd6bc4a4b537c868f0e7285bb97b",
+        "scripts/r935_choose_a_regular_same_side_meridian_and_continue_both_spatial_legs.py": "4a8e72b70b898245b923bcf46047f956b18e0554",
+        "computations/run-r935-regular-secondary-meridian-fifth-work-on-a-single-side-of-an-archived-crossing.json": "509d5da63d9e26ac9a807b5eba395fb4aa227ea6",
+        ".github/workflows/visible-r935-regular-secondary-meridian-fifth-work-on-a-single-side-of-an-archived-crossing.yml": "5b0b59c9dfa00c9d8a1b981e0aae80349d7d4344",
+        "scripts/r935_two_directed_L2_sturm_counts_on_a_new_octic_parameter_rectangle.py": "7367a1fc987bb03f1af79a881d75c50c0a078695"
+      },
+      "title": "H92真正有限λ径向逆与同侧新材料的完整物理后继",
+      "open": "- [R935 H92同侧新材](results/R935-a-regular-secondary-meridian-inverse-for-the-fifth-work-and-the-physical-endpoint-fields.md)：只读H84已付谱表，按实耦合R/λ+B选择全新d和原C3符号分支；完整径向矩⟨u,f⟩=−K/λ+⟨u,G/(2ρ)⟩后在ker m拟合全部三应变。实际新g两XYZ腿及全W2/W3导界先完成保存，随后对所选binary材/明示(b,d)盒作真L² Sturm计数；采样第五变号不授跨pole或primary连续根。",
+      "log": "根逐件读b1e83b288148112148084220962808312fa1d33d终9件，78ed纸原前缀和011a附节均完整复核，f265相对f9b9只新增旧有号cells打印和两个bracket primary b记录。径向标量方程与u''代入并分部积分给有限λ完整矩，非只取奇异J/λ；a101固定该矩后以ker m最小三行残量，连带重算第四/第五。363c对实际二进制Jacobi系数有理展开，U/W/μ逐胞Bernstein和向上有理sqrt包整材两场一阶范数，仅有限场不冒连续逆误差。\n\nHardy在两个半区给∫u²/S≤2||u||||u′||，h0≤||A0||∞²+supB0；Young与共同偶form minmax给明确同侧参数变动界。7367为真正L²参数，4P²u″+[γ(2PP″−P′²)+4λP²]u=0；中心Neumann、两个ordinary基本解传输有向射影比，分母区间不跨0才换图。全h上界×两已知符号间距²<9<π²排漏双零；尾多项式全区间负且uu′>0排余零及regular pole。两计数N(l)≤j<N(r)才授第j真谱在同侧(l,r)，区间系数覆盖所列(b,d)盒，primary b(d)是否在盒仍另证。\n\n最终driver先保两真实空间支/全D/两O3/held谱曲率球，再作该选定新材L²严格数，不让数值谱任务丢实体。公开cfg恢复官15498889077真6/6和971468407252ns旧静态谱表、官15482456797三原真2/2/3及613678669210ns位移层，旧d全reserved不重跑；新两crossings/最小目标5e−8/29与45degree独立，备用导差和完整误差如实存。当前source就绪，未把队列视作新的科学返回。\n\n根另实读所依赖905c69…的114bit整数Box四则/向外取整，以及003922…ordinary Taylor engine完整递推和尾majorant；新L²基本矩阵的初值(u,u′/k)两列、射影端点区间分式变换、orientation符号更新一致。尾收敛界只在major<leading且r>step成立；未定会缩步或如实返回false。"
+    },
+    {
+      "key": "r938-the-actual-eight-update-cubic-body-with-joint-inner-depth-mixed-volume-and-signed-curvature",
+      "message": "R938: change the actual cubic return through shared XYZ, certified terminal depth and whole-image mixed support",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_certified_inner_hull_volumes_and_complete_target_mixed_supports_of_the_real_helical_endpoints.py": "2db2fb798ae32e401fbd52d34b134762cae38717",
+        "topics/visible-flex-new-mechanism/scripts/r938_joint_mixed_volume_and_schlafli_endpoint_rows_in_the_cubic_cartesian_helical_motion.py": "150f2fcd1e1d15c43dcecfe3d1942053ac879df6",
+        "topics/visible-flex-new-mechanism/scripts/r938_two_true_curvature_integrals_and_their_cartesian_differentials_on_the_helical_cubed_sphere.py": "d7a272fa5fe19262b166e6f5dea2547b21965fa6",
+        "topics/visible-flex-new-mechanism/scripts/r938_restore_both_whole_helical_endpoint_supports_and_move_the_cartesian_shape_by_the_mixed_volume_gradient.py": "a5ff52445ee9aece7251173655721f7b8d6f9e95",
+        "topics/visible-flex-new-mechanism/scripts/r938_signed_mean_curvature_moments_on_fixed_material_sphere_functions.py": "313796bb31c48c91c0ad53224bf34f1c898f209b",
+        "topics/visible-flex-new-mechanism/computations/request-r938-signed-material-mean-curvature-and-mixed-volume-after-the-complete-cubic-end-cover-20261201.json": "1e621eb452dcf10ad99832507f3bb67dc0bc6f10",
+        ".github/workflows/visible-r938-signed-material-mean-curvature-and-mixed-volume-after-the-complete-cubic-end-cover.yml": "537e14f6a5a01b3829505b9966cfc282044bc6af",
+        "topics/visible-flex-new-mechanism/scripts/r938_certified_terminal_hull_depth_and_joint_cartesian_motion_of_its_inner_support_fan.py": "e4ec3bfc1612a2d2623e4fc18a18a7cf43f41aff"
+      },
+      "title": "真Cubic8接完整混合支持/有号H与可动内扇的共同XYZ",
+      "open": "- R938 [真8的可动内扇/混合支持](scripts/r938_restore_both_whole_helical_endpoint_supports_and_move_the_cartesian_shape_by_the_mixed_volume_gradient.py)：八源d962接官15501626483真实全态；6×6六cube面432锥/1296行逐真源/伙伴区间位置包深度，超初443/5000才正δE。与全空间末1–2段、13有号材H矩和两端混合体积同求；两谱/κ/双序球及严材幅逐候选重读。",
+      "log": "根完整读原五科学核2db2/150f/d7a2/3137/7245和新e4ec全核，a5ff相对7245差异、cfg1e621/WF537e全部核。整数支持面的真凸包双向边与面积向量闭合校验给实际模板，源点位置误差用inradius同心收缩为真源凸包体积下界；整数面法混合支持用完整终包向外算。非线性有号总H和13固定材函数矩的Cartesian梯度包含真法向变分及原参考面积权；两格Gauss只是浮cubature，没有虚构1e−6稳定阈值。\n\n新内扇六cube面每胞两三角，全部432正锥覆盖单位球，每锥同一个真实终端伙伴；source/partner都由同一proof.values整层给向外位置，不由sample点代证。1296仿射行将Box导系数与正/负步分拆为安全support下界；depth逐候选重新证，max(0,(depth−443/5000)/2)才增未标像。单独为支撑点加7个实际局部空间列，和原8最坏材点/全外部partners同在真实XYZ；非单独量测运行。\n\n恢复Cubic8官575672B/SHA11aa1de…、q4c991d…、1930715205113ns、原8/48/10及所有14/19/24/6层和138端输入；直接从同g、同τ.097、同physical clock接。真实最坏κ时间.6750247665241869及其余旧峰在新times，全部真实空间控制与有限材全时Bernstein浮读并存。深度步只作提议且最终全谱/曲率/球/真D与两O3材料幅再读；36访1800秒后全部状态/独占费官方保存，不授连续全族。"
+    },
+    {
+      "key": "r935-rigidity-of-a-single-height-dependent-conjugate-pole-pair-on-planar-latitudes",
+      "message": "R935: prove exact rigidity of the single moving pole pair on both planar-latitude middle surfaces",
+      "map": {
+        "results/R935-one-moving-conjugate-pole-pair-forces-rigidity-on-the-closed-sphere-with-planar-material-latitudes.md": "d67c2acc269a5bd8fcd324a9fe99920aeed291a3"
+      },
+      "title": "单高度移动共轭极的任意有限分子精确族在两实际中体均刚性",
+      "open": "- [R935单材level极对刚性](results/R935-one-moving-conjugate-pole-pair-forces-rigidity-on-the-closed-sphere-with-planar-material-latitudes.md)：平面真闭纬非零面积、Z′≠0、角解析、仅一τ(z)/共轭简单极对且τ′≠0的精确等距族全局刚体，任有限分子次数。适用H89/H91单h主类，无1e−6数值隙；多轴word及两相交材level分母继续真实空间求解。",
+      "log": "根独立从null留数推导开始完整复核df8dd5全文；H88实际Z并非z，最终d67c2acc269a5bd8fcd324a9fe99920aeed291a3仅改为L33(z−α)/(1−αz)，导恒正，H91原Z=z。前次代理误报41位sha被422拒，重新create_blob实回执40位后根实际fetch并逐行diff，未猜改sha。\n\n完整证明：精确三metric在开实t区间给全实轴有理恒等，真实材弦被固定g内距界控，所有正次商仅全局平移；去除后Ez四极给r·r=0，Gpp二极给rp·rp=0及r·rp=0，在C³的null Witt维1迫rp∥r，角解析跨孤立零保每纬同null线。实t的复分式圆参数化使每纬是真刚转/常留数平移，三非共线真标建立跨退化的C¹ proper R(z,t)，无需随z选null轴。\n\nF的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωxγy−ωyγx)²=Z′²，连通与非共线迫ωxy=0，时间连续取vz=Z′，遂Rz=0且Y=R(t)X+b(t)，两极连续延拓。该结论只排所列单h精确表示；独立有限测量和原真实末态/费用全部保，无定量1e−6隙，也不排H89另一多轴有限谐或后继两个横截材level真分母。"
+    }
+  ]
+}
