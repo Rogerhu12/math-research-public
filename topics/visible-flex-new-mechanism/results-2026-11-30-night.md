@@ -143,3 +143,5 @@
 - [八曲率丘与两个自由材料见证](results/R935-eight-intrinsic-curvature-caps-and-two-free-material-witnesses-on-a-closed-stadium.md)：独立新初g与全初厚度，实际穿丘点值/四标随动；同g全时求形另做。
 
 - [八丘固定g的全材料弦加载](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)：全域首δg零的真实种、flat二阶相容限制、完整XYZ/物理C²钟，终幅与共同g仍须同体求。
+
+- [R938：旋转胞、独立活跃材料标和两端自由有限步](results/R938-registered-material-amplitude-from-rotation-cells-with-independent-active-labels.md)：全部O(3)有限minimax的完整下证；27系数给仿射形状充分域，真实点误差另扣。

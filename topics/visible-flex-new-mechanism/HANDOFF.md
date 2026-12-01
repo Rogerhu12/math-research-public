@@ -63,7 +63,7 @@ H47六源mapc0af7f4a直接全部真66与保存径表，每材角三向端闭合�
 
 九件map2690e7bd从真实完整初/末六迹，以统一proper姿态接新Cartesian轨迹，两个端/新增空间帧均自由。固定联络Hess与正伸长/旋转框只是位置拟合方向。root修新节点速度跳跃：原搜索时刻标几何参数，物理钟在全部当前结用S5两阶flat，插结保整几何轨迹但改同τ对应t。所有有限时间段Gram/危险材点二进多项式仅授所列数据；全空间/求积误差另开。
 
-R938完整理论见open/结果索引：闭测地纬圈给正宽全角局部exactg，不授整壳；全叶共面/单一screw类已排。真四角框<.009/.103、轴tip<.0021；全部帽自由仍轴弦>.509/quarter>.344，只排两个旧材幅见证，未排全幅或1e−6近g。两原g在完整h≥.98g/reach与任弦缩≥.58下，强δE>.003/螺旋>.0001；当前未通过全部前提。有限C0误差不授真连接界。[真材料圈Gauss面积](results/R938-signed-Gauss-area-on-a-closed-material-loop-with-a-normal-arc-error-bound.md)补法向弧长l<π时每边−2log cos(l/2)的严格模4π误差；测得弧长积分只作估计，精确g/真实reach前提不可略。
+R938完整理论见open/结果索引（含旋转胞全配准及双端有限步）：闭测地纬圈给正宽全角局部exactg，不授整壳；全叶共面/单一screw类已排。真四角框<.009/.103、轴tip<.0021；全部帽自由仍轴弦>.509/quarter>.344，只排两个旧材幅见证，未排全幅或1e−6近g。两原g在完整h≥.98g/reach与任弦缩≥.58下，强δE>.003/螺旋>.0001；当前未通过全部前提。有限C0误差不授真连接界。[真材料圈Gauss面积](results/R938-signed-Gauss-area-on-a-closed-material-loop-with-a-normal-arc-error-bound.md)补法向弧长l<π时每边−2log cos(l/2)的严格模4π误差；测得弧长积分只作估计，精确g/真实reach前提不可略。
 
 ## 持续工作
 
