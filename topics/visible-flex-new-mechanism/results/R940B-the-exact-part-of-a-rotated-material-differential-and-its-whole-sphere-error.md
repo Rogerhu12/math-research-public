@@ -73,3 +73,32 @@ $$
  m\sqrt{1-s^2}\,|\omega(s)|\le \|*d(RdX)\|_\infty.
 $$
 So the total rotation arclength between the poles is at most $\pi\|*d(RdX)\|_\infty/m$. This explains the need for two-material-coordinate rotation fields in the small-curl construction.
+
+## 5. Finite rotation fields tested by signed material moments
+
+Let $\mu=\sum_i w_i\delta_{p_i}$ with $\sum_i w_i=0$ on the marked unit sphere. Let $G(x,p)=(4\pi)^{-1}\log(1-x\cdot p)$ up to a constant, let $\psi=\sum_i w_i G(\cdot,p_i)$ and let $Y$ be the exact-part primitive from §1. Its vector moment is
+$$
+ M_Y=\sum_iw_iY(p_i)=-\int_{S^2}A(\nabla^\gamma\psi)\,dA_\gamma .
+$$
+Indeed $\Delta\psi=\mu$ distributionally. One integration by parts gives the right-hand side first with $dY$. The coexact difference is orthogonal to every exact differential. This still holds for these poles: replace each point mass by a smooth approximate identity; the corresponding Green gradients converge in $L^1$ since the singularity is integrable. The other side converges by continuity of $Y$. The formula applies componentwise and fixes the translation exactly. It is linear in the **entire finite rotation field** $R(x)$, through $A=R\,dX$. For a left variation $\delta R=[b]_\times R$ and a fixed Euclidean unit vector $u$ its signed differential is
+$$
+ u\cdot\delta M_Y=-\int b\cdot\big(A(\nabla^\gamma\psi)\times u\big)\,dA_\gamma .
+$$
+This load can select actual finite rotations at points remote from the anchors. For any actual $Z$ with residual row $r$ in §1, $Z-Y$ after removing a constant has gradient bounded by $\|r\|_\infty$. The round diameter is $\pi$, so $|M_Z-M_Y|\le\pi\|r\|_\infty\sum_i|w_i|$. Use both endpoint errors if both physical maps are approximate recoveries.
+
+There is a direct desingularization for each pole. Identify $T_xS^2$ with $x^\perp\subset\mathbb R^3$, let $\Pi_p$ project to $T_pS^2$ and set $\widehat A_x=A(x)\Pi_x$. Subtract from $A$ the differential of $Z_p(x)=A(p)\Pi_p x$ when integrating against the single $G(\cdot,p)$. Both $Z_p(p)$ and the spherical mean of $Z_p$ are zero. The resulting single-pole moment $Y(p)-\operatorname{mean}Y$ is the spherical mean of
+$$
+ J(p,x)=\frac{\widehat A_x p+(p\cdot x)\widehat A_p x}{1-p\cdot x},
+ \qquad x\ne p .
+$$
+To verify the sign and the factor, set $c=p\cdot x$, $\theta=\arccos c$. The outward radial vector at $x$ is $(cx-p)/\sin\theta$ and the initial tangent at $p$ is $(x-cp)/\sin\theta$. The latter is transported to the former. The projection of the former onto $T_pS^2$ equals $c$ times the initial tangent. Now multiply $-(A-dZ_p)(\partial_\theta)$ by $\cot(\theta/2)$ to obtain the displayed expression. At the antipode the numerator vanishes. As $x$ approaches $p$ along initial unit direction $e$, the limit is $-2(\nabla_e^\gamma A)(e)$. Its azimuthal mean equals $-\operatorname{div}_\gamma A(p)$. This gives a natural value for the diagonal of a finite angular quadrature; the resulting quadrature remains a numerical approximation.
+
+For a rigorous treatment of the part omitted inside a true round cap of angular radius $\delta\le\pi$, put $L=\|\nabla^\gamma A\|_{\infty,\mathrm{bil}}$ and $M_A=\|A\|_{\infty,\mathrm{op}}$ on that cap including its center. Along the radial geodesic the norm of $(A-dZ_p)(\partial_\theta)$ is at most $L\theta+M_A(1-\cos\theta)$. Thus the entire omitted vector integral in length units is bounded by
+$$
+ \tfrac12\int_0^\delta (1+\cos\theta)
+       \big(L\theta+M_A(1-\cos\theta)\big)\,d\theta
+ \le \tfrac12 L\delta^2+\tfrac16 M_A\delta^3 .
+$$
+For a signed set of poles add the bounds with coefficients $|w_i|$. The single-pole cap estimates apply independently and do not require disjoint caps. Away from the poles the denominators are bounded below by $1-\cos\delta$. Directed integration on cells and certified cap bounds can therefore test a true continuous rotation field. An angular grid or a sampled maximum of $L$ alone does not confer that conclusion.
+
+For unit total variation, $\max\{0,|M_{Y_t}|-|M_{Y_0}|\}$ is a lower bound for the two-component rigid material displacement at that time. This follows by testing $\sum_i w_i(Y_t(p_i)-QY_0(p_i)-a)$ for each $Q\in O(3)$ and translation $a$. A zero initial moment permits use of $u\cdot M_{Y_t}$ for any fixed unit vector $u$. For moving endpoints the initial norm remains in the bound. The five-label theorem supplies a necessary small moment for a macroscopic motion; attaining that small moment is only a direction for the fit. Obtaining the required amplitude by one such moment would require the full $0.3D$ at the actual endpoints.
