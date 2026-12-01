@@ -153,3 +153,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 原global C的whole S[z4]已由真四阶form、真实整盒和末槽q修正点化；q在附加域前已定义，后点化不代替下降。待查任意高偶槽归纳及所有complementary graph上的实际点重标，同时仍须保同源非零norm，不能以四槽/辅助cap冒充原E/Q有限性。[完整证明](results/R1082-the-full-four-slot-group-on-the-original-fixed-inert-circle-capitulates-over-regular-fields.md)。
 
 原global短C的整个usual faithful Sha现已可在有限pure regular合成域真正点化，原长头门已解。下一要核其all-complementary-domain加强并接actual非零dual norm；所选纯正则点化域的whole dual norm必与所有原群正交，不能宣称已有矛盾或主E/Q有限性。[完整证明](results/R1082-the-whole-usual-group-of-the-original-fixed-short-inert-norm-kernel-capitulates-over-a-finite-purely-regular-compositum.md)。
+
+原global C的whole faithful通常群已在同一CF的每个C-complement D上真cap，whole dual norm_D=0，不只是socle或某阶。下一实门：在这些相同D中至少一个给独立构造的非零whole dual norm，需保原C、全Hall、usual各place，不把别的mixed A_J域或terminal C_x源拼入。[完整证明](results/R1082-the-entire-original-faithful-group-capitulates-on-every-complement-of-the-same-fixed-inert-circle.md)。
