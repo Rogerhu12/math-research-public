@@ -1,0 +1,50 @@
+{
+  "identity": "R935 normalize the ground on the two faces and a nonzero interval of the actual near-resonant octic rectangle",
+  "source": {
+    "run": 46700914710,
+    "job": 142833874765,
+    "head": "1e4ed03136f8d98d9a3a499c847a063e8111482f",
+    "artifact": 15517192551,
+    "sha256": "29130617bf2ac56583367644ad30c9a0dbf072334a72f739d33951ddfe01abc9",
+    "fee": 98520375401,
+    "metric": "8d119a6e265cde426e86611ad8d29efbf5c33ba99adb5348ee8a4836213fa32c"
+  },
+  "b": [
+    "6241125685185659/18014398509481984",
+    "6241125701855069/18014398509481984"
+  ],
+  "d": [
+    "6486792586127283/18014398509481984",
+    "1621698175055703/4503599627370496"
+  ],
+  "sigma": "21/25",
+  "schedule": 1,
+  "analysis": {
+    "radii": [
+      "5/4",
+      "49/40",
+      "6/5",
+      "47/40",
+      "23/20",
+      "9/8",
+      "11/10"
+    ],
+    "degree": 416,
+    "bits": 560,
+    "section": 120,
+    "iterations": 26,
+    "positivity_tiles": 4096,
+    "other_centers": [
+      "1/4",
+      "3/4",
+      "1/16",
+      "15/16"
+    ],
+    "strip_bits": [
+      40,
+      86,
+      170
+    ],
+    "newton_steps": 8
+  }
+}

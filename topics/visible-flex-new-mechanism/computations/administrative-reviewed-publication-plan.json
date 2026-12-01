@@ -1,0 +1,82 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-reuse-the-actual-analytic-inverses-for-centered-ground-faces-and-new-strip-cubic-residuals",
+      "message": "R935: reuse the five actual analytic inverse norms for new centered face and strip residuals",
+      "map": {
+        "results/R935-the-normalized-octic-ground-defect-on-the-two-faces-and-a-strip-of-the-secondary-rectangle.md": {
+          "blob": "bfaa9fd89e2c21bef0dbcde1e3a264d7afc1a8b4",
+          "bytes": 5143,
+          "sha256": "6e1404c2a0305ccc98f03faf94d2f87b0f95c1602afaaab796335ae905be19dd"
+        },
+        "scripts/r935_normalized_ground_defect_and_parameter_derivatives_on_the_octic_rectangle.py": {
+          "blob": "a9d28261f06a157ec223a07cef3b12b1f4b86ae4",
+          "bytes": 5366,
+          "sha256": "a7ef938b0c26abdbc918703a9b13638e6b3f2f811def57b02f1ad2b4c3d5efcb"
+        },
+        "scripts/r935_validate_the_normalized_ground_graph_and_the_actual_cubic_roots_on_an_octic_strip.py": {
+          "blob": "cb592963d4242ecd045960eac77101b8127dc4ef",
+          "bytes": 8115,
+          "sha256": "dc393a6f0188839800701ab5bbe65466c43c8bd96623fecba877b2390edb2a14"
+        },
+        "computations/run-r935-normalized-ground-faces-and-a-proved-strip-of-the-near-resonant-octic-rectangle.json": {
+          "blob": "d3822c211f33f9ac03de266f61fcb05a092b5171",
+          "bytes": 1112,
+          "sha256": "7c71dfc5c408e2abfb7daf98d8a0463255e13ae31517a7dacd22e7025b2d3563"
+        },
+        ".github/workflows/visible-r935-normalized-ground-faces-and-a-proved-strip-of-the-near-resonant-octic-rectangle.yml": {
+          "blob": "970ae99b78fd17b6c82d5351e9ae89a3c1358c9d",
+          "bytes": 2880,
+          "sha256": "9134b556ba05d1fb0105a3dd5f6c432f4ac7aad150209b1947e339758afcc006"
+        }
+      },
+      "title": "H99真5逆直接复用、560bit新面/薄条残差",
+      "hLabel": "coherent固定g真实0",
+      "h": "[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，0/24试、1328804094663ns。仅原固定q7f39be47：两端任何共同g误差>1e−4，真短弦时窗reach<.048。原全q/两幅/D/费用保证；后续新实体各自继续。",
+      "open": "- H99五源1e7853直接恢复15517192551的第二套五个已证逆，416阶/560bit新残差求原两face、整γb/γd与严格even ground正性，根存在才给非零宽strip→interval Newton→两个完整C3。实box/σ/费用断言齐；若失败全point/grad/error保留。无新λ校准、无重复旧10逆。",
+      "log": "根全文核H99两核a9d282/cb5929和cfgd3822/WF970ae，定点读原Solver solve/apply、Plan ground/responses/G、cubic/work以及Space/Series舍入/残差/逆/开方/at0：真正B=I−T3V+1φ的even残差，phi(a)在dyadic trial无误差；预条件子仅生成新trial，复用同(k,r,section)不授逆证，每次仍以当前真V残差乘已付全boxnorm。记录严格检原harmonic/r/proved/sourcefee/metric/b/d/secondaryfrequency13index1；读取第二schedule原有size的5条，子盒None reuse不冒新证。\n\nData对每个真B,J都重算U/p/h/V和两参导，evenprojection范数1；real_lower以整数T_j(k/(2N))递推及Σj²|c_j|/D tile半径、全even尾e/D证明整[-1,1]正性。中心值与global或缩条γd给整face，严格异号+正性才登记primary_exists；γb未排零则unique明确false。Interval Newton商倒序/外dyadic舍入/原box相交正确；仅根已存在的实际strip上Data恢复full7spaces求两个cubiccoeff，所有旧norm不重算。\n\nWF仅下载既有15517192551/SHA29130617bf2ac56583367644ad30c9a0dbf072334a72f739d33951ddfe01abc9，原98520375401ns分列；新trial点/derivative/residual/cubic各独占记，旧接口无需新诊断门。Handoff仅缩固定旧coherent行，全部原证明/参数/费用仍在其链接，不改结论。"
+    },
+    {
+      "key": "r938-coupled-physical-source-and-partner-patches-on-the-actual-fourteen-update-helical-sphere",
+      "message": "R938: jointly move the real source and partner jets on the fourteen-update helical surface",
+      "map": {
+        "scripts/r938_joint_compact_transverse_two_jets_at_both_helical_contact_points.py": {
+          "blob": "9f9a0427d41a23686a796b014f72c0fc41d0147a",
+          "bytes": 8458
+        },
+        "scripts/r938_fit_joint_source_and_partner_spatial_patches_to_the_fourteen_update_helical_sphere.py": {
+          "blob": "8bd575ad9537227e081329266d3dc6face58f7ca",
+          "bytes": 22790
+        },
+        "computations/request-r938-coupled-physical-source-partner-and-principal-jets-on-the-fourteen-update-helical-sphere-20261201.json": {
+          "blob": "50cc107f04cb06a0fbf6c383f2b52da69487f040",
+          "bytes": 25766
+        },
+        ".github/workflows/visible-r938-coupled-physical-patches-after-fourteen-projective-helical-updates.yml": {
+          "blob": "9ead21eaa191d7366b50a88eb876e61c74db78c2",
+          "bytes": 16873
+        }
+      },
+      "title": "螺旋真14的源伙伴两点/上下谱/曲率共同空间jet",
+      "open": "- 螺旋四源54600d接15518105972真14/84/21；源/伙伴各自value/first/second真空间patch同场移动，旧GL4/8弦沿新C³支撑根分段，正反两余矩同传。末端新材弦和全实体法球比较各自重证，旧11/14全坏点保；初g/F0/τ.097不变，非凭patch继承reach。",
+      "log": "fixed_metric_cont独立全文核9f9a/8bd575/50cc/9ead及Slabs/ShearPath/ReleasedPath/父cuts/fields原接口，无阻断；原true14/84/21、独占1563128482755和两端位置证逐项核。真实7/11/14场连续组合，w窗取物理时间，旧两代所有峰+两新网保。source/partner/上下Gram/κ点各真实空间value/一阶/二型共同变化，不借纯归一normal改变实际位置。\n\n短弦源正序Dφ·U及(1−t)D²φ[U,U]、反序t权均沿原GL4/GL8的同一物理曲线，在新支撑边界切开后以6点Gauss求真项，方向不冒伪正交，cutoff C³。新增下谱导−2(vBᵀ)(vT)同原upper/κ/反序球真行。新端改动就重证全初D的material chord，最终实际独立δE再算；初g/初体未改，连续g/reach仍待证。\n\n正式四件54600d的九个官档逐SHA，网络仅下载有限4retry与.partial文件，科学恢复真末态不回跑原工作。根已核原14实际note和job，最终源审核复用这一次peer，不再增加审门。"
+    },
+    {
+      "key": "r940c-exact-elimination-of-the-two-material-slopes-in-a-macroscopic-spatial-interpolation",
+      "message": "R940C: eliminate both material slopes in a true spatial interpolation and retain the integrability condition",
+      "map": {
+        "results/R940C-the-two-material-slopes-of-an-interpolation-between-two-macroscopic-spatial-positions.md": "20330d77b37de46727d75e06bc64dbdec0c8c0bf"
+      },
+      "title": "C两真宏观形间可积空间标量的四次点态消元",
+      "open": "- [C两空间斜率消元](results/R940C-the-two-material-slopes-of-an-interpolation-between-two-macroscopic-spatial-positions.md)：Y=X0+wV，V≠0，横投影A给min_dw||Gram−I||op=|λmax(AᵀA)−1|。w区间最大谱平方凸，exact位置必要值为det(g−BᵀPB)=0且PSD的四次根；实际dw=−f_i/f_w还须等±native covector，才是同chart真等距。将值/梯拟同一30全域参数只是新位置提案，之后同体两幅/厚/全g。",
+      "log": "terminal_bvp_cont全文核paper20330及新a01995核/fit增量，根全文核数学：横投影A和轴u给Gram=AᵀA+uuᵀ，rank-one交错同时迫minλ≤b≤maxλ，补最小方向或u0精确达|b−1|。w的maxsingval²凸故连续值域[convexmin,两端max]，但边界值的全邻域标量会额外限制dw，文内明确只是必要pointjet界。\n\nR=g−BᵀPB的det degree≤4、R PSD⇔b=1；rank1时只有(±r−Bᵀe)/|V|两nativecovector，rank0唯一。simple root branch真正dw=−fi/fw由g与两源二jet给，不因逐点root就授integrability。Ri里两P导、Rw、cofactor与二根sign均正确；V0或multipleroot仍用未除tensor方程，不能设置阻碍自由全XYZ的先决门。全域10二次tetra权×3时间实际φV列恢复值/梯，拟完同场全测，非离散根拼装冒C²。新C七核正在等待原真实三圈返回才绑官档，不提前派重复父算。"
+    }
+  ]
+}

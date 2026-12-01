@@ -1,0 +1,59 @@
+name: R935 certify normalized ground faces and joint cubic on a true strip of the octic rectangle
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-normalized-ground-faces-and-a-proved-strip-of-the-near-resonant-octic-rectangle.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-normalized-ground-faces-and-a-proved-strip-of-the-near-resonant-octic-rectangle.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cubic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 285
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-r935-normalized-ground-faces-and-a-proved-strip-of-the-near-resonant-octic-rectangle.json
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-normalized-ground-faces-and-a-proved-strip-of-the-near-resonant-octic-rectangle.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the locked analytic geometry dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Restore the original analytic rectangle and both verified norm schedules
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          a=$(jq -r '.source.artifact' "$PROJECT/$CFG")
+          h=$(jq -r '.source.sha256' "$PROJECT/$CFG")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o old.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$a/zip"
+          echo "$h  old.zip" | sha256sum -c -
+          unzip -p old.zip summary.json > original.json
+          test -s original.json
+      - name: Evaluate centered face transport, interval Newton, and the cubic on a proved strip
+        run: >-
+          python "$PROJECT/scripts/r935_validate_the_normalized_ground_graph_and_the_actual_cubic_roots_on_an_octic_strip.py"
+          --config "$PROJECT/$CFG" --source original.json --output result
+      - name: Save all completed operators, coefficient ranges and the actual exclusive ledger
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: octic-normalized-ground-strip-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
