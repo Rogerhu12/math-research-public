@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，12:13重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。12:00全账户已知至少54未完jobs（有run首30 jobs页），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，12:25重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。12:26全账户已知至少69未完jobs（另有pending空页及run首30 jobs页），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -54,8 +54,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-many-original-hall-circles-one-prime-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original137-split-study-weight-two-component-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[many-original-hall-circles-one-prime](results/R1082-many-complete-original-heegner-circles-at-one-study-prime.md)：无穷p各有≥p^δ个原Hall真p次场及长残轨；共域所有跨轨关系仅在基域positive usual socle，独立性仍待。 正文735d506f3d500417902cacc4419ea298ffa7aa9f；执行端不可用期间依根8/17以Contents小文本发表。
+[original137-split-study-weight-two-component](results/R1082-a-split-study-prime-produces-a-rank-one-heegner-component-of-the-original-137-branch-at-weight-two.md)：原tensor低两腿权2时，固定q0/η0、正密split研究p中除稀疏例外，原137 Teich分量analytic rank1、全Sha有限；真实136 Heegner log非零，p-index仍未定。 正文b7cc93bfbcaff5fc38d6a61f3ed13b8c38a1a1c3；执行端不可用期间依根8/17以Contents小文本发表。
