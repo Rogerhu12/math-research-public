@@ -65,6 +65,30 @@
       "source_commit": "878b3f26fa73a05c61b9b631aeece4cb593258e6",
       "scope": "natural revolution release with q151 polar patches held",
       "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46729639370,
+      "source_commit": "d5a42112d1b088e7353d5129b863d6a6bef97ef4",
+      "scope": "independent resolved phase spectrum audit",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46729156350,
+      "source_commit": "28bfdb4044bf17c267d289e0dc313547d7271d15",
+      "scope": "higher-order natural B held release and native G4 check",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46732313601,
+      "source_commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+      "scope": "natural B strictly held prescribed phase path",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46733204233,
+      "source_commit": "4562ea0c1f13fe426bb27edce243095e9ee4f2e9",
+      "scope": "nominal D150 independent release checks",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
     }
   ],
   "rule_reads": {
@@ -74,5 +98,6 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original partial clones and pulls completed. During terminal unavailability, supported cloud reads and atomic non-force writes continued."
-  }
+  },
+  "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study."
 }
