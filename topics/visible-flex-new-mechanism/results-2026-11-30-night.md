@@ -578,3 +578,5 @@
 - [整转十四图的真1联合改形](notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md)：1/90/15、完整两幅保留、全g与厚仍未达。
 
 - [Cubic真五改形与两种独立像下界](notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md)：新图零下界、当前闭链仍正，全部g/厚未同时通过。
+
+- [七材料dyad的全域最优物理伸张](results/R940B-seven-material-directions-for-the-optimal-physical-stretch-and-a-smooth-whole-time-choice.md)：全域严格对偶与光滑钉端近优路径；属于指定源的仿射物理类。

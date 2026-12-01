@@ -581,3 +581,10 @@ root已独读note全文、原job142972394748在21:18:26.229的最终JSON和官�
 <!-- reviewed-publication-key: r938-five-actual-cubic-changes-with-zero-new-partner-graph-bound -->
 
 root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.078最终完整JSON，核官15540306941/780201B/ef91433e…/head18a22f7bd6bcdc631fa8864bc5212aa9606fbd6c。新2152103354203ns与旧18拒2030460217484ns独立。新q02cb0e79303f9bc525b20dcdecf572b99717219e4712967beeae642f25cb473b、outer4c3f2ab673163795738d93cc2abdcb03e0f3db084adbdaf7f55021063ec17688、gain.0098；5/42/9。当前两浮时间companion相同[.31789842572557636,2.023398907158153]，全有限标签 covered但未含observer rounding，不当连续材料严证。新graph_lower/ratio都是0；当前890三角/459材标、oriented_edge_residual0全链重新给正像界，材strict及D上431093894299819/448600744132608保；不是借旧906/898面状态。κ半径是.097，.095为旧空间核半径，不互换。
+
+
+## 2026-12-01 — 闭面最优物理伸张的七材料方向证书与光滑全时选择
+
+<!-- reviewed-publication-key: r940b-seven-real-material-dyads-and-smooth-optimal-positive-stretching -->
+
+完整证明dec917由root唯一全文审查通过，未执行科学数值。已对照H87全域可逐点尺度的angular anisotropy/conformal realization、B11旧仿射段/cubic时间矩与R938有限Loewner cuts，未重写其结论。新增固定g绝对Gram量：闭面height极点保证每个空间线方向真出现在材料切丛，scalar试探<1使全对称最优自动SPD并紧；六维凸活跃集给≤7真材料有符号dyad消元精确最优下界。非精确消元用核范数真误差扣，dense细化收敛，time最优连续；有限邻域的光滑正分片凸合可钉任意SPD端，逼近全时最佳上确界。法球半径在A下按σmin²/σmax下降的全弦证明完整。对当前B1两端用共同scale才继承相对D两幅，任意端stretch须重证；没有把该类最优写成一般全题完成。

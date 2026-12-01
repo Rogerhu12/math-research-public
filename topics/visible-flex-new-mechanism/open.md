@@ -90,6 +90,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [Cubic真五形](notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md)：46738910024/15540306941，新2152103354203ns、5/42/9，q02cb0e79、outer4c3f2ab6。η1.023091/κ*.097 1.766620/球1.812723、λmin.31790455。新伙伴图给0下界，而当前890面/459标零边闭链另给严像正和材>.3D，不可把图0说成实际像同。浮time谱仍有限标签；接真5。
 
+- [七真实切向与全时伸张](results/R940B-seven-material-directions-for-the-optimal-physical-stretch-and-a-smooth-whole-time-choice.md)：闭面方向覆盖使无预设SPD箱的绝对Gram最优自动正定，≤7真切向dyad精确对偶、近消元核范数扣、dense样本极限及指定端点的光滑近优时间矩阵路均已证明。保端共同缩放可保两端幅；全时reach须真源法球+σmin²/σmax。只管给定源的统一空间矩阵，不排一般变形。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
