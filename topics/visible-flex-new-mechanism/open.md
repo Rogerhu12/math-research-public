@@ -68,6 +68,8 @@ B1真次支后继五件352680a9847c04a68297c7c843bcede0d629ab95：仅收实际15
 
 [C10实际缺材料标签中断](notes/2026-12-01-r940c-the-first-timed-hermite-neighbourhood-stopped-at-a-missing-material-site.md)：run46578465338/job142406771908/head37b8df76e9c57a8032a5a534735aa3164b4c6585，05:19:28；档15455820070/34264B/b3c266c3a48bfb7b5b1493f13c2a5f078cea27036d7ec67559d87ce4ece19ba6，新1782638033510ns。两原训练网及合并初径已实测，四完整时空field及实际sphere/time jets已存；第一Gallery邻域lookup的跨网材料点不在其网，ValueError后没有候选/winding/独网完成。原物理24，0新空间/材料更新；未执行者不算拒绝。只恢复两网全部精确raw/material环和已付四field，缺失的真实六迹/权重/核分解按新实际费补，原两摘要不丢。
 
+C10精确材料环恢复三件85897ceca99c356ca1ef07c9b3f39b3f09a372ef：helper0223914c、entry4feae8bd、WF2783b135均root全读。真partial15455820070固定SHA收取，原四系数与两摘要直接恢复；全部active raw/material及旧orderedpairs并入八规则，200角包含原8/25两相位网，逐点校验shift→raw与初sphere同标。旧未存的完整六迹、原核分解和双方权重只补必要恢复，额外七相位供波场。未做的Gallery/moment/完整reference/全球剪切、每类真全候选、全部7网及独216角材料m0±1±2±3仍同原固定g执行；新augmented baseline与旧摘要分记，初D如新体改变按同体再取。所有已有parent/cost明确，原失败不收费为0，不授finite flags全域资格。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

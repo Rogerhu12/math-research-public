@@ -50,6 +50,8 @@ B0九图45d630ef/run46575635667接原首支完整父，固定g，全XYZ有限宽
 
 [C10缺真实标签中断](notes/2026-12-01-r940c-the-first-timed-hermite-neighbourhood-stopped-at-a-missing-material-site.md) run46578465338/档15455820070/1782638033510ns，0新更新/未选winding；两实原网摘要和四完整系数已保存。跨网Active.material未在gallery内致ValueError，恢复须补所有raw/material精确环、读原四场，只续未完成邻域/整形/七网和独立材料测试。
 
+C10恢复三件85897cec全精确环，200角同时承旧8/25相位；四原系数/两摘要直接读，缺六迹/权重另付，续真实未做候选，不重复已完成选择。
+
 ## R938强初g与整转g：分别接真实末态
 
 [强再真92](notes/2026-12-01-r938-ninety-two-changes-on-the-strong-sphere-and-its-certified-compact-endpoint.md)：run46575349529/档15453921542，D1<.82、材比>.3、δE>.08；全η.632541/κτ2.737671/球2.599404失败。反向八件458a49da，固定宽端真正P40自身g，τ=.082，紧初全XYZ/九二次场自由；每个新初D≤.82、材≥.246和像差另重证，初/全时reach不继承。
