@@ -82,6 +82,9 @@ class Run(P.Run):
                 '--family-inputs',*inputs,'--material-witness','opposite-chord',
                 *guards,'--material-floor',.1926,'--material-headroom',.00003,
                 '--diameter-search',3.85,'--curvature-search',2.5968]
+        if self.restore_feasibility:
+            common+=['--feasibility-restoration','--diameter-search',3.835,
+                     '--curvature-search',2.6075,'--material-floor',.19185]
         solve='3f95_root_registered_family_spacetime.py'
         fixture=fields/'physical-fixture'
         self.execute('actual-full-physical-contact-fixture',command(solve,*common,
@@ -131,10 +134,12 @@ if __name__=='__main__':
     p.add_argument('--out',required=True,type=Path)
     p.add_argument('--geometry-fixture',action='store_true')
     p.add_argument('--component-geometry',action='store_true')
+    p.add_argument('--restore-feasibility',action='store_true')
     o=p.parse_args()
     run=Run(o.source,o.out)
     run.fixture_only=o.geometry_fixture
-    run.component_geometry=o.geometry_fixture or o.component_geometry
+    run.component_geometry=o.geometry_fixture or o.component_geometry or o.restore_feasibility
+    run.restore_feasibility=o.restore_feasibility
     try:
         run.main()
     finally:
