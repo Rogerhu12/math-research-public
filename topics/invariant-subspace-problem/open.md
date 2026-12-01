@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strict-sum2-relative-physical-core-4198-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-Xzero-true-N4-scale-elimination-4199-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -50,7 +50,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4186整个m0/X0的纯t及三整参数面：** [四真头/首一y3/固定20列](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-four-leading-coefficients-monic-cubic-twenty-column-pure-t-ordinary-condition.md)用81s²普通内容组合得monic y3；两mean与完整N2（保−2pε）三双次2,2/1,2/2,2在t2模7全P1×P1无基点，twist(4,3)给固定20列adj，非零R_X(t)≤280。整t2/t半/K=t²+t+1各经原运输/余式norm闭；只X0付这些头，ν²/Gν/八源/c/κ/高K与位置均保，280只纯t，0程序。
 
-**4192/4197整个m0/X0：kB及真实Gram头已付，pure-A全厚必要基≤124。** [真N3/P3/六列Gram/位置源](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)保ν²及全部五步原差。实际第六列det旧单位，g=A+νB和Δ6 block保所有ν²/交项付detG5及G=(C−tB)²+4tFell；不单付F/ell。p/f与同K normal完整齐次二次保simple∞，原w/r导数和两全余商给非零R_A≤62（A4/mod7真表值2）。仅R_A∈J+(ν)，全平方普通返R_A²；必要纯A基≤124不计其它变量。4192 kB常数证书/4186纯t/八even及原高系数全部保正文归档，ν²不改ν0，0执行，续N4/尺度，整图未闭。
+**4192/4197/4199整个m0/X0：实际Gram/pure-A支持及真N4新相容。** [4197完整N3/P3/六列Gram](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)付kB、detG5/G，保全ν²与原normal二次/simple∞，非零R_A≤62平方原返/pure-A基≤124，不计其它变量。[4199同K双头/真N4](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-same-kernel-two-position-heads-and-true-fourth-N-scale-elimination.md)先用真实u/v、两Q误差的平方付K0 norm，再三完整余商及原germ恢复。四Gram与实际尺度付纯A Dpos，E/J只有共同cover；真N4保T4常数/完整N(T2)所有D交迹，−5同K常数和N2消a13，正乘消κλ²给C_A=tEJ·Tlow+bkB zell J4 DH。完整显示原N4/N2与各误差乘子只先J+(ν)，最后C_A²返J；E/J/ell/F等单头不倒、各零面厚度均保。4186纯t/八even和其它原高系数继续，0执行，整X0/m0/311未闭。
 
 **4180与4188：整个p=q=0已普通排除，q只在整个p0上付单位。** [4180完整低源付款与首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)给m/V/L、I+(p,q)=I+(p,δ)和首行零，保全P2/T1²/pqs射影cover。新[4188真P5与首jet对偶N完整普通1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)不用未刊915的新A/a/ell逆：p/q真实两chart普通恢复A0/∞，两个simple∞整面排除后sum x+y=S。原s/P2付J2/d2，完整Psc保首jet平方e1²；T6三次差商只用3V与有限逆，不选根/不倒ρ2。P3付alpha差，P5给ρ2d2²Hpos=U+原误差且U旧单位；实际hε含σγλ全部因子，完整BN(ε,Z)保κ(m−F)，真N4/N5与原K逆给Npos=0。Hpos=64Npos或−10Npos，明确终端(42)普通1，原q/均值/全nil和射影拼回均保。原物理A1不置0，未使用高系数不删除。一般p0只余q开图，仍未闭。
 

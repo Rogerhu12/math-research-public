@@ -91,3 +91,9 @@
 - 由真实第一矩和四点Vand恢复ci，其每个旧unit来源保epsilon；Δ0=ΣAB ci ki由实际a∞/Λ付款，Λ=h1/b∞、η=a∞/b∞都是真幅度坐标。全部gamma/Λ及归一U的四值恢复，rawm/T0/总和二和两个半权费用明列。原Ew/Pw全二次三次差给h*=3(X−Y/η)/2，原Δwt及epsilonk²付eta²−1；qη=(1−12X²)η²+16XYη+1−12Y²的三系数字面unit。完整Artin局部分量保二次/有限nil Newton一次/单位多项式零商，eta支撑Fitting保，权必要长度≤2位置长度。
 - 实际P9的旧k3³单位及完整P三次差恢复ζ=γw/Λ首一三次，只作同有限核的原运输，不重复旧尺度三次/另登记FIRST。故全部相对物理数据core≤3594240，χ0≤4608；实际共同Λ始终保为unit变量。N的G一次/Z二次、独立D/d/F费用、mR²、四mean的e/Dd/d²/Fd完整交项全随同一恢复，原P16/H11/四mean/五点/全部旧支持继续施，未称图空。
 - 4197实际pull/readba49bc50909479e759f08d85d8bc6a9bc35db3c9于05:34:34.037610，root7995/topic5fbd无差异；首推e4b5013189eaef5daeff1adf56fe38c2395e3e78于05:34:36.668209成功，run46583937288/job142425079487，topic194761228B/H9686/open30093。当前无数学运行。续平方列全原P的精确e0及nil提升候选（未预判）、m0X0全N4/ell0和p0 χ0完整高源；已成不播、冻尾不续，ISP未完成。
+
+2026-12-01 13:39 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4199刊stable全709稿2163027862d0f45ae7eb0d47110526a280be9cc6，17846B/709/SHAd2e42393784d13f17a0d4e6024046a6148a8eb2412ce84d2abe45a49b57d4fc8。root全读手核K0..4、r13+sb/2=−5、norm有限平方逆、三完整余商、双Q交边来源、真实germ全部α/β/ζ补偿、四Gram裸det与σ/γ尺度、N4极式及N2消a13、κ²N(T2)全部D迹；(37)/(39)/(41)逐式独推吻合。0程序/import/AST/pilot/FIRST。
+- 仅mraw0/νraw²0，先接4197实际Gram/rhoA原付款。原u/v和K0B*K0C−norm的两Q费平方付纯A norm，不反未知Norm；三首一余商保所有乘子。原齐次交边和实际κλ²给zell=tτE及DH=τJΔZ的J+(ν)费用；真实四Gram G=t²τ²Dpos加完整ν差，平方逆付纯A Dpos。1=[(E+2C)/D]E+[ΔZ J/D]J只共同cover，未付E或J单头。
+- 真实T4常数−a13−sA/2、N4=BN(T0,T4)+BN(T1,T3)+N(T2)全保；T1=−2pε不删。旧N2正乘消a13，原W4和同K−5消未知germ，κ²N(T2)完整Q2/U2/R0/RB/RC/TD所有交迹明列。正乘E/J两图头而不倒它们，C_A=tEJ Tlow+bkB zell J4 DH的显示原高/低返回(41)保全部epsilon4/2/ell；只先J+(ν)，按绑定nu差平方原返。ell0/E0/J0/F0/其它头零均保，旧R_A²/纯t/八even及其它高源不删。
+- 4198初推并发拒后立即实际pull --rebase/read19efbb61f62441a0288e401947042b53f22a9eac于05:36:59.683659，再查root7995/topic5fbd无差异，二推54ed35a512733b405cac62a25208ca32218d2bb3于05:37:02.186965成功；run46584233594/job142426062473，topic194830125B/H9668/open30026。无数学运行，成功不播/旧尾冻；续m0X0整ell0新完整候选、平方列整e0与nil提升候选、p0 χ0全残余，ISP未完成。

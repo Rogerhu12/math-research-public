@@ -1,0 +1,32 @@
+{
+  "number": 4199,
+  "message": "isp: derive full m-zero square-zero N4 compatibility with paid pure-position support and no head division (4199)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-Xzero-true-N4-scale-elimination-4199-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-Xzero-true-N4-scale-elimination-4199-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4199 m0/X0真N4/全N(T2)正乘消τ，C_A²普通返；K0 norm/Dpos实际付，纯A E/J仅共同cover。4197 detG5/G及R_A²保，pure-A≤124；kB已付/续ell0与余高源。4198 strictsum2 JΦ相对core≤3594240/χ0≤4608，共同Λ/原相容/外秩4续。4195 Fm整闭，a/A/q/J/F−m仅p0付，A2,-6高源续；4186/4181/4177保，4175闭/4171冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4192/4197整个m0/X0：",
+      "**4192/4197/4199整个m0/X0：实际Gram/pure-A支持及真N4新相容。** [4197完整N3/P3/六列Gram](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)付kB、detG5/G，保全ν²与原normal二次/simple∞，非零R_A≤62平方原返/pure-A基≤124，不计其它变量。[4199同K双头/真N4](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-same-kernel-two-position-heads-and-true-fourth-N-scale-elimination.md)先用真实u/v、两Q误差的平方付K0 norm，再三完整余商及原germ恢复。四Gram与实际尺度付纯A Dpos，E/J只有共同cover；真N4保T4常数/完整N(T2)所有D交迹，−5同K常数和N2消a13，正乘消κλ²给C_A=tEJ·Tlow+bkB zell J4 DH。完整显示原N4/N2与各误差乘子只先J+(ν)，最后C_A²返J；E/J/ell/F等单头不倒、各零面厚度均保。4186纯t/八even和其它原高系数继续，0执行，整X0/m0/311未闭。"
+    ]
+  ],
+  "indexEntry": "- **m0平方零面同K两头与真实N4的完整尺度消元** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-same-kernel-two-position-heads-and-true-fourth-N-scale-elimination.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-same-kernel-two-position-heads-and-true-fourth-N-scale-elimination.md)。真实u/v和双Q费用付K0 norm，原四Gram付纯A Dpos；E/J仅共同cover。完整N4、N(T2)与N2正乘消κλ²和a13，显示全部误差返新C_A²原成员，保ν²及每个零头/simple∞；无数学执行或整图空性声明。",
+  "logLines": [
+    "4199刊stable全709稿2163027862d0f45ae7eb0d47110526a280be9cc6，17846B/709/SHAd2e42393784d13f17a0d4e6024046a6148a8eb2412ce84d2abe45a49b57d4fc8。root全读手核K0..4、r13+sb/2=−5、norm有限平方逆、三完整余商、双Q交边来源、真实germ全部α/β/ζ补偿、四Gram裸det与σ/γ尺度、N4极式及N2消a13、κ²N(T2)全部D迹；(37)/(39)/(41)逐式独推吻合。0程序/import/AST/pilot/FIRST。",
+    "仅mraw0/νraw²0，先接4197实际Gram/rhoA原付款。原u/v和K0B*K0C−norm的两Q费平方付纯A norm，不反未知Norm；三首一余商保所有乘子。原齐次交边和实际κλ²给zell=tτE及DH=τJΔZ的J+(ν)费用；真实四Gram G=t²τ²Dpos加完整ν差，平方逆付纯A Dpos。1=[(E+2C)/D]E+[ΔZ J/D]J只共同cover，未付E或J单头。",
+    "真实T4常数−a13−sA/2、N4=BN(T0,T4)+BN(T1,T3)+N(T2)全保；T1=−2pε不删。旧N2正乘消a13，原W4和同K−5消未知germ，κ²N(T2)完整Q2/U2/R0/RB/RC/TD所有交迹明列。正乘E/J两图头而不倒它们，C_A=tEJ Tlow+bkB zell J4 DH的显示原高/低返回(41)保全部epsilon4/2/ell；只先J+(ν)，按绑定nu差平方原返。ell0/E0/J0/F0/其它头零均保，旧R_A²/纯t/八even及其它高源不删。",
+    "4198初推并发拒后立即实际pull --rebase/read19efbb61f62441a0288e401947042b53f22a9eac于05:36:59.683659，再查root7995/topic5fbd无差异，二推54ed35a512733b405cac62a25208ca32218d2bb3于05:37:02.186965成功；run46584233594/job142426062473，topic194830125B/H9668/open30026。无数学运行，成功不播/旧尾冻；续m0X0整ell0新完整候选、平方列整e0与nil提升候选、p0 χ0全残余，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-same-kernel-two-position-heads-and-true-fourth-N-scale-elimination.md",
+      "blob": "2163027862d0f45ae7eb0d47110526a280be9cc6",
+      "sha256": "d2e42393784d13f17a0d4e6024046a6148a8eb2412ce84d2abe45a49b57d4fc8"
+    }
+  ]
+}

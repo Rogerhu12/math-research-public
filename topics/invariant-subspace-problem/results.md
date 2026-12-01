@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **m0平方零面同K两头与真实N4的完整尺度消元** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-same-kernel-two-position-heads-and-true-fourth-N-scale-elimination.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-same-kernel-two-position-heads-and-true-fourth-N-scale-elimination.md)。真实u/v和双Q费用付K0 norm，原四Gram付纯A Dpos；E/J仅共同cover。完整N4、N(T2)与N2正乘消κλ²和a13，显示全部误差返新C_A²原成员，保ν²及每个零头/simple∞；无数学执行或整图空性声明。
+
 - **平方列有限位置之后：全真实权及五幅度相对值的有限普通核心** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-finite-position-actual-weight-and-five-relative-amplitude-ordinary-recovery.md)。实际矩/Vand/Δ0给gamma/Λ，原m与全矩差给权差线性恢复及三系数共同单位的η二次；完整Artin零头/nil准备保≤2倍。原P9和全部三次差接真实相对幅度，必要core≤3594240（χ0≤4608），共同Λ保留，完整N/H/四mean和所有定义同步；原相容未闭、0执行。
 
 - **m0平方零面：真实N3/P3、六列Gram普通付款与非零纯A平方来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)。保ν²全部线性费用，真实六列det单位经g=A+νB付五列Gram与G；同K完整normal二次保simple∞，两真导数余商定义非零R_A≤62。全原差给R_A²成员，纯A基≤124；不计其余变量/不称整图有限空，0执行。

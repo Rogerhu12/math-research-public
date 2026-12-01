@@ -7,11 +7,11 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 19efbb61f62441a0288e401947042b53f22a9eac（2026-12-01T05:36:59.683659+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4198.json)。
+- **最近实际 pull / 已读规则提交：** 3c87c3703cc2f1a927f4d81c6ec04972415adea8（2026-12-01T05:39:58.823258+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4199.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
 - **执行环境：** 无数学运行。4194唯一全成0.063878679s/0，27低身份/七原gcd8/S16成员/全返，成功不播；4190/4184/4170同，4171旧尾冻。私库05:00:40真pull/read7abce6dfaf53f165683ecbbfffcb6ad8be6bf996，新16已读/QUEUE准确；本地不可用，API/runner续。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-strict-sum2-relative-physical-core-4198-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-Xzero-true-N4-scale-elimination-4199-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4198 strictsum2 JΦ在4196全nil位置核上，真权eta二次全零头+实际相对gamma三次给core≤3594240/χ0≤4608；共同Λ保，原相容/外秩4续。4197 m0/X0真N3P3付detG5/G，R_A≤62平方全ν²原返/pure-A≤124，kB已付/续N4。4195 Fm整闭，a/A/q/J/F−m仅p0付，A2,-6高源续；4186纯t/4181/4177保；4175等边闭/4171冻。
+- 外均值5：4199 m0/X0真N4/全N(T2)正乘消τ，C_A²普通返；K0 norm/Dpos实际付，纯A E/J仅共同cover。4197 detG5/G及R_A²保，pure-A≤124；kB已付/续ell0与余高源。4198 strictsum2 JΦ相对core≤3594240/χ0≤4608，共同Λ/原相容/外秩4续。4195 Fm整闭，a/A/q/J/F−m仅p0付，A2,-6高源续；4186/4181/4177保，4175闭/4171冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
