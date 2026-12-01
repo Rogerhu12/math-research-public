@@ -1,0 +1,9 @@
+# Eighty-one accepted helical updates and the two interior-time maxima
+
+[Public run 46547386576](https://github.com/Rogerhu12/math-research-public/actions/runs/46547386576), job 142301608522 at commit `e23fb114cf5e1a6ce1d25e272b2c4284b09a370e`, accepted 81 working updates in 754 trials and 203 visits. Exclusive scientific time was 1,299,291,679,220 ns. The final coefficient SHA256 was `5c4952038012153b440277de1c24de64bb9498c1c9474cc04f9685beb1c171a4`. Artifact 15441435395 contains 74279 bytes, SHA256 `7141fac786b72e46f8c3b01b66ffe7135696540536924c9fd9061a1debcd806a`.
+
+The two final-time nets both gave relative Gram operator error 1.558246653. Their minimum relative eigenvalues were 0.3623695252 and 0.3558083920. The largest scaled curvatures were 1.957455499 and 1.953354414. Both nets attained a sphere ratio of 1.832443237 at `(2,-1,-.773705882352941,.176470588235294)` to `(2,-1,-.764705882352941,.185470588235294)`, positive normal sign. The finite short-chord integrations treated 128 and 157 true unordered arcs with both normal orders. Their four-to-eight-node maximum differences on four panels were $4.12\times10^{-8}$ and $6.61\times10^{-8}$, respectively. These differences measure quadrature agreement.
+
+The endpoint weighted binormal residuals were 0.8204608 and 0.8274127. The opposite global Frenet sign gave 2.573767 and 2.574711. Closed-ring center velocity residuals were 0.3876583 and 0.3749257. One material pair supplied a half-chord change of 0.2822351534. Its full contraction was below the 0.58 hypothesis in the quantitative image-separation result. The two binary registration bounds were 0.277396 and 0.277058.
+
+Across sampled times the maximum Gram error was 4.121195231 at 0.53. The maximum scaled curvature, 2.192211172, and sphere ratio, 2.042010384, occurred at 0.435. The endpoint improvements leave these intermediate shapes for the next step. No whole solution was accepted.
