@@ -121,3 +121,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1261 — 四个同一g0的真实空间精确带
 
 [R1261](results/R1261-a-spatial-closed-section-gives-four-exact-common-metric-bands-and-a-uniform-short-center-reserve.md)从显式空间闭截圈与四实际世界pose解完整一阶Gauss–Codazzi Cauchy系统，三Gram全精确、全v位置/架period及所有二jet均付。联合signed-normal product±.21和八真标签>.49覆盖四带非局部对；中心短化≥1.5e−5sin²t不含B²。共同宽仅为正且可极小；四纵gap、全闭reach/影像商仍未付。下一必须匹配这些真实bank及整相所有jets，允许改gap的同一个固定g而不允许逐相另g。
+
+## R1262 — 全闭同面积共形族的实际单函数余项
+
+[R1262](results/R1262-an-adjustable-radius-gives-a-closed-equal-area-conformal-movie-with-full-material-displacement.md)通过真实半径r(t)和同一个标记共形模、实际空间缩放与整torus材料图，得到F_t*e=µ_t g0，µ0=1且∫(µ−1)dA0=0。全D/reach/材料宏幅/影像非全等已付；混合项和两对角相同比率全域精确。尚须使真实函数µ逐点为1，未声称其接近1或同g精化已收敛。与R1261虽目标g0一致，实际物理接缝尚无匹配，不能自动粘合。

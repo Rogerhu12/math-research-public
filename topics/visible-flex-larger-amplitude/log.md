@@ -463,3 +463,9 @@ R1260 真实NFF后立即pull --rebase：2026-12-01T09:55:53.797761+00:00 @ ccc99
 R1261 实际普通CLI pull：2026-12-01T10:00:54.374862+00:00 @ 835fb8ed44f7f80394df0246f9f07123d2066e9b，立即核双README未变，随后独立commit/push；未声称完成。
 
 R1261 真实NFF后立即pull --rebase：2026-12-01T10:01:22.353440+00:00 @ 18fe02c631e9891e0d5a63bfc35c620c5ae44f87；双README即核未变，保上游后继续推。
+
+## R1262 — actual radius, global conformal registration and equal area
+
+完整10103B证明直接登记：能量模C_r>.64、真全相唯一r(t)、同marked双period和整面积缩放均付；四真正固定材料标签证明含所有E3，闭管与不全等保真。唯一共形因子µ的逐点消除仍是实际方程，mean1不冒全域容差或机器floor。独立普通CLI提交推后继续该物理修正。
+
+R1262 实际普通CLI pull：2026-12-01T10:01:33.305198+00:00 @ 8977550d8c647db7dbd2367cdcffb5d66a2e0c39，立即核双README未变，随后独立commit/push；未声称完成。

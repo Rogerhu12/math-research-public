@@ -91,3 +91,5 @@
 - [R1260](R1260-physical-motion-of-closed-longitudes-cancels-mixed-circulation-fixes-swept-area-and-decreases-shear.md) — true yaw and vertical motion of full longitudes pays both spatial periods, mixed circulation and swept area, with strict shear-energy decrease; local metric residual remains.
 
 - [R1261](R1261-a-spatial-closed-section-gives-four-exact-common-metric-bands-and-a-uniform-short-center-reserve.md) — four actual nonplanar exact-g0 bands, complete transverse periods, all second jets and a joint signed normal tube; longitudinal gaps remain.
+
+- [R1262](R1262-an-adjustable-radius-gives-a-closed-equal-area-conformal-movie-with-full-material-displacement.md) — closed equal-area conformal movie with full material displacement and reach; the true positive scalar factor must still become one pointwise.
