@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1808](results/R1808-original-Coleman-norm-all-eleven-unit-angles-and-double-Cartier.md)原有向W_c沿[−p]的真实Coleman范数以固定六挠参考校准；Newton无限迹逐项给整估值，j=p先归一再读三层AH，所有费马商和两次返回完整相消。原六角与五互补角共用一个H_*=(c−Φ(c))/p=hτ(P_*)及同一实际X盘的双Cartier微分；两相邻互补斜率的单位组合消H_*，得(10)的全剩余条件与一个原整数算术条件。保末槽q(p+1)−1、外系数/双逆Frobenius和真实r，不换全域p次本原；尚未证四指定点全素不相容。
+
 [R1807](results/R1807-original-all-height-derivatives-and-the-complete-Gross-Hopkins-rows-from-simple-Cartier-inputs.md)由1805的双Cartier与1798真负单极逐点比较，恢复全部SS的实际二次高度导数（含s=0）及canonical两臂；一阶Wronskian、三CM残数与有限对数重构完整物理f₂。CM留数锁λ=−1/3及pF_a=−A₁²，正阶转为全SS的Cauchy矩，六指定列只用前六矩。两个GH整括号的极部提升独立性在同一整数括号内付清，固定有理M首导、critical/两同号upper、全canonical残数及真实positive-p补合为(17)。仍须证某个实际总值非零，不以三角单位或独立矩代替。
 
 [R1806](results/R1806-original-five-complementary-Hilbert-angles-and-unit-common-lift-slope.md)同一W_c/W₁的五个互补权k=p+1−j（j2..6）有明确非零参考浅槽；原全域虚单位在唯一p位的临界Hilbert配对迫各AH整差O_k=0，不需该角色类群消失。完整Appell与双标架给参考常数并保真实kp/e+k返回。实支两相邻互补斜率满足β f′_{p−2}−c f′_{p−1}=1，故H★=βO_{p−2}−cO_{p−1}唯一锁同一算术位；E₂+2cH★和O₁−(1−ρ)H★为纯函数。不是旧纵坐标自配的重复；只给新必要条件，未以单位斜率推四整数值非零。
