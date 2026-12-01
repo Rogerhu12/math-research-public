@@ -1,6 +1,8 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-ramified-hexagonal-norm.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-weight-two-Steinberg-kernel.md)逐字保全部旧摘要、条件、零支及归档链。
+
+[R1773](results/R1773-original-weight-two-spherical-multiplicity-and-integral-Steinberg-kernel.md)直接在原权二V_m⊗ν局部系统计真重数：三个惯性不变维(d+2)/2、(d−1)/3、0，原2-spherical为n、special为n+1。原even整迹极限E₂=5−Tr(Fr₂²)在special为0、spherical为9−a₂²≠0、CM为9；整核Λ秩2g、R秩g且饱和。r_M=n时真乘子格J的E₂整核恰g，d₊2再杀原D仍至少g−3个有E₂Ω=0整whole提升的方向。正投影允许非零p项，Ny、G★和原I内整体/p均保；不由ambient类型冒认period活跃。
 
 [R1772](results/R1772-original-ramified-hexagonal-ray-norm-and-one-prime-class-group-detection.md)对六角无立方D的坏惰p，保原C的指数三及多个p位。完整射线范数不除其可能含p的次数，B_D/p真读d=(1−r/3)(p²−1)槽，两χ轴a=d+2及pa模e；整幂等二项积证p∤g_D时实η非p次幂。单辅助素把原χ类群、Kummer W及圆分三扩张逐一分开，以完整范数同余和主理想关系消同一Clχ，再反射回原ad⁰。给定mark最高恰min{s_T,⌊v_pj/3⌋}，好坏失败素合积同整除g_D；坏整数j存在本身不算失败。Sturm窗口p²>4√B仅留真v_pj=4或5，浅支与p|g_D未排。
 
@@ -10,7 +12,7 @@
 
 [R1769](results/R1769-varying-quartic-sextic-CM-full-ray-trace-and-product-of-exceptional-primes.md)对规范Gaussian平方自由D、hex无立方D，以真实完整ψ_D导子轨取B_D=Σx(Q)=f²Ω⁻²L_f(ψ̄_D²,2)。平移格角和与3+4cos+cos2正性自证边界值非零；同原Robert η的二阶首槽在p∤6D时检测指定χ。统一固定分母后C′B_D/radD∈O_K，其整基内容g_D非零；所有good惰p>37的实际类群/整层失败者共同整除g_D，包括不同F的整j非CM标记。素积界为R^1.5logR或D₁^4/3D₂^5/3logR，非逐p改进旧Sturm，更非绝对一致界；p|D在本篇保留。
 
-[R1768](results/R1768-original-negative-period-hyperplane-and-uniform-jet-separation.md)对原pure负period核K₋=ker([X^k]F^-1/2G^-5/2R)证明每个固定长度D的非零几何除子（含重根）均满评价，充分大界依赖D。四固定槽以辅助19手算Bezout证书已排单点，因此原r_M=n,d₊=1整whole分支无非零共同根；d₊0因原y_P∉pR本已空，不另记新排。一般若h=r_M−d₊，共同除子长D迫h≤n−1−D。∞负实支的对数端点与超任意幂平坦否定特征零有限Hankel秩，P¹紧性付对全部除子的同一有限窗。未排y0，未将D固定外推D~p，其余支的真Ny与共同δ仍须付。
+R1768原负period核对任意固定D几何除子（含重根）满评价，充分大界依赖D；辅助19四槽Bezout已排r_M=n,d₊1，d₊0本来为空。共同除子长D迫r_M−d₊≤n−1−D；不外推D~p、不排y0，其余真实Ny与共同δ仍开。完整证明与条件在全文/本次前态。
 
 R1765–1767固定CM及二扭的完整导子、真η类群反射与指定mark最高Tate层已付，固定参考不当全部四/六扭。四大域全层留(163,181)，整j该例外仅由既有导子界消去；d2保π⁵本原轨、BK e₂*=u/2、固定Gaussian/hex真平移首系。非整s1、变化高类数域及全部旧量词在本次前态和全文，未撤。
 

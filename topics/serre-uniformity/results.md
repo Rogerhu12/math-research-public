@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原权二2型精确重数与真whole的整special核**：[R1773](results/R1773-original-weight-two-spherical-multiplicity-and-integral-Steinberg-kernel.md)直接在原权二V_m⊗ν局部系统计真重数：三个惯性不变维(d+2)/2、(d−1)/3、0，原2-spherical为n、special为n+1。原even整迹极限E₂=5−Tr(Fr₂²)在special为0、spherical为9−a₂²≠0、CM为9；整核Λ秩2g、R秩g且饱和。r_M=n时真乘子格J的E₂整核恰g，d₊2再杀原D仍至少g−3个有E₂Ω=0整whole提升的方向。正投影允许非零p项，Ny、G★和原I内整体/p均保；不由ambient类型冒认period活跃。
+
 - **六角坏素的原高射线矩及一次真实辅助素消类群**：[R1772](results/R1772-original-ramified-hexagonal-ray-norm-and-one-prime-class-group-detection.md)对六角无立方D的坏惰p，保原C的指数三及多个p位。完整射线范数不除其可能含p的次数，B_D/p真读d=(1−r/3)(p²−1)槽，两χ轴a=d+2及pa模e；整幂等二项积证p∤g_D时实η非p次幂。单辅助素把原χ类群、Kummer W及圆分三扩张逐一分开，以完整范数同余和主理想关系消同一Clχ，再反射回原ad⁰。给定mark最高恰min{s_T,⌊v_pj/3⌋}，好坏失败素合积同整除g_D；坏整数j存在本身不算失败。Sturm窗口p²>4√B仅留真v_pj=4或5，浅支与p|g_D未排。
 
 - **Gaussian原坏p的满导子高槽与精确局部全局标记层**：[R1771](results/R1771-original-ramified-Gaussian-full-ray-moment-and-exact-marked-depth.md)对Gaussian平方自由D所含p，取实际二扭后好参照A_g，使整ρ_D=ρ_g[γ_g]^(−εe/4)且所有线性/射影塔同域；真f_D=p f_g。完整CRT轨给B_D/p的首槽c_(e/2)，原χ高读数在a=e/2+2、a′=e/2+2p。整幂等二项幂保全部尾，p∤a证真非p次幂，Rubin与反射消同一原类群。p∤g_D时指定mark最高恰min{s_T,⌊v_p(j−1728)/2⌋}，good/bad失败素合积仍整除g_D。bad整j非CM存在不直接算失败；真Sturm给p^ν≤4√B，若p²>4√B只余v_p(j−1728)=3，深支与p|g_D保留。
