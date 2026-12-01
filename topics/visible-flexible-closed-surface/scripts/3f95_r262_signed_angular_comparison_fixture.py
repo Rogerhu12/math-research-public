@@ -72,13 +72,15 @@ for diagonal in (True,False):
     parts=[(Q(i,16),Q(i+1,16)) for i in range(4,8)]
     data,lower=t.batch(5,parts)
     t.angular_fourth=True
+    t.direct_rayleigh=True
     cubic,cubic_lower=t.batch(5,parts)
     original,_=G.Gram.batch(t,5,parts)
     actual=dense(t,np.linspace(.25,.5,17))
     assert float(max(data))>=actual-1.e-14 and lower<=actual+1.e-14
-    assert np.all(cubic<=data) and float(max(cubic))>=actual-1.e-14 and cubic_lower==lower
+    assert np.all(cubic<=data) and float(max(cubic))>=actual-1.e-14
+    assert lower<=cubic_lower<=actual+1.e-14
     if diagonal:
         assert actual==.004 or abs(actual-.004)<1e-15
         assert abs(max(data)-.004)<1.e-11 and max(original)>.00599
-    cases.append([diagonal,actual,lower,float(max(data)),float(max(original)),float(max(cubic))])
+    cases.append([diagonal,actual,lower,float(max(data)),float(max(original)),float(max(cubic)),cubic_lower])
 print(json.dumps(cases, allow_nan=False))

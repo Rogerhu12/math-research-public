@@ -52,7 +52,69 @@ def cubic_angular_upper(coeff, largest, norm, degree, count, second_factor):
     return (I(np.max(cell, axis=2)) + rat(remainder)*whole_norm).h
 
 
+def point_rayleigh_lower(numerator, reference, error, receipt=None):
+    """Select point directions numerically and enclose their actual quotients."""
+    mid = lambda x: x.l + (x.h-x.l)/2
+    a, f, c = map(mid, numerator)
+    e, b, g = map(mid, reference)
+    det = e*g-b*b
+    if np.any(det<=0):
+        return Fraction(0)
+    trace = (g*a+e*c-2*b*f)/(2*det)
+    radius = np.sqrt(np.maximum(0., trace*trace-(a*c-f*f)/det))
+    roots = trace + np.copysign(radius, trace)
+    count = min(4, roots.size)
+    best = Fraction(0)
+    for index in np.argpartition(abs(roots).ravel(), -count)[-count:]:
+        site = np.unravel_index(index, roots.shape)
+        root = roots[site]
+        x, y, z = a[site]-root*e[site], f[site]-root*b[site], c[site]-root*g[site]
+        p, q = (y,-x) if abs(x)>abs(z) else (z,-y)
+        scale = max(abs(p),abs(q))
+        if not np.isfinite(scale):
+            continue
+        p,q = (I(float(p/scale)),I(float(q/scale))) if scale else (I(1),I(0))
+        w = [p.square(),2*p*q,q.square()]
+        form = lambda matrix: sum((u*v[site] for u,v in zip(w,matrix)),I(0))
+        actual = form(numerator)
+        roundoff = (w[0]+w[2])*rat(error)
+        low = max(float(actual.l),-float(actual.h))
+        denominator = form(reference)+roundoff
+        if denominator.l<=0:
+            continue
+        numerator_lower = (I(low)-roundoff).l
+        if numerator_lower<=0:
+            continue
+        quotient = I(numerator_lower)/I(denominator.h)
+        candidate = Fraction(float(quotient.l))
+        if candidate>best:
+            best = candidate
+            if receipt is not None:
+                receipt.update(node=list(map(int,site)),direction=[float(p.l),float(q.l)],
+                               lower_numerator=float(numerator_lower),
+                               upper_denominator=float(denominator.h),lower=str(best))
+    return best
+
+
 class SignedGram(G.Gram):
+    def witness(self, chart, radial):
+        if chart not in range(6) or not 0<=radial<=1:
+            raise ValueError('expected an unmarked subchart and a local coordinate in [0,1]')
+        center, e, g = self.intervals(chart,[(radial,radial)],False)
+        units = (e,(e*g).sqrt(),g)
+        reference = [x/u for x,u in zip(self.initial_residual,units)]
+        eta = I(np.max(G.spec(*reference).h))/rat(self.norm)
+        if eta.h>=1:
+            raise ArithmeticError('pointwise reference rank and phase error bound need refinement')
+        sl = slice(self.half_order-1,self.half_order+self.nt)
+        a = [x[sl]/u for x,u in zip(center,units)]
+        r = [shifted(x,(1,self.n),self.shifts)[sl]+int(k!=1)
+             for k,x in enumerate(reference)]
+        receipt = dict(chart=chart,local_radial=str(radial),angles=self.n,
+                       time_cells=self.nt,lower='0')
+        point_rayleigh_lower(a,r,3*self.endpoint_error,receipt)
+        return receipt
+
     def batch(self, j, intervals):
         midpoints = [((a+b)/2, (a+b)/2) for a,b in intervals]
         center, e_center, g_center = self.intervals(j, midpoints, False)
@@ -120,6 +182,12 @@ class SignedGram(G.Gram):
                                   center[2][sl]/g_center)
             lower = max(Fraction(0),Fraction(float(endpoint))-3*self.endpoint_error)
             lower /= Fraction(float(np.max(top.h)))
+            if getattr(self, 'direct_rayleigh', False):
+                center_units = (e_center,(e_center*g_center).sqrt(),g_center)
+                a = [x[sl]/u for x,u in zip(center,center_units)]
+                r = [x[sl]/u+int(k!=1) for k,(x,u) in
+                     enumerate(zip(reference_centers,center_units))]
+                lower = max(lower,point_rayleigh_lower(a,r,3*self.endpoint_error))
         point = float(np.nextafter(float(lower), -np.inf)) if lower else 0.
         return upper, point
 
@@ -137,8 +205,25 @@ def proof(args):
     obj.self_rank = True
     obj.threshold = Fraction(args.goal)
     obj.angular_fourth = getattr(args, 'angular_fourth', False)
+    obj.direct_rayleigh = getattr(args, 'direct_rayleigh', False)
     if not 0 < obj.threshold < 1:
         raise ValueError('positive relative error threshold below one required')
+    if getattr(args,'witness_row',None):
+        rows = []
+        for request in args.witness_row:
+            chart, radial = request.split(':')
+            rows.append((int(chart),Fraction(radial)))
+        def observer(gram):
+            points = [gram.witness(j,v) for j,v in rows]
+            return dict(points=points,point_lower=str(max(Fraction(p['lower']) for p in points)))
+        answer = dict(stage='enclosed-signed-fixed-metric-point-quotients',physical=physical,
+                      fixed_metric=ids['fixed_metric'],fixed_archive=ids['fixed_archive'],
+                      discovery_archive=ids['discovery_archive'],**observer(obj))
+        if getattr(args,'compare_parent',False):
+            parent = SignedGram(args.exterior,args.arc,native,args.angles,args.nt,
+                                reference_controls=native.controls)
+            answer['discovery_parent'] = dict(physical=native.physical,**observer(parent))
+        return answer
     with np.load(args.fixed,allow_pickle=False) as z:
         position = T.TwoArchivePosition(native,z['c'].copy(),physical)
     point = G.direct_check(obj,position)
@@ -148,6 +233,7 @@ def proof(args):
                       fixed_metric=ids['fixed_metric'],original_inputs=ids,
                       signed_fixed_metric_comparison=True,signed_threshold=str(obj.threshold),
                       angular_fourth=obj.angular_fourth,
+                      direct_rayleigh=obj.direct_rayleigh,
                       signed_source=G.D.rank.file_sha(__file__))
     return G.cover(obj,args.rad,args.levels,args.goal,identities)
 
@@ -161,4 +247,7 @@ if __name__ == '__main__':
         p.add_argument('--'+k,type=int,default=v)
     p.add_argument('--goal',required=True)
     p.add_argument('--angular-fourth', action='store_true')
+    p.add_argument('--direct-rayleigh', action='store_true')
+    p.add_argument('--witness-row', action='append', metavar='CHART:LOCAL_FRACTION')
+    p.add_argument('--compare-parent',action='store_true')
     print(json.dumps(proof(p.parse_args()),allow_nan=False),flush=True)
