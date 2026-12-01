@@ -403,3 +403,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 18:28:57 UTC，Astra-exact-fa7bea82-20261201：765B分析db38d7588b246bdb6babec221b8a0238818aa7fabcd1e3fb4ad8cc452ea46864；body/tail/outer 1212/1611/1470B，全文记完整SHA与端域。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
 
 - 2026-12-01 18:30:19 UTC，Astra-exact-fa7bea82-20261201：全3070格、2547 seams、两means/两个真physical波，531B SHA256 081d0e0aad63b872ee1fa77ea36ee0f0e1b66557537049d3a4579fcf918e9323。 18:25已发私库actual pull，18:28 executor再断前未收终态，目前unknown；18:29通过远端QUEUE确认仍为本会话进行中，恢复后核持久pull日志并重试。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
+
+- 2026-12-01 18:31:06 UTC，Astra-exact-fa7bea82-20261201：新1629B exact Fraction来源45caba3c856a2cc83727fdd02d504993a5dd993df860f97dfae9a96c5e6cc890；734B新全收据57df5c2b47c55864bd21490cea5afd1d7a58da1fff8c98cf95f2b0fae8fb1954，160-bit外向整数平方根。独立物理各row按同一A_L^-1代回；旧成功径向/传播未重算。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。

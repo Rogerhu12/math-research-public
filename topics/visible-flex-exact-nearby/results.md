@@ -568,3 +568,5 @@
 - [同一物理端态的完整缺陷与跨两根片的真比较输运](results/R313-single-end-state-defect-and-transported-comparison-on-the-negative-root-pieces.md)：证明同一N.3物理Cauchy的有符号双端Duhamel恒等，沿真2548两特征给续接全幅差与物质导数。完整原71自然窗含两次J、均值及整外端，给19741113.552469宽上界。
 
 - [全负外域两条真实未积分物理波与二阶原始误差](results/R323-two-physical-waves-and-the-complete-first-two-primitive-defect-on-the-negative-exterior.md)：3070真格和全部2547物理seam，未积分NRO两波构造显式双校正，I与Π各自分部至原标签二原始；全ordinary反流<13.260088，完整体与seam给宽上界。
+
+- [Joint physical source and transformed means after the actual low-head elimination](results/R333-joint-physical-source-and-mean-reception-after-the-actual-low-head-elimination.md)：同一物理density源完整Schur读<1.160421017、raw到真高<.860545006；R319保原99后高<.036003482、R322新整根<.004750207，两个真正mean均随低头消元一并计费。
