@@ -7,11 +7,11 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 6ea1e3ad80489b2073dbc5b8def86baa068f967d（2026-12-01T07:10:48.701717+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4212.json)。
+- **最近实际 pull / 已读规则提交：** 2990bd62d48935911bb83932307f262e59a36ecb（2026-12-01T07:33:54.952676+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4213.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 4207同源修stdin后全9 S12/八父行返：run46592651867/1.567829664s/0/23156KiB/51核，含4206空stdin总1.631894610s；[完整回执](notes/2026-12-01-unit311-chi-zero-nine-original-S12-complete-return-8542.json)，成功不播。终端失效，API小文本+Actions续；私库06:39:34真pull/reada656479e12b56c48b32f29832a8510a41934c035/规则不变/QUEUE准。旧数学冻尾保。
+- **执行环境：** 4207同源修stdin后全9 S12/八父行返，run46592651867/1.567829664s/0/51核；含首空stdin总1.631894610s，[完整回执](notes/2026-12-01-unit311-chi-zero-nine-original-S12-complete-return-8542.json)，成功不播。终端失效，API小文本+Actions续；私库07:30:19真pull/readb56647e1ebe53e0f2a44d797b603f8b9793a0868/规则不变/QUEUE准，07:22超时不计成功。旧冻尾保。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-pzero-actual-N4-position-4212-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-strictsum2-quartic-full-moments-4213-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4212全p0五germ/RC/Rell有费恢复，真N3/N4两位置源与两θ头cover给每A位置纤维≤18/两A≤36，仅相对低权；续高P4/P5/边/mean。χ仅全p0由4210付。4211全m0八源Y≤3，R+1条件14/56不闭；新11×4/330全源输入正写，ν仅全m0。4209 strictsum2两真图/同θ P/H续真实矩源；旧X0单位不迁、旧闭支/冻尾保。
+- 外均值5：4212全p0五germ/真N3/N4/两θ头给每A位置纤维≤18/两A≤36，仅相对低权；续高P4/P5/边/mean及新全七QQ(t)[m]。χ仅p0由4210付。4211全m0八源Y≤3/R+1条件14/56不闭；新330全源输入正写，ν仅m0。4213 strictsum2实际偶四次/三矩/同二次全31源，Nw普通norm非零，不付独立/有限/空；续全相容，旧闭支/冻尾保。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

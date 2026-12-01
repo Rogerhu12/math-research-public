@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二四邻图的偶四次实际谱、真实矩张量、同一二次全P/H/四mean与Nw普通必要式** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md)。完整814行纯证明将31实际系数留在同一二次环境，给全原尺度/定义差正反返回；固定K的Nw范数有原普通来源且模11全两共轭值9。保四标记根、全部nil与ρ三次，不宣独立、有限或排空；原全相容继续。
+
 - **311曲率零图的真实五germ恢复、完整N3/N4位置源与全厚度相对位置界** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md)。已证明同固定K上的四变量实际输入及全部普通费用；两θ覆盖、固定七系数unit与六次/三次环境给位置纤维每A≤18、两A≤36。保无穷远/nil/原尺度/全部高源，仅相对低权底，不称一般p0有限或排空。
 
 - **311零首均值面之四真PN可逆三次降阶、完整八源及条件R+1有限核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)。已证明四个完整原PN与mean的三角组合消Dj²，使全部八源Y≤3；保原操作数/逆/尺度。R+1整纤维经实际三系数primitive与非零七次必要式给纯核≤14、相对κ模块≤56，仅条件界，未称原面排空。

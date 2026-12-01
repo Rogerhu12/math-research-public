@@ -1,0 +1,40 @@
+{
+  "number": 4213,
+  "message": "isp: return full strict-sum-two P/H/means through actual quartic moments and ordinary Nw norm (4213)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-quartic-full-moments-4213-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-quartic-full-moments-4213-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4207同源修stdin后全9 S12/八父行返，run46592651867/1.567829664s/0/51核；含首空stdin总1.631894610s，[完整回执](notes/2026-12-01-unit311-chi-zero-nine-original-S12-complete-return-8542.json)，成功不播。终端失效，API小文本+Actions续；私库07:30:19真pull/readb56647e1ebe53e0f2a44d797b603f8b9793a0868/规则不变/QUEUE准，07:22超时不计成功。旧冻尾保。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4212全p0五germ/真N3/N4/两θ头给每A位置纤维≤18/两A≤36，仅相对低权；续高P4/P5/边/mean及新全七QQ(t)[m]。χ仅p0由4210付。4211全m0八源Y≤3/R+1条件14/56不闭；新330全源输入正写，ν仅m0。4213 strictsum2实际偶四次/三矩/同二次全31源，Nw普通norm非零，不付独立/有限/空；续全相容，旧闭支/冻尾保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4209原strictsum2有两真高头图、三实际极式迹相容及全P/H共同尺度返回。**",
+      "**4213原strictsum2的实际偶四次、同一二次全P/H/四mean与非零Nw普通式已成，整相容未闭。** [完整814行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md)沿[4209两真高头图/三极式/共同尺度](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md)，保D(H4)/D(H3E1)和第二图h4/e3全部nil。实际L=−I/2+Mv(4Me−CI)/(2B)有四标记值±3/(4hw),±3/(4kw)，首一gL=L4−σL²+π；π/DL/gL(±3/2)只旧单位，JL=2σ−5由旧Ew/Pw恢复。权ai=1/4+3/(8Li)、完整regular weighted trace和三矩同时保实际K/点/幅度。旧零点普通式给U0=1+t(2L²−σ)(L−1/2)，qt=t²−4/(DLJL)；Γ0=U0/κi，真实s=m/γw及χ=γw6/m3，全16P/11H/4mean在同一free2保31个a+tb，不把系数分别设零。固定W(k³)=1恢复χ*，保整ρ³=χ*、实际γw及全部旧支撑；全原P/H/四mean正反、半权/迹/m/U/Gram/R/尺度差逐项返回。真实Nw保2N=n0+tn1+qtQw，其中Qw含−FG0/h0；正乘d0²Πκ给A+tB，普通必要式Ncal=d0A²−4B²有完整原来源。固定K六边模11两共轭给Ncal=9，严格非恒零；不证与旧Jpos独立、不证位置有限或原图空。旧E4/J*/Nw/62列与尺度三次去重，旧闭JΦ不重开，0数学执行；续同点全P/H/mean。"
+    ],
+    [
+      "**已关闭JΦ的历史必要核保留，不再研究该面。**",
+      "**已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。"
+    ]
+  ],
+  "indexEntry": "- **严格总和二四邻图的偶四次实际谱、真实矩张量、同一二次全P/H/四mean与Nw普通必要式** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md)。完整814行纯证明将31实际系数留在同一二次环境，给全原尺度/定义差正反返回；固定K的Nw范数有原普通来源且模11全两共轭值9。保四标记根、全部nil与ρ三次，不宣独立、有限或排空；原全相容继续。",
+  "logLines": [
+    "4213纯证adcded4238736cb23fde50559befcd435be4def8，21998B/814/SHA82b8356097e0e23cc9b235e40fe0afb8ddbe094857137f0404889a13e7c1470b；root全读814，独核真实矩N/四mean、χ*双向、全尺度和定义误差、Nw未商−F0 qt/h0及普通范数(45)正号；六边模11系数/两和/两共轭9全手核。0数学执行，非程序/import/AST/pilot，无强制独立审核门。",
+    "同4209实际Mv/Me恢复L的±3/(4hw),±3/(4kw)与偶四次gL；四旧权ai=1/4+3/(8Li)、τ(1,L,L²,L³)及三真实矩同时变。旧4c001零点来源与ε半权差全还，JL仅原Ew/Pw付款，U0=1+tZ/qt=t²−4/(DLJL)保整二次；Γ0=U0/κ实际K边，非自由Gram。全16P/11H/4mean保31个a+tb及真实理想倍数，不拆系数零。χ*由W(k³)=1，ρ³与γw、m=γw²/ρ全还；不倒未知norm。",
+    "原Nw从六实际K边给n0+tn1+qtQw，Qw保−FG0/h0；正清d0²Πκ的A+tB得到Ncal=d0A²−4B²及原Nw/qt普通来源。固定有理四谱/四点及所有旧单位模11可用，全部六边保两q共轭2N=3、norm9，Ncal9严格非恒零。与旧J*/E4/Nw/Jpos/62列和尺度六次去重，不声称独立/位置有限/图空；下一全原相容继续。",
+    "4212已推main0699c7606e6b94dd77b176fea3715b8171d7a36e/07:10:50.795331，run46596233098/job142465931932；NFF后立即rebase再push成功，最后真pull/read6ea1e3ad80489b2073dbc5b8def86baa068f967d/07:10:48.701717两README无差，题195827063B。私库0720 run46597402981/job142469861626于07:22实际pull超时150s不计成功；退避后0730 run46598860230/job142474718325真pull07:30:19.009294/readb56647e1ebe53e0f2a44d797b603f8b9793a0868，根ed9无差、QUEUE本会话状态准确/只读无改。两新输入m0全330与p0全七仍静写，普通ISP未完。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md",
+      "blob": "adcded4238736cb23fde50559befcd435be4def8",
+      "sha256": "82b8356097e0e23cc9b235e40fe0afb8ddbe094857137f0404889a13e7c1470b"
+    }
+  ]
+}
