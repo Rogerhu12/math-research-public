@@ -674,3 +674,5 @@
 - [旧完整rim严格帽内距障碍](results/R938-narrow-horizontal-rims-force-short-intrinsic-cap-paths-on-the-new-bonnet-sphere.md)。
 
 - [两整环全时Gram真法向下降](results/R938-genuine-normal-motions-strictly-decrease-the-whole-time-uniform-gram-defect-on-both-rings.md)。
+
+- [整转十四图后径向真9](notes/2026-12-01-r938-nine-actual-radial-deformations-of-the-fourteen-wave-rolling-sphere.md)。

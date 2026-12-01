@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:35:41 UTC / 3b036b62060dcdd6294107857ba4516a307dd5b1**。
-私库最近实际终端 pull 为 **2026-12-01 23:35:40 UTC / afeac6db64e3808dc9b5666363b4628e22604887**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:35:45 UTC / 062ec6fd87a5861da554ff8321bab669b16bb75f**。
+私库最近实际终端 pull 为 **2026-12-01 23:35:45 UTC / 97aa1ec1e08bc335d4916852fd9abe7ab940ac98**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -61,7 +61,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 官15450586358；三模型原q/246矩/各独费和两幅严证保note，g/reach仍开。
 
-[整转十四图真1](notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md) 46739492763/15539578467，新2529241724339ns、1/90/15，map26b1b789。η.78385552@.93/κ*.06 3.174874/球3.039230；末移0、D≤.6、严材>.20472/像>.07363。原11和九矩/各费保，继续真十四图。
+[整转十四图后径向真9](notes/2026-12-01-r938-nine-actual-radial-deformations-of-the-fourteen-wave-rolling-sphere.md) 官15550545048/new2727066571023ns，9/102/20/mapba5cfb7e。η.786857/κ工作3.100154/球2.988433，九全局bilip图及两幅严保；原各q/费保note，全g/reach未成。
 
 ## R938独立螺旋g：真实101及两种时间场
 
