@@ -136,6 +136,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H102同刚姿双核](results/R935-two-contact-neighborhoods-replaced-by-one-properly-placed-copy-of-the-actual-central-material.md)：H97四真态旧g8d119a6e，Z=Y+v[1−∏(1−wi)](QX+c−Y)。双开核真Gram、两主κ、两序双号球全等同一真实X；过渡C²窗两导、两独立端D/幅另实读，不能借中央全reach。
 
+- [C双差真各1](notes/2026-12-01-r940c-two-measured-macro-surfaces-after-the-two-integrable-physical-differences.md)：15523554889/1633050582228ns，85_30η.869945/κ样3.001208/浮材.134967，47_15η1.216569/κ1.974854/浮材.097889；正ball与整像弦0均未过。保原大幅亲体为独立同量实体候选，不能用改善曲率掩掉材幅退缩。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
