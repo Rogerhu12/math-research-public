@@ -276,7 +276,13 @@ def dispatch(bound,next_phase,parent_phase,config):
         "root_run":bound["root_run"],"phase":next_phase,
         "parent_phase":parent_phase,"parent_run":bound["workflow_run"],
         "parent_attempt":bound["workflow_attempt"]}}
-    status,_=api("actions/workflows/"+workflow+"/dispatches",payload)
-    if status!=204:raise RuntimeError("Actual continuation dispatch failed with "+str(status))
+    status,body=api("actions/workflows/"+workflow+"/dispatches",payload)
+    if status not in (200,204):
+        raise RuntimeError("Actual continuation dispatch failed with "+str(status))
+    # Current API versions return 200 with the created run identity; older
+    # versions returned 204. Preserve what actually returned, without inventing
+    # a started child, PID, or a run ID for an empty legacy response.
+    returned_run=(body.get("workflow_run_id") if isinstance(body,dict) else None)
     return {"http_status":status,"payload":payload,"actual_dispatched_utc":utc(),
-            "topic_completion_claimed":False}
+            "actual_response_body":body,"returned_workflow_run_id":returned_run,
+            "child_started_claimed":False,"topic_completion_claimed":False}

@@ -51,9 +51,9 @@
     },
     {
       "path": ".github/administrative/visible-larger-run157/run157_admin.py",
-      "git_blob_sha": "58a857bf058dde4af42a43e06440601c11436e4b",
-      "bytes": 16801,
-      "sha256": "939ce2127100d676f204e29409b2cbdfad94e489df00bb55e259cd990e82fae3"
+      "git_blob_sha": "bb81be60866d3f2375afc29f5828abaa401e1228",
+      "bytes": 17243,
+      "sha256": "f095d577d414ad53b3b9856c925ca95e130588fdf4cf47ad74d9f6932427e080"
     },
     {
       "path": ".github/administrative/visible-larger-run157/run157_producer.py",
@@ -87,7 +87,7 @@
     }
   ],
   "scientific_topic_bytes": 147960,
-  "administrative_file_bytes": 87627,
+  "administrative_file_bytes": 88069,
   "source_publication": "All entries are complete small UTF-8 files. These detached blobs do not alter a ref. Root publishes them by ordinary partial clone, pull, commit and non-force push, keeping all required original scientific inputs in the topic.",
   "first_dispatch": {
     "workflow": ".github/workflows/visible-larger-run157-curved-caps.yml",
@@ -116,5 +116,6 @@
     "All numerical statuses remain below topic completion. Continuous geometry, true same-input machine-floor refinement and noncongruence proofs remain mandatory."
   ],
   "science_started": false,
-  "topic_complete": false
+  "topic_complete": false,
+  "current_dispatch_protocol": "Accept current HTTP 200 with actual workflow_run_id or legacy HTTP 204; preserve the actual response without inventing a started process."
 }
