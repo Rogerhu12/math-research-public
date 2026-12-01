@@ -46,8 +46,24 @@ class Tensor:
         return (self.u@b).reshape(nr*nu,-1)
 
 
-def grid(arc,n,k,dr,du,ns,mode):
+def grid(arc,n,k,dr,du,ns,mode,shoulder_nodes=0):
     special=[arc.half.mid,arc.length-arc.half.mid] if hasattr(arc,'half') else []
+    if shoulder_nodes:
+        # Resolve the full flat return, including exact trace-extrapolation
+        # knees and the actual narrow curvature site from the parent.
+        if not hasattr(arc,'half'):
+            raise ValueError('flat shoulder refinement belongs to the outer return')
+        count=int(shoulder_nodes)
+        rb=arc.half.rb
+        rr=np.unique(np.r_[np.linspace(rb,1.12,count+1),
+                           rb+(1.12-rb)*(np.arange(count)+dr)/count,
+                           1.12-.12*.13160714285714287, 1.12-.12*.13425,
+                           rb+np.array([.0045,.0075,.009,.0125,.015,.02,.025,.03,.035,.042,.045,.06,.063])])
+        sr=arc.half.flat_s(rr[(rr>=rb)&(rr<=1.12)])
+        wr=arc.half.outer_s(np.unique(np.r_[0.,.045,.06,.08425,.19642857142857142,
+                            .25*(np.arange(count)+dr)/count]))
+        front=np.r_[sr,wr]
+        special=np.r_[special,front,arc.length-front]
     s=np.unique(np.r_[0.,arc.length/2,arc.length,special,arc.length*(np.arange(n)+dr)/n])
     u=2*np.pi*(np.arange(k)+du)/k
     g=D.Q.Grid.__new__(D.Q.Grid)
@@ -71,7 +87,7 @@ def checkpoint(path,c,identity,step,done):
     temp.replace(path)
 
 
-def fit(parent,out,folder,kind,ns,mode,nphase,steps,reg):
+def fit(parent,out,folder,kind,ns,mode,nphase,steps,reg,shoulder_nodes=0):
     producer=D.C.sha(__file__)
     material=D.W.material(*D.W.witnesses(parent))
     sets=((51,73,.19,.43),(61,85,.66,.23),(71,97,.41,.77),(83,113,.736,.891))
@@ -80,7 +96,7 @@ def fit(parent,out,folder,kind,ns,mode,nphase,steps,reg):
     for ti,t in enumerate(np.linspace(0,1,nphase)):
         arc=D.W.Through(parent,t) if kind=='outer' else D.K.Arc(parent,t)
         identity=json.dumps([producer,parent.physical,parent.original.metric_id,kind,ns,mode,
-                             nphase,steps,float(reg).hex(),ti],separators=(',',':'))
+                             nphase,steps,float(reg).hex(),shoulder_nodes,ti],separators=(',',':'))
         path=folder/f'phase-{ti:02d}.npz'
         c=np.zeros(((ns-1)*(2*mode+1),3));first=0
         if path.exists():
@@ -91,7 +107,7 @@ def fit(parent,out,folder,kind,ns,mode,nphase,steps,reg):
                 if bool(record['done']):
                     coeff.append(c)
                     continue
-        sets_here=[grid(arc,n,k,a,b,ns,mode) for n,k,a,b in sets]
+        sets_here=[grid(arc,n,k,a,b,ns,mode,shoulder_nodes) for n,k,a,b in sets]
         original=D.scores(np.zeros_like(c),sets_here)
         current=D.scores(c,sets_here)
         kcap=max(2.703,original[1]+2e-6)
@@ -126,14 +142,15 @@ def fit(parent,out,folder,kind,ns,mode,nphase,steps,reg):
             checkpoint(path,c,identity,step+1,False)
             D.report('tensor-return-accepted',phase=float(t),step=step+1,fit=current.tolist(),
                      alpha=alpha,direction=name,normal_residual=res)
-        independent=grid(arc,97,139,.327,.634,ns,mode)
+        independent=grid(arc,97,139,.327,.634,ns,mode,shoulder_nodes)
         D.report('tensor-return-phase-observer',phase=float(t),fit=current.tolist(),
                  independent=D.scores(c,[independent]).tolist())
         coeff.append(c);checkpoint(path,c,identity,steps,True)
         del sets_here,independent
     np.savez_compressed(out,c=np.stack(coeff),parent=parent.physical,g=parent.original.metric_id,
         kind=kind,source=D.C.sha(D.__file__),normal=D.C.sha(D.H.__file__),
-        producer=producer,spans=ns,modes=mode,maximum_steps=steps,regularizer=reg)
+        producer=producer,spans=ns,modes=mode,maximum_steps=steps,regularizer=reg,
+        shoulder_nodes=shoulder_nodes)
     return D.Family(parent,out)
 
 
@@ -144,12 +161,13 @@ if __name__=='__main__':
     p.add_argument('--cache',type=Path)
     p.add_argument('--previous',type=Path,nargs='*',default=[])
     p.add_argument('--kind',choices=('outer','center'),default='outer')
+    p.add_argument('--shoulder-nodes',type=int,default=0)
     p.add_argument('--fit',type=int,nargs=4,default=[14,6,5,7])
     p.add_argument('--grid',type=int,nargs=3,default=[57,109,15])
     o=p.parse_args();base=B.Family(o.field,o.exterior,cache=o.cache)
     for previous in o.previous:
         base=D.Family(base,previous)
-    child=fit(base,o.out,o.work,o.kind,*o.fit,2e-7)
+    child=fit(base,o.out,o.work,o.kind,*o.fit,2e-7,shoulder_nodes=o.shoulder_nodes)
     D.report('tensor-return-closed-child',physical=child.physical,archive=D.C.sha(o.out),
              parent=base.physical,g=base.original.metric_id,material=D.W.material(*D.W.witnesses(child)))
     D.C.complete(child,*o.grid)
