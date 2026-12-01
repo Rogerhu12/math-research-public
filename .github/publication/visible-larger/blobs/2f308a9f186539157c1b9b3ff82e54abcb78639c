@@ -1,0 +1,1013 @@
+{
+  "schema": "completed-reproducible-scientific-outputs-root15-retirement-v1",
+  "classification": "Run157 three naturally completed F1/F2/F3 A1 quadrature reports; reproducible derived scientific outputs under root README15, with original failure result and all real source/parameters/parents preserved.",
+  "authority": {
+    "repository": "Rogerhu12/math-research-public",
+    "root_readme": {
+      "path": "README.md",
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+      "clause": 15
+    },
+    "topic_readme": {
+      "path": "topics/visible-flex-larger-amplitude/README.md",
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "rule_scope": "Completed output with full retained source/parameters/analytical initial data, actual terminal run, independent complete numerical state ancestry and reachable original full Git output. No scientific replay or test is a new admission condition."
+  },
+  "basis": {
+    "main": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+    "root_tree": "c2b61baa58db52b92d41f0818375d41b91cc9902"
+  },
+  "delete_entries": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F1-A1.json",
+      "expected_bytes": 88402,
+      "expected_git_blob_sha": "393db4dfc4fe14bfe896f6e9b8ba07d76a4e08b6",
+      "expected_sha256": "00e74afb65859ddad7b5c346ff2e712e2741509333f08db158340eb81123239d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F2-A1.json",
+      "expected_bytes": 88419,
+      "expected_git_blob_sha": "8140c8a7918fbd16c5edb1c2feb7c7baef7f3765",
+      "expected_sha256": "eaae3549def19e9356e9cec419950f819a347412815a61e22142494dac1e15c1"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F3-A1.json",
+      "expected_bytes": 88406,
+      "expected_git_blob_sha": "2d9a533138eafe0f9b577824cdc082a62357c0b7",
+      "expected_sha256": "beb3bd6efdf57d25de002bbe6b7492163374389f13c4ab84a408bdc536fb7d65"
+    }
+  ],
+  "ordinary_cli_files": [
+    {
+      "role": "complete Run157 ended A1 report generation and exact history manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json",
+      "name": "2026-12-01-run157-completed-a1-reports-manifest.json",
+      "bytes": 33932,
+      "sha256": "586f5f1d2a1253f6a6c1f8ace911d57b24fb0678dfa99f06159f2be273140bce",
+      "git_blob_sha": "61b4b80801fd486648a229790093b0ed7c2b4fd9"
+    },
+    {
+      "role": "whole exact historical Run157 three-report reader; no scientific execution",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py",
+      "name": "restore_run157_completed_a1_reports.py",
+      "bytes": 3378,
+      "sha256": "a875945f6528ec751afb8eebdafa8237a49d261d67ba14e486e7c93ea24729f7",
+      "git_blob_sha": "815f4ace466901212b8d5bb056f334b84880bf2b"
+    },
+    {
+      "role": "Run157 ended three-report qualification and whole history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-retirement.md",
+      "name": "2026-12-01-run157-completed-a1-reports-retirement.md",
+      "bytes": 8626,
+      "sha256": "52dfbd7ebd7a0698473fa6f39aafde560c468a37aa208ca3efc7f0112132439a",
+      "git_blob_sha": "427ed4384b3c5101ef6df754c7bf1728c59fcf0b"
+    }
+  ],
+  "complete_source_closure": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_world_geometry.py",
+      "role": "unchanged complete original scientific source/parameters/contract/request",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 30838,
+        "git_blob_sha": "b0811e868f2ed223ec14f0a4198cc0ad37920d74",
+        "sha256": "ed30dbd6023d08a8efc55ccfe487aea2824590c961bb3dbe8ca1b12ccef86206"
+      },
+      "fixed": {
+        "commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+        "bytes": 30838,
+        "git_blob_sha": "b0811e868f2ed223ec14f0a4198cc0ad37920d74",
+        "sha256": "ed30dbd6023d08a8efc55ccfe487aea2824590c961bb3dbe8ca1b12ccef86206"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_joint_solver.py",
+      "role": "unchanged complete original scientific source/parameters/contract/request",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 28088,
+        "git_blob_sha": "d9ef82740df166270173b3c56252c1528e1e9d70",
+        "sha256": "6e572d1a53455b6b0230085d305da9d6f1a64ee021f85204bf808febed2e7521"
+      },
+      "fixed": {
+        "commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+        "bytes": 28088,
+        "git_blob_sha": "d9ef82740df166270173b3c56252c1528e1e9d70",
+        "sha256": "6e572d1a53455b6b0230085d305da9d6f1a64ee021f85204bf808febed2e7521"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_world_audit.py",
+      "role": "unchanged complete original scientific source/parameters/contract/request",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 44842,
+        "git_blob_sha": "5a64327cc8fcaaeb5aba8cbb9885418dcff86515",
+        "sha256": "6c2df517ce1f6f0925ca4e691cdb43fc718ad6edba2b67c8c7fa387f4f904212"
+      },
+      "fixed": {
+        "commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+        "bytes": 44842,
+        "git_blob_sha": "5a64327cc8fcaaeb5aba8cbb9885418dcff86515",
+        "sha256": "6c2df517ce1f6f0925ca4e691cdb43fc718ad6edba2b67c8c7fa387f4f904212"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-joint-frozen-metric.md",
+      "role": "unchanged complete original scientific source/parameters/contract/request",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 28838,
+        "git_blob_sha": "4776df6d93d905300aae54791494406d14f5c954",
+        "sha256": "aa02c57e5144e5769630e9f2709b60894dd735f799ee0d9cd0b6b33e2eb81c38"
+      },
+      "fixed": {
+        "commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+        "bytes": 28838,
+        "git_blob_sha": "4776df6d93d905300aae54791494406d14f5c954",
+        "sha256": "aa02c57e5144e5769630e9f2709b60894dd735f799ee0d9cd0b6b33e2eb81c38"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-parameters.json",
+      "role": "unchanged complete original scientific source/parameters/contract/request",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 10819,
+        "git_blob_sha": "e64ee00f3b20ca6f126fd73049c5566cd26498a7",
+        "sha256": "497bb5f8c1fb338b515682e91d4d06762d929fc96d9861ee113feacdce773c33"
+      },
+      "fixed": {
+        "commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+        "bytes": 10819,
+        "git_blob_sha": "e64ee00f3b20ca6f126fd73049c5566cd26498a7",
+        "sha256": "497bb5f8c1fb338b515682e91d4d06762d929fc96d9861ee113feacdce773c33"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json",
+      "role": "unchanged complete original scientific source/parameters/contract/request",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 4535,
+        "git_blob_sha": "26744c83ed870f9f23e2740790f594342bf3ae0c",
+        "sha256": "c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8"
+      },
+      "fixed": {
+        "commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+        "bytes": 4535,
+        "git_blob_sha": "26744c83ed870f9f23e2740790f594342bf3ae0c",
+        "sha256": "c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8"
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-admin-config.json",
+      "role": "unchanged actual A2 administrative execution/recovery provenance; not a scientific input",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 1994,
+        "git_blob_sha": "bd6aacac61fe015081e536a4d202237299726030",
+        "sha256": "eef40bb05fa31ee1e2dec89da20a17948d0561f371960b552d02315f94904951"
+      },
+      "fixed": {
+        "commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "bytes": 1994,
+        "git_blob_sha": "bd6aacac61fe015081e536a4d202237299726030",
+        "sha256": "eef40bb05fa31ee1e2dec89da20a17948d0561f371960b552d02315f94904951"
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_admin.py",
+      "role": "unchanged actual A2 administrative execution/recovery provenance; not a scientific input",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 19520,
+        "git_blob_sha": "9773c6551faeda08e01cdcd43ff244aa21985881",
+        "sha256": "a010a2a6abaf33534f00c51984306e7c297b98e5db4426ef0a4a6bc424030f6c"
+      },
+      "fixed": {
+        "commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "bytes": 19520,
+        "git_blob_sha": "9773c6551faeda08e01cdcd43ff244aa21985881",
+        "sha256": "a010a2a6abaf33534f00c51984306e7c297b98e5db4426ef0a4a6bc424030f6c"
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_after_upload.py",
+      "role": "unchanged actual A2 administrative execution/recovery provenance; not a scientific input",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 17692,
+        "git_blob_sha": "61c6cfb413aa3bfbdc211e33395cf86208a90f79",
+        "sha256": "c5967ce1565115a63927fd078a648a9fbd474f55df5f2a5e67a2d504e6fc4497"
+      },
+      "fixed": {
+        "commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "bytes": 17692,
+        "git_blob_sha": "61c6cfb413aa3bfbdc211e33395cf86208a90f79",
+        "sha256": "c5967ce1565115a63927fd078a648a9fbd474f55df5f2a5e67a2d504e6fc4497"
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_producer.py",
+      "role": "unchanged actual A2 administrative execution/recovery provenance; not a scientific input",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 18601,
+        "git_blob_sha": "739f23daaea8e8a91ac2dcde4e51c0129f33d1c4",
+        "sha256": "f2caac83bad352a3d62bece5a5f89db91af9bdd17b951d8ccac7d6e900f1dd8c"
+      },
+      "fixed": {
+        "commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "bytes": 18601,
+        "git_blob_sha": "739f23daaea8e8a91ac2dcde4e51c0129f33d1c4",
+        "sha256": "f2caac83bad352a3d62bece5a5f89db91af9bdd17b951d8ccac7d6e900f1dd8c"
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_recover_original_uploads.py",
+      "role": "unchanged actual A2 administrative execution/recovery provenance; not a scientific input",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 22574,
+        "git_blob_sha": "82d8a3ed19837ccee4bc9d90250de844fa60121e",
+        "sha256": "21577c9d4f181035cfc16185dae3fa4cbc13ae1d2a9c977478f0f797d63a2111"
+      },
+      "fixed": {
+        "commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "bytes": 22574,
+        "git_blob_sha": "82d8a3ed19837ccee4bc9d90250de844fa60121e",
+        "sha256": "21577c9d4f181035cfc16185dae3fa4cbc13ae1d2a9c977478f0f797d63a2111"
+      }
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_topic_metadata_census.py",
+      "role": "unchanged actual A2 administrative execution/recovery provenance; not a scientific input",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 10399,
+        "git_blob_sha": "b8f18e62985439097693e9f513268fd03b524ae9",
+        "sha256": "502ebee0268e86102b1d4325e3bfe7e7c51029aca84ac54775f8b8fe0c71159e"
+      },
+      "fixed": {
+        "commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "bytes": 10399,
+        "git_blob_sha": "b8f18e62985439097693e9f513268fd03b524ae9",
+        "sha256": "502ebee0268e86102b1d4325e3bfe7e7c51029aca84ac54775f8b8fe0c71159e"
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run157-curved-caps.yml",
+      "role": "unchanged actual A2 administrative execution/recovery provenance; not a scientific input",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 17043,
+        "git_blob_sha": "46a9f871c0ea0cf5ebeb09451ea45540f5d21aad",
+        "sha256": "f74fb2a1108a11b5ff3b9df99a843b8d40017995ce4c4e6c7b4195137e88cc52"
+      },
+      "fixed": {
+        "commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "bytes": 17043,
+        "git_blob_sha": "46a9f871c0ea0cf5ebeb09451ea45540f5d21aad",
+        "sha256": "f74fb2a1108a11b5ff3b9df99a843b8d40017995ce4c4e6c7b4195137e88cc52"
+      }
+    }
+  ],
+  "parameter_inventory": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-parameters.json",
+    "current": {
+      "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+      "bytes": 10819,
+      "git_blob_sha": "e64ee00f3b20ca6f126fd73049c5566cd26498a7",
+      "sha256": "497bb5f8c1fb338b515682e91d4d06762d929fc96d9861ee113feacdce773c33"
+    },
+    "fixed": {
+      "commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "bytes": 10819,
+      "git_blob_sha": "e64ee00f3b20ca6f126fd73049c5566cd26498a7",
+      "sha256": "497bb5f8c1fb338b515682e91d4d06762d929fc96d9861ee113feacdce773c33"
+    },
+    "parameter_location": "The unchanged complete10819-byte original scientific parameter JSON remains at its original topic path. Full original scientific literal values remain in the whole three source files and contract/request."
+  },
+  "hardcoded_parameter_blocks": {
+    "authority": "Every complete original literal remains in the unchanged full scientific source and parameters; no scientific value dictionary or shorter replacement is introduced.",
+    "original_environment": {
+      "python": "3.12.14",
+      "dtype": "IEEE-754 float64",
+      "maximum_torch_blas_threads": 4,
+      "pip_arguments": [
+        "numpy==1.26.4",
+        "scipy==1.13.1",
+        "torch==2.5.1+cpu",
+        "matplotlib==3.9.2",
+        "--extra-index-url",
+        "https://download.pytorch.org/whl/cpu"
+      ],
+      "installation_record": "Actual pip --report retains download URLs and whole wheel hashes; actual package versions are also saved by each scientific stage."
+    },
+    "budget": "Twelve full D1/D2/D3 designs96/128/160 with Krylov64/96/128; one complete-parent freeze; three same-g F1/F2/F3 refinements160/192/224 and Krylov160/192/224; original32-step checkpoint boundaries only; complete3x33 A1+65 A2+17 all-ordered-pair times and five whole material meshes.",
+    "scientific_source_identity_and_manifest": "The original audit and retained current audit.json bind every source/full state/frozen input/anchor/metric and native time series. No value or budget changes."
+  },
+  "actual_input_closure": {
+    "external_scientific_files": [],
+    "artifact_required": false,
+    "unique_unknown_or_unreturned_state_required": false,
+    "generation_is_independent_of_deleted_archive_copies": true,
+    "meaning": "The complete fresh original generation starts from source literals and the twelve original analytic seeds. Original NPZ/anchors are internally generated outputs of that chain, not undisclosed external inputs. The existing actual whole archives and states remain untouched. No new scientific reproduction is run for retirement.",
+    "scientific_source_commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+    "original_administrative_source_commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+    "whole_scientific_request": {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json",
+      "bytes": 4535,
+      "git_blob_sha": "26744c83ed870f9f23e2740790f594342bf3ae0c",
+      "sha256": "c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8"
+    },
+    "full_original_environment": {
+      "python": "3.12.14",
+      "dtype": "IEEE-754 float64",
+      "maximum_torch_blas_threads": 4,
+      "pip_arguments": [
+        "numpy==1.26.4",
+        "scipy==1.13.1",
+        "torch==2.5.1+cpu",
+        "matplotlib==3.9.2",
+        "--extra-index-url",
+        "https://download.pytorch.org/whl/cpu"
+      ],
+      "installation_record": "Actual pip --report retains download URLs and whole wheel hashes; actual package versions are also saved by each scientific stage."
+    },
+    "commands": [
+      {
+        "phase": "design",
+        "entry": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_joint_solver.py",
+        "argv": [
+          "design",
+          "--seed",
+          "EACH_ORIGINAL_INTEGER_0_THROUGH_11",
+          "--out",
+          "FRESH_OUTPUT/scientific/seed-NN"
+        ],
+        "repeat": "The unchanged original invocation returns after at most one original32-step block or completed-stage boundary. Continue the same output until its actual design_complete.json exists for every original seed; never replace a missing original parent by a fresh design."
+      },
+      {
+        "phase": "freeze",
+        "entry": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_joint_solver.py",
+        "argv": [
+          "freeze",
+          "--design-root",
+          "FRESH_OUTPUT/scientific",
+          "--out",
+          "FRESH_OUTPUT/scientific/frozen"
+        ],
+        "requirement": "All twelve complete original D3 directories and their unchanged full anchors; one actual original selection/freeze."
+      },
+      {
+        "phase": "refine",
+        "entry": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_joint_solver.py",
+        "argv": [
+          "refine",
+          "--frozen",
+          "FRESH_OUTPUT/scientific/frozen",
+          "--out",
+          "FRESH_OUTPUT/scientific/refinements"
+        ],
+        "repeat": "Continue unchanged full frozen input and all complete stages until actual refinement_complete.json; original F1/F2/F3 budgets160/192/224 and Krylov160/192/224 are unchanged."
+      },
+      {
+        "phase": "audit",
+        "entry": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_world_audit.py",
+        "argv": [
+          "--frozen",
+          "FRESH_OUTPUT/scientific/frozen",
+          "--refinements",
+          "FRESH_OUTPUT/scientific/refinements",
+          "--out",
+          "FRESH_OUTPUT/scientific/audit"
+        ],
+        "requirement": "Original full main: F1/F2/F3 A1, F3 A2, all17 ordered-pair times and five whole meshes. No reduced audit or synthetic aggregate."
+      }
+    ],
+    "imports": "r1233_world_geometry.py imports standard library plus NumPy, scipy.special and torch. The solver imports this geometry and scipy.sparse.linalg/torch.func. The auditor imports these same two full original modules. No external historical numerical state is imported; each CLI input is a whole output of the retained same original pipeline.",
+    "actual_direct_audit_inputs": {
+      "frozen_directory": "scientific/frozen/",
+      "required_frozen_members": [
+        "frozen_metric.json",
+        "frozen_input.npz",
+        "anchor_state.npz"
+      ],
+      "refinement_directory": "scientific/refinements/",
+      "required_refinement_members": [
+        "refinement_complete.json",
+        "F1/complete.npz",
+        "F1/anchor_state.npz",
+        "F2/complete.npz",
+        "F2/anchor_state.npz",
+        "F3/complete.npz",
+        "F3/anchor_state.npz"
+      ],
+      "preserved_native_resume_directories": [
+        "scientific/audit/F1-A1.times",
+        "scientific/audit/F2-A1.times",
+        "scientific/audit/F3-A1.times",
+        "scientific/audit/F3-A2.times",
+        "scientific/audit/normal_pairs.times"
+      ],
+      "full_original_binding_record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/audit.json",
+        "bytes": 17618,
+        "git_blob_sha": "31b37b8e481684003004f9ced43379e90056c44c",
+        "sha256": "83719af5bca04ebde097a14c5c965c3cbd00ef3fa4ece390d3ada2987a64a8ff",
+        "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+      },
+      "scope": "Each original complete state/frozen file byte identity and every original anchor archive/coeff identity are retained in the unchanged whole audit.json. The native source validates them before reading complete .times prefixes. No original state, anchor, full archive or native times is deleted."
+    },
+    "environment_semantics": "Any future numerical reproduction is a new actual public Actions computation with its true run/attempt/PID/UTC and full original budget. It must not fabricate old process metadata or silently replace existing original parents. Floating recomputation need not be byte-identical. Exact original published report bytes are independently recovered from fixed reachable Git history, without science or artifact access.",
+    "scientific_execution": false
+  },
+  "retained_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/original-retrieval-receipt.json",
+      "bytes": 13720,
+      "git_blob_sha": "6d234744cde38e546c1ae6b5f28364724bdf1af5",
+      "sha256": "45b261486c0255354cb1dbe7bc34ab302a823705435516554100664a684673f5",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/worker-result.json",
+      "bytes": 4027,
+      "git_blob_sha": "38dc8116a0b36c829ff9a4526da0324f639b116c",
+      "sha256": "b7b9aa3a80affa148b418a3a45c16c1356a3b6a29066541328120a1d5e9a0893",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-00/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "bb156a25417c80977ad38d4cb9dc2942dfb40393",
+      "sha256": "bfd2dec2c46b66facc7bff420399575c95e773c883ae068162f8a68090325ca2",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-01/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "90922e170a4b2ce41f6fc938deb695aee4a9f6c9",
+      "sha256": "a8936157fd151cff081d718aa8384f729ec1320a0d8360fbf17ac743152ae87d",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-02/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "b89e3f6e19a860096e738a3e42473218d0ed324c",
+      "sha256": "78834fa34db9d382874e1df1f29f47bddcbb7e7088ec9113175816fb906a1ea6",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-03/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "413654604711d4c803b3cd1e4b60c460677d0edb",
+      "sha256": "bef76ec9903665fb534cd6390a515a6233dae8e62b081cf03b497bb4c46fffc2",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-04/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "168047a279d0211ddafcae06bdd99b6b34e7bbc1",
+      "sha256": "056adb81851c6cd0aa5709f427ebeeade683b6cb1ba106d8e8ec75815bea6757",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-05/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "ad19f0641b0c3bc5cccda4c4f04a5e3155f49bc8",
+      "sha256": "6c1f67f739a33a066bd44a0c1e17633cc1f869bd68d89079ecd29243f8c678b5",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-06/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "bb4102fb2b4371d3577a7a76a384d2f1571d12a3",
+      "sha256": "170d8ca2f45aed036eaa057444f47f6b070b477e6cdf71ffbc629a52d78e1d39",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-07/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "a8a66c7d24ee3ff5ea6bde98b3c3479ac8f61570",
+      "sha256": "944f54ea7857cde79edae893d8fe581927b3a088684e7af669c3d60f18818e98",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-08/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "2d295a67d0c37e544f4ec9f71f96a2c82fa82342",
+      "sha256": "ee09b0c5004905acf9fb16b56c21d9f003a835c7ecfe3bc7c82905b274583a09",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-09/worker-result.json",
+      "bytes": 3771,
+      "git_blob_sha": "1305b5fc53c5877026f433a836b3fad9eeaf2aee",
+      "sha256": "85e1babf24b7c44a89066a6124eaf98a263280914c9ec08dd97ee394b20ab98e",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-10/worker-result.json",
+      "bytes": 3772,
+      "git_blob_sha": "5a4c4ecb153efe70ad41ba0a0f0ee7820b28ca25",
+      "sha256": "9ae9c90747dba5efdedbe73aa7d9f4733dcb06eaf81f5e786ec9ec867287693a",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/parents/seed-11/worker-result.json",
+      "bytes": 3772,
+      "git_blob_sha": "a2fb7ec39fb96be0da82a28869c769c6151865a7",
+      "sha256": "a5151713b94abe40706c80b21c67abd4efaa67b0033380bc8cf37cba33256557",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/audit.json",
+      "bytes": 17618,
+      "git_blob_sha": "31b37b8e481684003004f9ced43379e90056c44c",
+      "sha256": "83719af5bca04ebde097a14c5c965c3cbd00ef3fa4ece390d3ada2987a64a8ff",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/material_witness.json",
+      "bytes": 889,
+      "git_blob_sha": "d68790c5656a64c6cf26335087fe5a1d63de9537",
+      "sha256": "32aecefa9008a1887783797b8b788eeef3408c4243ccba0ef08028e8af5b5e78",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/mesh_manifest.json",
+      "bytes": 1845,
+      "git_blob_sha": "97b8056dc9567e813f75b690ca30f3a54ab777a6",
+      "sha256": "c8093126dbfad048dac0390837590c42e25e7f5ee5db8499c08806ad8124e41a",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/normal_pairs.json",
+      "bytes": 20850,
+      "git_blob_sha": "fbb32224bd62a4ed4eb33043e7ce07d9ed5e110c",
+      "sha256": "e387b1125cbb81d402ed59616c7354e544313d96b43da88d6405207cb13c23dd",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/frozen/frozen_metric.json",
+      "bytes": 23325,
+      "git_blob_sha": "c442b3104e1ec76f9436ad7dc7b45db9951f3d98",
+      "sha256": "2c87eef34d0082a259958f051a959d199440a357103d54fb37fca27411406c4d",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/refinements/refinement_complete.json",
+      "bytes": 5002,
+      "git_blob_sha": "92465c05c62a8261a0b966705425fc5cedcce80f",
+      "sha256": "572107070fd9333f6f08c80de05663b382118bbdddd64c35e6ceeda0e7660add",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md",
+      "bytes": 7621,
+      "git_blob_sha": "e520328cd8299b394e12bb3c188feaf6eb542a5f",
+      "sha256": "34ec88bb8f877839b72c5cf0bb42e6eee31c1144811771a50be3b220a8dda216",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-curved-caps-46570754223.json",
+      "bytes": 42388,
+      "git_blob_sha": "c5d8b672406b8052855acedfd079b355176f8858",
+      "sha256": "8fe59befec3570bd284be8265cf5fc9aeba7d0bffe8b984f8da5362a1d9bf762",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-packet-manifest.json",
+      "bytes": 7051,
+      "git_blob_sha": "0de835fade9d3ef74cad0849c85404fc868806f6",
+      "sha256": "329c47bdf2cbea14eac71f28a9d636edf68ddb527b2b71bbd3841412bed290a7",
+      "role": "unchanged complete original result/input/parent/provenance; outside three-report retirement"
+    }
+  ],
+  "historical_outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F1-A1.json",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 88402,
+        "git_blob_sha": "393db4dfc4fe14bfe896f6e9b8ba07d76a4e08b6",
+        "sha256": "00e74afb65859ddad7b5c346ff2e712e2741509333f08db158340eb81123239d"
+      },
+      "original": {
+        "commit": "2c3ca32cba9f94cb439d2acee8d758fc5a2486ed",
+        "bytes": 88402,
+        "git_blob_sha": "393db4dfc4fe14bfe896f6e9b8ba07d76a4e08b6",
+        "sha256": "00e74afb65859ddad7b5c346ff2e712e2741509333f08db158340eb81123239d"
+      },
+      "original_native_member": "scientific/audit/F1-A1.json",
+      "original_native_time_series_identity_sha256": "823192ab938e5e51a4ff6e168c0cd4c6bf247dcc6de3b5eee6facbe14114ab69",
+      "all_original_time_slices": 33
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F2-A1.json",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 88419,
+        "git_blob_sha": "8140c8a7918fbd16c5edb1c2feb7c7baef7f3765",
+        "sha256": "eaae3549def19e9356e9cec419950f819a347412815a61e22142494dac1e15c1"
+      },
+      "original": {
+        "commit": "2c3ca32cba9f94cb439d2acee8d758fc5a2486ed",
+        "bytes": 88419,
+        "git_blob_sha": "8140c8a7918fbd16c5edb1c2feb7c7baef7f3765",
+        "sha256": "eaae3549def19e9356e9cec419950f819a347412815a61e22142494dac1e15c1"
+      },
+      "original_native_member": "scientific/audit/F2-A1.json",
+      "original_native_time_series_identity_sha256": "150f4f87c64409150414a7ea21283c2a20f28d34d8b2e7d6b8967370d02614ca",
+      "all_original_time_slices": 33
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F3-A1.json",
+      "current": {
+        "commit": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+        "bytes": 88406,
+        "git_blob_sha": "2d9a533138eafe0f9b577824cdc082a62357c0b7",
+        "sha256": "beb3bd6efdf57d25de002bbe6b7492163374389f13c4ab84a408bdc536fb7d65"
+      },
+      "original": {
+        "commit": "2c3ca32cba9f94cb439d2acee8d758fc5a2486ed",
+        "bytes": 88406,
+        "git_blob_sha": "2d9a533138eafe0f9b577824cdc082a62357c0b7",
+        "sha256": "beb3bd6efdf57d25de002bbe6b7492163374389f13c4ab84a408bdc536fb7d65"
+      },
+      "original_native_member": "scientific/audit/F3-A1.json",
+      "original_native_time_series_identity_sha256": "810141081ae933092f4f4606baf8f28cb7ecb8fd35b61f02bbea96eb60d8c64c",
+      "all_original_time_slices": 33
+    }
+  ],
+  "history_restore_commits": {
+    "current_representation": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+    "original_publication": "2c3ca32cba9f94cb439d2acee8d758fc5a2486ed",
+    "scientific_source": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+    "actual_administrative_executor": "cd1b1887d5e92a1456d057ee5c436e380615740d"
+  },
+  "actual_terminal_run": {
+    "id": 46591744290,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+    "administrative_source_commit": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+    "original_root_run": "46570754223",
+    "started_at": "2026-12-01T06:36:23Z",
+    "updated_at": "2026-12-01T06:40:23Z",
+    "official_run_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46591744290",
+    "official_workflow_path": ".github/workflows/visible-larger-run157-curved-caps.yml",
+    "jobs": [
+      {
+        "id": 142451072251,
+        "run_id": 46591744290,
+        "head_sha": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "name": "worker (0)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-01T06:36:34Z",
+        "completed_at": "2026-12-01T06:39:42Z"
+      },
+      {
+        "id": 142452430156,
+        "run_id": 46591744290,
+        "head_sha": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+        "name": "coordinate",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-01T06:39:44Z",
+        "completed_at": "2026-12-01T06:40:23Z"
+      }
+    ],
+    "scientific_return": {
+      "scientific_task_complete": true,
+      "science_failed": false,
+      "started_utc": "2026-12-01T06:36:49.127579+00:00",
+      "returned_utc": "2026-12-01T06:39:16.744750+00:00",
+      "actual_supervisor_pid": 2561,
+      "whole_original_complete": {
+        "bytes": 17618,
+        "path": "/home/runner/work/math-research-public/math-research-public/scientific/run157-output/scientific/audit/audit.json",
+        "sha256": "83719af5bca04ebde097a14c5c965c3cbd00ef3fa4ece390d3ada2987a64a8ff"
+      },
+      "scientific_status": "NUMERICAL_GATES_FAILED_AUDITED_NOT_TOPIC_COMPLETE",
+      "actual_successor_dispatched": false
+    },
+    "scientific_result": "Original complete declared numerical audit ended with NUMERICAL_GATES_FAILED_AUDITED_NOT_TOPIC_COMPLETE. No continuous Gram certificate, reach lower bound, machine floor, delta_E proof or topic completion was established. All original numerical evidence and full failure interpretation stay in the retained complete original audit.json and Markdown."
+  },
+  "outcome_preservation": "Only the three final A1 derived report copies leave current worktree; their whole original text remains reachable at two fixed Git commits, with an exact whole reader. Every original scientific source/parameter/request/contract, full original failure conclusion, twelve complete design worker records, true frozen/refinement/anchor state, native time prefix, full raw archive and all other files are retained unchanged.",
+  "protected_actual_complete_archives": [
+    {
+      "id": 15453425765,
+      "name": "run157-full-46570754223-seed-01-46570754223-1",
+      "bytes": 1757572,
+      "sha256": "9735756fc3424cb89163ade4cb7ec3678abd910f464121426b29ade95fd4a412",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15453061234,
+      "name": "run157-full-46570754223-seed-11-46570754223-1",
+      "bytes": 1755965,
+      "sha256": "35a891a4c3e3b5593b337e9e80da98528df6e43fb395cbe3847869e44b411076",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15453060580,
+      "name": "run157-full-46570754223-seed-08-46570754223-1",
+      "bytes": 1750158,
+      "sha256": "178d8337f71e5e6f050bf671122295f100f79132dd31268fdf229a9016ce50d5",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15452865560,
+      "name": "run157-full-46570754223-seed-02-46570754223-1",
+      "bytes": 1740038,
+      "sha256": "796a40a5f8c7974c652f0f5d1153f260a18734bc4b5ac652a8fcc9d71d5f4f14",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15452541881,
+      "name": "run157-full-46570754223-seed-10-46570754223-1",
+      "bytes": 1756408,
+      "sha256": "c7c831ed0ae11728532fdb8645284d4e4de5f800136544b82202f09a7e6c0744",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15452486344,
+      "name": "run157-full-46570754223-seed-09-46570754223-1",
+      "bytes": 1758082,
+      "sha256": "2b58e462c3a5b4d8ca7d88364907ac18cde1bf95e7367652623b0db56d0398ae",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15452241876,
+      "name": "run157-full-46570754223-seed-05-46570754223-1",
+      "bytes": 1753235,
+      "sha256": "7711066ee01e7394e17bd8b938735f7a3a342b61dccc9a6adcf81e25800ed4c4",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15452177547,
+      "name": "run157-full-46570754223-seed-03-46570754223-1",
+      "bytes": 1786825,
+      "sha256": "e6e7032b0e7288266e7bc4eddb33d3b60c9db2faf2fbbd25783d12661856ab21",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15452152922,
+      "name": "run157-full-46570754223-seed-06-46570754223-1",
+      "bytes": 1764015,
+      "sha256": "fa82aee39a84c72e6554a0a6dc8f062d7dc8a857060b205b43d70a4b1e6655b5",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15452044510,
+      "name": "run157-full-46570754223-seed-00-46570754223-1",
+      "bytes": 1751243,
+      "sha256": "ee950289e245bc6a2f852c3a0dd30c421156b0eff23c8ec4f4258daa07e22a07",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15451807010,
+      "name": "run157-full-46570754223-seed-07-46570754223-1",
+      "bytes": 1752965,
+      "sha256": "bcf22b84cf48015b5b7f81e9a1a22723cfb57ce06ca1a1216b66172cd580f0a1",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15451578043,
+      "name": "run157-full-46570754223-seed-04-46570754223-1",
+      "bytes": 1765154,
+      "sha256": "c84cf76c0a821a96f298c190a745ea97f80accfb037e291e618a93b5d9e3cfa9",
+      "workflow_run": 46570754223,
+      "administrative_head": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15455324443,
+      "name": "run157-control-46570754223-46583030452-1",
+      "bytes": 21287100,
+      "sha256": "7693f3b927ea6299504868a63bf98327df9e030fbb411286a6e7bebdb7834041",
+      "workflow_run": 46583030452,
+      "administrative_head": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15460240170,
+      "name": "run157-full-46570754223-refine-46583103916-1",
+      "bytes": 36296838,
+      "sha256": "a2e0311bc4f891bce52d617889a0c76c03c9ab2ed0c0155b2bd911e0d6be06a2",
+      "workflow_run": 46583103916,
+      "administrative_head": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+      "expired_at_metadata_review": false
+    },
+    {
+      "id": 15460400173,
+      "name": "run157-full-46570754223-audit-46591744290-1",
+      "bytes": 43974183,
+      "sha256": "b5d22702adff071c30457f06530d3a78c28aeb74e98460069a61f4c8623f57f2",
+      "workflow_run": 46591744290,
+      "administrative_head": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+      "expired_at_metadata_review": false
+    }
+  ],
+  "consumer_review": {
+    "role": "complete current and prepared consumer review for three ended Run157 A1 reports",
+    "path": ".github/publication/visible-larger/run157-ended-a1-report-consumer-review.json",
+    "name": "run157-ended-a1-report-consumer-review.json",
+    "bytes": 56779,
+    "sha256": "19a7eec8463f785ac13425b977bc7df2718fa08ab58f51fb1eb27a7741c4ea27",
+    "git_blob_sha": "21d809b3e65d967742b82c845eafc8b1833b30aa"
+  },
+  "consumer_supplements": [],
+  "required_control_attachments": [
+    {
+      "role": "complete current and prepared consumer review for three ended Run157 A1 reports",
+      "path": ".github/publication/visible-larger/run157-ended-a1-report-consumer-review.json",
+      "name": "run157-ended-a1-report-consumer-review.json",
+      "bytes": 56779,
+      "sha256": "19a7eec8463f785ac13425b977bc7df2718fa08ab58f51fb1eb27a7741c4ea27",
+      "git_blob_sha": "21d809b3e65d967742b82c845eafc8b1833b30aa"
+    },
+    {
+      "role": "complete Run157 ended A1 report generation and exact history manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json",
+      "name": "2026-12-01-run157-completed-a1-reports-manifest.json",
+      "bytes": 33932,
+      "sha256": "586f5f1d2a1253f6a6c1f8ace911d57b24fb0678dfa99f06159f2be273140bce",
+      "git_blob_sha": "61b4b80801fd486648a229790093b0ed7c2b4fd9"
+    },
+    {
+      "role": "whole exact historical Run157 three-report reader; no scientific execution",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py",
+      "name": "restore_run157_completed_a1_reports.py",
+      "bytes": 3378,
+      "sha256": "a875945f6528ec751afb8eebdafa8237a49d261d67ba14e486e7c93ea24729f7",
+      "git_blob_sha": "815f4ace466901212b8d5bb056f334b84880bf2b"
+    },
+    {
+      "role": "Run157 ended three-report qualification and whole history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-retirement.md",
+      "name": "2026-12-01-run157-completed-a1-reports-retirement.md",
+      "bytes": 8626,
+      "sha256": "52dfbd7ebd7a0698473fa6f39aafde560c468a37aa208ca3efc7f0112132439a",
+      "git_blob_sha": "427ed4384b3c5101ef6df754c7bf1728c59fcf0b"
+    },
+    {
+      "role": "ordinary root15 hook adding only the three completed Run157 A1 reports",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 11663,
+      "sha256": "1df94cfd3c9fe52acc99222e0238870242a561deeafe6464e90f3bbb7334c9a0",
+      "git_blob_sha": "778e3dafac48eb2814909b44c167d2d33c079797"
+    }
+  ],
+  "ordinary_cli_protocol": [
+    "Use the existing root15 complete-generation hook with exactly one added explicit family: Run157-A1/run46591744290, three paths,265227 bytes. All thirteen prior family entries and all other hook bytes remain unchanged.",
+    "Actually pull current main and immediately verify both approved READMEs. Check complete current target bytes/Git/SHA, every complete unchanged retained source/input/conclusion row, and all fixed source/parameter/history path identities using the existing ordinary publisher.",
+    "Install only the three complete manifest/reader/explanation files and delete only these three named whole reports. Preserve all true science states, raw artifacts, twelve original parents, frozen metric, original scientific source and parameters.",
+    "No scientific code/import/AST/fixture/numerical operation or recovery replay runs during preparation or retirement. The exact historical reader is available, not an added execution gate.",
+    "Write the actual identity receipt within the existing10000-byte allowance. Record true publication run/attempt/control/main-before/UTC; count actual receipt and navigation growth after the real ordinary commit/push.",
+    "Earlier consumed retirement capacity is not recounted. No refs/main/QUEUE was changed by this preparation."
+  ],
+  "optional_exact_history_recovery": {
+    "source": {
+      "role": "whole exact historical Run157 three-report reader; no scientific execution",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py",
+      "name": "restore_run157_completed_a1_reports.py",
+      "bytes": 3378,
+      "sha256": "a875945f6528ec751afb8eebdafa8237a49d261d67ba14e486e7c93ea24729f7",
+      "git_blob_sha": "815f4ace466901212b8d5bb056f334b84880bf2b"
+    },
+    "manifest": {
+      "role": "complete Run157 ended A1 report generation and exact history manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json",
+      "name": "2026-12-01-run157-completed-a1-reports-manifest.json",
+      "bytes": 33932,
+      "sha256": "586f5f1d2a1253f6a6c1f8ace911d57b24fb0678dfa99f06159f2be273140bce",
+      "git_blob_sha": "61b4b80801fd486648a229790093b0ed7c2b4fd9"
+    },
+    "execution_required_before_retirement": false,
+    "scientific_execution": false,
+    "argv_template": [
+      "python",
+      "topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py",
+      "--manifest",
+      "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json",
+      "--repo",
+      ".",
+      "--index",
+      "0",
+      "--variant",
+      "original",
+      "--output",
+      "NEW_COMPLETE_ORIGINAL_REPORT.json"
+    ],
+    "all_outputs": "Indices0,1,2 independently restore the entire F1-A1,F2-A1,F3-A1 historical report. Both current and original variants have identical whole bytes here.",
+    "history_fetch": "git fetch --filter=blob:none --depth=1 origin <the selected fixed commit>; immutable entire file identity and whole SHA verified before a new output is written.",
+    "scientific_reproduction": "Use the entire original source/parameters/analytic12seed generation chain and original environment/budgets under genuine new public Actions process metadata; original full actual parents are never fabricated or replaced."
+  },
+  "verification": {
+    "complete_current_target_metadata": 3,
+    "complete_original_target_bodies_read": 3,
+    "whole_sha_matches_independent_original_retrieval_receipt": 3,
+    "fixed_original_commit_paths_verified": 3,
+    "current_and_fixed_complete_source_roles": 13,
+    "current_source_role_bytes": 255783,
+    "retained_complete_original_files": 23,
+    "retained_full_file_bytes": 189590,
+    "actual_run_and_all_jobs_metadata_read": true,
+    "original_worker_result_full_read": true,
+    "original_audit_summary_full_read": true,
+    "all_twelve_complete_original_worker_results_full_read": true,
+    "current_actual_full_artifact_metadata_original_designs": 12,
+    "current_actual_full_artifact_metadata_recovery_refine_audit": 3,
+    "consumer_complete_text_versions": 161,
+    "consumer_complete_text_bytes": 2324340,
+    "consumer_selected_target_identity_matches": 0,
+    "basename_only_generic_output_declarations": 3,
+    "large_or_binary_body_read": false,
+    "scientific_execution": false,
+    "scientific_arithmetic": false,
+    "AST_fixture_or_preflight": false,
+    "archive_reader_executed": false,
+    "refs_main_QUEUE_mutation": false
+  },
+  "accounting": {
+    "removed_files": 3,
+    "removed_current_bytes": 265227,
+    "new_manifest_bytes": 33932,
+    "new_history_reader_bytes": 3378,
+    "new_note_bytes": 8626,
+    "new_topic_bytes": 45936,
+    "net_topic_saving_before_actual_root_navigation_and_receipt": 219291,
+    "maximum_reserved_actual_receipt_bytes": 10000,
+    "conservative_net_after_maximum_receipt_before_navigation": 209291,
+    "control_only_sources_not_topic_bytes": true,
+    "earlier_savings_recounted": 0
+  },
+  "protected_unchanged": [
+    "All13 whole original current/fixed scientific and administrative source roles and complete scientific parameter/contract/request",
+    "All23 listed original full outcome/input/parent/receipt/launch-manifest files",
+    "All12 original design full archives, recovery full original-control archive, actual refine and audit full archives",
+    "Every true NPZ/anchor/frozen input, native completed time series and complete raw output",
+    "36/37/43/46/48/49/oldR48/RET63/75 and every real or unknown scientific parent",
+    "prepared154/155, unknown134/136, independent original158/159/160/161/162/163/164 and all other inputs/states",
+    "All scientific mathematics/results/INDEX and earlier consumed capacity"
+  ],
+  "publisher_interface_addendum": {
+    "hook": {
+      "role": "ordinary root15 hook adding only the three completed Run157 A1 reports",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 11663,
+      "sha256": "1df94cfd3c9fe52acc99222e0238870242a561deeafe6464e90f3bbb7334c9a0",
+      "git_blob_sha": "778e3dafac48eb2814909b44c167d2d33c079797"
+    },
+    "expected_previous_thirteen_family_hook": {
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "bytes": 11511,
+      "git_blob_sha": "7ca696288d0d520e16df62036e36c692341587a9",
+      "sha256": "64d68d9e27a3381cc0d97e900a54f1e755e6e6a6a689d0ba62ca295ae9daadab"
+    },
+    "new_explicit_family": {
+      "family": "Run157-A1",
+      "count": 3,
+      "bytes": 265227,
+      "run": 46591744290,
+      "prefix": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F"
+    },
+    "receipt_interface": "Existing actual-root15-complete-generation-chain-retirement-v1 and max10000, source/current/fixed checks and return interface unchanged."
+  },
+  "operation": "Detached complete text preparation only; root owns ordinary publication and all refs."
+}

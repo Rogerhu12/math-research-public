@@ -37,6 +37,8 @@ FAMILIES = {
         "topics/visible-flex-larger-amplitude/notes/run40-bent-end-phase-"),
     46151180968: ("Run41", 1, 74308,
         "topics/visible-flex-larger-amplitude/notes/run41-bent-end-fan-"),
+    46591744290: ("Run157-A1", 3, 265227,
+        "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F"),
 }
 
 def prepared(item, publisher):

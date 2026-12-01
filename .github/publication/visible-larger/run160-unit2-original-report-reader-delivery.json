@@ -1,0 +1,149 @@
+{
+  "schema": "run160-unit2-original-report-reader-detached-delivery-v1",
+  "status": "COMPLETE_DETACHED_TEXT_ONLY_MAIN_INACTIVE_NOT_EXECUTED",
+  "complete_files": [
+    {
+      "role": "independent unit2 whole-original report reader source",
+      "path": ".github/administrative/visible-larger-run160/run160_original_unit2_reports_reader.py",
+      "name": "run160_original_unit2_reports_reader.py",
+      "bytes": 24582,
+      "sha256": "56ba9988303308415832515aee11d2a8917c78a21267722d5b389b5a58023bbf",
+      "git_blob_sha": "4fc5dd7706fd3ca2d436138ab5ae1a22c714dd49"
+    },
+    {
+      "role": "inactive exact original-unit2 and custodial-archive binding",
+      "path": ".github/administrative/visible-larger-run160/run160-original-unit2-reports-reader.json",
+      "name": "run160-original-unit2-reports-reader.json",
+      "bytes": 3977,
+      "sha256": "b53cbda4e498dcfb3888d265d862d75d48b5f1574669db2c9c004c49ff161183",
+      "git_blob_sha": "a04173c84b37bab368f3b648024ecd7e091ad04e"
+    },
+    {
+      "role": "independent public read-only-artifact workflow",
+      "path": ".github/workflows/visible-larger-run160-unit2-original-report-read.yml",
+      "name": "visible-larger-run160-unit2-original-report-read.yml",
+      "bytes": 1611,
+      "sha256": "03f8429fa9873e4b409896a81411c92e4309f652a2eadb3797a5147ff2b68812",
+      "git_blob_sha": "4b8223c34ea3acd191cda8b676713b89478b9606"
+    }
+  ],
+  "total_source_bytes": 30170,
+  "original_unit2": {
+    "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "original_run158_source": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "run_id": 46631625352,
+    "run_attempt": 1,
+    "raw_artifact_id": 15484443081
+  },
+  "archive_custodian": {
+    "run_id": 46653663547,
+    "run_attempt": 1,
+    "head_sha": "bac92fb0c32ff273c6e5d31c8f927cf7e3c54d77",
+    "conclusion": "success",
+    "artifact_id": 15491087013,
+    "artifact_name": "run160-unit3-recovery-receipt-46653663547-1",
+    "archive_bytes": 165522,
+    "archive_sha256": "9c3db2d4ffe7402c4f96755ee51ca9de04650a7a188d212081d382b1983342f4",
+    "role": "Preserves the old exact unit2 originals; not the original science producer."
+  },
+  "original_members": [
+    {
+      "path": "original-unit2-exception.json",
+      "bytes": null,
+      "sha256": null,
+      "identity_scope": "Exact complete member authenticated by the entire fixed original-preserving archive; its actual bytes, SHA-256 and Git blob identity are recorded at reading."
+    },
+    {
+      "path": "original-unit2-small-reports/certificate/actual_ledger_identity.json",
+      "bytes": 1186,
+      "sha256": "cd5967ef5ba3a1736dec25d6e7deece3112eaeafdf337c6ee323e34a9bec5bdc"
+    },
+    {
+      "path": "original-unit2-small-reports/certificate/worker_status.json",
+      "bytes": 1831,
+      "sha256": "4982cd24ce866e6608c8015e8dc05d2166c3d5b52657a11140ed51f57f1848d1"
+    }
+  ],
+  "root_activation": {
+    "main_status": "INACTIVE_PREPARED_ACTUAL_ORIGINAL_ARTIFACT_BOUND",
+    "independent_branch": "visible-larger-run160-unit2-original-report-read",
+    "sole_change_for_activation": {
+      "path": ".github/administrative/visible-larger-run160/run160-original-unit2-reports-reader.json",
+      "field": "status",
+      "from": "INACTIVE_PREPARED_ACTUAL_ORIGINAL_ARTIFACT_BOUND",
+      "to": "ACTIVE_ACTUAL_ORIGINAL_ARTIFACT"
+    },
+    "refs_owned_by": "root only",
+    "older_unit1_reader_unchanged": true,
+    "ordinary_cli_publication_only": true
+  },
+  "actual_output": {
+    "job_log": "All unchanged bytes of the exact three selected original members, after complete ZIP and known member identity verification.",
+    "repository_receipt": "topics/visible-flex-larger-amplitude/notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json",
+    "handoff_marker": "<!--run160-unit2-original-report-read-->",
+    "repository_reports_or_ledgers_saved": false,
+    "Release": false,
+    "POST_or_dispatch": false,
+    "science_reexecution": false
+  },
+  "bounded_read_only_retry": {
+    "GET_attempts": 8,
+    "backoff_seconds": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      30,
+      60
+    ],
+    "retry_after_cap_seconds": 60,
+    "transient_HTTP": [
+      403,
+      404,
+      408,
+      429,
+      500,
+      502,
+      503,
+      504
+    ],
+    "download_credential_policy": "Only repository GET receives repository authorization. Every signed-storage download uses an independent request without it. A retry obtains a fresh signed URL."
+  },
+  "necessary_differences": [
+    "New source/config/workflow/branch/receipt/marker names; original unit1 files untouched.",
+    "INACTIVE source exits without any network or publication. The active runner requires the exact repository and independent branch.",
+    "Validate original unit2 run separately from the completed original-preserving wrapper and its artifact.",
+    "Exact full member paths replace old basename matching. All three are required; each metadata size is checked before reading; no slicing or field-only substitute.",
+    "The two known originals have expected whole bytes and SHA-256. The exception member has no invented size/SHA: the verified whole ZIP authenticates it and the actual read records its full identity.",
+    "Known sha256: prefix is normalized without weakening whole 64-hex digest validation.",
+    "Bounded retry is used only for GET and actual archive download. This reader cannot dispatch or run a scientific unit.",
+    "The complete topic subtree is counted. A truncated recursive subtree contributes zero and triggers complete direct-tree traversal; unchanged complete tree responses are cached by immutable SHA.",
+    "Every true git pull is followed immediately by both README comparisons. Rejected pushes immediately pull/rebase; conflicts discard only the disposable reader's own pending commit, preserving all upstream markers.",
+    "A push transport failure is followed by the same immediate true pull; if the pending commit is already an ancestor of actual origin/main, publication is recorded rather than amending an already published commit."
+  ],
+  "static_author_review": {
+    "base_reader_complete_bytes": 18747,
+    "base_reader_git": "fab9219f2e6c0ebe5fe64b3aba0697b13da8c3a3",
+    "base_config_complete_bytes": 2495,
+    "base_config_git": "c38cf68325877effd8cff2bc5e8c6f62574532c7",
+    "base_workflow_complete_bytes": 1628,
+    "base_workflow_git": "e6170cdd5480e84941174c3a121ca80a133fe41a",
+    "prepared_source_full_text_read": true,
+    "prepared_config_full_text_read": true,
+    "prepared_workflow_full_text_read": true,
+    "scientific_execution_import_AST_fixture_or_replay": false
+  },
+  "verified_README_pins": {
+    "root": {
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328"
+    },
+    "topic": {
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    }
+  },
+  "limitations": "Detached source only. Actual member contents and actual unit2 exception remain for the real public reader to observe; no specific original exception is asserted and no new science success is claimed."
+}

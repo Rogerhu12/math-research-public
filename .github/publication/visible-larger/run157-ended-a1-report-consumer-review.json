@@ -1,0 +1,1260 @@
+{
+  "schema": "run157-completed-a1-reports-bounded-consumer-review-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "basis": "d047fbdd1b0d81acf72faefb682235acc98e3390",
+  "scope": "Complete current Run157 through Run163 administrative namespaces/workflows, all their science and request/config-declared small source dependencies, plus all nine original scientific and eleven final independent administrative Run164 files. The additional Run160 historical diagnostic note remains explicitly a historical input, not a current-path equality claim.",
+  "target_whole_identities": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F1-A1.json",
+      "bytes": 88402,
+      "git_blob_sha": "393db4dfc4fe14bfe896f6e9b8ba07d76a4e08b6",
+      "sha256": "00e74afb65859ddad7b5c346ff2e712e2741509333f08db158340eb81123239d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F2-A1.json",
+      "bytes": 88419,
+      "git_blob_sha": "8140c8a7918fbd16c5edb1c2feb7c7baef7f3765",
+      "sha256": "eaae3549def19e9356e9cec419950f819a347412815a61e22142494dac1e15c1"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F3-A1.json",
+      "bytes": 88406,
+      "git_blob_sha": "2d9a533138eafe0f9b577824cdc082a62357c0b7",
+      "sha256": "beb3bd6efdf57d25de002bbe6b7492163374389f13c4ab84a408bdc536fb7d65"
+    }
+  ],
+  "methods": [
+    "Complete metadata before each individual text read; every individual read below100000 bytes; complete UTF-8 byte count and whole SHA256 retained.",
+    "Literal checks of all three complete paths/Git/SHA, the report-directory name, original audit artifact/run, and each basename; all recorded cases below are inspected as complete request objects.",
+    "Current actual parameter/config/manifest data dependencies were expanded; an extra post_run159 scientific script and named proof dependencies were included instead of assuming a filename-prefix scan was closed.",
+    "Three final Run164 S-bound JSON bindings replaced their earlier pending counterparts; eight stable admin files and nine science originals are unchanged."
+  ],
+  "records": [
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-admin-config.json",
+      "bytes": 1994,
+      "git_blob_sha": "bd6aacac61fe015081e536a4d202237299726030",
+      "sha256": "eef40bb05fa31ee1e2dec89da20a17948d0561f371960b552d02315f94904951",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-administration.md",
+      "bytes": 5859,
+      "git_blob_sha": "13b525ccec38976f7745c4245db999a3feb7fe66",
+      "sha256": "a426a7c7a4f5e96d542c7ba9ce4959e6404d3baac5e00f2ec603cbe0a36a1286",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-first-launch-request.json",
+      "bytes": 902,
+      "git_blob_sha": "f57c686ee14aaa758201ea0e638c6fa3d02a833d",
+      "sha256": "91580355944776c27777dc2193300807bdf53b154fd111d260a3eb8f4468f80a",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-first-launch.md",
+      "bytes": 6241,
+      "git_blob_sha": "c77a18cc68afda7dca768d34557142b5f3d4bdba",
+      "sha256": "1bded50dc5abac3752dc128b7e98dfd30e7e8f725a8b3e40ac991905e23b25d4",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-packet-manifest.json",
+      "bytes": 7051,
+      "git_blob_sha": "0de835fade9d3ef74cad0849c85404fc868806f6",
+      "sha256": "329c47bdf2cbea14eac71f28a9d636edf68ddb527b2b71bbd3841412bed290a7",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157-repair-launch.json",
+      "bytes": 459,
+      "git_blob_sha": "241527a78cc2887631b0289c01bd119ef49f234a",
+      "sha256": "1ae4fe3e89e44b230ec5ae0b58bd68733038c3bd3d000bdb648a9cb0fcda8728",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_admin.py",
+      "bytes": 19520,
+      "git_blob_sha": "9773c6551faeda08e01cdcd43ff244aa21985881",
+      "sha256": "a010a2a6abaf33534f00c51984306e7c297b98e5db4426ef0a4a6bc424030f6c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_after_upload.py",
+      "bytes": 17692,
+      "git_blob_sha": "61c6cfb413aa3bfbdc211e33395cf86208a90f79",
+      "sha256": "c5967ce1565115a63927fd078a648a9fbd474f55df5f2a5e67a2d504e6fc4497",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_first_launch.py",
+      "bytes": 15208,
+      "git_blob_sha": "ef242290751025a75d644769164df528d6dfa3b1",
+      "sha256": "60504f8204dd5d458c8fef5c59d61d9b1b1221c70bd4f9176b5a1d5c34a69e0b",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "739f23daaea8e8a91ac2dcde4e51c0129f33d1c4",
+      "sha256": "f2caac83bad352a3d62bece5a5f89db91af9bdd17b951d8ccac7d6e900f1dd8c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_recover_original_uploads.py",
+      "bytes": 22574,
+      "git_blob_sha": "82d8a3ed19837ccee4bc9d90250de844fa60121e",
+      "sha256": "21577c9d4f181035cfc16185dae3fa4cbc13ae1d2a9c977478f0f797d63a2111",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run157/run157_topic_metadata_census.py",
+      "bytes": 10399,
+      "git_blob_sha": "b8f18e62985439097693e9f513268fd03b524ae9",
+      "sha256": "502ebee0268e86102b1d4325e3bfe7e7c51029aca84ac54775f8b8fe0c71159e",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-admin-config.json",
+      "bytes": 1994,
+      "git_blob_sha": "916748ef002c3edf59c5415f0fa4db5ff6326435",
+      "sha256": "82c6f8903b440e02ebca6517aaaaeb28d206deb9d6a25f9a9fe5465246e1a5c0",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-administration.md",
+      "bytes": 5028,
+      "git_blob_sha": "8cfa836446766ec2feffc81280358d01b328c910",
+      "sha256": "2a4b26daf5b2e78a5a86e0cbb7503ee1e8717ca953ba510cf1e2b84859476441",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-first-launch-request.json",
+      "bytes": 908,
+      "git_blob_sha": "f15e1614777894cfb33d0e8ee2151e2286ffb609",
+      "sha256": "8d1f032050b1534d8a6950ecf5f16bfb8a2947ff791d4775917bdb73c1ae6c82",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-first-launch.md",
+      "bytes": 1847,
+      "git_blob_sha": "eb7874af7e17b2728bca76d84097a4ac0a1717dc",
+      "sha256": "6111a77b8beffdaa29da742bcfa0a83bd40692d2caa8a8b4fc5d3959211c783f",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-original-report-reader.json",
+      "bytes": 1773,
+      "git_blob_sha": "19eaaff95022c628ece0dfcd3e11a60357bb0690",
+      "sha256": "5deb78abe1f56aaa0005535b5d26c03e06708c2003e2bc96aeb2a12f26262abb",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-packet-manifest.json",
+      "bytes": 6845,
+      "git_blob_sha": "e257871f2f44049abef0850b7af36bc21fc15917",
+      "sha256": "76307ac3b6291e56660fc3ef000a4fcd277a045a4d51a739150509de88b5135c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_admin.py",
+      "bytes": 19541,
+      "git_blob_sha": "1a65f3808e23f5d5f2e77e51518f87f357162f26",
+      "sha256": "55472d5b4d64927d4f7a236e2ff0550fc2727c7b537795b9ab11948bec04c1ea",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_after_upload.py",
+      "bytes": 17692,
+      "git_blob_sha": "d2e56b5cb77a1ac118334759e3c08a601c0ebbda",
+      "sha256": "159737226afb3b4134a0d07559eaf2030781357cee553eb7dae183f9f05cdc42",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_first_launch.py",
+      "bytes": 15210,
+      "git_blob_sha": "586bcfbb4b10500140ec56a5cfcae32ec1d365f6",
+      "sha256": "b91ab03d39c9b1d4f9decc2e55e42934e4db98c5d0cbe96814a743eb83e5db1b",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_original_report_reader.py",
+      "bytes": 18739,
+      "git_blob_sha": "24b7a07a80d1415cd83a4b2dd6731137d0cc4dfa",
+      "sha256": "325b77007a8a35078834a605170f68ec90f68f209dc49b16f1f8fc145d34c382",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "769b66f8c10a0e59f4b5cd8f5b6e3022fae352fc",
+      "sha256": "a36219bb43f6f7e6cc05f590a3b47f2859165559b2307d4039af06d8faf52c8c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_topic_metadata_census.py",
+      "bytes": 10399,
+      "git_blob_sha": "bd6fe7877d8c4ac5dd756f1ac3695e4f989884c5",
+      "sha256": "8cb814dc45fd858a58307531ba9c0058f5f6075e6a4148d48834a0c2db073ffe",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-admin-config.json",
+      "bytes": 2015,
+      "git_blob_sha": "ba2192e5240b4e0e1c2e80099afc03724c1bb9c1",
+      "sha256": "f33721e4a45ce4fa8810e8ef7a6855c017c74f73799696147c21d5622565ee21",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-administration.md",
+      "bytes": 6341,
+      "git_blob_sha": "6e70ea0754f4955bcabe5e9e396de61a3e0c5c2c",
+      "sha256": "090dfe18550eebb9993040753ddc76763721d76e4becf93f2c987afdd6fa2b30",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-first-launch-request.json",
+      "bytes": 971,
+      "git_blob_sha": "6df172b245f6acc68ebef5469c9c801dd2ec0b8f",
+      "sha256": "f6451da1794855cc9be91637909d6a96dc26386e7747f9049f5bb570dbc5ceba",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-first-launch.md",
+      "bytes": 2058,
+      "git_blob_sha": "4783061f9af7fd7a526730288a7bbef51ba097b7",
+      "sha256": "7faa75d177c7d8d34408542f058b055d7f78b1b41fad31e3cf756fed921b261c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159-packet-manifest.json",
+      "bytes": 8356,
+      "git_blob_sha": "e2582fee7315a0896eb894090bf51071e0f1a18d",
+      "sha256": "ce345704cc96657e6ce611ad2bd283a904c8e78ecb21167a63960847938156d2",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_admin.py",
+      "bytes": 19634,
+      "git_blob_sha": "e6e4f48e98d5b8b7a6d29dd968508e76538671a0",
+      "sha256": "38c7307ddf520d49596d7630351f02a460b7c61ea11c699f465d30d8e29d32c7",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_after_upload.py",
+      "bytes": 27873,
+      "git_blob_sha": "badd436b7d4686eb39f841f4aa638f330b2cbc7c",
+      "sha256": "6827520bd11cdaa8fac66df03b57ae8f048ed2c93333bf2d09b591b3cbae6942",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_control_cleanup.py",
+      "bytes": 4994,
+      "git_blob_sha": "31c76c3c18c863ff551c846141feb120a7d74c1e",
+      "sha256": "bc6f8ccf58eb74e9de5a35ebd74c7b49f679209124c41080c1ae76e1a3b6e1cd",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_first_launch.py",
+      "bytes": 15263,
+      "git_blob_sha": "ba537236e4abbc34b949f60554e915628769f61f",
+      "sha256": "21a451b09ab71b19187e8a337ac222e52bf14b6f75a50e15a2b349df5f080d2c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_initial_receipt_recovery.py",
+      "bytes": 9590,
+      "git_blob_sha": "764f75154582d1d74d88f432bab7ed99c7a09ca3",
+      "sha256": "4d8900f5d56770e4531da3caf3312b3438fe79da3a68b22bc95d959a7272dfec",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "051a6e0221c5e29ca352f207aba70fb08afab9b6",
+      "sha256": "804d453de3af41d84fc5f964d047bf3e7e3ececaa263f84e6249f045a01e1c39",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run159/run159_topic_metadata_census.py",
+      "bytes": 10509,
+      "git_blob_sha": "dfc553216e7f1568a46980ba82818cb9ed600436",
+      "sha256": "6b532d2451d2a6fbb53a5585c9082e81ba3820e88edfebba23ffbc7116fe20a1",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-admin-config.json",
+      "bytes": 7850,
+      "git_blob_sha": "1f39b5a4c1a2b605b8740287bf260b2238c135d8",
+      "sha256": "4bd0a932cb0e3b3e0c14eb9fbc4613edb675acedbcb06d7c128eced5754aaa40",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-administration.md",
+      "bytes": 31323,
+      "git_blob_sha": "e010c36e537ea0807f6292e53eeec6796397295b",
+      "sha256": "27c01d6092422f0f6cb1fb9b21aa85d06bc38597d1331bd37b17e5cec1dcb0e0",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-administrative-manifest.json",
+      "bytes": 8275,
+      "git_blob_sha": "228b7e7e407ae76a59ed97d1c0e293e319216b56",
+      "sha256": "f2a2592a7783deb8452df5e672ea8c4b55e98eac8bd72c41c7fee0a569447d60",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-launch-INACTIVE.json",
+      "bytes": 1357,
+      "git_blob_sha": "0ca720f95e69f3e0c285f23be71c62ced4da7699",
+      "sha256": "7bfcdf0a28ae323c21b708b67310825625f1e47e6026083374c330ec935de877",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-original-administration-reader.json",
+      "bytes": 2495,
+      "git_blob_sha": "c38cf68325877effd8cff2bc5e8c6f62574532c7",
+      "sha256": "fc251999544d88105203ab3b60777b5bbe69330269ab03e278f3701b5f09ceb6",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-unit2-recovery-request.json",
+      "bytes": 2658,
+      "git_blob_sha": "858eface7e5ea9361e10f0cbfab8e65278fb4246",
+      "sha256": "dcf917ceb6d45caa6c0f1c3794179a7922c4b18b236144d2a8330f3ce7f5a821",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-unit3-recovery-request.json",
+      "bytes": 3973,
+      "git_blob_sha": "045de8a344c5a03e91796f0370933bab5c665d3e",
+      "sha256": "61ba0f00c9fa8b46a0db925a453e357ab862801a7c08d4fa06b23a4b5c4e1cdd",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_admin.py",
+      "bytes": 21636,
+      "git_blob_sha": "93a95036a8a02b9c63caa6821492bf0237c60c8e",
+      "sha256": "101bc22bc8566bb22b789cce81a086b8233ded409df032a113bebfe994120d5a",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_after_upload.py",
+      "bytes": 17023,
+      "git_blob_sha": "a32b9d06bdd5957d38db83dba2098e903012bf04",
+      "sha256": "5adea65aaea1ae51851691a6fbcca687d58ea757259acf32dfc121a2e8f86318",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_artifacts.py",
+      "bytes": 17705,
+      "git_blob_sha": "31a1088bc59df53b2fe104eb537b083b2a41b140",
+      "sha256": "6a4f8d86c97c1e148acbcbed8ffb2046eef87343769d83b59281294ad8e62f9d",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_executor.py",
+      "bytes": 20542,
+      "git_blob_sha": "7c150ed746bb6bdd605b4a85d5106bdee65ad405",
+      "sha256": "8b6f43b7b02a60b5de503476a1ec5f5011621c2b212d72a1f50633b33456bfe8",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_original_administration_reader.py",
+      "bytes": 18747,
+      "git_blob_sha": "fab9219f2e6c0ebe5fe64b3aba0697b13da8c3a3",
+      "sha256": "4d39daf6d91b06c3510c90f0fe11f116aa7de3c3b4d114bc73d1a1012ec5baf0",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_topic_metadata_census.py",
+      "bytes": 12043,
+      "git_blob_sha": "a1f86cc0d996ef7f9594eb0233ecbf5a09a57d55",
+      "sha256": "d2e83b0f21b7037d0c960e5fb6f7fd2dc0e8b70526d785e63b4f8f5dc37ae4c1",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_unit2_recovery.py",
+      "bytes": 22807,
+      "git_blob_sha": "000caf6c8aa180e54f53507c42c8241b222c4983",
+      "sha256": "ed3e702e9153cd6fd24a74f14634f00d760aea3da3382428795553acef2662be",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_unit3_recovery.py",
+      "bytes": 46917,
+      "git_blob_sha": "3a75b25e0717c94c8c095954b7d0f70268706589",
+      "sha256": "03f7351453be43c7d70b15d1b993876a674fb71860e9c736545abe6f64482bda",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161-admin-config.json",
+      "bytes": 9064,
+      "git_blob_sha": "24df593a53b30df5288083490bc549da557a485e",
+      "sha256": "bec95b9a5462d891226450d7bd1bee6967d7768c6ef45c01d77932e12f05e803",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161-administration.md",
+      "bytes": 24964,
+      "git_blob_sha": "fb603c5c26912cfe3766f12cb4b19802e89b70f1",
+      "sha256": "b10123928cb4c9f743d8a7cc303dd49c2bc4e40b69b27170ebc8a8b64d49e399",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161-administrative-manifest.json",
+      "bytes": 9678,
+      "git_blob_sha": "c31a9e104efbba943fba46a65a8e106cf0910b98",
+      "sha256": "9784260e70424c8cfaa0607fea6ccaf049f7af7f7a246906db4a3b38da98bf26",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161-launch-INACTIVE.json",
+      "bytes": 2460,
+      "git_blob_sha": "c1d1a4fabf2252cb15088570b449a7799e89b2e4",
+      "sha256": "e365dd180d35f934b42207eba7b1b86d968839de7fb4e8c810338b6331125bd5",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161_admin.py",
+      "bytes": 20275,
+      "git_blob_sha": "de55b3d426f795fe8447f666909b07462eaf7778",
+      "sha256": "fc708078d4c3a61c57460a92168a5c56afd835761ca710a91e027099191c248e",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161_after_upload.py",
+      "bytes": 19038,
+      "git_blob_sha": "c44e02da407aa7b42ffb11f7611de2f5495d2361",
+      "sha256": "851b053fa9e7bce735a24e161e517b75eb9620f0b31b8e10d30f08939b7ea37e",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161_artifacts.py",
+      "bytes": 25763,
+      "git_blob_sha": "c60ebb224d75e8944fc75ae9bd9775d1d7689e31",
+      "sha256": "2f8807b0293c1979c8674b054dd2b835c45de664afbf0d9243a9e7c58da73a0c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161_executor.py",
+      "bytes": 24866,
+      "git_blob_sha": "65149cc61852789336a8d848c04f948ef32efcd6",
+      "sha256": "e7fe8a7df0f77b11774ebe295655c8ae614a81616a7d1372e498cdf8802eb4fd",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run161/run161_topic_metadata_census.py",
+      "bytes": 10580,
+      "git_blob_sha": "e75e87bb32b7fd367a795fd311d732e538bd0320",
+      "sha256": "19c4a654d3fa7f472b320a6584ff9506ded6e75d2086082fb2a1c7223cafb31d",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-admin-config.json",
+      "bytes": 10754,
+      "git_blob_sha": "1ffdd001fe023811992165777390105ec0667655",
+      "sha256": "19e69cbf20e84b6feb510b431c6f224bb53dd1fd528bc09a2e14655c0c1b9998",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-administrative-manifest.json",
+      "bytes": 8397,
+      "git_blob_sha": "627c8550a28fb64079ecc214d5d21610e52794f1",
+      "sha256": "7aa5a348986bea48325516cc1160329af072afc6091cb143f70b169751c744bb",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-first-launch-request.json",
+      "bytes": 2568,
+      "git_blob_sha": "1c68637168c92a79ef971e653a0aa97d42e40cd9",
+      "sha256": "c57248fb491f386031687185889c456306bae640f825b0b1b13a1e2d019f4c40",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-launch-INACTIVE.json",
+      "bytes": 1298,
+      "git_blob_sha": "7d596b130de3ebe80e99859560e36fe864db7676",
+      "sha256": "d7d0adcda243bae0ef7c41e3fe088a818c6d32fd38d8e2de5b00520f8cc42768",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-original-audit-administration.md",
+      "bytes": 27216,
+      "git_blob_sha": "b42950d348b87ce2ee6739adc587d009a22616c2",
+      "sha256": "e3f336b32d6816807eda3fc08fd4d55c8445ae1ac3b927586f9f9273ca988d7e",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-original-report-reader.json",
+      "bytes": 2445,
+      "git_blob_sha": "5760877a774835a9d20d4fcae6394102d60f243a",
+      "sha256": "d6109d79d35b5709893904fd4644ab334530d7d3b9dc3e4217a89522f98e67b6",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_admin.py",
+      "bytes": 20370,
+      "git_blob_sha": "6bd5165108d43fdf9e0ece3cc12a34690b517de8",
+      "sha256": "05913bbd1b678852704ff294e016c60f13598f79a86d13550723ee3b15201f24",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_after_upload.py",
+      "bytes": 19766,
+      "git_blob_sha": "dbc8a843a180016b9fa8008d783c0d15fed815fa",
+      "sha256": "e9fd402de884fa48aa5803e946ff4cda6d6d6a9ad9838d42966b3a8012bde10c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_artifacts.py",
+      "bytes": 23446,
+      "git_blob_sha": "3a8ef128ca037d68a0f0c700d4917c091e21e392",
+      "sha256": "d585a818b0b06df26ea5c0cd73db745f2698159804fbd696d0a93ba4604533ad",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_executor.py",
+      "bytes": 26693,
+      "git_blob_sha": "d3581d2266299e9da4e7ca4d15befae80e2fb71d",
+      "sha256": "6aa19c40241d47ad30e1afc7424c03c01e5073ce33499a2c8d54920aa7d35ad0",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_first_launch.py",
+      "bytes": 22278,
+      "git_blob_sha": "e02c366f7dd36b95a98486a22339a682233b464c",
+      "sha256": "b908678c33a3e99f93df1784fb2f4eb2e773f8fa3469440d9787fe3c0f4ed117",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_original_report_reader.py",
+      "bytes": 18739,
+      "git_blob_sha": "49d72d98f2bd34735a17f3541dbff26d388886ea",
+      "sha256": "16ebaa81bd3f9abd7e01414d5d788f1125c888818654839be501609a9b05aa1a",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_topic_metadata_census.py",
+      "bytes": 10618,
+      "git_blob_sha": "f52381dc3522dbc9d7e383d82652cd40c1f058cf",
+      "sha256": "f7769871c243eaa6d66282ab2a50893fd064fb2433d218ad4555912d184dfd00",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-admin-config.json",
+      "bytes": 3472,
+      "git_blob_sha": "7abbc39f2431c24c7c6f2f96d47ad0f5961a03fd",
+      "sha256": "3a705c299be8185e6625f53f99e65c9ed71597d1aff2ff4460df39c1f0475d0c",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-administration.md",
+      "bytes": 14247,
+      "git_blob_sha": "d32e88dd57b0fcb477d886b19f17ac472b0995b3",
+      "sha256": "74b4d8488a20acc4633be9cb2885a2e50fcf9cffaf2a80b1fcd407515d66b3b8",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-first-launch-request.json",
+      "bytes": 1481,
+      "git_blob_sha": "fbb958bdea9a40468c9920a94201a8368eb1cee6",
+      "sha256": "b333061161578485bc6bd513613eca46ef831b3527a757781e74af0445456622",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163-packet-manifest.json",
+      "bytes": 11447,
+      "git_blob_sha": "54e8c74c0e8e600ccbcf3f8a12dce6159904017d",
+      "sha256": "e2ce5a21d31fe4995c1ad48bd615053a18c39d809bb19e5551653450c0f08915",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+      "bytes": 21271,
+      "git_blob_sha": "f686ab4c46a328961150a30add5f5551ba2c6f38",
+      "sha256": "cc4c9325e385783b083f45f94fadfe36efbb4b4dc7946528084d1518bf0bb303",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_after_upload.py",
+      "bytes": 26628,
+      "git_blob_sha": "6724204ab2bcb64b00b773f207f544c0b99bcf86",
+      "sha256": "1653d6e67f4fef1ed361b751f7865b57113499182c1f10a90fa60eb7f2d2f03d",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_first_launch.py",
+      "bytes": 20340,
+      "git_blob_sha": "9698b4a0ec82b6642d21ce27878769bd9021827b",
+      "sha256": "4908b0e82aaa5e8249e55f460a34cce66b6ad5f6dede046916078cca78d7559e",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "e351974dcad969feb4713c0d20b28a91e43925a8",
+      "sha256": "2fae3e0fb7cf5af74bdc1dc22d1616e242db93316d6cc3fce99e27ef80b89edd",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_topic_metadata_census.py",
+      "bytes": 11970,
+      "git_blob_sha": "da249ae90dbaac714f44463768065d41a47e8a2e",
+      "sha256": "cea92c598ce9a8586da4ca8977160724eab44fcffb707f81e9eb070e568327db",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_joint_solver.py",
+      "bytes": 28088,
+      "git_blob_sha": "d9ef82740df166270173b3c56252c1528e1e9d70",
+      "sha256": "6e572d1a53455b6b0230085d305da9d6f1a64ee021f85204bf808febed2e7521",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_world_audit.py",
+      "bytes": 44842,
+      "git_blob_sha": "5a64327cc8fcaaeb5aba8cbb9885418dcff86515",
+      "sha256": "6c2df517ce1f6f0925ca4e691cdb43fc718ad6edba2b67c8c7fa387f4f904212",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/r1233_world_geometry.py",
+      "bytes": 30838,
+      "git_blob_sha": "b0811e868f2ed223ec14f0a4198cc0ad37920d74",
+      "sha256": "ed30dbd6023d08a8efc55ccfe487aea2824590c961bb3dbe8ca1b12ccef86206",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_arithmetic.py",
+      "bytes": 20769,
+      "git_blob_sha": "b928cad3cf991bd6079e6553cc02844f6b7c79a9",
+      "sha256": "acf8e213cbd75d9c9a721d606887050e47581597e96058ec84783221046b8b19",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+      "bytes": 36141,
+      "git_blob_sha": "3fe7ed5c54ef65795d8630a543ae01c113b2499e",
+      "sha256": "2b2ad6aa18cb500dba1e0e436791312c1a8b290276f3d522df80fac3cc61f635",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_geometry.py",
+      "bytes": 22333,
+      "git_blob_sha": "0969d6b5a98f6a0320323130b92426b09a52f8ac",
+      "sha256": "e82e31eda936bf497e7ef36e11b11407b39777a97742d03fcb9a94ed31c3e007",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "git_blob_sha": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py",
+      "bytes": 39305,
+      "git_blob_sha": "ab35908df58abd7511fdb83273b4ddaaf16dc7d2",
+      "sha256": "7ebc943837386daa941c2e8bf78c67e76db34278f777a0a97a08114c6d642a45",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_geometry.py",
+      "bytes": 22521,
+      "git_blob_sha": "ace1c299edf23f91bf1778dc433a67c1355357e0",
+      "sha256": "9ce528e1738f6da814262f2e0b5b85d7a170f24ea633b3d05f992d4a3276c322",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+      "bytes": 6403,
+      "git_blob_sha": "3acf25e5abd1e1fe4c65f64272d9b45f345fe4f0",
+      "sha256": "705c7d7ff56b4d0e189f3d14e93e3f47a3ca207e6c899dc11659160775e01086",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run162_audit_layout/run162_original_audit_layout.py",
+      "bytes": 17081,
+      "git_blob_sha": "f181a4e70a3fe8c7dfeddc210874c7f00ce4632a",
+      "sha256": "b311002dcbc20e2c557e68445750fbf239a9814a91690bd2a980ff55b72f2120",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_audit.py",
+      "bytes": 26874,
+      "git_blob_sha": "fd060be68a2063e43690756933780c85e58eb91c",
+      "sha256": "04c4773dba99a1738a5ecfd2b79fb9d131bb2314c7a94e0fef5ba1dd31f94dca",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_geometry.py",
+      "bytes": 15794,
+      "git_blob_sha": "4000c94cf90a49e3304635703218354391d4a812",
+      "sha256": "ca9d474c9811e450ba445c68ef11579f38adcadaacff386a0a72166a7480b09a",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+      "bytes": 16411,
+      "git_blob_sha": "83256b9aaa29ae09cf9977d702e746d56f4d6519",
+      "sha256": "35489d7fe9fb0d3e8f36153d340835bfca2d1af4c8b777d53c8332c3086ca02c",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_transverse_volume_certificate.py",
+      "bytes": 19863,
+      "git_blob_sha": "f7eb9df554f68bd858da778d446b173de6013e78",
+      "sha256": "cdff5a0807e03275c48c0076e28950dc1ef1dbcdf8ac9b67ef53727d222c6705",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run157-curved-caps.yml",
+      "bytes": 17043,
+      "git_blob_sha": "46a9f871c0ea0cf5ebeb09451ea45540f5d21aad",
+      "sha256": "f74fb2a1108a11b5ff3b9df99a843b8d40017995ce4c4e6c7b4195137e88cc52",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run157-first-launch.yml",
+      "bytes": 3561,
+      "git_blob_sha": "aefd1b0fc7a3a1e3b011a028fa8869e6b7cd3c76",
+      "sha256": "30ec1c3a910fd0a1cdc27e8a8891abb03e88f3d868c038fa27b240521409c998",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run157-recover-original-uploads.yml",
+      "bytes": 6842,
+      "git_blob_sha": "ab8dd71b114f62a013f039619da714ac910ff471",
+      "sha256": "10113aeb0457d09912006b594893a3dbd82f025a1905278a7d824576554e5f8f",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run157-repair-bootstrap.yml",
+      "bytes": 9215,
+      "git_blob_sha": "b5b32031d83f999ea796e2d4d601087ef74b2adb",
+      "sha256": "55a2c985eb8319b87b31aa74858643682e8efaebe3e54668b5c0076a92eeb6ee",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run158-first-launch.yml",
+      "bytes": 3561,
+      "git_blob_sha": "6adf2bd1e6826605adffed6fb1350e8f17ed1037",
+      "sha256": "75a5b6f6d464a8b98cc2ebfdc0f184b2c6c5f8810cdc8f09b97dd559ebdea3b7",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run158-original-report-read.yml",
+      "bytes": 1549,
+      "git_blob_sha": "72d37f11356d890c357902571b8bf10f8f2fb10f",
+      "sha256": "b00c0ba938d5e3050be15050659031cb0f97bd0b9465b3c29cc5966edb18b4d0",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run158-spindle-cores.yml",
+      "bytes": 17081,
+      "git_blob_sha": "ab016abae1371c1600a7161ae119a336c1547c2f",
+      "sha256": "10c000d94a54fcbe7131de9e2e02477ffd22c420777cb2e58cebee383ef931a1",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run159-first-launch.yml",
+      "bytes": 3561,
+      "git_blob_sha": "58a21ecd6136b00cc730107e9fd643d2cf49d68e",
+      "sha256": "7f719bad7619741216a0528d44552c2490ebc3fa4a4c994e82c0139baf91eca4",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run159-free-caps.yml",
+      "bytes": 24758,
+      "git_blob_sha": "4708f991e4de7f8fdf6a86b2650823d692afc4a5",
+      "sha256": "f7a61c8e23cd0560f038c5b988f06a826d2444ec575187b69075409b0195e2ac",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run160-continuous-certificate.yml",
+      "bytes": 11546,
+      "git_blob_sha": "6487899a94a21b186b23e6fab2b3cfd5e627d473",
+      "sha256": "b1170de00756019b0324a3151d5daea36acdb6ade25f039b60e86e20657ba8d2",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run160-original-administration-read.yml",
+      "bytes": 1628,
+      "git_blob_sha": "e6170cdd5480e84941174c3a121ca80a133fe41a",
+      "sha256": "a3ceefc6137bb826f8d5146724c04f67a04d3340fd951c7b59a8670f1e014660",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run160-unit2-recovery.yml",
+      "bytes": 3718,
+      "git_blob_sha": "3a20dc590c4f1c659007e67e0b147a28724e1ced",
+      "sha256": "23fd7f2e529e8eb306db0387f1d17e8f26ee7ea1425fb60cb660bb00bcb47a44",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run160-unit3-recovery.yml",
+      "bytes": 3812,
+      "git_blob_sha": "7a448e7522f763062ff003e827415c71a5b1de72",
+      "sha256": "e646cf44cd4353cd000504c04039c5aa74ab55696ea5fe75b367aa3eb394ffd3",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run161-portal-shape-posterior.yml",
+      "bytes": 12239,
+      "git_blob_sha": "7882d7029ce2c1de455b08458039afdcf732eda5",
+      "sha256": "fec3a9d8a53cae24859ef554f95ca4f8cf7cc697451e224059cc7214405e543e",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run162-first-launch.yml",
+      "bytes": 3660,
+      "git_blob_sha": "235f1c068b7c8e9a6c65df415e4d310104d68d86",
+      "sha256": "57819095e66ea54251f1a7c25da5c1e4fbb4ab26ad0c7cd3abfd768a3a91b4df",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run162-original-audit-layout.yml",
+      "bytes": 12011,
+      "git_blob_sha": "28f4c2459a16507f832e25516b4be11a4603d8a7",
+      "sha256": "bdd91e77a8c92c40a7905354474541a85ac79d8186c81968f17224fe29c1eded",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run162-original-report-read.yml",
+      "bytes": 1565,
+      "git_blob_sha": "71fa89e2d57125a31391b88d8af236584da08eef",
+      "sha256": "79787bbc0f5f446dd9bb1cbdbae3f34cb5bbf6899dde6621b374c974c2710f2b",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-first-launch.yml",
+      "bytes": 3623,
+      "git_blob_sha": "8400cca71ca404b1a54198a03c2ecf80304a869f",
+      "sha256": "980a6a158158c62efe3b13dcd635d6812e9ac0ac249a018fb75be0219fbf0dd6",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-periodic-torus.yml",
+      "bytes": 18007,
+      "git_blob_sha": "88a339c07e7bfa42b402927e361ab1567316408b",
+      "sha256": "4c5451d4ac3b07d067c1bac00bad4ade97428503bd9fb2c64d9cd8bd21f0a0e7",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-joint-frozen-metric.md",
+      "bytes": 28838,
+      "git_blob_sha": "4776df6d93d905300aae54791494406d14f5c954",
+      "sha256": "aa02c57e5144e5769630e9f2709b60894dd735f799ee0d9cd0b6b33e2eb81c38",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-parameters.json",
+      "bytes": 10819,
+      "git_blob_sha": "e64ee00f3b20ca6f126fd73049c5566cd26498a7",
+      "sha256": "497bb5f8c1fb338b515682e91d4d06762d929fc96d9861ee113feacdce773c33",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json",
+      "bytes": 4535,
+      "git_blob_sha": "26744c83ed870f9f23e2740790f594342bf3ae0c",
+      "sha256": "c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-contract.md",
+      "bytes": 28193,
+      "git_blob_sha": "6babce5a4346af3c2d890191decb963633e6fbe2",
+      "sha256": "9c6a47210d147f9f25f7bcf38a457c50e63a065e75de7daeebc07b637bd5d4b3",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+      "bytes": 12461,
+      "git_blob_sha": "2dad7d224c1cdf96edecfb6987f2be4513a3d486",
+      "sha256": "38d8a3f763758f6de5f477bf02af6f3879f25c4eb39c26ff52b2e42ee4d01e05",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json",
+      "bytes": 13459,
+      "git_blob_sha": "65e2618761f7254c59ed233fc5013529877a32a9",
+      "sha256": "b1f7bc7608c8daa1b36a50e8b6c7bb1c2cad5eb005633b846d9fbe8dac736222",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md",
+      "bytes": 22079,
+      "git_blob_sha": "bdf59a25380d52ac0a2a064012c078588f069542",
+      "sha256": "d68c27edd436d26dba86509d4302c98a0f81ac1ab97cd2f8413a8ef79624dfa2",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json",
+      "bytes": 11858,
+      "git_blob_sha": "131cb75f05808bd4abc0db7a86d767e08e0dbbf1",
+      "sha256": "809447cd7b62716d03fd444b5722f549418282fc479831fd845d8376e02a59ce",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json",
+      "bytes": 18140,
+      "git_blob_sha": "492051b8d8fcb5a4c5f8d540abd8946cae70e0a9",
+      "sha256": "bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md",
+      "bytes": 16169,
+      "git_blob_sha": "6bf4f5bba3cfd9bac178e02e5e19dbb07755bd2b",
+      "sha256": "c9aee4526f0e0fdf60753e872e9d0c0ad3264f40de94e65ad22fb9c1e30144fb",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
+      "bytes": 12674,
+      "git_blob_sha": "b535ffa523e2995b954ff35d2ead3429e7a7d196",
+      "sha256": "1654064da80aa2835473344a346f28d6c810249d9cea434e1775cbf36de6f71a",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json",
+      "bytes": 24172,
+      "git_blob_sha": "416b01788533dbf4ecdc52b365760b31ae4c4512",
+      "sha256": "64fda085d17032ba54acd3f7f0c3a12d1f0ea35be90212337e7c7eb27687f0a5",
+      "literal_hits": [
+        "F1-A1.json",
+        "F2-A1.json",
+        "F3-A1.json"
+      ]
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate.md",
+      "bytes": 8222,
+      "git_blob_sha": "a6894ffcb896da1f16bb7b8afcc88b6234cc6629",
+      "sha256": "288a6815160b5d820c1c7b95c8c13b2adff3fe952a586f8d0e900d21c93e020a",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-request.json",
+      "bytes": 5647,
+      "git_blob_sha": "264800ce0f27c3639a5c1feaa913d8ba18588f2a",
+      "sha256": "1dca432295b06a0b854f3a71e0182c7d27350376ddd8a0cc803beae3515a7f6c",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json",
+      "bytes": 10405,
+      "git_blob_sha": "b4d7ed6989cf2c6db104f76edc1dc52edf7a8fd0",
+      "sha256": "8c1aed6572b10ad336674a22f51cfc7e47c28e925c376639712eb9c91fc2c046",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair.md",
+      "bytes": 17395,
+      "git_blob_sha": "1c6b2a7b817b305d3ffdc8f6f6bc48279044fefd",
+      "sha256": "e3e3322842f29f61f5deffc1fd37cbc9441d1e687815007ef4d26ec9d618658a",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-joint-frozen-metric.md",
+      "bytes": 16780,
+      "git_blob_sha": "38bc5a576d913b43fc516e56e152cab3440eeb33",
+      "sha256": "b6ec423ea61c07a141ef0db7f8f7009293522358684ac4cab1b9dc31b8980d7e",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-parameters.json",
+      "bytes": 13487,
+      "git_blob_sha": "68a124a331e0259ae51590d32d55504a96d4dd3f",
+      "sha256": "36872980c0ae043d5f2a52f13b80812a761fee3671ed3492f95541a72a9dfd68",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json",
+      "bytes": 22024,
+      "git_blob_sha": "ad867426fd1f69b9b3b35f19359f0e5991a883fe",
+      "sha256": "1ddd4f7286019ea69e98682d452e940407d9bd5a2420939fbf1425937b29e5ef",
+      "literal_hits": [
+        "F1-A1.json",
+        "F2-A1.json",
+        "F3-A1.json"
+      ]
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 23273,
+      "git_blob_sha": "ba7ed4d73a8f6f49eea5698bf7dbf8bb4a6435c4",
+      "sha256": "b10d4b54e7c38469c3ac63450d902d71ab0d0aafbe6b8084f846a24409e29796",
+      "scope": "additional complete declared fixed dependency/evidence",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py",
+      "bytes": 22616,
+      "git_blob_sha": "d65d547a8c48cb52c40513b06a34abc4056e8230",
+      "sha256": "70fbe96eb5626137ab25f0117dbcdfc5733af6933d27b1b85ccb4351216acf1a",
+      "scope": "additional complete declared fixed dependency/evidence",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md",
+      "bytes": 11526,
+      "git_blob_sha": "f8fd24e0351c3801cc50e6515a0c6326208db3a7",
+      "sha256": "c6b7f99d6d38f32bb2e90ffaf7ca91eeff8378d1cdcd694459befc9cb5887669",
+      "scope": "additional complete declared fixed dependency/evidence",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-delivery.json",
+      "bytes": 2873,
+      "git_blob_sha": "d0378b86dddbb7a24016cf76a38debf1a76d9113",
+      "sha256": "1427c1b7458111c08890be3cf15b6509c1a0285eb62e8865fe3071837de31ab3",
+      "scope": "additional complete declared fixed dependency/evidence",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/R1253-exact-spindle-core-support-and-a-three-variable-continuous-certificate-for-the-frozen-Run158-world.md",
+      "bytes": 28079,
+      "git_blob_sha": "91cb498dbf1664c85ebc10e8c7a929ee65128d58",
+      "sha256": "5339cfb84e3392a7cb0fb0eeab69e56112b83b9ec0d53fe10d14fc3b25eb0172",
+      "scope": "additional complete declared fixed dependency/evidence",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run158-original-reports-46603395507/original-retrieval-receipt.json",
+      "bytes": 5927,
+      "git_blob_sha": "9fafecdbc1da7be5055fd4b63398e71de7d653f4",
+      "sha256": "2745baa0d90dcf817af745692fe2382b9ed6d21d1d77dc71f0d83516359f3166",
+      "scope": "additional complete declared fixed dependency/evidence",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_r1277_baseline.py",
+      "bytes": 4634,
+      "git_blob_sha": "b7ec3c6185e39cd45328855922cc63f01f5655e0",
+      "sha256": "2fed9488b0c58ce392833a3db46cf1c553abe9c2a420de7a6fc5353ce4232477",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_geometry.py",
+      "bytes": 5734,
+      "git_blob_sha": "628f9f68135f650e7bd96c19273af7780818542c",
+      "sha256": "bd3578b64083c759f1407ca0d9046b79db3966d8c7a4d55ee72a80f320886890",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py",
+      "bytes": 16545,
+      "git_blob_sha": "6ab6ce5a4d83646bc525c3f5a0b5682a16b7d7f9",
+      "sha256": "88740052dac7579c4078a3a5cf6067d50a5cb9cb257bc2333c0a625bbc1ad11b",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py",
+      "bytes": 27428,
+      "git_blob_sha": "11f5b0c3fe902826756852679c768d5702e61021",
+      "sha256": "a44c221c09ee2ede4f7ed9098dff5ab0592150a0629dd609dd571e3a7aea605d",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-joint-frozen-metric.md",
+      "bytes": 13763,
+      "git_blob_sha": "5a08ecbe6cbf33017e4d165b9e3a553803bc6346",
+      "sha256": "24970ae2de08df8805048ad9b412e8b6162e58d43dfe7084dc4ae7decc848d84",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-parameters.json",
+      "bytes": 13550,
+      "git_blob_sha": "d104e3a6278efdd867805858b559a02e7c13921c",
+      "sha256": "f36b25dd0a7d5283eca0438f14015c88f250820e5843213863c69ab557d70a0b",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json",
+      "bytes": 22546,
+      "git_blob_sha": "f962dcafc92ec63512fa9d39e3ab8abca8f75668",
+      "sha256": "d124a09cf0afe4044d5f22d62abf909ec12c126dadf2e599c005a508cb56d713",
+      "scope": "prepared original Run164 scientific input; source only",
+      "literal_hits": [
+        "F1-A1.json",
+        "F2-A1.json",
+        "F3-A1.json"
+      ]
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_topic_metadata_census.py",
+      "bytes": 11970,
+      "git_blob_sha": "8c9804dd0e86bcee17dfde27a6249ae38ac9a87a",
+      "sha256": "42209101821417130d81def5523ec602387be2ae7c1251097455e22c6520b35d",
+      "scope": "prepared independent Run164 administration, S pending; whole source",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_admin.py",
+      "bytes": 21271,
+      "git_blob_sha": "6e36bdbdc1a456a7e81ca39933b153ddf4bd5808",
+      "sha256": "834460cdada01c651694165f9dd090f86eb754b5b3b1bd500d33649d69eeb775",
+      "scope": "prepared independent Run164 administration, S pending; whole source",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "48c9ee0223013a21a11b70cf235386d462614173",
+      "sha256": "532f308c36fdd1cfe41d64aa508015a0ac13d3b70979e0f672a36a02dd736a38",
+      "scope": "prepared independent Run164 administration, S pending; whole source",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_after_upload.py",
+      "bytes": 26628,
+      "git_blob_sha": "7ea5d81b13f27dd541111be67f5f410f4f6336df",
+      "sha256": "31f488457c8749c3ceec1f131cb483a27234ff4d3eda42fc46603e47d23514a6",
+      "scope": "prepared independent Run164 administration, S pending; whole source",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run164-rank-one-torus.yml",
+      "bytes": 18007,
+      "git_blob_sha": "5eefd0406ed8a06f559cf47d14aded9a333cc438",
+      "sha256": "ff34720b6774b46eae9fefff2ebf053def2c2bcc4c1cab0c22bf0493616090be",
+      "scope": "prepared independent Run164 administration, S pending; whole source",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164_first_launch.py",
+      "bytes": 20341,
+      "git_blob_sha": "91998ac51ebf5ea4351a0c56c8f9bfa1ed660936",
+      "sha256": "4bf49ff38fc94aec248980ab080d4f3ef4a1f5d0fc99118aafa33b3c72ce070c",
+      "scope": "prepared independent Run164 administration, S pending; whole source",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/workflows/visible-larger-run164-first-launch.yml",
+      "bytes": 3623,
+      "git_blob_sha": "490f91bb19c24b0f77b6cbfb92484e7c5d54a46e",
+      "sha256": "08f848d99cbb407e0f242c1931159e4bca86f1c4fa1f67fd2510ffd2a2edaea7",
+      "scope": "prepared independent Run164 administration, S pending; whole source",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-administration.md",
+      "bytes": 14834,
+      "git_blob_sha": "a9682df293cbb0b225edf08a89268a8a43488420",
+      "sha256": "53d5846a7bd6b3e1571e2a3cc6577f297e0973479f57004318f85a4f03f9665a",
+      "scope": "prepared independent Run164 administration, S pending; whole source",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-admin-config.json",
+      "bytes": 4513,
+      "git_blob_sha": "6c76a4bb0d98dbb7a55c5b7b79b8750e93c8c81b",
+      "sha256": "f50f6e175eca74f9d9a838c57b5ea8562abbb80dac25ff1d41ef76482eb40cda",
+      "scope": "final prepared Run164 administration bound to actual published S=3c82e6c479a9b360b50c64948f1fa7647e1a4691; main INACTIVE",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-packet-manifest.json",
+      "bytes": 12811,
+      "git_blob_sha": "4c3756b56564fc27e1ba2fec8b0177aa5ab30b73",
+      "sha256": "8badbd931b443a78f339ef9d6c67f9ccbd88f04d0b35422be6fe47395bbd4b86",
+      "scope": "final prepared Run164 administration bound to actual published S=3c82e6c479a9b360b50c64948f1fa7647e1a4691; main INACTIVE",
+      "literal_hits": []
+    },
+    {
+      "path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
+      "bytes": 1588,
+      "git_blob_sha": "34a3444392fa21eebf78ac0081872612e367d0a4",
+      "sha256": "a917a2d5c775ad2c652a9a6d86d374ccfb425ebc17a4d1fe7f8371dd04fede91",
+      "scope": "final prepared Run164 administration bound to actual published S=3c82e6c479a9b360b50c64948f1fa7647e1a4691; main INACTIVE",
+      "literal_hits": []
+    }
+  ],
+  "record_count": 161,
+  "whole_bytes": 2324340,
+  "exact_selected_path_git_sha_or_157_report_directory_matches": 0,
+  "basename_only_matches": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json",
+      "fields": [
+        "producer_interface.audit_outputs[0]",
+        "producer_interface.audit_outputs[1]",
+        "producer_interface.audit_outputs[2]"
+      ],
+      "values": [
+        "F1-A1.json",
+        "F2-A1.json",
+        "F3-A1.json"
+      ],
+      "meaning": "These are this independent run's own original output member names, not reads of the Run157 topic reports."
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run163-periodic-torus-request.json",
+      "fields": [
+        "producer_interface.audit_outputs[0]",
+        "producer_interface.audit_outputs[1]",
+        "producer_interface.audit_outputs[2]"
+      ],
+      "values": [
+        "F1-A1.json",
+        "F2-A1.json",
+        "F3-A1.json"
+      ],
+      "meaning": "These are this independent run's own original output member names, not reads of the Run157 topic reports."
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json",
+      "fields": [
+        "producer_interface.audit_outputs[0]",
+        "producer_interface.audit_outputs[1]",
+        "producer_interface.audit_outputs[2]"
+      ],
+      "values": [
+        "F1-A1.json",
+        "F2-A1.json",
+        "F3-A1.json"
+      ],
+      "meaning": "These are this independent run's own original output member names, not reads of the Run157 topic reports."
+    }
+  ],
+  "dynamic_input_scope": {
+    "Run157": "Finished original audit only. Its original source creates these output files; its actual coordinator records actual_dispatched=false after complete audit. Full original parents and .times are untouched.",
+    "Run158": "Independent exact-spindle request and own twelve original designs/freeze/refinements; no157 numeric state.",
+    "Run159": "Independent free-cap request and own original designs; pinned Run158 Python source dependencies only.",
+    "Run160": "Only immutable Run158 original F1-F3/frozen parent and actual Run160 full-ledger predecessor; original O=e60877...; newA2 preserves oldparentadmin separately.",
+    "Run161": "Only original Run159 full frozen/F1-F3 parents and exact posterior source/request; no157 numeric input.",
+    "Run162": "Original Run158 failed audit15465355615 and exact adapter/continuations; no157 numeric input.",
+    "Run163": "Own original 12design/freeze/refine/audit; only two pinned158 code dependencies; no157numeric state.",
+    "Run164": "Own new nine originals, sevennew+two158code; actualS3c82e6c479a9b360b50c64948f1fa7647e1a4691; no earlier numeric state. No oldheading key imposed."
+  },
+  "limits": "This is a bounded complete review of actual later execution/source closures, not a claim that an arbitrary future program cannot request any Git path. Fixed earlier prepared/unknown/true parents are not retired or altered. Any future request for the exact historical reports can use the retained whole-Git reader.",
+  "scientific_execution": false,
+  "large_or_binary_body_read": false,
+  "refs_mutated": false
+}

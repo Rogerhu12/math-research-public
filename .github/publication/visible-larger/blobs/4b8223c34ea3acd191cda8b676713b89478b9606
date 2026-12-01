@@ -1,0 +1,37 @@
+name: Read three complete original Run160 unit2 reports
+on:
+  push:
+    branches: [visible-larger-run160-unit2-original-report-read]
+    paths:
+      - '.github/administrative/visible-larger-run160/run160_original_unit2_reports_reader.py'
+      - '.github/administrative/visible-larger-run160/run160-original-unit2-reports-reader.json'
+      - '.github/workflows/visible-larger-run160-unit2-original-report-read.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-larger-run160-unit2-original-report-read
+  cancel-in-progress: false
+jobs:
+  read_originals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Check out this exact independent administrative source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/administrative/visible-larger-run160/run160_original_unit2_reports_reader.py
+            /.github/administrative/visible-larger-run160/run160-original-unit2-reports-reader.json
+      - name: Read the three exact original unit2 reports and publish only actual identities
+        env:
+          ORIGINAL_REPORT_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+          ORIGINAL_REPORT_API_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 .github/administrative/visible-larger-run160/run160_original_unit2_reports_reader.py

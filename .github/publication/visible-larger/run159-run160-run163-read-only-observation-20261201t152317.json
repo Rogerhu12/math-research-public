@@ -1,0 +1,1731 @@
+{
+  "schema": "read-only-run159-run160-run163-original-progress-observation-v1",
+  "observed_utc": "2026-12-01 15:23:17 UTC",
+  "main_snapshot": {
+    "head": "023a371e3f80d31c5b47f8df7f645ed15cb46ef8",
+    "root_tree": "ff244c0668fd8fb2cb11f09fa96cc55181862acb",
+    "complete_notes_tree": "b7c92154fab1147fbc7060b6bcdb4dcbbccc76ee",
+    "complete_notes_entry_count": 7356,
+    "truncated": false
+  },
+  "whole_notes_read": [
+    {
+      "run_number": 159,
+      "path": "topics/visible-flex-larger-amplitude/notes/run159-free-caps-46596944893.json",
+      "bytes": 30976,
+      "git_blob_sha": "046741687d791a018c40c8722bd1a19625daf0af",
+      "sha256": "f29dadf9ff4c460b571782fc538c808242dc8d3a777c7176587ef2f66a0906d9",
+      "producer_observed_utc": "2026-12-01T15:20:07.288152+00:00",
+      "scientific_source": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "root_run": "46596944893",
+      "actual_rule_pull": {
+        "actual_checked_commit": "c1098e5fdc05319bc3761dad6d34f5dc59490971",
+        "actual_main_head": "c1098e5fdc05319bc3761dad6d34f5dc59490971",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T15:20:05.816959+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46643373209"
+      },
+      "actual_admin_source": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+      "tasks": [
+        {
+          "name": "coordinator",
+          "phase": "design",
+          "workflow_run": "46643222034",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 0,
+          "actual_dispatched": true
+        },
+        {
+          "name": "seed-00",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 0,
+          "actual_original_worker_result": {
+            "actual_error": null,
+            "actual_worker_result_provenance_valid": true,
+            "continue_same_original_budget": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_task_complete": true,
+            "worker_result_identity": {
+              "bytes": 5908,
+              "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/worker-result.json",
+              "sha256": "f4608a4660f1743f59ddb36634cea80b7a20555f02a76a2703529730fd6f641c"
+            }
+          },
+          "actual_uploaded_artifact": {
+            "actual_uploaded_utc": "2026-12-01T13:08:46.683103+00:00",
+            "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+            "attempt": "1",
+            "digest": "sha256:7d6a98f29429b8801698fba5f855e2860dc25d47f9bda5d751f137a10426e8df",
+            "id": 15491680709,
+            "name": "run159-full-46596944893-seed-00-46643373209-1",
+            "phase": "design",
+            "root_run": "46596944893",
+            "size_in_bytes": 1111509,
+            "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+            "task": "seed-00",
+            "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643373209/artifacts/15491680709",
+            "workflow_run": "46643373209"
+          }
+        },
+        {
+          "name": "seed-01",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 1,
+          "actual_original_worker_result": {
+            "actual_error": null,
+            "actual_worker_result_provenance_valid": true,
+            "continue_same_original_budget": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_task_complete": true,
+            "worker_result_identity": {
+              "bytes": 5908,
+              "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/worker-result.json",
+              "sha256": "2831b547f00d8d6f973c90ae315695b0c35fc588488a1ace19e18a4d5d9b4c9b"
+            }
+          },
+          "actual_uploaded_artifact": {
+            "actual_uploaded_utc": "2026-12-01T12:17:18.031458+00:00",
+            "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+            "attempt": "1",
+            "digest": "sha256:b2160f50f830e84942241612bbbc9b7cb2ee6dd0272261b51695a142d99935ed",
+            "id": 15486278001,
+            "name": "run159-full-46596944893-seed-01-46643373209-1",
+            "phase": "design",
+            "root_run": "46596944893",
+            "size_in_bytes": 1079417,
+            "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+            "task": "seed-01",
+            "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643373209/artifacts/15486278001",
+            "workflow_run": "46643373209"
+          }
+        },
+        {
+          "name": "seed-02",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 2,
+          "actual_original_worker_result": {
+            "actual_error": null,
+            "actual_worker_result_provenance_valid": true,
+            "continue_same_original_budget": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_task_complete": true,
+            "worker_result_identity": {
+              "bytes": 5908,
+              "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/worker-result.json",
+              "sha256": "15d386ba5cd24b8a03e5804db0bda3e09869638f1800bed4a4304ff04dc1ca6a"
+            }
+          },
+          "actual_uploaded_artifact": {
+            "actual_uploaded_utc": "2026-12-01T14:07:55.642254+00:00",
+            "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+            "attempt": "1",
+            "digest": "sha256:46b43bd3bbc08137376ba1efcacf94e018f173eb258436c2c0c4843372f74805",
+            "id": 15495403126,
+            "name": "run159-full-46596944893-seed-02-46643373209-1",
+            "phase": "design",
+            "root_run": "46596944893",
+            "size_in_bytes": 1118956,
+            "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+            "task": "seed-02",
+            "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643373209/artifacts/15495403126",
+            "workflow_run": "46643373209"
+          }
+        },
+        {
+          "name": "seed-03",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 3,
+          "worker": {
+            "dependency_pid": 3450,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+                "design",
+                "--seed",
+                "3",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-03"
+              ],
+              "original_console": "administrative/child-46643373209-1-004.log",
+              "pid": 8524,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:05:45.039337+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T13:06:21.460067+00:00",
+            "supervisor_pid": 2560
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 223,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-03/D3/worker_status.json",
+                "sha256": "b80226a9fc873595da6825216c5242f6434e006ea9009fea6a619116e1c9f9fe"
+              },
+              "completed_steps": 126,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "3879ccc4d0321ec2c25ec78ca83d3ced0a955e6db58f690b0823177ddb397e86",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-04",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 4,
+          "worker": {
+            "dependency_pid": 4786,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+                "design",
+                "--seed",
+                "4",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-04"
+              ],
+              "original_console": "administrative/child-46643373209-1-002.log",
+              "pid": 7705,
+              "returncode": null,
+              "started_utc": "2026-12-01T14:39:28.286027+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T13:06:33.678133+00:00",
+            "supervisor_pid": 2784
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-04/D3/worker_status.json",
+                "sha256": "6ae5c3231394d4806e3f58ffd44390a229bee9aac20eb1ab83f10c113c0b03ac"
+              },
+              "completed_steps": 65,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "3879ccc4d0321ec2c25ec78ca83d3ced0a955e6db58f690b0823177ddb397e86",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-05",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 5,
+          "worker": {
+            "dependency_pid": 4039,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+                "design",
+                "--seed",
+                "5",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-05"
+              ],
+              "original_console": "administrative/child-46643373209-1-003.log",
+              "pid": 7344,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:19:02.720317+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:56:29.559775+00:00",
+            "supervisor_pid": 2736
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-05/D3/worker_status.json",
+                "sha256": "e0d4e474f5f86771b0dd3a3f91882210c97949ad2bedf944f6bbd8d9159f8ab3"
+              },
+              "completed_steps": 32,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "3879ccc4d0321ec2c25ec78ca83d3ced0a955e6db58f690b0823177ddb397e86",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-06",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 6,
+          "actual_original_worker_result": {
+            "actual_error": null,
+            "actual_worker_result_provenance_valid": true,
+            "continue_same_original_budget": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_task_complete": true,
+            "worker_result_identity": {
+              "bytes": 5908,
+              "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/worker-result.json",
+              "sha256": "653e568c3c476c9b1d63b5c2134da852d024ececa3f7706f939797b77167358b"
+            }
+          },
+          "actual_uploaded_artifact": {
+            "actual_uploaded_utc": "2026-12-01T13:06:42.817026+00:00",
+            "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+            "attempt": "1",
+            "digest": "sha256:cadac75ab004874327349b2cba0ae30c4c628ac2c9e0d8f43571a04aa5a65c1f",
+            "id": 15491175635,
+            "name": "run159-full-46596944893-seed-06-46643373209-1",
+            "phase": "design",
+            "root_run": "46596944893",
+            "size_in_bytes": 1062809,
+            "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+            "task": "seed-06",
+            "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643373209/artifacts/15491175635",
+            "workflow_run": "46643373209"
+          }
+        },
+        {
+          "name": "seed-07",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 7,
+          "actual_original_worker_result": {
+            "actual_error": null,
+            "actual_worker_result_provenance_valid": true,
+            "continue_same_original_budget": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_task_complete": true,
+            "worker_result_identity": {
+              "bytes": 5908,
+              "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/worker-result.json",
+              "sha256": "ed0f3692fc201b862961978f838c9c6c0719fa83b7e6bd7aa343ce1e16d42ea0"
+            }
+          },
+          "actual_uploaded_artifact": {
+            "actual_uploaded_utc": "2026-12-01T12:12:12.405953+00:00",
+            "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+            "attempt": "1",
+            "digest": "sha256:f165357a197b62039f045704639e30684126f6dac01343c5673dc61dc496f851",
+            "id": 15486421893,
+            "name": "run159-full-46596944893-seed-07-46643373209-1",
+            "phase": "design",
+            "root_run": "46596944893",
+            "size_in_bytes": 1089161,
+            "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+            "task": "seed-07",
+            "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643373209/artifacts/15486421893",
+            "workflow_run": "46643373209"
+          }
+        },
+        {
+          "name": "seed-08",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 8,
+          "actual_original_worker_result": {
+            "actual_error": null,
+            "actual_worker_result_provenance_valid": true,
+            "continue_same_original_budget": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_task_complete": true,
+            "worker_result_identity": {
+              "bytes": 5908,
+              "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/worker-result.json",
+              "sha256": "2488570be750421b41a798c874bc8c141fe793f8e440b999fc627315fd8c50e9"
+            }
+          },
+          "actual_uploaded_artifact": {
+            "actual_uploaded_utc": "2026-12-01T13:30:45.281587+00:00",
+            "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+            "attempt": "1",
+            "digest": "sha256:51a77fedcf57b4cf4391a2703e00525dc21480a2b8d0387132e2410942ad5aeb",
+            "id": 15491189556,
+            "name": "run159-full-46596944893-seed-08-46643373209-1",
+            "phase": "design",
+            "root_run": "46596944893",
+            "size_in_bytes": 1104003,
+            "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+            "task": "seed-08",
+            "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643373209/artifacts/15491189556",
+            "workflow_run": "46643373209"
+          }
+        },
+        {
+          "name": "seed-09",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 9,
+          "worker": {
+            "dependency_pid": 2700,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+                "design",
+                "--seed",
+                "9",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-09"
+              ],
+              "original_console": "administrative/child-46643373209-1-003.log",
+              "pid": 6104,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:20:05.495554+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:44:37.002124+00:00",
+            "supervisor_pid": 2551
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-09/D3/worker_status.json",
+                "sha256": "8f4a8926784ccc011f6f84553c3895ea4094a9e160c16a0413d2d8e307e28e50"
+              },
+              "completed_steps": 64,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "3879ccc4d0321ec2c25ec78ca83d3ced0a955e6db58f690b0823177ddb397e86",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-10",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 10,
+          "actual_original_worker_result": {
+            "actual_error": null,
+            "actual_worker_result_provenance_valid": true,
+            "continue_same_original_budget": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_task_complete": true,
+            "worker_result_identity": {
+              "bytes": 5909,
+              "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/worker-result.json",
+              "sha256": "4664b36f42bbd9bc8f07a1ffc171772e1e2f5f8c0d1f73e70b31fdc0dab71ff0"
+            }
+          },
+          "actual_uploaded_artifact": {
+            "actual_uploaded_utc": "2026-12-01T13:37:10.558141+00:00",
+            "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+            "attempt": "1",
+            "digest": "sha256:056c51a183a36640acca9ae171cc83d0cc116c3e2a4cb740e9c979990a814ebe",
+            "id": 15494145424,
+            "name": "run159-full-46596944893-seed-10-46643373209-1",
+            "phase": "design",
+            "root_run": "46596944893",
+            "size_in_bytes": 1111172,
+            "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+            "task": "seed-10",
+            "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643373209/artifacts/15494145424",
+            "workflow_run": "46643373209"
+          }
+        },
+        {
+          "name": "seed-11",
+          "phase": "design",
+          "workflow_run": "46643373209",
+          "parent_run": "46596944893",
+          "parent_phase": "design",
+          "seed": 11,
+          "worker": {
+            "dependency_pid": 2860,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+                "design",
+                "--seed",
+                "11",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-11"
+              ],
+              "original_console": "administrative/child-46643373209-1-006.log",
+              "pid": 6341,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:05:54.503069+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:12:40.969608+00:00",
+            "supervisor_pid": 2712
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 223,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-11/D3/worker_status.json",
+                "sha256": "5331ce62acafbc3fe83205f87ac06adbfc924550975b69722959345b3d67d32a"
+              },
+              "completed_steps": 128,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "3879ccc4d0321ec2c25ec78ca83d3ced0a955e6db58f690b0823177ddb397e86",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        }
+      ],
+      "scientific_outcome_or_topic_completion_claimed": false
+    },
+    {
+      "run_number": 160,
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 23020,
+      "git_blob_sha": "ed51c78dc122bb0d4f55050d61c0287a7b54f028",
+      "sha256": "0f7eed7ed7c15957ca5cd76897b5098fb7f94645713177fc10af056e268dd6a9",
+      "producer_observed_utc": "2026-12-01T14:56:33.361930+00:00",
+      "scientific_source": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "root_run": "46608349857",
+      "actual_rule_pull": {
+        "actual_checked_commit": "3d8cbbd3cdd7da46dad83b3dfa469bb322784f5a",
+        "actual_main_head": "3d8cbbd3cdd7da46dad83b3dfa469bb322784f5a",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T14:56:32.383446+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46667730295"
+      },
+      "actual_admin_source": "a3082b5003d74d56ed3424229675ed5da7918225",
+      "tasks": [
+        {
+          "name": "after-upload",
+          "phase": "certificate",
+          "unit": 3,
+          "workflow_run": "46654721853",
+          "actual_uploaded_artifact": {
+            "actual_input_ready": true,
+            "actual_upload_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46654721853/artifacts/15497527453",
+            "actual_uploaded_utc": "2026-12-01T14:27:57.170445+00:00",
+            "admin_source_commit": "a3082b5003d74d56ed3424229675ed5da7918225",
+            "archive_bytes": 27923998,
+            "archive_sha256": "15bac5176b3930019650878d4c87afe105e8f50ac3c4d3a957651fde8159b4c4",
+            "artifact_id": 15497527453,
+            "artifact_name": "run160-full-46608349857-unit-3-46654721853-1",
+            "has_scientific_ledger": true,
+            "kind": "certificate",
+            "ledger_identity": {
+              "bytes": 1540096,
+              "sha256": "c56d9cfea993218fdcc05d9140553188f801b1217e45d09015b9c5f56538ccef"
+            },
+            "original_root_run": 46588052099,
+            "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+            "root_run": "46608349857",
+            "run_attempt": 1,
+            "run_id": 46654721853,
+            "schema": "run160-actual-uploaded-parent-v1",
+            "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+            "unit": 3
+          },
+          "actual_worker_status": {
+            "actual_error": null,
+            "continue_same_original_budget": true,
+            "continuous_geometric_certificate_proved": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_algorithm_complete": false,
+            "scientific_unit_outcome": "CONTINUE_ORIGINAL_COMPLETE_ALGORITHM"
+          }
+        },
+        {
+          "name": "certificate",
+          "phase": "certificate",
+          "unit": 4,
+          "workflow_run": "46667730295",
+          "worker": {
+            "last_actual_child": {
+              "actual_returncode": null,
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+                "--original-source",
+                "/home/runner/work/math-research-public/math-research-public/original-run158",
+                "--input-root",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run160-output/original-input",
+                "--input-binding",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run160-output/bindings/actual-final-parent.json",
+                "--parameters",
+                "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run160-output/certificate",
+                "--resume-parent",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run160-output/bindings/resume-parent-46667730295-1.json"
+              ],
+              "pid": 3803,
+              "proc_start_ticks": "29281",
+              "role": "science",
+              "started_utc": "2026-12-01T14:56:32.028569+00:00"
+            },
+            "returned_utc": null,
+            "scientific_pid": 3803,
+            "scientific_returncode": null,
+            "soft_deadline_signalled": null,
+            "started_utc": "2026-12-01T14:55:41.531463+00:00",
+            "status": "RUNNING_SCIENCE",
+            "supervisor_pid": 2908
+          },
+          "actual_uploaded_artifact": null,
+          "actual_parent_receipt": {
+            "actual_input_ready": true,
+            "actual_upload_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46654721853/artifacts/15497527453",
+            "actual_uploaded_utc": "2026-12-01T14:27:57.170445+00:00",
+            "admin_source_commit": "a3082b5003d74d56ed3424229675ed5da7918225",
+            "archive_bytes": 27923998,
+            "archive_sha256": "15bac5176b3930019650878d4c87afe105e8f50ac3c4d3a957651fde8159b4c4",
+            "artifact_id": 15497527453,
+            "artifact_name": "run160-full-46608349857-unit-3-46654721853-1",
+            "has_scientific_ledger": true,
+            "kind": "certificate",
+            "ledger_identity": {
+              "bytes": 1540096,
+              "sha256": "c56d9cfea993218fdcc05d9140553188f801b1217e45d09015b9c5f56538ccef"
+            },
+            "original_root_run": 46588052099,
+            "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+            "root_run": "46608349857",
+            "run_attempt": 1,
+            "run_id": 46654721853,
+            "schema": "run160-actual-uploaded-parent-v1",
+            "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+            "unit": 3
+          }
+        },
+        {
+          "name": "dispatch",
+          "phase": "certificate",
+          "unit": 3,
+          "workflow_run": "46654721853",
+          "actual_dispatched": true
+        }
+      ],
+      "scientific_outcome_or_topic_completion_claimed": false
+    },
+    {
+      "run_number": 163,
+      "path": "topics/visible-flex-larger-amplitude/notes/run163-periodic-torus-46643287633.json",
+      "bytes": 32183,
+      "git_blob_sha": "5eac7f2fbf67cb6f4282ba7ef4a0b57c42e22950",
+      "sha256": "c18cd68817018c404323861d3b02cceefcebc40b9a130ac2919964aa89168222",
+      "producer_observed_utc": "2026-12-01T15:12:31.785588+00:00",
+      "scientific_source": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "root_run": "46643287633",
+      "actual_rule_pull": {
+        "actual_checked_commit": "6622c9f56b4c3a1541bda523bfd497ec3f1b7ce9",
+        "actual_main_head": "6622c9f56b4c3a1541bda523bfd497ec3f1b7ce9",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T15:12:31.072765+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46643287633"
+      },
+      "actual_admin_source": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "tasks": [
+        {
+          "name": "seed-00",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 0,
+          "worker": {
+            "dependency_pid": 3103,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "0",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-00"
+              ],
+              "original_console": "administrative/child-46643287633-1-011.log",
+              "pid": 7793,
+              "returncode": null,
+              "started_utc": "2026-12-01T14:36:03.877480+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:10:03.791263+00:00",
+            "supervisor_pid": 2709
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-00/D3/worker_status.json",
+                "sha256": "de58f5ca091aecc6987fc53b24ca707d208055888756bb030a3c9e83a72a12c3"
+              },
+              "completed_steps": 96,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-01",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 1,
+          "worker": {
+            "dependency_pid": 2708,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "1",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-01"
+              ],
+              "original_console": "administrative/child-46643287633-1-011.log",
+              "pid": 7670,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:02:49.628868+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:12:33.408797+00:00",
+            "supervisor_pid": 2560
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-01/D3/worker_status.json",
+                "sha256": "de58f5ca091aecc6987fc53b24ca707d208055888756bb030a3c9e83a72a12c3"
+              },
+              "completed_steps": 96,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-02",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 2,
+          "worker": {
+            "dependency_pid": 2698,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "2",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-02"
+              ],
+              "original_console": "administrative/child-46643287633-1-011.log",
+              "pid": 7445,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:07:05.732397+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:17:59.491559+00:00",
+            "supervisor_pid": 2545
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-02/D3/worker_status.json",
+                "sha256": "de58f5ca091aecc6987fc53b24ca707d208055888756bb030a3c9e83a72a12c3"
+              },
+              "completed_steps": 96,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-03",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 3,
+          "actual_original_worker_result": {
+            "actual_error": null,
+            "actual_worker_result_provenance_valid": true,
+            "continue_same_original_budget": false,
+            "rule_change": false,
+            "science_failed": false,
+            "scientific_task_complete": true,
+            "worker_result_identity": {
+              "bytes": 4913,
+              "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/worker-result.json",
+              "sha256": "1be818162325343dbb5d6ac33f19464a75c4fd1ae77075156eb7d40b7ca6336c"
+            }
+          },
+          "actual_uploaded_artifact": {
+            "actual_uploaded_utc": "2026-12-01T14:40:24.972400+00:00",
+            "admin_source_commit": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+            "attempt": "1",
+            "digest": "sha256:3aba1e461b3709563e3100830d03767fb3a46637d2405a14a6f093d17b14f780",
+            "id": 15500627022,
+            "name": "run163-full-46643287633-seed-03-46643287633-1",
+            "phase": "design",
+            "root_run": "46643287633",
+            "size_in_bytes": 4841246,
+            "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+            "task": "seed-03",
+            "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643287633/artifacts/15500627022",
+            "workflow_run": "46643287633"
+          }
+        },
+        {
+          "name": "seed-04",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 4,
+          "worker": {
+            "dependency_pid": 2927,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "4",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-04"
+              ],
+              "original_console": "administrative/child-46643287633-1-011.log",
+              "pid": 9453,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:09:17.444165+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:09:21.859980+00:00",
+            "supervisor_pid": 2550
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-04/D3/worker_status.json",
+                "sha256": "de58f5ca091aecc6987fc53b24ca707d208055888756bb030a3c9e83a72a12c3"
+              },
+              "completed_steps": 96,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-05",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 5,
+          "worker": {
+            "dependency_pid": 2886,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "5",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-05"
+              ],
+              "original_console": "administrative/child-46643287633-1-009.log",
+              "pid": 9200,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:09:28.622518+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:20:23.338673+00:00",
+            "supervisor_pid": 2735
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-05/D3/worker_status.json",
+                "sha256": "683c0d7c53357b98b1b37780eb298c9b4cd108396f77caadc6ebd982064fd310"
+              },
+              "completed_steps": 32,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-06",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 6,
+          "worker": {
+            "dependency_pid": 2788,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "6",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-06"
+              ],
+              "original_console": "administrative/child-46643287633-1-012.log",
+              "pid": 8986,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:06:20.976472+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:09:20.702121+00:00",
+            "supervisor_pid": 2640
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 223,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-06/D3/worker_status.json",
+                "sha256": "65a2d4f5a24ca48e382d1e84f36ad17a3c9295f2c017a16d4ed417397e86c0b3"
+              },
+              "completed_steps": 128,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-07",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 7,
+          "worker": {
+            "dependency_pid": 2732,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "7",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-07"
+              ],
+              "original_console": "administrative/child-46643287633-1-011.log",
+              "pid": 9884,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:01:30.299990+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:10:43.851468+00:00",
+            "supervisor_pid": 2547
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-07/D3/worker_status.json",
+                "sha256": "de58f5ca091aecc6987fc53b24ca707d208055888756bb030a3c9e83a72a12c3"
+              },
+              "completed_steps": 96,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-08",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 8,
+          "worker": {
+            "dependency_pid": 3246,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "8",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-08"
+              ],
+              "original_console": "administrative/child-46643287633-1-011.log",
+              "pid": 9878,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:02:06.851454+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:09:21.824530+00:00",
+            "supervisor_pid": 2629
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 222,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-08/D3/worker_status.json",
+                "sha256": "de58f5ca091aecc6987fc53b24ca707d208055888756bb030a3c9e83a72a12c3"
+              },
+              "completed_steps": 96,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-09",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 9,
+          "worker": {
+            "dependency_pid": 3646,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "9",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-09"
+              ],
+              "original_console": "administrative/child-46643287633-1-012.log",
+              "pid": 15230,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:10:52.792980+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:09:24.561026+00:00",
+            "supervisor_pid": 2550
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 223,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-09/D3/worker_status.json",
+                "sha256": "65a2d4f5a24ca48e382d1e84f36ad17a3c9295f2c017a16d4ed417397e86c0b3"
+              },
+              "completed_steps": 128,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-10",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 10,
+          "worker": {
+            "dependency_pid": 2927,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "10",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-10"
+              ],
+              "original_console": "administrative/child-46643287633-1-012.log",
+              "pid": 9614,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:03:45.589362+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:13:19.172307+00:00",
+            "supervisor_pid": 2547
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 223,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-10/D3/worker_status.json",
+                "sha256": "65a2d4f5a24ca48e382d1e84f36ad17a3c9295f2c017a16d4ed417397e86c0b3"
+              },
+              "completed_steps": 128,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        },
+        {
+          "name": "seed-11",
+          "phase": "design",
+          "workflow_run": "46643287633",
+          "parent_run": null,
+          "parent_phase": null,
+          "seed": 11,
+          "worker": {
+            "dependency_pid": 3896,
+            "dependency_returncode": 0,
+            "last_actual_child": {
+              "command": [
+                "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+                "-u",
+                "topics/visible-flex-larger-amplitude/scripts/run163_periodic_torus/run163_torus_solver.py",
+                "design",
+                "--seed",
+                "11",
+                "--out",
+                "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-11"
+              ],
+              "original_console": "administrative/child-46643287633-1-012.log",
+              "pid": 9520,
+              "returncode": null,
+              "started_utc": "2026-12-01T15:12:30.655024+00:00"
+            },
+            "returned_utc": null,
+            "scientific_task_complete": null,
+            "soft_handoff": null,
+            "started_utc": "2026-12-01T12:09:22.406010+00:00",
+            "supervisor_pid": 2831
+          },
+          "progress": {
+            "complete": false,
+            "last_original_report": {
+              "actual_original_report": {
+                "bytes": 223,
+                "path": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-11/D3/worker_status.json",
+                "sha256": "65a2d4f5a24ca48e382d1e84f36ad17a3c9295f2c017a16d4ed417397e86c0b3"
+              },
+              "completed_steps": 128,
+              "declared_steps": 160,
+              "frozen_metric_hash": null,
+              "manifest_hash": "f0281850ce01319d5eec9bd28e43b6a4dfe9843e47d258ff85c21011b0710361",
+              "stage": "D3",
+              "status": "CONTINUE_SAME_STAGE"
+            },
+            "whole_original_complete": null
+          },
+          "actual_uploaded_artifact": null
+        }
+      ],
+      "scientific_outcome_or_topic_completion_claimed": false
+    }
+  ],
+  "actual_run_job_metadata": [
+    {
+      "id": 46643373209,
+      "attempt": 1,
+      "status": "in_progress",
+      "conclusion": null,
+      "head": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+      "branch": "visible-larger-run159-control",
+      "updated_at": "2026-12-01T13:06:17Z",
+      "jobs": [
+        {
+          "id": 142628161333,
+          "name": "worker (7)",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T12:12:19Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628161733,
+          "name": "worker (11)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628161739,
+          "name": "worker (1)",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T12:17:27Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628161909,
+          "name": "worker (10)",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T13:37:18Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628161965,
+          "name": "worker (0)",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T13:08:59Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628161981,
+          "name": "worker (6)",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T13:06:55Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628162006,
+          "name": "worker (5)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628162049,
+          "name": "worker (2)",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T14:08:04Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628162053,
+          "name": "worker (8)",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T13:30:58Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628162079,
+          "name": "worker (3)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628162130,
+          "name": "worker (4)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628162250,
+          "name": "worker (9)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142628163747,
+          "name": "Reconstruct all twelve authentic original parents and continue once",
+          "status": "completed",
+          "conclusion": "skipped",
+          "completed_at": "2026-12-01T12:09:46Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        }
+      ]
+    },
+    {
+      "id": 46643287633,
+      "attempt": 1,
+      "status": "in_progress",
+      "conclusion": null,
+      "head": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+      "branch": "visible-larger-run163-control",
+      "updated_at": "2026-12-01T12:20:10Z",
+      "jobs": [
+        {
+          "id": 142627815908,
+          "name": "worker (4)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816127,
+          "name": "worker (10)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816135,
+          "name": "worker (0)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816137,
+          "name": "worker (9)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816141,
+          "name": "worker (7)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816145,
+          "name": "worker (11)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816165,
+          "name": "worker (6)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816210,
+          "name": "worker (8)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816220,
+          "name": "worker (1)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816231,
+          "name": "worker (2)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816470,
+          "name": "worker (5)",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 7,
+              "name": "Execute only the remaining complete original scientific budget"
+            }
+          ],
+          "actual_failure_steps": []
+        },
+        {
+          "id": 142627816568,
+          "name": "worker (3)",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T14:40:36Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        }
+      ]
+    },
+    {
+      "id": 46654721853,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "a3082b5003d74d56ed3424229675ed5da7918225",
+      "branch": "visible-larger-run160-control-a2",
+      "updated_at": "2026-12-01T14:28:30Z",
+      "jobs": [
+        {
+          "id": 142668006768,
+          "name": "worker",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-01T14:28:29Z",
+          "active_steps": [],
+          "actual_failure_steps": []
+        }
+      ]
+    },
+    {
+      "id": 46667730295,
+      "attempt": 1,
+      "status": "in_progress",
+      "conclusion": null,
+      "head": "a3082b5003d74d56ed3424229675ed5da7918225",
+      "branch": "visible-larger-run160-control-a2",
+      "updated_at": "2026-12-01T14:55:25Z",
+      "jobs": [
+        {
+          "id": 142714380538,
+          "name": "worker",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "active_steps": [
+            {
+              "number": 6,
+              "name": "Restore the true complete parent and execute one original driver unit"
+            }
+          ],
+          "actual_failure_steps": []
+        }
+      ]
+    }
+  ],
+  "actual_reader_delivery": {
+    "role": "complete independent Run160 unit2 report-reader delivery",
+    "path": ".github/publication/visible-larger/run160-unit2-original-report-reader-delivery.json",
+    "name": "run160-unit2-original-report-reader-delivery.json",
+    "bytes": 7186,
+    "sha256": "3da11df9e2ad0d9e715df4edf826b8e7c9cb8d0e476b80ee86679bb9ba288d16",
+    "git_blob_sha": "20a2f24aa00fcbe8a9ec50f067f698211a569344"
+  },
+  "scope": "Read-only whole small original producer notes, their existing reported progress and official run/job metadata. No scientific script, binary, archive, AST, fixture, restart, dispatch or ref mutation was performed. No numerical output was recomputed. Unit4 progress must distinguish inherited unit3 certificate state from new actual unit4 work.",
+  "remaining": "Run159 and Run163 are still in design, with no actual frozen metric/audit. Run160 unit4 is running the original certificate; its inherited parent state is not algorithm completion. Root owns ordinary publication and actual activation of the separate original-unit2 reader."
+}

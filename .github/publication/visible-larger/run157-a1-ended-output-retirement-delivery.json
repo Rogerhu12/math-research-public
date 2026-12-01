@@ -1,0 +1,196 @@
+{
+  "schema": "run157-three-ended-a1-output-retirement-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "status": "COMPLETE_DETACHED_TEXT_READY_FOR_ROOT_ORDINARY_CLI_NOT_CONSUMED",
+  "qualification_specification": {
+    "role": "complete root15 retirement qualification for Run157 three ended A1 reports",
+    "path": ".github/publication/visible-larger/run157-completed-a1-report-retirement.json",
+    "name": "run157-completed-a1-report-retirement.json",
+    "bytes": 52182,
+    "sha256": "e60186e4ac105374b5810b68a4145e0657f080e52f86812a9796eae24fba054d",
+    "git_blob_sha": "2f308a9f186539157c1b9b3ff82e54abcb78639c"
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "complete Run157 ended A1 report generation and exact history manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json",
+      "name": "2026-12-01-run157-completed-a1-reports-manifest.json",
+      "bytes": 33932,
+      "sha256": "586f5f1d2a1253f6a6c1f8ace911d57b24fb0678dfa99f06159f2be273140bce",
+      "git_blob_sha": "61b4b80801fd486648a229790093b0ed7c2b4fd9"
+    },
+    {
+      "role": "whole exact historical Run157 three-report reader; no scientific execution",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py",
+      "name": "restore_run157_completed_a1_reports.py",
+      "bytes": 3378,
+      "sha256": "a875945f6528ec751afb8eebdafa8237a49d261d67ba14e486e7c93ea24729f7",
+      "git_blob_sha": "815f4ace466901212b8d5bb056f334b84880bf2b"
+    },
+    {
+      "role": "Run157 ended three-report qualification and whole history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-retirement.md",
+      "name": "2026-12-01-run157-completed-a1-reports-retirement.md",
+      "bytes": 8626,
+      "sha256": "52dfbd7ebd7a0698473fa6f39aafde560c468a37aa208ca3efc7f0112132439a",
+      "git_blob_sha": "427ed4384b3c5101ef6df754c7bf1728c59fcf0b"
+    }
+  ],
+  "consumer_review": {
+    "role": "complete current and prepared consumer review for three ended Run157 A1 reports",
+    "path": ".github/publication/visible-larger/run157-ended-a1-report-consumer-review.json",
+    "name": "run157-ended-a1-report-consumer-review.json",
+    "bytes": 56779,
+    "sha256": "19a7eec8463f785ac13425b977bc7df2718fa08ab58f51fb1eb27a7741c4ea27",
+    "git_blob_sha": "21d809b3e65d967742b82c845eafc8b1833b30aa"
+  },
+  "publisher_hook": {
+    "role": "ordinary root15 hook adding only the three completed Run157 A1 reports",
+    "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+    "name": "retire_complete_generation_chain.py",
+    "bytes": 11663,
+    "sha256": "1df94cfd3c9fe52acc99222e0238870242a561deeafe6464e90f3bbb7334c9a0",
+    "git_blob_sha": "778e3dafac48eb2814909b44c167d2d33c079797"
+  },
+  "publisher_hook_change": "Exactly one new explicit Run157-A1 family row; all thirteen prior family entries and every other source byte unchanged. Actual current base confirmed at control d3be894b417564c3b6ad44e2e12d08bdd4b74535.",
+  "unchanged_dispatch_hook": {
+    "path": ".github/publication/visible-larger/retire_reproducible_outputs.py",
+    "bytes": 9124,
+    "git_blob_sha": "f7224efeae3f316d111a10106fef4a0c6e049161",
+    "sha256": "10ebf54b2b09899d28a76caafdf9f49f2a0f1a5170c0d0d1987f4d1961e51acb"
+  },
+  "control_attachments": [
+    {
+      "role": "complete root15 retirement qualification for Run157 three ended A1 reports",
+      "path": ".github/publication/visible-larger/run157-completed-a1-report-retirement.json",
+      "name": "run157-completed-a1-report-retirement.json",
+      "bytes": 52182,
+      "sha256": "e60186e4ac105374b5810b68a4145e0657f080e52f86812a9796eae24fba054d",
+      "git_blob_sha": "2f308a9f186539157c1b9b3ff82e54abcb78639c"
+    },
+    {
+      "role": "complete current and prepared consumer review for three ended Run157 A1 reports",
+      "path": ".github/publication/visible-larger/run157-ended-a1-report-consumer-review.json",
+      "name": "run157-ended-a1-report-consumer-review.json",
+      "bytes": 56779,
+      "sha256": "19a7eec8463f785ac13425b977bc7df2718fa08ab58f51fb1eb27a7741c4ea27",
+      "git_blob_sha": "21d809b3e65d967742b82c845eafc8b1833b30aa"
+    },
+    {
+      "role": "ordinary root15 hook adding only the three completed Run157 A1 reports",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 11663,
+      "sha256": "1df94cfd3c9fe52acc99222e0238870242a561deeafe6464e90f3bbb7334c9a0",
+      "git_blob_sha": "778e3dafac48eb2814909b44c167d2d33c079797"
+    },
+    {
+      "role": "complete Run157 ended A1 report generation and exact history manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json",
+      "name": "2026-12-01-run157-completed-a1-reports-manifest.json",
+      "bytes": 33932,
+      "sha256": "586f5f1d2a1253f6a6c1f8ace911d57b24fb0678dfa99f06159f2be273140bce",
+      "git_blob_sha": "61b4b80801fd486648a229790093b0ed7c2b4fd9"
+    },
+    {
+      "role": "whole exact historical Run157 three-report reader; no scientific execution",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py",
+      "name": "restore_run157_completed_a1_reports.py",
+      "bytes": 3378,
+      "sha256": "a875945f6528ec751afb8eebdafa8237a49d261d67ba14e486e7c93ea24729f7",
+      "git_blob_sha": "815f4ace466901212b8d5bb056f334b84880bf2b"
+    },
+    {
+      "role": "Run157 ended three-report qualification and whole history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-retirement.md",
+      "name": "2026-12-01-run157-completed-a1-reports-retirement.md",
+      "bytes": 8626,
+      "sha256": "52dfbd7ebd7a0698473fa6f39aafde560c468a37aa208ca3efc7f0112132439a",
+      "git_blob_sha": "427ed4384b3c5101ef6df754c7bf1728c59fcf0b"
+    }
+  ],
+  "publisher_item_template": {
+    "retire_reproducible_outputs": {
+      "spec": {
+        "role": "complete root15 retirement qualification for Run157 three ended A1 reports",
+        "path": ".github/publication/visible-larger/run157-completed-a1-report-retirement.json",
+        "name": "run157-completed-a1-report-retirement.json",
+        "bytes": 52182,
+        "sha256": "e60186e4ac105374b5810b68a4145e0657f080e52f86812a9796eae24fba054d",
+        "git_blob_sha": "2f308a9f186539157c1b9b3ff82e54abcb78639c"
+      },
+      "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-actual-retirement.json",
+      "receipt_max_bytes": 10000
+    },
+    "files": [
+      {
+        "role": "complete Run157 ended A1 report generation and exact history manifest",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json",
+        "name": "2026-12-01-run157-completed-a1-reports-manifest.json",
+        "bytes": 33932,
+        "sha256": "586f5f1d2a1253f6a6c1f8ace911d57b24fb0678dfa99f06159f2be273140bce",
+        "git_blob_sha": "61b4b80801fd486648a229790093b0ed7c2b4fd9"
+      },
+      {
+        "role": "whole exact historical Run157 three-report reader; no scientific execution",
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py",
+        "name": "restore_run157_completed_a1_reports.py",
+        "bytes": 3378,
+        "sha256": "a875945f6528ec751afb8eebdafa8237a49d261d67ba14e486e7c93ea24729f7",
+        "git_blob_sha": "815f4ace466901212b8d5bb056f334b84880bf2b"
+      },
+      {
+        "role": "Run157 ended three-report qualification and whole history recovery explanation",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-retirement.md",
+        "name": "2026-12-01-run157-completed-a1-reports-retirement.md",
+        "bytes": 8626,
+        "sha256": "52dfbd7ebd7a0698473fa6f39aafde560c468a37aa208ca3efc7f0112132439a",
+        "git_blob_sha": "427ed4384b3c5101ef6df754c7bf1728c59fcf0b"
+      }
+    ]
+  },
+  "expected_retired_current_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F1-A1.json",
+      "expected_bytes": 88402,
+      "expected_git_blob_sha": "393db4dfc4fe14bfe896f6e9b8ba07d76a4e08b6",
+      "expected_sha256": "00e74afb65859ddad7b5c346ff2e712e2741509333f08db158340eb81123239d"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F2-A1.json",
+      "expected_bytes": 88419,
+      "expected_git_blob_sha": "8140c8a7918fbd16c5edb1c2feb7c7baef7f3765",
+      "expected_sha256": "eaae3549def19e9356e9cec419950f819a347412815a61e22142494dac1e15c1"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F3-A1.json",
+      "expected_bytes": 88406,
+      "expected_git_blob_sha": "2d9a533138eafe0f9b577824cdc082a62357c0b7",
+      "expected_sha256": "beb3bd6efdf57d25de002bbe6b7492163374389f13c4ab84a408bdc536fb7d65"
+    }
+  ],
+  "accounting": {
+    "removed_files": 3,
+    "removed_current_bytes": 265227,
+    "new_manifest_bytes": 33932,
+    "new_history_reader_bytes": 3378,
+    "new_note_bytes": 8626,
+    "new_topic_bytes": 45936,
+    "net_topic_saving_before_actual_root_navigation_and_receipt": 219291,
+    "maximum_reserved_actual_receipt_bytes": 10000,
+    "conservative_net_after_maximum_receipt_before_navigation": 209291,
+    "control_only_sources_not_topic_bytes": true,
+    "earlier_savings_recounted": 0
+  },
+  "original_whole_output_history": "All three exact original reports remain in the reachable original publication2c3ca32cba9f94cb439d2acee8d758fc5a2486ed and verified current basisd047fbdd1b0d81acf72faefb682235acc98e3390; whole Git reader is supplied and never executed as a new gate.",
+  "source_input_scope": "13 complete source/parameter/execution roles verified at current and fixed scientificS/administrativeA2; 23 full original conclusions/input/parent records stay original; all12 complete design archives, recovery full archive,refine and audit full archives stay untouched. Fresh entire generation is closed from original analytical seeds and committed parameters; exact historical bytes need only reachable Git history.",
+  "actual_terminal_scope": "Actual audit46591744290 completed successfully as a process, with its original failed numerical outcome intact. Actual worker-result says scientific_task_complete true/science_failed false; actual coordinator says no successor dispatched. This is not a scientific acceptance or topic-completion claim.",
+  "review_scope": "161 complete current/prepared text versions2324340 bytes, every file<100000; no exact target path/Git/SHA/directory/run/artifact reference in later consumers. Three own-output basename declarations are separately explained.",
+  "scientific_execution": false,
+  "scientific_replay": false,
+  "scientific_AST_fixture_or_preflight": false,
+  "large_or_binary_body_read": false,
+  "refs_main_or_QUEUE_mutated": false,
+  "consumed_capacity_bytes": 0,
+  "next_after_root_publication": "Root independently verifies actual receipt/three deleted paths/retained inputs/current topic total and records actual savings. Run164 producer may then use the genuine available capacity; its final S-bound administration delivery remains9001d980cae364d54492b329aac85a2498630484."
+}

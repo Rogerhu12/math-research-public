@@ -1,0 +1,226 @@
+{
+  "schema": "root-visible-larger-continuation-checkpoint215-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "prepared_utc": "2026-12-01 15:46:59 UTC",
+  "previous_checkpoint": {
+    "path": ".github/publication/visible-larger/session-checkpoint214.json",
+    "bytes": 11815,
+    "git_blob_sha": "1105a9c8ad82da8eacf2d5946b6e101028394641",
+    "sha256": "9fad9d64b1e564cfd4eba77975c56aaf620261e7f1b53733895e54965e7d9ef8",
+    "reachable_control": "60ae8edaa79191a4cca2e8502c3617612647e50b"
+  },
+  "actual214": {
+    "R1283": "f7a0ea401e92af73c7ae718c92e78269d116c7d0",
+    "ADMIN164": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
+    "root_pull_head": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
+    "root_pull_utc": "2026-12-01T15:29:34.025903+00:00",
+    "root_rules_unchanged": true,
+    "public_run": 46676150225,
+    "public_job": 142744430116,
+    "public_job_terminal_not_yet_observed": false,
+    "actual_public_conclusion": "success",
+    "actual_public_completed_at": "2026-12-01T15:28:37Z"
+  },
+  "local_host_recovery": {
+    "actual_new_partial_clone_utc": "2026-12-01T15:23:15.459902+00:00",
+    "exact_source_restore_utc": "2026-12-01T15:26:46.397710+00:00",
+    "restored_files": 16,
+    "restored_bytes": 916561,
+    "all_whole_identities_verified": true,
+    "local214_driver_not_reexecuted_after_restoration": true,
+    "reason": "The public214 original exact input batch actually started and published both original items; local readonly true pull confirmed the two main commits."
+  },
+  "rate_limit": {
+    "actual_connector_403_utc": "2026-12-01T15:27:49Z",
+    "user_id": 199914264,
+    "REST_stopped_while_exhausted": true,
+    "actual_PAT_read_only_rate_limit_check_utc": "2026-12-01T15:31:48.016794+00:00",
+    "core_remaining": 0,
+    "core_reset_epoch": 1796139471,
+    "ordinary_local_Git_metadata_used": true,
+    "first_normal_read_restored_utc": "2026-12-01T15:38:07Z"
+  },
+  "basis": {
+    "head": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
+    "root_tree": "8271718e4335dd3f08e297437f258608ffdfb305",
+    "topic_bytes": 199980148,
+    "complete_topic_blobs": 13419,
+    "metadata_provenance": "Whole git ls-tree at actual local HEAD plus exact immutable blob size cache, all22 uncached identities checked by git cat-file -s; actual observation in root tool result15:33:53",
+    "checked": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-manifest.json",
+        "absent": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_run157_completed_a1_reports.py",
+        "absent": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run157-completed-a1-reports-retirement.md",
+        "absent": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/results/R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md",
+        "absent": true
+      },
+      {
+        "path": ".github/administrative/visible-larger-run160/run160_original_unit2_reports_reader.py",
+        "absent": true
+      },
+      {
+        "path": ".github/administrative/visible-larger-run160/run160-original-unit2-reports-reader.json",
+        "absent": true
+      },
+      {
+        "path": ".github/workflows/visible-larger-run160-unit2-original-report-read.yml",
+        "absent": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F1-A1.json",
+        "target": {
+          "path": "F1-A1.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "393db4dfc4fe14bfe896f6e9b8ba07d76a4e08b6",
+          "size": 88402,
+          "url": "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/393db4dfc4fe14bfe896f6e9b8ba07d76a4e08b6"
+        }
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F2-A1.json",
+        "target": {
+          "path": "F2-A1.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "8140c8a7918fbd16c5edb1c2feb7c7baef7f3765",
+          "size": 88419,
+          "url": "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/8140c8a7918fbd16c5edb1c2feb7c7baef7f3765"
+        }
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F3-A1.json",
+        "target": {
+          "path": "F3-A1.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "2d9a533138eafe0f9b577824cdc082a62357c0b7",
+          "size": 88406,
+          "url": "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/2d9a533138eafe0f9b577824cdc082a62357c0b7"
+        }
+      }
+    ]
+  },
+  "nav_identities": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+      "bytes": 9197,
+      "git_blob_sha": "b2a8a4e4be621019f58468ec66c89798e475d182"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/open.md",
+      "bytes": 16805,
+      "git_blob_sha": "4791483a8b189eca7e79bf8a9c889a343ee0571e"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/log.md",
+      "bytes": 8105,
+      "git_blob_sha": "b3b521319bb6e0cb92dd2bc12c2296d886a4c69b"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+      "bytes": 18860,
+      "git_blob_sha": "4972c8b3b40e8ff3508a2f07d70a385a6a39d6e1"
+    }
+  ],
+  "pending215_batch": {
+    "role": "Four ordinary215 CLI items: preserved navigation, Run157 exact ended-output retirement, R1284 and independent160 original reader",
+    "path": ".github/publication/visible-larger/batch.json",
+    "name": "batch.json",
+    "bytes": 22412,
+    "sha256": "aad1a8824f78716225a70d1969f13f34dad35c54ada7a61a34c4b0a360593566",
+    "git_blob_sha": "c75eea27568eae4033a87ca00b483fbd308b8f6a"
+  },
+  "planning_bounds": [
+    {
+      "id": "NAV215",
+      "topic_bytes_upper_bound": 199980161,
+      "H": 8330,
+      "open": 16886,
+      "files": 0
+    },
+    {
+      "id": "RET157A1",
+      "topic_bytes_upper_bound": 199772214,
+      "H": 8619,
+      "open": 17185,
+      "files": 3
+    },
+    {
+      "id": "R1284",
+      "topic_bytes_upper_bound": 199783412,
+      "H": 8864,
+      "open": 17809,
+      "files": 1
+    },
+    {
+      "id": "READ160U2",
+      "topic_bytes_upper_bound": 199784813,
+      "H": 9065,
+      "open": 18202,
+      "files": 3
+    }
+  ],
+  "run157_retirement_delivery": {
+    "bytes": 11555,
+    "git_blob_sha": "5921aec01c0511e6f89b56a41f0e87324f0d6542",
+    "sha256": "cab32b3845c9ca0e7349b13eb530115be6b337921f668b7231610dcbe487e02d"
+  },
+  "run157_current_capacity_consumed": false,
+  "run160_original_unit2_reader_delivery": {
+    "bytes": 7186,
+    "git_blob_sha": "20a2f24aa00fcbe8a9ec50f067f698211a569344",
+    "sha256": "3da11df9e2ad0d9e715df4edf826b8e7c9cb8d0e476b80ee86679bb9ba288d16"
+  },
+  "read_only_original_run_observation": {
+    "path": ".github/publication/visible-larger/run159-run160-run163-read-only-observation-20261201t152317.json",
+    "bytes": 68965,
+    "git_blob_sha": "99b6c335278abae94660404e59f33a13666a2835",
+    "sha256": "fd5c5e7c5e592d8664d4bcd560c2257d3992f37e1d6cc1608a4cafae289cb8d0"
+  },
+  "run164": {
+    "S": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+    "A": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
+    "status": "MAIN_INACTIVE_NO_FIRST_LAUNCH_YET",
+    "next": "After actual215 retirement restores topic capacity, verify absent fresh control/launch refs; create control at actual A and only a new active launch request from A by ordinary CLI, no old-control fast-forward across main. Single actual intent then original complete first dispatch; 12 full D1/D2/D3 and original F1/F2/F3/all audits untouched."
+  },
+  "mathematics": {
+    "R1283_actual_main": "f7a0ea401e92af73c7ae718c92e78269d116c7d0",
+    "R1284_full_read": true,
+    "R1284": {
+      "path": "topics/visible-flex-larger-amplitude/results/R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md",
+      "bytes": 9218,
+      "git_blob_sha": "83a7caca976033f8e3c29a756e0e068732e9ad1c",
+      "sha256": "381c1e9b807e3db775ea554bf69915e8fe1671e1abfd44156c97cca466fe82b3"
+    },
+    "R1285": "Reserved exact_cap_closure; old four-part draft must NOT be published. Root found additional two long-axis image marks reintroduce a material path obstruction; agent confirmed true g0 path<2.79 vs terminal chord>3.146, full relative Gram lower bound>.27. Revised complete four-mark/12-value theorem plus explicit six-mark obstruction pending. Local image witness must use actual C0 margin; no macro image inheritance."
+  },
+  "next": [
+    "Consume pending215 ordinary public CLI, verify actual3 deletions/receipt/net topic and each independent main commit.",
+    "Create only fresh164 control+launch after capacity; actual S/A pinned and one bootstrap dispatch.",
+    "After READ160U2 main commit, only fresh independent unit2 original-report reader branch with status change; three whole original members to actual public log, not science.",
+    "Continue original159 seven finished designs/remaining5D3,163 firstfinished03/remaining11D3,160 actualunit4 from fullunit3 raw; no fresh parent/reducedbudget.",
+    "Continue exact all-bank closure and actual finite-N nonlinear continuation with full C2/reach/complete g; finish standard not met."
+  ],
+  "rules": {
+    "root_readme_git": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme_git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "author17_actual_diff_read": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "last_root_actual_pull": "2026-12-01T15:29:34.025903+00:00",
+    "last_root_actual_pull_head": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
+    "next_hourly_deadline": "2026-12-01T16:29:34Z",
+    "both_readmes_unchanged": true,
+    "private_QUEUE_original_ongoing_commit": "e8b9eb054e26b3614e5a1b080c87b4ad35e74a47"
+  },
+  "scientific_execution_local": false,
+  "topic_complete": false
+}
