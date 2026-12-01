@@ -1,0 +1,92 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-prescribed-angular-pairs-with-common-quadratic-positions-and-a-positive-image-derivative",
+      "message": "R935: prescribe thick angular pairs, remove finite extra modes and prove a positive image derivative",
+      "map": {
+        "results/R935-prescribed-angular-resonances-and-a-common-quadratic-bending-of-a-strictly-thick-material-sphere.md": "f0f6cbc910ddb435d9e6f703f5dc38eef2cd3faf"
+      },
+      "title": "H110任意指定3/m≥9厚球、共同二阶位置及真像导正值",
+      "open": "- [H110指定厚双模](results/R935-prescribed-angular-resonances-and-a-common-quadratic-bending-of-a-strictly-thick-material-sphere.md)：任m≥9有解析闭球D=2/reach≥43/200的3,m真核，m≥13可任r<.299。显式谱微分保两核、去任有限额外角，全部相位共用W2；3:9需自身d(s)符号，不借3:13的Ds判据。三阶中心矩导=σ∫fρ⁴+(4/7)∫fρ⁴ρ_z²>0，非零3分量的短二阶弯曲真像不重合；尚无三阶全range或宏等距族。",
+      "log": "根作为唯一独立审阅通读原885c的分离宽3井、各u段帽Hessian界、谱尾与有限维扰动、共用极正则二阶解及3:9权重。幅11/96的m9试商−12/7；cap Hessian<23/5，先取大于43/200的严格reach留后续微扰量。G_k=(y_k²)″−[2(V′/V)y_k²]′的不同e^(−2kx)尾使允许H=S p(z²)上的谱微分独立，IFT仅保选定两核且去指定有限额外角，不声称去无限谱。\n\n最终f0f6只修正3:9混合系数可为d0+s d2，并追加入像差证。四系数仿射、c>0、d固定非零符号、两端minP异号才给唯一横截极小根，本次未计算这些真实符号。中心矩两次分部用f″=−8ρ″f/ρ，得K=−15J/7，故σ∫fρ⁴+4J/7严格正；高角及其±2不入三次矩，中心化修正因∫ζ²=0消失。短载荷像非O(3)合同的结论适用于真实二阶曲面，不是全时等距、宏δmat或完成资格。未重复付费计算。",
+      "index": "- R935 [任意指定厚双模、共同二阶位置及正像导](results/R935-prescribed-angular-resonances-and-a-common-quadratic-bending-of-a-strictly-thick-material-sphere.md)：3/m≥9及有限谱排除的完整证明。"
+    },
+    {
+      "key": "r938-eleven-actual-transverse-fourier-updates-of-the-rolling-sphere",
+      "message": "R938: record eleven actual transverse Fourier changes and their strict unchanged endpoint bounds",
+      "map": {
+        "notes/2026-12-01-r938-eleven-transverse-fourier-updates-of-the-rolling-sphere.md": "74743066feeaf25f2d2e4d755306f075f72f2c15"
+      },
+      "hLabel": "整转矩阵真9",
+      "h": "[整转Fourier真11](notes/2026-12-01-r938-eleven-transverse-fourier-updates-of-the-rolling-sphere.md) 46726997884/15534729190，新2423467085094ns、11/163/28，maps08b1c8ee。η.783958@.846/κ*.06 3.177348@.767/球3.041129@.7615；末移0，严D≤.6、材>.20472/像>.07363。九矩与90拒及各原费保notes；续已接受图的真实增益与新三峰方向。",
+      "title": "整转Fourier真11与未变两端的独立严幅",
+      "open": "- [整转Fourier真11](notes/2026-12-01-r938-eleven-transverse-fourier-updates-of-the-rolling-sphere.md)：46726997884/15534729190、新2423467085094ns，11/163/28且11次全峰变化。η.783958/κτ3.177348/球3.041129仍败，真末移0、D≤.6、材>.20472/像>.07363；不把双幅通过当全时g/厚通过。",
+      "log": "根读原run46726997884/job142927647501的全部accepted与20:12:19.430最终R938_ROLLING_TRANSVERSE_WAVE_RETURN，官15534729190/99233B/SHA256900291c9c7f3b42c6608526a42cdab3d210afda7a5b5f164f5b3448698ffda04，head479605ebc7fce187531f2af5f4f1b4fb75215add、20:12:23成功。新11/163/28、11全峰变与新2423467085094ns独立于九矩2112901398682ns及旧90拒2713304567092ns；旧拒74/10/2/4只恢复不重算。\n\n两网η .784601330292→.783958471746@.846，κ*.06 3.20427195775→3.17734800578@.767，负序球3.09416604977→3.04112872696@.7615。末次Gram标签和两特征值、真实近弦两端和负序完整留note。真terminal_displacement_upper=0，完整D≤3/5且两严格分数保材>.20472、像>.07363，物理双幅仍与同形g/厚违规并存。环境重连丢失缓存后只重读原日志，不重跑科学。",
+      "index": "- R938 [整转球11次真实Fourier变化](notes/2026-12-01-r938-eleven-transverse-fourier-updates-of-the-rolling-sphere.md)：双网末峰与同端两严幅。"
+    },
+    {
+      "key": "r938-reopen-attained-wave-gains-and-three-physical-axes-on-the-actual-eleven-update-sphere",
+      "message": "R938: reopen retained Fourier gains with three new physical axes and full ordered-chord derivatives",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_spatial_and_short_chord_derivatives_through_all_retained_transverse_fourier_shears.py": "50f4d1598eb17936f03f101b83a1bda59897fd39",
+        "topics/visible-flex-new-mechanism/scripts/r938_change_the_eleven_retained_rolling_shears_together_with_three_new_physical_directions.py": "1151863864fae06314623ae65d6359484d2d30ba",
+        "topics/visible-flex-new-mechanism/computations/request-r938-joint-reopening-of-eleven-physical-wave-fields-and-the-three-rolling-peaks-20261201.json": "792bad19a516ee221ef417171dcd67b3f1f6a789",
+        ".github/workflows/visible-r938-reopen-eleven-full-physical-wave-fields.yml": "658ad0790829a5f4952417d1a11ab755fad3cf00",
+        "results/R938-differentiating-retained-physical-fourier-shears-through-a-complete-ordered-surface-motion.md": "18e7bdfadc2493646d0fa49dcf603368fd795439"
+      },
+      "title": "整转真11后重开实际旧增益与三新轴的四源及推导",
+      "open": "- [整转真11后联合真增益](scripts/r938_change_the_eleven_retained_rolling_shears_together_with_three_new_physical_directions.py)：从15534729190真11恢复，每访重开活动非零旧图的增益并合新三峰物理方向；空间三导传播所有六jet变分，两套GL及正反矩商分别真导。舍入后从九矩真身重组、双网/两序与严端幅全读；仍固定原g。",
+      "log": "fixed_metric_cont作为唯一同行全文核4a9d四件、18e7数学和直接原Fourier核，含先图增益穿后图的空间三阶链、材料二阶变分、两套GL各正反U/F/B、分子分母真导与零模整函数极限。phi1′=phi1−phi2、phi2′=phi2−2phi3消除短弦1/h失稳。三条新架与每访eligible非零旧图增益共同步，不虚称每访全部11图都活跃。\n\n根只核cfg792bad19/WF658ad079完整最后绑定，79源SHA表、实际11官15534729190/99233B/900291…、新2423467085094ns、08b1c8ee map和原九矩/90拒各祖档顺序。实际末系数扣双端、r=.06、全日期双网两序重组均保留。论文是同一真实组合的导数证明，未给有限材料之外的资格；新科学尚待运行。",
+      "index": "- R938 [原Fourier增益穿全部后图的导数](results/R938-differentiating-retained-physical-fourier-shears-through-a-complete-ordered-surface-motion.md)及[真实11后继](scripts/r938_change_the_eleven_retained_rolling_shears_together_with_three_new_physical_directions.py)。"
+    },
+    {
+      "key": "r940b1-one-actual-variable-pole-update-and-the-frozen-initial-curvature-violation",
+      "message": "R940B1: record the actual variable-pole update and the original time-zero reach samples",
+      "map": {
+        "notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md": "8c0dcc81e2953b30e3ccb53ea2252986701f7299"
+      },
+      "hLabel": "B1双sheet真0",
+      "h": "[B1变pole真1](notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md) 46727691711/15536210622，新2422250914522ns、真1，η.044826/κτ1.338345/球+5.0873e−6/材.025676×sampleD；独宽材.44310却η545.58/κ1.97e6。原physical0两读κτ1.277772，须放真F0；全q/费保原谱系，下一正有理整两端保原g。",
+      "title": "B1移动pole真1及原初形的实际厚度违规",
+      "open": "- [B1变pole真1](notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md)：46727691711/15536210622，新2422250914522ns；接受b0_q5，κτ1.342002→1.338345但η.044667→.044826。独宽b1_q0材/sampleD .44310、η545.58/κ1.97e6；原初形真两读κτ1.277772及负序球+3.3733e−6，下一改两物理端而保原g。",
+      "log": "根亲读run46727691711/job142930122286原20:14:45.792终JSON与19:34:21.648时间0两行，官15536210622/591511B/SHA256f40744c07cc5a223c3d154919ec3e2e2856c1bd1495c17830bfbfae87058e478、head0748ac20dd836690d8d7e4a85a35d6c321de7502。新增2422250914522ns、new_physical=1，旧5622338765598ns分开保留。\n\nb0_q5接受通过曲率/球分数，Gram反略增，三指标不作一律改进。独宽b1_q0与b1_q11完整物理系数独立，有限材/sampleD不当严格幅。原grid2 material/physical于time0皆在tube(4.732456140350877,3.2190852723783414)得κτ1.27777187131，负序伙伴tube(4.7272727272727275,3.2196506305654906)球+3.37334317111e−6；确指初形失败，后继放真初形而不偷换这支目标g。",
+      "index": "- R940B1 [变pole真1及初形实际reach样本](notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md)。"
+    },
+    {
+      "key": "r940b0-zero-local-volume-updates-and-the-actual-time-zero-curvature-peak",
+      "message": "R940B0: record the true zero-update volume return and its initial curvature failure",
+      "map": {
+        "notes/2026-12-01-astra-r940b0-local-volume-rotations-and-the-retained-initial-curvature-peak.md": "dd2a811ba0f3241b8202ee31c4a94d63398904e8"
+      },
+      "hLabel": "B0齐次双钟真0",
+      "h": "[B0局部体变真0](notes/2026-12-01-astra-r940b0-local-volume-rotations-and-the-retained-initial-curvature-peak.md) 46727719789/15535197208，新2632548224048ns、0形0材；保η.050616/κτ1.327254/材.008490×sampleD。独宽材.64128却η3408.89/κ2328.67。原time0网0/2皆κτ1.273565，继续原g下自由两端；旧完整q/费各自保留。",
+      "title": "B0局部体变真0与两网时间0曲率违规",
+      "open": "- [B0局部体变真0](notes/2026-12-01-astra-r940b0-local-volume-rotations-and-the-retained-initial-curvature-peak.md)：46727719789/15535197208、新2632548224048ns、0形0材。原η.050616/κτ1.327254、材/sampleD .008490；独宽.64128却η3408.89/κ2328.67。原网0/2初时同点κτ1.273565，微负球不消此违规，下一释放原g的真实两端。",
+      "log": "根读run46727719789/job142930222891原20:18:36.000终JSON与19:34:42.090初时两网记录；官15535197208/255902B/SHA2561a6f542e4e35d5a65b1a7f2ddcb00ec090f7e385707abffd4d1d96497ea8f21b、heada79d1049ea37d6f9140b5c88f1f6137cd990315b。新2632548224048ns、0空间0材料；volume1.0与原宽starting_true_pose两体实测均未被选。\n\n完整父体η.050615963457/κτ1.327254345486、球−1.7558e−13，材/sampleD .0084904212。原time0网0/2同tube(4.733009708737864,3.213037879897259)κτ1.27356506622，约−1.76e−13的球读不抵消曲率失败。它与此前全局选中峰不在0并不矛盾；修此初形需要真F0或尺度改变，不能继续硬锁F0再声称可达全reach。",
+      "index": "- R940B0 [局部体变真0及初时曲率峰](notes/2026-12-01-astra-r940b0-local-volume-rotations-and-the-retained-initial-curvature-peak.md)。"
+    },
+    {
+      "key": "r940b1-six-sources-for-two-entire-moving-endpoints-on-the-original-target-metric",
+      "message": "R940B1: free both complete physical endpoint surfaces at the retained target metric",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r940b_two_complete_positive_rational_endpoint_surfaces_and_their_native_material_jets.py": "c09909589bf794f9222d595bcd7cfdd0a040363b",
+        "topics/visible-flex-new-mechanism/scripts/r940b_rational_whole_endpoint_hulls_and_two_handed_material_displacements.py": "8036d6df25714b0b26dfd9c86f44e1782c259d61",
+        "topics/visible-flex-new-mechanism/scripts/r940b_fit_two_moving_physical_ends_at_fixed_metric_with_an_entire_image_shape_load.py": "260f5bdbabd4fbc299cf48b9a7594f1ccd231579",
+        "topics/visible-flex-new-mechanism/scripts/r940b_restore_the_true_variable_pole_positions_before_freeing_both_spatial_endpoints.py": "7482734663ce80414428717a8021ee55d1b836e9",
+        "topics/visible-flex-new-mechanism/scripts/r940b_change_both_entire_spatial_endpoints_on_the_frozen_registered_B11_material.py": "94a1a280db98e0a3b9f0f28e54deeb97600f5001",
+        ".github/workflows/visible-r940b-two-complete-physical-endpoints-at-the-original-registered-metric.yml": "d8fc255201a8f0e55cb725febce6ae9930f66fa8"
+      },
+      "title": "B1原g下两独立整端、宽弦真尺度及有理全像界六源",
+      "open": "- [B1两独立整实体端](scripts/r940b_change_both_entire_spatial_endpoints_on_the_frozen_registered_B11_material.py)：六件447b46绑定真1官15536210622，从稳定与独宽实体各续；正有理S²五组全XYZ与两端自由而保原g，宏1.64D整像弦种、三网/曲率/两序和完整D/两手性材界。变τ行含−2value·dτ/τ，舍入后真实末XYZ复位整弦并重读所有门，尚无本次新科学返回。",
+      "log": "terminal_bvp_cont唯一全文核原五件及a9a9最终两修正，根不重复全文。变尺度有序球梯度加入−2value dτ/τ；宏线搜索先求可行比例，必要时最小真实末XYZ修回至少1.61D的真弦，并重新完整观测，不能把线性预言当保幅。\n\n根只读最终WFd8fc255及实际父返，精确15536210622/591511B/f40744c…、new_physical1、新2422250914522ns，恢复12组实际祖档与真实pole完整控，当前稳定/独宽分别传入。五个源SHA与已核a9a9相同；最终447b46只加真实父档绑定。全部绝对有理控制可改初末实体、同原目标g贯全时，完整初D/定向长弦/两手性材分别核，不把旧微幅冻结为完成；本次尚无新结果。",
+      "index": "- R940B1 [两独立完整物理端及同原g求解六源](scripts/r940b_change_both_entire_spatial_endpoints_on_the_frozen_registered_B11_material.py)。"
+    }
+  ]
+}
