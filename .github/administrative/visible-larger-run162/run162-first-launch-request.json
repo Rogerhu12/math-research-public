@@ -1,0 +1,38 @@
+{
+  "schema": "run162-root-bound-first-launch-request-v1",
+  "authorize": "INACTIVE",
+  "activate_by_changing_authorize_to": "START_THE_COMPLETE_ORIGINAL_AUDIT_RUN162",
+  "source_commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+  "admin_source_commit": null,
+  "admin_control_ref": "visible-larger-run162-control",
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_root_run": 46588052099,
+  "packet_manifest": {
+    "path": ".github/administrative/visible-larger-run162/run162-administrative-manifest.json",
+    "bytes": 8397,
+    "git_blob_sha": "627c8550a28fb64079ecc214d5d21610e52794f1",
+    "sha256": "7aa5a348986bea48325516cc1160329af072afc6091cb143f70b169751c744bb"
+  },
+  "launcher_source_sha256": "b908678c33a3e99f93df1784fb2f4eb2e773f8fa3469440d9787fe3c0f4ed117",
+  "parent_receipt": {
+    "schema": "run162-actual-uploaded-audit-parent-v1",
+    "kind": "original_failed_audit",
+    "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "original_root_run": 46588052099,
+    "run_id": 46603395507,
+    "run_attempt": 1,
+    "artifact_id": 15465355615,
+    "artifact_name": "run158-full-46588052099-audit-46603395507-1",
+    "archive_bytes": 26057739,
+    "archive_sha256": "06f3107cd42bf4b432f72006a236288483b493dd5897958790e731034f4e2945",
+    "source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "admin_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575"
+  },
+  "scope": "Root's sole first public CLI dispatch of the actually published complete Run162 layout adapter and all original audit work. Verify all three adapter science files, nine administrative payloads plus manifest, all six immutable original Run158 sources, current main, live control ref and real failed full-audit parent metadata. Original complete ZIP restoration and native time-prefix continuation belong to the actual worker.",
+  "original_dispatch_mode": "attempt_index=0, root_run empty, activation=BOUND_ACTUAL_PARENT; actual real original_failed_audit receipt unchanged.",
+  "first_launch_ref": "refs/heads/visible-larger-run162-launch",
+  "reviewed_bootstrap_has_no_scientific_execution": true,
+  "future_administrative_commit_not_invented": true,
+  "activation_instructions": "Only root fills the actual reviewed published A, pins the independent control ref to that same A, changes authorize and performs the first request push. This prepared INACTIVE request cannot dispatch.",
+  "execution_claim": "No child PID, Run162 artifact, start, numerical conclusion or whole audit completion is presumed."
+}

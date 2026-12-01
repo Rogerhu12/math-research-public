@@ -1,0 +1,177 @@
+{
+  "schema": "run162-complete-original-audit-administrative-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "target_topic": "topics/visible-flex-larger-amplitude",
+  "scientific_status": "All three explicit layout-adapter science files were actually published and root verified; this is prepared independent public administration, not a scientific result.",
+  "actual_observed_scientific_publication_commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_root_run": 46588052099,
+  "initial_actual_failed_original_artifact": {
+    "run_id": 46603395507,
+    "run_attempt": 1,
+    "artifact_id": 15465355615,
+    "artifact_name": "run158-full-46588052099-audit-46603395507-1",
+    "archive_bytes": 26057739,
+    "archive_sha256": "06f3107cd42bf4b432f72006a236288483b493dd5897958790e731034f4e2945",
+    "source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "admin_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575"
+  },
+  "original_frozen_metric_sha256": "08aab08f43f9546bff9186b1b2f0e383a2093de1dc26a57b737165bf855070d4",
+  "original_run158_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "git_blob": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md",
+      "bytes": 22079,
+      "git_blob": "bdf59a25380d52ac0a2a064012c078588f069542",
+      "sha256": "d68c27edd436d26dba86509d4302c98a0f81ac1ab97cd2f8413a8ef79624dfa2"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json",
+      "bytes": 11858,
+      "git_blob": "131cb75f05808bd4abc0db7a86d767e08e0dbbf1",
+      "sha256": "809447cd7b62716d03fd444b5722f549418282fc479831fd845d8376e02a59ce"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json",
+      "bytes": 18140,
+      "git_blob": "492051b8d8fcb5a4c5f8d540abd8946cae70e0a9",
+      "sha256": "bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db"
+    }
+  ],
+  "adapter_scientific_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run162_audit_layout/run162_original_audit_layout.py",
+      "bytes": 17081,
+      "git_blob": "f181a4e70a3fe8c7dfeddc210874c7f00ce4632a",
+      "sha256": "b311002dcbc20e2c557e68445750fbf239a9814a91690bd2a980ff55b72f2120"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair.md",
+      "bytes": 17395,
+      "git_blob": "1c6b2a7b817b305d3ffdc8f6f6bc48279044fefd",
+      "sha256": "e3e3322842f29f61f5deffc1fd37cbc9441d1e687815007ef4d26ec9d618658a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json",
+      "bytes": 10405,
+      "git_blob": "b4d7ed6989cf2c6db104f76edc1dc52edf7a8fd0",
+      "sha256": "8c1aed6572b10ad336674a22f51cfc7e47c28e925c376639712eb9c91fc2c046"
+    }
+  ],
+  "complete_administrative_files": [
+    {
+      "name": "run162_topic_metadata_census.py",
+      "path": ".github/administrative/visible-larger-run162/run162_topic_metadata_census.py",
+      "bytes": 10618,
+      "git_blob": "f52381dc3522dbc9d7e383d82652cd40c1f058cf",
+      "sha256": "f7769871c243eaa6d66282ab2a50893fd064fb2433d218ad4555912d184dfd00"
+    },
+    {
+      "name": "run162_admin.py",
+      "path": ".github/administrative/visible-larger-run162/run162_admin.py",
+      "bytes": 20370,
+      "git_blob": "6bd5165108d43fdf9e0ece3cc12a34690b517de8",
+      "sha256": "05913bbd1b678852704ff294e016c60f13598f79a86d13550723ee3b15201f24"
+    },
+    {
+      "name": "run162-admin-config.json",
+      "path": ".github/administrative/visible-larger-run162/run162-admin-config.json",
+      "bytes": 10754,
+      "git_blob": "1ffdd001fe023811992165777390105ec0667655",
+      "sha256": "19e69cbf20e84b6feb510b431c6f224bb53dd1fd528bc09a2e14655c0c1b9998"
+    },
+    {
+      "name": "run162-launch-INACTIVE.json",
+      "path": ".github/administrative/visible-larger-run162/run162-launch-INACTIVE.json",
+      "bytes": 1298,
+      "git_blob": "7d596b130de3ebe80e99859560e36fe864db7676",
+      "sha256": "d7d0adcda243bae0ef7c41e3fe088a818c6d32fd38d8e2de5b00520f8cc42768"
+    },
+    {
+      "name": "run162_artifacts.py",
+      "path": ".github/administrative/visible-larger-run162/run162_artifacts.py",
+      "bytes": 23446,
+      "git_blob": "3a8ef128ca037d68a0f0c700d4917c091e21e392",
+      "sha256": "d585a818b0b06df26ea5c0cd73db745f2698159804fbd696d0a93ba4604533ad"
+    },
+    {
+      "name": "run162_executor.py",
+      "path": ".github/administrative/visible-larger-run162/run162_executor.py",
+      "bytes": 26693,
+      "git_blob": "d3581d2266299e9da4e7ca4d15befae80e2fb71d",
+      "sha256": "6aa19c40241d47ad30e1afc7424c03c01e5073ce33499a2c8d54920aa7d35ad0"
+    },
+    {
+      "name": "run162_after_upload.py",
+      "path": ".github/administrative/visible-larger-run162/run162_after_upload.py",
+      "bytes": 19766,
+      "git_blob": "dbc8a843a180016b9fa8008d783c0d15fed815fa",
+      "sha256": "e9fd402de884fa48aa5803e946ff4cda6d6d6a9ad9838d42966b3a8012bde10c"
+    },
+    {
+      "name": "visible-larger-run162-original-audit-layout.yml",
+      "path": ".github/workflows/visible-larger-run162-original-audit-layout.yml",
+      "bytes": 12011,
+      "git_blob": "28f4c2459a16507f832e25516b4be11a4603d8a7",
+      "sha256": "bdd91e77a8c92c40a7905354474541a85ac79d8186c81968f17224fe29c1eded"
+    },
+    {
+      "name": "run162-original-audit-administration.md",
+      "path": ".github/administrative/visible-larger-run162/run162-original-audit-administration.md",
+      "bytes": 27216,
+      "git_blob": "b42950d348b87ce2ee6739adc587d009a22616c2",
+      "sha256": "e3f336b32d6816807eda3fc08fd4d55c8445ae1ac3b927586f9f9273ca988d7e"
+    }
+  ],
+  "manifest_path": ".github/administrative/visible-larger-run162/run162-administrative-manifest.json",
+  "complete_nonmanifest_file_count": 9,
+  "total_nonmanifest_bytes": 152172,
+  "workflow": ".github/workflows/visible-larger-run162-original-audit-layout.yml",
+  "control_ref": "visible-larger-run162-control",
+  "activation": "INACTIVE",
+  "future_actual_admin_commit": null,
+  "first_launch_by_root_only": true,
+  "source_bindings": "Original O=e60877...; adapter S and administrative A independently checked. Original source_identity and six original state files retain their true hashes; explicit runtime layout replacement has its own execution identity.",
+  "command_scope": "Call the complete run162_original_audit_layout.py CLI. It calls original Run158 A.main on the same complete frozen/F1/F2/F3 input and true immutable native complete-time prefix.",
+  "full_original_budget_unchanged": true,
+  "initial_actual_native_time_counts": {
+    "F1-A1": 33,
+    "F2-A1": 33,
+    "F3-A1": 33,
+    "F3-A2": 65,
+    "normal_pairs": 0
+  },
+  "final_complete_native_time_counts": {
+    "F1-A1": 33,
+    "F2-A1": 33,
+    "F3-A1": 33,
+    "F3-A2": 65,
+    "normal_pairs": 17
+  },
+  "whole_original_material_frame_attempts": 5,
+  "complete_current_artifact_required_before_continuation": true,
+  "original_failed_native_record_and_all_unknown_members_retained": true,
+  "no_scientific_local_or_preflight_execution": true,
+  "no_fixture_or_shortened_budget": true,
+  "sampled_failure_is_not_topic_completion": true,
+  "topic_completion_claimed": false,
+  "publication": "Root alone ordinary Git publishes each complete prepared item; NFF immediately rebases and checks both README blobs before event journaling.",
+  "files_under_100000_bytes": true
+}

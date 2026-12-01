@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T09:46:56.118854+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至69a63c5406acf8216db28e22a826e74ba817f801；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
+root于2026-12-01T09:47:24.844865+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至cbb6fda6cc867dfe848063b0ba53beba5ce70190；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -94,7 +94,7 @@ root于2026-12-01T09:46:56.118854+00:00在恢复后的本地partial shallow spar
 
 - **R1257。** 真临界双翼全2jet与独立非共轴CK输入已证；两固定g未互焊，第二临界和全闭几何继续。
 
-- **Run162。** 三完整科学件44881B已发布：只在原tt将负stride数组原序C-copy，原三源/g/F1–3不变且显式新adapter身份。真实父15465355615，复用已付3×33+65前缀，续原17整点对/5整mesh；行政链备齐后实际运行。见[合同](computations/run162-original-audit-layout-repair.md)。
+- **Run162。** 三科学44881B、十行政160569B及三首启件28506B全齐，INACTIVE至真实A可绑定。S=1793f238…、O=e60877c…、真父15465355615；只负stride原序C-copy，复用3×33+65并续原17全点对/5整mesh。census已精确列真实protocol名；下一真实唯一首启。
 
 - **R1258。** 真角周期fold给独立同g saddle collar；另完整厚torus D<1.927、全reach≥.225、八真标签δmat>.49及δE>0。厚体vv/qv精确而qq实际未解，collar不冒厚体g。继续完整物理Gram返回，详[证明](results/R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md)。
 

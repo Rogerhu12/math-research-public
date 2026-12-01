@@ -1,0 +1,224 @@
+# JSON syntax is a YAML subset. Run162 resumes original complete time prefixes under an explicit exact layout adapter.
+{
+  "name": "Run162 original Run158 audit with explicit layout repair",
+  "run-name": "${{ format('Run162 original audit continuation {0} parent {1}', inputs.attempt_index, inputs.root_run || github.run_id) }}",
+  "on": {
+    "workflow_dispatch": {
+      "inputs": {
+        "source_commit": {
+          "description": "Immutable separately reviewed original-audit layout adapter scientific source S",
+          "required": true,
+          "type": "string"
+        },
+        "admin_source_commit": {
+          "description": "Immutable reviewed independent executor and workflow source A",
+          "required": true,
+          "type": "string"
+        },
+        "root_run": {
+          "description": "Actual first Run162 audit-continuation workflow; blank only at initial launch",
+          "required": false,
+          "type": "string"
+        },
+        "activation": {
+          "description": "Inactive until root binds the real complete original parent",
+          "required": true,
+          "default": "INACTIVE",
+          "type": "choice",
+          "options": [
+            "INACTIVE",
+            "BOUND_ACTUAL_PARENT"
+          ]
+        },
+        "parent_receipt_json": {
+          "description": "Actual failed original Run158 whole audit receipt, or real uploaded prior Run162 raw state",
+          "required": true,
+          "type": "string"
+        },
+        "attempt_index": {
+          "description": "Actual administrative continuation ordinal; original immutable completed time prefixes and whole budget are unchanged",
+          "required": true,
+          "default": "0",
+          "type": "string"
+        }
+      }
+    }
+  },
+  "permissions": {
+    "contents": "write",
+    "actions": "write"
+  },
+  "concurrency": {
+    "group": "${{ format('run162-original-audit-chain-{0}', inputs.root_run || github.run_id) }}",
+    "cancel-in-progress": false
+  },
+  "env": {
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "GITHUB_TOKEN": "${{ github.token }}",
+    "RUN162_SOURCE_COMMIT": "${{ inputs.source_commit }}",
+    "RUN162_ADMIN_SOURCE_COMMIT": "${{ inputs.admin_source_commit }}",
+    "RUN162_ROOT_RUN": "${{ inputs.root_run || github.run_id }}",
+    "RUN162_ACTIVATION": "${{ inputs.activation }}",
+    "RUN162_PARENT_RECEIPT_JSON": "${{ inputs.parent_receipt_json }}",
+    "RUN162_ADMIN_DISPATCH_REF": "${{ github.ref_name }}",
+    "RUN162_ADMIN_WORKFLOW_NAME": "visible-larger-run162-original-audit-layout.yml",
+    "RUN162_ORIGINAL_CHECKOUT": "${{ github.workspace }}/original-run158",
+    "RUN162_OUTPUT": "${{ github.workspace }}/run162-output",
+    "RUN162_LIVE": "${{ github.workspace }}/run162-live",
+    "RUN162_AFTER": "${{ github.workspace }}/run162-after",
+    "RUN162_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run162-original-audit-layout.yml",
+    "RUN162_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run162/run162-admin-config.json",
+    "RUN162_ATTEMPT_INDEX": "${{ inputs.attempt_index }}"
+  },
+  "jobs": {
+    "worker": {
+      "if": "${{ inputs.activation == 'BOUND_ACTUAL_PARENT' }}",
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 360,
+      "steps": [
+        {
+          "name": "Check out the complete separately identified layout adapter S",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "${{ inputs.source_commit }}",
+            "path": "scientific",
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/scripts/run162_audit_layout/run162_original_audit_layout.py\n/topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair.md\n/topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json"
+          }
+        },
+        {
+          "name": "Check out separately identified administrative executor A",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "${{ inputs.admin_source_commit }}",
+            "path": "administrative",
+            "sparse-checkout": "/.github/administrative/visible-larger-run162/\n/.github/workflows/visible-larger-run162-original-audit-layout.yml"
+          }
+        },
+        {
+          "name": "Check out unchanged original Run158 source O independently",
+          "id": "original",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "e60877cbff16c65cc24cad2903319a8ec06de575",
+            "path": "original-run158",
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py\n/topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json"
+          }
+        },
+        {
+          "name": "Select the unchanged declared Python environment",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Restore the real failed audit and continue all original work with exact stride copies",
+          "id": "science",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && steps.original.outcome == 'success' }}",
+          "timeout-minutes": 330,
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "PYTHON_SETUP": "${{ steps.python.outcome }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run162/run162_executor.py --request topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json --config ../administrative/.github/administrative/visible-larger-run162/run162-admin-config.json --setup-conclusion \"$PYTHON_SETUP\""
+        },
+        {
+          "name": "Preserve the original immutable time prefix and every new actual output after quiescence",
+          "id": "prepare",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && steps.original.outcome == 'success' }}",
+          "timeout-minutes": 20,
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run162/run162_after_upload.py prepare-upload --request topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json --config ../administrative/.github/administrative/visible-larger-run162/run162-admin-config.json"
+        },
+        {
+          "name": "Upload all original and continued audit bytes before any continuation",
+          "id": "raw",
+          "if": "${{ always() && steps.prepare.outcome == 'success' && steps.prepare.outputs.upload_ready == 'true' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ steps.prepare.outputs.artifact_name }}",
+            "path": "run162-output/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        },
+        {
+          "name": "Bind the actual uploaded raw state and complete or interrupted original audit",
+          "id": "record",
+          "if": "${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "RUN162_ARTIFACT_ID": "${{ steps.raw.outputs.artifact-id }}",
+            "RUN162_ARTIFACT_DIGEST": "${{ steps.raw.outputs.artifact-digest }}",
+            "RUN162_ARTIFACT_URL": "${{ steps.raw.outputs.artifact-url }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run162/run162_after_upload.py record-upload --request topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json --config ../administrative/.github/administrative/visible-larger-run162/run162-admin-config.json"
+        },
+        {
+          "name": "Upload complete real upload and ordinary-git receipts",
+          "id": "receipt",
+          "if": "${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run162-receipt-{0}-audit-{1}-{2}-{3}', env.RUN162_ROOT_RUN, inputs.attempt_index, github.run_id, github.run_attempt) }}",
+            "path": "run162-after/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        },
+        {
+          "name": "Continue the remaining whole original audit only from its actual public raw parent",
+          "id": "dispatch",
+          "if": "${{ always() && steps.record.outcome == 'success' && steps.record.outputs.dispatch_needed == 'true' && steps.receipt.outcome == 'success' && steps.receipt.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "RUN162_RECEIPT_ARTIFACT_ID": "${{ steps.receipt.outputs.artifact-id }}",
+            "RUN162_RECEIPT_ARTIFACT_DIGEST": "${{ steps.receipt.outputs.artifact-digest }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run162/run162_after_upload.py dispatch --request topics/visible-flex-larger-amplitude/computations/run162-original-audit-layout-repair-request.json --config ../administrative/.github/administrative/visible-larger-run162/run162-admin-config.json"
+        },
+        {
+          "name": "Preserve the actual retry acknowledgement or administrative failure",
+          "id": "administration",
+          "if": "${{ always() && steps.dispatch.outcome != 'skipped' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run162-administration-{0}-audit-{1}-{2}-{3}', env.RUN162_ROOT_RUN, inputs.attempt_index, github.run_id, github.run_attempt) }}",
+            "path": "run162-after/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        }
+      ]
+    }
+  }
+}

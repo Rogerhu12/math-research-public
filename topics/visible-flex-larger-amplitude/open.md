@@ -109,3 +109,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1259 — 整纵行配平后继续真实剪切补偿
 
 [R1259](results/R1259-longitudinal-registration-on-the-thick-moving-torus-preserves-the-eight-witnesses-and-shortens-every-section-center.md)以共同Bishop锚/严格单调Q反函数保两deck及八真材料标签，Gram=(h0 dq+A dv)^2+ρ²dv²。各q各正相截面平均速度严格<1且有实际正界；A的全函数已给，末(0,0)误差>.008。完整systole/弯能论证排指定两物面的任意同g重标；下一步真实三维联动和全period，不再纯材料修正。
+
+## Run162 — 完整行政与首启源已发布
+
+十件160569B与三INACTIVE首启件28506B已经完整发布。新census仅将protocol basename改成真实run162-original-audit-administration.md，manifest与首启request身份同步；科学三件/原O均不改。待实际A后固定control并唯一真实CLI首启，续原全部17点对/5整mesh并保3×33+65已完成前缀。不得重复首启或凭workflow绿灯判科学通过。
