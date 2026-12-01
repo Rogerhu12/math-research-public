@@ -1,0 +1,234 @@
+{
+  "K": 96,
+  "M": 20,
+  "nr": 96,
+  "nt": 224,
+  "scale": 0.8268001397201997,
+  "heightMm": 124.02002095802996,
+  "diameterMm": 150.0,
+  "certifiedDiameterRangeMm": [
+    149.995432245845,
+    150.00456775415503
+  ],
+  "diameterConvention": "Nominal 150 mm at the midpoint of the R154 source diameter enclosure.",
+  "fixedBoth": true,
+  "fullLobe": true,
+  "widthD": 0.05,
+  "optimizationResidualTarget": 2e-05,
+  "normalizedState": "Saved x[2:], coeff use the H150 length scale; multiply by c for physical mm.",
+  "physicalOutput": "Displacements and reactions converted to D150 mm and N; energies in N mm.",
+  "records": [
+    {
+      "U": 86.91767858204152,
+      "Um": 3.1939727566755556,
+      "Ub": 83.72370582536597,
+      "gradInf": 94.27069623931003,
+      "phaseDeg": 45.0,
+      "lobeScale": 0.5484769077179228,
+      "equatorR2": 7.417839967612936,
+      "equatorR2AngleDeg": 44.992830464572904,
+      "maxDispMm": 10.781882842189583,
+      "minAreaRatio": 0.9989223438197081,
+      "faceStrainMin": -0.009328121176027883,
+      "faceStrainMax": 0.009379381435992498,
+      "midStrainMin": -0.0014649976046313966,
+      "midStrainMax": 0.001452349233773434,
+      "iterations": 1,
+      "converged": true,
+      "message": "Analytic Hessian constrained Newton correction",
+      "whitenedGradInf": 6.396174470236262e-06,
+      "activeGradInf": 94.27069623931003,
+      "newton": {
+        "initialResidual": 0.0002376076718693389,
+        "finalResidual": 6.396174470236262e-06,
+        "hessianActionCenteredRelative": 9.158011219615492e-09,
+        "materialMetricSpectrum": [
+          5.086771421422016e-10,
+          120.98027967773287,
+          1.2098027967773285e-09
+        ],
+        "history": [
+          {
+            "outer": 0,
+            "previousResidual": 0.0002376076718693389,
+            "energyNmm": 86.91767858204152,
+            "projectedResidual": 6.396174470236262e-06,
+            "cgIterations": 2,
+            "cgRelative": 0.0009744237248919583,
+            "negativeCurvature": false,
+            "stepScale": 1.0,
+            "accepted": true
+          }
+        ]
+      },
+      "controlRadialCosMm": 7.422537862448109,
+      "controlRadialSinMm": 1.1014670699833482e-13,
+      "zeroAmplitudeActive": false,
+      "projectedGradientInf": 6.396174470236262e-06,
+      "amplitudeReactionN": 12.700605112185444,
+      "observableMultiplierN": -10.070308321025099,
+      "positiveAmplitudeMultiplierN": 0.0,
+      "nominalAnglePartialNmm": 82.45585228321148,
+      "torqueNmmPerRad": 149.95606652673203,
+      "maxDistanceToNaturalMaterialMm": 10.781882842189583,
+      "branch": "forward",
+      "deg": 45,
+      "residualTargetReached": true,
+      "optimizationPasses": [
+        {
+          "budget": 400,
+          "iterations": 400,
+          "U": 86.91820740193384,
+          "projectedGradientInf": 0.0002376076717582766,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+          "newton": null
+        },
+        {
+          "budget": "Newton",
+          "iterations": 1,
+          "U": 86.91767858204152,
+          "projectedGradientInf": 6.396174470236262e-06,
+          "message": "Analytic Hessian constrained Newton correction",
+          "newton": {
+            "initialResidual": 0.0002376076718693389,
+            "finalResidual": 6.396174470236262e-06,
+            "hessianActionCenteredRelative": 9.158011219615492e-09,
+            "materialMetricSpectrum": [
+              5.086771421422016e-10,
+              120.98027967773287,
+              1.2098027967773285e-09
+            ],
+            "history": [
+              {
+                "outer": 0,
+                "previousResidual": 0.0002376076718693389,
+                "energyNmm": 86.91767858204152,
+                "projectedResidual": 6.396174470236262e-06,
+                "cgIterations": 2,
+                "cgRelative": 0.0009744237248919583,
+                "negativeCurvature": false,
+                "stepScale": 1.0,
+                "accepted": true
+              }
+            ]
+          }
+        }
+      ],
+      "initialCheck": {
+        "physicalU": 86.92241146754627,
+        "independentlyScaledU": 86.92241146754627,
+        "UrelativeError": 0.0,
+        "amplitudeGradientNmm": 94.2689779469166,
+        "amplitudeCenteredFDNmm": 94.26897856812387,
+        "amplitudeDerivativeRelativeError": 6.589731562203874e-09,
+        "admissibleWhitenedGradientL2": 0.09546994799352092
+      }
+    },
+    {
+      "U": 155.14606168583973,
+      "Um": 5.378447443628021,
+      "Ub": 149.7676142422117,
+      "gradInf": 162.97787152225024,
+      "phaseDeg": 90.0,
+      "lobeScale": 0.1819071049371196,
+      "equatorR2": 7.4175328953396935,
+      "equatorR2AngleDeg": -89.99999999990187,
+      "maxDispMm": 15.246007681441643,
+      "minAreaRatio": 0.9983168366578379,
+      "faceStrainMin": -0.012425045838869145,
+      "faceStrainMax": 0.012587498366590726,
+      "midStrainMin": -0.0020447768428346973,
+      "midStrainMax": 0.0016238138560673784,
+      "iterations": 1,
+      "converged": true,
+      "message": "Analytic Hessian constrained Newton correction",
+      "whitenedGradInf": 4.577804279315093e-06,
+      "activeGradInf": 153.50168181546127,
+      "newton": {
+        "initialResidual": 0.0002375839977452359,
+        "finalResidual": 4.577804279315093e-06,
+        "hessianActionCenteredRelative": 1.1392941194785138e-08,
+        "materialMetricSpectrum": [
+          1.2225242797366262e-09,
+          179.68366284251687,
+          1.7968366284251685e-09
+        ],
+        "history": [
+          {
+            "outer": 0,
+            "previousResidual": 0.0002375839977452359,
+            "energyNmm": 155.14606168583973,
+            "projectedResidual": 4.577804279315093e-06,
+            "cgIterations": 3,
+            "cgRelative": 0.0001850365285323082,
+            "negativeCurvature": false,
+            "stepScale": 1.0,
+            "accepted": true
+          }
+        ]
+      },
+      "controlRadialCosMm": 7.4225378624481,
+      "controlRadialSinMm": 6.441034222563073e-14,
+      "zeroAmplitudeActive": false,
+      "projectedGradientInf": 4.577804279315093e-06,
+      "amplitudeReactionN": 20.680489252526588,
+      "observableMultiplierN": 1.6686875793652465e-07,
+      "positiveAmplitudeMultiplierN": 0.0,
+      "nominalAnglePartialNmm": 5.780916948062677e-09,
+      "torqueNmmPerRad": -1.9797779915169073e-06,
+      "maxDistanceToNaturalMaterialMm": 15.246007681441643,
+      "branch": "forward",
+      "deg": 90,
+      "residualTargetReached": true,
+      "optimizationPasses": [
+        {
+          "budget": 400,
+          "iterations": 400,
+          "U": 155.14714687351017,
+          "projectedGradientInf": 0.00023758399775613754,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+          "newton": null
+        },
+        {
+          "budget": "Newton",
+          "iterations": 1,
+          "U": 155.14606168583973,
+          "projectedGradientInf": 4.577804279315093e-06,
+          "message": "Analytic Hessian constrained Newton correction",
+          "newton": {
+            "initialResidual": 0.0002375839977452359,
+            "finalResidual": 4.577804279315093e-06,
+            "hessianActionCenteredRelative": 1.1392941194785138e-08,
+            "materialMetricSpectrum": [
+              1.2225242797366262e-09,
+              179.68366284251687,
+              1.7968366284251685e-09
+            ],
+            "history": [
+              {
+                "outer": 0,
+                "previousResidual": 0.0002375839977452359,
+                "energyNmm": 155.14606168583973,
+                "projectedResidual": 4.577804279315093e-06,
+                "cgIterations": 3,
+                "cgRelative": 0.0001850365285323082,
+                "negativeCurvature": false,
+                "stepScale": 1.0,
+                "accepted": true
+              }
+            ]
+          }
+        }
+      ],
+      "initialCheck": {
+        "physicalU": 155.15467678619038,
+        "independentlyScaledU": 155.15467678619038,
+        "UrelativeError": 0.0,
+        "amplitudeGradientNmm": 153.4719894338968,
+        "amplitudeCenteredFDNmm": 153.47199003485912,
+        "amplitudeDerivativeRelativeError": 3.915778529514781e-09,
+        "admissibleWhitenedGradientL2": 0.12110936831950912
+      }
+    }
+  ]
+}

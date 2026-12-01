@@ -1,0 +1,18 @@
+{
+  "run_id": "46743470377",
+  "job": "held-d150",
+  "source_sha": "d668f8874c7011b867d10476c495d52e560e0f06",
+  "hashes": {
+    "D150-normalized-heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-45.npz": "f84289664454c1a9d41786b470c7655d213f21c2fa5ea58ecbde155c9e4ec434",
+    "D150-heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe.json": "71857c360e116b3e040582b5390f7df93c28968c855c2b4869c516d384992a99",
+    "D150-normalized-heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-90.npz": "6abdf54ee9b818ad15e26f5de0caa2e7138e65d2b32349345832b889c5743a2a",
+    "D150-K80-G4.json": "13217ec80046f35d94c2e8a4d43e1c1bf8b3598751c2b1ce5dc7677d85454b31",
+    "D150-K96-G4.json": "3a8c1f879ab152508c41e9d2cbccfd37fef33a1073113b118fa153adcb215bcc",
+    "D150-convergence.json": "85cb4d346474e4b01d643011a3cb3d9ee45651ec485866240862a6fe29cb9ff7",
+    "D150-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json": "f534ab0b2e4f726e5425e06e905aa13c8f8b853caf511ce72f6f0b14d5876ccb",
+    "D150-input-states.json": "5d8af1c60f94a1098f2aedba42202417cf86054d34cc0ad6dce470acf896d45a",
+    "D150-normalized-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz": "5103589f1fcfd9b637a7e5e9a77b9bab3a971a5657413b4eaa645dc10d6fbb75",
+    "D150-normalized-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz": "45dab548430e530e3a378690c37717b021a3c09cf312cfe74b852021f32fcc3a"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}

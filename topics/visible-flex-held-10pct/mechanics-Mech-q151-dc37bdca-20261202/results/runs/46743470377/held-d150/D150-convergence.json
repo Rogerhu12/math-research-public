@@ -1,0 +1,77 @@
+{
+  "relative_change_definition": "abs(finer-coarser)/abs(finer)",
+  "levels": [
+    {
+      "K": 80,
+      "physicalMetrics": {
+        "U45_G4_Nmm": 87.11652531042888,
+        "tension45": 0.009757287965423331,
+        "compression45": -0.009718213841796917,
+        "vm45_MPa": 17.537047422764516,
+        "force45_N": 12.722161571833734,
+        "torque45_NmmPerRad": 150.1957205592079,
+        "U90_G4_Nmm": 155.35289706234965,
+        "tension90": 0.012926760446890413,
+        "compression90": -0.012768815286198928,
+        "vm90_MPa": 22.809445300605134,
+        "force90_N": 20.716660245194852
+      },
+      "relativeChange": {},
+      "changeTargets": {
+        "U45_G4_Nmm": 0.01,
+        "tension45": 0.02,
+        "compression45": 0.02,
+        "vm45_MPa": 0.02,
+        "torque45_NmmPerRad": 0.01,
+        "U90_G4_Nmm": 0.01,
+        "tension90": 0.02,
+        "compression90": 0.02,
+        "vm90_MPa": 0.02
+      },
+      "allComparedTargetsMet": null,
+      "bothResidualTargetsMet": true
+    },
+    {
+      "K": 96,
+      "physicalMetrics": {
+        "U45_G4_Nmm": 86.90559382145659,
+        "tension45": 0.009562004442649236,
+        "compression45": -0.0095158933329917,
+        "vm45_MPa": 17.28248241287738,
+        "force45_N": 12.700605112185444,
+        "torque45_NmmPerRad": 149.95606652673203,
+        "U90_G4_Nmm": 155.1281631349081,
+        "tension90": 0.012779785317907424,
+        "compression90": -0.012629200405014737,
+        "vm90_MPa": 22.632452350809743,
+        "force90_N": 20.680489252526588
+      },
+      "relativeChange": {
+        "U45_G4_Nmm": 0.0024271336250879447,
+        "tension45": 0.020422864677104337,
+        "compression45": 0.02126132583934816,
+        "vm45_MPa": 0.014729655370426321,
+        "force45_N": 0.00169727815784206,
+        "torque45_NmmPerRad": 0.0015981616351156212,
+        "U90_G4_Nmm": 0.0014486984368280499,
+        "tension90": 0.011500594519145955,
+        "compression90": 0.011054926417095554,
+        "vm90_MPa": 0.00782031690830263,
+        "force90_N": 0.0017490395041715558
+      },
+      "changeTargets": {
+        "U45_G4_Nmm": 0.01,
+        "tension45": 0.02,
+        "compression45": 0.02,
+        "vm45_MPa": 0.02,
+        "torque45_NmmPerRad": 0.01,
+        "U90_G4_Nmm": 0.01,
+        "tension90": 0.02,
+        "compression90": 0.02,
+        "vm90_MPa": 0.02
+      },
+      "allComparedTargetsMet": false,
+      "bothResidualTargetsMet": true
+    }
+  ]
+}

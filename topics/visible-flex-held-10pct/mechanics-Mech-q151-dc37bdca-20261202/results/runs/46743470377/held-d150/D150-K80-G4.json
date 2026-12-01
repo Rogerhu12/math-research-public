@@ -1,0 +1,134 @@
+[
+  {
+    "input": "D150-physical-heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-45.npz",
+    "widthD": 0.05,
+    "bodyDivisions": 256,
+    "collarDivisions": 96,
+    "azimuths": 256,
+    "reintegrationGaussOrder": 4,
+    "UmembraneNmm": 3.2471462789414214,
+    "UbendingNmm": 83.86937903148747,
+    "UNmm": 87.11652531042888,
+    "chartedRadialSamples": 5870,
+    "includedSourceKnots": true,
+    "byPhysicalFace": {
+      "exterior": {
+        "strainMin": -0.009718213841796917,
+        "strainMax": 0.008635416477372777,
+        "vmMaxMPa": 17.537047422764516,
+        "collarStrainMin": -0.0020109972574535646,
+        "collarStrainMax": 0.0023056449484185467,
+        "collarVmMaxMPa": 3.0818071640302342
+      },
+      "interior": {
+        "strainMin": -0.008241029257230133,
+        "strainMax": 0.009757287965423331,
+        "vmMaxMPa": 15.714774780810107,
+        "collarStrainMin": -0.0017066488941077968,
+        "collarStrainMax": 0.0016240150405254863,
+        "collarVmMaxMPa": 2.2747456139050364
+      }
+    },
+    "faceVmMax": {
+      "MPa": 17.537047422764516,
+      "face": "exterior",
+      "side": -1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 355.78125
+    },
+    "collarVmMaxMPa": 3.0818071640302342,
+    "collarFaceMin": -0.0020109972574535646,
+    "collarFaceMax": 0.0023056449484185467,
+    "faceMin": {
+      "strain": -0.009718213841796917,
+      "face": "exterior",
+      "side": -1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 172.96875,
+      "collarFraction": 12.62979236064762
+    },
+    "faceMax": {
+      "strain": 0.009757287965423331,
+      "face": "interior",
+      "side": 1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 350.15625,
+      "collarFraction": 12.62979236064762
+    },
+    "midMin": -0.0014420659772286888,
+    "midMax": 0.001433593107774798,
+    "scale": 0.8268001397201997,
+    "physicalThicknessMm": 0.6,
+    "deg": 45,
+    "normalizedState": "D150-normalized-heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-45.npz"
+  },
+  {
+    "input": "D150-physical-heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-90.npz",
+    "widthD": 0.05,
+    "bodyDivisions": 256,
+    "collarDivisions": 96,
+    "azimuths": 256,
+    "reintegrationGaussOrder": 4,
+    "UmembraneNmm": 5.489543751575058,
+    "UbendingNmm": 149.86335331077458,
+    "UNmm": 155.35289706234965,
+    "chartedRadialSamples": 5870,
+    "includedSourceKnots": true,
+    "byPhysicalFace": {
+      "exterior": {
+        "strainMin": -0.012768815286198928,
+        "strainMax": 0.011750169692953748,
+        "vmMaxMPa": 22.809445300605134,
+        "collarStrainMin": -0.0027903427136215016,
+        "collarStrainMax": 0.0035044104253137568,
+        "collarVmMaxMPa": 4.684934181960582
+      },
+      "interior": {
+        "strainMin": -0.009887227156175647,
+        "strainMax": 0.012926760446890413,
+        "vmMaxMPa": 20.166755872455354,
+        "collarStrainMin": -0.002473296790723836,
+        "collarStrainMax": 0.0021386963631492015,
+        "collarVmMaxMPa": 3.296692343562283
+      }
+    },
+    "faceVmMax": {
+      "MPa": 22.809445300605134,
+      "face": "exterior",
+      "side": -1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0
+    },
+    "collarVmMaxMPa": 4.684934181960582,
+    "collarFaceMin": -0.0027903427136215016,
+    "collarFaceMax": 0.0035044104253137568,
+    "faceMin": {
+      "strain": -0.012768815286198928,
+      "face": "exterior",
+      "side": -1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0,
+      "collarFraction": 12.62979236064762
+    },
+    "faceMax": {
+      "strain": 0.012926760446890413,
+      "face": "interior",
+      "side": 1,
+      "materialQ": 0.031738242052694925,
+      "geodesicPoleD": 0.7314896180323811,
+      "uDeg": 0.0,
+      "collarFraction": 12.62979236064762
+    },
+    "midMin": -0.0020201550600182556,
+    "midMax": 0.0016258095231805663,
+    "scale": 0.8268001397201997,
+    "physicalThicknessMm": 0.6,
+    "deg": 90,
+    "normalizedState": "D150-normalized-heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-90.npz"
+  }
+]
