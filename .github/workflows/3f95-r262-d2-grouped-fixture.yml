@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 6a306cc093b0a76370bcb264068c325ed2ab7469
+          ref: 45ddd50dfd75d139ba2ce47de7fafbf66ef181c8
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
