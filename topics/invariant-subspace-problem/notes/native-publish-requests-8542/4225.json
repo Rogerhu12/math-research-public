@@ -1,0 +1,32 @@
+{
+  "number": 4225,
+  "message": "isp: recover both actual pzero columns from full N6 and N7 and compress all high sources ordinarily (4225)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-pzero-full-N6-N7-4225-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-pzero-full-N6-N7-4225-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4225 p0真N6/N7唯一两K列，8RNC/Rell/七低/八高P/单N8共25余源与原PN/五mean双向；4222非零Hwt保，4215尾冻。4224 311整𝒟0原m/p、真P2两头、十六偶奇及HiHj厚度续。4221 m0 C66必要式及每固定QQ R面闭，4220尾冻。4223 strictsum2整Δρ0三同点K/正乘伪除adj给非零位置必要式，Djet²/T30²及4219全35行保。各一般图未空。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4222整个p0由真实N5得到同K六次/九次位置行及非恒等零纯(m,t)普通必要式；整相容仍开。**",
+      "**4225整个p0由真N6/N7唯一恢复两条实际K列，并把全高P/N普通压为25个同点余源；整相容仍开。** [完整636行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md)接4218/4222。N6/N7保C00/C01与ek/RN，原P5父费先付；旧χq*δ²头恢复第一列末两项，经原P0…5有限反演得第二列。两列K^-1/八RNC、双self平方/BC/r2C全保；λ/d及x*−y*只沿实际旧像付款，x*=0/y*=0无穷支撑保。明确Qhom=Y5Q(X/Y)，同节点完整三次/二次差把高N8…10归单N8、高P6…15归八行P6…13。七低+八RNC+Rell+八高P+单N8共25行，连全部trace/Gram/germ/幅度/支撑/essential/rank，与原P16/N11/五mean普通双向；θ父费极阶≤4/5，两θ/两A仍用原覆盖。4222非零Hwt只作有父乘子的冗余源，不代替原位置行；有限/空性仍开。4215 PC起/目标/Cclear/原尾持续冻结，续三重A实际dual mean及固定K位置相容。"
+    ]
+  ],
+  "indexEntry": "- **整个p0的完整N6/N7、两实际K列唯一恢复与全高P/N普通压缩** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md)。完整636行纯证，C00/C01交项及原P5父费全保；旧头恢复两列最后系数，八RNC/双自项/r2C/真实BC边付款。全齐次节点差把高N归单N8、高P归八行，25显示余源连原尺度/支撑与全P16/N11/五mean双向；未称有限/空，0执行。",
+  "logLines": [
+    "4225 canonical2f1d33613d8310ab8d0e2b2ec33a6a767f69a763，20342B/636/SHAcbed11514452c6f356a162728193fca8ba395e49c7d11d0899264a872acf4200。root全文读81aa原629行，最终只加7行Qhom=Y5Q(X/Y)、Phom=Y15P(X/Y)、Nhom=Y10N(X/Y)约定，原629行逐字同；0数学执行/import/AST/FIRST。root读取4202f768原238–272行C00/完整N，并直接以N(eA)复得C00，逐项手卷N6/N7全部项。",
+    "root从Δ^j/Y^(j−1)重核完整h5/P5父式和aGr0符号，核C00/C01首次项、RN/ek原乘子、同χq*δ²头及实际theta4/5费用。两条实际K^-1列均唯一，八Veronese/λ像付款、两个self平方、真实BC与C二阶r2C全保；原D/d/F/trace随完整Gram变化。原hom方向已明确，root核两个真实节点三次/二次误差及N9/N10/P14/P15普通返，不反x/y，simple∞保。",
+    "原七低+八RNC+Rell+八高P6…13+单N8=25显示余源，连全部原定义/支撑/幅度/germ/essential/rank与原P16/N11/五mean双向；Hwt仅旧非零普通后果，不冒充独立余维。theta两图与A两CRT只用原见证及有限正幂费用，未反新头。stable局部核范围准确留正文，不扩大全文。4215冻结QQ(t)[m]尾未执行，继续三重A的实际dual mean/trace-free位置限制。",
+    "4224已推mainb027755a11527f52f3253442ee107481efed1992/09:03:44.558575，6次并发非快进均立即pull--rebase/规则比较再推，第7次成；末真read83d58af4a21381c8b1cf3d0ffdf7408f05e24297/09:03:42.325813，两README全程未变，题196975677B。私库08:56:40真reade6870fb913a160a50d4a19401df68c1d6023ca4d/根规则QUEUE准确。strictsum2整b列五jet恢复、整𝒟0后继继续，普通ISP完成标准未达。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md",
+      "blob": "2f1d33613d8310ab8d0e2b2ec33a6a767f69a763",
+      "sha256": "cbed11514452c6f356a162728193fca8ba395e49c7d11d0899264a872acf4200"
+    }
+  ]
+}

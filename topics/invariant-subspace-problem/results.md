@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p0的完整N6/N7、两实际K列唯一恢复与全高P/N普通压缩** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md)。完整636行纯证，C00/C01交项及原P5父费全保；旧头恢复两列最后系数，八RNC/双自项/r2C/真实BC边付款。全齐次节点差把高N归单N8、高P归八行，25显示余源连原尺度/支撑与全P16/N11/五mean双向；未称有限/空，0执行。
+
 - **311整交差平方零层：原m/p单位、P2两头覆盖与完整高PN偶奇桥** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md)。完整768行纯证，原六低费+4188/4205证书给整𝒟0上的m/p；真P2两个头普通1及实际ell/F恢复。保非零T1、偶块mean偏差、完整N2/E2和原P16/N11的十六行/所有HiHj厚度。未称纯基有限、整图空或把nil取根；0执行。
 
 - **严格总和二互补分量：整临界二重层、三真实K查询及非零保留位置普通来源** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md)。完整921行纯证，原P3只给T30²并保Djet²；固定四列/七步正乘伪除/四阶adj覆盖未付H与全降头。实际同K变帧的mod7全表给det4，必要式非零；原Nw/mean首一/全PN/曲线/尺度同点联立，未称独立、有限或空。0执行。

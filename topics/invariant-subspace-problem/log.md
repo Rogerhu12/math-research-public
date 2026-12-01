@@ -82,3 +82,9 @@
 - root手核完整Qodd差、M恢复、纯moment恒等式与两头ordinary1；真P2头A=H−L²、B=VH共同覆盖而非单头单位/纯基Bezout，原F/ell恢复令D/d/trace随动。独立从原BN(T0,T2)+N(T1)全展开核N2，从原Casimir核E2与4κp²ε² mean差，T1=-2pε未删；m/p单位不迁p0或m0内部其它单位。literature仅(17)到(20)局部显示收项核，如正文注明。
 - 原完整查询Q=Y+ωε在固定K/实际五列上给P16/N11字面偶奇桥；root核D−D0全交项、Λ0P−3A_QN的奇平方抵消、十六原Hi−δxOi与所有κHiHj−𝒟OiOj。只保理想平方零，不取Hi或δx的约化；全部九低余源、δxΨ、全mean/simple/高PN/原位置仍保。继续两头后的实际高源相容；4220/4215及其它失败尾、已闭支和成功程序一律未重开。
 - 4223已推main80e132178a01ed65b3102f8d32f9ee5de2d22c0d/08:57:47.689251，真pull/read2c475e500f17260f8eda2ba9bf38118e2560f1ea/08:57:42.946791，两README未变，题196899805B。私库run46611602547/job142517971965真pull08:56:38.723936→08:56:40.516965，reade6870fb913a160a50d4a19401df68c1d6023ca4d，根ed9da未变、QUEUE准确/clean/main，未写私库main。p0真N6/N7完整稿及strictsum2实际b列恢复继续，普通ISP未完成。
+
+2026-12-01 17:10 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4225 canonical2f1d33613d8310ab8d0e2b2ec33a6a767f69a763，20342B/636/SHAcbed11514452c6f356a162728193fca8ba395e49c7d11d0899264a872acf4200。root全文读81aa原629行，最终只加7行Qhom=Y5Q(X/Y)、Phom=Y15P(X/Y)、Nhom=Y10N(X/Y)约定，原629行逐字同；0数学执行/import/AST/FIRST。root读取4202f768原238–272行C00/完整N，并直接以N(eA)复得C00，逐项手卷N6/N7全部项。
+- root从Δ^j/Y^(j−1)重核完整h5/P5父式和aGr0符号，核C00/C01首次项、RN/ek原乘子、同χq*δ²头及实际theta4/5费用。两条实际K^-1列均唯一，八Veronese/λ像付款、两个self平方、真实BC与C二阶r2C全保；原D/d/F/trace随完整Gram变化。原hom方向已明确，root核两个真实节点三次/二次误差及N9/N10/P14/P15普通返，不反x/y，simple∞保。
+- 原七低+八RNC+Rell+八高P6…13+单N8=25显示余源，连全部原定义/支撑/幅度/germ/essential/rank与原P16/N11/五mean双向；Hwt仅旧非零普通后果，不冒充独立余维。theta两图与A两CRT只用原见证及有限正幂费用，未反新头。stable局部核范围准确留正文，不扩大全文。4215冻结QQ(t)[m]尾未执行，继续三重A的实际dual mean/trace-free位置限制。
+- 4224已推mainb027755a11527f52f3253442ee107481efed1992/09:03:44.558575，6次并发非快进均立即pull--rebase/规则比较再推，第7次成；末真read83d58af4a21381c8b1cf3d0ffdf7408f05e24297/09:03:42.325813，两README全程未变，题196975677B。私库08:56:40真reade6870fb913a160a50d4a19401df68c1d6023ca4d/根规则QUEUE准确。strictsum2整b列五jet恢复、整𝒟0后继继续，普通ISP完成标准未达。
