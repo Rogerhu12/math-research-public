@@ -73,6 +73,17 @@ The complete six-chart field is observed at all listed grid points. Reconstruct 
         "0fcd0958b4c11d310601a8add083087d6c038b90",
         "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
       ]
+    },
+    {
+      "utc": "2026-12-01 21:58:52 UTC",
+      "runner": "46753877294",
+      "private": "f22ba50e14571ac8c7e337545299b44dd54c78ed",
+      "public": "b28c953fdba5d59dae563a89b25692a614f7b3bc",
+      "README_blobs": [
+        "7995ed481ede27c17bd5bc67b80604612403a328",
+        "0fcd0958b4c11d310601a8add083087d6c038b90",
+        "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      ]
     }
   ],
   "completed_layers": {
@@ -679,6 +690,43 @@ The complete six-chart field is observed at all listed grid points. Reconstruct 
         },
         "field": "bafcb4b83cf5e246456249f7b2ab51bea9301741343eda1d5d332fb56184ff3d",
         "archive": "91739786a48da545819e4e4f533149b10ea43852f82395836c58ccc9f756a113"
+      }
+    },
+    "layer-1-terminal.json": {
+      "sha256": "21cfb9f9a215ef6059165c23c47f21458ed8ca6969a2ff3930464b0a406fc042",
+      "result": {
+        "stage": "third-grid",
+        "level": [
+          16,
+          8,
+          4
+        ],
+        "accepted": 3,
+        "field": "bafcb4b83cf5e246456249f7b2ab51bea9301741343eda1d5d332fb56184ff3d",
+        "independent": {
+          "peak": 0.7045018040666164,
+          "peak_at": [
+            10,
+            5,
+            0.42544444444444446,
+            0.668180706355311
+          ],
+          "K": 4.847640707340714,
+          "K_at": [
+            10,
+            0,
+            0.42544444444444446,
+            5.509323484018271
+          ],
+          "indefinite_debt": 1.8522175917055117,
+          "min_det": 0.009784389055386224,
+          "retained_wings_sample_peak": 2.2453851690452156e-09
+        },
+        "grid": [
+          27,
+          61,
+          11
+        ]
       }
     }
   },
