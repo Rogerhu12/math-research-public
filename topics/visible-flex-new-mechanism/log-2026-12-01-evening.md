@@ -29,3 +29,12 @@
 finite_angle_ultra全文核d87b39的五源及旧三基础接口；terminal_bvp_cont另核tensor/absmean/Plan与正三次荷的符号、非零Fourier2倍及m3权。实际octic U/U′/U″生成整盒V，m3点值augmentation与k0/2/4/6/8二阶field、两种物理P的三次功一致。原H92官方档仅验材料/6+6/原费/旧k13范围身份，不复算已付根或13次谱。
 
 同父子盒只在母有向inverse norm已证时继承，仍重算真实势/ground/forcing/残差；未闭范围完整保存。入口9c287d/cfg389174/WF48dab源hash/公开Actions和官输入绑定通过，尚无新数值结果，独占科学费由真实运行记。此新任务不等待H95面结论，但最终C3分支条件必须与真正primary faces联合，不能以诊断替完整族。
+
+
+## 2026-12-01 — 整转真5后的真切平面二次实体剪切
+
+<!-- reviewed-publication-key: r938-true-tangent-quadratic-shears-after-the-five-accepted-rolling-bundles -->
+
+fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/temporal/witness_budget：官15512649451/SHA31e90…的5保/24新图/128试/2636111744675ns，先15原图/2051585148398ns另账，按真顺序39图复合全部六迹及两短弦moment，旧g/q及每代两网原峰原时刻恢复。新F=x+v φ(E(x−c))，二元φ=½uᵀHu χ1χ2，整数四元数架除2^30保证Ev=0；真原点φ=dφ=0、J=I，源g不变，II精确增(n·v)BHBᵀ。Cholesky谱clip和B逆/投影因子公式根另逐式核实。
+
+所有当前实体伙伴都实际复合；伙伴rank1只在两真lateral芯内才精确消源法弦，其他仍作方向、不冒已消。两端真梯度及∫(1−t)/∫t Hess完整，±1/±2分片后的加权被积degree≤11，GL8只给相同浮实体伴随、不冒有向连续证。新lift全严格内时，旧端图仍扣原witness预算，每个新候选再读三Gram、κ和双序球；没有据局部clip或全空间同胚宣reach≥.1D。
