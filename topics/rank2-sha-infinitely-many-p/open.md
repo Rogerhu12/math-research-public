@@ -147,3 +147,5 @@ true point-only转移把同域压回原degree p² plane，且所有projective方
 原Div坏方向现在无需扩whole-cap field即可落在targeted原p² plane；原division均精确survive，存在真正非零zβ_x usual norm。需要在同一U/C再取inverse-z并控制ker z，现有division norm属于原Div，不可与有限CT非零配对偷换。[完整证明](results/R1082-a-specified-original-divisible-direction-splits-on-one-small-plane-and-its-divisions-survive-exactly.md)。
 
 对企图先用regular J split原Div ξ再作inverse-z的路线，所缺原t₀条件已精确为整个primitive regular point array T_J(t₀)=0。只知y_J strict不够；须真正构造满足全array条件的同J，或改用原mixed plane中真实点数组为零的新输入。[完整证明](results/R1082-the-exact-original-inert-place-gate-for-a-divided-elliptic-donor-from-an-actual-regular-circle.md)。
+
+同原p² plane已有真正nondivisible all-edge-cap测试类∂_U X，且是原base点的actual divided point norm产生；全edge真dual cor必须annihilate它。欲闭门需同一A_U上的不正交真实norm，不能把U/D的X norm改成D/K的X norm。[完整证明](results/R1082-a-strict-base-point-is-a-genuine-norm-down-every-edge-of-one-fixed-two-circle-plane.md)。
