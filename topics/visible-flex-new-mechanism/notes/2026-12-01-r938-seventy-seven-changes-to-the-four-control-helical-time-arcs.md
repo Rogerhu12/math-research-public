@@ -1,0 +1,11 @@
+# Seventy-seven changes to the four-control helical time arcs
+
+The cubic path retained 77 working changes in 675 trials over 164 visits. The source fixed the original helical first form, the actual two endpoint fields at entry and the existing smooth physical time convention. Each cubic edge contributed two independent interior Cartesian control fields, and later changes of shared nodes affected both neighboring edges. This run started from the 72-change state, separately from the 101-change adaptive piecewise-linear family.
+
+Across the measured times of both returned grids, the largest relative metric error rose from 1.253826727673903 to 1.302576786868224 at the terminal time. The largest curvature times the fixed radius 0.094 decreased from 1.915874680842863 to 1.862766020911707 at that time. The largest ordered-ball ratio decreased from 1.881830762424526 to 1.8417116730103886. Both ball peaks were at geometric time 0.9574756833395314. At the final Gram peak the eigenvalues were 0.9908367054712046 and 2.302576786868224 at material label `[1,-1,0.466339353816933,0.257827123915968]`.
+
+The independent terminal material lower bound recorded in millionths was 282104. The designated earlier pair contributed 0.282016833254307, and the search over all sampled pairs found 0.2821052667806072 before outward rounding of its finite operands. The independent terminal sampled diameter was 0.6522073141708589. Its short-segment observer covered 120 distinct unordered material pairs, with maximum four-versus-eight quadrature difference 6.326330392880664e-8. Neither the floating two-rule agreement nor the sampled diameter is a global certificate. The source saved its degree-six full-edge Gram hulls and its marked rational degree-24 curvature and ordered-ball results in the archive. The returned state has `continuous_solution=false`.
+
+- Scientific run [46591241165](https://github.com/Rogerhu12/math-research-public/actions/runs/46591241165), job 142449314434, head `594bf9533dd4ac19e3f5b5256dfe36f49b72c8d8`, completed on December 1 at 06:51:20 UTC.
+- New exclusive scientific cost **1106894160184 ns**. The complete cubic control-table SHA-256 is `6232ce6fc3f71ef537fd4b8e81f41d748e21c9809d4c64c52a33adc6392d799f`.
+- Archive 15460637063, 442641 bytes, SHA-256 `2236902c16bcca77ad33be2f50d0719782fb797fe7fc2d8abd1dd9f0cf0081dc`.
