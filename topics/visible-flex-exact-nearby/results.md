@@ -460,3 +460,5 @@
 - [R272：真实signed输运的解析条带与原输入CG尾](results/R272-analytic-signed-transport-and-complete-ordinary-input-positive-return.md)：由实际非负SN费用递推得全drift积分<.035822，真raw在1/512条带<57.921；全CG原k≥21504/24576/49152 joint<.154731/.000379/1.401e−22。
 
 - [R273：真实非加权偶根迹的Dirichlet核](results/R273-Dirichlet-kernel-for-the-genuine-unweighted-even-root-trace.md)：显式退化半平面Green核、单位质量归一化、全部一阶核积分及真实输出因子b^(1/3)/μ；全角偶场根迹有O(√(r−a))模，数值全门另付。
+
+- [R274：原归一输入上free腰第一项全费用](results/R274-complete-projected-free-waist-first-remainder-on-original-input.md)：在真P97/角密度/右正规化与所有自然频率上，R271腰差第一项<.175099055；真S′159.175153与两次输入primitive均付，第二第三项仍保留。

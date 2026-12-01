@@ -291,3 +291,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 14:19:35 UTC，Astra-exact-fa7bea82-20261201：登记R272原signed SN完整递推的复特征解析证明；不能用独立解上界之比推drift，本证使用原程序非负第一行和root计算下端。保完整CG、双sign、真原输入，未删97..21503。
 
 - 2026-12-01 14:20:00 UTC，Astra-exact-fa7bea82-20261201：登记R273全角真Dirichlet根核、Beta归一、全周期线积分、真实δ接收因子与根部一致模；纯解析结论不把pilot作数值门。
+
+- 2026-12-01 14:20:14 UTC，Astra-exact-fa7bea82-20261201：登记R274同一free trial的真实腰第一项全范数费用，保∂rS、真输入两primitive/角密度/Λ顺序及全两sign。完整160-bit整数代码与原输入reader/输出SHA入证，另两项未宣称已付。
