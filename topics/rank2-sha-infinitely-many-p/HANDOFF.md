@@ -14,7 +14,7 @@
 
 根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，16:51:32重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:06:35全账户补全两大run的93/48个jobs页后已知83未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，16:51:32重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:59:32全账户逐run补全全部jobs页后已知57未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-negative-norm-boundary-primitive-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-short-split-complete-hall-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-negative-norm-boundary-primitive](results/R1082-the-negative-hasse-norm-obstruction-is-primitive-modulo-p-at-every-mixed-depth.md)：所有混合深度至顶层，整个usual cor在t的有限像只含原正x线；负Z故δ_DZ不在p·whole辅助Sha，真CT检测可取阶p。未转成原ξ非可除。 正文da3cc5a3b3eed353761520945da6d613d9561996；执行端不可用期间依根8/17以Contents小文本发表。
+[original-short-split-complete-hall](results/R1082-short-split-primes-with-a-nontorsion-complete-137-genus-hall-trace.md)：原全136属/双32旗的短split q≪p^(25/13)有无穷实际非挠零norm Hall点；先截断ST首项与Fouvry全模数例外均已核，p无须普通。原模p轨至少logp，末p−2阶仍欠。 正文f99a233575f5b35be26a763a5f781633bc8b39a2；执行端不可用期间依根8/17以Contents小文本发表。
