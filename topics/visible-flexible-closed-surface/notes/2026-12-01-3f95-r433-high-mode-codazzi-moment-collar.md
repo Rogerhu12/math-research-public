@@ -44,3 +44,48 @@ Indeed the two right sides after inserting \(L_{\rm edge}\) have magnitudes at m
 The true R433 edge has finite Fourier position and derivatives. Its normalized frame and the second-form traces are real analytic in \(u\) because both Gram denominators are uniformly positive. Their Fourier coefficients therefore decay exponentially. The coefficient estimate permits summing the whole collar with all angular derivatives. Up to two radial derivatives of the constructed \(L_k\) cost \(O(k^2)\), and the moment equations give the corresponding bounds for \(M_k,N_k\). The extend-by-zero junction is \(C^2\) for the displayed bump choice. This gives the full incoming high-mode traces even when a low-mode solver optimizes only finitely many \(L_k\). The existing R433 position collar supplies the separate small correction for the difference between its actual radial position jets and the normalized moving frame. A future physical descendant requires its own nonlinear Gauss and closure checks, complete metric and normal tube.
 
 [Fixed R395 metric](../results/R395-single-outer-wall-all-phase-thick-held-family.md) · [R433 equatorial band](../results/R433-sub-ppm-two-sided-equatorial-annulus.md) · [Integer interval consumer](../scripts/3f95_short_waist_high_mode_codazzi_collar.cjs)
+
+
+## The true infinite tail of the 4788 boundary data
+
+At \(v=v_b\) put \(v_1=X_v/\sqrt e,\ u_1=X_u/f\). Define \(A=v_1\cdot v_1,\ B=v_1\cdot u_1,\ C=u_1\cdot u_1,\ d=v_1\times u_1,\ \Delta=|d|^2\). The independent R433 certificate on 4788 gives \(\eta=5.756\,10^{-7}\) as an upper bound for the normalized Gram error. Hence
+\[
+ |A-1|,\ |B|\le\eta,\qquad
+ |\Delta-1|\le2\eta+\eta^2<\delta=1.2\,10^{-6}.
+\]
+The same archive was retained in R437, whose complete normal tube has radius .37. In particular its true principal curvatures have magnitudes at most \(100/37\).
+
+At this fixed radius \(e,f\) are constants in \(u\). Set
+\[
+ h_L=d\cdot X_{vv}/e,\quad
+ h_M=d\cdot X_{vu}/(\sqrt e\, f),\quad
+ h_N=d\cdot X_{uu}/f^2 .
+\]
+These are trigonometric polynomials of degree at most 495 because the Cartesian position and its derivatives have degree at most 165. Each has sup norm at most \((100/37)(1+\eta)^2<3\), by the true shape-operator bound. In the R433 boundary frame \(e_1=v_1/\sqrt A,\ n=d/\sqrt\Delta,\ e_2=n\times e_1\), the exact incoming data are
+\[
+ L=h_L\Delta^{-1/2},\quad
+ M=h_M\Delta^{-1/2}A^{-1/2},\quad
+ N=(h_N A^{1/2}-B h_M A^{-1/2})\Delta^{-1}.
+\]
+Here \(M=e_{1,u}\cdot n/f\). Differentiating \(X_u=(X_u\cdot e_1)e_1+(X_u\cdot e_2)e_2\) gives the last identity. In the first identity a radial change from \(v\) to \(q\) adds a tangential term with zero normal component.
+
+Expand in \(A-1,\Delta-1,B\), with all three counted as order one. Each binomial coefficient for exponent \(1/2,-1/2,-1\) has magnitude at most one. The order-\(p\) polynomial of each displayed trace has sup norm at most \(3(2p+1)\delta^p\) and degree \(D_p=495+660p\). Cauchy–Schwarz and Parseval give a two-sided complex Fourier coefficient sum at most \(\sqrt{2D_p+1}\) times this sup norm. Since \(\sqrt{2D_p+1}<24p\) for \(p\ge3\), each trace satisfies
+\[
+ \sum_{|k|>1815} |\widehat {L}_k|,\quad
+ \sum_{|k|>1815} |\widehat {M}_k|,\quad
+ \sum_{|k|>1815} |\widehat {N}_k|
+ \ \le\ 168\sum_{p\ge3}p^2\delta^p
+ \ \le\ {1512\delta^3\over1-16\delta/9}
+ \ <2.62\,10^{-15}.
+\]
+The same estimate bounds the uniform error from dropping total orders \(p\ge3\) before computing the retained coefficients. The degree-1815 polynomial can be evaluated by zero-padded Fourier products. The coefficients in frequencies \(33,\ldots,1815\) are determined by the actual Cartesian data. This bound does not estimate them by zero.
+
+The two bumps have disjoint supports and each has maximum \(8.75\). The coefficient estimate above implies
+\(\sup_q|L_k(q)|\le263(|L_k(b)|+|M_k(b)|+|N_k(b)|)\). Integrating the two moment equations gives
+\[
+ |M_k(q)|\le 1.052 |M_k(b)|+.652 \sup |L_k|,\qquad
+ |N_k(q)|\le [1.63 |N_k(b)|+1.052 |M_k(b)|+.67\sup|L_k|]/1.58 .
+\]
+Thus the uniform contribution of all modes above 1815 in each of the exact collar traces is below \(2.1\,10^{-12}\), including the interior of their respective collars. The two-sided complex norms coincide with the sums of absolute real amplitudes for the D3 cosine and sine parities. This is a bound on the true infinite tails of the input and their Codazzi extension. The curvature and holonomy of the nonlinear boundary-value problem are separate quantities.
+
+[4788 geometry on the retained annulus](../results/R437-closed-complement-retaining-the-sub-ppm-equatorial-annulus.md)
