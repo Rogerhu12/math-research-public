@@ -184,3 +184,5 @@
 - [R940C：厚的近等距全路径有统一正像差](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：固定有限内禀群，存在η*与正c；未求其数值，不能直接升级1e−6。
 
 - [R938：整转时间增广真26](notes/2026-12-01-r938-twenty-six-rolling-sphere-updates-on-the-enlarged-time-neighborhoods.md)：全η1.399203@.799、κτ3.544354@.6135；仍0完整解，接实际三峰。
+
+- [R935：新鞍面真spin15/ruled24](results/R935-fifteen-spatial-changes-on-the-thick-saddle-spin-and-twenty-four-on-its-ruled-seed.md)：双幅过，spin独Gram误差5.873926，完整同g仍未成。
