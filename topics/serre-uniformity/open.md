@@ -1,6 +1,8 @@
 # Serre 一致性：尚未完成的原问题
 
-[R1785](results/R1785-original-hexagonal-Honda-exit-artin-schreier-monomial-and-minimal-companions.md)对六角bad r=1,2构造原有限字符ε及两好CM权h₊=1+r(p+1)/3、h₋=(3−r)(p+1)/3−1，共同精确N*。真Honda Y^q−Y=cπ^−b经sharp+唯一Hensel识同标记范数域AS单项；留数直接杀另一AH槽，包括r1较浅槽，含p未歧次数用Witt范数/迹满降回。故s>M必有负权同N*非CM同余，M<ν再有正权；允许p|g_D/指数三，实际反射、CM唯一性和局部格全付。两同余皆存在的支仍保留。
+[R1786](results/R1786-original-projective-Abel-jets-and-independent-complete-upper-tail.md)原负period核对任意固定长P¹除子（含0/∞/重根）及同一Abel积分U_a联合满射，充分大界仅依D、点可随p变。递推加积分后用非代数Gauss/有限齐次Hankel证书和Cauchy余支完整证明。r_M=n,d₊2原共根y₀支的真pure whole等于ker(L,H_y₀)，杀D后仍能全定有限jets及U。原1642/1683字面尺度给G★high=−K◇·3^{2k+1}A₁²w₀^{2k}U/4单位；全Ny成立迫其余真项在该核上补偿，不宣补偿不可能，正p补与I内总/p保留。
+
+R1785 hex bad r1/2原ε及两好权共精确N*；真Honda经sharp/Hensel成同标记AS单项，AH留数连r1浅槽亦杀，含p未歧次数用Witt范数/迹降回。s>M迫负权非CM同余，M<ν再迫正权；p|g_D/指数三/原格/反射全保，未排两同余皆有。
 
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
@@ -18,7 +20,7 @@ R1778真p^{2n} Baer/Cartan差和类数一给整j分裂迹两倍同余，含p|Dg_
 
 R1777真整E₂核补齐全部2^v u Fourier槽，保d(r)/χ₂/ζ₆及p倍真零；两单位三角恢复给全C±及J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀))。companion首p并入原分子，whole仍I内/p再加全G★；真实Ny未证非零。
 
-[本次完整前态](open-archive-2026-12-01-before-hexagonal-companions.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-projective-jets-upper-tail.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1775/76真Honda原W首退跳q−eδ−p与Dwork全部根式、同Norm η两槽给好坏惰p∤g_D最高恰s_T，整j同源。hex r1曾留的浅槽已付；β/Teich/多p位和p|g_D/非整浅Tate保全文/前态。
 
@@ -30,11 +32,11 @@ R1773/74原二邻/E₂非零Smith单位及Λ2g/Rg整核已付；r_M=n,d₊2真wh
 
 R1769原全ψ_D轨B_D真非零，固定分母后内容g_D控制变化四/六扭同参数例外积；bad扩展及全部零支见1771/72/75/76。
 
-R1770原CM完整广义块rank2h+1≤n、h≤g−1，因2-special的Fr₂²比4不等CM标量，完整Γ3忘2计数为g+(g−1)。整个R不能是单一CM DVR；真实r_M=n,d₊2的e′whole仍给≥g−3个D核测试，Ny/Smith正p补保留，全文及前态保全部公式。
+R1770原CM完整广义块rank2h+1≤n、h≤g−1，真Γ3计数排全R单CM DVR；r_M=n,d₊2 whole仍有≥g−3个D核测试，活跃/正p补/Ny未付，原式保全文。
 
 g_D界Gaussian R^1.5log、hex D₁^4/3D₂^5/3log；不同p允许不同F，不给绝对常数，完整尺度及定义保R1769。
 
-R1768原负period核对任意固定D几何除子（含重根）满评价，充分大界依赖D；辅助19四槽Bezout已排r_M=n,d₊1，d₊0本来为空。共同除子长D迫r_M−d₊≤n−1−D；不外推D~p、不排y0，其余真实Ny与共同δ仍开。完整证明与条件在全文/本次前态。
+R1768原负period核固定D几何jets满评价、界依D，辅助19四槽排r_M=n,d₊1，d₊0本空；共同除子界和全部条件见全文/前态，不外推D~p或排指定根。
 
 R1765–1767固定CM/二扭的真实η、指定mark最高Tate层及四大域仅(163,181)的完整条件保全文与前态；固定参考不冒四/六扭全部，非整s1/变化高类数域仍开。
 
