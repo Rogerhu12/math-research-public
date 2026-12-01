@@ -60,7 +60,7 @@ class Plan:
         A=self.solve(3,0,self.sp[0].scalar(0),1);g=self.sp[1];r=self.rs[1];R,Ri,Rp,T,L=self.G(1)
         a=A.shrink(g);C=(12*r.z*R*a-r.S*(R*A.derivative(g)+8*Rp*a)).scale(Q(1,9))
         return cartesian(r,3,a.scale(Q(1,3)),(r.S*a).scale(Q(2,3)),C),A
-    def responses(self,fields,start,P,order):
+    def responses(self,fields,start,P,order,channels=None):
         # All vector fields are smooth on a common material sphere. This is the source of the endpoint cancellations.
         i=start+1;g=self.sp[i];r=self.rs[i]
         rows=[dfield(f,r) for f in fields];E,D,G=tensor(rows,P)
@@ -69,6 +69,10 @@ class Plan:
         end=i+3;ge=self.sp[end];rr=self.rs[end]
         R3,I3,Rp3,T3,L3=self.G(end);z=rr.z;S=rr.S
         ks=[0,2,4,6,8] if order==2 else list(range(1,14,2))
+        if channels is not None:
+            if any(k not in ks for k in channels):
+                raise ValueError('requested harmonic is outside this response')
+            ks=channels
         result=[]
         for k in ks:
             B=E.component(k,0,-4).scale(Q(1,2));D0=D.component(k,1,-2)

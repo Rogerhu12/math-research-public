@@ -179,3 +179,12 @@ finite_angle_ultra唯一完整核四件及Graft/short/906面必要接口通过�
 根唯一完整核三个科学文件及原BoxFamily/Data、dyadic Series、Plan/work接口。scalar的中心+e是复Banach球，乘/逆/正平方根残差均复域有效；at0/absmean端点表示实中心与复半径，在upper(abs)时给正确模上界。原五个同radius/stage逆用mid参数转移，固定Q极除延拓可在离真ground处定义而真ground上与原物理式一致。γ联合收缩用真旧root小box的中心误差/原正斜率，展开b盘包原全B。
 
 插值有理cardinal到分段Bernstein，符号在节点间恒定给Lebesgue上界，1D及2D Cauchy余按同一延拓，tensor误差M(eb+Λb ed)。真实中点和左右现有coeff只在同位置/费用/源吻合时恢复，新节点做有向root收缩及新cubic积分，不能用端面成功替全I。只公开已完整实现源码，等自然H101左右官方回执精确绑定cfg/WF；不另猜archive/不复算已有节点。
+
+
+## 2026-12-01 — H105只算3/8/13的平方留数与原五节点正规积分回收
+
+<!-- reviewed-publication-key: r935-three-sources-for-the-reciprocity-square-and-the-original-regular-fifth-integrals -->
+
+根唯一完整核两新核和Plan精确小差，另核graded Fourier078d59af的component/cartesian/dfield及旧Fifth。Plan只增末参数channels=None与合法模式子集，旧调用逐字原全模式；fixed从缓存逐份核H80/H85/H96/H99/H101 on.push.paths只本身WF/唯一request，公共script仅sparse-checkout出现，因此不触发旧科学。
+
+新W仅k8/U仅k13给true最高模式forcing，圆柱Xi=S·high+low、Nu=S·high−low及h的全部极权与数学Hr/HM一致；weighted_mean有理m_n与尾m0e，平方ell用有向square保依赖。原5成功键加6奇逆，共11（非尝试行数）；严格T0与原B,D/σ/profile/source/closingfee保证同场。原五reg解出q0,q2,q3,q4、两个奇差交，旧ell/q²和homogeneous/q²与新值交，再把同q⁴项复用两轴；全相下界按已证H104同号1/异号3。暂未获得新的符号或零点，配置待三自然官方回执。
