@@ -151,3 +151,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：在真ST/BDP格保留反圆权W，完整horizontal trace为aug Pq=([π]²+[barπ]²)Pr；Hsieh在原Teich分支给固定Pr的μ=0，虽Pr(0)=0。归一四次Katz全阵列精确Qq=Pq²+((q−1)²/(qm))[q]²Pr²N_C，修正每系数被pa整除。以Pr局部化后由增广EP_r唯一选平方根，因Λ/pa上Pr无零因子再返回原整格，随后W=0恢复全部m个原Aq系数和首矩，无m除法或错误特化Pr⁻¹；仍未给q非零。 [完整证明](results/R1082-recovering-the-full-elliptic-angle-array-from-the-vertically-deformed-quartic-katz-measure.md)。
 
 已证明：新q同时惰于K=−7、I=−1且pa∥q+1时，完整136属/两32旗/全部Hall的通常κq在whole usual bad假设下为零。直接由N_uP′=0、F_u²=[−u]和真下降cocycle得sing=F_u finite，两个本征线上±1，不套Darmon特设a_u条件；四维正tester在q,t双零后仍本原，第三u异号/异阶满配对矛盾，原a不损。原全log/p首矩非零即整个通常Sha有限；非零仍欠。 [完整证明](results/R1082-an-inert-kolyvagin-prime-in-both-cm-fields-tests-the-entire-usual-sha-group.md)。
+
+已证明：秩零E1/Q的usual Sel_m=0经PT给仅p relaxed的正β，和固定E7负点α在完整coefficient及δp/δ2 Kummer场上联合独立；可同选双惰q、pa∥q+1、d𝔭=1、d𝔭₂=0及两有限值本原。原生FS与全局配对迫参考κ′q在p处本原，真unram ring的log/p仍单位。保全部136/两32/完整Hall和Coleman常数后same-q反参考二阶=−(p+1)²WγW′/(4cγc0bγ^κb0^κ)，与原首矩同精度等价；原二阶非零未证。 [完整证明](results/R1082-a-study-relaxed-class-makes-the-companion-derivative-primitive-and-recovers-the-original-second-coefficient.md)。
