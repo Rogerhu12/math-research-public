@@ -129,3 +129,5 @@
 - [四个奇异标点的严格像不全等判据](results/R940B-an-infinitesimal-marked-tetrahedron-for-strict-image-noncongruence.md)：首几何参数的实际四面体导数足以判某小正时δE>0，保全域嵌入前提。
 
 - [闭端经线与原冻结边系数](results/R935-endpoint-closed-space-meridians-and-the-actual-frozen-rim-coefficients.md)：保真66完整场，以同一三维位置射击完整经线，端系数诊断不冒全域排除。
+
+- [多时真实能量轨道与首速度自由](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：完整跨时Gram可达、最近物理解及释放旧逐相能量偏差。
