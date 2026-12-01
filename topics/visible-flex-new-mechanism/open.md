@@ -86,6 +86,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [任意共材的四向精确对偶](results/R938-four-tangent-directions-determine-the-obstruction-to-any-common-material-metric.md)：引用原R892点minimax，三维Helly/Farkas使至多四个真切向量；两侧trace-one二阶矩平衡给E=sup(P−Q)/(P+Q)，退化1+3还原1+1、一般2+2是projective圆交错弦。严格裕度下partition of unity给全局smooth g，端点诱导g另有限制。真形XYZ同时变时负侧支撑成凸充分模型；八有理方向核已在共材实际输入使用，浮测试仅提标/时，须真导向量有向外包才认证下界。完整证明已读，无新科学数值。
 
+[真法球中心与闭网格全覆盖](results/R940B11-a-normal-ball-center-certifying-coverage-of-a-closed-physical-triangulation.md)：已知独立全reach下，旧三角方差管界配合法球中心的精确mod2绕数1，若法投影漏一点则穿过punctured M的H2=0，与绕数矛盾，故onto而Dwhole≤Dvertex+2ε。近似点误差δ、中心δo均明扣，整数射线避退化并严格判交。不重证明旧三角ε，也不能拿目标reach自举其D；下一B0实际同job给条件证与待补节点误差。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
