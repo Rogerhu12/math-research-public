@@ -1,0 +1,32 @@
+{
+  "identity": "R938-ideal-spine-translating-sphere-with-the-genuine-30-change-coefficients-outward-endpoint-application-v1",
+  "parent": {
+    "run": 46571795931,
+    "job": 142384479139,
+    "source": "7e1ca71ad7e655eb38cfc631c8607626492e4c77",
+    "artifact": 15452062058,
+    "bytes": 178363,
+    "sha256": "1c6331d10e3972bba97910770a3e516dd5dea91396e1fe8b789f8e67353ce2a1",
+    "q": "012d6c039b3b66516139e57aeabf506ed19a5143b823cc452f1c449870ad2284",
+    "exclusive_ns": 1298361348960,
+    "identity": "R938-real-rolling-material-neighborhoods-and-full-contact-recovery-from-the-26-change-state-v1",
+    "accepted": 30
+  },
+  "time_nodes": [
+    0,
+    0.18,
+    0.34,
+    0.53,
+    0.72,
+    0.86,
+    1
+  ],
+  "spine_subintervals": 4096,
+  "model": "Exact rational turn radius 7/50 and ramp 1/125, centered initial pi-bend, smooth plane offsets, exact scalar 1/2 material inverse, zero noncentral section, the whole archived Cartesian expansions with exact rational printed length parameters, interval radially computed label/center positions and tangent axes, and the exact binary 17 by n by 3 coefficient array. The initial metric is the first form of that exact material surface. The reference diameter bound <3/5 applies to this analytic initial shape. The 128-node quadrature used by the original search is a distinct position representation. This action bounds the two endpoint witnesses only.",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_receive_the_real_30_change_rolling_field_for_the_two_endpoint_bounds.py",
+  "workflow": ".github/workflows/visible-r938-registered-material-and-image-bounds-at-the-real-rolling-pairs.yml",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_outward_rolling_shape_values_at_the_attained_two_endpoint_pairs.py": "eabff3bde7641a9b424739f8f977377c842bc67cc36fc5face530ef6a9e4da48",
+    "topics/visible-flex-new-mechanism/scripts/r938_receive_the_real_30_change_rolling_field_for_the_two_endpoint_bounds.py": "298fac852b39292ee4e7945c695f9700575cab4c8527b490a4bcd22e4527d7ac"
+  }
+}

@@ -1,0 +1,48 @@
+name: R938 two endpoint bounds at the attained rolling material labels
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/request-r938-true-endpoint-positions-of-the-retained-30-change-rolling-sphere-20261201.json']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  bound:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_outward_rolling_shape_values_at_the_attained_two_endpoint_pairs.py
+            /topics/visible-flex-new-mechanism/scripts/r938_receive_the_real_30_change_rolling_field_for_the_two_endpoint_bounds.py
+            /topics/visible-flex-new-mechanism/computations/request-r938-true-endpoint-positions-of-the-retained-30-change-rolling-sphere-20261201.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Receive the two original endpoint coefficient rows and supporting labels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15452062058/zip > paid-rolling-30.zip
+          python - <<'PY'
+          import hashlib,json,pathlib
+          src=pathlib.Path('topics/visible-flex-new-mechanism/computations/request-r938-true-endpoint-positions-of-the-retained-30-change-rolling-sphere-20261201.json').read_bytes()
+          assert hashlib.sha256(src).hexdigest()=='204bca1d35c238b07946ecaf17114a48a1b6d640266c3af085e00cccce95fd9a'
+          for name,digest in json.loads(src)['source_sha256'].items():
+              assert hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()==digest,name
+          PY
+          python -m pip install --only-binary=:all: mpmath==1.3.0
+      - name: Enclose the analytic initial and final positions
+        run: python 'topics/visible-flex-new-mechanism/scripts/r938_receive_the_real_30_change_rolling_field_for_the_two_endpoint_bounds.py' 'topics/visible-flex-new-mechanism/computations/request-r938-true-endpoint-positions-of-the-retained-30-change-rolling-sphere-20261201.json' paid-rolling-30.zip rolling-position-bounds
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r938-rolling-30-two-endpoint-bounds-${{ github.run_id }}
+          path: rolling-position-bounds/
+          if-no-files-found: warn
