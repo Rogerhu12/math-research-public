@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4276. 已证明：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。
+
 - **4275. 已证明：固定K完整四加一Hankel射影方案长度恰48，strictsum2共同头全J的同一固定tau物理纤维≤3456。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-projective-four-one-Hankel-length-forty-eight-and-physical-fibre-3456.md)：两primitive ordinary排对角与旧非零R给全零维，四chart自足Hilbert–Burch/Euler计全重数；全部四minor、实际Sym5/d1与2×6×2×3恢复保原K/P/H/mean/FbarZ及尺度，未排空，0数学执行。
 
 - **4274. 已证明：strictsum2全J以H4旧单位头恢复ri，真实G为两方向；六K普通等价四边，同点P6/四高H/四mean全保。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md)：完整P4/self/低H费和实际J/Z split投影，旧ib/cd枢轴及非零收缩误差都返原源；η整三次/28-FbarZ/∞/实际尺度不删，17496仅保原有限范围，0数学执行。

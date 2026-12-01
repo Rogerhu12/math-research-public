@@ -1,0 +1,30 @@
+{
+  "number": 4276,
+  "message": "ISP bound complete normalized curvature-zero actual position and germ core by 9240",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4276整p0规范core≤9240=385×2×2×6，真实N3恢复delta/κ/θ、完整P0..5唯一第二列，N3..7及25余源/K/BC/self/尺度全保，未排空。4275 strictsum2全J射影Hankel长48/固定tau≤3456；4274四K/P6/四高H/四mean/28-FbarZ/eta整三次续。4273整Xi0三actual tail/七行/五mean/一次δ混合平方保。4268唯一S15及所有成功不播；其余图/算子桥开。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4272一般311整个准确p=0",
+      "**4276一般311整个准确p=0的完整规范坐标核心≤9240，仍须同点排除全部剩余物理源。** [完整945行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)接4271纯Artin≤385，保有序ξ整二次与A=2/−6两CRT；实际N3的ΘB/ΘC覆盖恢复δ并同时恢复κ/θ，无另乘theta2。固定K的RA完整content1，在每个已有限局部块选择一个已付评价图、倒数位置添首一6，保全部根/nil/∞。实际五germ、κG由原低/N3/N4恢复，N5/N6/N7唯一第一整列，P0..5五步有限反演唯一第二整列，故不再乘旧位置3。lambdaC/各支持只在finite后沿原逆误差局部化；两列八RNC、两self、r2C、真实BC、25全余源/P6..13/N8及原高端倍率双向全保。9240只计u=1、lambda_g=1规范坐标像，不计原u/lambda或σγ拆分自由尺度；不称自由环或whole p0空。4272原n/P(eA)/两位置Ξ付款仍保，完整4257身份进一步给Zpos=s0W−2q0Wf与h1原单位作真正高源输入。4215全七、4233全20-S81及旧成功/冻结尾均不播，本篇0数学执行。"
+    ]
+  ],
+  "indexEntry": "- **4276. 已证明：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。",
+  "logLines": [
+    "4276完整945行登记：4271三个actual mean的纯Artin≤385接有序ξ整二次/A两CRT/RA全content首一6；所有nil及simple∞保，规范核心≤9240。",
+    "真实N3显示delta恢复与κtheta²完整误差，κ/θ/germ全在同一环；N5/N6/N7给第一整列，P0..5五步有限反演唯一第二整列，故不多乘旧theta2或位置3。",
+    "有限后才沿原父见证局部化lambdaC及位置支持；八RNC、BC、两self、r2C/同D/F、全部25与高端倍率双向全保。原u/lambda/σγ分拆外部自由尺度不计，未称whole p0空。",
+    "4272的n单位经4257完整真实K/BC身份付Zpos及h1，留给新实际高P/N相容；旧4215/4233冻结尾及成功均不播。数学程序/import/AST/FIRST为0，下一继续真实未用高源。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md",
+      "blob": "85646832fda5067042870ad07c5893c91c467660",
+      "sha256": "4d9e9d0bf0488e5a2e33a9dfcf33ec657652dabefcf8aa3dcf6fb4288f8a56c9"
+    }
+  ]
+}
