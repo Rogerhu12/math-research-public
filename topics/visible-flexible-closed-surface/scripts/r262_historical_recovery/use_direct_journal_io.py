@@ -95,6 +95,11 @@ def main():
         target=Path(os.environ.get('R262_NATIVE_TRIAL_CHECKPOINTS',HERE.parent/'original-native-paged'/Path(sys.argv[sys.argv.index('--out')+1]).parent.name))
         keep_actual_trial.install(importlib.util,target)
     untouched_argv=[str(HERE),*sys.argv[1:]]
+    if os.environ.get('R262_DETACHED_NATIVE_OBSERVER')=='1' and '--out' in sys.argv:
+        stage=Path(sys.argv[sys.argv.index('--out')+1]).parent.name
+        if stage in ('h2-c2-m48-03','h2-c2-m48-g12-04r1'):
+            import detached_native_observer
+            detached_native_observer.install(importlib.util,j,untouched_argv)
     j.handle_sha=streamed
     j.GROUP=32
     if '--grid' in sys.argv and 'm48-g12-04' in sys.argv[sys.argv.index('--grid')+1]:
