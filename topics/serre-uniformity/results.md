@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Gaussian三高槽、完整粗盘中项及K₈本位零**：[R1756](results/R1756-original-Gaussian-canonical-carry-and-three-cuspidal-Hurwitz-slots.md)从原canonical log的Wilson进位与有限Padé/Vandermonde证共同κ=0，三个真高槽为G_(e−4p)=−D₁^p/(5β)、G_(e−8p)=−D₂^p/(9β)、G_(e−6p−2)=−S₄^p/(4β³)。D₁=δG_(p−5)、D₂=δG_(p−9)，S₄=(δ³G_(p−9)−25AδG_(p−9)/3)/126；中间槽以五次矩的Cartier和原σ的Kronecker热式全付，保所有微分/Weil/Frob尺度。已发表K₈=0的A_(ω⁻⁴)=0配Ribet使p|B_(p−5)时原整第二χ单位线本位零。两Bernoulli同时零下D₁非零排非中心；D₁0、D₂非零仍留真T_*=−9(S₄/D₂)^p/(2β²)，两quartic支合覆盖Fp，不能靠平方性删它。D₁D₂皆零仍看S₄；三个皆零及CM中心深盘保留。150项det非零仅有限证据，O6未关。
+
 - **真惰性CM Hecke迹、节点外正则首位及限定参考第三位**：[R1757](results/R1757-original-inert-Hecke-CM-trace-forcing-and-complete-affine-Pade-readout.md)由同一特征零CM的真T_p=0给整外行，旧k节点明确只恢复P3、χ与两尾，不重复计独立障碍。新增向下n=2p−3r（含r=a,n=p−1）逐槽迫原𝒫的前a项∈p³；n=2p因此消去未知p²低升，实际C_K(1)/(pα)=P(1)P₀²/B₀·[X^(a−1)]H₀²。在B1而非旧B0/内P节点，改变pαBP保旧行却使新行变化单位，故确多一真正则读数。另𝒫(0)/p³=−αP(1)^(2p+2)/(6B₀²)为单位，仅属特征零参考，不偷用于仅知modp²的whole。尚未由新读数排指定Ny，共δ/G★/第三端仍保。
 
 - **原第二层周期、全域相对Cartier与整whole转置**：[R1755](results/R1755-original-second-layer-period-parameter-global-Cartier-and-whole-transpose.md)将1753真τ₂的辅助准备消去，实际低窗τ₂/c=E(pF/(tG))。在真反向环带控制全部Gauss负位后，相对Cartier逐普通/SS/t0/b0/三Tate尖给Eη/W=c₀−μR/(3P₀²P)；原Norm锁c₀=−μe_tr/3。因此τ₂/[μ]=Ξ(W(1−p(e_tr+R/(P₀²P))/3))模p²，所有高p倍槽均由已定R/P和物理首位决定。两整J的差/p经(8)转置，(9)准确回原Ny、G★及共同δ；先whole合并再I内/p，第三端及两导零支不撤。消除了辅助参数，不以全域留数单位、非恒R/P或第二层迹断指定失配。

@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[本轮完整前态](open-archive-2026-12-01-before-Gaussian-three-slots.md)逐字保1740/1743长摘要及全部旧内容。
+
 [本次完整前态](open-archive-2026-12-01-before-second-period-and-full-positive-edges.md)逐字保旧全部内容；1731与1737长摘要移至此处，全部原量词/零支仍有效。
 
 [完整open前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
@@ -14,13 +16,15 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## O6：全部非CM的首整退出
 
+[R1756](results/R1756-original-Gaussian-canonical-carry-and-three-cuspidal-Hurwitz-slots.md)从原canonical log的Wilson进位与有限Padé/Vandermonde证共同κ=0，三个真高槽为G_(e−4p)=−D₁^p/(5β)、G_(e−8p)=−D₂^p/(9β)、G_(e−6p−2)=−S₄^p/(4β³)。D₁=δG_(p−5)、D₂=δG_(p−9)，S₄=(δ³G_(p−9)−25AδG_(p−9)/3)/126；中间槽以五次矩的Cartier和原σ的Kronecker热式全付，保所有微分/Weil/Frob尺度。已发表K₈=0的A_(ω⁻⁴)=0配Ribet使p|B_(p−5)时原整第二χ单位线本位零。两Bernoulli同时零下D₁非零排非中心；D₁0、D₂非零仍留真T_*=−9(S₄/D₂)^p/(2β²)，两quartic支合覆盖Fp，不能靠平方性删它。D₁D₂皆零仍看S₄；三个皆零及CM中心深盘保留。150项det非零仅有限证据，O6未关。
+
 [R1751](results/R1751-original-Wolstenholme-cuspidal-local-zero-and-noncentral-CM-disk-exclusion.md)以已发表Kurihara的A_(ω⁻²)=0及Ribet在p|B_(p−3)时的A_(ω³)≠0，构造原Hilbert扩张的真χ单位；唯一p素主而全劈，Dirichlet一维迫整χ单位线本位零。R1067原p-only标签因此全部χ=ω⁻²本位零，不借Vandiver/Gras、不由圆单位零猜全单位零。与1071/1075真bare斜率合，在p≡5mod6、p|B_(p−3)时确排原j0分量全部T≠0圆盘，只留CM中心T0深盘；一般SS j≠0,1728只余至多三原盘。保其它素数、j1728、深部及b0，不将modp定位零迭代为高层零；O6仍OPEN。
 
 [R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
 
-[R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)在原e=3,4,6潜好SS曲线的实际有限Honda系统逐层证明：modpⁿ像进非裂正规化子⇔β∈pⁿR_e，二次商必须未歧（分歧e3/6无本征，e4反对角行列式被p除）。保同一个F的准对数比较强迫w=unit·π_eβ，递推在v(u)>1/(p+1)给v(w)=v(u)；故真实地方深度ν=floor(v_pj/3)或floor(v_p(j−1728)/2)。ν≥2时真CM模p^ν、首退出W及p次幂补全C给H=H₀Kν，独证1740的H。ν1完整主核现由R1750补齐；原全局n≤ν，n<ν本位零、n=ν指定类非零。原b0平凡商及O6全局矛盾仍保未付。
+R1743已付e3/4/6全部真实有限Honda深度与ν≥2整核；ν1由1750补齐。完整式及全部零支见本轮前态与原文。
 
-[R1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)在实际本位H=H₀K_ν、指数ι=1/3的明确条件下，给原全塔最大处处未歧且全部p位全裂商W_b=(Z/p^b)²，b=min(n,ν−n,min_Tate{v_p(−v_qj)−n})。e≤2由1737经典证明无条件付H，允许全部非整j；e3/4/6且ν≥2由R1743也已独证H；ν=1完整结构已由R1750补齐，不借新预印本分类。原全N范围的指数三时完整标量逐个固定三p位；一般剩余指数ιg由1750给实际p位数ιloc/ιg；全部Tate上位的实际nilpotent轨张满W。整j两真pn Miller单位的每个本位核恰p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；n1是整个V单位块的单射/零两端。非整j保真实虚单位与未必主的除子，b0时商确为零，不宣类群矛盾。
+R1740的真实最大未歧全p裂W_b与整j的pn Miller单位已付；b0平凡、非整j虚单位及实际p位数均保持，完整式见本轮前态与1750。
 
 R1735原Siegel格在n1等整U、n≥2⊂pU；若非零为p^aU且Kato格同S，a=n−1未付。R1733在原整j/e≤2的n1整V单位块秩二、本位全零，n>1不能用范数/p下降。R1729同一真a_q/p^n和实际同源域给两相反norm-q理想及q<p^(2n)/4零窗；Chebotarev密度不代窗内生成。R1724的原首退出c、全部Tate支撑、全位互反和两反射角色仍保；1743/1750已付原e3/4/6地方分支，未付原变化域的类群排除。上述全文、全部精确式及零支在[完整前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)和各结果中，不重登记已付接口。
 
