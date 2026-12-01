@@ -102,6 +102,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [Helix正定实空间结点](scripts/r938_change_the_complete_cartesian_helical_position_at_separate_physical_matrix_knots_after_forty_failed_line_trials.py)：接15535334557真0/40/4及完整126控，八实时间结点中初矩阵I、七个自由；实际六jet及两序GL4/8同步，终端可动但必须整D/两幅重证。
 
+- [整转十四图径向场](scripts/r938_change_the_spatial_radius_near_the_three_actual_peaks_of_the_fourteen_map_rolling_motion.py)：直接接15539578467真1/90/15，以(x−c)/(1+|x−c|²/r²)改变三峰及真实双伙伴邻域；每组严格梯度预算、两个独立有序短弦余项及终端幅度扣，双网三峰全读。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

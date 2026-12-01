@@ -592,3 +592,5 @@
 - [拼接八次真改形后的极切架/双主率](scripts/r938_change_the_actual_polar_tangent_frames_and_both_principal_rates_after_eight_joined_updates.py)：从实际第二次四形继续共同XYZ。
 
 - [Helix实际正定空间结点后继](scripts/r938_change_the_complete_cartesian_helical_position_at_separate_physical_matrix_knots_after_forty_failed_line_trials.py)：保存126控、四十真拒和原账。
+
+- [十四图整转的实际有理径向场](scripts/r938_change_the_spatial_radius_near_the_three_actual_peaks_of_the_fourteen_map_rolling_motion.py)：有全局变形预算和双有序短弦公式。

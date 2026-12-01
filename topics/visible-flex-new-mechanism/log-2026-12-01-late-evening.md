@@ -630,3 +630,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r938-positive-physical-matrix-knots-after-forty-helical-line-trials -->
 
 最终四件b5d6541470532df3131ea089d7235a96a1254974已由finite_angle_restore唯一全文审通过；root最终cfg/WF和全部92绑定路径已核。真父46730045115/job142938584158/head9682c16fce8ceae6607e60ae50ea75b19e5ec4e7，官15535334557/498785B/3cdd8441897febb1b7d346b6d5301f651d215e0c8946b99644c8dde649afe8c6，新父2552382274767ns不作0；q4f53空append仅新零系数，不冒整曲面空。原126控全部保留，在[0,.35,.6,.70043734345799,.84,.9574757444718522,.9915352538380295,1]置实SPD路径，完整六jet/GL4与GL8两个有序矩变换。初端I守原g，终端自由须wholeD及完整材/像重新证；未声称新物理接受或最终三要求已合。
+
+
+## 2026-12-01 — 整转真十四图的有理径向实空间场
+
+<!-- reviewed-publication-key: r938-rational-radial-space-changes-of-the-real-fourteen-map-rolling-sphere -->
+
+四件29ed30ef913188acdd115b298bb8d6c48cf5f444由finite_angle_restore唯一全文及关键依赖审通过；root最终cfg、WF和81绑定路径已核。父run46739492763/job142972394748/head01fb77ae3755fb95549b655f9f3e8a811cb1cbc6，官15539578467/95953B/3c7d961136ba0034cae0e6b15043ba064f415d4f227656d1e7410f3c0b87bc25、maps26b1b789及原2529241724339ns准确。新真实径向场全局导≤1、位移≤r/2；组内Σ|a|<1给biLipschitz，组数和单项分开保账。六jet与无抵消正/反短弦二阶余项、GL4/8独立重算，端扰动用Σ|a|r|w(1)|/2扣材/像余量，完整D保留；两有限网监测不冒全连续证。当前仅新来源入口，无新科学数字。
