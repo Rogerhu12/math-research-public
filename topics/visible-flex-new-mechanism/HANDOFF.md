@@ -41,7 +41,8 @@ H60八件a2f7a8f1接H57两真12支，整极W2直接九列与双腿角共轭；�
 
 ## R940B：两个原支分别续算
 
-[四元数真1+1](notes/2026-12-01-r940b-two-separate-updates-from-the-full-quaternion-calculation.md)原run46551835164及全部原态/费保note。[B7实际首7候选/0及次支白化中断](notes/2026-12-01-r940b-one-complete-energy-orbit-and-the-unfinished-second-gradient-factorization.md)run46561892234/档15447934258/整费2886603261346ns：首held η.050573/κτ.969884/材下.089785，幅不足。B1三图f2349fe8只用直接高矩阵SVD/QR恢复未完第二，不截原XYZ/不重做第一。
+[B1稳定实返](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) run46573662390/档15453543988/新2870738357140ns，次支7试1接受；首支原7/0及2886603261346ns全保不重跑。独81504标全时浮η.0461353/κτ.9810449，最大球5.49e−15在同一焊口双图；真有限材下.273987长度、仅.026737×sampleD，宏幅不足。两支从各真父接大材料旋动/全世界缩弦，全部原态/能量及首导见note。
+
 
 B0九图45d630ef/run46575635667接原首支完整父，固定g，全XYZ有限宽双号波/六物理时共步、自由初速和全能尺度；12轮真实球/曲率凸支持后独网复测。波后总能不称常量、有限初D非全上。大材料旋动及世界缩弦接各自真父，所有整族门仍开。
 
