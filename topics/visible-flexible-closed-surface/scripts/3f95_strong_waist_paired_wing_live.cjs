@@ -8,17 +8,32 @@ const pl=(a,b,k)=>[a[0]+k*b[0],a[1]+k*b[1],a[2]+k*b[2]],sc=(a,s)=>[s*a[0],s*a[1]
 function lane(y,d){const a=3*d;return [y[a],y[a+1],y[a+2]];}
 function angular(x,m){const a=[[1,0,0]];
  for(let k=1;k<=m;k++){const c=Math.cos(k*x),s=Math.sin(k*x);a.push([c,-k*s,-k*k*c],[s,k*c,-k*k*s]);}return a;}
-function basis(p,n,m){
- const [s,v,w]=p.mer,ab=angular(s,n),cd=angular(p.u,m),l=ab.length*cd.length,b=new Float64Array(6*l);
- for(let i=0,k=0;i<ab.length;i++)for(const f of cd){const a=ab[i],d=a[1]*v; b[k]=a[0]*f[0];b[l+k]=d*f[0];b[2*l+k]=a[0]*f[1];b[3*l+k]=(a[2]*v*v+a[1]*w)*f[0];b[4*l+k]=d*f[1];b[5*l+k++]=a[0]*f[2];}
+function expand(radial,azimuth,v,w,b){
+ const l=radial.length*azimuth.length;
+ for(let i=0,k=0;i<radial.length;i++)for(const f of azimuth){const a=radial[i],d=a[1]*v;
+ b[k]=a[0]*f[0];b[l+k]=d*f[0];b[2*l+k]=a[0]*f[1];b[3*l+k]=(a[2]*v*v+a[1]*w)*f[0];b[4*l+k]=d*f[1];b[5*l+k++]=a[0]*f[2];}
  return b;
 }
+function basis(p,n,m){
+ const [s,v,w]=p.mer,ab=angular(s,n),cd=angular(p.u,m);
+ return expand(ab,cd,v,w,new Float64Array(6*ab.length*cd.length));
+}
+function getB(g,j){
+ if(!g.compact)return g.b[j];const z=g.b[j];return expand(z.r,z.a,z.v,z.w,g.work);
+}
 function data(model,cfg,rad,ang,nt,rs,us){
- const g={b:[],y:[],label:null,time:[],pos:[]};
+ const g={b:[],y:[],label:null,time:[],pos:[],compact:!!cfg.compact},rm=new Map(),am=new Map();
+ const length=(2*cfg.nr+1)*(2*cfg.mu+1)*6;
+ if(g.compact)g.work=new Float64Array(length);
  for(let i=0;i<nt;i++){const z=Math.cos(Math.PI*i/(nt-1)),t=(1-z)/2;
- const s=S.samples(model,t,{}, {...cfg,rad,ang,rs,us});const tw=[1,z,2*z*z-1];for(let h=3;h<=(cfg.temporal??2);h++)tw.push(2*z*tw[h-1]-tw[h-2]);g.time.push(tw);
- if(i===0){g.label=s.label;for(const p of s.output){g.b.push(basis(p,cfg.nr,cfg.mu));g.pos.push([p.j,p.x,p.u]);}}
- g.y.push(s.output.map(p=>Float64Array.from(p.y)));
+ const sample=S.samples(model,t,{}, {...cfg,rad,ang,rs,us});const tw=[1,z,2*z*z-1];for(let h=3;h<=(cfg.temporal??2);h++)tw.push(2*z*tw[h-1]-tw[h-2]);g.time.push(tw);
+ if(i===0){g.label=sample.label;for(const p of sample.output){
+  if(g.compact){const [s,v,w]=p.mer;
+   if(!am.has(p.u))am.set(p.u,angular(p.u,cfg.mu));if(!rm.has(s))rm.set(s,angular(s,cfg.nr));
+   g.b.push({r:rm.get(s),a:am.get(p.u),v,w,length});
+  }else g.b.push(basis(p,cfg.nr,cfg.mu));g.pos.push([p.j,p.x,p.u]);}}
+ const packed=new Float64Array(sample.output.length*18);
+ g.y.push(sample.output.map((p,j)=>{const row=packed.subarray(18*j,18*j+18);row.set(p.y);return row;}));
  }return g;
 }
 function shape(y){
@@ -52,7 +67,7 @@ function scan(g,keep){
  return {peak,K,minArea,maxRadius,material:material(g),peakAt:wp,curvatureAt:wk,met,cur};
 }
 function row(g,it,isK){
- const {k,j,i}=it,y=g.y[k][j],p0=g.y[0][j],b=g.b[j],n=b.length/6,gs=new Float64Array(n*3*g.time[k].length);
+ const {k,j,i}=it,y=g.y[k][j],p0=g.y[0][j],b=getB(g,j),n=b.length/6,gs=new Float64Array(n*3*g.time[k].length);
  function add(d,c,kt){for(let h=0;h<g.time[kt].length;h++){const wt=g.time[kt][h];
  for(let f=0;f<n;f++){const z=wt*b[d*n+f];for(let q=0;q<3;q++)gs[(h*n+f)*3+q]+=z*c[q];}}}
  const V=lane(y,1),U=lane(y,2),v=lane(p0,1),u=lane(p0,2);
@@ -86,7 +101,7 @@ function price(g,stats,cfg,pc,slack){
 function actions(g,dir){
  const n=g.b[0].length/6;
  return g.time.map(tw=>{const c=new Float64Array(n*3);for(let h=0;h<tw.length;h++)for(let f=0;f<3*n;f++)c[f]+=tw[h]*dir[h*n*3+f];
- return g.b.map(B=>{const s=new Float64Array(18);for(let d=0;d<6;d++)for(let f=0;f<n;f++){const w=B[d*n+f];for(let j=0;j<3;j++)s[3*d+j]+=w*c[3*f+j];}return s;});});
+ const packed=new Float64Array(18*g.b.length);return g.b.map((_,i)=>{const B=getB(g,i),s=packed.subarray(18*i,18*i+18);for(let d=0;d<6;d++)for(let f=0;f<n;f++){const w=B[d*n+f];for(let j=0;j<3;j++)s[3*d+j]+=w*c[3*f+j];}return s;});});
 }
 function move(g,act,s){for(let h=0;h<g.y.length;h++)for(let j=0;j<g.y[h].length;j++){const y=g.y[h][j],d=act[h][j];for(let q=0;q<18;q++)y[q]+=s*d[q];}}
 function brief(s){return Object.fromEntries(Object.entries(s).filter(([k])=>!['met','cur'].includes(k)));}
@@ -107,4 +122,4 @@ function run(opts={}){
   if(!won)break;}
  return {cfg,spec,model,initial,history,nc,coefficients:all,certificate:false};
 }
-module.exports={run,data,scan,row,actions,move,brief,vdot,material};
+module.exports={run,data,scan,row,actions,move,brief,vdot,material,getB,shape};
