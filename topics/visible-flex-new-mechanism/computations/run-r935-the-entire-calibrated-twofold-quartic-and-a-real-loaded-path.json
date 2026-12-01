@@ -1,0 +1,75 @@
+{
+  "identity": "R935-H56-calibrated-second-angular-bending-of-a-complete-quartic-sphere",
+  "calibration": [
+    [
+      11,
+      96
+    ],
+    [
+      19,
+      180
+    ]
+  ],
+  "grids": [
+    [
+      16,
+      31,
+      0.213
+    ],
+    [
+      19,
+      35,
+      0.543
+    ],
+    [
+      31,
+      62,
+      0.119
+    ]
+  ],
+  "mmax": 6,
+  "zdeg": 4,
+  "active": 15,
+  "peak_weight": 0.51,
+  "curvature_weight": 2.7,
+  "knee": 0.94,
+  "ball_margin": 0.0001,
+  "ball_weight": 3.1,
+  "amplitude_weight": 4.2,
+  "rounds": 16,
+  "interval_budget": 18000,
+  "family_budget": 36000,
+  "seconds": 1750,
+  "reserve": 95,
+  "iterations": 9,
+  "trust": 0.22,
+  "ridge": 0.013,
+  "predictor_scales": [
+    0.36,
+    0.68,
+    1,
+    1.5,
+    2.25
+  ],
+  "step_sizes": [
+    1,
+    0.56,
+    0.28,
+    0.1,
+    0.035
+  ],
+  "load_fractions": [
+    0.003,
+    0.014,
+    0.04,
+    0.085,
+    0.15,
+    0.23,
+    0.3
+  ],
+  "mid_loads": [
+    0.25,
+    0.5,
+    0.75
+  ]
+}
