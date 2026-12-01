@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-critical-exact-polar-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-winding-integral-unit-frame-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-mixed-critical-exact-polar](results/R1082-one-mixed-critical-hecke-value-and-its-exact-supersingular-polar-term.md)：固定原K第p项=完整周期mixed L(barψ^(p+2),p+1)。逐点通用p⁻¹权一pole被原全137中心零严格消，剩L_p唯一极p²+p−1、非零微分及全标有限迹；该全迹∞unit仍欠。 正文3627a6f4f2fe872238762b56bee04bc6faa3a7fd；执行端不可用期间依根8/17以Contents小文本发表。
+[original-mixed-winding-integral-unit-frame](results/R1082-a-primitive-integral-winding-and-its-single-forced-factor-in-the-mixed-supersingular-value.md)：原高权全localized symbol本原一线；完整136扭winding为unit，vΦ(W0)=1+v([z^p]K)。固定Manin路径给P W0=p Cp，Cp全Fermat系数保留；首位∞unit待。 正文211acf0cc8c47677da5e049c716a0013a750170b；执行端不可用期间依根8/17以Contents小文本发表。
