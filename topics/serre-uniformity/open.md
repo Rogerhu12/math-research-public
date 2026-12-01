@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 实际角数与相邻位的新增约束
 
+[R1703](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)在原好本位s=v_p(c)>0、无r/p限制时，log_F U=−θz+O(z³)，log_E₀(T_S−T₂)=m_S z/(3θ)+O(z³)，实际首格比−m_S/(3θ²)。令b_s=⌊(s−1)/2⌋；用真二次反迹及split CM的原域étale挠唯一提升，证形式有限商单射。单上位两斜率独立给两个Smith指数b_s，全上位Q₈与共轭给四个，故pⁿ定位像分别(Z/p^max(n−b_s,0))²及⁴。s=1,2直接给原β非零与四维包；s≥3保β模p为零、首次四维在n=b_s+1。s=0未覆盖，尚无相反Selmer界。
+
 [R1702](results/R1702-original-bounded-index-ratio-and-four-Kummer-directions-on-one-CM-twist.md)对任定C及r≤Cp的原四域完幂输入，R1700同一E₀^(D)(H₃)上的每个P_S都不可p除，八标签及CM倍的Kummer像精确维4。原X_A(6)内点D有三阶极，每固定平方类的分歧双盖属≥2，Faltings给有限原指标；若除点存在，固定E₀上有界次数/高度的Northcott迫D仅有限平方类。Q₈中心−1及split时复共轭交换两CM因子，将一个非零类强为同格四维，Smith形给全部pⁿ层(Z/pⁿ)⁴。常数可依d,C；无界r/p及原β指定局部值仍另待，不以四维下界当矛盾。
 
 [R1700](results/R1700-original-sixfold-cover-flex-Prym-and-fixed-field-detection-of-the-Mobius-class.md)对原F的六次覆盖v⁶=f_F(x)，用八个真三挠拐点构造Φ_S=((s−x)/v²,L_S/v³)，扣除共同∞像二挠后得原始二维Prym的固定有理同源类。实际P_S仍在同一E₀^(D)(H₃)扭，Q₈作用与真环面位给精确K秩2。每个原i|Z，在未分歧24次域六个非环面标签满足ḡ_S=v̄_i²，原loc β_F=(1/2)φι∂g_S；C_S=g+g⁻¹=2+4(w/(s−x_U))³在固定H₃中。P_((i²⁴−1)/p)(C̄_S)=2恰判该原局部类为零，含p²整除余域群阶。允许全部局部值零，尚无全局矛盾。

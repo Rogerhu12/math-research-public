@@ -15,3 +15,10 @@
 - [R1702](results/R1702-original-bounded-index-ratio-and-four-Kummer-directions-on-one-CM-twist.md)对任定C及r≤Cp的原四域完幂输入，R1700同一E₀^(D)(H₃)上的每个P_S都不可p除，八标签及CM倍的Kummer像精确维4。原X_A(6)内点D有三阶极，每固定平方类的分歧双盖属≥2，Faltings给有限原指标；若除点存在，固定E₀上有界次数/高度的Northcott迫D仅有限平方类。Q₈中心−1及split时复共轭交换两CM因子，将一个非零类强为同格四维，Smith形给全部pⁿ层(Z/pⁿ)⁴。常数可依d,C；无界r/p及原β指定局部值仍另待，不以四维下界当矛盾。
 - O1全文独审，root全文终核、回读R1614奇极、亲读Faltings原Satz7及页面。实际固定参数双盖与R1626的四个不同二扭已去重；Northcott只在固定E₀使用，真实除点的反不变性付清其生成合域。
 - 不依#N或单一符号，但明确保r≤Cp。排统一有限p挠后由同格模p单射得全部pⁿ像，不误称整个Mordell群秩四。R1701已单推b0cb05c0faa723e1bc77c2224afdee57dcb10a80；1703原本位首格另审，继续全局矛盾。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1703 真本位首格与四个Smith指数
+
+- [R1703](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)在原好本位s=v_p(c)>0、无r/p限制时，log_F U=−θz+O(z³)，log_E₀(T_S−T₂)=m_S z/(3θ)+O(z³)，实际首格比−m_S/(3θ²)。令b_s=⌊(s−1)/2⌋；用真二次反迹及split CM的原域étale挠唯一提升，证形式有限商单射。单上位两斜率独立给两个Smith指数b_s，全上位Q₈与共轭给四个，故pⁿ定位像分别(Z/p^max(n−b_s,0))²及⁴。s=1,2直接给原β非零与四维包；s≥3保β模p为零、首次四维在n=b_s+1。s=0未覆盖，尚无相反Selmer界。
+- O1/global各全文独审，root全文终核；直接由原仿射二根的j同余付F超奇。split普通CM的étale剩余挠在同一个L_v唯一提升，形式商因此注入实际群；单上位两斜率及全位Q8中心分别给秩，未由全球独立猜定位独立。
+- R1702已单推c0e10cf7a6c8ac75c3c7c53776534664eaf7e8ae。H前态逐字归档守限，原独立指标Hessian两非零类压缩但不撤条件。后续1704局部质量界及O1原型的真实finite-flat箭头继续，O0–O6仍全OPEN。无数学程序。

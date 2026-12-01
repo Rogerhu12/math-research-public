@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原本位首格与四方向的全部有限层定位**：[R1703](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)在原好本位s=v_p(c)>0、无r/p限制时，log_F U=−θz+O(z³)，log_E₀(T_S−T₂)=m_S z/(3θ)+O(z³)，实际首格比−m_S/(3θ²)。令b_s=⌊(s−1)/2⌋；用真二次反迹及split CM的原域étale挠唯一提升，证形式有限商单射。单上位两斜率独立给两个Smith指数b_s，全上位Q₈与共轭给四个，故pⁿ定位像分别(Z/p^max(n−b_s,0))²及⁴。s=1,2直接给原β非零与四维包；s≥3保β模p为零、首次四维在n=b_s+1。s=0未覆盖，尚无相反Selmer界。
+
 - **有界r/p时同一CM扭的四个真Kummer方向**：[R1702](results/R1702-original-bounded-index-ratio-and-four-Kummer-directions-on-one-CM-twist.md)对任定C及r≤Cp的原四域完幂输入，R1700同一E₀^(D)(H₃)上的每个P_S都不可p除，八标签及CM倍的Kummer像精确维4。原X_A(6)内点D有三阶极，每固定平方类的分歧双盖属≥2，Faltings给有限原指标；若除点存在，固定E₀上有界次数/高度的Northcott迫D仅有限平方类。Q₈中心−1及split时复共轭交换两CM因子，将一个非零类强为同格四维，Smith形给全部pⁿ层(Z/pⁿ)⁴。常数可依d,C；无界r/p及原β指定局部值仍另待，不以四维下界当矛盾。
 
 - **原七平滑全轨符号及真实本位尺度**：[R1701](results/R1701-original-fixed-seven-division-Kummer-symbols-and-exact-local-leading-pairing.md)固定α=2+√−3的七平滑，原θ=ω/λ射线类由V_j=(x(P_j)³−a₇)⁻¹直接给出。真实corestriction/Mackey把每个惰ℓ的原C_ℓ写为Δ₂/〈Fr〉的加权有限域幂符号，仅除|Δ₁|，允许p|f而无1/f。原整奇窗ρ聚成M_ℓ，保全部G★得同一H(x)∈pO及H/(pCℓ₀)=−x·N。另在实际LT坐标以截对数及Steinberg顶层锁定深轴尺度−s₀A/(νσ₀(d_p)^p)，故[z^(4p−4)]℘为单位。此单位只校准原泛函；指定H(x)/p非零仍待。
