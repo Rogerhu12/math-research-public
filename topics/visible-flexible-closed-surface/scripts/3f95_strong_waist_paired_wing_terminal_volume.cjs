@@ -1,12 +1,27 @@
 'use strict';
 const I=require('./3f95_strong_waist_paired_wing_volume_intervals.cjs'),A=require('./3f95_strong_waist_paired_wing_volume_angular.cjs');
 const {p,q,a,s,m,k,d,n,pi,sq,rt,pow}=I,zero=p(0),one=p(1),width=q(14,25);
+function smoothRange(co,x,order){
+ const mid=(x[0]+x[1])/2,dx=s(x,p(mid));
+ let out=zero,fac=1;
+ const terms=[];
+ for(let j=0;j+order<co.length;j++){
+  if(j)fac*=j;let b=zero;
+  for(let l=co.length-1;l>=order+j;l--){let v=co[l];for(let n=0;n<order+j;n++)v*=l-n;b=a(m(b,p(mid)),p(v));}
+  terms.push(d(b,p(fac)));
+ }
+ for(let i=terms.length-1;i>=0;i--)out=a(terms[i],m(out,dx));return out;
+}
 function mesh(N,beta){
  if(N%800)throw Error('radial subdivision must split every physical donor and transition knot');
  let length=zero;const rows=[],at=Array.from({length:6},()=>[]);
  for(let j=0;j<6;j++)for(let i=0;i<N;i++){
   at[j][i]=length;const x=[q(i,N)[0],q(i+1,N)[1]],v=j===0||j===3?s(one,x):x,ic=j===0||j===3?N-1-i:i;
-  const early=ic<9*N/200,g=A.nativeChart(j,x,early,beta),next=a(length,d(g.speed,p(N)));
+  const early=ic<9*N/200,g=A.nativeChart(j,x,early,beta),center=A.nativeChart(j,q(2*i+1,2*N),early,beta);
+  // Pair the two halves around the exact midpoint. A shared constant
+  // derivative cancels, leaving h^2 * diameter(speed') / 8.
+  const radius=I.d(I.s(p(g.acc[1]),p(g.acc[0])),p(8*N*N))[1];
+  const next=a(length,a(d(center.speed,p(N)),[-radius,radius]));
   const c={j,i,v,x,g,range:[length[0],next[1]],donor:(j===0||j===5)&&ic>=16*N/25};
   if(c.donor){c.side=j===5?1:0;c.sign=c.side?1:-1;c.cell=Math.floor((N-1-ic)/(9*N/800));
    c.local=d(s(v,s(one,q(9*c.cell,800))),q(-9,800));}
@@ -20,8 +35,8 @@ function mesh(N,beta){
   c.add=[];
   for(const side of [0,1]){const dist=side?s(right,c.range):s(c.range,left),raw=s(one,d(dist,width));
    if(raw[1]<=0)continue;const xi=[Math.max(0,raw[0]),Math.max(0,raw[1])],sg=side?1:-1;
-   const val=[],dx=[];for(let j=0;j<3;j++){const w=pow(width,j);val[j]=m(w,I.poly(I.smooth[j],xi));
-    dx[j]=m(m(k(sg,c.g.speed),d(w,width)),I.poly(I.smooth[j],xi,1));}
+   const val=[],dx=[];for(let j=0;j<3;j++){const w=pow(width,j);val[j]=m(w,smoothRange(I.smooth[j],xi));
+    dx[j]=m(m(k(sg,c.g.speed),d(w,width)),smoothRange(I.smooth[j],xi,1));}
    c.add.push({side,val,dx});
   }
  }
