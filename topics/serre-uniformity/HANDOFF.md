@@ -4,21 +4,23 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：4562ea0c1f13fe426bb27edce243095e9ee4f2e9**（2026-12-01 20:02:46 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：e41f492864d71ada33bd5eeaa2155841dc6e58fa**（2026-12-01 20:07:38 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **19:25:40至6fd6ddab74634f869e31a1c37b350f49edac4e0f**；主46725359869/job142921685704及备用46725359724/job142921685964（19:25:33）完整日志分别读，两README相对bc4d7593空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-1925.md)。13272blobs/113467207B无超限MD；下次实际≤20:25:40；19:53:46双工作流请求 Astra-serre-24b8836b-20261126-202612011955 已写，待实际pull日志，不把请求当完成。
 
-原生16:40 partial clone后失联，17:44恢复中executor再次变更；[记录](notes/2026-12-01-native-recovery-interruption-1744.md)。19:17只读pwd仍无可用环境，旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
+原生16:40 partial clone后失联，17:44恢复中executor再次变更；[记录](notes/2026-12-01-native-recovery-interruption-1744.md)。19:17及20:03:57只读pwd仍无可用环境，旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-smooth-ideal-conductor.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-seven-CM-power-window.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局CM输入、最高标记与本轮伴随结论
 
+[R1791](results/R1791-original-seven-CM-shallow-conductors-and-Mordell-power-index-window.md)把1789/90的真射线与全层支撑界扩至七个固定类数一域及同扭标记，完整处理d7非极大序的有理2同源和split 2/3。除原(163,181)全层例外，n=s的原分母满足log den j≫p^s(s logp)²/log(2s logp)。对1336同一F_r与B_r⁶分母，得p^s≪_d r²loglog(3r)/log²(3r)，保原r,p同时充分大量词及任意指标传递；固定域/同标记界有效，裸构造未添数值起点，r=p仍未排。
+
 [R1790](results/R1790-original-smooth-ideals-and-superpolynomial-shallow-Tate-conductor.md)在原n≤s<2n支，d=2n−s、b=d−j+1、f_j=∏_{s≤tℓ<s+j}ℓ；光滑理想与同一指数p^j核的复格计数给log f_j≫B logp·min(B logp,j logp/log(2j logp))，B=b，若slogp≤cp^b可取B=s。常数对D/F/n/s/j统一有效；n=s=1最浅素积超任意固定p幂，中层给d²尺度。原坏素/薄scalar/重复计数/非互素扣除全付，仍允许分母无界，不排整j或s≥2n。
 
-[R1789](results/R1789-original-anticyclotomic-Tate-ray-and-exact-split-trace-depth.md)由给定原p^n标记的Cartan投影得反圆分射线λ：在每个t_ℓ<2n的真Tate位导子恰一阶，像阶p^{(2n−s)_+}，p位全裂。原好分裂迹差最低截断深度恰min(2n,s)；逐主元有精确剩余式，单负素时为min(2n,s+h_q+c_ℓ)。原线性CM分点域与射线域不交给每个实际CM类的精确条件密度；允许p|Dg_D及s=n，多位抵消保留，密度不指定小素。
+R1789原标记Cartan射线在t_ℓ<2n位导子恰一阶、像p^{(2n−s)+}，p全裂。真分裂迹最低min(2n,s)，单素深度min(2n,s+h+c)，精确密度不指小素；p|Dg_D/s=n/多位抵消及原线性域不交保全文。
 
-[R1788](results/R1788-original-adjacent-Robert-trace-coefficients-and-actual-Tate-Artin-support.md)对原bad Gaussian/hex同一Robert横迹读相邻槽Y_D=X_{d−p−1}。Y_D非零以W型真单位、单辅助素杀Cl^W，并由同一Honda/AH本位Artin排M<s；整j全层同源。M<s须两原槽皆零，未称独立；M=s=ν时真最浅Tate位有权剩余和等于非零本位值，至少一处非p次剩余。指数三/多p位/含p范数及原标记全保，双零和一般分母支仍开。
+R1788原bad Gaussian/hex相邻Robert槽Y=X_{d−p−1}非零，以W单位/Cl^W及原Honda Artin排M<s，整j同源；双槽零未称独立。M=s=ν迫某最浅Tate位非p次剩余；全权和/指数三/多p位/含p范数保正文。
 
 R1765–67仅固定九CM/二扭原η与指定最高mark；四大域全层仅(163,181)，整j小导子界补齐，不冒变化四/六扭。R21只列定mark，非整s1/高类数/本原轨等原量词保前态全文。
 
@@ -73,7 +75,7 @@ global1779原Gaussian D的三二商/Hasse商及Ramanujan流仍未付单位；不
 
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
-1788–90已登记；1791核固定其它类数一域与原B_r高度窗扩展。O1继续指定根/原球形周期，global1779继续D。
+1788–91已登记；1792原弱Cartier/whole必要极阶、1793同一F_r复合完幂指数稿待核推。O1继续指定根/原球形周期，global1779继续D。
 
 1712 BSD1未付、16/7窗条件性；旧JKP/Zhang立方排支及反扭秩零撤回，非整EDS不套B₁1，Euler/Bernoulli/调节子/Wieferich零支、h3/h4及p1019/K₂/K₈/3511/1093量词全部保留。O0–O6全OPEN，继续原未付方向。
 

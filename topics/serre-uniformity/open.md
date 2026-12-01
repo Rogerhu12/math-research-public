@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1791](results/R1791-original-seven-CM-shallow-conductors-and-Mordell-power-index-window.md)把1789/90的真射线与全层支撑界扩至七个固定类数一域及同扭标记，完整处理d7非极大序的有理2同源和split 2/3。除原(163,181)全层例外，n=s的原分母满足log den j≫p^s(s logp)²/log(2s logp)。对1336同一F_r与B_r⁶分母，得p^s≪_d r²loglog(3r)/log²(3r)，保原r,p同时充分大量词及任意指标传递；固定域/同标记界有效，裸构造未添数值起点，r=p仍未排。
+
 [R1790](results/R1790-original-smooth-ideals-and-superpolynomial-shallow-Tate-conductor.md)在原n≤s<2n支，d=2n−s、b=d−j+1、f_j=∏_{s≤tℓ<s+j}ℓ；光滑理想与同一指数p^j核的复格计数给log f_j≫B logp·min(B logp,j logp/log(2j logp))，B=b，若slogp≤cp^b可取B=s。常数对D/F/n/s/j统一有效；n=s=1最浅素积超任意固定p幂，中层给d²尺度。原坏素/薄scalar/重复计数/非互素扣除全付，仍允许分母无界，不排整j或s≥2n。
 
 [R1789](results/R1789-original-anticyclotomic-Tate-ray-and-exact-split-trace-depth.md)由给定原p^n标记的Cartan投影得反圆分射线λ：在每个t_ℓ<2n的真Tate位导子恰一阶，像阶p^{(2n−s)_+}，p位全裂。原好分裂迹差最低截断深度恰min(2n,s)；逐主元有精确剩余式，单负素时为min(2n,s+h_q+c_ℓ)。原线性CM分点域与射线域不交给每个实际CM类的精确条件密度；允许p|Dg_D及s=n，多位抵消保留，密度不指定小素。
