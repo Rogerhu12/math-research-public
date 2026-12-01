@@ -40,10 +40,10 @@ r262_recovery已串行重起原SciPy单带native，真实第1场正规/alpha1旧
 
 ## 5. 规则、空间与正常Git
 
-并行已读记录：最新规则核对：2026-12-01 00:43 UTC，公普通pull/rebase ff3aa6a880c5822109c1a44fde64608b2362fda9；私最近成功pull f0dcf1ce5077cf3f55117d15c1ddfc14bc20cf69。三README blob无差异。
+并行已读记录：最新规则核对：2026-12-01 00:58 UTC，公开runner实际公pull/rebase acf43d33976faa3eb83ded02d79b28e85bd18679；私成功pull b99c5509416e4707e6d8e850fcc064792cca6932。三README blob无差异；run46532137083，私仓输出已捕获。
 
-最新规则核对：2026-12-01 00:43 UTC，公普通pull/rebase ff3aa6a880c5822109c1a44fde64608b2362fda9；私最近成功pull f0dcf1ce5077cf3f55117d15c1ddfc14bc20cf69。三README blob无差异。
+最新规则核对：2026-12-01 00:58 UTC，公开runner实际公pull/rebase acf43d33976faa3eb83ded02d79b28e85bd18679；私成功pull b99c5509416e4707e6d8e850fcc064792cca6932。三README blob无差异；run46532137083，私仓输出已捕获。
 
-00:20:34公pull47ad5eb7ad8dcd9403bdb2da2964d2ed9b8a14c4后核全部3README；00:20:58私pullf0dcf1ce5077cf3f55117d15c1ddfc14bc20cf69后再核全部、自己QUEUE仍进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次pull立即核差异并照做，至少每小时双pull，下一≤01:10 UTC。非FF立即普通pull --rebase再推到成功，绝不强推。
+00:20:34公pull47ad5eb7ad8dcd9403bdb2da2964d2ed9b8a14c4后核全部3README；00:20:58私pullf0dcf1ce5077cf3f55117d15c1ddfc14bc20cf69后再核全部、自己QUEUE仍进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次pull立即核差异并照做，至少每小时双pull，下一≤01:53 UTC。非FF立即普通pull --rebase再推到成功，绝不强推。
 
 root主索引、agents独有index/worktree；执行器恢复后仅正常Git。令牌只临时CLI。当前3原代理继续，新增按根§16。H<10KB、md<100KB、题<200MB。根§15禁生成大数组/全证/mesh进Git、Release、Actions artifacts/cache。git-current-public/private持久；git-public仍旧source。00:15重启清空/tmp和/home，原快照已复7003 notes及别名，独有源码全保、只清重生缓存。共享卷反复近满，真实字段/已付片保workspace，小缓存可临时但不可冒持久；不能因资源停止课题。
