@@ -105,3 +105,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：原split Shimizu row→column经gᵗ=det(g)Jg⁻¹J⁻¹，双腿同时J；真w′全降边L_{−1/u}与horizontal e′正确。Tℓfκ=0，两个输出bare分别λℓ AℓAmax+S A1Amax、AℓAmax−λℓS A1Amax/ℓ；完整ℓ−1质量消，S=hN两jet零。Τ明确定义toric-output，全球Shimizu及Pet norm未偷设单位。 [完整证明](results/R1082-the-split-regular-prime-in-the-linear-maximal-reference-comparison.md)。
 
 已证明：完整newspace kernel Jn双q系数为整Tr(TnTuTv)，真new trace=32−2·16+8；Sturm矩形4κ与整数Gram给原fκ⊗fκ的固定D。p-depletion到32p²可仅用p′同源，1/n求和保全部非循环子群及原微分；双有理核只在8 cusps有界极。全137/Hall/digit逐项p整，D估价保留。 [完整证明](results/R1082-an-integral-hecke-trace-kernel-for-the-complete-genus-weighted-cm-pair-at-level-32.md)。
+
+已证明：真W=(S1/4−S−1/4)/(2i)正规化16/32且按系数乘χ−4，保new、杀V2旧部。唯一fixed newform为I-CM fκ（π³导子/µ4强制）；故Trnew(W TnTuTv)=a_n(f)a_u(f)a_v(f)，全层32−16给原f⊗f整核且无D。W不与所有goodT交换，绝非ambient幂等投影。 [完整证明](results/R1082-the-fixed-quarter-translation-removes-the-projector-denominator-from-the-level-32-trace-kernel.md)。

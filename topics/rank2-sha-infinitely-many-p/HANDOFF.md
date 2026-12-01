@@ -14,15 +14,14 @@
 
 2026-12-01规矩更新：04:59:29真实公开pull到71c0647d61c4c68ede0dfcd8d0d57c61316d4cc3，发现根17；私根16在933e3011c52ab8edfff84b3634d0208c4f8c4c49读到同文。仅读新增差异并立即执行：中断退避重试，同时继续推导/API小文本，完成前不收尾。该次发表未写入；更新核对点后补推。两课题README未变。
 
-## 临时 API 发表与最新只读核对
+## API 中断记录及终端恢复
 
-2026-12-01 06:22:26 UTC：本地终端06:19仍不可用，06:10/06:16全账户未完成任务均为21，未新开Actions。依根规矩8/17用仅可用的GitHub集成逐条提交小文本；本条为128。每条证明独立commit；两次非force分支API更新遇GraphQL服务错误后改Contents小文本接口，按当前blob逐文件更新并重试并发冲突，元信息紧随，保留他人提交。API读取/提交不称git pull或rebase；最后真实两库pull仍见下，终端可用后补pull并检查规矩。本次API核公开main 88505aaf092b5145cbb7ce7d1b7b91a22c31ea9c、私main 19d9a520898e2b3c716276cc9211687588451d4a；四README blob与下列已读值一致，QUEUE仍为本会话进行中。
-
+2026-12-01 06:10/06:16全账户21任务，本地执行端06:19仍不可用。依根8/17以Contents小文本接口发表128，证明6076d580d59acb038a215a6a42125d5fef1826f1及完整H/log/open/results/index均已写入main；保留并发提交，未冒称API为pull/rebase。06:35重新全账户核查15个未完成任务，恢复公开Actions真实两库pull、四README比对及逐条commit/push；下列回执记录本次真实恢复。
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 06:02:36 UTC，main d1125283ba8957a7f09f9e08e73ba67ce5b4f798。
-私库：2026-12-01 06:02:37 UTC，main 5647f653a8ae61e59198ecae57932400419e2d59。
+公开：2026-12-01 06:33:32 UTC，main f68272cabf7bfd03c8046f93fd2a1271487241f7。
+私库：2026-12-01 06:33:32 UTC，main b18f1b1f06875d1ea80a691ce4c651d12fc82e54。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -52,6 +51,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-api-integral-fixed-level-hecke-trace-kernel-20261201.md)，全文原样保留旧前沿、全部读点和档链。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-quarter-translation-fixed-cm-trace-kernel-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[integral-fixed-level-hecke-trace-kernel](results/R1082-an-integral-hecke-trace-kernel-for-the-complete-genus-weighted-cm-pair-at-level-32.md)：完整newspace kernel Jn双q系数为整Tr(TnTuTv)，真new trace=32−2·16+8；Sturm矩形4κ与整数Gram给原fκ⊗fκ的固定D。p-depletion到32p²可仅用p′同源，1/n求和保全部非循环子群及原微分；双有理核只在8 cusps有界极。全137/Hall/digit逐项p整，D估价保留。
+[quarter-translation-fixed-cm-trace-kernel](results/R1082-the-fixed-quarter-translation-removes-the-projector-denominator-from-the-level-32-trace-kernel.md)：真W=(S1/4−S−1/4)/(2i)正规化16/32且按系数乘χ−4，保new、杀V2旧部。唯一fixed newform为I-CM fκ（π³导子/µ4强制）；故Trnew(W TnTuTv)=a_n(f)a_u(f)a_v(f)，全层32−16给原f⊗f整核且无D。W不与所有goodT交换，绝非ambient幂等投影。
