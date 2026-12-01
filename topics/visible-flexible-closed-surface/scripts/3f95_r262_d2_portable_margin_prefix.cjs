@@ -30,8 +30,8 @@ function trigonometricValues() {
   }
   const cache = new Map();
   return function values(x) {
-    if (x === 0) return [x, 1, x];
-    if (!Number.isFinite(x) || Math.abs(x) > 512) throw Error('argument outside the physical replay');
+    if (Math.abs(x) < 2 ** -30) return [x, 1, x];
+    if (!Number.isFinite(x) || Math.abs(x) > 1048576) throw Error('argument outside the physical replay');
     if (cache.has(x)) return cache.get(x);
     const point = scaledDyadic(x);
     const index = (point + (point < 0n ? -quadrant / 2n : quadrant / 2n)) / quadrant;
@@ -47,6 +47,7 @@ function trigonometricValues() {
     const s = [sin,cos,-sin,-cos][j], c = [cos,-sin,-cos,sin][j];
     if (c === 0n) throw Error('undefined tangent in the finite replay');
     const result = [Number(s)/Number(unit), Number(c)/Number(unit), Number(s*unit/c)/Number(unit)];
+    if (cache.size >= 131072) cache.clear();
     cache.set(x, result);
     return result;
   };
@@ -60,10 +61,14 @@ function loadFrozen(name, getDependency, math) {
   return module.exports;
 }
 
-function replay(directory) {
+function installPortableMath(math=Math) {
   const values = trigonometricValues();
-  const math = Object.create(Math);
   for (const [index,name] of ['sin','cos','tan'].entries()) math[name] = x => values(x)[index];
+  return math;
+}
+
+function replay(directory) {
+  const math = installPortableMath(Object.create(Math));
   const modules = new Map();
   const dependency = name => {
     if (name === './3f95_r262_d2_planar_band_observe.cjs') return require(name);
@@ -84,3 +89,5 @@ if (require.main === module) {
   if (process.argv.length !== 3) throw Error('output directory required');
   replay(process.argv[2]);
 }
+
+module.exports = { trigonometricValues, installPortableMath, replay };
