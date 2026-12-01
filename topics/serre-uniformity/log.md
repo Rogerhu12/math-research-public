@@ -413,3 +413,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - 原正则整生成元的齐次角色杀KΩ*与ℓH，再用R1560真正W-span推广。root将不必要的严格U_p/C_N交换收紧为全full-six真实Tate分支的消失运输：各尖源已零，etale只读ℓpj，μℓ支只读pj/ℓ，全部标记、Hodge及odd ζ^p相位保留。
 - 得整个actual P的高权U_p∈p²及KΩ=ℓH。裸权四回同一W₂；D_tail逐个全SS双/单与三个CM读原负κ_pol。其余whole允许lift与I内指定收缩不扩张。
 - root/global全文分别纸核，并回读HT/R1459/R1477/R1546/R1560全相关原文、R1611.23–34、R1630.5–20及R1257全系数/原graph尖。无数学程序；R1665已推95ec38b2，真实pull03:24:20、两README空差异，O0–O6全OPEN。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1667 原系统本原性及固定严格核
+
+- [R1667](results/R1667-original-inert-Robert-primitivity-and-fixed-Frey-Selmer-endpoints.md)在原 s3/4 任意严格类群长度与维数下，对未除的原满导子 Euler 值证明首个非零阶恰为 c，且每个固定 I 都有 K_I≠0⇔K_I,p≠0⇔d(I)=0。Gras 的饱和基仅作系数参数，完整 Hilbert 90、惰性平方检测、类群阶不等式及切换后的 c₀² 递推逐项保留。原 Sel_p(F*) 维数恰 1+d(S)，d(S) 是使原端点本位非零所需的最少外部辅助数；固定 S 仍可全零，未用辅助存在替代指定值。
+- 原稿 b588f0eef034fadead88cb0218409e1b4a809118 已由 O1 独立全文复核；root 逐段读原稿与 Rubin AWS 第43–46页的完整 9.2–9.5，核准 joint γ-fixed Chebotarev、原 Euler 未除、各阶真实 H90 相容、有限奇异与 Pfaffian 唯一性。最小辅助数是指定严格核维数，不提供原 S 非零。
+- 全文纸证，无数学程序；持续公开真实 pull，最近03:24:20两README空差异。全部 O0–O6 仍 OPEN。

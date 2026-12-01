@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：a2b67ea40d847acfe4fbe36d55d646d90597d3ee**（2026-12-01 03:47:03 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 03:24:20至5a7f0ab5，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0324.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：49eb4c2486559362fabafc5a506f0a499d629c55**（2026-12-01 03:56:08 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 03:24:20至5a7f0ab5，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0324.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近03:24:20已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -13,6 +13,8 @@
 ## 当前原门
 
 ### O0：同一原点、原分母与本位零支
+
+[R1667](results/R1667-original-inert-Robert-primitivity-and-fixed-Frey-Selmer-endpoints.md)在原 s3/4 任意严格类群长度与维数下，对未除的原满导子 Euler 值证明首个非零阶恰为 c，且每个固定 I 都有 K_I≠0⇔K_I,p≠0⇔d(I)=0。Gras 的饱和基仅作系数参数，完整 Hilbert 90、惰性平方检测、类群阶不等式及切换后的 c₀² 递推逐项保留。原 Sel_p(F*) 维数恰 1+d(S)，d(S) 是使原端点本位非零所需的最少外部辅助数；固定 S 仍可全零，未用辅助存在替代指定值。
 
 [R1665](results/R1665-original-central-unit-trace-and-the-opposite-Pfaffian-endpoint.md)在原s3/4中心L值为单位支，用j=Λ_B|U锁定单位对偶z；对R1638.1的真实Id_V取迹得Σr_i b_i=−1/(eν)≠0，保每位e个共轭及Fr平方的二倍。普通Sel(E)=0给相反本位两线的全Pfaffian公式，所有奇阶投影导数的真实浅槽为零。原Frey Selmer=kerA，η=Σr_ix_i，η_p=−U°/(2e)；偶C含B且C⊂S全域K_C=0，奇满端为−2e c₀^(|S|−1)P_S²η，非零恰Sel(F*)=Fpη。未把原固定端非零或中心值单位当必然。
 

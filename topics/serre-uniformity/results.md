@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原 Robert 系统的全阶本原性与固定 Frey 端点**：[R1667](results/R1667-original-inert-Robert-primitivity-and-fixed-Frey-Selmer-endpoints.md)在原 s3/4 任意严格类群长度与维数下，对未除的原满导子 Euler 值证明首个非零阶恰为 c，且每个固定 I 都有 K_I≠0⇔K_I,p≠0⇔d(I)=0。Gras 的饱和基仅作系数参数，完整 Hilbert 90、惰性平方检测、类群阶不等式及切换后的 c₀² 递推逐项保留。原 Sel_p(F*) 维数恰 1+d(S)，d(S) 是使原端点本位非零所需的最少外部辅助数；固定 S 仍可全零，未用辅助存在替代指定值。
+
 - **实际全纯格高权坏槽的二次整除及负regular余商全点式**：[R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)在同一actual节点同步Honda源/σ靶、level/Weil及物理Hodge，证明θ_t^(p+1)=1；R1560原正则整生成元齐次使KΩ*=ℓ_H=0，完整full-six各尖的Tate同源系数运输将U_p∈p²传遍实际P。故KΩ=ℓ_H(T)，裸权四U_p/p精确为2ξ⁻¹j_b(𝒲₂(𝒟T)/A)(ξs)。指定D_tail给原负κ_pol的全SS单/双极及三CM公式；actual regular商已定，其余指定whole收缩仍需读原整输入，不能用odd对应扩大𝓜。
 
 - **中心单位支的规范非零迹与相反Pfaffian端点**：[R1665](results/R1665-original-central-unit-trace-and-the-opposite-Pfaffian-endpoint.md)在原s3/4中心L值为单位支，用j=Λ_B|U锁定单位对偶z；对R1638.1的真实Id_V取迹得Σr_i b_i=−1/(eν)≠0，保每位e个共轭及Fr平方的二倍。普通Sel(E)=0给相反本位两线的全Pfaffian公式，所有奇阶投影导数的真实浅槽为零。原Frey Selmer=kerA，η=Σr_ix_i，η_p=−U°/(2e)；偶C含B且C⊂S全域K_C=0，奇满端为−2e c₀^(|S|−1)P_S²η，非零恰Sel(F*)=Fpη。未把原固定端非零或中心值单位当必然。
