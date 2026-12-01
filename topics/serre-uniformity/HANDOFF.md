@@ -4,15 +4,17 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：2335051c32e8c0d50bbe7b02468d0fd784c3511e（2026-12-01 21:30:37 UTC）**。最新固定父头的两规则及本次编辑文件无差异；根§12完整证明即登记、§16新代理gpt-6.2-astra/ultra、§17环境/限流继续、§8接口小文本照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：d5d276bc35a6a756fc264bb9a54f9aaa5d2c099b（2026-12-01 21:51:51 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
 
-最近真实 pull **21:05:46 UTC，511d8ca164a6b57027e886f0382fe4f72c4d16d3**。主run46744452539/job142990162667及22.04备用46744452791/job142990164295（21:05:14至db06075ca12e7fad86947f4a12ed4cb4ace18f45）两份完整日志已读；相对2a96571e两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2105.md)；13319blobs/114088330B，无超限MD。**下一实际≤22:05:46；2026-12-01 21:29:34 UTC已请求 202612012133（主及22.04），待实际日志**。
+最近真实 pull **21:30:53 UTC，150117c6f13098c134bc760a371e1855c9f9708a**。主run46749677053/job143008977677及22.04备用46749677119/job143008978002同秒完成，两份完整日志已读；相对4a97c19f两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2130.md)；13325blobs/114126593B，无超限MD。**下一实际≤22:30:53，约22:00提前请求**。
 
 本地20:44:59曾部分clone/pull至af656b31、两README空差异/树干净/无AGENTS；[记录](notes/2026-12-01-native-pull-recovery-2044.md)。现环境再unavailable，API/纸推继续。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复，不覆盖。macos46737313684已取消steps:null未计实际pull。旧20:14–16完整三回执和限流恢复保前态。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
 [本次完整前态](handoff-archive-2026-12-01-before-two-whole-jets.md)逐字保全部旧结论、条件、零支、pins、hash和归档链；[open](open.md)、[索引](results.md)及各篇全文是接续入口。压缩不撤条件。
 
 ## O1/O4 当前原门
+
+**R1798 已证明**：由原单极的完整第p槽消去低Hodge卷积及H₀；实际二次高度Wronskian可从≤2p次源恢复。全负源的Cartier Cauchy核显式给出所有非对角项，唯一高对角项在交叉乘积中消去。忠实局部主I分支上保完整整period与正p补，每个反射对只添一条真实whole条件；r_M=n,d₊2及D=0内得到维≥(n−5)/2的几何测试子空间。保原CM端/全G★，未证其Ny非零，也未把固定高带U非零移入新核。
 
 **R1796 已证明**：实际ω_Z=Z db/(XA²)扣唯一d(U_Z/A)后只余三类微分；全SS简单槽和三CM端点插值唯一给Z°=P(B)(BJ₊+b²J₋)及规范pure提升Ω°。临界窗外k槽由完整fixed-point ℒ₂(Ω°)/p锁定。I=R时原Hecke周期加CM行λ满足λ̄=J̄且λ|M=0，故Ny=−K̄(J−λ)(Ω°)/p+G★；忠实局部主I可非单位，原≤12p奇槽完整恢复s°并支付两类整图修正。保正p补/全G★/同δ，未证指定值非零，非主I不外推。
 

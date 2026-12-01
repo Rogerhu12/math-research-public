@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1798](results/R1798-original-negative-simple-pole-Cauchy-kernel-and-paired-whole-reduction.md)由原单极的完整第p槽消去低Hodge卷积及H₀；实际二次高度Wronskian可从≤2p次源恢复。全负源的Cartier Cauchy核显式给出所有非对角项，唯一高对角项在交叉乘积中消去。忠实局部主I分支上保完整整period与正p补，每个反射对只添一条真实whole条件；r_M=n,d₊2及D=0内得到维≥(n−5)/2的几何测试子空间。保原CM端/全G★，未证其Ny非零，也未把固定高带U非零移入新核。
+
 R1795首次五p原角输入已完成：47/59/71/83/107各全Fp共根恰0、2、−1，47三K逐项direct吻合；前三角显式p>37、p∤6da使六原惰组合(59,19/163),(71,19/43),(107,19/163)的同指标完幂真正被排。仅有限结论，[原运行/hash](notes/2026-12-01-r1795-angular-common-roots-outcome.md)，全p仍开。
 
 [R1796](results/R1796-original-third-kind-lift-and-complete-period-Bockstein-at-the-common-root.md)实际ω_Z=Z db/(XA²)扣唯一d(U_Z/A)后只余三类微分；全SS简单槽和三CM端点插值唯一给Z°=P(B)(BJ₊+b²J₋)及规范pure提升Ω°。临界窗外k槽由完整fixed-point ℒ₂(Ω°)/p锁定。I=R时原Hecke周期加CM行λ满足λ̄=J̄且λ|M=0，故Ny=−K̄(J−λ)(Ω°)/p+G★；忠实局部主I可非单位，原≤12p奇槽完整恢复s°并支付两类整图修正。保正p补/全G★/同δ，未证指定值非零，非主I不外推。
