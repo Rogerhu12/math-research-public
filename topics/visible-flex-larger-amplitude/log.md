@@ -361,3 +361,9 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 完整证明登记：全φ双翼的V真临界、同一世界primitive/反射和全相共正宽嵌入；独立一般七变量系统实际数据有非共轴两空间自由。U仍无critical，两构造不同g且未焊。旧H只缩导航并保更新前完整不可变身份，所有runner marker与原科学件保留。
 
 本条公共Actions真实CLI pull于2026-12-01T08:38:54.054378+00:00至ceb57eda029912e7dae1c697eca0dad264ade7b8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run158-complete-original-refinement-and-audit-diagnosis — Astra-larger-e4e2a2bf-20261126
+
+原完整21866B冻结/4567B细化与26649B内部console均已按整件identity阅读：真实数值未达标与真实negative-stride报错分别登记。更新题外158读器API凭据分离及实际conclusion匹配以恢复完整原文读取，原科学输入/预算不改；Run162接真实原父修最小布局。
+
+本条公共Actions真实CLI pull于2026-12-01T08:39:00.019965+00:00至69527c72daca5b5fd03ae4418abd959022ec20a0后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

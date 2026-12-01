@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T08:38:54.054378+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ceb57eda029912e7dae1c697eca0dad264ade7b8；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T08:39:00.019965+00:00在公共Actions临时partial sparse clone真实git pull --rebase至69527c72daca5b5fd03ae4418abd959022ec20a0；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -62,7 +62,7 @@ root于2026-12-01T08:38:54.054378+00:00在公共Actions临时partial sparse clon
 
 
 
-- Run158原S=A e60877cbff16c65cc24cad2903319a8ec06de575，原refine46596424172已完整返回，25,521,166B全原artifact15465091214/SHA108e2301…；冻g08aab08f…不变。随后原audit46603395507子进程08:04:41 exit1，全原artifact15465355615保留；目前仅知原wrapper错误，正在取原内部log修复，不能把该运行错误当几何否证。
+- Run158原S=A e60877cb…；完整frozen/refinement原文已整读：seed5、12D3零通过，同g三holdout误差.561763→.561762→.561757，floor=false。原audit的A1三×33/A2×65全完成，首normal-pair网格因NumPy负stride转Torch exit1；全父15465355615保留，Run162修layout后续原17全pairs/5全mesh。详[实际结论](notes/2026-12-01-run158-original-refinement-failure-and-audit-stride-error.md)。
 
 
 
@@ -86,7 +86,7 @@ root于2026-12-01T08:38:54.054378+00:00在公共Actions临时partial sparse clon
 
 - **R1256。** 真双高度全三坐标闭1形式，固定1/50双脉冲与全方块收缩<.022给每相t∈[π/4,3π/4]嵌入、共同整Gram、正负K、全世界2jet和位置/frame零period；真标号II变化。四边保实际非刚单波迹；尚非闭体，帽/临界投影回接、全tube和宏δmat继续。
 
-- 158完整原文读器已备妥；实际refine父身份已知，独立首读待绑定执行。全frozen/refinement原文只入真实公共job log，git仅存身份/实际读取receipt；不切原件或选科学字段，原audit错误另按真log继续。
+- 158全原读取46607095960/46607291783已成功；两报告与完整内部console逐字进公共job log，git仅身份receipt。首次403如实保留，后用工作流授权API凭据恢复；原audit错误已定位，继续原剩余预算。
 
 <!--run158-original-report-read--> Run158实际原audit 46603395507已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run158-original-reports-46603395507/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。
 

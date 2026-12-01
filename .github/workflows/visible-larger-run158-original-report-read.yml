@@ -31,6 +31,7 @@ jobs:
       - name: Read whole original small reports in the job log and publish actual identities
         env:
           ORIGINAL_REPORT_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+          ORIGINAL_REPORT_API_TOKEN: ${{ github.token }}
           PYTHONUNBUFFERED: '1'
           PYTHONDONTWRITEBYTECODE: '1'
         run: python3 .github/administrative/visible-larger-run158/run158_original_report_reader.py

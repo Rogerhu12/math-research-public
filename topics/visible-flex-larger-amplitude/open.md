@@ -85,3 +85,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1257 — 真临界双翼与独立非共轴输入
 
 [R1257](results/R1257-a-two-height-family-crosses-a-critical-line-and-a-second-design-releases-the-height-directions.md)以明确正面积(x,φ)图付完整V临界线、两侧实际材料、真world反射、共同正宽的全相嵌入及完整二jet；另给一般七未知一阶设计与实际非正交解析数据，两空间方向独立。它们是两个不同固定g，尚未互焊。继续真实U第二临界或不同高度族，并逐相匹配全位置/frame/二jet；不以单critical、局部CK或零period代替闭曲面和全管。
+
+## Run158 原完整结果与 Run162 具体恢复
+
+原F1–3同g holdout maxGram为.5617630077607281、.5617615545927508、.5617568647688169；原frozen/细化完整原文已读，12D3通过0，机器floor未立。原audit全部A1三组33时点及A2 F3的65时点已完成；随后负stride NumPy view进Torch时报错，17全normal-pair网格和五实际全mesh未完成。Run162按完整原失败父修最小layout并继续原完整后缀，原源/g/字不改且新adapter身份另记；159与R1257新输入继续。详[完整实际证据](notes/2026-12-01-run158-original-refinement-failure-and-audit-stride-error.md)。

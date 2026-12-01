@@ -31,6 +31,7 @@ TOPIC="topics/visible-flex-larger-amplitude/"
 REPO="Rogerhu12/math-research-public"
 API="https://api.github.com/repos/"+REPO
 TOKEN=os.environ.get("ORIGINAL_REPORT_TOKEN","")
+API_TOKEN=os.environ.get("ORIGINAL_REPORT_API_TOKEN",TOKEN)
 if not TOKEN:
     raise RuntimeError("Original-report administrative token is absent")
 ENV=dict(os.environ)
@@ -67,11 +68,17 @@ def require(result,label):
 
 def api(path):
     request=urllib.request.Request(API+path,headers={
-        "Authorization":"Bearer "+TOKEN,
+        "Authorization":"Bearer "+API_TOKEN,
         "Accept":"application/vnd.github+json",
         "X-GitHub-Api-Version":"2022-11-28"})
-    with urllib.request.urlopen(request,timeout=90) as response:
-        return json.load(response)
+    try:
+        with urllib.request.urlopen(request,timeout=90) as response:
+            return json.load(response)
+    except urllib.error.HTTPError as error:
+        raw=error.read()
+        detail=raw.decode("utf-8") if len(raw)<100000 else "Whole HTTP error body exceeds the original text limit: "+str(len(raw))+" bytes"
+        detail=detail.replace(TOKEN,"***").replace(API_TOKEN,"***")
+        raise RuntimeError("Actual GitHub API HTTP "+str(error.code)+": "+detail) from error
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,request,fp,code,msg,headers,newurl):
@@ -81,7 +88,7 @@ def original_archive():
     run=api("/actions/runs/"+str(P["original_run"]))
     if (run["id"]!=P["original_run"] or run["run_attempt"]!=1 or
         run["head_sha"]!=P["original_admin_source"] or
-        run["status"]!="completed" or run["conclusion"]!="success"):
+        run["status"]!="completed" or run["conclusion"]!=P.get("original_run_conclusion","success")):
         raise RuntimeError("Original completed source-run identity differs")
     meta=api("/actions/artifacts/"+str(P["artifact_id"]))
     if (meta["id"]!=P["artifact_id"] or meta["expired"] or
@@ -92,7 +99,7 @@ def original_archive():
         meta["workflow_run"]["head_sha"]!=P["original_admin_source"]):
         raise RuntimeError("Original artifact identity differs")
     req=urllib.request.Request(API+"/actions/artifacts/"+str(P["artifact_id"])+"/zip",
-        headers={"Authorization":"Bearer "+TOKEN,
+        headers={"Authorization":"Bearer "+API_TOKEN,
                  "Accept":"application/vnd.github+json"})
     try:
         response=urllib.request.build_opener(NoRedirect()).open(req,timeout=90)
