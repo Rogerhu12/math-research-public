@@ -28,6 +28,8 @@ R1688 原角数H在合条件q|b、p²|q−1的真Miller配对及−6u_q𝒱读�
 
 ## 原最低型的完整整格门
 
+[R1714](results/R1714-original-minimal-deformation-ring-and-exact-CM-congruence-ideal.md)逐付CDT强可容许/全局假设及原2/3/p有限型，双向保full H₆图和真实one-p Lie槽，再以同good迹元组及p进闭性得R_min,τ≅A_χ整同构。本位W[[B]]真切线恰整BK线，ε_K全局项由h_K=1消；余切双对偶遂为1713全挠群。原A_χ=W[q]/f，f′(0)W=ηW，故ηW=S_pW，p|η⇔G_new=0⇔G_d=0。此为原深度的等式，仍不把指定L_y当任意本原元。
+
 [R1713](results/R1713-original-weight-two-torsion-Selmer-group-and-full-isogeny-derivative.md)在同一真实权二比值、固定Weston例外外，付H_f¹(K,V)=H_f¹(K,T)=0及全部挠Selmer群W/(S_p)；各p^j层长度min(j,v_pS_p)。原同余W/(η)沿实际全局类嵌入，余长v_pS_p−v_pη，未预设反向R=T。所有2/3未歧条件、真实本原商与未取赋值Tsuji比均保；v_pS_p本身≤(1/6+o(1))p。S_p又恰为原Q₋全部p+1核枝的χ(C)加权Vélu判别式导数，权2(p−1)，不是指定L_y深轴非零。
 
 [R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。

@@ -95,3 +95,10 @@
 - [R1711](results/R1711-original-two-Mobius-points-local-height-identity-and-Bernardi-depth-three-s.md)付两原点的全有限位高度差：仅i|Z贡献pm_i logi/4，其余含2/3/d/p精确相消。真泛高度除子Λ/2−C/4在Pic⊗Q为3B₀，得hat h_F(P_F)=r²hat h(G)/4+O_d(1)。固定各自原短式的半Bernardi规范下，s=v_p(c)>0时H_A−H_F=¼log_p B_r+b/(20x_A³)+O(p^(4s))，非分母首差恰深3s；相等须v_p(log_p|Z|)=3s−1及所列首位。s0仅用准确差式，等深相消支保留。
 - global §§1–2、O1全文及好2/本位高尾独审，root全文与DeMarco–Mavraki、Stein–Wuthrich主源终核。好2先缩二挠横坐标使三根互异，再用有理整赋值；短长平移整。泛除子在Pic⊗Q的等价消去随r线性误差。
 - 本位σ无可调z²项，尾在s1仍合法，b系数1/6−1/4+2/15=1/20。两模型各自固定同一Bernardi规则，不通过模p标记偷认Hodge splitting；非零差与Selmer矛盾之间仍须真实全局输入。R1713单推c7b0305906bb56c66dcb134b531197797981939d；O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1714 原权二R=T与同余理想等式
+
+- [R1714](results/R1714-original-minimal-deformation-ring-and-exact-CM-congruence-ideal.md)逐付CDT强可容许/全局假设及原2/3/p有限型，双向保full H₆图和真实one-p Lie槽，再以同good迹元组及p进闭性得R_min,τ≅A_χ整同构。本位W[[B]]真切线恰整BK线，ε_K全局项由h_K=1消；余切双对偶遂为1713全挠群。原A_χ=W[q]/f，f′(0)W=ηW，故ηW=S_pW，p|η⇔G_new=0⇔G_d=0。此为原深度的等式，仍不把指定L_y当任意本原元。
+- global §§1–3及原有限型/几何独审，O2 §§1/4/5独审，root全文和CDT主源终核；保持strong acceptability、限制二次域绝对不可约及prime-to-p最小条件。full H₆对每π一固定线，几何分支两张量只证new未消。
+- 反向完整generic系先由原Serre tensor/像/Lie保留，整order再由共同good traces及T₂联合Chebotarev闭合确定；两者不可合为泛纤维等格。W[[B]]切向残非零给本原有限线，全torsion条件与1713一致；单生成余切准确读f′(0)而非估值下界。R1711已单推d9978048c1cebe26b0ffa9897c1547730116bf64；继续原period饱和与指定u_d，O0–O6全OPEN。无数学程序。
