@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T08:39:40.394207+00:00在公共Actions临时partial sparse clone真实git pull --rebase至569af1bb27deeeb82369a42d588c2a5ccae7dd63；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T08:39:48.336424+00:00在公共Actions临时partial sparse clone真实git pull --rebase至c4a6150f39e411fed06b3885f4f530872a33412a；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -82,7 +82,7 @@ root于2026-12-01T08:39:40.394207+00:00在公共Actions临时partial sparse clon
 
 - **R1255及159独立后处理。** 真世界portal四阶法向芽的完整有限字判据已证明；三件完整后处理已发布，逐一核264列/23496系数、40/160/640位芽区间及32256整面盒×98支持方向。等待真实完整F3父，尚未执行。条件为两相嵌入；有限字非零不冒极限正间隔，整体共同g/全reach/宏幅/floor仍须付。见[合同](computations/run159-portal-shape-posterior-certificate.md)。
 
-- **根15完整旧报告退件。** R758/R760/R762已各退四件；Run125/132/135旧终态全源链另按独立CLI逐组执行，原结论/源参/参数/独立输入/历史整件恢复全保。本批Run125/Run132已退，Run135待后条；实际receipt扣除前只记gross，旧收益不重计。见[完整责任](notes/2026-12-01-run132-completed-reproducible-output-retirement.md)。
+- **根15完整旧报告退件。** R758/R760/R762已各退四件；Run125/132/135旧终态全源链另按独立CLI逐组执行，原结论/源参/参数/独立输入/历史整件恢复全保。本批Run125/Run132/Run135已退；实际receipt扣除前只记gross，旧收益不重计。见[完整责任](notes/2026-12-01-run135-completed-reproducible-output-retirement.md)。
 
 - **R1256。** 真双高度全三坐标闭1形式，固定1/50双脉冲与全方块收缩<.022给每相t∈[π/4,3π/4]嵌入、共同整Gram、正负K、全世界2jet和位置/frame零period；真标号II变化。四边保实际非刚单波迹；尚非闭体，帽/临界投影回接、全tube和宏δmat继续。
 
