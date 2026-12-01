@@ -83,7 +83,7 @@ function proposal(D,c,old,phase,reg) {
  }
  for(let j=0;j<N;j++){
    const {j:r,k}=D.cols[j];
-   const a=r>=10?1/[.045,.11,.25,.5][Math.floor((r-10)/2)]:r*Math.PI/D.L;
+   const a=r>=18?1/[.041,.079,.13][Math.floor((r-18)/2)]:r>=10?1/[.045,.11,.25,.5][Math.floor((r-10)/2)]:r*Math.PI/D.L;
    H[j*N+j]+=count*reg*(1+a*a+k*k)**2;
    for(let k=0;k<=j;k++){let x=H[j*N+k];for(let t=0;t<k;t++)x-=H[j*N+t]*H[k*N+t];H[j*N+k]=j===k?Math.sqrt(x):x/H[k*N+k];}
  }
