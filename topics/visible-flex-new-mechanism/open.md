@@ -72,6 +72,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938未标整像凸深度](results/R938-an-unlabelled-surface-point-inside-its-convex-hull-and-the-complete-initial-helical-depth.md)：b(K)=max真实x min单位n(hK(n)−n·x)为全O3/平移不变量，Hausdorff常数2。真初整像b<.0886；理想平面末b≥R=.105给δE>.0081。自由Cubic8必须另给自身内扇见证；三角覆盖全部方向的源/伙伴共同XYZ仿射行可直接改形。
 
+- R935 [H87实际两父](scripts/r935_continue_returned_ambient_shells_by_time_resolved_anisotropy_and_conformal_windows.py)：六源093411接H86 m2/0真5与new3/1真11，各自身三官档/g/完整q/原费。三时间节点共SPD各向异性、真实Euclidean共形窗口与六独立剪切列，全XYZ两腿重读；初端全D和两O3材界重新严包，12held载荷仍有限采样。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
