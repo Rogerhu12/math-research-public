@@ -32,6 +32,19 @@ def main():
     if discovery and any(arg in rest for arg in ('--coorientation','--component-coorientation')):
         raise ValueError('discovery uses both actual surfaces and excludes fixed-reference curvature cones')
     grouped=options.grouped_normal or options.compact_edge or discovery is not None
+    def install_archive_reader(R):
+        original_reader=R.load_field
+        class TypedIdentityView:
+            def __init__(self,space):
+                self.space=space
+            def identity(self):
+                return {key:str(value) for key,value in self.space.identity().items()}
+            def __getattr__(self,key):
+                return getattr(self.space,key)
+        def load_field(path,space,observe=False):
+            return original_reader(path,TypedIdentityView(space),observe)
+        R.load_field=load_field
+
     original=driver.module
     runtime={}
     def module(name):
@@ -42,6 +55,8 @@ def main():
             runtime['normal']=value
         elif name=='3f95_root_complete_spacetime_time_sliced_grid':
             C,N=runtime['contacts'],runtime['normal']
+            if options.basis_rotation_rate is not None or discovery:
+                install_archive_reader(C.R)
             world_class=N.CompleteNormal
             adapter.install(C,N,value)
             if options.basis_rotation_rate is not None:
