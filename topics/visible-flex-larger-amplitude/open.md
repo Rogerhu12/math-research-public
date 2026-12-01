@@ -173,3 +173,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## Run159：真实缺回执已备完整原父恢复桥
 
 seed01 science rc0，原raw15478290571/941462B/SHA256 9bb659ab8ec02fa2c9f36db5d0aebfeb83b705ed5e940ad60730263c8a3548aa；立即GET404发生在控制回执写入前。三完整行政件发布为独立A2，原S/A1与九worker继续。旧wave结束后其原派发进入exclusive恢复桥：完整核十二ZIP及worker-result、原completion/stop flags，上传真新control再仅派剩余阶段。无raw或不明POST不重新fresh设计；人工首派仅原coordinator完成且实际清单排除既有/模糊successor时。继续等待原完整结果，161仍INACTIVE。
+
+## R1270：真实有限曲面的全时厚度证书接口已闭
+
+[完整手证](results/R1270-a-strict-two-test-characterization-of-thickness-and-a-terminating-path-graph-certificate-for-the-frozen-run163-torus.md)补齐R37/R241两门的严格与弱界必要性：真Kr<1、短材料路<π/K或空间弦>2r等价于嵌入/reach>r；无第三normal门。稠密方向wrap图与全位置盒对真全变metric统一收敛，强C²全时严格余量使有限覆盖终止。163实例保所有初态NPZ/heading/P/d/dd、两组实际warp、八基数和全二jet，并可收紧整D0。当前无实际frozen/F3、无厚度通过断言；继续原预算及共同g/δE。

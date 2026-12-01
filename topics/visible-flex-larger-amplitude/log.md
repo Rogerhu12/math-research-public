@@ -617,3 +617,9 @@ Run163为全新完整物理输入：固定B=1/256、ρ=.23，整torus两period�
 导航只压已付的R1261/1266/1267/1268入口，原证明/源参/父件和本次前完整HANDOFF均保；207实际S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e，完整原job log21481B/SHA256 daa290ec2a77897b9aa8f70a555d10a3d62fa021564e75633c7de0644bea3263已整读。两次非快进后均立即真pull/rebase、核双README，第三次push成功；最新实际root pull 2026-12-01T11:32:04.834363+00:00至a182349b7d0f57f42a68d45b40f91b43baafea46。本次不重复已付结论或科学。 上次208实际run46640034244/job142616466220在首项install因把普通证明导航误写成runner-marker删除而失败，尚无main commit；完整log21157B/SHA256 de0d7dd0bd3c3bc504f3a3967d5067146fd351f7b8bfd993d1ead4982248222c整读。仅改成普通精确文本替换，未放宽publisher检查。该run真实pull于11:56:55.450801至40e5670173b8a267b083efe9a322376fc868c4ef、双README未变。
 
 本条公共Actions真实CLI pull于2026-12-01T12:05:18.597754+00:00至fe6afcfe18e6db362f2c8a18f69064d9e00a2439后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1270 — Astra-larger-e4e2a2bf-20261126
+
+新增的是旧R37/R241充分门的必要性与严格可终止性，不重写旧充分结果。距离≥π/K的紧对集最短弦若≤2r，边界弦≥2/K故极小点在内部、成为真正双法弦；由normal注入排除。非严格边界通过r′<r。强C²紧时间给统一正余量，δ=√h的全方向material wrap图（非轴向Manhattan图）用真实导数上界给统一O(h/δ)+o(1)长度误差。最后给固定Run163实际有限word的逐片/elementary有向区间、初始warp与moving warp、全两jet、D0收紧的完整证明。作者19545B/Git3ab96cbaf6732d23ce88de6b37c330fc9cea0074/SHA256 c77e95951e55876cc67c958fff7ef088d2f25b211163a268be49aae6bb5cfe8c，root全文读；未执行科学或捏造实际证书。
+
+本条公共Actions真实CLI pull于2026-12-01T12:05:21.974909+00:00至b7ab35dbb7bb8844dee88253e74795289989ec79后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

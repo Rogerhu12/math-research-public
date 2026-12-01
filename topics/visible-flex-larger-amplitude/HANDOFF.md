@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T12:05:18.597754+00:00在公共Actions临时partial sparse clone真实git pull --rebase至fe6afcfe18e6db362f2c8a18f69064d9e00a2439；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T12:05:21.974909+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b7ab35dbb7bb8844dee88253e74795289989ec79；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -129,3 +129,5 @@ root于2026-12-01T12:05:18.597754+00:00在公共Actions临时partial sparse clon
 - **R1269。** 三唯一平移控制使完整非平空间截圈精确闭合、横长ρ且r(0)+r(π)=0；小域保持嵌入和p>.95，四quarter含真affine anchor，释放两个高角频物理函数。六低period约束保留，whole bank共同g、旧reserve/全管仍欠。[证明](results/R1269-exact-spatial-transverse-closure-from-three-unique-translation-controls-and-the-full-bank-interface.md)。
 
 - **Run163。** 已登记完整新双period三Cartesian输入、真C²位置/heading Hermite、八实际标签、全部19200初始词一次冻g；六新件+两原158源依赖，12×D1–3、F1–3及33/65/17/5整审计预算不减。[完整合同](computations/run163-periodic-torus-joint-frozen-metric.md)。尚无科学运行/共同g成功，行政首次启动继续准备。
+
+- **R1270。** 真候选曲率Kr<1时，短材料路<π/K或弦>2r与embedding/reach>r等价；弱界亦付。稠密方向wrap图给真实全变g距离的统一上逼近，严格全时余量保证有限证书终止；绑定163全有限字/初始改形/二jet，尚非其达标证书。[完整证明](results/R1270-a-strict-two-test-characterization-of-thickness-and-a-terminating-path-graph-certificate-for-the-frozen-run163-torus.md)。
