@@ -1,0 +1,149 @@
+name: Held10 genuine joint metric and trace changes at the refined 977 point
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-radial977-joint-return.yml']
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  actions: read
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  design:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    outputs:
+      proposal: ${{ steps.status.outputs.proposal }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15523687780'
+        run-id: '46713387753'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/columns
+    - name: Read current project rules
+      run: |
+        git fetch --filter=blob:none --depth=1 --no-tags origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+    - name: Select a joint direction with all-angle trace defects and global sampled shape constraints
+      run: python -u "$TOPIC/scripts/resume_a1252693/geometry/radial977_joint_design.py" --columns "$RUNNER_TEMP/columns/joint-977-45" --out "$RUNNER_TEMP/joint-design"
+    - id: status
+      if: always()
+      run: |
+        if test -s "$RUNNER_TEMP/joint-design/target.json"; then echo "proposal=true" >> "$GITHUB_OUTPUT"; else echo "proposal=false" >> "$GITHUB_OUTPUT"; fi
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-977-joint-prediction-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/joint-design
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+  original:
+    needs: design
+    if: needs.design.outputs.proposal == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15518016044'
+        run-id: '46703800212'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/fine
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15522331264'
+        run-id: '46708764595'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/true-cap
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15513542776'
+        run-id: '46686173152'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/old-shoulder
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/reference
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-977-joint-prediction-${{ github.run_id }}
+        path: ${{ runner.temp }}/design
+    - name: Read current project rules
+      run: |
+        git fetch --filter=blob:none --depth=1 --no-tags origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+    - name: Solve the original annulus and each distinct selected actual prescribed-height shoulder
+      run: python -u "$TOPIC/scripts/resume_a1252693/geometry/radial977_joint_return.py" --root "$RUNNER_TEMP"
+    - name: Preserve every actual original attempt, including any integral continuation before the final target
+      if: always()
+      run: |
+        python - <<'MANIFEST'
+        import hashlib,json,os
+        from pathlib import Path
+        out=Path(os.environ['RUNNER_TEMP'])/'joint-977-return';out.mkdir(exist_ok=True)
+        def digest(p):
+            with p.open('rb') as h:return hashlib.file_digest(h,'sha256').hexdigest()
+        values={str(p.relative_to(out)):digest(p) for p in out.rglob('*') if p.is_file()}
+        (out/'science-manifest.json').write_text(json.dumps(values,indent=2)+'\n')
+        MANIFEST
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-977-original-joint-pairs-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/joint-977-return
+          ${{ runner.temp }}/rules-read-heads.txt
+        compression-level: 1
+        retention-days: 90
