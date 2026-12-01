@@ -157,3 +157,5 @@
 - [R935：完整对向盘转、全时厚度和八自由材料点](results/R935-opposite-rotations-of-eight-material-points-on-the-fixed-eight-cap-sphere.md)：种reach>.508/δmat>D0·.33/δE>0，同7df5全XYZ求g另继续。
 
 - [R935：H47真实再20与角向长度亏](results/R935-twenty-meridian-shooting-steps-on-the-retained-annulus.md)：本支真86+1保存，独立g/reach失败，冻结边表未证全g排除。
+
+- [R935：H51九实际载荷与完整终弦](results/R935-a-full-two-witness-chord-with-nine-actual-loads-on-the-eight-cap-metric.md)：材比下≥.30652035，48更新分属前八结，终g/reach失败。

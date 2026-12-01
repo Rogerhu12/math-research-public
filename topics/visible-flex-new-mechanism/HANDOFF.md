@@ -27,7 +27,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧427e/6c85的两标终弦被单面正K预算严格排除；固定母双硬盘另有定性间隙，均未量化1e−6，H49未请求。原文/真态见open及[登记](open-r935-r940-registered-subproblems-20261201.md)。[H50真38](computations/r935-h50-eight-curvature-caps-thirty-eight-spatial-steps-20261201.md)run46557143296/档15445215183/680105605236ns，同7df575f1…g，η49.56/κτ478.57/球−.227725，未成；初reach>.509/D0<5.06。H48旧南极错法pair已正读，见原note。
 
-[H51九载荷](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)六件32f7580c与Path修复2件fb4d8a74，首run46559856947解析前失败0科学，修复实际main dcb61a9；完整终弦继续，首XYZ/全两极/全段Gram/坏接触均自由同测，S5物理钟已真定义，有限端/初速不授g。
+[H51真实全九载荷](results/R935-a-full-two-witness-chord-with-nine-actual-loads-on-the-eight-cap-metric.md)run46561264342/档15446137435/37532402891ns，前8结各6共48跨路径修正；末选纯双平台0修正，不能称末48步。终材比下≥.30652035，全独η33.825847/κτ8.48959/球−.216493；.84结κ234.714，首平区Hess det10.346，完整g/reach未成。真全参数与S5物理钟保档，首次Path解析失败0科学另记。
 
 [H52对向盘转](results/R935-opposite-rotations-of-eight-material-points-on-the-fixed-eight-cap-sphere.md)七件310d7a38：同7df5的完整新种全时reach>.508、八真平点两手RMS/D0>.33、四唯一奇异标排终像全等。椭圆正坐标/真实侧弧钟使全side像不变，丘同面共转；下凸用原点r≤1.02作rim间隔。种有真实剪切，整XYZ含首O(t)，八点全部自由且有理Davenport两号重测；修后reach另求。两入口都从真H50取方向，不能互加计数。
 
