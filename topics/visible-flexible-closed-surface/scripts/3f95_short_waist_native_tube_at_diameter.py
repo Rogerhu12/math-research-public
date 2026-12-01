@@ -15,10 +15,14 @@ def main(o):
     r=Q(o.radius);m=Q(37,100)/r
     if not 0<r<=Q(37,100) or Q(D["diameter_upper"])>10*r:raise ValueError("diameter exceeds ratio budget")
     if (art!=o.expected or old["field"]!=art or old["front"]!=F.C.FRONT or D["field"]!=art or D["front"]!=F.C.FRONT or
-        D["source"]!=F.DIAMETER or A.digest(G.__file__)!=F.LEGACY or A.digest(M.__file__)!="01ce8212858b4d7f582ca89709cc7af421ff114b32ae4aca5a3ecb2b908e2f31"):
+        not (D["source"]==F.DIAMETER or
+        (D["source"]=="8b0c25fead7e577ab2d8d666526745f8bf7c50ad8fbcc2e83e69307f26d0d2da" and
+         D.get("cloud_source")=="7b243a3a86d5e4d016b01c64c2711e14c091affebfd27f7b48be6c41d5071f46")) or A.digest(G.__file__)!=F.LEGACY or A.digest(M.__file__)!="01ce8212858b4d7f582ca89709cc7af421ff114b32ae4aca5a3ecb2b908e2f31"):
         raise ValueError("geometry, diameter, or curvature identities")
-    if old["source"] not in (F.LEGACY,A.digest(F.__file__),src):raise ValueError("prior geometry")
-    if old["source"]==src and (Q(old["radius"])!=r or old["diameter"]!=A.digest(o.diameter)):raise ValueError("foreign budget")
+    earlier_tube="60642235116e28b1b4ee91bc1ec5c6bfbb049dfdaf503e800f5896c0de625a54"
+    if old["source"] not in (F.LEGACY,A.digest(F.__file__),earlier_tube,src):raise ValueError("prior geometry")
+    if old["source"] in (earlier_tube,src) and r>Q(old["radius"]):
+        raise ValueError("the previous normal tube does not cover the requested radius")
     if o.angles<=0 or o.angles%2 or o.split<1:raise ValueError("lattice")
     with np.load(o.archive,allow_pickle=False) as f:
         if str(f["target"])!=F.C.TARGET or str(f["front"])!=F.C.FRONT:raise ValueError("target")

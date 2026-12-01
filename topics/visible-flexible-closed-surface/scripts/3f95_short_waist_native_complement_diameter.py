@@ -16,7 +16,7 @@ def vector_l1(raw,weights):
     high=np.nextafter((weights@mag)*(1+8*k*2**-52)+1e-300,np.inf)
     return S.norm2([I(v) for v in high]).sqrt()
 
-def calculate(o):
+def point_cloud(o):
     with np.load(o.archive,allow_pickle=False) as f,np.load(o.front,allow_pickle=False) as fr:
         if str(f["target"])!=C.TARGET or str(f["front"])!=C.FRONT or A.digest(o.front)!=C.FRONT or A.digest(o.archive)!=o.expected:
             raise ValueError("wrong position")
@@ -53,6 +53,10 @@ def calculate(o):
                 cloud.append(middle.T)
     points=np.concatenate(cloud)
     if not np.isfinite(points).all() or np.abs(points).max()>4:raise ValueError("point bounds")
+    return points,coords,pad,radial,angular
+
+def calculate(o):
+    points,coords,pad,radial,angular=point_cloud(o)
     dirs=[]
     for k in range(3):
         for a in range(-o.mesh,o.mesh+1):
