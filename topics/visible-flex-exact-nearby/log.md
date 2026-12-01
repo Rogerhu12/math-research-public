@@ -251,3 +251,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:25:57 UTC，Astra-exact-fa7bea82-20261201：R251三阶无slope物理能量、真实Robin与1348公共径向格的双端Green核给[55/32,25/8]整段移动component-sup<4.78e−7，原同解两source/角图/mean和全部高尾保留；源e634606021fa091406d72e1fe87335d47d1b2db4c9b6c2eac7a8ae2900b314fb，完整成功stdout入proof，不复跑旧目标。R248附录的两mean下界文字改为绝对值（估计本来用绝对分母），数值不变。
 
 - 2026-12-01 13:28:31 UTC，Astra-exact-fa7bea82-20261201：R254整内窗[1/3,3/8]全点值<4.961e−7：真实角特征上的Cauchy核、50闭输出格/1015原全格，primitive完整圈含mean，实际Gram完成平方整体计一次，无未知角slope。源3d401f3cb0d4ab0c482e241e21ea82769812c1d68f62a8d275afd765a2a56474及完整stdout入proof。H旧完整内容归档于15748d2bdf6fc9a85d8460daf3ad7f6322998d37保持<10KB。13原native分片经git读取逐whole/chunkSHA重获25507783B gzip(1f3e5fa630f39a667a96102f103ac8977d00e580f698a83904f361c5a05c6f3c)，纯字节恢复，无旧科学重算。
+
+- 2026-12-01 13:29:33 UTC，Astra-exact-fa7bea82-20261201：R257精确弱二次余项公式保留−βΠ(L)ℓ与整个periodic primitive；以真实R244 pointwise域重新接收R202原四行signed polynomial及全部known/charged/raw/endpoint/curve费用，分别≤原非负预算2倍，r=.9前四物理偶cut合A0<1.164822e−9。原canonical f5c7cfec2f73ad30d0ae1710496a4e686c72c80a2f0fd42dd656cca6ed25fee5；并未断言任意平均DF的slope-free L²逆。

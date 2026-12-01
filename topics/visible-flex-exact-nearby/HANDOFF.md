@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 13:28:31 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 13:29:33 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至R251完整H](https://github.com/Rogerhu12/math-research-public/blob/15748d2bdf6fc9a85d8460daf3ad7f6322998d37/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至920e687b4e0afd8bd6f3030c244522ad0c3ef59e；此处在推前以实际origin/main覆核更新。私库根12:40UTC已pull/read-diff至1175a542878f3fb97f69011a313d4f043a25cb51，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至eacb867bf01c2c2c44cb3c4273fe276ccd2066ae；此处在推前以实际origin/main覆核更新。私库根12:40UTC已pull/read-diff至1175a542878f3fb97f69011a313d4f043a25cb51，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53/13:00环境重连后workspace保留、旧PTY和/tmp失效，CLI重建继续。13:09共享盘满时保留原提交并abort未完rebase，重试推R250成功；完整385060616B原log已无损gzip保存，anchors逐SHA搬至/tmp，重启可从原包纯解码恢复。9份可重算summary按notes/2026-12-01-nine-generated-summaries-history.md退回已有Git历史，完整proof/过程/失败保留。
 GPR过期私有载体的旧advance/nominal重建误被当作恢复，现均SIGINT停止；没有完整认证GPR，暂算.217843仅diagnostic不得消费。完整执行范围/源/日志SHA在notes/astra-fa7bea82-physical-stopped-carrier-recovery.md。新物理端研究改用真实输运导数不等式及现存原记录，不复跑旧GPR。
@@ -32,6 +32,8 @@ R228–251（当前正式编号中的各已登记项）及全部失败/未付范
 
 
 - R254真实角特征Cauchy核给[1/3,3/8]全点值<4.961e−7；50输出闭格/1015原公共格、Gram/mean/非局部整圈primitive全付。
+
+- R257 exact弱二次余项将未知slope移至test，R244真r=.9前四物理非均值cut A0<1.164822e−9；完整mean/角回转/高尾不删。
 
 ## 正在闭合的主线
 

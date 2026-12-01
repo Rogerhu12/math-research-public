@@ -420,3 +420,5 @@
 - [R251：无斜率第三阶能量与55/32起的正侧点值界](results/R251-three-slope-free-derivatives-and-pointwise-exterior-from-55-over-32.md)：R244同解[55/32,25/8]全角点值<4.78e−7；真实Robin、两源相位、1348全径向格和无限高尾均计。
 
 - [R254：真实特征Cauchy核给完整正侧内窗点值界](results/R254-full-pointwise-positive-interior-from-true-characteristic-Cauchy-kernels.md)：R244同解[1/3,3/8]全角component-sup<4.961e−7；原Gram仅整体用一次，均值和非局部primitive均保留。
+
+- [R257：无斜率弱二次余项及四个真实物理cut系数](results/R257-slope-free-weak-defect-and-four-genuine-physical-cut-coefficients.md)：R244同解在r=.9的前四非均值物理偶系数A0<1.164822e−9；完整weak primitive和mean保留，原R202费用倍数<2。
