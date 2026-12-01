@@ -52,7 +52,7 @@
       "run": 46720253136,
       "source_commit": "56b95c3bd1989349f3b7f86a690c35db1058c21a",
       "scope": "strict prescribed clamp paths and K64/80/96 convergence",
-      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+      "completion_and_convergence": "Both jobs completed. Strict prescribed clamp paths pass their two-grid checks. Held K80/K96 observable differences meet 1%/2% targets, but projected stationarity residuals exceed 2e-5; further polishing required and registered separately."
     },
     {
       "run": 46724617539,
@@ -76,7 +76,7 @@
       "run": 46729156350,
       "source_commit": "28bfdb4044bf17c267d289e0dc313547d7271d15",
       "scope": "higher-order natural B held release and native G4 check",
-      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+      "completion_and_convergence": "Completed through K104, accepted=false: K88-to-K104 native-G4 energy change 0.176%, compressive surface-strain and VM changes 3.77% and 3.67%, exceeding the 2% peak target. Continuation/enrichment required."
     },
     {
       "run": 46732313601,
