@@ -312,3 +312,5 @@
 - [三次螺旋路径实际六次改变](notes/2026-12-01-r938-six-four-frame-changes-of-the-cubic-helical-motion.md)：真实原网度量峰下降，连续资格仍未成立。
 
 - [全三次时间胞的有限Cartesian双谱条件](results/R938-finite-cartesian-changes-controlling-both-gram-eigenvalues-on-an-entire-cubic-time-cell.md)：四控制共同变化，精确二次内锥护整时间。
+
+- [B1实际稳定新选与大帽三步](notes/2026-12-01-r940b1-actual-two-cap-material-shear-and-physical-return.md)：两支各自真实返回，四标条件像差与连续缺口分明。
