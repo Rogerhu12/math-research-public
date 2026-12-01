@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4298. 已证明：严格总和二的实际匹配位置三次、任意η1幂厚标号恢复、四mean同根16个普通底式与真实选定像≤192。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-matched-position-cubic-all-thickness-four-means-and-192-bound.md)以C(r)与交换三次的有理Bézout保全部nil；同一底的三个b候选至多一个例外、纤维长≤4，局部Nakayama给192，nil部分≤96、b双厚≤48。只计明列(w,ν,Y,Z)，不迁4297裸十一行输入、不宣空。
+
 - **4296. 已证明：整个Xi单c半图的U−3/W−2/W+1分别为原单位；两个二次域真实weighted排除并保k²(k−3)厚度，直接用实际U/W恢复b及原P0误差。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-single-half-mass-three-node-coordinate-units-and-direct-two-node-parameters.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
 
 - **4295. 已证明：整个Xi面两个simple质量同时为半已普通排除；真实低源的不可约权二次与完整weighted mean给有理范数Bézout原1，仅付两偏离半质量共同cover。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-simultaneous-simple-half-masses-quadratic-weight-and-actual-weighted-mean-ordinary-exclusion.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。

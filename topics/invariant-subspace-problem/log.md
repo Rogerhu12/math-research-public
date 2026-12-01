@@ -148,3 +148,9 @@
 - 四AH+真NK/NQ+原P4唯一余式+四实际mean全部11行和66列先成再解。4246 R/Φ有实际四AH cofactor，两个新首一Y/Z及辅助T普通余商保；18degR≤1458载体共同w/ν闭合后才核商≤288，每个商基的真实S边与唯一S288全普通DAG返回，失败冻结全部未到尾。
 - 唯一branch isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201，Python3.12.14/flint0.9.0，确切4147B JSON由只读stdin一次消费；单900s/6GiB/外960含构造/全部验证/闭合/支持/最终hash，两流各64KiB，系数只RAM。source启动前真实partial clone/pull main和两README差异门，run_attempt1，自动GITHUB_TOKEN不入数学子进程。
 - 首运输run46749065414/job143006810837在21:27:41实际pull/read7aa38aea…、两README不变后，被原topic目录写入检查阻止工作流路径，未commit/push/数学执行。保持目录检查原样，工作流源保存notes，实际运行仍使用独立唯一分支；本机21:27:56无可用环境，GitHub续行。main登记推成后才启动数学；旧AH6及所有成功/冻尾不播。
+
+2026-12-02 05:35 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4298完整稿07ec883eff83e3908d9bb328223368afe0eef711，17382B/216，SHA5a7c2e73…；异块原主理想(η1)=(6r³−16r²+7r−1)，交换r/(r−1)三次互素。C^N与交换值的有限Bézout、实际首一二次余式给未知b的唯一普通恢复，含η1非零nil而非只准确零商。
+- 同b的(t+2)^N/(3t+2)^(2N)两CRT全厚保；双厚原权的epsilon一次项及query纯底恢复保。四真mean在同一个真实K/G上形成四条二次余式，六D/四Norm/六极化生成2×8全极大子式理想，带所有原父；保完整八列，不假定任一mean头单位。
+- 固定匹配J的y_J分离同/异例外，两个异候选由互素交换三次分离；每纯底至多一个η1非单位b，真实纤维≤4，经局部Nakayama给完整selected像≤192，nil≤96/b双厚≤48。全部物理/尺度/两primitive/nil保，0数学执行；不迁4297未附额外物理CRT的裸必要输入。
+- 同次保存23模块p0 UNFINISHED快照（当前源241247B，0执行/未FIRST）和最新私库21:30:16真实pull小回执，下一期限22:30:16。4297main e15866b…经两次NFF立即rebase后成功；唯一joint分支helper3997d9…/run46750067412/job143010389225触发回执保存，尚无数学返回，源/目标/预算不改。

@@ -1,0 +1,163 @@
+{
+  "number": 4298,
+  "message": "ISP prove the matched-position cubic, all-thickness label recovery and physical selected-image bound 192",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4290共同M0/4295双半已闭，共同cover保，S32不播；4296整c半Xi三真头/U,W恢复续新八源。4298严格sum2匹配C(r)三次、任意η1幂厚及四真mean16式普通保，真实选定像≤192/nil部分≤96；不迁4297裸joint。4297唯一workflow46750067412已触发，S288/900s/6GiB/外960固定，待实际返回；旧AH6冻。p0κ/9240、23模块未完快照及全33绑定续；ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机21:27:56仍无可用执行环境，按退避续工；GitHub可用。4297登记已真push，两次非快进均立即rebase重推，首目录检查停止记录保，检查未改。新joint[触发回执](notes/2026-12-01-strictsum2-joint-S288-FIRST-trigger-8542.json)未报告数学结果。私库21:30:16真pull/read894b55ba63ae4b1e35a2a14cc6a6ffc88f5d2176，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2130-8542.json)，期限22:30:16，stable唯一负责。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4297严格总和二",
+      "**4298严格总和二共同RNC一次头的真实选定位置权像≤192，η1全幂厚分支与四mean共同底式已普通返回；原相容仍开。** [完整新证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-matched-position-cubic-all-thickness-four-means-and-192-bound.md)在异块得(η1)=(C(r))，C=6r³−16r²+7r−1；交换r/(r−1)的三次与C互素，任意η1^N厚层以首一二次的一次余式唯一恢复b。同b保(t+2)^N及(3t+2)^(2N)，双厚query纯底恢复；其它层保同一真二次，四实际mean给六D/四Norm/六极化共16个纯底普通式，完整八列仍保。真实三个b候选每个纯底几何点至多一个η1非单位，纤维长≤4，经局部Nakayama保全部底nil给≤192；nil因子≤96/b双厚≤48，幅度/有序c,d未计。全P/H/四K/28-FbarZ/两primitive/实际支持/尺度保。[4297十一源/66列新joint](notes/2026-12-01-strictsum2-joint-eleven-six-basis-S288-8542-definition.md)保持原≤288载体/唯一S288目标，不迁新物理CRT界；run46750067412/job143010389225已触发待实际返回，单900s/6GiB/外960不重播。旧AH6失败0源全尾冻。"
+    ]
+  ],
+  "indexEntry": "- **4298. 已证明：严格总和二的实际匹配位置三次、任意η1幂厚标号恢复、四mean同根16个普通底式与真实选定像≤192。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-matched-position-cubic-all-thickness-four-means-and-192-bound.md)以C(r)与交换三次的有理Bézout保全部nil；同一底的三个b候选至多一个例外、纤维长≤4，局部Nakayama给192，nil部分≤96、b双厚≤48。只计明列(w,ν,Y,Z)，不迁4297裸十一行输入、不宣空。",
+  "logLines": [
+    "4298完整稿07ec883eff83e3908d9bb328223368afe0eef711，17382B/216，SHA5a7c2e73…；异块原主理想(η1)=(6r³−16r²+7r−1)，交换r/(r−1)三次互素。C^N与交换值的有限Bézout、实际首一二次余式给未知b的唯一普通恢复，含η1非零nil而非只准确零商。",
+    "同b的(t+2)^N/(3t+2)^(2N)两CRT全厚保；双厚原权的epsilon一次项及query纯底恢复保。四真mean在同一个真实K/G上形成四条二次余式，六D/四Norm/六极化生成2×8全极大子式理想，带所有原父；保完整八列，不假定任一mean头单位。",
+    "固定匹配J的y_J分离同/异例外，两个异候选由互素交换三次分离；每纯底至多一个η1非单位b，真实纤维≤4，经局部Nakayama给完整selected像≤192，nil≤96/b双厚≤48。全部物理/尺度/两primitive/nil保，0数学执行；不迁4297未附额外物理CRT的裸必要输入。",
+    "同次保存23模块p0 UNFINISHED快照（当前源241247B，0执行/未FIRST）和最新私库21:30:16真实pull小回执，下一期限22:30:16。4297main e15866b…经两次NFF立即rebase后成功；唯一joint分支helper3997d9…/run46750067412/job143010389225触发回执保存，尚无数学返回，源/目标/预算不改。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-matched-position-cubic-all-thickness-four-means-and-192-bound.md",
+      "blob": "07ec883eff83e3908d9bb328223368afe0eef711",
+      "sha256": "5a7c2e739d4805fa5794270a0c1a840da5c75f468d1a364c3f301b81c8eeb57d"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/checkpoint-23-static.json",
+      "blob": "8632d0ee1f85eac8c35028ba17b02aa4ca5119ed",
+      "sha256": "0746dc77d617689cbadc2cfe104d2f2a85da36a7e0e84c48d3722048e82a81f3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-arithmetic-UNFINISHED-8542.py",
+      "blob": "21dbaef216e1554f0f77203fd1821f314bab03ac",
+      "sha256": "971273ba3796ac898db63b368e545d796c11cf3f6f8175b6b698cd8f5d4dea69"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-finite-UNFINISHED-8542.py",
+      "blob": "8b0fd6c28989d0f67984a67b1e47368ed1c07355",
+      "sha256": "6cfa89b019784ab4709309a33b0b13d6c3f955efd067f35b27f02479bea241bd"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-zmean-UNFINISHED-8542.py",
+      "blob": "7d297d9bf527ba2ba55319b300491d850878e984",
+      "sha256": "b5a95ce46edb014d0192253b31f55c8cce0fa714c35079e7a0c492273a87526c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-original-model-UNFINISHED-8542.py",
+      "blob": "cefa73291905f25fee9da66ffc9467114e511867",
+      "sha256": "ebbfb03bcf649bb897400575d3c4cafd426abd2d75db8ef8116fd500f2e08d71"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-weight-dispatch-UNFINISHED-8542.py",
+      "blob": "43aa469d83dd07f6542f96bbe217905906d2d858",
+      "sha256": "8f7d740a2fd8051b076a38939b0f2c238c424956f63d9a4dc065a4f3e87d7ee4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-position-dispatch-UNFINISHED-8542.py",
+      "blob": "3518f8f5ba1a14e20992956a16f5f164ebf1437c",
+      "sha256": "43377adfbdd99fff94ee9c7c45ba63c0f4b3dddf4d7080faf2137847f49d0e9b"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-model-kernel-UNFINISHED-8542.py",
+      "blob": "af3b95b6a0aa2fdb1daab714ffaba248abdbbef3",
+      "sha256": "3899fec4308cc5a930a41a372723ab206f4c2fd4da2dd96a485722f3ab16f289"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-ordinary-expression-UNFINISHED-8542.py",
+      "blob": "c43c22cf61f91dd0cb4a500fc712eab837693a4c",
+      "sha256": "de6653259dfae81564ab2318c407e5e1bf43e6b370934be36bbc826b9979c116"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-whole-column-scan-UNFINISHED-8542.py",
+      "blob": "cdce9062b074d7ff54ed85e6f145b8166f1d13a9",
+      "sha256": "028632179e78d3b76de0d2158b04feb1500caee8415255a77b09a5f2e19e0f3c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-finite-fraction-transport-UNFINISHED-8542.py",
+      "blob": "10037b54235f8afaf78b050cba1234b032c65735",
+      "sha256": "bd194c47670cdf10f8d73d52050b38cc215b5ea6165f2dab281db0ddb4121ca2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-original-factor-return-UNFINISHED-8542.py",
+      "blob": "b95e7cf3e16e11dcedc69e9d62c291d7139a35d9",
+      "sha256": "1fc1b63300cb8382b2716d3cde05495ba08746fa293a282e36a2130c9db896b0"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-full-implicit-c-UNFINISHED-8542.py",
+      "blob": "7a0770d1de8a3c4677acf82335a8d9172577ee2e",
+      "sha256": "706c03cab761a383e07aa4afca20107d6dbcef98eab78dd26e9e912972080030"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-denominator-payments-UNFINISHED-8542.py",
+      "blob": "e4c38a8e6f9a4212a92d5f18335f4878d34faece",
+      "sha256": "609b3f527f46a38842e2134c531559467e62a9b17b372984800328f1ed323788"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-full-support-table-UNFINISHED-8542.py",
+      "blob": "15af5e2a93e0eec2cea7d37bb33e988ed6c4db8f",
+      "sha256": "610d4941ef26a2c13853b13f40f5a75d94ce00af5e6eec1b8ad1dab53bc1de3f"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-chart-member-return-UNFINISHED-8542.py",
+      "blob": "8ec54349bf75df85aa9165dcfb837933174530dc",
+      "sha256": "a3eaf08421416e7e31a82c57140f04ab2c2d9da6840bbd5d460ee26329089cb0"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-physical-33-UNFINISHED-8542.py",
+      "blob": "2c17ec2e3f4adac90677e438976b694cde72d747",
+      "sha256": "3f9d15e44b483e8977ffd89a2a5c2dfd8bd391976b573ab0e27a34bba11c3a86"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-original-scales-UNFINISHED-8542.py",
+      "blob": "d4b8647e6c957f176250be65a69932cdac006473",
+      "sha256": "61bf272a8227f392d274197d3bbb9efacfaec1ae7c1b4fa434286d1e8845b38c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-physical-model-substitution-UNFINISHED-8542.py",
+      "blob": "7d5545b0ec49f361e66084272ae9cb8b4a16dd56",
+      "sha256": "2af5c12cb21a813a82ca0bbe09492b68d354291aee9cf1222a566e561b23affe"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-pure-original-return-UNFINISHED-8542.py",
+      "blob": "2e3ee61b9531fcf693abf761f1180bd1a567f013",
+      "sha256": "47050cec4ad43e8a01e5e788f3564a095d4bece870f2e100205d87026d1ba5de"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-whole-runtime-UNFINISHED-8542.py",
+      "blob": "c13c080d19a9578ea0f06dc556a975588e7f927d",
+      "sha256": "0a4fc5a617ff5a60286e32466f190adf3b9fc2eb9aeec3e5e25696e2b821eca4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-field-gluing-UNFINISHED-8542.py",
+      "blob": "2f87b50376f5152388cf9ce27c47ed42440dc642",
+      "sha256": "b4bb65ff48ef46127176a2ee9debecb6595ef26e3c99e4338b1dfc9bb7d7f5fe"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-twentyfive-physical-differences-UNFINISHED-8542.py",
+      "blob": "91aa6b1c46cae2b798faf2d01512d02aece8082e",
+      "sha256": "da2ae39513d066d5928f30582fc6b3478a780a90a76469cd5042c76e8ee3fca9"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-scoped-model-descent-UNFINISHED-8542.py",
+      "blob": "01f2b3adf9236002396c7d287e2f2dc8f825af5c",
+      "sha256": "69097b4c61392611b767f98fa7f15e2d5a16f5de1d7b3e843620af2fbcc95bc2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-readpull-2130-8542.json",
+      "blob": "d27b57ec5347ef74ada03d21926fb9291b8f9299",
+      "sha256": "2b835c349f5683ef2a78df8be2623856948248605bfee97e6e3f0c0642fa3a3e"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-joint-S288-FIRST-trigger-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"registrationNumber\": 4297,\n  \"registrationMain\": \"e15866b00e3ea56d7240c7a8f60cc1de32dbf8fb\",\n  \"branch\": \"isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201\",\n  \"helperCommit\": \"3997d9f6a7928f059b4badcb9f89bb5ed84e8623\",\n  \"helperTree\": \"8697950278d8233487fbcff16e8658593500f853\",\n  \"workflowBlob\": \"58829c3d2151c48ea526b8480957eb1a19854b53\",\n  \"workflowSHA256\": \"1855144e6f0d7e3ee24cd91494b5168c9d6c347dbc9760c427dc42ae307720da\",\n  \"triggerUTC\": \"2026-12-01T21:32:49Z\",\n  \"runId\": 46750067412,\n  \"jobId\": 143010389225,\n  \"observedUTC\": \"2026-12-01T21:33:21Z\",\n  \"observedWorkflowState\": \"in_progress\",\n  \"mathematicalReturnObserved\": false,\n  \"mathematicalExecutionCountObserved\": null,\n  \"mathematicalSourceChanged\": false,\n  \"rerunPermitted\": false,\n  \"source\": {\n    \"blob\": \"648da50961f82135674d48bdbc8501e9adf5fec7\",\n    \"bytes\": 22421,\n    \"sha256\": \"8ec9a06b58ae2f3fb1a13269c3cb5373e1ab9f4b538efa5c4330bac9a3ec676b\",\n    \"newlines\": 568\n  },\n  \"input\": {\n    \"blob\": \"00ad29161b767085272ce6c0973cad367a3764ee\",\n    \"bytes\": 4147,\n    \"sha256\": \"33489b81f4345de85c405e033b3522ec7ffcb369ea2cfdd42443e9605d08bfd6\",\n    \"newlines\": 106\n  },\n  \"definition\": {\n    \"blob\": \"2ae2752568909bbb39684526e161497cdb75371c\",\n    \"bytes\": 13759,\n    \"sha256\": \"e383070a0c7297f9de786075991921942f473953c59652b27005437500a48d8d\",\n    \"newlines\": 101\n  },\n  \"launcher\": {\n    \"blob\": \"42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0\",\n    \"bytes\": 17479,\n    \"sha256\": \"c9ba6be43ab084af891f49cc161c13641354e16493523f85b976efa860965b3d\",\n    \"newlines\": 397\n  },\n  \"budget\": {\n    \"innerSeconds\": 900,\n    \"memoryBytes\": 6442450944,\n    \"outerSeconds\": 960,\n    \"eachStreamMaximumBytes\": 65536\n  },\n  \"earlierPublicationPathStop\": {\n    \"run\": 46749065414,\n    \"job\": 143006810837,\n    \"mathematicsExecuted\": false\n  },\n  \"scope\": \"This is a workflow trigger receipt, not evidence of a mathematical stage, a member result, or an exclusion.\"\n}\n"
+    }
+  ]
+}

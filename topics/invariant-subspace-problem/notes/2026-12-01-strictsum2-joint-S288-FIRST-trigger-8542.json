@@ -1,0 +1,55 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registrationNumber": 4297,
+  "registrationMain": "e15866b00e3ea56d7240c7a8f60cc1de32dbf8fb",
+  "branch": "isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201",
+  "helperCommit": "3997d9f6a7928f059b4badcb9f89bb5ed84e8623",
+  "helperTree": "8697950278d8233487fbcff16e8658593500f853",
+  "workflowBlob": "58829c3d2151c48ea526b8480957eb1a19854b53",
+  "workflowSHA256": "1855144e6f0d7e3ee24cd91494b5168c9d6c347dbc9760c427dc42ae307720da",
+  "triggerUTC": "2026-12-01T21:32:49Z",
+  "runId": 46750067412,
+  "jobId": 143010389225,
+  "observedUTC": "2026-12-01T21:33:21Z",
+  "observedWorkflowState": "in_progress",
+  "mathematicalReturnObserved": false,
+  "mathematicalExecutionCountObserved": null,
+  "mathematicalSourceChanged": false,
+  "rerunPermitted": false,
+  "source": {
+    "blob": "648da50961f82135674d48bdbc8501e9adf5fec7",
+    "bytes": 22421,
+    "sha256": "8ec9a06b58ae2f3fb1a13269c3cb5373e1ab9f4b538efa5c4330bac9a3ec676b",
+    "newlines": 568
+  },
+  "input": {
+    "blob": "00ad29161b767085272ce6c0973cad367a3764ee",
+    "bytes": 4147,
+    "sha256": "33489b81f4345de85c405e033b3522ec7ffcb369ea2cfdd42443e9605d08bfd6",
+    "newlines": 106
+  },
+  "definition": {
+    "blob": "2ae2752568909bbb39684526e161497cdb75371c",
+    "bytes": 13759,
+    "sha256": "e383070a0c7297f9de786075991921942f473953c59652b27005437500a48d8d",
+    "newlines": 101
+  },
+  "launcher": {
+    "blob": "42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0",
+    "bytes": 17479,
+    "sha256": "c9ba6be43ab084af891f49cc161c13641354e16493523f85b976efa860965b3d",
+    "newlines": 397
+  },
+  "budget": {
+    "innerSeconds": 900,
+    "memoryBytes": 6442450944,
+    "outerSeconds": 960,
+    "eachStreamMaximumBytes": 65536
+  },
+  "earlierPublicationPathStop": {
+    "run": 46749065414,
+    "job": 143006810837,
+    "mathematicsExecuted": false
+  },
+  "scope": "This is a workflow trigger receipt, not evidence of a mathematical stage, a member result, or an exclusion."
+}

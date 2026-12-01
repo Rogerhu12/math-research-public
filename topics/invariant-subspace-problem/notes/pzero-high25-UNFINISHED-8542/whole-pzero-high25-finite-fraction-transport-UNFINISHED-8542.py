@@ -4,12 +4,13 @@
 # 33-plus-model certificate at the named leaves and the paid division nodes.
 
 def make_fraction_transport(runtime, ordinary, kernel, physical_rows, physical_labels,
-                            leaf_return, paid_inverse_return, lookup_record, label):
+                            substitution, leaf_return, paid_inverse_return, lookup_record, label):
     X, expr = ordinary["X"], ordinary["expr"]
     Certificate = ordinary["Certificate"]
     remember, tick = runtime["remember"], runtime["tick"]
     ring = kernel.ring
-    variables = ("position_Z", "xi", "e", "z")
+    physical_variables = tuple(substitution["images"])
+    assert len(physical_variables)==4
     assert tuple(physical_labels) == tuple(
         ["P"+str(i) for i in range(16)] + ["N"+str(i) for i in range(11)]
         + ["E0","E1","E2","EB","EC","p"])
@@ -20,18 +21,19 @@ def make_fraction_transport(runtime, ordinary, kernel, physical_rows, physical_l
             return ordinary["zero"]
         if all(int(degree)==0 for degree in polynomial.degrees()):
             return expr(polynomial.to_dict()[(0,0,0,0)])
-        return ordinary["polynomial"](polynomial, variables)
+        return substitution["evaluate"](polynomial)
 
     model_rows = tuple(poly(p) for p in kernel.generators)
-    rows = tuple(expr(x) for x in physical_rows) + model_rows
-    labels = tuple(physical_labels) + tuple(("model", i) for i in range(len(model_rows)))
+    branch_equation=substitution["selection"]["branchEquation"]
+    rows = tuple(expr(x) for x in physical_rows) + model_rows + (branch_equation,)
+    labels = tuple(physical_labels) + tuple(("model", i) for i in range(len(model_rows))) + ("original-A-branch",)
 
     def empty_certificate():
         return Certificate(rows, labels)
 
     def from_model(tags):
         assert len(tags) == len(model_rows)
-        return Certificate(rows, labels, [ordinary["zero"]]*33 + [poly(q) for q in tags])
+        return Certificate(rows, labels, [ordinary["zero"]]*33 + [poly(q) for q in tags] + [ordinary["zero"]])
 
     def checked_boundary(certificate, target):
         assert isinstance(certificate, Certificate)
