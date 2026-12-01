@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：a316025fe04f0c788feffeb5563ef657fba166bc**（2026-12-01 10:16:07 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：c1d1f8806575b7c307b8e27e7e8ff5b0f49f0fb3**（2026-12-01 10:18:08 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
-最近真实pull为公开Actions 09:42:21至b5fd9d1f4e2300da390cc534092bac8e5467f592，两README相对b473e4ef70324adf4f657fa136323e76468bde1d空差异，完整实际日志已读；run46619150209/job142543986127，[回执](notes/2026-12-01-actions-rule-pull-receipt-0942.md)。13098 blobs/110961205B/无超限MD；距前次36分22秒。下一真实pull≤10:42:21（计划10:20）。
+最近真实pull为公开Actions 09:42:21至b5fd9d1f4e2300da390cc534092bac8e5467f592，两README相对b473e4ef70324adf4f657fa136323e76468bde1d空差异，完整实际日志已读；run46619150209/job142543986127，[回执](notes/2026-12-01-actions-rule-pull-receipt-0942.md)。13098 blobs/110961205B/无超限MD；距前次36分22秒。下一真实pull≤10:42:21；2026-12-01 10:18:07 UTC已发只读Actions请求，待实际日志。
 
-执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，09:41重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，10:17重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
 [完整H前态](handoff-archive-2026-12-01-before-affine-quotient-pencil.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
