@@ -1,0 +1,56 @@
+{
+  "number": 4214,
+  "message": "isp: register whole m-zero full15 all330 ordinary-minor fixed-x-power FIRST (4214)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-mzero-full330-FIRST-4214-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-mzero-full330-FIRST-4214-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4214新全m0/ν单位all330完整输入唯一FIRST登记，结果待回；120s/1GiB/外135、只x^deg(g)，不得换目标。4207全9 S12/八父已返，[回执](notes/2026-12-01-unit311-chi-zero-nine-original-S12-complete-return-8542.json)，成功不播。终端失效，API小文本+Actions续；私库07:30:19真pull/readb56647e1ebe53e0f2a44d797b603f8b9793a0868/规则不变/QUEUE准，07:22超时不计成功。旧冻尾保。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4214整m0八真实Y≤3/11×4/all330及QQ(R)[x]唯一x^deg(g)FIRST登记，完整ordinary16原标签/全部未知R分母正清，待实返；ν仅m0。4212全p0真N3/N4相对位置≤18/36，χ仅p0；新全七QQ(t)[m]包已齐，续高P4/P5/边/mean。4213 strictsum2同二次全31源与Nw非零norm不付独立/有限/空；续complement/全相容。旧闭支/冻尾保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4211全mraw0八个真实余源已可逆地统一降到Y≤3；未付R+1整纤维保有限规范核。**",
+      "**4214整mraw0/ν单位的全十五→八三次→11×4全部330普通子式FIRST已完整登记，结果待回。** [完整事前910行输入/ordinary返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md)与源notes/r150-unit311-mzero-nuunit-full-fifteen-eight-cubics-all-330-minors-first-8542.py、固定JSON字节notes/r150-unit311-mzero-nuunit-full-fifteen-eight-cubics-all-330-minors-first-8542-input.md。沿4211原八源Y≤3及前三Y乘子，全部330字典序先成，再QQ(R)[x]全330带标签gcd，零与达到1后的余行仍完整扫描。唯一目标x^deg(g)，g0不试、常数时1；非成员不增幂/加支持/换顺序。全八NUM/DEN、两首一qt/qν余商、七当前低差、十三原坐标/u尺度和16实际原标签齐；成员先正清全部QQ(R)分母给D_R(R)x^d，再只剥旧R±2，全部未知C(R)含重数保留。只有全原ordinary尾返回且C常数才可闭m0，不把泛域gcd1或profile当原1。120s/1GiB/外135同PID含所有构造/hash；stdout≤65536只小元数据，完整DAG/实际系数RAM无损hash。旧X0单位不迁；4211的R+1条件纯核≤14、相对κ≤56及全部原费用保[原八源稿](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)，不称有限/空、不重做4182九列或旧冻尾。"
+    ],
+    [
+      "**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付：**",
+      "**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** [全原十五源/整重数ordinary1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)及[完整小回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保五因子/原幂/24列/16标签、全部费用与RAM身份；4170唯一33.091377805s/0成功永不播。等边所有内部子面/旧必要核皆历史，内部m/g/h/e/L等单头不得迁一般图。全部准确执行和冻结元数据保本次完整快照。"
+    ]
+  ],
+  "indexEntry": "- **整m0且ν单位的十五真实原源、八三次和全部330普通子式固定x幂FIRST输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md)。完整910行事前证明及1772行源码、80行固定JSON；全部330先形成，再QQ(R)[x]固定顺序与唯一x^deg(g)。全两模关系/七恢复/实际NUM-DEN/原16标签和未知R分母正清预定；不预判成员、有限或排空，唯一预算120s/1GiB/外135。",
+  "logLines": [
+    "4214新整m0全330包完整：source15464e274d9ebe7890ced29e22db052c9adf9226，72848B/1772/SHA567d64c6ad877502d41a7cd8d1d46bcf5b4dd703a112eb6d74cc515e328ffea7；固定JSONd063f190604297ee50b084414bb1a73332f3daf6，1504B/80/SHAe4ebb820eaa5a97e59db00fabad02c45e97bb88f1e0f1efc841c9791e9fbee18。输入proof最终03a4995fb00cc029f244a9b67f91e134fd8ec58e，26882B/910/SHAc42f9a37e2d3ce36a5faa8f4c4f439306c8a474bf3b6d797c44776b5253c2b97；作者5b9483只改I0部署路径，JSON沿现有driver存-input.md，proof另存results，数学/源/参数未变。create-fetch字节同。",
+    "root全静读前缀1182及最终1772精确增量/全部新尾、JSON80、proof910；核真实D/F/十五源、两首一余商符号、全部8→330普通adj、固定QQ(R)330完整扫描及x唯一目标、全最终R分母正清、7当前低差/16标签、原13参数/u权/实际inverse支持和正分母普通DAG；0 import/AST/pilot/数学执行，未将独立重复审核作新门。ν仅wholem0沿4205，旧X0单位不传；4182九列/4170成功/所有冻结尾不重播。",
+    "唯一预登记ISP-8542-20261201-unit311-mzero-nuunit-full15-330-minors-fixed-xpower-FIRST；Python3.12.14/flint0.9.0预装，单PID120s/1GiB/外135含全构造/hash/输出。十五全部真值/8标量/11×4/all330先成后gcd；g0无目标，g非零只x^deg(g)，常数目标1。成员D_R x^d经展开8标签、qt/qν、原16标签完整正清，只剥R±2，未知C(R)全幂保；非成员/资源/断言如实记录，不加支持/幂/改算法。stdout硬≤64KB只计数/profiles/hash，所有实际多项式/DAG同RAM无损hash，系数不入库。",
+    "4213已推main4d8a56286e3999d908f191913903df728aaa1070/07:33:57.255816，run46599358286/job142476373588；两次NFF立即pull-rebase成功第三推，最后真read2990bd62d48935911bb83932307f262e59a36ecb/07:33:54.952676两README无变，题195899639B。全open旧段先完整快照，等边已闭段只缩说明不丢来源/失败。私库真readb56647e/07:30/QUEUE准。继续p0新全七与严格sum2全实际相容，ISP未完。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md",
+      "blob": "03a4995fb00cc029f244a9b67f91e134fd8ec58e",
+      "sha256": "c42f9a37e2d3ce36a5faa8f4c4f439306c8a474bf3b6d797c44776b5253c2b97"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-unit311-mzero-nuunit-full-fifteen-eight-cubics-all-330-minors-first-8542.py",
+      "blob": "15464e274d9ebe7890ced29e22db052c9adf9226",
+      "sha256": "567d64c6ad877502d41a7cd8d1d46bcf5b4dd703a112eb6d74cc515e328ffea7"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-unit311-mzero-nuunit-full-fifteen-eight-cubics-all-330-minors-first-8542-input.md",
+      "blob": "d063f190604297ee50b084414bb1a73332f3daf6",
+      "sha256": "e4ebb820eaa5a97e59db00fabad02c45e97bb88f1e0f1efc841c9791e9fbee18"
+    }
+  ],
+  "firstRun": {
+    "stem": "r150-unit311-mzero-nuunit-full-fifteen-eight-cubics-all-330-minors-first-8542",
+    "invocation": "ISP-8542-20261201-unit311-mzero-nuunit-full15-330-minors-fixed-xpower-FIRST",
+    "sourceSha256": "567d64c6ad877502d41a7cd8d1d46bcf5b4dd703a112eb6d74cc515e328ffea7",
+    "inputSha256": "e4ebb820eaa5a97e59db00fabad02c45e97bb88f1e0f1efc841c9791e9fbee18"
+  }
+}

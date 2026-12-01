@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整m0且ν单位的十五真实原源、八三次和全部330普通子式固定x幂FIRST输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md)。完整910行事前证明及1772行源码、80行固定JSON；全部330先形成，再QQ(R)[x]固定顺序与唯一x^deg(g)。全两模关系/七恢复/实际NUM-DEN/原16标签和未知R分母正清预定；不预判成员、有限或排空，唯一预算120s/1GiB/外135。
+
 - **严格总和二四邻图的偶四次实际谱、真实矩张量、同一二次全P/H/四mean与Nw普通必要式** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md)。完整814行纯证明将31实际系数留在同一二次环境，给全原尺度/定义差正反返回；固定K的Nw范数有原普通来源且模11全两共轭值9。保四标记根、全部nil与ρ三次，不宣独立、有限或排空；原全相容继续。
 
 - **311曲率零图的真实五germ恢复、完整N3/N4位置源与全厚度相对位置界** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md)。已证明同固定K上的四变量实际输入及全部普通费用；两θ覆盖、固定七系数unit与六次/三次环境给位置纤维每A≤18、两A≤36。保无穷远/nil/原尺度/全部高源，仅相对低权底，不称一般p0有限或排空。

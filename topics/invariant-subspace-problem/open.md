@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-quartic-full-moments-4213-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-mzero-full330-FIRST-4214-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -38,7 +38,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 2. rankH5：single5/4+1已闭；一般3+2、3+1+1、2+2+1、2+1+1+1及1⁵仍开。所有压缩前原来源、条件单位、旧成功/失败和准确开放边界保[4175完整open快照](notes/2026-12-01-open-before-entire-equal-base-exclusion-4175-8542.md)及其归档链，省略不关闭、已登记不重做。**一般3+2：** u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面已闭，原Δ入I，x/y/B/R2等条件单位不迁全图。4075 run46452388423/job141966098642唯一120.108132614s/−14/RSS340012，15NUM/DEN及全45列已返、Hermite返回0；δ/(S Vbar)^δ/成员/纯x/原普通尾全冻结，不换算法/资源/同义输入续跑。
 
-**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付：** [完整原十五源与整重数返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)和[完整回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保所有来源、尺度及旧单位费用。4170唯一run46560598931/job142346774008，33.091377805s/0/RSS794096KiB，整R66五因子原幂4/15/22/1/1、整域全24列、UF²S47至16实际原标签给1∈I15+(u−v)。2014块98946568B/SHAf91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7与END/FINAL一致，全部DAG引用核验0错误；payload不入库，成功永不重播。整个等边和其η0/δ0/旧必要核已闭，原≤228/912只是历史。完整较长元数据保本次open快照；等边m/g/h/e/L等单头仍不得迁一般图。
+**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** [全原十五源/整重数ordinary1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)及[完整小回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保五因子/原幂/24列/16标签、全部费用与RAM身份；4170唯一33.091377805s/0成功永不播。等边所有内部子面/旧必要核皆历史，内部m/g/h/e/L等单头不得迁一般图。全部准确执行和冻结元数据保本次完整快照。
 
 **一般不等311继续：** [三minor/六原低源及九一次D输入](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md)原以u/v/Δ为条件，现在由4136/4175覆盖整个剩余原图。W=bcuvΔ²的三minor共同覆盖含P0费，六原低源普通等于(P0,εB,εC,Rη,Rk,δxΨ)；全部trace/D/F同动，九余源准确κ^e Oi=Ai+𝒟Bi，𝒟=κδx²。自由二次E=C[δx]/(δx²−𝒟/κ)中J15=Jeven E+(δxΨ)，交C保(九行,𝒟Ψ)，𝒟0保δx²0而非δx0。仍须真实高源/K/位置与全余条件，不能从九行或旧freeF界称有限/空。未刊“Ψ+五D头共同单位”已被u1/v2/b=c1/2/m=F3/2/ell4反例否定并撤回；此反例非物理解，不能删除真实even源。一般mraw/p及其它未闭面继续，所有旧失败尾仍按完整快照冻结。
 
@@ -50,7 +50,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **已关闭m0/X0的独立历史必要式保留。** 4186纯t≤280与三整参数面、4192 kB、4197 pure-A≤124/六列Gram、4199真N4、4200整ell0及4203真P4/N4第二相容/两头cover的全原费用保正文与本次完整快照。4205整X0排除仅依原五恢复、4192与4197实际N3/P3/六列；旧t2/t半/K、kB、ell/E和有限核不迁m0 ν开，成功不播/旧尾不续。
 
-**4211全mraw0八个真实余源已可逆地统一降到Y≤3；未付R+1整纤维保有限规范核。** [完整四PN/八源纯证](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)接4208同(R,x,Y)纯基及原五行/D/trace：保四个PN全A/B操作数及两份ellωρ交边。实际G_P=8P+−3(2−Y)E+、H_P=8P−+3YE+、G_N=N++fE+/4、H_N=N−−(2xe−f−Y)E+/4逐项消Dj²；四条都有明确反向，全部8源=三真二次加E+/四cubic，不漏NB/NC，不倒新头。N1/P2的f/D/L/j原差全随动，旧4182 A18/B18和4208非零H(R,x)仍附，t/ν free4保全根/nil/κ及物理高源。仅在R+1=0整纤维，实际Q1二次的三系数A/B/C满足167479A−18859B+3169C=8003108，不能把系数当额外原方程；H(-1,x)≤7且旧mod7值5非零。完整Artin nil层倒序次数降给纯(x,Y)核≤14，先局部化实际纯基支持，再添κ±及两首一二次给相对κ模块≤56；不计位置/germ，不对新增κ依赖支持外推，不称该面空/R+1一般unit。ν全m0由4205付，旧X0单位不迁。继续同全8源及Y乘前三Q的11×4完整系数矩阵、330实际子式和真实高PN，0数学执行/未启动新FIRST。
+**4214整mraw0/ν单位的全十五→八三次→11×4全部330普通子式FIRST已完整登记，结果待回。** [完整事前910行输入/ordinary返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md)与源notes/r150-unit311-mzero-nuunit-full-fifteen-eight-cubics-all-330-minors-first-8542.py、固定JSON字节notes/r150-unit311-mzero-nuunit-full-fifteen-eight-cubics-all-330-minors-first-8542-input.md。沿4211原八源Y≤3及前三Y乘子，全部330字典序先成，再QQ(R)[x]全330带标签gcd，零与达到1后的余行仍完整扫描。唯一目标x^deg(g)，g0不试、常数时1；非成员不增幂/加支持/换顺序。全八NUM/DEN、两首一qt/qν余商、七当前低差、十三原坐标/u尺度和16实际原标签齐；成员先正清全部QQ(R)分母给D_R(R)x^d，再只剥旧R±2，全部未知C(R)含重数保留。只有全原ordinary尾返回且C常数才可闭m0，不把泛域gcd1或profile当原1。120s/1GiB/外135同PID含所有构造/hash；stdout≤65536只小元数据，完整DAG/实际系数RAM无损hash。旧X0单位不迁；4211的R+1条件纯核≤14、相对κ≤56及全部原费用保[原八源稿](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)，不称有限/空、不重做4182九列或旧冻尾。
 
 **4180与4188：整个p=q=0已普通排除，q只在整个p0上付单位。** [4180完整低源付款与首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)给m/V/L、I+(p,q)=I+(p,δ)和首行零，保全P2/T1²/pqs射影cover。新[4188真P5与首jet对偶N完整普通1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)不用未刊915的新A/a/ell逆：p/q真实两chart普通恢复A0/∞，两个simple∞整面排除后sum x+y=S。原s/P2付J2/d2，完整Psc保首jet平方e1²；T6三次差商只用3V与有限逆，不选根/不倒ρ2。P3付alpha差，P5给ρ2d2²Hpos=U+原误差且U旧单位；实际hε含σγλ全部因子，完整BN(ε,Z)保κ(m−F)，真N4/N5与原K逆给Npos=0。Hpos=64Npos或−10Npos，明确终端(42)普通1，原q/均值/全nil和射影拼回均保。原物理A1不置0，未使用高系数不删除。一般p0只余q开图，仍未闭。
 
