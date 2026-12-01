@@ -1,0 +1,47 @@
+name: R150 4297 strictsum2 joint eleven sources six basis S288
+on:
+  push:
+    branches:
+      - isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201
+permissions:
+  contents: read
+concurrency:
+  group: r150-8542-registered-mathematics
+  cancel-in-progress: false
+jobs:
+  one_registered_input:
+    if: ${{ github.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Pin the Python interpreter
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install the fixed arithmetic distribution without a research probe
+        shell: bash
+        run: python -m pip install --disable-pip-version-check --no-input 'python-flint==0.9.0'
+      - name: Verify immutable launcher and invoke the registered process once
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python - <<'PY'
+          import base64, hashlib, json, os, pathlib, subprocess, sys, urllib.request
+          repo = "Rogerhu12/math-research-public"
+          blob = "42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0"
+          expected = "c9ba6be43ab084af891f49cc161c13641354e16493523f85b976efa860965b3d"
+          request = urllib.request.Request("https://api.github.com/repos/" + repo + "/git/blobs/" + blob, headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "Accept": "application/vnd.github+json"})
+          with urllib.request.urlopen(request, timeout=45) as response:
+              payload = json.load(response)
+          if payload.get("sha") != blob or payload.get("encoding") != "base64":
+              raise RuntimeError("launcher metadata mismatch before mathematics")
+          data = base64.b64decode(payload["content"])
+          if len(data) != 17479 or hashlib.sha256(data).hexdigest() != expected or hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest() != blob:
+              raise RuntimeError("launcher exact-byte mismatch before mathematics")
+          target = pathlib.Path(os.environ["RUNNER_TEMP"]) / "isp-8542-joint-eleven-s288-launcher.py"
+          target.write_bytes(data)
+          print(json.dumps({"launcherBlob": blob, "launcherSHA256": expected, "launcherBytes": len(data), "mathematicalInvocationsBeforeLauncher": 0}), flush=True)
+          completed = subprocess.run([sys.executable, str(target)], check=False)
+          sys.exit(completed.returncode)
+          PY
