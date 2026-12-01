@@ -21,7 +21,18 @@ class Run(native.Run):
         for i,item in enumerate(args):
             if Path(str(item)).name=='3f95_root_registered_family_spacetime.py':
                 args[i]=str(self.source/'3f95_r262_corotating_registered.py')
-        return super().execute(label,args,report=False)
+        result=super().execute(label,args,report=False)
+        if label=='actual-full-physical-contact-fixture':
+            records=[]
+            with (self.directory/(label+'.log')).open() as f:
+                for line in f:
+                    if line.startswith('{'):
+                        row=json.loads(line)
+                        if row.get('stage')=='actual-corotating-all-couplings-fixture':
+                            records.append(row)
+            if len(records)!=1 or not records[0]['forced_material_KKT']['constrained']:
+                raise ValueError('the independent co-rotating normal and active KKT were not run')
+        return result
 
 
 if __name__=='__main__':
