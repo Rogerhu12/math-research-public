@@ -534,3 +534,5 @@
 - [The complete physical root subtraction on the changed Cayley high input](results/R312-complete-physical-root-on-the-changed-Cayley-and-97-gauge-input.md)：真实R281新T97/GΓ高输入，以同一Y的一、二原函数收自然尾和四真front，完整−P_FhG高<.022474059、raw<.082245667、各实mean<.028687920、反向低<.072047204。
 
 - [True low-head and full high-output receivers for the same normalizer](results/R315-true-low-head-and-complete-high-output-through-the-same-normalizer.md)：原全Hardy逆真实P96←Q97跨频<.004062474，P96←P96<1.180704；同一post-density误差的正Gram可收低头，高行QBE+QZ与全finite/mean/Θ另完整保留。
+
+- [Receive the true terminal-Ai leading modulus at the selected implicit member](results/R316-selected-terminal-Ai-leading-multiplier-from-the-full-signed-radial-rate.md)：在真实δ*、原7721行与3073整负格上接收含全mean的有符号径向率，真切片Λ_+逆公共模<1.374329；原Ḡ/T1024和GΓ/T97中同一个有根相位的Λ因子均可单独使用。

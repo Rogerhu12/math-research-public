@@ -367,3 +367,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 17:17:26 UTC，Astra-exact-fa7bea82-20261201：全四真自然及R258原未右归一尾，在R281真实IY/I²Y上Hölder，完整新有向收据316B f3cf70b44b13d7abb92fc5c1cb5afefd927ce6c50fc8c46be2f11dc0bdf7a94f。原3073科研、旧ASQ28及R281池未重跑。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
 
 - 2026-12-01 17:35:40 UTC，Astra-exact-fa7bea82-20261201：R315新纯BigInt接收source1250B SHA370595f67764763c77de5fae1cf5b5294f4bb3720d32821727765239182be31e；388B stdout f6059cc6c5e3c8ca11d8f58945394b694f7b81f883412624cfb33ede6d2b5a0e。17:24清洁私克隆缓存搬移后执行器重置，未获该次pull终端，状态unknown且远端QUEUE未改；17:30两仓直接持久重建/actual pull成功（私a6289cae4e191aa511d9ecd1e4752d8009376315，公81802b0d673189f5d11d3c8217df199d9bd1e3fe），两README差空，QUEUE认领保留。同blob冲突未跟踪源已原字节归档后pull；含未跟踪topic199272715B。原成功科研未重跑。
+
+- 2026-12-01 17:39:45 UTC，Astra-exact-fa7bea82-20261201：原修复中心65+方向193、完整7721原行和7728分割，3073负格含动根partial。315B完整stdout 21f31b67fbadaa39b3c547d3031ea0dd7e8f51545fd77b0602c81a876c1365b1，代码7e4fa7dea688e8b731025411a84043ebe74af522e5bae3c417d796e90c1fa206。原正向径向率积分[.041±.000376]及根η、K′共同给1.37432836182415485382080078125，全非线性匹配仍开。
