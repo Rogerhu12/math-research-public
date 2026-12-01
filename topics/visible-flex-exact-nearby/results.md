@@ -498,3 +498,5 @@
 - [R291. Four signed positive source Grams and the joined physical trial](results/R291-four-signed-positive-source-grams-and-the-joined-physical-trial.md)：原正侧[192,224)真四方向先入物理微分再收160个有符号4×4 Gram，真Q⁺L弱<.009201217，raw/各mean<.097988/.074716；并R287共65格，在整25组上完整raw/mean<.543138/.416170。
 
 - [R293. 在原普通高频增广方块上接收全根窄窗与腰端](results/R293-complete-root-collar-on-a-bordered-original-high-space.md)：在原普通输入上保留 401、692、150、190、110、99、1314 七轴进入完整有限方块。其余域的坐标、直接腰端、双行根失配、2549 接缝与全根窄窗体源共同上界 0.639119，双向反馈和两均值保留。
+
+- [R294. Eight retained physical input directions on the complete grid mask](results/R294-eight-retained-physical-input-directions-on-the-complete-grid-mask.md)：在37组真低输入上增加4个精确物理根方向，8方向正交补的raw/各mean<.642254/.490564，负独项<.001217/.001999；原Q⁺L四行保持，全部八条伴随物理响应独立保留。
