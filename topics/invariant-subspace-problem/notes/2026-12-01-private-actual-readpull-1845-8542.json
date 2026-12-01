@@ -1,0 +1,31 @@
+{
+  "stage": "PRIVATE_ACTUAL_PULL_READ_SAFE_PUBLIC_RECEIPT",
+  "invocation": "ISP-8542-20261201-private-sparse-index-readpull-1845",
+  "runId": "46718415533",
+  "jobId": "142896812318",
+  "runAttempt": "1",
+  "workflowCommit": "5702ede951039aa22c9b4fdc7fe690fba7fca761",
+  "actualGitPullCommand": [
+    "git",
+    "pull",
+    "--ff-only",
+    "--no-stat",
+    "origin",
+    "main"
+  ],
+  "pullStartUTC": "2026-12-01T18:45:26.476684+00:00",
+  "pullEndUTC": "2026-12-01T18:45:26.971787+00:00",
+  "pullReturncode": 0,
+  "readUTC": "2026-12-01T18:45:26.973589+00:00",
+  "readHead": "e6db6898491c7416d7da6745fb3a86d25af5d826",
+  "readmeBlob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "readmeUnchanged": true,
+  "queueBlob": "30e8d04f57806e2eaf30fc5f6c79c365e4e9b592",
+  "targetQueueRowCount": 1,
+  "targetQueueStatusExact": true,
+  "branch": "main",
+  "clean": true,
+  "sparseIndexBytesAfterPull": 1133,
+  "mainOrQueueWritten": false,
+  "userPATUsed": false
+}

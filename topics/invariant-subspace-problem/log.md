@@ -399,3 +399,9 @@
 - 真实B(g4)及全递推给QB另一根在rest，i/rest原点差付根分离与判别式。完整C4四矩误差与实际cj·gphys′的Lagrange见证付C1，原i=−C0/C1一次恢复。
 - 两真纯源EQ=C0²+S C0C1+P C1²、EK=n0·coef(Tg4)全部原费正向返回，逐项d3/d4/d5反向恢复六矩。完整AH48×rest6×权2×eta3给同fixed-tau≤1728，所有原高P/H/四K/四mean/FbarZ续。
 - 直接父4244中cj=lambda_j Gamma_j/(Dcd f4)均为原单位，原尺度因子保。数学执行0；继续全四AH与两新纯源/真支持的普通目标定义，不重播旧成功或冻结尾。
+
+2026-12-02 02:55 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4280完整690行登记：两actual second-Gram保profile/odd平方全部父费；原K三裸列投影给曲率四次，d/e/f及两个最低系数全列。
+- FK/GK经RK/BK、A²+8及固定816恒等给完整ordinary1，只用旧k/A逆，不把t或单coeff免费倒置。五头同时用于两实际点，原差单位给4×3全nil环境。
+- 真实BC恢复κ、first-Gram恢复δ而不额外乘κ4或δ2；全15Gram仅两显示余项，D/d/F随动，全P16/N11/五mean/最后Z/原尺度回返。长度12仅限共同M零面各Artin底纤维。
+- 私库18:45:26实际pull/read e6db689…，README未变、本题QUEUE唯一且exact/main clean；小回执入notes。18:47本机仍中断，纯推导及runner实际拉取推送持续；数学执行0。
