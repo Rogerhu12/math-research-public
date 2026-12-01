@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p0的真实N5、同K R6/S9及非恒等零纯权普通来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md)。完整896行纯证，N5交项/原P与N父费保；固定15阶齐次伴随、两A的实际mod7见证与两θ普通拼合给非零Hwt(m,t)。所有降头/∞/nil、4218唯一YC及全部同点余源保，不称独立余维、有限或原图空；0执行，4215冻结尾不重开。
+
 - **已返两个常数域的纸面普通复合、C66必要支撑及每个固定有理R面排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-m-zero-returned-two-fields-pure-C66-ordinary-cover-and-rational-R-faces.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-m-zero-returned-two-fields-pure-C66-ordinary-cover-and-rational-R-faces.md)。4220仅已返φ3/φ16的完整八源T=1 base，与4214必要C85合成K10 C66普通八源式，接既刊普遍原桥得到原齐次132必要式；二次因子平方保。每固定QQ r的差商只m0付R−r，旧R=-1整面闭。0新执行，未返φ62/φ2与机器原16/hash尾仍冻；不称整m0闭。
 
 - **整m0全C85固定输入及唯一120秒边界** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-m-zero-C85-all-constant-fields-original-multiplicities-FIRST-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-m-zero-C85-all-constant-fields-original-multiplicities-FIRST-input.md)和[完整回执](notes/2026-12-01-unit311-C85-all-fields-FIRST-timeout-8542.json)。4220全QQ因子度3/16/62/2、指数1/1/1/2返；三次及十六次域各全330和八源base返，62域仅全输入，其余及机器原16/hash尾冻。4221另以已返base和既刊普遍桥纸面得C66必要式，不冒称本机器终端已返。

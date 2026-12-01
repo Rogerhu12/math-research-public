@@ -1,0 +1,32 @@
+{
+  "number": 4222,
+  "message": "isp: derive a nonzero ordinary pure-weight source from true N5 and full position rows (4222)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-pzero-N5-pure-weight-4222-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-pzero-N5-pure-weight-4222-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4221 m0 C66=φ62φ2²原普通必要式；每固定QQ r仅m0付R−r，R=-1整面闭，4220其余/机器尾冻。4222 p0真N5含C01x0Z1，原N3/N4及P3/P4给同K R6/S9，固定15阶齐次adj/两θ/两A成非零纯权Hwt普通必要式；4218唯一YC及全七/高P/N/mean/尺度同点保，4215尾冻。4219 strictsum2 Djet开图全35行/mean首一/Nw，Δρ0厚层续。均未称全图空。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4218整个p0的真P0…5双向唯一第二列与三个参数的完整相容呈示已成；仍未排空。**",
+      "**4222整个p0由真实N5得到同K六次/九次位置行及非恒等零纯(m,t)普通必要式；整相容仍开。** [完整896行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md)接4218真P0…5唯一YC及三参数输入。N5保首次C01x0Z1与ek/RN、全部P2/P3/P4和germ/Gram费；χq*δ²旧单位头给w=B_A(u,δ,v)，加权次数≤3且v一次。原N3两θ图/真N4给R6(x),S9(x)，其中d/e/f/g3都为同固定K；θ³界针对实际父乘子。17真实系数分母只正清，固定15列齐次Sylvester及全部伴随给θB³H_AB；所有降头/∞/nil保，不反新头。正确低参数点(m,t)=(5,4) mod7两A各有完整恢复/真K表与短除末常数5、2，R/S最高头(5,2)/(6,5)均非零，证明两H_AB非恒零；C图用真交换及(3,2)见证。两θ五次组合与原A差8拼合得四因子乘积Hwt∈I+(p)，QQ纯参数环非零，未称独立余维/有限或空。原R/S不可被结果式替代；全七、四Veronese/Rell、P6…15、N6…10、五mean/原尺度及r2C费仍同点。4215唯一120秒冻结的PC起/目标/Cclear/原尾不使用；继续真实N6/N7及全部剩余相容。"
+    ]
+  ],
+  "indexEntry": "- **整个p0的真实N5、同K R6/S9及非恒等零纯权普通来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md)。完整896行纯证，N5交项/原P与N父费保；固定15阶齐次伴随、两A的实际mod7见证与两θ普通拼合给非零Hwt(m,t)。所有降头/∞/nil、4218唯一YC及全部同点余源保，不称独立余维、有限或原图空；0执行，4215冻结尾不重开。",
+  "logLines": [
+    "4222 canonicalb342926f077f9b5c7f3eb81189ea23dc65f3b746，27027B/896/SHA4dabda6449e6ef6f27b45f048942205106360a03c9b7d4fe9da8f5fba927f4ac。root全文读896，手核完整N5卷积（含ek/RN/C01x0Z1）、h3/h4的aGk0正负号、N4代δ差、χq*δ²头及加权≤3、theta³父费界和完整15阶齐次adj；0程序/import/AST/resultant执行/FIRST。stable只旧normal-form卷积、geometry只两短除尾的局部核按正文准确记录，不扩大为全文。",
+    "真实N5+P3/P4+N3/N4成同K R6/S9，g3=-q0X5+b3X4−4r0X3−8X2仍实际第三列。只正清17实际分母，完整齐次Sylvester声明6/9及全部adj保所有降头/∞/nil；θB³H_AB是实际父乘子界，不从余式系数猜幂。C图用完整t,m,δ,D,q*,χ,Γ/θ真交换，两个θ的五次单位组合和原(A−2)(A+6)给Hwt=H2B H2C H−6B H−6C普通来源，无新det/norm/最高头逆。",
+    "root逐项重收(m,t)=(5,4)mod7的b/c/V/J/F/D/q*/χ/θ/ρ/C0/C02/C01表；完整重乘两R6、两S=dT+(... )R、两首T除式，并核两N5在u=0的常数和v系数。尾短除至5/2和固定d/e Bezout均保，六/九最高头5/2与6/5非零；C图(3,2)真换回原点。故四纯参数多项式分别非零，整环乘积非零；不称独立于全七余式或物理解。原R/S、四Hj/Rell、P6…15、N6…10、五mean、实际尺度及4218 r2C二阶费全同点，继续N6/N7高源。",
+    "4221已推main6b5b4693aa4d4eee6528c7b9c1a6e2107098acd5/08:40:25.066885，真pull/read4b1ba7c61a9c934896474550640c3a1db3911b19/08:40:20.871744，两README未变，题196758310B。C66纯proof/4220完整失败回执已存；私库最近08:17:04/read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b/规则QUEUE准。general𝒟0和strictsum2整临界源继续，旧失败/闭支不回播，普通ISP完成标准未达。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md",
+      "blob": "b342926f077f9b5c7f3eb81189ea23dc65f3b746",
+      "sha256": "4dabda6449e6ef6f27b45f048942205106360a03c9b7d4fe9da8f5fba927f4ac"
+    }
+  ]
+}
