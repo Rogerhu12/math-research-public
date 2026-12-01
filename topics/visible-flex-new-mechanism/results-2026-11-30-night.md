@@ -540,3 +540,5 @@
 - R938 [原Fourier增益穿全部后图的导数](results/R938-differentiating-retained-physical-fourier-shears-through-a-complete-ordered-surface-motion.md)及[真实11后继](scripts/r938_change_the_eleven_retained_rolling_shears_together_with_three_new_physical_directions.py)。
 
 - R940B1 [变pole真1及初形实际reach样本](notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md)。
+
+- R940B0 [局部体变真0及初时曲率峰](notes/2026-12-01-astra-r940b0-local-volume-rotations-and-the-retained-initial-curvature-peak.md)。
