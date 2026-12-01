@@ -447,3 +447,7 @@
 - [R388：bd7f四次真实位置步及四根曲率补证](results/R388-four-bd7f-position-steps-and-four-curvature-roots.md)（已证明，旧厚度门下）：同g的4214784闭胞U .03040154867161014<31b真L .030425940287817005，差>2.43916e−5；607×4096加574×8192共7188480曲率胞全过、原r.115保持。新reach/D≥.1未达，后续换新实体。
 
 - [R389：固定56a9角图的真实物理后继](results/R389-marked-real-position-and-continuous-descent.md)（已证明，旧厚度门下）：6f55→四真3150XYZ步→9b69，固定图和完整g不变，4333568胞自身Gram+几何0未付；U .030373009830567437<同图父真L .030382984347769，严格差>9.9745e−6。原r.115预算不能满足新.1D。
+
+- [R455：同固定度量的两真实有限移动环带全角全时严格精化](results/R455-fixed-metric-two-moving-annuli.md)：粗真L>.00012893819、细328胞全U<7.126534e−7；有边域，不冒完整闭族。
+
+- [R456：原R453两真实像的所有材料重登记面积障碍](results/R456-area-obstruction-for-all-registrations-of-the-R453-images.md)：末全闭面积差给>14.48908813295ppm底；真正改空间位置仍开放。
