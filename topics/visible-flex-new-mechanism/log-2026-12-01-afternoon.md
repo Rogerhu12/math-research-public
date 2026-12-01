@@ -617,3 +617,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根核c44e6相对已刊34dd91逐行差，仅增加受additional_measured_class控制的六条真实宽圈恢复/选择语句，无删除。cfg5b9e85指定bounded whole-latitude rotation seed，source读取原parent-polynomial multiplier及全部A/B，clock_config初mix=0故新第二钟先不改这条实际宽圈4，后续全场可自由。原完整父1/2和保首Jacobi的种子、新解析crossed几何均依原入口。
 
 WFba833c全文核：三官ZIP各SHA，shared.json恢复三组独立原费；核oldg、原H88 fee与七分枝实际接受表，打印ARCHIVED_JOINT_H89_EXACT_CHARGES，原小JSON完整带入新档。新的科学仍由已有a54256 restore/真位置六迹/全时间Gram及κ球完成；两branch真实初/终D各别。当前octic配置没有新字段故不变其已运行算式；这次仅published新projective配置触发自己的job。
+
+
+## 2026-12-01 — H89中体双轴两真0：小g误差没有宏幅
+
+<!-- reviewed-publication-key: r940b-two-actual-zero-update-rotation-word-branches-on-the-projective-middle -->
+
+根已经实际读取共job142753585930的TWO_MATERIAL_AXES_H88_RETURN，两分枝stable/amplitude各0，训练与独网η2.3510972868567848e−7/2.3630361944970701e−7、有限材料7.908405529742395e−9/9.383449903684289e−9，两个同实体。官15512141537/113325B/SHA8739724b14ada16ba9edaeb5305d82e1f71a1b31a68bbad23c0a0a5eb82d98bb与另一七支官/共同prepare分开。
+
+真实输出75903532385ns为该独立双轴科学账；实际entry保存后print，不把shared或另七支费重复算。η小仅有限网结果，材下界极小既非宏幅证也不是整材幅上界；原小shape可重建继续留档，后继明确换为同g另真实宽态全位置，重新付自己的F0/D/两手性幅与整像条件。
