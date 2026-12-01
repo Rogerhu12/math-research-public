@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4277. 已证明：整Xi0有两simple偏导普通覆盖，每图前五P唯一恢复另一完整primitive查询列及真实幅度/位置。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)保四Veronese、15Gram、完整高P/N/五mean、实际κλ²与原λ两共轭及一次δ；P6/N8新增实际兼容行、θ3字面相消。全部profile/Z与D/F/新列误差回返，未称有限或空，0数学执行。
+
 - **4276. 已证明：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。
 
 - **4275. 已证明：固定K完整四加一Hankel射影方案长度恰48，strictsum2共同头全J的同一固定tau物理纤维≤3456。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-projective-four-one-Hankel-length-forty-eight-and-physical-fibre-3456.md)：两primitive ordinary排对角与旧非零R给全零维，四chart自足Hilbert–Burch/Euler计全重数；全部四minor、实际Sym5/d1与2×6×2×3恢复保原K/P/H/mean/FbarZ及尺度，未排空，0数学执行。
