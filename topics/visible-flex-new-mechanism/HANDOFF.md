@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 15:24:16 UTC / eb6db3f13aaa1cc2c83bbce6fd08dc080f7461b5**。
-私库最近实际终端 pull 为 **2026-12-01 15:24:15 UTC / f655c1b45128ebecce6497ae157fb82e35b25b25**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 15:24:19 UTC / 4c038bdd5e527303e22c335d9fd8f67e1cd335ba**。
+私库最近实际终端 pull 为 **2026-12-01 15:24:19 UTC / f655c1b45128ebecce6497ae157fb82e35b25b25**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -29,7 +29,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
-[H86真8首返](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md) m2/branch1，46664442486/15499345509，新66531201480ns，真8/52。g74adb7…及原H77/H83各完整父/费用链保；η.35275995，整D上1.85551854，严材比.26328484<.3；以.1D上再量κτ1.08878641/球gap−.21046853仍败。余3独立job待返，不能合并次数或D；继续各真实体全XYZ。
+[H86四支真返](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md) 46664442486；m2/1真8、m2/0真5、新6fold0真4/1真11，各q/g/官费独立。最佳严材m2/0=.275920946<.3，η.339997/wholeDτκ1.080398/球−.241357；new3/1 η.285112/材.193573/κ1.070076/球负。完整4父不合并，后继取m2/0与new3/1继续低阶自由全位置；原H83终费已H84只读补齐。
 
 [H88非偶新g真7/4](results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md) 46668030803/15501995012，g889aa8ff…；真中体267胞给reach/D>.10327185，不能转授加载族。两支η.423622/.233306、严材.215766/.187960，按各整初D重读κ1.09902/1.14966/球负；首速像证保。末stdout474343761233ns非final，官档下一次恢复原样取终账。接完整双分子/真多轴中心，旧倾斜H69沿原结果保留。
 
