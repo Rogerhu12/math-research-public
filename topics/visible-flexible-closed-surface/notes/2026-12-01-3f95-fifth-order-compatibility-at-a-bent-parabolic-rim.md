@@ -1,0 +1,15 @@
+# A fifth-order compatibility condition at a parabolic circular rim
+
+Use true signed meridian arclength t, increasing from the flat rim into the fitted collar. Write the prescribed metric as dt²+f(t)² du², f(0)=R, f′(0)=1, with K(t)=K3 t³+O(t⁴) and K3>0. The fitted 53d metric of R436 has this property. Its rotational height starts as A t³ with A nonzero, so the height Darboux equation gives K3=18A²/R. Since f″=−Kf, integration of the new metric gives
+
+    f(t)²−(R+t)² = −K3 R² t⁵/10 + O(t⁶).
+
+Let Y0(t,u) be a smooth continuation of the actual inner developed material surface across the rim, using the Euclidean material metric dt²+(R+t)² du². Let n and c(u)=n·Y0,uu at t=0 denote its continuous unit normal and its coordinate latitude second form. Choose an open angle interval on which c never vanishes. Suppose the exterior position Y is an exact solution of the fitted metric, shares the full position two-jet there, and is at least one-sided C⁵ jointly up to the closed rim. Then throughout that angle interval the third and fourth transverse derivatives coincide and the coefficient of the fifth position difference is fixed:
+
+    (∂_t^5Y−∂_t^5Y0)/120 = [K3 R²/(20 c(u))] n(u).
+
+In particular, if c≠0 along a sequence tending to a zero of c, this formula excludes such an exterior solution that is one-sided C⁵ everywhere on the entire rim.
+
+For clarity, on a compact angular subinterval suppose all previous transverse Taylor coefficients match, so Y−Y0=t^m D(u)+o(t^m), starting with m=3. The exact E and F agree with those of the flat continuation at every t. Their terms at order m−1 imply D·Y0,t=D·Y0,u=0 at t=0. Write D=d n. For G its linear term at order m is 2Y0,u·∂_uD=−2c d. This calculation also holds at m=5 under the stated C⁵ regularity: take the derivative of (Y−Y0)/t^m weakly in u, use its uniform convergence to D on compact subintervals, and integrate the product with the smooth Y0,u by parts. Further, ∂_u(Y−Y0)=o(t^(m−1)), because all coefficient differences below order m vanish and their angular derivatives vanish. The square of this last term divided by t^m tends to zero for m≥3. No sixth derivative of Y is required. The known target has zero difference at orders 3 and 4, then the strictly negative fifth coefficient above. This successively gives the claimed coefficients. The coefficient on the left must stay bounded around a compact C⁵ rim, which proves the exclusion.
+
+For the actual variable-curvature cylinder with its four rigid marker windows, c=−R² k χ(R cos u) sin²u in the selected common material orientation. The claim applies at the boundaries of every curved angle arc and at a generator approached through curved arcs. It coexists with the local analytic noncharacteristic solutions *inside* the arcs in c7063a6e. It explains the lost angle-uniformity of that local argument and does not exclude a C² solution, any particular finite Gram tolerance, or a search that can move the boundary's actual Cauchy data. A circumference-wide condition |c|≥c0>0 removes precisely this fifth-order denominator. The previously certified rolled noncharacteristic rim supplies such data.
