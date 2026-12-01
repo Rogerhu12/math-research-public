@@ -1,8 +1,10 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1778](results/R1778-original-doubled-split-trace-congruence-and-square-Sturm-window.md)对整j、给定F[p^n]≅A_D[p^n]的Gaussian/hex全部惰p>37，允许p|Dg_D。真有限Honda在p^{2n}的三重Baer和及β↦−β杀Cartan差，h(K)=1迫分裂好素迹模p^{2n}相同；三条原新型同水平N、全坏Euler项相同。自扭半和的复合惰奇槽逐项保留，真首差Sturm给p^{2n}≤4√B(N)，故R²∏(1+1/q)≫p^{4n}，排R=pR₀且R₀≤p^{1−η}的大p支。全部此类p^{2n}之积还同除真实Hecke隔离整数c_A，未将它冒作模次数；一般大R与非整j仍开。
+
 [R1777](results/R1777-original-Steinberg-bad-two-coefficients-and-integral-whole-period-multipliers.md)在真实整E₂核用两向Iwahori迹得U²=2^(K−2)、Fr₂中心3U，补齐每个2^v u Fourier槽，第一奇偶转换保d(r)、χ₂和原ζ₆相位，p倍槽仍真零。宽六尖的两条单位三角恢复读全C±，经原三CM常数项得到实际special自由商中的J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀)) modp²；companion全部首p已并入真分子，非删迹零源。共同根仍先整行在I内/p再加全G★，原Ny离导数线未付。
 
-[本次完整前态](open-archive-2026-12-01-before-Steinberg-complete-coefficients.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-doubled-split-trace.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1776以真Honda的Dwork全radical和同Norm η两真槽，补完hex r1。变化Gaussian/hex全部好坏惰p∤g_D时指定mark最高恰s_T、整j迫同源，好坏失败素积仍同除g_D；字面β/Teich未歧系数、全多p位与p|g_D/非整浅Tate保留在全文及前态。
 
@@ -12,9 +14,7 @@ R1774真二邻D/反向D†付原E₂的Λ/R非零Smith单位；literal H₁^{2p}
 
 R1773原权二计2-spherical n、special n+1，E₂整核Λ2g/Rg。r_M=n时真whole核g，d₊2再杀D≥g−3条真整提升；Ny、正p补及原I内/p仍保，未从ambient类型冒认period活跃。
 
-R1772 hex bad-p保指数三/多个p位/可能含p的ray范数，真B_D/p高槽d=(1−r/3)e锁χ的a=d+2及pa。单辅助素以真实本位分歧分开Hilbert/Kummer/圆分交域，完整范数同余不反除次数，消Clχ再反射ad⁰。p∤g_D给最高min{s_T,⌊v_pj/3⌋}及同g_D好坏失败素积；bad整j存在本身未排，Sturm仅留4/5。
-
-R1771 Gaussian bad-p的真同域整塔、f_D=p f_g及B_D/p=c_(e/2)读数已付，χ轴a=e/2+2、a′=e/2+2p用整幂等二项积证非p次幂。p∤g_D时mark最高min{s_T,⌊v_p(j−1728)/2⌋}，好坏失败素同除g_D；本篇不把bad整j非CM存在算失败，Sturm窗口只留v_p(j−1728)=3，后继更强排除待真Honda证明。
+R1771/72的Gaussian/hex bad-p全ray高槽、真实整塔/局部mark、单辅助素消Clχ及最高min(s_T,ν)均在原全文；hex指数三/多个p位/可能p除范数次数全保。1775/76已加强最高层，1778另覆盖p|g_D；旧浅3/4/5窗不再当终点。
 
 R1770原CM完整广义块rank2h+1≤n、h≤g−1，因2-special的Fr₂²比4不等CM标量，完整Γ3忘2计数为g+(g−1)。整个R不能是单一CM DVR；真实r_M=n,d₊2的e′whole仍给≥g−3个D核测试，Ny/Smith正p补保留，全文及前态保全部公式。
 
