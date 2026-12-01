@@ -160,12 +160,9 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 10. 2026-12-01 当前真正剩余任务
 
-[本节至R252完整实际接续/CI身份](https://github.com/Rogerhu12/math-research-public/blob/8f5c9494091d5879acb2c97f3619a21ac3f1bde3/topics/visible-flex-exact-nearby/open.md)保留；§1–9和原失败/参数域仍有效。
+[本节至R279等的完整实际记录](https://github.com/Rogerhu12/math-research-public/blob/baee484a8390dfade931ee4cedb2c29d21a426d7/topics/visible-flex-exact-nearby/open.md)保留旧§10及R250等原支持；§1–9、所有原失败/参数/完整义务均有效。
 
-1. R231/235根与taper已付；R242 normalized低提举trial.00551、支持部分.222，root chart逆.160，left B后finite→high.171950；R238新46负格加.000503729，每真mean加.000861266。两full grids只收完整terminal后消费。两feedback legs/全部mean及96⊕∞ Schur仍须付。
-2. R252 high coordinate费.042294，完整右归一physical门b<.957706（raw9.62充分）。R245仅[rc,r*] ordinary collar.005269734601；67格[ra,rc]、整个[0,ra]、cut/seam/腰端与CG coupled正反馈继续。R247恒等式不等于整供给过门。
-3. R240新far Γ₂和同S接回已付；R241只raw8e−7或t1，R244只原角pointwise5.6e−7或t1；R246两bridge共同s0>0。必须排所有空间退出达到t1，不把外/内局部过门作全域完成。
-4. 最终ν*/Γ*/η/metric一次冻结，Robin/scalar/phase/normalizer/高腰/位置period/frame/两regular cap必须同解，再交README全部C²精确闭族/握窗/held/δE/reach门。
-
-
-R250已付当前支持的两真mean，各.167018，低头校准后.214680；反射符号关系不免affine compatibility和其余source。
+1. R242是真normalized低提升，R275已收21jobs的部分校准high .528465/mean .531340。R280新4job全收后联合25的raw上界1.038063/each mean .792390，不能以该宽upper授逆或断言奇异。R283保4个共同有符号输入方向重计真实正体源，其他方向用原已成列费；所有root/negative/mean及反向feedback保留。两full grids仍仅消费完整terminal；全部96⊕∞、Θ、mean/ν/finite Schur未闭。
+2. R277完整真CG原|k|≥8750 joint .135661，≥9216 .017423，q_F≥1024 .063927；97..8749须真正接收。R266真四根列连续负传播及新的短端根盒继续。R265整负free trial所有root/ordinary/nonlocal/mean/seam须同试探全付。R274/278已有完整腰第一/第三及真尾；R279新的有符号ordinary模型全gap还须R281真实角/gauge/完整SW差回接。原R252坐标费.042294和门b<.957706只原inverse，不无证迁到新GΓ。
+3. **R276已得真正全正侧t1**：同一R240 split construction、selected interior metric和prescribed非均值even root，真实根/谷/外pointwise与独立L²门全部严格；R159两pinned扰动有共同s0>0，每s有连接集到原无强迫端。它的far参数是本身同解split选择，未给单值连续分支，也未解决负帽/腰/period。R282接真实根参数及同域差分/selection接口；不得把这块正侧存在性冒README最终族。
+4. 最终ν*/Γ*/η/metric仅一次冻结；Robin/scalar/phase/normalizer/高腰/两mean/位置period/frame/两regular cap须同解，再交README全部C²精确闭族/握窗/held/δE/reach门。子问题完成后继续实际未付项。

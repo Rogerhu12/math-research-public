@@ -472,3 +472,5 @@
 - [R277：原正反馈的完整解析条带Poisson接收](results/R277-full-strip-Poisson-reception-of-the-original-positive-return.md)：从原SN四个正费用递推导出真实1/128条带raw<38.267043；保C⁻¹双sign全组合得到原|k|≥8750/9216的joint<.135661/.017423，q_F原≥1024<.063927。
 
 - [R280：扩大物理网格上的完整有符号低提升费用](results/R280-complete-signed-low-lift-prices-on-the-expanded-physical-grids.md)：新4job全8192负+24576正列格经真signed L；全部25joint raw<1.038063、each mean<.792390。此为宽upper，不授逆亦非障碍；4个共同方向保相关性接续。
+
+- [R276：同一split far选择的真实全正侧t1](results/R276-the-unforced-positive-body-at-its-own-split-selected-far-parameters.md)：新根/谷/外域的全部pointwise与独立L²门严格；对R159两pinned扰动有共同s0>0逐s的真连接集到无强迫t1，保自身split far/原根数据；不授全闭曲面或单值连续选择。
