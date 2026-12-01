@@ -1,0 +1,30 @@
+{
+  "run_id": "46729156350",
+  "job": "reference-held-refinement",
+  "source_sha": "28bfdb4044bf17c267d289e0dc313547d7271d15",
+  "hashes": {
+    "solve-K40.json": "d16f06da981945bd0c4db629ddb64c73dbb6ce75aec65a65b2d3e32b2bc4f4a7",
+    "G4-K32.json": "ccdfaec771b1f216d1f8400cf319da514bf0f4dfb2e565c7e3d910b8d8235775",
+    "full-residual-K56.json": "d30baa18846caa5d7a85325c5d98c43b58858c664eff9776ff27fb49cb6f2f12",
+    "B-clamped-K72.npz": "cf7a73a05c9f3d9a3e5bcba81cb04b3db05b412340552ef807321f1f689a2127",
+    "solve-K88.json": "7cfffe8140150774a1a132048d709019e622c36a2f21492fa1bbb5f752f404d3",
+    "B-clamped-K88.npz": "12ae9293d152ddfefed3430ccf501dce2f21a1b4181a318932aed169c6a4e107",
+    "B-clamped-K40.npz": "b50dafffe9f2f026ccf76984993743d00ddfc465ec4bd422be5dd1ae4c161e2b",
+    "solve-K72.json": "a3690832c5c8a347bf707500490aaeb09d0dc10593a955fba7684ada768b56f2",
+    "full-residual-K88.json": "7e3320ea65aea48c86d8639bba47c3c392905395f3f4daa5b63d3135d8e679d0",
+    "G4-K72.json": "7c8830d07a29aeb4916aec7dcd4551b8fe74e777be6de58665812c0491fb76c4",
+    "solve-K104.json": "52fc2902d503344c653a3b015519326a5236ee051f70d6d4bae851a8b91b7c84",
+    "full-residual-K72.json": "803920dee069e5a0feaab57e570336bbc4a9b6f6ae875cae7661518c8500c5a2",
+    "G4-K104.json": "a813c9e444cb384f6cae5bc6b913ed9face90640090ed916fe2afaae227e3ecf",
+    "adjacent-reference-held.json": "95b2b3d6ec4f12273f8bfdee894b5c4a7bb698e9bd9612f7afc71928e27cb0fb",
+    "B-clamped-K56.npz": "877ec7161050041fb70c34460bc1c3b5d1c15c98dc9b5eafd1b8028b5cd38509",
+    "full-residual-K40.json": "ade02818220fc4bf3cd8957f77dabbc7508b0601a7544a6a4f68a6f6fa6df28b",
+    "G4-K88.json": "ce6decb307ba7acac624a305a04b6c34513d18a6ba1f206fa147df631e930b63",
+    "B-clamped-K104.npz": "c43cada6db8179d28335620f7ce5e7cbc43c3911952f34acb443f0c7063b41c1",
+    "full-residual-K104.json": "99f2354fab4cada7714a892c2129e0893eed7e43271726559ff1abd0d7094a59",
+    "G4-K40.json": "6428fcf8a96aef2cc95a74dfb9f1daa9ec7b77d1b33e774a3fd27d146fc6d798",
+    "solve-K56.json": "d7a43ecb4c47869f19e4af05081ebb04c63c0a3dd6bc49528d2cb5b2741e75d7",
+    "G4-K56.json": "d959c342406e3d1381d7fe4350ede3340dd69a05754c2a8f6a4084eb71dee4e8"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}

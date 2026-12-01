@@ -1,0 +1,15 @@
+{
+  "UNmm": 3.307995261967905,
+  "allCoefficientGradInf": 5.500399949724113e-05,
+  "excludedCoefficientGradInf": 2.6639852386622145e-08,
+  "symmetricCoefficientGradInf": 5.500399949724113e-05,
+  "phaseTorqueNmmPerRadian": -1.060948514498766e-16,
+  "fullCoefficientCount": 11546,
+  "symmetricTangent": {
+    "dofs": 1457,
+    "whitenedMin": 1.0372367333891898e-05,
+    "whitenedMax": 1.0599045975567911,
+    "negative": 0,
+    "nearZero": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "K": 88,
+  "M": 18,
+  "radialSpans": 104,
+  "angles": 160,
+  "dofs": 1233,
+  "initial": {
+    "U": 3.343111382152453,
+    "Um": 1.6275102649679165,
+    "Ub": 1.7156011171845367,
+    "gradInf": 30.274374870318116,
+    "phaseDeg": 0.0,
+    "lobeScale": 7.89471923685614e-05,
+    "equatorR2": 0.003276111079541906,
+    "equatorR2AngleDeg": -0.0,
+    "maxDispMm": 9.277871316992167,
+    "minAreaRatio": 0.9994007357316502,
+    "faceStrainMin": -0.0036813199400700367,
+    "faceStrainMax": 0.0028943392267395066,
+    "midStrainMin": -0.0005904158671678624,
+    "midStrainMax": 0.0005523937249009564
+  },
+  "final": {
+    "U": 3.3134611520277346,
+    "Um": 1.6231188236154217,
+    "Ub": 1.690342328412313,
+    "gradInf": 30.27159645453472,
+    "phaseDeg": 0.0,
+    "lobeScale": -0.0033137524325650425,
+    "equatorR2": 0.0024519426008059145,
+    "equatorR2AngleDeg": -0.0,
+    "maxDispMm": 9.278681170012467,
+    "minAreaRatio": 0.9993976589186128,
+    "faceStrainMin": -0.0035548536305642416,
+    "faceStrainMax": 0.0030160872931660233,
+    "midStrainMin": -0.000594524024328635,
+    "midStrainMax": 0.0005497085366083969,
+    "iterations": 39,
+    "converged": false,
+    "message": "ABNORMAL: ",
+    "whitenedGradInf": 2.8909523715869077e-07,
+    "activeGradInf": 6.226778297738744e-05
+  },
+  "suppressedAsymmetricCoefficientMax": 0.0,
+  "history": [
+    {
+      "U": 3.3134611520277346,
+      "iterations": 39,
+      "whitenedGradInf": 2.8909523715869077e-07,
+      "activeGradInf": 6.226778297738744e-05,
+      "message": "ABNORMAL: "
+    }
+  ],
+  "solved": true
+}

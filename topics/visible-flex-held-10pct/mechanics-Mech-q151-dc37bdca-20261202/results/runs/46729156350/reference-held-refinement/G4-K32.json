@@ -1,0 +1,38 @@
+{
+  "UmNmm": 1.6758049775974377,
+  "UbNmm": 1.822960109575398,
+  "UNmm": 3.4987650871728357,
+  "hotspots": {
+    "minStrain": {
+      "value": -0.0034087691778825866,
+      "face": "exterior",
+      "chart": "shoulder",
+      "side": 1,
+      "q": 1.8932556833542424,
+      "materialAngleDeg": 90.0
+    },
+    "maxStrain": {
+      "value": 0.002619270967478698,
+      "face": "interior",
+      "chart": "shoulder",
+      "side": 1,
+      "q": 1.8975831173485957,
+      "materialAngleDeg": 90.0
+    },
+    "vmMPa": {
+      "value": 4.724499834329138,
+      "face": "exterior",
+      "chart": "shoulder",
+      "side": 1,
+      "q": 1.8929243348752012,
+      "materialAngleDeg": 90.0
+    }
+  },
+  "minAreaRatio": 0.9994026615427102,
+  "angles": 256,
+  "gaussOrder": 4,
+  "shoulderSpans": 857,
+  "shoulderRings": 5462,
+  "capRings": 490,
+  "capFullyHeld": true
+}

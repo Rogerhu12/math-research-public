@@ -1,0 +1,8 @@
+{
+  "UNmm": 3.458331486531192,
+  "allCoefficientGradInf": 3.4128578190184555e-06,
+  "excludedCoefficientGradInf": 6.220638580966085e-12,
+  "symmetricCoefficientGradInf": 3.4128578190184555e-06,
+  "phaseTorqueNmmPerRadian": -1.715414518342539e-16,
+  "fullCoefficientCount": 3482
+}

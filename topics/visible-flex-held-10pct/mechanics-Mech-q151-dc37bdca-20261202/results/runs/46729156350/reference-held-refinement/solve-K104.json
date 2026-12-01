@@ -1,0 +1,55 @@
+{
+  "K": 104,
+  "M": 18,
+  "radialSpans": 124,
+  "angles": 176,
+  "dofs": 1457,
+  "initial": {
+    "U": 3.3137576197830754,
+    "Um": 1.6231323980223475,
+    "Ub": 1.6906252217607278,
+    "gradInf": 30.2741058329355,
+    "phaseDeg": 0.0,
+    "lobeScale": -0.0033137524325650425,
+    "equatorR2": 0.0024519452523232453,
+    "equatorR2AngleDeg": -0.0,
+    "maxDispMm": 9.278681383457528,
+    "minAreaRatio": 0.9993981447578628,
+    "faceStrainMin": -0.00354069230395187,
+    "faceStrainMax": 0.0029645009021818138,
+    "midStrainMin": -0.0005945931663047034,
+    "midStrainMax": 0.0005496983407856368
+  },
+  "final": {
+    "U": 3.3079952619454485,
+    "Um": 1.6216348536982408,
+    "Ub": 1.686360408247208,
+    "gradInf": 30.234138813515887,
+    "phaseDeg": 0.0,
+    "lobeScale": 0.0018489275208445344,
+    "equatorR2": 0.0026632166000077995,
+    "equatorR2AngleDeg": -0.0,
+    "maxDispMm": 9.278461390951152,
+    "minAreaRatio": 0.9993907405036614,
+    "faceStrainMin": -0.0036976055126451317,
+    "faceStrainMax": 0.002887586973051471,
+    "midStrainMin": -0.0006015258654698567,
+    "midStrainMax": 0.0005494469407442157,
+    "iterations": 615,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "whitenedGradInf": 5.134795833103291e-07,
+    "activeGradInf": 5.499343517573088e-05
+  },
+  "suppressedAsymmetricCoefficientMax": 0.0,
+  "history": [
+    {
+      "U": 3.3079952619454485,
+      "iterations": 615,
+      "whitenedGradInf": 5.134795833103291e-07,
+      "activeGradInf": 5.499343517573088e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "solved": true
+}

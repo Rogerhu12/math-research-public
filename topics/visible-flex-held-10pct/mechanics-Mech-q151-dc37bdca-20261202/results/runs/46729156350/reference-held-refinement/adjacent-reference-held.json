@@ -1,0 +1,160 @@
+{
+  "sourceRun": 46726262173,
+  "sourceArtifact": 15531097247,
+  "sourceK32Sha256": "68b36be0646f12c84d9012e2e7b3b648dd6af229c2fc7366f219ba95dff00887",
+  "maxRelativeToFiner": {
+    "U": 0.01,
+    "strainMin": 0.02,
+    "strainMax": 0.02,
+    "vmMPa": 0.02
+  },
+  "levels": [
+    {
+      "K": 32,
+      "nativeG4": {
+        "U": 3.4987650871728357,
+        "strainMin": -0.0034087691778825866,
+        "strainMax": 0.002619270967478698,
+        "vmMPa": 4.724499834329138
+      }
+    },
+    {
+      "K": 40,
+      "nativeG4": {
+        "U": 3.4583145341529717,
+        "strainMin": -0.003470367869350716,
+        "strainMax": 0.0028673787512732366,
+        "vmMPa": 4.813050654200688
+      },
+      "changeRelativeToFiner": {
+        "U": 0.011696609033212579,
+        "strainMin": 0.01774990254265291,
+        "strainMax": 0.08652773327708037,
+        "vmMPa": 0.018398065225901032
+      },
+      "solverQuadratureRelative": 4.901919138037854e-06,
+      "projectedGradInf": 4.6966049480596566e-08,
+      "fullGrid": {
+        "UNmm": 3.458331486531192,
+        "allCoefficientGradInf": 3.4128578190184555e-06,
+        "excludedCoefficientGradInf": 6.220638580966085e-12,
+        "symmetricCoefficientGradInf": 3.4128578190184555e-06,
+        "phaseTorqueNmmPerRadian": -1.715414518342539e-16,
+        "fullCoefficientCount": 3482
+      },
+      "meetsTargets": false
+    },
+    {
+      "K": 56,
+      "nativeG4": {
+        "U": 3.3687946597549128,
+        "strainMin": -0.0033027334353901727,
+        "strainMax": 0.0026503154388427728,
+        "vmMPa": 4.566945007719959
+      },
+      "changeRelativeToFiner": {
+        "U": 0.02657326534843526,
+        "strainMin": 0.0507562712038065,
+        "strainMax": 0.08190093497898569,
+        "vmMPa": 0.05388846287063054
+      },
+      "solverQuadratureRelative": 5.2813669855410924e-05,
+      "projectedGradInf": 8.88802507851577e-08,
+      "fullGrid": {
+        "UNmm": 3.3686167413458903,
+        "allCoefficientGradInf": 1.0626370002708718e-05,
+        "excludedCoefficientGradInf": 5.545585577188439e-11,
+        "symmetricCoefficientGradInf": 1.0626370002708718e-05,
+        "phaseTorqueNmmPerRadian": -2.3487501579085213e-16,
+        "fullCoefficientCount": 5546
+      },
+      "meetsTargets": false
+    },
+    {
+      "K": 72,
+      "nativeG4": {
+        "U": 3.3431173850493634,
+        "strainMin": -0.003698605067177834,
+        "strainMax": 0.0029170773687746737,
+        "vmMPa": 5.086938550351083
+      },
+      "changeRelativeToFiner": {
+        "U": 0.0076806380835982005,
+        "strainMin": 0.10703268518737125,
+        "strainMax": 0.09144835607975492,
+        "vmMPa": 0.10222131395615844
+      },
+      "solverQuadratureRelative": 1.4545367857266562e-06,
+      "projectedGradInf": 1.9968304576667156e-08,
+      "fullGrid": {
+        "UNmm": 3.3431125223619937,
+        "allCoefficientGradInf": 6.561269806082404e-06,
+        "excludedCoefficientGradInf": 3.0871768597597063e-10,
+        "symmetricCoefficientGradInf": 6.561269806082404e-06,
+        "phaseTorqueNmmPerRadian": 5.4839165972434893e-17,
+        "fullCoefficientCount": 7130
+      },
+      "meetsTargets": false
+    },
+    {
+      "K": 88,
+      "nativeG4": {
+        "U": 3.313863709727503,
+        "strainMin": -0.0036324471169779274,
+        "strainMax": 0.0030163187633869583,
+        "vmMPa": 4.982758907846721
+      },
+      "changeRelativeToFiner": {
+        "U": 0.00882766398509066,
+        "strainMin": 0.018213052542647233,
+        "strainMax": 0.03290149430388737,
+        "vmMPa": 0.020908023934351413
+      },
+      "solverQuadratureRelative": 0.00012147684245031369,
+      "projectedGradInf": 2.8909523715869077e-07,
+      "fullGrid": {
+        "UNmm": 3.3134611520218415,
+        "allCoefficientGradInf": 6.227080172164598e-05,
+        "excludedCoefficientGradInf": 2.6226169184032112e-08,
+        "symmetricCoefficientGradInf": 6.227080172164598e-05,
+        "phaseTorqueNmmPerRadian": 4.989649512084181e-16,
+        "fullCoefficientCount": 9770
+      },
+      "meetsTargets": false
+    },
+    {
+      "K": 104,
+      "nativeG4": {
+        "U": 3.308052136382095,
+        "strainMin": -0.0037748808761530386,
+        "strainMax": 0.0029712318609403003,
+        "vmMPa": 5.17284540999636
+      },
+      "changeRelativeToFiner": {
+        "U": 0.001756796176666058,
+        "strainMin": 0.03773198780255675,
+        "strainMax": 0.01517448134538695,
+        "vmMPa": 0.03674699069535367
+      },
+      "solverQuadratureRelative": 1.7192726807710757e-05,
+      "projectedGradInf": 5.134795833103291e-07,
+      "fullGrid": {
+        "UNmm": 3.307995261967905,
+        "allCoefficientGradInf": 5.500399949724113e-05,
+        "excludedCoefficientGradInf": 2.6639852386622145e-08,
+        "symmetricCoefficientGradInf": 5.500399949724113e-05,
+        "phaseTorqueNmmPerRadian": -1.060948514498766e-16,
+        "fullCoefficientCount": 11546,
+        "symmetricTangent": {
+          "dofs": 1457,
+          "whitenedMin": 1.0372367333891898e-05,
+          "whitenedMax": 1.0599045975567911,
+          "negative": 0,
+          "nearZero": 0
+        }
+      },
+      "meetsTargets": false
+    }
+  ],
+  "accepted": false
+}
