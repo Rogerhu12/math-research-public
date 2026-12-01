@@ -31,8 +31,8 @@ function system(sites,positions,nc,dimension,strength){
  }
  function visit(p,fn){
    const s=sites[p];
-   for(const [i,B,H,F] of s.br)for(let k=0;k<nc;k++){
-     const [a,v,d,dd]=s.az[k],bv=H*v,bu=B*d,bb=F*v,bc=H*d,cc=B*dd;
+   for(const [i,B,H,F,angular] of s.br)for(let k=0;k<nc;k++){
+     const [a,v,d,dd]=(angular??s.az)[k],bv=H*v,bu=B*d,bb=F*v,bc=H*d,cc=B*dd;
      const j=45*p+15*a;
      const row=q=>bv*table[q]+bu*table[q+1]+bb*table[q+2]+bc*table[q+3]+cc*table[q+4];
      fn(i*nc+k,row(j),row(j+5),row(j+10));

@@ -94,12 +94,22 @@ function basis(v){
 function groupCoefficients(group,ref,registration){
  const {R,M,c:co}=group,Q=ref.Q,x=normalizedQ(ref),stride=registration?2*M+1:3*M+2,
    count=registration?2:3,out=Array.from({length:count},()=>Array.from({length:3},()=>Array(M+1).fill(zero)));
- for(let i=0;i<R-3;i++){const arg=sub(scale(R,x),c(i+2));if(arg[0]>2||arg[1]<-2)continue;
-   const bw=basis(arg),rs=intervalDiv(c(R),Q);bw[1]=mul(rs,bw[1]);bw[2]=mul(sq(rs),bw[2]);
+ const free=group.inner_equator_free===true, rows=free?R-1:R-3;
+ if((free&&registration)||co.length!==rows*stride)throw Error('unknown physical or material B-spline layout');
+ for(let i=0;i<rows;i++){
+   const center=free?i:i+2,rx=scale(R,x),arg=sub(rx,c(center));
+   if(arg[0]>2||arg[1]<-2)continue;
+   const bw=basis(arg),rs=intervalDiv(c(R),Q);
+   const reflectedArg=add(rx,c(center));
+   const reflected=free&&i>0&&reflectedArg[0]<2?basis(reflectedArg):null;
+   const project=bs=>[bs[0],mul(rs,bs[1]),mul(sq(rs),bs[2])];
+   const base=project(bw),empty=[zero,zero,zero];
+   const even=free&&i===0?empty:reflected?project(bw.map((b,d)=>sub(b,reflected[d]))):base;
+   const odd=reflected?project(bw.map((b,d)=>add(b,reflected[d]))):base;
    let m=i*stride;
    for(let j=0;j<count;j++)for(let k=j===1?1:0;k<=M;k++){let a=c(co[m++]);
      if(registration&&j===0)a=mul(intervalDiv(Q,c(group.length)),a);
-     for(let d=0;d<3;d++)out[j][d][k]=add(out[j][d][k],mul(a,bw[d]));}
+     for(let d=0;d<3;d++)out[j][d][k]=add(out[j][d][k],mul(a,(k%2?odd:even)[d]));}
  }
  return out;
 }

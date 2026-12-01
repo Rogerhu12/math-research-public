@@ -21,8 +21,8 @@ function system(sites,positions,nc,dimension,peak,smoothing) {
    visit(s,p,(idx,x,y,z)=>{diag[idx]+=x*x+y*y+z*z;});
  }
  function visit(s,p,fn){
-   for(const [i,B,H] of s.br)for(let k=0;k<nc;k++){
-     const az=s.az[k],h=H*az[1],b=B*az[2],j=p*18+6*az[0];
+   for(const [i,B,H,,angular] of s.br)for(let k=0;k<nc;k++){
+     const az=(angular??s.az)[k],h=H*az[1],b=B*az[2],j=p*18+6*az[0];
      fn(i*nc+k,coeffs[j]*h+coeffs[j+3]*b,coeffs[j+1]*h+coeffs[j+4]*b,coeffs[j+2]*h+coeffs[j+5]*b);
    }
  }
@@ -85,7 +85,7 @@ if(require.main===module){
  let error=0;
  for(let p=0;p<3;p++){
    const s=sites[p],base=positions[p],dx=[0,0,0],dy=[0,0,0];
-   for(const [i,B,H] of s.br)for(let k=0;k<nc;k++){const [ax,v,w]=s.az[k];dx[ax]+=h[i*nc+k]*H*v;dy[ax]+=h[i*nc+k]*B*w;}
+   for(const [i,B,H,,angular] of s.br)for(let k=0;k<nc;k++){const [ax,v,w]=(angular??s.az)[k];dx[ax]+=h[i*nc+k]*H*v;dy[ax]+=h[i*nc+k]*B*w;}
    function gram(eps){
      const v=dx.map((a,i)=>base[3+i]+eps*a),u=dy.map((b,i)=>base[6+i]+eps*b);
      const [a,b,c,d]=s.iv,V=v.map((z,i)=>a*z+c*u[i]),U=v.map((z,i)=>b*z+d*u[i]);
