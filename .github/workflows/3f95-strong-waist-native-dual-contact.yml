@@ -1,0 +1,143 @@
+name: 3f95 fixed native cut and three physical contact families
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/3f95-strong-waist-native-dual-contact.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-strong-waist-native-dual-contact
+  cancel-in-progress: false
+jobs:
+  rich:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e86e24f20e3c31ce427bbfbc49c8aa598614d928
+          fetch-depth: 1
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flexible-closed-surface/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - id: rules_and_deps
+        name: Read both repositories and prepare the actual moving cuff
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          S="$GITHUB_WORKSPACE/$topic/scripts"
+          W="$RUNNER_TEMP/physical"
+          printf 'S=%s\nW=%s\n' "$S" "$W" >> "$GITHUB_ENV"
+          mkdir -p "$W" "$RUNNER_TEMP/ancestor"
+          test -n "$PRIVATE_READ_TOKEN"
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          pub="$RUNNER_TEMP/public-rules"
+          priv="$RUNNER_TEMP/private-rules"
+          env -u PRIVATE_READ_TOKEN git clone --quiet --filter=blob:none --single-branch -b main --sparse "https://github.com/$GITHUB_REPOSITORY.git" "$pub"
+          env -u PRIVATE_READ_TOKEN git -C "$pub" sparse-checkout set --no-cone /README.md "/$topic/README.md"
+          git -c credential.helper= -c credential.helper="$helper" clone --quiet --filter=blob:none --single-branch -b main --sparse https://github.com/Rogerhu12/math-research.git "$priv" >/dev/null 2>&1
+          git -C "$priv" -c credential.helper= -c credential.helper="$helper" sparse-checkout set --no-cone /README.md /QUEUE.md >/dev/null 2>&1
+          cat > "$RUNNER_TEMP/guard" <<'BASH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          pub="$RUNNER_TEMP/public-rules"
+          priv="$RUNNER_TEMP/private-rules"
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          rules() {
+            env -u PRIVATE_READ_TOKEN git -C "$pub" -c merge.stat=false pull --quiet --rebase origin main
+            test "$(git -C "$pub" rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+            test "$(git -C "$pub" rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$priv" rev-parse HEAD:README.md)" = ed9da425aff9f33396e31bb43abfdf086c20f3f7
+            git -C "$priv" -c credential.helper= -c credential.helper="$helper" -c merge.stat=false pull --quiet --rebase origin main >/dev/null 2>&1
+            date -u
+            git -C "$pub" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
+            git -C "$priv" rev-parse HEAD HEAD:README.md
+            test "$(git -C "$pub" rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+            test "$(git -C "$pub" rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$priv" rev-parse HEAD:README.md)" = ed9da425aff9f33396e31bb43abfdf086c20f3f7
+            grep -q 3f95e8ce "$priv/QUEUE.md"
+          }
+          rules
+          if (( $#==0 )); then exit 0; fi
+          setsid env -u PRIVATE_READ_TOKEN "$@" &
+          child=$!
+          trap 'kill -- -"$child" 2>/dev/null || true' EXIT
+          tick=$((SECONDS+2200))
+          while kill -0 "$child" 2>/dev/null; do
+            if (( SECONDS>=tick )); then
+              rules
+              tick=$((SECONDS+2200))
+            fi
+            sleep 8
+          done
+          wait "$child"
+          trap - EXIT
+          BASH
+          chmod +x "$RUNNER_TEMP/guard"
+          "$RUNNER_TEMP/guard"
+          env -u PRIVATE_READ_TOKEN python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - id: donors
+        name: Produce the real five-phase moving shoulder and exact restricted 216-piece outer band once
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" node --require "$S/3f95_r262_d2_trig_preload.cjs" "$S/3f95_strong_waist_moving_collar_outer_endpoint.cjs" "$W/equator"
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_moving_collar_complete_positions.py" "$W/shoulder" --mode 72 --angles 304 --cells 96 --end 1.04 --time-intervals 4
+      - name: Full native upper position at time 0
+        if: ${{ !cancelled() && steps.donors.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_native_two_end_contact.py" "$W/shoulder/physical.npz" "$W/equator" "$W/native-upper-0.npz" --side upper --fraction 0 --knot 112 --spans 14 --modes 8 --steps 8
+      - name: Full native upper position at time .5
+        if: ${{ !cancelled() && steps.donors.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_native_two_end_contact.py" "$W/shoulder/physical.npz" "$W/equator" "$W/native-upper-.5.npz" --side upper --fraction .5 --knot 112 --spans 14 --modes 8 --steps 8
+      - name: Full native upper position at time 1
+        if: ${{ !cancelled() && steps.donors.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_native_two_end_contact.py" "$W/shoulder/physical.npz" "$W/equator" "$W/native-upper-1.npz" --side upper --fraction 1 --knot 112 --spans 14 --modes 8 --steps 8
+      - name: Full native lower position at time 0
+        if: ${{ !cancelled() && steps.donors.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_native_two_end_contact.py" "$W/shoulder/physical.npz" "$W/equator" "$W/native-lower-0.npz" --side lower --fraction 0 --knot 112 --spans 14 --modes 8 --steps 8
+      - name: Full native lower position at time .5
+        if: ${{ !cancelled() && steps.donors.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_native_two_end_contact.py" "$W/shoulder/physical.npz" "$W/equator" "$W/native-lower-.5.npz" --side lower --fraction .5 --knot 112 --spans 14 --modes 8 --steps 8
+      - name: Full native lower position at time 1
+        if: ${{ !cancelled() && steps.donors.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_native_two_end_contact.py" "$W/shoulder/physical.npz" "$W/equator" "$W/native-lower-1.npz" --side lower --fraction 1 --knot 112 --spans 14 --modes 8 --steps 8
