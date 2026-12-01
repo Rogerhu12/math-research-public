@@ -185,3 +185,12 @@ run46668030803/head ef0f6af4cd2510a2db75f9bef8e43fb7636984ac，官15501995012/16
 主18ba4…完整position X+P+(A+HB)/h，主支自由首1/2、旧5残量与全高阶至9，受保护分支另报；新增六个kX/k²X原生全六迹/真全端区间，界内circle和真实纬旋只是种，仍测E/F/全部g。有限角七源原natural三轴系数到三谐基的精确转换、二/三轴真最小阶/6个closure、独立两pole真实XYZ、两端/29独立时间与128角≤50次物理多项式俱核；已知双谐小类刚性不冒一般成例。
 
 cfg de5e2587be8a1d0df1e49c94b5a2cd3485180406指定15×35/21×45/37×75规则，官15501995012真实g/7/4/sha；WF b349ccec6749ceb887b573e9ab205d3fcd30e148同一公开job按两family各7200秒保存真进度，输出共享费用与各自完整状态；所有有限/浮点coframe和全时样标量范围保留，无完成声明。
+
+
+## 2026-12-01 — H90真7父的实际多轴中心与完整截面改形
+
+<!-- reviewed-publication-key: r935-the-returned-projective-body-with-integrated-centers-and-free-cross-sections -->
+
+7件af6caa24c539d9be2e84da490802fb483f4398a8的数学及四科学核心根已逐式/逐源核。末entry9e8c0ca6be2d968c23affb9cf523b5af9cd30f06只从唯一官15501995012绑定真实7支，按H88两次monotonic真实差核原终账及分项并保存/打印，不猜原费。
+
+cfg2c234c1f0d6e6e4c211aac0df835955fe0e3677d取4组不同真实pose×原P混合0/.5/1，保原真实7/零pose父与独立最大材幅种；全powers1/2/3/5/7/4/6及再次低阶放开，9×25/15×35/33×67网、17独立heldloads。十二位姿导传播每个前胞中心及frame，精确空间2jet同一场；newa≤1.25/newb≤1.5/newm≤.9保证完整正速，有限Bishop种的F/G精确仅作起点。全初D/终配准由FoldedEndpoint同一原函数/真实body逐胞包，reach仍需连续全材/全时认证。WF30a8983b5599ccb41ca0c591107ba30c8913c3db只在本cfg/WF改触发，H89源先推提供共享原图读取，两个新计算互不假依赖、各自记新费。

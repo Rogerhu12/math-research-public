@@ -133,6 +133,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - H89 [真7/4唯一恢复入口](scripts/r935_and_r940b_continue_two_quaternion_families_on_one_restored_projective_sphere.py)：18件f376图固定15501995012/g889aa8ff…，3对真球图只构一次。主完整A/B自由1…9与有界/纬旋种、两/三材轴+原生moving-pole独立位置分别继续，原首5保护只并列有限支；真实整D/两O3、自由首速像证条件/全时有限材量均重算，不能将static reach迁终端。
 
+- H90 [实中心/截面求解](scripts/r935_continue_the_projective_material_by_an_integrated_spatial_center_and_free_ellipse_deformation.py)：7件af6图从H88官真7独立恢复，与H89同档却另实体；四真高度胞不同水平轴、精确中心原函数、全XYZ层1…7共同求，两真实腿/独格17负载/各新wholeD与两O3重算。H89源码在前提供恢复类即可，科学不依赖H89结果；未声称全g/厚达标。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
