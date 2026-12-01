@@ -532,3 +532,5 @@
 - R938 [实际F0诱导度量与整时间形变共同更新五源](scripts/r938_select_the_actual_initial_surface_jointly_with_every_time_slice_after_seven_interior_changes.py)：广域真实参考更新及完整同候选回测。
 
 - R938 [曲率片三角形与完整初D/双幅控制](results/R938-physical-triangles-on-two-curvature-regions-with-full-initial-diameter-and-labelled-witness-control.md)：同形平芯与正宽过渡的严格范围。
+
+- R935 [任意指定厚双模、共同二阶位置及正像导](results/R935-prescribed-angular-resonances-and-a-common-quadratic-bending-of-a-strictly-thick-material-sphere.md)：3/m≥9及有限谱排除的完整证明。

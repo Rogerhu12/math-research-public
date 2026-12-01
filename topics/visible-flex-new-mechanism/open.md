@@ -108,6 +108,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [真实两曲率片平芯](results/R938-physical-triangles-on-two-curvature-regions-with-full-initial-diameter-and-labelled-witness-control.md)：三个真材料锚构造凸平芯与正宽C²领，整初像在旧凸包、两手性权标和真实末弦避锁可保两幅。另可用同初三角的刚姿使每芯全时三Gram精确且曲率0；不同刚姿支撑须避另一芯或在重叠处相同。外领/跨片全g与球仍须完整同形验证。
 
+- [H110指定厚双模](results/R935-prescribed-angular-resonances-and-a-common-quadratic-bending-of-a-strictly-thick-material-sphere.md)：任m≥9有解析闭球D=2/reach≥43/200的3,m真核，m≥13可任r<.299。显式谱微分保两核、去任有限额外角，全部相位共用W2；3:9需自身d(s)符号，不借3:13的Ds判据。三阶中心矩导=σ∫fρ⁴+(4/7)∫fρ⁴ρ_z²>0，非零3分量的短二阶弯曲真像不重合；尚无三阶全range或宏等距族。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
