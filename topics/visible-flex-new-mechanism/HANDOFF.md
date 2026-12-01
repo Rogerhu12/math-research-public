@@ -21,15 +21,17 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 ## R935 f2ee：真86空间及1材料图
 
-[H47真20](results/R935-twenty-meridian-shooting-steps-on-the-retained-annulus.md)接本支真66+1，不混另一46；run46554501758/档15445723420/3321954290262ns。独η1.134787/κτ6.102822/球−.336260，有限材比.393176非连续证明。角Gram亏−.754029；真实二边K排除未成。同g完整态/费用保note。
+[H47真20](results/R935-twenty-meridian-shooting-steps-on-the-retained-annulus.md)接本支真66+1，run46554501758/档15445723420；独η1.134787/κτ6.102822、角Gram亏−.754029，0合格。旧全态/费/未解在note及open，不混另一46。
 
 ## R935 八丘外带：已证障碍及新的真实鞍面输入
 
 [旧7df5外带解析刚性](results/R935-the-rigid-exterior-of-the-eight-cap-stadium-along-analytic-isometric-paths.md)：凸补的无穷小刚性、平区Gauss第2j阶及JP完整直线给全部外带随同一刚体；两固定端的原图路径长得全材δmat≤1.04<.3D。覆盖C²空间值解析/有限分段解析，以及任意有限固定XYZ仿射空间内连续精确路径（有限闭Nash盖连通）。不授1e−6缺口，不排一般无限维C²时间连续族。
 
-旧427e/6c85两标、母双盘及H50/51全部原态在open。[H52真14](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)run46562960452/档15445734268/84266122146ns，独η9.467136；计数与新负K带g分开。
+旧八丘/母双盘全部已登记状态和障碍沿open及[H52真14](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)，不混新鞍面g。
 
 [H53新g](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md) cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad；负K穿两肩，种完整reach>.60及双幅已证，真剪切球径式锐化D0<5.63。UTF8修复后[真spin15/ruled24](results/R935-fifteen-spatial-changes-on-the-thick-saddle-spin-and-twenty-four-on-its-ruled-seed.md) run46567566919/档15449301321/109362990461ns，两支不合步。原τ.575时spin独η5.873926、κτ1.014683、原序球+6.89e−13、跨时弦债.942147，真八点材比>.307591；ruled独η184.034、κτ7456.755、负球−.329966。双幅均过但同g/全域reach未成；两脸exactg不能免侧带误差，H54八图2f5aca10从真15接两向/全三Gram积分和全部混合二阶场；各新增多项式六迹与局部XYZ共一真实位置，τ=.563使同旧曲率样本过，但全域g/reach未成。两端真区间计新修正/标速度。
+
+[H55自由初速度](results/R935-a-material-load-continuation-chosen-by-the-nonrigid-initial-velocity-of-the-entire-saddle-sphere.md)，七图ce3307a6。同cd1b初形精确q=0起，实际双网三Gram/球面强力谱去6刚体；不预设两脸对转。8个真O(3)负载到.3D×1.0004，4导向/全XYZ修正、真实S5段与全时Gram重读，真两手有理矩及初标导分记。H53官档仅取已测坏标签，不继承旧q/步数；低谱不冒精确核，完整g/reach待实返。
 
 ## R940B：两支真实四元数末态与正尺度能量续算
 
@@ -39,7 +41,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 ## R940C：固定显式g与真实未完成强场续算
 
-原24/法力真0与[强场108分钟中断](notes/2026-12-01-r940c-the-strong-force-time-limit-and-its-saved-physical-state.md)沿原note：run46543301636/档15443968600，仅5515891248508ns已记费、六网/12FD，缺终态和未checkpoint尾费，不当零更新。续run46558820235保全部partial，仅缺模型活集重建另计，每格存；RULES及四字段centres已修，原同g/双强连接不变。Hermite/双端矩接真实返回，F0动须重读D。全空间/全时资格仍开。材料全径<14.2，若全初h≤(1+η)g则D0<14.2√(1+η)；η≤1e−6且真材下扣双端误差≥4.261足够，不能省前提。
+原24/法力真0与[强场108分钟中断](notes/2026-12-01-r940c-the-strong-force-time-limit-and-its-saved-physical-state.md)沿原note：run46543301636/档15443968600，仅5515891248508ns已记费、六网/12FD，缺终态和未checkpoint尾费，不当零更新。续run46558820235保全部partial，仅缺模型活集重建另计，每格存；新Hermite/双端矩接真实返回，F0动须重读D。全空间/全时资格仍开。材料全径<14.2，若全初h≤(1+η)g则D0<14.2√(1+η)；η≤1e−6且真材下扣双端误差≥4.261足够，不能省前提。
 
 ## R938强初g：真33后的全部旋转胞与自由见证
 
