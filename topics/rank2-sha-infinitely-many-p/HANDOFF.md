@@ -48,8 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-one-prime-all-depths-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-split-cubic-full-hall-lower-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-one-prime-all-depths-norm](results/R1082-a-single-auxiliary-prime-supplies-hall-points-and-nonzero-corestriction-at-every-intermediate-depth.md)：同一t的全部j≤a真中间Hall层同时成立，Shapiro给全部marked E[p]群，cor像非零嵌套、t横向cor同构；oldsplit逐支条件不能由总和代替。 正文4493107351198b24c867217e3e6d0676180637e0；执行端不可用期间依根8/17以Contents小文本发表。
+[split-cubic-full-hall-lower-bound](results/R1082-a-lower-bound-for-the-full-hall-factor-on-the-split-cubic-reference-ray.md)：旧split cubic ray真q≥(p^a+1)²/4、h≥p^a/4+1/2−3/(4p^a)，第一层更q≥1+2p+2p²；裸Hall triangle不闭小height，换ray或求真抵消。 正文b86360c2f718b71416cd1edb66ca5578a4a552c9；执行端不可用期间依根8/17以Contents小文本发表。
