@@ -1,5 +1,5 @@
 """Rebuild a literal six-chart input and solve its paired metric and marked periods."""
-import argparse,collections,json,os,subprocess,threading
+import argparse,collections,json,os,subprocess,sys,threading
 from pathlib import Path
 from importlib.util import module_from_spec,spec_from_file_location
 import numpy as np
@@ -200,10 +200,26 @@ class Run(P.Run):
             if trial and trial['accepted']:
                 previous=outqp/'field.npz'
                 ancestry=(current,outqp/'period-riesz-direction.npz',trial['accepted_alpha'])
+            kkt_path=outqp/'period-contact-KKT.json'
+            kkt=json.loads(kkt_path.read_text()) if kkt_path.exists() else None
             self.publish('Five-grid full-normal and period result at '+str(n)+' radial spans',
                dict(parent=field_info(current),selected=field_info(previous),accepted=bool(trial and trial['accepted']),
-               trials=trial['trials'] if trial else [],log_sha256=B.digest(self.directory/('period-N-'+str(n)+'.log')),
+               original_contact_KKT=kkt,trials=trial['trials'] if trial else [],log_sha256=B.digest(self.directory/('period-N-'+str(n)+'.log')),
                period_objective=linear_info['period_objective'],fixed_metric_convergence=False,whole_continuous_proof=False))
+        # The paired phases above were free to change their initial material
+        # metric. Only now select, and name, the actual final initial form.
+        original_argv=sys.argv
+        try:
+            sys.argv=[sys.argv[0],'--out',str(work/'final-fixed-definition')]
+            final=load('3f95_r262_frozen_discovery_family').load_family(
+                factory,previous,reference,parent,parent,reference)
+        finally:
+            sys.argv=original_argv
+        self.publish('Freeze the actual selected discovery initial metric',dict(
+            native=native.physical,discovery_parent=field_info(previous),fixed_metric=final.original.metric_id,
+            physical=final.physical,native_whitening=native.original.metric_id,
+            source_time_domain=final.identity['source_time_domain'],rotation_rate=final.rate,
+            fixed_metric_solver_steps=0,whole_continuous_proof=False))
         self.stop.set()
 
 if __name__=='__main__':
