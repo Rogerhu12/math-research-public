@@ -59,3 +59,5 @@ root于2026-12-01T03:42:06.618461+00:00在公共Actions临时partial sparse clon
 - **R1242。** 真负常曲率厚镜带可接任一邻近非圆椭圆的正π周期完整特征函数；全宽解、真turn/SE3闭合及两非平口已付。闭比较reach>.400、D<3.90、δmat>.79、δE>0；另一完整特征迹和真实补帽共同g仍未付，继续实际帽BVP。
 
 - **R1243。** 真off-axis球面盘a=27/40、R=23/20；五材标号对全E(3)给δmat>.525，同一完整非凸闭比较D0<2.432、全reach>.325、δE>0。旧整g球面holonomy阻指定clock，真实小后条改输入仅破该阻。盘exact，补面共同g/真有限正负K回转未付；继续实际单补帽。
+
+<!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull bfabb403686ae14e2d2c477033f357734ea8e5c2
