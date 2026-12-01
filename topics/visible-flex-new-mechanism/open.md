@@ -89,6 +89,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B三轴真首二jet](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：w=a+b+c、v=a×b+a×c+b×c的六维局部显逆，经统一小α及刚体首二规范匹配任紧材真相容V/W；无双轴的w·v=0束缚。单位轴时间三谐，全时三Gram点wise精确，但积分须真闭j=3…6四个全材式，非球面另付周期；已接真实位置投影与材变分母，不授合格族。
 
+- [R938共同双极精确排除](results/R938-rigidity-of-the-eight-control-helical-position-with-a-common-temporal-double-pole.md)：P(s,p)/(1+s²)²任有限空间分子含八控制/独立三次，若非零宽时间段精确全g，长除和实正最高平方去掉所有非平移高商，余项半角至多二谐，故任闭面/有限拼接链仅刚体。无1e−6gap；原有限档/费用保留，后继真逐材正钟与独立XYZ释放此限制。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

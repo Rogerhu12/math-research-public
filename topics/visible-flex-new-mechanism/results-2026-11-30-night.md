@@ -490,3 +490,5 @@
 - R940B [任闭C²曲面的双时间频率精确等距刚性](results/R940B-rigidity-of-closed-isometric-surfaces-with-two-temporal-Fourier-harmonics.md)：全域degree-drop与C¹轴延拓已处理，精确类排除而非数值误差界。
 
 - R940B [三材料轴同时精确匹配真首二空间导](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：全6维显逆与统一全材gauge，剩四闭式明确。
+
+- R938 [共同双极点有限位置类的闭面精确刚性](results/R938-rigidity-of-the-eight-control-helical-position-with-a-common-temporal-double-pole.md)：实正长除化双谐，明确保留材变clock与更高谐波出口。
