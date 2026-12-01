@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:00:31 UTC，main ecea54de31e9df0ee0bfef5e5115af82d0d56a9a。
-私库：2026-12-01 02:00:31 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
+公开：2026-12-01 02:00:33 UTC，main 7f907cd35a3834db2e8766108943fe6afd1b6ba8。
+私库：2026-12-01 02:00:34 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -26,7 +26,7 @@
 
 [原两包](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)给Λ=Λ₀^(4H′)，Λ₀本原；[固定level32权](results/R1082-fixed-level-32-sharp-even-angular-weight.md)次数2p−2且最小，无角原属读取为0。全raw与整Hecke保持Tq=p^(2j)Rq、q+1恰p^j。有限理想和可杀任意固定S及单位，未杀所有变化良交。
 
-[原两字符symbol](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)全部水平边界是原D*的p单位倍；深导子先整行消。[proper三杯](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)保真实Pic类，其trace仍原Λ。[新惰q边](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)保两DR分量与全部q+1准典分支；[第二split r](results/R1082-second-split-prime-unnormed-inert-edge-boundary-at-extra-digit.md)逐未norm数多读一位，split函数需取真special-fiber p^s根。此时实际角向导数与fixed椭圆usual桥正在根审，原非零未付；μ32不在Fq²已在未发表稿改正，不可忽略剩余域度数。
+[原两字符symbol](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)全部水平边界是原D*的p单位倍；深导子先整行消。[proper三杯](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)保真实Pic类，其trace仍原Λ。[新惰q边](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)保两DR分量与全部q+1准典分支；[第二split r](results/R1082-second-split-prime-unnormed-inert-edge-boundary-at-extra-digit.md)逐未norm数多读一位，split函数需取真special-fiber p^s根。[真正角向导数](results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)已读原完整Σkσ^k并保1+c；只加μp，μ32剩余域误句已在发表前改正。[固定椭圆usual桥](results/R1082-fixed-elliptic-quotient-angular-derivative-and-usual-selmer-bound.md)的原c_q非零可推整个Sha(E137/Q)[p∞]=0。指定c_q在无穷p的实际非零仍欠，继续整阶与非消失输入。
 
 ## E389：原bad假设下的全通常群与真点
 
@@ -51,3 +51,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 [full-integrated-neutral-point-lattice](results/R1084-the-full-integrated-neutral-coefficient-and-the-entire-norm-zero-point-lattice.md)：原完整负Heegner coefficient先不乘xy即在预定深度是真点w；扣实际uY_Z得到norm零w₀，保xyw₀生成T₀z。真K₀=Rw₀+M、交额外仅p/(xy)一条，K₀/Rw₀=k⁴；再用Y_Z的index p给整个M_N。
 
 [actual-angular-inert-edge-derivative](results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)：原q上未norm各tame值的Fr_q²读取是同一affine斜率；起端全部消，终端给完整Σkσ^k原Heegner导数。输出1+c保原输入负属，全部constant、p′分支和起点变化已在真J中付清。
+
+[fixed-elliptic-angular-usual-bridge](results/R1082-fixed-elliptic-quotient-angular-derivative-and-usual-selmer-bound.md)：实际N旧箭把原角向读数送固定X₀(32)/χ137的一次Heegner c_q；若此指定类非零，则两额外惰测试和完整局部比较给dim Sel_p(E137/Q)≤2、整个usual Sha[p∞]=0。此类无穷p非零仍未证。

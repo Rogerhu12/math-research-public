@@ -333,3 +333,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原完整负Heegner coefficient先不乘xy即在预定深度是真点w；扣实际uY_Z得到norm零w₀，保xyw₀生成T₀z。真K₀=Rw₀+M、交额外仅p/(xy)一条，K₀/Rw₀=k⁴；再用Y_Z的index p给整个M_N。 [完整证明](../results/R1084-the-full-integrated-neutral-coefficient-and-the-entire-norm-zero-point-lattice.md)。
 
 已证明：原q上未norm各tame值的Fr_q²读取是同一affine斜率；起端全部消，终端给完整Σkσ^k原Heegner导数。输出1+c保原输入负属，全部constant、p′分支和起点变化已在真J中付清。 [完整证明](../results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)。
+
+已证明：实际N旧箭把原角向读数送固定X₀(32)/χ137的一次Heegner c_q；若此指定类非零，则两额外惰测试和完整局部比较给dim Sel_p(E137/Q)≤2、整个usual Sha[p∞]=0。此类无穷p非零仍未证。 [完整证明](../results/R1082-fixed-elliptic-quotient-angular-derivative-and-usual-selmer-bound.md)。
