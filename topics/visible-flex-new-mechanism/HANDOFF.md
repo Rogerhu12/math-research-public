@@ -61,7 +61,7 @@ C10恢复三件85897cec全精确环，200角同时承旧8/25相位；四原系�
 
 ## R938强初g与整转g：分别接真实末态
 
-[反向真实partial](notes/2026-12-01-r938-the-last-saved-iteration-on-the-coherent-reversed-sphere.md) 46581911952于50min取消，档15457663113；原24轮/300试/0接受，已存722204048318ns、末未存费用UNKNOWN。q128e9f2…/compact3ba538…仍严格D<.818、材比>.3、δE>0；初κτ约1.62，唯一全时读η.63630/κτ2.26072、1ulp异标球浮爆不能宣称真实碰撞。reader46591334283科学0。固定g修复与双端新选材另立。
+[反向真实partial](notes/2026-12-01-r938-the-last-saved-iteration-on-the-coherent-reversed-sphere.md) 46581911952于50min取消，档15457663113；原24轮/300试/0接受，已存722204048318ns、末未存费用UNKNOWN。q128e9f2…/compact3ba538…仍严格D<.818、材比>.3、δE>0；初κτ约1.62，唯一全时读η.63630/κτ2.26072、1ulp异标球浮爆不能宣称真实碰撞。reader46591334283科学0。固定g11件d2086d83直接续真partial：1ulp异材真法余项、3网共同多时/全XYZ，compact可动，整端D/双幅再证；双端新选材另立。
 
 [33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，新费从官summary取；native报告导需真位置二jet转移，g/reach仍开。
 
