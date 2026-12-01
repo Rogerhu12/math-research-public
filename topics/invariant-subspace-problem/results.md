@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4255. 已证明：整个𝒟0上V与Xi共同零面的完整ordinary排除。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-joint-moment-and-cross-head-zero-true-mean-ordinary-exclusion.md)：真N2及P0/E0/N0/P2给非循环单位链和一参数恢复，实际weighted mean/EB+EC保所有odd²及有限差，三次K3和八次H8以固定11列Sylvester/adj返回原1。只付(V,Xi)理想，单面条件逆不迁全图；全部δ²厚度保，0数学执行。
+
 - **4254. 已证明：一般311整p0有序位置的普通有理恢复与完整27原源。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-global-ordered-position-rational-recovery-and-full-twenty-seven-original-sources.md)：同实际尺度两det恢复δ，原有序x/y连同Qpair及全部未商费用保；无theta单头的四参数27原行普通双向返回P16/N11/五mean。真实Gram/D/F、W1/W2低polar、两节点高四尾与原尺度全部保，x/y/π可零；不称有限/空，0数学执行。
 
 - **4253. 已证明：整个𝒟0的真实P3/N3到XiV普通倍数及条件开部完整nil恢复。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-true-third-PN-cross-moment-sources-and-full-nil-normal-position-recovery.md)：全三阶germ和低polar给XiV qA(x/y)、非零H3的(XiV H3)²原源；XiV开部有q2单位、实际位置一次δ正反校正及Phi/五Gram逆，全P4/P5/N4/N5原项保。canonical normal与旧m0/ν²0纯A结论明确去重4197；Xi/V零厚面未闭，0执行。
