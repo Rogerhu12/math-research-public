@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 19:29:54 UTC / b393e99c17da6ef7311bddbb893021ce642b5854**。
-私库最近实际终端 pull 为 **2026-12-01 19:29:53 UTC / edff701c83ee39110708b0777bfa6c4ac29d89ae**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 19:30:00 UTC / 479605ebc7fce187531f2af5f4f1b4fb75215add**。
+私库最近实际终端 pull 为 **2026-12-01 19:30:00 UTC / b7aa6d5dfde8495a3a81de2e722267fe4c992b5f**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -40,7 +40,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [B1原两支](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 旧46573662390/46582365525的完整q、费用和失败范围保原note；各自接下述真实末态。
 
 
-[B1协方差真1](results/R940B1-actual-return-of-the-unrestricted-covariance-and-integrated-material-time-poles.md) 46689141948/15515782323，新3677399629644ns，1XYZ/0图、wide=null。同观察κ1.342259→1.342002/球5.15977e−6，η.04466714/材.02583279×sampleD；另b1_q0材.286996而η5.626465/κ1.644027。原八场0/费用保原note；真1、实大形、同g静种分开接全XYZ/四极，不借样D当整比。
+[B1双sheet真0](notes/2026-12-01-r940b1-two-reflected-material-sheets-on-the-returned-covariance-positions.md) 46704328375/15526014492，新5622338765598ns，0新保原真1。η.044667/κτ1.342002；b0_q0三门略降但旧低幅微降被拒。独立宽材.657959×sampleD却η1167/κ6.46e7，静种η.001227仍κ1.27777；全像未证。原q/费保notes，后继自由pole与XYZ继续，低幅未达标不作冻结目标。
 
 
 [B0齐次双钟真0](notes/2026-12-01-r940b0-the-homogeneous-spatial-pose-update-on-both-physical-clocks.md) 46711604228/15525327727，0形/0材，新2429134509400ns；稳η.050615963/κτ1.327254/材.00826803×sampleD。另真实大试样材.638258却η140.023/κ3.57e7、球+1.05012。两支不可拼；各原场/原双钟2989991486361ns及全q费保notes，继续中相真实修形。
