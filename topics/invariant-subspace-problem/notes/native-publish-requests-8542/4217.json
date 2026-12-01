@@ -1,0 +1,13 @@
+{
+  "number": 4217,
+  "message": "isp: correct complement product notation in handoff (4217)",
+  "hReplacements": [
+    [
+      "4216 strictsum2互补Σ(Ui−2m)乘积面真四CRT",
+      "4216 strictsum2互补∏(Ui−2m)零面真四CRT"
+    ]
+  ],
+  "logLines": [
+    "4217仅纠正HANDOFF的互补乘积记号Σ→∏；4216正文/open一直为∏(Ui/m−2)整零面，证明与结论不变。4216实际main646763c6b01d726af21113fe280baf9cd4d801fa/08:00:45.466768，真pull/read e8da95ef79a25b987aff5ade907ee75bdc66b38d/08:00:41.285460，两README未变；题196311794B。无数学执行，继续整C85及高P/H/mean未闭分支。"
+  ]
+}
