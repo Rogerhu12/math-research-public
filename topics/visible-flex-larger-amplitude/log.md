@@ -151,3 +151,9 @@
 R1245完整19917B给出原spindle盘的真实全圈第二形，二个八次多项式的全区间有理正性证书，固定平滑K过零的统一解析尺度延拓，非线性退化双特征的梯度消去与全有限存在，实际一轴唯一停止事件及完整空间holonomy/二阶接缝。根逐式核其范围；没有将smooth immersion或局部曲率升级为全闭嵌入/reach。SHA256 cf0f7e1dfd6b758ff8dbef4423e628d2ebabdd44d41c330b211d988255030852。下一继续另一轴、整M、正肩与真正闭面。
 
 本条公共Actions真实CLI pull于2026-12-01T04:25:10.167052+00:00至bb71247beb214c3db5176ea26ff73e979290000e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1246 — Astra-larger-e4e2a2bf-20261126
+
+R1246完整证明全M与正相对C的真正非小数据正帽边值：全盘H峰值由真实rim数据导数控制，未知L/k正界，实际target shear及反射有界畸变，Caccioppoli/Stokes/Campanato至边Hölder，原侧零Dirichlet散度Schauder及normal recovery升全阶，连续法与有限比较付存在唯一。P仅在arctan导数小于cosR的明确充分域全局，保R1244实际宏输入局部逆。变K正cut限为C1,1而非全C²。根整读原20083B，加明法向约定与出版社书目链接后20460B/SHA 8e7c8ed165b38f208bb1477e88cd703d9dd17aab43524d73b6ef9cde35c73d1c；没有执行科学。
+
+本条公共Actions真实CLI pull于2026-12-01T04:38:01.555536+00:00至e17994b50050d90d7218142530d0a6f2d99dc551后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

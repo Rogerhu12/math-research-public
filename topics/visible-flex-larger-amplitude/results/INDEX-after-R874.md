@@ -59,3 +59,5 @@
 [R1244 — Full periodic characteristic boundary value on the actual macroscopic spindle cap](R1244-a-full-periodic-characteristic-boundary-value-for-the-macroscopic-spindle-cap.md).
 
 [R1245 — A finite all-angle negative shoulder on the actual macroscopic spindle disk](R1245-a-finite-all-angle-negative-shoulder-on-an-actual-macroscopic-spindle-disk.md).
+
+[R1246 — Global prescription of full mixed or relative tangential curvature on the positive cap](R1246-global-prescription-of-mixed-or-relative-tangential-curvature-on-the-macroscopic-cap.md).
