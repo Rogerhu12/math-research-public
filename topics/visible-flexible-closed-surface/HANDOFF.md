@@ -48,8 +48,8 @@ short另一不除N的Codazzi矩量/全SE3路线也继续；归一框架与真478
 
 ## 6. 实际pull与固定纪律
 
-最新规则核对：2026-12-01 02:38 UTC，公开完整直接解runner实际公pull/rebase 554d41bb3ec98ef582d09b671fef65df1810a76c；私成功pull 3091682b13669801c5124c7f54cd63e66a147567。三README无差异，本题QUEUE仍本会话进行中；run46560405952。
+最新规则核对：2026-12-01 02:39 UTC，公开完整直接解runner实际公pull/rebase ec0ec9813368ad360a8321628edf162a773667b6；私成功pull 3091682b13669801c5124c7f54cd63e66a147567。三README无差异，本题QUEUE仍本会话进行中；run46560405952。
 
-根02:12:11公普通pull13226c0fad9c250e31953b6ae355badad93be24b、02:12:26私pullb9cd6c4c475192ca92b82c6765be00872614f2cb；每次后核全部三README无差异，自己QUEUE仍本会话进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a；历史01:32与01:58等已合前H。至少每小时双pull，下一≤03:28 UTC；每次立即只读差异照新规，非FF即普通pull --rebase循环到推成，绝不force。
+根02:12:11公普通pull13226c0fad9c250e31953b6ae355badad93be24b、02:12:26私pullb9cd6c4c475192ca92b82c6765be00872614f2cb；每次后核全部三README无差异，自己QUEUE仍本会话进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a；历史01:32与01:58等已合前H。至少每小时双pull，下一≤03:29 UTC；每次立即只读差异照新规，非FF即普通pull --rebase循环到推成，绝不force。
 
 root主index，agents独有index；可用执行器只正常Git，PAT仅临时CLI。新agent按根§16。H<10KB/md<100KB/topic<200MB。§15禁数组/整证/mesh入Git、Release、Actions artifacts/cache。公开ubuntu-latest≤6h/总并行≤20（新run前实查公8私0）。/home与/tmp会丢；真场/证/断点保持久workspace或已交文件，只清自己的可重生缓存，不删除任何Git对象。root主索引改cone sparse，15MB缩2.18MB保所有工作。容量、时限、输入失败、子问题完成均不是收尾理由。
