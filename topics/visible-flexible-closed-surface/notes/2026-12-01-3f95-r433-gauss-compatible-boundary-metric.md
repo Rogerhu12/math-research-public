@@ -97,3 +97,16 @@ At each angle outside this finite set, the metric \(\widetilde g\) is analytic i
 The two covariant Codazzi equations put \(\partial_q h_{uu},\partial_q h_{qu}\) in Cauchy–Kowalevski form in \(u,h_{qu},h_{uu},\partial_u h_{qu},\partial_u h_{uu}\), with analytic known metric coefficients. The actual \(h_{uu},h_{qu}\) on the opening are analytic and \(h_{uu}\ne0\) on a neighborhood of the angle. This gives a true analytic solution on a positive neighborhood toward the complement. At the rim the supplied \(h_{qq}\) agrees with the actual normal component by the scalar Gauss correction above. Integration of the Gauss–Weingarten equations with the actual boundary frame and point then gives a local physical immersion realizing \(\widetilde g\). Its tangents and all three second derivatives on the opening are the literal R433 ones. The exact surface therefore joins \(C^2\) to the retained 4788 band there. Its Gram discrepancy from the original target is bounded by the auxiliary metric estimate above.
 
 For any closed subarc avoiding the exceptional set, uniqueness of the analytic Cauchy development and compactness give a common positive width on that subarc. Rotation of the material data gives the corresponding patches for every family phase. This argument does not give a certified numerical width, continue through any actual characteristic points, or join the full inner complement.
+
+A quantitative noncharacteristic subarc follows from the same inequalities. Put \(B_n=T_u\cdot n\). The Fourier integral and the tangential bound give
+\[
+ {1\over 2\pi}\int B_n^2du
+ \ge {1-\eta-(330\eta)^2/[4(1-\eta)]\over1+\eta}-.39^2
+ >.8478988 .
+\]
+The polynomial \(Q=\det(X_q,X_u,X_{uu})/f^2\) equals \(B_n\sqrt{\Delta C}\), where \(C=|X_u/f|^2\) and \(\Delta=\det(D^{-1}I_XD^{-1})\). At an angle \(u_*\) of maximum \(|Q|\), \(Q'(u_*)=0\). Since \(\|Q''\|_\infty\le495^2\|Q\|_\infty\), throughout the closed arc \(|u-u_*|\le1/495\),
+\[
+ |B_n|\ge\tfrac12\sqrt{.8478988}
+       \bigl[(1-\eta)/(1+\eta)\bigr]^{3/2}>.4604 .
+\]
+In particular \(|II_{uu}|=s|B_n|>.727\) there, and this explicit-length material arc has a common positive, as yet unevaluated, meridian continuation width. Also \(|B_n|\le(100/37)1.63\sqrt{1+\eta}\). The squared integral then gives measure greater than \(0.0312(2\pi)\) for the set \(|B_n|\ge.5\). These bounds do not locate \(u_*\) or decide the sign on the entire rim.
