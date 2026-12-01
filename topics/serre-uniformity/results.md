@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原四格的实际共同二除与精确二主指数四**：[R1728](results/R1728-original-reverse-flex-halves-and-exact-two-primary-saturation-index.md)原反向Hurwitz格的精确二主饱和商为(Z/2)^2，不要求负质量。六分歧点的共同值给σ:𝓗→O/2=F₄，kerσ=D₄、𝓗⁺=½D₄；原X₆→C₃的V₄盖及恒等六标记H点使二除截面真在原H定义。任意附加étale属一盖上，反迹四除点的deck差仅二挠，故其两倍下降C₆，排全部第三二除方向；完整除点盖皆属≥2，Faltings付有限r。充分大r后原挠恰E₀[2](H)。加1726负质量门后整Smith为(1,1,2,2)；这些半点可约到非零二挠，不能径缩旧形式高度预算。
+
 - **超过负质量阈值时原四格所有奇数层同时饱和**：[R1726](results/R1726-original-negative-mass-threshold-and-all-odd-saturation-of-the-reverse-flex-lattice.md)对原反向四格证明：任意固定δ>0，若μ(N₋)≥(c₋+δ)logB，c₋=2C<1，则独立充分大r,p下整个饱和指数为二幂，所有奇n同时给真实(Z/n)^4 Kummer像。C₆的四维Hom格由精确度数3|v|²和Hurwitz覆盖半径≤1/2证几何全饱和；原X₆→C₃为V₄ étale四盖，迹保所有奇ℓ。固定ℓ的实际除点盖分歧、各分支属≥2，以Faltings排有限r；变化ℓ用同一全Hecke列表。ℓ=i负位因超奇异还原无i挠而得深pm_i/2−1，和i≥r/2矛盾，不漏此位。全负分母适用；阈值未有效化、二主格及质量补集仍保。
 
 - **全部非CM的首整Cartan退出与原射影类群商**：[R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
