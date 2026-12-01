@@ -64,15 +64,33 @@ def observe(factory, exterior, reference, candidate, out, rad=256, angles=192,
             marks['discovery_archive'] != rank['discovery_archive'] or
             marks['frozen_metric'] != rank['frozen_metric']):
         raise ValueError('marker consumer observed a different complete physical field')
-    try:
-        embedding = local('3f95_r262_r447_candidate_embedded').certify(
-            factory, exterior, reference, candidate, norm_angles, time_panels)
-    except ArithmeticError as error:
-        # Failure of this sufficient global C1 bound is not a failure of the
-        # exact embedding. It does not stop selection of another fixed input.
+    # The static C1 constants in this particular consumer belong to the
+    # exact R452 native field. A genuine different discovery input still has
+    # its own rank/Gram/mark results above, but no embedding proof from those
+    # constants. Keep the low-level identity check intact and distinguish
+    # an unavailable bound from a corrupt or mismatched physical archive.
+    embedding_consumer = local('3f95_r262_r447_candidate_embedded')
+    supported_native = (rank['native_physical'] == embedding_consumer.D.BASE and
+                        rank['native_coefficient'] == embedding_consumer.D.OUTER)
+    if not supported_native:
         embedding = dict(complete_embedded_family=False, bound_unresolved=True,
-                         reason=str(error)[:600], field=rank['field'],
-                         archive=rank['discovery_archive'], metric=rank['frozen_metric'])
+                         unsupported_native_static_bounds=True,
+                         reason='R452 static embedding constants do not belong to this native field',
+                         native=rank['native_physical'], native_coefficient=rank['native_coefficient'],
+                         required_native=embedding_consumer.D.BASE,
+                         required_native_coefficient=embedding_consumer.D.OUTER,
+                         field=rank['field'], archive=rank['discovery_archive'],
+                         metric=rank['frozen_metric'])
+    else:
+        try:
+            embedding = embedding_consumer.certify(
+                factory, exterior, reference, candidate, norm_angles, time_panels)
+        except ArithmeticError as error:
+            # A sufficient C1 estimate can be unresolved without proving
+            # self-intersection. All identity failures remain fatal.
+            embedding = dict(complete_embedded_family=False, bound_unresolved=True,
+                             reason=str(error)[:600], field=rank['field'],
+                             archive=rank['discovery_archive'], metric=rank['frozen_metric'])
     if (embedding['field'] != rank['field'] or
             embedding['archive'] != rank['discovery_archive'] or
             embedding['metric'] != rank['frozen_metric']):
