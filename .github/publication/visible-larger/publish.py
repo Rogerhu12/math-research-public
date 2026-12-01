@@ -120,7 +120,8 @@ def path_ok(name):
             part.startswith(".git") for part in PurePosixPath(name).parts[1:]) or any(c in name for c in "\\*\n\r\0?[]") or ".." in PurePosixPath(name).parts:
         raise ValueError("invalid payload path "+repr(name))
     workflows=re.fullmatch(r"\.github/workflows/visible-larger-[a-z0-9-]+\.ya?ml",name)
-    if not (name.startswith(TOPIC) or workflows) or name in RULES:
+    admin=re.fullmatch(r"\.github/administrative/visible-larger-run157/[A-Za-z0-9_-]+\.(?:py|json|md)",name)
+    if not (name.startswith(TOPIC) or workflows or admin) or name in RULES:
         raise ValueError("outside authorized publication scope: "+name)
     return name
 
@@ -1411,7 +1412,15 @@ def install(repo,item,head,when):
     if "retire_completed_administrative_outputs" in item:
         from retire_completed_admin import check
         retired=check(repo,item,head,when,sys.modules[__name__])
+    recovered={}
+    if "retire_reproducible_outputs" in item:
+        from retire_reproducible_outputs import check as recover
+        removed,recovered=recover(repo,item,head,when,sys.modules[__name__])
+        if set(retired)&set(removed):
+            raise ValueError("Overlapping retirement targets")
+        retired.update(removed)
     changes,formatted_names=install_formats(repo,item,head,when)
+    changes.update(recovered)
     changes.update(completed_publication_log(repo,item,head,when))
     changes.update(audit_historical_handoff_logs(repo,item,head,when))
     changes.update(capture_historical_handoff_audit(repo,item,head,when))
@@ -1462,7 +1471,7 @@ def install(repo,item,head,when):
         if rows(old)-rows(changes[HANDOFF].decode()):
             raise ValueError("an upstream runner row would be changed without its named retirement")
     if set(changes)&set(retired):
-        raise ValueError("An administrative retirement overlaps a write")
+        raise ValueError("A retirement overlaps a write")
     delta=-sum(row[0] for row in retired.values())
     for name,data in changes.items():
         dest=safe_destination(repo,name)
@@ -1526,6 +1535,10 @@ def main():
             from retire_completed_admin import prepare
             prepare(item,sys.modules[__name__])
             paths.update(item["_retired_admin_names"])
+        if "retire_reproducible_outputs" in item:
+            from retire_reproducible_outputs import prepare as prepare_recovery
+            prepare_recovery(item,sys.modules[__name__])
+            paths.update(item["_reproducible_retirement_paths"])
         paths.update(path_ok(e["path"]) for e in item.get("files",[])+item.get("edits",[]))
         paths.update(row[0] for row in item.get("_format_rows",[]))
         if "publication_job_log" in item:
