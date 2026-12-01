@@ -65,7 +65,7 @@ R262新1a6/三网各4471284B/47MB证已交但reach/D>.031099仅旧门。历史b6
 
 ## 6. 实际pull和纪律
 
-最新规则核对：2026-12-01 09:39 UTC，公开完整直接解runner实际公pull/rebase f748b25a2ebbacce472bb7b1a583858d4a7afe16；私成功pull 5223332a87d6cdce0c9d84a8e2dba55ca25e58ea。三README无差异，本题QUEUE仍本会话进行中；run46599202076。
+最新规则核对：2026-12-01 09:39 UTC，公开完整直接解runner实际公pull/rebase 89e1dc1a70642fbced330d843891b31e07a38eca；私成功pull 5223332a87d6cdce0c9d84a8e2dba55ca25e58ea。三README无差异，本题QUEUE仍本会话进行中；run46599202076。
 
 04:52已读公§17/私§16，全文和读过HEAD沿快照；环境/API失败退避继续，未完成不停。守门3fff6fcd。
 
