@@ -1,6 +1,8 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-fixed-Gaussian-hex-units.md)逐字保全部旧摘要、量词、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-negative-jet-separation.md)逐字保旧长摘要、原条件及全部归档链。
+
+[R1768](results/R1768-original-negative-period-hyperplane-and-uniform-jet-separation.md)对原pure负period核K₋=ker([X^k]F^-1/2G^-5/2R)证明每个固定长度D的非零几何除子（含重根）均满评价，充分大界依赖D。四固定槽以辅助19手算Bezout证书已排单点，因此原r_M=n,d₊=1整whole分支无非零共同根；d₊0因原y_P∉pR本已空，不另记新排。一般若h=r_M−d₊，共同除子长D迫h≤n−1−D。∞负实支的对数端点与超任意幂平坦否定特征零有限Hankel秩，P¹紧性付对全部除子的同一有限窗。未排y0，未将D固定外推D~p，其余支的真Ny与共同δ仍须付。
 
 [R1767](results/R1767-gaussian-and-hexagonal-full-conductor-translated-Euler-units-and-marked-rigidity.md)在Gaussian y²=x³−x及hex y²=x³+1的真实完整导子分别取S=(i,1−i)、(2,−3)。满导子射线群平凡，单点平移η的真二阶为12(b²−Nb)x(S)；(σ₂−1)(1+σ₋₁)消常数而固定S，首系36(b²−Nb)x(S)对全部p>37惰性为单位。原χ类群与V单位定位继而给每个全球mark的精确Tate最高层；整j迫有理同源。涵盖两固定参考及其任意有理二扭，不包含全部变化四/六次扭，非整s1仍开。
 
@@ -16,7 +18,7 @@ R1763已付一般SS的真实θ/全Cartier矩、Vélu运输及四CM/十二二商�
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
-[R1762](results/R1762-original-period-ideal-one-deck-root-exclusion-and-rank-one-negative-test.md)由真实饱和格整对偶给r_M=rank I及d₋=dim(x₀R+pI)/pI。原Abel与完整period的共同核是显式Gauss图，两块投影皆单射；故Ann I=0且x₀∈pI的实际分支没有非零公共根。d₋=1时若有根，真实像恰y(y−y₀)κ[y]≤n−2，指定一条真正whole首层恒零线及另n−2条导数核测试。按真P3节点锁根比值，在指定线选合法整参考使τ=0，保完整G★和实际ZΩ。P2/P3把原临界CM留数写成全部已有首层行的显式组合，故该指定线的ZΩ(1)与整合y^k项确消；余下低位指定值的非零仍开，不据临界零判根存亡。
+R1762真I整对偶给r_M/d₋及Gauss双投影核，Ann I0且x₀∈pI的实际分支无非零公共根。d₋1若有根，指定真实首层恒零线及另n−2个D核测试；合法参考和P2/P3使该线ZΩ(1)及完整critical消去，仍须其余低Ny非零。I/pI不嵌R/pR，原whole与G★不拆；完整式见原文/前态。
 
 [R1759](results/R1759-original-finite-good-Hecke-negative-numerator-and-whole-bordered-determinant.md)在v_pη≥2及固定权四Weston有限例外外，以真级36权3p+1的ℓ≤24p+12、j≤18p+6及a_p=0/a_ℓ₀=1唯一恢复C_ray modp²，不假整Hecke饱和；原Ny为全G★/whole增广det/(−pΔ)。指定末行非零、t1非齐次及浅第三端仍开。
 
