@@ -1,9 +1,16 @@
 """Compare the moving first form to its own free initial first form in fixed units."""
+import gc
 import hashlib
+import os
 from pathlib import Path
 
 import numpy as np
 from scipy.linalg import cho_factor,cho_solve
+
+
+def spectral(z):
+    e,f,d=np.moveaxis(z,-1,0)
+    return abs(e+d)+np.hypot(e-d,np.sqrt(2.)*f)
 
 
 def install(C,sliced):
@@ -11,7 +18,9 @@ def install(C,sliced):
 
     class DiscoverySpace(C.R.Space):
         def identity(self):
-            return {**super().identity(),'residual_objective':'induced phase minus free induced initial phase',
+            old=super().identity()
+            return {**old,'whitening_metric':old['metric'],'metric':'free induced form discovery',
+                    'fixed_target_refinement':'false','residual_objective':'induced phase minus free induced initial phase',
                     'discovery_source':digest}
 
     class DiscoveryGrid(sliced.Grid):
@@ -22,13 +31,56 @@ def install(C,sliced):
 
         def evaluate(self,c,details=False):
             self.initial()
-            out,z,v,u,_=super().evaluate(c,True)
-            residual=z-z[:1]
-            e,f,d=np.moveaxis(residual,-1,0)
-            peak=abs(e+d)+np.hypot(e-d,np.sqrt(2.)*f)
-            out={**out,'fixed_reference_peak_for_scale':out['peak'],'peak':float(peak.max()),
-                 'at':self.site(peak),'free_initial_induced_metric':True}
-            return (out,residual,v,u,peak) if details else out
+            rows,arrays=[],[]
+            if details:
+                for index in range(4):
+                    shape=self.point_shape if index==3 else (*self.point_shape,3)
+                    path=sliced.S.CACHE/(self.prefix('discovery-%d'%index)+'.new.npy')
+                    arrays.append(np.lib.format.open_memmap(path,mode='w+',dtype=float,shape=shape))
+            fixed_peak=0.
+            for ih in range(len(self.h)):
+                with self.slice(ih):
+                    out,z,v,u,_=sliced.S.OriginalGrid.evaluate(self,c,True)
+                    if ih==0:
+                        initial=z.copy()
+                    pair=z-initial
+                    peak=spectral(pair)
+                    rows.append({**out,'peak':float(peak.max()),'at':self.site(peak)})
+                    fixed_peak=max(fixed_peak,out['peak'])
+                    for dest,value in zip(arrays,(pair,v,u,peak)):
+                        dest[ih:ih+1]=value
+                        dest.flush()
+                        sliced.discard(dest)
+                sliced.discard(self.base)
+            result=dict(self.reduce(rows),fixed_reference_peak_for_scale=fixed_peak,
+                        free_initial_induced_metric=True)
+            if not details:
+                return result
+            saved=[]
+            for index,value in enumerate(arrays):
+                dst=sliced.S.CACHE/(self.prefix('discovery-%d'%index)+'.npy')
+                os.replace(value.filename,dst)
+                saved.append(np.load(dst,mmap_mode='r',allow_pickle=False))
+            return (result,*saved)
+
+        def contact_scores(self,c,original):
+            self.initial()
+            metrics=np.empty(self.point_shape)
+            curvatures=np.empty(self.point_shape)
+            for ih in range(len(self.h)):
+                with self.slice(ih):
+                    V=self.base[...,1,:]+self.apply(c,1)
+                    U=self.base[...,2,:]+self.apply(c,2)
+                    v=self.l[None,...,None]*V
+                    u=self.b[None,...,None]*V+self.m[None,...,None]*U
+                    form=np.stack(((C.B.dot(v,v)-1)/2,C.B.dot(v,u)/np.sqrt(2.),
+                                   (C.B.dot(u,u)-1)/2),axis=-1)
+                    if ih==0:
+                        initial=form.copy()
+                    metrics[ih:ih+1]=spectral(form-initial)
+                    curvatures[ih:ih+1]=original(self,c)[1]
+                sliced.discard(self.base)
+            return metrics,curvatures
 
         def tangent(self,c,v,u):
             self.initial()
@@ -42,6 +94,68 @@ def install(C,sliced):
             weighted[0]=-np.sum(y[1:],axis=0)
             return super().tangent_adjoint(weighted,v,u)
 
+    class DiscoveryContacts(C.Contacts):
+        def add(self,candidate):
+            start=len(self.metric),len(self.walls)
+            checks=[]
+            for ig,g in enumerate(self.gs):
+                scores,curvature=C.scores(g,candidate)
+                peak=float(scores.max())
+                threshold=.55*peak if peak>0. else -1.
+                for at in C.sites(g,scores,threshold):
+                    if at[0]==0:
+                        continue
+                    at0=(0,*at[1:])
+                    def form(value):
+                        trial=C.reference_metric(C.actual_six(g,value,at),g,at)[0]
+                        ref=C.reference_metric(C.actual_six(g,value,at0),g,at0)[0]
+                        return trial-ref
+                    A=form(candidate)
+                    eig,dirs=np.linalg.eigh(A)
+                    error=abs(max(abs(eig))-scores[at])
+                    if error>2e-11*(1.+peak):
+                        raise ArithmeticError(('contact score and paired tensor differ',at,error))
+                    for w in dirs.T:
+                        bias,row=ray(C,g,self.c,at,w,1.)
+                        outer=tuple(np.round(np.outer(w,w).ravel(),10))
+                        for sig in (1.,-1.):
+                            key=(ig,*at,sig,*outer)
+                            self.metric[key]=(sig*row,sig*bias)
+                        if not self.fixture_done and len(checks)<3:
+                            d=np.random.default_rng(4271201+len(checks)).normal(size=g.s.shape)*1e-4
+                            eps=1e-5
+                            measured=w@((form(self.c+eps*d)-form(self.c-eps*d))/(2*eps))@w
+                            predicted=float((row@d.ravel()).item())
+                            checks.append(abs(measured-predicted)/max(1.,abs(measured)))
+                for at in C.sites(g,curvature,self.cap-.04):
+                    current=C.actual_six(g,self.c,at)
+                    trial=C.actual_six(g,candidate,at)
+                    vals,dirs=C.principal(trial)
+                    for k in np.flatnonzero(abs(vals)>=max(abs(vals))-1e-10):
+                        sig=1. if vals[k]>=0 else -1.
+                        cov,bias,pq=C.curvature_covectors(current,dirs[:,k],sig)
+                        key=(ig,*at,sig,*np.round(np.outer(pq,pq).ravel(),9))
+                        row=C.coefficient_row(g,at,cov)
+                        self.walls[key]=row,bias-self.cap
+                del scores,curvature
+                gc.collect()
+            if not self.metric:
+                raise ArithmeticError('no positive-time paired first-form contacts')
+            if not self.fixture_done:
+                if not checks or max(checks)>3e-7:
+                    raise ArithmeticError(('discovery signed contact derivative',checks))
+                self.fixture_done=True
+            C.R.emit('actual-paired-discovery-contacts',metric_rows=len(self.metric),
+                     added_metric=len(self.metric)-start[0],physical_walls=len(self.walls),
+                     added_walls=len(self.walls)-start[1],paired_FD=checks)
+
+    previous_emit=C.R.emit
+    def discovery_emit(stage,**data):
+        data['objective_stage']='common-metric-discovery'
+        data['fixed_target_refinement']='false'
+        previous_emit(stage,**data)
+    C.R.emit=discovery_emit
+    C.Contacts=DiscoveryContacts
     C.R.Space=DiscoverySpace
     sliced.Grid=DiscoveryGrid
 
@@ -165,7 +279,65 @@ def fixture(C,N,g,c):
     if (fd>3e-7 or adj>3e-8 or zero!=0 or max_ray>3e-7 or diff>3e-11 or inv>5e-8
             or kkt>5e-8 or not(k['constrained'] and kk['constrained'])):
         raise ArithmeticError(('discovery full physical fixture',fd,adj,zero,max_ray,diff,inv,kkt))
-    return dict(field=hashlib.sha256(np.ascontiguousarray(c).tobytes()).hexdigest(),
+
+    # Exercise the production signed rows, the complete inverse used by the
+    # contact solver and the actual nonlinear surfaces at its returned trial.
+    restoration=C.module('3f95_root_full_feasibility_restoration')
+    contacts=restoration.contact_class(C)([g],c,g.s.curvature_search)
+    contacts.add(c)
+    old_context=getattr(C.S.solve_direction,'contact_riesz',None)
+    try:
+        C.S.solve_direction.contact_riesz=N.CompletePhysicalRiesz(g.s,c,scale,direct)
+        rhs=(-g.tangent_adjoint(z[1]*weights[0][...,None],z[2],z[3])*scale[...,None]).ravel()
+        step=direct(rhs).reshape(c.shape)*scale[...,None]
+        merit=restoration.components(g.s,[z[0]],g.s.material(c))['merit']
+        priced=contacts.price_restore(step,scale,delta,grad,max(merit,1e-12))(2.)
+        if priced is None:
+            raise ArithmeticError('actual discovery feasibility pricing did not produce a direction')
+        change,epigraph,newton_weight=priced
+        trial=c+.125*change
+        nonlinear=g.evaluate(trial)
+        pair_scores,_=C.scores(g,trial)
+        if abs(float(pair_scores.max())-nonlinear['peak'])>3e-11:
+            raise ArithmeticError('nonlinear discovery score changed after pricing')
+        before=len(contacts.metric)
+        contacts.add(trial)
+        for key,(r,bias) in contacts.metric.items():
+            negative=(*key[:4],-key[4],*key[5:])
+            nr,nb=contacts.metric[negative]
+            if (r+nr).nnz or bias+nb!=0. or key[1]==0:
+                raise ArithmeticError('opposite signed physical contact is missing')
+        price_report=dict(initial_rows=before,exchange_rows=len(contacts.metric),
+            physical_walls=len(contacts.walls),predicted=epigraph,newton_weight=newton_weight,
+            true_trial_peak=nonlinear['peak'],true_trial_curvature=nonlinear['K'],
+            true_trial_material=g.s.material(trial)['material_lower'])
+    finally:
+        C.S.solve_direction.contact_riesz=old_context
+    freeze=C.module('3f95_r262_freeze_initial_first_form')
+    import tempfile
+    with tempfile.TemporaryDirectory() as scratch:
+        path=Path(scratch)/'discovery-test.npz'
+        C.R.save(path,g.s,c)
+        fresh=freeze.FrozenInitialForm.from_archive(g.s,path,C.B)
+        endpoint_error=0.
+        gram_error=0.
+        for chart in range(6):
+            ix=next(i for i,(j,x) in enumerate(g.labels) if j==chart)
+            iu=(3+9*chart)%len(g.u)
+            at=(0,ix,iu)
+            x,u=g.labels[ix][1],g.u[iu]
+            got=fresh.six(chart,[x],[u])[:,0,0]
+            orig=C.actual_six(g,c,at)
+            endpoint_error=max(endpoint_error,float(np.max(abs(got-orig))))
+            gram,connection,curvature=fresh.geometry(chart,[x],[u])
+            gram_error=max(gram_error,float(np.max(abs(gram[0,0]-orig[1:3]@orig[1:3].T))))
+            if not np.isfinite(connection).all() or not np.isfinite(curvature).all():
+                raise ArithmeticError('nonfinite frozen intrinsic quantities')
+        if max(endpoint_error,gram_error)>2e-9:
+            raise ArithmeticError(('frozen actual initial field mismatch',endpoint_error,gram_error))
+        frozen_test=dict(metric_id=fresh.metric_id,archive_sha=fresh.definition['source_archive_sha256'],
+                         maximum_sixjet_difference=endpoint_error,maximum_first_form_difference=gram_error)
+    return dict(production_pricing=price_report,separate_frozen_fixture=frozen_test,field=hashlib.sha256(np.ascontiguousarray(c).tobytes()).hexdigest(),
         parent=g.s.parent.physical,axes=list(g.point_shape),shape=list(g.s.shape),
         objective=g.s.identity()['residual_objective'],reference_for_units=g.s.parent.original.metric_id,
         zero_phase_residual_and_jacobian=zero,zero_phase_material_motion=initial_motion,
