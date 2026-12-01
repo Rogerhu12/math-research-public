@@ -1,0 +1,40 @@
+{
+  "number": 4195,
+  "message": "isp: exclude entire p-zero equal-means face with full seven-source S16 ordinary return (4195)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-entire-equal-means-exclusion-4195-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-entire-equal-means-exclusion-4195-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 无数学运行。4194唯一全成0.063878679s/0，27低身份/七原gcd8/S16成员/全返，成功不播；4190/4184/4170同，4171旧尾冻。私库05:00:40真pull/read7abce6dfaf53f165683ecbbfffcb6ad8be6bf996，新16已读/QUEUE准确；本地不可用，API/runner续。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4195整个p0 F=m普通闭，4194全七S16原返/真N2三面全nil合并；a/A/q/J/F−m只p0付，A2,-6高源及其余权续。4193 strictsum2整JΦ付Dpos/g4两参数、必要位置≤1/χ0 core≤768，不计权幅度；双厚/外秩4续。4192 m0X0 kBunit，ν²保/高N3P3续。4186纯t/4181/4177保；4175等边闭/4171冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4183/4191整个p0：",
+      "**4195整个p0新增F−m单位，a/A/q/J原付款保。** [整个Fm原排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md)保[4194全输入](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-equal-means-zero-second-moment-ordinary-exclusion-and-half-weight-seven-original-input.md)：原N2给(1−2b)(1−2c)S2来源；S2整面保odd平方/两真mean显示返1，b半由真P0付t=m+1，真P2给D并付所有支持。唯一run46582995306/job142421930114，0.063878679s/0，27低身份/七原rho3次数15,15,14,15,14,13,14；27除法/七整除、gcd8而固定S16成员，全部未约化ordinary身份返。RAM14137B/SHA5bb7d959490bd5b3b64021f634b08948da469440012a065ffe5848c23081b842；源d2c3c218/输入6f3301e0/[回执](notes/2026-12-01-unit311-pzero-equal-means-half-seven-FIRST-complete-return-8542.json)，成功不播。支持逆/六低差矩阵/真实BC运输及三面乘积返1∈(I,p,F−m)，全nil/q下降/raw均值头保。4190/4191旧A0成功不播，精确来源保正文/归档；其余权与实际A2,-6全高系数仍开，未称p0/一般311空。"
+    ]
+  ],
+  "indexEntry": "- **整个p0的F=m原闭面已普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md)。4194唯一七原全返：27低身份、gcd8而固定S16成员、全部QQ[m]ordinary身份。原支持及六低矩阵回填b半，真实BC运输返c半，与已证S2整面乘积经完整N2合并，1∈(I,p,F−m)；保nil与原均值头，仅p0付新增头，不称整个311或ISP完成。",
+  "logLines": [
+    "4195原闭包证明ca675f0a5ee0d5ceba4fd472fff0cc52cc7e6075，7869B/274/SHAdde9d8e0070b7211f823145e590980795b3af5786810c845f5370f1aa639655c。4194完整源d2c3c218/输入6f3301e0先推52c7318ee206fc0b242ed297398668398a6d2f3d于05:26:58.150747，实际发布pull/read101c3a9c66eb87c96a770aadfbe967a2ec13df3b于05:26:53.750370，preMath真pull/read52c7318于05:27:08.882736；新root7995/topic5fbd均无差异。topic194560836B/H9671/open29947。",
+    "唯一FIRST run46582995306/job142421930114/attempt1，05:27:09.165650→05:27:09.229659 UTC，0.0638786789999699s/0/RSS23196KiB/stderr0。全27原低身份/七原rho3行先形成；raw度15,15,14,15,14,13,14，原指数2,2,3,2,3,2,2。七Euclid及七整除全完成、27除法，gcd8不是1，但执行前固定S16成员且gcd/目标两个全QQ[m]ordinary身份均字面核对；RAM14137B/SHA5bb7d959490bd5b3b64021f634b08948da469440012a065ffe5848c23081b842，stdout1116B两记录。完整回执e0749c35e360c87c6c0cd7f30b7642b7e09b480d，系数不存/不重播。",
+    "原S支持全部已付，16项有限几何和将S16普通返整个b半，七源沿完整六低/P0/P2/D差矩阵与实际odd平方回填；真实BC及同Gram除t保全部位置/germ/尺度，返c半ordinary1。独立S2整面两mean显示(7)原返。三份1相乘，剩余S2(1−2b)(1−2c)只用真N2(8)还费，无互素假设/无radical/无选根。因此1∈(I,p,F−m)，4188q逆下降和F−m=(Fraw−mraw)/u+κp保，新增头仅p0有普通逆。",
+    "当前无数学运行，4194/4190/4184/4170成功永不重播、4171及旧未返尾冻。下一份完整平方列800行纯稿root已全读手核，其真实Hankel/Ω4/115阶及全nil位置有限核将另条立即刊；m0X0完整N3/P3稿继续逐式核，p0一般权/χ0/实际A2,-6高源继续。仅闭所示Fm面，ISP及其余open接口未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md",
+      "blob": "ca675f0a5ee0d5ceba4fd472fff0cc52cc7e6075",
+      "sha256": "dde9d8e0070b7211f823145e590980795b3af5786810c845f5370f1aa639655c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-pzero-equal-means-half-seven-FIRST-complete-return-8542.json",
+      "blob": "e0749c35e360c87c6c0cd7f30b7642b7e09b480d"
+    }
+  ]
+}
