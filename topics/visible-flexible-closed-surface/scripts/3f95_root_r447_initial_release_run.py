@@ -158,6 +158,13 @@ class Run(P.Run):
             raise RuntimeError('actual scientific command failed: '+label+' status '+str(code))
 
 
+    def discovery_levels(self):
+        return ((12,9,2,18,97,7,8),)
+
+    def fixed_levels(self):
+        return ((12,9,2,26,149,11,6),(24,13,3,28,157,12,6),
+                (48,17,4,32,181,13,6),(96,21,5,38,223,15,4))
+
     def main(self):
         self.clone(self.pub,'https://github.com/Rogerhu12/math-research-public.git')
         self.clone(self.priv,'https://github.com/Rogerhu12/math-research.git')
@@ -199,7 +206,7 @@ class Run(P.Run):
         previous=None
         # A weak positive initial curvature may physically pass through zero.
         # Every accepted position is rechecked with its actual own curvature.
-        discovery_levels=((12,9,2,18,97,7,8),)
+        discovery_levels=self.discovery_levels()
         for spans,modes,degree,radial,angles,phases,steps in discovery_levels:
             self.refresh()
             output=fields/('discover'+str(spans))
@@ -272,8 +279,7 @@ class Run(P.Run):
             fixed_metric=frozen.original.metric_id,physical=frozen.physical,
             normal_pair_and_material_conditions_are_actual=True,whole_continuous_proof=False))
         previous_fixed=None
-        fixed_levels=((12,9,2,26,149,11,6),(24,13,3,28,157,12,6),
-                      (48,17,4,32,181,13,6),(96,21,5,38,223,15,4))
+        fixed_levels=self.fixed_levels()
         for spans,modes,degree,radial,angles,phases,steps in fixed_levels:
             self.refresh()
             output=fields/('fixed'+str(spans))
