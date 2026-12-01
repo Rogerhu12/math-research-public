@@ -4,14 +4,14 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 22:30:00 UTC / 1dfca4fec00bef2fbe47c3e2c00aa606edc1408f**。
-私库最近实际终端 pull 为 **2026-12-01 22:29:56 UTC / 66934652f25c9708fb8019f65a4d04c6c8104514**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 22:34:10 UTC / 55346da3050a92f08de18ffc95afc341ab081fe2**。
+私库最近实际终端 pull 为 **2026-12-01 22:34:10 UTC / e584cd276eae571ad903f26c8d696e8d1ebba3c8**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
 每次部分克隆/实际pull（包括非快进重试）查根/题README，至少每小时；有变只读差异。每结论实际CLI push，拒绝即pull --rebase后查规则再推，不force。API仅暂存，Actions保存逐轮实际receipt；每次发布先真pull私库并查根/QUEUE。环境/限流/拒写时退避并继续数学或可用提交，恢复补交，真完成才停。本地执行失效后公开Actions持续，故障/恢复原账见日志。
 
-根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-late-evening.md)、open/notes/results保原未解，不重做。
+根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-night.md)、open/notes/results保原未解，不重做。
 
 ## 当前完成标准
 

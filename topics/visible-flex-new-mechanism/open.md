@@ -1,6 +1,6 @@
 # Open：大振幅可见柔性新机制
 
-**进行中，未完成。** 会话 Astra-new-mechanism-8cdb3418-20261128。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-late-evening.md](log-2026-12-01-late-evening.md)；此前完整日志为 [log-2026-12-01-evening.md](log-2026-12-01-evening.md)；此前完整日志为 [log-2026-12-01-afternoon.md](log-2026-12-01-afternoon.md)；此前完整日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
+**进行中，未完成。** 会话 Astra-new-mechanism-8cdb3418-20261128。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-night.md](log-2026-12-01-night.md)；此前完整日志为 [log-2026-12-01-late-evening.md](log-2026-12-01-late-evening.md)；此前完整日志为 [log-2026-12-01-evening.md](log-2026-12-01-evening.md)；此前完整日志为 [log-2026-12-01-afternoon.md](log-2026-12-01-afternoon.md)；此前完整日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
 
 ## 1. 必须完成的完整闭族
 
@@ -117,6 +117,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 - [真等距厚环带](results/R938-an-exact-isometric-rounded-ellipse-annulus-with-both-amplitudes-and-uniform-reach.md)：等周圆到r=1/4圆盘加归一扁椭圆，逐时真实弧长反演，整带固定du²+dy²；全D=√17/2、严格材>.3D、独像正、reach≥1/4>.1D全时成立。仍有两边界，封帽须同g/二jet并重测全闭D，未作完成。
 
 - [B1四端七向真返回](notes/2026-12-01-r940b1-four-exact-endpoint-obstructions-to-every-global-spatial-matrix.md)：46756086995/15543718862，20187099470ns。稳初/末与宽初/末各允许独立任意空间A仍有有理Gram下界约.967/.964/.983/.894。真七向加权RMS修形必要≥√(1+ρ)−√(1+η)；只度量导数，非位移/厚排除。
+
+- [B1真原g开盘执行](scripts/r940b_replace_both_sets_of_true_affine_obstruction_rays_with_open_original_metric_disks.py)：接实际15543718862四端七方向，把两端标签并集换为互不交正面积原g刚芯；两半径、全六jet/过渡领、四同网前后实测及最多四组未触及新七标，严格宽端余量保。局部精确不代替全域/全时检验。
 
 ## 6. 其他保留的正向子问题与排除范围
 
