@@ -12,6 +12,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原全局点与实际局部输入
 
+[R1726](results/R1726-original-negative-mass-threshold-and-all-odd-saturation-of-the-reverse-flex-lattice.md)对原反向四格证明：任意固定δ>0，若μ(N₋)≥(c₋+δ)logB，c₋=2C<1，则独立充分大r,p下整个饱和指数为二幂，所有奇n同时给真实(Z/n)^4 Kummer像。C₆的四维Hom格由精确度数3|v|²和Hurwitz覆盖半径≤1/2证几何全饱和；原X₆→C₃为V₄ étale四盖，迹保所有奇ℓ。固定ℓ的实际除点盖分歧、各分支属≥2，以Faltings排有限r；变化ℓ用同一全Hecke列表。ℓ=i负位因超奇异还原无i挠而得深pm_i/2−1，和i≥r/2矛盾，不漏此位。全负分母适用；阈值未有效化、二主格及质量补集仍保。
+
 [R1722](results/R1722-original-reverse-flex-Hurwitz-lattice-and-strict-negative-denominator-mass-gap.md)在单反向包不p饱和的假设下，原三挠整关系付真实Hurwitz四元数格；两反射的全p+1核列表按Γ₀(3) Hecke轨等分布，真混合向量的精确积分给C=√6{log(2+√3)+√3log2}/(4π)<½。逐全部上位求和无群阶损失，故μ(N₋)/logB≤2C+o(1)<1。任意大r/p的全负支遂迫该指定包p饱和、四方向全pⁿ像；一般不饱和候选另须≫p个实际偶重正位，两CM指定标量、各>p⁴/16。不假L分裂、不假实际素位等分布，完幂本身仍未排。
 
 [R1719](results/R1719-original-two-packet-divisibility-and-many-double-scalar-denominator-primes.md)若两个原四维切线格均不p饱和，真共同次数≤64域上固定负位三维盒给μ(N₋)≪r²p^(-1/3)。除O(1+r²/p²)外正位均为两个CM的指定标量、m_i偶且L分裂；真六列还原核各承μ≪r²p^(-4/3)，故原Z须有≫p^(4/3)个不同此类素数，每个≥p⁴/16。单反向包不饱和已由ERS奇重位和G约化阶r迫r²≫p³log r，故r≳p^(3/2)√log p；这推进实际饱和窗，但任意大r仍留。全三标记同步亦排除1704条件例中的跨号位。
@@ -91,4 +93,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1继续同一完整r、原两尖、全P3/P2、actual whole与指定u_d，并核1727完整真核trace；O2消费大r的饱和格及原β，1726/1728已冻待root；global消费1724全部非CM的原W类群商与实际单位，沿旧登记去重。四个或随动辅助类须保各自扭字符。子问题完成即接下一原门，不以局部类存在、密度零或有限窗替全部E的最终结论。
+O1继续同一完整r、原两尖、全P3/P2、actual whole与指定u_d，并核1727完整真核trace；O2消费大r的饱和格及原β，1726已终核、1728已冻待root；global消费1724全部非CM的原W类群商与实际单位，沿旧登记去重。四个或随动辅助类须保各自扭字符。子问题完成即接下一原门，不以局部类存在、密度零或有限窗替全部E的最终结论。
