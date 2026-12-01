@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-strict-base-point-actual-norm-on-every-small-plane-edge-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-pure-positive-transverse-line-full-permutation-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原strict base point的全edge真norm](results/R1082-a-strict-base-point-is-a-genuine-norm-down-every-edge-of-one-fixed-two-circle-plane.md)：同一U=CJ中X∈N_(U/D)E(U)_p对所有D，且global norm index恰p。full norm-kernel boundary ∂_U X exact p、所有degree-p子域cap；真映射到某good A_a的非零finite Sha证其nondivisible及实际CT dual。并非从D/K得到X。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[pure L全permutation真norm](results/R1082-a-single-positive-transverse-line-reaches-the-full-permutation-norm-on-the-pure-small-pencil-field.md)：313小pencil的pure endpoint e_(2r)是真usual socle norm，并cap。逐有限CT exact sequences核到p槽，positive line凭symmetry/c-sign全survive；Shapiro给真transverse R⊕J_b^(dimH−1)。原t₀的transverse不换ordinary。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
