@@ -60,4 +60,4 @@ root于2026-12-01T03:42:06.618461+00:00在公共Actions临时partial sparse clon
 
 - **R1243。** 真off-axis球面盘a=27/40、R=23/20；五材标号对全E(3)给δmat>.525，同一完整非凸闭比较D0<2.432、全reach>.325、δE>0。旧整g球面holonomy阻指定clock，真实小后条改输入仅破该阻。盘exact，补面共同g/真有限正负K回转未付；继续实际单补帽。
 
-<!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull 6d2f0cf9aab922dc7660f6a1f5d26cb0a7ccdd45
+<!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull 5ee6aa05cd6fb4f0b82cf84ffb86932e06c42c84
