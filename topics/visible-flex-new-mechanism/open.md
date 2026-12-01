@@ -54,6 +54,8 @@ B1三空间端架三件3e543e83：接稳定真1官档15453543988与大形0接受
 
 [Whole marked ambient translations, unit-speed chord contraction and the area-reach diameter bound](results/R940B11-an-ambient-motion-carrying-labelled-positions-and-preserving-their-spatial-two-jets.md)：全局三fibre剪切精确携带有限真实标点且保持其完整空间二jet；固定轴避两类全时弦方向、初高度异，三层显逆det1，有限宽重叠时仅失插值不失全局可逆。另以Pythagorean速度和单调轴的全R³图使真实末弦收缩、轴线弧长不变，Gram改动只有真实混合项；全球g/κ/球仍需修。完整A≥2πreach·D由内缩连通球心、每投影面积和表面积公式得到，初reach≥.1D时真面积上界可归一材料幅，不能用采样量。
 
+[H65椭圆三重材](results/R935-elliptic-horizontal-sections-and-the-threefold-cubic-of-a-closed-material.md)：七件0ee20c81，真m3根Barta/偶4,6,8 codim1带符号谱独立；P水平无迹迫0/2/4/6/8，k8极点S因子严格相消，全极单位置一二导。三次四系数由实际解全取，不凭小数置c_hh0；新g只π材料半转是等距，不授连续角。先从真实H63 m3+5试一新椭圆g，0.30旧中体cover仅按σmin²/σmax转移并算新精确Dmid；固定后全XYZ/load继续，同真实非圆初D和两手幅。完整三次volume矩严格首变正且centroid项用∫(x+iy)²0消，非c′0；尚无完整近g厚宏族。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
