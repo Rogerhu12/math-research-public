@@ -1,0 +1,236 @@
+"""Coupled compact radial Cartesian positions across the inner wall, flat annulus and outer wall."""
+import argparse
+from fractions import Fraction as Q
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+from types import SimpleNamespace
+
+import numpy as np
+from scipy.interpolate import BSpline, BPoly
+from scipy.linalg import cho_factor, cho_solve
+
+def load(name):
+    spec=importlib.util.spec_from_file_location(name,Path(__file__).with_name(name+'.py'))
+    mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);return mod
+
+C=load('3f95_short_waist_d2_finite_cooriented_cover')
+OLD='fb1bba80dd27c668bad96d59d4ce2bdbd656a9efa2e314c1fc9578a660cc2c20'
+BARE='6ddece17fbc54c3f680b30fcf1cd06e01da144667d551a18f8d105e4faf819c0'
+BAND='9ac327348a5202ed7e4d8b4f9da5cd5fdc16b34e10a05f955d6578b3f2ce2b3e'
+dg=lambda b:hashlib.sha256(b).hexdigest()
+dot=lambda x,y:np.sum(x*y,axis=-1)
+
+def window(j,t):
+    if j==4:return (1.,0.,0.,0.,0.,0.)
+    v,dv=(1-t,-1.) if j==3 else (t,1.)
+    d=.045;b=.55 if j==3 else .54
+    if v<d:
+        x=v/d;F=d*d*x**5*(1-x+2*x*x/7);Ft=d*x**4*(5-6*x+2*x*x)*dv;Ftt=x**3*(20-30*x+12*x*x)
+    else:F=v*v-d*v+2*d*d/7;Ft=(2*v-d)*dv;Ftt=2.
+    if v>=b:return (0.,0.,0.,F,Ft,Ftt)
+    x=v/b;w=(1-x)**3*(1+3*x+6*x*x)
+    return w,-30*x*x*(1-x)**2*dv/b,-60*x*(1-x)*(1-2*x)/b**2,F,Ft,Ftt
+
+def apply_graph(raw,j,t):
+    w,dt,dtt,F,Ft,Ftt=window(j,t);p,v,u,a,b,c=raw;k=.024
+    xy=lambda x,y:dot(x[...,:2],y[...,:2])
+    f=np.array([-1.196+1.25*F-k/2*(xy(p,p)-1.05**2),1.25*Ft-k*xy(p,v),-k*xy(p,u),
+                1.25*Ftt-k*(xy(v,v)+xy(p,a)),-k*(xy(v,u)+xy(p,b)),-k*(xy(u,u)+xy(p,c))])
+    dif=f-raw[:,:,2];out=raw.copy();out[:,:,2]+=w*dif
+    out[1,:,2]+=dt*dif[0];out[3,:,2]+=2*dt*dif[1]+dtt*dif[0];out[4,:,2]+=dt*dif[2]
+    return out
+
+def angle_bank(u,mode):
+    k=np.arange(mode+1)
+    phase=u[:,None]*k
+    return np.stack([np.stack([np.cos(phase+d*np.pi/2)*k**d,np.sin(phase+d*np.pi/2)*k**d]) for d in range(3)])
+
+class Waist:
+    def __init__(self,graph,band,group,mode):
+        o=SimpleNamespace(patch=graph,band=band,expected_entity=OLD,expected=BARE,expected_band=BAND)
+        xs,ys,_,_=C.read_graph(o)
+        self.graph=graph;self.xs=[np.array(a,dtype=float) for a in xs];self.poly=[]
+        self.raw=np.fromfile(graph/'pva.f64le',dtype='<f8').reshape(-1,3,3,41)
+        for knots,row in zip(self.xs,ys):
+            a=np.stack([(r.l+r.h)/2 for r in row])
+            vals=np.stack([a[:,:,:41,0],np.concatenate([np.zeros_like(a[:,:,:1,1]),a[:,:,41:,1]],axis=2),a[:,:,:41,2]],axis=-1)
+            self.poly.append(BPoly.from_derivatives(knots,[list(z) for z in vals]))
+        self.speed=np.array([.75*np.sqrt(2.),.12,.75*np.sqrt(2.)])
+        self.offset=np.r_[0,np.cumsum(self.speed[:2])];self.last=self.offset[-1]+self.speed[-1]*self.xs[-1][-1]
+        br=[]
+        for j,knots in enumerate(self.xs):
+            br.extend(self.coord(j,knots[:-1:group]))
+        br.append(1.);t=np.r_[[0.]*5,br,[1.]*5]
+        n=len(t)-6;self.B=BSpline(t,np.eye(n)[:,3:-3],5);self.nb=n-6;self.mode=mode
+        self.channels=[(axis,k) for axis in range(3) for k in range(mode+1) if axis!=1 or k]
+        self.nc=len(self.channels);self.target=C.C.S.F.Bound();self.gcache={}
+    def coord(self,j,t):return (self.offset[j]+self.speed[j]*t)/self.last
+    def radial(self,j,t):
+        q=self.coord(j,t);s=self.speed[j]/self.last
+        return np.array([self.B(q,nu=a)*s**a for a in range(3)])
+    def metric(self,j,t):
+        key=(j,t)
+        if key not in self.gcache:
+            q=Q(float(t));E,G,*_=C.C.metric(self.target,j+3,q,q)
+            self.gcache[key]=(float((E.l+E.h)/2),float((G.l+G.h)/2))
+        return self.gcache[key]
+
+class Grid:
+    def __init__(self,F,nr,nu,dr,du):
+        self.F=F;self.u=2*np.pi*(np.arange(nu)+du)/nu;self.ang=angle_bank(self.u,40);self.rows=[]
+        self.a=np.zeros((3,nu,3,F.nc))
+        for i,(ax,k) in enumerate(F.channels):self.a[:,:,ax,i]=self.ang[:,int(ax==1),:,k]
+        for j,knots in enumerate(F.xs):
+            t=np.unique(np.r_[0,knots[-1],knots[-1]*(np.arange(nr)+dr)/nr,
+                              [0.052,0.12,0.17,0.205,0.232,0.535] if j!=2 else [.493,.517,.527,.529,.531,.533,.535,.539]])
+            for x in t[(t>=0)&(t<=knots[-1])]:
+                rt=F.radial(j,x)
+                cf=[F.poly[j](x,nu=a) for a in range(3)]
+                raw=[]
+                for a,b in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+                    raw.append(np.stack([self.ang[b,int(k==1)]@cf[a][:,k] for k in range(3)],axis=1))
+                self.rows.append((j+3,x,rt,np.array(raw),F.metric(j,x)))
+    def field(self,raw,rt,c):
+        add=np.einsum('rk,kc->rc',rt,c)
+        return raw+np.array([np.einsum('uac,c->ua',self.a[b],add[a]) for a,b in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))])
+    def gram(self,c):
+        maxg=maxk=maxd=0.;where=None;rms=0.;count=0
+        for j,t,rt,raw,(e,g) in self.rows:
+            p,v,u,a,b,d=apply_graph(self.field(raw,rt,c),j,t)
+            E=dot(v,v);G=dot(u,u);f=dot(v,u);A=E/e-1;B=f/np.sqrt(e*g);D=G/g-1
+            op=(abs(A+D)+np.hypot(A-D,2*B))/2;i=int(op.argmax())
+            if op[i]>maxg:maxg=float(op[i]);where=[j,t,float(self.u[i])]
+            W=np.cross(v,u);area=np.linalg.norm(W,axis=1);n=W/area[:,None]
+            l,m,k=(dot(n,x) for x in (a,b,d));tr=(l*G+k*E-2*m*f)/area**2;det=(l*k-m*m)/area**2
+            maxk=max(maxk,np.max((abs(tr)+np.sqrt(np.maximum(0.,tr*tr-4*det)))/2))
+            maxd=max(maxd,2*np.max(np.linalg.norm(p,axis=1)));rms+=sum(A**2+2*B**2+D**2);count+=len(A)
+        return dict(gram=maxg,K=float(maxk),D=float(maxd),where=where,rms=float(np.sqrt(rms/count)))
+    def step(self,c,peak,weight,regularization):
+        F=self.F;N=F.nb*F.nc;H=np.zeros((N,N));rhs=np.zeros(N)
+        kval=np.array([k for a,k in F.channels]);nz=np.arange(F.nc)
+        for j,t,rt,raw,(e,g) in self.rows:
+            y=self.field(raw,rt,c);p,v,u,a,b,d=apply_graph(y,j,t);w,wt,*_=window(j,t)
+            E=dot(v,v);G=dot(u,u);f=dot(v,u);A=E/e-1;B=f/np.sqrt(e*g);D=G/g-1
+            op=(abs(A+D)+np.hypot(A-D,2*B))/2
+            ww=np.sqrt(1+weight*(op/peak)**8);res=np.stack([A,np.sqrt(2)*B,D],axis=-1)
+            L=np.column_stack([-.024*w*y[0,:,:2],np.full(len(u),1-w)])
+            Lt=np.column_stack([-.024*(wt*y[0,:,:2]+w*y[1,:,:2]),np.full(len(u),-wt)])
+            Lu=np.column_stack([-.024*w*y[2,:,:2],np.zeros(len(u))])
+            az=lambda b,L:np.einsum('uac,ua->uc',self.a[b],L)
+            def full(b,L):
+                a=self.a[b].copy();a[:,2,:]=az(b,L);return a
+            V0=np.zeros_like(self.a[0]);V0[:,2,:]=az(0,Lt)
+            U0=full(1,L);U0[:,2,:]+=az(0,Lu);V1=full(0,L)
+            def quadr(dv,du):
+                inner=lambda u,v:np.einsum('ua,uac->uc',u,v)
+                return np.stack([2*inner(v,dv)/e,(inner(u,dv)+inner(v,du))*np.sqrt(2/(e*g)),2*inner(u,du)/g],axis=1)
+            G0=quadr(V0,U0);G1=quadr(V1,np.zeros_like(V1))
+            ii=np.where(np.any(rt!=0.,axis=0))[0]
+            if not len(ii):continue
+            ix=(ii[:,None]*F.nc+nz).ravel()
+            local=(G0[:,:,None,:]*rt[0,ii][None,None,:,None]+G1[:,:,None,:]*rt[1,ii][None,None,:,None])*ww[:,None,None,None]
+            local=local.reshape(-1,len(ix));y0=(ww[:,None]*res).ravel()
+            H[np.ix_(ix,ix)]+=local.T@local;rhs[ix]-=local.T@y0
+            # At active large-curvature sites differentiate the physical Rayleigh quotient.
+            # This includes the change in the unit normal and in the metric denominator.
+            W=np.cross(v,u);area=np.linalg.norm(W,axis=1);normal=W/area[:,None];h=G-f*f/E
+            ell,emm,enn=(dot(normal,z) for z in (a,b,d))
+            zz=f/E;ke=ell/E;km=(emm-zz*ell)/np.sqrt(E*h);kn=(enn-2*zz*emm+zz*zz*ell)/h
+            psi=.5*np.arctan2(2*km,ke-kn)
+            Lt2=np.column_stack([-.024*(window(j,t)[2]*y[0,:,:2]+2*wt*y[1,:,:2]+w*y[3,:,:2]),np.full(len(u),-window(j,t)[2])])
+            Ltu=np.column_stack([-.024*(wt*y[2,:,:2]+w*y[4,:,:2]),np.zeros(len(u))])
+            Luu=np.column_stack([-.024*w*y[5,:,:2],np.zeros(len(u))])
+            for theta in (psi,psi+np.pi/2):
+                ai=np.cos(theta)/np.sqrt(E)-zz*np.sin(theta)/np.sqrt(h);bi=np.sin(theta)/np.sqrt(h)
+                acc=ai[:,None]**2*a+2*(ai*bi)[:,None]*b+bi[:,None]**2*d
+                kap=dot(normal,acc);active=np.where(abs(kap)>2.48)[0]
+                if not len(active):continue
+                T=ai[:,None]*v+bi[:,None]*u;at=acc-kap[:,None]*normal
+                rv=np.cross(u,at)/area[:,None]-2*(kap*ai)[:,None]*T
+                ru=np.cross(at,v)/area[:,None]-2*(kap*bi)[:,None]*T
+                Ls=ai[:,None]*Lt+bi[:,None]*Lu
+                Lss=ai[:,None]**2*Lt2+2*(ai*bi)[:,None]*Ltu+bi[:,None]**2*Luu
+                inn=lambda q,z:np.einsum('ua,uac->uc',q,z)
+                k0=bi[:,None]**2*inn(normal,full(2,L))+normal[:,2,None]*(2*bi[:,None]*az(1,Ls)+az(0,Lss))+inn(rv,V0)+inn(ru,U0)
+                k1=2*(ai*bi)[:,None]*inn(normal,full(1,L))+2*(ai*normal[:,2])[:,None]*az(0,Ls)+inn(rv,V1)
+                k2=ai[:,None]**2*inn(normal,V1)
+                kw=.035+.28*np.clip((abs(kap[active])-2.48)/.13,0,1)**2
+                jr=kw[:,None,None]*(k0[active,None,:]*rt[0,ii][None,:,None]+k1[active,None,:]*rt[1,ii][None,:,None]+k2[active,None,:]*rt[2,ii][None,:,None])
+                jr=jr.reshape(len(active),len(ix))
+                excess=kw*np.sign(kap[active])*np.maximum(abs(kap[active])-2.585,0.)
+                H[np.ix_(ix,ix)]+=jr.T@jr;rhs[ix]-=jr.T@excess
+            # Integrated native-coordinate H2 regularization of the increment.
+            # Per-chart material coordinate scale is included in rt.
+            for i,jj in enumerate(ii):
+                for kk in ii[:i+1]:
+                    vreg=regularization*len(u)*(rt[0,jj]*rt[0,kk]*(1+kval**4)+2*kval**2*rt[1,jj]*rt[1,kk]+rt[2,jj]*rt[2,kk])
+                    H[jj*F.nc+nz,kk*F.nc+nz]+=vreg
+                    if kk!=jj:H[kk*F.nc+nz,jj*F.nc+nz]+=vreg
+        H.flat[::N+1]+=1e-8*len(self.rows)*len(self.u)
+        return cho_solve(cho_factor(H,check_finite=False),rhs,check_finite=False).reshape(c.shape)
+
+def write_field(F,c,out):
+    old=json.loads((F.graph/'graph.json').read_text());header=json.loads((F.graph/'identity.json').read_text())
+    arr=F.raw.copy();idx=0
+    for j,knots in enumerate(F.xs):
+        for t in knots:
+            power=F.radial(j,t)@c
+            for i,(axis,k) in enumerate(F.channels):arr[idx,axis,:,k]+=power[:,i]
+            idx+=1
+    out.mkdir(parents=True,exist_ok=True)
+    data=arr.astype('<f8').tobytes();delta=c.astype('<f8').tobytes()
+    sha,cs=dg(data),dg(delta);header.update(source_controls=cs,sha256=sha)
+    (out/'pva.f64le').write_bytes(data);(out/'delta.f64le').write_bytes(delta)
+    (out/'identity.json').write_text(json.dumps(header,separators=(',',':'))+'\n')
+    old.update(parent=OLD,underlying_table=sha,position_increment=cs,
+               new_native_spline=dict(degree=5,radial_controls=F.nb,angular_mode=F.mode,
+                                      knots=F.B.t.tolist(),source=dg(Path(__file__).read_bytes())))
+    payload=(json.dumps(old,separators=(',',':'))+'\n').encode()
+    (out/'graph.json').write_bytes(payload)
+    return dict(entity=dg(payload),bare=sha,delta=cs)
+
+def main(o):
+    F=Waist(o.graph,o.band,o.group,o.mode)
+    A=Grid(F,44,84,.383,.271);B=Grid(F,57,110,.651,.317);H=Grid(F,90,162,.197,.713)
+    c=np.zeros((F.nb,F.nc));old=A.gram(c);other=B.gram(c);ind=H.gram(c)
+    eps=1e-6
+    rng=np.random.default_rng(448)
+    d=rng.normal(size=c.shape)*.0001
+    src=A.rows[len(A.rows)//2]
+    j,t,rt,y,_=src
+    z=apply_graph(A.field(y,rt,d),j,t);back=apply_graph(A.field(y,rt,-d),j,t)
+    s1=(z-back)/2
+    sm=(apply_graph(A.field(y,rt,d*eps),j,t)-apply_graph(A.field(y,rt,-d*eps),j,t))/(2*eps)
+    err=float(np.max(abs(s1-sm)));scale=float(np.max(abs(s1)))
+    if err>2e-6*(scale+1):raise ArithmeticError('nonlinear graph differential')
+    print(json.dumps(dict(stage='compact-position-start',parent=OLD,shape=list(c.shape),grids=[old,other,ind],bilateral=[err,scale])),flush=True)
+    o.out.mkdir(parents=True,exist_ok=True)
+    hist=[dict(accepted=0,entity=OLD,bare=BARE,delta=json.loads((o.graph/'graph.json').read_text())['position_increment'])]
+    for it in range(o.steps):
+        best=None
+        for opt in ((30,3e-5),(150,4e-6),(12,2e-4)):
+            D=A.step(c,old['gram'],*opt)
+            for gain in (1.,.5,.25,.1,.04,.015,.006):
+                cc=c+gain*D;q=A.gram(cc)
+                if q['gram']>=old['gram'] or q['K']>=1/.3833 or q['D']>=3.833:continue
+                r=B.gram(cc)
+                if r['gram']>=other['gram'] or r['K']>=1/.3833 or r['D']>=3.833:continue
+                value=max(q['gram'],r['gram'])
+                if best is None or value<best[0]:
+                    z=H.gram(cc)
+                    if z['gram']<ind['gram'] and z['K']<1/.3833 and z['D']<3.833:
+                        best=(value,cc,q,r,z,opt,gain)
+            if best and best[0]<.975*max(old['gram'],other['gram']):break
+        if best is None:break
+        _,c,old,other,ind,opt,gain=best
+        rec=write_field(F,c,o.out/('step-'+str(it+1)))
+        hist.append(dict(accepted=it+1,**rec))
+        print(json.dumps(dict(stage='actual-compact-position-step',accepted=it+1,**rec,grids=[old,other,ind],parameters=[opt,gain])),flush=True)
+    (o.out/'actual-position-records.json').write_text(json.dumps(hist)+'\n')
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('graph',type=Path);p.add_argument('band',type=Path);p.add_argument('out',type=Path)
+    p.add_argument('--group',type=int,default=6);p.add_argument('--mode',type=int,default=8);p.add_argument('--steps',type=int,default=6)
+    main(p.parse_args())
