@@ -345,3 +345,5 @@
 已证明：高斯全adelic新向量R(n₂(∓1/4))φ=±i χI(det)φ：2处Kirillov 1_units及全部奇处/∞Whittaker给精确相位。相同Haar与CM frame保全群环，P_gu(Ωδ)=±iχI(det g)P_g(Ω)。全导子4d属迹为2[±i]Yd（d5/685，12/1632标记）非挠c−；上theta和所选α_H保持，下refinement α_h变−α_h，不能自行换已规范的2向量或原137矩。 [完整证明](results/R1082-an-adelic-quarter-translation-and-two-negative-genus-periods-on-the-same-upper-line.md)。
 
 已证明：固定f₂与导子5/685两原genus校准，实际2/5/7/137 Schwartz及双Whittaker自由轨付同一linear Cκ。general Ichino配DLR完整∞/p取消；star先于p细化，两支分别选α/χ，最小tame adjoint trace保固定整格。全系数fκ^[p]≡d^j f₂^[p]及全[Δ] p-Euler单位给−b_p≤v_p Cκ≤c_p，独立q/深度/N；无Taylor除法或单位部收敛假设。split原首矩归一费用固定，指定Gq真实CM投影非零仍欠。 [完整证明](results/R1082-a-fixed-two-test-calibration-of-the-gaussian-linear-comparison-on-the-minus-seven-ray.md)。
+
+已证明：同一inert原壳换H′=F√−137的真实两极A,B，AB=7，旧137/∞格按index137坐标输送。原权K(w)=d(w−a)−d(w−b)在每个p′ Hall陪集整和0；四次χ=ωNorm给Aχ=(χ(a)−χ(b))DlogTχ。完整Davenport–Hasse行列式平方为(barπq/πq)^(p+1)，与原Kummer射线独立的Gaussian首digit使非零；全塔每primitive p^j估值=e/φ(p^j)，共同奇1≤e≤p−2。它是原权的换基系数，尚非原global投影。 [完整证明](results/R1082-a-primitive-quartic-fourier-coefficient-after-changing-the-torus-of-the-original-inert-shell.md)。
