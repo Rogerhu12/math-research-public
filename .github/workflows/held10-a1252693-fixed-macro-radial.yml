@@ -99,11 +99,14 @@ jobs:
         key,fs,rs,ps=CASES['macro04'];joint=r/'joint';d=r/'actual-deep'
         field=unique(z for z in joint.rglob('field-008.npz') if digest(z)==fs);row=read(field.parent/'final.json')
         geom=field.parent/row['geometry'];assert digest(geom)=='c915f8a843b67377461ac500c1b3b0681316d45d02a9f346afd794b31bbc10b1'
-        cut=unique(z for z in d.rglob('boundary.npz') if digest(z)=='5b630d9bde632b177d8cc97fcfce75d579aa73a8a1e6231b11f94e534ada533e')
+        cut=d/'deep-00/independent-cut/boundary.npz'
+        assert digest(cut)==digest(d/'deep-00/jets/boundary.npz')=='5b630d9bde632b177d8cc97fcfce75d579aa73a8a1e6231b11f94e534ada533e'
         ji=read(cut.with_name('return.json'));assert ji['verified'] and ji['field']==fs and ji['metric']==key and ji['saved_root']=='a4652023adfc1770731a698beff13fb2f6cf56d3dfba5019c7187289d6eb76c6'
-        dn=unique(z for z in d.rglob('outer-dn.npz') if digest(z)=='e1965643a1b4d16525b44c325a640c65f064e82d90f21253f10d5b1178fa1d12')
+        dns=sorted(z for z in d.rglob('outer-dn.npz') if digest(z)=='e1965643a1b4d16525b44c325a640c65f064e82d90f21253f10d5b1178fa1d12' and z.with_suffix('.json').exists());assert dns
+        dn=dns[0]
         di=read(dn.with_suffix('.json'));assert di['root_original_determinant_max']<2e-9 and di['source_field']==fs and di['endpoint_source']==digest(cut)
-        source=unique(p for p in d.rglob('state.npz') if digest(p)=='a17cef96631f95b67a8820847f0e5a667522838d0f5f339a5832d459184da20c').parent
+        packets=sorted(p.parent for p in d.rglob('state.npz') if digest(p)=='a17cef96631f95b67a8820847f0e5a667522838d0f5f339a5832d459184da20c' and (p.parent/'summary.json').exists() and (p.parent/'physical.npz').exists());assert packets
+        source=packets[0];assert digest(source/'physical.npz')=='d63dbc011d4b601009eb6177a62ab2cd3ae2d09068bac721212abed61eebf38f'
         H=np.load(field)['Hphysical'];sm=read(source/'summary.json')
         assert np.array_equal(H,sm['imposed_height']) and sm['annular_metric']==key and sm['solver_success'] and sm['fixed']
         port=r/'design/port32/linear-port.json';assert digest(port)=='7bde99a871b4abac6fc398c49c2d60843b80fdb1518145c56d407461a716e81c'

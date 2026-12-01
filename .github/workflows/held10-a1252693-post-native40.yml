@@ -1,5 +1,8 @@
 name: Held10 post-native actual M40 frozen metric
 'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-post-native40.yml']
   workflow_run:
     workflows: ['Held10 resume actual M40 macro04 native response']
     types: [completed]
@@ -25,7 +28,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   actual40:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 46698928632 && github.event.workflow_run.head_sha == 'f611ef3f025389503b50b4dff8f919c3624eaaa9') }}
+    if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 46698928632 && github.event.workflow_run.head_sha == 'f611ef3f025389503b50b4dff8f919c3624eaaa9') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 65
     env:
@@ -90,10 +93,29 @@ jobs:
         path: ${{ runner.temp }}/graphs
     - uses: actions/download-artifact@v4
       with:
-        name: held10-angular-macro04-native40-46698928632
+        artifact-ids: '15517572948'
+        merge-multiple: true
         run-id: '46698928632'
         github-token: ${{ github.token }}
         path: ${{ runner.temp }}/paid
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15515563658'
+        run-id: '46702667959'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/mixed-outcome
+    - name: Read the already computed independent M32 mixed continuation history
+      run: |
+        python - <<'MIXED'
+        import hashlib,json,os
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);folder=r/'mixed-outcome';p=folder/'rings/mixed-attempts.json'
+        item='rings/mixed-attempts.json';d=hashlib.sha256(p.read_bytes()).hexdigest()
+        assert d==json.loads((folder/'manifest.json').read_text())[item]
+        (r/'science/mixed-attempts.json').write_bytes(p.read_bytes())
+        runs=json.loads(p.read_text());print('PAID_M32_MIXED_JSON',d,json.dumps(runs),flush=True)
+        MIXED
     - uses: actions/download-artifact@v4
       if: ${{ github.event_name == 'workflow_dispatch' && inputs.resume_run && inputs.resume_artifact }}
       with:
@@ -129,6 +151,11 @@ jobs:
             (out/'upstream-incomplete.json').write_text(json.dumps({'missing':missing,'run':46698928632,'field':sha(h)},indent=2)+'\n')
             print('Native archive lacks a complete true endpoint',missing,flush=True)
             raise SystemExit(0)
+        assert sha(native/'verified/verified-state.npz')=='7bb1a84903c142573bd4769eb3e7d4d05257a781e843e20de2decd5846d7df18'
+        assert sha(native/'original-wire/final.input')=='6b78ea9234c53d19349a18da76a4585e7520985f5b4ec5168a1961a05da5812e'
+        assert sha(native/'original-wire/final.output')=='9032a34c57816273707f887b6afc567d698192fc514f71eceaef6c19a5a0d520'
+        assert sha(native/'jets/boundary.npz')=='52e5cac0f2e9e605403382d5faa72716bb5c789f1200ebc7cbc6834835c0b964'
+        assert sha(native/'outer/outer-dn.npz')=='08ec20453e758f760a6c17353acc5545c0ebefad42604eb98d7bef9680b57713'
         use=bool(os.environ.get('RESUME_RUN'));assert use==bool(os.environ.get('RESUME_ARTIFACT'))
         if use:
             pr=r/'previous';manifest=read(pr/'manifest.json')
