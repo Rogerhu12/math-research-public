@@ -1,0 +1,44 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r938-rigidity-of-finite-polynomial-arcs-with-one-positive-transverse-scale",
+      "message": "Prove rigidity for finite polynomial arcs with an arbitrary positive transverse area scale",
+      "map": {
+        "results/R938-rigidity-of-polynomial-arcs-with-one-positive-transverse-area-stretch.md": "97925ab2fc3265cc3dd7351f649addd31c0d4e95"
+      },
+      "title": "有限多项式弧加任意正横缩放的严格刚性",
+      "open": "- [有限弧+单横伸张刚性](results/R938-rigidity-of-polynomial-arcs-with-one-positive-transverse-area-stretch.md)：任连通二维材料、任正λ(s)，各固定轴有限多项式弧若全g精确，必仅刚移。覆盖实际Cubic全时面积根及各段换轴；没有1e−6数值隙，增长次数/时段仍不被排。后继须真换材料依赖时间表示。",
+      "log": "97925ab2由root唯一全文数学审及两个实际实现关键函数核。选真非零横切定h=λ²的有理延拓；清分母的所有真切向恒等在整个实轴成立，ker dz的正g迫h>0，于是每个轴向导多项式全实有界而恒定。各横投影秩1/2均给复多项式b_p，b_p bar b_p同P且b_p(s*)=1的谱因子有限；材料连通及系数连续迫公共b，再积分只得刚移。rank切换、极点及时间无需可微均覆盖。真world为四Bernstein控，AllTimeArea弦轴/anchor在一整个轨道固定、正标量含任意隐根，确实在适用类。额外C1系数紧/正scale uniform limit才推幅度趋零；未声称任意近似或提高degree均不行。已与普通无scale多项式、H87及Fourier≤2旧结论区分。",
+      "index": "- [有限多项式弧加任意正横伸张的全刚性](results/R938-rigidity-of-polynomial-arcs-with-one-positive-transverse-area-stretch.md)：覆盖实际Cubic表示，需改真实时间表示。"
+    },
+    {
+      "key": "r938-exact-isometric-rounded-ellipse-annulus-with-two-amplitudes-and-reach",
+      "message": "Construct a thick exact-isometric annulus with strict material and independent image amplitudes",
+      "map": {
+        "results/R938-an-exact-isometric-rounded-ellipse-annulus-with-both-amplitudes-and-uniform-reach.md": "eea71a8dd32084f016c38bd28e8acb82d3377b31"
+      },
+      "title": "精确等距厚环带同时过两幅度但尚待闭帽",
+      "open": "- [真等距厚环带](results/R938-an-exact-isometric-rounded-ellipse-annulus-with-both-amplitudes-and-uniform-reach.md)：等周圆到r=1/4圆盘加归一扁椭圆，逐时真实弧长反演，整带固定du²+dy²；全D=√17/2、严格材>.3D、独像正、reach≥1/4>.1D全时成立。仍有两边界，封帽须同g/二jet并重测全闭D，未作完成。",
+      "log": "eea71a8d由root唯一全文数学审。真实support曲线H_s=(1−s+sr)+scH_E、rho≥r保证嵌入及joint光滑弧长逆，perimeter固定2π，乘[-1/4,1/4]给精确原g。整平面内外r滚球和nearest唯一性完整，再用Cartesian积到含边界环带全reach≥r。反射quarterarc保两个真材标签，垂直弦减给全O3材下；另用横直径增加对所有刚体给Hausdorff像下；全D√17/2、4≤L≤21/5与有理π/根号粗界已足严格两门槛。与R885固定ellipse滑移、R834其他材料环带及R1221静ellipse颈部区分，这是改变真实截面的宏观像变化。两边界真实帽仍缺，不迁其D/reach到未知闭曲面，不称本题完成；需要cap内距至少覆盖新横弦并满足C2接缝。",
+      "index": "- [固定metric且两幅/厚均合的真实开环带](results/R938-an-exact-isometric-rounded-ellipse-annulus-with-both-amplitudes-and-uniform-reach.md)：需真正补同g闭帽。"
+    },
+    {
+      "key": "r940b1-four-actual-exact-obstructions-to-every-global-physical-matrix",
+      "message": "Record four exact affine-class obstructions and the necessary non-affine tangent correction",
+      "map": {
+        "notes/2026-12-01-r940b1-four-exact-endpoint-obstructions-to-every-global-spatial-matrix.md": "d1594e820ebf57bbdc0d3bfe42e4094bd6f04090"
+      },
+      "title": "B1四真实端体的严格七向障碍与必需非仿射导改动",
+      "open": "- [B1四端七向真返回](notes/2026-12-01-r940b1-four-exact-endpoint-obstructions-to-every-global-spatial-matrix.md)：46756086995/15543718862，20187099470ns。稳初/末与宽初/末各允许独立任意空间A仍有有理Gram下界约.967/.964/.983/.894。真七向加权RMS修形必要≥√(1+ρ)−√(1+η)；只度量导数，非位移/厚排除。",
+      "log": "root全文独审d1594e82并核job143031886670最终R940B1_EXACT_ANNULUS_STRETCH_WITNESSES全四行、专属费用、官方上传ID/size/hash：mainfa00e28042a42d8fcbea16ab8bed5abc30c0cad6，官15543718862/4870B/25cf0b8105ef078c9a16988ecb4a089136567d8a2bcda1d79f8273b7b662c3ce，新20187099470ns。原两体3237758771524ns完全保。四有理下界分别96699356135367/1e14、12052051537959/12500000000000、98285530799063/1e14、89420599192941/1e14，对每独立A含singular/反射成立。真cofactor权归一后∑a_i s_i s_iT=0，展开|dZ|²−|A dX|²和CS给ρ≤η+2√(1+η)E+E²，新增量化非仿射切向必要改动严格。不是每种空间修形均不可能；新原g开盘构造与两端原幅余量继续。",
+      "index": "- [B1四端的真正七方向仿射类障碍](notes/2026-12-01-r940b1-four-exact-endpoint-obstructions-to-every-global-spatial-matrix.md)：原g精确有理证及非仿射导改动必要量。"
+    }
+  ]
+}
