@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-执行端20:51再次中断；21:38尝试private pull仍无环境，未得新pull回执，21:37四README API未变。API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库和旧publish进程，再rebase/push，防重复282；private曾index-pack失败且未得该次commit/push回执。21:33:58全账户15库×5状态、12run全jobs未完37，计数竞态已重读12/12消除，未启动CI。此前clone/pull/清本次临包的完整记录均逐字归档。
+执行端20:51再次中断；21:38 private及21:46:46 public真实pull尝试均无环境、无新回执；四README于21:37、public两份又于21:46:46 API复核未变。API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库和旧publish进程，再rebase/push，防重复282；private曾index-pack失败且未得该次commit/push回执。21:33:58全账户15库×5状态、12run全jobs未完37，计数竞态已重读12/12消除，未启动CI。此前clone/pull/清本次临包的完整记录均逐字归档。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-whole-group-every-complement-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-earlier-hall-zeros-genuine-higher-depth-descent-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原whole群在每个互补域均cap](results/R1082-the-entire-original-faithful-group-capitulates-on-every-complement-of-the-same-fixed-inert-circle.md)：同一个finite pure regular F，对CF每个complement D到原C，全res S_C=0、whole dual cor_D=0。真Artin重标s→s/κ与unit保point，κ^(m−1)清分母、非exceptional grid度<p−1足提取同base lift。未有独立nonzero norm；主门转到同家族source。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原Hall早零角迫真实高层深度下降](results/R1082-earlier-zero-hall-components-lower-the-actual-higher-mixed-depths-and-price-the-glued-point.md)：same W_a，≥e−(w−b−Z)−Z_h条方向normalized高层depth≤w−b−Z_<h；全point norm旧z成本恰missing数差。真实glued Q_h local阶=e(a−h)+b+m_h，不能换单独eigenpoint。terminal C_x仅经指定F同原C0识别，原usual头来源仍缺。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
