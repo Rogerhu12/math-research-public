@@ -273,3 +273,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：三新真label的squarefree三阶可使Q∤T；原Z为每个cyclic及所有地方之norm，却非neutral plane全局norm，pZ真norm，故δZ为实际范数核usual Sha恰阶p类。 [完整证明](../results/R1084-four-label-every-cyclic-norm-and-the-genuine-bicyclic-norm-obstruction.md)。
 
 已证明：新neutral plane的完整cor Sel_p(E/N)=0，δZ不在p Sha(A_N/K)，每个cyclic基变cap；真faithful isogeny给Sha有限，故有负order-p dual与δZ的CT非零。 [完整证明](../results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)。
+
+已证明：旧T0†→T0的真kernel为原E[p]，目标所有global Kummer整零，三保护类真注入usual Sha(T0†)[p]；新中性连通norm两层生成元经真fiber product返回指定Z类。 [完整证明](../results/R1084-the-neutral-norm-class-returns-to-the-old-double-norm-isogeny.md)。

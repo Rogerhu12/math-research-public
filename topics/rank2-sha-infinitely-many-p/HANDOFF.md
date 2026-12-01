@@ -8,15 +8,15 @@
 
 数学执行仅公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20；本地仅文本/Git/文件维护。H<10000B，每MD<100KB，topic<200MB，正常逐字分卷。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库在/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index；public重建depth128，private depth1024。12月1日00:44执行端再次离线，改用已有公开terminal-publication入口逐条真实clone/pull/commit/push。API只更新小文本请求及核状态，不称本地pull；CI回执标记真实runner作用域，恢复后补本地拉取。共享盘曾使Hessian非FF后的fetch失败，随后真实rebase推abb1dae4成功，未丢稿。所有旧重启/恢复详情见归档。
+两库在/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index；public depth128、private depth1024。12月1日00:44执行端离线时，公开run46548512280逐条真pull/commit/push五篇，00:51:29全部成功，实际runner回执已入H/log。00:54执行端恢复，已补两本地真pull，四README未变；现恢复原生逐条发表。API只作小文本请求和状态核查，不冒称本地pull。旧共享盘/重启恢复均保归档，未丢稿。
 
 [此次压缩前完整H](HANDOFF-before-terminal-fixed-level-sharp-angular-weight-20261130.md)逐字正常归档，含全部旧门、已推结论、旧档链及读点。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。不重做登记结论，不把归档当解决。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:51:27 UTC，main a04db5958feb6dbed395fd08f25824a38bfffaec。
-私库：2026-12-01 00:51:27 UTC，main 9270d2aae8f2ec74083f4835a23d62a5bdbf3649。
+公开：2026-12-01 00:56:47 UTC，main 8bcacb8fdb10b2ac2a8dccfa454cbd3b17a7be31。
+私库：2026-12-01 00:56:51 UTC，main 74c69c14f16bc32face95a4517c87ac722eb04fb。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -58,3 +58,5 @@ E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定�
 ## 本轮已核并逐条发表
 
 [primitive-neutral-norm-obstruction](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)：新neutral plane的完整cor Sel_p(E/N)=0，δZ不在p Sha(A_N/K)，每个cyclic基变cap；真faithful isogeny给Sha有限，故有负order-p dual与δZ的CT非零。
+
+- 已证[原中性类返回旧双norm isogeny](results/R1084-the-neutral-norm-class-returns-to-the-old-double-norm-isogeny.md)：covariant index-p格的Tor真kernel E[p]，T_sT_t整杀全部目标点Kummer；Xi₁/Xi₂/Z真注入usual Sha。真实pullback图固定θ与两次负号，将δ_f(πP)送+θκ_E(Z)。
