@@ -127,7 +127,7 @@ def constrained_step(inverse, normal, rhs, D, r, A, b, field,
         no_dual_ridge=True, no_original_contact_removed=True,
         retained_period_equality_only=True, nonlinear_accepted=False,
         source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
-    if maximum_kkt > 5*tolerance:
+    if maximum_kkt > tolerance:
         report["status"] = "unresolved-original-KKT"
         return None, report
     if report["true_period_derivative"] >= 0:
