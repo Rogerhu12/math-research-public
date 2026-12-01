@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-执行端20:51再次中断；21:38 private及21:46:46 public真实pull尝试均无环境、无新回执；四README于21:37、public两份又于21:46:46 API复核未变。API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库和旧publish进程，再rebase/push，防重复282；private曾index-pack失败且未得该次commit/push回执。21:33:58全账户15库×5状态、12run全jobs未完37，计数竞态已重读12/12消除，未启动CI。此前clone/pull/清本次临包的完整记录均逐字归档。
+执行端20:51中断；21:38私库、21:46:46公库真实pull尝试无环境无回执；22:12:58探测仍无环境。每次发表四README API复核未变（API不计pull）。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧publish进程，再rebase/push防重复282，private旧index-pack失败。21:33:58全账户15库×5状态12run全jobs未完37（竞态重读12/12）；22:14仅两run仍24未完，禁新CI。完整执行记录逐字归档。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-all-complements-genuine-finite-transfer-through-largest-block-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-new-november-equivariant-input-scope-audit-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[同所有补域真有限transfer消至最大块b](results/R1082-genuine-finite-corestriction-vanishes-through-the-maximum-original-faithful-block-on-every-complement.md)：actual inverse frame f(κs_a)及固定coset转移第l槽degree≤l；whole cap把首class夹入P(a)线，最高block真gap b与wedge低degree迫所有j≤b cor Sel_zj=0。逐系数coboundary付整构造；真点norm⊂z^b，仍b≤w_C未矛盾。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+305的同补域真实finite cor消至最大块b已发表；继续原整Hall范数。新11月Castella–Sano原文的ordinary/满GL₂及先设Sha有限条件不适用于当前门，已核记open；新Chang–Xiao只为另一曲线有限p。主目标未完成。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
