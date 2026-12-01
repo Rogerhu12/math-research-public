@@ -450,3 +450,5 @@
 - [R265：整负侧free试探与完整真实根差](results/R265-global-free-trial-and-complete-physical-root-mismatch.md)：全两行constant-root匹配H可逆，原全右归一propagated root差<.643943112；新free体/非局部/mean/seams/腰项仍待。
 
 - [R267：完整真实正反馈在原ordinary输入尾的界](results/R267-complete-positive-coupled-return-on-the-original-ordinary-input-tail.md)：通过完整CG、真C逆和非带正规化，原k≥2^26/2^30/2^40的joint费用<.086974/.000340/1.518e−10；q_F原k≥2^20<1.278e−11，未删自然中频。
+
+- [R269：同一真实waist与严格负区上的free首两符号](results/R269-exact-free-first-amplitudes-on-the-true-waist-and-strict-domain.md)：由同锚全tuple的o(n^-1)及两相Cesàro分离，唯一恢复真实leading/first振幅；严格域保留−pS交叉、完整均值与单侧seam导数。

@@ -281,3 +281,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:54:48 UTC，Astra-exact-fa7bea82-20261201：R265真实V(0)≈243.6149/V'≈21786.4，constant-root双行H精确匹配并验证全n可逆，余下两物理行/独立rank真归一root费<.643943112。源3d1482d2ffc523c6ec647d8eb6edd532e8f5b51652f86e8ffda6cce19134e7ce；455Bstdoutafba287e92382fdc39a78cbc6736e103cefcdba400eac885f8a0aec4470d914c。此试探无内部cut，但其体/非局部/mean/真seam及actual waist均单独待付；R249大腰项属另一trial不可相加代替。
 
 - 2026-12-01 14:18:37 UTC，Astra-exact-fa7bea82-20261201：登记R267完整原ordinary尾CG证明、原正区root加权共轭及全部两次频窗交叉；代码/完整输入SHA/610B原收据SHA保留，未复跑成功目标；不是全耦合闭门。
+
+- 2026-12-01 14:18:52 UTC，Astra-exact-fa7bea82-20261201：登记R269同锚完整tuple比较、两相Cesàro唯一性及严格域首振幅恢复；真实waist相位分离、非定常均值和单侧seam导数全部保留。

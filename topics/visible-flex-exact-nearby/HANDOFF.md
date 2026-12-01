@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 14:18:37 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 14:18:52 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/1cd401571385029cfa6c2194db164224eb4524b4/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至469c5e7cb463579d604db72b4c7e2a3b8e54d506；此处在推前以实际origin/main覆核更新。私库根13:39UTC已pull/read-diff至0ea2f2b5546c6812837aa266a239eac798caaa8b，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至598a3420cbe04ba39a65094b7a1f0de186809d28；此处在推前以实际origin/main覆核更新。私库根13:39UTC已pull/read-diff至0ea2f2b5546c6812837aa266a239eac798caaa8b，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53/13:00/13:31环境重连后workspace保留、旧PTY和/tmp失效，CLI重建继续。13:09共享盘满时保留原提交并abort未完rebase，重试推R250成功；完整385060616B原log已无损gzip保存，anchors逐SHA搬至/tmp，重启可从原包纯解码恢复。9份可重算summary按notes/2026-12-01-nine-generated-summaries-history.md退回已有Git历史，完整proof/过程/失败保留。
 GPR过期私有载体的旧advance/nominal重建误被当作恢复，现均SIGINT停止；没有完整认证GPR，暂算.217843仅diagnostic不得消费。完整执行范围/源/日志SHA在notes/astra-fa7bea82-physical-stopped-carrier-recovery.md。新物理端研究改用真实输运导数不等式及现存原记录，不复跑旧GPR。
@@ -32,6 +32,8 @@ R262真根pointwise<5.562e−7及共同小邻域；旧R244域R268排[21/64,49/12
 14:00环境失联时以GitHub小文本通道提交H fb573878；14:14实际public pull/rebase至1cd401571385029cfa6c2194db164224eb4524b4并核根/topic README无变。anchors从原gzip纯解码865包成功，未重算科学目标；私库临时pack正在按远端纯git refetch恢复。R266四真低列完整proposal已落盘，3互异连续残差分片进行；137/SIGBUS/ENOSPC失败保留。R267/269/270/271/272/273/274完整稿逐条提交；R275真实21job有符号lift已算成，R276全正根门和R277更强SN解析尾继续。
 
 - R267原ordinary尾的完整CG已付：k≥2^26/2^30/2^40 joint<.086974/.000340/1.518e−10，q_F≥2^20<1.278e−11；同一自然中频仍在。
+
+- R269真free首两符号由同锚全tuple与双相Cesàro唯一恢复；strict域完整−pS和腰S′保留，未把渐近列界当范数界。
 
 ## 正在闭合的主线
 
