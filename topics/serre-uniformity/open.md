@@ -1,10 +1,12 @@
 # Serre 一致性：尚未完成的原问题
 
-[R1778](results/R1778-original-doubled-split-trace-congruence-and-square-Sturm-window.md)对整j、给定F[p^n]≅A_D[p^n]的Gaussian/hex全部惰p>37，允许p|Dg_D。真有限Honda在p^{2n}的三重Baer和及β↦−β杀Cartan差，h(K)=1迫分裂好素迹模p^{2n}相同；三条原新型同水平N、全坏Euler项相同。自扭半和的复合惰奇槽逐项保留，真首差Sturm给p^{2n}≤4√B(N)，故R²∏(1+1/q)≫p^{4n}，排R=pR₀且R₀≤p^{1−η}的大p支。全部此类p^{2n}之积还同除真实Hecke隔离整数c_A，未将它冒作模次数；一般大R与非整j仍开。
+[R1781](results/R1781-original-square-CM-modular-degree-and-ray-trace-content.md)将1778真自扭半和置原整新型商，给阶恰p^{2n}类；ARS在p∤N把同余指数等同椭圆参数化次数。完整Rankin展开、原全ψ²轨与Manin/同源p单位逐因子给vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，2/3补因子保留且p>37为单位。故好惰标记满足2n≤右侧，p∥g_D迫某原q|R且q≥2p−1。不同F的全部p^{2n}积同除g_D E_D，联合界Gaussian R^{5/4}log、hex D₁^{7/6}D₂^{4/3}log；p|D不套ARS，非整j及一般例外仍开。
 
-[R1777](results/R1777-original-Steinberg-bad-two-coefficients-and-integral-whole-period-multipliers.md)在真实整E₂核用两向Iwahori迹得U²=2^(K−2)、Fr₂中心3U，补齐每个2^v u Fourier槽，第一奇偶转换保d(r)、χ₂和原ζ₆相位，p倍槽仍真零。宽六尖的两条单位三角恢复读全C±，经原三CM常数项得到实际special自由商中的J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀)) modp²；companion全部首p已并入真分子，非删迹零源。共同根仍先整行在I内/p再加全G★，原Ny离导数线未付。
+R1778真p^{2n} Baer/Cartan差和类数一给整j分裂迹两倍同余，含p|Dg_D；原三新型同N，复合惰奇槽全保，Sturm给p^{2n}≤4√B及R²∏(1+1/q)≫p^{4n}。排R=pR₀、R₀≤p^{1−η}的大p支，全部平方整除真隔离c_A；大R/非整j仍开。
 
-[本次完整前态](open-archive-2026-12-01-before-doubled-split-trace.md)逐字保全部旧摘要、条件、零支及归档链。
+R1777真整E₂核补齐全部2^v u Fourier槽，保d(r)/χ₂/ζ₆及p倍真零；两单位三角恢复给全C±及J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀))。companion首p并入原分子，whole仍I内/p再加全G★；真实Ny未证非零。
+
+[本次完整前态](open-archive-2026-12-01-before-CM-modular-degree-square.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1776以真Honda的Dwork全radical和同Norm η两真槽，补完hex r1。变化Gaussian/hex全部好坏惰p∤g_D时指定mark最高恰s_T、整j迫同源，好坏失败素积仍同除g_D；字面β/Teich未歧系数、全多p位与p|g_D/非整浅Tate保留在全文及前态。
 

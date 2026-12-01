@@ -4,13 +4,13 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：25cc1bceab970e291cd0718564be73f49f7a9da3**（2026-12-01 18:47:57 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：8f7c4d867ff5f37c55a6c5a4a0e8a01c4403f9ff**（2026-12-01 19:01:26 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
-最近真实pull **18:17:15至2da55d228fa74ac3e2c96b9af1d0d8f7b8ee87c5**；主46712929525/job142877079957与备用46712929613/job142877080930均同秒成功。完整实际日志分别读，两README相对e67a9ba3空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1817.md)。13242blobs/113013324B无超限MD；距前次23分7秒，下一实际≤19:17:15，18:45已请求双队列（仅请求，尚无新实际pull）。
+最近真实pull **18:54:48至56b95c3bd1989349f3b7f86a690c35db1058c21a**；主46718514642/job142897160292与备用46718514443/job142897159845（18:54:40至c20fe9ae）完整日志分别读。两README相对9040ed9e空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1854.md)。13258blobs/113282567B无超限MD；距前次37分25秒，下一实际≤19:54:48，约19:20提前请求。
 
 原生16:40在/dev/shm成功新partial clone后失联，无checkout/pull；17:44只读恢复时该目录也已消失，mkdir再遇executor key变更，后续clone未执行即unavailable。[最新记录](notes/2026-12-01-native-recovery-interruption-1744.md)。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-doubled-split-trace.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-CM-modular-degree-square.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局真单位与最高整层
 
@@ -20,19 +20,17 @@ R1769变化Gaussian/hex的全ψ轨B_D=原L值非零，固定分母后C′B_D/rad
 
 R1770原CM广义块rank2h+1≤n,h≤g−1，真两Γ3计数排全R单CM DVR；r_M=n,d₊2的whole仍≥g−3条D核，原period活跃与Ny/正p补未付。
 
-R1773原权二V_m⊗ν真H¹计2-spherical n、special n+1。E₂=5−Tr(Fr₂²)为even整迹极限，special0、spherical9−a₂²≠0、CM9；整核Λ2g/Rg。r_M=n时真实J/whole整核g，d₊2且杀D仍≥g−3整E₂零输入，正p补及Ny保持。
+R1773/74真权二计球形n、special n+1，E₂整核Λ2g/Rg；实际两邻迹与全SS配对付E₂非零Smith单位，不推period J平坦或类型整分。r_M=n,d₊2杀D后≥g−3真整核whole；literal H₁^{2p}清极与两Γ3母迹、全部β/2幂、正p补及G★保全文。
 
-R1774真D/反向D†满足2DD†=5−2^{−(v−2)}TrFr₂²，SS完美Hermitian与D单射给D†满，Λ/R非零Smith全单位，不推J平坦或整类型直分。真E₂Ω=0经literal H₁^{2p}清极得modp²的D†Θ0；同companion源以−1/(2j)、j≤m<p定两Γ3母迹，真V(16/z)三次迹保全部β/2幂及框。Z迹零、正p补、G★和Ny仍开。
-
-R1775真有限Honda图格经Conrad添末零ghost给x^q=px、y^q−py=p(β/p^ν)π^{1−t}x^p，q²点计数锁原W首退域，唯一上跳q−eδ−p。s_T>ν时真radical为同η平面；与单位跳比较已排Gaussian/hex r2，r1浅槽交给1776两坐标。
-
-R1776真Dwork两根穷尽1775实际Honda域radical；回读1743.8字面β幂及同Teich参数，hex r1两个非p槽不能同为p次幂，排最后s_T>ν。故变化Gaussian/hex好坏惰p∤g_D最高恰s_T，整j迫同源，全部异常素积仍同除g_D；所有未歧系数/原mark见全文与前态，p|g_D、非整浅Tate仍开。
+R1775/76实际有限Honda q²点给原W首退域与跳q−eδ−p；Dwork全radical和同Norm η两非p真槽补完hex r1。变化Gaussian/hex好坏惰p∤g_D最高恰s_T，整j迫同源。字面β幂/Teich未歧系数、hex多p位、所有原mark和不同F量词保全文；p|g_D/非整浅Tate仍需继续。
 
 [R1777](results/R1777-original-Steinberg-bad-two-coefficients-and-integral-whole-period-multipliers.md)在真实整E₂核用两向Iwahori迹得U²=2^(K−2)、Fr₂中心3U，补齐每个2^v u Fourier槽，第一奇偶转换保d(r)、χ₂和原ζ₆相位，p倍槽仍真零。宽六尖的两条单位三角恢复读全C±，经原三CM常数项得到实际special自由商中的J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀)) modp²；companion全部首p已并入真分子，非删迹零源。共同根仍先整行在I内/p再加全G★，原Ny离导数线未付。
 
 [R1778](results/R1778-original-doubled-split-trace-congruence-and-square-Sturm-window.md)对整j、给定F[p^n]≅A_D[p^n]的Gaussian/hex全部惰p>37，允许p|Dg_D。真有限Honda在p^{2n}的三重Baer和及β↦−β杀Cartan差，h(K)=1迫分裂好素迹模p^{2n}相同；三条原新型同水平N、全坏Euler项相同。自扭半和的复合惰奇槽逐项保留，真首差Sturm给p^{2n}≤4√B(N)，故R²∏(1+1/q)≫p^{4n}，排R=pR₀且R₀≤p^{1−η}的大p支。全部此类p^{2n}之积还同除真实Hecke隔离整数c_A，未将它冒作模次数；一般大R与非整j仍开。
 
-O1原Γ₋高重零/Ny留1780；global原Gaussian D留1779；O2真实c_A与模次数/adjoint-L比较留1781。下一自由号1782。
+[R1781](results/R1781-original-square-CM-modular-degree-and-ray-trace-content.md)将1778真自扭半和置原整新型商，给阶恰p^{2n}类；ARS在p∤N把同余指数等同椭圆参数化次数。完整Rankin展开、原全ψ²轨与Manin/同源p单位逐因子给vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，2/3补因子保留且p>37为单位。故好惰标记满足2n≤右侧，p∥g_D迫某原q|R且q≥2p−1。不同F的全部p^{2n}积同除g_D E_D，联合界Gaussian R^{5/4}log、hex D₁^{7/6}D₂^{4/3}log；p|D不套ARS，非整j及一般例外仍开。
+
+O1的1780两Abel乘子/双Smith已成待root发布，新的47/59/83 special三行minor公开探针待触发；global原Gaussian D留1779；O2的primitive adjoint Selmer/三倍精度留1782。下一自由号1783。
 
 ## O1/O4：真实whole、负超平面和下一位
 
