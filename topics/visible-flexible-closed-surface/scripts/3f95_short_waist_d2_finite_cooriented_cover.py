@@ -142,6 +142,7 @@ def marked_chord(xs,ys):
 def main(o):
     if o.angles<256 or o.angles%2 or o.split<1 or o.depth<0:raise ValueError('bad grid')
     xs,ys,material,tag=read_graph(o)
+    tight='released_height' in json.loads((o.patch/'graph.json').read_text())
     bank=B.AngularBoxes(o.angles,40)
     normalizer=1-(G.N.M.E.PI*160/o.angles).square()/2
     if normalizer.l<=0:raise ValueError('angular coverage')
@@ -151,6 +152,7 @@ def main(o):
         raise ValueError('material or identifiable marker chord margin')
     expected_width=sum(row[-1]-row[0] for row in xs)
     identity=[tag,o.expected,o.expected_band,str(tube),str(diameter),str(o.goal),G.digest(__file__)]
+    if tight:identity+=['normal-and-rotated-wall-v1',G.digest(old.__file__)]
     restart=None
     if o.resume is not None:
         saved=json.loads(o.resume.read_text())
@@ -177,7 +179,7 @@ def main(o):
         mid=(l+r)/2;t=rat((mid-left)/width);box=G.S.box((l-left)/width,(r-left)/width)
         marked=j==4 and l<Q(13,120) and r>Q(7,120)
         cell=graph_jets(geom_data,box,j,l,r)
-        vals=old.geom([[q] for q in cell],I(0),marked)
+        vals=old.geom([[q] for q in cell],I(0),marked,tight=tight)
         er,gr,de,dg=C.metric(target,j,l,r);em,gm,*_=C.metric(target,j,mid,mid)
         e,g,ed,gd,ec,gc=[I(z.l,z.h) for z in (er,gr,de,dg,em,gm)]
         w=G.S.box(l-mid,r-mid)
