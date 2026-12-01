@@ -60,6 +60,29 @@ def cells_for(a):
                 append(d*(z-prev),jet,target);prev=z;jet=target
         else:raise ValueError('Expected [a,width] or an interior [a,width,blend,rounding]')
         last=edge
+    if getattr(a,'exit_jets',None):
+        jets=json.loads(a.exit_jets)
+        if len(jets)!=len(terminals) or any(len(row)!=2 for row in jets) or any(jets[-1]):raise ValueError('Exterior metric must retain its own two-jet')
+        index=1+4*a.cycles;previous=(Q(0),Q(0))
+        for piece,current in zip(terminals,jets,strict=True):
+            current=tuple(Q(str(z)) for z in current);count=3 if len(piece)==4 else 1
+            if any(previous+current):
+                x0=cells[index][0];span=cells[index+count-1][1]-x0
+                # The unique quintic with zero values and the requested first
+                # and second derivative increments at both ends, restricted
+                # exactly to the existing smaller Bernstein cells.
+                import math
+                raw=[Q(0),span*previous[0]/5,2*span*previous[0]/5+span**2*previous[1]/20,-2*span*current[0]/5+span**2*current[1]/20,-span*current[0]/5,Q(0)]
+                der=[5*(b-a)/span for a,b in zip(raw,raw[1:])];der2=[4*(b-a)/span for a,b in zip(der,der[1:])]
+                def at(x):
+                    z=(x-x0)/span
+                    return [sum(v*math.comb(len(arr)-1,j)*z**j*(1-z)**(len(arr)-1-j) for j,v in enumerate(arr)) for arr in (raw,der,der2)]
+                for j in range(index,index+count):
+                    l,r,coef=cells[j];v,d,dd=at(l);b,e,ee=at(r);delta=r-l
+                    change=[v,v+delta*d/5,v+2*delta*d/5+delta**2*dd/20,b-2*delta*e/5+delta**2*ee/20,b-delta*e/5,b]
+                    cells[j]=(l,r,[old+extra for old,extra in zip(coef,change,strict=True)])
+                    if min(cells[j][2])<=0:raise ValueError('No positive Bernstein enclosure on the perturbed metric')
+            index+=count;previous=current
     return cells
 
 class Annulus(PhysicalAnnulus):
@@ -97,6 +120,7 @@ def main():
     for name,default in [('high',1.5),('ratio',17),('top',.9),('bottom',.18),('fall',1.0),('rise',2.7),('connector',7.)]:
         p.add_argument('--'+name,type=float,default=default)
     p.add_argument('--exit-cells',help='JSON array of [terminal a, log-width]. The last terminal is the original regular two-jet.')
+    p.add_argument('--exit-jets',help='Optional increments in [a prime, a double prime] at each exit control endpoint. Exterior stays fixed.')
     p.add_argument('--guard',type=Path,help='Original positive-domain Newton source from commit 46fe93d4b')
     p.add_argument('--outer',default='0.00001');p.add_argument('--cycles',type=int,default=10)
     p.add_argument('--modes',type=int,default=24);p.add_argument('--angles',type=int,default=256)

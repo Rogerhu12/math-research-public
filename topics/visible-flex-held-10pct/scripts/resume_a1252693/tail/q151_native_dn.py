@@ -25,9 +25,16 @@ from twofold_micro_native import CONFIG,GRAPH,GEOMETRY,SCRIPTS,R,W,data,native,o
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     for k in ['work','chord','factory','template','annulus','history']:parser.add_argument('--'+k,type=Path,required=True)
+    parser.add_argument('--depth-port',type=Path,help='Same physical metric with a longer original stable graph')
+    parser.add_argument('--export-first-batch',action='store_true',help='Finish at the original first saved Newton iterate for the binary all-node solver')
     args=parser.parse_args();work=args.work.resolve();work.mkdir(parents=True);events=work/'events';events.mkdir()
     cfg=native.read(data(args.template,'design.json',CONFIG));graph_file=data(args.template,'graph.json.gz',GRAPH)
     data(args.template,'geometry.json',GEOMETRY);port=native.read(graph_file.parent/'linear-port.json')
+    if args.depth_port:
+        refined=native.read(args.depth_port);graph_file=args.depth_port.with_name('graph.json.gz')
+        if not (refined['config_sha256']==CONFIG and refined['original_graph_sha256']==GRAPH and refined['graph_sha256']==digest(graph_file) and refined['modes']==24 and 8<refined['depth']<=32 and refined['linear_far']==cfg['linearFar'] and refined['steps']==cfg['linearSteps'] and refined['stages']==144*refined['depth']):raise ValueError('Refined graph does not have the same physical metric and far field')
+        port=refined;cfg['depth']=refined['depth']
+    depth=cfg['depth'];stage_count=144*depth
     report=native.read(args.history);field_sha=digest(args.annulus)
     saved=next(x for x in report['history'] if x.get('field_sha256')==field_sha and x.get('accepted') and x.get('modes')==24)
     with np.load(args.annulus) as ds:
@@ -38,6 +45,7 @@ def main():
     target=U*R*w
     source=dict(annulus_sha256=field_sha,annulus_geometry=saved['metric'],annulus_scale=saved['scale'],normalized_U=U.tolist(),
                 h=h,physical_ri=R*h,physical_w=w,computational_H=target.tolist(),height_physical=(h*target).tolist(),template=CONFIG,graph=GRAPH)
+    if args.depth_port:source.update(physical_depth=depth,stage_count=stage_count,depth_graph_sha256=port['graph_sha256'])
     native.dump(work/'binding.json',source)
     packed=json.loads(gzip.decompress(graph_file.read_bytes()));graph=work/'graph.json'
     native.dump(graph,{k:[np.frombuffer(base64.b64decode(row),dtype='<f8').tolist() for row in packed[k]] for k in ['graphs','gains']})
@@ -52,6 +60,10 @@ physical.parameters={...physical.parameters,constructor:'q151_original_deep_DN_u
     # The ready-only linear derivative probe must have the same dimensionless
     # height under uniform length units as in the reference-radius test.
     s=once(s,'q=1e-18;node[j]=q','q=1e-18*cfg.physicalSlopeFactor;node[j]=q')
+    s=once(s,'for(let n=0;n<1152;n++)','for(let n=0;n<dn.tail.cells.length;n++)')
+    if args.export_first_batch:
+        needle="console.log(JSON.stringify({event:'saved_original_iteration',folder:dir}));"
+        s=once(s,needle,needle+"process.exit(0);")
     worker.write_text('import {scaledMicroTail} from '+json.dumps((Q20/'threefold_micro_scale.mjs').as_uri())+';\n'+s)
     ext=work/'native-source-template';shutil.copytree(SCRIPTS/'resume_n4_tail/native_extended',ext)
     cpp=ext/'frozen_flow_production.cpp';cpp.write_text(once(cpp.read_text(),'!(c.floor==.1||c.floor==.05)','c.floor!=.01'))
@@ -67,7 +79,7 @@ physical.parameters={...physical.parameters,constructor:'q151_original_deep_DN_u
     for k in ('LD_LIBRARY_PATH','LD_PRELOAD'):env.pop(k,None)
     with subprocess.Popen(['node','--max-old-space-size=3800',ns/'scripts/950f-tail-stage-port-v3.mjs',run],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
         ready=json.loads(proc.stdout.readline());native.dump(work/'ready.json',ready)
-        assert ready['parameters']['depth']==1152 and ready['parameters']['physicalDepth']==8
+        assert ready['parameters']['depth']==stage_count and ready['parameters']['physicalDepth']==depth
         assert abs(ready['cut']['radius']/R-1)<1e-13 and abs(ready['cut']['backgroundSlope']/w-1)<5e-13
         assert np.max(abs(np.array(ready['linearSlope'])-np.array(port['D']))/np.maximum(1,abs(np.array(port['D']))))<1e-9
         req=dict(height=target.tolist(),jacobian=True,audit=True);print('physical U2',U[0],'uniform H2',target[0],flush=True)
@@ -75,11 +87,16 @@ physical.parameters={...physical.parameters,constructor:'q151_original_deep_DN_u
         while True:
             resp=json.loads(proc.stdout.readline())
             if resp.get('event')!='saved_original_iteration':break
+            if args.export_first_batch:
+                proc.wait(timeout=45);assert proc.returncode==0
+                files=work/'native-fields';required=[files/'static-template.bin',files/'static-metadata.json.gz',files/'0001-jac-output.bin',files/'0001-jac-record.json',events/'newton-001-000/packet.json.gz']
+                assert all(f.is_file() for f in required)
+                native.dump(work/'initial-export.json',dict(field=field_sha,physical_depth=depth,stages=stage_count,files={str(f.relative_to(work)):digest(f) for f in required}));return
         packet=work/'response.json.gz';packet.write_bytes(gzip.compress(json.dumps(dict(source=source,request=req,response=resp),separators=(',',':'),allow_nan=False).encode(),mtime=0))
         result=dict(converged=resp.get('converged'),metric=saved['metric'],scale=saved['scale'],field=field_sha,packet=digest(packet),residual=resp.get('residual'),error=resp.get('error'),A=resp.get('minA'),D=resp.get('minD'))
         try:
             cp=resp['checkpoint'];ys=np.asarray(cp['states'],dtype=np.float64);js=np.asarray(resp['heightJetJacobian'],dtype=np.float64).reshape(74,24)
-            result['verified']=bool(result['converged'] and ys.shape==(1153,48) and np.isfinite(ys).all() and cp['cutHeight']==req['height'] and np.isfinite(js).all() and max(resp['blocks'].values())==result['residual']<1e-9 and min(result['A'],result['D'],resp['audit']['minD'])>0)
+            result['verified']=bool(result['converged'] and ys.shape==(stage_count+1,48) and np.isfinite(ys).all() and cp['cutHeight']==req['height'] and np.isfinite(js).all() and max(resp['blocks'].values())==result['residual']<1e-9 and min(result['A'],result['D'],resp['audit']['minD'])>0)
             if result['verified']:
                 j=resp['jets'];p=np.r_[j['meanSlopeCorrection'],j['slope']]/w;J=R*np.vstack([js[48],js[:24]])
                 second=(np.r_[j['meanSecondCorrection'],j['second']]/h)
