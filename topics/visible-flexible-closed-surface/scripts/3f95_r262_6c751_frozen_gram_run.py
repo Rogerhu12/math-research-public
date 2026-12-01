@@ -1,4 +1,4 @@
-"""Select three actual whole-family steps, then bound their complete initial diameter."""
+"""Replay the source-bound R453 field and compare it with its frozen initial metric."""
 import argparse
 import json
 import os
@@ -35,6 +35,12 @@ class Run(P.Run):
             self.execute(label,[self.python,'-u',str(self.source/name),*map(str,argv)],report=False)
         run('actual-exterior-16','3f95_short_waist_cooriented_full_xyz.py','--spans',16,
             '--degree',13,'--steps',8,'--rad',33,'--angles',74,'--out',exterior)
+        # A second hosted-CPU family produces a different genuine exterior in five seconds.
+        # Reject it before spending several minutes solving for the three registered updates.
+        native_archive=P.B.digest(exterior)
+        print(json.dumps(dict(stage='R453-native-before-three-steps',archive=native_archive)),flush=True)
+        if native_archive!='ad723dcf526ca963ad34e5c0d4090e916e42d93f0922e2bdd4dc40d4446d13e0':
+            raise ValueError('the current native replay differs from the registered R453 exterior')
         run('actual-r447-reference','3f95_root_r447_complete_family.py','--parent',exterior,'--reference-out',ref)
         run('actual-r447-six','3f95_root_r447_complete_family.py','--parent',exterior,'--fixture-reference',ref)
         factory=self.source/'3f95_root_r447_complete_family.py'
