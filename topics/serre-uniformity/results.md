@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原坏p中心值与同一挠轨高权单位的精确比较**：[R1640](results/R1640-original-ramified-central-value-and-the-same-torsion-orbit.md)s3同一p挠轨的二次加权Dlog和给坏模型真中心值的整收敛式(4)，满导子pf、ρ微分/实周期及同Pg归一全保。首层L_*≡−(ϖ^((p²−1)/2)/√−p)L_g，单位由真挠点固定、平方≡−1；故原B的同一Robert真单位可直接读坏p中心值。中心单位才给Sel=0/实际非pth；中心零或正赋值支仍保，未靠复高L非零排除。
+
 - **原深度三唯一分歧跳与同挠域的高权Robert单位**：[R1639](results/R1639-original-depth-three-ramification-and-the-high-weight-Robert-unit.md)s3用圆分二扭A_g=A_*^(−p)保同D，原V角色为χ_g^a、a=(p²+1)/2。实际反号点深度1/2给原Kummer唯一上下跳a；同一Teich参数把Artin精确读作Γη(a⁻¹D_a)。满导子Robert真单位读非零高权代数L_g，阶乘先在特征零真消。L_g为p单位才迫原c=t=0/w*=+1及实际B非pth残值；Sel非零或w*=−1迫L_g正赋值，未排正赋值支。
 
 - **原虚单位的双向Selmer延拓、严格类群及满导子单位**：[R1638](results/R1638-original-virtual-units-strict-class-group-and-prescribed-Selmer-localization.md)同原D与η，允许B赋值的虚单位余数和Λ_B全零恰可由普通Selmer实现η_p并在指定B零；严格核是原Δ自然型Cl(D)商。dim Sel=c+t及dim loc_B=c−c_B+t−t_B全付，(-1)^(c+t)=w*=−sgn𝒟不假Sha有限。s4满变量导子Robert单位给真L值读取(5)，L为p单位则c=t=0且实际B有非pth残值；零/正赋值支及s3/≥5保留，尚无指定普通行必非零。
