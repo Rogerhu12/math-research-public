@@ -88,6 +88,10 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [真法球中心与闭网格全覆盖](results/R940B11-a-normal-ball-center-certifying-coverage-of-a-closed-physical-triangulation.md)：已知独立全reach下，旧三角方差管界配合法球中心的精确mod2绕数1，若法投影漏一点则穿过punctured M的H2=0，与绕数矛盾，故onto而Dwhole≤Dvertex+2ε。近似点误差δ、中心δo均明扣，整数射线避退化并严格判交。不重证明旧三角ε，也不能拿目标reach自举其D；下一B0实际同job给条件证与待补节点误差。
 
+[整材标量与多轴真转架](results/R940B11-two-material-gradient-branches-for-a-bending-frame-on-the-entire-surface.md)：Y=C(u)+Q(u)(X−q)，C′=Qq′两阶链同一位置；固定真实u值时Gram误差rank1式zzᵀ−S给最优|λmin S|，各η完整椭圆∩两SOC分支、同一du多相相交，但global u仍须积分实现。整闭纬混合g给有源bias面积积分条件；单框在严格保源g且完整正则闭纬避轴的带上只一刚动，后续全XYZ不在排除内。非交换m轴真3^m频及sinc原函数/端弦无数值积分误差，零频连续；球谐logistic u全材闭合、可只锁真两端值而释放其一二导。全g/reach/严幅仍需同实际新族验证。
+
+完整续80547698：固定源g且各时刚性开片/正则闭纬稠密的连续单框族，signed II的时间连续性推出整连通曲面单一刚动，严格限所列假设。真正双坐标速度平面rank2时点最小误差=max(0,||nᵀT||²−1)，所有可达Gram由O(2)与正平方根明确参数化；全局两势仍须可积，同一物理两jet/曲率/球不省。B0新双非同轴空间场据此继续。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

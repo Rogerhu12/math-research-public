@@ -276,3 +276,7 @@
 - [任何共同度量的四切向方向对偶](https://github.com/Rogerhu12/math-research-public/blob/main/topics/visible-flex-new-mechanism/results/R938-four-tangent-directions-determine-the-obstruction-to-any-common-material-metric.md)：精确点障碍、全局严格裕度选择、真实四帧同步修形。
 
 - [从真法球中心和闭顶点循环覆盖完整初像](results/R940B11-a-normal-ball-center-certifying-coverage-of-a-closed-physical-triangulation.md)：模二绕数使法投影onto，输出整D上界；reach和点误差分别必要。
+
+- [整材可积梯度、同一误差的两凸分支和真多轴转架](results/R940B11-two-material-gradient-branches-for-a-bending-frame-on-the-entire-surface.md)：完整位置两jet、全闭纬条件、精确有限Fourier原函数及实际端弦；保留全空间修形。
+
+- 同文续完整连续单框刚性及两独立材料速度的全部点度量解，双全局势另求。
