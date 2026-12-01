@@ -1,0 +1,156 @@
+{
+  "schema": "completed-run68-run82-reproducible-report-retirement-v1",
+  "run_number": 82,
+  "repository": "Rogerhu12/math-research-public",
+  "basis": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+  "scope": "Original scientific PID 2893 naturally returned 0 after all 18 fit stages, three complete frozen 17/33/65 evaluations and all 3x69 terminal phases with 21 whole meshes. Full true initial metric residuals were .96-.98; curvature and normal-chord requirements and the continuous simple-root certificate failed. No closed isometric family or continuous global reach was certified. The complete original terminal remains unchanged.",
+  "original_scientific_source_commit": "91757a24c78b49cc1f00ae27bea4a05404efcf36",
+  "original_complete_request": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run82-entire-periodic-temporal-lips-request.json",
+    "bytes": 27589,
+    "git_blob_sha": "3845101b7ba0827f40958f855371d0f700266b86",
+    "sha256": "eddc897cfa618606d1215463cbb301662e1e0a40e736564598ca2c3a4aa8a40b"
+  },
+  "original_complete_parameters": {
+    "role": "parameters",
+    "name": "ruled-entire-periodic-temporal-lip-design-v1.json",
+    "path": "topics/visible-flex-larger-amplitude/computations/ruled-entire-periodic-temporal-lip-design-v1.json",
+    "bytes": 4651,
+    "sha256": "6f3ae0939a70bd1b4d5dcc6e00c147f262d18601b9523f6950d312cb76f02fda",
+    "git_blob_sha": "137a93410680162c4f7ca7d3daa6aae0e3dfd2e6"
+  },
+  "complete_generation_inventory": {
+    "file": "original_complete_request above",
+    "actual_inventory_entries": 27,
+    "including_request": 28,
+    "inventory_definition": "Every complete path/bytes/Git/SHA object under scientific_inputs and control_only, deduplicated by full path, plus the complete request. All are retained at current main and original S.",
+    "current_and_fixed_whole_request_identical": true,
+    "current_and_fixed_source_policy": "Every current source/parameter/request has the original fixed complete identity. No source or parameter is retired; no version exception is needed."
+  },
+  "actual_terminal": {
+    "id": 46219235403,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "91757a24c78b49cc1f00ae27bea4a05404efcf36",
+    "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46219235403",
+    "official_created_at": "2026-11-29T03:11:43Z",
+    "official_updated_at": "2026-11-29T04:09:25Z",
+    "jobs": [
+      {
+        "id": 141210052157,
+        "name": "finite_amplitude",
+        "status": "completed",
+        "conclusion": "success",
+        "scientific_step": {
+          "name": "Fit both entire periodic moving lips against the actual fixed Cartesian initial metric",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 2893,
+          "worker_exit": 0,
+          "started_utc": "2026-11-29T03:12:05Z",
+          "returned_utc": "2026-11-29T04:09:19Z"
+        }
+      }
+    ]
+  },
+  "retained_original_conclusion": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-R848-run82-natural-terminal-results-and-identities.json",
+    "bytes": 5039,
+    "git_blob_sha": "83f9852c8c172d8ad8b0cabc370c9f4bb9663472",
+    "sha256": "ed8a9271ca560eca26b327440e07b46df265c24d5ea1815724cfd055a84f5229"
+  },
+  "outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run82-entire-periodic-temporal-lips-46219235403-1.json",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 69920,
+        "git_blob_sha": "3ec30a060849535f934c2ba4636a62fa09bd786f",
+        "sha256": "7e11da3553e6c19928c73b78f10fd53fb5b78493363b1cf9031e538df3dbbd93"
+      },
+      "original": {
+        "commit": "3bd298cb4abfeb025466107abdb0fcc101493429",
+        "bytes": 99831,
+        "git_blob_sha": "44d8dd462e4f610be4968ec9db0697336a8d264f",
+        "sha256": "f543c95620964952a652b4dbf9c1518d7e62f5ffec23ecb701ff3a78ed1b45e9"
+      }
+    }
+  ],
+  "full_scientific_reproduction": {
+    "requires_scientific_execution": true,
+    "executed_in_this_retirement": false,
+    "source_commit": "91757a24c78b49cc1f00ae27bea4a05404efcf36",
+    "independent_checkout": [
+      "git",
+      "worktree",
+      "add",
+      "--detach",
+      "<NEW_SOURCE_CHECKOUT>",
+      "91757a24c78b49cc1f00ae27bea4a05404efcf36"
+    ],
+    "working_directory": "<NEW_SOURCE_CHECKOUT>",
+    "argv": [
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_shell_phase.py",
+        "--params",
+        "topics/visible-flex-larger-amplitude/computations/ruled-entire-periodic-temporal-lip-design-v1.json",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+      ]
+    ],
+    "environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "PYTHONPATH": "topics/visible-flex-larger-amplitude/scripts/resume_20261129:topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+    },
+    "python": "3.12.14",
+    "dependencies": [
+      "numpy==2.2.6",
+      "scipy==1.15.3"
+    ],
+    "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+    "actual_original_numeric_versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "full_budget_authority": {
+      "request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run82-entire-periodic-temporal-lips-request.json",
+        "bytes": 27589,
+        "git_blob_sha": "3845101b7ba0827f40958f855371d0f700266b86",
+        "sha256": "eddc897cfa618606d1215463cbb301662e1e0a40e736564598ca2c3a4aa8a40b"
+      },
+      "parameters": {
+        "role": "parameters",
+        "name": "ruled-entire-periodic-temporal-lip-design-v1.json",
+        "path": "topics/visible-flex-larger-amplitude/computations/ruled-entire-periodic-temporal-lip-design-v1.json",
+        "bytes": 4651,
+        "sha256": "6f3ae0939a70bd1b4d5dcc6e00c147f262d18601b9523f6950d312cb76f02fda",
+        "git_blob_sha": "137a93410680162c4f7ca7d3daa6aae0e3dfd2e6"
+      }
+    },
+    "budget_policy": "Keep the complete original source, parameters, arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. Reproduction is optional future public scientific work, not a retirement admission gate.",
+    "numerical_inputs": "Only complete original source and parameters. Analytical initial data, random starts and every same-invocation subsequent state are generated by the original programs. No previous fitted numerical file, old report, predecessor checkpoint or expiring artifact is required.",
+    "observation_identity": "Original PID, UTC, exceptions and exact report bytes are recovered from fixed whole Git history. Future public reproduction has its own genuine run, attempt, PID and UTC; never spoof the historical runtime bindings.",
+    "public_execution": "Scientific reproduction, if requested later, runs only on the actual public GitHub Actions runner with its real GITHUB_ACTIONS/GITHUB_REPOSITORY/run/attempt and immediate checked README pull."
+  },
+  "whole_history_recovery": {
+    "variants": "original = complete actual scientific-return observation at its fixed original publication; current = complete selected representation at the fixed basis.",
+    "method": "Fetch the selected entry's exact commit, authenticate commit:path and metadata size, then recover the complete Git blob to an exclusive new file with full byte/SHA256/Git checks. No artifact or scientific replay is required.",
+    "retained_pointers": "The existing unchanged terminal JSON Pointers resolve against the restored full original primary report. Current representation is separately recoverable."
+  },
+  "protected": "Every complete original source, parameter, terminal conclusion, proof, scientific raw NPZ/mesh/state and real active/prepared/unknown recovery parent remains unchanged. Only the single named ended derivative observation is selected.",
+  "input_lineage_clarification": "The original request's numeric_environment_parent mentions older R780 only as numerical-stack/source history. Actual frozen inputs and argv consist solely of this complete source set and parameters; there is no R780 numerical parent or archive dependency."
+}
