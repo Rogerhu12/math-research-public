@@ -354,3 +354,12 @@ F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωx
 根实际读job142753612983全部三TRUE_PROJECTIVE_CENTERLINE行、ARCHIVED_H88_FINAL_SCIENCE_NS与NEW_FEE、官方上传。H90run46678680669/head4c038bdd…/15:41:15正常结束，官15505469314/192491B/SHA0761c000f6c20d356487d0c3e9b81df6ea9f66d2d90ef904c3dcc2160fffb4cb。note136f每一采样/whole半径、分数与次数逐项相符，0/9/4不能相加当单族；9/4改善自己的新设计起态非改善H88原态。最强sample材>.3不等严整D材达标，真κ严重失控。
 
 H88官方原费474343872812ns由同不可变archive实际读取，itemized474343865371+closing7441，旧末stdout474343761233非final。代理261bfa追加稿基于旧首段会回退根此前的有向显示舍入修复；根实读当前main263fa91054c6ceab2225f8608b7a6fa049cdeeed，仅追加新closing段，保守reach≥.23685161/diam≤2.29347684及全部原结论逐字不变。恢复旧费不另收科学费。
+
+
+## 2026-12-01 — 整转真15新物理步，最坏点进内时段，两严格幅保留
+
+<!-- reviewed-publication-key: r938-fifteen-actual-normal-line-updates-and-the-remaining-interior-extrema -->
+
+根实际读job142701150103的R938_ROLLING_NORMAL_INITIAL及RETURN全部JSON、官方上传。run46664084310/head59c9ce81…，官15503327149/81303B/SHAbd5d7eb0d49afe5a1fa433070f0e04c65775e3fb8cd1744477a35f9493b9bd07。note74c941逐项和原返回一致，真15/159/30且15次都至少改善一全有限峰而其余不过比较容差，独占2051585148398ns；不能重算原20作新成绩。
+
+完整顺序map SHA dfea9fbdeeeff5bd19c9b92a749547ba1b3b8f473e8e55a569e5fe18479dfef1、τ.060、同两全网及双序短材弦；原几何峰t1，新κ/g在.744、ball在.81。端预算17326763729326197589898270052141/10384593717069655257060992658440192和材/整像完整分数由本次同一场严格回读，两旗true及D0上3/5；有限两网0重合不当全嵌入/全时reach。后继从真15完整位置接两个正伸方向与真实法向空间压缩，而非沿像改标签冒曲率改善。

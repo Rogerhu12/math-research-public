@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 15:59:57 UTC / 63621cbb12d5c2b45fde5eed1682bb3df9bbcebb**。
-私库最近实际终端 pull 为 **2026-12-01 15:59:57 UTC / fad7a7c0326da004c9e88b819c582ac891aaa7b3**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 16:00:01 UTC / 80bd30e52082aa23df4a33c072ab1eb2147b92ff**。
+私库最近实际终端 pull 为 **2026-12-01 16:00:01 UTC / 33596abd7713325eb24f8995e272a20551d731a2**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -59,7 +59,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 
-[整转空间又真20](notes/2026-12-01-r938-twenty-spatial-updates-and-the-terminal-contact-of-the-translating-sphere.md) 46633042358/15482702033，20/20/48、新2001460303281ns、q c6ac94cb…，原20另保。新两网起η.931865/κτ5.17681/球3.60596，末.784943@.806/3.030007@1/3.013503@1，无重合；末位移严0，材≥.21538749/像≥.08430253/D0≤.600仍原真界，τ.060。接实t1两坏点和双序伙伴的法向单调空间步，修.806正伸，全g/厚开。
+[整转法向真15](notes/2026-12-01-r938-fifteen-normal-changes-of-the-translating-sphere-and-the-remaining-interior-extrema.md) 46664084310/15503327149，15/159/30，新2051585148398ns，真15maps dfea9fbd…；η.785004@.744/κτ3.052585@.744/球3.004518@.81，0重合。整D≤.600、真材≥.3D及像>0仍有向保，τ.060；旧20完整q/费保原note。接实际两拉伸1.365798/1.785004与不同κ/球伙伴共同真XYZ，全g/厚开。
 
 ## R938独立螺旋g：真实101及两种时间场
 
