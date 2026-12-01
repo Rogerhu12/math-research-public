@@ -33,7 +33,11 @@ def main():
     p.add_argument("--data",type=Path,required=True)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--center-boxes",type=int,default=1024)
+    p.add_argument("--threshold",type=Q,default=Q(999,10**9),
+                   help="Positive rational target for optional chart weighting and radial subdivision.")
     args=p.parse_args()
+    if args.threshold <= 0:
+        p.error("--threshold must be positive")
     started=time.monotonic()
     with np.load(args.data,allow_pickle=False) as z:
         data={k:z[k] for k in z.files}
@@ -48,7 +52,7 @@ def main():
     center_s=sum(a*b for a,b in zip([Q(15,8)/width,Q(2),width/4],center_norms[0]))
     center_psi=sum(a*b for a,b in zip([Q(1),Q(2,5)*width,width**2/20],center_norms[1]))
     maximum=Q(0);raw_max=Q(0);lift_max=Q(0);worst=None
-    failed=0;leaves=0;threshold=Q(999,10**9);first=[]
+    failed=0;leaves=0;threshold=args.threshold;first=[]
     weighted_spans=[];chart_degree=96
     for i in range(len(knots)-1):
         left,right=map(frac,knots[i:i+2]);h=right-left

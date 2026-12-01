@@ -28,8 +28,10 @@ def restore(source, packet, path):
         install(packet.parent / "regular-port-48.json")
     meta, obj, flow, sol = read_field(source, packet)
     obj.initial(sol.p)
-    receipt = json.loads((path.parent / "representation.json").read_text())
+    binding = path.parent / "tensor-binding.json"
+    receipt = json.loads((binding if binding.is_file() else path.parent / "representation.json").read_text())
     assert (receipt["tensor_sha256"], receipt["source_raw_sha256"]) == (digest(path), meta["raw_sha256"])
+    assert receipt["source_physical_sha256"] == meta["quintic_sha256"]
     tensor = CartesianTensor.__new__(CartesianTensor)
     with np.load(path) as data:
         assert np.array_equal(obj._core.coefficients, data["core_coefficients"])

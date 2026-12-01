@@ -121,11 +121,18 @@ def reconstruct(args):
         extra.append("--bounded-development")
     if meta["modes"] > 24:
         extra.extend(["--extended-port", args.packet.parent / "regular-port-48.json"])
-    run_script(Path(__file__).with_name("prepare_stage.py"), *extra, "--source", args.source, "--packet", args.packet,
-               "--out", shoulder, "--max-frequency", args.spectrum, "--angular", args.angles,
-               "--radial", args.samples)
     tensor = shoulder / "tensor.npz"
-    provenance = json.loads((shoulder / "provenance.json").read_text())
+    if args.field_only:
+        run_script(Path(__file__).with_name("verify_tensor.py"), "--source", args.source,
+                   "--packet", args.packet, "--tensor", tensor, "--spectrum", args.spectrum,
+                   "--splits", args.splits, "--angular", args.angles)
+        provenance_file = shoulder / "bound-provenance.json"
+    else:
+        run_script(Path(__file__).with_name("prepare_stage.py"), *extra, "--source", args.source, "--packet", args.packet,
+                   "--out", shoulder, "--max-frequency", args.spectrum, "--angular", args.angles,
+                   "--radial", args.samples)
+        provenance_file = shoulder / "provenance.json"
+    provenance = json.loads(provenance_file.read_text())
     assert provenance["raw_sha256"] == meta["raw_sha256"]
     assert provenance["physical_sha256"] == meta["quintic_sha256"]
     modes = np.arange(1, args.spectrum + 1, 2)
@@ -149,20 +156,24 @@ def reconstruct(args):
                "--disk", fit_source, "--angular", args.spectrum, "--radial", args.fit_degree,
                "--order", 8, "--out", args.out)
     basis = args.out / "cartesian-cap-basis.npz"
-    run_script(CAP / "regular_tensor_certificate.py", "--tensor", tensor,
+    cap_check = Path(__file__).with_name("tiled_cap.py") if args.field_only else CAP / "regular_tensor_certificate.py"
+    run_script(cap_check, "--tensor", tensor,
                "--capstate", field, "--base", basis, "--out", args.out)
     polys, match = polynomials(tensor, field, basis)
     pole = estimates(polys, spec.radius, spec.slope, Fraction(1, 10**9), Fraction(1, 10**5))
     cap = json.loads((args.out / "continuous-cartesian-cap.json").read_text())
-    shoulder_rep = json.loads((shoulder / "representation.json").read_text())
     result = dict(modes=meta["modes"], raw=meta["raw_sha256"], tensor=digest(tensor),
                   cap_basis=digest(basis), exact_twojet=match["exact_common_cartesian_twojet"],
-                  shoulder_sampled=shoulder_rep["maxima"]["metric_l1"],
                   cap_continuous=cap["continuous_relative_metric_operator_error"],
                   flattened_pole_continuous=pole["full_local_metric"],
-                  shoulder_sample_radial=shoulder_rep["radial_samples"],
-                  shoulder_sample_angular=shoulder_rep["angular_samples"],
                   pole_detail=pole)
+    if args.field_only:
+        result["shoulder_field_binding"] = digest(shoulder / "tensor-binding.json")
+    else:
+        shoulder_rep = json.loads((shoulder / "representation.json").read_text())
+        result.update(shoulder_sampled=shoulder_rep["maxima"]["metric_l1"],
+                      shoulder_sample_radial=shoulder_rep["radial_samples"],
+                      shoulder_sample_angular=shoulder_rep["angular_samples"])
     write(args.out / "whole-stage.json", result)
     print(json.dumps(result), flush=True)
 
@@ -193,6 +204,8 @@ def main():
     whole.add_argument("--fit-degree", type=int, default=24)
     whole.add_argument("--splits", type=int, default=1)
     whole.add_argument("--bounded-development", action="store_true")
+    whole.add_argument("--field-only", action="store_true",
+                       help="Bind the complete shoulder field; run the independent phase and interval audits separately.")
     args = parser.parse_args()
     if args.operation == "solve":
         refine(args)

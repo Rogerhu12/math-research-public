@@ -1,0 +1,143 @@
+name: Held10 fixed-q151 complete M32 refinement and independent geometry
+'on':
+  workflow_dispatch: null
+  push:
+    branches:
+    - main
+    paths:
+    - .github/workflows/held10-a1252693-q151-m32-complete.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-a1252693-q151-m32-complete
+  cancel-in-progress: false
+jobs:
+  refine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 420f629ce3aa3955ff48b0f468a0cf4e100e435e
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - &id001
+      uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - &id002
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15391678210'
+        run-id: '46445950602'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - name: Restore runtime and compare current project rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        git fetch --depth=1 --filter=blob:none --no-tags origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Solve all complete fixed-input levels and certify the full M32 family
+      run: |
+        python - <<'PIPELINE'
+        import os,subprocess,sys
+        from pathlib import Path
+        root=Path(os.environ['RUNNER_TEMP']);topic=Path(os.environ['TOPIC']);T=topic/'scripts/resume_a1252693/twofold';P=topic/'scripts/resume_605683e0/regular_prefix'
+        out=root/'q151-refine';out.mkdir()
+        def run(name,*args):subprocess.run([sys.executable,'-u',str(name),*map(str,args)],check=True)
+        run(T/'restore_sources.py','--repo',os.environ['GITHUB_WORKSPACE'],'--out',root/'native')
+        source=root/'native/bundle/topics/visible-flexible-closed-surface'
+        metadata,=(root/'joint').rglob('summary.json');packet=metadata.parent
+        for m,cm,cr,tol,nodes in [(22,64,32,'4e-8',1900),(24,72,36,'2e-8',2250),(28,76,38,'6e-9',2800),(32,80,40,'2e-9',3300)]:
+            target=out/f'new-{m:03d}'
+            extra=['--mesh-target','1e-9','--physical-breaks','--paged-storage',root/'qr-storage'] if m==32 else []
+            run(T/'refine_q151.py','solve','--source',source,'--packet',packet,'--out',target,'--modes',m,'--cap-modes',cm,'--radial',cr,'--tol',tol,'--max-nodes',nodes,*extra)
+            packet=target
+        whole=out/'whole-032'
+        run(T/'refine_q151.py','reconstruct','--source',source,'--packet',packet,'--out',whole,'--spectrum',175,'--angles',2304,'--splits',2,'--cap-samples',1537,'--cap-angles',1536,'--fit-degree',28,'--bounded-development','--field-only')
+        tensor=whole/'shoulder/tensor.npz'
+        run(T/'phase_metric.py','--source',source,'--packet',packet,'--tensor',tensor,'--out',out/'metric-032.json','--angles',1792,'--subspans',6,'--times',257)
+        run(T/'analytic_center_metric.py','--data',tensor,'--out',out/'auxiliary-032-tight.json','--center-boxes',512,'--threshold','19e-10')
+        run(P/'true_profile.py','--data',tensor,'--provenance',whole/'shoulder/bound-provenance.json','--auxiliary',out/'auxiliary-032-tight.json','--out',out/'physical-032-tight.json')
+        for name,extra in [('polar_gram.py',['--radial',2048,'--angular',1024]),('polar_defect.py',[])]:
+            run(T/name,'--tensor',tensor,'--field',packet/'cap-field.npz','--basis',whole/'cartesian-cap-basis.npz','--out',out/(name[:-3]+'-032.json'),*extra)
+        PIPELINE
+    - &id003
+      name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-q151-m32-complete-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/q151-refine
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: error
+  geometry:
+    needs: refine
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 420f629ce3aa3955ff48b0f468a0cf4e100e435e
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - *id001
+    - *id002
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-q151-m32-complete-${{ github.run_id }}
+        path: ${{ runner.temp }}/fields
+    - name: Restore runtime and compare current project rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        git fetch --depth=1 --filter=blob:none --no-tags origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Enclose the actual M32 complete shoulder geometry
+      run: |
+        python - <<'GEOMETRY'
+        import os,subprocess,sys
+        from pathlib import Path
+        root=Path(os.environ['RUNNER_TEMP']);tensor,=(root/'fields').rglob('tensor.npz')
+        out=root/'geometry';out.mkdir()
+        script=Path(os.environ['TOPIC'])/'scripts/resume_605683e0/regular_prefix/interval_geometry.py'
+        subprocess.run([sys.executable,'-u',str(script),'--data',str(tensor),'--out',str(out/'geometry.json'),'--include-center','--angular-quadrant','1024','--curvature','3.25','--support','.32','--diameter','3.01','--witness','.2'],check=True)
+        GEOMETRY
+    - *id003
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-q151-m32-geometry-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/geometry
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: error
