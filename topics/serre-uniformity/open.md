@@ -57,6 +57,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1655](results/R1655-original-weak-Bol-boundary-and-ordinary-poles-of-the-affine-density.md)把原Bol₂及完整T_p/p扩至三尖极界<p的真弱格，唯一无穷Cartier槽和附加B=1皆保。原P2泛函在弱核取固定单位−135P₀/1792，不能整体经弱算子下传；P3只给低格，补偿式(6)必须保留。指定密度的普通极总阶t满足6t+13−5(a−degM)≥k，来自形式Sym⁴的五阶算子及真实前缀，非对所有同泛函代表自动唯一。未付原whole/弱测试箭头，未宣P2/P3矛盾。
+
 [R1653](results/R1653-original-reverse-divided-Hecke-and-marked-Igusa-Cartier-square.md)以同级整Bol₂提升计算完整反向Bockstein，内点/1/∞全部保留，得反臂Smith=(1,p,…,p)，故pT_p⁻¹在两格整。其平方经原全节点同构严格为4Q_H²，双σ及ε^(p+1)回程全付。原整个2k块斜率恰1−1/(2d₀)重2d₀、其余1；d₀是原Q_H²零处唯一Jordan长度，d₀=1恰母Gram非零。指定P3等价原D(r)被该平方杀，P2和母Gram零支均独立保留。
 
 [R1650](results/R1650-original-integral-divided-Hecke-isomorphism-and-Hermite-inverse.md)证明原整个权p+3块的T_p/p为两个秩k整格间的同构，原母是D=P一列。全部D的靶修正唯一潜在Cartier槽由全残数定理消去；同一Wronskian另给明确原函数。实际输出S(D)=rem_A(gw_D(B^p)/B)，全Hermite逆(5)保内根双数据与B=1值；对原全偏置恰S⁻¹D(r)=−9𝓛N_r。P2仍为完整(7)，同构不推出指定失配，也不除母Gram。

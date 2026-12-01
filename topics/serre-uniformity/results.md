@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原弱Bol的尖槽、真实核偏置与普通极下界**：[R1655](results/R1655-original-weak-Bol-boundary-and-ordinary-poles-of-the-affine-density.md)把原Bol₂及完整T_p/p扩至三尖极界<p的真弱格，唯一无穷Cartier槽和附加B=1皆保。原P2泛函在弱核取固定单位−135P₀/1792，不能整体经弱算子下传；P3只给低格，补偿式(6)必须保留。指定密度的普通极总阶t满足6t+13−5(a−degM)≥k，来自形式Sym⁴的五阶算子及真实前缀，非对所有同泛函代表自动唯一。未付原whole/弱测试箭头，未宣P2/P3矛盾。
+
 - **同一原根式整塔的自然类群、局部点商与指定字符**：[R1654](results/R1654-original-radical-tower-class-groups-and-the-prescribed-Mordell-character.md)在同一原S⊂N的全部pⁿ根式塔上，p-strict/S-relaxed群严格等于Hom_Gn(Cl(T_n,S),E[pⁿ])；中央−I消H¹/H²，p惯性非零像含二维V，不能经循环根式被杀。非p先到D₁付全部finite反下降。秩一支得到整个Mordell局部点商的对偶(6)，单素长度恰min(n,jℓ,bℓ)；原η−z字符沿实际理想范数的升层恰等价R1652原行。全部未知类群零/非零支保留，类群或Selmer下界不构成矛盾。
 
 - **原反向Hecke整提升、4Q_H²共轭与完整斜率形状**：[R1653](results/R1653-original-reverse-divided-Hecke-and-marked-Igusa-Cartier-square.md)以同级整Bol₂提升计算完整反向Bockstein，内点/1/∞全部保留，得反臂Smith=(1,p,…,p)，故pT_p⁻¹在两格整。其平方经原全节点同构严格为4Q_H²，双σ及ε^(p+1)回程全付。原整个2k块斜率恰1−1/(2d₀)重2d₀、其余1；d₀是原Q_H²零处唯一Jordan长度，d₀=1恰母Gram非零。指定P3等价原D(r)被该平方杀，P2和母Gram零支均独立保留。
