@@ -589,3 +589,16 @@ MaterialXYZ为4径Bernstein×5全球球函数×3周期钟×XYZ=180自由，含in
 原训练40×64、73×96与113×160两非匹配格，再147×224独立28相；近g、最大有限材和最大整像直径见证分别读和保存，未胜刚父score的大实体不会被删。所有全时/全材资格flag初false，345min实际公开job，完整空间系数及独占费分账后继续。
 
 fixed_metric_cont独立读取8件及原source/metric_reference/RegisteredReference/UnitSpeedBend后核准无启动阻断。root实际打开原完整C reference结果：半径≤2.87、轴span≤6.5(1+3/160)+2(1.19+.05)+.002已给whole D<10.8，reach1.08另有全normal-tube证明；此处只是引用原界，不重算。
+
+
+## 2026-12-01 — 逐材时间钟之后真正位置的36次Gram、144次曲率和160次双序法球
+
+<!-- reviewed-publication-key: r938-true-time-polynomials-after-a-material-dependent-clock -->
+
+完整4428606247aa31030f68231f975a11358b45bfbf根手推逐项核。P7(u)最高14、Q最高4，材导只变时间系数同度；Ai=QPi−2PQi度18，Bij=Q²Pij−2Q(PiQj+PjQi+PQij)+6PQiQj度22。Gram×Q6两矩阵≤36；严格正矩阵在有限度下细分Bernstein系数一致趋点值，半正有限系数仅充分证。
+
+Ci=A1×A2度36。曲率清正分母得|C|²|Av|4−τ²Q4(C·Bvv)²≥0，真C²>0另付，度144且v齐次4，两RP¹有界图覆盖所有方向。不同材时钟的真差L=PjQi²−PiQj²度22；源i球多项式|Ci|²|L|4−4τ²Qi4Qj4(Ci·L)²度160，换源j另式，两法号因绝对值平方同时覆盖，异点须|L|²>0。
+
+清分母用各自真实clock，不把旧14次证套新体。冷冻dyadic点控的精确时间命题只对所供输入；round charts、GL4/8近标积分及整材料胞系数包络另外付，新实际入口将各内部材点/全部时间导重造。未声明新数值已运行或全曲面达标。
+
+614c91888779dd822aa0fa01d809c96cc3e91e5e仅追加同一真实三次XYZ修正：新分子加Q² Z_add度≤11仍不超过14，故全部上述次数界原样成立；终端可动则两真实幅另验。根已读该单段差异，无新假设或数值。
