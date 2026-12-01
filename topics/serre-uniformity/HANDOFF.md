@@ -4,13 +4,13 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：d4f5f9afce89dfbc2f54fdfacdc65036f8ece118**（2026-12-01 19:05:47 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：1e3f845fe096f7d34707edd39a85935d95f70452**（2026-12-01 19:20:01 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **18:54:48至56b95c3bd1989349f3b7f86a690c35db1058c21a**；主46718514642/job142897160292与备用46718514443/job142897159845（18:54:40至c20fe9ae）完整日志分别读。两README相对9040ed9e空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1854.md)。13258blobs/113282567B无超限MD；距前次37分25秒，下一实际≤19:54:48，约19:20提前请求。
 
 原生16:40在/dev/shm成功新partial clone后失联，无checkout/pull；17:44只读恢复时该目录也已消失，mkdir再遇executor key变更，后续clone未执行即unavailable。[最新记录](notes/2026-12-01-native-recovery-interruption-1744.md)。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-Steinberg-Abel-Smith.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-primitive-adjoint-square.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局真单位与最高整层
 
@@ -28,11 +28,13 @@ R1777真E₂整核补全部2^v u Fourier槽，d(r)/χ₂/ζ₆/p倍真零全保�
 
 R1778真p^{2n} Baer/Cartan差+类数一给整j分裂迹两倍同余，含p|Dg_D；原三新型同N、复合惰奇槽全保，p^{2n}≤4√B。R²∏(1+1/q)≫p^{4n}，排R=pR₀且R₀≤p^{1−η}的大p支；全部平方同除真隔离c_A，大R/非整j仍开。
 
-[R1781](results/R1781-original-square-CM-modular-degree-and-ray-trace-content.md)将1778真自扭半和置原整新型商，给阶恰p^{2n}类；ARS在p∤N把同余指数等同椭圆参数化次数。完整Rankin展开、原全ψ²轨与Manin/同源p单位逐因子给vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，2/3补因子保留且p>37为单位。故好惰标记满足2n≤右侧，p∥g_D迫某原q|R且q≥2p−1。不同F的全部p^{2n}积同除g_D E_D，联合界Gaussian R^{5/4}log、hex D₁^{7/6}D₂^{4/3}log；p|D不套ARS，非整j及一般例外仍开。
+R1781原自扭半和在整新型商给阶p^{2n}类；ARS/全Rankin及原CM周期给好惰vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，全部平方同除g_D E_D。2/3补因子与Manin/同源p单位已付；p|D不套。R1782再以primitive群消全部E_D，原次数等式仍保全文。
 
-[R1780](results/R1780-original-Steinberg-Abel-multipliers-and-two-integral-Smith-tests.md)在原E₂整商R_s=R/ER与B_s完美对偶，Fr₂²给(q²)_s t_s²=9。两唯一全盘Abel缺线的真尖系数与special递推相差−96、−384，故两臂首Abel各单射，Γ±系数各张满R_s/p、函数域上各可逆。共同根经I_s内循环商满射迫实际Γ₋乘法秩≤d₊,s，满活跃d₊2须全3阶子式零；非恒等性不排指定根。全G★/共同δ由同一C±恢复后给I_s/p²内U₊y_s−U₋x_s=0及两Smith/Bockstein条件，正p补/其它活跃因子同δ全保。
+R1780原E₂整商/完美对偶及真尖差−96/−384付两Abel首层单射；Γ±系数张满、函数域各单位。共同根在I_s内迫真乘法rank≤d₊,s；全G★/共同δ给modp²的U₊y_s−U₋x_s及双Smith/Bockstein条件。非恒等不排指定根，正p补/其它活跃因子同δ保全文。
 
-新47/59/83 special三行minor公开探针源码已备、未运行；global原Gaussian D留1779；O2 primitive Selmer/三倍精度1782待root登记，bad Gaussian1783继续。下一自由号1784。
+[R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
+
+新47/59/83 special三行minor公开探针源码已备、未运行；global原Gaussian D留1779；bad Gaussian1783源已交待核，系数域1784/hex1785由O2续推；O1原P¹端点1786在推。下一自由号1787。
 
 ## O1/O4：真实whole、负超平面和下一位
 

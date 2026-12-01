@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三倍精度严格类及primitive伴随平方整除**：[R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
+
 - **原special两Abel乘子单射与双层Smith必要条件**：[R1780](results/R1780-original-Steinberg-Abel-multipliers-and-two-integral-Smith-tests.md)在原E₂整商R_s=R/ER与B_s完美对偶，Fr₂²给(q²)_s t_s²=9。两唯一全盘Abel缺线的真尖系数与special递推相差−96、−384，故两臂首Abel各单射，Γ±系数各张满R_s/p、函数域上各可逆。共同根经I_s内循环商满射迫实际Γ₋乘法秩≤d₊,s，满活跃d₊2须全3阶子式零；非恒等性不排指定根。全G★/共同δ由同一C±恢复后给I_s/p²内U₊y_s−U₋x_s=0及两Smith/Bockstein条件，正p补/其它活跃因子同δ全保。
 
 - **真同余平方、原CM模次数和全部Euler修正**：[R1781](results/R1781-original-square-CM-modular-degree-and-ray-trace-content.md)将1778真自扭半和置原整新型商，给阶恰p^{2n}类；ARS在p∤N把同余指数等同椭圆参数化次数。完整Rankin展开、原全ψ²轨与Manin/同源p单位逐因子给vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，2/3补因子保留且p>37为单位。故好惰标记满足2n≤右侧，p∥g_D迫某原q|R且q≥2p−1。不同F的全部p^{2n}积同除g_D E_D，联合界Gaussian R^{5/4}log、hex D₁^{7/6}D₂^{4/3}log；p|D不套ARS，非整j及一般例外仍开。

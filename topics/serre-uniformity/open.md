@@ -1,14 +1,16 @@
 # Serre 一致性：尚未完成的原问题
 
-[R1780](results/R1780-original-Steinberg-Abel-multipliers-and-two-integral-Smith-tests.md)在原E₂整商R_s=R/ER与B_s完美对偶，Fr₂²给(q²)_s t_s²=9。两唯一全盘Abel缺线的真尖系数与special递推相差−96、−384，故两臂首Abel各单射，Γ±系数各张满R_s/p、函数域上各可逆。共同根经I_s内循环商满射迫实际Γ₋乘法秩≤d₊,s，满活跃d₊2须全3阶子式零；非恒等性不排指定根。全G★/共同δ由同一C±恢复后给I_s/p²内U₊y_s−U₋x_s=0及两Smith/Bockstein条件，正p补/其它活跃因子同δ全保。
+[R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
 
-[R1781](results/R1781-original-square-CM-modular-degree-and-ray-trace-content.md)将1778真自扭半和置原整新型商，给阶恰p^{2n}类；ARS在p∤N把同余指数等同椭圆参数化次数。完整Rankin展开、原全ψ²轨与Manin/同源p单位逐因子给vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，2/3补因子保留且p>37为单位。故好惰标记满足2n≤右侧，p∥g_D迫某原q|R且q≥2p−1。不同F的全部p^{2n}积同除g_D E_D，联合界Gaussian R^{5/4}log、hex D₁^{7/6}D₂^{4/3}log；p|D不套ARS，非整j及一般例外仍开。
+R1780原E₂整商/完美对偶及真尖差−96/−384付两Abel首层单射；Γ±系数张满、函数域各单位。共同根在I_s内迫真乘法rank≤d₊,s；全G★/共同δ给modp²的U₊y_s−U₋x_s及双Smith/Bockstein条件。非恒等不排指定根，正p补/其它活跃因子同δ保全文。
+
+R1781原自扭半和在整新型商给阶p^{2n}类；ARS/全Rankin及原CM周期给好惰vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，全部平方同除g_D E_D。2/3补因子与Manin/同源p单位已付；p|D不套。R1782再以primitive群消全部E_D，原次数等式仍保全文。
 
 R1778真p^{2n} Baer/Cartan差和类数一给整j分裂迹两倍同余，含p|Dg_D；原三新型同N，复合惰奇槽全保，Sturm给p^{2n}≤4√B及R²∏(1+1/q)≫p^{4n}。排R=pR₀、R₀≤p^{1−η}的大p支，全部平方整除真隔离c_A；大R/非整j仍开。
 
 R1777真整E₂核补齐全部2^v u Fourier槽，保d(r)/χ₂/ζ₆及p倍真零；两单位三角恢复给全C±及J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀))。companion首p并入原分子，whole仍I内/p再加全G★；真实Ny未证非零。
 
-[本次完整前态](open-archive-2026-12-01-before-Steinberg-Abel-Smith.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-primitive-adjoint-square.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1776以真Honda的Dwork全radical和同Norm η两真槽，补完hex r1。变化Gaussian/hex全部好坏惰p∤g_D时指定mark最高恰s_T、整j迫同源，好坏失败素积仍同除g_D；字面β/Teich未歧系数、全多p位与p|g_D/非整浅Tate保留在全文及前态。
 
