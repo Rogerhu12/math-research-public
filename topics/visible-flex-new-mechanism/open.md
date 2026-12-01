@@ -94,6 +94,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H114五阶两主轴](results/R935-two-radial-fifth-order-tests-for-all-phases-of-each-mixed-octic-ray.md)：三真根Pxx严格非零，四实Hessian秩2、核为尺度与(w e^{iα},v e^{3iα})相位。五阶剩余O,O′/6，旋转权强制O=c0+c2cos2α，两个主轴work至少一项本身为零才兼容；仅异号无用。S1/S2闭恒等消W4，条件W5后偶W6到88可解；原实际work仍待算，不排一般其他支。
 
+- [H115逆范数与二jetwork](results/R935-transferring-meridian-inverses-and-integrating-the-radial-fifth-work-from-two-jets.md)：高频Neumann+低频多项式以已付大ellipse逆给小ellipse显式范数，Fredholm index0补唯一性，不重证旧逆。真三阶compat时C=adjJ/detg，S1/S2只需完整二jet；分子角频≤89，M>178的有限权精确消固定A+Bcos2φ分母。实际符号仍须完整径向有向积分。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

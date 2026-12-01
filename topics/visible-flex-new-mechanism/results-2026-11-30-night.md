@@ -582,3 +582,5 @@
 - [七材料dyad的全域最优物理伸张](results/R940B-seven-material-directions-for-the-optimal-physical-stretch-and-a-smooth-whole-time-choice.md)：全域严格对偶与光滑钉端近优路径；属于指定源的仿射物理类。
 
 - [H114全相位五阶的两主轴work](results/R935-two-radial-fifth-order-tests-for-all-phases-of-each-mixed-octic-ray.md)：严格rank2与cos2α降维；条件六阶，真实标量未决。
+
+- [H115跨ellipse逆和二jet精确五阶work](results/R935-transferring-meridian-inverses-and-integrating-the-radial-fifth-work-from-two-jets.md)：无需重证旧逆，角方向可精确消去，实际径向符号待证。

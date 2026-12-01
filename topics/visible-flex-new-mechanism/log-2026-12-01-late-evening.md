@@ -595,3 +595,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r935-two-principal-phase-fifth-order-tests-and-conditional-sixth-order-range -->
 
 完整93965ba3由root唯一全文审查通过，核原两模潜能的实际仿射cofactor归一与H=traceII、共同detL因子，不把3/13不同meridian归一相加。原严格系数/根框给两外根Pxx>0、小根Pxx<0，BPxx及D s x非零，故Hessian恰rank2。新增cubic核使fifth向量变化恰同quartic Hessian，两个核方向配对不变；闭Schläfli对r、α取导得O′/6。六振幅/四P旋转权仅允许0,±2，相位反射给cos2α；π/2相位可在同一体坐标中用同x和q反号计算。逐项推核S0B1=-S1D及二阶外导恒等，消V4得O=<S1,Q(V2)>+<S2,B(V1,V2)>。主轴任一work精确零才可接完整V5，偶V6需额外非共振≤88；没有声称其已为零或完整非线性收敛。
+
+
+## 2026-12-01 — H115已有逆的跨椭圆复用与五阶work二jet精确消角
+
+<!-- reviewed-publication-key: r935-smaller-radius-meridian-inverse-and-exact-two-jet-angular-work -->
+
+新5d19e508由root全文独立核。实际Green源码列支撑0..j与tail_green高输入范数下降均核：Q T=Q T Q，先解高频w后h−Aw严格低频多项式，以(R/r)^N转大ellipse已有逆；紧T与有限rank border使index0，右逆即真逆，统一参数矩形可用同界。几何式以H=sumκ约定，C=adj(N·Fij)/detG；真三阶度量系数消到t³，S1=2adjJ²/detg、S2=3adjJ³/detg。round cov Hessian去极点坐标除法，参考椭圆面detg=A+Bcos2φ>0；freq31+58/46+43≤89，M>178使N89乘权88无alias，给精确角积分而非分母截断近似。本文无新数值、无任何work符号/零值认定；后续径向证书和实际原输入仍须执行。
