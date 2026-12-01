@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p0的F=m面：零二次矩普通排除、半权全七原单变量输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-equal-means-zero-second-moment-ordinary-exclusion-and-half-weight-seven-original-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-equal-means-zero-second-moment-ordinary-exclusion-and-half-weight-seven-original-input.md)。完整N2给三因子来源，S2整面由原P2与两mean明确返1；b半原P0付t=m+1，完整D/支持付款后rho3七原分子度≤16、固定S16，27低身份及全部七Euclid同次完成。c半真实BC运输，三面乘积保nil；唯一FIRST登记，未预判整个Fm空。
+
 - **整个平方列JΦ：真实两极式付固定四阶头，g4两参数恢复及全有序位置界** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md)。实际atom两块/Vand与完整原误差付Dpos，伴随恢复四次g并保独立定义；首一r6/全24根给必要位置维≤1及Artin纤维≤144。另整临界B32/Fitting保全部nil，必要纯位置core≤768；不计权/尺度、不称原图空，0执行。
 
 - **整个m0且ν²零厚面：真实B方向N梯度头的整个零面普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-actual-B-gradient-head-entire-zero-face-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-actual-B-gradient-head-entire-zero-face-ordinary-exclusion.md)。完整N2/F/y恢复、原两mean与weightedP给固定Q/E/H/W来源，正乘保两线性头全零面；模7完整C6厚度证据与固定6×12常数Gram-adj返1。kB仅本厚面可逆，ν²/raw尺度/高源全保，0数学执行。
