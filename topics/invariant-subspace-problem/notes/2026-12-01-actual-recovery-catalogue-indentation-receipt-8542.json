@@ -1,0 +1,45 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T20:18:45.492821+00:00",
+  "sourceCommit": "c9bcca571d96ae088bff6041ed78f499342127f8",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43674463008-1/complete-actual-recovery-publication-manifest.json",
+      "beforeBlob": "218a799cab24569080f89a0629bbd692c1531c5b",
+      "beforeBytes": 290969,
+      "beforeSHA256": "9335ca3ef1dc672f46059415d8d8c43a0e1afa4351d9826f4e6b63e7d03e0a78",
+      "afterBytes": 251595,
+      "afterSHA256": "f6e8e8b2373bcd6e28da54673bf2ff350f05e4561196b0bf6a59cbd35f0ba5b3",
+      "bytesSaved": 39374,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "catalogueFormat": "r150-saturated-third-global-complete-actual-recovery-publication-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43672221411-1/complete-actual-recovery-publication-manifest.json",
+      "beforeBlob": "c52a6b83e1e2dece47853efe1f7f050fbc81e95c",
+      "beforeBytes": 216295,
+      "beforeSHA256": "e6c8e0e6440fff9b825171768c78d6e1e34120565421fe3baeb5a73350be66d5",
+      "afterBytes": 186309,
+      "afterSHA256": "cb8012662324714fbc3aeff5ab5d3a6b32cf4075cc881ee73efae4d1679634a8",
+      "bytesSaved": 29986,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "catalogueFormat": "r150-saturated-third-global-complete-actual-recovery-publication-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-second-page-actions-789f/43662590949-1/complete-actual-recovery-publication-manifest.json",
+      "beforeBlob": "dec50b20feb03df17b4cfce3b125ee5382ebb23d",
+      "beforeBytes": 211626,
+      "beforeSHA256": "b9054ad5e89d65c286fc8baafb54e1746a5f9ca5378d3a8465b47afb7ddc4a73",
+      "afterBytes": 183664,
+      "afterSHA256": "ba8571fc68042bf9e6c212ccc075b0e556939714f486c0e2e1a8d5a1b828e64a",
+      "bytesSaved": 27962,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "catalogueFormat": "r150-saturated-second-page-complete-actual-recovery-publication-v1"
+    }
+  ]
+}

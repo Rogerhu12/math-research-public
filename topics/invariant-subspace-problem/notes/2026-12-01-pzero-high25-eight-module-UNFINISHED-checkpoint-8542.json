@@ -1,0 +1,114 @@
+{
+  "status": "UNFINISHED_TEXT_CHECKPOINT_NOT_REGISTERABLE",
+  "createdUTC": "2026-12-01T19:53:00Z",
+  "topic": "invariant-subspace-problem",
+  "agent": "stable_kernel_return",
+  "mathematicalExecution": false,
+  "importASTPilot": false,
+  "sourceInputGoal": "new whole p0, all 25 actual residual sources and complete 33 original labels",
+  "totalFutureBudget": {
+    "innerSeconds": 900,
+    "addressSpaceGiB": 6,
+    "outerSeconds": 960,
+    "singleProcess": true
+  },
+  "correctedParent4276": {
+    "blob": "2e513363ec757436e02faba8b38d9cea00fec87a",
+    "sha256": "9744abe5c35b44745f3e89e563cf284a0821aa8382963ea3e53c6926456782cb",
+    "actualQA2": "G*(k2+alpha_g*k1+delta_g*k0)",
+    "traceZ2": "kappa*QA2"
+  },
+  "earlierIncompleteDesign": "e378d9be0fecd2986e5577682b686900366ad5a6",
+  "modules": [
+    {
+      "name": "arithmetic",
+      "storeKey": "p0_high25_arithmetic_module_draft",
+      "bytes": 18549,
+      "newlines": 454,
+      "sha256": "971273ba3796ac898db63b368e545d796c11cf3f6f8175b6b698cd8f5d4dea69",
+      "status": "UNFINISHED_NOT_REGISTERED_NOT_EXECUTED",
+      "blob": "21dbaef216e1554f0f77203fd1821f314bab03ac",
+      "createFetchExact": true
+    },
+    {
+      "name": "finite",
+      "storeKey": "p0_high25_finite_module_draft",
+      "bytes": 18673,
+      "newlines": 391,
+      "sha256": "ac9fe841abb96494fdf9c9fbc9de3a6167cd8f873659c95f31498322bb95b683",
+      "status": "UNFINISHED_NOT_REGISTERED_NOT_EXECUTED",
+      "blob": "c844d862197244fcdf616bdc0337f2227ad08265",
+      "createFetchExact": true
+    },
+    {
+      "name": "zmean",
+      "storeKey": "p0_high25_zmean_module_draft",
+      "bytes": 6256,
+      "newlines": 141,
+      "sha256": "b5a95ce46edb014d0192253b31f55c8cce0fa714c35079e7a0c492273a87526c",
+      "status": "UNFINISHED_NOT_REGISTERED_NOT_EXECUTED",
+      "blob": "7d297d9bf527ba2ba55319b300491d850878e984",
+      "createFetchExact": true
+    },
+    {
+      "name": "original_model",
+      "storeKey": "p0_high25_original_model_module_draft",
+      "bytes": 17666,
+      "newlines": 393,
+      "sha256": "ebbfb03bcf649bb897400575d3c4cafd426abd2d75db8ef8116fd500f2e08d71",
+      "status": "UNFINISHED_NOT_REGISTERED_NOT_EXECUTED",
+      "blob": "cefa73291905f25fee9da66ffc9467114e511867",
+      "createFetchExact": true
+    },
+    {
+      "name": "weight_dispatch",
+      "storeKey": "p0_high25_weight_dispatch_module_draft",
+      "bytes": 18973,
+      "newlines": 391,
+      "sha256": "8f7d740a2fd8051b076a38939b0f2c238c424956f63d9a4dc065a4f3e87d7ee4",
+      "status": "UNFINISHED_NOT_REGISTERED_NOT_EXECUTED",
+      "blob": "43aa469d83dd07f6542f96bbe217905906d2d858",
+      "createFetchExact": true
+    },
+    {
+      "name": "position_dispatch",
+      "storeKey": "p0_high25_position_dispatch_module_draft",
+      "bytes": 13917,
+      "newlines": 297,
+      "sha256": "4651a26d0063e9cc59dcdc60e4012f4fd009e4c52b73f9e4ffe996e051eb139f",
+      "status": "UNFINISHED_NOT_REGISTERED_NOT_EXECUTED",
+      "blob": "a3412710366fb43f7a4d407a279b8974344e5e5d",
+      "createFetchExact": true
+    },
+    {
+      "name": "model_kernel",
+      "storeKey": "p0_high25_model_kernel_module_draft",
+      "bytes": 10377,
+      "newlines": 201,
+      "sha256": "3899fec4308cc5a930a41a372723ab206f4c2fd4da2dd96a485722f3ab16f289",
+      "status": "UNFINISHED_NOT_REGISTERED_NOT_EXECUTED",
+      "blob": "af3b95b6a0aa2fdb1daab714ffaba248abdbbef3",
+      "createFetchExact": true
+    },
+    {
+      "name": "ordinary_expression",
+      "storeKey": "p0_high25_ordinary_expression_module_draft",
+      "bytes": 18606,
+      "newlines": 401,
+      "sha256": "de6653259dfae81564ab2318c407e5e1bf43e6b370934be36bbc826b9979c116",
+      "status": "UNFINISHED_NOT_REGISTERED_NOT_EXECUTED",
+      "blob": "c43c22cf61f91dd0cb4a500fc712eab837693a4c",
+      "createFetchExact": true
+    }
+  ],
+  "remaining": [
+    "bind actual paid support operand/error/cofactor images to complete original 33-source maps",
+    "complete finite-fraction model error transport and all model/phi eliminations",
+    "all25 columns / sole S^60 membership driver and original phi^e/full-product returns",
+    "same physical raw source scale and full parent finite-difference maps",
+    "bounded lossless in-RAM serialization/hash and final output",
+    "complete exact JSON, proof, immutable module pins and once-only launcher"
+  ],
+  "preRegistrationImplementationChoice": "For residual finite-algebra unit/nil decomposition, the static arithmetic module uses the first exact Krylov annihilator of 1,s,...,s^n rather than expanding a characteristic determinant. It stores every dependence and evaluates p(s)=0 exactly; p(M_s)=0 follows by multiplication. This does not change the residual S^60 target or phi^e ordinary lift. No program was executed to choose this.",
+  "scope": "No complete source or input exists yet. None of these modules may be imported or executed. Old 4215/4233 and all other frozen or successful entries remain untouched."
+}

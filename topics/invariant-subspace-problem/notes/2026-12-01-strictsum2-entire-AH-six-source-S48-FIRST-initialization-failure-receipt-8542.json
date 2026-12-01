@@ -1,0 +1,109 @@
+{
+  "kind": "UNIQUE_FIRST_INITIALIZATION_FAILURE_NO_MATHEMATICAL_RESULT",
+  "topic": "invariant-subspace-problem",
+  "session": "Astra-ISP-8542378f-20261127",
+  "runId": 46728774617,
+  "jobId": 142934024955,
+  "workflowCommit": "b589d57dc41555e10ba5fc74d4dd404776a72696",
+  "workflowBlob": "c38558705e4c147c8f35e687f17b31a398e767b9",
+  "launcherBlob": "6ed633e2a9f5b726faaf521a32867742efca6861",
+  "uniqueActualInvocation": 1,
+  "sourceInputs": [
+    {
+      "blob": "f5207c1c8bf6692328811044830822fcf5e8e1c5",
+      "bytes": 41049,
+      "filename": "source.py",
+      "sha256": "9e1b502dc4afbfdfa209d8629d054d763e5370d59dabe84907cbc5321af0925d"
+    },
+    {
+      "blob": "f2748f7c31cfcc5d5317934b74d1550812a96857",
+      "bytes": 3151,
+      "filename": "fixed-input.json",
+      "sha256": "03272f671d136b27d35b131bb4a1c3cdd605e0324d2744a71d4929b6a6770827"
+    },
+    {
+      "blob": "cf8786ba4cea267e7845d4322e268f1f5ebfef5a",
+      "bytes": 19839,
+      "filename": "input-definition.md",
+      "sha256": "410f47e605c79b9666622ca67cf0715028103371c1595badc0dc4844ad0caf67"
+    }
+  ],
+  "mathematics": {
+    "startUTC": "2026-12-01T19:50:43.869553+00:00",
+    "endUTC": "2026-12-01T19:50:43.926774+00:00",
+    "wallSeconds": 0.057065982000001014,
+    "returncode": 1,
+    "peakRSSKiB": 35828,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "registeredInnerSeconds": 900,
+    "registeredMemoryBytes": 6442450944,
+    "registeredOuterSeconds": 960,
+    "outerStop": null
+  },
+  "outputs": {
+    "stdoutBytes": 0,
+    "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrBytes": 1314,
+    "stderrSHA256": "86b78278fed91039023fd63f702f78e48c51a6a9ee5878dd881552d7d733ac76",
+    "sourceRecords": 0,
+    "sourceFinalReturned": false,
+    "targetMember": null
+  },
+  "failure": {
+    "type": "TypeError",
+    "message": "Object of type fmpz is not JSON serializable",
+    "sourceLines": [
+      193,
+      190,
+      150
+    ],
+    "location": "module-level E1=epoly(ONE), pid polynomial exponent JSON encoding before main()",
+    "sixOriginalSourcesFormed": false,
+    "supportsFormed": false,
+    "AHGroebnerFormed": false,
+    "columnsFormed": false,
+    "targetReturned": false,
+    "ordinaryParentsReturned": false,
+    "certificateReturned": false
+  },
+  "actualMainPull": {
+    "startUTC": "2026-12-01T19:50:42.326585+00:00",
+    "endUTC": "2026-12-01T19:50:42.541895+00:00",
+    "readUTC": "2026-12-01T19:50:42.543458+00:00",
+    "readHead": "fb446e3c038c2ddd370cdfe1dfb2980d83c67f09",
+    "clean": true,
+    "rules": [
+      {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "bytes": 11330,
+        "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "path": "README.md",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+        "unchanged": true
+      },
+      {
+        "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "bytes": 5097,
+        "expected": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "path": "topics/invariant-subspace-problem/README.md",
+        "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed",
+        "unchanged": true
+      }
+    ]
+  },
+  "previousWorkflowValidation": {
+    "runId": 46727539751,
+    "mathematicalJobs": 0,
+    "onlyRepair": "pip command containing colon became YAML block; no source/input/launcher/budget change"
+  },
+  "disposition": {
+    "mathematicalConclusion": false,
+    "registeredEntryNotRerun": true,
+    "sourceUnmodified": true,
+    "allUnreturnedMathematicalStagesRemainOpen": true,
+    "nextResearch": "genuinely new actual P4/mean sources and separate common-M five-source S32 input",
+    "artifactsUploaded": false,
+    "coefficientPayloadSavedToRepository": false
+  }
+}
