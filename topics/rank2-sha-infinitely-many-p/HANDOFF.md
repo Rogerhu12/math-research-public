@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-single-pole-divided-error-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-affine-isogeny-divisors-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-supersingular-single-pole-divided-error](results/R1082-a-single-pole-lift-and-a-nonzero-coefficient-of-the-first-divided-addition-error-on-the-complete-137-packet.md)：完整原137单极平移和modp零阶≤2p；首除p加法误差有固定非零t^(3−p)系数、几乎所有惰p为unit。该polar权尚未接原ω₂^p临界商。 正文b43db2f04d1af4a263518399b96deb32f5ffcf17；执行端不可用期间依根8/17以Contents小文本发表。
+[original-supersingular-affine-isogeny-divisors](results/R1082-the-two-elementary-divisors-of-the-actual-first-supersingular-isogeny-transfer.md)：原全p+1商同源仿射norm矩阵恰两因子p,p，属于ω₂、ω₂^p；C_p/p≡1。原usual维数r还迫完整ω₂^p商单位和在全局unit格中p^r可除，不能凭单方向unit闭门。 正文23ded891b0ff37172d456974c1578c73b81ca4f3；执行端不可用期间依根8/17以Contents小文本发表。
