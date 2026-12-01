@@ -55,3 +55,15 @@ $$
  0.9886845822176129\,g_* \preceq I_h \preceq 1.0114448948451459\,g_* .
 $$
 Thus the complete first form stays positive on every material chart at every physical phase. The fixed-target relative operator error is at most $0.0114448948451459$. This is a full-domain upper bound for this specific finite nonzero control field. Its optimizer acceptance count is zero.
+
+## Signed comparison on a material patch and four true Frenet centers
+
+Run [46601911934](https://github.com/Rogerhu12/math-research-public/actions/runs/46601911934), job 142485010774, workflow `9e860619f5acb60ae0052b55a5db5cc23b2976b7`, uses the same actual archived R447 family and fixed metric as above. The general consumer is `scripts/3f95_r262_actual_frozen_gram_boxes.cjs` at `df9abc205d5d6a0ff1ff25d8fbf71b0a44d3269b`. The geometric input is `scripts/3f95_r262_r447_native_frozen_sylvester.cjs` at `59170ee855365673d30d02f1954494df26640122`. The runner reconciles the SHA of all coefficients before using the true periodic correction, the certified canonical meridian integral and its two derivatives.
+
+Let $v_h,u_h$ denote the two tangent columns after adding the physical native and correction columns at the same material point. The target is $g_*=[v_0,u_0]^T[v_0,u_0]$. In forming $\Delta=I_h-g_*$, one enclosure comes from the two total members, another from separate native, cross, and correction terms. Each signed difference of scalar products also admits the polarization formula
+$$
+ 2(a\cdot b-c\cdot d)=(a-c)\cdot(b+d)+(a+c)\cdot(b-d).
+$$
+For a native tangent field identical at both phases, its native Gram term cancels exactly and the cross term uses its product with the difference of the two corrections. On spatial boxes the two material derivatives of the three metric entries are obtained from all six spatial jets. Their centered mean-value enclosure is intersected with the direct enclosure. Throughout a time slab the proof accepts a positive rational $\eta$ only after certifying both matrices $\eta g_*+\Delta$ and $\eta g_*-\Delta$ positive definite by their diagonal entries and determinant.
+
+On the unmarked lower plane the new correction is completely free. For $1/16\le x\le1/10$ in chart 4, $\pi/2-1/100\le u\le\pi/2+1/100$, the native tangents are $(3/25)e_r$ and $r e_\theta$. Both endpoints of each spatial and time cell are included. The 32 cells over the entire time interval give a fixed-target error bounded by $35852725/10^{12}$. At each of the four marked centers the native physical frame aligns its material tangents with the original radial and angular directions, and the subsequent native vertical translation has zero tangent derivative. The separate upper bounds there are $38664290,34110103,38663218,33755205$ divided by $10^{12}$, in the order $(j,k)=(1,0),(1,1),(1,2),(4,0)$. Each center uses eight closed time intervals and first spatial derivatives only. The earlier global bound covers the remainder of the closed surface.
