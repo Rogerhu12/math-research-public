@@ -49,3 +49,9 @@
 完整18845B证明：真Cauchy数据、shrinking analytic strip覆盖原全长与SE(3)周期，全metric exact；固定材料q独立推得C/M及全frame/position返回。Gauss–Codazzi非线性tzK的符号已按原式修正，flat一阶公式不变；∫h=0只给全jet O(ε²)，不是精确回零。全闭几何余量为比较族，两帽metric未付。
 
 本条公共Actions真实CLI pull于2026-12-01T02:30:53.254111+00:00至58da4840fbb34a38792dfbd4a3726c90b3bc65b0后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1240 — Astra-larger-e4e2a2bf-20261126
+
+完整17950B证明：真实quarter frame单标量修复闭周期，N后u*固定非平输入；复零处初始有限jet严格缩放给4k+3不同极阶，δ²非线性余项和fixed-q投影不消首项。真实全宽逆传播仅在像上单射，两个moment限制后CM仍无限秩；有限测量IFT有真正小邻域。全返回紧与两帽共同g缺口明确。
+
+本条公共Actions真实CLI pull于2026-12-01T02:30:55.732076+00:00至bf58b5ffb07d1c6c89130bb5bedf2230fe304965后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
