@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 15:59:53 UTC / 08323caeb3f20b6d184c4a34282ff5e709a12196**。
-私库最近实际终端 pull 为 **2026-12-01 15:59:53 UTC / fad7a7c0326da004c9e88b819c582ac891aaa7b3**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 15:59:57 UTC / 63621cbb12d5c2b45fde5eed1682bb3df9bbcebb**。
+私库最近实际终端 pull 为 **2026-12-01 15:59:57 UTC / fad7a7c0326da004c9e88b819c582ac891aaa7b3**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -31,7 +31,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H86四支真返](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md) 46664442486；m2/1真8、m2/0真5、新6fold0真4/1真11，各q/g/官费独立。最佳严材m2/0=.275920946<.3，η.339997/wholeDτκ1.080398/球−.241357；new3/1 η.285112/材.193573/κ1.070076/球负。完整4父不合并，后继取m2/0与new3/1继续低阶自由全位置；原H83终费已H84只读补齐。
 
-[H88非偶新g真7/4](results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md) 46668030803/15501995012，g889aa8ff…；真中体267胞给reach/D>.10327185，不能转授加载族。两支η.423622/.233306、严材.215766/.187960，按各整初D重读κ1.09902/1.14966/球负；首速像证保。末stdout474343761233ns非final，官档下一次恢复原样取终账。接完整双分子/真多轴中心，旧倾斜H69沿原结果保留。
+[H88非偶新g真7/4](results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md) 46668030803/15501995012，g889aa8ff…；中体267胞reach/D>.10327185不迁加载。两支η.423622/.233306、严材.215766/.187960，κ1.09902/1.14966/球负；官终费474343872812ns由H90只读补齐。[H90真0/9/4](results/R935-three-returned-centerline-and-Cartesian-trajectories-on-the-projective-material.md) 46678680669/15505469314，新727836944678ns；严材最强232122787971/792812693677<.3，三κ1.13164/31.24589/11011.88325，全g/厚未成；完整各父另接。
 
 ## R940B：两个原支分别续算
 

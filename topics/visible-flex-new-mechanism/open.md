@@ -94,6 +94,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - B0 [真分布位姿/全XYZ](scripts/r940b_fit_distributed_material_poses_to_the_returned_wide_positions_and_continue_the_selected_sphere.py)：五源cc7b接官15503297546完整model2父，宽model35只给真实位置目标；6/8/14真proper位姿共正半球双四元数合成同一全六迹。独立位姿平移列+全XYZ同求三Gram/κ/双序球/两手性材幅，F0/g固定；真实返回尚待。
 
+- [H90三真返回](results/R935-three-returned-centerline-and-Cartesian-trajectories-on-the-projective-material.md)：46678680669/15505469314，新727836944678ns，独立0/9/4；末强有限材.36538749但整D有向232122787971/792812693677<.3，η7.130548/κτ11011.88325/球−.99932676。三完整实体各留；同时只读H88官终费474343872812ns=474343865371+7441，非新科学。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

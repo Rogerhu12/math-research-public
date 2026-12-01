@@ -345,3 +345,12 @@ F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωx
 根完整逐项读b7cd恢复、dc9a全六迹DQS、5312真实联合步、94a3入口和eb95整WF，官方15503297546/SHAb201db…与根已读B0真返回一致。每个局部SVD强制proper；位姿半角上限2.62使所有q实部正、正权合成分母有全域正下界。真正位置Im(Q(0,Y)Q*+2Ddual Q*)/|Q|²从同一prod/chain得六空间迹；时间初端clock零精确保原父F0；平移列全有限增量仿射，全球XYZ追加同一位置而非冻结导。
 
 源只恢复accepted model2及独立wide model35实际完整模型；宽curvature4359707不当目标二阶迹，拟合local poses只使用真实endpoint positions。各真时间/原新峰值/双序伙伴和完整grid共同评价，6/8/14位姿、正权重全局光滑，两格+独格真实量输出，所有continuous metric/reach/image flags保持false。新源有真实科学求解并保存完整状态与独占费，未将API暂存冒充CLI推送或科学已完成。
+
+
+## 2026-12-01 — H90真0/9/4与H88原档终费，只读恢复不重算
+
+<!-- reviewed-publication-key: r935-three-actual-centerline-returns-and-the-original-projective-closing-charge -->
+
+根实际读job142753612983全部三TRUE_PROJECTIVE_CENTERLINE行、ARCHIVED_H88_FINAL_SCIENCE_NS与NEW_FEE、官方上传。H90run46678680669/head4c038bdd…/15:41:15正常结束，官15505469314/192491B/SHA0761c000f6c20d356487d0c3e9b81df6ea9f66d2d90ef904c3dcc2160fffb4cb。note136f每一采样/whole半径、分数与次数逐项相符，0/9/4不能相加当单族；9/4改善自己的新设计起态非改善H88原态。最强sample材>.3不等严整D材达标，真κ严重失控。
+
+H88官方原费474343872812ns由同不可变archive实际读取，itemized474343865371+closing7441，旧末stdout474343761233非final。代理261bfa追加稿基于旧首段会回退根此前的有向显示舍入修复；根实读当前main263fa91054c6ceab2225f8608b7a6fa049cdeeed，仅追加新closing段，保守reach≥.23685161/diam≤2.29347684及全部原结论逐字不变。恢复旧费不另收科学费。
