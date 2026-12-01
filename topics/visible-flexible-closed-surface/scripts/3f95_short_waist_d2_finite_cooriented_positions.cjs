@@ -16,10 +16,10 @@ const controls='59824cb2f29464252248452bf396e4664ad80e9f4fc0a7922882dc43b5238542
 const band='9ac327348a5202ed7e4d8b4f9da5cd5fdc16b34e10a05f955d6578b3f2ce2b3e';
 const salt='R395-physical-cooriented-graph-v1';
 const sha=x=>crypto.createHash('sha256').update(x).digest('hex');
-function read(file,body) {
+function read(file,body,registered=parent,expectedControls=controls) {
  const h=JSON.parse(fs.readFileSync(path.join(file,'identity.json'),'utf8'));
  const raw=fs.readFileSync(path.join(file,'pva.f64le'));
- if(sha(raw)!==parent||h.sha256!==parent||h.source_controls!==controls||h.root_prefix!==band
+ if(sha(raw)!==registered||h.sha256!==registered||h.source_controls!==expectedControls||h.root_prefix!==band
     ||h.width!==41||h.curved!==64||h.flat!==48||h.knots.length!==3)throw Error('wrong R445 finite position');
  let i=0;
  const charts=h.knots.map((knots,j)=>({j:j+3,knots,rows:knots.map(()=>Array.from({length:3},()=>
@@ -27,14 +27,14 @@ function read(file,body) {
  if(8*i!==raw.length)throw Error('incorrect finite packet shape');
  return {body,charts,curved:64,flat:48,mode:6,radial:17};
 }
-function datasets(field,B){
+function datasets(field,B,degree=6){
  const apply=raw=>P.setup(A.chartGrid(field,B,raw),cfg),body=field.body;
- const grid=(n,r,dr,da)=>apply(D.mesh(body,n,r,15,dr,da,6,17));
+ const grid=(n,r,dr,da)=>apply(D.mesh(body,n,r,15,dr,da,degree,17));
  const cut=(n,r,dr)=>{
    const hi=body.end,lo=.489,vs=Array.from({length:r},(_,i)=>lo+(hi-lo)*(i+dr)/r);
    vs.push(hi,.5319712972085386,.533829010989011,.5341848364888124);
    const opts={...D.section(body),angles:n,offset:0,junctions:2,flatSamples:2,chartRadii:[vs,[],[],[],[],vs]};
-   const mesh=F.prepare(S.full(opts),6,17,n,0);
+   const mesh=F.prepare(S.full(opts),degree,17,n,0);
    mesh.data=mesh.data.filter(s=>s.chart===0||s.chart===5);
    return apply(mesh);
  };
@@ -44,11 +44,11 @@ function datasets(field,B){
  };
  return {grid,cut,combined};
 }
-function candidate(field,rads,cols,c,dir){
+function candidate(field,rads,cols,c,dir,parentEntity=parent){
  const material=A.addFinite(field,rads,cols,c),co=Buffer.alloc(8*c.length);
  c.forEach((v,i)=>co.writeDoubleLE(v,8*i));
- const head=fine.write(material,dir,sha(co),band,6,17);
- const geometry={schema:salt,parent,retained:band,underlying_table:head.sha256,
+ const head=fine.write(material,dir,sha(co),band,Math.max(...cols.map(x=>x.k)),17);
+ const geometry={schema:salt,parent:parentEntity,retained:band,underlying_table:head.sha256,
   configuration:['3/125','27/50','11/20','299/250','21/20'],phase_over_pi:['0','1/2'],
   original_target:head.target,position_increment:sha(co),graph_source:sha(fs.readFileSync(require.resolve('./3f95_short_waist_d2_cooriented_graph.cjs')))};
  const data=JSON.stringify(geometry)+'\n';fs.writeFileSync(path.join(dir,'graph.json'),data);
