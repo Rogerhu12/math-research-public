@@ -82,13 +82,19 @@
       "run": 46732313601,
       "source_commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
       "scope": "natural B strictly held prescribed phase path",
-      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+      "completion_and_convergence": "Completed two native-grid levels on a prescribed strictly held path; max energy difference 5.82e-10 J, torque difference 3.41e-11 N m. Not an optimized equilibrium branch."
     },
     {
       "run": 46733204233,
       "source_commit": "4562ea0c1f13fe426bb27edce243095e9ee4f2e9",
       "scope": "nominal D150 independent release checks",
-      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+      "completion_and_convergence": "Completed 11 independent D150 release minimizations: A both/one/free K24 and K32, K32 seeded perturbations, and free B K24/K32. Final-energy and geometry residuals in D150-release-summary.json; static dissipative endpoints only."
+    },
+    {
+      "run": 46741083717,
+      "source_commit": "f9a88049c3c5556e033da71073d529d797ae6bb0",
+      "scope": "phase figure external driving torque dU/dalpha correction and pointwise data audit",
+      "completion_and_convergence": "Completed; both 3601-point plotted torque series match their source CSV columns pointwise. Figure SHA-256 5cac6fc7601282381deacace7921f9af8311c9eacd6240786bdca4a25b453ee3."
     }
   ],
   "rule_reads": {
@@ -97,7 +103,11 @@
     "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-    "note": "Both original partial clones and pulls completed. During terminal unavailability, supported cloud reads and atomic non-force writes continued."
+    "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
+    "last_actual_pull_public_main": "0ea9591960708245d08a64a2513cef34f45d3eef",
+    "last_actual_pull_private_main": "0963954cff758a55dc4ad7deba1eec963fd8db53",
+    "last_actual_pull_context": "Both repositories partially cloned into independent temporary checkouts and pulled during the 2026-12-01 20:25–20:35 UTC executor recovery interval; root/topic README blobs unchanged.",
+    "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study."
 }
