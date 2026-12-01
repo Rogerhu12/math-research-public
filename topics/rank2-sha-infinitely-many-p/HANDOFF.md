@@ -8,15 +8,15 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。04:35 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46575434896已逐推99–101，最后b40a29a52601b76338cc8b77e60950074df9a093（04:25:03）；至98的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。04:35 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46577069399已逐推102–104，最后41fd85111e8dfc5e62049fe45be2fae8edc549c4（04:38:26）；至101的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:38:25 UTC，main fc8fc31489fbb1b34e0e9998e12105f5a6e6dd22。
-私库：2026-12-01 04:38:25 UTC，main 87a36f6419a5e7b10a69b6e1c82d52cef00e633f。
+公开：2026-12-01 04:48:41 UTC，main 4c93bc4ba96819dc654d029ae020cffa24e6d09e。
+私库：2026-12-01 04:48:41 UTC，main fc2ba637911b4a803efdc4be516f520da1a7fdcc。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -51,3 +51,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 [regular-prescribed-cubic-integral-difference](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)：特殊regularℓ上用整个正usual一阶lift减真实z_t，保t处原FS奇异值与全部usual条件；负Z互反使第三首类0，A落J⁴。实际D₃ wrap给Norm零C、X³C=P。每a独立选ℓ，不把有限深度推广固定ℓ无限迭代。
+
+[regular-ring-complete-local-circle-and-oriented-edges](results/R1082-the-complete-local-circle-and-oriented-gaussian-edges-at-a-regular-prime.md)：真Whittaker矩阵由完整字符表给群环常一阶；全乘法律defect=((ℓ+1)/m)N_C，故mod(p^a,I^(p−1))为真表示，深2a给全圈。整split toric线为两水平边差；固定B7交叉嵌入ρ可处方primitive角，但增广一输入与双差I²代价明分，未宣原global非零。
