@@ -100,6 +100,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R935两横截材钟](results/R935-two-transverse-material-clocks-and-a-genuine-volume-moment-of-a-closed-elliptical-shell.md)：h1=1−3Ht(1−t)、h2=1+K²t²ᵐ两正真分母，H高度/K横坐标；固定非圆闭纬seed全段嵌入，真三阶体矩J′≠0排全O3整像轨道。五组独立1…9 XYZ分子及原首速保支同求，Gram完整时间多项式进入GN/有限四次步；全材g、reach、.3D仍待。
 
+- [R935 octic主根/整面](results/R935-a-regular-secondary-meridian-inverse-for-the-fifth-work-and-the-physical-endpoint-fields.md)末节：1−b>3|a|+7|d|、1−2b+a−d>0和正U给ρ″唯一次+→−；在每真λ3零点λ3,b>0，故每d主根至多一而不宣全区间导正。要存在/连续b(d)仍需真b双面符号；2D/3D第五Miranda须全脸及共同规约/二级隙，当前盒未证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

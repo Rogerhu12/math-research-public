@@ -71,3 +71,44 @@ $$
 The two standard ordinary Taylor solutions give the fundamental matrix for $(u,u'/k)$. Carry its oriented projective ratio by enclosing the two endpoints through each step separately. A nonvanishing denominator on a step's input ratio interval makes the exact fractional-linear map monotone there. A certified upper bound $C$ on $\gamma h+\lambda$ ensures at most one zero between known signs a distance $\Delta z$ apart when $C\Delta z^2<9<\pi^2$, by the Dirichlet interval inequality. If $uu'>0$ and the polynomial in square brackets has a strictly negative Bernstein upper bound throughout the remaining interval to the pole, no further zeros occur and the solution cannot be pole regular. The Sturm oscillation count gives the number of even eigenvalues below this $\lambda$. Counts at $l,r$ with $N(l)\le j<N(r)$ therefore enclose the $j$th eigenvalue in $(l,r)$. Interval coefficients make the same conclusion uniform for every $(b,d)$ in the specified rectangle when both shots close.
 
 The first rectangle is the selected binary profile itself. A second rectangle, when available, covers the recorded same-side fifth bracket and an explicitly printed interval of $b$. The Sturm conclusion applies to every profile in that rectangle. Inclusion of a continuum primary-ground branch in the rectangle still requires its own proof. These counts follow the physical continuation and preserve its complete saved states even if the quantitative enclosure remains open.
+
+
+## An octic parameter rectangle for a simultaneous primary root and fifth-work zero
+
+Write $x=z^2$, $S=1-z^2$ and
+$$
+ U=b+(1-b)x+a x(1-x)+d x(1-x)(2x-1),\qquad P=SU,\quad\rho=\sqrt P .
+$$
+The shape variable here is the octic coefficient $d$. The constant $a$ may be fixed throughout the rectangle. Assume $0<b<1$, $U>0$ and, uniformly there,
+$$
+ 1-b>3|a|+7|d|,\qquad 1-2b+a-d>0,\qquad |a|+|d|<1 .
+$$
+For example $U\geq\min(b,1)-(|a|+|d|)/4$ is sufficient for positivity. These are sufficient conditions on this new profile domain. They can be replaced by direct polynomial sign estimates on a particular smaller box.
+
+Put $R=2PP''-P'^2$ with derivatives in $z$. Expansion gives
+$$
+ P=b+(1-2b+a-d)x+[-(1-b)-2a+4d]x^2+(a-5d)x^3+2dx^4,
+$$
+$$
+ R'=2PP''',\qquad P'''=24z[-(1-b)+a(-2+5x)+d(4-25x+28x^2)].
+$$
+On $[0,1]$ the absolute values of the two polynomials multiplying $a,d$ are bounded by $3,7$, respectively. Thus $R$ is strictly decreasing on $0<z<1$. It starts at $4b(1-2b+a-d)>0$ and ends at $-4$ because $U(1)=1$. Since $\rho''=R/(4P^{3/2})$, its sign changes once from positive to negative on the half interval.
+
+Let $\lambda_3$ be the even ground eigenvalue for $-\partial_z^2-8\rho''/\rho$ on the regular pole domain. Consider any parameter point where $\lambda_3=0$, with the real normalized positive even ground $u$. Then $v=u/\rho$ satisfies
+$$
+ (\rho^2 v')'=-9\rho\rho''v,\qquad
+ (\rho^2v')(0)=0,\qquad \lim_{z\to1}\rho^2v'=0.
+$$
+The pole equality follows from the regular power $u=O(S^2)$ and its differentiated regular expansion. The right side changes sign once from negative to positive. Therefore $v'<0$ on $0<z<1$. The logarithmic profile variation $w_b=\partial_b\log\rho=S/(2U)$ satisfies
+$$
+ w_b'=-\frac{z}{U^2}\left[1+(1-x)^2\{a+d(4x-1)\}\right]<0.
+$$
+Indeed $|(1-x)^2(4x-1)|\leq1$. The simple-ground Hellmann–Feynman identity and $\partial_b(\rho''/\rho)=(\rho^2w_b')'/\rho^2$ give on the full interval
+$$
+ \partial_b\lambda_3=16\int_{-1}^1u\rho (u/\rho)' w_b'\,dz>0 .
+$$
+All boundary terms vanish by the same pole expansions. On a compact parameter box the pole's leading inverse-square potential is fixed; variation of its lower-order terms is form bounded on the common regular energy domain. The normalized simple ground and eigenvalue thus vary continuously, and differentiably locally in these smooth profile parameters. This derivative sign is established at every zero. It gives a transverse crossing from negative to positive there. A fixed-$d$ interval can consequently contain at most one zero. Opposite strict signs on its two $b$-faces supply exactly one; the implicit function theorem then gives a continuous primary branch $b(d)$ throughout the parameter interval, with the corresponding smooth local continuations. These arguments require no off-zero monotonicity statement.
+
+There is also a route that uses only opposite signs on full faces. Fix one reflection-invariant first mode and the same spatial normalizations throughout the box. Extend the cubic and fifth scalar works continuously to its interior, using the normalized primary ground and the same chosen complement for all parameters. For example, one may follow a separated simple primary eigenline, impose its orthogonality gauge, and solve on its complement with a uniformly bounded inverse. Every other required signed inverse, including the selected secondary channel, needs its own gap on the whole box. The extended works must agree with the actual normalized compatibility conditions wherever the preceding equations vanish. The elliptic shape parameters must remain positive definite. If the cubic has a continuously chosen simple root $q(b,d)$ throughout and $\lambda_3$ has opposite signs on the two $b$-faces while the **unsquared** fifth work has opposite signs on the two $d$-faces, the Poincaré–Miranda theorem provides a common zero of these last two functions. Without prior selection of a cubic root, the same theorem can be applied to $(\lambda_3,C_3,C_5)$ on a three-dimensional $(b,q,d)$ box with the corresponding signs on its three pairs of opposite faces. Opposite signs are to hold over each entire face, with consistent orientation for each component. This reasoning does not identify zeros by allowing a secondary eigenvalue to cross a pole.
+
+Such a common zero concerns the specified normalized first mode and fixed material chosen at that parameter. An actual open-path solution, its metric tolerance, global thickness and the two amplitude requirements need their own verification. The face hypotheses above remain to be demonstrated for any proposed numerical rectangle.
