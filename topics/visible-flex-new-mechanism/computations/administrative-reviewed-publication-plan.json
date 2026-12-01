@@ -1,0 +1,57 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r938-a-finite-material-curvature-patch-excludes-a-prescribed-positive-reach-at-small-gram-error",
+      "message": "R938: quantify both signs of a finite material curvature obstruction at the required Gram tolerance",
+      "map": {
+        "results/R938-a-material-curvature-patch-of-one-sixty-fourth-of-the-required-reach.md": "15b3a1677f714353972bce9bc8245bfe454af3b9",
+        "open-progress-through-the-real-cubic-amplitudes-and-two-clock-returns-20261201.md": "8a381f86167304af3650eb9f0ec00f48c3aac618"
+      },
+      "openArchive": {
+        "path": "open-progress-through-the-real-cubic-amplitudes-and-two-clock-returns-20261201.md",
+        "title": "真Cubic双幅、八次与投影返回、两种时钟的未完进展",
+        "introduction": "本页逐字保留 open.md 中从 H94 五个实际返回到 H99 实际正结果之前的连续进展。归档仅缩短工作入口，不关闭任何未解条件，也不重复已经登记的试验。各分支的实际父状态、费用、证明范围及下一项义务均保留在以下原文和其链接中；较新的实际返回与正在执行的任务见 open.md。",
+        "start": "- [H94五真返回]",
+        "end": "- [H99真实正结果]",
+        "replacement": "- [真Cubic双幅与两钟的原进展](open-progress-through-the-real-cubic-amplitudes-and-two-clock-returns-20261201.md)：H94/95/96/97/98、Cubic真3、双钟真2、B1协方差、B0双钟、H89宽4及原各实际输入/费用/未解条件逐字保留；归档不关闭任务，较新返回继续列下。"
+      },
+      "title": "固定g有限宽曲率窗与η≤2e−6的定量面积冲突",
+      "open": "- [有限曲率窗排除](results/R938-a-material-curvature-patch-of-one-sixty-fourth-of-the-required-reach.md)：s=τ/64、η≤2e−6；整球Kg≥5/(4τ²)，或单图矩形全Kg≤−5/(4τ²)并有g下界/边界距覆盖球，均与reach≥τ冲突。τ须整个所排类的必要下界；当前自由初端单个D下或D上选尺不能排除所有实现，单点K也无此结论。",
+      "log": "根全文独核15b3a167及两正严格余量；实际打开Aamari et al. arXiv1705.04565，Prop A.1(ii)确认intrinsic inj≥πτ。闭曲面平滑近似仅需|κ|≤1/τ+o，Klingenberg最短cut给真正闭测地线、Fenchel排小闭环，无需误用带角loop或假设近似reach。球含关系与面积密度1±η给球面下/双曲上比较；正K有cut仍可上包，负K单图边界距离与Gauss–Bonnet无二角形保证小球无cut。\n\n取s=τ/64后的正/负无量纲gap分别1/196608−2η−25/(16·360·64⁴)及1/196608−2.01η−η/(3·64²)−1/(175·64⁴)，在η≤2e−6严格正。C²参考用实际immersion平滑及半径递增处理，不从C0误差点微分。尚未将任何实际冻结g判出；若初端自由，须整允许类共同D下或明确只排当前尺度。附open精确连续12501B进展原样归档，保留全部原未解事项和引用，未重分类完成。"
+    },
+    {
+      "key": "r935-eight-sources-for-paired-open-patches-on-the-four-actual-coupled-octic-states",
+      "message": "R935: move the four actual coupled octic states with paired open reference patches and independent endpoints",
+      "map": {
+        "scripts/r935_the_bounded_high_order_response_of_the_two_actual_secondary_bodies.py": "1454fdbf2bfc9ac8aa0a980d7ed72fb28fb58b91",
+        "scripts/r935_two_native_label_charts_and_saved_secondary_contacts_at_their_original_loads.py": "dcfce6f419b1ecb82510946451fb161ac9b8f799",
+        "scripts/r935_paired_open_material_patches_from_a_single_rigidly_placed_reference_sphere.py": "4d50101f37eb95490854220c2a625b0b2e467547",
+        "scripts/r935_all_returned_octic_curvatures_and_ordered_partners_at_their_original_material_times.py": "886a14dc10a1f0699d576020519558188c15a12a",
+        "scripts/r935_independent_octic_endpoint_bounds_after_paired_open_reference_patches.py": "c0d490792be7d2a36d54183ad5119b3cfde38348",
+        "scripts/r935_repair_the_four_actual_octic_branches_using_complete_material_patches_and_both_endpoints.py": "f30495efdf7913c46940e1f6822b47857d9c28f2",
+        "computations/run-r935-paired-open-patches-and-free-positions-on-the-four-actual-coupled-octic-trajectories.json": "17a8542dc5948cb551fbba469c1d4b483da9245c",
+        ".github/workflows/visible-r935-paired-open-patches-and-free-positions-on-the-four-actual-coupled-octic-trajectories.yml": "88f967d5453cbd76284313bc2fcacf6a43fb3173"
+      },
+      "title": "H102接四个H97实态的双核补片与独立两端",
+      "open": "- H102八源b31fff接15524026075实8/7/6/6，恢复每支held/wholeD巨大真峰和原history请求索引/载荷。单proper姿态贴同接触双核，完整C²窗过渡与两端高阶XYZ真六迹共求；两端分别whole包、双O3及末弦像差重证。原共享Jacobi首列/零首值首速保，不借中央全reach。",
+      "log": "finite_angle_ultra唯一完整独核四新科学核心与两旧小差/入口/配置，根核cfg17a854/WF88f967及两旧实际main diff：read/history仅最后piece=Piece参数、各两构造点调用piece，旧调用默认保持。检索旧文件引用无具名workflow触发，新增仅新cfg/WF触发本次工作。已推paper4619e8不再重复入map。\n\n官15524026075/SHA d11d1eac、新父1905811770919ns、8/7/6/6与原15508651380/817954852940、独立donor15482456797/613678669210准确绑定。每支本来held/wholeD五Gram、两κ、双序±球和历史material pair/diameter/request编号按原leg/load恢复；新片优先真实坏位置，不回旧网宣修好。Chart实际六迹与窗product，双核同proper R/c；两腿高阶XYZ独立、共同原首Jacobi列、零窗口与O(t²)起控保原首速。t=1真位置、PatchedEnd有理两端包和各新全初D/双手性/终弦均同实体，过渡后仍全实际读，不授连续厚度。"
+    },
+    {
+      "key": "r935-a-holomorphic-ground-graph-and-certified-interpolation-of-both-cubic-coefficients",
+      "message": "R935: continue the normalized ground analytically and certify the whole cubic interval by interpolation",
+      "map": {
+        "results/R935-continuing-the-octic-ground-and-both-cubic-roots-across-the-original-parameter-interval.md": "75c7a2169ef3e66c0b11c4d873655779d2747845"
+      },
+      "title": "H103解析ground图与整段C3的可验证插值",
+      "open": "- [H103解析覆盖](results/R935-continuing-the-octic-ground-and-both-cubic-roots-across-the-original-parameter-interval.md)：Qf=(f−端线性插值)/(1−z²)给旧极除的固定解析延拓，五旧逆只用复扰动转移；γ联合收缩若成功给β(d)。真实有理节点+Cauchy余+Bernstein包整I的c0/c2；失败则同定义二维tensor。所有所需数值尚待验证，不宣整I两C3/第五零。",
+      "log": "根全文独核75c7a216：Q Cheb系数−(4−2δi0)Σj j a_(i+2j)与4r²/(r²−1)²范数正确；复域固定方程/规范给真graph上的原字段，离graph只作一致解析延拓。五旧逆M_k与Green范数给M_kG_k δV<1的新域转移，不重校旧谱；正平方根分支需同复域有向残差围。\n\nγ_b/s的统一偏差k<1及中心γ+rd supγd≤s(1−k)rb给每复d纤维圆盘收缩，统一迭代得holomorphic β。与原real唯一图须disk包全原B或中心辨认并靠原非零γb开闭延续。Cauchy节点误差M R/(R−1)[2/(R−1)]^(n+1)，各有向节点转Bernstein取系数全域界；必要二维余M(eb+Λb ed)从相同Q延拓取节点。仅当全I真c2≠0且0<−c0/c2<σ²才有连续两C3；再需同反射支两实际未平方第五异号/同13增广才给五阶零，当前未得到这些数值结论。H99中心/H101端面只在实际覆盖对应节点时复用。"
+    }
+  ]
+}
