@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 03:22:55 UTC，main 64017667563c08c5b12a373ac6a68c9868799a01。
-私库：2026-12-01 03:22:55 UTC，main 725d3f1d1c0235f2f13f08e2e0c49748378dd48c。
+公开：2026-12-01 03:22:57 UTC，main 946b31f52af09f43cc588ecdc7099248c45a65c8。
+私库：2026-12-01 03:22:57 UTC，main 6f541a642e76f909f7094d69f74d3c2406d15f73。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,8 +49,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-canonical-unramified-logarithmic-label-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-split-dyadic-two-selftwist-source-classification-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[canonical-unramified-logarithmic-label](results/R1082-a-canonical-arbitrarily-deep-unramified-anticyclotomic-label-on-the-moving-frobenius-packets.md)：每p及k有≫p^(p^k/2)原137属最大CM域，χlog(a)=L(α)/m modZp是真完整类群特征，χlog(pβ)=2L₀(2B)/p^k阶恰p^k。ring-class整扩张给反圆分塔前e≥k层处处未分歧及指定非零d_K；未给椭圆首迹非零。
-
-[classical-gaussian-integral-toric-first-digit](results/R1082-one-classical-gaussian-eigenform-reads-the-complete-logarithmic-hilbert-derivative-mod-p-squared.md)：真unramified algebraic Λ_w与单一level32 Gaussian新形式f₂w给完整toric period P_w∈pO，P_w/p modp=Σγ d_K U_+；原双旗donor为4b倍。全部class、Hasse-one transported frame与主ideal尺度相消均保留；估值一仍待。
+[split-dyadic-two-selftwist-source-classification](results/R1082-the-split-dyadic-conductor-and-both-gaussian-quadratic-twists.md)：固定−959与X0(32)，只改2处导子/实际循环32旗、取γ或γχ−4：深a≥3全fiber整消；a≤2全部16旗由真实Q(i)自同构还原，生存Hall读数只差Gaussian单位和augmentation1的整群环单位。没有新独立原q源。

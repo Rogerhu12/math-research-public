@@ -101,3 +101,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：每p及k有≫p^(p^k/2)原137属最大CM域，χlog(a)=L(α)/m modZp是真完整类群特征，χlog(pβ)=2L₀(2B)/p^k阶恰p^k。ring-class整扩张给反圆分塔前e≥k层处处未分歧及指定非零d_K；未给椭圆首迹非零。 [完整证明](results/R1082-a-canonical-arbitrarily-deep-unramified-anticyclotomic-label-on-the-moving-frobenius-packets.md)。
 
 已证明：真unramified algebraic Λ_w与单一level32 Gaussian新形式f₂w给完整toric period P_w∈pO，P_w/p modp=Σγ d_K U_+；原双旗donor为4b倍。全部class、Hasse-one transported frame与主ideal尺度相消均保留；估值一仍待。 [完整证明](results/R1082-one-classical-gaussian-eigenform-reads-the-complete-logarithmic-hilbert-derivative-mod-p-squared.md)。
+
+已证明：固定−959与X0(32)，只改2处导子/实际循环32旗、取γ或γχ−4：深a≥3全fiber整消；a≤2全部16旗由真实Q(i)自同构还原，生存Hall读数只差Gaussian单位和augmentation1的整群环单位。没有新独立原q源。 [完整证明](results/R1082-the-split-dyadic-conductor-and-both-gaussian-quadratic-twists.md)。
