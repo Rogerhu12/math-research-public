@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:08:48 UTC，main 9160fc0b339b712e9266680225078ed27bb3bd62。
-私库：2026-12-01 01:08:52 UTC，main 5ed28ff3d0bc66e9ee2492e8d86b25fe38901964。
+公开：2026-12-01 01:09:02 UTC，main bd209bde34173ceba99e13c1468ccda595754e7e。
+私库：2026-12-01 01:09:06 UTC，main 74525b7df9696e877a80b4699b607ecadc3f4c7f。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,10 +49,8 @@ E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定�
 
 [此前完整交接、已推结论及全部旧归档链](HANDOFF-before-native-four-marked-differences-20261201.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-whole-three-active-neutral-kernel-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[原标记中的显式norm对偶](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)：ω∈I^(2p−5)付ωQ=0、ωT=N；b全旧严格且supp真Z对偶diagonal，经quotient给usual η。若η来自usual B则真实下层WC与Z的全local和非零违reciprocity，故CT(δZ,η)≠0；仅I b是N上usual。
-
-- 已证[同一norm对偶的四个原差分](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)：(Q,T)完全交给W+res S与Re₁仅交顶socle；I b的四独立usual坐标符号+,+,−,−。冻结完整原轨后仍可真实Chebotarev指定，尚需第二来源的全局互反。
-
-- 已证[原−959两字符tame边界](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)：2理想类order9给真正密度子射线，完整端点symbol保所有2/137标；深导子整行消，导p两修正及3阶derivative给原S e₊D*的单位倍。仅水平边界，原局部化period非零仍欠。
+- 已证[三active的整个usual群](results/R1084-the-complete-usual-groups-of-the-three-active-labels-and-their-neutral-kernel.md)：两实际有限深度下PT/原local给真三槽图；两线性一二次Koszul得Sha(B₃)=D₂²、Sha(B₃′)=D₂³，R→O高同调图为0。实际N_H Kstu=π⁴Q_C识别连接群，非无限深度假设。

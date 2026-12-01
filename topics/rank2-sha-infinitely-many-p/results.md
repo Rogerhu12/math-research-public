@@ -145,3 +145,5 @@
 已证明：同一完整W与res S固定后，(W+res S)∩Re₁=kN_Ge₁；显式norm tester的两一次及两二次差给四个独立全旧严格usual坐标，可在真split transvection素处逐一指定。 [完整证明](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)。
 
 已证明：正密度子射线上，原j端点两字符K₂的全水平tame估值经原S、偶反转和负共轭投影等于原−959完整属除子的p单位倍；全部p²/p³导子行在除p前整消，两导p修正保留。 [完整证明](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)。
+
+已证明：原三标签全faithful范数簇B₃及联通neutral核B₃′的整个通常Sha[p∞]分别为D₂²、D₂³，D₂=k[ε]/ε²；多出的一份D₂由实际neutral点连接群给出。 [完整证明](results/R1084-the-complete-usual-groups-of-the-three-active-labels-and-their-neutral-kernel.md)。
