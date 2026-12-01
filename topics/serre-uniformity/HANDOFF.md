@@ -4,22 +4,23 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：91adb7e8b312728670186d5c796221202e961a3c**（2026-12-01 10:24:46 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：a55bee3666edcb00621aae7771792f884ffb1ad8**（2026-12-01 10:32:00 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 10:18:22至ccd19ae1efc5bccda4e3a09f241c8abe602b187f，两README相对a10fb47856aafe3f607a018d39c46d1131d133cb空差异，完整实际日志已读；run46625210850/job142565001203，[回执](notes/2026-12-01-actions-rule-pull-receipt-1018.md)。13106 blobs/111054270B/无超限MD；距前次36分01秒。下一真实pull≤11:18:22（计划11:00）。
 
 执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，10:17重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-affine-quotient-pencil.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-fixed-nontorsion-neighbours.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 
 ## O6：全部非CM的实际表示
 
 [R1733](results/R1733-original-Miller-units-first-Cartan-exit-and-full-primary-unit-component.md)在整数j、p至多二次好SS的原非CM分支，从E[p^(n+1)]四个实际Miller评价精确抽出1724首退出的两独立Kummer类。非p好模型的垂直项在比中相消；中央a²角色及唯一p位将它们变成同类的真全局单位，原p位均为p次幂。局部像任意层只说共轭，j≤n才与全局基中字面N_j相等。n=1时整V=W*(1)的Dirichlet重数一、无根单位块，故这两类穷尽整个二维V单位分量，其局部Kummer映射全零。未给原V非零局部单位；n>1不偷范数/p下降，Δ线单位中央权0不代V。
 
-[R1729](results/R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)把1724同一首退出读回原a_q：每个好惰性q有c(Fr_Q)=−overline(a_q/(q p^n))·ρ̄(Fr_q)，故n=min v_p(a_q)，达到者密度(p−1)/(2p)，两反射类各(p−1)/(4p)。非CM使所有原p商j不同，定线反射域真为F₀=Q(j(E/C))；p局部零/无Tate支撑时p|h_F₀且p在F₀全驯分歧。对(−q/p)=1，两条norm q原理想在同一原Φ₀商互为相反；在q<p^(2n)/4窗内真实像全零。类群/非p射线读法另需1724的p局部零，纯cocycle与密度不用；未付该窗内理想生成或统一小q界。
+[R1729](results/R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)给真F₀=Q(j(E/C))，c(Fr_Q)=−overline(a_q/(q p^n))ρ̄(Fr_q)，n=min v_p(a_q)，达到者密度(p−1)/(2p)。局部p零且无Tate支撑时，F₀中两norm-q理想在同一原商互为相反；q<p^(2n)/4窗全零，不付小素生成。
 
-[R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
+[R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)由原最优n构造忠实二维反Cartan W首退出。二次好SS下原未分歧自扭及整对齐付p局部零；非p Tate支撑恰v_p(−v_qj)=n，真实射线Cl_𝔪(M)/p↠W。支撑空则p²|h_M、两反射域各p|h_F；普通W商零才迫n=min v_p(−v_qj)。p≡1 mod12涵盖该模像全原非CM，其他e3/4/6的p行仍保。实际单位的全部局部行和为零尚未排。
+
 
 下一直接消费原W类群商及(1724.25)全局单位；不能以固定CM的Selmer零群或小素密度代变化M的消失。1729已付actual同源商域及原a_q/p^n；1733已全文终核单推；global继续原V单位局部非零或整指数约束。
 
@@ -39,13 +40,15 @@ R1723全N≤e的严格Hurwitz三角式保p^iG_i整；t≥1才有S_p/p≡G₁。1
 
 ## O0：反向/正向原点及四维包
 
+[R1731](results/R1731-original-fixed-nontorsion-flex-neighbours-and-all-local-Mobius-levels.md)把原正向六个非环面切线点锁到固定B_c=(−1/(4h_c²),−3e_c/(2√d h_c))的CM单位倍，距离恰pm_i、首系−6ξ²/(v₀−v₀⁻¹)。B_c三方向在K₀上独立非挠，区别于R1366倒数三同源原像。原F_*扭号在全部N为(d/i)，其原Q_i的pⁿ可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，b_i保真Tate周期单位；u_i<k_i给精确首非零层，u_i=k_i则全部层零。i≡3 mod4恒属后者；另一模四类的固定单位范数给小余因子实际检测，未证原N必含所需素数，高n不硬传仅模p的A标记。
+
 R1728给原反格精确二主饱和商(Z/2)²、真半格½D₄，无质量假设；六分歧评价、原V₄四盖和反迹四除点下降付清，充分大r后原挠恰E₀[2]。R1726在μ(N₋)≥(2C+δ)logB时同时付所有奇ℓ饱和，故整Smith(1,1,2,2)。几何全饱和用C₆度数3|v|²及Hurwitz覆盖半径；固定ℓ用真除点盖/Faltings，变大ℓ用全Hecke，ℓ=i保形式深pm_i/2−1。半点能约到非零二挠，不能径缩质量界。
 
 R1722真Hurwitz四格与Γ₀(3)两反射全p+1核给C=√6{log(2+√3)+√3log2}/(4π)<½。单反包不p饱和迫μ(N₋)/logB≤2C+o<1，全负支因此p饱和但未排完幂；一般不饱和须≫p个实际偶重正位，两CM指定标量且各>p⁴/16，不假L分裂。R1719双包不p饱和迫负质量≪r²p^(−1/3)、≫p^(4/3)个此类正素；单反包已有r²≫p³logr，任意大r保。真全三标记排1704跨号条件例，旧条件预算未撤。
 
 R1717/1716同一E₀扭上的相反L字符给真实八维两标量Gram；三个Bernardi值不能全零，H_A=H_F时八维非退化，但未迫高度零。R1709/10两原点整数本原和有理挠零，只有ℓ=p沿真φ运输。R1712秩一预印本BSD/BH仅付增长窗，β_F=aκW及全部Θ_i同一个a，高秩/全loc零仍在。1632四β至多一零、1695仅在全原假设全负支排单β_F零；strict/ordinary/可除Sha及1663–71固定零支在完整归档保留。
 
-1731固定非挠邻点、原Q_i全部pⁿ层已冻并O1全审PASS，root续核；不登记额外扩域类群来替原矛盾。
+1731已终核单推；O2继续同固定B_c的实际椭圆Kummer定位，不把乘法Kummer同一点值认作相同类。
 
 ## 永久边界、复核与接续
 

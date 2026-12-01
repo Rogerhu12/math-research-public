@@ -16,6 +16,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原全局点与实际局部输入
 
+[R1731](results/R1731-original-fixed-nontorsion-flex-neighbours-and-all-local-Mobius-levels.md)把原正向六个非环面切线点锁到固定B_c=(−1/(4h_c²),−3e_c/(2√d h_c))的CM单位倍，距离恰pm_i、首系−6ξ²/(v₀−v₀⁻¹)。B_c三方向在K₀上独立非挠，区别于R1366倒数三同源原像。原F_*扭号在全部N为(d/i)，其原Q_i的pⁿ可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，b_i保真Tate周期单位；u_i<k_i给精确首非零层，u_i=k_i则全部层零。i≡3 mod4恒属后者；另一模四类的固定单位范数给小余因子实际检测，未证原N必含所需素数，高n不硬传仅模p的A标记。
+
 [R1728](results/R1728-original-reverse-flex-halves-and-exact-two-primary-saturation-index.md)原反向Hurwitz格的精确二主饱和商为(Z/2)^2，不要求负质量。六分歧点的共同值给σ:𝓗→O/2=F₄，kerσ=D₄、𝓗⁺=½D₄；原X₆→C₃的V₄盖及恒等六标记H点使二除截面真在原H定义。任意附加étale属一盖上，反迹四除点的deck差仅二挠，故其两倍下降C₆，排全部第三二除方向；完整除点盖皆属≥2，Faltings付有限r。充分大r后原挠恰E₀[2](H)。加1726负质量门后整Smith为(1,1,2,2)；这些半点可约到非零二挠，不能径缩旧形式高度预算。
 
 [R1726](results/R1726-original-negative-mass-threshold-and-all-odd-saturation-of-the-reverse-flex-lattice.md)对原反向四格证明：任意固定δ>0，若μ(N₋)≥(c₋+δ)logB，c₋=2C<1，则独立充分大r,p下整个饱和指数为二幂，所有奇n同时给真实(Z/n)^4 Kummer像。C₆的四维Hom格由精确度数3|v|²和Hurwitz覆盖半径≤1/2证几何全饱和；原X₆→C₃为V₄ étale四盖，迹保所有奇ℓ。固定ℓ的实际除点盖分歧、各分支属≥2，以Faltings排有限r；变化ℓ用同一全Hecke列表。ℓ=i负位因超奇异还原无i挠而得深pm_i/2−1，和i≥r/2矛盾，不漏此位。全负分母适用；阈值未有效化、二主格及质量补集仍保。

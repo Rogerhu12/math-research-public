@@ -1,5 +1,7 @@
 # 结论索引
 
+- **固定非挠三邻点、真相遇深度与原有理局部全部p层**：[R1731](results/R1731-original-fixed-nontorsion-flex-neighbours-and-all-local-Mobius-levels.md)把原正向六个非环面切线点锁到固定B_c=(−1/(4h_c²),−3e_c/(2√d h_c))的CM单位倍，距离恰pm_i、首系−6ξ²/(v₀−v₀⁻¹)。B_c三方向在K₀上独立非挠，区别于R1366倒数三同源原像。原F_*扭号在全部N为(d/i)，其原Q_i的pⁿ可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，b_i保真Tate周期单位；u_i<k_i给精确首非零层，u_i=k_i则全部层零。i≡3 mod4恒属后者；另一模四类的固定单位范数给小余因子实际检测，未证原N必含所需素数，高n不硬传仅模p的A标记。
+
 - **原首退出的Miller全局单位与完整V块局部零**：[R1733](results/R1733-original-Miller-units-first-Cartan-exit-and-full-primary-unit-component.md)在整数j、p至多二次好SS的原非CM分支，从E[p^(n+1)]四个实际Miller评价精确抽出1724首退出的两独立Kummer类。非p好模型的垂直项在比中相消；中央a²角色及唯一p位将它们变成同类的真全局单位，原p位均为p次幂。局部像任意层只说共轭，j≤n才与全局基中字面N_j相等。n=1时整V=W*(1)的Dirichlet重数一、无根单位块，故这两类穷尽整个二维V单位分量，其局部Kummer映射全零。未给原V非零局部单位；n>1不偷范数/p下降，Δ线单位中央权0不代V。
 
 - **全移动商仿射系数、实际P2/P3和完整首位三CM迹**：[R1732](results/R1732-original-integral-affine-quotient-pencil-and-three-CM-trace-of-the-complete-first-digit.md)证明实际P_z全部非首系数至mod p³为仿射，L_z=[L₀(1−zΞ)]_<q modp²。原字面Hasse测试在全部同源商的迹为d(0)−pℓ_r(d)/B₀，故完整r的P2及全P3同在此族读取，保一个χ、全部SS及β=1；d₂差非零不代其余行。1699两真实整J用同一L_z/L₀读取，完整G★只在原有理点集降次。有限负部Π_J给∂_zΣΠ_J=J modp²，Newton有限log另锁全部积分常项；原whole总合后于I内/p才是N_y。单CM的明确余数Σc_i[τ^i]F²/(i+1)仍待，不能删另两CM或宣称指定失配。
