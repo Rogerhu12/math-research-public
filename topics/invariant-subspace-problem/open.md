@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-three-high-P-free4-4238-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-low-head-thick18-4239-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4238严格总和二真P8/9/10已给初始free4与完整三生成模；整原相容仍开。** [1411行完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-original-high-P-free-four-full-three-generator-module-and-high-N-quadratics.md)沿4236整b列不含c1/X且F5=Xi_b真实保，以q=q°+2z4(Y+Xz)ei及全三次Taylor得三条真二次；旧β=12ai ab付款，两个首一平方FX/FY首项互素，任意底环自由基1,X,Y,XY，全MX/MY列明确。第三P为L=XY−c0−c1X−c2Y，保全部L/XL/YL/XYL，经π精确给B³/imC，不能称free3。ΩP=detC由adj e0普通返三P；最小保留系数环中χ4头−J²/(16β4)、χ4c3²头−4(1−ai)²d8⁴/β4，固定K全三次k给d8度10头12，故该裸环非零；其它真曲线/mean/位置商可能使其类零，未称独立或空，J²/d8零厚层全保。P15/P12两个旧单位首一3、P14未付导数行均保额外源；三个全高H/P组合总次数≤2，E10P14−F′Q10和完整P15短除给RT≤2但未称非零。全部余源J用同free4原余商及πNF(J,XJ,YJ)三列，保C得完整3×(3+3m)模，绝不拆三个坐标当零。仅Artin底环及实际支持后length≤3lenB，不计其余位置/权/尺度。实际β_raw/原Ev/F5、双自项、N/四mean/同χ与全部旧单位费用全返；4236双方曲线/原mean/原33同点保，成功4231与所有冻结输入不播。
+**4239严格总和二三低P头整退化厚层得到真实第五标量及十八生成相容；该层与整图仍开。** [1093行完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md)对真实F5=pY+R5、P6=pX+qY+R6、P7=qX+tY+R7，以旧2β三角换rho/c3/c2；全部头子式D=(p²,pq,q²−tp)只是新条件理想，未称原I强制。整个D在B[t]上free3基1,p,q、(p,q)³=0；全R5²/R5R6/(R5R7−R6²)普通来源保χ²头−k3^6但不反。原B4/曲线四次差商含完整Ev给R5(c2)−R5(0)=c2q+pc2(Dc−Db/ell)，核心第五标量Θ5不含χ/X/Y/t，完整cube给Θ5³∈I+D，未证非零或Θ5本身入I。核心p=q0的真P6为t²+C6首一，原P7全norm不拆；接4238真三P的三生成商得核心六生成，0⊂pA⊂(p,q)A⊂A三层各为核心循环商，整个D≤18生成。仅Artin底环后真实查询支持length≤18lenB，其余权/位置/尺度未计；k3=0/C6=0/t²=0及全部nil保。仅t开图用q³有限逆Y*=Y0+εh0+ε²h0h0′、X*=−h(Y*)/t，P7/P8普通双向，未付t全局单位。4238 free4/B³呈示/ΩP与高N/P二次、4236双方曲线/整b列Xi、全P/H/四mean/K/self/实际同χ与正分母仍同点，所有旧冻结或成功输入不播。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 

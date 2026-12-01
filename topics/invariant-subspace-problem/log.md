@@ -166,3 +166,9 @@
 - 原P8/P9/P10在新b列上为βY²+线性、2βXY+B1Y²+线性、βX²+2B1XY+B2Y²+线性。两首一平方free4，L全4列除唯一XY头给完整B³/imC；adj e0返回ΩP。χ4负平方与J完整，χ4c3²头−4(1−ai)²d8⁴/β4；固定K Q三导数给k=(w+1,5,−2w³−6w²+12w,w4+4w³−12w²)，d8度10头12。非零仅未取其它原关系的最小系数环；J²、d8及所有nil不删，不反Ω。
 - 原P15/P12两首一3仍保额外，P14=F′Y+B14未付F′；两真实star Gram完整给H10/H9/H8三次层，和四P全式相消得三真二次。Q10=A10+Y E10且度2/1，E10P14−F′Q10≤4及f短除RT≤2有原乘子但未断言非零。各余J保πNF4(J,XJ,YJ)三完整列和C，不拆系数、不冒free3；实际F5=Xi、βraw/第一矩/权差、Gram平方/双self/N/四mean/尺度全部返。
 - 4237 main2323f292ef51c4f9abce417a5d3a79b18dfb9d93/11:10:39.809643，run46633852470/job142595088992，真read777b4ab2ed7c6cf13a5e5ac7ae31e05f58108db8/11:10:35.921273，两README7995ed4/5fbd905无变，题197959224B；上一topic元数据log47293B/index63950B，未全取大文件。私库10:50真pull/readba3a1455…状态准确；本地exec失效按根17续。新七pure/H40/qt有限FIRST未执行，当前三低头整退化nil与311实际epsilon高N续；所有冻尾不播，普通ISP未完成。
+
+2026-12-01 19:23 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4239 canonical6e45fce9053bbb9ebe7dbdbf9ffcb92fe8777678，21985B/1093/SHA5ff76721d7c7617a85f87d73b84f69f51b74604c044b391228026472d4da4fa3。root全文静读手核三仿射行、2β三角坐标、全部R乘积、b有限差/实际Ev修正、Theta立方与P6/P7/core18/t开逆，0数学/import/AST/pilot。stable只局核已显示有限逆/生成数，不冒全文审；既刊父源字节不变。
+- 新D为真实三头2minor理想(p²,pq,q²−tp)，不是此前原I已付款。完整free3表与q³/(p,q)³费用保；R5三乘积和χ²头不倒k3。原B4(c2)−B4(0)=−pc2/ell与Cb全四次差给真实R5有限差，核心Θ5不含χ/X/Y/t；(Ap+Bq)³完整显示D乘子，故只Θ5³普通返，不删nil或擅称非零。
+- 同p=q核心b列不含c2，真P6完整Taylor给4βP6=t²+C6，原P7全两根norm有字面源。旧三高P三生成接首一t²得core6，三循环商层给整个D≤18生成；查询支持仅在Artin底环后给长度界。仅t开图ε=q/t²，Y*=Y0+εh0+ε²h0h0′，ε³有D源，完整有限几何逆返P7/P8双向恢复X/Y。raw头乘积差、β/ell/Ev、b/K双self/N/全mean和实际γ6−χm3费用全保。
+- 4238 mainad45eba566ad4225a22ba528511dc9a85a330298/11:15:26.098282，run46634626768/job142597765114；1次NFF立即pull--rebase再推，末真read8430d3174753d96e08278bb0c6fb24c8a77ce303/11:15:24.217400，根7995ed4/题5fbd905不变，题198038280B。私库10:50真readba3a1455…/QUEUE准确；11:16exec仍无法建进程，按根17续。新H40/qt七pure FIRST代码/全原定义未执行；311真实epsilon/Xi0与strictsum2全部残源继续，旧尾不播，普通ISP未完成。

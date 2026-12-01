@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二三低P头的全退化厚层、第五标量与十八生成相容** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md)。真实三角头坐标与完整D=(p²,pq,q²−tp)，free3/全nil不删；原F5给Θ5³，core P6首一2+三高P得六生成，三循环层给整厚18。t开图有限nil逆恢复X/Y；全部条件范围、真实支撑/高源/mean/尺度保，未证D由原I强制或此层空。
+
 - **严格总和二真三高P的自由四元、完整三生成模与高N/P二次相容** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-original-high-P-free-four-full-three-generator-module-and-high-N-quadratics.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-original-high-P-free-four-full-three-generator-module-and-high-N-quadratics.md)。原P8/9/10与FX,FY,L双向；全MX/MY、L四列→B³/imC、adj普通ΩP及最小系数环非零最高层。全原高N/P二次、RT余商、各余源三完整列、所有原费用与零头厚层保；Artin底环后才≤3相对长度，未证整图有限或空。
 
 - **整𝒟/ell零面真实加权mean、全局首一二次与四十次纯h必要覆盖** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-weighted-mean-global-monic-quadratic-and-forty-degree-necessary-h-cover.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-weighted-mean-global-monic-quadratic-and-forty-degree-necessary-h-cover.md)。WE全原费与RE消v，原Qy付Z−1/F−m；t首一2保所有根，完整Gt余商/2阶伴随给非零H40≤40。先h有限≤40再qt≤80及支持/七pure，再UΘ≤320；未计mκ/germ/位置，未证单位或原面空，0数学执行。
