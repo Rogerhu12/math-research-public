@@ -133,3 +133,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1263 — actual closed curvature-preserving centers; one torsion function remains
 
 完整11493B证明给不同的真空间中心族，固定逐点曲率与全Frenet周期；全tube reach≥.225、初D<1.927、八真固定标记δmat>.49，曲率最小点的挠率零/非零区分终态，故δE>0。原面积与Gauss密度逐点固定，唯一变化为纵函数η(l+δ)−η(l)，零均值、周期primitive |Ω|<3π/2，但其真实规范剪切终幅>40/B。真实角注册只把误差集中到一个纵Gram，未给ppm或固定g收敛；下一步须真改截面/中心吸收该项并付全返回。[完整证明](results/R1263-a-closed-physical-center-deformation-preserves-curvature-magnitude-and-leaves-one-longitudinal-torsion-shear.md)。
+
+## R1264 — actual proved scope and remaining physical problem
+
+完整13704B证明由五个时间系数、complex-null rank≤1、真rank2 minimal片的正g开闭延拓和rank1全外微分控制，推出全部同g闭面圆笔只有刚转/平移，δmat=δE=0。排除的是单一Cartesian时间谐波，既含X为immersed也含退化中心；不排X±Y二点或高谐波和非线性族。继续真正非线性截面/全返回，勿将两场平方相等假设当已有解。[证明](results/R1264-every-exact-single-frequency-circle-pencil-on-a-closed-surface-is-a-rigid-movie.md)。

@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T10:32:57.790264+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至36a485659dcbe2674f2117dd2b47ad61e95dabcc；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
+root于2026-12-01T10:33:15.610878+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至2249baf0164e26123fec772084df1aa65005129f；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -109,3 +109,5 @@ root于2026-12-01T10:32:57.790264+00:00在恢复后的本地partial shallow spar
 - **R1262。** 真r(t)∈(.2298,.2302)调全marked模，物理缩放保总面积、全注册得µg0；D<1.927、reach>.224、δmat>.49、δE>0。µ正且原面积均值1，但未证µ≈1/收敛；继续真逐点标量修正。[证明](results/R1262-an-adjustable-radius-gives-a-closed-equal-area-conformal-movie-with-full-material-displacement.md)。
 
 - **R1263。** 真闭中心固定逐点曲率，whole tube reach≥.225/δmat>.49/δE>0；固定面积与Gauss密度，余真实单纵torsion剪切，终幅>40/B。周期角注册后仍余纵Gram，未达同g容差；继续改截面。[证明](results/R1263-a-closed-physical-center-deformation-preserves-curvature-magnitude-and-leaves-one-longitudinal-torsion-shear.md)。
+
+- **R1264。** 闭连通C²正g的单一时间频率X+Ycos t+Zsin t全族必同一固定轴刚转+平移，即使中心X退化；Q=0与rank1/2全覆盖，不排高时间谐波/一般非线性。[证明](results/R1264-every-exact-single-frequency-circle-pencil-on-a-closed-surface-is-a-rigid-movie.md)。
