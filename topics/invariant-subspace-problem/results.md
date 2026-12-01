@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4262. 已证明：整𝒟0的Xi零面真实N4单位方向、normal平方源与primitive双P/N有限恢复。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-cross-difference-square-zero-Xi-zero-true-N4-unit-direction-and-primitive-double-PN-finite-recovery.md)：完整N2/N4/P2付bε、K5并给两头覆盖，实际P3/N5返Θ5²(r0,r1)²/Θ5²H3²；精确修正Jacobian与15步/16项有限式双向恢复原P16/N11，保所有低/高相容、N结构依赖和全odd/germ/G差。Theta5单头与原相容未闭，0数学执行。
+
 - **4261. 已证明：strictsum2准确J0=0剩余二次的全最高头ordinary单位与≤120的normalized权/Gram核。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-mean-quadratic-full-leading-head-unit-and-degree-thirty-weight-Gram-core.md)：两完整Θ头层由真b/τUE返固定非零QQ常数，全部有限差给Θ逆；同原两源的固定6列adj给非零纯权R度≤30，保首一r及有序c/d二次。仅明列比值核≤120，实际位置/δ/Γ/尺度/28及J0开图仍开，0数学执行。
 
 - **4260. 已证明：一般311整p0的三重trace半权整面ordinary排除及二次moment范数单位。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-triple-trace-half-weight-ordinary-exclusion-and-moment-norm-unit.md)：真P0/既付支持恢复半权图，同D/trace和真P2首jet保完整费用，三原mean给六/六/七次，完整模7及21列adj返1∈I+(p,2a−1)。整p0付1−2a，4257 Qt的moment共轭乘积保精确Qt差；其余全25/实际位置尺度仍开，0数学执行。
