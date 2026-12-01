@@ -437,3 +437,12 @@ finite_angle_ultra作者核后由独立fixed_metric_cont逐五件交叉读，根
 根实际读attempt2/job142768939997的R938_PRIOR_SHEAR_SETUP及QUADRATIC_HELICAL_SEVEN完整JSON/官上传。原列表异常真正已付5745983ns、原状态sha2bcd9e…经不可变档只读恢复，非本次新费；attempt1下载503在science前，专用failed-job retry后同源码41e90bfd…正常继续原真7。官15505792434/483368B/SHAbae68963227fc2e0ba9db9c89823307e9a2a763610fdfb5e385fbecd12820c6c。
 
 本次真11/168/36、568416703527ns、map64c587ad330f471f10f1f277cf449be76b4ba6f5619c0a40efc8b5d197e91151；两个最坏κ/最小谱在物理.988835917245197而g与ball在t1。完整严材分数10560473227074163/2^55及两独立整像比较各1/524288与原F0伴误3771/2^53保持；当前κ/g/ball均未过，未用0碰撞授嵌入。
+
+
+## 2026-12-01 — 真双材分母3次更新，严材保留而整像下界仍零
+
+<!-- reviewed-publication-key: r938-three-actual-two-clock-updates-and-the-remaining-zero-image-bound -->
+
+根一次实际读取job142751231031成功，原代理一次工具内部错不补造数据。CLOCKED_INPUT、三条RETAINED和RESULT/官上传全部核；run46678028443/headca509602…，官15505762017/184196B/SHA1e664f83e750fd332345d2272dd2650a229876d8b5341a9aaf1e0ea08b3247f4。真3/112、1510566177026ns，clock414a59f5787a16e9165b2ae9a0dbaf91f6785ee36addc42bdf5cbe11749d1d13与XYZb50a6a59eb5a8e8e763023091e8d00713207574e25aa0833d4c85892bd9eaf26同源。
+
+最终严材10412090779663045/2^55、完整初D431093894299819/448600744132608满足.3且image_lower0；不是刚体排除也不等未标像不存在。两真实负/正谱和两序ball在各真实material-time重读，冻binary6迹代数伴随的时间界不迁全实际积分/空间场。后继接此完整真三，而不是重跑原双极0/192。
