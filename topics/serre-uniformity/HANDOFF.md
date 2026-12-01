@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：0b5e6ec7b0f015168cff32eb2c51da41e0f7e062**（2026-12-01 13:10:27 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：8b71ffe71d23d7d8c48f83be6664c263d01d785a**（2026-12-01 13:13:01 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12不设冻结/独审/机械复核前置，完整证明直接登记；具体数学疑点照查。新代理显式gpt-6.2-astra/ultra。根规17环境中断不停止，根规8允许仅API可用时固定父头小文本提交。topic要求未公认来源须库内完整证明，不能只标预印本便直接采用。
 
@@ -12,7 +12,7 @@
 
 原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，13:06 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[完整H前态](handoff-archive-2026-12-01-before-complete-local-Cartan-kernel.md)逐字保留原条件范围及全历史链；[完整open前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
+[完整H前态](handoff-archive-2026-12-01-before-rational-j-obstruction.md)逐字保留三CM全公式及历史链；[完整open前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
 
 ## O1/O4：原两whole、真实高形状与指定根
 
@@ -36,11 +36,9 @@
 
 ## O0/O2：原反向/正向点、三标记与全部饱和支
 
-[R1746](results/R1746-original-Hermitian-tangent-norm-and-exact-three-CM-second-digits.md)由真Hermitian切线主除子范数、完整尖极挠和及二次分部，付精确差τ_i/ℓ_i−τ₅₅/ℓ₅₅=−B/F₅₅·(M_i/q_i−M₅₅)^p。不乘覆盖度；含s1/2整p+1团及j=p残项，原CM抬升不可换，三差零支保。
+[R1748](results/R1748-original-rational-j-osculating-Frobenius-obstruction-and-physical-fourth-jet.md)在同一属四C:w³=2z(1−z⁴)取实际平方Frobenius差，原三carry同零等价于真密切行列式K的前三jet零。八面体×μ₃下降给F=K/D∈Fp(J)，唯一J1极阶(p²−2p−3)/2、∞零，全部主部由原J1分支S_A和截log锁定。真Q行F_H满足6J(J−1)F_H′+(5J−2)F_H=−1/144；原τQ0给−864(J−1)F_H=3q_p(xP_d)。原共同零的重数为三或四：费马商零时F⁽⁴⁾=−5/(864²J³(J−1)²)非零。两段长度<p有限和精确给F_H；J0、J1正则分支均保，不以极阶、末系数或四阶非零排共同零。
 
-[R1745](results/R1745-original-Legendre-CM-Cartier-differences-and-explicit-real-test.md)以H=cLB^N P、S′=(H⁻²−1)/B消全部内极及其有限部；q_i=t_i^(p+1)保真实半线性，三差只余M_i(s)/q_i(s)−M₅₅(s)。含j0两点、0/1两端及固定CM三次约束；实差有完整beta和，但不恒单位。
-
-[R1742](results/R1742-original-three-CM-reciprocal-carries-by-the-full-p-isogeny-trace-and-Cartier.md)以完整真p+1同源迹、二核交换、原CM的T_L=ζT₀轨及深度1/(p+1)，将原三倒数carry精确化为同中心的三Cartier值；未知Hodge仅余公共单位。固定属四商的四微分给Jac等源：三差全零只付唯一长度二挠抬升存在；它是实际CM抬升另须τ(Q)=0。
+[1746](results/R1746-original-Hermitian-tangent-norm-and-exact-three-CM-second-digits.md)真实Hermitian切线范数、尖极挠和及两次分部付精确差τ_i/ℓ_i−τ₅₅/ℓ₅₅=−B/F₅₅·(M_i/q_i−M₅₅)^p，含s1/2全p+1团，不乘覆盖度。[1745](results/R1745-original-Legendre-CM-Cartier-differences-and-explicit-real-test.md)以H=cLB^N P、S′=(H⁻²−1)/B和q_i=t_i^(p+1)消全内极有限部，原三差只余M_i/q_i−M₅₅。1742的同一p+1核迹与实际CM单位轨已校准：三差零只给唯一W₂挠抬升，等于真实CM抬升仍须τQ0。实差并非单位，见p191反例。
 
 1731六非环面flex由三固定非挠B_c给出、距离pm_i；区别1366倒数三同源原像。原F_*扭号(d/i)，pn可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，真Tate单位b_i保。u_i=k_i全层零，i≡3mod4恒如此；另一类仅有小余因子检测，未证原N含所需素数。1742已付同p+1核的真实迹与Cartier桥，指定非零仍待。
 
@@ -56,4 +54,4 @@
 
 新三Cartier探针DONE：[回执](notes/2026-12-01-three-cartier-readers-finite-probe.md)，run46644075460/job142630547247，43素数47..1091全部换位SS三差无共同零；p191,d163实差确零但其它两差非零。脚本/params/result哈希在回执，不重跑；有限证据不付大p排除。
 
-root独占main，非快进按最新头/规则立即续推；1680重复撤出。1750已付ν1实际C槽，1748/49接原三有限读数继续真排零。下一真实pull13:07已发请求、≤13:35:05；所有结论完成即单推，O0–O6全OPEN，持续研究。
+root独占main，非快进按最新头/规则立即续推；1680重复撤出。1750已付ν1实际C槽，1748已付有理J密切障碍，1749接原三有限读数继续真排零。下一真实pull13:07已发请求、≤13:35:05；所有结论完成即单推，O0–O6全OPEN，持续研究。

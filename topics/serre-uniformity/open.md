@@ -10,7 +10,7 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)在原e=3,4,6潜好SS曲线的实际有限Honda系统逐层证明：modpⁿ像进非裂正规化子⇔β∈pⁿR_e，二次商必须未歧（分歧e3/6无本征，e4反对角行列式被p除）。保同一个F的准对数比较强迫w=unit·π_eβ，递推在v(u)>1/(p+1)给v(w)=v(u)；故真实地方深度ν=floor(v_pj/3)或floor(v_p(j−1728)/2)。ν≥2时真CM模p^ν、首退出W及p次幂补全C给H=H₀Kν，独证1740的H。ν1完整主核现由R1750补齐；原全局n≤ν，n<ν本位零、n=ν指定类非零。原b0平凡商及O6全局矛盾仍保未付。
 
-[R1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)在实际本位H=H₀K_ν、指数ι=1/3的明确条件下，给原全塔最大处处未歧且全部p位全裂商W_b=(Z/p^b)²，b=min(n,ν−n,min_Tate{v_p(−v_qj)−n})。e≤2由1737经典证明无条件付H，允许全部非整j；e3/4/6且ν≥2由R1743也已独证H；ν=1完整结构已由R1750补齐，不借新预印本分类。原全N范围的指数三时完整标量逐个固定三p位；一般剩余指数ιg由1750给实际p位数ιloc/ιg，；全部Tate上位的实际nilpotent轨张满W。整j两真pn Miller单位的每个本位核恰p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；n1是整个V单位块的单射/零两端。非整j保真实虚单位与未必主的除子，b0时商确为零，不宣类群矛盾。
+[R1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)在实际本位H=H₀K_ν、指数ι=1/3的明确条件下，给原全塔最大处处未歧且全部p位全裂商W_b=(Z/p^b)²，b=min(n,ν−n,min_Tate{v_p(−v_qj)−n})。e≤2由1737经典证明无条件付H，允许全部非整j；e3/4/6且ν≥2由R1743也已独证H；ν=1完整结构已由R1750补齐，不借新预印本分类。原全N范围的指数三时完整标量逐个固定三p位；一般剩余指数ιg由1750给实际p位数ιloc/ιg；全部Tate上位的实际nilpotent轨张满W。整j两真pn Miller单位的每个本位核恰p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；n1是整个V单位块的单射/零两端。非整j保真实虚单位与未必主的除子，b0时商确为零，不宣类群矛盾。
 
 [R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：原首退出W与真实局部Cartan满主单位逐层给G=π_n⁻¹N_n，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
 
@@ -25,6 +25,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 实际所需是排原变化M的W类群商，或在(1724.25)同一Artin方向证明原单位失配。p位e3/4/6完整结构已由1743/1750付清；actual同源商域和a_q/p^n读数已由1729付清，不以Chebotarev密度代小素数上界。
 
 ## 原全局点与实际局部输入
+
+[R1748](results/R1748-original-rational-j-osculating-Frobenius-obstruction-and-physical-fourth-jet.md)在同一属四C:w³=2z(1−z⁴)取实际平方Frobenius差，原三carry同零等价于真密切行列式K的前三jet零。八面体×μ₃下降给F=K/D∈Fp(J)，唯一J1极阶(p²−2p−3)/2、∞零，全部主部由原J1分支S_A和截log锁定。真Q行F_H满足6J(J−1)F_H′+(5J−2)F_H=−1/144；原τQ0给−864(J−1)F_H=3q_p(xP_d)。原共同零的重数为三或四：费马商零时F⁽⁴⁾=−5/(864²J³(J−1)²)非零。两段长度<p有限和精确给F_H；J0、J1正则分支均保，不以极阶、末系数或四阶非零排共同零。
 
 [R1746](results/R1746-original-Hermitian-tangent-norm-and-exact-three-CM-second-digits.md)将真Hermitian曲线X^(p+1)+Y^(p+1)=1的一条切线主除子取范数推到原属四商，不乘覆盖度；全部尖极挠和约化为零，故整和也零。完整p重簇配对及两次合法分部给实际等式τ(T_i)/ℓ_i−τ(T₅₅)/ℓ₅₅=−B(s)/F₅₅(s)·(M_i(s)/q_i(s)−M₅₅(s))^p，消去此前公共Hodge单位。另Fr²简单点的位移只因同一差微分在原点零而消；s=1/2保整p+1团与j=p残项，未删分支。单行τ和实际CM抬升仍不自由更换，三差零支未排。
 

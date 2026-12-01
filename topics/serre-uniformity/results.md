@@ -1,5 +1,7 @@
 # 结论索引
 
+- **指定三CM差的有理j障碍与原第四阶端**：[R1748](results/R1748-original-rational-j-osculating-Frobenius-obstruction-and-physical-fourth-jet.md)在同一属四C:w³=2z(1−z⁴)取实际平方Frobenius差，原三carry同零等价于真密切行列式K的前三jet零。八面体×μ₃下降给F=K/D∈Fp(J)，唯一J1极阶(p²−2p−3)/2、∞零，全部主部由原J1分支S_A和截log锁定。真Q行F_H满足6J(J−1)F_H′+(5J−2)F_H=−1/144；原τQ0给−864(J−1)F_H=3q_p(xP_d)。原共同零的重数为三或四：费马商零时F⁽⁴⁾=−5/(864²J³(J−1)²)非零。两段长度<p有限和精确给F_H；J0、J1正则分支均保，不以极阶、末系数或四阶非零排共同零。
+
 - **有限Honda一阶Baer和、全部地方主核及实际全球指数**：[R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
 
 - **原有限Honda的精确Cartan深度及字面j整除**：[R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)在原e=3,4,6潜好SS曲线的实际有限Honda系统逐层证明：modpⁿ像进非裂正规化子⇔β∈pⁿR_e，二次商必须未歧（分歧e3/6无本征，e4反对角行列式被p除）。保同一个F的准对数比较强迫w=unit·π_eβ，递推在v(u)>1/(p+1)给v(w)=v(u)；故真实地方深度ν=floor(v_pj/3)或floor(v_p(j−1728)/2)。ν≥2时真CM模p^ν、首退出W及p次幂补全C给H=H₀Kν，独证1740的H。ν1完整主核后由R1750补齐；原全局n≤ν，n<ν本位零、n=ν指定类非零。原b0平凡商及O6全局矛盾仍保未付。
