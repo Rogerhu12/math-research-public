@@ -75,7 +75,7 @@ root于2026-12-01T16:57:08.480783+00:00在公共Actions临时partial sparse clon
 - **160 unit2原件读取。** 新control99248895只改status；reader46688053755/job142787414412已真success，三精确小原件正文待root整读实际log。main INACTIVE、原unit1不改，无科学POST/重跑。
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
 
-<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull 08d6b238d74b8af73519764d7be44b3a8d3e4ea3
+<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull c56e0729ca3f969de9178ce6d71b853c4d1f806b
 
 - **R1285。** 闭内圈厚度完整排旧.46目标；新.40/.73耦合时钟全tube/四标与固定N局部逆已付。只小η已构造，1ppm仍条件；额外长标禁止。 [完整证明](results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md)。
 
