@@ -15,15 +15,35 @@ def read_graph(o):
     manifest=o.patch/'graph.json'
     tag=G.digest(manifest);m=json.loads(manifest.read_text())
     if (tag!=o.expected_entity or m['schema']!='R395-physical-cooriented-graph-v1'
-        or m['parent'] not in (parent,'736d84bf8cd9d4679b2e3e9ed3578bb2f7092cc30c7fd5e282f2e4b5de34009f',
+        or (m.get('released_height') is None and m['parent'] not in (parent,'736d84bf8cd9d4679b2e3e9ed3578bb2f7092cc30c7fd5e282f2e4b5de34009f',
                                '2aec58b4b9396700e2b197b8b6dcb8cee49ee435533c1430e243745feeb626cf',
-                               'fb1bba80dd27c668bad96d59d4ce2bdbd656a9efa2e314c1fc9578a660cc2c20')
+                               'fb1bba80dd27c668bad96d59d4ce2bdbd656a9efa2e314c1fc9578a660cc2c20'))
         or m['underlying_table']!=o.expected or m['retained']!=o.expected_band
         or m['configuration']!=['3/125','27/50','11/20','299/250','21/20']
         or m['phase_over_pi']!=['0','1/2'] or m['position_increment']!=G.digest(o.patch/'delta.f64le')
         or m['graph_source']!=G.digest(Path(__file__).with_name('3f95_short_waist_d2_cooriented_graph.cjs'))):
         raise ValueError('graph entity, position controls, or exact configuration changed')
     x,y,material=old.read(o)
+    if 'released_height' in m:
+        file=o.patch/'post_height.f64le'
+        if m['released_height']!=G.digest(file) or len(m['parent'])!=64:
+            raise ValueError('height field or physical parent identity changed')
+        height=np.fromfile(file,dtype='<f8').reshape(179,3,41)
+        if not np.isfinite(height).all() or np.any(height[[0,-1]]):
+            raise ValueError('height correction changes either clamped end')
+        z=[height[:65],height[65:114],height[114:]]
+        hs=[]
+        for chart in z:
+            cells=[]
+            for row in chart:
+                a=np.zeros((3,81,1));a[:,:41,0]=row;cells.append(I(a))
+            hs.append(cells)
+        factors=[I(1),rat(Q(25,4))*I(2).sqrt(),rat(Q(625,8))]
+        for j,index,other in ((0,-1,0),(2,0,-1)):
+            flat=hs[1][other];a=[flat[k]*factors[k] for k in range(3)]
+            hs[j][index]=I(np.stack([p.l for p in a]),np.stack([p.h for p in a]))
+        y=[[I(np.concatenate([p.l,z.l],axis=-1),np.concatenate([p.h,z.h],axis=-1))
+            for p,z in zip(chart,heightchart)] for chart,heightchart in zip(y,hs)]
     return x,y,material,tag
 
 def angular_nodes(bank,a,d):
@@ -33,7 +53,14 @@ def angular_nodes(bank,a,d):
     return bank.eval(a*I(-freq**2),0)
 
 def graph_jets(tables,t,j,l,r):
-    X=[list(G.at(poly,t)) for poly in tables]
+    full=[list(G.at(poly,t)) for poly in tables]
+    X=[row[:3] for row in full]
+    mapped=graph_components(X,j,l,r)
+    if len(full[0])==4:
+        for out,row in zip(mapped,full):out[2]=out[2]+row[3]
+    return mapped
+
+def graph_components(X,j,l,r):
     if j==4:
         w,wt,wtt=I(1),I(0),I(0)
         F,Ft,Ftt=I(0),I(0),I(0)
@@ -86,6 +113,8 @@ def marked_chord(xs,ys):
         z=sum((c[k,2]*cos[(k*a)%12] for k in range(41)),I(0))
         y=sum((c[40+k,1]*sin[(k*a)%12] for k in range(1,41)),I(0))
         z=-(rat(Q(299,250))+rat(Q(3,250))*(x.square()+y.square()-rat(Q(21,20)**2)))
+        if c.l.shape[-1]==4:
+            z=z+sum((c[k,3]*cos[(k*a)%12] for k in range(41)),I(0))
         return [-x,-y,-z] if upper else [x,y,z]
     # All four marks vanish at their own centers. The final common world rotation
     # preserves these chord lengths. Three centers are on J1, one on J4.
