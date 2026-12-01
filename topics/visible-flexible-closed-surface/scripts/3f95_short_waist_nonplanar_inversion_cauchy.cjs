@@ -62,7 +62,7 @@ function inlet(h,z,cosine,n,metric,centerNodes=256) {
   const axis=source(h,z,cosine,0)(center),quarter=source(h,z,cosine,Math.PI/2)(center);
   return {rows,center,delta:Math.abs(length(axis.pos)-length(quarter.pos))};
 }
-function solve({h=[.3,.055],z=[0,.01],cosine=false,angles=64,panels=160,delta=-.46,normNodes=256}) {
+function solve({h=[.3,.055],z=[0,.01],cosine=false,angles=64,panels=160,delta=-.46,normNodes=256,onRow=null}) {
   if(!h.concat(z).every(Number.isFinite)||delta>=0||1+delta<=.045||angles%2||angles<16)throw Error('invalid input');
   const du=parent.derivative(angles),rate=parent.field(angles,du);
   const shoot=parent.inletShooting(4096),g=parent.metric(1,...shoot);
@@ -76,6 +76,7 @@ function solve({h=[.3,.055],z=[0,.01],cosine=false,angles=64,panels=160,delta=-.
   let v=1,maxNorm=0,maxK=0,maxGram=0;
   let maxWhere=null;const levels=[];
   function save(j) {
+    if(onRow)onRow({j,v,state,shooting:parent.metric(v,state[0],state[1])});
     for(let i=0;i<angles;i++){
       const v=[0,1,2].map(a=>state[2+(2+a)*angles+i]);maxNorm=Math.max(maxNorm,length(v));
     }
