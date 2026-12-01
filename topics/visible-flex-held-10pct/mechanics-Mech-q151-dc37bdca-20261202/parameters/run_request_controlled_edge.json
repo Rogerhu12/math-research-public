@@ -1,0 +1,11 @@
+{
+  "size": "H150",
+  "run": 46743470285,
+  "artifact": 15541145852,
+  "sha256": "d6ab1c89c10a7ff746e514639a871944295d8bee9b55d703d9a3d8a6866a4ae1",
+  "state": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+  "state_sha256": "b7f1884ca177018575570ee08f43e6164cb83da9189ebe0a1248516c7f90c8ff",
+  "path": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json",
+  "peak": "held_K96_G4.json",
+  "scope": "At fixed 90-degree full-amplitude sensors, admit twelve then twenty-four one-sided C1 edge elements jointly with all previous K96 modes."
+}
