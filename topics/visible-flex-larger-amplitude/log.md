@@ -447,3 +447,11 @@ R1259 真实NFF后立即pull --rebase：2026-12-01T09:46:56.118854+00:00 @ 69a63
 Run162-administration 实际普通CLI pull：2026-12-01T09:47:09.256996+00:00 @ 8f83d32ee3e994541c0d9441d5e0936867da0da9，立即核双README未变，随后独立commit/push；未声称完成。
 
 Run162-administration 真实NFF后立即pull --rebase：2026-12-01T09:47:24.844865+00:00 @ cbb6fda6cc867dfe848063b0ba53beba5ce70190；双README即核未变，保上游后继续推。
+
+## R1260 — actual whole-longitude spatial motion and two exact circulation constraints
+
+完整16333B证明直接登记：同一个真实world field的两个period、每v混合循环和扫面积、逐点纵Gram及严格正权剪切能减少全有论证；全reach≥.21/宏标签/影像不全等保留。局部混合和横长仍未解。162实际bootstrap46620522862/job142548749212于09:50:47.543369调用gh workflow run，09:50:49.183570返回46620596408；worker PID3330于09:51:47.019564启动。160 unit0实际全raw15469707144后已派发unit1 46613975836/PID3393。两原预算继续，全部标准仍未满足。
+
+R1260 实际普通CLI pull：2026-12-01T09:55:35.758507+00:00 @ 0e3c00d853ec0a8e41539911462a629b0271d2ce，立即核双README未变，随后独立commit/push；未声称完成。
+
+R1260 真实NFF后立即pull --rebase：2026-12-01T09:55:53.797761+00:00 @ ccc99dd29fced2d34b80132bd456980c0a613f7d；双README即核未变，保上游后继续推。

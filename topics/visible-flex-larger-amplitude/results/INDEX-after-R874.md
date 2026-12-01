@@ -87,3 +87,5 @@
 - [R1258](R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md) — closed exact saddle collar and a separate thick full torus with D/reach/material/image witnesses; one full metric coefficient remains.
 
 - [R1259](R1259-longitudinal-registration-on-the-thick-moving-torus-preserves-the-eight-witnesses-and-shortens-every-section-center.md) — exact longitude and area, preserved eight material witnesses and strict physical section shortening; actual shear requires spatial compensation.
+
+- [R1260](R1260-physical-motion-of-closed-longitudes-cancels-mixed-circulation-fixes-swept-area-and-decreases-shear.md) — true yaw and vertical motion of full longitudes pays both spatial periods, mixed circulation and swept area, with strict shear-energy decrease; local metric residual remains.

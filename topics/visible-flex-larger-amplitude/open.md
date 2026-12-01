@@ -113,3 +113,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## Run162 — 完整行政与首启源已发布
 
 十件160569B与三INACTIVE首启件28506B已经完整发布。新census仅将protocol basename改成真实run162-original-audit-administration.md，manifest与首启request身份同步；科学三件/原O均不改。待实际A后固定control并唯一真实CLI首启，续原全部17点对/5整mesh并保3×33+65已完成前缀。不得重复首启或凭workflow绿灯判科学通过。
+
+## R1260 — 真实空间联动已支付两整函数约束
+
+[R1260](results/R1260-physical-motion-of-closed-longitudes-cancels-mixed-circulation-fixes-swept-area-and-decreases-shear.md)让每条完整纵圈作不同yaw/竖移，非线性clock同时付每v的混合循环零与精确扫面积，纵向Gram逐点不变。两world period实际闭合，受动纵圈的正权剪切平方严格下降；全D/reach/δmat/δE保留。余条件仍是每个q,v,t的剪切=0、横向正交长度=ρ，其非负总残差明确。继续真实q依赖物理联动，不把两个积分或能量下降当完整同g。

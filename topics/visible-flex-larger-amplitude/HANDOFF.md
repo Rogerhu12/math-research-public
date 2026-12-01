@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T09:47:24.844865+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至cbb6fda6cc867dfe848063b0ba53beba5ce70190；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
+root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至ccc99dd29fced2d34b80132bd456980c0a613f7d；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -70,7 +70,7 @@ root于2026-12-01T09:47:24.844865+00:00在恢复后的本地partial shallow spar
 
 <!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull c339fc86cf3c707838d197e8a51a824b7cd85c84
 
-- **R1253/Run160。** S=A ab0349d…、O e60877c…，实际root46608349857、unit0 PID3401于08:36:25启动。09:25 API见首workflow success，科学结论待原件整读；不凭job绿灯判达标。全14条件/256盒单元及全raw续算不变，详[首启](notes/2026-12-01-run160-actual-first-certificate-launch.md)。
+- **R1253/Run160。** 实际unit0完整raw15469707144后派发unit1/run46613975836，PID3393于09:12:21继续原完整证书；算法未完成，无证书成立结论。原S=A ab0349d…/O e60877c…及256盒单元不改，见[全当前note](notes/run160-continuous-certificate-46608349857.json)。
 
 - **R1254。** 固定256真旋转段/255接段及全signed-normal产品已证；非圆两口、宏材料clock和共同帽返回仍未付。完整证明和前H保全部输入。
 
@@ -94,10 +94,12 @@ root于2026-12-01T09:47:24.844865+00:00在恢复后的本地partial shallow spar
 
 - **R1257。** 真临界双翼全2jet与独立非共轴CK输入已证；两固定g未互焊，第二临界和全闭几何继续。
 
-- **Run162。** 三科学44881B、十行政160569B及三首启件28506B全齐，INACTIVE至真实A可绑定。S=1793f238…、O=e60877c…、真父15465355615；只负stride原序C-copy，复用3×33+65并续原17全点对/5整mesh。census已精确列真实protocol名；下一真实唯一首启。
+- **Run162。** S1793f238…、Aba4cb0c…、Oe60877c…；真实bootstrap46620522862经CLI派发root46620596408，PID3330于09:51:47开原完整audit续算，初3×33+65/点对0。原父15465355615、g/字/预算保持，无结果冒称。见[真实worker](notes/run162-original-audit-layout-46620596408.json)。
 
-- **R1258。** 真角周期fold给独立同g saddle collar；另完整厚torus D<1.927、全reach≥.225、八真标签δmat>.49及δE>0。厚体vv/qv精确而qq实际未解，collar不冒厚体g。继续完整物理Gram返回，详[证明](results/R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md)。
+- **R1258–59。** [完整前H](https://github.com/Rogerhu12/math-research-public/blob/fba9eaefe4e4dd9df4fd84b352f686abd29a347d/topics/visible-flex-larger-amplitude/HANDOFF.md)（9340B；Gitb4a4bcfac37bf8cc91e537c0bd1aa17ff41dafd7）保宏厚torus全部D/reach/两商、真材料图/中心短化及未解剪切；独立鞍领不是该厚体g。两完整证明在位，继续真实物理返回。
 
-- **R1259。** 真全torus材料图保八标签及厚体几何，精确纵向Gram/面积，各正相每个截面中心严格短化；完整剪切A仍有>.008实误差。任意纯重标不能使指定两端物面同g，继续真实改形。[证明](results/R1259-longitudinal-registration-on-the-thick-moving-torus-preserves-the-eight-witnesses-and-shortens-every-section-center.md)。
+
 
 <!--run162-original-audit-layout-->162 [original full audit with explicit layout repair](notes/run162-original-audit-layout-46620596408.json) actual dual-README pull 45f8f82df1f4b2d1aead7702668a204835dcec61
+
+- **R1260。** 真整纵环独立yaw/竖移、两个实空间period和非线性clock给逐点纵Gram、各v混合循环零与扫面积精确，正权剪切能实减；D<1.927/reach≥.21/δmat>.49/δE>0。局部剪切与横长未消，继续真q依赖改形。[证明](results/R1260-physical-motion-of-closed-longitudes-cancels-mixed-circulation-fixes-swept-area-and-decreases-shear.md)。
