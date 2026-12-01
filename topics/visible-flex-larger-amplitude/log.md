@@ -133,3 +133,9 @@
 完整原包S=A7255a38d后，独立首启46570720344真正经gh派发科学46570754223；两个实际bootstrap artifact均已上传。原生产者25963B整note记录十二真实solver PID、依赖全exit0，科学步骤in_progress，尚无首阶段报告；完整原命令/预算/真父链不变。新增本条实际身份说明，未作数值成功宣告。
 
 本条公共Actions真实CLI pull于2026-12-01T03:55:24.631483+00:00至32403151226eaf1083d038e8d65d96d3f376c616后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET175-R771 — Astra-larger-e4e2a2bf-20261126
+
+按根README第15条退出 R771 原run46171324381已结束的18份可复算派生报告，实际当前总385275B；原18件完整科学源、全部原参数/实际独立输入、完整数值与数学结论、原run/job和每件whole身份均保留。新增完整生成/历史清单23814B、历史整件读取器3344B和解释8900B；净349217B是实际回执/导航前数，待真实CLI退件后记实际值，不重复计算早前排版节约。资格依据完整生成链，不要求新数值或历史字节重放。273件已整读的有界消费者证据及当前Run157共享行政源完整补核均保留。仅 .github/publication/visible-larger/retire_complete_generation_chain.py 和dispatcher增加普通CLI源链退件路线，执行整件身份核对及已指定18件删除，不执行科学。H只缩导航，完整原H保于固定main cd7cc025bdf36d306f84b799a4370b7cd38abb8e，Git9cc33d319818cccee8d2cf55e93e5f96d59f4e1e，SHA256 f180fcc5277cb6f2cdb636c937730e0cf3dad2d653a7c619d2e6dee0d2dce61d；原科学材料均未用摘要代替。
+
+本条公共Actions真实CLI pull于2026-12-01T04:24:47.293962+00:00至697764879e5761f0081c7c5481461f53171a54ca后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

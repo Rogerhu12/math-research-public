@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T03:55:24.631483+00:00在公共Actions临时partial sparse clone真实git pull --rebase至32403151226eaf1083d038e8d65d96d3f376c616；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T04:24:47.293962+00:00在公共Actions临时partial sparse clone真实git pull --rebase至697764879e5761f0081c7c5481461f53171a54ca；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -42,19 +42,7 @@ root于2026-12-01T03:55:24.631483+00:00在公共Actions临时partial sparse clon
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull e02ece0499a8e65c2132b11c722d8c95422ce308
 <!--run156-static-ellipse-->156 [原完整实测](notes/run156-static-ellipse-46519269848.json) 双README真pull 3eaf1139e8c5df50287c505b52982f13fc8841dc
 
-- **R1230。** 真厚闭参考D<3.60/reach>.41及完整m2无穷小焊；II响应ε^−2，不供宏幅。
-
-- **R1231。** 真实互反抛物盘/完整turn及两函数空间焊；原固定g的m2真根、m4控制付二阶，非宏幅。
-
-- **R1232。** 原Airy帽全偶m≠2银行及真实Robin 2k/m；全阶formal静态共设计未证收敛/宏幅。
-
-- **R1234–37。** R1234真oscillator小幅静态非轴闭焊；R1235真平端口/标盘固定g电影δE>0。R1236指定有限腰的小支完整管reach>.80、D<5.36、δmat≥4f|σ|，宏幅未付。R1237光学均值判别非小角势的压缩非零偶模L² Fredholm，非全帽tame逆或宏幅可达。Run157 design46570754223已真首启，S=A7255a38d，12seed均有实际solver child；唯一freeze/原精化与audit尚未开始；Run156全原预算已完而误差未达标。
-
-- **R1238。** 全局旋转g/两真极的C²整球，真实II若统一有限角谱则轴对称；最高谐波单调量证毕。精确同极角有限F亦排；不排有限参数近似。继续无限谱真实宏幅返回。
-
-- **R1239–40。** 真非平全宽宏腰已构造，flat参考整两口一阶仅∫h一个方向。R1240以实际非平加速度/可闭中圈证明固定材料q的(C,M)返回无限秩及任意有限测量局部submersion；完整返回紧，未证onto/帽迹可达。比较D<3.70/reach>.400/δmat>.810/δE>0，两帽共同g仍继续。
-
-- **R1241。** 正支持单角谐波径势在严格非零IIqq的flat seam必平面；非零谐波单嵌入口只续常柱，quarter中腰在|r′|<m有转向障碍。V=0/支持零/多谐波例外保留，继续无限q帽。
+- **R1230–41完整既有结论。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/cd7cc025bdf36d306f84b799a4370b7cd38abb8e/topics/visible-flex-larger-amplitude/HANDOFF.md)（9520B；Git9cc33d319818cccee8d2cf55e93e5f96d59f4e1e）及各原证明逐字保留。小幅闭焊、有限谱障碍、非平宏腰、全函数返回的限定范围均不重做；R1239/40两帽共同g与R1241之外无限谱输入继续。Run156原预算已完未达标，Run157原十二分支按全预算继续。
 
 - **R1242。** 真负常曲率厚镜带可接任一邻近非圆椭圆的正π周期完整特征函数；全宽解、真turn/SE3闭合及两非平口已付。闭比较reach>.400、D<3.90、δmat>.79、δE>0；另一完整特征迹和真实补帽共同g仍未付，继续实际帽BVP。
 
