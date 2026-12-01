@@ -155,3 +155,7 @@ Run124按根15只退已完可复算报告：仅三个真正完整成功退出的
 ## R1289：有限姿态与真实薄嵌套限制
 
 完整同g径向annulus两圆平口的真实距离给 |c|²+ab‖S−I‖²≤ℓ²−w²；实际全reach通过内禀K给E=O(w³ᐟ²)，额外图参考曲率才得O(w²)。a<reach的真向内连通cap被双侧法球的有界pocket约束，堵住无证巨杠杆。完整有限嵌套/有界径/统一reach类的总位移随最大宽趋零而消失；不排固定宽肩、非嵌套或一般曲面，不将既有固定256块偷换成极限。[完整证明](results/R1289-planar-cuff-pose-bounds-and-the-vanishing-motion-of-uniformly-thick-nested-thin-donors.md)。
+
+## R1290：十波真负K单支的完整有限离开界
+
+真实periodic Bishop框、β/κ/变号torsion全部解析核准。β全period上的小角集合与单支单调性给每周期角增量>27/800；固定闭band总角宽<29/7，故任何保持同号的真实branch不能停留123L/10。结论含glancing但不假其任意数据唯一，不排fold换支的broken ray，不给全散射映射或实际ρ=.4的核/刚性。[完整证明](results/R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md)。

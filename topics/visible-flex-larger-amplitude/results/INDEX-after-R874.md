@@ -151,3 +151,5 @@
 - [Run165 — Four-mark closed spatial Laurent sections](../computations/laurent-spatial-sections-joint-frozen-metric.md): 完整新原科学输入，固定十波g0；原全预算与流式实际微轨迹保留。发布源码不声明数值/连续完成。
 
 - [R1289 — Planar cuff poses and nested thin donors](R1289-planar-cuff-pose-bounds-and-the-vanishing-motion-of-uniformly-thick-nested-thin-donors.md): 真实有限距离、全reach与明确嵌套类的位移消失；不排宽肩或一般构造。
+
+- [R1290 — Finite escape of every single real negative-band branch](R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md): 实际十波的全period解析界；不含换支broken-ray或全共同g结论。

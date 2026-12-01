@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T17:52:31.810405+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b130bd5dd50a72c6b042bbc77817bffbaafe0822；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T17:52:36.835251+00:00在公共Actions临时partial sparse clone真实git pull --rebase至0027675ae05efe0c8efbef33beedff04ed82ae13；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。
 
@@ -70,3 +70,5 @@ root于2026-12-01T17:52:31.810405+00:00在公共Actions临时partial sparse clon
 - **Run165。** 科学S 2d1ef93eab63b63fc9ae9751b0b72ac724137d1b已真推；独立行政A由本次普通commit确定，main首启request INACTIVE，后绑新control唯一首派。11完整源参/12D/全F/audit与所有微轨迹保，[全协议](../../.github/administrative/visible-larger-run165/run165-administration.md)。
 
 - **R1289。** 真实径向长度付有限cuff姿态；全reach付薄宽O(w³ᐟ²)，精确嵌套类宏动消失。只排该类，宽肩仍开。[证明](results/R1289-planar-cuff-pose-bounds-and-the-vanishing-motion-of-uniformly-thick-nested-thin-donors.md)。
+
+- **R1290。** 十波实际负K单支特征在123L/10内离开；不排折返换支，不付glancing全逆/核/共同g。[证明](results/R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md)。

@@ -193,3 +193,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 完整16323B证明逐字主审：antipodal径向距离、全SO(3)算子范数、intrinsic Gauss真正reach界、额外图曲率界、双侧normal球有界pocket和实际phase0子树telescoping均核。没有把任意非轴对称metric的reach偷赋轴对称图；正宽/不同机制继续。
 
 本条公共Actions真实CLI pull于2026-12-01T17:52:31.810405+00:00至b130bd5dd50a72c6b042bbc77817bffbaafe0822后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。完成标准仍未满足，继续。
+
+## R1290 — Astra-larger-e4e2a2bf-20261126
+
+完整10247B纯证明逐字主审，含真Bishop spin/torsion、闭负band实际非零方向方程、全周期两零邻域及全部有理常数。没有执行数值轨迹或截断测试，也不为165另加准入门。
+
+本条公共Actions真实CLI pull于2026-12-01T17:52:36.835251+00:00至0027675ae05efe0c8efbef33beedff04ed82ae13后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。完成标准仍未满足，继续。
