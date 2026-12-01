@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原有向平移、奇角Frobenius进位与第一角完整整数商**：[R1801](results/R1801-original-signed-translation-waves-Frobenius-carries-and-real-first-angular-boundary.md)原有向二同源曲线P(C)=C⁴−3C²+3的平移给真波动算子；高奇窗A₅=𝓛A₃/12，低B₅保明确Frobenius混合carry。第一角完整第二返回化为整算子A/B/𝒯与真实特化δB，原斜率正是1−旧ρ₀。终深V′=−P^((p−1)/2)ρ^p及V=−Iρ^p+J^p，J由原全部p倍槽唯一锁，未丢积分常项。原四c属于h∈Fp支，71额外奇根在相反扭支；三个奇角与偶2共享同一算术位，指定四点全p共同零仍开。
+
 - **原六列高带与字面companion的固定有理首位**：[R1800](results/R1800-original-six-column-high-band-and-rational-companion-first-digit.md)同一j=2,…,7六个原负单项已足在每个非零几何y分离L、A、D、U；两个固定四列子式以辅助19的整消分母及单首有限商付全p有限例外。真实whole的四列余子输入有L=A=D=0且至少一组U≠0。字面Hasse展开给六个固定Q(u)[y]的M_j，合计J_H/p精确为Σe_j∂uM_j(0,y)，不逐项非法/p、不任配Teich首位。原period正p补、全G★/临界及两同号upper仍留，指定两个总等式是否可同时成立尚开。
 
 - **原奇角新有限输入与p71真实额外根**：R1797新奇角五p输入DONE：47/59/83/107只C=0/±1，71另有17/54及真提升940/4101；该a4由旧even排，故不得猜奇两行本身全p只有低挠。全部原c奇条件非零，适用的六惰组合与旧even同一批；第一角未算、不重跑、不外推。 [原运行](notes/2026-12-01-r1797-signed-angular-outcome.md)。
