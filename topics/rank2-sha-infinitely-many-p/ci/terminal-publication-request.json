@@ -1,19 +1,23 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "prepared_utc": "2026-12-01 04:23:44 UTC",
+  "prepared_utc": "2026-12-01 04:37:25 UTC",
   "capacity": {
-    "checked_utc": "2026-12-01 04:23:44 UTC",
-    "unfinished_jobs": 11,
+    "checked_utc": "2026-12-01 04:37:25 UTC",
+    "unfinished_jobs": 7,
     "new_jobs": 1,
     "checked_all_15_repositories": true,
     "errors": [],
     "details": [
       {
-        "run": 46575349529,
+        "run": 46576938227,
         "unfinished": 1
       },
       {
-        "run": 46575075467,
+        "run": 46575635667,
+        "unfinished": 1
+      },
+      {
+        "run": 46575349529,
         "unfinished": 1
       },
       {
@@ -23,10 +27,6 @@
       {
         "run": 46573662390,
         "unfinished": 1
-      },
-      {
-        "run": 46570754223,
-        "unfinished": 5
       },
       {
         "run": 46567697350,
@@ -40,38 +40,38 @@
   },
   "conclusions": [
     {
-      "id": "regular-ring-full-primitive-fourier",
-      "path": "results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md",
-      "blob": "1b774fe9f2bece21b0ab8705abe323ee15a443be",
-      "message": "Recover the original regular-ring moment from all primitive Gaussian periods with bounded reference loss",
-      "summary": "固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。",
-      "log": "根全文核normal trace单位、每exception斜率贡献≥1、固定class根/Hodge frames及任意N整q展开；亲读Kriz–Li Th3.8及§3.6(14)前真实primitive/stabilization。原型f虽SS但source CM ordinary canonical，Frob不偷换target isogeny；full反演除数≤1/(p−1)。补可读作者PDF、修导子阶用词。",
+      "id": "regular-ring-complete-second-binomial-moment",
+      "path": "results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md",
+      "blob": "90b5b2810f37ef30c6808dafce18e4f14a7f6141",
+      "message": "Force the full second binomial moment to vanish and obtain an actual second integral difference at every regular ring prime",
+      "summary": "bad下原regular层y_t对每普通t均零，J²首负类由其正child和正tester互反杀掉；原A落J³，全部0/1/2 binomial矩在E(L)被d除。精确wrap给Norm零真点B、X²B=P；无三普通类零或盲迭代假设。",
+      "log": "根核J/J²及J²/J³全O自由、finite-flat torsor generic注入保持两p处usual、ordinary marks局部split的FS；修y_empty引用次序，rank4 tester及固定isogeny明列。逐项核XD₂=binom(d,2)−σD₁，cohom J³只宣实际X²根，保原full Hall/两32旗。",
       "handoff_replace": [
         {
-          "old": "公开终端run46572495415已逐推93–97，最后dcbf58f2ba0b9b07d0e5693d38fd73cfff151bce（04:00:31）；至92的真实逐推回执均在旧档。",
-          "new": "公开终端run46574014583已逐推98，最后5e6e393a3d01e26e9c51ae468ef047fa2785b076（04:13:02）；至97的真实逐推回执均在旧档。"
+          "old": "03:54 UTC只读探测仍无执行端；03:25至03:54 GitHub接口限额已恢复。公开终端run46574014583已逐推98，最后5e6e393a3d01e26e9c51ae468ef047fa2785b076（04:13:02）；至97的真实逐推回执均在旧档。",
+          "new": "04:35 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46575434896已逐推99–101，最后b40a29a52601b76338cc8b77e60950074df9a093（04:25:03）；至98的真实逐推回执均在旧档。"
         }
       ]
     },
     {
-      "id": "auxiliary-hecke-prime-full-reference",
-      "path": "results/R1082-full-rank-one-genus-references-on-powers-of-a-prescribed-auxiliary-hecke-prime.md",
-      "blob": "361bc6576d7692d5ebf3f1803a137d8aa7baa4c6",
-      "message": "Supply complete nondivisible genus references at powers of one prescribed auxiliary Hecke prime",
-      "summary": "固定weight2 F在辅助ℓ≡−1 modp的primitive norm系数严格化为完整Frob幂迹；Serre统一homothety与真实Kummer/Chebotarev共同给正密p及任意深ℓ同余，D_{p^k}≡A(ℓ)非零。所得E959全HK参考非p倍；此ℓ在移动K分裂，不冒regular惰标或原属非零。",
-      "log": "根全文核半权K_d全convolution逆、矩阵幂trace在所有残余情形、X^{2c}+q0在cyclotomic field Eisenstein与固定root之Cheb兼容；亲读Galateau–Martínez p568 Th1.5(Serre)。修2处从t≡1mod8排除；HK相对Qp指数≤2排SS p-tors，真实division root下降固定负线，未假研究p split移动K。"
+      "id": "regular-ring-whole-positive-first-order-usual-lifts",
+      "path": "results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md",
+      "blob": "3afdc63864e87f41e3c4d08a90d2ed253d62b3c8",
+      "message": "Prescribe one regular ring prime that lifts every positive usual Selmer class through its first-order Artin deformation",
+      "summary": "每预定d=p^a可同时固定p-Frob生成、精确ℓ+1深度和旧局地χ，借全mixed Heisenberg中心指定使整个正Sel_d usual一阶提升。闭cochain含k_v∪Z−χ∪w；全unequal lengths、SS有限平坦与joint abelian radical成本均保，ℓ随a选。",
+      "log": "根读Milne I.4.10并核global H²障碍由all-place Sha¹=0解除（Cheb及central−1）；socle独立→真joint Kummer像和各mixed中心可调，保持额外abelian overF全部radicals。ℓ regular使旧类唯一coboundary，Fr_Q中心作用χKdet=1、平方2为单位；normalized tame slope由同δ*符号锁定，不把whole usual换残余群。"
     },
     {
-      "id": "quadratic-full-original-moment-from-local-seven-tests",
-      "path": "results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md",
-      "blob": "5ad02b5094acd31fbb3867aa27416fbb28190791",
-      "message": "Read the square of the complete original moment from the two actual local test products at seven",
-      "summary": "B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。",
-      "log": "根手核folding binom(n,2) modm、exact核(m−1)/[2(x−1)]−x/(x−1)^2、B(1)=p^e和原P(1)=0的整双零；逐项接两32旗unit及paired square。原reference division额外2s_p/相对分母精度均明列，不把raw definite共同scale当unit；只有2(v_pW+e)<a才检测，浅非零未称等价。",
+      "id": "regular-prescribed-cubic-integral-difference",
+      "path": "results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md",
+      "blob": "e2496794d1dfc84a8957a67e0bc02cc444da33f6",
+      "message": "Obtain a cubic integral difference of the complete original genus point at the prescribed regular primes",
+      "summary": "特殊regularℓ上用整个正usual一阶lift减真实z_t，保t处原FS奇异值与全部usual条件；负Z互反使第三首类0，A落J⁴。实际D₃ wrap给Norm零C、X³C=P。每a独立选ℓ，不把有限深度推广固定ℓ无限迭代。",
+      "log": "根核X²:R/J²≅J²/J⁴、c作用的末项误差经真负投影处理、subtract actual usual lift无新singular及两p处flat exactness；逐核D₃P=binom(d,3)Q−σD₂Q和D₂Q=binom(d,2)B−σD₁B，真点三次根并非formal cohom source替换。",
       "handoff_replace": [
         {
-          "old": "参考moment阶≥p^(a−s_p)，但原137带符号moment仍未获非零；rank1参考、非零L、局地unit均不能冒充原读数。",
-          "new": "[全primitive Fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)有至多s_p坏层及真实Coleman p+z^-2；[原矩二次恢复](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)从同τ的1/j7双读数和reference平方给p^{2e}Wγ²，e≤s_p，无独立平方根号。完整迹非零仍待；rank1参考、非零L、局地unit均不能冒充原读数。"
+          "old": "完整迹非零仍待；rank1参考、非零L、局地unit均不能冒充原读数。",
+          "new": "完整迹非零仍待。[整二阶矩](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)在每regularℓ的bad下给J³及真X²根；另[全positive一阶usual处方](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)经真实mixed Heisenberg中心选新ℓ，使[真三次差分](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)有X³C=P。每次仅预定有限a；原7读数与这些随ℓ类的实际非零仍欠。"
         }
       ]
     }
