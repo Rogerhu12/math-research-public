@@ -536,3 +536,5 @@
 - [True low-head and full high-output receivers for the same normalizer](results/R315-true-low-head-and-complete-high-output-through-the-same-normalizer.md)：原全Hardy逆真实P96←Q97跨频<.004062474，P96←P96<1.180704；同一post-density误差的正Gram可收低头，高行QBE+QZ与全finite/mean/Θ另完整保留。
 
 - [Receive the true terminal-Ai leading modulus at the selected implicit member](results/R316-selected-terminal-Ai-leading-multiplier-from-the-full-signed-radial-rate.md)：在真实δ*、原7721行与3073整负格上接收含全mean的有符号径向率，真切片Λ_+逆公共模<1.374329；原Ḡ/T1024和GΓ/T97中同一个有根相位的Λ因子均可单独使用。
+
+- [Receive the four signed natural rows on the original ordinary space](results/R310-four-signed-natural-rows-and-the-positive-graph-off-the-original-99th-axis.md)：原Ḡ/T1024及两sign的四条真实自然根行，在整个原ordinary去99上H^{-4/3}<.004845411。原32正图joint<.473942、每mean<.242808，原≥106的joint<.040240。
