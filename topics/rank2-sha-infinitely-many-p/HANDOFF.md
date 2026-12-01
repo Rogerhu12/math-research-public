@@ -26,21 +26,21 @@
 
 ## E137：当前真正缺口
 
-固定E137:y²=x³−137²x的exact rank2及Sha[2∞]=0已由真两点/full Monsky下降证明；两点free MW中odd index。旧D−959的全137/双32/Hall与whole usual正负桥均保：p^j∥q+1、p^b∥ordαq且b>0⇒p^(j−b)Sha[p∞]=0；无穷p阶支持尚欠。有限prime support的Lap_sT=16Y、NT=0及第三惯性界不能代指定非零。[完整旧源与条件](HANDOFF-before-api-actual-gaussian-triple-zero-auxiliary-usual-20261201.md)。
-
-K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导后2(1+c)。原γ父挠，参考E7父真非挠；完整usual检测桥已付，任何原log/p首矩有限深非零即足够。SS研究p≡7 mod8且χ−7=+、χ137=−，后续ordinary ray单列。
+固定E137:y²=x³−137²x exact rank2、Sha[2∞]=0已由真两点/full Monsky证，MW odd index。旧D−959全标通常桥：p^j∥q+1且p^b∥ordαq,b>0⇒p^(j−b)Sha[p∞]=0，阶支持无穷仍欠。[旧源](HANDOFF-before-api-actual-gaussian-triple-zero-auxiliary-usual-20261201.md)。K−7类数一原完整136属/双32/Hall负投影导后转正；参考E7父非挠而原γ父挠，原log/p首矩非零足够。SS旧ray p≡7mod8,χ−7=+,χ137=−；ordinary与新SS ray各按下列条件。
 
 完整原136属、双32/Hall、native双惰FS、普通谱与两p-Cartier/两星/Cartan费用已付；bad迫原κq/首矩Wγ零，sameq W′unit，原全二阶=unit·WγW′。136²无权二矩unit不识别χ(tt′)槽，shear只乘原γ单位；换权和辅助GU/导28亦未给原Π非零。[全部原式、局部条件及旧档链](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)。
 
 ordinary p split KI、χ137=−：原二阶unit·WγW′仍待Wγ。换研究p后A1=barψχ137τ analytic rank1且whole Q/I Sha有限，原GKS cc log、reversed Selmer和W=p MC已付；原与共轭h′四GKS不可跨tensor。饱和B_p有dim Sha(B_p)[𝔓]=d−2e，aux消失即原零但未知。[完整普通/角档链](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)。
 
-固定原136/全dyadic微分的ST整测度A满足A(−1)=真Y及A²=C·两native Katz，原MC给A′0非零或vY=1即usual Sha有限；vY=1等价单δ₂^(p−1)f(i)恰一位p。单marked Hida族θ^k评价J²=单位×原单Katz，另一因子固定临界B_k。真实3-neighbor/St mod3与Tunnell411=(r8,r32)=(72,40)已证B1≠0，故固定k=1可用。完整J′0非零或vJ(−1)=1足够，但无穷p导数仍未证。[两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)，[单族](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)。
+原ST测度A(−1)=真Y，A²=C·两native Katz；MC给A′0≠0或vY=1⇒usual有限，后者等价原δ₂^(p−1)f(i)恰一位p。单marked Hida族θ^k的J²=单位×原单Katz×固定临界B_k；真St mod3/Tunnell411已证B1≠0，固定k=1可用。无穷p导数仍欠。[两Katz/全标](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)，[单族](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)。
 
 另SS p≡3mod8：原F=θψ^p全St/137p³转移精确读−[T²]L⁺；usual→signed/PR给非零即原whole Sha有限。两真实临界值以Ω=−4L(F,1)归一，χ137(p)=+时分子实正。ST同rational JL线给2U≡4c_p⁺(E137)/p²−平方，真固定137²除点/SS derivation付c_p⁺(E1)≡1/4；minus另由全部137p² Fricke端点差B_r恢复mod(p,T^(p+1))，central逐对真消。无穷非平方或原正/负二阶unit仍欠。
 
 更强SS所有充分大惰p：原两变量椭圆单位在ω₂^p支的整global两项复形，追加Coleman l_p局地行成方阵；JLK char等式在特殊化前给det=unit·l_p(z)。SS Cartier/Wilson把l_p modp半线性认成权一usual Kummer行，故v_p c_p⁺(E137)≥dim Sel_p(E137/Q)，恰2则原whole Sha[p∞]=0。使用含p Euler的原始Coleman值，未套Dee要求p>k的结论；无穷恰2仍欠。
 
-原K−7全136/双32/Hall迹S非挠，首q真r_q<e/2且r_q偶。忠实范数核O秩一、whole Sha=J⊕J；整p Kummer、signed CT和完整mixed arrays已付正usual基及指定原Sha类由真degree-p域分裂。j标整点真除z^(j−1)，额外阶w；全多项式与真升给同号降w及minimum residual pairing。最新补齐指定类提前重合：若y=x，以实际κ_(z²)(T)在新t留socle而冻结x，w最多加1；首q socle全正给d−2≤r_q，故真正直到H_n=kx。进一步同x至多一mixed slope可有true z²升（v-Frob不受coboundary影响＋PT），每偶数步可选y≠x，改进终w≤r_q+(d−4)/2<3e/4；旧e−3预算亦保。任深同一t真高Hall至少e−w支π阶≤p^(a−1)(w+1)，旧transverse全保，长首项多项式次数≤w+2，各中间层cor像非零嵌套，t横向cor同构而oldsplit须逐支。指定x真末点再选deep t，可由一个old全split fiber检测全部free块；≥e−w−1真mixed高支whole WC核恰此非usual块，usual Sha全注入且point norm=pM，原ξ存活而旧C分裂。d=2、w=0和原whole Sha有限仍待。[完整旧Hall/局部档](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[Selmer基](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)，[指定早停类](results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)，[继续到真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。
+原K−7全136/双32/Hall首迹非挠，r_q偶且<e/2；忠实范数核O秩一、whole Sha=J⊕J。j标真整除z^(j−1)，excess w；完整mixed多项式、signed CT、整p Kummer给同号降w。指定usual类x可保到真H_n=kx：y=x时用实际κ_z²T留下socle，w加≤1；同x至多一个mixed slope有true z²升，故终w≤r_q+(d−4)/2<3e/4，且d−2≤r_q。任深同一t的真高Hall有≥e−w支，旧transverse保、长多项式deg≤w+2、中间cor像非零嵌套；一个old全split fiber检测free块，≥e−w−1高支whole WC核恰非usual块，usual Sha全注入、point norm=pM，原ξ存活而旧C分裂。d=2、w=0和原whole有限均待。[全档](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。
+
+一次选同一组d−1私标，保d条实际路径：指定正基x_i的Kronecker finite值、Z零、各旧负非零和各冻结点κ_z²socle可共同Cheb实现（少于p超平面）。所有遗漏面C_i有真原点、H=kx_i、whole辅助Sha0；完整D有负β奇异每私标、strict首q，故原whole usual Sha注入D。D,C_i字符三角基生成全U，U/D=(Cp)^(d−1)处处不歧且所有标记全裂，各DC_i/D联合无交并分裂对应原基类；仍未排原divisible。
 
 ## E219：较小原扭曲地方
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-whole-residual-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-simultaneous-omission-faces-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-supersingular-whole-residual-bound](results/R1082-one-highest-critical-value-bounds-the-whole-residual-selmer-group-at-a-supersingular-gaussian-prime.md)：原所有充分大SS惰p有v_p c_p⁺≥整个通常Sel_p维数；估价2⇒原whole Sha[p∞]=0。真整方阵、原始Coleman值与权一usual局地行全部已付，仍需无穷恰2。 正文3d94f47ac5c7008328cccb52120ea11b5365d3fe；执行端不可用期间依根8/17以Contents小文本发表。
+[original-simultaneous-omission-faces](results/R1082-simultaneous-original-hall-points-on-all-single-omission-faces-of-one-set-of-marked-primes.md)：同一组私标全遗漏面同时实现原正usual基；完整D保原whole Sha单射，U/D处处不歧、标记全split，各DC_i/D联合无交并逐一分裂原Sha基类。 正文a33c10097db87569b3957c3449f3462cd0865089；执行端不可用期间依根8/17以Contents小文本发表。
