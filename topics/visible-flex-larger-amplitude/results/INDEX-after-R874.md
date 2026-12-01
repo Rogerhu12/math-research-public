@@ -125,3 +125,5 @@
 - [R1276 — The physical radius pencil, both periods, and a strict second-order volume witness](R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md) — 完整fold正则radius pencil与两world periods；非刚smooth核的半径至多可数、strict crossing，真实非刚C²-time branch有严格负体积二阶及定量界。未给实际非刚核/branch，角能量逆的真packet障碍同时保留。
 
 - [R1277 — A marked short-route obstruction and a thick closed uniformly short replacement](R1277-an-original-marked-short-route-obstruction-and-a-thick-closed-replacement-with-rank-one-length-reserve.md) — 指定旧标对硬障碍；新全域rank-one长度余量与真实全管/宏幅，仍欠等长回注。
+
+- **R1278** [The actual positive helix cylinder reaches both true folds](R1278-a-nonlinear-positive-helix-cylinder-reaching-both-true-folds.md) — 真正全正域含两fold，p4/k20加权Tricomi域、双Volterra高阶项、Fredholm和自由bank Green/零延拓给完整非线性解图；W20,4实际fold迹可送R1275有限阶桥。非任意独立两迹；仍欠actual q/v world与负回传共同零。

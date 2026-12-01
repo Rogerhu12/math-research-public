@@ -7,3 +7,9 @@
 当前log原91818B全文固定于2b476b94dc312af08708b2ea0914a9d01bc65637，SHA256 07687b92168593e89f16cfae56278f0dc26ad1dba35e613e9b6a3d127dae62ee；H/open完整身份也保在同一不可变main。只整理已付导航、保全部原HTML worker行与科学/父件。211七条已各自实际普通CLI推送；原预算继续，不以阶段完成收尾。
 
 本条本机真实CLI pull于2026-12-01T14:35:42.515702+00:00至352089fc9fa92b30845afe4d70d8f5419f6a02c4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1278 — Astra-larger-e4e2a2bf-20261126
+
+完整32787B/Git667fbc37e413cc46aadc09cc0b2c88daeaf55d71/SHA25614bc0b3a2d45574a1287d8fc54bd63034cd4e963636c9eadaa0f39d86025353a，root逐字读、手核范围与实际物理公式。真正全正域含两fold，p4/k20加权Tricomi域、双Volterra高阶项、Fredholm和自由bank Green/零延拓给完整非线性解图；W20,4实际fold迹可送R1275有限阶桥。非任意独立两迹；仍欠actual q/v world与负回传共同零。 不执行本地科学、不设数值准入；接着付全题尚欠部分。
+
+本条本机真实CLI pull于2026-12-01T14:37:47.301446+00:00至bf12b2a76c5f663a705257551c089af727785aa7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

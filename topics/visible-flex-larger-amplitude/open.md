@@ -73,3 +73,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1277：释放受阻终姿，实际处处短的新输入
 
 [完整证明](results/R1277-an-original-marked-short-route-obstruction-and-a-thick-closed-replacement-with-rank-one-length-reserve.md)证原R1273指定近标签的终距/初真材路硬障碍，允许改变真实终场，非排一般free-bank。另选非平中心(cos q,sin q,.01sin2q)、ρ=.30、α=πt/2、λ=1−.61sin(α/2)，单一初g下两横行精确且g−g_t为处处同号rank-one；全材路短性、全t reach>.268、D0<2.601、δmat>.730及δE>.430均属此真实比较族。仍须实际同g长度回注、保持全period及整tube，不能以shortness或Nash型低正则结论代C²达标。
+
+## R1278：The actual positive helix cylinder reaches both true folds
+
+[完整证明](results/R1278-a-nonlinear-positive-helix-cylinder-reaching-both-true-folds.md)。真正全正域含两fold，p4/k20加权Tricomi域、双Volterra高阶项、Fredholm和自由bank Green/零延拓给完整非线性解图；W20,4实际fold迹可送R1275有限阶桥。非任意独立两迹；仍欠actual q/v world与负回传共同零。
