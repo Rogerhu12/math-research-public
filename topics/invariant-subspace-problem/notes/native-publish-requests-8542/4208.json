@@ -1,0 +1,45 @@
+{
+  "number": 4208,
+  "message": "isp: prove entire zero-mean nu-unit eight-source invariant presentation, three genuine quadratics and pure-base compatibilities (4208)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-zero-mean-eight-invariant-sources-4208-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-zero-mean-eight-invariant-sources-4208-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4207同源修stdin后全9 S12/八父行返：run46592651867/1.567829664s/0/23156KiB/51核，含4206空stdin总1.631894610s；[完整回执](notes/2026-12-01-unit311-chi-zero-nine-original-S12-complete-return-8542.json)，成功不播。终端失效，API小文本+Actions续；私库06:39:34真pull/reada656479e12b56c48b32f29832a8510a41934c035/规则不变/QUEUE准。旧数学冻尾保。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4208全m0八原余源在(R,x,Y)纯基双向保；三真二次/非零H(R,x)、4182两交换像A18/B18、忠实free4保全根/nil，只必要不称有限/空。4205整X0闭、ν全m0付，旧X0单位不迁。4207 χ0全S12及八父行已返，原下降汇合续；p0真N4位置续。4204 strictsum2两真高头图续P/H；4201整JΦ闭。既有闭支/冻尾保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4205整个m0/X0已普通排除，新ν仅在整个mraw0图付款。**",
+      "**4208全mraw0在4205所付ν后，全部八原余源有真实交换不变量纯基呈示。** [完整三二次/八源/纯基兼容](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-eight-invariant-sources-three-quadratics-and-pure-base-compatibilities.md)仅取4205整X0 ordinary排除之ν逆；旧X0 k/ell/E/Gram/R+1不迁。真实B/C交换并同Gram/t保持R=t+t⁻¹,x=ct(t−1),Y=(t+1)(2B−1)及f,L,D,j；旧x,R±2与真实D单位。完整N1/P2一次恢复f*/D*，保原差和trace/D随动；两真mean及全N2−N1费用消Dj²给三Y二次，只乘x/e/e清分母，三系数adj返回非零H(R,x)（mod7矩阵det5仅证非零）。Eplus和P±/N±的双向八源全部保，首一t²−Rt+1有限余商与真实交换返纯基；八源初始度≤4，绝不只用系数头。4182旧九列不重算，W(t,x)及实际交换像沿旧t−t⁻¹逆返两纯基A18/B18，至少一非零但不称独立。真实Dnum旧逆运输后保t/ν两首一二次忠实free4、两根/nil及κ/全部原高PN/位置尺度。整个m0/311仍开，继续真实剩余八源兼容与高PN，不重开X0子面。0数学执行。"
+    ],
+    [
+      "**4207准确记录4206空stdin入口失败，并仅修固定参数传递；χraw0仍未闭。**",
+      "**4207同源九原S12及八父行已完整返回，原χraw0闭合汇合中。** [完整小回执](notes/2026-12-01-unit311-chi-zero-nine-original-S12-complete-return-8542.json)及[已证原返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md)：run46592651867/job142454028752，1.567829664s/0/RSS23156KiB/stderr0，51核；九行全部构造/整除，gcd1，唯一S_old^12度324及八父行flags全true，证635181B/SHA1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc仅RAM。4206首次空stdin0.064064946s/1/无行返回准确保；只修启动器input=固定JSON，源/参数/九序/算法均不变，两进程总1.631894610s<120s。后七Euclid目标乘子为0仍全部核原行，不按gcd1跳过。4202物理CRT/原N3/mean/支持逆及4206八父行、12几何和与4188 q0下降接整χraw0；不宣p0或311排空，不重播成功源。"
+    ]
+  ],
+  "indexEntry": "- **311整个零首均值面之ν单位后的八原源纯基呈示、三真二次与两旧曲线交换像** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-eight-invariant-sources-three-quadratics-and-pure-base-compatibilities.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-eight-invariant-sources-three-quadratics-and-pure-base-compatibilities.md)。已证明同一实际B/C交换与Gram缩放下，全部八原余源双向落入(R,x,Y)纯基；三Y二次给非零纯基adj关系，旧4182两交换像返A18/B18，保忠实free4及所有物理高源/原费。仅必要条件，不称有限或排空，0数学执行。",
+  "logLines": [
+    "4208完整纯证canonical c07d9c1fe76fe76c2eea728931ca16eb2ab5dd1a，20991B/775/SHAfe397d6ab4a6efb2698d750a9568e65ce42c5af3d2c40cc9599eb47d26c15c6a；root全读并手核真实交换/Gram尺度、N1/P2头、QX原桥、N2 Pi与Dj²相消、三行x/e/e分母、mod7 det5、八源反向、4182交换普通返回和free4范围。无数学程序/import/AST/新FIRST，不增强制独审门。",
+    "仅接4205整X0普通1所付全m0 ν；旧X0 kB/ell/E/Gram/R+1等不迁。R=t+t^-1,x=ct(t−1),Y=(t+1)(2B−1)与f/L/D/j在真实交换+Gram/t不变；完整N1/P2保差一次返f*/D*。两真mean及完整N2/N1/Eplus组合给三Y二次，清分母只乘x,e,e；三行adj普通返非零H(R,x)，mod7 t2,c1证det5不是物理解。八余源皆保，P±/N±度≤4、Eplus≤3，首一t余商及实际BC交换双向回原来源；未付任何新头。",
+    "旧4182 R(t,c)的原norm/cross/S20/S24九列不重算；W=[t(t−1)]^nc R(t,x/[t(t−1)])正乘后首一qt余式A18+tB18。真实BC交换像及旧t−t^-1逆给A18、B18普通来源，至少一非零但不称与H独立/有限。真实Dnum依ν/P2付款，保t与ν两首一二次忠实free4，κ尺度、所有根/nil和全部物理高PN/位置另附。",
+    "4207已于06:43:48.715554推main2cc4f1fd4e8351baf986394a29dfd82f664791b7（4次NFF均立即pull/rebase后第五推成功）；最后publication规则读b58d47a129bdeb7d51243f56c13247e4309fcf9c/06:43:46.645284，数学前追加5e16144a987f053f25eec4143f52d8395068aec5/06:43:57.907487，均无差。run46592651867/job142454028752同源固定JSON修传输后1.567829664s/0、51核、全九S12及八父行成功，累计1.631894610s；小回执61b4f1db/16119B/SHA12b6dede84dad5b37a3241ff4b273e0f073c9ad913504f16c86b80dd336387a6保首次失败与全部pull/哈希，不存635181B系数。继续χraw0原闭合汇合、全m0及strictsum2真实P/H；普通ISP未完。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-eight-invariant-sources-three-quadratics-and-pure-base-compatibilities.md",
+      "blob": "c07d9c1fe76fe76c2eea728931ca16eb2ab5dd1a",
+      "sha256": "fe397d6ab4a6efb2698d750a9568e65ce42c5af3d2c40cc9599eb47d26c15c6a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-chi-zero-nine-original-S12-complete-return-8542.json",
+      "blob": "61b4f1db2e2cb90075146091a68de90d7ceb3919",
+      "sha256": "12b6dede84dad5b37a3241ff4b273e0f073c9ad913504f16c86b80dd336387a6"
+    }
+  ]
+}

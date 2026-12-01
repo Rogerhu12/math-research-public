@@ -1,0 +1,457 @@
+{
+  "kind": "fixed-source-complete-original-return",
+  "publicationNumber": 4207,
+  "sourceRegisteredIn": 4206,
+  "run": 46592651867,
+  "job": 142454028752,
+  "helper": "ffa3d3b2b7a6aae29ecc01f3fca588aa278c3f87",
+  "publishedCommit": "2cc4f1fd4e8351baf986394a29dfd82f664791b7",
+  "source": {
+    "blob": "faae4cdf0fde85197615cb0a7b92b4e842c6ea40",
+    "bytes": 17776,
+    "sha256": "ff0b8e764fdfb8a57b2386f47aa2469c1ba2ea7c633665f384ff1537774a6f5b",
+    "lines": 543
+  },
+  "input": {
+    "blob": "82f616dfb5bdd07ffec2e6c7e0fa497fc4eb882e",
+    "bytes": 545,
+    "sha256": "c3c66cfdb593eba48111ea6c8c2ef308d2d9c7427747e9659dcbce5311a6c8c0",
+    "lines": 23
+  },
+  "inputProof": {
+    "blob": "1312444da0c0f823cd72c5b032e3566bb5ed149a",
+    "sha256": "a2cc40b979ef4ceefb78da3caaab4bd57097a24ec31c00749c4fb8958386052d"
+  },
+  "parameterizationProof": {
+    "number": 4202,
+    "blob": "f768df8699a7b2970941c095368968fdd27702d1"
+  },
+  "launcher": {
+    "blob": "2072281e61343ebd0ce3e05278dd6ff8a96cf147",
+    "sha256": "f3368efdfb2ed2b057895f858c1c00fb58ab6d1ab05ebca8671a4a345e1f0a01",
+    "fixedJSONStdin": true
+  },
+  "precedingFailure": {
+    "run": 46590987401,
+    "job": 142448474855,
+    "receiptPath": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-chi-zero-4206-input-transport-failure-and-fixed-budget-continuation-8542.json",
+    "blob": "607055c21f43d79dcfdfe60f7f17e74cc73edbb9",
+    "noMathematicalRowsConstructed": true,
+    "sourceLine": 30
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261201-unit311-pzero-qopen-chi-zero-nine-original-S12-first-stdin-repair",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "2cc4f1fd4e8351baf986394a29dfd82f664791b7",
+    "sourceSha256": "ff0b8e764fdfb8a57b2386f47aa2469c1ba2ea7c633665f384ff1537774a6f5b",
+    "sourceBytes": 17776,
+    "inputSha256": "c3c66cfdb593eba48111ea6c8c2ef308d2d9c7427747e9659dcbce5311a6c8c0",
+    "inputBytes": 545,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 2,
+    "rawOutputsTemporaryOnly": true,
+    "fixedParameterTransport": "hash-verified bytes passed directly to stdin",
+    "precedingInputFailureSeconds": 0.06406494600000201,
+    "effectiveChildTimeoutSeconds": 119.935935054,
+    "cumulativeChildWallLimitSeconds": 120,
+    "initializedMathematicalAttempt": 1,
+    "startUTC": "2026-12-01T06:43:58.484783+00:00",
+    "endUTC": "2026-12-01T06:44:00.052768+00:00",
+    "elapsedSeconds": 1.5678296640000013,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 23156,
+    "stdoutBytes": 5969,
+    "stdoutSha256": "5b2814ce1501afb1b1d3f443cd594e9a80d3e62d0c447f4c53753fb4a65f4610",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true,
+    "combinedChildElapsedSeconds": 1.6318946100000034,
+    "processAttempt": 2,
+    "precedingInputFailureRun": 46590987401
+  },
+  "initialFullSourceReturn": {
+    "W12_degree": 12,
+    "checks": 50,
+    "counters": {
+      "construction_division": 16493,
+      "construction_gcd": 2003,
+      "solver_division": 0,
+      "source_remainder": 9
+    },
+    "denominator_profiles": [
+      {
+        "bytes": 7,
+        "degree": 0,
+        "max_denominator_bits": 1,
+        "max_numerator_bits": 1,
+        "nonzero_terms": 1,
+        "sha256": "5cc6a8a697bb6f2fcb468ef02cf2a76e9ad3f5da223682f1ca29288836ee66b3"
+      },
+      {
+        "bytes": 57,
+        "degree": 6,
+        "max_denominator_bits": 5,
+        "max_numerator_bits": 7,
+        "nonzero_terms": 7,
+        "sha256": "bbd2bea15cc67e33d382c52785644f196bd7145c7bfb41b7f7c7f06c732b90ee"
+      },
+      {
+        "bytes": 182,
+        "degree": 15,
+        "max_denominator_bits": 14,
+        "max_numerator_bits": 21,
+        "nonzero_terms": 16,
+        "sha256": "b0bd60b53df8a7e7cf1403f5eb41c30aa97ec95a95806fdba280716ec8c2d2c5"
+      },
+      {
+        "bytes": 243,
+        "degree": 17,
+        "max_denominator_bits": 16,
+        "max_numerator_bits": 27,
+        "nonzero_terms": 18,
+        "sha256": "25108fc9d1faedb4a0992fba5eb5da538ab0960e51fa0ea62ec8250c7f65a51d"
+      },
+      {
+        "bytes": 151,
+        "degree": 13,
+        "max_denominator_bits": 12,
+        "max_numerator_bits": 18,
+        "nonzero_terms": 14,
+        "sha256": "34544829f3fbc190dac3ec82d077718ab4749aeb94fbf037f12d6dadc271a259"
+      },
+      {
+        "bytes": 192,
+        "degree": 15,
+        "max_denominator_bits": 14,
+        "max_numerator_bits": 23,
+        "nonzero_terms": 16,
+        "sha256": "e294162610e984ab63a48fd396e60a4413a95470dd7e46c7bb0f0db9b41a841b"
+      },
+      {
+        "bytes": 74,
+        "degree": 8,
+        "max_denominator_bits": 7,
+        "max_numerator_bits": 10,
+        "nonzero_terms": 8,
+        "sha256": "de00d3863021b32f6c823f26f5708f1e563e2a7262704d0aebbd3e637d38ada8"
+      },
+      {
+        "bytes": 83,
+        "degree": 9,
+        "max_denominator_bits": 9,
+        "max_numerator_bits": 12,
+        "nonzero_terms": 9,
+        "sha256": "38b895a1d4975f4db6db736d1c72ebf75e598f593976f6974bc606b863574e19"
+      },
+      {
+        "bytes": 121,
+        "degree": 11,
+        "max_denominator_bits": 11,
+        "max_numerator_bits": 16,
+        "nonzero_terms": 12,
+        "sha256": "2db7d90bcc7bd7141a49f5cf6830d0898008d1b9e263149f89ac1422d8bf8d3f"
+      }
+    ],
+    "elapsed": 1.2609687930000035,
+    "phase": "ALL_NINE_FULL_ORIGINAL_SOURCES",
+    "source_profiles": [
+      {
+        "bytes": 174,
+        "degree": 12,
+        "max_denominator_bits": 1,
+        "max_numerator_bits": 28,
+        "nonzero_terms": 13,
+        "sha256": "718b5d920ba65ae31a2fdf407cdd7ddeda50fe1af1487cccfaef807120e1eb0a"
+      },
+      {
+        "bytes": 56,
+        "degree": 5,
+        "max_denominator_bits": 8,
+        "max_numerator_bits": 11,
+        "nonzero_terms": 6,
+        "sha256": "be3c7eb48af0eb6141afc9f155a6350d84f30d9d4a28e721de0ee674fac3342b"
+      },
+      {
+        "bytes": 230,
+        "degree": 15,
+        "max_denominator_bits": 18,
+        "max_numerator_bits": 29,
+        "nonzero_terms": 16,
+        "sha256": "9ed022a96efb823c39b6b7b0f60e3ddc1583c01b23e1369defa5af04ca054ec5"
+      },
+      {
+        "bytes": 300,
+        "degree": 17,
+        "max_denominator_bits": 20,
+        "max_numerator_bits": 35,
+        "nonzero_terms": 18,
+        "sha256": "42bbebcea16b3ffbc75eafc66aa1e3c628d93c6b8200a1d059ab5521a2e8e860"
+      },
+      {
+        "bytes": 175,
+        "degree": 13,
+        "max_denominator_bits": 15,
+        "max_numerator_bits": 24,
+        "nonzero_terms": 14,
+        "sha256": "64483346283663c3ca8c9637b3b8ece90c4a9c5aa087df29e062fcb7556a5a45"
+      },
+      {
+        "bytes": 231,
+        "degree": 15,
+        "max_denominator_bits": 17,
+        "max_numerator_bits": 30,
+        "nonzero_terms": 16,
+        "sha256": "64d06cd90cce0752314786020ac270a42526d76fdbfee4a2553b128dbd8ddb50"
+      },
+      {
+        "bytes": 81,
+        "degree": 8,
+        "max_denominator_bits": 9,
+        "max_numerator_bits": 13,
+        "nonzero_terms": 9,
+        "sha256": "6592927cafc6219040f0b46116f2a09d9e44aef388b9b6fae93ede3b9598d0f7"
+      },
+      {
+        "bytes": 103,
+        "degree": 9,
+        "max_denominator_bits": 10,
+        "max_numerator_bits": 17,
+        "nonzero_terms": 10,
+        "sha256": "1249f96ea1b77b860b6129b93ec1bd27bbd27dae1851db5a0d88c17e1d153745"
+      },
+      {
+        "bytes": 132,
+        "degree": 11,
+        "max_denominator_bits": 11,
+        "max_numerator_bits": 18,
+        "nonzero_terms": 12,
+        "sha256": "84f6596373f44336ae946d9167e09a44130f54ce076925a7cb4f1808ebdb94f7"
+      }
+    ],
+    "support_profile": {
+      "bytes": 534,
+      "degree": 27,
+      "max_denominator_bits": 7,
+      "max_numerator_bits": 51,
+      "nonzero_terms": 27,
+      "sha256": "d0f901770d35ccd19278dffd430c66b60e0689e473db066e7146ba14df6c5bc2"
+    },
+    "tag": "ISP-8542-20261201-unit311-pzero-qopen-chi-zero-nine-original-S12-first",
+    "target_power": 12
+  },
+  "finalFullReturn": {
+    "certificate": {
+      "bytes": 635181,
+      "sha256": "1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc"
+    },
+    "checks": 51,
+    "counters": {
+      "construction_division": 16613,
+      "construction_gcd": 2043,
+      "solver_division": 21,
+      "source_remainder": 27
+    },
+    "elapsed": 1.5145593010000056,
+    "fixed_target_returned": true,
+    "gcd_profile": {
+      "bytes": 7,
+      "degree": 0,
+      "max_denominator_bits": 1,
+      "max_numerator_bits": 1,
+      "nonzero_terms": 1,
+      "sha256": "5cc6a8a697bb6f2fcb468ef02cf2a76e9ad3f5da223682f1ca29288836ee66b3"
+    },
+    "phase": "FIXED_S12_AND_EIGHT_PROFILE_PARENTS_RETURNED",
+    "profile_parent_returned": true,
+    "rss_kib": 23156,
+    "tag": "ISP-8542-20261201-unit311-pzero-qopen-chi-zero-nine-original-S12-first",
+    "target_label_profiles": [
+      {
+        "bytes": 60599,
+        "degree": 328,
+        "max_denominator_bits": 99,
+        "max_numerator_bits": 661,
+        "nonzero_terms": 317,
+        "sha256": "afe7b646bfa174c3c75a6cd7f2da61bf06a1a4fd209e0d1df546f3557c417a4b"
+      },
+      {
+        "bytes": 63188,
+        "degree": 335,
+        "max_denominator_bits": 88,
+        "max_numerator_bits": 674,
+        "nonzero_terms": 324,
+        "sha256": "8a08852acf06888e07d6d205a984bf8ae04ce5f81e6eba49c9f1db1f755053c8"
+      },
+      {
+        "bytes": 2,
+        "degree": -1,
+        "max_denominator_bits": 0,
+        "max_numerator_bits": 0,
+        "nonzero_terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "bytes": 2,
+        "degree": -1,
+        "max_denominator_bits": 0,
+        "max_numerator_bits": 0,
+        "nonzero_terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "bytes": 2,
+        "degree": -1,
+        "max_denominator_bits": 0,
+        "max_numerator_bits": 0,
+        "nonzero_terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "bytes": 2,
+        "degree": -1,
+        "max_denominator_bits": 0,
+        "max_numerator_bits": 0,
+        "nonzero_terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "bytes": 2,
+        "degree": -1,
+        "max_denominator_bits": 0,
+        "max_numerator_bits": 0,
+        "nonzero_terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "bytes": 2,
+        "degree": -1,
+        "max_denominator_bits": 0,
+        "max_numerator_bits": 0,
+        "nonzero_terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "bytes": 2,
+        "degree": -1,
+        "max_denominator_bits": 0,
+        "max_numerator_bits": 0,
+        "nonzero_terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    ],
+    "target_profile": {
+      "bytes": 56438,
+      "degree": 324,
+      "max_denominator_bits": 73,
+      "max_numerator_bits": 634,
+      "nonzero_terms": 313,
+      "sha256": "bcd0ac2109571576d3483f7276efb3d5aa3619510f90782ba423c80cf8b4951c"
+    }
+  },
+  "actualPublicationPulls": [
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "4b6e9071a25ecd83b18292de96a534c5f62551da",
+      "after": "31deaca39f01fd06e0305f1dbb1293c1178ce1b5",
+      "afterLocalHead": "31deaca39f01fd06e0305f1dbb1293c1178ce1b5",
+      "utc": "2026-12-01T06:43:34.283590+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46592651867",
+      "actionsRunAttempt": "1",
+      "publisherPin": "ffa3d3b2b7a6aae29ecc01f3fca588aa278c3f87"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "44922e75d71a3fd3d5d1e911d9e69aef974ecc85",
+      "after": "732dbb319f50556040558896dc75efdcaec30086",
+      "afterLocalHead": "619441a4a43cbb227b1db3f23e459c038d3b55c0",
+      "utc": "2026-12-01T06:43:38.663027+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46592651867",
+      "actionsRunAttempt": "1",
+      "publisherPin": "ffa3d3b2b7a6aae29ecc01f3fca588aa278c3f87"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "11bdac10f525923ac43ad95aca5ae8caf0d4bf9d",
+      "after": "a98a7cf67441c97117fd2ffeec0e7fa37ffb808e",
+      "afterLocalHead": "a793179291477dc81d7b5535ee8e4c914a4426a8",
+      "utc": "2026-12-01T06:43:40.896568+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46592651867",
+      "actionsRunAttempt": "1",
+      "publisherPin": "ffa3d3b2b7a6aae29ecc01f3fca588aa278c3f87"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "c8a6cd57d4cb0d41faff7eecb8d5fdd7faf887e9",
+      "after": "61022cec066900fa27a07d9e5840f0a937d97969",
+      "afterLocalHead": "94c97c72c23008efd58405917b9fbc59d773aa62",
+      "utc": "2026-12-01T06:43:43.009674+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46592651867",
+      "actionsRunAttempt": "1",
+      "publisherPin": "ffa3d3b2b7a6aae29ecc01f3fca588aa278c3f87"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "56127ca108c27ec2b3af6d661f71ce1726f5e6ca",
+      "after": "b58d47a129bdeb7d51243f56c13247e4309fcf9c",
+      "afterLocalHead": "09f4f65ffc23ddeecd3f41486882dec4784450cf",
+      "utc": "2026-12-01T06:43:46.645284+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46592651867",
+      "actionsRunAttempt": "1",
+      "publisherPin": "ffa3d3b2b7a6aae29ecc01f3fca588aa278c3f87"
+    }
+  ],
+  "additionalActualPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "5e16144a987f053f25eec4143f52d8395068aec5",
+    "utc": "2026-12-01T06:43:57.907487+00:00",
+    "rules": {
+      "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "rawCoefficientsRetained": false,
+  "mathematicalReexecution": false,
+  "conclusionScope": "This receipt supplies the literal fixed S_old^12 identity in all nine registered raw numerators, and its verified return to all eight profile parents. Ordinary original-ideal closure uses the already proved 4202/4206 pullback identities, paid support inverse, and q-zero descent of 4188; no full p-zero, 311, or ISP closure is asserted by this receipt."
+}
