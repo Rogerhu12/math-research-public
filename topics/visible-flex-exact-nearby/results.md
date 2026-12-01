@@ -558,3 +558,5 @@
 - [Selected negative root subtraction on both complete high domains](results/R322-selected-root-subtraction-on-the-original-and-changed-high-domains.md)：同一δ*公共Λ在两套原根右式均单次齐次；旧图整高<.004748920，raw<.012485718，新GΓ整高<.001936950，raw<.006478691，两组均含所有∞。
 
 - [Complete strong low-to-high waist column after the true head inverse](results/R325-complete-strong-low-to-high-waist-column-after-the-true-head-inverse.md)：真低odd H^{1/3}源tent、独立mean和高stable同一energy disk，加真实强WPL两条源路，全正负/PDE/taper/height/终端/完整mean真左高<.144634211，右真实96头逆后<.495698957。
+
+- [Uniform terminal-Ai scalar and two variations on a full physical background ball](results/R328-uniform-terminal-Ai-scalar-on-a-full-physical-background-ball.md)：同固定metric真3073格A<.052529924、全mean下界>1.0687195775；实际C0r(L2pair)半径1e−4内leading逆<1.374709、D1<3.799、D2<13.248。全原相位与mean保留，仅此标量。
