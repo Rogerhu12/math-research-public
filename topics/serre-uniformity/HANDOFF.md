@@ -4,9 +4,9 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：35377c8540204154a0bdb94b700d4e588fbd2f5c（2026-12-01 20:56:31 UTC）**。从上次已检头到该固定父头，根/本题规则及本次编辑文件无差异。根规则全读，§17 在 5b317e2a/04:58 读入；环境/限流不停止，§8 允许仅有接口时提交小文本。§12 完整证明直接登记，不设冻结/独审/机械门。§16 新代理显式 gpt-6.2-astra/ultra。root 独占 main，每条结论单推，非快进立即重基最新主头再推，禁止 force。PAT 仅 CLI；数学代码仅公开 Actions。
+**两 README 已检提交：c3ae10e7900418597f979bf82a6bcfa4f017db4e（2026-12-01 21:02:29 UTC）**。最新固定父头的两规则及本次编辑文件无差异；完整规则和已读历史见下列记录与前态。根§12完整证明直接登记、§16新代理显式gpt-6.2-astra/ultra、§17环境/限流不停止、§8接口仅小文本均照做。root独占main；非快进即时重基循环、不force；PAT仅CLI，数学仅公开Actions。
 
-最近真实 pull **2026-12-01 20:44:59 UTC，af656b312f705239b5166e8b7afa65c0df600721**。新部分克隆 /workspace/scratch/24b8836b87e3/serre-public；相对 ccdc891aba6405c589cfb4f8c91a2db909ee5e1d 的两个 README 空差异，工作树干净，适用路径未发现 AGENTS。根 blob 7995ed481ede27c17bd5bc67b80604612403a328，本题 blob 6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。**下一实际 pull ≤21:44:59，21:10 提前请求**。20:16:38 到本次 28分21秒。[恢复记录](notes/2026-12-01-native-pull-recovery-2044.md)。
+最近真实 pull **2026-12-01 20:44:59 UTC，af656b312f705239b5166e8b7afa65c0df600721**。新部分克隆 /workspace/scratch/24b8836b87e3/serre-public；相对 ccdc891aba6405c589cfb4f8c91a2db909ee5e1d 的两个 README 空差异，工作树干净，适用路径未发现 AGENTS。根 blob 7995ed481ede27c17bd5bc67b80604612403a328，本题 blob 6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。**下一实际 pull ≤21:44:59，已于2026-12-01 21:02:27 UTC提前请求主/22.04双只读作业（Astra-serre-24b8836b-20261126-202612012103）**。20:16:38 到本次 28分21秒。[恢复记录](notes/2026-12-01-native-pull-recovery-2044.md)。
 
 此前主/24.04/22.04 实际 pull 的完整三份日志已读，[回执](notes/2026-12-01-actions-rule-pull-receipt-2014-2016.md)保各头。macos run46737313684/job142964591943 已取消且 steps:null，未发生实际 pull。20:44 原生短暂恢复后本环境再次 unavailable，继续 API/纸推；旧763a73cf及 stash edb85c55c150c1e4084acc9c4270fc692bb55ea5仍未恢复，不删除覆盖。20:17:56 API限流只读失败，20:24恢复已推1793。最后 Actions 清点13309 blobs/113999573B；新小文本远低200MB。H<10KB、open<30KB、单MD<100KB。
 
@@ -38,7 +38,7 @@ R1791把1789/90扩七固定类数一域、d7有理2同源、split2/3及同扭；
 
 ## O0/O2/O6 与 Gaussian 原低母
 
-global R1779 保留编号，原Gaussian D普遍非零尚未证明。Baker已刊全SS Cartier恒等现在给实际有限étale插值空间与Frobenius配对；指定B(Tu,e)非零仍待，不能由B(e,e)单位推得。根已读Baker原文 Prop1.3/Th1.4。O2继续原r=p同一a的真实相容条件。
+global R1779 保留编号，原Gaussian D普遍非零尚未证明。Baker已刊全SS Cartier恒等现在给实际有限étale插值空间与Frobenius配对；指定B(Tu,e)非零仍待，不能由B(e,e)单位推得。根已读Baker原文 Prop1.3/Th1.4。O2继续原r=p同一a的真实相容条件。2026新分母相关性原刊仅频率界，[适用边界](notes/2026-12-01-new-denominator-dependence-literature-boundary.md)已记，不排指定指标。root另查负period全偶轨的原Gram对偶，不把1787固定高带条件移到该对偶。
 
 1756/60/61原Gaussian高槽与低母重数5/7、7/9/11全部零支保。1751 j0非中心仅p≡5mod6已排。1750真实全球ιg=1或3及1740全未歧全p裂W_b只到b=min(n,ν−n,minTate(tq−n))，b0平凡，非整j须S虚单位。1729密度不代小q窗，1735原单位深度未付。
 
