@@ -185,7 +185,7 @@ function trigonometry(math) {
 
 function exponentialAndHypotenuse(m){
  const bits=new DataView(new ArrayBuffer(8)),hi=x=>{bits.setFloat64(0,x);return bits.getUint32(0);};
- const special=m.exp;
+ const special=m.exp, priorHypotenuse=m.hypot;
  m.exp=function(x){const hx=hi(x)&0x7fffffff;if(hx>=0x40862e42||!Number.isFinite(x))return special(x);const s=x<0?1:0;
  let h=0,l=0,k=0;const H=.69314718036912381649,L=1.90821492927058770002e-10;
  if(hx>0x3fd62e42){if(hx<0x3ff0a2b2){if(x===1)return 2.718281828459045;h=x-(s?-H:H);l=s?-L:L;k=1-2*s;}
@@ -193,7 +193,7 @@ function exponentialAndHypotenuse(m){
  else if(hx<0x3e300000)return 1+x;
  const t=x*x,c=x-t*(.166666666666666019037+t*(-.00277777777770155933842+t*(.0000661375632143793436117+t*(-.00000165339022054652515390+t*.0000000413813679705723846039))));
  return k===0?1-(x*c/(c-2)-x):(1-((l-x*c/(2-c))-h))*2**k;};
- m.hypot=function(...x){const a=x.map(Math.abs),max=Math.max(...a);if(!max)return 0;if(!Number.isFinite(max))return Math.hypot(...x);
+ m.hypot=function(...x){const a=x.map(Math.abs),max=Math.max(...a);if(!max)return 0;if(!Number.isFinite(max))return priorHypotenuse(...x);
  if(a.length<=3){let q=a.map(x=>(x/max)*(x/max));if(q.length<3)return Math.sqrt(q.reduce((a,b)=>a+b,0))*max;
  let p=q[0]+q[1],c=(p-q[0])-q[1];return Math.sqrt(p+(q[2]-c))*max;}
  let sum=0,c=0;for(const z of a){let t=z/max,w=t*t-c,p=sum+w;c=(p-sum)-w;sum=p;}return Math.sqrt(sum)*max;};return m;
