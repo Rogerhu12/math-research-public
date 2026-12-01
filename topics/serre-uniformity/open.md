@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
+[完整open前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
@@ -21,6 +21,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 实际所需是排原变化M的W类群商，或在(1724.25)同一Artin方向证明原单位失配。p位e3/4/6保留；actual同源商域和a_q/p^n读数已由1729付清，不以Chebotarev密度代小素数上界。
 
 ## 原全局点与实际局部输入
+
+[R1746](results/R1746-original-Hermitian-tangent-norm-and-exact-three-CM-second-digits.md)将真Hermitian曲线X^(p+1)+Y^(p+1)=1的一条切线主除子取范数推到原属四商，不乘覆盖度；全部尖极挠和约化为零，故整和也零。完整p重簇配对及两次合法分部给实际等式τ(T_i)/ℓ_i−τ(T₅₅)/ℓ₅₅=−B(s)/F₅₅(s)·(M_i(s)/q_i(s)−M₅₅(s))^p，消去此前公共Hodge单位。另Fr²简单点的位移只因同一差微分在原点零而消；s=1/2保整p+1团与j=p残项，未删分支。单行τ和实际CM抬升仍不自由更换，三差零支未排。
 
 [R1731](results/R1731-original-fixed-nontorsion-flex-neighbours-and-all-local-Mobius-levels.md)把原正向六个非环面切线点锁到固定B_c=(−1/(4h_c²),−3e_c/(2√d h_c))的CM单位倍，距离恰pm_i、首系−6ξ²/(v₀−v₀⁻¹)。B_c三方向在K₀上独立非挠，区别于R1366倒数三同源原像。原F_*扭号在全部N为(d/i)，其原Q_i的pⁿ可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，b_i保真Tate周期单位；u_i<k_i给精确首非零层，u_i=k_i则全部层零。i≡3 mod4恒属后者；另一模四类的固定单位范数给小余因子实际检测，未证原N必含所需素数，高n不硬传仅模p的A标记。
 
@@ -54,25 +56,9 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 [R1739](results/R1739-original-all-node-smoothing-and-calibrated-Cauchy-trace-for-the-two-whole-readers.md)给原Γ全部q²交点的真实首位：普通/尖为零，SS为μ/(D_s h_s)^(p+1)，完整V₄整帧和平滑厚度保真。全RR节点评价核仅kW，唯一相容式ΣC(z)/d_z=0；未减参考的总和3μ/(κ_E²δ_L)非零只是固定偏置。以真实conductor-p的完整P₀锁源Q全行，反图差是唯一Cauchy和w=Σ(n_i−n_i°)k_i，且ord_Qw≥p−1。源s_z∈p使实际准备之差至modp³可读，(8)将真节点权传到1699两whole首p；保G★、三CM、高尾、同一δ_H及D零支。尚未排指定N_y属于公共D线。
 
-[R1738](results/R1738-original-rational-torsion-Fourier-slot-and-two-endpoint-linear-reader.md)将1736两实际有理点和锁到μ_(p+1)的第k槽：原χ(U)θ=u^(−k)，e=−q[u^k]P；完整第四Bell保一个上尾和2k、4k两折回端。S=(1+s)J²与T=S²通过次数低于共振的唯一线性逆精确相接，所有常数和整二项式保留。接回旧R1455同一Shabat母和R1313真实五层时，d₀1的I_-⁴准确贡献4δ²K₄/q，与左端K₄完全抵消；d₀≥2两者皆零。剩e0支的实际一臂h₁=(R/η)Σ_(j=k)^(a−1)[u^j]P为明确单位，未排K₄零，不把同一障碍绕回自身当新排除；继续原Γ的modp²/whole。
+1730/32/34/36/38的原全部p商、真正移动盘、完整Hecke截面与χθ两和，逐式及原来源在[完整前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)。原Γ整截面是σ^qJ，两真实图皆−F，μ′=μ；尖/SS/全部CM与最高Z^p均保。P_z=V^(p+1)+pL_z、L_z仿射模p²及同一整迹给原完整r的P2/P3，仍保一个χ、β1、两个自由槽。原Bell四层接回时K₄被准确抵消，不将该循环当新排除。全部J先在whole整合再于I中/p；单CM迹、mixed-jet满秩及e权和均不代指定Ny非零。
 
-[R1736](results/R1736-original-integral-Hecke-lift-of-the-Miller-kernel-and-marked-character-pair.md)把原特征零Γ的本原截面精确刚化为σ^q J(T,R)，两真实标记图都是−F，μ′=μ，e_p/δ=−γ^(p+1)/(4c_y²)。完整整RR矩阵分三单位方块；mixed jet至p阶全有显式非零式，p+1阶消失不代指定行。原e与16v₀e+4δ²K₄分别是同一E₀(Fp)上χ(U)·θ(T)加权的Ψ(T+Q)及完整四阶Bell和，所有尺度/第三类修正保真。反向全部导子p CM点给𝔞/x的准确单极权，另有modp²双截迹及全尾界；这些真权、满秩和连续jet均未证明两个指定和至少一项非零。
-
-[R1734](results/R1734-original-global-Hecke-divisor-single-CM-trace-and-marked-Psi-primitive.md)将原真实p对应下降至Fermat两曲线，截面双次数(q,q)、每个靶除子线性等价qQ；原微分迹为零。归一纤维函数的次首系数𝔞满足Tα=−d𝔞，且𝔞仅在真实反向CM除子有极。单Q的完整J以RR去极及明确留数r_J校正为df_J+r_J(1+pe_p/B₀)α，迹模p²恰J，全部积分的p倍指数尾另付；whole先总合再于I内/p。真正特纤维给𝔞̄=μ′⁻¹e_p𝒯和同一奇Ψ原函数，另一两真实CM标记准确读回原e、K₄，最高Z^p保留；未证指定共同根失配或两短系数非零。
-
-[R1732](results/R1732-original-integral-affine-quotient-pencil-and-three-CM-trace-of-the-complete-first-digit.md)证明实际P_z全部非首系数至mod p³为仿射，L_z=[L₀(1−zΞ)]_<q modp²。原字面Hasse测试在全部同源商的迹为d(0)−pℓ_r(d)/B₀，故完整r的P2及全P3同在此族读取，保一个χ、全部SS及β=1；d₂差非零不代其余行。1699两真实整J用同一L_z/L₀读取，完整G★只在原有理点集降次。有限负部Π_J给∂_zΣΠ_J=J modp²，Newton有限log另锁全部积分常项；原whole总合后于I内/p才是N_y。单CM的明确余数Σc_i[τ^i]F²/(i+1)仍待，不能删另两CM或宣称指定失配。
-
-[R1730](results/R1730-original-moving-isogeny-trace-coordinate-on-the-saturated-Abel-disk.md)把同一原源盘的全部移动p商锁为完整F(v³)−zvG(v³)=0；P_z=V^(p+1)+pL_z是实际整族。全p次幂和S_p/p²=zE(z³)整，原w_tr=−(S_p/p²)³/3给Z_p单位盘自同构，首位C_tr=−B₀³/[A₁⁶]·{1+3p(U+6V₁)/B₀}。完整边缘留数付全部高分母尾，原整M常项及NormG锁真K⁶。原whole的Möbius周期准确变成L̄_z^m−L̄₀^m的同一r系数；P2/P3两自由槽照留。换盘后的首位是N_y+(δ_tr+u_ℓw₀−e_trw₀)D，于I/pI全体同用一个Fp数字；D=0仍须N_y=0，未付指定失配。
-
-[R1727](results/R1727-original-full-horizontal-zeros-and-tame-trace-of-the-integral-Abel-rows.md)在原p≡11 mod12的同一满六节点，GH的闭Frobenius交换两CM水平线，故全部真实p商满足完整F(v_C³)=0。逐Legendre层亏≤1、总亏O(log j)给实际加权盘的全Weierstrass分解；唯一w♯真有w♯(v_C)=w_C，不能把短F_<a也置零。物理λ_C=K·v_CG(v_C³)，真Tate判别式积锁∏λ_C=−p及同一K。x_C=v_C³的Eisenstein M=X^a+pL满足L̄=−A₁⁻²[F/G]_<a；原1699两整行是完整Lagrange域迹加正号p·j̄(L̄Q̄)返回。全部whole、G★、i=k、三源与I内整体除p仍保，不由全F零或trace代指定失配。
-
-[R1725](results/R1725-original-height-two-horizontal-period-and-full-kernel-line-Abel-readout.md)从原literal H_(p²)/p的一次carry逐项推出V₂,t=−F(v³) modv^p，保H^(p+1)整高阶；PF二次变换只到首共振2k前。真同源核线满足ξ=vG/F=w_C/c、c³=−A₁³。原整T_j=[c]^j/(p+1)Σ_CA(C)/w_C^j逐位正交给W值，低首p与第一次高返回均保；1275的周期及1672完整Abel首层同由该全核投影读取，指定有理权u_y³=3A₁³w₀。全部i=k、t=l第三源和whole首p补项保留，未付指定共同根非零。
-
-[R1723](results/R1723-original-all-congruence-digits-and-integral-Hurwitz-triangular-test.md)对同一f(Z)=−pZ+Z^(p²)，真形式log为Z·l(Z^e/p)，l(T)=(1−T)l(p^eT(1−T)^e)，故l整且l≡1−T mod p^e。令G_i=[z^(j_*+ie)]wp，真单槽单位三角反演给p^iG_i整；每N≤e的S_p modp^N由完整交错二项前缀(10)准确给出，1720上界使此窗覆盖全部真实t。t≥1支G₁本身整且S_p/p≡G₁ modp，严格检验t≥2；未在非零挠点评log，未宣称该新槽必非零。
-
-[R1721](results/R1721-original-marked-flex-height-two-Cartier-and-deep-axis-calibration.md)在原Q₋的满六真实同源节点，规范Vélu三挠值X_C与z_C=(γU)^(p−1)满足y=z_CY、Y(0)=−ρ⁻¹；真高度二两支给Y=ρ⁻¹v₂,t、H_t=−ρ⁻²z_Cv₂,t mod z_C^p。原三挠根P₃及Lagrange反演付全部r<p槽，特别3G_new=ε[τ^(p−2)](τ²P₃)'/V。首四次项严格锁G_l=binom(m,k)^−2=(4A₁²)^−1、Nκ_src=−4G_l及G_l³y₀=−3w₀/64。每个实际X_C深4/(p+1)，全部配对核值之积深2；这校准原深轴泛函，仍不代指定whole向量。
-
-[R1720](results/R1720-original-all-cyclotomic-places-and-marked-three-torsion-congruence-budget.md)将同一个A_p^s在K_s全部p位的真实首U份额逐位扣出：Σ_(a≡1 mod3)(1−a/s)=φ(s)/4+∏_(ℓ|s,ℓ≠3)(1−χ₋₃(ℓ))/6。全部S_a保高p进位，原t=vη=vS_p≤ΣvS_a≤(1/8+o(1))p；至少1/4−o(1)的真实素位深≤1，但不指定原a1。原Q=(0,±1)与j=√−3的两Vélu式另给A_a=−⅓Σ_Cχ_a(C)x_C(φ_CQ)=−Σ_(T≠0)χ_a(T)/x(T)²，全p+1核且不除p−1。仍缺原周期随p的强制下界或指定whole深轴非零。
+1725/27保全部真核线F(v_C³)=0与原完整周期，不能令短F_<a在核线上也零；真实Tate判别式锁同一K及∏λ_C=−p，原两整行的全Lagrange迹保正号返回。第三源、i=k、t=l和所有G★均保。1721真Vélu三挠与height-two两支锁深轴单位、p+1核及原Γ尺度，但不提供指定whole非零。1720全p位共轭预算t≤(1/8+o(1))p不指定原a=1；1723整Hurwitz三角式覆盖该深度，t≥1时S_p/p≡G₁而未证G₁为单位。原zero/carry/调节子/Wieferich分支仍全部保留。
 
 [R1718](results/R1718-original-period-Smith-lengths-and-exact-whole-CM-socles.md)对任意t=vη=vS_p，以原Iχ=(X₀,Y₀)和C=Iχ/zIχ付(M_sat/p^s)[z]=Hom_W(C,W/p^s)，纯两端的真像恰λ(Y₀)g−λ(X₀)w。C的两Smith长a₁≥a₂满足a₁+a₂=t_A、a₂≤l−t_in；模p可无补升至p^s的维数为#{a_i≥s}。故a₂≥2才可直接用两纯端作1699的整首位，a₂=1须保pP补项；l1<t且a₂>0迫全活跃及(a₁,a₂)=(t−1,1)。在实际P3及固定例外外，任意活跃端的Abel非零共同根≤n−1，两端可用时≤n−2，仍未排原指定根。
 

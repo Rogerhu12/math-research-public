@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：d68c5b4a2c2f9120d9c4b32a2dbd72873d410d0f**（2026-12-01 12:36:31 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：94035d7795538d300e98009219c7788e47eb3448**（2026-12-01 12:38:52 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12不设冻结/独审/机械复核前置，完整证明直接登记；具体数学疑点照查。新代理显式gpt-6.2-astra/ultra。根规17环境中断不停止，根规8允许仅API可用时固定父头小文本提交。topic要求未公认来源须库内完整证明，不能只标预印本便直接采用。
 
@@ -12,7 +12,7 @@
 
 原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，12:21 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[完整H前态](handoff-archive-2026-12-01-before-three-Cartier-finite-receipt.md)逐字保留三Cartier桥及全历史链；[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
+[完整H前态](handoff-archive-2026-12-01-before-three-Cartier-finite-receipt.md)逐字保留三Cartier桥及全历史链；[完整open前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
 
 ## O1/O4：原两whole、物理高槽与指定根
 
@@ -35,6 +35,8 @@ whole必须先总合再在I内/p；Ny+δD全行同一Fp数字，D0须Ny0。1718 
 1733 n1整V单位秩二且本位零。1735 Siegel格S在n1等U、n≥2⊂pU；S非零则p^aU、全部Kato平滑K=S，a=n−1未付。1729真a_q/p^n、两反号norm-q理想及q<p^(2n)/4零窗保留，密度不付小素生成。变化K/M_n不可改为四固定CM域；其真实类群商或独立本位非零仍待。
 
 ## O0/O2：原反向/正向点、三标记与全部饱和支
+
+[R1746](results/R1746-original-Hermitian-tangent-norm-and-exact-three-CM-second-digits.md)将真Hermitian曲线X^(p+1)+Y^(p+1)=1的一条切线主除子取范数推到原属四商，不乘覆盖度；全部尖极挠和约化为零，故整和也零。完整p重簇配对及两次合法分部给实际等式τ(T_i)/ℓ_i−τ(T₅₅)/ℓ₅₅=−B(s)/F₅₅(s)·(M_i(s)/q_i(s)−M₅₅(s))^p，消去此前公共Hodge单位。另Fr²简单点的位移只因同一差微分在原点零而消；s=1/2保整p+1团与j=p残项，未删分支。单行τ和实际CM抬升仍不自由更换，三差零支未排。
 
 [R1745](results/R1745-original-Legendre-CM-Cartier-differences-and-explicit-real-test.md)以H=cLB^N P、S′=(H⁻²−1)/B消全部内极及其有限部；q_i=t_i^(p+1)保真实半线性，三差只余M_i(s)/q_i(s)−M₅₅(s)。含j0两点、0/1两端及固定CM三次约束；实差有完整beta和，但不恒单位。
 
