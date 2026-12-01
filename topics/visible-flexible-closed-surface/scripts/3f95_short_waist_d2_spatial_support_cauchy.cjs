@@ -5,9 +5,10 @@ const original=require('./3f95_short_waist_d2_periodic_cauchy_positions.cjs');
 const field=require('./3f95_r262_d2_planar_band_field.cjs');
 const observer=require('./3f95_r262_d2_planar_band_observe.cjs');
 
-function build(a,n=96,radial=112,end=.7,cut=n/2-1) {
+function build(a,n=96,radial=112,end=.7,cut=n/2-1,nativeKnots=null) {
   if(!(n%4===0&&n>=16&&radial>=2&&end>0&&end<1&&cut<n/2&&cut>=2))
     throw Error('physical Cauchy resolution');
+  if(nativeKnots && (nativeKnots.length!==radial+1 || nativeKnots[0]!==1 || nativeKnots.at(-1)!==end || nativeKnots.some((v,i)=>i && !(v<nativeKnots[i-1]))))throw Error('original knot partition');
   const table=Array.from({length:cut+1},(_,k)=>Array.from({length:n},(_,j)=>{
     const u=2*Math.PI*k*j/n, w=(k===0?1:2)/n;
     return [w*Math.cos(u),w*Math.sin(u)];
@@ -16,7 +17,7 @@ function build(a,n=96,radial=112,end=.7,cut=n/2-1) {
   let state=state0, v=1;
   const knots=[],metricState=[], rows=[], rhs=original.field(n,original.derivative(n));
   for(let i=0;i<=radial;i++){
-    const x=i===radial?end:1+(end-1)*i/radial;
+    const x=nativeKnots ? nativeKnots[i] : i===radial?end:1+(end-1)*i/radial;
     if(i)state=original.rk(v,state,x-v,rhs);v=x;
     if(!state.every(Number.isFinite))throw Error('nonfinite Gauss-Codazzi continuation');
     let lo=Infinity;for(let j=0;j<n;j++)lo=Math.min(lo,state[2+n+j]);if(!(lo>.01))throw Error('transverse normal curvature loss');
