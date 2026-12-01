@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，14:24:34重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。14:26:46全账户已知至少60未完jobs（run计数变动、两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，14:38:34重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。14:26:46全账户已知至少60未完jobs（run计数变动、两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -48,10 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-gaussian-all-supersingular-poles-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[split-marked-determinant-one-kernel](results/R1082-a-nonzero-coefficient-in-the-determinant-one-kernel-of-the-two-marked-split-cm-packets.md)：E219全标det1 kernel有真coefficient c_q(U*) unit：全格恰三signed maps，109独立Kummer调二次首项−2Σsign。完整holprojection任深高权无限非零；原Gaussian权零值还需额外比较。 正文b18e17519049b244b87ad29750e8722e201b9a6a；执行端不可用期间依根8/17以Contents小文本发表。
-
-[specified-gaussian-complete-array-high-weights](results/R1082-nonvanishing-in-arbitrarily-deep-weights-on-the-specified-gaussian-theta-line-of-the-complete-split-cm-array.md)：指定Gaussian本征线而非仅整个kernel：全原Γ/3父/32/3/73/q数组任深高权无穷非零，p-depletion仍成立，权函数非恒零且权零阶有限。尚无r=0/整unit；继续原权零函数。 正文15305173abf99df746eafff8799a080ca3cde3fb；执行端不可用期间依根8/17以Contents小文本发表。
+[original-gaussian-all-supersingular-poles](results/R1082-all-the-supersingular-poles-of-the-original-gaussian-weight-zero-function.md)：原weight-zero G在全部4(p−1)超奇旗真简单极，显式r_S和genus-one核/Miller式精确计算完整Γ读数，并保一次Fr；仍需控制全标求和抵消。 正文d8eaa45d211439d18141372b0d4a078be78fa2f6；执行端不可用期间依根8/17以Contents小文本发表。
