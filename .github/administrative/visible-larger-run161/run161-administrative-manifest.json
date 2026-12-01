@@ -1,0 +1,206 @@
+{
+  "schema": "run161-complete-inactive-administrative-delivery-v1",
+  "status": "PREPARED_REVIEWABLE_NOT_EXECUTED",
+  "run_number": 161,
+  "scope": "Independent public administration of the unchanged whole original Run159 portal shape posterior. Runs 158, 159 and 160 retain their distinct original scientific sources and complete budgets.",
+  "actual_scientific_source_commit": null,
+  "actual_administrative_source_commit": null,
+  "posterior_verified_main": "df9abc205d5d6a0ff1ff25d8fbf71b0a44d3269b",
+  "original_run159_source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+  "original_run159_design_run": 46596944893,
+  "original_run159_design_attempt": 1,
+  "original_final_parent": "Not fabricated: root binds both real successful original freeze and completed F3 refinement producing roles and all six whole final member identities. Both roles may be the same actual workflow/artifact.",
+  "posterior_complete_scientific_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py",
+      "bytes": 22616,
+      "git_blob": "d65d547a8c48cb52c40513b06a34abc4056e8230",
+      "sha256": "70fbe96eb5626137ab25f0117dbcdfc5733af6933d27b1b85ccb4351216acf1a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate.md",
+      "bytes": 8222,
+      "git_blob": "a6894ffcb896da1f16bb7b8afcc88b6234cc6629",
+      "sha256": "288a6815160b5d820c1c7b95c8c13b2adff3fe952a586f8d0e900d21c93e020a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json",
+      "bytes": 5647,
+      "git_blob": "264800ce0f27c3639a5c1feaa913d8ba18588f2a",
+      "sha256": "1dca432295b06a0b854f3a71e0182c7d27350376ddd8a0cc803beae3515a7f6c"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md",
+      "bytes": 11526,
+      "git_blob": "f8fd24e0351c3801cc50e6515a0c6326208db3a7",
+      "sha256": "c6b7f99d6d38f32bb2e90ffaf7ca91eeff8378d1cdcd694459befc9cb5887669"
+    }
+  ],
+  "original_complete_scientific_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_geometry.py",
+      "bytes": 22521,
+      "git_blob": "ace1c299edf23f91bf1778dc433a67c1355357e0",
+      "sha256": "9ce528e1738f6da814262f2e0b5b85d7a170f24ea633b3d05f992d4a3276c322"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+      "bytes": 6403,
+      "git_blob": "3acf25e5abd1e1fe4c65f64272d9b45f345fe4f0",
+      "sha256": "705c7d7ff56b4d0e189f3d14e93e3f47a3ca207e6c899dc11659160775e01086"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py",
+      "bytes": 39305,
+      "git_blob": "ab35908df58abd7511fdb83273b4ddaaf16dc7d2",
+      "sha256": "7ebc943837386daa941c2e8bf78c67e76db34278f777a0a97a08114c6d642a45"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md",
+      "bytes": 16169,
+      "git_blob": "6bf4f5bba3cfd9bac178e02e5e19dbb07755bd2b",
+      "sha256": "c9aee4526f0e0fdf60753e872e9d0c0ad3264f40de94e65ad22fb9c1e30144fb"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
+      "bytes": 12674,
+      "git_blob": "b535ffa523e2995b954ff35d2ead3429e7a7d196",
+      "sha256": "1654064da80aa2835473344a346f28d6c810249d9cea434e1775cbf36de6f71a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "git_blob": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json",
+      "bytes": 24172,
+      "git_blob": "416b01788533dbf4ecdc52b365760b31ae4c4512",
+      "sha256": "64fda085d17032ba54acd3f7f0c3a12d1f0ea35be90212337e7c7eb27687f0a5"
+    }
+  ],
+  "files": [
+    {
+      "name": "census",
+      "path": ".github/administrative/visible-larger-run161/run161_topic_metadata_census.py",
+      "bytes": 10580,
+      "git_blob": "e75e87bb32b7fd367a795fd311d732e538bd0320",
+      "sha256": "19c4a654d3fa7f472b320a6584ff9506ded6e75d2086082fb2a1c7223cafb31d"
+    },
+    {
+      "name": "admin",
+      "path": ".github/administrative/visible-larger-run161/run161_admin.py",
+      "bytes": 20275,
+      "git_blob": "de55b3d426f795fe8447f666909b07462eaf7778",
+      "sha256": "fc708078d4c3a61c57460a92168a5c56afd835761ca710a91e027099191c248e"
+    },
+    {
+      "name": "artifacts",
+      "path": ".github/administrative/visible-larger-run161/run161_artifacts.py",
+      "bytes": 25763,
+      "git_blob": "c60ebb224d75e8944fc75ae9bd9775d1d7689e31",
+      "sha256": "2f8807b0293c1979c8674b054dd2b835c45de664afbf0d9243a9e7c58da73a0c"
+    },
+    {
+      "name": "executor",
+      "path": ".github/administrative/visible-larger-run161/run161_executor.py",
+      "bytes": 24866,
+      "git_blob": "65149cc61852789336a8d848c04f948ef32efcd6",
+      "sha256": "e7fe8a7df0f77b11774ebe295655c8ae614a81616a7d1372e498cdf8802eb4fd"
+    },
+    {
+      "name": "after",
+      "path": ".github/administrative/visible-larger-run161/run161_after_upload.py",
+      "bytes": 19038,
+      "git_blob": "c44e02da407aa7b42ffb11f7611de2f5495d2361",
+      "sha256": "851b053fa9e7bce735a24e161e517b75eb9620f0b31b8e10d30f08939b7ea37e"
+    },
+    {
+      "name": "config",
+      "path": ".github/administrative/visible-larger-run161/run161-admin-config.json",
+      "bytes": 9088,
+      "git_blob": "23a6563c2f9adfd4861d62d7ee2addb85cf5c500",
+      "sha256": "d06d6c47d09a94477a0440732c8b1717de9c82b7967d01d1141aee3215d78ea9"
+    },
+    {
+      "name": "inactive",
+      "path": ".github/administrative/visible-larger-run161/run161-launch-INACTIVE.json",
+      "bytes": 2460,
+      "git_blob": "c1d1a4fabf2252cb15088570b449a7799e89b2e4",
+      "sha256": "e365dd180d35f934b42207eba7b1b86d968839de7fb4e8c810338b6331125bd5"
+    },
+    {
+      "name": "workflow",
+      "path": ".github/workflows/visible-larger-run161-portal-shape-posterior.yml",
+      "bytes": 12299,
+      "git_blob": "21e9c884e592a71082a64f5a251221d24ddc4e02",
+      "sha256": "e5eb3cface59d6760de2739fcf104f51fdb21fe920870de7cfe6118a2a5afbdf"
+    },
+    {
+      "name": "protocol",
+      "path": ".github/administrative/visible-larger-run161/run161-administration.md",
+      "bytes": 24964,
+      "git_blob": "fb603c5c26912cfe3766f12cb4b19802e89b70f1",
+      "sha256": "b10123928cb4c9f743d8a7cc303dd49c2bc4e40b69b27170ebc8a8b64d49e399"
+    }
+  ],
+  "administrative_payload_bytes": 149333,
+  "executor_entry": ".github/administrative/visible-larger-run161/run161_executor.py",
+  "workflow": ".github/workflows/visible-larger-run161-portal-shape-posterior.yml",
+  "control_ref": "visible-larger-run161-control",
+  "inactive_launch_template": ".github/administrative/visible-larger-run161/run161-launch-INACTIVE.json",
+  "science_entry": "topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py",
+  "whole_original_budget": {
+    "expected_stage": "F3",
+    "radial_degree": 88,
+    "m_max": 176,
+    "positive_m_not_divisible_by_four": 132,
+    "all_cosine_sine_columns": 264,
+    "exact_dyadic_scalar_tests": 23496,
+    "all_germ_interval_decimal_levels": [
+      40,
+      160,
+      640
+    ],
+    "support_whole_radial_zones": [
+      48,
+      48,
+      24,
+      20,
+      12,
+      4,
+      12
+    ],
+    "support_q_cells": 192,
+    "complete_rectangles": 32256,
+    "all_primitive_integer_directions": 98,
+    "integral_denominator": 16384
+  },
+  "retry_protocol": "One whole original posterior per actual new output directory. Environment interruption preserves all old partial output and genuinely uploads the whole raw state before a new full-budget attempt. No ledger unit, partial scientific resume, skipped precision, shortened support bank or local fabricated parent.",
+  "source_validation": "Actual independent science S, administrative/workflow A and original numerical O HEADs; nine whole original science inputs plus three posterior inputs and the complete R1255 proof are checked by bytes/SHA256/Git.",
+  "publication": "Actual ordinary partial clone/pull/rebase/push; every pull immediately checks both READMEs; NFF rebase precedes event journaling; all other HANDOFF markers are preserved.",
+  "actual_review": "Complete source writing and static text reading only. No scientific execution, import, AST check, test/fixture, preflight or budget reduction.",
+  "actual_environment_retry": {
+    "utc": "2026-12-01 08:29:49 UTC",
+    "requested_read_only_command": "pwd",
+    "explicit_workdir": "/",
+    "explicit_shell": "/bin/bash",
+    "result": "No usable execution environment is available",
+    "command_executed": false,
+    "git_pull_claimed": false
+  },
+  "completion_claim": false
+}

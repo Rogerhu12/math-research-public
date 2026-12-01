@@ -1,0 +1,71 @@
+{
+  "schema": "run161-inactive-first-launch-template-v1",
+  "activation": "INACTIVE",
+  "scientific_source_commit": null,
+  "administrative_source_commit": null,
+  "dedicated_control_ref": "visible-larger-run161-control",
+  "workflow": ".github/workflows/visible-larger-run161-portal-shape-posterior.yml",
+  "root_run": "",
+  "attempt_index": 0,
+  "parent_receipt": {
+    "schema": "run161-actual-parent-binding-v1",
+    "kind": "original_run159_pair",
+    "original_source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+    "original_root_run": 46596944893,
+    "freeze": {
+      "run_id": null,
+      "run_attempt": null,
+      "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "admin_source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "artifact_id": null,
+      "artifact_name": null,
+      "archive_bytes": null,
+      "archive_sha256": null
+    },
+    "refine": {
+      "run_id": null,
+      "run_attempt": null,
+      "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "admin_source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "artifact_id": null,
+      "artifact_name": null,
+      "archive_bytes": null,
+      "archive_sha256": null
+    },
+    "expected_frozen_metric_sha256": null,
+    "expected_original_files": {
+      "frozen_record": {
+        "path": "scientific/frozen/frozen_metric.json",
+        "bytes": null,
+        "sha256": null
+      },
+      "frozen_input": {
+        "path": "scientific/frozen/frozen_input.npz",
+        "bytes": null,
+        "sha256": null
+      },
+      "F1_complete": {
+        "path": "scientific/refinements/F1/complete.npz",
+        "bytes": null,
+        "sha256": null
+      },
+      "F2_complete": {
+        "path": "scientific/refinements/F2/complete.npz",
+        "bytes": null,
+        "sha256": null
+      },
+      "F3_complete": {
+        "path": "scientific/refinements/F3/complete.npz",
+        "bytes": null,
+        "sha256": null
+      },
+      "refinement_record": {
+        "path": "scientific/refinements/refinement_complete.json",
+        "bytes": null,
+        "sha256": null
+      }
+    }
+  },
+  "first_launch_authority": "Root binds only observed complete original producer/artifact and whole member identities after publication. Nulls and INACTIVE never authorize execution.",
+  "source_scope": "Independent Run161 administration of the unchanged full Run159 posterior; no original Run159 fitting or audit is changed."
+}

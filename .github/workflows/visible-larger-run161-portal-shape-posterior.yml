@@ -1,0 +1,224 @@
+# JSON syntax is a YAML subset. Run161 executes one entire original posterior; no chunk budget exists.
+{
+  "name": "Run161 whole Run159 portal shape posterior",
+  "run-name": "${{ format('Run161 whole attempt {0} original {1}', inputs.attempt_index, inputs.root_run || github.run_id) }}",
+  "on": {
+    "workflow_dispatch": {
+      "inputs": {
+        "source_commit": {
+          "description": "Immutable reviewed whole Run159 posterior scientific source S",
+          "required": true,
+          "type": "string"
+        },
+        "admin_source_commit": {
+          "description": "Immutable reviewed independent executor and workflow source A",
+          "required": true,
+          "type": "string"
+        },
+        "root_run": {
+          "description": "Actual first Run161 workflow run; blank only at initial launch",
+          "required": false,
+          "type": "string"
+        },
+        "activation": {
+          "description": "Inactive until root binds the real complete original parent",
+          "required": true,
+          "default": "INACTIVE",
+          "type": "choice",
+          "options": [
+            "INACTIVE",
+            "BOUND_ACTUAL_PARENT"
+          ]
+        },
+        "parent_receipt_json": {
+          "description": "Actual original freeze/refine pair or actual uploaded prior full-posterior raw receipt JSON",
+          "required": true,
+          "type": "string"
+        },
+        "attempt_index": {
+          "description": "Actual full-posterior environment attempt ordinal; no scientific resume or budget override",
+          "required": true,
+          "default": "0",
+          "type": "string"
+        }
+      }
+    }
+  },
+  "permissions": {
+    "contents": "write",
+    "actions": "write"
+  },
+  "concurrency": {
+    "group": "${{ format('run161-whole-posterior-chain-{0}', inputs.root_run || github.run_id) }}",
+    "cancel-in-progress": false
+  },
+  "env": {
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "GITHUB_TOKEN": "${{ github.token }}",
+    "RUN161_SOURCE_COMMIT": "${{ inputs.source_commit }}",
+    "RUN161_ADMIN_SOURCE_COMMIT": "${{ inputs.admin_source_commit }}",
+    "RUN161_ROOT_RUN": "${{ inputs.root_run || github.run_id }}",
+    "RUN161_ACTIVATION": "${{ inputs.activation }}",
+    "RUN161_PARENT_RECEIPT_JSON": "${{ inputs.parent_receipt_json }}",
+    "RUN161_ADMIN_DISPATCH_REF": "${{ github.ref_name }}",
+    "RUN161_ADMIN_WORKFLOW_NAME": "visible-larger-run161-portal-shape-posterior.yml",
+    "RUN161_ORIGINAL_CHECKOUT": "${{ github.workspace }}/original-run159",
+    "RUN161_OUTPUT": "${{ github.workspace }}/scientific/run161-output",
+    "RUN161_LIVE": "${{ github.workspace }}/run161-live",
+    "RUN161_AFTER": "${{ github.workspace }}/run161-after",
+    "RUN161_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run161-portal-shape-posterior.yml",
+    "RUN161_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run161/run161-admin-config.json",
+    "RUN161_ATTEMPT_INDEX": "${{ inputs.attempt_index }}"
+  },
+  "jobs": {
+    "worker": {
+      "if": "${{ inputs.activation == 'BOUND_ACTUAL_PARENT' }}",
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 360,
+      "steps": [
+        {
+          "name": "Check out unchanged complete posterior science S",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "${{ inputs.source_commit }}",
+            "path": "scientific",
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py\n/topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate.md\n/topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json\n/topics/visible-flex-larger-amplitude/results/R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md"
+          }
+        },
+        {
+          "name": "Check out separately identified administrative executor A",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "${{ inputs.admin_source_commit }}",
+            "path": "administrative",
+            "sparse-checkout": "/.github/administrative/visible-larger-run161/\n/.github/workflows/visible-larger-run161-portal-shape-posterior.yml"
+          }
+        },
+        {
+          "name": "Check out original immutable Run159 source O independently",
+          "id": "original",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "ref": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+            "path": "original-run159",
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_geometry.py\n/topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py\n/topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py\n/topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py\n/topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json"
+          }
+        },
+        {
+          "name": "Select the unchanged declared Python environment",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Restore both real original producers and run the entire unchanged posterior",
+          "id": "science",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && steps.original.outcome == 'success' }}",
+          "timeout-minutes": 330,
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "PYTHON_SETUP": "${{ steps.python.outcome }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_executor.py --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json --setup-conclusion \"$PYTHON_SETUP\""
+        },
+        {
+          "name": "Preserve all original and partial attempt bytes after actual quiescence",
+          "id": "prepare",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && steps.original.outcome == 'success' }}",
+          "timeout-minutes": 20,
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py prepare-upload --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
+        },
+        {
+          "name": "Upload the whole original state and every attempt before any retry",
+          "id": "raw",
+          "if": "${{ always() && steps.prepare.outcome == 'success' && steps.prepare.outputs.upload_ready == 'true' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ steps.prepare.outputs.artifact_name }}",
+            "path": "scientific/run161-output/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        },
+        {
+          "name": "Bind the actual uploaded artifact and actual scientific conclusion",
+          "id": "record",
+          "if": "${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "RUN161_ARTIFACT_ID": "${{ steps.raw.outputs.artifact-id }}",
+            "RUN161_ARTIFACT_DIGEST": "${{ steps.raw.outputs.artifact-digest }}",
+            "RUN161_ARTIFACT_URL": "${{ steps.raw.outputs.artifact-url }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py record-upload --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
+        },
+        {
+          "name": "Upload complete real upload and ordinary-git receipts",
+          "id": "receipt",
+          "if": "${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run161-receipt-{0}-attempt-{1}-{2}-{3}', env.RUN161_ROOT_RUN, inputs.attempt_index, github.run_id, github.run_attempt) }}",
+            "path": "run161-after/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        },
+        {
+          "name": "Dispatch a whole original-budget retry only from its actual public raw parent",
+          "id": "dispatch",
+          "if": "${{ always() && steps.record.outcome == 'success' && steps.record.outputs.dispatch_needed == 'true' && steps.receipt.outcome == 'success' && steps.receipt.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "env": {
+            "RUN161_RECEIPT_ARTIFACT_ID": "${{ steps.receipt.outputs.artifact-id }}",
+            "RUN161_RECEIPT_ARTIFACT_DIGEST": "${{ steps.receipt.outputs.artifact-digest }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run161/run161_after_upload.py dispatch --request topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json --config ../administrative/.github/administrative/visible-larger-run161/run161-admin-config.json"
+        },
+        {
+          "name": "Preserve the actual retry acknowledgement or administrative failure",
+          "id": "administration",
+          "if": "${{ always() && steps.dispatch.outcome != 'skipped' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run161-administration-{0}-attempt-{1}-{2}-{3}', env.RUN161_ROOT_RUN, inputs.attempt_index, github.run_id, github.run_attempt) }}",
+            "path": "run161-after/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        }
+      ]
+    }
+  }
+}
