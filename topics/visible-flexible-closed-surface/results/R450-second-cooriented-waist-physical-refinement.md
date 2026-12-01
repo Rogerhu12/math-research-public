@@ -1,0 +1,44 @@
+# R450. A second complete refinement of the cooriented R395 waist
+
+**Proved.** For the same closed material torus, the same R395 target metric including all four fixed material marks, and every physical phase in $[0,\pi/2]$, the new Cartesian position $X_{12}$ satisfies
+$$
+ .09635324831454 < \epsilon_g(X_{12}) < .100128290644
+ < .10017217334496 < \epsilon_g(X_{448}).
+$$
+Here $\epsilon_g$ is the supremum of the normalized spectral error in the first fundamental form over the entire surface and all phases. The new physical family has reach at least $.3833$, diameter at most $3.830712720432$, $\mathrm{reach}/D>.10005970898$, $\delta_{\mathrm{mat}}/D>.05038226932$, and distinct endpoint images modulo all of $E(3)$. Together with R448 this gives two successive strict whole-surface decreases. The lower bound for $X_{12}$ also gives its present distance from the one-part-per-million goal.
+
+## Actual position and fixed reference
+
+The parent is R448's full graph `736d84bf8cd9d4679b2e3e9ed3578bb2f7092cc30c7fd5e282f2e4b5de34009f`. Its bare physical table is `eb1ff18fea74ce1119f4d206075c265b37d94b89e521fde164b8ab8188f49b0d` and its physical increment is `48642570606ec2f249983bf58e19a6332f102b28a76ab4550f83f645bd1daff6`. The retained 216 original R443 panels have identity `9ac327348a5202ed7e4d8b4f9da5cd5fdc16b34e10a05f955d6578b3f2ce2b3e`.
+
+The terminal graph manifest is `2aec58b4b9396700e2b197b8b6dcb8cee49ee435533c1430e243745feeb626cf`. Its actual Hermite–Fourier position table is `586abe3c1900737ee99710eef73e1169b375c44beacce294430ae72cf3e6b832`. Its 261 Cartesian position coefficients occupy 2,088 bytes and have SHA-256 `dcdea1784a2b4aff14b343e0494c1cb646bb31293c82e57daa92a26e336913c3`. The common fixed-position table for the true graph, the controls, the retained panels, the projected-height source and the exact graph constants are checked together before computing bounds.
+
+The 64, 48 and 64 complementary radial panels carry quintic Hermite positions with angular harmonics through 40. The physical corrections add nine angular harmonics in the real Cartesian basis before projection. At the two flat regions the new height uses that new position's own $X,Y$ in $Z=\pm[299/250+(3/250)(X^2+Y^2-(21/20)^2)]$. The outer and inner moving regions use R448's same quintic cutoff on $v\le27/50$ and $v\le11/20$, respectively, and their same original axial meridian term. The upper three pieces follow by the original material inversion. The embedding is evaluated at angle $u-h$, then rotated by $h$, and receives the four original vertical material marks in their original charts. This gives the same target, physical meaning of phase, and unchanged marked material coordinates throughout.
+
+The terminal endpoint-jet check uses the same exact correction conventions as R448. The common flat-side jets specify both traces at each of the two flat/curved joins, with radial derivative factors $25\sqrt2/4,625/8$. The inner equator uses its angular parity and factor $-400/391$. The outer cut equals the original 9ac position and its first two radial derivatives mode by mode. Cutoffs have zero first and second derivatives at their join. Consequently the entire closed family is $C^2$ in material position. These conditions apply to this actual table.
+
+## Whole metric comparison
+
+For one fixed native radius the unmarked projected Gram numerator is a trigonometric polynomial of degree at most 160. The proof chooses a signed maximizing generalized Rayleigh direction at an angular extremum. Its first derivative vanishes there and Bernstein's second-derivative bound gives the angular coverage factor $1-(160\pi/N)^2/2$ for $N$ equidistant nodes. At every node, the radial enclosure first takes the surface/target difference at the cell midpoint, then adds the product of the full radial half-width and the interval derivative of that difference. Division by $e,g,\sqrt{eg}$ uses directed intervals for the original R395 radial metric on the entire cell. At each mark its gradient-square contribution occurs in both physical and target tensors. The linear cross term is bounded by $2\sqrt{1+U}\lVert db\rVert_g$ using the actual $C^2$ bump. The retained R443 band already satisfies $.000000598751$ for its literal 9ac coefficients.
+
+The parent point lower bound uses J5, $t=6891311644096033/14073748835532800$, angular node 68 of 256. It gives $.10017217334496385$. The child point uses J5, $t=43227318494784207/112589990684262400$, node 55 of 256 and gives $.09635324831454799$. Both lie outside the marks. The finite signed spectral formula is evaluated with outward intervals at these actual points. Independent finite observations at the final position gave $.09637526674548837$ on the full 162-angle grid and $.09616525569954396$ on the separate 256-angle cut grid.
+
+| Level | Angular nodes | Tested radial cells | Remaining cells | Cumulative exact paid width |
+|---:|---:|---:|---:|---|
+| 0 | 2,048 | 714 | 246 | $12672345242556882571/7205759403792793600$ |
+| 1 | 4,096 | 1,244 | 343 | $258608653290124085/108086391056891904$ |
+| 2 | 8,192 | 1,856 | 0 | $2878282690421251/1125899906842624$ |
+
+Every successor subdivides each outstanding native interval and keeps the previous paid intervals and their extrema. The fresh interval widths plus all inherited widths equal the full complementary width at every level. The goal in this run was $2003423466899277/20000000000000000$. The maximum final paid upper endpoint was $.10012829064399474$. The parent-to-child verified gap exceeds $.00004388270096$.
+
+## Normal reach, size and material displacement of the new position
+
+On the complete complement the tests of both symmetric forms $I/.3833\pm II$ have lower margin $.000039670428739114094$ in the curvature comparison, and the signed angular support test has lower margin $.0000020330180953709305$. The minimum unoffset distance to the rotation axis exceeds $.42789272883948$. The complementary region stays away from the positive equatorial label by at least $.39863289809588$. Thus for each signed offset $|s|\le .3833$ the two-angle projection about the reference circle of radius $69/80$ remains a local diffeomorphism. On the unchanged 9ac band the exact R443 bounds give $C(0)-.385>.03927827$, $C'(s)>.96506106$, and $\rho-.385>.99745854$. They give $C(s)>.04097827$ at the present radius. Only the band's one-winding equator crosses the positive label. Compactness and degree one give global injectivity of every projected offset. Along a fixed angular fiber the signed radial height is strictly increasing with signed displacement, which also excludes collisions between different offsets.
+
+The complete size bound includes all material phases and marks. The exact opposite-point chord comparison on the unchanged equator gives $\delta_{\rm mat}\ge890055401587249083/4611686018427387904$. Distance is invariant under reflections, so the same lower bound holds for the full rigid-motion infimum. On the marked regions the absolute vertical component of the actual normal exceeds $.98861054032220$. The four original regularity exponents identify their centers under any congruence. The second-to-third center distance changes by more than $.13645018024654$ between the two endpoints on this graph. This proves the distinct-image condition for this position.
+
+## Reproduction
+
+Run 46588801949, job 142441195294, first recovered the exact R448 parent, then accepted twelve physical steps in `3f95_short_waist_d2_r448_next_positions.cjs`. All physical re-evaluations used the full nonlinear position. The twelve nested increments are numerical search records. The terminal family's complete tube and Gram statements above follow from its own outward cover.
+
+The end-to-end command is `python -u scripts/3f95_short_waist_d2_r448_mesh_and_next.py --science scripts --out TMPDIR` on a checkout with the topic scripts. The workflow executed the scientific scripts at `d05bda28e1b1809f1e109eb5a57eda09a8c3ea8c`. The independent point and complete-cover routines are `3f95_short_waist_d2_finite_cooriented_run.py` and `3f95_short_waist_d2_finite_cooriented_cover.py`. The three cover receipt hashes are `70fdef02f3985d91ae23b432cd4a7e76edeae376a5d10d25c54d2794280aa45c`, `5d35ff424334031933442e66716ee66818dd2691ce2597aeae5a0af95237f909` and `a223b6ec472b8fccbad90d1baec1307a889c712f2dbf48db6d3b2da69b5a9d7e`. The three integer-certified meshes in that job represent the starting R448 family. The separate R450 frames require evaluation from the terminal table identified above.
