@@ -78,6 +78,6 @@ root于2026-12-01T07:22:39.210731+00:00在公共Actions临时partial sparse clon
 
 - Run159实际S=A bab735a6d7d488932ee7488bfeceec4d433ee1fb，唯一首launch子C61d1080e0affccd3ca1c73e96c8fd1e30609a82b；bootstrap46596906594/job142468163942 success并07:15:55真实CLI派发design46596944893。十二原worker已运行，完整源/预算不变，尚无冻g或质量结论；详[真实首启](notes/2026-12-01-run159-original-twelve-branch-launch-and-run158-frozen-progress.md)。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull d3e9b60ca4ea993ad2a2b0f37a5441cfbef38032
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 51073c479531ee7032cfad5348e3540a1f8d28dd
 
 - **R1255。** 对159实际有限字，只要初/四分之一相嵌入，x坐标任一m非4倍的正弦/余弦Cheb列非零即δE>0：真世界graph在.090口外四阶法向芽不具quarter不变性；四独一曲率Hölder标记排尽E3。有理半径超越性给逐字精确判据，附自足Gaussian整数积分证明；不依exact g，未付嵌入/宏位移/全reach。
