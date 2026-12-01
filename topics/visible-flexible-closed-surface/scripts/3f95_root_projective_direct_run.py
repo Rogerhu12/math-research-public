@@ -69,7 +69,7 @@ class Run(D.Run):
                     continue
                 if not isinstance(row, dict):
                     continue
-                stage = row.get('stage', '')
+                stage = str(row.get('stage', ''))
                 if stage == 'actual-literal-complete-periodic-normal-direction':
                     last_linear = row
                 if stage == 'accepted-complete-registered-family-spacetime-step':
@@ -83,7 +83,8 @@ class Run(D.Run):
                               'literal-registered-complete-family-source',
                               'actual-periodic-refinement',
                               'actual-rolled-periodic-refinement')
-                    or stage.endswith('-terminal') or 'holdout' in row
+                    or stage.endswith('-terminal') or stage.startswith('actual-D2-')
+                    or ('coefficientSHA' in row and 'columns' in row) or 'holdout' in row
                     or ('physical' in row and 'identity' in row)):
                     selected.append(row)
         code = p.wait()
