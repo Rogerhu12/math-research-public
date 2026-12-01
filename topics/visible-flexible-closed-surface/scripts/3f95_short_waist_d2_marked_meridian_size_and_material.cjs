@@ -217,9 +217,86 @@ if(require.main===module){
  const mm=require('./3f95_short_waist_d2_whole_meridian_mark.cjs').mark(mesh.radial,mesh.angular,mesh.coefficients,mesh.chart_length);
  const groups=[first,last].map(t=>({c:t.coefficients,R:t.radial_spans,M:t.angular_order}));
  let k=0;const equator=Array.from({length:3},()=>Array.from({length:3},()=>Array.from({length:41},()=>{const v=raw.readDoubleLE(k);k+=8;return v;})));
- const d=diameter(f,groups,256),m=material([equator]),ch=marker(f,groups);
+ const d=process.argv[8]==='--correlated'?correlatedDiameter(f,groups,require('./3f95_short_waist_d2_complete_meridian_reference.cjs'),256,1024):diameter(f,groups,256),m=material([equator]),ch=marker(f,groups);
  console.log(JSON.stringify({native:expected,retained:registered,marked:mesh.controls,
    physical_groups:[first.controls,last.controls],source:dg(fs.readFileSync(__filename)),
    inverse_bound:[mm.numerators,mm.denominator],...d,...m,...ch,
    material_over_diameter_lower:down(m.material_lower/d.full_diameter)}));
 }
+
+// Use the actual signed Cartesian increments at each interpolation vertex.
+// For a cubic cardinal spline at z, |B'|<=2/3 and |B''|<=2 everywhere.
+function basisBox(v) {
+ const lo=Math.max(0,v[0],-v[1]),hi=abs(v);
+ function val(t){
+    if(t>=2)return zero;
+    const a=c(t),b=mul(a,a);
+    if(t<1)return add(div(c(2),3),mul(b,sub(div(a,2),one)));
+    const x=sub(c(2),a);return div(mul(mul(x,x),x),6);
+ }
+ return [Math.max(0,val(hi)[0]),Math.min(up(2/3),val(lo)[1])];
+}
+function normalizedQ(ref){
+ return mul(ref.q,[down(1/ref.Q[1]),up(1/ref.Q[0])]);
+}
+function nodeControls(groups,ref){
+ const x=normalizedQ(ref);
+ return groups.map(g=>{const {R,M,c:coeff}=g,width=3*M+2,rows=[];
+   for(let i=0;i<R-3;i++){
+      const b=basisBox(sub(scale(R,x),c(i+2)));
+      if(b[1]>0)rows.push({b,co:coeff.slice(i*width,(i+1)*width)});
+   }
+   return {M,rows};
+ });
+}
+function positionControls(groups,angle,trigs) {
+ const p=[zero,zero,zero],n=trigs.length;
+ for(const {M,rows} of groups)for(const {b,co} of rows){
+   let j=0;
+   for(let a=0;a<3;a++){let s=zero;for(let k=a===1?1:0;k<=M;k++)
+     s=add(s,scale(co[j++],trigs[(k*angle)%n][a===1?1:0]));
+     p[a]=add(p[a],mul(b,s));}
+ }
+ return p;
+}
+function extraSecond(groups,ref) {
+ const x=normalizedQ(ref),lo=ref.Q[0],s1=up(ref.w[1]/lo),s2=up(abs(ref.wt)/lo),tt=[0,0,0],uu=[0,0,0];
+ for(let {R,M,c:coeff} of groups){const width=3*M+2;
+   for(let i=0;i<R-3;i++){
+    const b=sub(scale(R,x),c(i+2));if(b[0]>2||b[1]<-2)continue;
+    const b0=basisBox(b)[1],btt=ua(um(2,um(um(R,R),um(s1,s1))),um(up(2/3),um(R,s2)));
+    let pos=i*width;
+    for(let a=0;a<3;a++)for(let k=a===1?1:0;k<=M;k++){
+     const z=Math.abs(coeff[pos++]);tt[a]=ua(tt[a],um(btt,z));uu[a]=ua(uu[a],um(um(b0,k*k),z));
+    }
+   }
+ }
+ return [norm(tt),norm(uu)];
+}
+function correlatedDiameter(field,groups,ref,n=512,steps=2048) {
+ const table=ref.table(field.charts[2].knots.at(-1),steps),circle=trig(n),arc=up(2*up(Math.PI)/n);
+ const charts=[];
+ for(const ch of normalized(field)){
+    const node=ch.rows.map((r,i)=>{
+       const t=ch.knots[i],x=ref.lookup(table,ch.j,t,t),g=nodeControls(groups,x);let high=0;
+       for(let angle=0;angle<n;angle++){
+         const p=r.map((ax,a)=>ax[0].reduce((z,v,k)=>add(z,mul(v,circle[(k*angle)%n][a===1?1:0])),zero));
+         const y=projected(ch.j,t,p),d=positionControls(g,angle,circle);
+         high=Math.max(high,norm(y.map((z,k)=>abs(add(z,d[k])))));
+       }
+       return high;
+    });let high=0;
+    for(let i=1;i<ch.rows.length;i++){
+       const t0=ch.knots[i-1],t1=ch.knots[i],h=sub(c(t1),c(t0)),
+          base=second(ch.j,derivatives(ch.rows[i-1],ch.rows[i],h)),
+          delta=extraSecond(groups,ref.lookup(table,ch.j,t0,t1)),
+          mt=ua(base[0],delta[0]),mu=ua(base[1],delta[1]);
+       const gap=up(ua(um(um(h[1],h[1]),mt),um(um(arc,arc),mu))/8);
+       high=Math.max(high,ua(Math.max(node[i-1],node[i]),gap));
+    }
+    charts.push(high);
+ }
+ return {full_diameter:Math.max(up(3.780),um(2,ua(Math.max(...charts),up(4e-7)))),
+   charts,angles:n,panels_per_reference_regime:steps,reference_length:ref.asNumber(table.Q)};
+}
+module.exports.correlatedDiameter=correlatedDiameter;
