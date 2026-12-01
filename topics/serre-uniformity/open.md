@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1807](results/R1807-original-all-height-derivatives-and-the-complete-Gross-Hopkins-rows-from-simple-Cartier-inputs.md)由1805的双Cartier与1798真负单极逐点比较，恢复全部SS的实际二次高度导数（含s=0）及canonical两臂；一阶Wronskian、三CM残数与有限对数重构完整物理f₂。CM留数锁λ=−1/3及pF_a=−A₁²，正阶转为全SS的Cauchy矩，六指定列只用前六矩。两个GH整括号的极部提升独立性在同一整数括号内付清，固定有理M首导、critical/两同号upper、全canonical残数及真实positive-p补合为(17)。仍须证某个实际总值非零，不以三角单位或独立矩代替。
+
 [R1806](results/R1806-original-five-complementary-Hilbert-angles-and-unit-common-lift-slope.md)同一W_c/W₁的五个互补权k=p+1−j（j2..6）有明确非零参考浅槽；原全域虚单位在唯一p位的临界Hilbert配对迫各AH整差O_k=0，不需该角色类群消失。完整Appell与双标架给参考常数并保真实kp/e+k返回。实支两相邻互补斜率满足β f′_{p−2}−c f′_{p−1}=1，故H★=βO_{p−2}−cO_{p−1}唯一锁同一算术位；E₂+2cH★和O₁−(1−ρ)H★为纯函数。不是旧纵坐标自配的重复；只给新必要条件，未以单位斜率推四整数值非零。
 
 [R1805](results/R1805-original-full-nonordinary-lattice-and-second-Hasse-residues-for-the-canonical-corrections.md)三个实际权二/p−1/2p系统的分裂素迹比较，先由3处原型付全局不可约，再用两条相反的ordinary线迫D_p真分裂；强Serre同表示降至权二、导子|18，与X₀(18)属零冲突，排全部源的ordinary支撑。一次p对应镜像往返在整核各取p，故全pure恰ker C_{p²}。canonical两J已由真实第二Hasse f₂的全SS/三CM留数2Res(f₂d(T/A))直接确定，无高Fourier未知；原六列无需投CM块。fixed-P与Γ可代同一F[T]，正p补、非主I、全G★/critical/upper仍在，指定总行非零尚开。
