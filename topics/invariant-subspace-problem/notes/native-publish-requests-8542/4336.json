@@ -1,0 +1,30 @@
+{
+  "number": 4336,
+  "message": "ISP 整Xi两降头闭面的有限纯权代数及1224/1152全厚界",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4336整Xi两降头闭面全厚纯权有序界1224/1152，未付单头全图逆；续整Xi八父完整双模FIRST。strict真权/L的Gram≤12、位置/尺度余式与一般311 p0原33接口续，单N尾冻，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4334原unit311",
+      "**4336原unit311整Xi两个三次降头闭面纯权全厚有限；整体仍开。** [c0零有序≤1224、c3零≤1152](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-both-endpoint-zero-loci-have-finite-thick-pure-weight-algebras.md)：尾零给(2z+1)o=z(3−5z)、原付2z+1与非零R0≤204，真三次/有序二次完整保；首零给本原不可约B四次，删原c3费后真实2/6槽R3≤72与B无共同曲线，长度≤288，再倒图真二次和有序二次。两独立模3/5手算仅证有理多项式非零/不整除，原归属仍全伴随/有限差；不由有限长声称c0或c3单位。[整Xi八父/两模块](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-two-monic-charts-eight-true-parents-global-three-by-three-norm-and-complete-module-targets.md)保全部8×3d列/结构商/QQ[t]rho+b/每幂边，倒图全局V差商及真头幂，待唯一登记输入终端。q已全图逆；单N[canonical失败](notes/2026-12-01-unit311-single-N-qX-nine-module-FIRST-canonical-order-failure-8542.json)全尾冻结。P16/N11/五mean/Gram/onceδ/scale同点全保，p0/m0独立。"
+    ]
+  ],
+  "indexEntry": "- **4336. 已证明：整Xi两降头闭面的有限纯权代数及1224/1152全厚界。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-both-endpoint-zero-loci-have-finite-thick-pure-weight-algebras.md)。",
+  "logLines": [
+    "4336 b6701de7…/8465B/177/SHA0bd462de…根完整手核。c0闭由zL=(2z+1)o−z(3−5z)与z=−1/2常数11/4付2z+1；R0=(2z+1)^102R沿该线度≤204，z−1/o8模3两根weighted均2证非零，三次/有序二次给1224全厚。",
+    "c3=4qB，B本原不可约四次：判别式余quartic不为QQ(z)平方。以真实tN+c3Q²、mN+c3Q²删二次头，C2和W6仍全原父加c3费，8阶2/6结式R3≤72。",
+    "z−1/o1模5使B0、C2二次根3/4而weighted1/2，正清尺度非零；整系数Gauss使B不整除R3。齐次Hilbert正合列给普通(B,R3)长≤288，倒图V单位降至二次，再有序二次给1152，保全部重数。",
+    "两闭面不含纯权曲线不等于两个头在全图各逆；原P16/N11/五mean/Gram/onceδ/两primitive/尺度仍全同点，纯界不计位置/幅度。旧成功及单N全部失败尾不重播。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-both-endpoint-zero-loci-have-finite-thick-pure-weight-algebras.md",
+      "blob": "b6701de74656e6391614fdb0aa446483f119e60e",
+      "sha256": "0bd462de3350ad680a3126ea59b135fb293e5541d33fb8f37a33313b4fdf84de"
+    }
+  ]
+}
