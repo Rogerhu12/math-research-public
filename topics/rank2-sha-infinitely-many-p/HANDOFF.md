@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-entire-pairing-positive-lift-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-regular-exact-first-root-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-mixed-entire-pairing-positive-lift](results/R1082-the-mixed-cassels-tate-pairing-on-all-elliptic-inputs-and-its-transverse-class.md)：同一mixed B首CT对whole Sel_p(E/D)第一变量及父层res u全算出，秩1且仅t正T(f)对u；res u有usual π² lift iff t值正。原x无须div也在右核，负Z无lift；保护类与faithful本原检测源严格不同。 正文b5fdda3bd1a63fd1d86d15b944cbd776028bce0f；执行端不可用期间依根8/17以Contents小文本发表。
+[original-fixed-regular-exact-first-root](results/R1082-a-fixed-regular-norm-kernel-gains-one-exact-power-of-p-on-the-same-strong-mixed-fields.md)：固定短split A_J在同一既定strong D：基whole有限Sha向上层nd仍单，nd上p=res cor且cor满，故p S_D=res S_K、p²S_D0。原每个非零类有真order-p² usual根于D；未降成K根，无须所有mixed有点。 正文3710298f95e94c09f09c0b37e0aa8097af3f4c4a；执行端不可用期间依根8/17以Contents小文本发表。
