@@ -89,3 +89,5 @@ root于2026-12-01T08:29:06.253330+00:00在公共Actions临时partial sparse clon
 - 158完整原文读器已备妥；实际refine父身份已知，独立首读待绑定执行。全frozen/refinement原文只入真实公共job log，git仅存身份/实际读取receipt；不切原件或选科学字段，原audit错误另按真log继续。
 
 <!--run158-original-report-read--> Run158实际原audit 46603395507已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run158-original-reports-46603395507/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。
+
+<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 9336c91d75bd922d38cb1e3a58dc61a48902f232
