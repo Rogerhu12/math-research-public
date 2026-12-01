@@ -658,3 +658,5 @@
 - [拼接极切架/主率之后的六次真物理更新](notes/2026-12-01-r938-six-further-physical-changes-of-the-joined-sphere-using-polar-tangent-and-principal-rates.md)。
 
 - [实际十端有限原距的物理修正下界](results/R940-finite-original-material-distances-force-physical-endpoint-displacements-on-a-thick-shell.md)。
+
+- [H101两真端双轴第五work反号](notes/2026-12-01-r935-opposite-fifth-works-on-both-signed-axes-of-the-earlier-ground-graph.md)。

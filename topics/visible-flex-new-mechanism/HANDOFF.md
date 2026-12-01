@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:07:55 UTC / c3d045acd9ad7ff1318d078b4c20adea53372be3**。
-私库最近实际终端 pull 为 **2026-12-01 23:07:54 UTC / 174692068b070670638865897c0dabef2a20084d**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:31:59 UTC / a2987f747b927b7be0998dd08653093a4207e258**。
+私库最近实际终端 pull 为 **2026-12-01 23:31:59 UTC / c150c8d03472a09521fb1303e49e8aa90dd32836**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -25,15 +25,15 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028、46691910519/15515433977，全q/费用/旧H91分支沿原note保留；首39η.603095/严材.178354/κ1.514932失败，末print3349285357518待closing，H100接真父。
+[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028/15515433977；全q/费/失败界与旧H91保原note，H100接真父，末print3349285357518待closing。
 
 [H120厚闭全六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 新真实解析g、reach>.1D、W1–W6全Gram至六阶与短时独像非零；单5极真正cubic非零及同侧无pole第五work过零已证。只得O(t⁷)，宏载/精确区间/固定载加密仍开。H116自身六初reach≥.102D；H113十八真载g败，H118真同载精化及原缺逆自然返。
 
-[H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
+[H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 官15463080746，角支真3形2纬/严材.287745，g/厚败；非线性±及m3全q/各费保note，E/F未成。
 
-[H87两材各真2](results/R935-two-returned-time-dependent-spatial-transformations.md) 46679357325，m2/0真2/144、new3/1真2/156，官15507050808/15507181133，新17742925807/90005814344ns；严材.27569689/.19333495、wholeκ1.079869/1.068524及球负。原H86四完整q/g/独立费用保原note；真实新两父各继续，不迁材/幅。
+[H87两材各真2](results/R935-two-returned-time-dependent-spatial-transformations.md) 官15507050808/15507181133；严材.27569689/.19333495，g/厚败；两完整q/各独费保note，不迁材/幅。
 
-[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048，原q/费用与H98各后态保note；37η.557754/严材.204712/κ1.288884，H98两真材.2318/.2273且g/厚失败。H100接前四真态，末print3653700038652待closing。
+[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048；原q/费与H98后态保note，g/厚败；H100接四真父，末print3653700038652待closing。
 
 ## R940B：两个原支分别续算
 
@@ -49,17 +49,17 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R940C：固定显式g与全XYZ后继
 
-[C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md)及全部原费/全材料条件保note；η.123712/κτ1.09157/球正亏，材.052522×sampleD，未成。
+[C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md) 全q/费/条件保note；η.123712/κτ1.09157/材.052522×sampleD，未成。
 
 [C双差各真1](notes/2026-12-01-r940c-two-measured-macro-surfaces-after-the-two-integrable-physical-differences.md) 46710436102/15523554889、新1633050582228ns；85_30/47_15各1独立。η.869945/1.216569、κ样3.001208/1.974854，材/fullD浮.134967/.097889；两整像弦0，rim浮.000820/.002275非严证。原宏亲体材.276305/.115493及全q费保note，续真Gauss/Hess/扫积分并独留大幅实体。
 
 ## R938强初g与整转g：分别接真实末态
 
-[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，0/24试、1328804094663ns。仅原固定q7f39be47：两端任何共同g误差>1e−4，真短弦时窗reach<.048。原全q/两幅/D/费用保证；后续新实体各自继续。
+[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 仅q7f39be47两端共同g误差>1e−4、reach<.048；全参数/两幅/D/费保note。
 
 [强两芯真7](notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md) 46754179473/15548490122，新2271857117794ns、7/22/7，新g c6ab5d70/q e9ffbc95。安装1+初6/末1；安装后η5.0735→4.35017、τ=.082曲率327.464→285.100、球294.015→244.379，仍远逊装前父。严材>.3D上/独像正保，真.1D全时reach未证；全参数/父费保note。
 
-[33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
+[33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 官15450586358；三模型原q/246矩/各独费和两幅严证保note，g/reach仍开。
 
 [整转十四图真1](notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md) 46739492763/15539578467，新2529241724339ns、1/90/15，map26b1b789。η.78385552@.93/κ*.06 3.174874/球3.039230；末移0、D≤.6、严材>.20472/像>.07363。原11和九矩/各费保，继续真十四图。
 
