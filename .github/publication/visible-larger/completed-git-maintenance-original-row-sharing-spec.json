@@ -1,0 +1,454 @@
+{
+  "schema": "completed-git-administration-original-row-sharing-v1",
+  "classification": "Only 525 duplicate metadata rows in three completed Git-maintenance and inactive-cache-backup archives. Pure ended administration, with complete independent originals fixed in public Git. No scientific output, source, input, note, array or true parent is retired.",
+  "prerequisite": {
+    "preceding_reader": {
+      "role": "Exact ended administrative source metadata from full fixed original files",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 6438,
+      "sha256": "9dfe725f764e0337f5610bb300e7d194ab824b4989ee4d30b42194bd3f8c5852",
+      "git_blob_sha": "c1b598a7fc2b8140f9170937b96af843405259e9"
+    },
+    "require_current_reader_git": "c1b598a7fc2b8140f9170937b96af843405259e9",
+    "preceding_source_prefix_spec": {
+      "role": "Complete ended source and identity-prefix sharing qualification",
+      "path": ".github/publication/visible-larger/ended-source-and-output-prefix-sharing-spec.json",
+      "name": "ended-source-and-output-prefix-sharing-spec.json",
+      "bytes": 97720,
+      "sha256": "c5c4c56f049e9d252c94a4fade6e797383216824d0e8b750cd8087fef297bc62",
+      "git_blob_sha": "73924834f96697ce4a825b6babb35e4775bc55fe"
+    },
+    "previous_savings_recounted": 0
+  },
+  "basis": {
+    "main": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+    "topic_tree": "26b3f153a8be0119cf86521ee1a1226427a1143c",
+    "root_README": {
+      "bytes": 10649,
+      "git_blob_sha": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18"
+    },
+    "topic_README": {
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    }
+  },
+  "entries": [
+    {
+      "i": 0,
+      "target": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+        "bytes": 50611,
+        "git_blob_sha": "9702a38c99fb0be2a534e28fe0574ea6fc03f952",
+        "sha256": "db11f8a09353c53f93bea93b806362e5fc9ddcb3bbdbd4ca85b983346ed83ca2",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "complete_original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+        "name": "2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+        "bytes": 99434,
+        "sha256": "143af792dd608016ba6b23438658cd78d125b03d067c0888afa70738dbc5cf99",
+        "git_blob_sha": "f69b12c08cdbfe061fc5e85a2f689ba91d4b0b1f",
+        "restore_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f"
+      },
+      "rows": 384,
+      "row_bytes": 46725,
+      "selector": [
+        "registered_before",
+        "pack_registration",
+        "rows"
+      ],
+      "form": "pack",
+      "backup_options": null,
+      "fixed_complete_original_verified": true,
+      "whole_rows_equal": true,
+      "replacement": {
+        "role": "Ended complete Git-administration inventory sharing",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+        "name": "2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+        "bytes": 4847,
+        "sha256": "b0dd8d09018afcd0a46fca9882365fe89a4ee08699978bcef2dae51ad66ca89a",
+        "git_blob_sha": "945478e474615023a0f4a4cf247e2977a2c6ba4a",
+        "expected_sha": "9702a38c99fb0be2a534e28fe0574ea6fc03f952"
+      },
+      "gross_saving": 45764,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_sha256": "c194583a506626c4ea597ee3d7ee88ee8ca76dbe5a4727d503590ee6b41f2ac0",
+      "independent_original_location": {
+        "commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+        "bytes": 99434,
+        "git_blob_sha": "f69b12c08cdbfe061fc5e85a2f689ba91d4b0b1f",
+        "sha256": "143af792dd608016ba6b23438658cd78d125b03d067c0888afa70738dbc5cf99"
+      },
+      "role_proof": "Original registered pack/index/cache-backup rows only: names, byte counts, object counts and complete file digests. No scientific coefficient, parameter value, array or result appears in the selected member.",
+      "whole_intermediate_and_original_inverse": {
+        "target": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+        "preceding_inverse_bytes": 50611,
+        "complete_original_bytes": 99434,
+        "complete_original_sha256": "143af792dd608016ba6b23438658cd78d125b03d067c0888afa70738dbc5cf99",
+        "whole_two_stage_equal": true
+      }
+    },
+    {
+      "i": 1,
+      "target": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+        "bytes": 6670,
+        "git_blob_sha": "f205c2867f224b3390b4e92b108805f7028820cd",
+        "sha256": "bf5aa23cb7cc0fd98b4091aea10453608a50fd1bef720f0343ea80daf80f9769",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "complete_original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+        "name": "2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+        "bytes": 24209,
+        "sha256": "993d0a2f2fa3cd3974d84634a0f23f4662a331a0305116d13dcefec79f8f9ecc",
+        "git_blob_sha": "8f30268a7315f6cc3b75c2a398e3900a038389f1",
+        "restore_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f"
+      },
+      "rows": 31,
+      "row_bytes": 4101,
+      "selector": [
+        "before",
+        "records",
+        "index_registration",
+        "rows"
+      ],
+      "form": "index",
+      "backup_options": null,
+      "fixed_complete_original_verified": true,
+      "whole_rows_equal": true,
+      "replacement": {
+        "role": "Ended complete Git-administration inventory sharing",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+        "name": "2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+        "bytes": 3528,
+        "sha256": "fce4f58b772415675a3658f32032b491cc3071364d82812c8d27497fc8c8774f",
+        "git_blob_sha": "d935cc80f7761c04eddd401414a9b99ae3df7146",
+        "expected_sha": "f205c2867f224b3390b4e92b108805f7028820cd"
+      },
+      "gross_saving": 3142,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_sha256": "9b665c8fc15c72df5860de73ddcb0fa7bca6176eb01d5188392fa67f7a396d25",
+      "independent_original_location": {
+        "commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+        "bytes": 24209,
+        "git_blob_sha": "8f30268a7315f6cc3b75c2a398e3900a038389f1",
+        "sha256": "993d0a2f2fa3cd3974d84634a0f23f4662a331a0305116d13dcefec79f8f9ecc"
+      },
+      "role_proof": "Original registered pack/index/cache-backup rows only: names, byte counts, object counts and complete file digests. No scientific coefficient, parameter value, array or result appears in the selected member.",
+      "whole_intermediate_and_original_inverse": {
+        "target": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+        "preceding_inverse_bytes": 6670,
+        "complete_original_bytes": 24209,
+        "complete_original_sha256": "993d0a2f2fa3cd3974d84634a0f23f4662a331a0305116d13dcefec79f8f9ecc",
+        "whole_two_stage_equal": true
+      }
+    },
+    {
+      "i": 2,
+      "target": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+        "bytes": 19616,
+        "git_blob_sha": "fdb9b531fc32830a53239fe7e9ebe1e754997aa9",
+        "sha256": "932191d68e38e7869c23ffc370b43e69940de3e558f7eeecfb7dc8a3cc62e090",
+        "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828"
+      },
+      "complete_original": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+        "name": "2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+        "bytes": 43964,
+        "sha256": "464345fed33732094f8a84f23c0d96949f042cb411e4145a3f900c29d04b0278",
+        "git_blob_sha": "5051faaf4d8ff65616d2b02a3fedd76dc46ecd23",
+        "restore_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f"
+      },
+      "rows": 110,
+      "row_bytes": 18473,
+      "selector": [
+        "files",
+        "retired_index_backups",
+        "rows"
+      ],
+      "form": "backup",
+      "backup_options": [
+        "/workspace/scratch/d1aa462cfc02/publisher-pack-maintenance-",
+        "-prior-midx.bin",
+        "-report.json"
+      ],
+      "fixed_complete_original_verified": true,
+      "whole_rows_equal": true,
+      "replacement": {
+        "role": "Ended complete Git-administration inventory sharing",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+        "name": "2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+        "bytes": 2243,
+        "sha256": "4ed8d8ff95875de924d624f643dfa75332bbe69c32a09fe9c42e2af200a61cae",
+        "git_blob_sha": "13705826b1d3e3f6b6c931fc49377cf7481cf3c3",
+        "expected_sha": "fdb9b531fc32830a53239fe7e9ebe1e754997aa9"
+      },
+      "gross_saving": 17373,
+      "whole_inverse_equal": true,
+      "nonselected_tokens_equal": true,
+      "nonselected_sha256": "dc1253dac0be233a21df4d5b7270f34f3eb464fb97d31713c0c8da67872127cc",
+      "independent_original_location": {
+        "commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+        "bytes": 43964,
+        "git_blob_sha": "5051faaf4d8ff65616d2b02a3fedd76dc46ecd23",
+        "sha256": "464345fed33732094f8a84f23c0d96949f042cb411e4145a3f900c29d04b0278"
+      },
+      "role_proof": "Original registered pack/index/cache-backup rows only: names, byte counts, object counts and complete file digests. No scientific coefficient, parameter value, array or result appears in the selected member.",
+      "whole_intermediate_and_original_inverse": {
+        "target": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+        "preceding_inverse_bytes": 19616,
+        "complete_original_bytes": 43964,
+        "complete_original_sha256": "464345fed33732094f8a84f23c0d96949f042cb411e4145a3f900c29d04b0278",
+        "whole_two_stage_equal": true
+      }
+    }
+  ],
+  "reader": {
+    "role": "Exact completed Git-administration rows from complete original records",
+    "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+    "name": "completed_administrative_sharing.mjs",
+    "bytes": 7523,
+    "sha256": "736e7e5cab278a122c31c23796daafd9ebc0ca09da92351107d7f5189c865376",
+    "git_blob_sha": "db10c05f6d46ffa1653c49d02178e83e554fcf18",
+    "expected_sha": "c1b598a7fc2b8140f9170937b96af843405259e9",
+    "previous_bytes": 6438,
+    "growth": 1085,
+    "unchanged_prior_source": "Removing exactly the new 1085-byte ended_admin_git_pack_rows branch yields the entire preceding 6438-byte source byte for byte; every older format and function remains unchanged.",
+    "dependency_guard": "The original whole object is verified at the fixed public commit/path by byte count, Git blob and SHA-256 before fields are copied; every original is smaller than 100000 bytes.",
+    "no_maintenance_execution": true
+  },
+  "existing_second_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_archived_git_pack_records.mjs",
+    "bytes": 2668,
+    "git_blob_sha": "9d526f8d38fe275c1335271074dec2ec4fc60b43",
+    "unchanged": true
+  },
+  "full_inverse_commands": [
+    {
+      "executable": "node",
+      "arguments": [
+        "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+        "{new_archive_path}"
+      ],
+      "stdout": "{fresh_preceding_table_json}"
+    },
+    {
+      "executable": "node",
+      "arguments": [
+        "topics/visible-flex-larger-amplitude/scripts/restore_archived_git_pack_records.mjs",
+        "{fresh_preceding_table_json}"
+      ],
+      "stdout": "{fresh_complete_historical_original_json}"
+    }
+  ],
+  "ordinary_cli_files": [
+    {
+      "role": "Exact completed Git-administration rows from complete original records",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 7523,
+      "sha256": "736e7e5cab278a122c31c23796daafd9ebc0ca09da92351107d7f5189c865376",
+      "git_blob_sha": "db10c05f6d46ffa1653c49d02178e83e554fcf18",
+      "expected_sha": "c1b598a7fc2b8140f9170937b96af843405259e9"
+    },
+    {
+      "role": "Ended complete Git-administration inventory sharing",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+      "name": "2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+      "bytes": 4847,
+      "sha256": "b0dd8d09018afcd0a46fca9882365fe89a4ee08699978bcef2dae51ad66ca89a",
+      "git_blob_sha": "945478e474615023a0f4a4cf247e2977a2c6ba4a",
+      "expected_sha": "9702a38c99fb0be2a534e28fe0574ea6fc03f952"
+    },
+    {
+      "role": "Ended complete Git-administration inventory sharing",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+      "name": "2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+      "bytes": 3528,
+      "sha256": "fce4f58b772415675a3658f32032b491cc3071364d82812c8d27497fc8c8774f",
+      "git_blob_sha": "d935cc80f7761c04eddd401414a9b99ae3df7146",
+      "expected_sha": "f205c2867f224b3390b4e92b108805f7028820cd"
+    },
+    {
+      "role": "Ended complete Git-administration inventory sharing",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+      "name": "2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+      "bytes": 2243,
+      "sha256": "4ed8d8ff95875de924d624f643dfa75332bbe69c32a09fe9c42e2af200a61cae",
+      "git_blob_sha": "13705826b1d3e3f6b6c931fc49377cf7481cf3c3",
+      "expected_sha": "fdb9b531fc32830a53239fe7e9ebe1e754997aa9"
+    },
+    {
+      "role": "Complete qualification and exact inverse for ended Git-maintenance metadata",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-ended-git-maintenance-original-row-sharing.md",
+      "name": "2026-12-01-ended-git-maintenance-original-row-sharing.md",
+      "bytes": 5556,
+      "sha256": "2e48aee67c657245da8b70f94534a85df4db0841da54dcf2d0cbeb53e6eb4068",
+      "git_blob_sha": "e55b64f860a55fb906c65ff664a2da7618a2f72e",
+      "expected_sha": null
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "role": "Complete consumer review for three ended Git-administration archives",
+      "path": ".github/publication/visible-larger/ended-git-maintenance-archive-consumer-review.json",
+      "name": "ended-git-maintenance-archive-consumer-review.json",
+      "bytes": 69615,
+      "sha256": "107ec30811a03700e357eb71e87617b8be22b6a44b073891829240c6770fca80",
+      "git_blob_sha": "9b2e09b44bef96bdd68a3e36d4cc694f10501653"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-git-maintenance-records/f69b12c08cdbfe061fc5e85a2f689ba91d4b0b1f.json",
+      "name": "2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+      "bytes": 99434,
+      "sha256": "143af792dd608016ba6b23438658cd78d125b03d067c0888afa70738dbc5cf99",
+      "git_blob_sha": "f69b12c08cdbfe061fc5e85a2f689ba91d4b0b1f",
+      "restore_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+      "original_public_path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+      "original_public_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+      "role": "Complete independently existing original ended administrative record"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-git-maintenance-records/9702a38c99fb0be2a534e28fe0574ea6fc03f952.json",
+      "bytes": 50611,
+      "git_blob_sha": "9702a38c99fb0be2a534e28fe0574ea6fc03f952",
+      "sha256": "db11f8a09353c53f93bea93b806362e5fc9ddcb3bbdbd4ca85b983346ed83ca2",
+      "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1334-before.json",
+      "role": "Complete preceding ended administrative table representation"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-git-maintenance-records/8f30268a7315f6cc3b75c2a398e3900a038389f1.json",
+      "name": "2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+      "bytes": 24209,
+      "sha256": "993d0a2f2fa3cd3974d84634a0f23f4662a331a0305116d13dcefec79f8f9ecc",
+      "git_blob_sha": "8f30268a7315f6cc3b75c2a398e3900a038389f1",
+      "restore_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+      "original_public_path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+      "original_public_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+      "role": "Complete independently existing original ended administrative record"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-git-maintenance-records/f205c2867f224b3390b4e92b108805f7028820cd.json",
+      "bytes": 6670,
+      "git_blob_sha": "f205c2867f224b3390b4e92b108805f7028820cd",
+      "sha256": "bf5aa23cb7cc0fd98b4091aea10453608a50fd1bef720f0343ea80daf80f9769",
+      "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-git_midx_maintenance_20261113T1347-final.json",
+      "role": "Complete preceding ended administrative table representation"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-git-maintenance-records/5051faaf4d8ff65616d2b02a3fedd76dc46ecd23.json",
+      "name": "2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+      "bytes": 43964,
+      "sha256": "464345fed33732094f8a84f23c0d96949f042cb411e4145a3f900c29d04b0278",
+      "git_blob_sha": "5051faaf4d8ff65616d2b02a3fedd76dc46ecd23",
+      "restore_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+      "original_public_path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+      "original_public_commit": "5ca331c4626d87177ceff4778ad427887ad4bd9f",
+      "role": "Complete independently existing original ended administrative record"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-git-maintenance-records/fdb9b531fc32830a53239fe7e9ebe1e754997aa9.json",
+      "bytes": 19616,
+      "git_blob_sha": "fdb9b531fc32830a53239fe7e9ebe1e754997aa9",
+      "sha256": "932191d68e38e7869c23ffc370b43e69940de3e558f7eeecfb7dc8a3cc62e090",
+      "restore_commit": "0d1715391ba0feb91dcd769cd4b500b96e178828",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json",
+      "role": "Complete preceding ended administrative table representation"
+    }
+  ],
+  "ended_role_evidence": {
+    "historical_explanation": {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-verified-git-pack-maintenance.md",
+      "bytes": 3532,
+      "git_blob_sha": "c073e70b93ce277d85fd85efcdf04c46249eba8b",
+      "sha256": "4a6f42e8ba35e2ee18aa2ee4fd9837304a59fbccd4fb9d8c4b57332c5562dcd8",
+      "whole_read": true,
+      "scope": "Explicitly an administrative workspace-maintenance record, not a mathematical conclusion; original completed OID/ref preservation and historical commands are described."
+    },
+    "complete_final_record": {
+      "formal_success": true,
+      "all_original_object_bytes_preserved": true,
+      "completed_utc": "2026-11-13T13:39:59Z"
+    },
+    "complete_inactive_backup_record": {
+      "schema": "completed-inactive-midx-cache-backup-cleanup-v1",
+      "actual_deleted": true,
+      "finished_utc": "2026-11-13T17:20:30.215219+00:00",
+      "scope": "Only inactive standalone backups from successful completed canonical MIDX rebuilds. Active .git/objects/pack and all object/refs files untouched."
+    },
+    "archived_original_finalizer": {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-finalize_verified_git_midx_maintenance.py",
+      "bytes": 3788,
+      "git_blob_sha": "836470268e936f1735e5aa877749d92c824e8a5e",
+      "sha256": "2861913f1509385bf85bfce415190c2489d3f0593a053f5d1c6515359782a82b",
+      "whole_read": true,
+      "input_scope": "Reads the historical /workspace/scratch/d1aa462cfc02 Git-maintenance files and original OID cache, not these topic archive paths. It was only read, never executed."
+    },
+    "current_producer_source_unchanged": true
+  },
+  "consumer_review": {
+    "complete_review": {
+      "role": "Complete consumer review for three ended Git-administration archives",
+      "path": ".github/publication/visible-larger/ended-git-maintenance-archive-consumer-review.json",
+      "name": "ended-git-maintenance-archive-consumer-review.json",
+      "bytes": 69615,
+      "sha256": "107ec30811a03700e357eb71e87617b8be22b6a44b073891829240c6770fca80",
+      "git_blob_sha": "9b2e09b44bef96bdd68a3e36d4cc694f10501653"
+    },
+    "files": 258,
+    "whole_bytes": 7208950,
+    "matching_files": 0,
+    "searched_terms": "All three current archive basenames, current Git blobs and current whole SHA-256 values.",
+    "scope": "209 complete request/followup files; 39 complete prepared Run154/155/157 files; 10 complete Run156 scientific inputs. This is a bounded current/provided closure check, not a claim about every future or historical consumer.",
+    "universal_absence_claimed": false,
+    "future_replay": "Restore the complete historical original first for any reader that needs it. This does not authorize rerunning any historical maintenance command."
+  },
+  "verification": {
+    "all_three_fixed_original_paths_verified": true,
+    "all_whole_original_bodies_read": true,
+    "original_body_bytes": [
+      99434,
+      24209,
+      43964
+    ],
+    "largest_body_below_100000": true,
+    "no_split_sampling_or_recoding": true,
+    "all525_table_rows_equal": true,
+    "all_three_whole_current_inverses_equal": true,
+    "all_three_complete_older_original_inverses_equal": true,
+    "all_nonselected_current_tokens_equal": true,
+    "scientific_calculation": false,
+    "scientific_execution": false,
+    "Git_maintenance_execution": false,
+    "refs_or_QUEUE_mutation": false,
+    "standalone_CLI_executed": false
+  },
+  "accounting": {
+    "current_target_bytes": 76897,
+    "replacement_target_bytes": 10618,
+    "gross_topic_saving": 66279,
+    "reader_growth": 1085,
+    "new_note_bytes": 5556,
+    "net_topic_saving_before_root_navigation_and_actual_receipt": 59638,
+    "previous_table_compaction_savings_recounted": 0
+  },
+  "protected_unchanged": [
+    "All nonselected current administrative history/commands/identities/timestamps/failure/completion/disk-count fields",
+    "Every actual Git object/index/ref/QUEUE; no maintenance operation is executed",
+    "Every scientific source/parameter/array/report/first-hand note and mathematical body",
+    "All true recovery parents and protected36/37/43/46/48/49/oldR48/RET63/RET75",
+    "Active156 and prepared154/155/157 all complete originals, inputs, budgets and notes",
+    "H/open/log/INDEX"
+  ],
+  "operation": "Root alone reviews whole originals/inverses and applies the five complete small text files through ordinary CLI publication, binding the seven complete control attachments. This agent created detached blobs and did not change refs/main/QUEUE."
+}
