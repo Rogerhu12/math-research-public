@@ -1,0 +1,55 @@
+name: 3f95 actual R447 full Cartesian and time continuation
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-root-r447-complete.yml'
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-root-r447-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 3f95-root-r447-complete
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      VISIBLE_COMPLETE_RECOMPUTE_BASE: '1'
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+      PUBLIC_WRITE_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12.14'
+          cache: ''
+      - name: Freeze actual physical and complete solver sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          git fetch --quiet --depth=1 origin 8e599da35bb7e7108706cf047a0dab5521035348
+          mkdir -p "$RUNNER_TEMP/science"
+          git archive 8e599da35bb7e7108706cf047a0dab5521035348 topics/visible-flexible-closed-surface/scripts | tar -x --strip-components=3 -C "$RUNNER_TEMP/science"
+          for source_file in 3f95_root_r447_complete_run.py 3f95_root_r447_complete_family.py 3f95_root_complete_spacetime_time_sliced_grid.py; do
+            cp "topics/visible-flexible-closed-surface/scripts/$source_file" "$RUNNER_TEMP/science/$source_file"
+          done
+          "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__)'
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_r447_complete_run.py" "$RUNNER_TEMP/science/3f95_root_r447_complete_family.py" "$RUNNER_TEMP/science/3f95_root_complete_spacetime_time_sliced_grid.py" "$RUNNER_TEMP/science/3f95_r262_corotating_registered.py" "$RUNNER_TEMP/science/3f95_r262_corotating_spacetime.py"
+      - name: Rebuild actual complete parent and solve every spatial and time coefficient
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_root_r447_complete_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-r447-complete"
