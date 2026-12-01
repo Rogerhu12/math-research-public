@@ -99,3 +99,5 @@ root于2026-12-01T09:47:24.844865+00:00在恢复后的本地partial shallow spar
 - **R1258。** 真角周期fold给独立同g saddle collar；另完整厚torus D<1.927、全reach≥.225、八真标签δmat>.49及δE>0。厚体vv/qv精确而qq实际未解，collar不冒厚体g。继续完整物理Gram返回，详[证明](results/R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md)。
 
 - **R1259。** 真全torus材料图保八标签及厚体几何，精确纵向Gram/面积，各正相每个截面中心严格短化；完整剪切A仍有>.008实误差。任意纯重标不能使指定两端物面同g，继续真实改形。[证明](results/R1259-longitudinal-registration-on-the-thick-moving-torus-preserves-the-eight-witnesses-and-shortens-every-section-center.md)。
+
+<!--run162-original-audit-layout-->162 [original full audit with explicit layout repair](notes/run162-original-audit-layout-46620596408.json) actual dual-README pull 920b5fca83f343d86d222d96aed8e5fcef91cedd
