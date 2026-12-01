@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：466071552f0b263b4468a294cd883ce8347ce5c6**（2026-12-01 11:11:30 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：b4a6264f363f2604a9ad444a0188eb89ba1cd639**（2026-12-01 11:17:53 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 11:00:19至8feb1c6682a394f0a86575444e935770683a66ae，两README相对4a3a4d3199608b3f39227cc5ef34e3c41e8d3e42空差异，完整实际日志已读；run46632162569/job142589253496，[回执](notes/2026-12-01-actions-rule-pull-receipt-1100.md)。13115 blobs/111174853B/无超限MD；距前次41分57秒。下一真实pull≤12:00:19（计划11:40）。
 
@@ -25,6 +25,8 @@
 
 ## O1/O4：原whole、全部同余位与整返回
 
+[R1738](results/R1738-original-rational-torsion-Fourier-slot-and-two-endpoint-linear-reader.md)将1736两实际有理点和锁到μ_(p+1)的第k槽：原χ(U)θ=u^(−k)，e=−q[u^k]P；完整第四Bell保一个上尾和2k、4k两折回端。S=(1+s)J²与T=S²通过次数低于共振的唯一线性逆精确相接，所有常数和整二项式保留。接回旧R1455同一Shabat母和R1313真实五层时，d₀1的I_-⁴准确贡献4δ²K₄/q，与左端K₄完全抵消；d₀≥2两者皆零。剩e0支的实际一臂h₁=(R/η)Σ_(j=k)^(a−1)[u^j]P为明确单位，未排K₄零，不把同一障碍绕回自身当新排除；继续原Γ的modp²/whole。
+
 [R1736](results/R1736-original-integral-Hecke-lift-of-the-Miller-kernel-and-marked-character-pair.md)把原特征零Γ的本原截面精确刚化为σ^q J(T,R)，两真实标记图都是−F，μ′=μ，e_p/δ=−γ^(p+1)/(4c_y²)。完整整RR矩阵分三单位方块；mixed jet至p阶全有显式非零式，p+1阶消失不代指定行。原e与16v₀e+4δ²K₄分别是同一E₀(Fp)上χ(U)·θ(T)加权的Ψ(T+Q)及完整四阶Bell和，所有尺度/第三类修正保真。反向全部导子p CM点给𝔞/x的准确单极权，另有modp²双截迹及全尾界；这些真权、满秩和连续jet均未证明两个指定和至少一项非零。
 
 [R1734](results/R1734-original-global-Hecke-divisor-single-CM-trace-and-marked-Psi-primitive.md)将原真实p对应下降至Fermat两曲线，截面双次数(q,q)、每个靶除子线性等价qQ；原微分迹为零。归一纤维函数的次首系数𝔞满足Tα=−d𝔞，且𝔞仅在真实反向CM除子有极。单Q的完整J以RR去极及明确留数r_J校正为df_J+r_J(1+pe_p/B₀)α，迹模p²恰J，全部积分的p倍指数尾另付；whole先总合再于I内/p。真正特纤维给𝔞̄=μ′⁻¹e_p𝒯和同一奇Ψ原函数，另一两真实CM标记准确读回原e、K₄，最高Z^p保留；未证指定共同根失配或两短系数非零。
@@ -33,7 +35,7 @@ R1730的全部原移动商满足完整F−zvG=0，P_z=V^q+pL_z；真w_tr=−(Σv
 
 1727全CM根、物理λ_C=K·v_CG、∏λ_C=−p和正号p·j̄(L̄Q̄)返回在归档保全；Hasse分母深>1不得先删p²分子。1725真高度二V₂、1721原相位、1723全部p^iG_i、1720圆分位预算不代指定读数。1718 Smith两指数、1715全h个whole基及h=1自动可配δ、1713/14完整BK挠模/最小整格全部保。
 
-指定L_y必须whole全计后于I内除p、解wild再范数；1674四源、1673全primitive、1651全SS/三CM/∞、highΓ/critical/top/上尾、inactive及l=t或t−1、两导零不撤。1635末门仍为E_M末Abel行非包含。1734已全文独审单推；1736已终核单推；继续实际指定两字符和及原whole失配，不能用一般配对非退化代指定非零。
+指定L_y必须whole全计后于I内除p、解wild再范数；1674四源、1673全primitive、1651全SS/三CM/∞、highΓ/critical/top/上尾、inactive及l=t或t−1、两导零不撤。1635末门仍为E_M末Abel行非包含。1734已全文独审单推；1736已终核单推；1738已付真实两端及五层回消；转向实际SS节点的modp²截面与whole，不能用一般配对非退化代指定非零。
 
 ## O0：反向/正向原点及四维包
 

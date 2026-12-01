@@ -46,6 +46,8 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 ## 原最低型和完整整格
 
+[R1738](results/R1738-original-rational-torsion-Fourier-slot-and-two-endpoint-linear-reader.md)将1736两实际有理点和锁到μ_(p+1)的第k槽：原χ(U)θ=u^(−k)，e=−q[u^k]P；完整第四Bell保一个上尾和2k、4k两折回端。S=(1+s)J²与T=S²通过次数低于共振的唯一线性逆精确相接，所有常数和整二项式保留。接回旧R1455同一Shabat母和R1313真实五层时，d₀1的I_-⁴准确贡献4δ²K₄/q，与左端K₄完全抵消；d₀≥2两者皆零。剩e0支的实际一臂h₁=(R/η)Σ_(j=k)^(a−1)[u^j]P为明确单位，未排K₄零，不把同一障碍绕回自身当新排除；继续原Γ的modp²/whole。
+
 [R1736](results/R1736-original-integral-Hecke-lift-of-the-Miller-kernel-and-marked-character-pair.md)把原特征零Γ的本原截面精确刚化为σ^q J(T,R)，两真实标记图都是−F，μ′=μ，e_p/δ=−γ^(p+1)/(4c_y²)。完整整RR矩阵分三单位方块；mixed jet至p阶全有显式非零式，p+1阶消失不代指定行。原e与16v₀e+4δ²K₄分别是同一E₀(Fp)上χ(U)·θ(T)加权的Ψ(T+Q)及完整四阶Bell和，所有尺度/第三类修正保真。反向全部导子p CM点给𝔞/x的准确单极权，另有modp²双截迹及全尾界；这些真权、满秩和连续jet均未证明两个指定和至少一项非零。
 
 [R1734](results/R1734-original-global-Hecke-divisor-single-CM-trace-and-marked-Psi-primitive.md)将原真实p对应下降至Fermat两曲线，截面双次数(q,q)、每个靶除子线性等价qQ；原微分迹为零。归一纤维函数的次首系数𝔞满足Tα=−d𝔞，且𝔞仅在真实反向CM除子有极。单Q的完整J以RR去极及明确留数r_J校正为df_J+r_J(1+pe_p/B₀)α，迹模p²恰J，全部积分的p倍指数尾另付；whole先总合再于I内/p。真正特纤维给𝔞̄=μ′⁻¹e_p𝒯和同一奇Ψ原函数，另一两真实CM标记准确读回原e、K₄，最高Z^p保留；未证指定共同根失配或两短系数非零。
