@@ -43,7 +43,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 两坐标真实0+0沿原note；[两Green真0+0](notes/2026-12-01-r940b-two-finite-green-rotation-fields-on-the-true-positive-frame-motions.md)run46546835910/档15439919192/1500424249208ns，独256×29/63232标，η.051347/.049857、κτ.959348/.972826、材下.088957/.264447。四元数三源map30879eeb从此全真q/P，有限Green极分解目标/分段二次curl/全位置恢复，九旧网与272×31留出；空间全域未证，首旧动作全时幅上<.3仍仅排旧动作。
 
-Hodge强sup、全有限R矩、有理四元数全时闭性、Πexact角速度流与有限SO(3dimZ)保jet能量轨道完整证明见open/结果索引。真实curl+div时间积分才控全三Gram；有限能量或材网不授全域，核锁只限该提案，原全空间保持自由。完整g/reach/幅仍开。
+Hodge强sup、全有限R矩、有理四元数全时闭性、Πexact角速度流与有限SO(3dimZ)保jet能量轨道完整证明见open/结果索引。真实curl+div时间积分才控全三Gram；有限能量或材网不授全域，核锁只限该提案，原全空间保持自由。四奇异标非共面给定性δE（需全嵌入），见open；g/reach/幅仍开。
 
 ## R940C：原显式参照g与真零法力返回
 
