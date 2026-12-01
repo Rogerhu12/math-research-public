@@ -167,3 +167,9 @@
 - 全部低列的N+j−1=m−1使其读取同一actual CM参考导数，严格Taylor因子与两个pure kernel的m+2比值逐式核。R1563实际old/top消去给(18)，保full-Weil系数、整阶乘carry、原ordinary首p regular及高Γ，不任挑whole lift。
 - 同Honda与物理μ₃给w=β_src(δ/ε)³ modp²，tame角色只容旧及下一p normal；j<p的积分不回流高分母。HP全尾、R1423临界、真正I限制亲读后给同I/pI完整(25)。低行总和先在I内除p，source首p位仅在导数商可消；未证明Ob非零。
 - root/global/O2独立纸核范围见正文，无数学程序/重跑探针。R1635已推4a092cea0b362daedcf9b8744270701eb09c5791；00:43:54最近实际pull与两README空差异保留，原生复试仍明确无环境，按根规8 fixed-parent/expected-head非force API续推。H前态逐字归档，O0–O6全OPEN继续。
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1633 原P3短Frobenius与完整Cartier块
+
+- J保全n+2节点、两个端点及外σ，原P3只读至m+n<p普通系数。实际F_H=s^p/P₀将P2乘入同一坏素图，三个∞的sQ仅极阶<p，未删regular输出；全P2原函数重用R1629归一。
+- 内点三极全部留数由同一正Hodge块实现，规范S=X^(k−2)取1，χ不除旧CM范数，另保B=1。全参数C_c以有界原函数证明满秩，独立根因子/尺度/降阶给精确判别式和宽列单核；r₀第二Cartier行保全部末段及两自由项。
+- root独立核全文，未把与R1621同一零带当新障碍，原P2/P3指定失配继续。R1636已推0970c13a601227d94415ddc5fa0f5426eb5df1c2；最近真实pull00:43:54与两README空差异保留，原生仍不可用，按根规8 fixed-parent/expected-head非force API推送。H前态逐字归档守限，无数学程序。

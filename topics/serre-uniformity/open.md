@@ -37,6 +37,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1633](results/R1633-original-short-Frobenius-reader-and-complete-Cartier-determinant.md)原节点线性J将全P3变普通短窗，外σ保留；F_H=s^p/P₀在同一坏素图乘标，三个∞的sQ余项不能删。全部内点通过真实正Hodge输入给Cartier基，规范测试S=X^(k−2)读1并固定χ，另保B=1。三极C_c的完整det为二项乘积·P₀^(p−3−c)·Disc(P)^((p−5)/2)，宽列核cP+2BP′；原r₀是第二C_n首行加规定末项(9)。未以全块可逆/规范单位替实际P2/P3失配。
+
 [R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)原P2恰为完整r微分的唯一两端有理原函数E，给与截短Miller的全部高差；r†只保P2，不假保前缀/P3。t=4B(1−B)半域保全增长窗；P2全部权λ_j/λ₀=(-a)_j(-2a)_j/(3g)_j²逐项为单位。完整P3为各g行两支，中央t=1、附加B=1、x^(p+1)和外Frob全保；未据权单位判指定和非零。
 
 [R1624](results/R1624-original-two-cusp-bias-summation-and-Jacobi-rational-solution.md)同一H⁻³三极的普通矩y_i给全段三对角分部，两个负下标补项和两自由槽的三个上漏项全保。真实两尖消元后的原P2残差为(6)，未预判非零。实际Jacobi有理解Z₀满足LZ₀=D⁻¹−K，精确C²补偿及R_c差商把全低窗降为同一简单极和两初值；裸W₀不代wW₀的原母，P3全部约束仍在。

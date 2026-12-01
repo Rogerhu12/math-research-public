@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：e15b366e8f71bf520b1a9f3f9d558301534ac138**（2026-12-01 00:57:06 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull即00:43:54；其后待推763a73cf遇pack-objects信号9/环境再次不可用，切授权API续推。
+**公开两README已检提交：3033337d4e14ffeaeb4cd160f5ebfed20bdc0758**（2026-12-01 01:03:50 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull即00:43:54；其后待推763a73cf遇pack-objects信号9/环境再次不可用，切授权API续推。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-complete-next-p-Abel.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-short-Cartier-reader.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -38,11 +38,13 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1633](results/R1633-original-short-Frobenius-reader-and-complete-Cartier-determinant.md)原节点线性J将全P3变普通短窗，外σ保留；F_H=s^p/P₀在同一坏素图乘标，三个∞的sQ余项不能删。全部内点通过真实正Hodge输入给Cartier基，规范测试S=X^(k−2)读1并固定χ，另保B=1。三极C_c的完整det为二项乘积·P₀^(p−3−c)·Disc(P)^((p−5)/2)，宽列核cP+2BP′；原r₀是第二C_n首行加规定末项(9)。未以全块可逆/规范单位替实际P2/P3失配。
+
 [R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)原P2恰为完整r微分的唯一两端有理原函数E，给与截短Miller的全部高差；r†只保P2，不假保前缀/P3。t=4B(1−B)半域保全增长窗；P2全部权λ_j/λ₀=(-a)_j(-2a)_j/(3g)_j²逐项为单位。完整P3为各g行两支，中央t=1、附加B=1、x^(p+1)和外Frob全保；未据权单位判指定和非零。
 
-[R1624](results/R1624-original-two-cusp-bias-summation-and-Jacobi-rational-solution.md)同一H⁻³三极的普通矩y_i给全段三对角分部，两个负下标补项和两自由槽的三个上漏项全保。真实两尖消元后的原P2残差为(6)，未预判非零。实际Jacobi有理解Z₀满足LZ₀=D⁻¹−K，精确C²补偿及R_c差商把全低窗降为同一简单极和两初值；裸W₀不代wW₀的原母，P3全部约束仍在。
+R1624真实两尖消元后的P2残差为(6)，完整三对角分部保负下标/自由槽全部漏项；同Jacobi有理解、C²补偿与R_c差商给全低窗简单极源，裸W₀不代wW₀，指定残差未证非零。
 
-[R1621](results/R1621-original-full-H-inverse-cube-two-sided-Frobenius-and-one-parameter-tail.md)原M=[Hr]≤a的全P3等价R/D在k+2…a槽全零，实际d₂行排χ0。真三极给双侧Frob换位；M=XP(1+λB)/P₀−BJ_-U/2唯一、degU≤2N，两个补项全部原标记零。P3遂等价z_(a−1−i)=z_(a−1)g_i的k槽尾；指定母尾为单位且逆式(10)明确。原P2是同U的(11)，全H⁻³低段经整Y(12)化简单极；仍待原两尖偏置的指定失配。
+R1621完整三极两侧Frob给P3一参数k槽尾(9)、参考尾的单位与倒数(10)，实际M仍按(6)唯一分解；同U的P2(11)、原整Y与两个端点/全H⁻³前缀全保。与R1633所读齐次零带同源，不能当额外约束。
 
 R1607/09–12原good窗唯一线、低Up核N_w、完整坏槽/∞六维壳、母范数零支、P2全部幂基行及原偏置仍须同时满足；R1621未替这些指定失配。R1575–89两尖唯一输入/第32槽、r₀、7019及全低forcing均保逐字前态。R1565九素探针已DONE，不重跑扩扫。
 
@@ -68,4 +70,4 @@ O2/O3所有good-mask、原CM/同源尺度、低forcing及Euler/Bernoulli/调节�
 
 ## 接续
 
-O1沿R1629完整前缀/P2原函数和两支全P3及R1624实际残差继续指定失配，不删母范数零支。global沿R1636完整next-p障碍、R1635真实E_M核限制及R1630完整对象继续非零，不能由全列可读或ambient独立代末门。O2沿R1620单β_F零的η及R1628三整塔，继续原自对偶行和同Z根式域，保各伴随扭字符；不以新扭类替原V。全部原p进零保留。最近实际pull00:43:54，两README差异空；O0–O6全OPEN持续。
+O1沿R1633完整物理Cartier块和原r₀双块、R1629 P2原函数及R1624真残差继续指定失配，B=1/母范数零支不删。global沿R1636完整next-p障碍、R1635真实E_M核限制及R1630完整对象继续非零，不能由全列可读或ambient独立代末门。O2沿R1620单β_F零的η及R1628三整塔，继续原自对偶行和同Z根式域，保各伴随扭字符；不以新扭类替原V。全部原p进零保留。最近实际pull00:43:54，两README差异空；O0–O6全OPEN持续。
