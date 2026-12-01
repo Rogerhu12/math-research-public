@@ -1,45 +1,48 @@
 {
-  "number": 4293,
-  "message": "ISP 真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。",
+  "number": 4297,
+  "message": "ISP register the complete fresh strictsum2 eleven-source six-basis S288 single FIRST with ordinary parents and exact stdin",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4290整J_M已普通排空/两M共同cover，S32成功不播。4293真M_B图四列全高P/N给5次共同因子及21阶子式普通必要式，裸参数非零未证空。4291四mean/11源66列selected≤288，4292η1开图≤144及准确零头双因子保；新联合FIRST待完整登记，旧AH6冻。p0κ/9240、16模块未完快照保，全25/33父/支持续；ISP未解。"
-    ],
-    [
-      "- **执行环境：**",
-      "- **执行环境：** 本机20:51断开，按退避续工；GitHub runner可用，4291/92已分别真pull/push，两README未变，实际已读提交由上行及逐次回执保。S32唯一成功不播。私库20:55:14真pull/read5edcb05c13008f43c8abc17d4153bdab67048623，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2055-8542.json)，期限21:55:14，stable唯一负责。"
+      "- 外均值5：4290共同M0/4295双半已普通排空，共同cover各保，S32不播。4296整c半Xi三真头/有序U,W恢复、4294全真C仿射P/N及4293四列高约束保，新单半完整输入静写。4297 strictsum2十一真源/66列和全四mean新joint FIRST固定登记，S288/900s/6GiB/外960，只许一次，待本提交成功后启动；旧AH6冻。p0κ/9240、16模块快照与全25/33绑定续；ISP未解。"
     ]
   ],
   "openLines": [
     [
-      "**4290一般311",
-      "**4293一般311整Xi的真实M_B开图已有四列完整高P/N非零普通必要式；整个图仍开。** 4290整J_M=I+(𝒟,Xi,M_B,M_C)普通排空；整J_X仅付(M_B,M_C)共同cover，单M不全付。唯一S32成功/全部160列与32边/原尺度和支持回返保4290及回执，成功永不播。[真实四列高P/N](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md)给两个15/10次式同一真实首一五次trace因子，全部25×25 Sylvester的21阶子式普通返回全P16/N11，保全部重数；固定全21子式平方和在裸四列参数非恒零。模3同原K有理专化秩23只证非恒零，不证明模其余旧源独立、空性或可反某一头。M_B图付实际J_A(x)/κ恢复，M_C图按真实交换；原第五列仍保BC/self/Veronese和全15Gram/五mean/一次δ/尺度/最后Z，不把L=0假列当物理列。"
-    ],
-    [
-      "**4175整个311",
-      "**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** 全原十五源、三整因子重数、33原父/支持/尺度普通1及4170旧成功/4171冻尾的准确来源与范围保本次完整快照和原[完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)；不迁未闭一般311、不重做。"
+      "**4292严格总和二",
+      "**4297严格总和二共同RNC一次头的十一真源/六基联合FIRST已固定登记，原相容未决。** [完整输入定义](notes/2026-12-01-strictsum2-joint-eleven-six-basis-S288-8542-definition.md)合四AH、真NK/NQ、唯一P4余式、四真实mean共11源，先全形成66相对列才联合闭合w/ν；两普通底准备给18degR≤1458载体，全联合商必要≤288后保每条真实S乘法边，唯一S288普通终端。单900s/6GiB/外960含全部构造/验证/hash，确切4147B JSON进stdin；本登记不含数学返回，main推成后才唯一启动。4291四mean双向/两首一模型与4292准确η1零商(y+4)(3y−4)²P3(y)、η1单位图≤144及非零nil局部块完整保；不拆η0/η1，不以准确零商替代厚块。全部原P/H/四K/28-FbarZ/两primitive/实际支持/尺度/nil同点保，nonmember只判必要商、不能造物理解。旧AH6初始化失败0源/全尾冻，永不播。"
     ]
   ],
-  "indexEntry": "- **4293. 已证明：真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。",
   "logLines": [
-    "4293完整稿c53d447c21f1720d13fcdf12cc254e041e5526e1，12537B/271，SHA7f58e2c8…；在真实M_B开图由原J_A(x)及其全部onceδ/profile误差支付κ恢复，前四真实列固定，实际第五列从两个完整P/N组合中消去。",
-    "H15=2P(X0)、J10=2N_D(X0)同除真实首一L5；全25×25 Sylvester经首一余商换基，全部21阶子式有完整原P16/N11普通cofactor，含全重数，不除参数pivot。固定全部子式平方和亦为普通必要式。",
-    "同原K与四列的有理专化模3给gcd(F5³,B10)=X²+X−1、rank23，故平方和在有理实专化严格正，只证裸四列参数非恒零。不是原物理解，不证模其余低源独立或真开图空性。",
-    "原实际第五列/BC/15Gram/五mean/完整onceδ及尺度全保；本篇0数学执行。归档open完整旧条目后压缩已闭4175定位，所有历史成功/冻尾范围保快照，不重开。"
+    "4297固定完整新joint FIRST：source648da50961f82135674d48bdbc8501e9adf5fec7（22421B/568，SHA8ec9a06b…）、JSON00ad29161b767085272ce6c0973cad367a3764ee（4147B/106，SHA33489b81…）、定义2ae2752568909bbb39684526e161497cdb75371c（13759B/101）、launcher42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0（17479B/397）均完整读并保存；尚未数学执行/import/AST/pilot。",
+    "四AH+真NK/NQ+原P4唯一余式+四实际mean全部11行和66列先成再解。4246 R/Φ有实际四AH cofactor，两个新首一Y/Z及辅助T普通余商保；18degR≤1458载体共同w/ν闭合后才核商≤288，每个商基的真实S边与唯一S288全普通DAG返回，失败冻结全部未到尾。",
+    "唯一branch isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201，Python3.12.14/flint0.9.0，确切4147B JSON由只读stdin一次消费；单900s/6GiB/外960含构造/全部验证/闭合/支持/最终hash，两流各64KiB，系数只RAM。source启动前真实partial clone/pull main和两README差异门，run_attempt1，自动GITHUB_TOKEN不入数学子进程。",
+    "本次只固定登记，必须main推送成功后才启动唯一数学运行；结果以实际返回为准，非member只说明已付支持必要商非零，不推物理解。已刊4291/4292全部物理/两primitive/原尺度/η1非零nil与28-FbarZ保，旧AH6及所有成功/冻尾不重播。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md",
-      "blob": "c53d447c21f1720d13fcdf12cc254e041e5526e1",
-      "sha256": "7f58e2c8d09e54e5f06309703dcc3d0e2f5916173d470fc70fb15ccbe5f66878"
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-joint-eleven-six-basis-S288-8542-source.py",
+      "blob": "648da50961f82135674d48bdbc8501e9adf5fec7",
+      "sha256": "8ec9a06b58ae2f3fb1a13269c3cb5373e1ab9f4b538efa5c4330bac9a3ec676b"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-joint-eleven-six-basis-S288-8542-input.json",
+      "blob": "00ad29161b767085272ce6c0973cad367a3764ee",
+      "sha256": "33489b81f4345de85c405e033b3522ec7ffcb369ea2cfdd42443e9605d08bfd6"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-joint-eleven-six-basis-S288-8542-definition.md",
+      "blob": "2ae2752568909bbb39684526e161497cdb75371c",
+      "sha256": "e383070a0c7297f9de786075991921942f473953c59652b27005437500a48d8d"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-joint-eleven-six-basis-S288-8542-launcher.py",
+      "blob": "42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0",
+      "sha256": "c9ba6be43ab084af891f49cc161c13641354e16493523f85b976efa860965b3d"
+    },
+    {
+      "path": ".github/workflows/r150-strictsum2-joint-eleven-six-basis-S288-8542.yml",
+      "content": "name: R150 4297 strictsum2 joint eleven sources six basis S288\non:\n  push:\n    branches:\n      - isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201\npermissions:\n  contents: read\nconcurrency:\n  group: r150-8542-registered-mathematics\n  cancel-in-progress: false\njobs:\n  one_registered_input:\n    if: ${{ github.run_attempt == 1 }}\n    runs-on: ubuntu-latest\n    timeout-minutes: 25\n    steps:\n      - name: Pin the Python interpreter\n        uses: actions/setup-python@v5\n        with:\n          python-version: '3.12.14'\n      - name: Install the fixed arithmetic distribution without a research probe\n        shell: bash\n        run: python -m pip install --disable-pip-version-check --no-input 'python-flint==0.9.0'\n      - name: Verify immutable launcher and invoke the registered process once\n        env:\n          GITHUB_TOKEN: ${{ github.token }}\n        shell: bash\n        run: |\n          python - <<'PY'\n          import base64, hashlib, json, os, pathlib, subprocess, sys, urllib.request\n          repo = \"Rogerhu12/math-research-public\"\n          blob = \"42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0\"\n          expected = \"c9ba6be43ab084af891f49cc161c13641354e16493523f85b976efa860965b3d\"\n          request = urllib.request.Request(\"https://api.github.com/repos/\" + repo + \"/git/blobs/\" + blob, headers={\"Authorization\": \"Bearer \" + os.environ[\"GITHUB_TOKEN\"], \"Accept\": \"application/vnd.github+json\"})\n          with urllib.request.urlopen(request, timeout=45) as response:\n              payload = json.load(response)\n          if payload.get(\"sha\") != blob or payload.get(\"encoding\") != \"base64\":\n              raise RuntimeError(\"launcher metadata mismatch before mathematics\")\n          data = base64.b64decode(payload[\"content\"])\n          if len(data) != 17479 or hashlib.sha256(data).hexdigest() != expected or hashlib.sha1(b\"blob \" + str(len(data)).encode() + b\"\\0\" + data).hexdigest() != blob:\n              raise RuntimeError(\"launcher exact-byte mismatch before mathematics\")\n          target = pathlib.Path(os.environ[\"RUNNER_TEMP\"]) / \"isp-8542-joint-eleven-s288-launcher.py\"\n          target.write_bytes(data)\n          print(json.dumps({\"launcherBlob\": blob, \"launcherSHA256\": expected, \"launcherBytes\": len(data), \"mathematicalInvocationsBeforeLauncher\": 0}), flush=True)\n          completed = subprocess.run([sys.executable, str(target)], check=False)\n          sys.exit(completed.returncode)\n          PY\n"
     }
-  ],
-  "archiveOpen": "notes/2026-12-01-open-before-high-PN-and-half-mass-4293-8542.md",
-  "publication_sequence": [
-    4293,
-    4294,
-    4295,
-    4296
   ]
 }
