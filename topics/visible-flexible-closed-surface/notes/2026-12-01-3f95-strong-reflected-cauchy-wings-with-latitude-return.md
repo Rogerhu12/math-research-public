@@ -1,0 +1,23 @@
+# A physically translated latitude return between the two reflected moving Cauchy wings
+
+At the original b11c complete metric, three successive computations separated errors in a physical seam observer, in a polar root evaluator and in the first return geometry. In run 46603182005 the finite position gave correct local differences, but a wrapper had published its reflection fade .52 in the attribute reserved for the original .045 material-coordinate transition. Commit d332cf92 separated these two quantities. The next run encountered clipped Newton stagnation in a new circular observation point. Commit 52f20123 takes the original Newton solution if it converges and brackets each remaining material angle on its true positive-Jacobian branch. The bracket length starts at pi and is bisected 55 times, followed by a direct angular residual and Jacobian check. Neither change relaxes a gate.
+
+Run 46609524092, job 142510847318, checkout `267e6e72487f149b9c408c3192f50cf244dd1e4c`, trigger `e0b23036ec7d87e08ba99ed395e26b7dad861f03`, reconstructed the original 5abc complete parent and the actual Cartesian wing. The intrinsic distance from the inner rim to its equator is numerically 1.5107449218071909; 24- and 40-point Gaussian quadrature with a panel boundary at .045 differed by at most 1.34e−15 on the test. One upper Cauchy position and its reflected lower partner are retained to v=.82. On each marked annulus the new upper/lower field is the true reflection of the entire original upper/lower field in its respective horizontal plane. All original metric and chord statements on these protected patches survive this rigid operation. For the reported trial only, the change in height on the exterior wall was blended against the original radial height with fade .52.
+
+The complete unchanged-sign candidate at cut .08 was `74e2fca4ba7247b2e47a5138acf460c7285e71df8e4f0dad211a95edf4a90164`. Its 17-phase six-chart Gram maximum was 3.15305 and its maximum absolute principal curvature was 9.849. The actual reflected candidate at cut .82 was `660c4258ed03add9e5061b73f0fd951a7aa034265de44e66f48095d214e8bbf0`. Its complete maximum was .04573449 and its curvature 2.70751. Both native six-seam comparisons passed, with adjacent positions below 6.12e−17 and maximum arc-length two-jet discrepancy below 8.11e−15.
+
+On the remaining central inner annulus, use arclength s through both halves of the inner equator. Each true material latitude is translated by a vector p(s), with cubic B-spline derivative p'(s) clamped to zero to first order at the two ends. Integrating the spline and subtracting half its complete integral assigns opposite constant translations to the retained inner wings and their two marked shoulders. The complete returning exterior carries the smooth transfer between these rigid poses. This is a spatial deformation and preserves G pointwise on the full inner return. The physical derivatives are obtained by adding p',p'' to the native derivatives with the real meridian chain rule. The outer rim material witness and the two upper marks are evaluated at their new physical positions.
+
+| Time as a fraction of the interval | Accepted steps | Starting central band Gram peak | Independent final central band Gram peak | Independent final absolute curvature |
+|---:|---:|---:|---:|---:|
+| 0 | 4 | .00940423 | .0000697892 | 2.327533 |
+| 1/6 | 4 | .00983075 | .0000689307 | 2.327266 |
+| 1/3 | 6 | .01094393 | .0000679637 | 2.327301 |
+| 1/2 | 6 | .01394822 | .0000668873 | 2.327622 |
+| 2/3 | 4 | .01542991 | .0000656205 | 2.328312 |
+| 5/6 | 6 | .01630584 | .0000642504 | 2.329034 |
+| 1 | 5 | .01730055 | .0000635840 | 2.329712 |
+
+These 35 accepted physical steps produce archive `4237559a4b6f8d02c72c4ca0f8bef56a6bff545db88a96035d0bfb912014f2a7` and complete physical identity `eeaca30af5722a7b2662bf0712fff13d5a0562e5fec78e258aaa0d8877edce9e`. The complete 17-phase observation measured .04623163 in Gram at outer chart 5, x=.375, u=4.46327, h=.261799. The maximum absolute curvature was 2.71664, and the signed minimum on the target-positive material was −.105675. The fourteen-point material score was .18721722. The inner geometry improves substantially on the actual seven corrected slices; the complete global metric error remains controlled by the exterior and has not improved. There is no complete normal-tube certificate for this field.
+
+The issuing job recorded both literal pulls at 08:51:17 UTC. Public HEAD was 3b40afa21ccf988ca7b87f6985ea88671c3545f3 and private HEAD was ff664bacc8d93ef1516a8536fa4b48071ec3bb98. All three rules blobs and the topic queue entry passed.
