@@ -252,3 +252,5 @@
 - [Prove material-amplitude time refinement and the complete relative-rotation edge test](results/R938-material-amplitude-forces-time-refinement-in-Cartesian-keyframe-paths.md)：完整已证明范围见正文，仍继续整闭族求形。
 
 - [两极正则的完整四次曲面单位切向量场](results/R935-two-polar-regular-unit-tangent-fields-on-an-entire-quartic-sphere.md)：有限大角闭圈与精确周向Gram、自由首速、完整极二jet和独立六重中体。
+
+- [三维移动端架的全空间流与两阶微分](results/R940B11-moving-spatial-frames-and-their-two-jets-on-the-whole-closed-trajectory.md)：独立帧、完整Gaussian矩正性、同RK4位置六迹与转向弦球投影，定量整厚仍待真实实体。
