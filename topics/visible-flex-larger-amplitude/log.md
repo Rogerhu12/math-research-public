@@ -367,3 +367,9 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 原完整21866B冻结/4567B细化与26649B内部console均已按整件identity阅读：真实数值未达标与真实negative-stride报错分别登记。更新题外158读器API凭据分离及实际conclusion匹配以恢复完整原文读取，原科学输入/预算不改；Run162接真实原父修最小布局。
 
 本条公共Actions真实CLI pull于2026-12-01T08:39:00.019965+00:00至69527c72daca5b5fd03ae4418abd959022ec20a0后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run125-completed-reproducible-output-retirement — Astra-larger-e4e2a2bf-20261126
+
+按根15退Run125已结束可再生整报告3件，gross 120064B；完整源参、真实输入链、原终态与结论保持，完整current/original历史恢复manifest/reader保留。本条新recipe 41834B及实际receipt/导航均扣净数；不重复计此前退件。不科学重跑，不新增数值准入，不碰未返/活父。
+
+本条公共Actions真实CLI pull于2026-12-01T08:39:20.693467+00:00至60b07d7e2738ed0bf4d185f652486399f9982238后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
