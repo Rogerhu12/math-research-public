@@ -259,3 +259,5 @@
 已证明：原h_(p²)/p²（亦C₂/p²）的首位严格满足2·(h_q/p²)^(1/p)=A²([z^(3p−1)]K₂+2B_p[z^(2p−1)]K+B_p²h_p) modp。三项实际对应同标L(barψ^(3p+2),3p)、L(barψ^(2p+1),2p)、L(barψ^p,p)，所有2/137、周期与平滑因子沿原公式保留。真实LT群律混项指数皆被p整除，且总度1 modp²−1，延长H比较至3p；未知纯p次系数恰由原两个普遍整除消掉，两处分母都已付。没有证明指定三项剩余和在无穷p非零。 [完整证明](../results/R1082-three-mixed-gaussian-critical-values-of-linear-weight-read-the-first-digit-at-weight-p-squared.md)。
 
 已证明：在原lemniscatic参数t、真二挠平移A(P)=Z(P+T₀)、Frobenius变量w=t^p中，特征零椭圆对数的整个p²以下整截断满足z(t)≡A(P)+a(1/(2w)−S(w)) mod(p,t^(p²))。每个被p除的原系数由一进位付分母，Wilson精确给(c_r/p)c_m=2及c_r/p=−ka，故Frobenius校正的尺度和符号均保原differential。p²项恰首次估价−1。本式不宣称原Selmer判据已非零。 [完整证明](../results/R1082-a-frobenius-expansion-of-the-original-lemniscatic-logarithm-up-to-its-first-nonintegral-degree.md)。
+
+已证明：保持p∥t+1的原短t：所有t分支的global relaxed局部像L=L^⊥，finite交F₀=Rlocg⊕kZ使横截余商A为单循环J_e。L/F₀是A→A^∨的交替图，实际G和c皆等距；在c本征循环生成元上不变性与交替性强迫整图恒0，所以全部A都是真transverse局部像。global不变元必须降至严格H，故生成元为满p块；原浅娘保留的≥3槽已足以读其真norm=kv_t，整个M^t=R⊕J₂^(d−2)。同一δ_C(v_t)还得到来自Sha(A_C/J)[z_C]的真实cor源。此处不再需268的更深精度。 [完整证明](../results/R1082-dihedral-duality-gives-the-full-transverse-finite-norm-even-at-the-original-shallow-inert-prime.md)。
