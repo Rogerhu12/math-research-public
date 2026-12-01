@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:21:49 UTC，main 97a3f848df17ebe7818af854df3ab3c597e094f4。
-私库：2026-12-01 05:21:50 UTC，main e3dcc2044e22be2bc326e82ff03d125c268cbfbc。
+公开：2026-12-01 05:21:52 UTC，main 56856785ad47f3b043c8d9300692d65ad602eaa6。
+私库：2026-12-01 05:21:53 UTC，main e3dcc2044e22be2bc326e82ff03d125c268cbfbc。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -46,6 +46,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-maximal-order-companion-original-first-ring-moment-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-two-depth-zero-types-and-single-moving-local-cost-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[maximal-order-companion-original-first-ring-moment](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：原目标全环类与最大阶完整参考给(AℓAmax)'=unit·ℒ(Y′0)Wγ，只损固定s_p。CFJ真单侧Hom(O,Λ)与u∈ℓ⁻¹O×同时移动；rank1首权d(A/B̄)。同两depth-zero类型的Ichinoβ=1/ℓ，恢复唯一裸圈后paired比ℓ²；不省全域Shimizu/Petersson/CM尺度，不宣原矩非零。
+[two-depth-zero-types-and-single-moving-local-cost](results/R1082-two-depth-zero-theta-factors-and-the-single-moving-torus-normalization.md)：不同深零角的真Borel intertwiner给全q+1方向：两I水平值1、余值−2/(q−1)，full torus保N/(q−1)。h2的paired费用仍q²N²；finite Hom维1−r/2使(3/2,−1/2)无τ1或τ2商，不能拼接单型三阶坐标。h0同型Schur费精确q²单位。
