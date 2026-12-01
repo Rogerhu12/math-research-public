@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:08:46 UTC，main 6484201cc4b6d0696ef6f65b9bf53c87d5bb504b。
-私库：2026-12-01 05:08:47 UTC，main decdb944bd4f08493c8a7a08457fca809b8e3d1d。
+公开：2026-12-01 05:08:51 UTC，main 68c146056e1173a85efc66620b4d0ec6b5923366。
+私库：2026-12-01 05:08:52 UTC，main bf138744c6035275b6b505a723306e1267825bb0。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -50,10 +50,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-regular-prescribed-cubic-integral-difference-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-regular-ring-primitive-endpoint-whole-usual-same-prime-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[regular-prescribed-cubic-integral-difference](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)：特殊regularℓ上用整个正usual一阶lift减真实z_t，保t处原FS奇异值与全部usual条件；负Z互反使第三首类0，A落J⁴。实际D₃ wrap给Norm零C、X³C=P。每a独立选ℓ，不把有限深度推广固定ℓ无限迭代。
-
-[regular-ring-complete-local-circle-and-oriented-edges](results/R1082-the-complete-local-circle-and-oriented-gaussian-edges-at-a-regular-prime.md)：真Whittaker矩阵由完整字符表给群环常一阶；全乘法律defect=((ℓ+1)/m)N_C，故mod(p^a,I^(p−1))为真表示，深2a给全圈。整split toric线为两水平边差；固定B7交叉嵌入ρ可处方primitive角，但增广一输入与双差I²代价明分，未宣原global非零。
-
-[regular-ring-one-mixed-linear-moment](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)：逐CM标签Coleman给完整群环一阶(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p；reference可改Z^h。实际quarticν将两属乘积作同π的CFJ未平方mixed period，保两torus质量/dual相位/YZZ全域尺度；原unit-det Schwartz非整shell首权恰d(A/Ā)，不宣全局非零。
+[regular-ring-primitive-endpoint-whole-usual-same-prime](results/R1082-the-primitive-horizontal-endpoint-and-the-full-usual-selmer-prescription-at-one-regular-prime.md)：ρ在同K之5素的两I分支赋值±1，区别任意K-radicands，故同ℓ可保研究p生成、指定endpoint primitive及整个正usual一阶lift。MS真commutators固定所有F上abelian radicals，bad下完整原点X³根与该角unit同ℓ；尚欠全局输入比较。

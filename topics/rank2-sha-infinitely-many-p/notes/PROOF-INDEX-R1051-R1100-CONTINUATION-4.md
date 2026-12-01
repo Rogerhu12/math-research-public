@@ -415,3 +415,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：真Whittaker矩阵由完整字符表给群环常一阶；全乘法律defect=((ℓ+1)/m)N_C，故mod(p^a,I^(p−1))为真表示，深2a给全圈。整split toric线为两水平边差；固定B7交叉嵌入ρ可处方primitive角，但增广一输入与双差I²代价明分，未宣原global非零。 [完整证明](../results/R1082-the-complete-local-circle-and-oriented-gaussian-edges-at-a-regular-prime.md)。
 
 已证明：逐CM标签Coleman给完整群环一阶(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p；reference可改Z^h。实际quarticν将两属乘积作同π的CFJ未平方mixed period，保两torus质量/dual相位/YZZ全域尺度；原unit-det Schwartz非整shell首权恰d(A/Ā)，不宣全局非零。 [完整证明](../results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)。
+
+已证明：ρ在同K之5素的两I分支赋值±1，区别任意K-radicands，故同ℓ可保研究p生成、指定endpoint primitive及整个正usual一阶lift。MS真commutators固定所有F上abelian radicals，bad下完整原点X³根与该角unit同ℓ；尚欠全局输入比较。 [完整证明](../results/R1082-the-primitive-horizontal-endpoint-and-the-full-usual-selmer-prescription-at-one-regular-prime.md)。
