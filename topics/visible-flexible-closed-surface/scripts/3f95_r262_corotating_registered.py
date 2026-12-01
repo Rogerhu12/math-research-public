@@ -16,6 +16,7 @@ def main():
     driver=load('3f95_root_registered_family_spacetime')
     adapter=load('3f95_r262_corotating_spacetime')
     checks=load('3f95_r262_corotating_spacetime_fixture')
+    require_fixture='--physical-fixture' in sys.argv
     original=driver.module
     runtime={}
     def module(name):
@@ -27,7 +28,7 @@ def main():
         elif name=='3f95_root_complete_spacetime_time_sliced_grid':
             C,N=runtime['contacts'],runtime['normal']
             adapter.install(C,N,value)
-            if '--physical-fixture' in sys.argv:
+            if require_fixture:
                 underlying=C.Contacts
                 class WithPhysicalCheck(underlying):
                     def __init__(self,gs,c,*args,**kwargs):
