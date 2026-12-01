@@ -78,7 +78,7 @@ root于2026-12-01T09:13:31.073282+00:00在已恢复本地执行端的partial sha
 
 - Run159实际S=A bab735a6d7d488932ee7488bfeceec4d433ee1fb，唯一首launch子C61d1080e0affccd3ca1c73e96c8fd1e30609a82b；bootstrap46596906594/job142468163942 success并07:15:55真实CLI派发design46596944893。十二原worker已运行，完整源/预算不变，尚无冻g或质量结论；详[真实首启](notes/2026-12-01-run159-original-twelve-branch-launch-and-run158-frozen-progress.md)。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 3bbf8fddc0b68ba290ba0d685e795352ceb9f8ee
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull e5c056531b61ae15bb55515a1fae31e66f13eab2
 
 - **R1255/Run161。** 真四阶world-germ及三科学件在位；十行政件158927B，已修正确原request路径（无certificate），科学字节/预算不改。三独立S/A/O、全原父/六member/真producer绑定；264列/23496系数、40/160/640位、32256全盒×98方向不减。159尚无F3，161仍INACTIVE；见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)及[实际修复](notes/2026-12-01-local-execution-recovery-and-run161-request-path.md)。
 
