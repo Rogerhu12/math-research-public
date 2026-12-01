@@ -20,6 +20,10 @@ def run(C,mean,near,physical_geometry,ceiling,retained_step,start_path):
     for name,default in [('material-floor',.1855),('material-headroom',.00015),('diameter-search',3.70),
                          ('curvature-search',2.701),('offset-search',1.8)]:
         p.add_argument('--'+name,type=float,default=default)
+    p.add_argument('--additional-fit',nargs=3,type=int,action='append',default=[])
+    p.add_argument('--retained-grid-count',type=int,default=3)
+    p.add_argument('--bridge-scales',nargs='+',type=float,
+                   default=[1.,.75,.625,.5,.375,.25,.125,.0625])
     o,_=p.parse_known_args()
     s=C.R.Space(o.shoulder,o.parent,o.spans,o.modes,o.time_degree)
     for key in ['material_floor','material_headroom','diameter_search','curvature_search','offset_search']:
@@ -34,14 +38,22 @@ def run(C,mean,near,physical_geometry,ceiling,retained_step,start_path):
     spec=[(o.radial,o.angles,o.phases,.5),(o.radial+5,o.angles+13,o.phases+2,.231),
           (o.radial+11,o.angles+25,o.phases+4,.137),
           (o.exchange_radial,o.exchange_angles,o.exchange_phases,.137)]
+    for nr,nu,nt in o.additional_fit:
+        if min(nr,nu,nt)<2:
+            raise ValueError('additional full material grids need positive resolution')
+        spec.append((nr,nu,nt,.137))
+    if not 1<=o.retained_grid_count<=len(spec):
+        raise ValueError('retained labels must refer to an exact original grid prefix')
+    if not all(np.isfinite(a) and 0<a<=1 for a in o.bridge_scales):
+        raise ValueError('bridge scales must be finite and in (0,1]')
     grids=[C.R.B.Grid(s,nr,na,nt,off,'bridge-'+str(i)) for i,(nr,na,nt,off) in enumerate(spec)]
-    retained=mean.load_step(C,grids[:3],c,retained_step)
+    retained=mean.load_step(C,grids[:o.retained_grid_count],c,retained_step)
     grouped=[[] for g in grids]
     for ig,at,sign,pq,floor in retained.values():
         grouped[ig].append((at,sign,pq,floor))
     sig=mean.grid_signature(grids)
     C.R.emit('physical-grid-extension-input',earlier=C.R.sha(earlier),later=C.R.sha(c),
-             archive_start=sha_file(start_path),archive_end=sha_file(o.warm),old_grid=mean.grid_signature(grids[:3]),
+             archive_start=sha_file(start_path),archive_end=sha_file(o.warm),old_grid=mean.grid_signature(grids[:o.retained_grid_count]),
              grid=sig,points=[g.npoints for g in grids],retained=len(retained),**s.identity())
     def evaluate(x):
         rows=[g.evaluate(x) for g in grids]
@@ -66,7 +78,7 @@ def run(C,mean,near,physical_geometry,ceiling,retained_step,start_path):
     C.R.emit('actual-grid-extension-ancestor',**old)
     if not old['paired_budget_met']:
         raise ValueError('earlier endpoint outside the larger grid budget')
-    for scale in [1.,.75,.625,.5,.375,.25,.125,.0625]:
+    for scale in o.bridge_scales:
         y=earlier+scale*delta
         trial=evaluate(y)
         accepted=bool(trial['all_physical_guards'] and trial['paired_budget_met'] and near.improves(old['branch'],trial['branch'])
@@ -81,4 +93,4 @@ def run(C,mean,near,physical_geometry,ceiling,retained_step,start_path):
                  source_parent=C.R.sha(earlier),source_end=C.R.sha(c),factor=scale,retained=len(checked),
                  new_grid=sig,whole_continuous_proof=False)
         return
-    C.R.emit('no-tested-four-grid-interpolant-accepted',new_grid=sig,original_principal_walls=len(retained))
+    C.R.emit('no-tested-expanded-grid-interpolant-accepted',new_grid=sig,original_principal_walls=len(retained))
