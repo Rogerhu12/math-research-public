@@ -197,6 +197,12 @@ class Run(P.Run):
         frozen_source=source/'3f95_r262_frozen_discovery_family.py'
         frozen=module('3f95_r262_frozen_discovery_family').load_family(
             factory,previous,reference,parent,parent,reference)
+        # Search budgets are observation metadata, not part of the physical
+        # candidate or the induced metric. The factory rebuilds a bare Space.
+        for key,value in (('material_floor',.1846),('material_headroom',.00003),
+                          ('diameter_search',3.6875),('curvature_search',2.7118),
+                          ('offset_search',1.8)):
+            setattr(frozen.space,key,value)
         frozen_material=frozen.space.material(frozen.controls)
         self.publish('Freeze actual common-metric discovery candidate',dict(
             actual_discovery_archive=self.field(previous),new_metric=frozen.original.metric_id,
