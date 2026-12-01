@@ -76,6 +76,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [两真实正K同g领](results/R938-two-true-isometric-collars-on-the-changing-closed-oval-sphere.md)：周期Gauss–Codazzi CK以L=k_s>0非特征续出一共同正宽，完整frame闭period并与带匹配2jet。物理法向五阶系数随ρ_s；C²小拼接保两幅/全reach>9/40。深帽和截断区全Gram仍开，宽尚未量化。
 
+- [旧整fillet固定的全部厚帽排除](results/R938-total-area-of-the-closed-oval-and-why-a-thick-replacement-cap-must-leave-its-old-footprint.md)：全标记面积隙使初g相对operator误差>1/5、任共同g>1/9。正常两球+首次投影过rim会撞真边界，任何厚嵌入帽自动困旧足印；管体积不够原面积。须真的改fillet/rim，未排新CK或新面积层。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

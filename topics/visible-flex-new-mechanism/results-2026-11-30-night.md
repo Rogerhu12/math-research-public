@@ -626,3 +626,5 @@
 - [六个实际初形reach≥.102D](notes/2026-12-01-r935-initial-reach-exceeds-one-tenth-on-all-three-exact-and-binary-octic-metrics.md)：严证初厚，宏全时仍开。
 
 - [全周期真实同g双领](results/R938-two-true-isometric-collars-on-the-changing-closed-oval-sphere.md)：正宽正K，完整深帽待续。
+
+- [完整旧fillet固定的面积/困闭排除](results/R938-total-area-of-the-closed-oval-and-why-a-thick-replacement-cap-must-leave-its-old-footprint.md)。
