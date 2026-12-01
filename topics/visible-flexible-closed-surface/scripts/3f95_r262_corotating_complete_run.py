@@ -1,0 +1,38 @@
+"""Rebuild the physical D2 parent and run its co-rotating full-matrix fixture."""
+import argparse
+import importlib.util
+import json
+from pathlib import Path
+
+p=Path(__file__).with_name('3f95_root_d2_complete_run.py')
+spec=importlib.util.spec_from_file_location('native_d2_run',p)
+native=importlib.util.module_from_spec(spec);spec.loader.exec_module(native)
+
+
+class Run(native.Run):
+    def publish(self,title,summary):
+        # The accepted production roots and their full SHA are still written
+        # by the native producer. This fixture only records bounded log rows.
+        print(json.dumps(dict(stage='r262-corotating-D2-observation',title=title,
+                              summary=summary),ensure_ascii=False),flush=True)
+
+    def execute(self,label,argv,report=True):
+        args=list(argv)
+        for i,item in enumerate(args):
+            if Path(str(item)).name=='3f95_root_registered_family_spacetime.py':
+                args[i]=str(self.source/'3f95_r262_corotating_registered.py')
+        return super().execute(label,args,report=False)
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--source',required=True,type=Path)
+    p.add_argument('--out',required=True,type=Path)
+    p.add_argument('--production',action='store_true')
+    args=p.parse_args()
+    run=Run(args.source,args.out)
+    run.fixture_only=not args.production
+    run.component_geometry=True
+    run.restore_feasibility=args.production
+    try:run.main()
+    finally:run.stop.set()
