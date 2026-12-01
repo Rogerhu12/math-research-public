@@ -622,3 +622,5 @@
 - [原g芯的端点零损失与必要面积](results/R940B-zero-loss-endpoint-certificates-for-a-connected-rigid-region-inside-the-returned-control-hulls.md)：旧全两幅证与原材料绑定。
 
 - [凸包内真实连通原g片执行](scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py)。
+
+- [六个实际初形reach≥.102D](notes/2026-12-01-r935-initial-reach-exceeds-one-tenth-on-all-three-exact-and-binary-octic-metrics.md)：严证初厚，宏全时仍开。

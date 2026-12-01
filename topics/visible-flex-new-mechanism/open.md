@@ -72,6 +72,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B1两真端凸包内连通原g芯](scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py)：实际两官档/四面体精确重心证，八顶点不混四控制，双端共同attained半径；全环带或真局部开盘含完整过渡六jet，保原四阶幅证。有限Gram/曲率诊断不作全时证明。
 
+- [H116六个真实初厚严证](notes/2026-12-01-r935-initial-reach-exceeds-one-tenth-on-all-three-exact-and-binary-octic-metrics.md)：46756582975/15546561456，独占3608853977ns；3exact根盒+3实际binary均全对cover(.102D上)，335/335/373胞零残。单纬主曲率给各reach/D<.14；严格初余可连续保短段，但尚无宏载全时厚保证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

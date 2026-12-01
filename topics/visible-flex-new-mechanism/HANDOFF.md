@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 22:49:27 UTC / ea47ce81c142025e865a6547d6ee4c410cc51bf1**。
-私库最近实际终端 pull 为 **2026-12-01 22:49:26 UTC / 75a7af8ad8f82742d17c18ea036f911029bad346**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 22:49:34 UTC / cdeb11877ed4ce49ddb3c79e89a8ff682d93b977**。
+私库最近实际终端 pull 为 **2026-12-01 22:49:31 UTC / 1fc0727c62d33dc93deaa203902c12bc8938d555**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -27,7 +27,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028、46691910519/15515433977，全q/费用/旧H91分支沿原note保留；首39η.603095/严材.178354/κ1.514932失败，末print3349285357518待closing，H100接真父。
 
-[H106/H113三真射线](notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md) 任意近保双核扰动有全W1–4，原octic余逆待返；两主轴work至少一真零才接W5。H113十八真载中.37/.75各严材>.3D，.75各独像正但g/厚失败；小负根.003误差4.27017e−6/材小。H116初reach待返；H112各新7及H117续；H100/H101自然返。
+[H116三射线各初厚](notes/2026-12-01-r935-initial-reach-exceeds-one-tenth-on-all-three-exact-and-binary-octic-metrics.md) 46756582975/15546561456，6/6全对cover给reach≥.102D，335/335/373胞且无余项；3真根/3实际binary各自，不迁H109。H113十八真载各独立g：宏.37/.75严材>.3D但g/厚失败，小负根.003η4.27017e−6且材小；H118固定载三Gram加密待真返。原octic余逆/H114第五work仍开，H100/H101自然续。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
