@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三Cartier值的全超奇有限部消元**：[R1745](results/R1745-original-Legendre-CM-Cartier-differences-and-explicit-real-test.md)在原Legendre–Jacobi三次盖证明H=cLB^N P及全部SS留数在Fp，含j=0两标记。唯一S=J/H、S′=(H⁻²−1)/B消掉所有内极；q_i=t_i^(p+1)使公共简单极乘子差在指定s至少p阶，有限部也精确消。三条实际Cartier差只余M_i(s)/q_i(s)−M₅₅(s)，M_i=N_i+(sI_i(1)−I_i(1−s))/B、N_i=Pol∞(P_i log(1−1/u))；全部分母<p。共轭两行再给真实Fp差M₂₅−M₅₂及完整beta有限和，原指定B(s)满足固定CM三次式。未证这条实差或三差必不同时零，强τ_Q与原whole条件另保。
+
 - **原三倒数carry的完整同源迹及指定Cartier值**：[R1742](results/R1742-original-three-CM-reciprocal-carries-by-the-full-p-isogeny-trace-and-Cartier.md)把四固定CM域的原三倒数carry接到同一组真实p+1同源邻点：full-six的Hecke零迹、二核交换与实际CM局部单位轨给T_L=ζT₀、v(T₀)=1/(p+1)，只余原差微分第p槽。Legendre KS/H²的绝对Cartier读数精确消掉共同物理周期；原三标记给44、55、25、52四个指定原函数，三carry全零等价于M_i(s)=q_i(s)M₅₅(s)，i=25,52,44，s^p=1−s。属四Fermat商的四映射给固定等源：三差零只付唯一长度二挠抬升存在；等于原CM抬升另须τ(Q)=0。全部指定零支保留，不以任意SS点替原点；不推广四d至全部非CM。
 
 - **原同源高槽恢复全节点Frobenius及真负前驱**：[R1744](results/R1744-original-isogeny-high-coefficients-recover-node-Frobenius-and-negative-CM-predecessor.md)由1741全部原η高槽经Jacobi算子单位三角逆求唯一R∈X·Fp[X]≤N；Green原函数的(1−X)^p由两端锁定，逐节点恢复rem_((1−X)P)X^p。故同一高槽还完整给P3、实际D_*负前驱、β1及同一χ，两自由槽不改；原两E±字面有共同乘子。首高槽j₀与两端归一接触ℓ给实际形状楔：ℓ+j₀≥N时非零，较小支的最高槽为单位乘b₀b_(ℓ+j₀)−b_ℓb_j₀，须保其零支。反射双图给N≤(12d−7)²+49、d=N−j₀+1，真正CM形状次数随p增长。完整J⁰总和/p、G★、公共twist和导数全零支仍在，未由多项式非零断指定根失配。

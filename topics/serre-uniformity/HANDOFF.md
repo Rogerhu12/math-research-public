@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：f59ceecb061bbcf2a33ba4f0bfffb1a216a9e95f**（2026-12-01 12:25:31 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：2bb8b59bd1944e1d0db0564a672359d06e5b870b**（2026-12-01 12:27:44 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12不设冻结/独审/机械复核前置，完整证明直接登记；具体数学疑点照查。新代理显式gpt-6.2-astra/ultra。根规17环境中断不停止，根规8允许仅API可用时固定父头小文本提交。topic要求未公认来源须库内完整证明，不能只标预印本便直接采用。
 
@@ -36,6 +36,8 @@ whole必须先总合再在I内/p；Ny+δD全行同一Fp数字，D0须Ny0。1718 
 
 ## O0/O2：原反向/正向点、三标记与全部饱和支
 
+[R1745](results/R1745-original-Legendre-CM-Cartier-differences-and-explicit-real-test.md)在原Legendre–Jacobi三次盖证明H=cLB^N P及全部SS留数在Fp，含j=0两标记。唯一S=J/H、S′=(H⁻²−1)/B消掉所有内极；q_i=t_i^(p+1)使公共简单极乘子差在指定s至少p阶，有限部也精确消。三条实际Cartier差只余M_i(s)/q_i(s)−M₅₅(s)，M_i=N_i+(sI_i(1)−I_i(1−s))/B、N_i=Pol∞(P_i log(1−1/u))；全部分母<p。共轭两行再给真实Fp差M₂₅−M₅₂及完整beta有限和，原指定B(s)满足固定CM三次式。未证这条实差或三差必不同时零，强τ_Q与原whole条件另保。
+
 [R1742](results/R1742-original-three-CM-reciprocal-carries-by-the-full-p-isogeny-trace-and-Cartier.md)把四固定CM域的原三倒数carry接到同一组真实p+1同源邻点：full-six的Hecke零迹、二核交换与实际CM局部单位轨给T_L=ζT₀、v(T₀)=1/(p+1)，只余原差微分第p槽。Legendre KS/H²的绝对Cartier读数精确消掉共同物理周期；原三标记给44、55、25、52四个指定原函数，三carry全零等价于M_i(s)=q_i(s)M₅₅(s)，i=25,52,44，s^p=1−s。属四Fermat商的四映射给固定等源：三差零只付唯一长度二挠抬升存在；等于原CM抬升另须τ(Q)=0。全部指定零支保留，不以任意SS点替原点；不推广四d至全部非CM。
 
 1731六非环面flex由三固定非挠B_c给出、距离pm_i；区别1366倒数三同源原像。原F_*扭号(d/i)，pn可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，真Tate单位b_i保。u_i=k_i全层零，i≡3mod4恒如此；另一类仅有小余因子检测，未证原N含所需素数。1742已付同p+1核的真实迹与Cartier桥，指定非零仍待。
@@ -52,4 +54,4 @@ whole必须先总合再在I内/p；Ny+δD全行同一Fp数字，D0须Ny0。1718 
 
 新R1745三Cartier共同零探针已请求：scripts/three_cartier_readers.py、ci/three-cartier-readers-request.json，47≤p≤1100且p≡11mod12，待run/实际日志；非旧Gauss/whole重跑，只作有限证据。
 
-root独占main，非快进按最新头/规则立即续推；1680重复撤出。1742已成文、1743留global，1745三有限读数接续。下一真实pull12:22请求已发、≤12:41:09；所有结论完成即单推，O0–O6全OPEN，持续研究。
+root独占main，非快进按最新头/规则立即续推；1680重复撤出。1742/1745已成文、1743留global，三有限读数继续真排零。下一真实pull12:22请求已发、≤12:41:09；所有结论完成即单推，O0–O6全OPEN，持续研究。
