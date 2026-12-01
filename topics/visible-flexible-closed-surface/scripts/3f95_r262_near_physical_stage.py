@@ -1,5 +1,8 @@
 """Split complete Green pricing from field evaluation at an authenticated disk boundary."""
 import argparse
+import gc
+import mmap
+import os
 import hashlib
 import importlib
 import json
@@ -8,6 +11,16 @@ from types import SimpleNamespace
 
 import numpy as np
 from scipy.sparse import csr_matrix
+
+
+def release_mapped_inputs(grids):
+    # The full Jacobian and inverse have already been built. The independent
+    # nonlinear phase will reopen the physical fields in its own process.
+    for grid in grids:
+        for value in vars(grid).values():
+            if isinstance(value,np.memmap) and hasattr(value._mmap,'madvise'):
+                value._mmap.madvise(mmap.MADV_DONTNEED)
+    gc.collect()
 
 
 def digest(path):
@@ -46,9 +59,15 @@ def produce(folder, C, contacts, jac, newton, scale, inverse, bias, soft, nmetri
     for key, array in arrays.items():
         path = folder / (key+'.npy')
         temp = path.with_suffix('.partial')
-        with temp.open('wb') as f: np.save(f,array,allow_pickle=False)
+        with temp.open('wb') as f:
+            np.save(f,array,allow_pickle=False)
+            f.flush()
+            os.fsync(f.fileno())
         temp.replace(path)
         hashes[key]=digest(path)
+        if hasattr(os,'posix_fadvise'):
+            with path.open('rb') as f:
+                os.posix_fadvise(f.fileno(),0,0,os.POSIX_FADV_DONTNEED)
     manifest=dict(schema=1,hashes=hashes,identity=s.identity(),field=C.R.sha(contacts.c),
                   grid=signature,old=old,ceiling=ceiling,exchange=int(exchange),
                   shape=list(contacts.c.shape),matrix=list(jac.shape),nmetric=int(nmetric),

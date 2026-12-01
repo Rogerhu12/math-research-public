@@ -151,8 +151,13 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
             jac = compact.assemble([(row, factor) for row, _, factor in entries], contacts.c.size)
             resource_event('near-metric-complete-sparse-rows', rows=jac.shape[0], columns=jac.shape[1], nnz=jac.nnz)
         if stage and physical_stage[0]=='produce':
+            biases=[bias for _,bias,_ in entries]
+            del entries
+            contacts.metric.clear()
+            contacts.walls.clear()
+            stage.release_mapped_inputs(contacts.gs)
             stage.produce(Path(physical_stage[1]),C,contacts,jac,newton,scale,inverse,
-                          [bias for _,bias,_ in entries],soft,nmetric,old,retained,
+                          biases,soft,nmetric,old,retained,
                           mean_module.grid_signature(contacts.gs),ceiling,exchange)
             raise SystemExit(0)
         bank = pricing.BANK.ImplicitGreen(C,inverse,jac,contacts.c,scale,1.,nmetric,
