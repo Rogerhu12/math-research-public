@@ -1,0 +1,94 @@
+{
+  "parameters": {
+    "version": "strictsum2-entire-AH-four-minors-two-true-moments-S48-v1",
+    "coefficientRing": "QQ[w,nu]",
+    "fixedK": "same 6 by 6 K0, ascending quintic coefficient basis",
+    "rawOrder": [
+      "M012",
+      "M013",
+      "M023",
+      "M123",
+      "NK",
+      "NQ"
+    ],
+    "supportOrder": [
+      "w",
+      "bw",
+      "Delta",
+      "Knum",
+      "rhoNumerator",
+      "C1hat",
+      "quadraticDiscriminantNumerator",
+      "trueMomentHankelNumerator",
+      "quarticDiscriminantResultant",
+      "allFourKValueResultant"
+    ],
+    "target": "the actual product of all ten supports, to power 48",
+    "power": 48,
+    "AHLengthBound": 48,
+    "algorithm": [
+      "all six original polynomials formed before any ideal computation",
+      "all ten actual polynomial support factors formed",
+      "fixed graded-lex Buchberger for all four AH minors",
+      "full final S-pair verification and all four generator reductions",
+      "entire standard-monomial AH basis, no field or component selection",
+      "all two-times-d true-source multiplication columns formed first",
+      "all columns scanned by exact QQ Gaussian elimination",
+      "one S^48 target, ordinary actual-expression DAG, all six labels",
+      "full residual quotient multiplication by w and nu"
+    ],
+    "monomialOrder": "graded lex: compare (total degree, nu exponent, w exponent)",
+    "seconds": 900,
+    "memoryBytes": 6442450944,
+    "outerSeconds": 960,
+    "stdin": "not read; all parameters are fixed here",
+    "excludedOldEntrypoints": [
+      "3897/general-six",
+      "3971",
+      "3988",
+      "4049/S960",
+      "4075/three-plus-two",
+      "4123/wholeQQn-PID",
+      "4231/four-fifth-power-Hankel-one",
+      "4267/J0-three-pure-S15",
+      "all other resource-frozen targets"
+    ]
+  },
+  "proofPins": {
+    "full48": "50ac4c2c0aa2778eecbfdc6286973666e66e127e",
+    "twoTrueMomentsAndWholeXiRecovery": "399731b5d7db3d8fcbaeb73ae96d57689e991d59",
+    "trueFourKAndAllRemainingSources": "74ffa8f0790dc3e94021f552ab2a7d62a4de7994",
+    "sixOriginalMoments": "0b194b04e817516b93cac9265ffe626e4698aa9f"
+  },
+  "source": {
+    "blob": "f5207c1c8bf6692328811044830822fcf5e8e1c5",
+    "bytes": 41049,
+    "newlines": 1106,
+    "sha256": "9e1b502dc4afbfdfa209d8629d054d763e5370d59dabe84907cbc5321af0925d"
+  },
+  "transport": {
+    "stdinRequired": false,
+    "parametersAreLiteralInSource": true,
+    "workflow": "root registers a separate mathematical FIRST; never run in a pure-text publisher",
+    "candidateStem": "r150-strictsum2-entire-ah-four-minors-two-moments-s48-first-8542"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "apiSource": "81d9682b5c8718196741ac79f3cfd450c433b72f; only previously successful polynomial API prefix",
+    "apiProbe": false
+  },
+  "payload": {
+    "stdoutMaximumBytes": 65536,
+    "coefficientPayloadExported": false,
+    "fullOrdinaryDAG": "RAM, lossless canonical hash; every QQ division/span edge verified",
+    "expandedFinalTarget": false
+  },
+  "state": {
+    "registered": false,
+    "executions": 0,
+    "imports": 0,
+    "astRuns": 0,
+    "pilots": 0
+  }
+}

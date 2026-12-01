@@ -1,0 +1,49 @@
+{
+  "number": 4283,
+  "message": "ISP register complete new six-source entire AH S48 FIRST input without executing old targets",
+  "archiveLog": "notes/2026-12-01-log-before-entire-AH-six-source-FIRST-4283-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4283 strictsum2新全四AH+真EK/EQ六源S48输入完整登记（900s/6GiB/外960），未执行；AH48全2d列/六ordinary父/真实支持和DEN全保。4279原固定tau≤1728与全部余物理源续。4282 Xi共同M0非零Δ(A)≤300、纯位置QQ≤3600，权/PN/mean仍开；4281纠p0迹Z₂=κQ_A,2/规范9240，新高源未执行。旧成功/冻尾不播，ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，19:20再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:45:26真pull/reade6db6898491c7416d7da6745fb3a86d25af5d826，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1845-8542.json)。GitHub19:10/19:16限流退避，19:26恢复；新六源输入0执行。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4279严格总和二",
+      "**4283严格总和二共同RNC一次头全J的新六源S48唯一输入已完整登记，尚未执行；原图未排空。** [完整598行输入与普通返回定义](notes/2026-12-01-strictsum2-entire-AH-four-minors-two-moments-S48-FIRST-input-8542.md)固定同QQ[w,ν]的全四AH子式加真EK/EQ正清分子，十个原已付支持的真实乘积S只请求S48；数学总900s/6GiB/外960，不读stdin，不pilot或重启。所有六RAW与十支持先成，完整四AH的带原标签GB/全S对，全d≤48基后全2d列先成再全扫；真实S及其规范差、六标签/实际DEN正乘/原余商留有限DAG，零AH另返真实1，余商全乘法矩阵和nil保。输入依据[4279完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)：原Delta递推、eta_k、rho、真实两根分离、C4的全前四矩费用及cj·gphys′的三rest原逆给i=−C0/C1；EQ/EK正反逐条保全部六矩。原四minor AH≤48、rest6/权2/eta3给同固定tau≤1728；四K/P6/H/四mean/28-FbarZ/Γ/raw尺度及全支持继续同点。非成员或资源边界只登记准确未返尾，不更换目标续跑。4232/4268等成功及旧冻结不播；当前数学执行0。"
+    ]
+  ],
+  "logLines": [
+    "4283仅登记完整新FIRST输入，不刊计算结果：source1106行/JSON94行/input598行/launcher397行；六RAW=全四AH子式+两实际高矩正清NK/NQ，完整十原支持，固定唯一真实S48。",
+    "先完整QQ[w,nu]带六原标签GB、全S对与全standard basis d≤48，再全2d列先成全扫；实际S与规范差完整DAG/原DEN正乘、零AH单独真实1及残余全乘法矩阵均列全。900s/6GiB/外960，0实际执行。",
+    "将新增课题外独立.github/workflows/isp-8542-strictsum2-entire-ah-four-minors-two-moments-s48-first-20261201.yml仅供本次数学，固定Python3.12.14/python-flint0.9.0、真实partial pull/两README、run_attempt1；source不进纯文本publisher，无旧入口重播。",
+    "近100KB本题log先完整快照并保归档链，当前仅留最近10轮后续追加。限流期间继续纯推并保全部完整稿，恢复后逐条真实pull/检查/推送；普通Hilbert ISP未解。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-entire-AH-four-minors-two-moments-S48-FIRST-8542.py",
+      "blob": "f5207c1c8bf6692328811044830822fcf5e8e1c5",
+      "sha256": "9e1b502dc4afbfdfa209d8629d054d763e5370d59dabe84907cbc5321af0925d"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-entire-AH-four-minors-two-moments-S48-FIRST-input-8542.json",
+      "blob": "f2748f7c31cfcc5d5317934b74d1550812a96857",
+      "sha256": "03272f671d136b27d35b131bb4a1c3cdd605e0324d2744a71d4929b6a6770827"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-entire-AH-four-minors-two-moments-S48-FIRST-input-8542.md",
+      "blob": "cf8786ba4cea267e7845d4322e268f1f5ebfef5a",
+      "sha256": "410f47e605c79b9666622ca67cf0715028103371c1595badc0dc4844ad0caf67"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-entire-AH-four-minors-two-moments-S48-FIRST-launcher-8542.py",
+      "blob": "6ed633e2a9f5b726faaf521a32867742efca6861",
+      "sha256": "cadb698766a30e3e7511569ec8b05d4a604458ff7c3ca7f9f13c18120023e98b"
+    }
+  ]
+}
