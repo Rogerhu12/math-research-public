@@ -36,7 +36,10 @@ def main():
     for record in (old,gram):
         if (record['parent'],record['reference_archive'],record['metric'])!=ids:
             raise ValueError('different native source or reference')
-    if old.get('corrected_archive') is not None and old.get('physical')!=physical['base']:
+    if old.get('corrected_archive') is None:
+        if family.base.cap!=1.069 or family.base.outside!=1.17 or family.base.identity['height_signs']!=[1,-1]:
+            raise ValueError('uncorrected point uses the fixed original rotational cap')
+    elif old.get('physical')!=physical['base']:
         raise ValueError('different previous corrected physical family')
     if not (gram['whole'] and gram['history'][-1]['paid']=='4' and gram['history'][-1]['unpaid']==0 and
             gram['upper']<old['lower'] and gram['physical']==physical['base'] and
