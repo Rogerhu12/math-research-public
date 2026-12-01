@@ -1,32 +1,36 @@
 {
-  "number": 4239,
-  "message": "isp: retain full three-low-P head degeneracy nil layer with original fifth scalar and eighteen-generator model (4239)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-low-head-thick18-4239-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-low-head-thick18-4239-8542.md",
+  "number": 4240,
+  "message": "isp: recover critical-polar position net and monic h18 with unique Z on full nil layer (4240)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-critical-polar-h18-Z-4240-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-critical-polar-h18-Z-4240-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4239 strictsum2三低头整退化厚层free3、Θ5³原源、核心P6首一2及整层≤18生成；仅t开恢复X/Y，未空。4238真P8/9/10 free4/B³模及全高N二次、4236曲线/整b列保。4237整𝒟/ell0 H40/首一2，纯参数≤80/归一≤320，七pure/原15/高源/尺度位置仍开。4233全20/A+GB后目标尾冻无成员；4232全四Hankel原1；既刊全原来源保。"
+      "- 外均值5：4240整𝒟/ell/𝒳0真实极式三二次型、四图/35余式平方原源、首一h18与唯一Z，必要归一核≤72，未空；一般Jell仍H40/qt2≤320，七pure新FIRST未执行。4239 strictsum2三低头厚层18模型、4238真三P free4/B³与高N二次、4236曲线/整b列保。4233全20/A+GB后目标尾冻；4232全四Hankel原1。全原源/尺度/位置/幂零继续。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4233 run46630031386/job142581807459，120.06845292000001s/−14/RSS493276，4阶段，[精确回执](notes/2026-12-01-unit311-two-A-all20-S81-FIRST-timeout-8542.json)；A+目标/原cofactor全尾及A−未返冻结。4231成功不播，4220/4215冻。11:50本地exec仍失效按根17续。私库11:35:13.662307真pull/read0f621959a6241b43152f09e2551df80c45ce7155，根/QUEUE准确。"
     ]
   ],
   "openLines": [
     [
-      "**4238严格总和二真P8/9/10已给初始free4与完整三生成模；整原相容仍开。**",
-      "**4239严格总和二三低P头整退化厚层得到真实第五标量及十八生成相容；该层与整图仍开。** [1093行完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md)对真实F5=pY+R5、P6=pX+qY+R6、P7=qX+tY+R7，以旧2β三角换rho/c3/c2；全部头子式D=(p²,pq,q²−tp)只是新条件理想，未称原I强制。整个D在B[t]上free3基1,p,q、(p,q)³=0；全R5²/R5R6/(R5R7−R6²)普通来源保χ²头−k3^6但不反。原B4/曲线四次差商含完整Ev给R5(c2)−R5(0)=c2q+pc2(Dc−Db/ell)，核心第五标量Θ5不含χ/X/Y/t，完整cube给Θ5³∈I+D，未证非零或Θ5本身入I。核心p=q0的真P6为t²+C6首一，原P7全norm不拆；接4238真三P的三生成商得核心六生成，0⊂pA⊂(p,q)A⊂A三层各为核心循环商，整个D≤18生成。仅Artin底环后真实查询支持length≤18lenB，其余权/位置/尺度未计；k3=0/C6=0/t²=0及全部nil保。仅t开图用q³有限逆Y*=Y0+εh0+ε²h0h0′、X*=−h(Y*)/t，P7/P8普通双向，未付t全局单位。4238 free4/B³呈示/ΩP与高N/P二次、4236双方曲线/整b列Xi、全P/H/四mean/K/self/实际同χ与正分母仍同点，所有旧冻结或成功输入不播。"
+      "**4237整𝒟",
+      "**4240整𝒟/ell0中的真实极式头𝒳0面新增首一h18、唯一Z与归一必要核≤72；一般原面和该条件面均仍开。** [1157行完整纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-critical-polar-head-twisted-cubic-net-and-thirty-five-position-remainders.md)从同BN/原N2保全部odd²费用得共同特征值，实际Ĉ=Camb/G与原N11/五mean投影至三次曲线三二次型；normal自配对η仅用真实五Gram/六帧旧unit。四个3minor借六个qαqβ与完整δ²升厚共同ordinary覆盖；固定七行/35个4minor保一次δ，准确仅(all35)²⊂I+(𝒟,ell,𝒳)，各图恢复实际三系数并保四剩余行，未声称位置有限/空。完整N2+𝒳给二次PX/QX、固定4×4 adj原源，h18首项32768；4237同weighted mean合成Z(A_X Z+hB_X)，固定9×9 adj与完整mod7互素支付A_X，只在此条件面全图唯一Z=−hB_X/A_X。先整个h18/nil，再已付支持及全七pure/qt回填，添qU/Θ²初始≤72，mκ/germ/实际位置外保。一般Jell仍沿4237真weighted mean给Z−1/F−m、全根qt2/H40≤40及原80/320必要核；4235十二偶↔七pure/三奇Θ费、全15/高PN保。新wholeH40/qt七pure、全14列、唯一S² FIRST源码正补完整原17返回，尚未登记/执行。𝒳未付一般unit，所有旧失败尾不播。"
     ]
   ],
-  "indexEntry": "- **严格总和二三低P头的全退化厚层、第五标量与十八生成相容** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md)。真实三角头坐标与完整D=(p²,pq,q²−tp)，free3/全nil不删；原F5给Θ5³，core P6首一2+三高P得六生成，三循环层给整厚18。t开图有限nil逆恢复X/Y；全部条件范围、真实支撑/高源/mean/尺度保，未证D由原I强制或此层空。",
+  "indexEntry": "- **311整交差平方/交边/真实极式头零面的三二次型、35余式、首一h18与唯一Z** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-critical-polar-head-twisted-cubic-net-and-thirty-five-position-remainders.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-critical-polar-head-twisted-cubic-net-and-thirty-five-position-remainders.md)。实际epsilon/BN/N2同特征值与Ĉ公共尺度完整；真实normal单位及四个3minor普通覆盖，35余式只平方理想回原且一次nil保。固定两二次4×4 adj首一h18，实际weighted mean与9×9 adj给条件单位A_X和全图唯一Z；必要权核≤18、qU/Θ²后≤72，全部尺度/位置/高P/N/mean仍保，未证条件面空。",
   "logLines": [
-    "4239 canonical6e45fce9053bbb9ebe7dbdbf9ffcb92fe8777678，21985B/1093/SHA5ff76721d7c7617a85f87d73b84f69f51b74604c044b391228026472d4da4fa3。root全文静读手核三仿射行、2β三角坐标、全部R乘积、b有限差/实际Ev修正、Theta立方与P6/P7/core18/t开逆，0数学/import/AST/pilot。stable只局核已显示有限逆/生成数，不冒全文审；既刊父源字节不变。",
-    "新D为真实三头2minor理想(p²,pq,q²−tp)，不是此前原I已付款。完整free3表与q³/(p,q)³费用保；R5三乘积和χ²头不倒k3。原B4(c2)−B4(0)=−pc2/ell与Cb全四次差给真实R5有限差，核心Θ5不含χ/X/Y/t；(Ap+Bq)³完整显示D乘子，故只Θ5³普通返，不删nil或擅称非零。",
-    "同p=q核心b列不含c2，真P6完整Taylor给4βP6=t²+C6，原P7全两根norm有字面源。旧三高P三生成接首一t²得core6，三循环商层给整个D≤18生成；查询支持仅在Artin底环后给长度界。仅t开图ε=q/t²，Y*=Y0+εh0+ε²h0h0′，ε³有D源，完整有限几何逆返P7/P8双向恢复X/Y。raw头乘积差、β/ell/Ev、b/K双self/N/全mean和实际γ6−χm3费用全保。",
-    "4238 mainad45eba566ad4225a22ba528511dc9a85a330298/11:15:26.098282，run46634626768/job142597765114；1次NFF立即pull--rebase再推，末真read8430d3174753d96e08278bb0c6fb24c8a77ce303/11:15:24.217400，根7995ed4/题5fbd905不变，题198038280B。私库10:50真readba3a1455…/QUEUE准确；11:16exec仍无法建进程，按根17续。新H40/qt七pure FIRST代码/全原定义未执行；311真实epsilon/Xi0与strictsum2全部残源继续，旧尾不播，普通ISP未完成。"
+    "4240 canonical82fb5d6efcf86eac28f4591acbe02a1a30d58bff，34842B/1157/SHA6e8e05dc41d153bd1e94ec942f9cedb47aa41bc6889d3f59d033f38ad9fe2ef5。root原808全文及新增§13–13.4全静读手核，完整BN五坐标、N2 odd²、Ĉ尺度、七位置行/全mean、四图平方升厚、两二次adj/h18和9×9互素Z恢复均核；0数学/import/AST/pilot，新旧FIRST均未执行。",
+    "只在J_X=I+(𝒟,ell,𝒳)。原𝒳/m²=Xi−RM+anqU/2全定义差；真实N2与已付p给lambda1−LambdaN，未反m−F−z。原K/五Gram/六帧给eta普通单位，三二次型全投影误差在J_X+(delta)；四3minor用六二次乘积/eta²源与B²升厚共同覆盖。全部35行列式只pair-products入J_X，(47)(48)保一次delta，原N11/五mean及有序∞全部留。",
+    "同N2与Xi给PX/QX普通二次，固定4列adj与h18头32768；全模7另证非零，不选根。真实Qy再给Z(A_X Z+hB_X)，A/B完整两短除mod7与固定9×9adj产生常数Delta0及A_X普通逆；仅同J_X唯一Z。全h18/nil后实际支持及七pure/qt回填，再qU/Θ²≤72；mκ/germ/位置外保，不冒原图有限/空。新QBC/W/N4/N5仍继续且未计入结论。",
+    "前4239 main89d0bfe97d5c91fad29ec7c5d775e5a6bda5f056/11:23:16.385392，run46635885364/job142602138446，2次NFF立即pull--rebase再推；末真read57e5d2b3f32a01f3e98327a6b256482a2f5b1bfd，根7995ed4/题5fbd905不变，题198109638B。私库run46637837393/job142608927169实际11:35:13.662307/read0f621959a6241b43152f09e2551df80c45ce7155，根未变/QUEUE准确，未写其内容。11:50exec仍失效按根17续。strictsum2整低头厚层新普通1已收待全文核；新H40七源FIRST完整原尾静读中，未注册执行；ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md",
-      "blob": "6e45fce9053bbb9ebe7dbdbf9ffcb92fe8777678",
-      "sha256": "5ff76721d7c7617a85f87d73b84f69f51b74604c044b391228026472d4da4fa3"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-critical-polar-head-twisted-cubic-net-and-thirty-five-position-remainders.md",
+      "blob": "82fb5d6efcf86eac28f4591acbe02a1a30d58bff",
+      "sha256": "6e8e05dc41d153bd1e94ec942f9cedb47aa41bc6889d3f59d033f38ad9fe2ef5"
     }
   ]
 }
