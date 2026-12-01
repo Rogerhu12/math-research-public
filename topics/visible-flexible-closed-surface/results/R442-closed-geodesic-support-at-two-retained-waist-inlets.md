@@ -20,6 +20,16 @@ For opposite points \(p,-p\) with parallel tangent planes choose one unit normal
 
 A simpler bound uses the actual outward meridian tangent of positive radial projection \(a\) at \(p\) and the opposite tangent at \(-p\). Its velocity projection for time \(s\) is at least \(a-Ks\). Integrating to \(a/K\) at both points gives \(KD\ge 2K|p|+a^2\). These estimates only use the two retained positions, their tangent planes, and a retained lower bound on curvature. The focal bound for a closed embedded surface of reach \(r\) gives \(rK\le1\). Thus \(r/D\ge0.1\) requires \(KD\le10\).
 
+
+### A two-point test for an arbitrary pair of retained tangent planes
+
+Take any retained points \(P,Q\), choose unit normals \(n,m\), and set \(Z=[-n,n]+[-m,m]\). The support function of this central parallelogram is \(h_Z(e)=|n\cdot e|+|m\cdot e|\). The first inequality gives the general estimate
+\[
+       KD\ge 2+\operatorname{dist}\bigl(k(P-Q),Z\bigr)
+       \qquad(0\le k\le K).
+\]
+For \(x=k(P-Q)\notin Z\), let \(z\) be its closest point in \(Z\) and put \(e=(x-z)/|x-z|\). The nearest-point variational inequality gives \(e\cdot z=h_Z(e)\), whence \(e\cdot x-h_Z(e)=|x-z|>0\). In particular \(e\cdot(P-Q)>0\), so replacing \(k\) by \(K\) preserves the bound. If \(x\in Z\) and \(k>0\), a unit vector orthogonal to \(\operatorname{span}\{n,m\}\) gives zero for both terms. For \(k=0\) take the sign of this perpendicular vector giving \(e\cdot(P-Q)\ge0\). This handles parallel normals and tangentially unrelated, non-antipodal points. A numerical box projection can select \(e\). A rigorous application can certify the original scalar support inequality in that fixed direction.
+
 ## 2. The R440 finite Hermite field
 
 The array SHA-256 is `bee1c044cb35078b57ba952377308f6a259f870e02d08288ad357f6e359ba8fa`. Its first cut is the exact binary64 radius \(607985949695017/1125899906842624\). At angular argument \(41(2\pi)/512\) the actual first and second forms in material direction `(-.7419292804367071, .013757656617010517)` give \(k\ge2.6329240130031093\) with the recorded binary64 lower endpoint. The certificate selects this direction by floating-point eigendecomposition and then reevaluates its literal Rayleigh quotient by outward intervals. On the opposite pair belonging to argument \(127(2\pi)/512\) it encloses \(|p|\) between 1.8914217665999 and 1.8914217666007, \(p\cdot n\) between 1.8284053425642 and 1.8284053425675, and the outgoing meridian projection between .2559712863268 and .2559712863276. Directed evaluation of the optimized support expression gives \(KD>10.04288366\). The two meridians alone give \(KD>10.02657080\).
