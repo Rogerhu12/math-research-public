@@ -1,54 +1,6 @@
 # 研究日志
 
-此前全部日志见[完整快照](notes/2026-12-01-log-before-same-C-second-column-content-recovery-4179-8542.md)及其归档链。
-
-2026-12-01 10:17 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 4169纯稿ac8c7f4e2358234ba8a10e4244014efec557045e，17296B/578换行，SHA25661dcfc6d76547c5ee77508d66ece21583ebc526aed199b39e2f2d46b45f35211；root及literature全文独立手核，geometry作者，0数学程序/import/AST/pilot。正Yg的nf′负/nw′正、活动双列两项、g′负号、Rf两最高系数、四根Lagrange及反向Sym3均核；最终仅补明P归一与修正Dw式号。
-- 先保六R真实覆盖再移动零点，K/九D/全部尺度同步；中心6、低Rf3、低Z4成全g线性13行。Z4/Z5完整代回给14↔16，反向不用四Ui逆；ΔC/Xi/raw m和−2Δmγw²归一费、共同单位/715adj原成员全保。strict唯一2+2总和二中c_new=Dw c_old，P全残差Dw·Sym15带原标签运输，30↔32；不将行数叫余维，不宣有限/空，不重报旧Q双极或degree45。
-- Ψ全3302/1269原稿已由root/geometry全文审，lit针对2054–3132审：发现最终literal pullback新单位见证未绑定父实际像，登记前修订为226bd/0f152；1–2053逐字未变，补全父witness/error/原15标签像，元数据共享容器完整去重与tuple标签类型修正，当前继续静审，0运行。unit211七原源新包a7bc/a626/e3b全文审进行，未登记，不以旧片段通过代替全包。
-- 4168实际pull/read04dc122d7152b366f0a13bb7ea3f33986000fd0f于01:54:53.486160，两README无差异；01:54:56.234638实际push95e168bb281d731ac04da0b0cebf0e3a8564ab0f。02:13本地pwd成功，首次public clone因磁盘满在网络前失败；检查本会话旧private检出clean/0未推提交后删除可恢复浅克隆并重建，未触碰他人工作；私库有效pull仍01:50:31的Actions实际记录，不把失败clone算pull。
-
-2026-12-01 10:22 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 4170首次事前登记：source226bd647d97d86f1b92f4ee345567bae4f835d28，152251B/3439换行，SHA2561cc72fc8e9eb5d229d51908d7ed7a113df9c3beb47296acc8205ee3a43b8c457；input0f15269c0a779c0c596de1f684395af5a96d669c，40946B/1323，SHA256ae2e1fd1793a7b055c4dfdb5d2da12c5a9f91364daf3885bf69a4b7cbb7bf1b7。所有中间draft为未执行静态文本，0数学程序/import/AST/pilot；正确4164 F/G是输入，未刊漏项链不使用。
-- root/geometry已全3302/1269并完整canonical差及调用路径手核，等价于全3439/1323审；lit完整2054–3132原低源尾独核。登记前补 literal pullback 的σ(U)/σ(eU)/σ(EU)及原15源/各系数像，首次触发晚于SUPPORT/CP付款，初始物理电路无paid_inverse；lossless typed共享容器各存一次且保全对象/键，label tuple仅确定类型修正。1–2053和最终流/终态逐字不变；目标、算法、次序、支持与预算不改。
-- 整15真值/8余源、全部76φ输入、全24先形成再全scan及唯一字面S³；纯支持零只合法原因子正乘，有效整域保nil/全部共轭。实际expanded ordinary base、原φ^e/全积/R/八至十五/两个monic/ξ有限差、六低当前15×15矩阵、13参数、actual旧inverse和同Gram v/u−v16源全部DAG预定。未返尾准确冻结，不以局部rank/gcd替全尾。唯一ISP-8542-20261201-unit311-equal-base-whole-Psi-entire-R-all-fields-24-columns-first，Python3.12.14/flint0.9.0，单PID总120秒/1GiB/外135，准确main登记后一次执行。
-- 4169于02:17:23.589260实际push3784036d3974460883abdd3faf25d02bd99c33d8；首推NFF即pull --rebase/read a9cfe386caf09290c9d38daca0773abd4e8303b2（02:17:21.506422，两规则无差异），第2推成功。本地浅partial clone恢复，公库02:21:01.270091 pull/read8a2dacbcab8ff0528e50d7e7c72a2df659236071两规则无差异，私库02:21:03.357644 pull/readff217ff74b4b8ba8dc7819542e61687fea50e05c规则不变/QUEUE准确/clean；仅小元数据进公库，私库全文/内容不外移。
-
-2026-12-01 10:31 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 4171完整纯稿a7bc08fe69c00eac3c60346d84794670d82601ac，19201B/564，SHA256edd25e0b039a5000e1cddd1649545294d55791ff43ad124fc2a517037991867d；sourcea626418a6aa345c533f3d5959181e17f593961b2，41880B/1165，SHA2560126d4f48efd80ac3c488d2af497c12d14d4839c19abed801591e74762953bd5；inpute3b30c78b06228c1d30024ba09397477861d538c，18731B/447，SHA25645816fce46fad7e67f0189010da6d349055baab2088754ed6941fd5240fb2e38。root/stable两人全三件静读独核，作者literature，0程序/import/AST/pilot/预因式，原字节未改。
-- 原KM差商−2b²VΔ、LM与未平方HB线性行、ν旧单位付款、N0/Nϑ/Nv全部HB项、e/W与第三N反回逐手推；同4D Dtilde保真实dual与全mean二次交项，不给R/S添mean。p18=(α/c)Lpos+Φt18字面首一及P0反向同Φ理想，纯支持整gcd/全部重数；≤72只是同一新输入常数核，不另报微小度界，不迁物理K/位置/尺度。
-- 七源/十原标签全齐才有限消元；gcd(p18,S0^18)完整重数、全相位系数逆Phi余商、a2Qmon正清一次、全7×(1,α)t^iβ^j列及每个cofactor，固定36步S1/全RREF/唯一外目标a2S0^18S1^36。mixed=BQH+a2C与P18→P0/最后十未约原标签的全部Phi交项有限DAG保；系数payload只RAM。唯一ISP-8542-20261201-unit211-whole-phi-zero-seven-original-p18-beta2-fixed-target-first，Python3.12.14/flint0.9.0、120s/1GiB/外135含全部导入/形成/输出，准确main登记后一次，不预测结果、不重启旧尾。
-- 4170登记main466d980b88e0cecb94897a7e9f733821ffd21eca已由本地git证在origin/main且source/input完整SHA相符；登记pull/read8b57768a00ccce7a171e183ef1d27930d5d9c040于02:22:47.108880。run46560598931/job142346774008/attempt1已完成，实际数学退出/最终尾仍待日志：大日志MCP两次transport closed；CLI REST返回core额度0、reset02:37:17，尊重额度且不重跑数学。02:28:29.422782本地真pull/readdcb61a9f1e5dcd96d818cb935cc2de088151952e，两README无差异；把这些已读提交保本条小回执。
-
-2026-12-01 10:41 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 4172只登记4171唯一真实结果及冻结，无新数学执行。main72ee28e46e68d1aa88875e5110501d0c0fd94582，run46561771349/job142350737345/attempt1；02:32:10.087183→02:33:29.718484，79.63117359799992秒，return−6(SIGABRT)，externalTimeout=false，RSS1025560KiB，stderr0。source/input与4171已登记SHA准确；未返回具体错误位置，不以接近内存上限猜实现原因。
-- 六真实记录：11.512s全7源/10原标签/54身份；11.516s真实p18/支持；39.658s全重数bad2/good16，27Euclid边/2返回/29系数逆；39.689s整相位32/QQ64；52.609s全448列和448短除边。完整stdout3242B/SHA256c4d34c66622ba56efa66c91adc0b554b33136f06339aefe82208e490210e7390。只保计数/profile/hash和小回执，不存系数payload。
-- 固定36步S1^36、全RREF秩及成员/非成员、九标签ordinary及最后十未约原源终端均未完整返，全部冻结；末checkpoint后具体做到哪步未知。没有FINAL，原HB/markedΦ0图未闭，纯七源证明仍保；不改算法/目标/资源或从448列续尾，不借未识别的实现错误重启。继续不同原输入。
-- 4171出版pull/read5d9603c07383e0fadbe9fd6984c5cfa70709614e于02:31:56.513589，02:31:59.904465实际push72ee28e46e68d1aa88875e5110501d0c0fd94582；执行前02:32:09.927442又实际pull/read同main，两README无差异。4170大日志接口仍待原回执，只读恢复不重跑；root/lit已完整审新不等基边635纯稿，下一继续新原方程，未付款Δ全球。
-
-2026-12-01 10:53 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 4173刊新一般311不等非零基边纯证明1a017ad5a62b261bcbdd01492a5f1ed74cc11035，17619B/635换行，SHA2563528a4797d9ceb37c95b9cf9d2f5fe8c4e6e42da875ccba212a45e66c5d2bd04。root与literature逐行全核；三minor/余项、六低源双向、所有九D系数和自由二次交理想均保原标签与厚度，0程序/import/AST/pilot；Δ在本稿仍明确是条件旧逆。
-- 新增W³的P0费三minor覆盖；BT/CT两源反回，T M=s0I与M T=s0I−ρnᵀ给全odd恢复；四次代换移动完整D/trace/F，κ^e Oi=Ai+𝒟Bi的九行与J∩C=(九行,𝒟Ψ)准确。N2的两半q0X1以及simple τ(TB D TB)全部交项保；不迁旧freeF核界，不把𝒟0化成δ0。
-- 另一个未刊纯head单位候选已被root手算反例否定，作者撤回：u1/v2/b=c1/2/m=F3/2/ell4给z0/V1/H−1、α1/2/β0、w00/r01/n01/2/q00，P0=Ψ=所有九D头0；AEB=AEC−2及APB−1/2，故不是原图点。遗漏项为oddN的bcℓu/2；已审1a017完全不含此候选。继续带真实偶源的不同闭面。
-- 4170原实际日志现全取回：run46560598931/job142346774008/attempt1，33.091377805s/0/RSS794096KiB，5因子原幂和43全部闭，UF²S^47/原16标签终端；2014分块98946568B/SHAf91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7连续且END/FINAL一致。只读日志两次误累积stage分块的OOM未调用数学，未重跑。正式等边普通全排除/Δ全球付款另作全稿审；4171所有未返尾仍冻。 本次纯出版第一次因manifest结果文件漏课题路径前缀在写入前被安全校验拒绝，主线未变、无数学调用；只补正确路径后出版。 02:49:47只读提交556aa2f54b4a10c8a2b410608d2a242368d543a4两规则未变，拒绝回执保notes。本次helper workflow仅加读取已存在4170日志的元数据步骤和actions:read权限，无研究源导入/执行；课题外workflow改动在此登记。
-
-2026-12-01 10:57 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 4174刊同marked∞、同λ′九c的真P16纯压缩：efb247da3c531a103dc7495ded7b409ecec52a21，19608B/637换行/SHA2561d6bca33dfe461d52ee33ecc1ffeb2c732409ae49c7fc78dbb309d009efde35f。root全文旧502+完整增强差、literature全文及新增42–49独审；0程序/import/AST/pilot，不新增FIRST，不改旧冻结尾。
-- 仅唯一2+2半权/ΣUi−4m整面，Q十次头以原总和二和旧同块差完整付εq，六步q^6 F15=Q L#+R#无头逆且保nil。原P/EP、ΔC−Xi、原u尺度误差给全six-vector和ten-remainder双向；旧unit有限幂差消q^6u，完整P16↔十四无辅助C值+两same-C mixed行。
-- 新增真实hEᵀC°h1=u°和2×2 det=−u°²，辅助行保e11d22−2u°e12−e12²；六方向对偶反回、tE及HE普通见证无新minor/分支。裸14必要行必须另含self/block两真行；18仿射C行+14值不付独立/维数/空，不迁一般四权。
-- 4173正确路径出版已02:53:12.878521推10a428db84eeb0d13b5d9d3c3fb276355a8f08a8，run46564405614/job142359629734；02:53:09.368563真实pull/read02f803865c7efa82a9a2861c21a88e619ea8c5b4两README无差异。附纯只读4170元数据：5因子度1/1/1/5/20、原幂4/15/22/1/1，整R66；591539容器/991843表达式/6817叶/61外profile与56paid逆/2实际同态的引用错误0。研究执行0，成功源未重跑；正式原等边排除稿另审。
-
-2026-12-01 11:01 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 4175刊4170实际完整成功的全原理想接回：final073845d324e06cf6a0f88ea38f423d6d37543371，25812B/735换行/SHA256ee7a70588db426685147ac755659f87923bbc828b07d1d122b10fd64e0726e9d；root全文/geometry独立全文，附有界receipt609a1040a49fda94d6a11817a2a8ddea80264b16共85239B，保原run/source/input/SHA/25阶段和结构索引。正文(1)–(53)全部同原厚度，无新数学执行。
-- 唯一4170为main466d980b88e0cecb94897a7e9f733821ffd21eca/run46560598931/job142346774008/attempt1，02:22:59.102344→02:23:32.240677，33.091377805s/0/RSS794096KiB/stderr0。实际R66/45terms/cfac−911571542599532544，全因子度1/1/1/5/20原幂4/15/22/1/1，前3完整支持块+后2全24列/扫描rank3、唯一S³成员；432模数/8逆/两expanded base全返。
-- 最终目标保UF²S47之外的UR、U8、actualDEN、两首一与ξ误差、六低源15×15标签、实际trace/D/F、两个同态/16逆binding、真v尺度和u−v第16标签及字面分母正清；target988308由全部实际旧单位有限乘积/幂差付1，故1∈I15+(u−v)，4136既有u/v和本次Δ允许全剩余不等图。只迁完整证书，m/g/h/e/δ/L等仍等边scope，不称全311或ISP完。
-- 全部2014块98946568B/SHAf91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7与END/FINAL一致；纯日志读器检查591539容器/991843表达式/6817叶/61外profile、全部拓扑和单位/同态引用0错误，未代数重算。4174已02:57:18.019492推42f3b549952e96e8b1da65f36b7ea70287770c61，真实pull/readf69e8ebec714137cda076faf8f0dd9b057591c38于02:57:15.226618两规则不变。等边各旧子面不再待算，4171/其它失败原尾仍冻，接新一般输入。
-
-2026-12-01 11:06 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 4176刊新的一般(mraw,p)共同原面排除：final8a9c6343c202399aaa9ced157dbe74827ca84d4a，13154B/406换行/SHA25669b7f5efff306c900e91ba6d8b40e7b0c4ebb8f8bb59cd81c3d318c20c3c47b4。root/geometry全文独审；相对a3c65仅改第36行时态，数学(1)–(40)逐字不动、逆替换返旧稿。0程序/import/AST/pilot，不依4170或新不等模型。
-- 旧等边m0的1∈(I,mraw,u−v)完整证书付共同面Δ，4136付全u/v并同Gram u1；P0带未取m/p商费用恢复v=−1/c=b。完整N1保bcℓ交项，bκq的四原源式及κ²s=2aF−4N0、全射影(p,q,s)旧证付当前面a/F；原P1/E1给q/w/r/ν0，完整P2而非省略T1二阶项给S=F+bℓ/2。
-- 最终五真实行/D矩阵/d及同F全核：κE2=8F²+b(4b−1)，PB−PC=(4b−1)/4−6F²/b，字面组合32F²给共同原J中的1。§8五阶段全部trace/D/F随动，实际旧新逆及32(F−Fσ)(F+Fσ)费用正回；不选曲率点、不倒b−1/4，不借单边w/p或等边内部单位。
-- 4175已03:01:21.724792推b63864d1c6b2345cdf933b3d1eecba4aa33472db，run46565418715/job142362987751；真实pull/read71d7fab7a19275b4c4cbedfd9b3da09a99a8cef0于03:01:17.731496，两README无差异。新(mraw,p)只给共同覆盖，不能拆成全图单头；m0真mean/N1余源及p0物理几何继续。四邻真实I3(G)三位置头稿正独审；所有成功源不重播、旧失败尾不重开。
+此前全部日志见[完整快照](notes/2026-12-01-log-before-strict-sum2-sixpoint-thick-CRT-4187-8542.md)及其归档链。
 
 2026-12-01 11:18 Asia/Taipei｜Astra-ISP-8542378f-20261127
 - 4177刊四邻真实Gram三minor与三位置头共同覆盖，final5f2f4c38afc8291dad4571dfba3e0a6f8490bdbe，19588B/512换行/SHAcfafaa02e7e26195aae6395751dd4c4fe965d1c70cb122a4de89045b7e5f6a1e。root/geometry全文独审；旧7239fd87的两行文字修正已经逐字差核，公式1–42不变：普遍六矩阵只置前四活动对角零，补列e4自项任意。0数学执行/FIRST。
@@ -109,3 +61,9 @@
 - 四真实y最高头经81s²字面普通组合给yEB/yEC/PB/PC的首一y3，未把最高系数当原方程；三真源A=d_t cEB、B=d_t(EC+t³EB)、N=d_tκN2/c完整保N(T1)与−2pε。双次数2,2/1,2/2,2，d_t=t4(t+1)4清全部旧分母。t2模7的全P1×P1包括c0、c∞、y∞，完整detH及cross缺陷、两短除排共同点，非只查七个有限域点。
 - 固定twist(4,3)给6+8+6=20列，K3 O(-1,-3)、K2含O(*,-1)全上同调0，故同一20×20行列式在模7t2非零；全部adj原源乘子保，无选列或新头逆。全t次数11/14/17给degR_X≤280，R_X(2)非零和真实BC/同尺度运输闭t2/t半；K=t²+t+1的完整余式及有理共轭norm再闭整个K0。六步当前源矩阵、X/N1/q3、原u规范全回，ν²不改ν0，280只纯t，c/κ/位置及全部原余源仍开。
 - 4185实际pull/read1ef105c76d2ce8f5a5af327ae99079a9755ab121于04:27:04.617833，两README无差异；首推e3c97be48592a7880d743fc9884832934c1ad2e9于04:27:07.927581成功，run46575805560/job142397859486。4184全七J零成功不播，所有旧冻尾保。继续m0/X0原高N费用、pq0完整高源矛盾、q开图其余权头和strictsum2真实六点两厚CRT，ISP未完成。
+
+2026-12-01 12:36 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4187刊strictsum2平方列退化JΦ完整811行，原ecf31ccde8fc2819aaad16593ea08cef3f43ba46仅性质行标已证，最终83bb732a89fbd099efe2e2343f3ce4503df364f5，24639B/SHA25642cf52de1d310b42f4462834db73741588e278dab531fbfe33298c734d52db7d。geometry作者，root全811读并逐项手核I4/Rec、自由二层DM σ付款、三高费、全部实际逆/六点行列式、原P/H高jets、Hermite及两厚CRT。无程序/import/AST/pilot/矩阵执行，不设额外批准门。
+- 新面是I加四列(ξ²,2ξυ,υ²,k²)的I4，完整Rec双向返D。θ²−AΦ首一free2与DM1260有限整数左逆在未付AΦ处保全部费用，取常系数给σunit；高9/8/7逐次原返h4/h3/h2，再以H primitive付k3/h1。真实固定K双chart支付∞参数，r=−h0/h1可0，只得e=k(r)的e²原来源。四个xi−r完整平方误差和六实际方向frame均付；全γ/P/H移动0..3 jets及rawq/G/R/m误差一项不删。
+- Hermite真实K逆恒等式给(x,y)共同内容1而非各自unit，旧严格图Δblk=S−T=2gsc的来源和scope另核。完整N((x,x,y,y))=(x−y)(Sx−Ty)/2加e/定义误差给M²Lfr²，立方共同单位恒等式给1于(M²,Lfr²)+JΦ，故精确普通CRT。M²支支付Lfr/x/y，Lfr²支只付M；所有e/M/Lfr nil层保留，两个分支、原JΦ外秩4和实际全余源仍开放。后续继续真P1/P2及条件k′0位置，不借旧三邻E8执行。
+- 4186实际pull/read66e393e10b27b28e4c1c02ecfd7e1815a9bddfa5于04:28:50.612774，两README无差异；首推466327ec53c06dcc946a2932fe25d73bce8e3816于04:28:53.752511成功，run46576017513/job142398564084。topic193951622B/H9584/open29125。4184/4170完整成功不播，4171/其它冻尾不续；另续pq0完整高源闭合、p0q开图A0及m0X0高N，ISP仍未完成。
