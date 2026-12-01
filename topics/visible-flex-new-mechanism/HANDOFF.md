@@ -38,7 +38,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [B1原两支](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 旧46573662390/46582365525的完整q、费用和失败范围保原note；各自接下述真实末态。
 
 
-[B1双帽真1](notes/2026-12-01-r940b-one-spatial-update-from-the-two-measured-cap-poses.md) 46608362758/15468926889/1641680329225ns；稳定新1XYZ、0图，η.04459797/κτ.983404/球−3.26955e−10/两O(3)有限材.0256374×sampleD。独立大轨η5.62719/κτ1.30073/球+.0699894、有限材.3仍败，三原网及完整二帽/XYZ保档。接两真父的边界flux/中心椭球及共同可积全场，原g/F0不变；全均匀g/厚/整D材幅/像尚开。
+[B1帽姿真1→flux全场](notes/2026-12-01-r940b-one-spatial-update-from-the-two-measured-cap-poses.md) 46608362758/15468926889/1641680329225ns，稳定1XYZ/0图，η.044598/κτ.983404/有限材.0256374×sampleD；独立大轨η5.62719/κτ1.30073/球+.069989仍败。五件d2dd83收两真父，两规则的原固定g边通量/中心椭球选全SE3，旋后两一阶/协变对称二阶及curl引导一个全球C²位置，帽开邻域保全六迹；三真网/两O(3)/旧接触全读，全g/厚/整D材幅/像尚开。
 
 
 [B0真0→交叠材料全姿](notes/2026-12-01-r940b-first-two-material-potentials-and-their-horizontal-screw-metric-return.md) 46607149122/15465964731/949483845653ns，0新选；stable η.0505732/κτ.989179/有限材.008184×sampleD，探索3221另2XYZ未保。四件399f76接实际稳定全场，10/17材料盘全SO3/平移及两时间轮廓，联合三维终弦compliance后在真非线性场补弦，独立自由零种保留；52/69/97×71/107/143三网、真全极/原接触/两手性同读。全g/厚/严幅未成。
