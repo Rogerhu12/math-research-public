@@ -48,8 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-arbitrarily-deep-faithful-hall-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-deep-hall-long-selmer-polynomial-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-arbitrarily-deep-faithful-hall](results/R1082-arbitrarily-deep-faithful-mixed-hall-points-with-all-shallow-marks-retained.md)：任深p^a原完整高mixed Hall至少e−w支π阶≤p^(a−1)(w+1)，低剩余靠t处精确p^a对p^(a−1)阶排除；旧浅标长度p^(a−1)内真transverse保留。 正文8319f6b6272f6dc0a2ac7268de0ca4946fe2db6f；执行端不可用期间依根8/17以Contents小文本发表。
+[original-deep-hall-long-selmer-polynomial](results/R1082-the-bounded-degree-polynomial-of-long-selmer-classes-on-the-deep-hall-branches.md)：真同t深高支首项在长度l=p^(a−1)的同一marked Selmer中组成次数≤w+2全局多项式，矩由完整pF_hW整等式给出；至少一残项非零，未付独立或原whole Sha。 正文b45cc0a4b52c8ee1e522c294b0c0b2afcbf66fd7；执行端不可用期间依根8/17以Contents小文本发表。
