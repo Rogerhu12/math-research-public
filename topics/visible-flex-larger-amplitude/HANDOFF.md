@@ -18,7 +18,7 @@ root于2026-12-01T17:47:55.892798+00:00在公共Actions临时partial sparse clon
 
 - **Run159。** 16:48原46643373209九设计完整；04/05/09末D3为129/64/128，实际PID10057/8352/8038续算。全父/预算保，无freeze/F3，161 INACTIVE。[全producer](notes/run159-free-caps-46596944893.json)。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 6ef0ed0ca6383334bf604d6a4697ee2c6d0d6ea9
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 9e16cac105d6fdf827746ad32e971e974fb38c52
 
 - **Run161。** 原科学/十行政、264列23496系数/三精度/32256×98预算原样；等159真F3，INACTIVE，三S/A/O及全父保。[协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
