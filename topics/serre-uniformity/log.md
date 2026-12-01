@@ -123,3 +123,10 @@
 - [R1716](results/R1716-original-three-Bernardi-heights-exact-depth-two-s-and-flex-regulator.md)在原s=v_p(c)>0，按同一全域迹平均四个真flex点，逐位付N的¼log_p B、2/3常数及其余零项；真二挠σ盘给H₀=¼log_p B−a_F/(36x_F²)−2b_F/(45x_F³)+O(p^(4s))。于是H_A−H_F−H₀=a/(36x_A²)+4b/(45x_A³)+O(p^(4s))恰深2s，三个真实Bernardi值不能全零。若两原值全零，Q₈使真四方向Gram=H₀I₄非退化；各既定短式的规范不混，未推完幂矛盾。
 - global全文、O1 §§3–4重点独审，root全文终核。全域迹/平行四边形律先付，使四线平均真等于每点全球值；2处局部log2/3与判别式项相消，3处以真仿射根迫x_F极并给实际好框整性。
 - 二挠σ常数−log_p3/4与剩余项再消；g系数1/18、7/324、91/7290和三除多项式四根均值给1/36、2/45，继得2s首差。Q₈只作用真实同扭包，不移给原β或whole。R1715已单推7fb66443441a2f25faa62669439370715eeced18；O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1717 反向四切线、两个高度首差与八方向
+
+- [R1717](results/R1717-original-reverse-flex-packet-and-two-Bernardi-pairings-over-one-quadratic-field.md)把反向四flex点放到同一E₀，逐位得H₀,A的分母份额为½log_p B。s>0时H₀,A−2H₀,F=a/(36x_A²)+b/(30x_A³)+O(p^(4s))恰深2s，(H_A−H_F)−(H₀,A−H₀,F)=b/(18x_A³)+O恰深3s。原L=Q√(D_AD_F)在奇重分母分歧而H未歧，两包在同一E₀^(D_A)(HL)为相反二次本征空间；Q₈付真实八维直和及两个标量Gram。至少一四维Bernardi配对非退化；H_A=H_F时八维全部非退化。尚未推出这些高度必须为零或原指定局部失配。
+- 冻结来源dce6e4fe25ffa1d8a9d4f68ae62802e91869dc23；global全文、O1 §§2–3独审PASS，root逐系数、各局部好框及双二次作用全文终核。§1补明素于6的好约化保准确2/3挠阶，从而四横坐标差均为单位；未改结论。所有s0、同深相消和高度可退化支保留，未从Selmer、根数、复中心值推Bernardi零。
+- 最近实际pull08:30:29/ccb657fb262adb0850d292639eaea8128fc4b4b0，两README空差异，完整run46607554526/job142504103630日志已读；回执bd8c6a77c884ab98540849a3108317a8a835ee8f。下一次≤09:30:29（计划09:10）；原生08:31仍无环境，继续纸证/API。R1716先前已单推41be4160ee2f0a4eadd5809f152775dc134bd670。O0–O6全OPEN。

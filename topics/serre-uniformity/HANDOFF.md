@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：1244254e596014a6f64a0c5d04131162a60c668b**（2026-12-01 08:32:12 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：05040764a71b22b50acc5a7de46c6d969e2cbb15**（2026-12-01 08:33:15 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 08:30:29至ccb657fb262adb0850d292639eaea8128fc4b4b0，两README相对41be4160ee2f0a4eadd5809f152775dc134bd670空差异，完整实际日志已读；run46607554526/job142504103630，[回执](notes/2026-12-01-actions-rule-pull-receipt-0830.md)。13077 blobs/110731459B/无超限MD；距前次41分35秒。下一次真实pull≤09:30:29（计划09:10）。
 
@@ -27,6 +27,8 @@ R1698–1701保真LT/CEGM、五/七平滑原ray类、全部Mackey无1/f、严格
 
 ## O0：原两点与全局输入
 
+[R1717](results/R1717-original-reverse-flex-packet-and-two-Bernardi-pairings-over-one-quadratic-field.md)把反向四flex点放到同一E₀，逐位得H₀,A的分母份额为½log_p B。s>0时H₀,A−2H₀,F=a/(36x_A²)+b/(30x_A³)+O(p^(4s))恰深2s，(H_A−H_F)−(H₀,A−H₀,F)=b/(18x_A³)+O恰深3s。原L=Q√(D_AD_F)在奇重分母分歧而H未歧，两包在同一E₀^(D_A)(HL)为相反二次本征空间；Q₈付真实八维直和及两个标量Gram。至少一四维Bernardi配对非退化；H_A=H_F时八维全部非退化。尚未推出这些高度必须为零或原指定局部失配。
+
 [R1716](results/R1716-original-three-Bernardi-heights-exact-depth-two-s-and-flex-regulator.md)在原s=v_p(c)>0，按同一全域迹平均四个真flex点，逐位付N的¼log_p B、2/3常数及其余零项；真二挠σ盘给H₀=¼log_p B−a_F/(36x_F²)−2b_F/(45x_F³)+O(p^(4s))。于是H_A−H_F−H₀=a/(36x_A²)+4b/(45x_A³)+O(p^(4s))恰深2s，三个真实Bernardi值不能全零。若两原值全零，Q₈使真四方向Gram=H₀I₄非退化；各既定短式的规范不混，未推完幂矛盾。
 
 [R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)采用明确标注的新预印本WXX2611.29641v1秩一全BSD；BH经小圆/函数方程/Cauchy给L′≪D^(3/8+ε)，故Sha·C·Reg≪D^(7/8+ε)。固定A二次点Northcott只在秩一给Reg正下界，D_F≤p^(16/7−δ)时排Sha[p]；同一β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]的有向有限域式。反向P_A真生成元给r²Sha_A C_A≪D_A^(7/8+ε)，故D_A≤r^(16/7−δ)迫解析秩≥2。所有高秩和全定位零支保留。
@@ -45,4 +47,4 @@ R1700原六次Prym四方向、同H₃与24次未歧位已付；locβ_F=(1/2)φι
 
 R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，完整run/job/source/outcome pins逐字在open及归档链，绝不重跑扩扫。O2/O3全部Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093及h3/h4量词保留。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。O0–O6全OPEN。
 
-root独占main，每条结论独审单推；非快进立即按最新父头/规则续推成功。R1680重复旧R1420/R1625撤出。R1692–1716已逐条审推（编号不表示提交时序）；R1717双包八方向已冻结双审，待根审；1718任意t真socle及两Smith长度、1719双包饱和失败质量继续。只接受原指定读数/全局矛盾；不以阶段报告收尾。下次真实pull≤09:30:29（计划09:10）；原生恢复核763a73cf与stash，环境中断续纸推/API。
+root独占main，每条结论独审单推；非快进立即按最新父头/规则续推成功。R1680重复旧R1420/R1625撤出。R1692–1717已逐条审推（编号不表示提交时序）；1718任意t真socle及两Smith长度已全审待独推，1719双包饱和失败质量、1720全共轭范数续审。只接受原指定读数/全局矛盾；不以阶段报告收尾。下次真实pull≤09:30:29（计划09:10）；原生恢复核763a73cf与stash，环境中断续纸推/API。
