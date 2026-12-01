@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T15:52:14.809998+00:00在公共Actions临时partial sparse clone真实git pull --rebase至29a834bbf82a5fecbbed871f54458a02fc9c965f；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T16:12:47.062551+00:00在公共Actions临时partial sparse clone真实git pull --rebase至0015bba81514bcc5366223016d3ad8ca74ada83f；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。
 
@@ -73,3 +73,5 @@ root于2026-12-01T15:52:14.809998+00:00在公共Actions临时partial sparse clon
 - **R1284。** 全空间两横行/厚度类有真Π1000低模禁区；两实际端点及厚闭非圆路径绕过它，纵共同g仍欠。[证明](results/R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md)。
 
 - **160 unit2原件reader已备。** 独立三件/分支，main INACTIVE；完整核真实wrapper15491087013后只读三精确路径到公共job log，仅receipt身份入Git，无POST/科学重跑。
+
+<!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。

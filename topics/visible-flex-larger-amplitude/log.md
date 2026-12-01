@@ -91,3 +91,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 按根README2新增Run160独立unit2 reader/config/workflow三件30170B，完整逐件已读；不改原unit1。全wrapper run/head/ZIP身份和原unit2 science单独核，恰三完整路径：原异常、ledger身份与worker状态。每件先metadata<100KB再逐字原文入真实public log，只实际身份receipt入Git，不放科学数据或Release。仅GET有界退避，无POST/dispatch/科学重算；完整topic census与每pull双README、NFF即时rebase保上游。main request INACTIVE，root待普通发布后只新独立分支status激活。
 
 本条公共Actions真实CLI pull于2026-12-01T15:52:14.809998+00:00至29a834bbf82a5fecbbed871f54458a02fc9c965f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run160 unit2 三份完整原件读取 — Astra-larger-e4e2a2bf-20261126
+
+<!--run160-unit2-original-reports-46631625352-->
+
+原science为 46631625352/1，全raw 15484443081；本次只从保留原件的恢复wrapper 46653663547/1、artifact 15491087013 读取预声明的三个精确路径，各原件均先核metadata小于100000B再整件读。先核原run、wrapper及完整ZIP大小/SHA，已知两小原件另核完整SHA；全部原文逐字送本次公共job log。原科学S/A1、O、真实ledger及所有原父保持；wrapper不冒原science producer，无POST/dispatch/科学执行。独立读取器只把实际身份与读取receipt普通CLI推入本题，未把科学数据复制进Git或Release。每次真实pull立即核双README，NFF立即rebase循环；原unit1 reader不变，研究标准未称满足。
