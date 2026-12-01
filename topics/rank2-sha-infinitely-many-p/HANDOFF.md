@@ -38,7 +38,7 @@ SS p≡3mod8原F=θψ^p：完整St/137p³真读−[T²]L⁺；原137p²全部Fri
 
 最新同一strong t整紧Sel格S_i=O T⊕O[X]/F_i·v，F_i=(X^(p^i)−1)/(X−1)，其norm到下层第二summand整满。MR6.1/6.3付每mixed residual1支的Sel corank1；顶层只用真实finite G_a（transverse在此不必G稳定）。实际MW由缺角monic积D_i给出，辅助Sha全可除、corank B_i=deg D_i；完整norm到present D_c恰pure N_(L_i/L_(i−1))M ⊕π_i^(1+B_i)J_c。更强，同一完整W_a的所有层零角因子到首ζ_p^b各真费一z，加首norm一z≤w+1，故全塔无非挠分量的原B_(h,c)总数≤w，任意深仍同一界；不能据此抹原Sha可除部分。
 
-regular split K新轴H¹(q,V)=0、真U_q单位保全部旧惰标及整除。所有affine首类同deg≤r≤w多项式，Chevalley–Warning取任意维constant非零flat；真M=O[U]且whole辅助Sha(A_C/L)=0，所有graph整norm满至primitive，可嵌套。尚需与同一strong inert箭头相接。[完整regular整norm](results/R1082-a-whole-affine-family-of-split-auxiliary-directions-and-surjective-relative-norms-for-the-original-prescribed-class.md)。
+regular split K新轴H¹(q,V)=0、真Euler单位保旧惰标；全affine首类deg≤r≤w，Chevalley–Warning给任意维constant非零flat，真MW=O[U]、whole辅助Sha0、所有graph整norm满。[完整regular格](results/R1082-a-whole-affine-family-of-split-auxiliary-directions-and-surjective-relative-norms-for-the-original-prescribed-class.md)。指定原短split L的full Hall Y=z^wT_L非挠，same study-p含SS：whole Sha(A_L/K)=M²、len_O M≤w+1≤e，真raw κ₁多一z、逐label双惰Frob和Howard stub无漏。复共轭细化w奇⇒s_+≤w+1，w偶⇒s_+≤w+2；w≤1即原E/Q whole Sha[p∞]=0，无穷浅圆仍欠。固定A_L在既定strong D：基finite群向上nd商仍单，p S_D=res S_K、p²S_D0，每个原非零类有真order-p²根于D；根降K的old地方费用未消。[完整长度](results/R1082-the-complete-short-split-circle-heegner-point-bounds-the-length-of-its-faithful-usual-tate-shafarevich-group.md)。
 
 ## E219：较小原扭曲地方
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-regular-exact-first-root-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-signed-length-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-fixed-regular-exact-first-root](results/R1082-a-fixed-regular-norm-kernel-gains-one-exact-power-of-p-on-the-same-strong-mixed-fields.md)：固定短split A_J在同一既定strong D：基whole有限Sha向上层nd仍单，nd上p=res cor且cor满，故p S_D=res S_K、p²S_D0。原每个非零类有真order-p² usual根于D；未降成K根，无须所有mixed有点。 正文3710298f95e94c09f09c0b37e0aa8097af3f4c4a；执行端不可用期间依根8/17以Contents小文本发表。
+[original-specified-split-signed-length](results/R1082-complex-conjugation-measures-the-length-of-the-original-faithful-short-circle-group.md)：真实双旗符号＋anti-selfdual z：w奇s_+≤w+1，w偶s_+≤w+2；原短圆w≤1即原E/Q whole Sha[p∞]=0。负Z的有限块在w偶时为奇长≤w−s_++3；无穷浅圆未证。 正文4d2197a37ff45208e68c94d0d99e60ec1f5852ac；执行端不可用期间依根8/17以Contents小文本发表。
