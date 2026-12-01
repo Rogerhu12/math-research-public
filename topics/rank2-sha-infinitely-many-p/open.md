@@ -126,50 +126,8 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 [此前完整未闭门及本卷新结论](OPEN-before-api-original-full-depth-supersingular-critical-selmer-bound-20261201.md)，逐字正常归档；旧未闭问题不作已解。
 
+[此前完整未闭门及本卷新结论](OPEN-before-api-block-multiplicities-integral-norm-divisibility-20261201.md)，逐字正常归档；旧未闭问题不作已解。
+
 ## 本卷新结论
 
-原输入已加强为整个p^B层估价：同一A_(p^(B−1))的v≥2B+log_p|Sha[p^B]|。只需无穷p各存在某B满足v<4B即可whole有限，v≤2B+1即可whole为零；原h_(p²)估价2或3均充分。C₂任意有限非零估价又界整个Sha阶≤p^(vC₂−2)。需原g的实际估价上界或C₂非零，有限阶存在和改选unit仍不能代替。[完整证明](results/R1082-one-complete-supersingular-critical-value-bounds-the-full-usual-selmer-group-at-every-prescribed-integral-depth.md)。
-
-原完整div g的有限Gaussian算术augmentation解释已排除：显式L对每个拉回eigenα，原值24h(n₀²−n₀)非零，故不能以任何有限差分分解解释其真实Mellin二阶零。该L在研究p塔不有界；当前仍需原completed二阶的非零，有限除子专化不直接给它。[完整证明](results/R1082-the-full-marked-robert-divisor-survives-simultaneous-arithmetic-specialization-under-every-prime-to-conductor-gaussian-pullback.md)。
-
-不同新t的次有限比例已把实际norm域完全分开：δ_JZ在每个pure C_i消失，在所有含两个不同rho的mixed degree-p图域存活。不能把pure的point norm搬至mixed图域。实际Xi−Xj给mixed图域的z^(e−2)T_J norm，须保该精确费用再找同源配对。[完整证明](results/R1082-distinct-second-finite-readings-separate-the-actual-norm-fields-in-an-inert-pencil.md)。
-
-原C的可见整个socle已在同一JL/L同时获得实际norm与cap，L还保护原whole群；真实dual检验在JL仍非零。下一门是同一个对偶头的真点化或别的原算术冲突。不能再以存在aux对偶、不同斜率norm或ordinary父首值不为零代替：零父斜率也已核全有限群。[完整证明](results/R1082-the-original-inert-socle-simultaneously-transfers-and-capitulates-over-one-regular-step.md)。
-
-原短C若有长于2的忠实块，已得保持同一t与局地圈的实际Hall深度严格下降；最小global混合圈whole Sha恰(O/z²)^(d−2)。此步骤没有使w=0，也没有在原global C消除长头。继续从实际两槽头及同源norm寻找矛盾，保所有Euler和Hall标。[完整证明](results/R1082-descent-of-the-actual-hall-depth-at-a-fixed-inert-mark-and-the-exact-whole-group-on-a-minimizing-mixed-circle.md)。
-
-两槽固定惯性圈的全usual辅助Sha已可在有限pure regular合成域点化，每个负头可用一个次数p域。控制Qχ^t和Cthetaχ时保所有实际盒；尚须突破同χ残余norm对该头的强制正交，不能把辅助cap作为原E/Q的有限性。[完整证明](results/R1082-every-negative-head-on-a-two-slot-fixed-inert-circle-capitulates-in-a-single-regular-degree-p-field.md)。
-
-原global C的S_C[z²]已整体点化，Qθ恒零（所有原块≥4）也已处理。形式抛物线仅作用于已由原二维完整Hall点网格证成的多项式恒等式，系数仍真点组合。下一闭门是原第3槽以上及能保非零配对的实际来源，不能把前两槽当整个长块群。[完整证明](results/R1082-the-entire-two-slot-group-on-the-original-fixed-inert-circle-capitulates-including-when-every-finite-block-is-long.md)。
-
-旧A_J负障碍在同一两惯性标的每层mixed域上有精确有限可除高度j，并有order恰p^(j+1)的实际对偶norm源。高度随域增长本身兼容，不能因此断言原Sha有无限可除元；继续寻同域实际cap与非正交norm的结合。[完整证明](results/R1082-the-old-usual-negative-norm-obstruction-has-exact-arbitrarily-high-divisibility-on-mixed-inert-fields.md)。
-
-同一mixed D上的两侧usual whole norm像已可非正交（j<a），不再只有条件性source；但它们在这个D均未进入可除核，点化δ的pure circles是别的域。下一步须在实际相同域保持该dual source又得到cap，不能把不同域的两结论拼接。[完整证明](results/R1082-nonorthogonal-whole-usual-norm-images-on-both-sides-of-the-same-mixed-extension.md)。
-
-原完整Hecke同一权已经同时携带所有p²−1|n的whole p^(1+v_p n)-Selmer下界，特殊p幂权限制已去。强迫坏因子总量与该标量阶乘arch主项仍差量级；须控制原标量额外算术消去或真正C2，不把任意m推广本身当infinitude。[完整证明](results/R1082-a-single-fixed-hecke-weight-carries-the-whole-integral-selmer-bounds-at-all-of-its-supersingular-arithmetic-primes.md)。
-
-原SS p的whole residual维数得p/2+O(p/logp)全局上界，真算术Mellin零阶得p²+O(p²/logp)，两者包含原固定函数所有标记。它们不达常数2，不得用误差项冒充严格半p。继续查原C2或首位的实际非零输入及可连到Hall深度的更强门。[完整证明](results/R1082-global-upper-bounds-for-the-original-supersingular-residual-selmer-dimension-and-arithmetic-mellin-order.md)。
-
-原global C的whole S[z4]已由真四阶form、真实整盒和末槽q修正点化；q在附加域前已定义，后点化不代替下降。待查任意高偶槽归纳及所有complementary graph上的实际点重标，同时仍须保同源非零norm，不能以四槽/辅助cap冒充原E/Q有限性。[完整证明](results/R1082-the-full-four-slot-group-on-the-original-fixed-inert-circle-capitulates-over-regular-fields.md)。
-
-原global短C的整个usual faithful Sha现已可在有限pure regular合成域真正点化，原长头门已解。下一要核其all-complementary-domain加强并接actual非零dual norm；所选纯正则点化域的whole dual norm必与所有原群正交，不能宣称已有矛盾或主E/Q有限性。[完整证明](results/R1082-the-whole-usual-group-of-the-original-fixed-short-inert-norm-kernel-capitulates-over-a-finite-purely-regular-compositum.md)。
-
-原global C的whole faithful通常群已在同一CF的每个C-complement D上真cap，whole dual norm_D=0，不只是socle或某阶。下一实门：在这些相同D中至少一个给独立构造的非零whole dual norm，需保原C、全Hall、usual各place，不把别的mixed A_J域或terminal C_x源拼入。[完整证明](results/R1082-the-entire-original-faithful-group-capitulates-on-every-complement-of-the-same-fixed-inert-circle.md)。
-
-同一深塔的真实上层Hall点已得更强下降，任何更早原零角给高层旧深度至少一阶下降；glued实际点与单一faithful点之间的地方费用已区分。仍须把terminal C_x、原C0经真实F比较后的源接到298的C0-complement，不能以local unit或terminal点rank替代原usual类。[完整证明](results/R1082-earlier-zero-hall-components-lower-the-actual-higher-mixed-depths-and-price-the-glued-point.md)。
-
-deep terminal的glued local额外损失b已证0，真高槽B的pointification阈值eh−m_h已精确且有actual P_h差分。此B底是新t的横截β，非原usual x；有限层后半的非零Div源也未声称transport F后幸存。继续原C0所有complement中actual donor门，不能仅以任意高新横截point槽替代。[完整证明](results/R1082-the-true-divided-deep-derivative-fixes-the-glued-finite-reading-and-the-exact-pointification-threshold.md)。
-
-原bare h_(2p−1)普遍unit与整个H²_ω^(2p−1)消失已证，固定模方向简单零也已付。其角不同于通常ω、ω^p，首层所有实际isogeny方向weighted精确取消；继续原C₂及其估价/非消失桥，不能用这个unit替换原角。[完整证明](results/R1082-a-fixed-transverse-derivative-makes-the-original-supersingular-critical-value-of-weight-two-p-minus-one-a-unit.md)。
-
-whole all-complements cap已进一步压住同域原elliptic有限norm和Div最大限制核：cor_D Sel_p⊂ky_C、p^(m−1)kerDivres⊂k[y_C]。原类在proper小域cap不足以达到p^m指数；仍须真正全D上的高除法/非pullback源，不能把N_D/K和N_U/D互换。[完整证明](results/R1082-the-divided-elliptic-point-norm-and-the-maximal-splitting-index-on-a-mixed-complement-of-the-original-inert-circle.md)。
-
-同一完整g的所有循环p^s商/对偶核生成affine纤维已有精确非零及log估价，Gross局部变形费和全部tame labels已付。尚需把实际各方向数据接到原ω或ω^p二阶矩，不能把单纤维非零或分点域生成当C₂非零。[完整证明](results/R1082-exact-valuations-of-every-full-marked-affine-norm-at-every-supersingular-cyclic-division-level.md)。
-
-两真实good center同域夹住norm后，整个mixed elliptic finite cor已经0，302的唯一y_C最大指数例外也消失。pure D=F保持真正transverse source；不偷换ordinary。继续实际higher-slot transfer与Hall整点Norm，而非从formal lattice/rational多重数推不存在的高除法根。[完整证明](results/R1082-the-entire-finite-elliptic-corestriction-vanishes-on-every-mixed-complement-at-one-original-inert-prime.md)。
-
-真实high-slot全norm现已消至原最大even块b，所有1≤j≤b source独立处理。单个Hall norm深w_C仍可≥b，形式格已可模拟各补域点同余，不能据rational rank或全同余生造p^m root。继续把实际Hall/full local input推进至b以上或另原usual源。[完整证明](results/R1082-genuine-finite-corestriction-vanishes-through-the-maximum-original-faithful-block-on-every-complement.md)。
-
-新文献输入已核：[Castella–Sano 2611.34704v1](https://arxiv.org/pdf/2611.34704) Th2.6要求ordinary、在Heegner K分裂及ρ|G_K满GL₂；Remark2.7与§7.1先设通常Sha[p∞]有限。E137的CM像及指定SS p不满足这些假设，leading equality本身也未给regulator非零。Th8.10所在§8.2又先设Sha[p]=0。故该新预印本未闭本题原有限性门；不能反用所需有限性。[Chang–Xiao 2611.38422v1](https://arxiv.org/pdf/2611.38422)仅有限范围p<30000且曲线y²=x³+39x，不能作本题无穷p结论。继续原同域actual norm和原C₂路线。
-
-原算术零阶现有真正同ω盘的更强上界e_p≤(3/4+o1)φ(p²−1)，并有定量o(p²)子列。其固定权3 S_p完整且非零，global degree/ramification费均付，未丢tame角；尚需在同S或原C₂首位逼精确最低估价，不能以次二次阶界充作e=2。[完整证明](results/R1082-a-fixed-weight-torsion-fourier-sum-bounds-the-order-of-the-original-arithmetic-zero-by-the-cyclotomic-degree.md)。
+原whole finite block谱给L=max_m(mr_m+1_long)的真范数零区间，全同长时达half total ℓ_C。真实point trace仍在w_C或w_C+1出现，L≤ℓ_C≤w_C不矛盾；必须新actual源/整除或原usual输入，不能把非零point norm当whole WC norm。[完整证明](results/R1082-the-multiplicities-of-the-original-even-blocks-give-higher-integral-norm-divisibility-on-every-complement.md)。
