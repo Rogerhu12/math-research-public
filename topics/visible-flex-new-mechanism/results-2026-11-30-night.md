@@ -332,3 +332,5 @@
 - [共同材料真实三次双端变化](notes/2026-12-01-r938-three-physical-changes-of-the-two-endpoints-and-the-attained-frozen-material.md)：新冻结g、同端严格双幅及真实剩余几何峰。
 
 - [真实中柱的全域正登记与固定幅标](results/R938-axial-registration-on-the-coherent-material-with-fixed-amplitude-supports.md)：保完整空间像、守真实标签，并定位横向Schur误差。
+
+- [整转球真实24次全监测Gram下降](notes/2026-12-01-r938-twenty-four-reductions-of-the-worst-sampled-gram-error-on-the-translating-sphere.md)：两端严格幅保持，下一修真实新三峰。
