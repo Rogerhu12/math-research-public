@@ -29,7 +29,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) m2 46596762293/15463080746，原2470737453ns/新700754866016ns；角负真3形2纬，η.271226/严格材.287745/wholeD1.979413、κτ1.06402/球−.254754。非线性±各0形1纬，η.125425/.154094、严格材.207024/.209402；G纯场近机器但E/F未过。m3旧1形2纬及261545299265ns仍独立，直接收完整各态。
 
-[H70真0/14与像差](results/R935-actual-whole-latitude-poses-on-the-twofold-and-sixfold-middle-spheres.md) 46602988046两独g：m2真0、η.336014/严格材.239831/κτ1.037191/球−.199275，84984846006ns/15464961488；sixfold真14接原12为26，η.230299/严格材.157004/wholeD1.973606/κτ1.020227/球−.014986，137930057346ns/15464837176。真中体已嵌入，144胞三矩实导严格正给此实际族小载像差；仍未同过全g/幅/厚。
+[H70真0/14→独立bearing](results/R935-independent-latitude-bearings-and-a-globally-regular-closing-rotation.md) 分别承46602988046的m2零改与sixfold14真改，原两g/全姿/费用保[实返](results/R935-actual-whole-latitude-poses-on-the-twofold-and-sixfold-middle-spheres.md)。六件5b5f逐层独立转轴，明确H≥1/1024授全载闭合、纯G及全极C²；保两真middle和小载像差检验。原态及非零bearing新种各自真拟合，完整两腿三Gram/wholeD/两手性/κ/球同读；不授E/F/全厚/宏幅。
 
 [H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086，g83d13766…；实际q/费/odd谱及首速矩保原note。η.244709/严材.156717；middle reach/D保守下界.0898不足仅未定，完整族未成。
 
