@@ -1,0 +1,478 @@
+{
+  "schema": "run164-independent-rank-one-torus-scientific-request-v1",
+  "run": 164,
+  "status": "PREPARED_COMPLETE_ORIGINAL_INPUT_UNEXECUTED",
+  "repository": "Rogerhu12/math-research-public",
+  "topic": "topics/visible-flex-larger-amplitude",
+  "purpose": "Full public search on the R1280 closed-form shifted-center torus. Only two actual material positions are anchored. Jointly design a full Cartesian initial word and curve of complete XYZ fields, freeze the actual initial metric once, refine on unchanged F0 and audit the full original budgets.",
+  "authorization_scope": "Root has authorized ordinary publication and public Actions covering twelve complete D1-D3 designs, unique freeze, complete F1-F3 and complete audit. No local scientific probe or reduced input is authorized. This request records no execution.",
+  "identity_scope": "Six new producer/contract/parameter members plus two unmodified pinned Run158 numerical dependencies; this independent request is the ninth original member.",
+  "original_input_files": [
+    {
+      "name": "baseline",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_r1277_baseline.py",
+      "bytes": 4634,
+      "sha256": "2fed9488b0c58ce392833a3db46cf1c553abe9c2a420de7a6fc5353ce4232477",
+      "git_blob": "b7ec3c6185e39cd45328855922cc63f01f5655e0"
+    },
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_geometry.py",
+      "bytes": 5734,
+      "sha256": "bd3578b64083c759f1407ca0d9046b79db3966d8c7a4d55ee72a80f320886890",
+      "git_blob": "628f9f68135f650e7bd96c19273af7780818542c"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py",
+      "bytes": 16545,
+      "sha256": "88740052dac7579c4078a3a5cf6067d50a5cb9cb257bc2333c0a625bbc1ad11b",
+      "git_blob": "6ab6ce5a4d83646bc525c3f5a0b5682a16b7d7f9"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py",
+      "bytes": 27428,
+      "sha256": "a44c221c09ee2ede4f7ed9098dff5ab0592150a0629dd609dd571e3a7aea605d",
+      "git_blob": "11f5b0c3fe902826756852679c768d5702e61021"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-joint-frozen-metric.md",
+      "bytes": 13763,
+      "sha256": "24970ae2de08df8805048ad9b412e8b6162e58d43dfe7084dc4ae7decc848d84",
+      "git_blob": "5a08ecbe6cbf33017e4d165b9e3a553803bc6346"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-parameters.json",
+      "bytes": 13550,
+      "sha256": "f36b25dd0a7d5283eca0438f14015c88f250820e5843213863c69ab557d70a0b",
+      "git_blob": "d104e3a6278efdd867805858b559a02e7c13921c"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739",
+      "git_blob": "9d7d7bff8232d145894ab5a0aeab41b636b95a54"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7",
+      "git_blob": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a"
+    }
+  ],
+  "actual_execution_identity": {
+    "original_scientific_source_commit": null,
+    "administrative_control_commit": null,
+    "administrative_control_ref": null,
+    "original_root_run": null,
+    "original_actual_public_run_ids": [],
+    "status": "Not started by this preparation; the root-owned public administrative request records these actual values before or at real launch."
+  },
+  "execution": {
+    "location": "Public GitHub Actions only",
+    "local_or_Javascript_scientific_execution": false,
+    "reduced_budget_or_scientific_preflight": false,
+    "original_parameter_file": "computations/run164-rank-one-torus-parameters.json",
+    "full_contract": "computations/run164-rank-one-torus-joint-frozen-metric.md",
+    "scientific_working_directory": "repository checkout root (the original parameter-file command examples are relative to the topic directory)",
+    "scientific_source_directory": "scripts/run164_rank_one_torus",
+    "commands": {
+      "design": "python -u topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py design --seed SEED --out OUTPUT/seed-NN",
+      "freeze": "python -u topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py freeze --design-root ALL_TWELVE_DESIGNS --out OUTPUT/frozen",
+      "refine": "python -u topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py refine --frozen ORIGINAL_FROZEN --out OUTPUT/refine",
+      "audit": "python -u topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py --frozen ORIGINAL_FROZEN --refinements COMPLETE_REFINEMENTS --out OUTPUT/audit"
+    },
+    "exact_design_seed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stage_order": [
+      "D1",
+      "D2",
+      "D3",
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "worker_outer_step_block": 32,
+    "rule": "The original count is never reduced for a deadline, failed physical gate, worker interruption or poor progress. Complete state can resume only with the same source/manifest/seed/stage/metric/coefficients and declared count."
+  },
+  "original_full_budgets": {
+    "design_seeds": 12,
+    "stages": [
+      {
+        "name": "D1",
+        "nr": 12,
+        "nm": 12,
+        "nt": 3,
+        "outer_steps": 96,
+        "krylov_steps": 64,
+        "metric_free": true
+      },
+      {
+        "name": "D2",
+        "nr": 24,
+        "nm": 24,
+        "nt": 4,
+        "outer_steps": 128,
+        "krylov_steps": 96,
+        "metric_free": true
+      },
+      {
+        "name": "D3",
+        "nr": 40,
+        "nm": 40,
+        "nt": 5,
+        "outer_steps": 160,
+        "krylov_steps": 128,
+        "metric_free": true
+      },
+      {
+        "name": "F1",
+        "nr": 56,
+        "nm": 56,
+        "nt": 6,
+        "outer_steps": 160,
+        "krylov_steps": 160,
+        "metric_free": false
+      },
+      {
+        "name": "F2",
+        "nr": 72,
+        "nm": 72,
+        "nt": 7,
+        "outer_steps": 192,
+        "krylov_steps": 192,
+        "metric_free": false
+      },
+      {
+        "name": "F3",
+        "nr": 88,
+        "nm": 88,
+        "nt": 8,
+        "outer_steps": 224,
+        "krylov_steps": 224,
+        "metric_free": false
+      }
+    ],
+    "stage_basis_rule": "time tensor [nt,2nr,2nm,3] with all three Cartesian directions, fixed initial [80,80,3]",
+    "line_search_trials": 10,
+    "all_solver_points": {
+      "solve_quarters": 4,
+      "solve_meridian_per_quarter": "2*nr+5 cosine midpoint stations plus 21 supplemental angular stations on the original material quadrant",
+      "solve_transverse": "4*nm+8 full periodic values",
+      "solve_times": "2*nt+5 Lobatto",
+      "holdout_meridian_factor": 2,
+      "holdout_transverse_factor": 2,
+      "holdout_times": "2*nt+9 Lobatto",
+      "holdout_transverse_offset": 0.314159,
+      "block_rows": 24,
+      "additional_training_offset_units_1_over_512": [
+        0,
+        0.125,
+        0.25,
+        0.5,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "additional_holdout_offset_units_1_over_512": [
+        0.375,
+        0.75,
+        1.5,
+        3,
+        6,
+        12,
+        24,
+        48
+      ],
+      "supplemental_placement": "At each quadrant start include the nonnegative offsets in units 1/512; reflect each positive offset about its end. Holdout uses original and additional offsets."
+    },
+    "complete_audit": {
+      "common_grid": {
+        "name": "A1",
+        "stages": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "meridian_gauss_per_quarter": 96,
+        "transverse": 384,
+        "times": 33,
+        "integral_gauss_per_quarter": 40
+      },
+      "dense_grid": {
+        "name": "A2",
+        "stages": [
+          "F3"
+        ],
+        "meridian_gauss_per_quarter": 160,
+        "transverse": 640,
+        "times": 65,
+        "integral_gauss_per_quarter": 64
+      },
+      "additional_stations": "Original material q over four quadrants. Add both signs of all 1/512 offset units [0,1/8,1/4,3/8,1/2,3/4,1,3/2,2,3,4,6,8,12,16,24,32,48,64] at each quadrant. Record eight separate true material positions q=j*pi/2, v=0,pi and the two actual pinned positions.",
+      "normal_pairs": {
+        "time_nodes": 17,
+        "meridian_nodes_per_quarter": [
+          33,
+          17,
+          17,
+          33
+        ],
+        "transverse": 192,
+        "extra": "Sixty distinct fixed q labels (j+(3i+k)/101)*pi/2, j=0..3, i=0..4, k=1..3 plus both anchors. Every mesh and normal sample uses their full union.",
+        "ordered": true,
+        "block_rows": 128
+      },
+      "material_frames": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "mesh_formats": [
+        "whole-t{i}.npz with true coordinates/normals/material and faces",
+        "whole-t{i}.obj",
+        "whole-t{i}.png"
+      ],
+      "mesh_checks": "full torus periodic seam closure, nonincident face pairs via AABB+SAT, degenerate/indeterminate flagged",
+      "whole_D0": "Round upward on 2^-20 the rational 2601/1000+6M_1 with exact frozen per-generation coefficient L1 maxima.",
+      "material": "Round 73/100 down on the 2^-20 grid. Return actual two labelled positions, half-chords and their difference, and determinant +/-1 orthogonal Procrustes RMS on those same two locations.",
+      "floor": "same common three full levels, whole dense long double direct derivative-difference versus float64; no fabricated zero, no early stop, no continuous floor/embedding certification from finite results",
+      "continuous_gram_certificate": false,
+      "global_reach_lower_bound": null,
+      "topic_complete": false,
+      "raw_mesh_size": "Every original mesh is archived at its actual size; no raw artifact size affects scientific acceptance. Repository per-file policy applies only to committed files."
+    },
+    "freeze": {
+      "required_original_designs": 12,
+      "required_stages": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "score": "held-out max-operator Gram plus 100*max of positive violations of current/initial normalized area, focal, signed normal chords and two-mark >=.201*whole D0 control; then lower seed",
+      "tie_break": "lower seed",
+      "times_per_input": 1,
+      "atomic_order": "Write and verify selected complete frozen_input.npz, then write frozen_metric.json as last completion marker",
+      "resume": "Existing entire ranking, source, manifest, stage counts, seed, actual state bytes and metric descriptor must agree; partial freeze completes the identical choice.",
+      "failed_design": "Explicit failed best-attempt status; all original F1-F3 and full audit still run.",
+      "metric": "All 19200 selected original binary64 initial Cartesian coefficients, analytic baseline source SHA256, five original constants and complete selected D3 state, frozen once."
+    },
+    "selection_score": "held-out max-operator Gram plus 100*max of positive violations of current/initial normalized area, focal, signed normal chords and two-mark >=.201*whole D0 control; then lower seed"
+  },
+  "immutable_mathematical_input": {
+    "domain": "closed oriented torus; original q and v are independent angles modulo 2pi",
+    "fixed_seed": {
+      "topology": "closed oriented torus; original q and v are independent angles modulo 2pi",
+      "phase": "0<=T<=1, alpha=pi*T/2, e=sin(alpha/2), lambda=1-(61/100)*e, beta=2*arcsin((29/25)*e)",
+      "epsilon": [
+        1,
+        100
+      ],
+      "rho": [
+        3,
+        10
+      ],
+      "physical_constants_binary64_order": [
+        "epsilon=1/100",
+        "rho=3/10",
+        "shrink=61/100",
+        "clock_factor=29/25",
+        "pi"
+      ],
+      "center": "C(q)=(cos q,sin q,epsilon sin(2q)); exact R1280 shifted center lambda*C plus the parallel vector with components rho*(exp(i beta)-exp(i alpha)).",
+      "position": "Closed form of R1280 (1) in original q,v. Unit T=Cq/|Cq|, B=(Cq x Cqq)/|Cq x Cqq|, N=B x T. E=-er, D=T x E, P=asin(2epsilon*sin(2q)/sqrt(1+4epsilon^2))/2. Add Re(a*exp(-iP))*E+Im(a*exp(-iP))*D and rho*(N*cos(v+beta)+B*sin(v+beta)), a=rho*(exp(i beta)-exp(i alpha)). All spatial derivatives come from this one analytic position.",
+      "material_anchors": {
+        "q": [
+          "0",
+          "pi"
+        ],
+        "v": [
+          "pi"
+        ],
+        "action": "Cartesian positions at exactly these two q,v labels and at all movie phases. Value-only projection; all spatial jets and all other section points remain free.",
+        "q_cardinal": [
+          "(1+cos(q))/2",
+          "(1-cos(q))/2"
+        ],
+        "v_cardinal": "(1-cos(v))/2"
+      },
+      "F0": "19200 real coefficients [80,80,3], common constant Cartesian shape field. Entire descriptor+source freeze once. Exact target is actual G(F0), including its off-diagonal coefficient.",
+      "time_basis": "T_normalized*cos(j*acos(2T_normalized-1)), j=0..nt-1; real XYZ words [nt,2nr,2nm,3]",
+      "spatial_basis": "Hierarchical C2 periodic cubic translates in the two original material angles (no warped moving chart). Initial tensor at every phase, independent unconstrained XYZ tensors times the time basis and the two-position projector.",
+      "active_F0": "first min(2nr,80)*min(2nm,80) controls per XYZ in design, all 19200 words frozen even if zero",
+      "actual_parent_binding": "All states include r164_physical_constants float64 array; shape-sensitive SHA256 and byte-for-byte equality to this analytic evaluation. F0 hash binds source identity, baseline source digest, these evaluations and all 19200 selected coefficients.",
+      "material_and_reach_scope": "R1277/R1280 give the anchored endpoint half-chord difference >.730 and uncorrected D0<2.601. General words preserve that pair by cardinal projection, but their diameter and full normal tube require their own bounds; D0 is bounded using every selected W0 coefficient."
+    },
+    "initial_freeze": "All 19200 selected original binary64 initial Cartesian coefficients, analytic baseline source SHA256, five original constants and complete selected D3 state, frozen once.",
+    "continuum_scope": "Entire new Cartesian word has two exact analytic position anchors. The whole macro comparison uses rational D0 upper and chord lower. Every other condition including all-time geometry, exact shape change and floor independently requires actual evidence; no R1277/R1280 normal-tube proof is transferred to fitted words."
+  },
+  "producer_interface": {
+    "task_types": [
+      "design(seed)",
+      "freeze",
+      "refine",
+      "audit"
+    ],
+    "directory_names": [
+      "Four task types design(seed), freeze, refine, audit.",
+      "Design directory seed-NN with D1,D2,D3 child directories and original checkpoint.npz, best.npz and complete.npz state names.",
+      "design_complete.json is emitted only after all three original design stages.",
+      "frozen_metric.json plus frozen_input.npz identify the unique selected actual D3 parent.",
+      "F1,F2,F3 complete states and refinement_complete.json preserve the same frozen input.",
+      "worker_status.json indicates necessary continuation; partial completion never becomes a completed stage.",
+      "audit.json plus per-time immutable series directories, full raw meshes and artifact_identity.json retain actual complete work.",
+      "failure.json or audit_failure.json reports real failure without claiming scientific completion or discarding completed state."
+    ],
+    "quality_fields": [
+      "max_gram",
+      "gram_components",
+      "worst",
+      "max_operator_curvature",
+      "minimum_actual_area_squared",
+      "min_normalized_area",
+      "max_ordered_chord_violation",
+      "F0_D_control_upper",
+      "fixed_two_mark_lower",
+      "point_count"
+    ],
+    "required_environment": [
+      "RUN164_SOURCE_COMMIT",
+      "RUN164_ROOT_RUN"
+    ],
+    "audit_outputs": [
+      "F1-A1.json",
+      "F2-A1.json",
+      "F3-A1.json",
+      "F3-A2.json",
+      "normal_pairs.json",
+      "material_witness.json",
+      "mesh_manifest.json",
+      "audit.json",
+      "artifact_identity.json"
+    ],
+    "identity_files": "All nine sources, parameters, request, contract and dependencies are bound; every state contains the identical source constants, independent constant/shape/byte digest, actual coefficient SHA256 and original source identities.",
+    "raw_artifacts": "Every original iteration, completed or partial state, environment, full audit time, mesh and actual history is retained in the full identified artifact. Topic notes may use immutable actual artifact pointers and compact current state.",
+    "administrative_obligations": "Verify complete parent artifacts and their real download digests, retain all twelve D3 parents before the unique freeze, use complete source/parameter pinning, and ordinary git publication. No administrative success substitutes for a scientific result.",
+    "changed_from_run163": [
+      "Actual source-bound R1280 elementary analytic baseline, periodic physical q and v, all five original numerical constant evaluations in every saved NPZ",
+      "Two cardinal-constrained point values with all other labels, curves and full XYZ degrees free; eight material observations retained at every original quadrature time",
+      "Every original D/F stage count, Krylov ceiling, four quadrants, audit time, complete ordered normal-chord array and full mesh budget retained on the new physical material grid"
+    ]
+  },
+  "repository_rules": {
+    "root_readme_last_notified_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme_blob": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "responsibility": "Root owns actual partial clones, hourly successful pulls, immediate dual-README checks after every pull including non-fast-forward recovery, HANDOFF read identities and ordinary rebase/push publication.",
+    "rule17": "Environment, terminal, reset, timeout, memory, disk, transport, rate-limit or write failure requires continued work through available paths and retry; it does not constitute topic completion."
+  },
+  "scientific_status": {
+    "actual_scientific_runs": [],
+    "executed": false,
+    "local_scientific_execution": false,
+    "numerical_success": false,
+    "continuous_certificate": false,
+    "fixed_metric_movie_proved": false,
+    "full_reach_lower_bound": null,
+    "topic_complete": false,
+    "prepared_result": "Run164 complete original scientific packet; no actual execution or solution is asserted in this request."
+  },
+  "complete_sources": [
+    {
+      "name": "baseline",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_r1277_baseline.py",
+      "bytes": 4634,
+      "sha256": "2fed9488b0c58ce392833a3db46cf1c553abe9c2a420de7a6fc5353ce4232477",
+      "git_blob_sha": "b7ec3c6185e39cd45328855922cc63f01f5655e0"
+    },
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_geometry.py",
+      "bytes": 5734,
+      "sha256": "bd3578b64083c759f1407ca0d9046b79db3966d8c7a4d55ee72a80f320886890",
+      "git_blob_sha": "628f9f68135f650e7bd96c19273af7780818542c"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py",
+      "bytes": 16545,
+      "sha256": "88740052dac7579c4078a3a5cf6067d50a5cb9cb257bc2333c0a625bbc1ad11b",
+      "git_blob_sha": "6ab6ce5a4d83646bc525c3f5a0b5682a16b7d7f9"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py",
+      "bytes": 27428,
+      "sha256": "a44c221c09ee2ede4f7ed9098dff5ab0592150a0629dd609dd571e3a7aea605d",
+      "git_blob_sha": "11f5b0c3fe902826756852679c768d5702e61021"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-joint-frozen-metric.md",
+      "bytes": 13763,
+      "sha256": "24970ae2de08df8805048ad9b412e8b6162e58d43dfe7084dc4ae7decc848d84",
+      "git_blob_sha": "5a08ecbe6cbf33017e4d165b9e3a553803bc6346"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-parameters.json",
+      "bytes": 13550,
+      "sha256": "f36b25dd0a7d5283eca0438f14015c88f250820e5843213863c69ab557d70a0b",
+      "git_blob_sha": "d104e3a6278efdd867805858b559a02e7c13921c"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 float64",
+    "maximum_torch_blas_threads": 4,
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "mpmath==1.3.0",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+  },
+  "solver": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py",
+  "audit": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py"
+}

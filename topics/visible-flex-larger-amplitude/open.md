@@ -93,3 +93,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1282：完整纵速低角模的真实非线性修正
 
 [完整证明](results/R1282-nonlinear-prescription-of-longitudinal-speed-harmonics-along-the-whole-marked-torus.md)。每固定N≥1，真实全s/t的2N+1纵速函数、两整横Gram和六标值有全邻域smooth tame逆；完整ODE/全周期Gram与真正C0→C0近邻估计避免导损。原g、整tube/宏标/影像保持，真实整域L²严格下降且截圈非平；未付N统一尾界或全域ppm。 必须继续整个高模尾与全C²/reach预算；每固定N的结论不作无限序列逆或完成。
+
+## Run164：新的闭式两标完整原输入
+
+Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材料位置固定，其余全Cartesian自由；7新科学件加2原158模块，完整9件150751B，独立delivery3241B。十二D1–3、一次冻全19200初字、F1–3及3×33+65+17/五整mesh原预算全留，五常数二进制身份随全部父；未执行、无成功声明。 [原合同](computations/run164-rank-one-torus-joint-frozen-metric.md)、[源参全身份](computations/run164-rank-one-torus-request.json)。先真实独立科学S、再行政A，main首启INACTIVE，随后仅专用新launch/control分支唯一首派。实际原父/冻结选择/全审计均不得由比较面的解析性质代替；仍须完整全时Gram、厚度、影像及真实精化证据。

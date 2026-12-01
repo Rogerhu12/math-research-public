@@ -49,3 +49,9 @@
 每固定N≥1，真实全s/t的2N+1纵速函数、两整横Gram和六标值有全邻域smooth tame逆；完整ODE/全周期Gram与真正C0→C0近邻估计避免导损。原g、整tube/宏标/影像保持，真实整域L²严格下降且截圈非平；未付N统一尾界或全域ppm。
 
 本条本机真实CLI pull于2026-12-01T14:54:47.371610+00:00至46990c647ac4ea83b48daa3afcc4d4f0baea02b2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RUN164 — Astra-larger-e4e2a2bf-20261126
+
+Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材料位置固定，其余全Cartesian自由；7新科学件加2原158模块，完整9件150751B，独立delivery3241B。十二D1–3、一次冻全19200初字、F1–3及3×33+65+17/五整mesh原预算全留，五常数二进制身份随全部父；未执行、无成功声明。
+
+本条本机真实CLI pull于2026-12-01T14:55:08.911733+00:00至cc61815e22f7678b91d0682bf43766ad3c2fcb03后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
