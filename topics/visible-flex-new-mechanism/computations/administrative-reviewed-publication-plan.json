@@ -1,0 +1,27 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-the-actual-directed-full-thirteenth-fifth-work-on-the-ground-strip-and-two-new-faces",
+      "message": "R935: compute the directed normalized fifth works on the true octic ground strip and its two endpoint faces",
+      "map": {
+        "scripts/r935_equatorial_rank_one_borders_of_the_complete_near_resonant_thirteenth_meridian.py": "2ddfb33c2f5cba1718defd0755d37e5a14534b46",
+        "scripts/r935_the_fifth_stress_integral_of_the_complete_thirteenth_mode_response.py": "ff9325f578d87e6265691ab236bdbf7095ab73b9",
+        "scripts/r935_signed_octic_fifth_work_over_the_true_ground_and_its_elliptic_cubic.py": "38d03fcba63ef22c1074f2173585909f5de9b187",
+        "scripts/r935_global_reach_and_diameter_of_compatible_central_octic_ellipses.py": "648d80881e6b85bc64de8e5d56649751fa736561",
+        "scripts/r935_enclose_the_normalized_fifth_works_on_the_proved_octic_graph_and_its_two_faces.py": "c0e278b6017bc0fc3e57622f3d47b033b5c87efa",
+        "computations/run-r935-normalized-fifth-work-on-the-proved-near-resonant-octic-ground.json": "8ff96905bf089ea9481551f2cf77ffb098625898",
+        ".github/workflows/visible-r935-normalized-fifth-work-on-the-proved-near-resonant-octic-ground.yml": "a5fee1d9c5d5ab0841fa606c16283f46e5c19f02"
+      },
+      "title": "H101七源实际有向C5与中央真整D/两序tube",
+      "open": "- H101七源2e6d3d：官15520706023旧五个同stage逆界直接恢复；公共job仅新证k3/5/7/9/11/13的stage8，13保同域固定T0或T2增广。三个实际子job中央真J/原d两face各包完整gF5两相及中央D/tube；两face新C3，不把隔离face当连续C3支或把中央reach授给有限载荷。",
+      "log": "根完整独核五新源码2ddfb33c/ff9325f5/38d03fcb/648d8088/c0e278b6及cfg8ff96905/WFa5fee1d9，并读实际旧Space/Series、Solver/green、Data/BoxFamily、Plan.responses与certify_operator接口。Space.polynomial确为Cheb系数，所以T2增广在证界和实残差一致；同一even加权空间的有限/无限列有向left-defect<1才给B逆界，残差为y−(I−T13V+eφ)a，完整u/w及γ/l均真实围。\n\n原五个同stage/radius逆界只复用，新公共job对stage8六odd频道一次验证，不重做原十逆校准。第二阶返回5、第三阶返回9、curl/积分10/11恰用12递减椭圆，pole正负mode与3dU及9/4符号链同已推定理。三个独立子job中央旧J复用C3，两新face依原全图b唯一和有向斜率Newton求真C3；同一线性规约五q节点有向Lagrange给两相归一第五。各face之间的连续C3支仍不能凭端值宣称。\n\nwhole_middle按真正新P的两高分箱、完整反演直径给中央椭圆体D/tube，x0≥0及两极0/0已处理；不存在loaded全程资格。原官15520706023/302911723755ns和98520375401ns只归档核读，common新费在子job单列不重复累计；每次真正新算/失败均保存cost。cfg中的旧binary metric是来源回执身份，未把随d改变的数学g误称同一物理固定g。"
+    }
+  ]
+}
