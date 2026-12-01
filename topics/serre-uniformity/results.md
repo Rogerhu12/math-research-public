@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三倒数carry的完整同源迹及指定Cartier值**：[R1742](results/R1742-original-three-CM-reciprocal-carries-by-the-full-p-isogeny-trace-and-Cartier.md)把四固定CM域的原三倒数carry接到同一组真实p+1同源邻点：full-six的Hecke零迹、二核交换与实际CM局部单位轨给T_L=ζT₀、v(T₀)=1/(p+1)，只余原差微分第p槽。Legendre KS/H²的绝对Cartier读数精确消掉共同物理周期；原三标记给44、55、25、52四个指定原函数，三carry全零等价于M_i(s)=q_i(s)M₅₅(s)，i=25,52,44，s^p=1−s。属四Fermat商的四映射给固定等源：三差零只付唯一长度二挠抬升存在；等于原CM抬升另须τ(Q)=0。全部指定零支保留，不以任意SS点替原点；不推广四d至全部非CM。
+
 - **原同源高槽恢复全节点Frobenius及真负前驱**：[R1744](results/R1744-original-isogeny-high-coefficients-recover-node-Frobenius-and-negative-CM-predecessor.md)由1741全部原η高槽经Jacobi算子单位三角逆求唯一R∈X·Fp[X]≤N；Green原函数的(1−X)^p由两端锁定，逐节点恢复rem_((1−X)P)X^p。故同一高槽还完整给P3、实际D_*负前驱、β1及同一χ，两自由槽不改；原两E±字面有共同乘子。首高槽j₀与两端归一接触ℓ给实际形状楔：ℓ+j₀≥N时非零，较小支的最高槽为单位乘b₀b_(ℓ+j₀)−b_ℓb_j₀，须保其零支。反射双图给N≤(12d−7)²+49、d=N−j₀+1，真正CM形状次数随p增长。完整J⁰总和/p、G★、公共twist和导数全零支仍在，未由多项式非零断指定根失配。
 
 - **原反向商越p高槽与真实正CM非标量首位**：[R1741](results/R1741-original-opposite-quotient-high-slots-and-reference-free-two-CM-readers.md)给原SS平滑Cauchy和的R_c/P及三尖完整有理式，再由真实反向ordinary商sψ=[μ]t^p+pη读取原v₂/H、literal两H差/p和Eisenstein差，消去1739任意参考。保精确P₀后模p³准备使所有H₁及z²返回抵消，L_z=L₀−(Λ/[μ])zt+pΛ̄μ⁻²zEη。真实η第p+3j槽等−μ²W_j/(3jΛ̄B₀²)；Pearson、Jacobi自伴及反射SS立方阶界证明首非零j₀≤k−2。原正CM的E₊恰X一阶，故高形状次数准确k−1−j₀≥1，与公共导数的k−1次不同；已用真实输入。完整两whole式(10)仍保J⁰整和/p、所有G★及同一公共δ，两导零和第三源均留；多项式不成比例不代指定共同根失配。

@@ -397,3 +397,11 @@
 - 课题外新增.github/workflows/serre-three-cartier-readers.yml，仅为本题公开Actions数学计算，read-only权限、部分克隆、无外部包；未在本地运行数学。只保存脚本/参数，运行输出不另入库或Release。
 - R1742真实Hecke/ST/Cartier来源稿正在完成，R1745已给完整闭式；此探针用于检验后续普遍非零方向，不把有限支持当证明。最近pull11:41:09，下一12:20≤12:41:09。
 
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1742 原三carry的同源迹与指定Cartier桥
+
+- [R1742](results/R1742-original-three-CM-reciprocal-carries-by-the-full-p-isogeny-trace-and-Cartier.md)把四固定CM域的原三倒数carry接到同一组真实p+1同源邻点：full-six的Hecke零迹、二核交换与实际CM局部单位轨给T_L=ζT₀、v(T₀)=1/(p+1)，只余原差微分第p槽。Legendre KS/H²的绝对Cartier读数精确消掉共同物理周期；原三标记给44、55、25、52四个指定原函数，三carry全零等价于M_i(s)=q_i(s)M₅₅(s)，i=25,52,44，s^p=1−s。属四Fermat商的四映射给固定等源：三差零只付唯一长度二挠抬升存在；等于原CM抬升另须τ(Q)=0。全部指定零支保留，不以任意SS点替原点；不推广四d至全部非CM。
+- 逐条保原Q_i、实际二同源B_i和同一p核列表；完整Hecke迹不等同单支[-p]。积分分母与p+1项数抵消，j≥2积分项估值≥2；Cartier常数按半线性开根再取p次方，符号和共同单位均已保留。
+- 全部四微分是固定属四商的完整正则基；改u_*为u_*+pδ时四局部位同步按各微分改变，清Q的唯一δ是否为零单独保。R1745将三个指定读数化为无超奇根求和的有限式，另结论单推。
+- 12:21原生pwd仍无环境；12:22真实partial pull请求f87a665938f45746d1a164b2cc3b573683c2a563，run46645458927/job142635391538排队，须≤12:41:09。原three-Cartier探针已success，实际log已读，有限结论另记。O0–O6全OPEN，继续实际排零。
