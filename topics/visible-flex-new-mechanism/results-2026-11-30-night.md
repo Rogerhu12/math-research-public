@@ -71,3 +71,5 @@
 - [整球有限旋场的真材料矩，Hodge §5](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)：线性作用于全部有限R，显式极帽误差，保两变端与全连续前提。
 
 - [真螺旋g的闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)：正宽全角精确三Gram/两号点法球，全部纬叶共面类刚性；全径两帽继续。
+
+- [正K帽、法管与实际材料相对框](results/R938-positive-curvature-cap-control-from-the-normal-tube-and-the-relative-material-frame.md)：完整帽刚姿余量双积分界及两真实第一型/二jet连接版本，保自由两帽、严格区分C0近g。

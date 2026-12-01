@@ -149,6 +149,8 @@ H40实际双环比较在已测的两极窗口/三细化层均未给反转；固�
 
 [螺旋g上闭测地纬圈](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)已给非零H_p的一阶曲率/挠率系统、周期位置恢复及正宽全角精确三Gram；整区间、两帽和跨远片法球仍开。全叶共面正曲率类已排到原圆管，实际续形须非平面，局部CK不冒完整闭族。
 
+[正曲率帽的真相对框界](results/R938-positive-curvature-cap-control-from-the-normal-tube-and-the-relative-material-frame.md)已成：exactg+全reach以双积分控一个共同帽刚姿的非刚余量；h≠g版本用U平方根/连接差/实际两形算子，同样只需完整二jet。两帽的相对刚姿仍自由；仅在真圆patch可用<2/125界，有限C0近g不授此帽值。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
