@@ -108,4 +108,4 @@ if(require.main===module) {
   if(sha!==prefix.registered)throw Error('wrong original field');
   console.log(JSON.stringify({sha,...prove(body)}));
 }
-module.exports={prove};
+module.exports={prove,rim,caps,interval:{S,rat,real,add,sub,sq,norm,plus,scale,pay}};
