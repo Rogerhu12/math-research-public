@@ -89,6 +89,8 @@ B能量轨道新增§5完整证：单一真实O实现多时线性位置/两jet�
 
 [同母双硬盘的定性内在间隙](results/R935-two-prescribed-disk-rotations-cannot-be-intrinsic-isometries-of-the-fixed-stadium-mother.md)：删除固定下凸恢复母平盘后，任精确g自同构在上连通平域必须为绕(+1,0)旋转；外椭圆平行曲线中心0也须固定，非零相位矛盾。全域两侧误差趋零经双Lipschitz紧性仍矛盾；没有1e−6定量，下一个真实输入应允许盘内部和整个XYZ自由。
 
+[真实材料圈的有向Gauss面积](results/R938-signed-Gauss-area-on-a-closed-material-loop-with-a-normal-arc-error-bound.md)：同g的两C²浸入法图填充面积模4π相等。真每边法向弧长l<π给球多边形单边误差≤−2log cos(l/2)，reach下可用真实材料弧长/τ；测得两网弧速与梯形积只是有限估计。实际法向变分/atan2全导可生成新XYZ方向，不把近g或有限多边形相合冒连续g。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

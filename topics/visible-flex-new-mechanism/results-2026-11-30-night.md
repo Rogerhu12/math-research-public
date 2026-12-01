@@ -135,3 +135,5 @@
 - [固定母双硬盘动作的内在间隙](results/R935-two-prescribed-disk-rotations-cannot-be-intrinsic-isometries-of-the-fixed-stadium-mother.md)：非零旋转不可能为母自等距，固定相位有定性正间隙；未量化1e−6。
 
 - [单面正曲率限制指定两标终弦](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)：任精确C²同g浸入L≤R/(1−μ/2π)，排两个旧stadium固定g的指定半转；未量化近g。
+
+- [真实材料圈的有向Gauss面积及法向弧误差](results/R938-signed-Gauss-area-on-a-closed-material-loop-with-a-normal-arc-error-bound.md)：每边严格误差−2log cos(l/2)，配真实reach和材料弧长可连续使用。
