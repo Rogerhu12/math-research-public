@@ -44,7 +44,7 @@ Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一
 
 ## E219：较小原扭曲地方
 
-E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。另已付两cubic λ父及同q首矩unit：A=E1⊗AugC3的正usual恰一维，F_E⊗1真配对消Jα而检测独立类。固定C0=ξν73λ使旋转比Γλ⁻¹阶6，原Γ槽非零仍待。
+E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。另已付两cubic λ父及同q首矩unit：A=E1⊗AugC3的正usual恰一维，F_E⊗1真配对消Jα而检测独立类。固定C0=ξν73λ使旋转比Γλ⁻¹阶6，原Γ槽非零仍待。3处真实ST切差与8cusps/8SS divisor另证E3 cubic非挠；同q三参考unit，单腿coef-conjugate读(γ3λ,γ73)二阶unit，不能挪给(Γ,λ)。
 
 ## E389 与其他原门
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-fixed-quartic-rank-one-two-137-triples-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-minus23-second-cubic-three-lift-reference-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[fixed-quartic-rank-one-two-137-triples](results/R1082-a-fixed-rational-quartic-twist-of-analytic-rank-one-and-its-two-gaussian-triples-at-137.md)：固定quartic F35真analytic rank1（严格AFE），新g/h两triple同q全aux usual零；交换137一支使全4中心非零，原唯一中央零E137的GKS仍欠。 正文6b20567a4f9b9818adc32f43abb5b5ee87b56724；执行端不可用期间依根8/17以Contents小文本发表。
+[minus23-second-cubic-three-lift-reference](results/R1082-the-two-descending-lifts-at-three-give-a-second-nonzero-cubic-heegner-component.md)：3处真实ST切差及8cusps/8SS divisor给E3 cubic非挠；同q三伴随首矩unit。单腿coef-conjugate二阶已非零，但原Γ投影仍未比较。 正文ec756cf80a73415dfe5513cf1f81040b5f3b07f9；执行端不可用期间依根8/17以Contents小文本发表。
