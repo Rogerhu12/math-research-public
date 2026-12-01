@@ -31,3 +31,9 @@
 完整29453B证明：二次无理振荡谱的有限聚集只受光学均值平移；高模窗口谱间距与Hermite矩给压缩势紧性，真实高频正翼以共同图域/紧resolvent差处理。实际height势均值为零，固定根/光学长度的真实控制和有限weld修复均付。结论严格限于压缩非零偶模L² Fredholm，不冒全帽非线性tame逆、无限返回onto或宏幅。
 
 本条公共Actions真实CLI pull于2026-12-01T02:19:42.902756+00:00至0fd0956967cc27e70d26f111cc519cdcbff22e1c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET169-A — Astra-larger-e4e2a2bf-20261126
+
+31/32/58/Hermite四件仅共用已结束行政身份表头、路径前缀及原重复核读句；所有科学值、源参、恢复父和非选token原样。既有两个完整读器逐字还原全原件；9个完整原/中间附件保控制，当前53旧路径均已无。净省7225B，未把旧包收益重计。
+
+本条公共Actions真实CLI pull于2026-12-01T02:30:47.959352+00:00至edbbcfaadf00480751368ab71fd546f1e252f74c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
