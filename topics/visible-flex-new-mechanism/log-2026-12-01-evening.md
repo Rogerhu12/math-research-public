@@ -529,3 +529,14 @@ terminal_bvp_cont只核新增末节，根全文读新增b506ecdf并确认旧e5d7
 根全文核1ecb3d658及job142860202388实际四行RETURNED_COUPLED_SECONDARY，另实际API核run46708225497/headb130bd5dd50a72c6b042bbc77817bffbaafe0822、官15524026075/452968B/SHAd11d1eac4c2274c6a0ac1c62080842157e45097c76a0a7b067d5057b9440628a。新closing1905811770919ns，与旧H95四态1978048584171、初构817954852940、转入形613678669210分列，未重算精确近共振结论。
 
 原6/8/10/8分别真新增8/7/6/6，前两真实clock三数保note及官方q；后二保incoming clock、改全XYZ。独网31×67/.603、每腿18load，wholeκ159598.6940465/136238.0005884/1.8129178121/2.0281327899；η6643.2895547/18587.9049638/.72182272/.63999524。旧label/load同样实际读取，其κ124.8350277/6680.203156/1.54125033/1.62674434不以新峰替换。全部ballgap负；四true directed材料下界/wholeD均<.3，原样材.3304/.4174不能升格。原像证只枝1/3保，余像未知。下一候选须纳前两新尖峰真两jet与同一g，而非回旧网宣布改善。
+
+
+## 2026-12-01 — H101七源实际有向C5与中央真整D/两序tube
+
+<!-- reviewed-publication-key: r935-the-actual-directed-full-thirteenth-fifth-work-on-the-ground-strip-and-two-new-faces -->
+
+根完整独核五新源码2ddfb33c/ff9325f5/38d03fcb/648d8088/c0e278b6及cfg8ff96905/WFa5fee1d9，并读实际旧Space/Series、Solver/green、Data/BoxFamily、Plan.responses与certify_operator接口。Space.polynomial确为Cheb系数，所以T2增广在证界和实残差一致；同一even加权空间的有限/无限列有向left-defect<1才给B逆界，残差为y−(I−T13V+eφ)a，完整u/w及γ/l均真实围。
+
+原五个同stage/radius逆界只复用，新公共job对stage8六odd频道一次验证，不重做原十逆校准。第二阶返回5、第三阶返回9、curl/积分10/11恰用12递减椭圆，pole正负mode与3dU及9/4符号链同已推定理。三个独立子job中央旧J复用C3，两新face依原全图b唯一和有向斜率Newton求真C3；同一线性规约五q节点有向Lagrange给两相归一第五。各face之间的连续C3支仍不能凭端值宣称。
+
+whole_middle按真正新P的两高分箱、完整反演直径给中央椭圆体D/tube，x0≥0及两极0/0已处理；不存在loaded全程资格。原官15520706023/302911723755ns和98520375401ns只归档核读，common新费在子job单列不重复累计；每次真正新算/失败均保存cost。cfg中的旧binary metric是来源回执身份，未把随d改变的数学g误称同一物理固定g。

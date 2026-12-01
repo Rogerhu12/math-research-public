@@ -1,0 +1,49 @@
+{
+  "identity": "R935 normalized fifth work on the certified octic ground and two simple elliptic cubic roots",
+  "source": {
+    "identity": "R935 normalize the ground on the two faces and a nonzero interval of the actual near-resonant octic rectangle",
+    "run": 46708516823,
+    "job": 142861241930,
+    "head": "2cd240a078b6ad00b3896a76723ec7a39261c1d1",
+    "artifact": 15520706023,
+    "sha256": "84457f1cff40ab4fb09c8fde4fb4f5a481945401b049736cde57f688ed591257",
+    "fee": 302911723755,
+    "prior_fee": 98520375401,
+    "metric": "8d119a6e265cde426e86611ad8d29efbf5c33ba99adb5348ee8a4836213fa32c"
+  },
+  "analysis": {
+    "radii": [
+      "5/4",
+      "49/40",
+      "6/5",
+      "47/40",
+      "23/20",
+      "9/8",
+      "11/10"
+    ],
+    "degree": 456,
+    "bits": 640,
+    "section": 132,
+    "iterations": 32,
+    "positivity_tiles": 4096,
+    "fifth_radii": [
+      "87/80",
+      "43/40",
+      "17/16",
+      "21/20",
+      "83/80"
+    ],
+    "sizes": [
+      60,
+      104,
+      144
+    ],
+    "cut": 76,
+    "max_columns": 1600,
+    "margin": "7/8"
+  },
+  "face_steps": 9,
+  "tube_budget": 16001,
+  "diameter_tiles": 512,
+  "tube_target": "101/1000"
+}
