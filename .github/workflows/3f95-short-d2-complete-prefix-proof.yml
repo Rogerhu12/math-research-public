@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: 3f95-short-d2-complete-prefix-proof
   cancel-in-progress: false
@@ -21,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: d05bda28e1b1809f1e109eb5a57eda09a8c3ea8c
+          ref: 06841a63b87247b0bebe33e8da7d60d0b05698bd
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -40,11 +41,22 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_finite_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_meshes.py"
           node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_positions.cjs"
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_run.py"
-      - name: Export three R448 embedded meshes and advance all nine physical harmonics
+          node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_r450_geometry_replay.cjs"
+          node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_r450_rematerialized_position.cjs"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_r450_rematerialized_run.py"
+      - name: Retrieve the selected small vectors from the actual public R450 run
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/Rogerhu12/math-research-public/actions/jobs/142441195294/logs > "$RUNNER_TEMP/r450-public-history.txt"
+          test -s "$RUNNER_TEMP/r450-public-history.txt"
+      - name: Reconstruct R450, check its three meshes, and verify the new physical field
         shell: bash
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
           PUBLIC_WRITE_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_r448_mesh_and_next.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/complete-proof"
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_r450_rematerialized_run.py" --source "$RUNNER_TEMP/science" --history-log "$RUNNER_TEMP/r450-public-history.txt" --out "$RUNNER_TEMP/complete-proof"
