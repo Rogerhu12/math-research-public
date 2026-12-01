@@ -434,3 +434,5 @@
 - R938 [共材真36/216/0与完整端界](notes/2026-12-01-r938-thirty-six-compact-tangent-and-free-normal-attempts-on-the-selected-strong-metric.md)：新全网原账和不混用的旧300拒因。
 
 - R940B0 [共同空间真1与真正移动的曲率峰](notes/R940B0-one-shared-physical-step-on-the-intrinsic-chord-graph.md)：三个物理时间、三网与两种后态限定。
+
+- R940B [密切圆柱的可积三维修形](results/R940B-changing-one-principal-curvature-over-an-osculating-cylinder-of-the-moving-shell.md)：真实偏柱应变、全径窗和可选全局反图界。
