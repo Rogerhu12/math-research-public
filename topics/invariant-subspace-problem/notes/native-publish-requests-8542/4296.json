@@ -1,0 +1,29 @@
+{
+  "number": 4296,
+  "message": "ISP 整个Xi单c半图的U−3/W−2/W+1分别为原单位；两个二次域真实weighted排除并保k²(k−3)厚度，直接用实际U/W恢复b及原P0误差。",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4290共同M0/4295双半已普通排空，两M和两半质量偏离各仅共同cover，S32不播。4296整c半Xi付U−3/W−2/W+1并直接恢复b于U,W；4294全真C仿射P/N、4293四列高约束保，新单半完整输入静写。strictsum2四mean11源66列≤288、η1开图≤144和双因子保；新joint静稿待登记，旧AH6冻。p0κ/9240、16模块未完快照/全33绑定续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4295一般311",
+      "**4296一般311整Xi单半图已付三个真实坐标头，转直接有序U/W两参数；原相容仍开。** 4290整J_M=I+(𝒟,Xi,M_B,M_C)普通排空；整J_X仅付(M_B,M_C)共同cover，单M不全付。唯一S32成功/全部160列与32边/原尺度和支持回返保4290及回执，成功永不播。[单半三单位](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-single-half-mass-three-node-coordinate-units-and-direct-two-node-parameters.md)在c=1/2整图付U−3、W−2、W+1；U=3两端用两个实际二次域和真实weighted普通排除，k²(k−3)全厚度回1。k=2−W给b=k²(k−3)/(2U²(U−3))，误差2P0/[m³U²(U−3)]完整保。[双半已闭](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-simultaneous-simple-half-masses-quadratic-weight-and-actual-weighted-mean-ordinary-exclusion.md)只给(2b−1,2c−1)共同cover；[整𝒟0半质量偏导/P-N](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-square-zero-simple-half-mass-own-cubic-derivative-exclusion-and-global-affine-PN-return.md)付共同偏导头，c半整图唯一真C+十余系数+Θ20与全P16/N11双向。[Xi/M_B四列高约束](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md)的五次真实公因子/全21子式保全部厚度、仅裸参数非零。全15Gram/五mean/真实列/BC/self/onceδ/原尺度/最后Z同点保；正在形成新的完整单半两参数输入，未注册/未运行，单半和整个J_X尚未排空。"
+    ]
+  ],
+  "indexEntry": "- **4296. 已证明：整个Xi单c半图的U−3/W−2/W+1分别为原单位；两个二次域真实weighted排除并保k²(k−3)厚度，直接用实际U/W恢复b及原P0误差。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-single-half-mass-three-node-coordinate-units-and-direct-two-node-parameters.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。",
+  "logLines": [
+    "4296完整稿cdcfe4b1620cb53d467562d0867700f9c5c26a02，7901B/207，SHA31d51ef1…；c半准确P0给4P0/m³=2bU²(U−3)−k²(k−3)，k=2−W。U=3的W=2及W=−1两端分别有16x²−89x+30、16x²−9x−3普通父。",
+    "两端各用完整实际weighted mean；模5 x=4及模11 x=5只证有理余项非零，以两不可约二次的显式常数范数Bézout得原1。k²(k−3)全厚度将两个原身份拼回整U=3面，不把k²降到k。",
+    "付U−3后，由原P0的乘积单位逐因子付W−2/W+1；b=k²(k−3)/(2U²(U−3))恢复差2P0/[m³U²(U−3)]完整保。交换给另一半图；单半剩余全P/N/mean/BC/尺度/onceδ仍须同点，正准备真正新两变量完整输入，0数学执行。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-single-half-mass-three-node-coordinate-units-and-direct-two-node-parameters.md",
+      "blob": "cdcfe4b1620cb53d467562d0867700f9c5c26a02",
+      "sha256": "31d51ef17291b77bd5fb9f86f428509d4392d49651c19e5adc48a90e3553bb91"
+    }
+  ]
+}

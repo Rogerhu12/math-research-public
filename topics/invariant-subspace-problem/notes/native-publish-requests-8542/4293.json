@@ -1,0 +1,45 @@
+{
+  "number": 4293,
+  "message": "ISP 真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4290整J_M已普通排空/两M共同cover，S32成功不播。4293真M_B图四列全高P/N给5次共同因子及21阶子式普通必要式，裸参数非零未证空。4291四mean/11源66列selected≤288，4292η1开图≤144及准确零头双因子保；新联合FIRST待完整登记，旧AH6冻。p0κ/9240、16模块未完快照保，全25/33父/支持续；ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机20:51断开，按退避续工；GitHub runner可用，4291/92已分别真pull/push，两README未变，实际已读提交由上行及逐次回执保。S32唯一成功不播。私库20:55:14真pull/read5edcb05c13008f43c8abc17d4153bdab67048623，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2055-8542.json)，期限21:55:14，stable唯一负责。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4290一般311",
+      "**4293一般311整Xi的真实M_B开图已有四列完整高P/N非零普通必要式；整个图仍开。** 4290整J_M=I+(𝒟,Xi,M_B,M_C)普通排空；整J_X仅付(M_B,M_C)共同cover，单M不全付。唯一S32成功/全部160列与32边/原尺度和支持回返保4290及回执，成功永不播。[真实四列高P/N](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md)给两个15/10次式同一真实首一五次trace因子，全部25×25 Sylvester的21阶子式普通返回全P16/N11，保全部重数；固定全21子式平方和在裸四列参数非恒零。模3同原K有理专化秩23只证非恒零，不证明模其余旧源独立、空性或可反某一头。M_B图付实际J_A(x)/κ恢复，M_C图按真实交换；原第五列仍保BC/self/Veronese和全15Gram/五mean/一次δ/尺度/最后Z，不把L=0假列当物理列。"
+    ],
+    [
+      "**4175整个311",
+      "**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** 全原十五源、三整因子重数、33原父/支持/尺度普通1及4170旧成功/4171冻尾的准确来源与范围保本次完整快照和原[完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)；不迁未闭一般311、不重做。"
+    ]
+  ],
+  "indexEntry": "- **4293. 已证明：真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。",
+  "logLines": [
+    "4293完整稿c53d447c21f1720d13fcdf12cc254e041e5526e1，12537B/271，SHA7f58e2c8…；在真实M_B开图由原J_A(x)及其全部onceδ/profile误差支付κ恢复，前四真实列固定，实际第五列从两个完整P/N组合中消去。",
+    "H15=2P(X0)、J10=2N_D(X0)同除真实首一L5；全25×25 Sylvester经首一余商换基，全部21阶子式有完整原P16/N11普通cofactor，含全重数，不除参数pivot。固定全部子式平方和亦为普通必要式。",
+    "同原K与四列的有理专化模3给gcd(F5³,B10)=X²+X−1、rank23，故平方和在有理实专化严格正，只证裸四列参数非恒零。不是原物理解，不证模其余低源独立或真开图空性。",
+    "原实际第五列/BC/15Gram/五mean/完整onceδ及尺度全保；本篇0数学执行。归档open完整旧条目后压缩已闭4175定位，所有历史成功/冻尾范围保快照，不重开。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md",
+      "blob": "c53d447c21f1720d13fcdf12cc254e041e5526e1",
+      "sha256": "7f58e2c8d09e54e5f06309703dcc3d0e2f5916173d470fc70fb15ccbe5f66878"
+    }
+  ],
+  "archiveOpen": "notes/2026-12-01-open-before-high-PN-and-half-mass-4293-8542.md",
+  "publication_sequence": [
+    4293,
+    4294,
+    4295,
+    4296
+  ]
+}

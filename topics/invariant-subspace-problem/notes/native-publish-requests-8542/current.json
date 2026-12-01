@@ -1,147 +1,45 @@
 {
-  "number": 4291,
-  "message": "ISP retain all four actual means in one rank-six joint model and preserve unfinished p-zero source checkpoint",
+  "number": 4293,
+  "message": "ISP 真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4290整J_M已普通排空；整J_X仅付(M_B,M_C)共同单位cover，单M不全付，三真mean五源S32成功不播。4291 strictsum2四实际mean完整trace/Lagrange等价，11源66相对列同一秩6模型，选定坐标必要≤288；新联合FIRST静写，旧AH6冻。p0正确迹κ/9240保，16模块未完快照已存；全25/33原父/支持绑定和完整输入续，ISP未解。"
+      "- 外均值5：4290整J_M已普通排空/两M共同cover，S32成功不播。4293真M_B图四列全高P/N给5次共同因子及21阶子式普通必要式，裸参数非零未证空。4291四mean/11源66列selected≤288，4292η1开图≤144及准确零头双因子保；新联合FIRST待完整登记，旧AH6冻。p0κ/9240、16模块未完快照保，全25/33父/支持续；ISP未解。"
     ],
     [
       "- **执行环境：**",
-      "- **执行环境：** 本机20:51恢复又断开，按退避续工；GitHub runner可用。4290已21:05:38真push，21:05:36读c584d8e9b85d9412f889ae688daebe51afe144a3，两README未变；四次非快进均立即pull --rebase重推。S32唯一成功不播，[回执](notes/2026-12-01-common-M-S32-FIRST-complete-return-8542.json)。私库20:55:14真pull/read5edcb05c13008f43c8abc17d4153bdab67048623，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2055-8542.json)，期限21:55:14，stable唯一负责。"
+      "- **执行环境：** 本机20:51断开，按退避续工；GitHub runner可用，4291/92已分别真pull/push，两README未变，实际已读提交由上行及逐次回执保。S32唯一成功不播。私库20:55:14真pull/read5edcb05c13008f43c8abc17d4153bdab67048623，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2055-8542.json)，期限21:55:14，stable唯一负责。"
     ]
   ],
   "openLines": [
     [
-      "**4287严格总和二",
-      "**4291严格总和二共同RNC一次头已合入全部四条实际mean，原物理相容仍开。** [四mean完整普通等价与秩6模型](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-four-actual-means-trace-equivalence-and-joint-rank-six-model.md)保实际G/D/d/F及全部均值误差；四trace与四原mean通过真实Lagrange导数双向普通等价。R=QQ[w,ν]上首一三次Y×首一二次Z给自由秩6，rest c/d交换的固定分式用实际成对分母而非未付norm；四AH、真EQ/EK、原P4、四mean共11源全部形成66相对列。两模型余商/实际支持/两primitive及σ=0原排除都保，选定坐标仅必要≤288，未称physical orbit或空性。4287实际P4仅唯一η0+η1x及norm，4285三rest CRT/a2/Li/shifted头与4279实际i恢复保；全部原P/H/四K/28-FbarZ/尺度/nil同点保。4286旧AH6初始化失败0源，全尾冻；正在准备真正合入P4和四mean的完整新联合输入，未注册/未执行。"
+      "**4290一般311",
+      "**4293一般311整Xi的真实M_B开图已有四列完整高P/N非零普通必要式；整个图仍开。** 4290整J_M=I+(𝒟,Xi,M_B,M_C)普通排空；整J_X仅付(M_B,M_C)共同cover，单M不全付。唯一S32成功/全部160列与32边/原尺度和支持回返保4290及回执，成功永不播。[真实四列高P/N](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md)给两个15/10次式同一真实首一五次trace因子，全部25×25 Sylvester的21阶子式普通返回全P16/N11，保全部重数；固定全21子式平方和在裸四列参数非恒零。模3同原K有理专化秩23只证非恒零，不证明模其余旧源独立、空性或可反某一头。M_B图付实际J_A(x)/κ恢复，M_C图按真实交换；原第五列仍保BC/self/Veronese和全15Gram/五mean/一次δ/尺度/最后Z，不把L=0假列当物理列。"
+    ],
+    [
+      "**4175整个311",
+      "**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** 全原十五源、三整因子重数、33原父/支持/尺度普通1及4170旧成功/4171冻尾的准确来源与范围保本次完整快照和原[完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)；不迁未闭一般311、不重做。"
     ]
   ],
-  "indexEntry": "- **4291. 已证明：严格总和二的四条实际mean与四trace普通等价，全部11源进入同一自由秩6模型及66相对列。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-four-actual-means-trace-equivalence-and-joint-rank-six-model.md)保真实P4、EQ/EK、AH与所有模型/支持/均值误差，真c/d交换固定分式双向返回原父；selected(w,ν,Y,Z)必要长度≤288。两primitive含σ=0已付，全部原尺度/28-FbarZ/nil保；没有单位证书或空性结论。",
+  "indexEntry": "- **4293. 已证明：真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。",
   "logLines": [
-    "4291最终完整稿37d651d8137895ae827e9a5de52ffc2d5bd0ea37，24813B/303，SHA cb5ae69f…；四mean经真实Lagrange系数与trace普通双向等价，所有Δa/ΔG/ΔD/Δd/ΔF及μ/e保原余商。",
-    "首一Y三次×Z二次为R=QQ[w,ν]上秩6模型；实际qY、qZ、sY余商和k/Θ成对旧支持全部回原父。四AH+真EQ/EK+原P4+四mean共11源一次形成全部66相对列，必要selected坐标≤288；不付物理轨道/scale自由度或空性，旧AH6冻结不播。",
-    "4246原frame关系付ξ_fr普通逆−2g_frV_fr/q，含σ=0全厚度后才使用两frame重叠；不反g_fr。此前4287/4285实际query/P4/CRT和所有原P/H/K/28-FbarZ/尺度/nil均保。",
-    "同次保存p0第1–16静态模块及四个被替代v1文本和11/16模块manifest，均UNFINISHED/0执行/未FIRST；不是数学结论。真实33父、模型/支持逆误差和原尺度总绑定、驱动/固定JSON/证明/launcher继续，不重复旧成功或冻尾。"
+    "4293完整稿c53d447c21f1720d13fcdf12cc254e041e5526e1，12537B/271，SHA7f58e2c8…；在真实M_B开图由原J_A(x)及其全部onceδ/profile误差支付κ恢复，前四真实列固定，实际第五列从两个完整P/N组合中消去。",
+    "H15=2P(X0)、J10=2N_D(X0)同除真实首一L5；全25×25 Sylvester经首一余商换基，全部21阶子式有完整原P16/N11普通cofactor，含全重数，不除参数pivot。固定全部子式平方和亦为普通必要式。",
+    "同原K与四列的有理专化模3给gcd(F5³,B10)=X²+X−1、rank23，故平方和在有理实专化严格正，只证裸四列参数非恒零。不是原物理解，不证模其余低源独立或真开图空性。",
+    "原实际第五列/BC/15Gram/五mean/完整onceδ及尺度全保；本篇0数学执行。归档open完整旧条目后压缩已闭4175定位，所有历史成功/冻尾范围保快照，不重开。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-four-actual-means-trace-equivalence-and-joint-rank-six-model.md",
-      "blob": "37d651d8137895ae827e9a5de52ffc2d5bd0ea37",
-      "sha256": "cb5ae69ffe6551f146eb4c33d428308dd902b9ee49bb3049bbce55bd6d3b2a43"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/checkpoint-16-static.json",
-      "content": "{\n  \"status\": \"UNFINISHED_STATIC_INPUT_NOT_REGISTERED\",\n  \"createdUTC\": \"2026-12-01T21:17:20Z\",\n  \"mathematicalExecutions\": 0,\n  \"importsASTPilots\": 0,\n  \"firstRegistered\": false,\n  \"inputGoal\": \"whole original p=0 with all 25 physical residuals and all 33 original labels\",\n  \"supersedesCheckpoint\": \"78600a2afc8a77f4eedf040e33d5a2df92ec475a\",\n  \"historicalEightPinsRetained\": true,\n  \"moduleCount\": 16,\n  \"modules\": [\n    {\n      \"name\": \"arithmetic\",\n      \"filename\": \"whole-pzero-high25-arithmetic-UNFINISHED-8542.py\",\n      \"blob\": \"21dbaef216e1554f0f77203fd1821f314bab03ac\",\n      \"bytes\": 18549,\n      \"newlines\": 454,\n      \"sha256\": \"971273ba3796ac898db63b368e545d796c11cf3f6f8175b6b698cd8f5d4dea69\"\n    },\n    {\n      \"name\": \"finite\",\n      \"filename\": \"whole-pzero-high25-finite-UNFINISHED-8542.py\",\n      \"blob\": \"8b0fd6c28989d0f67984a67b1e47368ed1c07355\",\n      \"bytes\": 19215,\n      \"newlines\": 401,\n      \"sha256\": \"6cfa89b019784ab4709309a33b0b13d6c3f955efd067f35b27f02479bea241bd\",\n      \"supersedesHistoricalBlob\": \"c844d862197244fcdf616bdc0337f2227ad08265\"\n    },\n    {\n      \"name\": \"zmean\",\n      \"filename\": \"whole-pzero-high25-zmean-UNFINISHED-8542.py\",\n      \"blob\": \"7d297d9bf527ba2ba55319b300491d850878e984\",\n      \"bytes\": 6256,\n      \"newlines\": 141,\n      \"sha256\": \"b5a95ce46edb014d0192253b31f55c8cce0fa714c35079e7a0c492273a87526c\"\n    },\n    {\n      \"name\": \"original_model\",\n      \"filename\": \"whole-pzero-high25-original-model-UNFINISHED-8542.py\",\n      \"blob\": \"cefa73291905f25fee9da66ffc9467114e511867\",\n      \"bytes\": 17666,\n      \"newlines\": 393,\n      \"sha256\": \"ebbfb03bcf649bb897400575d3c4cafd426abd2d75db8ef8116fd500f2e08d71\"\n    },\n    {\n      \"name\": \"weight_dispatch\",\n      \"filename\": \"whole-pzero-high25-weight-dispatch-UNFINISHED-8542.py\",\n      \"blob\": \"43aa469d83dd07f6542f96bbe217905906d2d858\",\n      \"bytes\": 18973,\n      \"newlines\": 391,\n      \"sha256\": \"8f7d740a2fd8051b076a38939b0f2c238c424956f63d9a4dc065a4f3e87d7ee4\"\n    },\n    {\n      \"name\": \"position_dispatch\",\n      \"filename\": \"whole-pzero-high25-position-dispatch-UNFINISHED-8542.py\",\n      \"blob\": \"3518f8f5ba1a14e20992956a16f5f164ebf1437c\",\n      \"bytes\": 13958,\n      \"newlines\": 298,\n      \"sha256\": \"43377adfbdd99fff94ee9c7c45ba63c0f4b3dddf4d7080faf2137847f49d0e9b\",\n      \"supersedesHistoricalBlob\": \"a3412710366fb43f7a4d407a279b8974344e5e5d\"\n    },\n    {\n      \"name\": \"model_kernel\",\n      \"filename\": \"whole-pzero-high25-model-kernel-UNFINISHED-8542.py\",\n      \"blob\": \"af3b95b6a0aa2fdb1daab714ffaba248abdbbef3\",\n      \"bytes\": 10377,\n      \"newlines\": 201,\n      \"sha256\": \"3899fec4308cc5a930a41a372723ab206f4c2fd4da2dd96a485722f3ab16f289\"\n    },\n    {\n      \"name\": \"ordinary_expression\",\n      \"filename\": \"whole-pzero-high25-ordinary-expression-UNFINISHED-8542.py\",\n      \"blob\": \"c43c22cf61f91dd0cb4a500fc712eab837693a4c\",\n      \"bytes\": 18606,\n      \"newlines\": 401,\n      \"sha256\": \"de6653259dfae81564ab2318c407e5e1bf43e6b370934be36bbc826b9979c116\"\n    },\n    {\n      \"name\": \"whole_column_scan\",\n      \"filename\": \"whole-pzero-high25-whole-column-scan-UNFINISHED-8542.py\",\n      \"blob\": \"cdce9062b074d7ff54ed85e6f145b8166f1d13a9\",\n      \"bytes\": 7809,\n      \"newlines\": 136,\n      \"sha256\": \"028632179e78d3b76de0d2158b04feb1500caee8415255a77b09a5f2e19e0f3c\",\n      \"supersedesHistoricalBlob\": \"5dd892dc8782e250508eb425313ea3d5a0a94d61\"\n    },\n    {\n      \"name\": \"finite_fraction_transport\",\n      \"filename\": \"whole-pzero-high25-finite-fraction-transport-UNFINISHED-8542.py\",\n      \"blob\": \"b96586e3354f7a84eae564e62a73d6a1f1eb0cc0\",\n      \"bytes\": 9660,\n      \"newlines\": 190,\n      \"sha256\": \"9f7aa641386fb077add9a6bde171b32ec988b99c23aab288bc3364e260a3857a\",\n      \"supersedesHistoricalBlob\": \"1a9362889241d01b95894b5766cae80acb61e7bf\"\n    },\n    {\n      \"name\": \"original_factor_return\",\n      \"filename\": \"whole-pzero-high25-original-factor-return-UNFINISHED-8542.py\",\n      \"blob\": \"b95e7cf3e16e11dcedc69e9d62c291d7139a35d9\",\n      \"bytes\": 9236,\n      \"newlines\": 174,\n      \"sha256\": \"1fc1b63300cb8382b2716d3cde05495ba08746fa293a282e36a2130c9db896b0\"\n    },\n    {\n      \"name\": \"full_implicit_C\",\n      \"filename\": \"whole-pzero-high25-full-implicit-C-UNFINISHED-8542.py\",\n      \"blob\": \"7a0770d1de8a3c4677acf82335a8d9172577ee2e\",\n      \"bytes\": 8905,\n      \"newlines\": 178,\n      \"sha256\": \"706c03cab761a383e07aa4afca20107d6dbcef98eab78dd26e9e912972080030\"\n    },\n    {\n      \"name\": \"denominator_payments\",\n      \"filename\": \"whole-pzero-high25-denominator-payments-UNFINISHED-8542.py\",\n      \"blob\": \"e4c38a8e6f9a4212a92d5f18335f4878d34faece\",\n      \"bytes\": 6959,\n      \"newlines\": 145,\n      \"sha256\": \"609b3f527f46a38842e2134c531559467e62a9b17b372984800328f1ed323788\"\n    },\n    {\n      \"name\": \"full_support_table\",\n      \"filename\": \"whole-pzero-high25-full-support-table-UNFINISHED-8542.py\",\n      \"blob\": \"15af5e2a93e0eec2cea7d37bb33e988ed6c4db8f\",\n      \"bytes\": 6084,\n      \"newlines\": 107,\n      \"sha256\": \"610d4941ef26a2c13853b13f40f5a75d94ce00af5e6eec1b8ad1dab53bc1de3f\"\n    },\n    {\n      \"name\": \"chart_member_return\",\n      \"filename\": \"whole-pzero-high25-chart-member-return-UNFINISHED-8542.py\",\n      \"blob\": \"8ec54349bf75df85aa9165dcfb837933174530dc\",\n      \"bytes\": 7313,\n      \"newlines\": 132,\n      \"sha256\": \"a3eaf08421416e7e31a82c57140f04ab2c2d9da6840bbd5d460ee26329089cb0\"\n    },\n    {\n      \"name\": \"physical_33\",\n      \"filename\": \"whole-pzero-high25-physical-33-UNFINISHED-8542.py\",\n      \"blob\": \"2c17ec2e3f4adac90677e438976b694cde72d747\",\n      \"bytes\": 8107,\n      \"newlines\": 145,\n      \"sha256\": \"3f9d15e44b483e8977ffd89a2a5c2dfd8bd391976b573ab0e27a34bba11c3a86\"\n    }\n  ],\n  \"remaining\": [\n    \"Bind the actual 33 physical generators to every original-scale, weight, core, and position model parent with their exact ordinary identities.\",\n    \"Bind every support operand, its actual inverse, and its nonzero error to the same 33 original labels; substitute physical coordinates before collecting model quotients.\",\n    \"Complete original model and scale transports, whole-field component/factor assembly, deterministic driver and serializer, fixed stdin JSON, proof and once-only launcher.\",\n    \"No module has been executed, imported, compiled, parsed by AST, probed or piloted; this checkpoint is neither FIRST registration nor a mathematical result.\"\n  ],\n  \"budget\": {\n    \"singleProcess\": true,\n    \"innerSeconds\": 900,\n    \"addressSpaceGiB\": 6,\n    \"outerSeconds\": 960\n  },\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"attribution\": \"AI-assisted GPT-6.2 Astra, static unfinished source checkpoint\",\n  \"historicalSources\": [\n    {\n      \"name\": \"finite_v1\",\n      \"filename\": \"historical/whole-pzero-high25-finite-v1-UNFINISHED-8542.py\",\n      \"blob\": \"c844d862197244fcdf616bdc0337f2227ad08265\",\n      \"bytes\": 18673,\n      \"newlines\": 391,\n      \"sha256\": \"ac9fe841abb96494fdf9c9fbc9de3a6167cd8f873659c95f31498322bb95b683\"\n    },\n    {\n      \"name\": \"position_dispatch_v1\",\n      \"filename\": \"historical/whole-pzero-high25-position-dispatch-v1-UNFINISHED-8542.py\",\n      \"blob\": \"a3412710366fb43f7a4d407a279b8974344e5e5d\",\n      \"bytes\": 13917,\n      \"newlines\": 297,\n      \"sha256\": \"4651a26d0063e9cc59dcdc60e4012f4fd009e4c52b73f9e4ffe996e051eb139f\"\n    },\n    {\n      \"name\": \"whole_column_scan_v1\",\n      \"filename\": \"historical/whole-pzero-high25-whole-column-scan-v1-UNFINISHED-8542.py\",\n      \"blob\": \"5dd892dc8782e250508eb425313ea3d5a0a94d61\",\n      \"bytes\": 7383,\n      \"newlines\": 124,\n      \"sha256\": \"ce0de375ca38d5b2ab31c8a5b902bdf7651ecfee9fca25f1a8408561af15b16a\"\n    },\n    {\n      \"name\": \"finite_fraction_transport_v1\",\n      \"filename\": \"historical/whole-pzero-high25-finite-fraction-transport-v1-UNFINISHED-8542.py\",\n      \"blob\": \"1a9362889241d01b95894b5766cae80acb61e7bf\",\n      \"bytes\": 9361,\n      \"newlines\": 186,\n      \"sha256\": \"a72b70b25e5d580ebc7bdc8a31c643c8b004298ac08d4cf3dfc4428845c583e3\"\n    }\n  ],\n  \"sourceTextBytes\": 187673,\n  \"newerWorkInProgressNotPartOfThisSnapshot\": true\n}\n"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/historical/checkpoint-11-static.json",
-      "blob": "78600a2afc8a77f4eedf040e33d5a2df92ec475a",
-      "sha256": "cff20d46ed86ee28f311f7007c735cf5f721f24074f518c1c403d86a631fc4b5"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-arithmetic-UNFINISHED-8542.py",
-      "blob": "21dbaef216e1554f0f77203fd1821f314bab03ac",
-      "sha256": "971273ba3796ac898db63b368e545d796c11cf3f6f8175b6b698cd8f5d4dea69"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-finite-UNFINISHED-8542.py",
-      "blob": "8b0fd6c28989d0f67984a67b1e47368ed1c07355",
-      "sha256": "6cfa89b019784ab4709309a33b0b13d6c3f955efd067f35b27f02479bea241bd"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-zmean-UNFINISHED-8542.py",
-      "blob": "7d297d9bf527ba2ba55319b300491d850878e984",
-      "sha256": "b5a95ce46edb014d0192253b31f55c8cce0fa714c35079e7a0c492273a87526c"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-original-model-UNFINISHED-8542.py",
-      "blob": "cefa73291905f25fee9da66ffc9467114e511867",
-      "sha256": "ebbfb03bcf649bb897400575d3c4cafd426abd2d75db8ef8116fd500f2e08d71"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-weight-dispatch-UNFINISHED-8542.py",
-      "blob": "43aa469d83dd07f6542f96bbe217905906d2d858",
-      "sha256": "8f7d740a2fd8051b076a38939b0f2c238c424956f63d9a4dc065a4f3e87d7ee4"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-position-dispatch-UNFINISHED-8542.py",
-      "blob": "3518f8f5ba1a14e20992956a16f5f164ebf1437c",
-      "sha256": "43377adfbdd99fff94ee9c7c45ba63c0f4b3dddf4d7080faf2137847f49d0e9b"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-model-kernel-UNFINISHED-8542.py",
-      "blob": "af3b95b6a0aa2fdb1daab714ffaba248abdbbef3",
-      "sha256": "3899fec4308cc5a930a41a372723ab206f4c2fd4da2dd96a485722f3ab16f289"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-ordinary-expression-UNFINISHED-8542.py",
-      "blob": "c43c22cf61f91dd0cb4a500fc712eab837693a4c",
-      "sha256": "de6653259dfae81564ab2318c407e5e1bf43e6b370934be36bbc826b9979c116"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-whole-column-scan-UNFINISHED-8542.py",
-      "blob": "cdce9062b074d7ff54ed85e6f145b8166f1d13a9",
-      "sha256": "028632179e78d3b76de0d2158b04feb1500caee8415255a77b09a5f2e19e0f3c"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-finite-fraction-transport-UNFINISHED-8542.py",
-      "blob": "b96586e3354f7a84eae564e62a73d6a1f1eb0cc0",
-      "sha256": "9f7aa641386fb077add9a6bde171b32ec988b99c23aab288bc3364e260a3857a"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-original-factor-return-UNFINISHED-8542.py",
-      "blob": "b95e7cf3e16e11dcedc69e9d62c291d7139a35d9",
-      "sha256": "1fc1b63300cb8382b2716d3cde05495ba08746fa293a282e36a2130c9db896b0"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-full-implicit-C-UNFINISHED-8542.py",
-      "blob": "7a0770d1de8a3c4677acf82335a8d9172577ee2e",
-      "sha256": "706c03cab761a383e07aa4afca20107d6dbcef98eab78dd26e9e912972080030"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-denominator-payments-UNFINISHED-8542.py",
-      "blob": "e4c38a8e6f9a4212a92d5f18335f4878d34faece",
-      "sha256": "609b3f527f46a38842e2134c531559467e62a9b17b372984800328f1ed323788"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-full-support-table-UNFINISHED-8542.py",
-      "blob": "15af5e2a93e0eec2cea7d37bb33e988ed6c4db8f",
-      "sha256": "610d4941ef26a2c13853b13f40f5a75d94ce00af5e6eec1b8ad1dab53bc1de3f"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-chart-member-return-UNFINISHED-8542.py",
-      "blob": "8ec54349bf75df85aa9165dcfb837933174530dc",
-      "sha256": "a3eaf08421416e7e31a82c57140f04ab2c2d9da6840bbd5d460ee26329089cb0"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/whole-pzero-high25-physical-33-UNFINISHED-8542.py",
-      "blob": "2c17ec2e3f4adac90677e438976b694cde72d747",
-      "sha256": "3f9d15e44b483e8977ffd89a2a5c2dfd8bd391976b573ab0e27a34bba11c3a86"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/historical/whole-pzero-high25-finite-v1-UNFINISHED-8542.py",
-      "blob": "c844d862197244fcdf616bdc0337f2227ad08265",
-      "sha256": "ac9fe841abb96494fdf9c9fbc9de3a6167cd8f873659c95f31498322bb95b683"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/historical/whole-pzero-high25-position-dispatch-v1-UNFINISHED-8542.py",
-      "blob": "a3412710366fb43f7a4d407a279b8974344e5e5d",
-      "sha256": "4651a26d0063e9cc59dcdc60e4012f4fd009e4c52b73f9e4ffe996e051eb139f"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/historical/whole-pzero-high25-whole-column-scan-v1-UNFINISHED-8542.py",
-      "blob": "5dd892dc8782e250508eb425313ea3d5a0a94d61",
-      "sha256": "ce0de375ca38d5b2ab31c8a5b902bdf7651ecfee9fca25f1a8408561af15b16a"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/pzero-high25-UNFINISHED-8542/historical/whole-pzero-high25-finite-fraction-transport-v1-UNFINISHED-8542.py",
-      "blob": "1a9362889241d01b95894b5766cae80acb61e7bf",
-      "sha256": "a72b70b25e5d580ebc7bdc8a31c643c8b004298ac08d4cf3dfc4428845c583e3"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md",
+      "blob": "c53d447c21f1720d13fcdf12cc254e041e5526e1",
+      "sha256": "7f58e2c8d09e54e5f06309703dcc3d0e2f5916173d470fc70fb15ccbe5f66878"
     }
   ],
+  "archiveOpen": "notes/2026-12-01-open-before-high-PN-and-half-mass-4293-8542.md",
   "publication_sequence": [
-    4291,
-    4292
+    4293,
+    4294,
+    4295,
+    4296
   ]
 }
