@@ -26,7 +26,9 @@ A, Q, R, C, S, W = I.A, I.Q, I.R, I.C, I.S, I.W
 PROFILES = ((.009,.105,.042,.035,.30),
             (.009,.06,.025,.015,.19),
             (.009,.14,.05,.065,.43),
-            (.009,.19,.07,.06,.57))
+            (.009,.19,.07,.06,.57),
+            (.009,.045,.02,.012,.15),
+            (.009,.073,.028,.015,.22))
 
 
 class Family:
@@ -94,7 +96,17 @@ class Family:
         active = (~protected) & (r>=self.rb) & (r<self.rb+sum(self.profile[-2:]))
         if np.any(active):
             corr = self.reflected_trace(r[active],u,h,j<3)
-            z[:,active] += S.apply_radial(corr,rx[active],rxx[active])
+            corr=S.apply_radial(corr,rx[active],rxx[active])
+            if j in (0,5):
+                # Both corresponding faces use only the common old position near
+                # their equator.  A wide radial extension otherwise assigns the
+                # top trace on one face and the bottom trace on the other.
+                v=1-x[active] if j==0 else x[active]
+                equator_gate=A.smoothstep(v-.58,.34)
+                if j==0:
+                    equator_gate[1]*=-1
+                corr=S.multiply(corr,equator_gate)
+            z[:,active] += corr
         return z
 
 
@@ -150,10 +162,13 @@ if __name__=='__main__':
         gram,k = observe(f,(43,97),9,[0,1,4,5])[2]
         seams = C.H.H.checks(f)
         if seams['arclength_first_and_all_seconds']>2e-8 or seams['adjacent_position']>1e-9:
-            raise ArithmeticError(('outer material seams',i,seams))
+            print(json.dumps(dict(stage='discarded-nonclosed-extension',profile=i,seams=seams)),flush=True)
+            continue
         print(json.dumps(dict(stage='actual-reflected-trace-exterior',physical=f.physical,
                               profile=i,gram=gram,K=k,seams=seams)),flush=True)
         scored.append((gram+max(0,k-2.71),i))
+    if not scored:
+        raise ArithmeticError('no extension matched all six physical seams')
     selected = min(scored)[1]
     f = Family(rings,PROFILES[selected])
     C.complete(f,71,149,17)
