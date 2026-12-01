@@ -4,9 +4,9 @@ The two complete families have fixed-metric upper bounds of 0.02293 and 0.02303.
 
 At each fixed material point and time, the normalized first-derivative difference between the scaled and frozen families is less than \((3/2048)\,0.0337\). On the outer equator their positions agree. Join an arbitrary point on either half to its corresponding outer equator along the meridian of fixed true material angle. Its unmarked reference length is at most the full half-meridian length 3.1399792287094486. The marked reference adds the square of a covector of norm less than \(7\times10^{-6}\). The true marked path therefore has length less than 3.141. Integrating the derivative bound gives the **uniform position difference less than 0.000156**, in the same physical frame at the same time, and
 \[
- |D_{\rm scaled}-D_{\rm frozen}| < 0.000312 .
+ \big|\operatorname{diam}(X_{\rm scaled,h})-\operatorname{diam}(X_{\rm frozen,h})\big| < 0.000312 \quad\text{at each time }h.
 \]
-The same estimate applies to the Hausdorff distance of the images at a *specified common time* with upper bound 0.000156. At the initial time the two families coincide exactly. The difference of their final chord lengths for the same two labels is less than 0.000312. Identification of the labels from the unmarked endpoint images still requires actual transverse marker centers and embeddedness.
+The same estimate applies to the Hausdorff distance of the images at a *specified common time* with upper bound 0.000156. At the initial time the two families coincide exactly. Thus the problem's denominator, the diameter of the initial image, is **identical** for the two families. A single certified upper bound on the frozen initial diameter applies unchanged to the scaled family. The additional 0.000312 is only needed when bounding diameters at other times. The difference of their final chord lengths for the same two labels is less than 0.000312. Identification of the labels from the unmarked endpoint images still requires actual transverse marker centers and embeddedness.
 
 The geometry consumer `scripts/3f95_short_waist_d2_first_and_scaled_temporal_geometry.cjs` is commit `fcbf7d57a332e14a87dfb4d9de73e4f125aaebfc`. It computes the frozen body's full three-chart diameter with the actual signed Cartesian correction at each native node and second-derivative bounds in every native cell. The chartwise maxima are used directly because the original exterior band is now incorporated into the complete position. It allows the four stationary markers at both chord ends. It evaluates the actual marked chord centers and transversality using the precise selected time endpoint for each. Both families keep the previously certified absolute O(3) material lower bound of 0.193000000006670 at the outer equator.
 
@@ -19,3 +19,5 @@ node scripts/3f95_short_waist_d2_first_and_scaled_temporal_geometry.cjs tube sca
 ```
 
 The final two tube parameters limit work per invocation and the checkpoint is replaced atomically. The displayed radius and axis define a trial budget. No absolute diameter bound, tube acceptance, marker chord change, or endpoint-image separation for either family is recorded by this note. These require the actual field replay. The relative diameter estimate above is independent of that replay.
+
+The initial-diameter reporting code is commit `e5851f234938ceac823299bc2d86801dc1bd7bb3`. It exposes the all-time upper bound separately.
