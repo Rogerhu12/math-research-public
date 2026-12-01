@@ -623,3 +623,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r938-actual-polar-frames-and-both-principal-rates-after-the-second-four-graft-return -->
 
 最终3d0222d3ac5fdaa93b81cc7db24efdf3410f650b的核心和旧entry已由finite_angle_restore唯一全文审查；root只核最后entry225eda→76a82b的实际差异：RESTORED字段改为finite_four=latest_pin，新增sites数从reached计算，其余科学源码逐字相同。最终cfg/WF已读，125个hash路径全部确实checkout。父run46727738917/job142930297245/headf4c0f7d60cae453f7242d88b2e966e0fa2915745；官15533959764/246927B/6d3baef49b45fb4393c1e69a72356e7dd35080267b206841538903a71a79e938、原2228119746621ns及4/22完整保。实际六jet、δn和广义谱−λδg、两个主曲率、GL4/8和两伙伴方向独立，所有新端变动真重算整D/两幅；全连续材料证尚待，当前无新数值。
+
+
+## 2026-12-01 — Helix真四十拒后的完整空间正定矩阵结点
+
+<!-- reviewed-publication-key: r938-positive-physical-matrix-knots-after-forty-helical-line-trials -->
+
+最终四件b5d6541470532df3131ea089d7235a96a1254974已由finite_angle_restore唯一全文审通过；root最终cfg/WF和全部92绑定路径已核。真父46730045115/job142938584158/head9682c16fce8ceae6607e60ae50ea75b19e5ec4e7，官15535334557/498785B/3cdd8441897febb1b7d346b6d5301f651d215e0c8946b99644c8dde649afe8c6，新父2552382274767ns不作0；q4f53空append仅新零系数，不冒整曲面空。原126控全部保留，在[0,.35,.6,.70043734345799,.84,.9574757444718522,.9915352538380295,1]置实SPD路径，完整六jet/GL4与GL8两个有序矩变换。初端I守原g，终端自由须wholeD及完整材/像重新证；未声称新物理接受或最终三要求已合。

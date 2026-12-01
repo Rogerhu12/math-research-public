@@ -590,3 +590,5 @@
 - [B1两真实端体的七材料dyad证](scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py)：固定原g、精确消元，仅限统一空间伸张类。
 
 - [拼接八次真改形后的极切架/双主率](scripts/r938_change_the_actual_polar_tangent_frames_and_both_principal_rates_after_eight_joined_updates.py)：从实际第二次四形继续共同XYZ。
+
+- [Helix实际正定空间结点后继](scripts/r938_change_the_complete_cartesian_helical_position_at_separate_physical_matrix_knots_after_forty_failed_line_trials.py)：保存126控、四十真拒和原账。
