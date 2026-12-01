@@ -1,0 +1,87 @@
+name: Held10 q151 five material-labelled closed meshes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/held10-a1252693-q151-meshes.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-a1252693-q151-meshes
+  cancel-in-progress: false
+jobs:
+  meshes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: de108322f6d499a47672297743a4229d37e74ea3
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read current rules and restore the pinned runtime
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$RULES_READ"
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+          git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+      - name: Recover the three immutable complete q151 fields
+        env:
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: |
+          python "$TOPIC/scripts/resume_a1252693/recover_artifacts.py" --out "$RUNNER_TEMP/inputs" 15391678210 15391484434 15390973981
+          python - <<'CHECK'
+          import json,os
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])/'inputs'
+          expected={15391678210:'0f9c787abcf06f5961522d07114b4d9905a601b12d6e3170cd09ea6f88106ed4',15391484434:'b5997cb3f2c0419ea33d4ef2c00e68b107d474284a0a023cfff90aaa8c009e02',15390973981:'1f4f6677b90d608b2d100aae7a8202b5bbfcec34f23459e55a030442e9b9d10f'}
+          for key,sha in expected.items():
+              info=json.loads((root/(str(key)+'-manifest.json')).read_text())
+              assert info['zip_sha256']==sha,(key,info['zip_sha256'])
+          CHECK
+      - name: Reconstruct the exact shared two-jet cap and all five material phases
+        run: |
+          a="$RUNNER_TEMP/inputs"
+          python "$TOPIC/scripts/resume_605683e0/q20/regular_locked_cartesian.py" --joint "$a/15391678210" --representation "$a/15391484434" --developed "$a/15390973981" --out "$RUNNER_TEMP/joined"
+          python - <<'MESH'
+          import os,subprocess,sys
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])
+          def one(directory,name):
+              result,=directory.rglob(name)
+              return result
+          subprocess.run([sys.executable,str(Path(os.environ['TOPIC'])/'scripts/resume_a1252693/geometry/phase_mesh.py'),
+              '--tensor',str(one(root/'inputs/15391484434','tensor.npz')),
+              '--field',str(one(root/'inputs/15391678210','cap-field.npz')),
+              '--basis',str(root/'joined/cartesian-cap-basis.npz'),'--out',str(root/'meshes')],check=True)
+          MESH
+          git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+          cp "$RUNNER_TEMP/rules-read-heads.txt" "$RUNNER_TEMP/meshes/rules-read-heads.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-q151-five-material-meshes-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/meshes
+            ${{ runner.temp }}/joined
+          if-no-files-found: error
+          retention-days: 90
