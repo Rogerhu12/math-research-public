@@ -400,3 +400,5 @@
 - [R240：由完整物理端曲率选择实际split far端](results/R240-actual-split-far-selection-from-the-full-terminal-curvature.md)：独立P的新94步/seed Γ₂/实际Nash与R236内截面闭合全长返回，far H23 L2列≤2^-31223222；完整mean/选metric保留，正侧Robin及其他世界口仍须同解。
 
 - [R241：真实terminal height桥只有一个moving幅值退出](results/R241-terminal-height-continuation-with-one-moving-amplitude-exit.md)：固定起始height与同Z的实际split far桥，重付raw左迹、均值、两物理能量及degree/compactness；Z<5.52e−10，剩raw8e−7或t1，未宣称t1。
+
+- [R244：真正侧连续分支仅剩逐点幅值退出](results/R244-positive-continuum-with-one-pointwise-amplitude-exit.md)：原角component-sup和≤5.6e−7下重新核oriented>.82Hb、两means与真实端、六导compactness，不加未知Wiener/斜率门；仍须排唯一pointwise退出或证明t1。

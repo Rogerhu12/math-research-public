@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:06:00 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:11:25 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至55938e5784272e390d3e74b353530feafd883e8a；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至569b9ddedbe3a5f299025b0d1aa51cf6c7c63138；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
@@ -20,6 +20,8 @@ R232新无slope域真实端Z_R<5.34e−10，仅raw/cut/t1；R236真实全长两�
 R240独立内Dirichlet P经真正94步/新seed Γ₂/far Nash及同S=L−16相接，闭完整full-long返回：b^sp(Z)唯一于2^-60 Wiener球，far高度H2963<2^-49999998、H23 L2列≤2^-31223222。旧D0/CL保留且CS−CL实付；新Γ不冒充旧Γ，正侧Robin/scalar及负侧/世界仍待。
 
 R241真实terminal bridge b_t=(1−t)b_b+t b^sp(Z)连接Qb；所有内cut门移除，仅raw moving幅8e−7或t1。重新由raw付左Y(.9)<1.06e−7、全mean<6.667889e−9、端Z<5.52e−10及有限H6 compactness；新Γ只在自己的t1使用，未证达到t1。
+
+R244新原角逐点域只有component-sup和5.6e−7或t1；真oriented form>.82Hb，mean<6.667889e−9、端Z<5.52e−10。R243逐点Lipschitz、有限GN链和dyadic核替代未知Wiener控制，H6 compactness/degree保；未用任意raw状态DF逆。
 
 ## 同一对象及全部完成门
 
