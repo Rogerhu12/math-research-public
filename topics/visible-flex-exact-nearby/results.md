@@ -382,3 +382,5 @@
 - [R232：无全体斜率门的真实正支不能在物理外端退出](results/R232-physical-terminal-contact-excluded-on-the-slope-free-positive-component.md)：原参数与自己的height/Robin下Z_R<5.34e−10；仅raw幅值、hybrid cut或t1继续待定。
 
 - [R233：完整finite postJ两行与独立无穷项](results/R233-post-J-nonlocal-rows-and-independent-infinite-collar-fees.md)：原非局部有限两行raw<.003877/right<.000318265；local∞raw<.00403及独立mean分别支付，余域不免。
+
+- [R234：完整local Ai源的长势展开与全无限输入](results/R234-complete-local-Ai-source-with-a-long-potential-enclosure.md)：原13系数加完整Cauchy系数盘至128，全部16×41新格有向成功；raw<.024980293058/right<.002050779001，∞已计且不移动投影。

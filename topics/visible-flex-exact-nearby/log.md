@@ -201,3 +201,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:11:42 UTC，Astra-exact-fa7bea82-20261201：R232全核R185值界、R207未知斜率消去、R216/R224加倍标记列及R219完整原recursion。重哈42313B canonical43a40084…并核两真实cut窗口嵌套，固定数值V2正下界反推原g0；13项新有理门逐一通过。完整低频kernel积分与原ordinary fee重验，未将原强导数数据外推至新解。terminal严格排除，raw/cut/t1仍待。两README核于777b4ab2ed7c6cf13a5e5ac7ae31e05f58108db8无变。
 
 - 2026-12-01 11:12:57 UTC，Astra-exact-fa7bea82-20261201：R233逐式核AGNF原完整mixed L1、GIV两参考无限源、GMI独立mean及GSW相邻输入取消，保两circle inverse/两means/投影位置。11项有理乘积及平方比较通过，不重旧科学；三类界分原natural、raw及已归一单位，禁止重复付local无限。pull两README在3f850c78a9c31e74804b9c6bc3bbf621d9b47f3b无变。
+
+- 2026-12-01 11:14:32 UTC，Astra-exact-fa7bea82-20261201：R234全读新脚本、原angular Taylor/whole-lag receiver/实际势系数合同。1206B全stdout重哈518e6e1d…，16格×41频带完整，输入112件SHA8c7e…e71763、新source3d0443a5…与运行69e9905一致。原12阶之后的Cauchy系数盘扩至127，未置零未知尾；真角余和物理两导均留。四项最终有理/平方门通过，全∞local单位分列；其余外域/非局部/mean/端与positive仍待。两README核f05f1449无变。
