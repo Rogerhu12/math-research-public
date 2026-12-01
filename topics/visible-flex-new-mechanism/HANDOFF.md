@@ -33,7 +33,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 [H55自由初速度](results/R935-a-material-load-continuation-chosen-by-the-nonrigid-initial-velocity-of-the-entire-saddle-sphere.md)，七图ce3307a6。同cd1b初形精确q=0起，实际双网三Gram/球面强力谱去6刚体；不预设两脸对转。8个真O(3)负载到.3D×1.0004，4导向/全XYZ修正、真实S5段与全时Gram重读，真两手有理矩及初标导分记。H53官档仅取已测坏标签，不继承旧q/步数；低谱不冒精确核，完整g/reach待实返。
 
-[H56真四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2，.201有向79胞/40叶/0待定严格过；理论b*精确m2核与实b#仍分开。两符号7载荷，真53/59修正；.085级实材约.086D/η约.05/κτ<.95、球正，末+η.6111/κ1.2934/材.19526D，−η.7444/κ1.2062/材.27304D，均负球且0全门。同一g的高阶相容续算待自然真实返回。
+[H56真四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2，.201有向79胞/40叶/0待定严格过；理论b*精确m2核与实b#仍分开。两符号7载荷，真53/59修正；.085级实材约.086D/η约.05/κτ<.95、球正，末+η.6111/κ1.2934/材.19526D，−η.7444/κ1.2062/材.27304D，均负球且0全门。H57七图70fbc065接同一b#/A及两真末，联合二三阶/双stress后四阶、两个5/6阶全XYZ场共一时路，真全时12次Gram与两手/κ/球实读；同初.201/A>0只可另证短初段，宏幅仍须完整达标。
 
 ## R940B## R940B：两个原支分别续算
 
