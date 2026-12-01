@@ -257,3 +257,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:34:30 UTC，Astra-exact-fa7bea82-20261201：R259在真实变型根用signed D=Π(u²−Kv²)恒等式和真实Gram一次全局收费，570原公共格得无权全频odd<8.62e−8、双分量<8.65e−8，至.242 odd<2.07e−7；完整mean/同trial在内，不宣称pointwise。13:31 executor再重连，R257原本地提交保留，pull/rebase后已成功推53bcc0974ddecc57101926dbb700e1bc411066d9；原anchors从完整已核gzip纯解码恢复，不重旧scientific目标。
 
 - 2026-12-01 13:41:56 UTC，Astra-exact-fa7bea82-20261201：R262真根退化半盘核在同R244闭域给全角component-sup<5.562e−7，真实根mean用3.04e−9+3.84e−10；1960全径向格/两原signed cubics/原Gram全含。补原3066:3322单cell证据覆盖取消式整20us段，不重跑。13:39私库实际pull/read-diff至0ea2f2b5546c6812837aa266a239eac798caaa8b规则无变、QUEUE仍本会话进行中。两仓sparse-index已重建；私仓远端pack219336936B逐SHA迁/tmp缓解ENOSPC；已公开重复草稿迁workspace保原文，非数据入库。
+
+- 2026-12-01 13:47:53 UTC，Astra-exact-fa7bea82-20261201：R253完整common-input CG源导数精确抵消V0,R，保Φ与真实B_RHΥ、正逆/两mean/selectedheight再负传播。WOBSA60416B ba8e647cc4572333407b8979f98315e94dbab53ff2ff0086fe1d1dcdb0f17b79，canonical429B3098bbc51c19c5f106bcd8ebdf882bcc1b06749c4052ac18822e97d09b723beb；宽joint归一5.739e37非收缩。按根15两旧ready清单退回f0090502c190619b8f10de90c9b10f8928b25ce1，完整路径/字节/SHA/blob在two-generated-ready-inventories-history，证明过程全留。
