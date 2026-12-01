@@ -130,6 +130,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H106真双模首场](results/R935-two-genuine-angular-jacobi-modes-and-a-degree-five-equation-for-a-mixed-cubic-compatible-velocity.md)：新静态γ3=γ13=0须真二维有向收缩，原单侧/近核不冒充。共同物理cofactor四次势只多DRe(q²w³v̄)，混合四投影化P=A+sB=P′=0及五次消式；12偶响应/其余三阶范围/有限运动均仍需真构造。
 
+- [Helix Gauss真9](notes/2026-12-01-r938-nine-changes-of-the-helical-material-gauss-frames-and-their-ordered-physical-contacts.md)：新9/34/9、2149956251292ns，73新控/126总，η1.007013/κτ1.822390/球1.766380仍失败。现末严材>.3D、自由法slab重证像≥1/16384；接真实q/新峰作同组仿射有限步，不沿旧frame只试倍数。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
