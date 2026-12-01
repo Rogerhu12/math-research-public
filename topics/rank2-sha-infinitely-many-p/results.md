@@ -3,3 +3,5 @@
 [此前完整记录](results-before-api-original137-fixed-st-two-katz-criterion-20261201.md)，逐字正常分卷并保全部证明链接与旧档链。主目标未完成，指定原投影非零仍待。
 
 已证明：固定原136/完整dyadic toric微分的整ST测度A_p满足A_p(−1)=真实Gauss归一全Heegner log Y；Waldspurger逐有限测试、真实raising范数及D=4周期消去给A_p(s)^2=C K_p(R_s^-1)K_p(R_(s+1)^-1)，C为一次校准的固定非零代数数。原augmentation MC给首因子ord≥usual Selmer corank；A′_p(0)≠0或Y/p单位任一即可证原全Sha[p∞]有限，无需parity。后者等价单个未deplete代数CM值δ₂^(p−1)f(i)恰一位p整除；无穷p满足仍未证。 [完整证明](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)。
+
+已证明：固定一次k≡1 mod8及B_k≠0，取真实ordinary CM族g_s的全dyadic/137测试后固定θ^k评价J_p。逐Satake配对、变权Petersson/raising、真实p-Euler与周期给J_p(s)^2=C′K_p(R_k^-1)K_p((ψγD_p^s)^-1)；整个第一因子在充分大p为单位。故原单Katz增广阶=2ordJ_p，完整单侧J′_p(0)≠0或v_pJ_p(−1)=1即付原whole usual Sha[p∞]有限。已知非零特化只保J非零函数，不保导数；无穷p条件仍欠。 [完整证明](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)。
