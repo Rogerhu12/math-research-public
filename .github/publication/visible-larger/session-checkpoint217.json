@@ -1,0 +1,274 @@
+{
+  "schema": "visible-larger-root-continuity217",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "recorded_utc": "2026-12-01 16:51:12 UTC",
+  "previous_checkpoint": {
+    "commit": "d32fe1db9c5974683b4d9944e1be7ccb19bcb2bb",
+    "role": "Root complete216 continuity after actual215, latest originals and exact revised proofs",
+    "path": ".github/publication/visible-larger/session-checkpoint216.json",
+    "name": "session-checkpoint216.json",
+    "bytes": 16931,
+    "sha256": "c00fd81a6e9670dfa304a6a24669b861ee40c2a925de0562ebe25eb89f8c547e",
+    "git_blob_sha": "3ed8e623106e1edd80ebefd55d871a31ee6d74ea"
+  },
+  "actual216": {
+    "run": 46692258853,
+    "job": 142802556293,
+    "control": "d32fe1db9c5974683b4d9944e1be7ccb19bcb2bb",
+    "events": [
+      {
+        "event": "publication_credential_kind",
+        "item": "NAV216",
+        "kind": "repository"
+      },
+      {
+        "event": "readme_after_true_pull",
+        "item": "NAV216",
+        "attempt": 1,
+        "head": "034884935fe59fa3a44832f89675f6f2cecd95c7",
+        "utc": "2026-12-01T16:38:52.570924+00:00",
+        "reads": {
+          "README.md": {
+            "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        }
+      },
+      {
+        "event": "published",
+        "item": "NAV216",
+        "source": "48b9fcf653dfb1676f2c31ecd18828daca346356",
+        "parent": "034884935fe59fa3a44832f89675f6f2cecd95c7",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T16:38:52.570924+00:00",
+        "topic_before": 199809928,
+        "topic_after": 199809975,
+        "run": "46692258853"
+      },
+      {
+        "event": "publication_credential_kind",
+        "item": "R1285",
+        "kind": "repository"
+      },
+      {
+        "event": "readme_after_true_pull",
+        "item": "R1285",
+        "attempt": 1,
+        "head": "48b9fcf653dfb1676f2c31ecd18828daca346356",
+        "utc": "2026-12-01T16:38:57.360010+00:00",
+        "reads": {
+          "README.md": {
+            "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        }
+      },
+      {
+        "event": "published",
+        "item": "R1285",
+        "source": "ba122b81d3f0e7648cef214ceab48c37b1b5d605",
+        "parent": "48b9fcf653dfb1676f2c31ecd18828daca346356",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T16:38:57.360010+00:00",
+        "topic_before": 199809975,
+        "topic_after": 199855442,
+        "run": "46692258853"
+      },
+      {
+        "event": "publication_credential_kind",
+        "item": "R1286",
+        "kind": "repository"
+      },
+      {
+        "event": "readme_after_true_pull",
+        "item": "R1286",
+        "attempt": 1,
+        "head": "ba122b81d3f0e7648cef214ceab48c37b1b5d605",
+        "utc": "2026-12-01T16:39:01.929309+00:00",
+        "reads": {
+          "README.md": {
+            "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        }
+      },
+      {
+        "event": "published",
+        "item": "R1286",
+        "source": "742827238fca76fddee2267bf7c01462cd1fa436",
+        "parent": "ba122b81d3f0e7648cef214ceab48c37b1b5d605",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T16:39:01.929309+00:00",
+        "topic_before": 199855442,
+        "topic_after": 199870116,
+        "run": "46692258853"
+      },
+      {
+        "event": "publication_credential_kind",
+        "item": "ACTUAL215",
+        "kind": "repository"
+      },
+      {
+        "event": "readme_after_true_pull",
+        "item": "ACTUAL215",
+        "attempt": 1,
+        "head": "742827238fca76fddee2267bf7c01462cd1fa436",
+        "utc": "2026-12-01T16:39:06.175254+00:00",
+        "reads": {
+          "README.md": {
+            "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        }
+      },
+      {
+        "event": "published",
+        "item": "ACTUAL215",
+        "source": "039aaeaf385e5f3d7769ecc823b0d588d723d05d",
+        "parent": "742827238fca76fddee2267bf7c01462cd1fa436",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T16:39:06.175254+00:00",
+        "topic_before": 199870116,
+        "topic_after": 199878838,
+        "run": "46692258853"
+      }
+    ],
+    "whole_log": {
+      "role": "Actual216 full administrative public job log, size checked and root fully read",
+      "path": ".github/publication/visible-larger/public216-whole-job.log",
+      "name": "public216-whole-job.log",
+      "bytes": 22790,
+      "sha256": "8d063179a9a5a6900979e16772772b39f7e6869a58db5c51fc7740ed78b69405",
+      "git_blob_sha": "29fb4286a4c0eb4cafa119d4c8777e1b8ae16eb6"
+    },
+    "status": "completed",
+    "conclusion": "success",
+    "whole_log_root_read": true
+  },
+  "pending217": {
+    "batch": {
+      "role": "One complete proved conclusion, ordinary CLI217",
+      "path": ".github/publication/visible-larger/batch.json",
+      "name": "batch.json",
+      "bytes": 3956,
+      "sha256": "055cc10c1ebad3e413ea19fcbeb9922acc80a9ad97c806c929d1e28be7e941f1",
+      "git_blob_sha": "f571f45aecfb5f901c7a624013aeb7ec8c84c7f0"
+    },
+    "proof": {
+      "role": "Complete proved robust four-mark certificate for a small joint initial metric",
+      "path": "topics/visible-flex-larger-amplitude/results/R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md",
+      "name": "R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md",
+      "bytes": 10842,
+      "sha256": "0b71c41820698559302b8342fffaaf99229fb4fb7cae657847813bef519ad4d1",
+      "git_blob_sha": "7ff87cd1a135b5ca0cf6963fb124f43ef7383610"
+    },
+    "source_body_verified": true,
+    "independent_mathematical_review": "exact_cap_closure checked all constants and same ten-wave material coordinates; proof completed by root."
+  },
+  "latest_root_local_pull": {
+    "actual_pull_utc": "2026-12-01T16:01:42.477650+00:00",
+    "head": "d3bed85ce6ddae96d8fc7d33abc6c05a5c3837e8",
+    "readmes_unchanged": true,
+    "repo": "/dev/shm/visible-larger-e4e2a2bf-public215"
+  },
+  "new_local_pull": "A new partial sparse main clone/pull is currently actually running in exec session36233; no success asserted before return.",
+  "original_logs_metadata": [
+    {
+      "job": 142802556293,
+      "bytes": 22790,
+      "sha256": "8d063179a9a5a6900979e16772772b39f7e6869a58db5c51fc7740ed78b69405",
+      "root_whole_read": true
+    },
+    {
+      "job": 142787220024,
+      "bytes": 21671,
+      "sha256": "f71978d49b3bc2e13c5eb32474ed8ae7e5d2847d7080d329d5f9b9809ec3c5e4",
+      "root_whole_read": false
+    },
+    {
+      "job": 142787414412,
+      "bytes": 25203,
+      "sha256": "1df4c504fd83bf7ee1c89621520d44b33da15f77c716fec58959fb744e3f2dbe",
+      "root_whole_read": false
+    }
+  ],
+  "run164_actual_design": {
+    "run": 46688370893,
+    "head": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
+    "status": "in_progress",
+    "observed": "2026-12-01 16:42 UTC",
+    "pid_not_yet_root_read": true,
+    "never_repeat_first_launch": true
+  },
+  "next_retirement_delivery": {
+    "path": ".github/publication/visible-larger/run105-run108-run109-run124-completed-reports-retirement-delivery.json",
+    "bytes": 28494,
+    "git_blob_sha": "dc271badc958f0b1373d08e1adec147b72a31db9",
+    "sha256": "dc822ee3334c4a3a6cc57d873300a82ddc1ba92fb57a552781af6b3ef011dddb",
+    "root_delivery_whole_read": true,
+    "qualification_hook_specs_not_yet_root_reviewed": true,
+    "gross": 357407,
+    "new_recipes": 83711,
+    "net_before_receipts_nav": 273696,
+    "conservative_after_40000_receipt_reserve": 233696,
+    "scope": "105/108/109 true scientific exits zero; only124 standard-reverse/enriched-forward/enriched-reverse completed jobs.124 overall cancelled/standard-forward unknown remains protected;157alreadyretired not recounted."
+  },
+  "retirement_review": {
+    "delivery_and_hook": true,
+    "spec105_lossless_whole": true,
+    "spec124_root_body_not_yet_reviewed": true,
+    "spec108_109_and_topic_recipes_pending": true
+  },
+  "new_scientific_input": {
+    "allocated_run": 165,
+    "reservation_check": {
+      "main": "bbddac7a2aea8137c541f431c3ec3ae3c26099a3",
+      "workflow_entries": [],
+      "computation_entries": []
+    },
+    "delivery": {
+      "bytes": 4057,
+      "git_blob_sha": "f361c0de8d07039266d2ab0a8e4c07310838c868",
+      "sha256": "572354d5397fef65dff5faca88a7886049b049784333d8fa66b0eb7e51accaf4"
+    },
+    "state": "Source static review in progress; old37ecdf delivery superseded by finite-tile NaN correction. No scientific execution or publication/dispatch yet. Complete independent administration being written.",
+    "all_original_budgets_preserved": true
+  },
+  "rules": {
+    "root_readme": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "hourly_actual_pull_required": true,
+    "private_queue_actual_commit": "e8b9eb054e26b3614e5a1b080c87b4ad35e74a47",
+    "science_only_public_actions": true,
+    "root_owns_refs": true,
+    "whole_small_texts_only": true,
+    "topic_max_bytes": 200000000,
+    "H_max_exclusive": 10000,
+    "open_max_exclusive": 30000,
+    "all_scientific_budgets_and_true_parents_preserved": true,
+    "completion": "One connected closed strongC2 movie, fixed SPDg, whole-point/all-t relativeGram<=1e-6; material E3 quotient>=.2diamF0, nonzero image quotient, all reach>=.1diamF0; actual same-input refinement to original numerical floor and multiple whole meshes."
+  },
+  "next": [
+    "Observe actual217 independent CLI push; do not overwrite pending canonical plan.",
+    "Whole-read original bootstrap and unit2 reader logs; register only actual facts and receipt identities.",
+    "Complete root review then retire the four individually qualified completed report families; unknown124 fourth branch remains protected.",
+    "Finish new Run165 source/admin review and genuine separate ordinary S/A publication, original full science; continue nonlinear common-g mathematics."
+  ],
+  "topic_complete": false
+}

@@ -1,133 +1,15 @@
 {
-  "base_main": "d6d6df3978a5f05a3065361f2c9b8d1272f667fb",
+  "base_main": "bbddac7a2aea8137c541f431c3ec3ae3c26099a3",
   "items": [
     {
-      "id": "NAV216",
-      "message": "docs(visible-larger): preserve whole215 history and current original execution responsibilities",
-      "files": [],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "[整理前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae/topics/visible-flex-larger-amplitude)（H9197B/Gitb2a8a4e4be621019f58468ec66c89798e475d182；open16805B/Git4791483a8b189eca7e79bf8a9c889a343ee0571e；log8105B/Gitb3b521319bb6e0cb92dd2bc12c2296d886a4c69b）逐字保全部旧限定、父/未知/prepared及更早链。原证明/源参与[完整索引](results/INDEX-after-R874.md)原位。214两条已真CLI刊，非科学达标。",
-          "text": "[本次前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/d6d6df3978a5f05a3065361f2c9b8d1272f667fb/topics/visible-flex-larger-amplitude)（H9065B/Git586a92a9c2bf667da90038c57c88223305c320ff；open18202B/Gitc1693b3254047994cc57be4aeaa24d51b09becd4；log11197B/Gitba9b446bb6e54686b38e92c8247295008ec6f700）逐字保全部旧限定、父/未知/prepared与更早链。原证明和源参均原位，[完整索引](results/INDEX-after-R874.md)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **R1260–1272。** 纵period/剪切、conformal µ、定曲率torsion、单频排除、有限椭圆步、四真实同g bands、宏比较厚管、平面ppm排除、非平截圈三唯一平移控制均已登记；范围/常数见完整历史。R1270/71给163全时厚度与真实体积条件后验，未有其数值达标。R1272已刊9c743b14…：固定原g真实全q纵圈与两侧正宽条带、完整world返回及±.200 normal product；仍欠其余v/正区和宏幅。",
-          "text": "- **R1260–1272。** 纵period/剪切、共形µ、torsion、单谐波/平截圈排除、四同g带、三平移与整纵圈条带已付；全横返回/宏幅/共同g仍欠。全部常数及限定在完整旧H/open/索引。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **R1273–1277已付。** 实际厚helix的全负散射、buffered全正区图、真simple-fold负桥、radius pencil/严格体积二阶，以及原指定标对路径障碍与新全闭short输入均已独立刊。完整范围/常数在[open](open.md)、[结果索引](results/INDEX-after-R874.md)及上列旧H；不把宏比较两行等式当全部g。",
-          "text": "- **R1273–1281。** 真负/正bank、跨fold、全q闭合、旧标排除、厚宏比较与两横行/角面积已付；两整bank/v返回共同零及全纵Gram仍欠。完整原范围/常数见旧H/open/索引。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **ACTUAL211。** 210五真提交/本机零重复、160唯一unit3及159/163完整新producer身份见[实际记录](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)；大原件继续原样保存，未称新科学返回或达标。",
-          "text": ""
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **R1278–1281已付。** 两真fold全正图及全q世界闭合、原同g负桥；仍欠两整bank/v轴共同零。新的宏比较同一F0、两材料标及两横行精确；R1280真全邻域逆给空间截圈，R1281再精确每s/t整角面积密度，reach>.261、δmat>.730、δE>.23，纵向完整误差未解。各实际证明/常数/限定全见[open](open.md)、[索引](results/INDEX-after-R874.md)和上述整理前完整H。",
-          "text": ""
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **210–214已推。** 各条真实普通CLI身份与完整log见历史。214的R1283 f7a0ea40…、ADMIN164 0e3a44e3…已进main；本机15:29:34真pull至后者，双README未变。此前失联local214未冒执行；同payload公共46676150225刊行。",
-          "text": "- **210–215已推。** 215四条普通CLI：NAV 2d8119b9、RET157 5b8e2350、R1284 29a834bb、READ160U2 d6d6df39；首条NFF即时rebase后成功。完整23513B公共log已读；末topic199773327B。本机16:01:42真pull d3bed85c，双README未变，旧本机失联执行不冒成功。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run164。** 实际S 3c82e6c479a9b360b50c64948f1fa7647e1a4691/A 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae；九全科学源和十一行政已真刊。12D/一次全初字冻g/F1–3及全审计预算原样；main INACTIVE，等待仅新control/launch的唯一首启，尚无科学PID。[协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。",
-          "text": "- **Run164。** S 3c82e6c479a9b360b50c64948f1fa7647e1a4691/A 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae；新control精确A，launch fb7d4104的bootstrap46687999549真success，唯一原design46688370893观察queued，无科学PID。main INACTIVE，12D/唯一冻g/F1–3/全审计预算原样。[协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run157 A1退件。** 仅三已完派生副本，完整源参/原失败结论/十二设计及全部真父原样；[完整资格与恢复](notes/2026-12-01-run157-completed-a1-reports-retirement.md)。实际receipt核整件身份与真实公共执行，净容量按实际topic确认。",
-          "text": "- **Run157 A1已实际退。** 真5b8e2350：三原已完派生副本265227−recipe45936−receipt3522=直接净215769B，本条含导航实topic减214392B。完整源参/原失败/十二设计/真父不动，[资格和恢复](notes/2026-12-01-run157-completed-a1-reports-retirement.md)；旧退件不重计。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **160 unit2原件reader已备。** 独立三件/分支，main INACTIVE；完整核真实wrapper15491087013后只读三精确路径到公共job log，仅receipt身份入Git，无POST/科学重跑。\n",
-          "text": "- **160 unit2原件读取。** 新control99248895只改status；reader46688053755/job142787414412已真success，三精确小原件正文待root整读实际log。main INACTIVE、原unit1不改，无科学POST/重跑。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run159。** 原S/A1 bab735a6…、A2 fe6afcfe…，唯一续接46643373209。15:20整读producer：00/01/02/06/07/08/10七原设计完成，其余03/04/05/09/11在D3；全原父/预算保，无freeze/F3，161 INACTIVE。[原记录](notes/run159-free-caps-46596944893.json)。",
-          "text": "- **Run159。** 16:21实核唯一46643373209：00/01/02/03/06/07/08/10/11九原设计完整，04/05/09科学继续；18真artifact。原S/A1 bab735a6…/A2 fe6afcfe…，全父/预算保，无freeze/F3，161 INACTIVE。[producer](notes/run159-free-caps-46596944893.json)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run161。** 原科学/十行政、264列/23496系数、三精度、32256×98完整在位；等159真F3，INACTIVE，保三S/A/O及全父。[合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。",
-          "text": "- **Run161。** 原科学/十行政、264列23496系数/三精度/32256×98预算原样；等159真F3，INACTIVE，三S/A/O及全父保。[协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run160。** 原unit3/run46654721853已真实rc0，完整raw15497527453/27923998B、ledger1540096B/SHA c56d9cfe…全保；仅续unit4/run46667730295，PID3803于14:56:32开始，观察时rc null。1024累计评估仅父进度，原S/A2/O与预算保，不重跑旧unit。[原producer](notes/run160-continuous-certificate-46608349857.json)。",
-          "text": "- **Run160。** unit4/46667730295真success/raw15503238052、ledger1847296B全保；唯一unit5/46679221802真PID3392于15:45:19开始，16:21科学在运行。1280评估仅父进度；S/A2/O/预算不改。[producer](notes/run160-continuous-certificate-46608349857.json)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run162完整失败。** 原audit全部3×33+65+17及五整mesh已付，科学3330 rc0；dense Gram约.56176、厚度样本未过、floor=false。真raw15472967036及158旧父15465355615全保；不再重复原audit。[完整结论](notes/2026-12-01-run162-original-complete-audit-failure-and-retained-full-state.md)。",
-          "text": "- **Run162完整失败。** 原3×33+65+17及五整mesh全付，科学3330 rc0；dense Gram约.56176/厚度样本未过/floor=false。raw15472967036及158旧父15465355615保，不重复。[原结论](notes/2026-12-01-run162-original-complete-audit-failure-and-retained-full-state.md)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **R1282/1283。** 固定N的全纵速低模、两整横Gram与六标值有真全邻域tame逆；全reach再控制完整高尾O(N⁻²)。N12000、η≥1−1e−7若真实可达则wholeGram<8.6e−7；只小η已付，宏续接/强C²/floor未付。[完整证明](results/INDEX-after-R874.md)。",
-          "text": "- **R1282/1283。** 全两横行/六标及固定N纵低模真邻域逆；reach付O(N⁻²)全尾。N12000/η≥1−1e−7若真可达给<8.6e−7，但只小η已付；宏延拓/强C²/floor欠。[索引](results/INDEX-after-R874.md)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。",
-          "text": "私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run163。** S ec15f4cf…/A a3010f44…，唯一科学46643287633；15:12完整producer见seed03原完成（raw15500627022），其余十一原D3继续；无freeze/F3，全部原字/预算保。main首启INACTIVE，不重派。[原producer](notes/run163-periodic-torus-46643287633.json)。",
-          "text": "- **Run163。** 16:21实际46643287633：01/02/03/04/06/07/08/09/10/11十原设计完整；05/PID10478仍D3，00/job142627816135已failure但science退出/异常/最后完整状态未知，无00/05 raw。旧00/PID7793不冒活。S ec15f4cf…/A a3010f44…，无freeze/F3、原预算保。[producer](notes/run163-periodic-torus-46643287633.json)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n## NAV216 — Astra-larger-e4e2a2bf-20261126\n\n完整旧H/open/log由d6d6df3978a5f05a3065361f2c9b8d1272f667fb逐字保留，仅压静态导航，全部HTML worker行保留。215四条真实CLI提交、实际容量/三退件回执及16:01:42本机真pull已核；独立新164首启和160原件reader只记实际queued。旧34433B R1285未刊，改用完整新42902B稿并明确旧厚圈障碍；原科学输入/预算不变。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/open.md",
-          "op": "append",
-          "text": "\n16:18完整原producer固定main cdd803d339ba354692182e6a38abac77b19d8752，16:21:37实核API：159九设计完整，04/05/09真实science继续；163十完整、05真实D3，00/job142627816135外层15:33:31 failure而科学退出/异常/原完整状态未知，20件artifact无00/05，不能把旧producer PID7793当活。160 unit4真success/raw15503238052及ledger1847296B为真实父，唯一unit5/46679221802/PID3392运行；1280计数仅父进度。原完整预算/输入不变，无159/163冻g/F3。164首次bootstrap已success，唯一原design46688370893观察queued；160 unit2原件reader已success，正文待整读actual log。\n"
-        }
-      ]
-    },
-    {
-      "id": "R1285",
-      "message": "math(visible-larger): closed inner-loop obstruction and revised four-mark thick torus",
+      "id": "R1287",
+      "message": "math(visible-larger): robust four-mark certificates for a small joint initial metric",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md",
-          "bytes": 42902,
-          "git_blob_sha": "941596524cd51e7da87c50b1a20a211f861489d8",
-          "sha256": "96195c97bee8db6558182bf8a9b6471f620e2181576d2121b19157011caf18a5",
+          "path": "topics/visible-flex-larger-amplitude/results/R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md",
+          "bytes": 10842,
+          "git_blob_sha": "7ff87cd1a135b5ca0cf6963fb124f43ef7383610",
+          "sha256": "0b71c41820698559302b8342fffaaf99229fb4fb7cae657847813bef519ad4d1",
           "expected_sha": null
         }
       ],
@@ -140,97 +22,22 @@
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
           "op": "append",
-          "text": "\n- **R1285。** 闭内圈厚度完整排旧.46目标；新.40/.73耦合时钟全tube/四标与固定N局部逆已付。只小η已构造，1ppm仍条件；额外长标禁止。 [完整证明](results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md)。\n"
+          "text": "\n- **R1287。** 十波同材料域允许G距g*≤2e−5、实际F0和终四标各误差≤4e−5；真全1ppm/reach≥.30即保D0<2.800105、δmat>.626、δE≥6e−5。只严格条件证书，joint构造/精化仍欠。[证明](results/R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md)。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "append",
-          "text": "\n## R1285：closed inner-loop obstruction and revised four-mark thick torus\n\n真实闭材料圈的长度/曲率/投影宽给ℓ≥2w+2(π−2)R，完整排旧ρ=.46四标厚目标（exact及两横行精确的1ppm）；旧/新额外长轴标分别有>.27/>.20全Gram硬障碍。改ρ=.40,b=.73,n1024与耦合a=1−cosα后，全闭参考及实际小η空间修正有reach≥.3175、Dall<3.121、δmat>.626、局部δE>.153；四值及任意固定N全纵低模/两整横行有真实全邻域tame逆。全时各对与内闭圈必要检查通过；不是共同g存在。N12000且η≥1−1e−8若真实可达才给全Gram<9.5e−7，宏延拓/全C²/floor仍欠；现有科学不改。 [完整证明](results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md)。\n"
+          "text": "\n## R1287：small joint initial-metric design retains the four-mark certificates\n\n同一十波固定材料域q=0,π/v=0,π，G与g*的二次型偏差≤2e−5，实际F0逐材C0差≤4e−5，终四目标各≤4e−5；若真全域/全t相对同一G≤1ppm及reach≥.30，则D0<2.800105、全E(3)材料差≥sqrt(.3929)−8e−5>.626>.2D0、影像商≥6e−5。R1286投影度量误差可放宽3e−5的常数严格重算，两端扰动分别付账；不由C0假推曲率，不宣称branch/精化已获。[完整证明](results/R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md)。当前新的Laurent输入仍精确固定F0，不擅改它或Run164参数。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n## R1285 — Astra-larger-e4e2a2bf-20261126\n\n完整42902B/Git941596524cd51e7da87c50b1a20a211f861489d8/SHA25696195c97bee8db6558182bf8a9b6471f620e2181576d2121b19157011caf18a5，root逐字整读并手核实际公式与范围，无新增数值准入。真实闭材料圈的长度/曲率/投影宽给ℓ≥2w+2(π−2)R，完整排旧ρ=.46四标厚目标（exact及两横行精确的1ppm）；旧/新额外长轴标分别有>.27/>.20全Gram硬障碍。改ρ=.40,b=.73,n1024与耦合a=1−cosα后，全闭参考及实际小η空间修正有reach≥.3175、Dall<3.121、δmat>.626、局部δE>.153；四值及任意固定N全纵低模/两整横行有真实全邻域tame逆。全时各对与内闭圈必要检查通过；不是共同g存在。N12000且η≥1−1e−8若真实可达才给全Gram<9.5e−7，宏延拓/全C²/floor仍欠；现有科学不改。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
+          "text": "\n## R1287 — Astra-larger-e4e2a2bf-20261126 / 2026-12-01\n\n独立复核并完成小joint初始设计的四标稳定证书：同一十波域，固定G±2e−5与真相对G±1ppm合成<3e−5；R1286原投影上下界仍.996/1.0007，故整meridian与半annulus证明继续适用。初/末各4e−5的实际误差给D0<2.800105、δmat>.626、δE≥6e−5；全reach≥.30则过厚度门。完整证明不需新增数值门，无实际movie/floor声明。现有科学源参/原预算均保持；继续完整共同g构造。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后随即核双README，独立普通commit/push；NFF立即pull --rebase并保全上游后重推。未完成，继续。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [R1285 — closed inner-loop obstruction and revised four-mark thick torus](R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md): 旧四标厚圈及额外长标硬障碍；修订.40/.73真厚闭宏比较与四值/全部固定N局部逆。全共同g与精化尚未完成。\n"
-        }
-      ]
-    },
-    {
-      "id": "R1286",
-      "message": "math(visible-larger): four material marks force a quantitative image gap",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md",
-          "bytes": 12274,
-          "git_blob_sha": "0ed085db92d799516cffb5fd5d8e6a52b40fdd56",
-          "sha256": "a985bcf5d0eeaf1995e67fc94d6e47b5ef23fc9557582057c129157b6ff886b5",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "append",
-          "text": "\n- **R1286。** 全1ppm+末reach≥.30时四标中距≤1.75强制全E(3)影像差≥1e−4。含新.40真初g/十波独立输入；是严格条件证书，非全g存在。 [完整证明](results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md)。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/open.md",
-          "op": "append",
-          "text": "\n## R1286：four material marks force a quantitative image gap\n\n固定初管C=(cosq,sinq,.005sinnq)，主(n,ρ)=(2,.40)，另独立(10,.40)及旧(2,.46)；任实际C²终嵌入满足整g0相对误差≤1e−6、reach≥.30、两对标点中点距≤1.75时，对所有E(3)单侧supdist>1e−4，故Hausdorff商≥1e−4。完整正reach投影/覆盖、meridian同伦与长度饱和、真实面积primitive和四值全部付；新末距1.46适用。十波真实初g另有∫K+>4π+.70。旧.46目标仍受R1285厚圈排除，定理不宣称候选存在；joint/free F0须另证同一真实g，不能自动继承。 [完整证明](results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md)。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n## R1286 — Astra-larger-e4e2a2bf-20261126\n\n完整12274B/Git0ed085db92d799516cffb5fd5d8e6a52b40fdd56/SHA256a985bcf5d0eeaf1995e67fc94d6e47b5ef23fc9557582057c129157b6ff886b5，root逐字整读并手核实际公式与范围，无新增数值准入。固定初管C=(cosq,sinq,.005sinnq)，主(n,ρ)=(2,.40)，另独立(10,.40)及旧(2,.46)；任实际C²终嵌入满足整g0相对误差≤1e−6、reach≥.30、两对标点中点距≤1.75时，对所有E(3)单侧supdist>1e−4，故Hausdorff商≥1e−4。完整正reach投影/覆盖、meridian同伦与长度饱和、真实面积primitive和四值全部付；新末距1.46适用。十波真实初g另有∫K+>4π+.70。旧.46目标仍受R1285厚圈排除，定理不宣称候选存在；joint/free F0须另证同一真实g，不能自动继承。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R1286 — four material marks force a quantitative image gap](R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md): 真实全度量/厚度条件下四材料点给全E(3)量化影像分离；覆盖、纤维度和全半annulus面积均已付；独立十波初g增加正K总量，候选存在仍欠。\n"
-        }
-      ]
-    },
-    {
-      "id": "ACTUAL215",
-      "message": "docs(visible-larger): record actual215 commits and the two independent original activations",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-actual-publication215-and-original-run164-launch.md",
-          "bytes": 7244,
-          "git_blob_sha": "fa0e8d857b61c6c98c5bfc8659dd2807b5853edc",
-          "sha256": "07f1664c58750f0782ce0a1112951f188fdfb343ec42aa3e4339a075ef399bd5",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "append",
-          "text": "\n- **ACTUAL215。** [完整实际记录](notes/2026-12-01-actual-publication215-and-original-run164-launch.md)保四CLI提交/完整log身份、157实际净值与原164/160两新激活。环境失联前本机未执行launch；仅新control经连接器建立，main无API写入；实际公共后续必须查真实返回。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/open.md",
-          "op": "append",
-          "text": "\n215四项已真CLI刊，157只退三已完A1并保全部父件；新164 bootstrap46687999549/160原件reader46688053755当次观察queued。独立ref只改激活请求，main原request INACTIVE；完整[实际记录](notes/2026-12-01-actual-publication215-and-original-run164-launch.md)区分真实pull、main CLI和控制面操作。继续取真实科学/原件返回，不重复首派，不把queued称运行或完成。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n## ACTUAL215 — Astra-larger-e4e2a2bf-20261126\n\n四项真实普通CLI提交及完整23513B job log已读，NAV遇NFF即真pull --rebase重推。157直接净215769B、含本条导航实topic减214392B，旧收益不重计。源S/A和原160 reader均普通CLI刊；本机环境失联前未执行激活脚本，root只经连接器建立两个新的独立控制ref及单文件激活commit，main无API写。164 bootstrap46687999549与160 reader46688053755只记已观察queued；全原预算继续。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
+          "text": "\n- [R1287 — Robust four-mark certificates for a small joint initial-metric design](R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md): 完整十波同材料域容许G±2e−5、初/末标各4e−5；真全1ppm和reach条件下δmat>.626、δE≥6e−5，实际初径<2.800105。条件证书已证，joint movie与真实同g精化仍待。\n"
         }
       ]
     }
