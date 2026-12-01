@@ -528,3 +528,5 @@
 - R935 [混合四次的较宽横截根条件](results/R935-two-genuine-angular-jacobi-modes-and-a-degree-five-equation-for-a-mixed-cubic-compatible-velocity.md)：取消整段正b假设，仅用原系数。
 
 - R935 H109 [指定3/13真双核的严格厚解析闭面](results/R935-a-thick-closed-analytic-sphere-with-the-prescribed-third-and-thirteenth-infinitesimal-bending-modes.md)：D=2、reach可取.298、完整有限分离证明。
+
+- R938 [实际F0诱导度量与整时间形变共同更新五源](scripts/r938_select_the_actual_initial_surface_jointly_with_every_time_slice_after_seven_interior_changes.py)：广域真实参考更新及完整同候选回测。

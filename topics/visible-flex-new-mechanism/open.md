@@ -104,6 +104,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H109真厚指定双模](results/R935-a-thick-closed-analytic-sphere-with-the-prescribed-third-and-thirteenth-infinitesimal-bending-modes.md)：中心三模quartic加镜像解析极井，在有限T的even半线用真实谱face/IMS/Miranda保3并新增13真零。整D严格2，原圆.299余量和完整两序球使reach可保任r0<.299，例.298；非同旧octic参数根，也无极局域场宏幅/非线性完成。后续需此新固定材的混合work与真实有限两腿。
 
+- [真F0/g0与全时共选](scripts/r938_select_the_actual_initial_surface_jointly_with_every_time_slice_after_seven_interior_changes.py)：五源3b3c以真7/169/28官档起步，24整片凸三角方案及全部XYZ；每候选唯一g=真实物理0所诱导，广义λ导含δGt−λδG0。新初形会重读全时/两K符/κ/两序球，两幅真标精确避开；未初变保原g，片选择计数与后续LP初变分列。无旧g结论偷转。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

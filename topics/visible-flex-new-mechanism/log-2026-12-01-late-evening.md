@@ -382,3 +382,12 @@ Liouville z=tanhx/f=sechx y使原能量等于H_m=−d²+m²−(m²−1)V″/V；
 根逐项展开U三因子，原logR导≤3s²、Uc≤16s²和井指数尾给三各support误差≤256e^(−T/4)；cos/sin分区导平方≤16π²/T²。IMS排多负方向，真实有限负谱空间的统一L²尾tT、Qt断片恒等式和MtT+epsilon<delta给反向秩，故四face在充分大有限T有严格原符号。二维Miranda匹配同b,A；不借odd近简并，不假定拟选box已真零。
 
 极图两Hess精确为−(V−V″)/M³与−1/(VM)，M=zV−V′；原<100/23门完整过。加强分F≤1/2、1/2..2/3、≥2/3利用一二导相关界，各有理帽率严格<10/3，实际cap可取.3；中央C²和远对真位置/法向一致逼近保任r0<.299。根明确校正材料参数全C¹并不趋旧，厚度仅用实际位置与法向及三类完整对。L=P^-1/2给r0/2·lambda_min(P)/lambda_max(P)比界，不能转授未验loaded端。此为新的严格静态存在与厚度，非宏观等距族；无新科学算费。
+
+
+## 2026-12-01 — 强7后实际F0/g0与全时位置共同变化的五件源
+
+<!-- reviewed-publication-key: r938-five-sources-for-joint-physical-initial-metric-and-signed-curvature-regions -->
+
+finite_angle_ultra唯一全文核aae684五件及直接依赖，最终3b3c只新增positive_width_initial_patch_selected与total_initial_shape_updates真实计数并同一reviewer核差。三材点取同q真实空间位置、六jet乘积与锚导一致；投影有理支持/凸重心可保完整旧初凸包和两手性非零权锁标。r=.082足够任D≤.82，上下界用于本次必要/充分尺度区分。
+
+新每一候选均以真实physical0=geometric1全两网实际第一形绑定唯一g，广义特征导vᵀ(δGt−λδG0)v完整；变化g后重读全部真实time/三Gram与两号K/κ/两序，拒试正确恢复。24真实全片候选包括原两极值与邻域/极，未找到初实体改进就保原身份继续XYZ，不把hash变化当物理选择成功。根只核最终cfg556a/WFf963及官15532019411/SHA0a845c…/新2091896275783ns/q78b34603/7,169,28；所有26图和各原世代费用从原档恢复。尚无新科学返回、连续g/厚/宏幅资格。
