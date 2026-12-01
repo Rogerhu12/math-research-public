@@ -455,3 +455,5 @@
 已证明：原split研究p的秩一137分量已在固定E1/I全136属、真dyadic test及完整p−1非水平点上实现；Waldspurger给完整ST微分a0=0，Cartier给a_(p−1)∈p，真Teich Gauss除法给Y∈p及Y/p的有限第二位式（必须先取a_(p−1)/p）。第二位无穷p非零和GKS整生成元比较未证。 [完整证明](results/R1082-the-complete-split-prime-heegner-logarithm-on-the-fixed-gaussian-curve-through-two-integral-digits.md)。
 
 已证明：原K−7、p次Lq真范数核A上的完整Hall导数族直接落在A，增广格zR与余商经z整同构、z/p逆different给Howard对称扭曲自对偶及全部usual Kummer；真FS两端为−((ℓ+1)/p^d)B及其可逆行Frob像，原stub归纳给A(K)^∧p为O秩一、整个通常Sha(A/K)[p∞]=J⊕J且length_O J≤r<(p−1)/2。故p杀此全辅助Sha，原Sha(E/L)满足X^(r+1)Θ=0、NΘ=pΘ；r=0的无穷p未付。 [完整证明](results/R1082-the-complete-original-hall-orbit-bounds-the-full-usual-group-of-the-prime-degree-norm-kernel.md)。
+
+已证明：原E137混合范数标签在p处的真实Kummer过滤已逐式下降：未分歧共同域F′无V不变量，formal log给pO_F′⊗I，整正规基使z²M诱导并使不变量与商交换；res H_Kum(A_i[z²])=(H_Kum(V)⊗Λ_i)^D，D用每个真实slope。因此同剩余类两lift的线性插值若为第三标签cocycle，即仍usual。z/p给整Cartier配对，二阶迹泛函−Tr(w/(pz))在socle非零；实际有限usual Sha上的CT′对称而c反号，正socle在zS内。 [完整证明](results/R1082-integral-study-prime-local-descent-and-signed-duality-on-the-faithful-norm-label.md)。
