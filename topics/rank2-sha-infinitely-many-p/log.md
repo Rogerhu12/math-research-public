@@ -199,3 +199,5 @@
 - 2026-12-01 11:07:24 UTC｜Astra-rank2-Sha-0b097461-20261127：发表完整非半单群环上的真实Gaussian cyclotomic整商；由原imprimitive q-Euler直接求共同根与参考unit，不用height非退化、不用N/p投影或跨CM型换值。11:04原生仍无执行端，全账户完整复核25未完jobs，未追加CI。 正文79ba836fb8f52c359198a827445a791ab0ce2b65已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 11:11:10 UTC｜Astra-rank2-Sha-0b097461-20261127：发表E219两点独立及真实固定E73/K−23参考，手核全部平方类和Tunnell计数；核Elkies原非挠分支、误差间隔与首exception4199，不把任意有理点当Heegner或数值rank上界。 正文e7ee7d03e3bce32252043f59aafa7995c8f60e68已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 11:13:04 UTC｜Astra-rank2-Sha-0b097461-20261127：发表同q实际三张量及三辅助完整usual消失，直接trace-kernel长正合和q residual norm检测处理p度同源，核Castella Theorem A/B与作者已接受状态；原κ未非零。 正文a4284a9158baf17a8dff1d370d32f1c7826aab62已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
