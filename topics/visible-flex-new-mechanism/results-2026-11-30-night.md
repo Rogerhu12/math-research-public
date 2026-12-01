@@ -304,3 +304,5 @@
 - [健康椭圆材的真三阶兼容参数与两个实际四阶时间族](results/R935-the-true-elliptic-threefold-cubic-and-two-fourth-order-spatial-continuations.md)：原同材全态、全极高阶场与严格参数区分执行。
 
 - [从真实45起的全监测Gram峰值下降](computations/request-r938-reduce-the-worst-gram-error-of-the-45-change-translating-sphere-20261201.json)：真实两端及两幅保持。
+
+- [两真实纬姿返回与六重中体的严格像矩](results/R935-actual-whole-latitude-poses-on-the-twofold-and-sixfold-middle-spheres.md)：0/14更新分别绑定两种g和各自原账。
