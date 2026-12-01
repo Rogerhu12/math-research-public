@@ -450,3 +450,5 @@
 - R938 [又20真空间更新及未动末接触](notes/2026-12-01-r938-twenty-spatial-updates-and-the-terminal-contact-of-the-translating-sphere.md)：实际新两网、完整q、独占账与真末峰。
 
 - R935 [真22解析逆及首次真实第五功包围](results/R935-the-first-analytic-fifth-work-enclosures-at-the-compatible-quartic-threefold-ground.md)：全部原整数、真未分号范围与独占费用。
+
+- R938 [有限法向压缩及精确短弦公式](results/R938-a-finite-normal-compression-of-the-attained-contact-on-the-translating-sphere.md)：冻结空间方向的真位置变换，含反向法球和完整幅度预算。

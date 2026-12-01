@@ -68,6 +68,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H80/81 真22解析逆与第五界](results/R935-the-first-analytic-fifth-work-enclosures-at-the-compatible-quartic-threefold-ground.md)：46636193716/15483931235，新918351665804ns，两个半径计划各11真逆首次N42/72已全证缺陷<1，原20 H¹界/689085850745ns只读。十个有理q功均有向包住，真±q第二层半宽约2.02703e29仍跨0，无符号/第五障碍。原22逆与各节点存档复用；先读误差预算，收紧真根或整体正则除法，继续其他真实静态输入。
 
+- [R938 末接触有限法压](results/R938-a-finite-normal-compression-of-the-attained-contact-on-the-translating-sphere.md)：冻结dyadic方向v与两精确正交横轴，沿直线单调有界压缩给整空间C²微分同胚；核心A=I−λvvᵀ使Gram和两κ完整可算，反向normal ball保留其自己的法线。分段16次位置多项式的两加权二导矩用8节点实Gauss规则精确，旧4/8积分与浮算仍仅数值；完整位移界保留两个原宏观幅度。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
