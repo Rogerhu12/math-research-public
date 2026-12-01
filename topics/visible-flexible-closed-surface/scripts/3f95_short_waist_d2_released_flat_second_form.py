@@ -1,4 +1,4 @@
-"""Verify the orientation of the actual flat-annulus second form wherever the fixed metric has positive curvature."""
+"""Verify the second form wherever the unmarked annulus 1.02 <= r <= 1.12 has positive target curvature."""
 import argparse
 from fractions import Fraction as Q
 import importlib.util
@@ -72,6 +72,7 @@ def main(o):
         for a,b in zip(cuts,cuts[1:]):check(tables,l,width,a,b,o.depth)
     print(json.dumps(dict(stage='physical-flat-annulus-concavity',entity=tag,band=o.expected_band,
                          tested=visited,eligible=eligible,all_material_phases=True,minimum=worst,
+                         material_radial_domain=['51/50','28/25'],marker_disks_below_this_radius=True,
                          unresolved=len(bad),first=bad[:2])),flush=True)
     if bad:raise SystemExit(1)
 
