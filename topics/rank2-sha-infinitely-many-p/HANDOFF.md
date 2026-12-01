@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-common-inert-split-study-primes-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-every-mixed-whole-selmer-descent-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-common-inert-split-study-primes](results/R1082-common-study-primes-for-the-complete-inert-and-split-short-hall-points.md)：同一无穷p现同时有≥p^δ原惯性长轨圆及≫p^(12/13)/logp短regular split圆；坏p有uniform稀疏界，保原首q严格性。split完整modp轨另已有≫p^(2/13)/logp。 正文6a0d7eb3e0d1760d4f583199a6d9b01554178ec6；执行端不可用期间依根8/17以Contents小文本发表。
+[original-every-mixed-whole-selmer-descent](results/R1082-vanishing-of-the-whole-elliptic-selmer-corestriction-and-integral-descent-on-every-mixed-branch.md)：每条mixed到pure父层，whole usual Sel_p cor=0、compact norm=pS且整分解；整个原E usual Sha在所有斜率均注入（含top，无long条件）。有点支上原divSha限制同构。 正文12a386c1a0efaefb87f116bb594ad823933afe0b；执行端不可用期间依根8/17以Contents小文本发表。
