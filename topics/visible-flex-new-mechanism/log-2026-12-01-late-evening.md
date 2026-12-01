@@ -78,3 +78,14 @@ finite_angle_ultra唯一完整独核四件及AllTimeArea/TerminalArc/cover接口
 finite_angle_ultra唯一完整独核核心82fa5845、入口原db25与各历史接口/cfg/WF；发现早期失败记录可能把真14 q与旧4支持证明配错，作者修入口为6ab08a22、cfg8f00c315、WF1fd9d91，peer只核最终增量通过。根核最终真实父1641313625848ns/q711457a4/官15526071844 306830B bd6a5987、26图与最终失败初始化差分，cfg/WF对应实际十一归档与新request路径。
 
 补片由注册后native切矩和真Y法向构造，实际二阶所需尺度²与零0/1迹完整；实际两网有号K绝对/差峰及接触标签选分离中心，五宽度比较真实初κ/K/球与新严两幅。仅选中后复制其实际诱导g一次，并记录新初形/26图/系数身份；此后所有物理时相/两端用同g，独立重包D、双O3材和全像。没有把点K/.082充分设计半径当原h0全类排除，没将选g过程中每一候选的g混入后续同一轨道。
+
+
+## 2026-12-01 — H105有限十三阶defect的平方留数与正规一维修正
+
+<!-- reviewed-publication-key: r935-the-finite-thirteenth-defect-square-and-one-dimensional-regular-correction -->
+
+作者已上传a65c54f；GitHub connector于19:10:23达到主REST额度后，根从作者缓存原文两半完整独核，未为旧科学开新run。独立微分Czz=(Xz×Xp)·Xpp/detg，重得一般(ξ,ν,h)公式及Z的(k²−1)f/ρ+γDb(1/2−b)。闭Schläfli一形式外微分给<DZC,LXUr>=<DUrC,LXZ>，以LXUr=−M−lT和LXZ=γT导出有限γ互易。
+
+原正交LS旋转的任strain分解、δII及cofactor线性给圆主框的应力差恰γb²DMzz/2；原ff9325代码的3dZ与9/4正curl、旧Stokes约定给−27/4，故boxed正平方系数27/4一致。Hr极权C*与HM=ak/4<RS^k m/K²>逐项核对，无除S极点；k13仅3+8+2可达，因此l/Ur13/M13/Hr/HM皆q²，整个13贡献q⁴含有限γ校正并共两轴。仅数学恒等式与新正规有向算法，仍须实际原节点界，不把γ=0当解、不假设J正。
+
+发前作者增末段为7ba6d2ab，原a65c全文逐字保留；根只核新段：真强式H_k f=γk(k+1)s^(k−1)的Rayleigh商给同平方结构，不将此商当精确特征值。精确Cheb权m0及m_(n+2)/m_n由所写三角导数积分逐项成立，谱尾m0·e的界正确。新数值尚未运行。
