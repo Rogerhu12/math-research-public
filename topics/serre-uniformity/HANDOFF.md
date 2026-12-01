@@ -4,9 +4,9 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：fac8d7b1ce2fdf2e08530c2c2cc558d6db2568e9**（2026-12-01 18:44:47 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：a7ea2e3853195de3fbf0d84e85dd1a86f280890c**（2026-12-01 18:45:37 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
-最近真实pull **18:17:15至2da55d228fa74ac3e2c96b9af1d0d8f7b8ee87c5**；主46712929525/job142877079957与备用46712929613/job142877080930均同秒成功。完整实际日志分别读，两README相对e67a9ba3空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1817.md)。13242blobs/113013324B无超限MD；距前次23分7秒，下一实际≤19:17:15，约18:45提前请求。
+最近真实pull **18:17:15至2da55d228fa74ac3e2c96b9af1d0d8f7b8ee87c5**；主46712929525/job142877079957与备用46712929613/job142877080930均同秒成功。完整实际日志分别读，两README相对e67a9ba3空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1817.md)。13242blobs/113013324B无超限MD；距前次23分7秒，下一实际≤19:17:15，18:45已请求双队列（仅请求，尚无新实际pull）。
 
 原生16:40在/dev/shm成功新partial clone后失联，无checkout/pull；17:44只读恢复时该目录也已消失，mkdir再遇executor key变更，后续clone未执行即unavailable。[最新记录](notes/2026-12-01-native-recovery-interruption-1744.md)。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
