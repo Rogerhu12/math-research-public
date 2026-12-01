@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 03:22:57 UTC，main 946b31f52af09f43cc588ecdc7099248c45a65c8。
-私库：2026-12-01 03:22:57 UTC，main 6f541a642e76f909f7094d69f74d3c2406d15f73。
+公开：2026-12-01 03:23:00 UTC，main 5852dd57d70f393aa1fc69206f47c5d5b6bf46f3。
+私库：2026-12-01 03:23:00 UTC，main 3c0b864d711c1d2af8b270a5ace3ff5d80a24f37。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -54,3 +54,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 [split-dyadic-two-selftwist-source-classification](results/R1082-the-split-dyadic-conductor-and-both-gaussian-quadratic-twists.md)：固定−959与X0(32)，只改2处导子/实际循环32旗、取γ或γχ−4：深a≥3全fiber整消；a≤2全部16旗由真实Q(i)自同构还原，生存Hall读数只差Gaussian单位和augmentation1的整群环单位。没有新独立原q源。
+
+[fixed-weight-complete-gaussian-toric-norm](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)：固定p只用weight p²−1、level32的一张真新形式，全部e和移动K共用；Eisenstein v=(1+p)^(1/p^e)的所有p^e embeddings给完整未分歧twist periods，N(T)/p modp=−w M_K。故原首迹非零恰当整norm估值1，bad迫p²；此估值未证。
