@@ -1,9 +1,9 @@
 {
   "schema": "run164-root-only-original-first-launch-request-v1",
-  "status": "INACTIVE_MAIN_SOURCE",
-  "authorize": "DO_NOT_START",
+  "status": "ACTIVE_ROOT_FIRST_LAUNCH",
+  "authorize": "START_THE_COMPLETE_ORIGINAL_RUN164",
   "source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
-  "admin_source_commit": "",
+  "admin_source_commit": "0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae",
   "admin_control_ref": "visible-larger-run164-control",
   "packet_manifest": {
     "path": ".github/administrative/visible-larger-run164/run164-packet-manifest.json",
@@ -12,7 +12,7 @@
     "sha256": "8badbd931b443a78f339ef9d6c67f9ccbd88f04d0b35422be6fe47395bbd4b86"
   },
   "launcher_source_sha256": "4bf49ff38fc94aec248980ab080d4f3ef4a1f5d0fc99118aafa33b3c72ce070c",
-  "scope": "This complete source remains INACTIVE and binds the actual ordinary-published Run164 scientific S. Root separately publishes administration to obtain actual independent A. Only a separate launch-ref request may fill A and START_THE_COMPLETE_ORIGINAL_RUN164; main stays INACTIVE.",
+  "scope": "This is the sole root-activated launch-branch copy from actual independent A=0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae, binding published S=3c82e6c479a9b360b50c64948f1fa7647e1a4691. Main retains the original INACTIVE request. Verify the whole original inputs and actual intent artifact, then issue exactly one complete original design dispatch on the fresh control ref; no original scientific program or budget is altered.",
   "inputs_when_active": {
     "root_run": "",
     "phase": "design",
