@@ -336,3 +336,12 @@ F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωx
 根完整独立核97b1面积推导，最终dd487015f37859288fa52fc9a4057bd171235a88仅合并u定义行并添加一般C²仅保证C¹面积密度的范围。沿旋转积分的零均值原函数Lu=q，两正零商使k跨极光滑；Z和角度严格增给真全球逆，隐角导S/Sbar>0，原实际位置的ambient Jacobian非零可得全六迹。
 
 标点b_j(t)=At(p_j)及面积1的L_j=DA_t sqrt(a)(h_t^-1g)^1/2 DA0^-1可用互不交Hamiltonian支撑保持完整轨迹和一阶迹：B=(nabla_t L)L^-1 trace0故−JB对称，位置/导唯一性给精确锁标。标点双方谱同a；全域谱积a²给精确op误差max(U−1,1−a²/U)。近似正S的实密度比按文末恒等式付出，不把有限根/拟合当严格全g。光滑精确图只对所述光滑全族；真多项式输入给光滑图但C²实际父仍逐完整位置两jet/密度误差重读。
+
+
+## 2026-12-01 — 真B0两完整后态进入共同半球局部proper位姿与全XYZ
+
+<!-- reviewed-publication-key: r940b0-distributed-proper-poses-and-unrestricted-cartesian-steps-from-the-actual-one-step-parent -->
+
+根完整逐项读b7cd恢复、dc9a全六迹DQS、5312真实联合步、94a3入口和eb95整WF，官方15503297546/SHAb201db…与根已读B0真返回一致。每个局部SVD强制proper；位姿半角上限2.62使所有q实部正、正权合成分母有全域正下界。真正位置Im(Q(0,Y)Q*+2Ddual Q*)/|Q|²从同一prod/chain得六空间迹；时间初端clock零精确保原父F0；平移列全有限增量仿射，全球XYZ追加同一位置而非冻结导。
+
+源只恢复accepted model2及独立wide model35实际完整模型；宽curvature4359707不当目标二阶迹，拟合local poses只使用真实endpoint positions。各真时间/原新峰值/双序伙伴和完整grid共同评价，6/8/14位姿、正权重全局光滑，两格+独格真实量输出，所有continuous metric/reach/image flags保持false。新源有真实科学求解并保存完整状态与独占费，未将API暂存冒充CLI推送或科学已完成。
