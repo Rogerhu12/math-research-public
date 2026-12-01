@@ -319,3 +319,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：一批三真split circles的2单/3双/1三导数给mixed relaxed全六基；ξ由首圈ω₂ moment，θ由同六原导数的xy倍组合给出，保真实old strict、全部usual与互配1/p。 [完整证明](../results/R1084-one-batch-of-three-complete-split-circles-supplies-the-strict-symplectic-plane.md)。
 
 已证明：整个M_N的真两边际T⊂F满足pF⊂T，kernel Sha(B)→Sha(N)=F_loc/T，usual精确为所有原split branch点p除；不变边际usual像0。全norm参数d_N∈[0,2]使每mixed C的真whole cap维数h_C=1−d_N+r_C、1+d_N≤r_C≤3。 [完整证明](../results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)。
+
+已证明：同一四标签加强选择同时使Ps/Pt通过全部对面旧标每个split branch的p除测试；Q各向异性与两三次独立同构造保留，δ(Ps,Pt)是真ordinary阶p类，推到δ_NZ且保两实际CT值。 [完整证明](../results/R1084-two-cyclic-norm-witnesses-simultaneously-in-every-marked-local-point-norm.md)。
