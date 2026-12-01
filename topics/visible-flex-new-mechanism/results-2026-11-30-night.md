@@ -346,3 +346,5 @@
 - [独立纬线bearing与全载正闭合旋转](results/R935-independent-latitude-bearings-and-a-globally-regular-closing-rotation.md)：H≥1/1024、极点C²与整角纯G，承两实际不同g的父态；完整E/F、reach和幅度仍须实际求解。
 
 - [螺旋真实20改与严格登记材幅](notes/2026-12-01-r938-twenty-terminal-helical-changes-and-a-strict-registered-material-amplitude.md)：同材半弦与整初D外包共同证δmat≥.3D，δE下0，完整g/厚仍开。
+
+- [重叠材料姿的度量恒等式与完整空间修正](results/R940B-overlapping-material-charts-finite-rigid-poses-and-the-complete-spatial-correction.md)：两姿闭纬压缩；四非共面权的单点二jet、多点升阶、整球C²逼近及精确保终弦，非存在结论。
