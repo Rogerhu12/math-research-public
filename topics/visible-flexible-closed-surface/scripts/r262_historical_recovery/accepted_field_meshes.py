@@ -1,15 +1,23 @@
 """Export directly from an accepted physical position and four authenticated writer inputs."""
 import argparse
+import errno
 import hashlib
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import sys
+import tempfile
+import time
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--work", type=Path, required=True, help="Local native recovery root with checked training and direction archives")
-work = parser.parse_args().work.resolve()
+parser.add_argument("--export-root", type=Path, help="Alternate temporary filesystem for mesh generation and all four user files")
+args = parser.parse_args()
+work = args.work.resolve()
+export_root = args.export_root.resolve() if args.export_root else work
+export_root.mkdir(exist_ok=True, parents=True)
 production = work / "original-native-paged"
 stage = production / "h2-c2-m48-g12-04r1"
 field_sha = "5778bee4c19c6f878e2039876a9b250e940b7b4d0d9f949b1982bf6cebf5a5b8"
@@ -61,7 +69,7 @@ if peak != 5.376994763128501e-10:
 identity.update(schema="accepted-native-G12-physical-input-binding-only", corrected_direction_sha256=direction["change_sha256"],
                 real_training_observer=training, real_training_rows=len(rows), actual_training_peak=peak,
                 meaning="Four original writer input identities. The complete independent local observation report is recorded separately.")
-descriptor = work / "original-5778-mesh-input-binding-only"
+descriptor = export_root / "original-5778-mesh-input-binding-only"
 descriptor.mkdir(exist_ok=True)
 for filename,key in (("grid.json","grid"),("exact-tail-queries.json","query_report"),("exact-tail-queries.json.npz","query_cache"),("result.json.field.npz","field")):
     link = descriptor / filename
@@ -75,10 +83,10 @@ if descriptor_report.is_file() and read(descriptor_report) != identity:
     raise ValueError("Different existing four-input description")
 descriptor_report.write_text(json.dumps(identity, sort_keys=True, indent=2)+"\n")
 scripts = work / "runtime-topic" / "scripts"
-out = production / "three-authenticated-historical-STLs"
+out = (production if export_root == work else export_root) / "three-authenticated-historical-STLs"
 if out.exists() and not (out/"identity.json").is_file():
     # Leave partial earlier exports intact; the original writer requires a fresh directory.
-    old = out.with_name(out.name+".incomplete-"+str(os.getpid()))
+    old = out.with_name(out.name+".incomplete-"+str(time.time_ns()))
     out.rename(old)
 if not (out/"identity.json").exists():
     subprocess.run([sys.executable, "-u", str(scripts/"3f95_r262_export_meshes.py"), "--scripts", str(scripts),
@@ -96,11 +104,25 @@ for row in manifest["meshFiles"]:
         raise ValueError("Wrong direct STL")
     items.append((p,"R262-5778bee4c19c-time-"+label+".stl",h))
 if len(items)!=4:raise ValueError("Incomplete material frames")
-deliver=work/"original-5778-verified-final"
+deliver=export_root/"original-5778-verified-final"
 deliver.mkdir(exist_ok=True)
 for src,name,h in items:
     dest=deliver/name
     if dest.exists():
         if sha(dest)!=h:raise ValueError("A different output already occupies "+name)
-    else:os.link(src,dest)
+    else:
+        try:
+            os.link(src,dest)
+        except OSError as error:
+            if error.errno != errno.EXDEV:
+                raise
+            with tempfile.NamedTemporaryFile(dir=deliver,delete=False) as temp:
+                tmp = Path(temp.name)
+            try:
+                shutil.copyfile(src,tmp)
+                if sha(tmp) != h:
+                    raise IOError("Cross-filesystem copy changed " + name)
+                os.replace(tmp,dest)
+            finally:
+                tmp.unlink(missing_ok=True)
     print(name, dest.stat().st_size, sha(dest),flush=True)
