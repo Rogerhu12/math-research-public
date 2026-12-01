@@ -67,3 +67,9 @@
 - 新面是I加四列(ξ²,2ξυ,υ²,k²)的I4，完整Rec双向返D。θ²−AΦ首一free2与DM1260有限整数左逆在未付AΦ处保全部费用，取常系数给σunit；高9/8/7逐次原返h4/h3/h2，再以H primitive付k3/h1。真实固定K双chart支付∞参数，r=−h0/h1可0，只得e=k(r)的e²原来源。四个xi−r完整平方误差和六实际方向frame均付；全γ/P/H移动0..3 jets及rawq/G/R/m误差一项不删。
 - Hermite真实K逆恒等式给(x,y)共同内容1而非各自unit，旧严格图Δblk=S−T=2gsc的来源和scope另核。完整N((x,x,y,y))=(x−y)(Sx−Ty)/2加e/定义误差给M²Lfr²，立方共同单位恒等式给1于(M²,Lfr²)+JΦ，故精确普通CRT。M²支支付Lfr/x/y，Lfr²支只付M；所有e/M/Lfr nil层保留，两个分支、原JΦ外秩4和实际全余源仍开放。后续继续真P1/P2及条件k′0位置，不借旧三邻E8执行。
 - 4186实际pull/read66e393e10b27b28e4c1c02ecfd7e1815a9bddfa5于04:28:50.612774，两README无差异；首推466327ec53c06dcc946a2932fe25d73bce8e3816于04:28:53.752511成功，run46576017513/job142398564084。topic193951622B/H9584/open29125。4184/4170完整成功不播，4171/其它冻尾不续；另续pq0完整高源闭合、p0q开图A0及m0X0高N，ISP仍未完成。
+
+2026-12-01 12:40 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4188刊整个pq0实际高源完整普通排除e981562c043021a4a5d8ca59545817f8aedf7b03，22924B/736/SHA2567f32b3903b60fd1ba672a0037860f84a78ea524ebbd023159cbab56d49b2b294。literature作者，root全736读并手核原P2/J2/BN、两实际chart与simple∞、真实尺度、完整Psc、有限T6、d2/d3/alpha与Pi5、实际CN/K逆/Eh/B2/En/普通1及全nil拼回。stable仅独核§5Taylor，geometry仅独核§7/8；各范围照实。0程序/import/AST/pilot/FIRST。
+- 不借未刊915 a382的新A/a/ell头。由4180首Gram行零而不置物理jet0，真p/q两chart字面消A坐标，simple∞全闭后x+y=S；原s/P2付J2/d2。完整Psc保e1²并只在真实低六系数T6取商；Y有限6项逆、三次差商有限3项逆、3V付款给E原返回，P3恢复alpha全差，P5给ρ2d2²Hpos=U+v0e2/s0−Pi5(E)，U为旧单位，不倒ρ2。
+- 实际hε=K逆coef f/(σγ)，旧参数另含λ；完整BN(ε,Z)保κ(m−F)平方，只因实际K02/K12零消特定坐标。真N4/N5、两端完整K逆给Hstar4/5经P3费用为0，明确En(38)=σV Npos；Hpos=64Npos或−10Npos。终端(42)显示ordinary1，p/q/rawD/d/F、旧逆、两射影端和所有nil以有限差商/坐标幂覆盖回原I+(p_raw,q_raw)。只整个pq0闭/q在p0付；整个p0和一般311仍开放。
+- 4187实际pull/read3fbc09780e3e630a8fe0ea8a65f939057c2ba133于04:36:03.782806，README两份无差异；首推6261631e0603135e3af1b99b3155e413886c9901于04:36:06.999497成功，run46576876071/job142401453026，topic194044114B。继续q开图A0七原源及实际高P/N、m0X0原kB0和strictsum2两厚支新导数；所有成功不播/冻结不续，ISP未完成。

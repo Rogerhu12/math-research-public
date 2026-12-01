@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strict-sum2-sixpoint-thick-CRT-4187-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-entire-pqzero-high-source-exclusion-4188-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -48,11 +48,11 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4186整个m0且X=κν²零厚面的纯t输入与三类整参数面闭合：** [四真头、首一y3和固定20列普通返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-four-leading-coefficients-monic-cubic-twenty-column-pure-t-ordinary-condition.md)完整EB/EC/PB/PC最高系数用81(t−1)²字面组合付共同内容1，构造实际首一y三次；不是把系数当方程。另用两mean及完整κN2（保−2pε曲率）形成A=d_t cEB、B=d_t(EC+t³EB)、N=d_t κN2/c，双次数(2,2)/(1,2)/(2,2)。t2模7三完整表在P1c×P1y全无共同点，含c0/∞/y∞及全cross缺陷；twist(4,3) Koszul三层无上同调给固定20×20矩阵非零，无筛列/新逆。adj e00给真实R_X(t) ordinary来源，非零/deg≤280；t2、真实BC运输t1/2及K=t²+t+1二次余式/共轭norm普通整面排除。仅X0上付这些头；ν²/Gν厚度、全部八源与高K/位置保，280只计纯t，不计c/κ/物理。0程序/FIRST。
 
-**4180整个p0的中点头与交差：** [完整原费用](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)付V、L=2m−t−1，并证I+(p,q)=I+(p,δ)，δ=r−tw；p=q0时w/r/ν0，首Gram行0只指支撑配对，不是物理jet0。完整P2/T1²、p/q/s全射影cover、D/d/F和原尺度费用保正文/快照；整个p0与pq0仍续实际高源。
+**4180与4188：整个p=q=0已普通排除，q只在整个p0上付单位。** [4180完整低源付款与首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)给m/V/L、I+(p,q)=I+(p,δ)和首行零，保全P2/T1²/pqs射影cover。新[4188真P5与首jet对偶N完整普通1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)不用未刊915的新A/a/ell逆：p/q真实两chart普通恢复A0/∞，两个simple∞整面排除后sum x+y=S。原s/P2付J2/d2，完整Psc保首jet平方e1²；T6三次差商只用3V与有限逆，不选根/不倒ρ2。P3付alpha差，P5给ρ2d2²Hpos=U+原误差且U旧单位；实际hε含σγλ全部因子，完整BN(ε,Z)保κ(m−F)，真N4/N5与原K逆给Npos=0。Hpos=64Npos或−10Npos，明确终端(42)普通1，原q/均值/全nil和射影拼回均保。原物理A1不置0，未使用高系数不删除。一般p0只余q开图，仍未闭。
 
-**4183整个p0且q开图：** [六低源仿射恢复与完整N2](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)仅以已付δ恢复B/C/ell同Y=1−mF/V仿射线，P1/E1再给κq=q*δ、w=βδ，六低源普通双向。完整N2=D(J0−JF)，P2保κP2−3Dβ²P0=A_P(F)+D dP；J等单头未付，七余源/全部高源仍保。p回填s差−2ap/κ、原D/trace/尺度和∞曲率导数−ω(1+6ω−24ω²)均保正文；实际A仅余2/−6，仍不称位置有限/空。
+**4183整个p0且q开图：** [六低源仿射恢复与完整N2](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)仅以已付δ恢复B/C/ell同Y=1−mF/V仿射线，P1/E1再给κq=q*δ、w=βδ，六低源普通双向。完整N2=D(J0−JF)，P2保κP2−3Dβ²P0=A_P(F)+D dP；J现由4185付款，其余头/七余源/全部高源仍保。p回填s差−2ap/κ、原D/trace/尺度和∞曲率导数−ω(1+6ω−24ω²)均保正文；实际A仅余2/−6，仍不称位置有限/空。
 
-**4184/4185整个p0 q开图的N2一次头J零面已普通排除，J现付单位：** [全七源未约化返回与原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整保原六低恢复、J0−(V/m)J、t2m²/权、J=−Lφ/(4m²s²)、φ=4m²+m+2及真P2/D/F费用。唯一run46575238405/job142395958600/attempt1，0.214445107s/0/RSS23028KiB/stderr0，全七原PB/PC/NB/NC/κE2/EB/EC及11低恒等齐，24除法/12系数逆见证，整二次域gcd=1、固定F4成员；全raw QQ[m,F]与φ ordinary cofactor字面验证，RAM62831B/SHA8d11a41a27c6a9a465d24930663935aec9732f3079955bdf2b888b95f8a2ff60。源ad16ddb/输入e7b516和[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)保完整身份，只此一次成功永不重播。最终1∈(I,p,J)D(q)，J逆仅本开图；可用F=J0/J续真P2/七余/实际A2,−6高源，整个q开图仍未闭。
+**4184/4185整个p0 q开图J零面闭/J现单位：** [七真源原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整六低恢复及N2把J0送V=m²、t=2m²、J=−Lφ/(4m²s²)，φ=4m²+m+2；P2付D=−2ms²F和F。唯一run46575238405/job142395958600 0.214445107s/0/RSS23028KiB：全七源/11低恒等、24除法/12系数逆、gcd1/F4成员和全部raw QQ[m,F]/φ来源完整。RAM证书62831B/SHA8d11a41a27c6a9a465d24930663935aec9732f3079955bdf2b888b95f8a2ff60；源ad16ddb/输入e7b516/[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)保，成功不播。J逆仅本图，可用F=J0/J续真P2/七余/实际A2,-6；整个q开图仍开。
 
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

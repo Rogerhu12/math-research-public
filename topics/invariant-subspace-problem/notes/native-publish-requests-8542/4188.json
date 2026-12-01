@@ -1,0 +1,40 @@
+{
+  "number": 4188,
+  "message": "isp: exclude entire p=q zero physical 311 face by fifth P and true jet-dual N (4188)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-entire-pqzero-high-source-exclusion-4188-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-entire-pqzero-high-source-exclusion-4188-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4188整个pq0真P5/jet对偶N普通1，两射影端/full nil保；q仅整个p0付，续q开图A0七原/实际A2,-6高源，4185 Junit。4187 strictsum2平方列JΦ真实六点/e²/两厚CRT，双支及外秩4续。4186 m0/X0首一y3/非零纯t≤280，整t2/t半/K2闭，其余八源/ν²/高K续。4181无C全H/四mean、4177三头cover保。4175等边闭；4171尾冻。"
+    ]
+  ],
+  "openReplacements": [
+    [
+      "**4180整个p0的中点头与交差：** [完整原费用](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)付V、L=2m−t−1，并证I+(p,q)=I+(p,δ)，δ=r−tw；p=q0时w/r/ν0，首Gram行0只指支撑配对，不是物理jet0。完整P2/T1²、p/q/s全射影cover、D/d/F和原尺度费用保正文/快照；整个p0与pq0仍续实际高源。",
+      "**4180与4188：整个p=q=0已普通排除，q只在整个p0上付单位。** [4180完整低源付款与首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)给m/V/L、I+(p,q)=I+(p,δ)和首行零，保全P2/T1²/pqs射影cover。新[4188真P5与首jet对偶N完整普通1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)不用未刊915的新A/a/ell逆：p/q真实两chart普通恢复A0/∞，两个simple∞整面排除后sum x+y=S。原s/P2付J2/d2，完整Psc保首jet平方e1²；T6三次差商只用3V与有限逆，不选根/不倒ρ2。P3付alpha差，P5给ρ2d2²Hpos=U+原误差且U旧单位；实际hε含σγλ全部因子，完整BN(ε,Z)保κ(m−F)，真N4/N5与原K逆给Npos=0。Hpos=64Npos或−10Npos，明确终端(42)普通1，原q/均值/全nil和射影拼回均保。原物理A1不置0，未使用高系数不删除。一般p0只余q开图，仍未闭。"
+    ],
+    [
+      "**4184/4185整个p0 q开图的N2一次头J零面已普通排除，J现付单位：** [全七源未约化返回与原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整保原六低恢复、J0−(V/m)J、t2m²/权、J=−Lφ/(4m²s²)、φ=4m²+m+2及真P2/D/F费用。唯一run46575238405/job142395958600/attempt1，0.214445107s/0/RSS23028KiB/stderr0，全七原PB/PC/NB/NC/κE2/EB/EC及11低恒等齐，24除法/12系数逆见证，整二次域gcd=1、固定F4成员；全raw QQ[m,F]与φ ordinary cofactor字面验证，RAM62831B/SHA8d11a41a27c6a9a465d24930663935aec9732f3079955bdf2b888b95f8a2ff60。源ad16ddb/输入e7b516和[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)保完整身份，只此一次成功永不重播。最终1∈(I,p,J)D(q)，J逆仅本开图；可用F=J0/J续真P2/七余/实际A2,−6高源，整个q开图仍未闭。",
+      "**4184/4185整个p0 q开图J零面闭/J现单位：** [七真源原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整六低恢复及N2把J0送V=m²、t=2m²、J=−Lφ/(4m²s²)，φ=4m²+m+2；P2付D=−2ms²F和F。唯一run46575238405/job142395958600 0.214445107s/0/RSS23028KiB：全七源/11低恒等、24除法/12系数逆、gcd1/F4成员和全部raw QQ[m,F]/φ来源完整。RAM证书62831B/SHA8d11a41a27c6a9a465d24930663935aec9732f3079955bdf2b888b95f8a2ff60；源ad16ddb/输入e7b516/[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)保，成功不播。J逆仅本图，可用F=J0/J续真P2/七余/实际A2,-6；整个q开图仍开。"
+    ],
+    [
+      "J等单头未付，七余源/全部高源仍保。",
+      "J现由4185付款，其余头/七余源/全部高源仍保。"
+    ]
+  ],
+  "indexEntry": "- **整个p=q=0物理311面普通排除，q在整个p0上付单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)。原s/P2付J2/d2，真实两射影端与simple∞全覆盖；完整Psc首jet平方保，有限T6三次差商/P3/P5给旧单位U，真CN四五阶及首jet对偶给同一位置因子零，显示ordinary1。σγλ、raw q/mean、所有恢复及nil费用保，0数学执行；其余p0 q开图继续。",
+  "logLines": [
+    "4188刊整个pq0实际高源完整普通排除e981562c043021a4a5d8ca59545817f8aedf7b03，22924B/736/SHA2567f32b3903b60fd1ba672a0037860f84a78ea524ebbd023159cbab56d49b2b294。literature作者，root全736读并手核原P2/J2/BN、两实际chart与simple∞、真实尺度、完整Psc、有限T6、d2/d3/alpha与Pi5、实际CN/K逆/Eh/B2/En/普通1及全nil拼回。stable仅独核§5Taylor，geometry仅独核§7/8；各范围照实。0程序/import/AST/pilot/FIRST。",
+    "不借未刊915 a382的新A/a/ell头。由4180首Gram行零而不置物理jet0，真p/q两chart字面消A坐标，simple∞全闭后x+y=S；原s/P2付J2/d2。完整Psc保e1²并只在真实低六系数T6取商；Y有限6项逆、三次差商有限3项逆、3V付款给E原返回，P3恢复alpha全差，P5给ρ2d2²Hpos=U+v0e2/s0−Pi5(E)，U为旧单位，不倒ρ2。",
+    "实际hε=K逆coef f/(σγ)，旧参数另含λ；完整BN(ε,Z)保κ(m−F)平方，只因实际K02/K12零消特定坐标。真N4/N5、两端完整K逆给Hstar4/5经P3费用为0，明确En(38)=σV Npos；Hpos=64Npos或−10Npos。终端(42)显示ordinary1，p/q/rawD/d/F、旧逆、两射影端和所有nil以有限差商/坐标幂覆盖回原I+(p_raw,q_raw)。只整个pq0闭/q在p0付；整个p0和一般311仍开放。",
+    "4187实际pull/read3fbc09780e3e630a8fe0ea8a65f939057c2ba133于04:36:03.782806，README两份无差异；首推6261631e0603135e3af1b99b3155e413886c9901于04:36:06.999497成功，run46576876071/job142401453026，topic194044114B。继续q开图A0七原源及实际高P/N、m0X0原kB0和strictsum2两厚支新导数；所有成功不播/冻结不续，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md",
+      "blob": "e981562c043021a4a5d8ca59545817f8aedf7b03",
+      "sha256": "7f32b3903b60fd1ba672a0037860f84a78ea524ebbd023159cbab56d49b2b294"
+    }
+  ]
+}

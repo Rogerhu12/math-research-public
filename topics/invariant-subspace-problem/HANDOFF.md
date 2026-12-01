@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 3fbc09780e3e630a8fe0ea8a65f939057c2ba133（2026-12-01T04:36:03.782806+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4187.json)。
+- **最近实际 pull / 已读规则提交：** 410261298cfcb50ef6ec7b6e3e5b1c8caa8d1f42（2026-12-01T04:40:28.192119+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4188.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
 - **执行环境：** 无数学运行。4184唯一新FIRST完整0.214445107s/0，全七gcd1/F4原返回；成功永不重播。4170成功/4171中止亦不重派。本地不可用；私库04:02:53真pull/reada2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，规则/QUEUE准确。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-strict-sum2-sixpoint-thick-CRT-4187-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-entire-pqzero-high-source-exclusion-4188-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4187 strictsum2仅平方列退化JΦ付σ/线性H/真实六点，e²与两厚CRT(M²,Lfr²)，两支/外四列秩4续。4186 m0/X0首一y3/非零纯t≤280，整t2/t半/K2闭，其余八源/ν²/高K续。4185 p0q开图整J零闭/Junit，续A0七真源；pq0原高矛盾续。4181无C全H/四mean、4177三头cover保。4175等边闭/u,v,Δ付；4171尾冻。
+- 外均值5：4188整个pq0真P5/jet对偶N普通1，两射影端/full nil保；q仅整个p0付，续q开图A0七原/实际A2,-6高源，4185 Junit。4187 strictsum2平方列JΦ真实六点/e²/两厚CRT，双支及外秩4续。4186 m0/X0首一y3/非零纯t≤280，整t2/t半/K2闭，其余八源/ν²/高K续。4181无C全H/四mean、4177三头cover保。4175等边闭；4171尾冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

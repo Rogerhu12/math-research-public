@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p=q=0物理311面普通排除，q在整个p0上付单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)。原s/P2付J2/d2，真实两射影端与simple∞全覆盖；完整Psc首jet平方保，有限T6三次差商/P3/P5给旧单位U，真CN四五阶及首jet对偶给同一位置因子零，显示ordinary1。σγλ、raw q/mean、所有恢复及nil费用保，0数学执行；其余p0 q开图继续。
+
 - **严格sum2平方列退化闭面：σ普通单位、线性真实极线、六点平方厚度与两分支CRT** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md)。Rec余差全系数精确为四列I4；首一自由二层和原DM内容付σ，三高系数返H线性，真实K和四差/六点frame全付款。e²保，Hermite给(x,y)共同单位，真N与旧Δblk给(M²,Lfr²)普通CRT；两支均开放，0数学执行。
 
 - **m0且X=κν²零厚面：首一y三次、非零纯t二十列必要式与三类整参数面排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-four-leading-coefficients-monic-cubic-twenty-column-pure-t-ordinary-condition.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-four-leading-coefficients-monic-cubic-twenty-column-pure-t-ordinary-condition.md)。四真实最高头共同普通单位给monic3；三原二次完整双射影模7证据与Koszul固定20列给R_X(t)非零、度≤280和全部原乘子。t2/t半/K2整面普通闭，ν²/Gν厚度和c/κ/真实位置仍保，0数学执行。
