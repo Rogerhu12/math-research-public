@@ -1,0 +1,116 @@
+name: R938 common whole-image and material steps on the strong sphere
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/request-r938-actual-rotation-cell-state-with-two-certified-endpoint-comparisons-20261201.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-actual-rotation-cell-state-with-two-certified-endpoint-comparisons-20261201.json
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_strong_rotation_cell_sphere_by_a_whole_image_and_material_constrained_step.py
+            /topics/visible-flex-new-mechanism/scripts/r938_actual_closed_material_loops_of_the_gauss_map_on_the_registered_strong_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_mobile_material_supports_and_rotation_cell_directions_on_the_complete_strong_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_material_disk_curvature_transport_and_full_registered_spatial_corrections.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_common_convex_step_preserving_whole_image_and_material_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r938_local_spatial_jets_and_their_complete_position_on_the_strong_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_registered_material_support_and_two_unlocked_polar_chords_of_the_strong_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_rounded_material_strip_and_its_whole_cartesian_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_spatial_directions_on_the_complete_rounded_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_rotation_cubes_for_registered_material_clouds.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_outward_binary_intervals_for_the_actual_registered_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_whole_position_boxes_for_the_registered_47_change_strong_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_complete_corrected_terminal_image_of_the_actual_47_change_state.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_labels_and_interval_positions_on_the_33_change_signed_disk_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_rotation_cell_material_weights_and_their_cartesian_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r938_independent_local_cartesian_jets_on_the_actual_helical_contact_disks.py
+            /topics/visible-flex-new-mechanism/scripts/r938_four_actual_round_corners_and_their_independent_relative_frames_on_the_long_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_closed_arclength_phase_on_the_complete_stadium_section.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_supersemicircular_primitive_and_full_tip_to_tip_meridians.py
+            /topics/visible-flex-new-mechanism/scripts/r938_shear_the_complete_strong_turn_and_measure_signed_curvature_area.py
+            /topics/visible-flex-new-mechanism/scripts/r938_axial_compression_and_transverse_area_recovery_on_the_original_strong_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bernstein_quadrature_transfer_for_all_partial_strong_spines.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_circular_helical_tube_and_the_shared_area_and_curvature_density.py
+            /topics/visible-flex-new-mechanism/scripts/r938_all_fraction_metric_minors_and_ordered_short_chords_of_the_moving_keyframes.py
+            /topics/visible-flex-new-mechanism/scripts/r935_gauss_principal_pairs_and_joint_cartesian_jet_recovery.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_area_matched_generators_and_the_actual_93_change_cartesian_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_finite_curvature_and_ordered_ball_polynomials_for_registered_Cartesian_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_piecewise_cartesian_positions_from_two_complete_helical_endpoint_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r935_whole_core_sparse_cartesian_spline_differential.py
+            /topics/visible-flex-new-mechanism/scripts/r938_whole_curvature_measure_and_mobile_caps_from_the_true_58_update_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r938_free_chord_comparisons_and_both_rigid_parities_on_the_entire_material_sample.py
+            /topics/visible-flex-new-mechanism/scripts/r938_all_real_helical_geodesic_latitudes_their_binormals_and_true_cross_section_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r932_common_closed_phase_flow_and_visible_stationary_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_spinning_nonplanar_helical_shell_and_its_complete_cartesian_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r938_spatial_spin_and_eighteen_cartesian_section_modes_on_the_helical_plateau.py
+            /topics/visible-flex-new-mechanism/scripts/r912_displaced_circular_meridian_and_folded_sheet.py
+            /topics/visible-flex-new-mechanism/scripts/r925_complete_time_flow_and_actual_metric_at_fixed_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r925_complete_marked_shell_and_both_ordered_phase_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r926_stationary_nonaxisymmetric_cap_and_both_normal_partners.py
+            /topics/visible-flex-new-mechanism/scripts/r932_released_two_hard_ports_and_whole_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r938_all_cartesian_controls_and_the_helical_axial_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r938_integrated_ordered_balls_after_spatial_spin_of_the_helical_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_whole_unit_sphere_rotations_and_their_real_closed_polynomial_primitive.py
+            /topics/visible-flex-new-mechanism/scripts/r912_two_whole_caps_and_one_free_connector_at_fixed_material.py
+            /topics/visible-flex-new-mechanism/scripts/r925_nonrigid_mixed_harmonic_waist_and_asymmetric_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r912_entire_displaced_and_folded_closed_shell_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r912_original_three_component_material_on_the_whole_connector.py
+            /topics/visible-flex-new-mechanism/scripts/r885_whole_closed_shell_and_budget_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r885_true_parallel_cap_world_and_polar_registration.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Receive the common material and both spatial inputs
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json
+          from pathlib import Path
+          req=Path('topics/visible-flex-new-mechanism/computations/request-r938-actual-rotation-cell-state-with-two-certified-endpoint-comparisons-20261201.json')
+          assert hashlib.sha256(req.read_bytes()).hexdigest()=='cb4e50433b11de9a64afdc19b1dfc86e47768d65d267b75f3f5a9571d7441598'
+          for name,digest in json.loads(req.read_bytes())['source_sha256'].items():
+              raw=Path(name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest,name
+              ast.parse(raw,filename=name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Receive the actual rotation-cell state and the existing bounded material domain
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15448947163/zip > actual-state.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15447160502/zip > material-cover.zip
+      - name: Fit the whole closed sphere
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_continue_the_strong_rotation_cell_sphere_by_a_whole_image_and_material_constrained_step.py' 'topics/visible-flex-new-mechanism/computations/request-r938-actual-rotation-cell-state-with-two-certified-endpoint-comparisons-20261201.json' actual-state.zip material-cover.zip strong-joint-endpoints
+      - name: Retain the actual spatial coefficients, source labels and exclusive costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: strong-joint-endpoints-${{ github.run_id }}
+          path: strong-joint-endpoints/
+          if-no-files-found: warn
