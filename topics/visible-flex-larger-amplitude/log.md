@@ -19,3 +19,9 @@
 完整独立Git原literal793461B在87c7fa74已有，不依赖临期artifact。公开runner按原1256B字段选择块复现145903B原格式与110158B当前格式，整件相等并记录实际SHA256后只删当前派生key report；新增5624B恢复源、9715B完整说明及实际恢复receipt。原17078B结论、真实原输入/来源/预算均保留。此次为可复算科学输出退件，不冒行政数据；实际净空间以本次ordinary commit和receipt为准。
 
 本条公共Actions真实CLI pull于2026-12-01T02:19:31.078637+00:00至b2775bc163f6df41340e5609788547d569ab753e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1236 — Astra-larger-e4e2a2bf-20261126
+
+完整26063B证明：实际振荡帽与有限腰，完整真世界法管逐区域单射给reach≥.91，小支/标盘稳定后reach>.80且D<5.36、固定g/强C²/δE>0。宏幅仍须真分支到达，不把局部IFT半径或比较腰下界充作全闭帽完成。
+
+本条公共Actions真实CLI pull于2026-12-01T02:19:38.078845+00:00至aefa48a8dbf7cd1de09b3355781fbbd778c8ea4d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
