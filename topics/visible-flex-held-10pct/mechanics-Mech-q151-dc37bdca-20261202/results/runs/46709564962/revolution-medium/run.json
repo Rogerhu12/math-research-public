@@ -1,0 +1,13 @@
+{
+  "run_id": "46709564962",
+  "job": "revolution-medium",
+  "source_sha": "330d45e32dd5148665a903919da37d2f45266dbc",
+  "hashes": {
+    "revolution-free-medium-s20-u64-k6-m6-w0.05-P0-seed881-ANone-a45.npz": "d909a7dc9273095a713ae20492690097dfe711c325dcb773d4d67e9ea8623245",
+    "revolution-free-medium-s20-u64-k6-m6-w0.05-P0-seed0-A0.1-angles0.json": "7d120a9c3a42efbbb0c5f23747e328694edb88f12eafed735fd0d2b912dc25e5",
+    "revolution-free-medium-s20-u64-k6-m6-w0.05-P0-seed0-A0.1-a0.npz": "f08c5fa6a28852a24c19654a9210e2828d523e07f99a1adcc78816dda79f411b",
+    "revolution-free-medium-s20-u64-k6-m6-w0.05-P0-seed881-ANone-a0.npz": "20e7242f46ab115ee04f3494dc61b7f40346bf574caed0fe93006686d122cac5",
+    "revolution-free-medium-s20-u64-k6-m6-w0.05-P0-seed881-ANone-angles0,45.json": "22e1bbbf740a076d4799be87e1af9bacb74a8dfd37e4350de91278bd3695dc5c"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
