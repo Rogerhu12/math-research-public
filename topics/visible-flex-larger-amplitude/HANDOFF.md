@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T11:10:15.197106+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b23c4741f36548dca097f2bb0aa7f117fb5f4f5e；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T11:19:23.032834+00:00在公共Actions临时partial sparse clone真实git pull --rebase至42d70093fb1235d9540d9c4de97310394a7355d0；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -70,7 +70,7 @@ root于2026-12-01T11:10:15.197106+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1253/Run160。** 原unit1真父15472037947/917504B ledger全保；404证实在POST前，实际bootstrap46631561547经原CLI续派unit2/run46631625352。S=A ab0349d…/O e60877c…及完整256盒算法保持，见[真实续接](notes/2026-12-01-run160-unit2-actual-complete-parent-recovery.md)。
+- **R1253/Run160。** 原unit1真父15472037947/917504B ledger全保；404在POST前，bootstrap46631561547实际续派unit2/run46631625352，科学PID3861于10:58:01.858981启动，10:58:07整note仍RUNNING。S=A ab0349d…/O e60877c…、完整256盒算法不变，见[真实续接](notes/2026-12-01-run160-unit2-actual-complete-parent-recovery.md)。
 
 
 
@@ -82,7 +82,7 @@ root于2026-12-01T11:10:15.197106+00:00在公共Actions临时partial sparse clon
 
 - **R1255/Run161。** 真四阶world-germ及三科学件、修正确request路径的十行政158927B已在位；264列/23496系数、三精度及32256全盒×98方向不减。159尚无F3，161 INACTIVE；保全部原父/三S/A/O。见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
-- **根15退件。** 194真实CLI退125/132/135十终态报告，扣完整recipe/actual receipt后净325877B、导航另扣。旧收益不重计，全部源参/独立输入/历史恢复保留，见[责任](notes/2026-12-01-run135-completed-reproducible-output-retirement.md)。
+- **根15退件。** 194退125/132/135净325877B（导航另扣）保留；205已实际逐件普通CLI退38/40/41，毛184107−完整recipe99286−actual receipt8387＝净76434B，导航另2283B，实际topic减74151B。旧收益不重计；完整源参/独立输入/历史身份全保，见三份原位actual receipt。
 
 
 
@@ -102,17 +102,17 @@ root于2026-12-01T11:10:15.197106+00:00在公共Actions临时partial sparse clon
 
 <!--run162-original-audit-layout-->162 [original full audit with explicit layout repair](notes/run162-original-audit-layout-46620596408.json) actual dual-README pull 45f8f82df1f4b2d1aead7702668a204835dcec61
 
-- **R1260。** 真整纵环独立yaw/竖移、两个实空间period和非线性clock给逐点纵Gram、各v混合循环零与扫面积精确，正权剪切能实减；D<1.927/reach≥.21/δmat>.49/δE>0。局部剪切与横长未消，继续真q依赖改形。[证明](results/R1260-physical-motion-of-closed-longitudes-cancels-mixed-circulation-fixes-swept-area-and-decreases-shear.md)。
+- **R1260/1262/1263/1264/1265。** 已付整纵环period/面积与剪切实减、等面积conformal µ、定曲率torsion归约、单时间频率刚性及有限椭圆物理改形；各范围与未付项保在[整理前完整HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/b4a6264f363f2604a9ad444a0188eb89ba1cd639/topics/visible-flex-larger-amplitude/HANDOFF.md)（9488B；Git480b5003c7969f191def567b6b1851a11a9cfd8a）及各完整证明。一般非线性全bank/µ=1仍欠；不重复已登记结论。
 
 - **R1261。** 四个实际非平闭截圈给共同正宽的精确g0 bands、全v world/架period及全二jet；联合法管±.21、八标签>.49，中心reserve≥1.5e−5sin²t。四纵gap仍未闭，继续真bank匹配。[证明](results/R1261-a-spatial-closed-section-gives-four-exact-common-metric-bands-and-a-uniform-short-center-reserve.md)。
 
-- **R1262。** 真r(t)∈(.2298,.2302)调全marked模，物理缩放保总面积、全注册得µg0；D<1.927、reach>.224、δmat>.49、δE>0。µ正且原面积均值1，但未证µ≈1/收敛；继续真逐点标量修正。[证明](results/R1262-an-adjustable-radius-gives-a-closed-equal-area-conformal-movie-with-full-material-displacement.md)。
 
-- **R1263。** 真闭中心固定逐点曲率，whole tube reach≥.225/δmat>.49/δE>0；固定面积与Gauss密度，余真实单纵torsion剪切，终幅>40/B。周期角注册后仍余纵Gram，未达同g容差；继续改截面。[证明](results/R1263-a-closed-physical-center-deformation-preserves-curvature-magnitude-and-leaves-one-longitudinal-torsion-shear.md)。
 
-- **R1264。** 闭连通C²正g的单一时间频率X+Ycos t+Zsin t全族必同一固定轴刚转+平移，即使中心X退化；Q=0与rank1/2全覆盖，不排高时间谐波/一般非线性。[证明](results/R1264-every-exact-single-frequency-circle-pencil-on-a-closed-surface-is-a-rigid-movie.md)。
 
-- **R1265。** 真中心缩至.96、同周长圆→椭圆的全film，将同初g/标签Gram sup从实点>6.18降到全域<5.78；reach≥.195、D0<1.927、δmat>.47/δE>0。仍远于ppm，无收敛承诺。[证明](results/R1265-finite-physical-section-flattening-strictly-lowers-the-whole-film-gram-maximum.md)。
+
+
+
+
 
 <!--run160-original-report-read--> Run160实际原unit1-administrative-dispatch-failure 46613975836已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run160-original-dispatch-46613975836/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。
 
