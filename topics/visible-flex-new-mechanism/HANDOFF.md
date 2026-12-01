@@ -67,7 +67,7 @@ run46540549682/官档15436367946/记录618782205412ns，5/3候选各0；首动�
 
 五源map8bdc8a9从真76保原18非线性/全XYZ，加24内部+8帽空间列，实际(Xs−vXp)/H与带符号真binormal联合三Gram/两谱/两球，独立两帽姿可动，两材tip也释放而真下≥.2821；全部原峰/中相同体查、整体余费扣I/O。旧固定轴圆筒+轴相η>1.6仅排该类。
 
-[闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)Xs=vT±HB、周期CK给正宽全角精确g非平面环带及双号.094点法球，非整壳reach。全径/帽/跨远片仍开；全纬保持平面则强迫原圆螺旋。正K帽相对框双积分及真实近g连接界保各帽自由刚姿，C0误差不能微分。
+[闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)Xs=vT±HB、周期CK给正宽全角精确g非平面环带及双号.094点法球，非整壳reach。全径/帽/跨远片仍开；全纬平面或plateau保单一Euclidean螺运动皆刚性，真径向非平面XYZ仍可。正K帽相对框双积分及真实近g连接界保各帽自由刚姿，C0误差不能微分。
 
 ## 持续工作
 
