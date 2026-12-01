@@ -258,3 +258,5 @@
 - [H67实际三重纬线与保留原宏载荷的两重恢复](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md)：真1形2纬原结果和m2新增内部修正尺度，所有旧费用保留。
 
 - [倾斜三重材的首谐、奇谱与真实对极两腿](results/R935-the-rigid-first-meridian-channel-and-antipodal-return-of-a-tilted-threefold-material.md)：新增xz的二阶全极场、三阶权、任首速三矩及两腿材料对应。
+
+- [四实际节点及可逆环境运动的曲时间弧](results/R938-curved-Cartesian-time-arcs-with-exact-material-endpoints.md)：同位置六迹、全C²空间O(h⁴)条件界、24×4真实曲率与严格两端共动公式。
