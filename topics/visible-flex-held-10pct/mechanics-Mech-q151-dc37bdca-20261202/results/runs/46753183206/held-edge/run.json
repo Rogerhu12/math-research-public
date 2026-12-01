@@ -1,0 +1,16 @@
+{
+  "run_id": "46753183206",
+  "job": "held-edge",
+  "source_sha": "fe72fea5e3984da7321b3728c6893f0d498e845e",
+  "hashes": {
+    "C1-E12.npz": "1883d953a93f5e7a79f882eeca6785b7a40050e92a633a41594ffb0d1a7e2989",
+    "solve-C1-E12.json": "3715d8ab708c05b22392f5d4810f97914f86aa6814399df493ff491a68fd8708",
+    "C1-E12-peak.json": "9acfd82f59e776c663202296a04820418285bf06328ebe8dc70a9a4acc7ee63c",
+    "solve-C1-E24.json": "ba91ad8414367354bd5055dc9b8e09d6d9e229db89c999d8b68d00f41986ed9b",
+    "controlled-C2-source.json": "2eda58c31c55794b0c8fdc04bb4877c274c6811e16955c755c961bebc5f112b7",
+    "C1-controlled-comparison.json": "a84a3c6b2a173c0225f9444513a02dc9ddab6509b5d49aa7ac51207ccd7328c9",
+    "C1-E24.npz": "7832951ff151db808726f2b508e49a25ff2389b03fc8b86907611ec248c4ef19",
+    "C1-E24-peak.json": "efddf57d3ba34296ed358537cd84dbaff4551d69887be2c8c3e143eef5646e76"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
