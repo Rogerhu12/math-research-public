@@ -240,6 +240,320 @@
         "bothStationarityTargetsMet": true,
         "worstSensorErrorMm": 1.9006389344322638e-13
       }
+    ],
+    "D150": [
+      {
+        "run": 46743470377,
+        "K": 80,
+        "M": 18,
+        "meridianSpans": 80,
+        "azimuths": 192,
+        "directNaturalSensor": {
+          "materialQ": 0.0016630751752414932,
+          "H150C": 8.977426462969573,
+          "originalSin": -9.152965472481774e-16
+        },
+        "states": [
+          {
+            "angleDeg": 45,
+            "elasticEnergyNmm": 87.1644721444451,
+            "membraneNmm": 3.2471230226518437,
+            "bendingNmm": 83.91734912179325,
+            "torqueNmmPerRad": 150.1957205592079,
+            "amplitudeReactionN": 12.722161571833734,
+            "sineErrorMm": 8.965977913974983e-16,
+            "cosineErrorMm": -1.0658141036401503e-14,
+            "cosineTargetMm": 7.422537453911062,
+            "readCosineMm": 7.422537453911051,
+            "minAreaRatio": 0.9989242054839016,
+            "projectedResidual": 7.790607618507068e-7,
+            "originalTolerance": 0.00002,
+            "stationarityTargetMet": true,
+            "sourceH150OldResidual": 0.0000037949449399107564,
+            "firstNewtonResidual": 0.00020935576751593396,
+            "H150RestoredResidualAbsoluteDifference": null,
+            "centeredHessianActionsRelativeErrors": [
+              4.866271808211156e-9
+            ]
+          },
+          {
+            "angleDeg": 90,
+            "elasticEnergyNmm": 155.4154433138971,
+            "membraneNmm": 5.489506702588794,
+            "bendingNmm": 149.92593661130832,
+            "torqueNmmPerRad": -1.1769535736375368e-8,
+            "amplitudeReactionN": 20.716660245194852,
+            "sineErrorMm": -6.279632505869714e-16,
+            "cosineErrorMm": -1.0658141036401503e-14,
+            "cosineTargetMm": 7.422537453911062,
+            "readCosineMm": 7.422537453911051,
+            "minAreaRatio": 0.9983236135730663,
+            "projectedResidual": 8.361341808365604e-9,
+            "originalTolerance": 0.00002,
+            "stationarityTargetMet": true,
+            "sourceH150OldResidual": 0.000035641686399641355,
+            "firstNewtonResidual": 0.007435513540219908,
+            "H150RestoredResidualAbsoluteDifference": null,
+            "centeredHessianActionsRelativeErrors": [
+              2.1407314805408416e-9
+            ]
+          }
+        ],
+        "currentMetrics": {
+          "torque45NmmPerRad": 150.1957205592079,
+          "amplitudeForce45N": 12.722161571833734,
+          "amplitudeForce90N": 20.716660245194852,
+          "U45G4Nmm": 87.11652531042888,
+          "faceMin45": -0.009718213841796917,
+          "faceMax45": 0.009757287965423331,
+          "vonMises45MPa": 17.537047422764516,
+          "U90G4Nmm": 155.35289706234965,
+          "faceMin90": -0.012768815286198928,
+          "faceMax90": 0.012926760446890413,
+          "vonMises90MPa": 22.809445300605134
+        },
+        "adjacentRelativeToFiner": {},
+        "separateCollarAndBody": {
+          "45": {
+            "collarVmMPa": 3.0818071640302342,
+            "collarMin": -0.0020109972574535646,
+            "collarMax": 0.0023056449484185467,
+            "peakVonMises": {
+              "MPa": 17.537047422764516,
+              "face": "exterior",
+              "side": -1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 355.78125
+            },
+            "peakTension": {
+              "strain": 0.009757287965423331,
+              "face": "interior",
+              "side": 1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 350.15625,
+              "collarFraction": 12.62979236064762
+            },
+            "peakCompression": {
+              "strain": -0.009718213841796917,
+              "face": "exterior",
+              "side": -1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 172.96875,
+              "collarFraction": 12.62979236064762
+            }
+          },
+          "90": {
+            "collarVmMPa": 4.684934181960582,
+            "collarMin": -0.0027903427136215016,
+            "collarMax": 0.0035044104253137568,
+            "peakVonMises": {
+              "MPa": 22.809445300605134,
+              "face": "exterior",
+              "side": -1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 0
+            },
+            "peakTension": {
+              "strain": 0.012926760446890413,
+              "face": "interior",
+              "side": 1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 0,
+              "collarFraction": 12.62979236064762
+            },
+            "peakCompression": {
+              "strain": -0.012768815286198928,
+              "face": "exterior",
+              "side": -1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 0,
+              "collarFraction": 12.62979236064762
+            }
+          }
+        },
+        "observedTargets": {
+          "torque45NmmPerRad": 0.01,
+          "U45G4Nmm": 0.01,
+          "faceMin45": 0.02,
+          "faceMax45": 0.02,
+          "vonMises45MPa": 0.02,
+          "U90G4Nmm": 0.01,
+          "faceMin90": 0.02,
+          "faceMax90": 0.02,
+          "vonMises90MPa": 0.02
+        },
+        "allObservableTargetsMet": null,
+        "bothStationarityTargetsMet": true,
+        "worstSensorErrorMm": 1.0658141036401503e-14
+      },
+      {
+        "run": 46743470377,
+        "K": 96,
+        "M": 20,
+        "meridianSpans": 96,
+        "azimuths": 224,
+        "directNaturalSensor": {
+          "materialQ": 0.0013858959793679113,
+          "H150C": 8.977426957087863,
+          "originalSin": 2.5497546673342083e-15
+        },
+        "states": [
+          {
+            "angleDeg": 45,
+            "elasticEnergyNmm": 86.91767858204152,
+            "membraneNmm": 3.1939727566755556,
+            "bendingNmm": 83.72370582536597,
+            "torqueNmmPerRad": 149.95606652673203,
+            "amplitudeReactionN": 12.700605112185444,
+            "sineErrorMm": 1.1014670699833482e-13,
+            "cosineErrorMm": -2.398081733190338e-14,
+            "cosineTargetMm": 7.422537862448133,
+            "readCosineMm": 7.422537862448109,
+            "minAreaRatio": 0.9989223438197081,
+            "projectedResidual": 0.000006396174470236262,
+            "originalTolerance": 0.00002,
+            "stationarityTargetMet": true,
+            "sourceH150OldResidual": 0.00012160647048553026,
+            "firstNewtonResidual": 0.0002376076718693389,
+            "H150RestoredResidualAbsoluteDifference": null,
+            "centeredHessianActionsRelativeErrors": [
+              9.158011219615492e-9
+            ]
+          },
+          {
+            "angleDeg": 90,
+            "elasticEnergyNmm": 155.14606168583973,
+            "membraneNmm": 5.378447443628021,
+            "bendingNmm": 149.7676142422117,
+            "torqueNmmPerRad": -0.0000019797779915169073,
+            "amplitudeReactionN": 20.680489252526588,
+            "sineErrorMm": 6.441034222563073e-14,
+            "cosineErrorMm": -3.2862601528904634e-14,
+            "cosineTargetMm": 7.422537862448133,
+            "readCosineMm": 7.4225378624481,
+            "minAreaRatio": 0.9983168366578379,
+            "projectedResidual": 0.000004577804279315093,
+            "originalTolerance": 0.00002,
+            "stationarityTargetMet": true,
+            "sourceH150OldResidual": 0.0005102225767395579,
+            "firstNewtonResidual": 0.0002375839977452359,
+            "H150RestoredResidualAbsoluteDifference": null,
+            "centeredHessianActionsRelativeErrors": [
+              1.1392941194785138e-8
+            ]
+          }
+        ],
+        "currentMetrics": {
+          "torque45NmmPerRad": 149.95606652673203,
+          "amplitudeForce45N": 12.700605112185444,
+          "amplitudeForce90N": 20.680489252526588,
+          "U45G4Nmm": 86.90559382145659,
+          "faceMin45": -0.0095158933329917,
+          "faceMax45": 0.009562004442649236,
+          "vonMises45MPa": 17.28248241287738,
+          "U90G4Nmm": 155.1281631349081,
+          "faceMin90": -0.012629200405014737,
+          "faceMax90": 0.012779785317907424,
+          "vonMises90MPa": 22.632452350809743
+        },
+        "adjacentRelativeToFiner": {
+          "torque45NmmPerRad": 0.0015981616351156212,
+          "amplitudeForce45N": 0.00169727815784206,
+          "amplitudeForce90N": 0.0017490395041715558,
+          "U45G4Nmm": 0.0024271336250879447,
+          "faceMin45": 0.02126132583934816,
+          "faceMax45": 0.020422864677104337,
+          "vonMises45MPa": 0.014729655370426321,
+          "U90G4Nmm": 0.0014486984368280499,
+          "faceMin90": 0.011054926417095554,
+          "faceMax90": 0.011500594519145955,
+          "vonMises90MPa": 0.00782031690830263
+        },
+        "separateCollarAndBody": {
+          "45": {
+            "collarVmMPa": 3.130301308304761,
+            "collarMin": -0.0020212213151728246,
+            "collarMax": 0.002346498491930552,
+            "peakVonMises": {
+              "MPa": 17.28248241287738,
+              "face": "exterior",
+              "side": 1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 355.78125
+            },
+            "peakTension": {
+              "strain": 0.009562004442649236,
+              "face": "interior",
+              "side": -1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 350.15625,
+              "collarFraction": 12.62979236064762
+            },
+            "peakCompression": {
+              "strain": -0.0095158933329917,
+              "face": "exterior",
+              "side": 1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 172.96875,
+              "collarFraction": 12.62979236064762
+            }
+          },
+          "90": {
+            "collarVmMPa": 4.5871338038120575,
+            "collarMin": -0.0027578349500110154,
+            "collarMax": 0.003438982261112006,
+            "peakVonMises": {
+              "MPa": 22.632452350809743,
+              "face": "exterior",
+              "side": 1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 0
+            },
+            "peakTension": {
+              "strain": 0.012779785317907424,
+              "face": "interior",
+              "side": -1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 0,
+              "collarFraction": 12.62979236064762
+            },
+            "peakCompression": {
+              "strain": -0.012629200405014737,
+              "face": "exterior",
+              "side": 1,
+              "materialQ": 0.031738242052694925,
+              "geodesicPoleD": 0.7314896180323811,
+              "uDeg": 0,
+              "collarFraction": 12.62979236064762
+            }
+          }
+        },
+        "observedTargets": {
+          "torque45NmmPerRad": 0.01,
+          "U45G4Nmm": 0.01,
+          "faceMin45": 0.02,
+          "faceMax45": 0.02,
+          "vonMises45MPa": 0.02,
+          "U90G4Nmm": 0.01,
+          "faceMin90": 0.02,
+          "faceMax90": 0.02,
+          "vonMises90MPa": 0.02
+        },
+        "allObservableTargetsMet": false,
+        "bothStationarityTargetsMet": true,
+        "worstSensorErrorMm": 1.1014670699833482e-13
+      }
     ]
   }
 }
