@@ -73,6 +73,17 @@ Bounded annulus only. Reproduce with node scripts/3f95_strong_waist_bearing_spac
         "0fcd0958b4c11d310601a8add083087d6c038b90",
         "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
       ]
+    },
+    {
+      "utc": "2026-12-01 21:14:04 UTC",
+      "runner": "46745799320",
+      "private": "5a1e53ac5b7645506aa98cb85efef9163c5efa74",
+      "public": "40d1f022090988e4dd225d0836ed61b84c74a9f5",
+      "README_blobs": [
+        "7995ed481ede27c17bd5bc67b80604612403a328",
+        "0fcd0958b4c11d310601a8add083087d6c038b90",
+        "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      ]
     }
   ],
   "completed_layers": {
