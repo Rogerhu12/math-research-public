@@ -161,3 +161,5 @@ b=2同域inverse-z已可放预指mixed D；所cap各向同性subspace与该norm�
 原finite twist最低digit化为两中央jet的显式组合，必须继续证明无穷p的noncancellation/最低估价；单项、复正性、任意formal线性化都不代替这一频度。 [完整证明](results/R1082-the-first-two-resonances-of-the-actual-isogeny-row-are-two-central-cm-jets-of-linear-weight.md)。
 
 stationary mixed inverse现覆盖nonuniform blocks，但cap subspace仍与该norm正交。不同fullsocle-cap pencil上的受annihilator禁止head仍未构造。 [完整证明](results/R1082-the-stationary-mixed-inverse-norm-for-arbitrary-original-even-block-lengths.md)。
+
+两项中央共振在p≡7 mod12不能互相抵消；仍须证明至少一个有理中央平方根R_(p+1)、R_(2p+2)的p估价恰1在无穷多p发生。二者同被p²整除的可能性未排除。 [完整证明](results/R1082-waldspurger-squareclasses-exclude-cancellation-of-the-two-central-resonances-at-half-the-inert-primes.md)。
