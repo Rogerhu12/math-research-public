@@ -1,6 +1,7 @@
 {
-  "published_utc": "2026-12-01 06:30:49 UTC",
-  "workflow": "4cb5301a8fcc5220d4c2d3656771b315d3e72635",
+  "published_utc": "2026-12-01 06:32:46 UTC",
+  "workflow": "7b3066bf12336dbc665e3a821956768bc9b9c072",
   "science": "06841a63b87247b0bebe33e8da7d60d0b05698bd",
-  "operation": "Reconstruct the actual R450/2aec field from the original selected controls, verify three integer-embedded meshes, solve the material changes and form a new physical table. Pay the whole new field if accepted."
+  "operation": "Reconstruct the actual R450/2aec field from the original selected controls, verify three integer-embedded meshes, solve the material changes and form a new physical table. Pay the whole new field if accepted.",
+  "previous_attempt": "Run 46591036582 stopped before science because gh refused ANSI-bearing historical job text. All historical log bytes are redirected to a temporary file. The script parses its two selected JSON records."
 }
