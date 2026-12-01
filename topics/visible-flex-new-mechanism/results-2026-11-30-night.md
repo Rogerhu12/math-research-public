@@ -500,3 +500,5 @@
 - R940B [全部有限阶相容jet的4k轴截面与两真实移动极留数](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：完整余closure未省，实际空间的Gram/曲率/两序球统一清分母。
 
 - R935 [常数border的非零共振积分及混合D](results/R935-the-constant-border-gives-a-nonzero-meridian-moment-at-an-exact-angular-resonance.md)：二次能量有向界、显式M/r下界和D=−ellJ。
+
+- R938 [双向整像弦图及移动实体的阻断步](results/R938-a-distance-graph-of-unlabelled-landmarks-on-two-complete-physical-images.md)：独立O(3)未标记下证与有限正分离可检出。

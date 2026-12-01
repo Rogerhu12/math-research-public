@@ -138,6 +138,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [真共振的非零带权积分](results/R935-the-constant-border-gives-a-nonzero-meridian-moment-at-an-exact-angular-resonance.md)：同一T0 border真可逆即迫使m=⟨u,1⟩非零，二次能量给有限γ的有向绝对值下界，M/r亦给显式正下界；新3/13真双根的混合D=−ellJ，故D≠0等价单位traceless强迫ell≠0。旧单侧λ及有限近根不冒真双根，实际ell和四次各号仍待回档。
 
+- [两完整像的双向弦图](results/R938-a-distance-graph-of-unlabelled-landmarks-on-two-complete-physical-images.md)：每真landmark在另一整像任意胞选伙伴，颜色可复用同胞；两侧真弦区间扩2e无交即删边，全彩团穷尽为空证明所有O(3)/平移的δE>e。双向密点细胞对某个正e有限完备，但不保证任给e<δE可检出。四面体显式相姿界和双可动实体SOC阻断用于新Cubic真实父；未把凸包面代替实际整末表面。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
