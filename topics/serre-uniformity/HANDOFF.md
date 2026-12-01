@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：39e719bfed3dffb64ea2dd49150fed0bc5089a60**（2026-12-01 05:03:22 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：53a209183ca50a1d133f79b9f6289d1f97020e7b**（2026-12-01 05:05:48 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 04:43:31至1ce659738cd9d780fda17ea06e36918d4fe05c01，两README当时差异空；run46577782576/job142404507983，[回执](notes/2026-12-01-actions-rule-pull-receipt-0443.md)。13011 blobs/109883975B/无超限MD。下一次真实pull≤05:43:31（计划05:23）。
 
@@ -47,6 +47,8 @@ R1679 在未商I/pI核−3wF′/+3wF′相消，保literal β_src，N=C̄_*⁻¹
 R1673 唯一Z=Z₀(B)+b²Z₂(B)，次数≤a−1/a−2，Y=BH+(rZ′−b²Z)/(rA)。三CM固定pth歧义，SS p阶原函数尾保留。完整C★/p+D★=τ(DT̃)/p−B★+A★(Z)，A★=−A₁⁻¹CT(Ψ/G)(3X∂+1)Z；j0及真ξ的i=k不删。R1668、R1660、R1651及R1635–42的全部actual high/height2/critical/whole补偿保留，ambient单位G†不在原V_M。inactive/socle/I∩pR不因可读而非零。
 
 ## 永久边界与接续
+
+[CM记号澄清](notes/2026-12-01-CM-residue-and-algebraic-conjugation-notation.md)：R1212.CM1的输入是red_p(α)，代数共轭另记α^c；原CM3保留，未恢复旧反扭秩零结论。
 
 O0–O6全OPEN。R1594/1600密度零与o(√T)计数不代有限；四固定CM域不代全部无CM E/Q。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，不重跑扩扫，pins沿归档/open/outcome。O2/O3所有Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093和h3/h4量词仍在；O5 R907 artifact404不凭摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不可套非整EDS，JKP/Zhang立方CM排支已撤，Selmer/Sha或类群下界不自成矛盾。
 

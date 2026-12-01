@@ -330,9 +330,9 @@ root独立逐节纸核：两平方类来源、真实Hecke pull–trace、Galois�
 固定 R575 的正无穷型嵌入
 $$
 K_0=\mathbf Q(\sqrt{-3}),\qquad
-\theta_k(\alpha)=[\bar\alpha]^{(p-1)k},\qquad k\pmod{p+1}.
+\theta_k(\alpha)=[\operatorname{red}_p(\alpha)]^{(p-1)k},\qquad k\pmod{p+1}.
 $$
-原条件是 $k\equiv5\pmod6$。实际原曲线的 CM 家族是
+这里 $\operatorname{red}_p$ 是固定嵌入处的约化，方括号为同一 Teichmüller 提升；并非先作代数共轭。原条件是 $k\equiv5\pmod6$。实际原曲线的 CM 家族是
 $$
 g_k^+=f_{\Psi_{\theta_k}\kappa_4},\qquad
 \Psi_{\theta_k}((\alpha))
@@ -367,7 +367,7 @@ $$
 $$
 R390 §5 的导子证明对 $\kappa_4$ 和 $\kappa_4^{-1}$ 相同：两者在 $1+\sqrt{-3}\mathcal O_3$ 都是非平凡三次角色，不能被二次 $\epsilon_3$ 消去。因此 $h_4^+$ 的准确层仍为 $108$，权四，平凡 nebentypus，系数为有理整数；这与把扭向漏掉是两回事。
 
-令 $\Theta_q=q\,d/dq$，仅表示形式 Fourier 算子。对素于 $6p$ 的理想 $\mathfrak a=(\alpha)$，记 $d=N\mathfrak a$。在固定 $p$ 位有 $\bar\alpha=\alpha^p$，而整数指数恒等式为
+令 $\Theta_q=q\,d/dq$，仅表示形式 Fourier 算子。对素于 $6p$ 的理想 $\mathfrak a=(\alpha)$，记 $d=N\mathfrak a$。记 $\alpha^c$ 为代数共轭。在固定 $p$ 位，$\operatorname{red}_p(\alpha^c)=\operatorname{red}_p(\alpha)^p$，因此 $d=\alpha\alpha^c$ 约化为 $\operatorname{red}_p(\alpha)^{p+1}$。另一方面，$\theta_m$ 使用的是 $\operatorname{red}_p(\alpha)$ 本身；所需整数指数恒等式为
 $$
 1+(p-1)m=(p+1)(m-1)+3.
 $$

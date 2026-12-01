@@ -549,3 +549,9 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。
 - O1冻结全文独审，root全稿及1257/1268/1273/1212/1224实际来源终核；补原iotaPhi与−dζ iotaPhi同格字典，整固定基用迹一而非除f，完整积分而非单源分别下降。
 - 这剔除整个饱和族的自动Frobenius测试，真正未付仍是指定根的楔积或零导数余项。两行独立不代Abel像独立，实际Hensel根的唯一性不代其它行同时消失。无数学程序，R1684已推e63a0a38，继续指定楔积与R1686原分子范数。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：原CM角色记号澄清
+
+- [CM记号澄清](notes/2026-12-01-CM-residue-and-algebraic-conjugation-notation.md)：R1212.CM1的输入是red_p(α)，代数共轭另记α^c；原CM3保留，未恢复旧反扭秩零结论。
+- O1/global各回读原有限角色定义和理想单位约束，root全核后直接修R1212两处。没有数学内容撤回，未利用歧义引入错误共轭。R1685已推1c97e959d4799c67cbc846e273fa3a8c431b0c40；继续真实CM首p及指定楔积，无数学程序。
