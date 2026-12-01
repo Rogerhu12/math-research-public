@@ -1,6 +1,8 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-two-neighbor-first-p-trace.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-Honda-first-exit-jumps.md)逐字保全部旧摘要、条件、零支及归档链。
+
+[R1775](results/R1775-original-ramified-CM-first-exit-Honda-point-fields-and-incompatible-jumps.md)在原bad-p mark上假s_T>ν，实际W首退离p未歧；Clχ0及无V除子槽迫其Kummer radical恰为同一Euler单位平面。实际有限Honda图格经Conrad添末零ghost给精确x^q=px、y^q−py=p(β/p^ν)π^{1−t}x^p；q²真点计数与根间距锁同一Galois域，首差纯W，唯一上跳q−eδ−p。与真单位跳p(p+1)−j不符，排Gaussian及hex r=2的s_T>ν，故这两类最高层恰s_T、整j迫同源，同g_D也控制其bad整数j异常。hex r=1暂迫较浅a′槽非零，该槽及p|g_D仍保。
 
 [R1774](results/R1774-original-integral-two-neighbor-image-and-level-three-first-p-primitive.md)以原三有标记二邻居D_v及真反向D†给2DD†=5−2^{−(v−2)}Tr(Fr₂²)。全SS评价在两Γ3角及原图槽均同构，标准Fp²模型的完美Hermitian与D模p单射迫D†满，故原E₂的Λ/R全部非零Smith为单位；不推任意period J平坦或整类型直分。对真实整E₂Ω=0，乘literal H₁^{2p}清原SS极后在modp²得D†Θ=0；同一companion源准确给两Γ3母迹的−1/(2j) Fourier反演，j≤m<p，无p次母歧义。两臂真V(16/z)三次迹保β/2幂和全部框；剩余Z迹零部分、正p补、G★与原Ny仍须付。
 
@@ -10,7 +12,7 @@ R1772 hex bad-p保指数三/多个p位/可能含p的ray范数，真B_D/p高槽d=
 
 R1771 Gaussian bad-p的真同域整塔、f_D=p f_g及B_D/p=c_(e/2)读数已付，χ轴a=e/2+2、a′=e/2+2p用整幂等二项积证非p次幂。p∤g_D时mark最高min{s_T,⌊v_p(j−1728)/2⌋}，好坏失败素同除g_D；本篇不把bad整j非CM存在算失败，Sturm窗口只留v_p(j−1728)=3，后继更强排除待真Honda证明。
 
-[R1770](results/R1770-original-CM-Hecke-block-and-the-exact-spherical-dimension-at-two.md)回原最高one-p格及真实split-Hecke：CM完整广义块rank=2h+1，在2处只能spherical，因原CM Fr₂²为标量而2-special的特征值比4/1或1/4，p>3不相容。满六两个Weil组件同步计数后，忘2所得两Γ3角色为η⁸M_(p−5)、η¹⁶M_(p−9)，维g和g−1。因此2h+1≤n=2g−1、h≤g−1，排整个R为单一CM DVR。r_M=n,d₊2时真实e′whole内至少g−2个纯负剩余、杀原D后至少g−3；不将环境special包直接当whole，Ny及所有Smith正p补仍保。
+R1770原CM完整广义块rank2h+1≤n、h≤g−1，因2-special的Fr₂²比4不等CM标量，完整Γ3忘2计数为g+(g−1)。整个R不能是单一CM DVR；真实r_M=n,d₊2的e′whole仍给≥g−3个D核测试，Ny/Smith正p补保留，全文及前态保全部公式。
 
 [R1769](results/R1769-varying-quartic-sextic-CM-full-ray-trace-and-product-of-exceptional-primes.md)对规范Gaussian平方自由D、hex无立方D，以真实完整ψ_D导子轨取B_D=Σx(Q)=f²Ω⁻²L_f(ψ̄_D²,2)。平移格角和与3+4cos+cos2正性自证边界值非零；同原Robert η的二阶首槽在p∤6D时检测指定χ。统一固定分母后C′B_D/radD∈O_K，其整基内容g_D非零；所有good惰p>37的实际类群/整层失败者共同整除g_D，包括不同F的整j非CM标记。素积界为R^1.5logR或D₁^4/3D₂^5/3logR，非逐p改进旧Sturm，更非绝对一致界；p|D在本篇保留。
 

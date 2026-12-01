@@ -1,5 +1,7 @@
 # 结论索引
 
+- **同一坏素首退的真实Honda域及Euler单位相反跳数**：[R1775](results/R1775-original-ramified-CM-first-exit-Honda-point-fields-and-incompatible-jumps.md)在原bad-p mark上假s_T>ν，实际W首退离p未歧；Clχ0及无V除子槽迫其Kummer radical恰为同一Euler单位平面。实际有限Honda图格经Conrad添末零ghost给精确x^q=px、y^q−py=p(β/p^ν)π^{1−t}x^p；q²真点计数与根间距锁同一Galois域，首差纯W，唯一上跳q−eδ−p。与真单位跳p(p+1)−j不符，排Gaussian及hex r=2的s_T>ν，故这两类最高层恰s_T、整j迫同源，同g_D也控制其bad整数j异常。hex r=1暂迫较浅a′槽非零，该槽及p|g_D仍保。
+
 - **原二邻居算子的单位Smith与真实首p的两条完整母迹**：[R1774](results/R1774-original-integral-two-neighbor-image-and-level-three-first-p-primitive.md)以原三有标记二邻居D_v及真反向D†给2DD†=5−2^{−(v−2)}Tr(Fr₂²)。全SS评价在两Γ3角及原图槽均同构，标准Fp²模型的完美Hermitian与D模p单射迫D†满，故原E₂的Λ/R全部非零Smith为单位；不推任意period J平坦或整类型直分。对真实整E₂Ω=0，乘literal H₁^{2p}清原SS极后在modp²得D†Θ=0；同一companion源准确给两Γ3母迹的−1/(2j) Fourier反演，j≤m<p，无p次母歧义。两臂真V(16/z)三次迹保β/2幂和全部框；剩余Z迹零部分、正p补、G★与原Ny仍须付。
 
 - **原权二2型精确重数与真whole的整special核**：[R1773](results/R1773-original-weight-two-spherical-multiplicity-and-integral-Steinberg-kernel.md)直接在原权二V_m⊗ν局部系统计真重数：三个惯性不变维(d+2)/2、(d−1)/3、0，原2-spherical为n、special为n+1。原even整迹极限E₂=5−Tr(Fr₂²)在special为0、spherical为9−a₂²≠0、CM为9；整核Λ秩2g、R秩g且饱和。r_M=n时真乘子格J的E₂整核恰g，d₊2再杀原D仍至少g−3个有E₂Ω=0整whole提升的方向。正投影允许非零p项，Ny、G★和原I内整体/p均保；不由ambient类型冒认period活跃。
