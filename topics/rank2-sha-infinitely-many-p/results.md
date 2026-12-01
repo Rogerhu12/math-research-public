@@ -363,3 +363,5 @@
 已证明：实际Π_q=Ind(1,1)球邻居等于q⁻¹1+(q²−1)q⁻¹δ_z，故完整torus Fourier的q²−1分母精确抵消；开轨道向量完整split Mellin值1，每primitive p^j仍估e/φ(p^j)。真实7球、137双ram测试、两∞权1的binomial²与Γ比已付单位；固定原2向量至少一有限unit型全Mellin非零，真全域角色及joint K′dyadic Kummer可避其有限根。仍需octic中心值与原有号全角收缩非零。 [完整证明](results/R1082-full-local-toric-tests-for-a-primitive-quartic-component-of-the-inert-hilbert-neighbor-vector.md)。
 
 已证明：固定K素生成元α用2/7/137射类同余构造i″=ai+bj、a²+7b²=137，使新旧2环面在原双32标架稳定子内共轭且137试函数原样。仅添一个全分裂l分母，两F球各离新apartment一边；真(l−1)邻边式及固定残值2√l−z0−z0⁻¹证明全部p角的两个归一球比为单位（只排有限研究p）。真dyadic unit型由I′/K′角色分解实现，joint Kummer可避Mellin有限根。全局中心值和原有号收缩仍待。 [完整证明](results/R1082-a-rational-change-of-embedding-matching-the-physical-dyadic-orientation-and-both-spherical-neighbors.md)。
+
+已证明：在真ST/BDP格保留反圆权W，完整horizontal trace为aug Pq=([π]²+[barπ]²)Pr；Hsieh在原Teich分支给固定Pr的μ=0，虽Pr(0)=0。归一四次Katz全阵列精确Qq=Pq²+((q−1)²/(qm))[q]²Pr²N_C，修正每系数被pa整除。以Pr局部化后由增广EP_r唯一选平方根，因Λ/pa上Pr无零因子再返回原整格，随后W=0恢复全部m个原Aq系数和首矩，无m除法或错误特化Pr⁻¹；仍未给q非零。 [完整证明](results/R1082-recovering-the-full-elliptic-angle-array-from-the-vertically-deformed-quartic-katz-measure.md)。
