@@ -614,3 +614,5 @@
 - [H117原初误差和十六个双组实际轨道](results/R935-testing-and-moving-the-physical-initial-metric-on-eight-returned-spherical-motions.md)：分别释放或钉真初端，保护原输入与最终严证范围。
 
 - [三不同原g上的十八个实际加载路径](notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md)：严格幅与g/厚实观分开，后续固定载精化。
+
+- [十八真载固定g/载/区间的三Gram联合精化](results/R935-a-coupled-three-gram-correction-at-unchanged-load-on-eighteen-octic-trajectories.md)：真实频率/空间/时间三级和独立held，不混来源。
