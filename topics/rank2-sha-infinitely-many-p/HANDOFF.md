@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:38:20 UTC，main cf5fbfd132cee0e81ddd9cca42c0ea1f81388d79。
-私库：2026-12-01 05:38:20 UTC，main a6ffce1743dfd86045897eb653aa16aaed90a24f。
+公开：2026-12-01 05:38:23 UTC，main 1d11763b50360a070ada942d385f453c52174fc5。
+私库：2026-12-01 05:38:23 UTC，main c3cefe6b6304bbbda73fc4983014b6e68cb0773e。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -53,3 +53,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 [minus-seven-single-parent-complete-137-genus](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)：新K′=−7类数1，Pic(O137ℓ)=136标×完整ℓ圈；quartic ν²=γ真回E137。X0(32)四cusps与11/23/43 reductions证唯一max CM父的E7负部非挠；完整γ137父由GZ及固定rank≥2为挠。全部137/2/p/aux usual已核，首矩非零仍足以Sha有限；先2(1−c)后D，真全导数为2(1+c)Σγd x。
+
+[integral-quaternion-simultaneous-study-infinity-translate](results/R1082-the-simultaneous-study-prime-and-archimedean-translate-on-the-integral-quaternionic-coefficient-lattice.md)：真整协变格A(y)给所有p角/∞权同一顶点数组B_t的DFT；原Gaussian q-exp同余的linked角权恰只读同一Fourier系数，不能覆盖其它角。完整G t⁻¹ adj(G)矩阵在t=1为pI，全角整分子p^m与共p^−m/2逐字保；不据单项单位给原全局非零。
