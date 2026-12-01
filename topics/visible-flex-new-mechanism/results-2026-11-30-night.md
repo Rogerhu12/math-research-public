@@ -137,3 +137,5 @@
 - [单面正曲率限制指定两标终弦](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)：任精确C²同g浸入L≤R/(1−μ/2π)，排两个旧stadium固定g的指定半转；未量化近g。
 
 - [真实材料圈的有向Gauss面积及法向弧误差](results/R938-signed-Gauss-area-on-a-closed-material-loop-with-a-normal-arc-error-bound.md)：每边严格误差−2log cos(l/2)，配真实reach和材料弧长可连续使用。
+
+- [能量文§5全位置正尺度](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：ε确保全时定义和原初形，改后曲率/球/幅仍在实际位置重测。
