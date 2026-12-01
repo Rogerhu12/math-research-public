@@ -119,6 +119,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - R938 [真实双材分母求解](scripts/r938_register_the_attained_rational_helical_motion_by_material_time_and_independent_terminal_cartesian_columns.py)：10件e026图仅取官15498056032真0及原固定g，三个最坏时间边联求全材正钟、独立v分母、七XYZ层/末端、原生null场与三个高商；真实两格及所有短材积分读同一场，逐步重证整D与双O3材幅。60/120/240/272标记证只属精确有理伴随的冻结binary六迹，实际浮点/积分/空间误差尚未桥接；全连续解标志false。
 
+- [H84两真6](results/R935-returned-secondary-mode-and-two-endpoint-families-on-the-octic-material.md)：新ga5741028…/15498889077；独格η.135314/.317682、严材比.146480/.106143、整D上2.390224/2.503115，.1D上重读κ1.34935/1.94857且球负。971468407252ns；k13与第五未找到近零障碍，middle1473胞未证。原H83两官summary只读补终费69822827331/44166442173，不重复四个原0/75。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
