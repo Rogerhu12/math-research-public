@@ -291,3 +291,12 @@ Hardy在两个半区给∫u²/S≤2||u||||u′||，h0≤||A0||∞²+supB0；Youn
 完整证明：精确三metric在开实t区间给全实轴有理恒等，真实材弦被固定g内距界控，所有正次商仅全局平移；去除后Ez四极给r·r=0，Gpp二极给rp·rp=0及r·rp=0，在C³的null Witt维1迫rp∥r，角解析跨孤立零保每纬同null线。实t的复分式圆参数化使每纬是真刚转/常留数平移，三非共线真标建立跨退化的C¹ proper R(z,t)，无需随z选null轴。
 
 F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωxγy−ωyγx)²=Z′²，连通与非共线迫ωxy=0，时间连续取vz=Z′，遂Rz=0且Y=R(t)X+b(t)，两极连续延拓。该结论只排所列单h精确表示；独立有限测量和原真实末态/费用全部保，无定量1e−6隙，也不排H89另一多轴有限谐或后继两个横截材level真分母。
+
+
+## 2026-12-01 — B0正标度/法相位后真1形0图，宽提议严重失真独立保留
+
+<!-- reviewed-publication-key: r940b0-the-actual-positive-scale-normal-phase-return-one-spatial-update -->
+
+根实际读取job142713069257终JSON及原官上传；run46667418507/headc05e86dc…，15:24 UTC正常返回。selected parent在新格材.00836682667935222，accepted model2_free_0.25/mixture0材.008384342664734238；不能混旧Fermi格.00824128。真1XYZ/0图及独占1634805183069ns与note73e逐项一致。官15503297546/340638B/SHAb201db26481e8205914fed67bb49059ff0f1a1641020958e329f183d9b886c31。
+
+宽model35_load0_1/mixture1和model11_free_0.013各保原实测，不混 accepted。所有D仍sampleD，宏材比/整像/连续三Gram及reach不授；新后继仅从此实际全态接。

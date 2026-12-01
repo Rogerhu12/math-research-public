@@ -82,6 +82,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R935单材level极对刚性](results/R935-one-moving-conjugate-pole-pair-forces-rigidity-on-the-closed-sphere-with-planar-material-latitudes.md)：平面真闭纬非零面积、Z′≠0、角解析、仅一τ(z)/共轭简单极对且τ′≠0的精确等距族全局刚体，任有限分子次数。适用H89/H91单h主类，无1e−6数值隙；多轴word及两相交材level分母继续真实空间求解。
 
+- [B0法相位真1](results/R940B0-one-spatial-update-after-the-positive-scale-and-normal-phase-fits.md)：46667418507/15503297546，1XYZ/0图、新1634805183069ns；κτ1.33269539→1.32725435而η.05057266→.05061596，有限材.00838434×sampleD。独立宽材.40063979伴η113.67696/κτ4359707.91，非被保步；完整两q分开接，真D/全g/厚/整像仍开。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
