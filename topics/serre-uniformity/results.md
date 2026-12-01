@@ -1,5 +1,7 @@
 # 结论索引
 
+- **双包可除迫原分母多重标量位，单反向包的扩大饱和窗**：[R1719](results/R1719-original-two-packet-divisibility-and-many-double-scalar-denominator-primes.md)若两个原四维切线格均不p饱和，真共同次数≤64域上固定负位三维盒给μ(N₋)≪r²p^(-1/3)。除O(1+r²/p²)外正位均为两个CM的指定标量、m_i偶且L分裂；真六列还原核各承μ≪r²p^(-4/3)，故原Z须有≫p^(4/3)个不同此类素数，每个≥p⁴/16。单反向包不饱和已由ERS奇重位和G约化阶r迫r²≫p³log r，故r≳p^(3/2)√log p；这推进实际饱和窗，但任意大r仍留。全三标记同步亦排除1704条件例中的跨号位。
+
 - **完整周期理想的两个Smith长度与逐阶真实CM端点**：[R1718](results/R1718-original-period-Smith-lengths-and-exact-whole-CM-socles.md)对任意t=vη=vS_p，以原Iχ=(X₀,Y₀)和C=Iχ/zIχ付(M_sat/p^s)[z]=Hom_W(C,W/p^s)，纯两端的真像恰λ(Y₀)g−λ(X₀)w。C的两Smith长a₁≥a₂满足a₁+a₂=t_A、a₂≤l−t_in；模p可无补升至p^s的维数为#{a_i≥s}。故a₂≥2才可直接用两纯端作1699的整首位，a₂=1须保pP补项；l1<t且a₂>0迫全活跃及(a₁,a₂)=(t−1,1)。在实际P3及固定例外外，任意活跃端的Abel非零共同根≤n−1，两端可用时≤n−2，仍未排原指定根。
 
 - **同一二次域上的两个flex包与准确非零高度首项**：[R1717](results/R1717-original-reverse-flex-packet-and-two-Bernardi-pairings-over-one-quadratic-field.md)把反向四flex点放到同一E₀，逐位得H₀,A的分母份额为½log_p B。s>0时H₀,A−2H₀,F=a/(36x_A²)+b/(30x_A³)+O(p^(4s))恰深2s，(H_A−H_F)−(H₀,A−H₀,F)=b/(18x_A³)+O恰深3s。原L=Q√(D_AD_F)在奇重分母分歧而H未歧，两包在同一E₀^(D_A)(HL)为相反二次本征空间；Q₈付真实八维直和及两个标量Gram。至少一四维Bernardi配对非退化；H_A=H_F时八维全部非退化。尚未推出这些高度必须为零或原指定局部失配。
