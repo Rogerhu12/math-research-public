@@ -152,3 +152,12 @@ fixed_metric_cont唯一完整核4件及dyadic_frame/temporal/旧短矩/真9恢�
 fixed_metric_cont此前唯一完整核原4源84714c4a，三核心d3b13/17efa/db60逐字未改；根对entry6c704→9a325的唯一实际diff：原material≥min(.3,旧低幅)−1e−9改为旧<.3时不冻结、旧≥.3时新≥.3。原全联合merit幅亏惩罚和η/κ/球真实门未删除。该门是搜索中的有限observer条件，不是用sampleD冒整D合格。
 
 根核最终WF8813893，十一实际档、真父15526014492 d46e420b、argv parent46704328375与原full positions一致；只增在同一已验官summary读取time0各网旧κ/接触字段，不新做科学、不单开job。原旧独立轴非平面|q|<.48与变量消元包括残差项保持，未要求所有初始轴必rank3。
+
+
+## 2026-12-01 — B0两实际位形的球壳旋转、真实法剪与全XYZ
+
+<!-- reviewed-publication-key: r940b0-four-sources-moving-the-returned-shell-by-volume-preserving-spatial-poses -->
+
+terminal_bvp_cont唯一完整核3科学核/原WF与Received/HomogeneousBank/FullWeights/Sample，最终只追加核两处规范和只读F0字段；根对b7da2c→7c6c181实际差与WF3fc1fc最终父档/argv核验。规范二进制参数解释为精确实生成元，轴作真单位化，法剪基作其正交投影；同一真实map的浮位置/二迹负责数值回读，未把有限浮差当连续资格。
+
+两亲场由真齐次0的官15525327727 05569d26/2429134509400ns恢复，十五既存官归档含更早两钟费独立；稳定/大位形分开，全180XYZ与局部刚转、双切向二型法剪合求，完整接触两号/材料两手性按实际测量回读。WF只从已验父summary输出已有time0观察，不额外消耗旧科学。
