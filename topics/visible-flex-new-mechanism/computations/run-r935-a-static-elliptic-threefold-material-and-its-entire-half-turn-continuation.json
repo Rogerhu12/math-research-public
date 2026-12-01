@@ -1,0 +1,164 @@
+{
+  "identity": "R935-H65-forced-even-polar-channels-of-an-elliptic-threefold-material",
+  "parent": {
+    "run": 46584931066,
+    "artifact": 15455934858,
+    "sha256": "a4eb6135e1b92475a4aae5685b9bd56e36cb6e4372da6735e958d99919ede6fa",
+    "frozen_metric": "063747c740347fdffde663c64f99d1e499bde27e6426c5acd3f425d6ff000d5d"
+  },
+  "original": {
+    "metric": "e122d4843cd0b77b04ca55e38f424fb77ca1f7aa12bff4e0f1dcc7de7479049e",
+    "run": 46582505188,
+    "artifact": 15456035464,
+    "sha256": "5cd71ce42dbee6ac48a630244058d07a4948d39e933de8bc16e5635b5f98a04a"
+  },
+  "parent_metric": "063747c740347fdffde663c64f99d1e499bde27e6426c5acd3f425d6ff000d5d",
+  "original_metric": "e122d4843cd0b77b04ca55e38f424fb77ca1f7aa12bff4e0f1dcc7de7479049e",
+  "isolate": {
+    "offset_bits": [
+      23,
+      32,
+      40,
+      44
+    ],
+    "orders": [
+      23,
+      32,
+      42
+    ],
+    "digits": 85,
+    "bits": 205,
+    "cells": 200,
+    "gap_cells": 144
+  },
+  "secondary": {
+    "order": 28,
+    "quadrature": 229,
+    "check": 331,
+    "polar_degree": 76
+  },
+  "trace_means": [
+    0.48,
+    0.67,
+    0.84,
+    1,
+    1.21,
+    1.48,
+    1.83
+  ],
+  "relative_anisotropy": [
+    0.09,
+    0.24,
+    0.43,
+    0.63
+  ],
+  "initial_scales": [
+    0.72,
+    1,
+    1.23
+  ],
+  "grids": [
+    [
+      13,
+      32,
+      0.163
+    ],
+    [
+      18,
+      40,
+      0.693
+    ],
+    [
+      32,
+      65,
+      0.457
+    ]
+  ],
+  "finalists": 6,
+  "cubic_weight": 0.48,
+  "initial_reach_weight": 7,
+  "design_loads": [
+    0,
+    0.48,
+    0.78,
+    1
+  ],
+  "loads": [
+    0,
+    0.24,
+    0.53,
+    0.81,
+    1
+  ],
+  "held_loads": [
+    0,
+    0.055,
+    0.12,
+    0.178,
+    0.248,
+    0.298,
+    0.378,
+    0.427,
+    0.484,
+    0.542,
+    0.61,
+    0.668,
+    0.731,
+    0.809,
+    0.873,
+    0.927,
+    1
+  ],
+  "levels": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "iterations": 18,
+  "scales": [
+    1,
+    0.55,
+    0.26,
+    0.11,
+    0.05
+  ],
+  "load_trust": 0.14,
+  "trust": 0.21,
+  "goal_fraction": 0.3,
+  "macro_margin": 0.003,
+  "active": 18,
+  "peak_weight": 0.73,
+  "curvature_weight": 5,
+  "ball_weight": 7,
+  "ball_margin": 0.00009,
+  "knee": 0.95,
+  "amplitude_weight": 10,
+  "ridge": 0.013,
+  "rounds": 19,
+  "diameter_cells": [
+    20,
+    47
+  ],
+  "cuts": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "seconds": 3400,
+  "reserve": 160
+}
