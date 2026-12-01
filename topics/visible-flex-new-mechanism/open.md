@@ -74,6 +74,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H84 新八次材与次级模](results/R935-a-secondary-meridian-mode-and-three-oblique-endpoint-fields-on-a-new-static-profile.md)：d≠0的ρ²八次型面跟踪k=3基模，同时在k=5/7/9/11/13保持各径模索引和带号本征值；新固定g两实际时间腿接H79三个完整端位移的27个XYZ列及新次级正则极场。新实体逐一付全D、两O3材幅、两主曲率/有序balls。H80原22证预算随该必要作业只读，未充重验门槛。
 
+- [R940B 正尺度与全相位](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md)：固定R时curl能量=∫|dλ−λα|²+ν²λ²，有唯一归一正基态；零值⇔实际全局共形位置，最优常倍率Gram误差=tanh osc logλ。固定N时两势ζ=dψ−*du消全部切curl，余一常相的2×2法矩；trS≥2γ1∫e²u使零闭解唯一至±homothety/平移。整曲率、尺度区间及有限位置恢复的剩余量均写出。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

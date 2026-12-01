@@ -221,3 +221,12 @@ A†只保证所选covariance改变量的最小M权系数范数，未把它说�
 原H79实际run46636420246/art15482456797，更新2/2/3与最终613678669210ns只恢复。WF开头对H80 art15483931235真档作只读账，输出两ground误差、b原括及各已证augmented inverse上；失败不挡此真正新输入。源码只在公共Actions计算，保存实际每次选型和空间费；本次还没有新跑数。
 
 在stage之前仅WF添加H83真实两个官档的只读账，最终map f518865f19a48862a83792dd35d97dc0d563e6a5；该步骤continue-on-error，印完整最终费、77次真实试的拒因及全角读数，不重新科学计算旧输入。所有H84科学源码和配置逐字未改。
+
+
+## 2026-12-01 — 整个材料球的正尺度闭性和自由切向相位
+
+<!-- reviewed-publication-key: r940b-positive-integrating-factor-and-free-tangent-phase-on-the-whole-material-sphere -->
+
+正尺度正文6bc9a006e17243f3082c1d28e849c993d3f5e7cc五节由root全文逐式读，fixed_metric_cont独立逐式读；未见实质缺口。ω=R dX、ν=f·N、α1=−f·b/α2=f·a给弱式Q；C²,γ正基态经紧性/最大值原理和比值方程唯一。球面零能量全局可积，所得度量是λ²g，最优全常缩放误差tanh osc logλ，不能将零curl当成原g等距。Hodge恢复的L2与平均Gram界明确只针对λ²g，任意拟合位置再读自身五导。恰可积时II=λC、λ≥τkR包含两κ而不包远程接触。
+
+新增全相位在局部正架的连接差ζ=γ−γN上作全球Hodge，ζ=dψ−*du；以*θ1=θ2的符号，两切curl逐项消，Δu=Kg−JN保signed面积。法余h0/h1的矩最小根决定余常相；A1=−*A0给trS≥2γ1∫e²u>0，故整闭球同Gauss共形解唯一至有号整体缩放/平移，包含H=0和降秩处而无除法。全倍率与两κ共用一个sup/inf区间；有限Poisson留下的切curl必须一并计，不能只用有限法矩冒全域。引用Crane–Pinkall–Schröder及Hoffman–Osserman原源背景，推导自足；尚未生成新的合格实体。
