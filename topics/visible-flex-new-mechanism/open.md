@@ -126,6 +126,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [整转十四图后径向真9](notes/2026-12-01-r938-nine-actual-radial-deformations-of-the-fourteen-wave-rolling-sphere.md)：15550545048/new2727066571023ns，9/102/20，mapba5cfb7e；η.786857/κ3.100154/球2.988433，九图全局bilip，原两幅严保；g/厚仍败。
 
+- [H117十六实态/八原初端地板](notes/2026-12-01-r935-sixteen-two-group-fits-and-eight-rigorous-inherited-initial-strain-floors.md)：保留H112旧物理初端时，八个初strain严格正下界阻止收敛；exact reset八支初g零，但余全时η>.4且严材均<.3D。自由初端0下证非精确同g，0耦合更新不等于无端点变化。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

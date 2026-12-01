@@ -676,3 +676,5 @@
 - [两整环全时Gram真法向下降](results/R938-genuine-normal-motions-strictly-decrease-the-whole-time-uniform-gram-defect-on-both-rings.md)。
 
 - [整转十四图后径向真9](notes/2026-12-01-r938-nine-actual-radial-deformations-of-the-fourteen-wave-rolling-sphere.md)。
+
+- [H117十六实态和八个真实初端误差地板](notes/2026-12-01-r935-sixteen-two-group-fits-and-eight-rigorous-inherited-initial-strain-floors.md)。
