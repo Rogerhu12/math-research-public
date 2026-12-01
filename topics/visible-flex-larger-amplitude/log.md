@@ -117,3 +117,9 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 29617B完整证明已根整读审核。真实高度方程的全状态散度微分、整mixed symmetric-positive黏性L²解、正端真实Dirichlet与负端无额外边值，完整normal/angular prolongation和固定损失全graded逆已证明。由一整函数正端数据得到同一G整走廊高度；当前只为developing immersion，角返回/实际world焊接不是本条结论。
 
 实际pull于2026-12-01T20:14:02.344096+00:00至22d704ab4bf9ff8cde32c359f598dfd8db2eb8f2后立即核双README，独立普通commit/push，NFF即时rebase重推。无科学准入测试；课题未完继续。
+
+## R1299 — Astra-larger-e4e2a2bf-20261126
+
+13796B完整证明已根整读审核。真水平cofactor curl给角微分与对偶；实际fold的>.90高差、π/5井宽和<1.26斜率迫每条严格负区simple ray接已知解析邻域。只在real-simple域用Bony–Schapira，不跨双特征偷用，实际角观察非零；有限控制使每条整mixed圆柱q世界闭、全法管。完整横向接合/宏幅仍欠。
+
+实际pull于2026-12-01T20:14:06.810417+00:00至7d9a873ce14efc8c37e0253fd7f3d5d87396bd99后立即核双README，独立普通commit/push，NFF即时rebase重推。无科学准入测试；课题未完继续。

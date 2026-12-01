@@ -87,3 +87,5 @@ Run142仅已自然返回的派生报告依根15退役；完整原源/参数/失�
 R1297：两实际rim trace共同接触平面与移动ruling足点，归一Darboux全近态weighted Fredholm/真tame逆，三真实观察独立；同一固定材料域、C²位置/三Gram、真q SE3与全±.316法管，小相位外标距离下降。没有用截断傅里叶替代函数条件，完整mixed及横返/宏幅仍欠。 [全证](results/R1297-joining-two-fixed-positive-shoulders-through-a-whole-flat-band-with-moving-rulings.md)。
 
 R1298：真实高度方程的全状态散度微分、整mixed symmetric-positive黏性L²解、正端真实Dirichlet与负端无额外边值，完整normal/angular prolongation和固定损失全graded逆已证明。由一整函数正端数据得到同一G整走廊高度；当前只为developing immersion，角返回/实际world焊接不是本条结论。 [全证](results/R1298-nonlinear-boundary-response-through-both-complete-mixed-type-corridors.md)。
+
+R1299：真水平cofactor curl给角微分与对偶；实际fold的>.90高差、π/5井宽和<1.26斜率迫每条严格负区simple ray接已知解析邻域。只在real-simple域用Bony–Schapira，不跨双特征偷用，实际角观察非零；有限控制使每条整mixed圆柱q世界闭、全法管。完整横向接合/宏幅仍欠。 [全证](results/R1299-the-actual-world-angle-is-controllable-on-both-complete-mixed-corridors.md)。
