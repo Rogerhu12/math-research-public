@@ -410,3 +410,5 @@
 - R938 [未配准全像平衡支持面与双手性胞](results/R938-entire-image-rigid-separation-from-balanced-support-planes-and-unpaired-material-points.md)：消平移、严格整支持及凸包完整性。
 
 - R938 [真19完整实体的全像支持和末端空间后继](notes/2026-12-01-r938-nineteen-cubic-helical-changes-and-a-certified-material-displacement.md)：保真实未决盒与同一全时空间控制。
+
+- R940B [§6 逆钟、横切向及全三Gram残差界](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：任三维处方T、零γ系统、真实位置充分误差。
