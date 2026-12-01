@@ -8,7 +8,7 @@
 
 数学执行仅公开Actions≤4CPU/16GB/6h；启动前全账户unfinished jobs≤20。本地仅文本/Git维护。H<10000B、每MD<100KB、topic<200MB，逐字正常归档；不能以归档当解决。私库QUEUE已核保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保全部证明和未闭门。[此前完整交接](HANDOFF-before-api-hilbert-base-change-angular-shell-20261201.md)逐字保旧读点、所有前沿及全部档链；不重做已登记结论。
+[open](open.md)、[results](results.md)、[续五索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-5.md)保全部证明和未闭门。[此前完整交接](HANDOFF-before-api-hilbert-base-change-angular-shell-20261201.md)逐字保旧读点、所有前沿及全部档链；不重做已登记结论。
 
 ## 执行与恢复
 
