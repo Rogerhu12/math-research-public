@@ -101,3 +101,5 @@
 - [实际闭位置的能量守恒角速度演化](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：精确与Galerkin全族、Cayley连续位置、有限材锚adjoint及强误差时间积分。
 
 - [缩短材料弦分开完整近等距图像](results/R938-a-contracted-material-chord-separates-the-complete-strong-and-helical-images.md)：参考全侧路与管内投影给两原g显式正δE，任刚体/反射与任材料pair均可。
+
+- [物理高度剪切与四宽负曲率环](results/R935-physical-height-shears-and-four-broad-negative-curvature-annuli-on-a-fixed-stadium.md)：旧g有受控全域剪切；明确新g有完整厚且大幅几何母，两真实空间延续分别推进共同度量。
