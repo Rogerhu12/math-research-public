@@ -1,0 +1,2995 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "publicationNumber": 4170,
+  "mathematicalRun": 46560598931,
+  "mathematicalJob": 142346774008,
+  "attempt": 1,
+  "execution": {
+    "invocation": "ISP-8542-20261201-unit311-equal-base-whole-Psi-entire-R-all-fields-24-columns-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "466d980b88e0cecb94897a7e9f733821ffd21eca",
+    "sourceSha256": "1cc72fc8e9eb5d229d51908d7ed7a113df9c3beb47296acc8205ee3a43b8c457",
+    "sourceBytes": 152251,
+    "inputSha256": "ae2e1fd1793a7b055c4dfdb5d2da12c5a9f91364daf3885bf69a4b7cbb7bf1b7",
+    "inputBytes": 40946,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-12-01T02:22:59.102344+00:00",
+    "endUTC": "2026-12-01T02:23:32.240677+00:00",
+    "elapsedSeconds": 33.091377805,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 794096,
+    "stdoutBytes": 109732396,
+    "stdoutSha256": "466104043040b396c9080e95a039ec4ab853b841f0a7fc067ba333f0dd205243",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "publication": {
+    "recordIndex": 2,
+    "status": "pushed",
+    "commit": "466d980b88e0cecb94897a7e9f733821ffd21eca",
+    "utc": "2026-12-01T02:22:50.711777+00:00",
+    "attempts": 1,
+    "number": 4170,
+    "lastRulesReadCommit": "8b57768a00ccce7a171e183ef1d27930d5d9c040",
+    "files": 12,
+    "Hbytes": 9904,
+    "Obytes": 27486
+  },
+  "preMathPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "466d980b88e0cecb94897a7e9f733821ffd21eca",
+    "utc": "2026-12-01T02:22:58.837547+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "sourceBlob": "226bd647d97d86f1b92f4ee345567bae4f835d28",
+  "inputBlob": "0f15269c0a779c0c596de1f684395af5a96d669c",
+  "sourceSHA256": "1cc72fc8e9eb5d229d51908d7ed7a113df9c3beb47296acc8205ee3a43b8c457",
+  "inputSHA256": "ae2e1fd1793a7b055c4dfdb5d2da12c5a9f91364daf3885bf69a4b7cbb7bf1b7",
+  "stages": [
+    {
+      "addressSpaceBytes": 1073741824,
+      "contractedCount": 8,
+      "dependency": "python-flint 0.9.0",
+      "fixedColumns": 24,
+      "goal": "WHOLE_UNIT311_EQUAL_BASE_EDGES_PSI_COMPLETE_R_FIELDS_ORIGINAL_MULTIPLICITIES",
+      "innerSeconds": 120,
+      "mathematicalInvocation": 1,
+      "noOldMathematicalEntry": true,
+      "noPilot": true,
+      "noYFactorization": true,
+      "outerSeconds": 135,
+      "python": "3.12.14",
+      "seconds": 0.008360205999998982,
+      "soleTarget": "S^3",
+      "sourceCount": 15,
+      "stage": "START"
+    },
+    {
+      "F": {
+        "degrees": [
+          12,
+          3
+        ],
+        "sha256": "f053fdb26f0237461174c05ce381fcd2071659cc82f3d72a24066583875d9883",
+        "terms": 32,
+        "totalDegree": 12
+      },
+      "G": {
+        "degrees": [
+          12,
+          4
+        ],
+        "sha256": "e26a8d831233bb754d2e83779510ef7f975a5e39629b2f2eb404d36374be084a",
+        "terms": 40,
+        "totalDegree": 12
+      },
+      "Hxi": {
+        "degrees": [
+          15,
+          4
+        ],
+        "sha256": "218d22aa147446a9d2df90435f078723a9f1ef0e942c7fb31e226ba0fe7a640f",
+        "terms": 62,
+        "totalDegree": 15
+      },
+      "R": {
+        "degree": 66,
+        "sha256": "99907648ea544f43242084697864f27f88725a2f0f9d4cf88951da9dd6aa5f17",
+        "terms": 45
+      },
+      "UF": {
+        "degrees": [
+          5,
+          1
+        ],
+        "sha256": "5004010bbd658311cb9e97dd088c8db3ef040cc83fd73bf615a60005c1ad528e",
+        "terms": 11,
+        "totalDegree": 5
+      },
+      "UG": {
+        "degrees": [
+          5,
+          1
+        ],
+        "sha256": "5004010bbd658311cb9e97dd088c8db3ef040cc83fd73bf615a60005c1ad528e",
+        "terms": 11,
+        "totalDegree": 5
+      },
+      "UR": {
+        "degrees": [
+          10,
+          2
+        ],
+        "sha256": "2735b6a3a5456b03d3bfc11bbf88aac155a31929446589600ba459682ea164fc",
+        "terms": 30,
+        "totalDegree": 10
+      },
+      "actualEightToFifteenUnit": {
+        "degrees": [
+          23,
+          6
+        ],
+        "sha256": "73ed2e1f8817ca579bad014617facdee6facd59654137c1f9bd8da47130ded2c",
+        "terms": 131,
+        "totalDegree": 23
+      },
+      "allEightCount": 8,
+      "allFifteenCount": 15,
+      "exactZeroRows": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        10,
+        11
+      ],
+      "noFieldStarted": true,
+      "noUnknownNormInverted": true,
+      "seconds": 0.40246128699999417,
+      "stage": "ALL_FIFTEEN_EIGHT_CONTRACTED_RAW_BRIDGES_AND_CORRECT_R_RETURNED",
+      "support": {
+        "degrees": [
+          22,
+          6
+        ],
+        "sha256": "8eff34667d689a11b5186425df271e57d96d4cb7772688f9a7a52db3ec1852cf",
+        "terms": 124,
+        "totalDegree": 22
+      },
+      "xiDenominator": {
+        "degrees": [
+          7,
+          2
+        ],
+        "sha256": "dd43fd174aa683329ea698537a431c5189844b0cd160ae5b9e62dc4bec64bde0",
+        "terms": 20,
+        "totalDegree": 7
+      },
+      "xiNumerator": {
+        "degrees": [
+          15,
+          4
+        ],
+        "sha256": "dbff0d725fa09183add992f8aaaf4180b02d0ccdaf2d05d23641e3412d3bfd5f",
+        "terms": 64,
+        "totalDegree": 15
+      }
+    },
+    {
+      "R": {
+        "degree": 66,
+        "sha256": "99907648ea544f43242084697864f27f88725a2f0f9d4cf88951da9dd6aa5f17",
+        "terms": 45
+      },
+      "content": "-911571542599532544",
+      "factors": [
+        {
+          "degree": 1,
+          "index": 0,
+          "originalMultiplicity": 4,
+          "sha256": "285ffd711e3bc19d9be05a39c0e995ffb0c438891b622c32a07cc780a7668b59",
+          "terms": 2
+        },
+        {
+          "degree": 1,
+          "index": 1,
+          "originalMultiplicity": 15,
+          "sha256": "fbf19d30a92e3ae92adb9265389687894ed35b67275932b1e7b3006cbe7d0493",
+          "terms": 2
+        },
+        {
+          "degree": 1,
+          "index": 2,
+          "originalMultiplicity": 22,
+          "sha256": "53d7f4a048bd0daee134c84d46a9de1de3d4c71942f740eb4f964d3fccbeecf3",
+          "terms": 1
+        },
+        {
+          "degree": 5,
+          "index": 3,
+          "originalMultiplicity": 1,
+          "sha256": "e05c8d15eaae88c55dae01224cfa1da2a814849468e4d16ccd4bfd0b6ad7bfdd",
+          "terms": 6
+        },
+        {
+          "degree": 20,
+          "index": 4,
+          "originalMultiplicity": 1,
+          "sha256": "45ac77ae56dfa2671d4eb4696bfc29c2317477aaf18627bc9b18e14750502e59",
+          "terms": 21
+        }
+      ],
+      "fullProductReturned": true,
+      "noSquarefreeReplacement": true,
+      "noYFactorizationOrRootSelection": true,
+      "seconds": 0.4035128569999955,
+      "stage": "COMPLETE_R_QQ_FACTORIZATION_WITH_ORIGINAL_MULTIPLICITIES"
+    },
+    {
+      "actualEtaZeroThickness": "eta^2=xi_star/(1+xi_star), never eta=0",
+      "completePolynomialLeafCount": 2409,
+      "expressionNodes": 82835,
+      "formalDeltaRelation": "delta^2=D0*(1+xi_star)/kappa",
+      "monicDivisionRules": 1030,
+      "noExpandedGlobalFifteenMultiplierClaim": true,
+      "seconds": 0.9699172309999966,
+      "sourceCount": 15,
+      "stage": "ALL_FIFTEEN_FULL_MONIC_COFACTORS_AND_XI_TELESCOPING_RETURNED",
+      "xiDifferenceRules": 2587
+    },
+    {
+      "factor": {
+        "degree": 1,
+        "sha256": "285ffd711e3bc19d9be05a39c0e995ffb0c438891b622c32a07cc780a7668b59",
+        "terms": 2
+      },
+      "field": 0,
+      "inverseCountBeforeMatrix": 0,
+      "noYMatrixConstructedYet": true,
+      "originalMultiplicity": 4,
+      "recordsCount": 76,
+      "seconds": 1.0302011659999977,
+      "stage": "FIELD_ALL_76_ACTUAL_NUM_DEN_AND_MODEL_MODULUS_RETURNS"
+    },
+    {
+      "UFExponent": 0,
+      "closedProduct": {
+        "degree": 4,
+        "sha256": "bb5b648009145e17bf652d2399b3982519eae4138353b5562e6a0875e365dc3a",
+        "terms": 5
+      },
+      "completeFiniteDAG": true,
+      "expandedGlobalMultiplierClaim": false,
+      "expressionNodes": 82893,
+      "field": 0,
+      "openProduct": {
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "originalMultiplicity": 4,
+      "rules": 274,
+      "seconds": 1.030674918999999,
+      "stage": "FIELD_ORIGINAL_POWER_AND_ACCUMULATED_ORDINARY_PRODUCT_RETURNED",
+      "status": "paid_pure_m_support",
+      "supportExponent": 4
+    },
+    {
+      "factor": {
+        "degree": 1,
+        "sha256": "fbf19d30a92e3ae92adb9265389687894ed35b67275932b1e7b3006cbe7d0493",
+        "terms": 2
+      },
+      "field": 1,
+      "inverseCountBeforeMatrix": 0,
+      "noYMatrixConstructedYet": true,
+      "originalMultiplicity": 15,
+      "recordsCount": 76,
+      "seconds": 1.0946032629999962,
+      "stage": "FIELD_ALL_76_ACTUAL_NUM_DEN_AND_MODEL_MODULUS_RETURNS"
+    },
+    {
+      "UFExponent": 0,
+      "closedProduct": {
+        "degree": 19,
+        "sha256": "43909dc97685356043df27c72094154a6f9cf18f782739e0ad3957b04688c6c1",
+        "terms": 20
+      },
+      "completeFiniteDAG": true,
+      "expandedGlobalMultiplierClaim": false,
+      "expressionNodes": 82983,
+      "field": 1,
+      "openProduct": {
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "originalMultiplicity": 15,
+      "rules": 277,
+      "seconds": 1.0951580169999957,
+      "stage": "FIELD_ORIGINAL_POWER_AND_ACCUMULATED_ORDINARY_PRODUCT_RETURNED",
+      "status": "paid_pure_m_support",
+      "supportExponent": 19
+    },
+    {
+      "factor": {
+        "degree": 1,
+        "sha256": "53d7f4a048bd0daee134c84d46a9de1de3d4c71942f740eb4f964d3fccbeecf3",
+        "terms": 1
+      },
+      "field": 2,
+      "inverseCountBeforeMatrix": 0,
+      "noYMatrixConstructedYet": true,
+      "originalMultiplicity": 22,
+      "recordsCount": 76,
+      "seconds": 1.151141500999998,
+      "stage": "FIELD_ALL_76_ACTUAL_NUM_DEN_AND_MODEL_MODULUS_RETURNS"
+    },
+    {
+      "UFExponent": 0,
+      "closedProduct": {
+        "degree": 41,
+        "sha256": "166ee907f97c3587710a79c4f1cfc96e17c579dcccec71a8030bbdabfad9186a",
+        "terms": 20
+      },
+      "completeFiniteDAG": true,
+      "expandedGlobalMultiplierClaim": false,
+      "expressionNodes": 83094,
+      "field": 2,
+      "openProduct": {
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "originalMultiplicity": 22,
+      "rules": 280,
+      "seconds": 1.1516699149999994,
+      "stage": "FIELD_ORIGINAL_POWER_AND_ACCUMULATED_ORDINARY_PRODUCT_RETURNED",
+      "status": "paid_pure_m_support",
+      "supportExponent": 41
+    },
+    {
+      "factor": {
+        "degree": 5,
+        "sha256": "e05c8d15eaae88c55dae01224cfa1da2a814849468e4d16ccd4bfd0b6ad7bfdd",
+        "terms": 6
+      },
+      "field": 3,
+      "inverseCountBeforeMatrix": 0,
+      "noYMatrixConstructedYet": true,
+      "originalMultiplicity": 1,
+      "recordsCount": 76,
+      "seconds": 1.226811417999997,
+      "stage": "FIELD_ALL_76_ACTUAL_NUM_DEN_AND_MODEL_MODULUS_RETURNS"
+    },
+    {
+      "columnsCount": 24,
+      "factor": {
+        "degree": 5,
+        "sha256": "e05c8d15eaae88c55dae01224cfa1da2a814849468e4d16ccd4bfd0b6ad7bfdd",
+        "terms": 6
+      },
+      "field": 3,
+      "monicCubic": {
+        "degrees": [
+          4,
+          3
+        ],
+        "sha256": "c0d5c9dad4e31fff442fc7518aa9c4f9a0f6f725c292acba0a904a3b388e6236",
+        "terms": 16,
+        "totalDegree": 6
+      },
+      "seconds": 1.3413761219999998,
+      "stage": "FIELD_ALL_24_COLUMNS_AND_COMPLETE_MODEL_PHI_COFACTORS",
+      "targetAttempted": false
+    },
+    {
+      "field": 3,
+      "member": true,
+      "noAlternativeTarget": true,
+      "pivotColumns": [
+        0,
+        1,
+        3
+      ],
+      "rank": 3,
+      "residual": [
+        {
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        }
+      ],
+      "scanRanks": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seconds": 1.3811109950000002,
+      "solutionColumns": [
+        0,
+        1,
+        3
+      ],
+      "stage": "FIELD_ALL_24_SCANS_AND_SOLE_LITERAL_S_CUBED_TARGET",
+      "targetFcofactor": {
+        "degrees": [
+          4,
+          15
+        ],
+        "sha256": "52fee70aa4706be88ea5d7e998e641e9e42c6a3f80d40dd3c9b8b53921a42ea7",
+        "terms": 80,
+        "totalDegree": 19
+      },
+      "targetPhiCofactor": {
+        "degrees": [
+          61,
+          18
+        ],
+        "sha256": "0bf1107c8854cb557c22063ca2b98062e9a219dd07e79e1df31481ddba60f1b2",
+        "terms": 970,
+        "totalDegree": 61
+      },
+      "targetRemainder": {
+        "degrees": [
+          4,
+          2
+        ],
+        "sha256": "92549db71c85e10a3130dc924391b3410c072b58d551c954bca107aea088e894",
+        "terms": 15,
+        "totalDegree": 6
+      }
+    },
+    {
+      "Fcofactor": {
+        "degrees": [
+          4,
+          15
+        ],
+        "sha256": "b71bd2a743629d9df8608cf1791bab6f321f331288723514294f050fd22a20ba",
+        "terms": 80,
+        "totalDegree": 19
+      },
+      "eightTags": [
+        {
+          "degrees": [
+            4,
+            1
+          ],
+          "index": 0,
+          "label": "K_E",
+          "sha256": "3f270e99f36d59eadd420f9258145792c96e57232713dc773d2b5d59b087fdf7",
+          "terms": 10,
+          "totalDegree": 5
+        },
+        {
+          "degrees": [
+            4,
+            0
+          ],
+          "index": 1,
+          "label": "K_N",
+          "sha256": "c4fb75b405638d0c002c65da71da28719459edf740515c307765ab2a545c01bd",
+          "terms": 5,
+          "totalDegree": 4
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 2,
+          "label": "K_W",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 3,
+          "label": "weighted_P",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 4,
+          "label": "weighted_N",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 5,
+          "label": "xi_OP",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 6,
+          "label": "xi_ON",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 7,
+          "label": "xi_OE",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        }
+      ],
+      "expandedBaseExactlyChecked": true,
+      "field": 3,
+      "originalModelSubstitution": "complete finite DAG, UF is a paid polynomial",
+      "originalMultiplicity": 1,
+      "phiCofactor": {
+        "degrees": [
+          61,
+          18
+        ],
+        "sha256": "851bc21ada641bdf65736a87c56549c450d7623f1c3d385cb873ab369e63fbca",
+        "terms": 964,
+        "totalDegree": 61
+      },
+      "seconds": 1.3968666649999975,
+      "stage": "FIELD_EXPANDED_ORDINARY_BASE_AND_POSITIVE_ORIGINAL_F_SUBSTITUTION"
+    },
+    {
+      "UFExponent": 1,
+      "closedProduct": {
+        "degree": 46,
+        "sha256": "3d637722fd2767de4449925fa52e2e6f649a27daee7a1db151d3bdb49fb76c58",
+        "terms": 25
+      },
+      "completeFiniteDAG": true,
+      "expandedGlobalMultiplierClaim": false,
+      "expressionNodes": 83176,
+      "field": 3,
+      "openProduct": {
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "originalMultiplicity": 1,
+      "rules": 284,
+      "seconds": 1.3971540619999985,
+      "stage": "FIELD_ORIGINAL_POWER_AND_ACCUMULATED_ORDINARY_PRODUCT_RETURNED",
+      "status": "ordinary_module_member",
+      "supportExponent": 44
+    },
+    {
+      "factor": {
+        "degree": 20,
+        "sha256": "45ac77ae56dfa2671d4eb4696bfc29c2317477aaf18627bc9b18e14750502e59",
+        "terms": 21
+      },
+      "field": 4,
+      "inverseCountBeforeMatrix": 4,
+      "noYMatrixConstructedYet": true,
+      "originalMultiplicity": 1,
+      "recordsCount": 76,
+      "seconds": 1.519603765999996,
+      "stage": "FIELD_ALL_76_ACTUAL_NUM_DEN_AND_MODEL_MODULUS_RETURNS"
+    },
+    {
+      "columnsCount": 24,
+      "factor": {
+        "degree": 20,
+        "sha256": "45ac77ae56dfa2671d4eb4696bfc29c2317477aaf18627bc9b18e14750502e59",
+        "terms": 21
+      },
+      "field": 4,
+      "monicCubic": {
+        "degrees": [
+          19,
+          3
+        ],
+        "sha256": "36b1b8dacba2c661ca6352061a6e92a877f27c8118df631399c16e79d745ed01",
+        "terms": 61,
+        "totalDegree": 21
+      },
+      "seconds": 1.812240672999998,
+      "stage": "FIELD_ALL_24_COLUMNS_AND_COMPLETE_MODEL_PHI_COFACTORS",
+      "targetAttempted": false
+    },
+    {
+      "field": 4,
+      "member": true,
+      "noAlternativeTarget": true,
+      "pivotColumns": [
+        0,
+        1,
+        9
+      ],
+      "rank": 3,
+      "residual": [
+        {
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        }
+      ],
+      "scanRanks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seconds": 2.112608752,
+      "solutionColumns": [
+        0,
+        1,
+        9
+      ],
+      "stage": "FIELD_ALL_24_SCANS_AND_SOLE_LITERAL_S_CUBED_TARGET",
+      "targetFcofactor": {
+        "degrees": [
+          19,
+          15
+        ],
+        "sha256": "f629cfe58051d5ccc684dbf7028d1cbcb3cd51ee88121762c7999d0225922076",
+        "terms": 320,
+        "totalDegree": 34
+      },
+      "targetPhiCofactor": {
+        "degrees": [
+          46,
+          18
+        ],
+        "sha256": "3536c537ddc6b7c3b798618ccf0fe2297c723412d9eacc6d594c44b4c654353d",
+        "terms": 685,
+        "totalDegree": 46
+      },
+      "targetRemainder": {
+        "degrees": [
+          19,
+          2
+        ],
+        "sha256": "d0f643407b3e09301e675432f2c6c45c917b7ce53dd1bf52ec2e222783006c4f",
+        "terms": 60,
+        "totalDegree": 21
+      }
+    },
+    {
+      "Fcofactor": {
+        "degrees": [
+          19,
+          15
+        ],
+        "sha256": "ec1617efe250bcca8f840c84eb4b5dcb108bd3f96801083efb83cd5267112b4f",
+        "terms": 320,
+        "totalDegree": 34
+      },
+      "eightTags": [
+        {
+          "degrees": [
+            19,
+            1
+          ],
+          "index": 0,
+          "label": "K_E",
+          "sha256": "42a2a576d774040f0c766f08826b83a8826e3998f5bbd539f38df47b4302b20e",
+          "terms": 40,
+          "totalDegree": 20
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 1,
+          "label": "K_N",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 2,
+          "label": "K_W",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            19,
+            0
+          ],
+          "index": 3,
+          "label": "weighted_P",
+          "sha256": "b25dc353977c202c9ba7cefc29da024a1c464278fb2910099362312e932723c4",
+          "terms": 20,
+          "totalDegree": 19
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 4,
+          "label": "weighted_N",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 5,
+          "label": "xi_OP",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 6,
+          "label": "xi_ON",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "degrees": [
+            -1,
+            -1
+          ],
+          "index": 7,
+          "label": "xi_OE",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        }
+      ],
+      "expandedBaseExactlyChecked": true,
+      "field": 4,
+      "originalModelSubstitution": "complete finite DAG, UF is a paid polynomial",
+      "originalMultiplicity": 1,
+      "phiCofactor": {
+        "degrees": [
+          46,
+          18
+        ],
+        "sha256": "137fb39387aa5594361df86ccd6593cdcf34449cf4f1335187cf889af8d4c778",
+        "terms": 684,
+        "totalDegree": 46
+      },
+      "seconds": 2.1624748189999963,
+      "stage": "FIELD_EXPANDED_ORDINARY_BASE_AND_POSITIVE_ORIGINAL_F_SUBSTITUTION"
+    },
+    {
+      "UFExponent": 2,
+      "closedProduct": {
+        "degree": 66,
+        "sha256": "1be431a3986e563db3268e5264c344c8a7e9a4dd570cf9b74a6883b285241f72",
+        "terms": 45
+      },
+      "completeFiniteDAG": true,
+      "expandedGlobalMultiplierClaim": false,
+      "expressionNodes": 83258,
+      "field": 4,
+      "openProduct": {
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "originalMultiplicity": 1,
+      "rules": 288,
+      "seconds": 2.162842694999995,
+      "stage": "FIELD_ORIGINAL_POWER_AND_ACCUMULATED_ORDINARY_PRODUCT_RETURNED",
+      "status": "ordinary_module_member",
+      "supportExponent": 47
+    },
+    {
+      "actualRawSources": 15,
+      "exactCoordinateFeeReturns": 2,
+      "exactPhysicalParameterReturns": 13,
+      "expressionNodes": 601741,
+      "fullLowSourceTagMatrixShape": [
+        15,
+        15
+      ],
+      "lowRecoveryStages": 6,
+      "noIndependentXiJ0Coordinates": true,
+      "noSecondPhysicalQ4Evaluation": true,
+      "normalFormsReused": 15,
+      "seconds": 3.43201071,
+      "stage": "ALL_ORIGINAL_MONIC_XI_AND_SIX_LOW_SOURCE_OPERANDS_RETURNED"
+    },
+    {
+      "UFExponent": 2,
+      "allActualOrdinaryTagCount": 16,
+      "closedProduct": {
+        "degree": 66,
+        "sha256": "1be431a3986e563db3268e5264c344c8a7e9a4dd570cf9b74a6883b285241f72",
+        "terms": 45
+      },
+      "equalEdgeGeneratorCount": 1,
+      "exactParameterMatchingReturns": 15,
+      "expressionNodes": 988482,
+      "finiteLowRecoveries": 6,
+      "literalFractionRules": 195772,
+      "noExpandedGlobalRawMultiplierClaim": true,
+      "oldUnitOperandReturns": 56,
+      "openProduct": {
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "originalSourceCount": 15,
+      "seconds": 4.198493880999997,
+      "stage": "FULL_PHYSICAL_ORDINARY_LOW_INVERSE_AND_COMMON_EDGE_OPERANDS_RETURNED",
+      "supportExponent": 47
+    },
+    {
+      "allClosedProducts": 5,
+      "allExpandedBases": 2,
+      "allOriginalPowers": 5,
+      "closedFieldCount": 5,
+      "expressionNodes": 991843,
+      "factorCount": 5,
+      "literalCertificateMaps": 2,
+      "literalFractionRules": 195772,
+      "noExpandedGlobalRawMultiplierClaim": true,
+      "openProduct": {
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "originalRawTags": 16,
+      "originalRecoveryRules": 8,
+      "polynomialLeaves": 6817,
+      "seconds": 10.271211932999996,
+      "sharedContainers": 591539,
+      "sourceRules": 307,
+      "stage": "COMPLETE_FINITE_ORIGINAL_CERTIFICATE_READY_FOR_BOUNDED_CHUNKS"
+    },
+    {
+      "allActualModulusReturns": 432,
+      "allColumns": 48,
+      "allOriginalInverseWitnesses": 8,
+      "allScans": 48,
+      "bytes": 98946568,
+      "chunks": 2014,
+      "closedFieldCount": 5,
+      "completeNodeAndRuleMetadataReturned": true,
+      "factorCount": 5,
+      "originalMultiplicityCount": 43,
+      "seconds": 30.704554423999994,
+      "sha256": "f91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7",
+      "stage": "FULL_DAG_METADATA_END",
+      "targetAttempts": 2
+    },
+    {
+      "UFExponent": 2,
+      "allOriginalMultiplicitiesRetained": true,
+      "allOriginalQQFactorsClosed": true,
+      "completeDAGMetadataSHA256": "f91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7",
+      "equalEdgeIdealGeneratorCount": 1,
+      "noClaimAboutGeneral311": true,
+      "openProduct": {
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "ordinaryRawTagNodes": [
+        988277,
+        988279,
+        988281,
+        988283,
+        988285,
+        988287,
+        988289,
+        988291,
+        988293,
+        988295,
+        988297,
+        988299,
+        988301,
+        988303,
+        988305,
+        988307
+      ],
+      "ordinaryTargetNode": 988308,
+      "originalSourceCount": 15,
+      "proofLayers": "exact expanded local returns; complete finite ordinary DAG; published full original low identities with actual substitutions and old-unit operands",
+      "seconds": 30.704619941000004,
+      "stage": "FINAL_ENTIRE_EQUAL_BASE_EDGE_PSI_ORIGINAL_ORDINARY_UNIT",
+      "statistics": {
+        "FGSourceBridges": 2,
+        "QQFactorizations": 1,
+        "closedProductReturns": 5,
+        "columnTagReturns": 48,
+        "contractedRows": 8,
+        "cpExactDivisions": 38211,
+        "cubicReductions": 50,
+        "expandedBases": 2,
+        "factorProductReturns": 1,
+        "fieldColumns": 48,
+        "fieldInverses": 8,
+        "fieldScans": 48,
+        "headAdjugateReturns": 1,
+        "literalSupportPayments": 243,
+        "modulusReturns": 432,
+        "multiplicityReturns": 5,
+        "ordinaryRawBridges": 8,
+        "physicalValues": 15,
+        "physicalWeightReturns": 15,
+        "properQuotients": 0,
+        "sevenAdjugateReturns": 1,
+        "supportBlocks": 3,
+        "targetAttempts": 2,
+        "univariateDivisions": 36702
+      },
+      "supportExponent": 47
+    }
+  ],
+  "structuralReadback": {
+    "pureLogReadback": true,
+    "researchExecutions": 0,
+    "job": 142346774008,
+    "rawLogBytes": 109817854,
+    "rawLogSHA256": "cb34f76ec9600a83dadaf855ed2ec3d7b28ed34fed005595ae79b8b425994a42",
+    "metadataBytes": 98946568,
+    "metadataSHA256": "f91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7",
+    "chunks": 2014,
+    "containers": 591539,
+    "expressions": 991843,
+    "polynomialLeaves": 6817,
+    "externalProfiles": 61,
+    "rootKeys": [
+      "format",
+      "R",
+      "factorContent",
+      "allQQFactorsWithOriginalMultiplicities",
+      "F",
+      "G",
+      "FLeadingPaidPolynomial",
+      "fixedSupport",
+      "fixedTarget",
+      "allOriginalActualNumeratorPairs",
+      "allOriginalActualDenominators",
+      "allEightActualNumerators",
+      "allEightActualDenominators",
+      "allFixedSevenAdjugateColumns",
+      "actualSevenAdjugateFirstColumn",
+      "allPureHeadAdjugateColumns",
+      "pureHeadAdjugateFirstColumn",
+      "allCompleteExpandedOriginalBridges",
+      "allFixedSupportDivisions",
+      "allWholeFieldInverseBezoutReturns",
+      "allActualModulusReturns",
+      "allOriginalCubicColumnReturns",
+      "allExactExpandedBases",
+      "allCompleteProperQuotients",
+      "allUnclosedOriginalThickInputs",
+      "allFieldResults",
+      "allLiteralXiDifferenceRules",
+      "allCachedMonicNormalFormReturns",
+      "allExactUnconstrainedParameterMatches",
+      "allFiniteFormalSubstitutions",
+      "allLiteralOrdinaryCertificateHomomorphisms",
+      "allFiniteFormalDifferencesIncludingInverseOperands",
+      "allActualOldUnitReturns",
+      "allActualSupportUnitProofs",
+      "allLiteralFractionAndHomogenizationReturns",
+      "allOriginalRecoveryRules",
+      "closedProduct",
+      "openProduct",
+      "positiveBeforeRawTarget",
+      "fullOriginalRawTags",
+      "fullOriginalRawSources",
+      "fullOriginalPositiveTarget",
+      "statistics",
+      "scope"
+    ],
+    "referenceCounts": {
+      "polynomialLeaf": 5238,
+      "containerReference": 595518,
+      "externalPolynomialReference": 75
+    },
+    "opcodeCounts": {
+      "polynomial": 6817,
+      "symbol": 77,
+      "laurent_monomial": 3,
+      "multiply": 877826,
+      "rational_leaf": 425,
+      "power": 13171,
+      "negate": 3021,
+      "add": 88975,
+      "paid_inverse": 56,
+      "polynomial_substitution": 509,
+      "certificate_homomorphism": 834,
+      "bihomogeneous_substitution": 129
+    },
+    "referenceErrors": [],
+    "referenceErrorCount": 0,
+    "selected": {
+      "allFieldResults": {
+        "kind": "list",
+        "length": 5,
+        "first": [
+          {
+            "field": 0,
+            "status": "PAID_PURE_M_SUPPORT_ENTIRE_ORIGINAL_POWER",
+            "factor": {
+              "degree": 1,
+              "terms": 2,
+              "sha256": "285ffd711e3bc19d9be05a39c0e995ffb0c438891b622c32a07cc780a7668b59"
+            },
+            "originalMultiplicity": 4,
+            "matrixColumns": 0,
+            "target": "S^originalMultiplicity"
+          },
+          {
+            "field": 1,
+            "status": "PAID_PURE_M_SUPPORT_ENTIRE_ORIGINAL_POWER",
+            "factor": {
+              "degree": 1,
+              "terms": 2,
+              "sha256": "fbf19d30a92e3ae92adb9265389687894ed35b67275932b1e7b3006cbe7d0493"
+            },
+            "originalMultiplicity": 15,
+            "matrixColumns": 0,
+            "target": "S^originalMultiplicity"
+          },
+          {
+            "field": 2,
+            "status": "PAID_PURE_M_SUPPORT_ENTIRE_ORIGINAL_POWER",
+            "factor": {
+              "degree": 1,
+              "terms": 1,
+              "sha256": "53d7f4a048bd0daee134c84d46a9de1de3d4c71942f740eb4f964d3fccbeecf3"
+            },
+            "originalMultiplicity": 22,
+            "matrixColumns": 0,
+            "target": "S^originalMultiplicity"
+          },
+          {
+            "field": 3,
+            "status": "EXACT_EXPANDED_BASE_THEN_FINITE_ORDINARY_DAG",
+            "factor": {
+              "degree": 5,
+              "terms": 6,
+              "sha256": "e05c8d15eaae88c55dae01224cfa1da2a814849468e4d16ccd4bfd0b6ad7bfdd"
+            },
+            "originalMultiplicity": 1,
+            "expandedTarget": "S^3",
+            "ordinaryBaseTarget": "UF*S^3",
+            "expandedNonzeroEightLabels": {
+              "kind": "list",
+              "length": 2,
+              "first": [
+                "K_E",
+                "K_N"
+              ]
+            }
+          },
+          {
+            "field": 4,
+            "status": "EXACT_EXPANDED_BASE_THEN_FINITE_ORDINARY_DAG",
+            "factor": {
+              "degree": 20,
+              "terms": 21,
+              "sha256": "45ac77ae56dfa2671d4eb4696bfc29c2317477aaf18627bc9b18e14750502e59"
+            },
+            "originalMultiplicity": 1,
+            "expandedTarget": "S^3",
+            "ordinaryBaseTarget": "UF*S^3",
+            "expandedNonzeroEightLabels": {
+              "kind": "list",
+              "length": 2,
+              "first": [
+                "K_E",
+                "weighted_P"
+              ]
+            }
+          }
+        ]
+      },
+      "allOriginalRecoveryRules": {
+        "kind": "list",
+        "length": 8,
+        "first": [
+          {
+            "kind": "published_full_original_low_identities_with_all_operands",
+            "physicalTemplate": {
+              "rows": {
+                "containerReference": 579136
+              },
+              "parameters": {
+                "containerReference": 579137
+              },
+              "T0": {
+                "containerReference": 579138
+              },
+              "T1": {
+                "containerReference": 579139
+              },
+              "T2": {
+                "containerReference": 579140
+              },
+              "TB": {
+                "containerReference": 579141
+              },
+              "TC": {
+                "containerReference": 579142
+              },
+              "traceWeights": {
+                "containerReference": 579143
+              },
+              "actualD1": {
+                "containerReference": 579144
+              },
+              "actualF": 505592
+            },
+            "coordinateMap": {
+              "505538": 507005,
+              "505539": 507004,
+              "505540": 507034,
+              "505541": 507011,
+              "505542": 507017,
+              "505543": 506997,
+              "505544": 507001,
+              "505545": 506994,
+              "505546": 1,
+              "505547": 1,
+              "505548": 506968,
+              "505549": 506971,
+              "505550": 2
+            },
+            "allSixFullIdentities": {
+              "kind": "list",
+              "length": 6,
+              "first": [
+                {
+                  "containerReference": 579145
+                },
+                {
+                  "containerReference": 579146
+                },
+                {
+                  "containerReference": 579147
+                },
+                {
+                  "containerReference": 579148
+                },
+                {
+                  "containerReference": 579149
+                },
+                {
+                  "containerReference": 579150
+                }
+              ]
+            },
+            "trace": {
+              "kind": "list",
+              "length": 4,
+              "first": [
+                508126,
+                2,
+                506968,
+                506971
+              ]
+            },
+            "ordinaryFeeConvention": "All six identities are the already proved full equations before taking any low-source quotient; the following finite operators instantiate their exact recovery."
+          },
+          {
+            "kind": "all_six_original_low_recoveries_with_actual_operands",
+            "coordinateInverse": {
+              "p": 507005,
+              "q": 507004,
+              "s": 507034,
+              "hG": 507011,
+              "jG": 507017,
+              "w": 506997,
+              "r": 507001,
+              "ell": 506994,
+              "u": 1,
+              "v": 1,
+              "b": 506968,
+              "c": 506971,
+              "kappa": 2
+            },
+            "originalPhysicalTemplate": {
+              "rows": {
+                "containerReference": 579136
+              },
+              "parameters": {
+                "containerReference": 579137
+              },
+              "T0": {
+                "containerReference": 579138
+              },
+              "T1": {
+                "containerReference": 579139
+              },
+              "T2": {
+                "containerReference": 579140
+              },
+              "TB": {
+                "containerReference": 579141
+              },
+              "TC": {
+                "containerReference": 579142
+              },
+              "traceWeights": {
+                "containerReference": 579143
+              },
+              "actualD1": {
+                "containerReference": 579144
+              },
+              "actualF": 505592
+            },
+            "allInitialLowRawValues": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                507047,
+                507076,
+                507133,
+                507166,
+                507199,
+                507261,
+                507443,
+                507782,
+                507855,
+                507928,
+                507943,
+                507965
+              ]
+            },
+            "sixStages": {
+              "kind": "list",
+              "length": 6,
+              "first": [
+                {
+                  "containerReference": 579151
+                },
+                {
+                  "containerReference": 579152
+                },
+                {
+                  "containerReference": 579153
+                },
+                {
+                  "containerReference": 579154
+                },
+                {
+                  "containerReference": 579155
+                },
+                {
+                  "containerReference": 579156
+                }
+              ]
+            },
+            "allRecoveredRawValues": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                508172,
+                515969,
+                516031,
+                516072,
+                516112,
+                514691,
+                516391,
+                516753,
+                516838,
+                516923,
+                515545,
+                516967
+              ]
+            },
+            "allRecoveredParameterValues": {
+              "kind": "list",
+              "length": 13,
+              "first": [
+                508144,
+                515935,
+                514499,
+                514465,
+                514477,
+                515917,
+                515921,
+                508307,
+                1,
+                1,
+                508132,
+                508135
+              ]
+            },
+            "allFifteenOriginalLowTags": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                {
+                  "containerReference": 579157
+                },
+                {
+                  "containerReference": 579158
+                },
+                {
+                  "containerReference": 579159
+                },
+                {
+                  "containerReference": 579160
+                },
+                {
+                  "containerReference": 579161
+                },
+                {
+                  "containerReference": 579162
+                },
+                {
+                  "containerReference": 579163
+                },
+                {
+                  "containerReference": 579164
+                },
+                {
+                  "containerReference": 579165
+                },
+                {
+                  "containerReference": 579166
+                },
+                {
+                  "containerReference": 579167
+                },
+                {
+                  "containerReference": 579168
+                }
+              ]
+            },
+            "ordinaryIdentity": "recovered_RAW_i=sum_j(LOW_TAGS[i][j]*unrecovered_RAW_j)",
+            "noBareScalarFOrUnknownHeadInverse": true
+          },
+          {
+            "kind": "actual_parameter_congruence_then_complete_six_low_source_return",
+            "originalPhysicalTemplate": {
+              "rows": {
+                "containerReference": 579136
+              },
+              "parameters": {
+                "containerReference": 579137
+              },
+              "T0": {
+                "containerReference": 579138
+              },
+              "T1": {
+                "containerReference": 579139
+              },
+              "T2": {
+                "containerReference": 579140
+              },
+              "TB": {
+                "containerReference": 579141
+              },
+              "TC": {
+                "containerReference": 579142
+              },
+              "traceWeights": {
+                "containerReference": 579143
+              },
+              "actualD1": {
+                "containerReference": 579144
+              },
+              "actualF": 505592
+            },
+            "prefixPhysicalParametersInOriginalXi": {
+              "kind": "list",
+              "length": 13,
+              "first": [
+                74827,
+                75313,
+                75949,
+                76005,
+                76023,
+                75441,
+                75487,
+                75862,
+                1,
+                1,
+                74953,
+                75021
+              ]
+            },
+            "literalCoordinateDefinitions": {
+              "m": 506874,
+              "y": 517271,
+              "kappa": 2,
+              "eta": 3,
+              "delta": 4,
+              "xi_original": 517281,
+              "j0_original": 517274
+            },
+            "actualCoordinateFeeNodes": {
+              "kind": "list",
+              "length": 2,
+              "first": [
+                517408,
+                517412
+              ]
+            },
+            "parameterMatchingReturnIndices": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            },
+            "modelRawPullback": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                517443,
+                517485,
+                517546,
+                517601,
+                517656,
+                517759,
+                517992,
+                518387,
+                518487,
+                518587,
+                518613,
+                518638
+              ]
+            },
+            "sixStageRawValues": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                508172,
+                515969,
+                516031,
+                516072,
+                516112,
+                514691,
+                516391,
+                516753,
+                516838,
+                516923,
+                515545,
+                516967
+              ]
+            },
+            "allFifteenNormalizedTags": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                566080,
+                566145,
+                601579,
+                601582,
+                601585,
+                601588,
+                601591,
+                601599,
+                601602,
+                601605,
+                601608,
+                601611
+              ]
+            },
+            "allFifteenRecoveredToOriginalTags": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                {
+                  "containerReference": 579157
+                },
+                {
+                  "containerReference": 579158
+                },
+                {
+                  "containerReference": 579159
+                },
+                {
+                  "containerReference": 579160
+                },
+                {
+                  "containerReference": 579161
+                },
+                {
+                  "containerReference": 579162
+                },
+                {
+                  "containerReference": 579163
+                },
+                {
+                  "containerReference": 579164
+                },
+                {
+                  "containerReference": 579165
+                },
+                {
+                  "containerReference": 579166
+                },
+                {
+                  "containerReference": 579167
+                },
+                {
+                  "containerReference": 579168
+                }
+              ]
+            },
+            "allFifteenUnrecoveredLowTags": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                601665,
+                601680,
+                601579,
+                601582,
+                601585,
+                601695,
+                601710,
+                601599,
+                601602,
+                601605,
+                601725,
+                601740
+              ]
+            },
+            "target": 601649,
+            "identity": "pullback(Dactual*target)=sum(FULL_LOW_TAGS[j]*unrecovered_original_low_RAW[j])",
+            "proof": "The complete common physical P/N/E circuit is congruent under the exact thirteen parameter equalities; each six-low-source step has its full finite difference quotient and current-source multiplier matrix."
+          },
+          {
+            "kind": "all_fixed_support_and_actual_CP_denominator_unit_witnesses",
+            "allSupportUnitProofs": {
+              "kind": "list",
+              "length": 508,
+              "first": [
+                {
+                  "containerReference": 6448
+                },
+                {
+                  "containerReference": 6449
+                },
+                {
+                  "containerReference": 6450
+                },
+                {
+                  "containerReference": 6451
+                },
+                {
+                  "containerReference": 6452
+                },
+                {
+                  "containerReference": 6453
+                },
+                {
+                  "containerReference": 6454
+                },
+                {
+                  "containerReference": 6455
+                },
+                {
+                  "containerReference": 6456
+                },
+                {
+                  "containerReference": 6457
+                },
+                {
+                  "containerReference": 6458
+                },
+                {
+                  "containerReference": 6459
+                }
+              ]
+            },
+            "allActualCPUnitPayments": {
+              "kind": "list",
+              "length": 243,
+              "first": [
+                {
+                  "containerReference": 579172
+                },
+                {
+                  "containerReference": 579173
+                },
+                {
+                  "containerReference": 579174
+                },
+                {
+                  "containerReference": 579175
+                },
+                {
+                  "containerReference": 579176
+                },
+                {
+                  "containerReference": 579177
+                },
+                {
+                  "containerReference": 579178
+                },
+                {
+                  "containerReference": 579179
+                },
+                {
+                  "containerReference": 579180
+                },
+                {
+                  "containerReference": 579181
+                },
+                {
+                  "containerReference": 579182
+                },
+                {
+                  "containerReference": 579183
+                }
+              ]
+            },
+            "literalFixedSupport": 518734,
+            "literalBaseSupport": 601824,
+            "supportProof": 21,
+            "baseSupportProof": 11,
+            "BxiProof": 13,
+            "HxiProof": 14,
+            "syProof": 6,
+            "dyProof": 5,
+            "originalXiErrorTags": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                601940,
+                601946,
+                601922,
+                0,
+                0,
+                601952,
+                601958,
+                601923,
+                0,
+                0,
+                601964,
+                601970
+              ]
+            },
+            "noUnknownNormOrXiEtaInverse": true,
+            "sequence": "old m,g,h,e,L,delta -> dy,sy -> Bxi -> Hxi -> fixed S -> every actual supported polynomial denominator"
+          },
+          {
+            "kind": "same_physical_Gram_common_edge_and_complete_original_ideal",
+            "physicalCoordinates": {
+              "p": 505538,
+              "q": 505539,
+              "s": 505540,
+              "hG": 505541,
+              "jG": 505542,
+              "w": 505543,
+              "r": 505544,
+              "ell": 505545,
+              "u": 505546,
+              "v": 505547,
+              "b": 505548,
+              "c": 505549,
+              "kappa": 505550
+            },
+            "exactLowCoordinatePullback": {
+              "kind": "list",
+              "length": 11,
+              "first": [
+                {
+                  "containerReference": 579415
+                },
+                {
+                  "containerReference": 579416
+                },
+                {
+                  "containerReference": 579417
+                },
+                {
+                  "containerReference": 579418
+                },
+                {
+                  "containerReference": 579419
+                },
+                {
+                  "containerReference": 579420
+                },
+                {
+                  "containerReference": 579421
+                },
+                {
+                  "containerReference": 579422
+                },
+                {
+                  "containerReference": 579423
+                },
+                {
+                  "containerReference": 579424
+                },
+                {
+                  "containerReference": 579425
+                }
+              ]
+            },
+            "equalPhysicalRows": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                603444,
+                603494,
+                603554,
+                603625,
+                505968,
+                603725,
+                603988,
+                604375,
+                604512,
+                604592,
+                604629,
+                604662
+              ]
+            },
+            "allEqualEdgeDifferenceQuotients": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                603445,
+                603495,
+                603555,
+                603626,
+                0,
+                603726,
+                603989,
+                604376,
+                604513,
+                604593,
+                604630,
+                604663
+              ]
+            },
+            "homogeneityDegrees": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                2,
+                2
+              ]
+            },
+            "completeHomogeneityRules": {
+              "kind": "list",
+              "length": 1218,
+              "first": [
+                {
+                  "containerReference": 579426
+                },
+                {
+                  "containerReference": 579427
+                },
+                {
+                  "containerReference": 579428
+                },
+                {
+                  "containerReference": 579429
+                },
+                {
+                  "containerReference": 579430
+                },
+                {
+                  "containerReference": 579431
+                },
+                {
+                  "containerReference": 579432
+                },
+                {
+                  "containerReference": 579433
+                },
+                {
+                  "containerReference": 579434
+                },
+                {
+                  "containerReference": 579435
+                },
+                {
+                  "containerReference": 579436
+                },
+                {
+                  "containerReference": 579437
+                }
+              ]
+            },
+            "commonEdge": 505547,
+            "actualCommonEdgeInverse": 603326,
+            "traceTopRetained": 505550,
+            "allFifteenUnnormalizedRawTags": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                720022,
+                720024,
+                720026,
+                720028,
+                720030,
+                720032,
+                720034,
+                720036,
+                720038,
+                720040,
+                720042,
+                720044
+              ]
+            },
+            "uMinusVTag": 720066,
+            "allSixteenOriginalSources": {
+              "kind": "list",
+              "length": 16,
+              "first": [
+                505862,
+                505658,
+                505696,
+                505915,
+                505968,
+                506030,
+                506258,
+                506661,
+                506767,
+                506873,
+                505833,
+                505834
+              ]
+            },
+            "target": 720020,
+            "identity": "target=sum(tag_j*actual_RAW_j)+equalEdgeTag*(u-v)",
+            "coordinateInverseProof": {
+              "kind": "list",
+              "length": 6,
+              "first": [
+                "(M+cX)/n=B and (M-bX)/n=C for M=bB+cC, X=B-C, n=b+c",
+                "(W+c*delta)/n=w/v and (W-b*delta)/n=r/v",
+                "(m-n)/kappa=p/v and (nu-W)/kappa=q/v",
+                "2F=a*m+kappa*d2+M is the full trace of the same D1; the inverse formulas return hG/v,jG/v,s/v",
+                "Lambda=2*(-m*h*e/g)^2*L is the chosen exact old-unit coordinate before low recovery",
+                "b=n*(1-eta)/2,c=n*(1+eta)/2 are exact, never a squarefree or selected-eta substitution"
+              ]
+            }
+          },
+          {
+            "kind": "complete_actual_physical_sixteen_term_ordinary_return",
+            "allActualSources": {
+              "kind": "list",
+              "length": 16,
+              "first": [
+                505862,
+                505658,
+                505696,
+                505915,
+                505968,
+                506030,
+                506258,
+                506661,
+                506767,
+                506873,
+                505833,
+                505834
+              ]
+            },
+            "allActualCoefficientFractions": {
+              "kind": "list",
+              "length": 16,
+              "first": [
+                {
+                  "containerReference": 580644
+                },
+                {
+                  "containerReference": 580645
+                },
+                {
+                  "containerReference": 580646
+                },
+                {
+                  "containerReference": 580647
+                },
+                {
+                  "containerReference": 580648
+                },
+                {
+                  "containerReference": 580649
+                },
+                {
+                  "containerReference": 580650
+                },
+                {
+                  "containerReference": 580651
+                },
+                {
+                  "containerReference": 580652
+                },
+                {
+                  "containerReference": 580653
+                },
+                {
+                  "containerReference": 580654
+                },
+                {
+                  "containerReference": 580655
+                }
+              ]
+            },
+            "actualTargetFraction": {
+              "kind": "list",
+              "length": 2,
+              "first": [
+                988230,
+                988231
+              ]
+            },
+            "coefficientDenominatorPrefix": {
+              "kind": "list",
+              "length": 17,
+              "first": [
+                1,
+                888667,
+                988232,
+                988233,
+                988234,
+                988235,
+                988236,
+                988237,
+                988238,
+                988239,
+                988240,
+                988241
+              ]
+            },
+            "coefficientDenominatorSuffix": {
+              "kind": "list",
+              "length": 17,
+              "first": [
+                988261,
+                988260,
+                988259,
+                988258,
+                988257,
+                988256,
+                988255,
+                988254,
+                988253,
+                988252,
+                988251,
+                988250
+              ]
+            },
+            "commonActualDenominator": 988246,
+            "allActualDenominatorQuotients": {
+              "kind": "list",
+              "length": 16,
+              "first": [
+                988260,
+                988262,
+                988263,
+                988264,
+                988265,
+                988266,
+                988267,
+                988268,
+                988269,
+                988270,
+                988271,
+                988272
+              ]
+            },
+            "allActualOrdinaryTags": {
+              "kind": "list",
+              "length": 16,
+              "first": [
+                988277,
+                988279,
+                988281,
+                988283,
+                988285,
+                988287,
+                988289,
+                988291,
+                988293,
+                988295,
+                988297,
+                988299
+              ]
+            },
+            "actualOrdinaryTarget": 988308,
+            "identity": "Dcoeff*Tnum=sum(Tden*ai*(Dcoeff/di)*actual_source_i)",
+            "allPolynomialSubstitutionOperandsRetained": true,
+            "actualSourceCount": 15,
+            "equalEdgeIdealGeneratorCount": 1,
+            "rawScaleWeights": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "kind": "old_unit_error_ideal_and_finite_product_power_rules",
+            "allActualOldUnitRecords": {
+              "kind": "list",
+              "length": 56,
+              "first": [
+                {
+                  "containerReference": 6392
+                },
+                {
+                  "containerReference": 6393
+                },
+                {
+                  "containerReference": 6394
+                },
+                {
+                  "containerReference": 6395
+                },
+                {
+                  "containerReference": 6396
+                },
+                {
+                  "containerReference": 6397
+                },
+                {
+                  "containerReference": 6398
+                },
+                {
+                  "containerReference": 6399
+                },
+                {
+                  "containerReference": 6400
+                },
+                {
+                  "containerReference": 6401
+                },
+                {
+                  "containerReference": 6402
+                },
+                {
+                  "containerReference": 6403
+                }
+              ]
+            },
+            "allActualGeneratorPowerReturns": {
+              "kind": "list",
+              "length": 56,
+              "first": [
+                {
+                  "containerReference": 580660
+                },
+                {
+                  "containerReference": 580661
+                },
+                {
+                  "containerReference": 580662
+                },
+                {
+                  "containerReference": 580663
+                },
+                {
+                  "containerReference": 580664
+                },
+                {
+                  "containerReference": 580665
+                },
+                {
+                  "containerReference": 580666
+                },
+                {
+                  "containerReference": 580667
+                },
+                {
+                  "containerReference": 580668
+                },
+                {
+                  "containerReference": 580669
+                },
+                {
+                  "containerReference": 580670
+                },
+                {
+                  "containerReference": 580671
+                }
+              ]
+            },
+            "productRule": {
+              "universalOperands": {
+                "containerReference": 580716
+              },
+              "identity": "1-(U*V)*(eU*eV)=(1-U*eU)+(U*eU)*(1-V*eV)"
+            },
+            "powerRule": {
+              "universalOperands": {
+                "containerReference": 580717
+              },
+              "identity": "1-(U*eU)^N=(1-U*eU)*sum((U*eU)^j,j=0..N-1)"
+            },
+            "finiteOperands": {
+              "allArithmeticNodes": "the complete flat EXPR list supplied below",
+              "allActualOldUnitErrors": {
+                "containerReference": 580718
+              },
+              "allLowSourceErrorMatrices": {
+                "containerReference": 580719
+              },
+              "allActualFractionRules": "FRACTION_RULES supplied below"
+            },
+            "scope": "This is the finite ordinary substitution of already published old unit certificates; no inverse of an unknown m, y, phi norm, xi, eta, F, or unsupported head is introduced."
+          },
+          {
+            "kind": "entire_closed_product_literal_paid_target_factorization",
+            "actualAccTarget": 83256,
+            "literalAccTarget": 988479,
+            "UF": 4538,
+            "UFExponent": 2,
+            "S": 6,
+            "SExponent": 47,
+            "allFieldStatuses": {
+              "kind": "list",
+              "length": 5,
+              "first": [
+                {
+                  "containerReference": 1099
+                },
+                {
+                  "containerReference": 1100
+                },
+                {
+                  "containerReference": 1101
+                },
+                {
+                  "containerReference": 1102
+                },
+                {
+                  "containerReference": 1103
+                }
+              ]
+            },
+            "factorContent": "-911571542599532544",
+            "closedProduct": 988480,
+            "openProduct": 988481,
+            "R": 4544,
+            "identity": "R=cfac*Fclosed*Fopen and Tacc=UF^UFExponent*S^SExponent",
+            "deduction": "If Fopen=1, the final positive target is a product of proved old units and actual old-unit denominator factors. If Fopen is nonconstant, the return is only its complete necessary original condition, with the retained original powers and proper quotients."
+          }
+        ]
+      },
+      "allActualOldUnitReturns": {
+        "kind": "list",
+        "length": 56,
+        "first": [
+          {
+            "label": "m",
+            "unit": 506874,
+            "inverseWitness": 506890,
+            "ordinaryError": 506893,
+            "source": "b4a4b6ada7cbd88e1079ebce84a772222f18e0bd:1-4; published equal-base head exclusions",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506894
+          },
+          {
+            "label": "g",
+            "unit": 506884,
+            "inverseWitness": 506895,
+            "ordinaryError": 506898,
+            "source": "b4a4b6ada7cbd88e1079ebce84a772222f18e0bd:1-4; published equal-base head exclusions",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506899
+          },
+          {
+            "label": "h",
+            "unit": 506887,
+            "inverseWitness": 506900,
+            "ordinaryError": 506903,
+            "source": "b4a4b6ada7cbd88e1079ebce84a772222f18e0bd:1-4; published equal-base head exclusions",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506904
+          },
+          {
+            "label": "e",
+            "unit": 506889,
+            "inverseWitness": 506905,
+            "ordinaryError": 506908,
+            "source": "b4a4b6ada7cbd88e1079ebce84a772222f18e0bd:1-4; published equal-base head exclusions",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506909
+          },
+          {
+            "label": "kappa",
+            "unit": 2,
+            "inverseWitness": 506910,
+            "ordinaryError": 506913,
+            "source": "original nondegenerate Frobenius top trace",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506914
+          },
+          {
+            "label": "n",
+            "unit": 506875,
+            "inverseWitness": 506915,
+            "ordinaryError": 506918,
+            "source": "b4a4b6ada7cbd88e1079ebce84a772222f18e0bd:1-4; published equal-base head exclusions",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506919
+          },
+          {
+            "label": "delta",
+            "unit": 4,
+            "inverseWitness": 506920,
+            "ordinaryError": 506923,
+            "source": "4154:b3fdfdae819d98787fd7a386b195b2d74e9c00ad",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506924
+          },
+          {
+            "label": "b_from_n_eta",
+            "unit": 506968,
+            "inverseWitness": 506972,
+            "ordinaryError": 506975,
+            "source": "original b unit under the exact n/eta coordinate change",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506976
+          },
+          {
+            "label": "c_from_n_eta",
+            "unit": 506971,
+            "inverseWitness": 506977,
+            "ordinaryError": 506980,
+            "source": "original c unit under the exact n/eta coordinate change",
+            "parentUnitRecord": null,
+            "actualDifferenceRecord": null,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 506981
+          },
+          {
+            "label": "n_after_n",
+            "unit": 506927,
+            "inverseWitness": 506915,
+            "ordinaryError": 508181,
+            "source": "finite recovery of an already paid original unit",
+            "parentUnitRecord": 5,
+            "actualDifferenceRecord": 0,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 508182
+          },
+          {
+            "label": "b_from_n_eta_after_n",
+            "unit": 508132,
+            "inverseWitness": 506972,
+            "ordinaryError": 508290,
+            "source": "finite recovery of an already paid original unit",
+            "parentUnitRecord": 7,
+            "actualDifferenceRecord": 1,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 508291
+          },
+          {
+            "label": "c_from_n_eta_after_n",
+            "unit": 508135,
+            "inverseWitness": 506977,
+            "ordinaryError": 508302,
+            "source": "finite recovery of an already paid original unit",
+            "parentUnitRecord": 8,
+            "actualDifferenceRecord": 2,
+            "identity": "1-unit*inverseWitness=ordinaryError_in_the_cited_original_ideal",
+            "fractionInverseNode": 508303
+          }
+        ]
+      },
+      "allLiteralOrdinaryCertificateHomomorphisms": {
+        "kind": "list",
+        "length": 2,
+        "first": [
+          {
+            "label": "exact_low_coordinate_inverse",
+            "replacements": {
+              "kind": "list",
+              "length": 13,
+              "first": [
+                {
+                  "containerReference": 484536
+                },
+                {
+                  "containerReference": 484537
+                },
+                {
+                  "containerReference": 484538
+                },
+                {
+                  "containerReference": 484539
+                },
+                {
+                  "containerReference": 484540
+                },
+                {
+                  "containerReference": 484541
+                },
+                {
+                  "containerReference": 484542
+                },
+                {
+                  "containerReference": 484543
+                },
+                {
+                  "containerReference": 484544
+                },
+                {
+                  "containerReference": 484545
+                },
+                {
+                  "containerReference": 484546
+                },
+                {
+                  "containerReference": 484547
+                }
+              ]
+            },
+            "literalExpressionImages": {
+              "505538": 507005,
+              "505546": 1,
+              "505547": 1,
+              "505548": 506968,
+              "505549": 506971,
+              "505550": 2,
+              "505591": 505591,
+              "505838": 507037,
+              "505839": 506968,
+              "505840": 507038,
+              "505841": 506971,
+              "505842": 507039,
+              "505843": 1,
+              "505844": 1,
+              "505845": 1,
+              "505846": 1,
+              "505847": 506968,
+              "505848": 506971,
+              "505849": 507035,
+              "505850": 507036
+            },
+            "certificateOperandImages": {
+              "kind": "list",
+              "length": 0,
+              "first": []
+            },
+            "unitCertificateBindings": {
+              "kind": "list",
+              "length": 0,
+              "first": []
+            }
+          },
+          {
+            "label": "unrecovered_low_to_same_physical_Gram",
+            "replacements": {
+              "kind": "list",
+              "length": 11,
+              "first": [
+                {
+                  "containerReference": 484549
+                },
+                {
+                  "containerReference": 484550
+                },
+                {
+                  "containerReference": 484551
+                },
+                {
+                  "containerReference": 484552
+                },
+                {
+                  "containerReference": 484553
+                },
+                {
+                  "containerReference": 484554
+                },
+                {
+                  "containerReference": 484555
+                },
+                {
+                  "containerReference": 484556
+                },
+                {
+                  "containerReference": 484557
+                },
+                {
+                  "containerReference": 484558
+                },
+                {
+                  "containerReference": 484559
+                }
+              ]
+            },
+            "literalExpressionImages": {
+              "1": 1,
+              "83258": 83258,
+              "505591": 505591,
+              "506874": 603339,
+              "506881": 603405,
+              "506888": 506888,
+              "506889": 673573,
+              "506894": 673580,
+              "517267": 673572,
+              "517268": 673574,
+              "517269": 673575,
+              "517270": 673581,
+              "517271": 673582,
+              "518728": 720004,
+              "518729": 605596,
+              "518730": 720012,
+              "518731": 720013,
+              "518732": 605599,
+              "518740": 605600,
+              "518748": 605601
+            },
+            "certificateOperandImages": {
+              "kind": "list",
+              "length": 837,
+              "first": [
+                {
+                  "containerReference": 484560
+                },
+                {
+                  "containerReference": 484561
+                },
+                {
+                  "containerReference": 484562
+                },
+                {
+                  "containerReference": 484563
+                },
+                {
+                  "containerReference": 484564
+                },
+                {
+                  "containerReference": 484565
+                },
+                {
+                  "containerReference": 484566
+                },
+                {
+                  "containerReference": 484567
+                },
+                {
+                  "containerReference": 484568
+                },
+                {
+                  "containerReference": 484569
+                },
+                {
+                  "containerReference": 484570
+                },
+                {
+                  "containerReference": 484571
+                }
+              ]
+            },
+            "unitCertificateBindings": {
+              "kind": "list",
+              "length": 16,
+              "first": [
+                {
+                  "containerReference": 206040
+                },
+                {
+                  "containerReference": 206043
+                },
+                {
+                  "containerReference": 206046
+                },
+                {
+                  "containerReference": 206049
+                },
+                {
+                  "containerReference": 206052
+                },
+                {
+                  "containerReference": 206055
+                },
+                {
+                  "containerReference": 206058
+                },
+                {
+                  "containerReference": 206061
+                },
+                {
+                  "containerReference": 206064
+                },
+                {
+                  "containerReference": 206067
+                },
+                {
+                  "containerReference": 206070
+                },
+                {
+                  "containerReference": 206073
+                }
+              ]
+            },
+            "originalSourcePreimages": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                507047,
+                507076,
+                507133,
+                507166,
+                507199,
+                507261,
+                507443,
+                507782,
+                507855,
+                507928,
+                507943,
+                507965
+              ]
+            },
+            "originalSourceImages": {
+              "kind": "list",
+              "length": 15,
+              "first": [
+                604776,
+                604777,
+                604778,
+                604779,
+                604780,
+                604781,
+                604782,
+                604783,
+                604784,
+                604785,
+                604786,
+                604787
+              ]
+            },
+            "originalCoefficientFamilies": {
+              "kind": "list",
+              "length": 29,
+              "first": [
+                {
+                  "containerReference": 485397
+                },
+                {
+                  "containerReference": 485398
+                },
+                {
+                  "containerReference": 485399
+                },
+                {
+                  "containerReference": 485400
+                },
+                {
+                  "containerReference": 485401
+                },
+                {
+                  "containerReference": 485402
+                },
+                {
+                  "containerReference": 485403
+                },
+                {
+                  "containerReference": 485404
+                },
+                {
+                  "containerReference": 485405
+                },
+                {
+                  "containerReference": 485406
+                },
+                {
+                  "containerReference": 485407
+                },
+                {
+                  "containerReference": 485408
+                }
+              ]
+            },
+            "supportProofImages": {
+              "kind": "list",
+              "length": 508,
+              "first": [
+                {
+                  "containerReference": 485426
+                },
+                {
+                  "containerReference": 485427
+                },
+                {
+                  "containerReference": 485428
+                },
+                {
+                  "containerReference": 485429
+                },
+                {
+                  "containerReference": 485430
+                },
+                {
+                  "containerReference": 485431
+                },
+                {
+                  "containerReference": 485432
+                },
+                {
+                  "containerReference": 485433
+                },
+                {
+                  "containerReference": 485434
+                },
+                {
+                  "containerReference": 485435
+                },
+                {
+                  "containerReference": 485436
+                },
+                {
+                  "containerReference": 485437
+                }
+              ]
+            },
+            "homomorphismDefinition": {
+              "nodeOpcode": "certificate_homomorphism",
+              "operands": {
+                "containerReference": 485934
+              },
+              "meaning": "Apply this finite map to the full expression and the cited ordinary certificate; compose with any earlier certificate map. Original source coefficients and source values use this same map.",
+              "noPhysicalRawReevaluation": true
+            }
+          }
+        ]
+      },
+      "fullOriginalRawTags": {
+        "kind": "list",
+        "length": 16,
+        "first": [
+          988277,
+          988279,
+          988281,
+          988283,
+          988285,
+          988287,
+          988289,
+          988291,
+          988293,
+          988295,
+          988297,
+          988299
+        ]
+      },
+      "fullOriginalRawSources": {
+        "kind": "list",
+        "length": 16,
+        "first": [
+          505862,
+          505658,
+          505696,
+          505915,
+          505968,
+          506030,
+          506258,
+          506661,
+          506767,
+          506873,
+          505833,
+          505834
+        ]
+      },
+      "fullOriginalPositiveTarget": 988308,
+      "positiveBeforeRawTarget": 83332,
+      "closedProduct": {
+        "polynomialLeaf": 988488
+      },
+      "openProduct": {
+        "polynomialLeaf": 988489
+      }
+    },
+    "terminalNodes": {
+      "988277": [
+        "multiply",
+        988231,
+        988276
+      ],
+      "988279": [
+        "multiply",
+        988231,
+        988278
+      ],
+      "988281": [
+        "multiply",
+        988231,
+        988280
+      ],
+      "988283": [
+        "multiply",
+        988231,
+        988282
+      ],
+      "988285": [
+        "multiply",
+        988231,
+        988284
+      ],
+      "988287": [
+        "multiply",
+        988231,
+        988286
+      ],
+      "988289": [
+        "multiply",
+        988231,
+        988288
+      ],
+      "988291": [
+        "multiply",
+        988231,
+        988290
+      ],
+      "988293": [
+        "multiply",
+        988231,
+        988292
+      ],
+      "988295": [
+        "multiply",
+        988231,
+        988294
+      ],
+      "988297": [
+        "multiply",
+        988231,
+        988296
+      ],
+      "988299": [
+        "multiply",
+        988231,
+        988298
+      ],
+      "988301": [
+        "multiply",
+        988231,
+        988300
+      ],
+      "988303": [
+        "multiply",
+        988231,
+        988302
+      ],
+      "988305": [
+        "multiply",
+        988231,
+        988304
+      ],
+      "988307": [
+        "multiply",
+        988231,
+        988306
+      ],
+      "988308": [
+        "multiply",
+        988246,
+        988230
+      ]
+    }
+  },
+  "logReadback": {
+    "run": 46564405614,
+    "job": 142359629734,
+    "researchExecutions": 0,
+    "kind": "existing immutable log read and metadata references only; no source imports, algebra recomputation, or replay"
+  },
+  "terminal": {
+    "UFExponent": 2,
+    "allOriginalMultiplicitiesRetained": true,
+    "allOriginalQQFactorsClosed": true,
+    "completeDAGMetadataSHA256": "f91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7",
+    "equalEdgeIdealGeneratorCount": 1,
+    "noClaimAboutGeneral311": true,
+    "openProduct": {
+      "degree": 0,
+      "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+      "terms": 1
+    },
+    "ordinaryRawTagNodes": [
+      988277,
+      988279,
+      988281,
+      988283,
+      988285,
+      988287,
+      988289,
+      988291,
+      988293,
+      988295,
+      988297,
+      988299,
+      988301,
+      988303,
+      988305,
+      988307
+    ],
+    "ordinaryTargetNode": 988308,
+    "originalSourceCount": 15,
+    "proofLayers": "exact expanded local returns; complete finite ordinary DAG; published full original low identities with actual substitutions and old-unit operands",
+    "seconds": 30.704619941000004,
+    "stage": "FINAL_ENTIRE_EQUAL_BASE_EDGE_PSI_ORIGINAL_ORDINARY_UNIT",
+    "statistics": {
+      "FGSourceBridges": 2,
+      "QQFactorizations": 1,
+      "closedProductReturns": 5,
+      "columnTagReturns": 48,
+      "contractedRows": 8,
+      "cpExactDivisions": 38211,
+      "cubicReductions": 50,
+      "expandedBases": 2,
+      "factorProductReturns": 1,
+      "fieldColumns": 48,
+      "fieldInverses": 8,
+      "fieldScans": 48,
+      "headAdjugateReturns": 1,
+      "literalSupportPayments": 243,
+      "modulusReturns": 432,
+      "multiplicityReturns": 5,
+      "ordinaryRawBridges": 8,
+      "physicalValues": 15,
+      "physicalWeightReturns": 15,
+      "properQuotients": 0,
+      "sevenAdjugateReturns": 1,
+      "supportBlocks": 3,
+      "targetAttempts": 2,
+      "univariateDivisions": 36702
+    },
+    "supportExponent": 47
+  },
+  "scope": "Full equal-base-edge ordinary original graph: I15 plus u-v. No general311 or ISP closure. Final original target includes all paid factors, not merely UF^2*S^47.",
+  "noReplay": true,
+  "rawPayloadStoredInRepository": false
+}

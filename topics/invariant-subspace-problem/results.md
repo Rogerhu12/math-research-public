@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个unit311等基边面普通排除；一般基边差u−v成为原单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)及[实际唯一完整回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)。run46560598931/job142346774008，33.091377805s/0；整R66的五因子全原幂、两完整24列域、UR/U8/actualDEN与全15+u−v普通回返给1∈I15+(u−v)。只关闭等边，整个不等311及ISP仍开，成功源不重播。
+
 - **严格唯一2+2总和二：同C真P16正乘伪除、十四无辅助C值与两个混合行** — [R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)。六步q^6伪除保全部nil；真实N self/block两行及定义费、六方向旧unit恢复给普通双向，HE原单位证书保；自由18行/14值仅必要，不宣有限/空。
 
 - **一般311不等非零基边：三minor共同覆盖、六原低源普通恢复与九条一次𝒟余式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md)。在条件Δ可逆图保全15原源及κ，六低源↔(P0,εB,εC,Rη,Rk,δxΨ)；完整九Ai+𝒟Bi及自由二次交理想(九行,𝒟Ψ)，不删δ²厚度、不付单minor、不宣有限或空。
