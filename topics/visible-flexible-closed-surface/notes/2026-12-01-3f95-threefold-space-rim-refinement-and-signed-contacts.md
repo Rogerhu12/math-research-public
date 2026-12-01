@@ -1,0 +1,16 @@
+# Nine-phase refinement of the nonplanar R459 return
+
+The metric b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db is fixed across the following fields. The prior family moves the nonplanar equator with terminal height amplitude $.02$. Its nine-phase control hash is 6ac3c0d5243a8cfe6e45f1edff187a4fc8928ce5418095cbef622371c9928f99. The next position uses 30 uniform cubic radial spans and highest polar frequency 21, compared with 15 spans and highest frequency 15 in the prior. The cubic radial refinement mask is $(1,4,6,4,1)/8$. The 17 existing polar components occupy the first 17 slots of the enlarged basis. Six new components start at zero. There are $27\cdot23=621$ physical coefficients on each of the two walls at each of nine times. The coefficient transfer is evaluated in float64. Every direction is tested on the actual resulting position.
+
+The 18 spatial solves accepted 61 steps. Field 715aebaff85991daae0b887fe3f7ced82f8577c180a7aa7b1d7b904fe45992b2 gave a maximum normalized Gram error of .035571162108303904 on a separate survey of 25 phases, 125 radial samples plus spline-break neighbors, and 53 angular samples per symmetry sector. The maximum absolute principal curvature was 2.7110378551014014 and the minimum signed root over the sampled positive target-curvature sites was $-.10256673321661003$.
+
+Next select signed Gram and curvature rows including the principal roots governing the chosen positive target-curvature orientation. For each selected row $r$ solve the coupled physical normal equation for $H^{-1}r$. Sixty-five sweeps of positive-dual coordinate updates approximately minimize distance to either zero or the ordinary normal direction in the $H$ norm subject to the selected linearized inequalities. Nonlinear trial positions are tested on both the working grid and a second shifted grid. Both principal roots and the full signed Gram spectrum are recomputed.
+
+The 18 solves accepted 106 further steps. The resulting coefficient tensor a9fd8fee590a8067dab905a442c271def2bc127374ef5b584e3221d556f84e61 gave maximum Gram error .03078234662264087 on a third survey with 27 phases, 135 radial samples plus knot neighbors, and 55 angles per symmetry sector. Its maximum absolute principal curvature was **2.8141012772746836**. The peak fell between time nodes, on the upper side at normalized time .8076923076923077 and native latitude .89599609375. The minimum signed principal curvature on the sampled positive target-curvature sites was $-.05740150164546823$. The maximum budget deficit was .12063679623169521. The measured Gram peak improved while a new time-interior curvature peak exceeded the thickness budget. These comparisons are finite surveys of the two changed physical walls. The other four charts retain their previous positions, and each radial correction is zero through order two at the moving material equator. A continuous normal-tube bound and the one-part-per-million condition remain open.
+
+```sh
+node scripts/3f95_strong_waist_space_return_threefold.cjs coarse OUTPUT
+node scripts/3f95_strong_waist_space_return_threefold.cjs knots OUTPUT
+node scripts/3f95_strong_waist_space_return_fine_contacts.cjs fine OUTPUT
+node scripts/3f95_strong_waist_space_return_fine_contacts.cjs green OUTPUT
+```
