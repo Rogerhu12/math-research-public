@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：0769d3414821e36bb3c4280cc6928861d837d76c**（2026-12-01 07:48:41 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：27ba2b691aa70655c9d855782aec4665bba43a3a**（2026-12-01 07:50:35 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
-最近真实pull为公开Actions 07:07:10至3e148efe80c1f434fca414f856db734b04f44f73，两README相对7dc55aed0bb2ba71c2b78b3078d842edcd895fbf空差异，完整实际日志已读；run46595772251/job142464378596，[回执](notes/2026-12-01-actions-rule-pull-receipt-0707.md)。13054 blobs/110429040B/无超限MD；距前次42分09秒。下一次真实pull≤08:07:10；07:48已申请公开Actions真实部分clone/pull，两README差异将在实际日志出来后立即读。
+最近真实pull为公开Actions 07:48:54至d5c62d9e1de239a4913ead71cf3a9f02511dfff4，两README相对23e27b600a024a8a4f5e82971302d71f22a92bec空差异，完整实际日志已读；run46601453186/job142483415231，[回执](notes/2026-12-01-actions-rule-pull-receipt-0748.md)。13068 blobs/110622722B/无超限MD；距前次41分44秒。下一次真实pull≤08:48:54（计划08:30）。
 
-执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，07:35:38重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，07:49重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
 [完整H前态](handoff-archive-2026-12-01-before-Frey-primitivity.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-Frey-primitivity.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
@@ -60,4 +60,4 @@ R1671三整Tate塔、h1/h2、Sha可除部分、R1669/70辅助支撑及共同κ�
 
 O0–O6全OPEN。四固定CM域不代全部无CM E/Q；R1594/1600密度零和o(√T)不代有限。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，pins沿open/归档/outcome，不重跑扩扫。O2/O3全部Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093及h3/h4量词保留。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不套非整EDS；旧JKP/Zhang立方CM排支已撤，Selmer/Sha/类群下界不自成矛盾。
 
-root每条结论独审单推，非快进立即并最新父头/规则再推成功。R1680重复旧R1420/R1625已撤；R1692–1710已逐条独审推送（保编号非时序）；1713全torsion BK群冻结 b460a131c9744691146761ac57f60edf99f32372，双独审通过待根核；1711真p高度、1712阶一中心支、1714原R=T续作。继续指定CM核本位向量非零及两真实类后的全局矛盾，不以导子/维数下界收尾。下次真实pull≤08:07:10（07:48请求已发，待实际日志）；原生恢复核763a73cf与stash，环境中断续纸推/API。
+root每条结论独审单推，非快进立即并最新父头/规则再推成功。R1680重复旧R1420/R1625已撤；R1692–1710已逐条独审推送（保编号非时序）；1713全torsion BK群冻结 b460a131c9744691146761ac57f60edf99f32372，双独审通过待根核；1711真p高度、1712阶一中心支、1714原R=T续作。继续指定CM核本位向量非零及两真实类后的全局矛盾，不以导子/维数下界收尾。下次真实pull≤08:48:54（计划08:30）；原生恢复核763a73cf与stash，环境中断续纸推/API。

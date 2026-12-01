@@ -76,3 +76,8 @@
 - [R1710](results/R1710-original-Frey-Mobius-point-full-integral-primitivity-and-geometric-division-covers.md)在原四固定d、独立充分大r,p和混合分母号下，正向P_F在F^(D_F)(Q)完整MW格整本原且有理挠为零。大素除点的三次值/Hessian及Tate中点高度先限至固定小素；真X_A(6)泛截面在二次盖的Shioda自配对恰12，十二个奇分歧点迫任何奇除点配对≥12，排所有几何一次分支。各小素除法盖均在属一基底分歧，Faltings付有限专化；原奇重分母排2除。逐ℓ^n Kummer阶恰ℓ^n，仅ℓ=p沿原φ运输到A。未排完幂或付β_F的指定局部非零。
 - O1 §§2–4、global 全文独审，root 全文及 R1696 好2/3、Schütt–Shioda 高度/Euler/基变公式终核。先证明泛截面无几何奇除点，再用分歧盖的 Faltings；不以数值截面或泛群秩代替。两次二扭的实际有理对已逐模型认同。
 - 固定大ℓ的Hessian浅深矛盾允许ℓ=i；固定小ℓ及有理奇挠的盖分别付有限例外，2除在原奇重分母排除。全部素的本原性留在 F^(D_F)，仅原p有给定模p运输。R1708已单推76d532e5346f8dd72e6a1f1b198f1dc8a73d2780；H/open逐字前态归档守限。O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 07:48 UTC — 每小时真实拉取
+
+- run46601453186/job142483415231实际部分clone及pull成功，head d5c62d9e1de239a4913ead71cf3a9f02511dfff4；两README相对23e27b600a024a8a4f5e82971302d71f22a92bec空差异，root立即读取完整执行日志。[完整回执](notes/2026-12-01-actions-rule-pull-receipt-0748.md)保两blob与完整tree盘点。距前次41分44秒，下次≤08:48:54（计划08:30）。原生07:49仍无环境，原本地与stash保留，按根规8/17持续纸推/API。
