@@ -656,3 +656,5 @@
 - [全标记凸内距极限与正reach的刚性](results/R938-positive-reach-and-a-marked-convex-intrinsic-limit-preclude-a-macroscopic-endpoint.md)。
 
 - [拼接极切架/主率之后的六次真物理更新](notes/2026-12-01-r938-six-further-physical-changes-of-the-joined-sphere-using-polar-tangent-and-principal-rates.md)。
+
+- [实际十端有限原距的物理修正下界](results/R940-finite-original-material-distances-force-physical-endpoint-displacements-on-a-thick-shell.md)。

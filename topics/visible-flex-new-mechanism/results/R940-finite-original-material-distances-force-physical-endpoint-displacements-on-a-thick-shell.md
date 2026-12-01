@@ -1,0 +1,22 @@
+# Finite original material distances force physical endpoint displacements on a closed thick shell
+
+Use the actual original B11 metric $g$, with flat polar expression $dr^2+r^2d\phi^2$ in $U=\{.305<r<1.13\}$ on the upper disk. Consider an observed pair of registered endpoint maps $Y_0,Y_1$, not assumed to induce $g$. Let $D_L>0$ be a certified lower bound on the diameter of the entire initial image $Y_0(M)$. A proposed repair consists of closed $C^2$ embeddings $Z_0,Z_1$ from the same material, with $(1-\varepsilon)g\preceq Z_e^*e_{\rm Eucl}\preceq(1+\varepsilon)g$, $0<\varepsilon<1$. Where a thickness test is used, require $\operatorname{reach}(Z_e(M))\ge\operatorname{diam}(Z_0(M))/10$. The estimates allow independent translations and both rigid parities when measuring each endpoint correction; material labels stay fixed.
+
+Choose two labels $p,q\in U$ and use the native planar coordinates $x=(r\cos\phi,r\sin\phi)$. Set $\ell=|x_p-x_q|$ and $s_i=\min(r_i-.305,1.13-r_i)$ for $i=p,q$. If $\ell<s_p+s_q$, the straight planar segment lies entirely in $U$. A segment leaving $U$ would spend at least $s_p$ and $s_q$ approaching the boundary from its respective ends. The same argument on the surface shows every original material path leaving $U$ costs at least $s_p+s_q$; every path staying in $U$ has length at least $\ell$. Thus the distance of these two actual labels on the **entire** reference sphere is $\ell$.
+
+Let $c=|Y_e(p)-Y_e(q)|$ for either observed endpoint. Use $b$ for the maximum of the two endpoint corrections in the material supremum distance after their separate best rigid alignments. Each corrected endpoint chord differs from its observed chord by at most $2b$. The corrected intrinsic distance $d$ of this pair satisfies $\sqrt{1-\varepsilon}\,\ell\le d\le\sqrt{1+\varepsilon}\,\ell$. In particular
+$$
+ b\ge\tfrac12[c-(1+\varepsilon)\ell]_+ .
+$$
+This test on expanded spatial chords uses only the material metric.
+
+For a compressed chord put $T=D_L/20$. If $b>D_L/4$, this fact itself gives a displacement. Otherwise the repaired initial diameter is at least $D_L-2b\ge D_L/2$ and the tested repaired endpoint has reach at least $T$. Both signed tangent-ball inequalities on a $C^2$ embedded surface give $|II(t,t)|\le1/T$ for every unit tangent $t$ by the second-order expansion of a surface chord. Along a unit-speed minimizing geodesic the Euclidean derivative of its tangent therefore has norm at most $1/T$. If $(1+\varepsilon)\ell\le2T$, project the chord onto the unit tangent at the midpoint of the geodesic. At arclength $u$ from that midpoint the tangent angle is at most $|u|/T\le1$. Integration yields
+$$
+ |Z_e(p)-Z_e(q)|
+ \ge 2T\sin(d/(2T))
+ \ge d\,\big(1-d^2/(24T^2)\big)
+ \ge (1-\varepsilon)\ell\left(1-\frac{(1+\varepsilon)^2\ell^2}{24T^2}\right)=C_{\rm req}.
+$$
+Consequently $b\ge\min(D_L/4,[C_{\rm req}-c]_+/2)$. All inequalities remain valid with directed lower or upper replacements for their respective factors. These bounds concern the full physical displacement of at least one endpoint. A positive bound cannot be removed by keeping the positions uniformly close and making large changes only in their derivatives.
+
+The associated [public computation](../scripts/r940b_finite_material_shortcuts_and_required_physical_endpoint_changes_on_the_returned_shells.py) uses the new natural B0 return and the positive-matrix B1 return, including its source position controls. It selects pairs in floating point and proves each reported bound using rational material radii and physical-position enclosures. The exact radial conversion is $r=2\Lambda\arctan(w)/\pi$, with the original binary source value $\Lambda$; two rational unit circles give the actual mathematical sphere coordinate. For the B1 bodies every physical coefficient is the exact real product of the two retained binary arrays. In normalized positive kernel weights, discarding less than one unit of scaled mass from each site changes each coordinate by at most the control range times the discarded fraction; the three coordinate errors are added. The initial lower diameter of a B1 body is transferred from its rounded-product certificate by subtracting twice the recorded initial product error. The acceptance tests use finite $g$-distances above $1/100$ and strict annulus clearance. An empty or zero bound is inconclusive. No uniform error for uninspected material sites or times follows.

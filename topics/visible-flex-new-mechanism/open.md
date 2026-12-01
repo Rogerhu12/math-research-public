@@ -106,6 +106,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [拼接真再6](notes/2026-12-01-r938-six-further-physical-changes-of-the-joined-sphere-using-polar-tangent-and-principal-rates.md)：46756109176/15548685862，新2076975317534ns，6/42/6，q643e6cc2；新29点η.907051→.855686、κτ1.77340→1.76908/球1.73612→1.70270。896闭链/456标签零残严两幅保；Gram与全时厚仍不合。
 
+- [五真控制十端有限原距](results/R940-finite-original-material-distances-force-physical-endpoint-displacements-on-a-thick-shell.md)：恢复3SPD+2B0真q/原场，flat原环中的两点真正全g最短路；长弦和reach约束短弦给任何修复C0物理位移下界，允许初端也动，D下界反传不混D上。实际数值尚待官返。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
