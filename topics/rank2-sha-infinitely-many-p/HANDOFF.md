@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-fixed-transverse-unit-two-p-minus-one-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-divided-point-norm-maximal-splitting-index-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原固定横导数给所有大惰p的2p−1权unit](results/R1082-a-fixed-transverse-derivative-makes-the-original-supersingular-critical-value-of-weight-two-p-minus-one-a-unit.md)：固定[z]K由L(barψ³,2)≠0，真Cartier给bare h_(2p−1)、c^+_(2p−1) unit；实际逐特征矩阵使整个H²_ω^(2p−1)=0。各首商b_C0阶1/(p+1)且weighted总和0。原ω、ω^p及C₂未转移，主门未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[同mixed补域真除法范数与原Div核最大指数](results/R1082-the-divided-elliptic-point-norm-and-the-maximal-splitting-index-on-a-mixed-complement-of-the-original-inert-circle.md)：whole cor_D Sel_pE⊂ky_C；compact res x̃=κP+p^j f强制N_DP/p^j真base点及cor f=p^(m−j)x̃−κ(N_DP/p^j)。原Div限制核T满足p^(m−1)T⊂k[y_C]_WC，至多一p^m初等因子。未构造越界源；继续同域真donor。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
