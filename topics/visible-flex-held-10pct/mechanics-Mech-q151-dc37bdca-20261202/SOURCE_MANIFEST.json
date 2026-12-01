@@ -136,25 +136,31 @@
       "run": 46753526125,
       "source_commit": "86b58e4a55bc21ca3c923f31b6640744e9f0cc37",
       "scope": "D150 45-degree targeted refinement from actual K96 state to K112, with K128 only if original targets still fail",
-      "completion_and_convergence": "K112 reached projected residual 8.30e-8 and energy/torque differences below 1%, but face/VM differences remain 5.35%/4.02%/3.36%, above unchanged 2%. All three global hotspots are far from the clamp at geodesic pole distance 0.73149D. K128 running; K112 not accepted as final peak result."
+      "completion_and_convergence": "Completed through K128, not accepted for surface peaks. K128 residual 1.4812e-7; K112-to-K128 energy/torque differences 0.05875%/0.02993% pass, but compression/tension/VM changes 3.689%/2.803%/2.273% fail the unchanged 2% target. All hotspots remain far from the clamp. Real saved K128 field is continued in a separate K144/K160 run."
     },
     {
       "run": 46755455380,
       "source_commit": "d7335e2d2ed0ed74104caf63e550994734321553",
       "scope": "H150 90-degree C1 trace targeted local-element refinement at fixed global K96 and local angular order 10",
-      "completion_and_convergence": "E48 reached stationarity and global metrics pass, but E24-to-E48 free trace changes 10.17% and collar VM changes 5.33%; local 2% target not met. Original conditional E96 stage running. This new local sensitivity prompted a separate fixed-global radial check of natural B."
+      "completion_and_convergence": "Completed and accepted. E48-to-E96 native-G4 energy changes 0.007384%, global signed-strain/VM changes <=0.2893%, collar and all nonzero free-side trace changes <=1.7814%. E96 projected residual 2.53e-9; both fixed-side traces are zero. Final H150 90-degree global signed peaks -1.012200%/+1.036303%, VM 18.425892 MPa; no further H refinement is required by the original criteria."
     },
     {
       "run": 46760602972,
       "source_commit": "712fe2dc6e670efa5dd9e789fabb058b0b4130a9",
       "scope": "D150 90-degree C1 local trace refinement at fixed global K96 and local angular order 10, from actual E24 state to E48 and conditional E96",
-      "completion_and_convergence": "Queued/in progress; acceptance requires independent stationarity, global/collar signed peaks and all nonzero one-sided traces. Source E24 artifact 15547396962, archive SHA-256 eefe10a94ce58caf8a1570a75abac1cc5da7f7b3bb39c22932384bb1178e5f3b, state SHA-256 7832951ff151db808726f2b508e49a25ff2389b03fc8b86907611ec248c4ef19."
+      "completion_and_convergence": "E48 completed with residual 8.41e-9 and stable global observables; E24-to-E48 local traces still change 10.31%, above original 2% target. Conditional E96 running. E48 source archive 15549162786 / aede6193ecaed0798bb2000c36a8ddfcf722ab402d405b573c87d531d317739a."
     },
     {
       "run": 46761461471,
       "source_commit": "1b2a1c26c298a7ad840a24aba3f58d55197b139b",
       "scope": "Natural B independent local radial refinement from actual K104/E48 at fixed global K104/M16 and local angular order 12, E96 then conditional E192",
-      "completion_and_convergence": "Queued/in progress. Triggered by concrete one-sided C1 trace sensitivity observed in H150, to exclude cancellation in prior joint global/local B convergence. Original B residual <=2e-6, energy <=1%, global/collar signed strain and VM and one-sided traces <=2% targets unchanged. No additional Hessian spectrum is claimed."
+      "completion_and_convergence": "Cloud E96 numerical step running with original thresholds. Independent local backup was terminated by SIGKILL/exit 137 without an equilibrium state; cause is not determined. The interruption is recorded in results/reference_radial_local_interruption.json and does not count as numerical evidence."
+    },
+    {
+      "run": 46767031361,
+      "source_commit": "1daeb711917cda6e68314ee64b75ae41b029d2b8",
+      "scope": "D150 45-degree continuation from actual K128 to K144/M26 and conditional K160/M28",
+      "completion_and_convergence": "In progress with unchanged residual and 1%/2% observables targets. Source artifact 15550296794, archive SHA-256 a09d3ce6bd69e7baf018d7ac14bddcee2bdce7fb97da684a7fcbf07daa682512, K128 NPZ SHA-256 2542cba678d50524724e23b411845d3b196e715b77531a14d65b4bd9022fb884. Explicit --previous-directory also supports locally regenerated predecessors."
     }
   ],
   "rule_reads": {
