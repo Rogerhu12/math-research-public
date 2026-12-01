@@ -1,40 +1,77 @@
 {
-  "number": 4274,
-  "message": "ISP recover actual r by old H4 unit and two Gram directions with four ordinary K conditions",
-  "capacityReport": true,
+  "number": 4275,
+  "message": "ISP prove complete projective Hankel scheme length 48 and same physical fibre bound 3456",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4274 strictsum2全J由H4旧unit恢复ri，真G压成两方向/六K⇔四K，P6及四高H/四mean/28-FbarZ/eta整三次同点保，未称独立或空；4270的Da/17496界原范围续，4268唯一S15成功不播。4273整Xi0三actual tail由P4/N6/P5/N7及bare content回返，七行/五mean/一次δ全混合平方保。4272整p0付n/P(eA)/两位置Ξ，4271完整纯基385/二原二次1540，25/27/K位置续。其余原图/算子桥开。"
+      "- 外均值5：4275 strictsum2全J的完整P1×P1 Hankel方案长48，原两primitive/全nil与actual回返保，固定tau物理纤维≤3456；4274六K⇔四K/P6/四高H/四mean/28-FbarZ/eta整三次续，未排空。4268唯一S15成功不播。4273整Xi0三actual tail/七行/五mean/一次δ全混合平方保。4272整p0付n/P(eA)/两位置Ξ，4271纯基385/二原二次1540，25/27/K位置续；其余图及算子桥开。"
     ],
     [
       "- **执行环境：**",
-      "- **执行环境：** 本机14:00后中断，17:56再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02，规矩不变。私库17:35:11真pull/readd2e7f87465624c11b069d32545f573bc1d1cfd4d，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1735-8542.json)。4242及本次成功不播。"
+      "- **执行环境：** 本机14:00后中断，18:13再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:10:20真pull/read9d5b16e420a2ff42ad5c26316ab02d5809657119，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1810-8542.json)。成功不播；五旧JSON清单仅去前导缩进保全值与哈希。"
     ]
   ],
   "openLines": [
     [
-      "**4270严格总和二",
-      "**4274严格总和二共同RNC一次头层全J的真实Gram已作两方向恢复，六K与四条实际相容普通等价；原位置相容仍开。** [完整1076行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md)用真实H4的ri头αsω/(Bλ)，保P4比例误差及全部self/Ev/低H费用，普通恢复ri；原Da比例付j=χjQ，四共同高头返𝔭，使G=χGχ+ziGz。两原收缩J/Z给显式split投影，真实K确定χK=jK/jQ和zK；ib/cd两个旧unit枢轴把六边缩为ic/id/bc/bd四边，并显示所有未取商thetaJ/thetaZ修正。实际P6为2(ρ−ν)C6+3Da k3jK，完整符号正乘原源；高五H有字面一行依赖，仍保H6/H7/H8/H10及δ3、原P4/P5费，四真实mean全部同点。原十一H/P/28-FbarZ/i-RNC/K/Γ/raw与两primitive/∞全双向，χK逆沿原j付款、η³=χK保整三根及nil。4270固定τ明列坐标17496界仅沿原范围，不把新四K或P6声称独立/非零/已空。4268准确J0整面唯一run46696813146/71检验成功与原回执仍保且不播；原I0条件头不迁全J。全部其它分支和算子桥继续。"
+      "**4274严格总和二",
+      "**4275严格总和二共同RNC一次头全J的完整Hankel位置方案长48，固定tau物理纤维≤3456；同点实际排空仍开。** [完整射影证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-projective-four-one-Hankel-length-forty-eight-and-physical-fibre-3456.md)在P1×P1用K0^-1 coef(L⁴M)的四个真实Hankel子式；4232两primitive ordinary单位排整对角，4246非零R仅排非垂直分量，整垂直必撞对角。全四chart UFD高度一交集证明Hilbert–Burch正合，Euler 1−88+135=48计所有域次数/重数/nil。直接全部四minor的AH≤48，先有限后原支撑局部化；actual Sym5/d1/三列误差全回J，i整二次、rest有序整三根秩6、权二次、eta三次给同原范围3456，不计未列尺度。4274的[四K及P6](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md)、四高H/四mean、原P/低费/self/28-FbarZ/Γ/raw全同点保，不称这些行独立或图空。4268准确J0整面唯一run46696813146成功及回执保且不播；I0条件头不迁全J。下一用完整AH与这些实际余源，不能重跑旧失败尾。"
     ]
   ],
-  "indexEntry": "- **4274. 已证明：strictsum2全J以H4旧单位头恢复ri，真实G为两方向；六K普通等价四边，同点P6/四高H/四mean全保。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md)：完整P4/self/低H费和实际J/Z split投影，旧ib/cd枢轴及非零收缩误差都返原源；η整三次/28-FbarZ/∞/实际尺度不删，17496仅保原有限范围，0数学执行。",
+  "indexEntry": "- **4275. 已证明：固定K完整四加一Hankel射影方案长度恰48，strictsum2共同头全J的同一固定tau物理纤维≤3456。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-projective-four-one-Hankel-length-forty-eight-and-physical-fibre-3456.md)：两primitive ordinary排对角与旧非零R给全零维，四chart自足Hilbert–Burch/Euler计全重数；全部四minor、实际Sym5/d1与2×6×2×3恢复保原K/P/H/mean/FbarZ及尺度，未排空，0数学执行。",
   "logLines": [
-    "4274完整1076行登记：真实Lb/Ne含self与P4比例费，H4对ri的头αsω/(Bλ)为旧unit；Da与四高H的同一点恢复使实际G=χGχ+ziGz，全部矩阵/Nz/普通差完整。",
-    "真实J/Z收缩给六边模rank2 split投影，K决定χK/zK；原ib/cd旧单位枢轴将六K⇔四K，thetaJ/thetaZ全修正保。P6正乘原父与H9依赖逐项显示，四mean不删。",
-    "原低H/P4/P5/raw/self/Ev/两primitive/∞及所有Γ尺度全双向；原28-FbarZ与η³=χK整三次同点保，17496界不扩范围，未称位置函数独立或图空；0数学执行/旧尾重播。",
-    "本题notes中的纯文本publication driver仅增加按已有tree元数据输出30个最大数据类文件路径/大小/SHA，供200MB容量维护；不读数据内容、不删除文件、不执行数学。17:56本机仍无环境，实际partial pull/README差异及每结论推送照旧。"
+    "4275完整608行登记：同一固定K0的L⁴M四Hankel子式定义全P1×P1方案；旧两primitive排整对角、非零R排非垂直，所有垂直/∞层也保。",
+    "四张UFD图逐项证明cofactor列正合，O(-16,-4)^3→O(-12,-3)^4→O给全方案QQ长度48；保所有剩余域/重数/nil，未挑根或重算旧身份。",
+    "完整AH四minor与actual Sym5/d1/三列差回J，真实i2/rest6/权2/eta3给固定tau≤3456；4274四K/P6/四高H/四mean及28-FbarZ同点续，原图未空。私库18:10实际pull规则未变、QUEUE准确；18:13本机仍中断。",
+    "容量维护仅对五旧publication-file-manifest.json移除LF行首空格/制表符，逐文件原blob与format验证，全部字段/值/非缩进字符保留；提交前后哈希及节省字节小回执。新增纯文本driver不执行数学，不删除数据。"
   ],
+  "compactJsonIndent": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43674463008-1/publication-file-manifest.json",
+      "blob": "f9938e7dea2348a80d645f7945c1916d95e028bc",
+      "bytes": 548013,
+      "format": "r150-saturated-third-global-actual-publication-files-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43672221411-1/publication-file-manifest.json",
+      "blob": "1de2c47af896ee824b7f80b0db9ed8b1175c66e3",
+      "bytes": 406799,
+      "format": "r150-saturated-third-global-actual-publication-files-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-second-page-actions-789f/43662590949-1/publication-file-manifest.json",
+      "blob": "815c82f2d577240ed41a8c73a41c4d585f5e4aaf",
+      "bytes": 350126,
+      "format": "r150-saturated-second-page-actual-publication-files-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-second-page-actions-789f/43660606254-1/publication-file-manifest.json",
+      "blob": "49141fcd9c3c043156b76ea5ac5689aee1b655f5",
+      "bytes": 324370,
+      "format": "r150-saturated-second-page-actual-publication-files-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43670796654-1/publication-file-manifest.json",
+      "blob": "768a3c910c9fab8020a1306560c01b5e48423756",
+      "bytes": 304945,
+      "format": "r150-saturated-third-global-actual-publication-files-v1"
+    }
+  ],
+  "compactJsonReceipt": "topics/invariant-subspace-problem/notes/2026-12-01-publication-catalogue-indentation-receipt-8542.json",
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md",
-      "blob": "74ffa8f0790dc3e94021f552ab2a7d62a4de7994",
-      "sha256": "6a8219af78d3480f100f26038f783e5ef15e30712b459b23ae9d410140d92379"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-projective-four-one-Hankel-length-forty-eight-and-physical-fibre-3456.md",
+      "blob": "50ac4c2c0aa2778eecbfdc6286973666e66e127e",
+      "sha256": "c713638de97aaf5ae17169b85b9815df27d560a51e5ed9aebda376765f33156d"
     },
     {
       "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py",
-      "blob": "ed983822edf8f8223378c11422a2480da28d606a",
-      "sha256": "a30060a17eb96ab0dcd8fdcbeac659814cfda249ed4b4d72d0bb488c0e3e8673"
+      "blob": "443df7f158de08c505fb041ceabfd38682332125",
+      "sha256": "1b31f27273e82b020484909520c634c576168850f1a3f7a119406ed22685b883"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-readpull-1810-8542.json",
+      "blob": "f8d98ded3ffd0c1536955a530f64093b23842b1e",
+      "sha256": "e1345d08895e3386b28871eb89b0ac759c8e1f188f1165e8ddb5fa7cb0f20f67"
     }
   ]
 }
