@@ -195,3 +195,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 10:57:05 UTC，Astra-exact-fa7bea82-20261201：R229从ASQ10.6/15/16、GSW.1及ASQ28精确回溯算子空间，确认原输入right-action界不能作raw Cphys或再乘.1。给正确完整归一门<.559及全源求和条件；R209/222原数值不改，不从上包推奇异。继续同算子实收缩及全腰/正侧。
 
 - 2026-12-01 11:03:09 UTC，Astra-exact-fa7bea82-20261201：R230从原1/64带权字段、E.9–10、真实root damping及strict U传播重付完整mean/primitive，逐项增长≤.31原费；新有理幂/正Taylor界均核，strong<.01409、weak同算子乘.571。R209与R222同原input全local∞<4.572491358575，明确仍需R229归一总门.559。旧science未重跑。
+
+- 2026-12-01 11:09:47 UTC，Astra-exact-fa7bea82-20261201：R231主核R133真实K端符号/整个root矩形Kprime、R225共同z与lambda完整群凸插值、R218分域J/D与原终端一次。十项精确有理比较全部通过，原raw整128误差低于Wgap，同逆费<.477684；仅同支持部分响应。pull后两README在939df4034488b965bf9dffceaed90539458ce8dd无变。

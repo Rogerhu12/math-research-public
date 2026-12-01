@@ -376,3 +376,5 @@
 - [R229：raw物理供给与已右归一高作用的准确门](results/R229-raw-physical-supplier-and-normalized-high-action-gates.md)：ASQ16 raw≤5.5保留；R209/222已含右因子，完整已归一物理总费充分门<.559，禁止再乘.1。
 
 - [R230：原正条宽收紧真实负向传播及完整local终端源](results/R230-positive-width-negative-propagation-and-local-terminal-reception.md)：weak乘.571、strong<.01409，同原输入local全∞<4.572491358575；按R229仍未闭完整归一门。
+
+- [R231：真实根内点与双侧完整根区腰误差](results/R231-interior-true-root-and-bilateral-waist-error.md)：同一root/参数的整组凸插值及径向source平方相加，raw<1.515826e−5，原逆相对<.477684；剩余径向与无限反馈另计。
