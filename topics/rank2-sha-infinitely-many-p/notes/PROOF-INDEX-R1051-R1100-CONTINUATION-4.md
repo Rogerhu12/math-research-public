@@ -259,3 +259,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：真中性点NP=Z给唯一相对H¹生成元a=(u−1)P；Kst=Q*+Q_C，交π²Q_C，全部指数p²由同一physical C点补足。沿Hν真点范数为π³Q_C，不变/范数商O/π³。 [完整证明](../results/R1084-the-physical-neutral-point-generates-the-entire-mixed-saturation-and-neutral-norm.md)。
 
 已证明（候选整格相容性）：指定R、NH F/p及Z/p+NH F²/(2p)黏合格同时实现两条正负链、每过中性域平面指定cap、旧双norm核指数p²及nu剪切；这是明确候选格计算，未识别为实际M_D。 [完整证明](../results/R1084-integral-model-for-simultaneous-neutral-capitulation-and-two-old-norms.md)。
+
+已证明：在原−55子射线，完整Z=S_Z(1+W)(β−β⁻¹)D5的同一整Hecke主除子给α*、α−∈Q(√35)范数1；真实q处下方p幂剩余本原，α*的指数比为4H′(0)，保留全q+1邻点与p^(2j)整修正。 [完整证明](../results/R1082-two-real-quadratic-primary-hecke-kernel-values.md)。
