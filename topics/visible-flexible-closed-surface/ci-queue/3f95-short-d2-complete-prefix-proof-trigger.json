@@ -1,9 +1,7 @@
 {
-  "mode": "actual fixed original 9ac, regenerated physical controls and finite complete enclosure",
-  "source": "769b55e27c837780b4d73d4a55cca271f347490d",
-  "workflow": "e69922dd28a649ea97b7a08094bc2c82086b07d5",
-  "band": "9ac327348a5202ed7e4d8b4f9da5cd5fdc16b34e10a05f955d6578b3f2ce2b3e",
-  "first_run": 46581106783,
-  "actual_first_finite": "f6d0bf19c409a461fbdebc2b199744a053acc02fa35ea12fde07ae835733e19d",
-  "change": "unify directed interval classes; no change to positional fit"
+  "mode": "R445 literal field and two earlier finite ancestors; three checked STL frames",
+  "source": "36394c6f63b77d90e0baf1a702139fd9b841430f",
+  "workflow": "5df85c154564b27be803da3adeb2c6df38eed4b4",
+  "previous_cover": 46581764259,
+  "expected_field": "f6d0bf19c409a461fbdebc2b199744a053acc02fa35ea12fde07ae835733e19d"
 }
