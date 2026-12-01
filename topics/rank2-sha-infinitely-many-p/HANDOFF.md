@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-affine-isogeny-divisors-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-prescribed-regular-exact-lattice-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-supersingular-affine-isogeny-divisors](results/R1082-the-two-elementary-divisors-of-the-actual-first-supersingular-isogeny-transfer.md)：原全p+1商同源仿射norm矩阵恰两因子p,p，属于ω₂、ω₂^p；C_p/p≡1。原usual维数r还迫完整ω₂^p商单位和在全局unit格中p^r可除，不能凭单方向unit闭门。 正文23ded891b0ff37172d456974c1578c73b81ca4f3；执行端不可用期间依根8/17以Contents小文本发表。
+[original-prescribed-regular-exact-lattice](results/R1082-the-exact-integral-norm-at-a-prescribed-regular-ring-prime-and-the-components-where-the-original-class-survives.md)：指定任意regular L已有完整S=O[Cp]；ξ存活图J给真实MW理想∏(t−ζ^j)及全可除Sha corank d。每个有点图整norm恰z^d，single-prime d≤w；原负点whole norm仍欠。 正文9f04ef5618ef4faab4a3fd5437c948b3fdba8934；执行端不可用期间依根8/17以Contents小文本发表。
