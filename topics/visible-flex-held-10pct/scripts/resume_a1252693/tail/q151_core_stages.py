@@ -2,6 +2,7 @@
 import argparse
 import json
 from pathlib import Path
+import shutil
 import sys
 
 from q151_feedback_collar_stages import command,digest,read,rules
@@ -36,6 +37,8 @@ def main():
         folder=out/f'depth-{depth}'
         def run(tool,*args):
             command(r,[sys.executable,'-u',HERE/tool,*args])
+        folder.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(jj[0].with_name('return.json'),folder/'original-native-return.json')
         run('q151_core_circle_readback.py','--work',nn[0],'--root',rt[0].parent,'--cut-jets',jj[0],
             '--collar',collar,'--out',folder)
         result=folder/'continuous.json'

@@ -1,0 +1,151 @@
+name: Held10 registered deep disk and first-span frame at frozen 0.4
+'on':
+  workflow_run:
+    workflows: ['Held10 actual fixed-U canonical collars at depths eight and ten', 'Held10 frozen 0.4 metric annular curvature and shoulder diameter']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      canonical_run:
+        description: 'Run containing the fixed-U canonical depth archive'
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  resolve:
+    runs-on: ubuntu-24.04
+    outputs:
+      available: ${{ steps.resolve.outputs.available }}
+      canonical_run: ${{ steps.resolve.outputs.canonical_run }}
+      canonical_artifact: ${{ steps.resolve.outputs.canonical_artifact }}
+      annular_artifact: ${{ steps.resolve.outputs.annular_artifact }}
+    steps:
+    - id: resolve
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const fs=require('node:fs');
+          const {owner,repo}=context.repo;
+          const evt=context.payload.workflow_run||{};
+          const geo=46691416299;
+          const canonical='Held10 actual fixed-U canonical collars at depths eight and ten';
+          const annular='Held10 frozen 0.4 metric annular curvature and shoulder diameter';
+          if(context.eventName==='workflow_run' && (evt.head_repository.full_name!==owner+'/'+repo || !(evt.name===canonical || (evt.name===annular && evt.id===geo)))) {
+            core.setOutput('available','false');fs.writeFileSync('resolution.json',JSON.stringify({unrelated:true}));return;
+          }
+          const opts={owner,repo};
+          const arts=async id=>(await github.paginate(github.rest.actions.listWorkflowRunArtifacts,{...opts,run_id:id,per_page:100})).filter(a=>!a.expired);
+          const aa=(await arts(geo)).filter(a=>a.name==='held10-macro04-annulus-certificate-'+geo);
+          if(aa.length>1)throw Error('Duplicate annular science artifact');
+          const eventRun=context.eventName==='workflow_dispatch'?Number(context.payload.inputs.canonical_run):evt.name===canonical?evt.id:0;
+          let ids=eventRun?[eventRun]:[];
+          if(!ids.length){
+            const rs=await github.rest.actions.listWorkflowRuns({...opts,workflow_id:'held10-a1252693-q151-canonical-depths.yml',status:'completed',branch:'main',per_page:40});
+            ids=rs.data.workflow_runs.filter(v=>v.name===canonical && v.head_repository.full_name===owner+'/'+repo).map(v=>v.id);
+          }
+          let cid=null,ca=null;
+          for(const id of ids){
+            const rr=(await github.rest.actions.getWorkflowRun({...opts,run_id:id})).data;
+            if(rr.name!==canonical || rr.head_repository.full_name!==owner+'/'+repo)throw Error('Unexpected canonical source workflow');
+            const a=(await arts(id)).filter(x=>x.name==='held10-fixed-u-canonical-8-10-'+id);
+            if(a.length>1)throw Error('Duplicate canonical science artifact');
+            if(a.length){cid=id;ca=a[0].id;break;}
+          }
+          const result={geometry_run:geo,annular_artifact:aa[0]?.id||null,canonical_run:cid,canonical_artifact:ca};
+          fs.writeFileSync('resolution.json',JSON.stringify(result,null,2));
+          for(const [k,v] of Object.entries(result))core.setOutput(k,String(v||''));
+          core.setOutput('available',String(Boolean(ca&&aa.length)));
+    - uses: actions/upload-artifact@v4
+      with:
+        name: held10-repaired-frame-resolution-${{ github.run_id }}
+        path: resolution.json
+  rebind:
+    needs: resolve
+    if: needs.resolve.outputs.available == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: ${{ needs.resolve.outputs.annular_artifact }}
+        run-id: '46691416299'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/annular
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: ${{ needs.resolve.outputs.canonical_artifact }}
+        run-id: ${{ needs.resolve.outputs.canonical_run }}
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/canonical
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - name: Reuse the three source-bound scientific returns
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        git fetch --depth=1 --no-tags --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        python - <<'BIND'
+        import hashlib,json,os,sys
+        from fractions import Fraction as F
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);out=r/'rebound';out.mkdir(exist_ok=True)
+        source=Path(os.environ['TOPIC'])/'scripts/resume_a1252693';sys.path.insert(0,str(source/'tail'))
+        from q151_feedback_collar_stages import digest,read,rules,command
+        rules(r)
+        rp=list((r/'canonical').rglob('received-files-sha256.json'));assert len(rp)==1
+        cm=read(rp[0]);base=rp[0].parent;field=r/'joint/ring-target-002/field-008.npz';geo=field.with_name('geometry-008.json')
+        assert digest(field)=='f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975'
+        assert digest(geo)=='c915f8a843b67377461ac500c1b3b0681316d45d02a9f346afd794b31bbc10b1'
+        manifests=[p for p in (r/'annular').rglob('manifest.json') if 'cartan.json' in read(p)]
+        receipts={};m=read(manifests[0]) if len(manifests)==1 else {}
+        if len(manifests)>1:raise ValueError('Annular certificate manifest is ambiguous')
+        for depth in (8,10):
+            folder=base/f'continuous-cores/depth-{depth}';deep=folder/'continuous.json';first=folder/'repaired-first-span.json';nat=folder/'original-native-return.json'
+            if 'curvature.json' not in m or not all(p.is_file() for p in (deep,first,nat)):
+                receipts[depth]={'paid':False,'reason':'The required joined-root or unchanged-outer certificate is incomplete'};continue
+            cc=manifests[0].parent;cart=cc/'cartan.json';cur=cc/'curvature.json'
+            for p in (cart,cur):assert digest(p)==m[p.name]
+            for p in (deep,first,nat):assert digest(p)==cm[str(p.relative_to(base))]
+            result=out/f'rebound-{depth}.json'
+            command(r,[sys.executable,'-u',source/'geometry/rebind_repaired_first_span.py','--field',field,'--geometry',geo,'--cartan',cart,'--curvature',cur,'--deep-frame',deep,'--native-return',nat,'--corrected-first-span',first,'--out',result])
+            d=read(deep);z=read(result);seam=read(first);assert seam['exact_target_meridian_common_twojet']
+            receipts[depth]={'paid':True,'source_state':d['source_state'],'rebind':digest(result),
+                'complete_finite_cap_K_upper':max(d['maxima']['K']['upper'],z['complete_registered_annular_curvature_upper']),
+                'complete_finite_cap_metric_upper':max(d['maxima']['metric']['upper'],z['complete_registered_annular_metric_upper']),
+                'first_span_normalized_corrections':seam['normalized_change_from_original_first_polynomial']}
+        rules(r);(out/'received.json').write_text(json.dumps(receipts,indent=2)+'\n');print(json.dumps(receipts))
+        BIND
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-macro04-registered-finite-cap-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/rebound
+          ${{ runner.temp }}/rules-read-heads.txt
+        if-no-files-found: warn
+        retention-days: 90
