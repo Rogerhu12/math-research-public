@@ -68,7 +68,9 @@ def install(api,jmodule,io):
                     print('reusing authenticated original native DPB solve',info['factor_sha256'],flush=True)
                     return direction,factor,scale,info['linear_solve']
                 direction,factor,scale,report=calculate(core,band,bands,lam,gradient)
-                factor.flush()
+                if factor.ctypes.data!=band.ctypes.data:
+                    raise ArithmeticError('The returned factor does not share the native band')
+                band.flush()
                 os.fsync(j.file.fileno())
                 with j.band.open('rb') as f:
                     factor_sha=io.streamed(f)
