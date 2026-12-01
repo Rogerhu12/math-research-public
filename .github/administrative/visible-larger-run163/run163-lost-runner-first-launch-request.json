@@ -1,13 +1,13 @@
 {
   "schema": "run163-root-only-lost-runner-recovery-first-launch-request-v1",
-  "status": "INACTIVE_MAIN_SOURCE",
-  "authorize": "DO_NOT_START",
+  "status": "ROOT_ACTIVATED_SINGLE_LOST_RUNNER_RECOVERY_LAUNCH",
+  "authorize": "START_ONLY_ORIGINAL_RUN163_SEED00_RECOVERY",
   "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
   "original_root_run": "46643287633",
   "seed": 0,
-  "admin_source_commit": "",
-  "bootstrap_source_commit": "",
-  "admin_control_ref": "visible-larger-run163-recovery-control",
+  "admin_source_commit": "96ce38cab865a4000eeed9e8f08cc569c87fe857",
+  "bootstrap_source_commit": "3cc7e5d7f898c2c8410fe8d3741a5f98795ab42c",
+  "admin_control_ref": "visible-larger-run163-recovery-control-a2",
   "packet_manifest": {
     "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
     "bytes": 2749,
@@ -38,7 +38,7 @@
   },
   "scope": "Fallback only if root has not already attempted the native recovery CLI. Main remains inactive. The six-file recovery A2 is not changed by these independent bootstrap files. Actual A2 and bootstrap B are filled only after their separate ordinary publications.",
   "exact_recovery_inputs_when_active": {
-    "admin_source_commit": "THE_ACTUAL_REVIEWED_A2",
+    "admin_source_commit": "96ce38cab865a4000eeed9e8f08cc569c87fe857",
     "recovery_manifest_sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635",
     "authorize_recovery": "RECONSTRUCT_ONLY_ORIGINAL_RUN163_SEED00",
     "parent_run": "",
