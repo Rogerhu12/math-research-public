@@ -47,3 +47,12 @@ fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/tempor
 根全文核de353c note和实际job142715483891末JSON：run46668094973/head1014d67ffb98d414c36f3c307caf7415810982c0，complete=true/accepted0/screened116/shortlisted[0,2,26,25,85,47]，新独占6145228594878ns。原parentη4.440892098500626e−15/κτ.8075251348790663、浮材约5.5e−16×sampleD/image0，是已登记刚参照，不是宏柔性。
 
 额外独立规则后真85η1.033389675944521/κτ684.3847964236608/ball违规.9333864762089865、材浮下/sampleD.31181729291721805/image0；真47η3.3481631093732727/κτ51.15915147849739/ball违规.895063489602432、材/sampleD.19630416679315435/imagefloat.3940479477254968。sampleD均9.661193086664724，不是整D上界；两形的幅不得合并。官15514996276/195831B/ZIP0005874225408242ed17dbb972d1ee90806d967d7f86cfab8068fb8bf6146985在17:04:51正式完成。新返完整参数分别续；原祖各费和旧未登记tail按原unknown保留，未接受形不加物理parent数25。
+
+
+## 2026-12-01 — C180两个真实未接受体的全XYZ/三圈/双材包后继
+
+<!-- reviewed-publication-key: r940c-continue-both-actual-spatial-alternatives-with-moving-rims-and-two-marked-packets -->
+
+根此前已全文核三圈8a09，不重做其已刊证明。terminal_bvp_cont此次全文核fa58f4bb/5a2c6369/b9968aed及原Rule.coords/shift/target、AxialBend/MaterialXYZ、pooled/diameter_upper；saved跳过真实independent=None，从wide_actual/image_actual分别读取完整field/index/NPZ spatial_array，仅同索引合角色。原C25和两C180各原相的全部metric/κ/有序球对进入同一native bend+180XYZ，native角减2πj/k与原shift口径一致。
+
+材料包初端和当前端均用同raw[ix]真实label，反支撑也含两个活动端。每trial重算自身F0 pooled径、原真径弦及随q解析全D上式，三个实网两O3与三圈高N独包同时读；regularity/whole-material舍入仍明记float未证。根全文核新增89baed WF，原15491630297/6cffb9…与新15514996276/000587…官方ZIP完整SHA核，parentrun46668094973和fee正确；pip已block标量，未套H89错误。两候选均未接受，下一run从它们的实际完整空间场各自继续，非从刚体精度或滑动加tiny-shape拼装出发。
