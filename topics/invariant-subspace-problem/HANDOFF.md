@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 576036642f96c77d94f8ab805959ea662aff8329（2026-12-01T14:26:22.815393+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4250.json)。
+- **最近实际 pull / 已读规则提交：** 3c82e6c479a9b360b50c64948f1fa7647e1a4691（2026-12-01T14:55:29.044336+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4251.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 14:00本机再中断，转公开runner原生Git；本次actual pull/read见上。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库最近真pull13:35/read9e43e21d5a34888236659d8eedf01f3b4295a6af，根/QUEUE准确/clean；[记录](notes/2026-12-01-native-recovery-pulls-1335-8542.json)。4249新恢复稿已刊；本次仅发布文本，0数学执行。
+- **执行环境：** 本机14:00后中断，公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库14:24:27真pull/read54125a9e961c774c052868076b4664f21dda529e，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1424-8542.json)。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4250 strictsum2准确p0共同RNC一次头0的a1开图，由四低H/真i节点付F及ΘN；所有F零厚层闭，余kρ/全28开。4248 a1=0位置≤2916、τ纤维≤17496，厚a1界保。4249整𝒟0四框/五conic/Hpos²及P16反演保、高源开；4247一般311整p0五Gram/Phi/两A头保、全25开。其余图/算子桥未付；成功/冻尾不播。
+- 外均值5：4251整𝒟0全射影首jet位置族给非零纯A的h²原源；完整有限Macaulay/乘子仅定义未执行，余权/尺度/高PN/mean开。4249四框/五conic/全P16反演保。4250 strictsum2共同RNC头0的a1开图付F及ΘN，F零厚层闭；4248 a1=0的τ纤维≤17496。4247一般311整p0五Gram/Phi保、全25开。其余图/算子桥开，成功/冻尾不播。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

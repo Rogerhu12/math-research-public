@@ -233,3 +233,9 @@
 - 4250登记完整708行：四低H及全部self费用给整i行FR，真实节点P/Γ³/完整三次差给F普通逆；本a1开图全部F零厚层闭。ΘN/H5/两原PρHρ及kρ²保，余全28/mean/K相容继续。
 - 14:00本机执行环境再次不可用，已刊4246–4249与全文checkpoint保；本结论由公开runner真实partial clone/pull/原生git push，0数学执行，不重跑已成功或冻结来源。
 - 仅自身helper分支的发布workflow收为纯文本、移除数学步骤；驱动补首次push前pull/规则检查、90秒网络超时与已刊提交不amend。NFF立即pull--rebase循环，每次read号写H。
+
+2026-12-01 22:55 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4251登记完整629行：全射影β、全部二次位置因子和五conic平坦闭包在A1模3全空；有限β/β∞两类边界、全局尾行左逆与3200正清全部手写复核。
+- 42个Segre变量的完整三次源/85次Macaulay只作有限定义，h=det(CCᵀ)由QQ Gram保证h(1)≠0；adj普通乘子与实际BN非零向量返回h=I+δ项、h²∈J，全厚保。没有大矩阵执行或新有限支撑空性断言。
+- 自身publisher修回原唯一workflow路径；误触发的重复纯文本4250 run46664739424长期queued、4251 run46667967330 pending，临时仅本发布并发组cancel-in-progress替换两未执行元数据run，原证明/hash不变。无数学重播；每次actual pull规则号写H，NFF立即rebase。
+- 4250于14:26:25真推efc89da732662c2438589ebffcb60deb8cddcaf8，四次actual pull、两次NFF即时rebase后第三推成功，最后read576036642f96c77d94f8ab805959ea662aff8329；全部数学步骤跳过。私库14:24:27真pull/read54125a9e…，根/QUEUE准确/clean，未写私库main。

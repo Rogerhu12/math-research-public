@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4251. 已证明：整个𝒟0的完整射影首jet位置纤维与非零纯A平方原源。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-complete-projective-first-jet-fiber-and-nonzero-pure-position-polynomial.md)：A1模3整P¹×P²×P⁶纤维含β∞/位置∞全排；42变量完整三次/85次Macaulay有限定义给h(A)=det(CCᵀ)、h(1)≠0，adj及原误差返h²∈I+(κδ²)。只约束A，未称全图有限或空；大矩阵未运行，所有尺度/高PN/mean保。
+
 - **4250. 已证明：strictsum2共同RNC一次头零层的a1开图整个F普通可逆。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-open-four-low-H-and-whole-F-unit.md)：四原低H给完整三矩/Vand恢复G_i=FR+原费用，真实P节点返F³P(R)+8χ，直接给F逆并闭所有F零厚层。H4联合头ΘN、H5和T=−ρ完整两行/kρ²因子保，原28/self/mean/尺度全部回返。取代尚未发布的F0有限弱输入；未称整图空，0新数学执行。
 
 - **4249. 已证明：整个𝒟=κδ²零层的真实四框、五conic位置源与全P反演。** [完整恢复稿](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-four-frame-five-conic-position-and-full-P-normal-inversion.md)：旧m/p/ell付款给非退化四框，完整BN/高jet/triple mean与实际尺度保；五conic、9×5全部126子式及全头β恢复给Hpos²⊂I+(𝒟)。一个正确支持点证必要多项式非零，未称有限/空。DP(T0)e*=1使P16用有限十五步反演，保十条高P、N11/五mean/全部定义。1078行新恢复文本，纯手无新执行。
