@@ -86,6 +86,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [C三真差后继](scripts/r940c_fit_three_integrable_position_weights_on_the_two_returned_macroscopic_contact_neighborhoods.py)：六源9c649以真sweep各1及各独宽实体恢复，局部三真差/二jet共同5×30权和180XYZ全域位置；完整角规96/12、120/15、168/21，全初D/双O3/三Gram/κ/两序球同形重测。正定guide仅提案、秩退化不冒全域独立；等待新实返。
 
+- [B1两自由有理真端](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：正球面分片给全局C²两个真实端，整初D由控制凸包上证，真末定向弦≥(1+2h)D上直接给两幅≥hD上，排除滑标微扰。双O3与整最小宽的极对偶顶点证独立保留；C²端形逼近不等于已成等距路径。后继五核已独核，等真movingpole父再绑定运行。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
