@@ -652,3 +652,5 @@
 - [B0完整端拟合与独立宽像的真实返回](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md)。
 
 - [无腰shortcut的新初g和双完整等距Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md)。
+
+- [全标记凸内距极限与正reach的刚性](results/R938-positive-reach-and-a-marked-convex-intrinsic-limit-preclude-a-macroscopic-endpoint.md)。

@@ -102,6 +102,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [新初g+真正Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md)：a0=.47且h=.01，初D<2.29/全reach≥.23/材>.718/独像正。1-Lip半球比较给任两腰标签全闭内距等平缸，各相所有腰弦无障碍；两个固定正面积负K芯从catenoid→helicoid全Gram同g。双正K领及全dA保，深帽圈仍未知。
 
+- [标记凸极限的统一厚刚性](results/R938-positive-reach-and-a-marked-convex-intrinsic-limit-preclude-a-macroscopic-endpoint.md)：所有标记内距趋固定凸g且reach≥ρ时，终像必按同标签趋某全O3刚体。用reach–arcsin双向长度保标签/极限C1,1及有界外曲率Pogorelov。故Bonnet A→∞且Gram→0不能保宏幅；A*/η*皆未知，不声称当前有限A的1e−6隙。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
