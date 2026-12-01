@@ -1,0 +1,51 @@
+name: Serre four-prime marked CM Hankel probe
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-r1762-marked-cm-hankel.yml"
+      - "topics/serre-uniformity/scripts/r1762_marked_cm_hankel_probe.py"
+      - "topics/serre-uniformity/ci/r1762-marked-cm-hankel-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-r1762-marked-cm-hankel
+  cancel-in-progress: false
+jobs:
+  exact-four-prime-question:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Partial clone of exact source and four original marked tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_HANKEL_ROOT="$RUNNER_TEMP/serre-r1762-marked-cm-hankel"
+          export SERRE_HANKEL_ROOT
+          git -c maintenance.auto=false clone --filter=blob:none --sparse --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git "$SERRE_HANKEL_ROOT"
+          git -C "$SERRE_HANKEL_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/scripts/r1762_marked_cm_hankel_probe.py' '/topics/serre-uniformity/scripts/r1223_actual_cm_cross_gram_probe.py' '/topics/serre-uniformity/scripts/r1233_actual_whole_mw_cm_flag_probe.py' '/topics/serre-uniformity/ci/r1762-marked-cm-hankel-request.json'
+          git -C "$SERRE_HANKEL_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_HANKEL_ROOT" checkout --detach --quiet "$GITHUB_SHA"
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, subprocess, sys
+          root = pathlib.Path(os.environ["SERRE_HANKEL_ROOT"]) / "topics/serre-uniformity"
+          source = root / "scripts/r1762_marked_cm_hankel_probe.py"
+          params = root / "ci/r1762-marked-cm-hankel-request.json"
+          dependencies = ["r1223_actual_cm_cross_gram_probe.py", "r1233_actual_whole_mw_cm_flag_probe.py"]
+          request = json.loads(params.read_text())
+          assert request["primes"] == [107, 131, 167, 227]
+          meta = {"source_commit": os.environ["GITHUB_SHA"], "source_sha256": hashlib.sha256(source.read_bytes()).hexdigest(), "params_sha256": hashlib.sha256(params.read_bytes()).hexdigest(), "dependency_sha256": {name: hashlib.sha256((root/"scripts"/name).read_bytes()).hexdigest() for name in dependencies}, "request_id": request["request_id"]}
+          print("SERRE_HANKEL_SOURCE " + json.dumps(meta, sort_keys=True), flush=True)
+          result = subprocess.run([sys.executable, str(source)], capture_output=True, text=True)
+          if result.returncode:
+              print(result.stdout, flush=True)
+              print(result.stderr, file=sys.stderr, flush=True)
+              raise SystemExit(result.returncode)
+          rows = [json.loads(line) for line in result.stdout.splitlines() if line.strip()]
+          assert [row["p"] for row in rows] == request["primes"]
+          for row in rows:
+              print("SERRE_HANKEL_ROW " + json.dumps(row, sort_keys=True, separators=(",", ":")), flush=True)
+          encoded = json.dumps(rows, sort_keys=True, separators=(",", ":")).encode()
+          print("SERRE_HANKEL_SUMMARY " + json.dumps({"completed": True, "count": len(rows), "result_sha256": hashlib.sha256(encoded).hexdigest(), "all_prime_claim": False}, sort_keys=True), flush=True)
+          PY

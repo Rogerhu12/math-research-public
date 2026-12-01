@@ -1,0 +1,12 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-r1762-hankel-20261201",
+  "primes": [
+    107,
+    131,
+    167,
+    227
+  ],
+  "tests": "s1 to s4 of the original marked canonical Gram, and two adjacent Hankel minors",
+  "source_result": "R1762",
+  "scope": "New fixed-prime question; no P2/P3 solve and no all-prime assertion; previous probes stored no reusable s_i arrays."
+}

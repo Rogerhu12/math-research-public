@@ -4,13 +4,13 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规则已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：64dcb2c5e843af140f904b3760e3718f087354b5**（2026-12-01 16:35:12 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：b9953755d911efb49b371fe3750bb1c9c5a23d2a**（2026-12-01 16:45:42 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械测试前置；具体数学问题照查。课题要求未公认来源须库内完整证明。
 
 最近真实pull为公开Actions **16:19:59至63451c458e543af1a809174d117f01696893534e**；备用run46689621074/job142793086494完整实际输出已读。两README相对4eb054b8空差异，[回执](notes/2026-12-01-actions-rule-pull-receipt-1619-standby.md)。与15:56:17间隔23分42秒；13192blobs/112183387B/无超限MD。主run46689621298尚queued，实际执行后另消费。下次实际≤17:19:59，约16:50提前请求。
 
-原生00:42满盘后repo无损转/dev/shm/serre-24b8836b87e3/math-research-public并保原路径symlink；00:43:54真pull成功。R1635 push signal9后环境失效，16:12 pwd仍无环境。恢复须核本地763a73cf及R1591 stash edb85c55c150c1e4084acc9c4270fc692bb55ea5，不重推已登记稿。root独占main；非快进立即取最新头、读规则差异、重基小文本再推，不force。PAT只CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
+原生16:36短暂恢复；旧workspace及旧/dev/shm目录均无，旧763a73cf与stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未找回。工作盘满后16:40在/dev/shm/serre-24b8836b87e3/math-research-public成功部分clone，尚无checkout/pull即再次unavailable；[记录](notes/2026-12-01-native-recovery-and-partial-clone-1636.md)。root独占main，非快进立即重基再推，不force；PAT仅CLI，数学只在公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
 [本轮完整H前态](handoff-archive-2026-12-01-before-finite-negative-Hecke.md)逐字保所有旧摘要及归档链；[open](open.md)、[结论索引](results.md)和各结果为当前入口。压缩不撤任何条件、零支或量词。
 
@@ -58,4 +58,4 @@
 
 p199新三阶槽DONE：[回执](notes/2026-12-01-j1728-p199-third-derivative-finite-probe.md)，run46677697647/job142750040461，15:26:52实际完成。D₁0、D₂74、δ³G135、S₄122、β197、真T_*140为平方，σ独立读数相同。不测试Bernoulli双零、不构造有理点；否定D₁0⇒S₄0这一无条件猜想。本新问题不重跑。
 
-root已登记1753–1763；O1继续判秩一分支的真低位Ny，不能以临界消项代排根；global继续Gaussian真det/五槽；O2用1763真实首位和原各χ完整fiber续四CM三边排除。16:19备用实际pull已消费，16:20主请求仍queued；下次实际≤17:19:59。15:29/15:32 GitHub403后退避续纸推；15:49恢复并已补推1759。完整结论每条单推，O0–O6全OPEN。
+root已登记1753–1763；O1继续真低位Ny；新Hankel探针固定107/131/167/227，已请求未完成；global继续Gaussian真det/五槽；O2用1763真实首位和原各χ完整fiber续四CM三边排除。16:19备用实际pull已消费，16:20主请求仍queued；下次实际≤17:19:59。15:29/15:32 GitHub403后退避续纸推；15:49恢复并已补推1759。完整结论每条单推，O0–O6全OPEN。
