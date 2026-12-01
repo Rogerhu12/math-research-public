@@ -250,3 +250,12 @@ finite_angle_ultra独立全文核e2c97四件与原sample/EdgeData/MarkedField/re
 根全文核77035847note及job142818769864四条ACTUAL_BOUNDED_SECONDARY_RESPONSE和closing1978048584171ns，run46696754262/head693bac0b0911dad048aa73c256e9687210f78d67，官15518940523/263361B/SHAc0e756c17509b6adacb23268a808cb353c3b086806c102a5b1268bfac5bcc6a8。四独立路径依次[6,8,10,8]；原817954852940与donor613678669210各已付，仅按档恢复。
 
 父0 free η6450.32881/wholeκ89052.8882；protectedη17453.75270/wholeκ193905.1657，虽sample材.40459657，整有向5254354747341/17770780249052<.3。父1 freeη1.21904947/wholeκ2.06843350/球−.75740488，protectedη.89414565/wholeκ1.99004188/球−.75554144；四整材下界均<.3，各全D分数/原坏label读均在note。两protected首速像证保，四条互不可借幅/g/厚。primaryfaces是另实际费，H96逆也是另输入，本条不将空间失败升级成不存在。
+
+
+## 2026-12-01 — H97从真四态的m3/m13混合二阶与同钟八次Gram
+
+<!-- reviewed-publication-key: r935-two-coupled-threefold-and-thirteenfold-fields-on-the-four-actual-bounded-trajectories -->
+
+原H97证明3b8f724根已全文核、三核b288f5/f6d66f3/62cb0f3由terminal_bvp_cont全文独审，包含混合m3/m13源、原实际m13 normalization、八次完整能量与双腿同clock、真实H95恢复历史行/全XYZ接口；不再重复已核源。最终六件012eb4只新增cfgfa51ae4/WFe71a5b7，根全文核source/original/donor三官档及SHA/分列exclusive：新actual15518940523真[6,8,10,8]1978048584171，原15508651380真[6,6]817954852940，donor15482456797/613678669210。
+
+一个新科学run分别接四真实场，不从原父重启；留所有旧伙伴/原样两谱/全始D、两O3与各已有首像证。工作三网/双腿loads与held位置独立读，归档新完整q/mixed/pure/原g和新费用。small first variation仅给新方向，不隐去s²、有限曲率和整像义务。
