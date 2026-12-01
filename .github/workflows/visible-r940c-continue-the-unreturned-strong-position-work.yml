@@ -1,0 +1,159 @@
+name: R940C remaining original strong force observations on the actual saved sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_resume_the_returned_true_force_models_and_physical_observations.py'
+      - '.github/workflows/visible-r940c-continue-the-unreturned-strong-position-work.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  saved-scientific-receipt:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Report the retained physical fields and scientific ledger from the original timed-out run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15443968600/zip" -o "$RUNNER_TEMP/strong.zip"
+          echo '378254537843877eabedc5dea9ebae01a4b40af144f420a69029628070f24216  strong.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          python - "$RUNNER_TEMP/strong.zip" <<'PY'
+          import io,json,sys,zipfile
+          with zipfile.ZipFile(sys.argv[1]) as z:
+              name=next(p for p in z.namelist() if p.endswith('summary.json'))
+              st=json.loads(z.read(name))
+              with zipfile.ZipFile(io.BytesIO(z.read(next(p for p in z.namelist() if p.endswith('true-tangential-force.npz'))))) as npz:
+                  keys=npz.namelist()
+          print('RECEIVED_ACTUAL_C_STRONG '+json.dumps(dict(parent=st['parent'],complete=st['complete'],
+              physical_parent_count=st.get('physical_parent_count'),exclusive_scientific_ns=st.get('exclusive_scientific_ns'),
+              science=st.get('science'),fields=list(st),npz_keys=keys,original_grids=st.get('parent_on_augmented_grids'),
+              signed_checks=st.get('signed_quadratic_checks'),original_updates=st['updates'],held_out=st.get('held_out'),
+              stored_trials=[(x['index'],len(x['trials'])) for x in st['proposals']],
+              complete_actions=[(x['index'],x['gain'],len(x['read']),x['passed']) for x in st['full']]),separators=(',',':')))
+          PY
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 270
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the actual nine-update C body and its four accumulated physical fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-nine-update-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15394913910/zip" -o "$p/parent.zip"
+          echo '3c259cbfe03c171346517feda46f847854a0284ee1fa0a9c405c9437cea2267b  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Restore the complete four additional accepted spatial arrays and their active physical points
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-thirteen-update-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15399491928/zip" -o "$p/child.zip"
+          echo '6b1c4e674da793ba129c3af19e0a8d838a8e6ff260fc8575c8745fc64a96d95c  child.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/child.zip" -d "$p"
+      - name: Read the actual spherical screw and full material-chart scientific state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-latest-spherical"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15408196371/zip" -o "$p/latest.zip"
+          echo '36b024e7bfb9bd1880c103de9b82f5cf90b681ac80908ff3aebee8cd56985ffc  latest.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/latest.zip" -d "$p"
+      - name: Restore the three real Dirichlet disk spatial updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-harmonic-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15411233184/zip" -o "$p/disk.zip"
+          echo '770607626b6838a8c6bdf60da287b82f248432fdde207970eaa7519fd8441a8e  disk.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/disk.zip" -d "$p"
+      - name: Restore the accepted two-update physical shoulder field and new diameter material labels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-twentyone-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15424335788/zip" -o "$p/parent.zip"
+          echo 'dd4f27e0b2c514651321fedaa53ebc984bb11ca6bea19ead53e3a27f187d7804  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Receive the natural three-step whole-space boost state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-current-three-boosts"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15427582207/zip" -o "$p/parent.zip"
+          echo '9782c3455774f3735c693ce5d380092e72cf6bffe519a10360537460c74a9509  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Receive the completed bipolar Green material state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-most-recent-green"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15430309579/zip" -o "$p/parent.zip"
+          echo '17573cee47a62ab491faf56b7b5e0fa9d6b169f9d718517fd085e8fd635e24fd  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Read the completed scalar-force physical positions and all six returned material rules
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-returned-normal-force"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15435794896/zip" -o "$p/parent.zip"
+          echo 'a87f4d7df18014ecdfeda267751e0b7970e185f592b71f3c6fc933b7c9364af8  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Preserve the returned original strong fields and every completed candidate observation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-partial-strong-force"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15443968600/zip" -o "$p/parent.zip"
+          echo '378254537843877eabedc5dea9ebae01a4b40af144f420a69029628070f24216  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Solve the two true tangential-force and trace systems and measure the physical sphere
+        timeout-minutes: 251
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940c_resume_the_returned_true_force_models_and_physical_observations.py "$RUNNER_TEMP/r940c-nine-update-source" "$RUNNER_TEMP/r940c-thirteen-update-source" "$RUNNER_TEMP/r940c-latest-spherical" "$RUNNER_TEMP/r940c-harmonic-source" "$RUNNER_TEMP/r940c-twentyone-source" "$RUNNER_TEMP/r940c-current-three-boosts" "$RUNNER_TEMP/r940c-most-recent-green" "$RUNNER_TEMP/r940c-returned-normal-force" "$RUNNER_TEMP/r940c-partial-strong-force" "$RUNNER_TEMP/r940c-strong-tangential-force"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940c-strong-tangential-force
+          path: ${{ runner.temp }}/r940c-strong-tangential-force
+          if-no-files-found: warn
+          retention-days: 7
