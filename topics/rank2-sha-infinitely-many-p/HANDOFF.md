@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-inert-entire-usual-group-regular-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-whole-group-every-complement-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原C整个usual辅助群点化](results/R1082-the-whole-usual-group-of-the-original-fixed-short-inert-norm-kernel-capitulates-over-a-finite-purely-regular-compositum.md)：同所有shallow good中心作even m归纳；真实低盒给coherent Φ，Y−Φ(P)因H^-0降两槽，归纳后整grid值成点；gap精确取回base Φ0。原max块≤w_C故覆盖whole Sha。保原t/global C；同域nonorthogonal dual norm仍缺，主目标未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原whole群在每个互补域均cap](results/R1082-the-entire-original-faithful-group-capitulates-on-every-complement-of-the-same-fixed-inert-circle.md)：同一个finite pure regular F，对CF每个complement D到原C，全res S_C=0、whole dual cor_D=0。真Artin重标s→s/κ与unit保point，κ^(m−1)清分母、非exceptional grid度<p−1足提取同base lift。未有独立nonzero norm；主门转到同家族source。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
