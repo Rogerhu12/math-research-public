@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-low-head-thick18-4239-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-critical-polar-h18-Z-4240-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -40,7 +40,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** [全原十五源/整重数ordinary1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)及[完整小回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保五因子/原幂/24列/16标签、全部费用与RAM身份；4170唯一33.091377805s/0成功永不播。等边所有内部子面/旧必要核皆历史，内部m/g/h/e/L等单头不得迁一般图。全部准确执行和冻结元数据保本次完整快照。
 
-**4237整𝒟=ell=0真weighted mean给全局首一2与非零H40≤40，归一必要核心降至320；整个原面仍开。** [523行完整纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-weighted-mean-global-monic-quadratic-and-forty-degree-necessary-h-cover.md)从同D的tau e/tau d²与原四mean合成WE，实际T1贡献6z²、全qU/qY/RM/e0及O_E费保；WE−4RE=−4Qy/(h−1)²，Qy常数(h−1)²旧unit，故整个本面普通支付Z−1与实际F−m，不反Λ/Bh。t=(Z−1)^−1的全图首一2保两个根/全部nil，与Qy及G(h,1+1/t)的两向倒坐标费完整；真E2的Gt短除为L0+L1t，C#仅旧D²(h−1)³。AG/BG整式度≤17/18，完整2×2 adj给原H40非零/度≤40，h3 mod7完整qt=t²+3、Gt=(t+5)qt+4t+5、H40=5；Norm只必要源，不付款它或L1。先完整h Artin≤40、全qt自由2≤80，再旧纯支持局部化/全七pure取商，接U/Θ初始自由4≤320；mκ/物理germ/位置不计此界，Θ²不删。4235十二偶↔七pure/全q²费与三奇Θ交理想、hhalf常数11/倒Z首一3均保；4230实际节点/Gram/单位/匹配、全15与全部高PN继续。七pure普通1尚未证，正整理wholeH40/qt的真正新完整有限输入，所有旧冻结尾不播。
+**4240整𝒟/ell0中的真实极式头𝒳0面新增首一h18、唯一Z与归一必要核≤72；一般原面和该条件面均仍开。** [1157行完整纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-critical-polar-head-twisted-cubic-net-and-thirty-five-position-remainders.md)从同BN/原N2保全部odd²费用得共同特征值，实际Ĉ=Camb/G与原N11/五mean投影至三次曲线三二次型；normal自配对η仅用真实五Gram/六帧旧unit。四个3minor借六个qαqβ与完整δ²升厚共同ordinary覆盖；固定七行/35个4minor保一次δ，准确仅(all35)²⊂I+(𝒟,ell,𝒳)，各图恢复实际三系数并保四剩余行，未声称位置有限/空。完整N2+𝒳给二次PX/QX、固定4×4 adj原源，h18首项32768；4237同weighted mean合成Z(A_X Z+hB_X)，固定9×9 adj与完整mod7互素支付A_X，只在此条件面全图唯一Z=−hB_X/A_X。先整个h18/nil，再已付支持及全七pure/qt回填，添qU/Θ²初始≤72，mκ/germ/实际位置外保。一般Jell仍沿4237真weighted mean给Z−1/F−m、全根qt2/H40≤40及原80/320必要核；4235十二偶↔七pure/三奇Θ费、全15/高PN保。新wholeH40/qt七pure、全14列、唯一S² FIRST源码正补完整原17返回，尚未登记/执行。𝒳未付一般unit，所有旧失败尾不播。
 
 **4176一般311的首均值/曲率共同零面已普通排除。** [完整32F²原终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)给1∈(I311,mraw,p)，仅付共同理想：mraw0中p、p0中mraw；不付单头全图逆。原全部even/odd/射影/κE2−4b(PB−PC)=32F²及finite替换/∞/nil费用保正文与本次完整open快照，独立于4170成功且不重播。两整面及一般311仍按各自原源继续。
 

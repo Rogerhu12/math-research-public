@@ -172,3 +172,9 @@
 - 新D为真实三头2minor理想(p²,pq,q²−tp)，不是此前原I已付款。完整free3表与q³/(p,q)³费用保；R5三乘积和χ²头不倒k3。原B4(c2)−B4(0)=−pc2/ell与Cb全四次差给真实R5有限差，核心Θ5不含χ/X/Y/t；(Ap+Bq)³完整显示D乘子，故只Θ5³普通返，不删nil或擅称非零。
 - 同p=q核心b列不含c2，真P6完整Taylor给4βP6=t²+C6，原P7全两根norm有字面源。旧三高P三生成接首一t²得core6，三循环商层给整个D≤18生成；查询支持仅在Artin底环后给长度界。仅t开图ε=q/t²，Y*=Y0+εh0+ε²h0h0′，ε³有D源，完整有限几何逆返P7/P8双向恢复X/Y。raw头乘积差、β/ell/Ev、b/K双self/N/全mean和实际γ6−χm3费用全保。
 - 4238 mainad45eba566ad4225a22ba528511dc9a85a330298/11:15:26.098282，run46634626768/job142597765114；1次NFF立即pull--rebase再推，末真read8430d3174753d96e08278bb0c6fb24c8a77ce303/11:15:24.217400，根7995ed4/题5fbd905不变，题198038280B。私库10:50真readba3a1455…/QUEUE准确；11:16exec仍无法建进程，按根17续。新H40/qt七pure FIRST代码/全原定义未执行；311真实epsilon/Xi0与strictsum2全部残源继续，旧尾不播，普通ISP未完成。
+
+2026-12-01 19:57 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4240 canonical82fb5d6efcf86eac28f4591acbe02a1a30d58bff，34842B/1157/SHA6e8e05dc41d153bd1e94ec942f9cedb47aa41bc6889d3f59d033f38ad9fe2ef5。root原808全文及新增§13–13.4全静读手核，完整BN五坐标、N2 odd²、Ĉ尺度、七位置行/全mean、四图平方升厚、两二次adj/h18和9×9互素Z恢复均核；0数学/import/AST/pilot，新旧FIRST均未执行。
+- 只在J_X=I+(𝒟,ell,𝒳)。原𝒳/m²=Xi−RM+anqU/2全定义差；真实N2与已付p给lambda1−LambdaN，未反m−F−z。原K/五Gram/六帧给eta普通单位，三二次型全投影误差在J_X+(delta)；四3minor用六二次乘积/eta²源与B²升厚共同覆盖。全部35行列式只pair-products入J_X，(47)(48)保一次delta，原N11/五mean及有序∞全部留。
+- 同N2与Xi给PX/QX普通二次，固定4列adj与h18头32768；全模7另证非零，不选根。真实Qy再给Z(A_X Z+hB_X)，A/B完整两短除mod7与固定9×9adj产生常数Delta0及A_X普通逆；仅同J_X唯一Z。全h18/nil后实际支持及七pure/qt回填，再qU/Θ²≤72；mκ/germ/位置外保，不冒原图有限/空。新QBC/W/N4/N5仍继续且未计入结论。
+- 前4239 main89d0bfe97d5c91fad29ec7c5d775e5a6bda5f056/11:23:16.385392，run46635885364/job142602138446，2次NFF立即pull--rebase再推；末真read57e5d2b3f32a01f3e98327a6b256482a2f5b1bfd，根7995ed4/题5fbd905不变，题198109638B。私库run46637837393/job142608927169实际11:35:13.662307/read0f621959a6241b43152f09e2551df80c45ce7155，根未变/QUEUE准确，未写其内容。11:50exec仍失效按根17续。strictsum2整低头厚层新普通1已收待全文核；新H40七源FIRST完整原尾静读中，未注册执行；ISP未完成。
