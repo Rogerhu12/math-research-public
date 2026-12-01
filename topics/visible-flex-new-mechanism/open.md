@@ -94,6 +94,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [真二阶极系数与局部5核正配对](results/R935-a-signed-quadratic-pole-coefficient-and-a-resonant-cap-with-positive-two-three-five-work.md)：H106整区A3>0给H3ground，H2=3/8 H3+5/8(−∂²+1)>0；平方源正Green推出三ray W2-k2极齐次系数非零。显式环κ=−1的5核完整2–3–5积分内>6.2/外尾<6，光滑化保横截/其余≤88gap/Hess<2；还须完整远帽匹配。
 
+- [H120无条件全六阶厚闭输入](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md)：中央W2真极系数+完整2–3–5正配对，经三真实matching保3/13/5、两detuned宽同work符号与单pole同侧过零，再保谱解析化得实际固定g W1–6。全初reach>.1D/短时独像非零；未证宏幅、收敛级数或固定非零载g精化，后续新实算绑定各ε独立g。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

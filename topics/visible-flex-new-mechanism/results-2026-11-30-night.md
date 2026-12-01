@@ -644,3 +644,5 @@
 - [安装两真芯后的7真实更新与新g](notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md)：两幅保、Gram/工作厚严重未合。
 
 - [真实W2极系数与局部三模正积分](results/R935-a-signed-quadratic-pole-coefficient-and-a-resonant-cap-with-positive-two-three-five-work.md)：远帽匹配前置严格条件。
+
+- [无条件厚解析同g完整六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md)：仍需非零固定载精化与宏延拓。
