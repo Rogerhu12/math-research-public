@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **全部真实Robert导数的纯分歧、零单导数与原子集平方条件**：[R1661](results/R1661-all-support-transverse-Robert-derivatives-zero-singles-and-square-paths.md)证明原任意方自由满导子K_C在每个所含素数的整个局部类均为纯transverse：完整导数剩余的指数含p，其余当地未歧次数素p，唯一驯p塔的Art(i)=1。原b_i=0于是强迫K_i=0全域，二导数的d_i z仍保。所有原子集满足同一带符号加权行及相邻本位平方式；原η端点使|B|奇时每条排列必有零边、至少|B|条不同零边，偶数无零路径则终值是指定平方比。没有证明原B存在无零路径。
+
 - **原简单极完整Cartier读取与同一fixed-P对数源返回**：[R1660](results/R1660-original-simple-pole-Cartier-reader-actual-Xi-kernel-and-complete-weighted-boundaries.md)把同一actual简单极的第p个jet写成deg≤p多项式W₁的全SS值/导数、H₀两项及完整Hodge卷积，直接代入R1651的a₋₁W+a₋₂W′。真实ΞΩ/12=zS/A在全曲线上满足完整Cartier核，保全部原Hecke标记；有极W±则保共同CM留数c_CM和负块唯一cusp槽。两测试首Cartier精确为(c_CM^(1/p)/2)dlogG²+3k₂,₀^(1/p)db，第二次回同一原fixed-P analytic源；先乘ν的db项及全Ob/𝓜限制未删。
 
 - **同一共同辅助素数与原全支撑差类的完整二导数表示**：[R1659](results/R1659-one-common-auxiliary-prime-and-full-double-derivatives-for-the-original-strict-classes.md)在原s4秩一支以联合V^{1+|I₀|}的真实Chebotarev选一个q∉N，原全部零指标i同时有b_(i,Kq)≠0。完整Rubin普适格/Hilbert90下降保原pfqi、全部m₀及ζ方向，二导数用J²正投影给准确finite–singular递推。减c_iKq消辅助q惯性，再减d_i z校完整p值，得到原每个零指标的唯一严格类，包括b(i)=∞；(D4)遂表示整个原η−z。没有从辅助q造新分母、假二导数有限部分为零或推出Serre排除。

@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1661](results/R1661-all-support-transverse-Robert-derivatives-zero-singles-and-square-paths.md)证明原任意方自由满导子K_C在每个所含素数的整个局部类均为纯transverse：完整导数剩余的指数含p，其余当地未歧次数素p，唯一驯p塔的Art(i)=1。原b_i=0于是强迫K_i=0全域，二导数的d_i z仍保。所有原子集满足同一带符号加权行及相邻本位平方式；原η端点使|B|奇时每条排列必有零边、至少|B|条不同零边，偶数无零路径则终值是指定平方比。没有证明原B存在无零路径。
+
 [R1659](results/R1659-one-common-auxiliary-prime-and-full-double-derivatives-for-the-original-strict-classes.md)在原s4秩一支以联合V^{1+|I₀|}的真实Chebotarev选一个q∉N，原全部零指标i同时有b_(i,Kq)≠0。完整Rubin普适格/Hilbert90下降保原pfqi、全部m₀及ζ方向，二导数用J²正投影给准确finite–singular递推。减c_iKq消辅助q惯性，再减d_i z校完整p值，得到原每个零指标的唯一严格类，包括b(i)=∞；(D4)遂表示整个原η−z。没有从辅助q造新分母、假二导数有限部分为零或推出Serre排除。
 
 [R1658](results/R1658-original-integral-Robert-tower-and-higher-single-prime-generators.md)用原满导子Robert范数塔和只在G_Dn等变的同一整A，corestriction得到相容Z_n=λ∞δ_nW，不反除任何p度数。原ℓ上n≤v_p(ℓ+1)的导数保完整Fr平方，p-finite恰2bℓ≥n。若0<bℓ<∞，n=bℓ+1校p后真阶p，并经V₁真实包含反降生成原单素零指标残类；2bℓ≤jℓ时得全部层的整生成元。bℓ=∞仍不由此单导数覆盖，未从表示或类群大小推出原支不存在。
