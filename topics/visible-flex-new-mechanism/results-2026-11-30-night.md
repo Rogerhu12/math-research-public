@@ -292,3 +292,5 @@
 - [两真实闭纬材料面的完整SE3姿态、六重中体嵌入和像矩](results/R935-the-complete-latitude-pose-on-two-frozen-material-spheres.md)：全源同g续算。
 
 - [整转实际45与新的两手材幅、独立像差下界](notes/2026-12-01-r938-forty-five-retained-translating-sphere-changes-on-the-four-principal-stencils.md)：终态仍有全度量和法管缺口。
+
+- [真实28两端达到同g所必需的一阶空间改变量](results/R938-a-necessary-change-in-the-two-physical-endpoint-tangents-of-the-contracted-coherent-motion.md)：严格>.147，基于原已付有向结果。
