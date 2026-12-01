@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-ss-three-linear-weight-critical-readout-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-ss-true-frobenius-logarithm-truncation-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-ss-three-linear-weight-critical-readout](results/R1082-three-mixed-gaussian-critical-values-of-linear-weight-read-the-first-digit-at-weight-p-squared.md)：原h_q/p²及C₂/p²首位已化为K₂_(3p−1)+2B_pK_(2p−1)+B_p²h_p的精确全和，即三条O(p)权CM真临界值；未知坐标纯p项全消、两极项保留，非零仍欠。 正文8c2451c881dec8a9a09e4d788bd8707cf267a2cc；执行端不可用期间依根8/17以Contents小文本发表。
+[original-ss-true-frobenius-logarithm-truncation](results/R1082-a-frobenius-expansion-of-the-original-lemniscatic-logarithm-up-to-its-first-nonintegral-degree.md)：原z(t)的全p²以下整截断精确=A(P)+a(1/(2t^p)−S(t^p)) modp；Wilson付唯一carry尺度及真正二挠平移符号，p²项首次非整。保作原高阶读数工具，非非零结论。 正文62fb4eead1d6b1492b4a7945f4bdee18271d59fe；执行端不可用期间依根8/17以Contents小文本发表。
