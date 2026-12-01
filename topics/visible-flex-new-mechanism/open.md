@@ -108,6 +108,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [双材钟真2](notes/2026-12-01-r938-two-spatial-changes-at-the-upper-and-lower-temporal-gram-witnesses.md)：46691928131/15516740434，接3后2保87试、新1724908893252ns，clock2f8a2d6a…/XYZ0bb73e61…；η.987236884/κτ1.780857666/球1.746244028，严材>.3D而像0。球峰geometric .65860468对应physical .65947649，各时钟区别保留；从这组实际两数组接续。
 
+- [H85严格全首相排除](results/R935-a-strictly-negative-fifth-work-at-every-first-phase-of-the-compatible-quartic-threefold-construction.md)：指定quartic、σ3296634927235203/4503599627370496、真兼容q*及同equivariant高阶规范及其三重/刚体低阶代表，真W0/Wπ/2均<−1.73，经已刊H79凸组合作全部首相第五阻碍。官15515287071/10672181602548ns；只排该第四jet的第五延拓，未排其他齐次自由/初速/材料/一般C²与1e−6近似，继续新octic真实输入。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

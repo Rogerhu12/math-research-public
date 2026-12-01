@@ -114,3 +114,16 @@ fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/tempor
 根全文核fdaa91note和job142801387456两次真实retained/末RESULT：源bcc9ccdb1533bc0dbaa02886fb95e198e544a1dc，true2/trials87/new1724908893252ns；clock2f8a2d6a5318eb01ddcef81621e236cb0d5854cacd0fc7d6cbd0f732d8164a4c、XYZ0bb73e619e1d67dc897719e17b6ba749210f93f53c17bcf45b35879040aa1b6a。第二末η.9872368842861063@geo.9574756833395314/κτ1.7808576655837682@.6750247665241869/ball1.7462440282962148@geo.6586046818487112、physical.6594764857443329/minλ.3235191321138901；不混几何和真实时间。
 
 末严材1302128926805521/4503599627370496、整初D431093894299819/448600744132608、material_proved true，但本独立有理支image_lower0/image_proved false；不移植Cubic真3的新像证。完整上/下时间交换记录在官档，没凭stdout补未印上界。官15516740434/173424B/SHA50a2950f8433f63c525e7ebfa56530245135e1b4579590b6831fcf62d974ec0d在17:10:27上传，前真3原费/两denominator/参考g保原档。
+
+
+## 2026-12-01 — H85实际两第五功全负及指定quartic全首相排除
+
+<!-- reviewed-publication-key: r935-a-strict-fifth-order-obstruction-at-every-phase-of-the-specified-thick-quartic-construction -->
+
+根全文读1c0774完整定理，并实际核job142701593429：run46664209280/heade58df106b539ba5de0349c9e652817a4475ef646；新五节点15/256,−15/256,0,15/512,−15/512有向值各印，真实q*与−q*插值得W0∈[−1757822890391266551/288230376151711744,−7987355359680570623/4611686018427387904]、Wπ/2∈[−14217140647705029269/2305843009213693952,−16576982995548269809/9223372036854775808]，actual signs[-1,−1]。
+
+根只读取既有H79全首相证明作为应用依据，未重做它：固定同线性meridian逆/rigid gauge/高阶fundamental零规范，W5 co-rotated real=W0cos²α+Wπ/2sin²α；两真上端均<−173/100，单位全相不可能零，幅r>0乘r5。它排指定第四jet的第五解，不能推广到独立未规范的高阶齐次自由、其他首速/σ/径型、一般C²时间族或给1e−6数值排除。此quartic真中体厚度与octic H92/H95状态严格分开。
+
+三interval Newton真ground收缩、新386阶极响应残差与五node原档保留，旧22个逆的窄schedule11真常数直接复用不重算。末新费10672181602548ns实际FINAL印；原918351665804ns另账。官15515287071/31676B/SHAeecc0c17402753ffeabfca778d22f016433942a18c276456225fdac80ae80efe于17:12:29上传，run17:12:31success。限定子问题已闭，下一实际octic primary/cubic/有限实体继续。
+
+尚未stage的最终385f0733逐字保原1c0774、只插低阶核代表段，根核prefix/suffix完全相同并全读新证。F(v)=LX+Σ1..4 Uj(v)在每条二维首速射线Gram无≤4项，故多项式恒无这些项；逐阶v(t)=tw+t²w2+t³w3+t⁴w4和时变欧氏刚体吸收所有所述fundamental/rigid自由。grade5只留E5(w)，新增第五位置是linearized range，stress不变。若存在其他独立齐次核仍不覆盖，不把已知两维fundamental假装全核。
