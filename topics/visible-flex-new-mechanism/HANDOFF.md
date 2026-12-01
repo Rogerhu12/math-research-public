@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:23:17 UTC / 591e12c46a809324eab4af9bcf6f68be94b84ea3**。
-私库最近实际终端 pull 为 **2026-12-01 17:23:17 UTC / 5960d32a5a7c3ee9410b90a20e69297603bc89aa**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:23:22 UTC / b430aa1ffe2d5ecab29183d2b95da2252c973a64**。
+私库最近实际终端 pull 为 **2026-12-01 17:23:22 UTC / 465cca1e16283fea5edc20f9c38d330c774a16e6**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -67,7 +67,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [螺旋剪切又真11](notes/2026-12-01-r938-eleven-physical-shear-updates-on-the-repaired-seven-change-helical-shell.md) 46674411965 attempt2/15505792434，11/168/36，新568416703527ns，maps64c587ad…；η1.079296/κτ1.867525/球1.795127，下谱.267479。整D上431093894299819/448600744132608、严材≥.3D、两真像证各1/524288保；旧7全q/费原note，列表异常5745983ns只读补。τ.097，全g/厚继续。
 
-[cubic又真23/双材钟真3](notes/2026-12-01-r938-twenty-three-changes-after-the-cubic-endpoint-support-and-curvature-return.md) cubic46679476643/15509296605，23/114/27、新1959964826317ns、q9b8e8e7e…；η1.031128/κτ1.769050/球1.863201，严材≥.3D，深.085596<.0886故像下0；两有限面积均短约15%。独立双材15505762017真3/1510566177026ns及clock/XYZ保原note；分别接真全场。
+[cubic真3/双钟原3](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md) cubic46696736525/15514922143，接23后真3/216/36，新806800850700ns、q0779dd1e…；η1.025300/κτ1.767164/球1.860762。467真标/906有向闭面给δE> .0098，严材>.3D同实体成立；g/厚仍开。原23/独立双钟3及各费保原note，两支不混。
 
 
 ## 持续工作

@@ -102,6 +102,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H97真近核](results/R935-a-uniformly-small-metric-derivative-from-the-thirteenth-mode-and-its-coupled-finite-spatial-correction.md)：原octic真even index1单位L2模构造完整XYZ，δG=δF=0、δE=2λρu cos(13p)/169；全极光滑，真整盒E/ρ/u粗有理界给相对一阶op<8.9e−7。有限s²Gram仍大，新增t·s和s²全XYZ二阶响应/独立真幅钟，原高场/已付W20不删，不把微分阈值当有限族达标。
 
+- [Cubic真3同场两严幅](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md)：q0779dd1e…，906整数有向面/467真标/边和0，真源及伙伴误差全扣，终点凸深对初443/5000给δE> .0098；同两真材标弦给δmat>.3D。此前旧内fan单独为0，新面链完成；η1.025300/κτ1.767164/球1.860762仍败，继续同一真实体。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
