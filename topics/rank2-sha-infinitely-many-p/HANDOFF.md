@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-earlier-hall-zeros-genuine-higher-depth-descent-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-true-deep-derivative-exact-glued-point-threshold-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原Hall早零角迫真实高层深度下降](results/R1082-earlier-zero-hall-components-lower-the-actual-higher-mixed-depths-and-price-the-glued-point.md)：same W_a，≥e−(w−b−Z)−Z_h条方向normalized高层depth≤w−b−Z_<h；全point norm旧z成本恰missing数差。真实glued Q_h local阶=e(a−h)+b+m_h，不能换单独eigenpoint。terminal C_x仅经指定F同原C0识别，原usual头来源仍缺。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[真深导数迫glued首值unit与精确点槽阈值](results/R1082-the-true-divided-deep-derivative-fixes-the-glued-finite-reading-and-the-exact-pointification-threshold.md)：k_t真global z阶=t-singular阶w，Dτv primitive使299中b=0。真全精度横截B在L_h前eh−m_h槽由显式actual P_h表示，(τ−1)P_h=(p^h/D_h1)Q_h；以后WC精确阶且属Div。保terminal/original经F运输区别，原usual目标仍未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
