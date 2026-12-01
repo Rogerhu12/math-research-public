@@ -40,7 +40,7 @@ H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open
 [B1稳定真1](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 46573662390：η.046135/κτ.981045、材仅.026737×sampleD。46582365525大种0接受、材.348159但g/κ/球皆败；原q/费用均在note，支分列。
 
 
-B1 Gaussian46587462699已保存档15457776941/48664B，末print误把flush传json致failure，原summary/费待纯reader，不重算。新三件5a1b1c81接真实已存状态：全物理高度帽反旋/率与二型区间/全XYZ和真实体积惯量；旧付费summary短job独立并行。全g/双球/材宏继续。
+[B1 Gaussian实返](notes/2026-12-01-r940b-the-saved-gaussian-trajectory-and-its-post-save-console-failure.md) 46587462699保存后print失败；reader142453805008科学0，原311856098531ns/15457776941。8种中7保2探索/0接受，η.719313/κτ2.033747/球+.735444、材.092543×sampleD。步加密差不授流的连续误差。
 
 
 [B0真实源与整材弯曲](notes/2026-12-01-r940b-large-material-rotations-and-whole-space-motions-on-the-first-trajectory.md) 原46586296460/15459006910/1710905442748ns，0空间0材料；大种[25,0,1]幅.309942×sampleD但η33.499，稳定材.008410。五件e175459c直接恢复全部q/centers：二维全球u、真圆弯/轴spin及完整六迹，真实端弦解析sinc；再按实际Gram/曲率/双球峰修XYZ三宽Hermite。稳定与大种分列，端点锁只锁位置。mesh/winding初D仍条件于独立全reach及节点误差，未授新资格。
