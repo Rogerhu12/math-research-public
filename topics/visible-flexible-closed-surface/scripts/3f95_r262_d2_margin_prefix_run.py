@@ -2,6 +2,7 @@
 import argparse
 import importlib.util
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -17,9 +18,15 @@ B = P.B
 def prove(source, out):
     out.mkdir(parents=True, exist_ok=True)
     field = out / "field"
-    subprocess.run(["node", str(source / "3f95_r262_d2_margin_prefix_export.cjs"), str(field)], check=True)
+    registered = os.environ.get("R262_REGISTERED_MATERIAL_MARGIN") == "1"
+    writer = ("3f95_r262_d2_portable_margin_prefix.cjs" if registered
+              else "3f95_r262_d2_margin_prefix_export.cjs")
+    subprocess.run(["node", str(source / writer), str(field)], check=True)
     meta = json.loads((field / "identity.json").read_text())
     identity = meta["sha256"]
+    if registered and (identity != "9ac327348a5202ed7e4d8b4f9da5cd5fdc16b34e10a05f955d6578b3f2ce2b3e"
+                       or meta["parent_coefficient_sha256"] != "0794feadba4ff5329b44aac1698a2b74bee83e206838422fbf2ca7a612591f1e"):
+        raise RuntimeError("registered prefix or complete parent differs")
     cover = source / "3f95_r262_d2_planar_band_cover.py"
     reports = {}
     for mode, partitions in (
