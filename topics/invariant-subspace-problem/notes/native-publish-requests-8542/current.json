@@ -21,7 +21,7 @@
   "logLines": [
     "4251登记完整629行：全射影β、全部二次位置因子和五conic平坦闭包在A1模3全空；有限β/β∞两类边界、全局尾行左逆与3200正清全部手写复核。",
     "42个Segre变量的完整三次源/85次Macaulay只作有限定义，h=det(CCᵀ)由QQ Gram保证h(1)≠0；adj普通乘子与实际BN非零向量返回h=I+δ项、h²∈J，全厚保。没有大矩阵执行或新有限支撑空性断言。",
-    "自身纯文本publisher修回原唯一workflow路径，删除误加的重复文件而保留历史；4250曾触发两元数据发布run，无数学步骤。每次actual pull读两README差异/提交号写H，NFF立即pull--rebase循环。",
+    "自身publisher修回原唯一workflow路径；误触发的重复纯文本4250 run46664739424长期queued、4251 run46667967330 pending，临时仅本发布并发组cancel-in-progress替换两未执行元数据run，原证明/hash不变。无数学重播；每次actual pull规则号写H，NFF立即rebase。",
     "4250于14:26:25真推efc89da732662c2438589ebffcb60deb8cddcaf8，四次actual pull、两次NFF即时rebase后第三推成功，最后read576036642f96c77d94f8ab805959ea662aff8329；全部数学步骤跳过。私库14:24:27真pull/read54125a9e…，根/QUEUE准确/clean，未写私库main。"
   ],
   "files": [
@@ -35,5 +35,14 @@
       "blob": "3fa543668567c1032f0c7f2bd844d558a80e0a49",
       "sha256": "656056f5121f75a713f15b5b647032b0fc95d874695ef04e57b17608e8e58c30"
     }
-  ]
+  ],
+  "textPublicationQueueRecovery": {
+    "reason": "Cancel queued duplicate text-only 4250 and still-pending 4251 before execution; republish unchanged complete proof exactly once to main.",
+    "replacesMetadataRuns": [
+      46664739424,
+      46667967330
+    ],
+    "mathematicalExecutions": 0,
+    "proofUnchanged": true
+  }
 }

@@ -9,7 +9,7 @@ permissions:
   actions: read
 concurrency:
   group: isp-8542-native-one-conclusion-publication
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   publish:
     if: github.run_attempt == 1
