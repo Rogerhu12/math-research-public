@@ -58,4 +58,4 @@ root完整N源35126caf、tensor db059598、证明complete-moving-initial-Gram-no
 
 最近真双pull：2026-12-01 21:58:57 UTC，run46753877294公0e1280fe12256b098b90e24359a2420195b7844d，私a8b9484c3f6c1c5b0afae3b29fb6e934f8754967；三README无差异/QUEUE本会话进行中，回执3d79e275已读。22:58:57已超一小时：宿主失效、无本组runner、他组job>20，未能真pull，明确欠账。API读取不代pull，首执行入口立即补；19:15→20:16私pull约一分钟漏时亦已记。
 
-22:58实际API核已读blob：公根7995ed481ede27c17bd5bc67b80604612403a328；题0fcd0958b4c11d310601a8add083087d6c038b90（23:37仍相同）；私根ed9da425aff9f33396e31bb43abfdf086c20f3f7。QUEUE blob30e8d04f57806e2eaf30fc5f6c79c365e4e9b592正确。恢复保护原场/失败/patch、立即持久数值断点，普通逐结论推并交缺失包，继续全部原门。
+22:58实际API核已读blob：公根7995ed481ede27c17bd5bc67b80604612403a328；题0fcd0958b4c11d310601a8add083087d6c038b90（本轮API复读仍相同）；私根ed9da425aff9f33396e31bb43abfdf086c20f3f7。QUEUE blob30e8d04f57806e2eaf30fc5f6c79c365e4e9b592正确。恢复保护原场/失败/patch、立即持久数值断点，普通逐结论推并交缺失包，继续全部原门。
