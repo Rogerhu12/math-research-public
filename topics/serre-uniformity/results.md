@@ -50,7 +50,7 @@
 
 - **浅同余实际分歧格与全部whole首位**：[R1715](results/R1715-original-ramified-period-lattice-and-all-shallow-whole-Bockstein-rows.md)在vη=vS_p=1的原活跃因子，H=z^h+pU为Eisenstein，真实Iχ=z^jR，M_sat=R(Y,−X)及全部h个整whole基可显式读取。含t=l=1的顶行在P3和固定有限例外外Abel非恒零，但不排指定根。首p总行Nχ=F_</p−[ŪF̄_>]_<h保真正乘法进位；全h项须Nχ+δDχ=0且δ为同一原Fp数字。Iχ=0及Dχ=0支保留；h1且Dχ非零时该因子单独总能配δ，需其它真实失配。
 
-- **原CM解析秩一、调节子与全分母共同标量**：[R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)采用明确标注的新预印本WXX2611.29641v1秩一全BSD；BH经小圆/函数方程/Cauchy给L′≪D^(3/8+ε)，故Sha·C·Reg≪D^(7/8+ε)。固定A二次点Northcott只在秩一给Reg正下界，D_F≤p^(16/7−δ)时排Sha[p]；同一β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]的有向有限域式。反向P_A真生成元给r²Sha_A C_A≪D_A^(7/8+ε)，故D_A≤r^(16/7−δ)迫解析秩≥2。所有高秩和全定位零支保留。
+- **原CM条件性秩一窗、调节子与全分母共同标量**：[R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)的BH小圆导数界L′≪D^(3/8+ε)、秩一Northcott下界及本原P_A生成元性已证；Sha·C·Reg≪D^(7/8+ε)和两个16/7增长窗须额外假设完整秩一(BSD1)。WXX2611.29641新来源在库无完整证明，不能作为无条件输入。独立在解析秩一且Sha(E_F)[p]=0分支，原β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]有向式。高秩、全部定位零以及未付(BSD1)支均保留。
 
 - **原最小变形环与准确CM同余理想**：[R1714](results/R1714-original-minimal-deformation-ring-and-exact-CM-congruence-ideal.md)逐付CDT强可容许/全局假设及原2/3/p有限型，双向保full H₆图和真实one-p Lie槽，再以同good迹元组及p进闭性得R_min,τ≅A_χ整同构。本位W[[B]]真切线恰整BK线，ε_K全局项由h_K=1消；余切双对偶遂为1713全挠群。原A_χ=W[q]/f，f′(0)W=ηW，故ηW=S_pW，p|η⇔G_new=0⇔G_d=0。此为原深度的等式，仍不把指定L_y当任意本原元。
 

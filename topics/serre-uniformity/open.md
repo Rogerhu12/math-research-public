@@ -34,7 +34,7 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [R1716](results/R1716-original-three-Bernardi-heights-exact-depth-two-s-and-flex-regulator.md)在原s=v_p(c)>0，按同一全域迹平均四个真flex点，逐位付N的¼log_p B、2/3常数及其余零项；真二挠σ盘给H₀=¼log_p B−a_F/(36x_F²)−2b_F/(45x_F³)+O(p^(4s))。于是H_A−H_F−H₀=a/(36x_A²)+4b/(45x_A³)+O(p^(4s))恰深2s，三个真实Bernardi值不能全零。若两原值全零，Q₈使真四方向Gram=H₀I₄非退化；各既定短式的规范不混，未推完幂矛盾。
 
-[R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)采用明确标注的新预印本WXX2611.29641v1秩一全BSD；BH经小圆/函数方程/Cauchy给L′≪D^(3/8+ε)，故Sha·C·Reg≪D^(7/8+ε)。固定A二次点Northcott只在秩一给Reg正下界，D_F≤p^(16/7−δ)时排Sha[p]；同一β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]的有向有限域式。反向P_A真生成元给r²Sha_A C_A≪D_A^(7/8+ε)，故D_A≤r^(16/7−δ)迫解析秩≥2。所有高秩和全定位零支保留。
+[R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)的BH小圆导数界L′≪D^(3/8+ε)、秩一Northcott下界及本原P_A生成元性已证；Sha·C·Reg≪D^(7/8+ε)和两个16/7增长窗须额外假设完整秩一(BSD1)。WXX2611.29641新来源在库无完整证明，不能作为无条件输入。独立在解析秩一且Sha(E_F)[p]=0分支，原β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]有向式。高秩、全部定位零以及未付(BSD1)支均保留。
 
 [R1711](results/R1711-original-two-Mobius-points-local-height-identity-and-Bernardi-depth-three-s.md)付两原点的全有限位高度差：仅i|Z贡献pm_i logi/4，其余含2/3/d/p精确相消。真泛高度除子Λ/2−C/4在Pic⊗Q为3B₀，得hat h_F(P_F)=r²hat h(G)/4+O_d(1)。固定各自原短式的半Bernardi规范下，s=v_p(c)>0时H_A−H_F=¼log_p B_r+b/(20x_A³)+O(p^(4s))，非分母首差恰深3s；相等须v_p(log_p|Z|)=3s−1及所列首位。s0仅用准确差式，等深相消支保留。
 
@@ -42,7 +42,7 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 R1709 已付反向P_A对所有独立充分大r,p整本原且有理挠零。真Hessian恰±rG，2hat h(P_A)=r²hat h(G)+O；大/小素除点先迫n|radZ²，再由原G约化阶r使n≥r/2，奇重分母高度矛盾排n>1。无r/p窗，另一扭β_F指定局部仍待。
 
-R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与本位首层、精确实高度和两项分开的质量预算，完整定义及限制均见原文和逐字前态。r=p的空筛、普通p偶深、s0和全部loc零不删。R1707的中心非零增长界已由1712续分秩一；更高秩支仍留。
+R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与本位首层、精确实高度和两项分开的质量预算，完整定义及限制均见原文和逐字前态。r=p的空筛、普通p偶深、s0和全部loc零不删。R1712只有在额外(BSD1)下才把R1707中心零支续分秩一；更高秩及未付(BSD1)支仍留。
 
 ## 原最低型和完整整格
 
