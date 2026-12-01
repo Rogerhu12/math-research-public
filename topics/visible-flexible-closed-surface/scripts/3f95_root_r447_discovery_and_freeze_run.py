@@ -7,6 +7,7 @@ subsequent levels retain its literal initial first form and physical parent.
 import argparse
 from collections import deque
 import json
+import math
 import os
 from pathlib import Path
 import subprocess
@@ -72,7 +73,8 @@ class Run(P.Run):
                 stage=str(row.get('stage',''))
                 if stage in ('actual-corotating-all-couplings-fixture',
                              'actual-compact-edge-nonempty-physical-fixture',
-                             'actual-free-initial-complete-metric-fixture'):
+                             'actual-free-initial-complete-metric-fixture',
+                             'actual-separate-frozen-candidate-round-trip'):
                     fixture_receipts[stage]=row
                 if stage=='actual-registered-family-zero-complete-fixture':
                     self.last_zero=row['observation']
@@ -89,7 +91,8 @@ class Run(P.Run):
                                'factorized-literal-complete-periodic-normal',
                                'actual-corotating-all-couplings-fixture',
                                'actual-compact-edge-nonempty-physical-fixture',
-                               'actual-free-initial-complete-metric-fixture'):
+                               'actual-free-initial-complete-metric-fixture',
+                             'actual-separate-frozen-candidate-round-trip'):
                     self.publish('Actual complete computation '+stage+' in '+label,row)
                 elif stage=='actual-complete-periodic-normal-assembly' and time.monotonic()-last_assembly>180:
                     self.publish('Actual full matrix assembly in '+label,row)
@@ -105,17 +108,21 @@ class Run(P.Run):
         self.child=None
         if code==0 and '--physical-fixture' in argv:
             discovering='--discover-common-metric' in argv
-            required=({'actual-free-initial-complete-metric-fixture'} if discovering else
+            required=({'actual-free-initial-complete-metric-fixture',
+                       'actual-separate-frozen-candidate-round-trip'} if discovering else
                       {'actual-corotating-all-couplings-fixture',
                        'actual-compact-edge-nonempty-physical-fixture'})
             if set(fixture_receipts)!=required:
                 raise ArithmeticError('missing actual complete physical fixture receipts')
             for row in fixture_receipts.values():
-                if discovering:
+                if discovering and row.get('stage')=='actual-free-initial-complete-metric-fixture':
                     for key in ('production_pricing','separate_frozen_fixture',
                                 'KKT_direction_difference','full_difference_H_vs_direct_physical_rows'):
                         if key not in row:
                             raise ArithmeticError('incomplete paired-discovery fixture')
+                elif discovering:
+                    if not row.get('literal_warm_archive_checked') or row.get('phase_zero_fixed_tangent_signal',0.)<=1e-8:
+                        raise ArithmeticError('frozen candidate fixed first form or archive round-trip failed')
                 elif 'per_phase_reference_material_KKT' not in json.dumps(row):
                     raise ArithmeticError('missing complete compact/corotating material KKT fixture')
         if report:
@@ -190,9 +197,11 @@ class Run(P.Run):
         frozen_source=source/'3f95_r262_frozen_discovery_family.py'
         frozen=module('3f95_r262_frozen_discovery_family').load_family(
             factory,previous,reference,parent,parent,reference)
+        frozen_material=frozen.space.material(frozen.controls)
         self.publish('Freeze actual common-metric discovery candidate',dict(
             actual_discovery_archive=self.field(previous),new_metric=frozen.original.metric_id,
             definition=frozen.original.definition,physical=frozen.physical,
+            actual_frozen_material=frozen_material,
             identity=frozen.identity,
             old_fixed_metric_claim=False,
             subsequent_target_is_immutable=True,subsequent_residual_is_Ih_minus_fixed_g=True,
@@ -211,7 +220,9 @@ class Run(P.Run):
         restoration=(zero['K']>=2.7118 or zero['diameter_sample']>=3.6875
             or zero['support']<=.373 or zero['offset']>=1.8 or zero['rho_min']<=.40
             or zero.get('normal_pose_max_debt',0.)>1e-8
-            or zero.get('coorientation_max_debt',0.)>1e-8)
+            or zero.get('coorientation_max_debt',0.)>1e-10
+            or not math.isfinite(frozen_material['material_lower'])
+            or frozen_material['material_lower']<=.18463)
         if restoration:
             fixed.append('--feasibility-restoration')
         self.publish('Actual frozen input geometry selects subsequent fixed solver',dict(
