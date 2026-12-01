@@ -614,3 +614,10 @@
 - 真T₂平移交换P_O/P_T，差−(y/x)^p/β必须保；搬原点后的canonical log<3p仍回P_T。原Robert函数、整数norm权、κχ与二商Weil根全部一起运输，原整低多项式零时新两行自动零。
 - 完整边界存notes，结束裸反序路线免重做，不占R1779排除编号。4803旧p不重筛、B(e,e)不代指定交叉配对；global继续新的实际约束。
 - root亲核两反序系数、primitive ODE/极/符号及Robert除子常数；O1全格ordinary与残数化、O2新互补Hilbert角完整稿继续接入，下一真实pull≤23:44:08。
+
+## 2026-12-01 23:04:29 UTC — R1805 全源ordinary互斥与全节点物理留数
+
+- 会话Astra-serre-24b8836b-20261126：原三个权的split迹在G_K比较；3处真实深零型付不可约，实际两条相反ordinary线迫D_p分裂，保非普通BLZ分支和诱导K分支。强Serre同时权二/导子|18与属零冲突，非只CM块。
+- 单p在两个整镜像核各进入p倍，再往返使C_{p²}全pure零modp²；没有从B̄幂等直接推此结论。全部canonical修正于是由一次p²槽/p给出。
+- literal KS与原第二Hasse ghost将高槽完全换2Res(f₂d(T/A))的SS/三CM总和；极阶<p²、∞正则及外系数相对Cartier全付。六列原whole不须投CM因子，fixed-P已可用同一F[T]。
+- root已读全文并核BLZ/Hida/KW原范围、真局部split/level18属、p镜像及留数正号。全G★/正p补/非主I仍保，Ny指定非零未声称；H完整前态归档守10KB，继续合真正总行。

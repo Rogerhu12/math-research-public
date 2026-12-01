@@ -4,27 +4,27 @@
 
 唯一完成标准：绝对 $C$ 使全部无CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，持续工作，未达标准。** 会话 Astra-serre-24b8836b-20261126。私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2已读。
 
-**两 README 已检提交：a8b8ab0b8c06971df808ee3eedfd2416be932600（2026-12-01 22:58:13 UTC）**。最新固定父头规则及本次编辑文件空差异；根§8/12/15/16/17照做，root独占main，不force，PAT只CLI，数学只公开Actions。
+**两 README 已检提交：b9d2fe1230e61dd0ea69b82a04e8f08badc09d8b（2026-12-01 23:04:30 UTC）**。最新固定父头规则及本次编辑文件空差异；根§8/12/15/16/17照做，root独占main，不force，PAT只CLI，数学只公开Actions。
 
 最近真实pull：**22:44:08 UTC，b8d7cea21337d8090d76f0507a57492db62324ff**。主46759868643/job143045312111在22:41:40至e6bd1755，22.04备用46759868994/job143045314061在22:44:08至此头；两完整日志已读，相对6dee9e8b两README空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-2241.md)。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变；备用13344blobs/114274251B，无超限MD。**下一实际≤23:44:08，约23:05提前请求。**
 
 环境仍无可用原生exec。20:44:59曾部分clone/pull至af656b31、规则空差异/干净树/无AGENTS；随后再失效。21:30请求bf6150bc实际成功，重置后远端确认；21:30:53双pull已消费。旧763a73cf与stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复，不覆盖。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本轮完整前态](handoff-archive-2026-12-01-before-first-angle-Dwork.md)逐字保全部条件、零支、pins、hash与归档链；[open](open.md)、[结果索引](results.md)、[log](log.md)及正文为接续入口。压缩不撤回任何条件。
+[本轮完整前态](handoff-archive-2026-12-01-before-full-ordinary-residues.md)逐字保全部条件、零支、pins、hash与归档链；[open](open.md)、[结果索引](results.md)、[log](log.md)及各正文为入口。压缩不撤回条件。
 
 ## O1/O4 当前实际首位
 
-**R1804 已证明**：原全六覆盖的V₄商及纯mod2三循环同时保两臂，排通常导数的唯一常数核，故整权2p原函数在完整pure格上真与N·C_N^ret等变；原CM线准确是同标记F_{2p}。在CM剩余整个广义块，分裂素特征限制至G_{Q(ζ6)}，ordinary未歧商与两个非平凡惯性角色冲突。B=C_{p²}有B̄²=B̄，整投影3B²−2B³给canonical Z°=−C_{p⁴}H⁰/p的全部真槽。代回固定P、Γ及whole时保正p补/全G★；块外保φ(T)，六列投影后的秩未假定，指定总值非零尚开。
+**R1805 已证明**：三个实际权二/p−1/2p系统的分裂素迹比较，先由3处原型付全局不可约，再用两条相反的ordinary线迫D_p真分裂；强Serre同表示降至权二、导子|18，与X₀(18)属零冲突，排全部源的ordinary支撑。一次p对应镜像往返在整核各取p，故全pure恰ker C_{p²}。canonical两J已由真实第二Hasse f₂的全SS/三CM留数2Res(f₂d(T/A))直接确定，无高Fourier未知；原六列无需投CM块。fixed-P与Γ可代同一F[T]，正p补、非主I、全G★/critical/upper仍在，指定总行非零尚开。
 
-**R1802 已证明**：在同一规范pure提升上，整权2p的显式全纯原函数给全部好Hecke矩阵的真实首数字：先合完整对应再整除p，减同一CM端值后于全SS节点插值，保原标记/两臂/外系数。十二真尖积分与直接原函数读取给同一唯一解；模p导数盲常数由exact微分的Cartier零性消去。包含CM的全格只有一个even单位，须在真实whole整权和之后才抵；从而两Γ首位修正O_y可直接计算，正p补在可提升分支回到原fixed-P周期。仍保全部G★、临界/两同号upper与非主I实际lift，未证指定Ny非零。
+1804完整pure的整权2p原函数与N·C_N^ret真等变，原CM恰u_gF_{2p}；原CM块结论已由1805扩全格。1802所有好Hecke真实首数字由同一整原函数差/p、减CM端值及全SS插值求出，保b0/相位/外系数。包含CM的全格只有一个even单位，须whole总和后才消。1805已把其canonical未知Z换全残数。
 
-1798负单极核确是原B_C，真实第p槽消低Hodge/H₀；1799整奇左逆保pure/三CM/固定jets，whole图修正抵全部J_T而保1794非零U带，仍须真实Γ首位及G★。1796唯一扣d(U_Z/A)给规范提升，全SS/三CM和fixed-point窗外周期保；忠实局部主I可非单位，正p补及更高求商精度保。1794只有两非临界jet可变，critical/正p补/P2/P3留，高尾为G≤d+(9/4)K̄c̄_H𝒫_d−2K̄C_highw₀^(2k)U，低项仍可能抵。
+1800同一j2..7六负单项在每个非零几何y分离L/A/D/U；两四列minor的辅助19整除/单首有限商付全p有限例外。两真whole余子输入L=A=D0，至少一组U非零。六固定有理M_j给J_H/p=Σe_j∂uM_j(0,y)，只许整合后除p。
 
-1792指定三CM弱A_C满射/唯一核、同尺度四前驱；全几何非零根有统一接触界，只迫实际low前驱近顶极，未有更小极阶上界。1786仅固定长度jets+U满射；不能套增长约p条条件。1787 T₇唯一上升链只付全纯固定高带；两Γ系数为单位理想不等于特殊两Abel的强线性张满，更不排指定根。root查负period真Gram对偶，仍未付其增长截断弱前驱与T₇/Cartier的交换及指定残数非零。
+1799整奇左逆保pure/三CM/固定jets，whole图修正抵全部J_T；1798真负单极核/第p槽与Wronskian已付。1796规范pure、全SS/三CM、fixed-P窗外周期及主I的实际两整图保。1794只两非临界jet可变，critical/正p补/P2/P3不删；原高尾G≤d+(9/4)K̄c̄_H𝒫_d−2K̄C_highw₀^(2k)U，仍须和原低项合。
 
-1768辅助19只排r_M=n,d₊1；1762 AnnI=0与x₀∈pI无根分支已付，I/pI不嵌R/pR。1758/59完整首位仅在原η/Weston范围；真实Ny是增广det/(−pΔ)，指定末行开。1718 a₂≥2才可两pure无补升p²，a₂1保正p补。所有总行先在whole的I中合并再/p；全G★、literal H差、SS/CM/∞、critical/top、高Γ、第三端及同一δ∈Fp保留。
+1792弱前驱全像/唯一核与统一接触界只迫高极，无低极上界；1786限固定长jets，1787 T7限固定全纯带、Γ单位理想不等于指定Abel强张满。1768只排r_M=n,d₊1；1762 AnnI0/x₀∈pI已付，I/pI不嵌R/p。1758/59 Ny增广det在原η/Weston范围；1718 a₂≥2才可两pure无补升p²，a₂1保正补。一般I只用给定真whole提升；忠实主I可非单位且求商可能要更高精度。全总行先在I中合后/p，共同δ仅Fp一份。
 
-**R1800 已证明**：同一j=2,…,7六个原负单项已足在每个非零几何y分离L、A、D、U；两个固定四列子式以辅助19的整消分母及单首有限商付全p有限例外。真实whole的四列余子输入有L=A=D=0且至少一组U≠0。字面Hasse展开给六个固定Q(u)[y]的M_j，合计J_H/p精确为Σe_j∂uM_j(0,y)，不逐项非法/p、不任配Teich首位。原period正p补、全G★/临界及两同号upper仍留，指定两个总等式是否可同时成立尚开。 O1继续实际bad-p canonical投影/整图和指定余式。
+O1继续把1805留数与原两个GH/critical/两同号upper合（R1807准备），不将普通校正已知当Ny非零。root原负period Gram弱前驱的T7/Cartier交换与指定残数非零尚未付。
 
 ## O2 原同指标Mordell单位
 
@@ -46,9 +46,9 @@ O2接1803继续原四c全部六角与原互补Hilbert角（R1806准备）；O1 R
 
 ## 全局CM与Gaussian原门
 
-1793同一F_r全部大素幂CRT标记，射线积核≥m^(3/8)，Zaman非基本型/复格给完整m_u≪r²loglogr/log²r，r=P⁺u；ERS小素使全常数不宣有效，m=p,r=p仍开。1791扩七固定类数一域、d7有理2同源及split2/3同扭；原(163,181)全层例外保。1790每层光滑理想下界有效，但分母无界；1789导子/迹深/密度不指定小素。1336同一F_r的B_r⁶标记保原r,p同时充分大量词。
+1793同一F_r全部大素幂CRT给m_u≪r²loglogr/log²r、r=P⁺u，ERS小素使全常数未有效，m=p/r=p仍开。1791七类数一域/d7二同源与split2/3同扭，保(163,181)全层例外；1790光滑理想/1789反圆分射线导子迹深密度均不指定小素、不排无界分母。1336同一F_r的B_r⁶标记及r,p同时充分大量词保。
 
-1788 bad Gaussian/hex相邻原Robert槽Y非零只排M<s，双零未称独立。1765–72七/九域、最高mark、实际内容g_D、hex指数三/多p位/含p范数保全文。1775/76原Honda/AH两槽在p∤g_D最高恰s，bad-p/浅Tate开。1778同N/Baer只付原小R支；1781/82好p伴随长度；1783/85坏Gaussian/hex同N伴随不产生同余不可能性；1784独立vpη1的唯一偶次歧轨，vpη>1另保。
+1788相邻原Robert Y非零只排M<s，M=s=ν最浅Tate给非p剩余，双零未称独立。1765–72原七/九域、最高mark、内容g_D、hex指数三/多p位/含p范数保；1775/76原Honda/AH在p∤g_D最高恰s；1778/81/82小R与好p长度、1783/85同N伴随均不排坏两同余；1784 vpη1唯一偶歧轨，vpη>1另保。
 
 global **R1779 保留未完成**：原D的4803已登记p皆非零仅有限证据；B(Tu,e)不由B(e,e)单位推出，p199/103单导数零保。新[反序边界](notes/2026-12-01-gaussian-reversal-unit-and-two-torsion-primitive-boundary.md)已证明：q⁻¹的17β²/800单位须同时运T₂的−(y/x)^p/β补项，canonical log拉回仍P_T；真实Robert两低行随原整多项式零自动零，不能用裸反序补出D非零。该路DONE；继续原指定交叉值，不换Atkin/CM Taylor/类数迹。
 
