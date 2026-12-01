@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-short-split-power-orbit-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-common-inert-split-study-primes-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-short-split-power-orbit](results/R1082-a-power-lower-bound-for-the-modular-orbit-of-the-complete-signed-137-genus-hall-trace.md)：同一完整短split Hall点的原modp循环模长现≥常数p^(2/13)/logp：子集和高度平均及全F^ab除点下界给出；末p−2阶仍欠。 正文5e2cb74e0b3ed07a9a60a07f1b72d58ce4be8f22；执行端不可用期间依根8/17以Contents小文本发表。
+[original-common-inert-split-study-primes](results/R1082-common-study-primes-for-the-complete-inert-and-split-short-hall-points.md)：同一无穷p现同时有≥p^δ原惯性长轨圆及≫p^(12/13)/logp短regular split圆；坏p有uniform稀疏界，保原首q严格性。split完整modp轨另已有≫p^(2/13)/logp。 正文6a0d7eb3e0d1760d4f583199a6d9b01554178ec6；执行端不可用期间依根8/17以Contents小文本发表。
