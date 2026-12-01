@@ -1,0 +1,186 @@
+{
+  "identity": "R935-H54-bidirectional-full-saddle-integration-and-true-spatial-steps",
+  "geometry_version": "H53 whole sheared stadium, outer parallel radius 4/5, core half height 1/500, face height 401/500, final shear z+xy/25; initial first form of both complete faces and side",
+  "training": [
+    [
+      19,
+      39,
+      0.213
+    ],
+    [
+      24,
+      47,
+      0.732
+    ]
+  ],
+  "validation": [
+    51,
+    89,
+    0.547
+  ],
+  "step_norm": 42,
+  "iterations": 25,
+  "seconds": 2950,
+  "reserve": 135,
+  "scales": [
+    1,
+    0.55,
+    0.26,
+    0.1,
+    0.033,
+    0.009,
+    0.002
+  ],
+  "physical_centers": [
+    [
+      0.78,
+      0.92,
+      8
+    ],
+    [
+      1.49,
+      1.15,
+      10
+    ],
+    [
+      2.05,
+      1.27,
+      10
+    ]
+  ],
+  "physical_heights": [
+    -0.65,
+    0.65
+  ],
+  "physical_trust": 0.09,
+  "normal_ridge": 0.0004,
+  "tangent_labels": 48,
+  "target": "cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad",
+  "material_descriptor": {
+    "version": "H53-20261201-whole-saddle-stadium-v1",
+    "core": "ellipse semiaxes 1,9/10; radius 251/250, delta 1/250, half rise 1/500; core from 34fb646dde8b215205aac8b33610ac304d170418",
+    "parallel_radius": "4/5",
+    "face_height": "401/500",
+    "broad_hills": "four per face at (±23/50,±13/25), radius 11/25, curvature parameter 1, quintic integral transition 1/32",
+    "additional_lower_relief": "(-21/25,0), radius 9/50, same curvature parameter 1",
+    "marks": "the four original physical lower profiles of r935_material_stadium_between_two_displaced_parallel_planar_ports, three heights 1e-9 and fourth 2e-9, labels transported with the whole material",
+    "shear": "T(x,y,z)=(x,y,z+xy/25) on the entire closed stadium",
+    "metric": "first form of T composed with the complete initial physical embedding; identical throughout all phases and both candidate branches",
+    "exact_parameters": {
+      "parallel_radius": "4/5",
+      "core_half_height": "1/500",
+      "face_height": "401/500",
+      "shear": "1/25",
+      "broad_curvature": "1",
+      "inherited_broad_curvature": "5/3",
+      "material_circle": "13/10",
+      "diameter_upper": "23/4"
+    }
+  },
+  "times": [
+    0.14,
+    0.32,
+    0.56,
+    0.76,
+    0.92,
+    1
+  ],
+  "validation_times": [
+    0.035,
+    0.108,
+    0.188,
+    0.246,
+    0.307,
+    0.414,
+    0.547,
+    0.61,
+    0.694,
+    0.769,
+    0.848,
+    0.927,
+    1
+  ],
+  "active": 6,
+  "D_upper": 5.75,
+  "quadrature_order": 18,
+  "spin_clocks": [
+    [
+      0.08,
+      0
+    ],
+    [
+      0.08,
+      0.31
+    ],
+    [
+      0.19,
+      0.5
+    ]
+  ],
+  "ruled_settings": [
+    [
+      0.04,
+      0.04,
+      0,
+      1
+    ],
+    [
+      0.45,
+      0.45,
+      0,
+      1
+    ],
+    [
+      0.8,
+      -0.55,
+      1,
+      1
+    ],
+    [
+      1.2,
+      0.6,
+      1,
+      1.05
+    ],
+    [
+      -0.6,
+      0.7,
+      0,
+      1.06
+    ]
+  ],
+  "previous_shape_mixes": [
+    0,
+    1
+  ],
+  "descriptor_serialization": "UTF-8 literal Unicode, sorted keys, compact separators; original H53 SHA identical",
+  "fit_degree": 3,
+  "null_degrees": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "direct_fit_times": [
+    0.31,
+    0.67,
+    1
+  ],
+  "local_radii": [
+    0.42,
+    0.79
+  ],
+  "local_cap": 16,
+  "local_trust": 0.045,
+  "poly_trust": 0.2,
+  "chart_floor": 5e-8,
+  "seed": 5354,
+  "parent_run": 46567566919,
+  "parent_artifact": 15449301321,
+  "parent_sha256": "df5f568c2df5431d0df7c56676c6a990b35b3dfb5387fcb9dc0eb08b115e861c",
+  "parent_kind": "spin",
+  "parent_branch_accepted": 15,
+  "certified_initial_diameter_upper": 5.63,
+  "certified_initial_diameter_upper_rational": "563/100",
+  "previous_radius_record": "H53 final receipts use .575; this same frozen material uses the proved .563 testing radius here"
+}

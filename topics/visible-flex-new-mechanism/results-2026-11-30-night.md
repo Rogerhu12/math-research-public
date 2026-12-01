@@ -188,3 +188,5 @@
 - [R935：新鞍面真spin15/ruled24](results/R935-fifteen-spatial-changes-on-the-thick-saddle-spin-and-twenty-four-on-its-ruled-seed.md)：双幅过，spin独Gram误差5.873926，完整同g仍未成。
 
 - [R935：整鞍面三个度量误差的显式右逆](results/R935-two-independent-saddle-bendings-and-a-spatial-correction-for-all-three-metric-errors.md)：两自由方向可同动并真二阶校正，保完整位置和实际高阶余项；全壳另测。
+
+- [R935：同新鞍面初径严格小于5.63](results/R935-two-independent-saddle-bendings-and-a-spatial-correction-for-all-three-metric-errors.md)：整球剪切直径公式，原实际15步后继按同g/.563半径接完整双向修正。
