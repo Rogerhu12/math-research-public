@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1802](results/R1802-original-marked-Hecke-first-digits-from-companion-primitives-and-supersingular-interpolation.md)在同一规范pure提升上，整权2p的显式全纯原函数给全部好Hecke矩阵的真实首数字：先合完整对应再整除p，减同一CM端值后于全SS节点插值，保原标记/两臂/外系数。十二真尖积分与直接原函数读取给同一唯一解；模p导数盲常数由exact微分的Cartier零性消去。包含CM的全格只有一个even单位，须在真实whole整权和之后才抵；从而两Γ首位修正O_y可直接计算，正p补在可提升分支回到原fixed-P周期。仍保全部G★、临界/两同号upper与非主I实际lift，未证指定Ny非零。
+
 [R1801](results/R1801-original-signed-translation-waves-Frobenius-carries-and-real-first-angular-boundary.md)原有向二同源曲线P(C)=C⁴−3C²+3的平移给真波动算子；高奇窗A₅=𝓛A₃/12，低B₅保明确Frobenius混合carry。第一角完整第二返回化为整算子A/B/𝒯与真实特化δB，原斜率正是1−旧ρ₀。终深V′=−P^((p−1)/2)ρ^p及V=−Iρ^p+J^p，J由原全部p倍槽唯一锁，未丢积分常项。原四c属于h∈Fp支，71额外奇根在相反扭支；三个奇角与偶2共享同一算术位，指定四点全p共同零仍开。
 
 [R1800](results/R1800-original-six-column-high-band-and-rational-companion-first-digit.md)同一j=2,…,7六个原负单项已足在每个非零几何y分离L、A、D、U；两个固定四列子式以辅助19的整消分母及单首有限商付全p有限例外。真实whole的四列余子输入有L=A=D=0且至少一组U≠0。字面Hasse展开给六个固定Q(u)[y]的M_j，合计J_H/p精确为Σe_j∂uM_j(0,y)，不逐项非法/p、不任配Teich首位。原period正p补、全G★/临界及两同号upper仍留，指定两个总等式是否可同时成立尚开。
