@@ -55,3 +55,10 @@
 finite_angle_ultra唯一完整独核四件及AllTimeArea/TerminalArc/cover接口，并核最后两处修正。根核实际父15525391693/704238B/6080dd98、9/60/12/2010404932544ns、q2333cbd36b和原gain .0098/386行/两套companion，核cfg c0d861e8与WF3dada110下载5个已有真实归档并只由新request触发；最终core a3ed572f和entry b37c554a的目标代码亦核。
 
 局部T与终端chord单位e对全部系数共同求导，六物理jet及根导数同一实体；TerminalArc默认末GL表之外显式把其他GL表放末位再提其两序短弦导数，故GL4/8齐全。最终accept要求η<ref−1e−8、κ/球相对限、每套all_time_finite_material_covered且upper≤原upper/lower≥原lower，再新两端D/双O3/整像证明。旧网和两全时包直接恢复，不重做旧优化；新两网全部有限实体观察照付独占费。
+
+
+## 2026-12-01 — B0齐次位姿在两条实际时钟上自然返回零更新
+
+<!-- reviewed-publication-key: r940b0-the-actual-homogeneous-spatial-pose-return-on-the-two-clocks -->
+
+根完整核d1463932、run46711604228/job142872299624实际终JSON及官15525327727/348218B/SHA256 05569d26713fe68b6623d0eced49787fcdf5694b88d5b703ab22f4c6f3634968，head628cb656974ccd5f627770b0005028896bffd955，18:51:24结束。新2429134509400ns，原两钟2989991486361ns不并记；actual_selected保η.05061596345711816/κ1.327254345485982/球−1.755795167427054e−13，0物理0材料。第一个新least-squares η仅微降而κ增；第二独立试η140.02337828901008/κ35706982.693191394/球1.0501168725147945，材/sampleD .6382583858353547。严格标sampleD分母，未得全D幅或全reach。
