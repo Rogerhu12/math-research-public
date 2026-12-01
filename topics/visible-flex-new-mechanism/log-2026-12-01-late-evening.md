@@ -116,3 +116,12 @@ finite_angle_ultra唯一完整独核核心82fa5845、入口原db25与各历史�
 根完整读旧5a0df01ec1db118dddde5eb4cf6dccad52633c1b，发现tube/等径精确式已登记，故新段仅引用并代r=cD，不重做旧论。新canonical82588e8保原15b3全文，terminal_bvp_cont唯一完整独核新段通过。Cc=π[1/(12c)+1/2+c−2c²/3]，c=.1恰107π/75；两个相对特征值下(1−η0)给二维面积下同因子，而非平方因子。结合严格Area_g下得整个自由初端类的必要D下与各时τ_*，可用于原窗排除，无须当前D上当必要半径。
 
 末段Stokes给各不交真材料盘的|½∮X×dX|≤Area_g(P)及可求和的实际输入途径；必须真闭边界有向积分，不把finite cubature/顶点多边形当严界。根及terminal都明确strong h0现有K点/面积observer不足以宣布此类排除，待真正全材料有向计算。
+
+
+## 2026-12-01 — H89双真腿局部位置二迹与同体整D有向细分
+
+<!-- reviewed-publication-key: r940b-five-sources-repairing-both-true-projective-legs-and-refining-the-whole-initial-diameter -->
+
+terminal_bvp_cont唯一完整核5源及Shell/Endpoint/Davenport/球面导基，无阻断；根核cfg5eab8161与WF30fee84b，5真实归档、实际双腿732077759664ns、旧七支2745663715883与word836479137100独立恢复，原固定g889aa8ff不换。新局部窗(1−|n−c|²/r²)_+^4在真六迹与有向位置包同式，原152列与新增两腿/两端三种真空间场共同求步。
+
+整D覆盖两极/接缝全部a≤b材料胞对，子上界与父取min、整数外取界；只在有向已知端对下界以上保候选，预算尾取全部heap最大，只有初端没改才可再与旧D上取min。O3双手性与新终弦全像证明各对同实体，两个radius自0增量独立开始，D细化不得计作物理接受。
