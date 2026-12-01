@@ -8,7 +8,7 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。05:37 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46584289826已逐推114–118，最后afaf90976e9b5f8d0a35b3fdecee5587a253f01c（05:38:25）；至113的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。05:37 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46586422971已逐推119–124，最后def19b77cd77d947e0266b29ed2b2e6e78c05fc5（05:55:58）；至118的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:55:56 UTC，main 87e5cf5b269c9e1358a12ad3335d898f12bf7c15。
-私库：2026-12-01 05:55:56 UTC，main 68f0ce9dacc84e211c9208780a8dae05a0679ea2。
+公开：2026-12-01 06:02:31 UTC，main 5d4cabb86b466c242a8f1dbd6651a5bbf3cb8fae。
+私库：2026-12-01 06:02:31 UTC，main 5647f653a8ae61e59198ecae57932400419e2d59。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -46,14 +46,8 @@
 
 E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open和原证明；生产门未PASS。本次压缩前全文保全部曾读提交、旧前沿与档链，主目标未完成。
 
-[此前全部已核结论与读点](HANDOFF-before-terminal-integral-137-pointwise-twist-complete-genus-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-three-fixed-finite-theta-tests-complete-genus-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-complete-gaussian-product-two-cartier-lattices-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+[此前全部已核结论与读点](HANDOFF-before-terminal-uniform-finite-ordinary-projection-two-angular-layers-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
 ## 本轮已核并逐条发表
 
-[complete-gaussian-product-two-cartier-lattices](results/R1082-the-complete-gaussian-product-on-a-fixed-quaternary-lattice-and-its-two-cartier-steps.md)：原C(qℓ)G^[p]逐项为固定I⊕K、Q=NI+NK的全标theta；一次U用Q/p中间H⊕pA，二次U用完整p-neighbors并保Φ(pw)。p²−1有效线各将1/barX在mod p^a改成真harmonic degree φ(p^a)−1，给tame level经典weight1+φ。全ordinary可在有限marked格模块计算；未给指定CM非零。
-
-[integral-ordinary-theta-line-fixed-first-moment-cost](results/R1082-an-integral-ordinary-theta-line-operator-with-a-fixed-first-moment-cost-at-the-split-regular-ring-prime.md)：真实单素ℓ theta ordinary模在A=Λ[Δ]上free：fine Δ-cover双H¹消失、cyclic Jordan与trace给整augmentation，Gram和残比−1排ℓ-new。实际q1Δ(v)=1使theta线及商free。BD在固定权1给分离T，商charpoly Q(T)整送theta线，aug Q(t)=固定c_p≠0；原aug0首矩只损v_p(c_p)，不替e_ord或原非零。
+[uniform-finite-ordinary-projection-two-angular-layers](results/R1082-a-uniform-finite-ordinary-projection-for-the-first-angular-coefficient-at-the-split-regular-prime.md)：固定p/精度/高权后Sℓ=Uℓ²−ε(ℓ)ℓ^{k−2}在bottom ℓ-new真零，整image rank≤2d。全two-jet matrix平方保任意mixed B，image size≤|O/p^b|^{6d}，故固定J给Sℓ²e_ord=T_p^JSℓ²。目标Sℓ≡−2单位；真实系数仍含ℓ⁴p^Jn/ℓ²p^Jn动指标，不能直接fixed-ideal Chebotarev。
