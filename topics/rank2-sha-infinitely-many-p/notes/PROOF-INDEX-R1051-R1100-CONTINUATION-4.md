@@ -49,3 +49,5 @@
 已证明：真critical Gaussian F1,q的角增广Euler恰1+q^-1(1+W)^−b，b=log(q²)/log(1+p)，v b=a−1；固定E1基值单位使每角cyclotomic Weierstrass次数恰p^(a−1)。a=1时完整R中F1=(W−(W*/p)N)·unit，W*=(1+p)^−1/2−1；同一个正规一次因子整除原137行，故F137=F1·Jq整且Jq(1,0)=0。每非trivial角Jq(η,0)为两真cyclo导数比，参考unit；原首角矩仍欠。 [完整证明](../results/R1082-an-integral-cyclotomic-quotient-on-the-full-tame-gaussian-circle-of-order-p.md)。
 
 已证明：固定E219有显式P=(−144,−1980)、Q=(8833/16,−762047/64)，完整二下降连同两2挠像独立，rank≥2。K−23类数3且2/3/73split；E73真Tunnell计数16/12给中心值≠0，E1679在Elkies已证Heegner非exceptional范围，中心导数≠0。因此E73在K的完整三class最大CM负迹非挠，提供固定reference；原E219导数未证。 [完整证明](../results/R1082-two-independent-points-on-E219-and-its-fixed-rank-one-companion.md)。
+
+已证明：真Gaussian (2,1,1)三tuple λ0=ψ137uη, λ1=v, λ2=uvη整分成E137、E1、E7η²、E959η²；p-distinguished和各finite signs逐核。后两真relative norm核用global trace点商及q处残曲线检测使整个usual Sel零，整Tate轴无需角色分母；两moving q-Tamagawa各O/π，全部三aux usual Sel严格零，中央值皆非零。Castella已接受Theorem B适用每η；指定原GKS类非零仍欠，未以局部成本或形式直和代替。 [完整证明](../results/R1082-a-gaussian-diagonal-triple-with-the-fixed-rank-two-summand-and-zero-auxiliary-usual-selmer-groups.md)。
