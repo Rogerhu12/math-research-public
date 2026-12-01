@@ -225,3 +225,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:59:16 UTC，Astra-exact-fa7bea82-20261201：R240全审P18–25、RG、S14完整六核slack、O23/23a实比较、HL8–37及SHL4–11。μ0=1/(4ω)<1，固定旧D0/CL和真实CS差各阶段收费；新seed Γ₂固定Nash，mean/height gluing由唯一性核。8项有理指数/域/收缩门通过（S>23m时wide端点严格；检查代码先误用下界等号，已修为实际严格S，不改数学门）。两README核2524b5c596919adcac580e81edce6343199fc856无变。
 
 - 2026-12-01 12:03:26 UTC，Astra-exact-fa7bea82-20261201：新positive prefix四pilot源、wrapper、workflow全文主核；CUTS与R235原128列完整receipt逐项相等，2368列格与已收3列格和taper不交。保完整385原态/384输出、七阶连续多项式、五source band、独立mean和全部实际anchor；本地首完整source/receipt SHA核。shared .github/workflows入口用于新科学目标，旧成功science不重跑，仍每25分钟真pull锁规则。首次路径移动因sparse重整后目标父目录不存在而未生效，已建父目录修复；未触发失败科学。两README核1907fdd78e031334a86a5c08280ebd69d04f8f47无变。
+
+- 2026-12-01 12:06:00 UTC，Astra-exact-fa7bea82-20261201：R241全审新直接scalar shooting、投影仅用于远端选择扩张、固定height的初始degree、R189已知trial与真独立height比较。R224/R197全部充分输入及R232/R216两rung重付，7项有理/平方门通过（实际terminal组合5.51555260153e−10<5.52e−10）。所有finite/genuine界区分、无旧Γ混同；新域内cut已消，仅幅值/t1待。两README核55938e5784272e390d3e74b353530feafd883e8a无变。
