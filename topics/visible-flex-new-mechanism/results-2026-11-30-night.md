@@ -113,3 +113,5 @@
 - [真实有限能量轨道上的全材矩](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：新增保jet的SO(3dimZ)构造和达到阈值的实际有限转角。
 
 - [周期stadium全场的真非零开场与28更新](computations/r935-h44-periodic-stadium-position-field-and-28-spatial-updates-20261201.md)：同427e原g记录真改善与仍坏的材料短方向。
+
+- [Hermite预算内的双端真实材料矩](results/R940C-periodic-Hermite-corrections-and-the-size-of-their-spatial-and-temporal-neighborhood.md)：新增2×2 Gram可达集、精确凸对偶和退化情况下的实际候选。

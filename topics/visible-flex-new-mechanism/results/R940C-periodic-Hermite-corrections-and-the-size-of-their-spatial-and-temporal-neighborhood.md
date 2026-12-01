@@ -35,3 +35,26 @@ $$
 2rsn\cdot d-|d|^2+2(rs n-d)\cdot e-|e|^2.
 $$
 Its affine upper bound can enforce several finite contacts together while the two endpoint positions change. The same material displacements enter both terms of the true two-component rigid registration. The radius used by the full task is one tenth of the actual initial diameter. The candidate therefore needs a new diameter measurement or a proven conservative bound, plus all other ordered contacts, curvature and label-aligned evaluations. The unlabelled shape distance is a separate quantity.
+
+
+## Two moving material moments under one norm budget
+
+Take the scalar reproducing-kernel space just defined, or its finite span of the indicated value and covariant derivative representers. A protected finite set of linear jet conditions is represented by a subspace of Riesz vectors $L$. Let $h\in\mathcal H^3$ be an already chosen physical curvature repair. We may add its three scalar component representers to $L$ to retain its squared norm as an additive constant. Write $P$ for orthogonal projection onto $L^\perp$. The new spatial modification $k$ is in $(L^\perp)^3$. A lock on this one proposal leaves other full-space changes available.
+
+Fix physical material labels $p_i$, weights with $\sum w_i=0$, $\sum|w_i|=1$ and a comparison time $b$. The two signed material moment vectors of the repaired body are $X=\sum_iw_i(Y_0+h_0)(p_i)$ and $Y=\sum_iw_i(Y_b+h_b)(p_i)$. The scalar projected representers $r_0,r_1$ for their increments are the projections of $\sum_iw_i k((p_i,0),\cdot)$ and $\sum_iw_i k((p_i,b),\cdot)$. They include both true material evaluations. Set
+$$
+ a=\|r_0\|^2,\qquad c=\langle r_0,r_1\rangle,\qquad d=\|r_1\|^2,\qquad
+ \Sigma=\begin{pmatrix}a&c\\c&d\end{pmatrix}.
+$$
+For a two-by-three matrix $E$ of requested moment increments, each column must belong to $\mathrm{range}(\Sigma)$. The minimal squared norm of a common spatial field realizing it is $\mathrm{tr}(E^\mathsf T\Sigma^\dagger E)$. This follows by projecting each coordinate onto the span of the two representers and solving its two Gram equations. It remains valid for a fixed initial body ($r_0=0$), identical times or singular projected moments.
+
+For any unit direction $u\in\mathbb R^3$ and a free norm budget $B$, the exact directional optimum is
+$$
+ \max_{\|k\|\le B}\big[u\cdot(Y+\delta Y)-|X+\delta X|\big]
+ =
+ \min_{|v|\le1}
+ \left[u\cdot Y-v\cdot X+B\sqrt{d+a|v|^2-2c\,u\cdot v}\right].
+$$
+Indeed $-|X+\delta X|$ is the minimum of $-v\cdot(X+\delta X)$ over the closed unit ball. Restrict $k$ to the at most six-dimensional span above. Both balls are compact convex and the resulting payoff is separately affine and continuous, so finite-dimensional minimax interchanges the two extrema. Equivalently the same equality is finite conic duality for the ellipsoid of feasible $E$ and the epigraph of the Euclidean norm. After the interchange the support of the Hilbert ball in direction $r_1 u-r_0v$ equals its norm times $B$. Every feasible dual $v$ bounds the **one directional optimum in this chosen space** from above. Every feasible physical $k$ gives the full two-component rigid-motion lower bound $|Y+\delta Y|-|X+\delta X|$, by the triangle inequality and invariance of vector length under all orthogonal transformations. Maximizing the directional optimum over unit $u$ would give the optimum of this one signed witness, without making it a complete measure of material displacement.
+
+For a nonzero supporting representer the candidate $B(r_1u-r_0v)/\|r_1u-r_0v\|$ is feasible for any $v$. Report its actual primal value and the dual value, rather than inferring actual optimality from solver termination. There is another explicit candidate if $a>0$ and $|X|\le B\sqrt a$. Start with $-r_0X/a$ so the true initial signed moment becomes zero; spend any remaining norm in direction $(r_1-(c/a)r_0)u$ if that representer is nonzero. This handles a vanishing dual support or a singular $\Sigma$ without division by zero. Reapply the original two physical functionals and the original jet constraints to every numerical reconstruction. If the first shape can move its initial diameter must be evaluated on that same candidate. These comparisons do not control unsampled reach, the other Gram entries, the spatial diameter upper bound or unlabelled image separation.
