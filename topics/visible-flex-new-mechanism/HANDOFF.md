@@ -33,9 +33,9 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 [H55自由初速度](results/R935-a-material-load-continuation-chosen-by-the-nonrigid-initial-velocity-of-the-entire-saddle-sphere.md)，七图ce3307a6。同cd1b初形精确q=0起，实际双网三Gram/球面强力谱去6刚体；不预设两脸对转。8个真O(3)负载到.3D×1.0004，4导向/全XYZ修正、真实S5段与全时Gram重读，真两手有理矩及初标导分记。H53官档仅取已测坏标签，不继承旧q/步数；低谱不冒精确核，完整g/reach待实返。
 
-[H56新四次闭球](results/R935-a-calibrated-second-angular-bending-of-a-closed-quartic-sphere-and-its-finite-spatial-path.md)，七图7b77ee1c。P=(1−z²)(b+(1−b)z²)，全初D=2；一阶m=2地态过零有真全局核且两极光滑，惯性重根分裂给像变化。理论b*与两阶Galerkin实际b#明确分开；后者单独冻结g/hex/SHA，从真初形两方向7负载到.3D。全部XYZ及第一段线性V/二次纠正共一位置，三网/两极/全时Gram实读；双法球降真两经线变量有向覆盖，不先冒reach过门。无旧父/旧费混用，有限同g/厚度仍开。
+[H56真四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2，.201有向79胞/40叶/0待定严格过；理论b*精确m2核与实b#仍分开。两符号7载荷，真53/59修正；.085级实材约.086D/η约.05/κτ<.95、球正，末+η.6111/κ1.2934/材.19526D，−η.7444/κ1.2062/材.27304D，均负球且0全门。同一g的高阶相容续算待自然真实返回。
 
-## R940B：两个原支分别续算
+## R940B## R940B：两个原支分别续算
 
 [四元数真1+1](notes/2026-12-01-r940b-two-separate-updates-from-the-full-quaternion-calculation.md)原run46551835164及全部原态/费保note。[B7实际首7候选/0及次支白化中断](notes/2026-12-01-r940b-one-complete-energy-orbit-and-the-unfinished-second-gradient-factorization.md)run46561892234/档15447934258/整费2886603261346ns：首held η.050573/κτ.969884/材下.089785，幅不足。B1三图f2349fe8只用直接高矩阵SVD/QR恢复未完第二，不截原XYZ/不重做第一。
 
