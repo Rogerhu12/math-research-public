@@ -434,3 +434,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1669](results/R1669-original-determinantal-Robert-digits-and-minimal-fixed-auxiliary-support.md)以原严格类群的 Frobenius 行列式 D_C 和增广 E_J，证明首两阶本位值分别为同一 κD_C²z_p、κE_J²U°；全部零端及基交换标量一致性已付。原加权行给 Σ_Br_iE_(C,i)=GD_C，t=0时任一已检出的c阶端点必由一个原B素数延伸非零。原S盲核Y₀维u时，只需且至少需u个固定外Q；Frey Selmer=Y₀⊕R(SQ)，其维数由原S子集的最大非零导数准确读取。c=1,t=0的Mordell/Sha结论明确另需非挠点，未误用有限本位非零的逆定理。
 - 发布前已修正旧草稿 c=1,t=0 对秩一逆定理的越界应用；准确修订 blob edb5a5c38977dfe5d3ec85ff64e60e6bb01739f0 经 O1 独立完整复核和 root 全文审核，旧 8aa875c0 稿不发布。首两阶行列式、共同κ、所有E=0端、最小Q与特选删除链证明均不依该错误应用。
 - H此前正文逐字归档。R1668已推 b2a7b1e9ba51ea1dd0730d7015205d46ff464067；全文纸证，无数学程序。当前固定原端仍可零，全部O0–O6 OPEN，持续工作。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1670 深支原留一端及有限线
+
+- [R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)在原 s≥5 的两种好扭上保未除 Robert 系统，证明所有 B⊂C⊂S 都有 η∈D(C)、K_C=0；每删一个活跃 i∈B，d(C) 恰降一。恰 d(C)−1 个共同外 Q 可保 η 并使 D(CQ)=Fpη，全部留一端 Z_i,p/r_i² 为同一非零向量，且全域 r_i²Z_j=r_j²Z_i−r_jt_j(Z_i)η。真双导数再精确恢复原 η。原普通有限线用单处自对偶互换重新判定：t_F≡c+t+|S|−d(S) mod2、dimSel(F*)=d(S)+t_F；没有用 η_p=0 偷加一，固定端是否非零仍待。
+- 原稿 da0c232f71830cd38c10f524563817a9ed75055c 经 O1 独立全文复核；root 全读并回读 R1620 全篇，核全部深度奇偶、原未除Euler系统、保η的共同辅助、双翻转c₀²和混合负号、真实finite本位奇偶。没有借浅支η_p非零或逆定理。
+- 新实际partial clone/pull在04:03:49完成，head2aa3885e9850cddb5132225bb6c6bb6131e89cea，两README diff空；回执已读并归档。原生04:03仍无环境。H前态逐字归档守限；全部O0–O6仍OPEN，全篇纸证。
