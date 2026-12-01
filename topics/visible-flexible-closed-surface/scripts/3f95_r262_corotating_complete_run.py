@@ -12,6 +12,7 @@ native=importlib.util.module_from_spec(spec);spec.loader.exec_module(native)
 class Run(native.Run):
     grouped_normal=False
     compact_edge=False
+    discover_common=False
 
     def publish(self,title,summary):
         # The accepted production roots and their full SHA are still written
@@ -26,18 +27,28 @@ class Run(native.Run):
                 args[i]=str(self.source/'3f95_r262_corotating_registered.py')
                 if self.grouped_normal:args.append('--grouped-normal')
                 if self.compact_edge:args.append('--compact-edge')
+                if self.discover_common:
+                    args[:]=[p for p in args if p not in ('--coorientation','--component-coorientation')]
+                    args.append('--discover-common-fixture')
         result=super().execute(label,args,report=False)
         if label=='actual-full-physical-contact-fixture':
             records=[]
             separator=[]
+            paired=[]
             with (self.directory/(label+'.log')).open() as f:
                 for line in f:
                     if line.startswith('{'):
                         row=json.loads(line)
                         if row.get('stage')=='actual-corotating-all-couplings-fixture':
                             records.append(row)
+                        if row.get('stage')=='actual-free-initial-complete-metric-fixture':
+                            paired.append(row)
                         if row.get('stage')=='actual-compact-edge-nonempty-physical-fixture':
                             separator.append(row)
+            if self.discover_common:
+                if len(paired)!=1 or paired[0]['frozen_new_metric'] or not paired[0]['material_KKT']['constrained']:
+                    raise ValueError('missing independent paired physical rows or active material solve')
+                return result
             if len(records)!=1 or not records[0]['forced_material_KKT']['constrained']:
                 raise ValueError('the independent co-rotating normal and active KKT were not run')
             if self.grouped_normal and not records[0].get('per_phase_reference_material_KKT'):
@@ -55,10 +66,14 @@ if __name__=='__main__':
     p.add_argument('--production',action='store_true')
     p.add_argument('--grouped-normal',action='store_true')
     p.add_argument('--compact-edge',action='store_true')
+    p.add_argument('--discover-common-fixture',action='store_true')
     args=p.parse_args()
+    if args.discover_common_fixture and args.production:
+        p.error('discovery fixture is a separate experiment')
     run=Run(args.source,args.out)
     run.grouped_normal=args.grouped_normal or args.compact_edge
     run.compact_edge=args.compact_edge
+    run.discover_common=args.discover_common_fixture
     run.fixture_only=not args.production
     run.component_geometry=True
     run.restore_feasibility=args.production
