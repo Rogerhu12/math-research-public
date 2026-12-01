@@ -44,7 +44,7 @@ Gaussian三tuple已整拆原E137与E1、E7η²、E959η²；后两真实relative
 
 ## E219：较小原扭曲地方
 
-E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。
+E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。
 
 ## E389 与其他原门
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-e219-two-signed-three-descending-edges-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-minus23-quartic-theta-fixed-real-unit-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[e219-two-signed-three-descending-edges](results/R1082-the-two-signed-descending-three-isogenies-for-the-twist-from-E73-to-E219.md)：E219全3下降已定：c交换V±，V++V−=−2W，原目标4εχ(q)(V+−V−)；base两父真等−Y0。参考unit不迫该差非零。 正文1b6dbf3791175e5d1c79112d81d29419f64ca095；执行端不可用期间依根8/17以Contents小文本发表。
+[minus23-quartic-theta-fixed-real-unit](results/R1082-the-discriminant-minus23-quadratic-character-and-the-class-number-one-quartic-theta-form-at-23.md)：−23的原γ3已给固定双CM weight1：AI_K ξ=AI_−3 ϑ，真cond23；forward两角保低因子。ε√69 digit与原reference可同q本原，未等同原两下降差。 正文d5258148eb199431353294992e2f6eb02d1feb76；执行端不可用期间依根8/17以Contents小文本发表。
