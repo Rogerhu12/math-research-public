@@ -134,3 +134,12 @@ Rodrigues轴导r·δQav=δa·[sinθ(v×r)+(1−cosθ)((a·v)r+(a·r)v)]，δa切
 根完整读65982b53a7a2e4bf0984c18e14c6f00e0309c143及792aa/160bf/7f857/20a97四科学核。既有R938 rigid-labelled §§1–2已含刚截面F/G及整闭刚性，故不称新排除。新实体在实际H88 X=s ez+r上采用四胞ex,ey,−ex,ey，u=aS+bS(1−S)、g0=1−a²S/(1+a²)+mS(1−S)、v=(1+u²)g0，|a|≤5/4,|m|≤.9得g0≥16/41−9/40>0。中心导精确为Qprev[g0(1−u²)ez+2g0u Kez]，真多项式逐系数原函数消对理想中心的挪用；S′/S″端零、v端1/v′端0使Q/C及真实空间两导跨胞匹配。s=Xz/r=XY在极点同一真球图正则，整腿再S5钟拼接C²时间。
 
 新position加全7层真XYZ/全部原meridian/Jacobi，原父P+零pose严格恢复，纯bend另保宽幅种。完整12pose的complex-step通过原函数及所有前胞Qj/Cj传播；标量字典三个坐标列的trace归并是其真实pose导。实际端二进制coeff先转Fraction，Q−I和C−sez按每个相交physicalheight胞精确反解z分裂包，角常/首谐合并；端D/两O3按这同一全位置重新算。F/G恒等仅未改形seed，改XYZ后三Gram全部实测；所述有限接触/κ仍非连续reach证。
+
+
+## 2026-12-01 — 八个全局单位轴对真材料curl的完整有限步
+
+<!-- reviewed-publication-key: r940b-eight-real-unit-axes-for-the-true-material-curl-step -->
+
+c967f2552161e7b9747d69c8bb0a977caeb03b8a是已核ba0e逐字前缀后新增，根逐式完整读。W_e(d)=Q_(e+d)/sqrt(1+d²) Q_-e的四元数首虚部给sinθ d+(1−cosθ)e×d；d±=(U∓e×V)/2合两W得到任U,V⊥e，两常轴平面覆盖全部三空间分量。四对共8因子有限步全球光滑单位且真时间degree8。左材旋转变分真外导三项含∂ω，不省现有curl项；正定whitening按det L转面积密度，未把坐标系变更作独立可积性。
+
+在原degreeN上，线性化curl≤N+1、有限新curl≤N+8，分别2(N+1)+1与2(N+8)+1均角数仅对固定材点平方范积分精确（数值另有roundoff）。实际curl步后必须重新拟合全局XYZ并读全物理g/κ/双序球/端，不以curl均值下降授完成。八源后继等待H89真实官档，未新派重复诊断。

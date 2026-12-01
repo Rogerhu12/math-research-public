@@ -123,6 +123,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H90真整高Bishop中心](results/R935-an-integrated-bishop-center-and-free-elliptical-sections-on-the-non-even-projective-material.md)：明确引用已刊刚截面结果；新H88完整g上四材胞不同水平体轴、正g0给精确中心多项式原函数。原始F/G恒同，E只余(v+ωxBsinp−ωyAcosp)²−1；新场放全1…7 XYZ修此残差。空间接缝/极点C²、中心与真实pose全导同源，端包逐真高度胞分裂；尚无完整族。
 
+- [R940B真curl八轴步](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)§5续：δC=ω×C+ω1×A2−ω2×A1；四对±ez/±ex单位轴使首导为sinθ U+(1−cosθ)V的任真全XYZ材场，有限幅仍精确SO3且所有归一分母≥1。curl本身及真实位置投影同时改，再以实际g/两κ/两序球/幅验收；N+1/N+8两阶仅有限材标全时均值，不授全材curl界。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

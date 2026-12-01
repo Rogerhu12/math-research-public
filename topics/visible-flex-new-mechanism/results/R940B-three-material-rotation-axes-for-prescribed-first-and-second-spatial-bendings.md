@@ -156,3 +156,26 @@ $$
               +\frac{\alpha_0 c^2P}{(1-\alpha_0z)^3},
 $$
 including the two material poles. Bounding the remaining scalar integrals by rational latitude intervals gives either a separated actual moment or an unresolved value. Its nonzero conclusion is independent of both the required large marked displacement and the normal radius. The whole spatial diameter and both handed material alignments of the moved initial endpoint must be evaluated on its own physical field.
+
+
+### Changing the material exterior derivative by an actual finite rotation
+
+Write $A_i=R\,\partial_iX$ and $C=\partial_1A_2-\partial_2A_1$ in oriented local material coordinates. For a left angular variation $\delta A_i=\omega\times A_i$,
+$$
+\delta C=\omega\times C+(\partial_1\omega)\times A_2-(\partial_2\omega)\times A_1 .
+$$
+This follows by differentiating the two products. It uses the original first two spatial derivatives when $R$ is formed from the polar coframe of a physical $C^2$ position. The two mixed derivatives of $X$ cancel. The density $\det(L)C$ is the exterior derivative on the unit material area frame when $L$ is an oriented whitening of the two coordinate tangent rows.
+
+A finite correction supplies all three physical components at each of the independent clocks $\sin\theta$ and $1-\cos\theta$. For a constant unit $e$ and a smooth real material field $d\perp e$, write
+$$
+W_e(d)=Q_{(e+d)/\sqrt{1+|d|^2}}(\theta)Q_{-e}(\theta).
+$$
+At $d=0$ this is the identity for every real $\theta$. Its left infinitesimal angular vector in the direction $d$ is
+$\sin\theta\,d+(1-\cos\theta)e\times d$.
+Indeed differentiation of the unit quaternion product at $d=0$ gives imaginary part
+$\sin(\theta/2)\cos(\theta/2)d+\sin^2(\theta/2)e\times d$,
+with zero scalar part. Doubling gives the angular vector.
+
+For $U,V\perp e$ take $d_+=(U-e\times V)/2$, $d_-=(U+e\times V)/2$. The product $W_e(\epsilon d_+)W_{-e}(\epsilon d_-)$ has left angular derivative $\sin\theta\,U+(1-\cos\theta)V$. For arbitrary ambient fields $U,V$, split each into its horizontal part in $e_z^\perp$ and its vertical part in $e_x^\perp$. The product of these two four-factor corrections thus realizes the same derivative with eight globally regular unit axes. For any real step the product is an exact rotation and has temporal degree at most eight. All axes are the indicated single smooth functions of the original material fields, and their denominators have lower bound one.
+
+Expand $U,V$ in genuine global material scalars, include their actual derivatives in the displayed formula for $\delta C$, and form the two-row finite dimensional least-squares problem on the same material set. When $R$ has degree $N$, the linearized curl has degree at most $N+1$; the true updated curl has degree at most $N+8$. At the selected spatial labels its full-time squared norm has exact equally spaced mean on respectively $2(N+1)+1$ or $2(N+8)+1$ angles in exact arithmetic. These are averages of the material exterior derivative. In a finite update they are accompanied by the constrained position fit, full spatial Gram, physical principal curvatures, ordered contact checks and marked endpoints. A change lowering the prescribed coframe curl can still worsen a physical measurement and need not be selected. Numerical singular values and temporal transforms remain finite-precision quantities.
