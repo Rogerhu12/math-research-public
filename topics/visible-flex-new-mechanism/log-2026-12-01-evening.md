@@ -354,3 +354,12 @@ terminal_bvp_cont已经全文核原六核1de005、single根a01995/fit7a9a增量�
 根全文核807abdc及job142829563795实际R938_COMPACT_TWO_CONTINUATION_FINAL和分次两网读：run46699726784/head50af1a8fa1b99ad7eebc6d1e0bb9575ed4de45a9，4新物理（3pure/1coupled）、1materialmap、25→26、79试24访，exclusive646184566284；原failed h0真2旧费378952032386/42试15访实际恢复，不重算。q653f6afa6da53b6389075540ef892e837554afddd563393f236e32e96b8c2409，官15517467768/103550B/SHA24724333217b7043010ab639423b58b469eda7e993f75631110e82209c1ad94f。
 
 η1.81773547→1.78505007、κτ2.08327333→2.07969263、球1.98401748→1.97677376，真实末峰.875/.32/.22；minimum.45783836917880544、finite coincidences0。两端physical/marked displacement均0，原有向D/δmat/δE三分数与qualified true全在note，仍非连续g/reach。原初端κτ约1.658/球约1.685若继续锁定绝不可能达全时门，已将初/末XYZ同时放开要求交后继；新D和两幅必须随同体重取，不跨g承袭。
+
+
+## 2026-12-01 — Cubic3面积初读实存两网、末矩维度错误
+
+<!-- reviewed-publication-key: r938-the-actual-two-grid-area-start-and-its-single-terminal-frame-comparison-error -->
+
+根全文核e205917note及actual142846030949 traceback：head4b32898b682d7a94322c4cdfd2bad2ccb8a8abbb，17:33:52 endpoint→drift→size strict zip第46行不等长。op.terminal给单ncoeff×3，而入口initial3给全ncontrol×ncoeff×3；主循环0试0新接受。官15518450025/626318B/SHAad0f68b47f9b93270eba4006c5bf19bdf5c0f80b2eec2ee22f68803a9db962e8已上传。
+
+实际保存扩展centers、完整padded controls及两网所有选时rows和itemized fee，旧console没有exclusive；原费下一真正恢复读原账，绝不拿约80秒walltime代替。whole-parameter比较在错误之后，旧并未支付，先前工作短讯提早说已付已改正。原Cubic3双幅结论范围原样，不将setup异常当几何排除。
