@@ -200,3 +200,5 @@
 - [唯一二重角模校准与全四次球的二阶弯曲](results/R935-a-unique-twofold-calibration-and-a-second-order-bending-of-the-whole-quartic.md)：唯一横截性、严格m4谱隙条件和全极重建；连续根的有理实际证书另由H59返回。
 
 - [四次弯曲的两条共轭腿与全极二阶校正](results/R935-two-conjugate-legs-of-a-quartic-bending-and-its-unprojected-polar-correction.md)：实际初形的D、两手性材料幅和同一空间函数的二jet；H60直接续两条已付路径。
+
+- [R938：螺旋二jet真186](notes/2026-12-01-r938-186-helical-keyframe-changes-and-the-remaining-ordered-contact.md)：全η1.249123、κτ1.930641，整时接触仍失败，继续实际时间胞修正。
