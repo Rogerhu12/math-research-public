@@ -1,5 +1,7 @@
 # The full residual mixed-weight symbol on the actual two-step isogeny tree of the original curve
 
+**2026-12-01 后续结论。** [原完整局部行](R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md) 已证明本篇最终指定完整树和 $\Phi_p(C_p)$ 对每个充分大的惰素数都模 $p$ 为零。逐路径、逐多项式的完整树比较仍成立；单条边或单个矩非零不能改变这项已证明的全和消失。
+
 **已证明。** 在同一原级、同一超奇异研究素下，权 $p+3$ 模符号的完整剩余函数可逐多项式、逐路径从 $E_{137}$ 的权二模符号恢复。公式只用原路径的值、每条第一层边下全部 $p$ 个真实第二层同源的首矩，及一个显式的固定归一。应用于原绕行数的整除 $p$ 链，就得到混合临界系数的首位。此公式保留所有首旗、次旗及原 $137$ 扭定标，不断言相应完整数值已知非零。
 
 Use the notation and polynomial conventions of [the primitive winding comparison](R1082-a-primitive-integral-winding-and-its-single-forced-factor-in-the-mixed-supersingular-value.md). Thus $E=E_{137}$, $N=32\cdot137^2$, $p\equiv3\bmod4$ is sufficiently large, $k=\mathbf F_p$, $F_p=\theta(\psi_{137}^{p+2})$ and $\Gamma=\Gamma_0(N)$. For $g\in\mathrm{GL}_2(k)$ act on polynomial arguments by
