@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：c1d1f8806575b7c307b8e27e7e8ff5b0f49f0fb3**（2026-12-01 10:18:08 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：cfca8a51decf84ac4c635c7b180a82e1fbe31047**（2026-12-01 10:22:19 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
-最近真实pull为公开Actions 09:42:21至b5fd9d1f4e2300da390cc534092bac8e5467f592，两README相对b473e4ef70324adf4f657fa136323e76468bde1d空差异，完整实际日志已读；run46619150209/job142543986127，[回执](notes/2026-12-01-actions-rule-pull-receipt-0942.md)。13098 blobs/110961205B/无超限MD；距前次36分22秒。下一真实pull≤10:42:21；2026-12-01 10:18:07 UTC已发只读Actions请求，待实际日志。
+最近真实pull为公开Actions 10:18:22至ccd19ae1efc5bccda4e3a09f241c8abe602b187f，两README相对a10fb47856aafe3f607a018d39c46d1131d133cb空差异，完整实际日志已读；run46625210850/job142565001203，[回执](notes/2026-12-01-actions-rule-pull-receipt-1018.md)。13106 blobs/111054270B/无超限MD；距前次36分01秒。下一真实pull≤11:18:22（计划11:00）。
 
 执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，10:17重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -51,4 +51,4 @@ R1717/1716同一E₀扭上的相反L字符给真实八维两标量Gram；三个B
 
 全部原探针DONE：R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗；run/job/source/outcome pins逐字在open归档链，不重跑。O2/O3所有Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093、h3/h4量词保。O5 R907 artifact404不按摘要重造；O6导子无关小素门仍开。
 
-1724/1726/1728/1729/1727均独审单推，1730/1732分别单推；所有提交号与复核详log。root独占main，非快进立即按最新父头/规则续推；1680重复撤出。下一真实pull≤10:42:21（计划10:20），原生恢复核763a73cf与stash。O0–O6全OPEN，继续原门，不等阶段回复。
+1724/1726/1728/1729/1727均独审单推，1730/1732分别单推；所有提交号与复核详log。root独占main，非快进立即按最新父头/规则续推；1680重复撤出。下一真实pull≤11:18:22（计划11:00），原生恢复核763a73cf与stash。O0–O6全OPEN，继续原门，不等阶段回复。

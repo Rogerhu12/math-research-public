@@ -253,3 +253,10 @@
 - 原P3仍同一个χ含β=1，d₂只付固定差非零。负幂Newton有限log将迹差锁为次数<p的真整多项式，不能仅凭导数与原点零值删除可能pth项。原G★的两个整括号、临界与上尾均入Jtot；z^(p+1)=z²只在原Fp输入点集降取值。
 - 最终文字明确用(6)第一行的完整源导数，whole全计后于I内/p才给Ny；浅第三输入用其自身实际两deck数据同读后合，未被前两C列代掉。单CM留数Σc_i[τ^i]F²/(i+1)尚未消，不把三点总留数零当单点零。
 - H前态逐字归档handoff-archive-2026-12-01-before-affine-quotient-pencil.md，旧全部条件及pins沿链保全。R1730单推733f21eaa721b9502105c36dc7714e4fe63583ee。1731/1733已冻且独审PASS，root继续；1734续真实对应的单Q消费。最近pull09:42:21，计划10:20/硬限10:42:21，O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 10:18 UTC — 实际部分clone/pull及两README差异
+
+- 2026-12-01 10:18:22 UTC公开Actions真实pull成功至ccd19ae1efc5bccda4e3a09f241c8abe602b187f，相对已读a10fb47856aafe3f607a018d39c46d1131d133cb两README空差异；root读完整job142565001203日志（run46625210850），[回执](notes/2026-12-01-actions-rule-pull-receipt-1018.md)保原JSON、blob、topic tree和明确独立检出范围。距前次36分01秒。
+- 13106 blobs/111054270B，无超限MD；本轮前已核workflow仍为bbe2c074269374841781bef2f52bc3616baf400d。原生10:17仍无可用环境，按根规8/17继续纸推与小文本；无数学程序。
+- 下一实际pull计划11:00、硬限11:18:22。R1732已单推a10fb47856aafe3f607a018d39c46d1131d133cb，1733正在root全审，已纠正局部像共轭与固定全局基相等的范围；1731/1734另审。O0–O6全OPEN。
