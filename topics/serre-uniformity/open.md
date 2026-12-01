@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 实际角数与相邻位的新增约束
 
+[R1697](results/R1697-independent-prime-index-fixed-CM-twist-Hessian-height-and-two-Selmer-classes.md)在同一独立r,p、混合号原输入中，反向P_A亦不可有理p除。固定指数2的ERS有限性给原奇m_i；该位真实二次扭惯性迫假定除点还原到指定二挠，全部位使f_A(x(V_A))为有理立方。固定A的Hessian点落入[r]ZG非零，故高度≥r²hhat(G)，但固定曲线高度比较给O_d(1+r²/p²)，矛盾。两原非零类在同一分母二次域L的相反字符，得Sel_p(A^(D_A)/L)维≥2；仅按真实本位值进一步称严格或满有限空间，未把维数下界当完幂排除。
+
 [R1696](results/R1696-independent-prime-index-Frey-twist-nondivisibility-for-all-denominator-signs.md)对四固定d的独立充分大r,p及裸B_r=|Z|^p>1，在R1336同一真六/模p标记上无条件证P_F不可有理p除、β_F为非零普通类；分母正负可混合、无r/p或#N限制。根差判别式比使两Möbius值均为有理立方，全部好位、N与固定2/3/d的ψ₂比较把立方性传给假定除点。若全部角中点，一个1≤b≤10的共同复角选择与有限位同规范高度迫hhat(2bV)≥c h(j)−O(1)，抵触O_d(r²/p²)。真active位的Hessian点深m_i d_i，又与固定[r]G深p m_i矛盾。正一位Kummer值仅需未分歧，允许非零；尚无普通群消失定理。
 
 [R1695](results/R1695-original-Hessian-point-and-fixed-Mordell-formal-depth-exclude-zero-Frey-Kummer-class.md)在R1686–94原四固定域、同指标、全负及p≡11 mod12等全部原假设下，无条件排β_F=0，不限s或#N。真除点的全部有限赋值使f(x(V))=w³∈Q×³；二元Hessian恒等式把它送到固定M_d的有理点。真active i处新点形式深度m_i d_i，0<d_i<p；固定完整秩一基与G在i约化恰阶p，却迫它是[p]G整数倍、深度≥p m_i，矛盾。由R1614，s≥3时原同L上现在有两条独立严格类；这些类的存在仍不矛盾。O0及全部E目标未闭，独立指标/混合号另审。

@@ -646,3 +646,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1696](results/R1696-independent-prime-index-Frey-twist-nondivisibility-for-all-denominator-signs.md)对四固定d的独立充分大r,p及裸B_r=|Z|^p>1，在R1336同一真六/模p标记上无条件证P_F不可有理p除、β_F为非零普通类；分母正负可混合、无r/p或#N限制。根差判别式比使两Möbius值均为有理立方，全部好位、N与固定2/3/d的ψ₂比较把立方性传给假定除点。若全部角中点，一个1≤b≤10的共同复角选择与有限位同规范高度迫hhat(2bV)≥c h(j)−O(1)，抵触O_d(r²/p²)。真active位的Hessian点深m_i d_i，又与固定[r]G深p m_i矛盾。正一位Kummer值仅需未分歧，允许非零；尚无普通群消失定理。
 - O1全文独审、global深审3–4及Silverman §7，root全文与原文终核。根审补入直接j/Δ/c4/c6/三根交比的高度界；实际κ=0及全部有限/无穷规范一致，未假r/p有界或删除正一未分歧类。
 - R1695已单推043418de650e440b48e1c02fcc393b29878bdb8e。H/open前态逐字归档守限，旧已消费的β_F零必要式转归档；四固定域之外与非零Selmer门继续。1697另行审推，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1697 固定CM反向端与双真实类
+
+- [R1697](results/R1697-independent-prime-index-fixed-CM-twist-Hessian-height-and-two-Selmer-classes.md)在同一独立r,p、混合号原输入中，反向P_A亦不可有理p除。固定指数2的ERS有限性给原奇m_i；该位真实二次扭惯性迫假定除点还原到指定二挠，全部位使f_A(x(V_A))为有理立方。固定A的Hessian点落入[r]ZG非零，故高度≥r²hhat(G)，但固定曲线高度比较给O_d(1+r²/p²)，矛盾。两原非零类在同一分母二次域L的相反字符，得Sel_p(A^(D_A)/L)维≥2；仅按真实本位值进一步称严格或满有限空间，未把维数下界当完幂排除。
+- O1全文独审，root全文及ERS Theorem0.1原文终核。原奇重位、真正扭惯性、光滑二挠局参、固定Hessian及两个固定曲线的绝对高度各自付清；逆M的高度用1696已付原三根直接界定。两个素数各自大，无比值限制。
+- 同L的res-cor和相反字符给独立类；本位条件仍分别核，维数下界尚无相反上界。R1696已单推e5caade4d995f0f5f244c6117daffef98c735bd8。继续指定Selmer/global门及1698/99原CM核本位比较，无数学程序。
