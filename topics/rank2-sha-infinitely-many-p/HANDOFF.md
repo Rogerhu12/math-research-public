@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-20:35终端恢复，首次clone又遇重置；随后/dev/shm/rank2-native-20261201-2042以blob:none/depth1/cone+sparse-index成功部分克隆两库，20:38:13/20:38:34真实pull并核四README/QUEUE。发表282前public又真pull20:43:52及20:48:49；private出现fetch-pack invalid index-pack，清除本次113604129B临时包后重试，20:51执行端再不可用，未取得此次commit/push回执。最后成功读点如下。恢复后先检查旧publish进程和工作树，避免重复写；继续真实pull重试。API四README未变且QUEUE正确；API不计pull。19:56:43全账户42未完jobs，未新增CI。旧全记录已保归档。
+20:35终端恢复，首次clone又遇重置；随后/dev/shm/rank2-native-20261201-2042以blob:none/depth1/cone+sparse-index成功部分克隆两库，20:38:13/20:38:34真实pull并核四README/QUEUE。发表282前public又真pull20:43:52及20:48:49；private出现fetch-pack invalid index-pack，清除本次113604129B临时包后重试，20:51执行端再不可用，未取得此次commit/push回执。最后成功读点如下。恢复后先检查旧publish进程和工作树，避免重复写；继续真实pull重试。API四README未变且QUEUE正确；API不计pull。21:00完整读取46708577809/46688370893两run的24个jobs均in_progress，当前未完下界24，未启动CI；19:56全账户数42保旧档。旧全记录已保归档。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-full-depth-supersingular-critical-selmer-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-robert-divisor-simultaneous-arithmetic-survival-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原临界值控制每个whole通常层](results/R1082-one-complete-supersingular-critical-value-bounds-the-full-usual-selmer-group-at-every-prescribed-integral-depth.md)：v A_(p^(B−1))≥2B+log_p|Sha[p^B]|；<4B有限、≤2B+1为零。原h_(p²)估价三亦给全群零；C₂非零时完整有限阶≤p^(vC₂−2)。无穷p门仍开。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原Robert除子的有限算术专化](results/R1082-the-full-marked-robert-divisor-survives-simultaneous-arithmetic-specialization-under-every-prime-to-conductor-gaussian-pullback.md)：显式L对全部Gaussian拉回eigenα而在原完整div g非零，排除有限(Sα−α)分解；p塔估价1−j使其不提供completed C₂非零。原二阶无穷p仍待。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
