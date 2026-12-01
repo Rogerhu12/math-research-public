@@ -112,3 +112,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 
 已证明：若原E137的p-primary Sha无限，由完整范数核whole Sha的正socle及实际CT反号取得真负二阶lift；用q惯性交换子固定剩余读数而指定其在t的socle值。PT排纯q二阶lift，同残余负线在不同真实slope的lift经整p处Kummer下降可线性插值，因此至多一条混合非挠方向为奇阶。至少p−2−r条给正usual且strict q,t的类，逐条独立于旧y_q；另有某非挠阶≤r。新类彼此独立、原r=0和主目标未证。 [完整证明](results/R1082-a-second-original-positive-selmer-class-from-the-mixed-hall-points.md)。
+
+已证明：原q圈真实r<e/2不增的满导子迭代已证：先以无1/p的整消去式计至少e−r条混合阶≤r+1，再用各stage真二阶lift/commutator、p处filtered下降和Howard逐符号switch，选even阶≤旧r。若d=dim Sel_p(E137/Q)，d−1个实际aux初始段各有degree p原完整Heegner域；其本原socle类与一固定Q点合成整个正usual Selmer的基，WC像生成全Sha[p]，末支范数核whole Sha=0。d≤2、原无穷p有限性仍未证。 [完整证明](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)。
