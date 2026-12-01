@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T00:03:13.733771+00:00在公共Actions临时partial sparse clone真实git pull --rebase至db7752ef1306dd0a3069f586099d5a4938dd4cc7；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T00:03:17.321366+00:00在公共Actions临时partial sparse clone真实git pull --rebase至40cacd19f28238c6f4668e43e39fa37aeeadeb30；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。活输入、prepared、真父、唯一未知原件不退，原raw留实际runner并保完整源参/run/whole身份。
 
@@ -41,3 +41,5 @@ root于2026-12-01T00:03:13.733771+00:00在公共Actions临时partial sparse clon
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull b228800d71e41b6b940847abb5aa9e182bd9e77a
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull e02ece0499a8e65c2132b11c722d8c95422ce308
 <!--run156-static-ellipse-->156 [原完整实测](notes/run156-static-ellipse-46519269848.json) 双README真pull 0b6fcfbf9ac2b4b23378b2f9f3b8ca9bf60e86b3
+
+- **R1230。** 真紧凑光滑闭参考D<3.60/reach>.41，完整m2无穷小场在两真口及曲极闭合；单个横截根含三段实际ramp。物理II响应∼ε^−2，小幅结论不供宏幅；完整有限返回/全频仍继续。

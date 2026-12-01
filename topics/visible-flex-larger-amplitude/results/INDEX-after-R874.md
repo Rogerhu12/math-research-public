@@ -29,3 +29,5 @@
 - [R1228](R1228-a-shorter-ellipse-band-admits-closed-nonconvex-comparison-spheres-with-the-material-and-thickness-margins.md)：真正闭非凸比较族的全材料/厚度/闭δE余量；带同g exact，两帽共同g仍缺。
 
 - [R1229](R1229-full-twofold-curved-pole-cap-chart-and-actual-seam-return.md) — 完整曲极帽m2/全角小数据响应与真实world闭合；宏幅口匹配未付。
+
+- [R1230](R1230-compact-thick-reference-and-true-mode-two-weld.md) — 实际厚闭参考与完整m2无穷小闭焊；物理ε^−2放大，有限宏幅仍开放。
