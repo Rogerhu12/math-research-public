@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4284. 已证明：Xi0共同second-Gram头零层，真实N4平方给八次R8的全平方源，纯权常数核心≤64、规范联合核心≤230400。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-N4-square-weight-core-64-and-joint-core-230400.md)列实际even D/d/F与全部低源恢复费；保K²/PK/P²，先16再Z2/U2及支持、再与3600常数位置张量，保全部nil与mixed支持。三未用mean、全PN及物理尺度外保，原图未排空，0数学执行。
+
 - **4282. 已证明：Xi0共同second-Gram头零层的原first-jet平方给非零Δ(A)，deg≤300，绝对QQ纯位置核心≤3600。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-first-jet-discriminant-A-degree-300-and-constant-position-core-3600.md)保两次首一短除、全部Sylvester列差和整数Disc费用；原K的A1模3全四根给Disc1。先全重数A-Artin再两点4×3及纯位置支持；纯权/mixed支持/高PN/mean与原尺度仍完整外保，不称原图空，0数学执行。
 
 - **4281. 公式更正：4276第二整列P-series必须使用迹坐标Z₂=κQ_A,2。** [完整更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)撤回原漏κ等式，核正确4218/4225父稿、一次项及全部乘积误差；直接修订4276。正确输入仍在同有限环内，故9240计数保留。误式未入任何已执行数学程序；旧成功/冻结不重播。

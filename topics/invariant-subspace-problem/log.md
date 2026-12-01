@@ -67,3 +67,9 @@
 - 先完整QQ[w,nu]带六原标签GB、全S对与全standard basis d≤48，再全2d列先成全扫；实际S与规范差完整DAG/原DEN正乘、零AH单独真实1及残余全乘法矩阵均列全。900s/6GiB/外960，0实际执行。
 - 将新增课题外独立.github/workflows/isp-8542-strictsum2-entire-ah-four-minors-two-moments-s48-first-20261201.yml仅供本次数学，固定Python3.12.14/python-flint0.9.0、真实partial pull/两README、run_attempt1；source不进纯文本publisher，无旧入口重播。
 - 近100KB本题log先完整快照并保归档链，当前仅留最近10轮后续追加。限流期间继续纯推并保全部完整稿，恢复后逐条真实pull/检查/推送；普通Hilbert ISP未解。
+
+2026-12-02 03:46 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4284完整674行登记：even η=ε²/κ只用旧单位；真实D/d/F及HB/HC全差、P2/E0/N0/N2/BN四层恢复给纯r/Z的P与实际N(Y)。N4仅H4star²，原δ²/onceδ和全部平方交项保。
+- R8=uP+vK，八次头−9；明确u²P²+2uvPK+v²K²普通返回。先全重数R8²首一16，再旧r支持/首一Z2/有序U2后全部支持给64；不倒新Ar或取K一次。
+- 先64权常数环与4282的3600位置常数环张量，再mixed支持/全余源得规范联合230400。κ/odd/germ原恢复无额外根；mγκ/λ两共轭物理层外保，三未用真实mean及全PN继续。
+- p0全25新高源未完成checkpoint入notes，保33父尾/φ^e/60e幂/κ更正，非results/FIRST。私库pull150s超时，最近成功仍18:45，独立只读retry执行中。新课题外AH6 workflow run46727539751语法失败0job：只将含冒号的pip命令改YAML块，source/JSON/launcher/预算未变，继续首次数学。
