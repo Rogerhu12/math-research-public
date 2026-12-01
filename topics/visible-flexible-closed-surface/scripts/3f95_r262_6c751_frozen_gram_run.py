@@ -78,7 +78,6 @@ class Run(P.Run):
         print(json.dumps(dict(stage='actual-complete-position-selected',accepted=len(events),
                               field_archive=P.B.digest(candidate))),flush=True)
         self.clean_cache(out)
-        args=['--factory',factory,'--exterior',exterior,'--reference',ref,'--candidate',candidate]
         frozen=module('3f95_r262_r447_candidate_diameter').load_field(factory,exterior,ref,candidate)
         cf=frozen.original.definition['full_c_sha256']
         prior=(P.B.digest(candidate)=='bdd15e2baa605206c9b9285f0998a571ae6bbe490cdd6821b4118987f5634e90'
@@ -88,13 +87,17 @@ class Run(P.Run):
             and P.B.digest(ref)=='2416877783d4f22116c0a7aa5e58bd174e5070bcc38579c7fc00b902e44df3ea')
         if not prior:
             raise ValueError('this comparison consumes only the certified complete R453 field')
+        self.after_replay(fields,exterior,ref,factory,candidate,run)
+        self.stop.set()
+
+    def after_replay(self,fields,exterior,ref,factory,candidate,run):
+        args=['--factory',factory,'--exterior',exterior,'--reference',ref,'--candidate',candidate]
         gram='3f95_r262_6c751_frozen_gram.py'
         run('actual-two-fixed-physical-tensors-fixture','3f95_r262_fixed_waist_gram_fixture.py',
             '--factory',factory,'--exterior',exterior,'--reference',ref,'--discovery',candidate,
             '--fixed',fields/'not-an-optimization-step.npz')
         run('actual-local-rank-space-time-frozen-gram',gram,*args,'--self-rank','--rad',256,'--nt',48,
             '--angles',288,'--arc',16000,'--levels',5,'--goal','.00465')
-        self.stop.set()
 
 
 if __name__=='__main__':
