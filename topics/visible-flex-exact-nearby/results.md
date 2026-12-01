@@ -392,3 +392,5 @@
 - [R237：实际有符号有限腰提升的完整高输出](results/R237-signed-finite-waist-lift-and-its-complete-high-output.md)：原97..128消元后高raw≤192余量<4.34e−15/原low target，完整physical transform误差<4.297e−15；两means及非零归一主项均保留。
 
 - [R243：逐点Lipschitz的完整Hilbert交换子与角共轭](results/R243-pointwise-Lipschitz-Hilbert-commutator-and-angle-conjugation.md)：自证C_H=√(3+2e²)<4.22，全zero输出与mean保留；小Jacobian共轭≤4.23ε、signed drift≤6.18||a′||∞，不需Wiener导数。
+
+- [R239：全支撑外域首校正的真实成对方程](results/R239-paired-physical-first-correction-equations-on-the-support-exterior.md)：regular moment消去leading显式负幂，完整wave四项transport先符号抵消；原非零λ与两参考/两符号保留。旧whole-source在新receiver仅给natural宽界3,781,691,000，尚非小性。

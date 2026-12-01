@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:47:09 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:48:35 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至1fc5a8303115c61d1813d408de928ef14d79fd7a；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至0639cf560d47834e54e9c3f6bfe5107896f09d78；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
@@ -31,6 +31,8 @@ R236真实全长两粗端之间S=L−16截面P：A7<19、A0<2e−11、H8193<2^10
 R237原W精确消97..128的signed lift：129..∞raw primitive <4.69e−18/low target<4.34e−15；两density mean亦核。全归一Ve误差<4.297e−15，主项P_H VE0 f保留，非完整高匹配。
 
 R243完整实Lipschitz Hilbert commutator≤4.22||a′||∞，含zero row；真角共轭≤4.23ε（ε≤1e−6），原完整signed drift≤6.18||a′||∞。仅分析引理，点值域扩张和t1仍须另证。
+
+R239全外域两射线首校正的regular moments及成对波恒等式，完整transport四项在Uφ系数前精确抵消；原λ∈[4.664883387833184,4.665329214437577]不删。旧whole-source新receiver的natural宽界<3,781,691,000，不作小性或下界。
 
 ## 同一对象及全部完成门
 

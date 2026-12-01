@@ -215,3 +215,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:40:13 UTC，Astra-exact-fa7bea82-20261201：R243根与physical代理独立全审Hardy正负指数面积界、Hankel系数n/(n+k)、真实zero row、θ_s generator/strong limit及四折物理尺度。4个精确常数门通过，末节S/q由原matrix、UP及R156 q<.825182核；修正一处qquad排字。仅自含分析结论，不提前声称pointwise延拓。H旧正侧全文以27d3395不可变链接保留；CI首8格整source/chain/terminal已读。两README在27d3395无变。
 
 - 2026-12-01 11:47:09 UTC，Astra-exact-fa7bea82-20261201：新增独立负余域full-grid；主核新wrapper全部源、矩阵与3073原格×128列精确集合，48job覆盖2931格且排除142已完成/在跑格。32列分组限制内存，保两mean/全385态及每格有序原source；不改pilot锁文件，完整terminal前不宣称结论。两仓实际pull，公库1fc5a8303、私库76916c6e6根/课题README均无差异；QUEUE认领仍在。
+
+- 2026-12-01 11:48:35 UTC，Astra-exact-fa7bea82-20261201：R239逐式重推GFW两真ray、ρ缩放、两source及完整二阶wave，独立核四系数取消和λ真实范围。AGXW原2962片完整结论的两个正费用按新strict/mixed receiver替换；5项exact有理比较通过，不重原科学、不以宽upper作lower。两README核0639cf560d47834e54e9c3f6bfe5107896f09d78无变。
