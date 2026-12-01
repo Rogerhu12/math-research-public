@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **全Fermat原函数与真实cusp Fourier差的完整恢复**：[R1678](results/R1678-original-global-Fermat-primitive-and-actual-cuspidal-Fourier-adjoint.md)把原ZΩ搬到全Fermat的sZ，证明actual Θphys−ΘH=p(d_Te)^(2p)Θ_R(sZ) modp²；12d_T⁴、底/纤维微分分开，全SS首p极留companion。差在全部fine尖为cusp，前p−1实际Fourier差/p准确恢复Z，故A★(Z)=Σω_jh_j为指定有源行。除p先在整个P对偶付清再限制I；完整Hecke companion差、参考变化、两whole消导组合及G★保留。可恢复不代指定行非零。
+
 - **实际靶商的整三次相位与原有理下一位的源常数消元**：[R1682](results/R1682-original-Frobenius-quotient-integral-cubic-phase-and-rational-Hensel-kernel.md)由原Q线闭相对Fr商的真实α及相容Honda框，逐Artin层ST给B₁³=(σκ_src)³；原同一raw节点的两深余迫θhat≡−1 modp^(p−1)。故ℓ=(β_src A◇³)^−1≡3/Norm(κ_src)³ modp²来自Zp，ℓbar=−3A₁⁶。取原有理y₀=ℓbar w₀的Teich核，Ψ/W±的全部有限系数在Zp；N_lit=N_y+u_ℓw₀D且u_ℓ∈Fp，所以原共同下一位iff N_y^p−N_yD^(p−1)=0于Sym(V)，无需κ_src首p。actualν、G★、全CM/SS、I内整体除p和D零支仍保。
 
 - **原Honda源的平方Frobenius下降与共同二次域比例**：[R1681](results/R1681-original-good-CM-Honda-square-Frobenius-descent.md)对原标准Honda源逐式给[p]₀=Fr²、物理E₀的Fr²=−p，故原闭标记ι^(σ²)=−ι；实际[−1]使两marked形变基相同，完整v_src(u_H)逐系数在W(Fp²)。于是β_src、κ_src及b_src分别在原二次未分歧环/剩余域，不把框自身或全部Ω宣为下降。原有理下一位必要条件为N_T^(p²)−N_TD^(p²−1)=0于Sym(V)，D零仍须N_T零；只得Fp²共同比例，尚非有理充分条件。

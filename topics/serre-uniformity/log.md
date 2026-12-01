@@ -517,3 +517,11 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - 同raw q、同标准靶t的两余项在原节点相减；v_q(p)=e、L−d=de迫θhat+1∈p^(p−1)W。于是ℓ modp²来自Zp，残值由R1676固定。
 - 原y₀的Teich核所有有限系数在Zp。literal与此核的差恰u_ℓw₀D且u_ℓ∈Fp，故一个共同有理下一位的Sym^p(V)判据免去κ首p；不删实际ν、G★、整Hecke或共同导数零分支。
 - global全稿独核，root全文及R1018/HT/原节点来源终核，Katz一般定理原文检索摘录核对。全文纸证无数学程序。R1681已推41026129；指定whole读数非零仍待，继续。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1678 原Fermat primitive的真实Fourier来源
+
+- 在同一good模型上将原Igusa primitive准确变为sZ/u_F^p，保SS的p阶极；actual Θphys−ΘH=p(de)^(2p)Θ_R(sZ)，全部12d_T⁴和原物理Hodge尺度保留。
+- companion承受完整SS首p单极；差在三CM、三个∞及所有fine尖为真全纯cusp。前p−1真实Fourier差/p恢复整个Z，经Pol∞保所有Tate jet与两最高列carry。
+- A★由指定差的有限行读取，原I内除p、整参考变化、完整Hecke companion差及两真whole消导全付；恢复不代指定行非零。O1全文独核找出ω_base/ω_rel记号冲突并在冻结稿修正，root全文终核，无数学程序。
+- 完整实际Actions日志已读：pull04:43:31至1ce65973，run46577782576/job142404507983成功，两README空差异，13011 blobs/109883975B/无超限MD。回执入notes；H逐字归档，下一次实际pull≤05:43:31。全部主门继续。
