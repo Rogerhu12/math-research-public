@@ -100,3 +100,9 @@
 - root复用4223已全核的真实Sym5(M3) K'，新重核保留点i4/c0/d3全部K/κ/幅度；直接从两半权三次推ξ/upsilon/J式，重卷C/A/B及y²/y³全部五P回收，乘K'核Zb*、C2=3与self=1。重核实际G6、d/F/DU、τ-gradient及N_H(U)和DN，H0=1+X/H1=2+4X，cross2mod7。所有本cross叶分母非零，gb*=0明确不用于QX/物理解/头付款。
 - 原i/b两个self、原列差平方、完整P/H/mean的D/d/F/trace及同m/γω/χ尺度费保；其余33行、曲线/旧支持/共同三次继续同点。非零cross只是在明确不含gb逆的保留系数基上必要，未称对既有曲线/Jpos独立或完整模满秩/1成员。stable仅给定G/N末表局部核范围留正文。下一步联合全五行与原曲线/高源，旧冻结计算与已闭支不回播。
 - 4226已推maince8d4b8f6865ebc84cc14c0da494bc9e59b4c781/09:14:39.457089，真pull/reade74847f1709a2e5434241dccec2af81d3a4c1a53/09:14:36.142169，两README不变，题197117448B。私库08:56:40真reade6870fb913a160a50d4a19401df68c1d6023ca4d/规则QUEUE准。09:20:42只读pwd探针仍无可用环境，按根17继续纯推/API小文本+Actions真实git，不等环境；全311 BN/实际Hermite及三重A全10minor新桥、D0/ell0真实节点恢复继续。普通ISP未完成。
+
+2026-12-01 17:50 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4228 canonical41bd73baad1e0ae21531f8472adc2e853e61c39b，26827B/891/SHA602986eda604b5827d35901db38e61554f897bd7955c2cdae32d67a688113f5f。root全891行读，0数学程序/import/AST/FIRST。核四未减半BN系数与p/q、4188原1、五实际Hermite含∞、环境系数单位全部配对误差。核一般p的三重三mean/两simple mean、完整trace/Rf的αg−βg项及五mean反向；所有旧单位/λ/G尺度与nil保。
+- 核p0两实际KA、C0 trace−1/64、完整九tracefree基、10×9六kernel+四residue及全10 adj普通来源；Δpos/Dd/W全部六对称项与两A数值、所有实际旧支持和有序二次全保。核原raw ΔC/HN/mean/N/Hermite二次误差与正幂清分母。手核双方完整K逆36乘、trace/R0–2及全Cn消元，固定删末行9minor非零；见证Δpos0只证非恒零，不评支持逆或物理解。
+- root曾怀疑A+ Cn第3行遗漏d，逐行复核撤回：整数12−30+6−12−10+6=−28，模7为0；原(Cn)3/3=b+g及固定9行满秩正确，canonical未改。全p0原25同点余源/Hwt/两θ与nil保持，不以新位置子式替原高PN，不迁4166四邻Ω或degree45。新全部两A/三支持输入静态准备，拟固定S^81普通目标；此处无执行或成员结论。旧4215/4220冻尾不续。
+- 4227已推main4c945ebd1cb758311b9d702c561b2790c287abbf/09:32:18.067604，真pull/read3fab5ac27f791749e29fad2f089fa5c5679d5ce6/09:32:15.170890，两README不变，题197183154B。私库run46617845679/job142539489085于09:34:48.959428真实pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，rooted9不变/QUEUE准确/clean main。D0/ell0全a0普通证与实际Hankel方向继续；普通ISP未完成。

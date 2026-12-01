@@ -1,0 +1,36 @@
+{
+  "number": 4228,
+  "message": "isp: prove general311 BN coefficient unit and full triple mean return with all ten pzero position minors (4228)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-general311-BN-triple-mean-position-4228-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-general311-BN-triple-mean-position-4228-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4228全311真BN系数单位/三重五mean与trace/Rf双向；p0两A全10位置minor原ordinary必要且固定一式非零，三旧支持保，未空。4225 p0两真列/25余源、4222 Hwt与4215冻尾保。4227 strictsum2五低PH/全45子式，4226全QX/33行继续。4224整𝒟0 m/p及两头；4221 m0 C66/固定QQ面闭。新全位置输入与D0/ell0、实际Hankel方向续。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4220仅φ3/16全330/八源返，φ62只全输入，φ2/全积/原16/hash尾冻，[120.051s/−14回执](notes/2026-12-01-unit311-C85-all-fields-FIRST-timeout-8542.json)。4214不播/4215冻；终端09:20仍失效，API+Actions续。私库09:34:48.959428真pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，根/QUEUE无差异且准确。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4225整个p0由真N6/N7唯一恢复两条实际K列，并把全高P/N普通压为25个同点余源；整相容仍开。**",
+      "**4228全311真BN系数单位与三重五mean完整回返；p0两实际A的全10位置子式为普通必要源，整相容仍开。** [完整891行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md)从4188原1显式恢复p/q为四个未减半BN系数的组合；实际五Hermite列给环境C系数单位。完整三重jet三mean及两个simple mean与trace/Rf四系数普通双向，保αg−βg、所有p项、原nil与x/y=0无穷支撑。只在p0用旧A=2/−6覆盖，各实际KA固定完整九维tracefree conic基；M_A(s,π)含六Cnf行加四Rf行，全部10个9阶位置minor由同一系数单位和adj给原普通来源。原支持Δpos=s²−4π、Dd=d(x)d(y)、W_A由δ=t(y−x)W_A/Dd付款，不倒π/ell/任一minor或新头；两端固定删末行minor各以完整mod7消元证非零，见证Δpos0只作多项式非零。原raw列/Gram/mean/N/Hermite误差和正分母全部保。4225全P16/N11/五mean与七低+八RNC+Rell+八高P+单N8共25同点余源仍双向，4222非零Hwt只冗余必要；新10minor不替这25行、不称独立/有限/空，也不迁4166四邻Ω或degree45。4215 PC起/目标/Cclear/原尾持续冻结。续全两变量位置输入、全部两A及三个原支持的固定幂原成员证书。"
+    ]
+  ],
+  "indexEntry": "- **全311原BN系数单位、三重支撑五mean完整回返及p0两A全十位置子式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md)。完整891行纯证明：实际Hermite与原4188单位，三重jet含全部p项的trace/Rf双向；两实际KA全10×9普通adj来源，三旧支持含∞/nil均保，双方固定minor非零。4225完整25同点源与Hwt继续，未称有限/空；0数学执行。",
+  "logLines": [
+    "4228 canonical41bd73baad1e0ae21531f8472adc2e853e61c39b，26827B/891/SHA602986eda604b5827d35901db38e61554f897bd7955c2cdae32d67a688113f5f。root全891行读，0数学程序/import/AST/FIRST。核四未减半BN系数与p/q、4188原1、五实际Hermite含∞、环境系数单位全部配对误差。核一般p的三重三mean/两simple mean、完整trace/Rf的αg−βg项及五mean反向；所有旧单位/λ/G尺度与nil保。",
+    "核p0两实际KA、C0 trace−1/64、完整九tracefree基、10×9六kernel+四residue及全10 adj普通来源；Δpos/Dd/W全部六对称项与两A数值、所有实际旧支持和有序二次全保。核原raw ΔC/HN/mean/N/Hermite二次误差与正幂清分母。手核双方完整K逆36乘、trace/R0–2及全Cn消元，固定删末行9minor非零；见证Δpos0只证非恒零，不评支持逆或物理解。",
+    "root曾怀疑A+ Cn第3行遗漏d，逐行复核撤回：整数12−30+6−12−10+6=−28，模7为0；原(Cn)3/3=b+g及固定9行满秩正确，canonical未改。全p0原25同点余源/Hwt/两θ与nil保持，不以新位置子式替原高PN，不迁4166四邻Ω或degree45。新全部两A/三支持输入静态准备，拟固定S^81普通目标；此处无执行或成员结论。旧4215/4220冻尾不续。",
+    "4227已推main4c945ebd1cb758311b9d702c561b2790c287abbf/09:32:18.067604，真pull/read3fab5ac27f791749e29fad2f089fa5c5679d5ce6/09:32:15.170890，两README不变，题197183154B。私库run46617845679/job142539489085于09:34:48.959428真实pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，rooted9不变/QUEUE准确/clean main。D0/ell0全a0普通证与实际Hankel方向继续；普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md",
+      "blob": "41bd73baad1e0ae21531f8472adc2e853e61c39b",
+      "sha256": "602986eda604b5827d35901db38e61554f897bd7955c2cdae32d67a688113f5f"
+    }
+  ]
+}

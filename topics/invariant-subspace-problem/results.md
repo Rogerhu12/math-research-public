@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **全311原BN系数单位、三重支撑五mean完整回返及p0两A全十位置子式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md)。完整891行纯证明：实际Hermite与原4188单位，三重jet含全部p项的trace/Rf双向；两实际KA全10×9普通adj来源，三旧支持含∞/nil均保，双方固定minor非零。4225完整25同点源与Hwt继续，未称有限/空；0数学执行。
+
 - **严格总和二互补的五条真实低P/H一次行、全2×10模与非零位置cross** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md)。完整883行纯证，P6−k3H4只正乘匹配实际尺度，保全k3零面；全部45二阶子式有原ordinary乘子。真实K/五P恢复/G/N全表给无gb逆cross非零，gb0见证不评QX或物理解；完整33同点源继续保，不称独立余维/有限/空，0执行。
 
 - **严格总和二整互补：真实b列五P-jet唯一恢复与全分量mean首一二次** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md)。完整1168行纯证，旧ell_b头/有限逆保全nil，真实K列/支撑/四曲线双向；29完整余行及全尺度。恢复列不含X，双self全费使三mean共同首一QX扩至整分量，33行同一free2环境及原Nw一次，不复计已消费P2、不称全图有限/空，0执行。
