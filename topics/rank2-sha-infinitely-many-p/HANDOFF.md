@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-same-complement-hall-norms-whole-relative-wc-exponent-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-plane-point-norms-all-projective-directions-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[同补域真Hall范数与whole relative WC指数](results/R1082-actual-hall-point-norms-on-the-same-complements-and-the-exponent-of-the-whole-elliptic-splitting-kernel.md)：全kernel整trace付pure w、mixed w+1；单orbit若有inactive constituent必多一z，真(h−1)W∈zB(F)才可整除去损失。任何split WC cocycle的c(gh)皆同域actual norm源，305迫p^mΞ=0（全H¹、不限usual/Div）。禁止的p^(m+1)类仍未造出。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原p²平面本身的全projective真point norm](results/R1082-the-original-two-generator-pencil-alone-bounds-genuine-point-norms-in-every-direction.md)：point源无需cap fields，齐次transfer/gap给全H、θ(H)≠0 norm⊂z_θ^L，单轴top r pairs可取L=br。共享actual X与pP分解均整；所有在U=C Kχ分裂的whole WC类被p灭。仍须真正此U上的p²类，不以finiteSelmer donor替point。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
