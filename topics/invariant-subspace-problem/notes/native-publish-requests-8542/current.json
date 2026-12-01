@@ -1,32 +1,32 @@
 {
-  "number": 4225,
-  "message": "isp: recover both actual pzero columns from full N6 and N7 and compress all high sources ordinarily (4225)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-pzero-full-N6-N7-4225-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-unit311-pzero-full-N6-N7-4225-8542.md",
+  "number": 4226,
+  "message": "isp: recover the entire b column and extend the mean monic quadratic to the whole complement (4226)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-full-b-column-4226-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-full-b-column-4226-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4225 p0真N6/N7唯一两K列，8RNC/Rell/七低/八高P/单N8共25余源与原PN/五mean双向；4222非零Hwt保，4215尾冻。4224 311整𝒟0原m/p、真P2两头、十六偶奇及HiHj厚度续。4221 m0 C66必要式及每固定QQ R面闭，4220尾冻。4223 strictsum2整Δρ0三同点K/正乘伪除adj给非零位置必要式，Djet²/T30²及4219全35行保。各一般图未空。"
+      "- 外均值5：4226 strictsum2整互补五旧P头唯一b列，不含X，三原mean全图首一QX；29/33同点余源、双self/全nil及4223临界必要式保。4225 p0真N6/N7唯一两K列/25余源与原PN/五mean双向，4222非零Hwt保，4215尾冻。4224 311整𝒟0原m/p、真P2两头及十六偶奇/HiHj厚度续。4221 m0 C66必要式及每固定QQ R面闭，4220尾冻。各一般图未空。"
     ]
   ],
   "openLines": [
     [
-      "**4222整个p0由真实N5得到同K六次/九次位置行及非恒等零纯(m,t)普通必要式；整相容仍开。**",
-      "**4225整个p0由真N6/N7唯一恢复两条实际K列，并把全高P/N普通压为25个同点余源；整相容仍开。** [完整636行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md)接4218/4222。N6/N7保C00/C01与ek/RN，原P5父费先付；旧χq*δ²头恢复第一列末两项，经原P0…5有限反演得第二列。两列K^-1/八RNC、双self平方/BC/r2C全保；λ/d及x*−y*只沿实际旧像付款，x*=0/y*=0无穷支撑保。明确Qhom=Y5Q(X/Y)，同节点完整三次/二次差把高N8…10归单N8、高P6…15归八行P6…13。七低+八RNC+Rell+八高P+单N8共25行，连全部trace/Gram/germ/幅度/支撑/essential/rank，与原P16/N11/五mean普通双向；θ父费极阶≤4/5，两θ/两A仍用原覆盖。4222非零Hwt只作有父乘子的冗余源，不代替原位置行；有限/空性仍开。4215 PC起/目标/Cclear/原尾持续冻结，续三重A实际dual mean及固定K位置相容。"
+      "**4223严格总和二互补分量的整临界二重层得到非零保留位置必要式；全图仍开。**",
+      "**4226严格总和二整互补分量已唯一恢复真实b列，并将原mean首一二次扩至全分量；原相容仍开。** [完整1168行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md)接4216四CRT，不倒Djet。原Ev修正保DP差，五个P1…5均以旧ell_b=3(2u−3)/(2r²)头依序恢复Bj；固定六项有限逆保任意nil，ell_b分母至多9。K^-1全列、Gamma_b实际像、xb、四RNC及完整self平方双向返；余10P+11H+4mean+4曲线共29行，另保Ev/定义/支撑/公共三次。P2已用于恢复B2，不再计独立rho二次。阶梯性给整Zb*不含最后查询X，四偏导为−2D*/ell_b且不倒D*。保i四低查询后真实Gflat=G0+2XH，i/b两个self及mean全部交叉费保；三个rest mean仍以旧单位组合给QX=X²+aX+b，无新单头/norm逆。原Nw为ell0+ell1X，ell1未付，完整无逆norm保双零厚面。辅助33行只除同一QX为AF+XBF，不拆系数；初始free2仅相对u,v,c1,c2,c3,rho,xc,xd,w，物理商非free且未称全位置有限。原实际chi/公共三次/γw、全部尺度和高P/H继续同点。4219开图及4223整临界Djet²/T30²三K/正乘adj非零必要式仍保；继续全高H/mean/真实曲线相容，旧JΦ及所有冻尾不重开。"
     ]
   ],
-  "indexEntry": "- **整个p0的完整N6/N7、两实际K列唯一恢复与全高P/N普通压缩** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md)。完整636行纯证，C00/C01交项及原P5父费全保；旧头恢复两列最后系数，八RNC/双自项/r2C/真实BC边付款。全齐次节点差把高N归单N8、高P归八行，25显示余源连原尺度/支撑与全P16/N11/五mean双向；未称有限/空，0执行。",
+  "indexEntry": "- **严格总和二整互补：真实b列五P-jet唯一恢复与全分量mean首一二次** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md)。完整1168行纯证，旧ell_b头/有限逆保全nil，真实K列/支撑/四曲线双向；29完整余行及全尺度。恢复列不含X，双self全费使三mean共同首一QX扩至整分量，33行同一free2环境及原Nw一次，不复计已消费P2、不称全图有限/空，0执行。",
   "logLines": [
-    "4225 canonical2f1d33613d8310ab8d0e2b2ec33a6a767f69a763，20342B/636/SHAcbed11514452c6f356a162728193fca8ba395e49c7d11d0899264a872acf4200。root全文读81aa原629行，最终只加7行Qhom=Y5Q(X/Y)、Phom=Y15P(X/Y)、Nhom=Y10N(X/Y)约定，原629行逐字同；0数学执行/import/AST/FIRST。root读取4202f768原238–272行C00/完整N，并直接以N(eA)复得C00，逐项手卷N6/N7全部项。",
-    "root从Δ^j/Y^(j−1)重核完整h5/P5父式和aGr0符号，核C00/C01首次项、RN/ek原乘子、同χq*δ²头及实际theta4/5费用。两条实际K^-1列均唯一，八Veronese/λ像付款、两个self平方、真实BC与C二阶r2C全保；原D/d/F/trace随完整Gram变化。原hom方向已明确，root核两个真实节点三次/二次误差及N9/N10/P14/P15普通返，不反x/y，simple∞保。",
-    "原七低+八RNC+Rell+八高P6…13+单N8=25显示余源，连全部原定义/支撑/幅度/germ/essential/rank与原P16/N11/五mean双向；Hwt仅旧非零普通后果，不冒充独立余维。theta两图与A两CRT只用原见证及有限正幂费用，未反新头。stable局部核范围准确留正文，不扩大全文。4215冻结QQ(t)[m]尾未执行，继续三重A的实际dual mean/trace-free位置限制。",
-    "4224已推mainb027755a11527f52f3253442ee107481efed1992/09:03:44.558575，6次并发非快进均立即pull--rebase/规则比较再推，第7次成；末真read83d58af4a21381c8b1cf3d0ffdf7408f05e24297/09:03:42.325813，两README全程未变，题196975677B。私库08:56:40真reade6870fb913a160a50d4a19401df68c1d6023ca4d/根规则QUEUE准确。strictsum2整b列五jet恢复、整𝒟0后继继续，普通ISP完成标准未达。"
+    "4226 canonicalbc6af20740ec45f6c14c4e91a0513867e2368406，26323B/1168/SHA27d9d2b35ef847d019399ef9403934eb77089d0c79f65e24a6e93c3a70ffc2c4。root全文分1–600及601–1168读完；0数学程序/import/AST/FIRST。手核未商Ev矩/DP/D²P、旧ell_b值与修正F、五个完整Taylor行、三角普通理想相等和任意nil底环的六项有限逆、ell_b最大9分母。",
+    "真实K^-1整b列/Γb旧像和xb的普通差、四RNC递推及两线性+平方self费、完整N/mean/Gram差、原实际m/γω/χ/公共三次均核。原P1…5已消费，特别不再把P2算独立rho二次；余10P+11H+4mean+4b曲线=29行连原定义/支持与原全系统双向，不称位置有限。",
+    "root核全部阶梯依赖及四偏导−2D*/ell_b，整Zb*不含X；i/b两self同时用完整二次Gram差，不漏交叉项。真实Gflat=G0+2XH，原三rest mean的共同旧单位头给整分量QX首一2；root直接重推N_H(U)含−αμEv/r²，原Nw一次及无逆norm保双零/厚度。33同X行只取AF+XBF，未拆两系数，不迁Djet逆。stable仅(25)–(27)有限逆/分母界局部核范围如实留正文。",
+    "4225已推main0c7a795c9fca7b7f65be5ecb0187ad07a67e182c/09:10:19.112912，真pull/read874eafcc5d796102ed2f4d3ee78af919cad8a572/09:10:15.620206，两README未变，题197043612B。私库08:56:40真reade6870fb913a160a50d4a19401df68c1d6023ca4d/规则QUEUE准。general D0的ell0原节点/高源与p0真实triple-A mean/固定K全minor接口并行继续，所有旧执行冻尾保持，普通ISP完成标准未达。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-full-N6-N7-two-actual-columns-and-complete-high-P-N-ordinary-compression.md",
-      "blob": "2f1d33613d8310ab8d0e2b2ec33a6a767f69a763",
-      "sha256": "cbed11514452c6f356a162728193fca8ba395e49c7d11d0899264a872acf4200"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-full-b-column-five-P-jets-and-whole-component-mean-monic-quadratic.md",
+      "blob": "bc6af20740ec45f6c14c4e91a0513867e2368406",
+      "sha256": "27d9d2b35ef847d019399ef9403934eb77089d0c79f65e24a6e93c3a70ffc2c4"
     }
   ]
 }
