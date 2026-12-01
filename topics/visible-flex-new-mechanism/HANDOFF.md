@@ -29,7 +29,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 [H51真实全九载荷](results/R935-a-full-two-witness-chord-with-nine-actual-loads-on-the-eight-cap-metric.md)run46561264342/档15446137435/37532402891ns，前8结各6共48跨路径修正；末选纯双平台0修正，不能称末48步。终材比下≥.30652035，全独η33.825847/κτ8.48959/球−.216493；.84结κ234.714，首平区Hess det10.346，完整g/reach未成。真全参数与S5物理钟保档，首次Path解析失败0科学另记。
 
-[H52对向盘转](results/R935-opposite-rotations-of-eight-material-points-on-the-fixed-eight-cap-sphere.md)七件310d7a38：同7df5的完整新种全时reach>.508、八真平点两手RMS/D0>.33、四唯一奇异标排终像全等。椭圆正坐标/真实侧弧钟使全side像不变，丘同面共转；下凸用原点r≤1.02作rim间隔。种有真实剪切，整XYZ含首O(t)，八点全部自由且有理Davenport两号重测；修后reach另求。两入口都从真H50取方向，不能互加计数。
+[H52真14空间](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)run46562960452/档15445734268/84266122146ns/407项，同7df5。独η9.467136/κτ1.001107/球+2.72e−13，材下/5.06=.33474296，双模型有理幅/标对初导均过。裸种reach>.508不授修后；完整g/reach未成。下一输入改成真实双曲脸与厚.8的全材料，旧H52仅作形状方向。
 
 ## R940B：两支真实四元数末态与正尺度能量续算
 
