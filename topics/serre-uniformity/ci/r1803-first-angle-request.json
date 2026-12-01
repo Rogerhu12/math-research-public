@@ -1,0 +1,36 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-r1803-first-angle-20261201",
+  "primes": [
+    71,
+    179,
+    191,
+    227
+  ],
+  "raw_primes": [
+    71,
+    179
+  ],
+  "cases": {
+    "71": {
+      "residue": 17,
+      "lift": 940,
+      "locus": "twist"
+    },
+    "179": {
+      "residue": 44,
+      "lift": 24030,
+      "locus": "original"
+    },
+    "191": {
+      "residue": 19,
+      "lift": 7086,
+      "locus": "original"
+    },
+    "227": {
+      "residue": 57,
+      "lift": 32064,
+      "locus": "original"
+    }
+  },
+  "question": "Compute only the previously uncomputed first odd angle at known odd-3/5 shared arithmetic lifts, with original terminal and raw Artin-Hasse comparisons. No rescan of even or odd-3/5 arrays."
+}

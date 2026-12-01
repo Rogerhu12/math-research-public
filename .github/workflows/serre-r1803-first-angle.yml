@@ -1,0 +1,49 @@
+name: Serre R1803 first angle at known odd lifts
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-r1803-first-angle.yml"
+      - "topics/serre-uniformity/probes/r1803_first_angle_known_lifts.py"
+      - "topics/serre-uniformity/ci/r1803-first-angle-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-r1803-first-angle
+  cancel-in-progress: false
+jobs:
+  new-first-angle:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - name: Fetch fixed source and read the new first-angle slot
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_FIRST_ANGLE_ROOT="$RUNNER_TEMP/serre-r1803-first"
+          export SERRE_FIRST_ANGLE_ROOT
+          git init --quiet "$SERRE_FIRST_ANGLE_ROOT"
+          git -C "$SERRE_FIRST_ANGLE_ROOT" remote add origin https://github.com/Rogerhu12/math-research-public.git
+          git -C "$SERRE_FIRST_ANGLE_ROOT" sparse-checkout init --no-cone
+          git -C "$SERRE_FIRST_ANGLE_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/probes/r1803_first_angle_known_lifts.py' '/topics/serre-uniformity/ci/r1803-first-angle-request.json'
+          git -C "$SERRE_FIRST_ANGLE_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_FIRST_ANGLE_ROOT" checkout --detach --quiet FETCH_HEAD
+          python3 - <<'PY'
+          import datetime, hashlib, json, os, pathlib, subprocess, sys
+          root=pathlib.Path(os.environ["SERRE_FIRST_ANGLE_ROOT"])
+          base=root/"topics/serre-uniformity"
+          script=base/"probes/r1803_first_angle_known_lifts.py"
+          raw=(base/"ci/r1803-first-angle-request.json").read_bytes()
+          params=json.loads(raw)
+          head=subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"],text=True).strip()
+          assert head==os.environ["GITHUB_SHA"]
+          print(json.dumps({"kind":"r1803_first_angle_identity","source":head,"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source_sha256":hashlib.sha256(script.read_bytes()).hexdigest(),"params_sha256":hashlib.sha256(raw).hexdigest(),"parameters":params}),flush=True)
+          argv=[sys.executable,str(script),"--primes",*map(str,params["primes"]),"--raw-primes",*map(str,params["raw_primes"])]
+          result=subprocess.run(argv,cwd=root,capture_output=True)
+          print(result.stdout.decode(),end="",flush=True)
+          print(result.stderr.decode(),end="",file=sys.stderr,flush=True)
+          print(json.dumps({"kind":"r1803_first_angle_output","exit_code":result.returncode,"stdout_bytes":len(result.stdout),"stdout_sha256":hashlib.sha256(result.stdout).hexdigest(),"utc":datetime.datetime.now(datetime.timezone.utc).isoformat()}),flush=True)
+          if result.returncode:
+              raise SystemExit(result.returncode)
+          PY
