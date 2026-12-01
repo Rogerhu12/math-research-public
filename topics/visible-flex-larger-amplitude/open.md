@@ -157,3 +157,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1268 — 两横行精确的任意平面截圈定量近刚性；真实空间截圈继续
 
 全平面材料截圈且两横向Gram精确时，真正全自由中心/截圈/角钟在1ppm纵误差及reach下，单一E3对齐全材料误差<5800η；B=1/256版<6600η。涵盖非凸/平直段与反射，不排真空间截圈或两行仍误差类。 [完整手证](results/R1268-planar-material-sections-with-two-exact-rows-are-quantitatively-rigid-at-one-part-per-million.md)。继续实际全三维共同g方程。
+
+## ACTUAL205 — original unit2 resumed; new whole torus input continues
+
+原unit1/receipt 404在POST前；实际bootstrap46631561547于10:56:51经CLI返回unit2/run46631625352，原S/A/O与完整raw/ledger均不改，不重跑旧单元。详[实际续接](notes/2026-12-01-run160-unit2-actual-complete-parent-recovery.md)。Run163由R1267启发，真周期三Cartesian场、8有限点cardinal约束，一次共设计后严格冻完整F0与g；自由空间截圈R1269/wholebank方程同步推进，无科学提前执行。

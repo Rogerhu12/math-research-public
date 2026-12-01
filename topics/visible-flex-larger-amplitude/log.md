@@ -579,3 +579,11 @@ ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.30181
 按根15本条仅退已结束可复算Run41的完整派生报告；完整生成源/全部参数/独立输入/真实终态run与whole current/original历史身份已逐项固定，保全部recipe、结论及整件历史恢复。实际公共CLI hook逐项核原件后写真实receipt再删选定报告，独立commit/push。Run39有真实consumer不退，其他真父/活输入/prepared/未知原件不动；只按本条实际receipt计净变化，194旧收益不重计。
 
 本条公共Actions真实CLI pull于2026-12-01T11:10:05.412997+00:00至9c11cb01be0e574a86a76623287691eaad67a15b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ACTUAL205 — Astra-larger-e4e2a2bf-20261126
+
+原Run160完整unit1后续GET404已以整原异常定位，未POST；独立恢复脚本不改S/A/O/原256盒单元。实际root bootstrap46631561547/job142587140725整22715B log已读，真实CLI rc0返回unit2/run46631625352，原fullparent/917504B ledger全继承。实际完整intent15477589810及receipt15479845176在原Actions，详独立note。原159整32614B note示06/07已raw、01设计完成但其shared raw尚空，九支继续，无F3；161不激活。原162完整失败不重复，Run163新整个torus自由Cartesian输入正在写，所有3Gram一次设计后冻g再精化。local executor持续不可用且10:58V8运行时替换，已从真实已推checkpoint200和固定Git恢复，核真实外部操作后继续；完整checkpoint205保所有新实际身份与准备状态，无伪重启/伪完成。
+
+本条公共Actions真实CLI pull于2026-12-01T11:10:15.197106+00:00至b23c4741f36548dca097f2bb0aa7f117fb5f4f5e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+205首行政run46632890054/job142591754694在任何main clone/pull/commit前因publication helper的路径范围拒绝checkpoint205的main写入；完整20985B原log/SHAf48d43edd1e3bdc15f84615e1e3deeb370e8deb6d4ad86b37eb83b9295abecf0已读。checkpoint已完整持久存在control4f22f39…，本续接只移除其main副本条目并将HANDOFF指向该真实不可变完整版本，不扩大helper范围；全部原科学、证明、退休规格与逐条普通CLI规则不变。

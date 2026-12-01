@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T11:10:05.412997+00:00在公共Actions临时partial sparse clone真实git pull --rebase至9c11cb01be0e574a86a76623287691eaad67a15b；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T11:10:15.197106+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b23c4741f36548dca097f2bb0aa7f117fb5f4f5e；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -70,13 +70,13 @@ root于2026-12-01T11:10:05.412997+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1253/Run160。** 原unit1科学rc0/raw15472037947、ledger917504B全保；原异常整读证实receipt metadata404在POST前。完整unit2恢复三行政件准备，S=A ab0349d…/O e60877c…及256盒算法不改，未冒已dispatch。见[原note](notes/run160-continuous-certificate-46608349857.json)。
+- **R1253/Run160。** 原unit1真父15472037947/917504B ledger全保；404证实在POST前，实际bootstrap46631561547经原CLI续派unit2/run46631625352。S=A ab0349d…/O e60877c…及完整256盒算法保持，见[真实续接](notes/2026-12-01-run160-unit2-actual-complete-parent-recovery.md)。
 
 
 
 
 
-- **Run159。** S=A bab735a6…、design46596944893原十二分支持续；09:56原note仅06/07完成D1–3并有整raw，其余十支继续，无冻g/F3，161保持INACTIVE。原源/预算不变，详[实际续算/首启](notes/2026-12-01-run162-actual-original-audit-continuation-launch.md)。
+- **Run159。** S=A bab735a6…、design46596944893原十二分支；10:56整note示06/07完整raw，01设计已rc0而shared note尚无其raw，其余九支继续。无冻g/F3，161 INACTIVE；原源/预算不变。
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 9bffbbcc5f90d01dad63096f9764f5ce37ccbcb0
 
@@ -123,3 +123,5 @@ root于2026-12-01T11:10:05.412997+00:00在公共Actions临时partial sparse clon
 - **R1267。** 固定B=1/256真整torus D0<1.975、全reach≥.215、δmat>.4999/δE>0；改半径及conformal后reach>.214/δmat>.498，µ仍欠。[手证](results/R1267-a-moderate-fixed-parameter-gives-a-complete-thick-tube-and-the-same-conformal-reduction.md)。
 
 - **R1268。** 平面截圈且两横行精确时，η≤1ppm及reach使全材料距初始刚像<5800η（B=1/256版6600η）；不排非平或两行近似类。[手证](results/R1268-planar-material-sections-with-two-exact-rows-are-quantitatively-rigid-at-one-part-per-million.md)。
+
+- **续接205。** 完整状态与195/200历史链、全部实际publication/原父/准备职责见[checkpoint205](https://github.com/Rogerhu12/math-research-public/blob/4f22f39a1fc668500f21ea02abddd784cbf15ae7/.github/publication/visible-larger/session-checkpoint205.json)。Run163正写全period三Cartesian输入，一次设计后冻完整F0/g；尚未science启动。
