@@ -1,0 +1,31 @@
+# A strictly negative fifth compatibility work at every first phase of the thick quartic threefold construction
+
+Let \(X(z,p)=(\rho(z)\cos p,\rho(z)\sin p,z)\) with \(\rho^2=(1-z^2)(b_*+(1-b_*)z^2)\). Here \(b_*\) is the exact ground calibration of the circular order-three problem. Set
+\[
+ \sigma=3296634927235203/4503599627370496,\quad
+ P=\operatorname{diag}(\sigma+q_*,\sigma-q_*,1),\quad L=P^{-1/2}.
+\]
+Choose the unique positive cubic-compatible root at this fixed mean. Its directed bracket is \([1203041573942762677092198749058833,\ 1210366521725788556805716288234691]/20769187434139310514121985316880384\). The static input is the metric induced by \(LX\). Its middle reach divided by its diameter exceeds \(1/10\). The selected threefold first fields have a regular full-sphere fixed-metric development through order four at every phase. [Signed meridian inverses, cubic bracket and thickness](R935-twenty-true-meridian-energy-gaps-and-an-interval-of-thick-cubic-compatible-ellipses.md).
+
+**Fifth order.** Fix the equivariant meridian right inverses, rigid gauge and zero fundamental component of the freely chosen higher coefficients used in the fourth-order construction. For its normalized fundamental first velocity at every phase \(\alpha\), the signed fifth work in its own parallel channel is strictly less than \(-1.73\). In particular the corresponding lower jets have no fifth position coefficient solving the next exact Gram equation. This applies to both signs of the horizontal traceless parameter after the azimuthal change of axes. Its scope is the specified jet construction on this one fixed metric. A general \(C^2\) family need not admit such a fifth jet. Other first fields, independent homogeneous fields outside this construction, other means, other radial profiles, and the finite Gram tolerance remain separate questions.
+
+For the two reflection axes the new directed intervals, in their co-rotated bases, are
+\[
+ W_0\in\left[\frac{-1757822890391266551}{288230376151711744},
+                    \frac{-7987355359680570623}{4611686018427387904}\right],
+\qquad
+ W_{\pi/2}\in\left[\frac{-14217140647705029269}{2305843009213693952},
+                    \frac{-16576982995548269809}{9223372036854775808}\right].
+\]
+The fixed quartic work extension was evaluated at \(q=15/256,-15/256,0,15/512,-15/512\) with independent outward enclosures on all five values. Interpolation with directed parameter intervals at \(q_*\) and \(-q_*\) gives the bounds displayed above. Quarter rotation of the fundamental phase corresponds to changing the sign of the horizontal traceless coefficient in this threefold construction. The [equivariant fifth-order decomposition](R935-all-first-phases-of-the-threefold-fifth-order-compatibility-work.md) gives
+\[
+ \operatorname{Re}(e^{-i\alpha}\mathcal W_5(e^{i\alpha}))
+     =W_0\cos^2\alpha+W_{\pi/2}\sin^2\alpha .
+\]
+Both rational upper endpoints are less than \(-173/100\). Every combination in the formula has this same strict upper bound. A first amplitude \(r>0\) multiplies the co-rotated work by \(r^5\). The exact Gram range would require vanishing of both stress contractions.
+
+The lower-order choice of a fundamental kernel representative can also be released. Denote the normalized \(j\)-th position by \(U_j(v)\), a homogeneous polynomial of degree \(j\) in the two real first coordinates \(v\). At this same fixed \(q_*\) the full Gram of \(F(v)=LX+\sum_{j=1}^4U_j(v)\) agrees with the prescribed metric through total degree four in \(v\). Indeed each homogeneous error vanishes on every line \(v=rw\) by the all-phase four-jet result, so it vanishes as a polynomial. Allow \(v(t)=tw+t^2w_2+t^3w_3+t^4w_4\) and arbitrary time-dependent ambient rigid motions. At grade \(j\), for \(2\le j\le4\), adding \(t^jw_j\) contributes precisely the fundamental field \(U_1(w_j)\) to the coefficient that is being matched; the earlier coefficients stay fixed. An order-\(j\) rigid velocity is removed in the same way by an order-\(j\) Euclidean motion. Thus every recursively chosen freedom in these fundamental and rigid kernels can be absorbed, even when the first phase drifts with load. The degree-five homogeneous Gram error evaluated on \(v(t)\) has order-five term equal to its value on \(w\) alone. Rigid motions leave it unchanged and every prospective fifth coefficient adds only a term in the range of the linearized metric operator. The same strictly negative stress therefore excludes fifth-order continuation for all these choices. This extension makes no completeness claim about further independent homogeneous modes outside the stated kernels.
+
+Three interval Newton contractions started in the original true-ground bracket \([2686914421278407,2686914421279431]/9007199254740992\). Their returned widths are smaller than \(1.43\cdot10^{-23}\), \(1.22\cdot10^{-46}\), and \(9.23\cdot10^{-96}\), respectively. On the resulting subinterval the calculation used eleven already certified stage-specific inverse bounds from the narrower of the two original schedules. The original twenty-two bounds across both schedules remain in their original computation. New degree-386 polar response residuals and a globally regular ambient Darboux stress gave the five node enclosures. [Contraction, residual bounds and ambient stress](R935-contraction-of-the-known-meridian-ground-and-high-precision-response-residuals.md).
+
+The [scientific job](https://github.com/Rogerhu12/math-research-public/actions/runs/46664209280/job/142701593429) completed on 2026-12-01 at 17:12:31 UTC on main `e58df106b539ba5de0349c9e652817a4475ef646`. The closing new exclusive scientific fee was 10672181602548 ns. Its source receipt was run 46636193716, job 142603206630, artifact 15483931235, SHA-256 `78c94365d48c14eb723f3e3e73f3aa011e05b86af188d2a748e7f41e82790d13`, with its own 918351665804 ns closing fee. The new [official archive](https://github.com/Rogerhu12/math-research-public/actions/runs/46664209280/artifacts/15515287071) has 31676 bytes and SHA-256 `eecc0c17402753ffeabfca778d22f016433942a18c276456225fdac80ae80efe`. It retains the three exact ground brackets and slopes, ground and response residual budgets at each saved stage, all five directed node intervals, both actual compatible-axis enclosures and the final clock.

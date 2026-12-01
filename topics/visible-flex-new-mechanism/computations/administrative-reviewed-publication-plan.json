@@ -1,0 +1,98 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-a-strict-fifth-order-obstruction-at-every-phase-of-the-specified-thick-quartic-construction",
+      "message": "R935: prove the all-phase fifth-order obstruction for the specified thick quartic construction",
+      "map": {
+        "results/R935-a-strictly-negative-fifth-work-at-every-first-phase-of-the-compatible-quartic-threefold-construction.md": "385f0733edc8a2b39dc935775a8791817cdc938d"
+      },
+      "title": "H85实际两第五功全负及指定quartic全首相排除",
+      "open": "- [H85严格全首相排除](results/R935-a-strictly-negative-fifth-work-at-every-first-phase-of-the-compatible-quartic-threefold-construction.md)：指定quartic、σ3296634927235203/4503599627370496、真兼容q*及同equivariant高阶规范及其三重/刚体低阶代表，真W0/Wπ/2均<−1.73，经已刊H79凸组合作全部首相第五阻碍。官15515287071/10672181602548ns；只排该第四jet的第五延拓，未排其他齐次自由/初速/材料/一般C²与1e−6近似，继续新octic真实输入。",
+      "log": "根全文读1c0774完整定理，并实际核job142701593429：run46664209280/heade58df106b539ba5de0349c9e652817a4475ef646；新五节点15/256,−15/256,0,15/512,−15/512有向值各印，真实q*与−q*插值得W0∈[−1757822890391266551/288230376151711744,−7987355359680570623/4611686018427387904]、Wπ/2∈[−14217140647705029269/2305843009213693952,−16576982995548269809/9223372036854775808]，actual signs[-1,−1]。\n\n根只读取既有H79全首相证明作为应用依据，未重做它：固定同线性meridian逆/rigid gauge/高阶fundamental零规范，W5 co-rotated real=W0cos²α+Wπ/2sin²α；两真上端均<−173/100，单位全相不可能零，幅r>0乘r5。它排指定第四jet的第五解，不能推广到独立未规范的高阶齐次自由、其他首速/σ/径型、一般C²时间族或给1e−6数值排除。此quartic真中体厚度与octic H92/H95状态严格分开。\n\n三interval Newton真ground收缩、新386阶极响应残差与五node原档保留，旧22个逆的窄schedule11真常数直接复用不重算。末新费10672181602548ns实际FINAL印；原918351665804ns另账。官15515287071/31676B/SHAeecc0c17402753ffeabfca778d22f016433942a18c276456225fdac80ae80efe于17:12:29上传，run17:12:31success。限定子问题已闭，下一实际octic primary/cubic/有限实体继续。\n\n尚未stage的最终385f0733逐字保原1c0774、只插低阶核代表段，根核prefix/suffix完全相同并全读新证。F(v)=LX+Σ1..4 Uj(v)在每条二维首速射线Gram无≤4项，故多项式恒无这些项；逐阶v(t)=tw+t²w2+t³w3+t⁴w4和时变欧氏刚体吸收所有所述fundamental/rigid自由。grade5只留E5(w)，新增第五位置是linearized range，stress不变。若存在其他独立齐次核仍不覆盖，不把已知两维fundamental假装全核。"
+    },
+    {
+      "key": "r935-the-actual-two-primary-face-enclosures-remain-unresolved",
+      "message": "R935: record the two unresolved primary-face enclosures on the actual octic rectangle",
+      "map": {
+        "results/R935-the-two-returned-primary-ground-face-enclosures-on-the-octic-rectangle.md": "020f329e3859fb53ed8fe4b965bcc51ca9531bba"
+      },
+      "title": "H95实际两主根面正传成功但连接区间未分零",
+      "open": "- [H95真实两面](results/R935-the-two-returned-primary-ground-face-enclosures-on-the-octic-rectangle.md)：46696754262/15514439330，新70873124170ns，63+63记录/深5，实际signs[0,0]/continuous_unique false。两正半解传输成功而匹配斜率相减未分0，既无全脸符号也未证整primary支；接已付H96增广逆的相关γ函数，形体实算另行继续。",
+      "log": "根全文核020f329note和实际job142818768990/源693bac0b0911dad048aa73c256e9687210f78d67：PRIMARY_ZERO_ENERGY_FACES [0,0] False，lower/upper b脸各63条、深5。印出的同一高d叶两半positive_half_steps[16,17]，连接lower区间[−2240474083474215918567235899/2596148429267413814265248164610048,8441451147280289909734945195/10384593717069655257060992658440192]及upper区间[−14998151182849377407856363271/20769187434139310514121985316880384,19808543778821623346721492405/20769187434139310514121985316880384]都跨0。\n\n因此正传成功不能推全脸符号，更不能当primary根不存在；有条件零点横截结论仍保。新primary费70873124170ns，官15514439330/16285B/SHA1cb7ae33c2ea5e07c7ad17040de0c370e15efa67d82cefb75dd1d2c80a3aa991；H92源817954852940ns及独立H95实体费分列。不重复已付两脸同样诊断，利用后返真实m3增广逆换相关primary函数及新残差输入。"
+    },
+    {
+      "key": "r935-ten-actual-whole-octic-analytic-inverses-and-unresolved-cubic-signs",
+      "message": "R935: retain ten actual whole-rectangle inverse bounds and the unresolved cubic coefficients",
+      "map": {
+        "results/R935-ten-analytic-inverse-bounds-on-the-octic-rectangle-and-the-returned-cubic-enclosures.md": "d73473a5a3b32a00d227293df944908474aaff00"
+      },
+      "title": "H96两套十真整盒逆成立而三阶系数仍跨零",
+      "open": "- [H96十真逆](results/R935-ten-analytic-inverse-bounds-on-the-octic-rectangle-and-the-returned-cubic-enclosures.md)：46700914710/15517192551，新98520375401ns；n48和70两schedule各m3增广及k2/4/6/8五核全整盒证成，四子盒只复用原五norm。c0/c2实区间仍跨0，未获simple roots；真primary相关γ/响应从已付norm继续，旧k13不复算。",
+      "log": "根全文核d73473note及job142833874765实际全部OCTIC_CUBIC_OPERATOR：第一schedule N48五次True、第二N70五次True；四子盒的N=None复用前已证norm，不是再做20次新逆。全盒/四子盒signed mean及traceless cubic系数都有负和正端；实际first范围约±6.977e9/±1.792e9，second约±1.939e10/±3.750e9，子traceless仍约±1.875e9，仅包络不授根或第五符号。\n\n新整盒m3 normalized增广逆已真闭，可供新γ(b,d)与相关rhs在更合适输入上使用；已付十逆不再校验成前置。原H92官15508651380和817954852940ns只恢复，其13/index1谱未重新求解。实际源1e4ed03136f8d98d9a3a499c847a063e8111482f，末98520375401ns，官15517192551/6205B/SHA29130617bf2ac56583367644ad30c9a0dbf072334a72f739d33951ddfe01abc9于17:17:16上传、17:17:19success。octic未决不能借quartic H85新全相负号，实际实体H95/H97继续。"
+    },
+    {
+      "key": "r938-the-actual-three-update-cubic-shell-with-full-time-implicit-area-and-a-six-variable-physical-metric",
+      "message": "R938: continue the actual cubic shell by one full-time implicit area field and six physical metric variables",
+      "map": {
+        "scripts/r938_a_six_parameter_positive_metric_step_of_the_actual_cubic_helical_end_and_its_inner_support.py": "5113773dbca948c732e8d2a8218fdcf9644a1a50",
+        "scripts/r938_full_time_relative_gram_spectra_of_the_implicit_chord_area_motion.py": "dadb94f6e39fc527fa9adc13c952656df930923b",
+        "scripts/r938_an_entire_time_chord_axis_area_field_and_its_native_cubic_helical_motion.py": "ae6662c757e63be98971cb6d9a9648c00ae30dc1",
+        "scripts/r938_two_measured_grid_spectra_and_strict_implicit_endpoints_after_the_906_facet_return.py": "282eb78accb18f83440ff74a61924c39af9141a1",
+        "scripts/r938_continue_the_three_update_cubic_sphere_with_both_certified_motions_by_a_whole_time_area_root_and_an_inner_hull_metric.py": "365d80c5ce3c6be44fcc9dad2719f06839618afd",
+        "computations/request-r938-joint-shape-and-full-time-chord-axis-area-on-the-906-facet-cubic-sphere-20261201.json": "7db3491762a76ba2e70acd4af3b24d2e2e209888",
+        ".github/workflows/visible-r938-joint-whole-time-area-and-six-variable-facet-metric-after-three-cubic-updates.yml": "7f508c0f8f5e3559f97dd08925058dba4befb838"
+      },
+      "title": "Cubic真3双幅上的整时面积根/六P/全XYZ同场",
+      "open": "- R938七源6f1af3接真0779dd/906面：同一真弦轴的全时λ、6参P端形和自由XYZ两网实读；初g/F0不改，端根/投影全域误差分别扣两幅。ε平滑比原普通初规则须付剩余smooth残差+(1+λ)εΣw；全时Gram严包仅冻binary两材网，native转移未证。终外盒明确模共同平移，仅用于平移不变比较。",
+      "log": "finite_angle_ultra全文核原cf8e49七件和真实3官档15514922143：q0779dd1e…/36访216试3保/806800850700ns及原23/906实际面链分层恢复。0时原系数都零，初g/F0冻结；每trial由实际终两材点重建轴/anchor、同一正规则求全timeλ，2^-32光滑norm使唯一C²参数根，第二网共享物理λ而独立读普通面积。所有position六迹及两序短弦moments由同一map传；raw Cartesian Jac只是guide，实际有限trial全重求轴/λ/位置，不冒完整隐函数Jac已用。\n\n端隐根/投影对binary端表差用真基函数直径做全域振荡，分别扣δmat/δE/内深；6P仅正面积下限与允许余量，单弦、活动谱、两序球和全部906面共同参与。degree6 Bernstein给λ端Loewner双谱只在冻结binary四控制与两有限材料格，roundoff_to_native_observers_included=false，不称全材连续证。\n\n根提醒初规则同样ε平滑，普通对普通实际偏差须含初ε和本λ ε及阻尼后的smooth residual。finite指出多面体表省共同translation仅能模平移；最后365d80 entry相对61de仅新gauge/permitted_use字段、ordinary总误差说明及title改23→3，根完整LCS差分逐项核；其他四核字节不变，cfg/WF只同步绑定。世界坐标点盒必须绝对anchor，此表限制用于translation-invariant convex-hull/radius/width/depth比较；两幅判定本身原已有效。最终6f1af3七件实际求解，不加旧诊断门。"
+    },
+    {
+      "key": "r940b-one-actual-unrestricted-covariance-update-and-its-distinct-macroscopic-alternatives",
+      "message": "R940B1: record the one actual covariance update and its separate measured spatial alternatives",
+      "map": {
+        "results/R940B1-actual-return-of-the-unrestricted-covariance-and-integrated-material-time-poles.md": "24a1fee84fc3311ce4a0f81672b2a9e124f122e0"
+      },
+      "title": "B1全协方差真1与两个独立大位移实际场",
+      "hLabel": "B1八场真0",
+      "h": "[B1协方差真1](results/R940B1-actual-return-of-the-unrestricted-covariance-and-integrated-material-time-poles.md) 46689141948/15515782323，新3677399629644ns，1XYZ/0图、wide=null。同观察κ1.342259→1.342002/球5.15977e−6，η.04466714/材.02583279×sampleD；另b1_q0材.286996而η5.626465/κ1.644027。原八场0/费用保原note；真1、实大形、同g静种分开接全XYZ/四极，不借样D当整比。",
+      "open": "- [B1真协方差1](results/R940B1-actual-return-of-the-unrestricted-covariance-and-integrated-material-time-poles.md)：15515782323/3677399629644ns，b0_q0真1XYZ/0图；η.04466714/κ1.342002/球5.15977e−6，材料/sampleD.02583279。实b1_q0 .286996但η5.626465/κ1.644027；b1_q2 .289508但κ30.782，wide=null。三真实输入分别接两sheet/三frame/全252XYZ，不合并两形指标。",
+      "log": "根全文核24a1fee note和job142791363516实际完整JSON：run46689141948/head29e6d34fea0ccb60ed8af8cd20f277bfb07e0d20，new_physical1、accepted b0_q0、wide_actual=null。真同观察原η.04464494585340284/κ1.3422586042562714/ball5.1655438507570064e−6/材.025839827676763565；末η.04466713953888379/κ1.3420022235108657/ball5.159771070672016e−6/材.025832787560477247。降κ/ball却Gram增加，paper如实分开。\n\n实际b1_q0η5.626465037777413/κ1.644027206514623/ball.06683319295062351/材.2869961896955749；b1_q2η5.627683552776086/κ30.781960304842684/ball.04772062368572538/材.2895084905302584。这些均有限材料/样D观察，无连续reach/整像/真D商证，也没有new wide selected。新费3677399629644ns，官15515782323/786578B/SHA6afb31d2a6d1b9daae08babd0044d4427ab88c82af95aba705f3f1bde2e59e85在17:18:26上传，原所有父费另保。"
+    },
+    {
+      "key": "r940b-the-actual-covariance-return-with-coupled-null-residues-and-two-material-sheets",
+      "message": "R940B1: restore the actual covariance return and solve coupled residues and reflected material sheets",
+      "map": {
+        "scripts/r940b_restore_the_actual_unrestricted_covariance_fields_and_a_stationary_fixed_metric_sphere.py": {
+          "blob": "71bb18190469680eef1ff4116dcd20c493c353e6",
+          "bytes": 3725
+        },
+        "scripts/r940b_coupled_simple_gram_residues_on_globally_integrated_null_material_profiles.py": {
+          "blob": "d15ef34d9b73abe209bf6c644525639f163181b0",
+          "bytes": 13235
+        },
+        "scripts/r940b_fit_the_unrestricted_time_pole_return_by_three_true_keyframes_and_its_coupled_gram_residues.py": {
+          "blob": "336403e6a0c14fd5214db7a25961432dfc7bd318",
+          "bytes": 18080
+        },
+        "scripts/r940b_two_reflected_material_sheets_and_finite_updates_of_transverse_time_profiles.py": {
+          "blob": "c0afa9984d89d7e8987400f17239cd8e277aa007",
+          "bytes": 7400
+        },
+        ".github/workflows/visible-r940b-measured-covariance-return-with-coupled-null-profiles-and-two-reflected-sheets.yml": {
+          "blob": "f54904b152bda00e6955f33039a14dd4a7ca3f88",
+          "bytes": 9750
+        }
+      },
+      "title": "B1真1/独立实大形的两sheet与可积分极全列",
+      "open": "- B1最终五源92b0ea接15515782323真b0_q0及实b1_q0、独立同g静种。两材投影×37对在共同ρ坐标的有限Gram差二次项严格相消，36两层列回送全252XYZ；三真目标帧及各自g双谱同求。§7有限极式只float真点读，所有旧时钟/双序伙伴/两O3三网重读，非另开同父诊断。",
+      "log": "新四核c63dd831已由terminal_bvp_cont全文核及SharedFields/FullWeights接口：同ρ的反射材对用native到ρ的真J逆，M=h+ +h−的共同Cholesky归一；同两层ΔT的二次自乘严格相消，有限Gram差=sym((T+−T−)ΔTᵀ)，程序记录roundoff并保每张自己的原g双谱/真实三frame。37对×两plane、两sweeps36列只是proposal，真实dq回送原252XYZ全部列，三网各旧clock与有序伙伴及两parity全回读。原恢复71bb逐字不改。\n\n§7混合simple residue与degree4m−2/4m−1个实际time点及Q′(iu)=2iuΠ(ρl²−u²)²一致，仅float值，不冒外舍；只在真实stationary四pole种记录。根旧0b0d三核曾全文核，新四核peer完成，不重复已审源。最终92b0ea仅新增WFf54904；根全文核十原档下载/全SHA，其中15515782323新实际官末档及父46689141948/十输入路径/单out正确。trueaccepted、实b1_q0、同g静种各自分开，wide=null不伪造；原已付费恢复、新科学费独立记。"
+    }
+  ]
+}
