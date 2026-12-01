@@ -238,3 +238,29 @@ $$
 For $V=\{0\}$ the fixed moment must equal $\int lf$ and $w=l$ suffices. The constructed density is strictly between the bounds where they differ and has the regularity of $l,h,T$ in $u$. Where $h=l$ on an end neighborhood the prescribed density is untouched. Smooth parameter dependence across bearings or time requires a persistent span with a nonsingular restricted Hessian and the stated regular input. Boundary points of the closed moment range can require saturated speeds.
 
 When $\kappa$ varies and its positive minimum and maximum on the target segment are $\kappa_-$ and $\kappa_+$, a necessary outer box uses $l=k/\sqrt{\kappa_+^2+\tau^{-2}}$ and $h=k/\kappa_-$. A sufficient inner box for the two rate inequalities alone uses $l=k/\sqrt{\kappa_-^2+\tau^{-2}}$ and $h=k/\kappa_+$, provided $l\le h$. Indeed for each actual label the required lower density decreases with its $\kappa$, and the required upper density also decreases with $\kappa$. For a positive admissible inner-box density, its cumulative length in $u$ and the target cumulative length in $s$ determine the same increasing clock as in §4. If $\kappa_-=0$ the outer box supplies no finite upper endpoint through this argument. One may still use the full un-divided rate condition or subdivide at known matching labels. A positive box test supplies no transverse metric or rolling-ball certificate. A negative numerical test without a directed separating functional and integration errors supplies no exclusion.
+
+## 7. Transverse transport where the original meridians are geodesics
+
+Use the notation of Section 6 and a tangent indicatrix $T(u,p)$ with $h=|T_u|>0$. For this subsection assume $T$ has two continuous derivatives with respect to $u$ and a continuous derivative with respect to $p$. The quantities below also require the displayed first derivatives of the spatial and material fields. For the statement at a crossing assume additionally that $A_s$, $u_{ss}$ and the differentiable angle of $U$ exist. The undivided first-order vector equations of Section 6 continue to apply with the lower regularity stated there.
+
+Write $\ell=T_u/h$, $k=T\times\ell$, and $\omega=\ell_u\cdot k=T_{uu}\cdot k/h$. At fixed $p$, the moving frame satisfies
+$$
+ T_u=h\ell,\qquad \ell_u=-hT+\omega k,\qquad k_u=-\omega\ell .
+$$
+On any open band where the radial coordinate curves are $g$-geodesics up to parametrization, $A=0$. If $u_s>0$, the first equation in Section 6 forces $\ell\cdot U=0$. Hence $U=\epsilon k$, where $\epsilon\in\{1,-1\}$ is constant on each connected band with $h>0$. Taking the $k$ and $\ell$ components of
+$$
+ bU_s=-bA T+(a u_p-c u_s)T_u+aT_p-b_s U
+$$
+gives two equations on the same clock,
+$$
+ b_s=\epsilon a\,T_p\cdot k,\qquad
+ u_p-\frac{c-\epsilon b\omega/h}{a}\,u_s=-\frac{T_p\cdot\ell}{h}.
+$$
+All indicatrix quantities are evaluated at $(u(s,p),p)$, and $T_p$ on the right denotes the derivative holding $u$ fixed. Conversely these equations, $A=0$ and $u_s>0$ imply the vector equation and $u_s T_u\cdot U=A$. They therefore give the full local mixed-derivative compatibility for the two tangents. Reconstruction on a full annulus also requires zero period of the angular position differential and the boundary traces of Section 6. For $\epsilon=-1$ the induced orientation of $U$ is retained throughout the connected band.
+
+At a point of a crossing where $A=0$ but $A_s$ can be nonzero, write locally $U=\cos\psi\,\ell+\sin\psi\,k$. At the crossing $\sin\psi=\epsilon$ and differentiating $A=h u_s\cos\psi$ gives $\psi_s=-A_s/(\epsilon h u_s)$. The $k$ equation is unchanged there. Substituting $U_s\cdot\ell=-\epsilon(\psi_s+\omega u_s)$ into the other component gives
+$$
+ u_p=\frac{c-\epsilon b\omega/h}{a}\,u_s-\frac{T_p\cdot\ell}{h}
+       +\frac{b A_s}{a h^2 u_s}.
+$$
+This formula prescribes a condition at the crossing; it does not extend an isolated $A=0$ point to an open geodesic band. Both alternatives derive from one physical coframe. For approximately geodesic sample cells a fit can use the two signs and the two multiplied residuals as trial directions, then evaluate the original undivided equations and integrate one physical position. The analytic proof for $A=0$ alone supplies neither the size of the residual between those samples nor a conclusion about the whole moving shell.
