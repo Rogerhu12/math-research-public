@@ -83,7 +83,7 @@ def fit1(o,out,history):
     result=out/f'physical-pass-{o.index}';result.mkdir()
     args=[sys.executable,'-u',str(o.source/'3f95_short_waist_d2_compact_wall_positions.py'),str(forest/f'step-{i}'),
           str(out/'band'),str(result),'--steps','1','--group','4','--mode','10','--release-height','--contact-exchange',
-          '--polar-trials','--expected-entity',cur['entity'],'--expected-bare',cur['bare']]
+          '--polar-trials','--free-inner-rim','--expected-entity',cur['entity'],'--expected-bare',cur['bare']]
     subprocess.run(args,check=True)
     rows=json.loads((result/'actual-position-records.json').read_text())
     if rows[0]['entity']!=cur['entity'] or rows[0]['bare']!=cur['bare']:raise ValueError('fit parent differs')
@@ -97,6 +97,23 @@ def fit1(o,out,history):
         (out/'physical-stop').write_text(str(o.index)+'\n')
     (forest/'records.json').write_text(json.dumps(history)+'\n')
     return history
+
+def inner_rim_point(out,directory,rec):
+    # The complete graph window is identically zero at the J3 inner equator.
+    C=Mesh.C;Q=C.Q
+    opts=SimpleNamespace(patch=directory,band=out/'band',expected_entity=rec['entity'],expected=rec['bare'],expected_band=R.BAND)
+    _,rows,_,_=C.read_graph(opts);edge=rows[0][0]
+    nu=256;bank=C.G.Nodes(nu,40)
+    v=bank.eval(edge[1],0);u=bank.eval(edge[0],1)
+    V=[v[i] for i in range(3)];U=[u[i] for i in range(3)]
+    if len(v.l)==4:V[2]=V[2]+v[3];U[2]=U[2]+u[3]
+    e,g,*_=C.C.metric(C.C.S.F.Bound(),3,Q(0),Q(0))
+    e=C.I(e.l,e.h);g=C.I(g.l,g.h)
+    A=C.old.norm(V)/e-1;B=C.old.dots(V,U)/(e*g).sqrt();D=C.old.norm(U)/g-1
+    op=((A+D).square().sqrt()+((A-D).square()+4*B.square()).sqrt())/2
+    i=int(C.np.argmax(op.l))
+    emit('true-inner-equator-point',entity=rec['entity'],j=3,radial=0,angle_numerator=i,angle_denominator=nu,
+         lower=float(op.l[i]),axis_zero_lower=float(op.l[0]))
 
 def actual_frames(out,field,rec,scope):
     C,M=Mesh.C,Mesh.M
@@ -126,6 +143,7 @@ def science(o):
                 b=subprocess.run(cmd)
                 if b.returncode not in (0,1):raise ValueError('failed to evaluate the actual planar branch')
             else:emit('physical-contact-terminal',whole=False,**history[0])
+    inner_rim_point(out,forest/f"step-{history[-1]['accepted']}",history[-1])
     if o.mode=='recover':actual_frames(out,forest/'step-0',history[0],'height-parent')
     rec=history[-1];emit('physical-contact-current',**rec)
 
