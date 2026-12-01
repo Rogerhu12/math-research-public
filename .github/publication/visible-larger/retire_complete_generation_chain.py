@@ -25,6 +25,12 @@ FAMILIES = {
         "topics/visible-flex-larger-amplitude/notes/r760-curved-crown-46158942274-1-"),
     46161216634: ("R762", 4, 238162,
         "topics/visible-flex-larger-amplitude/notes/r762-gauged-crown-46161216634-1-"),
+    46314558856: ("Run125", 3, 120064,
+        "topics/visible-flex-larger-amplitude/notes/run125-two-height-finite-static-spheres-"),
+    46324843741: ("Run132", 3, 174386,
+        "topics/visible-flex-larger-amplitude/notes/run132-phase-dependent-fixed-initial-spheres-"),
+    46329533400: ("Run135", 4, 178106,
+        "topics/visible-flex-larger-amplitude/notes/run135-concave-grip-and-cartesian-closed-torus-"),
 }
 
 def prepared(item, publisher):
