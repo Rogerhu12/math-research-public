@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原η在三个实际整Tate系数塔的准确提升深度**：[R1628](results/R1628-original-class-lifting-depth-in-three-integral-Tate-towers.md)同一η在三个已固定标记的整系数塔中最深可升层：原F_*为∞，CM A_*为j*=min_(ℓ∈B)v_p(ℓ+1)，对侧F_*^(−d)在原全部nonsplit ηℓ零时为j*，否则恰1。原tame cocycle两行与v_p(6pmℓ)=1全保；中央Sah/Chebotarev及全位Poitou–Tate付局部充分性。深nonsplit支给固定w_c的p²检测，浅支仍读真实R。仅全H¹可升，不限定新增分歧或Selmer；j*未假1。
+
 - **二维点集聚簇排除原两个独立低除点**：[R1632](results/R1632-original-two-dimensional-point-cluster-height-exclusion.md)实际ℓ位对M²个二维格点取最大角簇，全有序Fourier平方删对角仅损O(Jp²)，得(mℓlogℓ)²≪_{d,D}1+ĥR₁+ĥR₂。故同一有界度域不能有两个独立有界高度除点。R1626固定双盖使P_F及U/2U/3U的四扭两两不同，四个β至多一零；β_F=0迫其余三类非零，β_F=β_U=0整个支已排。n≤ε_d p logp的所有零除点只占一平方类且模挠共一直线。单独β_F零和不同扭角色的有理对偶门仍开。
 
 - **随动伴随点计数与真CM局部条件的素指标**：[R1627](results/R1627-original-moving-companion-count-and-prime-indices-in-CM-Selmer.md)同一Möbius族的随动P_n高度统一O(p²+n²)。对固定C，零Kummer指标在n≤2Cp只占至多三平方类；每类的真实分量簇及全有序能量给总零指标O_d(p/logp)，主常数独立于先定C。取固定大C的素指标Cp<n≤2Cp，每个原负素只删一个，遂有≫p/logp个指标给真非零CM Sel_p；满足原p深条件时严格。计数是指标，非不同类或独立类，不合并各扭角色。
