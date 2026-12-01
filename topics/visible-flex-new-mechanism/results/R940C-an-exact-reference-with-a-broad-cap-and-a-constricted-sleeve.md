@@ -46,3 +46,22 @@ $$
 The difference from the identity has Lipschitz constant at most $r\,.82<.89$. The map is globally bijective on the plane by contraction for its inverse. It is the identity outside the radius-$.305$ disk and carries this disk onto itself. The replaced part of the upper face thus remains an embedded graph. Its projection is disjoint from all three open curved sides and its height is separated from the lower flat disk by the central axial span. This proves embeddedness of every signed parallel for the actual marked reference.
 
 Finally the full map $(u,s)\mapsto X(u)+sN(u)$ is locally invertible since the two tangent factors remain positive. Around each compact embedded level it gives an injective product collar on a uniform interval of $s$. This last assertion follows by contradiction from compactness: a pair of coincident points on intervals shrinking to that level would converge to a coincidence on the embedded level, then lie in a single local inverse chart. The positive parameter direction points to the outside, so the enclosed bounded bodies on such an interval are strictly nested. Subdividing any closed parameter interval inside $[-r,r]$ into finitely many of these collars gives strict nesting for every pair of levels. This proves injectivity of the full two-sided normal tube. Every nearest point to the reference at distance less than $r$ gives a point of this tube, hence is unique. The marked reference therefore has reach at least $1.08>.1D_0$. Its stationary half-turn image still has zero held displacement. The moving R940C shapes require their own reach proof.
+
+
+## A diameter bound intrinsic to this marked material
+
+The metric used here gives a uniform diameter estimate in the later problem with the material displacement measured modulo $O(3)$. A full meridian joins the two disk centers. The axial superellipse and the circular outer offset contribute separately to the length of each rounded cap. The base arc is monotone in radius and axial height, so its length is bounded by the sum of its radial change and $.05$. Its convex tangent turns through $\pi/2$. The outward parallel adds exactly $1.19\pi/2$ to the length. The two rounded cap lengths together are therefore at most $.02+.05+.86+.05+1.19\pi$. The two radii of the flat disk parts sum to $1.66+.32=1.98$. Within the upper graph the Hessian bound $.82$ and the flat complement of the radius-$.305$ disk give $|\nabla f_0|\le .82\cdot .305$. On each radial path the excess length over the planar radius is bounded by $.305(.82\cdot .305)^2/2$.
+
+On the central sleeve $v\ge1$, and monotonicity of $S_7$ and the two monotone halves of $\sin^4(\pi u)$ give $\operatorname{Var}(D)\le .5+2\cdot .90=2.3$. The derivative bound $|D'|<.74$ proved above yields
+$$
+ \int_0^L m\,dt
+ \le \int_0^L v\,dt+\frac12\int_0^L |D'|^2\,dt
+ <6.5(1+3/160)+.74\cdot2.3/2.
+$$
+Adding the three contributions, using $\pi<22/7$, bounds every pole-to-pole meridian length by $71/5$. For arbitrary material points $p,q$, connect their radial meridians through the upper pole or through the lower pole. The sum of these two path lengths equals the sum of the complete meridian lengths through $p$ and $q$. The shorter path thus has length less than $71/5$. This proof includes the nonrotational marked graph and both poles.
+
+Consequently, if the initial physical metric satisfies $F_0^*e\le(1+\eta)g_C$ on the whole sphere, then the true initial Euclidean diameter satisfies
+$$
+ D_0<\frac{71}{5}\sqrt{1+\eta}.
+$$
+At $\eta=10^{-6}$, the sufficient material threshold $0.3(71/5)\sqrt{1+\eta}$ is strictly less than $4.261$. At one positive time let the two rigid components each have a strict finite-label lower bound $d$ on their own nonnegative probability weights. The two weights may use different material supports. If the tabulated positions differ from the actual initial and positive-time positions on those supports by at most $e_0,e_1$ respectively, every rigid alignment of the actual positions has maximum labelled displacement greater than $d-e_0-e_1$, by orthogonality and the triangle inequality. Thus $d-e_0-e_1\ge4.261$ suffices under the stated whole initial metric bound. A finite-label calculation on binary positions can record the two exact weighted covariance tests and the available position-error budget. It supplies neither of the two endpoint error bounds nor the initial metric bound by itself.
