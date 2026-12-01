@@ -133,3 +133,5 @@
 已证明：同一四标签原源有2维neutral面与各向异性二次Q，全部neutral真faithful为(O/π²)²、WC核0、norm modp为Z，其余一阶；完整原Heegner Hessian在整个neutral面为同一λQ Z，含两缺标轴。 [完整证明](results/R1084-four-label-anisotropic-quadratic-symbol-and-original-heegner-hessian.md)。
 
 已证明：三新真label的squarefree三阶可使Q∤T；原Z为每个cyclic及所有地方之norm，却非neutral plane全局norm，pZ真norm，故δZ为实际范数核usual Sha恰阶p类。 [完整证明](results/R1084-four-label-every-cyclic-norm-and-the-genuine-bicyclic-norm-obstruction.md)。
+
+已证明：新neutral plane的完整cor Sel_p(E/N)=0，δZ不在p Sha(A_N/K)，每个cyclic基变cap；真faithful isogeny给Sha有限，故有负order-p dual与δZ的CT非零。 [完整证明](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)。

@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:51:24 UTC，main 60d27ec7298b730e27a33b4c0c565157515b006f。
-私库：2026-12-01 00:51:25 UTC，main 70975ff6bf615f7ad2044b9e4342bcf0a5942be6。
+公开：2026-12-01 00:51:27 UTC，main a04db5958feb6dbed395fd08f25824a38bfffaec。
+私库：2026-12-01 00:51:27 UTC，main 9270d2aae8f2ec74083f4835a23d62a5bdbf3649。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -53,6 +53,8 @@ E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-four-label-bicyclic-norm-obstruction-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-primitive-neutral-norm-obstruction-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[four-label-bicyclic-norm-obstruction](results/R1084-four-label-every-cyclic-norm-and-the-genuine-bicyclic-norm-obstruction.md)：三新真label的squarefree三阶可使Q∤T；原Z为每个cyclic及所有地方之norm，却非neutral plane全局norm，pZ真norm，故δZ为实际范数核usual Sha恰阶p类。
+[primitive-neutral-norm-obstruction](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)：新neutral plane的完整cor Sel_p(E/N)=0，δZ不在p Sha(A_N/K)，每个cyclic基变cap；真faithful isogeny给Sha有限，故有负order-p dual与δZ的CT非零。
