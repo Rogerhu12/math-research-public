@@ -1,0 +1,130 @@
+{
+  "schema": "run158-complete-reviewed-packet-identities-v1",
+  "prepared_utc": "2026-12-01 05:50:58 UTC",
+  "prepared_session": "Astra-larger-e4e2a2bf-20261126",
+  "repository": "Rogerhu12/math-research-public",
+  "status": "PREPARED_COMPLETE_PACKET_NO_SCIENTIFIC_EXECUTION",
+  "scientific_files_in_topic": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "git_blob_sha": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md",
+      "bytes": 22079,
+      "git_blob_sha": "bdf59a25380d52ac0a2a064012c078588f069542",
+      "sha256": "d68c27edd436d26dba86509d4302c98a0f81ac1ab97cd2f8413a8ef79624dfa2"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json",
+      "bytes": 11858,
+      "git_blob_sha": "131cb75f05808bd4abc0db7a86d767e08e0dbbf1",
+      "sha256": "809447cd7b62716d03fd444b5722f549418282fc479831fd845d8376e02a59ce"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json",
+      "bytes": 18140,
+      "git_blob_sha": "492051b8d8fcb5a4c5f8d540abd8946cae70e0a9",
+      "sha256": "bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db"
+    }
+  ],
+  "administrative_files": [
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_topic_metadata_census.py",
+      "bytes": 10399,
+      "git_blob_sha": "bd6fe7877d8c4ac5dd756f1ac3695e4f989884c5",
+      "sha256": "8cb814dc45fd858a58307531ba9c0058f5f6075e6a4148d48834a0c2db073ffe"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_admin.py",
+      "bytes": 19541,
+      "git_blob_sha": "1a65f3808e23f5d5f2e77e51518f87f357162f26",
+      "sha256": "55472d5b4d64927d4f7a236e2ff0550fc2727c7b537795b9ab11948bec04c1ea"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_producer.py",
+      "bytes": 18601,
+      "git_blob_sha": "769b66f8c10a0e59f4b5cd8f5b6e3022fae352fc",
+      "sha256": "a36219bb43f6f7e6cc05f590a3b47f2859165559b2307d4039af06d8faf52c8c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158_after_upload.py",
+      "bytes": 17692,
+      "git_blob_sha": "d2e56b5cb77a1ac118334759e3c08a601c0ebbda",
+      "sha256": "159737226afb3b4134a0d07559eaf2030781357cee553eb7dae183f9f05cdc42"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run158-spindle-cores.yml",
+      "bytes": 17081,
+      "git_blob_sha": "ab016abae1371c1600a7161ae119a336c1547c2f",
+      "sha256": "10c000d94a54fcbe7131de9e2e02477ffd22c420777cb2e58cebee383ef931a1"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-admin-config.json",
+      "bytes": 1994,
+      "git_blob_sha": "916748ef002c3edf59c5415f0fa4db5ff6326435",
+      "sha256": "82c6f8903b440e02ebca6517aaaaeb28d206deb9d6a25f9a9fe5465246e1a5c0"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run158/run158-administration.md",
+      "bytes": 5028,
+      "git_blob_sha": "8cfa836446766ec2feffc81280358d01b328c910",
+      "sha256": "2a4b26daf5b2e78a5a86e0cbb7503ee1e8717ca953ba510cf1e2b84859476441"
+    }
+  ],
+  "scientific_topic_bytes": 142770,
+  "administrative_file_bytes": 90336,
+  "source_publication": "Every entry is a complete small UTF-8 file. Root ordinary CLI publishes all source/input files in the topic and administrative execution files at their explicit .github paths. Actual immutable S/A and actual run IDs follow only successful publication.",
+  "first_dispatch": {
+    "workflow": ".github/workflows/visible-larger-run158-spindle-cores.yml",
+    "control_ref": "visible-larger-run158-control",
+    "source_commit": "Actual immutable published S; not populated during preparation",
+    "admin_source_commit": "Actual immutable published A; actual dispatched workflow SHA must equal A",
+    "phase": "design",
+    "root_run": "",
+    "parent_run": "",
+    "parent_attempt": "1",
+    "parent_phase": "",
+    "semantics": "All twelve complete new input seeds; once-only full-parent freeze, every original F1-F3 and full audit. Run157 continues independently without any mutation."
+  },
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "concrete_source_review": {
+    "complete_six_files_read": true,
+    "analytic_core_same_function_jets": true,
+    "whole_connector_two_ends_and_midpoint_C2_parity": true,
+    "clock_in_all_world_audits_and_meshes": true,
+    "original_full_stage_and_audit_budgets_retained": true,
+    "request_producer_interface_fixed_before_first_execution": true,
+    "R1251_invariant_is_unlabelled_extrinsic_with_intrinsic_gradient": true,
+    "no_numerical_fixture_AST_or_local_science": true
+  },
+  "important_boundaries": [
+    "All original D1-D3 stages for all twelve seeds precede the one frozen choice. Failed best attempts still receive all F1-F3 and full audits.",
+    "Fixed shape window1/4096, exact two-core formula, one frozen common metric, fixed material clock and original time interval stay identical through refinement.",
+    "There is no Run157 theta anchor or numerical anchor precheck in this independent input.",
+    "Every original completed audit time binds the whole actual source/frozen parent/current coefficient bytes/budget and continuous original time prefix.",
+    "Whole original raw arrays, reports and parents remain in real complete public artifacts; small topic notes do not fabricate completed work.",
+    "Actual public partial publication clones pull and check both README files at every ordinary commit and at least hourly; NFF immediately rebase/check/retry.",
+    "Canonical bare64 or sha256:64 compares the complete digest, preserving strict actual run/attempt/source and full member validation.",
+    "Numerical output never alone claims the missing continuous geometry or original machine-floor refinement."
+  ],
+  "science_started": false,
+  "topic_complete": false
+}

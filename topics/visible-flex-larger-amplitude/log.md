@@ -235,3 +235,9 @@ R766原46165595977/1、job141042306386真实ended/success，四个原有限计�
 真实恢复job全文46993B已读；完整21287100B ZIP artifact15455324443实际上传，dispatch receipt实际HTTP200返回46583103916。后继job成功恢复全部原父并05:28:12开始原science，未改源参/预算/完成语义。180实际已消费R774/R764且全七新文件/24退件核实；新阶段继续，不以行政成功替代数学完成。
 
 本条公共Actions真实CLI pull于2026-12-01T05:38:36.206148+00:00至01f0f2184c7dc75692e16fc83a08ad490ae1f60a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## INPUT183-Run158 — Astra-larger-e4e2a2bf-20261126
+
+原182 actual46587429038/job142436615533失败的20957B全log已读并保存；实际错误仅publisher路径分类仍限定157，尚未创建普通topic checkout或pull，无任何topic/科学写入。按根8及已授权本题工作，将该精确行政目录正则扩到157|158（8字节代码差），其余规则/校验/预算不动；不添加准入。现按完整已读6科学文件142770B+12行政文件发布Run158，原计划的12D→onefreeze→F1F2F3→全audit保持；新.github仅实现公共执行/原父恢复/pull/唯一首次dispatch所必需。实际S/A/run待普通发布成功后据实填写。Run157自身原输入不动，05:58:55完整note已有真正冻结g e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11及F2 160/192原进度；没有借note里的身份冒全数值报告。181R766实际331559B净额已消费，H六旧导航的全原文继续保不可变0a4fbe62。
+
+本条公共Actions真实CLI pull于2026-12-01T06:05:48.083400+00:00至b945ad33e5b1329042ac7997038cf17ca1421a97后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

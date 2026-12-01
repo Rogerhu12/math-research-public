@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T05:38:36.206148+00:00在公共Actions临时partial sparse clone真实git pull --rebase至01f0f2184c7dc75692e16fc83a08ad490ae1f60a；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T06:05:48.083400+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b945ad33e5b1329042ac7997038cf17ca1421a97；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -36,23 +36,23 @@ root于2026-12-01T05:38:36.206148+00:00在公共Actions临时partial sparse clon
 
 <!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull e60e57c780fab52dfb757dc7c2ab9c4da289750f
 
-- **R1244。** 真实宏球面盘的正Codazzi帽，半转全函数P=(M+k)/C在实际非小输入处局部全逆，正类全局唯一；k支付均值，另一特征迹由真帽决定。完整GW周期/真pole付清；未声称任意远P可达或正负K跳接，继续真实平滑肩与两端全函数。
+- **R1244–49完整既有证明。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/0a4fbe62cc5da1ea00d133611da87c1e40040e03/topics/visible-flex-larger-amplitude/HANDOFF.md)（9180B；Git6f1d4566237a7d8e9e744b12a3080f5df739198e）及各原证明/索引逐字保留。完整正帽M/相对C银行、单侧C2β和跨simple零正宽已付；任意远P、另一整bank、宏有限返回与全闭tube仍未付，不重做或外推。
 
-- **R1245。** 实际a=.68,R=1.10盘经固定平滑过零接有限整角负肩，长度.011–.014，|S|op<4.22、负Gauss量>.14、一轴返π/2。新增闭凸参考tube和πF全极到rim一一证明整盘确embedded；另一轴/全M/共同g闭补面与全闭reach仍未付。
 
-- **R1246。** 同一正球盘可全局唯一指定任意光滑半转零均值M，或任意正C的相对全形；完整峰值界、rim能量反射及全阶Schauder闭性已付。P仅在明确导数域另有全局存在。变K至simple零的全帽只获C1,1及真rim Fqq，不冒整C²过零/全Q/全闭reach。
+
+
 
 - Run157：恢复46583030452/job142422065934实际success；1367完整member/control artifact15455324443已上传，HTTP200实际派发refine46583103916/job142422358876，05:28:12进入原科学预算。S/A1/root及12原父不变，g/数值尚未读取。详notes/2026-12-01-run157-complete-recovery-and-original-refinement.md。
 
-- 已读作者5188aa23新增根17实际diff；04:55实际runtime reset后完整cp176恢复，新pwd仍No usable execution environment，退避并用公共CLI/证明继续，未停研究。
+- 已读作者5188aa23新增根17实际diff；04:55 runtime reset已从cp176恢复，05:37:38仍No usable，截至06:01:20再次实试pwd为exec-server No such file。持续退避重试，同时公共CLI/证明继续。
 
 - pub177/178原导航归档失败已实查修复；179实际run46582185308 success，五证明及七行政文件共13件核准main cd1b1887；真pull05:21:15.179062@f4cbaa0f，当前双README已核。
 
-- **R1247。** R1246相对C全帽极限在simple K=0整圈有真正单侧Cartesian C2,β（任意β<2/3）完整二阶迹：真rim C2,1、凸投影/二次分离与K/d Lipschitz逐项验证，Le–Savin2015/rev2016 Thm1.2给全邻域。另一侧与全闭返回继续。
 
-- **R1248。** 实际q的Wiener A0小全M或P数据给全帽II C0与F C2同阶界，常数不依赖频率；固定实际角的加权Σsup空间、真实非共形中段及RHP全逆已付。高频小成本轴斜率变化可行，但未跨固定正负段或付有限返回。
 
-- **R1249。** R1247真整rim可跨simple零至固定正宽负K，粗Cβ迹β>1/3已足；exact ray Jacobian、加权gap/强紧性与全SE3 deck极限给单值C²全盘、三二jet接合。远端整函数/宏肩与全闭tube仍未付。
+
+
+
 
 - **R1250。** 真整disk的embedded geodesic rim若C quarter-even/M quarter-odd，则全frame/position period和rim injectivity自动付improper quarter的完整E3 holonomy及镜向全2jet闭immersion；两张盘互不交/全tube仍须真付。
 
@@ -60,4 +60,8 @@ root于2026-12-01T05:38:36.206148+00:00在公共Actions临时partial sparse clon
 
 - 根15 R774/R764已由180实际退24件；全源参/历史原件不动，实际扣recipe+receipt净295136/347048B（导航另扣），已消费不重计。
 
-- 根15 R766：按完整13源/原参数/实际ended run及全消费者记录退24报告；完整recipe、历史reader和实际receipt保留，活source/真父不动。
+- 根15 R766已由181实际run46584323279 success退24件；完整recipe53500B+实际receipt9048B（Git63f654959dc7f2e793c98c6b5251d0471469de4e）后净331559B，导航另扣。实际main核24目标全不存在；已消费不重计，全部原源参/活输入保留。
+
+- Run158完整独立输入：两张exact a(T)=27/40+T/4096 spindle核、R=23/20，真Cartesian全肩二jet和mid-quarter闭C²参数化；6科学源参142770B及完整行政已发布，等actual S/A和首次启动据实接12×D1–D3→一次冻结→F1–F3→完整audit。Run157原g/父/预算独立不动，未声称Run158已有科学输出或全闭达标。
+
+- pub182实际46587429038/job142436615533于06:02:50在普通clone/pull前因发布器仅列157行政目录退出；无topic写入。只增158明确目录后以183重发全输入，科学全件不变。157原note实录冻g e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11，05:58:55仍F2第160/192步，未读全freeze/report数值不报质量。

@@ -1,0 +1,14 @@
+{
+  "schema": "run158-first-launch-request-v1",
+  "authorize": "DO_NOT_START_UNTIL_ROOT_PINS_PUBLISHED_COMMITS",
+  "source_commit": "",
+  "admin_source_commit": "",
+  "admin_control_ref": "visible-larger-run158-control",
+  "launcher_source_sha256": "b91ab03d39c9b1d4f9decc2e55e42934e4db98c5d0cbe96814a743eb83e5db1b",
+  "packet_manifest": {
+    "git_blob_sha": "e257871f2f44049abef0850b7af36bc21fc15917",
+    "bytes": 6845,
+    "sha256": "76307ac3b6291e56660fc3ef000a4fcd277a045a4d51a739150509de88b5135c"
+  },
+  "root_fill_instruction": "After the complete six scientific and seven execution files and manifest are genuinely published to main, root fills actual immutable S/A, creates the dedicated control ref at A, changes authorize to START_THE_COMPLETE_ORIGINAL_RUN158 and externally pushes only the populated request to visible-larger-run158-launch. No input, original budget or parameter is changed."
+}

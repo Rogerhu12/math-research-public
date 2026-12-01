@@ -51,3 +51,5 @@ R1251给新实际两spindle核输入的δE判据：曲率-梯度开片不变量I
 Run157实际A2恢复已启动：bootstrap46583006111 success，恢复46583030452 head=cd1b1887。接全部十二份旧raw，保原S/root/A1与原预算，实际新control/refine返回待据实记录；不重跑初始搜索。完整观察见notes/2026-12-01-run157-original-parent-recovery-actual-launch.md。
 
 Run157全原父恢复46583030452已success；实际control artifact15455324443含1367原member及控制记录，refine46583103916已05:28:12运行原科学budget。当前不编造freeze g或数值，继续原全精化/audit与独立Run158实际宏spindle输入。
+
+Run158完整新输入已按原预算发布：两exact spindle核与全Hermite肩，12个完整设计分支、一次共同度量冻结、三级完整细化和全原审计。所有phase/material clock/整世界二jet真实进入原几何；原预算、全点对及真实整mesh保持。随后只填真实已发布S/A派发首次design。Run157继续自己的原冻结/细化，不移植其state/g；连续Gram/全tube/机器floor等未付项按原要求继续。

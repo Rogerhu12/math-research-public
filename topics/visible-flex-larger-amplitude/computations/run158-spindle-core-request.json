@@ -1,0 +1,350 @@
+{
+  "schema": "run158-complete-original-scientific-request-v1",
+  "run": 158,
+  "status": "PREPARED_UNEXECUTED_FULL_INPUT",
+  "repository": "Rogerhu12/math-research-public",
+  "topic": "topics/visible-flex-larger-amplitude",
+  "purpose": "Two complete analytic macroscopic spindle cores; solve the real Cartesian shoulders for one common rotational metric over the whole declared shape interval, then freeze that metric once and execute every original refinement and audit.",
+  "authorization_scope": "The root agent has explicit authorization to publish this complete original input and launch all twelve public Actions designs, their once-only freeze, F1-F3 and the complete audit. This detached preparation itself has not executed science or dispatched any workflow.",
+  "identity_scope": "The five scientific contents below are immutable inputs. This request is the sixth scientific packet file. Its own identity belongs in the delivery and actual administrative manifests, avoiding a self-referential content hash.",
+  "original_input_files": [
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "git_blob": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "bytes": 44142,
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md",
+      "git_blob": "bdf59a25380d52ac0a2a064012c078588f069542",
+      "bytes": 22079,
+      "sha256": "d68c27edd436d26dba86509d4302c98a0f81ac1ab97cd2f8413a8ef79624dfa2"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json",
+      "git_blob": "131cb75f05808bd4abc0db7a86d767e08e0dbbf1",
+      "bytes": 11858,
+      "sha256": "809447cd7b62716d03fd444b5722f549418282fc479831fd845d8376e02a59ce"
+    }
+  ],
+  "actual_execution_identity": {
+    "original_scientific_source_commit": null,
+    "administrative_control_commit": null,
+    "administrative_control_ref": null,
+    "original_root_run": null,
+    "original_actual_public_run_ids": [],
+    "status": "Not started by this preparation; the root-owned public administrative request records these actual values before or at real launch."
+  },
+  "execution": {
+    "location": "Public GitHub Actions only",
+    "local_or_Javascript_scientific_execution": false,
+    "reduced_budget_or_scientific_preflight": false,
+    "original_parameter_file": "computations/run158-spindle-core-parameters.json",
+    "full_contract": "computations/run158-spindle-core-joint-frozen-metric.md",
+    "scientific_working_directory": "repository checkout root (the original parameter-file command examples are relative to the topic directory)",
+    "scientific_source_directory": "scripts/run158_spindle_cores",
+    "commands": {
+      "design": "python -u topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py design --seed SEED --out OUTPUT/seed-NN",
+      "freeze": "python -u topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py freeze --design-root ALL_TWELVE_DESIGNS --out OUTPUT/frozen",
+      "refine": "python -u topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py refine --frozen ORIGINAL_FROZEN --out OUTPUT/refine",
+      "audit": "python -u topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py --frozen ORIGINAL_FROZEN --refinements COMPLETE_REFINEMENTS --out OUTPUT/audit"
+    },
+    "exact_design_seed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stage_order": [
+      "D1",
+      "D2",
+      "D3",
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "worker_outer_step_block": 32,
+    "rule": "The original count is never reduced for a deadline, failed physical gate, worker interruption or poor progress. Complete state can resume only with the same source/manifest/seed/stage/metric/coefficients and declared count."
+  },
+  "original_full_budgets": {
+    "design_seeds": 12,
+    "stages": [
+      {
+        "name": "D1",
+        "radial_degree": 12,
+        "angular_band_count": 12,
+        "time_degree": 3,
+        "outer_steps": 96,
+        "krylov_steps": 64,
+        "metric_free": true
+      },
+      {
+        "name": "D2",
+        "radial_degree": 24,
+        "angular_band_count": 24,
+        "time_degree": 4,
+        "outer_steps": 128,
+        "krylov_steps": 96,
+        "metric_free": true
+      },
+      {
+        "name": "D3",
+        "radial_degree": 40,
+        "angular_band_count": 40,
+        "time_degree": 5,
+        "outer_steps": 160,
+        "krylov_steps": 128,
+        "metric_free": true
+      },
+      {
+        "name": "F1",
+        "radial_degree": 56,
+        "angular_band_count": 56,
+        "time_degree": 6,
+        "outer_steps": 160,
+        "krylov_steps": 160,
+        "metric_free": false
+      },
+      {
+        "name": "F2",
+        "radial_degree": 72,
+        "angular_band_count": 72,
+        "time_degree": 7,
+        "outer_steps": 192,
+        "krylov_steps": 192,
+        "metric_free": false
+      },
+      {
+        "name": "F3",
+        "radial_degree": 88,
+        "angular_band_count": 88,
+        "time_degree": 8,
+        "outer_steps": 224,
+        "krylov_steps": 224,
+        "metric_free": false
+      }
+    ],
+    "line_search_trials": 10,
+    "all_solver_points": "2*nr+5 radial by 4*nm+8 full-circle by 2*nt+5 time nodes; the whole original residual is accumulated in radial blocks of 24.",
+    "all_independent_holdout_points": "Doubled radial and angular grid, offset angles and 2*nt+9 time nodes; complete core rows remain present.",
+    "complete_audit": {
+      "common_grid": {
+        "name": "A1",
+        "stages": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "each_core_meridian_nodes": 96,
+        "each_shoulder_meridian_nodes": 96,
+        "full_circle_nodes": 384,
+        "time_nodes": 33,
+        "metric_and_integral_quadrature_nodes": 40
+      },
+      "dense_grid": {
+        "name": "A2",
+        "stages": [
+          "F3"
+        ],
+        "each_core_meridian_nodes": 160,
+        "each_shoulder_meridian_nodes": 160,
+        "full_circle_nodes": 640,
+        "time_nodes": 65,
+        "metric_and_integral_quadrature_nodes": 64
+      },
+      "analytic_core_representation": "Compare the incomplete integral to its defining Gauss quadrature on every core point of the complete audit grid, with that level's original quadrature nodes. No pre-run or extra admission gate.",
+      "seams": "Full true core position/first/second/mixed jets and full midpoint world parity at every audit time and angle.",
+      "normal_pairs": {
+        "time_nodes": 17,
+        "core_meridian_nodes": 33,
+        "shoulder_meridian_nodes": 17,
+        "full_circle_nodes": 192,
+        "row_block": 128,
+        "whole_vertices": 18242,
+        "coverage": "Every ordered off-diagonal pair n*(n-1) at each of all 17 times, no omissions.",
+        "signed_probe_radius": 0.26,
+        "arithmetic": "Direct coordinate differences for d^2 and normal dot chord."
+      },
+      "material_frames": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "per_mesh_file_limit_bytes": 5000000,
+      "resume": "Complete immutable per-time records; actual full source/manifest/metric/frozen input/stage x/budget/time identity. Resume skips only a consecutive identical complete prefix.",
+      "undefined_geometry": "Complete original coverage, explicit undefined counts and reasons, null observables, no fabricated normal or accepted mesh.",
+      "noncongruence": "Exact R1251 whole-family mechanism conditional on actual all-time embeddings. Keep integral diagnostics; no arbitrary requirement that one chosen integral vary.",
+      "numerical_classification": "All final sampled physical and Gram gates, strict common-grid decrease, complete defined ordered pairs, sample quotient >= .1 sample diameter, analytic core material witness >= .2 sample diameter, five full material meshes.",
+      "continuous_certificate": false,
+      "topic_complete": false,
+      "continuous_core_subregion": "In the complete audit, exact Fraction arithmetic encloses c(T) by c0 +/- sum(abs(cj))/4096. If inside [.095,.42], analytic core bounds give disjoint cores, norm<1.28 and operator curvature<2.87 for all T. Inconclusive enclosure is not an additional admission gate; no shoulder/tube follows."
+    },
+    "freeze": "Validate complete D1,D2,D3 parents for all twelve designs. Rank the complete independent holdouts by the declared score and seed tie break. Save and verify the chosen actual input archive before the once-only frozen metric JSON marker.",
+    "failed_design": "If every design fails the declared sampled inequalities, record an explicit failed best attempt, then still perform every original frozen stage and audit; do not label the chosen metric successful.",
+    "selection_score": "Complete independent holdout maximum Gram error plus 100 times maximum declared physical inequality violation"
+  },
+  "immutable_mathematical_input": {
+    "a0": [
+      27,
+      40
+    ],
+    "core_radius": [
+      23,
+      20
+    ],
+    "shape_window": [
+      1,
+      4096
+    ],
+    "shape_parameter": "a(T)=27/40+T/4096 on the fixed whole interval 0<=T<=1",
+    "actual_material_movie": "F_T(sigma,q)=G_T(sigma,q+tau(T)); tau(T)=(pi/2)*eta(4T), exactly pi/2 for T>=1/4.",
+    "two_core_world_positions": "Lower C=(-c(T)-Sx,Sy,-Sz). Upper A*C(s,q-pi/2), A(x,y,z)=(-x,z,-y). Both actual core mouths and second jets are retained by the true two-end Hermite connector.",
+    "world_map_class": "Every finite coefficient vector defines one complete closed C2 world map. The actual full shoulder metric, immersion, embedding and normal tube remain conditions to check.",
+    "frozen_metric": "All 26 real metric coefficients, including W, freeze once. Both exact cores use ds^2+sin(s)^2dq^2. Every phase and refinement uses that identical full metric.",
+    "analytic_core": "Incomplete elliptic integral values with analytic bivariate Taylor jets of the same formula. No separate theta ODE, Newton anchor, or smaller representation fixture exists.",
+    "material_witness": "R1243 whole five-label Procrustes bound, including reflections, minus the fixed parameter perturbation 2.9/4096; a complete proof is retained in the contract.",
+    "image_witness": "R1251 on the actual whole open spindle cores. If every full map is embedded, only finitely many distinct late a values can have image congruent to the initial one; therefore the whole-family image-separation supremum is positive. This is conditional on actual full embeddings.",
+    "core_certificate_scope": "The optional exact-coefficient all-time core subregion enclosure is part of the full audit. It does not establish the shoulder geometry or a closed-surface reach."
+  },
+  "producer_interface": {
+    "same_as_run157": [
+      "Four task types design(seed), freeze, refine, audit.",
+      "Design directory seed-NN with D1,D2,D3 child directories and original checkpoint.npz, best.npz and complete.npz state names.",
+      "design_complete.json is emitted only after all three original design stages.",
+      "frozen_metric.json plus frozen_input.npz identify the unique selected actual D3 parent.",
+      "F1,F2,F3 complete states and refinement_complete.json preserve the same frozen input.",
+      "worker_status.json indicates necessary continuation; partial completion never becomes a completed stage.",
+      "audit.json plus per-time immutable series directories, full raw meshes and artifact_identity.json retain actual complete work.",
+      "failure.json or audit_failure.json reports real failure without claiming scientific completion or discarding completed state."
+    ],
+    "changed_from_run157": [
+      "Scientific paths and Python module names are run158_spindle_cores/run158_spindle_{geometry,solver,audit}.py.",
+      "There are no anchor_theta_coeff.npy, anchor_summary.json or load_anchor_state dependencies.",
+      "There are two actual analytic cores and real world shoulders, not the Run157 annulus anchor and curved-cap representation.",
+      "All parameter, source, parent and run environment labels use Run158; retain original Run157 files and jobs without mutation.",
+      "Full closed audit mesh has 18242 vertices; evaluate all ordered off-diagonal pairs at all 17 original times.",
+      "Material clock is explicit q+tau(T) in every actual audit and artifact; no annulus-clock inversion occurs.",
+      "Numerical physical values use the Run158 field list below; do not request absent Run157 pole fields."
+    ],
+    "quality_fields": [
+      "core_gram_max",
+      "shoulder_gram_max",
+      "max_gram",
+      "max_world_radius",
+      "min_normalized_area",
+      "max_operator_curvature",
+      "length",
+      "min_radius",
+      "max_radius",
+      "min_center",
+      "max_center",
+      "minimum_actual_area_squared",
+      "metric_hash"
+    ],
+    "required_environment": [
+      "RUN158_SOURCE_COMMIT",
+      "RUN158_ROOT_RUN"
+    ],
+    "source_binding": "Scientific state source_identity hashes all three actual Python bodies. The actual administrative manifest also verifies all six packet bodies and keeps its own independent execution identity.",
+    "raw_artifacts": "Every original iteration, completed or partial state, environment, full audit time, mesh and actual history is retained in the full identified artifact. Topic notes may use immutable actual artifact pointers and compact current state.",
+    "unchanged_administrative_obligations": "Verify complete parent artifacts and their real download digests, retain all twelve D3 parents before the unique freeze, use complete source/parameter pinning, and ordinary git publication. No administrative success substitutes for a scientific result."
+  },
+  "repository_rules": {
+    "root_readme_last_notified_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme_blob": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "responsibility": "Root owns actual partial clones, hourly successful pulls, immediate dual-README checks after every pull including non-fast-forward recovery, HANDOFF read identities and ordinary rebase/push publication.",
+    "rule17": "Environment, terminal, reset, timeout, memory, disk, transport, rate-limit or write failure requires continued work through available paths and retry; it does not constitute topic completion."
+  },
+  "scientific_status": {
+    "actual_scientific_runs": [],
+    "executed": false,
+    "local_scientific_execution": false,
+    "numerical_success": false,
+    "continuous_certificate": false,
+    "fixed_metric_movie_proved": false,
+    "full_reach_lower_bound": null,
+    "topic_complete": false,
+    "prepared_result": "Complete original input and immutable executable budget, pending root publication and actual public execution."
+  },
+  "complete_sources": [
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "git_blob_sha": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "bytes": 44142,
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md",
+      "git_blob_sha": "bdf59a25380d52ac0a2a064012c078588f069542",
+      "bytes": 22079,
+      "sha256": "d68c27edd436d26dba86509d4302c98a0f81ac1ab97cd2f8413a8ef79624dfa2"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json",
+      "git_blob_sha": "131cb75f05808bd4abc0db7a86d767e08e0dbbf1",
+      "bytes": 11858,
+      "sha256": "809447cd7b62716d03fd444b5722f549418282fc479831fd845d8376e02a59ce"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 float64",
+    "maximum_torch_blas_threads": 4,
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+  },
+  "solver": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+  "audit": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py"
+}

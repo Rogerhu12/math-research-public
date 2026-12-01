@@ -1,0 +1,86 @@
+# JSON syntax is a YAML subset; this workflow only administers the first full launch.
+{
+  "name": "Run158 verified first complete launch",
+  "run-name": "Run158 root first-launch verification and dispatch",
+  "on": {
+    "push": {
+      "branches": [
+        "visible-larger-run158-launch"
+      ],
+      "paths": [
+        ".github/administrative/visible-larger-run158/run158-first-launch-request.json"
+      ]
+    }
+  },
+  "permissions": {
+    "contents": "read",
+    "actions": "write"
+  },
+  "concurrency": {
+    "group": "run158-original-first-launch",
+    "cancel-in-progress": false
+  },
+  "jobs": {
+    "launch": {
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 30,
+      "env": {
+        "GH_TOKEN": "${{ github.token }}",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "steps": [
+        {
+          "name": "Check out only root's first-launch administration",
+          "id": "checkout",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ github.sha }}",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run158/run158_first_launch.py\n/.github/administrative/visible-larger-run158/run158-first-launch-request.json\n/.github/workflows/visible-larger-run158-first-launch.yml"
+          }
+        },
+        {
+          "name": "Verify main, both immutable inputs, the registered workflow and the live control ref",
+          "id": "prepare",
+          "run": "python3 .github/administrative/visible-larger-run158/run158_first_launch.py prepare --request .github/administrative/visible-larger-run158/run158-first-launch-request.json --out run158-first-launch"
+        },
+        {
+          "name": "Retain the actual complete launch intent before any dispatch",
+          "id": "intent",
+          "if": "${{ steps.prepare.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run158-first-launch-intent-{0}', github.run_id) }}",
+            "path": "run158-first-launch/first-launch-intent.json",
+            "if-no-files-found": "error",
+            "retention-days": 90
+          }
+        },
+        {
+          "name": "Issue exactly the original complete design dispatch through GitHub CLI",
+          "id": "dispatch",
+          "if": "${{ steps.intent.outcome == 'success' && steps.intent.outputs.artifact-id != '' }}",
+          "run": "python3 .github/administrative/visible-larger-run158/run158_first_launch.py dispatch --request .github/administrative/visible-larger-run158/run158-first-launch-request.json --out run158-first-launch",
+          "env": {
+            "RUN158_PREPARED_INTENT_SHA256": "${{ steps.prepare.outputs.intent_sha256 }}",
+            "RUN158_LAUNCH_INTENT_ARTIFACT_ID": "${{ steps.intent.outputs.artifact-id }}"
+          }
+        },
+        {
+          "name": "Retain every actual first-launch result, including failures",
+          "if": "${{ always() }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run158-first-launch-receipt-{0}-{1}', github.run_id, github.run_attempt) }}",
+            "path": "run158-first-launch/",
+            "if-no-files-found": "warn",
+            "retention-days": 90
+          }
+        }
+      ]
+    }
+  }
+}
