@@ -575,3 +575,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
 - O1全文及新增同Q有权推论独审，root全稿手核、回读R1553§2及Silverman原证明；Miller根符号、p²约除条件、好纤维CM同构和模型缩放逐项核清。Stange原PDF本次403，未把摘要作原证明。
 - H前态逐字归档守10KB；相邻位存在性未付，继续R1690真实精确分母恒等式及原指定楔。全部主门OPEN，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1687 实际CM全局高权参考
+
+- [R1687](results/R1687-original-CM-first-p-coefficients-and-global-high-weight-reference.md)以原同嵌入Teich消去得α[redα]²≡α^(2p²+1) modp²；真权K=2p²+2、三二商矩阵及2^K旧项构造完整graph CM形式F_K。literal H1^(2p)清全部原p倍SS极、保持所有fine尖与Hecke，good/U_p/纯mod-two new条件给全局H1^(2p)Θphys(Ω_g)=u_gF_K modp²。前p−1实际差/p连原companion准确读Z_g。深支l≥2,t≥l+2,v(c_h)≥2且系数矩阵可逆时g,w各有whole模p²提升；真正N/D楔仍需原前驱除Hecke，浅支全部修正保留。
+- O1独审冻结全文，root回源并独核全部角色、原三矩阵、同一Hasse清极、fine尖/new条件、前p−1三角恢复及深支whole条件。(12a)仅修展示格式；(25)保Fp张量的标量扩张与两导零分支。
+- u_g保持实际共同单位；非CM前驱的除Hecke值不能由χ(T_N)=0读出。R1688已单推f2acf1e766a90c087a2f0342bafd744c6c8a11e9；继续前驱真实整类和指定楔，无数学程序。

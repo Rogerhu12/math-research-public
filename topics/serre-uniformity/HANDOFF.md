@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：d1261acc58a3fe1b429991830efb12403476d896**（2026-12-01 05:30:14 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：c97dbdc52301ed7e16c4cac7212f2136cf35951a**（2026-12-01 05:32:12 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 05:14:50至b5a1a6776975be750413ac42965ff06d53e0be16，两README相对fcee0b4a空差异，完整实际日志已读；run46581523826/job142417013570，[回执](notes/2026-12-01-actions-rule-pull-receipt-0514.md)。13020 blobs/109988725B/无超限MD；与前次相隔31分19秒。下一次真实pull≤06:14:50（计划05:55）。
 
@@ -26,6 +26,8 @@ R1671真实Tate ξ_n、Sel_(p^n)整塔、h1/h2、Sha可除部分、a=⌊(s−3)/
 
 ### O1/O4：整whole格、完整源与指定共同根
 
+[R1687](results/R1687-original-CM-first-p-coefficients-and-global-high-weight-reference.md)以原同嵌入Teich消去得α[redα]²≡α^(2p²+1) modp²；真权K=2p²+2、三二商矩阵及2^K旧项构造完整graph CM形式F_K。literal H1^(2p)清全部原p倍SS极、保持所有fine尖与Hecke，good/U_p/纯mod-two new条件给全局H1^(2p)Θphys(Ω_g)=u_gF_K modp²。前p−1实际差/p连原companion准确读Z_g。深支l≥2,t≥l+2,v(c_h)≥2且系数矩阵可逆时g,w各有whole模p²提升；真正N/D楔仍需原前驱除Hecke，浅支全部修正保留。
+
 R1685 由全部实际Qp good-Hecke、原有理log及P中饱和得到整个whole格Zp下降，迹一整平均不除f；first-PD两次节点重标给物理算术作用系数σ，−dζ字典仅一次，I/pI及inactive保留。N_y、D在同一Fp结构，A★((σ−1)Z)在所有有理首中心自动。D非零时真正下一位iff N_y∧D=0；D零须N_y零，指定非零仍待。
 
 R1683 合actual c=B₁^(p+1)首p、高槽cH与有极低槽V/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2，critical/full high不删。原偶轨自动性由R1685推广全格，不再筛根。R1682原闭Q线及Honda/ST锁B₁³=(σκ_src)³，raw节点深余锁θhat≡−1 modp^(p−1)；ℓ=(β_src A◇³)^−1≡3/Normκ³ modp²来自Zp。N_lit=N_y+uℓw₀D，uℓ∈Fp。R1681仅源下降W(Fp²)，框不下降。
@@ -46,6 +48,6 @@ O0–O6全OPEN。R1594/1600密度零与o(√T)计数不代有限；四固定CM�
 
 ## 当前接续与发布
 
-R1688 已独审并单独发布；其条件非零还须实际深正一位。R1687 原CM完整首p与全局高权参考已冻稿及独审，root正完成源文终核；R1690同一分母/角数/真实邻位的精确首非零正在终核。R1689真实前驱导Hecke/Ray单位稿须核Weston量词、全局与各坏位条件、原单位规范及最后指定楔；不把秩一或可恢复当楔积非零。R1680旧稿因重复R1420/R1625撤出，编号保留。
+R1688 已独审并单独发布；其条件非零还须实际深正一位。R1687 原CM完整首p与全局高权参考已完成独审和发布；R1690同一分母/角数/真实邻位的精确首非零正在终核。R1689真实前驱导Hecke/Ray单位稿须核Weston量词、全局与各坏位条件、原单位规范及最后指定楔；不把秩一或可恢复当楔积非零。R1680旧稿因重复R1420/R1625撤出，编号保留。
 
 最近R1684 e63a0a38、R1685 1c97e959、记号勘误95ab9cf8、R1686 fcee0b4a均已推；完整SHA见log/归档。05:14真实pull回执e2d4cdd3。下次实际pull≤06:14:50（计划05:55），每次只读两README新差并记头。root每条独审单推，非快进立即合最新父头/新规再推至成功。原生恢复即核763a73cf及stash，环境中断同时纸推/API，不等阶段回复。

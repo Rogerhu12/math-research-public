@@ -4,13 +4,15 @@
 
 ## 新增结论
 
+- **原CM线的完整首p与实际高权全局参考**：[R1687](results/R1687-original-CM-first-p-coefficients-and-global-high-weight-reference.md)以原同嵌入Teich消去得α[redα]²≡α^(2p²+1) modp²；真权K=2p²+2、三二商矩阵及2^K旧项构造完整graph CM形式F_K。literal H1^(2p)清全部原p倍SS极、保持所有fine尖与Hecke，good/U_p/纯mod-two new条件给全局H1^(2p)Θphys(Ω_g)=u_gF_K modp²。前p−1实际差/p连原companion准确读Z_g。深支l≥2,t≥l+2,v(c_h)≥2且系数矩阵可逆时g,w各有whole模p²提升；真正N/D楔仍需原前驱除Hecke，浅支全部修正保留。
+
 - **同一角数的真实CM相邻位配对**：[R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
 
 - **三标记范数的精确分子消元与完整原角行**：[R1686](results/R1686-original-three-marked-Mobius-norm-and-complete-denominator-angle-relation.md)用同一三标记Q_i与[-p]Q_i给精确有理J=(1/3)Σx′_i/x_i=ε₀a°/|Z|^(2p)。逐2/3/d及全部其它位消因子，R1684的C=(a°)¹²；原形式差W给J=1−3Aτ²+O(τ³)，所以差恰2s且首平方为Fp非平方。β_F=0时首费马测试自动，剩完整Σ_(ℓ∈N)mℓ(3aℓ²−1)(ℓ+1)/p=0及同Q留一向量有权行，N\B的负项不删。全h零/异项相消仍可能，未排原零支。
 
 - **整个原饱和whole格的算术下降与真正剩余楔积**：[R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。
 
-- **原分子的有限校正与同一Robert留一族有权和**：[R1684](results/R1684-original-Mobius-numerator-Fermat-quotient-and-weighted-omission-values.md)对原β_F=0的U=pV，用同短式Bernardi函数、全部有限位及原Tate半角，消去好位得到C=|a|¹²2^e₂3^e₃d^e_d，三个指数从原极小式直接求且有统一界。必要C^(p−1)≡1 modp²，并有(logC−18p log|Z|)/p²=2Σ_B(r_i²/m_i)h_i modp，h_i=−(i+1)/p。同一个允许辅助Q的真实留一向量满足相应有权等式；全零/相消支保留。一般Bernardi方法复用旧来源，原三标记是否使首测试自动另核，未宣排β_F零。
+- **原分子的有限校正与同一Robert留一族有权和**：[R1684](results/R1684-original-Mobius-numerator-Fermat-quotient-and-weighted-omission-values.md)对原β_F=0的U=pV，用同短式Bernardi函数、全部有限位及原Tate半角，消去好位得到C=|a|¹²2^e₂3^e₃d^e_d，三个指数从原极小式直接求且有统一界。必要C^(p−1)≡1 modp²，并有(logC−18p log|Z|)/p²=2Σ_B(r_i²/m_i)h_i modp，h_i=−(i+1)/p。同一个允许辅助Q的真实留一向量满足相应有权等式；全零/相消支保留。一般Bernardi方法复用旧来源，原三标记已由R1686证明使首测试自动，未排β_F零。
 
 - **完整高源的Frobenius误差与原偶轨上的自动有理性**：[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)保实际c=B₁^(p+1)首p，对全部G★同时合高槽cH_j和有极低槽V_j/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2；critical和完整上尾不删。对Fp首中心，剩余算术行是A★((σ−1)ZΩ)。两真饱和输入在l0<t、c_hbar0可同单位规范为Fp首中心；原R1233未饱和偶轨则已由实际α、原有理积分证明此行自动成立，不能筛根。该轨只余两行公共数字的行列式（两导零须两N零）；一般饱和高period/Z系数不作下降。
 
