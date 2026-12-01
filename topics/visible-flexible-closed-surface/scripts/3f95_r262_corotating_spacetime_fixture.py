@@ -22,8 +22,9 @@ def nested_actual(C,space,c):
     shoulder=Path(sys.argv[sys.argv.index('--shoulder')+1])
     parent=Path(sys.argv[sys.argv.index('--parent')+1])
     B=C.B; history=[];mark_signal=[]
+    rate=float(getattr(space,'basis_rotation_rate',1.5))
     def table(s,coef,j,x,u,h):
-        w=world_coefficients(coef,s.time([h])[0],h)
+        w=world_coefficients(coef,s.time([h])[0],h,rate)
         radial=s.factors(j,np.asarray([x]))
         raw=s.parent.six(j,[x],np.asarray([u]),h)
         six=np.stack(raw,axis=-2).reshape(6,3).copy()
@@ -35,7 +36,17 @@ def nested_actual(C,space,c):
         x=np.array([(1.12-1.0103)/.12 if j==1 else (1.0103-1)/.12])
         for a in angles:
             u=np.array([a+.0007])
-            if space.parent.mark(j,x,u)[0,0,0,2]<=0:raise ValueError('outside the chosen physical mark')
+            if hasattr(space.parent,'mark'):
+                mark=float(space.parent.mark(j,x,u)[0,0,0,2])
+            else:
+                if not hasattr(space.parent,'collar'):
+                    raise ValueError('missing actual marker evaluator')
+                r=(space.parent.rf-space.parent.flat*x) if j==1 else (1+space.parent.flat*x)
+                marked=space.parent.collar.six(r,u,0.,j==1,True)[0]
+                bare=space.parent.collar.six(r,u,0.,j==1,False)[0]
+                mark=float(np.linalg.norm(marked-bare))
+            if mark<=1e-13:
+                raise ValueError('outside the chosen physical mark')
             for h in (0.,.37*space.time_endpoint,space.time_endpoint):
                 point=space.points(c,j,x,u,h)[0,0]
                 base=space.parent.six(j,x,u,h)[0][0,0]
@@ -54,7 +65,7 @@ def nested_actual(C,space,c):
             x=.163+.0931*j;u=.097+.726*j;h=.719*space.time_endpoint
             radial=fine.factors(j,np.array([x]))[0][0,1::2]
             witness=max(witness,float(np.max(abs(radial*fine.time([h])[0,-1]
-                                                  *np.cos(k*(u-1.5*h))))))
+                                                  *np.cos(k*(u-rate*h))))))
         if max(samples)>3e-11 or witness<1e-5 or min(mark_signal)<=1e-10:
             raise ArithmeticError(('nested co-rotating transfer or lost active column',samples,witness,mark_signal))
         history.append(dict(shape=list(new.shape),maximum_complete_sixjet_difference=max(samples),
