@@ -1,0 +1,337 @@
+# JSON syntax is a YAML subset; expressions and source paths remain explicit.
+{
+  "name": "Run157 complete curved-cap joint frozen metric",
+  "run-name": "${{ format('Run157 {0} original {1}', inputs.phase, inputs.root_run || github.run_id) }}",
+  "on": {
+    "workflow_dispatch": {
+      "inputs": {
+        "source_commit": {
+          "description": "Reviewed immutable scientific source commit",
+          "required": true,
+          "type": "string"
+        },
+        "admin_source_commit": {
+          "description": "Reviewed independent immutable administrative source commit",
+          "required": true,
+          "type": "string"
+        },
+        "root_run": {
+          "description": "First chain run; blank only for a new complete design input",
+          "required": false,
+          "type": "string"
+        },
+        "phase": {
+          "description": "Original full-budget phase",
+          "required": true,
+          "default": "design",
+          "type": "choice",
+          "options": [
+            "design",
+            "refine",
+            "audit"
+          ]
+        },
+        "parent_run": {
+          "description": "Actual preceding control-map workflow run",
+          "required": false,
+          "type": "string"
+        },
+        "parent_attempt": {
+          "description": "Actual preceding control-map attempt",
+          "required": false,
+          "default": "1",
+          "type": "string"
+        },
+        "parent_phase": {
+          "description": "Actual preceding phase",
+          "required": false,
+          "type": "string"
+        }
+      }
+    }
+  },
+  "permissions": {
+    "contents": "write",
+    "actions": "write"
+  },
+  "concurrency": {
+    "group": "${{ format('run157-original-chain-{0}', inputs.root_run || github.run_id) }}",
+    "cancel-in-progress": false
+  },
+  "env": {
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "RUN157_SOURCE_COMMIT": "${{ inputs.source_commit }}",
+    "RUN157_ADMIN_SOURCE_COMMIT": "${{ inputs.admin_source_commit }}",
+    "RUN157_ROOT_RUN": "${{ inputs.root_run || github.run_id }}",
+    "RUN157_PHASE": "${{ inputs.phase }}",
+    "RUN157_ADMIN_DISPATCH_REF": "${{ github.ref_name }}",
+    "RUN157_ADMIN_WORKFLOW_NAME": "visible-larger-run157-curved-caps.yml"
+  },
+  "jobs": {
+    "worker": {
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 360,
+      "strategy": {
+        "fail-fast": false,
+        "max-parallel": 12,
+        "matrix": {
+          "seed": "${{ fromJSON(inputs.phase == 'design' && '[0,1,2,3,4,5,6,7,8,9,10,11]' || '[0]') }}"
+        }
+      },
+      "env": {
+        "GITHUB_TOKEN": "${{ github.token }}",
+        "RUN157_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run157-curved-caps.yml",
+        "RUN157_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run157/run157-admin-config.json",
+        "RUN157_SEED": "${{ matrix.seed }}",
+        "RUN157_OUTPUT": "${{ github.workspace }}/scientific/run157-output",
+        "RUN157_PARENT_RECEIPTS_DIR": "${{ github.workspace }}/incoming-receipts",
+        "RUN157_DESIGN_PARENTS_DIR": "${{ github.workspace }}/incoming-designs"
+      },
+      "steps": [
+        {
+          "name": "Check out the immutable complete scientific input",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ inputs.source_commit }}",
+            "path": "scientific",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/"
+          }
+        },
+        {
+          "name": "Check out the separately identified administrative executor",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ inputs.admin_source_commit }}",
+            "path": "administrative",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run157/\n/.github/workflows/visible-larger-run157-curved-caps.yml"
+          }
+        },
+        {
+          "name": "Select the exact original Python runtime",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Read the actual preceding control-map artifact",
+          "id": "control",
+          "if": "${{ inputs.parent_run != '' }}",
+          "uses": "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
+          "with": {
+            "name": "${{ format('run157-control-{0}-{1}-{2}', inputs.root_run, inputs.parent_run, inputs.parent_attempt) }}",
+            "path": "control-parent",
+            "github-token": "${{ github.token }}",
+            "repository": "${{ github.repository }}",
+            "run-id": "${{ inputs.parent_run }}"
+          }
+        },
+        {
+          "name": "Restore complete actual original parents",
+          "id": "restore",
+          "if": "${{ steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && (inputs.parent_run == '' || steps.control.outcome == 'success') }}",
+          "working-directory": "scientific",
+          "env": {
+            "RUN157_PARENT_RUN": "${{ inputs.parent_run }}",
+            "RUN157_PARENT_ATTEMPT": "${{ inputs.parent_attempt }}",
+            "RUN157_PARENT_PHASE": "${{ inputs.parent_phase }}",
+            "CONTROL_INPUT": "${{ inputs.parent_run }}"
+          },
+          "shell": "bash",
+          "run": "if [ -n \"$CONTROL_INPUT\" ]; then\n  python ../administrative/.github/administrative/visible-larger-run157/run157_after_upload.py restore --control ../control-parent/control-map.json\nelse\n  python ../administrative/.github/administrative/visible-larger-run157/run157_after_upload.py restore\nfi"
+        },
+        {
+          "name": "Execute only the remaining complete original scientific budget",
+          "id": "science",
+          "if": "${{ steps.restore.outcome == 'success' && steps.python.outcome == 'success' }}",
+          "timeout-minutes": 330,
+          "working-directory": "scientific",
+          "env": {
+            "RUN157_PARENT_RUN": "${{ steps.restore.outputs.parent_run }}",
+            "RUN157_PARENT_ATTEMPT": "${{ steps.restore.outputs.parent_attempt || '1' }}",
+            "RUN157_PARENT_PHASE": "${{ steps.restore.outputs.parent_phase }}",
+            "PYTHON_SETUP": "${{ steps.python.outcome }}"
+          },
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run157/run157_producer.py --request topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json --config ../administrative/.github/administrative/visible-larger-run157/run157-admin-config.json --setup-conclusion \"$PYTHON_SETUP\""
+        },
+        {
+          "name": "Resolve the exact original artifact task name",
+          "id": "task",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' }}",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run157/run157_after_upload.py task-name"
+        },
+        {
+          "name": "Preserve every complete original raw state and report",
+          "id": "raw",
+          "if": "${{ always() && steps.task.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run157-full-{0}-{1}-{2}-{3}', env.RUN157_ROOT_RUN, steps.task.outputs.task, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run157-output/",
+            "if-no-files-found": "warn",
+            "retention-days": 90,
+            "compression-level": 6
+          }
+        },
+        {
+          "name": "Record the actual original upload by ordinary git",
+          "id": "after",
+          "if": "${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' && steps.task.outcome == 'success' }}",
+          "working-directory": "scientific",
+          "env": {
+            "RUN157_PARENT_RUN": "${{ steps.restore.outputs.parent_run }}",
+            "RUN157_PARENT_ATTEMPT": "${{ steps.restore.outputs.parent_attempt || '1' }}",
+            "RUN157_PARENT_PHASE": "${{ steps.restore.outputs.parent_phase }}",
+            "RUN157_ARTIFACT_ID": "${{ steps.raw.outputs.artifact-id }}",
+            "RUN157_ARTIFACT_DIGEST": "${{ steps.raw.outputs.artifact-digest }}",
+            "RUN157_ARTIFACT_URL": "${{ steps.raw.outputs.artifact-url }}"
+          },
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run157/run157_after_upload.py record --request topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json --config ../administrative/.github/administrative/visible-larger-run157/run157-admin-config.json"
+        },
+        {
+          "name": "Preserve the actual after-upload receipt separately",
+          "if": "${{ always() && steps.raw.outputs.artifact-id != '' && steps.task.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run157-receipt-{0}-{1}-{2}-{3}', env.RUN157_ROOT_RUN, steps.task.outputs.task, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run157-output/administrative/control-receipt.json",
+            "if-no-files-found": "warn",
+            "retention-days": 90,
+            "compression-level": 0
+          }
+        }
+      ]
+    },
+    "coordinate": {
+      "needs": "worker",
+      "if": "${{ always() }}",
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 60,
+      "env": {
+        "GITHUB_TOKEN": "${{ github.token }}",
+        "RUN157_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run157-curved-caps.yml",
+        "RUN157_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run157/run157-admin-config.json",
+        "RUN157_PARENT_RUN": "${{ inputs.parent_run }}",
+        "RUN157_PARENT_ATTEMPT": "${{ inputs.parent_attempt }}",
+        "RUN157_PARENT_PHASE": "${{ inputs.parent_phase }}",
+        "RUN157_SEED": "0",
+        "RUN157_OUTPUT": "${{ github.workspace }}/scientific/run157-coordinate"
+      },
+      "steps": [
+        {
+          "name": "Check out the immutable complete scientific input",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ inputs.source_commit }}",
+            "path": "scientific",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/"
+          }
+        },
+        {
+          "name": "Check out the separately identified administrative executor",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ inputs.admin_source_commit }}",
+            "path": "administrative",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run157/\n/.github/workflows/visible-larger-run157-curved-caps.yml"
+          }
+        },
+        {
+          "name": "Select the exact original Python runtime",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Read the actual preceding control-map artifact",
+          "id": "control",
+          "if": "${{ inputs.parent_run != '' }}",
+          "uses": "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
+          "with": {
+            "name": "${{ format('run157-control-{0}-{1}-{2}', inputs.root_run, inputs.parent_run, inputs.parent_attempt) }}",
+            "path": "control-parent",
+            "github-token": "${{ github.token }}",
+            "repository": "${{ github.repository }}",
+            "run-id": "${{ inputs.parent_run }}"
+          }
+        },
+        {
+          "name": "Download all actual current-wave receipts",
+          "id": "receipts",
+          "uses": "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
+          "with": {
+            "pattern": "${{ format('run157-receipt-{0}-*-{1}-{2}', env.RUN157_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "receipts",
+            "merge-multiple": false
+          }
+        },
+        {
+          "name": "Resolve the complete original successor without changing its input",
+          "id": "coordinate",
+          "working-directory": "scientific",
+          "env": {
+            "CONTROL_INPUT": "${{ inputs.parent_run }}"
+          },
+          "shell": "bash",
+          "run": "if [ -n \"$CONTROL_INPUT\" ]; then\n  python ../administrative/.github/administrative/visible-larger-run157/run157_after_upload.py coordinate --request topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json --config ../administrative/.github/administrative/visible-larger-run157/run157-admin-config.json --out run157-coordinate --receipts ../receipts --control ../control-parent/control-map.json\nelse\n  python ../administrative/.github/administrative/visible-larger-run157/run157_after_upload.py coordinate --request topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json --config ../administrative/.github/administrative/visible-larger-run157/run157-admin-config.json --out run157-coordinate --receipts ../receipts\nfi",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' && (inputs.parent_run == '' || steps.control.outcome == 'success') }}"
+        },
+        {
+          "name": "Upload the full actual control map before dispatch",
+          "id": "new_control",
+          "if": "${{ always() && steps.coordinate.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run157-control-{0}-{1}-{2}', env.RUN157_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run157-coordinate/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6
+          }
+        },
+        {
+          "name": "Dispatch the unchanged remaining phase or full successor",
+          "if": "${{ steps.new_control.outcome == 'success' && steps.new_control.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "env": {
+            "RUN157_CONTROL_ARTIFACT_ID": "${{ steps.new_control.outputs.artifact-id }}",
+            "RUN157_CONTROL_ARTIFACT_DIGEST": "${{ steps.new_control.outputs.artifact-digest }}"
+          },
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run157/run157_after_upload.py dispatch-wave --request topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json --config ../administrative/.github/administrative/visible-larger-run157/run157-admin-config.json --out run157-coordinate"
+        }
+      ]
+    }
+  }
+}
