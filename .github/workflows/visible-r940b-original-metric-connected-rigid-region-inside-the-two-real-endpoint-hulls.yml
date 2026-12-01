@@ -1,0 +1,76 @@
+name: R940B1 connected rigid material and exact endpoint hulls on the two returned bodies
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_octagon_vertices_in_control_tetrahedra_of_the_physical_endpoint_bodies.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py'
+      - '.github/workflows/visible-r940b-original-metric-connected-rigid-region-inside-the-two-real-endpoint-hulls.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the original disk, material radius, sphere atlas and rational endpoint definitions
+        run: |
+          set -euo pipefail
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940c_bipolar_green_fields_and_single_pole_regular_cartesian_positions.py)" = 'c645de0cc761f818dcaf32d6115e306605c25ad3'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_tilted_blind_cap_and_curved_tube_physical_two_jets.py)" = 'a0447806e4701dd26bd44777ba9144d0b9224c6d'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_the_eleven_update_source_and_spatio_temporal_cartesian_fields_on_the_full_sphere.py)" = 'fec8b94d7804179eb921324c766aed7359a10682'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_large_material_sphere_rotations_and_native_physical_two_jet_pullbacks.py)" = 'afbce1cce19ef6f8811ac97e76cb5544029f8cdd'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_two_complete_positive_rational_endpoint_surfaces_and_their_native_material_jets.py)" = 'c09909589bf794f9222d595bcd7cfdd0a040363b'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_octagon_vertices_in_control_tetrahedra_of_the_physical_endpoint_bodies.py)" = 'b4028c9b204a970a792f1a755ee7bca24cde820e'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py)" = '88c6d39d558f5dc44bc28e83d2e2e31842ee1d61'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_rigorous_radii_for_disjoint_upper_disk_replacements_on_the_actual_wide_endpoint_body.py)" = '1a0d525c53ada9d195f6ebff6333f9316475bee9'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_open_rigid_material_disks_and_their_complete_spatial_transition_jets_on_the_B11_motion.py)" = 'e95a97f74b2e9e5d915d8ac822f5d8dab35bb571'
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Receive the two measured complete independent endpoint controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/actual-return"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15541932464/zip" -o "$p/body.zip"
+          test "$(wc -c < "$p/body.zip")" -eq 387437
+          echo '02b4cce381c0afd834e2130f9468369df3d810930bf62f995ee41756ecbe89b4  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the actual certified upper-annulus witnesses of both endpoint pairs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-upper-annulus-return"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15543718862/zip" -o "$p/body.zip"
+          test "$(wc -c < "$p/body.zip")" -eq 4870
+          echo '25cf0b8105ef078c9a16988ecb4a089136567d8a2bcda1d79f8273b7b662c3ce  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Find and certify connected rigid material regions on the actual endpoints
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py "$RUNNER_TEMP/actual-return" "$RUNNER_TEMP/r940b-upper-annulus-return" "$RUNNER_TEMP/inside-hulls"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b1-connected-rigid-physical-material-and-real-control-hull-area
+          path: ${{ runner.temp }}/inside-hulls
+          if-no-files-found: warn
+          retention-days: 7

@@ -620,3 +620,5 @@
 - [严格厚闭椭圆与两真实材料标记](results/R938-two-nonconvex-caps-and-two-true-material-markings-of-the-thick-changing-oval.md)：全厚/两幅通过，深帽全g仍开。
 
 - [原g芯的端点零损失与必要面积](results/R940B-zero-loss-endpoint-certificates-for-a-connected-rigid-region-inside-the-returned-control-hulls.md)：旧全两幅证与原材料绑定。
+
+- [凸包内真实连通原g片执行](scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py)。

@@ -70,6 +70,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B1端点零损失真芯](results/R940B-zero-loss-endpoint-certificates-for-a-connected-rigid-region-inside-the-returned-control-hulls.md)：修改仅U(.305,1.13)且各端留原控制凸包，则全部真实四阶标签、D上界、两手性材与独像证均保；含h外包预算。原g开芯可造，过渡领全g/全reach仍开；πa²和闭球2πa²给已有管体积必要约束。
 
+- [B1两真端凸包内连通原g芯](scripts/r940b_a_connected_rigid_region_with_the_original_material_and_zero_loss_of_both_endpoint_bounds.py)：实际两官档/四面体精确重心证，八顶点不混四控制，双端共同attained半径；全环带或真局部开盘含完整过渡六jet，保原四阶幅证。有限Gram/曲率诊断不作全时证明。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
