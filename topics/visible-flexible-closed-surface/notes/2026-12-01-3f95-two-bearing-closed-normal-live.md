@@ -62,6 +62,17 @@ The complete six-chart field is observed at all listed grid points. Reconstruct 
         "0fcd0958b4c11d310601a8add083087d6c038b90",
         "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
       ]
+    },
+    {
+      "utc": "2026-12-01 21:58:36 UTC",
+      "runner": "46753877294",
+      "private": "3d453d2c4cf2c5d2657f83f342e82671e8578be8",
+      "public": "5822dec3bc94218cdf8a99a37e97dd36955f2db7",
+      "README_blobs": [
+        "7995ed481ede27c17bd5bc67b80604612403a328",
+        "0fcd0958b4c11d310601a8add083087d6c038b90",
+        "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      ]
     }
   ],
   "completed_layers": {
@@ -503,6 +514,171 @@ The complete six-chart field is observed at all listed grid points. Reconstruct 
           "min_det": 0.008718465409058964,
           "retained_wings_sample_peak": 1.7020889889818386e-09
         }
+      }
+    },
+    "layer-1-step-0.json": {
+      "sha256": "dcfdc5e31fbcee895109353b79b80261b039c410416dc2fd37f9495f27306c52",
+      "result": {
+        "stage": "accepted",
+        "level": [
+          16,
+          8,
+          4
+        ],
+        "step": 0,
+        "alpha": 0.7,
+        "curvature_weight": 0.12,
+        "ridge": 0.001,
+        "fit": {
+          "peak": 0.8159250019833346,
+          "peak_at": [
+            6,
+            0,
+            0.5426315789473685,
+            2.5293473876111308
+          ],
+          "K": 5.514691534689967,
+          "K_at": [
+            6,
+            0,
+            0.43736842105263163,
+            5.451759158392335
+          ],
+          "indefinite_debt": 1.7514765008087052,
+          "min_det": 0.012162587950444984,
+          "retained_wings_sample_peak": 1.8204986621693071e-09
+        },
+        "independent": {
+          "peak": 0.8078098750399716,
+          "peak_at": [
+            8,
+            5,
+            0.46578260869565213,
+            3.7595972763506835
+          ],
+          "K": 5.7534335115554605,
+          "K_at": [
+            8,
+            0,
+            0.42230434782608695,
+            5.537857268948679
+          ],
+          "indefinite_debt": 1.8108125005569151,
+          "min_det": 0.012115817444287974,
+          "retained_wings_sample_peak": 1.7020889889818386e-09
+        },
+        "field": "40ef4a5a7d2995cd5f257135708b9be0bfb5be19498bf9e97d6ec08649b461b5",
+        "archive": "2110e127f95cc6b74da53aa4e5befd088432c61b83ddf6384528ecf232839295"
+      }
+    },
+    "layer-1-step-1.json": {
+      "sha256": "d48c67dfebeaf56fee83529f390d297221ae50ae84a68f141374150257050229",
+      "result": {
+        "stage": "accepted",
+        "level": [
+          16,
+          8,
+          4
+        ],
+        "step": 1,
+        "alpha": 1.0,
+        "curvature_weight": 0.28,
+        "ridge": 0.003,
+        "fit": {
+          "peak": 0.7138984938949584,
+          "peak_at": [
+            6,
+            5,
+            0.43736842105263163,
+            0.9220209136814695
+          ],
+          "K": 4.715870547036107,
+          "K_at": [
+            6,
+            0,
+            0.43736842105263163,
+            5.451759158392335
+          ],
+          "indefinite_debt": 1.8534563669400446,
+          "min_det": 0.009882846439890739,
+          "retained_wings_sample_peak": 1.8204986621693071e-09
+        },
+        "independent": {
+          "peak": 0.7225343556401486,
+          "peak_at": [
+            8,
+            5,
+            0.42230434782608695,
+            0.9143812881938896
+          ],
+          "K": 4.8605209864128796,
+          "K_at": [
+            8,
+            2,
+            0.3788260869565217,
+            4.826553271909481
+          ],
+          "indefinite_debt": 1.8689591988557714,
+          "min_det": 0.009828065656717361,
+          "retained_wings_sample_peak": 1.7020889889818386e-09
+        },
+        "field": "1c951d9d035e26583c40cdbd0f20c90281c2c342e0bbd1025f543493211d8a4d",
+        "archive": "22a4e95d419e9b1778b7a0eef328d5275fc6bf03ab7b9d84a9b435871b853109"
+      }
+    },
+    "layer-1-step-2.json": {
+      "sha256": "c3be76aa2868ab93f50c9e833176399e5056bb621b66e014515218b83defa1e3",
+      "result": {
+        "stage": "accepted",
+        "level": [
+          16,
+          8,
+          4
+        ],
+        "step": 2,
+        "alpha": 0.03,
+        "curvature_weight": 0.12,
+        "ridge": 0.001,
+        "fit": {
+          "peak": 0.7103344704738562,
+          "peak_at": [
+            6,
+            5,
+            0.43736842105263163,
+            0.9220209136814695
+          ],
+          "K": 4.790181893253208,
+          "K_at": [
+            6,
+            0,
+            0.43736842105263163,
+            5.451759158392335
+          ],
+          "indefinite_debt": 1.8713817655358391,
+          "min_det": 0.009962324606073167,
+          "retained_wings_sample_peak": 1.8204986621693071e-09
+        },
+        "independent": {
+          "peak": 0.717362388136364,
+          "peak_at": [
+            8,
+            5,
+            0.42230434782608695,
+            0.9143812881938896
+          ],
+          "K": 4.796868815016856,
+          "K_at": [
+            8,
+            2,
+            0.3788260869565217,
+            4.826553271909481
+          ],
+          "indefinite_debt": 1.8175342378270016,
+          "min_det": 0.00992038404982676,
+          "retained_wings_sample_peak": 1.7020889889818386e-09
+        },
+        "field": "bafcb4b83cf5e246456249f7b2ab51bea9301741343eda1d5d332fb56184ff3d",
+        "archive": "91739786a48da545819e4e4f533149b10ea43852f82395836c58ccc9f756a113"
       }
     }
   },
