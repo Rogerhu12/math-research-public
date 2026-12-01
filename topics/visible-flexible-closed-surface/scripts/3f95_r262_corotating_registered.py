@@ -4,6 +4,8 @@ import importlib.util
 from pathlib import Path
 import sys
 
+import numpy as np
+
 
 def load(name):
     path=Path(__file__).with_name(name+'.py')
@@ -27,6 +29,7 @@ def main():
     parser.add_argument('--implicit-green',action='store_true')
     parser.add_argument('--near-metric-discovery',type=float,metavar='EPSILON')
     parser.add_argument('--near-metric-fixture',action='store_true')
+    parser.add_argument('--fixed-r453-shoulders',action='store_true')
     parser.add_argument('--discover-common-fixture',action='store_true')
     parser.add_argument('--discover-common-metric',action='store_true')
     parser.add_argument('--discover-own-coorientation',action='store_true')
@@ -45,6 +48,8 @@ def main():
     near = load('3f95_r262_near_metric_discovery') if options.near_metric_discovery is not None else None
     if options.near_metric_fixture and near is None:
         raise ValueError('the near-metric fixture requires an explicit common metric budget')
+    if options.fixed_r453_shoulders and (discovery or options.basis_rotation_rate!=1. or '--normal-pose' not in rest):
+        raise ValueError('R453 shoulder rays require a fixed metric, rate one and normal pose')
     if near and (not options.discover_common_metric or not options.release_initial_curvature or
                  '--normal-pose' not in rest or '--feasibility-restoration' not in rest or require_fixture):
         raise ValueError('near-metric discovery requires free initial branch/release, normal pose and restoration')
@@ -88,6 +93,8 @@ def main():
             adapter.install(C,N,value)
             if options.basis_rotation_rate is not None:
                 load('3f95_r262_corotating_rate').install(C,value,options.basis_rotation_rate)
+            if options.fixed_r453_shoulders:
+                load('3f95_r262_fixed_waist_curvature_sites').install(C,value)
             if discovery:
                 if near:
                     runtime['physical_geometry']=C.R.geometry_ok
@@ -109,6 +116,12 @@ def main():
                     def check(self,g,at,row,function):
                         # The original physical fixture calls this only after all
                         # enclosing pose and branch constructors have completed.
+                        if options.fixed_r453_shoulders and not runtime.get('checked_shoulder_fixture'):
+                            runtime['checked_shoulder_fixture']=True
+                            pattern=np.arange(np.prod(g.s.shape)).reshape(g.s.shape)
+                            c=(((29*pattern+7)%101)-50)*2.**-23
+                            report=load('3f95_r262_fixed_waist_curvature_sites').fixture(C,g.s,c)
+                            C.R.emit('actual-fixed-shoulder-eigenray-fixture',**report)
                         if column_pricing and not runtime.get('checked_green_fixture'):
                             runtime['checked_green_fixture']=True
                             result=column_pricing.physical_fixture(C,N,self,g,self.c,options.implicit_green)

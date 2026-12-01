@@ -20,6 +20,12 @@ METRIC = '03bc2d7ef056acbce66da6d86b30b187797835bc23e1ea6def54d9b08f6e43b8'
 
 
 class Run(REPLAY.Run):
+    grids = [(12,9,2,18,97,7,3),(24,13,3,22,117,9,3),(48,17,4,27,141,11,3)]
+    extra_solver = ()
+
+    def tube_radius(self, physical, archive, run):
+        return '.367'
+
     def result(self, label, condition):
         records = []
         with (self.directory / (label + '.log')).open() as file:
@@ -42,7 +48,7 @@ class Run(REPLAY.Run):
                  '--basis-rotation-rate', 1, '--compact-edge', '--normal-pose',
                  '--material-witness', 'triangle', '--material-floor', '.18351',
                  '--material-headroom', '.00003', '--diameter-search', '3.67',
-                 '--curvature-search', '2.72479']
+                 '--curvature-search', '2.72479', *self.extra_solver]
         physical = ['--factory', factory, '--exterior', exterior, '--reference', reference,
                     '--discovery', discovery]
         fixture = fields / 'fixed-03bc-physical-fixture'
@@ -55,10 +61,7 @@ class Run(REPLAY.Run):
         previous = None
         latest_accepted = None
         latest_physical = None
-        levels = [(12, 9, 2, 18, 97, 7, 3),
-                  (24, 13, 3, 22, 117, 9, 3),
-                  (48, 17, 4, 27, 141, 11, 3)]
-        for spans, modes, degree, radial, angles, phases, steps in levels:
+        for ilevel,(spans,modes,degree,radial,angles,phases,steps) in enumerate(self.grids):
             self.refresh()
             out = fields / ('fixed-03bc-' + str(spans))
             basis = ['--spans', spans, '--modes', modes, '--time-degree', degree]
@@ -82,7 +85,7 @@ class Run(REPLAY.Run):
                     '--angles', angles + 12, '--phases', phases + 2,
                     '--component-coorientation', '--observe', archive)
                 self.clean_cache(target)
-            if spans == 12:
+            if ilevel == 0:
                 observe('observe-original-R453-coorientation', out / 'field-0.npz')
             observe('observe-' + out.name, previous)
             if terminal['accepted'] == 0:
@@ -115,12 +118,13 @@ class Run(REPLAY.Run):
         marks = self.result(mark_label, lambda z: z.get('stage') == 'two-archive-fixed-complete-marked-chords')
         if marks['physical'] != latest_physical or marks['fixed_metric'] != METRIC:
             raise ValueError('marker and Gram consumers bound different complete physical inputs')
+        radius=self.tube_radius(physical,latest_accepted,run)
         incomplete = []
         for part in ('material', 'diameter', 'tube'):
             label = 'final-fixed-R453-' + part
             try:
                 run(label, '3f95_r262_fixed_waist_certify.py', *physical, '--fixed',
-                    latest_accepted, '--part', part, '--cap', '3.67', '--radius', '.367',
+                    latest_accepted, '--part', part, '--cap', '3.67', '--radius', radius,
                     '--rad', 1000, '--angles', 192, '--time', 4, '--arc', 16000, '--levels', 5)
             except RuntimeError:
                 stages = {'diameter': 'actual-complete-fixed-initial-diameter',
