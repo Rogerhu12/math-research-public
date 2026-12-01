@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4321. 已证明：严格四点真实D(p)图的四参数完整24/72恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-invertible-rest-four-parameters-five-jets-global-24-72.md)由六rest矩、真实P3..P6及固定方向三阶子式恢复所有五jet与最后z/χ；原28加独立尺度行、两帧与全部nil保。未反k3，不宣四参数已有限。
+
 - **4318. 已证明：整个严格p0图的真实第三查询单w八次、三个rest因子原行与完整规范96/固定τ288界。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-third-query-univariate-octic-three-rest-rows-and-96.md)新全图j/k3支持和a1=0使原四点余式成立；只复用既核自由gcd=1，全部新三行来自真实六rest矩，不迁原小图AH或七父成员。
 
 - **4317. 已证明：整个严格p0原图三Gram polar共同单位、j普通可逆及准确a1=0。** [完整新范围证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-unconditional-Gram-polar-unit-and-exact-first-translation-zero.md)独立重建所有旧自由恒等式所需的真实Gram/节点/mean输入，十支撑正清后评价既有S15；不重播、不从小图成员直接外推。原D(a1)现闭，全p0余相容仍开。

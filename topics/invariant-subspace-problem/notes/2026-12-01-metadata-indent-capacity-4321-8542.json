@@ -1,0 +1,137 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T22:57:55.634099+00:00",
+  "sourceCommit": "0802785fb8e85a45ba08142acd3f0cd0a834f8d2",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit211-two-original-endpoints-first-actual-8542-metadata.json",
+      "beforeBlob": "7cf40aac86e9399900253404101739cd53317eaa",
+      "beforeBytes": 90618,
+      "beforeSHA256": "9c240bd908a197b35e908f16cb649151861cdb408826d1c3722c1b3014903b23",
+      "afterBytes": 61848,
+      "afterSHA256": "c2373ac0462ae736c948d177114225427dac906da7ac9f7081948f2be1e61a55",
+      "bytesSaved": 28770,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "actionsRunId": "46358768025",
+        "actionsJobId": "141648907277",
+        "actionsRunAttempt": 1
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-Phi-zero-beta-zero-true-mean-t-head-three-by-twenty-one-joint-original-support-8542-execution.json",
+      "beforeBlob": "e3fbab5fff091d58de9c6f51322d7b6b499a9324",
+      "beforeBytes": 86178,
+      "beforeSHA256": "65225c45c156d231694280edd56ec23f0fe8c1f232480d4c3d85348379088ef5",
+      "afterBytes": 45572,
+      "afterSHA256": "d29ee8835ec8e95a3c2bb454ce2623c3bce67cd88783d06852d0e8a043d9d17f",
+      "bytesSaved": 40606,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "session": "Astra-ISP-8542378f-20261127",
+        "sourceGitBlob": "e202d8da7148af0763013718ade20f46a2fefba0",
+        "sourceExitCode": 0
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json",
+      "beforeBlob": "609a1040a49fda94d6a11817a2a8ddea80264b16",
+      "beforeBytes": 85239,
+      "beforeSHA256": "994b4e4aec2bc37fbf7ee5cc0374886535e82b7ad1363ea6644efec31eed4177",
+      "afterBytes": 51163,
+      "afterSHA256": "988c75a4bb51a7e7df0ee86413851b9a2f60b7c2383332c33dfae96a5584f883",
+      "bytesSaved": 34076,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "publicationNumber": 4170,
+        "mathematicalRun": 46560598931,
+        "mathematicalJob": 142346774008,
+        "attempt": 1
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-Kzero-whole-Qn-FIRST-resource-boundary-8542-metadata.json",
+      "beforeBlob": "7d90d43a1648e0f34aa3c521bb0fc58d2001e10c",
+      "beforeBytes": 81321,
+      "beforeSHA256": "a9ecb48f2bb284aafb3f0e81b5d26a2fe380b63b3ba37036677b56132b53da5b",
+      "afterBytes": 43831,
+      "afterSHA256": "111f1e770ab72154feff1b316bdbbea7900a3ae2443a8b6f21f5e58c44935eac",
+      "bytesSaved": 37490,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "number": 4124,
+        "registration": 4123,
+        "sourceBlob": "15e522488a27eeaf5ac08e626a836bd2bb91e0b1",
+        "inputBlob": "a00fdb8ed08d11711f86abd7b1843acdebc39fb0"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-uv0-Norm-all-eta-fields-FIRST-entire-closure-8542-metadata.json",
+      "beforeBlob": "2e1ea82099d982384edfb30ba9c830faa7af2915",
+      "beforeBytes": 73084,
+      "beforeSHA256": "3c6a2c826c00488a8aa1e489b1e334951e2a4f06a6eef313f59d3ddee2ef0762",
+      "afterBytes": 51834,
+      "afterSHA256": "8dea2889ab3aaa964f8b8d69b7f4ce3af60d825b7767d5ddb57ab5fb56e2ed80",
+      "bytesSaved": 21250,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "kind": "ISP-4117-actual-unique-FIRST-complete-result-metadata",
+        "session": "Astra-ISP-8542378f-20261127",
+        "registrationCommit": "d75c678a29db0e020711b80574b1f0e16a4fcf87"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-twelve-columns-two-lambda-projections-8542-execution.json",
+      "beforeBlob": "2103801cc59a03a84c4737d7495ff0b464ec7bc0",
+      "beforeBytes": 72392,
+      "beforeSHA256": "2847e664c7823b1134b49c269e8ab12e2cedafbbe5ca0225037013fbb208694d",
+      "afterBytes": 40090,
+      "afterSHA256": "040881a733d5016effea07d73b48f5daab9a975e3ad72f65f56014b87a474317",
+      "bytesSaved": 32302,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "session": "Astra-ISP-8542378f-20261127",
+        "sourceGitBlob": "6fe68191c21edcebaabb13404d90aa7dd9f7ae7e",
+        "sourceExitCode": 0
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-kappa-C65-all-forward-fields-first-actual-8542-metadata.json",
+      "beforeBlob": "6e2ce6c5fb811ef827d342c9a0f87dd0900f0885",
+      "beforeBytes": 60568,
+      "beforeSHA256": "2397b5273197784ded6ac143c4de0e1611804423a222aa39bef0e592119fb458",
+      "afterBytes": 48394,
+      "afterSHA256": "d5c3156e83356bdf17f7d2afd95ac3f440c6ae81e86a297035b0d984afb50d90",
+      "bytesSaved": 12174,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "conclusionNumber": 3886,
+        "runId": 46328985629,
+        "jobId": 141554199984,
+        "runAttempt": 1
+      },
+      "catalogueFormat": null
+    }
+  ]
+}

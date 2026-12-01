@@ -286,3 +286,9 @@
 - 4316原全图正付2+3o及真矩支持，完整D两节点P/N/mean给六系数合P2/weighted八父。Fbar二次/Hbar三次5×5 Sylvester全部Cramer列检查，真实r=caFbar+cbHbar为非零纯o、deg≤36；只从前三已付支持剪除r，保所有剩余重数，gcd给首一P二次及原结构回返。
 - 十行一次liftstd且原八标签始终保：全部转移列/十原行回零/所有S对、完整kbase与dim≤2d。固定目标S^(2d)，2d+1每条真实边只同一个outerPay正回八父，最后望远镜也是一次outerPay；d0常数/零商均分明。原o/π有序塔≤72/144只是界，非成员仅必要八源不足。
 - 唯一分支isp-8542-unit311-first-moment-zero-eight-ordinary-first-20261201，先main完整登记后只触发一次，且不以新pending替掉同组未运行输入。Noble Singular精确包、Python3.12.14、同PID900s/6GiB/外960、合流64KiB、1564B stdin写毕close；五阶段/两终端严格匹配，任何诊断拒收，系数仅/tmp/hash/stat。4310双N与4319严格全p0新输入分别保持各自未执行状态。
+
+2026-12-02 06:57 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4321新54e645d1…/10181B/135/SHA7bdd4ad0…根全文静读并核，0数学。真D(p)第一jet j1=p/β与P2的f2单位，不迁p0图的k3/q/a1/j。rest实际六矩n=K−1(e3+ρ3e2+ρ4e1+ρ5e0)，三有序根×两权根×两首jet根给24。
+- P3..P6的实际系数(p/2)逐次恢复j2..j5，χ只进末j5；W=A+zK−1e0且z=−2χk3³/p。既有固定K−1e0四三阶子式普通1（旧run46623813759）沿首行和秩2模板给新Q(z)首一二次与八线性余式的普通1，因此直接z*，无任何新头/根支撑。
+- 原节点P(Gi)+8χ恢复χ*，另列pz*+2k3³χ*=0，k3或z可零/幂零。九P高、十一H、四mean、四RNC共28连尺度、全部Gram/K/幅度/点差两帧逐向返回。规范24/固定τ72相对任意四参数Artin底；非四参数有限，更非ISP完成。
+- 4317–20每条实pull/read/成功main；NFF含4319七次尝试均即时rebase到成功。4310双N唯一helper540d815d…/run46763842963在跑；4319全p0新四父唯一helperf5c8abbf…已触发，无预报。容量只删七份已存在自身metadata的行首缩进，锁旧blob/标识，全部JSON值及非缩进字符不变，不执行旧数学。
