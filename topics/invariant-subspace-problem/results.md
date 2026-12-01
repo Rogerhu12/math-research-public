@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **唯一2+2总和二面的完整第二N列与同C普通恢复** — [R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md)。全BN第二列、六方向对称投影和真实邻差内容见证，普遍整数1260酉模矩阵定义全nil内容左逆；不取单头，逐项保εb/ρ/Δm/ΔC/Xi及旧q费用恢复同辅助C。全部实际相容继续，不称有限/空。
+
 - **整个unit311首均值零面的原两mean恢复与首一ν三次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)。只在mraw0用已付p/t±1/z/V，真BP2=3z/2；原P2一次F与N1乘积普通双向为(εF,ν³−γν)。完整八余源、三基自由环境/even交理想和γ0/D0全厚度保，未付纯基有限或面空。
 
 - **四邻真实活动Gram的三minor单位与三位置头共同覆盖** — [R150-appendix-essential-four-unit-four-reduced-points-active-Gram-third-minor-unit-and-marked-infinity-three-quadratic-position-head-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-active-Gram-third-minor-unit-and-marked-infinity-three-quadratic-position-head-cover.md)。完整原P/H八节点、真实六帧与五次正乘，普通I+I3(G)=1；Jacobi两向准确I3(G)=(fK⁻¹f,fK⁻¹t,tK⁻¹t)。一般四权/四Ui/m图，保全部nil与定义费用，不反单头，不付位置有限/空。
