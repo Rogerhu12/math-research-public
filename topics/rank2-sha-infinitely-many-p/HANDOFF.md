@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-执行端20:51中断，23:18/23:19仍无环境。23:12:44 API限额403，退避至23:18:29恢复；23:19临时运行时重置，已核321未写、H仍320后恢复。最新真pull尝试私22:40:06、公22:44:27均无回执。本次四README按API公063e9d7107b4c835687df764654a6bce66f56119、私01577886803d93c2c926586b7e5ae4e2cc47108e核未变，QUEUE保持；API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧70050发表进程，勿重复282。22:58:45公开15 runs未完jobs38（账户下界），禁新CI。旧记录保档。
+执行端20:51中断，23:18/23:19/23:33仍无环境。23:12:44 API限额403，退避至23:18:29恢复；23:19临时运行时重置，已核321未写、H仍320后恢复。最新真pull尝试私22:40:06、公22:44:27均无回执。本次四README按API公65d77b940b88fa382501eb522fb9576489213392、私47741fac9d0dd5ff5dbef3cc5a8406ba58020f1f核未变，QUEUE保持；API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧70050发表进程，勿重复282。22:58:45公开15 runs未完jobs38（账户下界），禁新CI。旧记录保档。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-stationary-mixed-inverse-norm-arbitrary-even-blocks-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-waldspurger-squareclasses-two-central-resonances-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[完整新结论](results/R1082-the-stationary-mixed-inverse-norm-for-arbitrary-original-even-block-lengths.md)：任意even blocks的预指mixed inverse norm与cap已付；关键是真dual quotient底w∈K_j，测试Q′_j(a₀)，不把proper K_j的消失扩成H上cochain障碍全零。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[完整新结论](results/R1082-waldspurger-squareclasses-exclude-cancellation-of-the-two-central-resonances-at-half-the-inert-primes.md)：p≡7 mod12的两中央项由有理平方比与(3/p)=−1排消；原H估价2等价于至少一项最低。基曲线首位、周期与源定理条件均独立复核；无穷素数频度仍未付。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
