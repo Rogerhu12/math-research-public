@@ -1,0 +1,55 @@
+name: 3f95 actual D2 full metric and geometry restoration
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-root-d2-feasibility-restore.yml'
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-root-d2-restore-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 3f95-root-d2-feasibility-restore
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      VISIBLE_COMPLETE_RECOMPUTE_BASE: '1'
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+      PUBLIC_WRITE_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12.16'
+          cache: ''
+      - name: Freeze source and install numerical libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          git fetch --quiet --depth=1 origin f4449794f827a59520ab533472049c56a0772fef
+          mkdir -p "$RUNNER_TEMP/science"
+          git archive f4449794f827a59520ab533472049c56a0772fef topics/visible-flexible-closed-surface/scripts | tar -x --strip-components=3 -C "$RUNNER_TEMP/science"
+          for source_file in 3f95_root_d2_complete_run.py 3f95_root_registered_family_spacetime.py 3f95_root_connected_coorientation.py 3f95_root_complete_moving_normal_pose.py 3f95_root_full_feasibility_restoration.py 3f95_root_projective_direct_run.py; do
+            cp "topics/visible-flexible-closed-surface/scripts/$source_file" "$RUNNER_TEMP/science/$source_file"
+          done
+          "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
+          node --version
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_d2_complete_run.py" "$RUNNER_TEMP/science/3f95_root_registered_family_spacetime.py" "$RUNNER_TEMP/science/3f95_root_complete_coorientation_contacts.py" "$RUNNER_TEMP/science/3f95_root_complete_spacetime_banded_normal.py" "$RUNNER_TEMP/science/3f95_root_d2_prefix_complete_family.py" "$RUNNER_TEMP/science/3f95_root_material_opposite_chord_witness.py" "$RUNNER_TEMP/science/3f95_root_connected_coorientation.py" "$RUNNER_TEMP/science/3f95_root_complete_moving_normal_pose.py" "$RUNNER_TEMP/science/3f95_root_full_feasibility_restoration.py"
+      - name: Rebuild actual fixed inputs and solve increasing complete spaces
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_root_d2_complete_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-d2-restore" --restore-feasibility
