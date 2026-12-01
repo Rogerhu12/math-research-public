@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1647](results/R1647-good-prime-integral-unit-coordinates-and-weight-p-single-divisibility-exclusion.md)s4自然χ的浅层AH完整整格给真补读数B₄=(h_(p−1)^σ−h_(p²−1))/p²−h_(p²+p−2)^σ。中心非单位时c=0恰B₄≠0，且该支给唯一z_p=η_p普通类；B全零仍可。正根数下原权p高值不可能只被p除一次；中心非单位时两个高值在p²且B₄=0，给原模p³约束。保两混合σ、实际r=ϖ^e/p和完整尾，不以浅log值当整坐标。
+
 [R1645](results/R1645-original-two-high-CM-values-and-the-ordinary-Kummer-line-at-the-denominator.md)s3原c=0恰两个真实高权L_a,L_a′至少一个为p单位。完整pf范数不反除射线次数；OV有理角色指数+各faithful的Rubin上界给单Robert单位的真格指数b。除p^b后真单位轨Kummer群仍是原V，两个局部坐标分辨strict/ordinary/非finite；c=0且仅第二值单位时给唯一z_p=η_p普通类。实际B坐标是算术Fr平方的一半剩余泛函；是否有非零仍须读这些原位。
 
 [R1644](results/R1644-original-positive-sign-excludes-simple-divisibility-of-the-first-high-CM-value.md)s3若首高权L_a恰被p除一次，则原(c,t)只能(1,0)或(0,1)，故根数为负；正根数+非零普通Selmer迫p²|L_a且p|L_(a+e)。关键是同χ完成单位可除时，完整对数尾后首读数为4h_j/p，给真单位代表在实际B非零；原Rubin上界按Oχ长度得c≤1。负根数及首值更深整除仍保留。
