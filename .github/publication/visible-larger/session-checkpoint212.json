@@ -1,0 +1,186 @@
+{
+  "schema": "visible-larger-session-checkpoint212-continued-work-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "prepared_utc": "2026-12-01 14:18:20 UTC",
+  "topic_complete": false,
+  "complete_prior_checkpoint": {
+    "control_commit": "d3be894b417564c3b6ad44e2e12d08bdd4b74535",
+    "path": ".github/publication/visible-larger/session-checkpoint211.json",
+    "bytes": 64150,
+    "git_blob_sha": "c083b550131682eb592065c2442dba9301feaa67",
+    "sha256": "f73a1e0d54119363aea6190df94c00785f96e504a06fca542a7f595eab91e47e",
+    "scope": "Entire original211/210/209/208/207 and older history, actual inputs, original task arrays, protected responsibility, S/A/O and full budgets; not superseded."
+  },
+  "private_queue_actual_commit": "e8b9eb054e26b3614e5a1b080c87b4ad35e74a47",
+  "last_actual_root_pull": {
+    "utc": "2026-12-01T14:12:09.411365+00:00",
+    "head": "4e284184f9d19f14e0f2963dc8994c66cf570863",
+    "environment": "restored local partial clone /tmp/visible-larger-e4e2a2bf-public211",
+    "both_readmes_unchanged": true
+  },
+  "actual_publication210_whole_log": {
+    "run": 46649401516,
+    "job": 142649205571,
+    "status": "success",
+    "bytes": 22452,
+    "sha256": "7d65bb9eba7b226d32913033ee7e4b8d81e1d36ba9b57ec39582dbadce7416ab",
+    "metadata_first": true,
+    "root_read_whole": true,
+    "all_five_original_items_actually_published": true
+  },
+  "publication211": {
+    "control_commit": "d3be894b417564c3b6ad44e2e12d08bdd4b74535",
+    "run": 46658373789,
+    "job": 142680897092,
+    "last_observed": "queued at 14:09 UTC; do not replace pending control",
+    "same_original_batch": {
+      "role": "Seven ordinary CLI publications211: whole-domain proofs and actual continuation",
+      "path": ".github/publication/visible-larger/batch.json",
+      "name": "batch.json",
+      "bytes": 37935,
+      "sha256": "d29c4a5d8c6720892becd65ca1bbf7502c3099b1cca8d6ff395a150432726a6a",
+      "git_blob_sha": "bdb8b1a55bee9b8355e8b8372c7490cbade92dde"
+    },
+    "known_actual_main_commits": {
+      "NAV211": "ae5e7ebdb07171603f27c98297169463a1e75b59",
+      "R1273": "e30d723b5a0f7da2cf6d009bd155f6a828f6e50c"
+    },
+    "unpublished_or_unobserved": [
+      "R1274",
+      "R1275",
+      "R1276",
+      "R1277",
+      "ACTUAL211"
+    ],
+    "local_attempt2": {
+      "session": 95911,
+      "last_observed_true_pull": {
+        "utc": "2026-12-01T13:57:01.414058+00:00",
+        "head": "5063cca7e2cd9b7ec65c10eb7ad9448d55305718",
+        "both_readmes_unchanged": true
+      },
+      "transport_lost": true,
+      "complete_terminal_log_unavailable": true
+    },
+    "host_replacement": {
+      "observed_utc": "2026-12-01T14:11:00Z",
+      "old_temporary_clone_and_control_absent": true,
+      "new_partial_clone": "/tmp/visible-larger-e4e2a2bf-public211",
+      "new_control": "/tmp/visible-larger-e4e2a2bf-local211",
+      "materialization": {
+        "utc": "2026-12-01T14:14:34.254046+00:00",
+        "files": 10,
+        "bytes": 896459,
+        "all_whole_bytes_sha256_git_verified": true
+      },
+      "actual_attempt3": {
+        "session": 34121,
+        "start_utc": "2026-12-01T14:14:40.591279+00:00",
+        "log": "/tmp/visible-larger-e4e2a2bf-local211/actual-local-publication211-attempt3.log",
+        "driver": {
+          "role": "Same211 recovery with complete original history and complete cached size metadata",
+          "path": ".github/publication/visible-larger/local-driver211-restored.py",
+          "name": "local-driver211-restored.py",
+          "bytes": 5595,
+          "sha256": "73f83c8d4779a6184327a1d035202fa5a5db32d9c7a587ef067da2d19776745a",
+          "git_blob_sha": "630eb3adc4f0dc83e08fd2c5a799ea9357ce3f9b"
+        },
+        "publisher": {
+          "role": "Complete local Git tree census with immutable metadata size cache; no scientific data processing",
+          "path": ".github/publication/visible-larger/publish-local-fast.py",
+          "name": "publish-local-fast.py",
+          "bytes": 99797,
+          "sha256": "daf08428fcc892b38a905ca0a5c4f36ab225a5022438e024de820ac1168070ed",
+          "git_blob_sha": "0160403e40ebaeac1b9b4d7ac2353c96651c7874"
+        },
+        "size_metadata": {
+          "role": "Pure administrative cache of complete immutable topic blob sizes",
+          "path": ".github/publication/visible-larger/immutable-blob-sizes.json",
+          "name": "immutable-blob-sizes.json",
+          "bytes": 636904,
+          "sha256": "63b7589a3b5f9db86526c5bab1b88956c7c198278ae5b66312b435d023549b14",
+          "git_blob_sha": "7ce9adb9e5369e7f3bbc859291b68cde0b810f52"
+        },
+        "terminal_not_yet_observed": true,
+        "science_executed": false
+      },
+      "admin_change": "Same payloads and guards. Recover complete original Git ancestry after new partial clone. Complete ls-tree SHA census uses already-known immutable blob sizes; only previously unseen SHA size metadata are queried locally. No scientific blob processing or numeric execution."
+    }
+  },
+  "Run160": {
+    "actual_unit3_run": 46654721853,
+    "actual_unit3_job": 142668006768,
+    "last_official_observation": "14:09 UTC worker in_progress, original restore and execute step active",
+    "actual_science_pid_not_yet_root_observed": true,
+    "do_not_repeat_bootstrap_or_dispatch": true,
+    "bootstrap": 46653663547,
+    "bootstrap_log_metadata": {
+      "bytes": 120380,
+      "root_read": false,
+      "reason": "Over 100KB; never segment"
+    },
+    "full_receipt": {
+      "artifact_id": 15491087013,
+      "bytes": 165522,
+      "sha256": "9c3db2d4ffe7402c4f96755ee51ca9de04650a7a188d212081d382b1983342f4"
+    },
+    "next_whole_original_reports": [
+      "original-unit2-exception.json",
+      "original-unit2-small-reports/certificate/actual_ledger_identity.json",
+      "original-unit2-small-reports/preupload-snapshot.json",
+      "original-unit2-small-reports/worker-result.json",
+      "actual-unit2-parent-recovery.json",
+      "original-unit2-small-reports/certificate/worker_status.json",
+      "bindings/actual-final-parent.json"
+    ],
+    "next_method": "Actual public runner restores full receipt ZIP, verifies complete identity, prints each original eligible small file whole; not local science or segmented big log.",
+    "unit2_ledger_identity": "Still not observed by root; never substitute old unit1 identity"
+  },
+  "new_root_read_proofs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/R1278-a-nonlinear-positive-helix-cylinder-reaching-both-true-folds.md",
+      "bytes": 32787,
+      "sha": "667fbc37e413cc46aadc09cc0b2c88daeaf55d71",
+      "sha256": "14bc0b3a2d45574a1287d8fc54bd63034cd4e963636c9eadaa0f39d86025353a",
+      "confirmed_utc": "2026-12-01T14:13:00Z",
+      "primary_input_checked": "Fornaro et al actual manuscript H1-H3, Theorem15,eq22,Cor18/23"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/R1280-a-whole-torus-transverse-metric-right-inverse-with-two-fixed-marks-and-a-finite-longitudinal-improvement.md",
+      "bytes": 18786,
+      "sha": "152c70d98125af5c0245299cd1421a2bb8de3320",
+      "sha256": "3f4613f0717eec498176fef6334d1c8fbd12d3914650bf6eb4f703dc1d875de5",
+      "confirmed_utc": "2026-12-01T14:13:00Z"
+    }
+  ],
+  "new_Run164": {
+    "status": "Complete original scientific input preparation, not published or run; math_resume authoring",
+    "analytic_baseline": {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_r1277_baseline.py",
+      "bytes": 4634,
+      "git_blob_sha": "b7ec3c6185e39cd45328855922cc63f01f5655e0",
+      "sha256": "2fed9488b0c58ce392833a3db46cf1c553abe9c2a420de7a6fc5353ce4232477"
+    },
+    "input": "R1280 finite Bishop improvement on R1277 true periodic center, epsilon=.01,rho=.30, two marks only, free initial whole Cartesian field then freeze one actual g; retain original twelve D1-D3 and F1-F3 and every whole audit budget.",
+    "source_root_read": [
+      "run163_torus_geometry.py 15794B Git4000c94cf90a49e3304635703218354391d4a812",
+      "run163_torus_solver.py 16411B Git83256b9aaa29ae09cf9977d702e746d56f4d6519",
+      "run163_torus_audit.py 26874B Gitfd060be68a2063e43690756933780c85e58eb91c"
+    ],
+    "no_scientific_execution": true
+  },
+  "active_math": {
+    "capacity_finish": "R1278 actual whole positive domain through both folds complete; actual whole matching still open",
+    "exact_cap_closure": "R1279 true SE3 qperiod control within nonlinear positive manifold; midpoint gauge avoids unproved same-order composition; actual negative return not solved",
+    "math_resume": "R1280 complete whole-torus two-row/six-mark right inverse and finite real improvement; third whole metric coefficient open; preparing original full Run164"
+  },
+  "R1279_midpoint_lemma": {
+    "path": ".github/publication/visible-larger/r1279-midpoint-equivariant-positive-chart-lemma.md",
+    "bytes": 9600,
+    "git_blob_sha": "b5d2a7c2721c8fa2dc5e1a1fdaf2aaa948748912",
+    "sha256": "cadfbd07a06e14ab53d93c74708edfc032e4c89e95ec9f2207a2a0f619718c22",
+    "status": "Author complete supplementary lemma, assigned to exact for integration; not independent main result"
+  },
+  "capacity": "Main topic near 199.8MB after211. Possible future eligible157 completed audit outputs need full actual consumer and reproducibility evidence before retirement. No retirement done by this checkpoint.",
+  "continuation": "Keep all original science and protected parents. Every conclusion independent ordinary CLI commit/push, every NFF immediate true pull--rebase, read only changed README differences after every pull; do not claim completion until full README criteria."
+}
