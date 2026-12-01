@@ -464,3 +464,5 @@
 - [R274：原归一输入上free腰第一项全费用](results/R274-complete-projected-free-waist-first-remainder-on-original-input.md)：在真P97/角密度/右正规化与所有自然频率上，R271腰差第一项<.175099055；真S′159.175153与两次输入primitive均付，第二第三项仍保留。
 
 - [R275：21个完整物理网格任务的有符号校准](results/R275-signed-calibration-of-twenty-one-complete-physical-grid-jobs.md)：全125952负列格及15101正列格通过原128行signed L费用raw<.178660、each mean<.137245；已收支持累计normalized<.408944、校准high<.528465/mean<.531340，仍非全部网格。
+
+- [R278：完整双高腰项与真有符号有限输入修正](results/R278-complete-double-high-waist-term-and-signed-finite-input-correction.md)：原第三腰项<1.27515e−7；真实偶根换元tA后第一项<.168238722、第二项自然≥2^20尾<.000019903，全部有限signed rank及每条反向反馈保留。
