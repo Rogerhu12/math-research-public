@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:00:15 UTC，main 6250d9c73c593e2fc65e5e52f8f629b273da319a。
-私库：2026-12-01 02:00:16 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
+公开：2026-12-01 02:00:18 UTC，main 5a7cbb0ba0cded5c49fd7ece2deb13b4e931acbd。
+私库：2026-12-01 02:00:18 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -36,7 +36,7 @@
 
 [完整norm障碍](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)δZ是usual阶p非p倍，每个cyclic norm Z但全N不norm Z；[原标dual](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)η配对非零。两Xi真在N点化，Z−m_Z=pY且两partial Y=Z、full=pZ。[指定负strict辛平面](results/R1084-strict-negative-symplectic-plane-of-ordinary-elliptic-classes-new-at-the-neutral-plane.md)ξ,θ配对1/p并在mod(pSha+Σproper res)仍独立；[同批三完整split circles](results/R1084-one-batch-of-three-complete-split-circles-supplies-the-strict-symplectic-plane.md)供应其真实有限lift，含第一圈ω₂ moment。
 
-[全M_N边际](results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)给pF⊂T、usual核F_loc/T及h_C=1−d_N+r_C，旧π³只是mixed子格。当前继续同一对面原标的全branch local p除、共负像和全部点格；根未审的更高精度strict/p²根不得当已证。原bad尚未排除。
+[全M_N边际](results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)给pF⊂T、usual核F_loc/T及h_C=1−d_N+r_C，旧π³只是mixed子格。[同步对面local测试](results/R1084-two-cyclic-norm-witnesses-simultaneously-in-every-marked-local-point-norm.md)已同构造付清。[整个边际与核](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)给F_loc/T=D₀长4、全norm=p²W+pZ、d_N=j_N=0，每mixed H及全G整个WC核恰两Xi；whole mixed norm slice=πQ_C。根未审的更高精度strict/p²根不得当已证；原bad尚未排除。
 
 ## 其它未闭门与恢复
 
@@ -49,3 +49,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 [simultaneous-two-margin-local-norms](results/R1084-two-cyclic-norm-witnesses-simultaneously-in-every-marked-local-point-norm.md)：同一四标签加强选择同时使Ps/Pt通过全部对面旧标每个split branch的p除测试；Q各向异性与两三次独立同构造保留，δ(Ps,Pt)是真ordinary阶p类，推到δ_NZ且保两实际CT值。
 
 [common-negative-cyclic-image](results/R1084-the-common-image-of-the-negative-strict-pairs-from-all-mixed-neutral-subfields.md)：每个mixed C的两真负strict类都同像i_*S₂，预推到B的映射各是S₂同构；两pure原full WC前像也存在。若j_N是S₂核维，则d_N+j_N≤2且1+d_N+j_N≤r_C≤3。
+
+[complete-neutral-margins-and-kernels](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)：同一同步local选择下，F_loc/T=D₀=k[x,y]/(xy,Q)δ、F/T=D₀⊕k²_+；全norm=p²W+pZ，d_N=j_N=0。每mixed H的整个WC核恰两Xi，whole norm slice=πQ_C；全G的整个WC核亦恰两Xi。
