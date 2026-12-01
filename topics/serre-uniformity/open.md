@@ -69,6 +69,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)在同一actual节点同步Honda源/σ靶、level/Weil及物理Hodge，证明θ_t^(p+1)=1；R1560原正则整生成元齐次使KΩ*=ℓ_H=0，完整full-six各尖的Tate同源系数运输将U_p∈p²传遍实际P。故KΩ=ℓ_H(T)，裸权四U_p/p精确为2ξ⁻¹j_b(𝒲₂(𝒟T)/A)(ξs)。指定D_tail给原负κ_pol的全SS单/双极及三CM公式；actual regular商已定，其余指定whole收缩仍需读原整输入，不能用odd对应扩大𝓜。
+
 [R1664](results/R1664-original-actual-negative-Hasse-carry-and-complete-bad-prime-weight-four-readout.md)以真实整Bol差pX/36和两端全留数，确定自然负参考U_p/p的CM标量为−ξ⁻¹e_H(T)。接回同一actualΩ的Y首p和全SS双极，得到整条坏后级数ξ⁻¹j_b(KΩ−e_H−Z_T/A)；KΩ为真实∞槽，Z_T保所有θ_t^(p+1)。前m个实际坏槽共同检测纯格剩余类，原格内换lift不变。高权H₁²的全补偿另给KΩ−ℓ_H及(𝒥T−Z_T)/A，未从裸权四单射跳到高权或指定I/pI行。
 
 [反射端点勘误](notes/2026-12-01-reflected-M-endpoints-correction.md)：R1655/57的M=[Hr]≤a满足M(0)=1；P3在附加1给M(1)=χw(1)^p，可为零。两文高度界及弱核偏置的证明不依赖误写的M(1)=1；其它旧M规范保留。

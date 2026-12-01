@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：18c61f0eb2578365e8982ffc19885eb6dbe5825c**（2026-12-01 03:44:26 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 03:24:20至5a7f0ab5，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0324.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：a2b67ea40d847acfe4fbe36d55d646d90597d3ee**（2026-12-01 03:47:03 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 03:24:20至5a7f0ab5，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0324.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近03:24:20已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -25,6 +25,8 @@ R1654同原根式整塔识别p-strict/S-relaxed与实际类群Hom；秩一全局
 R1631/34同L给原V或V_n的类群/Selmer下界，后者n=kp不冒代原V；R1632四β至多一零，单β_F零仍开。R1614–28全地方、三塔、四除及扭角色沿归档，full H¹不代同B条件。
 
 ### O1：原全母、全部偏置与整Hecke
+
+[R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)在同一actual节点同步Honda源/σ靶、level/Weil及物理Hodge，证明θ_t^(p+1)=1；R1560原正则整生成元齐次使KΩ*=ℓ_H=0，完整full-six各尖的Tate同源系数运输将U_p∈p²传遍实际P。故KΩ=ℓ_H(T)，裸权四U_p/p精确为2ξ⁻¹j_b(𝒲₂(𝒟T)/A)(ξs)。指定D_tail给原负κ_pol的全SS单/双极及三CM公式；actual regular商已定，其余指定whole收缩仍需读原整输入，不能用odd对应扩大𝓜。
 
 [端点勘误](notes/2026-12-01-reflected-M-endpoints-correction.md)：新M固定M(0)=1，附加M(1)=χw(1)^p可零；R1655/57证明不用误句，旧变量规范不改。
 
@@ -50,4 +52,4 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1的R1664已接回actualΩ全部坏槽、真实首p及全极；核同步Honda θnorm及R1560整Hecke张成以消费高权余常数；R1655/57弱测试高度界仍需原物理低次箭头，不能删真实核carry。global消费R1660同源简单极、原dlogG²与R1651全Ob，继续真实E_M限制；CM/cusp余项和ν先乘次序保持。O2的R1663全Pfaffian及原Selmer维数已付，继续中心单位与strict c>0的同原导数，固定S的指定非零仍待，原同B整塔/高阶零支保留。最近实际pull为Actions03:24:20，两README空差异；03:25 API限流已恢复，03:40回执全文核过。下一次实际pull不晚于04:24:20。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
+O1的R1664/66已付actual全坏槽、θnorm、整高权消失及负κ_pol全点式；正在把它代回原D★与真实整Hecke首digits；R1655/57弱测试高度界仍需原物理低次箭头，不能删真实核carry。global消费R1660同源简单极、原dlogG²与R1651全Ob，继续真实E_M限制；CM/cusp余项和ν先乘次序保持。O2的R1663全Pfaffian及原Selmer维数已付，继续中心单位与strict c>0的同原导数，固定S的指定非零仍待，原同B整塔/高阶零支保留。最近实际pull为Actions03:24:20，两README空差异；03:25 API限流已恢复，03:40回执全文核过。下一次实际pull不晚于04:24:20。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
