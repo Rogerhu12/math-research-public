@@ -80,20 +80,38 @@ The terminal width equals the original full domain width. Together with the unch
 
 The exact four successive cover-receipt hashes are `508a4df8c24bba09e194bdd730499a17b32e1e648ecdaecafe3eb29cff168b11`, `ae4c5d87c64efc12007d7661ec2dbceee18d224fccbe249eae0ad78788184d15`, `d0ff9fc126617a47f5710f302ccdbc829f3110f5ef1ada69d2d0678d8b2a1aa7`, `9d6150665a97ea2d09809f4d6da2ec7d36daafc829c85532294512b6acc79e1d`. Reproduce the physical field with `3f95_short_waist_d2_r450_rematerialized_position.cjs` and its complete-cover driver `3f95_short_waist_d2_r450_rematerialized_run.py`, frozen at `06841a63b87247b0bebe33e8da7d60d0b05698bd`. The selected physical scale was one. The three meshes immediately above certify $X_{12}$; this additional field has its own distinct physical table.
 
-## 第四个闭场及第三个闭场的三份网格
+## A fourth strict refinement on all three complementary charts
 
-在同一固定 R395 度量下，把低三图放入沿原子午线的同一五次样条。它有 29 个径向系数和 26 个角分量。两端夹持到二阶，两条图缝仍按原子午线速度转换。平环处高度仍由原抛物面给出，本次实增量可改变其平面坐标。运行 `46593655161` 的任务 `142457347673` 从已核实的第三个场重生，三张独立布局在同一个真实位置步后同时下降。拟合源为 `scripts/3f95_short_waist_d2_compact_wall_positions.py`，固定提交 `ccc54a7dfe37840e8f1b8aed88ff2273bfc9b132`。原始度量与曲率双侧方向导数的最大差分别为 (1.72\cdot10^{-9}) 与 (1.50\cdot10^{-10})。
+Run `46593655161`, job `142457347673`, reproduced the third field `fb1b…` and varied its three complementary charts with one clamped quintic spline along the meridian. The spline has 29 radial coefficients for each of 26 angular components. The derivatives match through order two across both seams under the prescribed meridian-speed conversion. On the flat chart the physical height still equals the original paraboloid evaluated at the moving horizontal position.
 
-新实体 `a94b2b9fca2f7e8409d54c2e3cd77dc820456bc8670d976e3bb62fd89ef02924`，原生位置表 `88e7e58239c76bc8ca8414a163f5272943073126fb7632cae43b296f8c6902b8`，增量 `f40e405ffe15108128bf7b50ee096517817fbf0b776b93f7bda0541696e24aa9`。由第三场零增量，在 (44\times84) 首网取权 30、正则 (3\cdot10^{-5}) 的实际方向，使用步长 .006。对三张布局的实际末峰分别是 .089528927、.089530116 和 .089528298 以下。
+One physical step was accepted. The three grid maxima went from .0900560665, .0900581169 and .0900563758 to .0895289268, .0895301160 and .0895282974, respectively (each decimal rounded up). The fixed source is `scripts/3f95_short_waist_d2_compact_wall_positions.py` at `ccc54a7dfe37840e8f1b8aed88ff2273bfc9b132`. The selected direction uses the $44\times84$ first grid, weight 30, regularization $3\times 10^{-5}$ and factor .006. On the physical two-sided test the maximum differences for the metric and principal-curvature derivatives were below $1.72\times10^{-9}$ and $1.50\times10^{-10}$.
 
-同一有向点消费者在 J3、原材料 (t=3/5)、角节点 (99/256) 圈上，给亲父真下界 .0900565376819707 与新场真下界 .08952936824385842。新场自己的整个时空上界为 .09005499160687763，严格低于亲父真下界。共同的补域精确长度为 (2878282690421251/1125899906842624)。五层的计算与剩余径行分别为 714/554、2636/739、2912/420、1196/117、234/0。终局回执 `604280b06f9609127e4fdaae779b9d166b767c1475e50a7e63c2e5006951f477`。已保留的两侧赤道带仍为原 9ac。由同一闭族实际位置，(D\le3.830385016820501)、(r\ge.3833)、(r/D>.10006)、含反射的材料下界大于 .193、可识别刻点端弦差大于 .13626399988152。此处的闭面误差仍远高于 (10^{-6})。
+| Fourth field record | SHA-256 |
+|---|---|
+| complete entity | `a94b2b9fca2f7e8409d54c2e3cd77dc820456bc8670d976e3bb62fd89ef02924` |
+| native table | `88e7e58239c76bc8ca8414a163f5272943073126fb7632cae43b296f8c6902b8` |
+| coefficient increment | `f40e405ffe15108128bf7b50ee096517817fbf0b776b93f7bda0541696e24aa9` |
 
-同一任务还在第三个闭场 `fb1b…` 的三个不同相位生成并重读 17 位十进制 STL，以整数作精确嵌入核验。每帧 (V=6120,E=18360,F=12240,\chi=0)。
+At $t=3/5$, angle $2\pi(99/256)$ on J3, the directed lower bounds for the third and fourth fields exceed .0900565376819707 and .08952936824385842. The entire fourth field has upper bound .09005499160687763. The upper bound is strictly below the third field's point lower bound. The retained band is the original `9ac…` on both sides. The exact complementary radial mass is $2878282690421251/1125899906842624$.
 
-| 相位 | 字节数 | 三角文件 SHA-256 |
+| Level | Tested radial cells | Unresolved | Directed receipt SHA-256 |
+|---:|---:|---:|---|
+| 0 | 714 | 554 | `e2698f961a7a0b8c87ccc9e97349ee44f9793267a1a63684c1450d80e4ed1beb` |
+| 1 | 2636 | 739 | `70fea4248a059b468d8e4b927d920625d1df8f5afc5961e36344f2aaafd16129` |
+| 2 | 2912 | 420 | `882592e2dfc8e488d4d7bb983fe7eda17044aec9f567c3abb82d11082774de69` |
+| 3 | 1196 | 117 | `f224ccbac3ffe61f17faec223a952763af396a529683095a241fe83021322aa3` |
+| 4 | 234 | 0 | `604280b06f9609127e4fdaae779b9d166b767c1475e50a7e63c2e5006951f477` |
+
+The fourth field's own bounds give $D\le3.830385016820501$, $r\ge.3833$, $r/D>.10006$, material displacement greater than .193 after allowing all rigid motions, and an identifiable endpoint chord-length change greater than .13626399988152. Its continuous metric error remains above the one-part-per-million goal.
+
+## The third field's three meshes
+
+The same job emitted the 17-significant-digit ASCII meshes of the third field `fb1b…`, reparsed their coordinates and checked embedding with exact integers. Each mesh has 6,120 vertices, 18,360 edges and 12,240 triangular facets, with Euler characteristic zero.
+
+| Phase | Bytes | STL SHA-256 |
 |---|---:|---|
-| 0 π | 3751068 | `93240bf28c4e9b53809c3f3e5d72a25a839ecb3edb710e669a7a78a017c58886` |
-| 1/4 π | 3747173 | `cba3b3b8fa2a63169289ca90869fc64b120e84ac5a5dc035ead2d52e63cd5a07` |
-| 1/2 π | 3756871 | `6500c1912fa6bab7e125ade07ce95d4ee74a1f065537875f5a77b3ad80e52aa1` |
+| $0$ | 3751068 | `93240bf28c4e9b53809c3f3e5d72a25a839ecb3edb710e669a7a78a017c58886` |
+| $\pi/4$ | 3747173 | `cba3b3b8fa2a63169289ca90869fc64b120e84ac5a5dc035ead2d52e63cd5a07` |
+| $\pi/2$ | 3756871 | `6500c1912fa6bab7e125ade07ce95d4ee74a1f065537875f5a77b3ad80e52aa1` |
 
-三个文件均在此次运行中生成。持久交付另需从对应实体恢复这些文件。
+These three files were generated in the stated runner. Durable delivery still requires restoring the same mesh bytes.
