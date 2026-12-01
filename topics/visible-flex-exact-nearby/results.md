@@ -510,3 +510,5 @@
 - [R297. 在原七轴补空间接收整个真实负根片 2549](results/R297-complete-free-volume-on-the-rest-of-the-true-negative-root-piece.md)：真实 2549 负根片中根窄窗以外的整段，完整自由试解体源结合两次 J、独立偶均值与全频尾归一代价小于 0.236353927；与原七轴补空间既证项共小于 0.875472840。
 
 - [R298. Joint radial source Grams on the complete physical grid mask](results/R298-joint-radial-source-Grams-on-the-complete-physical-grid-mask.md)：37组全832正径向格/105213列格先接5带，再在真L上收有符号二次型。合原负源整raw/各mean<1.523809/1.164615，留四方向补<.791889/.606292，留八补<.367802/.281520。
+
+- [R299. A common physical trial on 129 altered cells and all thirty-seven grids](results/R299-common-physical-trial-on-thirty-seven-grids.md)：四条真实物理伴列在129正格改变，完整37其余正负照原，真实整raw<.973290、各mean<.744846。原全低同号Hardy的普通归一∥B∥<1.180704，保完整真Q>96与原四伴。
