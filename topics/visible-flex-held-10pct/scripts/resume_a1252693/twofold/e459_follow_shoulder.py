@@ -79,12 +79,14 @@ def main():
     deep=None;fresh=False
     if a.boundary:
         receipt=json.loads(a.boundary.with_name('return.json').read_text())
-        base_anchor=receipt['field']==target['base_field_sha256'] and receipt['metric']==target['base_metric'] and row['native_boundary_sha256']==digest(a.boundary)
+        base_anchor=receipt['field']==row['anchor_field_sha256'] and row['native_boundary_sha256']==digest(a.boundary)
         fresh=receipt['field']==sha and receipt['metric']==key
         if not (receipt.get('verified_nonlinear_deep',receipt.get('verified',False)) and receipt['boundary_sha256']==digest(a.boundary)
                 and (base_anchor or fresh)):
             raise ValueError('The physical inner affine anchor does not belong to the base field')
-        with np.load(a.boundary) as z:model.U0,model.P0,model.J0=z['U'],z['P'],z['J']
+        with np.load(a.boundary) as z:
+            if z['source_field']!=receipt['field'] or z['geometry']!=receipt['metric']:raise ValueError('The signed native array differs from its receipt')
+            model.U0,model.P0,model.J0=z['U'],z['P'],z['J']
         if fresh and not np.array_equal(model.U0,y[0,:m]):raise ValueError('The new deep endpoint is at another microscopic height')
         deep=digest(a.boundary)
     elif row['native_boundary_sha256'] is not None:raise ValueError('A signed finite deep anchor must be provided for this annulus')

@@ -11,7 +11,10 @@ import base64
 import gzip
 import hashlib
 import json
+import math
 import os
+import signal
+import time
 from pathlib import Path
 import shutil
 import subprocess
@@ -23,6 +26,98 @@ Q20=Path(__file__).resolve().parents[2]/'resume_605683e0/q20'
 sys.path.insert(0,str(Q20))
 from twofold_micro_native import CONFIG,GRAPH,GEOMETRY,SCRIPTS,R,W,data,native,once,install_physical,digest
 
+def check_affine_annulus(args, ds, saved, geom, port, field_sha):
+    """Bind a new composite metric and actual U before constructing the original native factory."""
+    geometry_dir=Path(__file__).resolve().parent.parent/'geometry'
+    sys.path.insert(0,str(geometry_dir))
+    from affine_macro_model import BASE, PORT, SUPPORT, install_background, metric_key, specification
+    from annulus_lobatto import Annulus,Q,SOURCES,fl,assemble
+    from cut_transport import fixed_cut_interval
+    need=(args.affine_base_field,args.affine_target,args.affine_anchor_boundary,args.affine_anchor_binding)
+    if not all(need) or args.angular_port is None:
+        raise ValueError('An affine field requires its base field, target, genuine anchor boundary and original native binding')
+    base_path=args.affine_base_field
+    anchor_path=args.affine_anchor_field or base_path
+    target=native.read(args.affine_target)
+    assert list(SOURCES)==saved['source_sha256'] and saved['port_sha256']==PORT==digest(args.angular_port)
+    assert saved['base_field_sha256']==target['base_field_sha256']==ds['base_field'].item()==digest(base_path)
+    assert saved['target_sha256']==digest(args.affine_target) and target['base_metric']==BASE
+    cells=geom['log_bernstein'];coeff=ds['coefficients'];H=ds['Hphysical'];m=len(H)
+    assert m==saved['modes']==len(port['D'])==32 and coeff.shape==(13,) and np.isfinite(coeff).all()
+    assert np.isfinite(H).all() and H.shape==(m,)
+    assert geom==specification(cells,coeff) and metric_key(cells)==BASE==saved['original_annular_metric']
+    key=metric_key(geom)
+    assert key==ds['geometry'].item()==saved['metric']==saved['fixed_full_geometry']
+    assert digest(args.geometry)==saved['geometry_file_sha256']
+    assert [float(u).hex() for u in H]==saved['target_height_hex']
+    assert [float(u).hex() for u in coeff]==saved['coefficients_hex']
+    fraction=float(ds['fraction'])
+    assert 0<=fraction<=1 and fraction==saved['fraction']
+    if fraction==1:
+        assert target['target_height_hex']==saved['target_height_hex'] and target['coefficients_hex']==saved['coefficients_hex']
+    assert ds['R'].item()==saved['R']==R and ds['W'].item()==saved['W']==W
+    assert float(ds['scale'])==saved['scale'] and all(Q(1,100000)<l<u<Q(295,1000) for _,l,u in SUPPORT)
+    with np.load(base_path) as base:
+        assert base['geometry'].item()==BASE and base['y'].shape[0]==2*m+1
+        base_t=base['x'].copy()
+    cut_path=args.affine_anchor_boundary;old=native.read(args.affine_anchor_binding)
+    cut_record=native.read(cut_path.with_name('return.json'))
+    assert cut_record['verified'] and (cut_record.get('verified_nonlinear_deep') or 'audit' in cut_record)
+    assert cut_record['J_shape']==[3*m+2,m] and max(cut_record['root_blocks'].values())<1e-9 and min(cut_record['min_A'],cut_record['min_D'])>0
+    assert cut_record['boundary_sha256']==saved['native_boundary_sha256']==digest(cut_path)
+    assert saved['native_model']=='affine at verified full nonlinear root'
+    assert old['template']==CONFIG and old['graph']==GRAPH and old['actual_graph']==port['graph_sha256']
+    with np.load(cut_path) as cut, np.load(anchor_path) as anchor:
+        assert saved['anchor_field_sha256']==digest(anchor_path)==cut_record['field']==old['annulus_sha256']==cut['source_field'].item()
+        assert old['annulus_geometry']==cut_record['metric']==anchor['geometry'].item()==cut['geometry'].item()
+        if anchor['geometry'].item()!=BASE:
+            assert anchor['base_field'].item()==digest(base_path)
+            assert metric_key(specification(cells,anchor['coefficients']))==anchor['geometry'].item()
+        U0,P0,J0=[cut[k].copy() for k in ('U','P','J')]
+        assert np.array_equal(U0,anchor['y'][:m,0]) and np.array_equal(U0,np.asarray(old['normalized_U']))
+        assert anchor['x'][0]==0 and anchor['x'][-1]==base_t[-1]
+    assert U0.shape==(m,) and P0.shape==(m+1,) and J0.shape==(m+1,m)
+    assert all(np.isfinite(x).all() for x in (U0,P0,J0))
+    fl.RO=Q(1,100000);cc=[(Q(l),Q(u),list(map(Q,c))) for l,u,c in cells]
+    mesh=fl.numerical(cc);t=ds['x'];y=ds['y'].T;v=ds['dy'].T
+    assert t[0]==base_t[0]==0 and t[-1]==base_t[-1]==mesh[1] and np.all(np.diff(t)>0)
+    assert saved['radial_nodes']==len(t) and y.shape==v.shape==(len(t),2*m+1)
+    assert np.isfinite(y).all() and np.isfinite(v).all()
+    h=np.exp(-float(t[-1]));assert old['h']==h and old['physical_ri']==R*h and old['physical_w']==1.1*h*W
+    model=Annulus(mesh,H.copy(),np.array(port['D']),saved['angles'])
+    model.U0,model.P0,model.J0=U0,P0,J0
+    original=install_background(model,coeff)
+    # All supports start beyond the entire fixed log layer. The exact unchanged
+    # log profile fixes the analytic cut; the preceding original binding fixes
+    # the native rounded scale, whose tiny radial mismatch is retained.
+    for check in (np.array([0.]),np.array([float(cc[-1][1])])):
+        assert all(np.array_equal(a,b) for a,b in zip(original(check),model.background(check)))
+    residual,domain=assemble(model,t,np.column_stack((y,v)),1.)
+    norm=float(np.max(abs(residual)));assert norm<3e-9 and domain>0
+    left,right,first=cc[0];width=right-left
+    assert left==0 and len(first)==6 and fl.AA==Q(float(1.1))*Q(W)/Q(R)
+    assert first[0]==fl.AA and 5*(first[1]-first[0])/width==-fl.AA
+    assert 20*(first[2]-2*first[1]+first[0])/width**2==fl.AA
+    lo,hi=fixed_cut_interval(cc[-1][1])
+    assert lo>0 and hi>=lo
+    radius_error=max(abs(Q(float(R*h))-lo),abs(Q(float(R*h))-hi))
+    rel_error=radius_error/lo
+    unit_radius=Q(float(h))*Q(R)
+    unit_error=max(abs(unit_radius-lo),abs(unit_radius-hi))/lo
+    assert max(rel_error,unit_error)<Q(2,10**14)
+    sha_little=lambda a:hashlib.sha256(np.asarray(a,dtype='<f8').tobytes()).hexdigest()
+    info=dict(schema='q151-complete-affine-annulus-v1',base_metric=BASE,geometry_file=digest(args.geometry),
+              annular_history=digest(args.history),affine_target_sha256=digest(args.affine_target),base_field=digest(base_path),
+              anchor_field=digest(anchor_path),anchor_native_boundary=digest(cut_path),anchor_native_binding=digest(args.affine_anchor_binding),
+              actual_annular_fraction=fraction,actual_outer_height_hex=saved['target_height_hex'],actual_coefficients_hex=saved['coefficients_hex'],
+              actual_outer_H_sha256=sha_little(H),actual_inner_U_sha256=sha_little(y[0,:m]),annulus_physical_residual=norm,
+              annulus_min_D=float(domain),unchanged_log_end=str(cc[-1][1]),same_native_h_hex=float(h).hex(),
+              analytic_cut='(1/100000)*exp(-B)',analytic_h='ri/R',analytic_slope_twojet='(AA*ri,0,0)',
+              native_h_R_relative_difference_upper=math.nextafter(float(unit_error),math.inf),
+              rounded_cut_relative_difference_upper=math.nextafter(float(rel_error),math.inf),
+              inner_model='Original analytic metric tail; affine annular anchor is verification and warm input only')
+    return dict(saved,metric=key),info
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     for k in ['work','chord','factory','template','annulus','history']:parser.add_argument('--'+k,type=Path,required=True)
@@ -30,8 +125,11 @@ def main():
     parser.add_argument('--angular-port',type=Path,help='Source-checked full 32-mode zero-height graph on the same depth')
     parser.add_argument('--geometry',type=Path,help='Individual fixed geometry accompanying a separately accepted implicit field history')
     parser.add_argument('--depth-port',type=Path,help='Same physical metric with a longer original stable graph')
+    parser.add_argument('--export-input-only',action='store_true',help='Stop the original physical process group once its complete authentic first F/J input and immutable stages are on disk; no root or output is asserted')
     parser.add_argument('--export-first-batch',action='store_true',help='Finish at the original first saved Newton iterate for the binary all-node solver')
-    args=parser.parse_args();assert 1<=args.workers<=32;work=args.work.resolve();work.mkdir(parents=True);events=work/'events';events.mkdir()
+    for name in ('affine-base-field','affine-target','affine-anchor-field','affine-anchor-boundary','affine-anchor-binding'):
+        parser.add_argument('--'+name,type=Path)
+    args=parser.parse_args();assert not (args.export_input_only and args.export_first_batch);assert 1<=args.workers<=32;work=args.work.resolve();work.mkdir(parents=True);events=work/'events';events.mkdir()
     cfg=native.read(data(args.template,'design.json',CONFIG));graph_file=data(args.template,'graph.json.gz',GRAPH)
     data(args.template,'geometry.json',GEOMETRY);port=native.read(graph_file.parent/'linear-port.json')
     if args.depth_port and args.angular_port:raise ValueError('Supply one resolved refinement before a simultaneous refinement')
@@ -45,10 +143,15 @@ def main():
     depth=cfg['depth'];stage_count=144*depth;M=len(port['D']);assert M in (24,32)
     report=native.read(args.history);field_sha=digest(args.annulus);records=report if args.geometry else report['history']
     saved=next(x for x in records if x.get('field_sha256')==field_sha and x.get('accepted') and x.get('modes')==M)
+    affine_info={}
     with np.load(args.annulus) as ds:
         if args.geometry:
             from q151_annulus import SOURCES
-            geom=native.read(args.geometry);assert hashlib.sha256(json.dumps(geom['geometry'],separators=(',',':')).encode()).hexdigest()==ds['geometry'].item();assert list(SOURCES)==saved['source_sha256']==geom['source_sha256'];gref=next(r for r in geom['history'] if r['metric']==ds['geometry'].item() and r['scale']==saved['scale'] and r['accepted']);saved={**saved,'metric':gref['metric']}
+            geom=native.read(args.geometry)
+            if 'macro_affine' in geom:
+                saved,affine_info=check_affine_annulus(args,ds,saved,geom,port,field_sha)
+            else:
+                assert hashlib.sha256(json.dumps(geom['geometry'],separators=(',',':')).encode()).hexdigest()==ds['geometry'].item();assert list(SOURCES)==saved['source_sha256']==geom['source_sha256'];gref=next(r for r in geom['history'] if r['metric']==ds['geometry'].item() and r['scale']==saved['scale'] and r['accepted']);saved={**saved,'metric':gref['metric']}
             assert saved['port_sha256']==digest(args.angular_port) and saved['radial_nodes']==len(ds['x']) and np.isfinite(ds['dy']).all()
         assert ds['y'].shape==(2*M+1,len(ds['x'])) and ds['geometry'].item()==saved['metric'] and float(ds['scale'])==saved['scale'] and np.isfinite(ds['y']).all()
         length=float(ds['x'][-1]);U=ds['y'][:M,0].copy()
@@ -57,6 +160,7 @@ def main():
     target=U*R*w
     source=dict(annulus_sha256=field_sha,annulus_geometry=saved['metric'],annulus_scale=saved['scale'],normalized_U=U.tolist(),
                 h=h,physical_ri=R*h,physical_w=w,computational_H=target.tolist(),height_physical=(h*target).tolist(),template=CONFIG,graph=GRAPH)
+    if affine_info:source['affine_validation']=affine_info
     if args.angular_port:source.update(angular_modes=M,actual_graph=digest(graph_file),accepted_geometry=digest(args.geometry) if args.geometry else None)
     if args.depth_port:source.update(physical_depth=depth,stage_count=stage_count,depth_graph_sha256=port['graph_sha256'])
     native.dump(work/'binding.json',source)
@@ -90,13 +194,44 @@ physical.parameters={...physical.parameters,constructor:'q151_original_deep_DN_u
              VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(SCRIPTS/'nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py'),
              M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=digest(graph),M3_FULL_SOURCE=str(work/'binding.json'),M3_FULL_EVENTS=str(events))
     for k in ('LD_LIBRARY_PATH','LD_PRELOAD'):env.pop(k,None)
-    with subprocess.Popen(['node','--max-old-space-size=3800',ns/'scripts/950f-tail-stage-port-v3.mjs',run],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
+    with subprocess.Popen(['node','--max-old-space-size=3800',ns/'scripts/950f-tail-stage-port-v3.mjs',run],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,start_new_session=args.export_input_only) as proc:
         ready=json.loads(proc.stdout.readline());native.dump(work/'ready.json',ready)
         assert ready['parameters']['depth']==stage_count and ready['parameters']['physicalDepth']==depth
         assert abs(ready['cut']['radius']/R-1)<1e-13 and abs(ready['cut']['backgroundSlope']/w-1)<5e-13
         assert np.max(abs(np.array(ready['linearSlope'])-np.array(port['D']))/np.maximum(1,abs(np.array(port['D']))))<1e-9
         req=dict(height=target.tolist(),jacobian=True,audit=True);print('physical U2',U[0],'uniform H2',target[0],flush=True)
         proc.stdin.write(json.dumps(req)+'\n');proc.stdin.flush()
+        if args.export_input_only:
+            # The unmodified native adapter writes its static metadata and the
+            # entire actual wire, hashes it, then appends this batch_start.
+            folder=work/'native-fields';event_path=folder/'events.jsonl'
+            try:
+                while True:
+                    record=None
+                    if event_path.exists():
+                        for entry in event_path.read_bytes().splitlines(keepends=True):
+                            if not entry.endswith(b'\n'):continue
+                            ev=json.loads(entry)
+                            if ev.get('event')=='batch_start' and ev.get('call')==1 and ev.get('withJac'):
+                                record=ev;break
+                    if record is not None:break
+                    if proc.poll() is not None:raise RuntimeError('Original factory exited before saving the authenticated F/J input')
+                    time.sleep(.10)
+                actual=folder/'0001-jac-input.bin'
+                assert Path(record['input']['path']).resolve()==actual and digest(actual)==record['input']['sha256']
+                static=[folder/'static-template.bin',folder/'static-metadata.json.gz']
+                assert all(v.is_file() for v in static)
+                native.dump(work/'initial-export.json',dict(field=field_sha,metric=saved['metric'],physical_depth=depth,
+                            stages=stage_count,authenticated_original_first_input=record['input']['sha256'],token=record['token'],
+                            original_static={str(z.relative_to(work)):digest(z) for z in static},binding=digest(work/'binding.json'),
+                            completion='Original input only. Full native nonlinear residual and fresh J are computed separately.'))
+            finally:
+                if proc.poll() is None:
+                    os.killpg(proc.pid,signal.SIGTERM)
+                    try:proc.wait(timeout=15)
+                    except subprocess.TimeoutExpired:
+                        os.killpg(proc.pid,signal.SIGKILL);proc.wait()
+            return
         while True:
             resp=json.loads(proc.stdout.readline())
             if resp.get('event')!='saved_original_iteration':break

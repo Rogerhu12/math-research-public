@@ -23,14 +23,14 @@ def accepted(path):
     return next(r for r in read_json(path.parent/'history.json') if r.get('accepted') and r['field_sha256']==digest(path))
 
 
-def solve(model,t,guess,tolerance,iterations):
+def solve(model,t,guess,tolerance,iterations,stepper=correction):
     state=guess.copy(); norms=[]
     for _ in range(iterations+1):
         residual,domain=assemble(model,t,state,1.)
         error=float(np.max(abs(residual)));norms.append(error)
         if error<tolerance and domain>0:return state,norms
         if len(norms)>iterations:break
-        update=correction(model,t,state,1.);merit=residual@residual
+        update=stepper(model,t,state,1.);merit=residual@residual
         for i in range(13):
             trial=state-update*2.**(-i)
             new,admissible=assemble(model,t,trial,1.)
@@ -40,13 +40,21 @@ def solve(model,t,guess,tolerance,iterations):
     return None,norms
 
 
-def tangent(model,raw,t,state,delta_H,delta_a):
+def tangent(model,raw,t,state,delta_H,delta_a,node_qr=False,audits=None):
     original=steering.local_controls; H=model.H
     def direction(x,unused,tag):
         r,w,A=raw(x);dw,dwp=modification(r,w,A*w/r,delta_a);da=dw/r
         return da[:,None],(dwp-da)[:,None]
     try:
-        model.H=delta_H;steering.local_controls=direction
+        steering.local_controls=direction
+        if node_qr:
+            from annulus_node_nullspace import correction as node_correction
+            forcing=lambda at,y,v:steering.forcing(model,at,y,v,[],[(0,0)])
+            info={} if audits is not None else None
+            result=node_correction(model,t,state,1.,outer_directions=delta_H[:,None],interior_directions=forcing,diagnostics=info)
+            if audits is not None:audits.append(dict(operation='joint physical tangent',**info))
+            return result[:,:,1]
+        model.H=delta_H
         result=steering.sensitivities(model,t,state,[],[(0,0)])
         return result[:,:,0]+result[:,:,1]
     finally:
@@ -62,6 +70,8 @@ def main():
     p.add_argument('--step',type=float,default=.20);p.add_argument('--min-step',type=float,default=1/65536)
     p.add_argument('--angles',type=int,default=264);p.add_argument('--tol',type=float,default=3e-9)
     p.add_argument('--iterations',type=int,default=13);p.add_argument('--max-attempts',type=int,default=90)
+    p.add_argument('--node-nullspace',action='store_true',help='Use full [F_y F_v] QR for both nonlinear corrections and the coupled height/metric predictor')
+    p.add_argument('--check-linear',action='store_true',help='Replay every node-nullspace correction and predictor against every unscaled Jacobian row')
     p.add_argument('--sub',type=int,default=1,help='Fixed input radial subdivisions of every starting interval')
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     if (a.out/'history.json').exists():raise FileExistsError('Choose a new output directory to preserve accepted states')
@@ -104,16 +114,28 @@ def main():
         raw=install_background(md,c)
         if native is not None:md.U0,md.P0,md.J0=native
         return md,raw,c
-    rows=[];attempts=[];s=0.;step=a.step;predict=None;desired=0.
+    if a.check_linear and not a.node_nullspace:raise ValueError('--check-linear requires --node-nullspace')
+    audits=[] if a.check_linear else None
+    def stepper(mm,tt,xx,ss):
+        if not a.node_nullspace:return correction(mm,tt,xx,ss)
+        from annulus_node_nullspace import correction as node_correction
+        info={} if audits is not None else None
+        ans=node_correction(mm,tt,xx,ss,diagnostics=info)
+        if audits is not None:audits.append(dict(operation='genuine Newton correction',**info))
+        return ans
+    rows=[];attempts=[];s=0.;step=a.step;predict=None
+    unchanged=H0.astype('<f8').tobytes()==H1.astype('<f8').tobytes() and C0.astype('<f8').tobytes()==C1.astype('<f8').tobytes()
+    desired=1. if unchanged else 0.
     for _ in range(a.max_attempts):
         md,raw,c=model(desired,a.angles);guess=x if predict is None else x+(desired-s)*predict
         try:
-            result,norms=solve(md,t,guess,a.tol,a.iterations)
+            result,norms=solve(md,t,guess,a.tol,a.iterations,stepper)
         except (np.linalg.LinAlgError,FloatingPointError) as exc:
             result=None;norms=[];why=type(exc).__name__
         else:why='line search or iteration limit' if result is None else None
         attempts.append(dict(fraction=desired,accepted=result is not None,iterations=norms,detail=why))
         write_json(a.out/'attempts.json',attempts)
+        if audits is not None:write_json(a.out/'linear-row-rechecks.json',audits)
         if result is None:
             if desired==s:raise RuntimeError('The fixed starting point could not be rebound to the requested native model')
             step=(desired-s)/2
@@ -133,7 +155,7 @@ def main():
         row=dict(accepted=True,field=field.name,field_sha256=digest(field),geometry=geometry.name,geometry_file_sha256=digest(geometry),metric=key,fixed_full_geometry=key,
                  base_field_sha256=source_sha,original_annular_metric=BASE,target_sha256=digest(a.target),source_sha256=SOURCES,port_sha256=PORT,
                  fraction=s,scale=float(original['scale']),scale_role='original input label only',coefficients_hex=[float(x).hex()for x in c],target_height_hex=[float(h).hex()for h in md.H],
-                 modes=m,angles=a.angles,radial_nodes=len(t),R=R,W=W,f_sign='minus_z',iterations=norms,checks=checks,minS=float(np.min(S)),sampled_local_principal=float(np.max(K)),
+                 newton_solver='full node nullspace QR' if a.node_nullspace else 'nodal derivative pivot QR',modes=m,angles=a.angles,radial_nodes=len(t),R=R,W=W,f_sign='minus_z',iterations=norms,checks=checks,minS=float(np.min(S)),sampled_local_principal=float(np.max(K)),
                  native_model='affine at verified full nonlinear root' if native is not None else 'zero-height Robin linearization',
                  native_boundary_sha256=digest(a.boundary) if a.boundary else None,anchor_field_sha256=digest(anchor) if anchor else None,
                  native_anchor_U_difference=float(np.max(abs(y[0,:m]-native[0]))) if native is not None else None)
@@ -142,7 +164,7 @@ def main():
         if s==1:
             assert np.array_equal(md.H,H1) and np.array_equal(c,C1)
             write_json(a.out/'final.json',row);return
-        predict=tangent(md,raw,t,x,H1-H0,C1-C0)
+        predict=tangent(md,raw,t,x,H1-H0,C1-C0,a.node_nullspace,audits)
         step=min(a.step,step*1.4,1-s)
         desired=1. if 1-s<=step*(1+1e-12) else s+step
     raise RuntimeError('Attempt budget reached; earlier accepted roots are preserved')
