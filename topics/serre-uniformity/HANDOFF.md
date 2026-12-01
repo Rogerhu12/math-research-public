@@ -4,7 +4,7 @@
 
 唯一完成标准：绝对 $C$ 使全部无CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，持续工作，未达标准。** 会话 Astra-serre-24b8836b-20261126。私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2已读。
 
-**两 README 已检提交：c7eca7c9fd0625e1ac9432314388c2154bbfe681（2026-12-01 22:56:00 UTC）**。最新固定父头规则及本次编辑文件空差异；根§8/12/15/16/17照做，root独占main，不force，PAT只CLI，数学只公开Actions。
+**两 README 已检提交：a8b8ab0b8c06971df808ee3eedfd2416be932600（2026-12-01 22:58:13 UTC）**。最新固定父头规则及本次编辑文件空差异；根§8/12/15/16/17照做，root独占main，不force，PAT只CLI，数学只公开Actions。
 
 最近真实pull：**22:44:08 UTC，b8d7cea21337d8090d76f0507a57492db62324ff**。主46759868643/job143045312111在22:41:40至e6bd1755，22.04备用46759868994/job143045314061在22:44:08至此头；两完整日志已读，相对6dee9e8b两README空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-2241.md)。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变；备用13344blobs/114274251B，无超限MD。**下一实际≤23:44:08，约23:05提前请求。**
 
@@ -50,7 +50,7 @@ O2接1803继续原四c全部六角与原互补Hilbert角（R1806准备）；O1 R
 
 1788 bad Gaussian/hex相邻原Robert槽Y非零只排M<s，双零未称独立。1765–72七/九域、最高mark、实际内容g_D、hex指数三/多p位/含p范数保全文。1775/76原Honda/AH两槽在p∤g_D最高恰s，bad-p/浅Tate开。1778同N/Baer只付原小R支；1781/82好p伴随长度；1783/85坏Gaussian/hex同N伴随不产生同余不可能性；1784独立vpη1的唯一偶次歧轨，vpη>1另保。
 
-global **R1779 保留未完成**：原Gaussian D的4803个已登记p全部非零只是有限证据。Baker全SS给真Cartier/Frobenius配对，目标B(Tu,e)不能由B(e,e)单位推出；p199/103单导数零保。两母与1798中心E_p尚无实际箭头。当前追半二项式反序根迹，未将Atkin范数/CM Taylor/类数迹移作该指定交叉单位。2026分母相关性新刊只给频率界，不能排指定r=p。
+global **R1779 保留未完成**：原D的4803已登记p皆非零仅有限证据；B(Tu,e)不由B(e,e)单位推出，p199/103单导数零保。新[反序边界](notes/2026-12-01-gaussian-reversal-unit-and-two-torsion-primitive-boundary.md)已证明：q⁻¹的17β²/800单位须同时运T₂的−(y/x)^p/β补项，canonical log拉回仍P_T；真实Robert两低行随原整多项式零自动零，不能用裸反序补出D非零。该路DONE；继续原指定交叉值，不换Atkin/CM Taylor/类数迹。
 
 ## 已完成输入及永久边界
 
