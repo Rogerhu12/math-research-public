@@ -1,9 +1,9 @@
 {
   "schema": "run165-root-only-original-first-launch-request-v1",
-  "status": "INACTIVE_MAIN_SOURCE",
-  "authorize": "DO_NOT_START",
+  "status": "ROOT_AUTHORIZED_SINGLE_COMPLETE_FIRST_LAUNCH",
+  "authorize": "START_THE_COMPLETE_ORIGINAL_RUN165",
   "source_commit": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
-  "admin_source_commit": "",
+  "admin_source_commit": "3d7c6d8267eb38764f2658dc20238c0598672e27",
   "admin_control_ref": "visible-larger-run165-control",
   "packet_manifest": {
     "path": ".github/administrative/visible-larger-run165/run165-packet-manifest.json",
@@ -12,7 +12,7 @@
     "sha256": "c90c6305a5302128172ad69ca2ba13f21f051dfca1efb35402f76b8feaab78d0"
   },
   "launcher_source_sha256": "ebd8d4c829f11a61ee9463198850376297b21d2ad2aeaf9297d72de1089163d0",
-  "scope": "Root binds actual S and A only through separate ordinary publication and a dedicated launch request. Main request remains INACTIVE. No scientific dispatch is made by preparation.",
+  "scope": "Actual immutable scientific S and independent administrative A have each been ordinary-published and checked. This sole active copy lives only on the fresh dedicated launch ref; main stays INACTIVE. Execute exactly the complete original design after the existing source, README, control and intent verification.",
   "inputs_when_active": {
     "root_run": "",
     "phase": "design",
@@ -23,5 +23,6 @@
   "original_budget": "12 complete D1-D3 designs, one selected frozen moving reservoir and strictly fixed initial metric, F1-F3 with all original steps, enlarged no-alias full angular samples, every original audit phase and five original whole meshes.",
   "existing_run_policy": "Never rerun an ambiguous first-launch POST. Read actual intent/dispatch receipts and existing selected-workflow runs; continue only true complete original parents.",
   "science_started": false,
-  "actual_scientific_run": null
+  "actual_scientific_run": null,
+  "actual_root_authorization_utc": "2026-12-01 17:53:23 UTC"
 }
