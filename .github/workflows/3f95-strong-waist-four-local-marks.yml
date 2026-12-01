@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 8187bacb6257b281192b31065d67796bdc2ec703
+          ref: 1161beb2b72c1842f2f7d0a834c650d6725e1e7a
           fetch-depth: 1
           persist-credentials: false
           filter: blob:none
@@ -98,7 +98,6 @@ jobs:
           set -euo pipefail
           "$RUNNER_TEMP/guard" node "$S/3f95_strong_waist_four_frenet_patch_bounds.cjs"
           "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_four_frenet_marked_positions.py" --whole
-          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_four_frenet_marked_meshes.py" "$W/mesh-zero"
       - name: Rebuild the two physical exterior baselines from the recorded R418 commands
         env:
           PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
@@ -136,4 +135,14 @@ jobs:
           set -euo pipefail
           "$RUNNER_TEMP/guard" python -u "$S/3f95_short_waist_elliptic_exchange.py" "$W/p64.npz" "$W/elliptic64.npz" --steps 2
           "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_four_frenet_marked_positions.py" "$W/elliptic64.npz" --whole
-          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_four_frenet_marked_meshes.py" "$W/mesh-child" --packet "$W/elliptic64.npz"
+      - name: Render the native and terminal three-frame sets after the position solves
+        if: ${{ always() && !cancelled() }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -x "$RUNNER_TEMP/guard"
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_four_frenet_marked_meshes.py" "$W/mesh-zero"
+          if test -f "$W/elliptic64.npz"; then
+            "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_four_frenet_marked_meshes.py" "$W/mesh-child" --packet "$W/elliptic64.npz"
+          fi
