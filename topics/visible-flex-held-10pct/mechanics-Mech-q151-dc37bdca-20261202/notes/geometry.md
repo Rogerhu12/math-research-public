@@ -28,3 +28,40 @@
 `python scripts/q151_geometry_audit.py --cache "$CACHE" --out results/geometry_audit.json` 重算以上回读、全角/径向细化、逐个原肩五次跨的高斯积分、$\int K\,dA$ 和夹具见证。均匀网格可漏掉 $s\sim0.318$ 的窄应变峰；只可用 R153 的连续上界作原几何全域认证。
 
 在全部 855 个实肩跨分别取 2、3、5 点高斯，角向取 96、128、192 点，整面面积分别为 23.160265107540592、23.160265108675247、23.160265108675276。对应 $\int K\,dA$ 为 12.566370594882814、12.566370614357721、12.566370614359162，末次距 $4\pi$ 约 $1.1\,10^{-14}$。采样最大 $|\kappa|$ 从 3.04493 至 3.04523 模型单位倒数，R152 全域证书给 $<3.25$。在按 $D$ 的保守下界选择的最外握持圈，用 1024 个角点从初相位扫到末相位，约 $74.47^\circ$ 时第一次越过按 $D$ 上界给出的 $0.0017D$ 间隙。此角度是扫点的工程估计。可复算数值见 [geometry_audit.json](../results/geometry_audit.json)。
+
+## 原场的生产与离线恢复
+
+原运行用 Ubuntu 24.04、Python 3.12、NumPy 2.3.5、SciPy 1.17.0、mpmath 1.3.0，BLAS 和 OpenMP 各一线程。下表中的提交是生产该工件时的源码。历史工作流给出恢复上游输入、装配固定版本源码和运行程序的完整顺序。
+
+| 生产环节 | 生产源码及原运行 | 原输入或产物 |
+|---|---|---|
+| 冻结非线性肩帽、保留同一真实帽场 | [9c6a066 的工作流](https://github.com/Rogerhu12/math-research-public/blob/9c6a066277d3a462ad4de05fa2832304f4cad1ec/.github/workflows/held10-605683e0-q20-new-metric.yml)，run 46445950602 | 输入 run 46438971886 / 15387699461 的 design-012。依次冻结 M14、16、18、20。取 `frozen-020`，即工件 15391678210 中的 `cap-field.npz` 和同一套 `physical.npz`、`state.npz`、回执。 |
+| 定义肩的共享二阶 jet 张量 | [ad75924 的工作流](https://github.com/Rogerhu12/math-research-public/blob/ad75924c5d23f2e3f011d3b97b0ba0f36ba86cbf/.github/workflows/held10-605683e0-q151-geometry.yml)，run 46446943906 | 从上一行同一完整 `frozen-020` 包读回。工件 15391484434 中的 `tensor.npz`。 |
+| 展开锁定的实际帽场 | [cf86628 的工作流](https://github.com/Rogerhu12/math-research-public/blob/cf866288a86e1a157174ca437119f160780d56e6/.github/workflows/held10-605683e0-q20-new-metric.yml)，run 46447447763 | 从同一冻结包生成工件 15390973981 中的 `unjoined-fit-data.npz`。 |
+| 接合肩帽的两阶 jet | [fa41cc7 的工作流](https://github.com/Rogerhu12/math-research-public/blob/fa41cc773fad349edd4f7b1323a707f288c1be25/.github/workflows/held10-a1252693-q151-meshes.yml)，run 46635492522 | 三件原输入共同生成 `joined/cartesian-cap-basis.npz`。五组网格工件 15480168552 同时保存了原接帽基。 |
+
+以下命令按生产顺序列出。`$S0`、`$S1`、`$S2`、`$S3` 分别指上表四个提交的 `topics/visible-flex-held-10pct/scripts` 目录。`$TMP_Q151` 是库外输出目录。`$NATIVE` 是按前两个历史工作流中的三份 manifest 逐文件校验展开后的 `turn-native/bundle/topics/visible-flexible-closed-surface`，`$SEED` 是 design-012 原工件解压后的目录。该种子 ZIP 的 SHA-256 是 `529181bb8409ad856cee553f21f1e4b461a90ca41a0c5327d4db63e94df30118`。其上游生产步骤保存在 [d04a4fc 的工作流](https://github.com/Rogerhu12/math-research-public/blob/d04a4fc4ae907d96e0ab9f6c329e60a6c15d3aa2/.github/workflows/held10-605683e0-q20-new-metric.yml)。
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python "$S0/resume_605683e0/q20/regular_lock_large_amplitude.py" \
+  --source "$NATIVE" --seed "$SEED" --out "$TMP_Q151/fields"
+joint="$TMP_Q151/fields/frozen-020"
+python "$S1/resume_605683e0/regular_prefix/prepare.py" \
+  --source "$NATIVE" --packet "$joint" --out "$TMP_Q151/shoulder" \
+  --max-frequency 127 --angular 1536 --radial 2049
+python "$S2/resume_605683e0/q20/regular_locked_cartesian.py" \
+  --joint "$joint" --out "$TMP_Q151/developed"
+python "$S3/resume_605683e0/q20/regular_locked_cartesian.py" \
+  --joint "$joint" --representation "$TMP_Q151/shoulder" \
+  --developed "$TMP_Q151/developed" --out "$TMP_Q151/joined"
+```
+
+| 原工件 | 原上传 ZIP 的 SHA-256 | 工程读取的成员及其 SHA-256 |
+|---|---|---|
+| 15391678210 | `0f9c787abcf06f5961522d07114b4d9905a601b12d6e3170cd09ea6f88106ed4` | `cap-field.npz` · `0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77` |
+| 15391484434 | `b5997cb3f2c0419ea33d4ef2c00e68b107d474284a0a023cfff90aaa8c009e02` | `tensor.npz` · `8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07` |
+| 15390973981 | `1f4f6677b90d608b2d100aae7a8202b5bbfcec34f23459e55a030442e9b9d10f` | `unjoined-fit-data.npz` · `61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e` |
+| 15480168552 | `caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735` | `joined/cartesian-cap-basis.npz` · `96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e` |
+
+ZIP 哈希验证原下载包装，其中包括回执和压缩元数据。恢复同一场的判据是表中对应 NPZ 成员的完整字节哈希。重新打包的 ZIP 可能因文件时间、顺序、压缩实现或回执耗时而有不同哈希。工件到期后，可把原存档或生产后逐件验证相同的 NPZ 放入 `$CACHE/15391678210/`、`$CACHE/15391484434/`、`$CACHE/15390973981/` 和 `$CACHE/joined/`；随后用 `python scripts/recover_inputs.py --cache "$CACHE"` 验证。如果保留了以工件 ID 命名的原 ZIP，脚本还会核对它的包装哈希。`--archived-basis` 路径需要取得 15480168552 的原 ZIP。非线性生产链需要原种子与 manifest 中指定源码，硬件差异可能改变末位，工程只把四个成员哈希都通过的恢复结果标作同一 q151 场。当前工程由原档案恢复了四个准确成员，并已在一台机器上从原三个中间场逐字节重建接帽基；最上游非线性冻结链未另行重跑。
