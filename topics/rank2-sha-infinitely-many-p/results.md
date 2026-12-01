@@ -159,3 +159,5 @@
 已证明：在原lemniscatic参数t、真二挠平移A(P)=Z(P+T₀)、Frobenius变量w=t^p中，特征零椭圆对数的整个p²以下整截断满足z(t)≡A(P)+a(1/(2w)−S(w)) mod(p,t^(p²))。每个被p除的原系数由一进位付分母，Wilson精确给(c_r/p)c_m=2及c_r/p=−ka，故Frobenius校正的尺度和符号均保原differential。p²项恰首次估价−1。本式不宣称原Selmer判据已非零。 [完整证明](results/R1082-a-frobenius-expansion-of-the-original-lemniscatic-logarithm-up-to-its-first-nonintegral-degree.md)。
 
 已证明：保持p∥t+1的原短t：所有t分支的global relaxed局部像L=L^⊥，finite交F₀=Rlocg⊕kZ使横截余商A为单循环J_e。L/F₀是A→A^∨的交替图，实际G和c皆等距；在c本征循环生成元上不变性与交替性强迫整图恒0，所以全部A都是真transverse局部像。global不变元必须降至严格H，故生成元为满p块；原浅娘保留的≥3槽已足以读其真norm=kv_t，整个M^t=R⊕J₂^(d−2)。同一δ_C(v_t)还得到来自Sha(A_C/J)[z_C]的真实cor源。此处不再需268的更深精度。 [完整证明](results/R1082-dihedral-duality-gives-the-full-transverse-finite-norm-even-at-the-original-shallow-inert-prime.md)。
+
+已证明：在原短惯性C，完整通常有限Selmer满足M_C=R⊕ΣJ_(b_i)⊕k²，真cor像恰原忠实点首类ky_C。真实局部norm余核在每层均为两维，dual局部点群被z杀且全局首层严格，故PT两维均存活；奇偶迫唯一长块为满p。对于同一最浅regular J，负号usual norm b且zb=D_J(y_C)的实际两槽充分必要测试是(g+ker cor)交first-form根非空；给定正g至多ell_C+1个标量。可解必B_J(y_C,Z)=0，且同一fiber不能三槽提升。未宣称这些方程可解。 [完整证明](results/R1082-the-fixed-short-inert-circle-supplies-an-ordinary-norm-with-a-two-slot-test-for-a-negative-faithful-norm.md)。
