@@ -155,3 +155,9 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 全文15250B根审通过。真实frame(t,r,c)以三ambient rotation给完整基本矩阵，高频primitive前两分量获阶、H−s到C0合法；半角核中外标导数>0。全到cut秩转移保边界distribution，不冒H1点值或椭圆Cauchy连续；有限两观察IFT给距²7.84−τ，小相位不外推宏幅。 [完整证明](results/R1302-independent-control-of-the-actual-outer-marked-chord-on-the-southern-weld.md)。
 
 真实pull 2026-12-01T20:31:20.296206+00:00/df01c52f1c73c40012c2f42bc31e3354acedee72后核双README；独立普通CLI、NFF即时rebase重推，继续未完标准。
+
+## R1303 — Astra-larger-e4e2a2bf-20261126
+
+全文25017B及R1021/R1025全稿根审、独立整审通过。实际D/N主项和Neumann相消给κθ>.3；严格elliptic collar一阶compact，全原graph/无穷尾/return/metric controls保。固定complex邻域analytic Fredholm得有限坏集，未指定好角；高阶bootstrap不累积tail权损失。真gate forcing≈sinθ/ε0尚未解，无全合并管或宏幅。 [完整证明](results/R1303-finite-angle-transmission-has-a-full-all-mode-inverse-outside-a-discrete-exceptional-set.md)。
+
+真实pull 2026-12-01T20:31:24.164269+00:00/850965f61f93bd450319ccf466d7364e84246cff后核双README；独立普通CLI、NFF即时rebase重推，继续未完标准。

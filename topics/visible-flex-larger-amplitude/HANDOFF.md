@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T20:31:20.296206+00:00在公共Actions临时partial sparse clone真实git pull --rebase至df01c52f1c73c40012c2f42bc31e3354acedee72；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T20:31:24.164269+00:00在公共Actions临时partial sparse clone真实git pull --rebase至850965f61f93bd450319ccf466d7364e84246cff；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。
 
@@ -74,3 +74,5 @@ root于2026-12-01T20:31:20.296206+00:00在公共Actions临时partial sparse clon
 - **R1301。** 同一G固定四标整柱[2.09,2π+π/4+1/2048]真南焊，q SE3/±.316；weighted radial全函数逆/真半角独立。仍小相位，北焊/共圈两函数/横向位姿与宏幅未付。 [全证索引](results/INDEX-after-R874.md)。
 
 - **R1302。** R1301同一整柱上真外标距²=7.84−τ与半角独立；世界frame三分量ODE/H−s控制及cut-rank转移完整。小τ，北焊/横返/宏幅仍欠。 [全证索引](results/INDEX-after-R874.md)。
+
+- **R1303。** 真实固定双half有限角传输全原graph逆在[-1,1]除有限坏集成立，某θ∈[.5,.75]好；保metric controls/尾/返回。大forcing未解，非shape-only或宏闭族。 [全证索引](results/INDEX-after-R874.md)。

@@ -177,3 +177,5 @@
 - [R1301](R1301-an-exact-southern-weld-on-the-whole-four-mark-cylinder-of-the-ten-wave-torus.md)：同一G固定四标整柱[2.09,2π+π/4+1/2048]真南焊，q SE3/±.316；weighted radial全函数逆/真半角独立。仍小相位，北焊/共圈两函数/横向位姿与宏幅未付。
 
 - [R1302](R1302-independent-control-of-the-actual-outer-marked-chord-on-the-southern-weld.md)：R1301同一整柱上真外标距²=7.84−τ与半角独立；世界frame三分量ODE/H−s控制及cut-rank转移完整。小τ，北焊/横返/宏幅仍欠。
+
+- [R1303](R1303-finite-angle-transmission-has-a-full-all-mode-inverse-outside-a-discrete-exceptional-set.md)：真实固定双half有限角传输全原graph逆在[-1,1]除有限坏集成立，某θ∈[.5,.75]好；保metric controls/尾/返回。大forcing未解，非shape-only或宏闭族。
