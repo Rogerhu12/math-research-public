@@ -1,0 +1,29 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-fricke-edge-types-20261201",
+  "session": "Astra-serre-24b8836b-20261126",
+  "requested_at_utc": "2026-12-01 14:06:08 UTC",
+  "primes": [
+    47,
+    59,
+    71,
+    83,
+    107,
+    131,
+    167,
+    179,
+    191,
+    227,
+    239,
+    251,
+    311,
+    383,
+    419,
+    479,
+    491,
+    503
+  ],
+  "independent_original_check_primes": [
+    47
+  ],
+  "purpose": "New single supersingular 2-edge zero factor and Frobenius endpoint types for the physical R1752 S; distinguish edge zeros from the already-completed three-reader CM probe. Finite evidence only. Compare new resonant and separated formulas without assuming global nonvanishing."
+}
