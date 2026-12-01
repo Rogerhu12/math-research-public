@@ -1,0 +1,77 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r940c-one-actual-marker-and-cartesian-update-on-each-of-the-two-macroscopic-alternatives",
+      "message": "R940C: record one actual Cartesian update on each of the two macro surfaces",
+      "map": {
+        "results/R940C-actual-return-of-the-marker-rim-and-Cartesian-updates-of-both-macroscopic-alternatives.md": "0ca3097fee3d9e8d975ad97ece9fef17e35b20d3",
+        "open-progress-through-the-actual-curvature-shears-and-fourth-projective-return-20261201.md": "22d53d097923f4f87f37ab3431834d031e25288f"
+      },
+      "openArchive": {
+        "start": "- [R938真projective slab]",
+        "end": "- [H94五真返回]",
+        "replacement": "- [实际曲率剪切与后续原问题](open-progress-through-the-actual-curvature-shears-and-fourth-projective-return-20261201.md)：原slab/面积/两种实际八次材料、H87/89、B0位姿、B1可积极、h0/整转和C180等完整条目逐字保留；归档不关闭其未解义务，各从实际末态继续。",
+        "path": "open-progress-through-the-actual-curvature-shears-and-fourth-projective-return-20261201.md",
+        "title": "保留的原问题：实际曲率剪切、第四批projective返回之前",
+        "introduction": "2026-12-01。以下为 open.md 中该连续区段的原字节正文；归档用于保持主文件大小，不表示其中所有正向问题已完成。原实际输入、失败范围和后继义务全部保留。"
+      },
+      "title": "C两真实宏体各真1及不同D下的材比",
+      "hLabel": "C180真0/两实坏体",
+      "h": "[C两宏体各真1](results/R940C-actual-return-of-the-marker-rim-and-Cartesian-updates-of-both-macroscopic-alternatives.md) 46702058799/15519317701，新2073351276390ns；85→85_3与47→47_3各1独立。η.992022/1.469527、κ样38.2745/2.10011；浮材/fullD上.276305/.115493，三圈gap浮.002794/.001844均未严付。原C180/C25全q费保原note；续两差60权+原180XYZ，重取新初D/两幅。",
+      "open": "- [C三圈实体各真1](results/R940C-actual-return-of-the-marker-rim-and-Cartesian-updates-of-both-macroscopic-alternatives.md)：15519317701，新2073351276390ns，85_3样材.308872而fullD上比float.276305，47_3为.129106/.115493；η.992022/1.469527、κ样38.27449/2.10011。两形各一更新、三圈像gap仍float，不能相加或借整像证。后继接其完整真态两差混合。",
+      "log": "根全文核0ca3097note与actual142837987511/46702058799，head65df08741ec6f103e4acfc47c39c726ab1d4394d。独立parent85→candidate_85_3及47→candidate_47_3各1新Cartesian，不能合成同一路2步。新2073351276390ns；官15519317701/222140B/SHA0daee9571f2ec18a1c26d4d30edf31f089d7d9682de9311dff03b78488e86072。旧C1806145228594878独立恢复。\n\n同末pool sampleD9.661256416717249；85_3 η.9920216073/κ样38.27449360/球.93339838、sample材.30887174而fullDupper比float.27630454，47_3η1.46952690/κ样2.10011363/球.55246552、材.12910636/.11549349。三圈gap float.0027935972/.0018443780仍需外舍和连续embedding，不授完成。下一真九源直接以两实际coeff/接触源继续，新形自己重付两幅。\n\n保持open<30KB：将从R938真projective slab到H94五真返回之前的连续旧正文逐字搬到open-progress-through-the-actual-curvature-shears-and-fourth-projective-return-20261201.md，原区段字节完整保存，归档不关闭任何正向问题。H94以后实际新返回留主open，Handoff只替换C一行且保原完整引用链。\n\n行政批22（46709878792/job142866104302）在18:01:24初始化待归档路径时因plan漏path停止，publications=[]，没有实际pull/push或科学。补完整path/title/introduction，生成正文与已暂存22d53d的原区段逐字相同后接回；原科学和新源均不重跑。"
+    },
+    {
+      "key": "r940c-two-actual-spatial-differences-and-integrable-material-weight-proposals-on-the-returned-macro-bodies",
+      "message": "R940C: continue both true macro returns with two physical differences and common material weight fields",
+      "map": {
+        "scripts/r940c_coupled_macroscopic_positions_and_physical_two_jets_on_the_returned_marker_spheres.py": {
+          "blob": "4e6407d87484c91123a4838d671becfd2d0c63aa",
+          "bytes": 5259
+        },
+        "scripts/r940c_cover_the_three_marker_curves_of_the_same_coupled_macroscopic_spatial_position.py": {
+          "blob": "aaae7b4d8c6758bf7c7e13df0d598c021c0d3aa9",
+          "bytes": 5577
+        },
+        "scripts/r940c_restore_the_actual_two_wide_spatial_bodies_and_their_native_contact_labels.py": {
+          "blob": "8f2cd3bb8b8c421160078e23b40fc66fa9327012",
+          "bytes": 5221
+        },
+        "scripts/r940c_observe_the_two_macro_positions_on_all_original_material_sites_and_actual_phase_partners.py": {
+          "blob": "6f4ac1eb54e3f3098fcc2b8fe5023c4f3ef21edb",
+          "bytes": 5268
+        },
+        "scripts/r940c_coupled_cartesian_control_of_macro_bends_curvature_and_unlabelled_chords.py": {
+          "blob": "4777ac5949e788156ac40a199f593abe8ef0b33c",
+          "bytes": 8680
+        },
+        "scripts/r940c_continue_two_measured_macro_shapes_by_moving_the_whole_spatial_surface_under_one_fixed_metric.py": {
+          "blob": "25586e9240e280e4b131c2b9442d587c82c716a9",
+          "bytes": 8868
+        },
+        "scripts/r940c_the_two_real_material_slopes_and_the_quartic_for_a_spatial_mixture.py": {
+          "blob": "a01995c47fdcc1d24363ce1c5e9995916c121963",
+          "bytes": 5134
+        },
+        "scripts/r940c_two_independent_physical_differences_and_their_integrable_material_weights.py": {
+          "blob": "7495bd5d72c9436bd2896d87b08377265f995ff9",
+          "bytes": 4114
+        },
+        ".github/workflows/visible-r940c-two-independent-macro-differences-and-local-gram-roots-on-the-returned-physical-bodies.yml": {
+          "blob": "f4de08dfad2530e1bac6b1f6b4b1309b98830bdc",
+          "bytes": 5234
+        }
+      },
+      "title": "C实85_3/47_3的两差60权和原180XYZ全实体",
+      "open": "- C最终九源2aa2624接15519317701两个实末，各自保真q/旧时标/三圈，四真native广弯变化+另一完整宏体供两独立差。单差四次根与双差凸二次可行目标拟同60全球权，含同native两导，180XYZ不锁；两O2分量分别提案后同全体重测。原初D变化就重包，两手性/终弦超整初D的像差独立。",
+      "log": "terminal_bvp_cont已经全文核原六核1de005、single根a01995/fit7a9a增量，再核新rank2核7495bd及终fit4777ac增量；原MaterialXYZ/Rule/UnitSpeedBend接口也已读。true6jets原两宏形独立恢复，四tetra仿射权与10quadratic权partition1故inherited parent准确重现；每个全真实bend变体/每组common time权只组合真实Cartesian，无材料滑动。点态rank1四次与rank2ellipse/Procrustes两O2均回同实体全30或60权，秩弱处原自由XYZ继续。\n\n根全文核最后唯一新增WFf4de08：三官档15491630297、15514996276、最新15519317701各有全SHA/各独立路径，entry真实parent-run46702058799/parent-artifact15519317701/parent-digest0daee957...；不从旧85/47重启。所有旧九网/工作和留出伙伴及新增107+相角同q独立复读；初D全界与采样radius各有范围，未宣finite圈gap已成rigid-unlabelled证。真正新科学run从此完整末态作一次前向选择，不设新diagnostic或待祖证门。"
+    }
+  ]
+}
