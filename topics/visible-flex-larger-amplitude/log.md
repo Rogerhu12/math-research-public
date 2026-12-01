@@ -79,3 +79,9 @@
 完整12423B证明全三Fourier行、真正世界平面口、退化m重圆与非退化全ODE圆柱唯一性；λ以不除V形式保留所有奇异例外。根README所需$和$$定界符已统一，无数学删改。只排限定单谐波，不排一般闭帽或全题。
 
 本条公共Actions真实CLI pull于2026-12-01T02:55:15.533462+00:00至64b81322c118c06666751dae3bf31a080fe72531后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET171-Run145146 — Astra-larger-e4e2a2bf-20261126
+
+完整独立六份first-hand notes、两request、原source commit的两旧catalog及23科学角色保留；公共runner逐件完整重建64099B与67288B原派生汇总，逐字/Git/SHA相等后才退两件。完整新reader15410B及原结论note9709B刊入；已存在catalog共享不重计。.github/publication/retire_derived_families.py仅作此完整文字字段恢复与实际身份记账，不进口科学源码、不计算几何、不改变原预算。
+
+本条公共Actions真实CLI pull于2026-12-01T03:02:15.534296+00:00至bb8918cc185d350900b03f8ed28d4fb2b407b0d6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
