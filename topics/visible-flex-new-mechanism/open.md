@@ -104,6 +104,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938有限锁标正角图](results/R938-finite-positive-angular-changes-for-a-marked-spherical-polynomial-area-density.md)：每图把ρ真推为轴平均Πaρ且Hermite一维c锁任有限标；相邻轴取Pℓ根，度d正多项式至多d+1图全域变常。泛型避等高/平行退化，三generic轴再给所有标独立SL2框架；实际float轴/根/密度残余和原h0/g因子全保。
 
+- R938 [真15后的三方向空间步](scripts/r938_repair_both_stretches_and_normal_curvature_after_fifteen_physical_rolling_maps.py)：四源4fca绑定15503327149全部15有序map/原独占费，真两主方向+法向生成正空间复合，同一全六迹及两短弦矩逐图传；两全网与.744/.81新时点全峰判，包bundle数与map数分记，严格两幅每候选重扣。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
