@@ -71,6 +71,8 @@ class Run(P.Run):
                 if not isinstance(row,dict):
                     continue
                 stage=str(row.get('stage',''))
+                if row.get('initial_form_positive') is True and row.get('all_six_charts') is True:
+                    self.publish('Actual full-material comparison of the frozen initial form',row)
                 if stage in ('actual-corotating-all-couplings-fixture',
                              'actual-compact-edge-nonempty-physical-fixture',
                              'actual-free-initial-complete-metric-fixture',
@@ -204,6 +206,9 @@ class Run(P.Run):
                           ('offset_search',1.8)):
             setattr(frozen.space,key,value)
         frozen_material=frozen.space.material(frozen.controls)
+        self.execute('actual-frozen-initial-form-rank',command(
+            '3f95_r262_frozen_waist_metric_rank.py','--factory',factory,
+            '--exterior',parent,'--reference',reference,'--candidate',previous))
         self.publish('Freeze actual common-metric discovery candidate',dict(
             actual_discovery_archive=self.field(previous),new_metric=frozen.original.metric_id,
             definition=frozen.original.definition,physical=frozen.physical,
