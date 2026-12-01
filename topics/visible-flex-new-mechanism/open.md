@@ -70,6 +70,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 末接触有限法压](results/R938-a-finite-normal-compression-of-the-attained-contact-on-the-translating-sphere.md)：冻结dyadic方向v与两精确正交横轴，沿直线单调有界压缩给整空间C²微分同胚；核心A=I−λvvᵀ使Gram和两κ完整可算，反向normal ball保留其自己的法线。分段16次位置多项式的两加权二导矩用8节点实Gauss规则精确，旧4/8积分与浮算仍仅数值；完整位移界保留两个原宏观幅度。
 
+- [R938 真20后法压32](computations/request-r938-terminal-normal-compression-and-the-independent-moving-strain-after-twenty-spatial-updates-20261201.json)：直接接46633042358的c6ac94…实体与最终2001460303281ns；每步按两个整网的真实末端曲率、末端法球或中段Gram峰更新冻结dyadic框，单一有界空间位置同步给六迹和分段8节点两加权短弦矩。全局三峰不得上升，允许局部峰下降而同高的另一峰未动；真实完整位移预算保留两端距，F0/g/τ=.060不改。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

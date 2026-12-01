@@ -452,3 +452,5 @@
 - R935 [真22解析逆及首次真实第五功包围](results/R935-the-first-analytic-fifth-work-enclosures-at-the-compatible-quartic-threefold-ground.md)：全部原整数、真未分号范围与独占费用。
 
 - R938 [有限法向压缩及精确短弦公式](results/R938-a-finite-normal-compression-of-the-attained-contact-on-the-translating-sphere.md)：冻结空间方向的真位置变换，含反向法球和完整幅度预算。
+
+- R938 [真末端法压与中段应变32访问](computations/request-r938-terminal-normal-compression-and-the-independent-moving-strain-after-twenty-spatial-updates-20261201.json)：完整新20作为父，分段精确多项式公式用于实际空间和短弦。
