@@ -51,6 +51,8 @@
 
 [H53真鞍面两向弯曲及全三Gram右逆](results/R935-two-independent-saddle-bendings-and-a-spatial-correction-for-all-three-metric-errors.md)：W=(U−κyw,V−κxw,w)，线性三Gram=(2Ux,Uy+Vx−2κw,2Vy)，用e11/e22分别一向原函数及w代数式得到负全部误差；两个独立自由函数保留。任核I再用右逆消dIᵀdI给J，真实X+λI+λ²J只余λ³交叉+λ⁴dJᵀdJ。不能用C²位形的C¹应变假导到C²；实际核先拟合全二维光滑多项式，再由同一多项式生成全部六迹，所有接带/丘/初标/全时g与球另测。有限大幅1/κ放大与二阶曲率实际计入，不称整壳精确解。
 
+[H54两向真实鞍面修正与更锐初径](results/R935-two-independent-saddle-bendings-and-a-spatial-correction-for-all-three-metric-errors.md)，八图2f5aca10f5db4c25f2806463a60bb9ab6160794e直接接H53真15官档15449301321，同cd1b g、全部原q与真实峰/接触。对整B_S，T=(x,y,z+κxy)的全径恰2S√(1+κ²S²/4)，以S=2.81给初D<5.63；τ=.563足够且旧同曲率样本已过这新半径，未授整域reach。两独立自由函数、全部极化二阶场、三真实时间应变的二维全多项式右逆及16局部侧带字段，共同修完整XYZ。所有poly六迹来自同表达式；两端有向区间加入同poly/支撑值及两原标初速。初形/固定gSHA不变，原父费保留，新科学只在公开Actions。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -29,7 +29,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧427e/6c85两标、母双盘及H50/51全部原态在open。[H52真14](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)run46562960452/档15445734268/84266122146ns，独η9.467136；计数与新负K带g分开。
 
-[H53新g](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md) cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad；负K穿两肩，种完整reach>.60、D0<5.75、材比>.31/δE>0。UTF8修复后[真spin15/ruled24](results/R935-fifteen-spatial-changes-on-the-thick-saddle-spin-and-twenty-four-on-its-ruled-seed.md) run46567566919/档15449301321/109362990461ns，两支不合步。spin独η5.873926、κτ1.014683、原序球+6.89e−13、跨时弦债.942147，真八点材比>.307591；ruled独η184.034、κτ7456.755、负球−.329966。双幅均过但同g/全域reach未成；两脸exactg不能免侧带误差，接两方向鞍面修正。
+[H53新g](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md) cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad；负K穿两肩，种完整reach>.60及双幅已证，真剪切球径式锐化D0<5.63。UTF8修复后[真spin15/ruled24](results/R935-fifteen-spatial-changes-on-the-thick-saddle-spin-and-twenty-four-on-its-ruled-seed.md) run46567566919/档15449301321/109362990461ns，两支不合步。原τ.575时spin独η5.873926、κτ1.014683、原序球+6.89e−13、跨时弦债.942147，真八点材比>.307591；ruled独η184.034、κτ7456.755、负球−.329966。双幅均过但同g/全域reach未成；两脸exactg不能免侧带误差，H54八图2f5aca10从真15接两向/全三Gram积分和全部混合二阶场；各新增多项式六迹与局部XYZ共一真实位置，τ=.563使同旧曲率样本过，但全域g/reach未成。两端真区间计新修正/标速度。
 
 ## R940B：两支真实四元数末态与正尺度能量续算
 

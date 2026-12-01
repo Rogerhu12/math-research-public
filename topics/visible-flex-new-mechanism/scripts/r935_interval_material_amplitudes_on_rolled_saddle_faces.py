@@ -7,7 +7,7 @@ from r935_material_stadium_between_two_displaced_parallel_planar_ports import MA
 from r935_global_saddle_face_spins_and_spatial_fields import RADIUS
 
 
-def exact(W,q,canonical,continuous_primitive):
+def exact(W,q,canonical,continuous_primitive,extra=None,diameter_upper=None):
     iv.dps=50
     def F(v):return Q.from_float(float(v))
     def I(v):
@@ -53,11 +53,12 @@ def exact(W,q,canonical,continuous_primitive):
         for a,b in ((r,0),(0,r),(-r,0),(0,-r)):
             a,b=Q(a),Q(b);xx.append([I(a),I(b),I(sign*h)])
             f=features(a,b,sign*h);Y=point(a,b,sign)
-            yy.append([v+I(sum(w*p[j] for w,p in zip(f,co[0]))) for j,v in enumerate(Y)])
+            add=extra('endpoint',a,b,sign,canonical) if extra is not None else (0,0,0)
+            yy.append([v+I(sum(w*p[j] for w,p in zip(f,co[0])))+add[j] for j,v in enumerate(Y)])
     mu=[sum(v[j] for v in yy)/8 for j in range(3)]
     yy=[[v[j]-mu[j] for j in range(3)] for v in yy]
     C=[[sum(v[i]*x[j] for v,x in zip(yy,xx))/8 for j in range(3)] for i in range(3)]
-    K=davenport(C);threshold=I(Q(3,10)*Q(EXACT['diameter_upper']))
+    K=davenport(C);threshold=I(Q(3,10)*Q(EXACT['diameter_upper'] if diameter_upper is None else diameter_upper))
     B=(sum(dot(x,x) for x in xx)/8+sum(dot(y,y) for y in yy)/8-threshold**2)/2
     signs=[]
     for sg in (-1,1):
@@ -74,6 +75,9 @@ def exact(W,q,canonical,continuous_primitive):
         vx=I(dv[0])
     else:
         dz=iv.mpf(0);vx=I(dv[0]+dx/Q(2**20))
+    if extra is not None:
+        a,b=(extra('initial_velocity',x,y,-1,canonical) for x in (x0,x1))
+        vx+=b[0]-a[0];dz+=b[2]-a[2]
     deriv=2*(I(dx)*vx+ds*(dz+I(dv[2])))
     return dict(terminal_two_chiralities=all(z==1 for row in signs for z in row),all_leading_signs=signs,
                 marker_squared_distance_derivative=str(deriv),noncongruence=bool(deriv.a>0 or deriv.b<0),
