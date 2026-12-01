@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:16:58 UTC，main 2a2f10e821328d2404e2a736635346c0cc26f382。
-私库：2026-12-01 02:16:58 UTC，main 48ac9f00c1dbee2c23aa3c73e9374f3f9f972dd4。
+公开：2026-12-01 02:17:01 UTC，main fdd0e0ef9c06e6a952e389c235246729148d6eb9。
+私库：2026-12-01 02:17:01 UTC，main 48ac9f00c1dbee2c23aa3c73e9374f3f9f972dd4。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -50,6 +50,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-integral-order-usual-exponent-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-whole-mixed-sha-two-horizontal-slots-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[integral-order-usual-exponent](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)：若p^j∥q+1且b=v_p ordα_q>0，固定E137有rank2且p^(j−b)Sha[p∞]=0。全精度原Hall圈与两tester保b′≥b和d=j−b+1；只需整阶有任一p因子。有限成功p将迫整条Dirichlet射线4Y=δZ，无需平方自由。
+[whole-mixed-sha-two-horizontal-slots](results/R1084-the-whole-ordinary-sha-group-on-the-two-direction-norm-variety-has-representatives-in-just-the-two-positive-horizontal-slots.md)：同一B=0选择，原mixed三slot图中g₃恒等0的真usual子空间长2e+5、真point交长2e−5，故满射整个k¹⁰ Sha(B)。真实xy inclusion令全部旧branch strict；全group上任意Sha并未都称B像。
