@@ -23,8 +23,6 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧f2ee/八丘/鞍面/H56–H58的完整q、费用和限定障碍沿[原基线](open-baselines-and-retained-obstructions-before-the-threefold-input-20261201.md)及[后续原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)保留，不重跑、不混g。旧解析/有限仿射或三阶Taylor障碍不授一般C²时间族。
 
-H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)直接恢复；其限定Taylor排除、初/中体reach不迁给新输入或整个族。
-
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
 [H65真椭圆7](results/R935-actual-seven-step-elliptic-material-and-the-corrected-cubic.md) 46595882378/15460944699，原10104543002ns/新48605393174ns。温和椭圆g c673ba98…中体严格reach/D>.1，真两网二阶~1e−9/三阶~1e−14尚非连续有向零。固定g实7后η.198849、严格材.153940、wholeD2.304083，κ/球未过。新输入接此全态，高阶兼容与抬幅继续；旧−159.86错误系数不得引用。
@@ -65,9 +63,11 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R938独立螺旋g：真实101及两种时间场
 
-[真101更新](notes/2026-12-01-r938-one-hundred-and-one-changes-of-the-independently-moving-helical-keyframes.md) run46587020478，承72后101/928试，q d1f71a7…；档15457728670/1209518401958ns。独网η1.251748、κτ1.966927@.95748恶化、球1.828322；每网97全时间胞只覆1466/2773标。真正半弦材下.282256大于权证.277329，缩.564514不足.58像差充分例。全空间/同g/reach仍开。
+[真101](notes/2026-12-01-r938-one-hundred-and-one-changes-of-the-independently-moving-helical-keyframes.md) 46587020478/15457728670/1209518401958ns，101/928、q d1f71a7…；η1.251748/κτ1.966927恶化/球1.828322，有限半弦材.282256；97胞/1466与2773标仅有限覆盖。初D/reach仅旧母，不迁新时空。
 
 [真cubic77](notes/2026-12-01-r938-seventy-seven-changes-to-the-four-control-helical-time-arcs.md) 46591241165/15460637063/1106894160184ns，承72独立77/675，q6232ce6…；η1.302577比父恶化、κτ1.862766/球1.841712改善；有限材.282104、整连续条件均未过。19胞四真场的六次Gram/24次球κ存档；101非线性时间支另承自己的98节点，不混父或次数。
+
+101后继六件1bee0de5承真d1f71a7…及原138末态，不承77：每旧边17个真Cayley旋转/非交换瞬态伸缩/材料正钟，两端六迹精确不变；共享节点亦可改，双相邻边重测。所有GL4/8短弦从同一非线性位置重求导，旧直线全时多项式界不迁新弧。
 
 ## 持续工作
 
