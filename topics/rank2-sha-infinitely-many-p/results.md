@@ -119,3 +119,5 @@
 已证明：无新增split圈的完整原点混合Hessian Hℓ=−Σνℓgw直接降为b(Yℓ)+kZ并给原非退化CT；真平面cubic Qℓ满足(h−1)Qℓ=−2c₂Z、(t−1)²Qℓ=2Yℓ，任意点解(h−1)m=Z的二阶WC读数均−Yℓ/c₂。 [完整证明](results/R1084-the-original-mixed-heegner-hessians-and-the-exact-cubic-obstruction.md)。
 
 已证明：真中性点NP=Z给唯一相对H¹生成元a=(u−1)P；Kst=Q*+Q_C，交π²Q_C，全部指数p²由同一physical C点补足。沿Hν真点范数为π³Q_C，不变/范数商O/π³。 [完整证明](results/R1084-the-physical-neutral-point-generates-the-entire-mixed-saturation-and-neutral-norm.md)。
+
+已证明（候选整格相容性）：指定R、NH F/p及Z/p+NH F²/(2p)黏合格同时实现两条正负链、每过中性域平面指定cap、旧双norm核指数p²及nu剪切；这是明确候选格计算，未识别为实际M_D。 [完整证明](results/R1084-integral-model-for-simultaneous-neutral-capitulation-and-two-old-norms.md)。

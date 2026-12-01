@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:36:27 UTC，main abb1dae4e289f3f2a475a038c152be6a269a1e23。
-私库：2026-12-01 00:37:04 UTC，main 5c0abed4754226d9aeaeb4b61f2ef51d556022bf。
+公开：2026-12-01 00:37:16 UTC，main 6f5324909676e245b0b67b1bdee261e19fabeeba。
+私库：2026-12-01 00:37:20 UTC，main 00252222d24f184d9a4068cdac64caf69bb90d0f。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -57,3 +57,5 @@ E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固�
 - 已证[原混合Hessian与确切cubic读数](results/R1084-the-original-mixed-heegner-hessians-and-the-exact-cubic-obstruction.md)：未加split圈的Hℓ直接给b(Yℓ)+kZ；H_(ℓ+aν)=Hℓ−2ac₂Z。真Qℓ三次矩的惯性差为−2c₂Z，任意点解(h−1)m=Z在C的二阶WC值固定非零，仍不构成第三Sha层。
 
 - 已证[真中性点补全全部混合饱和](results/R1084-the-physical-neutral-point-generates-the-entire-mixed-saturation-and-neutral-norm.md)：a=(u−1)P生成H¹(u,Kst)，其在全M_D为实际coboundary；Kst=Q*+Q_C、交π²Q_C。真N_Hν Kst=π³Q_C，quotient O/π³为点范数商，非faithful Sha第三层。
+
+- 已证[同一候选整格的全部相容性检验](results/R1084-integral-model-for-simultaneous-neutral-capitulation-and-two-old-norms.md)：两条真实形式的负→正cocycle、逐平面指定cap、双旧norm核商O/π²及新增轴norm可同时发生；仅指定格模型，未冒充真实M_D。继续寻找模型之外原始算术约束。
