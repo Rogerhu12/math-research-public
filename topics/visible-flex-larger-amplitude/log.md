@@ -647,3 +647,9 @@ Run163独立行政完整delivery12702B/Git7ac1f61155463290a8a4aadfcab531c303d328
 原S=A1 ab0349d391b7007facf9c58a3c7d96ca6a8e3343、O e60877cbff16c65cc24cad2903319a8ec06de575、原root46608349857不变。十件完整A2只改GET传播重读/整ZIP只读取回/完整子树census，并从真实unit2 raw/snapshot恢复真正当前ledger、完整父binding和失败exception；不以旧unit1 ledger代替。旧executor20542B及science workflow11546B逐字不变；256盒单元与原算法保持。main新请求INACTIVE；实际A2只能取本条已成功推送commit，再新建control-a2与request-only续接分支。POST只一次，全部unit2科学不重跑。
 
 本条公共Actions真实CLI pull于2026-12-01T13:06:54.678102+00:00至60c01942f5c5f60381f375fc354f74fedcbaf0ed后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## NAV210 — Astra-larger-e4e2a2bf-20261126
+
+open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc17d97c917；仅压导航到当前实际责任，全部旧结论范围、原失败/未知/prepared/真父、根15退件算账与更早全文链继续。没有删除科学输入或原件。root本机环境已恢复，12:35:55真实pull至e5f2f1e4d7b7178bc0c5f290cd64687aec58f2a5后立即核HEAD及origin/main双README未变；API不冒pull。
+
+本条公共Actions真实CLI pull于2026-12-01T13:06:59.640961+00:00至a3082b5003d74d56ed3424229675ed5da7918225后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

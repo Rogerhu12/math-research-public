@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T13:06:54.678102+00:00在公共Actions临时partial sparse clone真实git pull --rebase至60c01942f5c5f60381f375fc354f74fedcbaf0ed；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T13:06:59.640961+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a3082b5003d74d56ed3424229675ed5da7918225；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -12,7 +12,7 @@ root于2026-12-01T13:06:54.678102+00:00在公共Actions临时partial sparse clon
 
 同一连通闭C²嵌入族、全t强C²、一个固定SPD g；D=diam整F0，含反射E(3)商后的δmat≥.2D且δE>0，材料滑移计入；全t reach≥.1D、全域relative Gram≤1e−6。同g/参数/全t真实精化，误差持续下降至原solver或机器容差，多个真实整mesh。作者a6af41f5已删H/δhold。固定人为误差floor、换输入精化、有限样本或局部曲率均不能代替全标准。
 
-[本次导航整理前的完整HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/7fe79d1b0def10b206666c2c1c0ce679d5643605/topics/visible-flex-larger-amplitude/HANDOFF.md)（9447B；Gite7068ce0db7574ffdc7bb1b446ac46a3966977dd）逐字保R1217–1263全部原范围、实际pull、148–158完整markers、未返/prepared/真实父责任和更早完整历史链；[当前open](open.md)与[完整结果索引](results/INDEX-after-R874.md)继续逐项推进。这里只压导航，原证明、源参和受保护原件均原位。
+[整理前完整HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/e76dd04b84fc4e2d76cee63557516fc17d97c917/topics/visible-flex-larger-amplitude/HANDOFF.md)（9391B；Git23f50faf9f2e9543b2b7d6033eec506798d62f43）及[整理前完整open](https://github.com/Rogerhu12/math-research-public/blob/e76dd04b84fc4e2d76cee63557516fc17d97c917/topics/visible-flex-larger-amplitude/open.md)逐字保全部旧结论范围、真父、未知/prepared责任、实际pull及更早历史链。这里只压导航；[当前open](open.md)和[完整索引](results/INDEX-after-R874.md)继续，原证明/源参/受保护原件均原位。
 
 ## 当前研究
 
@@ -80,9 +80,9 @@ root于2026-12-01T13:06:54.678102+00:00在公共Actions临时partial sparse clon
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 3d73d0aace29638e1154aee1702cf11874e5b368
 
-- **R1255/Run161。** 真四阶world-germ及三科学件、修正确request路径的十行政158927B已在位；264列/23496系数、三精度及32256全盒×98方向不减。159尚无F3，161 INACTIVE；保全部原父/三S/A/O。见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
+- **Run161。** 原科学/十行政完整在位，264列/23496系数、三精度及32256×98全预算不减。等159真F3，INACTIVE；保原三S/A/O及真父。[合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
-- **根15退件。** 194退125/132/135净325877B（导航另扣）保留；205已实际逐件普通CLI退38/40/41，毛184107−完整recipe99286−actual receipt8387＝净76434B，导航另2283B，实际topic减74151B。旧收益不重计；完整源参/独立输入/历史身份全保，见三份原位actual receipt。
+- **根15。** 194净325877B与205实际退38/40/41分立；205毛184107−recipe99286−receipt8387=76434B，导航另2283、实topic减74151B。原源参/独立输入/历史身份及完整actual receipt全保，旧收益不重计。
 
 
 
@@ -102,9 +102,9 @@ root于2026-12-01T13:06:54.678102+00:00在公共Actions临时partial sparse clon
 
 <!--run162-original-audit-layout-->162 [original full audit with explicit layout repair](notes/run162-original-audit-layout-46620596408.json) actual dual-README pull 45f8f82df1f4b2d1aead7702668a204835dcec61
 
-- **R1260/1262/1263/1264/1265。** 已付整纵环period/面积与剪切实减、等面积conformal µ、定曲率torsion归约、单时间频率刚性及有限椭圆物理改形；各范围与未付项保在[整理前完整HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/b4a6264f363f2604a9ad444a0188eb89ba1cd639/topics/visible-flex-larger-amplitude/HANDOFF.md)（9488B；Git480b5003c7969f191def567b6b1851a11a9cfd8a）及各完整证明。一般非线性全bank/µ=1仍欠；不重复已登记结论。
+- **R1260–1268。** 整纵period/面积/剪切、conformal µ、定曲率torsion、单频刚性、有限椭圆步、四共g bands、η钟/quarter、固定B厚管与平面ppm近刚性均已登记，原常数和限定范围见上列完整历史及各证明。一般全bank/common g仍欠；不重复已付结论。
 
-- **R1261/1266/1267/1268。** 已付四实际非平共g bands、修正η钟及完整三维quarter数据、固定B=1/256厚管、两横行精确平面类的ppm近刚性；原范围/常数/未付项见[本次前全文](https://github.com/Rogerhu12/math-research-public/blob/13766b0e6648feac4d3330877afde2025cc632dc/topics/visible-flex-larger-amplitude/HANDOFF.md)和各独立完整证明。whole bank共同g仍欠，不重做。
+
 
 
 
@@ -124,14 +124,14 @@ root于2026-12-01T13:06:54.678102+00:00在公共Actions临时partial sparse clon
 
 
 
-- **续接207。** 全部205/206历史、原父与受保护职责见[checkpoint207](https://github.com/Rogerhu12/math-research-public/blob/1e9b2025d2716822d2108b4c31a360e9f4725eb7/.github/publication/visible-larger/session-checkpoint207.json)。207实际科学S=ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e；两次NFF均即时真pull/rebase后已推成功。
+- **续接209/本机恢复。** [checkpoint209](https://github.com/Rogerhu12/math-research-public/blob/751dd902a44f1fd6aeca6412b5dc03bb6ca84d83/.github/publication/visible-larger/session-checkpoint209.json)保208/207与所有早期父链。209六条普通CLI已全部推；本机新partial clone于12:35:55 UTC真pull至e5f2f1e4d7b7178bc0c5f290cd64687aec58f2a5后双README均未变。
 
-- **R1269。** 三唯一平移控制使完整非平空间截圈精确闭合、横长ρ且r(0)+r(π)=0；小域保持嵌入和p>.95，四quarter含真affine anchor，释放两个高角频物理函数。六低period约束保留，whole bank共同g、旧reserve/全管仍欠。[证明](results/R1269-exact-spatial-transverse-closure-from-three-unique-translation-controls-and-the-full-bank-interface.md)。
+- **R1269。** 三唯一平移控制精确闭非平截圈，横长ρ、两标均值及p>.95小域已付；两个高频物理函数打开，六低period、whole bank/common g与全管仍欠。[证明](results/R1269-exact-spatial-transverse-closure-from-three-unique-translation-controls-and-the-full-bank-interface.md)。
 
 - **Run163。** 科学S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e；真实双period三Cartesian全有限字/八点/19200初始词，12×D1–3、F1–3及33/65/17/5原预算全保。[合同](computations/run163-periodic-torus-joint-frozen-metric.md)。11行政件151087B现独立登记，main首启INACTIVE；接实际A/control/单次CLI首派，尚无科学run或达标。
 
-- **R1270。** 真候选曲率Kr<1时，短材料路<π/K或弦>2r与embedding/reach>r等价；弱界亦付。稠密方向wrap图给真实全变g距离的统一上逼近，严格全时余量保证有限证书终止；绑定163全有限字/初始改形/二jet，尚非其达标证书。[完整证明](results/R1270-a-strict-two-test-characterization-of-thickness-and-a-terminating-path-graph-certificate-for-the-frozen-run163-torus.md)。
+- **R1270。** 真Kr<1下两门与嵌入/reach>r严格/弱等价；全变metric路径图上逼近及严格全时余量给有限终止。绑定163完整有限字/二jet，非其已达标。[证明](results/R1270-a-strict-two-test-characterization-of-thickness-and-a-terminating-path-graph-certificate-for-the-frozen-run163-torus.md)。
 
-- **R1271。** 真有限163每v片六函数、90反对称moment精确消完整横圈，只剩u一维Arb全覆盖严包；保初始/动warp、八基数和全F3绑定。[证明](results/R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md)及独立后验已登记，未跑或称有实际体积差；两嵌入的绝对体积区间分离才给δE>0。
+- **R1271。** 163全横圈六基/90moment精消，余u用Arb全覆盖；仅两实际嵌入的绝对体积区间分离才给δE>0。未跑或有实际体积结论。[证明](results/R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md)。
 
 <!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 3d4b33aeebfb938dcd712a1ea930e75101317a95
