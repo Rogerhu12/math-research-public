@@ -1,0 +1,31 @@
+{
+  "number": 4248,
+  "message": "ISP prove rho separation and full finite recovery on exact first-translation-zero strict-sum-two p0 layer",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4248 strictsum2准确p0全RNC一次头零层付ρ−ν；再取真实a1=0，五位置/ρ≤2916，给定自由τ的物理Artin纤维≤17496；规定a1^N位置≤13122N^4，未称空，余a1/全28相容开。4247一般311准确p0付S2/半权/Y/ell/五Gram/Phi及两A位置头，全25/高P/N开。4243整I+(𝒟,ell)闭，整𝒟0只付ell，V等不迁；其余图/算子桥开，成功/冻尾不播。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4246严格总和二",
+      "**4248严格总和二准确p0的共同RNC一次头零层付ρ−ν，真实a1=0面完整有限恢复；其余原图仍开。** [完整680行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-common-RNC-head-rho-separation-and-first-translation-zero-finite-recovery.md)由实际rest三点Hankel determinant的旧单位与整方向四Hankel原来源，给(ρ−ν)#=DH/PH，不反DH。保V1=a1·1+b1U及全部定义误差，fi=h(ξi)/k(ξi)使ρ−ρ*=3a1/2+原源；H_i=h−fi k的四次头−2k3已付，除实际i后首一三次给整六排序/rest点，接4246完整位置核得五位置与ρ≤2916。幅度/权只添整v二次；j2按实际查询系数直接恢复，原P6以旧k3³一次恢复χ，再添η³=χ，给定自由τ的Artin物理纤维≤17496；全部28源/FbarZ、PN/mean、自项/原尺度仍同点，非空性未证。规定a1^N另以正幂给位置≤13122N^4，不把厚面当a1=0。原无穷端、全根/nil均保。4246的基础(w,ν)≤243/实际i后≤486、4245全图首一QZ/χ一次/28真实余式及Z倍56列、4244纯位置必要曲线/48/144继续有效；方向普通1不作实际RNC空性，余式两系数不得拆零。4241整三低头厚面闭；接着处理a1未定及原高P/H/四mean/位置的共同相容，所有成功/冻结输入不播。"
+    ]
+  ],
+  "indexEntry": "- **4248. 已证明：strictsum2准确p0共同RNC一次头零层的ρ分离及真实a1=0有限恢复。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-common-RNC-head-rho-separation-and-first-translation-zero-finite-recovery.md)：原rest Hankel与方向四Hankel给ρ−ν普通逆；a1=0时ρ一次及首一rest三次恢复全部五位置≤2916，权/幅度整v二次、实际P6一次χ、整η三次给τ之Artin物理纤维≤17496。规定a1^N另有位置≤13122N^4，全原28源/尺度/nil保；未证空性或其余a1层有限。纯手，无新执行。",
+  "logLines": [
+    "4248完整680行登记：原Hankel determinant有限差付ρ−ν；在真实a1=0整面，保全部查询误差、完整eps_f项，恢复ρ及真首一rest三次，五位置≤2916。",
+    "规范幅度/权仅v二次，j2从实际查询恢复、P6一次χ、η整三次，给定τ的Artin物理纤维≤17496；a1^N另给13122N^4位置界，原28/FbarZ/PN/mean/全根nil保，非空性未证。",
+    "0新数学执行；继续a1未定原低H/四mean与共同相容，不复播冻结输入。推送前actual pull/两README差异检查及NFF循环按根规矩，精确已读提交写H。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-common-RNC-head-rho-separation-and-first-translation-zero-finite-recovery.md",
+      "localSource": "/tmp/isp-8542-native-drafts-20261201/geometry-pzero-rho-separation-a1zero-finite-recovery-8542.md",
+      "sha256": "940f00fa019fd080a848d6012e7400c95c5c97e91e310555b651520727da910a",
+      "bytes": 20424,
+      "gitBlob": "0b194b04e817516b93cac9265ffe626e4698aa9f"
+    }
+  ]
+}

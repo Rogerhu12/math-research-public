@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4248. 已证明：strictsum2准确p0共同RNC一次头零层的ρ分离及真实a1=0有限恢复。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-common-RNC-head-rho-separation-and-first-translation-zero-finite-recovery.md)：原rest Hankel与方向四Hankel给ρ−ν普通逆；a1=0时ρ一次及首一rest三次恢复全部五位置≤2916，权/幅度整v二次、实际P6一次χ、整η三次给τ之Artin物理纤维≤17496。规定a1^N另有位置≤13122N^4，全原28源/尺度/nil保；未证空性或其余a1层有限。纯手，无新执行。
+
 - **4247. 已证明：整个准确p0的五Gram单位与真实法向位置付款。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-five-Gram-unit-two-position-head-pairs-and-full-normal-quadratic-bridge.md)：原F−m与完整N2支付S2/半权/Y/ell/B−F/C−F，detGpr=−4δ²VL Y/(κ²m²)及所有原费用；真实cof(U)/Cauchy–Binet付Phi和两A各两个线性位置头，实际六框给五条高K二次与第六系数单位。原查询尺度/germ、P16/N11/五mean/全25保；仅p0，不称有限/空。纯手，冻结4233/4215不播。
 
 - **4246. 已证明：strictsum2准确p0全RNC一次头零层的有限位置核心。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-RNC-linear-head-zero-finite-marked-and-active-position-core.md)：整虚二次ζ的RNC递推、四Hankel旧普通1及原primitive对支付d1/ξ/g；整S6的两三次结式R非零、deg≤81，ν首一三次给≤243；方向ΔB普通逆及A递推再给实际i首一二次，明确位置≤486。两查询、所有根/nil与原费用保，ρ/rest/权/尺度未计；未称空性或全p0有限。纯手，无新数学执行。
