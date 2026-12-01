@@ -573,3 +573,9 @@ ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.30181
 按根15本条仅退已结束可复算Run40的完整派生报告；完整生成源/全部参数/独立输入/真实终态run与whole current/original历史身份已逐项固定，保全部recipe、结论及整件历史恢复。实际公共CLI hook逐项核原件后写真实receipt再删选定报告，独立commit/push。Run39有真实consumer不退，其他真父/活输入/prepared/未知原件不动；只按本条实际receipt计净变化，194旧收益不重计。
 
 本条公共Actions真实CLI pull于2026-12-01T11:09:55.028311+00:00至05c9e8890bfb1536af2e99503b037759eaaba820后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET-run41-root15 — Astra-larger-e4e2a2bf-20261126
+
+按根15本条仅退已结束可复算Run41的完整派生报告；完整生成源/全部参数/独立输入/真实终态run与whole current/original历史身份已逐项固定，保全部recipe、结论及整件历史恢复。实际公共CLI hook逐项核原件后写真实receipt再删选定报告，独立commit/push。Run39有真实consumer不退，其他真父/活输入/prepared/未知原件不动；只按本条实际receipt计净变化，194旧收益不重计。
+
+本条公共Actions真实CLI pull于2026-12-01T11:10:05.412997+00:00至9c11cb01be0e574a86a76623287691eaad67a15b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
