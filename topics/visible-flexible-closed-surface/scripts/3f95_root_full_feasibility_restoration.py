@@ -158,6 +158,8 @@ def main(C):
     p.add_argument('--exchange-radial',type=int,default=43)
     p.add_argument('--exchange-angles',type=int,default=115)
     p.add_argument('--exchange-phases',type=int,default=15)
+    p.add_argument('--additional-fit',nargs=3,type=int,action='append',default=[],
+                   metavar=('RADIAL','ANGLES','PHASES'))
     o=p.parse_args()
     if not (o.material_floor>.05*o.diameter_search and o.material_headroom>=0 and
             0<o.curvature_search<1/(.1*o.diameter_search) and 0<o.offset_search<2):
@@ -188,6 +190,10 @@ def main(C):
     if o.include_independent_fit:
         grids.append(R.B.Grid(s,o.exchange_radial,o.exchange_angles,o.exchange_phases,
                             .137,'restore-former-independent'))
+    for index,(nr,nu,nt) in enumerate(o.additional_fit):
+        if min(nr,nu,nt)<2:
+            raise ValueError('additional full material grids need positive resolution')
+        grids.append(R.B.Grid(s,nr,nu,nt,.137,'restore-additional-'+str(index)))
     rows=[g.evaluate(c) for g in grids]
     mat=s.material(c)
     archive=R.save(o.out/'field-0.npz',s,c)
