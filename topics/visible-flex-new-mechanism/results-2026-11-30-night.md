@@ -564,3 +564,5 @@
 - [B0两完整端的同g新入口](scripts/r940b_change_both_observed_B0_endpoint_images_on_their_original_material_metric.py)：真实volume后态接续，KD退化仅影响伙伴提案，不放松实际几何门。
 
 - [H112八实际整球态的同时材料/时间方向](results/R935-simultaneous-spatial-and-temporal-material-directions-on-eight-returned-octic-spheres.md)：同g自由/保护分支及严格同形D加密，保护初端误差下限明确。
+
+- [H106附近三个完整四阶弯曲jet](results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md)：一条共同新解析母线、三个不同冻结g，完整全局range与短载真像差；宏有限族仍开。

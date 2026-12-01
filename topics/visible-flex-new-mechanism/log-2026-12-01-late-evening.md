@@ -532,3 +532,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 <!-- reviewed-publication-key: r935-eight-real-spherical-states-with-simultaneous-material-and-time-controls -->
 
 六件已作一次root完整审查：三个新源2a571807/2bb9ac22/3e955dc9、cfg9670cade、WFb4aeaccc与说明ccf977619；关键原正核/历史双序/细切奇异值接口和有向End/box已核。全XYZ响应跨所有原材料列，以真正当前极值的Riesz代表合三Bernstein时控；native0全列为0、protected native1 leg0整控为0且两腿原一阶保留，clock在中点C²拼接。直径pair覆盖全初S²×S²，每child只取真正父上界，End.position已外舍入在2^-42格，整数转换不缩区间；保原有向下界的绝对距离再对新D归一。物理F0固定可能留下非零原g误差下限，文档已显式加入，不用D细分冒称改形。两个新job绑定H108八真实[5,6,5,6]、两官档/独占费/源祖g和全部旧父，没有重跑原源。本次无新科学返回。
+
+
+## 2026-12-01 — H106邻近输入的三个全局正则四阶混合弯曲
+
+<!-- reviewed-publication-key: r935-three-complete-fourth-order-mixed-jets-near-the-actual-double-meridian -->
+
+新完整证明直接写results，无新科学数值或重跑。root全文独立核HF指数尾的独立性及有限参数IFT、12even逆/七quartic系数连续性、原三个有向resultantface/B/s严格裕量的持续。极点图解析strain的cofactor Hessian方程以CK给局部particular，cutoff后圆柱每k的二阶range完整；k0两原函数与k1 b''=0的平移/转动尾均无额外积分障碍，k≥2至多一复缺陷由非零闭cofactor完全刻画。奇三阶到43、偶四阶到58，故有限额外共振去除足够；所有selected3/13投影使用同一实际W2与各自q/g。原三模正ground的中心三阶体矩导保证短载独像差，包括反射商。仅formal四阶与O(t^5)，未偷称原octic无额外odd，未借H109极井reach，也未称有限等距族已成。

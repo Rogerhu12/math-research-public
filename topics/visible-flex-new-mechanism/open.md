@@ -76,6 +76,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H112八真态合动](results/R935-simultaneous-spatial-and-temporal-material-directions-on-eight-returned-octic-spheres.md)：原同g、全部材料旧字典Riesz列及三时控同时调整，恢复旧时点/双序伙伴并添真实邻域。protected锁实际F0时其e0若正会给全时残差下限；free两端可变。严格pair细分只改同一实体D证书、不计真步；全时有限标签浮hull非连续空间证明。
 
+- [H106邻近全四阶](results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md)：HF独立性保3/13并去k≤58其余共振，三个严格resultant根随小解析偶变持续；k0显式原函数、k1全刚体尾、k≥2一复Fredholm缺陷等于真cofactor，得到三个各自g的全W3/W4、O(t⁵)及短载独像差。未证明原octic全部odd逆、五阶兼容、收敛、宏幅或厚界；继续这些原义务。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
