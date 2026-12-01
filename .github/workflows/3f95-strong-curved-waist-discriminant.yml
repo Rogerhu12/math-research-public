@@ -94,6 +94,7 @@ jobs:
           env -u PRIVATE_READ_TOKEN python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
           python -m py_compile "$S/3f95_strong_waist_rich_curved_rotational_discriminant.py"
       - name: Reconstruct the three literal producers of the fixed waist metric
+        id: metric
         env:
           PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
         shell: bash
@@ -112,3 +113,11 @@ jobs:
           set -euo pipefail
           "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_rich_curved_rotational_discriminant.py" "$W/waist-design/field.npz" --rad 512 --arc 8192 --depth 9 --out "$W/discriminant.json"
           sha256sum "$W/discriminant.json"
+      - name: Solve the cooriented threefold physical circular Cauchy front on each actual curved wall
+        if: ${{ always() && steps.metric.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_rich_curved_nonaxis_cauchy.py" "$W/waist-design/field.npz" "$W/curved-cauchy" --start .023 --ends .08 .18 .33 --alpha .04 --modes 36 --angles 192 --spacing .0012 --step .00065
