@@ -22,9 +22,13 @@ def main():
     parser.add_argument('--basis-rotation-rate',type=float,choices=(1.,1.5))
     parser.add_argument('--grouped-normal',action='store_true')
     parser.add_argument('--compact-edge',action='store_true')
+    parser.add_argument('--discover-common-fixture',action='store_true')
     options,rest=parser.parse_known_args()
     sys.argv=[sys.argv[0],*rest]
-    grouped=options.grouped_normal or options.compact_edge
+    discovery=load('3f95_r262_discover_common_metric') if options.discover_common_fixture else None
+    if discovery and (not require_fixture or '--coorientation' in rest or '--component-coorientation' in rest):
+        raise ValueError('free initial metric fixture requires physical geometry without old-reference curvature cones')
+    grouped=options.grouped_normal or options.compact_edge or discovery is not None
     original=driver.module
     runtime={}
     def module(name):
@@ -39,14 +43,20 @@ def main():
             adapter.install(C,N,value)
             if options.basis_rotation_rate is not None:
                 load('3f95_r262_corotating_rate').install(C,value,options.basis_rotation_rate)
+            if discovery:
+                discovery.install(C,value)
             if grouped:
                 edge=load('3f95_r262_corotating_compact_edge') if options.compact_edge else None
-                load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture,compact_module=edge)
+                load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture and not discovery,compact_module=edge,phase_products=discovery)
             if require_fixture:
                 underlying=C.Contacts
                 class WithPhysicalCheck(underlying):
                     def __init__(self,gs,c,*args,**kwargs):
                         super().__init__(gs,c,*args,**kwargs)
+                        if discovery:
+                            C.R.emit('actual-free-initial-complete-metric-fixture',
+                                     **discovery.fixture(C,N,gs[0],c))
+                            return
                         C.R.emit('actual-corotating-all-couplings-fixture',
                                  **checks.run(C,N,gs[0],c))
                         if options.compact_edge:
