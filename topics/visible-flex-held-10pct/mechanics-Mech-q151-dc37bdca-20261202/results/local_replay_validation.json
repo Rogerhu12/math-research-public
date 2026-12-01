@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "validationDateUTC": "2026-12-01",
+  "source": {
+    "path": "scripts/local_replay.py",
+    "commit": "8dd3f8e9f936c6425f78694842134b89c34d824e",
+    "gitBlob": "eb57647c197a5c17de3c86d155022b7d3fe68fd6",
+    "sha256": "536af5a15a1bc4b8efd5bd9751c64c804daba302b57abb8db1c3a32ded8115da"
+  },
+  "scope": "Actual archive members were extracted as local predecessor files. This records input validation and source restoration only. No shell assembly, energy evaluation, numerical optimization or G4 integration was run.",
+  "otherChecks": [
+    {
+      "command": "python scripts/local_replay.py --help",
+      "exitCode": 0
+    },
+    {
+      "command": "python -m py_compile scripts/local_replay.py",
+      "exitCode": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "artifactId": 15536244446,
+      "artifactName": "q151-mechanics-reference-held-refinement-46729156350",
+      "runId": 46729156350,
+      "workflowHead": "28bfdb4044bf17c267d289e0dc313547d7271d15",
+      "zipBytes": 96931,
+      "zipSHA256": "5e98733a89bf7b1b6f851437be6f8b708000f772a44c28001f7eac2d92e78c03",
+      "githubArchiveDigest": "sha256:5e98733a89bf7b1b6f851437be6f8b708000f772a44c28001f7eac2d92e78c03",
+      "memberDirectory": "q151-output/reference-held-refinement",
+      "inputMemberSHA256": {
+        "B-clamped-K40.npz": "b50dafffe9f2f026ccf76984993743d00ddfc465ec4bd422be5dd1ae4c161e2b"
+      }
+    },
+    {
+      "artifactId": 15538386624,
+      "artifactName": "q151-mechanics-held-ultrafine-46720253136",
+      "runId": 46720253136,
+      "workflowHead": "56b95c3bd1989349f3b7f86a690c35db1058c21a",
+      "zipBytes": 245407,
+      "zipSHA256": "39860511516c97eb2b417e5a8b0a82e2e177ae46968d3e0e6fbd7972b2a60d07",
+      "githubArchiveDigest": "sha256:39860511516c97eb2b417e5a8b0a82e2e177ae46968d3e0e6fbd7972b2a60d07",
+      "memberDirectory": "q151-output/held-ultrafine",
+      "inputMemberSHA256": {
+        "heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe.json": "834f064bbca8319780b5095e06a9eb6b00987a16d5acfa07bfc187df4dbaf638",
+        "heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-45.npz": "0f2d2dcf2462878135934ed1be3cfac5a146e34625f260b11972487564e5c0f2",
+        "heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-90.npz": "6d8533044881483eae9e38add679ad8dfe7e18b962c0a6ce21f751e3c2e651d1",
+        "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json": "14668c1d446cd3b3d2108de99f9590fbcf0eb2179227531532ee2ae27dcf1489",
+        "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz": "d172753fd14dd280304e22a0c2b63b406d89e3adf612550994413a1dc9e909c8",
+        "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz": "3a8ee5060346a0b5a27be44debf70e0da707787519b8280750e0df7ea0ea1e12"
+      }
+    },
+    {
+      "artifactId": 15541145852,
+      "artifactName": "q151-mechanics-held-polish-K96-46743470285",
+      "runId": 46743470285,
+      "workflowHead": "d668f8874c7011b867d10476c495d52e560e0f06",
+      "zipBytes": 105061,
+      "zipSHA256": "d6ab1c89c10a7ff746e514639a871944295d8bee9b55d703d9a3d8a6866a4ae1",
+      "githubArchiveDigest": "sha256:d6ab1c89c10a7ff746e514639a871944295d8bee9b55d703d9a3d8a6866a4ae1",
+      "memberDirectory": "q151-output/held-polish-K96",
+      "inputMemberSHA256": {
+        "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json": "1a7664afdba0e923ddf104b24e0d29bde0ba97a2cfbdc8dd1a4e5c7bd39a893f",
+        "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz": "b7f1884ca177018575570ee08f43e6164cb83da9189ebe0a1248516c7f90c8ff",
+        "held_K96_G4.json": "4a564e294a8d151c5bc89066dc7a0075aa5b0f2df6eb3a92719dbc3158637c56"
+      }
+    },
+    {
+      "artifactId": 15542720801,
+      "artifactName": "q151-mechanics-reference-held-edge-46743339795",
+      "runId": 46743339795,
+      "workflowHead": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
+      "zipBytes": 69577,
+      "zipSHA256": "bf869c707a63488b13d879b8ab689dcf2a9a23c8d631bbfaf1d132f58124cc32",
+      "githubArchiveDigest": "sha256:bf869c707a63488b13d879b8ab689dcf2a9a23c8d631bbfaf1d132f58124cc32",
+      "memberDirectory": "q151-output/reference-held-edge",
+      "inputMemberSHA256": {
+        "C1-adjacent.json": "3fe36153a29858974d23e856758de9def4561604fb54dc0e06352868cbe76cc5",
+        "C1-K72.npz": "a007bf9218543783b22a7c50eb44cf06e344efd2de4d5176500ce92e6a4db06e",
+        "C1-G4-K40.json": "9565c8a013156367f739d0f3ea5f871efe224167b1b01b9e12538bb7cd7ed0e8",
+        "C1-G4-K56.json": "85dac788671d7fd10022113e015ed1a7b4d27927a87fc18cfd57f92a8969bbe5",
+        "C1-G4-K72.json": "070aa62b278ce201a38df9a5a4b9022c5e492376914464a4b535467810d42509"
+      }
+    },
+    {
+      "artifactId": 15544035672,
+      "artifactName": "q151-mechanics-held-d150-46743470377",
+      "runId": 46743470377,
+      "workflowHead": "d668f8874c7011b867d10476c495d52e560e0f06",
+      "zipBytes": 186779,
+      "zipSHA256": "2d2c072df4b193e79564c964f0e9110fc2b7cf92591978da831b67149f50eaff",
+      "githubArchiveDigest": "sha256:2d2c072df4b193e79564c964f0e9110fc2b7cf92591978da831b67149f50eaff",
+      "memberDirectory": "q151-output/held-d150",
+      "inputMemberSHA256": {
+        "D150-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json": "f534ab0b2e4f726e5425e06e905aa13c8f8b853caf511ce72f6f0b14d5876ccb",
+        "D150-K96-G4.json": "3a8c1f879ab152508c41e9d2cbccfd37fef33a1073113b118fa153adcb215bcc",
+        "D150-normalized-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz": "5103589f1fcfd9b637a7e5e9a77b9bab3a971a5657413b4eaa645dc10d6fbb75",
+        "D150-normalized-heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz": "45dab548430e530e3a378690c37717b021a3c09cf312cfe74b852021f32fcc3a"
+      }
+    },
+    {
+      "artifactId": 15545481658,
+      "artifactName": "q151-mechanics-held-edge-46746909125",
+      "runId": 46746909125,
+      "workflowHead": "7de3167b384a8c292fe685a4f79ae086aef22887",
+      "zipBytes": 126413,
+      "zipSHA256": "0aa4b44531b63de8f3419e099059e11f138804b73a57469442605140aea1f514",
+      "githubArchiveDigest": "sha256:0aa4b44531b63de8f3419e099059e11f138804b73a57469442605140aea1f514",
+      "memberDirectory": "q151-output/held-edge",
+      "inputMemberSHA256": {
+        "C1-controlled-comparison.json": "4bc0483e06373bf4095e3f3ac4f5584ed7c6982a130e45c0a270f844bbbab95d",
+        "C1-E24.npz": "f4155d292059f64da3cb2c444e8a178f993c0eac9b4ece94fc20fb571d84d823"
+      }
+    }
+  ],
+  "bCrossPublishedC2InputSHA256": {
+    "results/runs/46729156350/reference-held-refinement/G4-K104.json": "a813c9e444cb384f6cae5bc6b913ed9face90640090ed916fe2afaae227e3ecf",
+    "results/runs/46729156350/reference-held-refinement/G4-K32.json": "ccdfaec771b1f216d1f8400cf319da514bf0f4dfb2e565c7e3d910b8d8235775",
+    "results/runs/46729156350/reference-held-refinement/G4-K40.json": "6428fcf8a96aef2cc95a74dfb9f1daa9ec7b77d1b33e774a3fd27d146fc6d798",
+    "results/runs/46729156350/reference-held-refinement/G4-K56.json": "d959c342406e3d1381d7fe4350ede3340dd69a05754c2a8f6a4084eb71dee4e8",
+    "results/runs/46729156350/reference-held-refinement/G4-K72.json": "7c8830d07a29aeb4916aec7dcd4551b8fe74e777be6de58665812c0491fb76c4",
+    "results/runs/46729156350/reference-held-refinement/G4-K88.json": "ce6decb307ba7acac624a305a04b6c34513d18a6ba1f206fa147df631e930b63"
+  },
+  "checkOnlyInvocation": "python scripts/local_replay.py CASE --input INPUT --cache CACHE --out NEW_DIRECTORY [options] --check-only. Each INPUT is the memberDirectory of its inputArtifactId.",
+  "checkOnlyCases": [
+    {
+      "id": 1,
+      "case": "h-polish",
+      "inputArtifactId": 15538386624,
+      "options": [
+        "--K",
+        "80"
+      ],
+      "distinctHashedInputCount": 3,
+      "exitCode": 0,
+      "outputDirectoryCreated": false
+    },
+    {
+      "id": 2,
+      "case": "h-polish",
+      "inputArtifactId": 15538386624,
+      "options": [
+        "--K",
+        "96"
+      ],
+      "distinctHashedInputCount": 3,
+      "exitCode": 0,
+      "outputDirectoryCreated": false
+    },
+    {
+      "id": 3,
+      "case": "d-control",
+      "inputArtifactId": 15538386624,
+      "options": [],
+      "distinctHashedInputCount": 6,
+      "exitCode": 0,
+      "outputDirectoryCreated": false
+    },
+    {
+      "id": 4,
+      "case": "d45",
+      "inputArtifactId": 15544035672,
+      "options": [],
+      "distinctHashedInputCount": 3,
+      "exitCode": 0,
+      "outputDirectoryCreated": false
+    },
+    {
+      "id": 5,
+      "case": "controlled-edge",
+      "inputArtifactId": 15541145852,
+      "options": [
+        "--size",
+        "H150"
+      ],
+      "distinctHashedInputCount": 3,
+      "exitCode": 0,
+      "outputDirectoryCreated": false
+    },
+    {
+      "id": 6,
+      "case": "controlled-edge",
+      "inputArtifactId": 15544035672,
+      "options": [
+        "--size",
+        "D150"
+      ],
+      "distinctHashedInputCount": 3,
+      "exitCode": 0,
+      "outputDirectoryCreated": false
+    },
+    {
+      "id": 7,
+      "case": "controlled-trace",
+      "inputArtifactId": 15541145852,
+      "options": [
+        "--size",
+        "H150",
+        "--edge-input",
+        "E24_DIRECTORY"
+      ],
+      "distinctHashedInputCount": 5,
+      "exitCode": 0,
+      "outputDirectoryCreated": false,
+      "edgeInputArtifactId": 15545481658
+    },
+    {
+      "id": 8,
+      "case": "b-edge",
+      "inputArtifactId": 15536244446,
+      "options": [],
+      "distinctHashedInputCount": 1,
+      "exitCode": 0,
+      "outputDirectoryCreated": false
+    },
+    {
+      "id": 9,
+      "case": "b-cross",
+      "inputArtifactId": 15542720801,
+      "options": [],
+      "distinctHashedInputCount": 11,
+      "exitCode": 0,
+      "outputDirectoryCreated": false,
+      "additionalInputs": "Six tracked JSON files in bCrossPublishedC2InputSHA256."
+    }
+  ],
+  "frozenEntryRecoveryMethod": "Each unmodified numerical main was invoked with the local adapter installed. A sentinel intercepted the listed first numerical or subprocess entry point, raised immediately, and was observed exactly once. The case receipt identified actual local inputs as locally recomputed. The temporary private H/D cache contained empty geometry directory placeholders only for symlink setup. No real geometry load or solve was needed here.",
+  "frozenEntryRecoveries": [
+    {
+      "checkOnlyCaseId": 2,
+      "entryPoint": "run_h150_polish.main",
+      "interceptedBefore": "ReducedGrid.from_cache",
+      "observation": "H150 K96 local receipt was written. The private cache contained exactly two live symlinks to the 45 and 90 degree NPZ files.",
+      "passVerified": true
+    },
+    {
+      "checkOnlyCaseId": 3,
+      "entryPoint": "run_held_d150.main",
+      "interceptedBefore": "subprocess.run",
+      "observation": "The local loader completed. The private cache contained exactly four live symlinks to the unpolished H150 K80/K96 states before the original first solver child was launched.",
+      "passVerified": true
+    },
+    {
+      "checkOnlyCaseId": 4,
+      "entryPoint": "run_d150_45_refinement.main",
+      "interceptedBefore": "scale_factor",
+      "observation": "Original stage unpacked the local normalized D150 K96 state and the matching K96 45 degree reference metric row.",
+      "passVerified": true
+    },
+    {
+      "checkOnlyCaseId": 5,
+      "entryPoint": "run_controlled_edge.main",
+      "interceptedBefore": "Q151Geometry.from_cache",
+      "observation": "Reconstructed controlled-C2-source.json contained the 90 degree equilibrium row and the source-state SHA256.",
+      "passVerified": true
+    },
+    {
+      "checkOnlyCaseId": 7,
+      "entryPoint": "run_controlled_edge.main",
+      "interceptedBefore": "Q151Geometry.from_cache",
+      "observation": "E24 field and comparison were restored into the distinct output directory, provenance attached, then the matching C2 90 degree row and source-state digest written.",
+      "passVerified": true
+    },
+    {
+      "checkOnlyCaseId": 8,
+      "entryPoint": "refine_reference_clamps_edge.main",
+      "interceptedBefore": "solve",
+      "observation": "The predecessor argument supplied to the intercepted solve pointed to the actual B-clamped-K40.npz.",
+      "passVerified": true
+    },
+    {
+      "checkOnlyCaseId": 9,
+      "entryPoint": "crosscheck_reference_clamps_edge.main",
+      "interceptedBefore": "Q151Geometry.from_cache",
+      "observation": "Original main unpacked the source directory, accepted C1 chain, last state and provenance and selected the final level.",
+      "passVerified": true
+    }
+  ],
+  "coverageLimits": [
+    "The D150 variant of controlled-edge and K80 variant of h-polish were exercised in check-only mode. The frozen recovery-call checks for those numerical entry points used H150 and K96, respectively.",
+    "Controlled-trace was checked with the archived H150 E24 predecessor. A D150 trace solve was outside this validation."
+  ]
+}
