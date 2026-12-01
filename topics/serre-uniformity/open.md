@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原最低型的完整整格门
 
+[R1679](results/R1679-original-unquotiented-Abel-digit-and-single-rational-Hensel-scalar.md)在原I/pI未取商前核−3wF′与+3wF′准确相消，保literal β_src，得N=C̄_*⁻¹F([w₀])/p=N_T−b_src w₀D。一个原有理下一数字存在恰N^p−ND^(p−1)=0于Sym^p(I/pI)，所有whole共用同一Fp数字；D零仍须N零。双真输入给纯次与行列式混合槽，相关/一导零/两导零支全保；此iff仅到模p²I，未得实际障碍非零。
+
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；R1636已将全部低next-p列用同一actual分子和高Γ完整读取；这些有限输入在wholeΩ上的指定障碍非零仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 

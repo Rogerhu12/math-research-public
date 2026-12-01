@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：b6dbdd057462368a868fea3d13019db2b675cb85**（2026-12-01 04:37:28 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：7ef944da57461b8409ceb124dd564a0eac2045b7**（2026-12-01 04:38:17 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近04:03:49已完成；04:03原生重试仍无环境。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -42,6 +42,8 @@ R1666 同步实际Honda/level/Hodge付θ^(p+1)=1；正则整生成元与完整�
 
 ### O4：真实whole格与下一p障碍
 
+[R1679](results/R1679-original-unquotiented-Abel-digit-and-single-rational-Hensel-scalar.md)在原I/pI未取商前核−3wF′与+3wF′准确相消，保literal β_src，得N=C̄_*⁻¹F([w₀])/p=N_T−b_src w₀D。一个原有理下一数字存在恰N^p−ND^(p−1)=0于Sym^p(I/pI)，所有whole共用同一Fp数字；D零仍须N零。双真输入给纯次与行列式混合槽，相关/一导零/两导零支全保；此iff仅到模p²I，未得实际障碍非零。
+
 R1673 以实际θnorm和KΩ=ℓ_H消SS双极及Cartier共振，唯一ZΩ=Z₀(B)+b²Z₂(B)次数≤a−1/a−2，Y=BH(T)+(rZ′−b²Z)/(rA)。三CM固定pth歧义，SS的p阶原函数尾不删。完整C★/p+D★=τ(DT̃)/p−B★+A★(Z)，A★=−A₁⁻¹CT(Ψ/G)(3X∂X+1)Z，保j0及真ξ的i=k。参考/actual提升同步、I内整体除p、G★与共同导数均保。
 
 R1668 actual负whole测试及导数均减η★D_tail；全SS/三CM/∞ proper项保留。C⁰(GΩ)读指定整Hecke模p²，整体除p，无外系数σ。ambient G†给−y★/16单位但不在V_M，不可代whole。R1660真实第p-jet、R1651全有限cusp行、R1635–42全部低next-p/critical1/4/上尾及R1630整Θ检测沿前态。inactive、socle、I∩pR、原even-Hecke及共同导数不因可读而视为非零。
@@ -50,6 +52,6 @@ R1668 actual负whole测试及导数均减η★D_tail；全SS/三CM/∞ proper项
 
 O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j的o(√T)计数不代有限；四固定CM域不代全部无CM E/Q。所有pins沿归档/open/outcome保留。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗均DONE，不重跑扩扫。O2/O3保Euler/Bernoulli/调节子/Wieferich所有零支、p1019/K₂/K₈/3511/1093和h3/h4量词。O5 R907 artifact404不凭摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不可套非整EDS，JKP/Zhang立方CM排支已撤；Selmer/Sha或类群下界不自成矛盾。
 
-待复核/接续：R1679未商第一位与全格共同Fp数字、R1681原source的σ²下降已获独审，root逐条推；R1682真实靶商/原节点标记的整相位与有理y核待全文独审。global继续R1678的原全Fermat/真实Fourier来源，须接指定Ob。R1680旧稿因重叠R1420/R1625撤出发布队列，不重复本原质量或q下界；O2另追同固定点strong elliptic Wieferich的可消费条件。
+待复核/接续：R1679未商首位已推；R1681原source的σ²下降已获独审，root接着单推；R1682真实靶商/原节点标记的整相位与有理y核待全文独审。global继续R1678的原全Fermat/真实Fourier来源，须接指定Ob。R1680旧稿因重叠R1420/R1625撤出发布队列，不重复本原质量或q下界；O2另追同固定点strong elliptic Wieferich的可消费条件。
 
 最近真实Actions pull04:03:49，run46573004283/job142388473160，两README空差异已逐读；topic109709942字节、12995文件、无超限MD。下一次真实pull不晚于05:03:49（计划04:44）。原生04:03仍不可用，恢复即核未推763a73cf。每条结论独审单推，非快进立即合最新父头及规差再推到成功。持续工作，不等阶段回复。

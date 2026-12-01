@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **未商的原首位与整个真实格共用的有理数字**：[R1679](results/R1679-original-unquotiented-Abel-digit-and-single-rational-Hensel-scalar.md)在原I/pI未取商前核−3wF′与+3wF′准确相消，保literal β_src，得N=C̄_*⁻¹F([w₀])/p=N_T−b_src w₀D。一个原有理下一数字存在恰N^p−ND^(p−1)=0于Sym^p(I/pI)，所有whole共用同一Fp数字；D零仍须N零。双真输入给纯次与行列式混合槽，相关/一导零/两导零支全保；此iff仅到模p²I，未得实际障碍非零。
+
 - **实邻点的偶切触质量、本位预算与扭的平方自由核**：[R1677](results/R1677-original-real-CM-neighbour-mass-local-depth-and-squarefree-twist-kernel.md)在原β_F=0、同一有理R下，把全部形式邻位和本位放入同一高度预算：Σ_E t_q logq+(s−2)logp≪p^(4/3)。故扭D_F的平方自由核lograd≪p^(4/3)；实a0邻点的偶切触、实际R约化阶p质量为H₀(p)+O(p^(4/3))。非实两臂作为同式推论，复用R1625已付本原质量/q下界；固定L与变化局部扭分开，固定坏位、原N及p贡献全部处理。该必要条件未排β_F零。
 
 - **两个真实pure测试锁定原有理盘的Abel相位**：[R1676](results/R1676-original-two-pure-tests-and-residual-Honda-Abel-phase.md)对同一整积分选两个真实pure中心b、b(1−b³)，比较相邻单位槽，准确锁(β̄_src Ā◇³)^−1=−3A₁⁶及−C̄_*K̄◇=K_old∈Fp×。因此y=−3A₁⁶w；仅原有理盘w∈Zp才给y₀∈Fp，一般几何根不作下降。没有逐项认同两套Honda框，也未消去β_src真实首p、两period零支或原导数条件。
