@@ -109,6 +109,8 @@ B[能量文§5](results/R940B-energy-preserving-evolution-of-the-actual-closed-p
 
 H51首次run46559856947/job142344236957于02:17:22因几何Path类遮蔽pathlib.Path在argparse退出；0新科学、无官档、H50真38完整保留。仅将该类及一次构造改LoadedPath（mapfb4d8a74），配置revision触发原同g/同九载荷真实计算；不把程序失败当数学排除。
 
+[B实际有限宽法速](results/R940B-finite-width-normal-velocities-after-removing-the-two-shear-components.md)：沿已证全闭共形输运消两剪切后标量主符号为−2b(j,j)，j横于协向。显式W=a cos(kθ)n+sin(kθ)dX(aB)/k，B=2(S−HI)gradθ/|dθ|²，首变精确为−a cos(kθ)b(j,j)h+sin(kθ)sym∇(aB)/k；只有中心渐近不能删除宽支撑余项。实际K<0两方向供新全XYZ提案，有限s²dWᵀdW保留。仅C²母体用真两jet值拟另C²位置场并重读；各时五次窗拼一体，仍需全3Gram/双谱双球/幅同求。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
