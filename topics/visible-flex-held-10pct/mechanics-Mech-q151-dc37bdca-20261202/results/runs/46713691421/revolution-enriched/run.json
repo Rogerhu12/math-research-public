@@ -1,0 +1,14 @@
+{
+  "run_id": "46713691421",
+  "job": "revolution-enriched",
+  "source_sha": "5698e89dfe47e1263895e5d98c57f4ebf5b88e45",
+  "hashes": {
+    "revolution-free-fine-s28-u96-k8-m10-w0.05-P0-seed0-ANone-a0.npz": "18e7b6a979060ad8ee84b72f7b1c32ca5e31acabddb3e769989f03f701373ad8",
+    "revolution-free-fine-s28-u96-k32-m14-w0.05-P0-sym-seed0-ANone-a0.npz": "30d35dfbd58abe1aa3813dc3a5baec2e9e5698604af227e521684d71035f3fc6",
+    "revolution-free-fine-s28-u96-k8-m10-w0.05-P0-seed0-ANone-angles0.json": "bec3e9c47efe19e3eb1302386cde8d7dfa497fb0987de2d5bffc1b336825ce85",
+    "revolution-free-extra-s40-u128-k24-m14-w0.05-P0-sym-seed0-ANone-angles0.json": "5ceca5691a3ad8e88c54910bd7a0bd773a2b526974ed8521e44fbccdbff5c939",
+    "revolution-free-fine-s28-u96-k32-m14-w0.05-P0-sym-seed0-ANone-angles0.json": "a3a1e456b40b374b00021268c2d707994384ec9ffaa44de1e491548ab2671a43",
+    "revolution-free-extra-s40-u128-k24-m14-w0.05-P0-sym-seed0-ANone-a0.npz": "d3e3d5c98a73909af0e9fcebd29e58944bee4d1fee88ec94da4c34cf5ef3fc11"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
