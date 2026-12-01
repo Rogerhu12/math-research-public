@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:38:58 UTC，main a281e9881258a35accbc12573c8ee0b885e8f6ef。
-私库：2026-12-01 02:39:02 UTC，main 2c64d5e7d887c2a10954ad3234ae3c9f4ccbc833。
+公开：2026-12-01 02:39:14 UTC，main d7354bc6334279b63d4bbd09b751f097cf4725ba。
+私库：2026-12-01 02:39:18 UTC，main ac92cac3bd9208d8d2512f227a1640ab672d24bc。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -25,7 +25,7 @@
 固定E137:y²=x³−137²x，rank≥2已证。各proper/D4射线、负959属t_p及Z7、原H(0)=0/W=4H²、u1/H′整式全保旧档；χ137符号不同的射线不可混。原两CM包Λ=Λ₀^(4H′)、固定32角权最小2p−2、完整Hecke Tq=p^(2j)Rq与深导子消行、proper三杯均已证，但均未给指定H′非零。
 
 [真正角向导数](results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)在原完整q+1分支读Σkσ^k，保1+c；只加μp，不能假μ32仍剩余Fq²。[固定usual桥](results/R1082-fixed-elliptic-quotient-angular-derivative-and-usual-selmer-bound.md)非零c_q给整个Sha(E137/Q)[p∞]=0。
-[单个整阶](results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md)α_q∈kerN/(σ−1)kerN独立所有child起点；[全精度界](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)给任一p|ordα_q（p^j∥q+1，p^b∥ordα_q）即可rank2及p^(j−b)Sha[p∞]=0。覆盖split和inert研究p。**真正门是这些阶含无穷不同p**；否则整条q射线4Y=(σ−1)Z、NZ=0、cZ=σZ。generic微分、裸CM点、变化角色的L′非零均不替代原属Hall导数。geometry正在换最大CM域并核原同曲线usual桥，尚未给无限非零。
+[单个整阶](results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md)α_q∈kerN/(σ−1)kerN独立所有child起点；[全精度界](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)给任一p|ordα_q（p^j∥q+1，p^b∥ordα_q）即可rank2及p^(j−b)Sha[p∞]=0。覆盖split和inert研究p。**真正门是这些阶含无穷不同p**；否则整条q射线4Y=(σ−1)Z、NZ=0、cZ=σZ。generic微分、裸CM点、变化角色的L′非零均不替代原属Hall导数。[变化最大CM及Hilbert桥](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)已核：每p指数多域、2类恰p、双transversal保原属全Hall；任一指定xτ非零即可。完整原属Hall非零仍缺，当前集中查它，裸长Jordan段及generic微分不算。
 
 ## E389：原bad假设下，同一通常群的整格
 
@@ -50,3 +50,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 已证明：同M的旧负strict全restriction核及whole ordinary norm交都恰L=kµ⊕pΓ(维3)，已由p阶strict源实现；whole正ordinary norm交=J⊕D。M有真六维p辛直因子，但ν/真正p²根绝非任何usual norm。 [完整证明](results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)。
 
 已证明：原−959全属迹由一个固定tame模曲线到X0(32)的真map读出；满q标完整Σkσ^k的微分在每个physical p位/每个component皆有unit尖点系数。指定最大CM值仍待证不p除。 [完整证明](results/R1082-e137-integral-genus-map-and-the-primitive-differential-of-its-all-line-derivative.md)。
+
+已证明：每大p有≫2^(p/2)真不同最大CM域保137属标，2类恰p；任意p-primary classgroup的双B迹恢复原完整Hilbert导数，任一非零即fixed E137 usual Sha[p∞]=0。仍欠指定属Hall非零。 [完整证明](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)。

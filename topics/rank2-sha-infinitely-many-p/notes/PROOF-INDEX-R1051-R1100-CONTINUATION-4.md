@@ -369,3 +369,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同M的旧负strict全restriction核及whole ordinary norm交都恰L=kµ⊕pΓ(维3)，已由p阶strict源实现；whole正ordinary norm交=J⊕D。M有真六维p辛直因子，但ν/真正p²根绝非任何usual norm。 [完整证明](../results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)。
 
 已证明：原−959全属迹由一个固定tame模曲线到X0(32)的真map读出；满q标完整Σkσ^k的微分在每个physical p位/每个component皆有unit尖点系数。指定最大CM值仍待证不p除。 [完整证明](../results/R1082-e137-integral-genus-map-and-the-primitive-differential-of-its-all-line-derivative.md)。
+
+已证明：每大p有≫2^(p/2)真不同最大CM域保137属标，2类恰p；任意p-primary classgroup的双B迹恢复原完整Hilbert导数，任一非零即fixed E137 usual Sha[p∞]=0。仍欠指定属Hall非零。 [完整证明](../results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)。
