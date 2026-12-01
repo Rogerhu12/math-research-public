@@ -1,0 +1,16 @@
+{
+  "run_id": "46709564962",
+  "job": "phase-fine",
+  "source_sha": "330d45e32dd5148665a903919da37d2f45266dbc",
+  "hashes": {
+    "direct_q151_n512_g4.json": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757",
+    "harmonics_revolution_n512_g4.csv": "2f7f90f769b4f233ad893333d59d08101258f1e3e60253521d0caf71060caedb",
+    "phase_summary_n512_g4.json": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+    "phase_revolution_n512_g4.csv": "480ed2683abcf1fca69a461bc146748b6972fc132faa8ee2db46541b94e62eea",
+    "phase_q151_n512_g4.csv": "bc98b1a588a998f18849288eb805edc723bf4865e59b60c564ee5f4f4daa7bd9",
+    "direct_revolution_n512_g4.json": "e4945d9b9111dca6f27e3fc6373facb8659bc94db49b354952c299c0d40543fe",
+    "harmonics_q151_n512_g4.csv": "96cf0f6f9a1a7a4681ed7478f80e65bd190a93deb49d524743578c6480aa8081",
+    "thickness_n512_g4.json": "8255db8f7a515ddddeb6d39bd20477d75eadf68c1da873cf2e54f35c0c9878b5"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}

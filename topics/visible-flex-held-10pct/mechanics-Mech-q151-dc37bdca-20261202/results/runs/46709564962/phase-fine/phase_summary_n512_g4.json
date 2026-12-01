@@ -1,0 +1,36 @@
+{
+  "n_angle": 512,
+  "gauss_order_native": 4,
+  "scale_mm_per_model": 60.88067725470119,
+  "area_mm2": {
+    "q151": 85842.52356074266,
+    "revolution": 85842.52356072264
+  },
+  "max_sampled_metric_error": 2.7519308672218245e-07,
+  "models": {
+    "q151": {
+      "energy_max_J": 0.16874512124234298,
+      "energy_max_angle_deg": 90.0,
+      "torque_peak_Nm": 0.1675751615749422,
+      "torque_peak_angle_deg": 37.81089152251778,
+      "bending_torque_peak_Nm": 0.1675751499492856,
+      "membrane_torque_peak_Nm": 1.5017756663654524e-13,
+      "initial_stiffness_Nm_per_rad": 0.4634059630791805,
+      "phase_zero_energy_Nmm": -2.2054066529759064e-23,
+      "membrane_max_J": 1.4999349947978301e-13,
+      "bending_max_J": 0.168745121242193
+    },
+    "revolution": {
+      "energy_max_J": 0.047191834281951374,
+      "energy_max_angle_deg": 0.0,
+      "torque_peak_Nm": 8.421157039640606e-19,
+      "torque_peak_angle_deg": 56.852445514796074,
+      "bending_torque_peak_Nm": 8.421014846556382e-19,
+      "membrane_torque_peak_Nm": 2.129082742264461e-23,
+      "initial_stiffness_Nm_per_rad": -7.234401032784592e-19,
+      "phase_zero_energy_Nmm": 47.19183428195137,
+      "membrane_max_J": 4.496254126418104e-13,
+      "bending_max_J": 0.04719183428150175
+    }
+  }
+}
