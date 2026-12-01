@@ -1,0 +1,187 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registrationNumber": 4299,
+  "conclusionNumber": 4302,
+  "registrationMain": "7a0252e58d9496e20d51cb3a639efeeb490cb675",
+  "helperCommit": "8d17361bc5bf9322bbae44ddd8307c03d48db39a",
+  "helperTree": "66150f5b24fcc7e96dd6d3762f51160e990e1668",
+  "runId": 46751463851,
+  "jobId": 143020507933,
+  "runAttempt": 1,
+  "triggerUTC": "2026-12-01T21:40:23Z",
+  "actualPull": {
+    "started": "2026-12-01T21:49:01.361865+00:00",
+    "ended": "2026-12-01T21:49:02.104224+00:00",
+    "readHead": "e135110b99a429d0e7ad4433e04a5b2927fb3e2b",
+    "command": [
+      "git",
+      "pull",
+      "--rebase",
+      "origin",
+      "main"
+    ],
+    "readmes": [
+      {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "bytes": 11330,
+        "expected_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "path": "README.md",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+        "tracked_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "utc": "2026-12-01T21:49:02.106894+00:00"
+      },
+      {
+        "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "bytes": 5097,
+        "expected_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "path": "topics/invariant-subspace-problem/README.md",
+        "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed",
+        "tracked_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "utc": "2026-12-01T21:49:02.107914+00:00"
+      }
+    ]
+  },
+  "receipt": {
+    "diagnostics": [],
+    "end_utc": "2026-12-01T21:50:30.550024+00:00",
+    "launcher": {
+      "bytes": 15484,
+      "sha256": "545cdb49264e21423678178aa3baeb8be177c983225c32aa88f5bdca5d8bb78c"
+    },
+    "main": "e135110b99a429d0e7ad4433e04a5b2927fb3e2b",
+    "maximum_RSS_KiB": 156044,
+    "observed_protocol": [
+      "PHASE FULL_ORIGINAL_EIGHT_SOURCES_IN_QQ_U_K checks=34",
+      "PHASE EIGHT_NUMDEN_AND_ALL_POSITIVE_SUPPORT_SPLITS checks=119",
+      "NUMERATOR_DEGREES 10,18,23,19,21,14,15,15 supportDegree=20 maxStrip=1",
+      "PHASE BEGIN_TRACKED_QQ_DP_STANDARD_BASIS checks=120",
+      "STANDARD_BASIS_RETURNED rows=9 dimension=67",
+      "PHASE VERIFIED_BASIS_AND_PREDETERMINED_POWER checks=178",
+      "ALL_ACTUAL_EDGES_RETURNED edges=68 originalExponent=68",
+      "CERTIFICATE_HASH_AND_BYTES",
+      "TERMINAL MEMBER_FULL_EIGHT_ORDINARY_PARENT_DAG checks=258"
+    ],
+    "outer_killed": false,
+    "packages": {
+      "singular": "1:4.3.2-p10+ds-1.1build1",
+      "singular-ui": "1:4.3.2-p10+ds-1.1build1"
+    },
+    "payload_policy": "certificate only in runner /tmp, no artifact or repository upload",
+    "pid": 2925,
+    "process_attempt": 1,
+    "readmes": [
+      {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "bytes": 11330,
+        "expected_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "path": "README.md",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+        "tracked_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "utc": "2026-12-01T21:49:02.106894+00:00"
+      },
+      {
+        "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "bytes": 5097,
+        "expected_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "path": "topics/invariant-subspace-problem/README.md",
+        "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed",
+        "tracked_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "utc": "2026-12-01T21:49:02.107914+00:00"
+      }
+    ],
+    "registered": {
+      "engine": {
+        "blob": "840085da76ff66a7a4b10bd69c349259cb462bdc",
+        "bytes": 14136,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-ordinary-8542.sing",
+        "sha256": "ba68694d76f137420f730bff7e0d0c595078223dcace2336d424cfba8bd13e62"
+      },
+      "entry": {
+        "blob": "127e009300f22fb12ad8bff403beff49c41dce6e",
+        "bytes": 4679,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-entry-8542.py",
+        "sha256": "4a4717e5b538861097a573b2ecbc88da2e17bd75a1ce9c055f34df3fbb013eb5"
+      },
+      "input": {
+        "blob": "763e4fb998127563406d1042dabd6899777f0bc6",
+        "bytes": 1654,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-input-8542.json",
+        "sha256": "3194f5a7cc690b6ed0339736a7015cb706c41cd8cbe1ddf006d966d0cd289d1a"
+      },
+      "proof": {
+        "blob": "2d5475cdcaef0f795363ebef312cf1b8ad159265",
+        "bytes": 15671,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-ordinary-input-proof-8542.md",
+        "sha256": "b62a75fa765504bc726ceb8e2ad58dff5eac161f234ae5e44c8bdb8224b77542"
+      }
+    },
+    "rejection": null,
+    "returncode": 0,
+    "schema": "R150-single-half-C-eight-one-child-receipt-v1",
+    "start_utc": "2026-12-01T21:49:02.140036+00:00",
+    "stderr_excerpt": "",
+    "stdin_bytes": 1654,
+    "stdin_close_succeeded": true,
+    "stdin_error": null,
+    "stdin_write_returned": 1654,
+    "stream_cap": 65536,
+    "stream_cap_exceeded": false,
+    "streams": {
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 1050,
+        "sha256": "f457ce5d4ad5e1530ea1ddc9c0a86b300e41d181063df5c6c1cec80c5ba6425a"
+      }
+    },
+    "system_seconds": 0.32958299999999996,
+    "terminal": {
+      "actual_edges": 68,
+      "basis_rows": 9,
+      "certificate_bytes": 242495021,
+      "certificate_sha256": "677b9d2c1790a829452113e7620bc864adad49753c594740bcd695f2a7db8bf7",
+      "checks": 258,
+      "degrees": [
+        10,
+        18,
+        23,
+        19,
+        21,
+        14,
+        15,
+        15
+      ],
+      "max_strip": 1,
+      "ordinary_dimension": 67,
+      "original_power": 68,
+      "outcome": "MEMBER_FULL_EIGHT_ORDINARY_PARENT_DAG",
+      "phases": [
+        {
+          "checks": 34,
+          "phase": "FULL_ORIGINAL_EIGHT_SOURCES_IN_QQ_U_K"
+        },
+        {
+          "checks": 119,
+          "phase": "EIGHT_NUMDEN_AND_ALL_POSITIVE_SUPPORT_SPLITS"
+        },
+        {
+          "checks": 120,
+          "phase": "BEGIN_TRACKED_QQ_DP_STANDARD_BASIS"
+        },
+        {
+          "checks": 178,
+          "phase": "VERIFIED_BASIS_AND_PREDETERMINED_POWER"
+        }
+      ],
+      "support_degree": 20
+    },
+    "user_seconds": 88.070035,
+    "wall_seconds": 88.41002421099998
+  },
+  "mathematicalExecutions": 1,
+  "replayAllowed": false,
+  "certificateUploaded": false,
+  "scope": "The full actual eight-parent supported member proof is complete on the registered J_C. Original ordinary 1 and B/C symmetry are given in conclusion 4302. This does not close general J_X or ordinary Hilbert ISP."
+}

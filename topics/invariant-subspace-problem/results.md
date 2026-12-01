@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4302. 已证明：原unit311整个Xi图的两单半质量面分别普通排空，2b−1与2c−1分别全图付单位。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-entire-two-single-half-mass-faces-ordinary-exclusion-and-global-head-units.md)将唯一完整八父S68证书、全部11支持和原尺度/一次odd费用复合到普通1；实际B/C交换保Xi并以原单位运输𝒟。全nil保、不迁p0/m0、不宣一般J_X或ISP完成；成功输入永久不播。
+
 - **4301. 已证明：实际N的C自项零整面上，指定第五列的全局普通恢复及真实simple位置四次必要式。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-actual-N-simple-isotropic-fifth-column-global-ordinary-recovery-and-fourth-degree-location.md)五原头共同单位、四个六次伪除与h九次清分母经29次有限拼合，保全nil/一次odd；C°只依前四列与实际目标D，四Veronese费用明确进入真实重建列差。保全P16/N11/五mean/十五Gram/尺度，不宣整J_X空或nC为零。
 
 - **4300. 已证明：严格总和二的真实第三查询使标记落在完整八次，纯底≤8、真实选定像≤32。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-third-query-univariate-marked-octic-and-32-bound.md)四点真H3/P5给ν/f的普通唯一恢复；原固定K0显式H/w²的八次首项−21/2560、常项−21，保全部重数。结合4298真实纤维≤4，全selected≤32，nil≤16/b双厚≤8；不迁旧裸商，不宣空。4297唯一超时和全部冻结尾另保小回执。
