@@ -653,3 +653,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1697](results/R1697-independent-prime-index-fixed-CM-twist-Hessian-height-and-two-Selmer-classes.md)在同一独立r,p、混合号原输入中，反向P_A亦不可有理p除。固定指数2的ERS有限性给原奇m_i；该位真实二次扭惯性迫假定除点还原到指定二挠，全部位使f_A(x(V_A))为有理立方。固定A的Hessian点落入[r]ZG非零，故高度≥r²hhat(G)，但固定曲线高度比较给O_d(1+r²/p²)，矛盾。两原非零类在同一分母二次域L的相反字符，得Sel_p(A^(D_A)/L)维≥2；仅按真实本位值进一步称严格或满有限空间，未把维数下界当完幂排除。
 - O1全文独审，root全文及ERS Theorem0.1原文终核。原奇重位、真正扭惯性、光滑二挠局参、固定Hessian及两个固定曲线的绝对高度各自付清；逆M的高度用1696已付原三根直接界定。两个素数各自大，无比值限制。
 - 同L的res-cor和相反字符给独立类；本位条件仍分别核，维数下界尚无相反上界。R1696已单推e5caade4d995f0f5f244c6117daffef98c735bd8。继续指定Selmer/global门及1698/99原CM核本位比较，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1699 完整CM总核的整奇恢复
+
+- [R1699](results/R1699-original-integral-odd-short-window-and-whole-CM-Artin-row.md)从同一半平移b↔s得到正/负奇多项式tV+Vrev、V+tVrev；t+1在q₆阶3且首单位，用整复合逆和二项式平移在模p²完整恢复两分子，仅需奇槽≤9m+4、9m−4。转置得到完整CM核的真实整ρ，不减companion或逐项/p；原总向量L_y=K(x₊J_CM L◦+x₋Σρ_NL_N)−p(x₊G★₊+x₋G★₋)L◦在共同根属pAλ，/p坐标恰负原两行，与R1692同一向量。其本位全局单位商非零仍待；浅支与两导零保留。
+- O1全文独审，root全文及R1607原尖回读；两个degree/阶数、无阶乘整左逆、完整ρ首p位、实际三个CM的唯一三倍及负楔号全部核清。两个本位呈示在同一pAλ中准确相等，不独立丢companion或GH。
+- R1697于非快进拒绝后按最新父连续重试，现已单推f293ffbf2a6a8ee417d4b89c4521f0f1643a7880；1698固定本位坐标仍在全文交审，1700原flex映射另作去重和算术核验。无数学程序。

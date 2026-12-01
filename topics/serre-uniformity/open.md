@@ -20,6 +20,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原最低型的完整整格门
 
+[R1699](results/R1699-original-integral-odd-short-window-and-whole-CM-Artin-row.md)从同一半平移b↔s得到正/负奇多项式tV+Vrev、V+tVrev；t+1在q₆阶3且首单位，用整复合逆和二项式平移在模p²完整恢复两分子，仅需奇槽≤9m+4、9m−4。转置得到完整CM核的真实整ρ，不减companion或逐项/p；原总向量L_y=K(x₊J_CM L◦+x₋Σρ_NL_N)−p(x₊G★₊+x₋G★₋)L◦在共同根属pAλ，/p坐标恰负原两行，与R1692同一向量。其本位全局单位商非零仍待；浅支与两导零保留。
+
 [R1693](results/R1693-original-low-degree-CM-pair-and-whole-CM-constant-term.md)原literal Hasse整分解A=bP̂(B)，真实两角色ν的唯一全域分子次数≤m、m−1，负角色在b=0无假极。两实际高权CM/theta与射线前驱共享e^K s(BX)^(4k−1)P̂^(2p−1)，各带C_K和b²C_ray。原全SS、无穷及三CM总测试准确为同一短CM常数项J；三支只抵一次3、dB=−dX给正号。只在原I的完整和内除p，N=−K◇J/p+G★，深支两列给指定楔(19)。所有GH/critical/尾、inactive与浅whole组合保留，低次数和可恢复不代指定核非零。
 
 [R1692](results/R1692-original-noncrystalline-local-predecessor-and-one-logarithmic-wedge-test.md)用固定权四 Weston/DFG 的全局有限群零及 BK 精确局部格，证真实原前驱的惰本位类不在晶体有限线。反圆分两层同向 λ 类群皆零，真实惰 Frobenius 由本位主元读出；含完整 companion 的原低权奇窗界12(p+1)。整个指定楔精确为−det(log vλ,log u′)/det(log vλ,log u◦′)，范数不除野层度，低 log 截至 a=(p+1)/3。尚须证明指定 u′ 出全局单位线；任意 finite 对偶单位不代这项。两导零、共同Fp数字及全部浅支保留。
