@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原全部节点首位与校准两whole的Cauchy读数**：[R1739](results/R1739-original-all-node-smoothing-and-calibrated-Cauchy-trace-for-the-two-whole-readers.md)给原Γ全部q²交点的真实首位：普通/尖为零，SS为μ/(D_s h_s)^(p+1)，完整V₄整帧和平滑厚度保真。全RR节点评价核仅kW，唯一相容式ΣC(z)/d_z=0；未减参考的总和3μ/(κ_E²δ_L)非零只是固定偏置。以真实conductor-p的完整P₀锁源Q全行，反图差是唯一Cauchy和w=Σ(n_i−n_i°)k_i，且ord_Qw≥p−1。源s_z∈p使实际准备之差至modp³可读，(8)将真节点权传到1699两whole首p；保G★、三CM、高尾、同一δ_H及D零支。尚未排指定N_y属于公共D线。
+
 - **原有理点指定Fourier两端、无共振逆与五层回消**：[R1738](results/R1738-original-rational-torsion-Fourier-slot-and-two-endpoint-linear-reader.md)将1736两实际有理点和锁到μ_(p+1)的第k槽：原χ(U)θ=u^(−k)，e=−q[u^k]P；完整第四Bell保一个上尾和2k、4k两折回端。S=(1+s)J²与T=S²通过次数低于共振的唯一线性逆精确相接，所有常数和整二项式保留。接回旧R1455同一Shabat母和R1313真实五层时，d₀1的I_-⁴准确贡献4δ²K₄/q，与左端K₄完全抵消；d₀≥2两者皆零。剩e0支的实际一臂h₁=(R/η)Σ_(j=k)^(a−1)[u^j]P为明确单位，未排K₄零，不把同一障碍绕回自身当新排除；继续原Γ的modp²/whole。
 
 - **同最大n的射影分点塔全劈商与完整Miller单位**：[R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：BFL全像给K_n=1+p^nM₂，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
