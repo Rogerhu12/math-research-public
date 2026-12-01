@@ -32,11 +32,11 @@
 
 普通谱只损固定c_p。split两single-rays真S²差在全部Fourier指标零增广，首阶Y u Uq²Gq；Gq保136/两32的固定层完整角加权neighbor和，原根倍数单位。inert q取inverse reference使上θνΛ固定，全raw trace去q+1分母，两p-Cartier及固定模给同一有限Fourier读数。one-sided目标Petersson/Katz的7/137/q质量和两删q Euler已付，γ增广是固定非零单位log；Gaussian原linear共同Cκ已付双向固定p估值界：固定f₂两测试、2/5/7/137真向量、star后各自ordinary根与∞因子全部核清；split首矩回返费用独立q/深度，不声称Cκ单位或单位部收敛。
 
-此前inert角壳的Hilbert基变、真实torus质量q²−1、全2/7/137及∞标记均已付；换H′=F√−137后真四次角系数可取e/φ(p^j)，角色精确q导、完整八次CM L根数+，但全角收缩未付。实际137反对称双torus与邻Gaussian球Salié、7球、2有限测试、两∞以及单固定l换嵌入的两球单位比已逐条证明，保双32框；原Π周期/指定identity仍欠。全部详细条件和证明链见[完整此前交接](HANDOFF-before-api-double-inert-kolyvagin-whole-usual-sha-20261201.md)，不重做。level32四分之一W trace整核f⊗f无需D；原奇CM与odd-Hecke fixed locus分离。
+旧inert/H′四次角、全2/7/137/∞局部测试、单固定l嵌入及level32四分之一整核均已付，但原Π周期/指定identity仍欠；[完整此前证明链](HANDOFF-before-api-true-two-neighbor-whittaker-scale-20261201.md)逐字保全部条件与档链，不重做。
 
 固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。原split另有单一H四次Katz全角精确式B0Kq=K0UqAq²，Uq=(5/q)乘真实Fricke/Artin单位（固定惰5质量已勘正，旧15/(2q)不再用）；原γ父属零及两删q Euler消净范数项。另原split壳真Gaussian共轭J=(3i+j)/4的四次角首项−2d7²可joint取单位，完整两新轴及其他所有角仍保，未付全角收缩。usual bad迫Aq∈X²O[C]，故B0Kq模(pa,X³)零。另已证真实固定K0≠0；raw周期、A⊗OF及2/7次isogeny全核，中心二矩归一后与原首矩平方同余pa，费用c_p=vK0−vB0现已核为0（除固定有限坏p）：原BDP/HT完整Γ与π幂及两CM标架逐项抵消。垂直变量另给精确pa倍范数余项；固定Pr的μ=0已核，可先局部化选平方根再回整格，完整恢复所有原角系数模pa，但不提供所需q非零。KS母原边界g=1/(tσs)，modp精确(1,p) Mellin槽；任意b可整有限Fourier换真低critical(2,1)输入，该全q槽非零仍欠。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
 
-新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。E1 rank0 relaxed β与E7负点联合选sameq，PT已迫原参考log/p导数W′为单位；完整Coleman二阶为固定单位×WγW′，保原a及全136/两32。完整双端raw trace已证：d(y)=d(a)−d(b)，原二阶=−Σd(a)d(b)B(g_a,g_b)，全行列Hecke迹0，无新增q+1分母。同一完整HT母的参考及γ两行已核，c_p=0给参考中心二矩单位；坏条件下真实两属陪集均为单位且同余modpa。指定原Wγ/两陪集之差非零仍欠。整diagonal两轨贡献必额外q+1；Norm37点可证明恰损a，不能靠切Euler消除，须读原非diagonal。原identity已无损转置K角→Gaussian角（负号）；full Gaussian输入系数为∂⁻¹F2,η⁻¹^[p] modpe，原137/两32不改，SS实际全局值仍欠。导28固定ξ的中心L已严格非零，同一有理nrd=q元可把双邻全标记送回GU+；该表示存在性不代原值非零。双q真Weil变换已逐所有z对归一Whittaker：紧模型N与Jacquet N/q恰抵消；原全局marked评值仍欠。
+新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。E1 rank0 relaxed β与E7负点联合选sameq，PT已迫原参考log/p导数W′为单位；完整Coleman二阶为固定单位×WγW′，保原a及全136/两32。完整双端raw trace已证：d(y)=d(a)−d(b)，原二阶=−Σd(a)d(b)B(g_a,g_b)，全行列Hecke迹0，无新增q+1分母。同一完整HT母的参考及γ两行已核，c_p=0给参考中心二矩单位；坏条件下真实两属陪集均为单位且同余modpa。指定原Wγ/两陪集之差非零仍欠。整diagonal两轨贡献必额外q+1；Norm37点可证明恰损a，不能靠切Euler消除，须读原非diagonal。原identity已无损转置K角→Gaussian角（负号）；full Gaussian输入系数为∂⁻¹F2,η⁻¹^[p] modpe，原137/两32不改，SS实际全局值仍欠。导28固定ξ的中心L已严格非零，同一有理nrd=q元可把双邻全标记送回GU+；该表示存在性不代原值非零。双q真Weil变换已逐所有z对归一Whittaker：紧模型N与Jacquet N/q恰抵消；原全局marked评值仍欠。移动Gaussian Cartan线已定整格，cη=m/((1−ε)(1−ε⁻¹))；原始对偶读真newvector两端digit差，经典Shimizu像保qN尺度。
 
 ## E389 与其他原门
 
@@ -44,8 +44,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-true-two-neighbor-whittaker-scale-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-exact-moving-cartan-integral-projector-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[true-two-neighbor-whittaker-scale](results/R1082-the-compact-norm-one-theta-integral-and-the-normalized-whittaker-scale-of-both-inert-neighbor-transforms.md)：双q真Schrödinger/Whittaker逐所有z已对上；紧模型两个N由球Jacquet N/q恰抵消，留下原完整本原Fourier张量。全局137周期取值仍未付。 正文167e2a9cd1180c35da7de40fe7c240ac0882fed5；执行端不可用期间依根8/17以Contents小文本发表。
+[exact-moving-cartan-integral-projector](results/R1082-the-exact-integral-cartan-projector-in-the-moving-gaussian-cuspidal-type.md)：移动Gaussian Cartan线整格已精确：cη=m/((1−ε)(1−ε⁻¹))，原始对偶在真newvector平移读两端digit差；经典Shimizu实际像含原始张量，qN尺度仍保。 正文ccf714f8056d483227dfc178f33b972400dba9eb；执行端不可用期间依根8/17以Contents小文本发表。
