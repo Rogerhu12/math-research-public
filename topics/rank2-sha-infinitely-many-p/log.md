@@ -193,3 +193,5 @@
 - 2026-12-01 00:23:01 UTC｜Astra-rank2-Sha-0b097461-20261127：根核实际自然模Kummer平移、双向split circle条件及完整D_M=D_pN分解；完整三旧标签first-lift给非零core，双新circle全reciprocity对任意真实λ极化，恢复含point分量的有限H¹等式。没有把该域CT非零当基域div矛盾。 发表前两库真实pull --rebase成功：公开4462d5b856fe75fc5ade12ade5c5a2c37d83d7a7（2026-12-01 00:22:57 UTC）、私库5e5a3de2ec93a7f103a56f039dc163c709869f94（2026-12-01 00:23:01 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 00:23:17 UTC｜推送非快进后立即两库真pull --rebase：公开7c026e73a088292593c680d7a32498aa59b45b2e（2026-12-01 00:23:12 UTC）、私库29d699da0461398ca113fe86e0d32fc09c1c1a4e（2026-12-01 00:23:17 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 00:23:30 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐项核first-lift与两circle同一局部标量、两处完整reciprocity、二维交替恒等式和开放超平面上任意λ；以special-pencil原parent的实际点性与中性全strict群核新增r和全部旧marks usual，没有称全D母类已下降为点。 发表前两库真实pull --rebase成功：公开6b85f3f8b7649b25b9cae9fe36877141ac12dc5d（2026-12-01 00:23:26 UTC）、私库bb3fe97934bbd609b9a7f65ea9784095ba3f92fa（2026-12-01 00:23:30 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。

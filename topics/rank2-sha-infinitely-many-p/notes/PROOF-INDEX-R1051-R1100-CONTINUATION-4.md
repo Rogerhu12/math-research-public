@@ -239,3 +239,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：每个充分大研究p及依p足够大的j可选正密度q，使全J(Fq²)[p∞]=J[p^j]、原−959两半属及−7指定点的准素约化均已在e分量、两旧点本原；κ_{p^j}=−(q+1)/p^j乘整个群的准素投影，无需对有限域点施好Hecke算子。 [完整证明](../results/R1082-whole-raw-cm-primary-reductions-without-good-hecke-projection.md)。
 
 已证明：全导中性C的任意指定strict负b、xb=resξ可由完整原单圈系数B_r给NB_r=a resξ、TB_r=−ab，a为单位；相等发生在有限H¹，保全部旧标、两个新圈与各p个split branches，CT非零pair由两个原一阶矩实现。 [完整证明](../results/R1084-two-full-split-heegner-derivatives-recover-the-neutral-strict-negative-pair.md)。
+
+已证明：同一C的全部真实split辅助素均满足W_r=l_r z_r Jd_r、TB_r=l_r(−z_r b(Jd_r)+e_r(Jd_r)Z)，J为固定非退化交替映射。可冻结整个M_C同时令d,e独立，得真实strict usual B_r、core=0而第一矩为Z单位倍。 [完整证明](../results/R1084-all-split-first-moments-and-a-nonzero-neutral-point-with-zero-corestriction.md)。

@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:23:12 UTC，main 7c026e73a088292593c680d7a32498aa59b45b2e。
-私库：2026-12-01 00:23:17 UTC，main 29d699da0461398ca113fe86e0d32fc09c1c1a4e。
+公开：2026-12-01 00:23:26 UTC，main 6b85f3f8b7649b25b9cae9fe36877141ac12dc5d。
+私库：2026-12-01 00:23:30 UTC，main bb3fe97934bbd609b9a7f65ea9784095ba3f92fa。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -51,3 +51,5 @@ E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固�
 ## 本轮已核并逐条发表
 
 - 已证[two-full-split-neutral-pair](results/R1084-two-full-split-heegner-derivatives-recover-the-neutral-strict-negative-pair.md)：全导中性C的任意指定strict负b、xb=resξ可由完整原单圈系数B_r给NB_r=a resξ、TB_r=−ab，a为单位；相等发生在有限H¹，保全部旧标、两个新圈与各p个split branches，CT非零pair由两个原一阶矩实现。
+
+- 已证[all-split-first-moments](results/R1084-all-split-first-moments-and-a-nonzero-neutral-point-with-zero-corestriction.md)：同一C的全部真实split辅助素均满足W_r=l_r z_r Jd_r、TB_r=l_r(−z_r b(Jd_r)+e_r(Jd_r)Z)，J为固定非退化交替映射。可冻结整个M_C同时令d,e独立，得真实strict usual B_r、core=0而第一矩为Z单位倍。
