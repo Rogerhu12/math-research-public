@@ -76,6 +76,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--branch',choices=CASES,required=True);p.add_argument('--modes',type=int,choices=[40,42,48],required=True)
     p.add_argument('--root',type=Path,required=True)
+    p.add_argument('--resume-initial-archive',type=Path,help='Immutable complete first macro04 M40 ring and all-column response already returned by run 46688488681')
     a=p.parse_args();r=a.root.resolve();m=a.modes;metric,fieldsha,rawsha,physha=CASES[a.branch]
     out=r/('angular-'+a.branch);out.mkdir(exist_ok=True);stage=out/f'm{m}';stage.mkdir()
     design=r/'design';original=design/'replay/field-021.npz';assert digest(original)==BASE_FIELD
@@ -114,7 +115,34 @@ def main():
         argv=[*cmd,HERE/'annulus_angular_response.py','--field',field_in,'--geometry',geom0,'--port',baseport,
               '--boundary',anchor,'--native-anchor-field',original,'--modes',m,'--angles',max(400,8*m+8),
               '--tol',2e-9,'--step',.25,'--min-step',1/4096,'--max-attempts',55,'--full-dn','--dn-batch',8,'--out',ring,*rim]
-        code=run(argv,r);attempt=dict(label=label,annular_exit=code,from_field=digest(field_in),from_shoulder=digest(seed_in/'state.npz'))
+        resumed=False
+        if a.resume_initial_archive and label=='initial':
+            assert a.branch=='macro04' and m==40 and digest(field_in)==fieldsha
+            old=a.resume_initial_archive/'m40/ring-initial';manifest=read(a.resume_initial_archive/'m40-sha256.json')
+            for z in old.iterdir():
+                if z.is_file():assert digest(z)==manifest[str(z.relative_to(a.resume_initial_archive))]
+            last=read(old/'final.json');z=old/last['field'];j=read(old/'outer-dn.json');orig=read(old/'history.json')
+            assert last in orig and last['accepted'] and last['field_sha256']==digest(z)==j['source_field']
+            assert last['metric']==j['metric']==metric and last['source_field_sha256']==fieldsha and last['modes']==40
+            assert last['port_sha256']==digest(baseport) and last['target_sha256']==digest(seed_in/'summary.json')
+            assert last['native_boundary_sha256']==digest(anchor) and last['anchor_field_sha256']==BASE_FIELD
+            assert j['J_shape']==[122,40] and j['packet']==digest(old/'outer-dn.npz') and j['relative_backward_error']<1e-8
+            from annulus_lobatto import Annulus,Q,fl,assemble
+            from affine_macro_model import specification,install_background
+            spec=read(geom0);cs=spec['log_bernstein'];fl.RO=Q(1,100000)
+            mesh=fl.numerical([(Q(l),Q(u),list(map(Q,co))) for l,u,co in cs])
+            with np.load(z) as accepted_field,np.load(anchor) as anchor_data:
+                H=accepted_field['Hphysical'];expected=np.r_[read(seed_in/'summary.json')['imposed_height'],np.zeros(8)]
+                assert H.shape==(40,) and H.tobytes()==np.asarray(expected,dtype=H.dtype).tobytes()
+                coeff=accepted_field['coefficients'];assert spec==specification(cs,coeff)
+                model=Annulus(mesh,H.copy(),np.array(read(baseport)['D']),last['angles']);install_background(model,coeff)
+                model.U0[:32]=anchor_data['U'];model.P0[:33]=anchor_data['P'];model.J0[:33,:32]=anchor_data['J']
+                xx=np.column_stack((accepted_field['y'].T,accepted_field['dy'].T))
+                Fval,domain=assemble(model,accepted_field['x'],xx,1.);assert np.max(abs(Fval))<3e-9 and domain>0
+            shutil.copytree(old,ring);code=0;resumed=True
+            print('REUSED_ACTUAL_RING',digest(z),j['packet'],float(np.max(abs(Fval))),flush=True)
+        else:code=run(argv,r)
+        attempt=dict(label=label,annular_exit=code,previously_bound_initial_ring=resumed,from_field=digest(field_in),from_shoulder=digest(seed_in/'state.npz'))
         if target:attempt['target_sha256']=digest(target)
         attempts.append(attempt);write(stage/'attempts.json',attempts)
         if code:return None

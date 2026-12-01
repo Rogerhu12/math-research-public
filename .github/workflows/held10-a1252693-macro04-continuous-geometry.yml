@@ -1,0 +1,367 @@
+name: Held10 frozen 0.4 metric annular curvature and shoulder diameter
+'on':
+  workflow_dispatch: null
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-macro04-continuous-geometry.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-macro04-continuous-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  annulus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Verify continuous all-angle metric and actual principal-curvature bounds on the fixed annular field
+      run: |
+        python - <<'ANNULUS'
+        import os,sys,json,hashlib,shutil,subprocess
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts';g=s/'resume_a1252693/geometry';t=g.parent/'twofold'
+        sys.path.insert(0,str(g));from run_angular_refinement import CASES,run,rules,digest,unique,read,write
+        key,fs,rs,ps=CASES['macro04'];d=r/'joint';manifest=read(d/'joint-sha256.json')
+        record=unique(v for v in read(d/'coupled-steps.json') if v['complete_metric']==key and v['annular_field']==fs and v['new_shoulder']==rs and v['new_physical']==ps)
+        ring=d/record['ring'];row=read(ring/'final.json');field=ring/row['field'];geom=ring/row['geometry']
+        packet=unique(z.parent for z in (d/record['shoulder']).rglob('state.npz') if digest(z)==rs)
+        assert digest(field)==fs and digest(geom)==record['annular_geometry_file'] and digest(packet/'physical.npz')==ps
+        base=r/'design/replay/field-021.npz';bg=r/'design/replay/geometry-021.json'
+        assert digest(base)=='5b492b4ea5841b54020f457b5661c1e27235af301bb8a9b428c1d48e50ac47cf'
+        import numpy as np
+        with np.load(field) as full, np.load(base) as original:
+            assert full['base_field'].item()==digest(base) and full['geometry'].item()==key
+            assert read(geom)['base_metric']==original['geometry'].item() and read(geom)['log_bernstein']==read(bg)['geometry']
+        for z in (geom,field,ring/'history.json',packet/'state.npz',packet/'physical.npz',packet/'summary.json'):
+            assert digest(z)==manifest[str(z.relative_to(d))]
+        def call(prog,*args):return run([sys.executable,'-u',prog,*args],r)
+        out=r/'annular';out.mkdir();cert=out/'cartan.json'
+        assert call(t/'e459_exact_scalar_rim.py','--joint-artifact',d,'--out',out/'exact-scalar-rim.json')==0
+        with (out/'scalar-rim.json').open('w') as dest:
+            subprocess.run(['node',str(t/'e459_scalar_rim_certificate.mjs'),str(d/record['shoulder']/'joint-readback.json')],stdout=dest,check=True)
+        assert call(g/'affine_macro_cartan.py','--field',field,'--geometry',geom,'--bits',224,'--out',cert)==0
+        assert read(cert)['field_sha256']==fs and read(cert)['geometry_sha256']==key
+        caps=[]
+        for sub,n in ((3,1024),(6,1536)):
+            dest=out/f'curvature-{sub}-{n}.json'
+            code=call(g/'affine_macro_curvature.py','--field',field,'--geometry',geom,'--metric',cert,'--out',dest,'--sub',sub,'--quarter',n)
+            if code:continue
+            cc=read(dest);assert cc['field_sha256']==fs and cc['cartan_sha256']==digest(cert)
+            caps.append((cc['continuous_actual_absolute_principal'],dest))
+            if caps[-1][0]<3.35:break
+        if caps:shutil.copyfile(min(caps)[1],out/'curvature.json')
+        write(out/'manifest.json',{x.name:digest(x) for x in out.iterdir() if x.is_file()})
+        assert caps,'All interval curvature attempts failed; the actual metric receipt is retained'
+        ANNULUS
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-macro04-annulus-certificate-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/annular
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: error
+  shoulder:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Build and bound the same complete shoulder and its signed Cartesian geometry
+      run: |
+        python - <<'SHOULDER'
+        import os,sys,json,hashlib,shutil,subprocess
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts';g=s/'resume_a1252693/geometry';t=g.parent/'twofold'
+        sys.path.insert(0,str(g));from run_angular_refinement import CASES,run,rules,digest,unique,read,write
+        key,fs,rs,ps=CASES['macro04'];d=r/'joint';manifest=read(d/'joint-sha256.json')
+        record=unique(v for v in read(d/'coupled-steps.json') if v['complete_metric']==key and v['annular_field']==fs and v['new_shoulder']==rs and v['new_physical']==ps)
+        ring=d/record['ring'];row=read(ring/'final.json');field=ring/row['field'];geom=ring/row['geometry']
+        packet=unique(z.parent for z in (d/record['shoulder']).rglob('state.npz') if digest(z)==rs)
+        assert digest(field)==fs and digest(geom)==record['annular_geometry_file'] and digest(packet/'physical.npz')==ps
+        base=r/'design/replay/field-021.npz';bg=r/'design/replay/geometry-021.json'
+        assert digest(base)=='5b492b4ea5841b54020f457b5661c1e27235af301bb8a9b428c1d48e50ac47cf'
+        import numpy as np
+        with np.load(field) as full, np.load(base) as original:
+            assert full['base_field'].item()==digest(base) and full['geometry'].item()==key
+            assert read(geom)['base_metric']==original['geometry'].item() and read(geom)['log_bernstein']==read(bg)['geometry']
+        for z in (geom,field,ring/'history.json',packet/'state.npz',packet/'physical.npz',packet/'summary.json'):
+            assert digest(z)==manifest[str(z.relative_to(d))]
+        def call(prog,*args):return run([sys.executable,'-u',prog,*args],r)
+        out=r/'shoulder-geometry';out.mkdir()
+        assert call(t/'restore_sources.py','--repo',os.environ['GITHUB_WORKSPACE'],'--out',r/'native-shoulder')==0
+        source=r/'native-shoulder/bundle/topics/visible-flexible-closed-surface'
+        assert call(g/'e459_shoulder_diameter.py','--packet',packet,'--source',source,'--out',out,
+                    '--mean-angles',1024,'--spectrum',175,'--angular',768,'--center-boxes',64)==0
+        diameter=read(out/'diameter.json');assert diameter['source_metric']==key and diameter['source_raw_sha256']==rs and diameter['source_physical_sha256']==ps
+        passed=[]
+        for n in (768,1536):
+            dest=out/f'shoulder-geometry-{n}.json'
+            code=call(s/'tensor_interval_geometry.py','--data',out/'tensor.npz','--out',dest,'--include-center','--angular-quadrant',n,
+                      '--batch',12,'--curvature',3.35,'--support',.3,'--witness',0,'--diameter',3.2)
+            if code or not dest.exists():continue
+            check=read(dest);assert check['data_sha256']==diameter['tensor_sha256']
+            b=check['bounds'];paid=min(b['curvature_psd_diagonal_lower'],b['curvature_psd_det_lower'])>0
+            passed.append((paid,b['support_lower'],dest))
+            if paid and b['support_lower']>.3:break
+        if passed:shutil.copyfile(max(passed)[2],out/'shoulder-geometry.json')
+        write(out/'manifest.json',{p.name:digest(p) for p in out.iterdir() if p.is_file()})
+        SHOULDER
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-macro04-shoulder-certificate-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/shoulder-geometry
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: error
+  budget:
+    needs: [annulus, shoulder]
+    if: always() && !cancelled()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-macro04-annulus-certificate-${{ github.run_id }}
+        path: ${{ runner.temp }}/actual-annulus
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-macro04-shoulder-certificate-${{ github.run_id }}
+        path: ${{ runner.temp }}/actual-shoulder
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Combine registered radius and support budgets without assuming the seam or inner root
+      run: |
+        python - <<'COMBINE'
+        import os,sys,json,hashlib,shutil,subprocess
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts';g=s/'resume_a1252693/geometry';t=g.parent/'twofold'
+        sys.path.insert(0,str(g));from run_angular_refinement import CASES,run,rules,digest,unique,read,write
+        key,fs,rs,ps=CASES['macro04'];d=r/'joint';manifest=read(d/'joint-sha256.json')
+        record=unique(v for v in read(d/'coupled-steps.json') if v['complete_metric']==key and v['annular_field']==fs and v['new_shoulder']==rs and v['new_physical']==ps)
+        ring=d/record['ring'];row=read(ring/'final.json');field=ring/row['field'];geom=ring/row['geometry']
+        packet=unique(z.parent for z in (d/record['shoulder']).rglob('state.npz') if digest(z)==rs)
+        assert digest(field)==fs and digest(geom)==record['annular_geometry_file'] and digest(packet/'physical.npz')==ps
+        base=r/'design/replay/field-021.npz';bg=r/'design/replay/geometry-021.json'
+        assert digest(base)=='5b492b4ea5841b54020f457b5661c1e27235af301bb8a9b428c1d48e50ac47cf'
+        import numpy as np
+        with np.load(field) as full, np.load(base) as original:
+            assert full['base_field'].item()==digest(base) and full['geometry'].item()==key
+            assert read(geom)['base_metric']==original['geometry'].item() and read(geom)['log_bernstein']==read(bg)['geometry']
+        for z in (geom,field,ring/'history.json',packet/'state.npz',packet/'physical.npz',packet/'summary.json'):
+            assert digest(z)==manifest[str(z.relative_to(d))]
+        def call(prog,*args):return run([sys.executable,'-u',prog,*args],r)
+        a=r/'actual-annulus/annular';b=r/'actual-shoulder/shoulder-geometry';output=r/'budget';output.mkdir()
+        for folder in (a,b):
+            hashes=read(folder/'manifest.json')
+            for name,v in hashes.items():assert digest(folder/name)==v
+        args=['--field',field,'--geometry',geom,'--cartan',a/'cartan.json','--diameter',b/'diameter.json','--tensor',b/'tensor.npz','--out',output/'same-metric-budget.json']
+        if (a/'curvature.json').exists():args+=['--curvature',a/'curvature.json']
+        if (b/'shoulder-geometry.json').exists():args+=['--shoulder-geometry',b/'shoulder-geometry.json']
+        assert call(g/'macro04_cap_budget.py',*args)==0
+        write(output/'manifest.json',{'same-metric-budget.json':digest(output/'same-metric-budget.json')})
+        COMBINE
+    - name: Refresh and compare both rules before preserving the return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-macro04-registered-geometry-budget-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/budget
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: error

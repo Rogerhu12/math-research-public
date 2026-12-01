@@ -80,8 +80,30 @@ jobs:
         git -C "$RUNNER_TEMP/rules" pull --rebase origin main
         git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
         git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
-    - name: Recompute and bind the entire 1152-stage native graph at order 40
+    - name: Reuse and verify the persisted first-run native graph, with genuine recovery for a failed original computation
+      env:
+        GH_TOKEN: ${{ github.token }}
       run: |
+        python - <<'FETCH'
+        import json,os,subprocess,sys,time
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts/resume_a1252693/geometry'
+        sys.path.insert(0,str(s));from run_angular_refinement import refresh_if_due
+        repo=os.environ['GITHUB_REPOSITORY'];name='graph40';wanted=f'held10-angular-graph40-46688488681'
+        # The source run's graph chain is independent from its failed diagnostic.
+        # No fresh copy is computed while its corresponding original job is live.
+        while True:
+            refresh_if_due(r)
+            reply=subprocess.check_output(['gh','api','repos/'+repo+'/actions/runs/46688488681/jobs?per_page=100'],text=True)
+            hits=[j for j in json.loads(reply)['jobs'] if j['name']==name]
+            if hits and hits[-1]['status']=='completed':break
+            if not hits:
+                state=json.loads(subprocess.check_output(['gh','api','repos/'+repo+'/actions/runs/46688488681'],text=True))['status']
+                if state=='completed':break
+            time.sleep(35)
+        if hits and hits[-1]['conclusion']=='success':
+            subprocess.run(['gh','run','download','46688488681','--repo',repo,'--name',wanted,'--dir',str(r/'returned-graphs')],check=True)
+        FETCH
         python - <<'GRAPH'
         import hashlib,json,os,sys
         from pathlib import Path
@@ -94,7 +116,15 @@ jobs:
         graphs=r/'graphs';graphs.mkdir(exist_ok=True)
         prev=[graphs/f'm{x}'/'linear-port.json' for x in []]
         dest=graphs/'m40';cmd=['node','--no-use-std-math-pow','--expose-gc','--max-old-space-size=160','--max-semi-space-size=4',tail/'q151_extension.mjs',f,cfg.parent,dest,'40','8',port32,*prev]
-        assert run(cmd,r)==0
+        saved=r/'returned-graphs'/'m40'
+        if (saved/'linear-port.json').exists():
+            import shutil
+            shutil.copytree(saved,dest)
+            sys.path.insert(0,str(tail));from q151_angular_native import check_graph_chain
+            check_graph_chain(cfg.parent/'graph/graph.json.gz',json.loads((cfg.parent/'graph/linear-port.json').read_text()),dest/'linear-port.json',[port32,*prev],40)
+            print('REUSED_FIRST_RUN_GRAPH',40,flush=True)
+        else:
+            assert run(cmd,r)==0
         z=json.loads((dest/'linear-port.json').read_text());assert z['modes']==40 and z['stages']==1152 and z['steps']==2048 and len(z['D'])==40
         print('ACTUAL_GRAPH',40,z['graph_sha256'],hashlib.sha256((dest/'linear-port.json').read_bytes()).hexdigest())
         GRAPH
@@ -198,11 +228,21 @@ jobs:
         git -C "$RUNNER_TEMP/rules" pull --rebase origin main
         git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
         git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/download-artifact@v4
+      if: matrix.branch == 'macro04'
+      with:
+        artifact-ids: '15510188185'
+        run-id: '46688488681'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/returned-order40
     - name: Restore and hash-bind the original shoulder then solve both sides and every trace column
       run: |
         s="$TOPIC/scripts/resume_a1252693"
         python -u "$s/twofold/restore_sources.py" --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/native-shoulder"
-        python -u "$s/geometry/run_angular_refinement.py" --branch "$ANGULAR_BRANCH" --modes 40 --root "$RUNNER_TEMP"
+        extra=()
+        if [ "$ANGULAR_BRANCH" = macro04 ]; then extra=(--resume-initial-archive "$RUNNER_TEMP/returned-order40"); fi
+        python -u "$s/geometry/run_angular_refinement.py" --branch "$ANGULAR_BRANCH" --modes 40 --root "$RUNNER_TEMP" "${extra[@]}"
     - name: Save exact current artifact hashes
       if: always()
       run: |
@@ -294,8 +334,30 @@ jobs:
         git -C "$RUNNER_TEMP/rules" pull --rebase origin main
         git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
         git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
-    - name: Recompute and bind the entire 1152-stage native graph at order 42
+    - name: Reuse and verify the persisted first-run native graph, with genuine recovery for a failed original computation
+      env:
+        GH_TOKEN: ${{ github.token }}
       run: |
+        python - <<'FETCH'
+        import json,os,subprocess,sys,time
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts/resume_a1252693/geometry'
+        sys.path.insert(0,str(s));from run_angular_refinement import refresh_if_due
+        repo=os.environ['GITHUB_REPOSITORY'];name='graph42';wanted=f'held10-angular-graph42-46688488681'
+        # The source run's graph chain is independent from its failed diagnostic.
+        # No fresh copy is computed while its corresponding original job is live.
+        while True:
+            refresh_if_due(r)
+            reply=subprocess.check_output(['gh','api','repos/'+repo+'/actions/runs/46688488681/jobs?per_page=100'],text=True)
+            hits=[j for j in json.loads(reply)['jobs'] if j['name']==name]
+            if hits and hits[-1]['status']=='completed':break
+            if not hits:
+                state=json.loads(subprocess.check_output(['gh','api','repos/'+repo+'/actions/runs/46688488681'],text=True))['status']
+                if state=='completed':break
+            time.sleep(35)
+        if hits and hits[-1]['conclusion']=='success':
+            subprocess.run(['gh','run','download','46688488681','--repo',repo,'--name',wanted,'--dir',str(r/'returned-graphs')],check=True)
+        FETCH
         python - <<'GRAPH'
         import hashlib,json,os,sys
         from pathlib import Path
@@ -308,7 +370,15 @@ jobs:
         graphs=r/'graphs';graphs.mkdir(exist_ok=True)
         prev=[graphs/f'm{x}'/'linear-port.json' for x in [40]]
         dest=graphs/'m42';cmd=['node','--no-use-std-math-pow','--expose-gc','--max-old-space-size=160','--max-semi-space-size=4',tail/'q151_extension.mjs',f,cfg.parent,dest,'42','8',port32,*prev]
-        assert run(cmd,r)==0
+        saved=r/'returned-graphs'/'m42'
+        if (saved/'linear-port.json').exists():
+            import shutil
+            shutil.copytree(saved,dest)
+            sys.path.insert(0,str(tail));from q151_angular_native import check_graph_chain
+            check_graph_chain(cfg.parent/'graph/graph.json.gz',json.loads((cfg.parent/'graph/linear-port.json').read_text()),dest/'linear-port.json',[port32,*prev],42)
+            print('REUSED_FIRST_RUN_GRAPH',42,flush=True)
+        else:
+            assert run(cmd,r)==0
         z=json.loads((dest/'linear-port.json').read_text());assert z['modes']==42 and z['stages']==1152 and z['steps']==2048 and len(z['D'])==42
         print('ACTUAL_GRAPH',42,z['graph_sha256'],hashlib.sha256((dest/'linear-port.json').read_bytes()).hexdigest())
         GRAPH
@@ -512,8 +582,30 @@ jobs:
         git -C "$RUNNER_TEMP/rules" pull --rebase origin main
         git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
         git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
-    - name: Recompute and bind the entire 1152-stage native graph at order 48
+    - name: Reuse and verify the persisted first-run native graph, with genuine recovery for a failed original computation
+      env:
+        GH_TOKEN: ${{ github.token }}
       run: |
+        python - <<'FETCH'
+        import json,os,subprocess,sys,time
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts/resume_a1252693/geometry'
+        sys.path.insert(0,str(s));from run_angular_refinement import refresh_if_due
+        repo=os.environ['GITHUB_REPOSITORY'];name='graph48';wanted=f'held10-angular-graph48-46688488681'
+        # The source run's graph chain is independent from its failed diagnostic.
+        # No fresh copy is computed while its corresponding original job is live.
+        while True:
+            refresh_if_due(r)
+            reply=subprocess.check_output(['gh','api','repos/'+repo+'/actions/runs/46688488681/jobs?per_page=100'],text=True)
+            hits=[j for j in json.loads(reply)['jobs'] if j['name']==name]
+            if hits and hits[-1]['status']=='completed':break
+            if not hits:
+                state=json.loads(subprocess.check_output(['gh','api','repos/'+repo+'/actions/runs/46688488681'],text=True))['status']
+                if state=='completed':break
+            time.sleep(35)
+        if hits and hits[-1]['conclusion']=='success':
+            subprocess.run(['gh','run','download','46688488681','--repo',repo,'--name',wanted,'--dir',str(r/'returned-graphs')],check=True)
+        FETCH
         python - <<'GRAPH'
         import hashlib,json,os,sys
         from pathlib import Path
@@ -526,7 +618,15 @@ jobs:
         graphs=r/'graphs';graphs.mkdir(exist_ok=True)
         prev=[graphs/f'm{x}'/'linear-port.json' for x in [40,42]]
         dest=graphs/'m48';cmd=['node','--no-use-std-math-pow','--expose-gc','--max-old-space-size=160','--max-semi-space-size=4',tail/'q151_extension.mjs',f,cfg.parent,dest,'48','8',port32,*prev]
-        assert run(cmd,r)==0
+        saved=r/'returned-graphs'/'m48'
+        if (saved/'linear-port.json').exists():
+            import shutil
+            shutil.copytree(saved,dest)
+            sys.path.insert(0,str(tail));from q151_angular_native import check_graph_chain
+            check_graph_chain(cfg.parent/'graph/graph.json.gz',json.loads((cfg.parent/'graph/linear-port.json').read_text()),dest/'linear-port.json',[port32,*prev],48)
+            print('REUSED_FIRST_RUN_GRAPH',48,flush=True)
+        else:
+            assert run(cmd,r)==0
         z=json.loads((dest/'linear-port.json').read_text());assert z['modes']==48 and z['stages']==1152 and z['steps']==2048 and len(z['D'])==48
         print('ACTUAL_GRAPH',48,z['graph_sha256'],hashlib.sha256((dest/'linear-port.json').read_bytes()).hexdigest())
         GRAPH

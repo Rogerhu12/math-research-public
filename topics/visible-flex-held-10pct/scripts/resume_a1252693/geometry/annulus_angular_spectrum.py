@@ -76,7 +76,7 @@ def main():
             h8=np.maximum(h8,d['high8_angular_by_mode'].max(axis=0))
             for name in ('raw','S','root_mean_square_high','sum_abs_high','root_mean_square_projected','rms_parseval_roundoff','high8_angular_hessian','high8_mixed_hessian','high8_radial_hessian'):
                 data=d[name];metric=-data if name=='S' else abs(data)
-                ii=np.unravel_index(np.argmax(metric),metric.shape);score=float(metric[ii]);idx=ii[0]
+                ii=np.unravel_index(np.argmax(metric),metric.shape);score=float(metric[ii]);idx=int(ii[0])
                 if name in best and score<=best[name]:continue
                 best[name]=score;row=dict(value=float(data[ii]),radial_cell=left+idx,radial_fraction=frac,
                                           x=float(xt[left+idx]),r=float(d['physical_r'][idx]))
