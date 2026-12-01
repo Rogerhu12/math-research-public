@@ -16,6 +16,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原最低型的完整整格门
 
+[R1693](results/R1693-original-low-degree-CM-pair-and-whole-CM-constant-term.md)原literal Hasse整分解A=bP̂(B)，真实两角色ν的唯一全域分子次数≤m、m−1，负角色在b=0无假极。两实际高权CM/theta与射线前驱共享e^K s(BX)^(4k−1)P̂^(2p−1)，各带C_K和b²C_ray。原全SS、无穷及三CM总测试准确为同一短CM常数项J；三支只抵一次3、dB=−dX给正号。只在原I的完整和内除p，N=−K◇J/p+G★，深支两列给指定楔(19)。所有GH/critical/尾、inactive与浅whole组合保留，低次数和可恢复不代指定核非零。
+
 [R1692](results/R1692-original-noncrystalline-local-predecessor-and-one-logarithmic-wedge-test.md)用固定权四 Weston/DFG 的全局有限群零及 BK 精确局部格，证真实原前驱的惰本位类不在晶体有限线。反圆分两层同向 λ 类群皆零，真实惰 Frobenius 由本位主元读出；含完整 companion 的原低权奇窗界12(p+1)。整个指定楔精确为−det(log vλ,log u′)/det(log vλ,log u◦′)，范数不除野层度，低 log 截至 a=(p+1)/3。尚须证明指定 u′ 出全局单位线；任意 finite 对偶单位不代这项。两导零、共同Fp数字及全部浅支保留。
 
 [R1689](results/R1689-original-divided-Hecke-predecessor-and-two-layer-ray-unit-wedge.md)在t=v_pη≥2使真实前驱的同Hasse高权奇投影成为level36的O[ε] Hecke二阶模；固定权四Weston（保有限例外）与split迹给full H¹(K,W/p²(λ))自由秩一。有限Gras满群、原两层Robert范数及θ=ω/λ反投影构成唯一整类，commutator读惰Frob无1/2或除剩余度，有限全尖Sturm恢复原负列。与R1687正列共同进入完整N_i/D_i；未知1+p单位仅在共同首根并全行同缩后消去。指定楔非零、Fp公共数字与两导零支及浅支修正仍待。

@@ -625,3 +625,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1694](results/R1694-original-integral-halfpoint-translates-linear-angle-product-and-forced-active-prime.md)逐三实际二挠平移证U+E_j、V+E_j在q∤6d整，排掉Tate中点纵坐标相消；全部有限位给y(U)²b³/(y(V)²b_V³)=∏i i^(6m_i d_i)。一次角L=∏i i^(2m_i d_i)/B_*使H_N=H_*L^(2p)完全消真实邻位，p首位深2s−3且等于J首位；在3处原active行Σm_i d_i(4p−3d_i)log₃(−i)/3^(2k)=−1，故无条件迫同一真active位不全深及其三进交换子非零。两旧Möbius单位列实际重合，已明排其虚假独立性。
 - O1全文独审，root逐根式/全部有限位/实际Tate微分/最低深度尾终核，三个二挠平移的整性用于排中点首项相消；并非抽象整点可除性断言。保两个检测位可能不同。此前候选的两固定单位列恰重合已登记，不据此建二维质量。
 - R1692已单推eac58c525a0cbe224ddef21fade1c2e3decf760c；R1695将由本条的逐位立方值构固定群点，另行独审单推。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1693 实际低次两列与完整CM核
+
+- [R1693](results/R1693-original-low-degree-CM-pair-and-whole-CM-constant-term.md)原literal Hasse整分解A=bP̂(B)，真实两角色ν的唯一全域分子次数≤m、m−1，负角色在b=0无假极。两实际高权CM/theta与射线前驱共享e^K s(BX)^(4k−1)P̂^(2p−1)，各带C_K和b²C_ray。原全SS、无穷及三CM总测试准确为同一短CM常数项J；三支只抵一次3、dB=−dX给正号。只在原I的完整和内除p，N=−K◇J/p+G★，深支两列给指定楔(19)。所有GH/critical/尾、inactive与浅whole组合保留，低次数和可恢复不代指定核非零。
+- O1全文独审，root全文及R1651回源终核；literal整因子逐项、b=0角色与全部全域界、两同源高权源、三CM唯一三倍/正号及原I除p全部核清。整jet而非仅约化，whole输入而非任意同次数多项式。
+- R1694已单推bf3cc60fac3a5db469297b6b3c66c2e44ad931dc；继续指定总核至本位非晶体轴的实际比较与R1695固定群反证，不据秩一宣布总测试非零。无数学程序。
