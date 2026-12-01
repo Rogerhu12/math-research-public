@@ -1,0 +1,33 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r940c-an-actual-two-direction-material-sweep-and-the-quadratic-strip-width-gram-bound",
+      "message": "R940C: integrate both material directions and control the true strip Gram defect by the accumulated Gauss error",
+      "map": {
+        "results/R940C-the-Gauss-equation-and-both-material-Hessians-in-a-moving-plane-of-physical-positions.md": "b506ecdf58903809653b74e60d7c1d50e31a97f3"
+      },
+      "title": "C真实两向材料积分及二阶条宽Gram界",
+      "open": "- C移动平面证明新增真实扫积分：固定底边qx=F1后逐条qy=F2，v=qx−F1满足vy=(∂qF2)v+e3 f，f=√detg(det h/detg−Kg)/b；Πw e3=0给真切误差≤‖V‖sup|f|(exp(Lh)−1−Lh)/L。须实际扫过状态且紧域/|b|>0；f≡0才给真C²等距patch，非零只C¹误差，补片/全程厚度未完成。",
+      "log": "terminal_bvp_cont只核新增末节，根全文读新增b506ecdf并确认旧e5d7a002原文逐字前缀不动，无重做旧结论。材料水平向量Fi由实际两jet、固定g一导及O2相位构造；所列Christoffel/II一致保证括号重量分量0，角分量f。按R=∇1∇2−∇2∇1，内禀贡献−Kgdetg、二型贡献det h，故括号符号与b√detg匹配。\n\n一条实际底边再逐竖条的ODE产生单一真实w；v精确变常式，Πw e3=0扣去单位矩阵后多一个条宽，ε=|VΠv|√g11给真实相对Gram≤2ε+ε²。不是在每点随选角根。四个给定C²实体（两donor差、基体、真g参考）在C²逼近，Fi/∂qFi/f紧域一致收敛，横截/分母远0，变常式给qx一致极限；f沿实际扫图全零时dY=T且T C¹⇒Y C²真等距。非零只C¹/一导界，拟合光滑实体后仍需真二jet/曲率/两序球；独立条重叠与holonomy仍须实解。"
+    },
+    {
+      "key": "r935-four-actual-coupled-threefold-and-thirteenfold-octic-trajectories",
+      "message": "R935: record all four actual coupled-meridian octic trajectories and their failed continuous-scale geometry",
+      "map": {
+        "results/R935-four-actual-octic-trajectories-after-coupling-the-threefold-and-thirteenfold-meridians.md": "1ecb3d6586f525e18dd1b8ee92e32dba073bdb2d"
+      },
+      "title": "H97实际四返8/7/6/6与两个巨大真曲率峰",
+      "hLabel": "H99整图/窄C3",
+      "h": "[H99整图/窄C3](results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md) 46708516823/15520706023、新302911723755ns；原B×I唯一b(d)，J=dc±2^-170两简单C3根±q≈.0726961119，H101归一C5待真数值。此g随d不能移旧g8d119a6e；旧H95由H97真8/7/6/6续，官15524026075/1905811770919ns，前两κ>1e5，后两η.72/.64且四严材<.3。旧全态费保notes。",
+      "open": "- [H97真8/7/6/6](results/R935-four-actual-octic-trajectories-after-coupling-the-threefold-and-thirteenfold-meridians.md)：46708225497/15524026075、新1905811770919ns。四枝同旧g8d119a6e；前两选coupled-clock后独网η6643/18588及wholeκ159598.694/136238.001，后两全XYZη.721823/.639995、wholeκ1.812918/2.028133。四严材<.3，像只1/3保；必须保真实峰label/load并改候选，样材>.3不替严格界。",
+      "log": "根全文核1ecb3d658及job142860202388实际四行RETURNED_COUPLED_SECONDARY，另实际API核run46708225497/headb130bd5dd50a72c6b042bbc77817bffbaafe0822、官15524026075/452968B/SHAd11d1eac4c2274c6a0ac1c62080842157e45097c76a0a7b067d5057b9440628a。新closing1905811770919ns，与旧H95四态1978048584171、初构817954852940、转入形613678669210分列，未重算精确近共振结论。\n\n原6/8/10/8分别真新增8/7/6/6，前两真实clock三数保note及官方q；后二保incoming clock、改全XYZ。独网31×67/.603、每腿18load，wholeκ159598.6940465/136238.0005884/1.8129178121/2.0281327899；η6643.2895547/18587.9049638/.72182272/.63999524。旧label/load同样实际读取，其κ124.8350277/6680.203156/1.54125033/1.62674434不以新峰替换。全部ballgap负；四true directed材料下界/wholeD均<.3，原样材.3304/.4174不能升格。原像证只枝1/3保，余像未知。下一候选须纳前两新尖峰真两jet与同一g，而非回旧网宣布改善。"
+    }
+  ]
+}
