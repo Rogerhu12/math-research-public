@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1790](results/R1790-original-smooth-ideals-and-superpolynomial-shallow-Tate-conductor.md)在原n≤s<2n支，d=2n−s、b=d−j+1、f_j=∏_{s≤tℓ<s+j}ℓ；光滑理想与同一指数p^j核的复格计数给log f_j≫B logp·min(B logp,j logp/log(2j logp))，B=b，若slogp≤cp^b可取B=s。常数对D/F/n/s/j统一有效；n=s=1最浅素积超任意固定p幂，中层给d²尺度。原坏素/薄scalar/重复计数/非互素扣除全付，仍允许分母无界，不排整j或s≥2n。
+
 [R1789](results/R1789-original-anticyclotomic-Tate-ray-and-exact-split-trace-depth.md)由给定原p^n标记的Cartan投影得反圆分射线λ：在每个t_ℓ<2n的真Tate位导子恰一阶，像阶p^{(2n−s)_+}，p位全裂。原好分裂迹差最低截断深度恰min(2n,s)；逐主元有精确剩余式，单负素时为min(2n,s+h_q+c_ℓ)。原线性CM分点域与射线域不交给每个实际CM类的精确条件密度；允许p|Dg_D及s=n，多位抵消保留，密度不指定小素。
 
 [R1788](results/R1788-original-adjacent-Robert-trace-coefficients-and-actual-Tate-Artin-support.md)对原bad Gaussian/hex同一Robert横迹读相邻槽Y_D=X_{d−p−1}。Y_D非零以W型真单位、单辅助素杀Cl^W，并由同一Honda/AH本位Artin排M<s；整j全层同源。M<s须两原槽皆零，未称独立；M=s=ν时真最浅Tate位有权剩余和等于非零本位值，至少一处非p次剩余。指数三/多p位/含p范数及原标记全保，双零和一般分母支仍开。
@@ -25,7 +27,7 @@ R1778原Baer/Cartan差给整j分裂迹modp^{2n}，含p|Dg_D；同原N及复合�
 
 R1777真special核补全部2^v u槽并转置两C±，保全部相位/p倍真零；原J=−dζ pr_sp υ(Γ₊y_P−Γ₋x₀)，companion并原分子，whole先I内/p再加G★。
 
-[本次完整前态](open-archive-2026-12-01-before-actual-tate-ray.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-smooth-ideal-conductor.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1775/76真Honda原W首退跳q−eδ−p与Dwork全部根式、同Norm η两槽给好坏惰p∤g_D最高恰s_T，整j同源。hex r1曾留的浅槽已付；β/Teich/多p位和p|g_D/非整浅Tate保全文/前态。
 
@@ -121,13 +123,10 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 ## 原最低型和完整整格
 
-[R1747](results/R1747-original-isogeny-shape-logarithmic-differential-and-two-marked-Abel-inputs.md)将原η高形状精确写成R/P，且R dX/(XP)=dlog M_SS，所有真实SS留数cβ∈Fp×。原正端−bR确在pure格（不自动在whole）；真负D_*R/P至少ceil(N/3)裸简单极非零、绝对Cartier全式已付，但乘实际Igusa坏权后所有内极逐点消，只余S_R=[u^(a−1)](1−u)^a D_*(1−u)R(1−u)，允许零。全r的Euler–Bézout伴随保两自由槽/P2/P3。两实际Abel形状共用正则W=(1−X)F R/P₀作有限分部，原完整N式(7)保整J⁰先总合/p、所有G★、公共Hensel数字与两导零支；仍未证指定根处非零。
+R1739/41/44/47的原全SS平滑、真实η全部高槽、Jacobi逆与两端归一，及R/P有理形状/三尖/唯一∞槽，完整尺度与指定零支见各正文及逐字前态。两端共同乘子、P2/P3和literal H差/p均已付；真实Igusa坏权仍可使负读数为零，固定非恒形状不排指定Ny失配。所有原整J先whole合计后I内/p、全G★/正p补/共同δ、两导零与第三源保持。
 
-[R1744](results/R1744-original-isogeny-high-coefficients-recover-node-Frobenius-and-negative-CM-predecessor.md)由1741全部原η高槽经Jacobi算子单位三角逆求唯一R∈X·Fp[X]≤N；Green原函数的(1−X)^p由两端锁定，逐节点恢复rem_((1−X)P)X^p。故同一高槽还完整给P3、实际D_*负前驱、β1及同一χ，两自由槽不改；原两E±字面有共同乘子。首高槽j₀与两端归一接触ℓ给实际形状楔：ℓ+j₀≥N时非零，较小支的最高槽为单位乘b₀b_(ℓ+j₀)−b_ℓb_j₀，须保其零支。反射双图给N≤(12d−7)²+49、d=N−j₀+1，真正CM形状次数随p增长。完整J⁰总和/p、G★、公共twist和导数全零支仍在，未由多项式非零断指定根失配。
 
-[R1741](results/R1741-original-opposite-quotient-high-slots-and-reference-free-two-CM-readers.md)给原SS平滑Cauchy和的R_c/P及三尖完整有理式，再由真实反向ordinary商sψ=[μ]t^p+pη读取原v₂/H、literal两H差/p和Eisenstein差，消去1739任意参考。保精确P₀后模p³准备使所有H₁及z²返回抵消，L_z=L₀−(Λ/[μ])zt+pΛ̄μ⁻²zEη。真实η第p+3j槽等−μ²W_j/(3jΛ̄B₀²)；Pearson、Jacobi自伴及反射SS立方阶界证明首非零j₀≤k−2。原正CM的E₊恰X一阶，故高形状次数准确k−1−j₀≥1，与公共导数的k−1次不同；已用真实输入。完整两whole式(10)仍保J⁰整和/p、所有G★及同一公共δ，两导零和第三源均留；多项式不成比例不代指定共同根失配。
 
-[R1739](results/R1739-original-all-node-smoothing-and-calibrated-Cauchy-trace-for-the-two-whole-readers.md)给原Γ全部q²交点的真实首位：普通/尖为零，SS为μ/(D_s h_s)^(p+1)，完整V₄整帧和平滑厚度保真。全RR节点评价核仅kW，唯一相容式ΣC(z)/d_z=0；未减参考的总和3μ/(κ_E²δ_L)非零只是固定偏置。以真实conductor-p的完整P₀锁源Q全行，反图差是唯一Cauchy和w=Σ(n_i−n_i°)k_i，且ord_Qw≥p−1。源s_z∈p使实际准备之差至modp³可读，(8)将真节点权传到1699两whole首p；保G★、三CM、高尾、同一δ_H及D零支。尚未排指定N_y属于公共D线。
 
 1730/32/34/36/38的原全部p商、真正移动盘、完整Hecke截面与χθ两和，逐式及原来源在[完整前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)。原Γ整截面是σ^qJ，两真实图皆−F，μ′=μ；尖/SS/全部CM与最高Z^p均保。P_z=V^(p+1)+pL_z、L_z仿射模p²及同一整迹给原完整r的P2/P3，仍保一个χ、β1、两个自由槽。原Bell四层接回时K₄被准确抵消，不将该循环当新排除。全部J先在whole整合再于I中/p；单CM迹、mixed-jet满秩及e权和均不代指定Ny非零。
 
