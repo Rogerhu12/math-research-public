@@ -34,7 +34,7 @@
 
 旧inert/H′四次角、全2/7/137/∞局部测试、单固定l嵌入及level32四分之一整核均已付，但原Π周期/指定identity仍欠；[完整此前证明链](HANDOFF-before-api-true-two-neighbor-whittaker-scale-20261201.md)逐字保全部条件与档链，不重做。
 
-固定d=5,685的完整genus Yd及quarter导4d校准均非挠，全部原32标和共同Gaussian Cκ的固定p费用已付，详细条件在[完整旧交接](HANDOFF-before-api-primitive-gaussian-max-cartan-cm-reference-20261201.md)。原split四次Katz式B0Kq=K0UqAq²、Uq真实5/q乘原相位（旧15/(2q)已纠正），bad迫Aq∈X²。固定K0≠0且原BDP/HT两标架完整抵消给vK0−vB0=0；垂直变量可先局部化再降整格恢复全Aq，未给非零。KS原g=1/(tσs)取modp(1,p)槽，任意深可整换低critical(2,1)；共轭J=(3i+j)/4局部−2d7²单位也未付全角收缩。**指定原CM投影/首矩非零仍是主门。**
+固定d=5,685的完整genus Yd及quarter导4d校准均非挠，全部原32标和共同Gaussian Cκ的固定p费用已付，详细条件在[完整旧交接](HANDOFF-before-api-primitive-gaussian-max-cartan-cm-reference-20261201.md)。原split四次Katz式B0Kq=K0UqAq²、Uq真实5/q乘原相位（旧15/(2q)已纠正），bad迫Aq∈X²。固定K0≠0且原BDP/HT两标架完整抵消给vK0−vB0=0；垂直变量可先局部化再降整格恢复全Aq，未给非零。KS原g=1/(tσs)取modp(1,p)槽，任意深可整换低critical(2,1)；共轭J=(3i+j)/4局部−2d7²单位也未付全角收缩。**指定原CM投影/首矩非零仍是主门。** 含137全轴的真实136²剪切表已给无权二矩单位，原γ是同表χ(tt′)槽；有限pair非零尚未回该槽。
 
 新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。E1 rank0 relaxed β与E7负点联合选sameq，PT已迫原参考log/p导数W′为单位；完整Coleman二阶为固定单位×WγW′，保原a及全136/两32。完整双端raw trace已证：d(y)=d(a)−d(b)，原二阶=−Σd(a)d(b)B(g_a,g_b)，全行列Hecke迹0，无新增q+1分母。同一完整HT母的参考及γ两行已核，c_p=0给参考中心二矩单位；坏条件下真实两属陪集均为单位且同余modpa。指定原Wγ/两陪集之差非零仍欠。整diagonal两轨贡献必额外q+1；Norm37点可证明恰损a，不能靠切Euler消除，须读原非diagonal。原identity已无损转置K角→Gaussian角（负号）；full Gaussian输入系数为∂⁻¹F2,η⁻¹^[p] modpe，原137/两32不改，SS实际全局值仍欠。导28固定ξ的中心L已严格非零，同一有理nrd=q元可把双邻全标记送回GU+；该表示存在性不代原值非零。双q真Weil变换已逐所有z对归一Whittaker：紧模型N与Jacquet N/q恰抵消；原全局marked评值仍欠。移动Gaussian Cartan线已定整格，cη=m/((1−ε)(1−ε⁻¹))；原始对偶读真newvector两端digit差，经典Shimizu像保qN尺度；同双球相对两Cartan的moving平方估值4/φ(p^a)，单幅度2/φ，全局137/∞相位未擅消。真实curve的新旧同余已给每个η本原Cartan形式在max-CM参考包值单位；全目标包modp值恰原导数，仍欠非零。
 
@@ -46,8 +46,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-both-ordinary-directions-complete-star-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-primitive-double-steinberg-137-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[both-ordinary-directions-complete-star](results/R1082-either-ordinary-orientation-at-each-split-study-place-preserves-the-complete-two-star-toric-test.md)：已付原完整global双星的四种p普通方向：Hσ=E1E2H，所有Euler是整群环单位，二阶只乘增广单位；同一Ω、137/双32与primitive两L均保持。 正文908055d0d8ccd5d2ffae7cb746ad9364b098ee4f；执行端不可用期间依根8/17以Contents小文本发表。
+[primitive-double-steinberg-137](results/R1082-a-primitive-double-steinberg-component-at-the-two-fixed-primes-over-137.md)：已构造含137全轴的实际136²剪切表，无权二矩为单位且一固定pair适用无限p；原γ是同表χ(tt′)加权槽，该槽仍未证非零。 正文f2b77732e3896803473a20d0f2d7f897521bd7db；执行端不可用期间依根8/17以Contents小文本发表。
