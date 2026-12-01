@@ -7,11 +7,11 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** bdc26a2bc7f1a0ec6e16ea91e04d80b5988a65f8（2026-12-01T09:56:01.806027+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4229.json)。
+- **最近实际 pull / 已读规则提交：** 2ebe598ea025e0345ea4e9863c96cb3ddd4d1e04（2026-12-01T10:01:10.691337+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4230.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
 - **执行环境：** 4220仅φ3/16全330/八源返，φ62只全输入，φ2/全积/原16/hash尾冻，[120.051s/−14回执](notes/2026-12-01-unit311-C85-all-fields-FIRST-timeout-8542.json)。4214不播/4215冻；终端09:51只读pwd仍失效，API+Actions续。私库09:34:48.959428真pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，根/QUEUE无差异且准确。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-strictsum2-Hankel-degree15-4229-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-Dzero-ellzero-free4-4230-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4229 strictsum2八真曲线↔原四行、全13一次/26列，固定Hankel首一15；F开恢复X/节点，整头零及N厚层保，未全有限/空。4227五低PH/45子式、4226全QX/同点源续。4228全311 BN单位/三重mean双向、p0全10位置minor及三旧支持；4225全25余源/Hwt/4215冻保。4224整𝒟0 m/p与两头、4221 m0 C66保。新全位置输入及D0/ell0续。
+- 外均值5：4230 311整𝒟/ell0节点差/Gram/整h1与a0普通闭，实际mean唯一Y、两参数相对free4，Θ²/全15/高PN保，整层未空。4229 strictsum2八曲线/全13行/首一15与厚层，4226–27全QX/高源续。4228全311 BN/三重mean、p0全10位置minor/三支持；4225全25/Hwt/4215冻保。4224整𝒟0两头、4221 m0 C66保。新两A位置及全四Hankel输入续。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

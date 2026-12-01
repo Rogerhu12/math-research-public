@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-Hankel-degree15-4229-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-Dzero-ellzero-free4-4230-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -40,7 +40,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** [全原十五源/整重数ordinary1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)及[完整小回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保五因子/原幂/24列/16标签、全部费用与RAM身份；4170唯一33.091377805s/0成功永不播。等边所有内部子面/旧必要核皆历史，内部m/g/h/e/L等单头不得迁一般图。全部准确执行和冻结元数据保本次完整快照。
 
-**4224一般不等311的整𝒟=κδx²=0层已付原m/p，并有真P2两头覆盖和完整高PN偶奇桥；该层仍开。** [完整768行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md)接原[三minor/六低源/九一次𝒟](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md)。u/v/Δ旧单位，真实Rη/Rk给q²/ν²的𝒟及全平方费，接4188/4205原证得1∈I+(𝒟,p)、1∈I+(𝒟,m)；仅本层付m/p/z，不迁其它图单位。真P2保−9mκp²+3Qodd，完整Qodd费返𝒟/Rη/Rk；H=uv−2V+2mL、A=H−L²、B=VH，字面普通1∈I+(𝒟,A,B)。两图分别恢复实际ell/F并让D/d/trace全部随动，非纯基Bezout，不把A/B/V/L单独付全局。偶块明确局部eA基，T1=−2pε保；mean偏差4κp²ε²及全N2/E2已返。原查询Q=Y+ωε的完整P16/N11给十六Hi−δxOi原源及全部κHiHj−𝒟OiOj，不把Hi²换Hi或δx²换δx。原九余式、δxΨ、全部simple/mean/K/位置条件同点保。旧“Ψ+五D头单位”反例撤回仍有效；本篇不依赖4214/4220程序或冻尾，继续两头后的全部高源，未称有限/空。
+**4230一般不等311的整𝒟=ell=0面已付节点差/实际Gram并完成两参数相对四维恢复；整个该面仍开。** [完整1269行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-whole-node-recovery-Gram-units-and-two-parameter-relative-free-four-core.md)只在I+(𝒟,ell)使用新单位；4224整𝒟0的m/p、P2两头和十六高PN偶奇桥保留。真P2给V·K*=3mz²，节点同值以常数25普通证书闭，五行Gram含全odd平方误差付款。共同节点三次付n/h/(3h−1)/(h+1)，两真N节点恢复F/M且不反F−m；整h1由两固定3/4次及全误差闭，整a0用两个端点普通1相乘接βγ源闭，nil保。真实矩恢复n/F/σ/π及明确S(h,Z)逐因子旧像；全D/d2/trace先用实际M，再保匹配行。两个实际mean和含4R_M费用唯一恢复Y，保两U根与Θ²=0；初始基1,U,Θ,UΘ仅相对(h,Z,m,κ)，未知βγ逆只在原qY源后付款。全十五真实源、δΨ、固定K/germ、所有高PN与κHiHj厚度继续，不删Θ/Hi。非零纯基曲线及Q0/GM/GE都有原ordinary身份，未倒任何未知头/必要式，未声称独立或全局有限/空。整𝒟0其它ell图仍按4224两头继续，4214/4220/4215旧冻尾不回播。
 
 **4176一般311的首均值/曲率共同零面已普通排除。** [完整32F²原终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)给1∈(I311,mraw,p)，仅付共同理想：mraw0中p、p0中mraw；不付单头全图逆。原全部even/odd/射影/κE2−4b(PB−PC)=32F²及finite替换/∞/nil费用保正文与本次完整open快照，独立于4170成功且不重播。两整面及一般311仍按各自原源继续。
 
