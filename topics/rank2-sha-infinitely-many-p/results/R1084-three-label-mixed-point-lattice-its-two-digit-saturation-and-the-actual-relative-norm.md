@@ -1,0 +1,45 @@
+# The actual mixed point lattice in the three-label field and its complete relative norm on the original plane
+
+**已证明（原 bad-prime 假设下，三标签完整中性方向为二阶）。** 设 $D/K$ 为上述三标签域，$U$ 为原两块平面。对同一全导子 Heegner 系数，沿新增轴的真点范数整生成 $U$ 的整个非平凡点格。再取旧两轴差分，在 $D$ 可取双整范数为零的实际点。它的循环点格在双范数核中的指数恰为 $p^2$，确切缺两位的作用由给定中性方向决定。该整个双范数核向旧平面的范数像也完全确定，指数恰为 $p$。
+
+Use the complete full-support quadratic neutral construction for $E=389\mathrm a1$, $K=\mathbf Q(\sqrt{-7})$, with $p\ge11$ an ordinary bad prime under the standing full-image hypotheses. Write $G=C_p^3=\langle s,t,u\rangle$, $U=D^{\langle u\rangle}$, $x=s-1$, $y=t-1$, $N_i$ for the three order-$p$ norms. Keep the *same* original integrated $P_R$ and its true coefficient $w_L$ in the full marked ring field $L$, descending at the required finite coefficient level to $w$ in $H^1(D,E[p^B])$. The residual original orbit has dimension $p^3-2$. Its two independent first readings are positive, and the only missing tangent is the complete conductor covector $\nu=(a,b,1)$ with $a,b\in\mathbf F_p^\times$. The next reading along $\nu$ is the true negative point $Z$. All nontrivial rational character components have faithful point multiplicity one. We use the simultaneous additional freeze and the [true old-plane norm](R1084-the-old-plane-norm-of-the-three-label-coefficient-is-a-genuine-point.md). The argument will only use the usual property of the *mixed difference* over $D$.
+
+Put $G_0=\langle s,t\rangle$, $Q_U=\ker(N_{G_0}:M_U\to M_K)$, $M_H=E(H)\otimes\mathbf Z_p$. Let $v'$ be the exactly norm-zero $U$ point congruent, through the chosen preliminary depths, to the full coefficient $N_u w_L$ in the cited construction. In the old specialization $u=1$, the linear part of the actual full integrated polynomial restricts to the plane of covectors with third coordinate zero. This restriction has rank two because the sole null direction $\nu$ has third coordinate one. In group-basis terms, writing an array as $\sum_{i,j}[s^it^j]s^it^j v'$, the constant is $N_sN_t v'=0$ and the two linear readings are respectively $D_s N_t v'$ and $N_s D_t v'$, with $D_s=\sum_i i s^i$, $D_t=\sum_j j t^j$. In $k=\mathbf F_p$, $D_s$ is a unit times $x^{p-2}$ modulo multiples of $N_s$; this follows from $xD_s=-N_s$ and $N_s=x^{p-1}$. Thus these readings are the two independent socles of $k[G_0]/kN_{G_0}$ in the physical residual Kummer cohomology. They stay independent over $L$. The residual orbit of $v'$ has dimension $p^2-1$ because any nonzero submodule of the source meets its socle. It follows from the rank of $Q_U$ and a residual unit minor that
+$$
+                       \mathbf Z_p[G_0]v'=Q_U .
+$$
+This is a full norm of the original finite coefficient and a genuine point generator of the old plane. It does not yet express $v'$ as the norm of a global $D$ point.
+
+At every old $R_0$ mark $x$ kills the complete local cohomology of each $D$ place at the preliminary depth, and at $R_1$ the same holds for $y$. At $R_2$ the whole coefficient $w$ has zero local class by the old-plane norm argument. Away from the marks the original source is usual, by split study/bad or the original good unramified descent. Thus $xyw$ is an actual usual class over $D$. We give the point comparison to specify the costs. For each nontrivial rational character orbit with cyclic subfield $C=D^H$, $|H|=p^2$, its numerator in $\mathbf Z_p[G]$ is $N_H(p-N_{G/H})$. These integral maps first take the norm to the true $C$, then map to the faithful norm variety via $p-N_{G/H}$ and back via its inclusion. They take usual classes to usual classes. Their sum is $p^3-N_G$. The trivial part of $xyw$ is zero. At the neutral faithful variety its finite usual Sha is killed by $\pi^2$, at the remaining ones by $\pi$; in every case $p$ kills this finite group since $p-1\ge4$, and their divisible Selmer parts are point-generated. Consequently $p^4 xyw$ is a point Kummer on $D$ through the working precision. Restrict to $L$, where it is $p^4 xyw_L$. The completed inclusion $M_D\subset M_L$ is saturated because these groups have no elliptic $p$-torsion and $D$ is the fixed field. Therefore there is $P'\in M_D$ congruent to $xyw_L$ with at most four coefficient places lost. Finite cohomology restriction is injective since $E[p](L)=0$, giving the same congruence in $D$. Here and below a congruence of point lattices to a finite depth is all that is required of this choice.
+
+Both $N_s P',N_t P'$ are divisible by the same large power of $p$ because $N_s xy=N_t xy=0$ at the working depth. Put $P=(1-N_s/p)(1-N_t/p)P'$. This is integral if the previous precision is at least two, has both norms literally zero, and agrees with $xyw_L$ with at most two more coefficient places lost. Equivalently one can first correct $N_s$ and then correct $N_t$ at the remaining depth. Choose all margins so the resulting congruence and the old point norm congruence hold through any specified depth.
+
+Let
+$$
+ K_{st}=\ker(N_s:M_D\to M_D)\cap\ker(N_t:M_D\to M_D),\qquad
+ Q_*=\mathbf Z_p[G]P\subset K_{st}.
+$$
+Faithful multiplicity one gives the rational dimension $p(p-1)^2$ of $K_{st}$: the two old character coordinates must be nonzero, the third is free. The lattice $Q_*$ is an image of the free $\mathbf Z_p$-module $A_*=\mathbf Z_p[G]/(N_s,N_t)$ of that rank. Let $R=k[x,y,z]/(x^p,y^p,z^p)$ with $z=u-1$. Its map to the true residual orbit of $w_L$ has kernel of dimension two, spanned by $N_G$ and its first socle predecessor $L_\nu$, characterized up to addition of $N_G$ by
+$$
+        (g-1)L_\nu=\nu(g)N_G \qquad (g\in G)
+$$
+after a common nonzero scalar or sign. Indeed the dual ideal has quotient $k[\epsilon]/\epsilon^2$ with tangent $\nu$, and taking its group-basis dual gives exactly this two-slot module. Both its vectors belong to $xyR$: its monomials are the full top monomial, or that monomial with one exponent decreased by one. Since $p\ge5$, both old exponents are still positive. The image of $R$ under multiplication by $xy$ has dimension $p(p-1)^2$. It follows that the residual orbit of $P$ in $M_D/p$ has dimension $p(p-1)^2-2$. Integral restriction to $L$ is saturated, so there is no loss from comparing these actual point reductions over the two fields. Any rational character component missing in the map from $A_*$ would lower the rank by at least $p-1>2$, the degree of a nontrivial rational orbit of $G$. Hence $Q_*=A_*$ integrally and has full rational rank in $K_{st}$.
+
+Let $T=K_{st}/Q_*$. It is finite. Since $K_{st}$ is saturated in $M_D$, its subgroup $T[p]$ is the two-dimensional kernel just counted, by the map $P_1+Q_*\mapsto pP_1\bmod pQ_*$. The identification multiplies by $xy$ in the residual group ring, and therefore gives $T[p]$ the actual two-slot action of $G$ with tangent $\nu$. There is further integral information: $N_s=0$ on this entire quotient, so it is a finite module over the discrete valuation ring $O_s=\mathbf Z_p[s]/(N_s)\simeq\mathbf Z_p[\zeta_p]$. Each elementary factor $O_s/\pi^i$ contributes $\min(i,p-1)$ to $\dim_k T[p]$. Since that dimension is two and $p-1>2$, the total $O_s$ length is two and $pT=0$. As $\nu(s)\ne0$, $s-1$ acts nontrivially, so $T$ is a single $O_s/\pi^2$. In particular
+$$
+       [K_{st}:Q_*]=p^2,\qquad
+       T\simeq k[\epsilon]/\epsilon^2,\quad
+       g\text{ acts by }1+\nu(g)\epsilon
+$$
+with a common change of scale of $\epsilon$ allowed. No individual prime of the coefficient field was substituted for the whole integral lattice.
+
+Finally put $H=\langle u\rangle$. The lattice $Q_*=A_*$ is free over $\mathbf Z_p[H]$, since both norm relations involve only the old variables. The Tate cohomology sequence gives
+$$
+   K_{st}^{H}/N_u K_{st}\ \simeq\ T^H/N_u T\ \simeq\ k.
+$$
+The last equality uses $pT=0$, $\nu(u)=1$, and the length-two Jordan action. The invariants on the left are precisely the genuine old mixed norm kernel $K_{st,U}$ in $M_U$. The actual $U$-point $N_uP$ is congruent to $xyv'$ through arbitrary prescribed finite depth and has both old norms zero. Its orbit is inside $N_u K_{st}$. Its residual orbit has dimension $(p-1)^2-1$ in $M_U/p$: multiplication by $xy$ on $k[G_0]$ has rank $(p-1)^2$ and its image contains the unique old relation $N_{G_0}$ for $v'$. Its integral orbit therefore has full rank $(p-1)^2$ by the same orbit-degree argument. As an $O_s$-sublattice of the saturated $K_{st,U}$ it has index exactly $p$, by the one-dimensional residual deficiency and ramification degree $p-1$. This proves that its orbit equals $N_uK_{st}$. The same argument gives $[K_{st,U}:xyQ_U]=p$. Taking the congruence of $N_uP$ and $xyv'$ at least modulo $p$ gives identical residual orbit images inside $K_{st,U}/p$ (saturation). Both index-$p$ lattices contain $pK_{st,U}$, so they are equal. We obtain the exact integral norm identity
+$$
+                 N_u K_{st}=xy Q_U,\qquad
+                 K_{st,U}/N_u K_{st}\simeq\mathbf F_p .
+$$
+This identifies the norm from the genuine mixed point lattice. A norm from a point outside this lattice can have canceling old norm components. No equality for the norm from the uncomputed rest of $M_D$, and no finiteness of the original base usual Sha, is deduced.

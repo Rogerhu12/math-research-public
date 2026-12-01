@@ -93,3 +93,5 @@
 已证明：充分大研究p有固定C，使eS在整个J₀(32p³)[p]上由n≤Cp、(n,2p)=1的T_nS实现。四维系数格保留整粘合，同层模微分与固定分量有限jet界给完整好Hecke代数的线性长度界；没有属值非零推论。 [完整证明](results/R1082-short-good-hecke-on-the-full-three-edge-image.md)。
 
 已证明：在加强的同一三标签选择上，所有p−1个特殊平面的原完整Heegner系数均返回实际norm-zero点；generic轨饱和、全WC核两Xi及norm=p²M_K，唯一exceptional轨指数p、全WC核一Xi及norm=p²M_K+pZ。整连接映射为中性方向的外积。 [完整证明](results/R1084-the-original-heegner-orbit-on-the-special-plane-pencil.md)。
+
+已证明：同一三标签完整源的旧平面真点范数生成整个Q_U，xyw可在D返回实际双norm-zero点；循环轨在Kst中的缺额恰为ν方向两位、指数p²。完整相对点范数NuKst=xyQ_U，Kst,U/NuKst=Fp；不把混合核结论外推到整个M_D。 [完整证明](results/R1084-three-label-mixed-point-lattice-its-two-digit-saturation-and-the-actual-relative-norm.md)。

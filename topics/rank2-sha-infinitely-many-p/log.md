@@ -181,3 +181,7 @@
 - 2026-12-01 00:11:05 UTC｜推送非快进后立即两库真pull --rebase：公开1d6384d8a99ddbc92f73363a795c7cbd2d086027（2026-12-01 00:10:55 UTC）、私库c5847a5de16fba81d6ed681b30803699ff977616（2026-12-01 00:11:05 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-12-01 00:11:20 UTC｜推送非快进后立即两库真pull --rebase：公开d04feeb34bf91ae8936f423dd19dbe28fedf47ee（2026-12-01 00:11:16 UTC）、私库42ed14e572598790697e6e4c6cf7b615d87c2400（2026-12-01 00:11:20 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 00:21:19 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核对原full-polynomial的旧平面两socle、xyusual的全部旧局部条件、p⁴点比较及两位norm校正、残核在xyR内、有限O_s长度2与Tate范数序列。修复两处LaTeX后按d6255407bb999e379737a5bc82a477e97d58c28f17cdfcfc9ce063539cc3000d冻结原稿；得到实际混合点范数而未宣称原全D系数为点或主目标已解。 同次将本课题HANDOFF核心重整为当前有效入口，原H逐字存HANDOFF-before-dec1-core-refresh.md，所有旧证明、日志与归档链保留。 00:15执行端重启丢失迁往tmpfs的Git对象缓存；native53969停在本结论非快进重基后、未推commit d60533af029279a8bfb8c431ef925195db7acec9，API核远端无该提交。完整未推工作树和Git日志保于public-before-executor-reset-20261201-0018，重建blob:none/depth128局部clone并按原完整文本恢复发表，非抹除草稿或改假设。 发表前两库真实pull --rebase成功：公开47ad5eb7ad8dcd9403bdb2da2964d2ed9b8a14c4（2026-12-01 00:21:10 UTC）、私库bc2c1302ecbcd13f53e827a476b828a369812a12（2026-12-01 00:21:19 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:21:34 UTC｜推送非快进后立即两库真pull --rebase：公开e57cc2f51e06ec3383c784d22ffbdc4e6707179a（2026-12-01 00:21:30 UTC）、私库99348bacd715927c263ab7277da05a72367260fe（2026-12-01 00:21:34 UTC）；四README未变、QUEUE保持，重推同一结论。
