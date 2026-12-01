@@ -154,3 +154,11 @@
 - 冻结a89a801de1fae3bb51aca8dbcf0ea0badc4b7778；global全文独审PASS，root全文终核。K_s每p位唯一取a≡1 mod3的固定CM嵌入；拓到p挠后的重标只乘s次单位根，A₁^s的该共轭确为A_a^s。两倍剩余次数、未歧整深度、全首U质量及Möbius和逐式核清，未用另一素位替换原whole。
 - 同一个Q及j=√−3的微分归一使短式x(jT)=−(x+4/x²)/3；C与jC求和后系数−1/3，无缺p−1，目标各真三挠值非零仍不排加权和的p整除。只改原t上界及同一值的标记读数，未给l的正线性下界。
 - H前态逐字存handoff-archive-2026-12-01-before-all-cyclotomic-places.md，旧全部公式/零支沿归档链保留。R1719已单推c6ce9144ccc19d30e1904d91e00d63778910ef13。最近真实pull08:30:29，两README空差异；下一次≤09:30:29计划09:10。O1实际whole、O2大r、global全部非CM门继续，O0–O6全OPEN。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1721 真三挠节点读数与深轴校准
+
+- [R1721](results/R1721-original-marked-flex-height-two-Cartier-and-deep-axis-calibration.md)在原Q₋的满六真实同源节点，规范Vélu三挠值X_C与z_C=(γU)^(p−1)满足y=z_CY、Y(0)=−ρ⁻¹；真高度二两支给Y=ρ⁻¹v₂,t、H_t=−ρ⁻²z_Cv₂,t mod z_C^p。原三挠根P₃及Lagrange反演付全部r<p槽，特别3G_new=ε[τ^(p−2)](τ²P₃)'/V。首四次项严格锁G_l=binom(m,k)^−2=(4A₁²)^−1、Nκ_src=−4G_l及G_l³y₀=−3w₀/64。每个实际X_C深4/(p+1)，全部配对核值之积深2；这校准原深轴泛函，仍不代指定whole向量。
+- 冻结96238572f4737c2156f80031f7e74dcd910ac2d6；O2全文独审PASS，root全文终核并亲回读R1516.(1–15)、R1698.(2–3)的严格源和实际微分。原核乘积给y/z_C的负号，源literal H整零与真实两composition给完整短窗；未反除零的h，实际(v₂+1)/h正则。
+- 根逐项核r=d的V^p/负号及ρ⁶、目标三挠四次方程、D₀多项式系数和6k≡1。普通反演只到r<p；G_l仍为校准轴单位，实际L_y与wild除层未被替换。f8dbd450旧合稿未挂用；全深度段拆1723另独推。
+- H完整前态逐字归档handoff-archive-2026-12-01-before-marked-height-two-reader.md，重新整理当前入口，旧全部公式和pins保归档链。R1720单推726eedb44a99146b4f5d30bec10d4c728ec1b5c4。最近真实pull08:30:29两README空差异，下一次≤09:30:29计划09:10；O0–O6全OPEN。无数学程序。

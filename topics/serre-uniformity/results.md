@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三挠节点的完整短窗与深轴规范常数**：[R1721](results/R1721-original-marked-flex-height-two-Cartier-and-deep-axis-calibration.md)在原Q₋的满六真实同源节点，规范Vélu三挠值X_C与z_C=(γU)^(p−1)满足y=z_CY、Y(0)=−ρ⁻¹；真高度二两支给Y=ρ⁻¹v₂,t、H_t=−ρ⁻²z_Cv₂,t mod z_C^p。原三挠根P₃及Lagrange反演付全部r<p槽，特别3G_new=ε[τ^(p−2)](τ²P₃)'/V。首四次项严格锁G_l=binom(m,k)^−2=(4A₁²)^−1、Nκ_src=−4G_l及G_l³y₀=−3w₀/64。每个实际X_C深4/(p+1)，全部配对核值之积深2；这校准原深轴泛函，仍不代指定whole向量。
+
 - **全部圆分素位的原深度预算与真三挠截面读数**：[R1720](results/R1720-original-all-cyclotomic-places-and-marked-three-torsion-congruence-budget.md)将同一个A_p^s在K_s全部p位的真实首U份额逐位扣出：Σ_(a≡1 mod3)(1−a/s)=φ(s)/4+∏_(ℓ|s,ℓ≠3)(1−χ₋₃(ℓ))/6。全部S_a保高p进位，原t=vη=vS_p≤ΣvS_a≤(1/8+o(1))p；至少1/4−o(1)的真实素位深≤1，但不指定原a1。原Q=(0,±1)与j=√−3的两Vélu式另给A_a=−⅓Σ_Cχ_a(C)x_C(φ_CQ)=−Σ_(T≠0)χ_a(T)/x(T)²，全p+1核且不除p−1。仍缺原周期随p的强制下界或指定whole深轴非零。
 
 - **双包可除迫原分母多重标量位，单反向包的扩大饱和窗**：[R1719](results/R1719-original-two-packet-divisibility-and-many-double-scalar-denominator-primes.md)若两个原四维切线格均不p饱和，真共同次数≤64域上固定负位三维盒给μ(N₋)≪r²p^(-1/3)。除O(1+r²/p²)外正位均为两个CM的指定标量、m_i偶且L分裂；真六列还原核各承μ≪r²p^(-4/3)，故原Z须有≫p^(4/3)个不同此类素数，每个≥p⁴/16。单反向包不饱和已由ERS奇重位和G约化阶r迫r²≫p³log r，故r≳p^(3/2)√log p；这推进实际饱和窗，但任意大r仍留。全三标记同步亦排除1704条件例中的跨号位。
