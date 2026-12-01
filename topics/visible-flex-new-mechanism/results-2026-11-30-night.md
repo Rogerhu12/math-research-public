@@ -320,3 +320,5 @@
 - [真39的完整末端与非线性晚弧后继](computations/request-r938-change-the-whole-terminal-of-the-39-update-nonlinear-helical-sphere-20261201.json)：真实晚时XYZ与整端径/双幅同场重算。
 
 - [H71真实一端符号与第四空间阶](results/R935-one-strict-elliptic-cubic-sign-and-the-measured-fourth-spatial-order.md)：参数零点未闭，真四阶大残量直接给下一修正。
+
+- [两实帽非轴边通量与全中心椭球](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：有限矩阵下界、同标弦完整允许区间和正向姿态选择。
