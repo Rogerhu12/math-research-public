@@ -1,0 +1,39 @@
+{
+  "whole_read": true,
+  "bytes": 25017,
+  "git_blob_sha": "9610ae9359f41f7d226cfbd17e405dcd30ffa603",
+  "sha256": "035ca532271d3cbeae0b123df4707d98d8c4248ceca6e7b669767238b2ace2d5",
+  "antecedents_whole_read": [
+    {
+      "result": "R1021",
+      "bytes": 29988,
+      "git_blob_sha": "67e399d64a36fc510da32eb0441ddb80e00d6405"
+    },
+    {
+      "result": "R1025",
+      "bytes": 39115,
+      "git_blob_sha": "05b9ee6e3b65c6f1bd3fa4c07a8de9fc36631ac6",
+      "truncation_76_tokens_recovered": true
+    }
+  ],
+  "verdict": "passed in stated full augmented static metric-design scope",
+  "checks": [
+    "exact cancellation of Zrv and both Dz principal terms in physical cut trace",
+    "k=n_h/n_z gives finite-angle principal coefficient with positive lower bound",
+    "genuine angular gain for two primitive trace remainders",
+    "full graph and E^s cut regularity without invented high radial derivatives",
+    "unchanged tail/return domain and countable radial controls only rank-one gate addition",
+    "positive multiplier T, M compact reduction preserving complete source space",
+    "holomorphic Fredholm family and correctly ordered full inverse",
+    "good angles in [.5,.75], not fixed endpoint claim",
+    "only local corrected nearby inverse, no claim nonzero gate forcing is solved"
+  ],
+  "limits": [
+    "same two genuine but unmatched half-surfaces",
+    "metric-design control increments remain allowed",
+    "not a fixed-g shape-only inverse",
+    "finite-angle true residual unsolved",
+    "no macro movie, full union normal tube or reach/diameter certificate"
+  ],
+  "review_utc": "2026-12-01 20:06:14 UTC"
+}

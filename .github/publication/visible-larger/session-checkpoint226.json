@@ -1,0 +1,1220 @@
+{
+  "schema": "root-continuation-checkpoint226-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "recorded_utc": "2026-12-01 20:28:33 UTC",
+  "previous_checkpoint": {
+    "role": "Exact continuation after actual224; complete225 source closure and R1297–1302 mathematical reviews",
+    "path": ".github/publication/visible-larger/session-checkpoint225.json",
+    "name": "session-checkpoint225.json",
+    "bytes": 45987,
+    "sha256": "aa9bb611ae17be51f48021990950a85a4fc7aaa3c91afdbfb7359a03720bffcc",
+    "git_blob_sha": "0837ee52c10f770c4426ab9c1161c8d86c92ec81"
+  },
+  "topic_complete": false,
+  "rules": {
+    "root_git": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "latest_actual_public_root_pull": {
+      "utc": "2026-12-01T19:50:24.402237+00:00",
+      "head": "1e1f75660588cd658e4778706b6c1476ce5fbb38",
+      "readmes_immediately_checked": true,
+      "both_unchanged": true
+    },
+    "latest_native_attempt": {
+      "utc": "2026-12-01T19:47:10Z",
+      "outcome": "No usable execution environment, not a pull"
+    },
+    "actual_api_backoff": "19:15:44 core403, normal single GET resumed19:21:10; no credential change",
+    "metadata_snapshot": {
+      "head": "8a428a5a587db153a08dd379b5034ca62d22da98",
+      "root_tree": "ae2dc26a3c0efc98a01f1452857abd2b42fa92fd",
+      "topic_tree": "a85e46b8ace662c6fb5a45f21b141c415e88949b",
+      "topic_bytes": 199959289,
+      "readmes_unchanged": true,
+      "is_git_pull": false
+    }
+  },
+  "actual225": {
+    "head": "09be3eb50c9a589b36673568a6346871fab2e3cc",
+    "topicBytes": 199971553,
+    "verification": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-completed-reports-manifest.json",
+        "expected_bytes": 7611,
+        "actual_bytes": 7611,
+        "sha_match": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+        "expected_bytes": 3850,
+        "actual_bytes": 3850,
+        "sha_match": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-run94-run142-completed-report-retirement.md",
+        "expected_bytes": 5819,
+        "actual_bytes": 5819,
+        "sha_match": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+        "expected_bytes": 8756,
+        "actual_bytes": 8756,
+        "sha_match": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+        "expected_bytes": 12753,
+        "actual_bytes": 12753,
+        "sha_match": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/results/R1297-joining-two-fixed-positive-shoulders-through-a-whole-flat-band-with-moving-rulings.md",
+        "expected_bytes": 32685,
+        "actual_bytes": 32685,
+        "sha_match": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/results/R1298-nonlinear-boundary-response-through-both-complete-mixed-type-corridors.md",
+        "expected_bytes": 29617,
+        "actual_bytes": 29617,
+        "sha_match": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/results/R1299-the-actual-world-angle-is-controllable-on-both-complete-mixed-corridors.md",
+        "expected_bytes": 13796,
+        "actual_bytes": 13796,
+        "sha_match": true
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/results/R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md",
+        "expected_bytes": 21748,
+        "actual_bytes": 21748,
+        "sha_match": true
+      }
+    ],
+    "retirements": [
+      {
+        "run": 84,
+        "gross": 48835,
+        "recipe": 17280,
+        "receiptBytes": 2851,
+        "receiptGit": "61df436f56a137e45ca32e384aff2b87577840f6",
+        "directNet": 28704,
+        "deleted": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run84-wide-periodic-lip-reach-46221177238-1.json",
+            "absent": true
+          }
+        ]
+      },
+      {
+        "run": 94,
+        "gross": 35943,
+        "recipe": 8756,
+        "receiptBytes": 2868,
+        "receiptGit": "85327d2d886b5c6aacf3c532ee489f9c17a208d9",
+        "directNet": 24319,
+        "deleted": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+            "absent": true
+          }
+        ]
+      },
+      {
+        "run": 142,
+        "gross": 58345,
+        "recipe": 12753,
+        "receiptBytes": 3435,
+        "receiptGit": "a8b1df9da6e1d0ed14c18fc5680b124dc8f4cfdb",
+        "directNet": 42157,
+        "deleted": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json",
+            "absent": true
+          },
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json",
+            "absent": true
+          },
+          {
+            "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json",
+            "absent": true
+          }
+        ]
+      }
+    ],
+    "totalDirectNet": 95180,
+    "control": {
+      "commit": "7598c4124270445bc28ec606b3af16f9234399ee",
+      "tree": "8392b5731332aaabece68fa14f9a113143c1b52b",
+      "previous": "75198717c40bf65002603c6c5d468262d8bd64fd",
+      "batch": {
+        "role": "Seven independent ordinary CLI items: three fully reviewed retirements and R1297–R1300",
+        "path": ".github/publication/visible-larger/batch.json",
+        "name": "batch.json",
+        "bytes": 32148,
+        "sha256": "e4cecb72801a2e8b37fedfe2a86934fb426de97b8959f85e956db4c1d0cfa6f3",
+        "git_blob_sha": "b52dc80f0363b8fe567fa0e329a7a5dd631b3d27"
+      },
+      "checkpoint": {
+        "role": "Exact continuation after actual224; complete225 source closure and R1297–1302 mathematical reviews",
+        "path": ".github/publication/visible-larger/session-checkpoint225.json",
+        "name": "session-checkpoint225.json",
+        "bytes": 45987,
+        "sha256": "aa9bb611ae17be51f48021990950a85a4fc7aaa3c91afdbfb7359a03720bffcc",
+        "git_blob_sha": "0837ee52c10f770c4426ab9c1161c8d86c92ec81"
+      },
+      "ref_update": {
+        "success": true
+      }
+    },
+    "actual_run": 46732652907,
+    "actual_job": 142947960398,
+    "completed_utc": "2026-12-01T20:14:16Z",
+    "commits": [
+      {
+        "sha": "a579e9274c84fbbfe6c0843bc41b86a251aa2892",
+        "message": "proof(visible-larger): transport both mixed banks through the full inward shoulders to the same flat circle\n\nVisible-Larger-Payload: ffbee34ac09b6241835b6ef032a26dfcabbe6512ccbd251db57480191c2509ae",
+        "date": "2026-12-01T20:14:12Z"
+      },
+      {
+        "sha": "a59b4f7181008a7a9a443cae6fc471730465abfc",
+        "message": "proof(visible-larger): control the genuine half-world angle on both complete mixed corridors\n\nVisible-Larger-Payload: 024c2f4ff139e553e9954730bc88370ecc4f0bb77478591ec2c2829fd46110cf",
+        "date": "2026-12-01T20:14:07Z"
+      },
+      {
+        "sha": "7d9a873ce14efc8c37e0253fd7f3d5d87396bd99",
+        "message": "proof(visible-larger): solve the actual nonlinear boundary response through both whole mixed corridors\n\nVisible-Larger-Payload: b83f6bb28e656873346129d33bc95b4ff30447b312b1ea62fd7a3bd8bcdd616e",
+        "date": "2026-12-01T20:14:03Z"
+      },
+      {
+        "sha": "22d704ab4bf9ff8cde32c359f598dfd8db2eb8f2",
+        "message": "proof(visible-larger): join two fixed positive shoulders through the whole flat band with actual moving rulings\n\nVisible-Larger-Payload: 189ad9a5abaea4572537e331878a6df4386f3d5cfde95e9e3f40411e38d40598",
+        "date": "2026-12-01T20:13:58Z"
+      },
+      {
+        "sha": "5f2e7e4caf7b13bd06b87d5f717b3b20de827bf8",
+        "message": "maintenance(visible-larger): retire completed original Run142 reports with exact retained generation and history\n\nVisible-Larger-Payload: 3499078288eb9821a40b6105362344c7d3fe127b4184593e0ad710a565bc0001",
+        "date": "2026-12-01T20:13:54Z"
+      },
+      {
+        "sha": "fc7eae405ebdcc67b47df77aa405bca7de0d516e",
+        "message": "maintenance(visible-larger): retire completed original Run94 reports with exact retained generation and history\n\nVisible-Larger-Payload: 858e7e8f3e651ddf10f6d4e46981ce051b7e00adb00b5fcff334f6d2f54c75ac",
+        "date": "2026-12-01T20:13:38Z"
+      },
+      {
+        "sha": "c713f6e74b2a3af75d0711b8fc64b86b6aebafcf",
+        "message": "maintenance(visible-larger): retire completed original Run84 reports with exact retained generation and history\n\nVisible-Larger-Payload: de9cbab10097a8af43750e47d74fdb65781d5be91916c7931274ee71a0adfea8",
+        "date": "2026-12-01T20:13:17Z"
+      }
+    ],
+    "root_last_actual_pull": {
+      "utc": "2026-12-01T20:14:11.120209+00:00",
+      "head": "a59b4f7181008a7a9a443cae6fc471730465abfc",
+      "both_READMEs_unchanged": true
+    },
+    "full_job_log": "Metadata unknown; not claimed read."
+  },
+  "current_producers": [
+    {
+      "run": 159,
+      "path": "topics/visible-flex-larger-amplitude/notes/run159-free-caps-46596944893.json",
+      "bytes": 30225,
+      "git_blob_sha": "5893ff6e614fa0c66950eae1056af64b68957ab9",
+      "sha256": "4a6dc230fd188b591e2a687bd1a659b3bae2e283ce01baaabfa4226f7a393b10",
+      "observed_utc": "2026-12-01T19:08:14.939746+00:00",
+      "source": "Whole original prior version plus every changed field were read; complete current body authenticated, no raw binary read."
+    },
+    {
+      "run": 160,
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 23013,
+      "git_blob_sha": "e5e335d86e3ee8ac39f0e7fce03581f8a64048a6",
+      "sha256": "271e7880b3f5b5b43ba86e15a2f9b6ff0a759d3f6e2db4ca096d647a13190c44",
+      "observed_utc": "2026-12-01T20:20:06.654584+00:00",
+      "source": "Whole original prior version plus every changed field were read; complete current body authenticated, no raw binary read."
+    },
+    {
+      "run": 163,
+      "path": "topics/visible-flex-larger-amplitude/notes/run163-periodic-torus-46643287633.json",
+      "bytes": 29302,
+      "git_blob_sha": "6662e4bce5863aaeb75bb902528bd99341b8d24e",
+      "sha256": "639f21aef4cec72b198e6161f2033d32ec531ded0aad7caade7f44d47680c5ca",
+      "observed_utc": "2026-12-01T20:23:55.819716+00:00",
+      "source": "Whole original prior version plus every changed field were read; complete current body authenticated, no raw binary read."
+    },
+    {
+      "run": 164,
+      "path": "topics/visible-flex-larger-amplitude/notes/run164-rank-one-torus-46688370893.json",
+      "bytes": 33187,
+      "git_blob_sha": "8d710a8c7e2a9dc2a44ac9c98ac0aafac1e770cf",
+      "sha256": "6667e4fde38dac5df5ad360734c75ad58374de3701dceb0627eb4eee812b065e",
+      "observed_utc": "2026-12-01T20:25:18.868303+00:00",
+      "source": "Whole original prior version plus every changed field were read; complete current body authenticated, no raw binary read."
+    },
+    {
+      "run": 165,
+      "path": "topics/visible-flex-larger-amplitude/notes/run165-closed-laurent-sections-46708577809.json",
+      "bytes": 44189,
+      "git_blob_sha": "46893c5d966f4dc53a68b2565b196445e6ae79f5",
+      "sha256": "71c1f15fd3f41e06c26173b3b15977b809c5d0409c180f0b9519023d7fd4770c",
+      "observed_utc": "2026-12-01T19:18:28.310715+00:00",
+      "source": "Whole original prior version plus every changed field were read; complete current body authenticated, no raw binary read."
+    }
+  ],
+  "Run159": {
+    "all_twelve_designs_actual_complete": true,
+    "seed05_original_raw": {
+      "actual_uploaded_utc": "2026-12-01T19:06:02.801760+00:00",
+      "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+      "attempt": "1",
+      "digest": "sha256:fc1899a9246d0808090835840d44160fef6bdd05127846bc6d9218996375a8a1",
+      "id": 15525289806,
+      "name": "run159-full-46596944893-seed-05-46707259254-1",
+      "phase": "design",
+      "root_run": "46596944893",
+      "size_in_bytes": 1276036,
+      "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "task": "seed-05",
+      "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46707259254/artifacts/15525289806",
+      "workflow_run": "46707259254"
+    },
+    "refine_actual_run": 46722581554,
+    "refine_PID": 2985,
+    "started_utc": "2026-12-01T19:08:13.848156+00:00",
+    "frozen_metric_digest": "8ce9766d5a0d377f0663b7ac617b01f5fadcf91597d1ec4594d51523e537fee1",
+    "whole_freeze": {
+      "bytes": 20361,
+      "sha256": "cbd463259eb576041852ee9357cbf8fef201f4579c63f55431b405e74013e239"
+    },
+    "F3_not_complete": true,
+    "Run161": "Still inactive until actual original159 F3",
+    "unchanged_whole_producer": true,
+    "meaning": "All twelve original designs truly complete; one actual fixed-g refine46722581554/PID2985. Original F3 not complete, Run161 stays INACTIVE. No duplicate dispatch."
+  },
+  "Run160": {
+    "status": "Actual unit10/46735761010/PID3834 since20:20:04, all original C1/2/3 unfinished.",
+    "source": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "admin": "a3082b5003d74d56ed3424229675ed5da7918225",
+    "parent": {
+      "actual_input_ready": true,
+      "actual_upload_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46726218214/artifacts/15535311828",
+      "actual_uploaded_utc": "2026-12-01T20:15:37.139153+00:00",
+      "admin_source_commit": "a3082b5003d74d56ed3424229675ed5da7918225",
+      "archive_bytes": 31332235,
+      "archive_sha256": "0044ec9ffd85d5f44018c61fc16036ffef1dc6ff5a33791754b0d043841b27b3",
+      "artifact_id": 15535311828,
+      "artifact_name": "run160-full-46608349857-unit-9-46726218214-1",
+      "has_scientific_ledger": true,
+      "kind": "certificate",
+      "ledger_identity": {
+        "bytes": 3260416,
+        "sha256": "9b90d28ac813c84bd1a2d7e0aefc9227932f7a8882e245f27fd7658aeffd77fa"
+      },
+      "original_root_run": 46588052099,
+      "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+      "root_run": "46608349857",
+      "run_attempt": 1,
+      "run_id": 46726218214,
+      "schema": "run160-actual-uploaded-parent-v1",
+      "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "unit": 9
+    },
+    "parent_counts": {
+      "evaluations": 2560,
+      "splits": 256,
+      "negative": 1595,
+      "unresolved": 709
+    }
+  },
+  "Run163": {
+    "original_source": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+    "A2": "96ce38cab865a4000eeed9e8f08cc569c87fe857",
+    "B": "3cc7e5d7f898c2c8410fe8d3741a5f98795ab42c",
+    "bootstrap": 46721360622,
+    "bootstrap_job": 142907361380,
+    "actual_recovery": 46722271888,
+    "actual_recovery_job": 142910632259,
+    "original_lost_run": 46643287633,
+    "original_lost_00_scientific_exit": "unknown; no raw",
+    "observed_utc": "2026-12-01T19:48:05.009225+00:00",
+    "actual_child_pid": 5134,
+    "actual_child_start": "2026-12-01T19:48:03.742945+00:00",
+    "current_original_stage": "D2",
+    "completed_steps": 32,
+    "declared_steps": 128,
+    "meaning": "The sole genuine fresh reconstruction of the original complete00 D1/D2/D3 budgets has passed D1 and is at D2. Eleven original true complete parents untouched. Not the lost original run returning. No native or tool duplicate firstlaunch, even if environment returns.",
+    "full_semantic_difference": {
+      "old_sha": "2de9e66ab68664e6482958334ac552f0298a5db0",
+      "new_sha": "454233b0490df5c5bf8bd9a4e6bc029b61b94854",
+      "diff": [
+        {
+          "path": "/actual_rule_pull/actual_checked_commit",
+          "before": "e875fb0bc73e310d1665c4c9cf57c89182bf4c4b",
+          "after": "2683536ce927ccee86aa6623288e45db45210ea0"
+        },
+        {
+          "path": "/actual_rule_pull/actual_main_head",
+          "before": "e875fb0bc73e310d1665c4c9cf57c89182bf4c4b",
+          "after": "2683536ce927ccee86aa6623288e45db45210ea0"
+        },
+        {
+          "path": "/actual_rule_pull/actual_pull_utc",
+          "before": "2026-12-01T19:26:41.583146+00:00",
+          "after": "2026-12-01T19:48:04.178622+00:00"
+        },
+        {
+          "path": "/actual_topic_metadata_census/actual_checkout_HEAD",
+          "before": "e875fb0bc73e310d1665c4c9cf57c89182bf4c4b",
+          "after": "2683536ce927ccee86aa6623288e45db45210ea0"
+        },
+        {
+          "path": "/actual_topic_metadata_census/blob_path_count",
+          "before": 13458,
+          "after": 13462
+        },
+        {
+          "path": "/actual_topic_metadata_census/topic_tree_sha",
+          "before": "adcc64a150b4068c91a94a9338dacaec65dcc5af",
+          "after": "4b2056ccf8b12a31098792d03e60e008db3ae2b3"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/git_blob_sha",
+          "before": "65dccb4c7c6026e94e1c921366952c96153f9647",
+          "after": "6c3702c2f511bcb1456cc689655d69040afee4f9"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/path",
+          "before": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/administrative/administrative-topic-censuses/0-e875fb0bc73e310d1665c4c9cf57c89182bf4c4b.json",
+          "after": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/administrative/administrative-topic-censuses/0-2683536ce927ccee86aa6623288e45db45210ea0.json"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/sha256",
+          "before": "743af4de0288d16cb6bde6d1c93bc3786eca5efa5b2003c5c9d199cffa096561",
+          "after": "05841f53c8d4324dd2e7baca6eb62a4b751f8939de5b479cc8a6b7bd374231b5"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_topic_blob_bytes",
+          "before": 199989652,
+          "after": 199986295
+        },
+        {
+          "path": "/complete_current_worker_pull_history/bytes",
+          "before": 6865,
+          "after": 9609
+        },
+        {
+          "path": "/complete_current_worker_pull_history/sha256",
+          "before": "333b566db3f017610595afe38516724456843e3e9663b80f783f4d654a8e35c4",
+          "after": "79944336af03ebb577b26789d78e344061bf5128328165c446ade71ba5b0404d"
+        },
+        {
+          "path": "/observed_utc",
+          "before": "2026-12-01T19:26:42.586509+00:00",
+          "after": "2026-12-01T19:48:05.009225+00:00"
+        },
+        {
+          "path": "/tasks/seed-00/complete_original_worker_history/bytes",
+          "before": 7202,
+          "after": 8688
+        },
+        {
+          "path": "/tasks/seed-00/complete_original_worker_history/sha256",
+          "before": "a75eef8c9a65e85e35b78ef342b1e70e0e33294f6e476f29c981a1eeb3117409",
+          "after": "fba7199be35549559290265c8a9a4efde668b4beed9156fa6f024838bb468230"
+        },
+        {
+          "path": "/tasks/seed-00/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46722271888-1-003.log",
+          "after": "administrative/child-46722271888-1-005.log"
+        },
+        {
+          "path": "/tasks/seed-00/current_worker/last_actual_child/pid",
+          "before": 4383,
+          "after": 5134
+        },
+        {
+          "path": "/tasks/seed-00/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T19:26:41.233359+00:00",
+          "after": "2026-12-01T19:48:03.742945+00:00"
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/actual_original_report/bytes",
+          "before": 221,
+          "after": 222
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/actual_original_report/path",
+          "before": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-00/D1/worker_status.json",
+          "after": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-00/D2/worker_status.json"
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/actual_original_report/sha256",
+          "before": "19b1173b0e4d4e6b52127d1cd1023b596061f370562eaba1415313e762be0579",
+          "after": "e5d354c9f08ecb57d488b0d08bce303d1005e77508ff890290402b6dd1a864c0"
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/completed_steps",
+          "before": 64,
+          "after": 32
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/declared_steps",
+          "before": 96,
+          "after": 128
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/stage",
+          "before": "D1",
+          "after": "D2"
+        }
+      ]
+    },
+    "current": "Unique actual recovery46722271888 PID6430 since20:23:54; same recovery completed96/128 D2, its actual D1 paid; eleven original completed parents protected; lost old00 exit and full raw still unknown.",
+    "never_first_dispatch_again": true
+  },
+  "Run164": {
+    "run": 46688370893,
+    "observation": "19:27 whole original producer:00/06/09/11D1 64/96; remaining8D1 32/96; every design still incomplete",
+    "all_original_budgets_unchanged": true,
+    "observed_utc": "2026-12-01T19:51:17.942400+00:00",
+    "D1_64_of_96": [
+      "00",
+      "03",
+      "04",
+      "06",
+      "09",
+      "10",
+      "11"
+    ],
+    "D1_32_of_96": [
+      "01",
+      "02",
+      "05",
+      "07",
+      "08"
+    ],
+    "all_twelve_incomplete": true,
+    "full_semantic_difference": {
+      "old_sha": "1d7d01138691424bbbaedb8f7b03f503974aca22",
+      "new_sha": "06fc5302808d2dba263e294728377888aee6aa32",
+      "diff": [
+        {
+          "path": "/actual_rule_pull/actual_checked_commit",
+          "before": "31ed02402d31f03679d57e9490d212d368422a1f",
+          "after": "23a07909f6352ac1cac5e243a2baca6644b39d58"
+        },
+        {
+          "path": "/actual_rule_pull/actual_main_head",
+          "before": "31ed02402d31f03679d57e9490d212d368422a1f",
+          "after": "23a07909f6352ac1cac5e243a2baca6644b39d58"
+        },
+        {
+          "path": "/actual_rule_pull/actual_pull_utc",
+          "before": "2026-12-01T19:27:07.737509+00:00",
+          "after": "2026-12-01T19:51:17.154334+00:00"
+        },
+        {
+          "path": "/actual_topic_metadata_census/actual_checkout_HEAD",
+          "before": "31ed02402d31f03679d57e9490d212d368422a1f",
+          "after": "23a07909f6352ac1cac5e243a2baca6644b39d58"
+        },
+        {
+          "path": "/actual_topic_metadata_census/blob_path_count",
+          "before": 13462,
+          "after": 13464
+        },
+        {
+          "path": "/actual_topic_metadata_census/topic_tree_sha",
+          "before": "4d5e29091a14aa8cddfe1c674002e4281b1c7d9b",
+          "after": "6b14f053b1942f6fced939d1a1de4b41f88fdb81"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/git_blob_sha",
+          "before": "23c4eb66686acf6343631fcfaa35970a70225b8c",
+          "after": "2fb1fd8ff578b6e9c0e502960997afedb75bb2f3"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/path",
+          "before": "/home/runner/work/math-research-public/math-research-public/scientific/run164-output/administrative/administrative-topic-censuses/0-31ed02402d31f03679d57e9490d212d368422a1f.json",
+          "after": "/home/runner/work/math-research-public/math-research-public/scientific/run164-output/administrative/administrative-topic-censuses/0-23a07909f6352ac1cac5e243a2baca6644b39d58.json"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/sha256",
+          "before": "2aa605afa6b43c91d2aa812d1aa9a663cd0663c7c03ac962a1414323239cbe8b",
+          "after": "02f2d0fbd373ac0e6bbf9c0c0bc034208c1e9bfc841e6b609e4983c2e6e6d02e"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_topic_blob_bytes",
+          "before": 199986586,
+          "after": 199959590
+        },
+        {
+          "path": "/complete_current_worker_pull_history/bytes",
+          "before": 9612,
+          "after": 8237
+        },
+        {
+          "path": "/complete_current_worker_pull_history/sha256",
+          "before": "b9438b4c4638b2861c3b679ad9b97ca3aca2d1cab60fc8f30f948ed8495cb101",
+          "after": "391c55241509c3d4fe9ac0e9b441dfa078f608889025af007319b48da8cceb06"
+        },
+        {
+          "path": "/executed_administrative_runtime/observed_utc",
+          "before": "2026-12-01T16:27:25.507042+00:00",
+          "after": "2026-12-01T16:23:34.810664+00:00"
+        },
+        {
+          "path": "/executed_administrative_runtime/pid",
+          "before": 2739,
+          "after": 2840
+        },
+        {
+          "path": "/observed_utc",
+          "before": "2026-12-01T19:27:08.746851+00:00",
+          "after": "2026-12-01T19:51:17.942400+00:00"
+        },
+        {
+          "path": "/tasks/seed-00/complete_original_worker_history/sha256",
+          "before": "f0cee3f1e077f26ffb4bad442e5e76715af86a86bf552b70fde4058809bbb125",
+          "after": "71abb72c782099ebf1e5be5c1b510edfecd324fa29e65593c1c6c0754ef52963"
+        },
+        {
+          "path": "/tasks/seed-03/complete_original_worker_history/bytes",
+          "before": 6435,
+          "after": 7178
+        },
+        {
+          "path": "/tasks/seed-03/complete_original_worker_history/sha256",
+          "before": "1673dd748521e3224fa64e4962711fcf0f020d85c3f154ddd7dc7c633a76c620",
+          "after": "90091901833f3ba4b311fd33f6f4329d67f30353e2250efe4cc6aa32a8cb4054"
+        },
+        {
+          "path": "/tasks/seed-03/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46688370893-1-002.log",
+          "after": "administrative/child-46688370893-1-003.log"
+        },
+        {
+          "path": "/tasks/seed-03/current_worker/last_actual_child/pid",
+          "before": 4458,
+          "after": 6234
+        },
+        {
+          "path": "/tasks/seed-03/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T18:03:16.153911+00:00",
+          "after": "2026-12-01T19:51:16.668640+00:00"
+        },
+        {
+          "path": "/tasks/seed-03/scientific_progress/last_original_report/actual_original_report/sha256",
+          "before": "8caf70a153ccedd5cc6e7ea594807bc622e1d5b9ed72caade1eed9db9e9ecfc0",
+          "after": "abcb09bc563be81f98040ffb617286fde267efcf0e2b3a9a9af13bb3f317a8f3"
+        },
+        {
+          "path": "/tasks/seed-03/scientific_progress/last_original_report/completed_steps",
+          "before": 32,
+          "after": 64
+        },
+        {
+          "path": "/tasks/seed-04/complete_original_worker_history/bytes",
+          "before": 6435,
+          "after": 7178
+        },
+        {
+          "path": "/tasks/seed-04/complete_original_worker_history/sha256",
+          "before": "3325da6cefc6ca979afdea01e17f708c44606eadca5f66cb510f81f448b34b22",
+          "after": "e5cc3910b40de5de9a10154000b574de81d0c74b7e3540b540b52d1c53156cdf"
+        },
+        {
+          "path": "/tasks/seed-04/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46688370893-1-002.log",
+          "after": "administrative/child-46688370893-1-003.log"
+        },
+        {
+          "path": "/tasks/seed-04/current_worker/last_actual_child/pid",
+          "before": 5540,
+          "after": 7086
+        },
+        {
+          "path": "/tasks/seed-04/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T17:55:59.380731+00:00",
+          "after": "2026-12-01T19:42:30.051354+00:00"
+        },
+        {
+          "path": "/tasks/seed-04/scientific_progress/last_original_report/actual_original_report/sha256",
+          "before": "8caf70a153ccedd5cc6e7ea594807bc622e1d5b9ed72caade1eed9db9e9ecfc0",
+          "after": "abcb09bc563be81f98040ffb617286fde267efcf0e2b3a9a9af13bb3f317a8f3"
+        },
+        {
+          "path": "/tasks/seed-04/scientific_progress/last_original_report/completed_steps",
+          "before": 32,
+          "after": 64
+        },
+        {
+          "path": "/tasks/seed-07/complete_original_worker_history/sha256",
+          "before": "51218c2a4c2d24e70899b0c5ee19bc39833f463caa2e41471358b63dbc47b66d",
+          "after": "0af169c9c6919b7bf3ef3cb9abe75aa7fe4579f67b6153cab60121bdd90ec312"
+        },
+        {
+          "path": "/tasks/seed-09/complete_original_worker_history/sha256",
+          "before": "5a3fcd9183e5cb23ea64653245e931869f9ac89e86ed30772b4dda3b3d8bead7",
+          "after": "2372beaff245bd838ff24d2d1e3151a4174d74533d7196a94ac5d8c276f2f293"
+        },
+        {
+          "path": "/tasks/seed-10/complete_original_worker_history/bytes",
+          "before": 6438,
+          "after": 7182
+        },
+        {
+          "path": "/tasks/seed-10/complete_original_worker_history/sha256",
+          "before": "7d2bb0d5bb7b03399014388090e79873b02651d01a34a6283554c1719a4c1c44",
+          "after": "aac59788844bfffc4c531b10e2006e36e6e3511c2c8549aa9bfddfcc979936b3"
+        },
+        {
+          "path": "/tasks/seed-10/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46688370893-1-002.log",
+          "after": "administrative/child-46688370893-1-003.log"
+        },
+        {
+          "path": "/tasks/seed-10/current_worker/last_actual_child/pid",
+          "before": 4924,
+          "after": 6723
+        },
+        {
+          "path": "/tasks/seed-10/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T17:57:33.239957+00:00",
+          "after": "2026-12-01T19:44:52.669802+00:00"
+        },
+        {
+          "path": "/tasks/seed-10/scientific_progress/last_original_report/actual_original_report/sha256",
+          "before": "8caf70a153ccedd5cc6e7ea594807bc622e1d5b9ed72caade1eed9db9e9ecfc0",
+          "after": "abcb09bc563be81f98040ffb617286fde267efcf0e2b3a9a9af13bb3f317a8f3"
+        },
+        {
+          "path": "/tasks/seed-10/scientific_progress/last_original_report/completed_steps",
+          "before": 32,
+          "after": 64
+        },
+        {
+          "path": "/tasks/seed-11/complete_original_worker_history/bytes",
+          "before": 7182,
+          "after": 7926
+        },
+        {
+          "path": "/tasks/seed-11/complete_original_worker_history/sha256",
+          "before": "ace7e8f8e452f5b0de989f1bcc6f22d081fafeb8a09cbecdcd3c7eb968fe19d7",
+          "after": "da4e3bd5ee7861ee98715b28631e4a8ad06c54831bdfe9310e7c7b1b1c083e74"
+        },
+        {
+          "path": "/tasks/seed-11/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46688370893-1-003.log",
+          "after": "administrative/child-46688370893-1-004.log"
+        },
+        {
+          "path": "/tasks/seed-11/current_worker/last_actual_child/pid",
+          "before": 5168,
+          "after": 6175
+        },
+        {
+          "path": "/tasks/seed-11/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T18:27:59.333481+00:00",
+          "after": "2026-12-01T19:35:04.486633+00:00"
+        }
+      ]
+    },
+    "current": "20:25 whole producer:00/01/03/04/06/09/10/11 D1 64/96, remaining02/05/07/08 32/96; all twelve incomplete original budgets."
+  },
+  "Run165": {
+    "run": 46708577809,
+    "observation": "19:18 whole producer has all12 true D1 micro states; normal mode, completed nonlinear iterations0;04/08 actual Krylov1, others0; independent complete NPZ whole identity and all six component hashes preserved",
+    "all_original_budgets_unchanged": true,
+    "no_new_launch": true,
+    "unchanged_whole_producer": true
+  },
+  "pending226": {
+    "plan_accounting": {
+      "base_topic_bytes": 199971272,
+      "reserved_receipts": 20000,
+      "rows": [
+        {
+          "id": "RET68",
+          "files_and_retirement_delta": -2353,
+          "navDelta": -6561,
+          "navBytes": 61049,
+          "conservativeTopicBytes": 199962358
+        },
+        {
+          "id": "RET82",
+          "files_and_retirement_delta": -51379,
+          "navDelta": 561,
+          "navBytes": 61610,
+          "conservativeTopicBytes": 199911540
+        },
+        {
+          "id": "R1301",
+          "files_and_retirement_delta": 41720,
+          "navDelta": 1472,
+          "navBytes": 63082,
+          "conservativeTopicBytes": 199954732
+        },
+        {
+          "id": "R1302",
+          "files_and_retirement_delta": 15250,
+          "navDelta": 1395,
+          "navBytes": 64477,
+          "conservativeTopicBytes": 199971377
+        },
+        {
+          "id": "R1303",
+          "files_and_retirement_delta": 25017,
+          "navDelta": 1557,
+          "navBytes": 66034,
+          "conservativeTopicBytes": 199997951
+        }
+      ],
+      "final_topic_bytes": 199997951,
+      "ledger_text_margin_bytes": 512,
+      "final_with_margin": 199998463,
+      "nav_final": {
+        "topics/visible-flex-larger-amplitude/HANDOFF.md": 9520,
+        "topics/visible-flex-larger-amplitude/open.md": 12235,
+        "topics/visible-flex-larger-amplitude/log.md": 19400,
+        "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md": 24879
+      }
+    },
+    "retirement_delivery": {
+      "schema": "run68-run82-complete-root15-retirement-delivery-v1",
+      "repository": "Rogerhu12/math-research-public",
+      "detached_only": true,
+      "basis": {
+        "main": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "root_tree": "7c44bf0710691b38809003a7b3d126601c6b72aa"
+      },
+      "instruction": "Root publishes Run68 then Run82 as separate ordinary CLI items using the unchanged root15 dispatcher and this complete exact-family hook. Preserve every complete attachment in the control tree. No ref, main, workflow activation or scientific execution was done by this author.",
+      "attachments": [
+        {
+          "role": "Root15 hook: preserves prior complete behavior and adds only exact Run68 and Run82 completed reports",
+          "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+          "name": "retire_complete_generation_chain.py",
+          "bytes": 17648,
+          "sha256": "67166fca19333e70afac87ef362d4b1a41a27043d7d307ea857ce6dd958864e1",
+          "git_blob_sha": "4c120cef57008a30763cbb6520216a627c6b6b36"
+        },
+        {
+          "role": "Complete natural-return, source/parameter closure and bounded role qualification for Run68 and Run82",
+          "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+          "name": "run68-run82-generating-source-review.json",
+          "bytes": 91431,
+          "sha256": "397444b6ff8d0b7f0997007703abf05a2205dbf58b6837301d37aa70d0eea3e6",
+          "git_blob_sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+        },
+        {
+          "path": ".github/publication/visible-larger/run68-run82-complete-consumer-review.json",
+          "bytes": 87325,
+          "git_blob_sha": "7fd10cb5cc4716a7f39b4e72694fffcccd5b1505",
+          "sha256": "460df6ac59df8caffb870d8e24f81dca6f531407e4bf3e7de5da0bdc91d41ca9"
+        },
+        {
+          "role": "Run68 complete generation and exact original/current report recovery manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+          "name": "2026-12-01-run68-completed-report-manifest.json",
+          "bytes": 10107,
+          "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+          "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+        },
+        {
+          "role": "Run82 complete generation and exact original/current report recovery manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json",
+          "name": "2026-12-01-run82-completed-report-manifest.json",
+          "bytes": 8541,
+          "sha256": "c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2",
+          "git_blob_sha": "3d02c6c440f1137a7ef1ebee12e1f7330a7310b6"
+        },
+        {
+          "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+          "name": "restore_run68_run82_completed_reports.py",
+          "bytes": 3650,
+          "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+          "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+        },
+        {
+          "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+          "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+          "bytes": 8174,
+          "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+          "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+        },
+        {
+          "role": "Complete root15 ordinary-CLI qualification and retirement specification for Run68",
+          "path": ".github/publication/visible-larger/run68-complete-generation-retirement-spec.json",
+          "name": "run68-complete-generation-retirement-spec.json",
+          "bytes": 47569,
+          "sha256": "6ca388e764e17daa783080d97a9eef41777c0c61c8f1e05b7fb6fa835db73dd5",
+          "git_blob_sha": "7b9cad865ea0ce46e8c1b6643524350417dcb8fb"
+        },
+        {
+          "role": "Complete root15 ordinary-CLI qualification and retirement specification for Run82",
+          "path": ".github/publication/visible-larger/run82-complete-generation-retirement-spec.json",
+          "name": "run82-complete-generation-retirement-spec.json",
+          "bytes": 47444,
+          "sha256": "c79f377158ee022a635ac8eda0144088560bf1af39076eb12d68ceb0243cda69",
+          "git_blob_sha": "92fd5e6aec9d6b340c69c6f51931ce73a5695083"
+        }
+      ],
+      "control_tree_entries": [
+        {
+          "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4c120cef57008a30763cbb6520216a627c6b6b36"
+        },
+        {
+          "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+        },
+        {
+          "path": ".github/publication/visible-larger/run68-run82-complete-consumer-review.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7fd10cb5cc4716a7f39b4e72694fffcccd5b1505"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "3d02c6c440f1137a7ef1ebee12e1f7330a7310b6"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+        },
+        {
+          "path": ".github/publication/visible-larger/run68-complete-generation-retirement-spec.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "7b9cad865ea0ce46e8c1b6643524350417dcb8fb"
+        },
+        {
+          "path": ".github/publication/visible-larger/run82-complete-generation-retirement-spec.json",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "92fd5e6aec9d6b340c69c6f51931ce73a5695083"
+        }
+      ],
+      "ordered_publication_items": [
+        {
+          "name": "RET-Run68-completed-original-report",
+          "files": [
+            {
+              "role": "Run68 complete generation and exact original/current report recovery manifest",
+              "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+              "name": "2026-12-01-run68-completed-report-manifest.json",
+              "bytes": 10107,
+              "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+              "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+            },
+            {
+              "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+              "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+              "name": "restore_run68_run82_completed_reports.py",
+              "bytes": 3650,
+              "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+              "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+            },
+            {
+              "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+              "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+              "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+              "bytes": 8174,
+              "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+              "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+            }
+          ],
+          "retire_reproducible_outputs": {
+            "spec": {
+              "role": "Complete root15 ordinary-CLI qualification and retirement specification for Run68",
+              "path": ".github/publication/visible-larger/run68-complete-generation-retirement-spec.json",
+              "name": "run68-complete-generation-retirement-spec.json",
+              "bytes": 47569,
+              "sha256": "6ca388e764e17daa783080d97a9eef41777c0c61c8f1e05b7fb6fa835db73dd5",
+              "git_blob_sha": "7b9cad865ea0ce46e8c1b6643524350417dcb8fb"
+            },
+            "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-retirement-receipt.json",
+            "receipt_max_bytes": 10000
+          },
+          "ordering": "First writes the shared complete history reader and explanation."
+        },
+        {
+          "name": "RET-Run82-completed-original-report",
+          "files": [
+            {
+              "role": "Run82 complete generation and exact original/current report recovery manifest",
+              "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json",
+              "name": "2026-12-01-run82-completed-report-manifest.json",
+              "bytes": 8541,
+              "sha256": "c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2",
+              "git_blob_sha": "3d02c6c440f1137a7ef1ebee12e1f7330a7310b6"
+            }
+          ],
+          "retire_reproducible_outputs": {
+            "spec": {
+              "role": "Complete root15 ordinary-CLI qualification and retirement specification for Run82",
+              "path": ".github/publication/visible-larger/run82-complete-generation-retirement-spec.json",
+              "name": "run82-complete-generation-retirement-spec.json",
+              "bytes": 47444,
+              "sha256": "c79f377158ee022a635ac8eda0144088560bf1af39076eb12d68ceb0243cda69",
+              "git_blob_sha": "92fd5e6aec9d6b340c69c6f51931ce73a5695083"
+            },
+            "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-retirement-receipt.json",
+            "receipt_max_bytes": 10000
+          },
+          "ordering": "Second verifies those exact whole shared files and adds its own full manifest."
+        }
+      ],
+      "child_hook": {
+        "role": "Root15 hook: preserves prior complete behavior and adds only exact Run68 and Run82 completed reports",
+        "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+        "name": "retire_complete_generation_chain.py",
+        "bytes": 17648,
+        "sha256": "67166fca19333e70afac87ef362d4b1a41a27043d7d307ea857ce6dd958864e1",
+        "git_blob_sha": "4c120cef57008a30763cbb6520216a627c6b6b36",
+        "previous_complete_hook": {
+          "role": "Root15 hook preserving all prior families and allowing only two exact original/current Run142 source-version pairs",
+          "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+          "name": "retire_complete_generation_chain.py",
+          "bytes": 17396,
+          "sha256": "5ab43ae88e7b4ce8d1630228e00d8843c4be1ab2fcef52230423409291a394cb",
+          "git_blob_sha": "7bbd99b68dde8e439ff821ad31ee917e113a312e"
+        },
+        "effect": "Only two added literal entries. Removing the exact added252 UTF8 bytes reproduces the previous17396-byte whole hook unchanged. All prior terminal rules, external/unknown rejections and exact Run142 two-version checks remain.",
+        "added_source_text": "    46203673392: (\"Run68\", 1, 34284,\n        \"topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-\"),\n    46219235403: (\"Run82\", 1, 69920,\n        \"topics/visible-flex-larger-amplitude/notes/run82-entire-periodic-temporal-lips-\"),\n"
+      },
+      "evidence": {
+        "complete_generation_qualification": {
+          "role": "Complete natural-return, source/parameter closure and bounded role qualification for Run68 and Run82",
+          "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+          "name": "run68-run82-generating-source-review.json",
+          "bytes": 91431,
+          "sha256": "397444b6ff8d0b7f0997007703abf05a2205dbf58b6837301d37aa70d0eea3e6",
+          "git_blob_sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+        },
+        "root_complete122_review": {
+          "path": ".github/publication/visible-larger/run68-run82-complete-consumer-review.json",
+          "bytes": 87325,
+          "git_blob_sha": "7fd10cb5cc4716a7f39b4e72694fffcccd5b1505",
+          "sha256": "460df6ac59df8caffb870d8e24f81dca6f531407e4bf3e7de5da0bdc91d41ca9"
+        },
+        "own_complete_generating_versions": 47,
+        "source_roles_including_request": {
+          "Run68": 24,
+          "Run82": 28
+        },
+        "actual_frozen_inputs_checked": {
+          "Run68": 16,
+          "Run82": 17
+        },
+        "whole_selected_reports": 2,
+        "original_current_variant_bindings": 4,
+        "distinct_selected_whole_objects": 4,
+        "actual_original_jobs": {
+          "Run68": 141161320727,
+          "Run82": 141210052157
+        },
+        "actual_original_natural_returns": "Run68 supervisor2799 and four original workers2824–2827 all rc0 with15 reports each; Run82 original scientific2893 rc0 with18 complete fit stages and full terminal. Entire original finite failure conclusions remain at existing paths.",
+        "consumer_role": "Zero selected literals in the parent's122 authenticated complete known versions and the47 complete own generating versions, plus explicit actual dynamic I/O scope. Not a universal future-consumer assertion."
+      },
+      "accounting": {
+        "removed_current_bytes": 104204,
+        "new_complete_topic_recipe_bytes": 30472,
+        "net_before_actual_receipts_and_navigation": 73732,
+        "maximum_two_actual_receipts": 20000,
+        "conservative_net_after_maximum_receipts_before_navigation": 53732,
+        "per_item": [
+          {
+            "run": 68,
+            "removed_files": 1,
+            "removed_current_bytes": 34284,
+            "new_complete_topic_files": [
+              {
+                "role": "Run68 complete generation and exact original/current report recovery manifest",
+                "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+                "name": "2026-12-01-run68-completed-report-manifest.json",
+                "bytes": 10107,
+                "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+                "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+              },
+              {
+                "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+                "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+                "name": "restore_run68_run82_completed_reports.py",
+                "bytes": 3650,
+                "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+                "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+              },
+              {
+                "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+                "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+                "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+                "bytes": 8174,
+                "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+                "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+              }
+            ],
+            "new_topic_recipe_bytes": 21931,
+            "net_topic_saving_before_actual_receipt_and_navigation": 12353,
+            "maximum_reserved_actual_receipt_bytes": 10000,
+            "conservative_net_after_maximum_receipt_before_navigation": 2353,
+            "shared_reader_and_explanation_charged_in": "Run68 only; Run82 retains the same exact complete files.",
+            "control_only_sources_not_topic_bytes": true,
+            "earlier_savings_recounted": false,
+            "actual_capacity_counted": false
+          },
+          {
+            "run": 82,
+            "removed_files": 1,
+            "removed_current_bytes": 69920,
+            "new_complete_topic_files": [
+              {
+                "role": "Run82 complete generation and exact original/current report recovery manifest",
+                "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json",
+                "name": "2026-12-01-run82-completed-report-manifest.json",
+                "bytes": 8541,
+                "sha256": "c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2",
+                "git_blob_sha": "3d02c6c440f1137a7ef1ebee12e1f7330a7310b6"
+              }
+            ],
+            "new_topic_recipe_bytes": 8541,
+            "net_topic_saving_before_actual_receipt_and_navigation": 61379,
+            "maximum_reserved_actual_receipt_bytes": 10000,
+            "conservative_net_after_maximum_receipt_before_navigation": 51379,
+            "shared_reader_and_explanation_charged_in": "Run68 only; Run82 retains the same exact complete files.",
+            "control_only_sources_not_topic_bytes": true,
+            "earlier_savings_recounted": false,
+            "actual_capacity_counted": false
+          }
+        ],
+        "control_only_attachments_excluded_from_topic_bytes": true,
+        "actual_consumed": false,
+        "prior_savings_recounted": false
+      },
+      "protected": "All old and current complete source/parameters/launch inventories, terminal conclusions, numerical inputs, active159/160/163/164/165, prepared154/155, all unknown returns, mathematical texts, and all previous retirements are outside this two-report scope."
+    },
+    "root_retirement_review": {
+      "whole_delivery_read": true,
+      "nine_whole_attachment_identities_verified": true,
+      "hook_252_exact_added_bytes_only": true,
+      "whole_reader_note_and_two_manifests_read": true,
+      "complete_52_source_role_inventory_matches_original_requests_and_agent_whole_review": true,
+      "actual_frozen_33_scientific_input_roles_verified_by_agent": true,
+      "root_whole_two_terminal_conclusions_read": true,
+      "root_31_IO_import_review_entries_read": true,
+      "root122_complete_consumer_rescan_zero": true,
+      "source_generation47_whole_blobs_by_agent": true,
+      "current_fixed_all_identical": true,
+      "scientific_execution": false,
+      "actual_capacity_counted": false
+    },
+    "proofs": [
+      {
+        "id": "R1301",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1301-an-exact-southern-weld-on-the-whole-four-mark-cylinder-of-the-ten-wave-torus.md",
+            "bytes": 41720,
+            "git_blob_sha": "efaf4097baf81a18afb21052bc7eefccbdb01329",
+            "sha256": "c3fa5cb56fcc0f641367e29a724313512e66638e2669608317e65821957955be",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1302",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1302-independent-control-of-the-actual-outer-marked-chord-on-the-southern-weld.md",
+            "bytes": 15250,
+            "git_blob_sha": "e5ea5a1867e7baed9bcd46ef2c9b7126d6ca2e4b",
+            "sha256": "a700f2aa6d26662db5dfb6bc99fc447911725bd0c9d8f170eea9f59119975662",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1303",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1303-finite-angle-transmission-has-a-full-all-mode-inverse-outside-a-discrete-exceptional-set.md",
+            "bytes": 25017,
+            "git_blob_sha": "9610ae9359f41f7d226cfbd17e405dcd30ffa603",
+            "sha256": "035ca532271d3cbeae0b123df4707d98d8c4248ceca6e7b669767238b2ace2d5",
+            "expected_sha": null
+          }
+        ]
+      }
+    ],
+    "root_math_reviews": [
+      {
+        "role": "Root full review of R1301 and R1302 with precise remaining closure limits",
+        "path": ".github/publication/visible-larger/r1301-r1302-root-complete-review.json",
+        "name": "r1301-r1302-root-complete-review.json",
+        "bytes": 2424,
+        "sha256": "78534f91614cf3cc7b488a632f8607f030b747fa92a632a123968b1e3ebe27f9",
+        "git_blob_sha": "88f5a58e933b6a36af180d783e5c781bf6900d7a"
+      },
+      {
+        "role": "Root full audit of the finite registration angle augmented static inverse and its remaining nonzero forcing",
+        "path": ".github/publication/visible-larger/r1303-root-complete-review.json",
+        "name": "r1303-root-complete-review.json",
+        "bytes": 1635,
+        "sha256": "cc0fa134cf79f56a24f67c404940ee4cdffd5dea50b19c70d81c83c7ed20cecb",
+        "git_blob_sha": "1ca386f4fe42b69d26cbae521a2f4f9b3cad9e7e"
+      }
+    ],
+    "R1303_independent_review": {
+      "path": ".github/publication/visible-larger/r1303-independent-complete-review.json",
+      "bytes": 8713,
+      "git_blob_sha": "113bd746534d35c0300018220827f283a47680d5",
+      "sha256": "00472bd3cbb84168e54ae16639210f89158ee2f5014b27c07802caa85a5abfc5"
+    },
+    "status": "Prepared whole five-item batch; no226 actual publication or retirement claimed yet."
+  },
+  "next": {
+    "R1304": "Reserved exact_cap_closure; actual canonical negative-cell large potential and fixed metric-design whole nonlinear forcing remain open.",
+    "R1305": {
+      "path": "topics/visible-flex-larger-amplitude/results/R1305-a-closed-isometric-movie-realizes-a-finite-cyclic-material-symmetry-through-genuine-adjacent-sectors.md",
+      "bytes": 16648,
+      "git_blob_sha": "6b5b2b2f384dcf6f8447cc294ce8dc965d623df7",
+      "sha256": "977baba299cdb97491d5ecfc61594c73820a6cbe58dae191cb3a0895487d488a",
+      "status": "Agent complete; root whole review next; small disk macro upper bound .035 only, not completion."
+    },
+    "capacity_candidates": "55/58/60/65/67 natural-terminal candidates, still source/input qualification; no saving counted.",
+    "capacity_consumer_review": {
+      "role": "Whole122 known-input literal rescan for completed Run55,58,60,65,67 report candidates",
+      "path": ".github/publication/visible-larger/run55-run58-run60-run65-run67-complete-consumer-review.json",
+      "name": "run55-run58-run60-run65-run67-complete-consumer-review.json",
+      "bytes": 89020,
+      "sha256": "de5f68db07931f17b91b737c465a15ec4ccacc26b288e581e10b4a83e2c054dc",
+      "git_blob_sha": "d1858297a5dcd3802ed8e552eea70976af069246"
+    },
+    "completion": "Continue north full weld/two common-flat shape functions/actual SE3 return and finite-amplitude exact family. No finite inverse or small donor result is completion."
+  }
+}

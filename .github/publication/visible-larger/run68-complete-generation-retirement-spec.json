@@ -1,0 +1,955 @@
+{
+  "schema": "completed-reproducible-scientific-outputs-root15-retirement-v1",
+  "classification": "Completed reproducible scientific derivative observation; full original inputs and terminal results retained under root README clause 15.",
+  "authority": {
+    "repository": "Rogerhu12/math-research-public",
+    "root_readme": {
+      "path": "README.md",
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+      "clause": 15
+    },
+    "topic_readme": {
+      "path": "topics/visible-flex-larger-amplitude/README.md",
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "rule_scope": "Completed output with full retained source/parameters/analytical initial data, actual terminal run, independent complete numerical state ancestry and reachable original full Git output. No scientific replay or test is a new admission condition."
+  },
+  "basis": {
+    "main": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+    "root_tree": "7c44bf0710691b38809003a7b3d126601c6b72aa"
+  },
+  "delete_entries": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-46203673392-1.json",
+      "expected_bytes": 34284,
+      "expected_git_blob_sha": "4c8d785e6586f9e509dc61aff83e170561a833d8",
+      "expected_sha256": "e1a59643b1f379f07886a03a46267f3d89d31e11f2a2fa9f1cd1213769312438"
+    }
+  ],
+  "ordinary_cli_files": [
+    {
+      "role": "Run68 complete generation and exact original/current report recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+      "name": "2026-12-01-run68-completed-report-manifest.json",
+      "bytes": 10107,
+      "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+      "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+    },
+    {
+      "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+      "name": "restore_run68_run82_completed_reports.py",
+      "bytes": 3650,
+      "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+      "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+    },
+    {
+      "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+      "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+      "bytes": 8174,
+      "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+      "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+    }
+  ],
+  "complete_source_closure": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run68_four_periodic_quarter_fits.py",
+      "role": "Four independent R810 full solver processes",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 4910,
+        "git_blob_sha": "254d062a80e260499c8483846e1132810ef5e4de",
+        "sha256": "b10f825f35cea1ee4a72fae002656af1c62389fcfbf80f8c27bea61f056322b0"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 4910,
+        "git_blob_sha": "254d062a80e260499c8483846e1132810ef5e4de",
+        "sha256": "b10f825f35cea1ee4a72fae002656af1c62389fcfbf80f8c27bea61f056322b0"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+      "role": "Frozen full R810 worker and level budget with finite conclusion addresses",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 10652,
+        "git_blob_sha": "a3d47a20a360324cf8184613e2db5e45dacb35c4",
+        "sha256": "e3ac6e1ce107266f9bad08efee001ff1b8fe50af1998a8500d2035cae72511e7"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 10652,
+        "git_blob_sha": "a3d47a20a360324cf8184613e2db5e45dacb35c4",
+        "sha256": "e3ac6e1ce107266f9bad08efee001ff1b8fe50af1998a8500d2035cae72511e7"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_whole_quarter_darboux_and_plane_transport.py",
+      "role": "annular_darboux",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 5854,
+        "git_blob_sha": "97b2f910f046567baa80940247255c7d207199da",
+        "sha256": "7c3cd6b5b6a3d8ae1a7508d8d6a2509a958c12700b60bfa3996928e5f8f9d41f"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 5854,
+        "git_blob_sha": "97b2f910f046567baa80940247255c7d207199da",
+        "sha256": "7c3cd6b5b6a3d8ae1a7508d8d6a2509a958c12700b60bfa3996928e5f8f9d41f"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_preloaded_central_and_full_sewing.py",
+      "role": "sewing",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 5769,
+        "git_blob_sha": "ef7f75291906985a51025eff7df6aa2f64b02260",
+        "sha256": "79e98e8f08a4f88f35a1fa6d3d6a9d2993e408aeba20d20d9b4a9be49c2b2da9"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 5769,
+        "git_blob_sha": "ef7f75291906985a51025eff7df6aa2f64b02260",
+        "sha256": "79e98e8f08a4f88f35a1fa6d3d6a9d2993e408aeba20d20d9b4a9be49c2b2da9"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_joint_full_quarter_fit.py",
+      "role": "joint_fit",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 9298,
+        "git_blob_sha": "4ed09c06295cfd48fc4e71b36dcbd16ff0f6d57b",
+        "sha256": "8519b33fa711cd0736038c3d9ae58d3efb374d1e899891bc59ee0e134c52490a"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 9298,
+        "git_blob_sha": "4ed09c06295cfd48fc4e71b36dcbd16ff0f6d57b",
+        "sha256": "8519b33fa711cd0736038c3d9ae58d3efb374d1e899891bc59ee0e134c52490a"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_full_annulus_diagnostics.py",
+      "role": "full_annulus_diagnostics",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 6423,
+        "git_blob_sha": "fc9118cc3d8479b83da97f5425db6293f70b042e",
+        "sha256": "d724b6f250bba5faeef2efcd532788e6b12ea025709a93b5286735f7b146eabd"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 6423,
+        "git_blob_sha": "fc9118cc3d8479b83da97f5425db6293f70b042e",
+        "sha256": "d724b6f250bba5faeef2efcd532788e6b12ea025709a93b5286735f7b146eabd"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r810_periodic_darboux_and_shared_central.py",
+      "role": "solver_source",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 6788,
+        "git_blob_sha": "a944114440e9a7cf76ea7b02ab9b60445978f706",
+        "sha256": "a72a6b731ed90fd462ae4bb526923b2d033a73983ee75a09d77c870c59956a24"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 6788,
+        "git_blob_sha": "a944114440e9a7cf76ea7b02ab9b60445978f706",
+        "sha256": "a72a6b731ed90fd462ae4bb526923b2d033a73983ee75a09d77c870c59956a24"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r809_prebent_polynomial_waist_cap_guide_and_cauchy_coefficients.py",
+      "role": "Prebent R809 guide and material Cauchy coefficients",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 4995,
+        "git_blob_sha": "f0c3e2377245b5ba3c9e1ebb640e8b1171708b26",
+        "sha256": "41459cd459b1e3b457c7066114fd5af945b5e8faabd1440cece1dcefa0e12cc3"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 4995,
+        "git_blob_sha": "f0c3e2377245b5ba3c9e1ebb640e8b1171708b26",
+        "sha256": "41459cd459b1e3b457c7066114fd5af945b5e8faabd1440cece1dcefa0e12cc3"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_balanced_two_caps_and_whole_graph.py",
+      "role": "cap_fields",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 6297,
+        "git_blob_sha": "5a92ebcbff7388a65079a96e52e3bfcfa5f09bfa",
+        "sha256": "3bfe0fec60941ff24d960912786f85c57a054b3db483e902628556837342270c"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 6297,
+        "git_blob_sha": "5a92ebcbff7388a65079a96e52e3bfcfa5f09bfa",
+        "sha256": "3bfe0fec60941ff24d960912786f85c57a054b3db483e902628556837342270c"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_central_rectifying_frame_and_pose.py",
+      "role": "central_shooting",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 9610,
+        "git_blob_sha": "a27ba8b7aa196a340041f1387cb3df60c89c85ac",
+        "sha256": "bf5e6b3d368a4dc43a20f7e2a763c32bfd930fb22290f735ac567a63a9a78d40"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 9610,
+        "git_blob_sha": "a27ba8b7aa196a340041f1387cb3df60c89c85ac",
+        "sha256": "bf5e6b3d368a4dc43a20f7e2a763c32bfd930fb22290f735ac567a63a9a78d40"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_four_quarters_cauchy_full_metric.py",
+      "role": "full_metric",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 8986,
+        "git_blob_sha": "8f241073df6cd54d1ce052d6382634d8d864c2e8",
+        "sha256": "0e94f2db2e3486efdf7be8c9947299691931d8cba3faed64434b34b6b7dae709"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 8986,
+        "git_blob_sha": "8f241073df6cd54d1ce052d6382634d8d864c2e8",
+        "sha256": "0e94f2db2e3486efdf7be8c9947299691931d8cba3faed64434b34b6b7dae709"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_polynomial_waist_and_macroscopic_ports.py",
+      "role": "material",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 2886,
+        "git_blob_sha": "b7d46050222e00f1118067d412662025a13048c7",
+        "sha256": "3f00f287a98e407a259920cc521392d45eb463c0962ef13f2d4de002bf28e826"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 2886,
+        "git_blob_sha": "b7d46050222e00f1118067d412662025a13048c7",
+        "sha256": "3f00f287a98e407a259920cc521392d45eb463c0962ef13f2d4de002bf28e826"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_whole_sphere_geometry_and_meshes.py",
+      "role": "geometry_mesh",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 9168,
+        "git_blob_sha": "9f083b1ec580ac2f8c62c9bd1fe1bb077b4eb32b",
+        "sha256": "33d22050990faed00dd297e6b5b8d6c5288a92d9a8c53eb3b40dcb66d15b69a9"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 9168,
+        "git_blob_sha": "9f083b1ec580ac2f8c62c9bd1fe1bb077b4eb32b",
+        "sha256": "33d22050990faed00dd297e6b5b8d6c5288a92d9a8c53eb3b40dcb66d15b69a9"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r802_broad_concave_sphere_and_finite_cap_guide.py",
+      "role": "Retained R802 baseline and cap primitives",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 6784,
+        "git_blob_sha": "9ad10a37fc839bb965844c43cd406435bcc77664",
+        "sha256": "b7351742f55175e71cf9c7045a14b8dcb2aeb34508e4a9ce5b15613b3f36e2bf"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 6784,
+        "git_blob_sha": "9ad10a37fc839bb965844c43cd406435bcc77664",
+        "sha256": "b7351742f55175e71cf9c7045a14b8dcb2aeb34508e4a9ce5b15613b3f36e2bf"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py",
+      "role": "r742",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 9706,
+        "git_blob_sha": "eacaa69d88eae15963aee90d948391abfb9c745a",
+        "sha256": "5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 9706,
+        "git_blob_sha": "eacaa69d88eae15963aee90d948391abfb9c745a",
+        "sha256": "5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r740_rolled_disk_seed.py",
+      "role": "r740",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 10834,
+        "git_blob_sha": "72ef28649a33d115ef9a646a581f61dc3f3ddece",
+        "sha256": "b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 10834,
+        "git_blob_sha": "72ef28649a33d115ef9a646a581f61dc3f3ddece",
+        "sha256": "b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r810_quarter_fit_conclusions.py",
+      "role": "Original R810 whole reports, streamed finite phase extrema and all mesh identities",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 6317,
+        "git_blob_sha": "d9ef2098a7d89f77ba7228232a746bde2c83e69a",
+        "sha256": "1909722994ee3af17428ebbe49bc68b67ac39b0ebb6573a24735db0d0b7d9a62"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 6317,
+        "git_blob_sha": "d9ef2098a7d89f77ba7228232a746bde2c83e69a",
+        "sha256": "1909722994ee3af17428ebbe49bc68b67ac39b0ebb6573a24735db0d0b7d9a62"
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run68-joint-periodic-quarters.yml",
+      "role": "Complete public Actions workflow for all four R810 original workers",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 4577,
+        "git_blob_sha": "546de748750f90a0e5b90b61dd2be8998a13a5d3",
+        "sha256": "711adcb65ad9e4486eb927bdce884362790876f5bd962914908b9cc014fab1ab"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 4577,
+        "git_blob_sha": "546de748750f90a0e5b90b61dd2be8998a13a5d3",
+        "sha256": "711adcb65ad9e4486eb927bdce884362790876f5bd962914908b9cc014fab1ab"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+      "role": "original public remote topic tree size, README differences and git primitives",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 10589,
+        "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+        "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 10589,
+        "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+        "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+      "role": "original normal git pull/rebase and checked remote handoff resolution",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 5864,
+        "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+        "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 5864,
+        "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+        "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+      "role": "complete Run36 public scientific supervisor, immutable inputs, live scalar and terminal return",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 18649,
+        "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+        "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 18649,
+        "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+        "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
+      "role": "Run48 complete independent observer with immediate checked-pull note and handoff publication",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 18248,
+        "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
+        "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 18248,
+        "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
+        "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
+      "role": "Shared finite-conclusions and whole-identities supervisor",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 4209,
+        "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
+        "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 4209,
+        "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
+        "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json",
+      "role": "complete original request",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 30265,
+        "git_blob_sha": "4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883",
+        "sha256": "71a4816a63780c17bb9a979dffc33fd9c33567488058102a55001749a4ccdd74"
+      },
+      "fixed": {
+        "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "bytes": 30265,
+        "git_blob_sha": "4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883",
+        "sha256": "71a4816a63780c17bb9a979dffc33fd9c33567488058102a55001749a4ccdd74"
+      }
+    }
+  ],
+  "parameter_inventory": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+    "role": "Frozen full R810 worker and level budget with finite conclusion addresses",
+    "current": {
+      "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+      "bytes": 10652,
+      "git_blob_sha": "a3d47a20a360324cf8184613e2db5e45dacb35c4",
+      "sha256": "e3ac6e1ce107266f9bad08efee001ff1b8fe50af1998a8500d2035cae72511e7"
+    },
+    "fixed": {
+      "commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+      "bytes": 10652,
+      "git_blob_sha": "a3d47a20a360324cf8184613e2db5e45dacb35c4",
+      "sha256": "e3ac6e1ce107266f9bad08efee001ff1b8fe50af1998a8500d2035cae72511e7"
+    }
+  },
+  "hardcoded_parameter_blocks": {
+    "authority": "All full hardcoded analytical inputs and budgets in the original full sources, unchanged original request and complete parameters.",
+    "original_environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+    "original_numeric_versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "original_dependencies": [
+      "numpy==2.2.6",
+      "scipy==1.15.3"
+    ],
+    "full_original_budget": "Four independent original scientific programs run all three frozen levels, each with both original central pose shoots and the complete native tile block updates. They check the physical material field and guide separately on 13, 25 and 49 full phases, including every midpoint. For both signed annuli they report fitted-chart and independent dense-cover Darboux and real end/overlap/period results, all three Gram components and physical ordered normal pairs. Every family produces 15 original logical reports and 15 full OBJ meshes on its own runner. The observer reports their 60+60 whole identities and the finite extrema at each actual phase.",
+    "future_reproduction": {
+      "requires_scientific_execution": true,
+      "executed_in_this_retirement": false,
+      "source_commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+      "independent_checkout": [
+        "git",
+        "worktree",
+        "add",
+        "--detach",
+        "<NEW_SOURCE_CHECKOUT>",
+        "1f76f9b90902814d6884d57f986b56df4156e08a"
+      ],
+      "working_directory": "<NEW_SOURCE_CHECKOUT>",
+      "argv": [
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run68_four_periodic_quarter_fits.py",
+          "--params",
+          "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+          "--solver-source",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r810_periodic_darboux_and_shared_central.py",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+        ]
+      ],
+      "environment": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "R810_SOURCE_COMMIT": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "R810_RULES_COMMIT": "<ACTUAL_RULES_COMMIT_CHECKED_ON_THE_NEW_PUBLIC_RUN>"
+      },
+      "python": "3.12.14",
+      "dependencies": [
+        "numpy==2.2.6",
+        "scipy==1.15.3"
+      ],
+      "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+      "actual_original_numeric_versions": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "full_budget_authority": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json",
+          "bytes": 30265,
+          "git_blob_sha": "4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883",
+          "sha256": "71a4816a63780c17bb9a979dffc33fd9c33567488058102a55001749a4ccdd74"
+        },
+        "parameters": {
+          "role": "Frozen full R810 worker and level budget with finite conclusion addresses",
+          "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+          "name": "run68-joint-periodic-quarters-design-v1.json",
+          "bytes": 10652,
+          "sha256": "e3ac6e1ce107266f9bad08efee001ff1b8fe50af1998a8500d2035cae72511e7",
+          "git_blob_sha": "a3d47a20a360324cf8184613e2db5e45dacb35c4"
+        }
+      },
+      "budget_policy": "Keep the complete original source, parameters, arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. Reproduction is optional future public scientific work, not a retirement admission gate.",
+      "numerical_inputs": "Only complete original source and parameters. Analytical initial data, random starts and every same-invocation subsequent state are generated by the original programs. No previous fitted numerical file, old report, predecessor checkpoint or expiring artifact is required.",
+      "observation_identity": "Original PID, UTC, exceptions and exact report bytes are recovered from fixed whole Git history. Future public reproduction has its own genuine run, attempt, PID and UTC; never spoof the historical runtime bindings.",
+      "public_execution": "Scientific reproduction, if requested later, runs only on the actual public GitHub Actions runner with its real GITHUB_ACTIONS/GITHUB_REPOSITORY/run/attempt and immediate checked README pull."
+    }
+  },
+  "actual_input_closure": {
+    "external_scientific_files": [],
+    "artifact_required": false,
+    "unique_unknown_or_unreturned_state_required": false,
+    "generation_is_independent_of_deleted_archive_copies": true,
+    "meaning": "Only retained original source and complete parameters initialize this run. All analytical starts and same-invocation numerical states come from those original programs. No selected report, previous fitted numerical input or expiring artifact is needed. Complete original observations remain independently recoverable at fixed Git commit:path.",
+    "scientific_source_commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+    "whole_original_request": {
+      "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json",
+      "bytes": 30265,
+      "git_blob_sha": "4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883",
+      "sha256": "71a4816a63780c17bb9a979dffc33fd9c33567488058102a55001749a4ccdd74"
+    },
+    "complete_whole_inventory_count": 24,
+    "source_closure_review": {
+      "role": "Complete natural-return, source/parameter closure and bounded role qualification for Run68 and Run82",
+      "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+      "name": "run68-run82-generating-source-review.json",
+      "bytes": 91431,
+      "sha256": "397444b6ff8d0b7f0997007703abf05a2205dbf58b6837301d37aa70d0eea3e6",
+      "git_blob_sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+    },
+    "commands": [
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run68_four_periodic_quarter_fits.py",
+        "--params",
+        "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+        "--solver-source",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r810_periodic_darboux_and_shared_central.py",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+      ]
+    ],
+    "scientific_execution": false
+  },
+  "retained_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-R810-run68-whole-natural-receipt-and-finite-results.json",
+      "bytes": 4296,
+      "git_blob_sha": "ccf73b036bb53053a5fce27648785e57d0a09635",
+      "sha256": "6c66d431740502d620dfa79016c716f0bc9a255044a3893ff81cd4be3e689ae0"
+    }
+  ],
+  "historical_outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-46203673392-1.json",
+      "current": {
+        "commit": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+        "bytes": 34284,
+        "git_blob_sha": "4c8d785e6586f9e509dc61aff83e170561a833d8",
+        "sha256": "e1a59643b1f379f07886a03a46267f3d89d31e11f2a2fa9f1cd1213769312438"
+      },
+      "original": {
+        "commit": "688c2943e246f9ffdbaccca9bc98853f41fc79f8",
+        "bytes": 81572,
+        "git_blob_sha": "4a5a4e9a08c3ff84ca8eb8ab6909e95f5e886c01",
+        "sha256": "760c10482b925404353415484d768e1d4420943d373f1e6a0bbe36b033bf4e18"
+      }
+    }
+  ],
+  "history_restore_commits": {
+    "current_representation": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+    "scientific_source": "1f76f9b90902814d6884d57f986b56df4156e08a",
+    "original_publication_0": "688c2943e246f9ffdbaccca9bc98853f41fc79f8"
+  },
+  "actual_terminal_run": {
+    "id": 46203673392,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+    "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46203673392",
+    "official_created_at": "2026-11-28T23:52:28Z",
+    "official_updated_at": "2026-11-29T04:21:44Z",
+    "jobs": [
+      {
+        "id": 141161320727,
+        "name": "finite_amplitude",
+        "status": "completed",
+        "conclusion": "success",
+        "scientific_step": {
+          "name": "Run the four original quarter and central fits",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 2799,
+          "worker_exit": 0,
+          "started_utc": "2026-11-28T23:52:53Z",
+          "returned_utc": "2026-11-29T04:21:37Z",
+          "original_independent_processes": {
+            "plain-metric": {
+              "pid": 2824,
+              "started_utc": "2026-11-28T23:52:53.489438+00:00",
+              "finished_utc": "2026-11-29T04:06:00.802789+00:00",
+              "returncode": 0,
+              "reports_returned": 15,
+              "expected_reports": 15
+            },
+            "plain-tube": {
+              "pid": 2825,
+              "started_utc": "2026-11-28T23:52:53.490481+00:00",
+              "finished_utc": "2026-11-29T04:07:40.832888+00:00",
+              "returncode": 0,
+              "reports_returned": 15,
+              "expected_reports": 15
+            },
+            "prebent-metric": {
+              "pid": 2826,
+              "started_utc": "2026-11-28T23:52:53.492772+00:00",
+              "finished_utc": "2026-11-29T04:21:01.036827+00:00",
+              "returncode": 0,
+              "reports_returned": 15,
+              "expected_reports": 15
+            },
+            "prebent-tube": {
+              "pid": 2827,
+              "started_utc": "2026-11-28T23:52:53.493986+00:00",
+              "finished_utc": "2026-11-29T04:21:31.042981+00:00",
+              "returncode": 0,
+              "reports_returned": 15,
+              "expected_reports": 15
+            }
+          }
+        }
+      }
+    ]
+  },
+  "outcome_preservation": "Original supervisor PID 2799 and its four original independent processes naturally returned 0, each with 15 original reports. All three full original levels, 13/25/49 audit phases and 60 whole OBJ identities returned. Every fine physical branch failed its relative metric and curvature requirements; no exact isometry or whole continuous reach was certified. The complete original terminal remains unchanged. Existing terminal JSON Pointers continue to resolve against the complete restored original primary observation. No full source, input, parameter, raw scientific array/mesh/state or true parent is retired.",
+  "consumer_review": {
+    "path": ".github/publication/visible-larger/run68-run82-complete-consumer-review.json",
+    "bytes": 87325,
+    "git_blob_sha": "7fd10cb5cc4716a7f39b4e72694fffcccd5b1505",
+    "sha256": "460df6ac59df8caffb870d8e24f81dca6f531407e4bf3e7de5da0bdc91d41ca9"
+  },
+  "consumer_supplements": [
+    {
+      "role": "Complete natural-return, source/parameter closure and bounded role qualification for Run68 and Run82",
+      "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+      "name": "run68-run82-generating-source-review.json",
+      "bytes": 91431,
+      "sha256": "397444b6ff8d0b7f0997007703abf05a2205dbf58b6837301d37aa70d0eea3e6",
+      "git_blob_sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "role": "Complete natural-return, source/parameter closure and bounded role qualification for Run68 and Run82",
+      "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+      "name": "run68-run82-generating-source-review.json",
+      "bytes": 91431,
+      "sha256": "397444b6ff8d0b7f0997007703abf05a2205dbf58b6837301d37aa70d0eea3e6",
+      "git_blob_sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+    },
+    {
+      "path": ".github/publication/visible-larger/run68-run82-complete-consumer-review.json",
+      "bytes": 87325,
+      "git_blob_sha": "7fd10cb5cc4716a7f39b4e72694fffcccd5b1505",
+      "sha256": "460df6ac59df8caffb870d8e24f81dca6f531407e4bf3e7de5da0bdc91d41ca9"
+    },
+    {
+      "role": "Run68 complete generation and exact original/current report recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+      "name": "2026-12-01-run68-completed-report-manifest.json",
+      "bytes": 10107,
+      "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+      "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+    },
+    {
+      "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+      "name": "restore_run68_run82_completed_reports.py",
+      "bytes": 3650,
+      "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+      "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+    },
+    {
+      "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+      "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+      "bytes": 8174,
+      "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+      "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+    }
+  ],
+  "ordinary_cli_protocol": [
+    "Use the unchanged root15 dispatcher and supplied complete generation-chain child hook. No main publisher or unrelated workflow changes.",
+    "The new hook is exactly the previous 17396-byte hook plus two run/count/byte/prefix whitelist entries: Run68(46203673392,1,34284) and Run82(46219235403,1,69920). All original behavior and external/unknown rejection are unchanged.",
+    "Original Run142's two exact source-version pairs and all prior family logic are preserved. Run68 and Run82 themselves require identical current/fixed full sources and parameters.",
+    "Run68 writes its manifest and the shared complete reader/explanation; the later Run82 item requires those same complete shared files unchanged and adds its own manifest.",
+    "After the actual ordinary main pull, immediately check both READMEs, current whole selected reports, all current and fixed complete inputs, and unchanged complete terminal conclusions.",
+    "Fetch exact history and authenticate original/current report commit:path and complete metadata. Neither scientific execution nor execution of the optional history reader is a new gate.",
+    "Record the actual administrative receipt; remove only the declared report, ordinary commit/push, and on NFF immediately pull/rebase under the existing checked protocol.",
+    "Only actual successful publication counts as capacity. No prior retired output or current/prepared/unknown input is counted."
+  ],
+  "optional_exact_history_recovery": {
+    "source": {
+      "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+      "name": "restore_run68_run82_completed_reports.py",
+      "bytes": 3650,
+      "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+      "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+    },
+    "manifest": {
+      "role": "Run68 complete generation and exact original/current report recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+      "name": "2026-12-01-run68-completed-report-manifest.json",
+      "bytes": 10107,
+      "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+      "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+    },
+    "execution_required_before_retirement": false,
+    "scientific_execution": false,
+    "argv_template": [
+      "python",
+      "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+      "--manifest",
+      "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+      "--repo",
+      "<independent checkout>",
+      "--index",
+      "0",
+      "--variant",
+      "original",
+      "--output",
+      "<exclusive new file>"
+    ],
+    "all_outputs": true,
+    "history_fetch": "Fetch the manifest's exact selected original/current commit. Check metadata first, then recover the whole small text with byte/SHA/Git authentication; no archive or fragments.",
+    "scientific_reproduction": {
+      "requires_scientific_execution": true,
+      "executed_in_this_retirement": false,
+      "source_commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+      "independent_checkout": [
+        "git",
+        "worktree",
+        "add",
+        "--detach",
+        "<NEW_SOURCE_CHECKOUT>",
+        "1f76f9b90902814d6884d57f986b56df4156e08a"
+      ],
+      "working_directory": "<NEW_SOURCE_CHECKOUT>",
+      "argv": [
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run68_four_periodic_quarter_fits.py",
+          "--params",
+          "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+          "--solver-source",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r810_periodic_darboux_and_shared_central.py",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+        ]
+      ],
+      "environment": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "R810_SOURCE_COMMIT": "1f76f9b90902814d6884d57f986b56df4156e08a",
+        "R810_RULES_COMMIT": "<ACTUAL_RULES_COMMIT_CHECKED_ON_THE_NEW_PUBLIC_RUN>"
+      },
+      "python": "3.12.14",
+      "dependencies": [
+        "numpy==2.2.6",
+        "scipy==1.15.3"
+      ],
+      "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+      "actual_original_numeric_versions": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "full_budget_authority": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json",
+          "bytes": 30265,
+          "git_blob_sha": "4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883",
+          "sha256": "71a4816a63780c17bb9a979dffc33fd9c33567488058102a55001749a4ccdd74"
+        },
+        "parameters": {
+          "role": "Frozen full R810 worker and level budget with finite conclusion addresses",
+          "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json",
+          "name": "run68-joint-periodic-quarters-design-v1.json",
+          "bytes": 10652,
+          "sha256": "e3ac6e1ce107266f9bad08efee001ff1b8fe50af1998a8500d2035cae72511e7",
+          "git_blob_sha": "a3d47a20a360324cf8184613e2db5e45dacb35c4"
+        }
+      },
+      "budget_policy": "Keep the complete original source, parameters, arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. Reproduction is optional future public scientific work, not a retirement admission gate.",
+      "numerical_inputs": "Only complete original source and parameters. Analytical initial data, random starts and every same-invocation subsequent state are generated by the original programs. No previous fitted numerical file, old report, predecessor checkpoint or expiring artifact is required.",
+      "observation_identity": "Original PID, UTC, exceptions and exact report bytes are recovered from fixed whole Git history. Future public reproduction has its own genuine run, attempt, PID and UTC; never spoof the historical runtime bindings.",
+      "public_execution": "Scientific reproduction, if requested later, runs only on the actual public GitHub Actions runner with its real GITHUB_ACTIONS/GITHUB_REPOSITORY/run/attempt and immediate checked README pull."
+    }
+  },
+  "verification": {
+    "complete_current_target_metadata": true,
+    "complete_current_and_original_target_bodies_read": true,
+    "current_and_original_full_bytes_sha_verified": true,
+    "actual_immutable_original_publication_paths_verified": true,
+    "complete_source_roles_current_and_fixed": 24,
+    "all_same_original_source_bytes": true,
+    "exact_reviewed_original_current_source_pairs": [],
+    "all_whole_source_input_and_parameter_bytes_verified": true,
+    "original_runtime_frozen_input_entries_verified": 16,
+    "retained_complete_terminal_result_bytes": 4296,
+    "actual_run_and_job_metadata_read": true,
+    "selected_scientific_exits_observed": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "selected_returns_natural": true,
+    "outer_status_used_as_completion": false,
+    "own_complete_generating_versions_scanned": 47,
+    "root_bounded_complete_consumer_versions": 122,
+    "scientific_execution": false,
+    "scientific_arithmetic": false,
+    "AST_fixture_or_preflight": false,
+    "archive_reader_executed": false,
+    "large_or_binary_body_read": false,
+    "refs_main_QUEUE_mutation": false
+  },
+  "accounting": {
+    "removed_files": 1,
+    "removed_current_bytes": 34284,
+    "new_complete_topic_files": [
+      {
+        "role": "Run68 complete generation and exact original/current report recovery manifest",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+        "name": "2026-12-01-run68-completed-report-manifest.json",
+        "bytes": 10107,
+        "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+        "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+      },
+      {
+        "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+        "name": "restore_run68_run82_completed_reports.py",
+        "bytes": 3650,
+        "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+        "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+      },
+      {
+        "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+        "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+        "bytes": 8174,
+        "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+        "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+      }
+    ],
+    "new_topic_recipe_bytes": 21931,
+    "net_topic_saving_before_actual_receipt_and_navigation": 12353,
+    "maximum_reserved_actual_receipt_bytes": 10000,
+    "conservative_net_after_maximum_receipt_before_navigation": 2353,
+    "shared_reader_and_explanation_charged_in": "Run68 only; Run82 retains the same exact complete files.",
+    "control_only_sources_not_topic_bytes": true,
+    "earlier_savings_recounted": false,
+    "actual_capacity_counted": false
+  },
+  "protected_unchanged": [
+    "All complete original scientific sources, parameters, launch requests, terminal conclusions, mathematical texts, numerical states and real recovery parents.",
+    "Active159/160/163/164/165 and every original design/freeze/refinement/audit/ledger parent; complete prepared154/155 packets.",
+    "36/37/39/43/46/48/49/oldR48/RET63/75 and every unknown/unreturned scientific exit, including original163 lost00 state and unknown134/136/148/150/151/152/153.",
+    "Run71/74/76 with incompletely qualified R780 external numeric ancestry; all previously excluded unknown or unfinished cases.",
+    "Every prior retirement including actual99/128, and pending84/94/142; no earlier saving is reused.",
+    "All retained Run142 original/current versions and their repair provenance."
+  ],
+  "publisher_interface_addendum": {
+    "hook": {
+      "role": "Root15 hook: preserves prior complete behavior and adds only exact Run68 and Run82 completed reports",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 17648,
+      "sha256": "67166fca19333e70afac87ef362d4b1a41a27043d7d307ea857ce6dd958864e1",
+      "git_blob_sha": "4c120cef57008a30763cbb6520216a627c6b6b36"
+    },
+    "previous_hook": {
+      "role": "Root15 hook preserving all prior families and allowing only two exact original/current Run142 source-version pairs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 17396,
+      "sha256": "5ab43ae88e7b4ce8d1630228e00d8843c4be1ab2fcef52230423409291a394cb",
+      "git_blob_sha": "7bbd99b68dde8e439ff821ad31ee917e113a312e"
+    },
+    "exact_added_source_text": "    46203673392: (\"Run68\", 1, 34284,\n        \"topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-\"),\n    46219235403: (\"Run82\", 1, 69920,\n        \"topics/visible-flex-larger-amplitude/notes/run82-entire-periodic-temporal-lips-\"),\n",
+    "old_hook_whole_body_unchanged_after_removing_only_added_text": true,
+    "all_existing_family_behaviors_preserved": true,
+    "external_or_unknown_input_rejections_unchanged": true,
+    "existing_exact_Run142_two_path_exception_preserved": true,
+    "no_new_source_version_exception": true,
+    "existing_dispatcher_and_main_publisher_unchanged": true,
+    "receipt_max_bytes": 10000
+  },
+  "operation": "Detached complete text preparation only. Root owns refs, main, ordinary publication and all actual activation.",
+  "consumer_role_conclusion": "Zero selected target literals in the 122 complete known input versions and 47 own complete generating versions. Actual dynamic input roles are explicitly bounded in the attached review; no general future-consumer claim."
+}

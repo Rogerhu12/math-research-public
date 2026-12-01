@@ -59,6 +59,10 @@ FAMILIES = {
         "topics/visible-flex-larger-amplitude/notes/run109-true-anchor-covariance-torus-"),
     46296788551: ("Run124CompletedBranches", 3, 151302,
         "topics/visible-flex-larger-amplitude/notes/run124-fixed-analytic-guide-complete-spheres-"),
+    46203673392: ("Run68", 1, 34284,
+        "topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-"),
+    46219235403: ("Run82", 1, 69920,
+        "topics/visible-flex-larger-amplitude/notes/run82-entire-periodic-temporal-lips-"),
 }
 
 def terminal_scope(spec, original_run):

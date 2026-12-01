@@ -1,0 +1,335 @@
+{
+  "schema": "run68-run82-complete-root15-retirement-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "detached_only": true,
+  "basis": {
+    "main": "7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1",
+    "root_tree": "7c44bf0710691b38809003a7b3d126601c6b72aa"
+  },
+  "instruction": "Root publishes Run68 then Run82 as separate ordinary CLI items using the unchanged root15 dispatcher and this complete exact-family hook. Preserve every complete attachment in the control tree. No ref, main, workflow activation or scientific execution was done by this author.",
+  "attachments": [
+    {
+      "role": "Root15 hook: preserves prior complete behavior and adds only exact Run68 and Run82 completed reports",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 17648,
+      "sha256": "67166fca19333e70afac87ef362d4b1a41a27043d7d307ea857ce6dd958864e1",
+      "git_blob_sha": "4c120cef57008a30763cbb6520216a627c6b6b36"
+    },
+    {
+      "role": "Complete natural-return, source/parameter closure and bounded role qualification for Run68 and Run82",
+      "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+      "name": "run68-run82-generating-source-review.json",
+      "bytes": 91431,
+      "sha256": "397444b6ff8d0b7f0997007703abf05a2205dbf58b6837301d37aa70d0eea3e6",
+      "git_blob_sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+    },
+    {
+      "path": ".github/publication/visible-larger/run68-run82-complete-consumer-review.json",
+      "bytes": 87325,
+      "git_blob_sha": "7fd10cb5cc4716a7f39b4e72694fffcccd5b1505",
+      "sha256": "460df6ac59df8caffb870d8e24f81dca6f531407e4bf3e7de5da0bdc91d41ca9"
+    },
+    {
+      "role": "Run68 complete generation and exact original/current report recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+      "name": "2026-12-01-run68-completed-report-manifest.json",
+      "bytes": 10107,
+      "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+      "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+    },
+    {
+      "role": "Run82 complete generation and exact original/current report recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json",
+      "name": "2026-12-01-run82-completed-report-manifest.json",
+      "bytes": 8541,
+      "sha256": "c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2",
+      "git_blob_sha": "3d02c6c440f1137a7ef1ebee12e1f7330a7310b6"
+    },
+    {
+      "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+      "name": "restore_run68_run82_completed_reports.py",
+      "bytes": 3650,
+      "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+      "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+    },
+    {
+      "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+      "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+      "bytes": 8174,
+      "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+      "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+    },
+    {
+      "role": "Complete root15 ordinary-CLI qualification and retirement specification for Run68",
+      "path": ".github/publication/visible-larger/run68-complete-generation-retirement-spec.json",
+      "name": "run68-complete-generation-retirement-spec.json",
+      "bytes": 47569,
+      "sha256": "6ca388e764e17daa783080d97a9eef41777c0c61c8f1e05b7fb6fa835db73dd5",
+      "git_blob_sha": "7b9cad865ea0ce46e8c1b6643524350417dcb8fb"
+    },
+    {
+      "role": "Complete root15 ordinary-CLI qualification and retirement specification for Run82",
+      "path": ".github/publication/visible-larger/run82-complete-generation-retirement-spec.json",
+      "name": "run82-complete-generation-retirement-spec.json",
+      "bytes": 47444,
+      "sha256": "c79f377158ee022a635ac8eda0144088560bf1af39076eb12d68ceb0243cda69",
+      "git_blob_sha": "92fd5e6aec9d6b340c69c6f51931ce73a5695083"
+    }
+  ],
+  "control_tree_entries": [
+    {
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c120cef57008a30763cbb6520216a627c6b6b36"
+    },
+    {
+      "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+    },
+    {
+      "path": ".github/publication/visible-larger/run68-run82-complete-consumer-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fd10cb5cc4716a7f39b4e72694fffcccd5b1505"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d02c6c440f1137a7ef1ebee12e1f7330a7310b6"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+    },
+    {
+      "path": ".github/publication/visible-larger/run68-complete-generation-retirement-spec.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b9cad865ea0ce46e8c1b6643524350417dcb8fb"
+    },
+    {
+      "path": ".github/publication/visible-larger/run82-complete-generation-retirement-spec.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92fd5e6aec9d6b340c69c6f51931ce73a5695083"
+    }
+  ],
+  "ordered_publication_items": [
+    {
+      "name": "RET-Run68-completed-original-report",
+      "files": [
+        {
+          "role": "Run68 complete generation and exact original/current report recovery manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+          "name": "2026-12-01-run68-completed-report-manifest.json",
+          "bytes": 10107,
+          "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+          "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+        },
+        {
+          "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+          "name": "restore_run68_run82_completed_reports.py",
+          "bytes": 3650,
+          "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+          "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+        },
+        {
+          "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+          "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+          "bytes": 8174,
+          "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+          "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "Complete root15 ordinary-CLI qualification and retirement specification for Run68",
+          "path": ".github/publication/visible-larger/run68-complete-generation-retirement-spec.json",
+          "name": "run68-complete-generation-retirement-spec.json",
+          "bytes": 47569,
+          "sha256": "6ca388e764e17daa783080d97a9eef41777c0c61c8f1e05b7fb6fa835db73dd5",
+          "git_blob_sha": "7b9cad865ea0ce46e8c1b6643524350417dcb8fb"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "ordering": "First writes the shared complete history reader and explanation."
+    },
+    {
+      "name": "RET-Run82-completed-original-report",
+      "files": [
+        {
+          "role": "Run82 complete generation and exact original/current report recovery manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json",
+          "name": "2026-12-01-run82-completed-report-manifest.json",
+          "bytes": 8541,
+          "sha256": "c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2",
+          "git_blob_sha": "3d02c6c440f1137a7ef1ebee12e1f7330a7310b6"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "Complete root15 ordinary-CLI qualification and retirement specification for Run82",
+          "path": ".github/publication/visible-larger/run82-complete-generation-retirement-spec.json",
+          "name": "run82-complete-generation-retirement-spec.json",
+          "bytes": 47444,
+          "sha256": "c79f377158ee022a635ac8eda0144088560bf1af39076eb12d68ceb0243cda69",
+          "git_blob_sha": "92fd5e6aec9d6b340c69c6f51931ce73a5695083"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "ordering": "Second verifies those exact whole shared files and adds its own full manifest."
+    }
+  ],
+  "child_hook": {
+    "role": "Root15 hook: preserves prior complete behavior and adds only exact Run68 and Run82 completed reports",
+    "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+    "name": "retire_complete_generation_chain.py",
+    "bytes": 17648,
+    "sha256": "67166fca19333e70afac87ef362d4b1a41a27043d7d307ea857ce6dd958864e1",
+    "git_blob_sha": "4c120cef57008a30763cbb6520216a627c6b6b36",
+    "previous_complete_hook": {
+      "role": "Root15 hook preserving all prior families and allowing only two exact original/current Run142 source-version pairs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 17396,
+      "sha256": "5ab43ae88e7b4ce8d1630228e00d8843c4be1ab2fcef52230423409291a394cb",
+      "git_blob_sha": "7bbd99b68dde8e439ff821ad31ee917e113a312e"
+    },
+    "effect": "Only two added literal entries. Removing the exact added252 UTF8 bytes reproduces the previous17396-byte whole hook unchanged. All prior terminal rules, external/unknown rejections and exact Run142 two-version checks remain.",
+    "added_source_text": "    46203673392: (\"Run68\", 1, 34284,\n        \"topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-\"),\n    46219235403: (\"Run82\", 1, 69920,\n        \"topics/visible-flex-larger-amplitude/notes/run82-entire-periodic-temporal-lips-\"),\n"
+  },
+  "evidence": {
+    "complete_generation_qualification": {
+      "role": "Complete natural-return, source/parameter closure and bounded role qualification for Run68 and Run82",
+      "path": ".github/publication/visible-larger/run68-run82-generating-source-review.json",
+      "name": "run68-run82-generating-source-review.json",
+      "bytes": 91431,
+      "sha256": "397444b6ff8d0b7f0997007703abf05a2205dbf58b6837301d37aa70d0eea3e6",
+      "git_blob_sha": "4417ba14c8858b929a3e48bd0c9af79e6b586ea3"
+    },
+    "root_complete122_review": {
+      "path": ".github/publication/visible-larger/run68-run82-complete-consumer-review.json",
+      "bytes": 87325,
+      "git_blob_sha": "7fd10cb5cc4716a7f39b4e72694fffcccd5b1505",
+      "sha256": "460df6ac59df8caffb870d8e24f81dca6f531407e4bf3e7de5da0bdc91d41ca9"
+    },
+    "own_complete_generating_versions": 47,
+    "source_roles_including_request": {
+      "Run68": 24,
+      "Run82": 28
+    },
+    "actual_frozen_inputs_checked": {
+      "Run68": 16,
+      "Run82": 17
+    },
+    "whole_selected_reports": 2,
+    "original_current_variant_bindings": 4,
+    "distinct_selected_whole_objects": 4,
+    "actual_original_jobs": {
+      "Run68": 141161320727,
+      "Run82": 141210052157
+    },
+    "actual_original_natural_returns": "Run68 supervisor2799 and four original workers2824–2827 all rc0 with15 reports each; Run82 original scientific2893 rc0 with18 complete fit stages and full terminal. Entire original finite failure conclusions remain at existing paths.",
+    "consumer_role": "Zero selected literals in the parent's122 authenticated complete known versions and the47 complete own generating versions, plus explicit actual dynamic I/O scope. Not a universal future-consumer assertion."
+  },
+  "accounting": {
+    "removed_current_bytes": 104204,
+    "new_complete_topic_recipe_bytes": 30472,
+    "net_before_actual_receipts_and_navigation": 73732,
+    "maximum_two_actual_receipts": 20000,
+    "conservative_net_after_maximum_receipts_before_navigation": 53732,
+    "per_item": [
+      {
+        "run": 68,
+        "removed_files": 1,
+        "removed_current_bytes": 34284,
+        "new_complete_topic_files": [
+          {
+            "role": "Run68 complete generation and exact original/current report recovery manifest",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json",
+            "name": "2026-12-01-run68-completed-report-manifest.json",
+            "bytes": 10107,
+            "sha256": "44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598",
+            "git_blob_sha": "61d2d23237c59989b9aebebe040c0d65311e4d47"
+          },
+          {
+            "role": "Shared optional exact full Git history reader for Run68 and Run82; no science",
+            "path": "topics/visible-flex-larger-amplitude/scripts/restore_run68_run82_completed_reports.py",
+            "name": "restore_run68_run82_completed_reports.py",
+            "bytes": 3650,
+            "sha256": "cec16e64d24456923a179f4a7fb622c0ca05eacde601fcc232ccb3d22191e322",
+            "git_blob_sha": "f658328d511f04d403524c3c3a70d7623b3098e1"
+          },
+          {
+            "role": "Complete Run68/Run82 input, outcome, history recovery and bounded-consumer explanation",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-run82-completed-report-retirement.md",
+            "name": "2026-12-01-run68-run82-completed-report-retirement.md",
+            "bytes": 8174,
+            "sha256": "88151e9ff88f7ae4dcaace537dbfda672fe504b1ef5784c93c8ad6a6b9a09ea6",
+            "git_blob_sha": "052a643b33fd03a94ca128cee645559dc9f941fc"
+          }
+        ],
+        "new_topic_recipe_bytes": 21931,
+        "net_topic_saving_before_actual_receipt_and_navigation": 12353,
+        "maximum_reserved_actual_receipt_bytes": 10000,
+        "conservative_net_after_maximum_receipt_before_navigation": 2353,
+        "shared_reader_and_explanation_charged_in": "Run68 only; Run82 retains the same exact complete files.",
+        "control_only_sources_not_topic_bytes": true,
+        "earlier_savings_recounted": false,
+        "actual_capacity_counted": false
+      },
+      {
+        "run": 82,
+        "removed_files": 1,
+        "removed_current_bytes": 69920,
+        "new_complete_topic_files": [
+          {
+            "role": "Run82 complete generation and exact original/current report recovery manifest",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json",
+            "name": "2026-12-01-run82-completed-report-manifest.json",
+            "bytes": 8541,
+            "sha256": "c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2",
+            "git_blob_sha": "3d02c6c440f1137a7ef1ebee12e1f7330a7310b6"
+          }
+        ],
+        "new_topic_recipe_bytes": 8541,
+        "net_topic_saving_before_actual_receipt_and_navigation": 61379,
+        "maximum_reserved_actual_receipt_bytes": 10000,
+        "conservative_net_after_maximum_receipt_before_navigation": 51379,
+        "shared_reader_and_explanation_charged_in": "Run68 only; Run82 retains the same exact complete files.",
+        "control_only_sources_not_topic_bytes": true,
+        "earlier_savings_recounted": false,
+        "actual_capacity_counted": false
+      }
+    ],
+    "control_only_attachments_excluded_from_topic_bytes": true,
+    "actual_consumed": false,
+    "prior_savings_recounted": false
+  },
+  "protected": "All old and current complete source/parameters/launch inventories, terminal conclusions, numerical inputs, active159/160/163/164/165, prepared154/155, all unknown returns, mathematical texts, and all previous retirements are outside this two-report scope."
+}

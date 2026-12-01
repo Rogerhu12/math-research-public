@@ -1,0 +1,81 @@
+{
+  "schema": "R1303-independent-complete-static-proof-review-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "reviewed_manuscript": {
+    "bytes": 25017,
+    "git_blob_sha": "9610ae9359f41f7d226cfbd17e405dcd30ffa603",
+    "sha256": "035ca532271d3cbeae0b123df4707d98d8c4248ceca6e7b669767238b2ace2d5"
+  },
+  "complete_antecedents": [
+    {
+      "name": "R1021",
+      "bytes": 29988,
+      "git_blob_sha": "67e399d64a36fc510da32eb0441ddb80e00d6405",
+      "sha256": "466afd873e4897fc6900efebb5aee3826e1d4727ea5ebf0f3dadeea107f8ab82"
+    },
+    {
+      "name": "R1025",
+      "bytes": 39115,
+      "git_blob_sha": "05b9ee6e3b65c6f1bd3fa4c07a8de9fc36631ac6",
+      "sha256": "5f9f9e6c3662736c02ff84ce4d24ac7f5e902f4b159ff8abff0d8126a539dae7"
+    }
+  ],
+  "method": "Whole small-text reading and mathematical review only. No scientific evaluation, numerical replay, symbolic execution, import, AST, fixture, test or refs/main mutation.",
+  "conclusion": "Passed in the explicitly stated scope: the entire augmented static metric-design derivative at two actual fixed half-surfaces with variable finite registration is analytic Fredholm on one fixed complete graph, and has a bounded full inverse away from a finite exceptional real set on [-1,1]. The finite-angle nonlinear transmission residual remains unsolved.",
+  "scope_dependencies": "This review takes the complete specific donor and full reference/nearby-state inverse established in the whole R1021/R1025 manuscripts as its inputs, and checks the new extension against those actual spaces and blocks. It does not replace those donor estimates by a finite-mode approximation or claim a new unrestricted theorem for other tails.",
+  "findings": [
+    {
+      "part": "Physical coframe and exact principal cancellation, equations(11)–(17)",
+      "result": "Verified algebraically from the displayed coframe. Differentiating e and A first gives e_r-A_v=r/e+r² Z_r Z_vv/e³, so the apparent Z_rv trace cancels. The leading coefficient of delta omega is a2 D²z. In delta V the two Dz coefficients cancel exactly: -r²Z_r/e³+B a2=0 and -r²Z_r²Z_v/(B e⁴)-A a2=0. The remaining w coefficient is the actual horizontal/vertical unit-normal ratio k."
+    },
+    {
+      "part": "Full trace orders, equations(12)–(13)",
+      "result": "Verified. J=D^-1P has order-1 on the full circle, with its mean terms finite rank. The Dirichlet remainder has order-1 on z and order-2 on w, mapping H^{s+3/2} plus H^{s+1/2} to H^{s+5/2}. The Neumann remainder has order0 on z and order-1 on w, mapping to H^{s+3/2}. These are compact into the original target trace pair; no highest-order Neumann term has been misclassified as compact."
+    },
+    {
+      "part": "Finite projection factor",
+      "result": "kappa_theta=cos(theta)+sin(theta)k_x=(n dot e_theta)/n_z is the real physical principal factor. The positive slope rescaling is allowed by R1021, followed once by sufficiently small actual R1025 epsilon0. Thus |k_x|<=1/5 on the fixed collar and kappa_theta>3/10 on [-1,1]. The far tilted flat end remains in its original local height axis; no unsupported 1/p endpoint estimate is introduced."
+    },
+    {
+      "part": "Full graph and all infinite blocks",
+      "result": "R1025 first builds the unique main inverse with both trace rows, floating left constant, joining-angle variable, two compact kernel tests, two genuine detunings and auxiliary sources. The return mean equation is invertible by its actual small-epsilon feedback, and the zero-mean chart corrections have their all-integer normalized inverse. Together these justify the unique full inverse used to define the fixed graph completion in(24), with the original endpoint coefficient grading and chart loss retained."
+    },
+    {
+      "part": "Actual graph control near the cut",
+      "result": "The whole R1025 proof gives one-sided angular-plus-H² collar estimates for arbitrary lifted cut data and compact volume source. Its smoothing travel-control column and return mean bound preserve the corresponding estimate(25) for the complete augmented inverse. First-order commutators are therefore compact into the angularly graded L² volume target on a finite subcollar. No compact embedding on an infinite tail is asserted or needed."
+    },
+    {
+      "part": "Every affected metric and scalar column",
+      "result": "All two detuning supports, all actual travel controls, compact normalization tests and auxiliary supports are chosen disjoint from the multiplier collar. A metric-control variation there has delta p=0 and delta h=constant H(delta p). Hence the physical development X,V does not change, and the gate contributes precisely ((1-cos(theta))H/epsilon0,0). R1025 explicitly bounds H on the full weighted travel-control sequence space by the summable H_n^{2 beta} coefficient estimate, so this is rank one even with all controls. The joining-angle column(26) and other scalar rows are finite rank. Epsilon0 is fixed; no uniform bound as it tends to zero is claimed."
+    },
+    {
+      "part": "True derivative at the unmatched registration",
+      "result": "R1025's quadratic derivative error has only local volume and local return residual factors; its two gate derivatives are exact and have zero error rows. Along this fixed-half registration family those volume/return residuals and auxiliary sources remain zero even though gate residuals need not. Thus using the actual complete derivative here is justified."
+    },
+    {
+      "part": "Concrete conjugacy, equations(29)–(31)",
+      "result": "Multiply the left height by b=kappa_theta/kappa_theta0, extended to one off the fixed collar and constant in r near the cut, so b_r(c)=0. The principal Dirichlet and Neumann gates then both reduce to their theta0 values. Left volume multiplication cancels the scalar principal factor and leaves only first/zero-order compact collar commutators. The transforms are identity on genuine endpoints, negative cells, return charts and compact tests. They preserve the even height symmetry. All other control volume columns vanish on the multiplier support or are unchanged outside it."
+    },
+    {
+      "part": "Analytic Fredholm family on one complete space",
+      "result": "The uniform positive real denominators on the compact interval give a connected complex neighborhood in which the multiplier and inverse remain bounded holomorphic operator families. On that same complete target, A_theta P_theta0^-1=I+K_theta with compact K_theta and K_theta0=0. Finite-dimensional Fredholm reduction therefore gives a discrete complex exceptional set, finite on the closed real interval. This proves existence of good angles in[1/2,3/4], but does not identify a particular rational or numerical angle."
+    },
+    {
+      "part": "Higher regularity and nearby states",
+      "result": "The new interior error gains one angular order through the true E^s collar estimate, and both trace errors gain one order. Bootstrap occurs on the finite cut; after its desired order is known, one final reference inversion recovers any required original tail weight, avoiding accumulated coefficient-weight loss. The original fixed-loss commutator/interpolation argument applies to the new smooth multipliers, circle primitives and finite columns. A good registered state's inverse norm is finite, so a sufficiently small same-graph nearby-state perturbation has a Neumann inverse; that neighborhood may depend on the actual inverse norm and is not a uniform amplitude estimate."
+    },
+    {
+      "part": "Unpaid nonlinear and macroscopic conclusions",
+      "result": "Equation(35) is an exact subtraction of the two actual gate equations at theta0. For finite theta it contains a generally large first-harmonic forcing divided by fixed epsilon0. The manuscript correctly makes no claim that an allowed correction remains in the admissible neighborhood, that radial metric-design increments vanish, that a fixed specified angle is attained, or that the joined whole annulus has a signed tube, reach/diameter estimate or macroscopic material motion."
+    }
+  ],
+  "requested_changes": [],
+  "limits": [
+    "This is the full augmented static metric-design problem, not a shape-only inverse with its original metric controls removed.",
+    "All selected local half-surfaces are genuine, but their finite-angle union generally does not match.",
+    "No explicit exceptional angle, inverse norm or nonlinear large-forcing bound is supplied.",
+    "Any future actual static zero must freeze its complete recovered metric before the canonical time phase; no current large-angle common-metric movie is established."
+  ],
+  "refs_main_mutated": false,
+  "scientific_execution": false
+}
