@@ -1,0 +1,31 @@
+{
+  "number": 4182,
+  "message": "isp: derive nonzero two-parameter necessary polynomial on entire zero-first-mean face (4182)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-mzero-two-parameter-necessary-polynomial-4182-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4182 m0两真mean/PB给非零R(t,c)必要条件，九列adj全费返，ν厚度/八源/原高K开；4178首一ν3保。4181严格sum2全H/四mean无C，实际幅度/全P/两mixed及位置开；4177三头共同cover。4180p0付V/L、qδ同理想与p=q0首Gram行0非物理jet0。4175等边闭/u,v,Δ付；4171尾冻。"
+    ]
+  ],
+  "openReplacements": [
+    [
+      "**4180一般p0上的中点均值头闭与准确交差理想：**",
+      "**4182整个mraw0的非零纯两参数必要多项式：** [两真mean与PB、完整余商及原理想返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md)在4178首一ν三次和八even中，保真实EB/EC/PB，取E=EC−t²EB及PB。X=κν²、G=(t+1)(F♭−F♯)，完整正除X²−GX给aE+bEX/aP+bPX及各余商；norm aE(aE+GbE)与cross aEbP−aPbE字面回E/PB/X²−GX。S=ct(t−1)(t+1)的20/24次完整清分母得四/五次y=B多项式，固定九列adj给R(t,c)普通来源。t2/c1模7纸面全表与四短除保4/5头并证互素，故R非零；没有只靠特化称原图空。六步当前源矩阵、F及D/d全随动、旧逆/原u权费用保，ν³/ν²厚度不删。原八even、未知R零纤维及全高/K/真实位置继续；不称QQ有限或整个m0闭，0数学执行。\n\n**4180一般p0上的中点均值头闭与准确交差理想：**"
+    ]
+  ],
+  "indexEntry": "- **整个311首均值零厚面的非零两参数必要多项式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md)。两条真实mean与PB在首一ν三次上给完整norm/cross及S20/S24；固定九列adj和模7全表/四短除证R(t,c)非零，六步源矩阵与原尺度普通返回。八even/ν厚度/真实K与位置仍保，不称有限或全图空。",
+  "logLines": [
+    "4182刊mraw0非零两参数必要多项式，canonical445b7c41bb3f334603234c3c7ffae0ff5ffd5885，15045B/559换行/SHA25608c97dd5ce412288dc9563f85c4d44572f9e3155980befe73a0c988b4ea7c973。root/geometry分别全文逐行静核，stable作者；从真实TB/TC、D/d重展EB/EC/PB、两个F、全余商/模7两表与四短除，0程序/import/AST/pilot/FIRST。",
+    "在4178正确首一ν3上以X=κν²、G=(t+1)(F♭−F♯)，真实E=EC−t²EB/PB除X²−GX得aE+bEX/aP+bPX。norm aE(aE+GbE)与cross aEbP−aPbE有字面普通来源；完整分母界S20/S24给QQ[t,c,y]四/五次两行。九固定列1..y8的adj e0定义R(t,c)及AB系数，没有任一多项式头或G逆。",
+    "t2/c1模7保4/5次，全真实表给aE5y²+y+5、bE3y+3、aPy³+6y²+2y+6、bPy³+6y²+1；两个二次及四短除证两多项式互素，故九列满秩与R非零。X²−GX=κ²νq3、P2/N1普通两向及六步当前源矩阵返原15标签和mraw，全D/d/F、逆差及u权保。仅必要R，不删任何八even/ν厚度/实际高/K/位置，不称QQ有限或整m0闭。",
+    "4181实际首推NFF后立即pull --rebase：首pull/read80822f555e559685482fbe8a7e02e054eb4030b5于03:42:21.261298；再pull/read3d95ebf8c53ffa490884c1b316d71a98c41a96f4于03:42:25.446067，两README均无差异。第2推de1e9555928badf1ef96f81eaa3e063405d57be8成功于03:42:27.381079，run46570445735/job142379980258。严格sum2的旧二次/三次尺度和2×54/62完整模又与5e207精确正文去重，不登记重复结果。继续m0真实余源、p=q0实际高源与严格sum2位置耦合；ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md",
+      "blob": "445b7c41bb3f334603234c3c7ffae0ff5ffd5885",
+      "sha256": "08c97dd5ce412288dc9563f85c4d44572f9e3155980befe73a0c988b4ea7c973"
+    }
+  ]
+}

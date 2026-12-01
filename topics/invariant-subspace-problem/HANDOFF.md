@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 3d95ebf8c53ffa490884c1b316d71a98c41a96f4（2026-12-01T03:42:25.446067+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4181.json)。
+- **最近实际 pull / 已读规则提交：** a5b4ac91bd85b4395e1bcbfeb2adaead482c9097（2026-12-01T03:50:04.435489+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4182.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
 - **执行环境：** 无数学运行；4170成功及4171中止均永不重派。本地不可用，仓库/runner正常；私库03:16:14真pull/read713fa8da784c97a24c0efeecba2a3e10628d306e，规则/QUEUE准确，每次pull核规则。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-full-H-four-means-without-C-4181-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-mzero-two-parameter-necessary-polynomial-4182-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4181严格sum2全H/四活动mean无C普通双向，16显示源保实际幅度/全P及两mixed；位置开。4177一般四邻只三头共同cover。4180p0付V/L、qδ同理想、p=q0首Gram行0仍非物理jet0；4178m0首一ν3/八源与基t/c/B开。4175等边闭/全u,v,Δ付，4171尾冻。
+- 外均值5：4182 m0两真mean/PB给非零R(t,c)必要条件，九列adj全费返，ν厚度/八源/原高K开；4178首一ν3保。4181严格sum2全H/四mean无C，实际幅度/全P/两mixed及位置开；4177三头共同cover。4180p0付V/L、qδ同理想与p=q0首Gram行0非物理jet0。4175等边闭/u,v,Δ付；4171尾冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

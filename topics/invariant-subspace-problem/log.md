@@ -79,3 +79,9 @@
 - 三个真实N自/交项θA/θAC/θC全部保，raw m用2Δmγw²kkᵀ补回；完整P两列给字面q6 Ctilde=Cpre+ζkkᵀ+EPmat。全EH含BN(q,Δq)、N(Δq)、NΔG及R平方差。K55/K54和旧K逆给k5内容1，普遍有限左逆给W(k5²)=1；ζ*=−W(cpre)与Hrem普通正反，完整18头有1但不付任何单头。实际2q6mγw²不能变成任意新尺度。
 - 四mean用trace/Rg杀kkᵀ，完整BN(ei,gi)=aiEi/2、ai g′i/2倍率与Rg4/3最高式给原四mean正反，tf/tw/EPmat、rawδDδd/δFδd二次交项及旧q6全返。全H11+四mean普通换成Hrem11/真实幅度/四mean共16项，ker W为rank10 split projective不选全基自由10。完整P16及旧两mixed、零点/其它mean仍保。
 - 4180真推5e054ab67bccb497c695a67feb1d8274941df9ed于2026-12-01T03:40:39.830069+00:00，run46570236935/job142379283441；真pull/read38472c9c40b8c1d3cd02e0339287095f1b7b0d9d，两README无差异。后继γw³与4148既成η三次确认同源，不重报。最新外部检索2611.28933/2607.16373/2606.22715均在本库已登记范围或撤回/缺口，去重后不重开。继续全实际P/H/mean/位置相容、m0八真even与p=q0实际高源；旧成功不播、旧失败尾冻，ISP未完成。
+
+2026-12-01 11:50 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4182刊mraw0非零两参数必要多项式，canonical445b7c41bb3f334603234c3c7ffae0ff5ffd5885，15045B/559换行/SHA25608c97dd5ce412288dc9563f85c4d44572f9e3155980befe73a0c988b4ea7c973。root/geometry分别全文逐行静核，stable作者；从真实TB/TC、D/d重展EB/EC/PB、两个F、全余商/模7两表与四短除，0程序/import/AST/pilot/FIRST。
+- 在4178正确首一ν3上以X=κν²、G=(t+1)(F♭−F♯)，真实E=EC−t²EB/PB除X²−GX得aE+bEX/aP+bPX。norm aE(aE+GbE)与cross aEbP−aPbE有字面普通来源；完整分母界S20/S24给QQ[t,c,y]四/五次两行。九固定列1..y8的adj e0定义R(t,c)及AB系数，没有任一多项式头或G逆。
+- t2/c1模7保4/5次，全真实表给aE5y²+y+5、bE3y+3、aPy³+6y²+2y+6、bPy³+6y²+1；两个二次及四短除证两多项式互素，故九列满秩与R非零。X²−GX=κ²νq3、P2/N1普通两向及六步当前源矩阵返原15标签和mraw，全D/d/F、逆差及u权保。仅必要R，不删任何八even/ν厚度/实际高/K/位置，不称QQ有限或整m0闭。
+- 4181实际首推NFF后立即pull --rebase：首pull/read80822f555e559685482fbe8a7e02e054eb4030b5于03:42:21.261298；再pull/read3d95ebf8c53ffa490884c1b316d71a98c41a96f4于03:42:25.446067，两README均无差异。第2推de1e9555928badf1ef96f81eaa3e063405d57be8成功于03:42:27.381079，run46570445735/job142379980258。严格sum2的旧二次/三次尺度和2×54/62完整模又与5e207精确正文去重，不登记重复结果。继续m0真实余源、p=q0实际高源与严格sum2位置耦合；ISP未完成。

@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个311首均值零厚面的非零两参数必要多项式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md)。两条真实mean与PB在首一ν三次上给完整norm/cross及S20/S24；固定九列adj和模7全表/四短除证R(t,c)非零，六步源矩阵与原尺度普通返回。八even/ν厚度/真实K与位置仍保，不称有限或全图空。
+
 - **严格2+2总和二的全H与四活动mean无辅助C普通呈示** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)。实际三项N配对保入Cpre，原P误差与raw m完整回填，k5²内容单位给同真实ζ恢复；Hrem十一系数带一条字面syzygy，连实际幅度及四mean共16生成元普通双向。全rawG/D/F和q6费用、P16/两mixed/其它mean保，不称位置有限/空。
 
 - **一般311曲率零面的中点均值头排除、交差理想与首Gram行** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)。普通1∈(I,praw,2mraw−u−v)；整p0的V/L有实际逆，I+(p,q)=I+(p,r−tw)，完整mean返p=q0下w/r/ν及T1 Gram行0。全z/定义/旧逆/原尺度费保，不把Gram行为零当作物理jet零，不闭整p0。
