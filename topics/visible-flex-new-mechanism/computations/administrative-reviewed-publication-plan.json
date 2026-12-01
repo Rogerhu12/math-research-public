@@ -1,0 +1,108 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-morning.md",
+  "conclusions": [
+    {
+      "key": "continue-the-afternoon-log-after-the-actual-two-batches-and-new-rational-classes",
+      "message": "Continue the afternoon log while preserving all morning results and original unfinished conditions",
+      "map": {},
+      "oldLogPath": "log-2026-12-01-morning.md",
+      "newLogPath": "log-2026-12-01-afternoon.md",
+      "newLogIntroduction": "# 大振幅新机制研究日志 — 2026-12-01 午后续卷\n\n会话 Astra-new-mechanism-8cdb3418-20261128，进行中、未完成。\n\n此前所有结论、原始输入、真实费用、同步延迟和未闭条件完整保留在 [上午日志](log-2026-12-01-morning.md)。本卷从既有 HANDOFF/open 的真实末态继续，后继只复用已登记输入；没有满足全部标准的闭曲面族。\n",
+      "title": "转入午后日志，保留上午完整账目及全部未闭条件",
+      "log": "为遵守单Markdown小于100KB，后续逐条记录转入本卷；上午日志留在原路径，完整正文、引用、原q与全部失败/未知费用不改。HANDOFF/open只更新当前日志链接，本课题仍进行中；真CLI pull/README检查、非快进即时rebase再push及逐结论push照常。有限曲面测量、固定函数类排除、正向输入、真正连续合格族分清，不以转卷或阶段证明算完成。"
+    },
+    {
+      "key": "r940b-all-finite-compatible-rotation-jets-and-two-real-moving-pole-residues",
+      "message": "R940B: match arbitrary compatible finite rotation jets and release two actual moving-pole residues",
+      "map": {
+        "results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md": "4ce8ffdbdbc1d107aa08065830e8deb220c016e1"
+      },
+      "title": "随真实jet阶增长的全局旋转截面及双实移动极留数",
+      "open": "- [R940B全k阶与真双留数](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)新增两节：两常轴各k自由+k反向因子，有限差Vandermonde给3k实右逆，IFT及统一缩时用≤4k个全材轴精确匹配真相容kjet；余全材curl/周期仍须解。原单实移动极被正平方排，真空间加独立W/Z使W∓iZ可null；已纳同一实际XYZ和Gram10/regular20/curv50/双球40全时式，浮点采材估计不授全域。",
+      "log": "4ce8ffdbdbc1d107aa08065830e8deb220c016e1新增§§3–4根逐式读，前f960完整前缀保。B_e=∏Qaj Q−e^k在基点恒I；第j轴左变分−i(e^{i(j+1)θ}−e^{ijθ})d_j，l阶差(j+1)^l−j^l为l−1次，Vandermonde可逆。两互补实平面的固定右逆image为3k参数截面，解析IFT与compact统一缩时给≤4k全材轴；只匹配真兼容jet，近似Gram残量仍在，未解余closure。\n\n新真实分式sin⁴(θ/2)[sinθ Z+(1−cosθ)√(1+a)W]/d，a=(3+nz)/8，d=1+a sin²。移动极±i/√(1+a)留数为复倍(W∓iZ)，故两独立实向量可同长正交而非零；原仅一个实Z必归零。等a切上的留数导须落同null线，固定方向f ex/f ey真种亦满足最高切条件，低极系数未解。实∞有限，±i处独立第三谐两实最高列仍保留。\n\n根核同一六迹的U=d²T、G=UUᵀ、N=U1×U2、B=N·d³Fij：曲率detG²G−τ²d²B adjG B⪰0且detG>0，双号有序球|C|4|N|²−4τ²(didj)²(N·C)²≥0且C≠0/反序另查；真实最高度10/20/50/40。128相和二导余项仍是floating finite-label估计，不给完整材/全时严格号。实际polepair源已进待真正H88父的统一后继，非另起诊断任务。",
+      "index": "- R940B [全部有限阶相容jet的4k轴截面与两真实移动极留数](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：完整余closure未省，实际空间的Gram/曲率/两序球统一清分母。"
+    },
+    {
+      "key": "r938-positive-error-gap-for-the-fixed-finite-common-double-pole-class",
+      "message": "R938: prove a positive but unquantified metric gap for the fixed finite common-double-pole dictionary",
+      "map": {
+        "results/R938-rigidity-of-the-eight-control-helical-position-with-a-common-temporal-double-pole.md": "cc60f248cda1913b76789ec677a509b39b266483"
+      },
+      "title": "共同双极固定有限字典的非量化正误差隙",
+      "open": "- [R938固定有限字典正隙](results/R938-rigidity-of-the-eight-control-helical-position-with-a-common-temporal-double-pole.md)追加：固定有限C²空间基、时间次数/胞数及g，任一刚体商幅≥d>0的共同双极类存在严格正的全g误差下确界。中心化近g弦界→有限时插值→有限维C²紧性和幅连续，限族与双谐刚性矛盾。未给数值，空间基/次数增长不在该统一界内。",
+      "log": "cc60f248cda1913b76789ec677a509b39b266483新节root全文手核：逐时扣同一个固定label的平移不改两幅；近g给整M位置C0统一界，m+1个时间点与固定正分母Vandermonde界中心化分子场。有限空间函数商去线性依赖后C2范数被C0控制，有限胞和系数取C2子序列，端拼接/精确g保留；两刚体商幅对整时间C0一致扰动连续。极限正幅与精确双谐刚性矛盾，仅得此固定类的某正隙，无机器精度或1e−6数值结论，后继实际全材正分母扩域继续。"
+    },
+    {
+      "key": "r935-bounded-pole-pairs-and-the-true-angular-gram-of-a-rotating-latitude",
+      "message": "R935: add bounded physical pole proposals and preserve the actual latitude Gram in an independent seed",
+      "map": {
+        "results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md": "e61bda04ec0c049cb6ad07d1b6381a8a785dd473"
+      },
+      "title": "有界真极点种与整纬角Gram精确的独立空间起形",
+      "open": "- [H89有界整纬新种](results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md)§5：k²=(63−6z−9z²)/64≥.75、h=ℓ²+k²t²。多项式V/W种仅付留数null而沿纬仍有明确负平方；另取V=2εk(e×X)、W=−2k²(X−e(e·X))为全实t有界真纬刚转，整个G精确但E/F仍实算。kXi/k²Xi真六迹和端区间入完整自由XYZ；不锁纬形或把刚轨材钟当精确柔性。",
+      "log": "e61bda04ec0c049cb6ad07d1b6381a8a785dd473仅追加§5，8ba7前缀逐字保。root核k²全域min .75，唯一内部max z=−1/3；h=ℓ²+k²t²。普通surds多项式种V/W同长正交只解首留数平方，实际沿纬下一条件为−e²z²(1−z²)²，binary实际系数仍单量。新的非截断kX字段把Y写为确切纬刚转cos=(ℓ²−k²t²)/h、sin=2εktℓ/h，因此固定纬G全时精确、同一pole的值/纬导落固定null线；E/F加项明确保留，非整g证明。\n\n新字典直接包含kXi/k²Xi和其同位置两导，区间取k²端值及−1/3最大后乘原严格X整纬包。所有字段和实际首二阶都可在主支继续变化；纯纬刚转不是连续柔性的完成证，宏幅/厚/整g仍开放。"
+    },
+    {
+      "key": "r938-zero-accepted-rational-updates-after-one-hundred-ninety-two-real-trials",
+      "message": "R938: record zero accepted rational updates and preserve the actual fourteen-update helical state",
+      "map": {
+        "notes/2026-12-01-r938-the-common-double-pole-calculation-retains-its-fourteen-update-helical-position.md": "a107d9c1c2ee2d2e0837d35e36f52e9fc88b22dd"
+      },
+      "hLabel": "cubic又真14与整像前沿",
+      "h": "[cubic后双极真0](notes/2026-12-01-r938-the-common-double-pole-calculation-retains-its-fourteen-update-helical-position.md) 46664591549/15498056032，0/32/192，新519650462211ns，q0dcf580f…；原14/19及全部费保原账。η1.00396409/κτ1.78104069/球1.76526160，有限下谱.32081504；两O3严材≥.3D0、τ.097保，整像下0。真新类可消三高商，独立proper材变分母及七XYZ层继续；全g/全厚/像未成。",
+      "title": "八有理控制192次真实尝试后零新保留",
+      "open": "- [R938双极真0](notes/2026-12-01-r938-the-common-double-pole-calculation-retains-its-fourteen-update-helical-position.md)：46664591549/15498056032，0/32/192，新519650462211ns，完整q0dcf580f…；原14不算新步。η1.00396409/κτ1.78104069/球1.76526160，真材严≥.3D、整像下0；新的可消高商/不同材变分母真实XYZ直接吃此官档，全g/厚/像仍开。",
+      "log": "a107d9c1c2ee2d2e0837d35e36f52e9fc88b22dd全文与原job142702947738完整log核。main4e284184f9d19f14e0f2963dc8994c66cf570863/run46664591549于14:25:04终算，官15498056032/513295B/SHAab2573fac7b671b7dd8573a7b97cc550e44c12bfd776194d8a755d1bd39d7113。q SHA0dcf580f5f74465642419ae9f8c56ea2cb4116d8d2c37f4ee4e3dcd45c50f1f0，32游标/192trial/0保、新519650462211ns；原14与19父不重复累计。\n\n同原log真实标/时均在note：η1.0039640904235698@1，κτ1.7810406882096863@几何.8145473124480797/物理.8209269625941817，ordered球1.7652615982908668@1，有限下谱.3208150412052154；两材料网time Bernstein error1.0039640904235694。整D0上431093894299819/448600744132608，真两手性材下656034936041713/2251799813685248，official material_proved true、image_lower0、.097 suffices true；无全reach/全g加密声明。后继保真paid全态，新增proper双材分母/自由原生null字段求完整空间。"
+    },
+    {
+      "key": "r938-the-list-valued-centre-failure-before-any-quadratic-shear-trial",
+      "message": "R938: record the actual list-centre failure before the first helical shear trial",
+      "map": {
+        "notes/2026-12-01-r938-a-list-valued-material-centre-stopped-the-quadratic-helical-shear-before-its-first-trial.md": "1ba1e9561576cec70badad2bced544a7e3f5b704"
+      },
+      "title": "真螺旋剪切在首候选前的列表中心异常及已存原费",
+      "open": "- [R938剪切首试前异常](notes/2026-12-01-r938-a-list-valued-material-centre-stopped-the-quadratic-helical-shear-before-its-first-trial.md)：46664414481/job142702310026 line94 set(centers)遇JSON list，0候选/0保，非几何排除。官15497791268保实际setup成本但原log未印；最小修从该真档读原费并tuple化，再从原真7继续。",
+      "log": "1ba1e9561576cec70badad2bced544a7e3f5b704全文与job142702310026原log核：main334086624d558fb62e064780ae4f40d2ae06dbc6、14:24:16 UTC行94 TypeError unhashable list。官15497791268/3158B/SHA9f9cff72cb887c445c9cbc6e5ea3cd1158385d9fe446bc4170f25d3bb28608b0。失败发生实际两网/候选方向前，保存原七态、严格材料/像比较及零游标。setup独占费在state保存但未log印出，不能填0或猜数；恢复入口校真档后另打印原成本，实际新算另计。"
+    },
+    {
+      "key": "r938-resume-the-actual-empty-shear-trial-from-its-recorded-setup",
+      "message": "R938: restore the paid failed setup and convert all actual material centres to tuples",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_fit_invertible_quadratic_shears_to_the_nonlinear_helical_sphere_with_two_proved_displacements.py": "1e19f8e5d3b0d9abbcef228bf3dec37b7cb680ae",
+        "topics/visible-flex-new-mechanism/computations/request-r938-ordered-quadratic-ambient-shears-after-seven-nonlinear-helical-changes-20261201.json": "8dd375cf1c02e372eb997a90a0e502c359a64c43",
+        ".github/workflows/visible-r938-ordered-quadratic-ambient-shears-after-seven-nonlinear-helical-changes.yml": "5a3a89e1ee3ca79722ae69c784a06ed3bbe1e795"
+      },
+      "title": "从真实失败setup接回同一完整螺旋剪切",
+      "open": "- R938 [真剪切恢复入口](scripts/r938_fit_invertible_quadratic_shears_to_the_nonlinear_helical_sphere_with_two_proved_displacements.py)：3件8dda图只修set(tuple centres)及官3158B失败态/原费恢复；校0trial/0cursor/0变形/原q与费和，旧7与所有真实父不重选。新实体、全部空间导/两序短材积分/真两幅沿原入口继续。",
+      "log": "3件8dda7f559f5f261b161d7628a2055deea799f389根逐差核：入口1e19f8e5d3b0d9abbcef228bf3dec37b7cb680ae把唯一set(centers)改set(map(tuple,centers))，增aborted参数读官档size/SHA、唯一state.json、旧identity/父7/q、全部空候选与成本sum；先打印R938_PRIOR_SHEAR_SETUP并在新state保failed_setup_receipt，再启动新独占费。未重新执行任何曾有候选方向（原真0）。\n\ncfg8dd375cf1c02e372eb997a90a0e502c359a64c43仅identity后缀/入口SHA/官方失败pin改变，完整原g/参数/祖档/36访与1600秒真实预算保留。WF5a3a89e1ee3ca79722ae69c784a06ed3bbe1e795相应更新cfg SHA、下载唯一15497791268并传aborted zip；其余原source逐SHA验证与原完整位置计算继续。此是已授权错误修复，不把校恢复/空候选称成功科学结果。"
+    },
+    {
+      "key": "r935-the-first-actual-ambient-return-on-the-twofold-material",
+      "message": "R935: record the first actual ambient branch with eight updates and both full-diameter failures",
+      "map": {
+        "results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md": "060dc49041a45d8b8e5fee430bc7ebff517d1383"
+      },
+      "hLabel": "H77真9→H83直接纬积分",
+      "h": "[H86真8首返](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md) m2/branch1，46664442486/15499345509，新66531201480ns，真8/52。g74adb7…及原H77/H83各完整父/费用链保；η.35275995，整D上1.85551854，严材比.26328484<.3；以.1D上再量κτ1.08878641/球gap−.21046853仍败。余3独立job待返，不能合并次数或D；继续各真实体全XYZ。",
+      "title": "H86两fold材料第一支真实八更新返回",
+      "open": "- [H86首真8](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md)：mode2/branch1、官15499345509，新66531201480ns，8/52；η.35275995，D上1.85551854/严材比.26328484。真D半径重读κ1.08879/球gap−.210469，未满足幅/厚/g；余3支独立计费待返，此支不重跑。",
+      "log": "060dc49041a45d8b8e5fee430bc7ebff517d1383全文与原job142702410566的ACTUAL_AMBIENT_RETURN行/官上传核一致。run46664442486/head0b2a6d390f649792524f952978a531793d1e3762，mode2/branch1，在14:23:53返回真8/52，新66531201480ns。g74adb7f48c9fd3f8dae90b84bdceef10213c20bd1a3b96c546312950b471c960，恢复15475006261及centered15484903832原两档各SHA已在runner通过；新官15499345509/120595B/SHA08930daf5d0462bfce11aef5cceeadb17438c3ff5eec67facfbf52cf89b787a4。\n\n独网11负载η.3527599459704096，采样radius κ1.0406622267350478/gap−.047781607202851184/有限registration比.27546013054245505。完整D上1.8555185379921113及严格双手性材比.2632848361080173；以.1D上再量κ1.0887864147896225/gap−.21046853262415022。两个半径不混、8次只属于此物理支；余3任务未返，不能重复累计或先绑不存在的新父。"
+    },
+    {
+      "key": "r938-two-proper-material-denominators-and-seven-independent-cartesian-layers",
+      "message": "R938: release the true polynomial tails and both proper material-dependent temporal pole systems",
+      "map": {
+        "results/R938-two-independent-material-time-denominators-and-three-movable-polynomial-tails-on-the-helical-sphere.md": "4cc300de71732d8b23a36dcde5c724b3fc886f2f"
+      },
+      "title": "三高商可消、七XYZ层与原生null场的真双材分母",
+      "open": "- [R938真双材分母扩域](results/R938-two-independent-material-time-denominators-and-three-movable-polynomial-tails-on-the-helical-sphere.md)：λj Lj s^j(4/(1+s²)²−1)保两端且λ全1消旧三高商。第二独立材钟下七XYZ Bernstein层与原生γ场均≤7/8 proper；已付移动二极−6/−5/−4的非零null首种，原三次独立分子被证仍必消。16复极真材弦说明超旧单钟+共同平移类，但全g/下极/全厚仍须实际求；统一标点全时60/120/240/272。",
+      "log": "完整4cc300de71732d8b23a36dcde5c724b3fc886f2f根逐式读。三真商L_j来自原八权精确长除，λj场于s0/1及全部spatial jets恒0；λ全1使整个第一场仅常商。第二c=.5+(1+δ/2)m_k/8在|δ|≤1有5/16≤c≤11/16，与u材钟独立；七positive Bernstein XYZ自由分子末4归一终B7，γ t(1−t)Re[E(v+i)²]全为≤7次、分母degree8，因此proper，无旧(t²aV)或(1+t²)²引入的固定高商。\n\n移动孤立double pole写dZ=2A dz/w³+(dA+Bdz)/w²+dB/w+…；Gram−6/−5得A²=A·B=0，用微分恒等消交叉，−4恰(dA−Bdz)²=0，落CA。旧t(1+t²)²C2的范方要在四根皆双零、degree4不可能，故旧三次场归零；真γ场=.5γt(1−t)[E/(v−i)²+barE/(v+i)²]用原生全六迹、每极同固定null线，最高三层可非零，低层/交叉未解。\n\n两不同实钟q_a/q_c若共极，同号迫t0/1，异号迫t和t(1−t)纯虚从而t0，皆矛盾。两真标签四个不同非零a/c给16互异复极弦，旧单钟任有限XYZ多项式及共同平移仅≤8，故表示确扩张；示例小扰嵌入但不授等距。完整P/H²以Hdegree8/Pdegree22，Ai30/Cij38，Gram60/minor120、全方向κ240×4、两序球272；rank/非同像另查，finite label/rounding量词保留。新10件实际源码已绑官真0，另逐源核后发作业。"
+    }
+  ]
+}
