@@ -92,6 +92,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [七真实切向与全时伸张](results/R940B-seven-material-directions-for-the-optimal-physical-stretch-and-a-smooth-whole-time-choice.md)：闭面方向覆盖使无预设SPD箱的绝对Gram最优自动正定，≤7真切向dyad精确对偶、近消元核范数扣、dense样本极限及指定端点的光滑近优时间矩阵路均已证明。保端共同缩放可保两端幅；全时reach须真源法球+σmin²/σmax。只管给定源的统一空间矩阵，不排一般变形。
 
+- [H114五阶两主轴](results/R935-two-radial-fifth-order-tests-for-all-phases-of-each-mixed-octic-ray.md)：三真根Pxx严格非零，四实Hessian秩2、核为尺度与(w e^{iα},v e^{3iα})相位。五阶剩余O,O′/6，旋转权强制O=c0+c2cos2α，两个主轴work至少一项本身为零才兼容；仅异号无用。S1/S2闭恒等消W4，条件W5后偶W6到88可解；原实际work仍待算，不排一般其他支。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

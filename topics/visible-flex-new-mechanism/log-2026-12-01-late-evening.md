@@ -588,3 +588,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r940b-seven-real-material-dyads-and-smooth-optimal-positive-stretching -->
 
 完整证明dec917由root唯一全文审查通过，未执行科学数值。已对照H87全域可逐点尺度的angular anisotropy/conformal realization、B11旧仿射段/cubic时间矩与R938有限Loewner cuts，未重写其结论。新增固定g绝对Gram量：闭面height极点保证每个空间线方向真出现在材料切丛，scalar试探<1使全对称最优自动SPD并紧；六维凸活跃集给≤7真材料有符号dyad消元精确最优下界。非精确消元用核范数真误差扣，dense细化收敛，time最优连续；有限邻域的光滑正分片凸合可钉任意SPD端，逼近全时最佳上确界。法球半径在A下按σmin²/σmax下降的全弦证明完整。对当前B1两端用共同scale才继承相对D两幅，任意端stretch须重证；没有把该类最优写成一般全题完成。
+
+
+## 2026-12-01 — H114混合射线全相位的两个五阶标量及条件六阶解
+
+<!-- reviewed-publication-key: r935-two-principal-phase-fifth-order-tests-and-conditional-sixth-order-range -->
+
+完整93965ba3由root唯一全文审查通过，核原两模潜能的实际仿射cofactor归一与H=traceII、共同detL因子，不把3/13不同meridian归一相加。原严格系数/根框给两外根Pxx>0、小根Pxx<0，BPxx及D s x非零，故Hessian恰rank2。新增cubic核使fifth向量变化恰同quartic Hessian，两个核方向配对不变；闭Schläfli对r、α取导得O′/6。六振幅/四P旋转权仅允许0,±2，相位反射给cos2α；π/2相位可在同一体坐标中用同x和q反号计算。逐项推核S0B1=-S1D及二阶外导恒等，消V4得O=<S1,Q(V2)>+<S2,B(V1,V2)>。主轴任一work精确零才可接完整V5，偶V6需额外非共振≤88；没有声称其已为零或完整非线性收敛。

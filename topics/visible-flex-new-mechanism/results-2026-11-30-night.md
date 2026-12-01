@@ -580,3 +580,5 @@
 - [Cubic真五改形与两种独立像下界](notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md)：新图零下界、当前闭链仍正，全部g/厚未同时通过。
 
 - [七材料dyad的全域最优物理伸张](results/R940B-seven-material-directions-for-the-optimal-physical-stretch-and-a-smooth-whole-time-choice.md)：全域严格对偶与光滑钉端近优路径；属于指定源的仿射物理类。
+
+- [H114全相位五阶的两主轴work](results/R935-two-radial-fifth-order-tests-for-all-phases-of-each-mixed-octic-ray.md)：严格rank2与cos2α降维；条件六阶，真实标量未决。
