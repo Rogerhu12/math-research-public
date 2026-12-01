@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:31:16 UTC / 82ff0de4675e01f6b3700442074682ab904d61de**。
-私库最近实际终端 pull 为 **2026-12-01 18:31:15 UTC / 4f9d08d28a8d7873c6831ca5aa3de2b3d13ca005**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:33:36 UTC / ebb510382b3afc32c636722af64583287a994e3a**。
+私库最近实际终端 pull 为 **2026-12-01 18:33:35 UTC / f7a58fa98b848538bf68231a916acf0a285469b0**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -27,7 +27,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028…，46691910519/15515433977；首39η.603095/严材.178354/wholeκ1.514932/球−.816435，32保Jacobi像、16另equatorial。新prep11427223109ns，末print3349285357518非closing待官读；旧H91真2/2/0/6/2和原各q保note，旧final1815120684502+prep7552075016已只读。继续各真实体，不迁两幅。
 
-[H99整图/窄C3](results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md) 46708516823/15520706023、新302911723755ns；原B×I真w>0/γb>0/两face异号，唯一b(d)；J=dc±2^-170两简单C3根±q≈.0726961119。H101以完整13模归一C5继续，数值未出。准确曲线g随d，不能移给旧g8d119a6e；H95四真6/8/10/8由H97续，旧全态费保notes。
+[H99整图/窄C3](results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md) 46708516823/15520706023、新302911723755ns；原B×I唯一b(d)，J=dc±2^-170两简单C3根±q≈.0726961119，H101归一C5待真数值。此g随d不能移旧g8d119a6e；旧H95由H97真8/7/6/6续，官15524026075/1905811770919ns，前两κ>1e5，后两η.72/.64且四严材<.3。旧全态费保notes。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 

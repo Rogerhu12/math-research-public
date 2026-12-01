@@ -1,0 +1,14 @@
+# Four actual octic trajectories after coupling the complete threefold and thirteenfold meridian fields
+
+The [coupled spatial fields](R935-a-uniformly-small-metric-derivative-from-the-thirteenth-mode-and-its-coupled-finite-spatial-correction.md) were applied on the four saved trajectories of the same binary octic metric `8d119a6e265cde426e86611ad8d29efbf5c33ba99adb5348ee8a4836213fa32c`. The first two selected a coupled clock, with coefficients $(-.262292,.415271,-.200722)$ and $(0,-.361458,.302916)$, respectively. The last two retained the incoming clock and accepted Cartesian corrections. The returned branches preserve their own position coefficients and terminal readouts.
+
+| Branch | Static parent | Incoming steps | New steps | Held-out strain | Curvature ratio at $D_{upper}/10$ | Ordered-ball gap there | Sampled material ratio | Directed material lower / whole upper $D$ | Earlier image witness retained |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 0 | 0 | 6 | 8 | 6643.290 | 159598.694 | −.999985 | .330425 | 3966403659490/22781736789093 | no |
+| 1 | 0 | 8 | 7 | 18587.905 | 136238.001 | −.999984 | .417361 | 5260708558601/28232589708224 | yes |
+| 2 | 1 | 10 | 6 | .721823 | 1.812918 | −.836558 | .245392 | 2126054091666/12107449017131 | no |
+| 3 | 1 | 8 | 6 | .639995 | 2.028133 | −.845047 | .230156 | 1003390378207/6305973511318 | yes |
+
+The four whole initial diameter upper bounds are $22781736789093/4398046511104$, $441134214191/68719476736$, $12107449017131/4398046511104$ and $3152986755659/1099511627776$. The independent material grid was $(31,67,.603)$ at 18 specified loads on each physical leg. At their preserved earlier labels and loads the four curvature ratios, using their own whole diameter upper bounds, were $124.8350$, $6680.2032$, $1.54125$ and $1.62674$. All four retained traces have a measured strain above the prescribed tolerance and a negative ordered-ball gap. The two sampled ratios above $.3$ have directed lower bounds below $.3$. A lost earlier image witness leaves that branch's image discrepancy unresolved.
+
+[Public run 46708225497, job 142860202388](https://github.com/Rogerhu12/math-research-public/actions/runs/46708225497/job/142860202388) at source `b130bd5dd50a72c6b042bbc77817bffbaafe0822` completed at 18:24 UTC on 1 December. Official [artifact 15524026075](https://github.com/Rogerhu12/math-research-public/actions/runs/46708225497/artifacts/15524026075) is 452968 bytes, SHA-256 `d11d1eac4c2274c6a0ac1c62080842157e45097c76a0a7b067d5057b9440628a`. Exclusive new science cost was **1905811770919 ns**. The four-step-count parent archive had its separate cost 1978048584171 ns, initial octic construction 817954852940 ns, and the transferred shape archive 613678669210 ns. The new run did not recompute the analytic near-resonance or its exact ground graph.
