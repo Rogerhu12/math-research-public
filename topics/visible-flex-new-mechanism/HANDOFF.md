@@ -27,7 +27,7 @@ H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open
 
 [H64原角/宽](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) 46587227926全三支/唯一正三次宽与所有费用保note；负支2更新、材下比.285943是宏父，均未成。[H66非线性](computations/r935-the-finite-nonlinear-horizontal-bearing-and-three-spatial-returns-20261201.md) 46587761421真3/4/8，blend−.38、去W2；η.125562/.157366/.178988及全部原费/严格两幅保note，隐根残差不替全C²界。
 
-[H65真中断/修复](results/R935-actual-elliptic-threefold-calibration-and-the-corrected-stress.md) 46591874517真b3/4,6,8谱已过；选形后F未导入中断，三次gg项又错2倍，旧−159.86不作物理响应。五件7c62ea75原checkpoint恢复，只重算改正stress/未存径字段与新后续，两原网有记录的静种不重算，旧fee原样从summary读。
+[H65真椭圆7](results/R935-actual-seven-step-elliptic-material-and-the-corrected-cubic.md) 46595882378/15460944699，原10104543002ns/新48605393174ns。温和椭圆g c673ba98…中体严格reach/D>.1，真两网二阶~1e−9/三阶~1e−14尚非连续有向零。固定g实7后η.198849、严格材.153940、wholeD2.304083，κ/球未过。新输入接此全态，高阶兼容与抬幅继续；旧−159.86错误系数不得引用。
 
 [H67真面积排除](results/R935-actual-initial-area-exclusion-at-the-cubic-compatible-twofold-width.md) 46592137124/15460225553/1704861ns：64有理胞严格反向，任意初h≥(1−2e−6)g均排除含唯一三次宽精确圆中体的该分支。其他中形/首速及一般C²仍开。
 
