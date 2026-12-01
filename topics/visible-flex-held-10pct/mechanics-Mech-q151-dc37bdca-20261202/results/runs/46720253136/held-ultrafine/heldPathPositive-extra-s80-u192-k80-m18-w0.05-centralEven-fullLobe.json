@@ -1,0 +1,125 @@
+{
+  "fixAmplitude": true,
+  "centralEven": true,
+  "widthD": 0.05,
+  "nr": 80,
+  "nt": 192,
+  "K": 80,
+  "M": 18,
+  "controlledDofs": 2199,
+  "optimizationResidualTarget": 2e-05,
+  "records": [
+    {
+      "branch": "forward",
+      "deg": 45,
+      "U": 88.372001016205,
+      "Um": 3.0936053131036143,
+      "Ub": 85.2783957031014,
+      "gradInf": 96.44554887425413,
+      "phaseDeg": 45.0,
+      "lobeScale": 0.6090066169735289,
+      "equatorR2": 8.971954334946808,
+      "equatorR2AngleDeg": 44.993791403765286,
+      "maxDispMm": 13.040029974258129,
+      "minAreaRatio": 0.9991105281638542,
+      "faceStrainMin": -0.007835575407997347,
+      "faceStrainMax": 0.007908385031678308,
+      "midStrainMin": -0.0012590295421466508,
+      "midStrainMax": 0.0011573132098712338,
+      "iterations": 4800,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "whitenedGradInf": 3.7949449399107564e-06,
+      "activeGradInf": 96.44554887425413,
+      "controlRadialCosMm": 8.977426462969559,
+      "controlRadialSinMm": -7.020209066843641e-15,
+      "zeroAmplitudeActive": false,
+      "projectedGradientInf": 3.7949449399107564e-06,
+      "amplitudeReactionN": 10.743118840068808,
+      "observableMultiplierN": -8.405593176915247,
+      "positiveAmplitudeMultiplierN": 0.0,
+      "nominalAnglePartialNmm": 93.06336844782228,
+      "torqueNmmPerRad": 152.07255479189294,
+      "optimizationPasses": [
+        {
+          "budget": 1600,
+          "iterations": 1600,
+          "U": 88.37204404112,
+          "projectedGradientInf": 8.550691833612319e-05,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "budget": 3200,
+          "iterations": 3200,
+          "U": 88.37201159781476,
+          "projectedGradientInf": 0.00013072920484345912,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "budget": 4800,
+          "iterations": 4800,
+          "U": 88.372001016205,
+          "projectedGradientInf": 3.7949449399107564e-06,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        }
+      ],
+      "residualTargetReached": true
+    },
+    {
+      "branch": "forward",
+      "deg": 90,
+      "U": 157.47117233176246,
+      "Um": 5.3043766690845,
+      "Ub": 152.16679566267797,
+      "gradInf": 192.11444377293148,
+      "phaseDeg": 90.0,
+      "lobeScale": 0.28358978073032337,
+      "equatorR2": 8.97160239152007,
+      "equatorR2AngleDeg": 89.9999999998586,
+      "maxDispMm": 18.433035217618926,
+      "minAreaRatio": 0.9985716121019286,
+      "faceStrainMin": -0.010275322490440424,
+      "faceStrainMax": 0.010492329612640478,
+      "midStrainMin": -0.0017770051006923233,
+      "midStrainMax": 0.0013783996702746984,
+      "iterations": 4800,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "whitenedGradInf": 3.5641686399641355e-05,
+      "activeGradInf": 156.96304198737056,
+      "controlRadialCosMm": 8.97742646296956,
+      "controlRadialSinMm": 5.840678944429218e-16,
+      "zeroAmplitudeActive": false,
+      "projectedGradientInf": 3.5641686399641355e-05,
+      "amplitudeReactionN": 17.48416439413176,
+      "observableMultiplierN": -8.6610142935799e-06,
+      "positiveAmplitudeMultiplierN": 0.0,
+      "nominalAnglePartialNmm": -1.147477738817991e-06,
+      "torqueNmmPerRad": 0.00011025017915758617,
+      "optimizationPasses": [
+        {
+          "budget": 1600,
+          "iterations": 1600,
+          "U": 157.47666419616957,
+          "projectedGradientInf": 0.0038972104277075117,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "budget": 3200,
+          "iterations": 3200,
+          "U": 157.4713023623453,
+          "projectedGradientInf": 0.00023576234322253406,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "budget": 4800,
+          "iterations": 4800,
+          "U": 157.47117233176246,
+          "projectedGradientInf": 3.5641686399641355e-05,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        }
+      ],
+      "residualTargetReached": false
+    }
+  ]
+}

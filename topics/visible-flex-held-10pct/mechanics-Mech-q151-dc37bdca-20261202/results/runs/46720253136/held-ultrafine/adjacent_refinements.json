@@ -1,0 +1,112 @@
+{
+  "relative_change_definition": "abs(finer-coarser)/abs(finer)",
+  "targets": {
+    "energy_and_torque": 0.01,
+    "peak_strains_and_VM": 0.02
+  },
+  "levels": [
+    {
+      "K": 64,
+      "source": "archived 900-iteration states",
+      "metrics": {
+        "energy90_G4_Nmm": 157.9477751303626,
+        "energy45_native_Nmm": 88.68360251992017,
+        "torque45_NmmPerRad": 152.66118703833075,
+        "amplitude90_N": 17.56269067226709,
+        "surfaceMin90": -0.010714247373126385,
+        "surfaceMax90": 0.010853314482093705,
+        "surfaceVM90_MPa": 19.13289514140657
+      }
+    },
+    {
+      "K": 64,
+      "source": "polished archived space",
+      "metrics": {
+        "energy90_G4_Nmm": 157.94830936056744,
+        "energy45_native_Nmm": 88.68360232968602,
+        "torque45_NmmPerRad": 152.6609090792714,
+        "amplitude90_N": 17.56130210159102,
+        "surfaceMin90": -0.010706496470250404,
+        "surfaceMax90": 0.01084539593589178,
+        "surfaceVM90_MPa": 19.12402095279583
+      },
+      "delta_relative_to_finer": {
+        "energy90_G4_Nmm": 3.3823103710165945e-06,
+        "energy45_native_Nmm": 2.145088174816413e-09,
+        "torque45_NmmPerRad": 1.8207611957565444e-06,
+        "amplitude90_N": 7.90699156610114e-05,
+        "surfaceMin90": 0.0007239439061618735,
+        "surfaceMax90": 0.0007301297480269177,
+        "surfaceVM90_MPa": 0.00046403361681334094
+      },
+      "projected_residuals": {
+        "45": 1.2962399510756855e-06,
+        "90": 3.2802243745128857e-06
+      },
+      "both_stationarity_targets_reached": true,
+      "native_vs_G4_energy90_relative": 0.000765514988163656,
+      "all_six_adjacent_checks_within_targets": true,
+      "checks_and_stationarity_within_targets": true
+    },
+    {
+      "K": 80,
+      "source": "enriched space",
+      "metrics": {
+        "energy90_G4_Nmm": 157.40337128224826,
+        "energy45_native_Nmm": 88.372001016205,
+        "torque45_NmmPerRad": 152.07255479189294,
+        "amplitude90_N": 17.48416439413176,
+        "surfaceMin90": -0.010284164800588042,
+        "surfaceMax90": 0.010500744890739173,
+        "surfaceVM90_MPa": 18.62714867520804
+      },
+      "delta_relative_to_finer": {
+        "energy90_G4_Nmm": 0.0034620483276817495,
+        "energy45_native_Nmm": 0.003526018534126902,
+        "torque45_NmmPerRad": 0.0038689051300781862,
+        "amplitude90_N": 0.0044118612545848215,
+        "surfaceMin90": 0.04106620983341429,
+        "surfaceMax90": 0.03282158063439499,
+        "surfaceVM90_MPa": 0.026674628857668754
+      },
+      "projected_residuals": {
+        "45": 3.7949449399107564e-06,
+        "90": 3.5641686399641355e-05
+      },
+      "both_stationarity_targets_reached": false,
+      "native_vs_G4_energy90_relative": 0.0004307471241681617,
+      "all_six_adjacent_checks_within_targets": false,
+      "checks_and_stationarity_within_targets": false
+    },
+    {
+      "K": 96,
+      "source": "enriched space",
+      "metrics": {
+        "energy90_G4_Nmm": 157.13357002940566,
+        "energy45_native_Nmm": 88.104555120816,
+        "torque45_NmmPerRad": 151.78735086230276,
+        "amplitude90_N": 17.44670328489486,
+        "surfaceMin90": -0.010171397461634233,
+        "surfaceMax90": 0.010382010356864462,
+        "surfaceVM90_MPa": 18.48379630476772
+      },
+      "delta_relative_to_finer": {
+        "energy90_G4_Nmm": 0.0017170185390181592,
+        "energy45_native_Nmm": 0.003035551283611378,
+        "torque45_NmmPerRad": 0.0018789703356039914,
+        "amplitude90_N": 0.0021471740892925134,
+        "surfaceMin90": 0.01108671049176471,
+        "surfaceMax90": 0.011436564768614852,
+        "surfaceVM90_MPa": 0.00775556969340469
+      },
+      "projected_residuals": {
+        "45": 0.00012160647048553026,
+        "90": 0.0005102225767395579
+      },
+      "both_stationarity_targets_reached": false,
+      "native_vs_G4_energy90_relative": 0.0001380634489798846,
+      "all_six_adjacent_checks_within_targets": true,
+      "checks_and_stationarity_within_targets": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "46720253136",
+  "job": "held-ultrafine",
+  "source_sha": "56b95c3bd1989349f3b7f86a690c35db1058c21a",
+  "hashes": {
+    "heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe.json": "834f064bbca8319780b5095e06a9eb6b00987a16d5acfa07bfc187df4dbaf638",
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz": "3a8ee5060346a0b5a27be44debf70e0da707787519b8280750e0df7ea0ea1e12",
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json": "14668c1d446cd3b3d2108de99f9590fbcf0eb2179227531532ee2ae27dcf1489",
+    "heldPathPositive-extra-s56-u160-k64-m16-w0.05-centralEven-fullLobe.json": "d34d0ea17240aeca22a83036bf37dd8a27fadaffdb46cbdf316fce6e455c0ae6",
+    "heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-90.npz": "6d8533044881483eae9e38add679ad8dfe7e18b962c0a6ce21f751e3c2e651d1",
+    "heldPathPositive-extra-s80-u192-k80-m18-w0.05-centralEven-fullLobe-forward-45.npz": "0f2d2dcf2462878135934ed1be3cfac5a146e34625f260b11972487564e5c0f2",
+    "adjacent_refinements.json": "2e097273b819a6534ddfccb57995fbe82e7e401b9ee6640d88c1f0fe18c262f5",
+    "held_K96_G4.json": "5e1ffd86946661e0855ef028b753b8ec8ec4493e4248347633e1cd19d115f7e1",
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz": "d172753fd14dd280304e22a0c2b63b406d89e3adf612550994413a1dc9e909c8",
+    "held_K64_G4.json": "0eaa09033600f5d10ef0fa157e8cbcc465c058ff452e2986953dcd6b55cef35c",
+    "source_K64.json": "2331b3e0b30e5161dbddadc072286e85bfafd246197db3a50c9422946ac2f80a",
+    "heldPathPositive-extra-s56-u160-k64-m16-w0.05-centralEven-fullLobe-forward-45.npz": "de9bf2268de46b43f511dd9f84ea1b1572c4e1cc986906fac6d4db10a99010f8",
+    "heldPathPositive-extra-s56-u160-k64-m16-w0.05-centralEven-fullLobe-forward-90.npz": "02c0cab80c1ccd65cf3680cedcbaafaae5e35d978300015f31e04f59b4086792",
+    "held_K80_G4.json": "8ae7461fedd8795b3a51e1f88211c3d8ddb52eb881c97ee3c8a0f1a5c560ca30"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
