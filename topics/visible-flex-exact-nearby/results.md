@@ -380,3 +380,5 @@
 - [R231：真实根内点与双侧完整根区腰误差](results/R231-interior-true-root-and-bilateral-waist-error.md)：同一root/参数的整组凸插值及径向source平方相加，raw<1.515826e−5，原逆相对<.477684；剩余径向与无限反馈另计。
 
 - [R232：无全体斜率门的真实正支不能在物理外端退出](results/R232-physical-terminal-contact-excluded-on-the-slope-free-positive-component.md)：原参数与自己的height/Robin下Z_R<5.34e−10；仅raw幅值、hybrid cut或t1继续待定。
+
+- [R233：完整finite postJ两行与独立无穷项](results/R233-post-J-nonlocal-rows-and-independent-infinite-collar-fees.md)：原非局部有限两行raw<.003877/right<.000318265；local∞raw<.00403及独立mean分别支付，余域不免。
