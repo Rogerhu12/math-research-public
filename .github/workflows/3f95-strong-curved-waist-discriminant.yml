@@ -1,0 +1,114 @@
+name: Rotational discriminant on both full curved walls of the fixed fitted waist
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/3f95-strong-curved-waist-discriminant.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-strong-curved-waist-discriminant
+  cancel-in-progress: false
+jobs:
+  rich:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flexible-closed-surface/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Pull both rule repositories and prepare the frozen position source
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          S="$GITHUB_WORKSPACE/$topic/scripts"
+          W="$RUNNER_TEMP/physical"
+          printf 'S=%s\nW=%s\n' "$S" "$W" >> "$GITHUB_ENV"
+          mkdir -p "$W" "$RUNNER_TEMP/ancestor"
+          test -n "$PRIVATE_READ_TOKEN"
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          pub="$RUNNER_TEMP/public-rules"
+          priv="$RUNNER_TEMP/private-rules"
+          env -u PRIVATE_READ_TOKEN git clone --quiet --filter=blob:none --single-branch -b main --sparse "https://github.com/$GITHUB_REPOSITORY.git" "$pub"
+          env -u PRIVATE_READ_TOKEN git -C "$pub" sparse-checkout set --no-cone /README.md "/$topic/README.md"
+          git -c credential.helper= -c credential.helper="$helper" clone --quiet --filter=blob:none --single-branch -b main --sparse https://github.com/Rogerhu12/math-research.git "$priv" >/dev/null 2>&1
+          git -C "$priv" -c credential.helper= -c credential.helper="$helper" sparse-checkout set --no-cone /README.md /QUEUE.md >/dev/null 2>&1
+          cat > "$RUNNER_TEMP/guard" <<'BASH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          pub="$RUNNER_TEMP/public-rules"
+          priv="$RUNNER_TEMP/private-rules"
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          rules() {
+            env -u PRIVATE_READ_TOKEN git -C "$pub" -c merge.stat=false pull --quiet --rebase origin main
+            test "$(git -C "$pub" rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+            test "$(git -C "$pub" rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$priv" rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+            git -C "$priv" -c credential.helper= -c credential.helper="$helper" -c merge.stat=false pull --quiet --rebase origin main >/dev/null 2>&1
+            date -u
+            git -C "$pub" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
+            git -C "$priv" rev-parse HEAD HEAD:README.md
+            test "$(git -C "$pub" rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+            test "$(git -C "$pub" rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$priv" rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+            grep -q 3f95e8ce "$priv/QUEUE.md"
+          }
+          rules
+          if (( $#==0 )); then exit 0; fi
+          setsid env -u PRIVATE_READ_TOKEN "$@" &
+          child=$!
+          trap 'kill -- -"$child" 2>/dev/null || true' EXIT
+          tick=$((SECONDS+2200))
+          while kill -0 "$child" 2>/dev/null; do
+            if (( SECONDS>=tick )); then
+              rules
+              tick=$((SECONDS+2200))
+            fi
+            sleep 8
+          done
+          wait "$child"
+          trap - EXIT
+          BASH
+          chmod +x "$RUNNER_TEMP/guard"
+          "$RUNNER_TEMP/guard"
+          origin=8f8b860e7158eb6816fb7bb905f89090819f41d4
+          env -u PRIVATE_READ_TOKEN git -C "$pub" archive "$origin" "$topic/scripts" | tar -xC "$RUNNER_TEMP/ancestor"
+          echo "ORIGINAL=$RUNNER_TEMP/ancestor/$topic/scripts" >> "$GITHUB_ENV"
+          env -u PRIVATE_READ_TOKEN python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python -m py_compile "$S/3f95_strong_waist_rich_curved_rotational_discriminant.py"
+      - name: Reconstruct the three literal producers of the fixed waist metric
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          G="$RUNNER_TEMP/guard"
+          "$G" python -u "$ORIGINAL/3f95_short_waist_outer_rotating_solve.py" --spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out "$W/r395-16" > "$W/a.log"
+          "$G" python -u "$ORIGINAL/3f95_short_waist_outer_rotating_solve.py" --spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm "$W/r395-16/field.npz" --out "$W/r395-32" > "$W/b.log"
+          "$G" python -u "$ORIGINAL/3f95_short_waist_outer_metric_design.py" --spans 32 --degree 16 --sample 42 --angles 90 --warm "$W/r395-32/field.npz" --steps 24 --out "$W/waist-design" > "$W/c.log"
+          sha256sum "$W/a.log" "$W/b.log" "$W/c.log" "$W/waist-design/field.npz"
+      - name: Evaluate the full intrinsic test on this actual material input
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_rich_curved_rotational_discriminant.py" "$W/waist-design/field.npz" --rad 512 --arc 8192 --depth 9 --out "$W/discriminant.json"
+          sha256sum "$W/discriminant.json"
