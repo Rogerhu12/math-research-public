@@ -237,3 +237,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 12:34:18 UTC，Astra-exact-fa7bea82-20261201：四positive pilot原log全部source/chain/terminal/fee核后，发布剩余213948列格新full-grid。主核wrapper/YAML全文，93径向job/177个≤32列组精确集合，排除旧root、R235 taper、2368pilot及3本地列格；全部385态、mean、source与真cut保持。只改新shared Actions入口及新wrapper，原科学锁不动；每25分钟实际pull。两README在b9209a5008df815709a393f249422d425d2700a6无变。
 
 - 2026-12-01 12:36:08 UTC，Astra-exact-fa7bea82-20261201：R242主核整signed低目标、非带限U_H/B、原PO.12同sign Hardy定义、独立含Hankel正Gram Schur与无限行尾、true三角input chart和完整四行Schur顺序。3源码与823/313/1054B原全receipt逐一SHA，18项独立有理scalar门通过，未重旧DFT/Gram/science。原ABFP1–2/BFP16给w∞<1.335已查；left B与两个反馈腿不省。两README12479506d591ce4ef08139a7d710cd668818a088无差异。
+
+- 2026-12-01 12:41:31 UTC，Astra-exact-fa7bea82-20261201：R252整原IL/ASQ10.6/10.8/12/16及ABFP1–2/BFP16、原全β区间主核。新源码SHA与639B全receipt吻合；固定输出Parseval在取系数前使用，真输入P未交换，99/190相关Gram及full α′head/tail完整保留；9项独立exact有理/平方gate通过。四窗口合并.042294、physical预算.957706只是完整门。私库12:40实际pull1175a542878f3fb97f69011a313d4f043a25cb51根README无变、QUEUE仍本会话；公库README4c7e011d7624b7788948f33d46125ba91f727849无变。

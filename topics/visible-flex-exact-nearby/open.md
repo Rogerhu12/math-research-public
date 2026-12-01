@@ -173,3 +173,5 @@ R247已给全外域常输入旋转和两端真差的解析恒等式；真λ/Z/me
 Positive prefixes 四pilot全收后，余213948列格新full-grid为93径向job/177列组；精确不重2371已有列格与旧root/taper，完整terminal前只记执行不记结论。
 
 R242 已把同一128真解提到normalized low targets：trial全误差.00551，已付部分.222；root输入chart真逆.160，left B后已付finite→high.171950。完整Schur仍等未付sources及反向high腿，不能将低头可逆当作全逆。
+
+R252已将完整high coordinate费压至.042294；完整右归一physical门改为b<.957706（raw9.62充分），不再沿用.559作唯一预算。所有physical项、反向腿及finite Schur仍须同解实付。
