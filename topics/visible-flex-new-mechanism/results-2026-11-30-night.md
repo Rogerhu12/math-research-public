@@ -562,3 +562,5 @@
 - [H106六实际双腿空间后态](notes/2026-12-01-r935-six-finite-two-leg-spatial-continuations-of-the-double-mode-octic.md)：均有真实更新、均未通过全部指标，与三条严格投影射线分别记账。
 
 - [B0两完整端的同g新入口](scripts/r940b_change_both_observed_B0_endpoint_images_on_their_original_material_metric.py)：真实volume后态接续，KD退化仅影响伙伴提案，不放松实际几何门。
+
+- [H112八实际整球态的同时材料/时间方向](results/R935-simultaneous-spatial-and-temporal-material-directions-on-eight-returned-octic-spheres.md)：同g自由/保护分支及严格同形D加密，保护初端误差下限明确。

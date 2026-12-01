@@ -525,3 +525,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 <!-- reviewed-publication-key: r940b0-both-actual-endpoints-on-the-original-material-with-safe-proposal-neighborhoods -->
 
 四件finalmap8b4e1cd229ecd7b91262849c38cb94bebf1b878d。旧terminal_bvp_cont已全文审7ad5四件及依赖；finite仅修单KD背景伙伴提案在seed中时rankcollapse的异常，terminal_bvp_restore逐字比两entry，hunk前后完全相同、其余3SHA相同。异常捕获退回oldpairs保该t全部真实dataset，独立每q全门重测未改，不作第二轮全文门禁。root全文读最终WF并核原run46727719789官15535197208/255902B/SHA2561a6f542e4e35d5a65b1a7f2ddcb00ec090f7e385707abffd4d1d96497ea8f21b；新计算直接接其完整实际体，旧独占2632548224048ns不重报为新费。源码准备未有本次科学输出。恢复三代理也已逐一答无下级，继续用户指定模型/ultra。
+
+
+## 2026-12-01 — H112八真态的全材料时控合动与独立初直径加密
+
+<!-- reviewed-publication-key: r935-eight-real-spherical-states-with-simultaneous-material-and-time-controls -->
+
+六件已作一次root完整审查：三个新源2a571807/2bb9ac22/3e955dc9、cfg9670cade、WFb4aeaccc与说明ccf977619；关键原正核/历史双序/细切奇异值接口和有向End/box已核。全XYZ响应跨所有原材料列，以真正当前极值的Riesz代表合三Bernstein时控；native0全列为0、protected native1 leg0整控为0且两腿原一阶保留，clock在中点C²拼接。直径pair覆盖全初S²×S²，每child只取真正父上界，End.position已外舍入在2^-42格，整数转换不缩区间；保原有向下界的绝对距离再对新D归一。物理F0固定可能留下非零原g误差下限，文档已显式加入，不用D细分冒称改形。两个新job绑定H108八真实[5,6,5,6]、两官档/独占费/源祖g和全部旧父，没有重跑原源。本次无新科学返回。
