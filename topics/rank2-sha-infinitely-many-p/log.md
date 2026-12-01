@@ -187,3 +187,5 @@
 - 2026-12-01 00:21:34 UTC｜推送非快进后立即两库真pull --rebase：公开e57cc2f51e06ec3383c784d22ffbdc4e6707179a（2026-12-01 00:21:30 UTC）、私库99348bacd715927c263ab7277da05a72367260fe（2026-12-01 00:21:34 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-12-01 00:21:53 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐式核对A与A∨的真整同源φ及ψ∨、π²到p的局部strict费用、全链环三槽和真norm点P的p维轨、H¹(H,M_V)两层显式cocycle及其ordinary finite strict lift；最后用全负有限CT而非局部norm计算实际corestriction像。全源假设与旧读取链接均显明，三层Jordan误推不采用。 发表前两库真实pull --rebase成功：公开2820dc904007d9bfb529653ff010931f19b788c9（2026-12-01 00:21:48 UTC）、私库fadfe0a72d67648aacbf6d5098faa388aec1e4e9（2026-12-01 00:21:53 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:22:46 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐式核7/137惯性与全Kummer/任高torsion交域、双固定旧点满像、加法Galois模内原primary idempotent、scalar-c全Frobenius及全End整除。Bogomolov原文§2 Theorem3已读并改正误引Theorem1。保j依p且未知原H′不能独立指定的限制。 发表前两库真实pull --rebase成功：公开d550cb5458133377b8522b882a9ce0eef50ab895（2026-12-01 00:22:42 UTC）、私库5e5a3de2ec93a7f103a56f039dc163c709869f94（2026-12-01 00:22:46 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
