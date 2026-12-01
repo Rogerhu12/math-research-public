@@ -138,3 +138,65 @@ $$
             -(V_u-\tau w_u)(\int\delta w)/w^2\}.
 $$
 At knots one can use a one-sided directional model and check the recomputed finite candidate on both neighboring cells. These expressions use the same primitives as the discrete position. A common periodic angular interpolant supplies transverse rows on a chosen rule. Solving those rows, taking a toleranced numerical rank, or observing a reduction there is a construction of a candidate. Its actual global space-time representation still requires its own two-jets, metric, material-amplitude and rolling-ball measurements.
+
+## 6. Recovering the transverse tangent and the material clock together
+
+Consider one positive-definite $C^1$ target metric on a material annulus with coordinates $(s,p)$, where $p$ has period $2\pi$. The calculation applies separately at each time of a specified family. Write
+$$
+ a=\sqrt{g_{ss}},\qquad c=g_{sp}/a,\qquad b=\sqrt{g_{pp}-c^2},
+ \qquad A=(c_s-a_p)/b .
+$$
+Fix a $C^1$ field of spatial unit directions $T(u,p)$, periodic in $p$. Its bearing can be fully three-dimensional. The coordinate $u$ follows a chosen physical meridian. We seek a strictly increasing clock $u=u(s,p)$, with $u_s>0$, and a position whose radial tangent is $X_s=aT(u,p)$. A specified initial curve $X_\ell(p)$ fixes the translation on every meridian. Write $U(s,p)$ for a unit vector perpendicular to $T(u,p)$ and put $\gamma=T_u\cdot U$, with $T_p$ always taken at fixed $u$. The desired other tangent is $X_p=cT+bU$. No symmetry of the prescribed metric or the boundary curves is assumed.
+
+On any region where $\gamma\ne0$, the two tangents satisfy the following radial equations and one transverse compatibility condition.
+$$
+ \begin{split}
+ u_s&=A/\gamma,\qquad d=(b_s-a T_p\cdot U)/\gamma,\\
+ U_s&=(a T_p+dT_u-b_s U)/b-AT,\\
+ u_p&=(c u_s+d)/a .
+ \end{split}
+$$
+In particular the radial right hand sides depend only on $(s,p,u,U)$. They use the two first derivatives of the prescribed unit tangent and first derivatives of the target metric. They apply on patches of either sign of $\gamma$ where $A/\gamma>0$. Continuous radial right hand sides give the usual local existence for the ordinary differential equation. Local Lipschitz dependence on $(u,U)$ gives uniqueness. The transverse test is a condition on the actual $p$ derivative of the resulting field. When that derivative is needed, use a solution differentiable in $p$, for example under the usual $C^1$ parameter dependence of the radial initial data and right hand sides. No differentiability of spatial torsion is required.
+
+To prove the equations, equate $\partial_p(aT)$ and $\partial_s(cT+bU)$. Their components along $T$ and $U$ use $U_s\cdot T=-u_s \gamma$ and $U_s\cdot U=0$. This gives $\gamma u_s=A$ and $\gamma(a u_p-c u_s)=b_s-aT_p\cdot U$. The full vector identity then gives the displayed equation for $U_s$. Conversely the radial vector field is tangent to the constraints $|U|=1$ and $U\cdot T(u,p)=0$. Substitution shows that the two proposed tangent fields commute under the displayed transverse condition, in the sense $\partial_p(aT)=\partial_s(cT+bU)$. Suppose that $X_\ell'=cT+bU$ at the initial circle. The single-valued periodic position
+$$
+ X(s,p)=X_\ell(p)+\int_\ell^s a(\xi,p) T(u(\xi,p),p)\,d\xi
+$$
+then has precisely the two proposed derivatives and hence the full prescribed metric. This also proves $C^2$ regularity when those two tangent fields are $C^1$. Periodic fields and the periodic initial position supply the angular period. An outgoing prescribed cap or a second integration from the opposite end still requires the same actual position and the required seam traces. Agreement on a common open collar supplies those traces. At an isolated seam the two constructions must separately match position, both first derivatives and all three second derivatives.
+
+There is a division-free version valid even at $\gamma=0$. Keep $v=u_s>0$ and $d=a u_p-cv$ as fields and require
+$$
+ \gamma v=A,\qquad \gamma d=b_s-aT_p\cdot U,\qquad
+ b U_s=aT_p+dT_u-b_sU-bAT .
+$$
+The same proof gives necessity and sufficiency with the stated boundary data. At a zero of $\gamma$ both right hand sides of the scalar equations must vanish. This observation does not select $v$ or $d$ at such a point. On an open region with $A=0$ and $T_u\ne0$, strict clock monotonicity instead forces
+$$
+ U=\epsilon\,\frac{T\times T_u}{|T_u|},\qquad b_s=a T_p\cdot U ,
+$$
+where the sign $\epsilon$ is constant on each connected component. The remaining vector and clock equations still apply. A radial solver can use the division-free residual on this region and across transitions. A solution in a single region with $\gamma\ne0$ supplies no extension across its boundary by itself.
+
+The target reach also constrains the rate without using third derivatives. For an exact solution, the physical arclength derivative of the unit meridian tangent is $vT_u/a$. Its component along $U$ is $A/a$. Its component along the surface normal is a normal curvature and has absolute value at most $1/\tau$ when the surface has reach at least $\tau$. Pythagoras gives
+$$
+ |A|\ \le\ |T_u|v\ \le\ \sqrt{A^2+(a/\tau)^2}.
+$$
+In the notation of §4, $w=a/v$ at the corresponding $(s,p)$. When $A\ne0$ this gives both a lower and an upper allowable density,
+$$
+ \frac{a|T_u|}{\sqrt{A^2+(a/\tau)^2}}\le w\le
+ \frac{a|T_u|}{|A|}.
+$$
+For $A=0$ only the lower inequality is needed. In particular bounding the whole ambient curvature of every prescribed meridian by $1/\tau$ is a stronger possible design restriction when its intrinsic geodesic curvature is nonzero. These necessary rates concern an exact metric and a prescribed tangent family. An approximation in the three metric components alone does not control its normal curvature.
+
+There is also a sufficient error bound for an actual reconstructed position. For differentiable trial fields with $|T|=|U|=1$ and $T\cdot U=0$, define
+$$
+ R=-bAT+(a u_p-c u_s)T_u+aT_p-b_sU-bU_s .
+$$
+The error $H=X_p-cT-bU$ of the position obtained by the integral satisfies $H_s=R$, including where $\gamma=0$. Hence
+$$
+ |H(s,p)|\le |X_\ell'(p)-(cT+bU)(\ell,p)|
+              +\int_\ell^s |R(\xi,p)|\,d\xi .
+$$
+For an exact integration of the two radial equations on a regular patch, $R=aT_u[u_p-(cu_s+d)/a]$. In the material frame dual to $a\,ds+c\,dp,\ b\,dp$, the actual derivative matrix has columns $T$ and $U+H/b$. Its distance in operator norm from the isometric two-frame $(T,U)$ is $|H|/b$. Thus a uniform upper bound $\zeta$ on the right hand side of the previous estimate divided by the actual $b(s,p)$ gives
+$$
+ \|g^{-1/2}(dX^\top dX-g)g^{-1/2}\|_{\rm op}\le 2\zeta+\zeta^2 .
+$$
+For reverse radial integration one uses the absolute integral along the reversed segment. A directed supremum and integration error estimate would be needed to apply this continuous bound to a numerical field. Periodic interpolants, discrete derivatives and a numerical solve can instead supply candidate positions through the construction in §5. Normal-ball, diameter, aligned material displacement and genuine image noncongruence continue to refer to the same full physical family.
