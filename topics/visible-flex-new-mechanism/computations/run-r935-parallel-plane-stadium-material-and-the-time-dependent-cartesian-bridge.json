@@ -1,0 +1,82 @@
+{
+  "identity": "R935-H43-a-nonrotational-fixed-sphere-with-two-large-separated-circular-material-ports-and-a-moving-full-space-bridge",
+  "geometry_version": "stadium-material-v1, R=251/250, minor=9/10, outer=64/125, base side a=delta(t-2t^3+t^4), z=H(1-2S7), both real cap coordinates",
+  "radial": 8,
+  "angular": 3,
+  "temporal": [
+    1,
+    -1,
+    2,
+    -2
+  ],
+  "xyz_trust": 0.061,
+  "opening_blends": [
+    0.22,
+    0.4,
+    0.62,
+    0.84,
+    1.02
+  ],
+  "training": [
+    [
+      17,
+      33,
+      0.281
+    ],
+    [
+      22,
+      41,
+      0.616
+    ]
+  ],
+  "validation": [
+    41,
+    71,
+    0.719
+  ],
+  "training_phases": [
+    0.12,
+    0.31,
+    0.5,
+    0.72,
+    0.89,
+    1,
+    1.33,
+    1.68,
+    1.91
+  ],
+  "independent_phases": [
+    0.047,
+    0.138,
+    0.251,
+    0.373,
+    0.487,
+    0.559,
+    0.641,
+    0.753,
+    0.878,
+    1,
+    1.098,
+    1.219,
+    1.346,
+    1.514,
+    1.679,
+    1.788,
+    1.93
+  ],
+  "rows": 6,
+  "step_norm": 20,
+  "ridge": 0.018,
+  "iterations": 34,
+  "seconds": 3350,
+  "reserve": 95,
+  "scales": [
+    1,
+    0.6,
+    0.32,
+    0.16,
+    0.075,
+    0.035,
+    0.012
+  ]
+}
