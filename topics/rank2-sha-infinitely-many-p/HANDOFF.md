@@ -50,8 +50,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-integral-conductor-removal-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-global-polynomial-endpoint-lift-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-integral-conductor-removal](results/R1082-integral-removal-of-the-conductor-factors-in-the-complete-hall-system.md)：全j轴完整原点有真整P_C/z^(j−1)及同一归一Euler族，usual ShaA长度≤2w。新标≥e−w条w不增，same-sign必降；全局b_c多项式无常数且稳定阶v1新sing非零。交替稳定未排。 正文5a08bb97c4bfa47aee880aa936610fd711b9e4fd；执行端不可用期间依根8/17以Contents小文本发表。
+[original-global-polynomial-endpoint-lift](results/R1082-the-global-leading-polynomial-and-the-inactive-endpoint-lift.md)：全满方向真Selmer首项=(∏c_i)·总次数≤w的P，至少e^(j−2)(e−w)方向达最小阶。c⁻¹抽取给新sing非零v1的真旧系数z²lift；存在独立同号可lift测试即迫w下降，不限旧反号维数。平衡态测试仍欠。 正文8b7db1ac9a21f9aac2b55478e42c4387cb21ce3f；执行端不可用期间依根8/17以Contents小文本发表。
