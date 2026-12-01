@@ -1,0 +1,63 @@
+# R938. Two macroscopic rings of negative curvature with exact parallel lengths and the original element of area
+
+**Construction.** On a new closed sphere insert a ring on each side of the belt, of height \(l=47/100\) and outward offset
+\[
+ b(z)=B\sin^4(\pi z/l),\qquad B=9/500,\quad 0\le z\le l .
+\]
+These are physical surface regions. In the initial metric their integrated negative Gaussian curvature, summed over both rings, exceeds \(\pi\), independently of any small collar or cap-core scale. Four material points in a ring keep a positive distance from the marked intrinsic distances of **every** convex sphere, also independently of those scales. Thus shrinking the Bonnet and Cauchy perturbations of this input does not produce the convex intrinsic limit of the previous input.
+
+A marked family of closed \(C^2\) embedded spheres from this input keeps its area element everywhere, both amplitude inequalities, and reach \(\ge .23>.1D\). The metric stays exact on the belt, two positive-curvature Cauchy collars and two changing Bonnet patches. On each macroscopic ring the angular metric coefficient and area element are exactly their initial values. A single explicit mixed shear gives the remaining two metric entries there and, for this particular physical marking, gives a terminal relative Gram error greater than \(0.06\). The deep caps are also unresolved.
+
+## Actual rings, compact thickness, and endpoint amplitudes
+
+Retain \(h=.01,\ r=.24,\ R=.235,\ \epsilon=.001\), ellipse semiaxes \((1,.035)\), and all the oval center curves \(\gamma_s\) from [the preceding Bonnet construction](R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md). Their perimeter is \(2\pi\), they have positive curvature \(\kappa_s\) in arclength \(U\), and their curvature radius is at least \(r\). Write \(n_s\) for their outward horizontal normal. From each belt edge insert the actual position
+\[
+ (\gamma_s(U)+b(z)n_s(U),\ \pm(h+z)).
+\]
+After the ring, attach a fillet and planar cap exactly as in the preceding construction except that the fillet speed \(1+a\psi\) starts at \(a(0)=0\). The entire initial near-vertical budget \(l\) now lies in the new ring. The Cauchy replacement starts on the **outer-end circle of the ring** (the same oval translated vertically by \(l\)). The two Bonnet patches have the same fixed positive planar footprints and the same noncongruent terminal images as before. At both ring ends \(b,b',b'',b'''=0\), so they glue to the cylinder and the very start of the eased turning surface with matching \(C^2\) jets, also after the periodic Cauchy substitution.
+
+Here is a reach check for the whole preliminary surface before the small Cauchy and Bonnet replacements; convexity is not available. For every signed offset \(|t|<R\), the upper ring's outward normal offset has height and horizontal parallel offset
+\[
+ Z=h+z-t b'/\sqrt{1+b'^2},\qquad x=b+t/\sqrt{1+b'^2}.
+\]
+Its horizontal support in direction \(n\) is \(H_s(n)+x\). The curvature radius stays positive since \(\rho_s+x\ge r-R>0\). We have \(b''=2B(\pi/l)^2[\cos(2\pi z/l)-\cos(4\pi z/l)]\), so \(\|b''\|_\infty\le4B\pi^2/l^2<1/R\). Hence \(Z_z=1-t b''/(1+b'^2)^{3/2}>0\), and the derivative of \(x\) in \(t\) **at fixed height** is \(\sqrt{1+b'^2}>0\). All these rings cover the same vertical slab \(h\le Z\le h+l\), since both end slopes vanish. For each horizontal plane in this slab, increasing \(t\) gives strictly nested convex planar sections. The belt, including both ends, has the same nesting.
+
+For the upper fillet the signed offset has \(Z=h+l+z_a+t\sin\beta\), \(x=-d_a+t\cos\beta\). Its height derivative on the turning interior is \((1+a\psi+t\beta')\cos\beta>0\), its curvature radius is positive, and \(x_t|_Z=1/\cos\beta>0\). Indeed \(1+a\psi\ge R\beta'\) and \(d_a+R\cos\beta\le d_{a,*}<.237<r\), using the speed and inward-distance bounds below. The minimum offset fillet height is always \(h+l\). Its top height \(h+l+z_{a,*}+t\) increases strictly in \(t\); the planar face fills its convex horizontal section there. At a top height for a lower value of \(t\), the higher offset contains the complete lower planar section in its interior, by the strictly increasing supports at that height (or by their limit from lower heights). Reflection gives the same conclusions below the belt. Thus the whole signed parallel surfaces are individually embedded and pairwise disjoint. Every point at distance less than \(R\) from the original closed surface has a normal footpoint; two such feet would give the same signed parallel surface at equal distance, or two opposite signed offsets. Both are excluded by the preceding parametrization. The preliminary reach is at least \(R\), uniformly.
+
+On the initial ring the norm is bounded by \(\sqrt{(1+B)^2+(h+l)^2}<1.14\). On the following initial turn it is bounded by \(\sqrt{(1-R)^2+(h+l+\epsilon)^2}+R<1.139\) as before; the planar disk takes its maximum at its rim. The central belt is smaller. The compact-family small \(C^2\) Bonnet and Cauchy perturbations can therefore be chosen so that \(D<2.29\) and all reaches are at least \(.23\), by the same local/far normal-secant argument. The unaltered belt witnesses give \(\delta_{\rm mat}\ge1-r-c(.035)>.718>.3D\) and \(\delta_{\rm E}\ge r+c-D/2>0\).
+
+## Fixed macroscopic negative curvature and original intrinsic paths
+
+For either initial ring the profile is the surface of revolution of radius \(p(z)=1+b(z)\). Its area density is \(p\sqrt{1+b'^2}\) and
+\[
+ K=-b''/[p(1+b'^2)^2],\qquad
+ K\,dA=-\partial_z\!\left(b'/\sqrt{1+b'^2}\right)du\,dz .
+\]
+At \(z=l/6\), \(b''=2B(\pi/l)^2>1.5\), while \(1+b\le1.018\) and \(b'=(\sqrt3/4)B\pi/l<.06\) there. Thus \(K<-1\) on a full annular neighborhood of this latitude, and likewise at \(5l/6\). On \([0,l/3]\), \(b'\) grows from zero to \(v=(3\sqrt3/4)B\pi/l>.15\) (its derivative is nonnegative there); on \([2l/3,l]\) it grows from \(-v\) to zero. Hence each ring contributes at least \(4\pi v/\sqrt{1+v^2}>\pi/2\) to the integral of the negative part of Gaussian curvature. In the actual terminal physical ring the circumferential principal curvature depends on \(\rho_s(U)+b\); \(\rho_1\) varies with position, and the horizontal belt-edge parallel also changes from a circle to a noncircle. These entire rings are not moved as congruent bodies.
+
+In a small geodesically convex disk lying strictly inside the \(K<-1\) annulus choose three equal short radial segments from an interior point at angles \(2\pi/3\). For sufficiently small length \(t>0\), the pairwise opposite lengths are all strictly greater than \(\sqrt3\,t\). For instance in normal coordinates the squared opposite length is \(3t^2-K(p)(3/4)t^4/3+O(t^5)\) for each pair. Choose the disk and \(t\) so that any path leaving the common unchanged ring would already have length greater than all these short distances: one can use the positive distance to its two boundary latitudes measured with the \(dz^2\) lower bound. The three Euclidean comparison angles at the center then sum to more than \(2\pi\). Toponogov's four-point comparison for a convex surface requires their sum to be at most \(2\pi\). Strictness and continuity of the three comparison angles give a fixed positive gap in the six distances, valid against every marking of every convex surface. All six original distances occur wholly in the same initial ring independently of the cap perturbations. The gap is qualitative; no numerical modulus for \(10^{-6}\) follows.
+
+Every initial belt-pair distance still equals the flat-cylinder distance. On the new ring the intrinsic meridian coordinate \(T=\int_0^z\sqrt{1+b'^2}\) gives parallel radius \(p\ge1\). Beyond it, the initial turn has \(T=T_l+v\ge .47+v\). To check \(p=1-d(v)\ge\cos T\) for \(T\le\pi/2\), it suffices to prove \(1-d(v)\ge\cos(.47+v)\). The derivative is \(\sin(.47+v)-\sin\beta(v)\); the difference \(\beta(v)-(.47+v)\) starts negative, has its only zero on the rising or constant slope part of the eased turn, and stays positive on the final easing interval since its endpoint values are positive there. This follows from increasing \(\beta'\) on the first ramp, \(\beta'=1/R>1\) in the middle and decreasing \(\beta'\) on the final ramp. The minimum of \(1-d-\cos(.47+v)\) is therefore at one of the endpoints, where it is positive by \(d_*<.237,\ \ell+.47>.82\). On the planar disk \(T+p\ge .47+\ell+1-d_*>\pi/2\). The initial Bonnet graphs add a nonnegative square to that disk metric. The map to the unit hemisphere by the longitude and latitude \(\min(T,\pi/2)\) provides the same shortcut exclusion as for the earlier metric.
+
+## Exactly one residual shear on the whole added ring
+
+Fix the origin and tangent angle at the same symmetric point on each oval, use arclength \(U\in\mathbb R/(2\pi\mathbb Z)\), and lift its turning angle as \(\Theta_s(U)=\int_0^U\kappa_s(x)\,dx\). For each \(z\) define the physical arclength coordinate \(U=U_s(u,z)\) of material \(u\) by
+\[
+ U+b(z)\Theta_s(U)=(1+b(z))u .
+\]
+There is a unique increasing periodic lift with the correct shift. Its derivatives yield
+\[
+ G_{uu}=(1+b)^2,\quad G_{uz}=(1+b)w,\quad G_{zz}=1+b'^2+w^2,\qquad
+ w=b'(z)\,[u-\Theta_s(U)].
+\]
+Thus \(\sqrt{\det G}=(1+b)\sqrt{1+b'^2}\) everywhere and \(G_{uu}\) stays exactly fixed, including the intervening shape times. Initially \(\Theta_0(U)=U\) and \(w=0\). The formula accounts for the true cross-sectional tangent slip as well as the normal displacement. In the initial orthonormal material basis the error matrix is \(\bigl(\begin{smallmatrix}0&e\\e&e^2\end{smallmatrix}\bigr)\) with \(e=w/\sqrt{1+b'^2}\).
+
+For the terminal oval \(\max_U|U-\Theta_1(U)|>.44\). Indeed align the initial and terminal tangents at the chosen symmetric minor-axis extremum. Opposite minor-axis labels are separated by arclength \(\pi\) at both ends. Their chords have lengths \(2\) and \(2(r+.035c)<.57\). Integrating the unit tangent difference between those labels bounds this chord difference above by \(\pi\max_U|U-\Theta_1(U)|\). At \(z=l/3\), \(b'=v>.15\), \(v<.16\), \(b<B\), and \(u-\Theta_1(U)=(U-\Theta_1(U))/(1+b)\). It follows that somewhere \(|e|>.15(.44)/(1.018\sqrt{1+.16^2})>.06\). The operator norm dominates this off-diagonal entry. This obstruction concerns the given physical marking; it does not force the same shear under all deformations of the ring.
+
+## Both remaining cap areas and the exact local metrics
+
+The preceding explicit ring marking equals the oval arclength with matching derivatives through the ring ends. The belt and the initial part of each periodic Cauchy collar have exactly their reference metric. The ring itself contributes exactly the same area at every time, separately on both sides. Beyond it apply the independent cap equation of [the macroscopic turning-layer proof](R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md), with current \(r,R,\epsilon,c\) and the same Bonnet core cutoff as before. Use \(-a_- \le a\le .5\), \(a_-=\min(.001,1/(2\|\psi\|_\infty))\). Then \(1+a\psi\ge R\beta'\) on and off the added layer, \(U_*=\int\psi\sin\beta<.001\), and \(R\le d_{a,*}\le R+\epsilon+.0005<.237\). The normalized cap area derivative lies between \(3/4\) and \(1\) by the previous integral formula. Make the Cauchy and Bonnet area corrections relative to the initial cap uniformly smaller than \(\pi\min(a_-/2,.001)\) by taking a sufficiently small Cauchy collar and a sufficiently large finite Bonnet curvature length. This does not change the new rings. At \(a=0\) the uncorrected missing area is \(\pi s^2[(1-r)^2-.035c^2]\); the derivative bounds give a unique interior solution, with \(a(0)=0\) and \(a(1)>1/4\). The small perturbations and caps are disjoint from the interior of the two rings.
+
+After removing the exact Cauchy collar and an open neighborhood inside the exact Bonnet patch, each remaining cap annulus has the correct total area and the densities agree near its two boundary curves. The relative divergence transport from the cited construction fixes these curves and matches the area element pointwise everywhere on the annulus. It leaves the complete ring and its explicit shear unchanged. In particular the physical negative curvature budget persists when the cap-core curvature is made weak, but this constitutes neither an all-time isometry nor a bound on the anisotropy of the unknown cap and ring repair.
+
+The four-point comparison used above is the global form at curvature bound zero in Y. Burago, M. Gromov and G. Perelman, [A. D. Alexandrov spaces with curvature bounded below](https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/386.pdf), Definition 2.3(D) and Globalization Theorem 3.2.

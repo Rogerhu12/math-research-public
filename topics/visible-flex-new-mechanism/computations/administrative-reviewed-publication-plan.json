@@ -1,0 +1,239 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-night.md",
+  "conclusions": [
+    {
+      "key": "r935-opposite-actual-fifth-works-on-both-signed-earlier-ground-faces",
+      "message": "H101两真端双轴第五work反号",
+      "map": {
+        "notes/2026-12-01-r935-opposite-fifth-works-on-both-signed-axes-of-the-earlier-ground-graph.md": "01b9e4f8f390326918ce2ea37b904b9e889d5233"
+      },
+      "title": "H101两真端双轴第五work反号",
+      "open": "- [H101两真端双轴第五work反号](notes/2026-12-01-r935-opposite-fifth-works-on-both-signed-axes-of-the-earlier-ground-graph.md)：左15545983879/13285919788837ns双负，右15547480620/13160488856561ns双正；各初reach≥.101033D，whole graph无pole和简单根仍需证。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。左15545983879/13285919788837ns双负，右15547480620/13160488856561ns双正；各初reach≥.101033D，whole graph无pole和简单根仍需证。 对应精确blob/map 01b9e4f8f390326918ce2ea37b904b9e889d5233；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。 23:12共享GitHub REST403，23:18:32运行时store重置，继续离线证明/源码与消息传正文；23:28:43从已存52ce30b9625cd64fadfcb8006527b8556981ca00恢复，并核51实际10push/18pull，不重复科学。此次逐条CLI补推；旧Handoff七条摘要压缩，所链原文与open完整保留。",
+      "index": "- [H101两真端双轴第五work反号](notes/2026-12-01-r935-opposite-fifth-works-on-both-signed-axes-of-the-earlier-ground-graph.md)。",
+      "hReplacements": [
+        [
+          "[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028、46691910519/15515433977，全q/费用/旧H91分支沿原note保留；首39η.603095/严材.178354/κ1.514932失败，末print3349285357518待closing，H100接真父。",
+          "[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028/15515433977；全q/费/失败界与旧H91保原note，H100接真父，末print3349285357518待closing。"
+        ],
+        [
+          "[H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。",
+          "[H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 官15463080746，角支真3形2纬/严材.287745，g/厚败；非线性±及m3全q/各费保note，E/F未成。"
+        ],
+        [
+          "[H87两材各真2](results/R935-two-returned-time-dependent-spatial-transformations.md) 46679357325，m2/0真2/144、new3/1真2/156，官15507050808/15507181133，新17742925807/90005814344ns；严材.27569689/.19333495、wholeκ1.079869/1.068524及球负。原H86四完整q/g/独立费用保原note；真实新两父各继续，不迁材/幅。",
+          "[H87两材各真2](results/R935-two-returned-time-dependent-spatial-transformations.md) 官15507050808/15507181133；严材.27569689/.19333495，g/厚败；两完整q/各独费保note，不迁材/幅。"
+        ],
+        [
+          "[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048，原q/费用与H98各后态保note；37η.557754/严材.204712/κ1.288884，H98两真材.2318/.2273且g/厚失败。H100接前四真态，末print3653700038652待closing。",
+          "[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048；原q/费与H98后态保note，g/厚败；H100接四真父，末print3653700038652待closing。"
+        ],
+        [
+          "[C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md)及全部原费/全材料条件保note；η.123712/κτ1.09157/球正亏，材.052522×sampleD，未成。",
+          "[C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md) 全q/费/条件保note；η.123712/κτ1.09157/材.052522×sampleD，未成。"
+        ],
+        [
+          "[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，0/24试、1328804094663ns。仅原固定q7f39be47：两端任何共同g误差>1e−4，真短弦时窗reach<.048。原全q/两幅/D/费用保证；后续新实体各自继续。",
+          "[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 仅q7f39be47两端共同g误差>1e−4、reach<.048；全参数/两幅/D/费保note。"
+        ],
+        [
+          "[33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。",
+          "[33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 官15450586358；三模型原q/246矩/各独费和两幅严证保note，g/reach仍开。"
+        ]
+      ]
+    },
+    {
+      "key": "r935-whole-earlier-ground-graph-and-complementary-frequency-certificates",
+      "message": "H101全图与剩余补频",
+      "map": {
+        "scripts/r935_cover_the_earlier_threefold_graph_between_the_opposite_fifth_work_faces.py": "47e8acfc45ef29880dcd1f1fc8ca05b47c5fb467",
+        "computations/run-r935-earlier-octic-full-graph-between-both-fifth-face-sign-changes.json": "b930479d41898b08d9a0cba93f3445db94d9ba5b",
+        ".github/workflows/visible-r935-earlier-octic-full-graph-between-both-fifth-face-sign-changes.yml": "fd8b603fd3601c28c52e681164122d97df5dfc76",
+        "results/R935-continuing-each-actual-principal-fifth-work-between-the-earlier-ground-faces.md": "433ed4b9f8d12dec0d6c662dbedd3a679f1e1fdd"
+      },
+      "title": "H101全图与剩余补频",
+      "open": "- [H101全图与剩余补频](results/R935-continuing-each-actual-principal-fifth-work-between-the-earlier-ground-faces.md)：graph/even/odd三任务；全γ13<0/正简单cubic根/实际管b′，未过maxdepth3则未决，已付10第五节点不重算。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。graph/even/odd三任务；全γ13<0/正简单cubic根/实际管b′，未过maxdepth3则未决，已付10第五节点不重算。 对应精确blob/map 296e127523d3e83e3f1534aa15bc07d525cdcffa；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。",
+      "index": "- [H101全图与剩余补频](results/R935-continuing-each-actual-principal-fifth-work-between-the-earlier-ground-faces.md)。"
+    },
+    {
+      "key": "r935-six-finite-secondary-ring-searches-on-fixed-binary-materials",
+      "message": "H120六个有限次环",
+      "map": {
+        "scripts/r935_analytic_scaled_ring_and_the_two_primary_meridian_controls.py": "5038d59993789f3487e19654a79174cec43e22ca",
+        "scripts/r935_real_fifth_projection_and_deflated_secondary_mode_on_the_scaled_ring.py": "c734e0313c5d6d6636a36737a87cb32113a17bb5",
+        "scripts/r935_find_finite_secondary_ring_widths_with_a_small_principal_fifth_work.py": "172a08bc58b052bd88ae05ec5eb3008a8d87e3d5",
+        "computations/run-r935-finite-secondary-rings-with-a-same-side-principal-fifth-sign-test.json": "3a1b87c9f83a9a180486e79678aea8cf786f3bc4",
+        ".github/workflows/visible-r935-finite-secondary-rings-with-a-same-side-principal-fifth-sign-test.yml": "2a55a423686c125f2bbdb73e5c455e77f7be58c6",
+        "results/R935-six-finite-scaled-ring-searches-with-a-deflated-fifth-work-on-each-material.md": "513aa3770362f46938cd66d1fb5a9d44024b73e4"
+      },
+      "title": "H120六个有限次环",
+      "open": "- [H120六个有限次环](results/R935-six-finite-scaled-ring-searches-with-a-deflated-fifth-work-on-each-material.md)：三宽×双轴；每次加密先冻结par/x/实际binary q读同g，再新求quartic/几何，离散150bit Sturm不冒充连续证。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。三宽×双轴；每次加密先冻结par/x/实际binary q读同g，再新求quartic/几何，离散150bit Sturm不冒充连续证。 对应精确blob/map c6bf05a690758cd7c2a7f86bcd79bbc698ea8da0；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。",
+      "index": "- [H120六个有限次环](results/R935-six-finite-scaled-ring-searches-with-a-deflated-fifth-work-on-each-material.md)。",
+      "hLabel": "H120厚闭全六阶jet",
+      "h": "[H120厚闭全六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 新解析g/初reach>.1D，W1–W6真同gjet与短时独像；只得O(t⁷)，精确区间/宏载仍开。六有限次环先冻par/x/binary q同g读细网再求新根；H101双端反号的全段无pole及补频另算。"
+    },
+    {
+      "key": "r940c-four-actual-positions-after-three-physical-differences",
+      "message": "C三真差四支各一次更新",
+      "map": {
+        "notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md": "b446cc459d41d756d9b355466d24593c03589016"
+      },
+      "title": "C三真差四支各一次更新",
+      "open": "- [C三真差四支各一次更新](notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md)：15546184250/新7785682791750ns，四accepted各真1、另四wider绑定；.29955881947仍<.3，κ用Dsample而材用DU，全为浮观察。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。15546184250/新7785682791750ns，四accepted各真1、另四wider绑定；.29955881947仍<.3，κ用Dsample而材用DU，全为浮观察。 对应精确blob/map b446cc459d41d756d9b355466d24593c03589016；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。",
+      "index": "- [C三真差四支各一次更新](notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md)。",
+      "hLabel": "C双差各真1",
+      "h": "[C三差四支各真1](notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md) 官15546184250/new7785682791750ns；85/47各stable/wider真1，η.5907–1.016、整像弦0。另四大幅体各自绑定；κ用Dsample/材用DU，全为浮观察。原g/全q/费保note。"
+    },
+    {
+      "key": "r940b1-actual-connected-original-metric-annuli-in-all-endpoint-hulls",
+      "message": "B1四真hull原g全环",
+      "map": {
+        "notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md": "3decae2da2c73a71c0b12507937d601fdf5f6358"
+      },
+      "title": "B1四真hull原g全环",
+      "open": "- [B1四真hull原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md)：15549446854/502549174ns；各真8顶点半径2141041197/1073741824，全时环面积708603π/800000原g精确，两幅/D证零损，领圈/全g/全reach仍开。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。15549446854/502549174ns；各真8顶点半径2141041197/1073741824，全时环面积708603π/800000原g精确，两幅/D证零损，领圈/全g/全reach仍开。 对应精确blob/map 3decae2da2c73a71c0b12507937d601fdf5f6358；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。",
+      "index": "- [B1四真hull原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md)。",
+      "hLabel": "B1真两端/独像大幅",
+      "h": "[B1两端/原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md) 官15549446854/new502549174ns；四hull严容半径2141041197/1073741824，真全时环面积708603π/800000精确原g。wide材>1.422/独像>1.072零损保，领圈/整g/全reach未证；原q/各费保note。"
+    },
+    {
+      "key": "r938-two-macroscopic-negative-curvature-rings-on-a-new-closed-material",
+      "message": "新宏负K两环",
+      "map": {
+        "results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md": "6f2e0185be09b5ccded07c13f865bdf19f37d01f"
+      },
+      "title": "新宏负K两环",
+      "open": "- [新宏负K两环](results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md)：初两开环K<−1，负K积分>π，固定四点内距排所有凸极限；全时reach>.23、初D<2.29、材>.718/独像正，同dA但全g未成。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。初两开环K<−1，负K积分>π，固定四点内距排所有凸极限；全时reach>.23、初D<2.29、材>.718/独像正，同dA但全g未成。 对应精确blob/map 6f2e0185be09b5ccded07c13f865bdf19f37d01f；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。",
+      "index": "- [新宏负K两环](results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md)。",
+      "hLabel": "新初g/双Bonnet芯",
+      "h": "[新真负K双环](results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md) 初两宏K<−1环、负K积分>π，固定四点排所有凸内距极限；全时reach>.23、D<2.29、材>.718/独像正、腰内距及全dA保。两整环全时Gram可真法向严降，深帽全tensor仍开，旧完整rim留着必败。"
+    },
+    {
+      "key": "r938-narrow-horizontal-rims-exclude-any-old-fillet-deep-cap-repair",
+      "message": "旧完整rim严格帽内距障碍",
+      "map": {
+        "results/R938-narrow-horizontal-rims-force-short-intrinsic-cap-paths-on-the-new-bonnet-sphere.md": "398694a5e7c706ed4d64a6004df6a9b7e6a6b5ac"
+      },
+      "title": "旧完整rim严格帽内距障碍",
+      "open": "- [旧完整rim严格帽内距障碍](results/R938-narrow-horizontal-rims-force-short-intrinsic-cap-paths-on-the-new-bonnet-sphere.md)：固定新Bonnet终belt/全部fillet/rim，任三维cap替代全reach≥.1D且seam注册可交换，λmin<16/25；同area则λmax>25/16。scope不排改rim。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。固定新Bonnet终belt/全部fillet/rim，任三维cap替代全reach≥.1D且seam注册可交换，λmin<16/25；同area则λmax>25/16。scope不排改rim。 对应精确blob/map 398694a5e7c706ed4d64a6004df6a9b7e6a6b5ac；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。",
+      "index": "- [旧完整rim严格帽内距障碍](results/R938-narrow-horizontal-rims-force-short-intrinsic-cap-paths-on-the-new-bonnet-sphere.md)。"
+    },
+    {
+      "key": "r938-real-normal-motions-decrease-the-full-time-two-ring-gram-maximum",
+      "message": "两整环全时Gram真法向下降",
+      "map": {
+        "results/R938-genuine-normal-motions-strictly-decrease-the-whole-time-uniform-gram-defect-on-both-rings.md": "df933d377977ed63ab8bc759ef7399ea3ff371b4"
+      },
+      "title": "两整环全时Gram真法向下降",
+      "open": "- [两整环全时Gram真法向下降](results/R938-genuine-normal-motions-strictly-decrease-the-whole-time-uniform-gram-defect-on-both-rings.md)：峰处法向非零/切向仅各向同性；area IFT和Moser只O(ε²)，保初g/双幅/厚。严格降两环×全时最大，不含深帽。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。峰处法向非零/切向仅各向同性；area IFT和Moser只O(ε²)，保初g/双幅/厚。严格降两环×全时最大，不含深帽。 对应精确blob/map df933d377977ed63ab8bc759ef7399ea3ff371b4；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。",
+      "index": "- [两整环全时Gram真法向下降](results/R938-genuine-normal-motions-strictly-decrease-the-whole-time-uniform-gram-defect-on-both-rings.md)。"
+    },
+    {
+      "key": "r938-nine-actual-rational-radial-deformations-after-fourteen-rolling-maps",
+      "message": "整转十四图后径向真9",
+      "map": {
+        "notes/2026-12-01-r938-nine-actual-radial-deformations-of-the-fourteen-wave-rolling-sphere.md": "cb090acc27a01ff74fd1ff8264c3cf6c60ab8f67"
+      },
+      "title": "整转十四图后径向真9",
+      "open": "- [整转十四图后径向真9](notes/2026-12-01-r938-nine-actual-radial-deformations-of-the-fourteen-wave-rolling-sphere.md)：15550545048/new2727066571023ns，9/102/20，mapba5cfb7e；η.786857/κ3.100154/球2.988433，九图全局bilip，原两幅严保；g/厚仍败。",
+      "log": "已完成唯一完整独立核与root最后元数据/范围检查。15550545048/new2727066571023ns，9/102/20，mapba5cfb7e；η.786857/κ3.100154/球2.988433，九图全局bilip，原两幅严保；g/厚仍败。 对应精确blob/map cb090acc27a01ff74fd1ff8264c3cf6c60ab8f67；原全文证明、各真实输入/全部参数、官方run/job/字节/SHA和逐项独费均在本次文件或其明确父引用中。",
+      "index": "- [整转十四图后径向真9](notes/2026-12-01-r938-nine-actual-radial-deformations-of-the-fourteen-wave-rolling-sphere.md)。",
+      "hLabel": "整转十四图真1",
+      "h": "[整转十四图后径向真9](notes/2026-12-01-r938-nine-actual-radial-deformations-of-the-fourteen-wave-rolling-sphere.md) 官15550545048/new2727066571023ns，9/102/20/mapba5cfb7e。η.786857/κ工作3.100154/球2.988433，九全局bilip图及两幅严保；原各q/费保note，全g/reach未成。"
+    },
+    {
+      "key": "r935-sixteen-two-group-fits-and-eight-real-inherited-initial-strain-floors",
+      "message": "Record sixteen two-group fits and rigorous inherited initial-strain floors",
+      "map": {
+        "notes/2026-12-01-r935-sixteen-two-group-fits-and-eight-rigorous-inherited-initial-strain-floors.md": "2cdd3349bc315d4893a4d99344ba1f00349b3e57"
+      },
+      "title": "H117十六实态与八原初端严格误差地板",
+      "open": "- [H117十六实态/八原初端地板](notes/2026-12-01-r935-sixteen-two-group-fits-and-eight-rigorous-inherited-initial-strain-floors.md)：保留H112旧物理初端时，八个初strain严格正下界阻止收敛；exact reset八支初g零，但余全时η>.4且严材均<.3D。自由初端0下证非精确同g，0耦合更新不等于无端点变化。",
+      "log": "finite唯一完整独审四官log/API、16行和8父端rational下整全部核PASS；root最终scope/费用检查。run46761557031/head93ff7e5026b79cf9e94b81cf1da19d3b47f2ee59；四官15549155422/15547389935/15549325795/15548497734，独费307320310413/305156403880/524092287233/489579726032ns。初端旧floor仅固定该物理端者受限；exact reset真实改初端保指定g，独像flag含早段微分见证不必仅两端像差。全q/原费用/所有同行数字见完整note。",
+      "index": "- [H117十六实态和八个真实初端误差地板](notes/2026-12-01-r935-sixteen-two-group-fits-and-eight-rigorous-inherited-initial-strain-floors.md)。"
+    },
+    {
+      "key": "r935-fifty-four-real-fixed-load-refinements-on-eighteen-octic-paths",
+      "message": "Record all fifty-four genuine fixed-load material-time-frequency refinements",
+      "map": {
+        "notes/2026-12-01-r935-actual-fixed-load-material-time-and-frequency-refinements-on-eighteen-octic-paths.md": "fbf68f61cc137faf47044b8f9baa5dc05b565086"
+      },
+      "title": "H118十八路五十四级真同载加密",
+      "open": "- [H118真同g/载/时域加密](notes/2026-12-01-r935-actual-fixed-load-material-time-and-frequency-refinements-on-eighteen-octic-paths.md)：18路54级全部实返；ray2/.003三次各真2，held误差6.669943e−7→1.333657e−7→2.289844e−8，严材12330753309/9052897921166仍小。三初三矩导数正给全部18路短时独像；六宏载严材>.3D但g/厚败。有限材料浮Bernstein非全材料证。",
+      "log": "finite唯一完整6官log/API逐54级/18行/三个64tile正三矩核PASS；root最后新词eigenvalue error及范围核。run46761622782/headcff97f7215a171d042505515988c4f924a892d1f，官15549605423/15548855464/15549750324/15548573341/15549910623/15546263804；各独费345183294912/134475833601/369119848606/125798614228/380786993692/151854653140ns。ray2 .003保持binary g/F0/正载/0..1时域：父4.270167836883942e−6→三新实值，最后有限材料普通浮Bernstein2.289843812385933e−8，非连续材料certificate。不同三g/六载从不混比，宏观幅不缩成小载称收敛。正式全域H121与六macro物理步继续。",
+      "index": "- [H118十八路五十四次同载材料/时间/频率加密](notes/2026-12-01-r935-actual-fixed-load-material-time-and-frequency-refinements-on-eighteen-octic-paths.md)。",
+      "hReplacements": [
+        [
+          "## R940B：两个原支分别续算",
+          "[H118同载真加密](notes/2026-12-01-r935-actual-fixed-load-material-time-and-frequency-refinements-on-eighteen-octic-paths.md) 18路54级实返，ray2/.003同g/时域三次各真2：6.67e−7→1.33e−7→2.29e−8；严格材约.00136D，有限材料浮time界。六宏载保>.3D而g/厚败，H121全域包及真实macro修正继续。\n\n## R940B：两个原支分别续算"
+        ]
+      ]
+    },
+    {
+      "key": "r938-five-real-spatial-matrix-changes-after-forty-helical-trials",
+      "message": "Record five actual spatial-matrix changes of the helical sphere",
+      "map": {
+        "notes/2026-12-01-r938-five-real-spatial-matrix-changes-after-forty-helical-line-trials.md": "8310220e2f7537fb709b42c31bff7f45d1d52349"
+      },
+      "title": "螺旋四十试后真矩阵再5",
+      "open": "- [螺旋实矩阵再5](notes/2026-12-01-r938-five-real-spatial-matrix-changes-after-forty-helical-line-trials.md)：5/28/8、两个真末矩阵改，η1.007013→.963880，球1.766381→1.765490而κ1.822390→1.828095变坏。严材>.3D/独像1/16384保，原g及全空间二jet复核，g/厚仍败。",
+      "log": "root唯一全文note及原官方末JSON核PASS。run46756123577/job143032021527/headacd25d356a75a3d139373f32c743b04c399852a5；官15550291242/503130B/a06bc45d8dfaf29d278ed64609a4dde7c2ba3ad677c434922b06f91b59f01631，新2364090277494ns；父0/40另2552382274767ns不混。新q16255d2f…，actual两个terminal matrix变化。least eigenvalue .2666136→.2611882变差，真实双幅/D合理绑定；不称所有几何观察都改善。",
+      "index": "- [螺旋四十试之后五次真空间矩阵改变](notes/2026-12-01-r938-five-real-spatial-matrix-changes-after-forty-helical-line-trials.md)。",
+      "hLabel": "螺旋真9后整线真0",
+      "h": "[螺旋真空间矩阵5](notes/2026-12-01-r938-five-real-spatial-matrix-changes-after-forty-helical-line-trials.md) 官15550291242/new2364090277494ns，5/28/8、2真末变，q16255d2f；η.963880/κ工作1.828095/球1.765490，严材>.3D/像1/16384保。κ略坏、g/厚未成，原0/40和全父q/费保。"
+    },
+    {
+      "key": "r938-released-thick-three-dimensional-caps-with-matched-inradius-and-area",
+      "message": "Release the complete physical caps while matching the true initial inradius and area",
+      "map": {
+        "results/R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md": "5f2348b437742eba7e5921a4c48f1e8114d377bc"
+      },
+      "title": "真改整帽与rim后配平真实内距和面积",
+      "open": "- [真三维新帽配全部inradius](results/R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md)：光滑凸核+R球作各深帽、加真实负K环，初D<2.28/全reach≥.235/双幅/dA全保。共同面积唯一选t(L)，高低实际cap的全inradius跨初J∈(1.60,1.611)，IVT真配平且可area注册初极；全部标记距离和全tensor仍未配。",
+      "log": "5f2348 root唯一完整证明审PASS并实读Besau–Hoehner–Kur IMRN2021 §§1/3 Steiner/Kubota公式。真实C∞凸核equator/apex接口、整signed parallel无交、初球径/全部belt无捷径、∂tS>0、完整prism面积上界、high/low全帽inradius与时域area gap正都核。原g是这次明确新初面，不继承旧Bonnet g；两deepcap凸不等于整sphere凸，环保真负K。只有共同inradius/area，不声称整个标记距表或metric匹配；下一步须实际破剩余标距障碍。",
+      "index": "- [释放旧rim的三维厚帽与原极最大内距](results/R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md)。",
+      "hLabel": "新真负K双环",
+      "h": "[新负K环/真三维帽](results/R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md) 新初D<2.28、两真宏负K环、全reach≥.235、双幅/dA保；真释整rim，area+t(L)使两端全cap inradius=初J且可标原极。旧环最大Gram真法向降；全tensor和全部腰标距未匹配，继续真改深帽/初g。"
+    },
+    {
+      "key": "r938-one-real-cubic-change-with-common-parity-on-every-partner-tetrahedron",
+      "message": "Record the actual signed-tetrahedron cubic return and its full endpoint certificates",
+      "map": {
+        "notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md": "69a0ebb05e3760539808896d5c063ee45faef6dc"
+      },
+      "title": "Cubic全tetra共同手性后真1",
+      "open": "- [Cubic全tetra共同手性真1](notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md)：1/31/7、η1.017557/κ1.767282/球1.806815；新全partner图额外独像下0，但真实886面闭链与材弦保原两幅严证。有限材料全时eigen区间[.3176106,2.0178637]未含native舍入转移，非全材料certificate。",
+      "log": "root唯一完整note、原官方末JSON及上传receipt核PASS。46756154540/job143032134585/head31b5794e8a4501c457f4f2ff06949da656782ddf；官15549458641/789828B/78c70cdc44db83e08a40b932ddc14d86462e69c1c1220c9c4afed08eb6c60486，新1902417071711ns。q026c3766…/outer77df7ef1…、gain.0098；chain886/457/12/edge0，原两幅各严证在note。两个真实area ratio .874330/.878861不冒充全area同等；两个float whole-time有限材料包排native transfer，κ微升不称全改善。真实后继改材料依赖time分母。",
+      "index": "- [Cubic全体四面体共同手性后的真实一次改变](notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md)。",
+      "hLabel": "Cubic真5/拼接再真4",
+      "h": "[Cubic真1/拼接真6](notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md) Cubic官15549458641/new1902417071711ns、1/31/7，q026c3766；η1.017557/κ1.767282/球1.806815，新图下0但886面真两幅保。拼接真6官15548685862/2076975317534ns另保，各原g/q/费沿note。"
+    },
+    {
+      "key": "r938-material-dependent-rational-time-poles-after-the-real-signed-cubic-return",
+      "message": "Continue the actual cubic sphere with material-dependent rational time denominators",
+      "map": {
+        "scripts/r938_real_material_time_poles_on_the_entire_previous_cubic_sphere.py": "35b3fac3db6dd92526c45905270101d243d9f6e4",
+        "scripts/r938_change_real_rational_time_material_denominators_after_the_signed_tetrahedron_return.py": "022bb8f2a40598ec870b091354a360ec873025de",
+        "computations/request-r938-real-material-time-poles-after-the-complete-signed-tetrahedron-return-20261201.json": "e0c037cc8a929115d74cb00694915866264029b9",
+        ".github/workflows/visible-r938-real-material-time-poles-after-the-signed-tetrahedron-return.yml": "c1c5f93dec17b369346a31b62621f28c51fc3d79"
+      },
+      "title": "Cubic真实材料依赖时间分母续源",
+      "open": "- [Cubic真材变时间分母](scripts/r938_real_material_time_poles_on_the_entire_previous_cubic_sphere.py)：精确接官15549458641真1全q，分母(1+((s−focus)/width)²)(1+(s+x(p))²)真实进入位置及六jet，离开旧有限poly+单横伸张类。两网/双积分/native两端/全参数有限材料包共同检查，实际返回待收。",
+      "log": "四件map8e20c95d由finite唯一完整科学与关键依赖审PASS；root实读最后WF/cfg：112源SHA全部稀疏匹配，req SHA088647d853ab30eca5ef5bcb09343be8278fd3ec53b2c513df0991619d2ffa87，真signed官包15549458641字节/SHA/q/outer/gain/fee与原官方末行逐字段一致；helical父15442339593原样。90min、grids9/17、cubature8/10、new1900sec预算、max7poles/9visits；完整旧系数/独费承接，不重算旧5或1。尚未有新实返，不称收敛。",
+      "index": "- [Cubic真实材料依赖时间分母程序](scripts/r938_real_material_time_poles_on_the_entire_previous_cubic_sphere.py)。"
+    }
+  ]
+}
