@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4304. 已证明：严格总和二的整个共同RNC一次头零面普通排空，较大p0图由十个真实一次头主开覆盖。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-seventh-parent-octic-ordinary-unit-and-p-zero-cover.md)把唯一新H3/P5八次S8的七父自由环回乘、16实际支持前缀商及两帧费用复合到原1，保全部幂零厚度。大图十头共同为单位而非任一单头；所有28原相容及真实支持仍开。新成功与旧冻结输入均不播。
+
 - **4302. 已证明：原unit311整个Xi图的两单半质量面分别普通排空，2b−1与2c−1分别全图付单位。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-entire-two-single-half-mass-faces-ordinary-exclusion-and-global-head-units.md)将唯一完整八父S68证书、全部11支持和原尺度/一次odd费用复合到普通1；实际B/C交换保Xi并以原单位运输𝒟。全nil保、不迁p0/m0、不宣一般J_X或ISP完成；成功输入永久不播。
 
 - **4301. 已证明：实际N的C自项零整面上，指定第五列的全局普通恢复及真实simple位置四次必要式。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-actual-N-simple-isotropic-fifth-column-global-ordinary-recovery-and-fourth-degree-location.md)五原头共同单位、四个六次伪除与h九次清分母经29次有限拼合，保全nil/一次odd；C°只依前四列与实际目标D，四Veronese费用明确进入真实重建列差。保全P16/N11/五mean/十五Gram/尺度，不宣整J_X空或nC为零。

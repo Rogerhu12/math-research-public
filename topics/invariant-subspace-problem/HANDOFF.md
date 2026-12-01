@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 97d8e82e76b1c7904aa7065ca8a78517b0630dfd（2026-12-01T21:59:30.670239+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4303.json)。
+- **最近实际 pull / 已读规则提交：** 3e087efecd2bd8ad787d6f4a68082ea4649eadda（2026-12-01T22:25:06.627311+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4304.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 本机21:27:56仍不可用，退避续工；GitHub可用。4297[903秒超时](notes/2026-12-01-strictsum2-joint-S288-FIRST-timeout-8542.json)只准备后全尾冻。4299半八[完整回执](notes/2026-12-01-single-half-C-eight-FIRST-complete-return-8542.json)含21:49:02真pull/read e135110b…两规则未变，88.410s/0、全部八父/S68原返回，禁重播。私库21:30:16真pull/read894b55ba63ae4b1e35a2a14cc6a6ffc88f5d2176，README/QUEUE正确；[回执](notes/2026-12-01-private-actual-readpull-2130-8542.json)，期限22:30:16，stable唯一负责。
+- **执行环境：** 本机22:02仍不可用，退避续工；GitHub可用。4304[唯一S8完整返回](notes/2026-12-01-strictsum2-octic-S8-FIRST-complete-return-8542.json)含22:02:17真pull/read d36a4916…两规未变；半八S68成功/旧S288及AH6冻均不播。私库22:07:11真pull/read280d8ccd4c33911409adc8b43fffe7cd1517bd3f，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2207-8542.json)，下次期限23:07:11，stable唯一负责。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4302原unit311两单半闭、两个2mass−1分别付单位，S68成功禁播；4301 nC0全局C恢复，J_X续。4303真H3/P5单w八次完整七父/48列/16实际支持新S8输入已登记，待main推成后唯一触发；4300纯底≤8/selected≤32全nil保。4297 S288仅w58/base174后903s，全11源/66列/尾冻，旧AH6不播。p0κ/9240及28模块未完绑定续；ISP未解。
+- 外均值5：4304严格sum2十RNC共同头零整面普通闭，新S8唯一1.510s/0、七父/48列全返，成功禁播；大p0只续十ℓ开及全28原相容，不付单头全图逆。4297 S288只准备后全尾冻。4302原unit311两个单半闭/两个2mass−1各付单位；4301 nC0C普通恢复，J_X续。原311 p0κ/9240、28模块未完绑定续；ISP未解。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

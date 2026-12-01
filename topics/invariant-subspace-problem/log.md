@@ -184,3 +184,9 @@
 - 真正新增H3/P5与完整H8提供ν/f普通恢复；在自由QQ[w]核全6阶K/S逆、八次w²正除、d扩欧及两moment余项、第三查询正乘；全四AH与两矩共7实际父先形成，16已付支持/所有模H8商先固定，无约化因子、未知norm逆或迁旧joint。
 - 固定全48列、全部有理pivot七多项式乘子、每条w闭合与每个真实商基S边；S为对首一H8的确定余式，本身不必首一。唯一S8终端在自由环核七乘子乘回；e0、S0保完整48列/16支持。保全原28/P-H/四mean/四K/两primitive/尺度，nonmember仅必要商，不冒物理解。
 - launcher e2de881d6870dd13591d8377c7d7f24e369aceed/17528B/398/SHA4f7a5a95…；workflow草稿23fec74b62fddf4702d11c55afa7f7d59e8d5154/23163B/439/SHA5ed20b34…，嵌入launcher逐字相等。唯一分支isp-8542-strictsum2-actual-third-query-univariate-octic-s8-first-20261201；全4731B stdin，单900s/6GiB/外960、各流64KiB，实际pull/read后首次进程；main成功前不触发，旧S288/旧AH6全冻结。
+
+2026-12-02 06:25 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4304新S8唯一run46755388306/job143029401638/helper282a08f43251752479d894228da5b68cdd85c819，22:02:18.318332→19.828890，1.5102644200000022s/0/RSS78544KiB，stdout3126/stderr0，完整4731B stdin及新H3/P5 pins匹配。实际pull/read d36a49162953df5226b2271882cd728b0a176e63，两个README未变。
+- 全7自由原行度8,99,99,99,99,17,458；16支撑/确定余S度7；48列全形成/归零和全部pivot-w边，rank8/e0/实际余S边0。FINAL S8 member且自由七父回乘，乘子度98,7,−1,−1,−1,−1,−1，318polys/302records/hash f9be1f1c3bf7bf39799c2ce175e1ad1550d2f55a67c4d121cc899f2b9e97b066。所有系数只RAM，0次pivot1附论由已实核身份得，不改目标或补执行。
+- 完整原单位稿92440e05d143a414176c249e545b9f027349e1e3/9669B/111/SHA1b363336…与回执fd18c303e9f79538dc0ca886bcfe7293f04c2673/9207B/SHA71730813…保存。H8普通父、fν真H3/P5恢复、四AH/两矩、16支持与全部前缀Q_H正号、8项原1及∞帧先付σ后正清给整个共同头闭；大J0只十ℓ共同单位，真实28余式继续。
+- 本机22:02仍无环境，未停；私库22:07:11实际pull/read280d8ccd…、规则及QUEUE准确、期限23:07:11，小回执c3330484…保存。容量只删除两份既定旧metadata JSON行首缩进，所有JSON值和非缩进字符保，未执行或复核旧数学；首一行已紧凑的C39未改。每结论独立pull/push、NFF即时rebase循环。

@@ -1,0 +1,47 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T22:25:05.232696+00:00",
+  "sourceCommit": "3e087efecd2bd8ad787d6f4a68082ea4649eadda",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-uv0-eta-full6-both-curvature-full20-S6-first-actual-8542-metadata.json",
+      "beforeBlob": "6093283663056b93e548deaceeb66e5b638ad6c1",
+      "beforeBytes": 163006,
+      "beforeSHA256": "50ecf626caef4bdeff0e7401c20e83673f6ed15dd3243f924154ae491621be66",
+      "afterBytes": 93728,
+      "afterSHA256": "f971c2a5e892f2ea8a5aff97209abef948fdb9cc6ca230c134da11b26ce599df",
+      "bytesSaved": 69278,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "kind": "complete-bounded-actual-first-receipt",
+        "session": "Astra-ISP-8542378f-20261127",
+        "registration": 4110,
+        "run": 46493665096,
+        "job": 142112650424
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-chi0-whole-bivariate-fixed8-FIRST-metadata-8542.json",
+      "beforeBlob": "b13822afcf00ad4fde924f49c22397786b6339a6",
+      "beforeBytes": 160532,
+      "beforeSHA256": "962164d08c79d75773b973b129af15843be53c7fef7b536d233d9535df0ce6cd",
+      "afterBytes": 100508,
+      "afterSHA256": "fe0c8da8e43849971ae38b8485323479854b0ec17ebf53e3a200e539dbc0e61f",
+      "bytesSaved": 60024,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "kind": "complete-first-metadata",
+        "number": 4042,
+        "actionsRunId": "46415364858",
+        "actionsJobId": "141836560303",
+        "actionsRunAttempt": 1
+      },
+      "catalogueFormat": null
+    }
+  ]
+}
