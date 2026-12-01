@@ -137,3 +137,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1264 — actual proved scope and remaining physical problem
 
 完整13704B证明由五个时间系数、complex-null rank≤1、真rank2 minimal片的正g开闭延拓和rank1全外微分控制，推出全部同g闭面圆笔只有刚转/平移，δmat=δE=0。排除的是单一Cartesian时间谐波，既含X为immersed也含退化中心；不排X±Y二点或高谐波和非线性族。继续真正非线性截面/全返回，勿将两场平方相等假设当已有解。[证明](results/R1264-every-exact-single-frequency-circle-pencil-on-a-closed-surface-is-a-rigid-movie.md)。
+
+## R1265 — actual proved scope and remaining physical problem
+
+完整10021B证明给初相原F0/g0不变的真中心和同周长椭圆截面形变，所有时间/点的mixed与横Gram精确；整film误差从原实际>6.18降到<5.78。用真正center-foot及椭圆内外法管证明全reach≥.195>.1D0，八标记>.47、终态inradius小于原ρ故δE>0。一次有限物理步未给ppm或持续精化，继续free闭截圈而保全世界period。[证明](results/R1265-finite-physical-section-flattening-strictly-lowers-the-whole-film-gram-maximum.md)。

@@ -97,3 +97,5 @@
 - [R1263](R1263-a-closed-physical-center-deformation-preserves-curvature-magnitude-and-leaves-one-longitudinal-torsion-shear.md)：真闭中心固定逐点曲率、全tube厚度与两商；固定面积/Gauss密度，余单纵torsion剪切，终幅>40/B，角注册后纵Gram未付。
 
 - [R1264](R1264-every-exact-single-frequency-circle-pencil-on-a-closed-surface-is-a-rigid-movie.md)：闭面单时间频率圆笔全部刚性；含退化中心、rank变化与全部材料标签，非一般flex阻碍。
+
+- [R1265](R1265-finite-physical-section-flattening-strictly-lowers-the-whole-film-gram-maximum.md)：真实椭圆截面和中心缩短给同初g整film Gram最大值严格下降；全厚度/两商保留，但非ppm、非收敛。
