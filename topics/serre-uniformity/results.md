@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **两个真实pure测试锁定原有理盘的Abel相位**：[R1676](results/R1676-original-two-pure-tests-and-residual-Honda-Abel-phase.md)对同一整积分选两个真实pure中心b、b(1−b³)，比较相邻单位槽，准确锁(β̄_src Ā◇³)^−1=−3A₁⁶及−C̄_*K̄◇=K_old∈Fp×。因此y=−3A₁⁶w；仅原有理盘w∈Zp才给y₀∈Fp，一般几何根不作下降。没有逐项认同两套Honda框，也未消去β_src真实首p、两period零支或原导数条件。
+
 - **原标签质量新界与真正不同的留一本位向量**：[R1675](results/R1675-original-component-label-mass-and-distinct-Robert-values-at-the-same-denominator.md)对同一有理除点的全部有序差聚簇，统一得到每个标签质量D_a≪p^(1/3)（含a=0），故不同非零标签≫p^(2/3)。保实际m_i后，同一r_i²的质量≪p^(2/3)/logp，所以不同r_i²≫p^(1/3)logp。深支d(C)−1、浅支d(C)个共同保η辅助后，同一原留一族恰有这么多不同本位向量；仅相应原核维数条件允许Q空。全部向量仍同线，其数目未超过可容上限，未由此排β_F零。
 
 - **第二条实际whole整行与原导数核行列式**：[R1674](results/R1674-original-second-whole-test-normalized-Cartier-inverse-and-four-physical-sources.md)以原整格的规范自伴逆 L 构造第二条真 whole 输入 Φμ(r₂)，保四个实际周期与 c_hLȷv、ηL³ȷv。l=0<t且c_h∈p时两条剩余测试真独立；其余等深、c_h单位和参数相关支不外推。全中心由 π∞[−2W₂(S−B(g,j)S_e)]读取，四源及原D(r)固定；原共同导数在这两条允许行中消去，得到完整下一位行列式(8)。τ/p、c_h/η首位、全CM/SS、G★与两导皆零支均保，尚未证明指定行列式非零。
