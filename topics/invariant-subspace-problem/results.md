@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4335. 已证明：固定真实权和第一查询比值的全厚Gram长度十二界。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-four-means-four-nodes-and-weight-first-ratio-Gram-length-twelve.md)。
+
 - **4334. 已证明：整Xi两图八真父、全局三阶范数及完整一元系数模。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-two-monic-charts-eight-true-parents-global-three-by-three-norm-and-complete-module-targets.md)。
 
 - **4333. 已证明：原H0/H1与四mean的全权首一二次Gram模型。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-first-H-rows-and-four-means-quadratic-Gram-model.md)。
