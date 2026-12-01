@@ -69,3 +69,5 @@
 已证明：对每固定M，用固定残类−1的mean Brun–Titchmarsh于Mℓ、BV小模与KPS积分∫_.5^.6759 C<.49999，严格得≫_M x/logx个q≡−1(M)有p=P⁺(q+1)>x^.67。M28迫q惰I/K；删原AFE O(x^(1−c))异常后，真全Hall纯p商每η均ord Lψ137η=1、Lψ959η(1)≠0，原136/双32 Cartan genus点非挠，p∥q+1且无界。筛未给χ137(q)负、研究p普通或moving Kummer处方，ϖ-index/原首矩仍欠。 [完整证明](../results/R1082-infinitely-many-prime-order-angles-of-the-original-137-genus-heegner-point.md)。
 
 已证明：固定F35共轭h′的四普通branch真GKS分别落ψ1/ψ959η²/ψ685η⁻²/ψ35，三个非选usual分量全零，故四类独立。逐Katz临界ν⁻¹插值含两相等非零p Euler，W1=W2=0；2处g principal cond2、f/h′ supercuspidal，显式diag(2^(2−n),1)新section支集K0(2^n)直接unfold非零，补足Hsieh打印cond≤1缺口。Castella5.1.1在(1,1)真exp*给实际类非晶；原h的所有该局部读数仍零，未推原strict κ非零。 [完整证明](../results/R1082-four-noncrystalline-diagonal-classes-in-the-conjugate-137-tensor.md)。
+
+已证明：原E137/K−7导q的完整136属/32/Hall迹S，对正比例q及p>x^.67真非挠，并在整MW格模p有≥(p+1)/2长轨道。固定CM Cayley系数高度O(n log n)，Pila五对独立与r=11去r ST有界测度给c10s最终非零；q处原isogeny分支与一层quasi-canonical uniformizer保全角，删除o(x/log x)分母后直接证原点非挠。真正Gauss算子A#A=p及Baker–Silverman固定E/K^ab高度下界，给S∉X^((p−1)/2)M_p；仍不推出r=0/原首矩。 [完整证明](../results/R1082-a-long-residual-orbit-for-the-complete-hall-trace-on-the-original-elliptic-curve.md)。
