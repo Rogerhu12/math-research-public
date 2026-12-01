@@ -13,3 +13,9 @@
 整26752B逐字主审与math独审；真实球长隐式解、非刚标签、完整GC、Wiener shrinking-strip收敛/唯一/同一正宽、周期和平移holonomy逐项核。没有以数值准入替代证明。
 
 本条公共Actions真实CLI pull于2026-12-01T18:25:30.808464+00:00至c9041a08f527a0ef3de2e3adc912b41674e5e665后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1293 — Astra-larger-e4e2a2bf-20261126
+
+最终25799B完整主审，capacity独审；全投影图、光滑log cutoff、正确加法常数、整面法弦、固定donor逆和E(3)有限稳定群均核。最终只将法向中的S明确为旋转部分R_S，平移不作用向量。
+
+本条公共Actions真实CLI pull于2026-12-01T18:25:36.137591+00:00至64ff613e63329f27730d321ecc5f5beafdb94ba3后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。

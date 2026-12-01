@@ -157,3 +157,5 @@
 - [R1291 — Two ruled annuli in the initial ten-wave metric envelope](R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md): 真两平窗口与全厚度/初g包；严格区分完整比较场与待构造共同g。
 
 - [R1292](R1292-finite-isometric-motion-of-the-closed-ruled-annulus-and-its-two-negative-curvature-shoulders.md)：同一R1291 G的有限真实rule环及双负K正宽肩、全q SE3/全部seam jet已付；小非零相位整法管付。完整横返/闭torus/宏幅仍欠。
+
+- [R1293](R1293-a-controlled-planar-insertion-and-a-nonrigid-closed-family-in-the-ten-wave-metric-envelope.md)：十波包络内真实闭同g小幅族、全reach>.30及δE>0已付；whole位移<2.2e−6，宏幅未付。

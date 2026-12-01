@@ -51,3 +51,7 @@ Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense
 ## R1292 — 已付范围和继续缺口
 
 同一R1291 G：固定真实球弧长的非刚有限母线族精确三Gram、三world矩和全q周期；自含Wiener全解析Cauchy引理给双真实负K肩、共同正宽与全seam jet。只在足够小非零相位付完整法管±.30；没有完成全torus横向返回或宏观族。[完整证明](results/R1292-finite-isometric-motion-of-the-closed-ruled-annulus-and-its-two-negative-curvature-shoulders.md)。原其他未决问题继续有效。
+
+## R1293 — 已付范围和继续缺口
+
+在真实十波外凸图上一次受控平面插入，正确正平顶高度、整旧图回接、全有序normal chord给reach≥4/13；固定尺度donor原定理在该真实初面完成闭同g非刚族。四标固定、全reach>.30、含反射E(3)像差>0；全位移<2.2e−6，远未付δmat≥.2D。[完整证明](results/R1293-a-controlled-planar-insertion-and-a-nonrigid-closed-family-in-the-ten-wave-metric-envelope.md)。原其他未决问题继续有效。
