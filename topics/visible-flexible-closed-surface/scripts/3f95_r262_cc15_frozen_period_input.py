@@ -69,7 +69,8 @@ def inspect(args):
                 if (tensor.shape != field.controls.shape or tensor.dtype != np.float64
                         or hashlib.sha256(np.ascontiguousarray(tensor, dtype="<f8").tobytes()).hexdigest() != expected):
                     raise ValueError("different period parent or direction")
-            if not np.array_equal(parent + direction, field.controls):
+            replay = np.ascontiguousarray(parent + direction, dtype="<f8").tobytes()
+            if hashlib.sha256(replay).hexdigest() != FIELD:
                 raise ValueError("full period step does not reconstruct cc15")
     low = float("inf")
     largest = 0.
