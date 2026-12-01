@@ -1,0 +1,158 @@
+name: Complete disjoint R200 physical positive prefixes before the R235 tapers
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-exact-r200-positive-full-grid.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical-slice:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        include:
+          - {start: 32, stop: 40}
+          - {start: 40, stop: 63}
+          - {start: 63, stop: 64}
+          - {start: 64, stop: 128}
+          - {start: 128, stop: 192}
+          - {start: 192, stop: 256}
+          - {start: 256, stop: 288}
+          - {start: 288, stop: 352}
+          - {start: 352, stop: 416}
+          - {start: 416, stop: 480}
+          - {start: 480, stop: 544}
+          - {start: 544, stop: 608}
+          - {start: 608, stop: 672}
+          - {start: 672, stop: 736}
+          - {start: 736, stop: 800}
+          - {start: 800, stop: 864}
+          - {start: 864, stop: 928}
+          - {start: 928, stop: 992}
+          - {start: 992, stop: 1056}
+          - {start: 1056, stop: 1120}
+          - {start: 1120, stop: 1152}
+          - {start: 1152, stop: 1184}
+          - {start: 1184, stop: 1216}
+          - {start: 1216, stop: 1248}
+          - {start: 1248, stop: 1280}
+          - {start: 1280, stop: 1312}
+          - {start: 1312, stop: 1344}
+          - {start: 1344, stop: 1376}
+          - {start: 1376, stop: 1408}
+          - {start: 1408, stop: 1440}
+          - {start: 1440, stop: 1472}
+          - {start: 1472, stop: 1504}
+          - {start: 1504, stop: 1536}
+          - {start: 1536, stop: 1568}
+          - {start: 1568, stop: 1600}
+          - {start: 1600, stop: 1664}
+          - {start: 1664, stop: 1696}
+          - {start: 1696, stop: 1760}
+          - {start: 1760, stop: 1824}
+          - {start: 1824, stop: 1856}
+          - {start: 1856, stop: 1920}
+          - {start: 1920, stop: 1984}
+          - {start: 1984, stop: 2016}
+          - {start: 2016, stop: 2080}
+          - {start: 2080, stop: 2112}
+          - {start: 2112, stop: 2176}
+          - {start: 2176, stop: 2240}
+          - {start: 2240, stop: 2304}
+          - {start: 2304, stop: 2336}
+          - {start: 2336, stop: 2368}
+          - {start: 2368, stop: 2432}
+          - {start: 2432, stop: 2496}
+          - {start: 2496, stop: 2528}
+          - {start: 2528, stop: 2560}
+          - {start: 2560, stop: 2592}
+          - {start: 2592, stop: 2624}
+          - {start: 2624, stop: 2656}
+          - {start: 2656, stop: 2688}
+          - {start: 2688, stop: 2720}
+          - {start: 2720, stop: 2752}
+          - {start: 2752, stop: 2784}
+          - {start: 2784, stop: 2848}
+          - {start: 2848, stop: 2912}
+          - {start: 2912, stop: 2944}
+          - {start: 2944, stop: 3008}
+          - {start: 3008, stop: 3072}
+          - {start: 3072, stop: 3136}
+          - {start: 3136, stop: 3200}
+          - {start: 3200, stop: 3264}
+          - {start: 3264, stop: 3328}
+          - {start: 3328, stop: 3392}
+          - {start: 3392, stop: 3456}
+          - {start: 3456, stop: 3488}
+          - {start: 3488, stop: 3552}
+          - {start: 3552, stop: 3616}
+          - {start: 3616, stop: 3680}
+          - {start: 3680, stop: 3744}
+          - {start: 3744, stop: 3808}
+          - {start: 3808, stop: 3872}
+          - {start: 3872, stop: 3936}
+          - {start: 3936, stop: 3968}
+          - {start: 3968, stop: 4032}
+          - {start: 4032, stop: 4096}
+          - {start: 4096, stop: 4160}
+          - {start: 4160, stop: 4192}
+          - {start: 4192, stop: 4256}
+          - {start: 4256, stop: 4288}
+          - {start: 4288, stop: 4352}
+          - {start: 4352, stop: 4384}
+          - {start: 4416, stop: 4448}
+          - {start: 4448, stop: 4512}
+          - {start: 4512, stop: 4576}
+          - {start: 4576, stop: 4639}
+    container: python@sha256:4d1caded1f729ae443eb803f26ffde7b61e696aeaef62f099abb6dd6b14257c7
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      BLIS_NUM_THREADS: '1'
+      VECLIB_MAXIMUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Install system Git
+        run: apt-get update -qq && apt-get install -y --no-install-recommends git ca-certificates
+      - name: Partially clone the public repository and select the source files
+        run: |
+          git clone --filter=blob:none --no-checkout --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$GITHUB_WORKSPACE"
+          cd "$GITHUB_WORKSPACE"
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git sparse-checkout init --no-cone
+          git sparse-checkout set --no-cone \
+            '/README.md' \
+            '/.github/workflows/visible-exact-r200-positive-full-grid.yml' \
+            '/topics/visible-flex-exact-nearby/README.md' \
+            '/topics/visible-flex-exact-nearby/notes/astra-fa7bea82-waist-positive-grid.py' \
+            '/topics/visible-flex-exact-nearby/notes/astra-fa7bea82-waist-positive-actions.py' \
+            '/topics/visible-flex-exact-nearby/notes/astra-fa7bea82-waist-positive-residual.py' \
+            '/topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_complete_cayley192_trial.py' \
+            '/topics/visible-flex-exact-nearby/notes/astra-fa7bea82-waist-negative-actions.py' \
+            '/topics/visible-flex-exact-nearby/notes/astra-fa7bea82-waist-negative-residual.py' \
+            '/topics/visible-flex-exact-nearby/notes/astra-fa7bea82-waist-restore-inputs.py' \
+            '/topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_complete192_first_root_residual.py' \
+            '/topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_cayley_anchor_first_volume.py' \
+            '/topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_negative_dense192.py' \
+            '/topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_negative_root_five_columns.py' \
+            '/topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_whole_cayley_waist.py'
+          git checkout main
+      - name: Install the original numerical runtime
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.9.0 scipy==1.17.0 sympy==1.14.0 mpmath==1.3.0
+      - name: Receive the immutable input streams and charge the new slice
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >-
+          python -u topics/visible-flex-exact-nearby/notes/astra-fa7bea82-waist-positive-grid.py
+          --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/waist-complement"
+          --start "${{ matrix.start }}" --stop "${{ matrix.stop }}"

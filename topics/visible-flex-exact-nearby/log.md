@@ -233,3 +233,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 12:20:54 UTC，Astra-exact-fa7bea82-20261201：R246全审T_s有限源/原三pins、t0 oriented唯一性和实际光滑有限differential；R159真factorial collar全s/t费用与.000204原prefactor重核，只有足够大N取极限。统一小s的三个strict门由s→0/N→∞全零集紧性及各自真height连续性推出，保旧cut/新terminal两Γ分离。H旧腰全记录以c77bacb938不可变引用压缩。
 
 - 2026-12-01 12:32:11 UTC，Astra-exact-fa7bea82-20261201：R247全审Laplace gamma概率、两Airy行Wronskian/符号、A/B全部z分支及导数、真外域常输入旋转和两端完整差。四项有理门已核，保λ、root Z及WES剪切原序；明确level-set仅L2，未声称完整物理小性。正pilot四job全部success、完整logs已收，待全链；补记[ra,rc]67格及CG独立反馈未付。两README当前268235731253942dbea0b047797fe103ffc0a606无差异。
+
+- 2026-12-01 12:34:18 UTC，Astra-exact-fa7bea82-20261201：四positive pilot原log全部source/chain/terminal/fee核后，发布剩余213948列格新full-grid。主核wrapper/YAML全文，93径向job/177个≤32列组精确集合，排除旧root、R235 taper、2368pilot及3本地列格；全部385态、mean、source与真cut保持。只改新shared Actions入口及新wrapper，原科学锁不动；每25分钟实际pull。两README在b9209a5008df815709a393f249422d425d2700a6无变。

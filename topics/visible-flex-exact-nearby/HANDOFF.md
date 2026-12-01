@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:32:11 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:34:18 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至8d3f29be3e8684494338673726b99b91df4107fd；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至9b9bfa8423d2fc9f4fb3ae94a6982eec9c2de0aa；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
@@ -55,6 +55,6 @@ R176/R198完整半球/镜像aux，aux incoming非prescribed；R180先匹配两ba
 
 [原CI全部分片/历史及环境中断记录](https://github.com/Rogerhu12/math-research-public/blob/268235731253942dbea0b047797fe103ffc0a606/topics/visible-flex-exact-nearby/HANDOFF.md)保留。negative pilot46635743898/1中[32,40)、[3008,3040)完整8+32格已根全核；另6本地格3040..3045待独立ledger整合，1536..1567成功待收，256..287状态待核。full-grid46639875865/1覆盖余2931×128=375168列格，48job/16并发，排除142既收/在跑格；完成日志/terminal前不消费，锁源不改。
 
-positive prefix46642429524/1的四pilot2368列格均success，完整decoded logs已根接收并SHA，正在全链/全部fee审；本地(63,64,125,128)3列格已有完整receipt。余213948列格网格待pilot接收后发，原R235 cuts不变。只入source/proof，不入可重算输出。
+positive prefix46642429524/1的四pilot2368列格均success，完整decoded logs已根接收并SHA，正在全链/全部fee审；本地(63,64,125,128)3列格已有完整receipt。四pilot已完整chain/源/费用核通过；新93job/177组full-grid覆盖余213948列格，原R235 cuts不变，锁定同科学源50ab093b…7260，精确排除全部2371已有列格。只入source/proof，不入可重算输出。
 
 物理全域必须显列：ra=.2381968742994、rc=.2383930596021344之间67原格尚未由R245覆盖；R245只[rc,r*]。外域[0,ra]完整free源/非局部/mean、ra真cut跳、腰端真比较各付。原2549 seam可继承需连续新差证明。根为e_PC⁺−P_F hG加独立Δ_h(a)；CG正平方→负WPL整耦合是另一未付项，不能只付negative ordinary。新R249端/新R253全反馈正核对，未预消费。两仓至少每小时pull仍执行；九可重算summary按history note退回已存Git历史，不删证明或失败。
