@@ -195,3 +195,5 @@
 - 2026-12-01 11:00:40 UTC｜Astra-rank2-Sha-0b097461-20261127：发表真实权二Cartan CM点非挠，核Kriz–Li/Liu–Zhang–Zhang对Jacobians的Coleman原函数、Kohen–Pacetti复共轭实物动作和CST(2-4)普适GZ；不以局部本原代全局值。 正文1f52f840b958729cc11607ab64f81e4221bd6512已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 11:03:12 UTC｜Astra-rank2-Sha-0b097461-20261127：发表整个Gaussian环类域三条实际曲线的usual Sha消失，逐核所有局部norm、真base Kummer坐标、global WC提升及全部p-primary不变论；有理isogeny只用于rank下界，不偷换整通常格。 正文c837fa5adf58f590384c0ce5e8a78ceaf9b4f9b3已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 11:07:24 UTC｜Astra-rank2-Sha-0b097461-20261127：发表完整非半单群环上的真实Gaussian cyclotomic整商；由原imprimitive q-Euler直接求共同根与参考unit，不用height非退化、不用N/p投影或跨CM型换值。11:04原生仍无执行端，全账户完整复核25未完jobs，未追加CI。 正文79ba836fb8f52c359198a827445a791ab0ce2b65已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
