@@ -165,3 +165,5 @@ deep terminal的glued local额外损失b已证0，真高槽B的pointification阈
 whole all-complements cap已进一步压住同域原elliptic有限norm和Div最大限制核：cor_D Sel_p⊂ky_C、p^(m−1)kerDivres⊂k[y_C]。原类在proper小域cap不足以达到p^m指数；仍须真正全D上的高除法/非pullback源，不能把N_D/K和N_U/D互换。[完整证明](results/R1082-the-divided-elliptic-point-norm-and-the-maximal-splitting-index-on-a-mixed-complement-of-the-original-inert-circle.md)。
 
 同一完整g的所有循环p^s商/对偶核生成affine纤维已有精确非零及log估价，Gross局部变形费和全部tame labels已付。尚需把实际各方向数据接到原ω或ω^p二阶矩，不能把单纤维非零或分点域生成当C₂非零。[完整证明](results/R1082-exact-valuations-of-every-full-marked-affine-norm-at-every-supersingular-cyclic-division-level.md)。
+
+两真实good center同域夹住norm后，整个mixed elliptic finite cor已经0，302的唯一y_C最大指数例外也消失。pure D=F保持真正transverse source；不偷换ordinary。继续实际higher-slot transfer与Hall整点Norm，而非从formal lattice/rational多重数推不存在的高除法根。[完整证明](results/R1082-the-entire-finite-elliptic-corestriction-vanishes-on-every-mixed-complement-at-one-original-inert-prime.md)。
