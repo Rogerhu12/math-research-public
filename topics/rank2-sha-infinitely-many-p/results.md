@@ -297,3 +297,5 @@
 已证明：负137/−7正密度ray选(π)=𝔭𝔯5并右除同mod5 kernel的Gaussian v，g=ι(π)v⁻¹ norm p且5整单位；ℓ的v逐字固定D新矢。联合处方d𝔭=1,d𝔯=0与ρ28 primitive兼容，full cubic单位保；2共轭线、两7及137真单位、完整p/∞类型均计，不宣JL投影。 [完整证明](results/R1082-a-gaussian-prime-above-five-removes-the-extra-local-angle-from-the-negative-genus-study-ray.md)。
 
 已证明：可同ℓ要求实F单位为p^a次幂；ad⁰=χK⊕χF⊕χ−7的实际全ordinary一阶形变乘固定p^{s_F}后来自真K/F Artin族。F inert-p根不变，U_p′单位独读K。真Cartier恒等U(A·VB)=(UA)B使原C Gα与C Gβ普通输出相同，†首阶反实；不声称二output projection或原矩非零。 [完整证明](results/R1082-integral-ordinary-tangents-and-the-two-input-refinements-of-the-gaussian-product.md)。
+
+已证明：新K′=−7类数1，Pic(O137ℓ)=136标×完整ℓ圈；quartic ν²=γ真回E137。X0(32)四cusps与11/23/43 reductions证唯一max CM父的E7负部非挠；完整γ137父由GZ及固定rank≥2为挠。全部137/2/p/aux usual已核，首矩非零仍足以Sha有限；先2(1−c)后D，真全导数为2(1+c)Σγd x。 [完整证明](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)。
