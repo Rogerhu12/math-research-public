@@ -93,3 +93,5 @@
 已证明：原E137混合范数标签在p处的真实Kummer过滤已逐式下降：未分歧共同域F′无V不变量，formal log给pO_F′⊗I，整正规基使z²M诱导并使不变量与商交换；res H_Kum(A_i[z²])=(H_Kum(V)⊗Λ_i)^D，D用每个真实slope。因此同剩余类两lift的线性插值若为第三标签cocycle，即仍usual。z/p给整Cartier配对，二阶迹泛函−Tr(w/(pz))在socle非零；实际有限usual Sha上的CT′对称而c反号，正socle在zS内。 [完整证明](../results/R1082-integral-study-prime-local-descent-and-signed-duality-on-the-faithful-norm-label.md)。
 
 已证明：给定原q圈与首存usual类，可同一次真Kummer/Chebotarev选择无穷t，使full qt点在p−1混合p次域中至少e−r条非挠。实际t归约长e−r，支撑消去多项式逐项为真群环算子。若各完整B_c均可除X^(r+1)，用p−N_v=U_v(v−1)^e在真整点格证明无1/p投影的恒等式，所得各根在t归约是次数≤r、常数非零的全多项式；q端最高系数由负固定点PT读取。原预指定方向与r=0仍未付。 [完整证明](../results/R1082-most-mixed-cyclic-fields-over-one-study-prime-have-a-nonzero-original-heegner-point.md)。
+
+已证明：若原E137的p-primary Sha无限，由完整范数核whole Sha的正socle及实际CT反号取得真负二阶lift；用q惯性交换子固定剩余读数而指定其在t的socle值。PT排纯q二阶lift，同残余负线在不同真实slope的lift经整p处Kummer下降可线性插值，因此至多一条混合非挠方向为奇阶。至少p−2−r条给正usual且strict q,t的类，逐条独立于旧y_q；另有某非挠阶≤r。新类彼此独立、原r=0和主目标未证。 [完整证明](../results/R1082-a-second-original-positive-selmer-class-from-the-mixed-hall-points.md)。
