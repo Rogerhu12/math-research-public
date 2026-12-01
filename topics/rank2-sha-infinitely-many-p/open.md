@@ -159,3 +159,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：真整协变格A(y)给所有p角/∞权同一顶点数组B_t的DFT；原Gaussian q-exp同余的linked角权恰只读同一Fourier系数，不能覆盖其它角。完整G t⁻¹ adj(G)矩阵在t=1为pI，全角整分子p^m与共p^−m/2逐字保；不据单项单位给原全局非零。 [完整证明](results/R1082-the-simultaneous-study-prime-and-archimedean-translate-on-the-integral-quaternionic-coefficient-lattice.md)。
 
 已证明：固定A(z)=Σχ(b)φ(z+b/137)给Φ137:X0(32·137²)→E137/Q，微分常数仍cφ；实际两有序水平边的其余136邻点逐个对齐。Weil框经degree f搬运给εf=ε1χ137(f)，故每个Artin标签的点群等式兼容真norm、全Hall及2(1−c)先行。 [完整证明](results/R1082-the-complete-136-term-genus-sum-is-an-integral-point-on-the-fixed-twist-at-level-32-times-137-squared.md)。
+
+已证明：新ℓ split K−7、inert I、χ137ℓ=−且p^a∥ℓ−1；一侧ray对β/barβ digit=1/0，真环digit1。固定E137 split norm保两Fr，下降后−2（原136属模型+2），ℓ全H¹=0且usual首矩判据不变。χ1=νΛρ、χ2=ν(ρc)⁻¹给原γΛη及固定Λ；两theta ℓ-conductor恰1、Satake比−1为TW-distinct。 [完整证明](results/R1082-a-split-regular-ring-prime-and-two-single-prime-theta-characters-for-the-class-number-one-input.md)。
