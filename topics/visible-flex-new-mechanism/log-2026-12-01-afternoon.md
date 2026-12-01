@@ -608,3 +608,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根实际读取job142753585930全部七条ACTUAL_FULL_PROJECTIVE_NUMERATORS、双轴返回及三次正式上传。run46678673103/headeb6db3f13aaa1cc2c83bbce6fd08dc080f7461b5：七支官方15512206494/388277B/SHA30f54b9f37db347ae1ab895cb52ce2bf74c235076cbe4aef630d9a6a0230db94；共同准备官15511801626/723B/SHA4f09e428b4429b3ea69ffe66bb6050c452971332e0cb600976d07d9ff1138f75；独立双轴15512141537另账。
 
 七支1/1/4/4/0/2/0逐行与note核同。完整原父1/2的严材.21110083/.18341078；宽圈4样本分母幅.36328063但整D严材仅.20509966，η1.14704666/whole球−.78112978。η.13369782小形支样κ.94423/whole-radius有限ball+.00020494并非全时厚证，材.07885823仍小。保存前末print2745663601053ns不当closing；下一H93-projective读相同SHA的共同和两独立科学费用，不重算旧材料。
+
+
+## 2026-12-01 — H93-projective真实1/2及宽圈4的完整双钟后继
+
+<!-- reviewed-publication-key: r935-transverse-clocks-on-the-two-complete-projective-parents-and-the-actual-broad-latitude-field -->
+
+根核c44e6相对已刊34dd91逐行差，仅增加受additional_measured_class控制的六条真实宽圈恢复/选择语句，无删除。cfg5b9e85指定bounded whole-latitude rotation seed，source读取原parent-polynomial multiplier及全部A/B，clock_config初mix=0故新第二钟先不改这条实际宽圈4，后续全场可自由。原完整父1/2和保首Jacobi的种子、新解析crossed几何均依原入口。
+
+WFba833c全文核：三官ZIP各SHA，shared.json恢复三组独立原费；核oldg、原H88 fee与七分枝实际接受表，打印ARCHIVED_JOINT_H89_EXACT_CHARGES，原小JSON完整带入新档。新的科学仍由已有a54256 restore/真位置六迹/全时间Gram及κ球完成；两branch真实初/终D各别。当前octic配置没有新字段故不变其已运行算式；这次仅published新projective配置触发自己的job。

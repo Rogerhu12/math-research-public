@@ -64,6 +64,12 @@ def start_states(w,returned,cfg):
     x[0,1]=-p[1];x[0,1,0]+=cfg['witness_load']
     x[:,2]+=old-x[:,1]
     yield 'first Jacobi image moment preserved and all higher crossed numerators free',i,s,p,x,dict(clock_config(),axis=0,time_power=2,mix=cfg['moment_mix']),True
+    carry=cfg.get('additional_measured_class')
+    if carry:
+        pool=[v for v in candidates if v[1]['class_name']==carry]
+        if not pool:raise ValueError('requested additional measured geometry is missing')
+        i,s,p,x=source(max(pool,key=lambda v:observed(v[1])))
+        yield 'full measured broad latitude endpoint with free transverse numerator fields',i,s,p,x,clock_config(),False
     i,s,p,x=source(c1);x*=0.;p*=0.
     x[0],x[1]=latitude(w,2,1)
     a,b=w.axis[:2]
