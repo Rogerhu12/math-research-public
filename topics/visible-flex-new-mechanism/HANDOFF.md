@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H75真四阶与H73真新材](results/R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md) 原八中心严格界排9至18的所需正则核，5/7偶谱已勘误；精确b3*/q*同g任首相W1–W4，全Gram O(t⁵)、短程厚>.1及中心三矩像变，无宏幅。[H73真返](results/R935-actual-selection-of-a-horizontal-ellipse-and-three-spatial-continuations.md) 46614678826/15469404867，新g5937b32…/σ.732/q.058100952；独网五阶work−3.91412/−3.98028、场.39163/.39857仍非零。三独路径4/5/2，严材.208624/.208722/.205595、η.256676/.234996/.226825、κτ>1.21；末stdout678603205907ns非最终存档账。巨大浮根不作真结论，接新σ定向系数/谱逆与真实全场。
+[H75真四阶与H73真新材](results/R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md) 精确b3*/q*同g任首相W1–W4、全Gram O(t⁵)、短厚>.1/真像变，无宏幅。[H73真返](results/R935-actual-selection-of-a-horizontal-ellipse-and-three-spatial-continuations.md) 46614678826/15469404867，g5937b32…/σ.732；两五阶work−3.914/−3.980、场.3916/.3986，三支4/5/2仍败。H76六件592479在真b*用20个±δ有向Sturm计数界能量逆（k3去核），真实三项中心积分定新σ三次曲线；不重跑λ0/不报未返gap，顺读H73/74最终账。五阶严符号/全g/宏幅/厚尚开。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
