@@ -167,3 +167,5 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 3. R240新far Γ₂和同S接回已付；R241只raw8e−7或t1，R244只原角pointwise5.6e−7或t1；R246两bridge共同s0>0。必须排所有空间退出达到t1，不把外/内局部过门作全域完成。
 4. 最终ν*/Γ*/η/metric一次冻结，Robin/scalar/phase/normalizer/高腰/位置period/frame/两regular cap必须同解，再交README全部C²精确闭族/握窗/held/δE/reach门。
 
+
+R250已付当前支持的两真mean，各.167018，低头校准后.214680；反射符号关系不免affine compatibility和其余source。

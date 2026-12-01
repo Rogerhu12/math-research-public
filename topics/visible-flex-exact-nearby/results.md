@@ -412,3 +412,5 @@
 - [R252：整个高频coordinate作用及放宽的物理门](results/R252-complete-high-coordinate-action-and-enlarged-physical-gate.md)：真P97/Parseval/99与190相关Gram全计，coordinate<.042294，完整右归一physical充分门<.957706；未称physical过门。
 
 - [R238：46个完整128列连续负侧残差格](results/R238-forty-six-full-column-continuous-negative-residual-cells.md)：真原cut和完整内部dyadic trial连续，R242同input归一新增.000503729、每真mean.000861266，未收域仍待。
+
+- [R250：同一normalized低腰提举的两个真特征均值](results/R250-true-characteristic-mean-rows-on-the-normalized-finite-waist-lift.md)：新weak-root各mean接收8.120197；R231/235/238全部支持上各mean<.167018，真低头校准后<.214680，余域和完整high反馈仍待。
