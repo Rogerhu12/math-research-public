@@ -1,5 +1,7 @@
 # 结论索引
 
+- **同域带符号分点单位、奇角双返回与共享算术提升**：[R1797](results/R1797-original-signed-Mordell-division-units-odd-angular-returns-and-common-arithmetic-lift.md)同一E[p]内唯一二除点给带符号W_c，原四c=3/9/21/231不扩分点域；全有限位支付虚单位，满导子Robert单位付奇角1/3/5与原类群线。真AH在第一角需两次返回，终槽e+p的整合式为h_(e+p)−h_q+h_p/p；奇3/5与原偶2消同一c modp²数字。四固定a的0/2/−1低挠剩余支在全部原p>37排除；其它几何共零及指定四点全p排除仍开。
+
 - **原负单极Cauchy核与真实whole成对消源**：[R1798](results/R1798-original-negative-simple-pole-Cauchy-kernel-and-paired-whole-reduction.md)由原单极的完整第p槽消去低Hodge卷积及H₀；实际二次高度Wronskian可从≤2p次源恢复。全负源的Cartier Cauchy核显式给出所有非对角项，唯一高对角项在交叉乘积中消去。忠实局部主I分支上保完整整period与正p补，每个反射对只添一条真实whole条件；r_M=n,d₊2及D=0内得到维≥(n−5)/2的几何测试子空间。保原CM端/全G★，未证其Ny非零，也未把固定高带U非零移入新核。
 
 - **R1795 原角有限输入及前三角显式范围**：R1795首次五p原角输入已完成：47/59/71/83/107各全Fp共根恰0、2、−1，47三K逐项direct吻合；前三角显式p>37、p∤6da使六原惰组合(59,19/163),(71,19/43),(107,19/163)的同指标完幂真正被排。仅有限结论，[原运行/hash](notes/2026-12-01-r1795-angular-common-roots-outcome.md)，全p仍开。

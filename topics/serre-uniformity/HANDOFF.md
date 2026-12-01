@@ -4,7 +4,7 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：d5d276bc35a6a756fc264bb9a54f9aaa5d2c099b（2026-12-01 21:51:51 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：ed41f7b562629ff6819edf79ee365cf726645ef4（2026-12-01 21:53:59 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
 
 最近真实 pull **21:30:53 UTC，150117c6f13098c134bc760a371e1855c9f9708a**。主run46749677053/job143008977677及22.04备用46749677119/job143008978002同秒完成，两份完整日志已读；相对4a97c19f两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2130.md)；13325blobs/114126593B，无超限MD。**下一实际≤22:30:53，约22:00提前请求**。
 
@@ -29,6 +29,8 @@ R1786 固定长 $P^1$ jets 与 $U$ 联合满射，$r_M=n,d_+2$ 真 pure whole=ke
 O1 接1796继续原complete fixed-point余迹与指定根非零，首位重构不是最终排除。所有整J先whole总合再I内/p，全$G_\star$、literal H差、三CM/SS/∞、critical/top、高Γ、第三端与同一$\delta\in\mathbf F_p$均保。D=0必须N=0，不以ambient母替真实whole。
 
 ## 全局CM、原分母与下一输入
+
+**R1797 已证明**：同一E[p]内唯一二除点给带符号W_c，原四c=3/9/21/231不扩分点域；全有限位支付虚单位，满导子Robert单位付奇角1/3/5与原类群线。真AH在第一角需两次返回，终槽e+p的整合式为h_(e+p)−h_q+h_p/p；奇3/5与原偶2消同一c modp²数字。四固定a的0/2/−1低挠剩余支在全部原p>37排除；其它几何共零及指定四点全p排除仍开。
 
 R1793 同一F_r全部大素幂CRT合标记，射线积核J≥m^(3/8)；Zaman非基本型和复格给完整m_u≪r²loglogr/log²r，r=P⁺u。ERS使全常数不宣有效；m=p,r=p仍开。
 
