@@ -23,11 +23,11 @@ def test(reference,arc,subdivisions,cap,rho):
     rows=[]
     wanted=C.rat(Q(1)/(rho*rho))
     for upper in (True,False):
-        e,g,p4,_=D.flat(coefficient,upper)
-        ep=D.diff(e);gp=D.diff(g);gpp=D.diff(gp)
+        e,g,p4,slope=D.flat(coefficient,upper)
+        gp=D.diff(g)
         def values(v):
-            E,G,Ev,Gv,Gvv=[D.value(p,v) for p in (e,g,ep,gp,gpp)]
-            K=-Gvv/(2*G*E)+Gv.square()/(4*G.square()*E)+Gv*Ev/(4*G*E.square())
+            E,G,Gv=[D.value(p,v) for p in (e,g,gp)]
+            K=F.S.powi(v,3)*D.value(slope,v)/(Gv*(G*E).square())
             W=F.S.powi(v,4)*D.value(p4,v)/(E*G)
             return E,G,Gv,K,W
         start=values(C.rat(cap))
