@@ -1,0 +1,52 @@
+name: 3f95 actual co-rotating D2 complete normal and contact fixtures
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-r262-d2-corotating-solve.yml'
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-r262-d2-corotating-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 3f95-r262-d2-corotating-solve
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      VISIBLE_COMPLETE_RECOMPUTE_BASE: '1'
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+      PUBLIC_WRITE_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: b54b2e44a4e20cfe39275e158f38527ef442db20
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12.16'
+          cache: ''
+      - name: Freeze source and install numerical libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
+          "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science"/3f95_r262_corotating_*.py
+          node --version
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_d2_complete_run.py" "$RUNNER_TEMP/science/3f95_root_registered_family_spacetime.py" "$RUNNER_TEMP/science/3f95_root_complete_coorientation_contacts.py" "$RUNNER_TEMP/science/3f95_root_complete_spacetime_banded_normal.py" "$RUNNER_TEMP/science/3f95_root_d2_prefix_complete_family.py" "$RUNNER_TEMP/science/3f95_root_material_opposite_chord_witness.py"
+      - name: Evaluate all co-rotating jets and exact full normal on the actual complete closed family
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_r262_corotating_complete_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-d2-direct"
