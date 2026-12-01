@@ -141,3 +141,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1265 — actual proved scope and remaining physical problem
 
 完整10021B证明给初相原F0/g0不变的真中心和同周长椭圆截面形变，所有时间/点的mixed与横Gram精确；整film误差从原实际>6.18降到<5.78。用真正center-foot及椭圆内外法管证明全reach≥.195>.1D0，八标记>.47、终态inradius小于原ρ故δE>0。一次有限物理步未给ppm或持续精化，继续free闭截圈而保全世界period。[证明](results/R1265-finite-physical-section-flattening-strictly-lowers-the-whole-film-gram-maximum.md)。
+
+## ACTUAL203 — original Run162 audit is complete and fails its own predicates
+
+真实science3330于09:54:20 rc0，3×33+65+17及五整mesh完成；同g dense约.5617565、原normal quotient样本未过，machine floor/global reach/δE/全时证书均未成立。原完整raw15472967036及旧父15465355615、源/字/g/预算全保；原audit不再重复，继续159和新真实空间输入。详[完整实际结论](notes/2026-12-01-run162-original-complete-audit-failure-and-retained-full-state.md)。

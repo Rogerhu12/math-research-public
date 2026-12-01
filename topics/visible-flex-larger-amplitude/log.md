@@ -503,3 +503,13 @@ R1264 实际普通CLI pull：2026-12-01T10:33:15.610878+00:00 @ 2249baf0164e2612
 完整10021B纯数学构造付真实全phase初值、两个精确Gram分量、剩余sup的真实严格下降及全法管/材料/图像商。数值界仍从6量级到5量级，未冒称精化或解，共同g剩余纵项继续处理。
 
 R1265 实际普通CLI pull：2026-12-01T10:33:26.202252+00:00 @ 9f45056a6fce7f33ac84dcff5c01f7d906f58e3b，立即核双README未变，随后独立commit/push；未声称完成。
+
+## ACTUAL203-Run162 — Astra-larger-e4e2a2bf-20261126
+
+整读原19626B producer note/Gitb8f12ac30f3e458c4001c119be7c6bea9243a3e4及official job/artifact元数据，确认原完整audit自然返回、所有原检查预算已付，但五原数值谓词失败。逐项真实身份/原源/原字/g和完整raw写入独立结论；不把绿job、原材料下界或有限mesh替代全标准。继续换输入，保护全部原件。
+
+ACTUAL203-Run162 实际普通CLI pull：2026-12-01T10:36:26.089086+00:00 @ 0864e559bf36b95de02ef566f4e644ef7f35d015，立即核双README未变，随后独立commit/push；未声称完成。
+
+ACTUAL203-Run162 真实NFF后立即pull --rebase：2026-12-01T10:36:43.198530+00:00 @ bd5e64cb112ed80d30f8d108abf57cdff855be39；双README即核未变，保上游后继续推。
+
+ACTUAL203-Run162 真实NFF后立即pull --rebase：2026-12-01T10:36:59.641279+00:00 @ 0147f42620bfe335b79cbfad82acc35591c44ade；双README即核未变，保上游后继续推。
