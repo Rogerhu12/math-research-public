@@ -538,3 +538,5 @@
 - R938 [整转球11次真实Fourier变化](notes/2026-12-01-r938-eleven-transverse-fourier-updates-of-the-rolling-sphere.md)：双网末峰与同端两严幅。
 
 - R938 [原Fourier增益穿全部后图的导数](results/R938-differentiating-retained-physical-fourier-shears-through-a-complete-ordered-surface-motion.md)及[真实11后继](scripts/r938_change_the_eleven_retained_rolling_shears_together_with_three_new_physical_directions.py)。
+
+- R940B1 [变pole真1及初形实际reach样本](notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md)。
