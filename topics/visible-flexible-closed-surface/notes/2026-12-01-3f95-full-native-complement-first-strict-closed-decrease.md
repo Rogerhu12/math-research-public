@@ -1,0 +1,27 @@
+# The complete marked R395 family with a shared R433 annulus
+
+For two actual closed families on the original fixed metric the directed bounds are
+
+$$
+0.03908783739597010 < E_{7688} < 0.043684515656951
+ < 0.04900906739382844 < E_{51fa} < 0.052311109372433.
+$$
+
+Here E is the supremum of the generalized Gram error over the entire marked torus, every material point, and every phase from zero through π/3. The subannulus from the binary64 value 0.56 through 1 on both outer charts retains its directed error below $5.755678\times10^{-7}$. The larger errors in the displayed chain are attained in the complement. The global reach of either new closed family needs a separate certificate.
+
+| Actual native position archive | Complement tensor used to construct it | True point lower | Entire upper |
+| --- | --- | ---: | ---: |
+| 51faa933dc42faa425bf2f87a0be64aa992b742fb7bb03c318da59dd2cfb55e8 | 51fc7d657bf406bea3d857035601a9f2f8711bb11cdf2c90a6a53d5056e89dd3 | .04900906739382845 | .05231110937243258 |
+| 76880b5a7c2b59d6688be554a21571e9175e69d041c2e128315f0289bddab499 | d2371eb1bebaca72e031c56b111dc98f09a415611839f742f30d8ce09661cd4c | .039087837395970104 | .04368451565695009 |
+
+Both use full opening archive 47883f0db8a8f90b9e303420b9a5cfc98cab0d9d58f7a3acf0579a3b6df4f596 and raw physical reference fcded8674bf08f070de075d6ecb21f10c274c92f11d18b8894e25ae377f2df67. The parent and child are two separately defined finite positions, each built from its own real XYZ values. The later tensor was selected by two accepted nonlinear position steps in a common 988-coefficient space. A third selection grid contains both equators and all intervening formula boundaries. The independent child observation used 89 radial and 223 angular sites at eleven phases. It gave maximum Gram .03905043168280642 and principal-curvature magnitude 2.6900297702556504.
+
+Each of the three complementary charts is a native degree-five Hermite position in its original radial coordinate and a world Cartesian Fourier series of degree 165 in angle. Rational regular nodes and physical breakpoints are combined before their binary64 representation is taken. An earlier unenforced node union produced a one-ulp interpolation panel and was rejected by the directed test. The parent and child above use the corrected rule. Their lower chart 5 ends in exactly the same stored position, first derivative, and second derivative as all 166 complex coefficients of the first R433 circle. Outside it the actual R433 position, including the exact rational adjustment of the zero-mode terminal acceleration, is used directly.
+
+At both joins with chart 4 the single common flat-chart polynomial gives the value and both radial derivatives. The adjacent native coordinate has derivative ratio $25\sqrt 2/4$ and second radial derivative zero at the join. Hence its value, velocity, and acceleration use factors $1,25\sqrt 2/4,625/8$, respectively. All angular derivatives at the same circle agree after this change of variable. At the inner equator, the vertical value and the first horizontal derivative are zero. The vertical second derivative equals $-400/391$ times its first derivative. The original signed height then gives even horizontal and odd vertical two-jets across reflection. The exact absolute-phase action rotates all six bare charts by a common angle after shifting the material angle by its negative. The original four bumps are finally added at their fixed materials on charts 1 and 4.
+
+The directed consumer reads these seam rules as exact interval operations, including the square root in the derivative ratio. For each dyadic native panel it expands the two endpoint packets into the exact Hermite polynomial. Signed Fourier sums at 3072 angular nodes enclose the three unnormalized Gram entries and their radial derivatives. A radial mean-value enclosure uses the derivative of the difference against the original metric. At fixed radius and any extremizing Rayleigh direction the signed angular difference has degree at most 330. Bernstein's second-derivative inequality and the nearest-circle-node distance bound the full angular maximum. The parent and child each pay 295 inner, 295 flat, and 298 outer radial cells and their reflected copies. The total complementary native width is precisely 5764607523034235/2251799813685248. Directed target coefficients come from the actual R395 analytic source on each physical branch, with exact additional cuts at its branch boundaries.
+
+On a marked material disk the bare target is planar and the marked target adds the positive form $db\otimes db$. Adding the physical displacement $b e_z$ to a trial cancels this quadratic term from its error. The remaining symmetric cross term costs at most $2\sqrt{1+E_0}\,|db|$ in the bare norm. The original bump formula gives $|db|\le 2\cdot10^{-7}(4/3+6)/0.003$. The marked normalization has a greater or equal positive denominator in each direction. Applying this bound on the enclosing radial band covers every phase and all four materials. The point witnesses in the table are outside this band. The code also checks the original annulus SHA and exact full boundary array equality before adjoining the previously paid annulus.
+
+The strict separation is greater than .00532455173687. The six-chart Gram and its decrease are continuous certificates. The independent curvature samples and these certificates have distinct scopes.

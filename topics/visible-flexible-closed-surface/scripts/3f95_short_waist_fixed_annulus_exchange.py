@@ -58,7 +58,7 @@ class Cost:
         z=z.reshape(self.S.shape)
         return np.column_stack([solve_triangular(L.T,z[:,j],lower=False,check_finite=False) for j,L in enumerate(self.fac)])
 
-def subproblem(grids,c,trust,iterations,cap,count):
+def subproblem(grids,c,trust,iterations,cap,count,compact=0):
     cost=Cost(grids[0]);Grows=[];Gbase=[];Krows=[];Kmax=[];best=None
     old=np.array([g.calc(c,True)[:2] for g in grids])
     trial=c
@@ -81,12 +81,31 @@ def subproblem(grids,c,trust,iterations,cap,count):
             K=np.vstack(Krows)
             A=np.vstack((A,np.column_stack((K,np.zeros(len(K))))))
             rhs=np.r_[rhs,np.concatenate(Kmax)]
-        lp=linprog(np.r_[np.zeros(m),1.],A_ub=A,b_ub=rhs,
-                   bounds=[(-trust,trust)]*m+[(0,None)],method="highs-ipm")
+        projected = A
+        bounds=[(-trust,trust)]*m+[(0,None)]
+        Q=None
+        if compact:
+            from scipy.linalg import qr
+            # Keep all priced inequalities; only restrict the primal displacement.
+            # Give nearly active curvature rows and extremal metric rows exact representatives.
+            row_scale=np.maximum(1e-14,np.linalg.norm(A[:,:-1],axis=1))
+            normalized=A[:,:-1]/row_scale[:,None]
+            rng=np.random.default_rng(733+inner)
+            sketch=normalized.T@rng.normal(size=(len(A),compact))
+            gram_n=sum(len(x) for x in Grows)
+            gram_ids=np.argsort(rhs[:gram_n])[:12]
+            cap_ids=np.argsort(rhs[gram_n:])[:12]+gram_n
+            Q,_=qr(np.column_stack((sketch,normalized[np.r_[gram_ids,cap_ids]].T)),mode="economic")
+            projected=np.column_stack((A[:,:-1]@Q,A[:,-1]))
+            wall=np.column_stack((Q,np.zeros(m)))
+            projected=np.vstack((projected,wall,-wall));rhs=np.r_[rhs,np.full(2*m,trust)]
+            bounds=[(None,None)]*Q.shape[1]+[(0,None)]
+        lp=linprog(np.r_[np.zeros(projected.shape[1]-1),1.],A_ub=projected,b_ub=rhs,
+                   bounds=bounds,method="highs-ipm",options={"time_limit":45.})
         if not lp.success:
             print("solver",inner,lp.message,flush=True)
             break
-        d=cost.primal(lp.x[:-1])
+        d=cost.primal(lp.x[:-1] if Q is None else Q@lp.x[:-1])
         scores=[]
         for alpha in (1.,.75,.5,.375,.25,.125,.0625,.03125,.015625,.0078125):
             cs=c+alpha*d
@@ -110,6 +129,7 @@ def main():
     parser.add_argument("--prices",type=int,default=4);parser.add_argument("--steps",type=int,default=5)
     parser.add_argument("--count",type=int,default=48)
     parser.add_argument("--full-seams",action="store_true")
+    parser.add_argument("--compact",type=int,default=0)
     o=parser.parse_args()
     with np.load(o.parent,allow_pickle=False) as f:
         co=f["c"].copy();body=F.H.C.F.Outer(int(f["spans"]),co)
@@ -124,7 +144,7 @@ def main():
         grids.append(F.Grid(S,o.grid+3,o.angles+12,0.,include_ends=True))
     for j in range(o.steps):
         print("step",j+1,[g.calc(c,True) for g in grids],flush=True)
-        best=subproblem(grids,c,o.trust,o.prices,o.cap,o.count)
+        best=subproblem(grids,c,o.trust,o.prices,o.cap,o.count,o.compact)
         if best is None:break
         peak,a,c,d=best
         np.savez(o.out,c=c,src=str(src),spans=S.spans,modes=S.modes,target="R395-original-angular-mean-and-original-inner-marks")
