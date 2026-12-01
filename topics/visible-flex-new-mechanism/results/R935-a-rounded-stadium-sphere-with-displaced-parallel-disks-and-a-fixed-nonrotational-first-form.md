@@ -62,11 +62,29 @@ The support of each marked profile is strictly inside this witness circle. The s
 
 For any exact congruence the four distinct Hölder exponents force the four marked centers to match individually. Three centers are noncollinear and the fourth has a different height, so the Euclidean motion must be the identity. At $\beta=\pi$ the upper center is at $x=-3$, strictly outside the initial support $x>-(R_c+1+\delta+\rho)>-2.53$. Consequently $\delta_E>0$ for the embedded seed by compactness of rigid registration. The same argument applies to any embedded trial that preserves the four unique marks and the two prescribed disks. Away from the four centers all source and trial surfaces are $C^{2,1}$, including their joins. For the original rotating seed the registered image difference is at most $4\cdot10^{-9}$ by undoing its ambient rigid rotation and comparing the two tiny lower mark functions. The large displacement is displacement of corresponding material. Later genuinely time-dependent Cartesian deformations can change the images by more than the mark heights.
 
-The transverse width of the oval is deliberate. Consider any upper and lower hard-disk labels with horizontal positions $A=b_++v$ and $B=b_-+w$ at time zero, $|v|,|w|\le1$. Their chord at any phase is at most $\sqrt{(2+2t)^2+b^2}$, $t=|v-w|/2$. A material route consisting of a planar path from $A$ to $C(p)$, the full rim at this *same* bearing, and a planar path from $C(p)$ to $B$, has length at least
+The transverse width of the oval also gives a uniform reserve for the necessary intrinsic distance between any two points in the two different hard disks. Write their horizontal coordinates at phase zero as $A=b_++v$ and $B=b_-+w$, with $|v|,|w|\le1$, and let $t=|v-w|/2$. Their chord length at every phase of the prescribed disk motions is at most $\sqrt{(2+2t)^2+b^2}$. The lower disk carries its tiny downward profiles. If a marked point itself is used, the vertical difference is at most $b+2\cdot10^{-9}$ instead of $b$. The following uniform bound includes that increase.
+
+Let $R_0=R_c+e$ and $\ell$ be the arclength of the entire actual meridian of the rim. Then $\pi\rho\le\ell\le\pi\rho+2\delta+2h$: offsetting a convex turning curve adds $\rho$ times its total angle, and the original meridian length is at most the total variations of its horizontal and vertical components. Consider an arbitrary path in the initial material from the upper point to the lower one. Before the first visit to the lower face choose the last exit from the upper face. These two boundary points have horizontal locations $P_1,P_2$ on $C$ whose smaller polar-angle separation about the origin is $2\theta\in[0,\pi]$. Write $m=(v+w)/2$, so $|m|\le\sqrt{1-t^2}$. Each point of $C$ has norm at least $R_0$. Projection on the bisector of the two polar directions gives $|P_1+P_2|\ge2R_0\cos\theta$. The portions of the path before and after the selected crossing have total length at least
 $$
- \pi\rho+2(R_c+e)-2\sqrt{1-t^2}.
+ |A-P_1|+|B-P_2|\ \ge\ |P_1+P_2-2m|\ \ge\ 2R_0\cos\theta-2\sqrt{1-t^2}.
 $$
-Indeed the rim length is the original meridian length plus $\pi\rho$, $\lvert(v+w)/2\rvert\le\sqrt{1-t^2}$, and the two face distances together are at least $2|C(p)-(v+w)/2|$. Physical graph bumps cannot reduce a projected planar length. Since $\sqrt{(2+2t)^2+b^2}\le2+2t+b^2/4$ and $2t+2\sqrt{1-t^2}\le2\sqrt2$, the above route lower bound exceeds the largest hard chord by more than $.30$. This statement covers those one-bearing routes only. Paths moving around the rim in longitude, other material pairs, and actual reach constraints remain relevant. No pair-of-poles shortest-meridian identity was assumed.
+This remains valid if those outer portions leave a face and return. Height bumps preserve the planar projection lower bound.
+
+Write $s$ for meridional arclength and $p$ for the oval's normal bearing along the intervening rim. Its first form is
+$$
+ ds^2+\bigl(\mathcal R_C(p)+a+\rho\sin\alpha\bigr)^2dp^2 ,
+$$
+where $\mathcal R_C(p)=|C'(p)|$ and $a,\sin\alpha$ are nonnegative. Projection of the crossing onto the boundary oval therefore has angular arclength at least $2R_0\theta$, since every projected radius is at least $R_0$. The total absolute meridional variation is at least $\ell$. The triangle inequality for the integral of these two nonnegative speed components gives a crossing length at least $\sqrt{\ell^2+4R_0^2\theta^2}$. Thus the full intrinsic distance is at least the minimum of
+$$
+ F(\theta)-2\sqrt{1-t^2},\qquad
+ F(\theta)=2R_0\cos\theta+\sqrt{\ell^2+4R_0^2\theta^2}.
+$$
+In the open interval the sign of $F'$ is the sign of $\theta\cot\theta-\ell/(2R_0)$. The first term decreases from one to zero, so the minimum is at an endpoint. For the specified constants $\ell/R_0<1<(\pi^2-4)/4$, giving $F(\pi/2)\ge F(0)=2R_0+\ell$. With $\widehat b=b+2\cdot10^{-9}$, one has $\sqrt{(2+2t)^2+\widehat b^2}\le 2+2t+\widehat b^2/4$ and $2t+2\sqrt{1-t^2}\le2\sqrt2$. It follows that
+$$
+ d_g(A,B)-\max_\beta |F_\beta(A)-F_\beta(B)|
+ \ \ge\ \pi\rho+2R_0-2-\widehat b^2/4-2\sqrt2\ >\ .30 .
+$$
+This establishes the indicated upper-versus-lower hard-point distance budget for the actual nonrotational initial material, including paths that change longitude or pass through marked portions. It leaves the rest of the isometric embedding and reach requirements to the full construction.
 
 ## One fixed tensor and a genuine time-dependent annulus
 

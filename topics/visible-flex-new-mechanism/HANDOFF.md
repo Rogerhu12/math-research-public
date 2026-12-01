@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-01 00:42:16 UTC / 28318b66d05edc8310b5324c59ac4297510b1d44**。
 私库最近实际终端 pull 为 **2026-12-01 00:42:17 UTC / a9bb58769d2f88eadaf65d195888e63a1920a0c0**；QUEUE保持本会话进行中。
 
-已读根README blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。18:48实际pull发现题README旧ac6f84d…变新54ea719…，run46488219258当次未推；只读差异，在main **bab2749ddce1c77d4c3367fcbec511e38628d294**读引用定义文件。d08fc8360c8fcdb68fb8cccf694f6098922a1074是当次未推rebase HEAD。作者标12-01但已生效，立即遵守。原reach改.1D差异已于77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过。
+已读根README blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。18:48实际pull发现题README旧ac6f84d…变新54ea719…，run46488219258当次未推；只读差异，在main **bab2749ddce1c77d4c3367fcbec511e38628d294**读引用定义文件。作者标12-01但已生效，立即遵守。原reach改.1D差异已于77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过。
 
 每次实际部分克隆/pull的全部重试轮检查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push，非快进循环pull --rebase/push，不force；API仅暂存，Actions publisher保真实CLI receipt。私库同轮实际pull，QUEUE保持本会话进行中。
 
@@ -31,7 +31,7 @@ H40 run46538497875/官档15434139742/15547589764ns，1/4/16双极均无反转，
 
 [H41正交盘](results/R935-a-thick-rounded-sphere-with-perpendicular-planar-material-disks.md)母全reach≥.30/D0<2.669/材比>.3/δE>0，零种η>.6、指定邻域η>51/1301。实际9/run46542664987/官档15436957760/28577774684ns，35种均未选、6共设+3固定，g0643708a…90e6a；独η1.638397/κτ1.107806/球+1.54e−10/材比≥.328216，短路1.96238对双弦4.44866。旧同g/小邻域未解，不改名新大形。
 
-[H43错位平行盘完整球面](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)：两盘半径1、中心差2、全厚外平行圆角及四C²标；全reach>.509/D0<5.06/δmat>1.54>.3D0/δE>0。母像差≤4e−9明确，完整共同g仍缺。单方位短路有余量不等全路已合格。
+[H43错位平行盘完整球面](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)：两盘半径1、中心差2、全厚外平行圆角及四C²标；全reach>.509/D0<5.06/δmat>1.54>.3D0/δE>0。母像差≤4e−9明确，完整共同g仍缺。所有跨两硬盘标对的初g真内距超过全相最大弦>.30（任绕路），只过此必要预算。
 
 六源map503e02a9：固定真实F0全二维非旋转第一型，不取平均、不继承f2ee/H41。5个非零opening种、672独立全时XYZ列、完整两帽/四标保留，三Gram/曲率/两号球/真初D/共享弦同算；零种仅测。实际几何试τ=.506，独41×71/17相，全数值余费覆盖控制，仅扣I/O。首真返回待接，几何母不冒同g解。
 
@@ -43,11 +43,11 @@ run46540549682/官档15436367946/记录618782205412ns，5/3候选各0；首动�
 
 后继三源map307639：真正R₂(t²v)R₁(tu)Rold(t)，第二场在已有限转后重解，不交换轴；全Green材矩/极点去奇异，两cubature只有限比较。实际三个Poisson位置及完整curl/div/三Gram、八旧网+新256×29同查；整体独占费扣I/O。已证[Hodge强残差与§5全有限R矩](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)，弱解/有限积分不授sup。全g/reach/幅仍开。
 
-## R940C：同原g的C24、真零法力返与两真连接
+## R940C：原显式参照g与真零法力返回
 
-[法力真0返](notes/2026-12-01-r940c-closed-normal-force-return-on-the-retained-twenty-four-update-sphere.md)run46532535492/官档15435794896，00:07:01自然完整；独184×23 η.12368102/κτ1.0915123，phase104近标负球亏.0002640398；材料有限下/上.51913145/.52679544、Dsample9.81863739。已记独占3964074307107ns，首次径求积未单计、额外时间未知；不报全费已齐。原C24和独C10等真源/费保notes。
+[法力真0](notes/2026-12-01-r940c-closed-normal-force-return-on-the-retained-twenty-four-update-sphere.md)run46532535492/官档15435794896/记录3964074307107ns，首次径求积额外费未知；不补零。独184×23 η.12368102/κτ1.0915123，phase104负球亏.0002640398，有限材下/上.51913145/.52679544、Dsample9.81863739。原C24/独C10真源沿notes。
 
-5件接此真父/同g：原g与已知圆图γ两套真Δ、迹与两切力的完整二次J，五/28同材弦及实际两手性/曲率/双球同体；六旧网与新200×25/旧峰伙伴邻域。近Gauss值只选局部场，不冒真同纤维。新入口整体独占余项含小混合、扣检查点I/O；强残差全连续sup尚未得，完整g/reach/幅仍开。
+四后继源从此真父：原g/圆图γ双连接真实Δ、迹和切力全二次J、五/28双端材弦，六旧网+200×25及旧峰伙伴同体；近Gauss值不冒真同纤维。整体独占余费扣I/O。原g固定但实际F0可动，须重新读初D/两端；强sup/全g/reach/幅仍开。
 
 ## R938：同强初g与整转平移两条实际全XYZ
 
