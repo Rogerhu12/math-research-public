@@ -568,3 +568,5 @@
 - [H106附近三个完整四阶弯曲jet](results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md)：一条共同新解析母线、三个不同冻结g，完整全局range与短载真像差；宏有限族仍开。
 
 - [B1两实际自由端与独立大像差](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md)：宽分支严材>1.42D、整像>1.07D，但原g误差巨大。
+
+- [强初g两刚芯及真实过渡领](scripts/r938_change_the_compact_initial_shape_and_the_transition_collars_after_the_zero_joint_step.py)：真0父的完整后继，严格芯守卫及每候选实际g/两端/全伙伴。

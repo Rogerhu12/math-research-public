@@ -80,6 +80,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B1新两端实返](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md)：46739532659/15541932464，新3237758771524ns，2构造/0接受。宽真体在自身全D上严材>1.42、独立整像>1.07，η2014.10；bestη2583.42。D_U/10半径的κ/球值不能单独排除真reach；metric已不合。完整真两体及原变pole真1分列，后继同原g续进。
 
+- [强真0后两刚芯](scripts/r938_change_the_compact_initial_shape_and_the_transition_collars_after_the_zero_joint_step.py)：五源5ba2b65e接官15537467124真实0/110/22；每候选用真F0的唯一g，全时两芯proper刚姿/零二形，严格unit窗口与非退化初三角每次实改重验。全部sixjet、两GL双序近弦/远伙伴、宽端真实逆像与整初凸包/两幅仍完整测试；新源未有科学返回。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

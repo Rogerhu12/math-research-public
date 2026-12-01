@@ -546,3 +546,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 <!-- reviewed-publication-key: r940b1-two-actual-absolute-endpoints-and-a-large-certified-unlabelled-image -->
 
 root已独读全文bb432646、原job142972540976在21:30:37.974的最终JSON及官方artifact/run元数据：run46739532659、head16171ffadca0e9338c5f8c77f5b013a593bcdda4，官15541932464/387437B/SHA25602b4cce381c0afd834e2130f9468369df3d810930bf62f995ee41756ecbe89b4，新3237758771524ns。两独立绝对端构造而相对父接受0；best b0_material_control_samples η2583.4184228、κD_U/10=952.0727947、球/D_U²=.0099999433、材下.0221568、像下0。独宽b1_direct_fit_both_endpoint_shapes_1.0 η2014.1016138、κD_U/10=8673214.6536、球/D_U²=.0099999973、严材1.4223387126、独像1.0727759235。严格两幅是当前真初端全直径证书，非样本D或换标签；曲率/球用了保守D_U半径仅当前充分门未过，不能单独排真实reach。原变量极真1及2422250914522ns/其独宽完整另保，未拼接不同父结论。
+
+
+## 2026-12-01 — 强初g真0后的两真实全时刚芯及过渡领入口
+
+<!-- reviewed-publication-key: r938-two-genuine-whole-time-rigid-cores-and-the-actual-transition-collars -->
+
+finalfive 5ba2b65e9ce481f0fe4492d5142c8e818ac22fce由finite_angle_restore完成唯一全文与所需依赖审查；root已读完整最终cfg非旧hash表字段及WF、查全部112绑定路径确实checkout，真joint15537467124/210295B/e1b588dc…/629445832811ns和physical.21新pair准确。旧空curvature_at_ends已改为新两物理端真正量测后baseline；两饱和中心、非零三角面积与Jac及锁标window守卫由每次初形变化后重验。每trial冻结proper刚姿，传播真初/当前全六jet，广义谱导含−λδG0；GL4与GL8、两个物理顺序的U/F/B完整保留。独宽端native tips用实际逆像和真误差回扣，整初凸包D及两O3材料锁独立重证。旧25+1maps和真7/原fee完整保，不以新表示hash作物理进展。当前只是新完整计算入口，未宣称全时g或厚度已达。
