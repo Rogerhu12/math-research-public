@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import inspect
 from pathlib import Path
 import sys
 from types import SimpleNamespace
@@ -72,10 +73,31 @@ def run(C, mean, near, physical_geometry, ceiling, retained_step, start_path):
         if not np.array_equal(z["c"],c):
             raise ValueError("literal parent required, without prolongation")
         rate = float(z["basis_rotation_rate"])
-    initial = F.local("3f95_r262_freeze_initial_first_form").FrozenInitialForm.from_archive(s,o.warm,C.B)
-    family = F.Family(s,c.copy(),C.B,initial,rate)
+    family = F.load_family(CFG.period_native_factory,o.warm,o.shoulder,o.parent,
+                           *CFG.period_native_inputs)
     if family.physical != old["physical"]:
-        raise ValueError("complete physical family differs from the true differential")
+        raise ValueError("original factory physical identity differs from the true differential")
+    other = family.space
+    left_identity,right_identity = dict(s.identity()),dict(other.identity())
+    # The solver's subclass only adds this search-constraint provenance tag;
+    # it changes no physical coordinates. Keep and verify it separately.
+    guard_key = "discovery_own_curvature_branch_source"
+    guard_source = digest(CFG.physical_solver_source/"3f95_root_discovery_own_initial_branch.py")
+    if left_identity.pop(guard_key,None)!=guard_source or guard_key in right_identity:
+        raise ValueError("unregistered actual initial curvature-branch guard")
+    with np.load(o.warm,allow_pickle=False) as archive:
+        if str(archive[guard_key])!=guard_source:
+            raise ValueError("parent's original curvature guard has changed")
+    if left_identity!=right_identity or s.shape!=other.shape or s.parent.physical!=other.parent.physical:
+        raise ValueError("period and complete-metric physical coordinate spaces differ")
+    if not np.array_equal(c,family.controls) or rate!=family.rate or not np.array_equal(s.m.bs,other.m.bs):
+        raise ValueError("period and complete-metric controls, phase rotation or material knots differ")
+    for left,right in ((s.factors,other.factors),(s.time,other.time),
+                       (C.B.angular,family.basis.angular)):
+        if inspect.getsource(left)!=inspect.getsource(right):
+            raise ValueError("period and complete-metric basis implementation differs")
+    if not np.array_equal(C.B.JET,family.basis.JET):
+        raise ValueError("different material derivative ordering")
     rule = period.Rule(old["radial"],old["angles"],old["degree"],old["quadrature"])
     if CFG.period_checkpoint:
         residual.CHECKPOINT = CFG.period_checkpoint
@@ -190,6 +212,8 @@ def main():
     for key in ("period-linearization","period-adjoint-module","period-energy-module",
                 "period-residual-module","frozen-family-module"):
         p.add_argument("--"+key,type=Path,required=True)
+    p.add_argument("--period-native-factory",type=Path,required=True)
+    p.add_argument("--period-native-inputs",type=Path,nargs="+",required=True)
     p.add_argument("--period-checkpoint",type=Path)
     p.add_argument("--period-shift-rate",type=float,required=True)
     p.add_argument("--period-riesz-cutoff",type=float,default=1e-12)
