@@ -95,3 +95,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。 [完整证明](results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md)。
 
 已证明：第三真d-Kummer类在q的奇异值是−M₂的归约，保该类可非零；与固定P/Q全局互反给ord(T̄)_odd·|〈P̄,Q̄〉|_odd | (q+1)/4。双独立点的高度计数使相对密度一q有ord(T̄)≪√q logq；没有给该指定点阶的下界。 [完整证明](results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md)。
+
+已证明：实际137分点nilpotent Weil符号恢复原属标；整Frob同源类含全部奇导子及两32旗，其完整一次迹等于最大order原迹乘显式Hecke因子。每p、n=p^k有≫p^(n/2)不同F=1包，因子严格1且[p]阶恰n；原完整非零仍待。 [完整证明](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)。

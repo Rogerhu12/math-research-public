@@ -8,15 +8,15 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB，逐字正常分卷。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-两本地库在 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none、单main、cone+sparse-index，depth128/1024。共享盘满时用同一公开terminal-publication工作流真clone/pull/commit/push；API仅小请求及状态核查，不冒称pull。run46556553925六篇、46557618125八篇成功；46559782118推前六后H大小中止，46559956392于02:18:29补最后p²辛平面026ae605。02:27两本地真pull均恢复成功，四README未变。不同稿全保留，只清逐字同可重建副本。
+两本地库在 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index，depth128/1024。执行端恢复时02:39已逐推84篇至ec0ec981，随后再次离线；原公开终端run46565603785于03:03:37逐推完整Hilbert判据、二阶整差、第三惯性界，最后eb067a84。此前各run及失败后成功重推全保旧档。API仅小请求及状态核查，不冒称pull；正文仍真实终端两库pull并逐条commit/push。只清逐字同可重建副本，所有不同稿保留。
 
 [本次压缩前全文及全部旧档链](HANDOFF-before-native-divided-complete-split-reading-20261201.md)。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保全部已证和未闭门；不得重做或把归档算解决。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 03:03:35 UTC，main 13d656de91c92ecfbfc8e3943f83178702df7883。
-私库：2026-12-01 03:03:35 UTC，main 79079317d9a9fc695f2a8dff79cbfcdf9fbc1ed8。
+公开：2026-12-01 03:10:01 UTC，main c6306a11add4b7d50708c8b20ae75c67b1096e39。
+私库：2026-12-01 03:10:01 UTC，main 5dcdab0b6d5baa405a76af9ddb69c59c8f558024。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -52,3 +52,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 [e137-integral-laplacian-whole-ray](results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md)：cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。
 
 [e137-third-tame-inertia-order-bound](results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md)：第三真d-Kummer类在q的奇异值是−M₂的归约，保该类可非零；与固定P/Q全局互反给ord(T̄)_odd·|〈P̄,Q̄〉|_odd | (q+1)/4。双独立点的高度计数使相对密度一q有ord(T̄)≪√q logq；没有给该指定点阶的下界。
+
+[full-frobenius-isogeny-class-original-genus](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)：实际137分点nilpotent Weil符号恢复原属标；整Frob同源类含全部奇导子及两32旗，其完整一次迹等于最大order原迹乘显式Hecke因子。每p、n=p^k有≫p^(n/2)不同F=1包，因子严格1且[p]阶恰n；原完整非零仍待。
