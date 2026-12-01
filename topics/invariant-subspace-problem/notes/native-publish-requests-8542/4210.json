@@ -1,0 +1,32 @@
+{
+  "number": 4210,
+  "message": "isp: exclude the entire original curvature-zero polarization-zero face and pay chi only on p-zero (4210)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-entire-pzero-chi-zero-exclusion-4210-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-entire-pzero-chi-zero-exclusion-4210-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4210整p0/χraw0普通排除，χ仅全p0付；真N4位置续，未称p0闭。4208全m0八源纯基三二次/H/A18/B18与free4只必要，ν全m0、旧X0单位不迁。4209 strictsum2真D(H4)/D(H3E1)，Φ2、全P与同θ的H/四mean保全尺度/nil，续实相容。4201整JΦ闭；旧闭支/冻尾全保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4207同源九原S12及八父行已完整返回，原χraw0闭合汇合中。**",
+      "**4210整个原p0/χraw0面已普通排除，仅在整个p0图新付χ。** [完整原闭合](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)证明1∈(I311,p,χraw)，χraw=BN(T0,ε)/(κδ)为真实未除二极化。4207 run46592651867/job142454028752同源全九S12及八父行返，51核/gcd1/证635181B/SHA1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc；固定目标不改，后七目标乘子0仍全部原行核。八父分母实际整除S0^6，以六项几何和回普通乘子；S_old=S0 numDstar的每因子/真实P2及κδ²付款全保，十二项固定身份回1。4202两实际A的CRT、真N3/全mean/恢复及支持inverse实际父式逐项保；4188 q0旧证下降全p0，B/C∞及nil/真实尺度不丢。Gram乘σ时χ乘σ、合法ε新坐标下χ不变。首次4206空stdin0.064064946s/1无数学返回永保，4207只补stdin同字节首次有参数数学1.567829664s/0，累计1.631894610s；成功不播。停止χraw0后继，继续χ开图真N4与实际位置；未称整个p0、311或ISP完成。"
+    ]
+  ],
+  "indexEntry": "- **311整个曲率零图之真实极化零面普通排除及χ单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)。已证明1∈(I311,p,χraw)：同源全九S12/八父行实际返回，六项分母回填、真实支持/numDstar单位、十二项恒等式及q0下降完整接回原物理图。仅全p0新付χ，保全部nil/∞/尺度；不称p0或一般311为空。",
+  "logLines": [
+    "4210整原p0/χraw0普通闭合正文canonical 03416df27746baeb03ce999e26dbb28aa8c796fc，12124B/363/SHA28d2ef25d81337fcbaf82e56f21955b5b8b77399b21e8f2d33bed3f1a48e89a8；原作者c846ab8e50adce311eaca0aaef3173117414d162仅两处display分隔符加$，数学不变。root全读363并手核普通分母回填、numDstar实际付款、12几何和、q0下降和χ尺度，未重播程序。",
+    "完整回执61b4f1db2e2cb90075146091a68de90d7ceb3919：4207 run46592651867/job142454028752，全九raw度12/5/15/17/13/15/8/9/11、分母0/6/15/17/13/15/8/9/11，gcd1；S_old度27，唯一S12度324，51核/solverDiv21/sourceRemainder27，两terminal flags true。原后七Vi0仍九行全部构造、整除和父回核；W12=K12(κE2+bEB+cEC−4Γ)明确回八父。635181B系数只RAM，SHA1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc。",
+    "八父每实际分母dj|S0^6：乘已付e0^6 ajQj与(1−S0e0)六项几何和，保完整4202/4206各操作数及原P/N/mean/逆误差。Dstar=nD/dD的nD只从实际Dphys=κδ²及原P2付；eS由全旧支持/该nD父式组成，1=eS^12·T_orig+(1−S_old eS)Σ0..11(S_old eS)^j。4188完整p=q0证清所有q分母后返全p0的1∈(I,p,χraw)，两A CRT/∞/nil/germ/尺度全保；χ只p0单位，不外推。",
+    "首次4206空stdinexit1/stdout0准确保607055回执；只修启动器传同source/JSON，第二进程首次有参数数学1.567829664s，累计1.631894610s<120，不称唯一进程、不更改数学目标或算法。4209已推main7cc649e09ce7ce1234ab3234a49e4dffa9240478/06:48:44.124774，run46593323555/job142456249118，actualpull/read56b1b98b59777a87593f6420514871094133339c/06:48:41.136334规则无差。停止χ0已闭后继，续一般p0真N4/位置、全m0八真cubic及strictsum2原P/H/mean；ISP未完。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md",
+      "blob": "03416df27746baeb03ce999e26dbb28aa8c796fc",
+      "sha256": "28d2ef25d81337fcbaf82e56f21955b5b8b77399b21e8f2d33bed3f1a48e89a8"
+    }
+  ]
+}

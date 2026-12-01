@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-two-true-polar-charts-4209-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-entire-pzero-chi-zero-exclusion-4210-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -54,7 +54,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4180与4188：整个p=q=0已普通排除，q只在整个p0上付单位。** [4180完整低源付款与首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)给m/V/L、I+(p,q)=I+(p,δ)和首行零，保全P2/T1²/pqs射影cover。新[4188真P5与首jet对偶N完整普通1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)不用未刊915的新A/a/ell逆：p/q真实两chart普通恢复A0/∞，两个simple∞整面排除后sum x+y=S。原s/P2付J2/d2，完整Psc保首jet平方e1²；T6三次差商只用3V与有限逆，不选根/不倒ρ2。P3付alpha差，P5给ρ2d2²Hpos=U+原误差且U旧单位；实际hε含σγλ全部因子，完整BN(ε,Z)保κ(m−F)，真N4/N5与原K逆给Npos=0。Hpos=64Npos或−10Npos，明确终端(42)普通1，原q/均值/全nil和射影拼回均保。原物理A1不置0，未使用高系数不删除。一般p0只余q开图，仍未闭。
 
-**4207同源九原S12及八父行已完整返回，原χraw0闭合汇合中。** [完整小回执](notes/2026-12-01-unit311-chi-zero-nine-original-S12-complete-return-8542.json)及[已证原返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md)：run46592651867/job142454028752，1.567829664s/0/RSS23156KiB/stderr0，51核；九行全部构造/整除，gcd1，唯一S_old^12度324及八父行flags全true，证635181B/SHA1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc仅RAM。4206首次空stdin0.064064946s/1/无行返回准确保；只修启动器input=固定JSON，源/参数/九序/算法均不变，两进程总1.631894610s<120s。后七Euclid目标乘子为0仍全部核原行，不按gcd1跳过。4202物理CRT/原N3/mean/支持逆及4206八父行、12几何和与4188 q0下降接整χraw0；不宣p0或311排空，不重播成功源。
+**4210整个原p0/χraw0面已普通排除，仅在整个p0图新付χ。** [完整原闭合](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)证明1∈(I311,p,χraw)，χraw=BN(T0,ε)/(κδ)为真实未除二极化。4207 run46592651867/job142454028752同源全九S12及八父行返，51核/gcd1/证635181B/SHA1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc；固定目标不改，后七目标乘子0仍全部原行核。八父分母实际整除S0^6，以六项几何和回普通乘子；S_old=S0 numDstar的每因子/真实P2及κδ²付款全保，十二项固定身份回1。4202两实际A的CRT、真N3/全mean/恢复及支持inverse实际父式逐项保；4188 q0旧证下降全p0，B/C∞及nil/真实尺度不丢。Gram乘σ时χ乘σ、合法ε新坐标下χ不变。首次4206空stdin0.064064946s/1无数学返回永保，4207只补stdin同字节首次有参数数学1.567829664s/0，累计1.631894610s；成功不播。停止χraw0后继，继续χ开图真N4与实际位置；未称整个p0、311或ISP完成。
 
 **4184/4185整个p0 q开图J零面已闭，J单位来源保留。** [七真源原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整六低/N2/P2恢复、整φ=4m²+m+2及七raw QQ[m,F]全原返回；唯一run46575238405/job142395958600 0.214445107s/0、gcd1/F4成员。源ad16ddb/输入e7b516/62831B RAM哈希及全部原费用保[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)与本次完整快照，成功不播。F=J0/J可用，只p0，不称一般311闭。
 
