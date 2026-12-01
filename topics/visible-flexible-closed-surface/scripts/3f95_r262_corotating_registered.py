@@ -17,6 +17,9 @@ def main():
     adapter=load('3f95_r262_corotating_spacetime')
     checks=load('3f95_r262_corotating_spacetime_fixture')
     require_fixture='--physical-fixture' in sys.argv
+    grouped='--grouped-normal' in sys.argv
+    if grouped:
+        sys.argv.remove('--grouped-normal')
     original=driver.module
     runtime={}
     def module(name):
@@ -27,7 +30,10 @@ def main():
             runtime['normal']=value
         elif name=='3f95_root_complete_spacetime_time_sliced_grid':
             C,N=runtime['contacts'],runtime['normal']
+            world_class=N.CompleteNormal
             adapter.install(C,N,value)
+            if grouped:
+                load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture)
             if require_fixture:
                 underlying=C.Contacts
                 class WithPhysicalCheck(underlying):
