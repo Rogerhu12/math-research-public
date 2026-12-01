@@ -1,0 +1,29 @@
+{
+  "number": 4257,
+  "message": "ISP prove full curvature-zero BC position recovery, actual second-position dependency and monic-two weight base",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4257一般311整p0真BC恢复a为纯位置式，R2C普通属(Qpair,Rell)，P0化首一t²；其商上全25原行/实际N3保，1−2a未付。4255整𝒟0的V/Xi共同零面闭，单面/高源续，4253条件Phi及4251纯A h²保。4256 strictsum2准确J0=0付k/同Gram(t,f)/首一f4，J0开图及原28/K/尺度续；4252全层a1²及固定τ纤维≤34992保。其余图/算子桥开，成功/冻尾不播。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4254一般311整个准确p=0",
+      "**4257一般311整个准确p=0已得BC纯位置权恢复、真实R2C依赖与首一t二次底环；全原相容仍开。** [完整692行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-actual-BC-weight-recovery-second-position-redundancy-and-global-monic-two-base.md)在4254同尺度模型，实际K配对及五列cof的固定多项式身份保全Qpair费用，真BC行等价于a=apos(s,π)；全Schur/cof有限差显示R2C普通属于(Qpair,Rell)，不反1+ε/δ，不丢nil。原P0以旧单位a+m−1化Qt=t²−(3m−1)t+m(m−1)(2m−1)/(apos+m−1)，两权b/c及原V的Qt差全返。初始B[t]/Qt自由2，保所有原t相关局部化，不称全原物理商自由；Norm(V0)=m²(2m−1)(1−2apos)/4保未付1−2apos边界。Qt商上的25条=原七低+Qpair+P3–P13十一+N3–N8六，原全P16/N11/五mean双向保；实际N3的对称位置式H3和全部有限差接4212(11)(12)，不以必要式代替其余高源。4254有序δ/x/y恢复和4247整五Gram/Phi继续有效，x/y/π可零，两实际A分量及原尺度/∞/支撑/nil保。4233两A全20/S81唯一失败尾、4215七源尾与所有成功输入继续冻结，不换算法/预算/次序重播。继续这套全25的共同相容及未付a-half整面。"
+    ]
+  ],
+  "indexEntry": "- **4257. 已证明：一般311整p0真BC权恢复、完整二阶位置依赖与首一t二次。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-actual-BC-weight-recovery-second-position-redundancy-and-global-monic-two-base.md)：真BC及cof多项式恒等恢复a=apos；完整Schur差给R2C∈(Qpair,Rell)。P0生成首一Qt且全部权/位置/nil差保，Qt商上全25原源；实际N3对称式保原父费用。初始自由2不迁物理局部化，1−2a边界仍保，0数学执行。",
+  "logLines": [
+    "4257完整692行登记；实际K的BC配对/固定五Gram身份保全Qpair误差，恢复a为纯位置式。完整Schur/cof差给R2C普通属于(Qpair,Rell)，没有nil删除或新分母头。",
+    "原P0在旧a+m−1单位上给首一Qt；b/c/a/V全部Qt费用以及t、t−m、L旧逆完整返回。初始自由2保原局部化，V的norm保1−2a未付边界，不称整图有限或空。",
+    "Qt商上的全25=七低+Qpair+十一高P+六高N；完整N3对称位置源及4212(11)(12)旧单位乘子/全部低费用已核，原全P16/N11/五mean/尺度/两A/∞双向保。0程序/FIRST，不触原冻结或成功输入。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-actual-BC-weight-recovery-second-position-redundancy-and-global-monic-two-base.md",
+      "blob": "2ef6d48fbba33cdc1417dabdd179504e6e905bd1",
+      "sha256": "8deae62eb7634ed52b0e5588637a8cdcc7a41cd42c6589c6bad1ded4716e8788"
+    }
+  ]
+}

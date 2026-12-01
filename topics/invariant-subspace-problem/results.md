@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4257. 已证明：一般311整p0真BC权恢复、完整二阶位置依赖与首一t二次。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-actual-BC-weight-recovery-second-position-redundancy-and-global-monic-two-base.md)：真BC及cof多项式恒等恢复a=apos；完整Schur差给R2C∈(Qpair,Rell)。P0生成首一Qt且全部权/位置/nil差保，Qt商上全25原源；实际N3对称式保原父费用。初始自由2不迁物理局部化，1−2a边界仍保，0数学执行。
+
 - **4256. 已证明：strictsum2共同RNC头零层之准确J0=0面，真边头k普通单位与首一f四次。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-edge-head-unit-and-monic-four-Gram-ratio-input.md)：两polar原理想付Ji/δ，真实i节点H及i mean直接付k，六条同Gram边在(t,f)恢复；完整P/H/四mean给F3/G4，用最高系数的1863恒等式合成真首一f4。全部原费用/两根/nil/K/28/尺度保，J0开图及余相容继续，0执行。
 
 - **4255. 已证明：整个𝒟0上V与Xi共同零面的完整ordinary排除。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-joint-moment-and-cross-head-zero-true-mean-ordinary-exclusion.md)：真N2及P0/E0/N0/P2给非循环单位链和一参数恢复，实际weighted mean/EB+EC保所有odd²及有限差，三次K3和八次H8以固定11列Sylvester/adj返回原1。只付(V,Xi)理想，单面条件逆不迁全图；全部δ²厚度保，0数学执行。
