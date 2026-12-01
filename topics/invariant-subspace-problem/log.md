@@ -255,3 +255,9 @@
 - 全BG收缩、r4最高恒等、R/S两个齐次四次及primitive全∞反向全核；固定Kinv00项付trace常数−1/64、九基和完整ET/ER/Xi/ΔC/E费用。原Crem六对角手核trace，四det1、六pivot−2/末行双负给固定D9=5mod7；旧D10为九minor线性组合，普通adj保全nil。
 - 真实CW nw六整列lambda=2mγw²Dw及独立m/primitive选择误差全核；只辅助系数归一得16×9、增广minor全原尾，实际CW定义保时才双向，原P16/Ew/同m/K/尺度继续。open原63474B完整归档，再压rankH4历史与R271/Haar重复接口为约26KB；保每个开放/冻结范围与精确来源链，特别P_K∞保E∞仍开，省略不关闭。
 - 4159首push非快进后立即真实pull --rebase，再核两README未变、第二次成功d550cb5458133377b8522b882a9ce0eef50ab895于00:22:04.665331；两实际pull分别2820dc904007d9bfb529653ff010931f19b788c9/00:21:59.103081和3055df19ac48ddc70ecdee11d44986b7390130d7/00:22:02.126642，均入回执/H。私库执行环境缺口仍如H；新N/rest及整Ψ全P2/ξ稿在审/续，无新FIRST。
+
+2026-12-01 08:34 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4161 canonicald0c6ddf6ea46ab0af6168f4e5d270da91e4fab21，21209B/766换行，SHA256dea0a4106ed9f340b8eaad13bf9b7bbe6d974882e4ad9316f56c4ffa3a07fe7b。root和geometry各全766独审，定点回631§2–4.1/a5be§4、此前351整审，0程序/import/AST/pilot，未改稿。
+- 完整J三矩/HB/γ/θ及真实g/s/d误差、N(e)/eY/eW、Bnode N(g)−P(g)/2的rho倍率、C1/C2整Φ与r3/r23→NX/NW逐式手核；六N对ϑ一次。完整A重排因子2/首列、原dual μkernel=0/Euler误差给三一次L，(42)全原返回不添自由零对角。
+- 全4块D/真实度量、D²kernel含2djet项、B主mean字面0与三mean二次及(46)全部乘积/逆/表差独核；只原x及旧基/度量单位，无新头反演。保同ϑ六行、实际K/列/A²/原P/N/Ew/相位/q36/尺度/∞/nil，必要表不冒物理解或空性。
+- 4160真push13531e599fbbf29a97658523ad9f683a7eec6e84于12-01 00:29:22.096580，真pull/readed5469b86e94f16276a31b495a278a55a26f7d13于00:29:18.549431，两README未变；open26087B、旧全文已档。00:32:17本次exec仍无环境，私库实际pull缺口准确保H；全ΨP2/ξ和真P16后继续，无新FIRST。

@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211整marked三次零面／真实rest的完整N与原六低行** — [R150-appendix-unit211-marked-cubic-entire-zero-real-rest-six-N-coefficients-three-diagonal-linear-and-three-mean-quadratic-sources.md](results/R150-appendix-unit211-marked-cubic-entire-zero-real-rest-six-N-coefficients-three-diagonal-linear-and-three-mean-quadratic-sources.md)。六N系数及全部实际误差恢复同参数ϑ的一次算子；真实dual零对角三一次、剩余原mean三二次保同K/相位/幂零与双向普通来源，未知头不反。
+
 - **四约化单位点与孤立零点／无迹九元、全无穷mean与真实零点六列** — [R150-appendix-essential-four-unit-four-reduced-points-trace-free-nine-coordinate-global-means-and-actual-zero-column-position-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-trace-free-nine-coordinate-global-means-and-actual-zero-column-position-model.md)。原trace与两个齐次四次给全部mean的ordinary逆，非零九次位置子式、真零列及16×9仿射原接口保全定义误差，不宣位置有限或空。
 
 - **311等基边另一奇因子／两个simple-mean的D头共同零面排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-two-simple-mean-D-heads-common-zero-original-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-two-simple-mean-D-heads-common-zero-original-exclusion.md)。真实C行的完整P/mean给5次与8次普通常数证，带全恢复误差及真实交换/幂零拼合；只付两张头开覆盖，不付单头或整图空性。
