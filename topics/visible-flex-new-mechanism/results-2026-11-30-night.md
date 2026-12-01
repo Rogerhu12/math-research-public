@@ -242,3 +242,5 @@
 - [A quantitative whole-eigenspace test separating material displacement from image congruence](results/R938-a-quantitative-spectral-test-separating-material-displacement-from-congruence-of-whole-images.md)：同g两完整厚嵌入若Hausdorff近，经最近投影给真双Lipschitz材料对应；各完整Laplace重特征空间的弱能量残差和外谱隙控制O(m)块，球平均L²→sup保所有材料关系。对所有未排块姿的材料对cover求同一刚体上包B，则实际端材下>ε+B能证δE>ε。谱隙本身不够，须真g的谱/梯度/球面积全证及全部对称候选，当前各分支没有这些数值背书。
 
 - [隐式材料球的应变、曲率与有序法球](results/R938-whole-material-strain-curvature-and-ordered-normal-balls-on-an-implicit-sphere.md)：允许ambient导数奇异的切面PSD测试、跨图近弦的准确消项及真正level残差。
+
+- [任意初球面在指定三次相容宽处的真实面积排除](results/R935-actual-initial-area-exclusion-at-the-cubic-compatible-twofold-width.md)：64有理格严格反向，初相三分量容差安全转ηop=2e−6，其他机制继续开放。
