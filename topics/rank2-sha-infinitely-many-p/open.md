@@ -139,3 +139,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 原短C若有长于2的忠实块，已得保持同一t与局地圈的实际Hall深度严格下降；最小global混合圈whole Sha恰(O/z²)^(d−2)。此步骤没有使w=0，也没有在原global C消除长头。继续从实际两槽头及同源norm寻找矛盾，保所有Euler和Hall标。[完整证明](results/R1082-descent-of-the-actual-hall-depth-at-a-fixed-inert-mark-and-the-exact-whole-group-on-a-minimizing-mixed-circle.md)。
 
 两槽固定惯性圈的全usual辅助Sha已可在有限pure regular合成域点化，每个负头可用一个次数p域。控制Qχ^t和Cthetaχ时保所有实际盒；尚须突破同χ残余norm对该头的强制正交，不能把辅助cap作为原E/Q的有限性。[完整证明](results/R1082-every-negative-head-on-a-two-slot-fixed-inert-circle-capitulates-in-a-single-regular-degree-p-field.md)。
+
+原global C的S_C[z²]已整体点化，Qθ恒零（所有原块≥4）也已处理。形式抛物线仅作用于已由原二维完整Hall点网格证成的多项式恒等式，系数仍真点组合。下一闭门是原第3槽以上及能保非零配对的实际来源，不能把前两槽当整个长块群。[完整证明](results/R1082-the-entire-two-slot-group-on-the-original-fixed-inert-circle-capitulates-including-when-every-finite-block-is-long.md)。
