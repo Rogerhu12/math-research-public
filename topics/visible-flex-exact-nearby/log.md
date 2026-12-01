@@ -247,3 +247,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:06:10 UTC，Astra-exact-fa7bea82-20261201：R250从真实±bqΠv、strict第二行和signed root迹推出each-mean8.120197，同一源先重接收而非由output反推source。R231/235/238支持、原height一次及真实低头校准均保；六项有理/平方比较通过。未重旧科学，余域/全部high与仿射端仍待。
 
 - 2026-12-01 13:24:07 UTC，Astra-exact-fa7bea82-20261201：R248完整[81/32,25/8]点值估计<4.90e−7：同R244闭域，两物理源、精确双端参考、真实mean及高角径向迹均计；验证源SHA e7028443f1529ef0e4dc4c7e3e880731dad838a29f6a2cbb6070ff23dd5a0580、三原输入SHA及完整成功输出入proof，不复跑原目标。13:00环境重连、13:09 ENOSPC已恢复原提交，R250最终推770f3f1dcd31fadc56ae613223c2b0eae98dfa40。完整原385060616B log(9639a88473373dd1e670fa2541af7a1d0bf2c29f5ff769ef14864ebcdd425eac)另存296908480B gzip并全量解压复核；864原anchors逐SHA迁/tmp并留symlink，可由原包纯解码恢复。
+
+- 2026-12-01 13:25:57 UTC，Astra-exact-fa7bea82-20261201：R251三阶无slope物理能量、真实Robin与1348公共径向格的双端Green核给[55/32,25/8]整段移动component-sup<4.78e−7，原同解两source/角图/mean和全部高尾保留；源e634606021fa091406d72e1fe87335d47d1b2db4c9b6c2eac7a8ae2900b314fb，完整成功stdout入proof，不复跑旧目标。R248附录的两mean下界文字改为绝对值（估计本来用绝对分母），数值不变。

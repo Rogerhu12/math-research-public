@@ -416,3 +416,5 @@
 - [R250：同一normalized低腰提举的两个真特征均值](results/R250-true-characteristic-mean-rows-on-the-normalized-finite-waist-lift.md)：新weak-root各mean接收8.120197；R231/235/238全部支持上各mean<.167018，真低头校准后<.214680，余域和完整high反馈仍待。
 
 - [R248：正侧从81/32至外端的完整点值界](results/R248-pointwise-positive-exterior-from-81-over-32.md)：R244同一真实解整段<4.90e−7；原物理mean、两自身ordinary source和双端参考均保留。
+
+- [R251：无斜率第三阶能量与55/32起的正侧点值界](results/R251-three-slope-free-derivatives-and-pointwise-exterior-from-55-over-32.md)：R244同解[55/32,25/8]全角点值<4.78e−7；真实Robin、两源相位、1348全径向格和无限高尾均计。

@@ -90,7 +90,7 @@ The three numerical inputs are the full original 949-row gzip SHA256 ad6efc2a226
 
 ## Mean normalization and verification record
 
-The independent physical mean is $\Pi C=1/m$. The original bounds $|m_T-m_b|<6.667889\,10^{-9}$ and $m_T,m_b>3.19$ give $|\Pi(C_T-C_b)|<6.553\,10^{-10}$; it is paid explicitly above.
+The independent physical mean is $\Pi C=1/m$. The original bounds $|m_T-m_b|<6.667889\,10^{-9}$ and $|m_T|,|m_b|>3.19$ give $|\Pi(C_T-C_b)|<6.553\,10^{-10}$; it is paid explicitly above.
 
 Verifier SHA256: `e7028443f1529ef0e4dc4c7e3e880731dad838a29f6a2cbb6070ff23dd5a0580`. The complete successful output of the new estimate was:
 
