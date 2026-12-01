@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-ss-fixed-ray-integral-taylor-blocks-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-ss-two-further-mixed-values-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-ss-fixed-ray-integral-taylor-blocks](results/R1082-integral-taylor-blocks-for-a-fixed-primitive-on-each-supersingular-ray.md)：原SS第p系数为零，等价每条固定c mod4L射线上一固定shuffle primitive到2Lp全Taylor整；邻项ζ极已由真分部积分消。L增大则germ改变，未据此宣称频率或p-curvature。 正文beb5d14095df407a3bf5da5bf2ae7d236020e1b1；执行端不可用期间依根8/17以Contents小文本发表。
+[original-ss-two-further-mixed-values](results/R1082-two-further-mixed-critical-values-from-the-full-supersingular-coleman-series.md)：全Coleman m阶给新真比较：bad迫原[z^(2p−1)]K与整R_p=[z^(2p)]K2+2Bp[z^p]K零；K2是固定全Robert二次polar函数，连原mixed L/周期，Bp一次分母已保。 正文e5e642d875cead7b3656e06fe61b33571f77d800；执行端不可用期间依根8/17以Contents小文本发表。
