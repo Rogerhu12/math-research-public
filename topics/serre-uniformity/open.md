@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1796](results/R1796-original-third-kind-lift-and-complete-period-Bockstein-at-the-common-root.md)实际ω_Z=Z db/(XA²)扣唯一d(U_Z/A)后只余三类微分；全SS简单槽和三CM端点插值唯一给Z°=P(B)(BJ₊+b²J₋)及规范pure提升Ω°。临界窗外k槽由完整fixed-point ℒ₂(Ω°)/p锁定。I=R时原Hecke周期加CM行λ满足λ̄=J̄且λ|M=0，故Ny=−K̄(J−λ)(Ω°)/p+G★；忠实局部主I可非单位，原≤12p奇槽完整恢复s°并支付两类整图修正。保正p补/全G★/同δ，未证指定值非零，非主I不外推。
+
 [R1795](results/R1795-original-Mordell-division-virtual-units-and-simultaneous-angular-residue-obstructions.md)在原四固定Mordell列r=p≡11 mod12、B_p=Z^p>1上，同一真p分点的U_a=1−a/x(T)有增长窗j=2k的虚单位角；完整Robert单位的浅槽为单位，逐角类群消失并给与U₂的确切全球比例。原LT/Artin–Hasse读数保jp及e+j返回；j=2/4/6用同一U₋₁，消同一Fermat商得K₄(a)−aK₂(a)=K₆(a)−a²K₂(a)=0，另保首行锁定a modp²。两个形式多项式非零不排四个指定a共零，未宣全p排除。
 
 [R1794](results/R1794-original-whole-lift-two-surviving-jets-and-doubled-Lucas-upper-tail.md)原r_M=n,d₊2的非零有理首根上，真实whole平移使物理Z全部非临界读数只余末五槽中的两槽，保固定critical、正p补及参考同步。固定负高带有L=A=A′=0且U≠0的真输入；同一完整G★的首次Lucas回返和upper同号，给G≤d+(9/4)K̄c̄_H𝒫_d−2K̄C_high w₀^(2k)U。左侧实际low仍可能补偿，未排指定根。

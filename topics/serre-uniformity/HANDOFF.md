@@ -4,7 +4,7 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：c3ae10e7900418597f979bf82a6bcfa4f017db4e（2026-12-01 21:02:29 UTC）**。最新固定父头的两规则及本次编辑文件无差异；完整规则和已读历史见下列记录与前态。根§12完整证明直接登记、§16新代理显式gpt-6.2-astra/ultra、§17环境/限流不停止、§8接口仅小文本均照做。root独占main；非快进即时重基循环、不force；PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：cec14b940c3b3b7fad986cbc110403a10a2662d5（2026-12-01 21:10:09 UTC）**。最新固定父头的两规则及本次编辑文件无差异；完整规则与已读历史见前态。根§12完整证明直接登记、§16新代理gpt-6.2-astra/ultra、§17环境/限流不停止、§8接口小文本继续。root独占main；非快进即时重基循环、不force；PAT仅CLI，数学仅公开Actions。
 
 最近真实 pull **2026-12-01 20:44:59 UTC，af656b312f705239b5166e8b7afa65c0df600721**。新部分克隆 /workspace/scratch/24b8836b87e3/serre-public；相对 ccdc891aba6405c589cfb4f8c91a2db909ee5e1d 的两个 README 空差异，工作树干净，适用路径未发现 AGENTS。根 blob 7995ed481ede27c17bd5bc67b80604612403a328，本题 blob 6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。**下一实际 pull ≤21:44:59，已于2026-12-01 21:02:27 UTC提前请求主/22.04双只读作业（Astra-serre-24b8836b-20261126-202612012103）**。20:16:38 到本次 28分21秒。[恢复记录](notes/2026-12-01-native-pull-recovery-2044.md)。
 
@@ -14,6 +14,8 @@
 
 ## O1/O4 当前原门
 
+**R1796 已证明**：实际ω_Z=Z db/(XA²)扣唯一d(U_Z/A)后只余三类微分；全SS简单槽和三CM端点插值唯一给Z°=P(B)(BJ₊+b²J₋)及规范pure提升Ω°。临界窗外k槽由完整fixed-point ℒ₂(Ω°)/p锁定。I=R时原Hecke周期加CM行λ满足λ̄=J̄且λ|M=0，故Ny=−K̄(J−λ)(Ω°)/p+G★；忠实局部主I可非单位，原≤12p奇槽完整恢复s°并支付两类整图修正。保正p补/全G★/同δ，未证指定值非零，非主I不外推。
+
 **R1794 已证明**：原 $r_M=n,d_+=2$ 非零有理首根上，只有真实 $\Omega+p\Omega'$、$\Omega'\in\mathcal M$ 可动物理 $Z$。负 whole 核的 $n-2$ 维 jet 像单射且首 $k-6$ 槽满射，故实际整 lift 可使全部非临界读数只余末五槽中的两槽；critical 常数、正 $p$ 补、参考同步及 P2/P3 全保。固定负高带可选 $L=A=A'=0,\ U\ne0$。同一原 $G_\star$ 的首次 Lucas 回返与完整 upper 同号，精确成为 $G_{\le d}+\frac94\bar K\bar c_H\mathcal P_d-2\bar K C_{\rm high}w_0^{2k}U$。完整 low 是否补偿仍开，未由右端非零排根。
 
 R1792 指定三 CM 弱空间的实际 $A_C$ 满射/唯一核及同标度四前驱；Gauss 平坦性和有限局部化 Nullstellensatz 给全几何非零根统一接触界。共同下一位若存在，完整 low 的所有允许弱前驱皆近顶极；未付实际 low 的更小上界。
@@ -22,7 +24,7 @@ R1786 固定长 $P^1$ jets 与 $U$ 联合满射，$r_M=n,d_+2$ 真 pure whole=ke
 
 1768 四槽辅助19只排 $r_M=n,d_+1$；1762 真 $I$ 对偶、Ann I=0与$x_0\in pI$无根支已付。$I/pI$ 不嵌 $R/pR$。1758正分子mod$p^2$、1759负端在$v_p\eta\ge2$及固定Weston例外外全付；真实$N_y$为增广det/(-pΔ)，指定末行仍开。1718只有$a_2\ge2$可两pure无补升$p^2$，$a_2=1$保正$p$补。
 
-O1 接1794向实际三类微分、外侧第k槽与完整Bockstein继续；R1796可用但尚未登记。所有整J先whole总合再I内/p，全$G_\star$、literal H差、三CM/SS/∞、critical/top、高Γ、第三端与同一$\delta\in\mathbf F_p$均保。D=0必须N=0，不以ambient母替真实whole。
+O1 接1796继续原complete fixed-point余迹与指定根非零，首位重构不是最终排除。所有整J先whole总合再I内/p，全$G_\star$、literal H差、三CM/SS/∞、critical/top、高Γ、第三端与同一$\delta\in\mathbf F_p$均保。D=0必须N=0，不以ambient母替真实whole。
 
 ## 全局CM、原分母与下一输入
 
