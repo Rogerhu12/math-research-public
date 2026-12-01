@@ -1,0 +1,133 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-night.md",
+  "conclusions": [
+    {
+      "key": "r938-original-intrinsic-distances-exclude-the-long-terminal-belt-for-every-registration",
+      "message": "Exclude the original oval terminal belt using full intrinsic diameter and polar shortcuts",
+      "map": {
+        "results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md": "aa30b846dc3f993bbae1459c574c2d4b81997051"
+      },
+      "title": "原g极shortcut彻底排除原长端belt；整面积族仍有定量各向异性",
+      "hLabel": "全闭原面积元",
+      "h": "[旧椭圆内蕴排除](results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md) 原g内蕴diam<2.77而真终腰长弦>2.79，任何配准/补帽均排该端；保缝更强。原全dA/双领构造成立但某处operator>51/49，不能继续修成原g；已换真实初帽与负K区域，须重证两幅/全厚/全Gram。",
+      "open": "- [原g极shortcut与全配准排除](results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md)：diam_g=2(h+J)<2.77、原端长弦>2.79，任何补帽/重标签均M>(279/277)²；保任一缝强化(279/227)²。整dA实际族保双缝时m<.49，operator>51/49；旧真实终带+原g整类不可再修帽，正换真实初g/终带。",
+      "log": "aa30由root唯一全文独审：初转面包括真实同向图芯e0≤η，x-meridian长度严格给diam_g=2(h+J)，两极路径每对择短且极间径达到；9/8<J<227/200。椭圆P≤4+13π/400用两区间解析余量，真长弦>279/100。任何M上界使chord≤√M diam_g，任意材料重配准与全O3均逃不了；保缝经同极加强。凸曲线P≤2(w+wperp)只排原短向幅见证，不排其他幅机制。实际全dA帽a<17/50、短平足印<.079、CK真C1加长<.001给帽内距<.785；初pole到seam>9/8，Moser保缝必m<.49，再det1给明确operator/trace下界。所有界是解析，不做数值回算。原全dA结论保留但全g改方向，HANDOFF即时记录。",
+      "index": "- [初g全部内蕴距离排除原真终带](results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md)：已换真实输入，不重复修旧帽。"
+    },
+    {
+      "key": "r938-seven-actual-updates-after-installing-two-transported-rigid-cores",
+      "message": "Record seven actual changes of the initial shape and the two transported rigid cores",
+      "map": {
+        "notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md": "84c3b5f95444c13409b5ce468cea1f02a31e3dae"
+      },
+      "title": "Strong两真芯安装后真7、新g和仍严重失败的实际领",
+      "hLabel": "强真0后两刚芯入口",
+      "h": "[强两芯真7](notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md) 46754179473/15548490122，新2271857117794ns、7/22/7，新g c6ab5d70/q e9ffbc95。安装1+初6/末1；安装后η5.0735→4.35017、τ=.082曲率327.464→285.100、球294.015→244.379，仍远逊装前父。严材>.3D上/独像正保，真.1D全时reach未证；全参数/父费保note。",
+      "open": "- [Strong两芯真7](notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md)：46754179473/15548490122、新2271857117794ns；7/22/7、安装1加六初改/一末改，新g c6ab5d70。η4.35017明显失败，.082曲率285/球244亦败但不拿D上冒充真.1D否定；严格两幅保。安装本身严重恶化，真实领/原全g仍未成。",
+      "log": "final84c3由finite唯一全文实际日志独审，root仅最终措辞与官元核，未重复全文gate。run46754179473/head ef3280a5ba91adc33bfbe2b4683098af8f6be20a/job143025111980；官15548490122/69143B/sha2567d6a8b5493cfc618fff357a62e356c60f8d83b5d0433af34441f56bb257ae738，finalfee2271857117794ns。原joint0新网球2.01231564只是新读不是新形。真实rigidcores安装后及7accept完整JSON核、初端6加安装改g、末端1；真F0新g与完整q均绑定。全时η4.350174407、工作.082曲率285.100/球244.379；初真两网225.22296/180.49727、末35.57130/27.73846。宽端本生tip用真实逆像和wholeD_U重证两幅。明确只有Gram确败；.082失败不凭D_U<.82单独推真.1Dreach失败。",
+      "index": "- [安装两真芯后的7真实更新与新g](notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md)：两幅保、Gram/工作厚严重未合。"
+    },
+    {
+      "key": "r935-the-quadratic-polar-coefficient-and-a-strictly-positive-resonant-cap-coupling",
+      "message": "Prove a nonzero quadratic pole coefficient and a positive complete resonant cap coupling",
+      "map": {
+        "results/R935-a-signed-quadratic-pole-coefficient-and-a-resonant-cap-with-positive-two-three-five-work.md": "c835f7a41f09c28bc54d89ac08775daa6dffef9c"
+      },
+      "title": "H120中央二阶极系数和5核局部帽2–3–5全积分严格非零",
+      "open": "- [真二阶极系数与局部5核正配对](results/R935-a-signed-quadratic-pole-coefficient-and-a-resonant-cap-with-positive-two-three-five-work.md)：H106整区A3>0给H3ground，H2=3/8 H3+5/8(−∂²+1)>0；平方源正Green推出三ray W2-k2极齐次系数非零。显式环κ=−1的5核完整2–3–5积分内>6.2/外尾<6，光滑化保横截/其余≤88gap/Hess<2；还须完整远帽匹配。",
+      "log": "c835由root唯一全文独审，原ff54仅首段补整区正ground出处；已亲读原job142961103274 20:27:57两True，不把极Frobenius系数正当全径无节点。actual A3=f3/u4的4096 exact Cheb格+全余项+Markov导界既有证使H2正。2谐traceless三分量和L2(f²/ρ)逐式核，w=b−Cv的严格平方正源给北极B>0，真实混合q(B3+x²B13)无交叉、竖coef−3倍；两q符号各非零。局部图κ=1/−1/1匹配传输A_m=e^L cos√(m²−1)L，L*=π/(2√24)仅5于有限88零；完整Airy2–3–5环/外尾算式、理性三角/exp界6.2>6和logγ平滑C1参数横截均核。仅解析证明无新科学数费，完整六阶命题另审。",
+      "index": "- [真实W2极系数与局部三模正积分](results/R935-a-signed-quadratic-pole-coefficient-and-a-resonant-cap-with-positive-two-three-five-work.md)：远帽匹配前置严格条件。"
+    },
+    {
+      "key": "r935-an-unconditional-thick-analytic-sphere-with-a-complete-sixth-order-isometric-jet",
+      "message": "Construct an unconditional strictly thick analytic mixed sphere with a complete sixth-order isometric jet",
+      "map": {
+        "results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md": "58ba7d7a4e301cd7bb4198979f3c48901345f58b"
+      },
+      "title": "H120无条件厚解析闭球的同g全六阶非平凡jet",
+      "hLabel": "H116三射线各初厚",
+      "h": "[H120厚闭全六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 新真实解析g、reach>.1D、W1–W6全Gram至六阶与短时独像非零；单5极真正cubic非零及同侧无pole第五work过零已证。只得O(t⁷)，宏载/精确区间/固定载加密仍开。H116自身六初reach≥.102D；H113十八真载g败，H118真同载精化及原缺逆自然返。",
+      "open": "- [H120无条件全六阶厚闭输入](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md)：中央W2真极系数+完整2–3–5正配对，经三真实matching保3/13/5、两detuned宽同work符号与单pole同侧过零，再保谱解析化得实际固定g W1–6。全初reach>.1D/短时独像非零；未证宏幅、收敛级数或固定非零载g精化，后续新实算绑定各ε独立g。",
+      "log": "58ba全文28KB由root唯一独立数学审通过，依赖c835/0acc/91ac及既有principal第五范围证。真实垂直模式det Bα−ε^(2m)Aβ、central两谱IFT和5模式L横截逐核。W2-k2局部particularO(ε4)、外B=O(ε4A+ε6)给非零c2传输，其他偶谐严格高阶；Airy cofactor与原meridian归一逐项等式、两极同号、全scaled plane tailO(ε3/M²)使真pairing非零。两固定detuned宽上的W3 weighted3/4及S1/S2 integrable bounds证同中央O_c；若O_c0中央已成，否则唯一simple pole一侧必有严格异号无pole闭段。有限谱gap保3/13的Ck polynomial解析化后IVT仍有效，principal反射和Hessian两向给W5/W6；正3ground体第三矩独立排O3像合。初厚与短时C²嵌入保，但减t到1e−6不计README真完成。",
+      "index": "- [无条件厚解析同g完整六阶jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md)：仍需非零固定载精化与宏延拓。"
+    },
+    {
+      "key": "r940b1-actual-positive-matrix-paths-on-the-two-returned-rational-bodies",
+      "message": "Record the real positive-matrix paths and their renewed whole-endpoint bounds",
+      "map": {
+        "notes/2026-12-01-r940b1-positive-spatial-matrices-on-both-actual-endpoint-returns.md": "6db55b7a38cfe0796177d8c994409612af3e3e2f"
+      },
+      "title": "B1两真端的正定空间矩阵实际新回传",
+      "open": "- [B1真正定矩阵回传](notes/2026-12-01-r940b1-positive-spatial-matrices-on-both-actual-endpoint-returns.md)：46754306346/15546093560，新2657373722204ns；wide真四网η1.750046、严材/D上1.422647/独像1.072776，工作.1D上曲率7.88e6。另体η1.790664；old三网对new四网flag不可称同网单降。实际初D的全时厚仍待证。",
+      "log": "root唯一全文note+两个实际outcomes及源规则审，run46754306346/headf7423ac7cb0702da3ecafa6018ac41c3a4eeedf7/job143025559627，官15546093560/442929B/sha256560b0fea22f5456828757cd428aa7393b05175e2b04714b1bc62b950ac13031e，finalnew2657373722204ns。两来源真P与physical A(t)全二jet同乘，端同isotropic内三结点独立；原B11g固定。new第四113/157/.237和独立7时，union数值逐表对齐；parent历史三网与new四网分别比，flag只实报。τ用各变换真body的directed DU，不以failure at .1DU排.1D；wide两幅严界保。原15541932464新费3237758771524ns独立，不累计伪新费。",
+      "index": "- [两实际B1正定物理矩阵后态](notes/2026-12-01-r940b1-positive-spatial-matrices-on-both-actual-endpoint-returns.md)。"
+    },
+    {
+      "key": "r940b0-two-actual-complete-endpoint-fits-and-an-independent-wide-image",
+      "message": "Record both actual B0 endpoint fits including the independently wide image",
+      "map": {
+        "notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md": "d7fbafeb071b6c4a6bcffa9d2e9f7f735b0ca16a"
+      },
+      "title": "B0双完整物理端新返回与独立宽像",
+      "hLabel": "B0局部体变真0",
+      "h": "[B0双真端实返](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md) 46751783562/15546908534，新2685215424384ns、0联合接受；两全q保，wide严材>.6668D上/独像>.3615D上但η3237.87，bestη1836.72，.1D上曲率/球皆败，真.1D厚未证。原volume0各费与原g保note，现接finite距离要求真物理变化。",
+      "open": "- [B0两真端实返](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md)：46751783562/15546908534、新2685215424384ns、0新联合接受；两个完整实际q，wide严材/D上.666846、独像.361554但η3237.87，bestη1836.72。原ref五点K正只属参考g，当前候选工作.1D上失败与真D厚未证分开。",
+      "log": "root全文note+143016592865完整最后JSON、源四规则/时点/DU实际场核。run46751783562/headfabbdb0b0653f7ba55feab485319c2c5c6726fab；官15546908534/276249B/SHA256d21337d1b5359ed0370e422ad054208e54206659a17ee48ce2eb39722b5250db，newfee2685215424384ns，父2632548224048ns独留。两实体完整端P和内控实际返，0指联合accept不是没有q。best/broad表、原5点Gaussian和双principal各核；这些reference量不移给newF0/端体。四rule81/119/.359等最后111/177/.187再含旧峰时，工作τ=.1DU；全两幅下界wide有真实wholeDU和双手性/独像，各未全g。",
+      "index": "- [B0完整端拟合与独立宽像的真实返回](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md)。"
+    },
+    {
+      "key": "r938-a-new-reference-with-no-belt-shortcuts-and-two-isometric-bonnet-cores",
+      "message": "Construct a new compact reference with all belt distances and two genuinely isometric Bonnet cores",
+      "map": {
+        "results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md": "ee2c01cbffcc2660f66ba8628928807ea5a5bfe1"
+      },
+      "title": "真正新初g、全腰无shortcut与双真实等距Bonnet芯",
+      "hLabel": "旧椭圆内蕴排除",
+      "h": "[新初g/双Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md) 初D<2.29、全时reach≥.23、材>.718与独像正，腰/双正K领/双负K开芯全同g、全dA0；真初a0=.47保全部腰内距。深帽圈Gram仍开，旧g原终belt已排；A→∞近凸极限也不能收敛成宏柔性，须真有限非凸几何。",
+      "open": "- [新初g+真正Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md)：a0=.47且h=.01，初D<2.29/全reach≥.23/材>.718/独像正。1-Lip半球比较给任两腰标签全闭内距等平缸，各相所有腰弦无障碍；两个固定正面积负K芯从catenoid→helicoid全Gram同g。双正K领及全dA保，深帽圈仍未知。",
+      "log": "ee2正文由finite唯一全文和三个真实构造依赖审通过，root最终命题/未解量词及显示式diff核；原2da仅catenoid实际坐标订为X²+(Z+A)²=A²cosh²(Y/A)。全双球/凸parallel给真实全D与reach，初真core竖图使g0≥rotational，全部两点半球1-Lip短边替换含可数进出与不同belt高度，非仅对径。Bonnet固定(.47,.03)椭圆真实两负K三Gram精确，endpoint含直线/不含直线证非全等。总帽面积唯一a及四保护区外Moser保全dA，芯面积不因A大而缩。剩余各向异性未作smallclaim；已告知新的terminalfillet固定亦需再改，原完全通过项只按已证范围。",
+      "index": "- [无腰shortcut的新初g和双完整等距Bonnet芯](results/R938-a-new-compact-metric-with-no-belt-shortcuts-and-two-isometric-bonnet-cap-cores.md)。"
+    },
+    {
+      "key": "r938-a-positive-reach-convex-intrinsic-limit-forces-marked-congruence",
+      "message": "Prove marked rigidity under a convex intrinsic-distance limit and uniform positive reach",
+      "map": {
+        "results/R938-positive-reach-and-a-marked-convex-intrinsic-limit-preclude-a-macroscopic-endpoint.md": "2b02bf6c37a1f7ad72911d7a63f27988339abb00"
+      },
+      "title": "正reach与标记凸内距极限排除宏幅收敛",
+      "open": "- [标记凸极限的统一厚刚性](results/R938-positive-reach-and-a-marked-convex-intrinsic-limit-preclude-a-macroscopic-endpoint.md)：所有标记内距趋固定凸g且reach≥ρ时，终像必按同标签趋某全O3刚体。用reach–arcsin双向长度保标签/极限C1,1及有界外曲率Pogorelov。故Bonnet A→∞且Gram→0不能保宏幅；A*/η*皆未知，不声称当前有限A的1e−6隙。",
+      "log": "root完整数学审c792，终2b02仅补Pakzad原论文Intro1.1/Def1.2引证。严格不使用ηC0暗推出Γ界：d_juniform→d*给AA，BLW2019 Th1 arcsin双向蕴含marked极限单射、所有曲线等长、limitreach≥ρ；SoCG2026 Lieutier/Wintraecken原Th1实读topological无边界→几何C1,1。LipschitzGaussmap有限atlas给Pogorelov有界外曲率，内蕴凸球4π完整nonzero curvature使limitconvex，闭凸rigidity保原标签；无需材料C1α正则假设。全大A与统一η*由反证量词得出，阈值无数值，不跨claim1e−6。明确指导换实质非凸初g，不能弱曲率极限救全Gram。",
+      "index": "- [全标记凸内距极限与正reach的刚性](results/R938-positive-reach-and-a-marked-convex-intrinsic-limit-preclude-a-macroscopic-endpoint.md)。"
+    },
+    {
+      "key": "r938-six-real-polar-tangent-and-principal-rate-updates-of-the-joined-body",
+      "message": "Record six further actual joined-sphere updates with renewed endpoint amplitude proofs",
+      "map": {
+        "notes/2026-12-01-r938-six-further-physical-changes-of-the-joined-sphere-using-polar-tangent-and-principal-rates.md": "f997f2b33733d1c153bfd5016ec6ef18d03ddc91"
+      },
+      "title": "拼接极切架与主率真实再6",
+      "open": "- [拼接真再6](notes/2026-12-01-r938-six-further-physical-changes-of-the-joined-sphere-using-polar-tangent-and-principal-rates.md)：46756109176/15548685862，新2076975317534ns，6/42/6，q643e6cc2；新29点η.907051→.855686、κτ1.77340→1.76908/球1.73612→1.70270。896闭链/456标签零残严两幅保；Gram与全时厚仍不合。",
+      "log": "f997由finite唯一全文实际log、六accept、fee、界/全局峰审通过，root最终元数据和末措辞核。run46756109176/headcbf1633fbf3c5b269b4c81b9e7cfd424a5f43ce9/job143031967086；官15548685862/269840B/SHA2566038e2976a9c3d86835f294ed901ac790c89146b415bb896a5620dbd55d1a10f。q643e6cc2549e6122038c4c5493f8ec93c9c068af8a2994f49a6f1fa796713847，新2076975317534ns与父2228119746621ns分。κ导对Cartesian系数/endpointblend，使用native二切向而非声称材料方向κ导；29点新observer父与真6后各列分。每accept更新两个端幅proof、终896三角456真实材料标签有向边0，并行原gGram仍超差，工作球/κ不作为全时合格。",
+      "index": "- [拼接极切架/主率之后的六次真物理更新](notes/2026-12-01-r938-six-further-physical-changes-of-the-joined-sphere-using-polar-tangent-and-principal-rates.md)。"
+    },
+    {
+      "key": "r940-five-actual-controls-and-ten-endpoints-tested-against-finite-original-distances",
+      "message": "Certify required physical displacements from finite original material distances on five actual controls",
+      "map": {
+        "scripts/r940b_finite_material_shortcuts_and_required_physical_endpoint_changes_on_the_returned_shells.py": "5af8f3dea3bf0f67bf23c7734905f157a480a436",
+        ".github/workflows/visible-r940b-finite-original-distances-on-the-two-new-natural-physical-returns.yml": "1891b180150f82f19ed0b9d1e7bc42cabb220ba8",
+        "results/R940-finite-original-material-distances-force-physical-endpoint-displacements-on-a-thick-shell.md": "e03090494d6b13a30e5bfc53cc65f9520aab00ca"
+      },
+      "title": "B0/B1五真控制十端的全材料有限距离与真位移下界",
+      "open": "- [五真控制十端有限原距](results/R940-finite-original-material-distances-force-physical-endpoint-displacements-on-a-thick-shell.md)：恢复3SPD+2B0真q/原场，flat原环中的两点真正全g最短路；长弦和reach约束短弦给任何修复C0物理位移下界，允许初端也动，D下界反传不混D上。实际数值尚待官返。",
+      "log": "三件map1c6c92c由terminal唯一全文源/定理/关键依赖审通过，root最终WF/8源blob与三真实官档都核。15541932464/387437B/02b4cce3…、15546093560/442929B/560b0fea…、15546908534/276249B/d21337d1…，60min官方科学。flat环外逃路径需两侧clearance和；两端独立O3后每点b给D≥DL−2b，b≤DL/4分支取τ=DL/20；中点切向角Schur sin下界+EPS外向，b大分支已给位移下界。精确半角圆/真实半径，rational列截失ℓ1和sqrt/dyadic预算保全位置界。P@A实矩阵重组3+2输入10端，同时短receipt各DL/DU/q/hash/各网实际读数；不同于旧7无穷小切向排除，不重跑旧科学。",
+      "index": "- [实际十端有限原距的物理修正下界](results/R940-finite-original-material-distances-force-physical-endpoint-displacements-on-a-thick-shell.md)。"
+    }
+  ]
+}
