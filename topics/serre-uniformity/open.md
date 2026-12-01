@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1649](results/R1649-rank-one-Mordell-generator-and-cross-residues-at-the-actual-negative-primes.md)在s4、h₀非单位且B₄≠0的原支，由好超奇CM逆定理得同一E有理/解析秩一且Sha[p∞]=0。唯一全局λ把普通类写成λδW；原所有负位的整Frobenius平方为−ℓ，故实际余数读作−λ[(ℓ+1)/p]W̄，回有理线除二。c=0给同B的交叉幂剩余式(4)，保有向Artin均匀元。三系数塔的精确full H¹深度与另两普通Selmer入口均已付；所有B倍点同时零及非CM Sha支仍保留。
+
 [R1647](results/R1647-good-prime-integral-unit-coordinates-and-weight-p-single-divisibility-exclusion.md)s4自然χ的浅层AH完整整格给真补读数B₄=(h_(p−1)^σ−h_(p²−1))/p²−h_(p²+p−2)^σ。中心非单位时c=0恰B₄≠0，且该支给唯一z_p=η_p普通类；B全零仍可。正根数下原权p高值不可能只被p除一次；中心非单位时两个高值在p²且B₄=0，给原模p³约束。保两混合σ、实际r=ϖ^e/p和完整尾，不以浅log值当整坐标。
 
 [R1645](results/R1645-original-two-high-CM-values-and-the-ordinary-Kummer-line-at-the-denominator.md)s3原c=0恰两个真实高权L_a,L_a′至少一个为p单位。完整pf范数不反除射线次数；OV有理角色指数+各faithful的Rubin上界给单Robert单位的真格指数b。除p^b后真单位轨Kummer群仍是原V，两个局部坐标分辨strict/ordinary/非finite；c=0且仅第二值单位时给唯一z_p=η_p普通类。实际B坐标是算术Fr平方的一半剩余泛函；是否有非零仍须读这些原位。
