@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整𝒟/ell零面的十二原偶行、七纯参数行与全局倒坐标首一三次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md)。四节点矩全q/q²费用，十二实际P/N/E与七pure普通双向；三奇Θ行及忠实自由范围明确。真E2/N2常数11闭整个hhalf，原付款g0后倒Z首一3保全部g3零层，初始全根后支持局部化；未证七pure单位或原面空。
+
 - **整交差平方零且simple交边零面的真E2/N2、非零h覆盖与有限归一核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-original-E2-N2-necessary-h-cover-and-finite-normalized-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-original-E2-N2-necessary-h-cover-and-finite-normalized-core.md)。完整原T1/actual M及qU/qY/RM/e0/n0费用；固定9列adj给Rell≠0/度≤105，G系数理想1与有限Artin幂零纠正给纯hZ≤315、U/Θ归一核心≤1260。先有限后旧支持局部化，不倒未知头、不丢重数；m/κ/germ/高PN仍保且未闭。附4233唯一S81实际超时回执，目标与第二端全尾冻，无成员结论。
 
 - **整个p0两实际A位置平面的全二十子式与固定S81 FIRST完整输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-two-whole-position-planes-all-twenty-minors-fixed-S81-first-input-and-ordinary-return.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-two-whole-position-planes-all-twenty-minors-fixed-S81-first-input-and-ordinary-return.md)。882行源/89行exactJSON/612行定义；全20先形成、常数正规化、全源QQ[s,pi]基与两套81精确边/十个原cofactor DAG。S81条件界保所有g重数/Artin厚度，原adj/三旧支持/双A CRT全返规则预写。登记时0数学执行、无成员结论；共120s/1GiB，旧尾不播。

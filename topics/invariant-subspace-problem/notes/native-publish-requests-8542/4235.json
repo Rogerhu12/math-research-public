@@ -1,0 +1,32 @@
+{
+  "number": 4235,
+  "message": "isp: return all twelve even rows to seven pure sources and whole h-half ordinary unit with global reciprocal cubic (4235)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-seven-pure-monic3-4235-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-seven-pure-monic3-4235-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4235整𝒟/ell0十二偶↔七pure/全q²费，三奇Θ行保；hhalf原常数11闭、倒Z首一3全根。4234纯hZ≤315/归一≤1260，仅所列参数；mκ/germ/高源仍开。4233全20/A+GB后目标尾冻，无成员。4232全四Hankel/两图八头原1，strictsum2原33续；4230free4、4225全25/4224两头/4221 C66保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4234整个𝒟=ell=0面得到真E2/N2普通来源及有限归一必要核心；整个原面仍开。**",
+      "**4235整𝒟=ell=0的十二原偶行与七pure完整双向，hhalf整面已普通闭并得全图倒Z首一3；整个原面仍开。** [636行完整后继](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md)保实际M/D、全qU/qU²矩费用；Q0/GM/GE/CX/CY/RE/RN七pure与十二真偶低源理想同扩张，四simple P/N反向只旧节点差。三奇行ΘO及Θ²=0完整保，唯一1/Θ坐标给纯基交理想，U二次只在已显示低源模型忠实自由，不把高PN/位置等同其中。真E2/N2于h=.5分别3Z(2Z−1)、Z(3Z²+29Z−18)/2，常数11组合和完整h有限差普通支付2h−1；只用旧Z/KN与其单位半值，不假定全部S4半值可逆。故G的g0全部因子已付，X=1/Z的同一首一3保全原g3零头/重数，先全三维后实际支持局部化，不反Norm(X)。4234完整Rell≤105与系数理想1/Artin纠错仍给纯hZ≤315、U/Θ归一≤1260；mκ/germ/真实位置在界外。4230条件单位/节点/Gram及匹配、全15/δΨ/原高PN全部保，七pure单位尚未证；4224其它ell图继续。后继weighted mean/新首一2原来源已手推待刊；所有旧冻结计算不播。"
+    ]
+  ],
+  "indexEntry": "- **整𝒟/ell零面的十二原偶行、七纯参数行与全局倒坐标首一三次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md)。四节点矩全q/q²费用，十二实际P/N/E与七pure普通双向；三奇Θ行及忠实自由范围明确。真E2/N2常数11闭整个hhalf，原付款g0后倒Z首一3保全部g3零层，初始全根后支持局部化；未证七pure单位或原面空。",
+  "logLines": [
+    "4235 canonical ea7f57ee5d775492a757bc247529f3897eb01c4e，18086B/636/SHAe92cbf18bff435d6a25ea9f37ba82cfe35fe4f12a826eae5ac217e7926d7553e。root全文读并手核差矩递推/最后2nq²、CX/CY费、actual M/dact和各P/N/mean；literature完整独立静读结论一致，0数学/import/AST/pilot。4230与736正确旧源保持字节。",
+    "全部十二偶标签表完整保原P2的N(T1)贡献；Q0,GM,GE,CX,CY,RE,RN七pure在qU商中双向，离商q与q²/原恢复费逐项列出。实际三奇P1/E1/N1线性Theta各源保全，1/Theta常数交理想仅适用该低源模型；两U根和相关旧支持由纯单位付款，未拆根/未反Theta，真实高PN/固定K位置仍另保。",
+    "真RE(h=.5)=3Z(2Z−1)、RN(h=.5)=Z(3Z²+29Z−18)/2，(6Z+61)RE/(3Z)−8RN/Z=11。完整h差商只旧D,h−1,KN及半值，普通支付整个2h−1；不先约化。原g0=−16h5(h+1)²(2h−1)²单位后，倒X=1/Z首一3与G的两向XZ−1费用精确，原g3=0及所有h厚度保；初始自由3后实际支持局部化、不反Norm，315/1260仅原所列归一参数。",
+    "4234 main798c320aac98ad87eda9a3ee763c1e452f43659a/10:55:41.447197，run46631410036/job142586612736，末真pull/read5d0e015c01c73a3913f7ed2818b04300d9caaa59/10:55:37.300132，根7995ed4/题5fbd905不变，题197761047B。私库10:50:17.519204实际readba3a1455cfd93af66472a6ac61bb6073cdbbf4bc，root/QUEUE准确。4233目标全尾冻结；本地exec仍无法建进程，按根17小API+Actions。771曲线、523weighted mean已根全文核，1411真高P自由4/三生成相容续核，普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md",
+      "blob": "ea7f57ee5d775492a757bc247529f3897eb01c4e",
+      "sha256": "e92cbf18bff435d6a25ea9f37ba82cfe35fe4f12a826eae5ac217e7926d7553e"
+    }
+  ]
+}
