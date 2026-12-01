@@ -409,3 +409,23 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 root本地执行端08:55:40真实恢复；partial sparse clone后08:57:55Z实际pull至80e132178a01ed65b3102f8d32f9ee5de2d22c0d，立即核双README均同。161行政的原request basename纠正为已存在的run159-portal-shape-posterior-request.json，内容5647B/Git264800ce原样；config/workflow/manifest同步完整身份，科学与预算不变，INACTIVE未执行。详[实际记录](notes/2026-12-01-local-execution-recovery-and-run161-request-path.md)。继续真正闭合与原完整审计，不因恢复或已发表中间结果停下。
 
 同次恢复的首个本地commit因工作区磁盘满未生成；仅本会话20M临时检出完整复制到有空间的临时文件系统，保留未提交修改后继续普通CLI。公开159/160未因此改预算或停算。
+
+## R1258 — complete closed angular input and thick torus
+
+完整19025B证明直接登记，精确鞍领和另一厚torus责任分明：后者D/reach/两商已证，qq共同g未付。旧临时检出local ee3beda已commit但未push；09:22:24 exec真实transport断连。恢复后旧/dev/shm与/tmp目录已不在，workspace原clone仍在且余12943360B，未删他人文件。新owned partial sparse clone在/dev/shm/visible-larger-root-e4e2a2bf-recovery-orq_fi1d/math-research-public，于09:25:35.590959真pull至ebaa6c0375e87a3e7ed61a7169d0f0b6543240c1并立即核7995/ae89未变；从已保存Git1a82381…全19025B恢复原证明。只本地行政文本/Git，无科学执行。此次重新普通CLI提交立即push，全部标准前继续。
+
+R1258 实际普通CLI pull：2026-12-01T09:40:07.744531+00:00 @ 89e1dc1a70642fbced330d843891b31e07a38eca，立即核双README未变，随后独立commit/push；未声称完成。
+
+R1258 真实NFF后立即pull --rebase：2026-12-01T09:40:31.825388+00:00 @ 91f00aa27fe79e704c6bf4ef0eb68a01db72f60a；双README即核未变，保上游后继续推。
+
+R1258 真实NFF后立即pull --rebase：2026-12-01T09:40:51.492607+00:00 @ 308da1f4d3ad9dd0f54811fd31145e1858c646dd；双README即核未变，保上游后继续推。
+
+R1258 真实NFF后立即pull --rebase：2026-12-01T09:41:07.163723+00:00 @ a2a8343cc6d679e80c982e30cbd3563b2d5e664f；双README即核未变，保上游后继续推。
+
+R1258 真实NFF后立即pull --rebase：2026-12-01T09:41:23.929973+00:00 @ 6b1ecfc6df5d8154a8e541bfa621b90eebece127；双README即核未变，保上游后继续推。
+
+R1258 真实NFF后立即pull --rebase：2026-12-01T09:41:43.782849+00:00 @ 5fdcd9c85dad8f608b377149dbe2586e818964fd；双README即核未变，保上游后继续推。
+
+R1258 真实NFF后立即pull --rebase：2026-12-01T09:41:58.721335+00:00 @ a9dfd7953e1bed00d86ef585bcb2c0888a72e093；双README即核未变，保上游后继续推。
+
+R1258 真实NFF后立即pull --rebase：2026-12-01T09:42:21.066121+00:00 @ b5fd9d1f4e2300da390cc534092bac8e5467f592；双README即核未变，保上游后继续推。

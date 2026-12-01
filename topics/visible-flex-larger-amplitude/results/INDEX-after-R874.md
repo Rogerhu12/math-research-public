@@ -83,3 +83,5 @@
 - [R1256](R1256-two-material-heights-develop-a-finite-embedded-mixed-curvature-wave-patch.md)：真双高度有限全相位混合曲率嵌入补片与全Cartesian二jet；非闭体，保四边实际出入波。
 
 - R1257：[全临界双翼与独立非共轴度量设计](R1257-a-two-height-family-crosses-a-critical-line-and-a-second-design-releases-the-height-directions.md)。实际两个局部输入已证；共同闭焊/第二临界/全管/宏幅未付。
+
+- [R1258](R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md) — closed exact saddle collar and a separate thick full torus with D/reach/material/image witnesses; one full metric coefficient remains.

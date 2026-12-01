@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T09:13:31.073282+00:00在已恢复本地执行端的partial shallow sparse clone真实git pull --rebase至13623fea2c93bfd2d6181f02066e9e125915bfda；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；至少每小时真pull、每次立即核规则并只读差异，NFF立即rebase重推。root环境已恢复，磁盘中断后保全临时检出继续；科学仍只在公共Actions运行，未满足全标准继续。
+root于2026-12-01T09:42:21.066121+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至b5fd9d1f4e2300da390cc534092bac8e5467f592；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -42,7 +42,7 @@ root于2026-12-01T09:13:31.073282+00:00在已恢复本地执行端的partial sha
 
 
 
-- Run157原完整design/refine/audit已结束，seed11冻g e6c1c23a…；完整原audit17618B/冻记录23325B/细化5002B已root整读。公共A1 1.1274979→1.1265190→1.1259499，dense帽max1.3194853790517107、腰max3.8409558955621037e-7；法向弦样本.0029662232437129396不合厚度目标。五实际全mesh已写，仍未达标。详[原完整失败](notes/2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md)；原源参/父/g/预算不改，继续158/159独立输入。
+- Run157完整原预算失败：同g A1末1.1259499、dense帽1.3194853790517107、厚度样本未过；五整mesh在位。全部原父及整报告身份保护，详[结论](notes/2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md)。
 
 
 
@@ -54,7 +54,7 @@ root于2026-12-01T09:13:31.073282+00:00在已恢复本地执行端的partial sha
 
 
 
-- **R1250–52。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/b942bb3119aa7c1f8fda1b095aad837070fcd639/topics/visible-flex-larger-amplitude/HANDOFF.md)（9455B；Gitefa2a3d78cf3e2956963f7bbea9e4f63e1d7e2ce）保improper rim、spindle影像不变量与小幅厚闭焊全部原责任；宏clock整g返回仍未付。
+- **R1250–57及157–162前态。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/04b4960c0bb682a32c9aa1754c376822ad912c8a/topics/visible-flex-larger-amplitude/HANDOFF.md)（9632B；Git9d248a598a9fc870610b4d551b17b9a4cef26a87）逐字保全部已证/未付、首启和原结果；原证明/源参/父原位。只折导航，未付责任继续。
 
 
 
@@ -70,9 +70,9 @@ root于2026-12-01T09:13:31.073282+00:00在已恢复本地执行端的partial sha
 
 <!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull c339fc86cf3c707838d197e8a51a824b7cd85c84
 
-- **R1253/Run160。** 六科学/十行政已发布，实际S=A ab0349d…、原O e60877c…。bootstrap46608298579于08:35:31真实CLI返回run46608349857；unit0 PID3401于08:36:25启动，尚无证书结果。全原14条件/256盒单元及真raw→receipt→后继不改，不冒机器floor。详[实际首启](notes/2026-12-01-run160-actual-first-certificate-launch.md)。
+- **R1253/Run160。** S=A ab0349d…、O e60877c…，实际root46608349857、unit0 PID3401于08:36:25启动。09:25 API见首workflow success，科学结论待原件整读；不凭job绿灯判达标。全14条件/256盒单元及全raw续算不变，详[首启](notes/2026-12-01-run160-actual-first-certificate-launch.md)。
 
-- **R1254。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/b942bb3119aa7c1f8fda1b095aad837070fcd639/topics/visible-flex-larger-amplitude/HANDOFF.md)（9455B；Gitefa2a3d78cf3e2956963f7bbea9e4f63e1d7e2ce）保固定256真实旋转段/255接段的全signed-normal证明、实际边界/全2jet及未付范围；原完整证明原位。它未付倾斜内盘、非圆返回或宏材料幅度。
+- **R1254。** 固定256真旋转段/255接段及全signed-normal产品已证；非圆两口、宏材料clock和共同帽返回仍未付。完整证明和前H保全部输入。
 
 <!--run157-original-report-read--> Run157实际原audit 46591744290已整取合格小原报告，逐字路径/身份见[原件receipt](notes/run157-original-reports-46591744290/original-retrieval-receipt.json)；未重算、未凭job绿灯判达标。
 
@@ -84,7 +84,7 @@ root于2026-12-01T09:13:31.073282+00:00在已恢复本地执行端的partial sha
 
 - **根15完整旧报告退件。** 194实际普通CLI已退Run125/132/135十终态报告，完整recipe+实际receipt后净325877B（仍扣导航），此前退件不重计。全部完整源参/原结论/独立输入/历史恢复保留，详[责任](notes/2026-12-01-run135-completed-reproducible-output-retirement.md)。
 
-- **R1256。** 真双高度全三坐标闭1形式，固定1/50双脉冲与全方块收缩<.022给每相t∈[π/4,3π/4]嵌入、共同整Gram、正负K、全世界2jet和位置/frame零period；真标号II变化。四边保实际非刚单波迹；尚非闭体，帽/临界投影回接、全tube和宏δmat继续。
+- **R1256。** 双高度全方块混合曲率同g嵌入、全世界2jet与零period已证；真四边未闭，帽/全tube/宏幅继续。
 
 - 158全原读取46607095960/46607291783已成功；两报告与完整内部console逐字进公共job log，git仅身份receipt。首次403如实保留，后用工作流授权API凭据恢复；原audit错误已定位，继续原剩余预算。
 
@@ -92,6 +92,8 @@ root于2026-12-01T09:13:31.073282+00:00在已恢复本地执行端的partial sha
 
 <!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull c0aafe21f751917a54676b2ab0640ea2df1e30b1
 
-- **R1257。** 双高度族以实际(x,φ)图穿全V临界线，真两翼反射、全2jet和共正宽全相嵌入；独立七变量一阶系统给非共轴真实解析输入。两固定g尚未焊，U第二临界、全闭tube与宏商继续。
+- **R1257。** 真临界双翼全2jet与独立非共轴CK输入已证；两固定g未互焊，第二临界和全闭几何继续。
 
 - **Run162。** 三完整科学件44881B已发布：只在原tt将负stride数组原序C-copy，原三源/g/F1–3不变且显式新adapter身份。真实父15465355615，复用已付3×33+65前缀，续原17整点对/5整mesh；行政链备齐后实际运行。见[合同](computations/run162-original-audit-layout-repair.md)。
+
+- **R1258。** 真角周期fold给独立同g saddle collar；另完整厚torus D<1.927、全reach≥.225、八真标签δmat>.49及δE>0。厚体vv/qv精确而qq实际未解，collar不冒厚体g。继续完整物理Gram返回，详[证明](results/R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md)。

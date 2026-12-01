@@ -101,3 +101,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## Run162 — 完整布局修复输入
 
 [合同](computations/run162-original-audit-layout-repair.md)、完整adapter与请求已发布。真实失败父15465355615的所有member完整恢复，原6状态整件绑定；仅原tt前对负stride数组原逻辑顺序C-copy，零维shape保持。原A.main、全部原source_identity/字/metric与时间前缀核验不变，新执行身份单列。原汇总在complete()已存在时核同值后直接返回，不改写已付前缀；续全17点对/5整mesh。科学仅在实际公开Actions，尚未启动；原Gram失败保持。接下去完善行政执行并从该实际父完成剩余预算。
+
+## R1258 — 真周期输入与完整厚闭环
+
+[R1258](results/R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md)付全角position/frame闭合和独立精确同g鞍领；另一个完整closed torus具有D<1.927、全reach≥.225、δmat>.49及δE>0。二者g不同。厚体vv/qv精确而qq实际未解，完整三维一阶式/周期兼容已给。继续真实物理联动和全g；固定极小B鞍领的大曲率不供厚度目标。
