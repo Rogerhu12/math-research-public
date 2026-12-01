@@ -52,8 +52,8 @@ R441 e72肩全严降<1.949ppb/另一D2全宽<2.428e−10，但闭接.04603/K2.76
 
 根04:52读公1093ae4b4ede461bbf03f7dbf3d72c2e4e20a155/私d341fec2074b4180720122815792905a2015786a的新增公§17/私§16：环境/API失败退避同时继续，未完成不停；题无变。新门3fff6fcd，旧冻结runner规则退出不冒数学失败。
 
-最新规则核对：2026-12-01 05:29 UTC，公开完整直接解runner实际公pull/rebase 061e705a1f13caa44b76b9556cf3d7a7a07b24e9；私成功pull 9f890c39dca5e444750c83a0ab01a3ace663ffa3。三README无差异，本题QUEUE仍本会话进行中；run46583120617。
+最新规则核对：2026-12-01 05:40 UTC，公开完整直接解runner实际公pull/rebase 32f4d4b027be1b30d335b7a3d64e4c547c64fd70；私成功pull a417a9c9b07922cd142277c6025fa276f2d7cfad。三README无差异，本题QUEUE仍本会话进行中；run46584579622。
 
 另strong05:31真双pull公71dc86ad7f60a0ae84fe8b4a3292f2f63f3455ce/私892b383f8c0b0ca6e68e54c747532b3c38aaae7a；recovery05:21公ce331185a8b3771290ad7c11ccedf7bce4fcd95e/私bd30dfc6cccb95a7c5c0db4765a91b5b18023308；均三规则/自己QUEUE无差。
 
-已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤06:19 UTC；每次只读差异照新规、HEAD入H。非FF普通pull --rebase循环推成、不force。root/agents独有index，PAT仅临时CLI，新agent根§16。H<10KB/md<100KB/topic<200MB；上次精确Git树188476517B。§15禁生成数组/整证/网入Git、Release、Actions artifacts/cache；ubuntu-latest≤6h/账号并行≤20。真实实体保持久workspace或已交，不清Git对象。时限、环境、输入失败、子问题完成均不是收尾理由。
+已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤06:30 UTC；每次只读差异照新规、HEAD入H。非FF普通pull --rebase循环推成、不force。root/agents独有index，PAT仅临时CLI，新agent根§16。H<10KB/md<100KB/topic<200MB；上次精确Git树188476517B。§15禁生成数组/整证/网入Git、Release、Actions artifacts/cache；ubuntu-latest≤6h/账号并行≤20。真实实体保持久workspace或已交，不清Git对象。时限、环境、输入失败、子问题完成均不是收尾理由。
