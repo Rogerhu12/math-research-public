@@ -112,6 +112,12 @@ A90 的三个实际低阶候选来自第一轮 release-fine artifact 15523140543
 
 对应 run 46732313601、源码 7fd1c19db971e97d0f3e653c7ad9f482eee2c2e1。用一次全域自然 B 形成能作为绝对基线，仅在夹片外过渡环对十九个相位重积分；独立四阶方向差分和余弦谱核对相位力矩。输出为给定路径，不是完全松弛的支路反力。
 
+该路径的第二尺度及谱峰也可完全脱离大场、只从已提交小CSV独立重建：
+
+    python scripts/scale_reference_clamp_path.py
+
+脚本先验证原运行CSV的SHA-256，再从baseline.json和geometry_audit.json计算同一长度缩放c，按c²Um+Ub生成十九节点和DCT-I余弦系数。results/reference_clamp_d150_scaling.json记录两个积分级的H150/D150能量、相位矩、.01°谱峰采样及全部来源哈希。该脚本只用Python标准库，源码提交e3bf16859701bf66b8e63688cdf2377ef795dc00；输出不是独立平衡优化。
+
 整体直径名义 D150 的独立释放直接运行：
 
     python scripts/run_d150_release.py --cache "$Q151_CACHE" --out "$Q151_OUT/d150-release"
