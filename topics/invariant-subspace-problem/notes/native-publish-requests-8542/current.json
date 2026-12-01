@@ -1,16 +1,36 @@
 {
-  "number": 4168,
-  "message": "ISP: record restored actual private main pull and verified queue status",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-private-pull-restored-4168-8542.md",
+  "number": 4169,
+  "message": "ISP 4169: marked infinity and quartic-linear thirteen-row original model",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-marked-infinity-linear-thirteen-4169-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-marked-infinity-linear-thirteen-4169-8542.md",
   "hLines": [
     [
+      "- 外均值5",
+      "- 外均值5：4169移真实零点至∞，同九13行对活动四次全系数线性，14↔16无需Ui逆；strictsum2 P30↔32保尺度。位置有限未证。4166必要簇纯3/CM/45；4165同ΦR0≤144，4164全Ψ≤228/κ外≤912。两FIRST静审、0新执行；旧成功不重播、失败冻。"
+    ],
+    [
       "- **执行环境：**",
-      "- **执行环境：** 无数学运行；两新FIRST仅静写，旧成功不重播。私库12-01 01:50:31真partial clone/pull/read4288f92faeffa91a537427ff0cb32b1080187ba9，README无差异/QUEUE状态准确且clean；run46526258157/attempt2。此前超小时缺口保归档。01:33本地exec仍无环境；公开每次真pull核两README。"
+      "- **执行环境：** 无数学运行，两FIRST仅静审。私库12-01 01:50:31真pull/read4288f92faeffa91a537427ff0cb32b1080187ba9，规则不变/QUEUE正确；run46526258157/attempt2，旧缺口保档。02:15本地命令恢复、盘满后重建干净浅克隆；公开每次真pull核两README。"
     ]
   ],
-  "logLines": [
-    "仅执行回执维护，无新数学结论、无数学调用。原私库只读pull工作流的失败job142227969763在01:48:04重试，run46526258157/attempt2的新job142331777210成功；实际partial clone/pull --rebase于01:50:31.516902结束，read4288f92faeffa91a537427ff0cb32b1080187ba9。私库README无差异，唯一QUEUE目标状态准确且工作树clean；仅用Actions自动只读token，没有使用或保存用户PAT，没有写私库main/QUEUE。",
-    "前11-30 21:33至本次的真实pull缺口完整保既有H/log，不把00:59 API检查追认为pull。首次失败原因未确定；本次正常成功恢复真实git动作，私库全文/QUEUE内容及日志不进公库。4167公库run46555904421/job142330752301，01:45:54.219631 pull/read5790aae2d3b4c916638a2afe3e6c8369642103ad，两README无差异；01:45:57.336913实际push27bbdab5a895c1fbd554f2bef3a4cf27be49ba9f。"
+  "openLines": [
+    [
+      "1. rankH4：",
+      "1. rankH4：全部旧结论、精确源/费用/运行/失败范围保[本次压缩前完整open](notes/2026-12-01-open-before-marked-zero-column-thirteen-row-4167-8542.md)及其归档链；省略不关闭，已登记不重做。**unit211一般支：** cross/nil、QE非零、e1、marked三次非零/双根及HB/HC均非零继续；e3/e4、e2的R0/∞、整HA及HB/HC交已闭。4064/68的实际xB/xC只在各HB/HC付款，条件Res逆、HBx0专属q/f/Λ或其它头不得迁全图。**同HB整marked ΦR0：** 4077–4152的真实pencil/K/A²/全N/J与原mean、两R/三头、尺度、nil及全部付款保完整快照。4091付Z²=k和UB=2m，4095闭UA0/UC0且旧零行生成元已成；4127已给实际位置有限必要核，不重报。4152新中心h整零闭（非旧Gram h）；4157实际双点+C乘法/regular trace给首一q36(h/Z)。4161完整六N系数、正确因子2的A恢复、三零对角一次L和三mean二次Q保真实D²的2djet项、全部正反费用，B主式字面0，不添R/S活动mean。4165以旧Σ支付aM，真B节点先恢复ϑ，ell L线性恢复M=3(S−B)/2及B/S；(32)末项正确为−2b²VΔ。真Acom及k/Z²/eF/Z²有限差给β=1/b首一2，q36×整Φ后初始联合(t,α,b,ϑ,M/Z,B/Z,S/Z)必要常数核≤144；只纯Artin支持局部化保重数，不计实际K绝对位置/尺度/全图长度。全部剩余N/mean、原零点二阶矩、K/A²/支持/高源继续；新未平方七源仍仅静写，无新FIRST。**四约化点三邻u0：** α0旧2ff093/run46345462013已闭；4060–4109原边/幅度/P13H8、Eκ、八真实参数/K及双首一初始free4保档。4078唯一全16返1仅UD0命名非邻商，4086纯补全部ordinary尾不冒机器核过；4080整D闭，仅同余图κ已付。4096/97的整48次Z∞未付，只有其开图有限n≤270；整K=L0不由恒零Norm闭。**K0冻结：** 4123/24唯一run46510772204/job142173158783，106.145508529s/−6/RSS1031964KiB，GMP内存失败；只返全32列及row3度14/8、row2度20/14。H/MV/HT/δ/S^δ和17原普通尾全部未返冻结，K0未闭，不改算法/源/预算续。3971余42列/z14/纯(n,β)、3988旧h²尾、4050/S960支持/ell/四源/30列/ordinary尾及3897等所有旧失败身份完整保归档，不改名重开。**四邻唯一2+2总和二命名面：** 4131三M根/两权二次、4140五P/三H低jet、4142两primitive幅度的全27原系数、4148六真K边/共同尺度、4151同ω二次中完整2×54（添四mean为2×62）理想模及相对尺度首一6均保。未知L*整零、零斜率、三根/尺度/∞/nil/八节点同m不删；ρ0三篇负号更正优先，未平方原行不换自由位置权。4163仅该命名面用旧u=AGAB−BGCD=2g和五列primitive h1，把全部真实P16接入4160同九c，原32×9及ΔC/EP/Xi/raw m/εu正反保；P块先过六维线性型，不称16独立。整个面仍开。**一般四活动原m单位位置：** 4155原H/四mean的完整ΔC/ΔE/Δm/primitive及六R覆盖保；4160由全BG contraction付tr(K⁻¹CW)=τE/2，r4=f5tr−(CK⁻¹f)5、两齐次四次在全∞反回四mean。固定无迹9基给N10×9，实际CW零点六整列给同九元16×9，全部ET/ER/Xi/Ω及增广子式ordinary保，只有保实际CW定义才双向。4166原十个九minor在整P¹模7全表/七短除/±1/∞及primitive Gauss证无公因子，真实支撑像≤3；同ideal自足Hilbert–Burch分解给必要scheme纯三维CM、degree45及Hilbert多项式。它的结构不迁到物理C、权/尺度/P或其它mean，也不继续把旧Jpos自身当作待降维对象。**新增4167真实四邻零列：** [四次余式、同九元13/14行与完整普通回返](results/R150-appendix-essential-four-unit-four-reduced-points-marked-zero-column-quartic-remainder-thirteen-row-position-model-and-ordinary-recovery.md)沿六R把同K/九D及真实幅度一起Sym5运输。f=(t−w)g首一5/4，完整六双帧保中心K e∞项；Z_C=d_fᵀK⁻¹Cnw，B_C=Z_C−[t4]Z_C·g，W_C=rem_g(k_w B_C)，k_w=K(vw,vt)/(t−w)字面多项式且不反头。W3=Rf(C;w)−κ∞nwᵀCnf由旧N10普通恢复，W0/1/2给固定13×9与全715九minor原adj源。仅四Ui全unit图，detM_kw=∏Ui°/[γw⁴(∏γi)Dw]由真实四邻乘积付款，det·Tk=1−epsprod和adj的+epsprod·B保全定义费。三新行+原norm/中心/Rf与完整六零列双向，故同λ九c的14×9↔旧16×9；仅strictsum2可接真实P成30×9↔32×9。所有raw m/Δm/ΔC/Xi/尺度/∞/nil及未付jet零面保；新标记(w,g0..g3)必要位置商仅已形成，是否有限或留正维仍待证，不凭行数/715minor宣秩、height5或空。三邻及更少边不能用四次逆；原P16/Ew/同m/K/实际C相容继续。0数学执行，无新FIRST。 **4169标记∞的全四次线性输入：** [同九元13行与完整跨帧恢复](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md)先保六R覆盖，再用Mw把真实零点移∞，原K/九D/幅度同步运输；正Yg约定使nf′=−S⁻¹nf/Dw、nw′=S⁻¹nw/Dw，活动双列保中心混合项。中心6+Rf低3+Z低4组成13×9，全部行对g0..g4线性；Rf两最高项及完整四根插值反回旧四mean，Z4/Z5多项式恢复六零列无需Ui逆。原ΔC/Xi/Δm与λ′=2mγw²给共同单位及715adj成员，14↔16全厚度；strictsum2保c_new=Dw c_old和完整P残差Dw·Sym15运输，30↔32。只是新五参数必要位置输入，未证有限/height5/空，真P/权/尺度同点相容继续。"
+    ]
   ],
-  "files": []
+  "indexEntry": "- **四邻真实零点移∞／活动四次全系数线性的13行与普通跨帧恢复** — [R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md)。正Yg的完整双列、Rf四mean与六零列误差保留；新13×9对g线性，归一14↔旧16无需Ui逆。全部715九minor有原共同单位/adj来源；仅strict唯一2+2总和二接同尺度P30↔32，未证明必要位置商有限或空。",
+  "logLines": [
+    "4169纯稿ac8c7f4e2358234ba8a10e4244014efec557045e，17296B/578换行，SHA25661dcfc6d76547c5ee77508d66ece21583ebc526aed199b39e2f2d46b45f35211；root及literature全文独立手核，geometry作者，0数学程序/import/AST/pilot。正Yg的nf′负/nw′正、活动双列两项、g′负号、Rf两最高系数、四根Lagrange及反向Sym3均核；最终仅补明P归一与修正Dw式号。",
+    "先保六R真实覆盖再移动零点，K/九D/全部尺度同步；中心6、低Rf3、低Z4成全g线性13行。Z4/Z5完整代回给14↔16，反向不用四Ui逆；ΔC/Xi/raw m和−2Δmγw²归一费、共同单位/715adj原成员全保。strict唯一2+2总和二中c_new=Dw c_old，P全残差Dw·Sym15带原标签运输，30↔32；不将行数叫余维，不宣有限/空，不重报旧Q双极或degree45。",
+    "Ψ全3302/1269原稿已由root/geometry全文审，lit针对2054–3132审：发现最终literal pullback新单位见证未绑定父实际像，登记前修订为226bd/0f152；1–2053逐字未变，补全父witness/error/原15标签像，元数据共享容器完整去重与tuple标签类型修正，当前继续静审，0运行。unit211七原源新包a7bc/a626/e3b全文审进行，未登记，不以旧片段通过代替全包。",
+    "4168实际pull/read04dc122d7152b366f0a13bb7ea3f33986000fd0f于01:54:53.486160，两README无差异；01:54:56.234638实际push95e168bb281d731ac04da0b0cebf0e3a8564ab0f。02:13本地pwd成功，首次public clone因磁盘满在网络前失败；检查本会话旧private检出clean/0未推提交后删除可恢复浅克隆并重建，未触碰他人工作；私库有效pull仍01:50:31的Actions实际记录，不把失败clone算pull。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md",
+      "blob": "ac8c7f4e2358234ba8a10e4244014efec557045e",
+      "sha256": "61dcfc6d76547c5ee77508d66ece21583ebc526aed199b39e2f2d46b45f35211"
+    }
+  ]
 }
