@@ -262,3 +262,5 @@
 - [四实际节点及可逆环境运动的曲时间弧](results/R938-curved-Cartesian-time-arcs-with-exact-material-endpoints.md)：同位置六迹、全C²空间O(h⁴)条件界、24×4真实曲率与严格两端共动公式。
 
 - [三个实际单位纬线后态及各自材料](./results/R935-actual-three-nonlinear-unit-latitude-continuations-on-their-own-material-spheres.md)：三支各12更新、同各自g/原父/费用及完整厚度幅度实测；无合格闭族。
+
+- [四标严格像差：第二支真实帽旋与双平钟应用](results/R940B-an-infinitesimal-marked-tetrahedron-for-strict-image-noncongruence.md)：保留既有证明，补完整实际首速度和有向核，条件含原源归一及嵌入。
