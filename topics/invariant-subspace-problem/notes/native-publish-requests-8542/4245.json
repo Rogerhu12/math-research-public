@@ -1,0 +1,45 @@
+{
+  "number": 4245,
+  "message": "ISP 4245: global primitive direction yields monic quadratic and full 28-source p=0 module",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-pzero-global-monic2-4245-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4245 strictsum2准确p0两图方向十RNC头普通1→实际首一Z²、χ一次，原27+定义FZ共28余式/56列同点保；4244非零纯位置必要曲线/Artin48、尺度144，仍未有限/空。4241整三低头厚层闭，p开图/全部原高P/H/mean/RNC续。4243整I+(𝒟,ell)闭，整𝒟0只付ell，V等不迁；一般311其余图开，成功/冻尾不播。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4242唯一61.94487917800001s/0/RSS904196，原17/正清/hash全返；[小回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。本机clone/源hash已恢复；私库13:08:14.594040真pull/readf9ba5906552493109e44e2a9e56238767b03e341，根/QUEUE准确/clean，index1031B；[两次真实恢复记录](notes/2026-12-01-private-actual-sparse-pulls-1305-1308-8542.json)，此前失败保记。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4244严格总和二",
+      "**4245严格总和二准确p=0两图已得实际首一二次及完整28源二元接口；原共同相容仍开。** [849行全原证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md)：原D=ξ⁵g²B，B=Kξ^-1(d0e0+d1e1)，两图显式a/b Bezout付(d0,d1)=1并保ξ/g零层；实际K自极/切向的十项straightening给B0²，四Bj^10及N^38，两次38项有限返回使方向十个RNC二次普通生成1。它支付的是方向二次头，不是实际i列的RNC理想1。固定Λ组合真实四i-RNC/Γi费用给QZ=Z²+αZ+β，全图不反单头或Norm(a2)。原全P内容恢复χ=−g0−g1Z，必须另保FbarZ=cξg0+(1+cξg1)Z，来自EZ定义和Eχ；同原8高P/11H/4mean/4RNC合28条真实一次余式，每条及Z倍为全56列，不能把两系数拆零。完整self平方、Gflat/BN/halfweight/尺度/所有定义费保双向；任意位置Artin纤维≤48、η³尺度后≤144，τ仍自由。σ0以Λ*=λ*e01+(1−λ*Q01(B))Λ无逆调整保持全24×两Z根norm极点96，4244非零纯位置必要式仍保且免新Norm(a2)。[4244整恢复与纯位置约束](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)及4241三头整厚层闭、D(p)/D(q²−pt)普通覆盖/J7均保。保留ρ/原位置/所有支撑与28源共同相容仍开，未证有限/空；全旧成功与冻结数学输入不播。"
+    ]
+  ],
+  "indexEntry": "- **严格总和二 p=0 两图的全 primitive 方向、实际首一二次与完整28源二元接口** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md)。实际K自极/切向和两a/b Bezout经B0²/四Bj^10/N^38有限普通返回，方向十RNC头生成1；只合真实i-RNC得全图首一QZ，χ一次恢复后保原定义FbarZ，共28真实余式/56列。整两根/nil/全部原费与尺度保留，48/144只Artin纤维；无逆调整延续纯位置norm非零，未证原空，0数学执行。",
+  "logLines": [
+    "4245 canonical34b024c86cb373e0cbcdb7ea25cc081ae8c879b3，21801B/849/SHA36d1a0742ee4adf5aab0c85094b6f1a9ae1a3de8f075b7565e637fa0e24166a1；root全文830及新增42a/父引用/28行56列补充全静读，逐式手核两Bezout、K自极/切向、23/24/26/27/31、36、47/49/54。0数学程序/import/AST/pilot/FIRST，不重播父稿或任何旧冻结尾。",
+    "正乘D=ξ⁵g²B并完整保两图全部k0..3，a/b显式Bezout→d0/d1 primitive→B primitive。实际十RNC straightening给B0²，五次单项式移动最多15步给四Bj^10，N^38。B5的38项有限逆、真实K两行及ξ=Uk2+Vk3给B5∈N+J，再38项有限返回1∈方向十RNC。原K/q/幅度/所有定义误差全返，不删除ξ/g/nil、不迁方向单位到实际i列。",
+    "同Λ合真实i-RNC给全图首一QZ；Gamma_i旧逆接四原式至十式，保原自项平方。全P内容Eχ让χ=−g0−g1Z，原尺度定义留下FbarZ=cξg0+(1+cξg1)Z不可漏；原27余式加此行才是28行/56列，QZ单独首一环境。完整三次短除/BN/mean/真实G、原尺度η³=χ/τ保，查询支持后不冒自由24。σ0的Λ*无逆调整保旧两根norm极点96，仅延续非零纯位置必要式和48/144 Artin纤维界。",
+    "4244已推main48b631e044d4861ffb80a50c92ffebb2f041f3a5/13:09:27.324365，1NFF立即pull--rebase后第2推成功，末真reada9c157583df2f78ee7c85dd5326f97f4d931a185/13:09:19.030133，根7995ed4/题5fbd905未变、题198641336B。私库13:05只读run46652703067/job142660834360及本机13:08:09.484979→13:08:14.579460均真pull成功，末readf9ba5906552493109e44e2a9e56238767b03e341/13:08:14.594040，根ed9da425/本题QUEUE准确/clean，持久index1031B，私main/QUEUE未写；此前失败与实际超时保记。bad-linear-head真实位置核、311两条独立原图及所有全局开放接口继续，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md",
+      "localSource": "/tmp/isp-8542-native-drafts-20261201/geometry-pzero-global-primitive-direction-monic2-8542.md",
+      "sha256": "36d1a0742ee4adf5aab0c85094b6f1a9ae1a3de8f075b7565e637fa0e24166a1",
+      "bytes": 21801,
+      "gitBlob": "34b024c86cb373e0cbcdb7ea25cc081ae8c879b3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-sparse-pulls-1305-1308-8542.json",
+      "localSource": "/tmp/isp-8542-native-drafts-20261201/private-safe-pulls-1305-1308.json",
+      "sha256": "2a01e338023e5602bf17a4b6211f4ce5b2dc5c19565ece07217933380f8968b0",
+      "bytes": 1588,
+      "gitBlob": "1ccbfafcd6065646f5961d92630a270e5ff45a10"
+    }
+  ]
+}

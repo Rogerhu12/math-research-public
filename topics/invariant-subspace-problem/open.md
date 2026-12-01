@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-pzero-position-4244-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-pzero-global-monic2-4245-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4244严格总和二准确p=0已有完整真实恢复及非零纯位置必要式；原相容仍开。** [1449行完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)接4241整D=(p²,pq,q²−tp)普通1，在准确I+(p)上付q。实际五次c/d极式给a(z),b(z)，三rest列落在Kw^-1(e1+ρe0)的真实pencil；Hankel行列式是原幅度/三点差旧单位，整三次全部6个有序根与v/j2的两完整二次构成24元恢复。θ=(ωc−ωd)/(3ωb)、v²(1−θ²)=2及j2²完整返原；i列A+χD、四RNC/全P/H/四mean与自项/尺度/全部Ev和定义费双向保。保留位置/τ底的Artin纤维规范≤48、η³=χ后物理≤144，不计底维。整σ0全24 norm非零由共同aρ极点120证，正清给R∞(ρ)及该面≤72degR∞；σ²厚层≤288degR∞。一般新Z=σ⁵χ、FZ=Z+σ⁵W(P(qZ))保原EZ/全部有限差；全24再添整首一Z二次(泛域a2只adj、所有分母最终正乘)的48范数，在σ0准确为Norm24(R2(A)/a2)、全24×两根极点96，故非零纯C(σ,ρ)∈I+(p)。所有分母零面及原重数保留，两primitive同点正乘运输；只把保留二维位置底限制至多一维，未证原图有限/空。4241既成D(p)/D(q²−pt)真覆盖、p开图/J7仍保；本p0全部8高P、11H、4mean、4真实i-RNC及原尺度共同相容继续。全部成功与旧冻结数学输入不播。
+**4245严格总和二准确p=0两图已得实际首一二次及完整28源二元接口；原共同相容仍开。** [849行全原证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md)：原D=ξ⁵g²B，B=Kξ^-1(d0e0+d1e1)，两图显式a/b Bezout付(d0,d1)=1并保ξ/g零层；实际K自极/切向的十项straightening给B0²，四Bj^10及N^38，两次38项有限返回使方向十个RNC二次普通生成1。它支付的是方向二次头，不是实际i列的RNC理想1。固定Λ组合真实四i-RNC/Γi费用给QZ=Z²+αZ+β，全图不反单头或Norm(a2)。原全P内容恢复χ=−g0−g1Z，必须另保FbarZ=cξg0+(1+cξg1)Z，来自EZ定义和Eχ；同原8高P/11H/4mean/4RNC合28条真实一次余式，每条及Z倍为全56列，不能把两系数拆零。完整self平方、Gflat/BN/halfweight/尺度/所有定义费保双向；任意位置Artin纤维≤48、η³尺度后≤144，τ仍自由。σ0以Λ*=λ*e01+(1−λ*Q01(B))Λ无逆调整保持全24×两Z根norm极点96，4244非零纯位置必要式仍保且免新Norm(a2)。[4244整恢复与纯位置约束](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)及4241三头整厚层闭、D(p)/D(q²−pt)普通覆盖/J7均保。保留ρ/原位置/所有支撑与28源共同相容仍开，未证有限/空；全旧成功与冻结数学输入不播。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 

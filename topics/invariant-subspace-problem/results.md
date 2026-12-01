@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二 p=0 两图的全 primitive 方向、实际首一二次与完整28源二元接口** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md)。实际K自极/切向和两a/b Bezout经B0²/四Bj^10/N^38有限普通返回，方向十RNC头生成1；只合真实i-RNC得全图首一QZ，χ一次恢复后保原定义FbarZ，共28真实余式/56列。整两根/nil/全部原费与尺度保留，48/144只Artin纤维；无逆调整延续纯位置norm非零，未证原空，0数学执行。
+
 - **严格总和二 p=0 的真实 rest pencil、完整物理恢复与非零纯位置必要式** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)。准确p0由4241付q；三rest整三次6根×v²×j2²、i列/χ与全部原27源双向，任意位置Artin纤维规范≤48、含实际三次尺度≤144。新正乘Z=σ⁵χ与原P内容、完整24再添两Z根的48 norm，σ0全支极点96给非零纯C(σ,ρ)∈I+(p)，所有泛域分母正清保零纤维。仅位置必要曲线，未证全部有限或空；全文0数学执行。
 
 - **311整个交差平方/交边零层普通排除及 ell 在整𝒟0的原逆** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-entire-ordinary-exclusion-and-ell-inverse.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-entire-ordinary-exclusion-and-ell-inverse.md)。唯一4242 FIRST 61.94487917800001s/0，H34次六原因子全部原指数、degree8全14列/唯一S²、214模数商与原17/正清/rho-free/完整RAM hash齐返；Fopen=1，普通1∈I+(𝒟,ell)。由第17系数及旧费用得Lell=w0B16+Eell，范围仅整𝒟0；Jell全部旧细面闭，V等条件单位不迁一般311。完整[小回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)，不重播。

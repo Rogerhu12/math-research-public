@@ -1,0 +1,42 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "privateFileContentsOmitted": true,
+  "successfulReads": [
+    {
+      "kind": "actual-private-read-only-transport",
+      "runId": "46652703067",
+      "jobId": 142660834360,
+      "workflowCommit": "747c7c85780ec6a3d1225b897f432f64a22ca468",
+      "pullStartUTC": "2026-12-01T13:05:54.738162+00:00",
+      "pullEndUTC": "2026-12-01T13:05:54.939462+00:00",
+      "readUTC": "2026-12-01T13:05:54.940806+00:00",
+      "readHead": "7a67c6e2a7bb20acb398f9ba17f19b066be5a28a",
+      "readmeBlob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+      "readmeUnchanged": true,
+      "targetQueueStatusExact": true,
+      "clean": true,
+      "persistentSparseIndex": "true",
+      "sparseIndexBytesBeforePull": 1031,
+      "sparseIndexBytesAfterPull": 1031,
+      "mainOrQueueWritten": false,
+      "privateFileContentsOmitted": true
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-native-private-partial-clone-pull-ff-only",
+      "before": "f9ba5906552493109e44e2a9e56238767b03e341",
+      "after": "f9ba5906552493109e44e2a9e56238767b03e341",
+      "startUTC": "2026-12-01T13:08:09.484979+00:00",
+      "pullEndUTC": "2026-12-01T13:08:14.579460+00:00",
+      "readUTC": "2026-12-01T13:08:14.594040+00:00",
+      "readmeBlob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+      "readmeUnchanged": true,
+      "queueStatusExact": true,
+      "clean": true,
+      "indexBytes": 1031,
+      "mainOrQueueWritten": false
+    }
+  ],
+  "priorFailuresNotCountedAsPulls": true,
+  "readmeAndTargetQueueNeverWritten": true
+}
