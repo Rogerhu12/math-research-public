@@ -325,3 +325,5 @@
 已证明：真W=(S1/4−S−1/4)/(2i)正规化16/32且按系数乘χ−4，保new、杀V2旧部。唯一fixed newform为I-CM fκ（π³导子/µ4强制）；故Trnew(W TnTuTv)=a_n(f)a_u(f)a_v(f)，全层32−16给原f⊗f整核且无D。W不与所有goodT交换，绝非ambient幂等投影。 [完整证明](results/R1082-the-fixed-quarter-translation-removes-the-projector-denominator-from-the-level-32-trace-kernel.md)。
 
 已证明：splitℓ真product系数a_j=uω a_{j−1}+Pj，Sℓ²读u²(ω−1)²a0+u(ω−2)P1+P2，fixed a0项在first jet全消。P1/P2逐向量等唯一一/二步非返回ℓ-neighbors的固定范数n有限genus和；首边rank1 functional、全部2/137/p及高权标仍保。裸全reverse quadric角和=d(y+/y−)−d(n)，未代带终点权。 [完整证明](results/R1082-two-quaternary-neighbor-sums-of-fixed-norm-in-the-actual-ordinary-fourier-expression.md)。
+
+已证明：inertℓ取ref Z⁻¹使高θνΛ固定。原End(O+ℓOs)经真距离2球，even含v0的frame给ℓ²；binary尺度−ℓ⁻1及low完整norm修与两(ℓ+1)裸质量合成−raw Tr_{ℓ²/1}，无ℓ+1分母。两coset壳中Fourier项首digit在固定有界指标按完整circle乘积rational而零；余原完整angular neighbor，不宣其非零。 [完整证明](results/R1082-the-inverse-reference-angle-and-the-complete-trace-to-the-fixed-upper-theta-form.md)。
