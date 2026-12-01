@@ -46,7 +46,7 @@ remote run46532137083/job142248538171@aa9fbf3a仍算fresh正常父506d，45c肩/
 
 ## 5. 规则同步与正常Git
 
-最新规则核对：2026-12-01 00:11 UTC，公开runner实际公pull/rebase 1e4bf83b88336dec994e4642c7c42b72f567cb5b；私成功pull 65d1d73dbd4ae91f4b3f69eee919b1b1295c1053。三README blob无差异；run46532137083，私仓输出已捕获。
+最新规则核对：2026-12-01 00:11 UTC，公普通pull/rebase d80426683126698eb50c30ca50111e06ea951db6；私最近成功pull 84733f48ca6b38bea59023cf645ea14f102bf7e6。三README blob无差异。
 
 23:53:34公pull后同时核私658a16c85b2ea41a5f346c25fe303e8c1f9f0727；23:53:53私pull后再核全部。runner同轮公ddb7674d0bb617289815b5e86ab535cf925f483c/私aea3c2660b79420581bf211edaf611151ad39449同blob；前读规提交全保前H。
 
