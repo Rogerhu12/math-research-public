@@ -1,8 +1,5 @@
 name: Held10 e459 actual 40 percent fixed-metric feedback
 'on':
-  push:
-    branches: [main]
-    paths: [.github/workflows/held10-a1252693-e459-feedback.yml]
   workflow_dispatch:
     inputs:
       resume_run:
@@ -35,6 +32,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
       with:
+        ref: d3bed85ce6ddae96d8fc7d33abc6c05a5c3837e8
         filter: blob:none
         fetch-depth: 1
         persist-credentials: false
@@ -177,14 +175,15 @@ jobs:
     - name: Refresh both public rules and record portable status
       if: always()
       run: |
-        mkdir -p "$RUNNER_TEMP/science"
-        if test -f "$RUNNER_TEMP/candidate-040.json"; then cp "$RUNNER_TEMP/candidate-040.json" "$RUNNER_TEMP/science/initial-candidate-040.json"; fi
+        receipt="$RUNNER_TEMP/science/workflow-receipts/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+        mkdir -p "$receipt"
+        if test -f "$RUNNER_TEMP/candidate-040.json"; then cp "$RUNNER_TEMP/candidate-040.json" "$receipt/initial-candidate-040.json"; fi
         if test -d "$RUNNER_TEMP/rules"; then
           git -C "$RUNNER_TEMP/rules" pull --rebase origin main
           git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
           git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
-          cp "$RUNNER_TEMP/rules-read-heads.txt" "$RUNNER_TEMP/science/rules-read-heads.txt"
-          sha256sum "$RUNNER_TEMP/rules/README.md" "$RUNNER_TEMP/rules/$TOPIC/README.md" > "$RUNNER_TEMP/science/rules-read-sha256.txt"
+          cp "$RUNNER_TEMP/rules-read-heads.txt" "$receipt/rules-read-heads.txt"
+          sha256sum "$RUNNER_TEMP/rules/README.md" "$RUNNER_TEMP/rules/$TOPIC/README.md" > "$receipt/rules-read-sha256.txt"
         fi
         python - <<'STATUS'
         import json,os
