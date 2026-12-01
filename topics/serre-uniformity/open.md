@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1675](results/R1675-original-component-label-mass-and-distinct-Robert-values-at-the-same-denominator.md)对同一有理除点的全部有序差聚簇，统一得到每个标签质量D_a≪p^(1/3)（含a=0），故不同非零标签≫p^(2/3)。保实际m_i后，同一r_i²的质量≪p^(2/3)/logp，所以不同r_i²≫p^(1/3)logp。深支d(C)−1、浅支d(C)个共同保η辅助后，同一原留一族恰有这么多不同本位向量；仅相应原核维数条件允许Q空。全部向量仍同线，其数目未超过可容上限，未由此排β_F零。
+
 [R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。
 
 [R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)在原 s≥5 的两种好扭上保未除 Robert 系统，证明所有 B⊂C⊂S 都有 η∈D(C)、K_C=0；每删一个活跃 i∈B，d(C) 恰降一。恰 d(C)−1 个共同外 Q 可保 η 并使 D(CQ)=Fpη，全部留一端 Z_i,p/r_i² 为同一非零向量，且全域 r_i²Z_j=r_j²Z_i−r_jt_j(Z_i)η。真双导数再精确恢复原 η。原普通有限线用单处自对偶互换重新判定：t_F≡c+t+|S|−d(S) mod2、dimSel(F*)=d(S)+t_F；没有用 η_p=0 偷加一，固定端是否非零仍待。

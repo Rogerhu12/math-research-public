@@ -4,19 +4,21 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：9b987067d18fc952920274f53d2d6ab90915ce57**（2026-12-01 04:19:47 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：ebbd68480a3b5d654f2310606eeeeb90455cec27**（2026-12-01 04:21:29 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近04:03:49已完成；04:03原生重试仍无环境。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-global-actual-first-p-primitive.md)、[完整open前态](open-archive-2026-12-01-before-integral-whole-Hecke-digits.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-original-component-mass.md)、[完整open前态](open-archive-2026-12-01-before-integral-whole-Hecke-digits.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：同一原点、原分母与本位零支
 
-[R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。
+[R1675](results/R1675-original-component-label-mass-and-distinct-Robert-values-at-the-same-denominator.md)对同一有理除点的全部有序差聚簇，统一得到每个标签质量D_a≪p^(1/3)（含a=0），故不同非零标签≫p^(2/3)。保实际m_i后，同一r_i²的质量≪p^(2/3)/logp，所以不同r_i²≫p^(1/3)logp。深支d(C)−1、浅支d(C)个共同保η辅助后，同一原留一族恰有这么多不同本位向量；仅相应原核维数条件允许Q空。全部向量仍同线，其数目未超过可容上限，未由此排β_F零。
 
-[R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)在原 s≥5 的两种好扭上保未除 Robert 系统，证明所有 B⊂C⊂S 都有 η∈D(C)、K_C=0；每删一个活跃 i∈B，d(C) 恰降一。恰 d(C)−1 个共同外 Q 可保 η 并使 D(CQ)=Fpη，全部留一端 Z_i,p/r_i² 为同一非零向量，且全域 r_i²Z_j=r_j²Z_i−r_jt_j(Z_i)η。真双导数再精确恢复原 η。原普通有限线用单处自对偶互换重新判定：t_F≡c+t+|S|−d(S) mod2、dimSel(F*)=d(S)+t_F；没有用 η_p=0 偷加一，固定端是否非零仍待。
+[R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)同Z非分裂位在v_p(q+1)≥n+1时读ξ=−v̄^−((q+1)/p^(n+1))，保浅支。深d(S)=1的全Sel_(p^n)自由秩h，Sha可除部分不删；a=⌊(s−3)/2⌋，h1仅n≤a能strict升η，h2有真全层strict类保全B标签，联合核全付。
+
+[R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)深s≥5时所有B⊂C⊂S的K_C=0，删活跃位恰降strict维一。最少d(C)−1个外Q保η后，留一Z_i,p/r_i²同非零，双导数全域恢复η。真实finite维为d(S)+t_F，t_F由c+t+|S|−d(S)奇偶判，不能从η_p=0加一。
 
 [R1669](results/R1669-original-determinantal-Robert-digits-and-minimal-fixed-auxiliary-support.md)给原前两阶共同κ的D²/E²公式及原B延伸Σr_iE=GD；盲核Y₀维u时，u个固定外Q必要且充分，原Sel=Y₀⊕R(SQ)，维数由S子集端点读取。c1t0另需非挠点才得Mordell/Sha结论。
 
@@ -32,7 +34,7 @@ R1620原P_F充分大p不可被p²除，β_F=0时R=P_F/p为真非挠，原惯性r
 
 [R1674](results/R1674-original-second-whole-test-normalized-Cartier-inverse-and-four-physical-sources.md)以原整格的规范自伴逆 L 构造第二条真 whole 输入 Φμ(r₂)，保四个实际周期与 c_hLȷv、ηL³ȷv。l=0<t且c_h∈p时两条剩余测试真独立；其余等深、c_h单位和参数相关支不外推。全中心由 π∞[−2W₂(S−B(g,j)S_e)]读取，四源及原D(r)固定；原共同导数在这两条允许行中消去，得到完整下一位行列式(8)。τ/p、c_h/η首位、全CM/SS、G★与两导皆零支均保，尚未证明指定行列式非零。
 
-[R1672](results/R1672-original-saturated-CM-test-affine-mother-and-nonzero-Abel-polynomial.md)构造原 M^sat 的实际CM测试，准确饱和阶为 l=min(vη,vb₀,vb₁)，包括t=l；t>l时首中心是原母与前驱的固定组合，全部Abel系数由同一r的J(T)=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))读取。原P3与固定H⁻³前缀迫该多项式对充分大p非恒零：Cauchy接触若成立会给次数≤5插值，却固定有理六阶差在31手算为18。仅得非零共同根至多n−1，未排指定根；t=l+1的第三源除p位、t=l全三源与共同导数商严格保留。
+[R1672](results/R1672-original-saturated-CM-test-affine-mother-and-nonzero-Abel-polynomial.md)真CM测试的饱和阶l=min(vη,vb₀,vb₁)含等深；t>l时首层由J=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))读出。原前缀与P3迫该多项式非恒零，五次Cauchy证书的固定Δ⁶在31为18；指定根仍可零。t=l+1第三源首p、等深全三源及共同导数不删。
 
 [R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)同步实际Honda/level/Hodge证明θ^(p+1)=1；正则整生成元及完整六级各尖Tate运输给全pure高权U_p∈p²，故KΩ=ℓ_H。裸权四除p为2ξ⁻¹j_bW₂(DT)/A，负κ_pol保全SS单双及三CM项；不扩大原even whole格。
 
