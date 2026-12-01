@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规则已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：e144ea924d2a2e204da20b61df3cd4af7d5c8533**（2026-12-01 16:15:46 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：cdd803d339ba354692182e6a38abac77b19d8752**（2026-12-01 16:18:36 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械测试前置；具体数学问题照查。课题要求未公认来源须库内完整证明。
 
-最近真实pull为公开Actions **15:56:17至ee879686a1cb1fb5b901d55d8c137773f69bc849**；主15:52:29至d6d6df3978a5f05a3065361f2c9b8d1272f667fb。两run46684208943/46684208900实际输出已分别读，两README相对ec6207d8空差异，[回执](notes/2026-12-01-actions-rule-pull-receipt-1552-and-1556.md)。距前次主间隔32分46秒；最新库存13185 blobs/112067248B/无超限MD。下次实际≤16:56:17，约16:20提前请求。
+最近真实pull为公开Actions **15:56:17至ee879686a1cb1fb5b901d55d8c137773f69bc849**；主15:52:29至d6d6df3978a5f05a3065361f2c9b8d1272f667fb。两run46684208943/46684208900实际输出已分别读，两README相对ec6207d8空差异，[回执](notes/2026-12-01-actions-rule-pull-receipt-1552-and-1556.md)。距前次主间隔32分46秒；最新库存13185 blobs/112067248B/无超限MD。下次实际≤16:56:17；16:20请求已提前提交，主/备用均只读，待分别读真实pull与README差异。
 
 原生00:42满盘后repo无损转/dev/shm/serre-24b8836b87e3/math-research-public并保原路径symlink；00:43:54真pull成功。R1635 push signal9后环境失效，16:12 pwd仍无环境。恢复须核本地763a73cf及R1591 stash edb85c55c150c1e4084acc9c4270fc692bb55ea5，不重推已登记稿。root独占main；非快进立即取最新头、读规则差异、重基小文本再推，不force。PAT只CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
