@@ -41,8 +41,8 @@ $$
 
 Oukhaba–Viguié 的 **Theorem 3.5** 对任一非平凡有理 $\Psi$ 给单位指数与普通类群 $\Psi$ 部分的等号，取 $p$ 部分仅需 $p\nmid [D:K]=e$。其 Remark 4.3 说明所用 $E_D$ 与 Rubin 的完整 $C_D$ 满足 $E_D^e\subset C_D\subset E_D$，故 $p$ 完成后相同。因而
 $$
- \sum_{\chi'\mid\Psi}[\mathcal O_{\chi'}:\mathbf Z_p]\,u_{\chi'}
- =\sum_{\chi'\mid\Psi}[\mathcal O_{\chi'}:\mathbf Z_p]\,b_{\chi'} .
+ \sum_{\chi'\mid\Psi}\operatorname{rank}_{\mathbf Z_p}(\mathcal O_{\chi'})\,u_{\chi'}
+ =\sum_{\chi'\mid\Psi}\operatorname{rank}_{\mathbf Z_p}(\mathcal O_{\chi'})\,b_{\chi'} .
 $$
 每项差非负，故逐项为零。此处各剩余次数均为二；这不把 $\mathcal O_\chi$ 长度乘错一个二。对原 $\chi$ 遂在 R1644 §1 的秩一格中得到
 $$

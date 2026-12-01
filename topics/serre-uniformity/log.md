@@ -235,4 +235,6 @@
 
 - 完整pf核以ε(y)=1唯一代表，Pg+S原norm准确等于平滑Robert轨；每个faithful角色导子仍pf，分布只乘Euler因子。已亲读OV Theorem3.5/Remark4.3与Rubin9.6/11.6，用有理faithful总指数和逐项上界真推出单角色格指数b，避免未取得1991正文的依赖。
 - 原χ局部log的a,a′两O坐标同时检测p次幂，b=0双零会给原selfdual V的未歧类群商而矛盾。除p^b后的真单位轨给有理p-relaxed行，分歧跳互换分辨finite；逐原B的1/2来自Fr_ℓ平方，未假普通行在B非零。
-- global及root全文独审、逐源核；R1642已推7293be582dcb1db8b85c03b15e2dbe9feb665cac。H前态逐字归档，01:52原生仍明确无可用环境；实际pull01:25:34，两README空差异，继续授权API非force。无数学程序，O0–O6全OPEN。
+- global及root全文独审、逐源核；R1642已推7293be582dcb1db8b85c03b15e2dbe9feb665cac。H前态逐字归档，本轮原生仍明确无可用环境；实际pull01:25:34，两README空差异，继续授权API非force。无数学程序，O0–O6全OPEN。
+
+R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免环扩张次数与加法子群指数的记号混淆；论证和结论不变。
