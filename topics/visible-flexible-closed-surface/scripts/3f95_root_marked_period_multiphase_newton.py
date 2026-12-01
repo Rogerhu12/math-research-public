@@ -25,6 +25,34 @@ def module(path):
 BASIS = np.array([[[1., 0.], [0., 0.]],
                   [[0., 2.**-.5], [2.**-.5, 0.]],
                   [[0., 0.], [0., 1.]]])
+CHECKPOINT = None
+
+
+def checkpoint_file(adj, period, family, rule, h, shift, purpose):
+    if CHECKPOINT is None:
+        return None
+    def controls(f):
+        if hasattr(f, "controls"):
+            return f.controls
+        return controls(f.family)+f.amount*f.direction
+    root = family
+    while hasattr(root, "family"):
+        root = root.family
+    identity = dict(coefficients=adj.sha(controls(family)), physical=root.physical,
+        rule=[rule.nr, rule.nu, rule.p, len(rule.terms)],
+        phase=float(h).hex(), shift=float(shift).hex(), purpose=purpose,
+        sources=[hashlib.sha256(Path(p).read_bytes()).hexdigest()
+                 for p in (__file__, adj.__file__, period.__file__)])
+    key = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()
+    return CHECKPOINT/(purpose+"-"+key+".npz")
+
+
+def atomic_checkpoint(path, **arrays):
+    if path is None:
+        return
+    with path.with_suffix(".partial").open("wb") as stream:
+        np.savez_compressed(stream, **arrays)
+    path.with_suffix(".partial").replace(path)
 
 
 def sqrt_data(A):
@@ -64,8 +92,62 @@ def residual_matrix_rows(adj, H0, H1, normalize=False):
 def phase_data(adj, period, family, phases, shift_rate, rule):
     times = np.r_[0., phases]
     shifts = shift_rate*times
-    z, H, residuals = adj.solve_pair(period, family, times, shifts, rule)
+    z, H, residuals = [], [], []
+    for h, shift in zip(times, shifts, strict=True):
+        path = checkpoint_file(adj, period, family, rule, h, shift, "potential")
+        cached = path is not None and path.exists()
+        if cached:
+            with np.load(path, allow_pickle=False) as archive:
+                zz, HH, residual = archive["z"], archive["H"], float(archive["residual"])
+            if zz.shape != (rule.size, 2) or HH.shape != (2, 2):
+                raise ValueError("checkpoint shape differs from its exact Rule")
+        else:
+            zz, residual = period.solve(family, h, shift, rule)
+            HH = period.energy(family, h, shift, rule, zz)
+            atomic_checkpoint(path, z=zz, H=HH, residual=residual)
+        z.append(zz); H.append(HH); residuals.append(residual)
+        print(json.dumps(dict(stage="actual-period-potential", phase=float(h),
+            cached=cached, sparse_residual=residual, H=HH.tolist())), flush=True)
     return times, shifts, z, H, residuals
+
+
+def basis_adjoints(adj, period, family, h, shift, rule, z):
+    """All three exact matrix-basis adjoints, sharing each actual six-jet call."""
+    path = checkpoint_file(adj, period, family, rule, h, shift,
+                           "adjoint-"+adj.sha(z))
+    if path is not None and path.exists():
+        with np.load(path, allow_pickle=False) as archive:
+            result = archive["basis_adjoints"]
+        if result.shape != (3, *family.controls.shape):
+            raise ValueError("coefficient checkpoint shape differs")
+        return result
+    out = np.zeros((3, *family.controls.shape))
+    angle = family.rate*float(h)
+    cs, sn = np.cos(angle), np.sin(angle)
+    rotation = np.array(((cs, -sn, 0.), (sn, cs, 0.), (0., 0., 1.)))
+    time = family.space.time([float(h)])[0]
+    for j, ids in enumerate(rule.ids):
+        for x, u, weight, grad in rule.terms:
+            actual_u = (u+shift) % (2*np.pi)
+            Q, _, inverse, rho = adj.metric_data(family.six(j, x, actual_u, h))
+            e = period.trial(z, ids, grad)
+            stress = e[None] @ BASIS[:, None] @ np.swapaxes(e[None], -1, -2)
+            T = adj.coenergy_metric_adjoint(inverse[None], rho[None], stress)
+            dQ = 2*weight*(Q[None] @ T)
+            shape = (3, len(x), len(u), 3)
+            dx, du = (6*dQ[..., 0]).reshape(shape), (2*np.pi*dQ[..., 1]).reshape(shape)
+            radial = family.space.factors(j, x)
+            aa = family.basis.angular(actual_u-angle, family.space.modes, 0)
+            au = family.basis.angular(actual_u-angle, family.space.modes, 1)
+            spatial = np.einsum("xr,uk,bxuc->brkc", radial[1], aa,
+                                dx @ rotation, optimize=True)
+            spatial += np.einsum("xr,uk,bxuc->brkc", radial[0], au,
+                                 du @ rotation, optimize=True)
+            out += time[None, :, None, None, None]*spatial[:, None]
+    atomic_checkpoint(path, basis_adjoints=out)
+    print(json.dumps(dict(stage="actual-three-period-adjoints", phase=float(h),
+        sha256=adj.sha(out), complete_position_unknowns=family.controls.size)), flush=True)
+    return out
 
 
 def residual_values(adj, Hs, weights, normalize):
@@ -78,15 +160,15 @@ def residual_system(adj, period, family, phases, weights, shift_rate, rule, norm
     times, shifts, zs, Hs, solve_residuals = phase_data(
         adj, period, family, phases, shift_rate, rule)
     # Linearity in C permits reusing exactly three initial-phase adjoints.
-    initial_basis = np.array([adj.coefficients_adjoint(
-        period, family, times[0], shifts[0], rule, zs[0], E) for E in BASIS])
+    initial_basis = basis_adjoints(adj, period, family, times[0], shifts[0], rule, zs[0])
     rows, values = [], []
     for i, weight in enumerate(weights, start=1):
+        future_basis = basis_adjoints(adj, period, family, times[i], shifts[i], rule, zs[i])
         for value, C0, Ci in residual_matrix_rows(adj, Hs[0], Hs[i], normalize):
             coordinates = np.einsum("aij,ij->a", BASIS, C0)
             initial = np.tensordot(coordinates, initial_basis, axes=(0, 0))
-            future = adj.coefficients_adjoint(
-                period, family, times[i], shifts[i], rule, zs[i], Ci)
+            future = np.tensordot(np.einsum("aij,ij->a", BASIS, Ci),
+                                  future_basis, axes=(0, 0))
             rows.append(np.sqrt(weight)*(initial+future).ravel())
             values.append(np.sqrt(weight)*value)
     return np.array(values), np.array(rows), Hs, solve_residuals
@@ -107,6 +189,7 @@ def minimum_norm_step(D, r, relative_cutoff):
 
 
 def main():
+    global CHECKPOINT
     p = argparse.ArgumentParser()
     p.add_argument("--factory", type=Path, required=True)
     p.add_argument("--inputs", nargs="+", type=Path, required=True)
@@ -132,7 +215,11 @@ def main():
     p.add_argument("--coefficient-archive", type=Path)
     p.add_argument("--candidate-out", type=Path)
     p.add_argument("--candidate-scale", type=float, default=1.)
+    p.add_argument("--checkpoint", type=Path)
     o = p.parse_args()
+    if o.checkpoint:
+        CHECKPOINT = o.checkpoint
+        CHECKPOINT.mkdir(parents=True, exist_ok=True)
     if not 0 <= o.relative_cutoff < 1 or o.fd_step <= 0:
         raise ValueError("invalid numerical cutoff or finite-difference step")
     if o.candidate_out and not o.coefficient_archive:
@@ -241,3 +328,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
