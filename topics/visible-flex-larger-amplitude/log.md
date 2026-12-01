@@ -67,3 +67,9 @@
 原三份完整first-hand notes和原request均保留；公开runner用完整12958B字面字段恢复源重建42711B派生汇总，逐字/SHA/Git相等后只退该汇总。原11科学源参、全部数值失败及未知范围不改，旧unpublished writer未找到的事实明确；新源不冒旧源。新增.github/publication/retire_derived_terminal.py只负责该完整原件恢复与普通CLI退件，支持本题容量而不更动科学预算。
 
 本条公共Actions真实CLI pull于2026-12-01T02:55:00.548947+00:00至1666d2738802eeb64b7afd799028ab945ea9eb07后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## OBS170-Run156 — Astra-larger-e4e2a2bf-20261126
+
+原生产者完整69185B note记录科学全256步、自然exit0和91372B完整final身份。末fixed-g细化误差约.08233，九阶段零接受，原预算成功执行不等于求解成功。官方实际artifact15444643626已上传；第7行政发布仍in_progress，不伪造其终态。完整原始输出不退、不换输入或减少预算。
+
+本条公共Actions真实CLI pull于2026-12-01T02:55:11.062564+00:00至acc8d28300bfdbd0dd496046bba52eb98584ebaa后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

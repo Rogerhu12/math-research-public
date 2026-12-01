@@ -8,9 +8,9 @@
 
 ## 两条完整求解线继续
 
-Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；02:07实际note已235/256步，stage11下步3，固定g 8909573a。原阶段未达标，child exit仍未终。12stage共256步及全LSMR、训练+doubled、真实clock补点、五phase、21整网全保；按完整word/g/source/下一stage+iteration+damping和artifact续接，75非完成。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json；活source不动。
+Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356已完成原12stage/256步并自然exit0；九个同冻g阶段零接受，末doubled196800点误差.08233166046527529。原artifact15444643626已实际上传；这次输入未达标，未证明失败机制或一般障碍。全原报告/字/网格保留，见notes/2026-12-01-run156-complete-original-budget-and-unsuccessful-refinement.md；继续Run157完整新构造与真实帽边界匹配。
 
-Run157整world坐标联立帽的完整13件原包与逐time续算已全核，独立首次公开启动器也已备，容量处理中，尚未实际启动。固定1/1024幅窗、12完整design seeds、唯一freeze及F1–F3全空间/角/时间预算不变；固定材料q+πT/2网格反解各行clock，离散normal-pair不冒全reach。R1228闭比较族D<3.693/reach≥.4025/δmat>.817/δE>0只有band共同g；全三Gram、真pole/seams、全t与整闭管仍要付。
+Run157整world坐标联立帽科学六件147960B已全核待容量刊入；完整行政/manifest/未激活首启模板及两个workflow已由169实际刊main，尚未启动科学。固定1/1024幅窗、12完整design seeds、唯一freeze及F1–F3全空间/角/时间预算不变；真实材料clock网格和连续reach缺口保持，所有科学输入需完整就位再一次首启。
 
 ## 静态闭焊与宏幅
 
