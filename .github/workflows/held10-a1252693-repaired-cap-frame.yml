@@ -20,6 +20,8 @@ jobs:
       canonical_run: ${{ steps.resolve.outputs.canonical_run }}
       canonical_artifact: ${{ steps.resolve.outputs.canonical_artifact }}
       annular_artifact: ${{ steps.resolve.outputs.annular_artifact }}
+      canonical_resolution: ${{ steps.resolve.outputs.canonical_resolution }}
+      feedback_science_id: ${{ steps.resolve.outputs.feedback_science_id }}
     steps:
     - id: resolve
       uses: actions/github-script@v7
@@ -31,7 +33,7 @@ jobs:
           const geo=46691416299;
           const canonical='Held10 actual fixed-U canonical collars at depths eight and ten';
           const annular='Held10 frozen 0.4 metric annular curvature and shoulder diameter';
-          if(context.eventName==='workflow_run' && (evt.head_repository.full_name!==owner+'/'+repo || !(evt.name===canonical || (evt.name===annular && evt.id===geo)))) {
+          if(context.eventName==='workflow_run' && (evt.head_repository.full_name!==owner+'/'+repo || evt.head_branch!=='main' || !(evt.name===canonical || (evt.name===annular && evt.id===geo)))) {
             core.setOutput('available','false');fs.writeFileSync('resolution.json',JSON.stringify({unrelated:true}));return;
           }
           const opts={owner,repo};
@@ -44,18 +46,20 @@ jobs:
             const rs=await github.rest.actions.listWorkflowRuns({...opts,workflow_id:'held10-a1252693-q151-canonical-depths.yml',status:'completed',branch:'main',per_page:40});
             ids=rs.data.workflow_runs.filter(v=>v.name===canonical && v.head_repository.full_name===owner+'/'+repo).map(v=>v.id);
           }
-          let cid=null,ca=null;
+          let cid=null,ca=null,cr=null;
           for(const id of ids){
             const rr=(await github.rest.actions.getWorkflowRun({...opts,run_id:id})).data;
-            if(rr.name!==canonical || rr.head_repository.full_name!==owner+'/'+repo)throw Error('Unexpected canonical source workflow');
-            const a=(await arts(id)).filter(x=>x.name==='held10-fixed-u-canonical-8-10-'+id);
+            if(rr.name!==canonical || rr.head_branch!=='main' || rr.head_repository.full_name!==owner+'/'+repo)throw Error('Unexpected canonical source workflow');
+            const all=await arts(id),a=all.filter(x=>x.name==='held10-fixed-u-canonical-8-10-'+id),rrs=all.filter(x=>x.name==='held10-canonical-feedback-resolution-'+id);
             if(a.length>1)throw Error('Duplicate canonical science artifact');
-            if(a.length){cid=id;ca=a[0].id;break;}
+            if(a.length && rrs.length===1){cid=id;ca=a[0].id;cr=rrs[0].id;break;}
           }
-          const result={geometry_run:geo,annular_artifact:aa[0]?.id||null,canonical_run:cid,canonical_artifact:ca};
+          const ff=(await arts(46686173152)).filter(x=>x.name==='held10-e459-feedback-science-46686173152-1');
+          if(ff.length>1)throw Error('Duplicate feedback science archive');
+          const result={feedback_science_id:ff[0]?.id||null,geometry_run:geo,annular_artifact:aa[0]?.id||null,canonical_run:cid,canonical_artifact:ca,canonical_resolution:cr};
           fs.writeFileSync('resolution.json',JSON.stringify(result,null,2));
           for(const [k,v] of Object.entries(result))core.setOutput(k,String(v||''));
-          core.setOutput('available',String(Boolean(ca&&aa.length)));
+          core.setOutput('available',String(Boolean(ca&&aa.length&&ff.length)));
     - uses: actions/upload-artifact@v4
       with:
         name: held10-repaired-frame-resolution-${{ github.run_id }}
@@ -66,6 +70,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
+      EXPECTED_FEEDBACK_SCIENCE_ID: ${{ needs.resolve.outputs.feedback_science_id }}
       TOPIC: topics/visible-flex-held-10pct
       RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
       OPENBLAS_NUM_THREADS: '1'
@@ -97,11 +102,38 @@ jobs:
         path: ${{ runner.temp }}/canonical
     - uses: actions/download-artifact@v4
       with:
+        artifact-ids: ${{ needs.resolve.outputs.canonical_resolution }}
+        run-id: ${{ needs.resolve.outputs.canonical_run }}
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/canonical-resolution
+    - uses: actions/download-artifact@v4
+      with:
         artifact-ids: '15507745739'
         run-id: '46669413676'
         github-token: ${{ github.token }}
         merge-multiple: true
         path: ${{ runner.temp }}/joint
+    - name: Locate any original finite-core receipt archived by an earlier canonical driver
+      id: locate
+      run: |
+        python - <<'LOCATE'
+        import os
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP'])/'canonical'
+        row=list(r.rglob('received-files-sha256.json'));assert len(row)==1
+        d=row[0].parent/'continuous-cores/depth-8'
+        need=(d/'repaired-first-span.json').exists() and not (d/'original-native-return.json').exists()
+        with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('feedback='+str(need).lower(),file=f)
+        LOCATE
+    - uses: actions/download-artifact@v4
+      if: steps.locate.outputs.feedback == 'true'
+      with:
+        artifact-ids: ${{ needs.resolve.outputs.feedback_science_id }}
+        run-id: '46686173152'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/original-feedback
     - name: Reuse the three source-bound scientific returns
       run: |
         python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
@@ -117,6 +149,8 @@ jobs:
         source=Path(os.environ['TOPIC'])/'scripts/resume_a1252693';sys.path.insert(0,str(source/'tail'))
         from q151_feedback_collar_stages import digest,read,rules,command
         rules(r)
+        resolution=read(r/'canonical-resolution/resolution.json')
+        assert resolution['run']==46686173152 and resolution['artifact']==int(os.environ['EXPECTED_FEEDBACK_SCIENCE_ID']) and resolution['attempt'] in (1,None)
         rp=list((r/'canonical').rglob('received-files-sha256.json'));assert len(rp)==1
         cm=read(rp[0]);base=rp[0].parent;field=r/'joint/ring-target-002/field-008.npz';geo=field.with_name('geometry-008.json')
         assert digest(field)=='f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975'
@@ -126,11 +160,20 @@ jobs:
         if len(manifests)>1:raise ValueError('Annular certificate manifest is ambiguous')
         for depth in (8,10):
             folder=base/f'continuous-cores/depth-{depth}';deep=folder/'continuous.json';first=folder/'repaired-first-span.json';nat=folder/'original-native-return.json'
+            external_native=False
+            if first.is_file() and not nat.is_file():
+                if depth==10:nat=base/'jets10/return.json'
+                else:
+                    pp=list((r/'original-feedback').rglob('progress.json'));assert len(pp)==1
+                    rel='deep-00/jets/return.json';nat=pp[0].parent/rel
+                    assert read(pp[0])['completed']['deep-00/jets'][rel]==digest(nat)
+                    external_native=True
             if 'curvature.json' not in m or not all(p.is_file() for p in (deep,first,nat)):
                 receipts[depth]={'paid':False,'reason':'The required joined-root or unchanged-outer certificate is incomplete'};continue
             cc=manifests[0].parent;cart=cc/'cartan.json';cur=cc/'curvature.json'
             for p in (cart,cur):assert digest(p)==m[p.name]
-            for p in (deep,first,nat):assert digest(p)==cm[str(p.relative_to(base))]
+            for p in (deep,first):assert digest(p)==cm[str(p.relative_to(base))]
+            if not external_native:assert digest(nat)==cm[str(nat.relative_to(base))]
             result=out/f'rebound-{depth}.json'
             command(r,[sys.executable,'-u',source/'geometry/rebind_repaired_first_span.py','--field',field,'--geometry',geo,'--cartan',cart,'--curvature',cur,'--deep-frame',deep,'--native-return',nat,'--corrected-first-span',first,'--out',result])
             d=read(deep);z=read(result);seam=read(first);assert seam['exact_target_meridian_common_twojet']
@@ -139,6 +182,7 @@ jobs:
                 'complete_finite_cap_metric_upper':max(d['maxima']['metric']['upper'],z['complete_registered_annular_metric_upper']),
                 'first_span_normalized_corrections':seam['normalized_change_from_original_first_polynomial']}
         rules(r);(out/'received.json').write_text(json.dumps(receipts,indent=2)+'\n');print(json.dumps(receipts))
+        if not any(v['paid'] for v in receipts.values()):raise RuntimeError('Neither depth produced a complete registered physical-cap return; inspect received.json')
         BIND
     - uses: actions/upload-artifact@v4
       if: always()
