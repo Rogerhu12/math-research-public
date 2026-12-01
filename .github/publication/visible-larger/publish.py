@@ -120,7 +120,7 @@ def path_ok(name):
             part.startswith(".git") for part in PurePosixPath(name).parts[1:]) or any(c in name for c in "\\*\n\r\0?[]") or ".." in PurePosixPath(name).parts:
         raise ValueError("invalid payload path "+repr(name))
     workflows=re.fullmatch(r"\.github/workflows/visible-larger-[a-z0-9-]+\.ya?ml",name)
-    admin=re.fullmatch(r"\.github/administrative/visible-larger-run157/[A-Za-z0-9_-]+\.(?:py|json|md)",name)
+    admin=re.fullmatch(r"\.github/administrative/visible-larger-run(?:157|158)/[A-Za-z0-9_-]+\.(?:py|json|md)",name)
     if not (name.startswith(TOPIC) or workflows or admin) or name in RULES:
         raise ValueError("outside authorized publication scope: "+name)
     return name
