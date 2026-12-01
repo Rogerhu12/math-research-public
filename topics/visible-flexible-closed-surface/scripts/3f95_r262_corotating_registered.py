@@ -21,9 +21,10 @@ def main():
     parser=argparse.ArgumentParser(add_help=False,allow_abbrev=False)
     parser.add_argument('--basis-rotation-rate',type=float,choices=(1.,1.5))
     parser.add_argument('--grouped-normal',action='store_true')
+    parser.add_argument('--compact-edge',action='store_true')
     options,rest=parser.parse_known_args()
     sys.argv=[sys.argv[0],*rest]
-    grouped=options.grouped_normal
+    grouped=options.grouped_normal or options.compact_edge
     original=driver.module
     runtime={}
     def module(name):
@@ -39,7 +40,8 @@ def main():
             if options.basis_rotation_rate is not None:
                 load('3f95_r262_corotating_rate').install(C,value,options.basis_rotation_rate)
             if grouped:
-                load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture)
+                edge=load('3f95_r262_corotating_compact_edge') if options.compact_edge else None
+                load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture,compact_module=edge)
             if require_fixture:
                 underlying=C.Contacts
                 class WithPhysicalCheck(underlying):
@@ -47,6 +49,20 @@ def main():
                         super().__init__(gs,c,*args,**kwargs)
                         C.R.emit('actual-corotating-all-couplings-fixture',
                                  **checks.run(C,N,gs[0],c))
+                        if options.compact_edge:
+                            g=gs[0]
+                            reference=Path(sys.argv[sys.argv.index('--shoulder')+1])
+                            parent=Path(sys.argv[sys.argv.index('--parent')+1])
+                            fine=type(g.s)(reference,parent,24,g.s.modes,g.s.time_degree)
+                            for key in ('material_floor','material_headroom','diameter_search',
+                                        'curvature_search','offset_search'):
+                                setattr(fine,key,getattr(g.s,key))
+                            child,transfer=C.R.P.prolong(c,24,fine.modes,fine.time_degree)
+                            grid=type(g)(fine,11,29,5,.317,'actual-compact-edge-on-24-spans')
+                            result=checks.run(C,N,grid,child,check_nesting=False)
+                            C.R.emit('actual-compact-edge-nonempty-physical-fixture',
+                                     same_parent_and_g=fine.identity()==g.s.identity(),
+                                     prolongation=transfer,**result)
                 C.Contacts=WithPhysicalCheck
         return value
     driver.module=module
