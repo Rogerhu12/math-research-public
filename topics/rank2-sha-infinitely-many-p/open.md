@@ -102,6 +102,8 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 原split q−1旁路也继续：四次Katz中心二矩、真实K0≠0及垂直变量恢复全原阵列已证；固定lowcritical/Eisenstein–Kronecker槽的全q加权非零仍待，不能从单shell非零推得。此前所有精确条件见上方完整档。
 
+新增普通研究素数入口：[p完全拆KI的完整usual判据](results/R1082-a-split-ordinary-study-prime-and-the-complete-heegner-derivative-at-a-double-inert-ring-prime.md)仍保χ137(p)=−、双惰q、全136/两32与同q参考单位；真实整群环等式2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j恢复原球，二阶仍是单位×目标导数。两p位可独立整换单权端，指定全球系数非零仍待。
+
 ## 本卷新结论
 
 
@@ -128,3 +130,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：真实compact三线范数J=(q+1)/q³，含全部Ad/ζ后βtri=1/(q+1)²；两本原Cartan配对各为cη(q−1)/(q+1)。保原raw trace q(q+1)与Gaussian新向量真实Whittaker/Rankin范数后，相对平方=[q(q+1)/((q−1)cη)]²，估值4/φ(p^a)（单局部幅度2/φ），无隐藏额外moving Ad因子；其余全局137、∞相位与原γ周期仍待。 [完整证明](results/R1082-the-squared-moving-prime-comparison-for-two-old-spheres-and-two-primitive-cartan-tests.md)。
 
 已证明：真实level32q²模形式整同余fη≡f+q^(κ−1)Vq²f，把midpoint newvector映到原两端s0−s∞；绝不可约约化证同一实际curve上饱和。完整T迹除h(1−ε)(1−ε⁻¹)给本原r_g，其约化是全digit旧球和的共同单位倍，保所有136/双32及每父Artin原点。PT已付sameq参考使每个η的原max-CM值单位，未除T迹估值恰2/φ；target值modp非零恰原导数非零，不从平方取相位。 [完整证明](results/R1082-the-primitive-moving-gaussian-form-on-the-maximal-cartan-cm-packets.md)。
+
+已证明：新增p完全拆KI且χ137(p)=−的正密度射线，q仍双惰、pa∥q+1。分清全ring field无全局p扭、degree-pa residue非anomalous及任意unram Hall field的CM étale torsion提升；全136/双32/Hall后的log/p整格与usual桥保持。split normalizer及联合Kummer重付，同q参考W′单位。完整去p算子(1−T/u)为群环单位，精确消去得2c_j b_j^κ A_j=(p−uε_j Z⁻¹)P_j，原二阶为−(p+u)(p−u)WγW′/(4cγc0bγ^κb0^κ)。两p位可整交换单权端；目标全局非零仍欠。 [完整证明](results/R1082-a-split-ordinary-study-prime-and-the-complete-heegner-derivative-at-a-double-inert-ring-prime.md)。
