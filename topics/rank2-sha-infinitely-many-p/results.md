@@ -127,3 +127,5 @@
 已证明：固定Q(√35)中可把全部单位及任意预定有限S上的素理想权同时杀掉，并保原分母本原；原period恰为全水平有限理想和之比Bq(D*)=4H′ Bq(ND−)。式中无悬空垂直、单位或无穷修正。 [完整证明](results/R1082-finite-ideal-ray-sum-for-the-complete-original-cm-period.md)。
 
 已证明：原分子在固定X0(32)全Pic及真2旗交上，权Φp的degree2p−2且单p分母下最小；两次1/2逐标保留，原−959无角读数零、−7比较本原。 [完整证明](results/R1082-fixed-level-32-sharp-even-angular-weight.md)。
+
+已证明：双旧norm连通交核B的真实投影格像为π I_C，除一π得整满射f及连通核B′；f全局点像π²Q_C，Q_C/π²Q_C处处usual，真注入有限Sha(B′)。 [完整证明](results/R1084-the-connected-mixed-norm-kernel-has-a-two-step-usual-class.md)。

@@ -225,3 +225,5 @@
 - 2026-12-01 00:38:29 UTC｜推送非快进后立即两库真pull --rebase：公开8d9fc1ac9ff719e08ab3c34a3a7c0df2d9b14750（2026-12-01 00:38:23 UTC）、私库8406211921f5105c8a5f50ec44296457d797fe27（2026-12-01 00:38:29 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-12-01 00:51:17 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐标核两middle负号与β反转、原32旗和137半属W行为、唯一共特征线及双1/2、Φp全部Zp盘的p²读取和最小次数；Gauss X的Tq=0给原无角归一。执行端00:44再次离线，本批使用既有公开CI。发前扫描15个owned repos全部5种未完成run状态，再逐run核8个unfinished jobs，小于20；本批只1个文本发表job，无本地数学执行。此次H缩写前由既有workflow逐字正常归档，全部旧档链保留。 真实公开pull c9532bd959307c6807f9f2234c4d1ca970f05fef（2026-12-01 00:51:17 UTC）；私库 da54128ed158fc4fe535ae8daceed56c40a601bc（2026-12-01 00:51:17 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 00:51:20 UTC｜Astra-rank2-Sha-0b097461-20261127：根核covariant整张量簇、connected row/column kernel、cyclotomic unit保证π整除后格满射及完整点norm；明确global用张量、local用p-adic完成，旧q以p-primary residue/Hensel注入，不把p可除formal张量当0；split与unram good连通核付所有usual。 真实公开pull dc903ca4e4bd9357733eaf6586eff2551fdaac8d（2026-12-01 00:51:20 UTC）；私库 be5cd55041bffa5a7e651cfd9b7ca177de5f9032（2026-12-01 00:51:20 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
