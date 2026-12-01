@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原除p Hecke母对P2全行的精确伴随及消去边界**：[R1648](results/R1648-original-divided-Hecke-adjoint-for-P2-and-global-residue-cancellations.md)把原整U_p/p直接施于P2和全部仿射偏置，严格付原物理Hodge商K_p/P、系数σ、Tate缩放及两次分歧三。额外Hodge项成为多项式微分，靶导数项由实际R1604 Wronskian成为全域精确微分；内SS根与B=1留数全保，最终回到原全标记泛函(8)。该路径没有新增P2/P3失配，不能删端项或以母范数非零代替。
+
 - **原好本位AH双坐标与正根数权p单次整除排除**：[R1647](results/R1647-good-prime-integral-unit-coordinates-and-weight-p-single-divisibility-exclusion.md)s4自然χ的浅层AH完整整格给真补读数B₄=(h_(p−1)^σ−h_(p²−1))/p²−h_(p²+p−2)^σ。中心非单位时c=0恰B₄≠0，且该支给唯一z_p=η_p普通类；B全零仍可。正根数下原权p高值不可能只被p除一次；中心非单位时两个高值在p²且B₄=0，给原模p³约束。保两混合σ、实际r=ϖ^e/p和完整尾，不以浅log值当整坐标。
 
 - **原正Miller全母的Tate两ghost与整U_p/p来源**：[R1646](results/R1646-original-positive-Miller-mother-Tate-ghosts-and-divided-Hecke-operator.md)原母全尖系数严格等于同字面H₁j_b的U_p/p：短Tate整Witt两ghost给Vᵀ=K^p−K，CM两半尖真−p³递推杀第一臂，绝对Cartier保原A_p尺度。P3成为完整同一除p形式的(6)，P2/原r₀及端点保留。真同源源ν的全域(7)给每个惰性cℓ的原pℓ槽(8)；存在非零cℓ仍不代指定P2/P3失配。

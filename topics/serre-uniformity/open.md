@@ -51,6 +51,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1648](results/R1648-original-divided-Hecke-adjoint-for-P2-and-global-residue-cancellations.md)把原整U_p/p直接施于P2和全部仿射偏置，严格付原物理Hodge商K_p/P、系数σ、Tate缩放及两次分歧三。额外Hodge项成为多项式微分，靶导数项由实际R1604 Wronskian成为全域精确微分；内SS根与B=1留数全保，最终回到原全标记泛函(8)。该路径没有新增P2/P3失配，不能删端项或以母范数非零代替。
+
 [R1646](results/R1646-original-positive-Miller-mother-Tate-ghosts-and-divided-Hecke-operator.md)原母全尖系数严格等于同字面H₁j_b的U_p/p：短Tate整Witt两ghost给Vᵀ=K^p−K，CM两半尖真−p³递推杀第一臂，绝对Cartier保原A_p尺度。P3成为完整同一除p形式的(6)，P2/原r₀及端点保留。真同源源ν的全域(7)给每个惰性cℓ的原pℓ槽(8)；存在非零cℓ仍不代指定P2/P3失配。
 
 [R1641](results/R1641-original-height-two-logarithm-and-complete-marked-mother-polynomial.md)原母D_*=2W(1−B)，W为同物理p² log的完整Cartier块，附加点与Frob全付。两真实CM标记由实际四混合项的三个短槽(10)读取；(4a)只需真3p整数分子，固定3的carry不删。Fermat商分部恢复全部内点PL_w，混合投影虽只含w(1),w(1/2)，不代全母低秩。安全Taylor窗与全r₀/两偏置行保留，指定失配仍开。
