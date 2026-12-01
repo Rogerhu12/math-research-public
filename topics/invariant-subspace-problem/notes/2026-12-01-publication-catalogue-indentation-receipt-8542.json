@@ -1,0 +1,69 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T18:16:52.399144+00:00",
+  "sourceCommit": "e67a9ba35210e3e2501ecc3fa70d672f54ce5f89",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43674463008-1/publication-file-manifest.json",
+      "beforeBlob": "f9938e7dea2348a80d645f7945c1916d95e028bc",
+      "beforeBytes": 548013,
+      "beforeSHA256": "80e4a27afd745bd1d21e380a1cb841b86c8b295c2adef7b4e34c730f696140d7",
+      "afterBytes": 453951,
+      "afterSHA256": "c18a0a46a2a6815684972bfcd0e4bdb5eadbe0d9733af9390a71e4a5463c6db6",
+      "bytesSaved": 94062,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "catalogueFormat": "r150-saturated-third-global-actual-publication-files-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43672221411-1/publication-file-manifest.json",
+      "beforeBlob": "1de2c47af896ee824b7f80b0db9ed8b1175c66e3",
+      "beforeBytes": 406799,
+      "beforeSHA256": "6488c3f2b1352a4ef271411ae5a3d8d1ef23b8ad7988ee9d1070d53866580045",
+      "afterBytes": 335417,
+      "afterSHA256": "955946d668044fe139c1a4550cdcd9e5af2f2272d74ec2db5ae5645c45296fa9",
+      "bytesSaved": 71382,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "catalogueFormat": "r150-saturated-third-global-actual-publication-files-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-second-page-actions-789f/43662590949-1/publication-file-manifest.json",
+      "beforeBlob": "815c82f2d577240ed41a8c73a41c4d585f5e4aaf",
+      "beforeBytes": 350126,
+      "beforeSHA256": "ea054e523e090e9793ec5d84468542a6d3b51426bc060797f2a11e6ef8fbba8a",
+      "afterBytes": 290984,
+      "afterSHA256": "8c0085345d5d1cfc10b42de8fef29c4407a64061403823bad592572c02c4b035",
+      "bytesSaved": 59142,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "catalogueFormat": "r150-saturated-second-page-actual-publication-files-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-second-page-actions-789f/43660606254-1/publication-file-manifest.json",
+      "beforeBlob": "49141fcd9c3c043156b76ea5ac5689aee1b655f5",
+      "beforeBytes": 324370,
+      "beforeSHA256": "c8a4532ed0b844b5636f7c5871b0288c0304c5d1a071b8e682b1f282c35934e0",
+      "afterBytes": 269098,
+      "afterSHA256": "554b820000943eb073c955554a9eb4b991445f6b0d022d3c30a200fbfba1fb17",
+      "bytesSaved": 55272,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "catalogueFormat": "r150-saturated-second-page-actual-publication-files-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43670796654-1/publication-file-manifest.json",
+      "beforeBlob": "768a3c910c9fab8020a1306560c01b5e48423756",
+      "beforeBytes": 304945,
+      "beforeSHA256": "0e1681489f6651d521ffdfd8fdadc9c5557c856dc8240ee1b76e84dc96dd9a53",
+      "afterBytes": 251383,
+      "afterSHA256": "33e7f452327bd226390b1031f3091791ba521df9563c7a37c52daf57334a790c",
+      "bytesSaved": 53562,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "catalogueFormat": "r150-saturated-third-global-actual-publication-files-v1"
+    }
+  ]
+}

@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4275. 已证明：固定K完整四加一Hankel射影方案长度恰48，strictsum2共同头全J的同一固定tau物理纤维≤3456。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-projective-four-one-Hankel-length-forty-eight-and-physical-fibre-3456.md)：两primitive ordinary排对角与旧非零R给全零维，四chart自足Hilbert–Burch/Euler计全重数；全部四minor、实际Sym5/d1与2×6×2×3恢复保原K/P/H/mean/FbarZ及尺度，未排空，0数学执行。
+
 - **4274. 已证明：strictsum2全J以H4旧单位头恢复ri，真实G为两方向；六K普通等价四边，同点P6/四高H/四mean全保。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md)：完整P4/self/低H费和实际J/Z split投影，旧ib/cd枢轴及非零收缩误差都返原源；η整三次/28-FbarZ/∞/实际尺度不删，17496仅保原有限范围，0数学执行。
 
 - **4273. 已证明：整Xi零面由真实P4/N6、P5/N7和bare三Gram content回返三actual tail，完整七行/五mean保一次δ与混合平方费。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-actual-P4-N6-P5-N7-and-whole-three-tail-conic-recovery.md)：两个已有单位头三角恢复θ1/θ2，第三头字面为1；原P4/P5两向准确，不反Θ5/normal/Phi/五Gram。仍保全部原高PN与实际位置条件，0数学执行。

@@ -152,6 +152,25 @@ for key,name in {"H":"HANDOFF.md","O":"open.md","I":"results.md","L":"log.md"}.i
 receipt_path=TOPIC+"notes/native-runner-pulls-8542/"+str(spec["number"])+".json"
 files.append((receipt_path,json.dumps({"session":SESSION,"pulls":PULLS},ensure_ascii=False,indent=2)+"\n"))
 files.append((TOPIC+"notes/native-publish-requests-8542/"+str(spec["number"])+".json",spec_text))
+compactions=[]
+for request in spec.get("compactJsonIndent",[]):
+ path=request["path"];valid(path)
+ if not path.endswith(".json"):raise RuntimeError("JSON indentation only")
+ actual=txt(["rev-parse","HEAD:"+path])
+ if actual!=request["blob"]:raise RuntimeError("metadata source changed")
+ original=blob(actual)
+ parsed=json.loads(original)
+ if not isinstance(parsed,dict) or parsed.get("format")!=request["format"]:raise RuntimeError("unexpected catalogue format")
+ compacted="\n".join(line.lstrip(" \t") for line in original.split("\n"))
+ if json.loads(compacted)!=parsed:raise RuntimeError("JSON values changed")
+ before_bytes=original.encode("utf-8");after_bytes=compacted.encode("utf-8")
+ if len(after_bytes)>=len(before_bytes):raise RuntimeError("no indentation reduction")
+ files.append((path,compacted))
+ compactions.append({"path":path,"beforeBlob":actual,"beforeBytes":len(before_bytes),"beforeSHA256":hashlib.sha256(before_bytes).hexdigest(),"afterBytes":len(after_bytes),"afterSHA256":hashlib.sha256(after_bytes).hexdigest(),"bytesSaved":len(before_bytes)-len(after_bytes),"jsonValuesUnchanged":True,"allNonIndentationCharactersUnchanged":True,"catalogueFormat":parsed["format"]})
+if compactions:
+ compact_receipt=spec["compactJsonReceipt"];valid(compact_receipt)
+ files.append((compact_receipt,json.dumps({"session":SESSION,"utc":now(),"sourceCommit":rec["after"],"method":"remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character","mathematicsExecuted":False,"files":compactions},ensure_ascii=False,indent=2)+"\n"))
+ emit({"jsonIndentCompaction":compactions,"mathematicsExecuted":False})
 for path,content in files:write(path,content)
 changed=[p for p,c in files]
 if len(changed)!=len(set(changed)):raise RuntimeError("duplicate path")

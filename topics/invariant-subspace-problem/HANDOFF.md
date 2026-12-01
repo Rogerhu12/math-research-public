@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** b62a80e8a21fce289557a0c76273f2e0200d3a60（2026-12-01T18:01:14.091856+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4274.json)。
+- **最近实际 pull / 已读规则提交：** e67a9ba35210e3e2501ecc3fa70d672f54ce5f89（2026-12-01T18:16:53.784217+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4275.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 本机14:00后中断，17:56再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02，规矩不变。私库17:35:11真pull/readd2e7f87465624c11b069d32545f573bc1d1cfd4d，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1735-8542.json)。4242及本次成功不播。
+- **执行环境：** 本机14:00后中断，18:13再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:10:20真pull/read9d5b16e420a2ff42ad5c26316ab02d5809657119，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1810-8542.json)。成功不播；五旧JSON清单仅去前导缩进保全值与哈希。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4274 strictsum2全J由H4旧unit恢复ri，真G压成两方向/六K⇔四K，P6及四高H/四mean/28-FbarZ/eta整三次同点保，未称独立或空；4270的Da/17496界原范围续，4268唯一S15成功不播。4273整Xi0三actual tail由P4/N6/P5/N7及bare content回返，七行/五mean/一次δ全混合平方保。4272整p0付n/P(eA)/两位置Ξ，4271完整纯基385/二原二次1540，25/27/K位置续。其余原图/算子桥开。
+- 外均值5：4275 strictsum2全J的完整P1×P1 Hankel方案长48，原两primitive/全nil与actual回返保，固定tau物理纤维≤3456；4274六K⇔四K/P6/四高H/四mean/28-FbarZ/eta整三次续，未排空。4268唯一S15成功不播。4273整Xi0三actual tail/七行/五mean/一次δ全混合平方保。4272整p0付n/P(eA)/两位置Ξ，4271纯基385/二原二次1540，25/27/K位置续；其余图及算子桥开。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

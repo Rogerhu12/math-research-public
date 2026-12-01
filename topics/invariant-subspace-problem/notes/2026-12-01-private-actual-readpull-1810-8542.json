@@ -1,0 +1,23 @@
+{
+  "invocation": "ISP-8542-20261201-private-sparse-index-readpull-1810",
+  "runId": "46711591483",
+  "jobId": "142872256537",
+  "attempt": 1,
+  "helperCommit": "b3782707fcad0896993ec077ae676c9152ddeeaa",
+  "pullStartUTC": "2026-12-01T18:10:20.614644+00:00",
+  "pullEndUTC": "2026-12-01T18:10:20.924318+00:00",
+  "pullReturncode": 0,
+  "readUTC": "2026-12-01T18:10:20.926539+00:00",
+  "readHead": "9d5b16e420a2ff42ad5c26316ab02d5809657119",
+  "readmeBlob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "readmeUnchanged": true,
+  "queueBlob": "9780e7bc95658b004183bc56d4628b342a3c75c2",
+  "targetQueueUnique": true,
+  "targetQueueStatusExact": true,
+  "branchIsMain": true,
+  "clean": true,
+  "sparseIndexBytes": 1133,
+  "mainOrQueueWritten": false,
+  "userPATUsed": false,
+  "mathematicalExecution": false
+}

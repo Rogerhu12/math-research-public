@@ -369,3 +369,9 @@
 - 真实J/Z收缩给六边模rank2 split投影，K决定χK/zK；原ib/cd旧单位枢轴将六K⇔四K，thetaJ/thetaZ全修正保。P6正乘原父与H9依赖逐项显示，四mean不删。
 - 原低H/P4/P5/raw/self/Ev/两primitive/∞及所有Γ尺度全双向；原28-FbarZ与η³=χK整三次同点保，17496界不扩范围，未称位置函数独立或图空；0数学执行/旧尾重播。
 - 本题notes中的纯文本publication driver仅增加按已有tree元数据输出30个最大数据类文件路径/大小/SHA，供200MB容量维护；不读数据内容、不删除文件、不执行数学。17:56本机仍无环境，实际partial pull/README差异及每结论推送照旧。
+
+2026-12-02 02:16 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4275完整608行登记：同一固定K0的L⁴M四Hankel子式定义全P1×P1方案；旧两primitive排整对角、非零R排非垂直，所有垂直/∞层也保。
+- 四张UFD图逐项证明cofactor列正合，O(-16,-4)^3→O(-12,-3)^4→O给全方案QQ长度48；保所有剩余域/重数/nil，未挑根或重算旧身份。
+- 完整AH四minor与actual Sym5/d1/三列差回J，真实i2/rest6/权2/eta3给固定tau≤3456；4274四K/P6/四高H/四mean及28-FbarZ同点续，原图未空。私库18:10实际pull规则未变、QUEUE准确；18:13本机仍中断。
+- 容量维护仅对五旧publication-file-manifest.json移除LF行首空格/制表符，逐文件原blob与format验证，全部字段/值/非缩进字符保留；提交前后哈希及节省字节小回执。新增纯文本driver不执行数学，不删除数据。
