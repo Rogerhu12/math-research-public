@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:32:12 UTC / 0a5afed00fc7bf221e4ce4b3e0bc143172d00b99**。
-私库最近实际终端 pull 为 **2026-12-01 23:32:12 UTC / 03bb7a9bcaf71f99a3f10cc7958a89e07c06afa8**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:32:16 UTC / 3c524a8d3c7b0779abd99e1fffde64d6b189aef9**。
+私库最近实际终端 pull 为 **2026-12-01 23:32:15 UTC / 3b6cac386c16d72c5a770081b092025c7c5deff8**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -40,7 +40,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [B1原两支](results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md) 原q/费保；全时有理证固定真F0，近远法球及保初加密，严格裕量族可有限认证。[原g正面积芯](results/R940B-exact-original-metric-disks-on-the-wide-returned-sphere-with-complete-endpoint-budgets.md) 非仿射刚芯全时精确g，明确预算保广体两幅；过渡领/嵌入/全reach仍开。
 
 
-[B1真两端/独像大幅](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md) 46739532659/15541932464，新3237758771524ns、2构造/0接受。广体严材>1.42D且独像>1.07D，但η2014.10；bestη2583.42/严材.02216。D上半径的厚测试不排真reach；原变pole真1/2422250914522ns和完整父保。继续原g真体。
+[B1两端/原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md) 官15549446854/new502549174ns；四hull严容半径2141041197/1073741824，真全时环面积708603π/800000精确原g。wide材>1.422/独像>1.072零损保，领圈/整g/全reach未证；原q/各费保note。
 
 
 [B0双真端实返](notes/2026-12-01-r940b0-two-complete-physical-endpoint-fits-and-a-wide-body.md) 46751783562/15546908534，新2685215424384ns、0联合接受；两全q保，wide严材>.6668D上/独像>.3615D上但η3237.87，bestη1836.72，.1D上曲率/球皆败，真.1D厚未证。原volume0各费与原g保note，现接finite距离要求真物理变化。

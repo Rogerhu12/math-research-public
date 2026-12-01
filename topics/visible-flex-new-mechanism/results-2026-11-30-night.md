@@ -666,3 +666,5 @@
 - [H120六个有限次环](results/R935-six-finite-scaled-ring-searches-with-a-deflated-fifth-work-on-each-material.md)。
 
 - [C三真差四支各一次更新](notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md)。
+
+- [B1四真hull原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md)。

@@ -116,6 +116,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [C三真差四支各一次更新](notes/2026-12-01-r940c-four-real-positions-after-three-independent-physical-differences.md)：15546184250/新7785682791750ns，四accepted各真1、另四wider绑定；.29955881947仍<.3，κ用Dsample而材用DU，全为浮观察。
 
+- [B1四真hull原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md)：15549446854/502549174ns；各真8顶点半径2141041197/1073741824，全时环面积708603π/800000原g精确，两幅/D证零损，领圈/全g/全reach仍开。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
