@@ -45,6 +45,12 @@ FAMILIES = {
         "topics/visible-flex-larger-amplitude/notes/run99-safe-five-arc-physical-torus-"),
     46321068599: ("Run128NaturalFailure", 4, 48231,
         "topics/visible-flex-larger-amplitude/notes/run128-concave-grip-and-cartesian-closed-torus-"),
+    46221177238: ("Run84", 1, 48835,
+        "topics/visible-flex-larger-amplitude/notes/run84-wide-periodic-lip-reach-"),
+    46230662285: ("Run94", 1, 35943,
+        "topics/visible-flex-larger-amplitude/notes/run94-central-cylinder-free-disks-and-shoulders-"),
+    46397415599: ("Run142", 3, 58345,
+        "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-"),
     46235375156: ("Run105", 1, 62146,
         "topics/visible-flex-larger-amplitude/notes/run105-finite-polynomial-core-torus-"),
     46240685107: ("Run108", 1, 66472,
@@ -175,6 +181,29 @@ def whole_identity(repo, ref, path, row, publisher):
                             "git_blob_sha":row["git_blob_sha"], "sha256":row["sha256"]})
     return raw
 
+def reviewed_source_versions(original_run, row):
+    a, b = row["current"], row["fixed"]
+    keys = ("bytes", "git_blob_sha", "sha256")
+    if all(a[key] == b[key] for key in keys):
+        return True
+    # Two exact later source revisions are retained unchanged at current main.
+    # The original Run142 generation uses ONLY its complete original fixed S.
+    if (original_run != 46397415599 or
+        b.get("commit") != "735be5e0f282b9c422b814938237eea3eeeccd75"):
+        return False
+    pairs = {
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py": (
+            (7994, "43d3f34791dbdebc254d24f06c1cf7859c179c9a", "9b681cde05c373be3aa485627be2b57a4d207c2d8530c2b63ac0a49330dcf839"),
+            (8080, "871e1b92853eadcd2711fac0138c48cafa784d5a", "7e87636d343e2f6dcb3aa7fbb365ed2a611dab508e10d555487c6c0a7be600d6")),
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py": (
+            (13501, "4f518a9165e6252353b6f53b131b8f790c12fec2", "0b442d4e19b2b19fdb3f24bbb855756a343328176a1fa46f6f186b6e939297ac"),
+            (13372, "fa76af9f66dd1db800ee3f86f34165adb23a0c66", "4b8e22a3d1544b27faf98ebbbf6090b8eff3e45af3b6225b5b5984dd5b7e1e1c")),
+    }
+    pair = pairs.get(row["path"])
+    return (pair is not None and tuple(a[key] for key in keys) == pair[0] and
+            tuple(b[key] for key in keys) == pair[1])
+
+
 def check(repo, item, head, when, publisher):
     cfg, spec, targets = prepared(item, publisher)
     originals = {}
@@ -190,8 +219,8 @@ def check(repo, item, head, when, publisher):
     retained = {}
     for x in spec["complete_source_closure"]:
         a, b = x["current"], x["fixed"]
-        if any(a[key] != b[key] for key in ("bytes", "git_blob_sha", "sha256")):
-            raise ValueError("An original scientific source changed")
+        if not reviewed_source_versions(spec["actual_terminal_run"]["id"], x):
+            raise ValueError("An original scientific source changed outside its exact reviewed pair")
         retained[x["path"]] = a
     for x in spec["retained_files"]:
         if x["path"] in retained and any(retained[x["path"]][key] != x[key]

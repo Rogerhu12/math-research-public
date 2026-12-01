@@ -1,0 +1,147 @@
+{
+  "schema": "completed-run84-run94-run142-reproducible-report-retirement-v1",
+  "run_number": 84,
+  "repository": "Rogerhu12/math-research-public",
+  "basis": "1955a85822d97744fc8836a19d5e734b38490518",
+  "scope": "Original PID 2535 naturally returned 0 after all 18 stages, three 17/33/65 frozen evaluations and all 207 terminal phases/21 meshes. The full torus Gram, curvature and normal-chord conditions failed; no continuous reach or complete isometric embedding was certified. The unchanged complete terminal preserves every original finite conclusion.",
+  "original_scientific_source_commit": "0fd33a905cf50dd110728745f0d5630b8f9da13e",
+  "original_complete_request": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run84-wide-periodic-lip-reach-request.json",
+    "bytes": 29866,
+    "git_blob_sha": "ba2a37b1a413a74cafc2afe818f1307441c7ef56",
+    "sha256": "81d3eab67c6ddb5b3e6dfd2da05ceb6c3b2b3946bb4a6abedf580b9c93c0ec20"
+  },
+  "original_complete_parameters": {
+    "role": "parameters",
+    "name": "ruled-wide-global-density-full-second-form-design-v1.json",
+    "path": "topics/visible-flex-larger-amplitude/computations/ruled-wide-global-density-full-second-form-design-v1.json",
+    "bytes": 5318,
+    "sha256": "f68e0d5534583e38ac32d097125482fdc6e443439e27c368889f2a11e989f2d3",
+    "git_blob_sha": "6f970d79bf01fe04017f0b3f91d791e72c6a6260"
+  },
+  "complete_generation_inventory": {
+    "file": "original_complete_request above",
+    "actual_inventory_entries": 37,
+    "including_request": 38,
+    "inventory_definition": "All actual full path/bytes/Git/SHA objects under scientific_inputs and control_only, deduplicated by complete path, plus the whole request itself. Historical alternatives in the unchanged request remain provenance, not executed inputs.",
+    "current_and_fixed_whole_request_identical": true,
+    "current_and_fixed_source_policy": "All current source/parameter/request files have the complete original fixed identities; no source or parameter is retired."
+  },
+  "actual_terminal": {
+    "id": 46221177238,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "0fd33a905cf50dd110728745f0d5630b8f9da13e",
+    "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46221177238",
+    "official_updated_at": "2026-11-29T05:41:54Z",
+    "jobs": [
+      {
+        "id": 141215999674,
+        "name": "finite_amplitude",
+        "status": "completed",
+        "conclusion": "success",
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 2535,
+          "worker_exit": 0,
+          "started_utc": "2026-11-29T03:37:23Z",
+          "returned_utc": "2026-11-29T05:41:44Z"
+        }
+      }
+    ]
+  },
+  "retained_original_conclusion": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run84-natural-terminal-wide-periodic-lips.json",
+    "bytes": 5049,
+    "git_blob_sha": "a918bf464423b168f08d2b3120e87ca1b15e5a24",
+    "sha256": "8d5334003f4b35cc75c7145cc57d69096dee8a3e5605ee31037ed298877f32e1"
+  },
+  "outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run84-wide-periodic-lip-reach-46221177238-1.json",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 48835,
+        "git_blob_sha": "14333c5eec90cb5d2318e2605140b97a7b34f4e1",
+        "sha256": "2fb7d1bfd8cbbf1a23541ae3bd847d2979a40b63b2d66eea78dc5540bc6b9722"
+      },
+      "original": {
+        "commit": "19d7b1956bcac8939fe466e5e3880e0a1d48a158",
+        "bytes": 61710,
+        "git_blob_sha": "dcb0dd12383d390bd7a2e60d6835428c99654d85",
+        "sha256": "f4d9304a803b6a4fd7ba042f346c3dc4afd9e6edd3f683965eeaea88829ef97f"
+      }
+    }
+  ],
+  "full_scientific_reproduction": {
+    "requires_scientific_execution": true,
+    "executed_in_this_retirement": false,
+    "source_commit": "0fd33a905cf50dd110728745f0d5630b8f9da13e",
+    "independent_checkout": [
+      "git",
+      "worktree",
+      "add",
+      "--detach",
+      "<NEW_SOURCE_CHECKOUT>",
+      "0fd33a905cf50dd110728745f0d5630b8f9da13e"
+    ],
+    "working_directory": "<NEW_SOURCE_CHECKOUT>",
+    "argv": [
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_shell_phase.py",
+        "--params",
+        "topics/visible-flex-larger-amplitude/computations/ruled-wide-global-density-full-second-form-design-v1.json",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+      ]
+    ],
+    "environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "PYTHONPATH": "topics/visible-flex-larger-amplitude/scripts/resume_20261129:topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+    },
+    "python": "3.12.14",
+    "dependencies": [
+      "numpy==2.2.6",
+      "scipy==1.15.3"
+    ],
+    "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+    "actual_original_numeric_versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "full_budget_authority": {
+      "request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run84-wide-periodic-lip-reach-request.json",
+        "bytes": 29866,
+        "git_blob_sha": "ba2a37b1a413a74cafc2afe818f1307441c7ef56",
+        "sha256": "81d3eab67c6ddb5b3e6dfd2da05ceb6c3b2b3946bb4a6abedf580b9c93c0ec20"
+      },
+      "parameters": {
+        "role": "parameters",
+        "name": "ruled-wide-global-density-full-second-form-design-v1.json",
+        "path": "topics/visible-flex-larger-amplitude/computations/ruled-wide-global-density-full-second-form-design-v1.json",
+        "bytes": 5318,
+        "sha256": "f68e0d5534583e38ac32d097125482fdc6e443439e27c368889f2a11e989f2d3",
+        "git_blob_sha": "6f970d79bf01fe04017f0b3f91d791e72c6a6260"
+      }
+    },
+    "budget_policy": "Keep the complete original arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. This optional future reproduction is not a qualification gate.",
+    "numerical_inputs": "Only the complete original source and parameter files; all analytical initial data and same-invocation states are generated there. No old report, fitted numerical file, predecessor checkpoint or expiring archive is an input.",
+    "observation_identity": "Use fixed whole Git history for exact original PID/UTC/exceptions/report bytes. A future public scientific reproduction records its own actual run, attempt, PIDs and UTCs."
+  },
+  "whole_history_recovery": {
+    "variants": "original = complete actual scientific-return observation in fixed original publication history; current = complete exact selected representation at basis.",
+    "method": "Fetch the selected entry's exact commit, verify commit:path and metadata size, then recover the whole Git blob to an exclusive new file after full byte/SHA256/Git checks. No artifact, fragment dictionary or scientific replay is required.",
+    "retained_pointers": "Existing unchanged terminal JSON Pointers resolve against the complete restored original primary report; current projection is separately recoverable."
+  },
+  "protected": "All complete original source, parameters, terminal conclusions, proofs, NPZ/mesh/state and actual active/prepared/unknown parents are unchanged. This retirement removes only the named ended derivative observations. New scientific reproductions keep their own run/PID/UTC."
+}

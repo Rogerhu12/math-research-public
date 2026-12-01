@@ -1,0 +1,103 @@
+{
+  "schema": "r1301-independent-complete-mathematical-review-v1",
+  "reviewer": "capacity_finish",
+  "reviewed_complete_document": {
+    "bytes": 41720,
+    "git_blob_sha": "efaf4097baf81a18afb21052bc7eefccbdb01329",
+    "sha256": "c3fa5cb56fcc0f641367e29a724313512e66638e2669608317e65821957955be"
+  },
+  "complete_antecedents_read": [
+    {
+      "result": "R1297",
+      "key": "r1297Review",
+      "bytes": 32685,
+      "git_blob_sha": "bf0650adc48a8fb322ff38f2aec98eef5d0b6b0c",
+      "sha256": "b2c295fb2350d8126708b60b0c7a7e25bde05e3cf2db61b201990c25a923ce7a"
+    },
+    {
+      "result": "R1298",
+      "key": "r1298Review",
+      "bytes": 29617,
+      "git_blob_sha": "33df645634b8036ee8ee1f9ad21fb187d423aa65",
+      "sha256": "9c928aa1fb537cefeb495f2020babe5638eafc4eaf9fa53774309f0c7cbfcc5b"
+    },
+    {
+      "result": "R1299",
+      "key": "r1299Review",
+      "bytes": 13796,
+      "git_blob_sha": "01fba6944df067390cba64c53f8e2a33e34e0dac",
+      "sha256": "6ff51dc5b7c2a510f70e207013d129a08693f72e9ef07fde7405ac51c2f568b1"
+    },
+    {
+      "result": "R1300",
+      "key": "r1300Review",
+      "bytes": 21583,
+      "git_blob_sha": "779b6995f08d25114eef05ca53e539b22f353d70",
+      "sha256": "0532aedc9bb599591b3600e15903fade24badfb311e42ef3ff52cf260d1773d8"
+    }
+  ],
+  "verdict": "No blocking gap identified in the stated small-phase, fixed-cylinder theorem. Independent review supports publication with its existing explicit limitations. This is not a proof of the remaining full transverse closure or macro displacement.",
+  "checks": [
+    {
+      "subject": "One shifted radial potential and exact off-equation linearization",
+      "finding": "The piecewise support bounds give a common positive margin on C and the whole southern M. With B=Hess P-G, div(cof B)=-K grad P and grad(s^2)=-2B grad P yield the exact weighted divergence in (3), including the Q-dependent potential away from the zero set. For fixed positive omega, omega^{-1}L(phi/omega)=div(omega^{-2}C grad phi)+[V/omega^2+omega^{-1}div(C grad(1/omega))]phi. At the reference omega=|n_*|/Sigma_* makes the mixed principal density exactly the R1298 reference density."
+    },
+    {
+      "subject": "Actual low-space Fredholm operator and trace orders",
+      "finding": "The mixed inverse maps L2 bulk plus H^{1/2} top trace to H1. Its arbitrary-size zeroth-order potential is compact into L2. The strict collar comparison retains the positive order-one elliptic Dirichlet-to-Neumann map H^{1/2}->H^{-1/2}; only the zero-top-trace remainder gains H2 and has a compact H^{1/2}->H^{-1/2} derivative trace. The central weighted mass and both rim L2 traces are compact by normal H1 control and strict interior compactness. No order-one trace term is incorrectly called compact."
+    },
+    {
+      "subject": "Different trial states at the seam",
+      "finding": "Multiplying the mixed conormal by the positive normal-coefficient ratio, and adding the exact tangential discrepancy, enforces the original coordinate derivative jump. Its new tangential order-one form is small in the low multiplier norm, not discarded. Extending the central foot coordinates into the strict mixed collar aligns the principal variational forms without assuming operator-norm continuity of small translations on an unrestricted Sobolev space."
+    },
+    {
+      "subject": "Reference adjoint across both infinitely flat positive rims",
+      "finding": "The actual two-foot tangent slopes give the displayed coupled rim form. Once the first shoulder vanishes, independent rim tests force both zero Cauchy data on the second shoulder. The reference coefficients are analytic in q and smooth in v with a nonzero normal coefficient. The supplied dual first-order Wiener construction has one angular derivative loss and a fixed short backward interval independent of the polynomial degree. It pairs with distributional traces and proves local zero without dividing by the vanishing angular weight. Interior elliptic continuation finishes that shoulder."
+    },
+    {
+      "subject": "Reference adjoint on the complete mixed corridor",
+      "finding": "Both physical boundary values and normal derivatives are free after the central annihilator vanishes, giving homogeneous zero extensions at both strict ends. R1299's actual non-glancing fold arcs are noncharacteristic; every strict negative ray has at least one end in a known zero collar. Its speed bound and the difference between adjacent fold heights rule out glancing-to-glancing rays and infinite winding. The new reference potential is analytic and does not change the principal simple-sheet conditions. Analytic wave-front propagation is invoked only inside the strictly negative real-simple region, never at a fold. An L2 field confined to the remaining fold curve is zero."
+    },
+    {
+      "subject": "Uniform nearby inverse despite hyperbolic transport",
+      "finding": "The compactness contradiction uses uniform H1 mixed potentials, their strong L2 convergence, then the mixed equation to force strong L2 convergence of the bulk t slot. Compact conormal remainders and central masses/traces converge; the aligned coercive comparison then forces strong central convergence, contradicting normalization. This avoids the invalid premise that a small speed change is small in the L2 transport-operator norm."
+    },
+    {
+      "subject": "Graded and nonlinear state spaces",
+      "finding": "The central states retain two smooth rim functions and C_v^0 H_q^infinity excesses; mixed states use ordinary smooth isotropic grades. Tangential transmission differences supply the seam's angular traces. The central recovery includes the genuine moving-foot correction and needs no v derivative of the excess. The mixed principal inverse's full one-order bulk gain permits the potential bootstrap; high coefficients enter through fixed-surplus product estimates, with one low neighborhood for all grades. Resolvent differences are taken at fixed material labels, giving the stated smooth tame inverse family rather than merely the reference inverse."
+    },
+    {
+      "subject": "Half-angle control on the coupled homogeneous space",
+      "finding": "The quaternion scalar derivative is bounded on the coupled low space after integrating q derivatives in its frame-ODE variation. If it vanished on the coupled kernel, the dual representative's central component would vanish by the preceding continuation. A mixed homogeneous radial solution can then be tested with a central cutoff extension matching its seam trace and derivative. This contradicts R1299's actual angle variation: the planar half-deck has a unique smooth center near its initial half-turn, and translating that center to O's horizontal projection produces precisely a periodic, reflection-even shifted radial potential. Thus the rank statement concerns the coupled kernel, not an assumed bounded inverse of a dense trace map."
+    },
+    {
+      "subject": "Nonrigidity, true world reconstruction and whole normal product",
+      "finding": "The finite-codimension far trace space supplies a second observation orthogonal to the restrictions of 1 and the three reference coordinates, independent of the angle row. Any rigid motion or reflection changes the shifted squared-distance potential only by that affine span, so the prescribed nonzero observation excludes parameterized rigid motion. Matching value and first normal derivative at the strict seam, together with nonzero Bqq and the exact Darboux equation, matches the full second jet. The continuous Gauss-Codazzi connection develops one C2 position. Periodic radial coefficients make its half-deck a rotation about O; zero quaternion scalar makes its square the identity, without a hidden translation. The R1300 true left-entry bank uses the same physical frame and extends through the entire inner flat window. Compact stability is applied to the assembled whole cylinder, including inter-piece normal pairs."
+    }
+  ],
+  "limitations_confirmed": [
+    "The actual domain is 2.09 <= v <= 2pi+pi/4+1/2048, with full q-period. Its two transverse ends remain distinct.",
+    "All four original material marks lie in this domain; the theorem does not prescribe their chord changes or a macro phase size.",
+    "The nonrigidity conclusion is for the parameterized material surface, not an asserted unlabelled-image displacement.",
+    "The northern derivative weld, the two full shape functions on the common flat circle and the actual relative frame/point still need to vanish for a full torus.",
+    "The signed normal radius .316 is a small-phase stability conclusion from the actual R1291 reference product .317; no quantitative macro interval is inferred."
+  ],
+  "primary_reference_check": {
+    "Bony_Schapira": {
+      "url": "https://www.numdam.org/articles/10.5802/aif.601/",
+      "scope": "The official article abstract states propagation on regular involutive characteristic manifolds with a fixed exact principal-symbol vanishing order. R1299/R1301 use the codimension-one, simple real-principal-type sheet inside the strict negative open set. This review did not fetch the large full PDF."
+    },
+    "Hamilton": {
+      "url": "https://doi.org/10.1090/S0273-0979-1982-15004-2",
+      "scope": "Official Part III theorem statement requires unique inverses of the derivative at every state of an open neighborhood and a smooth tame family of those inverses. The manuscript provides that through the nearby bordered inverse and graded recovery, not only the base-state isomorphism."
+    }
+  },
+  "operations": {
+    "whole_small_texts_only": true,
+    "scientific_execution": false,
+    "scientific_numerics": false,
+    "AST_or_fixture": false,
+    "source_modified": false,
+    "refs_or_main_mutated": false
+  }
+}

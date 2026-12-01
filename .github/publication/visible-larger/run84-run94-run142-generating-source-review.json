@@ -1,0 +1,1780 @@
+{
+  "schema": "run84-run94-run142-complete-generating-source-review-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "basis": {
+    "main": "1955a85822d97744fc8836a19d5e734b38490518",
+    "root_tree": "526e8b899e3f6db706bb6d5e30af7ec0a2ade64f"
+  },
+  "qualification": "Only actually naturally returned derived observations with a complete independent original source/parameter generation chain are selected. A failed fit is retained as a failed fit. An outer success/failure alone is not used to infer a scientific exit.",
+  "full_text_identity_method": "Each complete text was fetched only after metadata established a size below 100000 bytes. Whole UTF-8 bytes and SHA-256 were checked; fixed commit:path and current metadata matched the declared Git blob. No scientific import, AST, fixture, numerical computation or replay was performed.",
+  "distinct_original_whole_files": [
+    {
+      "role": "wide_controls",
+      "name": "wide_density_lip_controls.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_controls.py",
+      "bytes": 1749,
+      "sha256": "bbe1b2d036237d81256deccdbc300d4be9c9f9769eb12f41fdb6698f2557d35b",
+      "git_blob_sha": "eabed8b1d4dfb611a076b23f2175e503a46739f1"
+    },
+    {
+      "role": "wide_moment",
+      "name": "wide_density_lip_moment.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_moment.py",
+      "bytes": 4629,
+      "sha256": "800399c3c0a156ee500dd4d29d074e93480fae884267c934ea354b37b068fbda",
+      "git_blob_sha": "44158ec08f82ac6c5708b478ad8f5a7030b90614"
+    },
+    {
+      "role": "wide_inverse",
+      "name": "wide_density_lip_inverse.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_inverse.py",
+      "bytes": 6075,
+      "sha256": "0bf82e1f146355ce204b6cbfe1fde8d6fd9158265e1cd46345e58c6907a8de0e",
+      "git_blob_sha": "31282714d7ebe5b647ad79fc5dd649446f659a22"
+    },
+    {
+      "role": "wide_contacts",
+      "name": "wide_density_lip_contacts.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_contacts.py",
+      "bytes": 7450,
+      "sha256": "105c2dbd3de6ba6cb19651946c9d5ff08b32d5fa33ef427f5ce70187ea49506b",
+      "git_blob_sha": "9a9c2411f61912ff38d9c41c32c6089fb72df24b"
+    },
+    {
+      "role": "wide_facts",
+      "name": "wide_density_lip_facts.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_facts.py",
+      "bytes": 8919,
+      "sha256": "ebf6af462baa13abeaf59434ddc8098409ecbfae687b3c1ef0cc4b83abf8d9d0",
+      "git_blob_sha": "d6634c95bf050c869de6f4d82dce0b2d3a98fb94"
+    },
+    {
+      "role": "script",
+      "name": "wide_density_lip_shell_phase.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_shell_phase.py",
+      "bytes": 11956,
+      "sha256": "d58c5ba99ba2a84dd5801be4fc4a83b58f19b909a44cf6fa5433e032ac443518",
+      "git_blob_sha": "8d2e46cb6551af20aeaa27b479bcc5913f43ff78"
+    },
+    {
+      "role": "density_controls",
+      "name": "density_lip_controls.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_controls.py",
+      "bytes": 4002,
+      "sha256": "7aae210b3d992bd7683937311690d05cae68d53ba2b4b03da63ad8a0a9761930",
+      "git_blob_sha": "31ed1247a5e14b7b13bc8536c1ec9f843f98f776"
+    },
+    {
+      "role": "density_moment",
+      "name": "density_lip_moment.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_moment.py",
+      "bytes": 6763,
+      "sha256": "02e9bd9bd89a8171ef1346668ef83e20a3ccb453bfe74db2300918702d96e591",
+      "git_blob_sha": "3b75e1de66d8db6d3b5337d66614e3135f2eb6c2"
+    },
+    {
+      "role": "density_world",
+      "name": "density_lip_world.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_world.py",
+      "bytes": 7029,
+      "sha256": "90a1b948b3b3d23697ab9bd78c0a7d38a96f68c2b1d6a735dde3bb7893da39b2",
+      "git_blob_sha": "48fc49760daac1c67248bdadde559336ce44a628"
+    },
+    {
+      "role": "density_inverse",
+      "name": "density_lip_inverse.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_inverse.py",
+      "bytes": 5110,
+      "sha256": "ba46d2d1e2bf9cd7b88717fc8b67afae51aa7be2de0af5aa31cbfdc7e520fac7",
+      "git_blob_sha": "fb511977bc8d792fe94d91c1070ea736d6714cd0"
+    },
+    {
+      "role": "tail_field",
+      "name": "periodic_tail_lip_field.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_field.py",
+      "bytes": 3809,
+      "sha256": "7d1bd46863822b9e905e157ecd9608eb22c98d085a5895b657510a7d2e63676d",
+      "git_blob_sha": "9ca815455e17930680d3bdca5fc2f22983be1836"
+    },
+    {
+      "role": "inverse_fit",
+      "name": "periodic_tail_lip_inverse.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_inverse.py",
+      "bytes": 9669,
+      "sha256": "b9e19e0fcc20f556f7991935275e0771ce0af314c03fe73c56a661d89000aa07",
+      "git_blob_sha": "a5ba197be61435cf70fa95897f4871ed6fa42445"
+    },
+    {
+      "role": "unit_tangent",
+      "name": "travelling_cell_unit_tangent.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_unit_tangent.py",
+      "bytes": 8904,
+      "sha256": "ad8625bfef1663a2f2c44ad7144e4f86be915ee5eacb072281579ae931a1cb06",
+      "git_blob_sha": "9e676ac7f1fe1f6cc8fbcc4941b11562a623a230"
+    },
+    {
+      "role": "cell_world",
+      "name": "travelling_cell_world.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_world.py",
+      "bytes": 3137,
+      "sha256": "196a0484e01d326418fca0497569513db4959c8ee31d4582e251f8bdf24f0521",
+      "git_blob_sha": "74a1e1f98841b1749f1a9ca0b9229902b6efe091"
+    },
+    {
+      "role": "cell_system",
+      "name": "travelling_cell_static_system.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_static_system.py",
+      "bytes": 9551,
+      "sha256": "b5beddad09a5e240553b2e6040daf22beaa8f4c0e0c30a93f5ee47156f605089",
+      "git_blob_sha": "64c9818c266d60e25cd041bd5b7d71195229f0ae"
+    },
+    {
+      "role": "ruled_core",
+      "name": "ruled_closed_core.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_core.py",
+      "bytes": 5276,
+      "sha256": "bfb3c7f3385761125787da7cc34cb57efc4ab0c3f3dfa7686c9cad92dc27bfa7",
+      "git_blob_sha": "07687a7522ff449486a0665befb60348bacbd7d2"
+    },
+    {
+      "role": "lip_guide",
+      "name": "ruled_closed_lip_geometry.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_geometry.py",
+      "bytes": 6753,
+      "sha256": "156d83b1a980c8d3d486b560800b0f02890b565ce7173afbafa0f1eda7b9ee7d",
+      "git_blob_sha": "388cc7484d1d0afd57f9a03f2d8d3719c62a62c8"
+    },
+    {
+      "role": "lip_field",
+      "name": "ruled_closed_lip_field.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_field.py",
+      "bytes": 4352,
+      "sha256": "2747bc5a4a35465d154d977bbe2500fc66161704469450477cae6f82f9da8dff",
+      "git_blob_sha": "492dc27aedea87355ef7a44a5b1a7e5e5cd465c8"
+    },
+    {
+      "role": "lip_system",
+      "name": "ruled_closed_lip_system.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_system.py",
+      "bytes": 13062,
+      "sha256": "8cc065dc8d236875e80bba5eef524826f73a357a7010f349de8c01c78d4ea428",
+      "git_blob_sha": "6153a6a76e2cbb243b20e30124421fda3ba5339c"
+    },
+    {
+      "role": "Complete R834 two-sheet two-lip material torus terminal with both periodic boundaries",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/macro_lips_whole_torus_terminal.py",
+      "name": "macro_lips_whole_torus_terminal.py",
+      "bytes": 15826,
+      "sha256": "e53cba2cdefff616b5a5aea99558f5f19303e10da5ee0d0ffc0193f37650ce31",
+      "git_blob_sha": "3ca2b689a43180c1cf99469a15dc6d6fd991a6cd"
+    },
+    {
+      "role": "export_source",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_torus_mesh_terminal.py",
+      "name": "closed_torus_mesh_terminal.py",
+      "bytes": 8009,
+      "sha256": "fc84a7bab43937b9e0a903927d6e7e79f048e9fc2ad66c63501141eb7a55b64a",
+      "git_blob_sha": "f4581c31a17b8ff1ca1619115388b3f831af09ab"
+    },
+    {
+      "role": "closed_mesh_primitives",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+      "name": "closed_body_mesh_terminal.py",
+      "bytes": 16874,
+      "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+      "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279"
+    },
+    {
+      "role": "closed_mesh_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+      "name": "closed_body_mesh_geometry.py",
+      "bytes": 8315,
+      "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+      "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1"
+    },
+    {
+      "role": "wide_world",
+      "name": "wide_density_lip_world.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_world.py",
+      "bytes": 7212,
+      "sha256": "0759ec5817cddc1797ff7c0fde8ecc712e6137647ab509a86108515908105ca5",
+      "git_blob_sha": "cdd23aae42c32f7a3006703c712dc427e99b60c8"
+    },
+    {
+      "role": "parameters",
+      "name": "ruled-wide-global-density-full-second-form-design-v1.json",
+      "path": "topics/visible-flex-larger-amplitude/computations/ruled-wide-global-density-full-second-form-design-v1.json",
+      "bytes": 5318,
+      "sha256": "f68e0d5534583e38ac32d097125482fdc6e443439e27c368889f2a11e989f2d3",
+      "git_blob_sha": "6f970d79bf01fe04017f0b3f91d791e72c6a6260"
+    },
+    {
+      "role": "original public remote topic tree size, README differences and git primitives",
+      "name": "publish_r734_exact_conclusion.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+      "bytes": 10589,
+      "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc",
+      "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839"
+    },
+    {
+      "role": "original normal git pull/rebase and checked remote handoff resolution",
+      "name": "publish_r738_exact_gap.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+      "bytes": 5864,
+      "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1",
+      "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d"
+    },
+    {
+      "role": "complete Run36 public scientific supervisor, immutable inputs, live scalar and terminal return",
+      "name": "run36_bent_disk_actions.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+      "bytes": 18649,
+      "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01",
+      "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523"
+    },
+    {
+      "role": "Run48 complete independent observer with immediate checked-pull note and handoff publication",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
+      "name": "observe_run48_readme_publications.py",
+      "bytes": 18248,
+      "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3",
+      "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e"
+    },
+    {
+      "role": "Shared finite-conclusions and whole-identities supervisor",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
+      "name": "observe_science_output_identities.py",
+      "bytes": 4209,
+      "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf",
+      "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e"
+    },
+    {
+      "role": "Original per-stage finite longitude conclusions plus whole identities",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_longitude_stage_conclusions.py",
+      "name": "observe_longitude_stage_conclusions.py",
+      "bytes": 4829,
+      "sha256": "912616e5712c6d45f97fd4369007dec45811af983d00cfbdb08cf04585473932",
+      "git_blob_sha": "7bb2b786e2a2829621099b44b3ad08381efe59c7"
+    },
+    {
+      "role": "R834 original four-piece macro torus, both lips and finite shape conclusions",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_macro_lip_torus_conclusions.py",
+      "name": "observe_macro_lip_torus_conclusions.py",
+      "bytes": 7905,
+      "sha256": "f792f78a540426351bed632ea134f2f5ee354fa2c204c867a7440d306cc7e918",
+      "git_blob_sha": "f32b9e6ef2e85fb6f6ffe3328069f2581dc33911"
+    },
+    {
+      "role": "Shared labeled tables of necessary finite scientific conclusions",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
+      "name": "finite_conclusion_tables.py",
+      "bytes": 4507,
+      "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4",
+      "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed"
+    },
+    {
+      "role": "Original R851 global density, endpoint moments, geometric envelope and actual closed tori",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_global_positive_density_torus.py",
+      "name": "observe_global_positive_density_torus.py",
+      "bytes": 7205,
+      "sha256": "150709f7735bf87ee833c7a130efc2214a9fd918b262a4d00dd660add478a600",
+      "git_blob_sha": "5e05ecc58a2525c1ae21e51066f443ae7230072b"
+    },
+    {
+      "role": "One natural finite terminal receipt and nonduplicated original source identities",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
+      "name": "observe_finite_terminal_receipt.py",
+      "bytes": 7246,
+      "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490",
+      "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run84-wide-periodic-lip-reach-request.json",
+      "bytes": 29866,
+      "git_blob_sha": "ba2a37b1a413a74cafc2afe818f1307441c7ef56",
+      "sha256": "81d3eab67c6ddb5b3e6dfd2da05ceb6c3b2b3946bb4a6abedf580b9c93c0ec20"
+    },
+    {
+      "role": "R854 original full signed second-form and ordered-chord readout",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_wide_periodic_lip_reach.py",
+      "name": "observe_wide_periodic_lip_reach.py",
+      "bytes": 4322,
+      "sha256": "ac3f3b5a68f05f37eb36911822d7db5d67555a334794da6ccc256d54237aab91",
+      "git_blob_sha": "de3df29832fc448d76d034969763ef9c2450c567"
+    },
+    {
+      "role": "R854 wide periodic lips and whole torus public workflow",
+      "path": ".github/workflows/visible-larger-run84-wide-periodic-lip-reach.yml",
+      "name": "visible-larger-run84-wide-periodic-lip-reach.yml",
+      "bytes": 5851,
+      "sha256": "1e497f4b88f8cd4f128c5236eaaaf123e3b5c7f6ecb8bff4402cdc7ca71a493e",
+      "git_blob_sha": "5f342f8b8de1a881b9c98ecae7199eca3305d786"
+    },
+    {
+      "role": "Four original independent whole R885 sphere continuations",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run94_four_full_cylinder_disk_fits.py",
+      "name": "run94_four_full_cylinder_disk_fits.py",
+      "bytes": 4988,
+      "sha256": "e36c56ad5a8b2379ece343f36c91ad7f3fa7d5f535567171c66f8f0e7be02518",
+      "git_blob_sha": "26307d0c2dab6ab7ab196bed9e95200f8a340a6f"
+    },
+    {
+      "role": "original cylinder reference",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_central_first_periodic_cylinder_and_closed_guide.py",
+      "name": "r885_central_first_periodic_cylinder_and_closed_guide.py",
+      "bytes": 6904,
+      "sha256": "d1767e796dc6615421e206d048641163984c8b0cbba6efab9db92f382e9b1d04",
+      "git_blob_sha": "5fdfbbe7e4a8ef9ba1b23721d33486b4d0284b04"
+    },
+    {
+      "role": "Complete original R885 triple physical budget and finite report readout",
+      "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+      "name": "run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+      "bytes": 45198,
+      "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68",
+      "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718"
+    },
+    {
+      "role": "consistent geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_consistent_finite_geometry_and_cartesian_jets.py",
+      "name": "r885_consistent_finite_geometry_and_cartesian_jets.py",
+      "bytes": 5975,
+      "sha256": "f6cfb48fd39fba7196d5d80ab487c4e7e5d07a98e49a4d5e82ac9598956c61d4",
+      "git_blob_sha": "d79f0992731fece422978610952e78765c0ad06c"
+    },
+    {
+      "role": "free disk model",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_free_rectifying_disks_and_shooting_words.py",
+      "name": "r885_free_rectifying_disks_and_shooting_words.py",
+      "bytes": 6641,
+      "sha256": "871536479897fe9fc00c034e3ba65c4ea56c203f66d6837cd0574a59d5c03483",
+      "git_blob_sha": "4a3b9e0e65af1cb652c6050d7d7569ccd370ada9"
+    },
+    {
+      "role": "physical shoulder",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_joint_center_rim_and_shoulder_surface.py",
+      "name": "r885_joint_center_rim_and_shoulder_surface.py",
+      "bytes": 5969,
+      "sha256": "85303b6e96dab2760ac78a390592c0f2dea687f6e29817d277f468ec3c655a77",
+      "git_blob_sha": "6e37c3ba8c0a7ce9ff3127661e5bd657e1a23a1f"
+    },
+    {
+      "role": "periods and sphere",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_periodic_darboux_all_charts_and_normal_balls.py",
+      "name": "r885_periodic_darboux_all_charts_and_normal_balls.py",
+      "bytes": 15621,
+      "sha256": "a6bc06628c811d607bfb91a2585275e104a1038c187866c3c7cb03f79749052b",
+      "git_blob_sha": "e1454ed45312b347069376f60169295d2375851e"
+    },
+    {
+      "role": "solver source",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+      "name": "solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+      "bytes": 14136,
+      "sha256": "1dd2121575ae999e389e62825d07c01f8e583e17394628312093bac05ecbd8eb",
+      "git_blob_sha": "3522bc561d28ebd02c2318733fd786dc717b362b"
+    },
+    {
+      "role": "R885 whole report and mesh identities, signed pair and true cross-cap loop conclusions",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r885_complete_central_cylinder.py",
+      "name": "observe_r885_complete_central_cylinder.py",
+      "bytes": 6070,
+      "sha256": "5adcaad7f4017dc48dda12a8ccbc660aaca01c873933c1f4cc81f938001c718a",
+      "git_blob_sha": "eedafe1a57c82616cb9a692c6fb8f8b619462993"
+    },
+    {
+      "role": "Four whole physical R885 child processes in the first installed Actions workflow",
+      "path": ".github/workflows/visible-larger-run94-central-cylinder-free-disks-and-shoulders.yml",
+      "name": "visible-larger-run94-central-cylinder-free-disks-and-shoulders.yml",
+      "bytes": 4376,
+      "sha256": "37d41577691bea62cbcec5fa4899b513c7d181e25a1f5fd5e0d5703e1f3d8b1c",
+      "git_blob_sha": "97eea29bbd1777c96a51e5937f4973ec8e05ca72"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+      "bytes": 61157,
+      "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+      "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+    },
+    {
+      "role": "R846 whole original report and mesh identities with finite cap and angular conclusions",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r846_complete_angular_sector_conclusions.py",
+      "name": "observe_r846_complete_angular_sector_conclusions.py",
+      "bytes": 7959,
+      "sha256": "0d8044693cb4feb6d80e9dfbdb92e6a1e26c340ddc83bbd2098f2dbbe67e76fd",
+      "git_blob_sha": "57a8750c8cbfa4d74a9231b04654873f18ce6b24"
+    },
+    {
+      "role": "spatial_three_component_words",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_spatial_channel_words.py",
+      "name": "r1151_spatial_channel_words.py",
+      "bytes": 9755,
+      "sha256": "44dbb6a0788668f744ff389c0d3f940d0e94998148d7b46328c10f3cdb7a051c",
+      "git_blob_sha": "4243e082b0e19adf662742757d17bd4dcdebcd2f"
+    },
+    {
+      "role": "analytic_five_chart_donor",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_thick_dwell_sphere.py",
+      "name": "r1151_thick_dwell_sphere.py",
+      "bytes": 10153,
+      "sha256": "08f81b3af6d35c857388207c44fe7de82ab0f4bb4811ac161a962a43b2809c27",
+      "git_blob_sha": "fed2be630011e8453f524ca8b245d7a7841c27b5"
+    },
+    {
+      "role": "Actual R815 middle and double shoulder extrema and whole report identities",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r815_double_shoulder_conclusions.py",
+      "name": "observe_r815_double_shoulder_conclusions.py",
+      "bytes": 6399,
+      "sha256": "dec5a02840773b28ddf9c9a29aefc97027b98e16cebc4d7ea96885f30239da04",
+      "git_blob_sha": "9b71659db9a5f9fa31c13ef8db3b550c2ee460fa"
+    },
+    {
+      "role": "physical_inverse",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_spatial_inverse.py",
+      "name": "r1151_spatial_inverse.py",
+      "bytes": 4827,
+      "sha256": "9d89608ea1ad3d34f46dd707bca6d3e1f8ad287e46d1cffca21364011e4a9bbf",
+      "git_blob_sha": "8a6ae557bd4dd87f7c90279842b821a6d8c6e18e"
+    },
+    {
+      "role": "script",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+      "name": "r1151_run142_complete_thick_spheres.py",
+      "bytes": 10495,
+      "sha256": "7aec91e378db50291bbcea2f0efd4d3458f5dff2d419eb84aa44cdcb7fb5563b",
+      "git_blob_sha": "6a5d5b25cf81c4c6f3a7d0d7bd9c724446d75a20"
+    },
+    {
+      "role": "numerical_receipt_reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_physical_receipts.py",
+      "name": "r1151_run142_physical_receipts.py",
+      "bytes": 5762,
+      "sha256": "f9b23b7a4b80e11ecfbc8ee6f64c0f51b4c94954dded56f4ab7881f2449a3c0f",
+      "git_blob_sha": "d170e0146de9abc88c1db43816c81c317b58cd31"
+    },
+    {
+      "role": "complete_five_chart_terminal",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_channel_sphere_terminal.py",
+      "name": "r1151_whole_channel_sphere_terminal.py",
+      "bytes": 17822,
+      "sha256": "47e6608e034a62cedcb4786b8eab27ddd1cefeaeebc840b463ba1a6da71f9c60",
+      "git_blob_sha": "80083de362d21882283601604891300f71f2f5bd"
+    },
+    {
+      "role": "physical_gram_response",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py",
+      "name": "r1151_whole_gram_response.py",
+      "bytes": 8080,
+      "sha256": "7e87636d343e2f6dcb3aa7fbb365ed2a611dab508e10d555487c6c0a7be600d6",
+      "git_blob_sha": "871e1b92853eadcd2711fac0138c48cafa784d5a"
+    },
+    {
+      "role": "actual public three-family workflow",
+      "path": ".github/workflows/visible-larger-run142-thick-dwell-spatial-spheres.yml",
+      "name": "visible-larger-run142-thick-dwell-spatial-spheres.yml",
+      "bytes": 4241,
+      "sha256": "08b222cb96ec5f665eda963c516566625224abaf7cde0ea732036506bdbca247",
+      "git_blob_sha": "2a61ced3fc7a5824ded1242794153d5c6b3c9b87"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+      "bytes": 11886,
+      "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+      "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505"
+    },
+    {
+      "role": "complete family supervisor with revised README",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+      "name": "observe_run142_thick_dwell.py",
+      "bytes": 13372,
+      "sha256": "4b8e22a3d1544b27faf98ebbbf6090b8eff3e45af3b6225b5b5984dd5b7e1e1c",
+      "git_blob_sha": "fa76af9f66dd1db800ee3f86f34165adb23a0c66"
+    },
+    {
+      "role": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+      "name": "run142-thick-dwell-spatial-spheres-parameters.json",
+      "bytes": 9528,
+      "sha256": "853a42c51903a312a09574137609c303c0936097f4610cf6faa5d618b1ebbf78",
+      "git_blob_sha": "bda1bac9aa020de67d3ec9ace5edac9b7e99eedc"
+    }
+  ],
+  "exact_two_later_current_versions": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py",
+      "current": {
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py",
+        "bytes": 7994,
+        "git_blob_sha": "43d3f34791dbdebc254d24f06c1cf7859c179c9a",
+        "sha256": "9b681cde05c373be3aa485627be2b57a4d207c2d8530c2b63ac0a49330dcf839"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "role": "physical_gram_response",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py",
+        "name": "r1151_whole_gram_response.py",
+        "bytes": 8080,
+        "sha256": "7e87636d343e2f6dcb3aa7fbb365ed2a611dab508e10d555487c6c0a7be600d6",
+        "git_blob_sha": "871e1b92853eadcd2711fac0138c48cafa784d5a"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+      "current": {
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+        "bytes": 13501,
+        "git_blob_sha": "4f518a9165e6252353b6f53b131b8f790c12fec2",
+        "sha256": "0b442d4e19b2b19fdb3f24bbb855756a343328176a1fa46f6f186b6e939297ac"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "role": "complete family supervisor with revised README",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+        "name": "observe_run142_thick_dwell.py",
+        "bytes": 13372,
+        "sha256": "4b8e22a3d1544b27faf98ebbbf6090b8eff3e45af3b6225b5b5984dd5b7e1e1c",
+        "git_blob_sha": "fa76af9f66dd1db800ee3f86f34165adb23a0c66"
+      }
+    }
+  ],
+  "role_inventory_bindings": [
+    {
+      "run": 84,
+      "source_commit": "0fd33a905cf50dd110728745f0d5630b8f9da13e",
+      "source_tree": "f031c483a94b24f922b85edc15d4dc4d5b524aed",
+      "whole_original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run84-wide-periodic-lip-reach-request.json",
+        "bytes": 29866,
+        "git_blob_sha": "ba2a37b1a413a74cafc2afe818f1307441c7ef56",
+        "sha256": "81d3eab67c6ddb5b3e6dfd2da05ceb6c3b2b3946bb4a6abedf580b9c93c0ec20"
+      },
+      "original_request_inventory_roles": 37,
+      "complete_roles_including_request": 38,
+      "current_original_equal_roles": 38,
+      "scientific_path_arguments": [],
+      "full_original_parameters": {
+        "role": "parameters",
+        "name": "ruled-wide-global-density-full-second-form-design-v1.json",
+        "path": "topics/visible-flex-larger-amplitude/computations/ruled-wide-global-density-full-second-form-design-v1.json",
+        "bytes": 5318,
+        "sha256": "f68e0d5534583e38ac32d097125482fdc6e443439e27c368889f2a11e989f2d3",
+        "git_blob_sha": "6f970d79bf01fe04017f0b3f91d791e72c6a6260"
+      },
+      "actual_terminal": {
+        "id": 46221177238,
+        "attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "source_commit": "0fd33a905cf50dd110728745f0d5630b8f9da13e",
+        "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46221177238",
+        "official_updated_at": "2026-11-29T05:41:54Z",
+        "jobs": [
+          {
+            "id": 141215999674,
+            "name": "finite_amplitude",
+            "status": "completed",
+            "conclusion": "success",
+            "original_scientific_return": {
+              "phase": "scientific-return",
+              "terminal": true,
+              "worker_pid": 2535,
+              "worker_exit": 0,
+              "started_utc": "2026-11-29T03:37:23Z",
+              "returned_utc": "2026-11-29T05:41:44Z"
+            }
+          }
+        ]
+      },
+      "retained_complete_terminal": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run84-natural-terminal-wide-periodic-lips.json",
+        "bytes": 5049,
+        "git_blob_sha": "a918bf464423b168f08d2b3120e87ca1b15e5a24",
+        "sha256": "8d5334003f4b35cc75c7145cc57d69096dee8a3e5605ee31037ed298877f32e1"
+      },
+      "historical_output_bindings": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/run84-wide-periodic-lip-reach-46221177238-1.json",
+          "current": {
+            "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+            "bytes": 48835,
+            "git_blob_sha": "14333c5eec90cb5d2318e2605140b97a7b34f4e1",
+            "sha256": "2fb7d1bfd8cbbf1a23541ae3bd847d2979a40b63b2d66eea78dc5540bc6b9722"
+          },
+          "original": {
+            "commit": "19d7b1956bcac8939fe466e5e3880e0a1d48a158",
+            "bytes": 61710,
+            "git_blob_sha": "dcb0dd12383d390bd7a2e60d6835428c99654d85",
+            "sha256": "f4d9304a803b6a4fd7ba042f346c3dc4afd9e6edd3f683965eeaea88829ef97f"
+          }
+        }
+      ],
+      "primary_review": {
+        "run": 84,
+        "entry": "wide_density_lip_shell_phase.py",
+        "method": "Whole source text read; literal I/O and local imports checked against complete original role inventory.",
+        "data_inputs": "Whole parameter JSON and source modules only. Coefficients and initial fields are constructed in that invocation; fitted continuation and frozen/terminal states are produced from that invocation. No prior fitted numerical state, old report, external NPZ or archive is read.",
+        "q_lineage": {
+          "original_scientific_files": "Every scientific input and its complete actual path/byte count/SHA-256/Git identity appears by role in scientific_inputs.",
+          "new_wide_layout_roles": [
+            "wide_controls",
+            "wide_moment",
+            "wide_world",
+            "wide_contacts",
+            "wide_inverse",
+            "wide_facts",
+            "script",
+            "parameters"
+          ],
+          "retained_physical_source_roles": [
+            "density_controls",
+            "density_moment",
+            "density_world",
+            "density_inverse",
+            "tail_field",
+            "inverse_fit",
+            "unit_tangent",
+            "cell_world",
+            "cell_system",
+            "ruled_core",
+            "lip_guide",
+            "lip_field",
+            "lip_system",
+            "macro_torus_terminal",
+            "torus_mesh",
+            "terminal_mesh",
+            "mesh_geometry"
+          ],
+          "numerical_parents": "No previous fitted numerical state or coordinates. The wide layout co-designs its own true initial metric and full physical field."
+        }
+      }
+    },
+    {
+      "run": 94,
+      "source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+      "source_tree": "c21fda5abf2cd6f2e961d4cb4f8592a1977670a7",
+      "whole_original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+        "bytes": 61157,
+        "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+        "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+      },
+      "original_request_inventory_roles": 19,
+      "complete_roles_including_request": 20,
+      "current_original_equal_roles": 20,
+      "scientific_path_arguments": [
+        [
+          "--solver-source",
+          "solver_source"
+        ]
+      ],
+      "full_original_parameters": {
+        "role": "Complete original R885 triple physical budget and finite report readout",
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+        "name": "run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+        "bytes": 45198,
+        "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68",
+        "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718"
+      },
+      "actual_terminal": {
+        "id": 46230662285,
+        "attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46230662285",
+        "official_updated_at": "2026-11-29T11:09:02Z",
+        "jobs": [
+          {
+            "id": 141245491034,
+            "name": "finite_amplitude",
+            "status": "completed",
+            "conclusion": "success",
+            "original_scientific_return": {
+              "phase": "scientific-return",
+              "terminal": true,
+              "worker_pid": 2571,
+              "worker_exit": 0,
+              "started_utc": "2026-11-29T05:47:59Z",
+              "returned_utc": "2026-11-29T11:08:53Z"
+            },
+            "all_four_original_children": {
+              "cylindrical-forward": {
+                "pid": 2595,
+                "started_utc": "2026-11-29T05:47:59.256467+00:00",
+                "finished_utc": "2026-11-29T11:07:56.234127+00:00",
+                "returncode": 0,
+                "reports_returned": 15,
+                "expected_reports": 15,
+                "complete_original_stdout_stderr": {
+                  "path": "cylindrical-forward/original-stdout-stderr.log",
+                  "bytes": 18974,
+                  "sha256": "975286739f76ec7f6502b0a45b3ebc5f20d0068787799faaacce0af9aedc6b06"
+                }
+              },
+              "cylindrical-reverse": {
+                "pid": 2596,
+                "started_utc": "2026-11-29T05:47:59.257238+00:00",
+                "finished_utc": "2026-11-29T11:06:16.210002+00:00",
+                "returncode": 0,
+                "reports_returned": 15,
+                "expected_reports": 15,
+                "complete_original_stdout_stderr": {
+                  "path": "cylindrical-reverse/original-stdout-stderr.log",
+                  "bytes": 18950,
+                  "sha256": "1676c4f6e6ac07d46ba5318646fbd497c4e71265d941f70216c408b906973b76"
+                }
+              },
+              "rectifying-forward": {
+                "pid": 2597,
+                "started_utc": "2026-11-29T05:47:59.258150+00:00",
+                "finished_utc": "2026-11-29T11:07:26.228686+00:00",
+                "returncode": 0,
+                "reports_returned": 15,
+                "expected_reports": 15,
+                "complete_original_stdout_stderr": {
+                  "path": "rectifying-forward/original-stdout-stderr.log",
+                  "bytes": 18758,
+                  "sha256": "ca31164b965d8254a6755a5b9ba51e4f7180f611feb3d4141666228b752eadca"
+                }
+              },
+              "rectifying-reverse": {
+                "pid": 2598,
+                "started_utc": "2026-11-29T05:47:59.259057+00:00",
+                "finished_utc": "2026-11-29T11:08:46.241014+00:00",
+                "returncode": 0,
+                "reports_returned": 15,
+                "expected_reports": 15,
+                "complete_original_stdout_stderr": {
+                  "path": "rectifying-reverse/original-stdout-stderr.log",
+                  "bytes": 18760,
+                  "sha256": "0539760786395744fb23165e5e55f086b1948ae41af4234496b784d2f091d357"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "retained_complete_terminal": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json",
+        "bytes": 3957,
+        "git_blob_sha": "8e50f096d05bf570a16c947a27546ff24551f634",
+        "sha256": "cfc3c089d63d5954de340687e1ea724cfab2d08577e7f0cbaec0d0f999ebb4fb"
+      },
+      "historical_output_bindings": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+          "current": {
+            "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+            "bytes": 35943,
+            "git_blob_sha": "c73637fc1467fd7ab21f27c5ddf3cb857ed6d9bb",
+            "sha256": "e0f86b10f4e662049a031eba872cea35669570ed1d0e1df280106808e8fbd626"
+          },
+          "original": {
+            "commit": "b747143eb3ffebfcdafed43bb201cf7a394e4097",
+            "bytes": 40861,
+            "git_blob_sha": "b60b292b96cd3e9d0e026b82718c91278e04a56b",
+            "sha256": "f1fad48c3797aaf39beae9a1c2a9f0978991ea7c4bb50565fed89ac02342ac07"
+          }
+        }
+      ],
+      "primary_review": {
+        "run": 94,
+        "entry": "run94_four_full_cylinder_disk_fits.py -> solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+        "method": "Both complete launcher/solver texts and all local scientific dependencies were read. Full original parameter source and original child arguments remain authoritative.",
+        "data_inputs": "The wrapper reads only its complete parameter JSON and complete original solver source. Four original modes construct their own initial coefficients and carry their own continuations. The remaining reads identify those same invocation's newly written meshes/states/reports. Source checks and complete reports are not external numerical parents.",
+        "q_lineage": {
+          "new_sources": [
+            "original_cylinder_reference",
+            "consistent_geometry",
+            "free_disk_model",
+            "physical_shoulder",
+            "periods_and_sphere",
+            "solver_source"
+          ],
+          "launch_inputs": [
+            "script",
+            "parameters"
+          ],
+          "retained_external_numerical_results": [],
+          "numerical_parents": "All scientific sources are the standalone R885 field, disk, shoulder, audit and solver modules. No prior fitted numeric result or prior shoulder solver is rerun."
+        },
+        "public_actions_required": {
+          "GITHUB_ACTIONS": "true in a real public Actions run",
+          "GITHUB_REPOSITORY": "Rogerhu12/math-research-public",
+          "GITHUB_RUN_ID": "actual new run",
+          "GITHUB_RUN_ATTEMPT": "actual new attempt",
+          "R885_SOURCE_COMMIT": "ffc200eee9339b7a97bfaa223020b9f379784193",
+          "R885_RULES_COMMIT": "actual commit after that future run's real pull and immediate dual README checks",
+          "PYTHONPATH": "Original parameter file sets the complete original source import roots; do not use unrelated current modules.",
+          "note": "The source requires an actual public runner. No old run identity is fabricated."
+        }
+      }
+    },
+    {
+      "run": 142,
+      "source_commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+      "source_tree": "71aab196d676070d669fc4cabfd5093fd5b99def",
+      "whole_original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+        "bytes": 11886,
+        "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+        "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505"
+      },
+      "original_request_inventory_roles": 19,
+      "complete_roles_including_request": 20,
+      "current_original_equal_roles": 18,
+      "scientific_path_arguments": [
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261130",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+      ],
+      "full_original_parameters": {
+        "role": "parameters",
+        "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+        "name": "run142-thick-dwell-spatial-spheres-parameters.json",
+        "bytes": 9528,
+        "sha256": "853a42c51903a312a09574137609c303c0936097f4610cf6faa5d618b1ebbf78",
+        "git_blob_sha": "bda1bac9aa020de67d3ec9ace5edac9b7e99eedc"
+      },
+      "actual_terminal": {
+        "id": 46397415599,
+        "attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "source_commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46397415599",
+        "official_updated_at": "2026-11-30T10:24:09Z",
+        "jobs": [
+          {
+            "id": 141774855394,
+            "name": "Run142 alternating-twist complete physical family",
+            "status": "completed",
+            "conclusion": "success",
+            "mode": "alternating-twist",
+            "original_scientific_return": {
+              "phase": "scientific-return",
+              "terminal": true,
+              "worker_pid": 2666,
+              "worker_exit": 0,
+              "started_utc": "2026-11-30T10:10:25Z",
+              "returned_utc": "2026-11-30T10:20:57Z"
+            }
+          },
+          {
+            "id": 141774855713,
+            "name": "Run142 distributed-corrugation complete physical family",
+            "status": "completed",
+            "conclusion": "success",
+            "mode": "distributed-corrugation",
+            "original_scientific_return": {
+              "phase": "scientific-return",
+              "terminal": true,
+              "worker_pid": 3537,
+              "worker_exit": 0,
+              "started_utc": "2026-11-30T10:10:33Z",
+              "returned_utc": "2026-11-30T10:24:03Z"
+            }
+          },
+          {
+            "id": 141774855730,
+            "name": "Run142 travelling-front complete physical family",
+            "status": "completed",
+            "conclusion": "success",
+            "mode": "travelling-front",
+            "original_scientific_return": {
+              "phase": "scientific-return",
+              "terminal": true,
+              "worker_pid": 2601,
+              "worker_exit": 0,
+              "started_utc": "2026-11-30T10:10:30Z",
+              "returned_utc": "2026-11-30T10:21:21Z"
+            }
+          }
+        ]
+      },
+      "retained_complete_terminal": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run142-three-original-thick-sphere-terminal-returns.json",
+        "bytes": 13707,
+        "git_blob_sha": "7feb42532da2832abf3c0e4f883e2f576028ec01",
+        "sha256": "a61e5c90fffcd29b7deb7d0a43673d62fd6b6607077e2bb9fa6f690b6259d230"
+      },
+      "historical_output_bindings": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json",
+          "current": {
+            "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+            "bytes": 19408,
+            "git_blob_sha": "21477dd6c044da09ce0bb1a96d44ca6ff35e9ff5",
+            "sha256": "4e6570f97e0efb3e59340d08b166a7f4a2188e63acb0067c3f600d3f7e9bc845"
+          },
+          "original": {
+            "bytes": 19408,
+            "git_blob_sha": "21477dd6c044da09ce0bb1a96d44ca6ff35e9ff5",
+            "sha256": "4e6570f97e0efb3e59340d08b166a7f4a2188e63acb0067c3f600d3f7e9bc845",
+            "commit": "1ac3828480cd132f54b022593f61920999c80608"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json",
+          "current": {
+            "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+            "bytes": 19553,
+            "git_blob_sha": "4fdfbd91ac455f36e28e8c25a23ebeb1b7fc70a6",
+            "sha256": "f20c097ba077b4d532bef9d4b455914eb85a61267e56e83497b2efc348f2d492"
+          },
+          "original": {
+            "bytes": 19553,
+            "git_blob_sha": "4fdfbd91ac455f36e28e8c25a23ebeb1b7fc70a6",
+            "sha256": "f20c097ba077b4d532bef9d4b455914eb85a61267e56e83497b2efc348f2d492",
+            "commit": "1ac3828480cd132f54b022593f61920999c80608"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json",
+          "current": {
+            "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+            "bytes": 19384,
+            "git_blob_sha": "f9857a3c43264f5d941324827c0f3c7a60b896e2",
+            "sha256": "bec93eee3254bdb62dbcd451aed66b7f2ed54ac438ac9a1d61fe357aa38b9c14"
+          },
+          "original": {
+            "bytes": 19384,
+            "git_blob_sha": "f9857a3c43264f5d941324827c0f3c7a60b896e2",
+            "sha256": "bec93eee3254bdb62dbcd451aed66b7f2ed54ac438ac9a1d61fe357aa38b9c14",
+            "commit": "1ac3828480cd132f54b022593f61920999c80608"
+          }
+        }
+      ],
+      "primary_review": {
+        "run": 142,
+        "entry": "r1151_run142_complete_thick_spheres.py",
+        "method": "Whole original entry point and local scientific dependencies read; full original scan and both exact current/original revised-source texts authenticated.",
+        "data_inputs": "The original parameter JSON and analytic neutral/seeded baseline are the complete numerical inputs. Stage/frozen/refit states belong to the same invocation; there is no predecessor NPZ or report load. The original wrong scan return interface is deliberately retained for reproduction, together with all actual caught failures and returned baseline terminal observations.",
+        "version_rule": "Reproduce from the complete original S735be5e0f282b9c422b814938237eea3eeeccd75. Two later source revisions remain current and are never relabelled as original. The hook permits only the two exact path/current/fixed identities declared below."
+      }
+    }
+  ],
+  "actual_source_IO_and_local_import_review": [
+    {
+      "run": 84,
+      "file": {
+        "role": "wide_controls",
+        "name": "wide_density_lip_controls.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_controls.py",
+        "bytes": 1749,
+        "sha256": "bbe1b2d036237d81256deccdbc300d4be9c9f9769eb12f41fdb6698f2557d35b",
+        "git_blob_sha": "eabed8b1d4dfb611a076b23f2175e503a46739f1"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "import density_lip_controls as previous"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "wide_moment",
+        "name": "wide_density_lip_moment.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_moment.py",
+        "bytes": 4629,
+        "sha256": "800399c3c0a156ee500dd4d29d074e93480fae884267c934ea354b37b068fbda",
+        "git_blob_sha": "44158ec08f82ac6c5708b478ad8f5a7030b90614"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from scipy.optimize import minimize,least_squares",
+        "import density_lip_moment as previous",
+        "from wide_density_lip_controls import L"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "wide_world",
+        "name": "wide_density_lip_world.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_world.py",
+        "bytes": 7212,
+        "sha256": "0759ec5817cddc1797ff7c0fde8ecc712e6137647ab509a86108515908105ca5",
+        "git_blob_sha": "cdd23aae42c32f7a3006703c712dc427e99b60c8"
+      },
+      "io_lines": [],
+      "imports": [
+        "from types import SimpleNamespace",
+        "import numpy as np",
+        "import travelling_cell_unit_tangent as tc",
+        "import travelling_cell_static_system as stencil",
+        "import periodic_tail_lip_field as previous",
+        "import wide_density_lip_controls as control",
+        "from wide_density_lip_moment import Density, Arc"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "wide_contacts",
+        "name": "wide_density_lip_contacts.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_contacts.py",
+        "bytes": 7450,
+        "sha256": "105c2dbd3de6ba6cb19651946c9d5ff08b32d5fa33ef427f5ce70187ea49506b",
+        "git_blob_sha": "9a9c2411f61912ff38d9c41c32c6089fb72df24b"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from scipy.spatial import cKDTree",
+        "import ruled_closed_lip_system as geometry"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "wide_inverse",
+        "name": "wide_density_lip_inverse.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_inverse.py",
+        "bytes": 6075,
+        "sha256": "0bf82e1f146355ce204b6cbfe1fde8d6fd9158265e1cd46345e58c6907a8de0e",
+        "git_blob_sha": "31282714d7ebe5b647ad79fc5dd649446f659a22"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "import density_lip_inverse as original",
+        "import periodic_tail_lip_inverse as inherited",
+        "import wide_density_lip_controls as control",
+        "import wide_density_lip_world as field",
+        "import wide_density_lip_contacts as near",
+        "import travelling_cell_static_system as stencil"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "wide_facts",
+        "name": "wide_density_lip_facts.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_facts.py",
+        "bytes": 8919,
+        "sha256": "ebf6af462baa13abeaf59434ddc8098409ecbfae687b3c1ef0cc4b83abf8d9d0",
+        "git_blob_sha": "d6634c95bf050c869de6f4d82dce0b2d3a98fb94"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "import ruled_closed_lip_system as geometry",
+        "import wide_density_lip_controls as control",
+        "import wide_density_lip_contacts as contacts",
+        "from fractions import Fraction as F"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "script",
+        "name": "wide_density_lip_shell_phase.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/wide_density_lip_shell_phase.py",
+        "bytes": 11956,
+        "sha256": "d58c5ba99ba2a84dd5801be4fc4a83b58f19b909a44cf6fa5433e032ac443518",
+        "git_blob_sha": "8d2e46cb6551af20aeaa27b479bcc5913f43ff78"
+      },
+      "io_lines": [
+        "          field_npz_bytes=fn.stat().st_size,field_npz_sha256=sha(fn.read_bytes()),elapsed_seconds=time.monotonic()-start)",
+        "    ar=ap.parse_args();out=Path(ar.out);out.mkdir(parents=True,exist_ok=True);prm=json.loads(Path(ar.params).read_bytes())",
+        "    ids={f.name:dict(bytes=f.stat().st_size,sha256=sha(f.read_bytes())) for f in paths};ss=sha(jj(ids))"
+      ],
+      "imports": [
+        "import argparse",
+        "from hashlib import sha256",
+        "import json",
+        "import os",
+        "from pathlib import Path",
+        "import sys",
+        "import time",
+        "import numpy as np",
+        "import ruled_closed_core as rc",
+        "import ruled_closed_lip_geometry as gg",
+        "import ruled_closed_lip_field as oldfield",
+        "import ruled_closed_lip_system as eq",
+        "import wide_density_lip_world as field",
+        "import wide_density_lip_inverse as stat",
+        "import wide_density_lip_facts as probe",
+        "import wide_density_lip_moment as moments",
+        "import macro_lips_whole_torus_terminal as terminal",
+        "import closed_torus_mesh_terminal as torus",
+        "import closed_body_mesh_terminal as body",
+        "import closed_body_mesh_geometry as geom"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "density_controls",
+        "name": "density_lip_controls.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_controls.py",
+        "bytes": 4002,
+        "sha256": "7aae210b3d992bd7683937311690d05cae68d53ba2b4b03da63ad8a0a9761930",
+        "git_blob_sha": "31ed1247a5e14b7b13bc8536c1ec9f843f98f776"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from numpy.polynomial import chebyshev as cheb",
+        "import periodic_tail_lip_field as periodic"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "density_moment",
+        "name": "density_lip_moment.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_moment.py",
+        "bytes": 6763,
+        "sha256": "02e9bd9bd89a8171ef1346668ef83e20a3ccb453bfe74db2300918702d96e591",
+        "git_blob_sha": "3b75e1de66d8db6d3b5337d66614e3135f2eb6c2"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from density_lip_controls import L"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "density_world",
+        "name": "density_lip_world.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_world.py",
+        "bytes": 7029,
+        "sha256": "90a1b948b3b3d23697ab9bd78c0a7d38a96f68c2b1d6a735dde3bb7893da39b2",
+        "git_blob_sha": "48fc49760daac1c67248bdadde559336ce44a628"
+      },
+      "io_lines": [],
+      "imports": [
+        "from types import SimpleNamespace",
+        "import numpy as np",
+        "import travelling_cell_unit_tangent as tc",
+        "import travelling_cell_static_system as stencil",
+        "import periodic_tail_lip_field as previous",
+        "import density_lip_controls as control",
+        "from density_lip_moment import Density, Arc"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "density_inverse",
+        "name": "density_lip_inverse.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_inverse.py",
+        "bytes": 5110,
+        "sha256": "ba46d2d1e2bf9cd7b88717fc8b67afae51aa7be2de0af5aa31cbfdc7e520fac7",
+        "git_blob_sha": "fb511977bc8d792fe94d91c1070ea736d6714cd0"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "import periodic_tail_lip_inverse as inherited",
+        "import density_lip_controls as control",
+        "import density_lip_world as field",
+        "import travelling_cell_static_system as stencil",
+        "import ruled_closed_lip_system as physical"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "tail_field",
+        "name": "periodic_tail_lip_field.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_field.py",
+        "bytes": 3809,
+        "sha256": "7d1bd46863822b9e905e157ecd9608eb22c98d085a5895b657510a7d2e63676d",
+        "git_blob_sha": "9ca815455e17930680d3bdca5fc2f22983be1836"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from numpy.polynomial.chebyshev import chebvander",
+        "import travelling_cell_unit_tangent as core",
+        "import travelling_cell_world as previous_world",
+        "import travelling_cell_static_system as previous_tile"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "inverse_fit",
+        "name": "periodic_tail_lip_inverse.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_inverse.py",
+        "bytes": 9669,
+        "sha256": "b9e19e0fcc20f556f7991935275e0771ce0af314c03fe73c56a661d89000aa07",
+        "git_blob_sha": "a5ba197be61435cf70fa95897f4871ed6fa42445"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from scipy.sparse.linalg import LinearOperator, lsmr",
+        "import ruled_closed_lip_system as physical",
+        "import travelling_cell_static_system as stencil",
+        "import travelling_cell_unit_tangent as unit",
+        "import periodic_tail_lip_field as field"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "unit_tangent",
+        "name": "travelling_cell_unit_tangent.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_unit_tangent.py",
+        "bytes": 8904,
+        "sha256": "ad8625bfef1663a2f2c44ad7144e4f86be915ee5eacb072281579ae931a1cb06",
+        "git_blob_sha": "9e676ac7f1fe1f6cc8fbcc4941b11562a623a230"
+      },
+      "io_lines": [],
+      "imports": [
+        "from math import comb",
+        "import numpy as np",
+        "from numpy.polynomial.legendre import leggauss",
+        "from numpy.polynomial.chebyshev import chebval,chebder",
+        "import ruled_closed_core as core"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "cell_world",
+        "name": "travelling_cell_world.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_world.py",
+        "bytes": 3137,
+        "sha256": "196a0484e01d326418fca0497569513db4959c8ee31d4582e251f8bdf24f0521",
+        "git_blob_sha": "74a1e1f98841b1749f1a9ca0b9229902b6efe091"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "import ruled_closed_core as rc",
+        "import ruled_closed_lip_geometry as geom",
+        "import travelling_cell_unit_tangent as tc"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "cell_system",
+        "name": "travelling_cell_static_system.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_static_system.py",
+        "bytes": 9551,
+        "sha256": "b5beddad09a5e240553b2e6040daf22beaa8f4c0e0c30a93f5ee47156f605089",
+        "git_blob_sha": "64c9818c266d60e25cd041bd5b7d71195229f0ae"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from math import factorial",
+        "from scipy.sparse.linalg import LinearOperator,lsmr",
+        "import travelling_cell_unit_tangent as tc",
+        "import ruled_closed_lip_system as phys"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "ruled_core",
+        "name": "ruled_closed_core.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_core.py",
+        "bytes": 5276,
+        "sha256": "bfb3c7f3385761125787da7cc34cb57efc4ab0c3f3dfa7686c9cad92dc27bfa7",
+        "git_blob_sha": "07687a7522ff449486a0665befb60348bacbd7d2"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from scipy.interpolate import CubicHermiteSpline",
+        "from numpy.polynomial.legendre import leggauss"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "lip_guide",
+        "name": "ruled_closed_lip_geometry.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_geometry.py",
+        "bytes": 6753,
+        "sha256": "156d83b1a980c8d3d486b560800b0f02890b565ce7173afbafa0f1eda7b9ee7d",
+        "git_blob_sha": "388cc7484d1d0afd57f9a03f2d8d3719c62a62c8"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from numpy.polynomial.legendre import leggauss"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "lip_field",
+        "name": "ruled_closed_lip_field.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_field.py",
+        "bytes": 4352,
+        "sha256": "2747bc5a4a35465d154d977bbe2500fc66161704469450477cae6f82f9da8dff",
+        "git_blob_sha": "492dc27aedea87355ef7a44a5b1a7e5e5cd465c8"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from numpy.polynomial.chebyshev import chebval,chebder",
+        "import ruled_closed_core as core",
+        "import ruled_closed_lip_geometry as gg"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "lip_system",
+        "name": "ruled_closed_lip_system.py",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_system.py",
+        "bytes": 13062,
+        "sha256": "8cc065dc8d236875e80bba5eef524826f73a357a7010f349de8c01c78d4ea428",
+        "git_blob_sha": "6153a6a76e2cbb243b20e30124421fda3ba5339c"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from scipy.spatial import cKDTree",
+        "from scipy.sparse.linalg import LinearOperator,lsmr",
+        "import ruled_closed_lip_field as field"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "Complete R834 two-sheet two-lip material torus terminal with both periodic boundaries",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/macro_lips_whole_torus_terminal.py",
+        "name": "macro_lips_whole_torus_terminal.py",
+        "bytes": 15826,
+        "sha256": "e53cba2cdefff616b5a5aea99558f5f19303e10da5ee0d0ffc0193f37650ce31",
+        "git_blob_sha": "3ca2b689a43180c1cf99469a15dc6d6fd991a6cd"
+      },
+      "io_lines": [
+        "        raise ValueError(\"The specified open grip patch must have positive material widths.\")",
+        "    # All points lie strictly inside the supplied open patch."
+      ],
+      "imports": [
+        "from pathlib import Path",
+        "import numpy as np",
+        "from scipy.spatial import ConvexHull, cKDTree",
+        "import closed_body_mesh_geometry as geom",
+        "import closed_body_mesh_terminal as body",
+        "from closed_torus_mesh_terminal import Torus"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "export_source",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_torus_mesh_terminal.py",
+        "name": "closed_torus_mesh_terminal.py",
+        "bytes": 8009,
+        "sha256": "fc84a7bab43937b9e0a903927d6e7e79f048e9fc2ad66c63501141eb7a55b64a",
+        "git_blob_sha": "f4581c31a17b8ff1ca1619115388b3f831af09ab"
+      },
+      "io_lines": [],
+      "imports": [
+        "from pathlib import Path",
+        "import numpy as np",
+        "from scipy.sparse import coo_matrix",
+        "from scipy.sparse.csgraph import connected_components",
+        "from scipy.spatial import cKDTree",
+        "import closed_body_mesh_terminal as surface",
+        "import closed_body_mesh_geometry as geom"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "terminal_mesh",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+        "name": "closed_body_mesh_terminal.py",
+        "bytes": 16874,
+        "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+        "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279"
+      },
+      "io_lines": [
+        "    with tmp.open(\"wb\") as raw:",
+        "    compressed = tmp.read_bytes()"
+      ],
+      "imports": [
+        "from pathlib import Path",
+        "import gzip",
+        "import hashlib",
+        "import json",
+        "import os",
+        "import numpy as np",
+        "from scipy.sparse import coo_matrix",
+        "from scipy.sparse.csgraph import connected_components",
+        "from scipy.spatial import cKDTree",
+        "import closed_body_mesh_geometry as geom"
+      ]
+    },
+    {
+      "run": 84,
+      "file": {
+        "role": "mesh_geometry",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+        "name": "closed_body_mesh_geometry.py",
+        "bytes": 8315,
+        "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+        "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from scipy.spatial import cKDTree"
+      ]
+    },
+    {
+      "run": 94,
+      "file": {
+        "role": "Four original independent whole R885 sphere continuations",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run94_four_full_cylinder_disk_fits.py",
+        "name": "run94_four_full_cylinder_disk_fits.py",
+        "bytes": 4988,
+        "sha256": "e36c56ad5a8b2379ece343f36c91ad7f3fa7d5f535567171c66f8f0e7be02518",
+        "git_blob_sha": "26307d0c2dab6ab7ab196bed9e95200f8a340a6f"
+      },
+      "io_lines": [
+        "import subprocess",
+        "    with path.open(\"rb\") as stream:",
+        "    config=json.loads(args.params.read_text())",
+        "    if hashlib.sha256(solver.read_bytes()).hexdigest()!=config[\"solver_sha256\"]:",
+        "        log=(dest/\"original-stdout-stderr.log\").open(\"wb\")",
+        "            child=subprocess.Popen(argv,stdout=log,stderr=subprocess.STDOUT,env=env,cwd=Path.cwd())"
+      ],
+      "imports": [
+        "import argparse",
+        "import hashlib",
+        "import json",
+        "import os",
+        "import re",
+        "from pathlib import Path",
+        "import subprocess",
+        "import sys",
+        "import time",
+        "from datetime import datetime,timezone"
+      ]
+    },
+    {
+      "run": 94,
+      "file": {
+        "role": "original cylinder reference",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_central_first_periodic_cylinder_and_closed_guide.py",
+        "name": "r885_central_first_periodic_cylinder_and_closed_guide.py",
+        "bytes": 6904,
+        "sha256": "d1767e796dc6615421e206d048641163984c8b0cbba6efab9db92f382e9b1d04",
+        "git_blob_sha": "5fdfbbe7e4a8ef9ba1b23721d33486b4d0284b04"
+      },
+      "io_lines": [],
+      "imports": [
+        "from functools import lru_cache",
+        "import argparse",
+        "import json",
+        "import numpy as np",
+        "from numpy.polynomial.legendre import leggauss"
+      ]
+    },
+    {
+      "run": 94,
+      "file": {
+        "role": "consistent geometry",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_consistent_finite_geometry_and_cartesian_jets.py",
+        "name": "r885_consistent_finite_geometry_and_cartesian_jets.py",
+        "bytes": 5975,
+        "sha256": "f6cfb48fd39fba7196d5d80ab487c4e7e5d07a98e49a4d5e82ac9598956c61d4",
+        "git_blob_sha": "d79f0992731fece422978610952e78765c0ad06c"
+      },
+      "io_lines": [],
+      "imports": [
+        "from functools import lru_cache",
+        "import numpy as np",
+        "import r885_central_first_periodic_cylinder_and_closed_guide as analytic",
+        "from r885_central_first_periodic_cylinder_and_closed_guide import ("
+      ]
+    },
+    {
+      "run": 94,
+      "file": {
+        "role": "free disk model",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_free_rectifying_disks_and_shooting_words.py",
+        "name": "r885_free_rectifying_disks_and_shooting_words.py",
+        "bytes": 6641,
+        "sha256": "871536479897fe9fc00c034e3ba65c4ea56c203f66d6837cd0574a59d5c03483",
+        "git_blob_sha": "4a3b9e0e65af1cb652c6050d7d7569ccd370ada9"
+      },
+      "io_lines": [],
+      "imports": [
+        "from functools import lru_cache",
+        "import numpy as np",
+        "from scipy.integrate import solve_ivp",
+        "from scipy.interpolate import BPoly",
+        "from scipy.spatial.transform import Rotation",
+        "import r885_consistent_finite_geometry_and_cartesian_jets as ref"
+      ]
+    },
+    {
+      "run": 94,
+      "file": {
+        "role": "physical shoulder",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_joint_center_rim_and_shoulder_surface.py",
+        "name": "r885_joint_center_rim_and_shoulder_surface.py",
+        "bytes": 5969,
+        "sha256": "85303b6e96dab2760ac78a390592c0f2dea687f6e29817d277f468ec3c655a77",
+        "git_blob_sha": "6e37c3ba8c0a7ce9ff3127661e5bd657e1a23a1f"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "import r885_consistent_finite_geometry_and_cartesian_jets as ref",
+        "from r885_free_rectifying_disks_and_shooting_words import Disk"
+      ]
+    },
+    {
+      "run": 94,
+      "file": {
+        "role": "periods and sphere",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_periodic_darboux_all_charts_and_normal_balls.py",
+        "name": "r885_periodic_darboux_all_charts_and_normal_balls.py",
+        "bytes": 15621,
+        "sha256": "a6bc06628c811d607bfb91a2585275e104a1038c187866c3c7cb03f79749052b",
+        "git_blob_sha": "e1454ed45312b347069376f60169295d2375851e"
+      },
+      "io_lines": [
+        "    data=Path(path).read_bytes()",
+        "    with Path(path).open('w',encoding='utf8') as f:"
+      ],
+      "imports": [
+        "from hashlib import sha256",
+        "import json",
+        "from pathlib import Path",
+        "import numpy as np",
+        "from scipy.spatial import cKDTree",
+        "from scipy.spatial.transform import Rotation",
+        "import r885_consistent_finite_geometry_and_cartesian_jets as ref",
+        "from r885_joint_center_rim_and_shoulder_surface import RollGrid,cap_polar,center,flat_ref,metrics,J,jac,hess"
+      ]
+    },
+    {
+      "run": 94,
+      "file": {
+        "role": "solver source",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+        "name": "solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+        "bytes": 14136,
+        "sha256": "1dd2121575ae999e389e62825d07c01f8e583e17394628312093bac05ecbd8eb",
+        "git_blob_sha": "3522bc561d28ebd02c2318733fd786dc717b362b"
+      },
+      "io_lines": [],
+      "imports": [
+        "import argparse",
+        "import os",
+        "from pathlib import Path",
+        "import numpy as np",
+        "import r885_consistent_finite_geometry_and_cartesian_jets as ref",
+        "from r885_free_rectifying_disks_and_shooting_words import Words",
+        "from r885_joint_center_rim_and_shoulder_surface import Surface,RollGrid,cap_polar,center,flat_ref,metrics",
+        "from r885_periodic_darboux_all_charts_and_normal_balls import ("
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "analytic_five_chart_donor",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_thick_dwell_sphere.py",
+        "name": "r1151_thick_dwell_sphere.py",
+        "bytes": 10153,
+        "sha256": "08f81b3af6d35c857388207c44fe7de82ab0f4bb4811ac161a962a43b2809c27",
+        "git_blob_sha": "fed2be630011e8453f524ca8b245d7a7841c27b5"
+      },
+      "io_lines": [],
+      "imports": [
+        "from functools import lru_cache, partial",
+        "from math import pi",
+        "import numpy as np",
+        "from numpy.polynomial.legendre import leggauss"
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "spatial_three_component_words",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_spatial_channel_words.py",
+        "name": "r1151_spatial_channel_words.py",
+        "bytes": 9755,
+        "sha256": "44dbb6a0788668f744ff389c0d3f940d0e94998148d7b46328c10f3cdb7a051c",
+        "git_blob_sha": "4243e082b0e19adf662742757d17bd4dcdebcd2f"
+      },
+      "io_lines": [],
+      "imports": [
+        "from functools import lru_cache",
+        "from math import pi",
+        "import numpy as np",
+        "from r1151_thick_dwell_sphere import A,S,RC,ANGLE,FRONT_EDGE,ZETA,HALF_PI,AFFINE,World as Donor,clock,clock_d,clock_dd"
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "physical_gram_response",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py",
+        "name": "r1151_whole_gram_response.py",
+        "bytes": 8080,
+        "sha256": "7e87636d343e2f6dcb3aa7fbb365ed2a611dab508e10d555487c6c0a7be600d6",
+        "git_blob_sha": "871e1b92853eadcd2711fac0138c48cafa784d5a"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from math import pi",
+        "from r1151_thick_dwell_sphere import A,S,RC,ANGLE,HALF_PI,World as Donor",
+        "    from itertools import groupby"
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "physical_inverse",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_spatial_inverse.py",
+        "name": "r1151_spatial_inverse.py",
+        "bytes": 4827,
+        "sha256": "9d89608ea1ad3d34f46dd707bca6d3e1f8ad287e46d1cffca21364011e4a9bbf",
+        "git_blob_sha": "8a6ae557bd4dd87f7c90279842b821a6d8c6e18e"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from scipy.optimize import linprog",
+        "from scipy.linalg import solve",
+        "from r1151_thick_dwell_sphere import World as Donor",
+        "from r1151_spatial_channel_words import Plan,World",
+        "from r1151_whole_gram_response import phases,scan,selected,directional_rows"
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "script",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+        "name": "r1151_run142_complete_thick_spheres.py",
+        "bytes": 10495,
+        "sha256": "7aec91e378db50291bbcea2f0efd4d3458f5dff2d419eb84aa44cdcb7fb5563b",
+        "git_blob_sha": "6a5d5b25cf81c4c6f3a7d0d7bd9c724446d75a20"
+      },
+      "io_lines": [
+        "    with path.open(\"rb\") as f:",
+        "    with open(args.parameters,encoding=\"utf-8\") as f: params=json.load(f)"
+      ],
+      "imports": [
+        "import argparse",
+        "import hashlib",
+        "import json",
+        "import os",
+        "from pathlib import Path",
+        "import traceback",
+        "import numpy as np",
+        "from r1151_thick_dwell_sphere import A,S,HALF_PI,World as Donor",
+        "from r1151_spatial_channel_words import Plan, World, FAMILIES",
+        "from r1151_whole_gram_response import phases,scan,ordered_probe",
+        "from r1151_spatial_inverse import solve_stage",
+        "        from r1151_whole_channel_sphere_terminal import export"
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "numerical_receipt_reader",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_physical_receipts.py",
+        "name": "r1151_run142_physical_receipts.py",
+        "bytes": 5762,
+        "sha256": "f9b23b7a4b80e11ecfbc8ee6f64c0f51b4c94954dded56f4ab7881f2449a3c0f",
+        "git_blob_sha": "d170e0146de9abc88c1db43816c81c317b58cd31"
+      },
+      "io_lines": [
+        "    with p.open(\"rb\") as f:",
+        "    with p.open(encoding=\"utf-8\") as f: return json.load(f)"
+      ],
+      "imports": [
+        "from hashlib import sha256",
+        "import json",
+        "from pathlib import Path"
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "complete_five_chart_terminal",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_channel_sphere_terminal.py",
+        "name": "r1151_whole_channel_sphere_terminal.py",
+        "bytes": 17822,
+        "sha256": "47e6608e034a62cedcb4786b8eab27ddd1cefeaeebc840b463ba1a6da71f9c60",
+        "git_blob_sha": "80083de362d21882283601604891300f71f2f5bd"
+      },
+      "io_lines": [],
+      "imports": [
+        "from pathlib import Path",
+        "import sys",
+        "import numpy as np",
+        "from scipy.sparse import coo_matrix",
+        "from scipy.sparse.csgraph import connected_components",
+        "from scipy.spatial import ConvexHull,cKDTree",
+        "import closed_body_mesh_geometry as geom",
+        "import closed_body_mesh_terminal as common",
+        "from r1151_thick_dwell_sphere import A,HALF_PI,ZETA",
+        "from r1151_whole_gram_response import addresses,geometry"
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "closed_mesh_geometry",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+        "name": "closed_body_mesh_geometry.py",
+        "bytes": 8315,
+        "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+        "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1"
+      },
+      "io_lines": [],
+      "imports": [
+        "import numpy as np",
+        "from scipy.spatial import cKDTree"
+      ]
+    },
+    {
+      "run": 142,
+      "file": {
+        "role": "closed_mesh_primitives",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+        "name": "closed_body_mesh_terminal.py",
+        "bytes": 16874,
+        "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+        "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279"
+      },
+      "io_lines": [
+        "    with tmp.open(\"wb\") as raw:",
+        "    compressed = tmp.read_bytes()"
+      ],
+      "imports": [
+        "from pathlib import Path",
+        "import gzip",
+        "import hashlib",
+        "import json",
+        "import os",
+        "import numpy as np",
+        "from scipy.sparse import coo_matrix",
+        "from scipy.sparse.csgraph import connected_components",
+        "from scipy.spatial import cKDTree",
+        "import closed_body_mesh_geometry as geom"
+      ]
+    }
+  ],
+  "complete_original_state_preservation": "All source, parameter, original complete conclusion, mathematical result, NPZ/mesh/state and true parent objects are unmodified. Only five explicitly named derived observation JSON files are selected. No large binary or log is read or re-encoded; no old data is moved out of the topic.",
+  "history_scope": "Whole original reports and their current representations remain independently reachable at exact original/current commit:path, with full bytes/SHA256/Git bindings. History recovery reproduces the original observations byte-for-byte; future numerical generation uses new actual execution identities.",
+  "excluded": "Run76 has unqualified external numerical ancestry. Run98/110/112/118/120/121/122/134/136 and every unknown original exit remain protected. Run73/95/96/97/100/102/123 are not selected despite known partial returns. Prior retired families are not recounted.",
+  "scientific_execution": false,
+  "refs_or_main_mutation": false
+}

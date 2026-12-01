@@ -1,0 +1,905 @@
+{
+  "schema": "completed-reproducible-scientific-outputs-root15-retirement-v1",
+  "classification": "Run94 naturally ended derived scientific observations with the complete original fixed source/parameters and exact whole Git history retained under root README15.",
+  "authority": {
+    "repository": "Rogerhu12/math-research-public",
+    "root_readme": {
+      "path": "README.md",
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+      "clause": 15
+    },
+    "topic_readme": {
+      "path": "topics/visible-flex-larger-amplitude/README.md",
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "rule_scope": "Completed output with full retained source/parameters/analytical initial data, actual terminal run, independent complete numerical state ancestry and reachable original full Git output. No scientific replay or test is a new admission condition."
+  },
+  "basis": {
+    "main": "1955a85822d97744fc8836a19d5e734b38490518",
+    "root_tree": "526e8b899e3f6db706bb6d5e30af7ec0a2ade64f"
+  },
+  "delete_entries": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+      "expected_bytes": 35943,
+      "expected_git_blob_sha": "c73637fc1467fd7ab21f27c5ddf3cb857ed6d9bb",
+      "expected_sha256": "e0f86b10f4e662049a031eba872cea35669570ed1d0e1df280106808e8fbd626"
+    }
+  ],
+  "ordinary_cli_files": [
+    {
+      "role": "Run94 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+      "name": "2026-12-01-run94-completed-reports-manifest.json",
+      "bytes": 8756,
+      "sha256": "aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008",
+      "git_blob_sha": "f585555179ba5653c41cb2b4255d9ba739f57d68"
+    }
+  ],
+  "complete_source_closure": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run94_four_full_cylinder_disk_fits.py",
+      "role": "Four original independent whole R885 sphere continuations",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 4988,
+        "git_blob_sha": "26307d0c2dab6ab7ab196bed9e95200f8a340a6f",
+        "sha256": "e36c56ad5a8b2379ece343f36c91ad7f3fa7d5f535567171c66f8f0e7be02518"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 4988,
+        "git_blob_sha": "26307d0c2dab6ab7ab196bed9e95200f8a340a6f",
+        "sha256": "e36c56ad5a8b2379ece343f36c91ad7f3fa7d5f535567171c66f8f0e7be02518"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+      "role": "Complete original R885 triple physical budget and finite report readout",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 45198,
+        "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718",
+        "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 45198,
+        "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718",
+        "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_central_first_periodic_cylinder_and_closed_guide.py",
+      "role": "original cylinder reference",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 6904,
+        "git_blob_sha": "5fdfbbe7e4a8ef9ba1b23721d33486b4d0284b04",
+        "sha256": "d1767e796dc6615421e206d048641163984c8b0cbba6efab9db92f382e9b1d04"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 6904,
+        "git_blob_sha": "5fdfbbe7e4a8ef9ba1b23721d33486b4d0284b04",
+        "sha256": "d1767e796dc6615421e206d048641163984c8b0cbba6efab9db92f382e9b1d04"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_consistent_finite_geometry_and_cartesian_jets.py",
+      "role": "consistent geometry",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 5975,
+        "git_blob_sha": "d79f0992731fece422978610952e78765c0ad06c",
+        "sha256": "f6cfb48fd39fba7196d5d80ab487c4e7e5d07a98e49a4d5e82ac9598956c61d4"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 5975,
+        "git_blob_sha": "d79f0992731fece422978610952e78765c0ad06c",
+        "sha256": "f6cfb48fd39fba7196d5d80ab487c4e7e5d07a98e49a4d5e82ac9598956c61d4"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_free_rectifying_disks_and_shooting_words.py",
+      "role": "free disk model",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 6641,
+        "git_blob_sha": "4a3b9e0e65af1cb652c6050d7d7569ccd370ada9",
+        "sha256": "871536479897fe9fc00c034e3ba65c4ea56c203f66d6837cd0574a59d5c03483"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 6641,
+        "git_blob_sha": "4a3b9e0e65af1cb652c6050d7d7569ccd370ada9",
+        "sha256": "871536479897fe9fc00c034e3ba65c4ea56c203f66d6837cd0574a59d5c03483"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_joint_center_rim_and_shoulder_surface.py",
+      "role": "physical shoulder",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 5969,
+        "git_blob_sha": "6e37c3ba8c0a7ce9ff3127661e5bd657e1a23a1f",
+        "sha256": "85303b6e96dab2760ac78a390592c0f2dea687f6e29817d277f468ec3c655a77"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 5969,
+        "git_blob_sha": "6e37c3ba8c0a7ce9ff3127661e5bd657e1a23a1f",
+        "sha256": "85303b6e96dab2760ac78a390592c0f2dea687f6e29817d277f468ec3c655a77"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r885_periodic_darboux_all_charts_and_normal_balls.py",
+      "role": "periods and sphere",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 15621,
+        "git_blob_sha": "e1454ed45312b347069376f60169295d2375851e",
+        "sha256": "a6bc06628c811d607bfb91a2585275e104a1038c187866c3c7cb03f79749052b"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 15621,
+        "git_blob_sha": "e1454ed45312b347069376f60169295d2375851e",
+        "sha256": "a6bc06628c811d607bfb91a2585275e104a1038c187866c3c7cb03f79749052b"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+      "role": "solver source",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 14136,
+        "git_blob_sha": "3522bc561d28ebd02c2318733fd786dc717b362b",
+        "sha256": "1dd2121575ae999e389e62825d07c01f8e583e17394628312093bac05ecbd8eb"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 14136,
+        "git_blob_sha": "3522bc561d28ebd02c2318733fd786dc717b362b",
+        "sha256": "1dd2121575ae999e389e62825d07c01f8e583e17394628312093bac05ecbd8eb"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r885_complete_central_cylinder.py",
+      "role": "R885 whole report and mesh identities, signed pair and true cross-cap loop conclusions",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 6070,
+        "git_blob_sha": "eedafe1a57c82616cb9a692c6fb8f8b619462993",
+        "sha256": "5adcaad7f4017dc48dda12a8ccbc660aaca01c873933c1f4cc81f938001c718a"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 6070,
+        "git_blob_sha": "eedafe1a57c82616cb9a692c6fb8f8b619462993",
+        "sha256": "5adcaad7f4017dc48dda12a8ccbc660aaca01c873933c1f4cc81f938001c718a"
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run94-central-cylinder-free-disks-and-shoulders.yml",
+      "role": "Four whole physical R885 child processes in the first installed Actions workflow",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 4376,
+        "git_blob_sha": "97eea29bbd1777c96a51e5937f4973ec8e05ca72",
+        "sha256": "37d41577691bea62cbcec5fa4899b513c7d181e25a1f5fd5e0d5703e1f3d8b1c"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 4376,
+        "git_blob_sha": "97eea29bbd1777c96a51e5937f4973ec8e05ca72",
+        "sha256": "37d41577691bea62cbcec5fa4899b513c7d181e25a1f5fd5e0d5703e1f3d8b1c"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+      "role": "original public remote topic tree size, README differences and git primitives",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 10589,
+        "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+        "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 10589,
+        "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+        "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+      "role": "original normal git pull/rebase and checked remote handoff resolution",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 5864,
+        "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+        "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 5864,
+        "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+        "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+      "role": "complete Run36 public scientific supervisor, immutable inputs, live scalar and terminal return",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 18649,
+        "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+        "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 18649,
+        "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+        "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
+      "role": "Run48 complete independent observer with immediate checked-pull note and handoff publication",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 18248,
+        "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
+        "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 18248,
+        "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
+        "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
+      "role": "Shared finite-conclusions and whole-identities supervisor",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 4209,
+        "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
+        "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 4209,
+        "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
+        "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r815_double_shoulder_conclusions.py",
+      "role": "Actual R815 middle and double shoulder extrema and whole report identities",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 6399,
+        "git_blob_sha": "9b71659db9a5f9fa31c13ef8db3b550c2ee460fa",
+        "sha256": "dec5a02840773b28ddf9c9a29aefc97027b98e16cebc4d7ea96885f30239da04"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 6399,
+        "git_blob_sha": "9b71659db9a5f9fa31c13ef8db3b550c2ee460fa",
+        "sha256": "dec5a02840773b28ddf9c9a29aefc97027b98e16cebc4d7ea96885f30239da04"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
+      "role": "Shared labeled tables of necessary finite scientific conclusions",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 4507,
+        "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed",
+        "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 4507,
+        "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed",
+        "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r846_complete_angular_sector_conclusions.py",
+      "role": "R846 whole original report and mesh identities with finite cap and angular conclusions",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 7959,
+        "git_blob_sha": "57a8750c8cbfa4d74a9231b04654873f18ce6b24",
+        "sha256": "0d8044693cb4feb6d80e9dfbdb92e6a1e26c340ddc83bbd2098f2dbbe67e76fd"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 7959,
+        "git_blob_sha": "57a8750c8cbfa4d74a9231b04654873f18ce6b24",
+        "sha256": "0d8044693cb4feb6d80e9dfbdb92e6a1e26c340ddc83bbd2098f2dbbe67e76fd"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
+      "role": "One natural finite terminal receipt and nonduplicated original source identities",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 7246,
+        "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144",
+        "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 7246,
+        "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144",
+        "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+      "role": "whole original request",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 61157,
+        "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+        "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+      },
+      "fixed": {
+        "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "bytes": 61157,
+        "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+        "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+      }
+    }
+  ],
+  "parameter_inventory": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+    "current": {
+      "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+      "bytes": 45198,
+      "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718",
+      "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68"
+    },
+    "fixed": {
+      "commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+      "bytes": 45198,
+      "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718",
+      "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68"
+    },
+    "parameter_location": "The complete original unchanged parameter JSON; no shortened schedule or numeric dictionary substitutes for it."
+  },
+  "hardcoded_parameter_blocks": {
+    "authority": "All full hardcoded analytical inputs and budgets in the whole original source files, original request and complete unchanged parameters.",
+    "original_environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+    "original_numeric_versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "original_dependencies": [
+      "numpy==2.2.6",
+      "scipy==1.15.3"
+    ],
+    "full_original_budget": "Fit one complete true periodic material cylinder with the two freely shot physical disks and both four-sector shoulders. Every observer uses the same fixed initial sphere and the actual current Cartesian position, metric, principal curvatures, two signed radii and two true material periods. Full native and doubled surfaces and original independent cap sweeps remain explicit. Four independent original workers retain three levels of 10/18/35 full nonlinear phase solves and 19/35/69 complete both-grid audits. The sixty logical reports and eighty-four whole OBJ identities are kept on the original schedule.",
+    "future_reproduction": {
+      "requires_scientific_execution": true,
+      "executed_in_this_retirement": false,
+      "source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+      "independent_checkout": [
+        "git",
+        "worktree",
+        "add",
+        "--detach",
+        "<NEW_SOURCE_CHECKOUT>",
+        "ffc200eee9339b7a97bfaa223020b9f379784193"
+      ],
+      "working_directory": "<NEW_SOURCE_CHECKOUT>",
+      "argv": [
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run94_four_full_cylinder_disk_fits.py",
+          "--params",
+          "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+          "--solver-source",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+        ]
+      ],
+      "environment": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "python": "3.12.14",
+      "dependencies": [
+        "numpy==2.2.6",
+        "scipy==1.15.3"
+      ],
+      "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+      "actual_original_numeric_versions": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "full_budget_authority": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+          "bytes": 61157,
+          "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+          "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+        },
+        "parameters": {
+          "role": "Complete original R885 triple physical budget and finite report readout",
+          "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+          "name": "run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+          "bytes": 45198,
+          "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68",
+          "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718"
+        }
+      },
+      "budget_policy": "Keep the complete original arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. This optional future reproduction is not a qualification gate.",
+      "numerical_inputs": "Only the complete original source and parameter files; all analytical initial data and same-invocation states are generated there. No old report, fitted numerical file, predecessor checkpoint or expiring archive is an input.",
+      "observation_identity": "Use fixed whole Git history for exact original PID/UTC/exceptions/report bytes. A future public scientific reproduction records its own actual run, attempt, PIDs and UTCs.",
+      "public_runner_binding": {
+        "GITHUB_ACTIONS": "true in a real public Actions run",
+        "GITHUB_REPOSITORY": "Rogerhu12/math-research-public",
+        "GITHUB_RUN_ID": "actual new run",
+        "GITHUB_RUN_ATTEMPT": "actual new attempt",
+        "R885_SOURCE_COMMIT": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "R885_RULES_COMMIT": "actual commit after that future run's real pull and immediate dual README checks",
+        "PYTHONPATH": "Original parameter file sets the complete original source import roots; do not use unrelated current modules.",
+        "note": "The source requires an actual public runner. No old run identity is fabricated."
+      }
+    }
+  },
+  "actual_input_closure": {
+    "external_scientific_files": [],
+    "artifact_required": false,
+    "unique_unknown_or_unreturned_state_required": false,
+    "generation_is_independent_of_deleted_archive_copies": true,
+    "meaning": "The selected ended reports observe original source/parameter-driven invocations. All initial analytical fields and same-invocation numerical states are constructed by the original programs. No selected report, prior fitted numerical input or expiring artifact is needed. Whole original observations remain independently recoverable from fixed Git.",
+    "scientific_source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+    "whole_original_request": {
+      "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+      "bytes": 61157,
+      "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+      "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+    },
+    "complete_whole_inventory_count": 20,
+    "source_closure_review": {
+      "role": "Complete original generation and natural-return qualification for Run84, Run94 and Run142",
+      "path": ".github/publication/visible-larger/run84-run94-run142-generating-source-review.json",
+      "name": "run84-run94-run142-generating-source-review.json",
+      "bytes": 79259,
+      "sha256": "5bf72d55bc2ea8915d9a54c6c1a7f27314c2db6c295e8b88caeb19da507d0ef2",
+      "git_blob_sha": "0429d48573b0d0bd0ef932bcd2e49b355d8eef67"
+    },
+    "commands": [
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run94_four_full_cylinder_disk_fits.py",
+        "--params",
+        "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+        "--solver-source",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+      ]
+    ],
+    "scientific_execution": false
+  },
+  "retained_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json",
+      "bytes": 3957,
+      "git_blob_sha": "8e50f096d05bf570a16c947a27546ff24551f634",
+      "sha256": "cfc3c089d63d5954de340687e1ea724cfab2d08577e7f0cbaec0d0f999ebb4fb"
+    },
+    {
+      "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "name": "restore_run84_run94_run142_completed_reports.py",
+      "bytes": 3850,
+      "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+      "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553"
+    },
+    {
+      "role": "Complete shared source/version/outcome and exact-history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "name": "2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "bytes": 5819,
+      "sha256": "b9bb7c6bd7a6344a321069e8af9cb511405c5cb59dedba8e3e0df08842da6353",
+      "git_blob_sha": "978a7d7c9ced1f1037fbff9b5dafc3deb331d4e9"
+    }
+  ],
+  "historical_outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 35943,
+        "git_blob_sha": "c73637fc1467fd7ab21f27c5ddf3cb857ed6d9bb",
+        "sha256": "e0f86b10f4e662049a031eba872cea35669570ed1d0e1df280106808e8fbd626"
+      },
+      "original": {
+        "commit": "b747143eb3ffebfcdafed43bb201cf7a394e4097",
+        "bytes": 40861,
+        "git_blob_sha": "b60b292b96cd3e9d0e026b82718c91278e04a56b",
+        "sha256": "f1fad48c3797aaf39beae9a1c2a9f0978991ea7c4bb50565fed89ac02342ac07"
+      }
+    }
+  ],
+  "history_restore_commits": {
+    "current_representation": "1955a85822d97744fc8836a19d5e734b38490518",
+    "scientific_source": "ffc200eee9339b7a97bfaa223020b9f379784193",
+    "original_publication_0": "b747143eb3ffebfcdafed43bb201cf7a394e4097"
+  },
+  "actual_terminal_run": {
+    "id": 46230662285,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+    "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46230662285",
+    "official_updated_at": "2026-11-29T11:09:02Z",
+    "jobs": [
+      {
+        "id": 141245491034,
+        "name": "finite_amplitude",
+        "status": "completed",
+        "conclusion": "success",
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 2571,
+          "worker_exit": 0,
+          "started_utc": "2026-11-29T05:47:59Z",
+          "returned_utc": "2026-11-29T11:08:53Z"
+        },
+        "all_four_original_children": {
+          "cylindrical-forward": {
+            "pid": 2595,
+            "started_utc": "2026-11-29T05:47:59.256467+00:00",
+            "finished_utc": "2026-11-29T11:07:56.234127+00:00",
+            "returncode": 0,
+            "reports_returned": 15,
+            "expected_reports": 15,
+            "complete_original_stdout_stderr": {
+              "path": "cylindrical-forward/original-stdout-stderr.log",
+              "bytes": 18974,
+              "sha256": "975286739f76ec7f6502b0a45b3ebc5f20d0068787799faaacce0af9aedc6b06"
+            }
+          },
+          "cylindrical-reverse": {
+            "pid": 2596,
+            "started_utc": "2026-11-29T05:47:59.257238+00:00",
+            "finished_utc": "2026-11-29T11:06:16.210002+00:00",
+            "returncode": 0,
+            "reports_returned": 15,
+            "expected_reports": 15,
+            "complete_original_stdout_stderr": {
+              "path": "cylindrical-reverse/original-stdout-stderr.log",
+              "bytes": 18950,
+              "sha256": "1676c4f6e6ac07d46ba5318646fbd497c4e71265d941f70216c408b906973b76"
+            }
+          },
+          "rectifying-forward": {
+            "pid": 2597,
+            "started_utc": "2026-11-29T05:47:59.258150+00:00",
+            "finished_utc": "2026-11-29T11:07:26.228686+00:00",
+            "returncode": 0,
+            "reports_returned": 15,
+            "expected_reports": 15,
+            "complete_original_stdout_stderr": {
+              "path": "rectifying-forward/original-stdout-stderr.log",
+              "bytes": 18758,
+              "sha256": "ca31164b965d8254a6755a5b9ba51e4f7180f611feb3d4141666228b752eadca"
+            }
+          },
+          "rectifying-reverse": {
+            "pid": 2598,
+            "started_utc": "2026-11-29T05:47:59.259057+00:00",
+            "finished_utc": "2026-11-29T11:08:46.241014+00:00",
+            "returncode": 0,
+            "reports_returned": 15,
+            "expected_reports": 15,
+            "complete_original_stdout_stderr": {
+              "path": "rectifying-reverse/original-stdout-stderr.log",
+              "bytes": 18760,
+              "sha256": "0539760786395744fb23165e5e55f086b1948ae41af4234496b784d2f091d357"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "outcome_preservation": "Original launcher PID 2571 and all four scientific children naturally returned 0; each child returned its 15 reports, for 60 reports and 84 complete mesh observations. The center witness returned, but whole shoulders had large Gram/curvature/normal-ball failures. No full fixed-metric or reach certificate was obtained. The complete original terminal remains unchanged. The complete original terminal stays unchanged; full old/current report bytes are separately recoverable. No source, input, parameter, raw mesh/NPZ/state or true parent is selected.",
+  "consumer_review": {
+    "role": "Bounded complete consumer review and independent Run144 historical-role supplement",
+    "path": ".github/publication/visible-larger/run84-run94-run142-consumer-role-supplement.json",
+    "name": "run84-run94-run142-consumer-role-supplement.json",
+    "bytes": 40270,
+    "sha256": "92988d9767cd15b8c03c77922ef50fce8e065b9811a73c7cb17bad8dfa8c2db7",
+    "git_blob_sha": "79aacd0463610276e40d0d3b2f5ceab2037b8b77"
+  },
+  "consumer_supplements": [
+    {
+      "role": "Root's complete122-version consumer review for Run84/94/142 with original Run144 role analysis",
+      "path": ".github/publication/visible-larger/run84-run94-run142-complete-consumer-review.json",
+      "bytes": 76443,
+      "git_blob_sha": "cf649aa5ff214b62d229ef516ee285a765ed100d",
+      "sha256": "767524aeefb509365e146e44eef55305231dd2df10532cea6dd4e25335509dd4"
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "role": "Complete original generation and natural-return qualification for Run84, Run94 and Run142",
+      "path": ".github/publication/visible-larger/run84-run94-run142-generating-source-review.json",
+      "name": "run84-run94-run142-generating-source-review.json",
+      "bytes": 79259,
+      "sha256": "5bf72d55bc2ea8915d9a54c6c1a7f27314c2db6c295e8b88caeb19da507d0ef2",
+      "git_blob_sha": "0429d48573b0d0bd0ef932bcd2e49b355d8eef67"
+    },
+    {
+      "role": "Bounded complete consumer review and independent Run144 historical-role supplement",
+      "path": ".github/publication/visible-larger/run84-run94-run142-consumer-role-supplement.json",
+      "name": "run84-run94-run142-consumer-role-supplement.json",
+      "bytes": 40270,
+      "sha256": "92988d9767cd15b8c03c77922ef50fce8e065b9811a73c7cb17bad8dfa8c2db7",
+      "git_blob_sha": "79aacd0463610276e40d0d3b2f5ceab2037b8b77"
+    },
+    {
+      "role": "Root's complete122-version consumer review for Run84/94/142 with original Run144 role analysis",
+      "path": ".github/publication/visible-larger/run84-run94-run142-complete-consumer-review.json",
+      "bytes": 76443,
+      "git_blob_sha": "cf649aa5ff214b62d229ef516ee285a765ed100d",
+      "sha256": "767524aeefb509365e146e44eef55305231dd2df10532cea6dd4e25335509dd4"
+    },
+    {
+      "role": "Run94 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+      "name": "2026-12-01-run94-completed-reports-manifest.json",
+      "bytes": 8756,
+      "sha256": "aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008",
+      "git_blob_sha": "f585555179ba5653c41cb2b4255d9ba739f57d68"
+    },
+    {
+      "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "name": "restore_run84_run94_run142_completed_reports.py",
+      "bytes": 3850,
+      "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+      "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553"
+    },
+    {
+      "role": "Complete shared source/version/outcome and exact-history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "name": "2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "bytes": 5819,
+      "sha256": "b9bb7c6bd7a6344a321069e8af9cb511405c5cb59dedba8e3e0df08842da6353",
+      "git_blob_sha": "978a7d7c9ced1f1037fbff9b5dafc3deb331d4e9"
+    }
+  ],
+  "ordinary_cli_protocol": [
+    "Use the unchanged root15 dispatcher and complete supplied generation-chain child hook. No main publisher or unrelated workflow is modified.",
+    "The hook preserves all previous family behavior, including Run116 and the exact known-failure Run128 branch. It adds only the exact Run84/94/142 counts, bytes and prefixes.",
+    "The only changed-source exception is original Run142 at S735be5e0f282b9c422b814938237eea3eeeccd75 with the two exact full path/current/fixed byte-Git-SHA pairs. Both versions are fully checked. No other mutable source is admitted.",
+    "Run84 writes one shared complete reader and explanation; later Run94/142 items verify those exact current files unchanged and add their own complete manifests.",
+    "After the real ordinary main pull immediately verify both READMEs, all selected whole current reports, all current and fixed complete sources/parameters and all retained complete conclusions.",
+    "Fetch exact fixed history and authenticate original/current whole output commit:path metadata. No scientific run or recovery-reader execution is introduced as a gate.",
+    "Write only the actual administrative receipt, delete only selected ended output paths, ordinary commit/push, and immediately pull/rebase after an NFF under the existing rule checks.",
+    "Count savings only after actual successful ordinary publication. All prior retired savings and active/prepared/unknown inputs remain outside this accounting."
+  ],
+  "optional_exact_history_recovery": {
+    "source": {
+      "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "name": "restore_run84_run94_run142_completed_reports.py",
+      "bytes": 3850,
+      "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+      "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553"
+    },
+    "manifest": {
+      "role": "Run94 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+      "name": "2026-12-01-run94-completed-reports-manifest.json",
+      "bytes": 8756,
+      "sha256": "aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008",
+      "git_blob_sha": "f585555179ba5653c41cb2b4255d9ba739f57d68"
+    },
+    "execution_required_before_retirement": false,
+    "scientific_execution": false,
+    "argv_template": [
+      "python",
+      "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "--manifest",
+      "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+      "--repo",
+      "<independent checkout>",
+      "--index",
+      "<complete output index>",
+      "--variant",
+      "original",
+      "--output",
+      "<exclusive new file>"
+    ],
+    "all_outputs": true,
+    "history_fetch": "Fetch each exact selected manifest entry original/current commit; metadata first, then authenticate the complete small Git text without artifact or fragment reconstruction.",
+    "scientific_reproduction": {
+      "requires_scientific_execution": true,
+      "executed_in_this_retirement": false,
+      "source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+      "independent_checkout": [
+        "git",
+        "worktree",
+        "add",
+        "--detach",
+        "<NEW_SOURCE_CHECKOUT>",
+        "ffc200eee9339b7a97bfaa223020b9f379784193"
+      ],
+      "working_directory": "<NEW_SOURCE_CHECKOUT>",
+      "argv": [
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run94_four_full_cylinder_disk_fits.py",
+          "--params",
+          "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+          "--solver-source",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+        ]
+      ],
+      "environment": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "python": "3.12.14",
+      "dependencies": [
+        "numpy==2.2.6",
+        "scipy==1.15.3"
+      ],
+      "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+      "actual_original_numeric_versions": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "full_budget_authority": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+          "bytes": 61157,
+          "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+          "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+        },
+        "parameters": {
+          "role": "Complete original R885 triple physical budget and finite report readout",
+          "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+          "name": "run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+          "bytes": 45198,
+          "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68",
+          "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718"
+        }
+      },
+      "budget_policy": "Keep the complete original arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. This optional future reproduction is not a qualification gate.",
+      "numerical_inputs": "Only the complete original source and parameter files; all analytical initial data and same-invocation states are generated there. No old report, fitted numerical file, predecessor checkpoint or expiring archive is an input.",
+      "observation_identity": "Use fixed whole Git history for exact original PID/UTC/exceptions/report bytes. A future public scientific reproduction records its own actual run, attempt, PIDs and UTCs.",
+      "public_runner_binding": {
+        "GITHUB_ACTIONS": "true in a real public Actions run",
+        "GITHUB_REPOSITORY": "Rogerhu12/math-research-public",
+        "GITHUB_RUN_ID": "actual new run",
+        "GITHUB_RUN_ATTEMPT": "actual new attempt",
+        "R885_SOURCE_COMMIT": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "R885_RULES_COMMIT": "actual commit after that future run's real pull and immediate dual README checks",
+        "PYTHONPATH": "Original parameter file sets the complete original source import roots; do not use unrelated current modules.",
+        "note": "The source requires an actual public runner. No old run identity is fabricated."
+      }
+    }
+  },
+  "verification": {
+    "complete_current_target_metadata": true,
+    "complete_current_and_original_target_bodies_read": true,
+    "current_and_original_full_bytes_sha_verified": true,
+    "actual_immutable_original_publication_paths_verified": true,
+    "complete_source_roles_current_and_fixed": 20,
+    "all_same_original_source_bytes": true,
+    "exact_reviewed_original_current_source_pairs": [],
+    "all_whole_source_input_and_parameter_bytes_verified": true,
+    "retained_complete_terminal_result_bytes": 3957,
+    "actual_run_and_job_metadata_read": true,
+    "selected_scientific_exits_observed": [
+      0
+    ],
+    "selected_returns_natural": true,
+    "outer_status_used_as_completion": false,
+    "own_complete_generating_versions_scanned": 64,
+    "root_bounded_complete_consumer_versions": 122,
+    "scientific_execution": false,
+    "scientific_arithmetic": false,
+    "AST_fixture_or_preflight": false,
+    "archive_reader_executed": false,
+    "large_or_binary_body_read": false,
+    "refs_main_QUEUE_mutation": false
+  },
+  "accounting": {
+    "removed_files": 1,
+    "removed_current_bytes": 35943,
+    "new_complete_topic_files": [
+      {
+        "role": "Run94 complete source-generation and exact original/current output recovery manifest",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+        "name": "2026-12-01-run94-completed-reports-manifest.json",
+        "bytes": 8756,
+        "sha256": "aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008",
+        "git_blob_sha": "f585555179ba5653c41cb2b4255d9ba739f57d68"
+      }
+    ],
+    "new_topic_recipe_bytes": 8756,
+    "net_topic_saving_before_actual_receipt_and_navigation": 27187,
+    "maximum_reserved_actual_receipt_bytes": 10000,
+    "conservative_net_after_maximum_receipt_before_navigation": 17187,
+    "shared_reader_and_explanation_charged_in": "Run84 only; later two items retain the same complete files.",
+    "control_only_sources_not_topic_bytes": true,
+    "earlier_savings_recounted": false,
+    "actual_capacity_counted": false
+  },
+  "protected_unchanged": [
+    "Every original full source, parameter, result document, raw scientific NPZ/mesh/state and real scientific recovery parent.",
+    "Actual159/160/163/164/165 and every true original design/freeze/refinement/audit/ledger parent; prepared154/155 full packets.",
+    "36/37/39/43/46/48/49/oldR48/RET63/75 and unknown134/136/148/150/151/152/153.",
+    "Run76 with incomplete qualified external ancestry; Run98/110/112/118/120/121/122 and all inspected null/unknown scientific exits, including73/95/96/97/100/102/123.",
+    "All prior retired output families and all newly written mathematical manuscripts; no old saving is repeated.",
+    "Run142's complete original and later current scan/observer source versions, including the Run144 repair provenance."
+  ],
+  "publisher_interface_addendum": {
+    "hook": {
+      "role": "Root15 hook preserving all prior families and allowing only two exact original/current Run142 source-version pairs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 17396,
+      "sha256": "5ab43ae88e7b4ce8d1630228e00d8843c4be1ab2fcef52230423409291a394cb",
+      "git_blob_sha": "7bbd99b68dde8e439ff821ad31ee917e113a312e"
+    },
+    "previous_hook": {
+      "role": "root15 generation-chain hook: preserved Run116 plus exact Run99 and four known-natural-failure Run128 outputs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 15555,
+      "sha256": "1a9ef48c1541961377bcb897397b5b85790fa8ef75f997e2f26492d314ea18e9",
+      "git_blob_sha": "3a3cec50a18591ec7175dc725f55a053df2eb7fc"
+    },
+    "root_Run116_mapping_preserved": true,
+    "all_existing_family_behaviors_preserved": true,
+    "external_or_unknown_input_rejections_unchanged": true,
+    "exact_Run142_two_path_version_exception_only": true,
+    "existing_dispatcher_and_main_publisher_unchanged": true,
+    "receipt_max_bytes": 10000
+  },
+  "operation": "Detached complete texts only. Root owns refs, main and actual publication.",
+  "consumer_role_conclusion": "Zero selected target literals in the parent's complete122 known versions and the64 complete own generating versions, within the explicitly reviewed actual dynamic input ranges."
+}

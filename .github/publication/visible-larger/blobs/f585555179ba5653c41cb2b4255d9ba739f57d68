@@ -1,0 +1,159 @@
+{
+  "schema": "completed-run84-run94-run142-reproducible-report-retirement-v1",
+  "run_number": 94,
+  "repository": "Rogerhu12/math-research-public",
+  "basis": "1955a85822d97744fc8836a19d5e734b38490518",
+  "scope": "Original launcher PID 2571 and all four scientific children naturally returned 0; each child returned its 15 reports, for 60 reports and 84 complete mesh observations. The center witness returned, but whole shoulders had large Gram/curvature/normal-ball failures. No full fixed-metric or reach certificate was obtained. The complete original terminal remains unchanged.",
+  "original_scientific_source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+  "original_complete_request": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+    "bytes": 61157,
+    "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+    "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+  },
+  "original_complete_parameters": {
+    "role": "Complete original R885 triple physical budget and finite report readout",
+    "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+    "name": "run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+    "bytes": 45198,
+    "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68",
+    "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718"
+  },
+  "complete_generation_inventory": {
+    "file": "original_complete_request above",
+    "actual_inventory_entries": 19,
+    "including_request": 20,
+    "inventory_definition": "All actual full path/bytes/Git/SHA objects under scientific_inputs and control_only, deduplicated by complete path, plus the whole request itself. Historical alternatives in the unchanged request remain provenance, not executed inputs.",
+    "current_and_fixed_whole_request_identical": true,
+    "current_and_fixed_source_policy": "All current source/parameter/request files have the complete original fixed identities; no source or parameter is retired."
+  },
+  "actual_terminal": {
+    "id": 46230662285,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+    "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46230662285",
+    "official_updated_at": "2026-11-29T11:09:02Z",
+    "jobs": [
+      {
+        "id": 141245491034,
+        "name": "finite_amplitude",
+        "status": "completed",
+        "conclusion": "success",
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 2571,
+          "worker_exit": 0,
+          "started_utc": "2026-11-29T05:47:59Z",
+          "returned_utc": "2026-11-29T11:08:53Z"
+        }
+      }
+    ]
+  },
+  "original_four_child_result": "The unchanged terminal and whole original report retain all four child PIDs2595/2596/2597/2598, exact timestamps, zero exits and15reports each. The launcher PID2571 naturally returned0.",
+  "retained_original_conclusion": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json",
+    "bytes": 3957,
+    "git_blob_sha": "8e50f096d05bf570a16c947a27546ff24551f634",
+    "sha256": "cfc3c089d63d5954de340687e1ea724cfab2d08577e7f0cbaec0d0f999ebb4fb"
+  },
+  "outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 35943,
+        "git_blob_sha": "c73637fc1467fd7ab21f27c5ddf3cb857ed6d9bb",
+        "sha256": "e0f86b10f4e662049a031eba872cea35669570ed1d0e1df280106808e8fbd626"
+      },
+      "original": {
+        "commit": "b747143eb3ffebfcdafed43bb201cf7a394e4097",
+        "bytes": 40861,
+        "git_blob_sha": "b60b292b96cd3e9d0e026b82718c91278e04a56b",
+        "sha256": "f1fad48c3797aaf39beae9a1c2a9f0978991ea7c4bb50565fed89ac02342ac07"
+      }
+    }
+  ],
+  "full_scientific_reproduction": {
+    "requires_scientific_execution": true,
+    "executed_in_this_retirement": false,
+    "source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+    "independent_checkout": [
+      "git",
+      "worktree",
+      "add",
+      "--detach",
+      "<NEW_SOURCE_CHECKOUT>",
+      "ffc200eee9339b7a97bfaa223020b9f379784193"
+    ],
+    "working_directory": "<NEW_SOURCE_CHECKOUT>",
+    "argv": [
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run94_four_full_cylinder_disk_fits.py",
+        "--params",
+        "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+        "--solver-source",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r885_joint_free_disks_periodic_center_and_complete_shoulders.py",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>"
+      ]
+    ],
+    "environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "python": "3.12.14",
+    "dependencies": [
+      "numpy==2.2.6",
+      "scipy==1.15.3"
+    ],
+    "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+    "actual_original_numeric_versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "full_budget_authority": {
+      "request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+        "bytes": 61157,
+        "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+        "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+      },
+      "parameters": {
+        "role": "Complete original R885 triple physical budget and finite report readout",
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+        "name": "run94-central-cylinder-free-disks-and-shoulders-design-v1.json",
+        "bytes": 45198,
+        "sha256": "ffdce743b2cba3ed67c4c911f8e0b9995d76e4f25875a0e6dd47b6c33bdcee68",
+        "git_blob_sha": "f1bed00d1297e1450380e0f0bfebf245960bb718"
+      }
+    },
+    "budget_policy": "Keep the complete original arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. This optional future reproduction is not a qualification gate.",
+    "numerical_inputs": "Only the complete original source and parameter files; all analytical initial data and same-invocation states are generated there. No old report, fitted numerical file, predecessor checkpoint or expiring archive is an input.",
+    "observation_identity": "Use fixed whole Git history for exact original PID/UTC/exceptions/report bytes. A future public scientific reproduction records its own actual run, attempt, PIDs and UTCs.",
+    "public_runner_binding": {
+      "GITHUB_ACTIONS": "true in a real public Actions run",
+      "GITHUB_REPOSITORY": "Rogerhu12/math-research-public",
+      "GITHUB_RUN_ID": "actual new run",
+      "GITHUB_RUN_ATTEMPT": "actual new attempt",
+      "R885_SOURCE_COMMIT": "ffc200eee9339b7a97bfaa223020b9f379784193",
+      "R885_RULES_COMMIT": "actual commit after that future run's real pull and immediate dual README checks",
+      "PYTHONPATH": "Original parameter file sets the complete original source import roots; do not use unrelated current modules.",
+      "note": "The source requires an actual public runner. No old run identity is fabricated."
+    }
+  },
+  "whole_history_recovery": {
+    "variants": "original = complete actual scientific-return observation in fixed original publication history; current = complete exact selected representation at basis.",
+    "method": "Fetch the selected entry's exact commit, verify commit:path and metadata size, then recover the whole Git blob to an exclusive new file after full byte/SHA256/Git checks. No artifact, fragment dictionary or scientific replay is required.",
+    "retained_pointers": "Existing unchanged terminal JSON Pointers resolve against the complete restored original primary report; current projection is separately recoverable."
+  },
+  "protected": "All complete original source, parameters, terminal conclusions, proofs, NPZ/mesh/state and actual active/prepared/unknown parents are unchanged. This retirement removes only the named ended derivative observations. New scientific reproductions keep their own run/PID/UTC."
+}

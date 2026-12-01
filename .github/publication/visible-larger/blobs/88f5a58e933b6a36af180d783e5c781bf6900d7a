@@ -1,0 +1,55 @@
+{
+  "R1301": {
+    "whole_read": true,
+    "truncation_recovered": true,
+    "git_blob_sha": "efaf4097baf81a18afb21052bc7eefccbdb01329",
+    "sha256": "c3fa5cb56fcc0f641367e29a724313512e66638e2669608317e65821957955be",
+    "bytes": 41720,
+    "verdict": "passed by root and independent full review",
+    "checks": [
+      "common shifted radial scalar with support bound and exact all-state conjugacy",
+      "mixed H1 lift, compact potential/conormal and reference coercive Fredholm",
+      "near-state inverse by compactness, not L2 transport norm continuity",
+      "reference analytic-in-q distributional dual Cauchy across infinite flat rim",
+      "mixed adjoint zero from both strict endpoints using only real-simple analytic rays",
+      "seam and central/mixed full-grade inverse, fixed surplus tame",
+      "mixed half-angle controllable within coupled homogeneous kernel",
+      "true q SE3 closure, material nonrigid boundary observation",
+      "complete inward return and all interpiece signed tube pairs"
+    ],
+    "limits": [
+      "north positive seam unclosed",
+      "two functions at shared flat circle unclosed",
+      "transverse frame and position unclosed",
+      "no specified mark amplitude or E3 set displacement",
+      "no macro family"
+    ],
+    "independent_review": {
+      "path": ".github/publication/visible-larger/r1301-independent-complete-review.json",
+      "bytes": 9784,
+      "git_blob_sha": "d9ef7e649731bdc15c3912858e6765895f08d1e3",
+      "sha256": "63260aa3f75eaf5bb0cf4446c5f24cf7b364d32efd49505a7e6cc281d04a3106"
+    }
+  },
+  "R1302": {
+    "whole_read": true,
+    "bytes": 15250,
+    "git_blob_sha": "e5ea5a1867e7baed9bcd46ef2c9b7126d6ca2e4b",
+    "sha256": "a700f2aa6d26662db5dfb6bc99fc447911725bd0c9d8f170eea9f59119975662",
+    "verdict": "passed",
+    "checks": [
+      "strict collar high frequency exact homogeneous correction",
+      "actual infinitesimal rotation ODE, periodic det C^2 gauge",
+      "negative Sobolev boundary DN estimates and positive t/r gain",
+      "actual marked chord nonzero on dH-zero kernel",
+      "distributional full-to-cut relation transfer with flat residual",
+      "finite observed rows exact nonlinear IFT and inward extension"
+    ],
+    "limits": [
+      "small unquantified phase",
+      "north positive seam and two flat shape functions unclosed",
+      "transverse rigid return unclosed",
+      "no macro endpoint"
+    ]
+  }
+}

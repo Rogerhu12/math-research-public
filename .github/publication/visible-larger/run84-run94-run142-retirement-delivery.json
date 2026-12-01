@@ -1,0 +1,334 @@
+{
+  "schema": "run84-run94-run142-completed-source-chain-retirement-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "detached_only": true,
+  "basis": {
+    "main": "1955a85822d97744fc8836a19d5e734b38490518",
+    "root_tree": "526e8b899e3f6db706bb6d5e30af7ec0a2ade64f"
+  },
+  "instruction": "Root owns all refs and actual ordinary publication. Attach every complete file below to the immutable control tree. Use the supplied child hook with the unchanged root15 dispatcher. Publish84,94,142 as separate ordinary items in that order;84/94 can precede142 without consuming142. No numerical replay, import, AST, fixture, preflight or scientific execution.",
+  "attachments": [
+    {
+      "role": "Root15 hook preserving all prior families and allowing only two exact original/current Run142 source-version pairs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 17396,
+      "sha256": "5ab43ae88e7b4ce8d1630228e00d8843c4be1ab2fcef52230423409291a394cb",
+      "git_blob_sha": "7bbd99b68dde8e439ff821ad31ee917e113a312e"
+    },
+    {
+      "role": "Complete original generation and natural-return qualification for Run84, Run94 and Run142",
+      "path": ".github/publication/visible-larger/run84-run94-run142-generating-source-review.json",
+      "name": "run84-run94-run142-generating-source-review.json",
+      "bytes": 79259,
+      "sha256": "5bf72d55bc2ea8915d9a54c6c1a7f27314c2db6c295e8b88caeb19da507d0ef2",
+      "git_blob_sha": "0429d48573b0d0bd0ef932bcd2e49b355d8eef67"
+    },
+    {
+      "role": "Bounded complete consumer review and independent Run144 historical-role supplement",
+      "path": ".github/publication/visible-larger/run84-run94-run142-consumer-role-supplement.json",
+      "name": "run84-run94-run142-consumer-role-supplement.json",
+      "bytes": 40270,
+      "sha256": "92988d9767cd15b8c03c77922ef50fce8e065b9811a73c7cb17bad8dfa8c2db7",
+      "git_blob_sha": "79aacd0463610276e40d0d3b2f5ceab2037b8b77"
+    },
+    {
+      "role": "Root's complete122-version consumer review for Run84/94/142 with original Run144 role analysis",
+      "path": ".github/publication/visible-larger/run84-run94-run142-complete-consumer-review.json",
+      "bytes": 76443,
+      "git_blob_sha": "cf649aa5ff214b62d229ef516ee285a765ed100d",
+      "sha256": "767524aeefb509365e146e44eef55305231dd2df10532cea6dd4e25335509dd4"
+    },
+    {
+      "role": "Run84 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-completed-reports-manifest.json",
+      "name": "2026-12-01-run84-completed-reports-manifest.json",
+      "bytes": 7611,
+      "sha256": "e18d7fe1cc589aca4565444e425bae1766b97ea729cdb2179b05e6d1c67723c2",
+      "git_blob_sha": "10ff12115dac3c6bbb41c9e0477f71c0e824b818"
+    },
+    {
+      "role": "Run94 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+      "name": "2026-12-01-run94-completed-reports-manifest.json",
+      "bytes": 8756,
+      "sha256": "aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008",
+      "git_blob_sha": "f585555179ba5653c41cb2b4255d9ba739f57d68"
+    },
+    {
+      "role": "Run142 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+      "name": "2026-12-01-run142-completed-reports-manifest.json",
+      "bytes": 12753,
+      "sha256": "49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831",
+      "git_blob_sha": "d940656d4606652626b8039aa59f71d828a205a7"
+    },
+    {
+      "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "name": "restore_run84_run94_run142_completed_reports.py",
+      "bytes": 3850,
+      "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+      "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553"
+    },
+    {
+      "role": "Complete shared source/version/outcome and exact-history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "name": "2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "bytes": 5819,
+      "sha256": "b9bb7c6bd7a6344a321069e8af9cb511405c5cb59dedba8e3e0df08842da6353",
+      "git_blob_sha": "978a7d7c9ced1f1037fbff9b5dafc3deb331d4e9"
+    },
+    {
+      "role": "Run84 complete root15 source-chain retirement qualification",
+      "path": ".github/publication/visible-larger/run84-completed-report-retirement-spec.json",
+      "name": "run84-completed-report-retirement-spec.json",
+      "bytes": 54864,
+      "sha256": "5f50dcd7597de4ce2bb0ee13cfcbbe5387b449a6c32cb47404162c4b7f40403f",
+      "git_blob_sha": "bbbc82b09f4eed77b56a204461d0efed41cef2dd"
+    },
+    {
+      "role": "Run94 complete root15 source-chain retirement qualification",
+      "path": ".github/publication/visible-larger/run94-completed-report-retirement-spec.json",
+      "name": "run94-completed-report-retirement-spec.json",
+      "bytes": 45879,
+      "sha256": "4aff8783706cc2b2a7564fa6a8109f4f841fef13300c8e3a765ce77326c7247d",
+      "git_blob_sha": "d562da1361c6671f53f3c45661767c1b0d1f938b"
+    },
+    {
+      "role": "Run142 complete root15 source-chain retirement qualification",
+      "path": ".github/publication/visible-larger/run142-completed-report-retirement-spec.json",
+      "name": "run142-completed-report-retirement-spec.json",
+      "bytes": 48723,
+      "sha256": "29701666f5b275630c7a44061221d3038020844febd19fe442361c2adb47d6b1",
+      "git_blob_sha": "16c166e6cc58b5919e7663b73b99021d2fa5a4cb"
+    }
+  ],
+  "ordered_publication_items": [
+    {
+      "name": "RET-Run84-completed-original-reports",
+      "files": [
+        {
+          "role": "Run84 complete source-generation and exact original/current output recovery manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-completed-reports-manifest.json",
+          "name": "2026-12-01-run84-completed-reports-manifest.json",
+          "bytes": 7611,
+          "sha256": "e18d7fe1cc589aca4565444e425bae1766b97ea729cdb2179b05e6d1c67723c2",
+          "git_blob_sha": "10ff12115dac3c6bbb41c9e0477f71c0e824b818"
+        },
+        {
+          "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+          "name": "restore_run84_run94_run142_completed_reports.py",
+          "bytes": 3850,
+          "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+          "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553"
+        },
+        {
+          "role": "Complete shared source/version/outcome and exact-history recovery explanation",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-run94-run142-completed-report-retirement.md",
+          "name": "2026-12-01-run84-run94-run142-completed-report-retirement.md",
+          "bytes": 5819,
+          "sha256": "b9bb7c6bd7a6344a321069e8af9cb511405c5cb59dedba8e3e0df08842da6353",
+          "git_blob_sha": "978a7d7c9ced1f1037fbff9b5dafc3deb331d4e9"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "Run84 complete root15 source-chain retirement qualification",
+          "path": ".github/publication/visible-larger/run84-completed-report-retirement-spec.json",
+          "name": "run84-completed-report-retirement-spec.json",
+          "bytes": 54864,
+          "sha256": "5f50dcd7597de4ce2bb0ee13cfcbbe5387b449a6c32cb47404162c4b7f40403f",
+          "git_blob_sha": "bbbc82b09f4eed77b56a204461d0efed41cef2dd"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-completed-report-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "ordering": "First retains the exact shared whole reader and explanation."
+    },
+    {
+      "name": "RET-Run94-completed-original-reports",
+      "files": [
+        {
+          "role": "Run94 complete source-generation and exact original/current output recovery manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+          "name": "2026-12-01-run94-completed-reports-manifest.json",
+          "bytes": 8756,
+          "sha256": "aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008",
+          "git_blob_sha": "f585555179ba5653c41cb2b4255d9ba739f57d68"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "Run94 complete root15 source-chain retirement qualification",
+          "path": ".github/publication/visible-larger/run94-completed-report-retirement-spec.json",
+          "name": "run94-completed-report-retirement-spec.json",
+          "bytes": 45879,
+          "sha256": "4aff8783706cc2b2a7564fa6a8109f4f841fef13300c8e3a765ce77326c7247d",
+          "git_blob_sha": "d562da1361c6671f53f3c45661767c1b0d1f938b"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-report-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "ordering": "After Run84; verify the same complete shared reader/note as retained current files. Independent original report/run qualification."
+    },
+    {
+      "name": "RET-Run142-completed-original-reports",
+      "files": [
+        {
+          "role": "Run142 complete source-generation and exact original/current output recovery manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+          "name": "2026-12-01-run142-completed-reports-manifest.json",
+          "bytes": 12753,
+          "sha256": "49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831",
+          "git_blob_sha": "d940656d4606652626b8039aa59f71d828a205a7"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "Run142 complete root15 source-chain retirement qualification",
+          "path": ".github/publication/visible-larger/run142-completed-report-retirement-spec.json",
+          "name": "run142-completed-report-retirement-spec.json",
+          "bytes": 48723,
+          "sha256": "29701666f5b275630c7a44061221d3038020844febd19fe442361c2adb47d6b1",
+          "git_blob_sha": "16c166e6cc58b5919e7663b73b99021d2fa5a4cb"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-report-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "ordering": "After Run84; verify the same complete shared reader/note as retained current files. Independent original report/run qualification."
+    }
+  ],
+  "child_hook": {
+    "role": "Root15 hook preserving all prior families and allowing only two exact original/current Run142 source-version pairs",
+    "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+    "name": "retire_complete_generation_chain.py",
+    "bytes": 17396,
+    "sha256": "5ab43ae88e7b4ce8d1630228e00d8843c4be1ab2fcef52230423409291a394cb",
+    "git_blob_sha": "7bbd99b68dde8e439ff821ad31ee917e113a312e",
+    "previous_complete_hook": {
+      "role": "root15 generation-chain hook: preserved Run116 plus exact Run99 and four known-natural-failure Run128 outputs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 15555,
+      "sha256": "1a9ef48c1541961377bcb897397b5b85790fa8ef75f997e2f26492d314ea18e9",
+      "git_blob_sha": "3a3cec50a18591ec7175dc725f55a053df2eb7fc"
+    },
+    "effect": "Three exact added families plus exactly two original/current Run142 full source identity pairs. All earlier branches, Run116, known-natural-failure Run128 restrictions, zero external input and unknown-state rejection remain. No source rewrite and no main publisher growth.",
+    "exact_Run142_S": "735be5e0f282b9c422b814938237eea3eeeccd75",
+    "reviewed_source_pairs": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py",
+        "role": "physical_gram_response",
+        "current": {
+          "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+          "bytes": 7994,
+          "git_blob_sha": "43d3f34791dbdebc254d24f06c1cf7859c179c9a",
+          "sha256": "9b681cde05c373be3aa485627be2b57a4d207c2d8530c2b63ac0a49330dcf839"
+        },
+        "fixed": {
+          "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+          "bytes": 8080,
+          "git_blob_sha": "871e1b92853eadcd2711fac0138c48cafa784d5a",
+          "sha256": "7e87636d343e2f6dcb3aa7fbb365ed2a611dab508e10d555487c6c0a7be600d6"
+        }
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+        "role": "complete family supervisor with revised README",
+        "current": {
+          "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+          "bytes": 13501,
+          "git_blob_sha": "4f518a9165e6252353b6f53b131b8f790c12fec2",
+          "sha256": "0b442d4e19b2b19fdb3f24bbb855756a343328176a1fa46f6f186b6e939297ac"
+        },
+        "fixed": {
+          "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+          "bytes": 13372,
+          "git_blob_sha": "fa76af9f66dd1db800ee3f86f34165adb23a0c66",
+          "sha256": "4b8e22a3d1544b27faf98ebbbf6090b8eff3e45af3b6225b5b5984dd5b7e1e1c"
+        }
+      }
+    ]
+  },
+  "evidence": {
+    "complete_generation_qualification": {
+      "role": "Complete original generation and natural-return qualification for Run84, Run94 and Run142",
+      "path": ".github/publication/visible-larger/run84-run94-run142-generating-source-review.json",
+      "name": "run84-run94-run142-generating-source-review.json",
+      "bytes": 79259,
+      "sha256": "5bf72d55bc2ea8915d9a54c6c1a7f27314c2db6c295e8b88caeb19da507d0ef2",
+      "git_blob_sha": "0429d48573b0d0bd0ef932bcd2e49b355d8eef67"
+    },
+    "whole_consumer_supplement": {
+      "role": "Bounded complete consumer review and independent Run144 historical-role supplement",
+      "path": ".github/publication/visible-larger/run84-run94-run142-consumer-role-supplement.json",
+      "name": "run84-run94-run142-consumer-role-supplement.json",
+      "bytes": 40270,
+      "sha256": "92988d9767cd15b8c03c77922ef50fce8e065b9811a73c7cb17bad8dfa8c2db7",
+      "git_blob_sha": "79aacd0463610276e40d0d3b2f5ceab2037b8b77"
+    },
+    "root_complete122_review": {
+      "role": "Root's complete122-version consumer review for Run84/94/142 with original Run144 role analysis",
+      "path": ".github/publication/visible-larger/run84-run94-run142-complete-consumer-review.json",
+      "bytes": 76443,
+      "git_blob_sha": "cf649aa5ff214b62d229ef516ee285a765ed100d",
+      "sha256": "767524aeefb509365e146e44eef55305231dd2df10532cea6dd4e25335509dd4"
+    },
+    "own_complete_generation_versions": 64,
+    "source_roles_including_request": {
+      "Run84": 38,
+      "Run94": 20,
+      "Run142": 20
+    },
+    "whole_selected_output_files": 5,
+    "original_and_current_variant_bindings": 10,
+    "distinct_complete_selected_objects": 7,
+    "actual_original_jobs": {
+      "Run84": [
+        141215999674
+      ],
+      "Run94": [
+        141245491034
+      ],
+      "Run142": [
+        141774855394,
+        141774855713,
+        141774855730
+      ]
+    },
+    "original_scientific_natural_exits": "Run84 PID2535 rc0; Run94 PID2571 and its four whole children2595–2598 rc0; Run142 PIDs2666/3537/2601 rc0 after complete original baseline terminal evaluation. Their known scientific failures remain recorded.",
+    "consumer_role": "84/94 no literal hits in122 known consumers;142 exactly one historical run-ID occurrence in the complete Run144 request, independently classified as provenance, not selected report input. The64 whole own generation versions have no selected literal hits."
+  },
+  "accounting": {
+    "by_item": [
+      {
+        "removed_files": 1,
+        "gross": 48835,
+        "new_recipe_bytes": 17280,
+        "net_before_actual_receipt_and_navigation": 31555
+      },
+      {
+        "removed_files": 1,
+        "gross": 35943,
+        "new_recipe_bytes": 8756,
+        "net_before_actual_receipt_and_navigation": 27187
+      },
+      {
+        "removed_files": 3,
+        "gross": 58345,
+        "new_recipe_bytes": 12753,
+        "net_before_actual_receipt_and_navigation": 45592
+      }
+    ],
+    "gross_current_topic_bytes": 143123,
+    "new_complete_topic_recipe_bytes": 38789,
+    "net_before_three_actual_receipts_and_navigation": 104334,
+    "maximum_total_receipt_allowance": 30000,
+    "conservative_net_after_full_reserved_receipts_before_navigation": 74334,
+    "actual_saving_counted": false,
+    "earlier_retirements_recounted": false
+  },
+  "protected": "Every source/parameter/result, original scientific NPZ/mesh/state, true numerical parent, active/prepared/unknown input remains unchanged. Run76 and unknown exits are not selected; neither prior retired families nor pending99/128 are counted again. No scientific original is moved out of the topic."
+}

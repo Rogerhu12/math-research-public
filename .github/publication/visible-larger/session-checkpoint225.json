@@ -1,0 +1,1012 @@
+{
+  "schema": "visible-larger-exact-session-checkpoint225-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "recorded_utc": "2026-12-01 19:58:59 UTC",
+  "previous_checkpoint": {
+    "role": "Exact continuation after actual223: genuine capacity224 and full original science/proof reviews",
+    "path": ".github/publication/visible-larger/session-checkpoint224.json",
+    "name": "session-checkpoint224.json",
+    "bytes": 23849,
+    "sha256": "c8be2feb49d124c1554bcd67cfa9fc984825e04a83d51d43f55691f85593fd86",
+    "git_blob_sha": "99e8802525c5412ef0d7208fe85447d85d3aafc2"
+  },
+  "topic_complete": false,
+  "rules": {
+    "root_git": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "latest_actual_public_root_pull": {
+      "utc": "2026-12-01T19:50:24.402237+00:00",
+      "head": "1e1f75660588cd658e4778706b6c1476ce5fbb38",
+      "readmes_immediately_checked": true,
+      "both_unchanged": true
+    },
+    "latest_native_attempt": {
+      "utc": "2026-12-01T19:47:10Z",
+      "outcome": "No usable execution environment, not a pull"
+    },
+    "actual_api_backoff": "19:15:44 core403, normal single GET resumed19:21:10; no credential change",
+    "metadata_snapshot": {
+      "head": "8a428a5a587db153a08dd379b5034ca62d22da98",
+      "root_tree": "ae2dc26a3c0efc98a01f1452857abd2b42fa92fd",
+      "topic_tree": "a85e46b8ace662c6fb5a45f21b141c415e88949b",
+      "topic_bytes": 199959289,
+      "readmes_unchanged": true,
+      "is_git_pull": false
+    }
+  },
+  "actual224": {
+    "actual_run": 46728137530,
+    "job": 142931734265,
+    "completion": "2026-12-01T19:50:31Z",
+    "control": "75198717c40bf65002603c6c5d468262d8bd64fd",
+    "main_commits": [
+      "3ba59022295300705af81df7703ad37c1eaae0c7",
+      "1e1f75660588cd658e4778706b6c1476ce5fbb38",
+      "fb446e3c038c2ddd370cdfe1dfb2980d83c67f09"
+    ],
+    "readme_pull": {
+      "utc": "2026-12-01T19:50:24.402237+00:00",
+      "head": "1e1f75660588cd658e4778706b6c1476ce5fbb38",
+      "both_unchanged": true
+    },
+    "root_whole_receipts_read": true,
+    "all_payload_identities_verified": true,
+    "all5_retired_targets_absent": true,
+    "direct_net_99": 33579,
+    "direct_net_128": 35789,
+    "direct_net_sum": 69368,
+    "receipt_bytes": 6864,
+    "topic_snapshot": {
+      "head": "8a428a5a587db153a08dd379b5034ca62d22da98",
+      "bytes": 199959289
+    },
+    "whole_job_log_pending_metadata": true
+  },
+  "current_producers": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run159-free-caps-46596944893.json",
+      "bytes": 30225,
+      "git_blob_sha": "5893ff6e614fa0c66950eae1056af64b68957ab9",
+      "sha256": "4a6dc230fd188b591e2a687bd1a659b3bae2e283ce01baaabfa4226f7a393b10",
+      "observed_utc": "2026-12-01T19:08:14.939746+00:00",
+      "actual_rule_pull": {
+        "actual_checked_commit": "522ca3ea9a1bdb41f027d7a095a03b1f9e2dd9cc",
+        "actual_main_head": "522ca3ea9a1bdb41f027d7a095a03b1f9e2dd9cc",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:08:14.144151+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46722581554"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 23008,
+      "git_blob_sha": "a2ff688f0d5c58b6b7ed46040cf78423f36e42d9",
+      "sha256": "8707068e46fd1f1fc18b60adde26c649c02ac16dfe672d37349f59462cb5d2aa",
+      "observed_utc": "2026-12-01T19:28:05.625578+00:00",
+      "actual_rule_pull": {
+        "actual_checked_commit": "5f82cbee8d71334f171217c3aaa652fa828a159e",
+        "actual_main_head": "5f82cbee8d71334f171217c3aaa652fa828a159e",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:28:04.569157+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46726218214"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run163-periodic-torus-46643287633.json",
+      "bytes": 29300,
+      "git_blob_sha": "454233b0490df5c5bf8bd9a4e6bc029b61b94854",
+      "sha256": "1823baa0680654a80bf36dbf4e79eb667de91fb6c310d2ca4c92a1b7ac153608",
+      "observed_utc": "2026-12-01T19:48:05.009225+00:00",
+      "actual_rule_pull": {
+        "actual_checked_commit": "2683536ce927ccee86aa6623288e45db45210ea0",
+        "actual_main_head": "2683536ce927ccee86aa6623288e45db45210ea0",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:48:04.178622+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46722271888"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run164-rank-one-torus-46688370893.json",
+      "bytes": 33186,
+      "git_blob_sha": "06fc5302808d2dba263e294728377888aee6aa32",
+      "sha256": "cc28d9f416b87ce950833d2b8dc65822ad698048672cb5a8fc828f33a9ba0331",
+      "observed_utc": "2026-12-01T19:51:17.942400+00:00",
+      "actual_rule_pull": {
+        "actual_checked_commit": "23a07909f6352ac1cac5e243a2baca6644b39d58",
+        "actual_main_head": "23a07909f6352ac1cac5e243a2baca6644b39d58",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:51:17.154334+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46688370893"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run165-closed-laurent-sections-46708577809.json",
+      "bytes": 44189,
+      "git_blob_sha": "46893c5d966f4dc53a68b2565b196445e6ae79f5",
+      "sha256": "71c1f15fd3f41e06c26173b3b15977b809c5d0409c180f0b9519023d7fd4770c",
+      "observed_utc": "2026-12-01T19:18:28.310715+00:00",
+      "actual_rule_pull": {
+        "actual_checked_commit": "cc88f32317a3f65e90f5534db72885b85ab73629",
+        "actual_main_head": "cc88f32317a3f65e90f5534db72885b85ab73629",
+        "actual_pull_reason": "routine original worker pull",
+        "actual_pull_returncode": 0,
+        "actual_pull_succeeded": true,
+        "actual_pull_utc": "2026-12-01T19:18:26.977916+00:00",
+        "attempt": "1",
+        "checked_ref": "origin/main",
+        "readmes": {
+          "README.md": {
+            "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        },
+        "workflow_run": "46708577809"
+      }
+    }
+  ],
+  "Run159": {
+    "all_twelve_designs_actual_complete": true,
+    "seed05_original_raw": {
+      "actual_uploaded_utc": "2026-12-01T19:06:02.801760+00:00",
+      "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+      "attempt": "1",
+      "digest": "sha256:fc1899a9246d0808090835840d44160fef6bdd05127846bc6d9218996375a8a1",
+      "id": 15525289806,
+      "name": "run159-full-46596944893-seed-05-46707259254-1",
+      "phase": "design",
+      "root_run": "46596944893",
+      "size_in_bytes": 1276036,
+      "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "task": "seed-05",
+      "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46707259254/artifacts/15525289806",
+      "workflow_run": "46707259254"
+    },
+    "refine_actual_run": 46722581554,
+    "refine_PID": 2985,
+    "started_utc": "2026-12-01T19:08:13.848156+00:00",
+    "frozen_metric_digest": "8ce9766d5a0d377f0663b7ac617b01f5fadcf91597d1ec4594d51523e537fee1",
+    "whole_freeze": {
+      "bytes": 20361,
+      "sha256": "cbd463259eb576041852ee9357cbf8fef201f4579c63f55431b405e74013e239"
+    },
+    "F3_not_complete": true,
+    "Run161": "Still inactive until actual original159 F3",
+    "unchanged_whole_producer": true,
+    "meaning": "All twelve original designs truly complete; one actual fixed-g refine46722581554/PID2985. Original F3 not complete, Run161 stays INACTIVE. No duplicate dispatch."
+  },
+  "Run160": {
+    "actual_unit": 9,
+    "run": 46726218214,
+    "PID": 3184,
+    "started_utc": "2026-12-01T19:28:03.424488+00:00",
+    "original_parent_raw": {
+      "actual_input_ready": true,
+      "actual_upload_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46716606583/artifacts/15530076807",
+      "actual_uploaded_utc": "2026-12-01T19:25:37.642978+00:00",
+      "admin_source_commit": "a3082b5003d74d56ed3424229675ed5da7918225",
+      "archive_bytes": 30822981,
+      "archive_sha256": "4a33775119e18162497d1e276d582fee24afb7cc5a16eae9c91e7f92807febbf",
+      "artifact_id": 15530076807,
+      "artifact_name": "run160-full-46608349857-unit-8-46716606583-1",
+      "has_scientific_ledger": true,
+      "kind": "certificate",
+      "ledger_identity": {
+        "bytes": 3010560,
+        "sha256": "97fd079fca6330f2c4952179cb3157e517a171a49e9f661170ffa19a830d2742"
+      },
+      "original_root_run": 46588052099,
+      "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+      "root_run": "46608349857",
+      "run_attempt": 1,
+      "run_id": 46716606583,
+      "schema": "run160-actual-uploaded-parent-v1",
+      "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "unit": 8
+    },
+    "actual_parent_accounting": {
+      "C1_evaluations": 2304,
+      "C1_used_splits": 128,
+      "negative": 1549,
+      "unresolved": 627
+    },
+    "all_original_budgets_unchanged": true,
+    "certificate_complete": false,
+    "unchanged_whole_producer": true
+  },
+  "Run163": {
+    "original_source": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+    "A2": "96ce38cab865a4000eeed9e8f08cc569c87fe857",
+    "B": "3cc7e5d7f898c2c8410fe8d3741a5f98795ab42c",
+    "bootstrap": 46721360622,
+    "bootstrap_job": 142907361380,
+    "actual_recovery": 46722271888,
+    "actual_recovery_job": 142910632259,
+    "original_lost_run": 46643287633,
+    "original_lost_00_scientific_exit": "unknown; no raw",
+    "observed_utc": "2026-12-01T19:48:05.009225+00:00",
+    "actual_child_pid": 5134,
+    "actual_child_start": "2026-12-01T19:48:03.742945+00:00",
+    "current_original_stage": "D2",
+    "completed_steps": 32,
+    "declared_steps": 128,
+    "meaning": "The sole genuine fresh reconstruction of the original complete00 D1/D2/D3 budgets has passed D1 and is at D2. Eleven original true complete parents untouched. Not the lost original run returning. No native or tool duplicate firstlaunch, even if environment returns.",
+    "full_semantic_difference": {
+      "old_sha": "2de9e66ab68664e6482958334ac552f0298a5db0",
+      "new_sha": "454233b0490df5c5bf8bd9a4e6bc029b61b94854",
+      "diff": [
+        {
+          "path": "/actual_rule_pull/actual_checked_commit",
+          "before": "e875fb0bc73e310d1665c4c9cf57c89182bf4c4b",
+          "after": "2683536ce927ccee86aa6623288e45db45210ea0"
+        },
+        {
+          "path": "/actual_rule_pull/actual_main_head",
+          "before": "e875fb0bc73e310d1665c4c9cf57c89182bf4c4b",
+          "after": "2683536ce927ccee86aa6623288e45db45210ea0"
+        },
+        {
+          "path": "/actual_rule_pull/actual_pull_utc",
+          "before": "2026-12-01T19:26:41.583146+00:00",
+          "after": "2026-12-01T19:48:04.178622+00:00"
+        },
+        {
+          "path": "/actual_topic_metadata_census/actual_checkout_HEAD",
+          "before": "e875fb0bc73e310d1665c4c9cf57c89182bf4c4b",
+          "after": "2683536ce927ccee86aa6623288e45db45210ea0"
+        },
+        {
+          "path": "/actual_topic_metadata_census/blob_path_count",
+          "before": 13458,
+          "after": 13462
+        },
+        {
+          "path": "/actual_topic_metadata_census/topic_tree_sha",
+          "before": "adcc64a150b4068c91a94a9338dacaec65dcc5af",
+          "after": "4b2056ccf8b12a31098792d03e60e008db3ae2b3"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/git_blob_sha",
+          "before": "65dccb4c7c6026e94e1c921366952c96153f9647",
+          "after": "6c3702c2f511bcb1456cc689655d69040afee4f9"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/path",
+          "before": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/administrative/administrative-topic-censuses/0-e875fb0bc73e310d1665c4c9cf57c89182bf4c4b.json",
+          "after": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/administrative/administrative-topic-censuses/0-2683536ce927ccee86aa6623288e45db45210ea0.json"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/sha256",
+          "before": "743af4de0288d16cb6bde6d1c93bc3786eca5efa5b2003c5c9d199cffa096561",
+          "after": "05841f53c8d4324dd2e7baca6eb62a4b751f8939de5b479cc8a6b7bd374231b5"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_topic_blob_bytes",
+          "before": 199989652,
+          "after": 199986295
+        },
+        {
+          "path": "/complete_current_worker_pull_history/bytes",
+          "before": 6865,
+          "after": 9609
+        },
+        {
+          "path": "/complete_current_worker_pull_history/sha256",
+          "before": "333b566db3f017610595afe38516724456843e3e9663b80f783f4d654a8e35c4",
+          "after": "79944336af03ebb577b26789d78e344061bf5128328165c446ade71ba5b0404d"
+        },
+        {
+          "path": "/observed_utc",
+          "before": "2026-12-01T19:26:42.586509+00:00",
+          "after": "2026-12-01T19:48:05.009225+00:00"
+        },
+        {
+          "path": "/tasks/seed-00/complete_original_worker_history/bytes",
+          "before": 7202,
+          "after": 8688
+        },
+        {
+          "path": "/tasks/seed-00/complete_original_worker_history/sha256",
+          "before": "a75eef8c9a65e85e35b78ef342b1e70e0e33294f6e476f29c981a1eeb3117409",
+          "after": "fba7199be35549559290265c8a9a4efde668b4beed9156fa6f024838bb468230"
+        },
+        {
+          "path": "/tasks/seed-00/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46722271888-1-003.log",
+          "after": "administrative/child-46722271888-1-005.log"
+        },
+        {
+          "path": "/tasks/seed-00/current_worker/last_actual_child/pid",
+          "before": 4383,
+          "after": 5134
+        },
+        {
+          "path": "/tasks/seed-00/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T19:26:41.233359+00:00",
+          "after": "2026-12-01T19:48:03.742945+00:00"
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/actual_original_report/bytes",
+          "before": 221,
+          "after": 222
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/actual_original_report/path",
+          "before": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-00/D1/worker_status.json",
+          "after": "/home/runner/work/math-research-public/math-research-public/scientific/run163-output/scientific/seed-00/D2/worker_status.json"
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/actual_original_report/sha256",
+          "before": "19b1173b0e4d4e6b52127d1cd1023b596061f370562eaba1415313e762be0579",
+          "after": "e5d354c9f08ecb57d488b0d08bce303d1005e77508ff890290402b6dd1a864c0"
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/completed_steps",
+          "before": 64,
+          "after": 32
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/declared_steps",
+          "before": 96,
+          "after": 128
+        },
+        {
+          "path": "/tasks/seed-00/scientific_progress/last_original_report/stage",
+          "before": "D1",
+          "after": "D2"
+        }
+      ]
+    }
+  },
+  "Run164": {
+    "run": 46688370893,
+    "observation": "19:27 whole original producer:00/06/09/11D1 64/96; remaining8D1 32/96; every design still incomplete",
+    "all_original_budgets_unchanged": true,
+    "observed_utc": "2026-12-01T19:51:17.942400+00:00",
+    "D1_64_of_96": [
+      "00",
+      "03",
+      "04",
+      "06",
+      "09",
+      "10",
+      "11"
+    ],
+    "D1_32_of_96": [
+      "01",
+      "02",
+      "05",
+      "07",
+      "08"
+    ],
+    "all_twelve_incomplete": true,
+    "full_semantic_difference": {
+      "old_sha": "1d7d01138691424bbbaedb8f7b03f503974aca22",
+      "new_sha": "06fc5302808d2dba263e294728377888aee6aa32",
+      "diff": [
+        {
+          "path": "/actual_rule_pull/actual_checked_commit",
+          "before": "31ed02402d31f03679d57e9490d212d368422a1f",
+          "after": "23a07909f6352ac1cac5e243a2baca6644b39d58"
+        },
+        {
+          "path": "/actual_rule_pull/actual_main_head",
+          "before": "31ed02402d31f03679d57e9490d212d368422a1f",
+          "after": "23a07909f6352ac1cac5e243a2baca6644b39d58"
+        },
+        {
+          "path": "/actual_rule_pull/actual_pull_utc",
+          "before": "2026-12-01T19:27:07.737509+00:00",
+          "after": "2026-12-01T19:51:17.154334+00:00"
+        },
+        {
+          "path": "/actual_topic_metadata_census/actual_checkout_HEAD",
+          "before": "31ed02402d31f03679d57e9490d212d368422a1f",
+          "after": "23a07909f6352ac1cac5e243a2baca6644b39d58"
+        },
+        {
+          "path": "/actual_topic_metadata_census/blob_path_count",
+          "before": 13462,
+          "after": 13464
+        },
+        {
+          "path": "/actual_topic_metadata_census/topic_tree_sha",
+          "before": "4d5e29091a14aa8cddfe1c674002e4281b1c7d9b",
+          "after": "6b14f053b1942f6fced939d1a1de4b41f88fdb81"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/git_blob_sha",
+          "before": "23c4eb66686acf6343631fcfaa35970a70225b8c",
+          "after": "2fb1fd8ff578b6e9c0e502960997afedb75bb2f3"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/path",
+          "before": "/home/runner/work/math-research-public/math-research-public/scientific/run164-output/administrative/administrative-topic-censuses/0-31ed02402d31f03679d57e9490d212d368422a1f.json",
+          "after": "/home/runner/work/math-research-public/math-research-public/scientific/run164-output/administrative/administrative-topic-censuses/0-23a07909f6352ac1cac5e243a2baca6644b39d58.json"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_original_census/sha256",
+          "before": "2aa605afa6b43c91d2aa812d1aa9a663cd0663c7c03ac962a1414323239cbe8b",
+          "after": "02f2d0fbd373ac0e6bbf9c0c0bc034208c1e9bfc841e6b609e4983c2e6e6d02e"
+        },
+        {
+          "path": "/actual_topic_metadata_census/whole_topic_blob_bytes",
+          "before": 199986586,
+          "after": 199959590
+        },
+        {
+          "path": "/complete_current_worker_pull_history/bytes",
+          "before": 9612,
+          "after": 8237
+        },
+        {
+          "path": "/complete_current_worker_pull_history/sha256",
+          "before": "b9438b4c4638b2861c3b679ad9b97ca3aca2d1cab60fc8f30f948ed8495cb101",
+          "after": "391c55241509c3d4fe9ac0e9b441dfa078f608889025af007319b48da8cceb06"
+        },
+        {
+          "path": "/executed_administrative_runtime/observed_utc",
+          "before": "2026-12-01T16:27:25.507042+00:00",
+          "after": "2026-12-01T16:23:34.810664+00:00"
+        },
+        {
+          "path": "/executed_administrative_runtime/pid",
+          "before": 2739,
+          "after": 2840
+        },
+        {
+          "path": "/observed_utc",
+          "before": "2026-12-01T19:27:08.746851+00:00",
+          "after": "2026-12-01T19:51:17.942400+00:00"
+        },
+        {
+          "path": "/tasks/seed-00/complete_original_worker_history/sha256",
+          "before": "f0cee3f1e077f26ffb4bad442e5e76715af86a86bf552b70fde4058809bbb125",
+          "after": "71abb72c782099ebf1e5be5c1b510edfecd324fa29e65593c1c6c0754ef52963"
+        },
+        {
+          "path": "/tasks/seed-03/complete_original_worker_history/bytes",
+          "before": 6435,
+          "after": 7178
+        },
+        {
+          "path": "/tasks/seed-03/complete_original_worker_history/sha256",
+          "before": "1673dd748521e3224fa64e4962711fcf0f020d85c3f154ddd7dc7c633a76c620",
+          "after": "90091901833f3ba4b311fd33f6f4329d67f30353e2250efe4cc6aa32a8cb4054"
+        },
+        {
+          "path": "/tasks/seed-03/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46688370893-1-002.log",
+          "after": "administrative/child-46688370893-1-003.log"
+        },
+        {
+          "path": "/tasks/seed-03/current_worker/last_actual_child/pid",
+          "before": 4458,
+          "after": 6234
+        },
+        {
+          "path": "/tasks/seed-03/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T18:03:16.153911+00:00",
+          "after": "2026-12-01T19:51:16.668640+00:00"
+        },
+        {
+          "path": "/tasks/seed-03/scientific_progress/last_original_report/actual_original_report/sha256",
+          "before": "8caf70a153ccedd5cc6e7ea594807bc622e1d5b9ed72caade1eed9db9e9ecfc0",
+          "after": "abcb09bc563be81f98040ffb617286fde267efcf0e2b3a9a9af13bb3f317a8f3"
+        },
+        {
+          "path": "/tasks/seed-03/scientific_progress/last_original_report/completed_steps",
+          "before": 32,
+          "after": 64
+        },
+        {
+          "path": "/tasks/seed-04/complete_original_worker_history/bytes",
+          "before": 6435,
+          "after": 7178
+        },
+        {
+          "path": "/tasks/seed-04/complete_original_worker_history/sha256",
+          "before": "3325da6cefc6ca979afdea01e17f708c44606eadca5f66cb510f81f448b34b22",
+          "after": "e5cc3910b40de5de9a10154000b574de81d0c74b7e3540b540b52d1c53156cdf"
+        },
+        {
+          "path": "/tasks/seed-04/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46688370893-1-002.log",
+          "after": "administrative/child-46688370893-1-003.log"
+        },
+        {
+          "path": "/tasks/seed-04/current_worker/last_actual_child/pid",
+          "before": 5540,
+          "after": 7086
+        },
+        {
+          "path": "/tasks/seed-04/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T17:55:59.380731+00:00",
+          "after": "2026-12-01T19:42:30.051354+00:00"
+        },
+        {
+          "path": "/tasks/seed-04/scientific_progress/last_original_report/actual_original_report/sha256",
+          "before": "8caf70a153ccedd5cc6e7ea594807bc622e1d5b9ed72caade1eed9db9e9ecfc0",
+          "after": "abcb09bc563be81f98040ffb617286fde267efcf0e2b3a9a9af13bb3f317a8f3"
+        },
+        {
+          "path": "/tasks/seed-04/scientific_progress/last_original_report/completed_steps",
+          "before": 32,
+          "after": 64
+        },
+        {
+          "path": "/tasks/seed-07/complete_original_worker_history/sha256",
+          "before": "51218c2a4c2d24e70899b0c5ee19bc39833f463caa2e41471358b63dbc47b66d",
+          "after": "0af169c9c6919b7bf3ef3cb9abe75aa7fe4579f67b6153cab60121bdd90ec312"
+        },
+        {
+          "path": "/tasks/seed-09/complete_original_worker_history/sha256",
+          "before": "5a3fcd9183e5cb23ea64653245e931869f9ac89e86ed30772b4dda3b3d8bead7",
+          "after": "2372beaff245bd838ff24d2d1e3151a4174d74533d7196a94ac5d8c276f2f293"
+        },
+        {
+          "path": "/tasks/seed-10/complete_original_worker_history/bytes",
+          "before": 6438,
+          "after": 7182
+        },
+        {
+          "path": "/tasks/seed-10/complete_original_worker_history/sha256",
+          "before": "7d2bb0d5bb7b03399014388090e79873b02651d01a34a6283554c1719a4c1c44",
+          "after": "aac59788844bfffc4c531b10e2006e36e6e3511c2c8549aa9bfddfcc979936b3"
+        },
+        {
+          "path": "/tasks/seed-10/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46688370893-1-002.log",
+          "after": "administrative/child-46688370893-1-003.log"
+        },
+        {
+          "path": "/tasks/seed-10/current_worker/last_actual_child/pid",
+          "before": 4924,
+          "after": 6723
+        },
+        {
+          "path": "/tasks/seed-10/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T17:57:33.239957+00:00",
+          "after": "2026-12-01T19:44:52.669802+00:00"
+        },
+        {
+          "path": "/tasks/seed-10/scientific_progress/last_original_report/actual_original_report/sha256",
+          "before": "8caf70a153ccedd5cc6e7ea594807bc622e1d5b9ed72caade1eed9db9e9ecfc0",
+          "after": "abcb09bc563be81f98040ffb617286fde267efcf0e2b3a9a9af13bb3f317a8f3"
+        },
+        {
+          "path": "/tasks/seed-10/scientific_progress/last_original_report/completed_steps",
+          "before": 32,
+          "after": 64
+        },
+        {
+          "path": "/tasks/seed-11/complete_original_worker_history/bytes",
+          "before": 7182,
+          "after": 7926
+        },
+        {
+          "path": "/tasks/seed-11/complete_original_worker_history/sha256",
+          "before": "ace7e8f8e452f5b0de989f1bcc6f22d081fafeb8a09cbecdcd3c7eb968fe19d7",
+          "after": "da4e3bd5ee7861ee98715b28631e4a8ad06c54831bdfe9310e7c7b1b1c083e74"
+        },
+        {
+          "path": "/tasks/seed-11/current_worker/last_actual_child/original_console",
+          "before": "administrative/child-46688370893-1-003.log",
+          "after": "administrative/child-46688370893-1-004.log"
+        },
+        {
+          "path": "/tasks/seed-11/current_worker/last_actual_child/pid",
+          "before": 5168,
+          "after": 6175
+        },
+        {
+          "path": "/tasks/seed-11/current_worker/last_actual_child/started_utc",
+          "before": "2026-12-01T18:27:59.333481+00:00",
+          "after": "2026-12-01T19:35:04.486633+00:00"
+        }
+      ]
+    }
+  },
+  "Run165": {
+    "run": 46708577809,
+    "observation": "19:18 whole producer has all12 true D1 micro states; normal mode, completed nonlinear iterations0;04/08 actual Krylov1, others0; independent complete NPZ whole identity and all six component hashes preserved",
+    "all_original_budgets_unchanged": true,
+    "no_new_launch": true,
+    "unchanged_whole_producer": true
+  },
+  "pending225": {
+    "ordinary_items": [
+      {
+        "id": "RET84",
+        "files": [
+          {
+            "role": "Run84 complete source-generation and exact original/current output recovery manifest",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-completed-reports-manifest.json",
+            "name": "2026-12-01-run84-completed-reports-manifest.json",
+            "bytes": 7611,
+            "sha256": "e18d7fe1cc589aca4565444e425bae1766b97ea729cdb2179b05e6d1c67723c2",
+            "git_blob_sha": "10ff12115dac3c6bbb41c9e0477f71c0e824b818",
+            "expected_sha": null
+          },
+          {
+            "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+            "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+            "name": "restore_run84_run94_run142_completed_reports.py",
+            "bytes": 3850,
+            "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+            "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553",
+            "expected_sha": null
+          },
+          {
+            "role": "Complete shared source/version/outcome and exact-history recovery explanation",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-run94-run142-completed-report-retirement.md",
+            "name": "2026-12-01-run84-run94-run142-completed-report-retirement.md",
+            "bytes": 5819,
+            "sha256": "b9bb7c6bd7a6344a321069e8af9cb511405c5cb59dedba8e3e0df08842da6353",
+            "git_blob_sha": "978a7d7c9ced1f1037fbff9b5dafc3deb331d4e9",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "RET94",
+        "files": [
+          {
+            "role": "Run94 complete source-generation and exact original/current output recovery manifest",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json",
+            "name": "2026-12-01-run94-completed-reports-manifest.json",
+            "bytes": 8756,
+            "sha256": "aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008",
+            "git_blob_sha": "f585555179ba5653c41cb2b4255d9ba739f57d68",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "RET142",
+        "files": [
+          {
+            "role": "Run142 complete source-generation and exact original/current output recovery manifest",
+            "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+            "name": "2026-12-01-run142-completed-reports-manifest.json",
+            "bytes": 12753,
+            "sha256": "49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831",
+            "git_blob_sha": "d940656d4606652626b8039aa59f71d828a205a7",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1297",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1297-joining-two-fixed-positive-shoulders-through-a-whole-flat-band-with-moving-rulings.md",
+            "bytes": 32685,
+            "git_blob_sha": "bf0650adc48a8fb322ff38f2aec98eef5d0b6b0c",
+            "sha256": "b2c295fb2350d8126708b60b0c7a7e25bde05e3cf2db61b201990c25a923ce7a",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1298",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1298-nonlinear-boundary-response-through-both-complete-mixed-type-corridors.md",
+            "bytes": 29617,
+            "git_blob_sha": "33df645634b8036ee8ee1f9ad21fb187d423aa65",
+            "sha256": "9c928aa1fb537cefeb495f2020babe5638eafc4eaf9fa53774309f0c7cbfcc5b",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1299",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1299-the-actual-world-angle-is-controllable-on-both-complete-mixed-corridors.md",
+            "bytes": 13796,
+            "git_blob_sha": "01fba6944df067390cba64c53f8e2a33e34e0dac",
+            "sha256": "6ff51dc5b7c2a510f70e207013d129a08693f72e9ef07fde7405ac51c2f568b1",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1300",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md",
+            "bytes": 21748,
+            "git_blob_sha": "4e6b50a82e0691b6f692932937c4505a4943dd23",
+            "sha256": "92dd057f7e54bc1bf8fb9b2a3f416d5a4a3087af7f29a5572b7234a39c7b038a",
+            "expected_sha": null
+          }
+        ]
+      }
+    ],
+    "capacity": {
+      "basis_topic_bytes": 199959289,
+      "steps": [
+        {
+          "id": "RET84",
+          "max_topic_bytes": 199937833,
+          "delta": -21456,
+          "H": 8494
+        },
+        {
+          "id": "RET94",
+          "max_topic_bytes": 199921808,
+          "delta": -16025,
+          "H": 8494
+        },
+        {
+          "id": "RET142",
+          "max_topic_bytes": 199887467,
+          "delta": -34341,
+          "H": 8494
+        },
+        {
+          "id": "R1297",
+          "max_topic_bytes": 199921779,
+          "delta": 34312,
+          "H": 8789
+        },
+        {
+          "id": "R1298",
+          "max_topic_bytes": 199953053,
+          "delta": 31274,
+          "H": 9078
+        },
+        {
+          "id": "R1299",
+          "max_topic_bytes": 199968527,
+          "delta": 15474,
+          "H": 9391
+        },
+        {
+          "id": "R1300",
+          "max_topic_bytes": 199992109,
+          "delta": 23582,
+          "H": 9710
+        }
+      ],
+      "final_max_topic_bytes": 199992109,
+      "nav_bytes": {
+        "topics/visible-flex-larger-amplitude/HANDOFF.md": 9710,
+        "topics/visible-flex-larger-amplitude/open.md": 17864,
+        "topics/visible-flex-larger-amplitude/log.md": 15999,
+        "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md": 24037
+      },
+      "source_proof_bytes": 97846,
+      "all_three_receipts_reserved": 30000,
+      "actual_capacity_counted": false
+    },
+    "reviewed_delivery": {
+      "path": ".github/publication/visible-larger/run84-run94-run142-retirement-delivery.json",
+      "bytes": 17686,
+      "git_blob_sha": "f18795101505d1f2cebb92fd5590b7a52caaf333",
+      "sha256": "b5e6719e6ba5ec18fa064ce6c039e9556fcf0eb4cedde14739afbc6bf15624ee"
+    },
+    "root_capacity_review": {
+      "hook_earlier_bytes_preserved": true,
+      "delivery_full_read": true,
+      "whole_hook_reader_note_manifests_read": true,
+      "source_inventory_all_78_roles_matched_to_complete_requests": true,
+      "all_12_attachments_full_byte_SHA_verified": true,
+      "source_IO_40_review_lines_wholly_recovered": true,
+      "generating_source_full_read_by_capacity_agent64": true,
+      "only_two_exact_Run142_current_fixed_pairs": true,
+      "native_science_executed": false,
+      "whole_root122_consumer_review_applied": true,
+      "Run144_unique_hit_historical_role_independently_verified": true,
+      "actual_capacity_counted": false
+    },
+    "actual_commits_claimed": false,
+    "publication_protocol": "Root public workflow actual partial clone and CLI pull/check/commit/push per item; every NFF immediate actual pull/rebase and retry. Main never updated through Git API. Seven independent ordinary items."
+  },
+  "mathematics": {
+    "R1297": {
+      "whole_read": true,
+      "git_blob_sha": "bf0650adc48a8fb322ff38f2aec98eef5d0b6b0c",
+      "bytes": 32685,
+      "sha256": "b2c295fb2350d8126708b60b0c7a7e25bde05e3cf2db61b201990c25a923ce7a",
+      "review": "Physical two-trace contacts, whole fixed flat-band coordinates, state-dependent material tangent and true normalized inverse, Fredholm transmission, three independent observations, actual quaternion world period, continuous flat connection to C2 and whole signed product checked. Small phase only; no full torus or macroscopic motion."
+    },
+    "R1298": {
+      "whole_read": true,
+      "git_blob_sha": "33df645634b8036ee8ee1f9ad21fb187d423aa65",
+      "bytes": 29617,
+      "sha256": "9c928aa1fb537cefeb495f2020babe5638eafc4eaf9fa53774309f0c7cbfcc5b",
+      "review": "All four original text sections fully read; exact all-state weighted divergence linearization and A/B signs, full monotonicity, symmetric positive viscous existence, interior high-order cutoffs, limit angular recovery, actual endpoint regularity and all-nearstate tame inverse checked. Gives height response and genuine cover immersion; world angle/transverse matching not yet imposed."
+    },
+    "R1299": {
+      "whole_read": true,
+      "bytes": 13796,
+      "git_blob_sha": "01fba6944df067390cba64c53f8e2a33e34e0dac",
+      "sha256": "6ff51dc5b7c2a510f70e207013d129a08693f72e9ef07fde7405ac51c2f568b1",
+      "primary_reference": "https://numdam.org/articles/10.5802/aif.601/",
+      "reference_read": "Original journal landing complete theorem description: regular involutive characteristic manifold, exact principal vanishing order, analytic WF propagates along characteristic leaves. Full article PDF not claimed read.",
+      "review": "Actual cofactor flux/angle identity; adjoint prescribed incoming traces, symmetry pairing; analytic coefficients, non-glancing Holmgren; alternating fold extrema and monotone real characteristic bound excluding glancing-glancing, every strict sheet reaches known analytic neighborhood; analytic propagation applied only to regular strict-negative sheets; half-deck closes affine period. Small parameter cylinders only."
+    },
+    "R1300": {
+      "whole_read": true,
+      "original_bytes": 21583,
+      "original_git": "779b6995f08d25114eef05ca53e539b22f353d70",
+      "final": {
+        "role": "Complete R1300 inward smooth transport with distinct fixed-half-width and reference-curvature notation",
+        "path": "topics/visible-flex-larger-amplitude/results/R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md",
+        "name": "R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md",
+        "bytes": 21748,
+        "sha256": "92dd057f7e54bc1bf8fb9b2a3f416d5a4a3087af7f29a5572b7234a39c7b038a",
+        "git_blob_sha": "4e6b50a82e0691b6f692932937c4505a4943dd23"
+      },
+      "exact_changes": [
+        {
+          "old": "Put $v_*=\\pi/4$, $d_*=1/2048$, and $b_\\pm=v_*\\pm d_*$. To avoid confusion the scalar $d$ below is a curvature variable, unrelated to $d_*$.",
+          "new": "Put $v_*=\\pi/4$, $d_{\\mathrm{flat}}=1/2048$, and $b_\\pm=v_*\\pm d_{\\mathrm{flat}}$. The scalar $d$ below is a curvature variable, distinct from this fixed material half-width."
+        },
+        {
+          "old": "All reference coefficients and their derivatives of each fixed order are bounded.",
+          "new": "Here and below $d_*=1/L_*$ denotes the reference reciprocal curvature; $d_{\\mathrm{flat}}$ remains the fixed material half-width. All reference coefficients and their derivatives of each fixed order are bounded."
+        }
+      ],
+      "review": "Complete actual Codazzi algebra, p+delta auxiliary system and actual reference residual, dissipative time scalar/all-angular energies, one-derivative unweighted recovery, all physical v jets and C1 phase, both full fixed inward domains and same flat comparison circle, two actual shape functions plus true SE3 return checked. Does not solve joint nonrigid matching or macro amplitude."
+    },
+    "R1301": {
+      "whole_read": true,
+      "truncation_recovered": true,
+      "git_blob_sha": "efaf4097baf81a18afb21052bc7eefccbdb01329",
+      "sha256": "c3fa5cb56fcc0f641367e29a724313512e66638e2669608317e65821957955be",
+      "bytes": 41720,
+      "verdict": "passed by root and independent full review",
+      "checks": [
+        "common shifted radial scalar with support bound and exact all-state conjugacy",
+        "mixed H1 lift, compact potential/conormal and reference coercive Fredholm",
+        "near-state inverse by compactness, not L2 transport norm continuity",
+        "reference analytic-in-q distributional dual Cauchy across infinite flat rim",
+        "mixed adjoint zero from both strict endpoints using only real-simple analytic rays",
+        "seam and central/mixed full-grade inverse, fixed surplus tame",
+        "mixed half-angle controllable within coupled homogeneous kernel",
+        "true q SE3 closure, material nonrigid boundary observation",
+        "complete inward return and all interpiece signed tube pairs"
+      ],
+      "limits": [
+        "north positive seam unclosed",
+        "two functions at shared flat circle unclosed",
+        "transverse frame and position unclosed",
+        "no specified mark amplitude or E3 set displacement",
+        "no macro family"
+      ],
+      "independent_review": {
+        "path": ".github/publication/visible-larger/r1301-independent-complete-review.json",
+        "bytes": 9784,
+        "git_blob_sha": "d9ef7e649731bdc15c3912858e6765895f08d1e3",
+        "sha256": "63260aa3f75eaf5bb0cf4446c5f24cf7b364d32efd49505a7e6cc281d04a3106"
+      }
+    },
+    "R1302": {
+      "whole_read": true,
+      "bytes": 15250,
+      "git_blob_sha": "e5ea5a1867e7baed9bcd46ef2c9b7126d6ca2e4b",
+      "sha256": "a700f2aa6d26662db5dfb6bc99fc447911725bd0c9d8f170eea9f59119975662",
+      "verdict": "passed",
+      "checks": [
+        "strict collar high frequency exact homogeneous correction",
+        "actual infinitesimal rotation ODE, periodic det C^2 gauge",
+        "negative Sobolev boundary DN estimates and positive t/r gain",
+        "actual marked chord nonzero on dH-zero kernel",
+        "distributional full-to-cut relation transfer with flat residual",
+        "finite observed rows exact nonlinear IFT and inward extension"
+      ],
+      "limits": [
+        "small unquantified phase",
+        "north positive seam and two flat shape functions unclosed",
+        "transverse rigid return unclosed",
+        "no macro endpoint"
+      ]
+    },
+    "R1300_final": {
+      "path": "topics/visible-flex-larger-amplitude/results/R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md",
+      "bytes": 21748,
+      "git_blob_sha": "4e6b50a82e0691b6f692932937c4505a4943dd23",
+      "sha256": "92dd057f7e54bc1bf8fb9b2a3f416d5a4a3087af7f29a5572b7234a39c7b038a",
+      "change": "Only d_flat geometric halfwidth vs d_* inverse reference curvature clarified, fully root/author checked."
+    },
+    "pending_after225": [
+      {
+        "result": "R1301",
+        "path": "topics/visible-flex-larger-amplitude/results/R1301-an-exact-southern-weld-on-the-whole-four-mark-cylinder-of-the-ten-wave-torus.md",
+        "bytes": 41720,
+        "git_blob_sha": "efaf4097baf81a18afb21052bc7eefccbdb01329",
+        "sha256": "c3fa5cb56fcc0f641367e29a724313512e66638e2669608317e65821957955be"
+      },
+      {
+        "result": "R1302",
+        "path": "topics/visible-flex-larger-amplitude/results/R1302-independent-control-of-the-actual-outer-marked-chord-on-the-southern-weld.md",
+        "bytes": 15250,
+        "git_blob_sha": "e5ea5a1867e7baed9bcd46ef2c9b7126d6ca2e4b",
+        "sha256": "a700f2aa6d26662db5dfb6bc99fc447911725bd0c9d8f170eea9f59119975662"
+      }
+    ],
+    "active_math_resume": "Solve actual remaining north positive seam, two shape functions on common flat circle and transverse frame/position; no finite-dimensional parameter count stands for full functional zero. Small local fields and four included original marks do not pay macro amplitude.",
+    "active_exact_cap_closure": "R1303 reserved for whole finite-angle elliptic-cut gate principal multiplier and all-frequency analytic Fredholm theorem. Full finite-angle nonlinear forcing remains unproved; continue after writing complete theorem. Thin nested scaling obstruction retained."
+  },
+  "capacity_next": "capacity_finish after independent R1301 full audit qualifies68/82 or another real naturally completed independent-source report.71/74 share unqualified R780 large numerical ancestry and are not counted. Need new actual capacity for full1301/1302/1303 after225. No unknown or active parent retired.",
+  "next": [
+    "Publish225 seven independent CLI items and verify actual main payloads, deletion receipts and honest net accounting.",
+    "Keep native availability retries with backoff; actual hourly root pull not replaced by API snapshots.",
+    "Original159 refine and160 certificate continue; wait actual159 F3 before161.163 sole recovery,164 and165 original full budgets continue.",
+    "Read eligible whole old publisher/bootstrap logs only after real metadata. Do not build optional reruns, cancel science or duplicate firstlaunch to get them.",
+    "New complete math conclusion is immediately prepared for its own ordinary push; capacity does not license false macro closure. Continue until all original README conditions truly hold."
+  ]
+}

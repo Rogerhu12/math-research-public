@@ -1,0 +1,1013 @@
+{
+  "schema": "completed-reproducible-scientific-outputs-root15-retirement-v1",
+  "classification": "Run142 naturally ended derived scientific observations with the complete original fixed source/parameters and exact whole Git history retained under root README15.",
+  "authority": {
+    "repository": "Rogerhu12/math-research-public",
+    "root_readme": {
+      "path": "README.md",
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+      "clause": 15
+    },
+    "topic_readme": {
+      "path": "topics/visible-flex-larger-amplitude/README.md",
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "rule_scope": "Completed output with full retained source/parameters/analytical initial data, actual terminal run, independent complete numerical state ancestry and reachable original full Git output. No scientific replay or test is a new admission condition."
+  },
+  "basis": {
+    "main": "1955a85822d97744fc8836a19d5e734b38490518",
+    "root_tree": "526e8b899e3f6db706bb6d5e30af7ec0a2ade64f"
+  },
+  "delete_entries": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json",
+      "expected_bytes": 19408,
+      "expected_git_blob_sha": "21477dd6c044da09ce0bb1a96d44ca6ff35e9ff5",
+      "expected_sha256": "4e6570f97e0efb3e59340d08b166a7f4a2188e63acb0067c3f600d3f7e9bc845"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json",
+      "expected_bytes": 19553,
+      "expected_git_blob_sha": "4fdfbd91ac455f36e28e8c25a23ebeb1b7fc70a6",
+      "expected_sha256": "f20c097ba077b4d532bef9d4b455914eb85a61267e56e83497b2efc348f2d492"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json",
+      "expected_bytes": 19384,
+      "expected_git_blob_sha": "f9857a3c43264f5d941324827c0f3c7a60b896e2",
+      "expected_sha256": "bec93eee3254bdb62dbcd451aed66b7f2ed54ac438ac9a1d61fe357aa38b9c14"
+    }
+  ],
+  "ordinary_cli_files": [
+    {
+      "role": "Run142 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+      "name": "2026-12-01-run142-completed-reports-manifest.json",
+      "bytes": 12753,
+      "sha256": "49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831",
+      "git_blob_sha": "d940656d4606652626b8039aa59f71d828a205a7"
+    }
+  ],
+  "complete_source_closure": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_thick_dwell_sphere.py",
+      "role": "analytic_five_chart_donor",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 10153,
+        "git_blob_sha": "fed2be630011e8453f524ca8b245d7a7841c27b5",
+        "sha256": "08f81b3af6d35c857388207c44fe7de82ab0f4bb4811ac161a962a43b2809c27"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 10153,
+        "git_blob_sha": "fed2be630011e8453f524ca8b245d7a7841c27b5",
+        "sha256": "08f81b3af6d35c857388207c44fe7de82ab0f4bb4811ac161a962a43b2809c27"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_spatial_channel_words.py",
+      "role": "spatial_three_component_words",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 9755,
+        "git_blob_sha": "4243e082b0e19adf662742757d17bd4dcdebcd2f",
+        "sha256": "44dbb6a0788668f744ff389c0d3f940d0e94998148d7b46328c10f3cdb7a051c"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 9755,
+        "git_blob_sha": "4243e082b0e19adf662742757d17bd4dcdebcd2f",
+        "sha256": "44dbb6a0788668f744ff389c0d3f940d0e94998148d7b46328c10f3cdb7a051c"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py",
+      "role": "physical_gram_response",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 7994,
+        "git_blob_sha": "43d3f34791dbdebc254d24f06c1cf7859c179c9a",
+        "sha256": "9b681cde05c373be3aa485627be2b57a4d207c2d8530c2b63ac0a49330dcf839"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 8080,
+        "git_blob_sha": "871e1b92853eadcd2711fac0138c48cafa784d5a",
+        "sha256": "7e87636d343e2f6dcb3aa7fbb365ed2a611dab508e10d555487c6c0a7be600d6"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_spatial_inverse.py",
+      "role": "physical_inverse",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 4827,
+        "git_blob_sha": "8a6ae557bd4dd87f7c90279842b821a6d8c6e18e",
+        "sha256": "9d89608ea1ad3d34f46dd707bca6d3e1f8ad287e46d1cffca21364011e4a9bbf"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 4827,
+        "git_blob_sha": "8a6ae557bd4dd87f7c90279842b821a6d8c6e18e",
+        "sha256": "9d89608ea1ad3d34f46dd707bca6d3e1f8ad287e46d1cffca21364011e4a9bbf"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+      "role": "script",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 10495,
+        "git_blob_sha": "6a5d5b25cf81c4c6f3a7d0d7bd9c724446d75a20",
+        "sha256": "7aec91e378db50291bbcea2f0efd4d3458f5dff2d419eb84aa44cdcb7fb5563b"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 10495,
+        "git_blob_sha": "6a5d5b25cf81c4c6f3a7d0d7bd9c724446d75a20",
+        "sha256": "7aec91e378db50291bbcea2f0efd4d3458f5dff2d419eb84aa44cdcb7fb5563b"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_physical_receipts.py",
+      "role": "numerical_receipt_reader",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 5762,
+        "git_blob_sha": "d170e0146de9abc88c1db43816c81c317b58cd31",
+        "sha256": "f9b23b7a4b80e11ecfbc8ee6f64c0f51b4c94954dded56f4ab7881f2449a3c0f"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 5762,
+        "git_blob_sha": "d170e0146de9abc88c1db43816c81c317b58cd31",
+        "sha256": "f9b23b7a4b80e11ecfbc8ee6f64c0f51b4c94954dded56f4ab7881f2449a3c0f"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_channel_sphere_terminal.py",
+      "role": "complete_five_chart_terminal",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 17822,
+        "git_blob_sha": "80083de362d21882283601604891300f71f2f5bd",
+        "sha256": "47e6608e034a62cedcb4786b8eab27ddd1cefeaeebc840b463ba1a6da71f9c60"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 17822,
+        "git_blob_sha": "80083de362d21882283601604891300f71f2f5bd",
+        "sha256": "47e6608e034a62cedcb4786b8eab27ddd1cefeaeebc840b463ba1a6da71f9c60"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+      "role": "closed_mesh_geometry",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 8315,
+        "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+        "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 8315,
+        "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+        "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+      "role": "closed_mesh_primitives",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 16874,
+        "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+        "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 16874,
+        "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+        "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+      "role": "parameters",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 9528,
+        "git_blob_sha": "bda1bac9aa020de67d3ec9ace5edac9b7e99eedc",
+        "sha256": "853a42c51903a312a09574137609c303c0936097f4610cf6faa5d618b1ebbf78"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 9528,
+        "git_blob_sha": "bda1bac9aa020de67d3ec9ace5edac9b7e99eedc",
+        "sha256": "853a42c51903a312a09574137609c303c0936097f4610cf6faa5d618b1ebbf78"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+      "role": "complete family supervisor with revised README",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 13501,
+        "git_blob_sha": "4f518a9165e6252353b6f53b131b8f790c12fec2",
+        "sha256": "0b442d4e19b2b19fdb3f24bbb855756a343328176a1fa46f6f186b6e939297ac"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 13372,
+        "git_blob_sha": "fa76af9f66dd1db800ee3f86f34165adb23a0c66",
+        "sha256": "4b8e22a3d1544b27faf98ebbbf6090b8eff3e45af3b6225b5b5984dd5b7e1e1c"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+      "role": "original public remote topic tree size, README differences and git primitives",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 10589,
+        "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+        "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 10589,
+        "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+        "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+      "role": "original normal git pull/rebase and checked remote handoff resolution",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 5864,
+        "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+        "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 5864,
+        "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+        "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+      "role": "complete Run36 public scientific supervisor, immutable inputs, live scalar and terminal return",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 18649,
+        "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+        "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 18649,
+        "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+        "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
+      "role": "Run48 complete independent observer with immediate checked-pull note and handoff publication",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 18248,
+        "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
+        "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 18248,
+        "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
+        "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
+      "role": "Shared finite-conclusions and whole-identities supervisor",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 4209,
+        "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
+        "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 4209,
+        "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
+        "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
+      "role": "Shared labeled tables of necessary finite scientific conclusions",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 4507,
+        "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed",
+        "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 4507,
+        "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed",
+        "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
+      "role": "One natural finite terminal receipt and nonduplicated original source identities",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 7246,
+        "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144",
+        "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 7246,
+        "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144",
+        "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490"
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run142-thick-dwell-spatial-spheres.yml",
+      "role": "actual public three-family workflow",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 4241,
+        "git_blob_sha": "2a61ced3fc7a5824ded1242794153d5c6b3c9b87",
+        "sha256": "08b222cb96ec5f665eda963c516566625224abaf7cde0ea732036506bdbca247"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 4241,
+        "git_blob_sha": "2a61ced3fc7a5824ded1242794153d5c6b3c9b87",
+        "sha256": "08b222cb96ec5f665eda963c516566625224abaf7cde0ea732036506bdbca247"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+      "role": "whole original request",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 11886,
+        "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+        "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505"
+      },
+      "fixed": {
+        "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "bytes": 11886,
+        "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+        "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505"
+      }
+    }
+  ],
+  "parameter_inventory": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+    "current": {
+      "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+      "bytes": 9528,
+      "git_blob_sha": "bda1bac9aa020de67d3ec9ace5edac9b7e99eedc",
+      "sha256": "853a42c51903a312a09574137609c303c0936097f4610cf6faa5d618b1ebbf78"
+    },
+    "fixed": {
+      "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+      "bytes": 9528,
+      "git_blob_sha": "bda1bac9aa020de67d3ec9ace5edac9b7e99eedc",
+      "sha256": "853a42c51903a312a09574137609c303c0936097f4610cf6faa5d618b1ebbf78"
+    },
+    "parameter_location": "The complete original unchanged parameter JSON; no shortened schedule or numeric dictionary substitutes for it."
+  },
+  "hardcoded_parameter_blocks": {
+    "authority": "All full hardcoded analytical inputs and budgets in the whole original source files, original request and complete unchanged parameters.",
+    "original_environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+    "original_numeric_versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3"
+    },
+    "original_dependencies": [
+      "numpy==2.2.6",
+      "scipy==1.15.3"
+    ],
+    "full_original_budget": {
+      "training_stages": 18,
+      "same_word_independent_frozen": 9,
+      "independent_same_g_refits": 9,
+      "whole_terminal_phases": 207,
+      "whole_terminal_meshes": 21
+    },
+    "future_reproduction": {
+      "requires_scientific_execution": true,
+      "executed_in_this_retirement": false,
+      "source_commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+      "independent_checkout": [
+        "git",
+        "worktree",
+        "add",
+        "--detach",
+        "<NEW_SOURCE_CHECKOUT>",
+        "735be5e0f282b9c422b814938237eea3eeeccd75"
+      ],
+      "working_directory": "<NEW_SOURCE_CHECKOUT>",
+      "argv": [
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+          "--parameters",
+          "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+          "--family",
+          "alternating-twist",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/alternating-twist"
+        ],
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+          "--parameters",
+          "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+          "--family",
+          "distributed-corrugation",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/distributed-corrugation"
+        ],
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+          "--parameters",
+          "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+          "--family",
+          "travelling-front",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/travelling-front"
+        ]
+      ],
+      "environment": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "python": "3.12.14",
+      "dependencies": [
+        "numpy==2.2.6",
+        "scipy==1.15.3"
+      ],
+      "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+      "actual_original_numeric_versions": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "full_budget_authority": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+          "bytes": 11886,
+          "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+          "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505"
+        },
+        "parameters": {
+          "role": "parameters",
+          "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+          "name": "run142-thick-dwell-spatial-spheres-parameters.json",
+          "bytes": 9528,
+          "sha256": "853a42c51903a312a09574137609c303c0936097f4610cf6faa5d618b1ebbf78",
+          "git_blob_sha": "bda1bac9aa020de67d3ec9ace5edac9b7e99eedc"
+        }
+      },
+      "budget_policy": "Keep the complete original arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. This optional future reproduction is not a qualification gate.",
+      "numerical_inputs": "Only the complete original source and parameter files; all analytical initial data and same-invocation states are generated there. No old report, fitted numerical file, predecessor checkpoint or expiring archive is an input.",
+      "observation_identity": "Use fixed whole Git history for exact original PID/UTC/exceptions/report bytes. A future public scientific reproduction records its own actual run, attempt, PIDs and UTCs.",
+      "version_boundary": "Checkout the entire original S above. In particular use the original 8080-byte scan module and 13372-byte observer. The retained current 7994/13501-byte revisions are later source versions, not the original Run142 generation input."
+    }
+  },
+  "actual_input_closure": {
+    "external_scientific_files": [],
+    "artifact_required": false,
+    "unique_unknown_or_unreturned_state_required": false,
+    "generation_is_independent_of_deleted_archive_copies": true,
+    "meaning": "The selected ended reports observe original source/parameter-driven invocations. All initial analytical fields and same-invocation numerical states are constructed by the original programs. No selected report, prior fitted numerical input or expiring artifact is needed. Whole original observations remain independently recoverable from fixed Git.",
+    "scientific_source_commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+    "whole_original_request": {
+      "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+      "bytes": 11886,
+      "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+      "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505"
+    },
+    "complete_whole_inventory_count": 20,
+    "source_closure_review": {
+      "role": "Complete original generation and natural-return qualification for Run84, Run94 and Run142",
+      "path": ".github/publication/visible-larger/run84-run94-run142-generating-source-review.json",
+      "name": "run84-run94-run142-generating-source-review.json",
+      "bytes": 79259,
+      "sha256": "5bf72d55bc2ea8915d9a54c6c1a7f27314c2db6c295e8b88caeb19da507d0ef2",
+      "git_blob_sha": "0429d48573b0d0bd0ef932bcd2e49b355d8eef67"
+    },
+    "commands": [
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+        "--parameters",
+        "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+        "--family",
+        "alternating-twist",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/alternating-twist"
+      ],
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+        "--parameters",
+        "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+        "--family",
+        "distributed-corrugation",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/distributed-corrugation"
+      ],
+      [
+        "python",
+        "-u",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+        "--parameters",
+        "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+        "--family",
+        "travelling-front",
+        "--out",
+        "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/travelling-front"
+      ]
+    ],
+    "scientific_execution": false
+  },
+  "retained_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run142-three-original-thick-sphere-terminal-returns.json",
+      "bytes": 13707,
+      "git_blob_sha": "7feb42532da2832abf3c0e4f883e2f576028ec01",
+      "sha256": "a61e5c90fffcd29b7deb7d0a43673d62fd6b6607077e2bb9fa6f690b6259d230"
+    },
+    {
+      "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "name": "restore_run84_run94_run142_completed_reports.py",
+      "bytes": 3850,
+      "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+      "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553"
+    },
+    {
+      "role": "Complete shared source/version/outcome and exact-history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "name": "2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "bytes": 5819,
+      "sha256": "b9bb7c6bd7a6344a321069e8af9cb511405c5cb59dedba8e3e0df08842da6353",
+      "git_blob_sha": "978a7d7c9ced1f1037fbff9b5dafc3deb331d4e9"
+    }
+  ],
+  "historical_outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 19408,
+        "git_blob_sha": "21477dd6c044da09ce0bb1a96d44ca6ff35e9ff5",
+        "sha256": "4e6570f97e0efb3e59340d08b166a7f4a2188e63acb0067c3f600d3f7e9bc845"
+      },
+      "original": {
+        "bytes": 19408,
+        "git_blob_sha": "21477dd6c044da09ce0bb1a96d44ca6ff35e9ff5",
+        "sha256": "4e6570f97e0efb3e59340d08b166a7f4a2188e63acb0067c3f600d3f7e9bc845",
+        "commit": "1ac3828480cd132f54b022593f61920999c80608"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 19553,
+        "git_blob_sha": "4fdfbd91ac455f36e28e8c25a23ebeb1b7fc70a6",
+        "sha256": "f20c097ba077b4d532bef9d4b455914eb85a61267e56e83497b2efc348f2d492"
+      },
+      "original": {
+        "bytes": 19553,
+        "git_blob_sha": "4fdfbd91ac455f36e28e8c25a23ebeb1b7fc70a6",
+        "sha256": "f20c097ba077b4d532bef9d4b455914eb85a61267e56e83497b2efc348f2d492",
+        "commit": "1ac3828480cd132f54b022593f61920999c80608"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json",
+      "current": {
+        "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+        "bytes": 19384,
+        "git_blob_sha": "f9857a3c43264f5d941324827c0f3c7a60b896e2",
+        "sha256": "bec93eee3254bdb62dbcd451aed66b7f2ed54ac438ac9a1d61fe357aa38b9c14"
+      },
+      "original": {
+        "bytes": 19384,
+        "git_blob_sha": "f9857a3c43264f5d941324827c0f3c7a60b896e2",
+        "sha256": "bec93eee3254bdb62dbcd451aed66b7f2ed54ac438ac9a1d61fe357aa38b9c14",
+        "commit": "1ac3828480cd132f54b022593f61920999c80608"
+      }
+    }
+  ],
+  "history_restore_commits": {
+    "current_representation": "1955a85822d97744fc8836a19d5e734b38490518",
+    "scientific_source": "735be5e0f282b9c422b814938237eea3eeeccd75",
+    "original_publication_0": "1ac3828480cd132f54b022593f61920999c80608"
+  },
+  "actual_terminal_run": {
+    "id": 46397415599,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+    "official_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46397415599",
+    "official_updated_at": "2026-11-30T10:24:09Z",
+    "jobs": [
+      {
+        "id": 141774855394,
+        "name": "Run142 alternating-twist complete physical family",
+        "status": "completed",
+        "conclusion": "success",
+        "mode": "alternating-twist",
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 2666,
+          "worker_exit": 0,
+          "started_utc": "2026-11-30T10:10:25Z",
+          "returned_utc": "2026-11-30T10:20:57Z"
+        }
+      },
+      {
+        "id": 141774855713,
+        "name": "Run142 distributed-corrugation complete physical family",
+        "status": "completed",
+        "conclusion": "success",
+        "mode": "distributed-corrugation",
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 3537,
+          "worker_exit": 0,
+          "started_utc": "2026-11-30T10:10:33Z",
+          "returned_utc": "2026-11-30T10:24:03Z"
+        }
+      },
+      {
+        "id": 141774855730,
+        "name": "Run142 travelling-front complete physical family",
+        "status": "completed",
+        "conclusion": "success",
+        "mode": "travelling-front",
+        "original_scientific_return": {
+          "phase": "scientific-return",
+          "terminal": true,
+          "worker_pid": 2601,
+          "worker_exit": 0,
+          "started_utc": "2026-11-30T10:10:30Z",
+          "returned_utc": "2026-11-30T10:21:21Z"
+        }
+      }
+    ]
+  },
+  "outcome_preservation": "All three original scientific PIDs naturally returned 0. The original fitting stages, frozen checks and refits recorded the scan-interface ValueError (expected four return values, got two); each family then actually returned its unfitted analytic baseline terminal evaluation over 69 phases and seven meshes. Full original failures and finite conclusions remain unchanged. No successful fit, ppm metric, continuous reach or new scientific success is asserted. The complete original terminal stays unchanged; full old/current report bytes are separately recoverable. No source, input, parameter, raw mesh/NPZ/state or true parent is selected.",
+  "consumer_review": {
+    "role": "Bounded complete consumer review and independent Run144 historical-role supplement",
+    "path": ".github/publication/visible-larger/run84-run94-run142-consumer-role-supplement.json",
+    "name": "run84-run94-run142-consumer-role-supplement.json",
+    "bytes": 40270,
+    "sha256": "92988d9767cd15b8c03c77922ef50fce8e065b9811a73c7cb17bad8dfa8c2db7",
+    "git_blob_sha": "79aacd0463610276e40d0d3b2f5ceab2037b8b77"
+  },
+  "consumer_supplements": [
+    {
+      "role": "Root's complete122-version consumer review for Run84/94/142 with original Run144 role analysis",
+      "path": ".github/publication/visible-larger/run84-run94-run142-complete-consumer-review.json",
+      "bytes": 76443,
+      "git_blob_sha": "cf649aa5ff214b62d229ef516ee285a765ed100d",
+      "sha256": "767524aeefb509365e146e44eef55305231dd2df10532cea6dd4e25335509dd4"
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "role": "Complete original generation and natural-return qualification for Run84, Run94 and Run142",
+      "path": ".github/publication/visible-larger/run84-run94-run142-generating-source-review.json",
+      "name": "run84-run94-run142-generating-source-review.json",
+      "bytes": 79259,
+      "sha256": "5bf72d55bc2ea8915d9a54c6c1a7f27314c2db6c295e8b88caeb19da507d0ef2",
+      "git_blob_sha": "0429d48573b0d0bd0ef932bcd2e49b355d8eef67"
+    },
+    {
+      "role": "Bounded complete consumer review and independent Run144 historical-role supplement",
+      "path": ".github/publication/visible-larger/run84-run94-run142-consumer-role-supplement.json",
+      "name": "run84-run94-run142-consumer-role-supplement.json",
+      "bytes": 40270,
+      "sha256": "92988d9767cd15b8c03c77922ef50fce8e065b9811a73c7cb17bad8dfa8c2db7",
+      "git_blob_sha": "79aacd0463610276e40d0d3b2f5ceab2037b8b77"
+    },
+    {
+      "role": "Root's complete122-version consumer review for Run84/94/142 with original Run144 role analysis",
+      "path": ".github/publication/visible-larger/run84-run94-run142-complete-consumer-review.json",
+      "bytes": 76443,
+      "git_blob_sha": "cf649aa5ff214b62d229ef516ee285a765ed100d",
+      "sha256": "767524aeefb509365e146e44eef55305231dd2df10532cea6dd4e25335509dd4"
+    },
+    {
+      "role": "Run142 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+      "name": "2026-12-01-run142-completed-reports-manifest.json",
+      "bytes": 12753,
+      "sha256": "49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831",
+      "git_blob_sha": "d940656d4606652626b8039aa59f71d828a205a7"
+    },
+    {
+      "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "name": "restore_run84_run94_run142_completed_reports.py",
+      "bytes": 3850,
+      "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+      "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553"
+    },
+    {
+      "role": "Complete shared source/version/outcome and exact-history recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "name": "2026-12-01-run84-run94-run142-completed-report-retirement.md",
+      "bytes": 5819,
+      "sha256": "b9bb7c6bd7a6344a321069e8af9cb511405c5cb59dedba8e3e0df08842da6353",
+      "git_blob_sha": "978a7d7c9ced1f1037fbff9b5dafc3deb331d4e9"
+    }
+  ],
+  "ordinary_cli_protocol": [
+    "Use the unchanged root15 dispatcher and complete supplied generation-chain child hook. No main publisher or unrelated workflow is modified.",
+    "The hook preserves all previous family behavior, including Run116 and the exact known-failure Run128 branch. It adds only the exact Run84/94/142 counts, bytes and prefixes.",
+    "The only changed-source exception is original Run142 at S735be5e0f282b9c422b814938237eea3eeeccd75 with the two exact full path/current/fixed byte-Git-SHA pairs. Both versions are fully checked. No other mutable source is admitted.",
+    "Run84 writes one shared complete reader and explanation; later Run94/142 items verify those exact current files unchanged and add their own complete manifests.",
+    "After the real ordinary main pull immediately verify both READMEs, all selected whole current reports, all current and fixed complete sources/parameters and all retained complete conclusions.",
+    "Fetch exact fixed history and authenticate original/current whole output commit:path metadata. No scientific run or recovery-reader execution is introduced as a gate.",
+    "Write only the actual administrative receipt, delete only selected ended output paths, ordinary commit/push, and immediately pull/rebase after an NFF under the existing rule checks.",
+    "Count savings only after actual successful ordinary publication. All prior retired savings and active/prepared/unknown inputs remain outside this accounting."
+  ],
+  "optional_exact_history_recovery": {
+    "source": {
+      "role": "Shared optional exact whole historical Git reader for Run84, Run94 and Run142; no science",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "name": "restore_run84_run94_run142_completed_reports.py",
+      "bytes": 3850,
+      "sha256": "cf6b4e3689b562941d0961f8e5d0603063283cd9b95b4fe87203eebc21b1e154",
+      "git_blob_sha": "a4fcdfbf064a4c006ac84f365a898518aa255553"
+    },
+    "manifest": {
+      "role": "Run142 complete source-generation and exact original/current output recovery manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+      "name": "2026-12-01-run142-completed-reports-manifest.json",
+      "bytes": 12753,
+      "sha256": "49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831",
+      "git_blob_sha": "d940656d4606652626b8039aa59f71d828a205a7"
+    },
+    "execution_required_before_retirement": false,
+    "scientific_execution": false,
+    "argv_template": [
+      "python",
+      "topics/visible-flex-larger-amplitude/scripts/restore_run84_run94_run142_completed_reports.py",
+      "--manifest",
+      "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+      "--repo",
+      "<independent checkout>",
+      "--index",
+      "<complete output index>",
+      "--variant",
+      "original",
+      "--output",
+      "<exclusive new file>"
+    ],
+    "all_outputs": true,
+    "history_fetch": "Fetch each exact selected manifest entry original/current commit; metadata first, then authenticate the complete small Git text without artifact or fragment reconstruction.",
+    "scientific_reproduction": {
+      "requires_scientific_execution": true,
+      "executed_in_this_retirement": false,
+      "source_commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+      "independent_checkout": [
+        "git",
+        "worktree",
+        "add",
+        "--detach",
+        "<NEW_SOURCE_CHECKOUT>",
+        "735be5e0f282b9c422b814938237eea3eeeccd75"
+      ],
+      "working_directory": "<NEW_SOURCE_CHECKOUT>",
+      "argv": [
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+          "--parameters",
+          "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+          "--family",
+          "alternating-twist",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/alternating-twist"
+        ],
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+          "--parameters",
+          "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+          "--family",
+          "distributed-corrugation",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/distributed-corrugation"
+        ],
+        [
+          "python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py",
+          "--parameters",
+          "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+          "--family",
+          "travelling-front",
+          "--out",
+          "<NEW_ABSOLUTE_OUTPUT_DIRECTORY>/travelling-front"
+        ]
+      ],
+      "environment": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "python": "3.12.14",
+      "dependencies": [
+        "numpy==2.2.6",
+        "scipy==1.15.3"
+      ],
+      "actual_original_python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+      "actual_original_numeric_versions": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "full_budget_authority": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+          "bytes": 11886,
+          "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050",
+          "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505"
+        },
+        "parameters": {
+          "role": "parameters",
+          "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-parameters.json",
+          "name": "run142-thick-dwell-spatial-spheres-parameters.json",
+          "bytes": 9528,
+          "sha256": "853a42c51903a312a09574137609c303c0936097f4610cf6faa5d618b1ebbf78",
+          "git_blob_sha": "bda1bac9aa020de67d3ec9ace5edac9b7e99eedc"
+        }
+      },
+      "budget_policy": "Keep the complete original arguments, stages, grids, linear and nonlinear budgets, terminal phases and meshes. This optional future reproduction is not a qualification gate.",
+      "numerical_inputs": "Only the complete original source and parameter files; all analytical initial data and same-invocation states are generated there. No old report, fitted numerical file, predecessor checkpoint or expiring archive is an input.",
+      "observation_identity": "Use fixed whole Git history for exact original PID/UTC/exceptions/report bytes. A future public scientific reproduction records its own actual run, attempt, PIDs and UTCs.",
+      "version_boundary": "Checkout the entire original S above. In particular use the original 8080-byte scan module and 13372-byte observer. The retained current 7994/13501-byte revisions are later source versions, not the original Run142 generation input."
+    }
+  },
+  "verification": {
+    "complete_current_target_metadata": true,
+    "complete_current_and_original_target_bodies_read": true,
+    "current_and_original_full_bytes_sha_verified": true,
+    "actual_immutable_original_publication_paths_verified": true,
+    "complete_source_roles_current_and_fixed": 20,
+    "all_same_original_source_bytes": false,
+    "exact_reviewed_original_current_source_pairs": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py",
+        "role": "physical_gram_response",
+        "current": {
+          "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+          "bytes": 7994,
+          "git_blob_sha": "43d3f34791dbdebc254d24f06c1cf7859c179c9a",
+          "sha256": "9b681cde05c373be3aa485627be2b57a4d207c2d8530c2b63ac0a49330dcf839"
+        },
+        "fixed": {
+          "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+          "bytes": 8080,
+          "git_blob_sha": "871e1b92853eadcd2711fac0138c48cafa784d5a",
+          "sha256": "7e87636d343e2f6dcb3aa7fbb365ed2a611dab508e10d555487c6c0a7be600d6"
+        }
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+        "role": "complete family supervisor with revised README",
+        "current": {
+          "commit": "1955a85822d97744fc8836a19d5e734b38490518",
+          "bytes": 13501,
+          "git_blob_sha": "4f518a9165e6252353b6f53b131b8f790c12fec2",
+          "sha256": "0b442d4e19b2b19fdb3f24bbb855756a343328176a1fa46f6f186b6e939297ac"
+        },
+        "fixed": {
+          "commit": "735be5e0f282b9c422b814938237eea3eeeccd75",
+          "bytes": 13372,
+          "git_blob_sha": "fa76af9f66dd1db800ee3f86f34165adb23a0c66",
+          "sha256": "4b8e22a3d1544b27faf98ebbbf6090b8eff3e45af3b6225b5b5984dd5b7e1e1c"
+        }
+      }
+    ],
+    "all_whole_source_input_and_parameter_bytes_verified": true,
+    "retained_complete_terminal_result_bytes": 13707,
+    "actual_run_and_job_metadata_read": true,
+    "selected_scientific_exits_observed": [
+      0,
+      0,
+      0
+    ],
+    "selected_returns_natural": true,
+    "outer_status_used_as_completion": false,
+    "own_complete_generating_versions_scanned": 64,
+    "root_bounded_complete_consumer_versions": 122,
+    "scientific_execution": false,
+    "scientific_arithmetic": false,
+    "AST_fixture_or_preflight": false,
+    "archive_reader_executed": false,
+    "large_or_binary_body_read": false,
+    "refs_main_QUEUE_mutation": false
+  },
+  "accounting": {
+    "removed_files": 3,
+    "removed_current_bytes": 58345,
+    "new_complete_topic_files": [
+      {
+        "role": "Run142 complete source-generation and exact original/current output recovery manifest",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json",
+        "name": "2026-12-01-run142-completed-reports-manifest.json",
+        "bytes": 12753,
+        "sha256": "49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831",
+        "git_blob_sha": "d940656d4606652626b8039aa59f71d828a205a7"
+      }
+    ],
+    "new_topic_recipe_bytes": 12753,
+    "net_topic_saving_before_actual_receipt_and_navigation": 45592,
+    "maximum_reserved_actual_receipt_bytes": 10000,
+    "conservative_net_after_maximum_receipt_before_navigation": 35592,
+    "shared_reader_and_explanation_charged_in": "Run84 only; later two items retain the same complete files.",
+    "control_only_sources_not_topic_bytes": true,
+    "earlier_savings_recounted": false,
+    "actual_capacity_counted": false
+  },
+  "protected_unchanged": [
+    "Every original full source, parameter, result document, raw scientific NPZ/mesh/state and real scientific recovery parent.",
+    "Actual159/160/163/164/165 and every true original design/freeze/refinement/audit/ledger parent; prepared154/155 full packets.",
+    "36/37/39/43/46/48/49/oldR48/RET63/75 and unknown134/136/148/150/151/152/153.",
+    "Run76 with incomplete qualified external ancestry; Run98/110/112/118/120/121/122 and all inspected null/unknown scientific exits, including73/95/96/97/100/102/123.",
+    "All prior retired output families and all newly written mathematical manuscripts; no old saving is repeated.",
+    "Run142's complete original and later current scan/observer source versions, including the Run144 repair provenance."
+  ],
+  "publisher_interface_addendum": {
+    "hook": {
+      "role": "Root15 hook preserving all prior families and allowing only two exact original/current Run142 source-version pairs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 17396,
+      "sha256": "5ab43ae88e7b4ce8d1630228e00d8843c4be1ab2fcef52230423409291a394cb",
+      "git_blob_sha": "7bbd99b68dde8e439ff821ad31ee917e113a312e"
+    },
+    "previous_hook": {
+      "role": "root15 generation-chain hook: preserved Run116 plus exact Run99 and four known-natural-failure Run128 outputs",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 15555,
+      "sha256": "1a9ef48c1541961377bcb897397b5b85790fa8ef75f997e2f26492d314ea18e9",
+      "git_blob_sha": "3a3cec50a18591ec7175dc725f55a053df2eb7fc"
+    },
+    "root_Run116_mapping_preserved": true,
+    "all_existing_family_behaviors_preserved": true,
+    "external_or_unknown_input_rejections_unchanged": true,
+    "exact_Run142_two_path_version_exception_only": true,
+    "existing_dispatcher_and_main_publisher_unchanged": true,
+    "receipt_max_bytes": 10000
+  },
+  "operation": "Detached complete texts only. Root owns refs, main and actual publication.",
+  "consumer_role_conclusion": "Exactly one Run142 run-ID hit in the parent's complete122 known versions is Run144 historical repair provenance, independently whole-read; zero selected report input matches. The64 complete own generating versions have no target literals."
+}
