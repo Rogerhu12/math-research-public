@@ -125,3 +125,5 @@
 已证明：固定X0(32)的原Gaussian weight-zero函数G=θψ^(p−2)/A满足dG=(1−a_p/U²)ω，在全部4(p−1)个超奇旗真简单极，r_S=a_p/(∂ωU(S))²非零且Σr_S=0。genus-one加法核给G=Σr_SC(·,S)；BP真正ψ=(φ−pu)log/p给原全Γ/三父/32/3/73/q读数Fr(W)=−a_p^-1Σr_SΣw_i C(P_i,S)。亦给AJ除p后的Miller log-differential等式；完整标记与一次Fr保留，原总和非零未付。 [完整证明](../results/R1082-all-the-supersingular-poles-of-the-original-gaussian-weight-zero-function.md)。
 
 已证明：原Gaussian ordinary companion G∞的Up特征u=α^-1、θG∞=f−αVpf。Coleman全W1、Katz同一整补格与xY=r约化范数、真noncanonical quotient height t/p给M(t)≤1+M(t/p)≤p/(p−1)，故v(Bj)≥jp/(p+1)−p/(p−1)。模p^a只需A^J分母，J=floor((p+1)/p·(a+1/(p−1)))；a≤p−2时J=a，总极度≤4(p−1)J，独立q/Hall/标记。BP给真(φ−pu)W=−uΣwR_pa modp^a且左算子整可逆；不能由q−1大于极度推指定trace非零。 [完整证明](../results/R1082-a-linear-pole-bound-at-every-precision-for-the-original-gaussian-weight-zero-digit.md)。
+
+已证明：固定原度p父点excess w<e/2，任a≥2选真p^a∥t+1；全nt/Hall和固定旧整operators给Cp×Cp^a上W。至少e−w条高方向B_c在真top norm-kernel有π阶≤p^(a−1)(w+1)：完整pW=N_uW+ΣB_c，删所有低枝后除旧X，余low项由整等式真整，其t归约阶≤p^(a−1)，左顶实有p^a阶矛盾。旧浅惯性在长度≤p^(a−1)虽系数trivial，真Kummer仍整个transverse，split A[p]中x^(el−h)真实除点给Frob=0及2h维。 [完整证明](../results/R1082-arbitrarily-deep-faithful-mixed-hall-points-with-all-shallow-marks-retained.md)。
