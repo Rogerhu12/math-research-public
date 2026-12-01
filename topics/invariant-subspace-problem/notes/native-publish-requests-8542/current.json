@@ -4,7 +4,7 @@
   "hLines": [
     [
       "- **执行环境：**",
-      "- **执行环境：** 4206源line30空stdin退出：run46590987401/0.064064946s/1、stdout0，尚无数学返回；4207仅补启动器input=已验JSON，源/参数/顺序/目标不变，第二进程预算119.935935054s计入总120s/1GiB，待回执。[完整失败及续算定义](notes/2026-12-01-unit311-chi-zero-4206-input-transport-failure-and-fixed-budget-continuation-8542.json)。终端再失效，按根2/8/17用API小文本+Actions继续。私库06:39:34真pull/reada656479e12b56c48b32f29832a8510a41934c035/rooted9不变/QUEUE准，run46592125499。4194/4190/4184/4170全成不播，旧数学冻尾不动。"
+      "- **执行环境：** 4206空stdin在line30退出：run46590987401/0.064064946s/1/stdout0，无数学返回。4207只补固定JSON传输，同源/参数/九序/S12；第二进程119.935935054s计入总120s/1GiB。[回执与修复](notes/2026-12-01-unit311-chi-zero-4206-input-transport-failure-and-fixed-budget-continuation-8542.json)。终端失效，API小文本+Actions续。私库06:39:34真pull/reada656479e12b56c48b32f29832a8510a41934c035/规则不变/QUEUE准。旧成功不播、旧数学冻尾不动。"
     ],
     [
       "- 外均值5",
@@ -21,7 +21,7 @@
     "4207记录4206真实入口失败：maincef26043e0ce90b8bb59b6a8a20cd59866acbd54，run46590987401/job142448474855，06:30:52.864744→.928938，0.06406494600000201s、exit1、RSS23008KiB、stdout0、stderr1082B/SHA5c5f8b4f992b5a613b3e5472ba3d5799900491f585535b205656cfc66cb3b591。line30 json.load(sys.stdin)未收到数据；无数学核/原行/目标返回，工作流success不算数学成功。",
     "故障属于本会话启动器已读取并验哈希input_bytes却未传stdin。按根规矩2/12自行修，只添subprocess.run(input=input_bytes)和准确前次失败账；保持sourceff0b8e...与inputc3c66c...全部字节、九行、S12目标及算法不变。第二进程明记attempt2/首次有参数算术，限119.935935054s，加前0.064064946s总120s，1GiB；不重播已有数学结果，不更改任何数学超时冻尾。完整固定身份另有唯一调用标记，原失败永保；χ仍未付。",
     "4206发布NFF已立即pull/rebase再推成功，规则读4cb5301a8fcc5220d4c2d3656771b315d3e72635/06:30:42.870381；其数学前追加真pull/read9916286bd131641f576bd4e01c75dec1bc73931b/06:30:52.696025亦root7995/topic5fbd不变，精确记录入小回执。终端再次transport disconnected且用户环境unavailable，私库本地06:36:30 fetch signal9不记成功；按根17用小文本API发只读Actions，06:39:34.217979实际pull/reada656479e12b56c48b32f29832a8510a41934c035/rooted9不变/QUEUE精确，run46592125499/job142452289717；无私库内容入公库。",
-    "更新本题registered-first-local-driver以修固定JSON传输；数学运行由既有本题公开workflow调用。另私库专用只读workflow更新时间/前读commit用于每小时pull；不写main或QUEUE。继续全m0八原源纯基、strictsum2同尺度原P/H及一般p0真N4实际位置，ISP未完成。"
+    "更新本题registered-first-local-driver以修固定JSON传输；数学运行由既有本题公开workflow调用。另私库专用只读workflow更新时间/前读commit用于每小时pull；不写main或QUEUE。继续全m0八原源纯基、strictsum2同尺度原P/H及一般p0真N4实际位置，ISP未完成。 首次仅发布run46592547683/job142453677954因HANDOFF 10020B中止，未提交main、数学各步全部skipped；其真pull/readf0bdd603fa9f5d89b413f79ab2d4bb5040e275a0/06:42:41.016833规则不变，现仅压缩H状态，不改数学输入。"
   ],
   "files": [
     {
@@ -31,8 +31,8 @@
     },
     {
       "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-chi-zero-4206-input-transport-failure-and-fixed-budget-continuation-8542.json",
-      "blob": "da436b77cd03062f939ae10ec84730ebed1762a8",
-      "sha256": "307a973643b8b317b327700de1f70a0f59061bf61100eb015a7134c83d08acf1"
+      "blob": "607055c21f43d79dcfdfe60f7f17e74cc73edbb9",
+      "sha256": "f570e76bb048ba1cdae038f9f60ae2ca3781193add8cb30d41473dc2c14ddc42"
     }
   ],
   "firstRun": {
