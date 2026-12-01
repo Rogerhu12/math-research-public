@@ -78,7 +78,7 @@ root于2026-12-01T11:32:04.834363+00:00在公共Actions临时partial sparse clon
 
 - **Run159。** S=A bab735a6…/root46596944893；11:21整note示九原设计继续，06/07完成。01科学已rc0，实际raw15478290571/941462B已上传，原job142468334879失败且缺receipt；保持真父，由独立恢复补行政缺口，禁止missing⇒fresh。无冻g/F3，161仍INACTIVE。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 0639cf560d47834e54e9c3f6bfe5107896f09d78
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull cd76533372638b9de8b23200de41f9c5b81aa50c
 
 - **R1255/Run161。** 真四阶world-germ及三科学件、修正确request路径的十行政158927B已在位；264列/23496系数、三精度及32256全盒×98方向不减。159尚无F3，161 INACTIVE；保全部原父/三S/A/O。见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
