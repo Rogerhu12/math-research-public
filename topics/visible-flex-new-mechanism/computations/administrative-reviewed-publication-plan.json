@@ -1,0 +1,85 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r940b1-seven-exact-physical-tangent-dyads-on-each-returned-endpoint",
+      "message": "Certify exact seven-direction physical-stretch bounds on both returned B1 bodies",
+      "title": "B1两真端体七条精确材料径向及仿射类下界",
+      "open": "- [B1七真径向精确证](scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py)：对真best/独宽的两物理端，原B11平盘有理标签直接推真实dF，7×6交替子式精确消元并有向误差扣。仅限制该固定端体的统一空间线性后变换；不排一般非仿射修形。",
+      "log": "两件fd6f195fc4c285d2abef42ef480e393d3b3ffbff由terminal_bvp_restore唯一全文及五物理依赖审通过，root最终WF全部五githash绑定、六checkout文件和官档读取已核。父run46739532659/15541932464/387437B/02b4cce381c0afd834e2130f9468369df3d810930bf62f995ee41756ecbe89b4，原3237758771524ns完整保。真实上平盘.305<r<1.13的材料径向在原g下为单位，公共π/LENGTH精确吸收进H；LP只提议，证书用整数Bareiss交替子式、2160M5误差和三精度检查。分别检查两体的两个物理端，不把有限提议或单时刻类障碍当全题排除；新科学结论待真实job。",
+      "index": "- [B1两真实端体的七材料dyad证](scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py)：固定原g、精确消元，仅限统一空间伸张类。",
+      "map": {
+        "scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py": {
+          "blob": "cfed7958a5c5dffd7fe0d879575e33256426db56",
+          "bytes": 8096
+        },
+        ".github/workflows/visible-r940b-exact-seven-radial-directions-on-the-two-returned-physical-bodies.yml": {
+          "blob": "37c72adae3f6d033e3522fcf8db980a4cf61f281",
+          "bytes": 4390
+        }
+      }
+    },
+    {
+      "key": "r938-actual-polar-frames-and-both-principal-rates-after-the-second-four-graft-return",
+      "message": "Continue the actual eight-update graft using polar tangent frames and both principal rates",
+      "title": "拼接真第二次四形后的实际极分解切架与双主率",
+      "open": "- [拼接实际极切架](scripts/r938_change_the_actual_polar_tangent_frames_and_both_principal_rates_after_eight_joined_updates.py)：接15533959764/q89f651e2的真第二次4形；完整XYZ和β时场的whitened极切架、双主率及两序GL4/8法球同时更新。保持原g、两网全时间有限标签谱与整端D/材/像重证。",
+      "log": "最终3d0222d3ac5fdaa93b81cc7db24efdf3410f650b的核心和旧entry已由finite_angle_restore唯一全文审查；root只核最后entry225eda→76a82b的实际差异：RESTORED字段改为finite_four=latest_pin，新增sites数从reached计算，其余科学源码逐字相同。最终cfg/WF已读，125个hash路径全部确实checkout。父run46727738917/job142930297245/headf4c0f7d60cae453f7242d88b2e966e0fa2915745；官15533959764/246927B/6d3baef49b45fb4393c1e69a72356e7dd35080267b206841538903a71a79e938、原2228119746621ns及4/22完整保。实际六jet、δn和广义谱−λδg、两个主曲率、GL4/8和两伙伴方向独立，所有新端变动真重算整D/两幅；全连续材料证尚待，当前无新数值。",
+      "index": "- [拼接八次真改形后的极切架/双主率](scripts/r938_change_the_actual_polar_tangent_frames_and_both_principal_rates_after_eight_joined_updates.py)：从实际第二次四形继续共同XYZ。",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_actual_metric_polar_frames_and_both_principal_rates_on_the_joined_sphere.py": "d9e8fb9eeedf8d007970aead47962e7a2f5e5fd6",
+        "topics/visible-flex-new-mechanism/scripts/r938_change_the_actual_polar_tangent_frames_and_both_principal_rates_after_eight_joined_updates.py": "76a82bd82308c835f826237723ba65a900ada7c8",
+        "topics/visible-flex-new-mechanism/computations/request-r938-polar-frames-on-the-second-four-change-return-of-the-joined-motion-20261201.json": "0e7f5a5325a9ee6c6ae4fbd4262d31a40e8cc42a",
+        ".github/workflows/visible-r938-polar-tangent-frames-on-the-eight-update-joined-sphere.yml": "0bd63ae179e6894a29b5ed832a5407fe64fb1007"
+      }
+    },
+    {
+      "key": "r938-positive-physical-matrix-knots-after-forty-helical-line-trials",
+      "message": "Fit positive physical matrix knots on the actual unchanged helical parent",
+      "title": "Helix真四十拒后的完整空间正定矩阵结点",
+      "open": "- [Helix正定实空间结点](scripts/r938_change_the_complete_cartesian_helical_position_at_separate_physical_matrix_knots_after_forty_failed_line_trials.py)：接15535334557真0/40/4及完整126控，八实时间结点中初矩阵I、七个自由；实际六jet及两序GL4/8同步，终端可动但必须整D/两幅重证。",
+      "log": "最终四件b5d6541470532df3131ea089d7235a96a1254974已由finite_angle_restore唯一全文审通过；root最终cfg/WF和全部92绑定路径已核。真父46730045115/job142938584158/head9682c16fce8ceae6607e60ae50ea75b19e5ec4e7，官15535334557/498785B/3cdd8441897febb1b7d346b6d5301f651d215e0c8946b99644c8dde649afe8c6，新父2552382274767ns不作0；q4f53空append仅新零系数，不冒整曲面空。原126控全部保留，在[0,.35,.6,.70043734345799,.84,.9574757444718522,.9915352538380295,1]置实SPD路径，完整六jet/GL4与GL8两个有序矩变换。初端I守原g，终端自由须wholeD及完整材/像重新证；未声称新物理接受或最终三要求已合。",
+      "index": "- [Helix实际正定空间结点后继](scripts/r938_change_the_complete_cartesian_helical_position_at_separate_physical_matrix_knots_after_forty_failed_line_trials.py)：保存126控、四十真拒和原账。",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_positive_spatial_matrix_knots_and_two_transported_ordered_moments_on_the_helical_sphere.py": "7c5d8feed861594a914e81544f38e0bc63fa2935",
+        "topics/visible-flex-new-mechanism/scripts/r938_change_the_complete_cartesian_helical_position_at_separate_physical_matrix_knots_after_forty_failed_line_trials.py": "3d86d6156e10817da97cff3f5bb4a23b475ebd4a",
+        "topics/visible-flex-new-mechanism/computations/request-r938-positive-physical-matrix-paths-on-the-forty-trial-helical-parent-20261201.json": "6ea3c1d70c78a03b569bcbc62272b00efb6e7045",
+        ".github/workflows/visible-r938-physical-matrix-knots-on-the-returned-complete-helical-surface.yml": "bfe4955de7a55d3e79e664903d6d1c78ca955f6b"
+      }
+    },
+    {
+      "key": "r938-rational-radial-space-changes-of-the-real-fourteen-map-rolling-sphere",
+      "message": "Change actual rolling positions with bounded rational radial fields and both exact chord remainders",
+      "title": "整转真十四图的有理径向实空间场",
+      "open": "- [整转十四图径向场](scripts/r938_change_the_spatial_radius_near_the_three_actual_peaks_of_the_fourteen_map_rolling_motion.py)：直接接15539578467真1/90/15，以(x−c)/(1+|x−c|²/r²)改变三峰及真实双伙伴邻域；每组严格梯度预算、两个独立有序短弦余项及终端幅度扣，双网三峰全读。",
+      "log": "四件29ed30ef913188acdd115b298bb8d6c48cf5f444由finite_angle_restore唯一全文及关键依赖审通过；root最终cfg、WF和81绑定路径已核。父run46739492763/job142972394748/head01fb77ae3755fb95549b655f9f3e8a811cb1cbc6，官15539578467/95953B/3c7d961136ba0034cae0e6b15043ba064f415d4f227656d1e7410f3c0b87bc25、maps26b1b789及原2529241724339ns准确。新真实径向场全局导≤1、位移≤r/2；组内Σ|a|<1给biLipschitz，组数和单项分开保账。六jet与无抵消正/反短弦二阶余项、GL4/8独立重算，端扰动用Σ|a|r|w(1)|/2扣材/像余量，完整D保留；两有限网监测不冒全连续证。当前仅新来源入口，无新科学数字。",
+      "index": "- [十四图整转的实际有理径向场](scripts/r938_change_the_spatial_radius_near_the_three_actual_peaks_of_the_fourteen_map_rolling_motion.py)：有全局变形预算和双有序短弦公式。",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_rational_radial_space_deformations_and_two_directional_chord_remainders_on_the_rolling_sphere.py": "15b0d653c0d668c81486911fd91a71047ccea7ad",
+        "topics/visible-flex-new-mechanism/scripts/r938_change_the_spatial_radius_near_the_three_actual_peaks_of_the_fourteen_map_rolling_motion.py": "f8c2b2055f0d8f54ddc7cf5d8db0fe40034027db",
+        "topics/visible-flex-new-mechanism/computations/request-r938-spatial-radial-deformations-after-the-reopened-fourteen-map-rolling-field-20261201.json": "6cb3f50f4f45c2764bc80b6e020af471d089448b",
+        ".github/workflows/visible-r938-rational-radial-deformations-of-the-fourteen-map-rolling-sphere.yml": "d8d76d4cc1bd4d9b4618bd088579f7a8051608b4"
+      }
+    },
+    {
+      "key": "r938-common-rigid-parity-of-all-cubic-partner-tetrahedra-after-five-real-updates",
+      "message": "Fit signed partner tetrahedra with one common rigid parity after the five actual cubic changes",
+      "title": "Cubic真五形后的共同O3手性与所有四面体",
+      "open": "- [Cubic共同手性四面体](scripts/r938_fit_the_signed_tetrahedra_and_the_true_cubic_metric_after_five_position_updates.py)：从15540306941的真5/42/9继续，七地标全部35四元组共享一个proper/improper取向；完整初端区间格、任意重复伙伴及真实转移预算均保，未穷尽保持未决。以真实体积导和度量/κ/两球一起更改位置。",
+      "log": "四件0daec54148c7e9ffb9b13342881e7972fa42c218由finite_angle_restore唯一全文及关键依赖审通过；root最终cfg/WF全部110源码路径、七官档、真父run46738910024/job142970300697/head18a22f7bd6bcdc631fa8864bc5212aa9606fbd6c已核。官15540306941/780201B/ef91433ead778fcc87da014b4624cd0e5fcd4308982ebd51bb95a714077e998c，q02cb0e79/outer4c3f2ab6/gain.0098与2152103354203ns继承。边距放2ε、目标三坐标先吸收Hausdorff阈值与两转移误差，全部signed6V共享同一取向，限时/限节点始终返回未决。物理梯度穿过移动弦与隐式面积根；每接受重查双网实际全根、有限材料全时谱和两个严幅，未扩成全M证。新结果仍待公开job。",
+      "index": "- [Cubic全四元组共享两O3取向的后继](scripts/r938_fit_the_signed_tetrahedra_and_the_true_cubic_metric_after_five_position_updates.py)：真实五形来源、完整伙伴格与物理体积方向。",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_common_orientation_of_all_tetrahedra_on_complete_unlabelled_cubic_partner_cells.py": "e52950f0147c1cc7bd981727fbbab65f9b9d247b",
+        "topics/visible-flex-new-mechanism/scripts/r938_fit_the_signed_tetrahedra_and_the_true_cubic_metric_after_five_position_updates.py": "b69e3e061a6db936c332d2859e66e9a04f61b9a2",
+        "topics/visible-flex-new-mechanism/computations/request-r938-signed-partner-tetrahedra-after-five-physical-cubic-updates-20261201.json": "b3c19e8ccc424ef158af9a8574953850fb57f7b2",
+        ".github/workflows/visible-r938-signed-partner-tetrahedra-after-five-cubic-updates.yml": "7e1eea0c490fa8ff24387529c773fae0924b7d9f"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+name: R940B1 exact flat-annulus witnesses for the two returned physical bodies
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py'
+      - '.github/workflows/visible-r940b-exact-seven-radial-directions-on-the-two-returned-physical-bodies.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py
+            /topics/visible-flex-new-mechanism/scripts/r940c_bipolar_green_fields_and_single_pole_regular_cartesian_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940b_tilted_blind_cap_and_curved_tube_physical_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940b_the_eleven_update_source_and_spatio_temporal_cartesian_fields_on_the_full_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940b_large_material_sphere_rotations_and_native_physical_two_jet_pullbacks.py
+            /topics/visible-flex-new-mechanism/scripts/r940b_two_complete_positive_rational_endpoint_surfaces_and_their_native_material_jets.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the original disk, material radius, sphere atlas and rational endpoint definitions
+        run: |
+          set -euo pipefail
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940c_bipolar_green_fields_and_single_pole_regular_cartesian_positions.py)" = 'c645de0cc761f818dcaf32d6115e306605c25ad3'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_tilted_blind_cap_and_curved_tube_physical_two_jets.py)" = 'a0447806e4701dd26bd44777ba9144d0b9224c6d'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_the_eleven_update_source_and_spatio_temporal_cartesian_fields_on_the_full_sphere.py)" = 'fec8b94d7804179eb921324c766aed7359a10682'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_large_material_sphere_rotations_and_native_physical_two_jet_pullbacks.py)" = 'afbce1cce19ef6f8811ac97e76cb5544029f8cdd'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940b_two_complete_positive_rational_endpoint_surfaces_and_their_native_material_jets.py)" = 'c09909589bf794f9222d595bcd7cfdd0a040363b'
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the two measured complete independent endpoint controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/actual-return"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15541932464/zip" -o "$p/body.zip"
+          test "$(wc -c < "$p/body.zip")" -eq 387437
+          echo '02b4cce381c0afd834e2130f9468369df3d810930bf62f995ee41756ecbe89b4  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Seek an exact seven-direction obstruction on each of the four physical endpoints
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py "$RUNNER_TEMP/actual-return" "$RUNNER_TEMP/annulus-witnesses"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b1-seven-true-annular-material-directions-on-both-returned-bodies
+          path: ${{ runner.temp }}/annulus-witnesses
+          if-no-files-found: warn
+          retention-days: 7
