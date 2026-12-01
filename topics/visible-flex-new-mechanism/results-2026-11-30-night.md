@@ -640,3 +640,5 @@
 - [自身四谱/七quartic/次模pairing数值入口](results/R935-searching-for-two-secondary-cubic-couplings-on-the-same-four-mode-meridian.md)。
 
 - [初g全部内蕴距离排除原真终带](results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md)：已换真实输入，不重复修旧帽。
+
+- [安装两真芯后的7真实更新与新g](notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md)：两幅保、Gram/工作厚严重未合。

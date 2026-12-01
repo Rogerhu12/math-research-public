@@ -90,6 +90,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [原g极shortcut与全配准排除](results/R938-polar-shortcuts-of-the-original-closed-oval-exclude-the-terminal-belt-under-arbitrary-registration.md)：diam_g=2(h+J)<2.77、原端长弦>2.79，任何补帽/重标签均M>(279/277)²；保任一缝强化(279/227)²。整dA实际族保双缝时m<.49，operator>51/49；旧真实终带+原g整类不可再修帽，正换真实初g/终带。
 
+- [Strong两芯真7](notes/2026-12-01-r938-seven-actual-updates-of-the-two-transported-rigid-cores-and-their-collars.md)：46754179473/15548490122、新2271857117794ns；7/22/7、安装1加六初改/一末改，新g c6ab5d70。η4.35017明显失败，.082曲率285/球244亦败但不拿D上冒充真.1D否定；严格两幅保。安装本身严重恶化，真实领/原全g仍未成。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
