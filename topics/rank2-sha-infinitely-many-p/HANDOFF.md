@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:19:07 UTC，main ccb314e152b83a00a5c64c13146492821a226d05。
-私库：2026-12-01 01:19:11 UTC，main 06af33e73d1190e94216d632ecc48aa1957f9ddf。
+公开：2026-12-01 01:19:22 UTC，main 32d81cedfbb704bb3dedb231b78c78daf6dc04e9。
+私库：2026-12-01 01:19:26 UTC，main 61dfd55c8d38090feeb073c4fbb1a4fe5d0ded6d。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -53,3 +53,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 - 已证[同一完整点轨的三保护坐标](results/R1084-both-protected-classes-in-the-complete-neutral-heegner-point-orbit.md)：A₁z,A₂z,A₃z=n′e_i，原odd双差送N_Ge_i并保持label。两Xi在N同cap，所有proper cyclic均不cap；真P₃≡Z(modp)给离散Y，两partial norms=Z，full norm=pZ。
 
 - 已证[有号全群与原三矩](results/R1084-both-protected-positive-classes-capitulate-in-the-bicyclic-neutral-field.md)：circle必须以(1+x)^(-(p−1)/2)P(x)真even归一；全Koszul共负twist后I²杀usual正部。原三矩先落同一双active lattice再真Shapiro/各local下降，给双cap的独立物理来源。
+
+- 已证[物理overorder及全部H¹像](results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md)：I=(Q,m³)、T=I⁻¹=(I:I)，真M_B=Tz；有限精度平均损2位付整同构。全G H¹正2负1只映原Xi平面；mixed cyclic H¹=k²、真norm=π³Q_C，未冒作全M_N的H¹。
