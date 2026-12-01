@@ -1,0 +1,98 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-afternoon.md",
+  "conclusions": [
+    {
+      "key": "r940b1-eight-actual-packet-trajectories-with-zero-new-accepted-spatial-fields",
+      "message": "R940B1: record the eight actual packet trajectories and the zero accepted physical steps",
+      "map": {
+        "results/R940B1-eight-finite-packet-trajectories-after-the-transverse-clock-decision.md": "3dc9d98e73e847658bc23334bc71845532c915eb"
+      },
+      "title": "B1八真场零接受，实中幅和灾难宽态分账",
+      "hLabel": "B1横钟真0",
+      "h": "[B1八场真0](results/R940B1-eight-finite-packet-trajectories-after-the-transverse-clock-decision.md) 46667391498/15508671459，新5453286642549ns，0XYZ/0图。原稳η.04464495/κτ.9886389/球负/有限材.02586884×sampleD；真b3_q0材.28453770但η5.62709/κ1.22110/球.066895，只是提案。旧横钟0全q/费保原note；接完整稳父与该实中幅，释放协方差/四向可积分极/全XYZ；全D/g/厚/像仍开。",
+      "open": "- [B1八场真0](results/R940B1-eight-finite-packet-trajectories-after-the-transverse-clock-decision.md)：46667391498/15508671459，新5453286642549ns；0XYZ/0图，稳η.04464495/κτ.98863890/材.02586884×sampleD。实b3_q0材.28453770与κ1.221104保作独立完整提案；wide b0_q3材1.104673却η1359.125/κ465224，不能计接受或宏达标。",
+      "log": "根实际读job142712977566最终完整JSON与官方上传，真accepted=null/new_physical0及完整八tuple；note3dc9逐数字和费用5453286642549ns相符。官15508671459/995381B/SHAb8b4e641b14298953158d88c30f9e1dcada310cc9b9d52c3bbc023607aaa4cbe。旧稳新三网材.025868837986不是旧格.02591761；两个中幅b1_q0/b3_q0和wide、余四大坏场分别存，各均未接受。sampleD下比值不迁全初D，更不推出连续g/reach或整像。\n\n后继从原稳及真b3_q0完整系数双种接，灾难宽态只做标记位置目标，不移其曲率场。科学费用为本次独占，旧横钟完整费用独立保。"
+    },
+    {
+      "key": "r940b1-free-covariance-and-four-integrable-material-pole-directions-on-the-actual-zero-return",
+      "message": "R940B1: continue the actual zero-return sphere with all covariance columns and integrable material-pole fields",
+      "map": {
+        "scripts/r940b_restore_the_full_positions_and_material_packets_after_the_measured_covariance_transfers.py": {
+          "blob": "134e7c439b5e3aee915ff57b822a4bc94c65d0d9",
+          "bytes": 3579
+        },
+        "scripts/r940b_unrestricted_endpoint_cross_covariance_and_both_rigid_parities_in_the_spatial_cost_ellipsoid.py": {
+          "blob": "f2cccd2df37ca09a29a6f5b381fbcab763ef5aee",
+          "bytes": 8284
+        },
+        "scripts/r940b_integrable_spatial_positions_from_distinct_material_time_poles.py": {
+          "blob": "6089f27a2c91a51231ccb713ee95156fc2da0aee",
+          "bytes": 3936
+        },
+        "scripts/r940b_continue_the_measured_two_cap_sphere_by_free_cross_covariance_and_all_spatial_columns.py": {
+          "blob": "2b39d48bd0294dd62e1f3705fbfb76e9ed655596",
+          "bytes": 16908
+        },
+        ".github/workflows/visible-r940b-free-covariance-and-integrable-distinct-material-time-poles.yml": {
+          "blob": "1d7ae84b1e6efcee5d39e4261ed860ce29f144ac",
+          "bytes": 8940
+        }
+      },
+      "title": "真B1父接完整252XYZ列、全协方差和四向可积分极",
+      "open": "- B1 [真全协方差/四向积分极](scripts/r940b_continue_the_measured_two_cap_sphere_by_free_cross_covariance_and_all_spatial_columns.py)：五源0973绑定15508671459真0父，完整稳态与b3_q0提案双种；4方向×3阶×2实profile共24标量加原60，共252XYZ真列。共同两帧目标、SPD有限幅方向与三Gram/κ/两序球同场，非改参考g或拿宽坏导当目标。",
+      "log": "finite_angle_ultra作者核后由独立fixed_metric_cont逐五件交叉读，根读真父job并核最终map。恢复134e只认官15508671459真accepted=null/0/5453286642549ns，b3_q0是实际第三支完整有限提案非新accepted；b0_q3只供两帧位置RHS。84标量×3=252实际XYZ列，原60与四向/3次/2实profile的24列共享同一解析时间位置、固定初端和原g。\n\n交叉核确认Kabsch行配置、两目标帧共一系数、积分log原函数0/1/2空间迹同源，P核trP+||L^-1 C||²及白化/不定secular硬例与真正两O3回代一致。实际新权仍在同stable父重读，旧极点/partner/原packet标签同样进入三格；恢复、final/npz和独占计费无阻断。数学全协方差末节已单独刊，不在此重证；这些实求形行尚是有限采样，连续三Gram/全reach/整像和机器精度refinement仍未成。"
+    },
+    {
+      "key": "r938-seven-actual-coupled-or-physical-updates-on-the-ten-change-compact-body",
+      "message": "R938: retain the seven actual coupled or spatial updates and all twenty-five material maps",
+      "map": {
+        "notes/2026-12-01-r938-seven-coupled-or-physical-changes-after-the-ten-update-compact-sphere.md": "2be0ce4c0a26fdca078ededce870a8acac11eea8"
+      },
+      "title": "真强7空间更新含3混合，25张真材料图全部保",
+      "hLabel": "共材新6XYZ+4再标",
+      "h": "[共材又真7XYZ](notes/2026-12-01-r938-seven-coupled-or-physical-changes-after-the-ten-update-compact-sphere.md) 46678696856/15507107906，新877256162251ns，q2abd9165…；7/172/36，3混合+4纯空间，21新图加原4共25。η.63704763仍物理0/下谱.36295237，κτ2.083321@.32/球1.979868@.23，严两幅保。原wide g及τ.082不改；旧真10全q/费保note；继续初端XYZ及正面积图，新g=h0须另支冻结。",
+      "open": "- [R938强又真7](notes/2026-12-01-r938-seven-coupled-or-physical-changes-after-the-ten-update-compact-sphere.md)：46678696856/15507107906，新877256162251ns，7XYZ含3混合、21新材图+原4；同两网起.641683/2.117968/2.101223→.637048/2.083321/1.979868。原wide g最大仍物理0（两谱.362952/.919752），两严端幅保；全真实25图/q2abd…后继不能靠材再标冒物理厚度改善。",
+      "log": "根实际读取job142753673085所有接受与final物理行、REGISTERED_PHYSICAL_BANDS_FINAL及官上传。note2be0/官15507107906/40753B/SHA8717227e61ac33386a077f353df6f34ae038463026521df507cbc3fe033cd33f逐项核对；新877256162251ns，q2abd916540ac3e096013f5d5ca754e54fed22435570465f12d4414b8e5e14640。实际7空间中3步含材料图、4纯空间，3材步加21图不是21次独立接受；原4与新21共同重建。\n\n新两完整网起峰和原run末峰不同，严格使用新起.6416834127561529/2.117968352767507/2.1012231711119513。最终g峰物理0/几何1，不能倒标；两谱.36295236674690723/.9197524096310382，κ.32/ball.23未过。strict_endpoint_supports完整分数及qualified true按同q存，全时continuous_solution false。原wide g支保留，新冻结实际h0是另输入且不能自动治原初厚度；两端真实XYZ与全g/reach继续。"
+    },
+    {
+      "key": "r938-eleven-actual-shear-steps-after-the-paid-seven-body-setup-repair",
+      "message": "R938: record eleven real shear updates and retain the two strict image witnesses",
+      "map": {
+        "notes/2026-12-01-r938-eleven-physical-shear-updates-on-the-repaired-seven-change-helical-shell.md": "d8d7b752d12da776ccb9f5c22a729c9dcf7bb5bb"
+      },
+      "title": "真7剪切后又真11，原异常费恢复、两像证保留",
+      "hLabel": "螺旋真7两幅已证",
+      "h": "[螺旋剪切又真11](notes/2026-12-01-r938-eleven-physical-shear-updates-on-the-repaired-seven-change-helical-shell.md) 46674411965 attempt2/15505792434，11/168/36，新568416703527ns，maps64c587ad…；η1.079296/κτ1.867525/球1.795127，下谱.267479。整D上431093894299819/448600744132608、严材≥.3D、两真像证各1/524288保；旧7全q/费原note，列表异常5745983ns只读补。τ.097，全g/厚继续。",
+      "open": "- [R938真11剪切](notes/2026-12-01-r938-eleven-physical-shear-updates-on-the-repaired-seven-change-helical-shell.md)：46674411965 attempt2/15505792434，11/168/36、新568416703527ns；η1.079296/κτ1.867525/球1.795127，下谱.267479。严材≥.3D及两像1/524288同场保持，原setup5745983ns已读；attempt1下载503无科学，原run专用重试，不把故障当排除。",
+      "log": "根实际读attempt2/job142768939997的R938_PRIOR_SHEAR_SETUP及QUADRATIC_HELICAL_SEVEN完整JSON/官上传。原列表异常真正已付5745983ns、原状态sha2bcd9e…经不可变档只读恢复，非本次新费；attempt1下载503在science前，专用failed-job retry后同源码41e90bfd…正常继续原真7。官15505792434/483368B/SHAbae68963227fc2e0ba9db9c89823307e9a2a763610fdfb5e385fbecd12820c6c。\n\n本次真11/168/36、568416703527ns、map64c587ad330f471f10f1f277cf449be76b4ba6f5619c0a40efc8b5d197e91151；两个最坏κ/最小谱在物理.988835917245197而g与ball在t1。完整严材分数10560473227074163/2^55及两独立整像比较各1/524288与原F0伴误3771/2^53保持；当前κ/g/ball均未过，未用0碰撞授嵌入。"
+    },
+    {
+      "key": "r938-three-actual-two-clock-updates-and-the-remaining-zero-image-bound",
+      "message": "R938: record three actual independent-clock updates and preserve the strict material amplitude",
+      "map": {
+        "notes/2026-12-01-r938-three-changes-with-independent-material-time-denominators-on-the-helical-sphere.md": "7da063bfae81aec98a7cb14b98076a4d4ff06c68"
+      },
+      "title": "真双材分母3次更新，严材保留而整像下界仍零",
+      "hLabel": "cubic真8/双极真0",
+      "h": "[cubic真8/双材钟真3](notes/2026-12-01-r938-three-changes-with-independent-material-time-denominators-on-the-helical-sphere.md) 双材46678028443/15505762017真3/112，新1510566177026ns，双数组414a59/b50a6a；η.98723688/κτ1.78097097/球1.74624403，严材≥.3D而整像下0。独立cubic真8/1930715205113ns及q4c991d…保其原note，η.97698790/κ1.78005668/球1.76537534；两支全态/费不混，分别接全时双谱XYZ与混合支持/凸深度。",
+      "open": "- [R938双材钟真3](notes/2026-12-01-r938-three-changes-with-independent-material-time-denominators-on-the-helical-sphere.md)：46678028443/15505762017，3/112、新1510566177026ns，clock414a59…/XYZb50a6a…。η.987236884/下谱.323519132/κτ1.780970967/球1.746244028；末真实峰.95747568/.94618609/.65947649，严材仍≥.3D而整像下0。接全数组与完整控制边，逐真实dyadic时刻双谱和全XYZ/钟同改。",
+      "log": "根一次实际读取job142751231031成功，原代理一次工具内部错不补造数据。CLOCKED_INPUT、三条RETAINED和RESULT/官上传全部核；run46678028443/headca509602…，官15505762017/184196B/SHA1e664f83e750fd332345d2272dd2650a229876d8b5341a9aaf1e0ea08b3247f4。真3/112、1510566177026ns，clock414a59f5787a16e9165b2ae9a0dbaf91f6785ee36addc42bdf5cbe11749d1d13与XYZb50a6a59eb5a8e8e763023091e8d00713207574e25aa0833d4c85892bd9eaf26同源。\n\n最终严材10412090779663045/2^55、完整初D431093894299819/448600744132608满足.3且image_lower0；不是刚体排除也不等未标像不存在。两真实负/正谱和两序ball在各真实material-time重读，冻binary6迹代数伴随的时间界不迁全实际积分/空间场。后继接此完整真三，而不是重跑原双极0/192。"
+    },
+    {
+      "key": "r940b-integrable-moving-pole-differentials-with-exact-time-interpolation-and-affine-null-residue-equations",
+      "message": "R940B: integrate distinct material poles and solve the exact Gram residues in prescribed null directions",
+      "map": {
+        "results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md": "ea61dd0cc1e5b4e9406c579c80ef16290ada2dc9"
+      },
+      "title": "全域可积分移动极、真时间插帧与线性的null残量三Gram",
+      "open": "- [R940B可积分材极](results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md)：相异正材level的简单coframe极满足dρ∧U=dU=0；全球profile给单值log真位置/两迹。多极可插任有限time jets并联合C²密逼，不给数值收敛。固定已知null线后simple余式对全部profile实仿射，真g误差全时界4Σ|a|‖dρ‖‖E·Treg‖/ρ；全材覆盖/厚/两幅另付。",
+      "log": "根完整独立核086a §1–4及ea61新增§5，原086a在ea61逐字prefix保。K=1/(s−iρ)−i/ρ=s/[ρ(ρ+is)]；无除式dρ∧U/dU包含critical点，正则同level各连通分支常不冒全局profile。全球任C¹ profile给真全C²位置、同源六迹，4四面体ρ范围互不交且避免两sheet同标强迫缺失高度。\n\n精确Gram全部常/double/simple残量与曲率20m矩阵度逐项核；异材弦含log不拿多项式κ代全reach。多同向2k实profile的时间空间正好p₂ₖ/q、p(0)=0，Hermite根数维数论给指定真jet；Gaussian紧扩展/全纯Taylor+空间ridge幂span+远极q→1给联合C²密度，初X精确保，有限ridge时间值可精确插。远极病态/实际算法无保证。\n\n给定随自身level变化的null E，double项恒零；Treg含全部上/下极及本共轭，E·Treg是耦合实仿射，inactive处保未除对称张量。Gram误差精确2ReΣKB及|K|≤1/ρ给4倍全时界，只有实际统一材界才是全曲面结论。最优共享null线P_n=(I−nnᵀ+i[n]×)/2给球面quadratic，添加σ|n|²成正定后可用球secular，方向对该实际measure最优不授兼容方程可解。真B1新source用其24列与原180XYZ，同场physics另计。"
+    }
+  ]
+}
