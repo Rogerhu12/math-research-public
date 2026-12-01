@@ -1,35 +1,25 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "prepared_utc": "2026-12-01 03:02 UTC",
+  "prepared_utc": "2026-12-01 03:08 UTC",
   "capacity": {
-    "unfinished_jobs": 7,
+    "unfinished_jobs": 6,
     "new_jobs": 1,
     "checked_all_15_repositories": true
   },
   "conclusions": [
     {
-      "id": "full-signed-hilbert-spherical-hecke-test",
-      "path": "results/R1082-the-complete-signed-hilbert-class-moments-as-a-spherical-hecke-image-test.md",
-      "blob": "43055da4e1665f0ded0defe3b43f7626362280e0",
-      "message": "Express the full signed Hilbert moments as one actual spherical Hecke image test",
-      "summary": "每大p的指数多最大CM包中，完整原137属一次迹同零等价真实F属于Σim(Lℓ−2γℓ)；用整个有限étale类代数、两32旗及全局唯一常数的η_d，无逐Frob轨重设原点。任一包违反包含式即原E137整个usual Sha[p∞]=0；无限失败仍待。",
-      "log": "根全文核普通CM规范提升给H_D modp无碰撞、全部Frob轨恰p、Fricke负旗重标消零阶、完整类群上I²正交等价及一般d的真实循环因子。亲读BP Th3.5/3.17(ii)/(3.15)，修末引到作者原PDF。执行端再次离线；此前84条均已推至ec0ec981，现沿既有公开终端真实发表。全账户15库五状态扫描无遗漏，7个unfinished jobs，加本job为8；每条独立commit立即push。"
-    },
-    {
-      "id": "e137-integral-laplacian-whole-ray",
-      "path": "results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md",
-      "blob": "583cbc3b83d6ac69d368f946ca31c093453570ea",
-      "message": "Obtain one actual integral Laplacian equation on the entire original E137 auxiliary ray",
-      "summary": "cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。",
-      "log": "根逐式核bad时free R_j³与q/t两局部行、c_q及c_qt真零；M_t两correctors的cross/norm与t处保(m_t/d)的实际Hall finite-singular比较。核J_q整系数、原M上e′/1−e′两分量及唯一整数商、reflection centered equation。T的无限非零或第三整除均未证明。"
-    },
-    {
-      "id": "e137-third-tame-inertia-order-bound",
-      "path": "results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md",
-      "blob": "79594362b0eb826fc197e60f26f0d3d758d8dd2f",
-      "message": "Read the third tame inertia and bound the reduction of the specified second division point",
-      "summary": "第三真d-Kummer类在q的奇异值是−M₂的归约，保该类可非零；与固定P/Q全局互反给ord(T̄)_odd·|〈P̄,Q̄〉|_odd | (q+1)/4。双独立点的高度计数使相对密度一q有ord(T̄)≪√q logq；没有给该指定点阶的下界。",
-      "log": "根核τR−R−M₂真实cocycle、全q惯性与Fr²=−q、T̄_p=(16/h)M̄₂、正负本征线完美Weil配对以及有限值−hP。两点格pigeonhole有O(y)短关系且每分母log≪y，故坏q≤O(y²/logx)，取y=√x/logx并用固定射线PNT。没有把第三类构造误当其消失。"
+      "id": "full-frobenius-isogeny-class-original-genus",
+      "path": "results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md",
+      "blob": "5b2e14ece5ec6e105b8c9211f5de248c2e79451e",
+      "message": "Read the original genus derivative on a full Frobenius isogeny class with every odd order",
+      "summary": "实际137分点nilpotent Weil符号恢复原属标；整Frob同源类含全部奇导子及两32旗，其完整一次迹等于最大order原迹乘显式Hecke因子。每p、n=p^k有≫p^(n/2)不同F=1包，因子严格1且[p]阶恰n；原完整非零仍待。",
+      "log": "根全文核Deligne §§3–4/Th7普通CM分类与规范提升、(π−1)/2双32方向、N=π−B的rank1惯性和χ137(f)真实ascend符号；亲读Sutherland §2.12 Th7逐kernel的全volcano递推。原曲线p⁻¹log(P−Ptor)的核恰pX(W)，不拿裸BP局部函数替原点。大平方因子迫小D，每D一个正B，补齐F=1指数多族。当前log97486B，既有终端脚本增97KB逐字分卷以遵守根体积规矩；API只改工作流和小请求，正文仍终端真pull/commit/push。",
+      "handoff_replace": [
+        {
+          "old": "两本地库在 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none、单main、cone+sparse-index，depth128/1024。共享盘满时用同一公开terminal-publication工作流真clone/pull/commit/push；API仅小请求及状态核查，不冒称pull。run46556553925六篇、46557618125八篇成功；46559782118推前六后H大小中止，46559956392于02:18:29补最后p²辛平面026ae605。02:27两本地真pull均恢复成功，四README未变。不同稿全保留，只清逐字同可重建副本。",
+          "new": "两本地库在 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index，depth128/1024。执行端恢复时02:39已逐推84篇至ec0ec981，随后再次离线；原公开终端run46565603785于03:03:37逐推完整Hilbert判据、二阶整差、第三惯性界，最后eb067a84。此前各run及失败后成功重推全保旧档。API仅小请求及状态核查，不冒称pull；正文仍真实终端两库pull并逐条commit/push。只清逐字同可重建副本，所有不同稿保留。"
+        }
+      ]
     }
   ]
 }

@@ -134,6 +134,12 @@ jobs:
             s=s.rstrip()+"\n\n"+marker+"\n"
            write(h,s)
           def logline(item,retry=False):
+           logpath=base/"log.md"
+           if len(logpath.read_bytes())>=97000:
+            logline.archives=getattr(logline,"archives",0)+1
+            name="log-before-terminal-"+os.environ["GITHUB_RUN_ID"]+"-"+str(logline.archives)+".md"
+            archive_once(logpath,name)
+            write(logpath,"# 研究日志\n\n[此前完整日志]("+name+")。逐字正常分卷，保留全部记录。\n")
            text=(now()+"｜"+SESSION+"："+("推送竞争后立即两库真pull --rebase重推。" if retry else item["log"]+" "))
            text+="真实公开pull "+last["public"]["head"]+"（"+last["public"]["utc"]+"）；私库 "+last["private"]["head"]+"（"+last["private"]["utc"]+"）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。"
            append(base/"log.md","- "+text)
