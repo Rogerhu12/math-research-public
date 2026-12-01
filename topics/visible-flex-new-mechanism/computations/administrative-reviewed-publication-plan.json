@@ -1,0 +1,62 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-a-normalized-full-thirteenth-meridian-fifth-work-and-complete-central-octic-geometry",
+      "message": "R935: normalize the full forced thirteenth meridian in the fifth work and bound the central octic geometry",
+      "map": {
+        "results/R935-a-normalized-fifth-compatibility-using-the-full-forced-thirteenth-meridian-at-the-true-octic-ground.md": "986cbfcdd11d86589be81ca87b456dc994f71119"
+      },
+      "title": "H101完整13模强迫的归一五阶与中央真八次整几何",
+      "hLabel": "H99整图/窄C3",
+      "h": "[H99整图/窄C3](results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md) 46708516823/15520706023、新302911723755ns；原B×I真w>0/γb>0/两face异号，唯一b(d)；J=dc±2^-170两简单C3根±q≈.0726961119。H101以完整13模归一C5继续，数值未出。准确曲线g随d，不能移给旧g8d119a6e；H95四真6/8/10/8由H97续，旧全态费保notes。",
+      "open": "- [H101归一五阶](results/R935-a-normalized-fifth-compatibility-using-the-full-forced-thirteenth-meridian-at-the-true-octic-ground.md)：同域可逆B=A+eφ，u=B⁻¹e、w=B⁻¹y、g=1−φu、l=φw，完整真U=Ur+(l/g)Uu；gFtrue=gF(Ur)+lDUF[Uu]。两face需同连续C3支/同augmentation；新实际odd逆及定号继续。中央体整D/两高两序球单独算，不能授给有限loaded路径。",
+      "log": "根全文核H101原3e895和终986cbf，定点核已刊8b78d6§3及2be73b球面curl，完整13模pole归一恢复及一阶响应对应真Cartesian场。A有既证even无kernel，B同域可逆⇒g非零且同连通域定号；不能以一根拟合模替代真实强迫。保其他channels/gauges，既有reduced fifth对U仿射，3dU取同self-ray t导；−9/16乘两平均因子得−9/4，∂zn×∂pn=−n变+9/4。所归一函数只在连续C3支给真work；隔离face两C3根不自动连成支，有限flex尚未得到。\n\n新增实际八次中央椭圆体D²=4max[z²+MP(z)]（中央反演）；两高商F/J是真P多项式，真实法协量下界√(4P/M+P′²)，对所有角向弦用x≥x0≥0及max{1/A,|J−x0|/(1+Ax0)}包双序球。根要求补x0与0取max、两不同极点两半径0时取lower0，终稿明确修正，代码同守。只给中央像静态定理，未把其D/reach借给后续载荷实体。"
+    },
+    {
+      "key": "r938-whole-positive-spatial-matrices-after-the-actual-ninety-rejected-rolling-trials",
+      "message": "R938: continue the actual rolling sphere with whole positive spatial matrices and renewed moving-end bounds",
+      "map": {
+        "scripts/r938_positive_space_matrices_on_the_whole_rolling_sphere_and_exact_finite_ordered_contact_supports.py": "892060623a09e67408d8f65cf60cebaa3dd0941a",
+        "scripts/r938_move_the_ninety_trial_rolling_sphere_by_time_dependent_positive_metric_matrices.py": "8bc331793e7ce4feb0d1560f6fc62611a0786c8a",
+        "computations/request-r938-whole-positive-spatial-matrices-and-the-received-ninety-rolling-trials-20261201.json": "15743d00a092c0c13a23d19766a35bbc02127480",
+        ".github/workflows/visible-r938-whole-positive-spatial-matrices-after-ninety-rolling-trials.yml": "286aacde06c96a8843bc8c6d906040a333ff9a89"
+      },
+      "title": "整转真90拒后完整P时场与两幅扣除",
+      "open": "- 整转四源55b2f9接15522670085原39图/90试0增，10真时节点六分量P，初恒I、末可动。ρ(P)≤(1+nᵀPn)/2约束真主方向/两序弦；S5正组合与节点∞范<.8保SPD，饱和全空间变形Lip余量保可逆。每次末位移≤3B‖P1−I‖∞扣两严格幅，实际六迹/两GL矩及两网全量重算。",
+      "log": "finite_angle_ultra完整交叉读89206062/8bc33179/cfg15743d/WF286aac及实际90归档恢复；根完整核最终cfg/WF官15522670085/SHA0553f31a、2713304567092ns与原90/15/0，39映射/旧两完整obs直接还原，不重算旧试。\n\n对同真实P，ρ(P)=1/√(nᵀP⁻¹n)≤√(nᵀPn)≤1+nᵀ(P−I)n/2，方向性主曲率和两序短/长弦使用该共同上界；LP有限方向且有惩罚松弛，接纳仍按新实体两网真Gram/κ/ball。10节点正S5钟、‖Hnode‖∞<.8保证全时SPD，初端恒I。全局饱和剪切坐标各分量Lip≤1及余量保全空间可逆；新候选的六迹与两个GL短弦矩都真重读。终端位移≤Σ3B‖Hend‖∞分别从两个原严格幅扣除，初D不变。仍continuous_solution=false，无从有限LP授reach。"
+    },
+    {
+      "key": "r940b-two-independent-actual-spatial-legs-and-both-moving-projective-end-surfaces",
+      "message": "R940B: deform both complete projective legs independently and recompute their true endpoint amplitudes",
+      "map": {
+        "scripts/r940b_two_independent_physical_legs_from_actual_integrable_projective_trajectories.py": "40e765ed2ad9683f5ef7c97599e37b083a694385",
+        "scripts/r940b_certify_two_separately_moving_projective_end_surfaces_and_their_true_chord.py": "2873d014d2450b742073d74e7e840009ee087509",
+        "scripts/r940b_continue_the_returned_wide_projective_shape_and_change_both_complete_spatial_legs.py": "7bffd7aa4be6976153fbbe355c9482c2dc13cece",
+        "computations/run-r940b-two-independently-moving-projective-legs-and-true-ends.json": "7ea66453833b2d65288fdcbfad3fcc0d7bd81f2f",
+        ".github/workflows/visible-r940b-two-independently-moving-projective-legs-and-true-ends.yml": "b667a7b64129974e9fe1ab7713b62a656d6b8a09"
+      },
+      "title": "H89两腿独立实体与两个真端面同时自由",
+      "open": "- H89五源76ce3b收真宽4/word0官15515284062及七支15512206494：两腿各2×(8+30)真实空间变量，母差标量与10球多项式XYZ独立，θ0同体/S5焊C²。两个π真端分别全S²包D/两O3；真终弦−完整初D再除2给正整像，原word0只当未选候选。",
+      "log": "terminal_bvp_cont完整交叉核三源40e765ed/2873d014/7bffd7aa及cfg7ea664/WFb667，连原球图/端径/系数/极化Jacobian接口全读。根读最终cfg/WF精确15515284062/SHAe18d861d、word新费836479137100ns，原15512206494及shared15511801626只归档恢复并实核free-cayley原closing相等；固定g889aa8ff，未借其他g。\n\n两腿各2×(8+30)实际空间参数：不同母差乘标量、独立10球多项式×XYZ；θ0同体，中点S5焊C²。两个θπ端面各用自身第0组，原word0只是未选实际coeffs，非接受改善。Endpoint.radial/position对全S²分胞后包真正初D，两端Minkowski误差分别扣；双O3材料位移及真实终弦−完整初D的独立像差重新证。全部候选Gram/曲率/球作用于其真实实体；β及初D导消平移、diagonal索引1+9j+4k原接口一致。有限梯度/网格仍未成全时全材料证明。"
+    },
+    {
+      "key": "r938-ten-actual-coupled-contact-and-tangent-changes-after-the-fourteen-projective-return",
+      "message": "R938: record ten actual complete spatial updates after the fourteen-change helical return",
+      "map": {
+        "notes/2026-12-01-r938-ten-simultaneous-contact-and-tangent-changes-of-the-fourteen-update-helical-sphere.md": "912d12043b303a7e79d925279f8fd59b90f97ffa"
+      },
+      "title": "螺旋14后真10/53局部实体场及两严格幅",
+      "hLabel": "螺旋projective真14",
+      "h": "[螺旋14后真10](notes/2026-12-01-r938-ten-simultaneous-contact-and-tangent-changes-of-the-fourteen-update-helical-sphere.md) 46708540118/15521538417，10/32/10、53剪切、新1660531768237ns；η1.018592@.960257/κτ1.830042@.700437/球1.770632@.966213、λmin.265932。整D≤431093894299819/448600744132608、严材≥5313203921994959/18014398509481984>.3D、像≥1/16384。旧14/11/7及失败setup5745983ns全保notes，接真新峰/同g二型。",
+      "open": "- [螺旋14后真10](notes/2026-12-01-r938-ten-simultaneous-contact-and-tangent-changes-of-the-fourteen-update-helical-sphere.md)：46708540118/15521538417、10/32/10与53剪切、1660531768237ns。η1.018592、κτ1.830042、球1.770632；真材>.3D及整像≥1/16384同体。新峰转内时，继续完整同g二型/切矩/两序球实际空间修正。",
+      "log": "根全文核912d1204及实际job142861325585；run46708540118/head33f7b3037ec87e4efad8a46f30efbe0273ea27b9，官15521538417/489471B/SHA103791c773b51e1285d89e5624eaab9f87013f8b4e884c04ed5f9d29019f54d1。10接受/32试/10访，53新紧支Cartesian剪切，q0d009995d369c41a8e7386417abcc13f5f455bc5e6e1797b89f8714223ca03fe，新closing1660531768237ns；旧失败setup5745983ns归档只读。\n\n同两网真η1.0551496682→1.0185915986@物理.96025665，κτ1.8558067513→1.8300416111@.70043734，两序球1.7902197502→1.7706318770@.96621340，λmin.2595419161→.2659316684。最坏伙伴/符号/几何时与真实JSON逐项核。材料下界5313203921994959/18014398509481984、整初D431093894299819/448600744132608，同体56末位free-normal+完整初transfer3771/9007199254740992给整像1/16384。非同g/厚度合格，仍需实体修正。"
+    }
+  ]
+}
