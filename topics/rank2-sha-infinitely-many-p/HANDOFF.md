@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-regular-complete-local-smith-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-two-logs-cartier-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-fixed-regular-complete-local-smith](results/R1082-the-complete-tame-local-obstructions-and-the-finite-smith-group-of-the-fixed-regular-kernel.md)：固定A/同D的完整old费用已算：W下降核是真O/p横截块，rows商Ann(Mdual/p)/Btr=(O/p)^(2r−2)。上层nd全块长e+λ_j及剩余e；非零p根的基域WC行不能全改零，仍非usual根。 正文ee73fdc2853113ab8dd0be83ca3acb080b89f1ad；执行端不可用期间依根8/17以Contents小文本发表。
+[original-supersingular-two-logs-cartier](results/R1082-two-logarithmic-coordinates-of-the-original-supersingular-unit-and-the-fixed-cartier-coefficient.md)：原SS ωp local unit两log格精确a≡(1+p)b modp²；原usual坏维迫h_(p²)∈p³、h_(p²+p−1)∈p。后一值modp真等a([z^p]K)^p，K为固定完整Robert/ζ表达式；∞unit仍欠。 正文ec6598f7a806a50065f8d40272284643f0bb2568；执行端不可用期间依根8/17以Contents小文本发表。
