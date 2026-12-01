@@ -430,3 +430,5 @@
 - R938 [真端四点、厚初像和完整binary位置转移](results/R938-terminal-helical-points-and-every-rigid-copy-of-the-thick-initial-surface.md)：自由法向精确盒与两O3整像分离。
 
 - R940B [同一物理标架的测地带和零曲率穿越](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：两取向输运和孤立零点修正。
+
+- R938 [共材真36/216/0与完整端界](notes/2026-12-01-r938-thirty-six-compact-tangent-and-free-normal-attempts-on-the-selected-strong-metric.md)：新全网原账和不混用的旧300拒因。
