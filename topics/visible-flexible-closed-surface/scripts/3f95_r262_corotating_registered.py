@@ -17,6 +17,7 @@ def main():
     driver=load('3f95_root_registered_family_spacetime')
     adapter=load('3f95_r262_corotating_spacetime')
     checks=load('3f95_r262_corotating_spacetime_fixture')
+    original_arguments=sys.argv[1:]
     require_fixture='--physical-fixture' in sys.argv
     parser=argparse.ArgumentParser(add_help=False,allow_abbrev=False)
     parser.add_argument('--basis-rotation-rate',type=float,choices=(1.,1.5))
@@ -77,6 +78,9 @@ def main():
                             runtime['checking_paired_physics']=True
                             C.R.emit('actual-free-initial-complete-metric-fixture',
                                      **discovery.fixture(C,N,gs[0],c))
+                            fixed_check=load('3f95_r262_frozen_discovery_fixture')
+                            C.R.emit('actual-separate-frozen-candidate-round-trip',
+                                     **fixed_check.run(load,C,gs[0],c,original_arguments))
                             return
                         C.R.emit('actual-corotating-all-couplings-fixture',
                                  **checks.run(C,N,gs[0],c))
