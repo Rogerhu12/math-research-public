@@ -484,3 +484,12 @@ finite_angle_ultra独立全文交叉核44bb4e六件与Observed/Recharted/TimeBan
 根完整核真实job142753307585五条ACTUAL_OCTIC_FULL_RATIONAL_NUMERATORS及官方上传：run46678594053/head46dd43255a03889b25503baaa96a2512e074410d，官15509006477/346559B/SHA91f125e29a4639e05cd8101d871d9c378f4deed42c185f1faf9f31fb1f6300da。原固定g a5741028…与所有donor位移不变；五条实际新更新2/2/0/6/2逐支列。
 
 原父0完整自由η.16384208、样κ1.02019406、严材.13958441，原父1完整自由η.54939690、样κ1.18132765、严材.06890618；各自wholeD重定τ后球均负，sampleD材比不作证。原protected第五支0次不误称完整新父。最后1815120551283ns是保存前print，不编造closing；后续恢复脚本读取同一hash summary.json和restore.json并打印精确末账，原H84和donor费用另保。
+
+
+## 2026-12-01 — H93双材钟接真H91完整2/6与全时间Gram能量
+
+<!-- reviewed-publication-key: r935-two-crossed-material-clocks-on-both-actual-free-octic-endpoint-families -->
+
+根已完整核b5c9f859实际位置六迹、157e8e160整D/两手性、f7447a593全时多项式κ/球、原入口与cce147002真Gram能量。最终入口34dd91仅把两父绑定真正class_name all coefficients from actual parent且两index俱全，即实际2/6；完整系数全部放开，第三新crossed种子独立。不是拿同官protected0或小幅子种代整父。
+
+最终恢复a54256、cfgb704、WFe01逐项读；load_report I/O不入科学时钟，cont费用表和总费一致、原g/donor/原fee逐级绑定，读取H91真保存closing与原restore prep并以ARCHIVED_OCTIC_ORIGINAL_FEE公开。原H84官15498889077/971468407252ns与donor15482456797/613678669210ns保独立。双真分母正、全部商法六迹、曲率20m和两序弦同场；Gauss2(n+md)+1针对load半区而不是物理S5时间。源只有有限材料时间界，未授全空间reach或宏幅。
