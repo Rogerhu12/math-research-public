@@ -1,0 +1,17 @@
+{
+  "run_id": "46709564962",
+  "job": "phase-coarse",
+  "source_sha": "330d45e32dd5148665a903919da37d2f45266dbc",
+  "hashes": {
+    "phase_revolution_n256_g2.csv": "33a8631c1b87930b9de2fd458c8d6552dfdbadcaed39bb02b7cb49146fa0a5f3",
+    "direct_revolution_n256_g2.json": "082716e672c23cbf7f99a2f1a6a631fe4aeaa627b8cd5b4356bfd2b8334448ba",
+    "phase_q151_n256_g2.csv": "c020a0e639cf40e9a7c5218b60bf9b07e85f18c672077ada722aa0de55d24e70",
+    "harmonics_revolution_n256_g2.csv": "98205b8ba0179d77d7747d4ec781a9c400d8b4582b84184a17199466f7dd6b9f",
+    "direct_q151_n256_g2.json": "7f1d8345677d67e8ab3933a5adcb78731c01146acd76cd3061f131aa51de25b5",
+    "thickness_n256_g2.json": "8da7b112335b31705f292020dc4f7d36c34b45550e3056db490f580a585bb90b",
+    "phase_summary_n256_g2.json": "28a9a24c1f09d5417706c68838522a5adac3c0ba82ed57599d11f90d9334da34",
+    "geometry_audit.json": "c65cbacf7cdfd67daa3a21882be1c7ca621bf63e869093a71b3676a02343544a",
+    "harmonics_q151_n256_g2.csv": "4ab3fa3c82ea7455daaff52132933f7e26daa0322cb612fdcd5d191f8c2bba76"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}

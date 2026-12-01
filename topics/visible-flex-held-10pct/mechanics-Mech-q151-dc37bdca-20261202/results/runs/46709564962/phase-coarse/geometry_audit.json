@@ -1,0 +1,254 @@
+{
+  "H_model_pole_to_pole": 2.463835928967381,
+  "H_revolution_model": 2.4847009089707073,
+  "meter_per_model": 0.06088067725470119,
+  "meridian_length_cap": 0.29534181457895264,
+  "outermost_held_shoulder_coordinate": 1.9135464713144013,
+  "verification": {
+    "point_shoulder_vs_original_max_abs": 8.881784197001252e-16,
+    "point_cap_vs_original_max_abs": 6.661338147750939e-16,
+    "q151_seam_jet_linf": [
+      2.220446049250313e-16,
+      3.5388358909926865e-16,
+      1.6653345369377348e-16,
+      2.234811728035746e-17,
+      3.3306690738754696e-16,
+      1.6653345369377348e-16
+    ],
+    "revolution_seam_jet_linf": [
+      0.0,
+      1.3877787807814457e-17,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "derivative_central_difference": [
+    {
+      "chart": "shoulder",
+      "step": 0.0001,
+      "max_abs_error_qq_qu_uu": [
+        4.947582585585614e-07,
+        4.709745538011845e-09,
+        4.898054717372702e-08
+      ]
+    },
+    {
+      "chart": "shoulder",
+      "step": 5e-05,
+      "max_abs_error_qq_qu_uu": [
+        1.2368952726111992e-07,
+        1.1763219842642059e-09,
+        1.2251593961565277e-08
+      ]
+    },
+    {
+      "chart": "shoulder",
+      "step": 2.5e-05,
+      "max_abs_error_qq_qu_uu": [
+        3.092262199251572e-08,
+        7.952325551535688e-10,
+        3.0622779867428562e-09
+      ]
+    },
+    {
+      "chart": "cap",
+      "step": 0.0001,
+      "max_abs_error_qq_qu_uu": [
+        6.747025240068372e-08,
+        1.6688148640753298e-09,
+        4.598817993084481e-10
+      ]
+    },
+    {
+      "chart": "cap",
+      "step": 5e-05,
+      "max_abs_error_qq_qu_uu": [
+        1.6867605328110824e-08,
+        4.1968095665367855e-10,
+        1.1640910457799691e-10
+      ]
+    },
+    {
+      "chart": "cap",
+      "step": 2.5e-05,
+      "max_abs_error_qq_qu_uu": [
+        4.217307851897556e-09,
+        1.1260037346971785e-10,
+        3.127020864468477e-11
+      ]
+    }
+  ],
+  "grid_refinement": [
+    {
+      "radial_rule": "midpoint",
+      "radial_samples_or_order": 32,
+      "n_angular": 64,
+      "reference": "q151",
+      "area": 23.16211979298821,
+      "sampled_max_abs_curvature": 3.0091993677016116,
+      "sampled_metric_defect": 9.819760560247914e-10,
+      "integral_gaussian_curvature": 12.333242934172125,
+      "maximum_sampled_z": 1.231914374330827
+    },
+    {
+      "radial_rule": "midpoint",
+      "radial_samples_or_order": 32,
+      "n_angular": 64,
+      "reference": "revolution",
+      "area": 23.162119793012284,
+      "sampled_max_abs_curvature": 1.950000000000001,
+      "sampled_metric_defect": 4.498543766556001e-16,
+      "integral_gaussian_curvature": 12.333242927069865,
+      "maximum_sampled_z": 1.2423461368591386
+    },
+    {
+      "radial_rule": "midpoint",
+      "radial_samples_or_order": 64,
+      "n_angular": 128,
+      "reference": "q151",
+      "area": 23.160733049889316,
+      "sampled_max_abs_curvature": 3.0424994420139404,
+      "sampled_metric_defect": 9.23377596606656e-10,
+      "integral_gaussian_curvature": 12.538816905930094,
+      "maximum_sampled_z": 1.2319170668879376
+    },
+    {
+      "radial_rule": "midpoint",
+      "radial_samples_or_order": 64,
+      "n_angular": 128,
+      "reference": "revolution",
+      "area": 23.160733049886282,
+      "sampled_max_abs_curvature": 1.950000000000001,
+      "sampled_metric_defect": 4.831543801000012e-16,
+      "integral_gaussian_curvature": 12.538816907443499,
+      "maximum_sampled_z": 1.2423493750129169
+    },
+    {
+      "radial_rule": "midpoint",
+      "radial_samples_or_order": 128,
+      "n_angular": 256,
+      "reference": "q151",
+      "area": 23.16038222371164,
+      "sampled_max_abs_curvature": 3.025482278358216,
+      "sampled_metric_defect": 8.341915161085718e-10,
+      "integral_gaussian_curvature": 12.56829724145233,
+      "maximum_sampled_z": 1.2319177400811558
+    },
+    {
+      "radial_rule": "midpoint",
+      "radial_samples_or_order": 128,
+      "n_angular": 256,
+      "reference": "revolution",
+      "area": 23.160382223706225,
+      "sampled_max_abs_curvature": 1.950000000000001,
+      "sampled_metric_defect": 4.662634438683672e-16,
+      "integral_gaussian_curvature": 12.568297241412285,
+      "maximum_sampled_z": 1.2423501846131266
+    },
+    {
+      "radial_rule": "midpoint",
+      "radial_samples_or_order": 256,
+      "n_angular": 512,
+      "reference": "q151",
+      "area": 23.16029437811029,
+      "sampled_max_abs_curvature": 3.0338982109117785,
+      "sampled_metric_defect": 1.5849350487595615e-07,
+      "integral_gaussian_curvature": 12.567866494646562,
+      "maximum_sampled_z": 1.231917908382832
+    },
+    {
+      "radial_rule": "midpoint",
+      "radial_samples_or_order": 256,
+      "n_angular": 512,
+      "reference": "revolution",
+      "area": 23.160294384960853,
+      "sampled_max_abs_curvature": 1.9500000000000015,
+      "sampled_metric_defect": 6.671412756919067e-16,
+      "integral_gaussian_curvature": 12.567843518328237,
+      "maximum_sampled_z": 1.2423503870170396
+    }
+  ],
+  "original_span_gauss_quadrature": [
+    {
+      "radial_rule": "source_spans",
+      "radial_samples_or_order": 2,
+      "n_angular": 96,
+      "reference": "q151",
+      "area": 23.160265107540592,
+      "sampled_max_abs_curvature": 3.0449256171357275,
+      "sampled_metric_defect": 2.9502971821138146e-07,
+      "integral_gaussian_curvature": 12.566370594882814,
+      "maximum_sampled_z": 1.2319179644836904
+    },
+    {
+      "radial_rule": "source_spans",
+      "radial_samples_or_order": 3,
+      "n_angular": 128,
+      "reference": "q151",
+      "area": 23.160265108675247,
+      "sampled_max_abs_curvature": 3.0451068394163916,
+      "sampled_metric_defect": 3.2809999228611275e-07,
+      "integral_gaussian_curvature": 12.566370614357721,
+      "maximum_sampled_z": 1.2319179644836904
+    },
+    {
+      "radial_rule": "source_spans",
+      "radial_samples_or_order": 5,
+      "n_angular": 192,
+      "reference": "q151",
+      "area": 23.160265108675276,
+      "sampled_max_abs_curvature": 3.0452271073351858,
+      "sampled_metric_defect": 2.7107930988812257e-07,
+      "integral_gaussian_curvature": 12.566370614359162,
+      "maximum_sampled_z": 1.2319179644836904
+    }
+  ],
+  "explicit_held_witness": {
+    "cap_radius": 0.295,
+    "material_angle": 0.0,
+    "alpha_pair": [
+      0.0,
+      1.5707963267948966
+    ],
+    "X_initial": [
+      0.29511092511622505,
+      0.0,
+      1.2212436915822922
+    ],
+    "X_final": [
+      0.2948287816696104,
+      0.0,
+      1.2160631426995403
+    ],
+    "displacement_squared_exact": [
+      "43255062777705765906073898253167375099209403051260982873",
+      "1606938044258990275541962092341162602522202993782792835301376"
+    ],
+    "displacement_model": 0.005188226252877816,
+    "displacement_over_upper_D": 0.001740982635223248,
+    "distance_to_pole_upper": 0.29560270152763596,
+    "tenth_lower_D": 0.29798748
+  },
+  "sampled_held_full_phase_diameter": {
+    "64": {
+      "displacement_model": 0.005259025191603213,
+      "displacement_over_lower_D": 0.001764847701521961
+    },
+    "128": {
+      "displacement_model": 0.005259025191603213,
+      "displacement_over_lower_D": 0.001764847701521961
+    },
+    "256": {
+      "displacement_model": 0.005259025191603213,
+      "displacement_over_lower_D": 0.001764847701521961
+    },
+    "512": {
+      "displacement_model": 0.005259025191603213,
+      "displacement_over_lower_D": 0.001764847701521961
+    }
+  },
+  "sampled_alpha_for_0p0017D_motion_at_outer_held_ring": 1.2997836248946764,
+  "notes": "Metric maxima, curvature maxima and fixture displacement scans are samples. The rim witness independently exceeds the proposed 0.0017D ceiling using the exact finite source coefficients."
+}
