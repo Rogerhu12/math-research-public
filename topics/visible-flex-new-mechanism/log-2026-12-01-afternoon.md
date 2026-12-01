@@ -300,3 +300,12 @@ F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωx
 根实际读取job142713069257终JSON及原官上传；run46667418507/headc05e86dc…，15:24 UTC正常返回。selected parent在新格材.00836682667935222，accepted model2_free_0.25/mixture0材.008384342664734238；不能混旧Fermi格.00824128。真1XYZ/0图及独占1634805183069ns与note73e逐项一致。官15503297546/340638B/SHAb201db26481e8205914fed67bb49059ff0f1a1641020958e329f183d9b886c31。
 
 宽model35_load0_1/mixture1和model11_free_0.013各保原实测，不混 accepted。所有D仍sampleD，宏材比/整像/连续三Gram及reach不授；新后继仅从此实际全态接。
+
+
+## 2026-12-01 — 正分母相对四元数的完整curl、双材level和真实位置投影
+
+<!-- reviewed-publication-key: r940b-sign-independent-relative-quaternion-curl-and-two-transverse-material-pole-levels -->
+
+根实读主canonical bde9043c2446c6ec596c8ccd2f2c44cd9f2eb44d并确认fc7d58全部原§1–3逐字prefix不变，仅新增§4。独立复核P(S)=qqᵀ全半转公式、||(I−P)(1,u)||²=d||R−S||F²/8、含真实旧C的完整外微分和一阶LS。02ec正相对核已全文核，8678真实入口重读确认if rational / elif curlbank互斥，避免旧4k轴导与新8轴word错配；新源码等待H89真实parent再绑定公开求解。
+
+以u=f(1−cosθ)eₓ+g sinθeᵧ给(1+4f²)s⁴+(2+4g²)s²+1；f≈1,g≈2两负s²根不同且非−1，其和/积反解两材level。根上M非零且MᵀM=MMᵀ=0迫rank1的null行不能消两独立实切向，确有两极对，但非等距位置存在。Kato投影传输提供真实全局lift和共同单值monodromy符号。真有理目标不冒2N+1角点精确积分，位置有限Fourier依自身度续整时控制。

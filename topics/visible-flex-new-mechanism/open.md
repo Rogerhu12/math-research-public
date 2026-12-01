@@ -84,6 +84,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [B0法相位真1](results/R940B0-one-spatial-update-after-the-positive-scale-and-normal-phase-fits.md)：46667418507/15503297546，1XYZ/0图、新1634805183069ns；κτ1.33269539→1.32725435而η.05057266→.05061596，有限材.00838434×sampleD。独立宽材.40063979伴η113.67696/κτ4359707.91，非被保步；完整两q分开接，真D/全g/厚/整像仍开。
 
+- [R940B正相对四元数§4](results/R940B-quadratic-time-controls-for-a-rational-rotation-field-on-the-material-sphere.md)：半转无奇点的qqᵀ投影拟合真实两切向proper帧；G=dC+2(u₁−u×u₁)×A₂−2(u₂−u×u₂)×A₁保原curl，d=1+|u|²。两个横截材level显式给真两极对；有理目标独格角采样，投影位置仍真有限Fourier，全g/厚/两幅另付。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
