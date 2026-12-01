@@ -1,28 +1,18 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-general-SS-moments.md)保旧1758/1755长摘要与全部原条件。
+[本次完整前态](open-archive-2026-12-01-before-joint-CM-fibres.md)逐字保全部旧内容和归档链；这里只缩短重复归档入口，未撤任何量词或零支。
+
+[R1764](results/R1764-original-joint-rational-fibres-of-two-forced-CM-labels-via-Kronecker-moments.md)对原两forced高角色保同一t与同一b_p，首一逆多项式的完整系数来自固定CM Kronecker矩；四源及十二二商的次高G_(7p−1)也为单位。特征零两固定级数的格线原子给各自、乘积、比及对数导数的非有理性；逐固定Hankel子式跨p读取，证明任意两目标下同一Fp×中同时不命中两行的位置数一致趋无穷，共同几何纤维次数≤m−4−ω(1)，单行在每平方半陪集亦剔除ω(1)位置。预定有限低角色可同一t一起避开。只限制原联合纤维，不排一个给定t；成对非有理二商保未歧标架，未把几何根全当Fp根。
 
 [R1763](results/R1763-original-supersingular-Cartier-Kronecker-moments-and-four-marked-CM-Hasse-digits.md)在任一原好SS整模型以P=−D^(p−2)x/β及整η=(ω−dP̂)/p锁真实θ；q3的唯一simple极排q2常数，得到θ^p=−βG_(p−1)及全q≤p−2的实际Cartier–Kronecker矩。归一Vélu严格运输β′=degφ·β、θ′=degφ·θ−Σx(T)。四个固定A_d的θ=U_d为非零有理常数，三个二商为2U_d−e_i；全周期E2*及原三次性证明它们均非零。除固定有限集，原4+12模型的G_(p−1)皆单位、constant-one E_(p−1)赋值恰1，非任意Hasse多项式的首位。原三个D_i与各自真实扭提升的θ给带尺度仿射等式；未把E_(p−1)零提升等同Jacobian挠提升，三个实际D_i同零及τQ0仍未排。
 
-[本轮完整前态](open-archive-2026-12-01-before-Gaussian-three-slots.md)逐字保1740/1743长摘要及全部旧内容。
-
-[本次完整前态](open-archive-2026-12-01-before-second-period-and-full-positive-edges.md)逐字保旧全部内容；1731与1737长摘要移至此处，全部原量词/零支仍有效。
-
-[完整open前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
-
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
-
-[本次完整前态](open-archive-2026-12-01-before-period-ideal-root-exclusion.md)保1759–1761长摘要、原量词及全部旧内容。
 
 [R1762](results/R1762-original-period-ideal-one-deck-root-exclusion-and-rank-one-negative-test.md)由真实饱和格整对偶给r_M=rank I及d₋=dim(x₀R+pI)/pI。原Abel与完整period的共同核是显式Gauss图，两块投影皆单射；故Ann I=0且x₀∈pI的实际分支没有非零公共根。d₋=1时若有根，真实像恰y(y−y₀)κ[y]≤n−2，指定一条真正whole首层恒零线及另n−2条导数核测试。按真P3节点锁根比值，在指定线选合法整参考使τ=0，保完整G★和实际ZΩ。P2/P3把原临界CM留数写成全部已有首层行的显式组合，故该指定线的ZΩ(1)与整合y^k项确消；余下低位指定值的非零仍开，不据临界零判根存亡。
 
 [R1759](results/R1759-original-finite-good-Hecke-negative-numerator-and-whole-bordered-determinant.md)在v_pη≥2及固定权四Weston有限例外外，以真级36权3p+1的ℓ≤24p+12、j≤18p+6及a_p=0/a_ℓ₀=1唯一恢复C_ray modp²，不假整Hecke饱和；原Ny为全G★/whole增广det/(−pΔ)。指定末行非零、t1非齐次及浅第三端仍开。
 
-[负端有限化前态](open-archive-2026-12-01-before-finite-negative-Hecke.md)逐字保旧1757长摘要及全部前文。
-
 R1758已由真实7链及p+1下降行消未知p²低升，付每内SS双Hermite、B1值及a₁归一，唯一恢复整个正CM分子modp²，所需jet≤3p+2。负端/G★/第三端与指定Ny非零仍独立；全量词、例外binomial及原式见结果全文和本次前态。
-
-[全正则前态](open-archive-2026-12-01-before-all-CM-regular-slots.md)逐字保旧1753长摘要及本轮前文。
 
 R1757的真正新增B1正则读数及参考𝒫(0)恰p³已付；1758进一步付整个正端。旧k节点只恢复P3，不计独立障碍；参考p³不得外推仅modp²的whole，全文与前态保原式。
 
@@ -35,8 +25,6 @@ R1753真循环p²层、完整Dwork末带、P2/P3及原whole回读已付；1755�
 R1761付Gaussian真有理原函数与q≤6的Cartier–Kronecker矩。χ−4 CM常数迫δ⁵g−70aδ³g/3+607a²δg/3=0；D₂=S₄0则g的重数只余7/9/11，三支均未排。
 
 R1760付χ−2的真实CM常数和p|B_(p−3)时δ³G_(p−5)=13D₁/3；若D₁0则低母实际重数只余5/7。原非中心候选、两重数及中心深盘均未排。
-
-[CM常数前态](open-archive-2026-12-01-before-Gaussian-CM-constants.md)逐字保1756完整摘要及本次前文。
 
 R1756原κ0和三个高槽、两完整粗盘式已付；D₁/ D₂/S₄及全部β/Frob/source尺度在原文。已发表K₈配Ribet付第二χ单位线定位零。双Bernoulli零时D₁非零排非中心；D₁0、D₂非零仍留T_*=−9(S₄/D₂)^p/(2β²)，双quartic支覆盖Fp。D₁D₂0仍看S₄，三者0及CM中心深盘保留，有限det不代全p。
 

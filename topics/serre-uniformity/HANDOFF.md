@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规则已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：6e0a1c0743fee13dc3138eb42cf9b22a4aaab023**（2026-12-01 17:02:32 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：0c34cc8ae0eec12ca5f1e6b5af34147349e2329f**（2026-12-01 17:07:32 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械测试前置；具体数学问题照查。课题要求未公认来源须库内完整证明。
 
@@ -42,9 +42,11 @@
 
 ## O0/O2：原三标记、正反点及饱和支
 
+[R1764](results/R1764-original-joint-rational-fibres-of-two-forced-CM-labels-via-Kronecker-moments.md)原两高χ同t完整顶窗锁固定Kronecker级数。真Fp×上任意两目标同时不命中的位置数一致趋无穷；共同纤维比次数界再缺ω(1)，固定有限低列表亦可同参避开。几何/有理分开证明；没有排指定t。
+
 [R1763](results/R1763-original-supersingular-Cartier-Kronecker-moments-and-four-marked-CM-Hasse-digits.md)真整SS模型有θ^p=−βG_(p−1)、全Cartier矩及Vélu θ′=degφ·θ−Σx(T)。四CM及十二二商θ皆为固定非零代数数；除固定有限集，原E_(p−1)恰p一阶。其零提升不等同Jacobian挠提升；原D_i仿射比较已付，四原τ全零未排。
 
-1752原[-p]给c_p及全部pth常数，真三差为同一S的三Fricke根，三差零⇔A_J²|S⇔A_J|S。1754已付每个共振系数的整数除p、两Fourier尾及绝对尺度S(2+Y)=−2(LH^p+εT/b_h)。Auer–Top原Prop3.1八次幂合原立方性，全部SS t为24次幂，ε1、T_Π在Fp。完整三边条件H^p=−T/(b_hL)仍须原τQ费马商行；p59,d19固定单边真零，不能当单边单位或删另外两边。
+1752/1754真三Fricke差为S在同一A_J的读数；共零⇔H^p=−T/(b_hL)，仍须原τQ。所有SS t的24次幂、ε1、TΠ∈Fp及全部共振系数已付；p59,d19固定单边真零，其余边不可删。全原式及归档链见[前态](handoff-archive-2026-12-01-before-joint-CM-fibres.md)。
 
 1748真有理J密切F把三差零变三/四重，末四阶单位仍不排共同零。1749真44主元单位锁原Beta值，其余两矩与Q仍可零。1746实际Hermitian范数付三差的物理尺度；1745全部SS内极与有限部消掉，原q_i=t_i^(p+1)保持。1742只付唯一W₂挠升，原CM抬升另须τQ0。
 
@@ -58,4 +60,4 @@
 
 p199新三阶槽DONE：[回执](notes/2026-12-01-j1728-p199-third-derivative-finite-probe.md)，run46677697647/job142750040461，15:26:52实际完成。D₁0、D₂74、δ³G135、S₄122、β197、真T_*140为平方，σ独立读数相同。不测试Bernoulli双零、不构造有理点；否定D₁0⇒S₄0这一无条件猜想。本新问题不重跑。
 
-root已登记1753–1763；O1继续真低位Ny；[新Hankel](notes/2026-12-01-marked-cm-hankel-finite-probe.md)107/131/167/227已DONE，四s及两minor均保存，每个p两minor非零，只排两指定秩角；global继续Gaussian真det/五槽；O2用1763真实首位和原各χ完整fiber续四CM三边排除。16:46主实际pull已消费，下次≤17:46:48。完整结论每条单推，O0–O6全OPEN。
+root已登记1753–1764；O1继续真低位Ny；[新Hankel](notes/2026-12-01-marked-cm-hankel-finite-probe.md)107/131/167/227已DONE，四s及两minor均保存，每个p两minor非零，只排两指定秩角；global继续Gaussian真det/五槽；O2用1763真实首位和原各χ完整fiber续四CM三边排除。16:46主实际pull已消费，下次≤17:46:48。完整结论每条单推，O0–O6全OPEN。

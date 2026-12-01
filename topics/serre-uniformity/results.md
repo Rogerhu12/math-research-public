@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原两forced高角色的同参有理联合纤维限制**：[R1764](results/R1764-original-joint-rational-fibres-of-two-forced-CM-labels-via-Kronecker-moments.md)对原两forced高角色保同一t与同一b_p，首一逆多项式的完整系数来自固定CM Kronecker矩；四源及十二二商的次高G_(7p−1)也为单位。特征零两固定级数的格线原子给各自、乘积、比及对数导数的非有理性；逐固定Hankel子式跨p读取，证明任意两目标下同一Fp×中同时不命中两行的位置数一致趋无穷，共同几何纤维次数≤m−4−ω(1)，单行在每平方半陪集亦剔除ω(1)位置。预定有限低角色可同一t一起避开。只限制原联合纤维，不排一个给定t；成对非有理二商保未歧标架，未把几何根全当Fp根。
+
 [本次完整前卷](results-index-archive-2026-12-01-before-general-SS-moments.md)逐字保留此前全部索引、来源、运行pins、边界及更早归档链。O0–O6全OPEN；本页保留最近结论，压缩不撤任何条件或零支。
 
 - **原SS整抬升的全Cartier矩与四CM及十二二商的真实Hasse首位**：[R1763](results/R1763-original-supersingular-Cartier-Kronecker-moments-and-four-marked-CM-Hasse-digits.md)在任一原好SS整模型以P=−D^(p−2)x/β及整η=(ω−dP̂)/p锁真实θ；q3的唯一simple极排q2常数，得到θ^p=−βG_(p−1)及全q≤p−2的实际Cartier–Kronecker矩。归一Vélu严格运输β′=degφ·β、θ′=degφ·θ−Σx(T)。四个固定A_d的θ=U_d为非零有理常数，三个二商为2U_d−e_i；全周期E2*及原三次性证明它们均非零。除固定有限集，原4+12模型的G_(p−1)皆单位、constant-one E_(p−1)赋值恰1，非任意Hasse多项式的首位。原三个D_i与各自真实扭提升的θ给带尺度仿射等式；未把E_(p−1)零提升等同Jacobian挠提升，三个实际D_i同零及τQ0仍未排。
