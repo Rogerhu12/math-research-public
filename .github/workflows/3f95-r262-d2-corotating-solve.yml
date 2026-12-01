@@ -25,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: b54b2e44a4e20cfe39275e158f38527ef442db20
+          ref: 4f7734796c105b48377f64a4ed7e1bb710f0feec
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -49,4 +49,4 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_r262_corotating_complete_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-d2-direct"
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_r262_corotating_complete_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-d2-direct" --production
