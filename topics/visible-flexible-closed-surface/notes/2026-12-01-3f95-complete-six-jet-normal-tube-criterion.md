@@ -68,3 +68,24 @@ A complete receipt must additionally record an exhaustive original material/time
 If the actual initial field has a certified bound sup|F_0−c|<Dcap/2, then its diameter D is below Dcap. Taking r≥Dcap/10 gives reach≥.1D. The radius should therefore be compared with the same corrected field's certified diameter, not automatically with a larger historical parent bound.
 
 For example, the current 665ab discovery field has a separate finite 17-phase observation with diameter sample 3.6648379742866477 and maximum curvature sample 2.7203009277897445. These samples do not prove a tube. They do motivate testing its actual continuous diameter against 3.67, and then r=.367 with curvature cap 1/.367. That would be a geometry bound on the unchanged physical field and unchanged metric, not a rescaling of either. Until those complete inequalities are proved, the historical larger-radius search failure remains only a failed numerical budget.
+
+
+## Polynomial curvature predicates and correlated rotation, 08:46 UTC
+
+The current local predicate source is commit eecde0d14d45389c1e801e000078a86aab3c0430, SHA-256 ea0992b3087e2f55448202ce45f11918a102d3ba68c688bd0dc2066893b379a9. In addition to the original two Sylvester tests it accepts an equivalent exact scalar formulation, which can give a tighter interval enclosure. Put G=det(g)=J², T=g_22 Q_11−2g_12 Q_12+g_11 Q_22 and B=det(Q). Then tr(S)=T/G^(3/2) and det(S)=B/G². With S0=G²+r²B the three sufficient inequalities are
+
+\[
+ r^2T^2<4G^3,\qquad S_0>0,\qquad S_0^2-r^2T^2G>0.
+\]
+
+For completeness, the latter two say that both characteristic values det(Id+rS) and det(Id−rS) are positive: their sum is positive and their product is positive. Since S is self-adjoint for the positive definite g, its roots are real. The first inequality excludes the two alternatives where both roots lie above 1/r or both lie below −1/r. Thus both principal curvatures lie strictly between −1/r and 1/r. The trace condition is essential; the determinant product alone does not give the claimed curvature bound.
+
+The implementation still first checks positive area and positive g on the same actual six jets. Its curvature test accepts either the original Sylvester proof or these three polynomial inequalities. A rejection by both directed formulations does not prove failure of the exact geometry. The new polynomial formula was executed against 1250 exact rational spectrum cases: both eigenvalues range over the 25 quarter-integers from −3 through 3, with each pair represented in two material bases, the identity and the nonsingular matrix ((2,1),(1,3)). Every strict inside/outside decision agrees with the exact roots, including roots exactly ±1 and cases with two roots beyond the same endpoint. These are consumer checks, not a cover for any fitted surface. The CLI now emits bounded counts and digests only; complete box arrays stay temporary on the runner.
+
+The complete correction evaluator now has the API sixAtRelativeAzimuth(qjets,theta,h), at commit 6f5eb4ec26090dcaa4f7ef354d1ed11d7b31ddb0 and SHA-256 338a4cf1354bd27c693551b649a740284480bfc2ee60f7644e68875d5573732c. Here theta=u−rotation_rate*h is supplied directly by a correlated chart. Both returned rotating and world six jets retain all radial, Fourier and temporal controls; world jets still rotate by the same Q(rotation_rate*h). Material derivatives are taken with h fixed, so partial_u=partial_theta. The original six(qjets,u,h) API is an unchanged wrapper around this core.
+
+Six legacy requests with phase and meridian intervals were compared bit for bit with the prior d5cbc implementation, and six exact phase requests compared the old and relative-angle APIs. All 432 scalar intervals agree. In a separate exact single-harmonic field at rotation rate one, theta in [−1/1024,1/1024] and h in [0,1/4], the rotating position's y interval has width 0.000001907348935977415 through the correlated API versus 0.0004953509312081341 through (theta+h)−h. This only removes interval dependency; it neither changes nor approximates the physical field.
+
+## An actual corrected candidate has now paid its own diameter
+
+The [actual three-step field](2026-12-01-3f95-r262-actual-three-step-r447-diameter.md), coefficient SHA-256 6c751f8eb9be239372b9fbcdb15af6c74a0fac2b4f0509f8b5ca5459ded57a8b, has its own complete directed initial bound D≤3.6685086914405443, paid on 1,536,000 exterior cells plus the unchanged native inner regions and its own full correction. Its frozen initial metric is 03bc2d7ef056acbce66da6d86b30b187797835bc23e1ea6def54d9b08f6e43b8. Consequently a proved tube r=.367 for this same field would meet reach≥.1D. That field's full corrected tube remains a separate computation. This diameter is not assigned to the six-step 665ab field or to later fixed-metric corrections.
