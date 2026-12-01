@@ -1,0 +1,42 @@
+{
+  "identity": "R938-true-material-supports-of-the-actual-33-change-sphere-with-uniform-spine-transfer-v1",
+  "parent": {
+    "run": 46557803212,
+    "job": 142337163539,
+    "commit": "af85481e85986f74f001a3240c5e2639caf398f9",
+    "artifact": 15445637129,
+    "bytes": 122568,
+    "sha256": "6c3b62097072cf0cc7feb9a152d5c85f15c7cf77dd67d51d501b512f8c5798a1",
+    "coefficient_sha256": "8db1578641ebbf1f5de2cf60ecb7a52ea63465db0e41461d55c0cf381c63ff01",
+    "exclusive_ns": 1279507721243,
+    "identity": "R938-signed-normal-polygons-of-closed-material-disks-on-the-47-change-registered-strong-sphere-v1",
+    "working_retained": 33
+  },
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_outward_binary_intervals_for_the_actual_registered_strip.py": "c7b8891f37c6af969cc24f260acf6aa8f312302fca81c2d8a0cdf85d51dd40b9",
+    "topics/visible-flex-new-mechanism/scripts/r938_whole_position_boxes_for_the_registered_47_change_strong_sphere.py": "c5c7d61bef674356155c05b838e9decc490f0e511626fb284aaf491f33292469",
+    "topics/visible-flex-new-mechanism/scripts/r938_enclose_the_complete_corrected_terminal_image_of_the_actual_47_change_state.py": "2d606e78378099f3003b27dd83fcc6a3c10b365408ccff6977eac08f6ddf4f3c",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_rounded_material_strip_and_its_whole_cartesian_reference.py": "f528c6e5b425f650231d6e6a98ddd63b595f8c1a8c6573bb338e4ed02298be3e",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_supersemicircular_primitive_and_full_tip_to_tip_meridians.py": "768b21488c3c6b8344c13a556e2d547f91ae834eae42ccdbcc518c1996709a26",
+    "topics/visible-flex-new-mechanism/scripts/r938_shear_the_complete_strong_turn_and_measure_signed_curvature_area.py": "9a7a0dc2bd343b927affa3b65dacbc2bf42ee279c83d075701360d5aea0260ff",
+    "topics/visible-flex-new-mechanism/scripts/r938_axial_compression_and_transverse_area_recovery_on_the_original_strong_turn.py": "a8f6181200ea38f3760b040ce83ae525f6ca7609b4c30be1ab0328c6a7ead3b8",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_spatial_directions_on_the_complete_rounded_strip.py": "0829340a6a84701d4c2ed561082f168760de674f5a16d9ee45863b2ab9e3dfb6",
+    "topics/visible-flex-new-mechanism/scripts/r938_four_actual_round_corners_and_their_independent_relative_frames_on_the_long_turn.py": "c3bfb227340657d4b4ff441d202c6d5f0cdebc9cfacd22c5fb7f51a747bd9743",
+    "topics/visible-flex-new-mechanism/scripts/r938_registered_material_support_and_two_unlocked_polar_chords_of_the_strong_surface.py": "d7230549da5374252c1cead96037e5ab465948ee39cbe0fc5d7e9f569aa3d08c",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py": "48c22a4cce4b00db0af8ade9a1972a86eec62798fd35b46f3c0d0b0b10c7ed5f",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py": "86f0e1590ead496c8bc46f53eb140318218e45e6ebbdc988f237b36f63b3752e",
+    "topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py": "b465c8e204f696b641c4f2114f481037f62557f1022003a1f4c8af4d58e33e0f",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_closed_arclength_phase_on_the_complete_stadium_section.py": "7d61b1c6a5596cfb8b13cc41414bd04d498cdad8ceda4c2fdeef03acfab2203d",
+    "topics/visible-flex-new-mechanism/scripts/r938_two_area_matched_generators_and_the_actual_93_change_cartesian_shell.py": "5c3d708d6bd9e7d0067df9308ad76638c4c6e3bfe0abc82cce9ce0398994cc2d",
+    "topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py": "7c7e0fe7606501fce93aa100509ed3e7c4a45f9220e33c5f0332d12d722ffc0e",
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_whole_curvature_measure_and_mobile_caps_from_the_true_58_update_shear.py": "2b7f1a313a24c1fc200c22aae4aa52fe92ecb137d2ddd6aa9abfecf5889a55c3",
+    "topics/visible-flex-new-mechanism/scripts/r938_bernstein_quadrature_transfer_for_all_partial_strong_spines.py": "88ad17f8dd4022a32319a515b5e9dca989cdb97fd368c6ecfe98cbced7f3513b",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_labels_and_interval_positions_on_the_33_change_signed_disk_sphere.py": "92e5d8f6092e3eccaa8cb2c458f930e5e2a9d1a651ca28c9d3791cda7c4e775e",
+    "topics/visible-flex-new-mechanism/scripts/r938_check_both_registered_components_at_the_true_33_change_material_supports.py": "c40bfe3d559eec55c2083e383d8e5b9cac3ec43b4c846159dee8f581c0962b74"
+  },
+  "scope": "Read the real 33-change terminal coefficient array and the actual supports of the two rigid components. Independently enclose exact cubed-sphere radial roots, initial and terminal positions of every positively weighted label, and the complete initial diameter. Record all 246 quadrature moment differences, exact knot displacements and polynomial exponential remainders. Test the finite-position field, the exact polynomial-primitive companion and the analytic unit-speed companion separately. No angular-cell or whole-image search and no geometric optimization are repeated.",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_check_both_registered_components_at_the_true_33_change_material_supports.py",
+  "workflow": ".github/workflows/visible-r938-strong-33-uniform-position-transfer-and-true-material-registration.yml"
+}

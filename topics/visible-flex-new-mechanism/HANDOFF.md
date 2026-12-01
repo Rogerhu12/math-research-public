@@ -47,7 +47,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 强初g a0=.03/D0<.993/reach≥.102，完整母几何与全部旧状态沿open。真71→47→[Gauss环真33](notes/2026-12-01-r938-thirty-three-normal-loop-changes-and-the-two-free-material-witnesses.md)run46557803212/档15445637129/1279507721243ns。末独η.677371/κτ1.495927/球1.584332；全κ2.203897/球2.046398在.79，0全门。旧两半弦.244071/.297828皆<.2979，而真两手性材下.298753/.298700已越该有限门；连续点误差另扣。负K及圈弧补仍有限估。
 
-七图bd677010保真33全部q/所有Gauss盘/三末生成矩阵，新活跃材料支撑增整XYZ；每手四RP³图独立权/27有理系数/显式有理上姿/未定胞，选中仿射方向再真全场读。finite修旧Meridians.blocks列宽缓存，旧错误版未跑。真47[整像实证](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)run46562889946/档15447160502/1540485691ns：1299全盖叶/0待定，末球R≤.493661078，δE≥.0010358869；全初D≤.990652514、真quarter半弦≥.2979048309，δmat/D≥.3007157675。仅同一冻结128GL/P40完整端位置，两幅通过，完整g/reach仍开；不混真33。
+七图bd677010保真33全部q/所有Gauss盘/三末生成矩阵，新活跃材料支撑增整XYZ；每手四RP³图独立权/27有理系数/显式有理上姿/未定胞，选中仿射方向再真全场读。finite修旧Meridians.blocks列宽缓存，旧错误版未跑。真47[整像实证](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)run46562889946/档15447160502/1540485691ns：1299全盖叶/0待定，末球R≤.493661078，δE≥.0010358869；全初D≤.990652514、真quarter半弦≥.2979048309，δmat/D≥.3007157675。仅同一冻结128GL/P40完整端位置，两幅通过，完整g/reach仍开；不混真33。33真支撑六件77e39056以246有理Bernstein矩差控制全上限原函数，逐真实径根/帽锚/末三生成块包初末点，分别测冻结/多项式/真单位速模型与全初D；g/reach另开。
 
 整转原g/D0<.600/τ=.0600，至[真78](notes/2026-12-01-r938-seventy-eight-integrated-contact-updates-of-the-translating-sphere.md)run46553245763/档15443831602；全部真父/原费保note。近标两序积分消直接相减假峰，别对仍失败。接下述真47。
 

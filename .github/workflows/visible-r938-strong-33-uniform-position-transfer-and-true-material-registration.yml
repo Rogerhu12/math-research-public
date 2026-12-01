@@ -1,0 +1,75 @@
+name: R938 true registered supports of the 33-change strong sphere
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/request-r938-position-transfer-and-true-material-registration-on-the-33-change-sphere-20261201.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-position-transfer-and-true-material-registration-on-the-33-change-sphere-20261201.json
+            /topics/visible-flex-new-mechanism/scripts/r938_outward_binary_intervals_for_the_actual_registered_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_whole_position_boxes_for_the_registered_47_change_strong_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_complete_corrected_terminal_image_of_the_actual_47_change_state.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_rounded_material_strip_and_its_whole_cartesian_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_supersemicircular_primitive_and_full_tip_to_tip_meridians.py
+            /topics/visible-flex-new-mechanism/scripts/r938_shear_the_complete_strong_turn_and_measure_signed_curvature_area.py
+            /topics/visible-flex-new-mechanism/scripts/r938_axial_compression_and_transverse_area_recovery_on_the_original_strong_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_spatial_directions_on_the_complete_rounded_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_four_actual_round_corners_and_their_independent_relative_frames_on_the_long_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_registered_material_support_and_two_unlocked_polar_chords_of_the_strong_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_closed_arclength_phase_on_the_complete_stadium_section.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_area_matched_generators_and_the_actual_93_change_cartesian_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_whole_curvature_measure_and_mobile_caps_from_the_true_58_update_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bernstein_quadrature_transfer_for_all_partial_strong_spines.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_labels_and_interval_positions_on_the_33_change_signed_disk_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_check_both_registered_components_at_the_true_33_change_material_supports.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the registered position and all interval sources
+        run: |
+          python - <<'PY'
+          import ast, hashlib, json
+          from pathlib import Path
+          raw=Path('topics/visible-flex-new-mechanism/computations/request-r938-position-transfer-and-true-material-registration-on-the-33-change-sphere-20261201.json').read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='6d29ccbda22e744db601e8acfdef953834d9a9ae2e216e2fa2703d3669dcb7b9'
+          for name,digest in json.loads(raw)['source_sha256'].items():
+              s=Path(name).read_bytes()
+              assert hashlib.sha256(s).hexdigest()==digest,name
+              ast.parse(s,name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Read the completed strong sphere
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api repos/${{ github.repository }}/actions/artifacts/15445637129/zip > strong-33.zip
+      - name: Enclose both actual registered supports and the complete initial diameter
+        run: python 'topics/visible-flex-new-mechanism/scripts/r938_check_both_registered_components_at_the_true_33_change_material_supports.py' 'topics/visible-flex-new-mechanism/computations/request-r938-position-transfer-and-true-material-registration-on-the-33-change-sphere-20261201.json' strong-33.zip r938-strong33-true-material-supports
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r938-strong-33-true-material-supports-${{ github.run_id }}
+          path: r938-strong33-true-material-supports/
+          if-no-files-found: warn
