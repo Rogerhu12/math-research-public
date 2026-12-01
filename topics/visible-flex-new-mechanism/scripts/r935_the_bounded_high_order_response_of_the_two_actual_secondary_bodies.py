@@ -36,9 +36,9 @@ class Piece:
     def six(self,q):return self.X
 
 
-def read(grid,p,cor,spec,tt,cfg,order=None,ix=None,whole=None):
+def read(grid,p,cor,spec,tt,cfg,order=None,ix=None,whole=None,piece=Piece):
     C,B,R=grid
-    ends=[Piece(c,p,cor,spec,1.,order,ix) for c in (C,B)]
+    ends=[piece(c,p,cor,spec,1.,order,ix) for c in (C,B)]
     if order is None:ax=anchor(*ends,R,None,cfg,False)
     else:
         ax,dD,rr,J=anchor(*ends,R,None,cfg,True)
@@ -47,7 +47,7 @@ def read(grid,p,cor,spec,tt,cfg,order=None,ix=None,whole=None):
     rows=[];cost=[]
     for t in tt:
         for leg,c in enumerate((C,B)):
-            z=ends[leg] if t==1 else Piece(c,p,cor,spec,t,order,ix)
+            z=ends[leg] if t==1 else piece(c,p,cor,spec,t,order,ix)
             if order is None:r=physical(z,None,radius,cfg)
             else:
                 r,rr,J,rt=physical(z,None,radius,cfg,True)

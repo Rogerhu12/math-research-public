@@ -84,9 +84,9 @@ def retrieve(w,held,original,stride):
     return grid,requests
 
 
-def history(grid,requests,p,cor,spec,cfg,order=None,ix=None,whole=None):
+def history(grid,requests,p,cor,spec,cfg,order=None,ix=None,whole=None,piece=Piece):
     C,B,R=grid;linear=order is not None
-    ends=[Piece(c,p,cor,spec,1.,order,ix) for c in (C,B)]
+    ends=[piece(c,p,cor,spec,1.,order,ix) for c in (C,B)]
     if linear:
         ax,dD,rs,Q=anchor(*ends,R,None,cfg,True)
         H=Q.T@Q;rhs=-Q.T@rs
@@ -99,7 +99,7 @@ def history(grid,requests,p,cor,spec,cfg,order=None,ix=None,whole=None):
         nonlocal H,rhs
         H+=np.outer(j,j);rhs-=v*j
     for (side,t),items in groups.items():
-        c=ends[side] if t==1 else Piece(grid[side],p,cor,spec,t,order,ix)
+        c=ends[side] if t==1 else piece(grid[side],p,cor,spec,t,order,ix)
         Y=c.X;T=Y[:,1:3];Z=Y[:,3:];F=Y[:,0]
         I=T@T.swapaxes(1,2);ii=np.linalg.inv(I);L=np.linalg.inv(np.linalg.cholesky(I))
         n=np.cross(T[:,0],T[:,1]);area=np.linalg.norm(n,axis=1)
