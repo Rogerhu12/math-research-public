@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-genuine-inverse-uniformizer-norm-on-the-same-pure-pencil-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-specified-original-negative-inverse-same-plane-cap-and-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[同pure field真实inverse-z norm](results/R1082-an-actual-inverse-uniformizer-usual-norm-on-the-same-pure-field-of-the-two-generator-pencil.md)：312 C₁=0 pencil可升d₀槽，uniform给full b-head；313 fullsocle-cap另一field仅q=min(d₀,b−1)，uniform sharp。完整actual rectangle、permutation Shapiro和Γ-balanced finite CT证全generator升槽；不混两域。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[指定原x的同plane inverse与cap](results/R1082-the-negative-inverse-of-any-strict-original-direction-is-a-genuine-norm-and-capitulates-on-its-own-small-plane.md)：target自己的last grade j、C₁=0、rad V=kx，单J同时cap c_x并供应真z² norm；原β_x在U=CJ真p-torsion norm且cap。same U relative WC核p灭；原Div division donor只与z倍新source差一个真norm-zero类，非正交dual仍survive。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
