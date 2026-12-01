@@ -101,3 +101,5 @@
 已证明：原固定E137的两实际有理点由四个根差平方恒等式核定，其full二下降像(−1,2)、(−1,1)在四2挠像外独立；137≡1 mod8的Monsky 2×2矩阵全零，整个usual Sel2四维均由真点填满。因此exact rank2、whole Sha[2∞]=0，所列两点在自由MW中odd index。该有限素数结论不代无穷奇p主目标。 [完整证明](../results/R1082-exact-rational-rank-and-the-entire-two-primary-sha-of-the-original-curve.md)。
 
 已证明：同p原q_i圈若距半阶j_i=e/2−1−r_i在1到p^η，可用Weil完整加性和构造O(j_i)项真整群环乘子，任意指定socle标量；二次Gauss付精确p高度。任≤p^τ条且τ+2η<1/67时其WC像在原Sha[p]真线性无关：小整数倍与固定MW盒道去掉有理点、不同q正交，真p除点高度o(1)违Baker–Silverman。j=0只保完整2子集和界。窗口出现频率未证，不能由全q多重性代入。 [完整证明](../results/R1082-a-height-bound-for-independence-in-sha-of-near-midpoint-original-circle-classes.md)。
+
+已证明：对每个原Sha(E137/Q)[p]非零ξ，可固定同一个strict q usual代表x；在原满导子基迭代中逐stage令x(t)=0并探旧point/负线，真z²-Kummer修正使指定底x精确保留。所得无穷jointly disjoint degree-p C_i/K各以单个全Heegner点本原socle实现kx、even r_C≤初r，q外导子两两互素；ξ各在C_i及其c固定的degree-p F_i/Q上分裂，F_i亦jointly disjoint。提前命中不声称辅助Sha零，也不消去原divisible类。 [完整证明](../results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)。
