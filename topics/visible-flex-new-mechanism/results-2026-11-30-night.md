@@ -111,3 +111,5 @@
 - [保留环带的三十次闭纬空间更新](computations/r935-h42-thirty-spatial-updates-on-the-retained-tangent-integrated-annulus-20261201.md)：同f2ee本支达66空间+1登记，全部连续条件仍未达到。
 
 - [真实有限能量轨道上的全材矩](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：新增保jet的SO(3dimZ)构造和达到阈值的实际有限转角。
+
+- [周期stadium全场的真非零开场与28更新](computations/r935-h44-periodic-stadium-position-field-and-28-spatial-updates-20261201.md)：同427e原g记录真改善与仍坏的材料短方向。
