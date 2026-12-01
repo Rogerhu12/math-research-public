@@ -570,3 +570,5 @@
 - [B1两实际自由端与独立大像差](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md)：宽分支严材>1.42D、整像>1.07D，但原g误差巨大。
 
 - [强初g两刚芯及真实过渡领](scripts/r938_change_the_compact_initial_shape_and_the_transition_collars_after_the_zero_joint_step.py)：真0父的完整后继，严格芯守卫及每候选实际g/两端/全伙伴。
+
+- [H113各自真参考初端与原八次缺失谐模](results/R935-three-separate-reference-endpoints-for-the-actual-mixed-octic-rays.md)：真三射线、小至大载、同g保F0及有向短载像证的新入口。

@@ -553,3 +553,10 @@ root已独读全文bb432646、原job142972540976在21:30:37.974的最终JSON及�
 <!-- reviewed-publication-key: r938-two-genuine-whole-time-rigid-cores-and-the-actual-transition-collars -->
 
 finalfive 5ba2b65e9ce481f0fe4492d5142c8e818ac22fce由finite_angle_restore完成唯一全文与所需依赖审查；root已读完整最终cfg非旧hash表字段及WF、查全部112绑定路径确实checkout，真joint15537467124/210295B/e1b588dc…/629445832811ns和physical.21新pair准确。旧空curvature_at_ends已改为新两物理端真正量测后baseline；两饱和中心、非零三角面积与Jac及锁标window守卫由每次初形变化后重验。每trial冻结proper刚姿，传播真初/当前全六jet，广义谱导含−λδG0；GL4与GL8、两个物理顺序的U/F/B完整保留。独宽端native tips用实际逆像和真误差回扣，整初凸包D及两O3材料锁独立重证。旧25+1maps和真7/原fee完整保，不以新表示hash作物理进展。当前只是新完整计算入口，未宣称全时g或厚度已达。
+
+
+## 2026-12-01 — H113原八次缺失谐模及三条真射线的参考初端续作
+
+<!-- reviewed-publication-key: r935-original-double-octic-missing-harmonics-and-three-true-reference-initial-rays -->
+
+五件914ecfae6abd585e270cc6d5815d6ab7cceb54d7由root完整独审，含两新脚本、cfg/WF/完整说明，三关键Data/regular inverse/GeometryEnd接口逐一核。以实际15537688429/199890B/7e4c4050…/1591161247252ns和其三异号框为来源，三个真负/正根分别冻结binaryg，没有.08/−.24比较种冒名。Geometry初侧所有V/P清零、native0移动侧无常数，故物理F0真X诱导同g；新载仅改p1/p2负载及t³/t⁴高阶修形。全初D=2max|X|的中心对称四次式、actual truncated harmonic3体矩导的k2/4/3角积分与中心化零项已独立推核；所有严格值待公开新job，有限标签time hull明确浮数。原mean W2记录已含(sigma,sigma,1)，由Mixed.quartics直接产生，故x^j组合正确，不暗假定sigma=1。缺逆只补新迫使height-even channels；pole正则解在稍大零自由ellipse解析，既有逆排所有该正则核的论证完整。四任务独立记费，不重跑原static选择或12已证逆。

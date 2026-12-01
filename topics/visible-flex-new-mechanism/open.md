@@ -82,6 +82,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [强真0后两刚芯](scripts/r938_change_the_compact_initial_shape_and_the_transition_collars_after_the_zero_joint_step.py)：五源5ba2b65e接官15537467124真实0/110/22；每候选用真F0的唯一g，全时两芯proper刚姿/零二形，严格unit窗口与非退化初三角每次实改重验。全部sixjet、两GL双序近弦/远伙伴、宽端真实逆像与整初凸包/两幅仍完整测试；新源未有科学返回。
 
+- [H113真三射线/原缺逆](results/R935-three-separate-reference-endpoints-for-the-actual-mixed-octic-rays.md)：各自真实根框的binary中心/q/g，完整物理F0=X而仅动另一腿，旧六polarized二阶场复用，0.003至.75六载各接上级三/四阶真场。整初D由中心对称四次最大界，实际binary第三体矩导有向积分给短载像证。另job在原精确矩形补K3/K4所需height-even逆，12旧even不重证；数值中点不冒精确Taylor核。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
