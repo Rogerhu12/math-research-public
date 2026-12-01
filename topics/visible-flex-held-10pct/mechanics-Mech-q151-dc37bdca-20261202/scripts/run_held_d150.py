@@ -173,10 +173,15 @@ def solve(cache, out, levels, i):
             z[:nh,:nk] += lowcoeff-oldcoeff
         initial = initial_check(shell, control, seed, c)
         history = []
-        for budget in (1600,3200,4800):
-            seed, obs = control.step(seed, np.deg2rad(deg), budget, False)
+        from held_polish import polish
+        for budget in (400,'Newton',1200,'Newton'):
+            if budget=='Newton':
+                seed, obs = polish(control,seed,np.deg2rad(deg))
+            else:
+                seed, obs = control.step(seed, np.deg2rad(deg), budget, False)
             history.append(dict(budget=budget, iterations=obs['iterations'], U=obs['U'],
-                                projectedGradientInf=obs['projectedGradientInf'], message=obs['message']))
+                                projectedGradientInf=obs['projectedGradientInf'], message=obs['message'],
+                                newton=obs.get('newton')))
             done = obs['projectedGradientInf'] <= TARGET
             row = mapped_record(shell,seed,obs,c)
             row.update(branch='forward', deg=deg, residualTargetReached=done, optimizationPasses=list(history), initialCheck=initial)

@@ -1,0 +1,97 @@
+name: q151 H150 stationary refinement dc37bdca
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/mechanics-q151-stationary-dc37bdca.yml
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/run_h150_polish.py
+permissions:
+  contents: write
+  actions: read
+jobs:
+  mechanics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [held-polish-K80, held-polish-K96]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      HELD10_GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical dependencies
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 matplotlib==3.10.8
+      - name: Recover original SHA-checked fields
+        run: python "$TASK_DIR/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
+      - name: Apply exact constrained Hessian correction and native-span audit
+        env:
+          CASE: ${{ matrix.task }}
+        run: |
+          set -euo pipefail
+          python "$TASK_DIR/scripts/run_h150_polish.py" --cache "$RUNNER_TEMP/q151-cache" --out "$RUNNER_TEMP/q151-output/$CASE" --K "${CASE##*K}"
+      - name: Preserve completed small results even on interruption
+        if: always()
+        env:
+          CASE: ${{ matrix.task }}
+        run: |
+          python - "$TASK_DIR" "$CASE" <<'PY'
+          import gzip,hashlib,json,os,shutil,sys
+          from pathlib import Path
+          task,case=sys.argv[1:]
+          src=Path(os.environ['RUNNER_TEMP'])/'q151-output'/case
+          dest=Path(task)/'results'/'runs'/str(os.environ['GITHUB_RUN_ID'])/case
+          dest.mkdir(parents=True,exist_ok=True)
+          hashes={}
+          for f in src.rglob('*'):
+            if not f.is_file():continue
+            rel=f.relative_to(src)
+            target=dest/rel
+            target.parent.mkdir(parents=True,exist_ok=True)
+            hashes[rel.as_posix()]=hashlib.sha256(f.read_bytes()).hexdigest()
+            if f.suffix in ('.json','.csv'):
+              if f.stat().st_size<1000000:shutil.copy2(f,target)
+              else:
+                packed=gzip.compress(f.read_bytes(),mtime=0)
+                if len(packed)<5000000:target.with_name(target.name+'.gz').write_bytes(packed)
+          (dest/'run.json').write_text(json.dumps(dict(run_id=os.environ['GITHUB_RUN_ID'],job=case,source_sha=os.environ['GITHUB_SHA'],hashes=hashes,note='Inspect optimizer convergence and completed case records; job completion is not convergence.'),indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-mechanics-${{ matrix.task }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/q151-output
+            ${{ runner.temp }}/q151-cache/mechanics_phase_*.npz
+          retention-days: 5
+          if-no-files-found: warn
+      - name: Commit small numerical receipts
+        if: always()
+        env:
+          CASE: ${{ matrix.task }}
+        run: |
+          git config user.name 'q151 mechanics Actions'
+          git config user.email 'q151-mechanics@users.noreply.github.com'
+          git add "$TASK_DIR/results/runs/$GITHUB_RUN_ID/$CASE"
+          git diff --cached --quiet && exit 0
+          git commit -m "q151 mechanics: $CASE numerical receipts (run $GITHUB_RUN_ID)"
+          for attempt in $(seq 1 40); do
+            git pull --rebase --no-stat origin main
+            git diff "$GITHUB_SHA" origin/main -- README.md topics/visible-flex-held-10pct/README.md
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1

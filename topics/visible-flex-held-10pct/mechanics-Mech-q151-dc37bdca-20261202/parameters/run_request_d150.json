@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "run": 46720253136,
+      "artifact": 15538386624,
+      "sha256": "39860511516c97eb2b417e5a8b0a82e2e177ae46968d3e0e6fbd7972b2a60d07"
+    }
+  ],
+  "levels": [
+    [
+      80,
+      18,
+      80,
+      192
+    ],
+    [
+      96,
+      20,
+      96,
+      224
+    ]
+  ],
+  "sourceRole": "The H150 checkpoints are warm starts only. Three source angle/level states still exceed the original stationarity threshold. Test each independent D150 state against 2e-5 and consecutive observable targets.",
+  "separateD150ReleaseRun": 46733204233
+}
