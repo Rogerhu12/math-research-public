@@ -27,3 +27,9 @@ The isolated Node 24 inverse trigonometric functions from `aa65e9f810ef44d36944f
 node -r "$S/3f95_short_waist_d2_node24_replay_preload.cjs" "$S/3f95_short_waist_d2_whole_meridian_mark_fit.cjs" "$OUT/canonical-rim" d15d78277c3980e18f72d28f51fa2220bb3fe9c5b499d6b175a98678ba48dfc2 "$OUT/new-chart.json"
 node -r "$S/3f95_short_waist_d2_node24_replay_preload.cjs" "$S/3f95_short_waist_d2_canonical_meridian_fit.cjs" "$OUT/canonical-rim" "$OUT/new-chart.json" "$OUT/new-physical.json" base
 ```
+
+## Second increment replay diagnosis
+
+The 24-span, order-9 fit has a nonzero physical ancestor. With the current physical solver, the 37 by 65 and 51 by 83 grids accepted three and five steps and produced coefficient hashes `861edfbd7287415c249d0ad377618ccf3ea586c078a416db4af0ad41cefa86fd` and `e7cda4909b1f918bc1a78233d66659a9bfc5b1bb3df3ba6066922006494f5337`. Repeating both grids against the published source tree `71618b6a2b8e57c5b8e5f87b0828215d07cc9e85` produced `5ec2de9d51e864f84aa6bffec1814879cb7a8fc57b242f0eadf0536212bf10f8` and `d8febfe95a19ea3dbfc64cacab81b338c8db473473469b4abd5114f57edebb27`. The preexisting code evaluates the ancestor radial derivative as `d * (R / length)`. The later free-equator implementation evaluates `(d * R) / length` for that same clamped subspace. This difference explains why matching the zero-ancestor solve alone does not determine the nonzero-ancestor arithmetic. It does not establish the cause of the remaining difference from the archived ee6d field.
+
+All five fine-grid steps of the 71618b6a replay selected signed Rayleigh directions. Evaluating its full 98 by 154 and 127 by 191 staggered grids gave 0.09712216615625922 and 0.09725555585360066. The archived ee6d values were 0.09712203054 and 0.09725543299. The historical coefficient SHA remains a required comparison. Neither newly replayed 609-coefficient field is used for the subsequent 9b4b proof.
