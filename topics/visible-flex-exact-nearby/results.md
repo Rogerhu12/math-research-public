@@ -432,3 +432,5 @@
 - [R255：2371个正侧原列格经完整Gram对偶接收](results/R255-original-positive-prefix-residuals-through-the-full-Gram-dual.md)：四完整pilot与本地3格，同lift归一加.007838017，各mean加.006036850；已付总.229852，leftB finite→high .178199。
 
 - [R256：新增64个负侧全列连续残差格](results/R256-sixty-four-further-full-column-negative-residual-cells.md)：13弱根格与51strict格、各128列；同lift加.002217854，已付归一.232070及leftB .179861。
+
+- [R260：完整受约束腰方程的真实自然有限秩扩大](results/R260-natural-finite-rank-columns-in-the-full-constrained-waist-square.md)：97:99自然列在全原右图之后精确提取，保q_F p约束及双反馈；量化高逆与有限border仍待。
