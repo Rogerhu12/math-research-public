@@ -80,7 +80,7 @@ def main():
     parent_mat=A.Witness.compute(o.parent)
     base_mat=A.Witness.Q(parent_mat['triangle_rms_lower'])
     grids=[Grid(base,s,physics,o.spans+(16 if i==2 else 0),o.angles+3*i,off)
-           for i,off in enumerate((0.,.5,.217))]
+           for i,off in enumerate((0,.5,.217))]
     def save(path,y):
         np.savez(path,c=physics.pack(y),spans=s.spans,ks=s.ks,eps=base.m.eps,roots=base.m.bs,
                  equator_multiplicity=3,physical=base.physical,identity=json.dumps(base.identity,sort_keys=True),

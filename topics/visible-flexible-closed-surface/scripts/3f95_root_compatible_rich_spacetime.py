@@ -89,7 +89,6 @@ def main():
     p=argparse.ArgumentParser(add_help=False,allow_abbrev=False)
     for name in ('reference','parent','overlay'):
         p.add_argument('--'+name,type=Path,required=True)
-    p.add_argument('--endpoint-observation',action='store_true')
     o,rest=p.parse_known_args()
     sys.argv=[sys.argv[0],'--shoulder',str(o.reference),'--parent',str(o.parent),*rest]
     C=module('3f95_root_complete_spacetime_curvature_contacts')
@@ -122,7 +121,7 @@ def main():
             C.scores=lambda g,c:g.contact_scores(c,original_scores)
             R.C.solve_direction=C.solve_direction
     R.emit('literal-compatible-rich-complete-source',
-        source=digest(__file__),**physical.identity,
+        driver_source=digest(__file__),**physical.identity,
         complete_parent=physical.physical,metric_claims_borrowed=False,
         all_six_charts_free=True,independent_time_coefficients=True)
     R.main()
