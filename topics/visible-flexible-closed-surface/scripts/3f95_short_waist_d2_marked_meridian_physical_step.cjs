@@ -65,7 +65,7 @@ for(const r of rows){const br=rim?rim.radial(r.q,Q,R):[];for(let i=0;!rim&&i<nr;
  for(let k=begin;k<endAngle;k++){const u=2*Math.PI*(k+ANG)/NU,x=r.q/oldQ,phi=mapper.evaluate(x,u),d=phi[0],a=phi[1],XX=d[1],XY=d[2]*oldQ,YX=a[1]/oldQ,YY=a[2],den=XX*YY-YX*XY,f=fOf(d[0]*oldQ),iv=[YY/den,-XY/(den*f),-YX/den,XX/(den*f)];
  const az=angular[k];
  const active=rim?br.map(([i,b,d,dd,parity])=>[i,b,d,dd,parity===null?az:byParity[k][parity]]):br;
- const S={j:r.j,t:r.t,q:r.q,u,iv,br:active,az};sites.push(S);let value=r.X[k-begin];for(const p of ancestors){if(openBand&&r.q>oldQ)continue;const old=positionSix(r.q,u,oldQ,p.radial_spans,p.angular_order,p.coefficients,p.inner_equator_free).flat();value=value.map((x,i)=>x+old[i]);}base.push(value);}}
+ const S={j:r.j,t:r.t,q:r.q,u,iv,br:active,az};sites.push(S);let value=r.X[k-begin];for(const p of ancestors){if(openBand&&!p.complete_meridian&&r.q>oldQ)continue;const old=positionSix(r.q,u,p.complete_meridian?Q:oldQ,p.radial_spans,p.angular_order,p.coefficients,p.inner_equator_free).flat();value=value.map((x,i)=>x+old[i]);}base.push(value);}}
 function delta(c){return sites.map(s=>{const x=new Float64Array(18);for(let [i,b,h,g,angular] of s.br)for(let z=0;z<nc;z++){const a=c[i*nc+z];if(a===0)continue;const [n,ca,cp,cpp]=(angular??s.az)[z];x[n]+=a*b*ca;x[3+n]+=a*h*ca;x[6+n]+=a*b*cp;x[9+n]+=a*g*ca;x[12+n]+=a*h*cp;x[15+n]+=a*b*cpp;}return x;});}
 function ev(X,D,al,cuts,Kcap=1/.3833){let G=0,K=0,Dm=0,flat=-1e50,at=[],kAt=[],dAt=[],gcomp=[0,0,0],bandPeak=0,bins=new Map();
  for(let i=0;i<X.length;i++){const s=sites[i],xt=X[i],y=D?xt.map((v,j)=>v+al*D[i][j]):xt;
@@ -85,14 +85,14 @@ function ev(X,D,al,cuts,Kcap=1/.3833){let G=0,K=0,Dm=0,flat=-1e50,at=[],kAt=[],d
  if(sg>0&&s.j===4&&s.t>=1/6)put('B',sg,khi,x1,x2);}
  put('D',1,di,0,0);}}
  return {G,K,D:Dm,flat,at,kAt,dAt,gcomp,bandPeak,bins};}
-function makeCuts(old,metricPeak=old.G){let rows=[];for(let type of ['G','K','D','B']){const candidates=[...old.bins.values()].filter(q=>q.type===type).sort((a,b)=>b.val-a.val).slice(0,type==='G'?120:type==='B'?24:32);
+function makeCuts(old,metricPeak=old.G){let rows=[];for(let type of ['G','K','D','B']){const candidates=[...old.bins.values()].filter(q=>q.type===type).sort((a,b)=>b.val-a.val).slice(0,type==='G'?120:extra?.fullMetric?(type==='B'?96:52):(type==='B'?24:32));
  for(const z of candidates){const {sg,val,x1,x2,s,p,v,u,a,b,cc,area,n}=z;let fac;
  const t=v.map((c,i)=>x1*c+x2*u[i]),empty=()=>[0,0,0];let rr=Array.from({length:6},empty);
  if(type==='G'){fac=1;rr[1]=mul(t,2*sg*x1);rr[2]=mul(t,2*sg*x2);}
  else if(type==='D'){fac=1;rr[0]=mul(p,2/Math.hypot(...p));}
  else{fac=type==='B'?2:extra?.curvatureWeight??.4;const k=sg*val,acc=a.map((v,i)=>x1*x1*v+2*x1*x2*b[i]+x2*x2*cc[i]),tg=sub(acc,mul(n,k)),v1=sub(mul(cross(u,tg),1/area),mul(t,2*k*x1)),u1=sub(mul(cross(tg,v),1/area),mul(t,2*k*x2));rr[1]=mul(v1,sg);rr[2]=mul(u1,sg);rr[3]=mul(n,sg*x1*x1);rr[4]=mul(n,sg*2*x1*x2);rr[5]=mul(n,sg*x2*x2);}
  let J=new Float64Array(ncoef);for(let [i,B,H,F,angular] of s.br)for(let k=0;k<nc;k++){const [axis,C,Cp,Cpp]=(angular??s.az)[k];J[i*nc+k]+=fac*(rr[0][axis]*B*C+rr[1][axis]*H*C+rr[2][axis]*B*Cp+rr[3][axis]*F*C+rr[4][axis]*H*Cp+rr[5][axis]*B*Cpp);}
- const offset=type==='G'?val:metricPeak+fac*(val-(type==='K'?kGoal:type==='D'?3.833:(faceMargin?-.008:-1e-6)));rows.push({kind:type==='B'?'K':type,b:offset,J});}}
+ const offset=type==='G'?val:metricPeak+fac*(val-(type==='K'?kGoal:type==='D'?3.833:(faceMargin?-.008:-1e-6)));rows.push({kind:type==='B'?'K':type,type,val,fac,b:offset,J});}}
  return rows;}
 const brief=({G,K,D,flat,at,kAt,dAt,gcomp,bandPeak})=>({G,K,D,flat,at,kAt,dAt,gcomp,...(openBand?{bandPeak}:{})});
 let c=existing??Array(ncoef).fill(0),co=delta(c),X=base.map((v,i)=>v.map((z,k)=>z+co[i][k])),old=ev(X,null,0,STEPS>0),hist=[brief(old)];
@@ -124,6 +124,7 @@ let c=existing??Array(ncoef).fill(0),co=delta(c),X=base.map((v,i)=>v.map((z,k)=>
    return result;
  }
 
+if(extra?.fullMetric)return extra.fullMetric({sites,X,Q,old,makeCuts,delta,solveRow:smoothRow,contacts:d=>makeCuts(ev(X,d,1,true),old.G),observe:(d,a)=>brief(ev(X,d,a,false)),ncoef,nc,nr,R,M});
 for(let it=0;it<STEPS;it++){let cuts=makeCuts(old),best=null;
  const inv=row=>row.map((v,k)=>{const j=k%nc,m=j<=M?j:j<2*M+1?j-M:j-(2*M+1);return v/(1+.015*m**4);});
  const solveRows=rieszLength>0?smoothRow:inv,normalTrials=[];
