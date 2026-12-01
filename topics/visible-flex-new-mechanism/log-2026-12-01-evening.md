@@ -270,3 +270,14 @@ terminal_bvp_cont已全文核H98原四核及祖State/target接口、cfg/WF：2ab
 论文f3c421新增最后一节，根全文核实际四次positive cutoff给C³，所有二jet控制导取同Hess/third；rational stereographic两切和方向严格正交，浮评价/端interval同公式，不能近正交冒diffeo。13原centerline+全XYZ解冻，底体一变8/6多项式即重建；ambient单独不可解除坏父自交。初端真的改变即重取整D再叠shear，不能承袭原初D；保首像支t²及原load-linear不动。
 
 cfg38a242/WFd781640根全文核三真实档15512869924/15505469314/15501995012、三SHA/各新旧费、真实parents1/4。三网和所有旧label/load/四signed partners全保，一完整有限candidate回读才接受。sharednode新事实另记：原actualjob142415035432 05:29:46.8632863Z的R938_KEYFRAME_GRAM_INTERVALS显示edge17结束和edge18起点同.9574756833395314，因此该旧峰确为node18、共享slot36，两邻17/18均已纳活动；只是只读原证，不新增科学计算。
+
+
+## 2026-12-01 — H99真5逆直接复用、560bit新面/薄条残差
+
+<!-- reviewed-publication-key: r935-reuse-the-actual-analytic-inverses-for-centered-ground-faces-and-new-strip-cubic-residuals -->
+
+根全文核H99两核a9d282/cb5929和cfgd3822/WF970ae，定点读原Solver solve/apply、Plan ground/responses/G、cubic/work以及Space/Series舍入/残差/逆/开方/at0：真正B=I−T3V+1φ的even残差，phi(a)在dyadic trial无误差；预条件子仅生成新trial，复用同(k,r,section)不授逆证，每次仍以当前真V残差乘已付全boxnorm。记录严格检原harmonic/r/proved/sourcefee/metric/b/d/secondaryfrequency13index1；读取第二schedule原有size的5条，子盒None reuse不冒新证。
+
+Data对每个真B,J都重算U/p/h/V和两参导，evenprojection范数1；real_lower以整数T_j(k/(2N))递推及Σj²|c_j|/D tile半径、全even尾e/D证明整[-1,1]正性。中心值与global或缩条γd给整face，严格异号+正性才登记primary_exists；γb未排零则unique明确false。Interval Newton商倒序/外dyadic舍入/原box相交正确；仅根已存在的实际strip上Data恢复full7spaces求两个cubiccoeff，所有旧norm不重算。
+
+WF仅下载既有15517192551/SHA29130617bf2ac56583367644ad30c9a0dbf072334a72f739d33951ddfe01abc9，原98520375401ns分列；新trial点/derivative/residual/cubic各独占记，旧接口无需新诊断门。Handoff仅缩固定旧coherent行，全部原证明/参数/费用仍在其链接，不改结论。

@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:52:52 UTC / 148cd5165b171b4d107fd05f428c535a6cf343e0**。
-私库最近实际终端 pull 为 **2026-12-01 17:52:32 UTC / e9acd35ff24673ca58616683351892ff21fdab8b**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:53:59 UTC / 7f30389cd0e24ab41f8f69a33ec38ceb06cbe236**。
+私库最近实际终端 pull 为 **2026-12-01 17:53:58 UTC / eca088e5bd94efb63830af56710938c13d61f322**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -55,7 +55,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R938强初g与整转g：分别接真实末态
 
-[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保、1328804094663ns。仅旧q7f39be47…固定几何：两端任何共同g的op误差>1e−4，真短弦非零时窗reach<.048。全q/整D/两幅/原费保原证；新真3和后续实际实体另按自身场继续。
+[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，0/24试、1328804094663ns。仅原固定q7f39be47：两端任何共同g误差>1e−4，真短弦时窗reach<.048。原全q/两幅/D/费用保证；后续新实体各自继续。
 
 [共材真7/独立h0真2](notes/2026-12-01-r938-two-updates-on-the-induced-compact-metric-before-a-candidate-tangent-factorization-failed.md) 原wide-g真7/877256162251ns/25图沿原note保。新h0=4182bbaf…，46691875209/15512519630真2后试图Cholesky失败，官留q/图/费待恢复只读；末η1.817735/κτ2.083273/球1.984017，初g匹配机器精度但κ1.658/球1.685仍败。两端真XYZ继续自由，g不改。
 
