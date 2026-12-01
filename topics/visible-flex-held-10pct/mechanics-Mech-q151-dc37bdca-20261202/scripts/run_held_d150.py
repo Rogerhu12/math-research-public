@@ -154,6 +154,8 @@ def solve(cache, out, levels, i):
     control = HeldPath(shell, phase_symmetry=True, fix_amplitude=True)
     path = out / f'D150-{tag(level)}.json'
     rec = dict(K=k, M=m, nr=nr, nt=nt, scale=c, heightMm=150*c, diameterMm=150.,
+               certifiedDiameterRangeMm=[149.995432245845,150.00456775415503],
+               diameterConvention='Nominal 150 mm at the midpoint of the R154 source diameter enclosure.',
                fixedBoth=True, fullLobe=True, widthD=.05, optimizationResidualTarget=TARGET,
                normalizedState='Saved x[2:], coeff use the H150 length scale; multiply by c for physical mm.',
                physicalOutput='Displacements and reactions converted to D150 mm and N; energies in N mm.',
