@@ -145,3 +145,14 @@ fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/tempor
 根全文核d73473note及job142833874765实际全部OCTIC_CUBIC_OPERATOR：第一schedule N48五次True、第二N70五次True；四子盒的N=None复用前已证norm，不是再做20次新逆。全盒/四子盒signed mean及traceless cubic系数都有负和正端；实际first范围约±6.977e9/±1.792e9，second约±1.939e10/±3.750e9，子traceless仍约±1.875e9，仅包络不授根或第五符号。
 
 新整盒m3 normalized增广逆已真闭，可供新γ(b,d)与相关rhs在更合适输入上使用；已付十逆不再校验成前置。原H92官15508651380和817954852940ns只恢复，其13/index1谱未重新求解。实际源1e4ed03136f8d98d9a3a499c847a063e8111482f，末98520375401ns，官15517192551/6205B/SHA29130617bf2ac56583367644ad30c9a0dbf072334a72f739d33951ddfe01abc9于17:17:16上传、17:17:19success。octic未决不能借quartic H85新全相负号，实际实体H95/H97继续。
+
+
+## 2026-12-01 — Cubic真3双幅上的整时面积根/六P/全XYZ同场
+
+<!-- reviewed-publication-key: r938-the-actual-three-update-cubic-shell-with-full-time-implicit-area-and-a-six-variable-physical-metric -->
+
+finite_angle_ultra全文核原cf8e49七件和真实3官档15514922143：q0779dd1e…/36访216试3保/806800850700ns及原23/906实际面链分层恢复。0时原系数都零，初g/F0冻结；每trial由实际终两材点重建轴/anchor、同一正规则求全timeλ，2^-32光滑norm使唯一C²参数根，第二网共享物理λ而独立读普通面积。所有position六迹及两序短弦moments由同一map传；raw Cartesian Jac只是guide，实际有限trial全重求轴/λ/位置，不冒完整隐函数Jac已用。
+
+端隐根/投影对binary端表差用真基函数直径做全域振荡，分别扣δmat/δE/内深；6P仅正面积下限与允许余量，单弦、活动谱、两序球和全部906面共同参与。degree6 Bernstein给λ端Loewner双谱只在冻结binary四控制与两有限材料格，roundoff_to_native_observers_included=false，不称全材连续证。
+
+根提醒初规则同样ε平滑，普通对普通实际偏差须含初ε和本λ ε及阻尼后的smooth residual。finite指出多面体表省共同translation仅能模平移；最后365d80 entry相对61de仅新gauge/permitted_use字段、ordinary总误差说明及title改23→3，根完整LCS差分逐项核；其他四核字节不变，cfg/WF只同步绑定。世界坐标点盒必须绝对anchor，此表限制用于translation-invariant convex-hull/radius/width/depth比较；两幅判定本身原已有效。最终6f1af3七件实际求解，不加旧诊断门。
