@@ -79,8 +79,40 @@
       "blob": "c6031df6880fe4575e9ee4410f64574cefeb9601",
       "message": "Detect a primitive order-p-squared elliptic Cassels-Tate plane on the same neutral field",
       "summary": "同一真实Γ_x/Γ_y的CT阶恰p²；全strict负群在整个usual负Sha中为非退直和因子。proper共同负两线的每个非零类在整个usual Sha(N)都不能p²可除。",
-      "log": "根与arith各独核原wt2 μ、wt6 ν、wt4 Γ的实际系数注入自然性；真even q₂满足xq=ℓ,yq0，两个整关系qΓ_x=ν、qμ=pΓ_y。旧primitive strict辛对在S[p]/pS给νμ配对单位，自伴q₂推出p〈ΓxΓy〉≠0；以原order-p² dual排整个usual中的p²除，不只strict子群。",
+      "log": "根与arith各独核原wt2 μ、wt6 ν、wt4 Γ的实际系数注入自然性；真even q₂满足xq=ℓ,yq0，两个整关系qΓ_x=ν、qμ=pΓ_y。旧primitive strict辛对在S[p]/pS给νμ配对单位，自伴q₂推出p〈ΓxΓy〉≠0；以原order-p² dual排整个usual中的p²除，不只strict子群。 本项先在既有逐字H归档之后移除主H中重复旧档链接，完整链由本项归档保留，保持H严格小于10000B。",
       "handoff_replace": [
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-simultaneous-two-margin-local-norms-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-full-integrated-neutral-point-lattice-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-one-integral-elliptic-order-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-integral-order-usual-exponent-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-whole-mixed-sha-two-horizontal-slots-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-entire-neutral-strict-usual-kernel-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-opposite-two-axis-positive-traces-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-complete-strict-negative-p-squared-group-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
+          "new": ""
+        },
         {
           "old": "原bad未排除。",
           "new": "原bad未排除。[真p²辛平面](results/R1084-a-primitive-order-p-squared-elliptic-cassels-tate-plane-from-the-two-strict-roots.md)进一步给proper共同负平面每非零类在整个usual Sha(N)不可p²除；需找同N的完整原source迫再除。三元新支持图与精确positive odd-differences仍在审核，不能当闭合。"
