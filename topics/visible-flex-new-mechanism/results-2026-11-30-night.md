@@ -546,3 +546,5 @@
 - R940B1 [两独立完整物理端及同原g求解六源](scripts/r940b_change_both_entire_spatial_endpoints_on_the_frozen_registered_B11_material.py)。
 
 - R938 [拼接曲面再四次真实有限空间变化](notes/2026-12-01-r938-four-new-finite-spatial-updates-of-the-joined-closed-sphere.md)：当前三峰、谱与两独立端幅。
+
+- R938 [真九步螺旋上的40个整线提案](notes/2026-12-01-r938-forty-full-line-proposals-on-the-retained-nine-change-helical-material.md)：零新增与完整父的独立实费。
