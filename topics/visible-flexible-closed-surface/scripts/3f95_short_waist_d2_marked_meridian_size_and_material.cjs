@@ -92,6 +92,10 @@ function normalized(field) {
  for(const axis of edge)for(let k=0;k<=40;k++){
    if(k%2)axis[1][k]=zero;else{axis[0][k]=zero;axis[2][k]=div(scale(-400,axis[1][k]),391);}
  }
+ if(charts[2].knots.at(-1)===1){
+   const end=charts[2].rows.at(-1);
+   end[2][1][0]=div(c(391),160);end[2][2][0]=c(2.5);
+ }
  return charts;
 }
 function controlsRadius(c,R,M) {
@@ -261,8 +265,7 @@ function radialTerms(group,x) {
  return terms;
 }
 function nodeControls(groups,ref){
- const x=normalizedQ(ref);
- return groups.map(g=>({M:g.M,rows:radialTerms(g,x)}));
+ return groups.map(g=>({M:g.M,rows:radialTerms(g,normalizedQ({...ref,Q:g.normalizationRange??ref.Q}))}));
 }
 function positionControls(groups,angle,trigs) {
  const p=[zero,zero,zero],n=trigs.length;
@@ -275,8 +278,9 @@ function positionControls(groups,angle,trigs) {
  return p;
 }
 function extraSecond(groups,ref) {
- const x=normalizedQ(ref),lo=ref.Q[0],s1=up(ref.w[1]/lo),s2=up(abs(ref.wt)/lo),tt=[0,0,0],uu=[0,0,0];
- for(const group of groups){const {R,M}=group;
+ const tt=[0,0,0],uu=[0,0,0];
+ for(const group of groups){const {R,M}=group,Q=group.normalizationRange??ref.Q;
+   const x=normalizedQ({...ref,Q}),s1=up(ref.w[1]/Q[0]),s2=up(abs(ref.wt)/Q[0]);
    const btt=ua(um(2,um(um(R,R),um(s1,s1))),um(up(2/3),um(R,s2)));
    for(const {b,co} of radialTerms(group,x)){
      let pos=0;

@@ -6,7 +6,7 @@ const I=require('./3f95_short_waist_d2_marked_meridian_size_and_material.cjs').i
 const Ref=require('./3f95_short_waist_d2_complete_meridian_reference.cjs');
 const {c,sub,abs,up,down,ua,um,norm,sqrtLo,sqrtUp}=I;
 function allowance(o,eps){
- const cells=o.ref.cells.flat(),Q=Ref.asNumber(o.ref.Q),{R,M,c:xs,length}=o.chart;
+ const cells=o.ref.cells.flat(),Q=o.chart.normalizationRange??Ref.asNumber(o.ref.Q),{R,M,c:xs,length}=o.chart;
  if(xs.length!==(R-3)*(2*M+1)||!(length>1))throw Error('unexpected clamped material spline');
  const fmin=sqrtLo(Math.min(...cells.map(x=>Ref.asNumber(x.g)[0])));
  const fmax=sqrtUp(Math.max(...cells.map(x=>Ref.asNumber(x.g)[1])));

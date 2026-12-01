@@ -93,7 +93,7 @@ function basis(v){
  const h=up(Math.max(x-v[0],v[1]-x));return [basisBox(v),enlarge(d,um(2,h)),enlarge(dd,um(3,h))];
 }
 function groupCoefficients(group,ref,registration){
- const {R,M,c:co}=group,Q=ref.Q,x=normalizedQ(ref),stride=registration?2*M+1:3*M+2,
+ const {R,M,c:co}=group,Q=group.normalizationRange??ref.Q,x=normalizedQ({...ref,Q}),stride=registration?2*M+1:3*M+2,
    count=registration?2:3,out=Array.from({length:count},()=>Array.from({length:3},()=>Array(M+1).fill(zero)));
  const free=group.inner_equator_free===true, rows=free?R-1:R-3;
  if((free&&registration)||co.length!==rows*stride)throw Error('unknown physical or material B-spline layout');

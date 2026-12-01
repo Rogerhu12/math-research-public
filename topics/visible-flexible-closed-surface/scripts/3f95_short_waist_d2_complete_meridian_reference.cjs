@@ -69,11 +69,11 @@ function metric(j,x,early,P,average){
  const w=sqrt(e),wt=div(times(outer?1:-1,er),w),gt=times(outer?2:-2,gr);
  return {w,wt,g,gt,gqq:div(sub(times(2,grr),div(mul(gt,wt),w)),sqr(w))};
 }
-function table(end,steps=2048,correlated=false,pointwise=false,retain=null){
- if(!(end>.5&&end<=.56&&Number.isSafeInteger(steps)&&steps>=64))throw Error('unsupported meridian domain or panel count');
+function table(end,steps=2048,correlated=false,pointwise=false){
+ if(!(end>.5&&(end<=.56||end===1)&&Number.isSafeInteger(steps)&&steps>=64))throw Error('unsupported meridian domain or panel count');
  const result=[[],[],[]];let q=zero,P=one,B=one,fl=zero;
  for(const [j,l,r,first] of [[3,zero,sub(one,d),false],[3,sub(one,d),one,true],
-     [4,zero,F(1,6),true],[4,F(1,6),one,false],[5,zero,d,true],[5,d,binary(end),false]]){
+     [4,zero,F(1,6),true],[4,F(1,6),one,false],[5,zero,d,true],...(end===1?[[5,d,binary(.5564285714285715),false],[5,binary(.5564285714285715),one,false]]:[[5,d,binary(end),false]])]){
    let a=l;
    for(let i=1;i<=steps;i++){
      const b=add(l,mul(F(i,steps),sub(r,l))),x=hull(a,b),h=sub(b,a);
@@ -81,13 +81,26 @@ function table(end,steps=2048,correlated=false,pointwise=false,retain=null){
      const oldP=P,oldB=B;
      if(j===5){
        const ar=parts(x,first).A,fr=parts(b,first).F,lambda=div(fl,fr);
-       if(ar[0]<0n||h[0]<=0n||lambda[1]>=S)throw Error('uncertified Volterra panel');
+       if(h[0]<=0n||lambda[1]>=S)throw Error('uncertified Volterra panel');
+       if(ar[0]<0n || (end===1 && l[0]>=binary(.5564285714285715)[0])){
+         const abs=(z)=>z[1]>-z[0]?z[1]:-z[0],peak=abs(P)>abs(B)?abs(P):abs(B);
+         const loss=mul(h,[0n,abs(ar)]);
+         if(loss[1]>=S)throw Error('step too long for signed Volterra transport');
+         const limit=div([0n,peak],sub(one,loss))[1],part=[0n,h[1]];
+         PS=add(P,mul(part,mul(ar,[-limit,limit])));
+         BS=hull(B,add(mul(lambda,B),mul(sub(one,lambda),PS)));
+         PS=add(P,mul(part,mul(ar,BS)));
+         const rightP=add(P,mul(h,mul(ar,BS)));
+         B=add(mul(lambda,B),mul(sub(one,lambda),PS));
+         P=rightP;fl=fr;
+       }else{
        const provisional=div(P,sub(one,mul(h,ar))),
          upper=add(mul(lambda,B),mul(sub(one,lambda),provisional));
        const next=add(P,mul(h,mul(ar,hull(B,upper))));
        BS=hull(B,upper);PS=hull(P,next);
        B=add(mul(lambda,B),mul(sub(one,lambda),hull(P,next)));
        P=next;fl=fr;
+       }
      }
      const m=metric(j,x,first,PS,BS);let increment=mul(h,m.w);
      if(correlated){
@@ -100,7 +113,7 @@ function table(end,steps=2048,correlated=false,pointwise=false,retain=null){
        if(increment[0]>increment[1])throw Error('disjoint arclength enclosures');
      }
      const qn=add(q,increment);
-     if(!retain||retain(j,x))result[j-3].push({x,h,a,q,qn,...m,...(pointwise?{first,PS,BS}:{})});q=qn;a=b;
+     result[j-3].push({x,h,a,q,qn,...m,...(pointwise?{first,PS,BS}:{})});q=qn;a=b;
    }
  }
  return {cells:result,Q:q,correlated,pointwise};
