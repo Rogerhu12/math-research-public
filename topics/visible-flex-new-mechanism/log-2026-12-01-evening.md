@@ -214,3 +214,12 @@ finite_angle_ultra独立全文核e2c97四件与原sample/EdgeData/MarkedField/re
 原两条真极值同geo.9574756833395314，旧actual active=[12,16,17,18]。新入口对四类实际峰的bracket(e)无条件纳e−1/e/e+1，bracket side=right；任内部该结两侧都活动且共享C自由。原stdout未印nodes数组，不捏造具体node17/18编号；下一真实状态打印slots。只有整个activated并集外边界共享点固定，内部连接自由。root读新core确认weights和同一global table两侧取法，raw/base旧coeffcache不偷换。
 
 材料二jet与G4/G8每条原实际短段同一新B，双序分别含整积分列；原G³切分母增(1+h²)²、Gram正分母68次两谱伴随只管固定binary被选材迹，原coarse剩余上界保。LP中一共享slot的导按真实h权合进所有邻边，有限步全实体再读。真实末端锁定意味着它原有约.987的Gram峰是本支的下限，下一自然返回与Cubic真末端真实混合/保弦面积/P等一起释放端位形，不能宣内部解锁即可完成。
+
+
+## 2026-12-01 — H89宽四步旋转词实际0及原七支真末费
+
+<!-- reviewed-publication-key: r940b-the-actual-rotation-word-zero-and-the-original-seven-family-closing-fee -->
+
+根全文核a9e11cda与实际job142831728210，17:26:33 ACTUAL_ROTATION_WORD_POSITIONS为0、6.664840563616172、6.664840563616172、836479137100。官15515284062/1156425B/SHAe18d861d7f89516f3b27bd40df8a62da921334d0efcb0f7ad07e04a05f817113成功上传，headbd19469dab3c39bfad680ca8cf4eefe4645ba89a。原material889aa8ff的record3四真空间更新、双腿/全部旧标签沿源接，真实candidate仍全XYZ，不用不选当类别不可能。
+
+真实ARCHIVED_SEVEN_BRANCH_EXCLUSIVE_NS=2745663715883，先前最后print2745663601053不是closing；旧shared/source实值一致，新旧费用分列。本轮最终stdout只给combined objective及选择数，没有个别Gram/κ/球/两O3数，note明确该限制。此后改变输入，避免重跑同一word。
