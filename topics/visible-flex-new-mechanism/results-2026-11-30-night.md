@@ -45,3 +45,5 @@
 - [圆形螺旋筒不能只靠轴相解开](results/R938-an-axial-phase-alone-cannot-unwind-the-circular-helical-cylinder.md)：任何轴相的定量η>1.6，限定类以外的中心/截面真实空间自由继续。
 
 - [固定圆弧度量的双环真实无反转](results/R935-no-reversal-in-the-two-tested-material-annuli-of-the-rounded-profile.md)：两极三细化层已测窗口未排f2ee，保留完整来源与有限模型范围。
+
+- [旋转材料微分的整球真位置与全连续误差](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)：C² Hodge恢复、常数1的一二导核界、全Gram/曲率/两号法球充分条件、单纬curl定量障碍。

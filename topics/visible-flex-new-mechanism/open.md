@@ -66,6 +66,8 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 [二次空间出发](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)与闭球H/全位置/全材料登记已经实际续算，最新origin_0/accepted_1两父见HANDOFF。全材料登记/真位置导均0后，正框实返1/0，原q/P整段保留，接联合弦方向与严格幅上包；旧真实材料与坏对保留，不重付旧样本。现用[非仿射场与时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)，F0固定、三Gram/双谱/两序球/两手性材料幅同一个实体。三次Bernstein只包已观测空间标签的全时间，真正全空间、幅≥.3D及δE>0仍须补齐；新增208×21不能代连续证。五标文§5给联合设计≤28点的全域刚距/平方弦差界；真实空间基的全材/全时幅上界已有§5公式，数值使用须有向包围全部常数；不等待它才作物理续算。
 
 
+闭旋转微分的整球Hodge恢复及曲率/双球充分条件已完整证明；仍需在真实同g的全二维R场上得到足够小的强curl与足够材料幅，有限弱解不授连续界。见[完整位置与误差](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)。
+
 ## 4. R940C：真十九步的完整自由盘与物理修形
 
 固定宽帽/收腰材料：L6.5、D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²，H半径1.13。原 [精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)有 reach≥1.08、D<10.8、宏动0，不能代实际动族。
