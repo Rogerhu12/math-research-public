@@ -1,0 +1,25 @@
+# A primitive order-p² elliptic Cassels–Tate plane from the two genuine strict roots
+
+**已证明（同一四标签加强选素及普通负号完整严格群的前提下）。** Over the true neutral plane $N$ the strict negative order-$p^2$ roots carry an elliptic Cassels--Tate pairing of exact order $p^2$. The entire negative strict subgroup found in [the full strict negative calculation](R1084-the-complete-strict-negative-ordinary-group-on-the-neutral-plane.md) is a nondegenerate direct summand of the negative ordinary Sha. We give a proof using the signed actions of the original label group with no assumption on a relative restriction kernel over a proper field.
+
+Keep the common integral graph at the actual finite depths of that calculation. Put $W_i$ for the four graded components of $W=\mathbf Z_p[[x,y]]/(H_2,F_3)$ of ranks $(1,2,2,1)$, and $\ell$ for its primitive cubic socle. In the first integral homology of $(p x,p y,\ell)$ choose the following explicit torsion classes. The weight-two elementary class is $\mu=(-y,x,0)$, and the weight-six elementary class is $\nu=(0,0,\ell)$. In weight four let $\Gamma_v=(0,0,v)$ for $v\in W_1$; in particular take $\Gamma_x,\Gamma_y$. The relations in weights two, four and six show directly that these generate, in the negative sign, respectively $k$, $(\mathbf Z/p^2)^2$ and $k$. All symbols in this paragraph henceforth denote their genuine elliptic WC images, choosing the weight-four coordinates at level two and including a weight-two or weight-six order-$p$ class to that level by the original coefficient injection. The compatible connecting map and comparison with all negative point classes in the cited theorem show that this dictionary respects every even augmentation operator. No positive point denominator is needed for what follows.
+
+For an integral quadratic $q$ in the odd coordinates, its image $q\in W_2$ gives the two exact actions
+$$
+ q\Gamma_v=[qv/\ell]\,\nu,\qquad
+ q\mu=p\,\Gamma_{-x[yq/\ell]+y[xq/\ell]} .
+$$
+The brackets denote the scalar in the free line $W_3$. For the first equality multiply the displayed representative in the third slot directly. For the second multiply $(-y,x,0)$ by $q$; in weight four the two columns $(-\ell,0,p x),(0,-\ell,p y)$ identify its two first-slot socle coordinates with their respective $p x,p y$ in the third slot. This gives precisely the asserted formula with the indicated orientation. Both actions are taken on this *same* weight-four homology; in particular the expression $p\Gamma$ is the true $p$ multiple in ordinary Sha.
+
+Write $\mathcal S$ for this strict negative subgroup of $\Sha(E/N)$ at depth at least two. Its order-$p$ subgroup has basis $\mu,\nu,p\Gamma_x,p\Gamma_y$, and $p\mathcal S$ is orthogonal to all of $\mathcal S[p]$ under the elliptic pairing by bilinearity. The previously obtained [strict negative symplectic plane](R1084-strict-negative-symplectic-plane-of-ordinary-elliptic-classes-new-at-the-neutral-plane.md) has nonzero order-$p$ pairing in this very subgroup. Its two generators have compatible true strict residual lifts so both belong to $\mathcal S[p]$ via coefficient inclusion. Thus the induced alternating pairing on the two-dimensional quotient $\mathcal S[p]/p\mathcal S$ is nonzero, hence perfect. In particular $\langle\nu,\mu\rangle_N\ne0$ because the two explicit elementary generators give a basis of this quotient.
+
+Choose $q\in W_2$ with $xq=\ell$ and $yq=0$. Such an integral choice exists by the perfect multiplication $W_1\otimes W_2\to W_3$, and it is represented by a genuine homogeneous quadratic in the two odd group operators. It is self-adjoint for the elliptic Cassels--Tate action: each group element transports to its inverse on the other variable and both odd coordinates change sign under inversion. Thus
+$$
+ p\langle\Gamma_x,\Gamma_y\rangle_N
+   =\langle\Gamma_x,q\mu\rangle_N
+   =\langle q\Gamma_x,\mu\rangle_N
+   =\langle\nu,\mu\rangle_N\ne0 .
+$$
+It follows that $\Gamma_x,\Gamma_y$ themselves give a primitive order-$p^2$ symplectic plane in ordinary elliptic Sha. In particular neither of $p\Gamma_x,p\Gamma_y$ is divisible by $p^2$ anywhere in $\Sha(E/N)$: pairing such a $p^2$-divisible element with the other order-$p^2$ root would give zero. More generally this excludes $p^2$-divisibility for any nonzero combination in their common order-$p$ subspace.
+
+For completeness the restriction of the elliptic pairing to all of $\mathcal S$ is nondegenerate. If a radical element had order $p^2$, its nonzero $p$ multiple in the plane $p\mathcal S$ would pair nontrivially with one of $\Gamma_x,\Gamma_y$, just proved. If the radical element has order $p$, pairing against $\mu,\nu$ first places it in $p\mathcal S$, and the same root test gives zero only for the zero element. The finite pairing is therefore perfect on $\mathcal S$. The map from the entire negative ordinary Sha to $\mathcal S^\vee$ has a section through $\mathcal S$ by this perfectness, so its orthogonal complement gives the asserted internal direct sum. This conclusion uses the true Cassels--Tate pairing on $E/N$ and makes no assertion that this direct summand descends to the original rational elliptic curve.

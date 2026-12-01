@@ -209,3 +209,5 @@
 已证明：真实full node functionals给两正strict类，其两partial cores为(+X,−X)；加真Div同向两类与mixed正两类恰六维。它们在B∨的真实像独立并辛对偶于mixed正像，四维有限非退商与两维Div radical均确定。 [完整证明](results/R1084-two-strict-positive-classes-with-opposite-traces-on-the-two-cyclic-axes.md)。
 
 已证明：同一预定深度的全old-strict负usual群为k²⊕(Z/p²)²，I⁴杀之。两个p²真根的p倍就是所有proper共同负平面；每cyclic H满足N_HΓ=pΓ。所有结论在原E/N，主bad尚未排除。 [完整证明](results/R1084-the-complete-strict-negative-ordinary-group-on-the-neutral-plane.md)。
+
+已证明：同一真实Γ_x/Γ_y的CT阶恰p²；全strict负群在整个usual负Sha中为非退直和因子。proper共同负两线的每个非零类在整个usual Sha(N)都不能p²可除。 [完整证明](results/R1084-a-primitive-order-p-squared-elliptic-cassels-tate-plane-from-the-two-strict-roots.md)。
