@@ -1,106 +1,68 @@
 {
-  "number": 4325,
-  "message": "ISP prove whole double actual N-self zero exclusion and genuine X units on each single-self face",
-  "publication_sequence": [
-    4325,
-    4326,
-    4327
-  ],
+  "number": 4328,
+  "message": "ISP 全strict两个块差的普通两次长除与全部规范位置恢复",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4325整个J_X双N自项共同零已普通闭（唯一八父gcd1），两n只共同单位；各单n零面X真逆，九父D(qX)即D(q)。4320整q0已唯一触发；严格全p0四父成功原回返紧接。原33接口未完、其余Xi/严格同点余式续，ISP未解。"
+      "- 外均值5：4328全strict两差普通恢复全部查询/Gram/位置/χ，未称差参数有限；单N九父FIRST到185核后canonical失败，全675列/模/目标尾冻结。整q0实member接原；一般311 p0真33接口续，ISP未解。"
     ],
     [
       "- **执行环境：**",
-      "- **执行环境：** 本机22:36仍无环境，退避续推；4321–24实推终a8b8ab0b…/22:58:11，末真pull/readf4cfcf8b…两规未变。私库22:41:23真pull/read04115c9a…、队列准确，下期限23:41:23 stable负责。新双N与严格全p0均真成功不播；q0 helper125fb782…已唯一触发。"
+      "- **执行环境：** 本机23:06无环境，23:20临时runtime重置后按Git pins恢复/无重播。API23:12限额已23:22恢复。私23:23:24真pull/read5488cd39…两规/队列准确，下限12-02 00:23:24 stable负责。单N真7.374s canonical失败全尾冻结；整q0已实成功。"
     ]
   ],
   "openLines": [
     [
-      "**4323原unit311",
-      "**4325原unit311整个J_X双真实N自项共同零已普通闭，各单自项零面X真逆；一般J_X仍开。** [完整八父原1与范围](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-double-N-self-zero-ordinary-exclusion-and-single-self-X-units.md)及[唯一实回执](notes/2026-12-01-unit311-double-N-self-eight-FIRST-complete-return-8542.json)：run46763842963/job143059172858，0.067097995s/0/RSS19196，全部八前缀gcd/原分母/四阶段186核，最终gcd度0、目标S0=1、证39583B仅/tmp/hash。十已付支持和全部odd/Gram/尺度返回给(nB,nC)共同单位；X=ΛB⁻¹nB+ΛC⁻¹nC+原费使单nC零的nB/X、单nB零的nC/X各真逆，整X零面两个n也各单位，未在全图单付两n。[4323九父QQ[t]模](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-single-N-self-zero-qX-open-nine-ordinary-parents-univariate-module-complete-support-power.md)因此在单n面D(q)适用，完整九×3d列、rho+b固定幂和W0一次正费保；实现尚未登记。4320整个q0八父已唯一触发，[完整输入](notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-input-proof-8542.md)，纯72/144不预报终端。4302两单半已闭/各头逆，全Xi恢复图保；原P16/N11/五mean/Gram/onceδ/全部scale同点，p0/m0另行，所有旧成功/冻结尾不播。"
+      "**4324严格sum2",
+      "**4328严格sum2全图由两块差恢复全部规范位置、Gram与χ；差参数相容仍开。** [两次普通长除](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md)以P=3QΔ/2+F+χk³的真十次头给六商/十余；四点评价与九次鸽巢付k³系数共同单位，恢复χ不反单头。原self给Gram，全原j真逆后第二次五次长除保H全部11行/五尾并恢复共同平移、四W/Γ/位置。保四RNC、自项/均值、leading、实际支持与独立尺度。忠实平坦δ²=cd/ab的两五次顺序长除保共根重费，不用CRT。原(a1,k2,k3)共同单位、a1零三参数96/24及厚层保4324全文，D(p)四参数24/72及原28+scale仍同点；未称两差有限或整图为空。"
+    ],
+    [
+      "**4327原unit311",
+      "**4327原unit311单N九父FIRST已实际失败，全原模与目标后尾冻结；整Xi仍开。** [完整小回执](notes/2026-12-01-unit311-single-N-qX-nine-module-FIRST-canonical-order-failure-8542.json)：run46769265692/job143078168177/helper50d09bc8…，7.373958218s/数学0但外1/RSS224448/stdout791；四phase至185checks，九raw度7/10/27/27/19/23/17/17/14，S30、R38/纯25/ambient75/purePower2/slope1；FAILED canonical v order，完整675原列/rho+b/幂边/终端未到，不能补除法、重排、加时或重跑。已登记源17148c07…不改。双N已普通闭使单n上X真逆；整q0八父已实member待原1刊。后续换先前独立全Xi八真实父/两首尾图，原P16/N11/五mean/Gram/onceδ/scale同点全保，p0/m0另行。"
     ]
   ],
-  "indexEntry": "- **4325. 已证明：整Xi图的双真实N自项零普通排除及各单自项面的X单位。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-double-N-self-zero-ordinary-exclusion-and-single-self-X-units.md)依唯一新八父gcd1全原返回；整图只有两n共同单位，每个单n零面和X零面的准确个别逆分别给出，全部厚度/原尺度保。",
+  "indexEntry": "- **4328. 已证明：全strict两个块差的普通两次长除与全部规范位置恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md)。",
   "logLines": [
-    "4325唯一双N run46763842963/job143059172858/attempt1、helper540d815d…；真pull22:54:23.756640→24.953312读fa2c6b6c…两规未变；数学22:54:24.988662→25.055740，0.06709799500001168s/0/RSS19196KiB/stdout999/stderr0，1564B stdin一次闭。小回执b1ac9ad8…/8322B/SHAa3007aaa…；原六pin全部吻合。",
-    "全部八raw度10,12,16,9,13,7,6,7，十支持积度44；四阶段累计46/151/184/186核，八前缀extgcd及全原行整商、最终原八普通cofactor全返。gcdDegree0、remainder−1、targetExponent0，完整member。临时证39583B/SHA1dee9d1067a7404fae32de291d603f4f296a96002fe76bd82a3168c79fc58374，仅/tmp，禁止下载/重构/播。",
-    "新原证明0753c469…/7321B/142/SHA2edff11f…根全文核：两self与两半头付B=C=f，原N0/P0/N2/Xi恢复十真支持和有序二次，实际六节点系数合P2/weighted八原父返1；完整D/F/三次/平方/onceδ全费保。Lambda实际单位及E0给X=ΛB⁻¹nB+ΛC⁻¹nC+原费，只在单n零面或X零面得准确各逆。",
-    "整q0新八父已唯一触发helper125fb782…，不预报。单N九父新静稿六件已根全文读，未运行/注册，原D(qX)在单n面现等D(q)。容量仅去六份已有自身metadata的行首缩进，旧blob/标识锁定，值与非缩进字节全同；不复核/执行旧数学，原撤回与冻结状态不变。"
+    "4328正文09127eb4…/10454B/113/SHA919f43c8…根全文静核，0执行。真实P=3QΔ/2+F+χk³，十次Q头仅原权付；六商/十余全保，四点评价+九次鸽巢给k³系数共同单位，χ不反未知单头。",
+    "self与两差给G，已付全j使第二五次除法保十一H/五尾。四W/Γ/位置、RNC/mean/leading/尺度完整普通返；两五次顺序除法含共根，无CRT。仅唯一恢复，未称位置参数有限。",
+    "同时登记单N唯一失败：run46769265692/job143078168177/helper50d09bc8…；真pull23:23:45.420572→.646186读aa89be42…两规未变。数学7.373958218s/exit0但外拒/RSS224448/stdout791，四phase35/125/148/185后FAILED canonical v order；九raw度7,10,27,27,19,23,17,17,14、S30、R38/纯25/ambient75/purePower2/slope1。未完成675列/模/幂目标，全尾冻结不补跑。小回执dc3c5b07…/5573B/SHAb4d25f87…。",
+    "私23:10原150秒pull超时不报成功；恢复run46769257625/job143078140517于23:23:24.642468实际pull/read5488cd39…，两规/唯一QUEUE准确，下一00:23:24，stable独占。回执20c4a91f…/2085B/SHAa74794b8…。容量只删既有4637fb05…JSON行首空白，全部值及非缩进字符不变，不执行数学。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-double-N-self-zero-ordinary-exclusion-and-single-self-X-units.md",
-      "blob": "0753c46926e1e723161981aab9cdceeebe087f3e",
-      "sha256": "2edff11f22f6d853f35b2d9c3f25bf9380d5497c7f13a9fb0a27659b25c23825"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md",
+      "blob": "09127eb49b6d699f6a581fca6320ef7e5f7e5381",
+      "sha256": "919f43c8ce120e45e5d2fdef619a2bd5475f3c4e64e395adb3f1154dd7cd3e29"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-FIRST-complete-return-8542.json",
-      "blob": "b1ac9ad817fcf5f968db3e08d3191388876f14d2",
-      "sha256": "a3007aaa07982f9d3f9f26c2be2370f01fe5a193fb75a49c93a3a3f2f47bae23"
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-N-qX-nine-module-FIRST-canonical-order-failure-8542.json",
+      "blob": "dc3c5b07ccfac6a0501c743918c0242516bd4515",
+      "sha256": "b4d25f8736dc4a730571cdecfc07de300cda261897ebb9af702101320364fcc1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-pull-2323-recovery-receipt-8542.json",
+      "blob": "20c4a91f5c701c7527c92f38a2fc288ec09bde65",
+      "sha256": "a74794b8ec95e4a0671c8ca5aab60c3f3e8bac0d56c9b1a23bfbbc63a1948d5f"
     }
+  ],
+  "publication_sequence": [
+    4328,
+    4329,
+    4330,
+    4331,
+    4332
   ],
   "compactJsonIndent": [
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-W-D27-unfinished-isolated-actual-return-receipt-8542.json",
-      "blob": "f60a5999f382104e54c87d54470b5d3fb9877051",
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-Q1minusU-CRT-complete-degree-checkpoint-8542.json",
+      "blob": "4637fb056d48f8532d8f9b6efb080fde9fbb2203",
       "identity": {
-        "schema": "isp-actual-D27-F782-isolated-returns-and-precise-negative-boundaries-v1",
-        "session": "Astra-ISP-8542378f-20261127",
-        "run": 46006860649,
-        "job": 140532097809
-      }
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-equal-singleton-entire-JQ-zero-original-exclusion-receipt-8542.json",
-      "blob": "6cd96dae7a4faf4a9401afce29f8d849ffb6d8a2",
-      "identity": {
-        "schema": "isp-entire-equal-singleton-JQ-original-exclusion-v1",
-        "session": "Astra-ISP-8542378f-20261127",
-        "ordinaryISPClaim": false
-      }
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-alpha-zero-C3-physical-first-actual-8542-metadata.json",
-      "blob": "ea5245e549f7dd2c14c68cb35dbf56b3b1ddc69e",
-      "identity": {
-        "session": "Astra-ISP-8542378f-20261127",
-        "registeredConclusion": 3918,
-        "actualConclusion": 3922,
-        "runId": 46345462013,
-        "jobId": 141606594358
-      }
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-equal-singleton-global-compact-original-three-column-cofactors-receipt-8542.json",
-      "blob": "2ddf9ac6f877a36aa19379cd2d7baefe61eaa741",
-      "identity": {
-        "schema": "isp-equal-singleton-full-compact-original-three-column-return-v1",
-        "session": "Astra-ISP-8542378f-20261127",
-        "run": 46023475765,
-        "job": 140588775738
-      }
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-equal-singleton-Q1u-complete-lambda-cover-receipt-8542.json",
-      "blob": "a122286d20cc0339a570e70e7d6f4f34cf479aaa",
-      "identity": {
-        "schema": "isp-equal-singleton-Q1u-whole-lambda-32-cover-v1",
-        "session": "Astra-ISP-8542378f-20261127"
-      }
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-h-zero-C52-whole-fields-first-actual-8542-metadata.json",
-      "blob": "08bee7f59b94fbc471d6c7df3d809b218c8e63b0",
-      "identity": {
-        "session": "Astra-ISP-8542378f-20261127",
-        "conclusionNumber": 3951,
-        "actionsRunId": "46357273915",
-        "actionsJobId": "141644188264",
-        "actionsRunAttempt": 1
+        "certificateType": "strict_integer_height_and_distinct_prime_zero_coefficients",
+        "integerInputSHA256": "9947f70fdbf02c61f8deb427337f1e6038e6d531eb6291d81c4ac787ceea8ff9",
+        "degreeTarget": 2265
       }
     }
   ],
-  "compactJsonReceipt": "topics/invariant-subspace-problem/notes/2026-12-01-metadata-indent-capacity-4325-8542.json"
+  "compactJsonReceipt": "topics/invariant-subspace-problem/notes/2026-12-01-metadata-indent-capacity-4328-8542.json",
+  "capacityReport": true
 }

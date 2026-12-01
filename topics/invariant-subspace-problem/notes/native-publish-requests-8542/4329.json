@@ -1,0 +1,30 @@
+{
+  "number": 4329,
+  "message": "ISP 原P与有序二节点矩的全位置恢复，含u=1与幂零厚度",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4329严格四点仅原P/两差/RNC已恢复全部有序位置/Gram/χ，含u=1与nil；原11H/四mean/尺度仍同点。单N新失败全尾冻结，整q0实member回原；一般311 p0原33接口续，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4328严格sum2",
+      "**4329严格sum2仅两块差、RNC/leading与原P已恢复全部有序位置/Gram/χ；全H/mean仍须同点。** [P-only与二节点矩](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-ordered-two-node-moments-and-P-only-recovery.md)用H=−ΓpΓqgap²及判别式的原逆；第二块Uc+Ud真逆恢复两有序点，第一块即使u=1仍由P六高行给总列、(m,B,e2..5)的真2H行列式给gap/A/四余，不反u−1。保gap²、四RNC/全部leading/跨块gaps，P低十行沿[4328长除](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md)恢复χ。此模型不先用十一H或四mean，全部原11H/四mean/scale继续。原全j/(a1,k2,k3)与a1零96/24厚层及D(p)四参数24/72保4321–24全文；整个p0已闭，未证两差有限。"
+    ]
+  ],
+  "indexEntry": "- **4329. 已证明：原P与有序二节点矩的全位置恢复，含u=1与幂零厚度。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-ordered-two-node-moments-and-P-only-recovery.md)。",
+  "logLines": [
+    "4329正文3df60ee0…/7568B/87/SHAb8a4f0a0…根完整核0执行。两真实差矩H=−ΓpΓqgap²单位，二次recurrence留m4/m5，Dg=gap²原费全保。",
+    "第二块Uc+Ud真逆恢复有序点；第一块Ui+Ub可为零，P六高行给总列，m0B1−m1B0=2H使gap、A及四余同时原回，δ*²=Dg与leading/cross-gaps保，绝不反u−1。",
+    "原P低十行以k³共同单位恢复χ，四原查询/Gram由两差与P唯一。未借十一H和四mean作恢复假设，故全部H/mean/独立scale仍须同点；未声称两差有限。",
+    "单Ncanonical失败已完整登记，全尾不修/重播；其数学模引理仍是独立手证，新全Xi八源仅待根全文静读和登记。普通ISP未解。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-ordered-two-node-moments-and-P-only-recovery.md",
+      "blob": "3df60ee05fe24d0639f4fa08bf8c220dbd35cfd1",
+      "sha256": "b8a4f0a0e2ae82648381659062fa34f2a42989b5bb64a4736b089a26bd7ec2f6"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "number": 4332,
+  "message": "ISP 整Xi第一节点矩零八父普通排除及全局q=1−Z单位",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4332整Xi q=1−Z零图八父普通闭，q全图真逆，双三次覆盖整Xi；双N闭/单n上X逆也真付，但单Ncanonical失败全尾冻。续独立整Xi八父及strict余H/mean/scale、一般311 p0原33接口，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4331原unit311",
+      "**4332原unit311整Xi的q=1−Z全图普通真逆，两首一三次覆盖整Xi；整体仍开。** [整q0原1与q逆](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-first-moment-zero-eight-ordinary-exclusion-and-global-q-unit.md)和[唯一回执](notes/2026-12-01-unit311-first-moment-zero-eight-FIRST-complete-return-8542.json)：run46765318450/job143064374264，0.323020821s/0/RSS19248，214checks，8raw度6/15/16/13/14/9/10/9；R30/纯12/固定24，普通维2，完整25边给S0^8 S^24八父乘回。八真支持、once-odd和尺度全部正清再收集1=j+qh，不把普通维2报零。[双三次图](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-q-open-cubic-end-coefficients-ordinary-unit-cover-and-two-monic-charts.md)和[非零R≤102](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-ordinary-two-weight-resultant-and-one-dimensional-pure-weight-locus.md)遂覆盖全J_X。双N闭/单n上X真逆亦使D(qX)覆盖整单面，但[单N唯一canonical失败](notes/2026-12-01-unit311-single-N-qX-nine-module-FIRST-canonical-order-failure-8542.json)与675列/模/目标全尾仍冻结；转独立全Xi八父输入。所有P16/N11/五mean/Gram/onceδ/scale同点，p0/m0另行。"
+    ]
+  ],
+  "indexEntry": "- **4332. 已证明：整Xi第一节点矩零八父普通排除及全局q=1−Z单位。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-first-moment-zero-eight-ordinary-exclusion-and-global-q-unit.md)。",
+  "logLines": [
+    "4332正文7d198d20…/8267B/172/SHAde730307…全文静核，runtime重置后从完整原文恢复元数据逐字相同；q0回执bdfc7d41…/9927B/SHA33d77071…。",
+    "唯一run46765318450/job143064374264/attempt1：真pull22:59:34.631605→35.495227读75478b51…两规未变；数学22:59:35.540953→.863959，0.323020821s/0/RSS19248/stdout1178/stderr0，1564B完整stdin。五phase累计47/146/167/185/214、八raw6,15,16,13,14,9,10,9、S度16。",
+    "R30/纯剥后12/公共S0指数8/固定24；标准基两行、普通维2，25边全部八父DAG末零。准确10×8付款与望远镜给S0^8 S^24，不将普通维2报零；/tmp证书2070254B/SHA5165401f…不下载/重构/重播。",
+    "八真支持与所有原恢复、once-odd交乘、D/d/F变化、P16/N11/五mean/Gram/尺度全回原1，收集1=j+qh给全J_X的q逆。双三次遂覆盖整Xi，单n的D(qX)亦全覆盖但其执行失败不解冻；其它m/p面不迁单位，ISP未解。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-first-moment-zero-eight-ordinary-exclusion-and-global-q-unit.md",
+      "blob": "7d198d20f6e18ce0578fe91e9db6a1a341d69801",
+      "sha256": "de73030740e3350346744055fa54f5f0fb5bae052b97624486787bd48bee19fa"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-FIRST-complete-return-8542.json",
+      "blob": "bdfc7d41ac78c8c203eb5e55d9dfde2ba0eb7af1",
+      "sha256": "33d77071a3b1a5d347081bd9fa8fbb45fe94e0f51b4fdd21ba26da5729e825d4"
+    }
+  ]
+}
