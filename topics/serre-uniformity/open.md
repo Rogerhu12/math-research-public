@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## O6：全部非CM的首整退出
 
+[R1751](results/R1751-original-Wolstenholme-cuspidal-local-zero-and-noncentral-CM-disk-exclusion.md)以已发表Kurihara的A_(ω⁻²)=0及Ribet在p|B_(p−3)时的A_(ω³)≠0，构造原Hilbert扩张的真χ单位；唯一p素主而全劈，Dirichlet一维迫整χ单位线本位零。R1067原p-only标签因此全部χ=ω⁻²本位零，不借Vandiver/Gras、不由圆单位零猜全单位零。与1071/1075真bare斜率合，在p≡5mod6、p|B_(p−3)时确排原j0分量全部T≠0圆盘，只留CM中心T0深盘；一般SS j≠0,1728只余至多三原盘。保其它素数、j1728、深部及b0，不将modp定位零迭代为高层零；O6仍OPEN。
+
 [R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
 
 [R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)在原e=3,4,6潜好SS曲线的实际有限Honda系统逐层证明：modpⁿ像进非裂正规化子⇔β∈pⁿR_e，二次商必须未歧（分歧e3/6无本征，e4反对角行列式被p除）。保同一个F的准对数比较强迫w=unit·π_eβ，递推在v(u)>1/(p+1)给v(w)=v(u)；故真实地方深度ν=floor(v_pj/3)或floor(v_p(j−1728)/2)。ν≥2时真CM模p^ν、首退出W及p次幂补全C给H=H₀Kν，独证1740的H。ν1完整主核现由R1750补齐；原全局n≤ν，n<ν本位零、n=ν指定类非零。原b0平凡商及O6全局矛盾仍保未付。

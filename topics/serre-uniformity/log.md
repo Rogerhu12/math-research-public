@@ -483,3 +483,11 @@
 - [实际回执](notes/2026-12-01-actions-rule-pull-receipt-1330.md)：run46653133095/job142662347023于13:30:12完成partial clone/pull至3cc1f7e7547323cdaafa10098218b16c02a1a568，完整日志已读；相对83825bb304f764e1fc0865c382535b7c975d55cd两README空差异，blob仍7995ed48/6b1ae6cb。
 - 13146 blobs、111550010B，无超限MD。与前次12:35:05相隔55分07秒；队列约22分钟，下一请求提前13:50，下一真实pull≤14:30:12。无需备用workflow。
 - 13:25原生仍无环境，按根规8/17继续固定父头小文本与纸证。R1750、1748、1749均已分别推送，1751继续原不规则首角色的实际排盘，1752继续原四CM的同一Lattès/Fricke整条件；O0–O6全OPEN。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1751 不规则首角色排除原非中心圆盘
+
+- [R1751](results/R1751-original-Wolstenholme-cuspidal-local-zero-and-noncentral-CM-disk-exclusion.md)以已发表Kurihara的A_(ω⁻²)=0及Ribet在p|B_(p−3)时的A_(ω³)≠0，构造原Hilbert扩张的真χ单位；唯一p素主而全劈，Dirichlet一维迫整χ单位线本位零。R1067原p-only标签因此全部χ=ω⁻²本位零，不借Vandiver/Gras、不由圆单位零猜全单位零。与1071/1075真bare斜率合，在p≡5mod6、p|B_(p−3)时确排原j0分量全部T≠0圆盘，只留CM中心T0深盘；一般SS j≠0,1728只余至多三原盘。保其它素数、j1728、深部及b0，不将modp定位零迭代为高层零；O6仍OPEN。
+- root亲读Kurihara原全文引言、Prop3.7/Cor3.8及Ribet作者扫描/印刷p151的GDZ转录MainTh1.1；ω⁻²与ω³不同分量，经μp扭的Kummer配对准确相接。Hilbert扩张唯一主p素全劈、真单位一维及实域二次extension/norm全部在文内证明。
+- 已回读R1067.(17–18)、R1071.(5)(20)(46)(54)、R1075.§4及R1066.§4.3；消费原bare多项式，不除本支为零的bχ。原CM中心是真Q点，故其常项也零；单位斜率于是确排p−1个原非中心盘。中心深部及j1728仍保，不把modp消失迭代。无数学程序。
+- H前态逐字归档，open/index/log同步。最新真实pull13:30:12至3cc1f7e7547323cdaafa10098218b16c02a1a568，两README空差异，回执d9dcf66dc020f1c3115c1c82e047fc59ddf29c6b；下一请求13:50、真实pull≤14:30:12。O0–O6全OPEN，继续原强条件及全局深部。
