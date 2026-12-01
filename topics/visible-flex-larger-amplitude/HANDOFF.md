@@ -68,7 +68,7 @@ root于2026-12-01T07:51:03.804014+00:00在公共Actions临时partial sparse clon
 
 
 
-<!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull 828a43c871bc509635a87461d8e7953f99924fd9
+<!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull baa7b22d482a954558e5f9bbd6caf3f793c4fd37
 
 - **R1253/Run160。** 158真核支持/曲率与整肩三变量Gram、焦矩阵、支持及norm条件已完整证明。独立连续证书六件133356B已发布：全原F3系数、256项椭圆尾、闭四图/全部seam/实t、2048初盒及C1/2/3全预算、每256完整盒真实artifact续；未科学执行，等待真实F3父。实际冻g08aab08f…不改；正证仍不冒原精化机器floor。详[合同](computations/run158-continuous-certificate-contract.md)。
 
