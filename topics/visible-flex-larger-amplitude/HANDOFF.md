@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T18:25:40.809059+00:00在公共Actions临时partial sparse clone真实git pull --rebase至7a458bd8c31c159f3db0e1e5388fc80c50a6f796；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T18:38:16.275002+00:00在公共Actions临时partial sparse clone真实git pull --rebase至8ce782f99072329d59921a8b2f894bb3ff6db76b；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。
 
@@ -38,7 +38,7 @@ root于2026-12-01T18:25:40.809059+00:00在公共Actions临时partial sparse clon
 
 - **全共同g仍欠。** R1260–85局部/整bank/period、两横行四标、固定N小η逆与全尾厚度按原范围保；不外推宏幅/C²/floor。R1286/87只给条件像差与初g稳定证书。[完整索引](results/INDEX-after-R874.md)。
 
-- **Run163。** 原46643287633十一设计真完；00/job142627816135完整check确证runner失联，科学exit未知且无raw。保十一原件，仅准备相同输入全预算重建00，再真实父续接；非96/160恢复。[producer](notes/run163-periodic-torus-46643287633.json)。
+- **Run163。** 原00已确证runner失联/无raw，十一真完成父保。本条独立A2只整预算重建00，真新父续接、十二真完才原refine；main INACTIVE，首派待实际A2。[全恢复协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。
 
 <!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull b4da2ffb029e5c2e7a3fb86568f63de6d2162c51
 

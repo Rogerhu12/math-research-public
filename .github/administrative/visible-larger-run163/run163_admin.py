@@ -327,14 +327,19 @@ class Publisher:
             pushed=git(self.path,["push","origin","HEAD:main"],False)
             event={"candidate":commit,"push_returncode":pushed.returncode,"utc":utc(),
                    "actual_pull":row,"topic_projected_bytes":projected}
-            self.events.append(event);put(self.admin/"ordinary-publications.json",self.events)
-            if pushed.returncode==0:return event
+            if pushed.returncode==0:
+                self.events.append(event);put(self.admin/"ordinary-publications.json",self.events)
+                return event
             why=safe(pushed.stderr)
             if not any(s in why.lower() for s in ("non-fast-forward","fetch first","rejected","remote contains")):
+                self.events.append(event);put(self.admin/"ordinary-publications.json",self.events)
                 raise RuntimeError("Actual ordinary push failed: "+why)
-            # Required immediate rebase, then merge the current task with the
-            # concurrently published tasks in a fresh owned candidate.
+            # A refusal must immediately rebase and check both READMEs.
+            # In particular no fallible journal write may precede that pull.
             rebased,rebase_rule_check=self.pull_once("immediate non-fast-forward rebase")
+            event["immediate_rebase_returncode"]=rebased.returncode
+            event["immediate_rebase_rule_check"]=rebase_rule_check
+            self.events.append(event);put(self.admin/"ordinary-publications.json",self.events)
             git(self.path,["fetch","--filter=blob:none","origin","main"])
             git(self.path,["reset","--hard","origin/main"])
 

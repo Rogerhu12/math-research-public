@@ -25,3 +25,9 @@
 整26310B逐字主审与capacity独审；实际权重primitive、全球stadium接触/周长、全变形严格kg、原标对二次分部积分、全signed管各点对注入及同宽肩逐项核。没有只验focal或将比较端点视为完整目标。
 
 本条公共Actions真实CLI pull于2026-12-01T18:25:40.809059+00:00至7a458bd8c31c159f3db0e1e5388fc80c50a6f796后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RECOVERY163A2 — Astra-larger-e4e2a2bf-20261126
+
+完整最终六件/manifest5321af12…逐一身份核；root全文读helper原44269及最终46958全部差分、spec19286、protocol14343、workflow16819、manifest2749和delivery，common全原未改行与350B差分核。真实原lost-runner事实仅授权00整预算重建；其余十一完整原件和全部科学预算不动。新workflow仅显式dispatch、无push触发；修必要checks:read后只重绑原manifest。没有科学import/AST/fixture或准入门，A2待本真实commit。
+
+本条公共Actions真实CLI pull于2026-12-01T18:38:16.275002+00:00至8ce782f99072329d59921a8b2f894bb3ff6db76b后立即核双README；独立普通commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。
