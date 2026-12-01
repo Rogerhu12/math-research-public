@@ -67,8 +67,8 @@ R262新1a6三网已交但reach/D>.031099只旧门。历史b642/201d/6aaf逐字�
 
 ## 6. 实际pull和纪律
 
-最新规则核对：2026-12-01 10:25 UTC，公开完整直接解runner实际公pull/rebase c3816e986c0d232a3bd7122bdc24e58c7b48c787；私成功pull 7566f3647ea889602f369eb3e6ae694f73d304ec。三README无差异，本题QUEUE仍本会话进行中；run46611757754。
+最新规则核对：2026-12-01 10:31 UTC，公开完整直接解runner实际公pull/rebase 9a6df1228cd142cc51e5a2853479d603e9da6355；私成功pull 41fdd1ae6b4b85b7a378446ce12ee9f6fdee7ded。三README无差异，本题QUEUE仍本会话进行中；run46580867011。
 
 04:52已读公§17/私§16，全文/HEAD沿快照；环境/API失败退避继续，未完成不停。守门3fff6fcd。
 
-已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤11:15 UTC；每pull只读差异立刻照做，HEAD入H。非FF普通pull --rebase循环推成、不force；独有index、PAT仅临时CLI、新agent根§16。H<10KB/md<100KB/topic<200MB；§15禁生成数组/整证/网入Git/Release/Actions artifacts/cache，ubuntu-latest≤6h/并发≤20。任何时长、环境或子题完成均不收尾。
+已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤11:21 UTC；每pull只读差异立刻照做，HEAD入H。非FF普通pull --rebase循环推成、不force；独有index、PAT仅临时CLI、新agent根§16。H<10KB/md<100KB/topic<200MB；§15禁生成数组/整证/网入Git/Release/Actions artifacts/cache，ubuntu-latest≤6h/并发≤20。任何时长、环境或子题完成均不收尾。
