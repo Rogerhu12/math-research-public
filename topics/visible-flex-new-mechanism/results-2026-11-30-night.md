@@ -316,3 +316,5 @@
 - [B1实际稳定新选与大帽三步](notes/2026-12-01-r940b1-actual-two-cap-material-shear-and-physical-return.md)：两支各自真实返回，四标条件像差与连续缺口分明。
 
 - [B0实际末态的两势正向回收](scripts/r940b_fit_the_returned_whole_sphere_through_its_spatial_screw_quotient_and_two_material_potentials.py)：同一真实位置的外螺旋投影与全球材料势。
+
+- [真39的完整末端与非线性晚弧后继](computations/request-r938-change-the-whole-terminal-of-the-39-update-nonlinear-helical-sphere-20261201.json)：真实晚时XYZ与整端径/双幅同场重算。
