@@ -92,6 +92,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H101六新逆真返](results/R935-six-new-odd-meridian-norm-bounds-on-the-whole-near-resonant-octic-rectangle.md)：k=3,5,7,9,11,13全部60阶第一试，r=43/40，覆盖原B×I；13只为固定T0增广。官15523974636、新15605683690ns。两端面与中心第五积分各自自然运行，不能从逆界推出C3整段或第五符号。
 
+- [H104两轴定全相](results/R935-a-sixth-degree-Schlafli-potential-determines-the-complete-fifth-work-from-the-two-reflection-axes.md)：共同二维三阶相容与统一物理stress规范下，第五work为六次实势梯度，H79三权中C=2B；任意相位模≥min(|W0|,|Wπ/2|)/3。两轴均非零即使异号也排全相，只有一轴零则只留该轴；需实际有向轴值，不从孤立两轴构造假设全相低阶相容。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -28,3 +28,12 @@
 根全文读a9a63d09，对实际run46716835198/job142891115190/headbe06d2c05a0c8c65e276226b792b00e99363c98e日志的六有理defect逐条核对，全部<1；新15605683690ns。官15523974636/3577B/SHA256 b158b0b9003ad349dba739543648f97173fb0c6e321a9bcb6bfb2e4a526c73ed。六k3/5/7/9/11/13均n60 firstattempt、radius43/40、stage8，原整个B×I。k13的B=A+T0φ统一增广，未把其界偷换成未增广A的逆界；五旧norm从官档恢复，共同新费与后三积分各自收费不混记。
 
 中心/左右job142892678817、142892678954、142892678984仍自然执行，当前没有新的未平方第五符号或零点。H99整图只已证ground全I与极窄J两C3；H103解析全I补片条件另行真正核实。
+
+
+## 2026-12-01 — H104六次势确定全部第五相位，两轴异号也可严格排除
+
+<!-- reviewed-publication-key: r935-the-sixth-degree-potential-and-complete-fifth-work-from-the-two-axes -->
+
+根独立推导并全文核242ddf19，核旧H79 87fccc81全文的同一共旋基/权谱，实际打开Rivin–Schlenker arXiv math/0001176 PDF，Thm1 eq2及H=trace约定。令C为第二形cofactor密度，K=2∫H−<C,gF−g>，闭Schläfli给dK=−<dC,gF−g>。统一二维F=X+V+W+U须总度≤3逐项相容；D_eC的前两阶恰原Darboux stress S0/S1，不需要每相W4。t⁵系数与二阶equilibrium给原true第五简化式=−D_eK6，已有W4的射线才读为第五相容，无W4者已在四阶失败。
+
+原H79三角权及六次Euler式给C=2B，故共旋输出A+S cos2α−i(S/3)sin2α，A=(u+v)/2、S=(u−v)/2；平方减下式恰8(A+Sx)²/9，给全相min(|u|,|v|)/3。闭C²经有限atlas平滑仅用二迹和load导数传极限；只在两轴有低阶解不足，文中明确全相构造/极化的前提。没有重做旧quartic同号排除，也没有把未返H101有向数值说成已排。
