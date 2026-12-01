@@ -28,7 +28,7 @@
 
 ordinary ray p split KI、χ137=−：原ST测度A(−1)=Y，A²=C·两native Katz；A′0≠0或vY=1足够，后者等价原δ₂^(p−1)f(i)恰一位p。单marked Hida族J²=单位×原单Katz×B_k，真实St mod3/Tunnell411已证固定B1≠0，无穷p导数仍欠。移动A1 analytic rank1、whole usual有限、原GKS cc log与W=p MC不能跨tensor代原固定E；饱和B_p之dim Sha=d−2e仍待aux消失。[完整普通/角档](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)，[原两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)。
 
-SS原两变量整det给v_p c_p⁺≥整个usual维d，恰2充分但频率未知；raw Coleman含原p Euler。极小global G列有G=d或d+1；若G=d，每一实际local列首finite row零，若d+1则多一m因子。真Γ差升N=p²−1、Cartier²付ω支再一圈，故[两个原低系数普遍消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)：所有充分大惰p均[z^p]K=[z^(2p−1)]K=0 modp。旧全角/Fricke/winding的低unit候选因此不能闭门。真正下一整读数R_p=[z^(2p)]K2+2Bp[z^p]K，Bp一次分母；bad d≥4迫R_p零，rank2未自动迫零，原Kp/p仍保。K2固定full Robert二次polar，全部周期/137/平滑给mixed L；无穷有效非零仍待。原双log格、whole unit首层p^(d−1)、全部SS旧式与非零参考边界保[前沿原档](HANDOFF-before-api-original-ss-low-mixed-coefficients-always-vanish-20261201.md)。
+SS原两变量整det给v_p c_p⁺≥整个usual维d，恰2充分但频率未知；raw Coleman保原p Euler。极小global列的真finite row与Cartier²已证所有充分大惰p均[z^p]K=[z^(2p−1)]K=0 modp，旧Fricke/全角/winding低unit门关闭。真正下一整读数R_p=[z^(2p)]K2+2Bp[z^p]K保Bp一次分母，bad d≥4迫零，rank2未自动迫零。完整系数a_(i+sN)、h_(i+sN)估价≥d−s。最新[真局部余行及原全局一次类](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)：D_j=a_(p+jN)、B_j=a_(1+(j+1)N)，R=D_(p+1)−D1−D_(2p)与D0为局部对偶基，R在usual线上为同构；R_X=(D_(p+2)−D2)/2−B_(p+1)^p+D1满足ΔγR_X=cγR。原完整g的此读数就是实际第二分点方向全局usual类κ_X的local Kummer坐标，非零⇒d=2⇒原whole Sha[p∞]=0。无穷p非零仍欠；所有旧SS式及全部137/平滑/周期保[完整原档](HANDOFF-before-api-original-ss-low-mixed-coefficients-always-vanish-20261201.md)。
 
 原Hall首r_q偶且<e/2，忠实范数核O秩1、whole Sha=J⊕J。j标真整除z^(j−1)，全mixed多项式和signed CT给控制w。指定原usual类x可达真H_n=kx；y=x时用actual κ_z²T socle，w加≤1；同x至多一mixed slope真二阶升，终w≤r_q+(d−4)/2<3e/4，d−2≤r_q。d=2、w=0均未证。[真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。同一组d−1私标全遗漏面C_i实现原正usual基；完整D的负β每私标sing、首q strict，原whole usual注入D；U/D=(Cp)^(d−1)处处不歧且所有标记全裂，DC_i/D联合无交并逐一分裂原基类。
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-ss-integral-weights-two-real-characters-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-ss-local-complement-real-global-derivative-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-ss-integral-weights-two-real-characters](results/R1082-integral-weights-and-the-two-additive-characters-of-the-second-gaussian-division-field.md)：原Coleman及最高临界值全射线有估价≥d_p−s；前p项来自实际第二分点c、c^p两方向，首项是原复形的真Bockstein行列式。坏素时h_(p+N)∈p³、h_(p+2N)∈p²；非零仍待。 正文558bd1a77ef04bc93cf5a3482788600b43988867；执行端不可用期间依根8/17以Contents小文本发表。
+[original-ss-local-complement-real-global-derivative](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)：实际LT高系数给usual局部坐标R及其真一阶导数R_X。原g的一次全局类κ_X确属usual Selmer，R_X(g)是其local Kummer值，非零⇒原Sha[p∞]=0；无穷非零未付。 正文798057f6bdbaad1e3167883034ac8194605b9a3d；执行端不可用期间依根8/17以Contents小文本发表。
