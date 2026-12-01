@@ -5,6 +5,10 @@
     [
       "- 外均值5",
       "- 外均值5：4290共同M0/4295双半已普通排空，共同cover各保，S32不播。4296整c半Xi三真头/有序U,W恢复、4294全真C仿射P/N及4293四列高约束保，新单半完整输入静写。4297 strictsum2十一真源/66列和全四mean新joint FIRST固定登记，S288/900s/6GiB/外960，只许一次，待本提交成功后启动；旧AH6冻。p0κ/9240、16模块快照与全25/33绑定续；ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机21:27:56仍无可用执行环境，按退避续工；GitHub runner可用。4297首运输止于原topic路径检查，0commit/push/数学，保持检查并将workflow源存notes；[回执](notes/2026-12-01-joint-S288-registration-path-stop-8542.json)。私库20:55:14真pull/read5edcb05c13008f43c8abc17d4153bdab67048623，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2055-8542.json)，期限21:55:14，stable唯一负责。"
     ]
   ],
   "openLines": [
@@ -17,7 +21,7 @@
     "4297固定完整新joint FIRST：source648da50961f82135674d48bdbc8501e9adf5fec7（22421B/568，SHA8ec9a06b…）、JSON00ad29161b767085272ce6c0973cad367a3764ee（4147B/106，SHA33489b81…）、定义2ae2752568909bbb39684526e161497cdb75371c（13759B/101）、launcher42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0（17479B/397）均完整读并保存；尚未数学执行/import/AST/pilot。",
     "四AH+真NK/NQ+原P4唯一余式+四实际mean全部11行和66列先成再解。4246 R/Φ有实际四AH cofactor，两个新首一Y/Z及辅助T普通余商保；18degR≤1458载体共同w/ν闭合后才核商≤288，每个商基的真实S边与唯一S288全普通DAG返回，失败冻结全部未到尾。",
     "唯一branch isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201，Python3.12.14/flint0.9.0，确切4147B JSON由只读stdin一次消费；单900s/6GiB/外960含构造/全部验证/闭合/支持/最终hash，两流各64KiB，系数只RAM。source启动前真实partial clone/pull main和两README差异门，run_attempt1，自动GITHUB_TOKEN不入数学子进程。",
-    "本次只固定登记，必须main推送成功后才启动唯一数学运行；结果以实际返回为准，非member只说明已付支持必要商非零，不推物理解。已刊4291/4292全部物理/两primitive/原尺度/η1非零nil与28-FbarZ保，旧AH6及所有成功/冻尾不重播。"
+    "首运输run46749065414/job143006810837在21:27:41实际pull/read7aa38aea…、两README不变后，被原topic目录写入检查阻止工作流路径，未commit/push/数学执行。保持目录检查原样，工作流源保存notes，实际运行仍使用独立唯一分支；本机21:27:56无可用环境，GitHub续行。main登记推成后才启动数学；旧AH6及所有成功/冻尾不播。"
   ],
   "files": [
     {
@@ -41,8 +45,12 @@
       "sha256": "c9ba6be43ab084af891f49cc161c13641354e16493523f85b976efa860965b3d"
     },
     {
-      "path": ".github/workflows/r150-strictsum2-joint-eleven-six-basis-S288-8542.yml",
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-joint-eleven-six-basis-S288-8542-workflow.yml",
       "content": "name: R150 4297 strictsum2 joint eleven sources six basis S288\non:\n  push:\n    branches:\n      - isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201\npermissions:\n  contents: read\nconcurrency:\n  group: r150-8542-registered-mathematics\n  cancel-in-progress: false\njobs:\n  one_registered_input:\n    if: ${{ github.run_attempt == 1 }}\n    runs-on: ubuntu-latest\n    timeout-minutes: 25\n    steps:\n      - name: Pin the Python interpreter\n        uses: actions/setup-python@v5\n        with:\n          python-version: '3.12.14'\n      - name: Install the fixed arithmetic distribution without a research probe\n        shell: bash\n        run: python -m pip install --disable-pip-version-check --no-input 'python-flint==0.9.0'\n      - name: Verify immutable launcher and invoke the registered process once\n        env:\n          GITHUB_TOKEN: ${{ github.token }}\n        shell: bash\n        run: |\n          python - <<'PY'\n          import base64, hashlib, json, os, pathlib, subprocess, sys, urllib.request\n          repo = \"Rogerhu12/math-research-public\"\n          blob = \"42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0\"\n          expected = \"c9ba6be43ab084af891f49cc161c13641354e16493523f85b976efa860965b3d\"\n          request = urllib.request.Request(\"https://api.github.com/repos/\" + repo + \"/git/blobs/\" + blob, headers={\"Authorization\": \"Bearer \" + os.environ[\"GITHUB_TOKEN\"], \"Accept\": \"application/vnd.github+json\"})\n          with urllib.request.urlopen(request, timeout=45) as response:\n              payload = json.load(response)\n          if payload.get(\"sha\") != blob or payload.get(\"encoding\") != \"base64\":\n              raise RuntimeError(\"launcher metadata mismatch before mathematics\")\n          data = base64.b64decode(payload[\"content\"])\n          if len(data) != 17479 or hashlib.sha256(data).hexdigest() != expected or hashlib.sha1(b\"blob \" + str(len(data)).encode() + b\"\\0\" + data).hexdigest() != blob:\n              raise RuntimeError(\"launcher exact-byte mismatch before mathematics\")\n          target = pathlib.Path(os.environ[\"RUNNER_TEMP\"]) / \"isp-8542-joint-eleven-s288-launcher.py\"\n          target.write_bytes(data)\n          print(json.dumps({\"launcherBlob\": blob, \"launcherSHA256\": expected, \"launcherBytes\": len(data), \"mathematicalInvocationsBeforeLauncher\": 0}), flush=True)\n          completed = subprocess.run([sys.executable, str(target)], check=False)\n          sys.exit(completed.returncode)\n          PY\n"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-joint-S288-registration-path-stop-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"status\": \"publication-path-scope-stop-before-commit-or-push\",\n  \"run\": 46749065414,\n  \"job\": 143006810837,\n  \"attempt\": 1,\n  \"publisher\": \"72699638c10303c0127b7bfbbe921f677301aaa5\",\n  \"actualPulls\": [\n    {\n      \"session\": \"Astra-ISP-8542378f-20261127\",\n      \"kind\": \"actual-actions-publication-git-pull-rebase\",\n      \"before\": \"6cc33ed8a55a7749dd2a0efdb37a211f2a425132\",\n      \"after\": \"7aa38aea705b23526a654078e70246f61f0d41d8\",\n      \"afterLocalHead\": \"7aa38aea705b23526a654078e70246f61f0d41d8\",\n      \"utc\": \"2026-12-01T21:27:41.928589+00:00\",\n      \"rules\": {\n        \"README.md\": \"7995ed481ede27c17bd5bc67b80604612403a328\",\n        \"topics/invariant-subspace-problem/README.md\": \"5fbd905291dd044c88d35bd9c07ac0e586ff795a\"\n      },\n      \"rulesUnchanged\": true,\n      \"partialCloneFilter\": \"blob:none\",\n      \"actionsRunId\": \"46749065414\",\n      \"actionsRunAttempt\": \"1\",\n      \"publisherPin\": \"72699638c10303c0127b7bfbbe921f677301aaa5\"\n    }\n  ],\n  \"reason\": \"The existing publisher permits files only inside the authorized topic path; the draft workflow was mistakenly listed at .github/workflows/.\",\n  \"mainCommitted\": false,\n  \"mainPushed\": false,\n  \"mathematicalExecutions\": 0,\n  \"firstWorkflowTriggered\": false,\n  \"correction\": \"Preserve the publisher scope check unchanged, save workflow source inside topic notes, and use the existing independent single-run branch workflow procedure after main registration succeeds.\",\n  \"nativeProbe\": {\n    \"utc\": \"2026-12-01T21:27:56Z\",\n    \"result\": \"No usable execution environment is available.\"\n  }\n}\n"
     }
   ]
 }
