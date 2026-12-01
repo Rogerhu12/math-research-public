@@ -550,3 +550,5 @@
 - [Receive four signed positive returns through the changed Cayley input and true 97-gauge](results/R319-four-signed-positive-returns-through-the-changed-Cayley-and-97-gauge.md)：在真GΓ、T97、t_A及selected Λ上接收原32物理正图全四自然输入。整原97起joint<.967338、WPL<.477871；保原99后joint<.062269、各mean<.031902，末端height一次。
 
 - [A rebalanced physical lift and its true received low head](results/R314-rebalanced-physical-input-and-the-true-received-low-head.md)：99行真物理lift重新接收原76个作业，真原输入chart独立逆<.140673；旧根与pilot全并后真96头偏差<.740228、逆<3.849530，真左高<.648184，各mean<.655005。
+
+- [真实所选首乘子在未新增有限轴的完整根片接收](results/R320-selected-physical-reception-through-the-whole-root-piece-without-an-added-border.md)：用R316真实Λ首次在原97全高窗、无新增有限轴时，将既证坐标端、双根、全seams、整2549有限无穷和2548整无穷合收至.910474767；保留1/3/7个原轴时分别.739514666/.665017324/.589139082。
