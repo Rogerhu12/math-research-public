@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **全部原Robert导数的Pfaffian与原Frey Selmer准确维数**：[R1663](results/R1663-all-Robert-derivatives-as-Pfaffian-squares-and-the-marked-Frey-Selmer-rank.md)在原秩一支以唯一规范单素类构成实际交替矩阵A，证明所有满导子Robert类的完整Pfaffian公式及其本位平方。最小阶残差由同一辅助q的下一阶真实递推消除，全部零分支覆盖。对原S=split支撑，b=−Ar给Sel_p(F*)=Fpη⊕kerA且dim=1+corankA；全部秩由原S偶子集的K_C,p非零检验。偶满端K_S=c^|S|det(A)η，奇C且B⊂C⊂S全域K_C=0。固定S的行列式仍可零，未证明原候选不存在。
+
 - **字面权四参考的全部坏槽与反向真实CM线**：[R1662](results/R1662-original-weight-four-meromorphic-references-complete-divided-Hecke-law-and-CM-line.md)在同一字面Hasse整提升上证明所有正权四参考的整个U_p展开被p²整除；原负pure参考的U_p/p只余真实CM线，任意换lift可改变其标量。完整高度二Cartier保所有A根与附加1，普通点一阶亦由同一car输入读取；两次整除中的ghost、σ及反射尺度全付。尚未把字面参考代成actualΩ，原首p和SS极部必须接回；P2/P3零支独立保留。
 
 - **全部真实Robert导数的纯分歧、零单导数与原子集平方条件**：[R1661](results/R1661-all-support-transverse-Robert-derivatives-zero-singles-and-square-paths.md)证明原任意方自由满导子K_C在每个所含素数的整个局部类均为纯transverse：完整导数剩余的指数含p，其余当地未歧次数素p，唯一驯p塔的Art(i)=1。原b_i=0于是强迫K_i=0全域，二导数的d_i z仍保。所有原子集满足同一带符号加权行及相邻本位平方式；原η端点使|B|奇时每条排列必有零边、至少|B|条不同零边，偶数无零路径则终值是指定平方比。没有证明原B存在无零路径。

@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：87b3c700a31360939194f2ba9bd5a6a48a84fa89**（2026-12-01 03:22:08 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:44:22至44673e89，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0244.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：0df32cfd84905c9c94ea8a078a19b11508ff8b41**（2026-12-01 03:23:28 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:44:22至44673e89，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0244.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近02:44:22已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -13,6 +13,8 @@
 ## 当前原门
 
 ### O0：同一原点、原分母与本位零支
+
+[R1663](results/R1663-all-Robert-derivatives-as-Pfaffian-squares-and-the-marked-Frey-Selmer-rank.md)在原秩一支以唯一规范单素类构成实际交替矩阵A，证明所有满导子Robert类的完整Pfaffian公式及其本位平方。最小阶残差由同一辅助q的下一阶真实递推消除，全部零分支覆盖。对原S=split支撑，b=−Ar给Sel_p(F*)=Fpη⊕kerA且dim=1+corankA；全部秩由原S偶子集的K_C,p非零检验。偶满端K_S=c^|S|det(A)η，奇C且B⊂C⊂S全域K_C=0。固定S的行列式仍可零，未证明原候选不存在。
 
 R1661原全部满导子Robert类在所含位完整pure transverse，b_i=0恰K_i=0；R1659共同辅助q的全二导数表示所有原严格残类，包括局部W的p主分量全零，d_i校p项保留。R1656/58的规范反投影/J、Fr平方/2、真实Norm整塔、有限阈值2b_i≥n及n=b_i+1真包含反降沿完整前态。原η−z表示已付，原B的各平方路径与零端条件尚不强迫非零；原同B整层判据仍须保。
 
@@ -58,4 +60,4 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1将R1662字面权四参考的全部坏槽接回actualΩ的首p及全极，核R1664；R1655/57弱测试高度界仍需原物理低次箭头，不能删真实核carry。global消费R1660同源简单极、原dlogG²与R1651全Ob，继续真实E_M限制；CM/cusp余项和ν先乘次序保持。O2核全Robert递推的Pfaffian与原Selmer端点，继续实际指定列非零，原同B整塔/高阶零支保留。最近实际pull为Actions02:44:22，两README空差异；下一次实际pull不晚于03:44:22。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
+O1将R1662字面权四参考的全部坏槽接回actualΩ的首p及全极，核R1664；R1655/57弱测试高度界仍需原物理低次箭头，不能删真实核carry。global消费R1660同源简单极、原dlogG²与R1651全Ob，继续真实E_M限制；CM/cusp余项和ν先乘次序保持。O2的R1663全Pfaffian及原Selmer维数已付，继续中心单位与strict c>0的同原导数，固定S的指定非零仍待，原同B整塔/高阶零支保留。最近实际pull为Actions02:44:22，两README空差异；下一次实际pull不晚于03:44:22。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
