@@ -574,3 +574,18 @@ e7e860b8f825db8738b54608ed396a8f4f1d8006保0b1719全文，仅新增Dirichlet ene
 数值正钟s=t+t(1−t)a(p)、sup|a|<1，原S5节点钟保证跨边C²；真Zij保全部Yis sj/Yss si sj/Ys sij，时空三导只在rational子节用于方向linearization。新钟让不同材料伙伴处在各自原时间，所有法球/GL短弦内材点须由新位置重建；旧14次时间Gram不能套用。未对任何未读末q虚报正lower或成功。
 
 33aea0a20ede26620edc564a9a8cccb78f8810f7保65bb全文并加正容差return-map节，根逐式核。G简单大本征μ>η，误差矩阵给|x²−μ|≤η、|xy|≤η，故选支导数差≤η/ν sqrt[(sqrtμ+sqrt(μ−η))^-2+(μ−η)^-1]；|x|>0使实际闭图上选支连续，非定向真eigenline排除有此图。沿g-arclength长L与∂sω上界K，两实际clock和支ODE同起点，Gronwall给必要min±|return−s0|≤δ expm1(KL)/K（K0取δL）。条带须覆盖双方或用全程边界buffer控制首次退出，不能微分小Gram误差或对未评估q虚报实值。
+
+
+## 2026-12-01 — C25真实刚参照直接恢复并施180个真正空间控制与两幅方向
+
+<!-- reviewed-publication-key: r940c-true-reference-parent-and-independent-macro-spatial-fields -->
+
+最终8件7e2bd241a260ed8b29e936d9d0883f2416e9c1d5根全文读；取代未派04b624。Received硬核true index10/gain1/winding0/九权[1,0,…]/free-initial属性，WF只收官15491630297/194551B/SHA6cffb9…，直接由归档proper poses与exact reference同材标恢复全六迹；原8规则dp/metric/curvature/ordered partners按原格真标号逐一重建，不递推科学已相消九祖。
+
+MaterialXYZ为4径Bernstein×5全球球函数×3周期钟×XYZ=180自由，含initial_free及fixed_initial两种；另periodic C²轴弧提议后仍加全部二维空间列。原target g由reference.six生成，时相按固定真实材料标shift复原，未在相位里换g。根特读原spectra定义确认其L是固定g的Cholesky逆，因此reference Gram一致检查不误把非刚试体L当参照。
+
+双向affine contraction真平衡载荷给O3统一lower提议；刚父对偶退化时增加三个独立真同标弦收缩行，半弦差同时允许两端XYZ。整像行以目标真弦方向lower减初Dupper，D0<10.8加2D·max径行范数（去共同平移），来源于正径Bernstein partition与全球角因子≤1，保护因子≤4。浮算未外向rounding只为提议，最终directed_endpoint_roundoff_verified=false保留。真κ/两序球也随新位置及自己的初D重新读。
+
+原训练40×64、73×96与113×160两非匹配格，再147×224独立28相；近g、最大有限材和最大整像直径见证分别读和保存，未胜刚父score的大实体不会被删。所有全时/全材资格flag初false，345min实际公开job，完整空间系数及独占费分账后继续。
+
+fixed_metric_cont独立读取8件及原source/metric_reference/RegisteredReference/UnitSpeedBend后核准无启动阻断。root实际打开原完整C reference结果：半径≤2.87、轴span≤6.5(1+3/160)+2(1.19+.05)+.002已给whole D<10.8，reach1.08另有全normal-tube证明；此处只是引用原界，不重算。
