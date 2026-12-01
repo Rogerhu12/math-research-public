@@ -1,0 +1,34 @@
+{
+  "name": "Read complete actual root publication logs without scientific execution",
+  "on": {
+    "push": {
+      "branches": [
+        "visible-larger-root-logs-177-178"
+      ],
+      "paths": [
+        ".github/workflows/visible-larger-root-logs-177-178.yml"
+      ]
+    }
+  },
+  "permissions": {
+    "contents": "write",
+    "actions": "read"
+  },
+  "jobs": {
+    "read": {
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 10,
+      "steps": [
+        {
+          "name": "Preserve full ended administrative logs and their prior chat-reading metadata",
+          "env": {
+            "GITHUB_TOKEN": "${{ github.token }}",
+            "PYTHONDONTWRITEBYTECODE": "1"
+          },
+          "shell": "bash",
+          "run": "python3 - <<'PY'\nimport datetime,hashlib,json,os,subprocess,urllib.request\nREPO=\"Rogerhu12/math-research-public\"\nBRANCH=\"visible-larger-root-logs-177-178\"\nTOKEN=os.environ[\"GITHUB_TOKEN\"]\nBASE=\"https://api.github.com/repos/\"+REPO+\"/\"\ndef utc():return datetime.datetime.now(datetime.timezone.utc).isoformat()\ndef api(path,value=None,method=None):\n    raw=None if value is None else json.dumps(value).encode()\n    req=urllib.request.Request(BASE+path,data=raw,method=method or (\"POST\" if raw is not None else \"GET\"),headers={\"Authorization\":\"Bearer \"+TOKEN,\"Accept\":\"application/vnd.github+json\",\"X-GitHub-Api-Version\":\"2026-03-10\",\"Content-Type\":\"application/json\"})\n    with urllib.request.urlopen(req,timeout=60) as r:\n        b=r.read()\n        return json.loads(b) if b else None\ndef blob(raw):\n    if len(raw)>=100000:raise ValueError(\"Only complete small UTF-8 administrative text is published\")\n    content=raw.decode(\"utf-8\")\n    b=api(\"git/blobs\",{\"content\":content,\"encoding\":\"utf-8\"})\n    expected=hashlib.sha1((\"blob \"+str(len(raw))+\"\\0\").encode()+raw).hexdigest()\n    if b[\"sha\"]!=expected:raise ValueError(\"Whole blob identity mismatch\")\n    return b[\"sha\"]\nrows=[];entries=[]\nfor run,job in [(46580068844,142412069824),(46580813165,0)]:\n    if job==0:\n        jobs=api(\"actions/runs/\"+str(run)+\"/jobs?per_page=100\")[\"jobs\"]\n        if len(jobs)!=1:raise ValueError(\"Actual second publisher job not uniquely identified\")\n        job=jobs[0][\"id\"]\n    row={\"requested_run\":run,\"actual_job\":job,\"log_read\":False};rows.append(row)\n    try:\n        m=api(\"actions/jobs/\"+str(job))\n        if m[\"run_id\"]!=run or m[\"status\"]!=\"completed\":raise ValueError(\"Only the actual ended administrative job\")\n        row[\"actual_metadata\"]={key:m.get(key) for key in [\"id\",\"run_id\",\"status\",\"conclusion\",\"head_sha\",\"started_at\",\"completed_at\"]}\n        r=subprocess.run([\"gh\",\"api\",\"--allow-escape-sequences\",\"repos/\"+REPO+\"/actions/jobs/\"+str(job)+\"/logs\"],env=dict(os.environ,GH_TOKEN=TOKEN),capture_output=True)\n        row[\"actual_log_returncode\"]=r.returncode\n        if r.returncode:\n            row[\"complete_error_bytes\"]=len(r.stderr);row[\"complete_error_sha256\"]=hashlib.sha256(r.stderr).hexdigest()\n            if len(r.stderr)<100000:\n                name=\".github/diagnostics/root-177-178/job-\"+str(job)+\"-download-error.txt\"\n                sid=blob(r.stderr);entries.append({\"path\":name,\"mode\":\"100644\",\"type\":\"blob\",\"sha\":sid})\n                row[\"complete_error_path\"]=name;row[\"complete_error_git_blob\"]=sid\n        else:\n            raw=r.stdout\n            row.update(log_read=True,whole_log_bytes=len(raw),whole_log_sha256=hashlib.sha256(raw).hexdigest())\n            if len(raw)<100000:\n                name=\".github/diagnostics/root-177-178/job-\"+str(job)+\"-complete.txt\"\n                sid=blob(raw);entries.append({\"path\":name,\"mode\":\"100644\",\"type\":\"blob\",\"sha\":sid})\n                row[\"complete_log_path\"]=name;row[\"complete_log_git_blob\"]=sid\n            else:row[\"chat_read_authorized\"]=False\n    except Exception as exc:\n        row[\"diagnostic_exception_type\"]=type(exc).__name__\nrecord={\"schema\":\"complete-administrative-publication-logs-metadata-v1\",\"actual_observer_run\":os.environ[\"GITHUB_RUN_ID\"],\"actual_observer_head\":os.environ[\"GITHUB_SHA\"],\"observed_utc\":utc(),\"rows\":rows,\"scientific_execution\":False,\"actual_git_pull_performed\":False}\nraw=(json.dumps(record,sort_keys=True,indent=2)+\"\\n\").encode()\nsid=blob(raw);entries.append({\"path\":\".github/diagnostics/root-177-178/complete-log-identities.json\",\"mode\":\"100644\",\"type\":\"blob\",\"sha\":sid})\nref=api(\"git/ref/heads/\"+BRANCH)\nhead=ref[\"object\"][\"sha\"]\nif head!=os.environ[\"GITHUB_SHA\"]:raise ValueError(\"Owned diagnostic branch changed\")\nparent=api(\"git/commits/\"+head)\ntree=api(\"git/trees\",{\"base_tree\":parent[\"tree\"][\"sha\"],\"tree\":entries})\ncommit=api(\"git/commits\",{\"message\":\"Preserve actual complete publisher logs with whole identities; administration only\",\"tree\":tree[\"sha\"],\"parents\":[head]})\napi(\"git/refs/heads/\"+BRANCH,{\"sha\":commit[\"sha\"],\"force\":False},method=\"PATCH\")\nprint(json.dumps({\"actual_result_commit\":commit[\"sha\"],\"whole_metadata_blob\":sid,\"rows\":len(rows),\"scientific_execution\":False}),flush=True)\nPY\n"
+        }
+      ]
+    }
+  }
+}
