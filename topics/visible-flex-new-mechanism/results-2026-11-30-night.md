@@ -169,3 +169,5 @@
 - [R938：强47完整端位置同时满足两幅阈值](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)：δmat/D≥.3007157675、δE≥.0010358869；共同g及全时reach仍开。
 
 - [R935：对向八标真14修正](results/R935-fourteen-spatial-changes-in-the-opposing-eight-point-spin.md)：真幅通过，独η9.467136、κτ1.001107；同g/reach未成。
+
+- [R935：八丘旧g的全外带解析刚性](results/R935-the-rigid-exterior-of-the-eight-cap-stadium-along-analytic-isometric-paths.md)：指定解析及有限XYZ仿射路径类全材δmat≤1.04；无近似阈值或一般族排除。
