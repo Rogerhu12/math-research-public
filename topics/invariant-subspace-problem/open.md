@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-full-eight-cubic-sources-4211-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-pzero-actual-N4-position-4212-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -42,7 +42,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **一般不等311继续：** [三minor/六原低源及九一次D输入](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md)原以u/v/Δ为条件，现在由4136/4175覆盖整个剩余原图。W=bcuvΔ²的三minor共同覆盖含P0费，六原低源普通等于(P0,εB,εC,Rη,Rk,δxΨ)；全部trace/D/F同动，九余源准确κ^e Oi=Ai+𝒟Bi，𝒟=κδx²。自由二次E=C[δx]/(δx²−𝒟/κ)中J15=Jeven E+(δxΨ)，交C保(九行,𝒟Ψ)，𝒟0保δx²0而非δx0。仍须真实高源/K/位置与全余条件，不能从九行或旧freeF界称有限/空。未刊“Ψ+五D头共同单位”已被u1/v2/b=c1/2/m=F3/2/ell4反例否定并撤回；此反例非物理解，不能删除真实even源。一般mraw/p及其它未闭面继续，所有旧失败尾仍按完整快照冻结。
 
-**4176一般311的首均值/曲率共同零面已普通排除：** [完整原来源与32F²终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)证明1∈(I311,mraw,p)，仅付两个头共同理想，不付任何单头全图逆。保独立历史路径：旧等边m0整证付本面的Δ，4136全u/v给同Gram缩放u1；P0带m/p误差返v+1、c−b，完整even/odd身份bκq=N1−P1/3−(ν/2−δ/4)E0−(w−r)N0给q。全射影(p,q,s)=(1)与κ²s=2aF−4N0只在共同面付a/F，再原P1/E1付w/r/ν0，真P2返F+bℓ/2。恢复后的真实D/d/τF给κE2−4b(PB−PC)=32F²，所有finite替换/旧逆/平方误差回原J，含germ/∞/nil。故mraw0面可付p，p0面可付mraw；两面及一般311尚未整体闭，继续各自真实剩余原行。0程序，不依赖4170结果或重播旧源。
+**4176一般311的首均值/曲率共同零面已普通排除。** [完整32F²原终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)给1∈(I311,mraw,p)，仅付共同理想：mraw0中p、p0中mraw；不付单头全图逆。原全部even/odd/射影/κE2−4b(PB−PC)=32F²及finite替换/∞/nil费用保正文与本次完整open快照，独立于4170成功且不重播。两整面及一般311仍按各自原源继续。
 
 **4178整个mraw0首一ν三次：** [完整原恢复/八even](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)以条件p付t±1/z/V，真BP2=3z/2、完整N1含bc ell给ν³−Gν/κ。八even、X²−GX、G0的ν³/X0的ν²厚度及全部原尺度/高K保；旧错F3链撤回，基t/c/B仍开。
 
@@ -54,7 +54,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4180与4188：整个p=q=0已普通排除，q只在整个p0上付单位。** [4180完整低源付款与首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)给m/V/L、I+(p,q)=I+(p,δ)和首行零，保全P2/T1²/pqs射影cover。新[4188真P5与首jet对偶N完整普通1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)不用未刊915的新A/a/ell逆：p/q真实两chart普通恢复A0/∞，两个simple∞整面排除后sum x+y=S。原s/P2付J2/d2，完整Psc保首jet平方e1²；T6三次差商只用3V与有限逆，不选根/不倒ρ2。P3付alpha差，P5给ρ2d2²Hpos=U+原误差且U旧单位；实际hε含σγλ全部因子，完整BN(ε,Z)保κ(m−F)，真N4/N5与原K逆给Npos=0。Hpos=64Npos或−10Npos，明确终端(42)普通1，原q/均值/全nil和射影拼回均保。原物理A1不置0，未使用高系数不删除。一般p0只余q开图，仍未闭。
 
-**4210整个原p0/χraw0面已普通排除，仅在整个p0图新付χ。** [完整原闭合](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)证明1∈(I311,p,χraw)，χraw=BN(T0,ε)/(κδ)为真实未除二极化。4207 run46592651867/job142454028752同源全九S12及八父行返，51核/gcd1/证635181B/SHA1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc；固定目标不改，后七目标乘子0仍全部原行核。八父分母实际整除S0^6，以六项几何和回普通乘子；S_old=S0 numDstar的每因子/真实P2及κδ²付款全保，十二项固定身份回1。4202两实际A的CRT、真N3/全mean/恢复及支持inverse实际父式逐项保；4188 q0旧证下降全p0，B/C∞及nil/真实尺度不丢。Gram乘σ时χ乘σ、合法ε新坐标下χ不变。首次4206空stdin0.064064946s/1无数学返回永保，4207只补stdin同字节首次有参数数学1.567829664s/0，累计1.631894610s；成功不播。停止χraw0后继，继续χ开图真N4与实际位置；未称整个p0、311或ISP完成。
+**4212全p0有真实五germ恢复、两高N位置行及每A位置纤维≤18；低权底仍开。** [完整793行纯证](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md)只用[4210整χ0普通排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)在p0所付χ。用x=1/(B−A),y=1/(C−A)保simple∞为0；固定K的d/e/f为实际2/3/4次。全部低量由m,t恢复，δ=t(e(y)/d(y)−e(x)/d(x))，κ/G/三germ唯一定义及RC/Rell原费完整，保G=σγ²和原尺度。真N3为Dχ(cA+2u)+δ(Γ−χHΔ)，完整N4−指定N3倍数给二阶位置行；P3的aGq0全保，μ2含a/D，实际N-G/trace/低定义差逐项回原。θC−θB=1/t给两真开图，BC交换必须保Γ′=Γ/t²−2Dχ/t³。固定K短Bezout给R=fd−A2e²−A1ed−A0d²的七系数普通unit，绝不把R(x)=0等同全系数零。七固定评价图和x−j的有费逆给首一6，再第二点首一3；每剩余域或Artin低底保全部根/nil与支持，≤18乘底长度，两实际A CRT合≤36。不称一般正维底环全局finite-free、整个QQ有限或原p0空。真实四变量m,t,x,y仍保RC/Rell/全部高P/N/三mean/essential；续P4/P5及实际相容。4210首次空stdin与4207全成功源/回执永保且不重播，χ不迁其他图。
 
 **4184/4185整个p0 q开图J零面已闭，J单位来源保留。** [七真源原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整六低/N2/P2恢复、整φ=4m²+m+2及七raw QQ[m,F]全原返回；唯一run46575238405/job142395958600 0.214445107s/0、gcd1/F4成员。源ad16ddb/输入e7b516/62831B RAM哈希及全部原费用保[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)与本次完整快照，成功不播。F=J0/J可用，只p0，不称一般311闭。
 

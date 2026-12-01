@@ -1,0 +1,36 @@
+{
+  "number": 4212,
+  "message": "isp: prove full p-zero five-germ recovery, genuine N3/N4 position sources and nil-preserving relative bound (4212)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-pzero-actual-N4-position-4212-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-pzero-actual-N4-position-4212-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4212全p0五germ/RC/Rell有费恢复，真N3/N4两位置源与两θ头cover给每A位置纤维≤18/两A≤36，仅相对低权；续高P4/P5/边/mean。χ仅全p0由4210付。4211全m0八源Y≤3，R+1条件14/56不闭；新11×4/330全源输入正写，ν仅全m0。4209 strictsum2两真图/同θ P/H续真实矩源；旧X0单位不迁、旧闭支/冻尾保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4176一般311的首均值/曲率共同零面已普通排除：**",
+      "**4176一般311的首均值/曲率共同零面已普通排除。** [完整32F²原终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)给1∈(I311,mraw,p)，仅付共同理想：mraw0中p、p0中mraw；不付单头全图逆。原全部even/odd/射影/κE2−4b(PB−PC)=32F²及finite替换/∞/nil费用保正文与本次完整open快照，独立于4170成功且不重播。两整面及一般311仍按各自原源继续。"
+    ],
+    [
+      "**4210整个原p0/χraw0面已普通排除，仅在整个p0图新付χ。**",
+      "**4212全p0有真实五germ恢复、两高N位置行及每A位置纤维≤18；低权底仍开。** [完整793行纯证](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md)只用[4210整χ0普通排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)在p0所付χ。用x=1/(B−A),y=1/(C−A)保simple∞为0；固定K的d/e/f为实际2/3/4次。全部低量由m,t恢复，δ=t(e(y)/d(y)−e(x)/d(x))，κ/G/三germ唯一定义及RC/Rell原费完整，保G=σγ²和原尺度。真N3为Dχ(cA+2u)+δ(Γ−χHΔ)，完整N4−指定N3倍数给二阶位置行；P3的aGq0全保，μ2含a/D，实际N-G/trace/低定义差逐项回原。θC−θB=1/t给两真开图，BC交换必须保Γ′=Γ/t²−2Dχ/t³。固定K短Bezout给R=fd−A2e²−A1ed−A0d²的七系数普通unit，绝不把R(x)=0等同全系数零。七固定评价图和x−j的有费逆给首一6，再第二点首一3；每剩余域或Artin低底保全部根/nil与支持，≤18乘底长度，两实际A CRT合≤36。不称一般正维底环全局finite-free、整个QQ有限或原p0空。真实四变量m,t,x,y仍保RC/Rell/全部高P/N/三mean/essential；续P4/P5及实际相容。4210首次空stdin与4207全成功源/回执永保且不重播，χ不迁其他图。"
+    ]
+  ],
+  "indexEntry": "- **311曲率零图的真实五germ恢复、完整N3/N4位置源与全厚度相对位置界** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md)。已证明同固定K上的四变量实际输入及全部普通费用；两θ覆盖、固定七系数unit与六次/三次环境给位置纤维每A≤18、两A≤36。保无穷远/nil/原尺度/全部高源，仅相对低权底，不称一般p0有限或排空。",
+  "logLines": [
+    "4212纯证b88b5c59d67fe56b6a19c07b4d8f59f9e99a7bcd，24492B/793/SHA7df2d94665c4f0bd8dce011724d71fa732c7cea7f6ebd983123928e5d9db0528；root全读793，独推P三阶全部e误差与aGq0、15项N的T4、N4消N3之μA/μ1/μ2/ZN、Γ交换修正及两θ；核四K短除/固定系数泛函、(35)(36)符号与Artin18范围。stable/geometry局核范围按作者§12准确记录，无强制门，0数学执行。",
+    "同p0已付q/χ图以倒数位置x/y保simple∞，实际d/e/f及完整K不自由化。κ=D/δ²,G=q*δ³/(q0D),βg/αg/δg全恢复，原RC/Rell及G=σγ²保；所有低量沿m,t的P0/N2/P2有费像。N3新EN有原系数q*δ²/D，真P3含aGq0；完整N4−(u+η+jmath−βδ)N3=q*δ²FN+全低费，μ2的a/D和所有非χ项ZN原父保。五germ与C/BC边的实际两操作数差全写，不倒新高头。",
+    "χ开图θB/θC普通覆盖：1=t(θC−θB)，真交换δ′=−δ/t²,χ′=−χ,Γ′=Γ/t²−2Dχ/t³,θB′=−t²θC。固定K短除得d/e² Bezout及七系数线性泛函L(R)=1；R(x)只是位置方程，不添系数零。7固定评价图、x−j原逆再首一6，第二点首一3，Artin低底逐局部分量保全根/nil/支持≤18·底长，两A合≤36；不宣正维底环开部全球free或QQ有限。原高P/N/mean/essential全部续。",
+    "4211已推mainf30000db7fdcd2894d8b830b7dfebb3f7d8b1456/06:59:24.169239，run46594709490/job142460853801；actualpull/readf9cdf95ffacb81f3af69285e8bcf8c578165d6c4/06:59:20.742544规则无差，题195753381B。为open<30KB，将4176已闭面长来源缩成正文链接，完整旧段保本次快照。续本四变量真P4/P5/RC/Rell/mean相容、m0新330完整输入与strictsum2真实矩条件，ISP未完。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md",
+      "blob": "b88b5c59d67fe56b6a19c07b4d8f59f9e99a7bcd",
+      "sha256": "7df2d94665c4f0bd8dce011724d71fa732c7cea7f6ebd983123928e5d9db0528"
+    }
+  ]
+}

@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **311曲率零图的真实五germ恢复、完整N3/N4位置源与全厚度相对位置界** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md)。已证明同固定K上的四变量实际输入及全部普通费用；两θ覆盖、固定七系数unit与六次/三次环境给位置纤维每A≤18、两A≤36。保无穷远/nil/原尺度/全部高源，仅相对低权底，不称一般p0有限或排空。
+
 - **311零首均值面之四真PN可逆三次降阶、完整八源及条件R+1有限核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)。已证明四个完整原PN与mean的三角组合消Dj²，使全部八源Y≤3；保原操作数/逆/尺度。R+1整纤维经实际三系数primitive与非零七次必要式给纯核≤14、相对κ模块≤56，仅条件界，未称原面排空。
 
 - **311整个曲率零图之真实极化零面普通排除及χ单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)。已证明1∈(I311,p,χraw)：同源全九S12/八父行实际返回，六项分母回填、真实支持/numDstar单位、十二项恒等式及q0下降完整接回原物理图。仅全p0新付χ，保全部nil/∞/尺度；不称p0或一般311为空。
