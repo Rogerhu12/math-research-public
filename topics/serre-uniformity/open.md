@@ -43,6 +43,8 @@ R1594/1600稀疏、上Banach密度零和原j的o(√T)计数不代有限。R1614
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1681](results/R1681-original-good-CM-Honda-square-Frobenius-descent.md)对原标准Honda源逐式给[p]₀=Fr²、物理E₀的Fr²=−p，故原闭标记ι^(σ²)=−ι；实际[−1]使两marked形变基相同，完整v_src(u_H)逐系数在W(Fp²)。于是β_src、κ_src及b_src分别在原二次未分歧环/剩余域，不把框自身或全部Ω宣为下降。原有理下一位必要条件为N_T^(p²)−N_TD^(p²−1)=0于Sym(V)，D零仍须N_T零；只得Fp²共同比例，尚非有理充分条件。
+
 [R1676](results/R1676-original-two-pure-tests-and-residual-Honda-Abel-phase.md)对同一整积分选两个真实pure中心b、b(1−b³)，比较相邻单位槽，准确锁(β̄_src Ā◇³)^−1=−3A₁⁶及−C̄_*K̄◇=K_old∈Fp×。因此y=−3A₁⁶w；仅原有理盘w∈Zp才给y₀∈Fp，一般几何根不作下降。没有逐项认同两套Honda框，也未消去β_src真实首p、两period零支或原导数条件。
 
 [R1674](results/R1674-original-second-whole-test-normalized-Cartier-inverse-and-four-physical-sources.md)以原整格的规范自伴逆 L 构造第二条真 whole 输入 Φμ(r₂)，保四个实际周期与 c_hLȷv、ηL³ȷv。l=0<t且c_h∈p时两条剩余测试真独立；其余等深、c_h单位和参数相关支不外推。全中心由 π∞[−2W₂(S−B(g,j)S_e)]读取，四源及原D(r)固定；原共同导数在这两条允许行中消去，得到完整下一位行列式(8)。τ/p、c_h/η首位、全CM/SS、G★与两导皆零支均保，尚未证明指定行列式非零。
