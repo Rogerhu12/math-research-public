@@ -1,10 +1,10 @@
 'use strict';
 const C=require('./3f95_strong_waist_moving_equator_physical_cauchy.cjs');
 const P=require('./3f95_strong_waist_paired_wing_live.cjs');
-function embedded(from,oldNr,oldMu,nr,mu){
- const out=new Float64Array(9*(2*nr+1)*(2*mu+1)),h0=(2*oldNr+1)*(2*oldMu+1),h1=(2*nr+1)*(2*mu+1);
- if(from.length!==h0*9||nr<oldNr||mu<oldMu)throw Error('incompatible nested coefficient spaces');
- for(let t=0;t<3;t++)for(let r=0;r<2*oldNr+1;r++)for(let a=0;a<2*oldMu+1;a++)for(let j=0;j<3;j++){
+function embedded(from,oldNr,oldMu,nr,mu,td=2){
+ const out=new Float64Array(3*(td+1)*(2*nr+1)*(2*mu+1)),h0=(2*oldNr+1)*(2*oldMu+1),h1=(2*nr+1)*(2*mu+1);
+ const nt=from.length/(3*h0);if(!Number.isInteger(nt)||nt<1||nt>td+1||nr<oldNr||mu<oldMu)throw Error('incompatible nested coefficient spaces');
+ for(let t=0;t<nt;t++)for(let r=0;r<2*oldNr+1;r++)for(let a=0;a<2*oldMu+1;a++)for(let j=0;j<3;j++){
  out[3*(t*h1+r*(2*mu+1)+a)+j]=from[3*(t*h0+r*(2*oldMu+1)+a)+j];}return out;
 }
 function equalities(grid,weights){
@@ -12,7 +12,7 @@ function equalities(grid,weights){
  for(const t of [0,grid.time.length-1])for(let j=0;j<3;j++){
  const r=new Float64Array(N),tw=grid.time[t];
  for(let f=0;f<n;f++){const alt=grid.label.reduce((a,i,k)=>a+(k%2?-1:1)*grid.b[i][f]/4,0);
- for(let h=0;h<3;h++)r[3*(h*n+f)+j]=alt*tw[h];}
+ for(let h=0;h<tw.length;h++)r[3*(h*n+f)+j]=alt*tw[h];}
  const v=Float64Array.from(r,(x,i)=>weights[i]*x);
  for(const q of R){const d=P.vdot(r,q.primal);
  for(let i=0;i<N;i++){r[i]-=d*q.dual[i];v[i]-=d*q.primal[i];}}
@@ -21,8 +21,8 @@ function equalities(grid,weights){
  }return R;
 }
 function contacts(grids,obs,cfg,settings){
- const n=grids[0].b[0].length/6,N=n*9,wt=new Float64Array(N);
- for(let h=0;h<3;h++)for(let r=0;r<2*cfg.nr+1;r++)for(let m=0;m<2*cfg.mu+1;m++)for(let j=0;j<3;j++){
+ const n=grids[0].b[0].length/6,N=n*3*grids[0].time[0].length,wt=new Float64Array(N);
+ for(let h=0;h<grids[0].time[0].length;h++)for(let r=0;r<2*cfg.nr+1;r++)for(let m=0;m<2*cfg.mu+1;m++)for(let j=0;j<3;j++){
  const f=r*(2*cfg.mu+1)+m;wt[(h*n+f)*3+j]=1/(1+settings.smooth*(Math.ceil(r/2)**2+.35*Math.ceil(m/2)**2)**2);}
  const eq=equalities(grids[0],wt),out=[];
  for(const isK of [false,true]){
@@ -52,7 +52,7 @@ function run(cfg={},parent){
  const o={end:.64,N:64,M:21,degree:27,cells:32,sub:7,b4:.015,alpha:3.5,arcWidth:.56,nr:3,mu:6,
    steps:12,...cfg};const model=C.shooting();
  if(!parent){const p=P.run({steps:8});parent={nr:2,mu:4,c:p.coefficients};}
- const all=embedded(parent.c,parent.nr,parent.mu,o.nr,o.mu);
+ const all=embedded(parent.c,parent.nr,parent.mu,o.nr,o.mu,o.temporal??2);
  const spec=o.grids||[[11,23,5,.337,.291],[12,27,7,.713,.117],[17,35,9,.209,.789]];
  const grids=spec.map(q=>P.data(model,o,...q));
  for(const g of grids)P.move(g,P.actions(g,all),1);
