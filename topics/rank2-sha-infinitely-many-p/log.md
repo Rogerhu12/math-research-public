@@ -169,3 +169,7 @@
 - 2026-11-30 23:50:34 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字审全紧格与base交、深翻译独立性及neutral commutator保持；保所有omitted标subset的真正FS归纳、π-killed whole finite quotient、split normvar整retraction，再做完整old Fourier与精确norm校正；未把局部norm当全局norm。 发表前两库真实pull --rebase成功：公开d56ff3219ba49d24a03b799db1cf746a30a5cfad（2026-11-30 23:50:29 UTC）、私库21076c820c32b16ce764ffb225becdf31319f39d（2026-11-30 23:50:34 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 23:59:39 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字核同一全−959无权/属权两Q字符和两种aux q射线、独立高torsion/Kummer域、相反Frobenius底线及全部Weil符号。将A−B=2YDη明确放在完成Jacobian类，2(A−B)是实际整divisor代表；T3原水平2B与两真vertical3分支逐项保留。 发表前两库真实pull --rebase成功：公开b2a384106a7e2e3f77a9edf09bc70461ff8c3045（2026-11-30 23:59:32 UTC）、私库3c56d8d9b10bbf07481574621d198bc9f5469b8c（2026-11-30 23:59:39 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:06:29 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐式复核完整四维旗标整格、H_B的p指数、全模形式Hecke系数对偶、同层微分中的p/6项、特殊纤维分量函数度及固定有限jet界；原始Sahu v1 Theorem1.1/(1.2)和Jordan–Ribet–Scholl§2.2两分量模型已核。发表完整J[p]上的短Hecke展开，保留S改变端旗及垂直/无穷项的未付限制。 发表前两库真实pull --rebase成功：公开f4523224c1782f3fdcf2b9b2e0e1191dd1a904eb（2026-12-01 00:06:18 UTC）、私库e411fe229829b6affbcdb134e531715fe4eceb7a（2026-12-01 00:06:29 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:06:44 UTC｜推送非快进后立即两库真pull --rebase：公开a14c5b0f1275fd4274fcfe04df762d5c30e7dd66（2026-12-01 00:06:40 UTC）、私库d7f21ed41f203436e8810ff38c9a2f5c421cb311（2026-12-01 00:06:44 UTC）；四README未变、QUEUE保持，重推同一结论。
