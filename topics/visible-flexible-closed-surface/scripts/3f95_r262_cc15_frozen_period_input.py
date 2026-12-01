@@ -12,6 +12,8 @@ import numpy as np
 FIELD = "cc15b6f994ac04dff33669dd4b37aa593c59e9992e564e23ed704943477455eb"
 ARCHIVE = "feb2d04eef7179b06e0079f9535a17130946449f160903540a41beeb0ced17e1"
 NATIVE = "c493afb3920915cf8ac12add0f7f004e9ab83b4c46a8fe5242f454341a8cba78"
+PARENT = "ef48d964f823a5ab22e252dae91a61c5276d323ba16087e64e5c46e45ef05922"
+DIRECTION = "829dadf427a98b686845f0f856f0ba283274c641717a5cdc6f79fbd268042c6f"
 OLD_UNITS = "53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d"
 
 
@@ -27,6 +29,10 @@ def load_family(native_factory, candidate, native_parent, old_reference):
         dims = tuple(int(z[k].item()) for k in ("spans", "modes", "time_degree"))
         if physical_digest != FIELD or dims != (24, 5, 3) or controls.size != 3168:
             raise ValueError("different cc15 control tensor or basis")
+        if (str(z["period_trial_parent"].item()) != PARENT
+                or str(z["period_trial_direction"].item()) != DIRECTION
+                or float(z["period_trial_fraction"].item()) != 1.):
+            raise ValueError("period-trial ancestry differs")
         if float(z["basis_rotation_rate"].item()) != 1.:
             raise ValueError("different physical angular registration")
 
@@ -54,6 +60,17 @@ def inspect(args):
         field = load_family(args.native_factory, args.candidate, args.native_parent, args.old_reference)
     finally:
         sys.argv = previous
+    if bool(args.period_parent) != bool(args.period_direction):
+        raise ValueError("provide both source tensors for the optional arithmetic replay")
+    if args.period_parent:
+        with np.load(args.period_parent, allow_pickle=False) as p, np.load(args.period_direction, allow_pickle=False) as d:
+            parent, direction = p["c"], d["direction"]
+            for tensor, expected in ((parent, PARENT), (direction, DIRECTION)):
+                if (tensor.shape != field.controls.shape or tensor.dtype != np.float64
+                        or hashlib.sha256(np.ascontiguousarray(tensor, dtype="<f8").tobytes()).hexdigest() != expected):
+                    raise ValueError("different period parent or direction")
+            if not np.array_equal(parent + direction, field.controls):
+                raise ValueError("full period step does not reconstruct cc15")
     low = float("inf")
     largest = 0.
     x = np.array([.17, .51, .89])
@@ -84,11 +101,14 @@ def inspect(args):
         source_time_endpoint=field.space.time_endpoint, rotation_rate=field.rate, charts=6,
         sampled_initial_points=72, sampled_positive_time_points=216, sampled_initial_minimum_eigenvalue=low,
         sampled_relative_spectral_error=largest, accepted_in_old_discovery=False,
-        fixed_solver_steps=0, whole_metric_or_tube_proved=False), allow_nan=False), flush=True)
+        fixed_solver_steps=0, parent_plus_direction_replayed=bool(args.period_parent),
+        whole_metric_or_tube_proved=False), allow_nan=False), flush=True)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     for option in ("native-factory", "candidate", "native-parent", "old-reference", "out"):
         parser.add_argument("--" + option, required=True, type=Path)
+    parser.add_argument("--period-parent", type=Path)
+    parser.add_argument("--period-direction", type=Path)
     inspect(parser.parse_args())
