@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:38:44 UTC，main fa3e7e0b7e6e7469f54e659b2e2dd59542effd05。
-私库：2026-12-01 02:38:48 UTC，main 2c64d5e7d887c2a10954ad3234ae3c9f4ccbc833。
+公开：2026-12-01 02:38:58 UTC，main a281e9881258a35accbc12573c8ee0b885e8f6ef。
+私库：2026-12-01 02:39:02 UTC，main 2c64d5e7d887c2a10954ad3234ae3c9f4ccbc833。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -48,3 +48,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 已证明：同M的旧负strict全restriction核及whole ordinary norm交都恰L=kµ⊕pΓ(维3)，已由p阶strict源实现；whole正ordinary norm交=J⊕D。M有真六维p辛直因子，但ν/真正p²根绝非任何usual norm。 [完整证明](results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)。
+
+已证明：原−959全属迹由一个固定tame模曲线到X0(32)的真map读出；满q标完整Σkσ^k的微分在每个physical p位/每个component皆有unit尖点系数。指定最大CM值仍待证不p除。 [完整证明](results/R1082-e137-integral-genus-map-and-the-primitive-differential-of-its-all-line-derivative.md)。
