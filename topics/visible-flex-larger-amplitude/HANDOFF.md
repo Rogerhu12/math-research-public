@@ -75,4 +75,4 @@ root于2026-12-01T17:52:46.694356+00:00在公共Actions临时partial sparse clon
 
 - **R1291。** 只改一次初截圈，真两平环/全部6jet/三world矩、全reach≥.317及初g<1.87e−5已付；比较场终纵Gram>1.8，非共同g。[证明](results/R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md)。
 
-<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull 6c208563de6c76cef4744de7bd08d0c2ea680dac
+<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull 92eeabd050f045054e973a6c517b141e197ab3ff
