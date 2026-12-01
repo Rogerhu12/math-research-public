@@ -17,6 +17,8 @@ FAMILIES = {
         "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-"),
     46162184631: ("R764", 12, 393487,
         "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-"),
+    46165595977: ("R766", 24, 394107,
+        "topics/visible-flex-larger-amplitude/notes/r766-cyclic-ring-46165595977-1-"),
 }
 
 def prepared(item, publisher):
@@ -25,7 +27,7 @@ def prepared(item, publisher):
     rows = spec.get("delete_entries", [])
     original_run = spec.get("actual_terminal_run", {}).get("id")
     if spec.get("schema") != SCHEMA or original_run not in FAMILIES:
-        raise ValueError("Only the reviewed R771, R774 and R764 generation chains are supported")
+        raise ValueError("Only the reviewed R771, R774, R764 and R766 generation chains are supported")
     family, count, total_bytes, prefix = FAMILIES[original_run]
     if len(rows) != count:
         raise ValueError("The reviewed complete " + family + " retirement scope differs")
