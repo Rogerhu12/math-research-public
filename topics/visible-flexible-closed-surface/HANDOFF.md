@@ -46,10 +46,10 @@ remote run46532137083/job142248538171@aa9fbf3a仍算fresh正常父506d，45c肩/
 
 ## 5. 规则同步与正常Git
 
-最新规则核对：2026-12-01 00:09 UTC，公开runner实际公pull/rebase 2ca3633d97b74e2b89dd478c1d1ce25673d3e837；私成功pull aea3c2660b79420581bf211edaf611151ad39449。三README blob无差异；run46532137083，私仓输出已捕获。
+最新规则核对：2026-12-01 00:11 UTC，公开runner实际公pull/rebase 1e4bf83b88336dec994e4642c7c42b72f567cb5b；私成功pull 65d1d73dbd4ae91f4b3f69eee919b1b1295c1053。三README blob无差异；run46532137083，私仓输出已捕获。
 
 23:53:34公pull后同时核私658a16c85b2ea41a5f346c25fe303e8c1f9f0727；23:53:53私pull后再核全部。runner同轮公ddb7674d0bb617289815b5e86ab535cf925f483c/私aea3c2660b79420581bf211edaf611151ad39449同blob；前读规提交全保前H。
 
-已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull立即核差异照做，至少每小时双pull，下一≤01:04 UTC。非FF立即pull --rebase再推到成功，绝不强推。root管主索引，agents独有worktree/index；执行器恢复后只正常Git，令牌仅临时CLI。新代理按根§16，当前三原代理都在继续。
+已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull立即核差异照做，至少每小时双pull，下一≤01:06 UTC。非FF立即pull --rebase再推到成功，绝不强推。root管主索引，agents独有worktree/index；执行器恢复后只正常Git，令牌仅临时CLI。新代理按根§16，当前三原代理都在继续。
 
 持久git-current-public/private为当前，git-public仍旧source别名；旧source整字节回盘保持路径。根§15禁大数组/全证/mesh进Git、Release、Actions artifacts/cache。交付用真实用户文件；H<10KB、md<100KB、题<200MB，不加审批门，只有真正达到全部标准才收尾。
