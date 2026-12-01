@@ -117,6 +117,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B全位置投影§5](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：三角Taylor三角化+真端校正严格保任选阶/端，lock0支全放首速与端。实际空间导A及全角B的双伪逆直接给全球XYZ，2N+1角使有限材点共框L²目标精确积分；可变轴导经normal equations回流，非用逐点polar替代闭合。新真实首速可由整角第3体矩单独证δE>0，幅与厚仍独立。
 
+- R938 [真实双材分母求解](scripts/r938_register_the_attained_rational_helical_motion_by_material_time_and_independent_terminal_cartesian_columns.py)：10件e026图仅取官15498056032真0及原固定g，三个最坏时间边联求全材正钟、独立v分母、七XYZ层/末端、原生null场与三个高商；真实两格及所有短材积分读同一场，逐步重证整D与双O3材幅。60/120/240/272标记证只属精确有理伴随的冻结binary六迹，实际浮点/积分/空间误差尚未桥接；全连续解标志false。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

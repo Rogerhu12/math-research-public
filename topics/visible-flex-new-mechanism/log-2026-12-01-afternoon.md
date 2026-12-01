@@ -101,3 +101,16 @@ cfg8dd375cf1c02e372eb997a90a0e502c359a64c43仅identity后缀/入口SHA/官方失
 ba0e30d7c64eb82e13666aaf25986b1d28a1c2a1前缀4ce8全文逐字相同，只增§5；根已逐式读。ψj=(sinθ/2)^j的half-angle Taylor三角矩阵对角1，消前j0阶后的uλ及高阶χ保持真初jet；可选χ(E−X−Σuλ(π)SCλ)保全端及spatial jets，无端支直接全放。A C Bᵀ的解A†U(B†)ᵀ给两个正交投影，允许常数/重复字典；2N+1角仅积分≤2N的有限点残差，不授Gram sup或全材curl。
 
 Rodrigues轴导r·δQav=δa·[sinθ(v×r)+(1−cosθ)((a·v)r+(a·r)v)]，δa切向时标准归一全域光滑。当前拟合coeff对能量的导在固定数值rank下由正规方程消，有限步仍须重新实际全位置。初速释放后精确angular频率2/4与3给projective中体的中心第三复体矩导；面积协向量及centroid修正逐式验，刚体轨道切空间上此分量为0，严格非零可证近中两像非全等，若未分离只记unresolved。Pressley–Segal原书§3.5 Prop3.5.3已从大学原PDF检索核单loop的semisimple密度；不借它证明材场参数的全球闭合或近似。新七源另待H89真父，不新触发旧科学。
+
+
+## 2026-12-01 — 从Rational真0实态联求两材分母、三商和七XYZ层
+
+<!-- reviewed-publication-key: r938-actual-solve-from-the-rational-zero-state-with-two-independent-material-denominators -->
+
+最终10件图e026a3b66f99b08cf7b985ac645783e15d3fbf9c根已逐字读8科学源及cfg/WF；最后b9acc38803a9b6798d6867bdd6fc7643a6ea5ff0只明确标点证的代数伴随范围，cfg e2cd330da77c92cf80c8082ee8eef1268913ee72/WF ed247462a9a45c1f6daa5e620c50ebbb5aeb4cc4同步SHA。
+
+原八正权W及LIFT是Fraction；长除QUOTIENT/TAILS解析实体在λ全1严格消正次商，两端及全部空间迹保。独立v=t+c t(1−t)、c=.5+(1+δ/2)m_k/8，δ∈[-1,1]；完整真实m归一/二阶链、E=(1+v²)^−2和delta/gamma/tail/XYZ Jacobian、原短材两端矩逐式核。7 Bernstein正层末×4归一真实终端；实际P/H²的切/Hess分母3/4、Gram/curvature/两序球相同解析六迹，主方向与rank/非零弦分开。
+
+真父46664591549/142702947738/15498056032/513295B/SHAab2573fac7b671b7dd8573a7b97cc550e44c12bfd776194d8a755d1bd39d7113、q0dcf580f…、0/192/32和新519650462211ns固定；全部先前14/19/24/6与非线性138祖态各pin。原首6比较变量必须0、物理节点/共同clock/初态各校；一次零改动真实短积分对照不当新候选。入口不锁坏terminal，高商全消另实际测，再28访1330秒联求。两全材网9/17及追加真实坏时，V跨格同选，双轴polar只投影至真正XYZ，不充当闭合。
+
+精确时间标记由指定binary材数据经有理LIFT、乘积及尾消重建；数值网格用舍入MF/QF等中间量，尚无向外roundoff/短积分/空间误差包，结果scope明说。终点证对二进制新旧coeff精确加再转换并扣osc，材料/整像/D按当前真实新端重算，像下界可0。科学只在本公开WF实跑，未把源码写成完成结果。
