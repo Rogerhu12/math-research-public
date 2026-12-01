@@ -232,3 +232,5 @@
 - [Whole marked ambient translations, unit-speed chord contraction and the area-reach diameter bound](results/R940B11-an-ambient-motion-carrying-labelled-positions-and-preserving-their-spatial-two-jets.md)：全局三fibre剪切精确携带有限真实标点且保持其完整空间二jet；固定轴避两类全时弦方向、初高度异，三层显逆det1，有限宽重叠时仅失插值不失全局可逆。另以Pythagorean速度和单调轴的全R³图使真实末弦收缩、轴线弧长不变，Gram改动只有真实混合项；全球g/κ/球仍需修。完整A≥2πreach·D由内缩连通球心、每投影面积和表面积公式得到，初reach≥.1D时真面积上界可归一材料幅，不能用采样量。
 
 - [椭圆横截面的三重弯曲及新的三次参数](results/R935-elliptic-horizontal-sections-and-the-threefold-cubic-of-a-closed-material.md)：非旋转g、五个偶通道、无迹平方调谐、离散半转和独立volume矩像差；连续根与有限实材分列。
+
+- [三次相容宽处对任意初像的面积必要条件](results/R935-the-initial-area-bound-at-the-cubic-compatible-quartic-width.md)：同一初D0连接管体积、近g面积和另一时刻精确中体曲率；原根/谱不重算。
