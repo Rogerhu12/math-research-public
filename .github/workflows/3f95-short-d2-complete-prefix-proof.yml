@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 0049441e9b43403d23b4c568d8e0fa5a363e1c59
+          ref: a747b7029b5cec0fda554fefad6c7075c56f9eae
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -40,11 +40,11 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_finite_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_meshes.py"
           node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_positions.cjs"
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_run.py"
-      - name: Restore true eight-step graph and certify its continuum metric and normal tube
+      - name: Export three R448 embedded meshes and advance all nine physical harmonics
         shell: bash
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
           PUBLIC_WRITE_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/complete-proof"
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_r448_mesh_and_next.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/complete-proof"
