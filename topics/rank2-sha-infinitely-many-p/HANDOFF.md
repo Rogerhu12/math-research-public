@@ -40,7 +40,7 @@ ordinary ray p split KI、χ137=−：whole usual检测、sameq W′unit、log/p
 
 ## E219：较小原扭曲地方
 
-E219:y²=x³−219²x exact rank2、Sha[2∞]=0。K−23类数3、2/3/73split；E73负迹及cubic λ父非挠、whole usual参考和sameq first moment unit已付。原3-twist真正两descending支V++V−=−2W而目标4εχ(q)(V+−V−)，原差未知。split q完整q−1非水平数组、octical Katz第四矩/ε√69及sameq两λ之一unit均付，Γ槽仍欠。真det1 kernel完整三signed maps可用109-Kummer调成unit。更强地，完整原Γ数组在**指定Gaussian θψ^(κ−1)**上任预定高权倍数列无限非零，去p权函数非恒零，权零阶有限却未证0。Mumford真theta格、全有限prime图及Heisenberg nil均保全部标记。[完整E219旧记录](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)。
+E219:y²=x³−219²x exact rank2、Sha[2∞]=0。K−23类数3、2/3/73split；E73负迹及cubic λ父非挠、whole usual参考和sameq first moment unit已付。原3-twist真正两descending支V++V−=−2W而目标4εχ(q)(V+−V−)，原差未知。split q完整q−1非水平数组、octical Katz第四矩/ε√69及sameq两λ之一unit均付，Γ槽仍欠。真det1 kernel完整三signed maps可用109-Kummer调成unit。更强地，完整原Γ数组在**指定Gaussian θψ^(κ−1)**上任预定高权倍数列无限非零，去p权函数非恒零，权零阶有限却未证0。Mumford真theta格、全有限prime图及Heisenberg nil均保全部标记。原权零G=θψ^(p−2)/A有4(p−1)真简单极及显式留数核/Miller式；每深p^a有同一函数极度≤4(p−1)J（a≤p−2时J=a），真实(φ−pu)保全标，尚无总和非零。[完整E219旧记录](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)。
 
 ## E389 与其他原门
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-gaussian-all-supersingular-poles-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-gaussian-linear-poles-every-precision-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-gaussian-all-supersingular-poles](results/R1082-all-the-supersingular-poles-of-the-original-gaussian-weight-zero-function.md)：原weight-zero G在全部4(p−1)超奇旗真简单极，显式r_S和genus-one核/Miller式精确计算完整Γ读数，并保一次Fr；仍需控制全标求和抵消。 正文d8eaa45d211439d18141372b0d4a078be78fa2f6；执行端不可用期间依根8/17以Contents小文本发表。
+[original-gaussian-linear-poles-every-precision](results/R1082-a-linear-pole-bound-at-every-precision-for-the-original-gaussian-weight-zero-digit.md)：完整权零G∞在模p^a由极度≤4(p−1)J的单一有理函数给出，J=floor((p+1)/p(a+1/(p−1)))、a≤p−2时J=a；(φ−pu)真整可逆，仍欠全signed trace非零。 正文02a1a89b601c56356f11a66b44f75dbf517532a0；执行端不可用期间依根8/17以Contents小文本发表。
