@@ -4,23 +4,23 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：fb6ef88a5431b392f5cdee0234d899c422c19ae7**（2026-12-01 02:27:34 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:05:54至2b62b6cc，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0205.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：72ee28e46e68d1aa88875e5110501d0c0fd94582**（2026-12-01 02:32:18 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:05:54至2b62b6cc，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0205.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近02:05:54已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-Mordell-cross-residues.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-original-radical-tower.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：同一原点、原分母与本位零支
 
+[R1654](results/R1654-original-radical-tower-class-groups-and-the-prescribed-Mordell-character.md)在同一原S⊂N的全部pⁿ根式塔上，p-strict/S-relaxed群严格等于Hom_Gn(Cl(T_n,S),E[pⁿ])；中央−I消H¹/H²，p惯性非零像含二维V，不能经循环根式被杀。非p先到D₁付全部finite反下降。秩一支得到整个Mordell局部点商的对偶(6)，单素长度恰min(n,jℓ,bℓ)；原η−z字符沿实际理想范数的升层恰等价R1652原行。全部未知类群零/非零支保留，类群或Selmer下界不构成矛盾。
+
 [R1652](results/R1652-prescribed-Mordell-row-and-exact-finite-level-lifts-at-the-original-support.md)在R1649秩一支，原同B且其它地方真正finite的pⁿ提升恰由n≤j_*与唯一Mordell行控制：n≤b自动，b<n须C_b(W)=Σ_B3ma·b_ℓ(δ(W/pᵇ))=0。保每个ℓ的完整v_p(ℓ+1)、Fr平方/2、独立当地根及同一p位任意finite lift；允许层的准确类数为(7)。0<b<j_*且唯一最低位时，同B最高层降为b；未断言原B实际必满足该条件，全H¹上界仍j_*。
 
 [R1649](results/R1649-rank-one-Mordell-generator-and-cross-residues-at-the-actual-negative-primes.md)在s4、h₀非单位且B₄≠0的原支，由好超奇CM逆定理得同一E有理/解析秩一且Sha[p∞]=0。唯一全局λ把普通类写成λδW；原所有负位的整Frobenius平方为−ℓ，故实际余数读作−λ[(ℓ+1)/p]W̄，回有理线除二。c=0给同B的交叉幂剩余式(4)，保有向Artin均匀元。三系数塔的精确full H¹深度与另两普通Selmer入口均已付；所有B倍点同时零及非CM Sha支仍保留。
 
-[R1647](results/R1647-good-prime-integral-unit-coordinates-and-weight-p-single-divisibility-exclusion.md)s4完整AH整格给 B₄=(h_(p−1)^σ−h_(p²−1))/p²−h_(p²+p−2)^σ。中心非单位时c=0恰B₄≠0，给唯一z_p=η_p普通类；正根数迫权p高值不只被p除一次，中心非单位时两个高值在p²且B₄=0，保原模p³约束、两σ混合与全部尾。
-
-[R1645](results/R1645-original-two-high-CM-values-and-the-ordinary-Kummer-line-at-the-denominator.md)s3原c=0恰两个真实高权L_a,L_a′至少一个为p单位。完整pf范数、OV有理角色指数与逐角色Rubin上界给同一Robert单位的整指数；除p^b后单位轨Kummer仍是原V，两本位坐标分辨strict/ordinary/非finite。仅第二高值单位时给唯一z_p=η_p；B有限坐标仍须实际检测。
+R1645(s3)/R1647(s4)原满导子Robert单位整指数与两槽判据沿前态：s3两个真实高值至少一单位恰c=0，s4中心非单位时c=0恰B₄≠0。B₄=(h_(p−1)^σ−h_(p²−1))/p²−h_(p²+p−2)^σ；正根数权p单次整除被排，模p³约束及各真σ完整保留。primitive单位轨Kummer仍是原V，strict/ordinary/非finite本位三支不混。
 
 R1643–44原Robert读数非零恰Sel_p零；非零中心p赋值为偶数。s3首高值恰p整除只给(c,t)=(1,0)/(0,1)及负根数；正号非零Sel迫p²整除。更深、负号及全部中心零支未排。R1638–40满导子、坏p中心、虚单位与严格群的全部方向/规范沿归档，指定η_p延拓不由总和零自动取得。
 
@@ -56,4 +56,4 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1沿已付R1650/53原整逆和4Q_H²共轭继续消费真实r₀/P2；弱Bol扩张须保实际cusp修正，不能把其核上的原非零carry冒作矛盾。global沿已付R1651同CM Bockstein的全SS/actual短cusp行，继续真正E_M限制非零。O2沿已付R1652原同B有限层判据，继续原V根式类群及单β_F零；各B全零/相消与高阶整除支均保。最近实际pull为Actions02:05:54，两README空差异；下一次实际pull不晚于03:05:54。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
+O1沿已付R1650/53原整逆和4Q_H²共轭继续消费真实r₀/P2；弱Bol扩张须保实际cusp修正，不能把其核上的原非零carry冒作矛盾。global沿已付R1651同CM Bockstein的全SS/actual短cusp行，继续真正E_M限制非零。O2沿R1652/54同B有限层及实际范数字符，继续原Robert单素导数的真实p条件和单β_F零；各B全零/相消与高阶整除支均保。最近实际pull为Actions02:05:54，两README空差异；下一次实际pull不晚于03:05:54。原生恢复即核未推763a73cf。持续工作，不等阶段回复。

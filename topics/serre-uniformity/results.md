@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一原根式整塔的自然类群、局部点商与指定字符**：[R1654](results/R1654-original-radical-tower-class-groups-and-the-prescribed-Mordell-character.md)在同一原S⊂N的全部pⁿ根式塔上，p-strict/S-relaxed群严格等于Hom_Gn(Cl(T_n,S),E[pⁿ])；中央−I消H¹/H²，p惯性非零像含二维V，不能经循环根式被杀。非p先到D₁付全部finite反下降。秩一支得到整个Mordell局部点商的对偶(6)，单素长度恰min(n,jℓ,bℓ)；原η−z字符沿实际理想范数的升层恰等价R1652原行。全部未知类群零/非零支保留，类群或Selmer下界不构成矛盾。
+
 - **原反向Hecke整提升、4Q_H²共轭与完整斜率形状**：[R1653](results/R1653-original-reverse-divided-Hecke-and-marked-Igusa-Cartier-square.md)以同级整Bol₂提升计算完整反向Bockstein，内点/1/∞全部保留，得反臂Smith=(1,p,…,p)，故pT_p⁻¹在两格整。其平方经原全节点同构严格为4Q_H²，双σ及ε^(p+1)回程全付。原整个2k块斜率恰1−1/(2d₀)重2d₀、其余1；d₀是原Q_H²零处唯一Jordan长度，d₀=1恰母Gram非零。指定P3等价原D(r)被该平方杀，P2和母Gram零支均独立保留。
 
 - **同一原B上的有限层提升与唯一Mordell行**：[R1652](results/R1652-prescribed-Mordell-row-and-exact-finite-level-lifts-at-the-original-support.md)在R1649秩一支，原同B且其它地方真正finite的pⁿ提升恰由n≤j_*与唯一Mordell行控制：n≤b自动，b<n须C_b(W)=Σ_B3ma·b_ℓ(δ(W/pᵇ))=0。保每个ℓ的完整v_p(ℓ+1)、Fr平方/2、独立当地根及同一p位任意finite lift；允许层的准确类数为(7)。0<b<j_*且唯一最低位时，同B最高层降为b；未断言原B实际必满足该条件，全H¹上界仍j_*。
