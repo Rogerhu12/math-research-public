@@ -1,0 +1,5 @@
+Resume the actual discovery and separately frozen metric continuation.
+Workflow source: 95f1c0cef5ae88ecf68b953459fa1163b4f5ea6e
+Science: 45ddd50dfd75d139ba2ce47de7fafbf66ef181c8
+Runner SHA256: 76491b97b5e1232215cfcb5a9bfde6c0222e7d4574fd07d28d23c3ab6c1a3aef
+Previous run 46593696050 completed the actual first complete normal solve, then stopped while publishing because a handoff compaction had removed the unique rule-read marker. The marker and size margin are restored. This is not a mathematical failure or a nonlinear accepted field.
