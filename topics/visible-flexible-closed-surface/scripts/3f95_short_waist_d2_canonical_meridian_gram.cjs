@@ -38,15 +38,19 @@ function units(v){
 const science=()=>Object.fromEntries([__filename,...Object.keys(require.cache).filter(x=>path.basename(x).startsWith('3f95_'))]
  .map(f=>[path.basename(f),sha(fs.readFileSync(f))]));
 function certify(dir,goal,angles,steps,maxLevels,outfile,originalReceipt=null){
- const dat=input(dir),o=cubic.create(dat.field,dat.physical,dat.chart,angles,steps),allow=gram.markAllowance(o,goal);
- const origin={...o,physical:[o.physical[0]]};
- const witness=gram.pointWitness(origin,Math.round(4.5641255448901425*16384/(2*Math.PI)),.19715973003374582,true);
- const id={parent,band,material,physical:[first,second],goal,angles,steps,sources:science()},key=sha(JSON.stringify(id));
+ const data=input(dir);
+ return certifyInput(data,goal,angles,steps,maxLevels,outfile,originalReceipt,[11901,.19715973003374582]);
+}
+function certifyInput(dat,goal,angles,steps,maxLevels,outfile,originalReceipt,witnessPoint){
+ const o=cubic.create(dat.field,dat.physical,dat.chart,angles,steps),allow=gram.markAllowance(o,goal);
+ const origin={...o,physical:o.physical.slice(0,-1)};
+ const witness=gram.pointWitness(origin,witnessPoint[0],witnessPoint[1],true);
+ const id={parent,band,material,physical:dat.tags.slice(3),goal,angles,steps,sources:science()},key=sha(JSON.stringify(id));
  let rows=o.spans.flatMap((spans,j)=>spans.map((z,i)=>[j+3,i,z.a,z.b])),paid=0n,high=0,history=[];
  const width=r=>units(r[3])-units(r[2]),total=rows.reduce((a,r)=>a+width(r),0n);
  if(originalReceipt&&!fs.existsSync(outfile)){
    const raw=fs.readFileSync(originalReceipt),old=JSON.parse(raw);
-   if(sha(raw)!=='31bf520b38bf6c3527281f2064dff0595806897aadba4335c7182bd62f3ff718'||
+   if(dat.tags.length!==5||sha(raw)!=='31bf520b38bf6c3527281f2064dff0595806897aadba4335c7182bd62f3ff718'||
      old.key!=='e4994d2a66dad2fbf4ee219ef1916cac2aab50fa7a1e21798ccd75c502a8baca'||
      old.id.parent!==id.parent||old.id.material!==id.material||old.id.band!==id.band||
      old.id.physical.join()!==id.physical.join()||old.id.goal!==id.goal||old.total!==String(total)||
@@ -61,7 +65,7 @@ function certify(dir,goal,angles,steps,maxLevels,outfile,originalReceipt=null){
  }
  const write=report=>{fs.writeFileSync(outfile+'.tmp',JSON.stringify(report)+'\n');fs.renameSync(outfile+'.tmp',outfile);};
  if(paid+rows.reduce((a,r)=>a+width(r),0n)!==total)throw Error('incomplete initial partition');
- console.log(JSON.stringify({key,material,physical:[first,second],witness,allowance:allow.extra,goal}));
+ console.log(JSON.stringify({key,material,physical:dat.tags.slice(3),witness,allowance:allow.extra,goal}));
  for(let level=history.length;level<maxLevels&&rows.length;level++){
    const next=[];let passed=0;
    for(const row of rows){const [j,i,l,r]=row,v=cubic.bound(o,j,i,l,r,goal).score;
@@ -83,5 +87,5 @@ if(require.main===module){
  if(!out)throw Error('usage: INPUT-DIR GOAL ANGLES ODE-PANELS MAX-LEVELS RECEIPT');
  certify(dir,Number(goal),Number(n),Number(steps),Number(lev),out,originalReceipt);
 }
-module.exports={input,certify};
+module.exports={input,certify,certifyInput};
 

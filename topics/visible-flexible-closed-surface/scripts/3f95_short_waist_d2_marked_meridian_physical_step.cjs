@@ -15,7 +15,7 @@ const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
 const mul=(v,t)=>v.map(x=>x*t);
 const sub=(a,b)=>a.map((x,i)=>x-b[i]);
 const cross=(u,v)=>u.map((_,i)=>u[(i+1)%3]*v[(i+2)%3]-u[(i+2)%3]*v[(i+1)%3]);
-function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative,previous=null,rieszLength=0,angleRange=null,normalPasses=0) {
+function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative,previous=null,rieszLength=0,angleRange=null,normalPasses=0,bendStrength=0,trialExchange=false) {
  const [begin,endAngle]=angleRange??[0,NU];
  if(![begin,endAngle].every(Number.isInteger)||begin<0||begin>=endAngle||endAngle>NU||
     (angleRange&&STEPS!==0))throw Error('angular block must be a valid observation range');
@@ -64,14 +64,14 @@ function ev(X,D,al,cuts,Kcap=1/.3833){let G=0,K=0,Dm=0,flat=-1e50,at=[],gcomp=[0
  if(sg>0&&s.j===4&&s.t>=1/6)put('B',sg,khi,x1,x2);}
  put('D',1,di,0,0);}}
  return {G,K,D:Dm,flat,at,gcomp,bins};}
-function makeCuts(old){let rows=[];for(let type of ['G','K','D','B']){const candidates=[...old.bins.values()].filter(q=>q.type===type).sort((a,b)=>b.val-a.val).slice(0,type==='G'?120:type==='B'?24:32);
+function makeCuts(old,metricPeak=old.G){let rows=[];for(let type of ['G','K','D','B']){const candidates=[...old.bins.values()].filter(q=>q.type===type).sort((a,b)=>b.val-a.val).slice(0,type==='G'?120:type==='B'?24:32);
  for(const z of candidates){const {sg,val,x1,x2,s,p,v,u,a,b,cc,area,n}=z;let fac;
  const t=v.map((c,i)=>x1*c+x2*u[i]),empty=()=>[0,0,0];let rr=Array.from({length:6},empty);
  if(type==='G'){fac=1;rr[1]=mul(t,2*sg*x1);rr[2]=mul(t,2*sg*x2);}
  else if(type==='D'){fac=1;rr[0]=mul(p,2/Math.hypot(...p));}
  else{fac=type==='B'?2:.4;const k=sg*val,acc=a.map((v,i)=>x1*x1*v+2*x1*x2*b[i]+x2*x2*cc[i]),tg=sub(acc,mul(n,k)),v1=sub(mul(cross(u,tg),1/area),mul(t,2*k*x1)),u1=sub(mul(cross(tg,v),1/area),mul(t,2*k*x2));rr[1]=mul(v1,sg);rr[2]=mul(u1,sg);rr[3]=mul(n,sg*x1*x1);rr[4]=mul(n,sg*2*x1*x2);rr[5]=mul(n,sg*x2*x2);}
  let J=new Float64Array(ncoef);for(let [i,B,H,F] of s.br)for(let k=0;k<nc;k++){const [axis,C,Cp,Cpp]=s.az[k];J[i*nc+k]=fac*(rr[0][axis]*B*C+rr[1][axis]*H*C+rr[2][axis]*B*Cp+rr[3][axis]*F*C+rr[4][axis]*H*Cp+rr[5][axis]*B*Cpp);}
- const offset=type==='G'?val:old.G+fac*(val-(type==='K'?(faceMargin?2.6055:1/.3833):type==='D'?3.833:(faceMargin?-.008:-1e-6)));rows.push({kind:type==='B'?'K':type,b:offset,J});}}
+ const offset=type==='G'?val:metricPeak+fac*(val-(type==='K'?(faceMargin?2.6055:1/.3833):type==='D'?3.833:(faceMargin?-.008:-1e-6)));rows.push({kind:type==='B'?'K':type,b:offset,J});}}
  return rows;}
 const brief=({G,K,D,flat,at,gcomp})=>({G,K,D,flat,at,gcomp});
 let c=existing??Array(ncoef).fill(0),co=delta(c),X=base.map((v,i)=>v.map((z,k)=>z+co[i][k])),old=ev(X,null,0,STEPS>0),hist=[brief(old)];
@@ -118,16 +118,33 @@ for(let it=0;it<STEPS;it++){let cuts=makeCuts(old),best=null;
  }
  if(normalPasses){
    const normal=require('./3f95_short_waist_d2_meridian_normal_proposal.cjs').solve(
-     sites,X,nc,ncoef,old.G,normalPasses);
-   offer(normal.step,0,{proposal:'normal',iterations:normal.iterations,residual:normal.residual});
-   for(const gain of [.5,1]){
+     sites,X,nc,ncoef,old.G,normalPasses,.015,bendStrength);
+   offer(normal.step,0,{proposal:'normal',bendStrength,iterations:normal.iterations,residual:normal.residual});
+   for(const gain of (trialExchange?[.02,.075,.20]:[.5,1])){
      const seed=normal.step.map(v=>gain*v);
      const priced=cuts.map(q=>{let b=q.b;for(let i=0;i<ncoef;i++)b+=seed[i]*q.J[i];return {...q,b};});
      const trust=.12,green=Kern.direction(priced,solveRows,trust);
-     offer(seed.map((v,i)=>v+green[i]),trust,{proposal:'normal-and-signed-Rayleigh',gain,iterations:normal.iterations,residual:normal.residual});
+     offer(seed.map((v,i)=>v+green[i]),trust,{proposal:'normal-and-signed-Rayleigh',bendStrength,gain,iterations:normal.iterations,residual:normal.residual});
    }
  }
  for(const trust of [.035,.12,.3])offer(Kern.direction(cuts,solveRows,trust),trust,null);
+ if(trialExchange&&best){
+   const seed=best.st.map(v=>v*best.a),trial=ev(X,best.d,best.a,true);
+   // Price sees the current trial as its origin. Transport old cuts to this
+   // origin and keep their linearizations. The new cuts are its actual jets.
+   const moved=cuts.map(row=>{
+     let b=row.b;
+     for(let j=0;j<ncoef;j++)b+=row.J[j]*seed[j];
+     return {...row,b};
+   });
+   const originalCount=moved.length;
+   moved.push(...makeCuts(trial,old.G));
+   const trust=.12,correction=Kern.direction(moved,solveRows,trust);
+   offer(seed.map((v,i)=>v+correction[i]),trust,{
+     proposal:'retained-parent-and-trial-cuts',parentCuts:originalCount,
+     trialCuts:moved.length-originalCount,trialGram:trial.G,trialCurvature:trial.K
+   });
+ }
  if(!best){if(normalTrials.length)hist.at(-1).stopped_normal_trials=normalTrials;break;}
  const {n,a,st,d,trust,source}=best;c=c.map((v,i)=>v+a*st[i]);X=X.map((v,i)=>v.map((z,k)=>z+a*d[i][k]));old=ev(X,null,0,true);
  hist.push({...brief(old),a,trust,...(source?{source}:{}),...(normalTrials.length?{normal_trials:normalTrials}:{})});}

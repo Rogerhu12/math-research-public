@@ -47,14 +47,17 @@ function system(sites,positions,nc,dimension,peak,smoothing) {
 }
 
 function dot(a,b){let s=0;for(let i=0;i<a.length;i++)s+=a[i]*b[i];return s;}
-function solve(sites,positions,nc,ncoef,peak,passes,smoothing=.015) {
+function solve(sites,positions,nc,ncoef,peak,passes,smoothing=.015,bendStrength=0) {
  const op=system(sites,positions,nc,ncoef,peak,smoothing);
- const r=op.backward(op.rhs),x=new Float64Array(ncoef),z=r.map((v,i)=>v/op.diag[i]);
+ const bend=bendStrength>0?require('./3f95_short_waist_d2_meridian_bending_penalty.cjs').system(sites,positions,nc,ncoef,bendStrength):null;
+ const diag=bend?op.diag.map((v,i)=>v+bend.diag[i]):op.diag;
+ const r=op.backward(op.rhs),x=new Float64Array(ncoef),z=r.map((v,i)=>v/diag[i]);
  let p=z.slice(),rz=dot(r,z),initial=rz,iterations=0;
  for(;iterations<passes&&rz>Math.max(1e-28,initial*1e-12);iterations++){
-   const np=op.normal(p),den=dot(p,np);if(!(den>0))throw Error('non-positive physical normal form');
+   const np=op.normal(p);if(bend){const b=bend.normal(p);for(let i=0;i<ncoef;i++)np[i]+=b[i];}
+   const den=dot(p,np);if(!(den>0))throw Error('non-positive physical normal form');
    const a=rz/den;
-   for(let i=0;i<ncoef;i++){x[i]+=a*p[i];r[i]-=a*np[i];z[i]=r[i]/op.diag[i];}
+   for(let i=0;i<ncoef;i++){x[i]+=a*p[i];r[i]-=a*np[i];z[i]=r[i]/diag[i];}
    const next=dot(r,z),b=next/rz;for(let i=0;i<ncoef;i++)p[i]=z[i]+b*p[i];rz=next;
  }
  return {step:x,iterations,residual:initial>0?Math.sqrt(rz/initial):0};
