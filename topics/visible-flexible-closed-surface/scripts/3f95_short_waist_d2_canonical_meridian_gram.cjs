@@ -41,11 +41,15 @@ function certify(dir,goal,angles,steps,maxLevels,outfile,originalReceipt=null){
  const data=input(dir);
  return certifyInput(data,goal,angles,steps,maxLevels,outfile,originalReceipt,[11901,.19715973003374582]);
 }
-function certifyInput(dat,goal,angles,steps,maxLevels,outfile,originalReceipt,witnessPoint){
+function certifyInput(dat,goal,angles,steps,maxLevels,outfile,originalReceipt,witnessPoint,replacedGroup=null){
  const o=cubic.create(dat.field,dat.physical,dat.chart,angles,steps),allow=gram.markAllowance(o,goal);
  const origin={...o,physical:o.physical.slice(0,-1)};
+ if(replacedGroup){
+   if(coefficients(replacedGroup.c)!==replacedGroup.sha||replacedGroup.sha===dat.tags.at(-1))throw Error('different predecessor coefficients');
+   origin.physical.push(replacedGroup);
+ }
  const witness=gram.pointWitness(origin,witnessPoint[0],witnessPoint[1],true);
- const id={parent,band,material,physical:dat.tags.slice(3),goal,angles,steps,sources:science()},key=sha(JSON.stringify(id));
+ const id={parent,band,material,physical:dat.tags.slice(3),...(replacedGroup?{replaced:replacedGroup.sha}:{}),goal,angles,steps,sources:science()},key=sha(JSON.stringify(id));
  let rows=o.spans.flatMap((spans,j)=>spans.map((z,i)=>[j+3,i,z.a,z.b])),paid=0n,high=0,history=[];
  const width=r=>units(r[3])-units(r[2]),total=rows.reduce((a,r)=>a+width(r),0n);
  if(originalReceipt&&!fs.existsSync(outfile)){

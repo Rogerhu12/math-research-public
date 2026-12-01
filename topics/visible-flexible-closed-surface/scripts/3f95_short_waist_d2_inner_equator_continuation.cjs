@@ -45,6 +45,15 @@ if(require.main===module){
  if(action==='initial')solve(...args);
  else if(action==='repair')solve(args[0],args[1],true);
  else if(action==='gram')certify(...args);
+ else if(action==='repaired-gram'){
+   const [dir,out]=args,expected='06cfaff2b4b9ab92cc126ab493b2e04b14272cc6d4162ac81976be8a8b243e78';
+   const {data,p}=input(dir,'native-knots-rim.json',expected);
+   const old=input(dir,'free-rim-positions.json',fifth).p;
+   if(p.continued_from!==fifth)throw Error('incorrect curvature-repair ancestor');
+   const group=c=>({R:28,M:11,c,inner_equator_free:true});
+   data.tags.push(expected);data.physical.push(group(p.coefficients));
+   Gram.certifyInput(data,.08516,1536,2048,15,out,null,[12416,.5169966254218223],{...group(old.coefficients),sha:fifth});
+ }
  else throw Error('initial/repair DIRECTORY OUT or gram DIRECTORY CHILD-FILENAME EXPECTED-SHA OUT GOAL');
 }
 module.exports={input,solve,certify};
