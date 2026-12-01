@@ -78,7 +78,7 @@ root于2026-12-01T07:51:03.804014+00:00在公共Actions临时partial sparse clon
 
 - Run159实际S=A bab735a6d7d488932ee7488bfeceec4d433ee1fb，唯一首launch子C61d1080e0affccd3ca1c73e96c8fd1e30609a82b；bootstrap46596906594/job142468163942 success并07:15:55真实CLI派发design46596944893。十二原worker已运行，完整源/预算不变，尚无冻g或质量结论；详[真实首启](notes/2026-12-01-run159-original-twelve-branch-launch-and-run158-frozen-progress.md)。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull f71e908029dd53ceccb9da17e08c489cdb03bfe4
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 99122fc3266a18a1b84da7be4e86fe4c0839c93f
 
 - **R1255及159独立后处理。** 真世界portal四阶法向芽的完整有限字判据已证明；三件完整后处理已发布，逐一核264列/23496系数、40/160/640位芽区间及32256整面盒×98支持方向。等待真实完整F3父，尚未执行。条件为两相嵌入；有限字非零不冒极限正间隔，整体共同g/全reach/宏幅/floor仍须付。见[合同](computations/run159-portal-shape-posterior-certificate.md)。
 
