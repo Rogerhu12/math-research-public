@@ -1,29 +1,77 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "prepared_utc": "2026-12-01 04:11:30 UTC",
+  "prepared_utc": "2026-12-01 04:23:44 UTC",
   "capacity": {
-    "checked_utc": "2026-12-01 04:11:30 UTC",
-    "unfinished_jobs": 17,
+    "checked_utc": "2026-12-01 04:23:44 UTC",
+    "unfinished_jobs": 11,
     "new_jobs": 1,
     "checked_all_15_repositories": true,
-    "errors": []
+    "errors": [],
+    "details": [
+      {
+        "run": 46575349529,
+        "unfinished": 1
+      },
+      {
+        "run": 46575075467,
+        "unfinished": 1
+      },
+      {
+        "run": 46574350052,
+        "unfinished": 1
+      },
+      {
+        "run": 46573662390,
+        "unfinished": 1
+      },
+      {
+        "run": 46570754223,
+        "unfinished": 5
+      },
+      {
+        "run": 46567697350,
+        "unfinished": 1
+      },
+      {
+        "run": 46560405952,
+        "unfinished": 1
+      }
+    ]
   },
   "conclusions": [
     {
-      "id": "regular-inert-ring-prime-usual-comparison",
-      "path": "results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md",
-      "blob": "01700af653ed7c264b61b6d309bef03249a7161c",
-      "message": "Construct a regular inert ring layer with primitive study Frobenius and prove its complete usual Selmer comparison",
-      "summary": "固定K=−959用真Kummer/Chebotarev给任意m=p^a环类商，p处Frob生成而aℓ为单位及ℓ处H¹=0。普通三辅助类加一次J-cohomology除法保两p处全usual；原一次moment任意非零即Sha[p∞]有限。参考moment阶≥p^(a−s_p)，未传原属。",
-      "log": "根全文核K×/m注入、Teich commutator给额外cyclotomic步独立、完整Pic商关系和aℓ非零；核ordinary triple的异号有限—奇异配对及小阶类检测、J唯一提升、所有坏点与两p处整正规基。删除未逐项核的moving-D泛化句，明确p∤h_K。保所有Hall及两32旗，未以参考非零替原moment。最新文献2611.09192的Hyp5.1(H5)已假c₂(p)≠0，不把其派生结论用于填本门。",
+      "id": "regular-ring-full-primitive-fourier",
+      "path": "results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md",
+      "blob": "1b774fe9f2bece21b0ab8705abe323ee15a443be",
+      "message": "Recover the original regular-ring moment from all primitive Gaussian periods with bounded reference loss",
+      "summary": "固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。",
+      "log": "根全文核normal trace单位、每exception斜率贡献≥1、固定class根/Hodge frames及任意N整q展开；亲读Kriz–Li Th3.8及§3.6(14)前真实primitive/stabilization。原型f虽SS但source CM ordinary canonical，Frob不偷换target isogeny；full反演除数≤1/(p−1)。补可读作者PDF、修导子阶用词。",
       "handoff_replace": [
         {
-          "old": "正查固定K=−959的regular inert ℓ任意深圈及原7读数，三旧辅助类、p处usual和全精度仍须全文核过才登记；rank1参考、非零L、局地unit均不能冒充原读数。",
-          "new": "固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。参考moment阶≥p^(a−s_p)，但原137带符号moment仍未获非零；rank1参考、非零L、局地unit均不能冒充原读数。"
-        },
+          "old": "公开终端run46572495415已逐推93–97，最后dcbf58f2ba0b9b07d0e5693d38fd73cfff151bce（04:00:31）；至92的真实逐推回执均在旧档。",
+          "new": "公开终端run46574014583已逐推98，最后5e6e393a3d01e26e9c51ae468ef047fa2785b076（04:13:02）；至97的真实逐推回执均在旧档。"
+        }
+      ]
+    },
+    {
+      "id": "auxiliary-hecke-prime-full-reference",
+      "path": "results/R1082-full-rank-one-genus-references-on-powers-of-a-prescribed-auxiliary-hecke-prime.md",
+      "blob": "361bc6576d7692d5ebf3f1803a137d8aa7baa4c6",
+      "message": "Supply complete nondivisible genus references at powers of one prescribed auxiliary Hecke prime",
+      "summary": "固定weight2 F在辅助ℓ≡−1 modp的primitive norm系数严格化为完整Frob幂迹；Serre统一homothety与真实Kummer/Chebotarev共同给正密p及任意深ℓ同余，D_{p^k}≡A(ℓ)非零。所得E959全HK参考非p倍；此ℓ在移动K分裂，不冒regular惰标或原属非零。",
+      "log": "根全文核半权K_d全convolution逆、矩阵幂trace在所有残余情形、X^{2c}+q0在cyclotomic field Eisenstein与固定root之Cheb兼容；亲读Galateau–Martínez p568 Th1.5(Serre)。修2处从t≡1mod8排除；HK相对Qp指数≤2排SS p-tors，真实division root下降固定负线，未假研究p split移动K。"
+    },
+    {
+      "id": "quadratic-full-original-moment-from-local-seven-tests",
+      "path": "results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md",
+      "blob": "5ad02b5094acd31fbb3867aa27416fbb28190791",
+      "message": "Read the square of the complete original moment from the two actual local test products at seven",
+      "summary": "B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。",
+      "log": "根手核folding binom(n,2) modm、exact核(m−1)/[2(x−1)]−x/(x−1)^2、B(1)=p^e和原P(1)=0的整双零；逐项接两32旗unit及paired square。原reference division额外2s_p/相对分母精度均明列，不把raw definite共同scale当unit；只有2(v_pW+e)<a才检测，浅非零未称等价。",
+      "handoff_replace": [
         {
-          "old": "公开终端run46567976969已逐推89–92，最后f5d22f2894bf743c3068bcc3c05076197787879a（03:23:02）；前三批至88的真实回执均在旧档。",
-          "new": "公开终端run46572495415已逐推93–97，最后dcbf58f2ba0b9b07d0e5693d38fd73cfff151bce（04:00:31）；至92的真实逐推回执均在旧档。"
+          "old": "参考moment阶≥p^(a−s_p)，但原137带符号moment仍未获非零；rank1参考、非零L、局地unit均不能冒充原读数。",
+          "new": "[全primitive Fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)有至多s_p坏层及真实Coleman p+z^-2；[原矩二次恢复](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)从同τ的1/j7双读数和reference平方给p^{2e}Wγ²，e≤s_p，无独立平方根号。完整迹非零仍待；rank1参考、非零L、局地unit均不能冒充原读数。"
         }
       ]
     }
