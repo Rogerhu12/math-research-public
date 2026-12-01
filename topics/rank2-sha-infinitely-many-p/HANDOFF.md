@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:19:36 UTC，main 25644e022381b44c540d86c6e29a3142885d903d。
-私库：2026-12-01 01:19:41 UTC，main 177237976421e010be924ad5acfcecbed210d329。
+公开：2026-12-01 01:20:06 UTC，main 62c38964a15338607131d01a1b6ffd2dfccd84c5。
+私库：2026-12-01 01:20:14 UTC，main 773e56e24cae45a49e5971847405dd0e4bb9e63b。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -57,3 +57,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 - 已证[物理overorder及全部H¹像](results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md)：I=(Q,m³)、T=I⁻¹=(I:I)，真M_B=Tz；有限精度平均损2位付整同构。全G H¹正2负1只映原Xi平面；mixed cyclic H¹=k²、真norm=π³Q_C，未冒作全M_N的H¹。
 
 - 已证[ξ超出全部proper循环限制像](results/R1084-specified-strict-class-survives-all-proper-cyclic-restrictions.md)：每C先经真实faithful dual，完整群exponent p；真primitive第三槽点减去后余u^(e−2)，N_H送mixed顶，三个顶都是真点。故ξ在primitive quotient非零且全proper cor=0。
+
+- 已证[原双边际的exact local/CT测试](results/R1084-two-cyclic-margin-witnesses-and-their-exact-local-and-cassels-tate-test.md)：p(Ps,Pt)由Ps+Pt−Y实现，连接类真阶p。全部原mark逐branch p除是usual充要条件；通过才可CT(a,η_st)≠0、CT(a,ξ_st)=0，不能漏局部测试。

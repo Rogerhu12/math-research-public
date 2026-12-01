@@ -165,3 +165,5 @@
 已证明：真实M_B=I⁻¹z且I I⁻¹=I，M_B/Λz=A∨z；预定J≥4真图用|G|=p²平均保整同构。H¹(G,M_B)为正2负1，WC像恰原两Xi，负线由实际Y消；每mixed H的H¹=k²且N_H M_B=π³Q_C。 [完整证明](results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md)。
 
 已证明：指定原E/N负strict ξ在Sha(N)/(pSha(N)+Σproper C res Sha(C))非零，且所有proper C的finite corestriction为0；每个C的整个p-primary像在同一mixed target都由真点消去。 [完整证明](results/R1084-specified-strict-class-survives-all-proper-cyclic-restrictions.md)。
+
+已证明：两个原cyclic norm-Z见证(Ps,Pt)的真边际连接类阶p并推primitive δ_N Z；usual当且仅当每个旧mark的每个对轴split分支点余类可p除。若usual则与η_st配非零、与ξ_st配0；否则保指定非零local障碍。 [完整证明](results/R1084-two-cyclic-margin-witnesses-and-their-exact-local-and-cassels-tate-test.md)。
