@@ -1,6 +1,8 @@
 # One Fricke return at level 32 gives a fixed scalar Manin relation and explicit angular kernels for the mixed value of the 137 twist
 
-**已证明。** 把 $137$ 扭移到实际 $136$ 条绕行路径后，低权对称分量由单个 Fricke 对应严格消掉，反对称分量是 $X_0(32)$ 上本就为零的一条固定权二整路径链。其高权首差因子模 $p$ 为 $2$。原混合临界值的单位判据因此只用这条固定普通 Manin 关系、$E_1$ 真二步同源与下面的有理 Cauchy 核。三个特殊首旗及原级 $137$ 的全部相位均保留。此结果不提供该最终数列的非零频率。
+**2026-12-01 后续结论。** [原完整局部行](R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md) 已证明本篇指定的完整角向和在每个充分大的惰素数处模 $p$ 为零。因此原来此阶的单位判据没有适用素数。真实 Fricke 因子、全部端旗和固定路径公式保持有效，后续研究转到更高的完整读数。
+
+**已证明。** 把 $137$ 扭移到实际 $136$ 条绕行路径后，低权对称分量由单个 Fricke 对应严格消掉，反对称分量是 $X_0(32)$ 上本就为零的一条固定权二整路径链。其高权首差因子模 $p$ 为 $2$。原混合临界值的单位判据因此只用这条固定普通 Manin 关系、$E_1$ 真二步同源与下面的有理 Cauchy 核。三个特殊首旗及原级 $137$ 的全部相位均保留。该最终数列在本阶的剩余值现由后续结论证明恒为零。
 
 Let $d=137$, $\chi=(\cdot/d)$, $\Gamma=\Gamma_0(32)$, $D_a=\{a/d,\infty\}$, $L_a=X-(a/d)Y$ and $D_0=X^pY-XY^p$. The index $a$ runs over one complete reduced set modulo $d$. We use a bar on a complex path for conjugation only when required, taking the full even quadratic sum below. Set $F_p=\theta(\psi_1^{p+2})$ at level $32$, for all sufficiently large $p\equiv3\bmod4$. Use the full dual-polynomial symbol and $\rho(g)P(v)=P(\operatorname{adj}(g)v)$ conventions of the [primitive winding comparison](R1082-a-primitive-integral-winding-and-its-single-forced-factor-in-the-mixed-supersingular-value.md).
 
