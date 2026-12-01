@@ -414,3 +414,5 @@
 - [R238：46个完整128列连续负侧残差格](results/R238-forty-six-full-column-continuous-negative-residual-cells.md)：真原cut和完整内部dyadic trial连续，R242同input归一新增.000503729、每真mean.000861266，未收域仍待。
 
 - [R250：同一normalized低腰提举的两个真特征均值](results/R250-true-characteristic-mean-rows-on-the-normalized-finite-waist-lift.md)：新weak-root各mean接收8.120197；R231/235/238全部支持上各mean<.167018，真低头校准后<.214680，余域和完整high反馈仍待。
+
+- [R248：正侧从81/32至外端的完整点值界](results/R248-pointwise-positive-exterior-from-81-over-32.md)：R244同一真实解整段<4.90e−7；原物理mean、两自身ordinary source和双端参考均保留。

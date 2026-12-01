@@ -1,14 +1,14 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 13:06:10 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 13:24:07 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至R238/R242/R247/R252完整H](https://github.com/Rogerhu12/math-research-public/blob/037a7b304f1655d777eb459972151fe3bae32da8/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至ed547f6f7beb2128212336f1e2a1436a926b9d04；此处在推前以实际origin/main覆核更新。私库根12:40UTC已pull/read-diff至1175a542878f3fb97f69011a313d4f043a25cb51，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至e2c449120df2653eee32c6128c0a2cb4298630dd；此处在推前以实际origin/main覆核更新。私库根12:40UTC已pull/read-diff至1175a542878f3fb97f69011a313d4f043a25cb51，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
-11:53环境重连后workspace保留、旧PTY和/tmp失效，CLI重建继续。9份可重算summary按notes/2026-12-01-nine-generated-summaries-history.md退回已有Git历史，完整proof/过程/失败保留。
+11:53/13:00环境重连后workspace保留、旧PTY和/tmp失效，CLI重建继续。13:09共享盘满时保留原提交并abort未完rebase，重试推R250成功；完整385060616B原log已无损gzip保存，anchors逐SHA搬至/tmp，重启可从原包纯解码恢复。9份可重算summary按notes/2026-12-01-nine-generated-summaries-history.md退回已有Git历史，完整proof/过程/失败保留。
 GPR过期私有载体的旧advance/nominal重建误被当作恢复，现均SIGINT停止；没有完整认证GPR，暂算.217843仅diagnostic不得消费。完整执行范围/源/日志SHA在notes/astra-fa7bea82-physical-stopped-carrier-recovery.md。新物理端研究改用真实输运导数不等式及现存原记录，不复跑旧GPR。
 工作输入在workspace的waist-input、positive-input、physical-input；代码只在本topic/notes/astra-fa7bea82-{waist,positive,physical}-*，正式结论在results/R*.md；可重算载体均不入库。
 
@@ -39,6 +39,8 @@ R228–237/239/243/245所有单条结论及失败域见上方不可变H与原pro
 - R238新增46负格32..39及3008..3045，全128列/385态；原archived cut匹配、内部dyadic端连续。raw两组<3.4334712218e−8/1.4256601933e−8，R242同input归一加.000503729，每真mean加.000861266。
 
 - R250 R242同L的两个真特征mean相反，各<.167018，低头校准后各<.214680；用新weak-root mean8.120197重新接收R231/235/238支持，其余source/border仍保。
+
+- R248 R244同一pointwise域的[81/32,25/8]整段<4.90e−7；mean与两原source全付，正pinned桥外段<5.5e−7。
 
 ## 正在闭合的主线
 

@@ -245,3 +245,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 12:59:12 UTC，Astra-exact-fa7bea82-20261201：核实过期GPR载体恢复实调旧advance/nominal后已全部停止；三restore及一次proposal范围、ENOSPC/SIGINT和SHA详新stopped note，未认证完整GPR，暂算.217843仅diagnostic。物理端改真实输运新估计，其余新证明/两full-grid继续。H压至简明当前合同，旧全文037a7b304f不可变保留；根README12不设额外审批/独立复跑门。两README该提交无变。
 
 - 2026-12-01 13:06:10 UTC，Astra-exact-fa7bea82-20261201：R250从真实±bqΠv、strict第二行和signed root迹推出each-mean8.120197，同一源先重接收而非由output反推source。R231/235/238支持、原height一次及真实低头校准均保；六项有理/平方比较通过。未重旧科学，余域/全部high与仿射端仍待。
+
+- 2026-12-01 13:24:07 UTC，Astra-exact-fa7bea82-20261201：R248完整[81/32,25/8]点值估计<4.90e−7：同R244闭域，两物理源、精确双端参考、真实mean及高角径向迹均计；验证源SHA e7028443f1529ef0e4dc4c7e3e880731dad838a29f6a2cbb6070ff23dd5a0580、三原输入SHA及完整成功输出入proof，不复跑原目标。13:00环境重连、13:09 ENOSPC已恢复原提交，R250最终推770f3f1dcd31fadc56ae613223c2b0eae98dfa40。完整原385060616B log(9639a88473373dd1e670fa2541af7a1d0bf2c29f5ff769ef14864ebcdd425eac)另存296908480B gzip并全量解压复核；864原anchors逐SHA迁/tmp并留symlink，可由原包纯解码恢复。
