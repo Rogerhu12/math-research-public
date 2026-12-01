@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T14:42:58.859394+00:00在本机临时partial sparse clone真实git pull --rebase至89b3965ebe8dc063984ecfeb03eae12b179290f1；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T14:54:20.751725+00:00在本机临时partial sparse clone真实git pull --rebase至b70cf4bf2b0f8c724026bf8ed0670b4bb6774792；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。
 
@@ -12,7 +12,7 @@ root于2026-12-01T14:42:58.859394+00:00在本机临时partial sparse clone真实
 
 ## 完整历史与续接
 
-[本次整理前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/2b476b94dc312af08708b2ea0914a9d01bc65637/topics/visible-flex-larger-amplitude)（H 9278B/Gitbc8226cf39dc021e55279ad5b7885a163301d3dd；open 12484B/Gita0e9887b43cac4f43a8fd4db4587b5b7f747fbfb；完整log 91818B/Git1fe40935b0cdf6e81ab5931e2625a84e03ae9175）逐字保全部旧限定、父/未知/prepared和更早历史链。[完整索引](results/INDEX-after-R874.md)及原证明/源参/受保护原件均原位。[checkpoint212](https://github.com/Rogerhu12/math-research-public/blob/c6794c952cee2a96a44a7b6e585136159038a2d4/.github/publication/visible-larger/session-checkpoint212.json)续211/210/209/208/207完整状态；211七条实际普通CLI均已推。
+[本次整理前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/34a0733ac1d793b1208195b37173da2c36810390/topics/visible-flex-larger-amplitude)（H 9113B/Git312c4064e41c379c71e4a98db8474c9532b72b48；open 14288B/Git7e2d24a660dc176cbc1b0c87cae39731ae442c80；log 4962B/Git61c2dfb24c3cc22dceb903959f85141f5fb0647a）逐字保全部旧限定、父/未知/prepared与更早历史链。原证明、全源参、受保护原件及[完整索引](results/INDEX-after-R874.md)原位。212六条已真CLI刊，末34a0733a…；全log14903B/SHA5e063570…整读，未冒科学达标。
 
 ## 原科学续接
 
@@ -54,10 +54,10 @@ root于2026-12-01T14:42:58.859394+00:00在本机临时partial sparse clone真实
 
 - **ACTUAL211。** 210五真提交/本机零重复、160唯一unit3及159/163完整新producer身份见[实际记录](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)；大原件继续原样保存，未称新科学返回或达标。
 
-- **R1278。** 真正全正域含两fold，p4/k20加权Tricomi域、双Volterra高阶项、Fredholm和自由bank Green/零延拓给完整非线性解图；W20,4实际fold迹可送R1275有限阶桥。非任意独立两迹；仍欠actual q/v world与负回传共同零。 [证明](results/R1278-a-nonlinear-positive-helix-cylinder-reaching-both-true-folds.md)。
+- **R1278–1281已付。** 两真fold全正图及全q世界闭合、原同g负桥；仍欠两整bank/v轴共同零。新的宏比较同一F0、两材料标及两横行精确；R1280真全邻域逆给空间截圈，R1281再精确每s/t整角面积密度，reach>.261、δmat>.730、δE>.23，纵向完整误差未解。各实际证明/常数/限定全见[open](open.md)、[索引](results/INDEX-after-R874.md)和上述整理前完整H。
 
-- **R1279。** 固定g整正域的物理six-control/graded Runge和中圈冗余等变图，两个真实half-turn轴条件在GC族内精确消全q SE3；两fold/负trim为同一C² annulus。余两整函数返回及v轴角/高度必须共同为零，未有非零全解或宏幅。 [证明](results/R1279-closed-world-banks-in-the-positive-helix-cylinder-and-the-symmetric-return.md)。
 
-- **R1280。** R1277同一初g、两个实际三维材料值全程保留；Bishop有限步全Gram<.9039，原指定站>.927，真reach=.30。全邻域两整Gram行+六标值有光滑tame右逆，缩放Hamilton给真非平截圈/全reach>.29/误差<.905；完整纵行仍欠。 [证明](results/R1280-a-whole-torus-transverse-metric-right-inverse-with-two-fixed-marks-and-a-finite-longitudinal-improvement.md)。
 
-- **R1281。** R1277同一F0、真实初末两标、全闭非平movie，reach>.261、δmat>.730、δE>.23。两横行及每s/t的整角平均√gss=1已精确，真实两half面积控制再固定两标重标；非恒角纵误差仍未解，未更换Run164原输入。 [证明](results/R1281-a-closed-macro-movie-with-prescribed-entire-transverse-area-density-and-spatial-sections.md)。
+
+
+

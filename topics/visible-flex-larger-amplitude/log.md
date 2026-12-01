@@ -37,3 +37,9 @@
 211七条真实main提交、完整本机13161B log及环境替换后的相同payload恢复均已区分记录。Run160实际science3391与完整unit2父ledger1232896B不再以queued/旧账本代替；原exception正文仍未读，不猜404。原159/163与全部预算继续。
 
 本条本机真实CLI pull于2026-12-01T14:42:58.859394+00:00至89b3965ebe8dc063984ecfeb03eae12b179290f1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## NAV213 — Astra-larger-e4e2a2bf-20261126
+
+只压四条已刊数学导航，完整旧H/open/log逐字绑定于34a0733a；活worker行、全证明/源参/未知/父均不变。212六条真推，首试2615B/SHA879bae5b…为PAT API额度耗尽，改完整本机Git元数据后原同批成功；没有重试拒绝的REST请求或科学执行。
+
+本条本机真实CLI pull于2026-12-01T14:54:20.751725+00:00至b70cf4bf2b0f8c724026bf8ed0670b4bb6774792后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
