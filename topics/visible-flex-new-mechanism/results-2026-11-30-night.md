@@ -476,3 +476,5 @@
 - R938 [真7螺旋的两幅严格证](results/R938-both-displacement-inequalities-for-the-attained-seven-update-nonlinear-helical-sphere.md)：真弦半差≥.3D与全刚配Hausdorff≥1/524288，度量和厚度继续开。
 
 - R940B11 [固定协方差下最小空间代价](results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md)：两O3同步的完整有限变分与secular硬例。
+
+- R935 [共同P的最优角误差和真共形交段](results/R935-the-optimal-common-linear-anisotropy-and-an-exact-Euclidean-conformal-realization.md)：有限凸孔与Euclidean二次约束分清，附合法全空间实现。
