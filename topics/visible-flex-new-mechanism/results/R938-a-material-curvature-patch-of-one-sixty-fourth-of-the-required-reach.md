@@ -32,3 +32,39 @@ $$
 For example $1/196608>5/10^6$ and the final two terms in this last expression sum to less than $2/10^9$.
 
 A concrete coordinate application needs a signed bound on the whole rectangle and the metric lower bound to keep the indicated ball inside it. For a qualifying-class exclusion $\tau$ must be a **necessary lower bound** on the reach of every proposed realization, for example one tenth of a certified lower bound for its own initial diameter. Taking one tenth of a diameter upper bound tests a stronger, chosen radius. In a family with boundary metric estimates in mixed coordinates the relative operator tolerance is computed in the $g$-orthonormal frame. The conclusion uses finite radius and finite relative error throughout. A sampled Gaussian extreme alone supplies neither the radius nor the exclusion.
+
+
+## A common scale for every allowed free initial realization
+
+The preceding exclusion can be applied with a necessary reach lower bound for the entire allowed class, even when the initial physical position is free. Let \(g\) be a fixed metric on a material two-sphere, let \(A_*>0\) be a certified lower bound for its total area, and fix \(0\leq\eta_0\leq2\cdot10^{-6}\). For a possible initial embedding \(F\), write \(h=F^*e\) and \(D=\operatorname{diam} F(S^2)\). Suppose
+\[
+ (1-\eta_0)g\preceq h\preceq(1+\eta_0)g,\qquad
+ \operatorname{reach}F(S^2)\geq cD,\quad 0<c\leq\tfrac12 .
+\]
+Put
+\[
+ C_c=\pi\left(\frac1{12c}+\frac12+c-\frac23c^2\right).
+\]
+Then the whole class satisfies
+\[
+ D\geq \sqrt{\frac{(1-\eta_0)A_*}{C_c}},\qquad
+ \operatorname{reach}F(S^2)\geq
+ \tau_*:=c\sqrt{\frac{(1-\eta_0)A_*}{C_c}}.
+\]
+In the present requirement \(c=1/10\), the exact constant is \(C_c=107\pi/75\).
+
+The scale estimate is a corollary of the already proved [whole-area and normal-tube diameter inequality](R938-a-terminal-diameter-forced-by-the-whole-area-and-the-two-ordered-normal-balls.md), equation (1), applied to the initial physical image with \(r=cD\):
+\[
+ 2cD\,\operatorname{Area}_h+\frac{8\pi}{3}c^3D^3
+ \leq \frac{\pi}{6}(D+2cD)^3.
+\]
+Subtract the curvature term and divide by \(2cD\) to obtain \(\operatorname{Area}_h\leq C_cD^2\). The negative term \(-2c^2/3\) must be retained: the old inequality integrates the complete two-sided tube of a sphere, including its Gauss--Bonnet term. The two relative eigenvalues of \(h\) are each at least \(1-\eta_0\), so \(\operatorname{Area}_h\geq(1-\eta_0)\operatorname{Area}_g\geq(1-\eta_0)A_*\). This proves the stated bounds. The old proof already handles the boundary radius by taking normal tubes of radii strictly below \(cD\); no new assertion of injectivity exactly at the reach is needed.
+
+Consequently an entire \(g\)-ball of radius \(\tau_*/64\) with \(K_g\geq5/(4\tau_*^2)\), or the negative-curvature rectangle with the boundary-distance and metric hypotheses of the preceding theorem at this same radius, excludes every such initial realization. In a proposed motion with reach at every time at least \(cD\), this \(\tau_*\) is also a common necessary lower bound for every time slice. This is a conclusion about a fixed \(g\) and the whole allowed class; it does not use the diameter upper bound of a currently stored physical realization.
+
+A finite cubature value is not \(A_*\). The area input must be proved for the same fixed material metric. One possible source is a collection of disjoint material disks in an actual reference realization \(X\) of \(g\). For each disk,
+\[
+ \left|\frac12\int_{\partial P}X\times dX\right|
+   =\left|\int_P N\,dA_g\right|\leq\operatorname{Area}_g(P).
+\]
+Thus certified lower bounds on these vector-area norms can be summed without assuming any convexity. Boundary orientation and complete curved boundary integrals are required; vertex polygons alone do not supply these quantities. This gives an input that may be accumulated during a genuine whole-material interval calculation. No area lower bound or curvature window for the returned compact metric is asserted here.
