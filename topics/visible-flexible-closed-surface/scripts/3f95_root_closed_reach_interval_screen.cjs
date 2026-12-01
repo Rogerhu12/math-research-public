@@ -39,9 +39,12 @@ function pairGate(P,Q,n,m,k) {
   for(const b of [-1,1])add(clip((vn-b*nm)/nn),b);
   candidates.sort((a,b)=>a.squared-b.squared);
   const z=candidates[0],distance=Math.sqrt(z.squared);
-  return {necessaryProduct:2+distance,boxCoordinates:[z.a,z.b],
-    supportDirection:distance>1e-13?z.residual.map(x=>x/distance):null,
-    finite_only:true};
+  const direction=distance>1e-13?z.residual.map(x=>x/distance):null;
+  const support=direction?dot(direction,v)-Math.abs(dot(direction,n))-Math.abs(dot(direction,m)):0;
+  // The displayed obstruction uses the original scalar support inequality,
+  // even when a nearly parallel box makes its numerical projection uncertain.
+  return {necessaryProduct:2+Math.max(0,support),projectionDistance:distance,
+    boxCoordinates:[z.a,z.b],supportDirection:direction,finite_only:true};
 }
 
 module.exports={screen,pairGate};
