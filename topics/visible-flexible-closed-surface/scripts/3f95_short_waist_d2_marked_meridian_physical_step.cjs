@@ -15,7 +15,7 @@ const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
 const mul=(v,t)=>v.map(x=>x*t);
 const sub=(a,b)=>a.map((x,i)=>x-b[i]);
 const cross=(u,v)=>u.map((_,i)=>u[(i+1)%3]*v[(i+2)%3]-u[(i+2)%3]*v[(i+1)%3]);
-function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative,previous=null) {
+function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative,previous=null,rieszLength=0) {
  const rows=[],targ=[],angular=[];
  const ancestors=previous?(Array.isArray(previous)?previous:[previous]):[];
  for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,az=[];
@@ -72,9 +72,37 @@ function makeCuts(old){let rows=[];for(let type of ['G','K','D','B']){const cand
  return rows;}
 const brief=({G,K,D,flat,at,gcomp})=>({G,K,D,flat,at,gcomp});
 let c=existing??Array(ncoef).fill(0),co=delta(c),X=base.map((v,i)=>v.map((z,k)=>z+co[i][k])),old=ev(X,null,0,true),hist=[brief(old)];
+
+ // Invert [(1+y)I + x(-D2)] squared with coefficients extended by zero outside
+ // the clamped slots. The symbol is (1+y+4x sin²(omega/2))². The resulting
+ // principal submatrix has five diagonals; both end penalties remain present.
+ const factors=new Map();
+ function smoothRow(row){
+   const result=new Float64Array(row.length),x=(rieszLength*R/Q)**2;
+   for(let k=0;k<nc;k++){const m=k<=M?k:k<=2*M?k-M:k-2*M-1;
+     if(!factors.has(m)){const y=(rieszLength*m/1.25)**2,v=1+y,
+       diag=v*v+4*x*v+6*x*x,off=-2*x*v-4*x*x,outer=x*x,
+       L=Array.from({length:nr},()=>[0,0,0]);
+       for(let i=0;i<nr;i++){const band=L[i];
+         if(i>1)band[2]=outer/L[i-2][0];
+         if(i)band[1]=(off-band[2]*L[i-1][1])/L[i-1][0];
+         band[0]=Math.sqrt(diag-band[1]**2-band[2]**2);
+         if(!(band[0]>0))throw Error('radial Sobolev factorization');
+       }
+       factors.set(m,L);
+     }
+     const L=factors.get(m);
+     for(let i=0;i<nr;i++){const j=i*nc+k;
+       result[j]=(row[j]-(i?L[i][1]*result[j-nc]:0)-(i>1?L[i][2]*result[j-2*nc]:0))/L[i][0];}
+     for(let i=nr-1;i>=0;i--){const j=i*nc+k;
+       result[j]=(result[j]-(i+1<nr?L[i+1][1]*result[j+nc]:0)-(i+2<nr?L[i+2][2]*result[j+2*nc]:0))/L[i][0];}
+   }
+   return result;
+ }
+
 for(let it=0;it<STEPS;it++){let cuts=makeCuts(old),best=null;
  const inv=row=>row.map((v,k)=>{const j=k%nc,m=j<=M?j:j<2*M+1?j-M:j-(2*M+1);return v/(1+.015*m**4);});
- for(let trust of [.035,.12,.3]){const st=Kern.direction(cuts,inv,trust),d=delta(st);for(let a of [1,.5,.25,.1,.04,.015]){const n=ev(X,d,a,false);if(n.G<old.G&&n.K<(faceMargin?2.6065:1/.3833)&&n.D<3.833&&n.flat<(faceMargin?-.003:0)&&(!best||n.G<best.n.G))best={n,a,st,d,trust};}}
+ for(let trust of [.035,.12,.3]){const st=Kern.direction(cuts,rieszLength>0?smoothRow:inv,trust),d=delta(st);for(let a of [1,.5,.25,.1,.04,.015]){const n=ev(X,d,a,false);if(n.G<old.G&&n.K<(faceMargin?2.6065:1/.3833)&&n.D<3.833&&n.flat<(faceMargin?-.003:0)&&(!best||n.G<best.n.G))best={n,a,st,d,trust};}}
  if(!best)break;const {n,a,st,d,trust}=best;c=c.map((v,i)=>v+a*st[i]);X=X.map((v,i)=>v.map((z,k)=>z+a*d[i][k]));old=ev(X,null,0,true);hist.push({...brief(old),a,trust});}
 return {hist,c,Q};
 
