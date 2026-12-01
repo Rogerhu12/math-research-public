@@ -107,3 +107,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：固定p只用weight p²−1、level32的一张真新形式，全部e和移动K共用；Eisenstein v=(1+p)^(1/p^e)的所有p^e embeddings给完整未分歧twist periods，N(T)/p modp=−w M_K。故原首迹非零恰当整norm估值1，bad迫p²；此估值未证。 [完整证明](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)。
 
 已证明：固定−959全有界Hall经四条真7/137退化映射与Pila–Tsimerman证明每非平凡奇圈(g−1)Y_q非挠；Baker–Silverman给原Lap整点平均高度≫最大prime-power³。全球高度不冒充q处阶下界。 [完整证明](results/R1082-the-full-bounded-hall-packet-and-the-heights-of-its-integral-laplacian-points.md)。
+
+已证明：完整模多项式轨道Mahler平均给hhat(Y_q)≪logq，故p≫√logq时每(g−1)Y_q在X(Dab)非p倍；固定r的真圈平移在p≫(logq)^(r/2)时独立，Linnik给无穷实际p。其它p′Hall与顶层导数仍须另证。 [完整证明](results/R1082-the-original-genus-packet-modulo-moving-study-primes.md)。

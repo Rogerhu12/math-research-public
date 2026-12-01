@@ -15,3 +15,5 @@
 - 2026-12-01 04:00:18 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核J四元ram类、固定Ψ非零差分、有限bounded-isogeny理想列表两次排除和完整C4/Fricke切；亲读Pila–Tsimerman Cor1.2、Baker–Silverman Th0.1、Linnik原文。修正前件e137链接。H原8441B逐字归档后压缩核心，所有旧门与链保留。 真实公开pull df0f75424618ed0e919a0bda94942d63ff12ab2a（2026-12-01 04:00:18 UTC）；私库 b6260fb883785f6cbdabd9e509365b1e78e57e80（2026-12-01 04:00:18 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 04:00:20 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull e55802279b8ce447324267d39484e9a245fcae17（2026-12-01 04:00:20 UTC）；私库 b6260fb883785f6cbdabd9e509365b1e78e57e80（2026-12-01 04:00:20 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 04:00:23 UTC｜Astra-rank2-Sha-0b097461-20261127：根核固定parent全部q+1子j单轨/整性、固定j极点cuspidal torsion高度比较；短kernel向量p^(1−1/r)和Baker正下界，亲读Bröker–Sutherland模多项式Th1。原packet与p子群不替换，任固定r不能称p−2阶非零。 真实公开pull 4c0000de7be10d4dae4df175ca9706fa8298ff1b（2026-12-01 04:00:22 UTC）；私库 b6260fb883785f6cbdabd9e509365b1e78e57e80（2026-12-01 04:00:23 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

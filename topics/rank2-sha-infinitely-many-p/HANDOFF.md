@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:00:20 UTC，main e55802279b8ce447324267d39484e9a245fcae17。
-私库：2026-12-01 04:00:20 UTC，main b6260fb883785f6cbdabd9e509365b1e78e57e80。
+公开：2026-12-01 04:00:22 UTC，main 4c0000de7be10d4dae4df175ca9706fa8298ff1b。
+私库：2026-12-01 04:00:23 UTC，main b6260fb883785f6cbdabd9e509365b1e78e57e80。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -47,3 +47,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 [full-bounded-hall-trivial-stabilizer-height](results/R1082-the-full-bounded-hall-packet-and-the-heights-of-its-integral-laplacian-points.md)：固定−959全有界Hall经四条真7/137退化映射与Pila–Tsimerman证明每非平凡奇圈(g−1)Y_q非挠；Baker–Silverman给原Lap整点平均高度≫最大prime-power³。全球高度不冒充q处阶下界。
+
+[original-genus-moving-prime-independence](results/R1082-the-original-genus-packet-modulo-moving-study-primes.md)：完整模多项式轨道Mahler平均给hhat(Y_q)≪logq，故p≫√logq时每(g−1)Y_q在X(Dab)非p倍；固定r的真圈平移在p≫(logq)^(r/2)时独立，Linnik给无穷实际p。其它p′Hall与顶层导数仍须另证。
