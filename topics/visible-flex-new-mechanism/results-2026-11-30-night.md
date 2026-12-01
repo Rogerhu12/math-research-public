@@ -384,3 +384,5 @@
 - R935 H79 [整个首相圆的第五工作定理](results/R935-all-first-phases-of-the-threefold-fifth-order-compatibility-work.md)：三权、两轴严格同号间隙及一斜相恢复全圆。
 
 - R938 [螺旋十五步、严格 .3D 材幅与未决终像](notes/2026-12-01-r938-fifteen-three-window-changes-on-the-nonlinear-helical-trajectory.md)：真实返回，完整族仍未成。
+
+- R935 [四支实际闭圈九步与角向Gram误差](results/R935-four-actual-closed-bicycle-continuations-on-the-two-frozen-materials.md)：完整真实q/费用/有限与严格界分别保留。

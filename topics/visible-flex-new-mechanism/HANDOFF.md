@@ -29,7 +29,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
-[H74真4/7、9/10→闭圈双变换](results/R935-closed-forward-and-backward-bicycle-transforms-of-the-two-actual-latitude-families.md) 46614888145两原父12/26各接新4/7与9/10，独g/完整q/原费保留。七件0fdba381以经典bicycle ODE、前后收缩帽真闭圈/逆变换，纬向理想G守恒；紧支差长度O(t²)保首速与极帽。将真实位移拟合一个全球C²六jet场，重读三Gram，旧场全部续作。两独job各从完整真父接三种长度形和真实XYZ修正，自己的D/两O3/两序球再测；未把理想G转授数值拟合，全g/厚/宏幅开。
+[H77四支真9](results/R935-four-actual-closed-bicycle-continuations-on-the-two-frozen-materials.md) 46624784055两job，各原4/7、9/10分别+9（1实种+8修形），独g/全q/原费保留。官档15475006261/15474139272；末stdout242495362140/290087287040ns，最终存档账待后继顺读。最佳严材.253023，四支η.332/.359/.284/.278、G误差.143–.262，真实拟合未守理想G；κτ>1/球负。接实际闭圈全位置和新空间自由，不能借理想变换恒等式，三Gram/宏幅/厚未成。
 
 [H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086，g83d13766…；实际q/费/odd谱及首速矩保原note。η.244709/严材.156717；middle reach/D保守下界.0898不足仅未定，完整族未成。
 
