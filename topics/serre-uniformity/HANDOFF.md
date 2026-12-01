@@ -4,13 +4,13 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：1c0e4f64af376e76b81d566004cb54978ee5db29**（2026-12-01 14:06:29 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：4e284184f9d19f14e0f2963dc8994c66cf570863**（2026-12-01 14:12:07 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械复核前置；具体数学疑点照查。topic要求未公认来源须库内完整证明。
 
-最近真实pull为公开Actions **13:30:12至3cc1f7e7547323cdaafa10098218b16c02a1a568**，相对83825bb304f764e1fc0865c382535b7c975d55cd两README空差异；run46653133095/job142662347023完整实际日志已读，[回执](notes/2026-12-01-actions-rule-pull-receipt-1330.md)，13146 blobs/111550010B/无超限MD。前后间隔55分07秒；本次排队22分钟，下一请求 **13:50已发、真实pull≤14:30:12**，等实际日志。
+最近真实pull为公开Actions **14:06:19至1c0e4f64af376e76b81d566004cb54978ee5db29**，相对5145e8b94ceba29fa9bc02d77b1c5423b5456ab8两README空差异；run46660641548/job142688922648完整实际日志已读，[回执](notes/2026-12-01-actions-rule-pull-receipt-1406.md)，13152 blobs/111628022B/无超限MD。间隔36分07秒；本次排队16分钟，下一请求约14:30、真实pull≤15:06:19。
 
-原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，13:25 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
+原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，14:07 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
 [完整H前态](handoff-archive-2026-12-01-before-original-Fricke-cubic.md)逐字保留原全部公式及历史链；[完整open前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
 
@@ -58,4 +58,4 @@
 
 新单边探针源码/参数/工作流已推送请求：18素数47..503，原1752 S全部共振按H_i有限和构造，gcd(S,Π)逐不可约因子分Frobenius/端点型，保±1分歧边及−7自环。p47另从原c_p全系数重建；新共振闭式/分离Frob式作具体核查。**尚未读实际结果，不能声称成功。** 该新输出不同于已完成的三Cartier四CM探针，不重跑旧输出。
 
-root独占main，非快进按最新头/规则立即续推；1680重复撤出。R1753原二层Ny迹、R1754真共振/Frob式正在审读，未登记为结论。全局深部及指定三向余式继续。13:50同步请求run46660641548/job142688922648 queued，真实pull≤14:30:12；所有结论完成即单推，O0–O6全OPEN，持续研究。
+root独占main，非快进按最新头/规则立即续推；1680重复撤出。R1753原二层Ny迹、R1754真共振/Frob式正在审读，未登记为结论。全局深部及指定三向余式继续。14:06真实pull已读，下一请求约14:30、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。
