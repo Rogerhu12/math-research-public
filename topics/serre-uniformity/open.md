@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原最低型的完整整格门
 
+[R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。
+
 [R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)保实际c=B₁^(p+1)首p，对全部G★同时合高槽cH_j和有极低槽V_j/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2；critical和完整上尾不删。对Fp首中心，剩余算术行是A★((σ−1)ZΩ)。两真饱和输入在l0<t、c_hbar0可同单位规范为Fp首中心；原R1233未饱和偶轨则已由实际α、原有理积分证明此行自动成立，不能筛根。该轨只余两行公共数字的行列式（两导零须两N零）；一般饱和高period/Z系数不作下降。
 
 [R1678](results/R1678-original-global-Fermat-primitive-and-actual-cuspidal-Fourier-adjoint.md)把原ZΩ搬到全Fermat的sZ，证明actual Θphys−ΘH=p(d_Te)^(2p)Θ_R(sZ) modp²；12d_T⁴、底/纤维微分分开，全SS首p极留companion。差在全部fine尖为cusp，前p−1实际Fourier差/p准确恢复Z，故A★(Z)=Σω_jh_j为指定有源行。除p先在整个P对偶付清再限制I；完整Hecke companion差、参考变化、两whole消导组合及G★保留。可恢复不代指定行非零。

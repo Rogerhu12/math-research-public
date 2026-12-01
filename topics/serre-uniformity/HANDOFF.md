@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：31c5c876e74166f63596fe6c07b5e909678d2417**（2026-12-01 05:01:10 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：39e719bfed3dffb64ea2dd49150fed0bc5089a60**（2026-12-01 05:03:22 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 04:43:31至1ce659738cd9d780fda17ea06e36918d4fe05c01，两README当时差异空；run46577782576/job142404507983，[回执](notes/2026-12-01-actions-rule-pull-receipt-0443.md)。13011 blobs/109883975B/无超限MD。下一次真实pull≤05:43:31（计划05:23）。
 
@@ -36,7 +36,9 @@ R1666实际Honda/level/Hodge给θnorm=1，全部fine尖付whole pure高权U_p∈
 
 ### O4：真实whole格与下一p障碍
 
-[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)合实际c=B₁^(p+1)非Teich首p、高槽cH与有极低槽V/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2。critical/完整上尾不删。Fp首中心剩A★((σ−1)ZΩ)；原未饱和偶轨由实际α和有理盘证明此行自动，不能筛根。两真饱和输入在指定分支可规范Fp首中心，其整个格的自动性在R1685独审中；指定N/D公共数字楔积仍待。
+[R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。
+
+[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)合实际c=B₁^(p+1)非Teich首p、高槽cH与有极低槽V/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2。critical/完整上尾不删。Fp首中心剩A★((σ−1)ZΩ)；原未饱和偶轨由实际α和有理盘证明此行自动，不能筛根。两真饱和输入在指定分支可规范Fp首中心，其整个格的自动性现由R1685已付；指定N/D公共数字楔积仍待。
 
 R1678 把原Z搬到全Fermat的sZ，actual Θphys−ΘH=p(de)^(2p)Θ_R(sZ) modp²。底/纤维微分、12d_T⁴及全SS首p极保留；差在所有fine尖为cusp，前p−1实际Fourier差/p准确恢复Z与指定A★=Σω_jh_j。先在整个P对偶除p再限I；全部Hecke companion差、整参考及G★均保，可恢复不代非零。
 
@@ -48,6 +50,6 @@ R1673 唯一Z=Z₀(B)+b²Z₂(B)，次数≤a−1/a−2，Y=BH+(rZ′−b²Z)/(r
 
 O0–O6全OPEN。R1594/1600密度零与o(√T)计数不代有限；四固定CM域不代全部无CM E/Q。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，不重跑扩扫，pins沿归档/open/outcome。O2/O3所有Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093和h3/h4量词仍在；O5 R907 artifact404不凭摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不可套非整EDS，JKP/Zhang立方CM排支已撤，Selmer/Sha或类群下界不自成矛盾。
 
-最近R1683已推71c0647d61c4c68ede0dfcd8d0d57c61316d4cc3；R1684全文及原始sigma/局部高度来源已独审，当前登记。R1685 c14d0c0c整饱和格下降经O1全审，root继续源核后单推；O1/global直接追实际N_y∧D在指定根的非零。O2预留R1686核原三标记如何进一步消分子及固定小素项。R1680旧稿因重复R1420/R1625撤出发布队列，编号保留，不重复登记。
+最近R1684已推e63a0a38c2d67ca45586e232200fdd21d7daa129；R1685 c14d0c0c经O1全文及root完整来源终核，当前登记；O1/global直接追实际N_y∧D在指定根的非零。O2预留R1686核原三标记如何进一步消分子及固定小素项。R1680旧稿因重复R1420/R1625撤出发布队列，编号保留，不重复登记。
 
 下一次实际pull≤05:43:31，计划05:23；每次逐读两README差异并记提交号。每条独审单推，非快进立即合最新父头/规差再推到成功。环境中断同时续推导/小文本API，恢复即核本地763a73cf；持续工作，不等阶段回复。

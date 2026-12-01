@@ -542,3 +542,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1684](results/R1684-original-Mobius-numerator-Fermat-quotient-and-weighted-omission-values.md)对原β_F=0的U=pV，用同短式Bernardi函数、全部有限位及原Tate半角，消去好位得到C=|a|¹²2^e₂3^e₃d^e_d，三个指数从原极小式直接求且有统一界。必要C^(p−1)≡1 modp²，并有(logC−18p log|Z|)/p²=2Σ_B(r_i²/m_i)h_i modp，h_i=−(i+1)/p。同一个允许辅助Q的真实留一向量满足相应有权等式；全零/相消支保留。一般Bernardi方法复用旧来源，原三标记是否使首测试自动另核，未宣排β_F零。
 - O1冻结全文独审，root全文及Silverman §2 Lemma7、AWS §7和Stein–Wuthrich §4原文终核；另全读本仓库其它课题旧R131及说明，明确复用一般Bernardi方法，新增仅为原模型的精确分子/半角/留一消元。
 - 局部二次点的半整数深度、全部好/坏位、判别式符号与系数18/2均纸推；无数学程序。首测试的非自动性未被假设，零和支保留。H完整前态归档守限，R1683已推71c0647d；继续实际角行及公共数字楔积。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1685 原整饱和格的算术下降
+
+- [R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。
+- O1冻结全文独审，root全稿及1257/1268/1273/1212/1224实际来源终核；补原iotaPhi与−dζ iotaPhi同格字典，整固定基用迹一而非除f，完整积分而非单源分别下降。
+- 这剔除整个饱和族的自动Frobenius测试，真正未付仍是指定根的楔积或零导数余项。两行独立不代Abel像独立，实际Hensel根的唯一性不代其它行同时消失。无数学程序，R1684已推e63a0a38，继续指定楔积与R1686原分子范数。
