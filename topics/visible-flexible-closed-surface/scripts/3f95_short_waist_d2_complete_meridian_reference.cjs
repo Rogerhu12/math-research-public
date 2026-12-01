@@ -126,7 +126,16 @@ function lookup(tab,j,t0,t1) {
    qr=[low>qr[0]?low:qr[0],high<qr[1]?high:qr[1]];
    if(qr[0]>qr[1])throw Error('empty cumulative arclength interval');
  }
- if(tab.pointwise&&t0===t1&&m===a){
+ if(tab.pointwise==='whole-cell'){
+   let box=null;for(let i=a;i<=m;i++){
+     const cell=cells[i],piece=[cell.x[0]>l[0]?cell.x[0]:l[0],cell.x[1]<r[1]?cell.x[1]:r[1]];
+     if(piece[0]>piece[1])continue;
+     const z=metric(j,piece,cell.first,cell.PS,cell.BS);
+     box=box?Object.fromEntries(Object.keys(z).map(k=>[k,trim(box[k],z[k])])):z;
+   }
+   if(!box)throw Error('missing actual reference interval');
+   ({w,wt,g,gt,gqq}=box);
+ }else if(tab.pointwise&&t0===t1&&m===a){
    ({w,wt,g,gt,gqq}=metric(j,l,f.first,f.PS,f.BS));
  }
  return Object.fromEntries(Object.entries({q:qr,Q:tab.Q,w,wt,g,gt,gqq}).map(([k,v])=>[k,asNumber(v)]));

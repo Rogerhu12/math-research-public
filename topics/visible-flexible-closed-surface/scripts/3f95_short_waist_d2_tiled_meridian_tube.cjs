@@ -23,7 +23,7 @@ function mass(rows,n) {
  }
  return amount;
 }
-function step(o,state,report,tile=64,rowBudget=Infinity){
+function step(o,state,report,tile=64,rowBudget=Infinity,science=tube){
  const last=state.history.at(-1),doubled=last.angles!==16384||state.history.filter(h=>h.angles===16384).length!==1;
  const n=last.angles*(doubled?2:1),total=o.spans.flat().reduce((a,s)=>a+units(s.b)-units(s.a),0n);
  const repeat=n===16384&&!o.ref.correlated,rows=state.rows,queue=state.progress,next=queue?.next??[];
@@ -44,9 +44,9 @@ function step(o,state,report,tile=64,rowBudget=Infinity){
  for(const [j,i,l,r,rs] of rows.slice(start,stop)){
   const bad=[],width=units(r)-units(l);
   for(const [start,end] of rs)for(let k=start;k<end;k+=tile){
-    const ids=Array.from({length:Math.min(tile,end-k)},(_,a)=>k+a),T=tube.sampledGrid(n,ids),jets=tube.six(o,j,i,l,r,T);
+    const ids=Array.from({length:Math.min(tile,end-k)},(_,a)=>k+a),T=science.sampledGrid(n,ids),jets=science.six(o,j,i,l,r,T);
     for(let h=0;h<ids.length;h++){
-      const g=tube.shapeGate(jets[h],'tube');
+      const g=science.shapeGate(jets[h],'tube');
       if(Object.values(g).every(x=>Number.isFinite(x)&&x>0)){
         count++;paid+=width;for(const key of Object.keys(bounds))bounds[key]=Math.min(bounds[key],g[key]);
       }else{bad.push(ids[h]);for(const key of Object.keys(gates))if(!(Number.isFinite(g[key])&&g[key]>0))gates[key]++;}

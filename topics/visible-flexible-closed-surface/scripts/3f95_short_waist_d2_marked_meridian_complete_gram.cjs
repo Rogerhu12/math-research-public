@@ -47,13 +47,14 @@ function physicalControls(l,r,span){
    return ds;
  }));
 }
-function native(controls,h,lo,t0,t1,T){
+function nativePolynomial(controls,h,lo,t0,t1){
  const theta=intervalDiv(sub(c((t0+t1)*.5),c(lo)),h),rad=up(Math.max((t0+t1)*.5-t0,t1-(t0+t1)*.5));
- return controls.map((ax,j)=>{
-   const p=ax.map(a=>[0,1,2].map(i=>enlarge(casteljau(a[i],theta),um(rad,mag(a[i+1])))));
-   return [[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]].map(([d,u])=>spectrum(p.map(x=>x[d]),j===1,u,T));
- });
+ return controls.map(ax=>ax.map(a=>[0,1,2].map(i=>enlarge(casteljau(a[i],theta),um(rad,mag(a[i+1]))))));
 }
+function evaluateNative(polynomial,T){
+ return polynomial.map((p,j)=>[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]].map(([d,u])=>spectrum(p.map(x=>x[d]),j===1,u,T)));
+}
+function native(controls,h,lo,t0,t1,T){return evaluateNative(nativePolynomial(controls,h,lo,t0,t1),T);}
 function graph(j,t){
  const flat=j===4,v=j===3?sub(one,t):t,sgn=j===3?-1:1,d=constant(.045),e=constant(j===3?.55:.54);
  function ff(early){
@@ -113,13 +114,15 @@ function groupCoefficients(group,ref,registration){
  }
  return out;
 }
-function groupsSpectra(groups,ref,T,registration){
+function groupPolynomials(groups,ref,registration){
  const all=groups.map(g=>groupCoefficients(g,ref,registration)),max=Math.max(...groups.map(g=>g.M));
- return all[0].map((ax,j)=>[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]].map(([d,o])=>{
-   const seq=Array.from({length:max+1},(_,i)=>all.reduce((a,g)=>add(a,g[j][d][i]||zero),zero));
-   return spectrum(seq,j===1,o,T);
- }));
+ return all[0].map((ax,j)=>[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]].map(([d,o])=>
+   Array.from({length:max+1},(_,i)=>all.reduce((a,g)=>add(a,g[j][d][i]||zero),zero))));
 }
+function evaluateGroups(polynomials,T){
+ return polynomials.map((row,j)=>row.map((p,idx)=>spectrum(p,j===1,[0,0,1,0,1,2][idx],T)));
+}
+function groupsSpectra(groups,ref,T,registration){return evaluateGroups(groupPolynomials(groups,ref,registration),T);}
 
 const Vdot=(a,b)=>a.reduce((u,z,j)=>add(u,mul(z,b[j])),zero);
 function schur(a,b,d){
@@ -266,7 +269,7 @@ function proof(field,physical,chart,options){
  return {angles,steps,goal,history,allowance,total_mass_2m112:String(total),complete:!rows.length,
    full_upper:rows.length?null:Math.max(up(.000000598751),ua(goal,allowance.extra)),remaining_rows:rows};
 }
-module.exports={create,mvt,markAllowance,proof,pointWitness,geometry:{physicalControls,native,graph,height,groupsSpectra,groupCoefficients,rawRows,intervalDiv,sq,Vdot}};
+module.exports={create,mvt,markAllowance,proof,pointWitness,geometry:{physicalControls,native,nativePolynomial,evaluateNative,groupPolynomials,evaluateGroups,graph,height,groupsSpectra,groupCoefficients,rawRows,intervalDiv,sq,Vdot}};
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),
     native=require('./3f95_short_waist_d2_whole_meridian_mark_fit.cjs');

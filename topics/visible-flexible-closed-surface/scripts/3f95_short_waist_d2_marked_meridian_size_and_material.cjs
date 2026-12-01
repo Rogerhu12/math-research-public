@@ -239,15 +239,30 @@ function basisBox(v) {
 function normalizedQ(ref){
  return mul(ref.q,[down(1/ref.Q[1]),up(1/ref.Q[0])]);
 }
+function radialTerms(group,x) {
+ const {R,M,c:coeff}=group,free=group.inner_equator_free===true,cols=3*M+2,terms=[];
+ if(coeff.length!==(free?R-1:R-3)*cols)throw Error('unidentified cubic coefficient layout');
+ const rx=scale(R,x);
+ function insert(center,i,mode){
+   const arg=sub(rx,c(center));if(arg[0]>2||arg[1]<-2)return;
+   const b=basisBox(arg);if(b[1]<=0)return;
+   let start=i*cols;const co=[];
+   for(let axis=0;axis<3;axis++)for(let k=axis===1?1:0;k<=M;k++){
+     let a=coeff[start++];if(mode==='reflection'&&k%2===0)a=-a;
+     if(mode==='center'&&k%2===0)a=0;
+     co.push(a);
+   }
+   terms.push({b,co});
+ }
+ for(let i=0;i<(free?R-1:R-3);i++){
+   insert(free?i:i+2,i,free&&i===0?'center':'ordinary');
+   if(free&&i>0)insert(-i,i,'reflection');
+ }
+ return terms;
+}
 function nodeControls(groups,ref){
  const x=normalizedQ(ref);
- return groups.map(g=>{const {R,M,c:coeff}=g,width=3*M+2,rows=[];
-   for(let i=0;i<R-3;i++){
-      const b=basisBox(sub(scale(R,x),c(i+2)));
-      if(b[1]>0)rows.push({b,co:coeff.slice(i*width,(i+1)*width)});
-   }
-   return {M,rows};
- });
+ return groups.map(g=>({M:g.M,rows:radialTerms(g,x)}));
 }
 function positionControls(groups,angle,trigs) {
  const p=[zero,zero,zero],n=trigs.length;
@@ -261,14 +276,13 @@ function positionControls(groups,angle,trigs) {
 }
 function extraSecond(groups,ref) {
  const x=normalizedQ(ref),lo=ref.Q[0],s1=up(ref.w[1]/lo),s2=up(abs(ref.wt)/lo),tt=[0,0,0],uu=[0,0,0];
- for(let {R,M,c:coeff} of groups){const width=3*M+2;
-   for(let i=0;i<R-3;i++){
-    const b=sub(scale(R,x),c(i+2));if(b[0]>2||b[1]<-2)continue;
-    const b0=basisBox(b)[1],btt=ua(um(2,um(um(R,R),um(s1,s1))),um(up(2/3),um(R,s2)));
-    let pos=i*width;
-    for(let a=0;a<3;a++)for(let k=a===1?1:0;k<=M;k++){
-     const z=Math.abs(coeff[pos++]);tt[a]=ua(tt[a],um(btt,z));uu[a]=ua(uu[a],um(um(b0,k*k),z));
-    }
+ for(const group of groups){const {R,M}=group;
+   const btt=ua(um(2,um(um(R,R),um(s1,s1))),um(up(2/3),um(R,s2)));
+   for(const {b,co} of radialTerms(group,x)){
+     let pos=0;
+     for(let a=0;a<3;a++)for(let k=a===1?1:0;k<=M;k++){
+       const z=Math.abs(co[pos++]);tt[a]=ua(tt[a],um(btt,z));uu[a]=ua(uu[a],um(um(b[1],k*k),z));
+     }
    }
  }
  return [norm(tt),norm(uu)];

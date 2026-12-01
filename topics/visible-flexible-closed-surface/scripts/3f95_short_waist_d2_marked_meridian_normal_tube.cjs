@@ -50,6 +50,9 @@ function sampledGrid(n,ids) {
 function six(o,j,i,l,r,T){
  const z=R.lookup(o.ref,j,l,r),s=o.spans[j-3][i],A=native(s.p,s.h,s.a,l,r,T),G=graph(j,[l,r]),
        p=groupsSpectra(o.physical,z,T,false);
+ return assemble(z,G,A,p,T,j,l,r);
+}
+function assemble(z,G,A,p,T,j,l,r){
  // A closed angular column can contain a stationary mark at some phase.
  const marked=j===4&&l<up(13/120)&&r>down(7/120);
  const pad=1+2**-44,amp=up(1e-7*pad),gr=up(2e-7/.003*(4/3+6*5**5/6**6)*pad),
@@ -111,7 +114,7 @@ function setup(field,physical,steps,correlated=false){
  return {physical,ref:arcs,spans:charts.map(z=>z.rows.slice(1).map((r,i)=>{
     const a=z.knots[i],b=z.knots[i+1],h=sub(c(b),c(a));return {a,b,h,p:physicalControls(z.rows[i],r,h)};}))};
 }
-module.exports={setup,sampledGrid,six,shapeGate};
+module.exports={setup,sampledGrid,six,shapeGate,assemble};
 
 function units(x){
  if(x===0)return 0n;const v=new DataView(new ArrayBuffer(8));v.setFloat64(0,x);const b=v.getBigUint64(0),
