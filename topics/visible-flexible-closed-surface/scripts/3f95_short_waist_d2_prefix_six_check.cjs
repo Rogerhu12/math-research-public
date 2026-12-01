@@ -36,10 +36,16 @@ function fixture(m,b,c){
 if(require.main===module){
  const fs=require('node:fs'),crypto=require('node:crypto');
  const raw=fs.readFileSync(process.argv[2]);
- if(crypto.createHash('sha256').update(raw).digest('hex')!==require('./3f95_short_waist_d2_fixed_prefix_positions.cjs').firstSHA)throw Error('unexpected field');
+ const args=process.argv.slice(2),flag=args.indexOf('--manifest');
  const c=Array.from({length:raw.length/8},(_,i)=>raw.readDoubleLE(8*i));
- const b=require('./3f95_root_material_margin_d2_prefix.cjs').build();
- if(require('./3f95_r262_d2_planar_band_observe.cjs').coefficientDigest(b)!==require('./3f95_root_material_margin_d2_prefix.cjs').registered)throw Error('unexpected band');
+ const prefix=require('./3f95_root_material_margin_d2_prefix.cjs'),b=prefix.build();
+ if(flag>=0){
+   const manifest=JSON.parse(fs.readFileSync(args[flag+1],'utf8'));
+   require('./3f95_short_waist_d2_prefix_manifest.cjs').verify(b,raw,manifest);
+ }else{
+  if(crypto.createHash('sha256').update(raw).digest('hex')!==require('./3f95_short_waist_d2_fixed_prefix_positions.cjs').firstSHA)throw Error('unexpected field');
+  if(require('./3f95_r262_d2_planar_band_observe.cjs').coefficientDigest(b)!==prefix.registered)throw Error('unexpected band');
+ }
  const r=fixture(require('./3f95_short_waist_d2_prefix_six.cjs'),b,c);
  console.log(JSON.stringify(r));
  if(!(r.fd<2e-6&&r.gap<1e-9&&r.delta>.1929))throw Error('original material coordinate verification failed');
