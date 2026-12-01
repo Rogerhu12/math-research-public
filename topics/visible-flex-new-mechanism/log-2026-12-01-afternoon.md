@@ -47,3 +47,10 @@ e61bda04ec0c049cb6ad07d1b6381a8a785dd473仅追加§5，8ba7前缀逐字保。roo
 a107d9c1c2ee2d2e0837d35e36f52e9fc88b22dd全文与原job142702947738完整log核。main4e284184f9d19f14e0f2963dc8994c66cf570863/run46664591549于14:25:04终算，官15498056032/513295B/SHAab2573fac7b671b7dd8573a7b97cc550e44c12bfd776194d8a755d1bd39d7113。q SHA0dcf580f5f74465642419ae9f8c56ea2cb4116d8d2c37f4ee4e3dcd45c50f1f0，32游标/192trial/0保、新519650462211ns；原14与19父不重复累计。
 
 同原log真实标/时均在note：η1.0039640904235698@1，κτ1.7810406882096863@几何.8145473124480797/物理.8209269625941817，ordered球1.7652615982908668@1，有限下谱.3208150412052154；两材料网time Bernstein error1.0039640904235694。整D0上431093894299819/448600744132608，真两手性材下656034936041713/2251799813685248，official material_proved true、image_lower0、.097 suffices true；无全reach/全g加密声明。后继保真paid全态，新增proper双材分母/自由原生null字段求完整空间。
+
+
+## 2026-12-01 — 真螺旋剪切在首候选前的列表中心异常及已存原费
+
+<!-- reviewed-publication-key: r938-the-list-valued-centre-failure-before-any-quadratic-shear-trial -->
+
+1ba1e9561576cec70badad2bced544a7e3f5b704全文与job142702310026原log核：main334086624d558fb62e064780ae4f40d2ae06dbc6、14:24:16 UTC行94 TypeError unhashable list。官15497791268/3158B/SHA9f9cff72cb887c445c9cbc6e5ea3cd1158385d9fe446bc4170f25d3bb28608b0。失败发生实际两网/候选方向前，保存原七态、严格材料/像比较及零游标。setup独占费在state保存但未log印出，不能填0或猜数；恢复入口校真档后另打印原成本，实际新算另计。

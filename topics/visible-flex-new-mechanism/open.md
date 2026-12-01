@@ -105,6 +105,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938双极真0](notes/2026-12-01-r938-the-common-double-pole-calculation-retains-its-fourteen-update-helical-position.md)：46664591549/15498056032，0/32/192，新519650462211ns，完整q0dcf580f…；原14不算新步。η1.00396409/κτ1.78104069/球1.76526160，真材严≥.3D、整像下0；新的可消高商/不同材变分母真实XYZ直接吃此官档，全g/厚/像仍开。
 
+- [R938剪切首试前异常](notes/2026-12-01-r938-a-list-valued-material-centre-stopped-the-quadratic-helical-shear-before-its-first-trial.md)：46664414481/job142702310026 line94 set(centers)遇JSON list，0候选/0保，非几何排除。官15497791268保实际setup成本但原log未印；最小修从该真档读原费并tuple化，再从原真7继续。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
