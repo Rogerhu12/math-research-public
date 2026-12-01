@@ -1,0 +1,178 @@
+{
+  "schema": "run161-reviewed-whole-posterior-administration-v1",
+  "session_name": "Astra-larger-Run161-20261201",
+  "dedicated_control_ref": "visible-larger-run161-control",
+  "workflow_file": ".github/workflows/visible-larger-run161-portal-shape-posterior.yml",
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "publication_interval_seconds": 3000,
+  "publication_retry_seconds": 60,
+  "max_rule_pull_age_seconds": 3600,
+  "worker_soft_seconds": 18600,
+  "dependencies": [
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+    "torch==2.5.1+cpu",
+    "matplotlib==3.9.2",
+    "mpmath==1.3.0",
+    "--extra-index-url",
+    "https://download.pytorch.org/whl/cpu"
+  ],
+  "original_environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 float64",
+    "maximum_torch_blas_threads": 4,
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "mpmath==1.3.0",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+  },
+  "original_source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+  "original_root_run": 46596944893,
+  "original_design_attempt": 1,
+  "original_administrative_source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+  "posterior_first_verified_main": "df9abc205d5d6a0ff1ff25d8fbf71b0a44d3269b",
+  "posterior_scientific_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py",
+      "bytes": 22616,
+      "git_blob": "d65d547a8c48cb52c40513b06a34abc4056e8230",
+      "sha256": "70fbe96eb5626137ab25f0117dbcdfc5733af6933d27b1b85ccb4351216acf1a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate.md",
+      "bytes": 8222,
+      "git_blob": "a6894ffcb896da1f16bb7b8afcc88b6234cc6629",
+      "sha256": "288a6815160b5d820c1c7b95c8c13b2adff3fe952a586f8d0e900d21c93e020a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json",
+      "bytes": 5647,
+      "git_blob": "264800ce0f27c3639a5c1feaa913d8ba18588f2a",
+      "sha256": "1dca432295b06a0b854f3a71e0182c7d27350376ddd8a0cc803beae3515a7f6c"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md",
+      "bytes": 11526,
+      "git_blob": "f8fd24e0351c3801cc50e6515a0c6326208db3a7",
+      "sha256": "c6b7f99d6d38f32bb2e90ffaf7ca91eeff8378d1cdcd694459befc9cb5887669"
+    }
+  ],
+  "original_run159_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_geometry.py",
+      "bytes": 22521,
+      "git_blob": "ace1c299edf23f91bf1778dc433a67c1355357e0",
+      "sha256": "9ce528e1738f6da814262f2e0b5b85d7a170f24ea633b3d05f992d4a3276c322"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+      "bytes": 6403,
+      "git_blob": "3acf25e5abd1e1fe4c65f64272d9b45f345fe4f0",
+      "sha256": "705c7d7ff56b4d0e189f3d14e93e3f47a3ca207e6c899dc11659160775e01086"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py",
+      "bytes": 39305,
+      "git_blob": "ab35908df58abd7511fdb83273b4ddaaf16dc7d2",
+      "sha256": "7ebc943837386daa941c2e8bf78c67e76db34278f777a0a97a08114c6d642a45"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md",
+      "bytes": 16169,
+      "git_blob": "6bf4f5bba3cfd9bac178e02e5e19dbb07755bd2b",
+      "sha256": "c9aee4526f0e0fdf60753e872e9d0c0ad3264f40de94e65ad22fb9c1e30144fb"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
+      "bytes": 12674,
+      "git_blob": "b535ffa523e2995b954ff35d2ead3429e7a7d196",
+      "sha256": "1654064da80aa2835473344a346f28d6c810249d9cea434e1775cbf36de6f71a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "git_blob": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json",
+      "bytes": 24172,
+      "git_blob": "416b01788533dbf4ecdc52b365760b31ae4c4512",
+      "sha256": "64fda085d17032ba54acd3f7f0c3a12d1f0ea35be90212337e7c7eb27687f0a5"
+    }
+  ],
+  "original_parameters": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
+  "original_solver": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+  "science_request": "topics/visible-flex-larger-amplitude/computations/run159-portal-shape-posterior-certificate-request.json",
+  "science_executable": "topics/visible-flex-larger-amplitude/scripts/post_run159/run159_portal_shape_certificate.py",
+  "complete_original_budget": {
+    "expected_stage": "F3",
+    "radial_degree": 88,
+    "m_max": 176,
+    "positive_m_not_divisible_by_four": 132,
+    "all_cosine_sine_columns": 264,
+    "exact_dyadic_scalar_tests": 23496,
+    "all_germ_interval_decimal_levels": [
+      40,
+      160,
+      640
+    ],
+    "support_whole_radial_zones": [
+      48,
+      48,
+      24,
+      20,
+      12,
+      4,
+      12
+    ],
+    "support_q_cells": 192,
+    "complete_rectangles": 32256,
+    "all_primitive_integer_directions": 98,
+    "integral_denominator": 16384
+  },
+  "original_output_files": [
+    "original-word-binding.json",
+    "all-portal-columns.json",
+    "all-continuous-supports.json",
+    "posterior-result.json"
+  ],
+  "source_separation": "Immutable posterior S, administrative workflow/executor A and original Run159 O are independently checked. Every whole input is verified by bytes, SHA256 and Git blob.",
+  "initial_parent": "Actual freeze producer and completed F3 refinement producer each carry real workflow/attempt/source/artifact metadata and full ZIP identities. They may identify the same actual artifact. All original members are retained.",
+  "initial_member_binding": "The same six full original files are bound: frozen_metric.json, frozen_input.npz, F1/complete.npz, F2/complete.npz, F3/complete.npz and refinement_complete.json. Both actual roles must agree on the exact frozen files.",
+  "retry_parent": "Only an actual complete uploaded Run161 output may carry earlier partial attempts. It does not provide a scientific resume API. A new actual run/attempt executes the entire original posterior in a new immutable output directory.",
+  "deadline": "An environment deadline preserves every actual partial file and records actual signals, PID and exit. The next independent attempt repeats the entire original posterior, with no skipped levels, directions, boxes or scalar tests.",
+  "no_scientific_budget_override": true,
+  "completion_scope": "Completion means all original posterior operations actually finished. Conditional image detection, unresolved detection, a scientific failure and an environment interruption are distinct. This program does not establish embeddings, reach, material amplitude or convergence and never claims topic completion.",
+  "handoff_marker": "<!--run161-portal-shape-posterior-->",
+  "preserve_all_existing_handoff_markers": true,
+  "raw_state": "Complete original downloads, both producer histories, complete partial and final posterior output, logs, source and installation identities remain in actual Actions artifacts. The repository contains only the small current record and immutable provenance.",
+  "actual_reviewed_rule17": {
+    "author_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "previous": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "current": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "scope": "Only new rule17: environmental interruptions require backoff/retry and concurrent continued research; preserve full inputs and record interruptions/recovery in HANDOFF. Scientific source and budget remain unchanged.",
+    "difference_read_before_utc": "2026-12-01 04:58:44 UTC"
+  }
+}
