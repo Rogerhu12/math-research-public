@@ -52,3 +52,55 @@ The component of frame curvature along $N$ is, up to the orientation convention,
 ## Application to the moving R940C bodies
 
 For each studied time on the recorded $85$ and $47$ alternatives and their physical bend variants, a choice of $w$ and either handedness gives a finite angular root problem. Recover the value, two slopes and three Hessian entries for each scalar. Fit these six entries to each of two common spatial and temporal coefficient fields. In particular, six independent per-point adjustments do not supply the derivatives of a global field. For each selected proposal, re-evaluate the actual position, its two-jets and both end shapes, including all three Gram entries, curvature, both ordered contacts and the two independent size requirements. This calculation may also use the full independent Cartesian coordinates. Points where the two differences become dependent, and points where $b=0$, require a different parametrization or a direct Cartesian step. No division by a vanishing area or vanishing support is required by the general physical search.
+
+## Recovering a surface by two successive integrations on the material
+
+Consider a compact material rectangle in the rank-two region. Use a single smooth choice of the two columns of $U$, and fix one component of $O(2)$. Lift its angle to a real coordinate on each required interval. Use the state $q=(w_1,w_2,\chi)$ and the tangent matrix $T$ above. Everything below stays in a compact state region on which $\operatorname{rank}V=2$, the eigenvalues of $g$ stay positive and $|b|$ is bounded away from zero.
+
+The horizontal right-hand sides can be recovered from the original position two-jets. Denote the two entries in the $i$th column of $Dw$ by $W_i$. In the convention $O=R(\chi)O_0$, $\partial_\chi T_j=e\times T_j$. Form
+$$
+ C_{ij}=\Gamma^k_{ij}T_k+h_{ij}N
+       -\left(\partial_i+W_i\cdot\partial_w\right)T_j,\qquad
+ H_i=\frac{\sum_j C_{ij}\cdot(e\times T_j)}
+           {\sum_j |e\times T_j|^2},\qquad F_i=(W_i,H_i).
+$$
+The indicated partial derivative in $p$ holds the state fixed. Its evaluation uses the second derivatives of the actual donors and the first derivatives of $g$. The denominator is positive: two independent tangents cannot both be parallel to $e$. The horizontal derivative on the frame in the preceding section projects to $W_i$ in the two weight coordinates. At the fixed base and weight slopes its only remaining freedom is a scalar multiple of the simultaneous rotation $e\times T_j$. This gives $C_{ij}=H_i(e\times T_j)$ and the displayed formula. Thus $D_i=\partial_i+F_i\cdot\partial_q$ in these coordinates.
+
+For the ordered bracket $[D_1,D_2]=D_1D_2-D_2D_1$, write $e_3=(0,0,1)$ in **state** coordinates. Then
+$$
+ [D_1,D_2]q=e_3 f,\qquad
+ f=\frac{\sqrt{\det g}}{b}\left(\frac{\det h}{\det g}-K_g\right).
+$$
+Indeed its weight components vanish because it annihilates $Y$ and $V$ is injective. On the tangent frame its remaining action is $f(e\times T_j)$. With $R(\partial_1,\partial_2)=\nabla_1\nabla_2-\nabla_2\nabla_1$, the intrinsic contribution to $[D_1,D_2]T_1\cdot T_2$ is $-K_g\det g$. The second-form contribution is $h_{11}h_{22}-h_{12}^2$. On the other hand $f(e\times T_1)\cdot T_2=f b\sqrt{\det g}$, giving the stated sign.
+
+Write $x=p^1,y=p^2$. Starting with a state at one bottom corner, solve $q_x=F_1$ on $y=0$ and then $q_y=F_2$ on each vertical interval. These are ordinary differential equations. They prescribe one actual field $Y=X_0+Vw$. On this particular sweep set
+$$
+ v=q_x-F_1,\qquad A(x,y)=\partial_qF_2(x,y,q(x,y)).
+$$
+In the smooth case differentiation of the vertical equation, followed by subtraction of the total vertical derivative of $F_1$, gives exactly
+$$
+ v_y=A v+e_3 f,\qquad v(x,0)=0,\qquad
+ v(x,y)=\int_0^y\Phi_x(y,t)e_3 f(x,t)\,dt .
+$$
+Here $\partial_y\Phi_x(y,t)=A(x,y)\Phi_x(y,t)$ and $\Phi_x(t,t)=I$. In particular **the only forcing term is the Gauss error along the constructed surface of states**. This is a posteriori information about the one chosen sweep. Selecting a different angular root at every evaluation does not produce it.
+
+Let $\Pi(w_1,w_2,\chi)=(w_1,w_2)$. The physical errors are the exact identities
+$$
+ Y_y=T_2,\qquad Y_x=T_1+d,\qquad d=V\Pi v .
+$$
+The identity $\Pi e_3=0$ gives a second factor of strip width. For $0\le y\le h$, using Euclidean operator norms and $L\ge\sup\|A\|$ on the sweep,
+$$
+ |d(x,y)|\le \|V(x,y)\|\,\sup|f|\,
+ \begin{cases}
+ (e^{Ly}-1-Ly)/L,&L>0,\\
+ 0,&L=0 .
+ \end{cases}
+$$
+In fact $\|\Pi\Phi_x(y,t)e_3\|\le\|\Phi_x(y,t)-I\|\le e^{L(y-t)}-1$. The actual position derivative is $T+d\,dx$, whence, at a point with $\epsilon=|d|\sqrt{g^{11}}$,
+$$
+ \|g^{-1/2}((dY)^\top dY-g)g^{-1/2}\|_{\rm op}
+ \le 2\epsilon+\epsilon^2 .
+$$
+The estimate also follows directly with $|V\Pi\int\Phi e_3 f|$ in place of its absolute upper bound, preserving cancellation of the signed curvature error. These inequalities integrate over one strip. If independently fitted strips overlap, their states, physical positions and derivatives still have to agree in the overlaps.
+
+There is a low-regularity case in which the integral identity and the zero-defect construction survive without differentiating $K_g$. Suppose the three physical positions and an actual isometric reference immersion defining $g$ are $C^2$ on a neighborhood of the closed rectangle. Approximate all four in $C^2$ on that rectangle by smooth maps. Use each approximating reference's own induced metric and extrinsic Gauss curvature. The original material $g$ remains the limiting prescribed metric. Compact transversality permits a common local frame and state chart on slightly smaller rectangles; the approximating sweeps stay inside them by continuous dependence. The functions $F_i$, their vertical derivatives $\partial_qF_i$, and $f$ converge uniformly on compact state regions: their expressions are smooth algebraic and trigonometric functions of the physical two-jets, the positive Gram matrices and the state, with all relevant denominators separated from zero. In particular $\partial_q$ requires no third physical derivative. Use the same initial chart coordinates for the approximating bottom corner. The two ODE solutions and the fundamental matrices converge uniformly by the integral equations and Gronwall's inequality. The variation-of-constants formula above therefore makes the smooth $q_x$ converge uniformly as well; $q_y=F_2$ converges directly. The limiting sweep is $C^1$ and satisfies the same integral identity. If its $f$ vanishes everywhere it satisfies both horizontal equations, $dY=T$, and $T$ is $C^1$. Hence the resulting $Y$ is a genuine $C^2$ isometry on the rectangle. When $f$ is nonzero, this argument gives a first-derivative bound and supplies no general second-derivative control of $Y_x$. Smooth actual positions and a fresh curvature and normal-ball evaluation are required for physical numerical trials.
