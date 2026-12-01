@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p0 q开图mathfrakA=t+1−3m零面：普通两块CRT与全七原单变量输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-t-plus-one-minus-three-m-zero-ordinary-CRT-seven-original-univariate-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-t-plus-one-minus-three-m-zero-ordinary-CRT-seven-original-univariate-input.md)。原P0两互素块与实际BC运输给m1/t2整c线；真N2/P2恢复F/D并付所有支持因子。rho4统一全七分子度≤14，固定S14，原低/高/尺度/两CRT厚度全保；唯一新FIRST登记，尚不预判整面排除。
+
 - **平方列第二厚面真P1/P2：切向单位、e k′与eE8普通来源；整临界面初始两位置32维** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md)。完整ψ²与有限差商付X/Y、平方误差付Tdot；真P1保γ³给eχ，原固定K判别式给eE8。两厚N0法向及全H1保；另Jcrit仅由E8²和首一二次给(w,r)初始32，全部物理余源继续，0执行。
 
 - **整个p=q=0物理311面普通排除，q在整个p0上付单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)。原s/P2付J2/d2，真实两射影端与simple∞全覆盖；完整Psc首jet平方保，有限T6三次差商/P3/P5给旧单位U，真CN四五阶及首jet对偶给同一位置因子零，显示ordinary1。σγλ、raw q/mean、所有恢复及nil费用保，0数学执行；其余p0 q开图继续。

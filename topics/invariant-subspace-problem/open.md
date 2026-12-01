@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strict-sum2-thick-derivative-octic-4189-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-Azero-seven-original-FIRST-4190-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -26,7 +26,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四约化三邻：** α0已闭；原P13H8/Eκ、八真实参数及初始free4保。UD0命名非邻商的全16返1不迁全图；整D闭仅同余图κ已付，Z∞整48未付、其开图n≤270不代整K=L0。4123/24 K0唯一run46510772204/job142173158783，106.145508529s/−6、RSS1031964KiB/GMP分配失败；全32列和row3度14/8、row2度20/14返，其后H/MV/HT/δ/S^δ/17原普通尾均冻。3971余42列、3988、4050/S960、3897等旧门原样保归档，不重开。
 
-**四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，全部27原系数/真实K/共同尺度/两primitive保；三篇ρ0负号更正优先，L*0、零斜率、根/尺度/∞/nil不删。4163全P16同九C的32×9普通双向、[4174正乘伪除十四值与两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)全部定义/幂差仍保；裸14不含self/block，18仿射行不付独立或空。[4179完整第二N列/同C恢复](results/R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md)给C°hE=T C°h1+V、全部ρ/ΔC/Xi/Δm费用和原H内容1，以固定1260整数DM左逆普通返三系数；无辅助C的Crec仍须同步全部曲线/trace/mean/两mixed。[4181全H及四mean无C呈示](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保实际θ、raw m和全二次误差，以W(k²)=1给Hrem11、真实标量2q6mγw²−ζ*及四mean，共16显示源，所有原P/两mixed与位置继续；幅度三次已去重4148，不另登记。全部精确旧费用/失败身份保正文及本次完整快照。
+**四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，全部27原系数/K/共同尺度/primitive、ρ0三篇更正优先及L*0/零斜率/根/∞/nil保。4163同C全P16双向、[4174正乘伪除14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)全费保，裸14不含self/block。4179真第二N列与固定DM1260内容左逆付无C恢复；[4181全H/四mean实际幅度呈示](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)给Hrem11/真实尺度1/四mean共16显示源，保所有原P/两mixed、rawm/二次误差与实际位置；kerW只split projective，不称系数独立。全部精确父来源/费用/冻尾保本次完整快照及正文，幅度三次去重4148；一般此图未闭。
 
 **4187/4189仅平方列退化JΦ及其两厚面：** [4187普通σ/真实六点/两厚CRT](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md)以Rec余差D精确识别四列I4，首一free2/DM完整费用付σ，高9/8/7返H线性并付k3/h1；真实K双chart、四差及六点frame全费保。r可0，e=k(r)只付e²。Hermite给(x,y)共同内容，旧Δblk给M/Lfr共同单位，真N保M²Lfr²及普通CRT(J,M²)×(J,Lfr²)。M²支Lfr/x/y单位，Lfr²支M单位；外四列秩4不删。
 
@@ -52,7 +52,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4180与4188：整个p=q=0已普通排除，q只在整个p0上付单位。** [4180完整低源付款与首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)给m/V/L、I+(p,q)=I+(p,δ)和首行零，保全P2/T1²/pqs射影cover。新[4188真P5与首jet对偶N完整普通1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-and-first-cross-zero-actual-fifth-P-and-first-jet-dual-N-ordinary-exclusion.md)不用未刊915的新A/a/ell逆：p/q真实两chart普通恢复A0/∞，两个simple∞整面排除后sum x+y=S。原s/P2付J2/d2，完整Psc保首jet平方e1²；T6三次差商只用3V与有限逆，不选根/不倒ρ2。P3付alpha差，P5给ρ2d2²Hpos=U+原误差且U旧单位；实际hε含σγλ全部因子，完整BN(ε,Z)保κ(m−F)，真N4/N5与原K逆给Npos=0。Hpos=64Npos或−10Npos，明确终端(42)普通1，原q/均值/全nil和射影拼回均保。原物理A1不置0，未使用高系数不删除。一般p0只余q开图，仍未闭。
 
-**4183整个p0且q开图：** [六低源仿射恢复与完整N2](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)仅以已付δ恢复B/C/ell同Y=1−mF/V仿射线，P1/E1再给κq=q*δ、w=βδ，六低源普通双向。完整N2=D(J0−JF)，P2保κP2−3Dβ²P0=A_P(F)+D dP；J现由4185付款，其余头/七余源/全部高源仍保。p回填s差−2ap/κ、原D/trace/尺度和∞曲率导数−ω(1+6ω−24ω²)均保正文；实际A仅余2/−6，仍不称位置有限/空。
+**4183整个p0 q开图及4190新mathfrakA0输入：** [六低仿射/真N2](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)用已付δ恢复B/C/ell同Y线、κq=q*δ与w=βδ，全部六低普通双向；真N2=D(J0−JF)，真P2保T1²，J已由4185付。七余/原p/rawD/尺度/∞及实际A2,-6全保。[4190整个mathfrakA=t+1−3m零面的新七源输入](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-t-plus-one-minus-three-m-zero-ordinary-CRT-seven-original-univariate-input.md)用真P0的(m−1)(2m−1)普通CRT和实际BC运输，只剩m1/t2整个c线。Jp12c²−6c+1付，N2恢复F，真P2付D=−bZp/(2Jp)，Zp16c²−18c+1因此付；全部七原源同时用rho4清分母得QQ[c]全次数≤14，固定目标(bcJpZp)^14。源4ab1cd0/输入701371/证明baaca929预先完整登记，首次运行中；未预判成员/空性，不续4184或其它旧尾，完整原差/两CRT厚度/真实高系数保。
 
 **4184/4185整个p0 q开图J零面闭/J现单位：** [七真源原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整六低恢复及N2把J0送V=m²、t=2m²、J=−Lφ/(4m²s²)，φ=4m²+m+2；P2付D=−2ms²F和F。唯一run46575238405/job142395958600 0.214445107s/0/RSS23028KiB：全七源/11低恒等、24除法/12系数逆、gcd1/F4成员和全部raw QQ[m,F]/φ来源完整。RAM证书62831B/SHA8d11a41a27c6a9a465d24930663935aec9732f3079955bdf2b888b95f8a2ff60；源ad16ddb/输入e7b516/[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)保，成功不播。J逆仅本图，可用F=J0/J续真P2/七余/实际A2,-6；整个q开图仍开。
 

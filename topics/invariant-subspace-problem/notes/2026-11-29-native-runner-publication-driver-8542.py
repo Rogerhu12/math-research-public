@@ -13,7 +13,7 @@ auth=base64.b64encode(("x-access-token:"+secret).encode()).decode()
 GP=["git","-c","user.name=Astra-ISP-8542378f-20261127","-c","user.email=ai-assisted@users.noreply.github.com","-c","credential.helper=","-c","http.https://github.com/.extraHeader=AUTHORIZATION: basic "+auth]
 TOPIC="topics/invariant-subspace-problem/"
 SESSION="Astra-ISP-8542378f-20261127"
-EXPECTED={"README.md":"99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",TOPIC+"README.md":"5fbd905291dd044c88d35bd9c07ac0e586ff795a"}
+EXPECTED={"README.md":"7995ed481ede27c17bd5bc67b80604612403a328",TOPIC+"README.md":"5fbd905291dd044c88d35bd9c07ac0e586ff795a"}
 spec_text=SPEC_PATH.read_text()
 spec=json.loads(spec_text)
 PULLS=[]
