@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-circle-primitive-integral-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-regular-obstruction-odd-depth-descent-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-fixed-circle-primitive-integral-norm](results/R1082-a-primitive-norm-point-and-the-whole-integral-mordell-weil-lattice-over-selected-regular-extensions-of-any-rank.md)：固定A0可选任意秩regular V，使原始T0为真整Norm且全MW=O[G]P；whole辅助Sha有限、所有中间WC限制单。V方向由全fiber方程选择，未能兼容任意指定配对。 正文fd4973673f4f2f6a23fc0e84abccc7aee49bc5ae；执行端不可用期间依根8/17以Contents小文本发表。
+[original-regular-obstruction-odd-depth-descent](results/R1082-a-prescribed-regular-prime-obstruction-and-strict-descent-from-every-shallow-odd-heegner-depth.md)：新regular素的实际一级Selmer障碍行可任处方，原全点多项式迫所有浅奇深严格下降；最小深为偶且B0≠0，负δZ长1，可得指定正点范数障碍与δZ的真非零CT。偶深0仍欠。 正文91414dc8bc22d2709410393dc2b2bc385782c58c；执行端不可用期间依根8/17以Contents小文本发表。
