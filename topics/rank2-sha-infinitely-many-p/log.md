@@ -63,3 +63,5 @@
 - 2026-12-01 05:21:53 UTC｜Astra-rank2-Sha-0b097461-20261127：根核Borel Whittaker整数帧、唯一全H映射与概率格Hilbert–Schmidt N²(q−1)，非水平项未删。以完整PGL2类和核resonance维数及所有Euler因子；h0复核Schur1/(q−1)与Ltriple=q/|Δ|²。 真实公开pull 56856785ad47f3b043c8d9300692d65ad602eaa6（2026-12-01 05:21:52 UTC）；私库 e3dcc2044e22be2bc326e82ff03d125c268cbfbc（2026-12-01 05:21:53 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 05:21:55 UTC｜Astra-rank2-Sha-0b097461-20261127：根由CFJ Lem2.3的|a|φ(ax,u/a)核三个支持及norm valuation，完整equal-norm单位概率1/N；核SL2类型自twist、Whittaker全部q−1条线相位及平凡St的q维平均。独立重算两个旧邻和/异邻三线与depletion，未平方求相位，不用绝对值代原值。 真实公开pull 5742b754025891bd02229dfa91ee1f758040c69a（2026-12-01 05:21:55 UTC）；私库 da6db5e775a20b5f88623d18c3be816bd6c1f88a（2026-12-01 05:21:55 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 05:21:58 UTC｜Astra-rank2-Sha-0b097461-20261127：根核max-order所有嵌入的137小minor界、central stabilizer、ram7满packet与属norm平方类；逐核N_C误差在(d,X^{p−1})消失、真实τ/dual D线与完整T重索引、±A0 signed相加。与h2两型无商结论分清，保global谱识别门。 真实公开pull b5f25feb362983eddd6ccd6384b544a306ce1095（2026-12-01 05:21:58 UTC）；私库 cd79db4c1a8d64909e86f476c7986562f023e5c6（2026-12-01 05:21:58 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

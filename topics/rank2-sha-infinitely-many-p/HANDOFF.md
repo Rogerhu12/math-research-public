@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:21:55 UTC，main 5742b754025891bd02229dfa91ee1f758040c69a。
-私库：2026-12-01 05:21:55 UTC，main da6db5e775a20b5f88623d18c3be816bd6c1f88a。
+公开：2026-12-01 05:21:58 UTC，main b5f25feb362983eddd6ccd6384b544a306ce1095。
+私库：2026-12-01 05:21:58 UTC，main cd79db4c1a8d64909e86f476c7986562f023e5c6。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -50,6 +50,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-linear-shimizu-complete-regular-orbit-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-full-marked-cubic-in-genuine-cuspidal-type-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[linear-shimizu-complete-regular-orbit](results/R1082-linear-shimizu-multiplier-of-the-complete-regular-prime-orbit.md)：同原CFJ Hom(O,Λ)在双W(d(q⁻¹))的真实orbital值为+q/N；非平凡两新矢compact平均读数1，恢复full裸N后线性+q。平凡角是纯St，双W=(q−1)/q、θ倍数q²/[N(q−1)]；两真实depletion三线(q−1)a_f/q²补N精确回a_f。全局固定处与非零仍待。
+[full-marked-cubic-in-genuine-cuspidal-type](results/R1082-a-third-angular-coefficient-in-the-full-marked-cm-divisor-with-both-slots-in-the-genuine-cuspidal-type.md)：137 nilpotent线与完整两32旗在满proper包中选±A0，属值相同；真实Whittaker插值无一次项，missing η±迫S_h=−(h²−1)k²X²。类型内部(M(u0)−1)输入和所有真Artin偏移给全signed三次2γh(h²−1)k³，h2单位。仍是marked divisor坐标，非指定JL eigenperiod。
