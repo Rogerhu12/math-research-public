@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二三低P头整退化厚层普通排除及两张真实余图** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-entire-degenerate-thick-layer-ordinary-exclusion-and-two-real-charts.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-entire-degenerate-thick-layer-ordinary-exclusion-and-two-real-charts.md)。原两jet/五P与完整Ev给整个Eb零源，固定K和三条真实rest曲线的旧unit左逆返回1∈I+(p,q)，显式立方升回I+(p²,pq,q²−tp)；两个primitive图全头/nil费用保。整D关闭后仅D(p)/D(q²−pt)两图，X/Y真实恢复与J7原源齐全，剩余实际P/H/mean/RNC相容仍开。
+
 - **311整交差平方/交边/真实极式头零面的三二次型、35余式、首一h18与唯一Z** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-critical-polar-head-twisted-cubic-net-and-thirty-five-position-remainders.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-critical-polar-head-twisted-cubic-net-and-thirty-five-position-remainders.md)。实际epsilon/BN/N2同特征值与Ĉ公共尺度完整；真实normal单位及四个3minor普通覆盖，35余式只平方理想回原且一次nil保。固定两二次4×4 adj首一h18，实际weighted mean与9×9 adj给条件单位A_X和全图唯一Z；必要权核≤18、qU/Θ²后≤72，全部尺度/位置/高P/N/mean仍保，未证条件面空。
 
 - **严格总和二三低P头的全退化厚层、第五标量与十八生成相容** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md)。真实三角头坐标与完整D=(p²,pq,q²−tp)，free3/全nil不删；原F5给Θ5³，core P6首一2+三高P得六生成，三循环层给整厚18。t开图有限nil逆恢复X/Y；全部条件范围、真实支撑/高源/mean/尺度保，未证D由原I强制或此层空。

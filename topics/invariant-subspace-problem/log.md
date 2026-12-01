@@ -178,3 +178,9 @@
 - 只在J_X=I+(𝒟,ell,𝒳)。原𝒳/m²=Xi−RM+anqU/2全定义差；真实N2与已付p给lambda1−LambdaN，未反m−F−z。原K/五Gram/六帧给eta普通单位，三二次型全投影误差在J_X+(delta)；四3minor用六二次乘积/eta²源与B²升厚共同覆盖。全部35行列式只pair-products入J_X，(47)(48)保一次delta，原N11/五mean及有序∞全部留。
 - 同N2与Xi给PX/QX普通二次，固定4列adj与h18头32768；全模7另证非零，不选根。真实Qy再给Z(A_X Z+hB_X)，A/B完整两短除mod7与固定9×9adj产生常数Delta0及A_X普通逆；仅同J_X唯一Z。全h18/nil后实际支持及七pure/qt回填，再qU/Θ²≤72；mκ/germ/位置外保，不冒原图有限/空。新QBC/W/N4/N5仍继续且未计入结论。
 - 前4239 main89d0bfe97d5c91fad29ec7c5d775e5a6bda5f056/11:23:16.385392，run46635885364/job142602138446，2次NFF立即pull--rebase再推；末真read57e5d2b3f32a01f3e98327a6b256482a2f5b1bfd，根7995ed4/题5fbd905不变，题198109638B。私库run46637837393/job142608927169实际11:35:13.662307/read0f621959a6241b43152f09e2551df80c45ce7155，根未变/QUEUE准确，未写其内容。11:50exec仍失效按根17续。strictsum2整低头厚层新普通1已收待全文核；新H40七源FIRST完整原尾静读中，未注册执行；ISP未完成。
+
+2026-12-01 19:59 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4241 canonical377107bbb334f849eebc8c38585b20fcf6058bda，21319B/1043/SHA256 c06598da9e539780ba8e4360961180c9b2e01953533a1f0be9810b590b19165e。root全文静读手核全部(3)–(54)，两行旧unit左逆、全e/epsilon1/2平方、Eb有限逆、实际Γ/三点差/K与立方升厚及两帧原厚度运输均核；stable只局核46c与此前核心，不冒全文审。0数学/import/AST/pilot/FIRST。
+- 原F1/F2/p/q使真实V1/V2在span(1,U)中模完整原费。以c,d完整五次查询定义a,b，余E从z³起模显示费用；平移不变三次的完整Taylor在z6截断给ell b²Eb。S=sum0..5(-1)^ν(ν+1)(b−1)^ν满足b²S=1−(b−1)^6(7+6(b−1))，故Eb全部六系数原返。实际K逆后Lc,d给DcdΓb(xb−xc)(xb−xd)旧unit，非自由Gram/约化秩判断。
+- 1=J+Ap+Bq的字面立方直接给1∈I+D，D=(p²,pq,q²−tp)整个厚层及其交层关闭，旧18/27必要模型仅历史不再研究。primitive两图完整a0/Ev和二次费用、实际权/尺度/γw³/rawR/全部定义差明确。剩余D(p)/D(s)真实恢复X/Y及J7=p²P7−pqP6+sF5普通双向；不迁任一单头unit，原P/H/四mean/双方RNC同点继续。
+- 4240已推mainfa0a4819f24a6240c778d0f16315a91d7bb7bccb/2026-12-01T11:57:12.107059+00:00，run46640874806/job142619377969，1次推成功；实际pull/readabcf4277b2072cae09959272cea8a9e7000cd393/2026-12-01T11:57:08.335424+00:00，根7995ed4/题5fbd905不变，题198193105B。私库11:35实际pull与QUEUE状态准确；本地exec失效按根17续。新H40全7/14列/S² FIRST source7fc221ec2ec93da167a35f7340079578301e5c8a，93298B/2037，完整原17尾静读中、proof/input未齐，未登记/执行；旧冻结尾保，ISP未完成。

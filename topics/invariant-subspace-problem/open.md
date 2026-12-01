@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-critical-polar-h18-Z-4240-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-three-low-head-ordinary-exclusion-4241-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4239严格总和二三低P头整退化厚层得到真实第五标量及十八生成相容；该层与整图仍开。** [1093行完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-degenerate-thick-layer-fifth-scalar-and-eighteen-generator-model.md)对真实F5=pY+R5、P6=pX+qY+R6、P7=qX+tY+R7，以旧2β三角换rho/c3/c2；全部头子式D=(p²,pq,q²−tp)只是新条件理想，未称原I强制。整个D在B[t]上free3基1,p,q、(p,q)³=0；全R5²/R5R6/(R5R7−R6²)普通来源保χ²头−k3^6但不反。原B4/曲线四次差商含完整Ev给R5(c2)−R5(0)=c2q+pc2(Dc−Db/ell)，核心第五标量Θ5不含χ/X/Y/t，完整cube给Θ5³∈I+D，未证非零或Θ5本身入I。核心p=q0的真P6为t²+C6首一，原P7全norm不拆；接4238真三P的三生成商得核心六生成，0⊂pA⊂(p,q)A⊂A三层各为核心循环商，整个D≤18生成。仅Artin底环后真实查询支持length≤18lenB，其余权/位置/尺度未计；k3=0/C6=0/t²=0及全部nil保。仅t开图用q³有限逆Y*=Y0+εh0+ε²h0h0′、X*=−h(Y*)/t，P7/P8普通双向，未付t全局单位。4238 free4/B³呈示/ΩP与高N/P二次、4236双方曲线/整b列Xi、全P/H/四mean/K/self/实际同χ与正分母仍同点，所有旧冻结或成功输入不播。
+**4241严格总和二三低P头整退化厚层已普通排空，继续两张真实余图。** [1043行完整原1证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-entire-degenerate-thick-layer-ordinary-exclusion-and-two-real-charts.md)对实际p/q与前五P，以旧ell/β/Dcd的完整两行左逆给V1、V2∈span(1,U)加全Ev/原低源费；用真实c,d整极式定义a(z)、b(z)，完整Taylor和显式b²逆模z6使整个五次Eb逐系数普通返回。实际K逆、Γb与原两点差给Lcd(Λ)=DcdΓb(xb−xc)(xb−xd)旧unit，故1∈I+(p,q)；固定(Ap+Bq)³完全返回D=(p²,pq,q²−tp)，关闭整个退化厚度。完整两primitive帧p/q/t含a0=−6aiEv/r²及平方交费，原权/尺度/γw³/K/RNC/全部raw定义保。旧4239十八生成及未刊27模型仅历史，不再做该层/子面计算。原分量现由D(p)、D(s=q²−pt)普通覆盖，Yp=−R5/p、Xp=(qR5−pR6)/p²；Xs=(tR6−qR7)/s、Ys=(pR7−qR6)/s，同J7=p²P7−pqP6+sF5完整剩余来源。各图只反明确头，未付单p/q/s为全局unit；全部P/H/四mean/双方真实RNC、共同χ/尺度同点相容仍开。4238高P/N与4236曲线/整b列、全旧来源保，成功/冻结输入不播。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 
