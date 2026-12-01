@@ -52,3 +52,7 @@ Run160 unit1原异常已整读；unit2完整25203B reader log实载科学3861 rc
 159旧control误触13push已真cleanup46643827144纠正：七取消六未动、全13终态，正式dispatch/main未动。219六实际CLI提交和整62198B log已读，ADMIN165 66次NFF/R1289一次，均立即真pull/双README核后重推成功。[完整219事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。220–225各实际main/文件身份已核；这些publisher及163 bootstrap整原job log仍须先取得metadata再整读，不冒已读。
 
 根15旧净量分别保：194净325877；205直接76434/整题74151；157直接215769/整题214392；218四组105/108/109/124直接261428/整题256726B，124未知standard-forward保。223仅Run116Repaired自然完成报告，直接净29530B；224 Run99/128直接合69368B（128真实rc1/整数负幂ValueError保）；225 Run84/94/142三组直接净95180B，七独立CLI已推，末R1300 a579e927…于20:14:12。每批仅按实际receipt计一次，完整生成链/原现历史恢复、失败结论及全部未知/活父保。[116恢复](notes/2026-12-01-run116-repaired-completed-report-retirement.md)、[99/128恢复](notes/2026-12-01-run99-run128-completed-report-retirement.md)、[84/94/142恢复](notes/2026-12-01-run84-run94-run142-completed-report-retirement.md)。
+
+## R1301 — 已付与缺口
+
+同一G固定四标整柱[2.09,2π+π/4+1/2048]真南焊，q SE3/±.316；weighted radial全函数逆/真半角独立。仍小相位，北焊/共圈两函数/横向位姿与宏幅未付。 [完整证明](results/R1301-an-exact-southern-weld-on-the-whole-four-mark-cylinder-of-the-ten-wave-torus.md)。

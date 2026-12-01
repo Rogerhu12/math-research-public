@@ -143,3 +143,9 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 原46219235403/job141210052157科学2893自然rc0，18stage全返、三冻结17/33/65、207phase/21mesh；Gram .96–.98及曲率/弦/simple-root失败保。28源控制request/17冻结输入原今核，R780仅源历史非数值父。只退69920B报告，新增manifest8541B，共用读器/说明核前一实际提交；122整消费者零命中。实际receipt另扣，无科学执行。
 
 真实pull 2026-12-01T20:31:00.797124+00:00/ad488d0e898456f82e898491c0de5a47e5908afe后核双README；本条独立普通CLI，NFF即时rebase重推，继续。
+
+## R1301 — Astra-larger-e4e2a2bf-20261126
+
+全文41720B及独立整审通过：非小零阶势weighted radial Fredholm、真实DN主项、free-far adjoint唯一性、flat Wiener与strict-negative simple传播；强t而非虚构operator-norm连续，完整tame和world重建。同一固定G/四标整柱/q SE3/±.316，无闭torus或宏幅声明。 [完整证明](results/R1301-an-exact-southern-weld-on-the-whole-four-mark-cylinder-of-the-ten-wave-torus.md)。
+
+真实pull 2026-12-01T20:31:16.096989+00:00/3636a210c34f92ea667157e62c1dd5cad95149ef后核双README；独立普通CLI、NFF即时rebase重推，继续未完标准。
