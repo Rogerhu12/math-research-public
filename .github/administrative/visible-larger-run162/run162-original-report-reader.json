@@ -1,0 +1,38 @@
+{
+  "schema": "run162-whole-original-small-report-reader-input-v1",
+  "status": "INACTIVE_PREPARED_ACTUAL_ORIGINAL_ARTIFACT_BOUND",
+  "original_scientific_source": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+  "original_admin_source": "ba4cb0c03b4b3f68df3ac4c0c3324c66518341e0",
+  "underlying_original_run158_source": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_phase": "completed-original-audit-with-explicit-layout-repair",
+  "original_run": 46620596408,
+  "original_run_conclusion": "success",
+  "artifact_id": 15472967036,
+  "artifact_name": "run162-full-46620596408-audit-0-46620596408-1",
+  "archive_bytes": 33569442,
+  "archive_sha256": "a36cd00a3331ad973df583caa5cbb7d8a8d4919b935bce1232016c54dacae874",
+  "frozen_record_bytes": null,
+  "frozen_record_sha256": null,
+  "original_report_basenames": [
+    "audit.json",
+    "mesh_manifest.json",
+    "layout-execution.json"
+  ],
+  "required_original_report_basenames": [
+    "audit.json",
+    "mesh_manifest.json",
+    "layout-execution.json"
+  ],
+  "destination_directory": "notes/run162-original-reports-46620596408",
+  "readme_git_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "root_pull_ledger_template": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。",
+  "source_adaptation": {
+    "original_complete_reader": "24b7a07a80d1415cd83a4b2dd6731137d0cc4dfa",
+    "original_complete_workflow": "72d37f11356d890c357902571b8bf10f8f2fb10f",
+    "change": "Only explicit original-run labels, new independent administrative paths and the fully bound real original artifact; no original source, numerical input or budget is run or changed."
+  },
+  "repository_storage": "Only actual original whole file identities and reading receipt; all original complete numerical/administrative text is emitted in this actual public job log, never a reconstructed report copied into git."
+}
