@@ -23,7 +23,7 @@ from r935_directed_meridian_polynomials_and_a_ground_state_comparison import Box
 from r940_material_labeled_rigid_alignment_for_closed_shell_positions import registration
 
 
-def run(cfg,inputs,out):
+def run(cfg,inputs,out,chooser=scan,validation_factory=None):
     t0=time.monotonic_ns();io_ns=0;costs={};stack=[]
     def io(fn):
         nonlocal io_ns
@@ -61,7 +61,7 @@ def run(cfg,inputs,out):
               old['phase_selection'],old['selected_work'],
               [[p['tan_half_azimuth'],p['reduced_self_fifth']] for p in old['phase_trials']],flush=True)
         source=pay('restore complete true features of all three paid sextic endpoint displacements',lambda:Transfer(old))
-        models,opts=scan(cfg,pay,doc['shape_scans'],save);doc['finalists']=opts;save()
+        models,opts=chooser(cfg,pay,doc['shape_scans'],save);doc['finalists']=opts;save()
         def metrics(o):
             return [max(y['eta'] for y in o['phases']),max(y['curvature_ratio'] for y in o['phases']),
                     min(y['ball_gap'] for y in o['phases']),o['anchor']['material_ratio_to_observed_D']]
@@ -70,9 +70,6 @@ def run(cfg,inputs,out):
             model=models[tuple(row['key'])];axis=1/np.sqrt([row['s']+row['q'],row['s']-row['q'],1.])
             mid=pay('new octic whole-middle two-variable signed normal-ball cover and rational diameter bound',
                     lambda:middle(model,axis,Q(cfg['circular_radius']),cfg['middle_budget']))
-            inv=pay('higher radial degree fixed inverse on a static physical finalist',lambda:FixedInverse(model,cfg['validation']))
-            field,work,debt=pay('independent higher-degree third and fifth signed works and all polar fields',
-                    lambda:inv.series((row['s'],row['q'],1.),5))
             from numpy.polynomial.legendre import leggauss,Legendre
             def secondary():
                 z,w=leggauss(cfg['validation_secondary_nodes'])
@@ -80,8 +77,12 @@ def run(cfg,inputs,out):
                 ev,vec=eigen(model,row['k'],z,w,cs);j0=row['index']
                 co=np.zeros(2*len(vec)-1);co[::2]=vec[:,j0]
                 if Legendre(co)(0.)<0:co=-co
-                return eigen_field(model,row['k'],co,cfg['secondary_cartesian_degree']),float(ev[j0])
-            secondary_field,second_value=pay('independent signed secondary eigenpair and finite regular three-dimensional position',secondary)
+                return eigen_field(model,row['k'],co,cfg['secondary_cartesian_degree']),float(ev[j0]),co
+            secondary_field,second_value,co=pay('independent signed secondary eigenpair and finite regular three-dimensional position',secondary)
+            inv=pay('higher radial degree fixed inverse on a static physical finalist',lambda:(FixedInverse(model,cfg['validation']) if validation_factory is None else
+                        validation_factory(model,cfg['validation'],row['k'],co,second_value)))
+            field,work,debt=pay('independent higher-degree third and fifth signed works and all polar fields',
+                    lambda:inv.series((row['s'],row['q'],1.),5))
             field.append(secondary_field)
             C=pay('new octic-profile tensor, both true curvatures, and conjugate spatial endpoints',
                   lambda:source.charts(model,axis,modes,field,cfg['grids'][0]))
@@ -95,9 +96,17 @@ def run(cfg,inputs,out):
                 score=(cfg['work_weight']*np.log1p(abs(work[5][0]))+cfg['cubic_penalty']*abs(work[3][0])
                       +o['score']+cfg['macro_push']*max(0.,cfg['goal_fraction']-mat)
                       +cfg['middle_penalty']*max(0.,.1-float(Q(mid['middle_relative_lower']))))
+                if validation_factory is not None:
+                    score+=cfg['response_weight']*np.log1p(row['normalized_field_derivatives'][1])
+                    score+=cfg['validation_side_penalty']*int(second_value*row['secondary_eigenvalue']<=0)
                 snapshots.append(dict(load=amp,metrics=[eta,cur,ball,mat],score=score))
                 choices.append((score,j,amp,model,axis,field,work,debt,mid,second_value))
-            doc['static_probes'].append(dict(index=j,independent_secondary_eigenvalue=second_value,work=work,polar_fit=debt,middle=mid,snapshots=snapshots));save()
+            doc['static_probes'].append(dict(index=j,independent_secondary_eigenvalue=second_value,work=work,polar_fit=debt,middle=mid,snapshots=snapshots))
+            if validation_factory is not None:
+                doc['static_probes'][-1].update(projection=inv.projection_audit,independent_field_derivatives=inv.derivative_sizes(field),
+                    enclosed_finite_field_derivatives=pay('directed full-sphere norms of the actual W2 and W3 Cartesian fields',
+                                                         lambda:inv.whole_sizes(axis,field)))
+            save()
         if not choices:doc.update(status='no regular finite loaded finalist; all signed design results retained');save();return
         score,j,amp,model,axis,field,work,debt,mid,second_value=min(choices,key=lambda u:u[0])
         row=opts[j];desc=dict(profile=model,axes=axis.tolist(),selected_sigma=row['s'],selected_q=row['q'],
@@ -173,6 +182,15 @@ def run(cfg,inputs,out):
             save();print('SECONDARY_STATIC_RETURN',digest,label,state['accepted'],metrics(held),float(D),float(Q(cert['lower_ratio'])),
                 max(x['curvature_ratio'] for a in geo for x in a),min(x['ball_gap'] for a in geo for x in a),
                 state['partial_image_change_certified'],doc['exclusive_science_ns'],flush=True)
+        if validation_factory is not None and 'directed_l2_counts' in cfg:
+            from r935_two_directed_L2_sturm_counts_on_a_new_octic_parameter_rectangle import certify
+            try:
+                doc['selected_secondary_L2_enclosures']=pay('new signed L2 counts on the selected binary octic and the sampled fifth bracket',
+                    lambda:certify(row,model,cfg['directed_l2_counts']))
+                print('TRUE_SELECTED_SECONDARY_SPECTRA',doc['selected_secondary_L2_enclosures'],flush=True)
+            except (ValueError,ArithmeticError) as exc:
+                doc['selected_secondary_L2_enclosures']=dict(proved=False,error=repr(exc))
+            save()
         doc['status']='completed the two physical branch attempts on the selected new static material';save()
         print('FINAL_SECONDARY_PROFILE_FEE',doc['exclusive_science_ns'],flush=True)
     except Exception as ex:

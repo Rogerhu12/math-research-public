@@ -76,6 +76,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940C三动圈整像](results/R940C-unlabelled-image-separation-from-three-moving-spatial-curves.md)：真嵌入且三圈外C²,¹、整圈detB/detDtan非零时，三不同II Hölder阈值命名圈；六个圈间最大距离为刚体不变量。每角胞l²M/8包覆盖全部曲线，两端严格区间分离给δE>0。与180真XYZ同求，未替代宏材料幅/全厚；根已修bend Hessian中一项λ²→λ。
 
+- [R935 H92同侧新材](results/R935-a-regular-secondary-meridian-inverse-for-the-fifth-work-and-the-physical-endpoint-fields.md)：只读H84已付谱表，按实耦合R/λ+B选择全新d和原C3符号分支；完整径向矩⟨u,f⟩=−K/λ+⟨u,G/(2ρ)⟩后在ker m拟合全部三应变。实际新g两XYZ腿及全W2/W3导界先完成保存，随后对所选binary材/明示(b,d)盒作真L² Sturm计数；采样第五变号不授跨pole或primary连续根。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

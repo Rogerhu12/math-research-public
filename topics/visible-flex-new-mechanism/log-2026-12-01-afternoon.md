@@ -256,3 +256,16 @@ open容量维护仅逐字移存旧闭截面/首双谐/材钟等登记，原限�
 根全读原53158后发现最后K的bφ_u项漏一λ：真实b=2λh/(1+λ²h²)、φ_u=2πh/I1，故需4πλ/I1而非4πλ²/I1。finite代理明确核原UnitSpeedBend并同步纸1721d0a9283028f49048cdf04498f8d0c3940eda、核8a09f5007423ed44cff3dc918e9421d9be135876；根逐字diff确认纸只改该项，并完整审修后核。疑点版本未入main。
 
 det(B[e1,e2]+DW,Be3)=detB det(I2+Ph B^-1 DW)给奇异法向系数非零；C²,¹余项保三阈值j/8，刚体包括反射逐圈保，不要求两端仍圆或逐角标匹配。角胞二阶弦误差l²M/8加有限顶点最大距给整圈上下界；任一不相交区间排精确刚体，compact O3/有界平移再给最小Hausdorff距离严格正（未给其数值）。核把两相位/全部60标量×XYZ以及sag梯度一起入实体，浮读的 directed_roundoff_verified/global_embedding_verified 明确false；正命名/全嵌入仍须真包。
+
+
+## 2026-12-01 — H92真正有限λ径向逆与同侧新材料的完整物理后继
+
+<!-- reviewed-publication-key: r935-the-regular-fifth-response-on-a-new-single-side-secondary-meridian -->
+
+根逐件读b1e83b288148112148084220962808312fa1d33d终9件，78ed纸原前缀和011a附节均完整复核，f265相对f9b9只新增旧有号cells打印和两个bracket primary b记录。径向标量方程与u''代入并分部积分给有限λ完整矩，非只取奇异J/λ；a101固定该矩后以ker m最小三行残量，连带重算第四/第五。363c对实际二进制Jacobi系数有理展开，U/W/μ逐胞Bernstein和向上有理sqrt包整材两场一阶范数，仅有限场不冒连续逆误差。
+
+Hardy在两个半区给∫u²/S≤2||u||||u′||，h0≤||A0||∞²+supB0；Young与共同偶form minmax给明确同侧参数变动界。7367为真正L²参数，4P²u″+[γ(2PP″−P′²)+4λP²]u=0；中心Neumann、两个ordinary基本解传输有向射影比，分母区间不跨0才换图。全h上界×两已知符号间距²<9<π²排漏双零；尾多项式全区间负且uu′>0排余零及regular pole。两计数N(l)≤j<N(r)才授第j真谱在同侧(l,r)，区间系数覆盖所列(b,d)盒，primary b(d)是否在盒仍另证。
+
+最终driver先保两真实空间支/全D/两O3/held谱曲率球，再作该选定新材L²严格数，不让数值谱任务丢实体。公开cfg恢复官15498889077真6/6和971468407252ns旧静态谱表、官15482456797三原真2/2/3及613678669210ns位移层，旧d全reserved不重跑；新两crossings/最小目标5e−8/29与45degree独立，备用导差和完整误差如实存。当前source就绪，未把队列视作新的科学返回。
+
+根另实读所依赖905c69…的114bit整数Box四则/向外取整，以及003922…ordinary Taylor engine完整递推和尾majorant；新L²基本矩阵的初值(u,u′/k)两列、射影端点区间分式变换、orientation符号更新一致。尾收敛界只在major<leading且r>step成立；未定会缩步或如实返回false。
