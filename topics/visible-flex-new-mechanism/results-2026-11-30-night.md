@@ -460,3 +460,5 @@
 - R940B [全材料球正尺度及自由相位](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md)：全局闭性、实际共形误差、两κ和单一XYZ恢复。
 
 - R940B [材料旋窗与有限全curl](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md#6-smooth-material-windows-for-finite-normal-rotations)：引用已有双支开带，只增一般窗的真实缺额及完整拟合余量。
+
+- R938 [真14端点全像外球与宽分布](computations/request-r938-whole-enclosing-ball-and-width-of-the-fourteen-update-cubic-helix-20261201.json)：完整物理端点可自由变，外球/材料/厚度各自真读。
