@@ -548,3 +548,5 @@
 - R938 [拼接曲面再四次真实有限空间变化](notes/2026-12-01-r938-four-new-finite-spatial-updates-of-the-joined-closed-sphere.md)：当前三峰、谱与两独立端幅。
 
 - R938 [真九步螺旋上的40个整线提案](notes/2026-12-01-r938-forty-full-line-proposals-on-the-retained-nine-change-helical-material.md)：零新增与完整父的独立实费。
+
+- R938 [联合初形度量尝试的真零返回](notes/2026-12-01-r938-no-accepted-joint-initial-metric-change-on-the-seven-change-compact-sphere.md)：各物理计数及扩伙伴新峰。

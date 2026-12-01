@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 21:05:01 UTC / a8e3656159c2b1a628d48d059cbafe4918107fde**。
-私库最近实际终端 pull 为 **2026-12-01 21:05:01 UTC / 1b5618d0520ae31b725edb04998299ad62e61238**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 21:05:04 UTC / afc7248608f66db6d6ea065be95f3022299dc2ee**。
+私库最近实际终端 pull 为 **2026-12-01 21:05:04 UTC / 1b5618d0520ae31b725edb04998299ad62e61238**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -57,7 +57,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，0/24试、1328804094663ns。仅原固定q7f39be47：两端任何共同g误差>1e−4，真短弦时窗reach<.048。原全q/两幅/D/费用保证；后续新实体各自继续。
 
-[h0新g真7内变](notes/2026-12-01-r938-seven-interior-changes-after-selecting-the-initial-second-form.md) 46723838077/15532019411，新2091896275783ns、7/169/28，两端0变；新g328acac8/q78b34603。η1.755178在物理1、κ*.082 2.054217/球1.951717；新真D上<.818752，严材>.2456264>.3D上、像>.0336071。自身g两号K*.082²=−1.40156/+1.40922只是点值；后继改整片参考并联合真实F0/g0与全时位置。
+[h0真7后共选真0](notes/2026-12-01-r938-no-accepted-joint-initial-metric-change-on-the-seven-change-compact-sphere.md) 46738996163/15537467124，新629445832811ns、0/110/22；三角空/强度0，初末均0变，g328acac8保。η1.755178/κ*.082 2.054217，扩伙伴球1.972522@physical.21；新hashfeff2699只扩表示。当前D上<.818752/严材>.3D上/像正；原真7与费用完整保，下一全时同刚姿平芯改实体。
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 

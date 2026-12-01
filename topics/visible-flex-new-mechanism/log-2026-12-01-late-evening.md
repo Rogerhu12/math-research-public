@@ -472,3 +472,12 @@ terminal_bvp_cont唯一全文核原五件及a9a9最终两修正，根不重复�
 根亲读run46730045115/job142938584158原20:34:12.108最终JSON及官15535334557/498785B/SHA2563cdd8441897febb1b7d346b6d5301f651d215e0c8946b99644c8dde649afe8c6，head9682c16fce8ceae6607e60ae50ea75b19e5ec4e7。新增2552382274767ns、working0/trials40/cursor4，新scalar0/total126；旧真9与2149956251292ns继续独立。早年旧setup失败5,745,983ns只是恢复记录，不新报。
 
 初/末同η1.007013204663、κτ1.822389844273、球1.766380620647、minλ.266613588570，真实labels与几何/物理时分别存note。末材料/初D严分数与56真末位slab给像1/16384仍保，微小像正不当宏可见完成。4f53cda18…是新追加列表空值hash，原126字段在官state完整，不误写模型变空。
+
+
+## 2026-12-01 — 强7后共选真0与新增伙伴揭示的1.9725球峰
+
+<!-- reviewed-publication-key: r938-zero-new-physical-initial-or-terminal-changes-in-the-joint-metric-search -->
+
+根亲读run46738996163/job142970605765的selected/finished及20:45:10.144最终JSON，官15537467124/210295B/SHA256e1b588dc18ae1a4b88a2c000267e972112cc06aa5f04f664684f5549fb6348d8、head231bba591f4fcd169357dd18d87ae8ad01dcbf83。新增629445832811ns与原真7/2091896275783ns独立。
+
+triangles为空、patch_strength0，positive_width_initial_patch_selected/physical_initial_changes/total_initial_shape_updates/physical_terminal_changes全0，accepted0/110/22。新参数hashfeff2699伴扩大零控表示，不当初实体更新。当前同网前后η1.755178345690/κτ2.054216621701/球1.972521609036；球在新伙伴集变大不是实体接受后变坏，真源/目标与physical.21见note。g328acac8固定、当前严D与完整材料1500字分数/独立像界保原官档，qualified true只属两幅；仍无连续解。
