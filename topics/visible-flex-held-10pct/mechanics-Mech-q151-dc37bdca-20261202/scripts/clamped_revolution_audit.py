@@ -18,7 +18,8 @@ def _quadrature(breaks, audit, order):
 def audit(geom, state, nt=256, order=4):
     with np.load(state) as saved:
         x = saved['x']
-        K = saved['coeff'].shape[1]
+        K = int(saved['globalK']) if 'globalK' in saved else saved['coeff'].shape[1]
+        edges = saved['edgeKnotsD'] if 'edgeKnotsD' in saved else None
         M = (saved['coeff'].shape[0]-1)//2
     u = np.arange(nt)*2*np.pi/nt
     width = .05*D
@@ -26,6 +27,11 @@ def audit(geom, state, nt=256, order=4):
     native = np.asarray(geom.data['knots']).ravel()
     breaks = np.unique(np.r_[native, lo, hi, 0., L])
     collar = np.linspace(lo, hi, 321)
+    if edges is not None:
+        local_knots = hi-D*edges
+        breaks = np.unique(np.r_[breaks,local_knots])
+        # Distinct one-sided curvature traces beside the clamped patch.
+        collar = np.unique(np.r_[collar,hi+np.array([-1e-8,-1e-10,1e-10,1e-8])*D,local_knots])
     shoulder = _quadrature(breaks, np.r_[breaks, (breaks[1:]+breaks[:-1])/2, collar], order)
     # The entire cap is clamped. Place explicit intervals at both original
     # microscopic flattening radii; q=0 is a removable polar singularity.
@@ -33,6 +39,7 @@ def audit(geom, state, nt=256, order=4):
     cap = _quadrature(capbreaks, capbreaks[1:], order)
     energy = np.zeros(2)
     hits = {}
+    edge_faces = {}
     area_min = np.inf
     scale = 150/geom.height
     for side in (1, -1):
@@ -54,6 +61,10 @@ def audit(geom, state, nt=256, order=4):
                     g = SimpleNamespace(q=q, u=u, polar=np.pi/2+fac*(d-HALF),
                                         polq=np.full_like(q, -fac), polqq=zeros)
                     basis = Basis(g, mask, K, M)
+                    if edges is not None:
+                        from clamped_edge_modes import enrich
+                        g.d,g.dq,g.dqq,g.side=d,-np.ones_like(q),zeros,np.full_like(q,side)
+                        enrich(basis,g,edges)
                     ph = y0 if x[0] == 0. else np.array(geom.jets(chart,q,u,x[0],side=side))*scale
                     y = y0+mul_jets(ph-y0, mask)+x[1]*mul_jets(ph-yb, mask)+basis.apply(x[2:])
                 ac, bc, _, jc = forms(y)
@@ -81,6 +92,12 @@ def audit(geom, state, nt=256, order=4):
                     s1 = E*(l+NU*r)/(1-NU**2)
                     s2 = E*(r+NU*l)/(1-NU**2)
                     vm = np.sqrt(np.maximum(0.,s1*s1+s2*s2-s1*s2))
+                    if edges is not None and chart=='shoulder':
+                        for key,delta in [('freeTrace',-1e-10*D),('fixedTrace',1e-10*D)]:
+                            ids=np.flatnonzero(np.abs(q-(hi+delta))<1e-13)
+                            for iq in ids:
+                                edge_faces[f'{side}/{face}/{key}']=dict(minStrain=float(l[iq].min()),
+                                           maxStrain=float(r[iq].max()),vmMPa=float(vm[iq].max()),q=float(q[iq]))
                     for key, arr, large in [('minStrain',l,False),('maxStrain',r,True),('vmMPa',vm,True)]:
                         ir,iu = np.unravel_index(np.argmax(arr) if large else np.argmin(arr),arr.shape)
                         val = float(arr[ir,iu])
@@ -90,4 +107,4 @@ def audit(geom, state, nt=256, order=4):
     return dict(UmNmm=float(energy[0]), UbNmm=float(energy[1]), UNmm=float(sum(energy)),
                 hotspots=hits, minAreaRatio=area_min, angles=nt, gaussOrder=order,
                 shoulderSpans=len(breaks)-1, shoulderRings=len(shoulder[0]), capRings=len(cap[0]),
-                capFullyHeld=True)
+                capFullyHeld=True,oneSidedClampTraces=edge_faces)
