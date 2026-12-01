@@ -444,3 +444,5 @@
 - R935 [共形中心和真实材料纬位置直接积分](results/R935-conformal-centering-and-direct-integration-of-the-actual-material-latitude-tangents.md)：原角解析前提、实际两径导、全角诊断及自己的整D/真端弦。
 
 - R940 [共同XYZ基底内反向载荷的完整可达值](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：缺秩、单调补偿和实际终端回读。
+
+- R935 [斜相三真实后态与H77最终原账](computations/2026-12-01-r935-three-oblique-sextic-paths-and-the-two-original-bicycle-receipts.md)：各自整D/有向材、物理亏损和真实费用。

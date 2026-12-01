@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 12:39:29 UTC / 00f1dc3dddc5039eec400cdb0e72be2f553d6d0c**。
-私库最近实际终端 pull 为 **2026-12-01 12:39:29 UTC / aadabb801c930e72f74260f4d32b326fc7ddebbc**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 14:05:53 UTC / 82638affc3190b0ebd708dca0b3803cce67dc1a9**。
+私库最近实际终端 pull 为 **2026-12-01 14:05:53 UTC / e59f957f6488be83396cb2f6acc06b537cdf23e2**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H78真7/5→斜相全位置](results/R935-both-actual-spatial-branches-after-the-sextic-endpoint-restoration.md) 46630000445/15476924359，同g88cbb7…；原首支7/13及18222903992ns保留，第二支5新，新215931734009ns。严材.218064/.213235，η.257859/.270828、κτ1.09068/1.18049、球负。八件ee8e504接两全父，单一两角逆/零频swirl选斜相，另立真实五阶斜种；H81降阶功两积分格与直接功差另记，非真第五符号。H75/78真二维四阶及H76真20逆/σ全段保原证；全g/宏幅/全厚开。
+[H79斜相真2/2/3](computations/2026-12-01-r935-three-oblique-sextic-paths-and-the-two-original-bicycle-receipts.md) 46636420246/15482456797，同g88cbb7…，新613678669210ns。两原7/5各加2，另斜首五阶种加3；三支严材.221549/.220587/.222214、η.241656/.234082/.233996、整D上2.170695/2.169435/2.167583；κτ1.095041/1.190021/1.190054，球负，像局部导正。完整各q/费接新d轮廓，有限第五不当真符号。H75/78四阶/H76真20逆与H80真22解析逆保，宏g/厚开。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 
