@@ -41,7 +41,7 @@ H40双环run46538497875/官档15434139742/15547589764ns，1/4/16子格已测两�
 
 [全域上包真返](notes/2026-12-01-r940b-global-material-upper-bounds-for-two-returned-motions.md)run46540549682/官档15436367946/记录618782205412ns，00:04:14完整返：5/3候选全网、各0接受。首支全材/全时δmat/D≤10675723072167290278285/37778931862957161709568<.3，严格排该现存动作；次支上界>.3未定，两固定g及新动作不排。224×25独η.0513482/.0513510、κτ.972568/.982717，材料有限下.090566/.271775、Dsample10.242914。
 
-4件直接保各真实q/P及sqrt(P(u))Z(u)全段/F0，15真两坐标旋量三轴场经整球弱Poisson投影回一个Cartesian位置，真curl/div与完整三Gram同时读；七旧格和新240×27。已证[Hodge强残差充分界](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)，有限弱解不授sup。五标/28点全域弦界及正框全材上包沿夜间索引。新入口整体独占余项覆盖未单计小混合，扣检查点I/O；旧记录不补零。全g/reach/幅仍开。
+4件直接保各真实q/P及sqrt(P(u))Z(u)全段/F0，15真两坐标旋量三轴场经整球弱Poisson投影回一个Cartesian位置，真curl/div与完整三Gram同时读；七旧格和新240×27。已证[Hodge强残差充分界](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)，有限弱解不授sup；§5把真实五标矩写为整个有限R的线性Green矩，极帽误差有显式界。五标/28点全域弦界及正框全材上包沿夜间索引。新入口整体独占余项覆盖未单计小混合，扣检查点I/O；旧记录不补零。全g/reach/幅仍开。
 
 ## R940C：同原g的C24、真零法力返与两真连接
 
