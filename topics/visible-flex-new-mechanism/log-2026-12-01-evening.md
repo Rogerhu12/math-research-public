@@ -20,3 +20,12 @@
 根全文核9648bf71：真实P=SU、ρ=s√U的Liouville式Jk=Sw″−2(k+1)zw′−k(k+1)w及Λ=−1+SV逐项成立。a3=S²A、B=SA′−4zA把E3=s^-1e/D3=sf/G3=s³g的完整正三阶应变功化为S[−9A(e+Λg)/(2R)+3(B/R−AT/R²)f]，两极无奇S除项。三份m3场加m3试验权只0/±6/±12，单个水平tracefree权±2不能零，故C3=c0+c2q²；两个纯P评估给系数而非错把混合项丢掉。
 
 严格根条件0<−c0/c2<σ²只作用于所述rectangle里的真实primary ground，连续primary支存在还需独立面证；简根来自2c2q≠0。bordered离主根解不称真无穷小等距；新k2/4/6/8与m3算子全部依据新octic本体，旧k13谱证明直接引用。逆范数在父整盒有证才能给子盒复用，每个子盒仍重读实际V/RHS/residual；不把浮第三功符号或次级极两侧变号当真第五分叉。
+
+
+## 2026-12-01 — H96新octic的m3与二阶诸频真实有向实算
+
+<!-- reviewed-publication-key: r935-actual-uniform-octic-primary-and-cubic-response-input-with-the-paid-secondary-box -->
+
+finite_angle_ultra全文核d87b39的五源及旧三基础接口；terminal_bvp_cont另核tensor/absmean/Plan与正三次荷的符号、非零Fourier2倍及m3权。实际octic U/U′/U″生成整盒V，m3点值augmentation与k0/2/4/6/8二阶field、两种物理P的三次功一致。原H92官方档仅验材料/6+6/原费/旧k13范围身份，不复算已付根或13次谱。
+
+同父子盒只在母有向inverse norm已证时继承，仍重算真实势/ground/forcing/残差；未闭范围完整保存。入口9c287d/cfg389174/WF48dab源hash/公开Actions和官输入绑定通过，尚无新数值结果，独占科学费由真实运行记。此新任务不等待H95面结论，但最终C3分支条件必须与真正primary faces联合，不能以诊断替完整族。
