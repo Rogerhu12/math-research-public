@@ -104,3 +104,42 @@ $$
 The estimate also follows directly with $|V\Pi\int\Phi e_3 f|$ in place of its absolute upper bound, preserving cancellation of the signed curvature error. These inequalities integrate over one strip. If independently fitted strips overlap, their states, physical positions and derivatives still have to agree in the overlaps.
 
 There is a low-regularity case in which the integral identity and the zero-defect construction survive without differentiating $K_g$. Suppose the three physical positions and an actual isometric reference immersion defining $g$ are $C^2$ on a neighborhood of the closed rectangle. Approximate all four in $C^2$ on that rectangle by smooth maps. Use each approximating reference's own induced metric and extrinsic Gauss curvature. The original material $g$ remains the limiting prescribed metric. Compact transversality permits a common local frame and state chart on slightly smaller rectangles; the approximating sweeps stay inside them by continuous dependence. The functions $F_i$, their vertical derivatives $\partial_qF_i$, and $f$ converge uniformly on compact state regions: their expressions are smooth algebraic and trigonometric functions of the physical two-jets, the positive Gram matrices and the state, with all relevant denominators separated from zero. In particular $\partial_q$ requires no third physical derivative. Use the same initial chart coordinates for the approximating bottom corner. The two ODE solutions and the fundamental matrices converge uniformly by the integral equations and Gronwall's inequality. The variation-of-constants formula above therefore makes the smooth $q_x$ converge uniformly as well; $q_y=F_2$ converges directly. The limiting sweep is $C^1$ and satisfies the same integral identity. If its $f$ vanishes everywhere it satisfies both horizontal equations, $dY=T$, and $T$ is $C^1$. Hence the resulting $Y$ is a genuine $C^2$ isometry on the rectangle. When $f$ is nonzero, this argument gives a first-derivative bound and supplies no general second-derivative control of $Y_x$. Smooth actual positions and a fresh curvature and normal-ball evaluation are required for physical numerical trials.
+
+## The tangential case and a bounded second-order fit on both sides
+
+Keep the rank-two hypothesis on the physical differences $V$. At a point with $|a|=1$ the tangent plane of a first-order isometry contains $e$. In the positively oriented orthonormal material frame put $\alpha=a^\top$ and $\gamma=J\alpha$, where $J$ denotes positive rotation by $\pi/2$. Every first-order completion has
+$$
+ (TG)\alpha=e,\qquad (TG)\gamma=d,\qquad
+ |d|=1,\quad d\perp e,\qquad N=e\times d .
+$$
+These assertions follow from equality in the unit-vector Cauchy–Schwarz inequality for $(TG)\alpha$ and from orthogonality of the two image columns in the frame $(\alpha,\gamma)$. Conversely those two images define an isometry of tangent planes, and $Dw=V^+(T-B)$ is uniquely determined. The two handedness parametrizations on $|a|<1$ have the same circle of tangent frames at this boundary.
+
+Use $M$ as in the first section. At $b=0$, the second-order position and Gauss requirements reduce to
+$$
+ M_{11}=M_{12}=M_{22}=0,\qquad \det h=K_g\det g .
+$$
+For necessity project $R_{ij}+Vw_{ij}=\Gamma^k_{ij}T_k+h_{ij}N$ on $e$. For sufficiency, any symmetric $h$ with the required determinant gives $w_{ij}=V^+(\Gamma^k_{ij}T_k+h_{ij}N-R_{ij})$. Projection onto the plane produces the entire required vector because its component along $e$ vanishes. Thus the constructed two-jet has the prescribed metric and its first derivatives and satisfies the Gauss equation. This is a pointwise compatibility statement. On an actual patch, the weights, slopes and Hessians must belong to two functions there. If a positive curvature cap $\kappa$ is imposed, such an $h$ exists exactly when $|K_g|\le\kappa^2$ in addition to $M=0$. In an orthonormal frame take eigenvalues $\sqrt{|K_g|}$ and $\operatorname{sign}(K_g)\sqrt{|K_g|}$, with both zero for $K_g=0$. Writing $d=u\cos\chi+(e\times u)\sin\chi$, all three entries of $M$ are affine in $(\cos\chi,\sin\chi)$. Solve their three real linear equations and intersect the solution affine space with the unit circle. If equality fails, the squared weighted norm of the three equations is trigonometric of degree at most two; its extrema can be determined by its derivative on the full circle, including the missing half-angle point and the constant case.
+
+For any $|a|\le1$ and any one first-order completion, minimize the error in the actual Cartesian second jet under the exact Gauss determinant and absolute principal-curvature cap. Whiten the material metric by setting $\widehat h=G^\top hG$ and $\widehat M=G^\top M G$. For each proposed $\widehat h$, choose the three physical weight Hessians by the same $V^+$ formula. The full residual has only its component along $e$ left:
+$$
+ R_{ij}+Vw_{ij}-\Gamma^k_{ij}T_k-h_{ij}N=e(M_{ij}-b h_{ij}).
+$$
+This choice minimizes the Frobenius norm of the whitened Cartesian residual over the three Hessian columns, since its in-plane and out-of-plane parts are orthogonal and the in-plane part can be made zero. The remaining problem is exactly
+$$
+ \min_{\widehat h^\top=\widehat h,\;\det\widehat h=K_g,\;\|\widehat h\|_{\rm op}\le\kappa}
+       \|\widehat M-b\widehat h\|_F .
+$$
+This form remains finite as $b$ passes through zero. The local bounded Gauss-pair projection on the quartic material already treats the usual nonsingular spectral fit. Here the factor $b$ measures the projection of the actual normal on the prescribed plane normal, and the attained error is the physical second-jet residual after the two actual weight Hessians are eliminated.
+
+When $b\ne0$ and $0<|K_g|\le\kappa^2$, let $m_1,m_2$ be the eigenvalues of $\widehat M$. For any fixed eigenvalues of $\widehat h$, its angle-dependent cross term with $\widehat M$ is affine in the squared cosine of their relative principal-axis angle. Minimization therefore permits coincident eigenaxes, including their exchange. In one such ordering the squared objective is
+$$
+ (m_1-b\lambda)^2+(m_2-bK_g/\lambda)^2,\qquad
+ |K_g|/\kappa\le|\lambda|\le\kappa .
+$$
+Its derivative vanishes only at real roots of
+$$
+ b\lambda^4-m_1\lambda^3+K_gm_2\lambda-bK_g^2=0 .
+$$
+Test the four signed endpoints and all feasible real roots. At $K_g=0$ test both eigenaxes, assigning the other eigenvalue zero and projecting $m_i/b$ to $[-\kappa,\kappa]$. At $b=0$ the error is $\|\widehat M\|_F$ for every admissible $\widehat h$, so a second form nearest the original physical one can be chosen without affecting this minimum. Both assignments of the two eigenaxes may be tested, especially when $b<0$; allowing both signs of $\lambda$ and their exchange gives the same minimum. If $|K_g|>\kappa^2$ the admissible set is empty. For $\kappa=0$ it is empty unless $K_g=0$, when its sole element is $\widehat h=0$ and the residual is $\|\widehat M\|_F$. This exhausts the feasible cases. The formula neither divides by $b$ in the residual nor uses a curvature of the moving trial in place of the prescribed $K_g$.
+
+These formulas permit joint value, slope and bounded-Hessian proposals on nearly tangential patches, including exact tangency and both adjacent handedness choices. A finite scan over the free angular variable away from exact tangency only produces candidate angles. A spatial improvement must still fit common coefficient functions, move the actual closed body, and pay the new full-body observations.

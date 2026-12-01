@@ -576,3 +576,12 @@ terminal完整核7b85f54c Gauss两Hess与65d93543实际材料扫，以及原新�
 finite完整核原3ebb四件及原接口，继而只核终5c4af0的全部接入差；根核完整终cfg a687de/WF e6f6af及entry782→9dd4差，核心eaeec318不变。官15521538417/489471B/SHA103791c7、q0d009995、10/32/10/53与1660531768237ns准确恢复；原Γ/K来自同g实际参考，不以试体K替代。复用既刊frame_target及协变二jet公式，四实epigraph共拟一组实体，旧两GL序短弦与两全网真重读。
 
 末端自由仍每次验证材料双手性；像δE未加接受门，最终对原证source/partner及新最坏接触两组按当前末实体分别free_normal包，重复对去重后取有理较大值。新tested_terminal_moves在中途明确旧像证是否匹配当前末端；若最终0，必须记未分离，不能移原1/16384。仅有限时/两网，当前未达完成。
+
+
+## 2026-12-01 — C切平面边界及跨b零的有界真二jet拟合
+
+<!-- reviewed-publication-key: r940c-the-tangential-moving-plane-and-the-bounded-gauss-second-jet-on-both-sides -->
+
+根只完整独核新增7726节，确认b506已推旧正文逐字前缀，终9cce仅将误易混的twice differentiated metric改为second-order position，未声称控制g二导。|a|1两O2支在同一切框圆相合；M三项对cos/sin仿射，M=0后任满足Gauss的对称h经V⁺给兼容真实二jet；有限角扫描不是全圆根证。
+
+对任|a|≤1，消去三Hess列后精确残差e(M−bh)，白化Frobenius投影正交最优。固定特征值可对齐/交换特征轴；驻点bλ⁴−m1λ³+K m2λ−bK²=0，|K|/κ≤|λ|≤κ的正负端与实根全覆盖。b=0、K=0、κ=0及|K|>κ²另列，无从近零b除法虚增精度。仅是Gauss点态二jet与有界物理候选，不替Codazzi/两个权函数的全域可积；新增实现须真正改同全局实体。
