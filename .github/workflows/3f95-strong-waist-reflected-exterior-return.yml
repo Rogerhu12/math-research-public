@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: cbb1f5bf37248f2b6a6fa1a2b65cad6af8c70e64
+          ref: e74847f1709a2e5434241dccec2af81d3a4c1a53
           fetch-depth: 1
           persist-credentials: false
           filter: blob:none
@@ -125,3 +125,11 @@ jobs:
         run: |
           set -euo pipefail
           "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_reflected_trace_exterior.py" "$W/elliptic64.npz" "$W/reciprocal-free-opening.npz" "$W/inner-cauchy.npz" "$W/translated-return.npz" "$W/reflected-outer.npz" --steps 10
+      - name: Refine the finite Cartesian wings against the true moving inlet trace at the same metric
+        if: ${{ !cancelled() && steps.rules_and_deps.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_analytic_cauchy_reference.py" "$W/elliptic64.npz" "$W/reciprocal-free-opening.npz" "$W/analytic-inner-local" --end .15 --cut .15 --levels 36/48/256/5,72/96/384/7,144/192/768/9
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_analytic_cauchy_reference.py" "$W/elliptic64.npz" "$W/reciprocal-free-opening.npz" "$W/analytic-inner-long" --end .845 --cut .82 --reflect --levels 112/96/384/7,196/168/768/11
