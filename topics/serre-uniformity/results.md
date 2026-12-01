@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三Fricke边、全部Lattès第二位与有源三次平方整除**：[R1752](results/R1752-original-reciprocal-Lattes-Chebyshev-polynomial-and-three-marked-CM-edges.md)从同一E₀的真[-p]商映射得到c_p及其全部pth常数。原三倒数差精确为𝓑(t_i)=3t_i^(p²)D_i；𝓑除去0/1的精确阶后得互反R=t^(N−1)S(t+t⁻¹)，n=(p²−1)/6、N=n/2。三原边的Z_i是同一个A_J的根，真实t_i^n=1迫每个零准确二重，故三差全零⇔A_J²|S。方程(Z−2)S′+¾S=U_(N−1)(Z/2)给全部非共振槽，(8)的<p实际有限和付约p/12个共振槽；(9)给两低块加真W。源τQ仍须原整数费马商行(3)，三根的Frobenius/两负号及固定有限例外全保，未证四指定J的余向量非零。
+
 - **不规则首cuspidal角色的整体本位零与原j0非中心排盘**：[R1751](results/R1751-original-Wolstenholme-cuspidal-local-zero-and-noncentral-CM-disk-exclusion.md)以已发表Kurihara的A_(ω⁻²)=0及Ribet在p|B_(p−3)时的A_(ω³)≠0，构造原Hilbert扩张的真χ单位；唯一p素主而全劈，Dirichlet一维迫整χ单位线本位零。R1067原p-only标签因此全部χ=ω⁻²本位零，不借Vandiver/Gras、不由圆单位零猜全单位零。与1071/1075真bare斜率合，在p≡5mod6、p|B_(p−3)时确排原j0分量全部T≠0圆盘，只留CM中心T0深盘；一般SS j≠0,1728只余至多三原盘。保其它素数、j1728、深部及b0，不将modp定位零迭代为高层零；O6仍OPEN。
 
 - **四原CM的44单位主元、完全Beta行与实际Q强源**：[R1749](results/R1749-original-unit-44-pivot-and-two-complete-beta-rows-at-the-four-marked-CM-points.md)在四原CM标记证明44主元κ−b^k为单位：κ=16^k/4、κ³=1/4且(b^k)³=b，原s≠1/2。故44精确锁真实U_n=C_n(1+Σ₀ⁿbinom(2j,j)b^j)/2，余下对称及反对称行完全由(8)的端点Beta矩给出，保实际值而非可任选周期。原Q强行以1748同一F_H接回：全域(1−4B)^mG^p=D_BF_H+C_eL_e/64，G仅在1/4、−2有m、p−2阶极且∞零，原两盘长p截log主部唯一给G。三差加τQ0与(5)(8)(10)(11)双向等价，费马商零支、所有有限补及原四d量词均保；未证指定值不同时零。

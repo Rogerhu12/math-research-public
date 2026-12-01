@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
+[完整open前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
@@ -16,17 +16,13 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：原首退出W与真实局部Cartan满主单位逐层给G=π_n⁻¹N_n，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
 
-[R1735](results/R1735-original-Siegel-Kato-integral-unit-index-and-first-Cartan-exit.md)在1733同一原非CM范围，以真full p²根g_(A/p)^12及左Galois转置得κ(u_A)=6det(v,Bv)。非p全整性和唯一p位保证e_V投影是真单位；原Siegel整格S在n=1恰等整个秩二U，n≥2则S⊂pU。非零S必为p^aU、指数p^(2a)，S=0另保且未证a=n−1。所有合法Kato平滑值的整格K精确等S：完整12p先保，c=1+6p给单位倍1+3p。n=1同一Miller退出与整个U本位Kummer零相容；没有从同源平滑产生独立本位非零。
-
-[R1733](results/R1733-original-Miller-units-first-Cartan-exit-and-full-primary-unit-component.md)在整数j、p至多二次好SS的原非CM分支，从E[p^(n+1)]四个实际Miller评价精确抽出1724首退出的两独立Kummer类。非p好模型的垂直项在比中相消；中央a²角色及唯一p位将它们变成同类的真全局单位，原p位均为p次幂。局部像任意层只说共轭，j≤n才与全局基中字面N_j相等。n=1时整V=W*(1)的Dirichlet重数一、无根单位块，故这两类穷尽整个二维V单位分量，其局部Kummer映射全零。未给原V非零局部单位；n>1不偷范数/p下降，Δ线单位中央权0不代V。
-
-[R1729](results/R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)把1724同一首退出读回原a_q：每个好惰性q有c(Fr_Q)=−overline(a_q/(q p^n))·ρ̄(Fr_q)，故n=min v_p(a_q)，达到者密度(p−1)/(2p)，两反射类各(p−1)/(4p)。非CM使所有原p商j不同，定线反射域真为F₀=Q(j(E/C))；p局部零/无Tate支撑时p|h_F₀且p在F₀全驯分歧。对(−q/p)=1，两条norm q原理想在同一原Φ₀商互为相反；在q<p^(2n)/4窗内真实像全零。类群/非p射线读法另需1724的p局部零，纯cocycle与密度不用；未付该窗内理想生成或统一小q界。
-
-[R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
+R1735原Siegel格在n1等整U、n≥2⊂pU；若非零为p^aU且Kato格同S，a=n−1未付。R1733在原整j/e≤2的n1整V单位块秩二、本位全零，n>1不能用范数/p下降。R1729同一真a_q/p^n和实际同源域给两相反norm-q理想及q<p^(2n)/4零窗；Chebotarev密度不代窗内生成。R1724的原首退出c、全部Tate支撑、全位互反和两反射角色仍保；1743/1750已付原e3/4/6地方分支，未付原变化域的类群排除。上述全文、全部精确式及零支在[完整前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)和各结果中，不重登记已付接口。
 
 实际所需是排原变化M的W类群商，或在(1724.25)同一Artin方向证明原单位失配。p位e3/4/6完整结构已由1743/1750付清；actual同源商域和a_q/p^n读数已由1729付清，不以Chebotarev密度代小素数上界。
 
 ## 原全局点与实际局部输入
+
+[R1752](results/R1752-original-reciprocal-Lattes-Chebyshev-polynomial-and-three-marked-CM-edges.md)从同一E₀的真[-p]商映射得到c_p及其全部pth常数。原三倒数差精确为𝓑(t_i)=3t_i^(p²)D_i；𝓑除去0/1的精确阶后得互反R=t^(N−1)S(t+t⁻¹)，n=(p²−1)/6、N=n/2。三原边的Z_i是同一个A_J的根，真实t_i^n=1迫每个零准确二重，故三差全零⇔A_J²|S。方程(Z−2)S′+¾S=U_(N−1)(Z/2)给全部非共振槽，(8)的<p实际有限和付约p/12个共振槽；(9)给两低块加真W。源τQ仍须原整数费马商行(3)，三根的Frobenius/两负号及固定有限例外全保，未证四指定J的余向量非零。
 
 [R1749](results/R1749-original-unit-44-pivot-and-two-complete-beta-rows-at-the-four-marked-CM-points.md)在四原CM标记证明44主元κ−b^k为单位：κ=16^k/4、κ³=1/4且(b^k)³=b，原s≠1/2。故44精确锁真实U_n=C_n(1+Σ₀ⁿbinom(2j,j)b^j)/2，余下对称及反对称行完全由(8)的端点Beta矩给出，保实际值而非可任选周期。原Q强行以1748同一F_H接回：全域(1−4B)^mG^p=D_BF_H+C_eL_e/64，G仅在1/4、−2有m、p−2阶极且∞零，原两盘长p截log主部唯一给G。三差加τQ0与(5)(8)(10)(11)双向等价，费马商零支、所有有限补及原四d量词均保；未证指定值不同时零。
 
