@@ -474,3 +474,5 @@
 - [R280：扩大物理网格上的完整有符号低提升费用](results/R280-complete-signed-low-lift-prices-on-the-expanded-physical-grids.md)：新4job全8192负+24576正列格经真signed L；全部25joint raw<1.038063、each mean<.792390。此为宽upper，不授逆亦非障碍；4个共同方向保相关性接续。
 
 - [R276：同一split far选择的真实全正侧t1](results/R276-the-unforced-positive-body-at-its-own-split-selected-far-parameters.md)：新根/谷/外域的全部pointwise与独立L²门严格；对R159两pinned扰动有共同s0>0逐s的真连接集到无强迫t1，保自身split far/原根数据；不授全闭曲面或单值连续选择。
+
+- [R281. 真实角密度与完整97根规范下的改Cayley接收](results/R281-changed-Cayley-reception-in-the-true-angular-densities-and-full-root-gauge.md)：完整坐标+free腰端≤.303330096+1.109601 LΓ，97低跨界、两mean和finite row operation全保；其余真实物理源与CG未付。
