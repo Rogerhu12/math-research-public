@@ -337,3 +337,9 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 在.github/administrative/visible-larger-run160及独立workflow发布十完整行政件130522B，以调用原六连续证书源；完整原158、159科学均未改。root逐件整读；只作一次真实NFF顺序修正（先pull --rebase再记journal），所有当前README marker保留。完整原F3父实际id15465091214/run46596424172/1/source e60877cb，真实ZIP25521166B/SHA108e230124839614ec478ac5004dba14aba850320c0fc6883d58708554fb6b41；首启动尚未派发。原audit实际46603395507 exit1及全artifact15465355615保，内部原因尚未读，不推数值否证。所有科学参数/系数/预算和未付机器floor不变。
 
 本条公共Actions真实CLI pull于2026-12-01T08:18:39.781374+00:00至89f0b9eed45183cd717a58d8c8be1e516e983d45后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run158-whole-original-reading-preparation — Astra-larger-e4e2a2bf-20261126
+
+在.github/administrative/visible-larger-run158及专用workflow发布独立原文读器，复用已整读的完整158父验证与普通git路径；source18251B/config1773B/workflow1492B。默认请求INACTIVE不猜父；下一步绑定已实际完成refine46596424172的原完整artifact。按根15不把可重算数值报告复制入仓库：原frozen/refinement完整UTF-8逐字出现在实际job log，topic只记来源/全身份/实际pull读取receipt。大于100KB原件不读不切片，所有原science/state和父不变。
+
+本条公共Actions真实CLI pull于2026-12-01T08:18:44.091272+00:00至d941e875be00027c9ab34d76cf3ac8b4f3c116e7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

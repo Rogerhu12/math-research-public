@@ -1,0 +1,36 @@
+name: Read exact whole original Run158 reports
+on:
+  push:
+    branches: [visible-larger-run158-original-report-read]
+    paths:
+      - '.github/administrative/visible-larger-run158/run158_original_report_reader.py'
+      - '.github/administrative/visible-larger-run158/run158-original-report-reader.json'
+      - '.github/workflows/visible-larger-run158-original-report-read.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-larger-run158-original-report-read
+  cancel-in-progress: false
+jobs:
+  read_originals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Check out this exact independent administrative source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/administrative/visible-larger-run158/run158_original_report_reader.py
+            /.github/administrative/visible-larger-run158/run158-original-report-reader.json
+      - name: Read whole original small reports in the job log and publish actual identities
+        env:
+          ORIGINAL_REPORT_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+          PYTHONUNBUFFERED: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 .github/administrative/visible-larger-run158/run158_original_report_reader.py
