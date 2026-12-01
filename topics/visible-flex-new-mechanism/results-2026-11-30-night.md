@@ -616,3 +616,5 @@
 - [三不同原g上的十八个实际加载路径](notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md)：严格幅与g/厚实观分开，后续固定载精化。
 
 - [十八真载固定g/载/区间的三Gram联合精化](results/R935-a-coupled-three-gram-correction-at-unchanged-load-on-eighteen-octic-trajectories.md)：真实频率/空间/时间三级和独立held，不混来源。
+
+- [严格厚闭椭圆与两真实材料标记](results/R938-two-nonconvex-caps-and-two-true-material-markings-of-the-thick-changing-oval.md)：全厚/两幅通过，深帽全g仍开。

@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 22:36:58 UTC / d9477c06b1dba23d8d667297800d242dfe72a3e9**。
-私库最近实际终端 pull 为 **2026-12-01 22:36:54 UTC / 34255d52bf5b1c0c1a3ed1a30a05a538d0c9091a**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 22:49:12 UTC / e603d1836556c3ba9a675594aaa0db04fc55f5d3**。
+私库最近实际终端 pull 为 **2026-12-01 22:49:10 UTC / 359d23d32ce65c60cbd2d9caed8a622700e570af**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028…，46691910519/15515433977；首39η.603095/严材.178354/wholeκ1.514932/球−.816435，32保Jacobi像、16另equatorial。新prep11427223109ns，末print3349285357518非closing待官读；旧H91真2/2/0/6/2和原各q保note，旧final1815120684502+prep7552075016已只读。继续各真实体，不迁两幅。
+[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028、46691910519/15515433977，全q/费用/旧H91分支沿原note保留；首39η.603095/严材.178354/κ1.514932失败，末print3349285357518待closing，H100接真父。
 
 [H106/H113三真射线](notes/2026-12-01-r935-eighteen-actual-fixed-reference-octic-paths-from-the-three-certified-mixed-rays.md) 任意近保双核扰动有全W1–4，原octic余逆待返；两主轴work至少一真零才接W5。H113十八真载中.37/.75各严材>.3D，.75各独像正但g/厚失败；小负根.003误差4.27017e−6/材小。H116初reach待返；H112各新7及H117续；H100/H101自然返。
 
@@ -33,7 +33,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H87两材各真2](results/R935-two-returned-time-dependent-spatial-transformations.md) 46679357325，m2/0真2/144、new3/1真2/156，官15507050808/15507181133，新17742925807/90005814344ns；严材.27569689/.19333495、wholeκ1.079869/1.068524及球负。原H86四完整q/g/独立费用保原note；真实新两父各继续，不迁材/幅。
 
-[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048；37η.557754/wholeκ1.288884/严材.204712，34保像，29样材.321177/严材.184927。prep1072395479、末print3653700038652待closing。H98真4/1官15520710640/264456439714ns，两严材.2318/.2273且g/厚失败；H100接前四真态，旧H89/94全q费保notes。
+[H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048，原q/费用与H98各后态保note；37η.557754/严材.204712/κ1.288884，H98两真材.2318/.2273且g/厚失败。H100接前四真态，末print3653700038652待closing。
 
 ## R940B：两个原支分别续算
 

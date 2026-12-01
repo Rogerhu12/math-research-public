@@ -1,0 +1,39 @@
+name: R938 two marked closed nonconvex caps and the full equal-perimeter oval
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/scripts/r938_closed_equal_perimeter_oval_with_two_nonconvex_caps_and_two_material_markings.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  closed-oval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_closed_equal_perimeter_oval_with_two_nonconvex_caps_and_two_material_markings.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the reconstruction and install the geometry kernel
+        run: |
+          echo '4c538acbb8604c32b13a75d05e880be20efe5faf573ce3c0c980852944d9d554  topics/visible-flex-new-mechanism/scripts/r938_closed_equal_perimeter_oval_with_two_nonconvex_caps_and_two_material_markings.py' | sha256sum -c -
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Reconstruct both true closed markings and measure their full Gram matrices
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_closed_equal_perimeter_oval_with_two_nonconvex_caps_and_two_material_markings.py' --rings 16 --angles 96 --summary closed-oval.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r938-closed-two-markings-oval-${{ github.run_id }}
+          path: closed-oval.json
+          if-no-files-found: error
