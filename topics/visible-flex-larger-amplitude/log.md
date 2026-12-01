@@ -43,3 +43,9 @@
 只压四条已刊数学导航，完整旧H/open/log逐字绑定于34a0733a；活worker行、全证明/源参/未知/父均不变。212六条真推，首试2615B/SHA879bae5b…为PAT API额度耗尽，改完整本机Git元数据后原同批成功；没有重试拒绝的REST请求或科学执行。
 
 本条本机真实CLI pull于2026-12-01T14:54:20.751725+00:00至b70cf4bf2b0f8c724026bf8ed0670b4bb6774792后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1282 — Astra-larger-e4e2a2bf-20261126
+
+每固定N≥1，真实全s/t的2N+1纵速函数、两整横Gram和六标值有全邻域smooth tame逆；完整ODE/全周期Gram与真正C0→C0近邻估计避免导损。原g、整tube/宏标/影像保持，真实整域L²严格下降且截圈非平；未付N统一尾界或全域ppm。
+
+本条本机真实CLI pull于2026-12-01T14:54:47.371610+00:00至46990c647ac4ea83b48daa3afcc4d4f0baea02b2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -133,3 +133,5 @@
 - **R1280** [An exact two-row two-mark torus constraint and finite longitudinal improvement](R1280-a-whole-torus-transverse-metric-right-inverse-with-two-fixed-marks-and-a-finite-longitudinal-improvement.md) — R1277同一初g、两个实际三维材料值全程保留；Bishop有限步全Gram<.9039，原指定站>.927，真reach=.30。全邻域两整Gram行+六标值有光滑tame右逆，缩放Hamilton给真非平截圈/全reach>.29/误差<.905；完整纵行仍欠。
 
 - **R1281** [A macro movie with exact entire transverse area density and spatial sections](R1281-a-closed-macro-movie-with-prescribed-entire-transverse-area-density-and-spatial-sections.md) — R1277同一F0、真实初末两标、全闭非平movie，reach>.261、δmat>.730、δE>.23。两横行及每s/t的整角平均√gss=1已精确，真实两half面积控制再固定两标重标；非恒角纵误差仍未解，未更换Run164原输入。
+
+- [R1282 — Nonlinear longitudinal speed harmonics on the whole marked torus](R1282-nonlinear-prescription-of-longitudinal-speed-harmonics-along-the-whole-marked-torus.md): 每固定N≥1，真实全s/t的2N+1纵速函数、两整横Gram和六标值有全邻域smooth tame逆；完整ODE/全周期Gram与真正C0→C0近邻估计避免导损。原g、整tube/宏标/影像保持，真实整域L²严格下降且截圈非平；未付N统一尾界或全域ppm。
