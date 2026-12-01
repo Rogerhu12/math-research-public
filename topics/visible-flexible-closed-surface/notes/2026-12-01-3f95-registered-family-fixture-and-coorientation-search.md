@@ -28,7 +28,7 @@ ee83ee14c2525cfdb2bfade763bc3dbc8001dca21a6e8c26b571a7adb274e315.
 Twelve periodic radial spans, angular modes 3 and time degree 2 give 756
 Cartesian unknowns. NumPy default_rng(1201260419), multiplied by 1e-6,
 produced the actual tensor SHA-256
-c0585aa8e399edcc8187a3129a253f7be41d7d4de219ca338f08727ba259e11cf.
+0585aa8e399edcc8187a3129a253f7be41d7d4de219ca338f08727ba259e11cf.
 All six charts were evaluated on 6 phases, 148 material radii and 44 angles,
 or 39072 points. The complete reference and original seams were unchanged.
 
@@ -94,3 +94,9 @@ After the actual 756-variable fixture, the sequence solves complete spaces
 of 7776, 25200 and 74304 unknowns and independently observes every accepted
 archive. All generated arrays remain on that numerical runner. Sources,
 commands, hashes and bounded observations alone enter the repository.
+
+## Actual new-family fixture now completed
+
+Run 46567697350 completed the revised-source physical fixture at 03:24 UTC with returncode 0. Its actual complete metric is 31aa3e97cd6b8b129b9cab21fc0488f769c3e3d1354a5693f8b7d2d036626be4, and physical parent is e8be2d02afb022c9802396f1d8a90623abd073ffdaaf113b4451e01872b8e0c3. The five actual input hashes and the full fixture records are [operands](2026-12-01-3f95-projective-direct-run-46567697350-020.md) and [fixture](2026-12-01-3f95-projective-direct-run-46567697350-021.md).
+
+The same 756-variable nonzero tensor has the 64-digit hash corrected above; the earlier note accidentally prefixed the variable letter c to that hash. No physical tensor was changed by this textual correction. All 24 actual curvature differences passed, with maximum 2.0008481340944712e-10. The zero correction's finite peak is .008427594486601615 and maximum absolute curvature 2.5440212623126266. The nonzero tensor's corresponding values are .008438285906829603 and 2.544058694331614. The revised extra guard checked 3132 selected material points across all six actual phases and found zero debt in both cases; their smallest signed roots were .00047002736261336775 and .0004500913357038394. This is actual execution of the new guard on the new family, not a continuous certificate or a replacement for the separately identified local 53d parent.
