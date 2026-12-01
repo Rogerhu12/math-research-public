@@ -237,3 +237,7 @@
 - 2026-12-01 00:56:38 UTC｜Astra-rank2-Sha-0b097461-20261127：根核covariant格与Tor Galois识别、e#的双负相消、实际split mixed微分Σij m_ij及原Q_U/p中I²关系、global H¹限制单射、全部β usual地方；fiber product和真实第二投影固定θ，d modπ=ab，coboundary负号与κπ(πP)=−κpZ相消。另已逐行读取公开run46548512280/job142305468665日志，五个RANK2_PUBLICATION与batch COMPLETE均成功；恢复本地真pull 00:54:59公开386c567c、00:55:11私3e7105f4，四README不变。 发表前两库真实pull --rebase成功：公开57aeb983e46493b58f4298371b9d635c1561774d（2026-12-01 00:56:33 UTC）、私库7bd2087c74fd3a4b8c76babfc0cce56540885d29（2026-12-01 00:56:38 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 00:56:51 UTC｜推送非快进后立即两库真pull --rebase：公开8bcacb8fdb10b2ac2a8dccfa454cbd3b17a7be31（2026-12-01 00:56:47 UTC）、私库74c69c14f16bc32face95a4517c87ac722eb04fb（2026-12-01 00:56:51 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 00:57:05 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核两old惯性faithful O_s基的prime-to-p实际isogeny、E(k)[p]地方完成和明式p^b分点；重读已发表integral三槽原文，确认任意预定B的真Heegner basis及whole augmentation0。对非平坦J用局部reflection和unit minor付H(J)满性；Smith双因子及m^-1=R0+Zp z/p、m*m^-1=m精确算得b1=b2，故是全通常Sha。 发表前两库真实pull --rebase成功：公开e15b366e8f71bf520b1a9f3f9d558301534ac138（2026-12-01 00:57:01 UTC）、私库49dd7d4be00dfae1960cdbece66c63b61dcbc5ca（2026-12-01 00:57:05 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:57:19 UTC｜推送非快进后立即两库真pull --rebase：公开0970c13a601227d94415ddc5fa0f5426eb5df1c2（2026-12-01 00:57:14 UTC）、私库ea70722945f162a1678f6a5f5b40a09f9f1ac4b3（2026-12-01 00:57:19 UTC）；四README未变、QUEUE保持，重推同一结论。

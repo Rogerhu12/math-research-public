@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:56:47 UTC，main 8bcacb8fdb10b2ac2a8dccfa454cbd3b17a7be31。
-私库：2026-12-01 00:56:51 UTC，main 74c69c14f16bc32face95a4517c87ac722eb04fb。
+公开：2026-12-01 00:57:14 UTC，main 0970c13a601227d94415ddc5fa0f5426eb5df1c2。
+私库：2026-12-01 00:57:19 UTC，main ea70722945f162a1678f6a5f5b40a09f9f1ac4b3。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -55,8 +55,8 @@ E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-primitive-neutral-norm-obstruction-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前完整交接与已推结论](HANDOFF-before-native-whole-original-double-norm-sha-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-[primitive-neutral-norm-obstruction](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)：新neutral plane的完整cor Sel_p(E/N)=0，δZ不在p Sha(A_N/K)，每个cyclic基变cap；真faithful isogeny给Sha有限，故有负order-p dual与δZ的CT非零。
-
-- 已证[原中性类返回旧双norm isogeny](results/R1084-the-neutral-norm-class-returns-to-the-old-double-norm-isogeny.md)：covariant index-p格的Tor真kernel E[p]，T_sT_t整杀全部目标点Kummer；Xi₁/Xi₂/Z真注入usual Sha。真实pullback图固定θ与两次负号，将δ_f(πP)送+θκ_E(Z)。
+- 已证[旧双norm两整格的全部usual Sha](results/R1084-the-whole-usual-sha-of-the-two-original-double-norm-lattices.md)：R0给k²、m=(x,y)给k⁴；真H(J)=J^(2d)以unit minor+composition旗证明，旧faithful local完成恰φ零。b=1,2相等排全部高阶和divisible，β核三保护类、像阶p。
