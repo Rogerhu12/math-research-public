@@ -145,3 +145,5 @@
 - [八丘固定g的全材料弦加载](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)：全域首δg零的真实种、flat二阶相容限制、完整XYZ/物理C²钟，终幅与共同g仍须同体求。
 
 - [R938：旋转胞、独立活跃材料标和两端自由有限步](results/R938-registered-material-amplitude-from-rotation-cells-with-independent-active-labels.md)：全部O(3)有限minimax的完整下证；27系数给仿射形状充分域，真实点误差另扣。
+
+- [R940B：消两剪切后的有限宽实际法速](results/R940B-finite-width-normal-velocities-after-removing-the-two-shear-components.md)：保宽支撑误差与有限二次应变，给双曲点选向和同一C²位置实现。
