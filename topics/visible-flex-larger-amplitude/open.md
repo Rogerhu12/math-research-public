@@ -47,3 +47,7 @@ Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense
 159旧control误触13push已由真实cleanup46643827144纠正：七pending实际取消，六终态未动，全13终态；正式dispatch及main未动，后续独立control。旧194净325877B、205直接净76434/整题74151B、157直接净215769/整题214392B各分立；218四退仅105/108/109/124六已完成派生报告，实际直接净261428/整题净256726B，124未知standard-forward保留。净量仅按各实际receipt，不重计，完整源参、父态、失败与恢复入口原位。
 
 219六条已实际分别普通CLI推：NAV99ae4402、ADMIN165 3d7c6d82、R1289 0027675a、R1290 d3481c3c、R1291 f543c081、ACTUAL218 02ce2b5b。完整62198B log已读；ADMIN165发生66次NFF、R1289一次，每次紧随真实pull与双README检查后重推成功。没有改用API写main。
+
+## R1292 — 已付范围和继续缺口
+
+同一R1291 G：固定真实球弧长的非刚有限母线族精确三Gram、三world矩和全q周期；自含Wiener全解析Cauchy引理给双真实负K肩、共同正宽与全seam jet。只在足够小非零相位付完整法管±.30；没有完成全torus横向返回或宏观族。[完整证明](results/R1292-finite-isometric-motion-of-the-closed-ruled-annulus-and-its-two-negative-curvature-shoulders.md)。原其他未决问题继续有效。

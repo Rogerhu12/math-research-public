@@ -155,3 +155,5 @@
 - [R1290 — Finite escape of every single real negative-band branch](R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md): 实际十波的全period解析界；不含换支broken-ray或全共同g结论。
 
 - [R1291 — Two ruled annuli in the initial ten-wave metric envelope](R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md): 真两平窗口与全厚度/初g包；严格区分完整比较场与待构造共同g。
+
+- [R1292](R1292-finite-isometric-motion-of-the-closed-ruled-annulus-and-its-two-negative-curvature-shoulders.md)：同一R1291 G的有限真实rule环及双负K正宽肩、全q SE3/全部seam jet已付；小非零相位整法管付。完整横返/闭torus/宏幅仍欠。
