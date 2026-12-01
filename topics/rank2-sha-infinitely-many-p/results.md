@@ -21,3 +21,5 @@
 已证明：原E219/K−23一真32旗、三父及全部3/73/q非水平signed数组构成同一B²真theta section。相同面积框下Mumford local平方line Gram严格正给全section非零；(t,it)角过滤用K(i)仅µ4、实际Heisenberg紧商及Leibman全水平轨道消cross mean，故指定Gaussian θψ^(κ−1)本征线在任M倍数无穷κ非零，literal p-depletion同样。FRV一般theta测度给真实权函数非恒零、权零重数有限；未证明重数0或原椭圆读数unit。 [完整证明](results/R1082-nonvanishing-in-arbitrarily-deep-weights-on-the-specified-gaussian-theta-line-of-the-complete-split-cm-array.md)。
 
 已证明：固定X0(32)的原Gaussian weight-zero函数G=θψ^(p−2)/A满足dG=(1−a_p/U²)ω，在全部4(p−1)个超奇旗真简单极，r_S=a_p/(∂ωU(S))²非零且Σr_S=0。genus-one加法核给G=Σr_SC(·,S)；BP真正ψ=(φ−pu)log/p给原全Γ/三父/32/3/73/q读数Fr(W)=−a_p^-1Σr_SΣw_i C(P_i,S)。亦给AJ除p后的Miller log-differential等式；完整标记与一次Fr保留，原总和非零未付。 [完整证明](results/R1082-all-the-supersingular-poles-of-the-original-gaussian-weight-zero-function.md)。
+
+已证明：原Gaussian ordinary companion G∞的Up特征u=α^-1、θG∞=f−αVpf。Coleman全W1、Katz同一整补格与xY=r约化范数、真noncanonical quotient height t/p给M(t)≤1+M(t/p)≤p/(p−1)，故v(Bj)≥jp/(p+1)−p/(p−1)。模p^a只需A^J分母，J=floor((p+1)/p·(a+1/(p−1)))；a≤p−2时J=a，总极度≤4(p−1)J，独立q/Hall/标记。BP给真(φ−pu)W=−uΣwR_pa modp^a且左算子整可逆；不能由q−1大于极度推指定trace非零。 [完整证明](results/R1082-a-linear-pole-bound-at-every-precision-for-the-original-gaussian-weight-zero-digit.md)。
