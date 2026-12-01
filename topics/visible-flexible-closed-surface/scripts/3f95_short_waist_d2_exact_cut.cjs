@@ -42,15 +42,15 @@ function sqrt(a) {
   const hi=isqrt(a[1]*unit);
   return [isqrt(a[0]*unit),hi*hi===a[1]*unit ? hi : hi+1n];
 }
-function cover(f,fp,K,n) {
+function cover(f,fp,K,n,al=rat(3,10)) {
   if (!Number.isSafeInteger(n)||n<1) throw Error('positive integer angular partition required');
   const one=rat(1),two=rat(2),k=div(fp,f);
   let lowerN=null,upperP=0n,lowerVertical=unit;
   for(let j=0;j<n;j++) {
     // x=cos(2 theta) ranges over all of [-1,1]. Subintervals are closed.
     const x=[rat(2*j-n,n)[0],rat(2*j+2-n,n)[1]],x2=sq(x);
-    const rho=add(f,sub(mul(rat(3,10),x),mul(rat(7,100),sub(mul(two,x2),one))));
-    const rp2=mul(rat(4),mul(sub(one,x2),sq(sub(rat(3,10),mul(rat(7,25),x)))));
+    const rho=add(f,sub(mul(al,x),mul(rat(7,100),sub(mul(two,x2),one))));
+    const rp2=mul(rat(4),mul(sub(one,x2),sq(sub(al,mul(rat(7,25),x)))));
     const vertical2=sub(one,sq(mul(k,rho)));
     const N=div(sqrt(vertical2),rho);
     const M2=div(mul(sq(k),rp2),mul(sq(rho),vertical2));
@@ -68,8 +68,23 @@ function cover(f,fp,K,n) {
     display:[lowerN,upperP,lowerVertical].map(q=>Number(q)/2**112)
   };
 }
+function moving(f,fp,K) {
+  let normalLower=null,principalUpper=0n,verticalLower=unit;
+  const bins=16,angles=2048;
+  for(let j=0;j<bins;j++) {
+    const lo=rat(59*bins+j,200*bins)[0],hi=rat(59*bins+j+1,200*bins)[1];
+    const result=cover(f,fp,K,angles,[lo,hi]);
+    const normal=BigInt(result.min_normal_lower),principal=BigInt(result.max_principal_upper);
+    normalLower=normalLower===null ? normal : min(normalLower,normal);
+    principalUpper=max(principalUpper,principal);
+    verticalLower=min(verticalLower,BigInt(result.min_vertical_lower));
+  }
+  return {bits:112,angle_cells:angles,shape_cells:bins,shape_interval:['59/200','3/10'],
+    min_normal_lower:String(normalLower),max_principal_upper:String(principalUpper),min_vertical_lower:String(verticalLower)};
+}
 if (require.main===module) {
   const m=boundP(4096).intervals, box=key=>m[key].map(BigInt);
-  console.log(JSON.stringify(cover(box('f'),box('fp'),box('K'),4096),null,2));
+  const result=process.argv[2]==='--moving' ? moving(box('f'),box('fp'),box('K')) : cover(box('f'),box('fp'),box('K'),4096);
+  console.log(JSON.stringify(result,null,2));
 }
-module.exports={cover};
+module.exports={cover,moving};
