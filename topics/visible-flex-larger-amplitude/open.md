@@ -160,7 +160,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 
 ## ACTUAL205 — original unit2 resumed; new whole torus input continues
 
-原unit1/receipt 404在POST前；实际bootstrap46631561547于10:56:51经CLI返回unit2/run46631625352，原S/A/O与完整raw/ledger均不改，不重跑旧单元。详[实际续接](notes/2026-12-01-run160-unit2-actual-complete-parent-recovery.md)。Run163由R1267启发，真周期三Cartesian场、8有限点cardinal约束，一次共设计后严格冻完整F0与g；自由空间截圈R1269/wholebank方程同步推进，无科学提前执行。
+原unit1/receipt 404已实际接unit2；unit2科学3861于11:52:50 rc0、再付原256盒，总768/负564/未决204/待1280。真raw15484443081/27337342B与939B receipt全保，binding步骤失败、dispatch skipped，具体exception待原件读；独立A2修复并仅接unit3，S/A1/O和完整算法不改、不重做已付单元。见[真实完整证据](notes/2026-12-01-run160-unit2-science-return-and-actual-binding-gap.md)。163原输入与非平全bank继续。
 
 ## R1269：完整空间截圈两函数已打开，继续真实全bank
 
