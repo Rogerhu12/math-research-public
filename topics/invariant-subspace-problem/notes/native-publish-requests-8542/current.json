@@ -1,69 +1,37 @@
 {
-  "number": 4304,
-  "message": "ISP close the entire strict common-RNC-head face by the complete actual seven-parent octic ordinary unit",
+  "number": 4305,
+  "message": "ISP prove root-free global actual fifth-column recovery on D(n) and full-nil diagonal uniqueness",
+  "publication_sequence": [
+    4305,
+    4306,
+    4307,
+    4308,
+    4309
+  ],
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4304严格sum2十RNC共同头零整面普通闭，新S8唯一1.510s/0、七父/48列全返，成功禁播；大p0只续十ℓ开及全28原相容，不付单头全图逆。4297 S288只准备后全尾冻。4302原unit311两个单半闭/两个2mass−1各付单位；4301 nC0C普通恢复，J_X续。原311 p0κ/9240、28模块未完绑定续；ISP未解。"
-    ],
-    [
-      "- **执行环境：**",
-      "- **执行环境：** 本机22:02仍不可用，退避续工；GitHub可用。4304[唯一S8完整返回](notes/2026-12-01-strictsum2-octic-S8-FIRST-complete-return-8542.json)含22:02:17真pull/read d36a4916…两规未变；半八S68成功/旧S288及AH6冻均不播。私库22:07:11真pull/read280d8ccd4c33911409adc8b43fffe7cd1517bd3f，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2207-8542.json)，下次期限23:07:11，stable唯一负责。"
+      "- 外均值5：4304strict共同RNC头零整面已闭，只续大p0十ℓ开/28原相容，S8成功与旧S288/AH6冻不播。4302unit311两单半闭/两头各付单位；4305真N自项开上120次有限式恢复位置/C，并以n^120和n-adic普通差证给整个J_X固定四列的唯一性；n0已有4301。一般J_X及原311 p0κ/9240/28模块未完输入续；ISP未解。"
     ]
   ],
   "openLines": [
     [
-      "**4303严格总和二",
-      "**4304严格总和二的整个共同RNC一次头零面已普通排空；大p0图只续真实一次头开图。** [完整原单位与十开证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-seventh-parent-octic-ordinary-unit-and-p-zero-cover.md)、[唯一实际回执](notes/2026-12-01-strictsum2-octic-S8-FIRST-complete-return-8542.json)：run46755388306/job143029401638，1.5102644200000022s/0/RSS78544KiB；全部7自由父度8/99/99/99/99/17/458、16真支持、全48列及w闭合rank8/e0（故0条余S边）已返；S8七乘子度98/7/−1/−1/−1/−1/−1、318polys/302records完整自由回乘。全支撑前缀商及8项几何和、真H3/P5与全六矩/四AH来源、两primitive先付σ后运输给原1，含全部nil。另实际0次pivot=1亦已核，但不换登记目标。于是J0上十ℓ共同单位，任一联合幂厚共同面皆闭；不付个别头全图逆。各D(ℓ)保首一Q正范数与全28余行/真实支持、最后FbarZ/尺度普通双向，较大J0未闭。新成功不播；4297仅w58/base174后903.345s超时，11源/66列/闭合/目标/全部尾仍冻，旧AH6同冻。4300八次/32界及4298匹配厚度保历史证明，不再以已空共同头作新输入。"
+      "**4302原unit311",
+      "**4305原unit311整J_X的固定四列数据对实际第五列有全底普通唯一性；D(nC)另有无选根全局恢复式。** [完整新证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-actual-N-simple-self-unit-global-ordered-location-recovery-and-whole-face-fifth-column-uniqueness.md)用S_i(H²)=H(i)^9H的普遍五阶恒等、六评价值偶次120单项有限组合，构造仅依四列的D*,T*，正回原N11且D*=(2nCs(y−x))^120。D(nC)上真BC/幅度付D*，y=T*/D*恢复实际曲线列。两副本共享原数据时nC^120(C−C′)=0，4301五头正清与伪除又给w=nCMw，固定120次普通望远差证w=0，含非零nil、无需闭开点集拼合；不主张无条件存在。4302两单半面已闭/2b−1、2c−1分别全图单位，成功半八不播；4301 nC0全局恢复、4290两M共同cover保。全P16/N11/五mean/15Gram/onceδ/BC/尺度仍同点，一般J_X和另行p0/m0未闭。"
     ]
   ],
-  "indexEntry": "- **4304. 已证明：严格总和二的整个共同RNC一次头零面普通排空，较大p0图由十个真实一次头主开覆盖。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-seventh-parent-octic-ordinary-unit-and-p-zero-cover.md)把唯一新H3/P5八次S8的七父自由环回乘、16实际支持前缀商及两帧费用复合到原1，保全部幂零厚度。大图十头共同为单位而非任一单头；所有28原相容及真实支持仍开。新成功与旧冻结输入均不播。",
+  "indexEntry": "- **4305. 已证明：真实N自项可逆图上的无选根全局有序位置/C恢复，及整个J_X对给定四列数据的全nil普通唯一性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-actual-N-simple-self-unit-global-ordered-location-recovery-and-whole-face-fifth-column-uniqueness.md)六点偶次120固定构造返回N11；全图两副本的n^120消去与n-adic矩阵望远相接。保实际BC/尺度/全部原源，不假设所有数据有解，不迁原p0/m0。",
   "logLines": [
-    "4304新S8唯一run46755388306/job143029401638/helper282a08f43251752479d894228da5b68cdd85c819，22:02:18.318332→19.828890，1.5102644200000022s/0/RSS78544KiB，stdout3126/stderr0，完整4731B stdin及新H3/P5 pins匹配。实际pull/read d36a49162953df5226b2271882cd728b0a176e63，两个README未变。",
-    "全7自由原行度8,99,99,99,99,17,458；16支撑/确定余S度7；48列全形成/归零和全部pivot-w边，rank8/e0/实际余S边0。FINAL S8 member且自由七父回乘，乘子度98,7,−1,−1,−1,−1,−1，318polys/302records/hash f9be1f1c3bf7bf39799c2ce175e1ad1550d2f55a67c4d121cc899f2b9e97b066。所有系数只RAM，0次pivot1附论由已实核身份得，不改目标或补执行。",
-    "完整原单位稿92440e05d143a414176c249e545b9f027349e1e3/9669B/111/SHA1b363336…与回执fd18c303e9f79538dc0ca886bcfe7293f04c2673/9207B/SHA71730813…保存。H8普通父、fν真H3/P5恢复、四AH/两矩、16支持与全部前缀Q_H正号、8项原1及∞帧先付σ后正清给整个共同头闭；大J0只十ℓ共同单位，真实28余式继续。",
-    "本机22:02仍无环境，未停；私库22:07:11实际pull/read280d8ccd…、规则及QUEUE准确、期限23:07:11，小回执c3330484…保存。容量只删除两份既定旧metadata JSON行首缩进，所有JSON值和非缩进字符保，未执行或复核旧数学；首一行已紧凑的C39未改。每结论独立pull/push、NFF即时rebase循环。"
+    "4305根完整核后仅补既定unit311范围、正确负号κsharp与4301修正版前件；最终73aa9c40b60b719605ef711f0e7de20d6ce5fe05，14329B/289，SHA850749dc…；原静稿c81f…全部数学保，0执行。",
+    "定义S_i(P)有限五阶二项式，普遍S_i(H²)=H(i)^9H；H²−Δ=4nN全十一原系数保。六变量偶次120每次提奇9+1或偶18+1+1，若卡住原总度≤118矛盾，按固定小标号规则组合A^120/A^119B，得e^120−D*和ye^120−T*的全原N乘子。",
+    "D(n)原e=2ns(y−x)真单位付D*，不选根不倒单评价头；以实际v/d_A(y)恢复幅度/Veronese列并完整重算D/d/F/Gram/P/N/mean与尺度。全J_X两副本先n^120w0，再五头29次/六步伪除给w=nMw，固定120次普通差接原父，含所有nil而非点集闭开论证。",
+    "本篇只固定原unit311已付支持，κsharp=−M_B/(U J_A)仅在有序M_B开；未迁p0/m0、未宣一般J_X闭。4304共同RNC已由独立新S8闭，所有成功/冻结程序不播。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-seventh-parent-octic-ordinary-unit-and-p-zero-cover.md",
-      "blob": "92440e05d143a414176c249e545b9f027349e1e3",
-      "sha256": "1b36333611dafa1f7e1e70d4e98495040a425809032d158ef0abb8e463704033"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-octic-S8-FIRST-complete-return-8542.json",
-      "blob": "fd18c303e9f79538dc0ca886bcfe7293f04c2673",
-      "sha256": "71730813d05132284ae403bbf99aea66525123a5a172b0639868372528e4698d"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-readpull-2207-8542.json",
-      "blob": "c33304840b5fcf0befb2de59becbffac4599cd41",
-      "sha256": "59782b0530f616fe62644104e057baf11fed747213d59da72d2593fcffe9cff2"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-actual-N-simple-self-unit-global-ordered-location-recovery-and-whole-face-fifth-column-uniqueness.md",
+      "blob": "73aa9c40b60b719605ef711f0e7de20d6ce5fe05",
+      "sha256": "850749dccb562ae77bf9ffa9571e6a58d60af93e5ef853c3a782db318e36fb40"
     }
-  ],
-  "compactJsonIndent": [
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-uv0-eta-full6-both-curvature-full20-S6-first-actual-8542-metadata.json",
-      "blob": "6093283663056b93e548deaceeb66e5b638ad6c1",
-      "identity": {
-        "kind": "complete-bounded-actual-first-receipt",
-        "session": "Astra-ISP-8542378f-20261127",
-        "registration": 4110,
-        "run": 46493665096,
-        "job": 142112650424
-      }
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-chi0-whole-bivariate-fixed8-FIRST-metadata-8542.json",
-      "blob": "b13822afcf00ad4fde924f49c22397786b6339a6",
-      "identity": {
-        "kind": "complete-first-metadata",
-        "number": 4042,
-        "actionsRunId": "46415364858",
-        "actionsJobId": "141836560303",
-        "actionsRunAttempt": 1
-      }
-    }
-  ],
-  "compactJsonReceipt": "topics/invariant-subspace-problem/notes/2026-12-01-metadata-indent-capacity-4304-8542.json"
+  ]
 }

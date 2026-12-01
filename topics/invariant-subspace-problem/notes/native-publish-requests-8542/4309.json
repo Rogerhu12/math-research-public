@@ -1,0 +1,30 @@
+{
+  "number": 4309,
+  "message": "ISP prove the actual rest selector, relative unramified model and exact Artin local factors",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4309strict大p0真rest选择/导数覆盖给retained底上相对无分歧，各实际Artin因子T_L/I_L；4308全厚24/固定τ72保，不宣平坦或空。4304共同头闭，续真ℓ开全28；S8成功/旧S288与AH6冻不播。4306unit311整J_X五图/三权两位置输入、4302两半闭；原311 p0κ/9240及38模块未完输入续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4308四邻严格唯一2+2总和二",
+      "**4309四邻严格唯一2+2总和二整个J0的真实rest选择与相对无分歧结构已给出，原余相容仍未排空。** [完整普通选择/局部环证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-virtual-rest-selector-unramified-physical-Artin-local-factors.md)在共同头商用实际虚二次X=r+sζ与原方向差得s²Δ_z=Δ_dir单位，另一根入rest而实际根值Vi为真三点差单位；首一余u+vζ给v(2z+α)=Vi及vz=u−αv。移回大图给(Δ_z,ℓ)=(v,ℓ)=1、双副本原差与导数覆盖。完整rest三根/权二次/实际query二次/固定τ的η³逐层真导数已付；实际模型是retained底的étale邻域再施全原余式，故相对无分歧，未宣平坦。每个实际Artin残点L/k对应完整T_L/I_L，全28/P-H/四mean/四K/FbarZ/支持评价形成I_L，底nil可被截短。4308规范≤24lenT、固定τ≤72lenT保；4304十头共同零已闭，只续实际ℓ开中的原相容。旧修订/来源/冻结边界保原证明和归档。"
+    ]
+  ],
+  "indexEntry": "- **4309. 已证明：严格p0大图的真rest分支选择、相对无分歧及每个实际Artin局部因子T_L/I_L。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-virtual-rest-selector-unramified-physical-Artin-local-factors.md)原Δ方向与虚二次导数、相反根rest值给普通覆盖及选择；各完整首一塔导数由真支持支付，所有余约束保为I_L。没有平坦性或全图空性断言，不增加/删除底nil。",
+  "logLines": [
+    "4309完整手工稿5f00beb1dc192f0c35ecc07e763770c3cb405698/11477B/100/SHA70fe9cb3…，0执行。原规范z二次与活动ξ方向二次分别保，S/P递推原误差给Δ_dir=s²Δ_z，真实活动/rest差付s、Δ_z和Q′；只在相应原图付款。",
+    "完整rest三次在虚二次余u+vζ，实际根值Vi单位、另一根值0给v(2z+α)=Vi及vz=u−αv。大图原(Δ_z,ℓ)=(v,ℓ)=1与真正两副本支撑差给对角身份，不靠约化点集、不挑rest标号。现4304十头共同零已闭，原证明保而不重开。",
+    "retained底上全rest三次/后根二次/权二次/真实j2二次逐步真导数付款，末z按一次头或Q′图，固定τ的η³由3η²真单位；施原约束后的模型相对无分歧，不宣平坦。两帧各自旧费用保，不能在大图倒σ。",
+    "任意Artin局部T的每个实际有限可分L/k残点，经有标记有限étale T_L和真简单根提升，全部28原余式/支持精确给T_L/I_L，双向发生元检验保nil；几何纤维无独立竖向厚度，I_L仍可截底。24/72只计原同一明列纤维，真正剩余相容继续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-virtual-rest-selector-unramified-physical-Artin-local-factors.md",
+      "blob": "5f00beb1dc192f0c35ecc07e763770c3cb405698",
+      "sha256": "70fe9cb3aab3c89c64f4965ed04fc26de00d8ca940fb7fe920eb286a537e094c"
+    }
+  ]
+}

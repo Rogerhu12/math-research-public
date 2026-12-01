@@ -1,0 +1,30 @@
+{
+  "number": 4307,
+  "message": "ISP prove the original p-zero RNC conductor with the marked octic and all Artin thickness",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4304strict共同头闭，续大p0十ℓ开/28相容；4307独立手工conductor给h(A/C′)=0及全厚长度细式，未重开已闭小图。S8成功/旧S288与AH6冻不播。4306unit311整J_X五图实际位置/C恢复及三权两位置完整输入，4302两半闭；原311 p0κ/9240与38模块未完输入续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**四邻严格唯一2+2总和二",
+      "**4307四邻严格唯一2+2总和二的整个J0=I+(p)保全余相容；最后二次坐标的conductor已普通识别。** [独立手工证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-RNC-head-conductor-octic-support-and-Artin-fiber-length.md)对同一retained Artin底T、前z系数像C′，完整首一Q及实际支持给A=C′+C′z，十ℓ生成的A理想落在conductor。真实第三查询H8=w帧的h、σ帧h∞，有hA⊂C′；即使原乘子含z亦以(8a)保原Q/e_i费用。A/C′只作C′模，故长度≤24(lenT+lenT/hT)，固定τ幅度三次≤72同项，非零nil全保，不外推绝对参数维数。各ℓ开以Q正范数和原28行（8P/11H/4mean/4RNC/FbarZ）双向恢复，全部真实支持/尺度/两primitive保。此前27行/K/ρ0更正/4148幅度去重/4174及4181全Hmean保原结果与归档；4304已独立关闭十头共同零，不重新研究该闭面，较大J0仍开。"
+    ]
+  ],
+  "indexEntry": "- **4307. 已证明：严格总和二整个p0图的真实RNC conductor、八次对额外z模的一次消去及全Artin厚度长度细式。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-RNC-head-conductor-octic-support-and-Artin-fiber-length.md)显式处理含z的原乘子和全部原支持，A/C′仅作C′模；长度≤24(lenT+lenT/hT)，固定τ物理≤72同项。该独立手证在S8返回前已完成，现保存而不重开4304已闭共同头。",
+  "logLines": [
+    "4307独立手工稿94eb74ace46572ce91779e5766823beedac3ab1b/9880B/117/SHA93c6f8c1…，在4304计算返回前已完成，现完整保存，0执行。范围是比共同头零面更大的原J0=I+(p)，不向大图迁小图d/R2/σ等逆。",
+    "首一Q与十e_i=ℓ_i z+c_i保全原RNC；Artin支持局部化由s^m(1−sb)=0给旧有限代数满射，故A=C′+C′z，ℓ_i A⊂conductor。h∈J0+(ℓ)的乘子含z也经Q短除与原(8a)明确回返h z到C′，h(A/C′)=0保持一次而非只radical。",
+    "T^24→C′及(T/hT)^24→C′/hC′→A/C′满射给全厚24(lenT+lenT/hT)，η³固定τ至多72同项，保h零/非零nil/σ∞常数及真实系数像核。A/C′非A商模，不作未证理想假设；全28行/FbarZ/self/尺度同点。",
+    "4304现已由独立新S8给整个十头零面原1，这不改变本手工conductor证据；已闭小图不再计算。仅续大J0实际ℓ开上的完整原相容与原来源，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-RNC-head-conductor-octic-support-and-Artin-fiber-length.md",
+      "blob": "94eb74ace46572ce91779e5766823beedac3ab1b",
+      "sha256": "93c6f8c134ad747858c5d7422f68034cc3cfa528caf9d21ac0f8db4b18f477d8"
+    }
+  ]
+}
