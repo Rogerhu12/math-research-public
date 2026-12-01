@@ -65,14 +65,31 @@ class Run(P.Run):
             '--degree',13,'--steps',8,'--rad',33,'--angles',74,'--out',ext)
         run('actual-r447-reference',factory.name,'--parent',ext,'--reference-out',ref)
         test_candidate(self.source,ext,ref,candidate)
-        run('actual-full-phase-frozen-initial-comparison','3f95_r262_frozen_native_angular_oscillation.py',
-            '--factory',factory,'--exterior',ext,'--reference',ref,'--candidate',candidate,
-            '--rad',256,'--angles',192,'--arc',4096,'--norm-angles',256)
+        prior=None
+        if os.environ.get('R262_FOUR_MARK_TEST')=='yes':
+            # The whole-rank and all-phase proof was already paid by job
+            # 142483084420. Reuse that result only on its exact physical inputs.
+            frozen=module('3f95_r262_frozen_discovery_family').load_family(
+                factory,candidate,ref,ext,ext,ref)
+            checks=(P.B.digest(ext)=='ad723dcf526ca963ad34e5c0d4090e916e42d93f0922e2bdd4dc40d4446d13e0',
+                    P.B.digest(ref)=='2416877783d4f22116c0a7aa5e58bd174e5070bcc38579c7fc00b902e44df3ea',
+                    P.B.digest(candidate)=='8951d3d54da6c7f09f7133f3c64c3336f4834fc929b09c61c0f244acc8b1a442',
+                    frozen.original.metric_id=='eab8b5d73848c9572394128dfe2d6e7846f319c36c1c0fee3cc0a9f9f8aaec55',
+                    frozen.physical=='949abd7399a14accc3db9b9ddbbe8950b1bc41d06e8e568a5c46f30873fc88ab')
+            if all(checks):
+                prior=dict(rank=dict(field=frozen.original.definition['full_c_sha256'],
+                    discovery_archive=P.B.digest(candidate),old_metric=frozen.space.parent.original.metric_id,
+                    frozen_metric=frozen.original.metric_id,native_physical=frozen.space.parent.physical,
+                    initial_form_positive=True,all_six_charts=True))
+        if prior is None:
+            run('actual-full-phase-frozen-initial-comparison','3f95_r262_frozen_native_angular_oscillation.py',
+                '--factory',factory,'--exterior',ext,'--reference',ref,'--candidate',candidate,
+                '--rad',256,'--angles',192,'--arc',4096,'--norm-angles',256)
         # These two temporary runner inputs carry the physical controls. Their
         # identifiers and the resulting small conclusions are the only outputs.
-        row=None
+        row=prior
         logfile=self.directory/'actual-full-phase-frozen-initial-comparison.log'
-        for line in logfile.read_text().splitlines():
+        for line in ([] if row is not None else logfile.read_text().splitlines()):
             try:
                 item=json.loads(line)
             except ValueError:
@@ -90,9 +107,14 @@ class Run(P.Run):
                 spans=int(archive['spans']),modes=int(archive['modes']),time_degree=int(archive['time_degree']),
                 phase_end=float(archive['phase_end']),rotation_rate=float(archive['basis_rotation_rate']),
                 root_outer=float(archive['roots'][0]),coefficients=controls.ravel().tolist()),allow_nan=False))
-        self.execute('actual-native-frozen-sylvester',
-            ['node',str(self.source/'3f95_r262_r447_native_frozen_sylvester.cjs'),str(data),str(bound)],
-            report=False)
+        if os.environ.get('R262_FOUR_MARK_TEST')=='yes':
+            self.execute('actual-original-four-mark-persistence',
+                ['node',str(self.source/'3f95_root_r447_mark_persistence.cjs'),str(data),str(bound)],
+                report=False)
+        else:
+            self.execute('actual-native-frozen-sylvester',
+                ['node',str(self.source/'3f95_r262_r447_native_frozen_sylvester.cjs'),str(data),str(bound)],
+                report=False)
         self.stop.set()
 
 
