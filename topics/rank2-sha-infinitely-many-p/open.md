@@ -135,3 +135,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 主donor门可改问整个H¹(G,E(U))是否有真正p^(m+1)类：若有，其c(gh)直接是每同complement的primitive actual点norm，与305冲突，无须先usual/Div。但单raw Hall orbit至多给w或w+1阶；其少一z精确需饱和条件，不从共享同余/有理多重数自动得。[完整证明](results/R1082-actual-hall-point-norms-on-the-same-complements-and-the-exponent-of-the-whole-elliptic-splitting-kernel.md)。
 
 true point-only转移把同域压回原degree p² plane，且所有projective方向含pure χ、源D=C均成立；relative H¹全被p灭。因此禁止源现在只是此指定plane上split的p²阶WC类。根新增top-pair single-axis L=br，未从原Sel_p(C) free block自动提取点或p² split类。[完整证明](results/R1082-the-original-two-generator-pencil-alone-bounds-genuine-point-norms-in-every-direction.md)。
+
+原二阶非零首位现可在完整global S_p上测试：精确最低v=3−2/N即whole通常Sha=0，下一可能值≥4−2/N。BK三次费用和Gauss/period全付，频度仍欠；继续真weight-one conjugate residual低度域中央输入，不能把裸有限angle非零充作此最低估价。[完整证明](results/R1082-the-first-genuine-arithmetic-digit-is-an-exact-valuation-of-the-fixed-cubic-torsion-fourier-sum.md)。
