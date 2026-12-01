@@ -57,7 +57,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 双端实选新材八件611df0c6独立承同父：compact真收缩3/128及自由XYZ局部二型场，wide全域tensor cubic并自由，四个真实时间场共同修所有Gram/曲率/两序球。真两端改形每trial付全D/两幅预算，D≤.82方用τ.082；先8次/330秒选wide整实体诱导g，随后整个wide冻结、compact仍可动。八有理方向/交错权四帧应力同步约束两端与中时，浮下包不冒充有向证；新费独立。
 
-[33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，新费从官summary取；native报告导需真位置二jet转移，g/reach仍开。
+[33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，原转移新费1677088274ns已取；native报告导需真位置二jet转移，g/reach仍开。
 
 [整转22恢复](notes/2026-12-01-r938-the-principal-curvature-setup-stopped-before-the-first-shape-trial.md) 原真22/q096b437…/1294169339284ns不变；46593367017在非终相误取末弦字段，0试/0新q，小档15459444955有独立setup费未先报数。四件b3623503只读两原网t=1弦及原全部极值标，不重复已付12窗选择；严格窄核用同一binary中心/宽。原30严格两幅只属旧q，修端需重证，全g/κ/双球继续。
 
