@@ -458,3 +458,5 @@
 - [R271：真实terminal有符号shear和free腰输入](results/R271-signed-terminal-shear-and-exact-free-waist-inputs.md)：2449闭频带含无限尾得|tA−1|<.008119002、|tB/tA|<.032955845；证明真实V实性与tA保偶根，给腰差完整三项身份，低轴有符号修正未丢。
 
 - [R272：真实signed输运的解析条带与原输入CG尾](results/R272-analytic-signed-transport-and-complete-ordinary-input-positive-return.md)：由实际非负SN费用递推得全drift积分<.035822，真raw在1/512条带<57.921；全CG原k≥21504/24576/49152 joint<.154731/.000379/1.401e−22。
+
+- [R273：真实非加权偶根迹的Dirichlet核](results/R273-Dirichlet-kernel-for-the-genuine-unweighted-even-root-trace.md)：显式退化半平面Green核、单位质量归一化、全部一阶核积分及真实输出因子b^(1/3)/μ；全角偶场根迹有O(√(r−a))模，数值全门另付。
