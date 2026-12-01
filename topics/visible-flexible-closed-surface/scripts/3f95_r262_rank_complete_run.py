@@ -65,7 +65,7 @@ class Run(P.Run):
             '--degree',13,'--steps',8,'--rad',33,'--angles',74,'--out',ext)
         run('actual-r447-reference',factory.name,'--parent',ext,'--reference-out',ref)
         test_candidate(self.source,ext,ref,candidate)
-        run('actual-complete-initial-positive-form','3f95_r262_frozen_waist_metric_rank.py',
+        run('actual-full-phase-frozen-initial-comparison','3f95_r262_frozen_waist_all_phase_comparison.py',
             '--factory',factory,'--exterior',ext,'--reference',ref,'--candidate',candidate,
             '--rad',256,'--angles',192,'--arc',4096,'--norm-angles',256)
         self.stop.set()
