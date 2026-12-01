@@ -419,3 +419,12 @@ N=dY、T=dN_i−Nd_i、U完整商二阶、W两切向叉积给同一真实位置�
 finite_angle_ultra作者核后由独立fixed_metric_cont逐五件交叉读，根读真父job并核最终map。恢复134e只认官15508671459真accepted=null/0/5453286642549ns，b3_q0是实际第三支完整有限提案非新accepted；b0_q3只供两帧位置RHS。84标量×3=252实际XYZ列，原60与四向/3次/2实profile的24列共享同一解析时间位置、固定初端和原g。
 
 交叉核确认Kabsch行配置、两目标帧共一系数、积分log原函数0/1/2空间迹同源，P核trP+||L^-1 C||²及白化/不定secular硬例与真正两O3回代一致。实际新权仍在同stable父重读，旧极点/partner/原packet标签同样进入三格；恢复、final/npz和独占计费无阻断。数学全协方差末节已单独刊，不在此重证；这些实求形行尚是有限采样，连续三Gram/全reach/整像和机器精度refinement仍未成。
+
+
+## 2026-12-01 — 真强7空间更新含3混合，25张真材料图全部保
+
+<!-- reviewed-publication-key: r938-seven-actual-coupled-or-physical-updates-on-the-ten-change-compact-body -->
+
+根实际读取job142753673085所有接受与final物理行、REGISTERED_PHYSICAL_BANDS_FINAL及官上传。note2be0/官15507107906/40753B/SHA8717227e61ac33386a077f353df6f34ae038463026521df507cbc3fe033cd33f逐项核对；新877256162251ns，q2abd916540ac3e096013f5d5ca754e54fed22435570465f12d4414b8e5e14640。实际7空间中3步含材料图、4纯空间，3材步加21图不是21次独立接受；原4与新21共同重建。
+
+新两完整网起峰和原run末峰不同，严格使用新起.6416834127561529/2.117968352767507/2.1012231711119513。最终g峰物理0/几何1，不能倒标；两谱.36295236674690723/.9197524096310382，κ.32/ball.23未过。strict_endpoint_supports完整分数及qualified true按同q存，全时continuous_solution false。原wide g支保留，新冻结实际h0是另输入且不能自动治原初厚度；两端真实XYZ与全g/reach继续。
