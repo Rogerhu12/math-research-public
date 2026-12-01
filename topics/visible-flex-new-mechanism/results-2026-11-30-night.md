@@ -300,3 +300,5 @@
 - [真实28后两端切平面与全监测最大Gram共同修复](computations/request-r938-repair-the-attained-tangent-frames-of-the-28-visit-coherent-sphere-20261201.json)：各实际后继条件和所有原拒因保留。
 
 - [实际非线性螺旋39与三个真末点峰](notes/2026-12-01-r938-thirty-nine-updates-of-the-nonlinear-helical-time-arcs.md)：完整两系数数组与原新账分列。
+
+- [健康椭圆材的真三阶兼容参数与两个实际四阶时间族](results/R935-the-true-elliptic-threefold-cubic-and-two-fourth-order-spatial-continuations.md)：原同材全态、全极高阶场与严格参数区分执行。
