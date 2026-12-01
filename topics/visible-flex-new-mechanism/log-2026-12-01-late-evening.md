@@ -37,3 +37,12 @@
 根独立推导并全文核242ddf19，核旧H79 87fccc81全文的同一共旋基/权谱，实际打开Rivin–Schlenker arXiv math/0001176 PDF，Thm1 eq2及H=trace约定。令C为第二形cofactor密度，K=2∫H−<C,gF−g>，闭Schläfli给dK=−<dC,gF−g>。统一二维F=X+V+W+U须总度≤3逐项相容；D_eC的前两阶恰原Darboux stress S0/S1，不需要每相W4。t⁵系数与二阶equilibrium给原true第五简化式=−D_eK6，已有W4的射线才读为第五相容，无W4者已在四阶失败。
 
 原H79三角权及六次Euler式给C=2B，故共旋输出A+S cos2α−i(S/3)sin2α，A=(u+v)/2、S=(u−v)/2；平方减下式恰8(A+Sx)²/9，给全相min(|u|,|v|)/3。闭C²经有限atlas平滑仅用二迹和load导数传极限；只在两轴有低阶解不足，文中明确全相构造/极化的前提。没有重做旧quartic同号排除，也没有把未返H101有向数值说成已排。
+
+
+## 2026-12-01 — C两差在闭球面必遇切向折面与三差局部完整二迹
+
+<!-- reviewed-publication-key: r940c-forced-plane-tangencies-and-three-physical-differences-on-a-closed-sphere -->
+
+根全文核新末节并与实际main9ccecc89bb22c7d5d20beed428086eacb49c1144逐字前缀相同，只加4097字符。独立核e~V1/|V1|~−e故degree0，Gauss–Bonnet给真闭C²浸入球Gauss degree1；若缺任一N=±e，直线归一同伦矛盾，连通路径必过b=0。真切投影给|e·dY|h逆²=1−b²，Loewner比较得(1±η)界。
+
+三差A逆与cofactor最小奇异值给pair横截下界σ3/(√3σ1)。实际一proper R/d同时贴源和伙伴两开片，Aw=Z−X0及一二次微分恢复真实2迹，故片内双方ordered正常球与该真参考一致；有限全局系数拟合/重叠必须再测，不把局部任意权当全局已实现。该新论以给定完整位置差为方向，与R809从给定frame出发的旧发展不同，已登记旧结果不重做。

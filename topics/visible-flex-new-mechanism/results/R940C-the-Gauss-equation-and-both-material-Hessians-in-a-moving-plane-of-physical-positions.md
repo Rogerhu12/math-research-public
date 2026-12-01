@@ -143,3 +143,30 @@ $$
 Test the four signed endpoints and all feasible real roots. At $K_g=0$ test both eigenaxes, assigning the other eigenvalue zero and projecting $m_i/b$ to $[-\kappa,\kappa]$. At $b=0$ the error is $\|\widehat M\|_F$ for every admissible $\widehat h$, so a second form nearest the original physical one can be chosen without affecting this minimum. Both assignments of the two eigenaxes may be tested, especially when $b<0$; allowing both signs of $\lambda$ and their exchange gives the same minimum. If $|K_g|>\kappa^2$ the admissible set is empty. For $\kappa=0$ it is empty unless $K_g=0$, when its sole element is $\widehat h=0$ and the residual is $\|\widehat M\|_F$. This exhausts the feasible cases. The formula neither divides by $b$ in the residual nor uses a curvature of the moving trial in place of the prescribed $K_g$.
 
 These formulas permit joint value, slope and bounded-Hessian proposals on nearly tangential patches, including exact tangency and both adjacent handedness choices. A finite scan over the free angular variable away from exact tangency only produces candidate angles. A spatial improvement must still fit common coefficient functions, move the actual closed body, and pay the new full-body observations.
+
+
+## Forced tangencies on a closed sphere and the use of three physical differences
+
+Consider one phase. Suppose that two continuous physical differences are independent everywhere on the material sphere. Their plane then has a continuous unit normal $e$, fixed by the order of the two differences. It has degree zero. Indeed $u=V_1/|V_1|$ is everywhere perpendicular to $e$. The two quarter-circle rotations in the plane of $(e,u)$ give homotopies $e\simeq u\simeq -e$. The antipodal map of the two-sphere has degree $-1$, so $\deg e=-\deg e$. In contrast, the oriented Gauss map $N$ of a closed $C^2$ immersed two-sphere has degree one with the orientation from its material parametrization. This is also the usual formula $\int K\,dA=4\pi\deg N$ together with Gauss–Bonnet. Thus there is a point with $N=e$ and another with $N=-e$. If either equality failed, normalized straight segments would homotope $N$ to $-e$ or to $e$, respectively. Any path joining these two points crosses $N\cdot e=0$. The conclusion concerns an immersed body independently of the precision to which its induced metric fits the target.
+
+For the actual field $Y=X_0+Vw$ put $h=(dY)^\top dY$ and $\xi=e^\top dY=e^\top B$. Its norm satisfies $|\xi|_{h^{-1}}^2=1-(N\cdot e)^2$ because $dY\,h^{-1}dY^\top$ is the tangent projector. For $0\le\eta<1$ and $(1-\eta)g\preceq h\preceq(1+\eta)g$ this gives on the complete sphere
+$$
+ (1-\eta)(1-b^2)\ \le\ |\xi|_{g^{-1}}^2\ \le\ (1+\eta)(1-b^2).
+$$
+Hence $\xi$ vanishes at the two alignments and $\sup |\xi|_{g^{-1}}^2\ge1-\eta$ at a crossing. For example an upper bound $1-\epsilon$ for this squared norm over the entire allowed position field implies $\eta\ge\epsilon$ for that field. The hypothesis of global independence is necessary for the stated degree argument. Differences between coincident physical positions at a shared phase can have smaller rank.
+
+There is a direct way to choose a transverse pair locally from three independent differences. Write $A=(V_1,V_2,V_3)$ with singular values $\sigma_1\ge\sigma_2\ge\sigma_3>0$. The columns of $\operatorname{cof}A$ are the three cyclic cross products. For every unit $N$,
+$$
+ |(\operatorname{cof}A)^\top N|\ge\sigma_2\sigma_3,\qquad
+ |V_i\times V_j|\le\sigma_1\sigma_2 .
+$$
+Consequently some normalized pair normal satisfies $|N\cdot e_{ij}|\ge\sigma_3/(\sqrt3\,\sigma_1)$. A pair with a strict margin can be used on an open neighborhood. Pointwise selection by this inequality only chooses local representations. The final Cartesian surface must use weight functions with consistent derivatives in overlapping neighborhoods.
+
+A full-rank triple also permits a constructive spatial fit on such a neighborhood. Fix a single proper Euclidean placement $Z=R X_{\rm ref}+d$ of an actual isometric reference. The pointwise relation $w=A^{-1}(Z-X_0)$ then gives three functions whose two derivatives are obtained by twice differentiating $Aw=Z-X_0$. In particular
+$$
+ \begin{aligned}
+ A w_i&= Z_i-X_{0,i}-A_iw,\\
+ A w_{ij}&=Z_{ij}-X_{0,ij}-A_{ij}w-A_iw_j-A_jw_i .
+ \end{aligned}
+$$
+The same construction works on two separate source and partner neighborhoods using one placement. Inside these neighborhoods it then reproduces their mutual ordered normal-ball tests at the chosen radius, since both positions and tangent planes are related to the same reference by the same isometry. Different placements in other neighborhoods can express different physical motions. A finite fit can use all the local value, gradient and Hessian requests in one collection of global weights and allow additional global Cartesian fields. Exact reproduction on a whole neighborhood requires those weights to realize the displayed functions there. Every transition and overlap of a finite fit needs evaluation on its actual recombined surface. The [two curvature-component development](R809-two-scalar-spatial-frame-and-actual-two-cap-material-development.md) starts from a prescribed moving frame. Here the directions are the differences of given complete physical positions and all terms in this local inverse are their actual position jets.
