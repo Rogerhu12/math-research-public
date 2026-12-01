@@ -51,6 +51,17 @@ The complete six-chart field is observed at all listed grid points. Reconstruct 
         "0fcd0958b4c11d310601a8add083087d6c038b90",
         "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
       ]
+    },
+    {
+      "utc": "2026-12-01 21:58:20 UTC",
+      "runner": "46753877294",
+      "private": "cb5c89f0537573dcac506b2c4e02b47a0c496299",
+      "public": "c3cedadc711af677671d533c59ffee9bb83d7d86",
+      "README_blobs": [
+        "7995ed481ede27c17bd5bc67b80604612403a328",
+        "0fcd0958b4c11d310601a8add083087d6c038b90",
+        "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      ]
     }
   ],
   "completed_layers": {
