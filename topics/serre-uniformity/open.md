@@ -38,6 +38,8 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 ## 原最低型和完整整格
 
+[R1727](results/R1727-original-full-horizontal-zeros-and-tame-trace-of-the-integral-Abel-rows.md)在原p≡11 mod12的同一满六节点，GH的闭Frobenius交换两CM水平线，故全部真实p商满足完整F(v_C³)=0。逐Legendre层亏≤1、总亏O(log j)给实际加权盘的全Weierstrass分解；唯一w♯真有w♯(v_C)=w_C，不能把短F_<a也置零。物理λ_C=K·v_CG(v_C³)，真Tate判别式积锁∏λ_C=−p及同一K。x_C=v_C³的Eisenstein M=X^a+pL满足L̄=−A₁⁻²[F/G]_<a；原1699两整行是完整Lagrange域迹加正号p·j̄(L̄Q̄)返回。全部whole、G★、i=k、三源与I内整体除p仍保，不由全F零或trace代指定失配。
+
 [R1725](results/R1725-original-height-two-horizontal-period-and-full-kernel-line-Abel-readout.md)从原literal H_(p²)/p的一次carry逐项推出V₂,t=−F(v³) modv^p，保H^(p+1)整高阶；PF二次变换只到首共振2k前。真同源核线满足ξ=vG/F=w_C/c、c³=−A₁³。原整T_j=[c]^j/(p+1)Σ_CA(C)/w_C^j逐位正交给W值，低首p与第一次高返回均保；1275的周期及1672完整Abel首层同由该全核投影读取，指定有理权u_y³=3A₁³w₀。全部i=k、t=l第三源和whole首p补项保留，未付指定共同根非零。
 
 [R1723](results/R1723-original-all-congruence-digits-and-integral-Hurwitz-triangular-test.md)对同一f(Z)=−pZ+Z^(p²)，真形式log为Z·l(Z^e/p)，l(T)=(1−T)l(p^eT(1−T)^e)，故l整且l≡1−T mod p^e。令G_i=[z^(j_*+ie)]wp，真单槽单位三角反演给p^iG_i整；每N≤e的S_p modp^N由完整交错二项前缀(10)准确给出，1720上界使此窗覆盖全部真实t。t≥1支G₁本身整且S_p/p≡G₁ modp，严格检验t≥2；未在非零挠点评log，未宣称该新槽必非零。
@@ -97,4 +99,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1继续同一完整r、原两尖、全P3/P2、actual whole与指定u_d，并核1727完整真核trace；O2消费大r的饱和格及原β，1726/1728均已终核单推；global消费1724全部非CM的原W类群商与实际单位，沿旧登记去重。四个或随动辅助类须保各自扭字符。子问题完成即接下一原门，不以局部类存在、密度零或有限窗替全部E的最终结论。
+O1继续同一完整r、原两尖、全P3/P2、actual whole与指定u_d，沿1727完整真核trace继续原whole与1730同一移动盘；O2消费大r的饱和格及原β，1726/1728均已终核单推；global消费1724全部非CM的原W类群商与实际单位，沿旧登记去重。四个或随动辅助类须保各自扭字符。子问题完成即接下一原门，不以局部类存在、密度零或有限窗替全部E的最终结论。

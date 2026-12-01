@@ -225,3 +225,13 @@
 - q的两norm-q理想扩到M各为单一Q且指数一，范数才平方；中心旋转z交换两者并在W为−1，所有q使用同一个Φ∘j，不逐q任选泛函。p位全部驯分歧只在1724局部假设下；正文§1、§4和§6就地重申该门，纯cocycle式仍对全部当前像曲线成立。
 - root亲读Milne CFT v4.03 VIII Th7.4及VI Remark4.2(a)。Hasse窗q<p^(2n)/4杀原真实行，尚未证明这些素理想生成原W商；密度不当小素界。1728单推b473e4ef70324adf4f657fa136323e76468bde1d。
 - 实际pull已于09:42:21完成，b5fd9d1f4e2300da390cc534092bac8e5467f592，两README空差异，完整run46619150209/job142543986127日志已读，回执853698f759683d133da5a8a6b7181652c0cb337a。下一计划10:20、硬限10:42:21；O0–O6全OPEN，继续原W商及单位实际消费。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1727 原完整水平根与整行的一次返回
+
+- [R1727](results/R1727-original-full-horizontal-zeros-and-tame-trace-of-the-integral-Abel-rows.md)在原p≡11 mod12的同一满六节点，GH的闭Frobenius交换两CM水平线，故全部真实p商满足完整F(v_C³)=0。逐Legendre层亏≤1、总亏O(log j)给实际加权盘的全Weierstrass分解；唯一w♯真有w♯(v_C)=w_C，不能把短F_<a也置零。物理λ_C=K·v_CG(v_C³)，真Tate判别式积锁∏λ_C=−p及同一K。x_C=v_C³的Eisenstein M=X^a+pL满足L̄=−A₁⁻²[F/G]_<a；原1699两整行是完整Lagrange域迹加正号p·j̄(L̄Q̄)返回。全部whole、G★、i=k、三源与I内整体除p仍保，不由全F零或trace代指定失配。
+- 冻结bfd821f1c01e3ab4b111e87aa6f2b189ae2293ce；O2全文独审PASS，root全文终核。根亲读GH原(23.10)/Prop23.11及BAMS math/9401220 Th1、水平向量扩张和GM说明。BU直取502后经已定位原文缓存读到完整相关节；BAMS arXiv与作者Rochester新主机均核，正文改用可访问arXiv。
+- 原CM闭同源交换两μ₃特征线、原1486水平Hodge坐标和同一节点连接性锁全F真实零；明确补继承1699的p≡11 mod12（∏λ的符号使用12|p+1）。逐层亏至多一不等于总分母仅p；完整F_j仅有1与v^q在实际缩放盘同Gauss范数，其余严格小，w♯的唯一q次根因此和所有实际w_C逐个一致。
+- Wronskian负号、g(v_C)/w_C首值及实际λ尺度逐核；Tate μp商的p¹²与其余ζ_p商Euler积给规范判别式全积，真实12次根由首位−1锁。M=X^a+pL的Eisenstein性来自真根赋值，B高项在W[x]/p逐项消，移位比给L̄=−A₁⁻²[F/G]_<a。
+- R1699原j±只读至n<a，完整D=MQ+R给j(D)=j(R)+p j(LQ)，前一项以全域Lagrange迹准确复原；两Q次数n/n−1和正返回符号核。单节点分母赋值(4k−1)/a>1，所以p²分子误差不得先删。原I内整体除p、G★、inactive和浅三源保，指定u_d仍待。
+- H前态逐字存handoff-archive-2026-12-01-before-full-horizontal-roots.md。1729单推69a63c5406acf8216db28e22a826e74ba817f801。最近实际pull09:42:21两README空差异，下一计划10:20、硬限10:42:21；O0–O6全OPEN，无数学程序。
