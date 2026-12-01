@@ -233,3 +233,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：在加强的同一三标签选择上，所有p−1个特殊平面的原完整Heegner系数均返回实际norm-zero点；generic轨饱和、全WC核两Xi及norm=p²M_K，唯一exceptional轨指数p、全WC核一Xi及norm=p²M_K+pZ。整连接映射为中性方向的外积。 [完整证明](../results/R1084-the-original-heegner-orbit-on-the-special-plane-pencil.md)。
 
 已证明：同一三标签完整源的旧平面真点范数生成整个Q_U，xyw可在D返回实际双norm-zero点；循环轨在Kst中的缺额恰为ν方向两位、指数p²。完整相对点范数NuKst=xyQ_U，Kst,U/NuKst=Fp；不把混合核结论外推到整个M_D。 [完整证明](../results/R1084-three-label-mixed-point-lattice-its-two-digit-saturation-and-the-actual-relative-norm.md)。
+
+已证明：中性C的两条全旧标strict负usual类成非退化CT平面，x给两正Xi。例外V/C的真实两层WC核精确挑出共享b，独立b存活且非可除。全负usual范数为共享b正交补，在该显式平面内恰为共享线，给真实norm lift及严格排除另一条norm。 [完整证明](../results/R1084-neutral-cyclic-strict-negative-pair-and-exceptional-relative-kernel.md)。

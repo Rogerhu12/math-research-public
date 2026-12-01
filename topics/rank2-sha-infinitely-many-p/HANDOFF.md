@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:21:30 UTC，main e57cc2f51e06ec3383c784d22ffbdc4e6707179a。
-私库：2026-12-01 00:21:34 UTC，main 99348bacd715927c263ab7277da05a72367260fe。
+公开：2026-12-01 00:21:48 UTC，main 2820dc904007d9bfb529653ff010931f19b788c9。
+私库：2026-12-01 00:21:53 UTC，main fadfe0a72d67648aacbf6d5098faa388aec1e4e9。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,3 +49,5 @@ E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固�
 ## 本轮已核并逐条发表
 
 - 已证[三标签真实混合点格](results/R1084-three-label-mixed-point-lattice-its-two-digit-saturation-and-the-actual-relative-norm.md)：同一原Nu系数真点整生成旧Q_U；xyw在D完整usual，p⁴ faithful投影及饱和、双norm校正给真P。Q*=Zp[G]P在双norm核Kst中商为k[ε]/ε²，G按全导ν剪切，指数p²；其真正旧轴范数NuKst=xyQ_U，余指标p。尚未计算全M_D范数。
+
+- 已证[中性循环的完整strict负pair](results/R1084-neutral-cyclic-strict-negative-pair-and-exceptional-relative-kernel.md)：faithful π²层给真usual且所有旧标strict的b₁,b₂，x b_i=res Xi_i、原CT在其负平面非退化。完整Fr0群=R_c⊕(R_c/x²)²。例外V/C真WC核只有两层，共享负b及正Xi；独立b存活。全负usual norm恰共享b的CT正交补，其与该辛平面相交只共享线；共享b有真实norm lift，独立b无。无第三Jordan层矛盾。
