@@ -1,0 +1,11 @@
+{
+  "run_id": "46718637047",
+  "job": "held-transverse",
+  "source_sha": "774cd645fb21b91aac20cff4285c4b4d960cf4ed",
+  "hashes": {
+    "source_held48.json": "88c707fce37595063b9b9cd9ff33264d895df8acf4f6c26f6d847fdb32c52ca0",
+    "source.json": "a467fef9e3fdf7b83ee9350ca5b67aefdf52cbf7219f4ff73b456c97135bdacf",
+    "held_transverse.json": "cfb9231367c4b8a765c895a2adac34e022d2555b781f7b40caf77eaf26ec710f"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}

@@ -1,0 +1,10 @@
+{
+  "run": 46713691421,
+  "artifact": 15523774544,
+  "zip_sha256": "73892779b92b54edaee1d594db659ce4e53ca60835feba124a852d00e369f9e4",
+  "state_sha256": {
+    "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-45.npz": "7d6135667a8ecce5f5cfd72957f6f8b9ebdc3eecfe63ce12d51a21338e964789",
+    "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-90.npz": "1a4e1babf8c7dad54128b14c9937e1a4a8f2c645d0ecaf2519a3d30e72a783cc"
+  },
+  "meaning": "Fixed high-order background; material-angle sensors and nominal phase fixed during these low-mode probes."
+}

@@ -1,0 +1,354 @@
+[
+  {
+    "background": "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-45.npz",
+    "backgroundK": 48,
+    "backgroundM": 14,
+    "probeK": 12,
+    "probeCartesianM": 3,
+    "widthD": 0.05,
+    "grid": [
+      40,
+      128
+    ],
+    "phaseDeg": 45.0,
+    "backgroundUNmm": 89.6530889388554,
+    "controlSinMm": 3.5114055760288032e-15,
+    "controlCosMm": 8.97741825300078,
+    "probeMaxMm": 0.05,
+    "sectors": {
+      "all": {
+        "dofs": 251,
+        "constraintRank": 2,
+        "whiteMin": 0.06326387542397538,
+        "whiteMax": 5.2069174158570455,
+        "negative": 0,
+        "nearZero": 0,
+        "maxWhitenedProjectedGradient": 1.811345746644856e-07
+      },
+      "symmetryBreaking": {
+        "dofs": 186,
+        "constraintRank": 0,
+        "whiteMin": 0.3110172191435182,
+        "whiteMax": 3.178821653730761,
+        "negative": 0,
+        "nearZero": 0,
+        "maxWhitenedProjectedGradient": 1.4926230448369023e-13
+      }
+    },
+    "radialMeridianFitInf": {
+      "radial_m1_cos": 1.8318679906315083e-15,
+      "radial_m1_sin": 1.8318679906315083e-15,
+      "radial_m2_cos": 9.43689570931383e-16,
+      "radial_m2_sin": 9.43689570931383e-16
+    },
+    "finiteProbes": {
+      "all_softest": {
+        "minusDeltaUNmm": 2.4712601900449016,
+        "plusDeltaUNmm": 2.483664257146458,
+        "maxSensorShiftMm": 2.7755575615628914e-17,
+        "hessianNPerMm": 1981.9048335348482,
+        "centralNPerMm": 1981.9697788765434
+      },
+      "symmetryBreaking_softest": {
+        "minusDeltaUNmm": 0.5812853158764,
+        "plusDeltaUNmm": 0.5812853158764852,
+        "maxSensorShiftMm": 6.750027665045894e-18,
+        "hessianNPerMm": 465.0206317603158,
+        "centralNPerMm": 465.028252701154
+      },
+      "radial_m1_cos": {
+        "minusDeltaUNmm": 8.955675848874236,
+        "plusDeltaUNmm": 8.955675848875302,
+        "maxSensorShiftMm": 7.51112678311022e-33,
+        "hessianNPerMm": 7164.53941551596,
+        "centralNPerMm": 7164.540679099814
+      },
+      "radial_m1_sin": {
+        "minusDeltaUNmm": 7.385497411302978,
+        "plusDeltaUNmm": 7.38549741130376,
+        "maxSensorShiftMm": 2.311115933264683e-33,
+        "hessianNPerMm": 5908.3966654737615,
+        "centralNPerMm": 5908.397929042694
+      },
+      "radial_m2_cos": {
+        "minusDeltaUNmm": 15.943678628484548,
+        "plusDeltaUNmm": 15.943678628484477,
+        "maxSensorShiftMm": 3.9240822616889924e-33,
+        "hessianNPerMm": 12754.930182915388,
+        "centralNPerMm": 12754.942902787609
+      },
+      "radial_m2_sin": {
+        "minusDeltaUNmm": 15.940122698200568,
+        "plusDeltaUNmm": 15.940122698200582,
+        "maxSensorShiftMm": 5.6702892248497145e-33,
+        "hessianNPerMm": 12752.085438706185,
+        "centralNPerMm": 12752.098158560459
+      }
+    },
+    "negativeModeRelease": []
+  },
+  {
+    "background": "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-90.npz",
+    "backgroundK": 48,
+    "backgroundM": 14,
+    "probeK": 12,
+    "probeCartesianM": 3,
+    "widthD": 0.05,
+    "grid": [
+      40,
+      128
+    ],
+    "phaseDeg": 90.0,
+    "backgroundUNmm": 159.64051576247724,
+    "controlSinMm": 3.6591823321385775e-18,
+    "controlCosMm": 8.977418253000833,
+    "probeMaxMm": 0.05,
+    "sectors": {
+      "all": {
+        "dofs": 251,
+        "constraintRank": 2,
+        "whiteMin": 0.019446723225306807,
+        "whiteMax": 10.13191796897214,
+        "negative": 0,
+        "nearZero": 0,
+        "maxWhitenedProjectedGradient": 8.099050982205997e-07
+      },
+      "symmetryBreaking": {
+        "dofs": 186,
+        "constraintRank": 0,
+        "whiteMin": 0.20139436652016665,
+        "whiteMax": 4.851851201328411,
+        "negative": 0,
+        "nearZero": 0,
+        "maxWhitenedProjectedGradient": 2.1697691283834687e-13
+      }
+    },
+    "radialMeridianFitInf": {
+      "radial_m1_cos": 1.8318679906315083e-15,
+      "radial_m1_sin": 1.8318679906315083e-15,
+      "radial_m2_cos": 9.43689570931383e-16,
+      "radial_m2_sin": 9.43689570931383e-16
+    },
+    "finiteProbes": {
+      "all_softest": {
+        "minusDeltaUNmm": 2.4456174111380165,
+        "plusDeltaUNmm": 2.4550381153995318,
+        "maxSensorShiftMm": 3.330669073875464e-16,
+        "hessianNPerMm": 1960.1941827136507,
+        "centralNPerMm": 1960.2622106150188
+      },
+      "symmetryBreaking_softest": {
+        "minusDeltaUNmm": 0.5024577184550765,
+        "plusDeltaUNmm": 0.5024577184551049,
+        "maxSensorShiftMm": 7.214967299801416e-18,
+        "hessianNPerMm": 401.9586280901677,
+        "centralNPerMm": 401.9661747640725
+      },
+      "radial_m1_cos": {
+        "minusDeltaUNmm": 8.951274438246088,
+        "plusDeltaUNmm": 8.95127443824785,
+        "maxSensorShiftMm": 1.3481509610710651e-33,
+        "hessianNPerMm": 7161.018287001252,
+        "centralNPerMm": 7161.0195505975735
+      },
+      "radial_m1_sin": {
+        "minusDeltaUNmm": 7.389299648527668,
+        "plusDeltaUNmm": 7.3892996485279525,
+        "maxSensorShiftMm": 1.5407439555097894e-33,
+        "hessianNPerMm": 5911.438455263383,
+        "centralNPerMm": 5911.439718822247
+      },
+      "radial_m2_cos": {
+        "minusDeltaUNmm": 15.936265918804764,
+        "plusDeltaUNmm": 15.936265918804622,
+        "maxSensorShiftMm": 3.8149157512574255e-33,
+        "hessianNPerMm": 12749.00001513941,
+        "centralNPerMm": 12749.012735043752
+      },
+      "radial_m2_sin": {
+        "minusDeltaUNmm": 15.942002707849639,
+        "plusDeltaUNmm": 15.942002707849639,
+        "maxSensorShiftMm": 1.4203733339855864e-33,
+        "hessianNPerMm": 12753.589446450593,
+        "centralNPerMm": 12753.602166279708
+      }
+    },
+    "negativeModeRelease": []
+  },
+  {
+    "background": "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-45.npz",
+    "backgroundK": 48,
+    "backgroundM": 14,
+    "probeK": 16,
+    "probeCartesianM": 3,
+    "widthD": 0.05,
+    "grid": [
+      40,
+      128
+    ],
+    "phaseDeg": 45.0,
+    "backgroundUNmm": 89.6530889388554,
+    "controlSinMm": 3.5114055760288032e-15,
+    "controlCosMm": 8.97741825300078,
+    "probeMaxMm": 0.05,
+    "sectors": {
+      "all": {
+        "dofs": 335,
+        "constraintRank": 2,
+        "whiteMin": 0.044630282975339046,
+        "whiteMax": 5.98585447132354,
+        "negative": 0,
+        "nearZero": 0,
+        "maxWhitenedProjectedGradient": 2.2514532208679425e-07
+      },
+      "symmetryBreaking": {
+        "dofs": 248,
+        "constraintRank": 0,
+        "whiteMin": 0.2354448249766622,
+        "whiteMax": 4.15751456330957,
+        "negative": 0,
+        "nearZero": 0,
+        "maxWhitenedProjectedGradient": 1.6621204275689e-13
+      }
+    },
+    "radialMeridianFitInf": {
+      "radial_m1_cos": 1.887379141862766e-15,
+      "radial_m1_sin": 1.887379141862766e-15,
+      "radial_m2_cos": 3.7192471324942744e-15,
+      "radial_m2_sin": 3.7192471324942744e-15
+    },
+    "finiteProbes": {
+      "all_softest": {
+        "minusDeltaUNmm": 1.4679009908835638,
+        "plusDeltaUNmm": 1.4743689636304254,
+        "maxSensorShiftMm": 1.6653345369377348e-16,
+        "hessianNPerMm": 1176.868975945218,
+        "centralNPerMm": 1176.9079818055955
+      },
+      "symmetryBreaking_softest": {
+        "minusDeltaUNmm": 0.4557557500177296,
+        "plusDeltaUNmm": 0.45575575001778645,
+        "maxSensorShiftMm": 6.5083204615037175e-18,
+        "hessianNPerMm": 364.5874241375545,
+        "centralNPerMm": 364.60460001420637
+      },
+      "radial_m1_cos": {
+        "minusDeltaUNmm": 8.955675848874208,
+        "plusDeltaUNmm": 8.955675848875273,
+        "maxSensorShiftMm": 4.3333423748712814e-33,
+        "hessianNPerMm": 7164.539415515939,
+        "centralNPerMm": 7164.540679099791
+      },
+      "radial_m1_sin": {
+        "minusDeltaUNmm": 7.385497411302936,
+        "plusDeltaUNmm": 7.385497411303746,
+        "maxSensorShiftMm": 2.1185229388259598e-33,
+        "hessianNPerMm": 5908.396665473741,
+        "centralNPerMm": 5908.397929042671
+      },
+      "radial_m2_cos": {
+        "minusDeltaUNmm": 15.943678628484435,
+        "plusDeltaUNmm": 15.943678628484378,
+        "maxSensorShiftMm": 1.829633447167874e-33,
+        "hessianNPerMm": 12754.930182915312,
+        "centralNPerMm": 12754.942902787523
+      },
+      "radial_m2_sin": {
+        "minusDeltaUNmm": 15.940122698200469,
+        "plusDeltaUNmm": 15.940122698200483,
+        "maxSensorShiftMm": 3.0333396624098954e-33,
+        "hessianNPerMm": 12752.085438706108,
+        "centralNPerMm": 12752.098158560379
+      }
+    },
+    "negativeModeRelease": []
+  },
+  {
+    "background": "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-90.npz",
+    "backgroundK": 48,
+    "backgroundM": 14,
+    "probeK": 16,
+    "probeCartesianM": 3,
+    "widthD": 0.05,
+    "grid": [
+      40,
+      128
+    ],
+    "phaseDeg": 90.0,
+    "backgroundUNmm": 159.64051576247724,
+    "controlSinMm": 3.6591823321385775e-18,
+    "controlCosMm": 8.977418253000833,
+    "probeMaxMm": 0.05,
+    "sectors": {
+      "all": {
+        "dofs": 335,
+        "constraintRank": 2,
+        "whiteMin": 0.013341216987894571,
+        "whiteMax": 12.133658877439569,
+        "negative": 0,
+        "nearZero": 0,
+        "maxWhitenedProjectedGradient": 1.36336243419799e-06
+      },
+      "symmetryBreaking": {
+        "dofs": 248,
+        "constraintRank": 0,
+        "whiteMin": 0.13945218731788633,
+        "whiteMax": 6.850749306905234,
+        "negative": 0,
+        "nearZero": 0,
+        "maxWhitenedProjectedGradient": 2.2492303736044917e-13
+      }
+    },
+    "radialMeridianFitInf": {
+      "radial_m1_cos": 1.887379141862766e-15,
+      "radial_m1_sin": 1.887379141862766e-15,
+      "radial_m2_cos": 3.7192471324942744e-15,
+      "radial_m2_sin": 3.7192471324942744e-15
+    },
+    "finiteProbes": {
+      "all_softest": {
+        "minusDeltaUNmm": 1.4516646434280744,
+        "plusDeltaUNmm": 1.4470130732672146,
+        "maxSensorShiftMm": 8.326672684688688e-17,
+        "hessianNPerMm": 1159.4322146802158,
+        "centralNPerMm": 1159.4710866781154
+      },
+      "symmetryBreaking_softest": {
+        "minusDeltaUNmm": 0.38464679015521597,
+        "plusDeltaUNmm": 0.38464679015518755,
+        "maxSensorShiftMm": 7.096004005375828e-18,
+        "hessianNPerMm": 307.70045054725966,
+        "centralNPerMm": 307.71743212416135
+      },
+      "radial_m1_cos": {
+        "minusDeltaUNmm": 8.951274438246031,
+        "plusDeltaUNmm": 8.951274438247822,
+        "maxSensorShiftMm": 9.62964972193618e-34,
+        "hessianNPerMm": 7161.018287001229,
+        "centralNPerMm": 7161.01955059754
+      },
+      "radial_m1_sin": {
+        "minusDeltaUNmm": 7.389299648527668,
+        "plusDeltaUNmm": 7.389299648527924,
+        "maxSensorShiftMm": 5.777789833161715e-34,
+        "hessianNPerMm": 5911.438455263362,
+        "centralNPerMm": 5911.439718822236
+      },
+      "radial_m2_cos": {
+        "minusDeltaUNmm": 15.936265918804622,
+        "plusDeltaUNmm": 15.936265918804537,
+        "maxSensorShiftMm": 4.957432447210999e-34,
+        "hessianNPerMm": 12749.000015139334,
+        "centralNPerMm": 12749.012735043661
+      },
+      "radial_m2_sin": {
+        "minusDeltaUNmm": 15.942002707849525,
+        "plusDeltaUNmm": 15.942002707849525,
+        "maxSensorShiftMm": 1.4444474582904269e-34,
+        "hessianNPerMm": 12753.58944645051,
+        "centralNPerMm": 12753.602166279617
+      }
+    },
+    "negativeModeRelease": []
+  }
+]
