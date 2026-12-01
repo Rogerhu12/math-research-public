@@ -1,0 +1,344 @@
+section,case,quantity,value,unit
+coarse,q151,energy_max_J,0.16874512270286426,J
+coarse,q151,peak_to_peak_energy_J,0.1687451227028642,J
+coarse,q151,torque_peak_Nm,0.16757516300977618,N m
+coarse,q151,initial_stiffness_Nm_per_rad,0.46340596635635617,N m/rad
+coarse,q151,sampled_strain_percent,0.9483332737549937,%
+coarse,q151,sampled_vm_MPa,15.35712212828254,MPa
+coarse,q151,max_direct_vs_dft_bending_J,1.6653345369377348e-16,J
+coarse,revolution,energy_max_J,0.047191834863410984,J
+coarse,revolution,peak_to_peak_energy_J,0.0,J
+coarse,revolution,torque_peak_Nm,1.2819378799111707e-18,N m
+coarse,revolution,initial_stiffness_Nm_per_rad,9.36495392694806e-19,N m/rad
+coarse,revolution,sampled_strain_percent,0.5397340873322868,%
+coarse,revolution,sampled_vm_MPa,9.383112557837187,MPa
+coarse,revolution,max_direct_vs_dft_bending_J,5.551115123125783e-17,J
+fine,q151,energy_max_J,0.16874512124234298,J
+fine,q151,peak_to_peak_energy_J,0.16874512124234303,J
+fine,q151,torque_peak_Nm,0.1675751615749422,N m
+fine,q151,initial_stiffness_Nm_per_rad,0.4634059630791805,N m/rad
+fine,q151,sampled_strain_percent,0.9484400878923929,%
+fine,q151,sampled_vm_MPa,15.35711707096087,MPa
+fine,q151,max_direct_vs_dft_bending_J,2.220446049250313e-16,J
+fine,revolution,energy_max_J,0.047191834281951374,J
+fine,revolution,peak_to_peak_energy_J,0.0,J
+fine,revolution,torque_peak_Nm,8.421157039640606e-19,N m
+fine,revolution,initial_stiffness_Nm_per_rad,-7.234401032784592e-19,N m/rad
+fine,revolution,sampled_strain_percent,0.5397340873322868,%
+fine,revolution,sampled_vm_MPa,9.383152399577549,MPa
+fine,revolution,max_direct_vs_dft_bending_J,6.245004513516506e-17,J
+phase,0.0,membrane_J,0.0,J
+phase,0.0,bending_J,0.0,J
+phase,0.0,external_torque_Nm,-1.5195472068361866e-19,N m
+phase,0.0,peak_strain_percent,0.0,%
+phase,0.0,peak_vm_MPa,0.0,MPa
+phase,5.0,membrane_J,1.6239797584827328e-15,J
+phase,5.0,bending_J,0.0017517332801789069,J
+phase,5.0,external_torque_Nm,0.03985739442681929,N m
+phase,5.0,peak_strain_percent,0.10625512076407845,%
+phase,5.0,peak_vm_MPa,1.9414045060923628,MPa
+phase,15.0,membrane_J,1.1218328631102408e-14,J
+phase,15.0,bending_J,0.014934588758735634,J
+phase,15.0,external_torque_Nm,0.10753441902877067,N m
+phase,15.0,peak_strain_percent,0.2947143813945976,%
+phase,15.0,peak_vm_MPa,5.52106674621803,MPa
+phase,30.0,membrane_J,4.042175870750791e-14,J
+phase,30.0,bending_J,0.05139819631116697,J
+phase,30.0,external_torque_Nm,0.16121484998704158,N m
+phase,30.0,peak_strain_percent,0.5051276627026857,%
+phase,30.0,peak_vm_MPa,9.69646946331297,MPa
+phase,45.0,membrane_J,7.849044156343691e-14,J
+phase,45.0,bending_J,0.09478190413025629,J
+phase,45.0,external_torque_Nm,0.16280066651686476,N m
+phase,45.0,peak_strain_percent,0.7147969348883008,%
+phase,45.0,peak_vm_MPa,12.488853374342147,MPa
+phase,60.0,membrane_J,1.1492413048456629e-13,J
+phase,60.0,bending_J,0.13343166835187065,J
+phase,60.0,external_torque_Nm,0.1275404960744033,N m
+phase,60.0,peak_strain_percent,0.8689372638709204,%
+phase,60.0,peak_vm_MPa,14.189394557624075,MPa
+phase,75.0,membrane_J,1.4071908092592946e-13,J
+phase,75.0,bending_J,0.1595595209273921,J
+phase,75.0,external_torque_Nm,0.06927192240833613,N m
+phase,75.0,peak_strain_percent,0.9484400878923904,%
+phase,75.0,peak_vm_MPa,15.080980958629693,MPa
+phase,90.0,membrane_J,1.4999349946841723e-13,J
+phase,90.0,bending_J,0.1687451212421929,J
+phase,90.0,external_torque_Nm,1.7113546493402057e-17,N m
+phase,90.0,peak_strain_percent,0.944039660248279,%
+phase,90.0,peak_vm_MPa,15.35711707096087,MPa
+phase,105.0,membrane_J,1.4071908091164522e-13,J
+phase,105.0,bending_J,0.1595595209273922,J
+phase,105.0,external_torque_Nm,-0.06927192240833614,N m
+phase,105.0,peak_strain_percent,0.9484400878923929,%
+phase,105.0,peak_vm_MPa,15.08098095862771,MPa
+phase,120.0,membrane_J,1.1492413049321654e-13,J
+phase,120.0,bending_J,0.13343166835187076,J
+phase,120.0,external_torque_Nm,-0.1275404960744032,N m
+phase,120.0,peak_strain_percent,0.8689372638709228,%
+phase,120.0,peak_vm_MPa,14.189394557626004,MPa
+phase,135.0,membrane_J,7.849044154981016e-14,J
+phase,135.0,bending_J,0.0947819041302563,J
+phase,135.0,external_torque_Nm,-0.16280066651686476,N m
+phase,135.0,peak_strain_percent,0.7147969348882899,%
+phase,135.0,peak_vm_MPa,12.488853374342348,MPa
+phase,150.0,membrane_J,4.042175868868296e-14,J
+phase,150.0,bending_J,0.05139819631116697,J
+phase,150.0,external_torque_Nm,-0.16121484998704158,N m
+phase,150.0,peak_strain_percent,0.5051276627027017,%
+phase,150.0,peak_vm_MPa,9.696469463307334,MPa
+phase,165.0,membrane_J,1.1218328626342605e-14,J
+phase,165.0,bending_J,0.014934588758735629,J
+phase,165.0,external_torque_Nm,-0.10753441902877077,N m
+phase,165.0,peak_strain_percent,0.29471438139458717,%
+phase,165.0,peak_vm_MPa,5.521066746223641,MPa
+phase,175.0,membrane_J,1.6239797565026195e-15,J
+phase,175.0,bending_J,0.001751733280178909,J
+phase,175.0,external_torque_Nm,-0.0398573944268193,N m
+phase,175.0,peak_strain_percent,0.10625512076408773,%
+phase,175.0,peak_vm_MPa,1.9414045060868501,MPa
+phase,180.0,membrane_J,2.650440434504588e-26,J
+phase,180.0,bending_J,7.95955693956164e-28,J
+phase,180.0,external_torque_Nm,-5.690935537159791e-17,N m
+phase,180.0,peak_strain_percent,2.6996927384046045e-12,%
+phase,180.0,peak_vm_MPa,4.396739959983523e-11,MPa
+harmonics,0,cosine_J,0.0897464236496989,J
+harmonics,0,sine_J,-0.0,J
+harmonics,0,torque_amplitude_Nm,0.0,N m
+harmonics,2,cosine_J,-0.08354599964750845,J
+harmonics,2,sine_J,-2.0578286958816577e-19,J
+harmonics,2,torque_amplitude_Nm,0.1670919992950169,N m
+harmonics,4,cosine_J,-0.005192267156602343,J
+harmonics,4,sine_J,4.4045913290833583e-20,J
+harmonics,4,torque_amplitude_Nm,0.02076906862640937,N m
+harmonics,6,cosine_J,-0.0007792937484095063,J
+harmonics,6,sine_J,9.832341770647446e-22,J
+harmonics,6,torque_amplitude_Nm,0.004675762490457038,N m
+harmonics,8,cosine_J,-0.00016796892948328575,J
+harmonics,8,sine_J,-7.200654118814274e-22,J
+harmonics,8,torque_amplitude_Nm,0.001343751435866286,N m
+harmonics,10,cosine_J,-4.3061051432660526e-05,J
+harmonics,10,sine_J,2.7566149841455146e-21,J
+harmonics,10,torque_amplitude_Nm,0.0004306105143266053,N m
+harmonics,12,cosine_J,-1.22647118564825e-05,J
+harmonics,12,sine_J,-4.849367753197935e-21,J
+harmonics,12,torque_amplitude_Nm,0.00014717654227779,N m
+harmonics,14,cosine_J,-3.7492708045187588e-06,J
+harmonics,14,sine_J,2.0756228941986725e-21,J
+harmonics,14,torque_amplitude_Nm,5.248979126326262e-05,N m
+harmonics,16,cosine_J,-1.2048965038531907e-06,J
+harmonics,16,sine_J,4.217320672314688e-21,J
+harmonics,16,torque_amplitude_Nm,1.927834406165105e-05,N m
+harmonics,18,cosine_J,-4.0161167371411007e-07,J
+harmonics,18,sine_J,-5.686145387560025e-23,J
+harmonics,18,torque_amplitude_Nm,7.229010126853981e-06,N m
+harmonics,20,cosine_J,-1.375862915759406e-07,J
+harmonics,20,sine_J,-1.8681798697388825e-21,J
+harmonics,20,torque_amplitude_Nm,2.7517258315188115e-06,N m
+harmonics,22,cosine_J,-4.8144645442128555e-08,J
+harmonics,22,sine_J,1.268570346789706e-21,J
+harmonics,22,torque_amplitude_Nm,1.0591821997268282e-06,N m
+harmonics,24,cosine_J,-1.7132713038139117e-08,J
+harmonics,24,sine_J,1.6940092117737308e-21,J
+harmonics,24,torque_amplitude_Nm,4.111851129153388e-07,N m
+harmonics,26,cosine_J,-6.180844672717019e-09,J
+harmonics,26,sine_J,-1.730023789339504e-22,J
+harmonics,26,torque_amplitude_Nm,1.6070196149064248e-07,N m
+harmonics,28,cosine_J,-2.2553320313929362e-09,J
+harmonics,28,sine_J,-2.810149350582248e-22,J
+harmonics,28,torque_amplitude_Nm,6.31492968790022e-08,N m
+harmonics,30,cosine_J,-8.309267580601239e-10,J
+harmonics,30,sine_J,1.4821896073818434e-22,J
+harmonics,30,torque_amplitude_Nm,2.4927802741803718e-08,N m
+harmonics,32,cosine_J,-3.0867171909529224e-10,J
+harmonics,32,sine_J,-1.5223019453745396e-22,J
+harmonics,32,torque_amplitude_Nm,9.877495011049352e-09,N m
+harmonics,34,cosine_J,-1.1549348691417543e-10,J
+harmonics,34,sine_J,-5.1027219871142325e-24,J
+harmonics,34,torque_amplitude_Nm,3.926778555081965e-09,N m
+angular_thickness,"q151, dh=0.02 mm, m=2",min_peak_torque_Nm,0.1670217923081831,N m
+angular_thickness,"q151, dh=0.02 mm, m=2",max_peak_torque_Nm,0.17185039810721187,N m
+angular_thickness,"q151, dh=0.02 mm, m=2",min_barrier_J,0.1689952980313378,J
+angular_thickness,"q151, dh=0.02 mm, m=2",max_barrier_J,0.16913838850819407,J
+angular_thickness,"q151, dh=0.02 mm, m=4",min_peak_torque_Nm,0.16722916945529118,N m
+angular_thickness,"q151, dh=0.02 mm, m=4",max_peak_torque_Nm,0.17435930536142474,N m
+angular_thickness,"q151, dh=0.02 mm, m=4",min_barrier_J,0.16231983126342583,J
+angular_thickness,"q151, dh=0.02 mm, m=4",max_barrier_J,0.1757666618841185,J
+angular_thickness,"q151, dh=0.02 mm, m=6",min_peak_torque_Nm,0.16338888297592485,N m
+angular_thickness,"q151, dh=0.02 mm, m=6",max_peak_torque_Nm,0.17268769913969587,N m
+angular_thickness,"q151, dh=0.02 mm, m=6",min_barrier_J,0.16903075635156906,J
+angular_thickness,"q151, dh=0.02 mm, m=6",max_barrier_J,0.16909581097679302,J
+angular_thickness,"q151, dh=0.05 mm, m=2",min_peak_torque_Nm,0.16817538928083633,N m
+angular_thickness,"q151, dh=0.05 mm, m=2",max_peak_torque_Nm,0.17932504692841286,N m
+angular_thickness,"q151, dh=0.05 mm, m=2",min_barrier_J,0.17030915286251158,J
+angular_thickness,"q151, dh=0.05 mm, m=2",max_barrier_J,0.1712030416530792,J
+angular_thickness,"q151, dh=0.05 mm, m=4",min_peak_torque_Nm,0.16873875408502495,N m
+angular_thickness,"q151, dh=0.05 mm, m=4",max_peak_torque_Nm,0.18589145945303617,N m
+angular_thickness,"q151, dh=0.05 mm, m=4",min_barrier_J,0.15377504039187967,J
+angular_thickness,"q151, dh=0.05 mm, m=4",max_barrier_J,0.1874417687356716,J
+angular_thickness,"q151, dh=0.05 mm, m=6",min_peak_torque_Nm,0.15913050006045434,N m
+angular_thickness,"q151, dh=0.05 mm, m=6",max_peak_torque_Nm,0.18183908513994884,N m
+angular_thickness,"q151, dh=0.05 mm, m=6",min_barrier_J,0.1705303406753985,J
+angular_thickness,"q151, dh=0.05 mm, m=6",max_barrier_J,0.17092263450269776,J
+angular_thickness,"q151, dh=0.1 mm, m=2",min_peak_torque_Nm,0.1758397945342803,N m
+angular_thickness,"q151, dh=0.1 mm, m=2",max_peak_torque_Nm,0.19471932274922313,N m
+angular_thickness,"q151, dh=0.1 mm, m=2",min_barrier_J,0.17500671055964293,J
+angular_thickness,"q151, dh=0.1 mm, m=2",max_barrier_J,0.17857680288418154,J
+angular_thickness,"q151, dh=0.1 mm, m=4",min_peak_torque_Nm,0.17568164837555947,N m
+angular_thickness,"q151, dh=0.1 mm, m=4",max_peak_torque_Nm,0.21006375610308453,N m
+angular_thickness,"q151, dh=0.1 mm, m=4",min_barrier_J,0.14235419835549543,J
+angular_thickness,"q151, dh=0.1 mm, m=4",max_barrier_J,0.21004231070065169,J
+angular_thickness,"q151, dh=0.1 mm, m=6",min_peak_torque_Nm,0.15758555763104096,N m
+angular_thickness,"q151, dh=0.1 mm, m=6",max_peak_torque_Nm,0.20054712248046,N m
+angular_thickness,"q151, dh=0.1 mm, m=6",min_barrier_J,0.17588599897508597,J
+angular_thickness,"q151, dh=0.1 mm, m=6",max_barrier_J,0.17729862266069427,J
+angular_thickness,"revolution, dh=0.02 mm, m=2",min_peak_torque_Nm,0.00012156851781808126,N m
+angular_thickness,"revolution, dh=0.02 mm, m=2",max_peak_torque_Nm,0.00012156851781808271,N m
+angular_thickness,"revolution, dh=0.02 mm, m=2",phase_energy_span_J,6.582752734558134e-05,J
+angular_thickness,"revolution, dh=0.02 mm, m=4",min_peak_torque_Nm,0.006008729786984217,N m
+angular_thickness,"revolution, dh=0.02 mm, m=4",max_peak_torque_Nm,0.006008729786984221,N m
+angular_thickness,"revolution, dh=0.02 mm, m=4",phase_energy_span_J,0.003004143348348802,J
+angular_thickness,"revolution, dh=0.02 mm, m=6",min_peak_torque_Nm,0.0037716683302711413,N m
+angular_thickness,"revolution, dh=0.02 mm, m=6",max_peak_torque_Nm,0.0037716683302711452,N m
+angular_thickness,"revolution, dh=0.02 mm, m=6",phase_energy_span_J,0.0012571777254264185,J
+angular_thickness,"revolution, dh=0.05 mm, m=2",min_peak_torque_Nm,0.0006817819741242503,N m
+angular_thickness,"revolution, dh=0.05 mm, m=2",max_peak_torque_Nm,0.0006817819741242517,N m
+angular_thickness,"revolution, dh=0.05 mm, m=2",phase_energy_span_J,0.00035139191733391667,J
+angular_thickness,"revolution, dh=0.05 mm, m=4",min_peak_torque_Nm,0.015049962659851531,N m
+angular_thickness,"revolution, dh=0.05 mm, m=4",max_peak_torque_Nm,0.01504996265985154,N m
+angular_thickness,"revolution, dh=0.05 mm, m=4",phase_energy_span_J,0.007521528349571677,J
+angular_thickness,"revolution, dh=0.05 mm, m=6",min_peak_torque_Nm,0.009444815830424728,N m
+angular_thickness,"revolution, dh=0.05 mm, m=6",max_peak_torque_Nm,0.009444815830424735,N m
+angular_thickness,"revolution, dh=0.05 mm, m=6",phase_energy_span_J,0.0031475695537037315,J
+angular_thickness,"revolution, dh=0.1 mm, m=2",min_peak_torque_Nm,0.0026379969131148143,N m
+angular_thickness,"revolution, dh=0.1 mm, m=2",max_peak_torque_Nm,0.0026379969131148174,N m
+angular_thickness,"revolution, dh=0.1 mm, m=2",phase_energy_span_J,0.0013329993441073343,J
+angular_thickness,"revolution, dh=0.1 mm, m=4",min_peak_torque_Nm,0.030300444252935505,N m
+angular_thickness,"revolution, dh=0.1 mm, m=4",max_peak_torque_Nm,0.030300444252935523,N m
+angular_thickness,"revolution, dh=0.1 mm, m=4",phase_energy_span_J,0.015122842261283763,J
+angular_thickness,"revolution, dh=0.1 mm, m=6",min_peak_torque_Nm,0.019001256567390094,N m
+angular_thickness,"revolution, dh=0.1 mm, m=6",max_peak_torque_Nm,0.019001256567390108,N m
+angular_thickness,"revolution, dh=0.1 mm, m=6",phase_energy_span_J,0.006328176536961522,J
+scale,H=150 h=0.2 mm,peak_strain_percent,0.31896640549597927,%
+scale,H=150 h=0.2 mm,continuous_bound_percent,1.067718741503213,%
+scale,H=150 h=0.2 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=150 h=0.2 mm,continuous_bound_certifies,False,boolean
+scale,H=150 h=0.2 mm,peak_vm_MPa,5.1190595675869295,MPa
+scale,H=150 h=0.2 mm,peak_bending_energy_J,0.00624981930526641,J
+scale,H=150 h=0.2 mm,peak_bending_torque_estimate_Nm,0.006206487465738602,N m
+scale,H=150 h=0.4 mm,peak_strain_percent,0.6379328109919585,%
+scale,H=150 h=0.4 mm,continuous_bound_percent,2.135381574305168,%
+scale,H=150 h=0.4 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=150 h=0.4 mm,continuous_bound_certifies,False,boolean
+scale,H=150 h=0.4 mm,peak_vm_MPa,10.238119135173859,MPa
+scale,H=150 h=0.4 mm,peak_bending_energy_J,0.04999855444213128,J
+scale,H=150 h=0.4 mm,peak_bending_torque_estimate_Nm,0.04965189972590882,N m
+scale,H=150 h=0.6 mm,peak_strain_percent,0.9568992164879376,%
+scale,H=150 h=0.6 mm,continuous_bound_percent,3.2030444071071225,%
+scale,H=150 h=0.6 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=150 h=0.6 mm,continuous_bound_certifies,False,boolean
+scale,H=150 h=0.6 mm,peak_vm_MPa,15.357178702760788,MPa
+scale,H=150 h=0.6 mm,peak_bending_energy_J,0.168745121242193,J
+scale,H=150 h=0.6 mm,peak_bending_torque_estimate_Nm,0.1675751615749422,N m
+scale,H=150 h=0.8 mm,peak_strain_percent,1.275865621983917,%
+scale,H=150 h=0.8 mm,continuous_bound_percent,4.270707239909078,%
+scale,H=150 h=0.8 mm,meets_one_percent_in_evaluated_field,False,boolean
+scale,H=150 h=0.8 mm,continuous_bound_certifies,False,boolean
+scale,H=150 h=0.8 mm,peak_vm_MPa,20.476238270347718,MPa
+scale,H=150 h=0.8 mm,peak_bending_energy_J,0.3999884355370502,J
+scale,H=150 h=0.8 mm,peak_bending_torque_estimate_Nm,0.39721519780727055,N m
+scale,H=300 h=0.2 mm,peak_strain_percent,0.15948320274798963,%
+scale,H=300 h=0.2 mm,continuous_bound_percent,0.5338873251022354,%
+scale,H=300 h=0.2 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=300 h=0.2 mm,continuous_bound_certifies,True,boolean
+scale,H=300 h=0.2 mm,peak_vm_MPa,2.5595297837934647,MPa
+scale,H=300 h=0.2 mm,peak_bending_energy_J,0.00624981930526641,J
+scale,H=300 h=0.2 mm,peak_bending_torque_estimate_Nm,0.006206487465738602,N m
+scale,H=300 h=0.4 mm,peak_strain_percent,0.31896640549597927,%
+scale,H=300 h=0.4 mm,continuous_bound_percent,1.067718741503213,%
+scale,H=300 h=0.4 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=300 h=0.4 mm,continuous_bound_certifies,False,boolean
+scale,H=300 h=0.4 mm,peak_vm_MPa,5.1190595675869295,MPa
+scale,H=300 h=0.4 mm,peak_bending_energy_J,0.04999855444213128,J
+scale,H=300 h=0.4 mm,peak_bending_torque_estimate_Nm,0.04965189972590882,N m
+scale,H=300 h=0.6 mm,peak_strain_percent,0.4784496082439688,%
+scale,H=300 h=0.6 mm,continuous_bound_percent,1.6015501579041902,%
+scale,H=300 h=0.6 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=300 h=0.6 mm,continuous_bound_certifies,False,boolean
+scale,H=300 h=0.6 mm,peak_vm_MPa,7.678589351380394,MPa
+scale,H=300 h=0.6 mm,peak_bending_energy_J,0.168745121242193,J
+scale,H=300 h=0.6 mm,peak_bending_torque_estimate_Nm,0.1675751615749422,N m
+scale,H=300 h=0.8 mm,peak_strain_percent,0.6379328109919585,%
+scale,H=300 h=0.8 mm,continuous_bound_percent,2.135381574305168,%
+scale,H=300 h=0.8 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=300 h=0.8 mm,continuous_bound_certifies,False,boolean
+scale,H=300 h=0.8 mm,peak_vm_MPa,10.238119135173859,MPa
+scale,H=300 h=0.8 mm,peak_bending_energy_J,0.3999884355370502,J
+scale,H=300 h=0.8 mm,peak_bending_torque_estimate_Nm,0.39721519780727055,N m
+scale,H=500 h=0.2 mm,peak_strain_percent,0.09568992164879378,%
+scale,H=500 h=0.2 mm,continuous_bound_percent,0.3203547585418443,%
+scale,H=500 h=0.2 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=500 h=0.2 mm,continuous_bound_certifies,True,boolean
+scale,H=500 h=0.2 mm,peak_vm_MPa,1.535717870276079,MPa
+scale,H=500 h=0.2 mm,peak_bending_energy_J,0.00624981930526641,J
+scale,H=500 h=0.2 mm,peak_bending_torque_estimate_Nm,0.006206487465738602,N m
+scale,H=500 h=0.4 mm,peak_strain_percent,0.19137984329758756,%
+scale,H=500 h=0.4 mm,continuous_bound_percent,0.6406536083824309,%
+scale,H=500 h=0.4 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=500 h=0.4 mm,continuous_bound_certifies,True,boolean
+scale,H=500 h=0.4 mm,peak_vm_MPa,3.071435740552158,MPa
+scale,H=500 h=0.4 mm,peak_bending_energy_J,0.04999855444213128,J
+scale,H=500 h=0.4 mm,peak_bending_torque_estimate_Nm,0.04965189972590882,N m
+scale,H=500 h=0.6 mm,peak_strain_percent,0.28706976494638126,%
+scale,H=500 h=0.6 mm,continuous_bound_percent,0.9609524582230173,%
+scale,H=500 h=0.6 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=500 h=0.6 mm,continuous_bound_certifies,True,boolean
+scale,H=500 h=0.6 mm,peak_vm_MPa,4.607153610828236,MPa
+scale,H=500 h=0.6 mm,peak_bending_energy_J,0.168745121242193,J
+scale,H=500 h=0.6 mm,peak_bending_torque_estimate_Nm,0.1675751615749422,N m
+scale,H=500 h=0.8 mm,peak_strain_percent,0.3827596865951751,%
+scale,H=500 h=0.8 mm,continuous_bound_percent,1.2812513080636039,%
+scale,H=500 h=0.8 mm,meets_one_percent_in_evaluated_field,True,boolean
+scale,H=500 h=0.8 mm,continuous_bound_certifies,False,boolean
+scale,H=500 h=0.8 mm,peak_vm_MPa,6.142871481104316,MPa
+scale,H=500 h=0.8 mm,peak_bending_energy_J,0.3999884355370502,J
+scale,H=500 h=0.8 mm,peak_bending_torque_estimate_Nm,0.39721519780727055,N m
+modulus,1100,peak_vm_MPa,12.994535825412973,MPa
+modulus,1100,peak_strain_percent,0.9568992164879376,%
+modulus,1100,peak_bending_energy_J,0.1427843333587787,J
+modulus,1100,peak_bending_torque_estimate_Nm,0.14179436748648955,N m
+modulus,1300,peak_vm_MPa,15.357178702760788,MPa
+modulus,1300,peak_strain_percent,0.9568992164879376,%
+modulus,1300,peak_bending_energy_J,0.168745121242193,J
+modulus,1300,peak_bending_torque_estimate_Nm,0.1675751615749422,N m
+modulus,1900,peak_vm_MPa,22.445107334804227,MPa
+modulus,1900,peak_strain_percent,0.9568992164879376,%
+modulus,1900,peak_bending_energy_J,0.24662748489243594,J
+modulus,1900,peak_bending_torque_estimate_Nm,0.24491754384030015,N m
+size_convention,height/diameter,H150_D_mm,181.4223205752747,mm
+size_convention,height/diameter,D150_H_mm,124.02002095802996,mm
+size_convention,height/diameter,D150_h06_strain_percent,1.157352509412692,%
+size_convention,height/diameter,D150_h06_vm_MPa,18.57423331829366,MPa
+size_convention,height/diameter,D150_h06_bending_J,0.168745121242193,J
+size_convention,height/diameter,D150_h06_bending_torque_estimate_Nm,0.1675751615749422,N m
+refined_hotspot,strain,polished_peak,0.009568992164879376,strain fraction
+refined_hotspot,strain,s_model,0.2856441784742544,model length
+refined_hotspot,strain,alpha_deg,81.67277220436752,deg
+refined_hotspot,vm,polished_peak,15.357178702760788,MPa
+refined_hotspot,vm,s_model,0.032389925061363026,model length
+refined_hotspot,vm,alpha_deg,90.0000197294459,deg
+flat17,bending_barrier_J,q151,0.168745121242193,J
+flat17,bending_barrier_J,flat17,0.16782355887243616,J
+flat17,bending_barrier_J,ratio,1.0054912574608035,ratio
+flat17,peak_bending_torque_Nm,q151,0.1675751615749422,N m
+flat17,peak_bending_torque_Nm,flat17,0.317609601877491,N m
+flat17,peak_bending_torque_Nm,ratio,0.5276136507975588,ratio
+flat17,initial_stiffness_Nm_per_rad,q151,0.4634059630791805,N m/rad
+flat17,initial_stiffness_Nm_per_rad,flat17,8.104941962012884,N m/rad
+flat17,initial_stiffness_Nm_per_rad,ratio,0.057175728740701856,ratio
+flat17,peak_strain_percent,q151,0.9568992164879376,%
+flat17,peak_strain_percent,flat17,3.355108917269146,%
+flat17,peak_strain_percent,ratio,0.2852066028505552,ratio
+flat17,peak_vm_MPa,q151,15.357178702760788,MPa
+flat17,peak_vm_MPa,flat17,47.66077359904051,MPa
+flat17,peak_vm_MPa,ratio,0.3222184103002045,ratio
