@@ -34,7 +34,7 @@ root于2026-12-01T05:21:15.179062+00:00在公共Actions临时partial sparse clon
 
 - **R1243。** 真off-axis球面盘a=27/40、R=23/20；五材标号对全E(3)给δmat>.525，同一完整非凸闭比较D0<2.432、全reach>.325、δE>0。旧整g球面holonomy阻指定clock，真实小后条改输入仅破该阻。盘exact，补面共同g/真有限正负K回转未付；继续实际单补帽。
 
-<!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull 25b55f3f9e6fe23a88cd9d465ccbf3b0624ff6a9
+<!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull 52c7318ee206fc0b242ed297398668398a6d2f3d
 
 - **R1244。** 真实宏球面盘的正Codazzi帽，半转全函数P=(M+k)/C在实际非小输入处局部全逆，正类全局唯一；k支付均值，另一特征迹由真帽决定。完整GW周期/真pole付清；未声称任意远P可达或正负K跳接，继续真实平滑肩与两端全函数。
 
