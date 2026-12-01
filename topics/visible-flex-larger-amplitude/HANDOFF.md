@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T14:24:47.075049+00:00在本机临时partial sparse clone真实git pull --rebase至ce522799c9b9f58ac9b9ea1c1310de3e89204166；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T14:35:42.515702+00:00在本机临时partial sparse clone真实git pull --rebase至352089fc9fa92b30845afe4d70d8f5419f6a02c4；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。
 
@@ -12,7 +12,7 @@ root于2026-12-01T14:24:47.075049+00:00在本机临时partial sparse clone真实
 
 ## 完整历史与续接
 
-[本次整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/102a58fe56501168e64ea7003b5798ea215ccca7/topics/visible-flex-larger-amplitude/HANDOFF.md)（9352B，Gitfd33354087a1161b1d191900449d479281c69641）和[完整open](https://github.com/Rogerhu12/math-research-public/blob/102a58fe56501168e64ea7003b5798ea215ccca7/topics/visible-flex-larger-amplitude/open.md)（9138B，Git507d15ff10bf206086aaecc44a1f545c11b13024）逐字保全部旧结论限定、真实父/未知/prepared责任与更早完整历史链。只压导航；[当前open](open.md)、[完整索引](results/INDEX-after-R874.md)及原证明/源参/受保护原件继续原位。[checkpoint210](https://github.com/Rogerhu12/math-research-public/blob/6ce4005edcf5b3b82069fd55030fab5d250de1ee/.github/publication/visible-larger/session-checkpoint210.json)保209/208/207及以前完整链；其210待刊项现已全部真实普通CLI推送。
+[本次整理前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/2b476b94dc312af08708b2ea0914a9d01bc65637/topics/visible-flex-larger-amplitude)（H 9278B/Gitbc8226cf39dc021e55279ad5b7885a163301d3dd；open 12484B/Gita0e9887b43cac4f43a8fd4db4587b5b7f747fbfb；完整log 91818B/Git1fe40935b0cdf6e81ab5931e2625a84e03ae9175）逐字保全部旧限定、父/未知/prepared和更早历史链。[完整索引](results/INDEX-after-R874.md)及原证明/源参/受保护原件均原位。[checkpoint212](https://github.com/Rogerhu12/math-research-public/blob/c6794c952cee2a96a44a7b6e585136159038a2d4/.github/publication/visible-larger/session-checkpoint212.json)续211/210/209/208/207完整状态；211七条实际普通CLI均已推。
 
 ## 原科学续接
 
@@ -44,20 +44,12 @@ root于2026-12-01T14:24:47.075049+00:00在本机临时partial sparse clone真实
 
 ## 实际发布与容量
 
-- **210五条均已推。** 公共Actions46649401516/job142649205571 success，实际A2 a3082b5…、NAV480ba2d9…、ACTUALfaed54eb…、CONTROLdbf0b837…、R1272 9c743b14…；本机同payload接续只读识别五条已刊，零重复写。最后本机真pull13:08:08 UTC@6b1ee83e…双README未变。
+- **210/211均已推。** 210五条见旧H；211 NAV、R1273–77与ACTUAL均为独立普通CLI提交，完整实际log13161B/SHA03fe0bdc…整读；最后本机真pull14:24:47@ce522799…双README未变。公共211仍最后观察queued，不冒未执行为执行。
 
 - **误触已纠正。** 159旧control跨main快进触13push；cleanup46643827144七pending实际取消、六终态不动，全13终态，未碰main/正式dispatch。后续只新建独立control；[完整回执](notes/2026-12-01-run159-control-unintended-pushes-and-actual-undo.md)。
 
 - **根15实际退件。** 194净325877B；205毛184107−recipe99286−receipt8387=净76434B，导航另2283、实topic减74151B；两次分立，不重计旧收益。全源参/独立输入/run/whole身份保留。
 
-- **R1273。** 实际b=1/4、ρ=.345闭厚管，两个K零口非特征、整个负区双向same-g散射。真实闭纵圈输入与全signed product稳定已付；宏比较只两Gram行精确，qq与全正区/闭横period仍欠。 [完整证明](results/R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md)。
-
-- **R1274。** 实际固定g、trim10⁻⁴的整正区，已证AA*/A*A真实Dirichlet逆、闭半阶Cauchy空间、非线性全宽两口图与穷尽。true-fold正侧光滑及与负回传/两桥/SE3交点仍欠。 [完整证明](results/R1274-the-buffered-positive-helix-cylinder-has-an-exact-nonlinear-two-bank-graph.md)。
-
-- **R1275。** 一般非径simple-zero实际Codazzi，首jet残差与精确1/(2x)能量给从真fold到10⁻⁴负trim的唯一光滑same-g桥、全world seam；真实D2对称使余deck为角/高两标量。正侧达到fold仍为输入。 [完整证明](results/R1275-smooth-one-way-continuation-through-the-actual-helix-folds-and-the-remaining-world-deck.md)。
-
-- **R1276。** 完整fold正则radius pencil与两world periods；非刚smooth核的半径至多可数、strict crossing，真实非刚C²-time branch有严格负体积二阶及定量界。未给实际非刚核/branch，角能量逆的真packet障碍同时保留。 [完整证明](results/R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md)。
-
-- **R1277。** 原指定另一标对终距≥3.205、初真材路<2.92，ppm仍须每端改>.142。新ε=.01/ρ=.30闭tube电影全域rank-one正度量余量，真reach>.268、δmat>.730、δE>.430；尚须有曲率预算地补回纵长。[证明](results/R1277-an-original-marked-short-route-obstruction-and-a-thick-closed-replacement-with-rank-one-length-reserve.md)。
+- **R1273–1277已付。** 实际厚helix的全负散射、buffered全正区图、真simple-fold负桥、radius pencil/严格体积二阶，以及原指定标对路径障碍与新全闭short输入均已独立刊。完整范围/常数在[open](open.md)、[结果索引](results/INDEX-after-R874.md)及上列旧H；不把宏比较两行等式当全部g。
 
 - **ACTUAL211。** 210五真提交/本机零重复、160唯一unit3及159/163完整新producer身份见[实际记录](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)；大原件继续原样保存，未称新科学返回或达标。
