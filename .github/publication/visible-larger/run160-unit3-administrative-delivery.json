@@ -1,0 +1,317 @@
+{
+  "schema": "run160-A2-complete-unit3-recovery-author-delivery-v1",
+  "status": "COMPLETE_DETACHED_SOURCES_PREPARED_NOT_PUBLISHED_NOT_EXECUTED",
+  "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "root_run": 46608349857,
+  "original_root_run": 46588052099,
+  "old_parent_admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "actual_administrative_source_commit": null,
+  "readme_pins": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "Run160 A2 pure administrative GET and metadata repair",
+      "path": ".github/administrative/visible-larger-run160/run160_admin.py",
+      "name": "run160_admin.py",
+      "bytes": 21636,
+      "sha256": "101bc22bc8566bb22b789cce81a086b8233ded409df032a113bebfe994120d5a",
+      "git_blob_sha": "93a95036a8a02b9c63caa6821492bf0237c60c8e"
+    },
+    {
+      "role": "Run160 A2 complete parent GET retry preserving every original member",
+      "path": ".github/administrative/visible-larger-run160/run160_artifacts.py",
+      "name": "run160_artifacts.py",
+      "bytes": 17705,
+      "sha256": "6a4f8d86c97c1e148acbcbed8ffb2046eef87343769d83b59281294ad8e62f9d",
+      "git_blob_sha": "31a1088bc59df53b2fe104eb537b083b2a41b140"
+    },
+    {
+      "role": "Run160 A2 pure administrative GET and metadata repair",
+      "path": ".github/administrative/visible-larger-run160/run160_topic_metadata_census.py",
+      "name": "run160_topic_metadata_census.py",
+      "bytes": 12043,
+      "sha256": "d2e83b0f21b7037d0c960e5fb6f7fd2dc0e8b70526d785e63b4f8f5dc37ae4c1",
+      "git_blob_sha": "a1f86cc0d996ef7f9594eb0233ecbf5a09a57d55"
+    },
+    {
+      "role": "Run160 A2 pure administrative GET and metadata repair",
+      "path": ".github/administrative/visible-larger-run160/run160_after_upload.py",
+      "name": "run160_after_upload.py",
+      "bytes": 17023,
+      "sha256": "5adea65aaea1ae51851691a6fbcca687d58ea757259acf32dfc121a2e8f86318",
+      "git_blob_sha": "a32b9d06bdd5957d38db83dba2098e903012bf04"
+    },
+    {
+      "role": "Run160 independent A2 original-budget configuration",
+      "path": ".github/administrative/visible-larger-run160/run160-admin-config.json",
+      "name": "run160-admin-config.json",
+      "bytes": 7850,
+      "sha256": "4bd0a932cb0e3b3e0c14eb9fbc4613edb675acedbcb06d7c128eced5754aaa40",
+      "git_blob_sha": "1f39b5a4c1a2b605b8740287bf260b2238c135d8"
+    },
+    {
+      "role": "Run160 complete original protocol with exact independent A2 recovery amendment",
+      "path": ".github/administrative/visible-larger-run160/run160-administration.md",
+      "name": "run160-administration.md",
+      "bytes": 31323,
+      "sha256": "27c01d6092422f0f6cb1fb9b21aa85d06bc38597d1331bd37b17e5cec1dcb0e0",
+      "git_blob_sha": "e010c36e537ea0807f6292e53eeec6796397295b"
+    },
+    {
+      "role": "Run160 complete A2 payload and recovery code manifest",
+      "path": ".github/administrative/visible-larger-run160/run160-administrative-manifest.json",
+      "name": "run160-administrative-manifest.json",
+      "bytes": 8275,
+      "sha256": "f2a2592a7783deb8452df5e672ea8c4b55e98eac8bd72c41c7fee0a569447d60",
+      "git_blob_sha": "228b7e7e407ae76a59ed97d1c0e293e319216b56"
+    },
+    {
+      "role": "Run160 A2 complete original unit2 recovery and once-only unit3 dispatch",
+      "path": ".github/administrative/visible-larger-run160/run160_unit3_recovery.py",
+      "name": "run160_unit3_recovery.py",
+      "bytes": 46917,
+      "sha256": "03f7351453be43c7d70b15d1b993876a674fb71860e9c736545abe6f64482bda",
+      "git_blob_sha": "3a75b25e0717c94c8c095954b7d0f70268706589"
+    },
+    {
+      "role": "Run160 A2 dedicated unit3 recovery push workflow",
+      "path": ".github/workflows/visible-larger-run160-unit3-recovery.yml",
+      "name": "visible-larger-run160-unit3-recovery.yml",
+      "bytes": 3812,
+      "sha256": "e646cf44cd4353cd000504c04039c5aa74ab55696ea5fe75b367aa3eb394ffd3",
+      "git_blob_sha": "7a448e7522f763062ff003e827415c71a5b1de72"
+    },
+    {
+      "role": "Run160 A2 main-INACTIVE unit3 continuation request",
+      "path": ".github/administrative/visible-larger-run160/run160-unit3-recovery-request.json",
+      "name": "run160-unit3-recovery-request.json",
+      "bytes": 3973,
+      "sha256": "61ba0f00c9fa8b46a0db925a453e357ab862801a7c08d4fa06b23a4b5c4e1cdd",
+      "git_blob_sha": "045de8a344c5a03e91796f0370933bab5c665d3e"
+    }
+  ],
+  "expected_existing_files": [
+    {
+      "name": "admin",
+      "path": ".github/administrative/visible-larger-run160/run160_admin.py",
+      "bytes": 19377,
+      "git_blob": "249ec1cc3d6f5e5a8066c0fbf737add2d93450fb",
+      "sha256": "aa845e483d0ed67c97ce0b23b115b299bd8303cda21d859c0842d90234ff6ae4"
+    },
+    {
+      "name": "artifacts",
+      "path": ".github/administrative/visible-larger-run160/run160_artifacts.py",
+      "bytes": 17113,
+      "git_blob": "13a1537c449aa73eefcacdc1e943fec1ed2b4dad",
+      "sha256": "65402db8235feeeb377f7531665df78ea65d0911391e210df5de238f6d9705ee"
+    },
+    {
+      "name": "census",
+      "path": ".github/administrative/visible-larger-run160/run160_topic_metadata_census.py",
+      "bytes": 10582,
+      "git_blob": "253647dc5574c3fa7aafd1d86edf8929437f9197",
+      "sha256": "9cb182291325c32a92c168d243de29b47712b90fe2a7d2c8bb57f44ab2668772"
+    },
+    {
+      "name": "after",
+      "path": ".github/administrative/visible-larger-run160/run160_after_upload.py",
+      "bytes": 16531,
+      "git_blob": "6f6efecbbcc8d4bc381350e6b17a8445f3a22455",
+      "sha256": "fa3d48e7cfdf3d0dc9b7e7395a8227edf8447fa513c926c2c4a7fcc3c016d58c"
+    },
+    {
+      "name": "config",
+      "path": ".github/administrative/visible-larger-run160/run160-admin-config.json",
+      "bytes": 6616,
+      "git_blob": "c28750b6d6154cca41530391800637da52c42c8d",
+      "sha256": "84d55bf928ecdb6f563254770afdc624e1ad98ac9b824f03b4786aeebc7202eb"
+    },
+    {
+      "name": "protocol",
+      "path": ".github/administrative/visible-larger-run160/run160-administration.md",
+      "bytes": 20429,
+      "git_blob": "950f620575dfb19183f19323e9200234ac217517",
+      "sha256": "c02ebb777f2bdc1c0cbaf02d46223cd781e3492a8098b2b3197e74981404841c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-administrative-manifest.json",
+      "bytes": 6429,
+      "git_blob_sha": "5324bd868edae68dd5496d2e145ee9d54f743657",
+      "sha256": "0a875fc666f2751fe314ccfe177717b2c1cfb403bb3e134833dfff30e0e6be0f"
+    }
+  ],
+  "expected_new_files": [
+    ".github/administrative/visible-larger-run160/run160_unit3_recovery.py",
+    ".github/workflows/visible-larger-run160-unit3-recovery.yml",
+    ".github/administrative/visible-larger-run160/run160-unit3-recovery-request.json"
+  ],
+  "unchanged_core_files": [
+    {
+      "name": "executor",
+      "path": ".github/administrative/visible-larger-run160/run160_executor.py",
+      "bytes": 20542,
+      "git_blob": "7c150ed746bb6bdd605b4a85d5106bdee65ad405",
+      "sha256": "8b6f43b7b02a60b5de503476a1ec5f5011621c2b212d72a1f50633b33456bfe8"
+    },
+    {
+      "name": "inactive",
+      "path": ".github/administrative/visible-larger-run160/run160-launch-INACTIVE.json",
+      "bytes": 1357,
+      "git_blob": "0ca720f95e69f3e0c285f23be71c62ced4da7699",
+      "sha256": "7bfcdf0a28ae323c21b708b67310825625f1e47e6026083374c330ec935de877"
+    },
+    {
+      "name": "workflow",
+      "path": ".github/workflows/visible-larger-run160-continuous-certificate.yml",
+      "bytes": 11546,
+      "git_blob": "6487899a94a21b186b23e6fab2b3cfd5e627d473",
+      "sha256": "b1170de00756019b0324a3151d5daea36acdb6ade25f039b60e86e20657ba8d2"
+    }
+  ],
+  "certificate_scientific_files": [
+    {
+      "name": "arithmetic",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_arithmetic.py",
+      "git_blob": "b928cad3cf991bd6079e6553cc02844f6b7c79a9",
+      "bytes": 20769,
+      "sha256": "acf8e213cbd75d9c9a721d606887050e47581597e96058ec84783221046b8b19"
+    },
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_geometry.py",
+      "git_blob": "0969d6b5a98f6a0320323130b92426b09a52f8ac",
+      "bytes": 22333,
+      "sha256": "e82e31eda936bf497e7ef36e11b11407b39777a97742d03fcb9a94ed31c3e007"
+    },
+    {
+      "name": "driver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+      "git_blob": "3fe7ed5c54ef65795d8630a543ae01c113b2499e",
+      "bytes": 36141,
+      "sha256": "2b2ad6aa18cb500dba1e0e436791312c1a8b290276f3d522df80fac3cc61f635"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+      "git_blob": "2dad7d224c1cdf96edecfb6987f2be4513a3d486",
+      "bytes": 12461,
+      "sha256": "38d8a3f763758f6de5f477bf02af6f3879f25c4eb39c26ff52b2e42ee4d01e05"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-contract.md",
+      "git_blob": "6babce5a4346af3c2d890191decb963633e6fbe2",
+      "bytes": 28193,
+      "sha256": "9c6a47210d147f9f25f7bcf38a457c50e63a065e75de7daeebc07b637bd5d4b3"
+    },
+    {
+      "name": "request",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json",
+      "git_blob": "65e2618761f7254c59ed233fc5013529877a32a9",
+      "bytes": 13459,
+      "sha256": "b1f7bc7608c8daa1b36a50e8b6c7bb1c2cad5eb005633b846d9fbe8dac736222"
+    }
+  ],
+  "original_run158_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "git_blob": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "git_blob": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "git_blob": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-joint-frozen-metric.md",
+      "bytes": 22079,
+      "git_blob": "bdf59a25380d52ac0a2a064012c078588f069542",
+      "sha256": "d68c27edd436d26dba86509d4302c98a0f81ac1ab97cd2f8413a8ef79624dfa2"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-parameters.json",
+      "bytes": 11858,
+      "git_blob": "131cb75f05808bd4abc0db7a86d767e08e0dbbf1",
+      "sha256": "809447cd7b62716d03fd444b5722f549418282fc479831fd845d8376e02a59ce"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-spindle-core-request.json",
+      "bytes": 18140,
+      "git_blob": "492051b8d8fcb5a4c5f8d540abd8946cae70e0a9",
+      "sha256": "bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db"
+    }
+  ],
+  "protected_existing_recovery_files": [
+    ".github/administrative/visible-larger-run160/run160_unit2_recovery.py",
+    ".github/administrative/visible-larger-run160/run160-unit2-recovery-request.json",
+    ".github/workflows/visible-larger-run160-unit2-recovery.yml"
+  ],
+  "changed_total_bytes": 170557,
+  "actual_failure_evidence": {
+    "producer": {
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 23273,
+      "git_blob_sha": "ba7ed4d73a8f6f49eea5698bf7dbf8bb4a6435c4",
+      "sha256": "b10d4b54e7c38469c3ac63450d902d71ab0d0aafbe6b8084f846a24409e29796"
+    },
+    "job": {
+      "job_id": 142587391538,
+      "run_id": 46631625352,
+      "observed_science_returncode": 0,
+      "observed_binding_step": "failure",
+      "observed_dispatch_step": "skipped",
+      "exact_exception": "Read from actual complete small error receipt; not assumed HTTP404.",
+      "whole_job_log": "Metadata/HEAD first; complete unencoded text only below100000 B, otherwise exact not-read record; not an added scientific admission gate."
+    },
+    "raw": {
+      "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "run_id": 46631625352,
+      "run_attempt": 1,
+      "artifact_id": 15484443081,
+      "artifact_name": "run160-full-46608349857-unit-2-46631625352-1",
+      "archive_bytes": 27337342,
+      "archive_sha256": "0fd5272104096caf6696ce01e950af79083e635a2a907f37731c701366d61f25"
+    },
+    "receipt": {
+      "run_id": 46631625352,
+      "run_attempt": 1,
+      "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "artifact_id": 15484502877,
+      "artifact_name": "run160-receipt-46608349857-unit-2-46631625352-1",
+      "archive_bytes": 939,
+      "archive_sha256": "762b720a106b2c157d68b7d23e8c26a8bbf197fc0fef4addb5a708d0135f2be7"
+    }
+  },
+  "publication_and_launch": [
+    "Ordinary CLI publish the ten complete changed/new administrative files. Keep all science S/O inputs and old recovery files unchanged.",
+    "Record actual A2 only after successful main publication. Create a NEW visible-larger-run160-control-a2 ref at A2; do not fast-forward the old A1 control ref.",
+    "Create a NEW visible-larger-run160-unit3-recovery branch from A2. Make one child launch commit changing only the delivered INACTIVE request's admin_source_commit to A2 and authorize to CONTINUE_ORIGINAL_RUN160_FROM_COMPLETE_UNIT2.",
+    "The actual dedicated bootstrap reads all real parent evidence and preserves old A1, actual C and new A2 separately. Its actual uploaded intent precedes its one gh workflow run --json call.",
+    "Observe actual CLI acknowledgement, workflow run and unit3 child independently. No current source delivery claims those have happened."
+  ],
+  "direct_text_review": {
+    "no_scientific_code_or_budget_modified": true,
+    "no_scientific_execution_or_import": true,
+    "no_AST_fixture_or_preflight": true,
+    "whole_current_executor_and_science_workflow_byte_unchanged": true,
+    "fixed_source_parent_namespaces_checked": true,
+    "duplicate_guard_checks_actual_A1_complete_three_runs_and_no_A2_workflow_run": true,
+    "full_parent_not_replaced_by_old_unit1_ledger": true,
+    "complete_job_log_read_is_not_a_scientific_gate": true,
+    "POST_never_retried": true,
+    "current_exact_exception_pending_actual_public_receipt_read": true
+  }
+}

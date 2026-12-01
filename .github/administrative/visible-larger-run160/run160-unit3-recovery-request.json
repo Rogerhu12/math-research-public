@@ -1,0 +1,84 @@
+{
+  "schema": "run160-independent-A2-original-unit3-recovery-request-v1",
+  "authorize": "INACTIVE",
+  "launcher_source_sha256": "03f7351453be43c7d70b15d1b993876a674fb71860e9c736545abe6f64482bda",
+  "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "admin_source_commit": null,
+  "parent_admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_root_run": 46588052099,
+  "root_run": "46608349857",
+  "next_unit": 3,
+  "admin_control_ref": "visible-larger-run160-control-a2",
+  "packet_manifest": {
+    "bytes": 8275,
+    "git_blob_sha": "228b7e7e407ae76a59ed97d1c0e293e319216b56",
+    "sha256": "f2a2592a7783deb8452df5e672ea8c4b55e98eac8bd72c41c7fee0a569447d60"
+  },
+  "original_A1_manifest": {
+    "bytes": 6429,
+    "git_blob_sha": "5324bd868edae68dd5496d2e145ee9d54f743657",
+    "sha256": "0a875fc666f2751fe314ccfe177717b2c1cfb403bb3e134833dfff30e0e6be0f"
+  },
+  "actual_parent_raw": {
+    "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "run_id": 46631625352,
+    "run_attempt": 1,
+    "artifact_id": 15484443081,
+    "artifact_name": "run160-full-46608349857-unit-2-46631625352-1",
+    "archive_bytes": 27337342,
+    "archive_sha256": "0fd5272104096caf6696ce01e950af79083e635a2a907f37731c701366d61f25"
+  },
+  "actual_failure_receipt": {
+    "run_id": 46631625352,
+    "run_attempt": 1,
+    "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "artifact_id": 15484502877,
+    "artifact_name": "run160-receipt-46608349857-unit-2-46631625352-1",
+    "archive_bytes": 939,
+    "archive_sha256": "762b720a106b2c157d68b7d23e8c26a8bbf197fc0fef4addb5a708d0135f2be7"
+  },
+  "actual_previous_unit1_parent": {
+    "actual_input_ready": true,
+    "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "archive_bytes": 26754317,
+    "archive_sha256": "cc18c1a52d49e4100fc5f76d53872f7aebab4b3bb91849fcae5f3d1a2590e83d",
+    "artifact_id": 15472037947,
+    "artifact_name": "run160-full-46608349857-unit-1-46613975836-1",
+    "has_scientific_ledger": true,
+    "kind": "certificate",
+    "ledger_identity": {
+      "bytes": 917504,
+      "sha256": "27837458c1d750cdbe42020a731b59d1d749f182eeba87dea8c132c0bf9c2e37"
+    },
+    "original_root_run": 46588052099,
+    "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "root_run": "46608349857",
+    "run_attempt": 1,
+    "run_id": 46613975836,
+    "schema": "run160-actual-uploaded-parent-v1",
+    "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "unit": 1
+  },
+  "actual_current_producer_note": {
+    "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+    "bytes": 23273,
+    "git_blob_sha": "ba7ed4d73a8f6f49eea5698bf7dbf8bb4a6435c4",
+    "sha256": "b10d4b54e7c38469c3ac63450d902d71ab0d0aafbe6b8084f846a24409e29796"
+  },
+  "actual_original_job": {
+    "job_id": 142587391538,
+    "run_id": 46631625352,
+    "observed_science_returncode": 0,
+    "observed_binding_step": "failure",
+    "observed_dispatch_step": "skipped",
+    "exact_exception": "Read from actual complete small error receipt; not assumed HTTP404.",
+    "whole_job_log": "Metadata/HEAD first; complete unencoded text only below100000 B, otherwise exact not-read record; not an added scientific admission gate."
+  },
+  "current_unit2_ledger_identity": "Must be derived from the complete original unit2 raw and matched to its full preupload snapshot; the old unit1 ledger is only a historical parent.",
+  "main_inactive_and_root_owned_activation": "Publish complete A2; create new control-a2 ref at actual A2; create dedicated unit3-recovery branch from A2; change only admin_source_commit and authorize on the launch branch.",
+  "scientific_source_and_budget_unchanged": true,
+  "science_started_claimed": false,
+  "topic_completion_claimed": false
+}

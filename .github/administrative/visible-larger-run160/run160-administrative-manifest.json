@@ -1,0 +1,161 @@
+{
+  "schema": "run160-complete-independent-A2-administrative-delivery-v1",
+  "status": "PREPARED_A2_ORIGINAL_UNIT2_PARENT_CONTINUATION_NOT_EXECUTED",
+  "run_number": 160,
+  "scope": "Independent A2 repairs read-only propagation and whole-topic metadata administration; unit3 continues the actual whole unit2 parent with original S/O and budgets unchanged.",
+  "actual_scientific_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "actual_administrative_source_commit": null,
+  "original_run158_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_run158_root_run": 46588052099,
+  "original_final_parent": "Not fabricated: bind only the actual completed full original F3 artifact.",
+  "certificate_scientific_delivery": {
+    "bytes": 2496,
+    "git_blob": "6b471155158b7f500f7dd46a7ecac640b85a2847",
+    "sha256": "b819490172f6ff651175b70dde04663397801783de0e1a98dbf5ca299ce289b5"
+  },
+  "certificate_scientific_files": [
+    {
+      "name": "arithmetic",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_arithmetic.py",
+      "git_blob": "b928cad3cf991bd6079e6553cc02844f6b7c79a9",
+      "bytes": 20769,
+      "sha256": "acf8e213cbd75d9c9a721d606887050e47581597e96058ec84783221046b8b19"
+    },
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_geometry.py",
+      "git_blob": "0969d6b5a98f6a0320323130b92426b09a52f8ac",
+      "bytes": 22333,
+      "sha256": "e82e31eda936bf497e7ef36e11b11407b39777a97742d03fcb9a94ed31c3e007"
+    },
+    {
+      "name": "driver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+      "git_blob": "3fe7ed5c54ef65795d8630a543ae01c113b2499e",
+      "bytes": 36141,
+      "sha256": "2b2ad6aa18cb500dba1e0e436791312c1a8b290276f3d522df80fac3cc61f635"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+      "git_blob": "2dad7d224c1cdf96edecfb6987f2be4513a3d486",
+      "bytes": 12461,
+      "sha256": "38d8a3f763758f6de5f477bf02af6f3879f25c4eb39c26ff52b2e42ee4d01e05"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-contract.md",
+      "git_blob": "6babce5a4346af3c2d890191decb963633e6fbe2",
+      "bytes": 28193,
+      "sha256": "9c6a47210d147f9f25f7bcf38a457c50e63a065e75de7daeebc07b637bd5d4b3"
+    },
+    {
+      "name": "request",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json",
+      "git_blob": "65e2618761f7254c59ed233fc5013529877a32a9",
+      "bytes": 13459,
+      "sha256": "b1f7bc7608c8daa1b36a50e8b6c7bb1c2cad5eb005633b846d9fbe8dac736222"
+    }
+  ],
+  "files": [
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_topic_metadata_census.py",
+      "bytes": 12043,
+      "git_blob": "a1f86cc0d996ef7f9594eb0233ecbf5a09a57d55",
+      "sha256": "d2e83b0f21b7037d0c960e5fb6f7fd2dc0e8b70526d785e63b4f8f5dc37ae4c1"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_admin.py",
+      "bytes": 21636,
+      "git_blob": "93a95036a8a02b9c63caa6821492bf0237c60c8e",
+      "sha256": "101bc22bc8566bb22b789cce81a086b8233ded409df032a113bebfe994120d5a"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_artifacts.py",
+      "bytes": 17705,
+      "git_blob": "31a1088bc59df53b2fe104eb537b083b2a41b140",
+      "sha256": "6a4f8d86c97c1e148acbcbed8ffb2046eef87343769d83b59281294ad8e62f9d"
+    },
+    {
+      "name": "executor",
+      "path": ".github/administrative/visible-larger-run160/run160_executor.py",
+      "bytes": 20542,
+      "git_blob": "7c150ed746bb6bdd605b4a85d5106bdee65ad405",
+      "sha256": "8b6f43b7b02a60b5de503476a1ec5f5011621c2b212d72a1f50633b33456bfe8"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_after_upload.py",
+      "bytes": 17023,
+      "git_blob": "a32b9d06bdd5957d38db83dba2098e903012bf04",
+      "sha256": "5adea65aaea1ae51851691a6fbcca687d58ea757259acf32dfc121a2e8f86318"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-admin-config.json",
+      "bytes": 7850,
+      "git_blob": "1f39b5a4c1a2b605b8740287bf260b2238c135d8",
+      "sha256": "4bd0a932cb0e3b3e0c14eb9fbc4613edb675acedbcb06d7c128eced5754aaa40"
+    },
+    {
+      "name": "inactive",
+      "path": ".github/administrative/visible-larger-run160/run160-launch-INACTIVE.json",
+      "bytes": 1357,
+      "git_blob": "0ca720f95e69f3e0c285f23be71c62ced4da7699",
+      "sha256": "7bfcdf0a28ae323c21b708b67310825625f1e47e6026083374c330ec935de877"
+    },
+    {
+      "name": "workflow",
+      "path": ".github/workflows/visible-larger-run160-continuous-certificate.yml",
+      "bytes": 11546,
+      "git_blob": "6487899a94a21b186b23e6fab2b3cfd5e627d473",
+      "sha256": "b1170de00756019b0324a3151d5daea36acdb6ade25f039b60e86e20657ba8d2"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run160/run160-administration.md",
+      "bytes": 31323,
+      "git_blob": "e010c36e537ea0807f6292e53eeec6796397295b",
+      "sha256": "27c01d6092422f0f6cb1fb9b21aa85d06bc38597d1331bd37b17e5cec1dcb0e0"
+    }
+  ],
+  "administrative_payload_bytes": 141025,
+  "executor_entry": ".github/administrative/visible-larger-run160/run160_executor.py",
+  "workflow": ".github/workflows/visible-larger-run160-continuous-certificate.yml",
+  "control_ref": "visible-larger-run160-control-a2",
+  "inactive_launch_template": ".github/administrative/visible-larger-run160/run160-launch-INACTIVE.json",
+  "scientific_unit": "One invocation of the unchanged original driver, maximum 256 complete box evaluations; actual full raw artifact upload precedes each successor.",
+  "source_validation": "Actual scientific S, administrative/workflow A and original O HEADs plus all twelve complete original/posterior input bytes.",
+  "publication": "Ordinary partial clone/pull/rebase/push; every actual pull immediately checks both READMEs. All other HANDOFF markers are preserved.",
+  "actual_review": "Static text reading only; no scientific execution, import, AST check, numerical preflight or budget reduction.",
+  "completion_claim": false,
+  "original_A1_control_ref_preserved": "visible-larger-run160-control",
+  "original_A1_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "recovery_bootstrap_code_files": [
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_unit3_recovery.py",
+      "bytes": 46917,
+      "git_blob": "3a75b25e0717c94c8c095954b7d0f70268706589",
+      "sha256": "03f7351453be43c7d70b15d1b993876a674fb71860e9c736545abe6f64482bda"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run160-unit3-recovery.yml",
+      "bytes": 3812,
+      "git_blob": "7a448e7522f763062ff003e827415c71a5b1de72",
+      "sha256": "e646cf44cd4353cd000504c04039c5aa74ab55696ea5fe75b367aa3eb394ffd3"
+    }
+  ],
+  "recovery_bootstrap_code_bytes": 50729,
+  "recovery_request_path": ".github/administrative/visible-larger-run160/run160-unit3-recovery-request.json",
+  "recovery_request_binding": "The separate INACTIVE request pins this complete manifest and the complete launcher source. Its whole identity is in the final independent delivery; it is excluded from this manifest's own hash cycle.",
+  "recovery_scope": "Original root 46608349857 / unit2 run46631625352 / raw15484443081 / receipt15484502877. Old A1 stays the true parent owner. Unit3 at new A2 is dispatched once from the actual full current ledger; completed unit2 is never replayed.",
+  "original_A1_manifest": {
+    "path": ".github/administrative/visible-larger-run160/run160-administrative-manifest.json",
+    "bytes": 6429,
+    "git_blob_sha": "5324bd868edae68dd5496d2e145ee9d54f743657",
+    "sha256": "0a875fc666f2751fe314ccfe177717b2c1cfb403bb3e134833dfff30e0e6be0f"
+  },
+  "unchanged_scientific_execution": {
+    "executor_git_blob": "7c150ed746bb6bdd605b4a85d5106bdee65ad405",
+    "workflow_git_blob": "6487899a94a21b186b23e6fab2b3cfd5e627d473",
+    "unit_box_budget": 256,
+    "source_inputs_byte_identical": true
+  }
+}
