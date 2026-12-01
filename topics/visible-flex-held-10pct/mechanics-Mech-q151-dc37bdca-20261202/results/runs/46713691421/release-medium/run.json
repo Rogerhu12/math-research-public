@@ -1,0 +1,29 @@
+{
+  "run_id": "46713691421",
+  "job": "release-medium",
+  "source_sha": "5698e89dfe47e1263895e5d98c57f4ebf5b88e45",
+  "hashes": {
+    "q151-free-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a75.npz": "3351c729f49082a2d2702ec47b374494679a420562c096d6718c79bd7ada8428",
+    "q151-both-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a45.npz": "b27caa930d60349f2b6a4df0bb8271d27791129b047b1ec1ff66faa72c030e18",
+    "q151-one-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a90.5.npz": "09680a20ca2c30f1d0da63042ca54a9e5051ac6a20b17c1f66d3e1176e05bc6a",
+    "q151-one-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-angles15,45,75,90,89.5,90.5.json": "53ba2e8f89e7196707c866b6237470926995fc3a061aa4dc703fa7a8adb59011",
+    "q151-both-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a90.5.npz": "298673778bf6e53cbefc4b59201e25026d26d317f5a067b3518e39276f23007a",
+    "q151-one-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a75.npz": "b114f22382c90d125479437b945d168da08bfca01f64983f1ceef96276c1482e",
+    "q151-one-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a89.5.npz": "514dffa914b602d6d3cb51673d90aae6d318447edbd3716aa52e8cc8e7950fcc",
+    "q151-one-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a45.npz": "42b4818da793c5bdb8ec14374b63d2fdfaad47874acf874dc6c7f1178902f435",
+    "q151-free-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-angles15,45,75,90,89.5,90.5.json": "b8cddcbe16c229020b324211afd3483b10422a7e761b6cd684bfa2516dc1fc14",
+    "q151-free-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a45.npz": "d4526f9e1d2a40ed092e0f30ee351aac2598f0d23a243ce223ed040947f98b6e",
+    "q151-free-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a89.5.npz": "068b48acfd1e0640f0e9879654d4e04ebb74b4ab6469ea978792cb2228055793",
+    "q151-both-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a15.npz": "9192a1810ae06cc8f84a639c9715d5460421eb711736842d8e1bd3caaf2e4174",
+    "q151-free-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a90.npz": "43f8b614b58811b744659a09bdec47d8982a6ed131f2c95dea37e534daee7d96",
+    "q151-free-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a15.npz": "9810d305de90df392bdf50349f783e672b78d2504df59490aaf084d169577622",
+    "q151-one-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a15.npz": "74a6a9579b589da8a219e8a0042978fa2b5394dfdafedcdaded300464888282b",
+    "q151-one-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a90.npz": "c78cc25e79185cdbf8d36e143d442bc8206da62601fc5ef06355c6567965375b",
+    "q151-both-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a89.5.npz": "1de76f4c84bb03ba9c987cea126a4eae05caa668da9054c40f1fe914fde78933",
+    "q151-free-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a90.5.npz": "b736a7bae92d30f702032cd28f8f6e111f10d7df5c2e20ff6e9021920a40ffa9",
+    "q151-both-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-angles15,45,75,90,89.5,90.5.json": "8a72c9e0770fbf524194553ca4302d00e2d8e347b07966f7f054fe898fef473c",
+    "q151-both-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a75.npz": "8520f4638f132aa412fd9aaad95ee670d76a34bc216a1702df64e8063177d18f",
+    "q151-both-medium-s20-u64-k6-m6-w0.05-P1-seed0-ANone-a90.npz": "dfd944442744889b644f22216774680aeb05b25f6e5c0ad853213c4d1ebf1bb6"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
