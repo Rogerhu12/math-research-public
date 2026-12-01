@@ -532,3 +532,5 @@
 - [The genuine negative root subtraction on every original high input](results/R266-propagated-physical-root-subtraction-on-the-complete-old-high-input.md)：原R229旧Ḡ/T1024全右链上，四真Ai列有符号负传播全3073格并R258自然≥101尾；完整−P_FhG真左高<.036665751、raw<.096400503、各mean<.008728361、归一反向低投影<.084446841。
 
 - [The complete physical root subtraction on the changed Cayley high input](results/R312-complete-physical-root-on-the-changed-Cayley-and-97-gauge-input.md)：真实R281新T97/GΓ高输入，以同一Y的一、二原函数收自然尾和四真front，完整−P_FhG高<.022474059、raw<.082245667、各实mean<.028687920、反向低<.072047204。
+
+- [True low-head and full high-output receivers for the same normalizer](results/R315-true-low-head-and-complete-high-output-through-the-same-normalizer.md)：原全Hardy逆真实P96←Q97跨频<.004062474，P96←P96<1.180704；同一post-density误差的正Gram可收低头，高行QBE+QZ与全finite/mean/Θ另完整保留。
