@@ -74,7 +74,7 @@ function row(g,it,isK){
  if(!isK){const q=E.values(V,U,v,u)[i],sign=Math.sign(q.lambda),a=q.x,c=q.y,T=pl(sc(V,a),U,c),t=pl(sc(v,a),u,c);
  add(1,sc(T,2*a*sign),k);add(2,sc(T,2*c*sign),k);
  add(1,sc(t,-2*a*sign*(1+q.lambda)),0);add(2,sc(t,-2*c*sign*(1+q.lambda)),0);
- }else{const sh=shape(y),q=sh.kv[i],a=q.x,c=q.y,sign=Math.sign(q.val),A=lane(y,3),F=lane(y,4),D=lane(y,5);
+ }else{const sh=shape(y),q=sh.kv[i],a=q.x,c=q.y,sign=it.eigenvalue?1:Math.sign(q.val),A=lane(y,3),F=lane(y,4),D=lane(y,5);
  const T=pl(sc(V,a),U,c),acc=pl(pl(sc(A,a*a),F,2*a*c),D,c*c),t=sc(pl(acc,sh.n,-dots(sh.n,acc)),1/sh.area);
  add(1,sc(pl(cross(U,t),T,-2*q.val*a),sign),k);add(2,sc(pl(cross(t,V),T,-2*q.val*c),sign),k);
  add(3,sc(sh.n,sign*a*a),k);add(4,sc(sh.n,sign*2*a*c),k);add(5,sc(sh.n,sign*c*c),k);}
