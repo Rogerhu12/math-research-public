@@ -14,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
+      R262_FOUR_MARK_TEST: 'yes'
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -24,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 453cc1fa6e310877d001429e570f18414ad879de
+          ref: a1cbcee5dec1fa2568e3f679e66bee239576cb11
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -44,7 +45,7 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science"/3f95_r262_corotating_*.py
           node --version
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_d2_complete_run.py" "$RUNNER_TEMP/science/3f95_root_registered_family_spacetime.py" "$RUNNER_TEMP/science/3f95_root_complete_coorientation_contacts.py" "$RUNNER_TEMP/science/3f95_root_complete_spacetime_banded_normal.py" "$RUNNER_TEMP/science/3f95_root_d2_prefix_complete_family.py" "$RUNNER_TEMP/science/3f95_root_material_opposite_chord_witness.py"
-      - name: Enclose every material phase against the actual immutable initial metric
+      - name: Test the four actual R447 marked normals and six identified endpoint chords
         shell: bash
         run: |
           set -euo pipefail
