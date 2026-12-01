@@ -95,6 +95,17 @@ Bounded annulus only. Reproduce with node scripts/3f95_strong_waist_bearing_spac
         "0fcd0958b4c11d310601a8add083087d6c038b90",
         "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
       ]
+    },
+    {
+      "utc": "2026-12-01 21:14:24 UTC",
+      "runner": "46745799320",
+      "private": "fa23ce880a397c6fe65cefebb3d98af2699077e2",
+      "public": "abade07fed9e072f6d299e658959bb66cbfa412b",
+      "README_blobs": [
+        "7995ed481ede27c17bd5bc67b80604612403a328",
+        "0fcd0958b4c11d310601a8add083087d6c038b90",
+        "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      ]
     }
   ],
   "completed_layers": {
@@ -204,6 +215,114 @@ Bounded annulus only. Reproduce with node scripts/3f95_strong_waist_bearing_spac
         "seam_gram_padding": 3.770354557584663e-15,
         "upper_after_exact_glue": 3.4108422383705233e-06,
         "point_after_exact_glue": 1.918804823315329e-06
+      }
+    },
+    "layer-16-negative.json": {
+      "sha256": "89280994fa3be9d60a1666eb67ab884bbc30a1515e1f0fd33b8697c1e395c907",
+      "result": {
+        "stage": "equatorial-bearing-complete-cover",
+        "side": -1,
+        "temporal_degree": 16,
+        "cells": 65,
+        "opts": {
+          "end": 0.64,
+          "startNum": 16,
+          "startDen": 25,
+          "N": 256,
+          "M": 80,
+          "degree": 103,
+          "cells": 65,
+          "sub": 12,
+          "b4": 0.015,
+          "b8": 0,
+          "six": 0
+        },
+        "upper": 1.4396312071519916e-08,
+        "point": 0,
+        "local": 2.518851029005958e-09,
+        "su": [
+          0,
+          0,
+          120,
+          30
+        ],
+        "sl": [
+          0,
+          0,
+          120,
+          30
+        ],
+        "maxround": 4.516855856311965e-09,
+        "maxrem": 4.770005214169619e-10,
+        "mv": 23.498182763419077,
+        "mu": 2.342942040967705,
+        "factor": 2.0543203129896637,
+        "physical_sha": "ed48d7a8020ee7eb9476977d505ebe6d292dbcc4ac2f9c311621618eab7f49d6",
+        "shape_order": "descending v, Chebyshev order, v derivative, Cartesian, real Fourier",
+        "model": {
+          "beta": -0.38830296935414105,
+          "bar": 7.385802011469546,
+          "shooting": -6.25888230132432e-15
+        },
+        "metric": "b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db"
+      }
+    },
+    "layer-16-positive.json": {
+      "sha256": "eb3051b07ef92c4d8ee8f025a66000ce7e836e0280e9adea88be071b1eec8c15",
+      "result": {
+        "stage": "equatorial-bearing-complete-cover",
+        "side": 1,
+        "temporal_degree": 16,
+        "cells": 65,
+        "opts": {
+          "end": 0.64,
+          "startNum": 16,
+          "startDen": 25,
+          "N": 256,
+          "M": 80,
+          "degree": 103,
+          "cells": 65,
+          "sub": 12,
+          "b4": 0.015,
+          "b8": 0,
+          "six": 0
+        },
+        "upper": 1.444317612798279e-08,
+        "point": 0,
+        "local": 2.5416634345387262e-09,
+        "su": [
+          0,
+          0,
+          362,
+          30
+        ],
+        "sl": [
+          0,
+          0,
+          362,
+          30
+        ],
+        "maxround": 4.516855856311908e-09,
+        "maxrem": 4.770005214169619e-10,
+        "mv": 23.49818276341905,
+        "mu": 2.342942045680907,
+        "factor": 2.0543203129896637,
+        "physical_sha": "cc67bf3165f05bcf44013f096662665bb20875267ce6fceae96ac310fb04d75f",
+        "shape_order": "descending v, Chebyshev order, v derivative, Cartesian, real Fourier",
+        "model": {
+          "beta": -0.38830296935414105,
+          "bar": 7.385802011469546,
+          "shooting": -6.25888230132432e-15
+        },
+        "metric": "b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db",
+        "seam": {
+          "component_acceleration": 6.376679067486508e-14,
+          "dv": 2.119019505503209e-15,
+          "du": 2.0146985452322812e-16
+        },
+        "seam_gram_padding": 7.373601968447505e-15,
+        "upper_after_exact_glue": 1.4443183601584759e-08,
+        "point_after_exact_glue": 0
       }
     }
   },
