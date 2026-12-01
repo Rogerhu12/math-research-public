@@ -419,3 +419,12 @@ fixed_metric_cont先前已全文核原五科学源406547：c940902/d6ab083/11760
 terminal_bvp_cont独立逐式核e5d7，根全文核：proper U/G正定向保证b的detO号，M用原三场六jet与已补真正Dw，所有wHess由plane余式唯一给。Gauss必要项detM−Kg detg b²二次三角，half-angle五coeff A+B+D,2C+4E,2A−6D,2C−4E,A−B+D正确，π/恒零/重根/两手性及无根stationary备选完整。Kg/Γ由同一原reference六jet，不能用未等距候选K。
 
 C²两参考同g的必要Gauss用同Gram-Schmidt C¹frame之相同Levi-Civita连续1form，分布外导及弱乘积律、连续曲率密度给逐点一致；经典commutator另限e,s C³和g C²。水平流保plane/一阶约束，framebracket=ω×，e×ω垂直两T且b非零迫ω∥e，Gauss差0才迫ω0。只在真正开状态域或两水平场都相切的光滑Gauss零集可积分；初态一个根绝不保证保持。新点态六迹目标接下一真实C9末档，不重当前父科学。
+
+
+## 2026-12-01 — 整转真5后90试0收、扩展observer仍厚度失败
+
+<!-- reviewed-publication-key: r938-the-actual-ninety-rejected-physical-shear-trials-on-the-retained-rolling-sphere -->
+
+根全文核原61557b及job142833939938；只将首句run/job改可点链接得1ae1dd8c96eaa8cd74451ec0bb18b513377dc8dc，科学字节其余不动。run46700935655/heada8191b0e34f4299c115c91079e5280356d22d6c0，15访90试0新接受、原39maps存，新2713304567092ns，官15522670085/90982B/SHA0553f31aa1bd9b9202b49afa62f813dd3c4cec78761ab84bb49a476ba2b38404。empty新maps SHA4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945。
+
+新observerη.7849501689735018@.781、两λ=.21504983102649824/1.261737057932633；κτ3.3285771180015042@.767，ball3.115546748038922@.748与真短伙伴坐标在note，initial/final相同。旧5κ3.177等属旧观察，不能说0收却shape恶化。初D3/5及原material/image长分数在actual保；没有连续g/reach结论，下一从同body全体P与XYZ继续。
