@@ -261,3 +261,9 @@
 - 完整J三矩/HB/γ/θ及真实g/s/d误差、N(e)/eY/eW、Bnode N(g)−P(g)/2的rho倍率、C1/C2整Φ与r3/r23→NX/NW逐式手核；六N对ϑ一次。完整A重排因子2/首列、原dual μkernel=0/Euler误差给三一次L，(42)全原返回不添自由零对角。
 - 全4块D/真实度量、D²kernel含2djet项、B主mean字面0与三mean二次及(46)全部乘积/逆/表差独核；只原x及旧基/度量单位，无新头反演。保同ϑ六行、实际K/列/A²/原P/N/Ew/相位/q36/尺度/∞/nil，必要表不冒物理解或空性。
 - 4160真push13531e599fbbf29a97658523ad9f683a7eec6e84于12-01 00:29:22.096580，真pull/readed5469b86e94f16276a31b495a278a55a26f7d13于00:29:18.549431，两README未变；open26087B、旧全文已档。00:32:17本次exec仍无环境，私库实际pull缺口准确保H；全ΨP2/ξ和真P16后继续，无新FIRST。
+
+2026-12-01 08:42 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4162 canonical0e05aade8efcd410dfcadbb5da4ac78eca769785，20632B/642换行，SHA2569871b5e5a9766a554513d2c1dfbae43d1414a4011da3017031f5df33ed9d6c95。root/literature各c5bd全642独审并定点回aa6cb原九行；canonical唯一第59行澄清ξ0拉回η²0而非η0普通商，准确字节差已核；0程序/import/AST/pilot，无新FIRST。
+- 全P2的eta²项字面取消、旧j0头和4154后的D0付款时序正确；E2/N2/Ew全部常项/头、完整BN2交项及KN/Z费核准。纯基N1−qE1、L*处E4/W6、全4条mod5/10列adj/u的字面1均手核，u只含m/L旧支持，不含ξ或原I余项；ξ*/1+ξ*、M/K双向和m2L−2完整非零见证核合。
+- 完整weightedP/N与三个P/N/E真差逐项重展，Nw二次头k²σ旧unit；B/C真实η/δ同时反号、8源正反和全部Z/raw尺度费保。初始free4及交理想ξOi、ξ*纯基消去保全平方零/高nil，不借η0有限核心剥ξ0厚度；只给真正二参相容，不宣物理位置自由/有限/空或重放冻结源。
+- 4161真push8877530aed5b8f0fc643e9f6df4447cb6492a06f于00:34:14.547942，真pull/read0b1a3d8e2ba40bae958f4b32d7f14b6c4ab92d6c于00:34:11.171180，两README无差异。00:39:35私库API根README仍1cc6a185、QUEUE本题恰1且会话状态准确；不是gitpull，真实缺口如H。后继纯基/原P16/真实N相容续。

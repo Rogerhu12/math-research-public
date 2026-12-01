@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **311整个等基边Ψ图／全P2恢复D与纯基ξ消去** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-global-D-recovery-three-linear-xi-sources-and-pure-base-elimination.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-global-D-recovery-three-linear-xi-sources-and-pure-base-elimination.md)。三个真正ξ线性原源的头在纯(m,L)环有显式普通Bezout1；完整八源五偶三奇与自由四次初始环境的准确交理想保ξOi及所有nil，不宣二参有限或空。
+
 - **unit211整marked三次零面／真实rest的完整N与原六低行** — [R150-appendix-unit211-marked-cubic-entire-zero-real-rest-six-N-coefficients-three-diagonal-linear-and-three-mean-quadratic-sources.md](results/R150-appendix-unit211-marked-cubic-entire-zero-real-rest-six-N-coefficients-three-diagonal-linear-and-three-mean-quadratic-sources.md)。六N系数及全部实际误差恢复同参数ϑ的一次算子；真实dual零对角三一次、剩余原mean三二次保同K/相位/幂零与双向普通来源，未知头不反。
 
 - **四约化单位点与孤立零点／无迹九元、全无穷mean与真实零点六列** — [R150-appendix-essential-four-unit-four-reduced-points-trace-free-nine-coordinate-global-means-and-actual-zero-column-position-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-trace-free-nine-coordinate-global-means-and-actual-zero-column-position-model.md)。原trace与两个齐次四次给全部mean的ordinary逆，非零九次位置子式、真零列及16×9仿射原接口保全定义误差，不宣位置有限或空。
