@@ -25,3 +25,5 @@
 已证明：原Gaussian ordinary companion G∞的Up特征u=α^-1、θG∞=f−αVpf。Coleman全W1、Katz同一整补格与xY=r约化范数、真noncanonical quotient height t/p给M(t)≤1+M(t/p)≤p/(p−1)，故v(Bj)≥jp/(p+1)−p/(p−1)。模p^a只需A^J分母，J=floor((p+1)/p·(a+1/(p−1)))；a≤p−2时J=a，总极度≤4(p−1)J，独立q/Hall/标记。BP给真(φ−pu)W=−uΣwR_pa modp^a且左算子整可逆；不能由q−1大于极度推指定trace非零。 [完整证明](results/R1082-a-linear-pole-bound-at-every-precision-for-the-original-gaussian-weight-zero-digit.md)。
 
 已证明：固定原度p父点excess w<e/2，任a≥2选真p^a∥t+1；全nt/Hall和固定旧整operators给Cp×Cp^a上W。至少e−w条高方向B_c在真top norm-kernel有π阶≤p^(a−1)(w+1)：完整pW=N_uW+ΣB_c，删所有低枝后除旧X，余low项由整等式真整，其t归约阶≤p^(a−1)，左顶实有p^a阶矛盾。旧浅惯性在长度≤p^(a−1)虽系数trivial，真Kummer仍整个transverse，split A[p]中x^(el−h)真实除点给Frob=0及2h维。 [完整证明](results/R1082-arbitrarily-deep-faithful-mixed-hall-points-with-all-shallow-marks-retained.md)。
+
+已证明：同一真深t的全部高C_c，其A_c[π^l]（l=p^(a−1)）有同一pure-t系数但保所有旧transverse局部条件；研究p处真整normal basis反映finite。完整F_h=(u−1)π^{l(e−1)−ρ−l−lh}(s−1)^h杀low，pF_hW全矩经同一split coordinate及其t_0 translates的注入读者给Σd^h b_(1/d)=0。故b_(1/d)=Σ_(i=1)^(1+ceil(ρ/l))d^i v_i于整段长度l同一Selmer；次数≤w+2且至少一残类非零，不声称残类独立或跨t无限提升。 [完整证明](results/R1082-the-bounded-degree-polynomial-of-long-selmer-classes-on-the-deep-hall-branches.md)。
