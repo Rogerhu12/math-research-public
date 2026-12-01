@@ -73,3 +73,9 @@
 原生产者完整69185B note记录科学全256步、自然exit0和91372B完整final身份。末fixed-g细化误差约.08233，九阶段零接受，原预算成功执行不等于求解成功。官方实际artifact15444643626已上传；第7行政发布仍in_progress，不伪造其终态。完整原始输出不退、不换输入或减少预算。
 
 本条公共Actions真实CLI pull于2026-12-01T02:55:11.062564+00:00至acc8d28300bfdbd0dd496046bba52eb98584ebaa后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1241 — Astra-larger-e4e2a2bf-20261126
+
+完整12423B证明全三Fourier行、真正世界平面口、退化m重圆与非退化全ODE圆柱唯一性；λ以不除V形式保留所有奇异例外。根README所需$和$$定界符已统一，无数学删改。只排限定单谐波，不排一般闭帽或全题。
+
+本条公共Actions真实CLI pull于2026-12-01T02:55:15.533462+00:00至64b81322c118c06666751dae3bf31a080fe72531后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

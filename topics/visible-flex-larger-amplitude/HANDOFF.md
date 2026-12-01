@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T02:55:11.062564+00:00在公共Actions临时partial sparse clone真实git pull --rebase至acc8d28300bfdbd0dd496046bba52eb98584ebaa；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T02:55:15.533462+00:00在公共Actions临时partial sparse clone真实git pull --rebase至64b81322c118c06666751dae3bf31a080fe72531；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -53,3 +53,5 @@ root于2026-12-01T02:55:11.062564+00:00在公共Actions临时partial sparse clon
 - **R1238。** 全局旋转g/两真极的C²整球，真实II若统一有限角谱则轴对称；最高谐波单调量证毕。精确同极角有限F亦排；不排有限参数近似。继续无限谱真实宏幅返回。
 
 - **R1239–40。** 真非平全宽宏腰已构造，flat参考整两口一阶仅∫h一个方向。R1240以实际非平加速度/可闭中圈证明固定材料q的(C,M)返回无限秩及任意有限测量局部submersion；完整返回紧，未证onto/帽迹可达。比较D<3.70/reach>.400/δmat>.810/δE>0，两帽共同g仍继续。
+
+- **R1241。** 正支持单角谐波径势在严格非零IIqq的flat seam必平面；非零谐波单嵌入口只续常柱，quarter中腰在|r′|<m有转向障碍。V=0/支持零/多谐波例外保留，继续无限q帽。

@@ -49,3 +49,5 @@
 - [R1239](R1239-a-nonflat-full-width-return-on-the-macroscopic-ellipse-band-and-the-exact-rank-of-its-two-rim-derivative.md)：真实非平全宽宏腰、完整两口返回及flat参考的精确秩一。
 
 - [R1240](R1240-infinite-rank-of-the-physical-two-rim-derivative-on-a-nonflat-macroscopic-band.md)：真实非平宏腰的全两口无限秩与有限测量submersion；不供帽迹可达或全空间onto。
+
+- [R1241](R1241-one-harmonic-radial-potential-forces-a-planar-flat-rim-and-cylindrical-continuation.md)：正支持单谐波径势的严格flat seam障碍与受限中腰转向。
