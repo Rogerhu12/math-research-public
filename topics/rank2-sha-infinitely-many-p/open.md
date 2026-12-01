@@ -4,6 +4,10 @@
 
 [此前完整 open 逐字归档](notes/OPEN-before-fixed-original-tame-source-20261130.md)，含全部旧门、公式、未闭分支与更早归档链；归档不代表其中问题已解决。当前状态见 [HANDOFF](HANDOFF.md)、[新增结论](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。以下只压缩接续入口，不更改任何原证明或否定结论。
 
+## 原超奇异低阶候选已排除
+
+已证明：原 E137 的完整混合函数 K 对所有充分大 p≡3 mod4 满足 [z^p]K≡[z^(2p−1)]K≡0 modp。先前单Fricke、全二步树角、P¹留数和绕行首p商中等价的低阶单位判据，均不能在充分大惰素数给出所需实例；旧文的条件比较公式保留，非零频率问题由此消去，主目标并未完成。证明来自每一极小global列的实际finite local row与完整Coleman Γ作用，见[全低系数消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。新的原整读数是 R_p=[z^(2p)]K2+2Bp[z^p]K；Bp估价−1，必须保Kp/p，bad维至少4迫R_p≡0，rank2下未自动消失。继续原全标记的更高读数及真实双Γ方向，不把辅助单位或抽象det当非零。
+
 ## 一、E137：固定 K 上原完整二阶矩
 
 固定 $E_{137}:y^2=x^3-137^2x$ 的秩至少二已证。D4 路线的研究素数满足原 N1，特别 $p\equiv627\bmod137^e$，所以 $(137/p)=-1$；下节 proper 路线要求 $(137/p)=+1$，两条不相交，不能混用。
@@ -140,3 +144,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：从同一原全Robert高斯角的固定F=(rH−uJ/2)/P读a_(p−3)/4≡[z^p]K。原primitiveW的邻项必有p分母，不能直接套整性判据；固定L,c mod4L，对S与V=∫ρ0/z按µ4L角逐对shuffle，选较晚遇p分母者放内积分，构成不随p的W^[L,c]。j_a+j_b=4L+1使内primitive直到>(2L)p整；真P及1/P在任固定Cp范围的潜在4j+1分母由binomial进位消去。shuffle差在第p项为p乘整系数，故原a_m=0 modp iff该固定germ到2Lp全部Taylor系数p整。增加L确换germ，尚未用此推出频率或p-curvature结论。 [完整证明](results/R1082-integral-taylor-blocks-for-a-fixed-primitive-on-each-supersingular-ray.md)。
 
 已证明：原两变量global unit在专门化前等极小矩阵全部最大子式乘同一Λ单位，故全Coleman两分支∈m^(d−1)；modp每个γ−1至少升N=p²−1，bad d≥4迫a_(2p²−1)、a_(p+2N)零。原单极Z给C(Z²η)=a^(2/p)b2ω+λω（O处全pole由parity付），LT全二元群律与µN使H=(w−Z)^(1/p)=−a^(1/p)(ζ−Bp z^p)+b z^p至2p−1，缺边项再由i符号消。由真C(wη),C(w²η)回原完整K和K2=b2−2ζb1+ζ²b0，得bad⇒[z^(2p−1)]K=0、R_p=[z^(2p)]K2+2Bp[z^p]K=0 modp；R_p整，Bp一次p分母不能丢。固定K2系数给原mixed L(barψ^(k+3),k+1)连全period/137/平滑。 [完整证明](results/R1082-two-further-mixed-critical-values-from-the-full-supersingular-coleman-series.md)。
+
+已证明：对原E137全部充分大惰p，两原mixed低系数[z^p]K与[z^(2p−1)]K均恒0 modp。原global极小D尺寸(G−1)×G、闭点H¹=k^G，经唯一真正finite row切为usual维d，故G=d或d+1。G=d时每一local列首a_p及共轭a1零，G=d+1多一m因子；真Γ pullback每次升N并杀常数，Cartier²给ω列a_q=a1，推出a_(p+sN)=0(s<d)、a_(1+sN)=0(s<d+1)。已证rank2使两旧低候选普遍消失，原char0公式/全角比较仍成立但其unit路线无大p实例。bad的下一整R_p涉及K2与Bp Kp，Bp有一次分母，保Kp/p而未自动被rank2杀；主门继续。 [完整证明](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。
