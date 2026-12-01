@@ -69,6 +69,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R935 H88能量/角速附录](results/R935-a-non-even-projective-meridian-with-the-same-jacobi-calibration.md)：U对H¹₀ Dirichlet能量精确酉，势项配对同转移；旧even能量逆只授其共轭sector，新odd另做Dirichlet计数。显式ζ多项式ω及Klein/affine运输给全材正常6jet，二阶角加速度同时返回两个真实切式余项，非把浮Jacobi当exact。
 
+- [R935 H88整中面](results/R935-diameter-and-rolling-balls-of-the-entire-projective-elliptic-middle.md)：新P(z)有理profile，D²为两真实高度和长横轴对跖的二维最大。原始法分子S2δ²−h给Babs≤2/N max{1/A,|S2−x0|/(Ax0+C)}，所有方位/交换原序/曲率极限一并涵盖。有向差商无δ或极点半径逆；完整覆盖即使未达阈值也给真界，不能转授加载F0。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -528,3 +528,14 @@ Packet用C R^-1 SVD得≤9维cross空间与H正交余核，核内B半正定精�
 e7e860b8f825db8738b54608ed396a8f4f1d8006保0b1719全文，仅新增Dirichlet energy和pole-regular rotation段。由(Uf)''=Vf''与∫Uf Vg=∫fg，分部积和H¹₀稠密给精确能量酉；势项同转移故energy inverse常数转移，未误授pointwise C²/解析Banach范数。原even谱不覆盖新oddforcing，新增odd equator Dirichlet初值(0,1)与whole-ground有向Sturm count，先验正ground括号复用，旧谱不重付。
 
 首ω复坐标的ζ⁴/barζ²/Imζ³表达在两极无S逆，仅R>0。Klein transport根据实际t=V−ω×X，ω_h'=(ω_h+αez×t_h)/sqrt(1−α²)、ω_z'=ω_z；正affine后Lω'/detL。真second场余项D_i=2dW2(e_i)−ω×(ω×Ei)通过两切列欧氏投影求v，两个未闭残差必须报告。root逐式核对完整paper与ae6935六迹源，不把首阶真实性或二阶兼容性从形式身份直接授给二进制拟合。
+
+
+## 2026-12-01 — 非中心对称椭圆中面的两高度整直径与全方位双侧法球
+
+<!-- reviewed-publication-key: r935-two-height-diameter-and-ordered-normal-balls-for-the-new-elliptic-middle -->
+
+36487d3cfb75508c6d2dc68a13f5b601deb52952全文及实际4077B有向源码a17d223e逐式核。P=(1−z²)[b+(1−b)((z+α)/(1+αz))²]，A/B为两横轴平方min/max，C竖轴平方；最大水平弦(√Pz+√Pw)由长轴对跖真实取到，故D公式是精确两高度极值，不是旧中心对称2max|X|。
+
+真实外法未归一化为(2u1/a,2u2/bh,−P'/c)，dot弦为P(w)−P(z)−P'(z)δ−h。除真实弦平方后x=h/δ²≥x0；分式(S2−x)/(Ax+C)单调，半线绝对值只需端x0与∞两值，δ0不同方位与极点弦分别包含。矩形覆盖含两原序、两号及所有方向曲率极限。U=PV的两正规差商公式直接展开核过，无δ逆或极点0/0。
+
+任完整finite partition均给whole reach lower及whole D upper，结合此前Klein×affine粗界只取更好者。运行仅已选唯一middle后付一次14501胞；不先证middle才允许加载计算。此为新静态中面结论，加载初端D与全时Gram/reach必须按各自实际位置另读。
