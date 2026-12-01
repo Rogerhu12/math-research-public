@@ -508,3 +508,14 @@ C¹时间取值C²空间由统一线性空间平滑及时间平滑合法把已�
 Packet用C R^-1 SVD得≤9维cross空间与H正交余核，核内B半正定精确secular目标增量以logdelta读，top hardcase两向号都保，浮SVD阈值及实际cross漂移/两手性增量差报告。三个真包的cross0/.55/1实际他父及.2收缩为有限外部菜单，未称全外优化。完整H由真3Gram、II含−2κδg、原有序短弦及全部协Hess正代价形成；XYZ按scalar-column×3一致。
 
 恢复官15488927599/SHA6c4ceffe…与原七实父完整层；FullWeights(四axis,1.6,3,3)在物理0硬零；有图体另以同source.mp重读物理/材料，不混世界。三网61×89/83×127/111×163及新实时间，8序符球、两端注册及按相同标记权的material lower读取；sampleD明确非连续上界。WF345min、science独占checkpoint与原费分别记，尚待真实运行无资格声明。
+
+
+## 2026-12-01 — 两真实Fermi父的八个独立正标度、相位和法场到完整XYZ的续解
+
+<!-- reviewed-publication-key: r940b-actual-fermi-parents-through-normal-phase-and-positive-integrating-factors -->
+
+最终9件7d9e7ad4e7a0d7421050903b47ca9dac9ac66600由terminal_bvp_cont逐份独立读完并确认，输入两官父层级/全空间重建/独占科学记录均保。WF15488504518/SHA62765c2…是真Fermi run46645098814，内部原source=46629491813只表示其原祖父收据；read恢复具体operations和global coefficients，不混层。
+
+两个donor polar分别失败处理，frac0/1各为单体；八提议族分别try，无先过单族才允许另一族的门。额外Hamiltonian各时拟合失败仅舍该族。rho=4detDu/(1+|u|²)²为拟合球图的有号面积，原真dn有号密度及fit差另报；RK4/复步材料导同一归一化四元数，未把拟合rho等同原K证明。正标度、free phase、known conformal 6jet分别对真实位置读残差。
+
+最后q使用同一完整时间FullWeights全XYZ，一阶双切导/三协Hess同权LS，三独立网、8序符真实球、双O3全重新读。固定g/初位置保留，大实体非合格；无finite residual替代全材/全时证，源码推送后才计新运行。

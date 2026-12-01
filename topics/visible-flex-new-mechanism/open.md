@@ -65,6 +65,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - B1 [真材料包最小空间代价](scripts/r940b_continue_the_transverse_meridian_states_by_full_packet_motion_in_the_shared_spatial_cost.py)：接15488927599真实稳/大及各原父，九行cross约束的H正交核完整secular/hardcase；自由cross有限菜单只作提议。两cap、全材包、两手性权都按同新权重重读原稳实体，三网全六迹与8真球复核，原F0/g不动。
 
+- B0 [真Fermi父到正标度/自由相位/法场](scripts/r940b_continue_the_measured_osculating_cylinder_sphere_through_conformal_normal_rotation_and_spatial_position.py)：接15488504518两真实父，8族独立失败继续；Hamiltonian使用拟合球图自己的有号面积，原K和差另报。每族以同一全时全球FullWeights复原全六迹，固定原F0/g，两材世界/三网/8球/两O3重读。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
