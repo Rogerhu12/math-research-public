@@ -134,7 +134,7 @@ root于2026-12-01T13:07:27.952129+00:00在公共Actions临时partial sparse clon
 
 - **R1271。** 163全横圈六基/90moment精消，余u用Arb全覆盖；仅两实际嵌入的绝对体积区间分离才给δE>0。未跑或有实际体积结论。[证明](results/R1271-exact-transverse-integration-of-the-volume-of-the-frozen-run163-cartesian-word.md)。
 
-<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 105da3401d1d0d3250f6fa8127f398a9173ea274
+<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 85c57c8858e9a0634dbe9a2c8ae8a3391c1bf08e
 
 - **专用ref纠正。** 159control跨main快进误触十三push；真cleanup46643827144已七pending取消、六已终态不动，全13现终态，未碰原main/正式dispatch。后续新建独立control，旧A1不快进。[实际完整回执](notes/2026-12-01-run159-control-unintended-pushes-and-actual-undo.md)。
 
