@@ -1,0 +1,14 @@
+{
+  "session": "Mech-q151-dc37bdca-20261202",
+  "stage": "engineering-summary-v2",
+  "source_runs": [
+    46709564962,
+    46713691421,
+    46715502967,
+    46718637047,
+    46720253136
+  ],
+  "summary_source_blob": "56ca111976c425e88b51e38609da05bc8244b8aa",
+  "summary_workflow_blob": "0cc0ca5a361304890dbd25221bb8e496c07abe70",
+  "note": "Recompute small engineering tables from published SHA-checked input receipts; no geometry arrays are included."
+}
