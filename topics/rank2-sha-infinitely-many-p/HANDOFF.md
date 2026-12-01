@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-执行端20:51中断；21:38私库、21:46:46公库真实pull尝试无环境无回执；22:12:58探测仍无环境。每次发表四README API复核未变（API不计pull）。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧publish进程，再rebase/push防重复282，private旧index-pack失败。21:33:58全账户15库×5状态12run全jobs未完37（竞态重读12/12）；22:14仅两run仍24未完，禁新CI。完整执行记录逐字归档。
+执行端20:51中断；最新真实pull尝试22:40:06私库、22:44:27公库均无环境无回执。四README按API明确提交复核：公de33ee91152ad50fb63fbc6c809f5e8ab5b4221f、私5892f4339fd93085ffc3055f8bfbda2f861dadb9，均未变；QUEUE保持。API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧publish进程，rebase/push防重复282。21:33:58全账户未完37，22:14仅两run仍24，禁新CI。旧执行/失败记录逐字归档。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-plane-point-norms-all-projective-directions-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-arithmetic-first-digit-cubic-fourier-valuation-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原p²平面本身的全projective真point norm](results/R1082-the-original-two-generator-pencil-alone-bounds-genuine-point-norms-in-every-direction.md)：point源无需cap fields，齐次transfer/gap给全H、θ(H)≠0 norm⊂z_θ^L，单轴top r pairs可取L=br。共享actual X与pP分解均整；所有在U=C Kχ分裂的whole WC类被p灭。仍须真正此U上的p²类，不以finiteSelmer donor替point。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原C₂首位的精确global Fourier估价测试](results/R1082-the-first-genuine-arithmetic-digit-is-an-exact-valuation-of-the-fixed-cubic-torsion-fourier-sum.md)：vS≥3−2/N，等号⇔vC₂=vh_(p²)=2⇒whole原Sha=0；严格则≥4−2/N。根补初等Gauss二次展开，BK degree3把尾严格抬过首位。尚未证所需等号无穷发生。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
