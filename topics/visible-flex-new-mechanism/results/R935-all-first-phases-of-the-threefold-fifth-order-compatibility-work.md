@@ -1,0 +1,28 @@
+# All first phases of the threefold fifth-order compatibility work
+
+Use the [circular threefold meridian and its elliptic horizontal transform](R935-elliptic-horizontal-sections-and-the-threefold-cubic-of-a-closed-material.md), including the [new radial-profile family](R935-a-two-parameter-family-of-thick-elliptic-materials-with-fourth-order-threefold-bending.md) wherever its stated inverses persist. Fix the circular meridian, the elliptic tensor $P=\operatorname{diag}(\sigma+q,\sigma-q,1)$ and one set of radial inverse operators. Parameterize the real two-dimensional fundamental first-velocity space by $w=re^{i\alpha}$, normalized so an azimuthal rotation by $\theta$ changes $w$ by $e^{3i\theta}$. Represent the pair of real fifth-order stress contractions by the same complex representation, with the perpendicular work measured in the positive quarter-phase direction. Rotation of the physical frame, the material azimuth and the horizontal tensor is understood simultaneously.
+
+Use common linear meridian inverses on the range, the same on the sine and cosine copies of each positive weight. The complement of a fundamental kernel, the rigid kernel, and the choice of load and phase are fixed equivariantly: the first harmonic pairing of each freely chosen higher-order field is set to zero, including its quarter component, and the zero-mode rigid motion is removed by a reflection- and rotation-equivariant condition. At a fixed body these choices can also be made for a finite linear projection in a fixed basis. Solving separately at each phase with new weights, rank cutoff subspaces, or independent choices of the free homogeneous fields need not give this equivariant map. In a true fourth-order family the earlier range conditions must hold. The [fourth-order whole-sphere construction](R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md) gives that hypothesis for each first phase at its exact compatible parameter. The following is a statement about the fifth work of this one construction and gauge.
+
+The order-$j$ fields are homogeneous of degree $j$ in the two real components of $w$ and degree $j-1$ in $P$. This follows by induction from the fixed linear inverses and the forcing $-\sum_{i=1}^{j-1}dU_i^\top P\,dU_{j-i}$. Linear stress projection on the order-five forcing preserves these degrees. Write the horizontal traceless part of a general $P$ as a complex number of spin two. Its two components and the two fundamentals have the weights $+2,-2$ and $+3,-3$ under azimuthal rotations. Trace and vertical parts have weight zero. Five velocity factors supply net weight $3j$ with $j=-5,-3,-1,1,3,5$. Four tensor factors supply weight $2h$ with $|h|\le4$. At output weight three only $3j+2h=3$ is allowed, so the only pairs are $(1,0),(3,-3),(-1,3)$. The five-velocity monomials for these three pairs are respectively $|w|^4w,\ |w|^2w^3,\ |w|^4\bar w$. In the last two cases there must be three traceless factors of the same sign and one weight-zero tensor factor. For the real diagonal tensor, reflection of the azimuth conjugates both the input and the output. Each of the three coefficients is therefore real. Denote them by $A,B,C$ with $B,C$ including their factors of $q^3$. For $r=1$ the complete two-component formula is
+$$
+e^{-i\alpha}\mathcal W_5(e^{i\alpha})
+ = A+B e^{2i\alpha}+C e^{-2i\alpha}
+ = A+(B+C)\cos2\alpha+i(B-C)\sin2\alpha .
+$$
+A different normalization of the perpendicular stress only requires using its corresponding transformed basis consistently. The original work scales by $r^5$ for a general first amplitude.
+
+Let $W_0$ and $W_{\pi/2}$ be the signed parallel contractions at the two reflection axes, using their own co-rotated first-velocity frames. Reflection gives zero perpendicular work on each. Thus $A=(W_0+W_{\pi/2})/2$, $S=B+C=(W_0-W_{\pi/2})/2$ and
+$$
+\operatorname{Re}(e^{-i\alpha}\mathcal W_5)
+ =W_0\cos^2\alpha+W_{\pi/2}\sin^2\alpha.
+$$
+If both true contractions have the same strict sign, the entire phase circle is separated from zero by at least $\min(|W_0|,|W_{\pi/2}|)$. One can make this conclusion from two true directed intervals with that sign. If $B-C\ne0$, the only possible zeros are at the reflection axes modulo $\pi$. If $B=C$, zeros are exactly the angles $A+S\cos2\alpha=0$, including the all-zero constant case. These criteria include $q=0$.
+
+For actual computation one perpendicular contraction at $\alpha=\pi/4$ yields $D=B-C$. Then the minimum squared work over *all* unit first phases equals
+$$
+\min_{-1\le x\le1}\{A^2+D^2+2ASx+(S^2-D^2)x^2\}.
+$$
+When $S^2>D^2$ include $x=-AS/(S^2-D^2)$ if it lies inside the interval; otherwise the endpoints suffice. This gives a conditional certificate when the three work inputs are enclosed continuously on the actual fixed metric. A numerical least-squares fifth coefficient or a return from an independently tuned gauge supplies its own numerical observations.
+
+For a general phase the meridian solver needs both quadratures. In cylindrical components the aligned copy is $(f\cos kp,q_k\sin kp,h\cos kp)$ and its positive quarter copy is $(f\sin kp,-q_k\cos kp,h\sin kp)$. The same normalized radial operator acts on both. At weight zero a mixed forcing $D_0$ requires a true azimuthal displacement $q_0$ with $(q_0/\rho)'=D_0/\rho^2$; a normalization at the equator removes the rigid axial rotation. This extra field is part of the one spatial position whose Gram and full two-jet are evaluated. The two measured works on the binary projection in [the original selection](R935-the-eighth-degree-selection-equation-on-the-elliptic-cubic-curve.md) do not supply a directed fifth-order obstruction for its continuum counterpart.

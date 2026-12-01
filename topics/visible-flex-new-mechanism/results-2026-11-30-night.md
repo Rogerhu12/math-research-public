@@ -380,3 +380,5 @@
 - R940C [17场真实保存态及未完材料规则](notes/2026-12-01-r940c-seventeen-position-fields-at-the-255-minute-checkpoint.md)：原档/实际费用和明确未测集合保留。
 
 - R935 H78 [新静态轮廓的开放二维四阶族](results/R935-a-two-parameter-family-of-thick-elliptic-materials-with-fourth-order-threefold-bending.md)：完整证明与四个新输入的实际后继。
+
+- R935 H79 [整个首相圆的第五工作定理](results/R935-all-first-phases-of-the-threefold-fifth-order-compatibility-work.md)：三权、两轴严格同号间隙及一斜相恢复全圆。
