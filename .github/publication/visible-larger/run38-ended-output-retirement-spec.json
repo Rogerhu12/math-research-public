@@ -1,0 +1,656 @@
+{
+  "schema": "completed-reproducible-scientific-outputs-root15-retirement-v1",
+  "classification": "Run38 original complete physical Killing/Haar search; naturally ended reproducible numerical observation output under root README15",
+  "authority": {
+    "repository": "Rogerhu12/math-research-public",
+    "root_readme": {
+      "path": "README.md",
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+      "clause": 15
+    },
+    "topic_readme": {
+      "path": "topics/visible-flex-larger-amplitude/README.md",
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "rule_scope": "Complete unchanged source, full parameters, analytical inputs, actual terminal run and full output identity qualify ordinary retirement. New numerical replay is not an admission condition."
+  },
+  "basis": {
+    "main": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+    "root_tree": "581b78d897c834bfbe48879c709d512f6576b117"
+  },
+  "delete_entries": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run38-bent-disk-killing-46145189191-1.json",
+      "expected_bytes": 46871,
+      "expected_git_blob_sha": "ab9d019ff918b5270a22b29249ff4c7148c27117",
+      "expected_sha256": "450e2165334e43752bd01cfb58d5b8187f6d2b2844b414630747e708b11fba9b"
+    }
+  ],
+  "ordinary_cli_files": [
+    {
+      "role": "complete Run38 generation and whole historical report manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "bytes": 17711,
+      "sha256": "d6eba67ed50fb053210d4c764fb5661120e98fa0b49920717a16585a16043d93",
+      "git_blob_sha": "7467335564d1dc0127eedec192605263db903612"
+    },
+    {
+      "role": "whole exact historical Run38 report reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run38_completed_output.py",
+      "name": "restore_run38_completed_output.py",
+      "bytes": 3347,
+      "sha256": "0536cd21532ee88364782278d75dd14c4f6240489051f1c118eaa68a83c3e8c7",
+      "git_blob_sha": "9b1d23e40153855f467875836ecb47415b143c5b"
+    },
+    {
+      "role": "complete Run38 ended-output qualification and recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-retirement.md",
+      "name": "2026-12-01-run38-completed-reproducible-output-retirement.md",
+      "bytes": 10654,
+      "sha256": "4d8bb926090e1b76879fbb0be624667ff0281e6fdb80f4a39ca44fba1abdd436",
+      "git_blob_sha": "2633c2b7b3a5853eec0f364fde00f7416108c3d5"
+    }
+  ],
+  "complete_source_closure": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing.py",
+      "role": "scientific_inputs/script: Run38 complete independent physical-Killing constrained search",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 22050,
+        "git_blob_sha": "d3b8055dfc579c5af75cdebf7b5f387a39b6d8c4",
+        "sha256": "963dc71f97d70c0a5bf80ad33da22a1ea4e3600347c8e26c2023772a111b6f6e"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 22050,
+        "git_blob_sha": "d3b8055dfc579c5af75cdebf7b5f387a39b6d8c4",
+        "sha256": "963dc71f97d70c0a5bf80ad33da22a1ea4e3600347c8e26c2023772a111b6f6e"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/bent-disk-killing-design-v1.json",
+      "role": "scientific_inputs/parameters: Run38 complete Killing physical, vector, sampling and fixed-target scientific parameters",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 6379,
+        "git_blob_sha": "941e52186d2c5880e2a7238b86c407d7340fed67",
+        "sha256": "49d65de32d08824e6721f8a9163fb13c209118b483645b668520da9baa8af087"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 6379,
+        "git_blob_sha": "941e52186d2c5880e2a7238b86c407d7340fed67",
+        "sha256": "49d65de32d08824e6721f8a9163fb13c209118b483645b668520da9baa8af087"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing_fields.py",
+      "role": "scientific_inputs/current_fields: Run38 intrinsic Killing and physical position six-field evaluation",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 10779,
+        "git_blob_sha": "b66bae3ab3aace5e990c858c630bd9c0d1a993e2",
+        "sha256": "cddef04056578a3e2b14f4506c3484b8ed0ee9e0de98757a0572617924805469"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 10779,
+        "git_blob_sha": "b66bae3ab3aace5e990c858c630bd9c0d1a993e2",
+        "sha256": "cddef04056578a3e2b14f4506c3484b8ed0ee9e0de98757a0572617924805469"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing_target.py",
+      "role": "scientific_inputs/current_target: Run38 working periodic action and frozen Haar metric",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 4055,
+        "git_blob_sha": "3fdd92c129db20f41376dab916a4e6dbb9607164",
+        "sha256": "030b617ad9fa9d5e8ec626dd9732fc751eb2670935867294f882a3c27c2cf2f2"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 4055,
+        "git_blob_sha": "3fdd92c129db20f41376dab916a4e6dbb9607164",
+        "sha256": "030b617ad9fa9d5e8ec626dd9732fc751eb2670935867294f882a3c27c2cf2f2"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py",
+      "role": "scientific_inputs/jet_source: complete R742 tilted seed analytic two-position-jets six-field provider",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 9706,
+        "git_blob_sha": "eacaa69d88eae15963aee90d948391abfb9c745a",
+        "sha256": "5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 9706,
+        "git_blob_sha": "eacaa69d88eae15963aee90d948391abfb9c745a",
+        "sha256": "5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r740_rolled_disk_seed.py",
+      "role": "scientific_inputs/r740_dependency: complete R740 geometric source for the elliptic starts",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 10834,
+        "git_blob_sha": "72ef28649a33d115ef9a646a581f61dc3f3ddece",
+        "sha256": "b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 10834,
+        "git_blob_sha": "72ef28649a33d115ef9a646a581f61dc3f3ddece",
+        "sha256": "b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_shoulder.py",
+      "role": "scientific_inputs/old_shoulder: complete Run36 scientific script",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 26446,
+        "git_blob_sha": "f82379725c30442dd0f1a1a490ffe4cf0d166cca",
+        "sha256": "f77b38db6b58367c72463e4c6ed0234e7db7b1e61095f754792238eb34fa3c8e"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 26446,
+        "git_blob_sha": "f82379725c30442dd0f1a1a490ffe4cf0d166cca",
+        "sha256": "f77b38db6b58367c72463e4c6ed0234e7db7b1e61095f754792238eb34fa3c8e"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_arclength.py",
+      "role": "scientific_inputs/old_arclength: Run37 complete arclength continued bent-disk and shoulder scientific program",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 22241,
+        "git_blob_sha": "bcbeebda8cffcdd4e3ed9d3ad66d2c17af0de556",
+        "sha256": "ee7793190ab74956e9df346b7c02e79386ef94c07db997279a7e76158fa0e3a6"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 22241,
+        "git_blob_sha": "bcbeebda8cffcdd4e3ed9d3ad66d2c17af0de556",
+        "sha256": "ee7793190ab74956e9df346b7c02e79386ef94c07db997279a7e76158fa0e3a6"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_bent_disk_search.py",
+      "role": "control_only/supervisor: complete public runner for a directly evaluated immutable bent disk field and its physical outputs",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 14863,
+        "git_blob_sha": "c47dde7a91a32216afdb5f41ef2952fa3cb4b22c",
+        "sha256": "72e7af7195e1087fa96f3a93b6f1963e60ae8d1ee13d4036f647673f8c25b450"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 14863,
+        "git_blob_sha": "c47dde7a91a32216afdb5f41ef2952fa3cb4b22c",
+        "sha256": "72e7af7195e1087fa96f3a93b6f1963e60ae8d1ee13d4036f647673f8c25b450"
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-run38-bent-disk-killing.yml",
+      "role": "control_only/workflow: independent public full finite-amplitude Killing workflow",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 3243,
+        "git_blob_sha": "1e4e83bb485b65036a5ccab9d2d79b7507875690",
+        "sha256": "e28beec77f44d3f0db79409c190e19e21c10b929d54139c2a9c1aa8e31c92dfd"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 3243,
+        "git_blob_sha": "1e4e83bb485b65036a5ccab9d2d79b7507875690",
+        "sha256": "e28beec77f44d3f0db79409c190e19e21c10b929d54139c2a9c1aa8e31c92dfd"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+      "role": "control_only/original_public_git_helpers/0: original public remote topic tree size, README differences and git primitives",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 10589,
+        "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+        "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 10589,
+        "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+        "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+      "role": "control_only/original_public_git_helpers/1: original normal git pull/rebase and checked remote handoff resolution",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 5864,
+        "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+        "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 5864,
+        "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+        "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+      "role": "control_only/shared_run36_control_functions: complete Run36 public scientific supervisor, immutable inputs, live scalar and terminal return",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 18649,
+        "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+        "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 18649,
+        "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+        "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+      }
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run38-bent-disk-killing-request.json",
+      "role": "complete_original_request: undefined",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 12337,
+        "git_blob_sha": "19758fd6ad47d091b7ca50d53465d009578a4e6c",
+        "sha256": "fde46166e4a63fd8743091d2e6d5a9692f958cee15a79adc12bf797fcf2818cb"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 12337,
+        "git_blob_sha": "19758fd6ad47d091b7ca50d53465d009578a4e6c",
+        "sha256": "fde46166e4a63fd8743091d2e6d5a9692f958cee15a79adc12bf797fcf2818cb"
+      }
+    },
+    {
+      "path": ".github/workflows/visible-larger-public-small-core-full3-trust.yml",
+      "role": "numeric environment template provenance declared in the original request; not executed as scientific input",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 13971,
+        "git_blob_sha": "e846d64025a9661ab8bf1449f26c7c8325af94b2",
+        "sha256": "5280636f0f773af4132792cbf699b2a26a10077522050a4a9f4a473b37333424"
+      },
+      "fixed": {
+        "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "bytes": 13971,
+        "git_blob_sha": "e846d64025a9661ab8bf1449f26c7c8325af94b2",
+        "sha256": "5280636f0f773af4132792cbf699b2a26a10077522050a4a9f4a473b37333424"
+      }
+    }
+  ],
+  "parameter_inventory": {
+    "path": "topics/visible-flex-larger-amplitude/computations/bent-disk-killing-design-v1.json",
+    "current": {
+      "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+      "bytes": 6379,
+      "git_blob_sha": "941e52186d2c5880e2a7238b86c407d7340fed67",
+      "sha256": "49d65de32d08824e6721f8a9163fb13c209118b483645b668520da9baa8af087"
+    },
+    "fixed": {
+      "commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+      "bytes": 6379,
+      "git_blob_sha": "941e52186d2c5880e2a7238b86c407d7340fed67",
+      "sha256": "49d65de32d08824e6721f8a9163fb13c209118b483645b668520da9baa8af087"
+    },
+    "parameter_location": "The complete unchanged original parameter JSON stays in topic at its original path; every scientific literal is retained, not replaced by metadata."
+  },
+  "hardcoded_parameter_blocks": {
+    "authority": "All full original literal values stay in the source and parameter files above; no scientific parameter is shortened, moved, encoded or replaced by a dictionary.",
+    "budget": "Ten independent original designs, two selected starts with both complete alternating stages, then the same original cached Haar target with both full fixed refinements: 16 completed stages. Full field/physical iterations, all angular and radial samples, original compare grids, independent Haar resolution, seven whole phase clouds and original moment grids remain in the exact complete parameter file.",
+    "python": "3.12.14",
+    "dependencies": [
+      "numpy==2.3.5",
+      "scipy==1.17.0"
+    ],
+    "environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "unchanged_full_request": {
+      "path": "topics/visible-flex-larger-amplitude/computations/run38-bent-disk-killing-request.json",
+      "bytes": 12337,
+      "git_blob_sha": "19758fd6ad47d091b7ca50d53465d009578a4e6c",
+      "sha256": "fde46166e4a63fd8743091d2e6d5a9692f958cee15a79adc12bf797fcf2818cb",
+      "fixed_commit": "975d03650f7ad4c9641523e6018b7060427292a2"
+    }
+  },
+  "actual_input_closure": {
+    "external_scientific_files": [],
+    "artifact_required": false,
+    "unique_unknown_or_unreturned_state_required": false,
+    "generation_is_independent_of_deleted_archive_copies": true,
+    "scientific_entry": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing.py",
+    "scientific_command": {
+      "entry": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing.py",
+      "argv": [
+        "--params",
+        "topics/visible-flex-larger-amplitude/computations/bent-disk-killing-design-v1.json",
+        "--jet-source",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py",
+        "--out",
+        "FRESH_OUTPUT/run38-field"
+      ],
+      "frozen_source_members": [
+        {
+          "role": "script",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing.py"
+        },
+        {
+          "role": "parameters",
+          "path": "topics/visible-flex-larger-amplitude/computations/bent-disk-killing-design-v1.json"
+        },
+        {
+          "role": "current_fields",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing_fields.py"
+        },
+        {
+          "role": "current_target",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing_target.py"
+        },
+        {
+          "role": "jet_source",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py"
+        },
+        {
+          "role": "r740_dependency",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r740_rolled_disk_seed.py"
+        },
+        {
+          "role": "old_shoulder",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_shoulder.py"
+        },
+        {
+          "role": "old_arclength",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_arclength.py"
+        }
+      ]
+    },
+    "frozen_source_rule": "The original observer creates a fresh detached no-checkout source worktree, materializes only the complete original request.scientific_inputs at the fixed source commit, and verifies every input by bytes/Git/SHA. Preserve exactly that membership and original relative paths. Controllers and environment-template provenance are retained but are not extra science inputs.",
+    "file_io_analysis": "The complete original bent_disk_killing.py starts its declared ten analytical designs from fresh zeros, promotes only its own accepted fields in memory, constructs and compares its original same-field Haar targets, and performs the two full fixed-target refinements. Imported old Disk and arclength Native geometry constructors do not invoke their old CLI main routines. Historical parent NPZ reads inside arclength.main and the R740 --input CLI are guarded by __main__ and are not called by this Run38 entry.",
+    "environment_semantics": "A future scientific reproduction is a separate genuine public Actions computation with its actual new run/attempt/PID/UTC. Original process metadata is never fabricated. Floating numerical output need not be byte-identical; the exact original report is recovered separately from fixed full historical Git.",
+    "scientific_execution": false
+  },
+  "retained_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run38-free-radial-Killing-complete-launch.md",
+      "bytes": 8856,
+      "git_blob_sha": "40a036fb2990127f0188743ee6c3adba2079a547",
+      "sha256": "7ad61e4f7bdd9bcc806cc8bc8f1caac7a9e5f3a1c49eec9fefdcaf13eacceb9b",
+      "role": "full unchanged original scientific launch/terminal Markdown"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run38-complete-bent-disk-killing-source-and-launch-delivery.json",
+      "bytes": 14432,
+      "git_blob_sha": "d7101eeea80730291e01ab6ba4f0910d8d211b2f",
+      "sha256": "b13e127e0011ba3bef72fe549b86611f7377f72925af2d6db974e539e6712323",
+      "role": "complete current original launch/source delivery with earlier reversible administrative representation unchanged"
+    }
+  ],
+  "historical_outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run38-bent-disk-killing-46145189191-1.json",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 46871,
+        "git_blob_sha": "ab9d019ff918b5270a22b29249ff4c7148c27117",
+        "sha256": "450e2165334e43752bd01cfb58d5b8187f6d2b2844b414630747e708b11fba9b"
+      },
+      "original": {
+        "commit": "0d1e56320416c0655ca3989fc26f4a3c400a4fb5",
+        "bytes": 79140,
+        "git_blob_sha": "ab199e8b47714f681b0b3bfad5a965061f8e412b",
+        "sha256": "d2cb112cb9cbebb42296e21c01c93765e8af130354ed7a372038edac648dee9f"
+      },
+      "scientific_summary_object_equal_between_variants": true
+    }
+  ],
+  "history_restore_commits": {
+    "current_representation": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+    "original_publication": "0d1e56320416c0655ca3989fc26f4a3c400a4fb5",
+    "scientific_source": "975d03650f7ad4c9641523e6018b7060427292a2"
+  },
+  "actual_terminal_run": {
+    "id": 46145189191,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "975d03650f7ad4c9641523e6018b7060427292a2",
+    "started_at": "2026-11-28T12:32:43Z",
+    "updated_at": "2026-11-28T12:40:20Z",
+    "official_run_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46145189191",
+    "official_workflow_path": ".github/workflows/visible-larger-run38-bent-disk-killing.yml",
+    "jobs": [
+      {
+        "id": 140979589435,
+        "run_id": 46145189191,
+        "head_sha": "975d03650f7ad4c9641523e6018b7060427292a2",
+        "name": "finite_amplitude",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-11-28T12:32:45Z",
+        "completed_at": "2026-11-28T12:40:19Z"
+      }
+    ],
+    "scientific_return": {
+      "terminal": true,
+      "phase": "scientific-return",
+      "child_returncode": 0,
+      "child_pid": 2553,
+      "child_started_utc": "2026-11-28T12:33:02Z",
+      "child_returned_utc": "2026-11-28T12:40:13Z",
+      "summary_file": {
+        "path": "/home/runner/work/_temp/run38-bent-disk-killing-46145189191-1/field/summary.json",
+        "bytes": 39564,
+        "sha256": "fbf438fbd31c3ef1f1a08ea8f229e5dc69b8639b3767911adf924de71ce5748a"
+      },
+      "stage_count": 16,
+      "scientific_status": "completed_full_finite_Killing_Haar_and_two_fixed_refinements"
+    },
+    "scientific_result": "The completed 16-stage search did not establish exact isometry or a thick closed moving surface. The original fixed-Haar independent relative Gram peaks were 4.6303873878771675 and 9.607780255855785; the denser same-field checks were 4.734943041299708 and 9.64107391752367. Cached-versus-independent target disagreement remained material. All original full rows, targets and actual field identities are in the complete historical reports; the unchanged launch/terminal Markdown preserves the interpretation."
+  },
+  "outcome_preservation": "Every original source, full parameter and request, all mathematical result prose and the complete retained launch/terminal Markdown and source-delivery files remain byte-for-byte unchanged. The existing mathematical index remains present. Actual workflow success means normal termination only. Every protected true/unknown/active parent remains unchanged.",
+  "consumer_review": {
+    "role": "complete bounded Run38 Run40 Run41 actual input consumer review",
+    "path": ".github/publication/visible-larger/run38-run40-run41-ended-output-consumer-review.json",
+    "name": "run38-run40-run41-ended-output-consumer-review.json",
+    "bytes": 70434,
+    "sha256": "864fc91b32b599953715136aa2fb221e52a13a5648a3652faaf65ef1b6207e59",
+    "git_blob_sha": "952f8f12e8186292f5851c143f95160c20391dcd"
+  },
+  "consumer_supplements": [
+    {
+      "role": "complete Run162 administrative consumer supplement for ended Run38 Run40 Run41",
+      "path": ".github/publication/visible-larger/run38-run40-run41-run162-consumer-supplement.json",
+      "name": "run38-run40-run41-run162-consumer-supplement.json",
+      "bytes": 5125,
+      "sha256": "f730e96075512a16383e8be0b745ee20ac19dbd68a3ee21e323696585992fcbc",
+      "git_blob_sha": "50545e288c8bfb393393878d8cf75588584eefaf"
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "role": "complete bounded Run38 Run40 Run41 actual input consumer review",
+      "path": ".github/publication/visible-larger/run38-run40-run41-ended-output-consumer-review.json",
+      "name": "run38-run40-run41-ended-output-consumer-review.json",
+      "bytes": 70434,
+      "sha256": "864fc91b32b599953715136aa2fb221e52a13a5648a3652faaf65ef1b6207e59",
+      "git_blob_sha": "952f8f12e8186292f5851c143f95160c20391dcd"
+    },
+    {
+      "role": "complete Run162 administrative consumer supplement for ended Run38 Run40 Run41",
+      "path": ".github/publication/visible-larger/run38-run40-run41-run162-consumer-supplement.json",
+      "name": "run38-run40-run41-run162-consumer-supplement.json",
+      "bytes": 5125,
+      "sha256": "f730e96075512a16383e8be0b745ee20ac19dbd68a3ee21e323696585992fcbc",
+      "git_blob_sha": "50545e288c8bfb393393878d8cf75588584eefaf"
+    },
+    {
+      "role": "complete Run38 generation and whole historical report manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "bytes": 17711,
+      "sha256": "d6eba67ed50fb053210d4c764fb5661120e98fa0b49920717a16585a16043d93",
+      "git_blob_sha": "7467335564d1dc0127eedec192605263db903612"
+    },
+    {
+      "role": "whole exact historical Run38 report reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run38_completed_output.py",
+      "name": "restore_run38_completed_output.py",
+      "bytes": 3347,
+      "sha256": "0536cd21532ee88364782278d75dd14c4f6240489051f1c118eaa68a83c3e8c7",
+      "git_blob_sha": "9b1d23e40153855f467875836ecb47415b143c5b"
+    },
+    {
+      "role": "complete Run38 ended-output qualification and recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-retirement.md",
+      "name": "2026-12-01-run38-completed-reproducible-output-retirement.md",
+      "bytes": 10654,
+      "sha256": "4d8bb926090e1b76879fbb0be624667ff0281e6fdb80f4a39ca44fba1abdd436",
+      "git_blob_sha": "2633c2b7b3a5853eec0f364fde00f7416108c3d5"
+    }
+  ],
+  "ordinary_cli_protocol": [
+    "Use the same complete-generation-chain root15 hook, adding exactly the three explicit Run38/Run40/Run41 whitelist entries. All ten prior family rows and every other hook byte remain unchanged.",
+    "Actually pull main and immediately check both pinned READMEs. Verify this selected full output path/bytes/Git/SHA and every unchanged current/fixed source, parameter, original request and retained full conclusion/source-delivery identity.",
+    "Fetch each named immutable original scientific/current-output/original-output commit. Check the complete historical output path/Git/bytes for both variants, with their independently read whole SHA256 bindings retained in the manifest.",
+    "Install exactly this manifest, whole historical reader and explanation, delete only this single reviewed naturally completed derived report, and keep every full scientific input, mathematical result, source and true/unknown parent unchanged.",
+    "The public manifest binds each unchanged full source identity once using its explicit current/fixed commit pair. The control spec above retains the existing hook's original current/fixed per-row interface. This is an identity catalog layout, not any encoding or movement of scientific values.",
+    "No numerical replay, AST, fixture, test or scientific preflight is an admission condition. The exact whole historical Git reader is available for future recovery and is not executed by this retirement.",
+    "Write the actual administrative receipt under the declared 10000 B allowance, using real publication run/attempt/control/main-before/pull UTC. Count real receipt and navigation growth only after the ordinary commit/push."
+  ],
+  "optional_exact_history_recovery": {
+    "source": {
+      "role": "whole exact historical Run38 report reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run38_completed_output.py",
+      "name": "restore_run38_completed_output.py",
+      "bytes": 3347,
+      "sha256": "0536cd21532ee88364782278d75dd14c4f6240489051f1c118eaa68a83c3e8c7",
+      "git_blob_sha": "9b1d23e40153855f467875836ecb47415b143c5b"
+    },
+    "manifest": {
+      "role": "complete Run38 generation and whole historical report manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "bytes": 17711,
+      "sha256": "d6eba67ed50fb053210d4c764fb5661120e98fa0b49920717a16585a16043d93",
+      "git_blob_sha": "7467335564d1dc0127eedec192605263db903612"
+    },
+    "execution_required_before_retirement": false,
+    "scientific_execution": false,
+    "argv_template": [
+      "python",
+      "topics/visible-flex-larger-amplitude/scripts/restore_run38_completed_output.py",
+      "--manifest",
+      "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "--repo",
+      ".",
+      "--index",
+      "0",
+      "--variant",
+      "current",
+      "--output",
+      "NEW_COMPLETE_FILE"
+    ],
+    "original_variant": "--variant original restores the complete original public report at the independently fixed old commit/path. Full bytes, Git and whole SHA256 are checked.",
+    "scientific_reproduction": "Use the full original request.scientific_inputs, exact original paths, original parameter/runtime/budgets and genuine public Actions execution metadata. Preserve the original fresh no-checkout source membership and new output directory. No old run, time or PID is fabricated."
+  },
+  "verification": {
+    "current_targets_metadata_verified": 1,
+    "current_target_whole_bodies_read": 1,
+    "current_target_whole_sha256_verified": 1,
+    "original_publication_paths_bytes_and_git_verified": 1,
+    "original_target_whole_sha256_independently_verified": 1,
+    "scientific_summary_json_equal_current_and_original": true,
+    "complete_current_and_fixed_source_roles_verified": 15,
+    "complete_current_and_fixed_source_bytes": 192006,
+    "complete_parameter_json_current_and_fixed_verified": true,
+    "retained_full_evidence_current_paths_verified": 2,
+    "official_run_and_all_jobs_independently_read": true,
+    "actual_primary_report_scientific_terminal_exit_zero": true,
+    "consumer_whole_entries": 263,
+    "consumer_whole_bytes": 5400313,
+    "individual_target_identity_matches_in_consumer_scope": 0,
+    "own_original_output_prefix_matches_across_three_families": 6,
+    "prepared_run162_additional_complete_administrative_files": 10,
+    "prepared_run162_additional_complete_bytes": 160554,
+    "prepared_run162_selected_target_matches": 0,
+    "large_or_binary_body_read": false,
+    "scientific_calculation": false,
+    "scientific_execution": false,
+    "AST_or_fixture_or_preflight": false,
+    "archive_reader_executed": false,
+    "refs_main_or_QUEUE_mutation": false
+  },
+  "accounting": {
+    "removed_files": 1,
+    "removed_current_bytes": 46871,
+    "new_manifest_bytes": 17711,
+    "new_history_reader_bytes": 3347,
+    "new_note_bytes": 10654,
+    "new_topic_bytes": 31712,
+    "net_topic_saving_before_actual_root_navigation_and_receipt": 15159,
+    "maximum_reserved_actual_receipt_bytes": 10000,
+    "conservative_net_after_maximum_receipt_before_navigation": 5159,
+    "old_original_representation_bytes_not_recounted": 79140,
+    "earlier_savings_recounted": 0
+  },
+  "protected_unchanged": [
+    "All full original scientific source, parameter/request and supervisor/workflow files",
+    "All existing mathematical results/index and every complete launch/terminal Markdown conclusion and launch-source delivery",
+    "Run39 genuine scientific parent of Run39b, including its entire current original report",
+    "36/37/43/46/48/49/oldR48/RET63/75 and all other real or unknown scientific input/recovery parents",
+    "Prepared154/155, original157 true states and parents, live158/159/160 and original161/162 inputs",
+    "Unknown/incomplete134/136 and all other unreturned scientific states",
+    "All previously consumed capacity, including publications192 and194"
+  ],
+  "publisher_interface_addendum": {
+    "hook": {
+      "role": "ordinary root15 hook adding only Run38 Run40 Run41 families",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 11511,
+      "sha256": "64d68d9e27a3381cc0d97e900a54f1e755e6e6a6a689d0ba62ca295ae9daadab",
+      "git_blob_sha": "7ca696288d0d520e16df62036e36c692341587a9"
+    },
+    "expected_previous_ten_family_hook": {
+      "role": "ordinary root15 hook adding only Run125 Run132 Run135 families",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 11168,
+      "sha256": "a0ef82fc8c81bc9078b4c84d5130761a31d8b68b604b4098dc80a52a65c8005f",
+      "git_blob_sha": "04ab2285661f3f9d8dcd797432e4f5a6701b0205"
+    },
+    "new_explicit_family": {
+      "family": "Run38",
+      "count": 1,
+      "bytes": 46871,
+      "run": 46145189191,
+      "prefix": "topics/visible-flex-larger-amplitude/notes/run38-bent-disk-killing-"
+    },
+    "receipt_interface": "The existing actual receipt schema and maximum10000, current/fixed verification and return interface are unchanged. This three-file item is independently published."
+  },
+  "operation": "Only complete detached small text blobs prepared. Root alone controls refs/main/QUEUE. No scientific calculation or recovery replay performed."
+}

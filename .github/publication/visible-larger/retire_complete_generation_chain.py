@@ -31,6 +31,12 @@ FAMILIES = {
         "topics/visible-flex-larger-amplitude/notes/run132-phase-dependent-fixed-initial-spheres-"),
     46329533400: ("Run135", 4, 178106,
         "topics/visible-flex-larger-amplitude/notes/run135-concave-grip-and-cartesian-closed-torus-"),
+    46145189191: ("Run38", 1, 46871,
+        "topics/visible-flex-larger-amplitude/notes/run38-bent-disk-killing-"),
+    46148644102: ("Run40", 1, 62928,
+        "topics/visible-flex-larger-amplitude/notes/run40-bent-end-phase-"),
+    46151180968: ("Run41", 1, 74308,
+        "topics/visible-flex-larger-amplitude/notes/run41-bent-end-fan-"),
 }
 
 def prepared(item, publisher):

@@ -1,0 +1,305 @@
+{
+  "schema": "run38-run40-run41-complete-root15-retirement-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "basis_main": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+  "basis_root_tree": "581b78d897c834bfbe48879c709d512f6576b117",
+  "operation": "Root alone may publish each independent ordinary CLI item; all files are complete detached small text. No science, replay or ref mutation.",
+  "original_families": [
+    {
+      "number": 38,
+      "run": 46145189191,
+      "gross_bytes": 46871,
+      "net_before_actual_receipt_and_navigation": 15159
+    },
+    {
+      "number": 40,
+      "run": 46148644102,
+      "gross_bytes": 62928,
+      "net_before_actual_receipt_and_navigation": 30753
+    },
+    {
+      "number": 41,
+      "run": 46151180968,
+      "gross_bytes": 74308,
+      "net_before_actual_receipt_and_navigation": 38909
+    }
+  ],
+  "ordinary_cli_hook": {
+    "role": "ordinary root15 hook adding only Run38 Run40 Run41 families",
+    "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+    "name": "retire_complete_generation_chain.py",
+    "bytes": 11511,
+    "sha256": "64d68d9e27a3381cc0d97e900a54f1e755e6e6a6a689d0ba62ca295ae9daadab",
+    "git_blob_sha": "7ca696288d0d520e16df62036e36c692341587a9"
+  },
+  "previous_hook": {
+    "role": "ordinary root15 hook adding only Run125 Run132 Run135 families",
+    "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+    "name": "retire_complete_generation_chain.py",
+    "bytes": 11168,
+    "sha256": "a0ef82fc8c81bc9078b4c84d5130761a31d8b68b604b4098dc80a52a65c8005f",
+    "git_blob_sha": "04ab2285661f3f9d8dcd797432e4f5a6701b0205"
+  },
+  "ordinary_cli_items": [
+    {
+      "name": "RET-run38-root15",
+      "files": [
+        {
+          "role": "complete Run38 generation and whole historical report manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-manifest.json",
+          "name": "2026-12-01-run38-completed-reproducible-output-manifest.json",
+          "bytes": 17711,
+          "sha256": "d6eba67ed50fb053210d4c764fb5661120e98fa0b49920717a16585a16043d93",
+          "git_blob_sha": "7467335564d1dc0127eedec192605263db903612"
+        },
+        {
+          "role": "whole exact historical Run38 report reader",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run38_completed_output.py",
+          "name": "restore_run38_completed_output.py",
+          "bytes": 3347,
+          "sha256": "0536cd21532ee88364782278d75dd14c4f6240489051f1c118eaa68a83c3e8c7",
+          "git_blob_sha": "9b1d23e40153855f467875836ecb47415b143c5b"
+        },
+        {
+          "role": "complete Run38 ended-output qualification and recovery explanation",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-retirement.md",
+          "name": "2026-12-01-run38-completed-reproducible-output-retirement.md",
+          "bytes": 10654,
+          "sha256": "4d8bb926090e1b76879fbb0be624667ff0281e6fdb80f4a39ca44fba1abdd436",
+          "git_blob_sha": "2633c2b7b3a5853eec0f364fde00f7416108c3d5"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "complete Run38 root15 retirement specification",
+          "path": ".github/publication/visible-larger/run38-ended-output-retirement-spec.json",
+          "name": "run38-ended-output-retirement-spec.json",
+          "bytes": 34727,
+          "sha256": "4fe40c0ef2932b816d673ee9d45001e18b4cb29a25ccc9ceccfe845cfc34ee2c",
+          "git_blob_sha": "7edd01cfc22ed59aec238273b9b7367a7a13f2db"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-root15-retirement-actual.json",
+        "receipt_max_bytes": 10000
+      },
+      "independent_commit_and_push": true
+    },
+    {
+      "name": "RET-run40-root15",
+      "files": [
+        {
+          "role": "complete Run40 generation and whole historical report manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run40-completed-reproducible-output-manifest.json",
+          "name": "2026-12-01-run40-completed-reproducible-output-manifest.json",
+          "bytes": 18544,
+          "sha256": "68b93e44ab1e76ea23bee4c7fda98d030a742b67dc575b549368e3254e515c9f",
+          "git_blob_sha": "89ed697e4312a92f8e49cc84573a9fc6ab5dad0c"
+        },
+        {
+          "role": "whole exact historical Run40 report reader",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run40_completed_output.py",
+          "name": "restore_run40_completed_output.py",
+          "bytes": 3344,
+          "sha256": "4def1095faf938c0762e142c2627f5201f6e28a3a9a9302518819fc111318b5a",
+          "git_blob_sha": "c73a81412ffdcc338aab1b746d35f4fe73885ee6"
+        },
+        {
+          "role": "complete Run40 ended-output qualification and recovery explanation",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run40-completed-reproducible-output-retirement.md",
+          "name": "2026-12-01-run40-completed-reproducible-output-retirement.md",
+          "bytes": 10287,
+          "sha256": "bd56c63c685d992d45e03270c8031c791b3773b7360c379f9e9f657c5de1f9d4",
+          "git_blob_sha": "132837a023347861704c788ca175389322731021"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "complete Run40 root15 retirement specification",
+          "path": ".github/publication/visible-larger/run40-ended-output-retirement-spec.json",
+          "name": "run40-ended-output-retirement-spec.json",
+          "bytes": 36272,
+          "sha256": "b9e82016e36a883bfb8f847c54ff8a72d52994cbf33b5ac9f069355df1a426c3",
+          "git_blob_sha": "6693c9fb8647cdc5b9e9d797b61803f8a155c040"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run40-root15-retirement-actual.json",
+        "receipt_max_bytes": 10000
+      },
+      "independent_commit_and_push": true
+    },
+    {
+      "name": "RET-run41-root15",
+      "files": [
+        {
+          "role": "complete Run41 generation and whole historical report manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run41-completed-reproducible-output-manifest.json",
+          "name": "2026-12-01-run41-completed-reproducible-output-manifest.json",
+          "bytes": 21402,
+          "sha256": "77f765d78133eb025a47390e8b0d74d543ad52573794678fe1f3409a70ea6ef7",
+          "git_blob_sha": "02ecd873d4f9a1bf3c956f3c0f3f4ae64190b25a"
+        },
+        {
+          "role": "whole exact historical Run41 report reader",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_run41_completed_output.py",
+          "name": "restore_run41_completed_output.py",
+          "bytes": 3342,
+          "sha256": "8a176a5131f6d7a8d53f633d3df6c9ac118f08f202a9fe8a3c1a44bde8630f75",
+          "git_blob_sha": "3bc0d714a5120f5173f48ed1b8370ed5a675b549"
+        },
+        {
+          "role": "complete Run41 ended-output qualification and recovery explanation",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run41-completed-reproducible-output-retirement.md",
+          "name": "2026-12-01-run41-completed-reproducible-output-retirement.md",
+          "bytes": 10655,
+          "sha256": "328c2b860601f9da4c41757dbe30deaa7f38758432dd70ecfb81f7ae2c46db47",
+          "git_blob_sha": "0d324a4e79c1c330826e58f89af225381036a604"
+        }
+      ],
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "complete Run41 root15 retirement specification",
+          "path": ".github/publication/visible-larger/run41-ended-output-retirement-spec.json",
+          "name": "run41-ended-output-retirement-spec.json",
+          "bytes": 40564,
+          "sha256": "4f48d0afddce1135f139f53dfe8715079a7da912ae5af51af669e40d7a6c3b22",
+          "git_blob_sha": "e1685e918792b2d5bf7876327741b978157c4598"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run41-root15-retirement-actual.json",
+        "receipt_max_bytes": 10000
+      },
+      "independent_commit_and_push": true
+    }
+  ],
+  "complete_control_attachments": [
+    {
+      "role": "ordinary root15 hook adding only Run38 Run40 Run41 families",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 11511,
+      "sha256": "64d68d9e27a3381cc0d97e900a54f1e755e6e6a6a689d0ba62ca295ae9daadab",
+      "git_blob_sha": "7ca696288d0d520e16df62036e36c692341587a9"
+    },
+    {
+      "role": "complete bounded Run38 Run40 Run41 actual input consumer review",
+      "path": ".github/publication/visible-larger/run38-run40-run41-ended-output-consumer-review.json",
+      "name": "run38-run40-run41-ended-output-consumer-review.json",
+      "bytes": 70434,
+      "sha256": "864fc91b32b599953715136aa2fb221e52a13a5648a3652faaf65ef1b6207e59",
+      "git_blob_sha": "952f8f12e8186292f5851c143f95160c20391dcd"
+    },
+    {
+      "role": "complete Run162 administrative consumer supplement for ended Run38 Run40 Run41",
+      "path": ".github/publication/visible-larger/run38-run40-run41-run162-consumer-supplement.json",
+      "name": "run38-run40-run41-run162-consumer-supplement.json",
+      "bytes": 5125,
+      "sha256": "f730e96075512a16383e8be0b745ee20ac19dbd68a3ee21e323696585992fcbc",
+      "git_blob_sha": "50545e288c8bfb393393878d8cf75588584eefaf"
+    },
+    {
+      "role": "complete Run38 root15 retirement specification",
+      "path": ".github/publication/visible-larger/run38-ended-output-retirement-spec.json",
+      "name": "run38-ended-output-retirement-spec.json",
+      "bytes": 34727,
+      "sha256": "4fe40c0ef2932b816d673ee9d45001e18b4cb29a25ccc9ceccfe845cfc34ee2c",
+      "git_blob_sha": "7edd01cfc22ed59aec238273b9b7367a7a13f2db"
+    },
+    {
+      "role": "complete Run38 generation and whole historical report manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-run38-completed-reproducible-output-manifest.json",
+      "bytes": 17711,
+      "sha256": "d6eba67ed50fb053210d4c764fb5661120e98fa0b49920717a16585a16043d93",
+      "git_blob_sha": "7467335564d1dc0127eedec192605263db903612"
+    },
+    {
+      "role": "whole exact historical Run38 report reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run38_completed_output.py",
+      "name": "restore_run38_completed_output.py",
+      "bytes": 3347,
+      "sha256": "0536cd21532ee88364782278d75dd14c4f6240489051f1c118eaa68a83c3e8c7",
+      "git_blob_sha": "9b1d23e40153855f467875836ecb47415b143c5b"
+    },
+    {
+      "role": "complete Run38 ended-output qualification and recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run38-completed-reproducible-output-retirement.md",
+      "name": "2026-12-01-run38-completed-reproducible-output-retirement.md",
+      "bytes": 10654,
+      "sha256": "4d8bb926090e1b76879fbb0be624667ff0281e6fdb80f4a39ca44fba1abdd436",
+      "git_blob_sha": "2633c2b7b3a5853eec0f364fde00f7416108c3d5"
+    },
+    {
+      "role": "complete Run40 root15 retirement specification",
+      "path": ".github/publication/visible-larger/run40-ended-output-retirement-spec.json",
+      "name": "run40-ended-output-retirement-spec.json",
+      "bytes": 36272,
+      "sha256": "b9e82016e36a883bfb8f847c54ff8a72d52994cbf33b5ac9f069355df1a426c3",
+      "git_blob_sha": "6693c9fb8647cdc5b9e9d797b61803f8a155c040"
+    },
+    {
+      "role": "complete Run40 generation and whole historical report manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run40-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-run40-completed-reproducible-output-manifest.json",
+      "bytes": 18544,
+      "sha256": "68b93e44ab1e76ea23bee4c7fda98d030a742b67dc575b549368e3254e515c9f",
+      "git_blob_sha": "89ed697e4312a92f8e49cc84573a9fc6ab5dad0c"
+    },
+    {
+      "role": "whole exact historical Run40 report reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run40_completed_output.py",
+      "name": "restore_run40_completed_output.py",
+      "bytes": 3344,
+      "sha256": "4def1095faf938c0762e142c2627f5201f6e28a3a9a9302518819fc111318b5a",
+      "git_blob_sha": "c73a81412ffdcc338aab1b746d35f4fe73885ee6"
+    },
+    {
+      "role": "complete Run40 ended-output qualification and recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run40-completed-reproducible-output-retirement.md",
+      "name": "2026-12-01-run40-completed-reproducible-output-retirement.md",
+      "bytes": 10287,
+      "sha256": "bd56c63c685d992d45e03270c8031c791b3773b7360c379f9e9f657c5de1f9d4",
+      "git_blob_sha": "132837a023347861704c788ca175389322731021"
+    },
+    {
+      "role": "complete Run41 root15 retirement specification",
+      "path": ".github/publication/visible-larger/run41-ended-output-retirement-spec.json",
+      "name": "run41-ended-output-retirement-spec.json",
+      "bytes": 40564,
+      "sha256": "4f48d0afddce1135f139f53dfe8715079a7da912ae5af51af669e40d7a6c3b22",
+      "git_blob_sha": "e1685e918792b2d5bf7876327741b978157c4598"
+    },
+    {
+      "role": "complete Run41 generation and whole historical report manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run41-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-run41-completed-reproducible-output-manifest.json",
+      "bytes": 21402,
+      "sha256": "77f765d78133eb025a47390e8b0d74d543ad52573794678fe1f3409a70ea6ef7",
+      "git_blob_sha": "02ecd873d4f9a1bf3c956f3c0f3f4ae64190b25a"
+    },
+    {
+      "role": "whole exact historical Run41 report reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_run41_completed_output.py",
+      "name": "restore_run41_completed_output.py",
+      "bytes": 3342,
+      "sha256": "8a176a5131f6d7a8d53f633d3df6c9ac118f08f202a9fe8a3c1a44bde8630f75",
+      "git_blob_sha": "3bc0d714a5120f5173f48ed1b8370ed5a675b549"
+    },
+    {
+      "role": "complete Run41 ended-output qualification and recovery explanation",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run41-completed-reproducible-output-retirement.md",
+      "name": "2026-12-01-run41-completed-reproducible-output-retirement.md",
+      "bytes": 10655,
+      "sha256": "328c2b860601f9da4c41757dbe30deaa7f38758432dd70ecfb81f7ae2c46db47",
+      "git_blob_sha": "0d324a4e79c1c330826e58f89af225381036a604"
+    }
+  ],
+  "accounting": {
+    "removed_current_bytes": 184107,
+    "new_topic_recipe_bytes": 99286,
+    "net_before_real_receipts_and_navigation": 84821,
+    "maximum_three_receipts": 30000,
+    "conservative_after_max_receipts_before_navigation": 54821,
+    "old_capacity_recounted": 0
+  },
+  "generation_chain": "Every selected output is naturally ended and generated by unchanged complete source/full parameters and analytical own-input data; no selected report is an actual downstream scientific parent in the explicitly reviewed scope. Exact whole current/original history variants remain independently bound.",
+  "exclusions": "Run39 is explicitly retained because Run39b actually reads it. All protected source/state/true/unknown parents remain unchanged.",
+  "source_catalog_note": "New public manifests bind complete source identities once under explicit common current/fixed commits; control specs retain the original hook's full current/fixed row interface. No science values are encoded or moved.",
+  "actual_status": "PREPARED_REVIEWABLE_NOT_PUBLISHED"
+}

@@ -1,0 +1,331 @@
+{
+  "schema": "completed-run40-reproducible-scientific-output-retirement-v1",
+  "classification": "Run40 original direct full-phase closed-body search; naturally ended reproducible numerical observation output under root README15",
+  "authority": {
+    "repository": "Rogerhu12/math-research-public",
+    "root_readme": {
+      "path": "README.md",
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+      "clause": 15
+    },
+    "topic_readme": {
+      "path": "topics/visible-flex-larger-amplitude/README.md",
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "rule_scope": "Complete unchanged source, full parameters, analytical inputs, actual terminal run and full output identity qualify ordinary retirement. New numerical replay is not an admission condition."
+  },
+  "basis": {
+    "main": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+    "root_tree": "581b78d897c834bfbe48879c709d512f6576b117"
+  },
+  "source_bindings": {
+    "current_commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+    "fixed_original_scientific_commit": "8561fc2b7a68f1cbede10f9421acbee8bd40b6bf",
+    "rule": "Every complete_source_files entry has exactly the same full byte count/Git/SHA at its path in both named commits. The only environment-template row is provenance, not an executed numerical parent."
+  },
+  "complete_source_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_end_phase.py",
+      "role": "scientific_inputs/script: complete Run40 direct finite-phase physical shape search",
+      "bytes": 14744,
+      "git_blob_sha": "269265194f8f7230ba9d46ea501efb8d838e52a6",
+      "sha256": "0b2ce5d260bdc4160b972d7b36cc0567660c6bbc18d56eb722265e6f0b04b701"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_end_phase_fields.py",
+      "role": "scientific_inputs/physical_fields: complete original closed axial geometry, accurate jets and fractional phase directions",
+      "bytes": 10301,
+      "git_blob_sha": "bb38c6577c143a2cebb7fe76d5cd9a24eb9fa1fb",
+      "sha256": "5305a955f3f5a0f37a3097388b025889584ce2033fe82bcab0140ab8330b31ba"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/bent-end-phase-design-v1.json",
+      "role": "scientific_inputs/parameters: complete dynamic time grids, whole chart and physical budgets",
+      "bytes": 4374,
+      "git_blob_sha": "aab93de98359b55bc9327659e8ee4b143e15bc38",
+      "sha256": "d9a5c7e543b187fc6ce00cad5b0ed1661a74ad6c9054d623b0f51675e708b4bd"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r740_rolled_disk_seed.py",
+      "role": "scientific_inputs/r740_source: complete R740 geometric source for the elliptic starts",
+      "bytes": 10834,
+      "git_blob_sha": "72ef28649a33d115ef9a646a581f61dc3f3ddece",
+      "sha256": "b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py",
+      "role": "scientific_inputs/r742_source: complete R742 tilted seed analytic two-position-jets six-field provider",
+      "bytes": 9706,
+      "git_blob_sha": "eacaa69d88eae15963aee90d948391abfb9c745a",
+      "sha256": "5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r744_extruded_closed_two_jets.py",
+      "role": "scientific_inputs/r744_source: complete R744 extruded closed physical body atlas and six positional derivatives",
+      "bytes": 10327,
+      "git_blob_sha": "729efd888029dbaf9953617edfde81c0c7394fdd",
+      "sha256": "35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r746_axial_translation_closed_two_jets.py",
+      "role": "scientific_inputs/r746_source: R746 original full axial-translation closed source and proof",
+      "bytes": 5465,
+      "git_blob_sha": "f17399df53201a251da42198019f1c5a229baa62",
+      "sha256": "e5ab4d4a0921cb83c7eefc485147883d6dcea92ff9df6f3f3da8604440f174ef"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r747_offset_arclength_closed_two_jets.py",
+      "role": "scientific_inputs/r747_source: complete R747 offset-ring arclength transport on closed physical body",
+      "bytes": 7820,
+      "git_blob_sha": "b9af0788b2ffea92bd6755d05a43fdb2509007f9",
+      "sha256": "09b29cd06eec6887bf8f103f104cdd9ca598b691c3e7503fa2220dbafc71e3ac"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r748_developable_axial_caps.py",
+      "role": "scientific_inputs/geometry_source: complete R748 physically bending developable cap germs on the closed axial geometry",
+      "bytes": 1809,
+      "git_blob_sha": "5d60e4e2683faa5564072f120280421d32e515bf",
+      "sha256": "947245856229ddeb95b83c763403e86bdd867c63b63b6013929d2e2a13a87b46"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_body_atlas.py",
+      "role": "scientific_inputs/atlas: Run39 actual closed material atlas and field anchoring data",
+      "bytes": 7229,
+      "git_blob_sha": "493b8aeed145723f91c69acd834da0617974b1ac",
+      "sha256": "873bcabafc61a7223736d7806201e289349f838359e59c539f27fafc066ad102"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_bent_disk_search.py",
+      "role": "control_only/supervisor: complete public runner for a directly evaluated immutable bent disk field and its physical outputs",
+      "bytes": 14863,
+      "git_blob_sha": "c47dde7a91a32216afdb5f41ef2952fa3cb4b22c",
+      "sha256": "72e7af7195e1087fa96f3a93b6f1963e60ae8d1ee13d4036f647673f8c25b450"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run40-bent-end-phase.yml",
+      "role": "control_only/workflow: complete public Run40 direct finite-phase whole-body shape solve",
+      "bytes": 3468,
+      "git_blob_sha": "f8b2fd0ad981410cf6ab7ac1fdc1062537ede134",
+      "sha256": "2f8e45c4c8fc977d123f7036830346cc1ca3dcfca3f781870b5451e2e908288a"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+      "role": "control_only/original_public_git_helpers/0: original public remote topic tree size, README differences and git primitives",
+      "bytes": 10589,
+      "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+      "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+      "role": "control_only/original_public_git_helpers/1: original normal git pull/rebase and checked remote handoff resolution",
+      "bytes": 5864,
+      "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+      "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+      "role": "control_only/shared_run36_control_functions: complete Run36 public scientific supervisor, immutable inputs, live scalar and terminal return",
+      "bytes": 18649,
+      "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+      "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run40-bent-end-phase-request.json",
+      "role": "complete_original_request: undefined",
+      "bytes": 16626,
+      "git_blob_sha": "6bdb6e6d065a586b07aee728fc7bb7776a885c9b",
+      "sha256": "7191ea67e6c3c33a7a5b87974bd27878ebb86dbaa5e39a85c8e2ff3b88b9facc"
+    },
+    {
+      "path": ".github/workflows/visible-larger-public-small-core-full3-trust.yml",
+      "role": "numeric environment template provenance declared in the original request; not executed as scientific input",
+      "bytes": 13971,
+      "git_blob_sha": "e846d64025a9661ab8bf1449f26c7c8325af94b2",
+      "sha256": "5280636f0f773af4132792cbf699b2a26a10077522050a4a9f4a473b37333424"
+    }
+  ],
+  "parameter_inventory_path": "topics/visible-flex-larger-amplitude/computations/bent-end-phase-design-v1.json",
+  "original_full_request_path": "topics/visible-flex-larger-amplitude/computations/run40-bent-end-phase-request.json",
+  "hardcoded_parameter_blocks": {
+    "authority": "All full original literal values stay in the source and parameter files above; no scientific parameter is shortened, moved, encoded or replaced by a dictionary.",
+    "budget": "All five original coarse designs with two positive time knots, followed by the three original 4/8/16-knot fixed-target refinements, every original nfev/inner budget, complete nested spatial dictionaries, independent whole-space and 65-time final checks, seven complete image/moment phases: eight completed stages. Every parameter remains unchanged.",
+    "python": "3.12.14",
+    "dependencies": [
+      "numpy==2.3.5",
+      "scipy==1.17.0"
+    ],
+    "environment": {
+      "PYTHONUNBUFFERED": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "actual_input_closure": {
+    "external_scientific_files": [],
+    "artifact_required": false,
+    "unique_unknown_or_unreturned_state_required": false,
+    "generation_is_independent_of_deleted_archive_copies": true,
+    "scientific_entry": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_end_phase.py",
+    "scientific_command": {
+      "entry": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_end_phase.py",
+      "argv": [
+        "--params",
+        "topics/visible-flex-larger-amplitude/computations/bent-end-phase-design-v1.json",
+        "--geometry-source",
+        "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r748_developable_axial_caps.py",
+        "--out",
+        "FRESH_OUTPUT/run40-field"
+      ],
+      "frozen_source_members": [
+        {
+          "role": "script",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_end_phase.py"
+        },
+        {
+          "role": "physical_fields",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_end_phase_fields.py"
+        },
+        {
+          "role": "parameters",
+          "path": "topics/visible-flex-larger-amplitude/computations/bent-end-phase-design-v1.json"
+        },
+        {
+          "role": "r740_source",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r740_rolled_disk_seed.py"
+        },
+        {
+          "role": "r742_source",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py"
+        },
+        {
+          "role": "r744_source",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r744_extruded_closed_two_jets.py"
+        },
+        {
+          "role": "r746_source",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r746_axial_translation_closed_two_jets.py"
+        },
+        {
+          "role": "r747_source",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r747_offset_arclength_closed_two_jets.py"
+        },
+        {
+          "role": "geometry_source",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r748_developable_axial_caps.py"
+        },
+        {
+          "role": "atlas",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_body_atlas.py"
+        }
+      ]
+    },
+    "frozen_source_rule": "The original observer creates a fresh detached no-checkout source worktree, materializes only the complete original request.scientific_inputs at the fixed source commit, and verifies every input by bytes/Git/SHA. Preserve exactly that membership and original relative paths. Controllers and environment-template provenance are retained but are not extra science inputs.",
+    "file_io_analysis": "The complete direct finite-phase main builds its fixed analytical initial metric, starts five independent original designs with zeros, and promotes its own accepted fields to the original 4/8/16-knot refinements. It never reads Run39 or Run39b numerical reports or coefficient archives.",
+    "environment_semantics": "A future scientific reproduction is a separate genuine public Actions computation with its actual new run/attempt/PID/UTC. Original process metadata is never fabricated. Floating numerical output need not be byte-identical; the exact original report is recovered separately from fixed full historical Git.",
+    "scientific_execution": false
+  },
+  "retained_files": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run40-direct-full-phase-complete-launch.md",
+      "bytes": 32553,
+      "git_blob_sha": "672a67f56cc6b7f512dd5b11b70bc768005be612",
+      "sha256": "679e9e0836c6c3c662dc4b9ad1ded8f85f46373144d626125ecba280996ca16d",
+      "role": "full unchanged original scientific launch/terminal Markdown"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run40-complete-bent-end-phase-source-and-launch-delivery.json",
+      "bytes": 11125,
+      "git_blob_sha": "7f0881957ea7e73c19da63022242e6f1742d5fa9",
+      "sha256": "583e9923197de8c8a48567de175285cd524a8f2ef5cb121e4215ce43a4d89dde",
+      "role": "complete current original launch/source delivery with earlier reversible administrative representation unchanged"
+    }
+  ],
+  "actual_terminal_run": {
+    "id": 46148644102,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "8561fc2b7a68f1cbede10f9421acbee8bd40b6bf",
+    "started_at": "2026-11-28T13:14:44Z",
+    "updated_at": "2026-11-28T18:03:51Z",
+    "official_run_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46148644102",
+    "official_workflow_path": ".github/workflows/visible-larger-run40-bent-end-phase.yml",
+    "jobs": [
+      {
+        "id": 140990119811,
+        "run_id": 46148644102,
+        "head_sha": "8561fc2b7a68f1cbede10f9421acbee8bd40b6bf",
+        "name": "finite_amplitude",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-11-28T13:14:47Z",
+        "completed_at": "2026-11-28T18:03:50Z"
+      }
+    ],
+    "scientific_return": {
+      "terminal": true,
+      "phase": "scientific-return",
+      "child_returncode": 0,
+      "child_pid": 2569,
+      "child_started_utc": "2026-11-28T13:15:06Z",
+      "child_returned_utc": "2026-11-28T18:03:43Z",
+      "summary_file": {
+        "path": "/home/runner/work/_temp/run40-bent-end-phase-46148644102-1/field/summary.json",
+        "bytes": 58946,
+        "sha256": "f85172bc9967926efa94fbeca13ca2ba0e0ad73c8405d917524b1f2671e5e338"
+      },
+      "stage_count": 8,
+      "scientific_status": "completed_full_finite_time_and_fixed_metric_refinements"
+    },
+    "scientific_result": "The completed eight-stage search did not establish exact same-g motion, continuous embedding or reach. The three independent fixed-refinement Gram peaks were 8.040081916241995, 6.968190732291204 and 8.070534438767147; the final curvature peak was 275522.64527050033. The full old result and unchanged launch/terminal Markdown keep all design scores, phase samples, original field/point/time identities and explicit failure scope."
+  },
+  "history_restore_commits": {
+    "current_representation": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+    "original_publication": "a7fcb8b9a37f7a8798b071d0e16fc403fe405276",
+    "scientific_source": "8561fc2b7a68f1cbede10f9421acbee8bd40b6bf"
+  },
+  "outputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/run40-bent-end-phase-46148644102-1.json",
+      "current": {
+        "commit": "1793f2389b7c70e628805c6d0a029f7014687ad5",
+        "bytes": 62928,
+        "git_blob_sha": "005fd0995071fbf2e83bf9b87b578dea35ca0ce5",
+        "sha256": "157060b88a62d7be04528c22155f94700ed8c4b483854601ccde5e4717125b15"
+      },
+      "original": {
+        "commit": "a7fcb8b9a37f7a8798b071d0e16fc403fe405276",
+        "bytes": 70611,
+        "git_blob_sha": "62cd14f5f1549f18290f53ad9f27001e72ee05e0",
+        "sha256": "69114b54a54dcf207b3f3cd53806987a1c7535a28e045b2c9d991cca2cebd5c8"
+      },
+      "scientific_summary_object_equal_between_variants": true
+    }
+  ],
+  "outcome_preservation": "Every original source, full parameter and request, all mathematical result prose and the complete retained launch/terminal Markdown and source-delivery files remain byte-for-byte unchanged. The existing mathematical index remains present. Actual workflow success means normal termination only. Every protected true/unknown/active parent remains unchanged.",
+  "documentary_pointer_recovery": "Existing retained Markdown references to this report, including stage-prefix/omit-later-fields presentations, remain intact. Recover the complete current variant and evaluate the already documented exact pointer from that complete object. Both the exact current representation and earlier complete original report are independently retained in fixed Git history. No cross-run scientific input is replaced by a hash.",
+  "consumer_review": {
+    "role": "complete bounded Run38 Run40 Run41 actual input consumer review",
+    "path": ".github/publication/visible-larger/run38-run40-run41-ended-output-consumer-review.json",
+    "name": "run38-run40-run41-ended-output-consumer-review.json",
+    "bytes": 70434,
+    "sha256": "864fc91b32b599953715136aa2fb221e52a13a5648a3652faaf65ef1b6207e59",
+    "git_blob_sha": "952f8f12e8186292f5851c143f95160c20391dcd"
+  },
+  "qualification": {
+    "basis": "Complete unchanged actual source/parameter/input chain and real finished original run, under root README15",
+    "whole_targets_current_and_original_read_and_sha_verified": true,
+    "original_and_current_scientific_summary_equal": true,
+    "current_and_fixed_source_roles_verified": 17,
+    "large_or_binary_body_read": false,
+    "optional_history_reader_is_not_a_scientific_replay_or_admission_gate": true
+  },
+  "scientific_execution": false,
+  "refs_mutation": false
+}

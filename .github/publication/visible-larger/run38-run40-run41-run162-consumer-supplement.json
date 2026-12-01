@@ -1,0 +1,99 @@
+{
+  "schema": "run38-run40-run41-consumer-supplement-prepared-run162-v1",
+  "base_full_consumer_review": {
+    "role": "complete bounded Run38 Run40 Run41 actual input consumer review",
+    "path": ".github/publication/visible-larger/run38-run40-run41-ended-output-consumer-review.json",
+    "name": "run38-run40-run41-ended-output-consumer-review.json",
+    "bytes": 70434,
+    "sha256": "864fc91b32b599953715136aa2fb221e52a13a5648a3652faaf65ef1b6207e59",
+    "git_blob_sha": "952f8f12e8186292f5851c143f95160c20391dcd"
+  },
+  "scope": "The complete independently prepared original Run162 administrative packet, explicitly bound by the immutable whole manifest below. No current main publication or execution is inferred from preparation.",
+  "prepared_manifest": {
+    "path": ".github/administrative/visible-larger-run162/run162-administrative-manifest.json",
+    "bytes": 8397,
+    "git_blob_sha": "c5f5562aee9414222dc13e4df36888b5efc57a9e",
+    "sha256": "a7453d88044dc98b74395a2c444461584508ba22d5068d7e31c3e2615535161a"
+  },
+  "complete_files": [
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_topic_metadata_census.py",
+      "bytes": 10603,
+      "git_blob_sha": "2fffd85166cb8a26bff1c5c4af53665ebe4970f3",
+      "sha256": "543652ca278bc34b54f4a52e15773993472e830911f206baf6c0223a249d349a"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_admin.py",
+      "bytes": 20370,
+      "git_blob_sha": "6bd5165108d43fdf9e0ece3cc12a34690b517de8",
+      "sha256": "05913bbd1b678852704ff294e016c60f13598f79a86d13550723ee3b15201f24"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-admin-config.json",
+      "bytes": 10754,
+      "git_blob_sha": "1ffdd001fe023811992165777390105ec0667655",
+      "sha256": "19e69cbf20e84b6feb510b431c6f224bb53dd1fd528bc09a2e14655c0c1b9998"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-launch-INACTIVE.json",
+      "bytes": 1298,
+      "git_blob_sha": "7d596b130de3ebe80e99859560e36fe864db7676",
+      "sha256": "d7d0adcda243bae0ef7c41e3fe088a818c6d32fd38d8e2de5b00520f8cc42768"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_artifacts.py",
+      "bytes": 23446,
+      "git_blob_sha": "3a8ef128ca037d68a0f0c700d4917c091e21e392",
+      "sha256": "d585a818b0b06df26ea5c0cd73db745f2698159804fbd696d0a93ba4604533ad"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_executor.py",
+      "bytes": 26693,
+      "git_blob_sha": "d3581d2266299e9da4e7ca4d15befae80e2fb71d",
+      "sha256": "6aa19c40241d47ad30e1afc7424c03c01e5073ce33499a2c8d54920aa7d35ad0"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162_after_upload.py",
+      "bytes": 19766,
+      "git_blob_sha": "dbc8a843a180016b9fa8008d783c0d15fed815fa",
+      "sha256": "e9fd402de884fa48aa5803e946ff4cda6d6d6a9ad9838d42966b3a8012bde10c"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run162-original-audit-layout.yml",
+      "bytes": 12011,
+      "git_blob_sha": "28f4c2459a16507f832e25516b4be11a4603d8a7",
+      "sha256": "bdd91e77a8c92c40a7905354474541a85ac79d8186c81968f17224fe29c1eded"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-original-audit-administration.md",
+      "bytes": 27216,
+      "git_blob_sha": "b42950d348b87ce2ee6739adc587d009a22616c2",
+      "sha256": "e3f336b32d6816807eda3fc08fd4d55c8445ae1ac3b927586f9f9273ca988d7e"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run162/run162-administrative-manifest.json",
+      "bytes": 8397,
+      "git_blob_sha": "c5f5562aee9414222dc13e4df36888b5efc57a9e",
+      "sha256": "a7453d88044dc98b74395a2c444461584508ba22d5068d7e31c3e2615535161a"
+    }
+  ],
+  "original_scientific_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_actual_failed_parent": {
+    "run_id": 46603395507,
+    "run_attempt": 1,
+    "artifact_id": 15465355615,
+    "artifact_name": "run158-full-46588052099-audit-46603395507-1",
+    "archive_bytes": 26057739,
+    "archive_sha256": "06f3107cd42bf4b432f72006a236288483b493dd5897958790e731034f4e2945",
+    "source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "admin_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575"
+  },
+  "input_scope": "The unchanged original Run158 six science files, unchanged Run162 three adapter/contract/request files, the real original failed-audit artifact and its genuine whole-upload continuation parents. No old Run38/40/41 numerical observation is an input.",
+  "search_definition": "For every whole text above, compare the target full path, exact basename, current Git and SHA256, original complete publication Git and SHA256, actual scientific run ID, and original output prefix. Whole text bytes and SHA256 independently match each row; no partial scientific body, AST, import, fixture, replay or numerical calculation was used.",
+  "matches": [],
+  "complete_text_count": 10,
+  "complete_text_bytes": 160554,
+  "scientific_execution": false,
+  "large_or_binary_body_read": false,
+  "refs_mutation": false
+}
