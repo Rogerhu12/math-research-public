@@ -89,7 +89,7 @@ H40实际双环比较在已测的两极窗口/三细化层均未给反转；固�
 
 [H43错位平行盘完整母](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)另开真实非旋转初g：全reach>.509、D0<5.06、δmat>1.54、δE>0已证；首真实34/run46546731059，独η55723.226/κτ2200461.23，档15439965095/199205682495ns；H44六源直接全q，整周期全空间ARAP/真C²拟合/中间自由上盘/独44×73/17相续，不变初g。旧H41/f2ee状态保留；补证所有跨盘真路径预算>.30，仍不授全g/reach。另已完整证Kirszbraun全材料短族及任意ε的C²全相上度量逼近，精确保双盘与首形；此族可塌缩，下Gram/嵌入/reach/δE仍要解。真实首返回继续接。
 
-B 两坐标旋转run46543194469真实0+0、官档15439330143/836216982169ns，独η.051315/.048599，全部旧P/q保；三源map307639从此父做两非交换全有限旋转及真实Green材矩，八旧网+256×29。旧首全时幅上界<.3只排该动作，未排新场。
+B 两坐标真实0+0后，[两Green真0+0](notes/2026-12-01-r940b-two-finite-green-rotation-fields-on-the-true-positive-frame-motions.md)run46546835910于01:03:51自然结束，官档15439919192/1500424249208ns，独256×29 η.051347/.049857、材下.088957/.264447。全真实q/P保持，三源map30879eeb从此作齐次四元数、各时段真实二次curl与同一位置恢复，九旧网+272×31独立留出；初g不重置，原首全时幅上<.3只排旧动作，完整Gram/reach/幅另求。
 
 [C周期Hermite完整证](results/R940C-periodic-Hermite-corrections-and-the-size-of-their-spatial-and-temporal-neighborhood.md)：空间六jet可独立指定，RKHS范数控一至三导与时间邻域；有限修峰须连周围及整网复测，固定显式g下实际F0可动，另有精确保F0条件核。原体张量界/全域包围仍需。
 
