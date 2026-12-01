@@ -1,0 +1,69 @@
+name: R935 bounded higher-order secondary responses and the two true primary ground faces
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-bounded-secondary-response-and-two-primary-ground-faces.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-bounded-secondary-response-and-two-primary-ground-faces.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  study:
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [shape, primary]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-r935-bounded-secondary-response-and-two-primary-ground-faces.json
+      TASK: ${{ matrix.job }}
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-bounded-secondary-response-and-two-primary-ground-faces.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install confirmed dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Restore the selected signed rectangle and only the spatial inputs used by this task
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          keys="original"
+          if [ "$TASK" = shape ]; then keys="original donor"; fi
+          for key in $keys
+          do
+            n=$(jq -r --arg k "$key" '.[$k].artifact' "$PROJECT/$CFG")
+            sha=$(jq -r --arg k "$key" '.[$k].sha256' "$PROJECT/$CFG")
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "$key.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$n/zip"
+            echo "$sha  $key.zip" | sha256sum -c -
+            unzip -p "$key.zip" summary.json > "$key.json"
+            test -s "$key.json"
+          done
+      - name: Run the actual unchanged material with saved checkpoints
+        run: |
+          python "$PROJECT/scripts/r935_continue_the_two_nearly_resonant_physical_trajectories_and_the_primary_face_roots.py" --config "$PROJECT/$CFG" --source original.json --donor donor.json --output result --job "$TASK"
+      - name: Save complete physical controls or directed primary face leaves
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: bounded-secondary-${{ matrix.job }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7

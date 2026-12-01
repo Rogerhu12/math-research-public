@@ -644,3 +644,14 @@ cfg4128指定同g889aa8ff…三真实cases，root逐行核；WF7229同时SHA校�
 finite_angle_ultra独立全文交叉核b217五件及EndCurvature/terminal_table_maps，根已完整证明85019ec保弦任正面积与7d5bade正degree面链。实际G+Bq两标确定轴和anchor，两个中央差方向各自完整重求λ，常数第6行与qK两份K令两个真标位移同时为0，固定原g/F0及D。五层/真23全部q与旧独占费按SHA恢复，不重付原计算。
 
 中心差的implicit tangent本轮作记录，实际非线性trial另解λ后乘f·.42阻尼；因此日志只称未阻尼单规则末端根，不写两规则共同相等，更不写全时总面积已匹配。每trial原全部XYZ/两谱/两κ/双序球真实复测，末端材料弦和整像另有向重证。facet每片真dyadic点N·(a−s)>0、整数所有边抵消给正degree，半径真整sqrt下包，源L1误差加最大伙伴L1全扣；与初深上比较除2得到单独δE。新几何若暂未证整像仍允许物理继续。
+
+
+## 2026-12-01 — H95两真6全伙伴的饱和位形与独立primary面实算
+
+<!-- reviewed-publication-key: r935-bound-both-real-secondary-fields-and-test-the-new-primary-faces-with-every-old-contact -->
+
+finite_angle_ultra独立全文核原七源002941及OcticWorld/Endpoint/Transferred；根完整核其数学paper已单独刊。按核发现三新网不包含全部旧峰，作者做最小714e663历史helper，peer全文核helper与dafe2c入口/db3445 cfg逐差，原其余源不变，根比对final0f8ef0映射。
+
+H92每真实leg的五Gram/两κ/两序±球源目标、原held meridian_load与at_full_upper各ordinal保留；leg1先由R还原公共材标，再选原leg1图，原33×69/.721优先精提取，否则原完整三donor在真实label重建。两分支端径/宏弦4标全在anchor pdist，实际新长度进入每轮求形（输出新的max，不伪称单列旧弦证）。候选与新wholeD之后原位回读，只有新字段构造成本，不重跑旧H92。
+
+真正两6全coeff与三donor各9响应/固定材料恢复、饱和两迹和坐标单调有向端已独立核；自由与保首速分支各实际求。primary独立job正规A两面仅新k3face传递/正域/符号叶，原整盒k13有向谱读原档；提交输入本身不授面符号，未解primary/C3/第五/初厚不作为停止空间后继的门。
