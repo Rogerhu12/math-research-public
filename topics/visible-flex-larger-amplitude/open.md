@@ -71,3 +71,5 @@ Run163恢复A2已实际普通提交96ce38cab865a4000eeed9e8f08cc569c87fe857，�
 Run116Repaired仅原46255233533/1自然完结的一份50007B派生报告退件，完整原52554B身份/历史恢复链、21全源参及失败结论保；原失败前版和全部未知/活父不退。122完整实际/准备输入版本无该报告消费命中；真实净量见[本次receipt](notes/2026-12-01-run116-repaired-completed-report-actual-retirement-receipt.json)，[全恢复说明](notes/2026-12-01-run116-repaired-completed-report-retirement.md)。Run163唯一恢复实际46722271888已于19:05:18启动，不重复首派；science PID及CLI原件仍待实际整读。
 
 R1295已给同一R1291 G、整内标条带v∈[-π/4,1]的固定宽有限真实等距族，显式正对称化与全阶H能量/黏性极限覆盖两负Kbank，保留实际极小p*>0；C1相位和全q SE3平移/旋转回归、全部±.30法管已付。小统一λ*不外推宏幅；接着做正肩/两mixed及完整横返、真实宏幅。[完整证明](results/R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)。
+
+Run99仅原自然rc0的50081B派生观察退件，原18阶段9complete/9数值失败及末端不足保；完整53源/控制+request、全参和原/现整件历史链已核。122已知输入版本无目标命中；[全恢复说明](notes/2026-12-01-run99-run128-completed-report-retirement.md)。Run159十二设计真完，原g唯一freeze后实际refine46722581554；Run160原unit9真续，164/165全部未完。

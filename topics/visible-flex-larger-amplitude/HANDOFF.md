@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T19:26:55.218135+00:00在公共Actions临时partial sparse clone真实git pull --rebase至2ea4d180af676618b7dac1e8733e59ec82ae1ac0；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T19:49:26.456601+00:00在公共Actions临时partial sparse clone真实git pull --rebase至6384a10d78660abc6a4845524f2bf0aedeb26abc；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。
 
@@ -16,13 +16,13 @@ root于2026-12-01T19:26:55.218135+00:00在公共Actions临时partial sparse clon
 
 ## 原科学续接
 
-- **Run159。** 真子46707259254：17:52全producer十一设计已完，05原D3 96/160、科学3260续算；上一轮十二job success不冒全设计完。无freeze/F3、161 INACTIVE。[producer](notes/run159-free-caps-46596944893.json)。
+- **Run159。** 19:08完整producer十二设计真完；唯一refine46722581554/PID2985自19:08:13，原g已freeze，F3未完、161 INACTIVE。05原raw15525289806保。[producer](notes/run159-free-caps-46596944893.json)。
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 522ca3ea9a1bdb41f027d7a095a03b1f9e2dd9cc
 
 - **Run161。** 原264列23496系数/三精度/32256×98与全部源参/父保，等159真F3，INACTIVE。[协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
-- **Run160。** 原unit6真raw15518117561/ledger2461696B保；实际unit7/46705551959/PID3924自17:40:07续算。1792评/1316负/476未决/256待只是原父计数，证书未完。[producer](notes/run160-continuous-certificate-46608349857.json)。
+- **Run160。** 真unit9/46726218214/PID3184自19:28:03续原预算；父unit8 raw15530076807/ledger3010560B保。C1累计2304评/128split、1549负/627未决，证书未完。[producer](notes/run160-continuous-certificate-46608349857.json)。
 
 <!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 5f82cbee8d71334f171217c3aaa652fa828a159e
 
@@ -50,22 +50,22 @@ root于2026-12-01T19:26:55.218135+00:00在公共Actions临时partial sparse clon
 
 - **根15旧净量。** 194净325877；205直接76434/整题74151；157直接215769/整题214392B。各批不重计、源参/父/失败保，完整恢复在旧H/open。
 
-- **Run164。** 唯一46688370893，18:28全producer全部设计未完；末报告00/01/02/03/04/06/09/10为32/96、11为64/96，05/07/08仍无报告。全原预算保。[producer](notes/run164-rank-one-torus-46688370893.json)。
+- **Run164。** 唯一46688370893，19:27完整producer：00/06/09/11 D1 64/96，其余32/96；十二设计均未完，原预算不变。[producer](notes/run164-rank-one-torus-46688370893.json)。
 
 - **160 unit2。** 全25203B reader log已读：科学3861 rc0、上传HTTP404、真ledger1232896B及256新/总768盒分记，未完。完整原件receipt见下。
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
 
 <!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull 58dc2b83028305d74f9b078d60576acb08e5ec52
 
-- **R1288。** 精确同g、明确时间正则下，全相截圈曲率半周期对称迫全刚；全torus均曲率能量已证。一般无对称/C²仅连续族未排。[证明](results/R1288-an-exact-circular-tube-flex-must-break-half-period-symmetry-of-transverse-curvature.md)。
+- **R1288。** 精确同g且具原时间正则时，截圈曲率半周期对称迫全刚并有均曲率能量恒等式；无对称/C²仅连续未排。[全证索引](results/INDEX-after-R874.md)。
 
 - **218四组已真退。** 105/108/109/124仅六已完报告，四直接净261428B、四整题净256726B；124未知standard-forward及所有全父/源参保。完整actual receipt已读，[实际发布](notes/2026-12-01-actual-publication218-four-retirements-and-run165-science.md)。
 
-- **Run165。** S2d1ef93e…/A3d7c6d82…；唯一46708577809，完整bootstrap21999B log实返CLI首派；17:57全producer十二科学PID、rc null。全源/预算/微轨迹保，main首启INACTIVE。[协议](../../.github/administrative/visible-larger-run165/run165-administration.md)。
+- **Run165。** 唯一46708577809，19:18全producer十二真微状态D1 normal，完整非线性迭代仍0，04/08 Krylov1、其余0；全raw/原预算保，main首启INACTIVE。[协议](../../.github/administrative/visible-larger-run165/run165-administration.md)。
 
-- **R1289。** 真实径向长度付有限cuff姿态；全reach付薄宽O(w³ᐟ²)，精确嵌套类宏动消失。只排该类，宽肩仍开。[证明](results/R1289-planar-cuff-pose-bounds-and-the-vanishing-motion-of-uniformly-thick-nested-thin-donors.md)。
+- **R1289。** 有限cuff姿态界及reach迫均厚嵌套薄donor宏动消失；只排该类，宽肩仍开。[全证索引](results/INDEX-after-R874.md)。
 
-- **R1290。** 十波实际负K单支特征在123L/10内离开；不排折返换支，不付glancing全逆/核/共同g。[证明](results/R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md)。
+- **R1290。** 十波负K单支123L/10内离开；折返换支/glancing全逆/共同g未付。[全证索引](results/INDEX-after-R874.md)。
 
 - **R1291。** 只改一次初截圈，真两平环/全部6jet/三world矩、全reach≥.317及初g<1.87e−5已付；比较场终纵Gram>1.8，非共同g。[证明](results/R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md)。
 
@@ -77,6 +77,6 @@ root于2026-12-01T19:26:55.218135+00:00在公共Actions临时partial sparse clon
 
 - **R1294。** 同一G正窗有限收缩、真实标对<2.015和整个±.317法管注入；双正K肩同相宽付，完整横返/四目标标仍欠。[证明](results/R1294-a-finite-positive-window-contraction-with-global-signed-normal-injectivity.md)。
 
-- **最新真实发布/首派。** 219/165首启全log已读；220四main commit/三全blob核齐。221真46716800336 success：A2=96ce38ca…、事实=22304e45…。220/221原log仍待metadata整读。[完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。
+- **最新发布。** 220–222实际main/全件身份已核；223真46725503500两普通提交：RET116 2ea4d180…、R1295 62b3e6db…。116直接净29530B，历史whole件/失败保；220–223全log仍待metadata整读。
 
 - **R1295。** 同一G内标整条带[-π/4,1]固定宽精确族、全q SE3及±.30法管已付；相位仍小，完整横返/宏幅未付。[证明](results/R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)。
