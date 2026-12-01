@@ -404,3 +404,14 @@ C¹时间取值C²空间由统一线性空间平滑及时间平滑合法把已�
 新008b9609d321ba38aa50a37af378d6c17d0d8792与旧0ad0ebb…精确前缀核对，新增节全读。H白化的Aq=vec(XᵀWDq)，P、L分别为ran Aᵀ与ker A正交基，任有限XYZ q=Pp+Lz，代价恰||p||²+||z||²。真实Y+DPp的两手性SVD值是新内层起点，不把原协方差常数沿外层复用。全最小预算为至多rank A≤9维外层的||p||²加原secular内层最小预算；有限可行极小由紧代价子水平和距离连续达。
 
 固定总预算R，对|p|²+u²=1、u≥0和||z||≤1写q=R(Pp+uLz)，恰覆盖完整成本球，ker维0亦保p球的内部。固定同z时系数距离≤R半球距离，距紧O(3)轨道的加权位置距离1-Lipschitz，故两个内层sup差≤R||D||ε。该界只认证所选正权有限目标的最优值，不能上界全闭面带标签sup；真实空间曲率、原双序球、未标记像差仍各自检查。有限外层亲形跨协方差方向无需另启动旧科学量。
+
+
+## 2026-12-01 — H88保持真Jacobi校准的非偶新母与全空间应变共轭
+
+<!-- reviewed-publication-key: r935-non-even-projective-middle-with-the-same-exact-jacobi-root -->
+
+完整0b1719c46309bc47cf40185a5417ae75a8547542逐式核；root另打开Izmestiev arXiv0804.2694v2 HTML的Prop3.9式(16)，明确古典Darboux–Sauer首速对应不作新定理，本文给本母的全三Gram强迫/高阶实际RHS及全几何转移。h的Schwarzian为0，d^-1/2仿射，二次求导(Uf)″=Vf″，两极半径平方(1−z²)[b+(1−b)h²]及真实圆盘正则。伴随配对保旧真正Fredholm；旧20能量证只even，新的非偶强迫拆旧even/odd，原k3正ground全区间简单不授其它k的奇谱gap。
+
+真Klein图T=(jP,(Z−α)/(1−αZ))与速度𝓥=(jWh,Wz−αP·Wh/(1−αZ))全部交叉项取消，L_T(𝓥W)=j²L_XW。真实第n级RHS=−ΣdWiᵀdWn−i在新欧氏本体计算，不能把旧有限路径或旧三/五阶work符号直接搬运。反射规范中±α的水平谐pairing相同，不期待α一阶调节。
+
+单位球自同构、两极固定给新未加L middle真D2；projective exact chord和双向Jacobian L_A=(1+2A)/(1−A)给整reach≥.299(1−A)/[(1+A)L_A³]，A≤1/32严格>1/5。之后正L须付σmin²/σmax和直径σmax因子；原椭圆σ≈.73时不得把该1/32结论自动升级为全椭圆.1D。非偶母全中央三张量可能非零，但ℓ³分量的一阶刚姿轨道全部被角频1/2/3积分消；真m3首速的正积分与完整紧O3张量轨道切判据给某小非零像差，尚不提供要求的宏观闭等距族。

@@ -112,6 +112,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B11 释放全部协方差](results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md#freeing-the-covariance-in-at-most-nine-dimensions)：保原零covariance最小代价全文。H白化后ran Aᵀ⊕ker A把任意全XYZ分成至多9维真实cross-covariance外层与原secular内层；每外点重新算两parity起始值。预算R的半球ε网给有限加权最优幅误差≤R||D||ε，不给全材sup上界，实际可用不同亲形的可达cross增量作候选。
 
+- [H88 真非偶射影母](results/R935-a-non-even-projective-meridian-with-the-same-jacobi-calibration.md)：h=(z+α)/(1+αz)、U=d^-1/2∘h、V=d^3/2∘h精确传每个meridian算子和双极，∫Uf·VJ=∫fJ。旧even逆照用，新odd不能从旧20表推；空间速度jWh/Wz−αP·Wh/d0使三Gram线性算子恰乘j²，高阶真实欧氏二次RHS重做。未加L的新母D=2、|α|≤1/32整reach>1/5，非中央对称三矩仍给真小负载δE；后L/载荷初端另算完整D，不授宏幅或有限等距。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
