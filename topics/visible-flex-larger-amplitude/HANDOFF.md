@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T16:57:08.480783+00:00在公共Actions临时partial sparse clone真实git pull --rebase至693bac0b0911dad048aa73c256e9687210f78d67；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T17:24:45.216073+00:00在公共Actions临时partial sparse clone真实git pull --rebase至fd45e2019fe3839732129a50775bab6ce6ce94a2；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。
 
@@ -12,17 +12,17 @@ root于2026-12-01T16:57:08.480783+00:00在公共Actions临时partial sparse clon
 
 ## 完整历史与续接
 
-[本次前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/d6d6df3978a5f05a3065361f2c9b8d1272f667fb/topics/visible-flex-larger-amplitude)（H9065B/Git586a92a9c2bf667da90038c57c88223305c320ff；open18202B/Gitc1693b3254047994cc57be4aeaa24d51b09becd4；log11197B/Gitba9b446bb6e54686b38e92c8247295008ec6f700）逐字保全部旧限定、父/未知/prepared与更早链。原证明和源参均原位，[完整索引](results/INDEX-after-R874.md)。
+[整理前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/368085830499292639d9cdee3eca95e797dd4d82/topics/visible-flex-larger-amplitude)（H9558B/Git79f3e35e3282e437aa09b3232993a08d6976ee7e；open21502B/Git3695a9692c964bb4865ab1bb29e0be74d8c4c736；log16291B/Git12ddf27b172411cf93a8f4f7a6ea1bc7174876aa）逐字保全部旧限定、实际身份、父/未知/prepared及更早链。原证明/源参原位，[完整索引](results/INDEX-after-R874.md)。
 
 ## 原科学续接
 
-- **Run159。** 16:21实核唯一46643373209：00/01/02/03/06/07/08/10/11九原设计完整，04/05/09科学继续；18真artifact。原S/A1 bab735a6…/A2 fe6afcfe…，全父/预算保，无freeze/F3，161 INACTIVE。[producer](notes/run159-free-caps-46596944893.json)。
+- **Run159。** 16:48原46643373209九设计完整；04/05/09末D3为129/64/128，实际PID10057/8352/8038续算。全父/预算保，无freeze/F3，161 INACTIVE。[全producer](notes/run159-free-caps-46596944893.json)。
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull cfd91e92f2d55f72525beb46224ab5c75984f60d
 
 - **Run161。** 原科学/十行政、264列23496系数/三精度/32256×98预算原样；等159真F3，INACTIVE，三S/A/O及全父保。[协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
-- **Run160。** unit4/46667730295真success/raw15503238052、ledger1847296B全保；唯一unit5/46679221802真PID3392于15:45:19开始，16:21科学在运行。1280评估仅父进度；S/A2/O/预算不改。[producer](notes/run160-continuous-certificate-46608349857.json)。
+- **Run160。** unit5真success/raw15511752435、ledger2150400B保；唯一unit6/46694146659/PID3389于16:43:35起科学续算，1536只父计数，S/A2/O不改。[全producer](notes/run160-continuous-certificate-46608349857.json)。
 
 <!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull fb3ef28a9a3b3360384aee0f04a8fa24c175e16e
 
@@ -36,51 +36,36 @@ root于2026-12-01T16:57:08.480783+00:00在公共Actions临时partial sparse clon
 
 <!--run162-original-report-read--> Run162实际原completed-original-audit-with-explicit-layout-repair 46620596408已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run162-original-reports-46620596408/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。
 
-- **R1260–1272。** 纵period/剪切、共形µ、torsion、单谐波/平截圈排除、四同g带、三平移与整纵圈条带已付；全横返回/宏幅/共同g仍欠。全部常数及限定在完整旧H/open/索引。
+- **数学已付与缺口。** R1260–79付真实局部/整bank/两world period等原范围，完整两函数回传与宏共同g未付。R1280–85付两整横行、四标、固定N全纵低模局部逆、厚度全尾及必要障碍；只小η真实可达，不能外推宏延拓/强C²/floor。R1286/87的全E(3)像差与初始设计稳定性均为严格条件证书，实际全g解仍欠。所有原范围、常数与逐条证明在[完整索引](results/INDEX-after-R874.md)。
 
-- **Run163。** 16:21实际46643287633：01/02/03/04/06/07/08/09/10/11十原设计完整；05/PID10478仍D3，00/job142627816135已failure但science退出/异常/最后完整状态未知，无00/05 raw。旧00/PID7793不冒活。S ec15f4cf…/A a3010f44…，无freeze/F3、原预算保。[producer](notes/run163-periodic-torus-46643287633.json)。
+- **Run163。** 17:07原46643287633外层failure；十一设计真完整，00/job142627816135退出/异常/末完整态未知、无raw；旧PID不冒活。协调器已保control15515051505且未续派，无freeze/F3，查原断点而保十一完成父。[全producer](notes/run163-periodic-torus-46643287633.json)。
 
 <!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull b4da2ffb029e5c2e7a3fb86568f63de6d2162c51
 
 ## 实际发布与容量
 
-- **210–215已推。** 215四条普通CLI：NAV 2d8119b9、RET157 5b8e2350、R1284 29a834bb、READ160U2 d6d6df39；首条NFF即时rebase后成功。完整23513B公共log已读；末topic199773327B。本机16:01:42真pull d3bed85c，双README未变，旧本机失联执行不冒成功。
+- **210–217已推。** 215四条NAV/RET157/R1284/READ160U2、216四条NAV/R1285/R1286/ACTUAL215、217 R1287均真普通CLI；215首条NFF即时rebase后成功。完整三job log23513/22790/20243B已整读，各实际容量单记，非计划值。原记录与[最新事实](notes/2026-12-01-actual-publications216-217-and-original-run160-164-returns.md)保全身份。
 
 - **误触已纠正。** 159旧control跨main快进触13push；cleanup46643827144七pending实际取消、六终态不动，全13终态，未碰main/正式dispatch。后续只新建独立control；[完整回执](notes/2026-12-01-run159-control-unintended-pushes-and-actual-undo.md)。
 
 - **根15实际退件。** 194净325877B；205毛184107−recipe99286−receipt8387=净76434B，导航另2283、实topic减74151B；两次分立，不重计旧收益。全源参/独立输入/run/whole身份保留。
 
-- **R1273–1281。** 真负/正bank、跨fold、全q闭合、旧标排除、厚宏比较与两横行/角面积已付；两整bank/v返回共同零及全纵Gram仍欠。完整原范围/常数见旧H/open/索引。
-
-
-
-
-
-
-
-
-
-
-
-- **R1282/1283。** 全两横行/六标及固定N纵低模真邻域逆；reach付O(N⁻²)全尾。N12000/η≥1−1e−7若真可达给<8.6e−7，但只小η已付；宏延拓/强C²/floor欠。[索引](results/INDEX-after-R874.md)。
-
-- **Run164。** S 3c82e6c479a9b360b50c64948f1fa7647e1a4691/A 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae；新control精确A，launch fb7d4104的bootstrap46687999549真success，唯一原design46688370893观察queued，无科学PID。main INACTIVE，12D/唯一冻g/F1–3/全审计预算原样。[协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。
+- **Run164。** S 3c82e6c4…/A 0e3a44e3…；唯一原46688370893于17:14全producer实见12科学PID、rc null，尚无原步骤报告/完成设计。main INACTIVE、全部原预算保，不复首派。[全协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。
 
 
 
 - **Run157 A1已实际退。** 真5b8e2350：三原已完派生副本265227−recipe45936−receipt3522=直接净215769B，本条含导航实topic减214392B。完整源参/原失败/十二设计/真父不动，[资格和恢复](notes/2026-12-01-run157-completed-a1-reports-retirement.md)；旧退件不重计。
 
-- **R1284。** 全空间两横行/厚度类有真Π1000低模禁区；两实际端点及厚闭非圆路径绕过它，纵共同g仍欠。[证明](results/R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md)。
 
-- **160 unit2原件读取。** 新control99248895只改status；reader46688053755/job142787414412已真success，三精确小原件正文待root整读实际log。main INACTIVE、原unit1不改，无科学POST/重跑。
+
+- **160 unit2已整读。** 25203B实际reader log全文已读：原PID3861 rc0与record-upload HTTP404分开；真ledger1232896B、256新/总768盒，证书未完。仅whole身份入Git、无重跑，[全事实](notes/2026-12-01-actual-publications216-217-and-original-run160-164-returns.md)。
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
 
 <!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull 48df9bd3309bbaba40b40fb51d74244b88282839
 
-- **R1285。** 闭内圈厚度完整排旧.46目标；新.40/.73耦合时钟全tube/四标与固定N局部逆已付。只小η已构造，1ppm仍条件；额外长标禁止。 [完整证明](results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md)。
 
-- **R1286。** 全1ppm+末reach≥.30时四标中距≤1.75强制全E(3)影像差≥1e−4。含新.40真初g/十波独立输入；是严格条件证书，非全g存在。 [完整证明](results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md)。
 
-- **ACTUAL215。** [完整实际记录](notes/2026-12-01-actual-publication215-and-original-run164-launch.md)保四CLI提交/完整log身份、157实际净值与原164/160两新激活。环境失联前本机未执行launch；仅新control经连接器建立，main无API写入；实际公共后续必须查真实返回。
 
-- **R1287。** 十波同材料域允许G距g*≤2e−5、实际F0和终四标各误差≤4e−5；真全1ppm/reach≥.30即保D0<2.800105、δmat>.626、δE≥6e−5。只严格条件证书，joint构造/精化仍欠。[证明](results/R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md)。
+
+
+
