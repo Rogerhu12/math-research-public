@@ -4,13 +4,13 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：b85f1040dd49c4ec2376fd31f8e6ae7657cabc35**（2026-12-01 20:24:06 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：bc3bcf464f3a384a33669dae4cecb200d09c7d03**（2026-12-01 20:27:23 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
-最近真实pull **19:25:40至6fd6ddab74634f869e31a1c37b350f49edac4e0f**；主46725359869/job142921685704及备用46725359724/job142921685964（19:25:33）完整日志分别读，两README相对bc4d7593空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-1925.md)。13272blobs/113467207B无超限MD；下次实际≤20:25:40。1955请求19:53:46已写；run46731559477/46731559191仍排队，22.04备用46734614096亦排队，现加macos14只读备用（同一请求基线）。全部待实际日志，不把请求当完成。
+最近真实pull **20:16:38至2b0a71df20dd3dfd35ba556a9099d7c1390a8c30**；主46731559477/job142944020468（20:14:53）、24.04备用46731559191/job142944017439（20:15:06）、22.04备用46734614096/job142954973288三份完整日志已读。两README相对c6ec485d全空差异；[回执](notes/2026-12-01-actions-rule-pull-receipt-2014-2016.md)保各实际头。13309blobs/113999573B无超限MD；下一实际≤21:16:38，约20:45请求。macos14备用aa1ef582另待日志；job状态曾滞后，不能当实际时间。
 
 原生16:40 partial clone后失联，17:44恢复中executor再次变更；[记录](notes/2026-12-01-native-recovery-interruption-1744.md)。19:17及20:03:57只读pwd仍无可用环境，旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-composite-Mordell-power.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-pull-receipt-2016.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局CM输入、最高标记与本轮伴随结论
 
@@ -79,7 +79,7 @@ global1779原Gaussian D的三二商/Hasse商及Ramanujan流仍未付单位；不
 
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
-1788–93已登记；1794预留真whole内Z稀疏规范与全高带首返。O2转原r=p的同一Mordell虚单位/两个角型深槽，保旧类群/固定坏位/最高Teich。O1继续指定根/原球形周期，global1779继续D。
+1788–93已登记；1794真whole内Z稀疏规范/双高尾与1795同一Mordell虚单位角型深槽稿待核推，仍保实际原格/坏位/Teich。20:17:56 API限流仅只读失败，20:24已恢复并推1793。O1继续指定根/原球形周期，global1779继续D。
 
 1712 BSD1未付、16/7窗条件性；旧JKP/Zhang立方排支及反扭秩零撤回，非整EDS不套B₁1，Euler/Bernoulli/调节子/Wieferich零支、h3/h4及p1019/K₂/K₈/3511/1093量词全部保留。O0–O6全OPEN，继续原未付方向。
 
