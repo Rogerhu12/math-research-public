@@ -51,6 +51,38 @@ def recover(cache,out,req):
     return state,base,peak
 
 
+def restore_prior_edge(cache,out,request):
+    source=request['edge_source']
+    aid=int(source['artifact']);archive=cache/f'{aid}.zip'
+    if not archive.exists():
+        subprocess.run([sys.executable,str(HERE.parents[1]/'scripts/resume_a1252693/recover_artifacts.py'),
+                        '--out',str(cache),str(aid)],check=True)
+    with archive.open('rb') as stream:
+        if hashlib.file_digest(stream,'sha256').hexdigest()!=source['sha256']:
+            raise ValueError('Prior C1 refinement ZIP checksum mismatch')
+    with ZipFile(archive) as z:
+        def payload(name):
+            member,=[v for v in z.namelist() if Path(v).name==name]
+            return z.read(member)
+        state=payload('C1-E24.npz')
+        if hashlib.sha256(state).hexdigest()!=source['state_sha256']:raise ValueError('Incorrect E24 field')
+        (out/'C1-E24.npz').write_bytes(state)
+        summary=out/'C1-controlled-comparison.json'
+        if not summary.exists():
+            old=json.loads(payload(summary.name))
+            if old['size']!=request['size'] or old['levels'][-1]['elements']!=24:
+                raise ValueError('Mismatched previous physical size or refinement level')
+            old['E24ExtensionSource']=source
+            write_json(summary,old)
+
+
+def trace_summary(traces):
+    free=[row for name,row in traces.items() if name.endswith('/free')]
+    fixed=[row for name,row in traces.items() if name.endswith('/fixed')]
+    return dict(freeMin=min(v['strainMin'] for v in free),freeMax=max(v['strainMax'] for v in free),
+                freeVm=max(v['vmMaxMPa'] for v in free),fixedVm=max(v['vmMaxMPa'] for v in fixed))
+
+
 def active(b,k,local_m):
     ids=[1]
     for h,m in enumerate(b.m):
@@ -76,10 +108,14 @@ def changes(current,prev):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
-    p.add_argument('--request',type=Path,required=True);p.add_argument('--elements',type=int,choices=(12,24),required=True)
+    p.add_argument('--request',type=Path,required=True);p.add_argument('--elements',type=int,choices=(12,24,48,96),required=True)
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     req=json.loads(a.request.read_text());k,m,nr,nt=GLOBAL;ne=a.elements;local_m=8 if ne==12 else 10
     if req['size'] not in ('H150','D150'):raise ValueError('Unknown size')
+    if ne>=48:
+        restore_prior_edge(a.cache,a.out,req)
+        previous=json.loads((a.out/'C1-controlled-comparison.json').read_text())
+        if ne==96 and previous.get('edgeTraceAccepted'):return
     src,baseline,oldpeak=recover(a.cache,a.out,req)
     geom=Q151Geometry.from_cache(a.cache)
     c=1. if req['size']=='H150' else geom.height/D
@@ -94,7 +130,7 @@ def main():
     shell.conditioner=lambda *args,**kwargs:(ind,P,val)
     control=HeldPath(shell,phase_symmetry=True,fix_amplitude=True)
     edges=edge_knots(ne)
-    x=transfer(src if ne==12 else a.out/'C1-E12.npz',shell,k,edges)
+    x=transfer(src if ne==12 else a.out/f'C1-E{ne//2}.npz',shell,k,edges)
     initial,grad=shell.value(x)
     oldpart=ind>=2
     oldpart[oldpart]=(np.mod((ind[oldpart]-2)//3,shell.basis.shape[1])>=k)
@@ -120,7 +156,7 @@ def main():
     with TemporaryDirectory() as temp:
         xpath=Path(temp)/f"{req['size']}-s{nr}-u{nt}-edge{ne}.npz"
         physical_x=x.copy();physical_x[2:]*=c
-        np.savez_compressed(xpath,x=physical_x,coeff=c*coeff,globalK=k,edgeKnotsD=edges,auditEdgeKnotsD=edge_knots(24))
+        np.savez_compressed(xpath,x=physical_x,coeff=c*coeff,globalK=k,edgeKnotsD=edges,auditEdgeKnotsD=edge_knots(max(ne,24)))
         peak=check(physical,xpath,.05,256,96,256,knots=True,order=4)
     write_json(a.out/f'C1-E{ne}-peak.json',peak)
     vals=observation(peak,final);baseline_metrics=observation(oldpeak,baseline)
@@ -135,6 +171,17 @@ def main():
           sineMm=final['controlRadialSinMm'],cosineMm=final['controlRadialCosMm'],
           minAreaRatio=final['minAreaRatio'],nativeVsG4Relative=abs(final['U']-peak['UNmm'])/peak['UNmm'],
           oneSidedClampTraces=peak['oneSidedClampTraces'],globalHotspot=peak['faceVmMax']))
+    for level_row in prior['levels']:
+        level_row['clampTrace']=trace_summary(level_row['oneSidedClampTraces'])
+    if ne>=48:
+        coarser=prior['levels'][-2];finer=prior['levels'][-1]
+        trace_delta=changes({key:finer['clampTrace'][key] for key in ('freeMin','freeMax','freeVm')},
+                            {key:coarser['clampTrace'][key] for key in ('freeMin','freeMax','freeVm')})
+        finer['traceAdjacentRelativeToFiner']=trace_delta
+        crit={key:(.01 if key=='G4UNmm' else .02) for key in vals if key!='amplitudeReactionN'}
+        prior['edgeTraceAccepted']=bool(finer['projectedGradientInf']<=2.e-5 and
+            coarser['projectedGradientInf']<=2.e-5 and all(finer['adjacentRelativeToFiner'][key]<=t for key,t in crit.items())
+            and all(v<=.02 for v in trace_delta.values()) and finer['clampTrace']['fixedVm']<1.e-8)
     write_json(summary,prior)
     print('CONTROLLED C1',req['size'],ne,json.dumps(prior['levels'][-1]),flush=True)
 
