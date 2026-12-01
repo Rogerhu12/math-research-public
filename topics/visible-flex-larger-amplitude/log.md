@@ -295,3 +295,9 @@ Run157完整原审计已确认失败后继续独立Run159：六新科学文件�
 Run159的18新件+3原依赖已核actual main，S=A固定bab735a6…；首启原joblog21542B完整已读，CLI实际一次返回design46596944893，十二worker已进原执行步骤。当前note完整25223B记录实际6个首子进程；其余不补造。Run158十二原设计全完，真实协调返回refine46596424172，g08aab08f…已冻且原精化启动；数值质量/实际F3未冒称。全部原预算、真父、保护件继续。
 
 本条公共Actions真实CLI pull于2026-12-01T07:22:39.210731+00:00至472605047fa4b4756dcaa39d8beaf7e9d0cc2c73后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run160-original-continuous-certificate-input — Astra-larger-e4e2a2bf-20261126
+
+独立连续证书六件全文已读；完整F3系数保留，通过严格余项/二进制舍入包围与完整closed box forest覆盖验证，实际绑定原六输入和D3/F1–3状态、唯一g与原预算。原six-code接口静读核source_identity精确相同；只修合同norm表格格式并同步whole身份。新行政号160将接实际F3全artifact后执行原2048初盒、三级split/degree和256完整盒续跑；当前F3未出现，不制造父包或完成旗标。原158/159源、参数、时间/精化预算与所有保护件不动。
+
+本条公共Actions真实CLI pull于2026-12-01T07:32:29.496867+00:00至32d8d0335c30df031c398c3e7f6fe6228749a0e1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

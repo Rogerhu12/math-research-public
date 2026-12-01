@@ -1,0 +1,255 @@
+{
+  "schema": "run158-independent-continuous-certificate-request-v1",
+  "status": "PREPARED_FULL_BUDGET_UNBOUND_TO_ACTUAL_FINAL_F3",
+  "execution_scope": "A new independent public Actions chain for the actual once-frozen Run158 F3 field. It does not modify or restart the original Run158 design/refinement/audit chains.",
+  "source_commit": null,
+  "source_commit_rule": "Fill only with the actual ordinary-git-published commit containing these complete reviewed source bytes; the scientific checkout must use that immutable commit.",
+  "complete_sources": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_arithmetic.py",
+      "bytes": 20769,
+      "sha256": "acf8e213cbd75d9c9a721d606887050e47581597e96058ec84783221046b8b19",
+      "git_blob_sha": "b928cad3cf991bd6079e6553cc02844f6b7c79a9"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_geometry.py",
+      "bytes": 22333,
+      "sha256": "e82e31eda936bf497e7ef36e11b11407b39777a97742d03fcb9a94ed31c3e007",
+      "git_blob_sha": "0969d6b5a98f6a0320323130b92426b09a52f8ac"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+      "bytes": 36141,
+      "sha256": "2b2ad6aa18cb500dba1e0e436791312c1a8b290276f3d522df80fac3cc61f635",
+      "git_blob_sha": "3fe7ed5c54ef65795d8630a543ae01c113b2499e"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+      "bytes": 12461,
+      "sha256": "38d8a3f763758f6de5f477bf02af6f3879f25c4eb39c26ff52b2e42ee4d01e05",
+      "git_blob_sha": "2dad7d224c1cdf96edecfb6987f2be4513a3d486"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-contract.md",
+      "bytes": 28193,
+      "sha256": "9c6a47210d147f9f25f7bcf38a457c50e63a065e75de7daeebc07b637bd5d4b3",
+      "git_blob_sha": "6babce5a4346af3c2d890191decb963633e6fbe2"
+    }
+  ],
+  "entrypoint": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+  "parameters": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+  "contract": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-contract.md",
+  "environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 binary64, round-to-nearest for basic arithmetic",
+    "package_versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "torch": "2.5.1+cpu",
+      "matplotlib": "3.9.2"
+    },
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "maximum_threads": 4,
+    "install_report": "Actual complete pip --report is kept in the public artifact with wheel hashes.",
+    "arithmetic_assumptions": "The public worker checks fegetround()==0, binary radix 2, 53 mantissa bits and an 8-byte numpy float64. Subnormal interval endpoints are widened by bit tests before arithmetic; flushed intermediate subnormal values are covered by the explicit smallest-normal allowance. No BLAS or transcendental libm error assumption is used."
+  },
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_root_run": 46588052099,
+  "actual_original_refinement_run_observed": 46596424172,
+  "actual_original_metric_sha256": "08aab08f43f9546bff9186b1b2f0e383a2093de1dc26a57b737165bf855070d4",
+  "actual_original_frozen_record": {
+    "bytes": 21866,
+    "sha256": "a3aeec95726c4413c04fe7f81bf58acd5d43a2dafde8144e7ff8ccb00eccd022"
+  },
+  "original_final_parent": null,
+  "actual_final_parent_rule": "There is no completed F3 archive in this prepared delivery. Do not infer or invent any final artifact id, final x hash, completed-stage receipt or completed final state. Build the binding only after downloading and verifying the actual whole original archives.",
+  "input_binding_schema": {
+    "schema": "run158-actual-final-certificate-parent-v1",
+    "original_source_commit": "literal actual original immutable source commit",
+    "original_root_run": "positive actual integer, exactly 46588052099",
+    "certificate_source_commit": "actual immutable certificate scientific checkout commit",
+    "actual_parent_artifacts": [
+      {
+        "run_id": "positive actual integer",
+        "artifact_id": "positive actual integer",
+        "artifact_name": "actual full name",
+        "archive_bytes": "positive actual integer",
+        "download_sha256": "actual verified lowercase 64-digit whole ZIP SHA256"
+      }
+    ],
+    "files": {
+      "frozen_record": {
+        "path": "actual restored path relative to --input-root",
+        "bytes": "actual complete integer",
+        "sha256": "actual complete file SHA256"
+      },
+      "frozen_input": {
+        "path": "actual restored path relative to --input-root",
+        "bytes": "actual complete integer",
+        "sha256": "actual complete file SHA256"
+      },
+      "F1_complete": {
+        "path": "actual restored path relative to --input-root",
+        "bytes": "actual complete integer",
+        "sha256": "actual complete file SHA256"
+      },
+      "F2_complete": {
+        "path": "actual restored path relative to --input-root",
+        "bytes": "actual complete integer",
+        "sha256": "actual complete file SHA256"
+      },
+      "F3_complete": {
+        "path": "actual restored path relative to --input-root",
+        "bytes": "actual complete integer",
+        "sha256": "actual complete file SHA256"
+      },
+      "refinement_record": {
+        "path": "actual restored path relative to --input-root",
+        "bytes": "actual complete integer",
+        "sha256": "actual complete file SHA256"
+      }
+    },
+    "certificate_files": {
+      "run158_certificate_arithmetic.py": {
+        "bytes": 20769,
+        "sha256": "acf8e213cbd75d9c9a721d606887050e47581597e96058ec84783221046b8b19"
+      },
+      "run158_certificate_geometry.py": {
+        "bytes": 22333,
+        "sha256": "e82e31eda936bf497e7ef36e11b11407b39777a97742d03fcb9a94ed31c3e007"
+      },
+      "run158_certificate_driver.py": {
+        "bytes": 36141,
+        "sha256": "2b2ad6aa18cb500dba1e0e436791312c1a8b290276f3d522df80fac3cc61f635"
+      }
+    },
+    "parameter_identity": {
+      "bytes": 12461,
+      "sha256": "38d8a3f763758f6de5f477bf02af6f3879f25c4eb39c26ff52b2e42ee4d01e05"
+    }
+  },
+  "continuation_parent_schema": {
+    "schema": "run158-certificate-actual-worker-parent-v1",
+    "run_id": "actual completed preceding certificate worker run",
+    "artifact_id": "actual whole preceding certificate-state artifact",
+    "artifact_name": "actual full artifact name",
+    "archive_bytes": "actual downloaded ZIP size",
+    "download_sha256": "actual verified whole ZIP SHA256",
+    "ledger_identity": {
+      "bytes": "actual complete extracted SQLite bytes",
+      "sha256": "actual complete extracted SQLite SHA256"
+    }
+  },
+  "science_command_template": [
+    "python",
+    "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+    "--original-source",
+    "ACTUAL_ORIGINAL_IMMUTABLE_CHECKOUT",
+    "--input-root",
+    "ACTUAL_RESTORED_ORIGINAL_INPUT_ROOT",
+    "--input-binding",
+    "ACTUAL_FINAL_PARENT_BINDING_JSON",
+    "--parameters",
+    "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+    "--out",
+    "ACTUAL_CERTIFICATE_STATE_DIRECTORY"
+  ],
+  "resume_additional_arguments": [
+    "--resume-parent",
+    "ACTUAL_PREVIOUS_CERTIFICATE_PARENT_JSON"
+  ],
+  "original_algorithm": {
+    "schema": "run158-original-post-certificate-budget-v1",
+    "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "original_final_stage": "F3",
+    "initial_cover": {
+      "charts": 4,
+      "u_cells": 8,
+      "angular_z_cells": 16,
+      "time_cells": 4
+    },
+    "levels": [
+      {
+        "name": "C1",
+        "local_total_degree": 3,
+        "split_budget": 40000
+      },
+      {
+        "name": "C2",
+        "local_total_degree": 5,
+        "split_budget": 160000
+      },
+      {
+        "name": "C3",
+        "local_total_degree": 7,
+        "split_budget": 640000
+      }
+    ],
+    "worker_complete_box_evaluations": 256,
+    "maximum_depth_per_axis": 36,
+    "elliptic_series_terms": 256,
+    "rational_scalar_exp_terms": 48,
+    "rational_scalar_sine_cosine_terms": 41,
+    "rational_scalar_atan_terms": 96,
+    "taylor_atan_terms": 48,
+    "radius": [
+      13,
+      50
+    ],
+    "world_radius": [
+      13,
+      10
+    ],
+    "relative_spectral_tolerance": [
+      1,
+      1000000
+    ],
+    "arithmetic": "outward binary64 intervals; explicit contraction graph error; exact-rational elementary constants",
+    "continuation": "all unresolved leaves and their actual immutable source/state identity",
+    "scientific_stop": "a complete classified cover, or the full declared unresolved-domain budgets; never a sample or a shorter preliminary run"
+  },
+  "worker_protocol": {
+    "independent_single_ledger": true,
+    "source_checkout": "Separate pinned scientific and administrative checkouts; original Run158 source is checked out independently at the original immutable commit.",
+    "verify_before_start": "Complete reviewed certificate source identities, actual original six input identities, all actual downloaded archive SHA256 values, all restored parent file identities and original full stage completion. These are identity checks in the complete public execution, not a preliminary science run.",
+    "scientific_pid": "Record actual process PID, actual GitHub run and source commit before claiming that scientific execution has started.",
+    "progress": "Each complete box is atomically appended; only complete declared boxes survive as scientific progress.",
+    "continue": "On CONTINUE_SAME_ORIGINAL_CERTIFICATE upload the complete actual state, complete lossless ledger and actual identities, then dispatch the same original command with its true downloaded parent. Preserve all unresolved leaves and all original remaining budgets.",
+    "soft_deadline": "Signal the real scientific child and retain its actual complete state; never label a deadline exit complete or change the box budgets.",
+    "crash": "Preserve the actual ledger and full failure report with actual exit information; restore only from verified actual artifacts and continue or fix the concrete execution defect without silently changing scientific input.",
+    "complete": "Require the complete closed-cover verification and continuous_certificate.json; distinguish a negative/unresolved sufficient certificate from a proved one.",
+    "artifact": "Keep complete SQLite ledger, every scientific output, actual input binding, actual source and wheel identities, original parent file/hash references, worker stdout/stderr and complete administrative parent/pull history.",
+    "topic_note": "Publish compact actual current identities, original immutable pointers and actual result scope through ordinary git; do not expand cumulative raw administrative history into the topic note."
+  },
+  "publication_and_rules": {
+    "no_refs_changed_by_this_delivery": true,
+    "actual_workflow_and_administrative_source": "Not yet part of this scientific delivery; parent root will publish and bind the independently reviewed public executor. Do not launch the original Run158 producer with a fabricated solver or audit mode.",
+    "initial_dispatch": "Only after ordinary-git source publication and actual final-parent binding; public CLI workflow dispatch must record its actual acknowledgement and run id.",
+    "github_digest": "Normalize the actual API digest representation and verify the complete downloaded ZIP bytes. HTTP acknowledgement alone is not science completion.",
+    "pull_frequency": "At least hourly, including active workers, through the ordinary-git administrative path.",
+    "after_every_actual_pull": "Immediately compare root README and topic README, read only actual changes, apply new rules and record read commits/HANDOFF before continuing. Include non-fast-forward git pull --rebase paths.",
+    "non_fast_forward": "Immediately pull --rebase, check both READMEs at the actual result and push again; continue until the authorized publication succeeds.",
+    "credentials": "Use only actual command-line/environment authentication. Do not write user tokens into source files, request files, commits or artifacts."
+  },
+  "prohibited_substitutions": [
+    "No local or JavaScript scientific execution, AST or numerical preflight.",
+    "No reduced mode, grid, time, coefficient or original design/refinement/audit budget.",
+    "No fit, interpolated surrogate, sampled-only thickness claim or changed frozen metric.",
+    "No fabricated completed final state, artifact identity, certificate or Actions success claim.",
+    "No claim that this finite posterior certificate proves original machine-floor convergence or a limiting exact isometric branch."
+  ],
+  "result_scope": {
+    "continuous_certificate_pending_actual_execution": true,
+    "original_solver_and_audit_unchanged": true,
+    "machine_floor_proved": false,
+    "limiting_exact_branch_proved": false,
+    "topic_complete": false
+  }
+}

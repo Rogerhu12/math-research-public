@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T07:22:39.210731+00:00在公共Actions临时partial sparse clone真实git pull --rebase至472605047fa4b4756dcaa39d8beaf7e9d0cc2c73；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T07:32:29.496867+00:00在公共Actions临时partial sparse clone真实git pull --rebase至32d8d0335c30df031c398c3e7f6fe6228749a0e1；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -30,13 +30,13 @@ root于2026-12-01T07:22:39.210731+00:00在公共Actions临时partial sparse clon
 
 - **R1230–41完整既有结论。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/cd7cc025bdf36d306f84b799a4370b7cd38abb8e/topics/visible-flex-larger-amplitude/HANDOFF.md)（9520B；Git9cc33d319818cccee8d2cf55e93e5f96d59f4e1e）及各原证明逐字保留。小幅闭焊、有限谱障碍、非平宏腰、全函数返回的限定范围均不重做；R1239/40两帽共同g与R1241之外无限谱输入继续。Run156原预算已完未达标，Run157原十二分支按全预算继续。
 
-- **R1242。** 真负常曲率厚镜带可接任一邻近非圆椭圆的正π周期完整特征函数；全宽解、真turn/SE3闭合及两非平口已付。闭比较reach>.400、D<3.90、δmat>.79、δE>0；另一完整特征迹和真实补帽共同g仍未付，继续实际帽BVP。
+- **R1242–49完整既有输入。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/d7a7505f170af73623b73f18f221bae5de3cb8e4/topics/visible-flex-larger-amplitude/HANDOFF.md)（9481B；Git635ad499cabcba6901b123cf5a2c1d5876dde24b）逐字保真非圆口负K带、宏spindle厚闭比较、正帽全bank及simple零跨越的准确已付/未付范围；各原证明/源参仍在，任意远bank、共同g补面和全闭tube不由短肩结果替代。
 
-- **R1243。** 真off-axis球面盘a=27/40、R=23/20；五材标号对全E(3)给δmat>.525，同一完整非凸闭比较D0<2.432、全reach>.325、δE>0。旧整g球面holonomy阻指定clock，真实小后条改输入仅破该阻。盘exact，补面共同g/真有限正负K回转未付；继续实际单补帽。
+
 
 <!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull ebc02c08024a344257192975a3366e52efd7541a
 
-- **R1244–49完整既有证明。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/0a4fbe62cc5da1ea00d133611da87c1e40040e03/topics/visible-flex-larger-amplitude/HANDOFF.md)（9180B；Git6f1d4566237a7d8e9e744b12a3080f5df739198e）及各原证明/索引逐字保留。完整正帽M/相对C银行、单侧C2β和跨simple零正宽已付；任意远P、另一整bank、宏有限返回与全闭tube仍未付，不重做或外推。
+
 
 
 
@@ -70,7 +70,7 @@ root于2026-12-01T07:22:39.210731+00:00在公共Actions临时partial sparse clon
 
 <!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull db0c8bd851aad8296bd4caea725eece623cf5341
 
-- **R1253。** Run158两完整真核全t支持F·N>.61872、norm<1.28、曲率<2.87；真肩仅(u,q,T)四重叠图的Gram双PSD/无根式焦矩阵/支持与norm条件即可付whole closed嵌入及reach≥.26、D≤2.60和宏标。全seam/pole/clock覆盖及有限系数Taylor/Bernstein余项完整给出；尚无实际肩符号证，不变158原预算。
+- **R1253/Run160。** 158真核支持/曲率与整肩三变量Gram、焦矩阵、支持及norm条件已完整证明。独立连续证书六件133356B已发布：全原F3系数、256项椭圆尾、闭四图/全部seam/实t、2048初盒及C1/2/3全预算、每256完整盒真实artifact续；未科学执行，等待真实F3父。实际冻g08aab08f…不改；正证仍不冒原精化机器floor。详[合同](computations/run158-continuous-certificate-contract.md)。
 
 - **R1254。** 固定256真oscillator+255完整正接段的实际旋转图：r从1/2到<7/8，Δz<2/5，净经线turn>0.3、|κ|<3.3；同一全图signed normal product覆盖τ∈[−.3,.3]及全部跨段点对。全边界/接段jets、固定物理输入已付；辅助whole-line整数谱隙与真实有限transfer严格分开，非倾斜内盘/宏δmat，继续非圆返回。
 
