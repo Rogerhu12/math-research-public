@@ -1,0 +1,27 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-h113-workflow-block-scalar-for-the-first-real-jobs",
+      "message": "Fix H113 YAML command scalar before any scientific job and clarify the nearby-octic scope",
+      "map": {
+        ".github/workflows/visible-r935-three-actual-mixed-rays-on-their-own-initial-metrics-and-the-remaining-octic-harmonics.yml": "9d07f31d17febc6587493936db6718c85ea4106e"
+      },
+      "title": "H113零任务入口修复及原八次与邻近输入范围",
+      "hReplacements": [
+        [
+          "三真射线各g已有全W1–4",
+          "任意近保双核扰动的三射线各g已有全W1–4；原octic待H113余逆"
+        ]
+      ],
+      "log": "实际H113 run46754274108/head8cd4d1350008aa97fa625db5ef1dd916f3c34aef在创建时即failure，官方jobs=[]；后继46754296513亦相同。没有科学job、没有新科学计算费或返回结论。核原WF43ca4df6发现pip命令为YAML plain scalar且含`--only-binary=:all: numpy`的冒号加空格，改为block scalar；命令、依赖版本、四任务、原计算源码/数据/hash均不变。GitHub当前连接未提供该无check-run的详细校验注释，不把源码定位描述成取得官方注释。等待修后真实四job；这是首次执行未执行过的输入，不重做旧结论。同步把HANDOFF全W1–4的范围明确为任意近保双核扰动，原octic仍待H113缺逆。",
+      "index": "- H113入口修复：原工作流未创建任何job；仅修YAML命令块，原输入与计算未变；原octic与邻近扰动的结论范围已澄清。"
+    }
+  ]
+}
