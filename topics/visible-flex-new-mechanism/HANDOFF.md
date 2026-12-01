@@ -7,13 +7,11 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-01 07:02:49 UTC / 17f0b4673fa1cd62dee42d89c1b9ff5bb2919167**。
 私库最近实际终端 pull 为 **2026-12-01 07:02:41 UTC / da1c26cca09562aaf5387a11c85c7d08e7553800**；QUEUE保持本会话进行中。
 
-已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。18:48实际pull发现题README旧ac6f84d…变新54ea719…，run46488219258当次未推；只读差异，在main **bab2749ddce1c77d4c3367fcbec511e38628d294**读引用定义文件。作者标12-01但已生效，立即遵守。原reach改.1D差异已于77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过。
+已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
-每次实际部分克隆/pull的全部重试轮检查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push，非快进循环pull --rebase/push，不force；API仅暂存，Actions publisher保真实CLI receipt。每次发布先实际pull私库并查根/QUEUE，公共非快进每轮立即rebase后查双README再推。
+每次部分克隆/实际pull（包括非快进重试）查根/题README，至少每小时；有变只读差异。每结论实际CLI push，拒绝即pull --rebase后查规则再推，不force。API仅暂存，Actions保存逐轮实际receipt；每次发布先真pull私库并查根/QUEUE。环境/限流/拒写时退避并继续数学或可用提交，恢复补交，真完成才停。本地执行失效后公开Actions持续，故障/恢复原账见日志。
 
-根§17/私§16已于12-01真实pull0985f5d9134c628e085a1f50d5219e66463203c3/defe5ea1bb3dfc655289b30277d0965995f8fb29只读差异并执行：环境/限流/拒写退避时继续数学/可用提交，恢复补交，真完成才停。11-30本地执行失效；公开Actions持续，实际同步故障/恢复详日志。
-
-根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算实记费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-dawn.md)、open/notes/results保原未解，不重做。
+根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-dawn.md)、open/notes/results保原未解，不重做。
 
 ## 当前完成标准
 
@@ -35,7 +33,7 @@ H63两新固定g74adb7…/063747…，ℓ1.08，m2实4/16、m3实5；中体reach
 
 [H66真实非线性](computations/r935-the-finite-nonlinear-horizontal-bearing-and-three-spatial-returns-20261201.md) run46587761421，三支真3/4/8，均选blend−.38且去自身W2；η.125562/.157366/.178988、严格材.153627/.166320/.164522，曲率与球未过。两档15458426002/15458091802及66108217345/50666920535ns保note；标量隐根残差~1e−16不替全C²误差。下一真正整纬长度修正仍须全g/厚/幅。
 
-H65七件0ee20c81另从真H63 m3+5择椭圆静态g：P=diag(s+q,s−q,u)，新偶2/4/8连原0/6全极场，三次c_hh s²+c_hz su+c_zz u²+c_ell q²；真m3根/带符号谱独证，不作求形前置。只授离散π返程，实际初D/两手/全g/厚度另读。
+[H65真中断/修复](results/R935-actual-elliptic-threefold-calibration-and-the-corrected-stress.md) 46591874517真b3/4,6,8谱已过；选形后F未导入中断，三次gg项又错2倍，旧−159.86不作物理响应。五件7c62ea75原checkpoint恢复，只重算改正stress/未存径字段与新后续，两原网有记录的静种不重算，旧fee原样从summary读。
 
 [H67真面积排除](results/R935-actual-initial-area-exclusion-at-the-cubic-compatible-twofold-width.md) 46592137124/15460225553/1704861ns：64有理胞严格反向，任意初h≥(1−2e−6)g均排除含唯一三次宽精确圆中体的该分支。其他中形/首速及一般C²仍开。
 
