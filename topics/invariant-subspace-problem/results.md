@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4294. 已证明：整个𝒟0面上的simple半质量与自身三次偏导共同零面普通排除；整个c半原P/N对真C仿射，唯一五次C、十余系数和Θ20与全原P16/N11普通双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-square-zero-simple-half-mass-own-cubic-derivative-exclusion-and-global-affine-PN-return.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
+
 - **4293. 已证明：真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
 
 - **4292. 已证明：严格总和二原P4唯一线性头的实际共轭给b块双因子与c/d互素三次分支。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-query-conjugation-P4-linear-head-cubic-and-double-factor.md)中准确η1=0满足(y+4)(3y−4)²(243y³−468y²+624y−64)=0，全部nil与普通原父误差保；η1开图唯一恢复query并给selected必要≤144。非零nil的η1整局部因子仍由4291≤288模型处理；不以共轭点冒充物理点，不宣称空性。
