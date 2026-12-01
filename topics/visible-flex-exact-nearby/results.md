@@ -452,3 +452,5 @@
 - [R267：完整真实正反馈在原ordinary输入尾的界](results/R267-complete-positive-coupled-return-on-the-original-ordinary-input-tail.md)：通过完整CG、真C逆和非带正规化，原k≥2^26/2^30/2^40的joint费用<.086974/.000340/1.518e−10；q_F原k≥2^20<1.278e−11，未删自然中频。
 
 - [R269：同一真实waist与严格负区上的free首两符号](results/R269-exact-free-first-amplitudes-on-the-true-waist-and-strict-domain.md)：由同锚全tuple的o(n^-1)及两相Cesàro分离，唯一恢复真实leading/first振幅；严格域保留−pS交叉、完整均值与单侧seam导数。
+
+- [R270：加宽内谷后的真实全正区continuation](results/R270-full-positive-continuation-on-the-widened-valley-domain.md)：新域谷内pointwise 1e−5、独立nonmean L²门6.5e−7，全scalar/Gram/high65/紧性自证；L²<2.237e−7，排全部r≥21/64，只余根部接触或t1。
