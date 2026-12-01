@@ -79,7 +79,7 @@ def matrix_report(a):
     return dict(max_abs=float(abs(a[i])),index=[int(v) for v in i],signed=float(a[i]))
 
 
-def analytic(data,dtype):
+def analytic(data,dtype,slope_audit=None):
     ar=lambda key:np.asarray(data[key],dtype=dtype)
     g=data['g'];p=lambda key:dtype(g[key]);r=p('r');w=p('w');W=p('w2');E=p('E')
     dr=p('drdx');k=p('dlogwdx');sigma=dr/r;m=data['modes'];n=data['quadrature'];J=m+1
@@ -131,6 +131,23 @@ def analytic(data,dtype):
     def backward(B,x,rhs,add=0):
         return float(np.max(abs(B@x-rhs)/(np.abs(B)@abs(x)+abs(rhs)+add+np.finfo(dtype).tiny)))
     slope_check=float(np.max(abs(slope-alt)/(abs((freq**2*r**3)[:,None]*dQ)+abs(rt2*w*Lt[1:])+abs(alt)+np.finfo(dtype).tiny)))
+    if slope_audit is not None:
+        diff=np.abs(slope-alt)
+        orig_scale=np.abs((freq**2*r**3)[:,None]*dQ)+np.abs(rt2*w*Lt[1:])+np.abs(alt)
+        old_ratio=diff/(orig_scale+np.finfo(dtype).tiny)
+        work_full=np.abs((freq**2*r**3)[:,None]*dQ)+np.abs(rt2*w*Lt[1:])+4*r**3*np.abs(dQ)+abs(r**4/dr)*(np.abs(ar('fieldJacobian').reshape(2*m+2,2*m)[:m])@np.abs(dirs))
+        Rn=dtype(float(.295))/r**4
+        fmt=lambda x:np.format_float_scientific(dtype(x),precision=28,unique=False)
+        def at(i):
+            a,b=map(int,np.unravel_index(int(i),diff.shape))
+            return dict(output_mode=2*(a+1),input_mode=2*(b+1),cut_slope=fmt(Rn*slope[a,b]),ODE_slope=fmt(Rn*alt[a,b]),
+                        normalized_absolute_error=fmt(Rn*diff[a,b]),prior_contracted_scale=fmt(Rn*orig_scale[a,b]),
+                        prior_relative=fmt(old_ratio[a,b]),uncontracted_ODE_and_cut_work=fmt(Rn*work_full[a,b]),
+                        work_relative=fmt(diff[a,b]/(work_full[a,b]+np.finfo(dtype).tiny)))
+        worst=old_ratio.max();ties=np.flatnonzero(old_ratio==worst)
+        slope_audit.update(maximum_prior_relative=at(np.argmax(old_ratio)),number_at_maximum=len(ties),
+                           largest_absolute_at_tied_maximum=at(ties[np.argmax(diff.ravel()[ties])]),
+                           largest_absolute_all=at(np.argmax(diff)),maximum_uncontracted_relative=at(np.argmax(diff/(work_full+np.finfo(dtype).tiny))))
     checks=dict(original_substituted_Ldot_equation=backward(B,Ldot,Lx_rhs,abs(Cj).T@abs(full.x.ravel())/n+abs(target_x)),
                 all_first_root_tangent_rows=backward(B,Lt,right),all_mixed_root_tangent_rows=backward(B,Lxt,mixed_rhs),
                 direct_slope_chain_verification=slope_check,base_second_reconstruction=rel(second0,base),

@@ -1,0 +1,81 @@
+name: Held10 independent 95 digit cut derivative and exact failing-element diagnosis
+'on':
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-four-cut-components.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  original-components:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [0,1,2,3]
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15524113040'
+        run-id: '46715805198'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid
+    - name: Reread the repository and topic rules
+      run: |
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Diagnose the original atom and check all 32 physical columns
+      env:
+        CASE: ${{ matrix.case }}
+      run: |
+        python -m pip install numpy==2.3.5 mpmath==1.3.0
+        python - <<'REPLAY'
+        import hashlib,json,os,subprocess,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);topic=Path(os.environ['TOPIC']);case=int(os.environ['CASE']);out=r/'physical-components';out.mkdir()
+        expected=['f68e81760086b4a39b41750d95ed5d96884bc4dc77d6531d0b8f02ff5e315cb7','89f6d4daeefa25de085f3d1efbce3cc2ea5e1d49bf5a7ab5be182b83a1170610','b2ddfc912e47ea3865e7b256f338de523ee8ab9282a5cc658896ffa1b1ebadc4','13dabade049044d7b77fd2b2a0e45edea17aefbf93f7cffc539ad0bdc8b5a0c1']
+        candidates=list((r/'paid').rglob('analytic-comparison.json'));assert len(candidates)==1
+        f=candidates[0];data=json.loads(f.read_bytes());assert [row['matrix'] for row in data['checks']]==expected
+        assert all(row['analytic_consistency_passed'] is False and row['stored_original_cut_reproduced'] for row in data['checks'])
+        if case==0:
+            subprocess.run([sys.executable,'-u',topic/'scripts/resume_a1252693/tail/q151_cut_graph_contributions.py','--pack',f.parent,'--out',out/'actual-graph-decomposition.json'],check=True)
+        subprocess.run([sys.executable,'-u',topic/'scripts/resume_a1252693/tail/q151_independent_cut.py','--pack',f.parent,'--case',str(case),'--all','--out',out/f'original-{case}.json'],check=True)
+        REPLAY
+    - name: Refresh both rules before retaining this case
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-four-cut-components-${{ matrix.case }}-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/physical-components
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: warn
