@@ -59,7 +59,21 @@ function fieldAt(field,j,t) {
 function query(field,j,t,u,h,mark=true){
  return six.six(fieldAt(field,j,t),j,t,u,h,mark);
 }
-module.exports={build,fieldAt,query};
+function write(finite,output,expected,bs,mode,radial){
+ const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto");
+ const sha=x=>crypto.createHash("sha256").update(x).digest("hex");
+ const out=Buffer.alloc(8*finite.charts.reduce((n,x)=>n+9*41*x.rows.length,0));
+ let k=0;for(const ch of finite.charts)for(const row of ch.rows)for(const axis of row)
+   for(const deriv of axis)for(const f of deriv)out.writeDoubleLE(f,(k++)*8);
+ fs.mkdirSync(output,{recursive:true});fs.writeFileSync(path.join(output,'pva.f64le'),out);
+ const header={schema:'R395-216-closed-complement-v1',target:'R395-original-angular-mean-and-original-inner-marks',
+   root_prefix:bs,source_controls:expected,mode,radial,sha256:sha(out),knots:finite.charts.map(q=>q.knots),
+   curved:finite.curved,flat:finite.flat,width:41,phase:[0,Math.PI/2],seam_factors:['25 sqrt(2)/4','625/8','-400/391']};
+ fs.writeFileSync(path.join(output,'identity.json'),JSON.stringify(header)+'\n');
+ console.log(JSON.stringify({input:expected,retained:bs,finite_complete:header.sha256,bytes:out.length}));
+ return header;
+}
+module.exports={build,fieldAt,query,write};
 
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
@@ -73,13 +87,5 @@ if(require.main===module){
  }else if(bs!==rootPrefix.registered)throw Error('unexpected band');
  const co=Array.from({length:raw.length/8},(_,i)=>raw.readDoubleLE(i*8));
  const finite=build(b,co,mode,radial);
- const out=Buffer.alloc(8*finite.charts.reduce((n,x)=>n+9*41*x.rows.length,0));
- let k=0;for(const ch of finite.charts)for(const row of ch.rows)for(const axis of row)
-   for(const deriv of axis)for(const f of deriv)out.writeDoubleLE(f,(k++)*8);
- fs.mkdirSync(output,{recursive:true});fs.writeFileSync(path.join(output,'pva.f64le'),out);
- const header={schema:'R395-216-closed-complement-v1',target:'R395-original-angular-mean-and-original-inner-marks',
-   root_prefix:bs,source_controls:expected,mode,radial,sha256:sha(out),knots:finite.charts.map(q=>q.knots),
-   curved:finite.curved,flat:finite.flat,width:41,phase:[0,Math.PI/2],seam_factors:['25 sqrt(2)/4','625/8','-400/391']};
- fs.writeFileSync(path.join(output,'identity.json'),JSON.stringify(header)+'\n');
- console.log(JSON.stringify({input:expected,retained:bs,finite_complete:header.sha256,bytes:out.length}));
+ write(finite,output,expected,bs,mode,radial);
 }
