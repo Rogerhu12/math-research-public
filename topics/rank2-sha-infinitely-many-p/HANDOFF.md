@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-arithmetic-first-digit-cubic-fourier-valuation-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-small-pencil-usual-norms-primitive-heads-two-slot-kernel-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原C₂首位的精确global Fourier估价测试](results/R1082-the-first-genuine-arithmetic-digit-is-an-exact-valuation-of-the-fixed-cubic-torsion-fourier-sum.md)：vS≥3−2/N，等号⇔vC₂=vh_(p²)=2⇒whole原Sha=0；严格则≥4−2/N。根补初等Gauss二次展开，BK degree3把尾严格抬过首位。尚未证所需等号无穷发生。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[同一小p² pencil的真usual norms与two-slot cap](results/R1082-nonzero-usual-norms-and-primitive-surviving-heads-on-every-mixed-field-of-the-same-small-pencil.md)：每个mixed D_a全ordinary cor=kW(a)，diagonal给原A/dual的非零socle norm；v_j原b-slot heads在各mixed场均primitive survive。相同plane所有complements杀r个negative two-slot c_i；b=2时common negative kernel恰其span。不能把此plane donors搬到whole-cap扩场。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
