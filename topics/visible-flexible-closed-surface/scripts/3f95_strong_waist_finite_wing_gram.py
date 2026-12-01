@@ -2,6 +2,10 @@
 import argparse
 import hashlib
 import json
+import mmap
+import shutil
+import tempfile
+import zipfile
 from math import comb
 from pathlib import Path
 
@@ -19,9 +23,10 @@ def fraction(a,b=1):
 
 def scalar(t):
     x = float(t.mid)
-    if not np.isfinite(x) or not (abs(t-iv.mpf(x)).b < iv.mpf('2e-16') * max(1,abs(x))):
-        raise ArithmeticError('basis scalar conversion')
-    return x
+    for candidate in (x, np.nextafter(x,np.inf), np.nextafter(x,-np.inf)):
+        if np.isfinite(candidate) and abs(t-iv.mpf(float(candidate))).b < iv.mpf('2e-16') * max(1,abs(candidate)):
+            return float(candidate)
+    raise ArithmeticError('basis scalar conversion')
 
 
 def archived(path):
@@ -107,10 +112,15 @@ def controls(c,i,scale):
 
 
 def certify(path,args):
+    scratch=tempfile.TemporaryDirectory(dir=path.parent)
+    mapped=Path(scratch.name)/'c.npy'
+    with zipfile.ZipFile(path) as archive, archive.open('c.npy') as src, mapped.open('wb') as dest:
+        shutil.copyfileobj(src,dest,1<<20)
+    c=np.load(mapped,mmap_mode='r',allow_pickle=False)
     with np.load(path,allow_pickle=False) as f:
-        c=f['c'];scale=int(f['radial_divisor']);last=int(f['last']);td=int(f['time_degree']);modes=int(f['modes'])
+        scale=int(f['radial_divisor']);last=int(f['last']);td=int(f['time_degree']);modes=int(f['modes'])
         if (str(f['g'])!=TARGET or c.dtype!=np.complex128 or c.shape!=(td+1,last+1,3,modes+1,3)
-            or not np.isfinite(c).all() or modes<1 or scale<200 or scale>10000 or scale%200 or last/scale>.85):
+            or modes<1 or scale<200 or scale>10000 or scale%200 or last/scale>.85):
             raise ValueError('field identity or range')
     g=Grid(*args.grid,td,modes)
     end=last if args.end is None else min(args.end,last)
@@ -122,7 +132,11 @@ def certify(path,args):
     ratio=5*fraction(1,2*scale)
     taylor=float((16384*ratio**9/(1-ratio)).b)*(1+2e-15)
     for i in range(start,end):
+        if not np.isfinite(c[:,i:i+2]).all():
+            raise ValueError('nonfinite cell')
         vx,ux,V,U=controls(c,i,scale)
+        if i%8==0 and hasattr(c._mmap,'madvise'):
+            c._mmap.madvise(mmap.MADV_DONTNEED)
         lower=(200*(i+1)<=9*scale)
         if 200*i<9*scale<200*(i+1):
             raise ValueError('a material breakpoint crosses a radial cell')
@@ -177,6 +191,8 @@ def certify(path,args):
         g=TARGET,from_cell=start,to_cell=end,scale=scale,complete=(start==0 and end==last),
         domain=[start/scale,end/scale],grid=args.grid,upper=maxima,worst_cell=worst_cell,
         sample_unrounded=sample_peak,where=worst,point_lower=point_lower,point_site=point_site,norming=g.factor)),flush=True)
+    del c
+    scratch.cleanup()
 
 
 if __name__=='__main__':

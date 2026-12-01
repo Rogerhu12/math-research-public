@@ -9,6 +9,9 @@ field or previously computed coefficient archive is required to construct it.
 import argparse
 import importlib.util
 import json
+import tempfile
+import shutil
+import zipfile
 from math import pi
 from pathlib import Path
 from types import SimpleNamespace
@@ -48,8 +51,10 @@ def produce(path, divisor, last, modes, angles, time_degree):
     u = 2 * pi * np.arange(angles) / angles
     ticks = np.arange(time_degree + 1)
     h = pi / 6 * (1 - np.cos(pi * ticks / time_degree))
-    data = []
-    for phase in h:
+    scratch = tempfile.TemporaryDirectory(dir=path.parent)
+    size = (time_degree+1,len(v),3,modes+1,3)
+    samples = np.lib.format.open_memmap(Path(scratch.name)/'rows.npy',mode='w+',dtype=complex,shape=size)
+    for j,phase in enumerate(h):
         correction = D.codazzi_phase(parent, phase, v, angles, modes)
         rot = R.rotation(phase)
         for start in range(0, len(v), 8):
@@ -58,36 +63,57 @@ def produce(path, divisor, last, modes, angles, time_degree):
             native = np.moveaxis(native, 1, 0)
             modes_native = np.fft.rfft(native, axis=2) / angles
             correction[start:stop] += modes_native[:, :, :modes+1]
-        data.append(correction)
+        samples[j] = correction
     # At time tau=h/(pi/3), the variable of T_l is 1-2*tau.
-    coef = dct(np.stack(data), type=1, axis=0) / time_degree
-    coef[[0, -1]] *= .5
+    coef = np.lib.format.open_memmap(Path(scratch.name)/'coeff.npy',mode='w+',dtype=complex,shape=size)
+    maximum = 0.
+    for lo in range(0,len(v),8):
+        hi=min(len(v),lo+8)
+        group=dct(samples[:,lo:hi],type=1,axis=0)/time_degree
+        group[[0,-1]] *= .5
+        maximum=max(maximum,float(np.max(abs(group))))
+        coef[:,lo:hi]=group
+    del samples
     np.savez_compressed(path, c=coef, radial_divisor=divisor, last=last,
                         time_degree=time_degree, modes=modes, angles=angles,
                         source=C.sha(__file__), state_source=C.sha(A.A.__file__),
                         cauchy_source=C.sha(D.__file__), g=TARGET)
     print(json.dumps(dict(stage='finite-position-archive', archive=C.sha(path),
           g=TARGET, c_shape=coef.shape, radial_divisor=divisor, last=last,
-          max_abs_coefficient=float(np.max(abs(coef))))), flush=True)
+          max_abs_coefficient=maximum)), flush=True)
+    del coef
+    scratch.cleanup()
 
 
 class Wing:
     def __init__(self, path):
+        self.scratch = tempfile.TemporaryDirectory(dir=path.parent)
+        self.coeff_path = Path(self.scratch.name)/'c.npy'
+        with zipfile.ZipFile(path) as archive, archive.open('c.npy') as data, self.coeff_path.open('wb') as dest:
+            shutil.copyfileobj(data,dest,1<<20)
+        self.c = np.load(self.coeff_path,mmap_mode='r',allow_pickle=False)
         with np.load(path, allow_pickle=False) as f:
-            self.c = f['c'].copy()
             self.g = str(f['g'])
             self.divisor = int(f['radial_divisor'])
             self.last = int(f['last'])
             self.time_degree = int(f['time_degree'])
             self.modes = int(f['modes'])
             if (self.c.shape != (self.time_degree+1, self.last+1, 3, self.modes+1, 3)
-                or self.g != TARGET or not np.isfinite(self.c).all()):
+                or self.g != TARGET):
                 raise ValueError('inconsistent wing archive')
         self.v = uniform_knots(self.divisor, self.last)
         self.sha = C.sha(path)
 
     def radial(self, h):
-        coeff = np.polynomial.chebyshev.chebval(1-6*h/pi, self.c)
+        coeff = np.empty(self.c.shape[1:],dtype=complex)
+        for lo in range(0,len(self.v),8):
+            hi=min(len(self.v),lo+8)
+            coeff[lo:hi]=np.polynomial.chebyshev.chebval(1-6*h/pi, self.c[:,lo:hi])
+            if not np.isfinite(coeff[lo:hi]).all():
+                raise ArithmeticError('nonfinite coefficient')
+        import mmap
+        if hasattr(self.c._mmap,'madvise'):
+            self.c._mmap.madvise(mmap.MADV_DONTNEED)
         return BPoly.from_derivatives(self.v, coeff)
 
     def derivatives(self, radial, v, angles):
