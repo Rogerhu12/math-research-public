@@ -5,8 +5,8 @@ Bounded annulus only. Reproduce with node scripts/3f95_strong_waist_bearing_spac
 ```json
 {
   "run": "46745799320",
-  "source_head": null,
-  "status": "preparing",
+  "source_head": "0e0fe23654c6a1755e5e0252c60276378455f0cd",
+  "status": "running the actual two whole-domain bearing refinements",
   "pulls": [
     {
       "utc": "2026-12-01 21:10:05 UTC",
@@ -51,9 +51,129 @@ Bounded annulus only. Reproduce with node scripts/3f95_strong_waist_bearing_spac
         "0fcd0958b4c11d310601a8add083087d6c038b90",
         "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
       ]
+    },
+    {
+      "utc": "2026-12-01 21:13:53 UTC",
+      "runner": "46745799320",
+      "private": "ad66191bb2f8f5f3c1b0b0196fd19ca24b9fdecc",
+      "public": "ec447cdd9391f746bd3c37b196fdd2f293022c87",
+      "README_blobs": [
+        "7995ed481ede27c17bd5bc67b80604612403a328",
+        "0fcd0958b4c11d310601a8add083087d6c038b90",
+        "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      ]
     }
   ],
-  "completed_layers": {},
+  "completed_layers": {
+    "layer-8-negative.json": {
+      "sha256": "c0b8085627186f05b50f3f1e37abe227c30943e16a2891e8b9f6540ff7a6f40b",
+      "result": {
+        "stage": "equatorial-bearing-complete-cover",
+        "side": -1,
+        "temporal_degree": 8,
+        "cells": 65,
+        "opts": {
+          "end": 0.64,
+          "startNum": 16,
+          "startDen": 25,
+          "N": 128,
+          "M": 40,
+          "degree": 53,
+          "cells": 65,
+          "sub": 12,
+          "b4": 0.015,
+          "b8": 0,
+          "six": 0
+        },
+        "upper": 3.410842246561081e-06,
+        "point": 1.918804834002058e-06,
+        "local": 1.960455287749411e-06,
+        "su": [
+          0,
+          0,
+          611,
+          14
+        ],
+        "sl": [
+          0,
+          0,
+          611,
+          14
+        ],
+        "maxround": 4.5168548605911114e-09,
+        "maxrem": 4.770005214169619e-10,
+        "mv": 23.498182697976116,
+        "mu": 2.343333345525595,
+        "factor": 1.7358366866172927,
+        "physical_sha": "2c33bb7b0ae313a74070b1ae3bc3074ae7e97f3de9891bf1a9c96c07a77fa14e",
+        "shape_order": "descending v, Chebyshev order, v derivative, Cartesian, real Fourier",
+        "model": {
+          "beta": -0.38830296935414105,
+          "bar": 7.385802011469546,
+          "shooting": -6.25888230132432e-15
+        },
+        "metric": "b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db"
+      }
+    },
+    "layer-8-positive.json": {
+      "sha256": "03e4de6242e863b94dcd14fc52578b9b84497b75aa0e17b8c4e617508524707d",
+      "result": {
+        "stage": "equatorial-bearing-complete-cover",
+        "side": 1,
+        "temporal_degree": 8,
+        "cells": 65,
+        "opts": {
+          "end": 0.64,
+          "startNum": 16,
+          "startDen": 25,
+          "N": 128,
+          "M": 40,
+          "degree": 53,
+          "cells": 65,
+          "sub": 12,
+          "b4": 0.015,
+          "b8": 0,
+          "six": 0
+        },
+        "upper": 3.410842234500169e-06,
+        "point": 1.9188048271856836e-06,
+        "local": 1.9604552808012276e-06,
+        "su": [
+          0,
+          0,
+          867,
+          14
+        ],
+        "sl": [
+          0,
+          0,
+          867,
+          14
+        ],
+        "maxround": 4.516854860591095e-09,
+        "maxrem": 4.770005214169619e-10,
+        "mv": 23.49818269797598,
+        "mu": 2.34333334552555,
+        "factor": 1.7358366866172927,
+        "physical_sha": "a6fe9c21497d36c3dec3a8253f33700c7492829f609f784bc830b719c1abbfcc",
+        "shape_order": "descending v, Chebyshev order, v derivative, Cartesian, real Fourier",
+        "model": {
+          "beta": -0.38830296935414105,
+          "bar": 7.385802011469546,
+          "shooting": -6.25888230132432e-15
+        },
+        "metric": "b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db",
+        "seam": {
+          "component_acceleration": 3.271382456693863e-14,
+          "dv": 1.0871055548398068e-15,
+          "du": 5.318454868293208e-17
+        },
+        "seam_gram_padding": 3.770354557584663e-15,
+        "upper_after_exact_glue": 3.4108422383705233e-06,
+        "point_after_exact_glue": 1.918804823315329e-06
+      }
+    }
+  },
   "coverage_scope": "outward radius, material angle and time on the bounded annulus [.64,1] on both sides; see completed side receipts",
   "closed_surface_completed": false
 }
