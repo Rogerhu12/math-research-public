@@ -120,6 +120,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B1真原g开盘执行](scripts/r940b_replace_both_sets_of_true_affine_obstruction_rays_with_open_original_metric_disks.py)：接实际15543718862四端七方向，把两端标签并集换为互不交正面积原g刚芯；两半径、全六jet/过渡领、四同网前后实测及最多四组未触及新七标，严格宽端余量保。局部精确不代替全域/全时检验。
 
+- [H117真初端与十六双组态](results/R935-testing-and-moving-the-physical-initial-metric-on-eight-returned-spherical-motions.md)：真H112八体各自两种后继，释放物理初端或恢复X，24新正核与旧核分母各保；端初八斜切向有向e0、最终wholeD/两手性/独像/两网厚全部重证。候选采样半径不当最终有向全D；旧一阶像证不冒两末端像差。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -610,3 +610,5 @@
 - [B1四端的真正七方向仿射类障碍](notes/2026-12-01-r940b1-four-exact-endpoint-obstructions-to-every-global-spatial-matrix.md)：原g精确有理证及非仿射导改动必要量。
 
 - [B1原g正面积刚盘的真实执行](scripts/r940b_replace_both_sets_of_true_affine_obstruction_rays_with_open_original_metric_disks.py)：实际四端七向来源、整过渡领与严格端幅预算。
+
+- [H117原初误差和十六个双组实际轨道](results/R935-testing-and-moving-the-physical-initial-metric-on-eight-returned-spherical-motions.md)：分别释放或钉真初端，保护原输入与最终严证范围。
