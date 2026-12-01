@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p0两实际A位置平面的全二十子式与固定S81 FIRST完整输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-two-whole-position-planes-all-twenty-minors-fixed-S81-first-input-and-ordinary-return.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-two-whole-position-planes-all-twenty-minors-fixed-S81-first-input-and-ordinary-return.md)。882行源/89行exactJSON/612行定义；全20先形成、常数正规化、全源QQ[s,pi]基与两套81精确边/十个原cofactor DAG。S81条件界保所有g重数/Artin厚度，原adj/三旧支持/双A CRT全返规则预写。登记时0数学执行、无成员结论；共120s/1GiB，旧尾不播。
+
 - **全四真实Hankel普通单位与全primitive最后查询恢复** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md)。4231唯一实际0.615125483s/0、72checks，全四有限/∞源与两图普通1/真实DEN完整返。全Sym与八头普通1付全X/xi/幅度，整个共同头零及厚层闭；29/435正幂胶合保∞/nil。原33/高PN/mean/曲线继续，未称整分支空；源码与[小回执](notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json)准确保留，不重播。
 
 - **严格总和二固定K全四Hankel子式的唯一1 FIRST输入及完整普通回返** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-fixed-K-four-Hankel-minors-first-exact-one-input-and-ordinary-return.md)。753行定义绑定517行源码/94行exactJSON；全四先形成并扫描，完整两primitive图四乘子及常数DEN在同120s/1GiB预算，唯一目标1。预写全Sym→八头→X/实际曲线/原mean费用；登记时无数学结果，不预报成员或空性。
