@@ -5,6 +5,10 @@
   "archiveOpen": "notes/2026-12-01-open-before-unit311-Azero-seven-original-FIRST-4190-8542.md",
   "hLines": [
     [
+      "- **规矩8/15/16：**",
+      "- **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。"
+    ],
+    [
       "- **执行环境：**",
       "- **执行环境：** 4190新A0七原S14 FIRST登记后唯一运行；源4ab1cd0/输入701371，未预跑。4184/4170全成不播；4171及旧冻尾不续。本地不可用，私库04:02:53真pull/reada2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，规则/QUEUE准确。"
     ],
@@ -28,7 +32,7 @@
     "4190新输入纯证明baaca929cd1de245781fe19e1d315df2494dde23，13314B/445/SHA365f29eb07b0056460b9f25f7a5cadd6eefc5aadc609ab302d95860409d30d5d。原2P0=m(2m−1)(m−1)+(S2−m)A与m单位给精确普通CRT，真实BC及同Gram除t把m半/t半送m1/t2；原所有其它nil/尺度/高系数不删。区别旧J零二次域输入/全部冻结身份。",
     "同一c线b1−2c/a c/Vb半/L−1，原J=Jp/4、J0=Fp/8，4185 J付款后N2完整恢复F=Fp/(2Jp)。真P2保T1²、dP3c/2，给D=−bZp/(2Jp)与显示F差费用；D旧单位付Zp。原B/C/ell/β与HB/HC/M2/SA全随动；统一rho=2bJp的精确(分子,指数)加法取max，七真PB/PC/NB/NC/κE2/EB/EC先形成，全rho4分子度≤14，固定S=bcJpZp的14次。",
     "唯一源4ab1cd009a1fe2dcdf51bf285e76eba2f9253522，9690B/310/SHA5ef3a0072cf1eb54ad55c62d458ce4c3dfb66444701854af92cebb9c9683195b；输入70137110efb2f8b155afb2561b294934d42c9766，4909B/103/SHA600fa6adfe9142e2ab908adeead316f9dfbdfabf77dbf76e53a7b0e12edbecd3。root全源/证明静读手核，执行前程序/import/AST/pilot0。本次全部22低原身份同次核对，严格七Euclid即使早gcd1也全做/七整除/gcd和S14两个未约化ordinary身份，全部系数仅RAM/hash。Python3.12.14 Fraction，120s/1GiB/外135s；失败全部未返尾冻，不能加时续，成功不播。",
-    "4189实际pull/read1ce659738cd9d780fda17ea06e36918d4fe05c01于04:44:09.441831两README无差异；首推e31e54b719b91cebf7407d1e49bbbe4797539489于04:44:12.623386成功，run46577854278/job142404752489，topic194180467B。4190先推源/输入再真pull检查两规后只运行一次；不预判结果。仍续实际q开高源、m0X0整kB0新纯稿和strictsum2位置/厚源；ISP未完成。"
+    "4189实际pull/read1ce659738cd9d780fda17ea06e36918d4fe05c01于04:44:09.441831两README无差异；首推e31e54b719b91cebf7407d1e49bbbe4797539489于04:44:12.623386成功，run46577854278/job142404752489，topic194180467B。4190先推源/输入再真pull检查两规后只运行一次；不预判结果。仍续实际q开高源、m0X0整kB0新纯稿和strictsum2位置/厚源；ISP未完成。4190首次发布run46578683118/job142407482399于04:51:00.816789真pull到93371abfa9d7bc86fc00177b478819632976ff99，根README仅新增17/7995ed481ede27c17bd5bc67b80604612403a328，topic5fbd905不变；退出41在源注册前，Python/setup及数学均未启动，不是重播/冻尾。已只读差异并立刻遵行，更新helper发布driver与workflow预期根SHA，当前同一完整源/输入字节不变，继续未调用的唯一输入；H/独立diff回执保。"
   ],
   "files": [
     {
@@ -45,6 +49,14 @@
       "path": "topics/invariant-subspace-problem/notes/r150-unit311-pzero-qopen-Azero-seven-original-S14-first-8542-input.md",
       "blob": "70137110efb2f8b155afb2561b294934d42c9766",
       "sha256": "600fa6adfe9142e2ab908adeead316f9dfbdfabf77dbf76e53a7b0e12edbecd3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-root-rule17-diff-read-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"actualPullReadCommit\": \"93371abfa9d7bc86fc00177b478819632976ff99\",\n  \"rootOldBlob\": \"99c5ad8d06e939e6cfbbab1afdeffa5463f15f18\",\n  \"rootNewBlob\": \"7995ed481ede27c17bd5bc67b80604612403a328\",\n  \"topicBlob\": \"5fbd905291dd044c88d35bd9c07ac0e586ff795a\",\n  \"topicUnchanged\": true,\n  \"actualDetectionUTC\": \"2026-12-01T04:51:00.8167893Z\",\n  \"diff\": \"diff --git a/99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 b/7995ed481ede27c17bd5bc67b80604612403a328\\nindex 99c5ad8..7995ed4 100644\\n--- a/99c5ad8d06e939e6cfbbab1afdeffa5463f15f18\\n+++ b/7995ed481ede27c17bd5bc67b80604612403a328\\n@@ -59,3 +59,4 @@\\n     - 不要把文件切成 `.part001`、`.part002` 之类的分块，也不要用其他办法绕开 5 MB 上限。每个课题目录的总大小不超过 200 MB。\\n     - 2026-11-15 协调方已按作者决定，从 `main` 删除 `topics/invariant-subspace-problem/notes/` 下大目录里的 `.gz`、`.bin`、分块文件和 1 MB 以上的文件（约 9.6 GB），保留其中的小文本、脚本和清单。删除的文件仍在 git 历史里，确实需要时用 `git show <删除前的提交>:<路径>` 取回。同日又从 `topics/visible-flexible-closed-surface/notes/` 删除全部 `.gz` 和 `.npz`（1457 个，约 1.05 GB），清单在该课题的 `notes/DELETED_DATA_2026-11-15.md`。其他课题目录超过 200 MB 的，各自按本条删除可重算的数据，用普通提交删除，不改写历史，不要强推。\\n 16. **子代理的模型和推理强度（作者要求，2026-11-28 起，对所有课题有效）**：派子代理（subagent）时，一律显式指定模型（model）为 `gpt-6.2-astra`、推理强度（reasoning effort）为 `ultra`。作者原话：\\\"把subagent指定为gpt-6.2-astra，推理强度指定为ultra\\\"。\\n+17. **环境中断不是停下的理由（作者要求，2026-12-01 起，对所有课题有效）**：执行环境或终端失效、沙盒重置、网络超时、磁盘写满、内存不足、GitHub 限流或写入被拒，都不是停止研究或结束会话的理由。遇到这些情况时：按退避重试；同时用仍然可用的方式继续工作，例如在对话里继续推导和写证明、按第 8 条用 GitHub 集成或 API 提交小文本文件，或者先把要提交的完整内容保留下来、恢复后补交；在 `HANDOFF.md` 简要记下中断和恢复情况。不要停在“等待环境恢复”的状态；只有按完成标准真正完成才收尾。\",\n  \"run\": 46578683118,\n  \"job\": 142407482399,\n  \"publication\": 4190,\n  \"registrationNotPushed\": true,\n  \"mathematicalInvocationStarted\": false,\n  \"pythonSetupSkipped\": true,\n  \"reason\": \"new root rule17 requires continuing research through environment interruption, with backoff and available channels; exact added text read before updating expected pins\",\n  \"action\": \"continue same uninvoked input; mathematical source and input bytes unchanged; update only root rule read pins and record this actual diff\"\n}\n"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py",
+      "blob": "2f6042f9f3d6fe7ef99a5ed1167580ededbca0e5"
     }
   ],
   "firstRun": {

@@ -85,7 +85,7 @@ jobs:
           git pull --rebase origin main
           python - <<'PY'
           import datetime,json,subprocess
-          expected={'README.md':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18','topics/invariant-subspace-problem/README.md':'5fbd905291dd044c88d35bd9c07ac0e586ff795a'}
+          expected={'README.md':'7995ed481ede27c17bd5bc67b80604612403a328','topics/invariant-subspace-problem/README.md':'5fbd905291dd044c88d35bd9c07ac0e586ff795a'}
           actual={p:subprocess.check_output(['git','rev-parse','HEAD:'+p],text=True).strip() for p in expected}
           head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
           for p,sha in expected.items():
