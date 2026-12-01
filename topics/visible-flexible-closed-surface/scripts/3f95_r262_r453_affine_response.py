@@ -16,6 +16,9 @@ from scipy.optimize import linprog
 PARENT = '56068180b6287e7441fd8de105dd050d167ec7a41bfb9a2abecaff470f28428e'
 METRIC = '03bc2d7ef056acbce66da6d86b30b187797835bc23e1ea6def54d9b08f6e43b8'
 MAXIMUM = Q(3, 12500)
+EXPANSION = Q(7, 2000)
+DIAMETER = Q('3.6685086914405443')
+REACH = Q(367, 1000)
 PAIRS = ((0, 0), (1, 1), (2, 2), (0, 1), (0, 2), (1, 2))
 
 
@@ -51,22 +54,34 @@ def max_radius(c):
 
 def complete_geometry(c):
     radius = max_radius(c)
-    if radius > MAXIMUM:
-        raise ValueError('physical affine displacement exceeds the certified geometric budget')
-    # For PSD comparison, sqrt(1+x) <= 1+x/2 and sqrt(1-x) >= 1-x.
-    reach = Q(367, 1000)*(1-radius)/(1+radius/2)
-    perturb = radius/(2-radius)
-    diameter = Q('3.6685086914405443')
+    exact = np.vectorize(lambda x: Q(float(x)), otypes=[object])(c)
+    edges = [(Q(), Q())]
+    for ctrl in exact:
+        z = symmetric(ctrl)
+        spread = [sum(abs(z[i,j]) for j in range(3) if i!=j) for i in range(3)]
+        edges.append((min(z[i,i]-spread[i] for i in range(3)),
+                      max(z[i,i]+spread[i] for i in range(3))))
+    lower, upper = min(x for x,y in edges), max(y for x,y in edges)
+    if lower <= -1 or radius > EXPANSION:
+        raise ValueError('physical affine deformation exceeds the global eigenvalue budget')
+    # The same Bernstein weights interpolate both numerators and denominators.
+    reach = REACH*min((1+lo)/(1+hi/2) for lo,hi in edges)
+    terminal_low, terminal_high = edges[-1]
+    change_size = max(abs(terminal_low),abs(terminal_high))
+    perturb = change_size/(2+min(Q(),terminal_low))
+    contraction = max(Q(),-terminal_low)/(2+min(Q(),terminal_low))
+    diameter = DIAMETER
     material = Q(186793742596199075802507, 10**24) - Q('1.874')*perturb
     # Directed 128-bit R453 chord [2,3] from run 46607881990.
     delta = Q(73093857271095878783867619250846266, 2**128)
     terminal = Q(601684709704175077120922312085903802997, 2**128)
-    remaining = delta-perturb*terminal
+    remaining = delta-contraction*terminal
     if reach < diameter/10 or material < diameter/20 or remaining <= 0:
         raise ArithmeticError('affine geometric transfer failed')
     return dict(whole_reach_lower=str(reach), initial_diameter_upper=str(diameter),
                 material_lower=str(material), distinguished_chord_lower=str(remaining),
-                spectral_radius_upper=str(radius), image_separation_positive=True)
+                spectral_radius_upper=str(radius), eigenvalue_range=[str(lower),str(upper)],
+                image_separation_positive=True)
 
 
 class Family:
@@ -171,20 +186,52 @@ def control_rows(order):
     return rows
 
 
-def optimize(observers, order, iterations):
+def correlated_shape_rows(order):
+    # At each Bernstein index, the minimum of all lower row forms bounds
+    # lambda_min below. The maximum of the upper row forms bounds lambda_max.
+    # Enumerating the signs for both rows encodes their coupled reach test.
+    forms=[]
+    for i in range(3):
+        cross=[k for k,(a,b) in enumerate(PAIRS) if a!=b and (i==a or i==b)]
+        for signs in product((-1,1),repeat=2):
+            vector=np.zeros(6)
+            vector[i]=1
+            vector[cross]=signs
+            forms.append(vector)
+    ratio=float((DIAMETER+Q(1,10**8))/(10*REACH))
+    rows=[]; bounds=[]
+    for k in range(order):
+        def add(form,bound):
+            full=np.zeros(6*order+1);full[6*k:6*k+6]=form
+            rows.append(full);bounds.append(bound)
+        for v in forms:
+            add(v,1.-1e-8)
+            add(-v,float(MAXIMUM/EXPANSION)*(1.-1e-8))
+        for lo in forms:
+            for hi in forms:
+                add(.5*ratio*hi-lo, (1.-ratio)/float(EXPANSION))
+    return rows,bounds
+
+
+def optimize(observers, order, iterations, correlated_shape=False):
     base = np.zeros((order, 6))
     initial = [obs.price(base)[:2] for obs in observers]
     scale = max(row[0] for row in initial)
     if scale <= 0:
         return base, initial, []
-    rows = control_rows(order)
-    rhs = [1.-1e-9]*len(rows)
+    if correlated_shape:
+        rows,rhs = correlated_shape_rows(order)
+        amplitude = EXPANSION
+    else:
+        rows = control_rows(order)
+        rhs = [1.-1e-9]*len(rows)
+        amplitude = MAXIMUM
     current, best, best_value = base, base.copy(), scale
     history = []
     for it in range(iterations):
         for obs in observers:
             for row, gap in obs.price(current, cuts=True)[2]:
-                rows.append(np.r_[float(MAXIMUM)*row/scale, -1])
+                rows.append(np.r_[float(amplitude)*row/scale, -1])
                 rhs.append(-gap/scale)
         target = np.zeros(6*order+1)
         target[-1] = 1
@@ -193,12 +240,14 @@ def optimize(observers, order, iterations):
                       options={'primal_feasibility_tolerance':1e-9, 'dual_feasibility_tolerance':1e-9})
         if not sol.success:
             raise ArithmeticError(('affine physical minimax', sol.message))
-        current = float(MAXIMUM)*sol.x[:-1].reshape(order,6)
+        current = float(amplitude)*sol.x[:-1].reshape(order,6)
         rho = max_radius(current)
-        if rho > MAXIMUM:
-            current *= float((1-Q(1,2**35))*MAXIMUM/rho)
-        if max_radius(current) > MAXIMUM:
+        if rho > amplitude:
+            current *= float((1-Q(1,2**35))*amplitude/rho)
+        if max_radius(current) > amplitude:
             raise ArithmeticError('actual rounded controls exceed the shape constraint')
+        if correlated_shape:
+            complete_geometry(current)
         measured = [obs.price(current)[:2] for obs in observers]
         value = max(x[0] for x in measured)
         if value < best_value:
@@ -229,7 +278,7 @@ def main(args):
     if parent.physical != PARENT or parent.original.metric_id != METRIC:
         raise ValueError('the affine completion uses the exact R453 initial family')
     obs = [Observations(parent,18,77,7,0), Observations(parent,25,103,9,.433)]
-    controls, baseline, history = optimize(obs,args.degree,args.iterations)
+    controls, baseline, history = optimize(obs,args.degree,args.iterations,args.correlated_shape)
     family = Family(parent, controls)
     for row in history:
         print(json.dumps(row,allow_nan=False),flush=True)
@@ -251,6 +300,7 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser()
     for name in ('factory','exterior','reference','discovery','out'):
         p.add_argument('--'+name,type=Path,required=True)
+    p.add_argument('--correlated-shape',action='store_true')
     p.add_argument('--degree',type=int,default=4)
     p.add_argument('--iterations',type=int,default=10)
     main(p.parse_args())
