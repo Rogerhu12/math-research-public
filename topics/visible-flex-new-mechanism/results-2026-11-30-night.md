@@ -99,3 +99,5 @@
 - [H43首真实34次修形](computations/r935-h43-initial-stadium-fixed-form-34-spatial-updates-20261201.md)与[全周期空间位置求解](results/R935-a-periodic-global-position-solve-with-a-free-intermediate-upper-disk-translation.md)：从真末q接完整ARAP与C²时空场，放中间上盘平移、保首相和半转材料。
 
 - [实际闭位置的能量守恒角速度演化](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：精确与Galerkin全族、Cayley连续位置、有限材锚adjoint及强误差时间积分。
+
+- [缩短材料弦分开完整近等距图像](results/R938-a-contracted-material-chord-separates-the-complete-strong-and-helical-images.md)：参考全侧路与管内投影给两原g显式正δE，任刚体/反射与任材料pair均可。
