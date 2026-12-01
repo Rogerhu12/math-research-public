@@ -1,0 +1,78 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-eight-actual-whole-sphere-returns-from-four-patched-octic-trajectories",
+      "message": "Record eight actual common-metric whole-sphere fits and both distinct measurement grids",
+      "map": {
+        "notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md": "15c80ca0a0f967b71e79b69c71d8734b6ef5e7f4"
+      },
+      "title": "H108八个真实整球后态及两套量测的严格区分",
+      "hReplacements": [
+        [
+          "finite_angle_ultra / fixed_metric_cont / terminal_bvp_cont 均 **gpt-6.2-astra / ultra**，逐一确认没有下级代理。",
+          "恢复分工 finite_angle_restore / fixed_metric_restore / terminal_bvp_restore 均 **gpt-6.2-astra / ultra**；原三代理已逐一确认无下级，恢复后再逐一问询。"
+        ]
+      ],
+      "hLabel": "H109厚双模/H106实源",
+      "h": "[H108真八态/H109厚双模](notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md) 46738926406，官15535679751/15535434781，各父protected真5/free真6。held最佳η.4030006、κτ.976813而严材小；两free样材>.3但严材均<.3且厚失败。H109新极井g真D2/reach≥.298，不能迁H106八次g；H101三五阶与H100双job续等真返。",
+      "open": "- **H108八真整球态**：[逐态双网/费用/全D/两幅](notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md)。四H102父各protected真5/free真6，固定g8d119a6e保留。held数组在原print第一位；parent3 protected heldη.403000558而历史η.372854，不得互换。protected2/3两网样厚过但严材很小；free0/1样材>.3却严材<.3且厚失败。全部八态未达，下一自由/保护初端各自延拓并明确固定初端误差下限。",
+      "log": "原run 46738926406、head5949ad1632752d86d86f25fd0d2b80d12d82a936，两真job142970364905/142970364221成功。官档15535679751（596072B，sha25656993e8bc56cb9c90ca3b50fea2e10843af4cc132e87f17ce44f97ebfa46cc78）及15535434781（587334B，sha25646924c743be81281fc25af56710d96d50d490e2d0ea612ab6b4af791443f84ab），新独占118502715917/116257191300ns；旧H102官15531051727与fee2041986052059另列。每父protected真5/free真6为八个真实独立后态，未将它们拼成同一族。root已核原两个job、官artifact、entry9bdf0efa的print顺序及全文note：首数组held，次saved。先前对外进度中将历史.372854误称held已在发表前更正，正式note的held .403000558正确。全八严材下界均未达.3D；部分true浮读通过不构成全时厚证书。\n\n21:25后运行环境移除旧活动代理，恢复为finite_angle_restore / fixed_metric_restore / terminal_bvp_restore，均用户指定gpt-6.2-astra、ultra；原三代理已逐一答无下级，新代理继续逐一问询。不重跑旧科研计算、不重设已通过的全文审查。",
+      "index": "- [H108八实际整球后态](notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md)：真八状态，各两套量测分明，严材/厚/同g尚未同时达成。"
+    },
+    {
+      "key": "r940b-h89-actual-retained-body-and-correct-composite-merit-output",
+      "message": "Record the actual H89 retained body and identify the printed composite merit correctly",
+      "map": {
+        "notes/2026-12-01-astra-r940b-h89-retained-body-after-the-directed-diameter-and-local-physical-jet-fit.md": "3a419b3f7d485f3fa54557fdbcc5d210776ca367"
+      },
+      "title": "H89定向直径与局部真jet后仍真0的原始返回",
+      "open": "- **H89旧保体真0**：[真实返回](notes/2026-12-01-astra-r940b-h89-retained-body-after-the-directed-diameter-and-local-physical-jet-fit.md)，46726980851/15537362093，新4242626927409ns。stdout 6.702690460763332为复合merit，不是κ；两宽完整eta/curv仍在已付官态，后继从官态读取，不重跑。严材下界253556598697/1290203470820未决定.3阈值，不能当上界或排除一般族。",
+      "log": "原run46726980851/job142927590482/headb393e99c17da6ef7311bddbb893021ce642b5854成功；官15537362093（1068140B，sha2562f367fa2dd3e17eae59f26c05450e280b25d60d02e2e1fc4bda1c59145aa669c），新独占4242626927409ns、真0。root已核真job/官artifact/原输出与全文修订note3a419b3。6.702690460763332只为复合merit，原draft390630错误标κ，尚未排队或发表，已直接替换；不存在已发错误结果的迁移。真实两宽全记录留官态，下次物理计算从原态续作。严材数是下界，未达阈值仅当前证书不足。",
+      "index": "- [H89保留原体的实际返回](notes/2026-12-01-astra-r940b-h89-retained-body-after-the-directed-diameter-and-local-physical-jet-fit.md)：真0、原费用及merit输出的正确含义。"
+    },
+    {
+      "key": "r940b1-exact-initial-rational-all-time-metric-and-reach-certificates",
+      "message": "Prove all-time rational metric and reach certificates with an exactly preserved initial surface",
+      "map": {
+        "results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md": "7bf1bb9abb82322acbb132e2939d165c11e42c3f"
+      },
+      "title": "正有理整球全时间同g与reach证书及严格保持初曲面的加密",
+      "hLabel": "B1原两支",
+      "h": "[B1原两支](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 原完整q/费保。新增[全时有理证书](results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md)：固定真F0，近对差商/远对全法球、正分母及精确保初加密；严格裕量嵌入可有限认证，不宣称等距族存在或优化收敛。",
+      "open": "- **正有理全时证书闭合**：[完整证明](results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md)。全三Gram矩阵不等式、近对消去h⁴的全法球测试、远对分离、严格裕量嵌入的有限有理细分认证，以及冻结真实F0/g0的空间分裂与齐次时间升阶均已证明。连续族逼近只给位置模型稠密，不能推出等距解存在/求解收敛；新g0不得继承别的原g结论。继续真实候选满足全部指标。",
+      "log": "完整证明直接写results，未开展新科学数值计算。finite_angle_ultra已作唯一独立全文审查原65bcdb；root在最终7bf1bb9仅落实三条明确改正：h⁴属于平方测试、严格裕量有限终止明确假设全时嵌入、稠密性用Y减整个当前父模型。无需第二次完整门禁。近对所有四方向图和远对全ordered charts保留，对每个真实时间统一测试；法球推injectivity和reach、全初直径有界且可细分，长弦对fullO(3)材/未标记像分别给下界。固定初控、空间复制所有时控、齐次(wP,w)升阶精确保父和g0。有限终止只在真实严格裕量存在时成立，预算失败为未决，不宣称已构造合格有限等距族。",
+      "index": "- [正有理全时间metric/reach与保初加密](results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md)：完整条件性认证定理；实际合格族仍待构造。"
+    },
+    {
+      "key": "r935-three-strictly-certified-projected-rays-at-the-exact-double-root",
+      "message": "Record three certified mixed projected bending rays at the exact double meridian",
+      "map": {
+        "notes/2026-12-01-r935-three-certified-mixed-first-rays-at-the-exact-double-meridian-root.md": "91c8622c20433395795d5e3350a4bbf46fa5e9bf"
+      },
+      "title": "H106精确双模母线上三个严格混合一阶射线",
+      "hLabel": "H108真八态/H109厚双模",
+      "h": "[H106真三射线/H108真八态](notes/2026-12-01-r935-three-certified-mixed-first-rays-at-the-exact-double-meridian-root.md) 46736333906/15537688429，双母线根/12even逆与三resultant异号均严格；各q/g不同，尚缺全odd range。H108八态严材皆<.3、held最佳η.403；H109新极井D2/reach≥.298不能迁八次g。H101三五阶/H100双job续真返。",
+      "open": "- **H106真三投影射线**：[原严格证书](notes/2026-12-01-r935-three-certified-mixed-first-rays-at-the-exact-double-meridian-root.md)。精确b∈[.346452063296,.346452063297]、d∈[.360089419111,.360089419112]的3/13母线保正ground；12even真逆和三resultant闭区间全部严格。x约.122888288008、−.122882872231、−.0000831162335，分别配不同q²/g；四kernel投影为零仍非原octic全三阶range。补odd/k0/k1和更高阶、再有限真实路径；不得迁H109极井厚界。",
+      "log": "原run46736333906/head45d6e0f62120b3f1c20c37bb383cc519c7781bf0，selectjob142961103274成功；官15537688429（199890B，sha2567e4c40500ad2e77038cda38aa2c75a5340d6fcee0eeb1f0dfa114a5f2126fa78），新1591161247252ns。root已读全文note、原literal的三轮strict_double_meridian_root/positive_ground真、12even逆proved、实际七系数和三个B非零/resultant异号区间，并核官方artifact；此前代码全文已审不重复。三真根各s>0且在角幅允许内，不是同一个g上的三个运动。P=P_x=0与反射给选定3/13四投影零；尚不能据此断言所有未选odd可逆或全三阶解存在。正根全局极小用已发更宽判据，负根仍是合法投影驻点。没有迁入H109不同极井面的reach=.298。",
+      "index": "- [H106精确双母线的三个严格投影射线](notes/2026-12-01-r935-three-certified-mixed-first-rays-at-the-exact-double-meridian-root.md)：三条各自固定g，12even逆与四选定投影严格成立，完整非线性族仍开。"
+    },
+    {
+      "key": "r935-six-actual-finite-two-leg-continuations-of-the-double-octic",
+      "message": "Record six actual finite spatial continuations and their failed metric and thickness tests",
+      "map": {
+        "notes/2026-12-01-r935-six-finite-two-leg-spatial-continuations-of-the-double-mode-octic.md": "856e575e709f5290f1d8b9ada7b453895d91fbb2"
+      },
+      "title": "H106六个真实双腿空间后态及其未通过的全指标",
+      "open": "- **H106六真有限态仍失败**：[逐态返回](notes/2026-12-01-r935-six-finite-two-leg-spatial-continuations-of-the-double-mode-octic.md)，46736333906/15537163410，新152781633074ns，各真6接受。仅x=.122888288008源于已证正射线；.08/−.24两组为比较proposal，不是另两条已证负根。两load.37/.93后全部metric/curv/球严重失败且严材<.3，样材.39285不能代严界。继续从三条真实已证射线小load续进，不重跑六坏态。",
+      "log": "同原run的shapejob142979307453成功；官15537163410（275895B，sha256a9177266f85c0e63540445f5a94a0d91be87600158a0a36e359bdc3d402ca6b0），新152781633074ns独立于select费。root已读六个literal实际返回、全过程费用/官archive及全文note。每态真6次空间更新，x=.12288828800820213在load.37时样材.39285397但η288.41297、κτ39430.0081、球约−.999982；其严材下界仍<.3。其余同样未达，不能以正射线证书替.08/−.24赋予kernel投影性质。六当前真实父态完整保官档；接下来的原octic定量源应测真实三射线，而不是复跑这些比较值。",
+      "index": "- [H106六实际双腿空间后态](notes/2026-12-01-r935-six-finite-two-leg-spatial-continuations-of-the-double-mode-octic.md)：均有真实更新、均未通过全部指标，与三条严格投影射线分别记账。"
+    }
+  ]
+}

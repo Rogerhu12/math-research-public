@@ -1,0 +1,7 @@
+# R940B/H89 retained the two-legged body in the local physical reference fit
+
+The public run [46726980851](https://github.com/Rogerhu12/math-research-public/actions/runs/46726980851), job 142927590482, completed on 2026-12-01 at 20:42:53 UTC on main `b393e99c17da6ef7311bddbb893021ce642b5854`. Official artifact 15537362093 is 1068140 bytes. Its SHA-256 is `2f367fa2dd3e17eae59f26c05450e280b25d60d02e2e1fc4bda1c59145aa669c`. This run's scientific account is 4242626927409 ns.
+
+The job reported **zero accepted spatial updates**. The final certified material lower bound divided by the directed upper bound for the initial diameter was $253556598697/1290203470820$, about 0.1965. This lower bound alone leaves the 0.3 threshold undecided. The aggregate objective printed at the start and finish was 6.702690460763332. The source computes this field as the merit of the full finite observations and the directed material ratio. The separate curvature and Gram extrema are recorded in the artifact. The two arms use their common frozen target metric, and the initial diameter and both components of rigid registration refer to the actual physical ends.
+
+The final stdout gives the objective, material bound, count and cost. It gives no separate Gram errors for the two trial widths. Their full records remain in the official artifact. This return contributes no complete-family near-isometry or reach certificate.
