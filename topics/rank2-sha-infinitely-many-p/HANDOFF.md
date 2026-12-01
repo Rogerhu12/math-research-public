@@ -4,55 +4,46 @@
 
 ## 目标、规矩与执行
 
-固定E/Q、rank≥2，对无穷不同p证明整个通常Sha(E/Q)[p∞]有限；固定有限族可鸽巢。有限p、变曲线、条件桥、局部或残余比较不算。每条结论独立commit立即push；非FF/ref锁立即真pull --rebase再推至成功，禁force。两库每小时及发表前真pull，四README变则只读差异立即照做，读点记下。根12不另加批准门；根16新代理gpt-6.2-astra/ultra/fork:none。根独占refs/H/open/log/index；三代理写稿及ref-free blobs。令牌仅CLI临时环境。
+固定E/Q、rank≥2，对无穷不同p证明整个通常Sha(E/Q)[p∞]有限；固定有限族可鸽巢。有限p、变曲线、条件桥、辅助域Sha、残余或局部比较都不算。每条完整结论独立commit立即push；非FF/ref锁立即真pull --rebase再推至成功，禁force。两库每小时及发表前真pull，四README变则只读差异立即照做，读点在下。根12不另加批准门；根16新代理gpt-6.2-astra/ultra/fork:none。根独占refs/H/open/log/index；代理只研究稿及ref-free blobs。令牌仅CLI临时环境，禁文件和日志。
 
-数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB，逐字正常分卷。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
+数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-两本地库在 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index，depth128/1024。执行端恢复时02:39已逐推84篇至ec0ec981，随后再次离线；原公开终端run46565603785于03:03:37逐推完整Hilbert判据、二阶整差、第三惯性界，最后eb067a84。此前各run及失败后成功重推全保旧档。API仅小请求及状态核查，不冒称pull；正文仍真实终端两库pull并逐条commit/push。只清逐字同可重建副本，所有不同稿保留。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。03:54 UTC只读探测仍无执行端；03:25至03:54 GitHub接口限额已恢复。公开终端run46567976969已逐推89–92，最后f5d22f2894bf743c3068bcc3c05076197787879a（03:23:02）；前三批至88的真实回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
-[本次压缩前全文及全部旧档链](HANDOFF-before-native-divided-complete-split-reading-20261201.md)。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保全部已证和未闭门；不得重做或把归档算解决。
+[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 03:23:00 UTC，main 5852dd57d70f393aa1fc69206f47c5d5b6bf46f3。
-私库：2026-12-01 03:23:00 UTC，main 3c0b864d711c1d2af8b270a5ace3ff5d80a24f37。
+公开：2026-12-01 04:00:20 UTC，main e55802279b8ce447324267d39484e9a245fcae17。
+私库：2026-12-01 04:00:20 UTC，main b6260fb883785f6cbdabd9e509365b1e78e57e80。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
-## E137：实际原属导数的无限非零
+## E137：整个通常主部的真正门
 
-固定E137:y²=x³−137²x，rank≥2已证。各proper/D4射线、负959属t_p及Z7、原H(0)=0/W=4H²、u1/H′整式全保旧档；χ137符号不同的射线不可混。原两CM包Λ=Λ₀^(4H′)、固定32角权最小2p−2、完整Hecke Tq=p^(2j)Rq与深导子消行、proper三杯均已证，但均未给指定H′非零。
+固定E137:y²=x³−137²x、rank≥2已证。原D=−959、137属、两32旗、完整Hall及正负投影不可替换。各proper/D4射线、Miller/角向系数、原H(0)=0/W=4H²、u1/H′整式、全Hecke Tq与三杯均保旧档，指定非零未付。
 
-[真正角向导数](results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)在原完整q+1分支读Σkσ^k，保1+c；只加μp，不能假μ32仍剩余Fq²。[固定usual桥](results/R1082-fixed-elliptic-quotient-angular-derivative-and-usual-selmer-bound.md)非零c_q给整个Sha(E137/Q)[p∞]=0。
-[单个整阶](results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md)α_q∈kerN/(σ−1)kerN独立所有child起点；[全精度界](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)给任一p|ordα_q（p^j∥q+1，p^b∥ordα_q）即可rank2及p^(j−b)Sha[p∞]=0。覆盖split和inert研究p。**真正门是这些阶含无穷不同p**；否则整条q射线4Y=(σ−1)Z、NZ=0、cZ=σZ。generic微分、裸CM点、变化角色的L′非零均不替代原属Hall导数。[变化最大CM及Hilbert桥](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)已核：每p指数多域、2类恰p、双transversal保原属全Hall；任一指定xτ非零即可。完整原属Hall非零仍缺，当前集中查它，裸长Jordan段及generic微分不算。
+[单整阶](results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md) α_q∈kerN/(σ−1)kerN独立child起点；[全精度桥](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md) 若p^j∥q+1、p^b∥ordα_q且b>0，则rank2且p^(j−b)Sha[p∞]=0。故只需这些阶含无穷不同p，不必每次证Sha[p∞]=0。其prime support有限将迫整条射线4Y=ΔZ以及[真实二阶整差](results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md) Lap_s T=16Y、NT=0。所有generator由整群环单位互换，不新增格条件。[第三惯性界](results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md)给密度一q的ord(T̄)≪√q logq，仍无该指定点下界；不能盲迭代更高除法。
 
-## E389：原bad假设下，同一通常群的整格
+[最大CM Hilbert桥](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)、[全Frob同源类](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)及真canonical unramified label均付实际完整class和双旗。非零原ΣγdU给usual Sha=0，但零阶计数与generic微分不替代首迹。[固定权整norm](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)在同weight p²−1上给N(T)/p≡−wΣγdU；norm估价1仍待。
 
-固定389a1/K√−7，ordinary split nonanomalous/full-image大p。Xi₁/Xi₂正可除，Z负原点，P/Q正MW；一直仍假设基域bad。全部raw norm/wrap、有限深度和extra digits在选导子前预定，不能把一个导子外推无穷深。四标签原Q各向异性，正两cubics modQ独立，pure support和full图分清。
+当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。正查固定K=−959的regular inert ℓ任意深圈及原7读数，三旧辅助类、p处usual和全精度仍须全文核过才登记；rank1参考、非零L、局地unit均不能冒充原读数。
 
-[两active whole usual](results/R1084-the-complete-usual-group-for-the-two-active-neutral-directions.md)为A⊕A∨=k¹⁰，A=k[[x,y]]/(Q,m³)长5；[真overorder](results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md) M_B=I⁻¹z，商k⁵。δZ为usual非p倍，所有proper norm可达Z而全N不达；η配对非零。两Xi真点化，Y_Z两partial为Z/full为pZ。
+## E389：原bad下同一通常整群
 
-[整个M_N边际](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)付完整旧/对面各地方：F_loc/T=D₀长4、全norm=p²W+pZ、d_N=j_N=0；每mixed H和全G整个WC核恰两Xi正号，whole mixed norm slice=πQ_C。[两pure全usual](results/R1084-both-inactive-axis-specializations-equal-the-true-ordinary-faithful-selmer-groups.md)及[原w与K₀](results/R1084-the-full-integrated-neutral-coefficient-and-the-entire-norm-zero-point-lattice.md)已付；K₀=Rw₀+M，商k⁴，再用Y_Z index p粘合。essential H²负k²来自proper共同两线，不能新造基域ordinary类。
+固定389a1/K√−7，ordinary split nonanomalous/full-image大p。正Xi₁/Xi₂可除，负Z，正MW P/Q；有限深度/extra digits先定，再选导子。全部raw norm/wrap、全usual条件及固定系数源保旧档。
 
-[全R严格通常](results/R1084-the-entire-marked-residual-kernel-on-the-neutral-field-is-strict-ordinary.md)给残正6负4；[完整负p²群](results/R1084-the-complete-strict-negative-ordinary-group-on-the-neutral-plane.md) S⁻=k²⊕(Z/p²)²，I⁴杀，pS恰proper共同两线P_N。[原p²辛配对](results/R1084-a-primitive-order-p-squared-elliptic-cassels-tate-plane-from-the-two-strict-roots.md)全S⁻在whole usual负群为非退直和，P_N每非零类不能在同N被p²除。原strict ξ/θ平面、三完整split圈及第一ω₂ moment均真实现，仍未迫基域bad矛盾。
+已证两active whole usual A⊕A∨=k¹⁰，A=k[[x,y]]/(Q,m³)；真overorder I⁻¹z、全norm=p²W+pZ及两Xi的whole WC核。完整负usual S⁻=k²⊕(Z/p²)²具原p²辛直和平面，pS是proper共同两线，每非零类不能在同N被p²除。全split双/三圈与ω₂ moment是真点，仍未迫基域bad矛盾。
 
-[精确two-slot θ](results/R1084-a-strict-symplectic-companion-with-exactly-two-horizontal-slots-and-its-entire-long-heegner-label-orbit.md)有Rz长2p−3、顶两Xi；完整split多读一位CT非零仍只得该point高moment。正所有proper profile=c0+τc1；同N真odd差xΓ(v)−yΓ(λv)=res Xi(v)^(2)。[第五块真实regular构造](results/R1084-three-neutral-directions-with-a-regular-quadratic-and-two-regular-cubics.md)及[全usual norm交](results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)已付：旧负交/限制核恰L=kµ+pΓ，旧正交J+D。ν与真正p²根均非任何该M的usual norm，关闭用此第五块再除的路线。三元formal p tors不是全M ordinary；新增上层六维辛因子不闭合主门。只有同N的原通常源迫再除或基域新独立输入才闭合；d=3错误符号路线已登记。
+[第五块全usual norm交](results/R1084-the-exact-three-dimensional-strict-norm-and-a-six-dimensional-elliptic-pairing.md)已封口：旧负交/限制核恰L=kµ+pΓ，旧正交J+D；ν和真正p²根均非任何该M的usual norm。不能用三元formal p tors冒充整个M ordinary；新增上层六维辛因子不闭主门。只有原同N usual源迫再除或新基域输入才有效。原R0冻结次序、d=3错误符号及Z/p点不能放relative norm核，均保旧档。
 
 ## 其它未闭门
 
-E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等全保open及逐字旧档；生产门未PASS。第三Jordan层旧猜已撤，Z/p点不能放相对norm核。
+E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open和原证明；生产门未PASS。本次压缩前全文保全部曾读提交、旧前沿与档链，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-native-exact-usual-norm-intersections-20261130.md)，逐字正常归档；主目标仍未完成。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-e137-integral-laplacian-whole-ray-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-canonical-unramified-logarithmic-label-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-split-dyadic-two-selftwist-source-classification-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+[此前全部已核结论与读点](HANDOFF-before-terminal-full-bounded-hall-trivial-stabilizer-height-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
 ## 本轮已核并逐条发表
 
-[split-dyadic-two-selftwist-source-classification](results/R1082-the-split-dyadic-conductor-and-both-gaussian-quadratic-twists.md)：固定−959与X0(32)，只改2处导子/实际循环32旗、取γ或γχ−4：深a≥3全fiber整消；a≤2全部16旗由真实Q(i)自同构还原，生存Hall读数只差Gaussian单位和augmentation1的整群环单位。没有新独立原q源。
-
-[fixed-weight-complete-gaussian-toric-norm](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)：固定p只用weight p²−1、level32的一张真新形式，全部e和移动K共用；Eisenstein v=(1+p)^(1/p^e)的所有p^e embeddings给完整未分歧twist periods，N(T)/p modp=−w M_K。故原首迹非零恰当整norm估值1，bad迫p²；此估值未证。
+[full-bounded-hall-trivial-stabilizer-height](results/R1082-the-full-bounded-hall-packet-and-the-heights-of-its-integral-laplacian-points.md)：固定−959全有界Hall经四条真7/137退化映射与Pila–Tsimerman证明每非平凡奇圈(g−1)Y_q非挠；Baker–Silverman给原Lap整点平均高度≫最大prime-power³。全球高度不冒充q处阶下界。
