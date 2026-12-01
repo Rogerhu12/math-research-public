@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:09:02 UTC，main bd209bde34173ceba99e13c1468ccda595754e7e。
-私库：2026-12-01 01:09:06 UTC，main 74525b7df9696e877a80b4699b607ecadc3f4c7f。
+公开：2026-12-01 01:09:16 UTC，main 3c1faed725735c5159041c1bd4adc2cf777f6285。
+私库：2026-12-01 01:09:21 UTC，main 7cc43ca4851ca95fba9c7e0eab8c2e5941a872eb。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -54,3 +54,5 @@ E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定�
 ## 本轮已核并逐条发表
 
 - 已证[三active的整个usual群](results/R1084-the-complete-usual-groups-of-the-three-active-labels-and-their-neutral-kernel.md)：两实际有限深度下PT/原local给真三槽图；两线性一二次Koszul得Sha(B₃)=D₂²、Sha(B₃′)=D₂³，R→O高同调图为0。实际N_H Kstu=π⁴Q_C识别连接群，非无限深度假设。
+
+- 已证[同一neutral平面的两独立三次项](results/R1084-independent-cubic-entries-in-the-two-positive-slots-of-the-neutral-plane.md)：五fresh labels真commutator分别指定νAB、CDE；degree5行列式有固定单位首系数，17权Gauss筛保各向异性/true pure轴。原完整w的正槽同一λ给λT₂,−λT₁。

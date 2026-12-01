@@ -109,3 +109,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：正密度子射线上，原j端点两字符K₂的全水平tame估值经原S、偶反转和负共轭投影等于原−959完整属除子的p单位倍；全部p²/p³导子行在除p前整消，两导p修正保留。 [完整证明](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)。
 
 已证明：原三标签全faithful范数簇B₃及联通neutral核B₃′的整个通常Sha[p∞]分别为D₂²、D₂³，D₂=k[ε]/ε²；多出的一份D₂由实际neutral点连接群给出。 [完整证明](results/R1084-the-complete-usual-groups-of-the-three-active-labels-and-their-neutral-kernel.md)。
+
+已证明：同一原四标签真图可使Q各向异性且T₁,T₂模Q·k[a,b]₁独立；五新标签的真实squarefree commutator使余式行列式ABCDE系数为d⁴单位，p≥53可保所有旧条件。 [完整证明](results/R1084-independent-cubic-entries-in-the-two-positive-slots-of-the-neutral-plane.md)。
