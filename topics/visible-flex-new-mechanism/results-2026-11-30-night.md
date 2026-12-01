@@ -394,3 +394,5 @@
 - R935 [H78 已选新材料与首腿恢复](results/R935-the-selected-sextic-and-its-retained-first-spatial-branch.md)：保存实际选材及搜索，续端证与第二腿。
 
 - R940B1 [正速入口实失败与原档变量修复](notes/2026-12-01-r940b1-the-positive-speed-entry-stopped-before-the-parent-read.md)：7284ns、零科学候选后续算。
+
+- R935 [不用四阶场的第五相容功](results/R935-the-fifth-compatibility-work-from-spatial-fields-through-order-three.md)：精确消元、闭面积分降导及原投影归一。
