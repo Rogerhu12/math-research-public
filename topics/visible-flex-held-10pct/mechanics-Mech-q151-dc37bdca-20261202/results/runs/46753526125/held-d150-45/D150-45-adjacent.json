@@ -1,0 +1,101 @@
+{
+  "levels": [
+    {
+      "K": 96,
+      "physicalMetrics": {
+        "G4UNmm": 86.90559382145659,
+        "torqueNmmPerRad": 149.95606652673203,
+        "surfaceMin": -0.0095158933329917,
+        "surfaceMax": 0.009562004442649236,
+        "vonMisesMPa": 17.28248241287738,
+        "amplitudeReactionN": 12.700605112185444
+      },
+      "projectedGradientInf": 6.396174470236262e-06,
+      "sourceRun": 46743470377,
+      "sourceArtifact": 15544035672,
+      "sourceZipSHA256": "2d2c072df4b193e79564c964f0e9110fc2b7cf92591978da831b67149f50eaff",
+      "sourceStateSHA256": "5103589f1fcfd9b637a7e5e9a77b9bab3a971a5657413b4eaa645dc10d6fbb75"
+    },
+    {
+      "K": 112,
+      "physicalMetrics": {
+        "G4UNmm": 86.7533282647313,
+        "torqueNmmPerRad": 149.71492019023128,
+        "surfaceMin": -0.009032451014992003,
+        "surfaceMax": 0.009192905271405174,
+        "vonMisesMPa": 16.72096911308534,
+        "amplitudeReactionN": 12.681925231255853
+      },
+      "relativeToFiner": {
+        "G4UNmm": 0.0017551552173382021,
+        "torqueNmmPerRad": 0.001610703436867492,
+        "surfaceMin": 0.05352282754672926,
+        "surfaceMax": 0.04015043779382309,
+        "vonMisesMPa": 0.0335813849062502,
+        "amplitudeReactionN": 0.0014729530878760237
+      },
+      "targets": {
+        "G4UNmm": 0.01,
+        "torqueNmmPerRad": 0.01,
+        "surfaceMin": 0.02,
+        "surfaceMax": 0.02,
+        "vonMisesMPa": 0.02
+      },
+      "stationarityTargetMet": true,
+      "projectedGradientInf": 8.30011631943428e-08,
+      "sineErrorMm": -6.6211005646908715e-12,
+      "cosineMm": 7.422538070230109,
+      "minAreaRatio": 0.9989130373118663,
+      "accepted": false,
+      "peakLocation": {
+        "MPa": 16.72096911308534,
+        "face": "exterior",
+        "side": -1,
+        "materialQ": 0.031738242052694925,
+        "geodesicPoleD": 0.7314896180323811,
+        "uDeg": 355.78125
+      }
+    },
+    {
+      "K": 128,
+      "physicalMetrics": {
+        "G4UNmm": 86.70239271998352,
+        "torqueNmmPerRad": 149.67012519208106,
+        "surfaceMin": -0.00871111508112044,
+        "surfaceMax": 0.008942283431592065,
+        "vonMisesMPa": 16.34931235808971,
+        "amplitudeReactionN": 12.677190809195807
+      },
+      "relativeToFiner": {
+        "G4UNmm": 0.0005874756526302097,
+        "torqueNmmPerRad": 0.00029929151253622015,
+        "surfaceMin": 0.036888036821829194,
+        "surfaceMax": 0.028026604360100113,
+        "vonMisesMPa": 0.022732256064074335,
+        "amplitudeReactionN": 0.00037345987224647744
+      },
+      "targets": {
+        "G4UNmm": 0.01,
+        "torqueNmmPerRad": 0.01,
+        "surfaceMin": 0.02,
+        "surfaceMax": 0.02,
+        "vonMisesMPa": 0.02
+      },
+      "stationarityTargetMet": true,
+      "projectedGradientInf": 1.4812102214087458e-07,
+      "sineErrorMm": -7.81939779374355e-11,
+      "cosineMm": 7.422538186874534,
+      "minAreaRatio": 0.9989177618597358,
+      "accepted": false,
+      "peakLocation": {
+        "MPa": 16.34931235808971,
+        "face": "exterior",
+        "side": 1,
+        "materialQ": 0.031738242052694925,
+        "geodesicPoleD": 0.7314896180323811,
+        "uDeg": 355.78125
+      }
+    }
+  ],
+  "accepted": false
+}

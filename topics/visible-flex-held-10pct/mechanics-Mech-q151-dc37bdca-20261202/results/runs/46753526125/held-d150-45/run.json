@@ -1,0 +1,15 @@
+{
+  "run_id": "46753526125",
+  "job": "held-d150-45",
+  "source_sha": "86b58e4a55bc21ca3c923f31b6640744e9f0cc37",
+  "hashes": {
+    "D150-K112-G4.json": "70191ce19e3bc97ae2b8b1c0e9b57bb138d303dae8a1059d65f1bae12018aebc",
+    "D150-normalized-heldPathPositive-extra-s112-u256-k112-m22-w0.05-centralEven-fullLobe-forward-45.npz": "fa3574e6755e02a9bdabd98895f885cdbf0a344132f028077f81341a4906bb9c",
+    "D150-heldPathPositive-extra-s128-u288-k128-m24-w0.05-centralEven-fullLobe.json": "edce5028c07a47330e6f175363f9e61988ecb061f0da9efc93bb3af1d9d04c48",
+    "D150-normalized-heldPathPositive-extra-s128-u288-k128-m24-w0.05-centralEven-fullLobe-forward-45.npz": "2542cba678d50524724e23b411845d3b196e715b77531a14d65b4bd9022fb884",
+    "D150-K128-G4.json": "ba90634911a44c5b1d4175de75c092002a0d7f946da7d4b7fc0bf965268b9e41",
+    "D150-heldPathPositive-extra-s112-u256-k112-m22-w0.05-centralEven-fullLobe.json": "d3570e0479b9c71a8929219b0a7d47813c7652a1eba4437097695d43fb4a5b61",
+    "D150-45-adjacent.json": "8e441bec9c60912491b6545b57a05fa1a80a4df728542d5142f3ed33b047c83b"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
