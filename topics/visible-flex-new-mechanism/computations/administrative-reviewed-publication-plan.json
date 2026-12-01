@@ -1,0 +1,55 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-a-common-finite-shear-step-for-both-principal-curvatures-and-the-real-ordered-contact-pairs",
+      "message": "R935: reduce both curvature caps and all physical contact inequalities to one finite shear amplitude",
+      "map": {
+        "results/R935-a-common-physical-shear-step-for-the-curvature-and-contact-partners-of-the-projective-centerlines.md": "625ad5c48833eae69caa184045ebb9be940e5472"
+      },
+      "title": "H98真实体剪切同幅8次曲率与6次双序接触",
+      "open": "- [H98同一有限幅](results/R935-a-common-physical-shear-step-for-the-curvature-and-contact-partners-of-the-projective-centerlines.md)：全ambient shear的ν>0、detI′=detI·ν，双主κ帽等价三真多项式6/4/8次，双符号法球为6次；每一旧label/load/伙伴同一步幅交区间。源/反序各用真normal/grad，极短弦保两Taylor矩，零弦另拒；浮根只提案，真H94九步/保像五步原全体再读。",
+      "log": "根全文核625ad5c完整证明，直接引用已刊global physical shear430f68与原registered Cartesian finite-step例程，不重做旧Bernstein。S_a=x+a n f、df(n)=0，U=N−a(N·n)∇f、ν=|U|²>0、I′真两切Gram、M=II+a(N·n)T Hessf Tᵀ；detI′=Gν，真实κ和/积分别H/(Gν^{3/2})与K/(Gν²)。两绝对帽⇔4G²ν³−τ²H²≥0、D=Gν²+τ²K≥0、D²−τ²νH²≥0，三degree6/4/8；第一trace条件排两个特征值都越同侧帽的外分量，等号也纳入。\n\n任源伙伴d′=d+a nΔ，U·d′=N·d+a(N·n)(Δ−df·d)，两符号球⇔|d′|4ν−4τ²(U·d′)²≥0最高6。反序取伙伴自身U/ν/df，源不可代替；零物理弦额外collision不以多项式0通过。短弦的Δ−df·d和reverse分别用∫(1−s)/∫s实际Hess余式，沿圆柱边界根分片，旧两矩完整保。所有被记录的旧物理点/伙伴/clock同一幅s取a=w(t)s，全根分区若精确给有限判定；现浮根仍须实体全回读，坏父目标可行集允许空。\n\n第一腿loaded端固定、第二端可动且共同middle两clock0，w=O(t²)仅在本来有first-image证的支保持首速证；全实体双腿和新端D/两O3回读。ambient可逆只继承已证embedding，不把有限坏父的曲率读数当reach证。证明同样允许非单位真dyadic方向，只需精确df(n)=0，实际实现避免以浮近正交冒全diffeo。"
+    },
+    {
+      "key": "r935-three-actual-transverse-clock-returns-on-the-earlier-octic-and-their-whole-diameter-defects",
+      "message": "R935: record the three actual transverse-clock returns and their separate whole-diameter bounds",
+      "map": {
+        "results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md": "88df4989535d495b7087c4e1040f41bdb8c0d939"
+      },
+      "title": "H93旧八次真39/32/16与同体全D后的厚度",
+      "hLabel": "H91八次g真2/2/0/6/2",
+      "h": "[H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md) ga5741028…，46691910519/15515433977；首39η.603095/严材.178354/wholeκ1.514932/球−.816435，32保Jacobi像、16另equatorial。新prep11427223109ns，末print3349285357518非closing待官读；旧H91真2/2/0/6/2和原各q保note，旧final1815120684502+prep7552075016已只读。继续各真实体，不迁两幅。",
+      "open": "- [H93旧八次真39/32/16](results/R935-three-returned-transverse-material-clock-positions-on-the-earlier-octic.md)：官15515433977，同a5741028，首39η.603095/样材.264950但整比.178354、wholeκ1.514932/球−.816435；32保Jacobi首像，16用另equatorial机制，stdout Jacobi False不否定后者。新prep11427223109，末print3349285357518不是closing，后继官读补；各完整两腿q分别继续。",
+      "log": "根全文核88df498note和job142801328059 actual CROSSED_CLOCK_RETURN：run46691910519/headd337e0dd1213d31391a72748c954bf7b14147176，原分枝0真2与3真6及同g单独equatorial种分别续，新接受39/32/16。首η.6030950285865639/heldκ1.0200556610734008/球−.008205043613802143/样材.2649501947767454，按该同体wholeD半径后κ1.5149317278656516/球−.8164351929037685、材比.17835414009722583。32η1.293913679598317/wholeκ2.7482897594516102/材比.10484245309041666、Jacobi flag True；16η.9279048376977168/wholeκ3.884170519116372/材比.055827429123405894，stdout False仅Jacobi flag，另equatorial witness在原archive保留。\n\n新prep实print11427223109ns，三个续算累print1933943349156/2924981948243/3349285357518，最后complete save在末print之后；精确closing由下一真实恢复读summary，不以print或wall time顶替。官15515433977/257834B/SHA52de231450f103b2980832bb4524e4e0b9f5982ce66382012d36c07c5942754b于17:27:03正式上传。旧H91/static/oblique各原费用独立只读，两个H93(octic/projective)输入不混；各支全时空g/reach/幅仍未成。"
+    },
+    {
+      "key": "r935-the-original-octic-final-continuation-and-preparation-fees-read-without-recomputation",
+      "message": "R935: append the original closing octic fees read from the verified parent archive",
+      "map": {
+        "results/R935-five-returned-rational-trajectories-of-the-octic-material.md": "7a0f248ebd9c52a4699b2faed0ffba5093bbe3c9"
+      },
+      "title": "H91原真末费及准备费由H93官档只读补齐",
+      "log": "根比较最终7a0f248与已刊5d6fbc8：旧文件全部字节是新文件原prefix，只追加一段原账receipt。job142801328059实际ARCHIVED_OCTIC_ORIGINAL_FEE印7552075016 7551988655 1815120684502；CROSSED_CLOCK_RESTORED再记官15509006477/SHA91f125e…的continuation exclusive1815120684502。第一数为原prepare总、第二为其named blocks、第三为原真正closing continuation，非此次新科学。\n\n原H91五条分枝最后print1815120551283仍保为print，不抹原不确定说明；现在有实际官读补齐1815120684502，prep7552075016另列。旧static971468407252和oblique613678669210各来源独立，H93新prep/新续算按本代另计。本项是读取已付档和编辑，不重新求任何几何、谱或参数。"
+    },
+    {
+      "key": "r938-move-the-actual-shared-rational-junctions-and-their-adjacent-physical-fields",
+      "message": "R938: free shared interior junction positions on the actual two-update rational shell",
+      "map": {
+        "scripts/r938_shared_rational_junction_positions_and_the_two_actual_control_time_extrema.py": "f339490b28efe98c614a594478b79e9502a3a9f3",
+        "scripts/r938_move_the_attained_rational_helical_junctions_and_adjacent_space_fields.py": "85e50ec982066bee54ac2623dbe2475812bf8796",
+        "computations/request-r938-move-the-shared-interior-helical-rational-junctions-after-two-clock-updates-20261201.json": "8b78581224ec67a3b5c14c87fa78c7f7dfc9c5d6",
+        ".github/workflows/visible-r938-shared-interior-helical-rational-junctions-after-two-clock-updates.yml": "6065bbc92dd1d747a47853fedb0aa2342da3d647"
+      },
+      "title": "双钟真2后的共享内结XYZ与两侧真实68次谱",
+      "open": "- R938四源e2c97b接15516740434真2/87：共享C_e和邻弧V_e构成B[(1−z)C_e+4z(1−z)V_e+zC_(e+1)]，z=2h²/(1+h²)，相邻两边用同真节点，整体两端仍零。原峰所属e及e±1都活动，实际旧g/两钟保；68次正母全时两谱仅有限材迹，真G4/G8双序同场。端固定仍留原末端误差下限，后继需真端自由。",
+      "log": "finite_angle_ultra独立全文核e2c97四件与原sample/EdgeData/MarkedField/receive_clock：实际15516740434两步87试1724908893252ns及前3/六旧场完整SHA恢复，原g/两positive material clocks/旧q保持，新增共享even slots C和odd slots V进入每段同一全XYZ。z=2h²/(1+h²)为端Kronecker权，C由邻边共同使用；原物理S5各拼口双平给C²连接，总体首末新coeff为0，因此原材证仍保、原image0也仍是0，不冒Cubic3的像界。\n\n原两条真极值同geo.9574756833395314，旧actual active=[12,16,17,18]。新入口对四类实际峰的bracket(e)无条件纳e−1/e/e+1，bracket side=right；任内部该结两侧都活动且共享C自由。原stdout未印nodes数组，不捏造具体node17/18编号；下一真实状态打印slots。只有整个activated并集外边界共享点固定，内部连接自由。root读新core确认weights和同一global table两侧取法，raw/base旧coeffcache不偷换。\n\n材料二jet与G4/G8每条原实际短段同一新B，双序分别含整积分列；原G³切分母增(1+h²)²、Gram正分母68次两谱伴随只管固定binary被选材迹，原coarse剩余上界保。LP中一共享slot的导按真实h权合进所有邻边，有限步全实体再读。真实末端锁定意味着它原有约.987的Gram峰是本支的下限，下一自然返回与Cubic真末端真实混合/保弦面积/P等一起释放端位形，不能宣内部解锁即可完成。"
+    }
+  ]
+}

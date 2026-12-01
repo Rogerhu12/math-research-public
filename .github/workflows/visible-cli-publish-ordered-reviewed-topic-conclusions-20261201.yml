@@ -1,0 +1,221 @@
+name: visible-flex ordered reviewed conclusions with actual CLI pulls and pushes
+on:
+  push:
+    branches: ['visible-ordered-8cdb3418-*']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-flex-reviewed-cli-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Publish each reviewed conclusion with separate actual pulls and pushes
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          STAGED_BRANCH: ${{ github.ref_name }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          python - <<'PY'
+          import datetime,hashlib,json,os,re,subprocess
+          from pathlib import Path
+          TOPIC='topics/visible-flex-new-mechanism'
+          SESSION='Astra-new-mechanism-8cdb3418-20261128'
+          EXPECTED={'README.md':'7995ed481ede27c17bd5bc67b80604612403a328',TOPIC+'/README.md':'54ea7190110fd3437ef032ea4d51363d401ac264'}
+          PRIVATE='ed9da425aff9f33396e31bb43abfdf086c20f3f7'
+          PLAN_SHA='c675cd03b503465ab7f81ff00ffa8cc45890411a'
+          def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
+          env=dict(os.environ)
+          env.update(GIT_CONFIG_COUNT='2',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',GIT_CONFIG_KEY_1='credential.helper',
+           GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',GIT_TERMINAL_PROMPT='0')
+          def safe(s):return str(s).replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')
+          def run(cwd,*args,check=True):
+           visible=args[0] in ('clone','fetch','pull','push')
+           if visible:print('GIT_BEGIN',args[0],utc(),flush=True)
+           p=subprocess.run(['git',*args],cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,timeout=240)
+           if visible:print('GIT_END',args[0],p.returncode,utc(),flush=True)
+           if check and p.returncode:raise RuntimeError('git '+args[0]+' returned '+str(p.returncode)+' '+safe(p.stderr)[-1600:])
+           return p
+          def git(cwd,*args):return run(cwd,*args).stdout.strip()
+          cache={}
+          def source(sha):
+           if not re.fullmatch('[0-9a-f]{40}',sha):raise ValueError('Malformed reviewed Git blob')
+           if sha not in cache:
+            name=TOPIC+'/computations/administrative-reviewed-publication-plan.json' if sha==PLAN_SHA else TOPIC+'/computations/administrative-reviewed-source-blobs/'+sha
+            p=subprocess.run(['git','show',stage_commit+':'+name],cwd=public,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=240)
+            if p.returncode:raise RuntimeError('Reviewed git blob unavailable: '+safe(p.stderr.decode(errors='replace'))[-1200:])
+            raw=p.stdout
+            if hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()!=sha:raise ValueError('Reviewed source blob differs')
+            cache[sha]=raw
+           return cache[sha]
+          def path_for(p):
+           p=p if p.startswith(('topics/','.github/')) else TOPIC+'/'+p
+           if '..' in p.split('/') or not (p.startswith(TOPIC+'/') or p.startswith('.github/workflows/visible-')):raise ValueError('Path outside authorized topic')
+           if p in EXPECTED:raise ValueError('Plan cannot replace repository rules')
+           return p
+          base=Path(os.environ['RUNNER_TEMP'])/('visible-ordered-'+os.environ['GITHUB_RUN_ID'])
+          base.mkdir()
+          report={'run_id':os.environ['GITHUB_RUN_ID'],'started_at':utc(),'scientific_evaluations':0,'publications':[],'completed':False}
+          def checkpoint():Path('ordered-publication-receipt.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          try:
+           if not env.get('MR_TOKEN'):raise RuntimeError('Authorized repository token unavailable')
+           public=base/'public';private=base/'private'
+           stage=os.environ['STAGED_BRANCH']
+           if not re.fullmatch(r'visible-ordered-8cdb3418-[a-z0-9-]+',stage):raise ValueError('Unexpected reviewed staging branch')
+           git(base,'clone','--filter=blob:none','--depth=256','--sparse','--no-checkout','--branch',stage,'https://github.com/Rogerhu12/math-research-public.git',str(public))
+           stage_commit=git(public,'rev-parse','HEAD');report['staged_commit']=stage_commit;report['staged_branch']=stage
+           plan=json.loads(source(PLAN_SHA))
+           if plan['session']!=SESSION or plan['readme_blobs']!=EXPECTED or plan['private_root_blob']!=PRIVATE:raise ValueError('Different reviewed session or rules')
+           specs=plan['conclusions']
+           if not specs or len({s['key'] for s in specs})!=len(specs):raise ValueError('Empty or duplicate conclusion plan')
+           paths={TOPIC+'/HANDOFF.md',TOPIC+'/open.md',TOPIC+'/'+plan['log_path'],TOPIC+'/results-2026-11-30-night.md'}
+           for s in specs:
+            if not re.fullmatch('[a-z0-9-]+',s['key']):raise ValueError('Invalid conclusion key')
+            paths.update(path_for(p) for p in s['map'])
+            if s.get('newLogPath'):paths.add(path_for(s['newLogPath']))
+            if s.get('openArchive'):paths.add(path_for(s['openArchive']['path']))
+           git(public,'config','user.name',SESSION);git(public,'config','user.email','math-research-astra@users.noreply.github.com')
+           git(public,'fetch','--filter=blob:none','--depth=256','origin','main')
+           git(public,'checkout','--detach','FETCH_HEAD')
+           git(public,'sparse-checkout','set','--no-cone','/README.md','/'+TOPIC+'/README.md',*('/'+p for p in sorted(paths)))
+           git(base,'clone','--filter=blob:none','--depth=1','--sparse','--branch','main','https://github.com/Rogerhu12/math-research.git',str(private))
+           git(private,'sparse-checkout','set','--no-cone','/README.md','/QUEUE.md')
+           log_path=plan['log_path']
+           def private_pull():
+            p=run(private,'pull','--rebase','--no-autostash','origin','main',check=False)
+            head=git(private,'rev-parse','HEAD');blob=git(private,'rev-parse','HEAD:README.md')
+            fetched=git(private,'rev-parse','FETCH_HEAD:README.md')
+            r={'private_after_actual_pull':head,'private_utc':utc(),'private_root_blob':blob,'private_fetched_root_blob':fetched}
+            print('ACTUAL_PRIVATE_PULL '+json.dumps(r,separators=(',',':')),flush=True)
+            if blob!=PRIVATE or fetched!=PRIVATE:raise ValueError('Private README changed; root must read actual diff')
+            if p.returncode:raise RuntimeError('Private pull failed after rule comparison: '+safe(p.stderr)[-1200:])
+            rows=[v for v in (private/'QUEUE.md').read_text().splitlines() if v.lstrip().startswith('|') and 'visible-flex-new-mechanism' in v]
+            if len(rows)!=1 or '进行中' not in rows[0] or SESSION not in rows[0]:raise ValueError('Private QUEUE changed')
+            r['queue_current_session_ongoing']=True
+            return r
+           def public_pull(rec,pinfo):
+            before=git(public,'rev-parse','HEAD')
+            p=run(public,'pull','--rebase','--no-autostash','origin','main',check=False)
+            after=git(public,'rev-parse','HEAD')
+            blobs={n:git(public,'rev-parse','HEAD:'+n) for n in EXPECTED}
+            fetched={n:git(public,'rev-parse','FETCH_HEAD:'+n) for n in EXPECTED}
+            row=dict(pinfo,before=before,after_actual_pull=after,public_utc=utc(),public_readme_blobs=blobs,public_fetched_readme_blobs=fetched)
+            rec['rounds'].append(row);checkpoint();print('ACTUAL_PULL_ROUND '+json.dumps(row,ensure_ascii=False,separators=(',',':')),flush=True)
+            if blobs!=EXPECTED or fetched!=EXPECTED:raise ValueError('Public README changed; root must read actual diff')
+            if p.returncode:
+             if not (public/'.git/rebase-merge').exists() and not (public/'.git/rebase-apply').exists():raise RuntimeError('Public pull failed after rule comparison: '+safe(p.stderr)[-1200:])
+             conflicts=git(public,'diff','--name-only','--diff-filter=U').splitlines()
+             if any(p not in rec.get('owned_paths',[]) for p in conflicts):raise RuntimeError('Rebase conflict outside this reviewed conclusion')
+             git(public,'rebase','--abort')
+             git(public,'checkout','--detach','FETCH_HEAD')
+             print('Reapply this reviewed conclusion to the fetched main after its metadata conflict.',flush=True)
+             return False,row
+            return True,row
+           def record_handoff(row):
+            h=public/TOPIC/'HANDOFF.md';txt=h.read_text()
+            txt,n=re.subn(r'公开最近成功的终端 pull／双 README 检查为 \*\*[^*\n]+\*\*。',
+             '公开最近成功的终端 pull／双 README 检查为 **'+row['public_utc']+' / '+row['after_actual_pull']+'**。',txt,count=1)
+            if n!=1:raise ValueError('Handoff public pull sentence missing')
+            txt,n=re.subn(r'私库最近实际终端 pull 为 \*\*[^*\n]+\*\*',
+             '私库最近实际终端 pull 为 **'+row['private_utc']+' / '+row['private_after_actual_pull']+'**',txt,count=1)
+            if n!=1 or len(txt.encode())>=10000:raise ValueError('Handoff private record or size')
+            h.write_text(txt)
+           def apply(s,row):
+            target_log=s.get('newLogPath',log_path)
+            meta=[TOPIC+'/HANDOFF.md',TOPIC+'/open.md',TOPIC+'/'+target_log,TOPIC+'/results-2026-11-30-night.md']
+            h=(public/meta[0]).read_text();o=(public/meta[1]).read_text();idx=(public/meta[3]).read_text()
+            lp=public/meta[2]
+            l=lp.read_text() if lp.exists() else s.get('newLogIntroduction','')+'\n'
+            if not lp.exists() and not s.get('newLogPath'):raise ValueError('Existing current log missing')
+            marker='<!-- reviewed-publication-key: '+s['key']+' -->'
+            title='## 2026-12-01 — '+s['title']
+            if marker in l or title in l:return None
+            changed=[]
+            if s.get('newLogPath'):
+             previous=s['oldLogPath']
+             old_link='[当前日志]('+previous+')';new_link='[当前日志]('+target_log+')'
+             if old_link in h:h=h.replace(old_link,new_link,1)
+             elif new_link not in h:raise ValueError('Handoff current log link missing')
+             old_label='当前日志为 ['+previous+']('+previous+')'
+             new_label='当前日志为 ['+target_log+']('+target_log+')'
+             if old_label in o:o=o.replace(old_label,new_label+'；此前完整日志为 ['+previous+']('+previous+')',1)
+             elif new_label not in o:raise ValueError('Open current log link missing')
+            if s.get('openArchive'):
+             a=s['openArchive'];start=o.find(a['start']);end=o.find(a['end'],start+1)
+             if start<0 or end<=start:raise ValueError('Exact archive boundaries missing')
+             name=path_for(a['path']);body='# '+a['title']+'\n\n'+a['introduction']+'\n\n'+o[start:end]
+             if len(body.encode())>=100000:raise ValueError('Archive size limit')
+             p=public/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(body);changed.append(name)
+             o=o[:start]+a['replacement']+'\n\n'+o[end:]
+            if s.get('hLabel'):
+             a=h.find('['+s['hLabel']+']')
+             if a<0:raise ValueError('Handoff label missing: '+s['hLabel'])
+             b=h.find('\n',a);b=len(h) if b<0 else b;h=h[:a]+s['h']+h[b:]
+            if s.get('open'):
+             sep='\n## 6. 其他保留'
+             if sep not in o:raise ValueError('Open insertion point missing')
+             o=o.replace(sep,'\n'+s['open']+'\n'+sep,1)
+            l+='\n\n'+title+'\n\n'+marker+'\n\n'+s['log']+'\n'
+            if s.get('index'):idx+='\n'+s['index']+'\n'
+            for name,body,limit in zip(meta,(h,o,l,idx),(10000,30000,100000,100000)):
+             if len(body.encode())>=limit:raise ValueError('Topic metadata size: '+name)
+             (public/name).write_text(body);changed.append(name)
+            for name,val in s['map'].items():
+             name=path_for(name);sha=val if isinstance(val,str) else val['blob'];raw=source(sha)
+             if isinstance(val,dict):
+              if 'bytes' in val and len(raw)!=val['bytes']:raise ValueError('Source byte count mismatch')
+              if 'sha256' in val and hashlib.sha256(raw).hexdigest()!=val['sha256']:raise ValueError('Source SHA256 receipt mismatch')
+             if name.endswith('.md') and len(raw)>=100000:raise ValueError('Markdown size limit')
+             p=public/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw);changed.append(name)
+            record_handoff(row);return sorted(set(changed))
+           for s in specs:
+            rec={'key':s['key'],'run_id':os.environ['GITHUB_RUN_ID'],'plan_blob':PLAN_SHA,'started_at':utc(),'scientific_evaluations':0,'rounds':[],'pushed':False}
+            report['publications'].append(rec);checkpoint()
+            pinfo=private_pull();ok,row=public_pull(rec,pinfo)
+            if not ok:raise ValueError('Unexpected conflict before applying a new conclusion')
+            rec['base']=git(public,'rev-parse','HEAD')
+            owned=apply(s,row)
+            if owned is None:
+             rec.update(pushed=True,already_recorded=True,pushed_commit=git(public,'rev-parse','HEAD'),completed_at=utc())
+             if s.get('newLogPath'):log_path=s['newLogPath']
+             print('ACTUAL_ORDERED_PUBLICATION_FINISHED '+json.dumps(rec,ensure_ascii=False,separators=(',',':')),flush=True);checkpoint();continue
+            rec['owned_paths']=owned
+            git(public,'add','--',*owned);git(public,'commit','-m',s['message'])
+            while True:
+             p=run(public,'push','origin','HEAD:main',check=False)
+             if not p.returncode:
+              rec.update(pushed=True,pushed_commit=git(public,'rev-parse','HEAD'),completed_at=utc());break
+             rec['last_push_stderr']=safe(p.stderr)[-1600:];checkpoint()
+             print('PUSH_REJECTION '+rec['last_push_stderr'],flush=True)
+             if not any(v in p.stderr.lower() for v in ('non-fast-forward','fetch first','[rejected]','cannot lock ref')):raise RuntimeError('Push failed without concurrent-main rejection')
+             ok,row=public_pull(rec,pinfo)
+             if ok:
+              record_handoff(row);git(public,'add','--',TOPIC+'/HANDOFF.md')
+              if run(public,'diff','--cached','--quiet',check=False).returncode:git(public,'commit','--amend','--no-edit')
+             else:
+              owned=apply(s,row)
+              if owned is None:
+               rec.update(pushed=True,already_recorded=True,pushed_commit=git(public,'rev-parse','HEAD'),completed_at=utc());break
+              rec['owned_paths']=owned;git(public,'add','--',*owned);git(public,'commit','-m',s['message'])
+            if s.get('newLogPath'):log_path=s['newLogPath']
+            print('ACTUAL_ORDERED_PUBLICATION_FINISHED '+json.dumps(rec,ensure_ascii=False,separators=(',',':')),flush=True);checkpoint()
+           report['completed']=True
+          except Exception as exc:
+           report['error']=safe(exc)
+          finally:
+           report['completed_at']=utc();checkpoint()
+           print('ACTUAL_ORDERED_BATCH_FINISHED '+json.dumps(report,ensure_ascii=False,separators=(',',':')),flush=True)
+          if not report['completed']:raise SystemExit(1)
+          PY
+      - name: Preserve every actual pull round and per-conclusion publication receipt
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-ordered-cli-publish-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ordered-publication-receipt.json
+          retention-days: 30
+          if-no-files-found: error
