@@ -1,0 +1,25 @@
+{
+  "kind": "Interrupted optional local replay of B K104/E48 to E96",
+  "sourceCommit": "1b2a1c26c298a7ad840a24aba3f58d55197b139b",
+  "scriptGitBlob": "cf5e85c406af9c40bb2fd400446c84b6a396ac42",
+  "script": "scripts/refine_reference_clamps_radial.py",
+  "sourceRun": 46749608839,
+  "sourceArtifact": 15542817719,
+  "sourceZipSHA256": "b47790e2f9f69016d216762d3188c7f52973c8209983e618087bf16924b5a630",
+  "predecessorSHA256": {
+    "C1-K104.npz": "4140c4c46681360d4712dc8d02dcc526873a9ccf31af1f721be778a085a5d640",
+    "solve-C1-K104.json": "77171cff34daf3b9867ff3668ea60610b2151634a754346bcd34d8ef734728ca",
+    "fixed-local-global104-G4.json": "797b09feef72f8183d78f4846fa6cf7f06a0aa3f574042d9e5340f7b7929e9cf"
+  },
+  "environment": {"python": "3.12.14", "numpy": "2.3.5", "scipy": "1.17.0"},
+  "workingDirectory": "/tmp/q151-local-replay-dc37bdca/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u refine_reference_clamps_radial.py --cache /tmp/q151-Bradial-cache --out /tmp/q151-Bradial-e96 --elements 96 --previous-directory /tmp/q151-Bradial-cache/B-K104-E48-input > /tmp/q151-Bradial-e96-local.log 2>&1",
+  "logCreatedUTC": "2026-12-01T22:40:55.672514264Z",
+  "lastObservedRunningUTC": "2026-12-01T23:02:15Z",
+  "exitObservedUTC": "2026-12-01T23:02:49Z",
+  "exitCode": 137,
+  "observation": "The runner reported exit 137. The redirected log was empty. The output directory contained only predecessor.json. No state, stationary-point receipt, G4 result or convergence comparison was produced.",
+  "cause": "Unconfirmed. The last recorded host MemAvailable before the exit was 1506272 kB. No kernel out-of-memory diagnostic was captured.",
+  "contributesNumericalResult": false,
+  "independentWorkflowRun": 46761461471
+}
