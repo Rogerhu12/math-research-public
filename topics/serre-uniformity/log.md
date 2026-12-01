@@ -436,3 +436,11 @@
 - 切线除子按真实范数推下，完整尖极和由素于p挠约化单射清零；未乘覆盖度。p重簇用整Cartier除子与Serre留数直接配对，另Fr²点只在同一差微分下消位移，不把单行τ变为自由值。
 - 两次分部所有分母<p，R″=t/((1+v)(1−tv))完整有限尾不入目标槽；两端原函数给s²(J(−1)+t⁻¹J(1/t))=−B M_W(1−s)，包括s=1/2的p+1团及可能j=p项。只在具体非零中心可反读Honda归一，三差全零时不除零。
 - open前态逐字归档守限；12:35:05真实pull回执已推9d5a42c7，两README无变，下次13:05计划≤13:35:05。O0–O6全OPEN，继续三差共同零和原whole指定根。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1747 真同源dlog形状接两物理端
+
+- [R1747](results/R1747-original-isogeny-shape-logarithmic-differential-and-two-marked-Abel-inputs.md)将原η高形状精确写成R/P，且R dX/(XP)=dlog M_SS，所有真实SS留数cβ∈Fp×。原正端−bR确在pure格（不自动在whole）；真负D_*R/P至少ceil(N/3)裸简单极非零、绝对Cartier全式已付，但乘实际Igusa坏权后所有内极逐点消，只余S_R=[u^(a−1)](1−u)^a D_*(1−u)R(1−u)，允许零。全r的Euler–Bézout伴随保两自由槽/P2/P3。两实际Abel形状共用正则W=(1−X)F R/P₀作有限分部，原完整N式(7)保整J⁰先总合/p、所有G★、公共Hensel数字与两导零支；仍未证指定根处非零。
+- 原R1610.(1–2)与1259.(4–5)逐式回读：坏权先提出真实pth框，P D=D_*R逐点消SS极；原尖尺度−c^N/r_c和系数Frobenius保留。负裸Cartier非零不替S_R非零，正pure不偷换whole。
+- (6)是同一有限Abel系数的分部，W可用固定F_<a代表；点态Wronskian没有交换两次系数提取。R1744仓内P2指数a−1及共同F^(p+1)均原样保留，口头摘要的相反符号未写入证明。
+- R1746已单推ebaa9902；H前态逐字归档守限。最近真实pull12:35:05/12479506，两README无变，下次13:05计划≤13:35:05。O0–O6全OPEN，继续指定共同根与三Cartier联合排零。

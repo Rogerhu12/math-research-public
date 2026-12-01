@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：94035d7795538d300e98009219c7788e47eb3448**（2026-12-01 12:38:52 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：e858c48a2fa4672ebeacb597209105a4c67a1b6d**（2026-12-01 12:43:24 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12不设冻结/独审/机械复核前置，完整证明直接登记；具体数学疑点照查。新代理显式gpt-6.2-astra/ultra。根规17环境中断不停止，根规8允许仅API可用时固定父头小文本提交。topic要求未公认来源须库内完整证明，不能只标预印本便直接采用。
 
@@ -12,19 +12,17 @@
 
 原生：00:42满盘后repo无损转/dev/shm、保原路径；00:43:54真实pull成功。R1635 push signal9后环境再次失效，12:21 pwd仍无环境。root独占main、非force API小文本续写；恢复核本地763a73cf及R1591 stash edb85c55，不重复旧提交。PAT只CLI，数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[完整H前态](handoff-archive-2026-12-01-before-three-Cartier-finite-receipt.md)逐字保留三Cartier桥及全历史链；[完整open前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
+[完整H前态](handoff-archive-2026-12-01-before-logarithmic-isogeny-shape.md)逐字保留三Cartier桥及全历史链；[完整open前态](open-archive-2026-12-01-before-exact-three-CM-second-digits.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
 
-## O1/O4：原两whole、物理高槽与指定根
+## O1/O4：原两whole、真实高形状与指定根
 
-[R1744](results/R1744-original-isogeny-high-coefficients-recover-node-Frobenius-and-negative-CM-predecessor.md)由真实η高槽单位三角恢复唯一R及全部节点X^p，完整P3、真负D_*、β1、同χ和两自由槽均保。首槽j₀与接触ℓ：ℓ+j₀≥N形状楔非零；较小支保b₀b_(ℓ+j₀)−b_ℓb_j₀的零支。N≤(12d−7)²+49付原形状次数增长，仍不付指定根失配。
+[R1747](results/R1747-original-isogeny-shape-logarithmic-differential-and-two-marked-Abel-inputs.md)将原η高形状精确写成R/P，且R dX/(XP)=dlog M_SS，所有真实SS留数cβ∈Fp×。原正端−bR确在pure格（不自动在whole）；真负D_*R/P至少ceil(N/3)裸简单极非零、绝对Cartier全式已付，但乘实际Igusa坏权后所有内极逐点消，只余S_R=[u^(a−1)](1−u)^a D_*(1−u)R(1−u)，允许零。全r的Euler–Bézout伴随保两自由槽/P2/P3。两实际Abel形状共用正则W=(1−X)F R/P₀作有限分部，原完整N式(7)保整J⁰先总合/p、所有G★、公共Hensel数字与两导零支；仍未证指定根处非零。
 
-[1741](results/R1741-original-opposite-quotient-high-slots-and-reference-free-two-CM-readers.md)已从真实ordinary反图、literal两H差/p、v₂/H与Eisenstein差消去任意参考；精确P₀与p³准备给L_z=L₀−(Λ/[μ])zt+pΛ̄μ⁻²zEη。η第p+3j槽与旧Gauss W_j同一有向等式；Pearson/Green及SS立方阶界付首非零j₀≤k−2。原E₊恰X一阶，高形状准确k−1−j₀次，与公共导数的k−1次不同。已推c31b50e4；不能把真多项式不成比例当指定w₀失配。
+[R1744](results/R1744-original-isogeny-high-coefficients-recover-node-Frobenius-and-negative-CM-predecessor.md)由全部真η高槽单位三角逆求唯一R及全部节点X^p，恢复完整P3、真负D_*、β1、同χ和两个自由槽。首高槽j₀、实际接触ℓ给形状楔：ℓ+j₀≥N非零；较小支保b₀b_(ℓ+j₀)−b_ℓb_j₀零支。N≤(12d−7)²+49付实际次数增长，未付指定根失配。R1672不蕴含ℓ≤6。
 
-[1739](results/R1739-original-all-node-smoothing-and-calibrated-Cauchy-trace-for-the-two-whole-readers.md)原q²交点平滑：普通/尖0，SS μ/(D_sh)^(p+1)；唯一ΣC/d=0、核kW。未减参考总质量3μ/(κ_E²δ_L)是固定偏置。原CM全行校准后Cauchy差在Q高零p−1，精度p³给两whole首p；1741才去掉参考。1738真实双端接回旧五层，K₄准确回消，不恢复为新排除。
+1741真实ordinary反图及全部H差/p、v₂/H、Eisenstein差去掉任意参考，L_z=L₀−(Λ/[μ])zt+pΛ̄μ⁻²zEη；首高槽j₀≤k−2，原正形状次数准确k−1−j₀。1739全节点平滑的未减参考总质量非零仅是固定偏置；真P₀全行校准及p³准备才可传两whole。1738两端K₄准确回消，不再登记同一循环。全部物理相位、第三类修正、最高Z^p、三CM及所有高尾详[完整前态](handoff-archive-2026-12-01-before-logarithmic-isogeny-shape.md)。
 
-1734/36保真Γ双除子、σ^qJ、两图−F及全部相位、原χθ两和/完整Bell/第三类修正；单CM原函数与另两CM和Z^p完整。1730/32保全部p商F−zvG=0、真正w_tr单位盘及L_z仿射模p²；P2/全P3、一个χ、两自由槽及β1保留。1732整迹与1734/39单CM精度不代原Ny非零。
-
-whole必须先总合再在I内/p；Ny+δD全行同一Fp数字，D0须Ny0。1718 Smith可达性控制pure升p²，a₂1保pP；1715 h1单行总可配δ。1674四源和等深第三端、1673完整primitive、1651 SS/三CM/∞、critical/top/高Γ/全部上尾、inactive及l=t,t−1、两导零均保。1635末门仍为原E_M末Abel行非包含；泛非退化不替指定whole。
+先whole合计、在I内/p，Ny+δD全部行共用同一Fp数字；D0须Ny0。1718仅a₂≥2可直接用两pure升p²，a₂1保pP；1715 h1且D非零总可配δ。1674四源和浅支等深第三端、完整primitive、全部SS/三CM/∞、critical/top/高Γ、inactive及l=t,t−1、两导零支不撤。1635末门仍是原E_M末Abel行非包含；泛非退化不代指定whole。
 
 ## O6：全部非CM实际表示
 
