@@ -1,5 +1,7 @@
 # Integral Taylor blocks for a fixed primitive on each supersingular ray
 
+**2026-12-01 后续结论。** [原完整局部行](R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md) 已无条件证明本篇原第 $p$ 项模 $p$ 为零。因此对每个固定 $L,c$，式 (8) 的全部 $2Lp$ 阶整性在该射线的每个充分大素数处都成立。原先的几乎处处消失前提无需再假设；这些随 $L$ 改变的固定原函数不能据此推出原读数非零。
+
 **已证明。** 固定正整数 $L$ 及可逆剩余类 $c\bmod 4L$，其中 $c\equiv3\bmod4$。从同一条 $E_{137}$ 的完整 Robert 除子构造一个与研究素数无关的特征零原函数。在每个充分大的 $p\equiv c\bmod 4L$，原第 $p$ 项模 $p$ 为零，当且仅当此原函数到次数 $2Lp$ 为止的全部 Taylor 系数都在 $p$ 处整。因此，若该射线上几乎所有原读数都为零，每条相应的固定原函数都有上述整性。构造依靠对圆周角色分量逐对分部积分。
 
 Use the actual full $(1+i)^3(137)$ Robert divisor and the sign and period in [the mixed critical value](R1082-one-mixed-critical-hecke-value-and-its-exact-supersingular-polar-term.md) and [the two-centre comparison](R1082-a-positive-proportion-of-the-supersingular-residues-of-the-complete-137-robert-divisor.md). Write $t=-x/y$, $k=4\cdot137^2$, $s=t^4$. Fix a number field containing all the tame data. Statements of $p$-integrality are at the chosen prime over $p$. We discard the fixed primes of denominators, bad reduction or vanishing leading coefficients. In this article $H,P,J$ denote characteristic-zero series:
@@ -67,4 +69,4 @@ $$
   [t^n]W^{[L,c]}\in\mathcal O_{\mathfrak p}
        \quad(0\le n\le2Lp).                                     \tag{8}
 $$
-In particular a cofinite vanishing hypothesis for the original supersingular coefficient implies (8) on every one of these progressions. The length can be prescribed before fixing the germ. Passing to larger $L$ changes the allowed angular sums and hence the germ. Equation (8) alone leaves the frequency of nonzero original coefficients open.
+In particular a cofinite vanishing hypothesis for the original supersingular coefficient implies (8) on every one of these progressions. The length can be prescribed before fixing the germ. Passing to larger $L$ changes the allowed angular sums and hence the germ. The later full-local-row theorem proves that the original coefficients here vanish for every sufficiently large inert prime, so the integrality in (8) is unconditional on each stated ray.
