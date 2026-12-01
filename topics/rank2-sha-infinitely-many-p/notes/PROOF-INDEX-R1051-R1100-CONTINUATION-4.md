@@ -5,3 +5,5 @@
 已证明：秩零E1/Q的usual Sel_m=0经PT给仅p relaxed的正β，和固定E7负点α在完整coefficient及δp/δ2 Kummer场上联合独立；可同选双惰q、pa∥q+1、d𝔭=1、d𝔭₂=0及两有限值本原。原生FS与全局配对迫参考κ′q在p处本原，真unram ring的log/p仍单位。保全部136/两32/完整Hall和Coleman常数后same-q反参考二阶=−(p+1)²WγW′/(4cγc0bγ^κb0^κ)，与原首矩同精度等价；原二阶非零未证。 [完整证明](../results/R1082-a-study-relaxed-class-makes-the-companion-derivative-primitive-and-recovers-the-original-second-coefficient.md)。
 
 已证明：双惰q使F=√7在q分裂，完整raw trace在特征零O[C]恰等于所有(q+1)²个isotropic q-neighbor之和，全Fourier指标/零角/非本原范数不删。真实双端像核标满足d(y)=d(a)−d(b)，两Hilbert球Satake(1,−1)分别零行列迹；HY rational scalar−1抵原outer−，故二阶精确−Σd(a)d(b)B(g_a,g_b)，无q+1除法并保原137/两32。给原指定全局读数，未证其非零。 [完整证明](../results/R1082-the-complete-two-star-trace-at-a-ring-prime-inert-in-both-cm-fields.md)。
+
+已证明：更正原完整Katz比较的精确固定实质量：对primitive toric测试β_v=v/(v−χK(v))²，乘完整Pic两质量(v−χK(v))²后恰v。惰素5必须保6邻，故Uq实因子5/q（旧15/(2q)纠正）、Ur固定5；所有估值、中心矩和垂直范数式保持，Ur/augUq=q[q]²固定改正全约。新增HT原文Th5.1(5.6a)支持同母imprimitive测试，全文含零范数项处理。 [完整证明](../results/R1082-the-second-angular-coefficient-of-a-single-quartic-katz-measure-on-the-original-split-ray.md)。
