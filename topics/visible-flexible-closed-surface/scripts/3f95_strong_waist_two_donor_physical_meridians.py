@@ -41,7 +41,7 @@ class Donors:
         self.native_sign=-1 if upper else 1
         self.placed=np.zeros(6)
         grid=np.linspace(self.rb,1.12,1025)
-        E,G,*_=self.leftmetric.parts(grid)
+        E,G,_,left_K=self.leftmetric.parts(grid)
         ls=cumulative_simpson(E,x=grid,initial=0)
         v=np.unique(np.r_[np.linspace(0,self.cut,4097),.045])
         x=1-v if upper else v
@@ -55,6 +55,22 @@ class Donors:
         self.left_speed=float(E[0])
         self.left_speed_r=float(self.leftmetric.E.deriv()((self.rb-W.R0)/self.leftmetric.length)/(2*E[0]*self.leftmetric.length))
         self.chart_split=ls[-1]/self.length
+        self.Kg=PchipInterpolator(self.ss,np.r_[left_K,kg[1:,0]])
+        cond=np.r_[left_K,kg[1:,0]]>1e-10
+        bounds=np.flatnonzero(np.diff(np.r_[False,cond,False].astype(int))).reshape(-1,2)
+        a,b=self.traces(np.linspace(.031,2*np.pi+.031,41,endpoint=False))
+        def orientation(data):
+            n=np.cross(data[1,0],data[0,1]);n/=np.linalg.norm(n,axis=1)[:,None]
+            # In a positive Gaussian curvature zone every normal section has the same sign.
+            q=np.sum(n*data[0,2],axis=1);return 1 if np.median(q)>0 else -1
+        self.end_signs=[orientation(a),orientation(b)]
+        self.positive_components=[(float(self.ss[i]),float(self.ss[j-1]),self.end_signs[0 if m==0 else 1])
+                                  for m,(i,j) in enumerate(bounds)]
+    def orientation(self,s):
+        distances=np.asarray([np.maximum(np.maximum(a-s,s-b),0.) for a,b,_ in self.positive_components])
+        sign=np.asarray([q for _,_,q in self.positive_components])[distances.argmin(axis=0)]
+        return sign
+
 
     def traces(self,u):
         ang=self.inner.angles(u);(g,e,a),four=ang;l=self.rb-W.R0
@@ -137,6 +153,8 @@ class Grid:
         self.base=d.baseline(s,u).reshape(6,nr*nu,3)
         self.f=np.repeat(d.fv(s),nu)
         self.k=k
+        self.kg=np.repeat(d.Kg(s),nu)
+        self.sign=np.repeat(d.orientation(s),nu)
 
     def values(self,C,full=False):
         z=self.base+np.stack([a@C for a in self.A])
@@ -144,13 +162,17 @@ class Grid:
         J=np.stack((V,U),axis=1);I=J@J.swapaxes(-1,-2)
         N=np.cross(V,U);area=np.linalg.norm(N,axis=1)
         N/=np.maximum(1e-16,area[:,None])
-        if area.min()<.1:return {'gram':np.inf,'curvature':np.inf}
+        if area.min()<1e-8:raise ValueError('two-ended trial lost immersed tangent rank')
         flat=np.stack((I[:,0,0]-1,np.sqrt(2)*I[:,0,1]/self.f,I[:,1,1]/self.f**2-1),axis=1)
         II=np.stack((np.sum(N*A,1),np.sum(N*B,1),np.sum(N*B,1),np.sum(N*D,1)),axis=1).reshape(-1,2,2)
         inv=np.linalg.inv(np.linalg.cholesky(I));eig,Y=np.linalg.eigh(inv@II@inv.swapaxes(1,2))
         spec=(abs(flat[:,0]+flat[:,2])+np.hypot(flat[:,0]-flat[:,2],np.sqrt(2)*flat[:,1]))/2
         out=dict(gram=float(spec.max()),rms=float(np.linalg.norm(flat)/np.sqrt(len(flat))),
                  curvature=float(abs(eig).max()),min_area=float(area.min()),max_curvature_location=list(map(int,np.unravel_index(np.argmax(abs(eig).max(axis=1)),(self.nr,self.nu)))))
+        positive=self.kg>1e-10
+        signed=np.where(self.sign>0,eig[:,0],-eig[:,1])
+        out['oriented_minimum_positive_K']=float(np.min(signed[positive]))
+        out['positive_K_cone_debt']=float(np.max(np.maximum(0.,self.kg[positive]/2.615-signed[positive])))
         if full:return out,(z,N,flat,eig,inv.swapaxes(1,2)@Y,spec,I)
         return out
 
@@ -167,7 +189,11 @@ class Grid:
         add(mul(ds,U)+mul(du,V),-flat[:,1]*self.f/np.sqrt(2),wt*np.sqrt(2)/self.f)
         add(mul(2*du,U),-flat[:,2]*self.f**2,wt/self.f**2)
         for j in (0,1):
-            cur=eig[:,j];idx=np.where(abs(cur)>2.48)[0]
+          cur=eig[:,j]
+          floor=self.kg/2.615
+          low=(self.kg>1e-10)&((self.sign>0) if j==0 else (self.sign<0))&(self.sign*cur<floor+.00001)
+          for idx,target in ((np.where(abs(cur)>2.48)[0],np.clip(cur,-2.48,2.48)),
+                             (np.where(low)[0],self.sign*(floor+.00001))):
             if not len(idx):continue
             c=cur[idx];a=Q[idx,0,j];b=Q[idx,1,j]
             v=a[:,None]*V[idx]+b[:,None]*U[idx]
@@ -176,7 +202,7 @@ class Grid:
             co=(np.linalg.inv(I[idx])@xy[...,None])[...,0]
             top=a[:,None]**2*dss[idx]+2*(a*b)[:,None]*dsu[idx]+b[:,None]**2*duu[idx]-co[:,:1]*ds[idx]-co[:,1:]*du[idx]
             block=mul(top,N[idx])-2*mul(a[:,None]*ds[idx]+b[:,None]*du[idx],c[:,None]*v)
-            add(block,np.clip(c,-2.48,2.48)-c,np.ones(len(c))*kweight)
+            add(block,target[idx]-c,np.ones(len(c))*kweight)
         # Physical second-derivative regularizer, isotropic within the target frame.
         h=dss.T@dss+(dsu/self.f[:,None]).T@(2*dsu/self.f[:,None])+(duu/self.f[:,None]**2).T@(duu/self.f[:,None]**2)
         H+=np.kron(h,np.eye(3))*2e-7
@@ -190,7 +216,7 @@ def run(args):
     initial,placed=d.place()
     print(json.dumps(dict(stage='two-donor-arclength-screen',collar_archive=sha(args.collar),
         inner_family=d.physical.physical,metric=d.reference.metric_id,outer=D2_ID,upper=d.upper,time=d.time,
-        arclength=d.length,cut=d.cut,rigid_pose=d.placed.tolist(),original=[*initial],placed=placed,
+        arclength=d.length,cut=d.cut,oriented_components=d.positive_components,rigid_pose=d.placed.tolist(),original=[*initial],placed=placed,
         constraints=['chord/L-1','speed-turn support excess/L','end-tangents distance/(2.615 L)-1'])),flush=True)
     L=d.length
     def axes(n,k,off):
@@ -200,7 +226,7 @@ def run(args):
     C=np.zeros((train.A[0].shape[1],3))
     def report(c):return [p.values(c) for p in (train,test)]
     def objective(reports):
-        return max(max(a['gram'],.21*max(0,a['curvature']-2.58)) for a in reports)
+        return max(max(a['gram'],.21*max(0,a['curvature']-2.58),.21*a['positive_K_cone_debt']) for a in reports)
     records=report(C);print(json.dumps(dict(stage='two-ended-quintic',grids=records)),flush=True)
     for it in range(args.steps):
         best=None;merit=objective(records)
