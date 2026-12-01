@@ -1,8 +1,8 @@
 {
   "schema": "run158-first-launch-request-v1",
-  "authorize": "DO_NOT_START_UNTIL_ROOT_PINS_PUBLISHED_COMMITS",
-  "source_commit": "",
-  "admin_source_commit": "",
+  "authorize": "START_THE_COMPLETE_ORIGINAL_RUN158",
+  "source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "admin_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
   "admin_control_ref": "visible-larger-run158-control",
   "launcher_source_sha256": "b91ab03d39c9b1d4f9decc2e55e42934e4db98c5d0cbe96814a743eb83e5db1b",
   "packet_manifest": {
