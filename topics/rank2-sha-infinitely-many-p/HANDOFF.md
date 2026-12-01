@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-small-pencil-usual-norms-primitive-heads-two-slot-kernel-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-small-pencil-entire-top-socle-cap-and-usual-norm-span-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[同一小p² pencil的真usual norms与two-slot cap](results/R1082-nonzero-usual-norms-and-primitive-surviving-heads-on-every-mixed-field-of-the-same-small-pencil.md)：每个mixed D_a全ordinary cor=kW(a)，diagonal给原A/dual的非零socle norm；v_j原b-slot heads在各mixed场均primitive survive。相同plane所有complements杀r个negative two-slot c_i；b=2时common negative kernel恰其span。不能把此plane donors搬到whole-cap扩场。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[另一小p² pencil的整个top-socle cap/norm](results/R1082-every-maximal-block-socle-capitulates-and-is-spanned-by-genuine-mixed-usual-norms-on-one-small-pencil.md)：Q_b+aC₁+a^bV₁的W含全部2r+1不同幂，所有complements杀z^(b−1)S_A，mixed真usual dual norms张成同群；其外head有真实pairing检测。b=2时whole common kernel与whole mixed norm span皆恰S_A^+；与C₁=0的312 pencil严格区分。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
