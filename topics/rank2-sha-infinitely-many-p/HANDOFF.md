@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:18:19 UTC，main 8551dcac98f5aa95fe6cefa9af5965e3d71068f5。
-私库：2026-12-01 01:18:25 UTC，main 2eff96fe1149a3b52c3dcfeb6c4120e2d76494d4。
+公开：2026-12-01 01:18:36 UTC，main b957b6a18a1dfd520b849ea18917f5d7bd1d4569。
+私库：2026-12-01 01:18:42 UTC，main 9fe02385e8b362bb40d3291ac0eb5550f915273d。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -47,3 +47,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 ## 本轮已核并逐条发表
 
 - 已证[两split素单位与同一q读数](results/R1082-two-split-prime-units-and-one-residue-map-for-the-original-tame-symbols.md)：全原标tame数只在2/p支持；ram137分离保原−7/−55 signed affine数据，原逐点k定义由环类作用自动给。整深导子先消，数/点双读仍等原Λ^(2d₀u_p)，不擅作Somekawa corestriction。
+
+- 已证[原E/N指定strict负类](results/R1084-specified-old-strict-ordinary-class-over-the-neutral-plane.md)：ω₂e₁本身全usual，旧branches严格零；双Koszul linkage的degree2 pure wedge不能整lift，故与η投影为两独立真实WC类。ξ非Div、非基域负Sha限制，未回到主基域。

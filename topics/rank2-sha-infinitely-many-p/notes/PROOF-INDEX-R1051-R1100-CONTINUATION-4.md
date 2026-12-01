@@ -293,3 +293,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原完整Heegner系数的双差在充分预留的有限深度给真Bst点z；其完整整轨Λz在真实M_Bst中余商k⁵，index p⁵。证明使用共同J+1→J真图，不把逐character单位当作Λ内单位。 [完整证明](../results/R1084-exact-index-of-the-physical-heegner-orbit-in-the-two-direction-point-lattice.md)。
 
 已证明：全原tame数的D范数/共轭比恰为±w_p^a w₂^((a+b)/9)，仅2/p支持；同一q保原affine及本原分母且令ell(w₂)=0,ell(w_p)=1，原完整加权除子读数=2d₀u_p·S e₊D*。 [完整证明](../results/R1082-two-split-prime-units-and-one-residue-map-for-the-original-tame-symbols.md)。
+
+已证明：ω₂Q=ω₂T₁=0、ω₂T₂=N_G给原E/N的全旧严格负usual类ξ；其在真实mixed dual中的WC像与η像独立非零，皆在pure度2socle，故ξ不在可除部。 [完整证明](../results/R1084-specified-old-strict-ordinary-class-over-the-neutral-plane.md)。
