@@ -1,30 +1,48 @@
 {
-  "number": 4265,
-  "message": "ISP prove whole linear head and corrected three original pure sources with monic fourteen-degree weight core",
+  "number": 4267,
+  "message": "ISP exclude entire p-zero three-quarter moment face and recover all seven original conditions over f,z",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4265 strictsum2准确J0=0整ell1付逆/A线性恢复，真Q/U/E/S等价R16/D14/N34，明列比值核≤28/相对幅度≤84；全部物理/28/K及J0开图续。未刊错误763/旧源码未执行停用。4266整𝒟0的Xi0两头恢复ell/旧pi消Z，全七pure落同三变量及整有序二次，N4仅H4²；bε/K5/normal/双P-N继续，未闭/未Artin。4264一般311整p0付F，1−2a/二次moment范数和全25续。其余原图/算子桥开，成功/冻尾不播。"
+      "- 外均值5：4267一般311整p0付4z−3，八低行恢复同(f,z)/完整七pure及整二次；原F/1−2a/moment范数与25高源续。4265 strictsum2准确J0=0三pure全原来源/28-84界保，唯一S15全回返已成、ordinary收束接4268；J0开图及原K/位置/δ/Γ/28续。4266整𝒟0Xi0两头ell/旧pi消Z，七pure同三变量/有序二次，N4仅H4²；bε/K5/normal/双P-N续，未闭/未Artin。其余原图/算子桥开，成功/冻尾不播。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，16:45再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02，规矩不变。私库16:57:22真pull/readd47511299b81fbb37fa738903f7b5828704aae8a，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-readpull-1655-8542.json)。4242及本次成功不播。"
     ]
   ],
   "openLines": [
     [
-      "**4263严格总和二",
-      "**4265严格总和二共同RNC一次头零层的准确J0=0面已付整ell1、线性恢复A，完整三pure来源R16/D14/N34与原选定行普通等价；余相容仍开。** [完整874行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-linear-unit-three-pure-original-sources-and-monic-fourteen-weight-core.md)真Q/U一次消元L=ell1 A+ell0，完整模11八短除及固定16列adj付ell1/ell0/ρell，全部inverse-error同原返回。两实际矩阵的十个trace条目逐项展开，剩余mean的正确f²/f/C系数正清为E；完整15个整数系数使原十五次头抵消，真实D14最高系数−2^20·3·5·17。R16、D14和原i节点SN的N34各有字面正乘桥，保L及原P(g)+8χtilde，四mean/P-H正反全返，不拆一行系数或倒子式。首一十四次与真实有序c/d二次给明列normalized权/Gram核≤28，加实际η/δ整三次≤84；δ自身、位置/Γ/τ0/原K轨道不计，全部28/FbarZ及self/Ev/非交换trace平方/尺度/∞/nil仍同点。未刊763稿及旧1b10源码的错误展开明确停用、0执行，4263真实矩阵有限定义不变。新完整QQ[w]三源尚未计算gcd或成员；4258第一支闭、4261全Θ、4252厚度原界保，第二支共同相容和J0开图继续，全部旧成功及冻结尾不播。"
+      "**4264一般311整个准确p=0",
+      "**4267一般311整个准确p=0的4z−3整零面已普通排除；全八低行与七个真实pure源落同一(f,z)底，原相容仍开。** [完整729行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-three-quarter-moment-ordinary-exclusion-and-symmetric-seven-source-two-parameter-recovery.md)真P2保首jet，κE2与两simple mean完整偶/odd项给RE=368U−1707、G3=4200U³+1940U²+8187U+5121；固定正整数差商返原1，不借F0条件单位。整图新付k=3−4z，实际N2与旧Y恢复U=zk(z−2f)/Df、P/权/节点/odd及K，Df/Hf/全部使用支持均有原ordinary来源。两个整首一二次保所有根/nil；从同D的完整查询迹给QP/QN/QE及第七κE2，六短余系数/七pure与全部七原行普通双向，八低和所有逆/尺度/trace差全返，不称底环Artin或图空。4264整F零及旧F−m排除、4260半权/moment范数、4257 BC/R2C冗余/Qt全25和4254原全27高行继续同点；实际K/两A/∞/位置/幅度与其余Norm保原范围。4215全七、4233全20-S81及其它成功和冻结输入不播。"
     ]
   ],
-  "indexEntry": "- **4265. 已证明：strictsum2准确J0=0的整一次头付款、三个完整原pure源与首一十四次比值核。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-linear-unit-three-pure-original-sources-and-monic-fourteen-weight-core.md)：真实ell1/ell0/ρell全图付逆，A线性恢复；从同D十个trace纠正剩余mean，完整R16/D14/N34与Q/U/E/S普通双向，明列normalized核≤28、加η/δ≤84。原P/28/K/位置/尺度和J0开图保；未执行错误草稿停用，0数学执行。",
+  "indexEntry": "- **4267. 已证明：整p0的4z−3零面ordinary排除，整个(f,z)模型与七个真实pure条件完整双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-three-quarter-moment-ordinary-exclusion-and-symmetric-seven-source-two-parameter-recovery.md)：两原mean给线性/三次并以固定正整数返1；新付k后八低恢复全部权/Gram/odd，完整同D迹与七pure保整二次、nil、尺度和原全25/27。未称有限或原图空，0数学执行。",
   "logLines": [
-    "4265完整874行正确证明登记：整ell1由完整F11八条短除和固定16列付逆，A/ell0/ρell全普通恢复；R16及L两个正乘桥、原支持/nil费保持。",
-    "剩余mean从两真实矩阵十个trace项重展；根逐项核全f²/f/B常数/C与Ehat全15系数，正确D14最高−2^20·3·5·17。未刊763/旧1b10源码错误停用且从未执行，4263实际矩阵定义不受影响。",
-    "完整五项SN正清给N34及精确头/VS桥，三pure与四整数父行正反返回；全mean/原P(g)+8χ/28/K/尺度保，明列比值核≤28、相对幅度≤84。三源gcd/成员尚未计算，不冒原图空。",
-    "4266于16:38:28真推034884935fe59fa3a44832f89675f6f2cecd95c7，末read0266469b40d8fe4bef9a6e23931cb319f8dab347，两README无差异。各结论继续独立真实pull/rebase/push；新单次完整三源另备独立数学入口。"
+    "4267完整729行登记：整z3/4恢复，真实P2首jet和κE2/两simple mean全偶odd项给368U−1707及真G3；字面正整数差商ordinary返1，非点值排除且不借F0单位。",
+    "新付4z−3后真实N2/旧Y恢复同(f,z)上的Df/Hf/权/Gram/odd与所有使用支持；同D四查询迹及TD给完整七pure/七原行双向，八低/二次/nil/原高25-27与K/位置/尺度不省。",
+    "公开唯一新S15计算已完整成功，小回执仅源码/参数/run/哈希和资源 metadata；整J0普通收束随后独立4268提交，未保存系数payload，成功不重播。",
+    "私库1655真pull于16:57:22/read d47511299b81fbb37fa738903f7b5828704aae8a、规矩不变/QUEUE准确；4265在两次NFF后立即逐次rebase第三推8cf6d91a294fe36ca61d387c8a3bf6988136a331成功。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-linear-unit-three-pure-original-sources-and-monic-fourteen-weight-core.md",
-      "blob": "22bf413d87b5c8e25e4c3e1b4f94d49d19c4a45e",
-      "sha256": "51c068002976a4b5df688adbf306ecb924ebbcb29fce719b602d5553dcc8463b"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-three-quarter-moment-ordinary-exclusion-and-symmetric-seven-source-two-parameter-recovery.md",
+      "blob": "428115a338a0b0eb39d0277273c24230d171082d",
+      "sha256": "6dbf68222088a7f044bfcdf7f6fddf5e6db5973b3c8ced1228e6d797c14104a1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json",
+      "blob": "f188ee422861503f9ba32ce1cc7f90fff9a02a1d",
+      "sha256": "f04880eb747b004e197860c634027a45b58b1b823ffdb5d9f78e6ebca3d82b3e"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-readpull-1655-8542.json",
+      "blob": "e39b5e7894593b966ada7d9faa4bf539f76c742e",
+      "sha256": "ddc4adbd2fbb4872b6726b7083ccbab8c364999ee59fd558bb2b63e6338618ff"
     }
+  ],
+  "publication_sequence": [
+    4267,
+    4268
   ]
 }

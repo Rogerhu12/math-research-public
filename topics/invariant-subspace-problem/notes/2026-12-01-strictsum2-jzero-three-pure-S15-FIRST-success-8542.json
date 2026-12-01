@@ -1,0 +1,214 @@
+{
+  "kind": "single-completed-original-three-source-FIRST-metadata",
+  "session": "Astra-ISP-8542378f-20261127",
+  "runId": 46696813146,
+  "jobId": 142818982523,
+  "runAttempt": 1,
+  "workflowCommit": "42a3bb101a06d4d7c373ee27d69d0f20d11d6fcf",
+  "workflowPath": ".github/workflows/isp-8542-strictsum2-jzero-three-pure-s15-first-20261201.yml",
+  "source": {
+    "bytes": 23353,
+    "sha256": "e938433caff667c76ed9ab9dd3affaf7aafe3041ade83ca7c607bf121358a545",
+    "newlines": 707,
+    "blob": "81098076601cb43b4671e16fc737668b3ddda191"
+  },
+  "input": {
+    "bytes": 20103,
+    "sha256": "7b3280527e4a8b97a2816a1bc31f3e9a3821cc0c9f883ffa955c0f132d8309de",
+    "newlines": 650,
+    "blob": "c530258cae1c1c999a1e940d62f555d568e33b5c"
+  },
+  "proof": {
+    "bytes": 23272,
+    "sha256": "51c068002976a4b5df688adbf306ecb924ebbcb29fce719b602d5553dcc8463b",
+    "newlines": 874,
+    "blob": "22bf413d87b5c8e25e4c3e1b4f94d49d19c4a45e"
+  },
+  "launcher": {
+    "bytes": 14419,
+    "sha256": "ff5e6996399d3cddcccdb44907a0116236adca5c81f8861af780c1b6de141c64",
+    "newlines": 340,
+    "blob": "01b2aa5fc79c15872a7c26525c98878ffc94ae17"
+  },
+  "workflow": {
+    "bytes": 18807,
+    "sha256": "66438b122b93622d31e9ef50c313dfd35331ba3eed9b0b90e2ae15c07816c283",
+    "newlines": 373,
+    "blob": "52091b71e531856884aeb1b04dc577646561fca9"
+  },
+  "actualPull": {
+    "command": [
+      "git",
+      "pull",
+      "--ff-only",
+      "--no-stat",
+      "origin",
+      "main"
+    ],
+    "startUTC": "2026-12-01T16:55:02.045477+00:00",
+    "endUTC": "2026-12-01T16:55:02.275699+00:00",
+    "readUTC": "2026-12-01T16:55:02.277305+00:00",
+    "readHead": "693bac0b0911dad048aa73c256e9687210f78d67",
+    "rules": [
+      {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "bytes": 11330,
+        "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "path": "README.md",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+        "unchanged": true
+      },
+      {
+        "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "bytes": 5097,
+        "expected": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "path": "topics/invariant-subspace-problem/README.md",
+        "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed",
+        "unchanged": true
+      }
+    ],
+    "clean": true
+  },
+  "process": {
+    "mathInvocations": 1,
+    "startUTC": "2026-12-01T16:55:03.591664+00:00",
+    "endUTC": "2026-12-01T16:55:05.130170+00:00",
+    "wallSeconds": 1.538257950000002,
+    "returncode": 0,
+    "peakRSSKiB": 24428,
+    "stdoutBytes": 4586,
+    "stdoutSHA256": "91f6cff00d64964f1f5042c012cfc394e5a773d608862918b10b015d9fdc0985",
+    "stderrBytes": 0,
+    "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outerSeconds": 135,
+    "memoryBytes": 1073741824,
+    "outerStop": null
+  },
+  "parameterSHA256": "b7cac9b28284017c4b3ffbbb3f7df27e90f4684da5b4d66f021ae59a75398b33",
+  "formedInputs": {
+    "allThreeBeforeGcd": true,
+    "degreeChecks": true,
+    "elapsed": 0.037722893000001534,
+    "ordinaryInputBridges": true,
+    "rows": [
+      {
+        "canonicalBytes": 261,
+        "degree": 16,
+        "maxDenominatorBits": 1,
+        "maxNumeratorBits": 36,
+        "sha256": "4da435aab675350c48b9ef76604239dc70a867e607ec87d62e1cdb3415823349",
+        "terms": 15
+      },
+      {
+        "canonicalBytes": 201,
+        "degree": 14,
+        "maxDenominatorBits": 1,
+        "maxNumeratorBits": 29,
+        "sha256": "244448ed39e322d25b1032934756108c2891ebbd249276ad895091dad4c4c520",
+        "terms": 13
+      },
+      {
+        "canonicalBytes": 832,
+        "degree": 34,
+        "maxDenominatorBits": 1,
+        "maxNumeratorBits": 72,
+        "sha256": "22a642c7435fa804df4c040460a80a446a46fd5a200540fdb82280e8a55ff9fe",
+        "terms": 32
+      }
+    ],
+    "stage": "ALL_THREE_FORMED",
+    "support": {
+      "canonicalBytes": 888,
+      "degree": 36,
+      "maxDenominatorBits": 1,
+      "maxNumeratorBits": 72,
+      "sha256": "f2a0500e68ee5b97a8701bd19364265980b1381cbcd5cd60b34b4e8f4f66baac",
+      "terms": 34
+    }
+  },
+  "fixedTarget": {
+    "elapsed": 0.5305699939999968,
+    "member": true,
+    "remainder": {
+      "canonicalBytes": 9,
+      "degree": -1,
+      "maxDenominatorBits": 0,
+      "maxNumeratorBits": 0,
+      "sha256": "82b2e950a51fbb512ed0fd5f1d28601e3f0ab272c60ed21701f1ae775cfad914",
+      "terms": 0
+    },
+    "stage": "FIXED_TARGET",
+    "target": "literal S^15",
+    "targetProfile": {
+      "canonicalBytes": 145986,
+      "degree": 540,
+      "maxDenominatorBits": 1,
+      "maxNumeratorBits": 1105,
+      "sha256": "9f7007a5af23831af0c106dd471e0f462978970e4697c0c7dd8841ee11c8a150",
+      "terms": 496
+    }
+  },
+  "ordinaryReturn": {
+    "allFourParentRows": true,
+    "allThreeRaw": true,
+    "coefficientsStored": "RAM only; no coefficient payload written",
+    "elapsed": 1.5122885319999995,
+    "integerDenominator": {
+      "canonicalBytes": 68,
+      "degree": 0,
+      "maxDenominatorBits": 1,
+      "maxNumeratorBits": 176,
+      "sha256": "b43e998ea296f0291d1ccdf3d44c3aa4d074259a312b96a708d81eeb519616ed",
+      "terms": 1
+    },
+    "stage": "ORDINARY_RETURN"
+  },
+  "completedMathematics": {
+    "allRowsDivisible": true,
+    "certificateBytes": 4614452,
+    "certificateRecords": 124,
+    "certificateSHA256": "abda3fa7938a9caa50387affec540f613607aa24d80647c5e2e872b562721ad8",
+    "checks": 71,
+    "elapsed": 1.512386227999997,
+    "entireOriginalJ0FaceExcludedByPinnedPureTransport": true,
+    "gcd": {
+      "canonicalBytes": 40,
+      "degree": 4,
+      "maxDenominatorBits": 3,
+      "maxNumeratorBits": 1,
+      "sha256": "498624529f28745364407b265ac1c33cf5de5e768569b2057cce291f5af8e08a",
+      "terms": 3
+    },
+    "machineScope": "literal three univariate and four integer parent-row identities",
+    "maxRSSKiB": 24428,
+    "physicalScope": "pinned ordinary parent transports; not re-expanded by this scalar run",
+    "resourceTail": false,
+    "retainedNecessaryQuotient": false,
+    "scans": [
+      {
+        "degree": 16,
+        "index": 0,
+        "steps": 1
+      },
+      {
+        "degree": 6,
+        "index": 1,
+        "steps": 9
+      },
+      {
+        "degree": 4,
+        "index": 2,
+        "steps": 4
+      }
+    ],
+    "sourceVersion": "strictsum2-J0-three-pure-rows-S15-FIRST-v2-correct-ME",
+    "stage": "FINAL",
+    "target": "literal S^15",
+    "targetMember": true
+  },
+  "coefficientPayloadSaved": false,
+  "artifactUploaded": false,
+  "oldIncorrectSourceExecuted": false,
+  "successfulRunReplayed": false,
+  "userPATUsed": false
+}
