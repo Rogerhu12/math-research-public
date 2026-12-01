@@ -112,3 +112,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：KS固定CM母E−7²及真实tame/单位轨道上，原boundary权准确为g(t,s)=1/(tσs)，(3)-smoothing=72；整多项式σ(t)s(NtNs)^((p−1)p^(b−1)−1)读全角模pb，零阶EK partial Fourier逐项含p^(2b)真分母。modp恰取Fp²×²的特征(t,s)↦ts^p，Cartier或其它shell非零不迫该槽。原HT母另可经显式整Fourier系数改写为固定有限个真(2,1)critical输入，任意b无精度损失，原同q全加权非零仍欠。 [完整证明](results/R1082-the-complete-two-coordinate-eisenstein-kronecker-test-at-the-split-ring-prime.md)。
 
 已证明：双惰原两star的任一整diagonal-invariant零行列矩阵只有matching/off两轨，差必含N=q+1。固定(X,y)=(1,6)、Norm37处完整相关SY=−d(∏(1−αζ^j)^j)/2，C=−1/36；37上(0,1)/(1,1)赋值给全m Kummer独立，保持old参考/ray可使SY单位，故diagonal局值估值恰a。恢复完整Flicker–Rallis Euler后N费用仍在，不能用于原模pa非零。 [完整证明](results/R1082-the-exact-depth-of-a-diagonal-period-on-the-two-marked-inert-stars.md)。
+
+已证明：同原identity/上θνΛ/136与两32上，双端真实标d(y)=A−B、d(X)=A+B−d(t)，零行列迹给K角二阶=−Gaussian角二阶，无N除法或换global值。Gaussian full W_Z保qO的hN_C，完整系数Fκ,Z≡∂⁻¹F2,Z⁻¹^[p] modpe；原有限test随共轭保留。κ=0的两个H Euler乘积形式上降为Gaussian E1/E7/E137/E959四因子，但不套惰p上的ordinary Katz特化，所需原二阶仍待非零。 [完整证明](results/R1082-moving-the-full-second-angular-coefficient-from-the-heegner-plane-to-the-gaussian-plane.md)。
