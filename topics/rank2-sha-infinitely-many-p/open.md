@@ -151,3 +151,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：双负137/−7研究ray仍有原regular ℓ及whole-usual首矩判据；两个p位raw Fr=−shift，真√137扭框消号，Fr²/Coleman不变。真weight1两普通根±i Z^{±1/2}分离，Z^e=−U_p²；a_{p^r}给完整m维CM q-exp格的整坐标和饱和性。BD仅给各特征0点etale，不替ambient投影。 [完整证明](results/R1082-a-distinguished-study-prime-ray-and-the-integral-cm-hecke-action-on-the-original-ring-derivative.md)。
 
 已证明：负137/−7正密度ray选(π)=𝔭𝔯5并右除同mod5 kernel的Gaussian v，g=ι(π)v⁻¹ norm p且5整单位；ℓ的v逐字固定D新矢。联合处方d𝔭=1,d𝔯=0与ρ28 primitive兼容，full cubic单位保；2共轭线、两7及137真单位、完整p/∞类型均计，不宣JL投影。 [完整证明](results/R1082-a-gaussian-prime-above-five-removes-the-extra-local-angle-from-the-negative-genus-study-ray.md)。
+
+已证明：可同ℓ要求实F单位为p^a次幂；ad⁰=χK⊕χF⊕χ−7的实际全ordinary一阶形变乘固定p^{s_F}后来自真K/F Artin族。F inert-p根不变，U_p′单位独读K。真Cartier恒等U(A·VB)=(UA)B使原C Gα与C Gβ普通输出相同，†首阶反实；不声称二output projection或原矩非零。 [完整证明](results/R1082-integral-ordinary-tangents-and-the-two-input-refinements-of-the-gaussian-product.md)。
