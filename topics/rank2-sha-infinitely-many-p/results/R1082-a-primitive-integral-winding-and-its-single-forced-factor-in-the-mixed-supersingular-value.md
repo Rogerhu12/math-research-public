@@ -1,6 +1,8 @@
 # A primitive integral winding symbol, its single forced factor of p, and a fixed set of paths for the mixed supersingular value
 
-**已证明。** 对充分大的 $p\equiv3\bmod4$，在原级 $32\cdot137^2$ 的权 $p+3$ 模符号中，完整余 Hecke 局限在所需符号上只有一条整本原线。原 $137$ 次特征的全部 $136$ 项给该线一个单位坐标。用它归一后，未扭绕行数的估价比原混合临界系数恰多一。因而原通常群过大时，该绕行数模 $p^2$ 为零。文末将其除 $p$ 首位放到有限组与研究素无关的 Manin 路径上，系数保留实际 Fermat 多项式。没有证明这些值对无穷多个 $p$ 为单位。
+**2026-12-01 后续结论。** [原完整局部行](R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md) 证明 $[z^p]K\equiv0$ 对每个充分大的惰素数都成立。因此本文整比较推出原未扭绕行数总在 $p^2\mathcal O$ 内，除 $p$ 的指定完整链仍模 $p$ 为零。本文的本原归一与估价相差一的公式不变；该低阶单位读数已经关闭。
+
+**已证明。** 对充分大的 $p\equiv3\bmod4$，在原级 $32\cdot137^2$ 的权 $p+3$ 模符号中，完整余 Hecke 局限在所需符号上只有一条整本原线。原 $137$ 次特征的全部 $136$ 项给该线一个单位坐标。用它归一后，未扭绕行数的估价比原混合临界系数恰多一。因而原通常群过大时，该绕行数模 $p^2$ 为零。文末将其除 $p$ 首位放到有限组与研究素无关的 Manin 路径上，系数保留实际 Fermat 多项式。其指定完整值现由后续结论证明对所有充分大惰素数模 $p$ 为零。
 
 Let $d=137$, $N=32d^2$, $\chi=(\cdot/d)$, $E_b:y^2=x^3-b^2x$, and let $\psi_b$ be the Gaussian CM character of $E_b$ for $b=1,d$. For a sufficiently large prime $p\equiv3\bmod4$ put $w=p+2$, $s=p+1$ and $F_p=\theta(\psi_d^w)$. This normalized newform has weight $p+3$, trivial nebentypus, and level precisely $N$: the finite CM types have order dividing four and $w\equiv1\bmod4$. Coefficients are rational. The Mellin $L$-series may use $\bar\psi_b^w$ since the two series agree. Let $\Phi_p$ be the appropriate signed modular symbol of $F_p$ with its primitive period, as defined below. Define the chains
 $$
