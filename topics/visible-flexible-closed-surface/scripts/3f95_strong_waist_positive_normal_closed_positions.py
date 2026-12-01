@@ -121,6 +121,8 @@ class Parent:
             j=1 if upper else 4
             step=-flat if upper else flat
             xx=(ar-(rf if upper else 1))/step
+            if np.any((xx < -2e-14)|(xx > 1+2e-14)):raise ArithmeticError(('R451 extrapolation anchor',ar,xx))
+            xx=np.clip(xx,0.,1.)
             parent=S.apply_radial(self.e.exterior(j,xx,u,h),np.full(len(ar),1/step),np.zeros(len(ar)))
             d=actual-parent
             d=S.apply_radial(d,-direction*i*a[1],-direction*i*a[2])
@@ -188,6 +190,9 @@ def fixture():
         k=np.linalg.eigvalsh(chol@ii@chol.swapaxes(-1,-2))
         if fd>2e-5 or gap>5e-12 or gram>9.08e-7 or k.min()<=0:raise ArithmeticError((fd,gap,gram,k.min()))
         results.append(dict(h=float(h),fd=float(fd),seam=gap,gram=float(gram),Kmin=float(k.min()),Kmax=float(k.max())))
+    native=Parent(None)
+    native_six=[native.six(j,np.array([0.,.019,.33,.8,.957,1.]),u,.27) for j in range(6)]
+    if not all(np.all(np.isfinite(v)) for v in native_six):raise ArithmeticError('complete interpolation anchor')
     print(json.dumps(dict(stage='R451-actual-positive-new-surface',values=results)),flush=True)
 
 
