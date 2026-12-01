@@ -309,3 +309,12 @@ F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωx
 根实读主canonical bde9043c2446c6ec596c8ccd2f2c44cd9f2eb44d并确认fc7d58全部原§1–3逐字prefix不变，仅新增§4。独立复核P(S)=qqᵀ全半转公式、||(I−P)(1,u)||²=d||R−S||F²/8、含真实旧C的完整外微分和一阶LS。02ec正相对核已全文核，8678真实入口重读确认if rational / elif curlbank互斥，避免旧4k轴导与新8轴word错配；新源码等待H89真实parent再绑定公开求解。
 
 以u=f(1−cosθ)eₓ+g sinθeᵧ给(1+4f²)s⁴+(2+4g²)s²+1；f≈1,g≈2两负s²根不同且非−1，其和/积反解两材level。根上M非零且MᵀM=MMᵀ=0迫rank1的null行不能消两独立实切向，确有两极对，但非等距位置存在。Kato投影传输提供真实全局lift和共同单值monodromy符号。真有理目标不冒2N+1角点精确积分，位置有限Fourier依自身度续整时控制。
+
+
+## 2026-12-01 — 真法向改形下锁定材料见证的共形注册
+
+<!-- reviewed-publication-key: r938-fixed-material-witnesses-under-conformal-registration-and-normal-shape-changes -->
+
+根完整独立核cfdbb0锁标正文；最终285acba90e8fd7c72399779acd0a9bfb10fd8515/9603B仅将“两条弦无需标量方程”改为一条弦k=2无约束、两条四独点弦有两实方程，原其余全部字节一致。三点归一核Kj的两角近点bump缩放给−1/i实块独立；远端Re(bq)=0使两个余核之比实值全纯而实常，非isothermic自由片清末余核。Bishop螺旋管若曲率线等温则A(s,θ)可分离，常Fourier项1迫两Bishop曲率常值，与非零扭率矛盾。
+
+外部原始理论归于Bohle–Peters–Pinkall arXiv math/0411479v3 §2及附录Proposition19/Theorem20（根真读全文相关段），标曲面Teich cotangent简单极/维数由Antonakoudis原刊§2核。未把经典变分和IFT说成本课题新定理；新用法是指定真实材见证与自身法向XYZ同时动。仍须真实父为所述光滑/适用正则输入，局部条件不能冒C²所有父自动成立；有限大步/标量度量和全厚未解。

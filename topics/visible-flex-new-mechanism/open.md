@@ -86,6 +86,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B正相对四元数§4](results/R940B-quadratic-time-controls-for-a-rational-rotation-field-on-the-material-sphere.md)：半转无奇点的qqᵀ投影拟合真实两切向proper帧；G=dC+2(u₁−u×u₁)×A₂−2(u₂−u×u₂)×A₁保原curl，d=1+|u|²。两个横截材level显式给真两极对；有理目标独格角采样，投影位置仍真有限Fourier，全g/厚/两幅另付。
 
+- [R938锁标共形/法向真改形](results/R938-conformal-registration-with-fixed-material-witnesses-and-physical-normal-variations.md)：三基点后剩k−3复坐标，局部非脐点法向bumps给完整锁标导数秩；远端非isothermic开片消最后至多一维实余核。标位置不动而XYZ可变，仍余同g的logλ速率divV−2Hf及全幅/厚；真实有限父秩、正则和有限步必须另读。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
