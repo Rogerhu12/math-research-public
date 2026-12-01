@@ -274,3 +274,5 @@
 - [两活动物理端选择并冻结一个共同度量](results/R938-choosing-a-common-metric-from-a-moving-physical-endpoint.md)：双框Gram的真同时变化，整端位移、初D和两幅预算，整个wide嵌入及冻结后的同材误差。
 
 - [任何共同度量的四切向方向对偶](https://github.com/Rogerhu12/math-research-public/blob/main/topics/visible-flex-new-mechanism/results/R938-four-tangent-directions-determine-the-obstruction-to-any-common-material-metric.md)：精确点障碍、全局严格裕度选择、真实四帧同步修形。
+
+- [从真法球中心和闭顶点循环覆盖完整初像](results/R940B11-a-normal-ball-center-certifying-coverage-of-a-closed-physical-triangulation.md)：模二绕数使法投影onto，输出整D上界；reach和点误差分别必要。
