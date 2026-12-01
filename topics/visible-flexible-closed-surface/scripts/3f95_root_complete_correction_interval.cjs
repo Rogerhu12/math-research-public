@@ -112,11 +112,11 @@ function make(field){
   const radial=Array.from({length:3},(_,order)=>
       Array.from({length:6},(_,k)=>cardinalPiece(k,order)));
   const get=(l,r,a,c)=>coefficients[(((l*n+r)*na+a)*3+c)];
-  function six(qjets,u,h){
+  function evaluateRelative(qjets,theta,h){
     const [q,qx,qxx]=qjets;
     if(h[0]<0n||h[1]>I.real(field.phase_end)[1])throw Error('outside literal phase interval');
     const tau=I.div(h,I.real(field.phase_end)),angle=I.mul(I.real(field.rotation_rate),h);
-    const theta=I.sub(u,angle),angular=[0,1,2].map(k=>angularFactors(m,theta,k));
+    const angular=[0,1,2].map(k=>angularFactors(m,theta,k));
     const tb=time.map(p=>bernstein(p,[tau[0],tau[0]],[tau[1],tau[1]],d));
     const nq=I.mul(I.rat(n),q),first=Number(I.floor(nq[0],I.S)),last=Number(I.floor(nq[1],I.S));
     if(!Number.isSafeInteger(first)||!Number.isSafeInteger(last)||last-first>n+2)
@@ -155,7 +155,16 @@ function make(field){
       hull(pieces.map(p=>p[key][j][c]))));
     return {rotating:combine('rotating'),world:combine('world'),cells:pieces.length};
   }
-  return {six,field};
+  // Material derivatives are taken at fixed h. Thus d/du equals d/dtheta
+  // for theta=u-rotation_rate*h. Accept theta directly for a correlated
+  // rotating chart; forming (theta+rate*h)-rate*h loses that correlation.
+  function six(qjets,u,h){
+    return evaluateRelative(qjets,I.sub(u,I.mul(I.real(field.rotation_rate),h)),h);
+  }
+  function sixAtRelativeAzimuth(qjets,theta,h){
+    return evaluateRelative(qjets,theta,h);
+  }
+  return {six,sixAtRelativeAzimuth,field};
 }
 function algebraReceipt(){
   const exact=Array.from({length:3},()=>[]);
