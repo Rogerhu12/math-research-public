@@ -87,7 +87,7 @@ function readField(dir,expected) {
    rows:knots.map(()=>[0,1,2].map(()=>[0,1,2].map(()=>Array.from({length:41},()=>{const x=raw.readDoubleLE(k);k+=8;return x;}))))}));
  return {charts,body:{end:Infinity}};
 }
-module.exports={fit,readField};
+module.exports={fit,readField,target};
 if(require.main===module) {
  const [input,expected,out]=process.argv.slice(2);
  if(!input||!out||!/^[a-f0-9]{64}$/.test(expected||''))throw Error('usage: node fit input-dir expected-bare-sha output.json');
