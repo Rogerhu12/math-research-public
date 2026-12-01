@@ -234,3 +234,5 @@
 - [椭圆横截面的三重弯曲及新的三次参数](results/R935-elliptic-horizontal-sections-and-the-threefold-cubic-of-a-closed-material.md)：非旋转g、五个偶通道、无迹平方调谐、离散半转和独立volume矩像差；连续根与有限实材分列。
 
 - [三次相容宽处对任意初像的面积必要条件](results/R935-the-initial-area-bound-at-the-cubic-compatible-quartic-width.md)：同一初D0连接管体积、近g面积和另一时刻精确中体曲率；原根/谱不重算。
+
+- [给定竖高的闭合空间纬圈与两极C²延拓](results/R935-a-closed-spatial-latitude-with-prescribed-height-on-the-quartic-sphere.md)：同一g保角Gram、完整原函数及其有限尾误差；初D用二阶径角支持与整域非线性位移。
