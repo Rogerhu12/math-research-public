@@ -392,3 +392,5 @@
 - R940B0 [新格实际曲率峰与分散材料载荷后继](notes/2026-12-01-r940b0-returned-polynomial-fields-and-a-new-curvature-maximum.md)：原场0新更新，峰及费用保留。
 
 - R935 [H78 已选新材料与首腿恢复](results/R935-the-selected-sextic-and-its-retained-first-spatial-branch.md)：保存实际选材及搜索，续端证与第二腿。
+
+- R940B1 [正速入口实失败与原档变量修复](notes/2026-12-01-r940b1-the-positive-speed-entry-stopped-before-the-parent-read.md)：7284ns、零科学候选后续算。

@@ -18,6 +18,7 @@ from r940b_noncommuting_material_shears_and_full_rigid_registration_for_the_two_
 
 
 def main(donor,energy,twist,shear,pose,flux,out):
+    pose_archive=pose
     out.mkdir(parents=True,exist_ok=True)
     timer={}; arrays={}
     state=dict(source_run=46615483974,complete=False,new_spatial=0,new_material=0,qualified=False,
@@ -32,7 +33,7 @@ def main(donor,energy,twist,shear,pose,flux,out):
     @measured('R940B1_full_positive_meridian_construction_spatial_fitting_and_three_material_rules')
     def compute():
         timer.update(start=perf_counter_ns(),frame=STACK[-1])
-        shell,f,original_state,old,sources,tags,pairs=restore(donor,energy,twist,shear,pose,flux)
+        shell,f,original_state,old,sources,tags,pairs=restore(donor,energy,twist,shear,pose_archive,flux)
         rules=[(55,79,.317),(75,107,.409),(97,149,.273)]
         clocks=[tuple(sorted(set(old['phase_rules'][i])|{v})) for i,v in enumerate((.517,.731,.861))]
         def grids():
