@@ -1,0 +1,26 @@
+# Common study primes for the complete inert and split short Hall points
+
+**已证明。** 有无穷多个相同的研究素数 $p$，同时承载至少 $p^\delta$ 个原来的惯性短 Hall 圆和至少 $c\,p^{12/13}/\log p$ 个分裂短 Hall 圆。每个圆都使用 $E_{137}$、$K=\mathbf Q(\sqrt{-7})$、全部原 $137$ 属标及两条 $32$ 取向。惯性圆保留原剩余长轨、首个正 usual 类和原始 $q$ 严格条件。每个分裂圆都有真非挠 Hall 点，并满足剩余局部群为零的条件。
+
+Write $I=\mathbf Q(i)$. Fix the whole degree-$p$ Hall projections of the indicated ring class fields and the original integer torsion and twisting normalizations throughout. No splitting condition on the study prime itself will be required for this intersection.
+
+## Uniform supply of split circles
+
+Let $P$ be dyadic, $X=P^{25/13}$ and $P\le p<2P$. In the proof for the short split Hall trace, fix its progression modulus $L_0$ and its fixed auxiliary ordinary prime $r$. The local expansion and its height bound take place at the *auxiliary prime $q$* and use the fixed $r$ to guarantee algebraic nonvanishing. Specifically, for every sufficiently large multiple $h$ of $L_0$ there is a nonzero coefficient $A_h$ in a fixed number field with logarithmic height $O(h\log(2h))$. In the range $q\in(X,2X]$, $q\equiv1\bmod L_0p$, take $h=(q-1)/p$. The signed trace is nontorsion when the specified coefficient is a $q$-unit, after excluding finitely many fixed bad primes. Here and below the height estimate includes numerator ideals at every conjugate. The proof of that implication uses the actual two marked horizontal terms and the full Hall orbit at $q$. Its use of an ordinary study progression in counting pairs can be omitted for this implication. [Short split Hall trace](R1082-short-split-primes-with-a-nontorsion-complete-137-genus-hall-trace.md)
+
+Use Fouvry, Lemma 7, with the fixed residue $1$, any exponent strictly between $13/25$ and $17/32$, and the dyadic moduli $L_0p$. Apart from $O_{L_0}(P/\log^2P)$ exceptions there are at least $c X/(P\log X)$ such primes $q$ per $p$. The finitely many $p\mid L_0$ are discarded. For large $P$ one has $p^2>2X$ and $p\parallel q-1$. No two primes in the indicated study interval can divide the same $q-1$. The fixed rational congruences imply $q$ splits in $K$, $I$ and $\mathbf Q(\sqrt{137})$. [É. Fouvry, *On binary cyclotomic polynomials*, Lemma 7](https://msp.org/ant/2013/7-5/ant-v7-n5-p07-p.pdf)
+
+Summing over $h\ll X^{12/25}$, the number of rational primes underneath any numerator of the relevant coefficients is $O(X^{24/25}\log X)$; fixed denominator exceptions are included as in the local expansion. The remaining regularity exclusion $a_q(E_{137})\equiv2\bmod p$ costs $O(\sqrt X)$ further $q$. Indeed this is $a_q(E_1)\equiv2$, Hasse gives equality for $p\gg\sqrt X$, and for Gaussian CM the prime $q$ must be $1+b^2$. By uniqueness of the study divisor in the interval, the number of nonexceptional $p$ that lose half their candidates to these two deletions is
+$$
+ O(X^{24/25}\log X)\,O(P\log X/X)
+ =O(P^{12/13}\log^2P)=o(P/\log^2P).
+$$
+Consequently, outside a set $\mathcal B_P$ of $O(P/\log^2P)$ primes, *each* prime $p\in[P,2P)$ has $\gg p^{12/13}/\log p$ good split primes. The curve has good reduction there. Both its finite and its tame mod-$p$ local directions vanish since $q\equiv1\bmod p$ and $1$ is not an eigenvalue of Frobenius. The nonzero Hall point is faithful since its full norm is the split Hecke trace acting on the original torsion-cleared zero parent. All height or mod-$p$ orbit lower bounds deduced in the short split argument apply individually to these complete points.
+
+## Intersecting the original inert supply
+
+Let $T$ be large. By the proved short-cofactor deletion in the inert argument, there are fixed $c,\epsilon>0$ and at least $cT/\log T$ retained inert primes $q_-\le T$, with $p=P^+(q_-+1)>T^{67/100}$ and $(q_-+1)/p>T^\epsilon$. In particular $p\le2T^{1-\epsilon}$. These already have the actual residual long orbit and first surviving usual binomial of the original point. [Complete long residual orbit](R1082-a-long-residual-orbit-for-the-complete-hall-trace-on-the-original-elliptic-curve.md) and [many complete inert circles at one prime](R1082-many-complete-original-heegner-circles-at-one-study-prime.md)
+
+For a dyadic $P$ meeting this range and a fixed prime $p$ therein, Brun–Titchmarsh bounds the number of $q_-\le T$ with $q_-\equiv-1\bmod p$ by $O_\epsilon(T/(P\log T))$. Hence all $\mathcal B_P$ in this interval account for $O_\epsilon(T/\log^3 T)$ primes $q_-$. Summing over $O(\log T)$ intervals loses $O(T/\log^2T)$. The study primes with fewer than $T^{\epsilon/2}$ remaining inert labels account for $O(T^{1-\epsilon/2})$ more, even counting every integer up to $2T^{1-\epsilon}$. Thus at least one $p>T^{67/100}$ has both asserted supplies, and the number of such $p$ is unbounded. For instance the inert count is at least $p^{\epsilon/3}$ for sufficiently large $T$.
+
+All the resulting degree-$p$ fields of distinct conductors are linearly disjoint in the sense of independent degree-$p$ characters. Every associated character is ramified at its own auxiliary conductor and unramified at the others. The original large-prime-factor prime $q_-$ has been retained; no prescribed Frobenius has been substituted for that initial mark. This proof establishes simultaneous geometric inputs and leaves open which of the primitive point lines from distinct conductors agree modulo the original Mordell–Weil space.
