@@ -1,0 +1,7 @@
+# The first principal-curvature continuation stopped before a shape trial
+
+The translating sphere entered this public job with its actual 22-change coefficients. The failure occurred while collecting material labels from those stored observations. The observer writes `current_strongest_chord_change` only on the terminal row of each spatial grid. The entry attempted to read it on an intermediate row and raised `KeyError('current_strongest_chord_change')`. The setup had selected neighborhoods of the saved extrema. No new principal-curvature field, candidate coefficient array or complete trial had been computed.
+
+The official return records zero visits, zero trials and zero accepted changes. The previous 22-change geometry retains its own coefficient fingerprint and account. The failed setup made a separate charge. Its exact breakdown is in the saved `state.json`; the error also survives in `failure.txt`. No numerical amount for that setup is asserted here. A successor can read the two terminal rows, reuse the archived extrema directly, and preserve the original setup fee without repeating its unused neighborhood selection.
+
+The public run was [46593367017](https://github.com/Rogerhu12/math-research-public/actions/runs/46593367017), job 142456393989, at main `1ae12ec550e6ad3941156896752ebe87a8aedbf4`. It ended on 1 December 2026 at 06:49:15 UTC. Its official archive was 15459444955, 2,051 bytes, SHA-256 `c56b7823fde3e5a666dbd13a3a2eb52595688871027692ea7833c4cc225bd91d`.

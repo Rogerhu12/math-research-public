@@ -59,7 +59,7 @@ B1 Gaussian46587462699已保存档15457776941/48664B，末print误把flush传jso
 
 [33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，新费从官summary取；native报告导需真位置二jet转移，g/reach仍开。
 
-[整转真22](notes/2026-12-01-r938-twenty-two-changes-of-the-translating-sphere-with-simultaneous-curvature-and-contact-constraints.md) 46584143276/15457269048/1294169339284ns，22/163、q096b437…；η1.623589/κτ5.466889/球3.345693，需真实二型修。原30的[严格两幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md) 材≥.2152456>.3D0、δE>.0842509仅属旧q。五件50cc55e3承真22，窄核/宽回程、4网17时、全GL4/8，改端需重证两幅；全g/reach未成。
+[整转22恢复](notes/2026-12-01-r938-the-principal-curvature-setup-stopped-before-the-first-shape-trial.md) 原真22/q096b437…/1294169339284ns不变；46593367017在非终相误取末弦字段，0试/0新q，小档15459444955有独立setup费未先报数。四件b3623503只读两原网t=1弦及原全部极值标，不重复已付12窗选择；严格窄核用同一binary中心/宽。原30严格两幅只属旧q，修端需重证，全g/κ/双球继续。
 
 ## R938独立螺旋g：真实101及两种时间场
 
