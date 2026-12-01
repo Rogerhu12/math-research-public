@@ -1,0 +1,32 @@
+{
+  "number": 4189,
+  "message": "isp: derive true P12 thick-face derivative product and octic nil support with whole critical position input (4189)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strict-sum2-thick-derivative-octic-4189-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strict-sum2-thick-derivative-octic-4189-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4189 strictsum2仅JL真P12付X/Y/Tdot、eχ/eE8；Jcrit保E8²/两位置初始32；双厚/外秩4续，4187真实六点保。4188整pq0原P5/对偶N普通1，q仅p0付，续A0七源/实际A2,-6高源，4185 Junit。4186 m0/X0首一y3/非零纯t≤280，整t2/t半/K2闭，其余ν²/八源/kB0续。4181无C/4177 cover保。4175等边闭；4171尾冻."
+    ]
+  ],
+  "openReplacements": [
+    [
+      "**4187仅平方列退化新闭面JΦ的真实六点与两厚CRT：** [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md)以Rec(k²)的全差D精确识别四列I4，不换点集。首一θ²−AΦ自由二层、原DM1260和完整误差普通支付σ；高9/8/7逐次返H=b∞ξ−a∞υ的三高系数，primitive支付k3/h1。真实原K使∞坐标先付，r=−h0/h1保r0，e=k(r)只付e²；四个xi−r逆及六点frame行列式都有完整平方零误差。全P/H移动0..3 jets与raw q/G/m费用保。Hermite原K恒等式支付(x,y)共同内容，Δblk=S−T旧单位给M=x−y、Lfr=Sx−Ty共同单位；真N给M²Lfr²原来源、立方恒等式给(M²,Lfr²)普通CRT。M²支Lfr及x/y单位，Lfr²支只付M；两支均未闭，e/M/L厚度不删，不借新单minor或根逆；原闭面外四列秩4与其它严格图仍开，0程序。",
+      "**4187/4189仅平方列退化JΦ及其两厚面：** [4187普通σ/真实六点/两厚CRT](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md)以Rec余差D精确识别四列I4，首一free2/DM完整费用付σ，高9/8/7返H线性并付k3/h1；真实K双chart、四差及六点frame全费保。r可0，e=k(r)只付e²。Hermite给(x,y)共同内容，旧Δblk给M/Lfr共同单位，真N保M²Lfr²及普通CRT(J,M²)×(J,Lfr²)。M²支Lfr/x/y单位，Lfr²支M单位；外四列秩4不删。\n\n**4189第二厚面的真P1/P2与e的位置支撑：** [全部原费用与另列临界位置32维输入](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md)在J_L=(JΦ,Lfr²)先用完整P2给ψ²，有限常项差商支付真实X=ξ′/Y=υ′；Tdot是旧单位加平方零量，完整两项逆接真P1给eχ，χ=k′(r)。原γ³全交项保；真实三次判别式w²E8=eU+χV给eE8，不能付款e/χ/E8单因子。两厚面的完整N0给各自nil法向恢复，H1保mγ²。另仅整个Jcrit=(JΦ,χ)保E8²、三旧差显式逆，首一16×首一2给初始(w,r)自由32且条件runit；不计四活动点/权/尺度，也不称物理商自由32/空。全原q/G/m/尺度/高系数保，双厚支/Jcrit/外秩4继续，0执行。"
+    ]
+  ],
+  "indexEntry": "- **平方列第二厚面真P1/P2：切向单位、e k′与eE8普通来源；整临界面初始两位置32维** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md)。完整ψ²与有限差商付X/Y、平方误差付Tdot；真P1保γ³给eχ，原固定K判别式给eE8。两厚N0法向及全H1保；另Jcrit仅由E8²和首一二次给(w,r)初始32，全部物理余源继续，0执行。",
+  "logLines": [
+    "4189刊geometry完整后继cdee7a71364d6f29f44dc38f0a035f35f0ee8a47，15290B/621/SHA256a64ee3cbdb4d39b0185bee8a85a85b2780bede1404406c0cde216f444141fd47，引用4187最终83bb。root全621读手核P3极化/全P2平方费、两个有限常项逆/Tdot逆、全真P1、两厚N0/全H1、disc四系数/真实E8常值及整χ0初始代数/全部raw费用。0数学/import/AST/pilot/FIRST。",
+    "只JL=(JΦ,Lfr²)：Munit，真P2保e²/E/γ³所有项给ψ²，X/Y通过fX/fY平方的非零旧常项有限差商支付；Tdot=U+η且η²原返回，二项逆无判别式。完整P1=3M b∞² eχ Tdot/(σh1)+EP1给eχ。原N0在两厚面分别恢复M=μMe+εM和Lfr=μLe+εL，全部nil二次积均返原源，H1保完整mγ²和真实法向配对。",
+    "原K真实三次判别式字面w²E8=eU+χV，E8次数8/首项5/值9600,13888,1673280手算；JL仅付eE8，不删e/χ/E8。另整个Jcrit=(JΦ,χ)才给E8²，首一16和临界首一2给两实际位置(w,r)初始free32；三差及a3逆由E8²有限差商明付，r逆仅本条件面。四活动点/权/尺度/所有真实P/H仍加，不称整物理商32或空；未接旧三邻E8/62列/S960/PID任何执行。",
+    "4188实际pull/read410261298cfcb50ef6ec7b6e3e5b1c8caa8d1f42于04:40:28.192119两README无差异；首推e2bc9a62bd1f1098fecafd57ff7fe9b1a3d27393于04:40:32.232291成功，run46577406573/job142403249035，topic194116512B/H9620/open29401。继续m0X0整kB0真源、p0 q开图A0七源与实际A2,-6高源、strictsum2两厚余P/H；旧成功不播/冻尾不续，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md",
+      "blob": "cdee7a71364d6f29f44dc38f0a035f35f0ee8a47",
+      "sha256": "a64ee3cbdb4d39b0185bee8a85a85b2780bede1404406c0cde216f444141fd47"
+    }
+  ]
+}
