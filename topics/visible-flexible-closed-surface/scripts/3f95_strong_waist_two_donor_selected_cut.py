@@ -55,7 +55,7 @@ class Selected(NativeDonors):
                 x=(1.12-r)/.12 if self.upper else (r-1)/.12
             else:
                 j=self.rightchart;v=self.right_coord(np.clip(s[mask],mid,self.length));x=1-v if self.upper else v
-            z=np.moveaxis(self.physical.wave_original.jets(j,x,u,self.time*np.pi/3),-2,0) if hasattr(self.physical,'wave_original') else np.moveaxis(self.reference.old.jets(j,x,u,self.time*np.pi/3),-2,0)
+            z=np.moveaxis(self.reference.old.jets(j,x,u,self.time*np.pi/3),-2,0)
             target,gamma,_=self.reference.geometry(j,x,np.array([.132]))
             e=target[:,0,0,0];rate=self.native_sign/np.sqrt(e);acc=-gamma[:,0,0,0]/e
             out[:,mask]=B.W.H.S.apply_radial(z,rate,acc)
@@ -118,11 +118,20 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('collar',type=Path);p.add_argument('outer',type=Path);p.add_argument('survey',type=Path)
     p.add_argument('output',type=Path);p.add_argument('--side',choices=['upper','lower'],required=True);p.add_argument('--fraction',type=float,required=True)
     p.add_argument('--spans',type=int,default=12);p.add_argument('--modes',type=int,default=8)
-    p.add_argument('--rad',type=int,default=31);p.add_argument('--angular',type=int,default=73);p.add_argument('--steps',type=int,default=6)
+    p.add_argument('--common-survey',type=Path,nargs='+');p.add_argument('--rad',type=int,default=31);p.add_argument('--angular',type=int,default=73);p.add_argument('--steps',type=int,default=6)
     a=p.parse_args();q=json.loads(a.survey.read_text())
     if q['outer']!=B.D2_ID or q['collar']!=B.sha(a.collar) or q['upper']!=(a.side=='upper') or q['fraction']!=a.fraction:
         raise ValueError('survey input mismatch')
     ordered=sorted(q['rows'],key=lambda z:z['v'])
     feasible=[z for z in ordered if z['independent_debt']<-.003]
-    a.row=feasible[0] if feasible else min(ordered,key=lambda z:z['independent_debt'])
+    if a.common_survey:
+        scans=[json.loads(o.read_text()) for o in a.common_survey]
+        if any(t['collar']!=q['collar'] or t['outer']!=q['outer'] for t in scans):
+            raise ValueError('different common survey fields')
+        def common_debt(k):
+            return max(next(v['independent_debt'] for v in other['rows'] if v['knot']==k) for other in scans)
+        feasible=[v for v in ordered if common_debt(v['knot'])<-.003]
+        a.row=feasible[0] if feasible else min(ordered,key=lambda v:common_debt(v['knot']))
+    else:
+        a.row=feasible[0] if feasible else min(ordered,key=lambda z:z['independent_debt'])
     run(a)
