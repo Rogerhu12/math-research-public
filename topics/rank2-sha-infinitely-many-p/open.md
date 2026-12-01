@@ -119,3 +119,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：S±在X0(32)为[±i]，原奇导子CM双2格斜率±a/d mod4，marked end order恰O4c；H4c=Hc(i)。完整D′=D(1−e)给D′2(1+c)[i]x=2[i]D2(1−c)x。奇Hecke保持dyadic conductor，原packet与twisted fixed locus在char0及split-p ordinary reduction均不交。 [完整证明](results/R1082-the-marked-conductor-four-correspondence-on-the-complete-genus-packet.md)。
 
 已证明：固定p/e先以primitive Hida theta线Q(W,T)支付c=v(c_p)，完整2-compact平均48不拆重根。raw q-trace后两p-Cartier在固定权/层有限模给统一U_p大阶乘；故同一有限指标真读Q(x)=q²n完整有标角和。固定Z相位及zero-angle第二壳的q+1整除均保；只证普通Fourier coordinate，外部Petersson/CM因子仍保。 [完整证明](results/R1082-a-fixed-finite-fourier-functional-on-the-inverse-reference-angular-shells.md)。
+
+已证明：原one-sided target含trivial旧标：PSL-index norm B=2Γ(k)/(√7·4^kπ^k)·(7/8)((137−1)/(137+1))(q/(q+1))L_K^(137q)(1,δ)。KatzΨ=δN付factorial/π及两p Euler；两删q因子aug皆1+q⁻1，完整群推前不除m。fixed γ椭圆单位线log非零，目标norm成本固定；Gaussian全局归一另欠。 [完整证明](results/R1082-the-actual-one-sided-petersson-norm-and-the-two-omitted-katz-euler-factors.md)。
