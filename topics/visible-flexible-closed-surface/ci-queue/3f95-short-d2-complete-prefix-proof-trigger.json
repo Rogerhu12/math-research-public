@@ -1,7 +1,6 @@
 {
-  "published_utc": "2026-12-01 06:32:46 UTC",
-  "workflow": "7b3066bf12336dbc665e3a821956768bc9b9c072",
-  "science": "06841a63b87247b0bebe33e8da7d60d0b05698bd",
-  "operation": "Reconstruct the actual R450/2aec field from the original selected controls, verify three integer-embedded meshes, solve the material changes and form a new physical table. Pay the whole new field if accepted.",
-  "previous_attempt": "Run 46591036582 stopped before science because gh refused ANSI-bearing historical job text. All historical log bytes are redirected to a temporary file. The script parses its two selected JSON records."
+  "published_utc": "2026-12-01 06:51:00 UTC",
+  "workflow": "f6b179d1ad43dbf434f9f76b83878268737931d2",
+  "science": "9c3349f6a36548b74e33e3c37c5f92c2087f7ee1",
+  "operation": "Open the entire flat annulus and inner/outer joins of the third R450 waist for compact quintic Cartesian positions. Start from fb1b: real derivatives, three nonlinear grids and a new whole proof."
 }
