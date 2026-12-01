@@ -582,3 +582,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1687](results/R1687-original-CM-first-p-coefficients-and-global-high-weight-reference.md)以原同嵌入Teich消去得α[redα]²≡α^(2p²+1) modp²；真权K=2p²+2、三二商矩阵及2^K旧项构造完整graph CM形式F_K。literal H1^(2p)清全部原p倍SS极、保持所有fine尖与Hecke，good/U_p/纯mod-two new条件给全局H1^(2p)Θphys(Ω_g)=u_gF_K modp²。前p−1实际差/p连原companion准确读Z_g。深支l≥2,t≥l+2,v(c_h)≥2且系数矩阵可逆时g,w各有whole模p²提升；真正N/D楔仍需原前驱除Hecke，浅支全部修正保留。
 - O1独审冻结全文，root回源并独核全部角色、原三矩阵、同一Hasse清极、fine尖/new条件、前p−1三角恢复及深支whole条件。(12a)仅修展示格式；(25)保Fp张量的标量扩张与两导零分支。
 - u_g保持实际共同单位；非CM前驱的除Hecke值不能由χ(T_N)=0读出。R1688已单推f2acf1e766a90c087a2f0342bafd744c6c8a11e9；继续前驱真实整类和指定楔，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1690 同一实际联合乘积的首非零
+
+- [R1690](results/R1690-original-exact-joint-depth-of-denominator-angles-and-actual-neighbour-product.md)对同一U=pV逐全部位证明b=p²b_VB_*，B_*为所有且仅真实偶深阶p相邻位的乘积。保精确Tate角c_i²=(p−k_i)²及全部p²幂因子，H_*=B_*^(2p)/∏_N i^[m_i(p²−1+3c_i²)]在1+pZp且v_p(H_*−1)=2s−3，其首位准确为(J−1)/p^(2s)的1/5非零。s3全部高尾已付；旧h_i全零仍有下一层同支撑关系。若全i+1被p^(2s−2)整除，则v_p(B_*−1)=2s−4并迫真相邻位不太深；未迫深正一位或排原β_F零。
+- O1全文独审，root全稿逐位终核：2/3/d有界剩余群及等距、其余好位完整二分、全部角的整数代表、正有理乘法式的12根、精确log消元及s3全尾均付。原A_F单位及−A_F/15乘原Möbius首项给−3A/5，直接对上J的同一τ平方。
+- 这给旧逐项第一权全零支的真实非零新约束，未把两个支撑的补偿当矛盾；所有相邻位均保±1两类。R1687已单推345f4c3d69b5cd66aaa201915033f5a79db420a6，继续原零支反向输入与指定楔，无数学程序。

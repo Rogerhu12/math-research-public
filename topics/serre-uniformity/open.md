@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 实际角数与相邻位的新增约束
 
+[R1690](results/R1690-original-exact-joint-depth-of-denominator-angles-and-actual-neighbour-product.md)对同一U=pV逐全部位证明b=p²b_VB_*，B_*为所有且仅真实偶深阶p相邻位的乘积。保精确Tate角c_i²=(p−k_i)²及全部p²幂因子，H_*=B_*^(2p)/∏_N i^[m_i(p²−1+3c_i²)]在1+pZp且v_p(H_*−1)=2s−3，其首位准确为(J−1)/p^(2s)的1/5非零。s3全部高尾已付；旧h_i全零仍有下一层同支撑关系。若全i+1被p^(2s−2)整除，则v_p(B_*−1)=2s−4并迫真相邻位不太深；未迫深正一位或排原β_F零。
+
 [R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
 
 ## 原最低型的完整整格门

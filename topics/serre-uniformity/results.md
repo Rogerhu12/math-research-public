@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原分母与全部真实相邻位乘积的精确非零首位**：[R1690](results/R1690-original-exact-joint-depth-of-denominator-angles-and-actual-neighbour-product.md)对同一U=pV逐全部位证明b=p²b_VB_*，B_*为所有且仅真实偶深阶p相邻位的乘积。保精确Tate角c_i²=(p−k_i)²及全部p²幂因子，H_*=B_*^(2p)/∏_N i^[m_i(p²−1+3c_i²)]在1+pZp且v_p(H_*−1)=2s−3，其首位准确为(J−1)/p^(2s)的1/5非零。s3全部高尾已付；旧h_i全零仍有下一层同支撑关系。若全i+1被p^(2s−2)整除，则v_p(B_*−1)=2s−4并迫真相邻位不太深；未迫深正一位或排原β_F零。
+
 - **原CM线的完整首p与实际高权全局参考**：[R1687](results/R1687-original-CM-first-p-coefficients-and-global-high-weight-reference.md)以原同嵌入Teich消去得α[redα]²≡α^(2p²+1) modp²；真权K=2p²+2、三二商矩阵及2^K旧项构造完整graph CM形式F_K。literal H1^(2p)清全部原p倍SS极、保持所有fine尖与Hecke，good/U_p/纯mod-two new条件给全局H1^(2p)Θphys(Ω_g)=u_gF_K modp²。前p−1实际差/p连原companion准确读Z_g。深支l≥2,t≥l+2,v(c_h)≥2且系数矩阵可逆时g,w各有whole模p²提升；真正N/D楔仍需原前驱除Hecke，浅支全部修正保留。
 
 - **同一角数的真实CM相邻位配对**：[R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
