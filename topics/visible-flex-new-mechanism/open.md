@@ -121,6 +121,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H84两真6](results/R935-returned-secondary-mode-and-two-endpoint-families-on-the-octic-material.md)：新ga5741028…/15498889077；独格η.135314/.317682、严材比.146480/.106143、整D上2.390224/2.503115，.1D上重读κ1.34935/1.94857且球负。971468407252ns；k13与第五未找到近零障碍，middle1473胞未证。原H83两官summary只读补终费69822827331/44166442173，不重复四个原0/75。
 
+- [H90真整高Bishop中心](results/R935-an-integrated-bishop-center-and-free-elliptical-sections-on-the-non-even-projective-material.md)：明确引用已刊刚截面结果；新H88完整g上四材胞不同水平体轴、正g0给精确中心多项式原函数。原始F/G恒同，E只余(v+ωxBsinp−ωyAcosp)²−1；新场放全1…7 XYZ修此残差。空间接缝/极点C²、中心与真实pose全导同源，端包逐真高度胞分裂；尚无完整族。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
