@@ -1,0 +1,361 @@
+#!/usr/bin/env python3
+"""Run157 complete candidate search, once-only metric freeze, and refinements.
+
+No --quick, --smoke, or reduced-budget option exists. Each design seed must
+finish D1,D2,D3; then one metric is frozen from the twelve completed outputs.
+Every frozen run executes F1,F2,F3 without altering its metric descriptor.
+Scientific execution belongs in the public Actions contract, never locally.
+"""
+from __future__ import annotations
+import argparse
+import gc
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import platform
+import sys
+import time
+import traceback
+import numpy as np
+import scipy
+from scipy.sparse.linalg import LinearOperator, lsmr
+import torch
+from torch.func import jvp, vjp
+from r1233_world_geometry import (
+    STAGES, DESIGN_SEEDS, Geometry, Layout, manifest, canonical_json, sha_json,
+    metric_descriptor, anchor_theta, seed_state, solve_grid, preconditioner,
+    prolong, tt, DT,
+)
+
+WORKER_BLOCK_STEPS = 32
+
+def atomic_json(path,obj):
+    path=Path(path); path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=path.with_name(path.name+".tmp")
+    tmp.write_text(json.dumps(obj,sort_keys=True,indent=2,allow_nan=False)+"\n")
+    os.replace(tmp,path)
+
+def source_identity():
+    here=Path(__file__).resolve()
+    files=[here,here.with_name("r1233_world_geometry.py"),
+           here.with_name("r1233_world_audit.py")]
+    return {p.name:{"bytes":p.stat().st_size,
+                     "sha256":hashlib.sha256(p.read_bytes()).hexdigest()}
+            for p in files if p.exists()}
+
+def environment_identity():
+    return {"python":sys.version,"numpy":np.__version__,"scipy":scipy.__version__,
+            "torch":torch.__version__,"platform":platform.platform(),
+            "threads":torch.get_num_threads(),
+            "github_run_id":os.environ.get("GITHUB_RUN_ID"),
+            "github_sha":os.environ.get("GITHUB_SHA"),
+            "github_run_attempt":os.environ.get("GITHUB_RUN_ATTEMPT")}
+
+def log(path,event):
+    ev=dict(event); ev["utc"]=time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime())
+    with Path(path).open("a") as out:
+        out.write(canonical_json(ev)+"\n")
+    print(canonical_json(ev),flush=True)
+
+def save_state(path,x,meta):
+    path=Path(path); tmp=path.with_name(path.name+".tmp")
+    with tmp.open("wb") as f:
+        np.savez_compressed(f,x=np.asarray(x,float),
+                            meta=np.array(canonical_json(meta)))
+    os.replace(tmp,path)
+
+def load_state(path):
+    with np.load(path,allow_pickle=False) as f:
+        return f["x"].copy(),json.loads(str(f["meta"]))
+
+def finite_quality(q):
+    vals=q["cap_gram_max"]+q["band_gram_max"]
+    return all(np.isfinite(vals)) and q["min_q0_prime"]>.05 and q["min_q1_prime"]>.05 and q["max_abs_theta_prime"]<.98
+
+def stage_by_name(name):
+    for s in STAGES:
+        if s.name==name: return s
+    raise ValueError(name)
+
+def solve_stage(stage,seed,out,old_state=None,frozen=None,resume=None):
+    out=Path(out); out.mkdir(parents=True,exist_ok=True)
+    logpath=out/"iterations.jsonl"
+    anchor=anchor_theta(stage.anchor_modes)
+    atomic_json(out/"anchor_summary.json",{
+        "modes":stage.anchor_modes,"ap":anchor["ap"],
+        "holdout_max":anchor["holdout_max"],"history":anchor["history"]})
+    np.save(out/"anchor_theta_coeff.npy",anchor["coeff"])
+    geom=Geometry(stage,anchor,frozen_metric=frozen)
+    grid=solve_grid(stage,False)
+    manifest_hash=sha_json(manifest())
+    start=0; damping=1e-3; trust=4.; accepted_count=0; count_jvp=0; count_vjp=0
+    frozen_hash=None if frozen is None else sha_json(metric_descriptor(frozen))
+    if resume is not None:
+        x,meta=load_state(resume)
+        if (meta["stage"]!=stage.name or meta["manifest_hash"]!=manifest_hash or
+            meta.get("source_identity")!=source_identity()):
+            raise RuntimeError("Resume input is not the same declared stage/manifest")
+        if meta.get("frozen_metric_hash")!=frozen_hash:
+            raise RuntimeError("Resume changed the frozen metric")
+        start=int(meta["completed_steps"])
+        damping=float(meta["damping"]); trust=float(meta["trust"])
+        accepted_count=int(meta["accepted_count"])
+        count_jvp=int(meta.get("count_jvp",0)); count_vjp=int(meta.get("count_vjp",0))
+        if len(x)!=geom.layout.size:
+            raise RuntimeError("Resume layout mismatch")
+    elif old_state is None:
+        x=seed_state(geom,seed)
+    else:
+        ox,om=load_state(old_state)
+        ospec=stage_by_name(om["stage"])
+        x=prolong(Layout(ospec),ox,geom.layout)
+    if frozen is not None:
+        x[geom.layout.slices["metric"]]=frozen
+    scale=preconditioner(geom.layout)
+    if frozen is not None:
+        scale[geom.layout.slices["metric"]]=0.
+    def rfun(z):
+        return geom.residual(z,grid)
+    def evaluate(xx):
+        with torch.no_grad():
+            rr=rfun(tt(xx))
+            return rr.detach().numpy()
+    rr=evaluate(x)
+    if not np.all(np.isfinite(rr)):
+        raise RuntimeError("Nonfinite full-stage initializer")
+    best_x=x.copy(); best_cost=float(np.dot(rr,rr)/2)
+    if resume is not None and (out/"best.npz").exists():
+        bx,bm=load_state(out/"best.npz")
+        if bm.get("source_identity")!=source_identity():
+            raise RuntimeError("Saved best point changed its source")
+        br=evaluate(bx); bc=float(np.dot(br,br)/2)
+        if np.all(np.isfinite(br)) and bc<best_cost:
+            best_x=bx; best_cost=bc
+    # A stage's predeclared outer budget is executed completely. A small residual
+    # is logged but does not turn an early stage into an accepted result.
+    end=min(stage.outer_steps,start+WORKER_BLOCK_STEPS)
+    for it in range(start,end):
+        x_tensor=tt(x)
+        residual,pullback=vjp(rfun,x_tensor)
+        r=residual.detach().numpy()
+        if not np.all(np.isfinite(r)):
+            raise RuntimeError("Current accepted state became nonfinite")
+        cost=float(np.dot(r,r)/2)
+        nrow=len(r); ncol=len(x)
+        pc=tt(scale)
+        this_jvp=0; this_vjp=0
+        def mv(v):
+            nonlocal this_jvp
+            this_jvp+=1
+            vv=tt(np.asarray(v).reshape(-1))*pc
+            _,ans=jvp(rfun,(x_tensor,),(vv,))
+            return ans.detach().numpy()
+        def rmv(v):
+            nonlocal this_vjp
+            this_vjp+=1
+            ans=pullback(tt(np.asarray(v).reshape(-1)))[0]*pc
+            return ans.detach().numpy()
+        lin=LinearOperator((nrow,ncol),matvec=mv,rmatvec=rmv,dtype=np.float64)
+        # Fixed complete Krylov ceiling; lsmr may meet its own backward-error
+        # criterion sooner. It never changes the nonlinear/stage budget.
+        forcing=min(1e-3,max(1e-11,0.02*math.sqrt(max(cost,1e-30))))
+        ans=lsmr(lin,-r,damp=math.sqrt(damping),atol=forcing,btol=forcing,
+                 conlim=1e12,maxiter=stage.krylov_steps,show=False)
+        z=np.asarray(ans[0]); zn=float(np.linalg.norm(z))
+        if zn>trust: z=z*(trust/zn)
+        step=scale*z
+        if frozen is not None:
+            step[geom.layout.slices["metric"]]=0.
+        accepted=False; factor=0.; new_cost=cost; trial_r=None
+        for ls in range(10):
+            factor=2.**(-ls)
+            xt=x+factor*step
+            if frozen is not None:
+                xt[geom.layout.slices["metric"]]=frozen
+            rt=evaluate(xt)
+            if np.all(np.isfinite(rt)):
+                ct=float(np.dot(rt,rt)/2)
+                if ct<cost or (ct<=cost+1e-29 and np.max(np.abs(rt))<1e-11):
+                    accepted=True; x=xt; trial_r=rt; new_cost=ct; break
+        if accepted:
+            accepted_count+=1
+            damping=max(1e-16,damping/2)
+            trust=min(32.,trust*(1.25 if factor==1 else .9))
+            if new_cost<best_cost:
+                best_cost=new_cost; best_x=x.copy()
+        else:
+            damping=min(1e12,damping*8)
+            trust=max(1e-8,trust/2)
+        count_jvp+=this_jvp; count_vjp+=this_vjp
+        row={"stage":stage.name,"seed":int(seed),"iteration":it+1,
+             "declared_iterations":stage.outer_steps,"accepted":accepted,
+             "cost":cost,"new_cost":new_cost,"best_cost":best_cost,
+             "max_balanced_residual":float(np.max(np.abs(r))),
+             "damping":damping,"trust":trust,"line_factor":factor,
+             "step_norm":float(np.linalg.norm(step)),
+             "krylov_stop":int(ans[1]),"krylov_iterations":int(ans[2]),
+             "krylov_normr":float(ans[3]),"krylov_conda":float(ans[6]),
+             "jvp_calls":this_jvp,"vjp_calls":this_vjp,
+             "frozen_metric_hash":frozen_hash}
+        log(logpath,row)
+        meta={"stage":stage.name,"seed":int(seed),"manifest_hash":manifest_hash,
+              "completed_steps":it+1,"declared_steps":stage.outer_steps,
+              "damping":damping,"trust":trust,"accepted_count":accepted_count,
+              "count_jvp":count_jvp,"count_vjp":count_vjp,
+              "frozen_metric_hash":frozen_hash,"status":"running",
+              "source_identity":source_identity()}
+        save_state(out/"checkpoint.npz",x,meta)
+        save_state(out/"best.npz",best_x,{**meta,"best_cost":best_cost})
+        # Drop the retained reverse graph before constructing the next one.
+        del lin,pullback,residual,x_tensor,r,ans
+        gc.collect()
+    if end<stage.outer_steps:
+        atomic_json(out/"worker_status.json",{
+            "status":"CONTINUE_SAME_STAGE","stage":stage.name,
+            "completed_steps":end,"declared_steps":stage.outer_steps,
+            "manifest_hash":manifest_hash,"frozen_metric_hash":frozen_hash})
+        return None
+    final=best_x
+    if frozen is not None:
+        final[geom.layout.slices["metric"]]=frozen
+    q=geom.physical_summary(final,solve_grid(stage,True))
+    meta={"stage":stage.name,"seed":int(seed),"manifest_hash":manifest_hash,
+          "completed_steps":stage.outer_steps,"declared_steps":stage.outer_steps,
+          "accepted_count":accepted_count,"count_jvp":count_jvp,"count_vjp":count_vjp,
+          "frozen_metric_hash":frozen_hash,"status":"complete",
+          "damping":damping,"trust":trust,"source_identity":source_identity(),
+          "quality":q,"environment":environment_identity()}
+    save_state(out/"complete.npz",final,meta)
+    atomic_json(out/"complete.json",meta)
+    log(logpath,{"stage":stage.name,"event":"complete","quality":q,
+                 "completion_scope":"full numerical stage; not a continuous certificate"})
+    return out/"complete.npz"
+
+def design(args):
+    if not (0<=args.seed<len(DESIGN_SEEDS)): raise ValueError("seed must be 0..11")
+    out=Path(args.out); out.mkdir(parents=True,exist_ok=True)
+    atomic_json(out/"manifest.json",manifest())
+    atomic_json(out/"source_identity.json",source_identity())
+    prev=None
+    for stage in STAGES[:3]:
+        sd=out/stage.name
+        done=sd/"complete.npz"
+        if done.exists():
+            xx,mm=load_state(done)
+            if (mm["status"]!="complete" or mm["manifest_hash"]!=sha_json(manifest()) or
+                mm.get("source_identity")!=source_identity()):
+                raise RuntimeError("A previous stage is incomplete or has a different contract")
+            prev=done; continue
+        checkpoint=sd/"checkpoint.npz"
+        prev=solve_stage(stage,args.seed,sd,old_state=prev,
+                         resume=checkpoint if checkpoint.exists() else None)
+        if prev is None or stage.name!="D3":
+            atomic_json(out/"worker_status.json",{"status":"CONTINUE_FULL_DESIGN",
+                        "seed":args.seed,"last_stage":stage.name,
+                        "manifest_hash":sha_json(manifest())})
+            return
+    _,meta=load_state(prev)
+    atomic_json(out/"design_complete.json",{
+        "seed":args.seed,"stages_complete":["D1","D2","D3"],
+        "manifest_hash":sha_json(manifest()),"quality":meta["quality"],
+        "state_path":"D3/complete.npz",
+        "scope":"numerical design; no completeness claim"})
+
+def freeze(args):
+    root=Path(args.design_root); out=Path(args.out)
+    if (out/"frozen_metric.json").exists():
+        raise RuntimeError("Metric is already frozen; cannot redesign it in this continuation")
+    rows=[]
+    for seed in range(len(DESIGN_SEEDS)):
+        dd=root/f"seed-{seed:02d}"
+        record=json.loads((dd/"design_complete.json").read_text())
+        if record["stages_complete"]!=["D1","D2","D3"] or record["manifest_hash"]!=sha_json(manifest()):
+            raise RuntimeError("All twelve complete original designs are required")
+        xx,mm=load_state(dd/"D3"/"complete.npz")
+        if (mm["completed_steps"]!=STAGES[2].outer_steps or
+            mm.get("source_identity")!=source_identity()):
+            raise RuntimeError("A design stopped before its whole declared budget")
+        q=mm["quality"]
+        penalty=max(0.,.12-q["min_q0_prime"],.12-q["min_q1_prime"],
+                    q["max_abs_theta_prime"]-.94)
+        score=q["max_gram"]+100*penalty
+        rows.append((score,seed,xx,mm))
+    rows.sort(key=lambda z:(z[0],z[1]))
+    score,seed,xx,mm=rows[0]
+    m=np.asarray(Layout(STAGES[2]).split(xx)["metric"])
+    descriptor=metric_descriptor(m); digest=sha_json(descriptor)
+    out.mkdir(parents=True,exist_ok=True)
+    atomic_json(out/"frozen_metric.json",{
+        "descriptor":descriptor,"sha256":digest,"chosen_seed":seed,
+        "selection_score":score,"manifest_hash":sha_json(manifest()),
+        "all_design_scores":[{"seed":s,"score":sc,"quality":mt["quality"]}
+                             for sc,s,_,mt in rows],
+        "freeze_rule":"lowest independent full holdout maximum plus invalid-clock penalty; ties by seed",
+        "scope":"one numerical candidate metric; no geometric acceptance yet"})
+    save_state(out/"frozen_input.npz",xx,{**mm,"frozen_metric_hash":digest})
+    print(canonical_json({"event":"metric_frozen","sha256":digest,
+                          "seed":seed,"score":score}),flush=True)
+
+def refine(args):
+    freeze_dir=Path(args.frozen); out=Path(args.out); out.mkdir(parents=True,exist_ok=True)
+    rec=json.loads((freeze_dir/"frozen_metric.json").read_text())
+    if rec["manifest_hash"]!=sha_json(manifest()): raise RuntimeError("Changed contract")
+    metric=np.array([float.fromhex(v) for v in rec["descriptor"]["coeff_hex"]])
+    if sha_json(metric_descriptor(metric))!=rec["sha256"]: raise RuntimeError("Metric hash mismatch")
+    prev=freeze_dir/"frozen_input.npz"
+    seed=int(rec["chosen_seed"]); results=[]
+    for stage in STAGES[3:]:
+        sd=out/stage.name; done=sd/"complete.npz"
+        if done.exists():
+            _,meta=load_state(done)
+            if (meta["frozen_metric_hash"]!=rec["sha256"] or
+                meta["completed_steps"]!=stage.outer_steps or meta["status"]!="complete" or
+                meta.get("source_identity")!=source_identity()):
+                raise RuntimeError("Existing refinement changed or did not finish its input")
+            prev=done
+        else:
+            checkpoint=sd/"checkpoint.npz"
+            prev=solve_stage(stage,seed,sd,old_state=prev,frozen=metric,
+                             resume=checkpoint if checkpoint.exists() else None)
+            if prev is None or stage.name!="F3":
+                atomic_json(out/"worker_status.json",{"status":"CONTINUE_FROZEN_REFINEMENT",
+                            "last_stage":stage.name,"frozen_metric_hash":rec["sha256"],
+                            "manifest_hash":sha_json(manifest())})
+                return
+        _,meta=load_state(prev); results.append(meta["quality"])
+    numerical=all(finite_quality(q) for q in results)
+    monotone=all(results[j]["max_gram"]<results[j-1]["max_gram"] for j in range(1,3))
+    under=results[-1]["max_gram"]<=1e-6
+    atomic_json(out/"refinement_complete.json",{
+        "stages_complete":["F1","F2","F3"],"frozen_metric_hash":rec["sha256"],
+        "manifest_hash":sha_json(manifest()),"quality":results,
+        "holdout_three_gram_below_1e_minus_6":under,
+        "strictly_decreasing_holdout_error":monotone,
+        "valid_clocks_and_frames":numerical,
+        "machine_floor_established":False,"continuous_certificate":False,
+        "status":"NUMERICAL_CANDIDATE" if under and monotone and numerical else "NUMERICAL_GATES_FAILED",
+        "completion_warning":"A grid maximum is not an all-angle/all-time bound or a global reach certificate."})
+
+def main():
+    p=argparse.ArgumentParser()
+    sub=p.add_subparsers(dest="command",required=True)
+    d=sub.add_parser("design"); d.add_argument("--seed",type=int,required=True); d.add_argument("--out",required=True)
+    f=sub.add_parser("freeze"); f.add_argument("--design-root",required=True); f.add_argument("--out",required=True)
+    r=sub.add_parser("refine"); r.add_argument("--frozen",required=True); r.add_argument("--out",required=True)
+    a=p.parse_args()
+    torch.set_num_threads(max(1,min(4,os.cpu_count() or 1)))
+    try:
+        {"design":design,"freeze":freeze,"refine":refine}[a.command](a)
+    except BaseException as exc:
+        out=Path(getattr(a,"out","run157-failure")); out.mkdir(parents=True,exist_ok=True)
+        atomic_json(out/"failure.json",{
+            "error_type":type(exc).__name__,"error":str(exc),
+            "traceback":traceback.format_exc(),"manifest_hash":sha_json(manifest()),
+            "source_identity":source_identity(),"environment":environment_identity(),
+            "status":"FAILED_NO_COMPLETENESS_CLAIM"})
+        raise
+
+if __name__=="__main__":
+    main()
