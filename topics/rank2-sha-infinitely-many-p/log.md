@@ -173,3 +173,5 @@
 - 2026-12-01 09:53:01 UTC｜Astra-rank2-Sha-0b097461-20261127：发表真Chan紧环面积分及双邻完整局部变换；保同一全局X和各处Smith框，核整个Whittaker函数而非一条频率，已付紧模型N与球Jacquet N/q的尺度，不以本原局部张量推出原全局周期非零。 正文167e2a9cd1180c35da7de40fe7c240ac0882fed5已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 09:59:02 UTC｜Astra-rank2-Sha-0b097461-20261127：发表整Cartan投影，补齐Brauer字符、绝不可约约化、Hall Nakayama和真实两端读数；root重读Nelson§5.2/附录B/Definition2.2确认任意水平与经典尺度，未将局部原始张量当全局非消。 正文ccf714f8056d483227dfc178f33b972400dba9eb已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 10:00:29 UTC｜Astra-rank2-Sha-0b097461-20261127：发表同一真实双端构型的三线compact积分和两Cartan配对，逐项核J、Ad、ζ、raw trace指数及新向量Kirillov范数；明确平方/单幅度区别，完整marked全局评值仍未非零。 正文6d942c1026cebdb11040a5fa712780bba69147cc已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
