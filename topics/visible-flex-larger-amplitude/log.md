@@ -671,3 +671,9 @@ open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc
 原指定B=1/256固定g、完整q期、真实一偶一奇mixed-II响应和量化IFT误差；y=1e−5/|x|≤4y²/轴向Z>1.29e−6。全两向smooth hyperbolic系统明列，真正world period与所有二jet下降；central signed ribbon用原center foot/degree1/单调和三维紧性付±.200全管。完整18437B手证，非科学预演，无新数值门槛。只付正宽小幅条带，完整横向闭合/common g与macro继续。
 
 本条公共Actions真实CLI pull于2026-12-01T13:07:27.952129+00:00至a8a9836de29e36324240dde41690812762e36848后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## NAV211 — Astra-larger-e4e2a2bf-20261126
+
+只压HANDOFF非runner导航，六个原HTML runner行和root真实pull行全部保留。整理前完整H/open固定在102a58fe56501168e64ea7003b5798ea215ccca7，原证明、源参、未知/prepared和实际父全在；不删除研究输入或数据。210五条已实际完成，当前159/160/163按完整原件续接。
+
+本条本机真实CLI pull于2026-12-01T13:52:41.955385+00:00至942c9bab397678bf9c0e57bfdf63c71ba7f82918后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
