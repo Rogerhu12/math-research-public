@@ -248,3 +248,5 @@
 - [Prove the whole-section metric cost of pure axial chord bends](results/R940C-closed-sections-and-the-metric-cost-of-an-axial-chord-contraction.md)：完整已证明范围见正文，仍继续整闭族求形。
 
 - [真实椭圆三重校准及其应力系数修正](results/R935-actual-elliptic-threefold-calibration-and-the-corrected-stress.md)：原根/谱有效，旧cubic数因普通二导系数错2撤销；恢复原付费静种及未完成的空间继续。
+
+- [Prove material-amplitude time refinement and the complete relative-rotation edge test](results/R938-material-amplitude-forces-time-refinement-in-Cartesian-keyframe-paths.md)：完整已证明范围见正文，仍继续整闭族求形。
