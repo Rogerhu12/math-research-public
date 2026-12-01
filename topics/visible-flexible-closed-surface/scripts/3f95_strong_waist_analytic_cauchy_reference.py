@@ -24,7 +24,7 @@ def load(name):
 
 A=load('3f95_strong_waist_safeguarded_inner_return')
 D,R,C,S=A.D,A.R,A.C,A.S
-inspect=load('3f95_strong_waist_inner_cauchy_refine').inspect
+
 
 
 def revolution(u,r,z,rp,zp,rpp,zpp):
@@ -42,6 +42,7 @@ class Reference:
     def __init__(self,old):
         self.old=old
         self.e=old.e
+        self.original=old.original
     def six(self,j,x,u,h=0.):
         x,u=np.asarray(x),np.asarray(u)
         if j not in (2,3):
@@ -141,6 +142,37 @@ def load_family(exterior,opening,field,cut=.82,flip=True):
     return Family(Parent(R.load_family(exterior,opening)),field,float(cut),flip)
 
 
+def inspect(fam,grid):
+    nr,na,nt=grid
+    u=2*np.pi*(np.arange(na)+.371)/na
+    v=np.unique(np.r_[0.,.045,.15,fam.cut,fam.cut*(np.arange(nr)+.447)/nr])
+    v=v[v<=fam.cut]
+    bounds=np.zeros(4)
+    where=[None]*4
+    for h in np.linspace(0,np.pi/3,nt):
+        for j in (2,3):
+            x=v if j==2 else 1-v
+            _,V,U,A0,B0,D0=fam.six(j,x,u,h)
+            g=fam.original.geometry(j,x,u)[0]
+            J=np.stack((V,U),axis=-2)
+            metric=J@J.swapaxes(-1,-2)
+            iv=np.linalg.inv(np.linalg.cholesky(g))
+            residual=iv@metric@iv.swapaxes(-1,-2)-np.eye(2)
+            n=np.cross(V,U)
+            n/=np.linalg.norm(n,axis=-1)[...,None]
+            II=np.stack([np.sum(q*n,axis=-1) for q in (A0,B0,B0,D0)],axis=-1).reshape(g.shape)
+            iv=np.linalg.inv(np.linalg.cholesky(metric))
+            k=np.max(abs(np.linalg.eigvalsh(iv@II@iv.swapaxes(-1,-2))),axis=-1)
+            fields=(np.max(abs(np.linalg.eigvalsh(residual)),axis=-1),k,
+                    abs(residual[...,0,0]), abs(residual[...,1,1]))
+            for i,q in enumerate(fields):
+                idx=np.unravel_index(q.argmax(),q.shape)
+                if q[idx]>bounds[i]:
+                    bounds[i]=q[idx]
+                    where[i]=[j,float(v[idx[0]]),float(u[idx[1]]),float(h)]
+    return dict(grid=grid,gram_K_E_G=bounds.tolist(),where=where)
+
+
 def run(opts):
     p=Parent(R.load_family(opts.exterior,opts.opening))
     opts.out.mkdir(parents=True,exist_ok=True)
@@ -151,7 +183,6 @@ def run(opts):
         f=Family(p,path,opts.cut,opts.reflect)
         for grid in ((94,281,25),(111,349,29)):
             score=inspect(f,grid)
-            score.pop('at_exact_time_nodes')
             print(json.dumps(dict(stage='analytic-reference-Cauchy-wings',physical=f.physical,
                   reference=p.physical,archive=C.sha(path),cut=f.cut,end=opts.end,
                   reflected=f.flip,level=level,**score)),flush=True)
