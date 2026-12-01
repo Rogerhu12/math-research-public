@@ -1,0 +1,32 @@
+{
+  "number": 4164,
+  "message": "ISP 4164: true whole odd-factor finite 228 core and monic cubic",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-whole-Psi-finite228-4164-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-whole-Psi-finite228-4164-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4164全等边Ψ真两minor/七列Rm≤76及首一y3给纯基≤228，κ±外两二次初始≤912；原厚度/全部余源仍保，未排空。4163唯一2+2真P16合32×9；4161unit211真rest六N/三一次三二次续。成功不重播，失败全冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：普通ISP未完成。single5/4+1已闭；一般3+2、3+1+1、2+2+1、2+1+1+1及1⁵继续。全部旧结论/准确原源/乘子/条件单位/数值与冻结身份保[本次压缩前完整open](notes/2026-12-01-open-before-unit311-whole-Psi-finite228-4164-8542.md)及其归档链；省略不关闭，不重做已登记结论。**3+2：** u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面已闭，原Δ入I；条件x/y/B/R2等单位不迁全图。4070完整χ3及QN/QB/QE只给相对45环境，Hnorm/Hmean非恒零不付独立性。4075唯一run46452388423实际120.108132614s/−14、RSS340012，15NUM/DEN与45列已返；Hermite行/酉模返还0，δ/(S Vbar)^δ/成员/纯x/原普通尾全冻，[4076冻结边界](notes/2026-11-30-general-full45-FIRST-return-and-freeze-8542.md)不得换算法/同义输入/资源重开。**一般unit311：** 始终τ=(a,0,κ;b,c)，a可零，e75全15原P/N/mean/完整D及真实K/germ/高源保。4116成功全9η因子18曲率使4117闭u=v0；4134成功整C40/φ5φ35与全原重数使4136闭整个u0，真实B/C交换闭v0，故一般311的u/v各已付。只有等边图已付m/n/g=3m−1/h=2m−1/e=m−1/p，其它单边F/w等单位不迁一般图。4116/4128/4134成功FIRST永不重播，旧4119–4132单边必要曲线/132,120界不再作为开放计算目标；准确源/运行/全部费用保完整归档。**整个等基边u=v：** 4144全六低源普通等价五恢复差与Ψδ，Ψ=gell(c−b)−2e²(B−C)、δ=w−r；δn²/νE0/2、trace/D/所有随动及κv费用全保。4149已在整个等边付ell/Λ/L，只此范围。4145/46的7m−2/m+1/χ等原δ0条件单位不迁剩余图。4153唯一full16/free4 FIRST注册main22e6092e8d60a5e843cc7f33b95e5e4a2c10978a，run46539417912/job142273876275/attempt1，0.314218108s/0/RSS45340，18stage全部返回无尾；Pmath=−2953216(m−1/2)^4(m−2/7)m7φ13，前三支持保原幂、整φ13全64列及actual15/κ base和510node15rule均成。该成功源永久不重播，[完整metadata回执](notes/2026-11-30-unit311-delta-zero-finite-m-full64-FIRST-complete-return-8542-metadata.json)与4154完整原恢复/有限差商证书已普通闭整个δ0：1=SI+δr，因此δ/D=κδ²在整个等边付款且Ψ=rRΨ+ΨSI∈Ieq。当前4150九条Ai+D Bi已适用整个等边，κ不设1、不选δ平方根，所有真实K/位置/高源继续。**4156/4159保留范围：** η=(c−b)/n=0原普通面已由全P2/N2及三二次伴随给非零Cη(m)≤14，QE旧unit头和首一y²使纯Artin核≤28，再κ±/δ²恢复初始≤56；这只是η0面有限必要核，其空性仍开。4159仅闭两个simple原mean的D头HB=w0(w0−2ν0)、HC=r0(r0−2ν0)共同零：完整θ²−1与η/L带误差恢复、真实PC/EC给E5/P8模5全短除/13列伴随ordinary1，真实BC/δ交换和产品拼合保全nil；只给两头开图cover，任一单头不全局反，整Ψ未空。**4162全Ψ原D/ξ恢复：** 完整P2头−3en(1−η²)/8旧付，D=D0(1+ξ)+Z，ξ=η²/(1−η²)，D0由4154和原P2付款。E2/N2/加权mean同ξ三一次，其头在纯QQ[m,L,(mgheLD0)^−1]有字面Bezout1（E4/W6四短除/固定10列伴随）；ξ*=−ΣuiRi0及1+ξ*普通付款，三minor与星R双向。全八余源五偶三奇保所有D/raw误差；初始η²=ξ/(1+ξ)、δ²=D0(1+ξ)/κ自由4，交理想准确保ξOi，ξ0拉回η²0而非η0普通商。剩余真实奇ηOi、高源/K/位置/尺度全保。**新增4164全等边真正有限核心：** [两原minor、首一三次与保厚228核心](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-two-polynomial-compatibilities-monic-cubic-and-finite-two-hundred-twenty-eight-core.md)从4162真六系数给Fcal=U Wsharp−m³P Esharp、Gcal=4U Nsharp−m³h²dy J Esharp；P/Q/J在此只是定义，不能迁η0方程。Nsharp=mdy h²(m−3)+h sy(eg+m²dy)，原N1只以q AE1改写，未刊e5b4/fb490漏项及旧204链停用。全minor原比例和Z费返回P2/E2/N2/EB/EC；Fcal/Gcal的3/4头为旧unit乘t=5m−2及Θ=7m²−14m+4，25Θ−(7t−42)t=−12给首一y4。固定原七列伴随给非零Rm≤76，m2完整216/2592和mod7三短除证非零；同七列在m2/5真F降2仍可逆，全表/两短除证明r0=Rm(2/5)≠0。字面qR=(Rm−r0)/t给ordinary t逆及qy3=(Rm y³−qR F0)/r0真首一3。先Artin m≤76，再y初始free3≤228，才对dy/sy/1+ξ*纯支持局部化并加全部基相容；再原κ±和η/δ两首一2仅得≤912生成元。全重数/nil保，不算物理位置/额外κ依赖开部或总轨道，不宣等边排空。0执行、无新FIRST；下一仅从真实全部余源继续。一般u≠v且u/v非零和其它分拆仍开放，所有旧冻结尾仍按完整快照有效。"
+    ]
+  ],
+  "indexEntry": "- **311整个等基边Ψ图／两真minor、原七列与保厚228核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-two-polynomial-compatibilities-monic-cubic-and-finite-two-hundred-twenty-eight-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-two-polynomial-compatibilities-monic-cubic-and-finite-two-hundred-twenty-eight-core.md)。由真N1完整系数修复后的两原多项式，首一y4/非零Rm≤76及整5m−2付款给首一y3；纯Artin支持后核心≤228，再κ±及η/δ首一恢复初始≤912生成。保所有原厚度及物理边界，不称等边空。",
+  "logLines": [
+    "4164 canonicalb475de4971e3ca0d60f825dbe65366670c724656，19741B/653换行，SHA25604dfae71ade8f895695d06123e1ae52e339b0833846bc22be4557a287fb8d343。root/geometry各全文手审，geometry另全文直接primary0e05；0程序/import/AST/pilot、无新FIRST。未刊e5b4/fb490的N1漏项及204旧链已明确停用，4162不受影响。",
+    "从真AE1/AN1分别重导三常数/三ξ头、J全三系数、正确Nsharp两式、两个minor比例及各Z费用；P/Q/J只定义不迁η0源。P/Q头完整展开、F/G头及25Θ−(7t−42)t=−12首一4两人核合；m2全表乘出216f3/2592g4并核三mod7短除。m2恰消漏项，故未用此见证替一般式审查。",
+    "m2/5全部原值到真Nsharp/F/G完整mod7表与两短除双人逐项核合；F降2但原7列仍以G|A及degA≤3<4单射，r0非零。原伴随Rm≤76、全qR差商/t普通付款/无t逆的字面首一y3及纯Artin先后次序核准。228/912仅明列Gram/trace核心/QQ[κ±]生成界，η/ξ不倒、全部nil/K/位置/未知源不丢。",
+    "4163实际push76c99de76980bcf2ac9868a0f03b70ccb2f098dd于00:54:57.273820，真pull/read386c567c82fdad80b6047a980c7b277b4710e6d2于00:54:52.864795，两README无差异。本次全存此前open并压缩rankH5旧状态，完整冻结/成功身份与费用由归档链保；未列不关闭。私库exec00:52仍无环境、API不冒pull，缺口如H。仅新全Ψ剩余原相容的下一输入做纯设计，未登记/执行。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-two-polynomial-compatibilities-monic-cubic-and-finite-two-hundred-twenty-eight-core.md",
+      "blob": "b475de4971e3ca0d60f825dbe65366670c724656",
+      "sha256": "04dfae71ade8f895695d06123e1ae52e339b0833846bc22be4557a287fb8d343"
+    }
+  ]
+}

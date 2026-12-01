@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **311整个等基边Ψ图／两真minor、原七列与保厚228核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-two-polynomial-compatibilities-monic-cubic-and-finite-two-hundred-twenty-eight-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-two-polynomial-compatibilities-monic-cubic-and-finite-two-hundred-twenty-eight-core.md)。由真N1完整系数修复后的两原多项式，首一y4/非零Rm≤76及整5m−2付款给首一y3；纯Artin支持后核心≤228，再κ±及η/δ首一恢复初始≤912生成。保所有原厚度及物理边界，不称等边空。
+
 - **四邻唯一2+2总和二面／真P16与同九元三十二行模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-P-sixteen-and-shared-nine-coordinate-thirty-two-row-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-P-sixteen-and-shared-nine-coordinate-thirty-two-row-model.md)。用真实五列共同平移对偶及旧g，把完整十六P系数接到原H/四mean的同九c；全部独立定义、raw m、尺度和普通正反费用明列，不扩一般四权，不称新秩或空。
 
 - **311整个等基边Ψ图／全P2恢复D与纯基ξ消去** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-global-D-recovery-three-linear-xi-sources-and-pure-base-elimination.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-whole-odd-factor-global-D-recovery-three-linear-xi-sources-and-pure-base-elimination.md)。三个真正ξ线性原源的头在纯(m,L)环有显式普通Bezout1；完整八源五偶三奇与自由四次初始环境的准确交理想保ξOi及所有nil，不宣二参有限或空。
