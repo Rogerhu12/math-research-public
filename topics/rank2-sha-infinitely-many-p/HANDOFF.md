@@ -48,8 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-weight-fourier-derivative-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-fixed-weight-fourier-derivative](results/R1082-fixed-weight-primitive-gaussian-ray-forms-recover-the-weight-zero-derivative-at-every-finite-precision.md)：J=c_pH的c_p在整个disk固定unit；可取k=1，H(ζ−1)为真fixed-weight2/level32p^(a+1) marked primitive CM值。原导数由无群阶损失的有限Fourier和模p^b恢复；已知高层值非零不等于首矩非零。 正文8c2e3132785d31a8f126f61bfe0ff3ee5f30320c；执行端不可用期间依根8/17以Contents小文本发表。
+[split-marked-determinant-one-kernel](results/R1082-a-nonzero-coefficient-in-the-determinant-one-kernel-of-the-two-marked-split-cm-packets.md)：E219全标det1 kernel有真coefficient c_q(U*) unit：全格恰三signed maps，109独立Kummer调二次首项−2Σsign。完整holprojection任深高权无限非零；原Gaussian权零值还需额外比较。 正文b18e17519049b244b87ad29750e8722e201b9a6a；执行端不可用期间依根8/17以Contents小文本发表。
