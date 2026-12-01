@@ -1,0 +1,142 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r938-a-common-necessary-scale-for-all-free-initial-realizations-of-the-fixed-metric",
+      "message": "R938: obtain a necessary diameter and reach scale for every allowed free initial realization",
+      "map": {
+        "results/R938-a-material-curvature-patch-of-one-sixty-fourth-of-the-required-reach.md": "82588e8f55f18f6231b835449135cdb51667f5f5"
+      },
+      "title": "固定g全部自由初形的共同必要直径及reach尺度",
+      "open": "- [自由初形共同尺度](results/R938-a-material-curvature-patch-of-one-sixty-fourth-of-the-required-reach.md)：引用旧精确tube式，不重证；若同g严格总面积下A_*，reach≥.1D及η≤η0则D≥√[(1−η0)A_*/(107π/75)]，各时reach有共同τ_*下，可接正/负曲率窗。实际h0尚无该面积严下/整K窗，未宣布排除。",
+      "log": "根完整读旧5a0df01ec1db118dddde5eb4cf6dccad52633c1b，发现tube/等径精确式已登记，故新段仅引用并代r=cD，不重做旧论。新canonical82588e8保原15b3全文，terminal_bvp_cont唯一完整独核新段通过。Cc=π[1/(12c)+1/2+c−2c²/3]，c=.1恰107π/75；两个相对特征值下(1−η0)给二维面积下同因子，而非平方因子。结合严格Area_g下得整个自由初端类的必要D下与各时τ_*，可用于原窗排除，无须当前D上当必要半径。\n\n末段Stokes给各不交真材料盘的|½∮X×dX|≤Area_g(P)及可求和的实际输入途径；必须真闭边界有向积分，不把finite cubature/顶点多边形当严界。根及terminal都明确strong h0现有K点/面积observer不足以宣布此类排除，待真正全材料有向计算。"
+    },
+    {
+      "key": "r940b-five-sources-repairing-both-true-projective-legs-and-refining-the-whole-initial-diameter",
+      "message": "R940B: change both actual projective legs with local spatial jets and a refined whole initial diameter",
+      "map": {
+        "scripts/r940b_refine_the_complete_initial_diameter_of_the_two_moving_projective_ends.py": {
+          "blob": "fedf9ba6c1a4de23363ac31bd21d2a2446871619",
+          "bytes": 3613
+        },
+        "scripts/r940b_restore_reference_tangent_and_curvature_in_spatial_neighborhoods_of_both_projective_legs.py": {
+          "blob": "91989a7297b20a52365a255fd6cd5579a8bf14c8",
+          "bytes": 6358
+        },
+        "scripts/r940b_solve_both_returned_projective_legs_with_actual_contact_neighborhoods_and_a_refined_initial_diameter.py": {
+          "blob": "7726b066d542ac7589494a0aec3267474120c312",
+          "bytes": 12839
+        },
+        "computations/run-r940b-local-physical-reference-jets-on-both-projective-legs.json": {
+          "blob": "5eab81616b5d9268243b77be8ec1f20d9cb2b795",
+          "bytes": 1435
+        },
+        ".github/workflows/visible-r940b-local-physical-reference-jets-on-both-projective-legs.yml": {
+          "blob": "30fee84bf66b6bdbef6512fef3b64fe823edb3ea",
+          "bytes": 3505
+        }
+      },
+      "title": "H89双真腿局部位置二迹与同体整D有向细分",
+      "open": "- H89真0后五源5ef903：同684标/152旧控接官15525691409，真Gram/κ/双接触处加独立XYZ/切架/二型位移；全初D只细分仍可取径胞对。两个宽度各从同0增量，真实步与仅D包细化分计；同实际两端重做两手性/整像界。",
+      "log": "terminal_bvp_cont唯一完整核5源及Shell/Endpoint/Davenport/球面导基，无阻断；根核cfg5eab8161与WF30fee84b，5真实归档、实际双腿732077759664ns、旧七支2745663715883与word836479137100独立恢复，原固定g889aa8ff不换。新局部窗(1−|n−c|²/r²)_+^4在真六迹与有向位置包同式，原152列与新增两腿/两端三种真空间场共同求步。\n\n整D覆盖两极/接缝全部a≤b材料胞对，子上界与父取min、整数外取界；只在有向已知端对下界以上保候选，预算尾取全部heap最大，只有初端没改才可再与旧D上取min。O3双手性与新终弦全像证明各对同实体，两个radius自0增量独立开始，D细化不得计作物理接受。"
+    },
+    {
+      "key": "r938-four-sources-for-full-spatial-fourier-shears-after-the-nine-rolling-matrix-updates",
+      "message": "R938: fit complete transverse Fourier shears to the actual nine-update rolling sphere",
+      "map": {
+        "scripts/r938_transverse_physical_fourier_shears_and_their_two_entire_short_chord_moments.py": "e498e0a507c3bbbba0a5a11632a8d6e3da062964",
+        "scripts/r938_joint_spatial_fourier_shears_of_the_nine_matrix_rolling_surface_at_its_measured_peaks.py": "e62f65a4c7f5bb102b903ca67f2c96552139fad8",
+        "computations/request-r938-nine-matrix-rolling-surface-with-fitted-transverse-fourier-shears-20261201.json": "5fb5cd1108a15b6e9fd382a1cb2612c425891d77",
+        ".github/workflows/visible-r938-nine-matrix-rolling-sphere-with-spatial-fourier-shears.yml": "beee58225ebd916e5a740ca6c5fad65394dd8550"
+      },
+      "title": "滚动真9之后32列全空间显逆横剪与两GL近弦",
+      "open": "- 滚动真9后四源64c443：官15527695059与原g/τ=.06/网时直接恢复，16频×cos/sin真32空间列合求；全空间横剪显逆，两GL4/8的Φ1/Φ2各自解析运输近弦正反量。初固定，末真位移Σ|c|扣当前两幅；实际每步全网同场回读。",
+      "log": "fixed_metric_cont唯一完整核4件及dyadic_frame/temporal/旧短矩/真9恢复接口，通过；根核cfg5fb5cd11/WFbeee5822绑定官15527695059/91780B/16ef8f3e、9/159/28/8峰变及2112901398682ns，十一归档原费分离。原observer构造与真9逐字相同，保其原材料网和物理时标。\n\n16整数频对×sin/cos 32全环境系数，二阶(iκ·H−(κ·T_i)(κ·T_j))E与完整六迹；dyadic frame精确正交、n⊥κ，纵向投影不改，故任幅有显式逆。Φ1=expm1(z)/z与Φ2=(Φ1−1)/z的零点可去，前后权Φ2/Φ1−Φ2在原GL4/8各自保持，两序dN/分母导同实体。固定F0/g、phase1真末改动全域Σ|c|扣严双幅；有限观测不升级连续全reach。"
+    },
+    {
+      "key": "r940b1-the-actual-zero-update-two-sheet-return-and-its-independent-physical-fields",
+      "message": "R940B1: record the actual two-sheet return and keep the distinct physical candidates separate",
+      "map": {
+        "notes/2026-12-01-r940b1-two-reflected-material-sheets-on-the-returned-covariance-positions.md": "d350cdc9ba0e0eea9a12f7116d9ac1dbdf7d3b4c"
+      },
+      "hLabel": "B1协方差真1",
+      "h": "[B1双sheet真0](notes/2026-12-01-r940b1-two-reflected-material-sheets-on-the-returned-covariance-positions.md) 46704328375/15526014492，新5622338765598ns，0新保原真1。η.044667/κτ1.342002；b0_q0三门略降但旧低幅微降被拒。独立宽材.657959×sampleD却η1167/κ6.46e7，静种η.001227仍κ1.27777；全像未证。原q/费保notes，后继自由pole与XYZ继续，低幅未达标不作冻结目标。",
+      "title": "B1两反射材料sheet真实零更新及五个不同空间试",
+      "open": "- [B1双sheet真0](notes/2026-12-01-r940b1-two-reflected-material-sheets-on-the-returned-covariance-positions.md)：新5622338765598ns，保原真1。b0_q0三门都微降却旧低材/sampleD .025842→.025839被拒；独立宽.657959却η1167/κ6.46e7，另一.283276也不合格。各实体独立存，没全像严隙。",
+      "log": "根全文核d350cdc9及实际run46704328375/job142846143528 19:06:56终JSON，head60356c832385850ae0696e48655ba058385a5550；官15526014492/648669B/SHA256 d46e420be76b1101badba8bddc36a835eb9c94a37634e20487c533d874667214。新5622338765598ns，0新物理，原46689141948真1继续保留。\n\n收到实体η.04466713953888379/κ1.3420022235108657/球5.159771070672077e−6/材sample比.025842074189838284。b0_q0三门均微降，材比.025838719061302248触原低幅保持；b1_q0η.0012269040759891325但κ1.277771871310825且材3.84887e−5。独立b1_q1材.657958873623451却η1167.0273448064227/κ64630354.84522047/球1.0501366171852289；b2_q0材.2832758256139046、η5.62671/κ1.63971。全分母均sampleD，不拼各试优点、未证独立全像隙。"
+    },
+    {
+      "key": "r940b1-five-sources-moving-the-true-pole-geometry-with-full-cartesian-refitting",
+      "message": "R940B1: move the material pole geometry and fit the full returned physical positions jointly",
+      "map": {
+        "scripts/r940b_material_level_curves_and_positive_separated_time_poles_on_the_whole_sphere.py": {
+          "blob": "d3b13df4aff78a911be8b4edebf23b4c801794b1",
+          "bytes": 3777
+        },
+        "scripts/r940b_fit_the_complete_space_time_position_while_its_material_pole_intervals_and_level_curves_move.py": {
+          "blob": "17efa045cf788d43fd2f76eb8b70939a4b250621",
+          "bytes": 4428
+        },
+        "scripts/r940b_restore_the_returned_coupled_sheet_positions_for_the_moving_level_curve_solver.py": {
+          "blob": "db60f7dca9ae7bb41517827e4c17b5618c4c765a",
+          "bytes": 3567
+        },
+        "scripts/r940b_continue_both_measured_spatial_positions_with_moving_pole_geometry_and_cartesian_refitting.py": {
+          "blob": "9a325cf92946e9606536405a82f28b49633a9bd2",
+          "bytes": 13391
+        },
+        ".github/workflows/visible-r940b-variable-pole-geometry-on-the-returned-complete-reflected-sheets.yml": {
+          "blob": "8813893b139bf5a345643fa2ab2567d8d060d528",
+          "bytes": 11071
+        }
+      },
+      "title": "B1真0后自由pole全XYZ及已达幅度的守门",
+      "open": "- B1五源5f100c接真0官15526014492：独立材料轴/非平面level、严格分离pole区间和252 XYZ真实变量消元导，整原几何继续。未达.3的旧低幅不冻结，联合merit仍罚幅亏；已达.3才守.3。原F0各网κ/球只从已付summary读出，不重算旧试。",
+      "log": "fixed_metric_cont此前唯一完整核原4源84714c4a，三核心d3b13/17efa/db60逐字未改；根对entry6c704→9a325的唯一实际diff：原material≥min(.3,旧低幅)−1e−9改为旧<.3时不冻结、旧≥.3时新≥.3。原全联合merit幅亏惩罚和η/κ/球真实门未删除。该门是搜索中的有限observer条件，不是用sampleD冒整D合格。\n\n根核最终WF8813893，十一实际档、真父15526014492 d46e420b、argv parent46704328375与原full positions一致；只增在同一已验官summary读取time0各网旧κ/接触字段，不新做科学、不单开job。原旧独立轴非平面|q|<.48与变量消元包括残差项保持，未要求所有初始轴必rank3。"
+    },
+    {
+      "key": "r940b0-four-sources-moving-the-returned-shell-by-volume-preserving-spatial-poses",
+      "message": "R940B0: move both actual pose states with shell rotations, transverse curvature shears and full Cartesian fields",
+      "map": {
+        "scripts/r940b_spatial_rotations_in_round_shells_and_two_curvature_normal_shears_on_the_true_pose_return.py": {
+          "blob": "7c6c181f5c40980dcc03301918ce8b4e216c7d96",
+          "bytes": 6343
+        },
+        "scripts/r940b_fit_the_whole_spatial_flows_at_the_measured_curvature_contact_and_two_material_ends.py": {
+          "blob": "52dc0cb16b25994a824860d319f34b7fcf01d33d",
+          "bytes": 4112
+        },
+        "scripts/r940b_transport_the_true_large_pose_landmarks_and_repair_the_normal_curvature_of_the_retained_shell.py": {
+          "blob": "5280d70081cfed6ab958219440228e5aa3db776d",
+          "bytes": 13565
+        },
+        ".github/workflows/visible-r940b-volume-preserving-spatial-poses-and-curvature-shears.yml": {
+          "blob": "3fc1fc04229a6190ce7fe70eeffdf34317fbe1c4",
+          "bytes": 13790
+        }
+      },
+      "title": "B0两实际位形的球壳旋转、真实法剪与全XYZ",
+      "open": "- B0真齐次0后四源bc09a0接官15525327727，两真实场分别继续，球壳有限旋转/中心两曲率法剪与180 XYZ共同求；真实轴规范a=raw/||raw||、剪切基投至a⊥，全空间流显逆，浮二迹不冒严资格。旧F0门从官summary读，不重复科学。",
+      "log": "terminal_bvp_cont唯一完整核3科学核/原WF与Received/HomogeneousBank/FullWeights/Sample，最终只追加核两处规范和只读F0字段；根对b7da2c→7c6c181实际差与WF3fc1fc最终父档/argv核验。规范二进制参数解释为精确实生成元，轴作真单位化，法剪基作其正交投影；同一真实map的浮位置/二迹负责数值回读，未把有限浮差当连续资格。\n\n两亲场由真齐次0的官15525327727 05569d26/2429134509400ns恢复，十五既存官归档含更早两钟费独立；稳定/大位形分开，全180XYZ与局部刚转、双切向二型法剪合求，完整接触两号/材料两手性按实际测量回读。WF只从已验父summary输出已有time0观察，不额外消耗旧科学。"
+    },
+    {
+      "key": "r938-four-sources-for-finite-spatial-spectral-and-contact-corrections-after-the-four-joined-updates",
+      "message": "R938: correct the four-change joined sphere using finite-step spectral and ordered short-chord supports",
+      "map": {
+        "scripts/r938_finite_step_spectral_and_short_chord_contact_cuts_on_the_joined_helical_and_cubic_motion.py": "6fcbf7d6b689b6098bbcead70db4b31b09513cdc",
+        "scripts/r938_repair_the_four_change_joined_sphere_with_finite_spectral_and_ordered_chord_feedback.py": "4f8fd26edc6e15b7bc2512aad9fa4e9e7fc2fe41",
+        "computations/request-r938-finite-cartesian-supports-on-the-four-change-joined-helical-and-cubic-motion-20261201.json": "1b32444b7193d65d4ce416997a0779b9ab86d275",
+        ".github/workflows/visible-r938-finite-cartesian-steps-on-the-four-change-joined-sphere.yml": "7b8ccd3ce6458e5ce1da8bd9ebf29f5c29cae414"
+      },
+      "title": "拼接真4之后同实体有限步谱与双序近球反馈",
+      "open": "- 拼接真4后四源c38146接官15525609519/fb0996，旧q/β/节点与906面真还原，只追加实XYZ列；上谱真二次支持、双下框与两GL4/8近球两序共同q/β反馈。裁剪后全场重测、新两幅重证、η严格下降，不拿线性提案算物理步。",
+      "log": "finite_angle_ultra唯一完整核四件及Graft/short/906面必要接口通过；根核cfg1b32444b/WF7b8ccd3c的真实父15525609519/241700B/9a1c9e9b、4/22/2144369956488ns、qfb0996与七官档/argv。参数旧q4列保前缀、新峰XYZ补0，五次β/三时间权全部进入真实六迹，目标仍同原g。\n\n有限候选处以上谱真二次上支持、T0两正交切框下Loewner支持及有序法球锥回读；近弦同时运输U/F/B、GL4与GL8各自两序。所有提案裁剪后用完整实际场和新两端严界重验，保完整材料幅与独立全像，η须严格下降。仍没有全材料/全时机器精度结论。"
+    }
+  ]
+}
