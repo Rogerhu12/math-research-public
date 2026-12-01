@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T08:29:06.253330+00:00在公共Actions临时partial sparse clone真实git pull --rebase至4e7c0059efa0e74bd650df195cfd768f4ce2db4f；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T08:38:54.054378+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ceb57eda029912e7dae1c697eca0dad264ade7b8；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -16,9 +16,9 @@ root于2026-12-01T08:29:06.253330+00:00在公共Actions临时partial sparse clon
 
 ## 当前研究
 
-- **Run156/155/154完整历史。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/1eff0d715c7101bd2821a64eab9f6ba4213a654f/topics/visible-flex-larger-amplitude/HANDOFF.md)（9464B；Gitb4191783e569bbc2ff1da220b89806bdffb525fa）逐字保156原完成预算/失败、后来host取消的准确未知范围及155/154全部prepared身份。所有原源参/字/网格/父仍保护；156未达标，不重做已登记结果或编造失败原因。
+- **Run156/155/154及R1217–41完整历史。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/6b2f3208acb406ad65a10b0864b279e39dfa0c90/topics/visible-flex-larger-amplitude/HANDOFF.md)（9662B；Git31fa4f93ced12b9c06dbf2f21c9356acc91c7745）逐字保原完成/失败/未知范围、prepared身份、全部已证/未付责任和pub177–81消费净数。所有原源参/字/网格/父/证明/recipe仍保护；不重做已登记结论。
 
-- **R1217–41与pub177–81完整导航。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/1eff0d715c7101bd2821a64eab9f6ba4213a654f/topics/visible-flex-larger-amplitude/HANDOFF.md)（9464B；Gitb4191783e569bbc2ff1da220b89806bdffb525fa）逐字保各原结果的已付/未付范围、原runner历史及R774/R764/R766已消费净数。全部原证明、源参、recipe/receipt与保护件在原位；非平宏腰、无穷函数返回、小幅闭焊不冒全题完成。
+
 
 
 
@@ -30,7 +30,7 @@ root于2026-12-01T08:29:06.253330+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1242–49完整既有输入。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/d7a7505f170af73623b73f18f221bae5de3cb8e4/topics/visible-flex-larger-amplitude/HANDOFF.md)（9481B；Git635ad499cabcba6901b123cf5a2c1d5876dde24b）逐字保真非圆口负K带、宏spindle厚闭比较、正帽全bank及simple零跨越的准确已付/未付范围；各原证明/源参仍在，任意远bank、共同g补面和全闭tube不由短肩结果替代。
+- **R1242–49。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/6b2f3208acb406ad65a10b0864b279e39dfa0c90/topics/visible-flex-larger-amplitude/HANDOFF.md)（9662B；Git31fa4f93ced12b9c06dbf2f21c9356acc91c7745）逐字保真非圆负K带、宏spindle比较、正帽全bank和simple零跨越；原证明/源参原位。另一整bank、共同g补面与全闭tube仍须真实求出。
 
 
 
@@ -54,7 +54,7 @@ root于2026-12-01T08:29:06.253330+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1250–52及首启/环境完整历史。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/0699c7606e6b94dd77b176fea3715b8171d7a36e/topics/visible-flex-larger-amplitude/HANDOFF.md)（9443B；Gitd7400c62844b1196c1f1bb09ebeacaef13d54984）逐字保全improper rim闭合、spindle影像不变量、固定collar小幅厚闭焊及pub182–83/本地恢复原证；所有证明、原notes与保护件原位。它们未付宏clock的整g返回，不重做或外推。
+- **R1250–52。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/6b2f3208acb406ad65a10b0864b279e39dfa0c90/topics/visible-flex-larger-amplitude/HANDOFF.md)（9662B；Git31fa4f93ced12b9c06dbf2f21c9356acc91c7745）逐字保improper rim闭合、spindle影像不变量、小幅固定collar厚闭焊和环境/首启链；宏clock整g返回未付。
 
 
 
@@ -91,3 +91,5 @@ root于2026-12-01T08:29:06.253330+00:00在公共Actions临时partial sparse clon
 <!--run158-original-report-read--> Run158实际原audit 46603395507已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run158-original-reports-46603395507/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。
 
 <!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 2c39ae12cd9c055f2f8dfe3b5b2bd3189fc6e223
+
+- **R1257。** 双高度族以实际(x,φ)图穿全V临界线，真两翼反射、全2jet和共正宽全相嵌入；独立七变量一阶系统给非共轴真实解析输入。两固定g尚未焊，U第二临界、全闭tube与宏商继续。

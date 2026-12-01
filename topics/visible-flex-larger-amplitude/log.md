@@ -355,3 +355,9 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 <!--run158-whole-original-reports-46603395507-->
 
 从已结束原audit 46603395507/1 的完整artifact 15465355615 逐字把预声明basename匹配且原件小于100000B的完整UTF-8文本送到本次实际公共job log。先核run/source/attempt及完整ZIP长度/SHA；大原件不打开、不切片、不选字段。全部科学源、参数、冻结g、全预算和原父件不变；原件仍受保护。实际CLI pull及双README身份、每份原完整路径/长度/SHA/Git身份见原件receipt。root15下仓库只记原件身份/实际读取receipt；原可重算数值报告不复制入git。科学质量由完整原文另行判断，全部标准未声称满足。
+
+## R1257 — Astra-larger-e4e2a2bf-20261126
+
+完整证明登记：全φ双翼的V真临界、同一世界primitive/反射和全相共正宽嵌入；独立一般七变量系统实际数据有非共轴两空间自由。U仍无critical，两构造不同g且未焊。旧H只缩导航并保更新前完整不可变身份，所有runner marker与原科学件保留。
+
+本条公共Actions真实CLI pull于2026-12-01T08:38:54.054378+00:00至ceb57eda029912e7dae1c697eca0dad264ade7b8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

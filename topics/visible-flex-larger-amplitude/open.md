@@ -81,3 +81,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1256 — 真双高度全坐标的有限混合曲率补片
 
 完整[R1256](results/R1256-two-material-heights-develop-a-finite-embedded-mixed-curvature-wave-patch.md)给一个实际固定1/50双脉冲、全[0,1]²线性特征积分收缩<.022的共同度量。全t∈[π/4,3π/4]位置由精确闭1形式发展，含p=0真垂直切面、全三Cartesian二jet、正负曲率与每相投影单射；真标号II确实随相变。四角平、四边是不可丢的非刚单波出入；下一步必须把这些真实整边接到帽/临界投影图，不能把单图、零period或有限相窗当闭体/宏幅/全reach。此类全局x无临界故不可能直接铺满紧闭M，已在证明中明确；继续真实另一类延拓。
+
+## R1257 — 真临界双翼与独立非共轴输入
+
+[R1257](results/R1257-a-two-height-family-crosses-a-critical-line-and-a-second-design-releases-the-height-directions.md)以明确正面积(x,φ)图付完整V临界线、两侧实际材料、真world反射、共同正宽的全相嵌入及完整二jet；另给一般七未知一阶设计与实际非正交解析数据，两空间方向独立。它们是两个不同固定g，尚未互焊。继续真实U第二临界或不同高度族，并逐相匹配全位置/frame/二jet；不以单critical、局部CK或零period代替闭曲面和全管。

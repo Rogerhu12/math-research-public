@@ -81,3 +81,5 @@
 - [R1255](R1255-a-fourth-order-world-portal-germ-detects-image-change-in-free-cap-words.md)：实际自由帽口外四阶世界法向芽与dyadic列精确扫描付两相嵌入后的δE>0；不依exact g，未付全闭嵌入/厚度/宏位移。
 
 - [R1256](R1256-two-material-heights-develop-a-finite-embedded-mixed-curvature-wave-patch.md)：真双高度有限全相位混合曲率嵌入补片与全Cartesian二jet；非闭体，保四边实际出入波。
+
+- R1257：[全临界双翼与独立非共轴度量设计](R1257-a-two-height-family-crosses-a-critical-line-and-a-second-design-releases-the-height-directions.md)。实际两个局部输入已证；共同闭焊/第二临界/全管/宏幅未付。
