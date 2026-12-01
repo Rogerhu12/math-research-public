@@ -232,3 +232,12 @@ finite_angle_ultra独立全文核e2c97四件与原sample/EdgeData/MarkedField/re
 根全文核7320f83note及actualjob142829249388最终R938_ELEVEN_TO_PROJECTIVE_HELICAL_SHAPE：run46693879712 attempt2/head02a7c08b6be3242c67260ecfc1dc0eb12505cf15，14/84/21，transform05900ac06087131fcab79498849c3a0c26de65ec049f53b5ca531241f5869303，新独占1563128482755ns。官15518105972/486016B/SHA68ceeb89c25e89bf729d68ba847e1a4bf397bda9f92b33f4605160f1ddc911cc。第一attempt仅HTTP503拿档失败，未做科学，不重跑已付实体。
 
 原同网η1.0792960813→1.0551496682、κτ1.8675246993→1.8558067513、球1.7951273206→1.7902197502，新三峰全1；下谱.2674793847→.2595419161位geo.9771287401/physical.9808459172。真材1327957322295921/4503599627370496、始D上431093894299819/448600744132608，sameactual material_proved True；两独立实际像证各1/524288/56终位。有限回读不冒全时g/曲率/reach，继续实体末端控制。
+
+
+## 2026-12-01 — H99沿真10逆的归一ground defect与整条参数带
+
+<!-- reviewed-publication-key: r935-the-normalized-ground-defect-on-two-original-faces-and-restricted-secondary-strips -->
+
+根全文核bfaa9fd89的完整证明：Bθ=−T3Vθ给wθ=B⁻¹T3(Vθw)，原U对b/d仿射，pθ/hθ/Vθ推导正确。Bw=1时γ=0⇔非零归一even regular homogeneous位置；偶解在equator双Cauchy唯一性排w(0)=0，实际S²w正内 meridian才可称ground。绝不混γ离零的sign与普通eigenvalue。
+
+同原b面在dm的严格值加整d面导数transport，两个face异号及整γb非零给连续唯一b(d)。只在更窄真J建立时结论只覆盖J。weighted Cheb残差ε与Σj²|pj|给严格tile正性；interval Newton用point+J导及整γb按各真根中值定理收缩。原H96两套N48/N70共10整盒逆直接复用，只需新dyadic trial残差，不重作谱校准。C(q)=c0+c2q²及0<−c0/c2<σ²仍待真区间执行，不将本文方法当已成root或第五sign。

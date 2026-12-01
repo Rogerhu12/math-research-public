@@ -130,6 +130,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [螺旋真14](notes/2026-12-01-r938-fourteen-physical-projective-changes-of-the-helical-sphere.md)：官15518105972接真11，14/84/21，新1563128482755ns，η1.055150/κτ1.855807/球1.790220三峰皆1；同体严格材>.3D及独立像≥1/524288保，仍远离g/全厚。继续释放真实末端形与全XYZ，首attempt下载503科学0。
 
+- [H99归一ground defect](results/R935-the-normalized-octic-ground-defect-on-the-two-faces-and-a-strip-of-the-secondary-rectangle.md)：用H96已付两套各5整盒逆，B=I−T3V+1φ、w=B⁻¹1、γ=1−φw，γθ=−φB⁻¹T3(Vθw)。真face中心值+整face导、真w正性/γb符号可证连续primary strip；缩带再算同g全C3，尚未有实际root/sign，不重做旧10逆。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
