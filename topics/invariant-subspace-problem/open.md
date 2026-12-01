@@ -42,6 +42,8 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4178整个mraw0厚面的新原首一ν三次：** [完整两mean、P2一次F回填与八真实余源](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)以4176条件p和原P0付t±1/z/V，不付a/n/F/ν。前三even恢复b=−ct³、C=t²B−t(t−1)/2及真实ell，P1/E1保εP全部交项并给w=ων、r=ρν。完整N1含bc ell交项给(9z/2)ν(F−F♯)；两simple mean准确给κν²−D*(F)，D*二次头(t−1)/(ct²)。真BP2=3z/2，P2一次恢复F=F♭−κν²/(t+1)，与N1普通双向给ν³−[(t+1)(F♭−F♯)/κ]ν。初始B[ν]/q3自由三基，八余原源同步回填，D²−D♯D=κ²νq3与完整even交理想保；γ0保ν³nil，D0保ν²nil，不选非零根。基仍有t/c/B，不能称QQ有限/物理长度/空。未刊2a8249的错F三次/Q2/四生成已撤，不作已刊结论或执行；所有原高源/K/位置继续。
 
+**4180一般p0上的中点均值头闭与准确交差理想：** [全部原z费用、完整P2及首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)证明1∈(I,praw,2mraw−u−v)，只在p0付款L；用4176的条件m、全u/v/Δ和正确W=2V(m²−2V)+2mz(3V−2m²)+2(m−z)P0同时付V。原P0/L恢复b=c1/2/a0，P1返q，旧全射影(p,q,s)=1保∞/nil；半权整个simple平面P恒零，故完整P2=(3/2)tκs返普通1，未预删T1二阶项。全z身份Vκq−bc(t−1)Lδ/(2m)=P1/3−P0(w+cδ/m)+z[Vw+ct(2m−t)δ/(2m)]给I+(p,q)=I+(p,δ)，δ=r−tw；两个单头并未付款。在p=q0，完整E1−wE0+2Vw的全部q/δ/z费用再付w/r/ν0与整个T1 Gram行0。只指五个支撑列的Gram配对，曲线外相应坐标和高P/N仍可非零，不称物理首jet向量0或整p0空。有限差/原逆/同D/d/F/原u尺度全回；后续真实位置两类及高源继续。
+
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。

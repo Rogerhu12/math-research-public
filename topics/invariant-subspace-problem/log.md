@@ -67,3 +67,9 @@
 - 只在严格2+2半权和总和二同面，完整N给eA/eB=ellA/ellB+IA−2a_i u、eC/eD=−ellC/ellD−IB−2a_i u。nf/nw真列保raw m，q6第二列保Tρ+q6(EhE−TEh1)，第六列特别保−2Δm γw²Ke5；对称投影不靠域上维数推任意底环。
 - 原UC−UD逆给e_b b∞=1−εb和H内容见证；亲读Swanson–Huneke作者PDF§1.7任意交换环内容公式。普遍双次数(6,1)准确1260×1260整数行满张成→det±1，固定adj不是运行矩阵。ω6/7/8全部误差显示返α/β/γ，q6Cflat−Crec及Cflat−eq6Crec准确逐项返原。Cstar无辅助C，但全原曲线/trace/中心/零列/两列/十四值/两mixed仍须同点保，不能从恢复宣有限或空。
 - 03:25:25更新4178 helper ref遇GitHub主配额403，明确未push、未重派数学源；所有代理停API且不换身份。03:37:32同原commit24b7c13cda871de467f28675c4565f3528d3fb7e更新成功，唯一run46569896373/job142378141286已真推7e144354c5bbcbc6f6ceb4158afb5a2e9a793265于2026-12-01T03:37:46.613760+00:00；真pull/readb0db41281abbbce3c68f3e2b19f4be8433783a6c，两README无差异。期间root新p0/L0稿71cc全415通过stable全文审；后继无C全H/四mean584全稿及kerW单句已root/lit审，canonicalbc44975f待逐条刊。旧成功/失败不重开，普通ISP仍开。
+
+2026-12-01 11:40 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4180刊root新p0中点均值头/交差/首Gram行完整纯证，71cc4f1646cbe11362ee788d0e79c35b0b72230c，12573B/415换行/SHA256b5dd7c726fafe139ce35f6219da77a74aa41aabc3de0aa1227ac30aa6fe6e476。root成稿create→fetch逐字同；stable全文415从原D/trace独核所有恒等、P2和有限费用通过。0程序/import/AST/pilot/FIRST，不重做旧单边曲率或等边头。
+- 正确W=K0H−V²+2(m−z)P0完整展开付p0之V；成稿前漏K0H的纸面错误已纠正并在§4公开，未曾发表/执行。4176给p0之m，全P0/P1未取p商式保全部z费，L0恢复半权a0后用原全射影(p,q,s)单位及完整P2（保T1二阶来源）返回普通1，只付p0上的L。
+- 全z的P0/P1合式给Vκq−Kδ δ，旧两系数只在p0有逆，严格I+(p,q)=I+(p,δ)。原E1−wE0+2Vw=2κA0q+2c(2F+2z−2m+t−C)δ+2z(5m−2F−2z)w，故p=q0的w/r/ν/T1 Gram行全0。原物理首jet向量非零仍可能，完整曲线对应坐标及其P/N平方项必须保；不将支撑Gram降秩冒全曲线降维。
+- §8用真实p/b/c/q顺序有限差、两个实际逆操作数、全部D/d/F与u尺度回原，含a0/∞/nil。后续p=q0实际A0/∞位置与高系数继续；∞二阶交差条件付款候选和有限A0额外5xy−54头尚未发表，不自动外推。m0八真余源及同C无辅助呈示继续；旧成功不重放、所有失败尾冻结，普通ISP未完成。

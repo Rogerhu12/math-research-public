@@ -1,0 +1,31 @@
+{
+  "number": 4180,
+  "message": "isp: exclude curvature-zero midpoint-mean face and recover first Gram row (4180)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-pzero-midpoint-cross-first-row-4180-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4180整p0付V/L(2m−t−1)，q与δ同理想；p=q0原E1给w/r/ν/T1 Gram行0，物理jet/整p0仍开。4178整m0首一ν3/八余源与基t/c/B开。4179严格sum2同C普通恢复、后继无C全H/四mean稿全审；4177一般四邻仅三头共同cover。4175等边闭/全u,v,Δ单位；4171尾冻。"
+    ]
+  ],
+  "openReplacements": [
+    [
+      "所有原高源/K/位置继续。\n\n",
+      "所有原高源/K/位置继续。\n\n**4180一般p0上的中点均值头闭与准确交差理想：** [全部原z费用、完整P2及首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)证明1∈(I,praw,2mraw−u−v)，只在p0付款L；用4176的条件m、全u/v/Δ和正确W=2V(m²−2V)+2mz(3V−2m²)+2(m−z)P0同时付V。原P0/L恢复b=c1/2/a0，P1返q，旧全射影(p,q,s)=1保∞/nil；半权整个simple平面P恒零，故完整P2=(3/2)tκs返普通1，未预删T1二阶项。全z身份Vκq−bc(t−1)Lδ/(2m)=P1/3−P0(w+cδ/m)+z[Vw+ct(2m−t)δ/(2m)]给I+(p,q)=I+(p,δ)，δ=r−tw；两个单头并未付款。在p=q0，完整E1−wE0+2Vw的全部q/δ/z费用再付w/r/ν0与整个T1 Gram行0。只指五个支撑列的Gram配对，曲线外相应坐标和高P/N仍可非零，不称物理首jet向量0或整p0空。有限差/原逆/同D/d/F/原u尺度全回；后续真实位置两类及高源继续。\n\n"
+    ]
+  ],
+  "indexEntry": "- **一般311曲率零面的中点均值头排除、交差理想与首Gram行** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)。普通1∈(I,praw,2mraw−u−v)；整p0的V/L有实际逆，I+(p,q)=I+(p,r−tw)，完整mean返p=q0下w/r/ν及T1 Gram行0。全z/定义/旧逆/原尺度费保，不把Gram行为零当作物理jet零，不闭整p0。",
+  "logLines": [
+    "4180刊root新p0中点均值头/交差/首Gram行完整纯证，71cc4f1646cbe11362ee788d0e79c35b0b72230c，12573B/415换行/SHA256b5dd7c726fafe139ce35f6219da77a74aa41aabc3de0aa1227ac30aa6fe6e476。root成稿create→fetch逐字同；stable全文415从原D/trace独核所有恒等、P2和有限费用通过。0程序/import/AST/pilot/FIRST，不重做旧单边曲率或等边头。",
+    "正确W=K0H−V²+2(m−z)P0完整展开付p0之V；成稿前漏K0H的纸面错误已纠正并在§4公开，未曾发表/执行。4176给p0之m，全P0/P1未取p商式保全部z费，L0恢复半权a0后用原全射影(p,q,s)单位及完整P2（保T1二阶来源）返回普通1，只付p0上的L。",
+    "全z的P0/P1合式给Vκq−Kδ δ，旧两系数只在p0有逆，严格I+(p,q)=I+(p,δ)。原E1−wE0+2Vw=2κA0q+2c(2F+2z−2m+t−C)δ+2z(5m−2F−2z)w，故p=q0的w/r/ν/T1 Gram行全0。原物理首jet向量非零仍可能，完整曲线对应坐标及其P/N平方项必须保；不将支撑Gram降秩冒全曲线降维。",
+    "§8用真实p/b/c/q顺序有限差、两个实际逆操作数、全部D/d/F与u尺度回原，含a0/∞/nil。后续p=q0实际A0/∞位置与高系数继续；∞二阶交差条件付款候选和有限A0额外5xy−54头尚未发表，不自动外推。m0八真余源及同C无辅助呈示继续；旧成功不重放、所有失败尾冻结，普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md",
+      "blob": "71cc4f1646cbe11362ee788d0e79c35b0b72230c",
+      "sha256": "b5dd7c726fafe139ce35f6219da77a74aa41aabc3de0aa1227ac30aa6fe6e476"
+    }
+  ]
+}
