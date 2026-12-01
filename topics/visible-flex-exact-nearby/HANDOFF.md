@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 15:14:21 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 15:14:32 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/ef12dfec8c0509b1adb312d02edf5839dfcf9f71/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至0c954358bf62684375d2478031ea5bf9a94ede25；此处在推前以实际origin/main覆核更新。私库根14:22UTC已pull/read-diff至ea9f3f5b11669bdf90df26a4c7e6b56308a1e277，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至a62097dbb036642eefb2834719f891d41473e5e6；此处在推前以实际origin/main覆核更新。私库根14:22UTC已pull/read-diff至ea9f3f5b11669bdf90df26a4c7e6b56308a1e277，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53至14:50所有失联/满盘/旧GPR停止和原SHA恢复细账保上方不可变H。旧过期GPR没有完整认证，.217843只diagnostic；notes/astra-fa7bea82-physical-stopped-carrier-recovery.md全范围/源/日志继续有效，现沿真实输运估计推进。
 两克隆启用sparse-index以缩小索引；公开pack现持久.git目录并depth512恢复；私仓在重建较小shallow clone，新源Python禁pyc；已公开重复草稿移至workspace/research-drafts-archived保原文，正式proof和代码均在库。工作输入在workspace的waist-input、positive-input、physical-input；代码只在本topic/notes/astra-fa7bea82-{waist,positive,physical}-*，正式结论在results/R*.md；可重算载体均不入库。
@@ -41,6 +41,8 @@ R228–280（含先编号R268）的全部证明、输入参数、失败/lost/unk
 - R283同25jobs/真L以4精确dyadic方向分解：补空间raw .299732/mean .229452/positive weak .028048；四DQ(Q⁺L)实列与coeff rows全保，全32stable仍在补空间。新同signed源R287另付。
 
 - R284固定线性selected问题H−h共同t/2精确消去，weak<1.370911T/joint<21.729T含一次差height；原G真全CG原≥8625 .130、≥8700 .093、≥8749 .075；原97..8624及改GΓ接收仍独立。
+
+- R285真全shear commutator LΓ<.148661998，含所有j≥1/k≥97与双sign，故新规范坐标+free腰端<.468285598。仍须同图root/volume/nonlocal/mean/seams/CG/finite匹配，不授whole inverse。
 
 ## 正在闭合的主线
 

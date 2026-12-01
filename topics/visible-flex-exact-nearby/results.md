@@ -482,3 +482,5 @@
 - [R283. 四个保留物理方向与完整真实低lift补空间](results/R283-four-retained-physical-directions-and-the-complete-low-lift-complement.md)：同25jobs真signed L在四dyadic方向补空间raw<.299732/mean<.229452；四DQ及实际Q⁺L行13355.226/7579.847/5343.283/4970.163全部保留，非整算子已小。
 
 - [R284. 完整正CG的共同稳定根通量与原频尾接收](results/R284-common-stable-root-flux-in-the-complete-positive-CG-correction.md)：同t的H−h精确根t/2消去，弱根<1.370911T，joint<21.729T含一次差高度；原G规范全自然CG原≥8625<.130/≥8700<.093/≥8749<.075，低段仍开。
+
+- [R285. 改入射规范的完整真密度shear交换子](results/R285-complete-true-density-shear-commutator-on-the-changed-incoming-chart.md)：双sign、全部j≥1/k≥97真密度commutator<.148661998，R281坐标+free腰端<.468285598；有向有限/全无穷tail/low outputs均付，真root/体/CG等独立。
