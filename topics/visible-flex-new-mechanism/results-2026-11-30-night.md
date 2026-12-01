@@ -406,3 +406,5 @@
 - R935 H80 [真实能量逆到全极导数和第五work](results/R935-from-the-signed-meridian-gap-to-polar-derivatives-and-the-fifth-work.md)：完整误差与共振规范传递。
 
 - R938 [三次螺旋真19与严格材料幅](notes/2026-12-01-r938-nineteen-cubic-helical-changes-and-a-certified-material-displacement.md)：材料位移已过.3D，g/厚/全像仍开。
+
+- R938 [未配准全像平衡支持面与双手性胞](results/R938-entire-image-rigid-separation-from-balanced-support-planes-and-unpaired-material-points.md)：消平移、严格整支持及凸包完整性。
