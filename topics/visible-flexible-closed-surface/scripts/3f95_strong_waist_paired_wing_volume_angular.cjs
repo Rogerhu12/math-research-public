@@ -30,8 +30,8 @@ function nativeChart(j,x,early,beta){const b=I.profile(j,x,beta,early);
 function radial(g,cap){
  const rr=g.r.map(y=>d(y,cap.r[0]));return [jpow(rr,3.5),jmul(g.z,rr)];
 }
-function anchor(rows,world,u,beta){
- const [c,b]=I.trig(u),er=[[c,b,zero],[n(b),c,zero]],Z=[[zero,zero,one],[zero,zero,zero]];
+function anchor(rows,world,u,beta,components=null){
+ const [c,b]=I.trig(u),er=components?components.er:[[c,b,zero],[n(b),c,zero]],Z=components?components.Z:[[zero,zero,one],[zero,zero,zero]];
  const cap=nativeChart(0,q(9,25),false,beta),ends=rows.map(r=>r[32]),u0=ends[0][0],u1=ends[1][0];
  const A=[0,1].map(o=>vec(j=>s(k(.5,a(u0[o][j],u1[o][j])),m(er[o][j],cap.r[0]))));
  const B=[0,1].map(o=>vec(j=>s(d(s(u0[o][j],u1[o][j]),k(2,cap.z[0])),Z[o][j])));
