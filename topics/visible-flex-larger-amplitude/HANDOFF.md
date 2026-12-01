@@ -78,7 +78,7 @@ root于2026-12-01T10:33:26.202252+00:00在恢复后的本地partial shallow spar
 
 - **Run159。** S=A bab735a6…、design46596944893原十二分支持续；09:56原note仅06/07完成D1–3并有整raw，其余十支继续，无冻g/F3，161保持INACTIVE。原源/预算不变，详[实际续算/首启](notes/2026-12-01-run162-actual-original-audit-continuation-launch.md)。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 87a56ce76a81bccb7a9c17ace0b378b591d59f8b
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull bd5e64cb112ed80d30f8d108abf57cdff855be39
 
 - **R1255/Run161。** 真四阶world-germ及三科学件、修正确request路径的十行政158927B已在位；264列/23496系数、三精度及32256全盒×98方向不减。159尚无F3，161 INACTIVE；保全部原父/三S/A/O。见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
