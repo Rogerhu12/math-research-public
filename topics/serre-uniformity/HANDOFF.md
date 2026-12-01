@@ -4,21 +4,17 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：0805c58f1769b755c1ff5ffb6ae10b714f24f645**（2026-12-01 03:11:35 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:44:22至44673e89，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0244.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：87b3c700a31360939194f2ba9bd5a6a48a84fa89**（2026-12-01 03:22:08 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:44:22至44673e89，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0244.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近02:44:22已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-total-Cartier-source.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-complete-divided-Hecke.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：同一原点、原分母与本位零支
 
-[R1661](results/R1661-all-support-transverse-Robert-derivatives-zero-singles-and-square-paths.md)证明原任意方自由满导子K_C在每个所含素数的整个局部类均为纯transverse：完整导数剩余的指数含p，其余当地未歧次数素p，唯一驯p塔的Art(i)=1。原b_i=0于是强迫K_i=0全域，二导数的d_i z仍保。所有原子集满足同一带符号加权行及相邻本位平方式；原η端点使|B|奇时每条排列必有零边、至少|B|条不同零边，偶数无零路径则终值是指定平方比。没有证明原B存在无零路径。
-
-[R1659](results/R1659-one-common-auxiliary-prime-and-full-double-derivatives-for-the-original-strict-classes.md)在原s4秩一支以联合V^{1+|I₀|}的真实Chebotarev选一个q∉N，原全部零指标i同时有b_(i,Kq)≠0。完整Rubin普适格/Hilbert90下降保原pfqi、全部m₀及ζ方向，二导数用J²正投影给准确finite–singular递推。减c_iKq消辅助q惯性，再减d_i z校完整p值，得到原每个零指标的唯一严格类，包括b(i)=∞；(D4)遂表示整个原η−z。没有从辅助q造新分母、假二导数有限部分为零或推出Serre排除。
-
-R1656/58同一满导子单素导数保反投影/J、纯transverse、Fr平方与规范ζ；非零p向量和实际首量均为同一bℓ²尺度。整A仅在G_Dn等变，以真Norm/cor得Z_n=λ∞δW，不逆p度数；n≤jℓ时p-finite恰2bℓ≥n，有限bℓ的零首位经n=bℓ+1真实包含反降，2bℓ≤jℓ给整层单素生成元。bℓ=∞不由此单导数生成，现由R1659二导数处理；原同B高层判据仍保。
+R1661原全部满导子Robert类在所含位完整pure transverse，b_i=0恰K_i=0；R1659共同辅助q的全二导数表示所有原严格残类，包括局部W的p主分量全零，d_i校p项保留。R1656/58的规范反投影/J、Fr平方/2、真实Norm整塔、有限阈值2b_i≥n及n=b_i+1真包含反降沿完整前态。原η−z表示已付，原B的各平方路径与零端条件尚不强迫非零；原同B整层判据仍须保。
 
 R1654在同一S⊂N根式整塔上严格识别p-strict/S-relaxed与Hom_Gn(Cl(T_n,S),E[pⁿ])；中央−I、p惯性二维像和非p有限反下降全付。秩一时为整个原Mordell局部点商对偶，单素长度min(n,jℓ,bℓ)，指定η−z的实际范数升层恰R1652。类群/Selmer下界允许由rank或Sha承担。
 
@@ -31,6 +27,8 @@ R1638–47原满导子Robert整指数、AH整格和两高值判据沿完整前�
 R1631/34同L给原V或V_n的类群/Selmer下界，后者n=kp不冒代原V；R1632四β至多一零，单β_F零仍开。R1614–28全地方、三塔、四除及扭角色沿归档，full H¹不代同B条件。
 
 ### O1：原全母、全部偏置与整Hecke
+
+[R1662](results/R1662-original-weight-four-meromorphic-references-complete-divided-Hecke-law-and-CM-line.md)在同一字面Hasse整提升上证明所有正权四参考的整个U_p展开被p²整除；原负pure参考的U_p/p只余真实CM线，任意换lift可改变其标量。完整高度二Cartier保所有A根与附加1，普通点一阶亦由同一car输入读取；两次整除中的ghost、σ及反射尺度全付。尚未把字面参考代成actualΩ，原首p和SS极部必须接回；P2/P3零支独立保留。
 
 [R1657](results/R1657-original-weak-kernel-rational-reader-height-and-horizontal-reconstruction.md)对原弱核全部留数测试的任意有理代表R=N/D（D(0)≠0，d=maxdeg），即使两未读低槽任意，仍强制24d+82≥k。真实Gauss第二解的∞项t^(p−1)dt阻止有理原函数，Sym²/⁴各只有一条K^p水平线；两次可逆观测重构与SS三阶极排除低高度。N(0)=0、L=0、常数L、p次自由及导数零分支均付。尚须原物理来源实际提供满足全弱测试的低次代表；不宣P2/P3或whole已满足它。
 
@@ -60,4 +58,4 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1沿R1650/53原整逆和4Q_H²继续消费真实r₀/P2；R1655真弱扩张及R1657全部代表高度界已付，须补原问题到这些测试的低次箭头，核上的原非零carry不自动矛盾。global沿R1660同源全简单极及dlogG²返回消费R1651全Ob，继续真正E_M限制非零；有极测试的CM/cusp余项及ν先乘次序保持。O2原η−z表示已付，R1661全pure局部条件杀零单导数并给原子集平方行；继续实际指定列非零，不能把表示或路径条件当排除；R1652/54同B整塔及高阶零支保留。最近实际pull为Actions02:44:22，两README空差异；下一次实际pull不晚于03:44:22。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
+O1将R1662字面权四参考的全部坏槽接回actualΩ的首p及全极，核R1664；R1655/57弱测试高度界仍需原物理低次箭头，不能删真实核carry。global消费R1660同源简单极、原dlogG²与R1651全Ob，继续真实E_M限制；CM/cusp余项和ν先乘次序保持。O2核全Robert递推的Pfaffian与原Selmer端点，继续实际指定列非零，原同B整塔/高阶零支保留。最近实际pull为Actions02:44:22，两README空差异；下一次实际pull不晚于03:44:22。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
