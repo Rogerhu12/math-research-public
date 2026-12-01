@@ -76,6 +76,8 @@ coherent固定g十一件d2086d83直接恢复24/300/0真partial及已匹配compac
 
 [Gaussian真实保存态](notes/2026-12-01-r940b-the-saved-gaussian-trajectory-and-its-post-save-console-failure.md)：46587462699末print异常没有抹掉已完整保存8种、设计7的2探索/0接受与原311856098531ns；公开reader142453805008恢复，root读官完整结果。η.719313/κτ2.033747/球+.735444/有限材.092543×sampleD；另种1幅.36739但η35.7964。10/20积分的真极点位置/切/二阶差4.79e−8/1.51e−6/4.03e−5不授整流误差，不重算此轮。
 
+[H69带xz的倾斜中体与真实antipode两腿](results/R935-the-rigid-first-meridian-channel-and-antipodal-return-of-a-tilted-threefold-material.md) fea1b414最终源：P新增权±1使W2强迫k1/5/7，首谐以f(0)=f′(0)=0双原函数消rigid，不套Dirichlet；5/7在已付真b3括号上各作新的odd有向Barta/单负谱判。三次仅五个spin-zero组合，包含c_v(Pxz²+Pyz²)，正定约束与全奇异值中体厚界各算。xz后旧bearing半转不再是g对称；用完整antipode和ambient−I接两腿。同一次静选择允许原H63及真实H65七态两个不同空间种，各自度量/费用保留；选后冻结唯一实际g。全部三个载荷XYZ自由，真实任意首速的复三矩导从同一各频源有向算，不借指定Jacobi像差。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

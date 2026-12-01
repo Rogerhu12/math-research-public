@@ -256,3 +256,5 @@
 - [三维移动端架的全空间流与两阶微分](results/R940B11-moving-spatial-frames-and-their-two-jets-on-the-whole-closed-trajectory.md)：独立帧、完整Gaussian矩正性、同RK4位置六迹与转向弦球投影，定量整厚仍待真实实体。
 
 - [H67实际三重纬线与保留原宏载荷的两重恢复](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md)：真1形2纬原结果和m2新增内部修正尺度，所有旧费用保留。
+
+- [倾斜三重材的首谐、奇谱与真实对极两腿](results/R935-the-rigid-first-meridian-channel-and-antipodal-return-of-a-tilted-threefold-material.md)：新增xz的二阶全极场、三阶权、任首速三矩及两腿材料对应。

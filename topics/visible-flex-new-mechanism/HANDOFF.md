@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)直接恢复；其限定Taylor排除、初/中体reach不迁给新输入或整个族。
 
-[H64原角/宽](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) 46587227926全三支/唯一正三次宽与所有费用保note；负支2更新、材下比.285943是宏父，均未成。[H66非线性](computations/r935-the-finite-nonlinear-horizontal-bearing-and-three-spatial-returns-20261201.md) 46587761421真3/4/8，blend−.38、去W2；η.125562/.157366/.178988及全部原费/严格两幅保note，隐根残差不替全C²界。
+H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
 [H65真椭圆7](results/R935-actual-seven-step-elliptic-material-and-the-corrected-cubic.md) 46595882378/15460944699，原10104543002ns/新48605393174ns。温和椭圆g c673ba98…中体严格reach/D>.1，真两网二阶~1e−9/三阶~1e−14尚非连续有向零。固定g实7后η.198849、严格材.153940、wholeD2.304083，κ/球未过。新输入接此全态，高阶兼容与抬幅继续；旧−159.86错误系数不得引用。
 
@@ -34,6 +34,8 @@ H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open
 [H67纬线实返](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md) 46592240352：m3真1形2纬，η.172755/严格材.230374/κτ1.08385/球−.316845，261545299265ns，G纯场1.55e−15。m2旧实角误套新clock门中断；五件595c2096直接读原账，原h全XYZ保持，仅非线性修正用独立γh；不重算m3。
 
 [H68真三维纬场](results/R935-two-polar-regular-unit-tangent-fields-on-an-entire-quartic-sphere.md)七件a7524e53：两类极正则Rodrigues轴、完整有限Fourier原函数，所有有限角G解析精确，无旧clock/slope门；全E/F/全reach独立。m2承H64真负2，m3承H67真1形2纬；另选非零六重中体后冻结新g。每径场第一/二/三载荷自由，原首速/三次障碍仅指定子类。三支各记拟合损失/原父/新费/有向初D两手及真实两腿全六迹，不授合格族。
+
+[H69倾斜实中体](results/R935-the-rigid-first-meridian-channel-and-antipodal-return-of-a-tilted-threefold-material.md)最终fea1b414：新xz强迫1/5/7与正则首谐双反导，三次新增c_v|P_hz|²；真正材料antipode而非失效半转。原H63与实H65七态分种，每个新L选形后冻结g，完整自由三阶XYZ、两腿同材、整D/两手及任首速三矩有向证另算；原even谱直接收，odd谱新证，不授族达标。
 
 ## R940B：两个原支分别续算
 
