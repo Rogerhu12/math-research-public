@@ -51,6 +51,9 @@ def install(api,jmodule,io):
         def load(mod):
             run(mod)
             calculate=mod.solve
+            if os.environ.get('R262_TILED_NATIVE_FACTOR')=='1':
+                import native_band_file_columns
+                calculate=native_band_file_columns.solve
             def solve(core,band,bands,lam,gradient):
                 j=active['journal']
                 keys=dict(binding=j.root.name,lambda_step=float(lam),gradient_sha256=array_sha(gradient),h2_sha256=array_sha(bands))
