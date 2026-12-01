@@ -69,3 +69,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1276：The physical radius pencil, both periods, and a strict second-order volume witness
 
 [完整证明](results/R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md)。同中心ρ∈[.34,.35]的完整线性isometry域含fold正则与两个真实world periods，radius pencil自伴配对和角能量给不同半径非刚核正交、最多可数，strict radius crossing。若真非刚regular closed same-g branch存在，已证−Vol″≥ρ(1/κmax−ρ)b>0，因此其影像确变；这不是branch存在或宏幅。保持全部v periods和一条s period的真实packet排除该角能量范数中的紧余项逆；实际double-fold周期ray也不冒全核。继续实际核、正负全bank与非线性继续。
+
+## R1277：释放受阻终姿，实际处处短的新输入
+
+[完整证明](results/R1277-an-original-marked-short-route-obstruction-and-a-thick-closed-replacement-with-rank-one-length-reserve.md)证原R1273指定近标签的终距/初真材路硬障碍，允许改变真实终场，非排一般free-bank。另选非平中心(cos q,sin q,.01sin2q)、ρ=.30、α=πt/2、λ=1−.61sin(α/2)，单一初g下两横行精确且g−g_t为处处同号rank-one；全材路短性、全t reach>.268、D0<2.601、δmat>.730及δE>.430均属此真实比较族。仍须实际同g长度回注、保持全period及整tube，不能以shortness或Nash型低正则结论代C²达标。

@@ -701,3 +701,9 @@ open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc
 完整证明results/R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md，20729B/Git762008ce970be380d27659a49e88717a6f645a36/SHA25605768a458990cd9f8d2e6414f82b04b0b055f6ad8f7aed08b969f6ade3d28d83；root整件通读、手核实际方程和限定。完整fold正则radius pencil与两world periods；非刚smooth核的半径至多可数、strict crossing，真实非刚C²-time branch有严格负体积二阶及定量界。未给实际非刚核/branch，角能量逆的真packet障碍同时保留。 本条为完整解析结论，不声称数值执行或全题达标。
 
 本条本机真实CLI pull于2026-12-01T14:23:14.911265+00:00至9cc6cc48a8b3075675de22f6c6a0b67e7a4b237c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1277 — Astra-larger-e4e2a2bf-20261126
+
+完整新证明8807B/Gitadf2d5fd5a707abc385df45a736e30efad1f1232/SHA25665c6e9472ae4c6dfb09e6a87debb6725d6d59fad5138b28fd80baf35a18e8c79，root整件读并手核逐标内禀路径界、double-normal/reach、真实no-shear及全域同号余量。旧终clock固定类被排；新有真全管与宏幅的short输入继续长度回注，不冒共同g已完成。
+
+本条本机真实CLI pull于2026-12-01T14:23:29.391084+00:00至b492c710e905c023e36ccf2afd26cf055f4ab1e5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
