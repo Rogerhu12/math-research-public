@@ -292,3 +292,12 @@ fixed_metric_cont独立全文核9f9a/8bd575/50cc/9ead及Slabs/ShearPath/Released
 短弦源正序Dφ·U及(1−t)D²φ[U,U]、反序t权均沿原GL4/GL8的同一物理曲线，在新支撑边界切开后以6点Gauss求真项，方向不冒伪正交，cutoff C³。新增下谱导−2(vBᵀ)(vT)同原upper/κ/反序球真行。新端改动就重证全初D的material chord，最终实际独立δE再算；初g/初体未改，连续g/reach仍待证。
 
 正式四件54600d的九个官档逐SHA，网络仅下载有限4retry与.partial文件，科学恢复真末态不回跑原工作。根已核原14实际note和job，最终源审核复用这一次peer，不再增加审门。
+
+
+## 2026-12-01 — C两真宏观形间可积空间标量的四次点态消元
+
+<!-- reviewed-publication-key: r940c-exact-elimination-of-the-two-material-slopes-in-a-macroscopic-spatial-interpolation -->
+
+terminal_bvp_cont全文核paper20330及新a01995核/fit增量，根全文核数学：横投影A和轴u给Gram=AᵀA+uuᵀ，rank-one交错同时迫minλ≤b≤maxλ，补最小方向或u0精确达|b−1|。w的maxsingval²凸故连续值域[convexmin,两端max]，但边界值的全邻域标量会额外限制dw，文内明确只是必要pointjet界。
+
+R=g−BᵀPB的det degree≤4、R PSD⇔b=1；rank1时只有(±r−Bᵀe)/|V|两nativecovector，rank0唯一。simple root branch真正dw=−fi/fw由g与两源二jet给，不因逐点root就授integrability。Ri里两P导、Rw、cofactor与二根sign均正确；V0或multipleroot仍用未除tensor方程，不能设置阻碍自由全XYZ的先决门。全域10二次tetra权×3时间实际φV列恢复值/梯，拟完同场全测，非离散根拼装冒C²。新C七核正在等待原真实三圈返回才绑官档，不提前派重复父算。

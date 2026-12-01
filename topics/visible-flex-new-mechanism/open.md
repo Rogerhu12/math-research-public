@@ -142,6 +142,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - 螺旋四源54600d接15518105972真14/84/21；源/伙伴各自value/first/second真空间patch同场移动，旧GL4/8弦沿新C³支撑根分段，正反两余矩同传。末端新材弦和全实体法球比较各自重证，旧11/14全坏点保；初g/F0/τ.097不变，非凭patch继承reach。
 
+- [C两空间斜率消元](results/R940C-the-two-material-slopes-of-an-interpolation-between-two-macroscopic-spatial-positions.md)：Y=X0+wV，V≠0，横投影A给min_dw||Gram−I||op=|λmax(AᵀA)−1|。w区间最大谱平方凸，exact位置必要值为det(g−BᵀPB)=0且PSD的四次根；实际dw=−f_i/f_w还须等±native covector，才是同chart真等距。将值/梯拟同一30全域参数只是新位置提案，之后同体两幅/厚/全g。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
