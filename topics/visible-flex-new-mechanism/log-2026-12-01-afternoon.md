@@ -718,3 +718,12 @@ G=L(min)R(max)的导jump=−D，H13G=Dδ，双三角对称加载公式符号正�
 根全文核578f84 note及job142801209359：新target4182bbaffbfedec443f872404712fc80b7bceb1eb48034f31abf8390b064a5dc由原七步/25图 physical0一次冻结，实际两网初g误差4.996e−15/6.883e−15，初κτ1.65813584/ball1.68488990已坏。两真实保留分别visit6/12，最后η1.8177354739119451/κτ2.083273334011713/ball1.9840174770117598、minλ.4591156416747066，真实峰physical .75/.2401/.22，0有限重合。
 
 随后272行net.observe真候选在evaluate Cholesky中np LinAlgError；其当前label、trial系数hash和科学费未印，不能以wall时长填账或断言真实rankloss。exception最后保存后官上传15512519630/69235B/SHAe82a7da03921bee2061d5ad9fbe49ec53c7e2693ad3dc22b4a3d3a983005943c成功，run46691875209/headf8e78dfcfbcdc836df952cf38a2c9fad9b3cd3ee。后继先官档读q/旧图/费再新求解，不重复原2；固定g不加ridge，数值失稳trial只缩其新图或纯XYZ。
+
+
+## 2026-12-01 — 独立h0真2完整恢复与内时图步降幅
+
+<!-- reviewed-publication-key: r938-restore-the-two-real-induced-metric-updates-and-free-the-interior-material-charts -->
+
+finite_angle_ultra独立全文核86d120原三件及其父来源：新g先由原七步/25 material_changes的geometry(1)逐网copy冻结，再恢复15512519630真2末appended_controls、全部末maps、所有原observation/clocks/旧fee；新accepted/trials/各科学费独立起零，不重做已付两次优化。真实内节点端权为零，不加138端锁；仅0/last两真节点保原锁和两真端球幅证。图步按1,.25,.0625,0或去图纯XYZ，完整实体重新观察，不向g加ridge。
+
+尚未stage的最终116a558相对已核原版仅删setup中被prior strict_endpoint_supports覆盖的重新ends(Q)/qualification，入口13b948e用已在收档时校验qualified的原真2证；根逐行对照该唯一数学diff，cfg9070bd/WF658745只同步源绑定。此前失败trial精确q/费不可凭空补，本轮从官方保存档只读其已付账。
