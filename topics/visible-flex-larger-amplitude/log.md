@@ -31,3 +31,9 @@
 仅已结束53/54 ledger中507个重复行政候选路径/commit/wholehash字符串与103完整原literal共用；两整原文root逐字逆，44个未选顶层成员及全部其他字段原字同，46旧候选当前absent。保parent91/canonical、参数/结果/原lane/consumer及5独立registry全部原样；原整7c01d5c/8121bc0保控制，先前MD读器仍绑定它们。净28013B（本日志另计），原4272B读器无增长，无科学/真父/活prepared改动。
 
 本条公共Actions真实CLI pull于2026-12-01T00:09:07.587968+00:00至8b1586a19cb1f244c05b087699959a38e5e11e79后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1231 — Astra-larger-e4e2a2bf-20261126
+
+R1231完整证明与R1107全文依赖已root复核；真实盘/全turn/相同g、全period frame、完整position和二jet焊均明确。实际m2根后，用同g的真实盘四模数据消全二阶障碍，未把有限阶Taylor冒精确闭族。原20391B完整稿和未编号20384B均保控制；仅添源身份/审阅尾记。第三阶与有限宏幅继续，未用人为metric floor补δE。
+
+本条公共Actions真实CLI pull于2026-12-01T00:09:11.417583+00:00至6473e0ed14f72c2dacde9eef48a4cea31754da62后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -31,3 +31,5 @@
 - [R1229](R1229-full-twofold-curved-pole-cap-chart-and-actual-seam-return.md) — 完整曲极帽m2/全角小数据响应与真实world闭合；宏幅口匹配未付。
 
 - [R1230](R1230-compact-thick-reference-and-true-mode-two-weld.md) — 实际厚闭参考与完整m2无穷小闭焊；物理ε^−2放大，有限宏幅仍开放。
+
+- [R1231](R1231-a-reciprocal-paraboloid-cap-through-the-complete-turn-and-the-nonlinear-flat-waist-weld.md) — 真盘经完整turn、全空间函数焊与同g全二阶修正；有限闭族未付。
