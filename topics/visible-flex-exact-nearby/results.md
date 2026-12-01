@@ -424,3 +424,5 @@
 - [R257：无斜率弱二次余项及四个真实物理cut系数](results/R257-slope-free-weak-defect-and-four-genuine-physical-cut-coefficients.md)：R244同解在r=.9的前四非均值物理偶系数A0<1.164822e−9；完整weak primitive和mean保留，原R202费用倍数<2。
 
 - [R259：真实正变型根的无权全频迹界](results/R259-full-frequency-unweighted-trace-at-the-true-positive-turning-root.md)：R244同解根odd L²<8.62e−8、双分量<8.65e−8；[r*,.242]odd L²<2.07e−7，Gram只整体计一次。
+
+- [R262：真实变型根的全角点值严格界](results/R262-full-angular-pointwise-estimate-at-true-turning-circle.md)：R244真根component-sup<5.562e−7<5.6e−7；退化半盘核、真实角特征、独立根mean和完整Gram全付。

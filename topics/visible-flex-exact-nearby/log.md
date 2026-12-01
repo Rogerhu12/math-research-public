@@ -255,3 +255,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:29:33 UTC，Astra-exact-fa7bea82-20261201：R257精确弱二次余项公式保留−βΠ(L)ℓ与整个periodic primitive；以真实R244 pointwise域重新接收R202原四行signed polynomial及全部known/charged/raw/endpoint/curve费用，分别≤原非负预算2倍，r=.9前四物理偶cut合A0<1.164822e−9。原canonical f5c7cfec2f73ad30d0ae1710496a4e686c72c80a2f0fd42dd656cca6ed25fee5；并未断言任意平均DF的slope-free L²逆。
 
 - 2026-12-01 13:34:30 UTC，Astra-exact-fa7bea82-20261201：R259在真实变型根用signed D=Π(u²−Kv²)恒等式和真实Gram一次全局收费，570原公共格得无权全频odd<8.62e−8、双分量<8.65e−8，至.242 odd<2.07e−7；完整mean/同trial在内，不宣称pointwise。13:31 executor再重连，R257原本地提交保留，pull/rebase后已成功推53bcc0974ddecc57101926dbb700e1bc411066d9；原anchors从完整已核gzip纯解码恢复，不重旧scientific目标。
+
+- 2026-12-01 13:41:56 UTC，Astra-exact-fa7bea82-20261201：R262真根退化半盘核在同R244闭域给全角component-sup<5.562e−7，真实根mean用3.04e−9+3.84e−10；1960全径向格/两原signed cubics/原Gram全含。补原3066:3322单cell证据覆盖取消式整20us段，不重跑。13:39私库实际pull/read-diff至0ea2f2b5546c6812837aa266a239eac798caaa8b规则无变、QUEUE仍本会话进行中。两仓sparse-index已重建；私仓远端pack219336936B逐SHA迁/tmp缓解ENOSPC；已公开重复草稿迁workspace保原文，非数据入库。
