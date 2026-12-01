@@ -99,11 +99,13 @@ def main():
         elif name=='3f95_root_full_feasibility_restoration' and column_pricing:
             if near:
                 C=runtime['contacts']
+                stage_args={} if options.near_physical_stage is None else dict(
+                    physical_stage=options.near_physical_stage,physical_radius=options.near_physical_radius,
+                    separate_trial=options.near_physical_separate)
                 run_direction=near.install(C,value,column_pricing,runtime['physical_geometry'],options.near_metric_discovery,
                     load('3f95_r262_positive_branch_mean') if options.positive_branch_mean else None,
                     options.previous_retained_field,options.retained_step,
-                    load('3f95_r262_branch_mask_events') if options.branch_mask_exchange else None,
-                    options.near_physical_stage,options.near_physical_radius,options.near_physical_separate)
+                    load('3f95_r262_branch_mask_events') if options.branch_mask_exchange else None,**stage_args)
                 if options.positive_branch_probe:
                     value.main=lambda installed:load('3f95_r262_positive_branch_mean').probe(installed,near)
                 if options.branch_mask_probe:
