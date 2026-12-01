@@ -40,7 +40,7 @@ root于2026-12-01T20:13:13.586540+00:00在公共Actions临时partial sparse clon
 
 - **Run163。** 原00失联/无raw、十一真父保。A2=96ce38ca…/B=3cc7e5d7…；唯一恢复46722271888，19:48实际科学5134/D2 32/128，本次恢复D1已付；首bootstrap46721360622成功、CLI全原log待metadata整读。main首启INACTIVE。[协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。
 
-<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 790dbb7360be8a8bf7be1e71976237eda9f6c8d7
+<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull c713f6e74b2a3af75d0711b8fc64b86b6aebafcf
 
 ## 实际发布与容量
 
