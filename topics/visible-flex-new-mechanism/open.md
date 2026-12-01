@@ -84,6 +84,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [C sweep真各1](notes/2026-12-01-astra-r940c-two-actual-spatial-updates-from-the-moving-plane-sweeps.md)：46718394531/15532118617，新3203128186537ns；85_candidate_70与47_candidate_3各自1接受、无材料map。η1.01598/.87737、κτ2.02617/1.66055、球正.38816/.31555；独宽材比.28434/.13425仍非全像证，整像弦下全0。续真三差全XYZ，不重做原sweep。
 
+- [C三真差后继](scripts/r940c_fit_three_integrable_position_weights_on_the_two_returned_macroscopic_contact_neighborhoods.py)：六源9c649以真sweep各1及各独宽实体恢复，局部三真差/二jet共同5×30权和180XYZ全域位置；完整角规96/12、120/15、168/21，全初D/双O3/三Gram/κ/两序球同形重测。正定guide仅提案、秩退化不冒全域独立；等待新实返。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -508,3 +508,5 @@
 - R938 [移动弦/隐面积18实际试0接受](notes/2026-12-01-r938-eighteen-proposed-changes-of-the-moving-chord-and-area-corrected-cubic-surface.md)：两实体数组与严幅未变，完整原账和失败范围保留。
 
 - R940C [两支实际移动平面更新](notes/2026-12-01-astra-r940c-two-actual-spatial-updates-from-the-moving-plane-sweeps.md)：各1物理接受及独宽记录，整像下证仍0。
+
+- R940C [真sweep父后的三独立物理差六件源](scripts/r940c_fit_three_integrable_position_weights_on_the_two_returned_macroscopic_contact_neighborhoods.py)：整材/整初D及同一实际端重读。
