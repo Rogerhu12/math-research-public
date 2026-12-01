@@ -96,14 +96,17 @@ class Grid(S.OriginalGrid):
         u = 2*np.pi*(np.arange(angles)+offset)/angles
         marks = np.concatenate([a+np.array([-.003,-.0015,0,.0015,.003])
                                 for a in 2*np.pi*np.arange(3)/3])
-        self.u = np.unique(np.mod(np.r_[u,marks],2*np.pi))
+        extra_angles=getattr(s.parent,'material_angular_nodes',())
+        self.u = np.unique(np.mod(np.r_[u,marks,extra_angles],2*np.pi))
         if offset == .5:
             self.h = np.linspace(0,B.END,phases)
         else:
             self.h = np.unique(np.r_[0.,B.END,B.END*(np.arange(phases-1)+offset)/(phases-1)])
         self.T = s.time(self.h)
         self.U = [B.angular(self.u,s.modes,d) for d in range(3)]
-        self.blocks = [(j,B.radial_points(s.m,j,radial,offset)) for j in range(6)]
+        native_radial=getattr(s.parent,'material_radial_nodes',{})
+        self.blocks = [(j,np.unique(np.r_[B.radial_points(s.m,j,radial,offset),
+                            native_radial.get(j,())])) for j in range(6)]
         self.labels = [(j,float(v)) for j,x in self.blocks for v in x]
         rad,metric,gamma,kg = [],[],[],[]
         for j,x in self.blocks:
@@ -143,6 +146,8 @@ class Grid(S.OriginalGrid):
                axes=list(self.point_shape),points=self.npoints,
                gaussian_range=[float(self.kg.min()),float(self.kg.max())],
                spatial_points_removed=False,time_slices_removed=False,
+               family_angular_nodes=len(extra_angles),
+               family_radial_nodes=sum(len(v) for v in native_radial.values()),
                parent_base_recomputed=isinstance(self.base,LiteralParentFrames),
                max_rss_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
         discard(self.base,self.metric,self.gamma,self.kg)
