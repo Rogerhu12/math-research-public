@@ -81,7 +81,37 @@ def marker_bounds(X):
     caps=[amp,dr*grad,r*grad,dr**2*hess,dr*(r*hess+grad),r*r*hess+r*grad]
     return [[x[0],x[1],x[2]+sym(rat(z))] for x,z in zip(X,caps)]
 
-def geom(table,t,mark):
+def tightened_wall(v,u,acc,n,E,F,GG,forms):
+    # The constant tangential subtractions may vary between interval cells.
+    # On the actual surface their dot products with the actual unit normal vanish.
+    mid=lambda x:(x.l+x.h)/2
+    vv=np.stack([mid(x) for x in v]);uu=np.stack([mid(x) for x in u])
+    e=(vv*vv).sum(axis=0);f=(vv*uu).sum(axis=0);g=(uu*uu).sum(axis=0);det=e*g-f*f
+    fixed=[]
+    for a,original in zip(acc,forms):
+        aa=np.stack([mid(x) for x in a]);av=(aa*vv).sum(axis=0);au=(aa*uu).sum(axis=0)
+        p=np.divide(g*av-f*au,det,out=np.zeros_like(det),where=det>1e-24)
+        q=np.divide(e*au-f*av,det,out=np.zeros_like(det),where=det>1e-24)
+        p=I(p);q=I(q);new=dots(n,[x-p*y-q*z for x,y,z in zip(a,v,u)])
+        lo=np.maximum(new.l,original.l);hi=np.minimum(new.h,original.h)
+        if np.any(lo>hi):raise ArithmeticError('inconsistent normal projections')
+        fixed.append(I(lo,hi))
+    L,M,N=fixed
+    lower=np.full_like(E.l,np.inf)
+    for sig in (-1,1):
+        aa=rat(cap)*E+sig*L;bb=rat(cap)*F+sig*M;cc=rat(cap)*GG+sig*N
+        direct=np.minimum(aa.l,(aa*cc-bb.square()).l)
+        theta=.5*np.arctan2(2*mid(bb),mid(aa)-mid(cc))
+        c=I(np.cos(theta));s=I(np.sin(theta));cs=c*s;c2=c.square();s2=s.square()
+        if np.any((c2+s2).l<=0):raise ArithmeticError('singular test directions')
+        x=c2*aa+2*cs*bb+s2*cc;y=s2*aa-2*cs*bb+c2*cc
+        off=cs*(cc-aa)+(c2-s2)*bb
+        det2=x*y-off.square()
+        rotated=np.minimum(np.maximum(x.l,y.l),det2.l)
+        lower=np.minimum(lower,np.maximum(direct,rotated))
+    return lower
+
+def geom(table,t,mark,tight=False):
     X=[list(G.at(a,t)) for a in table]
     if mark:X=marker_bounds(X)
     p,v,u,a,b,c=X
@@ -90,10 +120,17 @@ def geom(table,t,mark):
     root=nn.sqrt();n=[-x/root for x in w]
     E,F,GG=norm(v),dots(v,u),norm(u)
     L,M,N=[dots(n,z) for z in (a,b,c)]
-    kmin=np.inf
+    tests=[]
     for sign in (-1,1):
         e=rat(cap)*E+sign*L;f=rat(cap)*F+sign*M;g=rat(cap)*GG+sign*N
-        kmin=min(kmin,float(e.l.min()),float((e*g-f.square()).l.min()))
+        tests.append(np.minimum(e.l,(e*g-f.square()).l))
+    wall=np.minimum(*tests);miss=wall<=0
+    if tight and np.any(miss):
+        part=lambda a:[q[miss] for q in a]
+        refined=tightened_wall(part(v),part(u),[part(z) for z in (a,b,c)],part(n),
+                               E[miss],F[miss],GG[miss],part((L,M,N)))
+        wall[miss]=np.maximum(wall[miss],refined)
+    kmin=float(np.min(wall))
     radius=norm(p[:2]).sqrt()
     # Complement cannot contribute a preimage of the positive equatorial ray.
     # Both the upper and the lower reflected material charts are included.
