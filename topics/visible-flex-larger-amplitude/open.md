@@ -65,3 +65,5 @@ Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense
 六个最终行政件已完整静阅：原A1/S/十一完成父独立核，第一次只重建真实丢失00的全部D1–3，不冒原96/160恢复。公共executor先整核十一原ZIP/全check注解，随后仅接实际00父；全部十二真完才原standard refine/唯一freeze。新增checks:read已逐字核，common仅NFF立即pull先于journal；长原件读取也实际每小时核规则。main spec仍INACTIVE，A2由本真实ordinary commit确定后才独立新ref/唯一CLI首派；尚无child/PID新声明。[完整协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。
 
 219六个真实ordinary提交及67次NFF即时rebase、165唯一CLI首派/十二实际科学PID、159最后05原D3、160unit6→7原链及164真实D1全身份见[本次完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。220三证明全blob/独立main commit已核，220原全log待native恢复后先metadata再整读；不得虚写读完或据job绿灯判断原预算完成。
+
+Run163恢复A2已实际普通提交96ce38cab865a4000eeed9e8f08cc569c87fe857，六完整文件身份逐一核齐；public221实际46716800336/job142890987784 success，事实note实际22304e45e40e3ce13e38221c6ee6e2f25ab0a3b5。独立首启B保main DO_NOT_START，仅root在未曾尝试native CLI时可用专用branch一次gh CLI恢复原00；实际intent先上传、接收不明不重试，A2与八原源不变。00原状态已失，十一真父不重算，真十二完才原唯一freeze和全部refine。
