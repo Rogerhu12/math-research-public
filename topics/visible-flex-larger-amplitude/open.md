@@ -105,3 +105,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1258 — 真周期输入与完整厚闭环
 
 [R1258](results/R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md)付全角position/frame闭合和独立精确同g鞍领；另一个完整closed torus具有D<1.927、全reach≥.225、δmat>.49及δE>0。二者g不同。厚体vv/qv精确而qq实际未解，完整三维一阶式/周期兼容已给。继续真实物理联动和全g；固定极小B鞍领的大曲率不供厚度目标。
+
+## R1259 — 整纵行配平后继续真实剪切补偿
+
+[R1259](results/R1259-longitudinal-registration-on-the-thick-moving-torus-preserves-the-eight-witnesses-and-shortens-every-section-center.md)以共同Bishop锚/严格单调Q反函数保两deck及八真材料标签，Gram=(h0 dq+A dv)^2+ρ²dv²。各q各正相截面平均速度严格<1且有实际正界；A的全函数已给，末(0,0)误差>.008。完整systole/弯能论证排指定两物面的任意同g重标；下一步真实三维联动和全period，不再纯材料修正。

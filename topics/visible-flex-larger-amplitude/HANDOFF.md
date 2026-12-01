@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T09:42:21.066121+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至b5fd9d1f4e2300da390cc534092bac8e5467f592；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
+root于2026-12-01T09:46:56.118854+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至69a63c5406acf8216db28e22a826e74ba817f801；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -62,7 +62,7 @@ root于2026-12-01T09:42:21.066121+00:00在恢复后的本地partial shallow spar
 
 
 
-- Run158原S=A e60877cb…；完整frozen/refinement原文已整读：seed5、12D3零通过，同g三holdout误差.561763→.561762→.561757，floor=false。原audit的A1三×33/A2×65全完成，首normal-pair网格因NumPy负stride转Torch exit1；全父15465355615保留，Run162修layout后续原17全pairs/5全mesh。详[实际结论](notes/2026-12-01-run158-original-refinement-failure-and-audit-stride-error.md)。
+- Run158原完整精化已失败：同g末.5617568647688169，floor=false。原audit已付3×33+65时点，负stride转Torch exit1，原父15465355615保护；162接原17全点对/5全mesh。详[原证据](notes/2026-12-01-run158-original-refinement-failure-and-audit-stride-error.md)。
 
 
 
@@ -80,9 +80,9 @@ root于2026-12-01T09:42:21.066121+00:00在恢复后的本地partial shallow spar
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull c40ad135c1e9d8ad3a1bbba65c06c7cefc8fda97
 
-- **R1255/Run161。** 真四阶world-germ及三科学件在位；十行政件158927B，已修正确原request路径（无certificate），科学字节/预算不改。三独立S/A/O、全原父/六member/真producer绑定；264列/23496系数、40/160/640位、32256全盒×98方向不减。159尚无F3，161仍INACTIVE；见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)及[实际修复](notes/2026-12-01-local-execution-recovery-and-run161-request-path.md)。
+- **R1255/Run161。** 真四阶world-germ及三科学件、修正确request路径的十行政158927B已在位；264列/23496系数、三精度及32256全盒×98方向不减。159尚无F3，161 INACTIVE；保全部原父/三S/A/O。见[执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
-- **根15完整旧报告退件。** 194实际普通CLI已退Run125/132/135十终态报告，完整recipe+实际receipt后净325877B（仍扣导航），此前退件不重计。全部完整源参/原结论/独立输入/历史恢复保留，详[责任](notes/2026-12-01-run135-completed-reproducible-output-retirement.md)。
+- **根15退件。** 194真实CLI退125/132/135十终态报告，扣完整recipe/actual receipt后净325877B、导航另扣。旧收益不重计，全部源参/独立输入/历史恢复保留，见[责任](notes/2026-12-01-run135-completed-reproducible-output-retirement.md)。
 
 - **R1256。** 双高度全方块混合曲率同g嵌入、全世界2jet与零period已证；真四边未闭，帽/全tube/宏幅继续。
 
@@ -97,3 +97,5 @@ root于2026-12-01T09:42:21.066121+00:00在恢复后的本地partial shallow spar
 - **Run162。** 三完整科学件44881B已发布：只在原tt将负stride数组原序C-copy，原三源/g/F1–3不变且显式新adapter身份。真实父15465355615，复用已付3×33+65前缀，续原17整点对/5整mesh；行政链备齐后实际运行。见[合同](computations/run162-original-audit-layout-repair.md)。
 
 - **R1258。** 真角周期fold给独立同g saddle collar；另完整厚torus D<1.927、全reach≥.225、八真标签δmat>.49及δE>0。厚体vv/qv精确而qq实际未解，collar不冒厚体g。继续完整物理Gram返回，详[证明](results/R1258-a-closed-angular-fold-gives-an-exact-saddle-collar-and-a-thick-moving-torus-with-one-metric-row-left.md)。
+
+- **R1259。** 真全torus材料图保八标签及厚体几何，精确纵向Gram/面积，各正相每个截面中心严格短化；完整剪切A仍有>.008实误差。任意纯重标不能使指定两端物面同g，继续真实改形。[证明](results/R1259-longitudinal-registration-on-the-thick-moving-torus-preserves-the-eight-witnesses-and-shortens-every-section-center.md)。

@@ -429,3 +429,13 @@ R1258 真实NFF后立即pull --rebase：2026-12-01T09:41:43.782849+00:00 @ 5fdcd
 R1258 真实NFF后立即pull --rebase：2026-12-01T09:41:58.721335+00:00 @ a9dfd7953e1bed00d86ef585bcb2c0888a72e093；双README即核未变，保上游后继续推。
 
 R1258 真实NFF后立即pull --rebase：2026-12-01T09:42:21.066121+00:00 @ b5fd9d1f4e2300da390cc534092bac8e5467f592；双README即核未变，保上游后继续推。
+
+## R1259 — full material registration and actual section shortening
+
+完整10509B证明直接登记：双deck、共同Bishop锚、八标签、纵向/面积精确、各q正相Jensen缺口和指定两端任意重标障碍均已付。剪切仍实际未解，独立普通CLI提交立即推送后继续真实物理联动。R1258已实际push f9d7e3848cb9dd70695bbfd2cd43dc25fac3072a；其NFF即时rebase与规则记录全部保留。
+
+R1259 实际普通CLI pull：2026-12-01T09:46:28.501066+00:00 @ 0edde6fac73da968ae88a2fff9149986796c84f0，立即核双README未变，随后独立commit/push；未声称完成。
+
+R1259 真实NFF后立即pull --rebase：2026-12-01T09:46:44.434557+00:00 @ 4c18868a7eb22a2b33571dd3c7f03f5bcc4e5799；双README即核未变，保上游后继续推。
+
+R1259 真实NFF后立即pull --rebase：2026-12-01T09:46:56.118854+00:00 @ 69a63c5406acf8216db28e22a826e74ba817f801；双README即核未变，保上游后继续推。
