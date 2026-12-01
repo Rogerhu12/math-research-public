@@ -41,3 +41,10 @@
 - [R1705](results/R1705-original-weight-two-CM-congruence-and-deep-Hurwitz-vanishing.md)在原固定Weston有限例外外，以实际权二good-Hecke同余邻点造有向非裂Ribet格。固定权四Selmer消失给c_R(U_d)≠0，原潜在BT型经DS/CEGM给c_R(U_s)=0；同一五平滑全局单位的互反关系遂迫p|η⇒[z^(p²−3p)]℘=0，深度一亦可。实际深分离支的完整楔积化为u_d/u◦_d，分母单位；指定u_d非零、浅支及两导零仍待。未用高权表示替代真实权二型。
 - O2§§2–3、global全文及canonical源独审，root全文与原geometry/DS原文终核。q为原good-Hecke的odd元素，排从指定K诱导后做有向Ribet格；泛纤维邻点不被假定有p²同余深度。DS取a=(0,1)、J={1}、比权−(p−2),p−2，五平滑同一物理等式在t=1仍可用。
 - H前态逐字归档守限。R1704单推7dc55aed0bb2ba71c2b78b3078d842edcd895fbf；最新真实pull07:07:10，回执28327a8354cbbd691d510ad455f604e9043368c9。继续实际指定u_d和全局点格门，O0–O6全OPEN。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1706 深槽完整两位系数
+
+- [R1706](results/R1706-original-Hurwitz-two-digit-carry-and-finite-deep-coordinate.md)对同一物理z(v)的积分给首p²分母以前的整窗；p=6k−1时准确保留F₀=f(t)A(t^p)+t^(5k−1)E(t^p)的异常进位块，E常数由Wilson显式给定。原G_d成为安全权n=(k−1)p+2k的完整多项式系数；在Fp[T,t]/(T^k,t^p−T)中等价两位读取及导数式。与1705合得p|η所需的同一系数零，未证明其恒非零；指定u_d仍待。
+- O2独审实际留数、进位/异常常数和首末Frobenius箭头，root全文终核含有限代数(13)–(15)。不得把分子/分母各一p的异常块当零，也不把整个kp窗称真实积分整。未进行数值扫描或数学程序。
+- R1705已单推968fb60d98e56cb62ef3ef500ddc242e2878b75f。两系数条件仅缩小原门；继续实际整局部形变及指定总行非零，O0–O6全OPEN。

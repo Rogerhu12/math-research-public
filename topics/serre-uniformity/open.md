@@ -20,6 +20,8 @@ R1696/97在四固定d、独立充分大r,p及混合号原输入下，已分别�
 
 ## 原最低型的完整整格门
 
+[R1706](results/R1706-original-Hurwitz-two-digit-carry-and-finite-deep-coordinate.md)对同一物理z(v)的积分给首p²分母以前的整窗；p=6k−1时准确保留F₀=f(t)A(t^p)+t^(5k−1)E(t^p)的异常进位块，E常数由Wilson显式给定。原G_d成为安全权n=(k−1)p+2k的完整多项式系数；在Fp[T,t]/(T^k,t^p−T)中等价两位读取及导数式。与1705合得p|η所需的同一系数零，未证明其恒非零；指定u_d仍待。
+
 [R1705](results/R1705-original-weight-two-CM-congruence-and-deep-Hurwitz-vanishing.md)在原固定Weston有限例外外，以实际权二good-Hecke同余邻点造有向非裂Ribet格。固定权四Selmer消失给c_R(U_d)≠0，原潜在BT型经DS/CEGM给c_R(U_s)=0；同一五平滑全局单位的互反关系遂迫p|η⇒[z^(p²−3p)]℘=0，深度一亦可。实际深分离支的完整楔积化为u_d/u◦_d，分母单位；指定u_d非零、浅支及两导零仍待。未用高权表示替代真实权二型。
 
 [R1701](results/R1701-original-fixed-seven-division-Kummer-symbols-and-exact-local-leading-pairing.md)固定α=2+√−3的七平滑，原θ=ω/λ射线类由V_j=(x(P_j)³−a₇)⁻¹直接给出。真实corestriction/Mackey把每个惰ℓ的原C_ℓ写为Δ₂/〈Fr〉的加权有限域幂符号，仅除|Δ₁|，允许p|f而无1/f。原整奇窗ρ聚成M_ℓ，保全部G★得同一H(x)∈pO及H/(pCℓ₀)=−x·N。另在实际LT坐标以截对数及Steinberg顶层锁定深轴尺度−s₀A/(νσ₀(d_p)^p)，故[z^(4p−4)]℘为单位。此单位只校准原泛函；指定H(x)/p非零仍待。
