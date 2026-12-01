@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-19:19:56公开、19:20:46私库已在新执行端 /dev/shm/rank2-native-20261201-1918 完成blob:none/main/cone sparse克隆及真pull，四README未变，QUEUE正确。旧环境、全部中断与旧读点保[完整交接](HANDOFF-before-recovery-receipt-20261201-1927.md)。19:10 API限额中断264的open/index/log；原生维护补写前执行端再次消失，挂起patch任务已终止，未有原生commit/push回执。19:26:57确认远端H未改；API恢复后逐字补齐缺失记录。18:56:57全账户完整jobs检查41未完，未新增CI。本地只做文本/Git维护；持续恢复原生拉取与逐条发表。
+19:19:56公开、19:20:46私库已在 /dev/shm/rank2-native-20261201-1918 完成blob:none/main/cone sparse克隆及真pull，四README未变，QUEUE正确；随后执行端又消失，19:53:10重试仍不可用。264中断补录及全部旧恢复细节保[完整交接](HANDOFF-before-recovery-receipt-20261201-1927.md)，无原生commit/push回执不冒称已推。API19:26恢复后按根8/17逐条小文本发表。19:56:43刷新全部15自有仓库、75状态及17个run完整jobs，42未完，零错误/漏页；未新增CI。持续恢复原生拉取与发表。
 
 ## 最后成功真实拉取
 
@@ -30,13 +30,13 @@ ordinary ray p split KI、χ137=−：原ST测度A(−1)=Y，A²=C·两native Ka
 
 SS原两变量整det给v_p c_p⁺≥整个usual维d，恰2充分但频率未知；raw Coleman保原p Euler。极小global列的真finite row与Cartier²已证所有充分大惰p均[z^p]K=[z^(2p−1)]K=0 modp，旧Fricke/全角/winding低unit门关闭。真正下一整读数R_p=[z^(2p)]K2+2Bp[z^p]K保Bp一次分母，bad d≥4迫零，rank2未自动迫零。完整系数a_(i+sN)、h_(i+sN)估价≥d−s。最新[真局部余行及原全局一次类](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)：D_j=a_(p+jN)、B_j=a_(1+(j+1)N)，R=D_(p+1)−D1−D_(2p)与D0为局部对偶基，R在usual线上为同构；R_X=(D_(p+2)−D2)/2−B_(p+1)^p+D1满足ΔγR_X=cγR。原完整g的此读数就是实际第二分点方向全局usual类κ_X的local Kummer坐标，非零⇒d=2⇒原whole Sha[p∞]=0。无穷p非零仍欠；所有旧SS式及全部137/平滑/周期保[完整原档](HANDOFF-before-api-original-ss-low-mixed-coefficients-always-vanish-20261201.md)。
 
-原Hall首r_q偶且<e/2，忠实范数核O秩1、whole Sha=J⊕J。j标真整除z^(j−1)，全mixed多项式和signed CT给控制w。指定原usual类x可达真H_n=kx；y=x时用actual κ_z²T socle，w加≤1；同x至多一mixed slope真二阶升，终w≤r_q+(d−4)/2<3e/4，d−2≤r_q。d=2、w=0均未证。[真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。同一组d−1私标全遗漏面C_i实现原正usual基；完整D的负β每私标sing、首q strict，原whole usual注入D；U/D=(Cp)^(d−1)处处不歧且所有标记全裂，DC_i/D联合无交并逐一分裂原基类。
+原短惯性t₀/C保持不动。实际Hall深w_t偶且<e/2；旧t上真横截局部条件与新增导子全split已付，[whole Sha(A_C)=M²有限且len M≤w_t](results/R1082-the-full-usual-group-of-the-specified-short-inert-norm-kernel-is-finite-and-its-even-blocks-have-half-length-at-most-its-actual-hall-depth.md)，全块偶长、p灭。完整娘导数在最浅regular J变形的首值张满H=S(t₀)，故固定A_C的整个z-socle在同一regular合成域cap。反向可保A_J整个whole Sha在pure regular L单射，同时任指定正类D_J(x)在同一固定C L中cap；两箭头不能混同。旧指定末点、全私标遗漏面及w≤r_q+(d−4)/2的完整路线保[原档](HANDOFF-before-api-original-fixed-short-inert-entire-transverse-span-20261201.md)。
 
 同一任深strong inert t，原全Hall高支/长多项式和old fibers给mixed D_c/L_(i−1)的whole WC核非usual，原usual全注入；原ξ在good D_c存活、U=C L_i分裂。pure L_i到顶a仍保ξ，old-strict usual S_i=k res x；N_(U/L_i)M=pM、真点格直和，整个usual限制核恰res ξ线。另一箭头U/D_c处处不歧，负Z地方norm却非全域；δ_DZ∈whole辅助Sha(A_C/D)[π]且所有层均π本原：真faithful compact源与负Z的CT仅t处χ·正余点一项非零，含top；present时源是本原Hall点。对whole第一输入，父层正值res u恰是此B的usual π² lift右核；原x无须div也升层，原div时另有整Kummer方图。不能换成原ξ非可除。[纯层全核](results/R1082-the-only-usual-class-lost-from-each-pure-deep-layer-is-the-prescribed-class.md)。
 
 最新同一strong t整紧Sel格S_i=O T⊕O[X]/F_i·v，F_i=(X^(p^i)−1)/(X−1)，其norm到下层第二summand整满。MR6.1/6.3付每mixed residual1支的Sel corank1；顶层只用真实finite G_a（transverse在此不必G稳定）。实际MW由缺角monic积D_i给出，辅助Sha全可除、corank B_i=deg D_i；完整norm到present D_c恰pure N_(L_i/L_(i−1))M ⊕π_i^(1+B_i)J_c。更强，同一完整W_a的所有层零角因子到首ζ_p^b各真费一z，加首norm一z≤w+1，故全塔无非挠分量的原B_(h,c)总数≤w，任意深仍同一界；不能据此抹原Sha可除部分。
 
-regular新轴局地H¹=0、真Euler单位保原137/32。指定短J的whole Sha(AJ)=M²且len M≤w+1<e，w≤1即原whole Sha[p∞]=0；可选任意秩V使原本原点为整Norm、全MW=O[G]P且whole WC限制单。实际一级障碍Bq可任处方，浅奇深严格下降；最小深w偶、B0≠0。真二阶点变形与全usual三槽反射给[最小圆精确群](results/R1082-the-full-second-variation-of-the-marked-split-circle-point-and-the-exact-two-slot-faithful-group.md)：whole Sha(AJ)=(O/z)^2⊕(O/z²)^(d−2)，负δZ唯一长1。真实切向D=L·(Bq(u,Z),Cq)是同构；单q可使任指定正x的δJ(x)在pure Jq cap，原x在JJq cap。若B0(x,Z)≠0则必Bq(u,Z)≠0，Z不能同时是pure usual norm。偶深0与基域whole有限仍欠。原constant flats、全fiber整Norm及所有强惰D上的pS_D=resS_K、p²S_D0/完整old-local Smith费用保[此前全regular记录](HANDOFF-before-api-original-one-prime-tangent-capitulation-20261201.md)。
+regular新轴局地H¹=0、真Euler单位保原137/32。指定短J的whole Sha(AJ)=M²且len M≤w+1<e，w≤1即原whole Sha[p∞]=0；可选任意秩V使原本原点为整Norm、全MW=O[G]P且whole WC限制单。实际一级障碍Bq可任处方，浅奇深严格下降；最小深w偶、B0≠0。真二阶点变形与全usual三槽反射给[最小圆精确群](results/R1082-the-full-second-variation-of-the-marked-split-circle-point-and-the-exact-two-slot-faithful-group.md)：whole Sha(AJ)=(O/z)^2⊕(O/z²)^(d−2)，负δZ唯一长1。真实切向D=L·(Bq(u,Z),Cq)是同构；单q可使任指定正x的δJ(x)在pure Jq cap，原x在JJq cap。若B0(x,Z)≠0则必Bq(u,Z)≠0，Z不能同时是pure usual norm。偶深0与基域whole有限仍欠。原constant flats、全fiber整Norm及旧全强标strict=0的mixed D上pS_D=resS_K、p²S_D0/完整old-local Smith费用保[此前全regular记录](HANDOFF-before-api-original-one-prime-tangent-capitulation-20261201.md)。
 
 ## E219：较小原扭曲地方
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-short-inert-entire-transverse-span-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-inert-cap-with-whole-regular-injection-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-fixed-short-inert-entire-transverse-span](results/R1082-spanning-the-whole-transverse-space-with-the-original-derivative-at-one-fixed-short-inert-prime.md)：保持原短t₀不变，真实横截三槽底kv₀与任处方混合行使所有实际首惯性导出张满H；任x仅添一个regular方向。固定A_C整个z-Sha socle在共同regular合成域cap；主E/Q仍待。 正文ab1d8ff0f189167c775397ab1509e37dfecd7e07；执行端不可用期间依根8/17以Contents小文本发表。
+[original-fixed-inert-cap-with-whole-regular-injection](results/R1082-preserving-the-old-faithful-group-and-splitting-a-specified-class-after-adjoining-the-fixed-inert-circle.md)：同一固定J/C：可在pure regular L上保整个旧Sha(A_J)单射，却令任指定正类在CL真cap；处方来自t₀真实惯性二槽，full dual finite norm已付。仍缺同一C层所需负dual norm。 正文2965f96292bbd000f7d8fbbb5a90f66eac7affb2；执行端不可用期间依根8/17以Contents小文本发表。
