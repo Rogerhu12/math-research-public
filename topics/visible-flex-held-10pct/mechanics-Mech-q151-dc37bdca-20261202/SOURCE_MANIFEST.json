@@ -19,8 +19,60 @@
       "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
-  "metric_relative_bound_source_R153": 5.590867e-07,
+  "metric_relative_bound_source_R153": 5.590867e-7,
   "source_is_finite_numeric_geometry": true,
   "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
-  "first_mechanics_run": 46709564962
+  "first_mechanics_run": 46709564962,
+  "engineering_runs": [
+    {
+      "run": 46709564962,
+      "source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
+      "scope": "prescribed phase two levels and first releases",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46713691421,
+      "source_commit": "5698e89dfe47e1263895e5d98c57f4ebf5b88e45",
+      "scope": "actual saved candidate enrichment and held paths",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46715502967,
+      "source_commit": "aea054046006848468fbb1e70c2246b5cb61cb1f",
+      "scope": "full phase face envelope and K48/K64 independent quadrature",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46718637047,
+      "source_commit": "774cd645fb21b91aac20cff4285c4b4d960cf4ed",
+      "scope": "low transverse constrained perturbations",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46720253136,
+      "source_commit": "56b95c3bd1989349f3b7f86a690c35db1058c21a",
+      "scope": "strict prescribed clamp paths and K64/80/96 convergence",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46724617539,
+      "source_commit": "f9e75d38c7bf19b704d2c45004e7a9767f70f884",
+      "scope": "compact engineering summary v2",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    },
+    {
+      "run": 46726262173,
+      "source_commit": "878b3f26fa73a05c61b9b631aeece4cb593258e6",
+      "scope": "natural revolution release with q151 polar patches held",
+      "completion_and_convergence": "Read case run.json and numerical residual records; source registration does not assert convergence."
+    }
+  ],
+  "rule_reads": {
+    "last_cloud_check_UTC": "2026-12-01T19:32:00Z",
+    "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
+    "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+    "note": "Both original partial clones and pulls completed. During terminal unavailability, supported cloud reads and atomic non-force writes continued."
+  }
 }
