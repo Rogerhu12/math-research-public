@@ -122,6 +122,7 @@ def main():
     parser.add_argument('--coorientation', action='store_true')
     parser.add_argument('--component-coorientation', action='store_true')
     parser.add_argument('--normal-pose', action='store_true')
+    parser.add_argument('--feasibility-restoration', action='store_true')
     parser.add_argument('--material-witness', choices=('triangle','opposite-chord'), default='triangle')
     parser.add_argument('--physical-fixture', action='store_true')
     args, rest = parser.parse_known_args()
@@ -161,7 +162,10 @@ def main():
     R.C.solve_direction = C.solve_direction
     original_emit = R.emit
     R.emit = lambda stage, **kw: original_emit(stage.replace('rolled-spacetime', 'registered-family-spacetime'), **kw)
+    restore = module('3f95_root_full_feasibility_restoration') if args.feasibility_restoration else None
     R.emit('literal-registered-complete-family-source', **identity,
+           feasibility_restoration=args.feasibility_restoration,
+           restoration_source=digest(restore.__file__) if restore is not None else None,
            driver_source=digest(__file__), full_normal_source=digest(normal.__file__),
            coorientation_guard=args.coorientation or args.component_coorientation,
            coorientation_source=coorientation_source,
@@ -206,7 +210,10 @@ def main():
                observation=grid.evaluate(coefficients), parent=physical.physical,
                metric=physical.original.metric_id, whole_continuous_proof=False)
         return
-    R.main()
+    if restore is not None:
+        restore.main(C)
+    else:
+        R.main()
 
 
 if __name__ == '__main__':
