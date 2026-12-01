@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-ss-local-complement-real-global-derivative-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-short-inert-whole-sha-even-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-ss-local-complement-real-global-derivative](results/R1082-a-complementary-ordinary-local-coordinate-and-the-first-derivative-of-the-complete-elliptic-unit.md)：实际LT高系数给usual局部坐标R及其真一阶导数R_X。原g的一次全局类κ_X确属usual Selmer，R_X(g)是其local Kummer值，非零⇒原Sha[p∞]=0；无穷非零未付。 正文798057f6bdbaad1e3167883034ac8194605b9a3d；执行端不可用期间依根8/17以Contents小文本发表。
+[original-fixed-short-inert-whole-sha-even-bound](results/R1082-the-full-usual-group-of-the-specified-short-inert-norm-kernel-is-finite-and-its-even-blocks-have-half-length-at-most-its-actual-hall-depth.md)：原指定短惯性C本身：whole usual Sha(A_C/K)=M²有限，所有块偶长，len M≤原Hall深w_t<e/2，故p灭；旧t的真实横截局部条件已付，新增导子域在那里全split。 正文cc786f13af553da98894f7f97c8d179826c113bf；执行端不可用期间依根8/17以Contents小文本发表。
