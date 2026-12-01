@@ -457,3 +457,12 @@ finite_angle_ultra完整独核8件653bc231和原native_charts/H88 projective tra
 finite_angle_ultra全文核dd5189ac/7f4cb480及cfg6dc550/WF8a71f514、原AreaCharts/TimeBands/Observed/two_endpoints接口。w先由原7步/25maps的geo=1真六迹copy，再安装官15517467768四步q/26maps，后来不写w；冻结原g不换。slots=[last,0,三个真pulse]，初末各有真实独立XYZ且初端专步，内部pulse端值/两导零保持原拼接C²。
 
 new_site_limit16是最多16支撑，每支10 scalar×XYZ，非仅16自由度。5块按各真time权将全Gram/κ/两序球合一次LP；trial任端移动，在安装接受前必按candidate前9实节点包全初D及两手性material和整像，不能借原固定双端证。两端实际K乘积由当前Y与同一旧w分别计算，旧观测不重跑，只给新pulse times与真实trial付新费。全域2网/连续曲率仍明确区分，当前初端违反通过真实释放解决，无新诊断门。
+
+
+## 2026-12-01 — 共享螺旋节点真2及两邻接实体弧
+
+<!-- reviewed-publication-key: r938-the-actual-two-physical-shared-junction-changes -->
+
+根全文核84750beb及实际job142853523530/run46706373282/headbe2fae506bde01d4541d53256bf5c709bb8f23f0；官15522352612/191230B/SHA9cc74fc2e33a3cb48915f42e5251584119dd0a096d355c0cea17e020ca9db0bc。新closing1905362307846ns、旧双钟1724908893252ns分列；2接受/57试，stdout未给cursor，留官方history读取。
+
+新q9b48f10da81535eb4681d0386efd5844173e34f6756960e5b283fdea077a8427。真实共享node18偶槽非零max.0025604057910841014，非只改独立边内峰；η.9872368843→.9868364693，κτ1.7808576656→1.7754623002，双序球1.7462440283→1.7401491083，λmin .3244177449。两真端固定保δmat≥1302128926805521/4503599627370496、D≤431093894299819/448600744132608、像0；厚度/同g仍失败，继续改变相邻真实空间弧。
