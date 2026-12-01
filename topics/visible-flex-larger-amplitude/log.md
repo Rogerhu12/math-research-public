@@ -163,3 +163,9 @@ R1246完整证明全M与正相对C的真正非小数据正帽边值：全盘H峰
 在R1245原有限全角肩论证上，新增完整保护spindle带的内平行凸核与正平行闭参考，证明其真实reach≥.1；利用整位置/frame的有限差、短弦投影、坐标Jacobian正性、整角degree1及固定参考角径向单调，证明从真pole到新rim的整个实际盘一一。范围因此从smooth immersion升级为smooth embedded disk。没有把辅助参考tube或局部II界升级为本题全闭reach。完整新版27331B/SHA 9c09007b5b11b7456f032c2200eb0678d338b379e87d78ad42cf3dd013053225；旧19917B已在175真实main历史保全，仅新增全证明及显示数学格式。
 
 本条公共Actions真实CLI pull于2026-12-01T04:38:05.923889+00:00至e113e1bb7ae077d93a915b3f9941c437a3122a75后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## OBS176-Run157-uploads — Astra-larger-e4e2a2bf-20261126
+
+以实际job/artifact API记录Run157十个已上传的原设计完整原件、十个after-upload行政失败、两原worker仍运行的04:32:40观察。完整读原after/workflow，发现裸artifact-digest与API sha256:前缀直接比较的表示缺陷；未将未读的真实异常文本冒成已见traceback。独立行政A2规范摘要与恢复全部实际父原件正在准备，原S/A科学与预算不动。另记录Run156host在03:45:56 cancelled，但其原科学及raw上传此前已success；不改科学exit0或失败精化结论。原始完整note6678B/SHA 7e99b51e349d5ffad907672e8b1eb052931932f3f87e74b09b1869dbef7c3c19。
+
+本条公共Actions真实CLI pull于2026-12-01T04:38:09.900974+00:00至ca00c406287d90d6bb07dccc7c996ddda4428aa3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

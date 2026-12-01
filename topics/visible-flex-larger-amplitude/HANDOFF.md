@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T04:38:05.923889+00:00在公共Actions临时partial sparse clone真实git pull --rebase至e113e1bb7ae077d93a915b3f9941c437a3122a75；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T04:38:09.900974+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ca00c406287d90d6bb07dccc7c996ddda4428aa3；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -16,7 +16,7 @@ root于2026-12-01T04:38:05.923889+00:00在公共Actions临时partial sparse clon
 
 ## 当前研究
 
-- Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；原child108982于02:21:18.901873自然exit0，12stage/256步全完。唯一冻g 8909573a后六fixed与三refit均零接受，末doubled196800点误差.08233166046527529，未达标。原完整artifact15444643626已上传，10184747B/digest4cb4b1d3；上传后行政发布当02:41仍运行。见notes/2026-12-01-run156-complete-original-budget-and-unsuccessful-refinement.md，原源参/报告/字/网格均保。
+- Run156原source c8679fd6782edf31091678283fa924faa130f31a，run46519269848/job142203280356原12stage/256步自然exit0；冻g8909573a后九阶段零接受、末doubled196800误差.08233166046527529，未达标。完整artifact15444643626已上传；host job后来03:45:56 cancelled，科学/upload已success，行政末步未完、取消原因未直接见原log。原源参/报告/字/网格保留，详新上传观察及原完整失败说明。
 - Run155/154完整prepared未启仍保控制eb05d393ff85a5918b2912d407b0a681913d0b07/69267023a345d1920fcf9ad66a7f73d89ab887fc，不补造PID/g/结果。未来156行政元数据优化仅全源备稿，须真实完整parent与独立行政身份后续，活source不动。
 - R1228实际全512cells/24轮/524288比较在run46530932973全正。真闭非凸比较族D<3.693/reach≥.4025/δmat>.817/闭δE>0；全带同g exact，两帽共同g未付。原完整result在157d7852a3cfc6d578ac2c2122570eaf2dbededf，大raw保artifact15431696325；生产者22:50:18.035536UTC真pull9966d5ce3add39a6c86a1de6741a81231f0c2a48核双README未变。
 - R1229完整曲极帽小数据图已刊：含m2真Cartesian中心/forced均值/全半线全角存在唯一/world闭合，回传一个完整函数；全非平口collar、另一bank、宏幅准入和全闭管仍须付。正准备所有相位共同f的真实全帽BVP，原156静态平接口路线并行。
@@ -55,3 +55,5 @@ root于2026-12-01T04:38:05.923889+00:00在公共Actions临时partial sparse clon
 - **R1245。** 实际a=.68,R=1.10盘经固定平滑过零接有限整角负肩，长度.011–.014，|S|op<4.22、负Gauss量>.14、一轴返π/2。新增闭凸参考tube和πF全极到rim一一证明整盘确embedded；另一轴/全M/共同g闭补面与全闭reach仍未付。
 
 - **R1246。** 同一正球盘可全局唯一指定任意光滑半转零均值M，或任意正C的相对全形；完整峰值界、rim能量反射及全阶Schauder闭性已付。P仅在明确导数域另有全局存在。变K至simple零的全帽只获C1,1及真rim Fqq，不冒整C²过零/全Q/全闭reach。
+
+- Run157：04:32:40实际ten seed原science与raw upload均success、after-upload登记failure，seed1/11当时仍science。十份真实raw artifact在notes/2026-12-01-run157-original-uploads-and-administrative-digest-repair.md；裸SHA与API sha256:直接比较是实际源码缺陷，独立A2恢复原父receipt中，不动S/预算，不以缺receipt新跑design。

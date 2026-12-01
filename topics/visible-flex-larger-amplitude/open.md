@@ -10,7 +10,7 @@
 
 Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356已完成原12stage/256步并自然exit0；九个同冻g阶段零接受，末doubled196800点误差.08233166046527529。原artifact15444643626已实际上传；这次输入未达标，未证明失败机制或一般障碍。全原报告/字/网格保留，见notes/2026-12-01-run156-complete-original-budget-and-unsuccessful-refinement.md；继续Run157完整新构造与真实帽边界匹配。
 
-Run157全包已由173普通CLI刊main；S=A7255a38d9031b52be2c1971e4ce256a00c78c9ec。真实首启46570720344已success，实际科学design46570754223的12seed均有真实solver child，原初始完整note见notes/run157-curved-caps-46570754223.json及notes/2026-12-01-run157-actual-first-launch-and-twelve-original-design-children.md。原1/1024幅窗、全D1–D3、唯一freeze、F1–F3及全audit不变；仍须真实阶段、同g精化和连续全reach，不以已启动或step success冒求解成功。
+Run157原S=A7255a38d9031b52be2c1971e4ce256a00c78c9ec、实际design46570754223继续原完整输入。04:32:40观测十seed原science及完整raw upload成功，随后行政登记失败；seed1/11仍原science。完整原件API身份与摘要表示缺陷见notes/2026-12-01-run157-original-uploads-and-administrative-digest-repair.md。独立A2正恢复真实父链和缺失receipt；不伪造旧wave、不把缺receipt当fresh design。唯一freeze须等12真实D3，F1–F3及全audit预算原样，连续全reach仍未付。
 
 ## 静态闭焊与宏幅
 
