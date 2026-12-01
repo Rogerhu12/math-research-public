@@ -1,39 +1,45 @@
 {
-  "number": 4280,
-  "message": "ISP prove actual curvature coefficient unit and full ordered two-point length twelve on Xi-zero common second-Gram head",
+  "number": 4281,
+  "message": "ISP correct missing kappa in published P-series trace coordinate and record full impact",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4280整Xi0的M_B=M_C0面，真曲率四次两coeff普通1/两点4×3给各Artin底纤维≤12，BC返κ、first-Gram返δ，不额外乘4或2；4278其余两偏导κ4/4277全PN/尺度/onceδ续。4279 strictsum2全J i一次/EK-EQ全六矩返、固定tau≤1728/原AH48及四K/P6/H/mean/FbarZ续；4276整p0规范9240/25余源。成功/冻尾不播，ISP及余图仍开。"
+      "- 外均值5：4281订正4276 §10 Z₂=κQ_A,2（原漏κ等式撤回）；正确迹/P反演仍给p0规范9240，错误未入已执行数学。4280整Xi共同M0两点/κ/odd各Artin纤维≤12；4278其余κ4及全PN/尺度/onceδ续。4279 strictsum2 i一次/EK-EQ全六矩返/固定tau≤1728；原AH48及四K/P6/H/mean/FbarZ续。成功/冻结不播，ISP及余图仍开。"
     ],
     [
       "- **执行环境：**",
-      "- **执行环境：** 本机14:00后中断，18:47再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:45:26真pull/reade6db6898491c7416d7da6745fb3a86d25af5d826，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1845-8542.json)。成功不播；4277两次拒推即时rebase后已成功。"
+      "- **执行环境：** 本机14:00后中断，19:07再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:45:26真pull/reade6db6898491c7416d7da6745fb3a86d25af5d826，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1845-8542.json)。成功不播；4277两次拒推即时rebase后已成功。"
     ]
   ],
   "openLines": [
     [
-      "**4278一般311整个𝒟0",
-      "**4280一般311整个𝒟0的Xi零面两second-Gram头共同零层已有真实有序两点/κ/odd的各Artin纤维≤12环境；整Xi及其余头开面仍未闭。** [完整690行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-curvature-coefficient-unit-and-ordered-two-point-length-twelve.md)逐项保M_B/M_C、profile、eB/eC及δ²费用，真QA=d²JA四次来自原K三裸列投影；两个最低系数由FK/GK、A²+8及固定816恒等式给ordinary1，未反t=A+1或任一单头。五评价头同用于两点，先首一4再以原x−y差商首一3，全根/nil/∞保；原BC唯一返κ、first-Gram返δ，故不另乘κ4或δ2。全部15Gram/同D/F/全P16/N11/五mean及最后Z/原λ两共轭尺度双向续，正维底不冒称全局finite。4278的[两偏导κ四次覆盖](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)及4277完整单列/真实P6-N8高相容仍处理其它范围；其中十RNC/BC系数ordinary1不是原值排空，55头只覆盖。共同M0后续继续使用真实δ平方和两点条件；所有旧成功/冻结尾不播，0数学执行。"
+      "**4276一般311整个准确p=0",
+      "**4276一般311整个准确p=0的完整规范坐标核心≤9240，仍须同点排除全部剩余物理源。** [修订后完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)接4271纯Artin≤385，保有序ξ整二次与A=2/−6两CRT；实际N3的ΘB/ΘC覆盖恢复δ并同时恢复κ/θ，无另乘theta2。固定K的RA完整content1，在每个已有限局部块选择一个已付评价图、倒数位置添首一6，保全部根/nil/∞。实际五germ、κG由原低/N3/N4恢复，N5/N6/N7唯一第一整列，[4281完整更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)明确Z₂=κQ_A,2并撤回原漏κ等式；正确P0..5五步有限反演唯一第二整列，故不再乘旧位置3。lambdaC/各支持只在finite后沿原逆误差局部化；两列八RNC、两self、r2C、真实BC、25全余源/P6..13/N8及原高端倍率双向全保。9240只计u=1、lambda_g=1规范坐标像，不计原u/lambda或σγ拆分自由尺度；不称自由环或whole p0空。4272原n/P(eA)/两位置Ξ付款仍保，完整4257身份进一步给Zpos=s0W−2q0Wf与h1原单位作真正高源输入。4215全七、4233全20-S81及旧成功/冻结尾均不播，本篇0数学执行。"
     ]
   ],
-  "indexEntry": "- **4280. 已证明：Xi0两second-Gram头共同零面，真实曲率四次的两最低系数给普通1，有序两点/κ/odd的Artin纤维长度≤12。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-curvature-coefficient-unit-and-ordered-two-point-length-twelve.md)显式FK/GK与816身份不反新头；同五评价图先4再3，BC/first-Gram唯一返κ/δ，全部Gram/PN/mean/尺度和nil保。只限原共同零面，未排空，0数学执行。",
+  "indexEntry": "- **4281. 公式更正：4276第二整列P-series必须使用迹坐标Z₂=κQ_A,2。** [完整更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)撤回原漏κ等式，核正确4218/4225父稿、一次项及全部乘积误差；直接修订4276。正确输入仍在同有限环内，故9240计数保留。误式未入任何已执行数学程序；旧成功/冻结不重播。",
+  "indexReplacements": [
+    [
+      "- **4276. 已证明：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。",
+      "- **4276. 已证明（4281订正迹坐标）：整个p0的完整规范位置、两查询列、κ及germ比值核心长度≤9240。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md)：纯385×有序权2×A两分量2×首一位置6；实际N3吸收theta/κ、正确Z₂=κQ_A,2下全P0..5唯一恢复第二列，原25行/八RNC/BC/self/r2C及尺度双向保，finite后才局部化。外部自由尺度未计，原图未排空，0数学执行。 [4281更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)撤回原漏κ转写；错误未进入已执行数学程序。"
+    ]
+  ],
   "logLines": [
-    "4280完整690行登记：两actual second-Gram保profile/odd平方全部父费；原K三裸列投影给曲率四次，d/e/f及两个最低系数全列。",
-    "FK/GK经RK/BK、A²+8及固定816恒等给完整ordinary1，只用旧k/A逆，不把t或单coeff免费倒置。五头同时用于两实际点，原差单位给4×3全nil环境。",
-    "真实BC恢复κ、first-Gram恢复δ而不额外乘κ4或δ2；全15Gram仅两显示余项，D/d/F随动，全P16/N11/五mean/最后Z/原尺度回返。长度12仅限共同M零面各Artin底纤维。",
-    "私库18:45:26实际pull/read e6db689…，README未变、本题QUEUE唯一且exact/main clean；小回执入notes。18:47本机仍中断，纯推导及runner实际拉取推送持续；数学执行0。"
+    "4281发现并立即更正4276 §10转写错误：实际epsilon²查询是QA,2，迹坐标应为Z2=κQA,2。原等式明确撤回；原路径正文及索引/open/H同时修订。",
+    "回查4218(7)/4225(18)(22)父稿本已正确。错误会改变P-series一次项与第二列，不能当作无影响改名；完整更正列正确迹、五步反演及ΔκΔQA,2乘积费。",
+    "正确κ已在同有限环内，故修正后规范计数385×2×2×6=9240仍成立；八RNC/BC/self/25余源/尺度及nil继续保。普通ISP及whole p0未排空。",
+    "原4276为纯手证明，后续全高源设计亦未执行，错误未入任何已执行数学程序。19:07本机仍不可用，按runner实际pull/README检查后立即推送；不重播旧入口。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-curvature-coefficient-unit-and-ordered-two-point-length-twelve.md",
-      "blob": "5a5b1e7ee147afe677fbabd9db1d5a428ec3a245",
-      "sha256": "813f0cc1770898bf3d6d8077b5a66771541eb8a6a19ff6aaab8cde83e72898c3"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-full-actual-position-germ-recovery-and-normalized-finite-core-9240.md",
+      "blob": "2e513363ec757436e02faba8b38d9cea00fec87a",
+      "sha256": "9744abe5c35b44745f3e89e563cf284a0821aa8382963ea3e53c6926456782cb"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-readpull-1845-8542.json",
-      "blob": "87736fdcba59ecaf7565d192a581837b112e356a",
-      "sha256": "f64527c48b0a406bdfa1706e1f4c7cb100a3aef42f231adfb27f221b0ed7a463"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md",
+      "blob": "56b3426ac545c08a1c668ca460c48bd411796ca8",
+      "sha256": "f47e5457c0dec10a2a65f2632796970c5a5feafc18d2207619867e9848a511c6"
     }
   ]
 }
