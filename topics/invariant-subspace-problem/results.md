@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4246. 已证明：strictsum2准确p0全RNC一次头零层的有限位置核心。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-RNC-linear-head-zero-finite-marked-and-active-position-core.md)：整虚二次ζ的RNC递推、四Hankel旧普通1及原primitive对支付d1/ξ/g；整S6的两三次结式R非零、deg≤81，ν首一三次给≤243；方向ΔB普通逆及A递推再给实际i首一二次，明确位置≤486。两查询、所有根/nil与原费用保，ρ/rest/权/尺度未计；未称空性或全p0有限。纯手，无新数学执行。
+
 - **严格总和二 p=0 两图的全 primitive 方向、实际首一二次与完整28源二元接口** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md)。实际K自极/切向和两a/b Bezout经B0²/四Bj^10/N^38有限普通返回，方向十RNC头生成1；只合真实i-RNC得全图首一QZ，χ一次恢复后保原定义FbarZ，共28真实余式/56列。整两根/nil/全部原费与尺度保留，48/144只Artin纤维；无逆调整延续纯位置norm非零，未证原空，0数学执行。
 
 - **严格总和二 p=0 的真实 rest pencil、完整物理恢复与非零纯位置必要式** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-rest-pencil-full-recovery-and-pure-position-constraint.md)。准确p0由4241付q；三rest整三次6根×v²×j2²、i列/χ与全部原27源双向，任意位置Artin纤维规范≤48、含实际三次尺度≤144。新正乘Z=σ⁵χ与原P内容、完整24再添两Z根的48 norm，σ0全支极点96给非零纯C(σ,ρ)∈I+(p)，所有泛域分母正清保零纤维。仅位置必要曲线，未证全部有限或空；全文0数学执行。

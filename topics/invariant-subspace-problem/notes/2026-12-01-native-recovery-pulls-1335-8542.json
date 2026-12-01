@@ -1,0 +1,44 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "kind": "environment-reset-and-actual-native-pull-recovery",
+  "mathematicalExecutions": 0,
+  "public": {
+    "session": "Astra-ISP-8542378f-20261127",
+    "kind": "actual-native-recovery-partial-clone-pull-ff-only",
+    "repository": "math-research-public",
+    "path": "/tmp/isp-8542-native-public-20261201-1337",
+    "cloneStartUTC": "2026-12-01T13:34:35.680612+00:00",
+    "before": "bb8c18e700cc2970419fe4243e0eccc1834c4051",
+    "after": "bb8c18e700cc2970419fe4243e0eccc1834c4051",
+    "startUTC": "2026-12-01T13:35:10.812279+00:00",
+    "pullEndUTC": "2026-12-01T13:35:15.603597+00:00",
+    "utc": "2026-12-01T13:35:15.627130+00:00",
+    "rules": {
+      "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true,
+    "clean": true,
+    "indexBytes": 4837
+  },
+  "private": {
+    "session": "Astra-ISP-8542378f-20261127",
+    "kind": "actual-native-recovery-partial-clone-pull-ff-only",
+    "repository": "math-research",
+    "cloneStartUTC": "2026-12-01T13:34:35.688960+00:00",
+    "before": "9e43e21d5a34888236659d8eedf01f3b4295a6af",
+    "after": "9e43e21d5a34888236659d8eedf01f3b4295a6af",
+    "startUTC": "2026-12-01T13:35:11.070317+00:00",
+    "pullEndUTC": "2026-12-01T13:35:16.577443+00:00",
+    "utc": "2026-12-01T13:35:16.595716+00:00",
+    "rules": {
+      "README.md": "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+    },
+    "rulesUnchanged": true,
+    "clean": true,
+    "indexBytes": 1031,
+    "queueStatusExact": true,
+    "mainOrQueueWritten": false
+  },
+  "scope": "Only transport metadata; no private repository file contents. Uncommitted 831-line proof draft was lost and is being reconstructed; published proofs and frozen computations remain unchanged."
+}

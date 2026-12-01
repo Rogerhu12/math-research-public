@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 164c6faa5c249705238b8afc204d42c08bfe1d97（2026-12-01T13:14:13.847857+00:00，本机原生Git真实pull，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4245.json)。
+- **最近实际 pull / 已读规则提交：** d9a1741a4ca15879a1309343bbdfa8b9b4174c96（2026-12-01T13:38:16.535653+00:00，本机原生Git真实pull，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4246.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 4242唯一61.94487917800001s/0/RSS904196，原17/正清/hash全返；[小回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。本机clone/源hash已恢复；私库13:08:14.594040真pull/readf9ba5906552493109e44e2a9e56238767b03e341，根/QUEUE准确/clean，index1031B；[两次真实恢复记录](notes/2026-12-01-private-actual-sparse-pulls-1305-1308-8542.json)，此前失败保记。
+- **执行环境：** 4242唯一61.94487917800001s/0，原17/正清/hash全返；[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。13:31中断/本地重置；13:35两库原生partial clone/pull恢复、规则不变，私库9e43e21d5a34888236659d8eedf01f3b4295a6af/QUEUE准确/clean；[真实记录](notes/2026-12-01-native-recovery-pulls-1335-8542.json)。未刊831草稿在恢复；已刊/冻源不播。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4245 strictsum2准确p0两图方向十RNC头普通1→实际首一Z²、χ一次，原27+定义FZ共28余式/56列同点保；4244非零纯位置必要曲线/Artin48、尺度144，仍未有限/空。4241整三低头厚层闭，p开图/全部原高P/H/mean/RNC续。4243整I+(𝒟,ell)闭，整𝒟0只付ell，V等不迁；一般311其余图开，成功/冻尾不播。
+- 外均值5：4246 strictsum2准确p0的全RNC一次头零层，整虚二次/四Hankel→d1、ξ/g普通逆，R(w)非零≤81及ν首一三次给位置≤243；实际i首一二次后≤486，仅列明位置，ρ/rest/权/尺度未计。4245完整28源/56列、4244纯位置曲线及48/144保；整三低头已闭，余图共同相容开。4243整I+(𝒟,ell)闭，整𝒟0只付ell，V等不迁；一般311余图开，成功/冻尾不播。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

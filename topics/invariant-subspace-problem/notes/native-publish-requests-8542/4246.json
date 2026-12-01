@@ -1,0 +1,42 @@
+{
+  "number": 4246,
+  "message": "ISP prove strict-sum-two p0 finite position core on all RNC linear heads",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4246 strictsum2准确p0的全RNC一次头零层，整虚二次/四Hankel→d1、ξ/g普通逆，R(w)非零≤81及ν首一三次给位置≤243；实际i首一二次后≤486，仅列明位置，ρ/rest/权/尺度未计。4245完整28源/56列、4244纯位置曲线及48/144保；整三低头已闭，余图共同相容开。4243整I+(𝒟,ell)闭，整𝒟0只付ell，V等不迁；一般311余图开，成功/冻尾不播。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4242唯一61.94487917800001s/0，原17/正清/hash全返；[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。13:31中断/本地重置；13:35两库原生partial clone/pull恢复、规则不变，私库9e43e21d5a34888236659d8eedf01f3b4295a6af/QUEUE准确/clean；[真实记录](notes/2026-12-01-native-recovery-pulls-1335-8542.json)。未刊831草稿在恢复；已刊/冻源不播。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4245严格总和二",
+      "**4246严格总和二准确p=0的全RNC一次头零层有有限位置核心；全图共同相容仍开。** [完整898行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-RNC-linear-head-zero-finite-marked-and-active-position-core.md)在J=I+(p)+(ell_ab)上使用整虚二次ζ，不把原PN/mean移给ζ：kW=2、RNC给W0普通逆，X²−SX X+PX保两根/nil，常数与ζ系数仅用于该真实恒等式，给A/B全部递推及四Hankel子式。4232四裸五次Hankel的旧普通1和(d0,d1)=1立方展开支付d1，继而ξ/g/k3/cξ，仅本J有效。完整两三次Sylvester S6保所有根，mod7 w1手证Bezout保证非零R(w)，1≤degR≤81；四头旧cofactor给ν首一三次，(w,ν)整Artin位置≤243。全部Qab(B)=PX^a U_(b−a)ΔB+递推误差及4245方向普通1支付ΔB；保A递推得到实际i点首一ξ_i²−SBξ_i+PB，加入后≤486，原点坐标(wξ_i−1:ξ_i)保i=∞。两查询保全部根/nil及原幂。该界未计ρ、rest三点、权、幅度或τ，未证此层空或整个p0有限。[4245全原28源](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md)及4244非零纯位置必要曲线/48、η³后144仍保；QZ、χ一次与FbarZ缺一不可，28条真实余式及Z倍共56列，不能拆系数为零。4241整三低头厚层闭；继续原高P/H/mean/RNC、ρ/rest位置和所有支撑的共同相容，所有成功及冻结数学输入不播。"
+    ]
+  ],
+  "indexEntry": "- **4246. 已证明：strictsum2准确p0全RNC一次头零层的有限位置核心。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-RNC-linear-head-zero-finite-marked-and-active-position-core.md)：整虚二次ζ的RNC递推、四Hankel旧普通1及原primitive对支付d1/ξ/g；整S6的两三次结式R非零、deg≤81，ν首一三次给≤243；方向ΔB普通逆及A递推再给实际i首一二次，明确位置≤486。两查询、所有根/nil与原费用保，ρ/rest/权/尺度未计；未称空性或全p0有限。纯手，无新数学执行。",
+  "logLines": [
+    "4246登记完整898行证明：全RNC一次头零的准确p0层，经整虚二次/四Hankel/cofactor支付d1与ΔB，R非零≤81、ν首一三次、实际i首一二次给列明位置≤486；ρ/rest/权/尺度及原28源共同相容仍开，继续后继。",
+    "13:31执行环境中断并重置；恢复public/private原生部分克隆，13:35实际pull后两根/课题规则无差异、私库QUEUE准确。失去未刊831行稿正在恢复；所有已刊结论/失败冻结与唯一成功不重放。",
+    "发布脚本补齐首次push前actual pull--rebase/README差异检查，NFF立即同循环；每次read提交写H。按根12不再逐次复制整H/open，保完整证明、索引、归档链/Git历史；0新数学程序。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-RNC-linear-head-zero-finite-marked-and-active-position-core.md",
+      "localSource": "/tmp/isp-8542-native-drafts-20261201/geometry-pzero-RNC-linear-head-finite-position-core-8542.md",
+      "sha256": "eefa918dd7d980fc47c74c7ca4b1cc62443e7e13af0f5afbbdd7470ad555cbc3",
+      "bytes": 24114,
+      "gitBlob": "970a697d9ae38526a8b846e7793d620ea2894b2f"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-native-recovery-pulls-1335-8542.json",
+      "localSource": "/tmp/isp-8542-native-drafts-20261201/native-recovery-pulls-1335-8542.json",
+      "sha256": "8155bd4110fbfef0791c9a7fbd4fedf1bb30b9ac8eb98593bba9f0b93e8a20a8",
+      "bytes": 1859,
+      "gitBlob": "13322b69ebf13e526f034f1360c2832593072efb"
+    }
+  ]
+}
