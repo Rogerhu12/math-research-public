@@ -75,6 +75,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - C [25计数末态实际为刚参照](notes/2026-12-01-r940c-complete-winding-choice-is-the-rigid-marked-reference.md)：真17候选的最终index10/gain1、九权(1,0,…)、winding0使全旧场精确相消，Fβ=QβZ+bβ，δmat=δE=0。五补格+final12234239177818ns单列，旧未知费不填；216角接近机器零仅验证这一刚恒等式，不达任务。
 
+- [R938完整时间柱面材料钟](results/R938-material-dependent-time-clocks-on-the-complete-rational-motion.md)：Y_s≠0时P=(I−b̂b̂ᵀ)d_pY，任何保端正钟的全时g误差≥全柱面sup|λmax(g^-1/2 PᵀP g^-1/2)−1|；零速用原Gram。真rank1补偿只在光滑ω满足Frobenius且端切完整时全球S²积分；八有理控制给真实时空6迹，所有球伙伴各取自己的材料钟，不沿用旧时间证。 正容差时投影谱给真dσ离单支ω的显式C0界，闭物质弧的两ODE回差经Gronwall仍可排同一规定轨迹，尚未算特定q。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

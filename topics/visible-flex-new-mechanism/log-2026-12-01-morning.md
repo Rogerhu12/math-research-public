@@ -561,3 +561,16 @@ e7e860b8f825db8738b54608ed396a8f4f1d8006保0b1719全文，仅新增Dirichlet ene
 实际index10/gain1/九权(1,0,0,0,0,0,0,0,0)的position_delta删全incoming场并加同真实材标reference的proper pose；同labelshift就是winding0固定比较标，故全时Fβ(p)=QβZ(p)+bβ，δmat=δE=0精确。七规则最大Gram4.441e−15，独立216角4.219e−15/κτ.8075251348791/球1.8984e−15/有限材约2.086e−14至3.421e−14都是浮读，不另宣称有非刚小幅。其余六整数windings另原样记error约.00026103064。
 
 新格5/1/2/3/4与final逐费3141733940178、1537024616124、1523219080676、1529724645429、2988376834481、1514160060930ns及各job明列note。原两先存格只复用，早前中断未存尾仍unknown。后继从这个真pose与参考body独立出新XYZ，并要求真实正宏幅；不能把刚零误差当完成或无止优化目标。
+
+
+## 2026-12-01 — 完整实际时间柱面的逐材料正钟与全球平坦可积条件
+
+<!-- reviewed-publication-key: r938-positive-material-clocks-on-the-entire-actual-time-cylinder -->
+
+初2141519与最终65bb167c2fe7283ccaae2c1da616049192590304全文/差异根核。明确joint C²原Y，两个端时quotients保留，但题设max-over-time两幅可能改变；真端lower witnesses继续有效。旧直段正钟与旧二维rank-one式只引用不重证，新增的是完整非直rational轨迹的柱面sup与全域可积性。
+
+每个p保端正钟覆盖全部s，任被测时空点不能通过调钟跳过；b0规则必须包含。G=g−PᵀP若rank≤1 PSD选±ℓ，σ_i=(±ℓ_i−b̂·Y_i)/|b|；一阶系统兼容为∂1ω2−∂2ω1+ω1∂sω2−ω2∂sω1=0。全球C² ω、边界ω0使水平ODE在闭柱面完整且保端，正初值导指数公式；Frobenius+S² simply connected消除holonomy，给全域C²正钟，不授globalembedding/reach。
+
+数值正钟s=t+t(1−t)a(p)、sup|a|<1，原S5节点钟保证跨边C²；真Zij保全部Yis sj/Yss si sj/Ys sij，时空三导只在rational子节用于方向linearization。新钟让不同材料伙伴处在各自原时间，所有法球/GL短弦内材点须由新位置重建；旧14次时间Gram不能套用。未对任何未读末q虚报正lower或成功。
+
+33aea0a20ede26620edc564a9a8cccb78f8810f7保65bb全文并加正容差return-map节，根逐式核。G简单大本征μ>η，误差矩阵给|x²−μ|≤η、|xy|≤η，故选支导数差≤η/ν sqrt[(sqrtμ+sqrt(μ−η))^-2+(μ−η)^-1]；|x|>0使实际闭图上选支连续，非定向真eigenline排除有此图。沿g-arclength长L与∂sω上界K，两实际clock和支ODE同起点，Gronwall给必要min±|return−s0|≤δ expm1(KL)/K（K0取δL）。条带须覆盖双方或用全程边界buffer控制首次退出，不能微分小Gram误差或对未评估q虚报实值。
