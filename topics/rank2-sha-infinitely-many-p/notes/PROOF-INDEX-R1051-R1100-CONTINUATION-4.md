@@ -499,3 +499,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原split固定层Gq在真有理Gaussian轴J=(3i+j)/4有全部邻点恒等式，两个新轴权±d(7)及旧极点均保。四次Hall×p角系数精确为−(Z^(−2d7)−1)(Jχ(Z)+6d2−d7)，Jχ(1)=−6d2，故首阶−2d7²；原Kummer/二进条件可同时令d7单位，每primitive p^h值估1/φ(p^h)。exact-q四次角色来自I(⁴√−q)，但原完整全角收缩与CM投影非零未证。 [完整证明](../results/R1082-a-rationally-conjugate-gaussian-torus-and-the-square-of-the-discrete-logarithm-of-seven-in-the-split-angular-shell.md)。
 
 已证明：实际Π_q=Ind(1,1)球邻居等于q⁻¹1+(q²−1)q⁻¹δ_z，故完整torus Fourier的q²−1分母精确抵消；开轨道向量完整split Mellin值1，每primitive p^j仍估e/φ(p^j)。真实7球、137双ram测试、两∞权1的binomial²与Γ比已付单位；固定原2向量至少一有限unit型全Mellin非零，真全域角色及joint K′dyadic Kummer可避其有限根。仍需octic中心值与原有号全角收缩非零。 [完整证明](../results/R1082-full-local-toric-tests-for-a-primitive-quartic-component-of-the-inert-hilbert-neighbor-vector.md)。
+
+已证明：固定K素生成元α用2/7/137射类同余构造i″=ai+bj、a²+7b²=137，使新旧2环面在原双32标架稳定子内共轭且137试函数原样。仅添一个全分裂l分母，两F球各离新apartment一边；真(l−1)邻边式及固定残值2√l−z0−z0⁻¹证明全部p角的两个归一球比为单位（只排有限研究p）。真dyadic unit型由I′/K′角色分解实现，joint Kummer可避Mellin有限根。全局中心值和原有号收缩仍待。 [完整证明](../results/R1082-a-rational-change-of-embedding-matching-the-physical-dyadic-orientation-and-both-spherical-neighbors.md)。
