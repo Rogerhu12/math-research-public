@@ -1,0 +1,277 @@
+{
+  "schema": "run164-whole-administrative-source-review-v1",
+  "prepared_utc": "2026-12-01 14:33:14 UTC",
+  "original_delivery": {
+    "role": "Run163 final complete eleven-file independent administrative delivery",
+    "path": ".github/publication/visible-larger/run163-complete-administrative-delivery.json",
+    "name": "run163-complete-administrative-delivery.json",
+    "bytes": 12702,
+    "sha256": "ce6b047a887733185762fc8ca17878d69d8aadb7e181de3596dbef5ce401bf25",
+    "git_blob_sha": "7ac1f61155463290a8a4aadfcab531c303d32824"
+  },
+  "scientific_delivery": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-delivery.json",
+    "bytes": 3241,
+    "git_blob_sha": "d9ad28051ac14811bbcfbaa2bf0368d1ce59b523",
+    "sha256": "f6d7ee19e17c500cec02dee23ff4d38aa7b3206d3d0ae4c5ee7c74a09c154483"
+  },
+  "complete_original_scientific_request_read": true,
+  "source_review": "Whole human source reading and deterministic text identity comparison only; no program/AST/science/import/fixture execution.",
+  "original_complete_code_and_prepared_complete_code": [
+    {
+      "original": {
+        "role": "Run163 complete immutable topic metadata census",
+        "path": ".github/administrative/visible-larger-run163/run163_topic_metadata_census.py",
+        "name": "run163_topic_metadata_census.py",
+        "bytes": 11970,
+        "sha256": "cea92c598ce9a8586da4ca8977160724eab44fcffb707f81e9eb070e568327db",
+        "git_blob_sha": "da249ae90dbaac714f44463768065d41a47e8a2e"
+      },
+      "prepared": {
+        "role": "Run164 complete independent administrative source",
+        "path": ".github/administrative/visible-larger-run164/run164_topic_metadata_census.py",
+        "name": "run164_topic_metadata_census.py",
+        "bytes": 11970,
+        "sha256": "42209101821417130d81def5523ec602387be2ae7c1251097455e22c6520b35d",
+        "git_blob_sha": "8c9804dd0e86bcee17dfde27a6249ae38ac9a87a"
+      },
+      "whole_text_equals_declared_namespace_and_inventory_patch": true
+    },
+    {
+      "original": {
+        "role": "Run163 complete administrative common source",
+        "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+        "name": "run163_admin.py",
+        "bytes": 21271,
+        "sha256": "cc4c9325e385783b083f45f94fadfe36efbb4b4dc7946528084d1518bf0bb303",
+        "git_blob_sha": "f686ab4c46a328961150a30add5f5551ba2c6f38"
+      },
+      "prepared": {
+        "role": "Run164 complete independent administrative source",
+        "path": ".github/administrative/visible-larger-run164/run164_admin.py",
+        "name": "run164_admin.py",
+        "bytes": 21271,
+        "sha256": "834460cdada01c651694165f9dd090f86eb754b5b3b1bd500d33649d69eeb775",
+        "git_blob_sha": "6e36bdbdc1a456a7e81ca39933b153ddf4bd5808"
+      },
+      "whole_text_equals_declared_namespace_and_inventory_patch": true
+    },
+    {
+      "original": {
+        "role": "Run163 original full-budget administrative producer",
+        "path": ".github/administrative/visible-larger-run163/run163_producer.py",
+        "name": "run163_producer.py",
+        "bytes": 18601,
+        "sha256": "2fae3e0fb7cf5af74bdc1dc22d1616e242db93316d6cc3fce99e27ef80b89edd",
+        "git_blob_sha": "e351974dcad969feb4713c0d20b28a91e43925a8"
+      },
+      "prepared": {
+        "role": "Run164 complete independent administrative source",
+        "path": ".github/administrative/visible-larger-run164/run164_producer.py",
+        "name": "run164_producer.py",
+        "bytes": 18601,
+        "sha256": "532f308c36fdd1cfe41d64aa508015a0ac13d3b70979e0f672a36a02dd736a38",
+        "git_blob_sha": "48c9ee0223013a21a11b70cf235386d462614173"
+      },
+      "whole_text_equals_declared_namespace_and_inventory_patch": true
+    },
+    {
+      "original": {
+        "role": "Run163 complete actual artifact receipt and continuation source",
+        "path": ".github/administrative/visible-larger-run163/run163_after_upload.py",
+        "name": "run163_after_upload.py",
+        "bytes": 26628,
+        "sha256": "1653d6e67f4fef1ed361b751f7865b57113499182c1f10a90fa60eb7f2d2f03d",
+        "git_blob_sha": "6724204ab2bcb64b00b773f207f544c0b99bcf86"
+      },
+      "prepared": {
+        "role": "Run164 complete independent administrative source",
+        "path": ".github/administrative/visible-larger-run164/run164_after_upload.py",
+        "name": "run164_after_upload.py",
+        "bytes": 26628,
+        "sha256": "31f488457c8749c3ceec1f131cb483a27234ff4d3eda42fc46603e47d23514a6",
+        "git_blob_sha": "7ea5d81b13f27dd541111be67f5f410f4f6336df"
+      },
+      "whole_text_equals_declared_namespace_and_inventory_patch": true
+    },
+    {
+      "original": {
+        "role": "Run163 full original independent public workflow",
+        "path": ".github/workflows/visible-larger-run163-periodic-torus.yml",
+        "name": "visible-larger-run163-periodic-torus.yml",
+        "bytes": 18007,
+        "sha256": "4c5451d4ac3b07d067c1bac00bad4ade97428503bd9fb2c64d9cd8bd21f0a0e7",
+        "git_blob_sha": "88a339c07e7bfa42b402927e361ab1567316408b"
+      },
+      "prepared": {
+        "role": "Run164 complete independent administrative source",
+        "path": ".github/workflows/visible-larger-run164-rank-one-torus.yml",
+        "name": "visible-larger-run164-rank-one-torus.yml",
+        "bytes": 18007,
+        "sha256": "ff34720b6774b46eae9fefff2ebf053def2c2bcc4c1cab0c22bf0493616090be",
+        "git_blob_sha": "5eefd0406ed8a06f559cf47d14aded9a333cc438"
+      },
+      "whole_text_equals_declared_namespace_and_inventory_patch": true
+    },
+    {
+      "original": {
+        "role": "Run163 complete once-only original CLI first-launch source",
+        "path": ".github/administrative/visible-larger-run163/run163_first_launch.py",
+        "name": "run163_first_launch.py",
+        "bytes": 20340,
+        "sha256": "4908b0e82aaa5e8249e55f460a34cce66b6ad5f6dede046916078cca78d7559e",
+        "git_blob_sha": "9698b4a0ec82b6642d21ce27878769bd9021827b"
+      },
+      "prepared": {
+        "role": "Run164 complete independent administrative source",
+        "path": ".github/administrative/visible-larger-run164/run164_first_launch.py",
+        "name": "run164_first_launch.py",
+        "bytes": 20341,
+        "sha256": "4bf49ff38fc94aec248980ab080d4f3ef4a1f5d0fc99118aafa33b3c72ce070c",
+        "git_blob_sha": "91998ac51ebf5ea4351a0c56c8f9bfa1ed660936"
+      },
+      "whole_text_equals_declared_namespace_and_inventory_patch": true
+    },
+    {
+      "original": {
+        "role": "Run163 independent public once-only first-launch workflow",
+        "path": ".github/workflows/visible-larger-run163-first-launch.yml",
+        "name": "visible-larger-run163-first-launch.yml",
+        "bytes": 3623,
+        "sha256": "980a6a158158c62efe3b13dcd635d6812e9ac0ac249a018fb75be0219fbf0dd6",
+        "git_blob_sha": "8400cca71ca404b1a54198a03c2ecf80304a869f"
+      },
+      "prepared": {
+        "role": "Run164 complete independent administrative source",
+        "path": ".github/workflows/visible-larger-run164-first-launch.yml",
+        "name": "visible-larger-run164-first-launch.yml",
+        "bytes": 3623,
+        "sha256": "08f848d99cbb407e0f242c1931159e4bca86f1c4fa1f67fd2510ffd2a2edaea7",
+        "git_blob_sha": "490f91bb19c24b0f77b6cbfb92484e7c5d54a46e"
+      },
+      "whole_text_equals_declared_namespace_and_inventory_patch": true
+    }
+  ],
+  "prose_and_binding_changes": [
+    {
+      "original": {
+        "role": "Run163 complete original administrative protocol",
+        "path": ".github/administrative/visible-larger-run163/run163-administration.md",
+        "name": "run163-administration.md",
+        "bytes": 14247,
+        "sha256": "74b4d8488a20acc4633be9cb2885a2e50fcf9cffaf2a80b1fcd407515d66b3b8",
+        "git_blob_sha": "d32e88dd57b0fcb477d886b19f17ac472b0995b3"
+      },
+      "prepared_path": ".github/administrative/visible-larger-run164/run164-administration.md",
+      "changes": [
+        "Namespace, actual nine-file closure, historical163-template provenance, pending actualS rule, actual164 NPZ/constants and R1277/R1280 scope; all budgets/parents/GET/POST/rule/census semantics retained."
+      ]
+    }
+  ],
+  "current_files": [
+    {
+      "role": "Run164 complete independent administrative source",
+      "path": ".github/administrative/visible-larger-run164/run164_topic_metadata_census.py",
+      "name": "run164_topic_metadata_census.py",
+      "bytes": 11970,
+      "sha256": "42209101821417130d81def5523ec602387be2ae7c1251097455e22c6520b35d",
+      "git_blob_sha": "8c9804dd0e86bcee17dfde27a6249ae38ac9a87a"
+    },
+    {
+      "role": "Run164 complete independent administrative source",
+      "path": ".github/administrative/visible-larger-run164/run164_admin.py",
+      "name": "run164_admin.py",
+      "bytes": 21271,
+      "sha256": "834460cdada01c651694165f9dd090f86eb754b5b3b1bd500d33649d69eeb775",
+      "git_blob_sha": "6e36bdbdc1a456a7e81ca39933b153ddf4bd5808"
+    },
+    {
+      "role": "Run164 complete independent administrative source",
+      "path": ".github/administrative/visible-larger-run164/run164_producer.py",
+      "name": "run164_producer.py",
+      "bytes": 18601,
+      "sha256": "532f308c36fdd1cfe41d64aa508015a0ac13d3b70979e0f672a36a02dd736a38",
+      "git_blob_sha": "48c9ee0223013a21a11b70cf235386d462614173"
+    },
+    {
+      "role": "Run164 complete independent administrative source",
+      "path": ".github/administrative/visible-larger-run164/run164_after_upload.py",
+      "name": "run164_after_upload.py",
+      "bytes": 26628,
+      "sha256": "31f488457c8749c3ceec1f131cb483a27234ff4d3eda42fc46603e47d23514a6",
+      "git_blob_sha": "7ea5d81b13f27dd541111be67f5f410f4f6336df"
+    },
+    {
+      "role": "Run164 complete independent administrative source",
+      "path": ".github/workflows/visible-larger-run164-rank-one-torus.yml",
+      "name": "visible-larger-run164-rank-one-torus.yml",
+      "bytes": 18007,
+      "sha256": "ff34720b6774b46eae9fefff2ebf053def2c2bcc4c1cab0c22bf0493616090be",
+      "git_blob_sha": "5eefd0406ed8a06f559cf47d14aded9a333cc438"
+    },
+    {
+      "role": "Run164 complete independent administrative source",
+      "path": ".github/administrative/visible-larger-run164/run164_first_launch.py",
+      "name": "run164_first_launch.py",
+      "bytes": 20341,
+      "sha256": "4bf49ff38fc94aec248980ab080d4f3ef4a1f5d0fc99118aafa33b3c72ce070c",
+      "git_blob_sha": "91998ac51ebf5ea4351a0c56c8f9bfa1ed660936"
+    },
+    {
+      "role": "Run164 complete independent administrative source",
+      "path": ".github/workflows/visible-larger-run164-first-launch.yml",
+      "name": "visible-larger-run164-first-launch.yml",
+      "bytes": 3623,
+      "sha256": "08f848d99cbb407e0f242c1931159e4bca86f1c4fa1f67fd2510ffd2a2edaea7",
+      "git_blob_sha": "490f91bb19c24b0f77b6cbfb92484e7c5d54a46e"
+    },
+    {
+      "role": "Run164 complete independent administrative source",
+      "path": ".github/administrative/visible-larger-run164/run164-administration.md",
+      "name": "run164-administration.md",
+      "bytes": 14834,
+      "sha256": "53d5846a7bd6b3e1571e2a3cc6577f297e0973479f57004318f85a4f03f9665a",
+      "git_blob_sha": "a9682df293cbb0b225edf08a89268a8a43488420"
+    },
+    {
+      "role": "Run164 complete independent configuration; actual S pending ordinary publication",
+      "path": ".github/administrative/visible-larger-run164/run164-admin-config.json",
+      "name": "run164-admin-config.json",
+      "bytes": 4110,
+      "sha256": "70bb5f098d1d91956cee4318421462b6884a335886ba51d59476753bf9624742",
+      "git_blob_sha": "0039be9b43489d2785ab783f8057d6adc1dba0b6"
+    },
+    {
+      "role": "Run164 complete nine-science eleven-administration manifest; actual S pending",
+      "path": ".github/administrative/visible-larger-run164/run164-packet-manifest.json",
+      "name": "run164-packet-manifest.json",
+      "bytes": 12599,
+      "sha256": "90bcd7f2c01ba4d83b168d85416ee8f4f48e675bbf96bbecf22439bae0e747a9",
+      "git_blob_sha": "38747bfc8e2fd6c52bac7cbdb0fbd468c5d9fc65"
+    },
+    {
+      "role": "Run164 complete INACTIVE first-launch request; no actual S/A invented",
+      "path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
+      "name": "run164-first-launch-request.json",
+      "bytes": 1592,
+      "sha256": "1220d33af612d59d343397919b48104954657c283399ab92d7b898c9687b543a",
+      "git_blob_sha": "15354acf37da870774121f0cac30db4243cd83aa"
+    }
+  ],
+  "current_scientific_source_commit": null,
+  "status": "COMPLETE_TEXT_PENDING_ACTUAL_S_BINDING",
+  "identity_inventory": {
+    "science_files": 9,
+    "new_science": 7,
+    "unchanged_Run158_source_dependencies": 2,
+    "execution_files": 7,
+    "bootstrap_code_files": 2,
+    "manifest": 1,
+    "inactive_request": 1
+  },
+  "author_interface_confirmation": "Run164 author confirms the four original CLI/stage completion/output-layout interfaces match163. Every164NPZ has its own r164_physical_constants; no original163heading/P/d/dd state is an administrative requirement.",
+  "budget_changed": false,
+  "old_state_reused_or_relabeled": false,
+  "refs_modified": false,
+  "science_started": false
+}

@@ -1,0 +1,493 @@
+{
+  "schema": "visible-larger-session-checkpoint213-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "prepared_utc": "2026-12-01 14:46:22 UTC",
+  "previous_checkpoint": {
+    "commit": "c6794c952cee2a96a44a7b6e585136159038a2d4",
+    "path": ".github/publication/visible-larger/session-checkpoint212.json",
+    "git": "92d77f68a1c0b521c0f06ba2dd0199e3608a3a5b",
+    "bytes": 9631,
+    "sha256": "f91277c2033bf706f01e498ce1a76ba989a8df1c0494d178ebc686d9cadac70a"
+  },
+  "publication211_actual_complete": {
+    "log": {
+      "path": "/tmp/visible-larger-e4e2a2bf-local211/actual-local-publication211-attempt3.log",
+      "bytes": 13161,
+      "sha256": "03fe0bdc0ce7fd8096cde401f62f81a7df144ecd4ef92b40771b5169ee11b8e7",
+      "whole_log": "{\"event\": \"actual_local_existing_clone_start\", \"utc\": \"2026-12-01T14:14:40.591279+00:00\", \"repository\": \"/tmp/visible-larger-e4e2a2bf-public211\", \"driver_sha256\": \"73f83c8d4779a6184327a1d035202fa5a5db32d9c7a587ef067da2d19776745a\", \"publisher_sha256\": \"daf08428fcc892b38a905ca0a5c4f36ab225a5022438e024de820ac1168070ed\", \"same_original_batch_sha256\": \"d29c4a5d8c6720892becd65ca1bbf7502c3099b1cca8d6ff395a150432726a6a\", \"science_executed\": false}\n{\"event\": \"already_published\", \"item\": \"NAV211\", \"commit\": \"ae5e7ebdb07171603f27c98297169463a1e75b59\", \"pull_head\": \"374950188d7b76adf289f1ba91ceceb188cccc20\", \"pull_utc\": \"2026-12-01T14:16:27.252374+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"already_published\", \"item\": \"R1273\", \"commit\": \"e30d723b5a0f7da2cf6d009bd155f6a828f6e50c\", \"pull_head\": \"374950188d7b76adf289f1ba91ceceb188cccc20\", \"pull_utc\": \"2026-12-01T14:16:33.112561+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 1, \"head\": \"114f05b02b53a388362707eb67a47235eb2134ba\", \"utc\": \"2026-12-01T14:16:39.825677+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"cf8bafdaabf79d7cb66d7a8f7b6d6ffe749cf622\", \"attempt\": 1}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 2, \"head\": \"184fd0360bedacf70ed9fc36304ff40e30e2242a\", \"utc\": \"2026-12-01T14:17:13.721319+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"5ad81fb8552a1840540bba7bd6636d064970e72d\", \"attempt\": 2}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 3, \"head\": \"91d005e7c2c7393b1443c000d4b2810d8dfa8f2c\", \"utc\": \"2026-12-01T14:17:43.283379+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"4f4eb3f29f7a31d18e78dac1c57a162f40e0fe10\", \"attempt\": 3}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 4, \"head\": \"19a6a27355541f31ef2daeea68f97ed8c1f0e541\", \"utc\": \"2026-12-01T14:18:04.725992+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"35cec7737e9fbb972b898df2c31d999e2e4d09e6\", \"attempt\": 4}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 5, \"head\": \"469c5e7cb463579d604db72b4c7e2a3b8e54d506\", \"utc\": \"2026-12-01T14:18:37.315658+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"8769a58c042e53f5cdd0aa2568e99c511ea2354d\", \"attempt\": 5}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 6, \"head\": \"598a3420cbe04ba39a65094b7a1f0de186809d28\", \"utc\": \"2026-12-01T14:18:59.631180+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"504748bcd4767acbcc898a4ffb956f9c63ed41b6\", \"attempt\": 6}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 7, \"head\": \"77653c3668829c6c3610117ecc78512da6845b7c\", \"utc\": \"2026-12-01T14:19:28.527716+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"17bb87d61799f70004e1d0c41ed5695352a03a3f\", \"attempt\": 7}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 8, \"head\": \"851151c4f1c29eeebb94213bf8d412578faf999e\", \"utc\": \"2026-12-01T14:19:45.041734+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"384d550a65c3fefb5ea3b58be4f20cf7ec84b782\", \"attempt\": 8}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 9, \"head\": \"9070484096da51d00452fa1be1c2c6c3154b5d3a\", \"utc\": \"2026-12-01T14:20:00.447887+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"4eef8e470bff4ad31028625f74edb235e56c4d72\", \"attempt\": 9}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 10, \"head\": \"7b1c615bc724b29dd348822ca1e7b9019c2cac88\", \"utc\": \"2026-12-01T14:20:15.151653+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"9656ad1a383c33a6bd6c026b9a87aed3a1fdb767\", \"attempt\": 10}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 11, \"head\": \"86ed6ebfe83e9a4832a17fbf30562417fef68dc5\", \"utc\": \"2026-12-01T14:20:30.607710+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"f2c0a503a1698caae4cb1e8740bd50d9cab8b6f9\", \"attempt\": 11}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 12, \"head\": \"6625d9fe842fea4db7b26d4d8c64beb2e859a689\", \"utc\": \"2026-12-01T14:21:02.547663+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1274\", \"candidate\": \"a78cc933782b923fe1c78ce404b5baebeaa98faa\", \"attempt\": 12}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1274\", \"attempt\": 13, \"head\": \"eb4579c885dd1532654ee4fb285c368123241fff\", \"utc\": \"2026-12-01T14:21:30.571591+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1274\", \"source\": \"2d2bf485e11f3366ec044945ab42777f508836d7\", \"parent\": \"eb4579c885dd1532654ee4fb285c368123241fff\", \"attempt\": 13, \"pull_utc\": \"2026-12-01T14:21:30.571591+00:00\", \"topic_before\": 199700414, \"topic_after\": 199733122, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1275\", \"attempt\": 1, \"head\": \"2d2bf485e11f3366ec044945ab42777f508836d7\", \"utc\": \"2026-12-01T14:22:00.251691+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1275\", \"source\": \"1550dc05206349fdfe08551f3b76c8e0473b9feb\", \"parent\": \"2d2bf485e11f3366ec044945ab42777f508836d7\", \"attempt\": 1, \"pull_utc\": \"2026-12-01T14:22:00.251691+00:00\", \"topic_before\": 199733122, \"topic_after\": 199758618, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1276\", \"attempt\": 1, \"head\": \"1550dc05206349fdfe08551f3b76c8e0473b9feb\", \"utc\": \"2026-12-01T14:22:25.986527+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1276\", \"candidate\": \"b68b8264a6fcb566e04303c6c99c82055adce148\", \"attempt\": 1}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1276\", \"attempt\": 2, \"head\": \"5af1561caacc90c65d98ab8feb1fe8bc1fc861e2\", \"utc\": \"2026-12-01T14:22:50.255230+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1276\", \"candidate\": \"78c608f8849fde9d9b43fd7a377285ef2036ac98\", \"attempt\": 2}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1276\", \"attempt\": 3, \"head\": \"9cc6cc48a8b3075675de22f6c6a0b67e7a4b237c\", \"utc\": \"2026-12-01T14:23:14.911265+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1276\", \"source\": \"b492c710e905c023e36ccf2afd26cf055f4ab1e5\", \"parent\": \"9cc6cc48a8b3075675de22f6c6a0b67e7a4b237c\", \"attempt\": 3, \"pull_utc\": \"2026-12-01T14:23:14.911265+00:00\", \"topic_before\": 199758618, \"topic_after\": 199781861, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1277\", \"attempt\": 1, \"head\": \"b492c710e905c023e36ccf2afd26cf055f4ab1e5\", \"utc\": \"2026-12-01T14:23:29.391084+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1277\", \"source\": \"9af71c7bdd896c4d6eeb342b0adc6687a70a1829\", \"parent\": \"b492c710e905c023e36ccf2afd26cf055f4ab1e5\", \"attempt\": 1, \"pull_utc\": \"2026-12-01T14:23:29.391084+00:00\", \"topic_before\": 199781861, \"topic_after\": 199792656, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"ACTUAL211\", \"attempt\": 1, \"head\": \"9af71c7bdd896c4d6eeb342b0adc6687a70a1829\", \"utc\": \"2026-12-01T14:23:47.806341+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"ACTUAL211\", \"candidate\": \"4c1f51f686c8c436742cbbf14285b8b752de6b42\", \"attempt\": 1}\n{\"event\": \"readme_after_true_pull\", \"item\": \"ACTUAL211\", \"attempt\": 2, \"head\": \"6aa4f28a2d1faa7b58816c4df5e5d7456162cd02\", \"utc\": \"2026-12-01T14:24:18.232439+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"ACTUAL211\", \"candidate\": \"47450ee039bc04da101b7917170a1dc274314365\", \"attempt\": 2}\n{\"event\": \"readme_after_true_pull\", \"item\": \"ACTUAL211\", \"attempt\": 3, \"head\": \"ce522799c9b9f58ac9b9ea1c1310de3e89204166\", \"utc\": \"2026-12-01T14:24:47.075049+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"ACTUAL211\", \"source\": \"09b3609b13c0373b9d0f7da43acc96a2287aca8e\", \"parent\": \"ce522799c9b9f58ac9b9ea1c1310de3e89204166\", \"attempt\": 3, \"pull_utc\": \"2026-12-01T14:24:47.075049+00:00\", \"topic_before\": 199792656, \"topic_after\": 199803262, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement\"}\n{\"event\": \"local211_all_seven_items_returned\", \"utc\": \"2026-12-01T14:25:03.424507+00:00\", \"science_executed\": false, \"completion_claimed\": false}\n"
+    },
+    "items": [
+      {
+        "event": "already_published",
+        "item": "NAV211",
+        "commit": "ae5e7ebdb07171603f27c98297169463a1e75b59",
+        "pull_head": "374950188d7b76adf289f1ba91ceceb188cccc20",
+        "pull_utc": "2026-12-01T14:16:27.252374+00:00",
+        "reads": {
+          "README.md": {
+            "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        }
+      },
+      {
+        "event": "already_published",
+        "item": "R1273",
+        "commit": "e30d723b5a0f7da2cf6d009bd155f6a828f6e50c",
+        "pull_head": "374950188d7b76adf289f1ba91ceceb188cccc20",
+        "pull_utc": "2026-12-01T14:16:33.112561+00:00",
+        "reads": {
+          "README.md": {
+            "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "unchanged": true
+          },
+          "topics/visible-flex-larger-amplitude/README.md": {
+            "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+            "unchanged": true
+          }
+        }
+      },
+      {
+        "event": "published",
+        "item": "R1274",
+        "source": "2d2bf485e11f3366ec044945ab42777f508836d7",
+        "parent": "eb4579c885dd1532654ee4fb285c368123241fff",
+        "attempt": 13,
+        "pull_utc": "2026-12-01T14:21:30.571591+00:00",
+        "topic_before": 199700414,
+        "topic_after": 199733122,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement"
+      },
+      {
+        "event": "published",
+        "item": "R1275",
+        "source": "1550dc05206349fdfe08551f3b76c8e0473b9feb",
+        "parent": "2d2bf485e11f3366ec044945ab42777f508836d7",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T14:22:00.251691+00:00",
+        "topic_before": 199733122,
+        "topic_after": 199758618,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement"
+      },
+      {
+        "event": "published",
+        "item": "R1276",
+        "source": "b492c710e905c023e36ccf2afd26cf055f4ab1e5",
+        "parent": "9cc6cc48a8b3075675de22f6c6a0b67e7a4b237c",
+        "attempt": 3,
+        "pull_utc": "2026-12-01T14:23:14.911265+00:00",
+        "topic_before": 199758618,
+        "topic_after": 199781861,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement"
+      },
+      {
+        "event": "published",
+        "item": "R1277",
+        "source": "9af71c7bdd896c4d6eeb342b0adc6687a70a1829",
+        "parent": "b492c710e905c023e36ccf2afd26cf055f4ab1e5",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T14:23:29.391084+00:00",
+        "topic_before": 199781861,
+        "topic_after": 199792656,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement"
+      },
+      {
+        "event": "published",
+        "item": "ACTUAL211",
+        "source": "09b3609b13c0373b9d0f7da43acc96a2287aca8e",
+        "parent": "ce522799c9b9f58ac9b9ea1c1310de3e89204166",
+        "attempt": 3,
+        "pull_utc": "2026-12-01T14:24:47.075049+00:00",
+        "topic_before": 199792656,
+        "topic_after": 199803262,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/211-restored-after-host-replacement"
+      }
+    ],
+    "actual_last_pull": {
+      "event": "readme_after_true_pull",
+      "item": "ACTUAL211",
+      "attempt": 3,
+      "head": "ce522799c9b9f58ac9b9ea1c1310de3e89204166",
+      "utc": "2026-12-01T14:24:47.075049+00:00",
+      "reads": {
+        "README.md": {
+          "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        "topics/visible-flex-larger-amplitude/README.md": {
+          "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      }
+    },
+    "finished": {
+      "event": "local211_all_seven_items_returned",
+      "utc": "2026-12-01T14:25:03.424507+00:00",
+      "science_executed": false,
+      "completion_claimed": false
+    },
+    "public_job_queued_not_replaced": true
+  },
+  "publication212_actual_complete": {
+    "logs": [
+      {
+        "path": "/tmp/visible-larger-e4e2a2bf-local211/actual-local-publication212.log",
+        "bytes": 2615,
+        "sha256": "879bae5bc0472385da953c01eeb90eef0064f00c39e687dcdd74ddf41c4c65c0",
+        "whole_log": "{\"event\": \"actual_local_existing_clone_start\", \"utc\": \"2026-12-01T14:32:25.421563+00:00\", \"repository\": \"/tmp/visible-larger-e4e2a2bf-public211\", \"driver_sha256\": \"8753189213f2060e666ad657c7ef38328bddca5cfa543d28e3d1ac6851687383\", \"publisher_sha256\": \"146dfb1e0b68722077441f970b3815cab39b1942519d74a4a2c3a408d4b2a453\", \"same_original_batch_sha256\": \"51634eac66aec756b9ee63d2035f37d786388f1c9837f3da7085cca29dddc37a\", \"science_executed\": false}\n{\"event\": \"initial_true_pull\", \"head\": \"c2d0490fff40184fc0148bb442b05e6d4736c8ac\", \"utc\": \"2026-12-01T14:32:44.452170+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"readme_after_true_pull\", \"item\": \"NAV212\", \"attempt\": 1, \"head\": \"b677cd33285d40ff5ad1625fcab8ddab35371eb5\", \"utc\": \"2026-12-01T14:32:56.289599+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\nTraceback (most recent call last):\n  File \"/tmp/visible-larger-e4e2a2bf-local211/.github/publication/visible-larger/local-driver212.py\", line 53, in <module>\n    n,delta=M.install(REPO,item,head,when)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/visible-larger-e4e2a2bf-local211/.github/publication/visible-larger/publish-local-subtree.py\", line 1488, in install\n    n=topic_bytes(repo,head)\n      ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/visible-larger-e4e2a2bf-local211/.github/publication/visible-larger/publish-local-subtree.py\", line 222, in topic_bytes\n    return count(line(repo,\"rev-parse\",head+\":\"+TOPIC.rstrip(\"/\")))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/visible-larger-e4e2a2bf-local211/.github/publication/visible-larger/publish-local-subtree.py\", line 217, in count\n    data=api(\"git/trees/\"+sha)\n         ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/visible-larger-e4e2a2bf-local211/.github/publication/visible-larger/publish-local-subtree.py\", line 78, in api\n    raise RuntimeError(\"public metadata \"+endpoint+\" HTTP \"+str(exc.code)+\": \"+message+\nRuntimeError: public metadata git/trees/365228d899f8c76c7afaee5116615e8aaeb5a06c HTTP 403: API rate limit exceeded for user ID 199914264. If you reach out to GitHub Support for help, please include the request ID 714E:376BEA:1A90F:542B0:6B0EDA9D and timestamp 2026-12-01 14:33:02 UTC. For more on scraping GitHub and how it may aff remaining=0\n"
+      },
+      {
+        "path": "/tmp/visible-larger-e4e2a2bf-local211/actual-local-publication212-attempt2.log",
+        "bytes": 14903,
+        "sha256": "5e06357060646cb6cbc6c95c1ebc94eba53b3c2676e45def74b7ee9dac5c9913",
+        "whole_log": "{\"event\": \"actual_local_existing_clone_start\", \"utc\": \"2026-12-01T14:34:26.207436+00:00\", \"repository\": \"/tmp/visible-larger-e4e2a2bf-public211\", \"driver_sha256\": \"693e19605890e44289db4993446b19ce0494a721bc88bcba6f95d3db6c2e91f5\", \"publisher_sha256\": \"daf08428fcc892b38a905ca0a5c4f36ab225a5022438e024de820ac1168070ed\", \"same_original_batch_sha256\": \"51634eac66aec756b9ee63d2035f37d786388f1c9837f3da7085cca29dddc37a\", \"science_executed\": false}\n{\"event\": \"initial_true_pull\", \"head\": \"f65e2921f4e327b75c1238382efa241a7e784282\", \"utc\": \"2026-12-01T14:34:34.226478+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"readme_after_true_pull\", \"item\": \"NAV212\", \"attempt\": 1, \"head\": \"f65e2921f4e327b75c1238382efa241a7e784282\", \"utc\": \"2026-12-01T14:34:39.771594+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"NAV212\", \"candidate\": \"911cf887d4d1806fb0fb37dffc863122834aaf2b\", \"attempt\": 1}\n{\"event\": \"readme_after_true_pull\", \"item\": \"NAV212\", \"attempt\": 2, \"head\": \"f55f99fb6ce097dffe1563e85ff96850c2800875\", \"utc\": \"2026-12-01T14:35:16.191675+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"NAV212\", \"candidate\": \"94d09e6af3a869f288263698d2e47ddd20a962dd\", \"attempt\": 2}\n{\"event\": \"readme_after_true_pull\", \"item\": \"NAV212\", \"attempt\": 3, \"head\": \"9f3e0cffa1e4227cfb19d69b6a7c3fccc302ffb1\", \"utc\": \"2026-12-01T14:35:30.221983+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"NAV212\", \"candidate\": \"e340e9517f69b6f0bc40256d3aa99770b5c0790d\", \"attempt\": 3}\n{\"event\": \"readme_after_true_pull\", \"item\": \"NAV212\", \"attempt\": 4, \"head\": \"352089fc9fa92b30845afe4d70d8f5419f6a02c4\", \"utc\": \"2026-12-01T14:35:42.515702+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"NAV212\", \"source\": \"01f6e3a479381e71f9f49aa52e3fe0c077cc11f7\", \"parent\": \"352089fc9fa92b30845afe4d70d8f5419f6a02c4\", \"attempt\": 4, \"pull_utc\": \"2026-12-01T14:35:42.515702+00:00\", \"topic_before\": 199803565, \"topic_after\": 199711318, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1278\", \"attempt\": 1, \"head\": \"01f6e3a479381e71f9f49aa52e3fe0c077cc11f7\", \"utc\": \"2026-12-01T14:36:00.902745+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1278\", \"candidate\": \"02f9d74c10b18bff603c1601cf5d50382de73c52\", \"attempt\": 1}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1278\", \"attempt\": 2, \"head\": \"0a475c4e569b3ac3e8226402b965a5c9ce7c7e0d\", \"utc\": \"2026-12-01T14:36:21.777607+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1278\", \"candidate\": \"1721b7949ea1acf04f4b9e0fd779a728c0fc9cf2\", \"attempt\": 2}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1278\", \"attempt\": 3, \"head\": \"baee484a8390dfade931ee4cedb2c29d21a426d7\", \"utc\": \"2026-12-01T14:36:39.401272+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1278\", \"candidate\": \"bce4691e782c40b8a7fc3d12ded5c42bcb1f7446\", \"attempt\": 3}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1278\", \"attempt\": 4, \"head\": \"17d65c564055de35f0938a5776bb33e0f1576f78\", \"utc\": \"2026-12-01T14:36:57.874187+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1278\", \"candidate\": \"6b03ef08fa2fde5318a52c03323eb12412e84cc4\", \"attempt\": 4}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1278\", \"attempt\": 5, \"head\": \"f771c8a349fa2ee0407aa4dd61f56c2e664a33ff\", \"utc\": \"2026-12-01T14:37:15.330560+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1278\", \"candidate\": \"b72529e866b9d6bd20087300f476f1659dfce3eb\", \"attempt\": 5}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1278\", \"attempt\": 6, \"head\": \"f296b55930efa11003ba160c4f460652227f9529\", \"utc\": \"2026-12-01T14:37:34.625692+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1278\", \"candidate\": \"fbec35b89a8888497c64395ef0ca5e1fd631ade2\", \"attempt\": 6}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1278\", \"attempt\": 7, \"head\": \"bf12b2a76c5f663a705257551c089af727785aa7\", \"utc\": \"2026-12-01T14:37:47.301446+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1278\", \"source\": \"a68bf52328e26c0c2a0e5a349a32206e9e64a001\", \"parent\": \"bf12b2a76c5f663a705257551c089af727785aa7\", \"attempt\": 7, \"pull_utc\": \"2026-12-01T14:37:47.301446+00:00\", \"topic_before\": 199711318, \"topic_after\": 199746079, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1279\", \"attempt\": 1, \"head\": \"a68bf52328e26c0c2a0e5a349a32206e9e64a001\", \"utc\": \"2026-12-01T14:38:05.059399+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1279\", \"source\": \"7a8835152488cb29637960e60a78577a344ef8bb\", \"parent\": \"a68bf52328e26c0c2a0e5a349a32206e9e64a001\", \"attempt\": 1, \"pull_utc\": \"2026-12-01T14:38:05.059399+00:00\", \"topic_before\": 199746079, \"topic_after\": 199786883, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1280\", \"attempt\": 1, \"head\": \"7a8835152488cb29637960e60a78577a344ef8bb\", \"utc\": \"2026-12-01T14:38:25.171566+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1280\", \"candidate\": \"68caf5b6f92e1e670de5e9f1204392bb25ffae4a\", \"attempt\": 1}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1280\", \"attempt\": 2, \"head\": \"91b585deeddda8a9a67d137e124770e9c7554e19\", \"utc\": \"2026-12-01T14:38:47.351785+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1280\", \"candidate\": \"0c8975521dcff882a4b1b50b8d04e1e5bbcc2db5\", \"attempt\": 2}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1280\", \"attempt\": 3, \"head\": \"feeee525a505944896e27e1f741b9a209c9dd6b2\", \"utc\": \"2026-12-01T14:39:12.035692+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1280\", \"candidate\": \"fc2d473d9c55e961a11bb7b4214d40e7c05c86ff\", \"attempt\": 3}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1280\", \"attempt\": 4, \"head\": \"491df0292524cf9d3d1569cd233136dc7c491b7c\", \"utc\": \"2026-12-01T14:39:35.325139+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1280\", \"candidate\": \"5172d16830c7b6cac31c5af711dc1bee644c22c8\", \"attempt\": 4}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1280\", \"attempt\": 5, \"head\": \"ccad61ec88531c3bb3e349a3f8a1a34ed1f8aa31\", \"utc\": \"2026-12-01T14:39:56.187962+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1280\", \"source\": \"7bc4e7709a7ac70aab5c5424802683240a3c43a3\", \"parent\": \"ccad61ec88531c3bb3e349a3f8a1a34ed1f8aa31\", \"attempt\": 5, \"pull_utc\": \"2026-12-01T14:39:56.187962+00:00\", \"topic_before\": 199786883, \"topic_after\": 199807843, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1281\", \"attempt\": 1, \"head\": \"a52b81554e0b95a3bc6130d6e53f418cefbe4b83\", \"utc\": \"2026-12-01T14:40:25.084949+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1281\", \"candidate\": \"8512af2acfc667a504807969687039d2e8ad04b6\", \"attempt\": 1}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1281\", \"attempt\": 2, \"head\": \"63d8ad955ac5de8ac2b7d1d3b30bad7e780919ec\", \"utc\": \"2026-12-01T14:40:48.755058+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1281\", \"candidate\": \"08d56fa4eb4cea274d8847de9f65c5d72eca6700\", \"attempt\": 2}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1281\", \"attempt\": 3, \"head\": \"afebc30fc60c217b057030c67b66dad41559f2f9\", \"utc\": \"2026-12-01T14:41:11.440985+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1281\", \"candidate\": \"13a5650c0457e66755a9d4d1a44e7b0f8594e26c\", \"attempt\": 3}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1281\", \"attempt\": 4, \"head\": \"beda7441eb02f88830d03bcad23e10464f7e2455\", \"utc\": \"2026-12-01T14:41:41.599918+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1281\", \"candidate\": \"b4cdd5a6ea59625d1ca8466f009441405a8364be\", \"attempt\": 4}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1281\", \"attempt\": 5, \"head\": \"260c9aa7c82e87afc6adabafb9c682804a025e3d\", \"utc\": \"2026-12-01T14:42:03.086504+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"transport_retry_after_checking_main\", \"item\": \"R1281\", \"candidate\": \"cded9e7f7e1fa8f87af36792dad41d8844b8a29b\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1281\", \"attempt\": 6, \"head\": \"ef12dfec8c0509b1adb312d02edf5839dfcf9f71\", \"utc\": \"2026-12-01T14:42:28.616187+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"non_fast_forward\", \"item\": \"R1281\", \"candidate\": \"b6cdd1629f3a9c140334193aec5ba52708f376ce\", \"attempt\": 6}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1281\", \"attempt\": 7, \"head\": \"d82c5ec3531d9fdf49cc05ba8e7d7eaf73be678c\", \"utc\": \"2026-12-01T14:42:41.617301+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1281\", \"source\": \"89b3965ebe8dc063984ecfeb03eae12b179290f1\", \"parent\": \"d82c5ec3531d9fdf49cc05ba8e7d7eaf73be678c\", \"attempt\": 7, \"pull_utc\": \"2026-12-01T14:42:41.617301+00:00\", \"topic_before\": 199807304, \"topic_after\": 199827116, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"ACTUAL212\", \"attempt\": 1, \"head\": \"89b3965ebe8dc063984ecfeb03eae12b179290f1\", \"utc\": \"2026-12-01T14:42:58.859394+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"ACTUAL212\", \"source\": \"34a0733ac1d793b1208195b37173da2c36810390\", \"parent\": \"89b3965ebe8dc063984ecfeb03eae12b179290f1\", \"attempt\": 1, \"pull_utc\": \"2026-12-01T14:42:58.859394+00:00\", \"topic_before\": 199827116, \"topic_after\": 199832611, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit\"}\n{\"event\": \"local212_all_six_items_returned\", \"utc\": \"2026-12-01T14:43:07.727683+00:00\", \"science_executed\": false, \"completion_claimed\": false}\n"
+      }
+    ],
+    "items": [
+      {
+        "event": "published",
+        "item": "NAV212",
+        "source": "01f6e3a479381e71f9f49aa52e3fe0c077cc11f7",
+        "parent": "352089fc9fa92b30845afe4d70d8f5419f6a02c4",
+        "attempt": 4,
+        "pull_utc": "2026-12-01T14:35:42.515702+00:00",
+        "topic_before": 199803565,
+        "topic_after": 199711318,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit"
+      },
+      {
+        "event": "published",
+        "item": "R1278",
+        "source": "a68bf52328e26c0c2a0e5a349a32206e9e64a001",
+        "parent": "bf12b2a76c5f663a705257551c089af727785aa7",
+        "attempt": 7,
+        "pull_utc": "2026-12-01T14:37:47.301446+00:00",
+        "topic_before": 199711318,
+        "topic_after": 199746079,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit"
+      },
+      {
+        "event": "published",
+        "item": "R1279",
+        "source": "7a8835152488cb29637960e60a78577a344ef8bb",
+        "parent": "a68bf52328e26c0c2a0e5a349a32206e9e64a001",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T14:38:05.059399+00:00",
+        "topic_before": 199746079,
+        "topic_after": 199786883,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit"
+      },
+      {
+        "event": "published",
+        "item": "R1280",
+        "source": "7bc4e7709a7ac70aab5c5424802683240a3c43a3",
+        "parent": "ccad61ec88531c3bb3e349a3f8a1a34ed1f8aa31",
+        "attempt": 5,
+        "pull_utc": "2026-12-01T14:39:56.187962+00:00",
+        "topic_before": 199786883,
+        "topic_after": 199807843,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit"
+      },
+      {
+        "event": "published",
+        "item": "R1281",
+        "source": "89b3965ebe8dc063984ecfeb03eae12b179290f1",
+        "parent": "d82c5ec3531d9fdf49cc05ba8e7d7eaf73be678c",
+        "attempt": 7,
+        "pull_utc": "2026-12-01T14:42:41.617301+00:00",
+        "topic_before": 199807304,
+        "topic_after": 199827116,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit"
+      },
+      {
+        "event": "published",
+        "item": "ACTUAL212",
+        "source": "34a0733ac1d793b1208195b37173da2c36810390",
+        "parent": "89b3965ebe8dc063984ecfeb03eae12b179290f1",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T14:42:58.859394+00:00",
+        "topic_before": 199827116,
+        "topic_after": 199832611,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/212-local-git-metadata-after-rate-limit"
+      }
+    ],
+    "actual_last_pull": {
+      "event": "readme_after_true_pull",
+      "item": "ACTUAL212",
+      "attempt": 1,
+      "head": "89b3965ebe8dc063984ecfeb03eae12b179290f1",
+      "utc": "2026-12-01T14:42:58.859394+00:00",
+      "reads": {
+        "README.md": {
+          "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        "topics/visible-flex-larger-amplitude/README.md": {
+          "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      }
+    },
+    "finished": {
+      "event": "local212_all_six_items_returned",
+      "utc": "2026-12-01T14:43:07.727683+00:00",
+      "science_executed": false,
+      "completion_claimed": false
+    },
+    "returncode": 0
+  },
+  "publication213_pending": {
+    "role": "Three exact213 ordinary CLI publication items",
+    "path": ".github/publication/visible-larger/batch213.json",
+    "name": "batch213.json",
+    "bytes": 14105,
+    "sha256": "9d208b82c99dc08516814b519c3d4ce0141eb35cb789f4ee714f725a455463cd",
+    "git_blob_sha": "f54171a802be9de520dbcebc63c537497d422590"
+  },
+  "driver213": {
+    "role": "Three original213 ordinary CLI local driver",
+    "path": ".github/publication/visible-larger/local-driver213.py",
+    "name": "local-driver213.py",
+    "bytes": 5378,
+    "sha256": "2a891d8fa0a75bcc27d797b88783ec47aa0440a4067b56b679459f61b2f707d9",
+    "git_blob_sha": "f68a8947d103b1a193b5dd5903dbb1dc4cb7f451"
+  },
+  "driver212_retry": {
+    "path": ".github/publication/visible-larger/local-driver212-git.py",
+    "bytes": 5391,
+    "git_blob_sha": "57e7492c53fa63acb676174bac8c4edbae374628",
+    "sha256": "693e19605890e44289db4993446b19ce0494a721bc88bcba6f95d3db6c2e91f5"
+  },
+  "owned_clone": "/tmp/visible-larger-e4e2a2bf-public211",
+  "owned_admin_directory": "/tmp/visible-larger-e4e2a2bf-local211",
+  "public211_control": "d3be894b417564c3b6ad44e2e12d08bdd4b74535",
+  "public211_run": "46658373789",
+  "public211_last_observed": "queued, not changed; original same batch already all actual main, eventual dedup only",
+  "root_actual_last_pull": {
+    "event": "readme_after_true_pull",
+    "item": "ACTUAL212",
+    "attempt": 1,
+    "head": "89b3965ebe8dc063984ecfeb03eae12b179290f1",
+    "utc": "2026-12-01T14:42:58.859394+00:00",
+    "reads": {
+      "README.md": {
+        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "unchanged": true
+      },
+      "topics/visible-flex-larger-amplitude/README.md": {
+        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+        "unchanged": true
+      }
+    }
+  },
+  "main_readonly_snapshot": "34a0733ac1d793b1208195b37173da2c36810390",
+  "topic_snapshot_bytes": 199832611,
+  "run164": {
+    "science_delivery": {
+      "run": 164,
+      "status": "COMPLETE_ORIGINAL_NINE_FILE_SCIENTIFIC_CLOSURE_UNEXECUTED",
+      "files": [
+        {
+          "name": "baseline",
+          "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_r1277_baseline.py",
+          "bytes": 4634,
+          "sha256": "2fed9488b0c58ce392833a3db46cf1c553abe9c2a420de7a6fc5353ce4232477",
+          "git_blob_sha": "b7ec3c6185e39cd45328855922cc63f01f5655e0"
+        },
+        {
+          "name": "geometry",
+          "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_geometry.py",
+          "bytes": 5734,
+          "sha256": "bd3578b64083c759f1407ca0d9046b79db3966d8c7a4d55ee72a80f320886890",
+          "git_blob_sha": "628f9f68135f650e7bd96c19273af7780818542c"
+        },
+        {
+          "name": "solver",
+          "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py",
+          "bytes": 16545,
+          "sha256": "88740052dac7579c4078a3a5cf6067d50a5cb9cb257bc2333c0a625bbc1ad11b",
+          "git_blob_sha": "6ab6ce5a4d83646bc525c3f5a0b5682a16b7d7f9"
+        },
+        {
+          "name": "audit",
+          "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py",
+          "bytes": 27428,
+          "sha256": "a44c221c09ee2ede4f7ed9098dff5ab0592150a0629dd609dd571e3a7aea605d",
+          "git_blob_sha": "11f5b0c3fe902826756852679c768d5702e61021"
+        },
+        {
+          "name": "contract",
+          "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-joint-frozen-metric.md",
+          "bytes": 13763,
+          "sha256": "24970ae2de08df8805048ad9b412e8b6162e58d43dfe7084dc4ae7decc848d84",
+          "git_blob_sha": "5a08ecbe6cbf33017e4d165b9e3a553803bc6346"
+        },
+        {
+          "name": "parameters",
+          "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-parameters.json",
+          "bytes": 13550,
+          "sha256": "f36b25dd0a7d5283eca0438f14015c88f250820e5843213863c69ab557d70a0b",
+          "git_blob_sha": "d104e3a6278efdd867805858b559a02e7c13921c"
+        },
+        {
+          "name": "shared158_geometry",
+          "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+          "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+          "bytes": 23003,
+          "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+        },
+        {
+          "name": "shared158_solver",
+          "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+          "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+          "bytes": 23548,
+          "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+        },
+        {
+          "name": "request",
+          "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json",
+          "bytes": 22546,
+          "sha256": "d124a09cf0afe4044d5f22d62abf909ec12c126dadf2e599c005a508cb56d713",
+          "git_blob_sha": "f962dcafc92ec63512fa9d39e3ab8abca8f75668"
+        }
+      ],
+      "total_bytes": 150751,
+      "new_scientific_files": 7,
+      "pinned_shared_originals": 2,
+      "scope": "Independent entire Run164 scientific closure; public original budget only. No local science, AST, probes, fixture or scientific launch executed during preparation."
+    },
+    "root_whole_science_read": {
+      "nine_sources_whole_read": true,
+      "new_seven_read": true,
+      "request_git": "f962dcafc92ec63512fa9d39e3ab8abca8f75668",
+      "scientific_execution": false,
+      "status": "Complete original budget input ready for ordinary publication"
+    },
+    "admin_delivery_placeholder": {
+      "path": ".github/publication/visible-larger/run164-complete-administrative-delivery.json",
+      "body": "{\n  \"schema\": \"run164-independent-complete-administrative-delivery-v1\",\n  \"prepared_utc\": \"2026-12-01 14:33:14 UTC\",\n  \"repository\": \"Rogerhu12/math-research-public\",\n  \"status\": \"COMPLETE_ELEVEN_TEXTS_MAIN_INACTIVE_ACTUAL_S_PENDING\",\n  \"original_scientific_source_commit\": null,\n  \"files\": [\n    {\n      \"role\": \"Run164 complete independent administrative source\",\n      \"path\": \".github/administrative/visible-larger-run164/run164_topic_metadata_census.py\",\n      \"name\": \"run164_topic_metadata_census.py\",\n      \"bytes\": 11970,\n      \"sha256\": \"42209101821417130d81def5523ec602387be2ae7c1251097455e22c6520b35d\",\n      \"git_blob_sha\": \"8c9804dd0e86bcee17dfde27a6249ae38ac9a87a\"\n    },\n    {\n      \"role\": \"Run164 complete independent administrative source\",\n      \"path\": \".github/administrative/visible-larger-run164/run164_admin.py\",\n      \"name\": \"run164_admin.py\",\n      \"bytes\": 21271,\n      \"sha256\": \"834460cdada01c651694165f9dd090f86eb754b5b3b1bd500d33649d69eeb775\",\n      \"git_blob_sha\": \"6e36bdbdc1a456a7e81ca39933b153ddf4bd5808\"\n    },\n    {\n      \"role\": \"Run164 complete independent administrative source\",\n      \"path\": \".github/administrative/visible-larger-run164/run164_producer.py\",\n      \"name\": \"run164_producer.py\",\n      \"bytes\": 18601,\n      \"sha256\": \"532f308c36fdd1cfe41d64aa508015a0ac13d3b70979e0f672a36a02dd736a38\",\n      \"git_blob_sha\": \"48c9ee0223013a21a11b70cf235386d462614173\"\n    },\n    {\n      \"role\": \"Run164 complete independent administrative source\",\n      \"path\": \".github/administrative/visible-larger-run164/run164_after_upload.py\",\n      \"name\": \"run164_after_upload.py\",\n      \"bytes\": 26628,\n      \"sha256\": \"31f488457c8749c3ceec1f131cb483a27234ff4d3eda42fc46603e47d23514a6\",\n      \"git_blob_sha\": \"7ea5d81b13f27dd541111be67f5f410f4f6336df\"\n    },\n    {\n      \"role\": \"Run164 complete independent administrative source\",\n      \"path\": \".github/workflows/visible-larger-run164-rank-one-torus.yml\",\n      \"name\": \"visible-larger-run164-rank-one-torus.yml\",\n      \"bytes\": 18007,\n      \"sha256\": \"ff34720b6774b46eae9fefff2ebf053def2c2bcc4c1cab0c22bf0493616090be\",\n      \"git_blob_sha\": \"5eefd0406ed8a06f559cf47d14aded9a333cc438\"\n    },\n    {\n      \"role\": \"Run164 complete independent administrative source\",\n      \"path\": \".github/administrative/visible-larger-run164/run164_first_launch.py\",\n      \"name\": \"run164_first_launch.py\",\n      \"bytes\": 20341,\n      \"sha256\": \"4bf49ff38fc94aec248980ab080d4f3ef4a1f5d0fc99118aafa33b3c72ce070c\",\n      \"git_blob_sha\": \"91998ac51ebf5ea4351a0c56c8f9bfa1ed660936\"\n    },\n    {\n      \"role\": \"Run164 complete independent administrative source\",\n      \"path\": \".github/workflows/visible-larger-run164-first-launch.yml\",\n      \"name\": \"visible-larger-run164-first-launch.yml\",\n      \"bytes\": 3623,\n      \"sha256\": \"08f848d99cbb407e0f242c1931159e4bca86f1c4fa1f67fd2510ffd2a2edaea7\",\n      \"git_blob_sha\": \"490f91bb19c24b0f77b6cbfb92484e7c5d54a46e\"\n    },\n    {\n      \"role\": \"Run164 complete independent administrative source\",\n      \"path\": \".github/administrative/visible-larger-run164/run164-administration.md\",\n      \"name\": \"run164-administration.md\",\n      \"bytes\": 14834,\n      \"sha256\": \"53d5846a7bd6b3e1571e2a3cc6577f297e0973479f57004318f85a4f03f9665a\",\n      \"git_blob_sha\": \"a9682df293cbb0b225edf08a89268a8a43488420\"\n    },\n    {\n      \"role\": \"Run164 complete independent configuration; actual S pending ordinary publication\",\n      \"path\": \".github/administrative/visible-larger-run164/run164-admin-config.json\",\n      \"name\": \"run164-admin-config.json\",\n      \"bytes\": 4110,\n      \"sha256\": \"70bb5f098d1d91956cee4318421462b6884a335886ba51d59476753bf9624742\",\n      \"git_blob_sha\": \"0039be9b43489d2785ab783f8057d6adc1dba0b6\"\n    },\n    {\n      \"role\": \"Run164 complete nine-science eleven-administration manifest; actual S pending\",\n      \"path\": \".github/administrative/visible-larger-run164/run164-packet-manifest.json\",\n      \"name\": \"run164-packet-manifest.json\",\n      \"bytes\": 12599,\n      \"sha256\": \"90bcd7f2c01ba4d83b168d85416ee8f4f48e675bbf96bbecf22439bae0e747a9\",\n      \"git_blob_sha\": \"38747bfc8e2fd6c52bac7cbdb0fbd468c5d9fc65\"\n    },\n    {\n      \"role\": \"Run164 complete INACTIVE first-launch request; no actual S/A invented\",\n      \"path\": \".github/administrative/visible-larger-run164/run164-first-launch-request.json\",\n      \"name\": \"run164-first-launch-request.json\",\n      \"bytes\": 1592,\n      \"sha256\": \"1220d33af612d59d343397919b48104954657c283399ab92d7b898c9687b543a\",\n      \"git_blob_sha\": \"15354acf37da870774121f0cac30db4243cd83aa\"\n    }\n  ],\n  \"administrative_file_count\": 11,\n  \"administrative_whole_bytes\": 153576,\n  \"scientific_files\": [\n    {\n      \"name\": \"baseline\",\n      \"path\": \"topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_r1277_baseline.py\",\n      \"bytes\": 4634,\n      \"sha256\": \"2fed9488b0c58ce392833a3db46cf1c553abe9c2a420de7a6fc5353ce4232477\",\n      \"git_blob_sha\": \"b7ec3c6185e39cd45328855922cc63f01f5655e0\"\n    },\n    {\n      \"name\": \"geometry\",\n      \"path\": \"topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_geometry.py\",\n      \"bytes\": 5734,\n      \"sha256\": \"bd3578b64083c759f1407ca0d9046b79db3966d8c7a4d55ee72a80f320886890\",\n      \"git_blob_sha\": \"628f9f68135f650e7bd96c19273af7780818542c\"\n    },\n    {\n      \"name\": \"solver\",\n      \"path\": \"topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py\",\n      \"bytes\": 16545,\n      \"sha256\": \"88740052dac7579c4078a3a5cf6067d50a5cb9cb257bc2333c0a625bbc1ad11b\",\n      \"git_blob_sha\": \"6ab6ce5a4d83646bc525c3f5a0b5682a16b7d7f9\"\n    },\n    {\n      \"name\": \"audit\",\n      \"path\": \"topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py\",\n      \"bytes\": 27428,\n      \"sha256\": \"a44c221c09ee2ede4f7ed9098dff5ab0592150a0629dd609dd571e3a7aea605d\",\n      \"git_blob_sha\": \"11f5b0c3fe902826756852679c768d5702e61021\"\n    },\n    {\n      \"name\": \"contract\",\n      \"path\": \"topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-joint-frozen-metric.md\",\n      \"bytes\": 13763,\n      \"sha256\": \"24970ae2de08df8805048ad9b412e8b6162e58d43dfe7084dc4ae7decc848d84\",\n      \"git_blob_sha\": \"5a08ecbe6cbf33017e4d165b9e3a553803bc6346\"\n    },\n    {\n      \"name\": \"parameters\",\n      \"path\": \"topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-parameters.json\",\n      \"bytes\": 13550,\n      \"sha256\": \"f36b25dd0a7d5283eca0438f14015c88f250820e5843213863c69ab557d70a0b\",\n      \"git_blob_sha\": \"d104e3a6278efdd867805858b559a02e7c13921c\"\n    },\n    {\n      \"name\": \"shared158_geometry\",\n      \"path\": \"topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py\",\n      \"git_blob_sha\": \"9d7d7bff8232d145894ab5a0aeab41b636b95a54\",\n      \"bytes\": 23003,\n      \"sha256\": \"ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739\"\n    },\n    {\n      \"name\": \"shared158_solver\",\n      \"path\": \"topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py\",\n      \"git_blob_sha\": \"7a54ccdbe9ccae269e7a718439dcc8aea6daad9a\",\n      \"bytes\": 23548,\n      \"sha256\": \"185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7\"\n    },\n    {\n      \"name\": \"request\",\n      \"path\": \"topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json\",\n      \"bytes\": 22546,\n      \"sha256\": \"d124a09cf0afe4044d5f22d62abf909ec12c126dadf2e599c005a508cb56d713\",\n      \"git_blob_sha\": \"f962dcafc92ec63512fa9d39e3ab8abca8f75668\"\n    }\n  ],\n  \"scientific_author_final_delivery\": {\n    \"path\": \"topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-delivery.json\",\n    \"bytes\": 3241,\n    \"git_blob_sha\": \"d9ad28051ac14811bbcfbaa2bf0368d1ce59b523\",\n    \"sha256\": \"f6d7ee19e17c500cec02dee23ff4d38aa7b3206d3d0ae4c5ee7c74a09c154483\"\n  },\n  \"packet_manifest\": {\n    \"role\": \"Run164 complete nine-science eleven-administration manifest; actual S pending\",\n    \"path\": \".github/administrative/visible-larger-run164/run164-packet-manifest.json\",\n    \"name\": \"run164-packet-manifest.json\",\n    \"bytes\": 12599,\n    \"sha256\": \"90bcd7f2c01ba4d83b168d85416ee8f4f48e675bbf96bbecf22439bae0e747a9\",\n    \"git_blob_sha\": \"38747bfc8e2fd6c52bac7cbdb0fbd468c5d9fc65\"\n  },\n  \"inactive_main_request\": {\n    \"role\": \"Run164 complete INACTIVE first-launch request; no actual S/A invented\",\n    \"path\": \".github/administrative/visible-larger-run164/run164-first-launch-request.json\",\n    \"name\": \"run164-first-launch-request.json\",\n    \"bytes\": 1592,\n    \"sha256\": \"1220d33af612d59d343397919b48104954657c283399ab92d7b898c9687b543a\",\n    \"git_blob_sha\": \"15354acf37da870774121f0cac30db4243cd83aa\"\n  },\n  \"source_review_checkpoint\": {\n    \"role\": \"Run164 complete original source-review and identity checkpoint\",\n    \"path\": \".github/publication/visible-larger/run164-admin-preparation-checkpoint.json\",\n    \"name\": \"run164-admin-preparation-checkpoint.json\",\n    \"bytes\": 13165,\n    \"sha256\": \"f2679e9877f98b8ef56013b2e1155a6b491e243685350dc8ef5044416318301d\",\n    \"git_blob_sha\": \"51400cd75bd534b615c301833ff088a30d688ff0\"\n  },\n  \"ordinary_cli_publication\": {\n    \"root_exclusively_owns_refs\": true,\n    \"new_paths_to_authorize\": [\n      \".github/administrative/visible-larger-run164/\",\n      \".github/workflows/visible-larger-run164-rank-one-torus.yml\",\n      \".github/workflows/visible-larger-run164-first-launch.yml\"\n    ],\n    \"required_scope\": \"Publish all eleven complete final files by ordinary CLI. Science remains the exact nine original members; seven new164 files and two immutable158 source dependencies.\",\n    \"pending_actual_S\": \"Root supplies the actual ordinary-published scientific commit. Only config, manifest, INACTIVE request and this delivery need identity refresh; the eight already-bound code/protocol files stay whole and unchanged.\",\n    \"main_first_launch_request_remains\": \"INACTIVE / DO_NOT_START\",\n    \"administrative_A\": \"Actual independently published A; not guessed and not equal to S by assumption.\"\n  },\n  \"actual_launch\": {\n    \"source_commit\": null,\n    \"control_ref\": \"visible-larger-run164-control\",\n    \"launch_ref\": \"visible-larger-run164-launch\",\n    \"workflow\": \".github/workflows/visible-larger-run164-rank-one-torus.yml\",\n    \"bootstrap_workflow\": \".github/workflows/visible-larger-run164-first-launch.yml\",\n    \"request_path\": \".github/administrative/visible-larger-run164/run164-first-launch-request.json\",\n    \"root_activation_edits\": [\n      \"Bind real published S into final config/manifest/request before the A publication.\",\n      \"After that independent publication set admin_source_commit to actual A only in the dedicated launch-ref request; preserve its final manifest/launcher whole identities.\",\n      \"Set authorize START_THE_COMPLETE_ORIGINAL_RUN164 only in that dedicated active copy; main remains INACTIVE.\",\n      \"Point separate new control ref at A and ordinary-push only the single active request change on the separate new launch ref. Preserve all other runs/control refs.\"\n    ],\n    \"first_cli\": \"gh workflow run visible-larger-run164-rank-one-torus.yml --repo Rogerhu12/math-research-public --ref visible-larger-run164-control --json\",\n    \"attempt_semantics\": \"Actual full verification and fresh dual-README pull precede upload of actual intent. Reverify its true digest and live refs, then one CLI dispatch. Preserve actual stdout/stderr/run URL/return code; do not invent child PID or science success.\"\n  },\n  \"retained_behavior\": {\n    \"producer_exact_namespace_only\": true,\n    \"all_twelve_designs_and_full_F1_F2_F3_audit\": true,\n    \"whole_original_true_parents\": true,\n    \"missing_current_receipts_recover_only_whole_actual_raw\": true,\n    \"no_unknown_gap_becomes_fresh\": true,\n    \"complete_topic_metadata_census\": true,\n    \"every_pull_immediate_dual_README_check\": true,\n    \"nonfastforward_immediate_rebase_loop\": true,\n    \"bounded_GET_404_transport_retry\": true,\n    \"POST_automatic_retry\": false,\n    \"raw_size_scientific_gate\": false,\n    \"old_heading_scientific_gate\": false,\n    \"science_local_import_AST_fixture_execution\": false\n  },\n  \"science_started\": false,\n  \"actual_scientific_run\": null,\n  \"topic_complete\": false\n}\n",
+      "bytes": 12193,
+      "sha": "d856a2f38fd8380b9185d030a71b0b4e9f40b56e"
+    },
+    "S": null,
+    "A": null,
+    "launched": false
+  },
+  "R1282": {
+    "bytes": 23404,
+    "git_blob_sha": "354c0ed5f6021538c4e9eced5b4bc7d582af2ded",
+    "whole": true,
+    "scientific_execution": false,
+    "review": "Fixed N entire s,t source via finite state ODE; full-neighborhood zero-order C0 inversion with actual cut shooting and exact periods; all marks by kernel, genuine fixed metric L2 finite descent; no high-mode uniform claim or ppm completion."
+  },
+  "run160_actual": {
+    "producer": {
+      "path": "topics/visible-flex-larger-amplitude/notes/run160-continuous-certificate-46608349857.json",
+      "bytes": 22835,
+      "git_blob_sha": "8efb0cce6e0ddd5e08b5f94e9df1eab2bc277bb6",
+      "sha256": "10ddc3fff0ea1c4b6836b100e691a25f24d9702943abdf9ac08940e6450d58a6"
+    },
+    "observed_utc": "2026-12-01T13:32:15.374987+00:00",
+    "science": {
+      "last_actual_child": {
+        "actual_returncode": null,
+        "command": [
+          "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+          "-u",
+          "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+          "--original-source",
+          "/home/runner/work/math-research-public/math-research-public/original-run158",
+          "--input-root",
+          "/home/runner/work/math-research-public/math-research-public/scientific/run160-output/original-input",
+          "--input-binding",
+          "/home/runner/work/math-research-public/math-research-public/scientific/run160-output/bindings/actual-final-parent.json",
+          "--parameters",
+          "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+          "--out",
+          "/home/runner/work/math-research-public/math-research-public/scientific/run160-output/certificate",
+          "--resume-parent",
+          "/home/runner/work/math-research-public/math-research-public/scientific/run160-output/bindings/resume-parent-46654721853-1.json"
+        ],
+        "pid": 3391,
+        "proc_start_ticks": "8972",
+        "role": "science",
+        "started_utc": "2026-12-01T13:32:13.293670+00:00"
+      },
+      "returned_utc": null,
+      "scientific_pid": 3391,
+      "scientific_returncode": null,
+      "soft_deadline_signalled": null,
+      "started_utc": "2026-12-01T13:31:16.980025+00:00",
+      "status": "RUNNING_SCIENCE",
+      "supervisor_pid": 2963
+    },
+    "parent": {
+      "actual_input_ready": true,
+      "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "archive_bytes": 27337342,
+      "archive_sha256": "0fd5272104096caf6696ce01e950af79083e635a2a907f37731c701366d61f25",
+      "artifact_id": 15484443081,
+      "artifact_name": "run160-full-46608349857-unit-2-46631625352-1",
+      "has_scientific_ledger": true,
+      "kind": "certificate",
+      "ledger_identity": {
+        "bytes": 1232896,
+        "sha256": "f3e7c58f836a3f982dc8845d9c47332ab35416ddae36f0865d4c6d1b12917140"
+      },
+      "original_root_run": 46588052099,
+      "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+      "root_run": "46608349857",
+      "run_attempt": 1,
+      "run_id": 46631625352,
+      "schema": "run160-actual-uploaded-parent-v1",
+      "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+      "unit": 2
+    }
+  },
+  "run159_163_new_agent_read": {
+    "as_of": "2026-12-01T14:34:23Z",
+    "main": "9329dc07b66a655829010fdcfbf39d73dd94d66a",
+    "run159": {
+      "bytes": 30974,
+      "git": "8c9924ae5aac93e8a5a7cc82c5a56898166ad6fe",
+      "sha256": "8d5880ffd5fef47cd0d2bf85c58cec75bc78266c7b3ea895137e035853ac690f",
+      "complete": [
+        "00",
+        "01",
+        "02",
+        "06",
+        "07",
+        "08",
+        "10"
+      ],
+      "open": [
+        "03",
+        "04",
+        "05",
+        "09",
+        "11"
+      ],
+      "frozen": false
+    },
+    "run163": {
+      "bytes": 32718,
+      "git": "88e55b11a6abaf93f45d46ed52e5bf6588109e0c",
+      "sha256": "0532562f77a108a24f8f06bdcc32f9925002c3ee8e526b5fa8445a22758ff7fc",
+      "all_twelve_open": true,
+      "frozen": false
+    }
+  },
+  "next": {
+    "publish213": "NAV then R1282 then complete Run164 scientific source, each ordinary CLI pull/rebase/push",
+    "run164": "Bind real scientific S into three admin files, full eleven publish as A, new isolated control/launch only",
+    "run160": "Public original unit2 report reader still to prepare; no redoing original science or bootstrap",
+    "capacity": "Completed Run157 duplicate-audit retirement under investigation, all real parents/protected inputs retained",
+    "math": "Actual whole bank common zero and complete longitudinal high modes, no finite-N or comparison shortcut"
+  },
+  "topic_complete": false,
+  "local_scientific_execution": false
+}

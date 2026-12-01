@@ -1,0 +1,58 @@
+{
+  "schema": "visible-larger213-public-fallback-actual-v1",
+  "observed_utc": "2026-12-01 14:50:52 UTC",
+  "science_started": false,
+  "main_api_mutation": false,
+  "local_prepare_attempt": {
+    "status": "FAILED BEFORE DRIVER EXECUTION",
+    "operation": "apply_patch of batch213 into owned /tmp control directory",
+    "error": "Failed to write file /tmp/visible-larger-e4e2a2bf-local211/.github/publication/visible-larger/batch213.json",
+    "actual_statvfs": {
+      "tmp_available": 0,
+      "tmp_total": 5225701376,
+      "scratch_available": 168198144,
+      "scratch_total": 20957446144,
+      "shm_available": 4018339840,
+      "shm_total": 5225701376
+    }
+  },
+  "relocation_status": {
+    "attempt": "read-only owned-file inventory before any copy",
+    "result": "exec-server transport disconnected; recovery timed out after 45s",
+    "copy_performed": false,
+    "deletion_performed": false,
+    "environment_observed": "unavailable"
+  },
+  "source_preservation": {
+    "commit": "30b7927ecc10772b8965e1f3e0bca8e7965420f0",
+    "tree": "e7d7151b451de5deedec622e31fbe9f17a1ddc85",
+    "parent": "f035e9070858eae42d95094cc71a28ffed204a16",
+    "checkpoint": {
+      "role": "Complete actual213 checkpoint before source publication",
+      "path": ".github/publication/visible-larger/session-checkpoint213.json",
+      "name": "session-checkpoint213.json",
+      "bytes": 66501,
+      "sha256": "5bf445f1fa4ace82e8773628dd690dc94ac8cbb78cf6c8178fd41920ed11ce96",
+      "git_blob_sha": "1a782b85ac6aa6d44f3595a206d949351c414374"
+    },
+    "entries": 28
+  },
+  "same_prepared_batch": {
+    "role": "Three exact213 ordinary CLI publication items",
+    "path": ".github/publication/visible-larger/batch213.json",
+    "name": "batch213.json",
+    "bytes": 14105,
+    "sha256": "9d208b82c99dc08516814b519c3d4ce0141eb35cb789f4ee714f725a455463cd",
+    "git_blob_sha": "f54171a802be9de520dbcebc63c537497d422590"
+  },
+  "previous_public211": {
+    "run": 46658373789,
+    "branch": "visible-larger-root-recovery",
+    "head": "d3be894b417564c3b6ad44e2e12d08bdd4b74535",
+    "actual_status": "completed",
+    "conclusion": "success",
+    "updated_at": "2026-12-01T14:26:07Z"
+  },
+  "authorized_next": "Re-use the now-terminal root-owned recovery branch with the original whole213 batch attached as batch.json. Existing public publisher performs actual filtered clone, pull/rebase and per-item ordinary commit/push, preserving upstream changes; no main API writes and no scientific execution.",
+  "topic_complete": false
+}
