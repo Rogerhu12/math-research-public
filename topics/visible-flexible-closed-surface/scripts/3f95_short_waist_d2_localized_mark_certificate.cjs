@@ -3,8 +3,8 @@ const cubic=require('./3f95_short_waist_d2_cubic_marked_gram.cjs');
 const gram=require('./3f95_short_waist_d2_marked_meridian_complete_gram.cjs');
 const reference=require('./3f95_short_waist_d2_complete_meridian_reference.cjs');
 const {up,down,ua}=require('./3f95_short_waist_d2_marked_meridian_size_and_material.cjs').interval;
-function setup(field,physical,chart,n,panels,goal){
- const o=cubic.create(field,physical,chart,n,panels),allow=gram.markAllowance(o,goal);
+function setup(field,physical,chart,n,panels,goal,markBound=gram.markAllowance){
+ const o=cubic.create(field,physical,chart,n,panels),allow=markBound(o,goal);
  const t0=down(7/120),t1=up(13/120),band=reference.lookup(o.ref,4,t0,t1).q;
  let tight=down(goal-allow.extra);
  while(ua(tight,allow.extra)>goal)tight=down(tight);

@@ -39,8 +39,8 @@ function solve(dir,out){
    if(z.hist.length===1)break;
  }
 }
-function certify(data,chart,parentChart,parentPhysical,k,t,goal,out,expectedWitness=null){
- const o=local.setup(data.field,data.physical,chart,1536,2048,goal);
+function certify(data,chart,parentChart,parentPhysical,k,t,goal,out,expectedWitness=null,markBound=undefined){
+ const o=local.setup(data.field,data.physical,chart,1536,2048,goal,markBound);
  const witness=Gram.pointWitness({...o.o,chart:parentChart,physical:parentPhysical},k,t,true);
  if(!(witness.lower>goal)||expectedWitness!==null&&witness.lower!==expectedWitness)throw Error('unpaid actual predecessor point');
  const sources=Object.fromEntries(Object.keys(require.cache).filter(f=>path.basename(f).startsWith('3f95_')).sort().map(f=>[path.basename(f),digest(fs.readFileSync(f))]));

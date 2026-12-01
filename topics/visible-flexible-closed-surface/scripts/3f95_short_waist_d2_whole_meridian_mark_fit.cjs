@@ -46,7 +46,7 @@ if(positions){
  for(const r of rows)for(let k=0;k<NU;k++){
    const u=2*Math.PI*(k+ANG)/NU,[v,U]=r.N[k];
    for(const f of positions){
-     const jet=positionSix(r.q,u,Q,f.radial_spans,f.angular_order,f.coefficients);
+     const jet=positionSix(r.q,u,Q,f.radial_spans,f.angular_order,f.coefficients,!!f.inner_equator_free);
      for(let a=0;a<3;a++){v[a]+=jet[1][a];U[a]+=jet[2][a];}
    }
    r.N[k]=[dot(v,v),dot(v,U),dot(U,U)];

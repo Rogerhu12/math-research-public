@@ -97,3 +97,7 @@ The initial diameter of this actual position is below 3.831524375079434. Its rea
 | 1/2 π | 3750886 | 15.716700265 | `ee5e1b0ea4c5c39ab1abb11162b01f02c153366ce98ff00b7976a2405fe1ff05` |
 
 The three separately distributed meshes each have 6,120 vertices, 18,360 edges, 12,240 triangles and Euler characteristic zero. Exact integer tests on the decimal vertices give positive facet transversality and one positive regular-ray hit. The combined receipt is `f7c6929dd4ecb77c86c40621a59bea6787d7c65f00ba1ef870081395c50bf0ba`. Reproduce the three frames using the same mesh CLI with final argument `93c5`.
+
+## Eighth complete decrease with the refined 2352 material map
+
+The new 2,401-coefficient material map is a diffeomorphism and preserves both opposite equatorial material witnesses. Its whole closed-domain upper bound is 0.08328, below the original 93c5/f000 point lower bound of 0.08332485118323027. The 2,158 final meridian leaves cover the exact mass \(W\), with zero unresolved intervals. The image in every phase equals the fully certified 93c5 image. This gives the same 0.3833 normal tube, initial diameter bound, endpoint incongruence and three embedded mesh frames. The unchanged equatorial material labels give the new map's own displacement ratio above 0.05037159. The new field has a true point lower bound above 0.08254469523163. [Coefficients, whole-angle proof, mark allowance and reproduction commands](../notes/2026-12-01-3f95-2352-closed-material-refinement.md)
