@@ -14,7 +14,7 @@ def sha(value):
     return hashlib.sha256(np.ascontiguousarray(value).tobytes()).hexdigest()
 
 def constrained_step(inverse, normal, rhs, D, r, A, b, field,
-                     cutoff=1e-12, tolerance=2e-8, maxiter=12000):
+                     cutoff=1e-12, tolerance=2e-8, maxiter=12000, fraction=1.):
     if inverse.field != field or inverse.method != "literal-complete-periodic-normal-inverse":
         raise ValueError("the actual complete normal inverse and field are required")
     rhs = np.asarray(rhs, dtype=float).ravel()
@@ -23,7 +23,7 @@ def constrained_step(inverse, normal, rhs, D, r, A, b, field,
     n = len(rhs)
     if D.shape != (len(r), n) or A.shape != (len(b), n):
         raise ValueError("different complete coefficient coordinates")
-    if not 0 < cutoff < 1 or not 0 < tolerance < 1e-5:
+    if not 0 < cutoff < 1 or not 0 < tolerance < 1e-5 or not 0 < fraction <= 1:
         raise ValueError("invalid spectral or actual residual tolerance")
     if not all(np.all(np.isfinite(z)) for z in (rhs, D, r, A.data, b)):
         raise ValueError("nonfinite original differential or constraint")
@@ -51,9 +51,10 @@ def constrained_step(inverse, normal, rhs, D, r, A, b, field,
     if not len(retained_eigen):
         raise ArithmeticError("empty retained period subspace")
     pinv = lambda value: basis @ ((basis.T @ value)/retained_eigen)
-    e = d0 - V.T @ pinv(r + D @ d0)
-    period_scale = max(float(np.linalg.norm(basis.T @ r)), 1e-300)
-    initial_equality = float(np.linalg.norm(basis.T @ (D @ e+r))/period_scale)
+    target = fraction*r
+    e = d0 - V.T @ pinv(target + D @ d0)
+    period_scale = max(float(np.linalg.norm(basis.T @ target)), 1e-300)
+    initial_equality = float(np.linalg.norm(basis.T @ (D @ e+target))/period_scale)
     if initial_equality > 5*tolerance:
         raise ArithmeticError(("retained period equality", initial_equality))
 
@@ -73,10 +74,19 @@ def constrained_step(inverse, normal, rhs, D, r, A, b, field,
         raise ArithmeticError(("period-nullspace contact Gram symmetry", dual_symmetry))
     H = (H+H.T)/2
     diagonal = np.diag(H)
-    if np.any(diagonal <= 0):
+    # A literal zero original coefficient row is exactly 0 <= b_i.
+    # Keep it in A, H, the dual and every original KKT check. It needs no
+    # division by its zero norm. A merely small nonzero row is not treated
+    # as zero: its unresolved norm still stops this numerical producer.
+    A.eliminate_zeros()
+    literal_zero = np.diff(A.indptr) == 0
+    if np.any(literal_zero & (b < 0)):
+        raise ArithmeticError("an original literal zero row has a negative bound")
+    if np.any((~literal_zero) & (diagonal <= 0)):
         raise ArithmeticError(
-            "a zero or nonpositive contact norm needs an explicit feasibility treatment")
-    row_scale = 1/np.sqrt(diagonal)
+            "a nonzero row with nonpositive contact norm remains unresolved")
+    row_scale = np.ones(len(b))
+    row_scale[~literal_zero] = 1/np.sqrt(diagonal[~literal_zero])
     Hn = H*row_scale[:, None]*row_scale[None, :]
     gap = (b-np.asarray(A @ e).ravel())*row_scale
     gap_scale = max(float(np.max(abs(gap))), 1e-30)
@@ -99,17 +109,20 @@ def constrained_step(inverse, normal, rhs, D, r, A, b, field,
     projected = np.where(z > 0., actual_slack, np.minimum(actual_slack, 0.))
     projected_error = float(np.max(abs(projected)))
     complementarity = float(np.max(abs(z*actual_slack))/max(1., float(np.max(abs(z)))))
-    retained_period = float(np.linalg.norm(basis.T @ (D @ d+r))/period_scale)
+    retained_period = float(np.linalg.norm(basis.T @ (D @ d+target))/period_scale)
     Nia = np.asarray(inverse.apply(np.asarray(A.T @ multipliers).ravel())).ravel()
-    eta = pinv(r+D@d0-D@Nia)
+    eta = pinv(target+D@d0-D@Nia)
     stationarity_terms = (normal(d-d0), np.asarray(A.T @ multipliers).ravel(), D.T @ eta)
     stationarity = float(np.linalg.norm(sum(stationarity_terms)) /
         max(sum(float(np.linalg.norm(term)) for term in stationarity_terms), 1e-300))
     maximum_kkt = max(primal, dual, projected_error, complementarity,
                       stationarity, retained_period, gradient_consistency)
     report = dict(field=field, full_normal_method=inverse.method, unknowns=n,
-        original_contact_rows=len(b), period_rows=len(r), retained_period_rank=int(sum(keep)),
+        original_contact_rows=len(b), literal_zero_contact_rows=int(sum(literal_zero)),
+        period_rows=len(r), retained_period_rank=int(sum(keep)),
         period_cutoff=cutoff, period_eigenvalues=eigen.tolist(),
+        requested_period_fraction=float(fraction),
+        target_period_residual_sha=sha(target),
         full_inverse_relative=inverse_error, period_gram_symmetry=symmetry,
         contact_gram_symmetry=dual_symmetry, retained_period_relative=retained_period,
         original_primal_normalized=primal, dual_negative=dual,
