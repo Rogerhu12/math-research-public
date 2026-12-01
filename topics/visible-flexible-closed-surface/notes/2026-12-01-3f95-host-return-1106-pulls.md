@@ -21,3 +21,5 @@
 - 私仓成功恢复pull：f603a0f3dd6c2c23749c84ae4f425b66d2da94e2；随后启用锥形稀疏索引后再实际pull至7eda1724f7c81ebe18b1e098c773784c28438b69，私根README仍ed9da425aff9f33396e31bb43abfdf086c20f3f7、本题QUEUE未变。
 
 - 根普通pull/rebase实际完成HEAD 1ffa55e3c2d2b78f8d9c9e37b11c7b68186cc5cf；两公开README的已读blob无变化（恢复后reflog补全）。
+
+- 2026-12-01 11:56 UTC：公7a439098d8bff0f3df9fd536cfced46dbc68531f；私76275e4689bec187c0e15c0b843eb4449b3880cc；三README无变化，本题QUEUE仍本会话进行中。
