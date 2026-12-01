@@ -54,8 +54,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-split-study-weight-two-component-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original137-actual-diagonal-weight222-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-split-study-weight-two-component](results/R1082-a-split-study-prime-produces-a-rank-one-heegner-component-of-the-original-137-branch-at-weight-two.md)：原tensor低两腿权2时，固定q0/η0、正密split研究p中除稀疏例外，原137 Teich分量analytic rank1、全Sha有限；真实136 Heegner log非零，p-index仍未定。 正文b7cc93bfbcaff5fc38d6a61f3ed13b8c38a1a1c3；执行端不可用期间依根8/17以Contents小文本发表。
+[original137-actual-diagonal-weight222](results/R1082-the-original-diagonal-class-at-weights-two-two-two-has-nonzero-logarithm-on-the-137-component.md)：原137标在(2,2,2)的真GKS cc分量log非零：Heegner rank1双局部log、reversed Selmer零和原ψ137 MC的W=p特化已付。到(2,1,1)的整深度仍缺。 正文9403cfedfae7be5f94003b2ab2a322921525223f；执行端不可用期间依根8/17以Contents小文本发表。
