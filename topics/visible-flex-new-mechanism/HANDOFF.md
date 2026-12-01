@@ -23,11 +23,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧f2ee/八丘/鞍面/H56–H58的完整q、费用和限定障碍沿[原基线](open-baselines-and-retained-obstructions-before-the-threefold-input-20261201.md)及[后续原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)保留，不重跑、不混g。旧解析/有限仿射或三阶Taylor障碍不授一般C²时间族。
 
-H59精确b*根与全初reach.201/D2、H61指定首速负三次以及真实4/11，原区间/全q/费用沿基线与后续原账保留；不可把Taylor排除泛化所有C²族。
-
-原H62 g e122d484…中体D2/reach≥.30、真5及费用保原账；不授任何新材、非圆首端或全族。
-
-H63两新固定g74adb7…/063747…，ℓ1.08，m2实4/16、m3实5；中体reach≥.13/.15 Dmid，原父和费用沿原账分别恢复，不重跑。
+H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)直接恢复；其限定Taylor排除、初/中体reach不迁给新输入或整个族。
 
 [H64真全宽/角](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) run46587227926：b*纯水平系数0、截距<0<斜率，768胞唯一正宽根；中体自身D厚度失败。真三支0/2/1形、1/0/1角仍不合格，负支严格材比.285943为后继宏幅父；完整三官档/新费及独网全保note。
 
@@ -59,7 +55,9 @@ C10恢复三件85897cec全精确环，200角同时承旧8/25相位；四原系�
 
 ## R938强初g与整转g：分别接真实末态
 
-[反向真实partial](notes/2026-12-01-r938-the-last-saved-iteration-on-the-coherent-reversed-sphere.md) 46581911952于50min取消，档15457663113；原24轮/300试/0接受，已存722204048318ns、末未存费用UNKNOWN。q128e9f2…/compact3ba538…仍严格D<.818、材比>.3、δE>0；初κτ约1.62，唯一全时读η.63630/κτ2.26072、1ulp异标球浮爆不能宣称真实碰撞。reader46591334283科学0。固定g11件d2086d83直接续真partial：1ulp异材真法余项、3网共同多时/全XYZ，compact可动，整端D/双幅再证；双端新选材另立。
+[反向真实partial](notes/2026-12-01-r938-the-last-saved-iteration-on-the-coherent-reversed-sphere.md) 46581911952/15457663113为24轮300试0接受，q128e9f2…/compact3ba538…；722204048318ns、末未存费UNKNOWN。原D<.818/材比>.3/δE>0，κτ初约1.62仍不合格，1ulp异标球浮爆不授碰撞。固定g11件d2086d83承原partial继续。
+
+双端实选新材八件611df0c6独立承同父：compact真收缩3/128及自由XYZ局部二型场，wide全域tensor cubic并自由，四个真实时间场共同修所有Gram/曲率/两序球。真两端改形每trial付全D/两幅预算，D≤.82方用τ.082；先8次/330秒选wide整实体诱导g，随后整个wide冻结、compact仍可动。八有理方向/交错权四帧应力同步约束两端与中时，浮下包不冒充有向证；新费独立。
 
 [33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，新费从官summary取；native报告导需真位置二jet转移，g/reach仍开。
 
