@@ -40,13 +40,14 @@ def improves(old, new):
             or new[1] < old[1] - max(1e-18, old[1]*1e-8))
 
 
-def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, previous_zero=None):
+def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, previous_zero=None, retained_step=None, mask_events=None):
     if not np.isfinite(ceiling) or ceiling <= 0:
         raise ValueError('positive finite paired metric ceiling is required')
 
+    soft_labels = ['all-positive-squared-mean'] if mean_module is not None else sorted(SOFT)
     C.R.emit('actual-near-metric-discovery-policy',source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
              paired_metric_ceiling=ceiling,hard_geometry_with_dynamic_initial_branch=True,
-             soft_contact_kinds=sorted(SOFT),complete_hessian=True,minimum_line_fraction=1/128)
+             soft_contact_kinds=soft_labels,complete_hessian=True,minimum_line_fraction=1/128)
 
     def make_contacts(grids, c):
         return C.Contacts(grids, c, grids[0].s.curvature_search)
@@ -142,7 +143,7 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
                              -np.array([bias for _,bias in entries]))
         counts = dict(Counter(labels))
         C.R.emit('actual-near-metric-discovery-row-domains',paired_metric_ceiling=ceiling,
-                 row_counts=counts,soft_kinds=sorted(SOFT),all_signed_columns=2*len(soft))
+                 row_counts=counts,soft_kinds=soft_labels,all_signed_columns=2*len(soft))
         return lp, jac, bank
 
     def direction(C, gs, obs, c, reg, hot, iterations, fixture_inverse=None):
@@ -167,6 +168,8 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
             retained.update(mean_module.retained_from_zero(C,gs,initial))
             C.R.emit('reconstructed-previous-retained-initial-rays',previous=C.R.sha(initial),
                      current=C.R.sha(c),count=len(retained))
+        if retained_step is not None and not stored:
+            retained.update(mean_module.load_step(C,gs,c,retained_step))
         full_mean=None
         if mean_module is not None:
             full_mean=mean_module.overall(C,gs,c,old)
@@ -185,6 +188,8 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
                 return best
             lp,jac,bank = inputs
             cuts = []
+            near_miss = None
+            separated = False
             for radius in (2.,12.,48.):
                 proposal, report = lp.solve(radius)
                 C.R.emit('actual-near-metric-complete-Green-pricing',exchange=exchange,radius=radius,**report)
@@ -230,16 +235,29 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
                     if accepted:
                         score=restore.components(s,rows,mm)
                         score.update(paired_metric_ceiling=ceiling,branch_max=new[0],
-                                     positive_branch_mean_square=new[1],search_mode='near-metric-discovery')
+                                     positive_branch_mean_square=new[1],search_mode=('positive-branch-mean-discovery'
+                                      if full_mean is not None else 'near-metric-discovery'))
                         record=(new,cand,rows,mm,score,alpha,radius,exchange)
                         if best is None or new<best[0]:
                             best=record
                         break
+                    if mask_events is not None and hard and paired and new[0]<=old[0] and new[1]>=old[1]:
+                        # A rejected, physically feasible step exposed a change in the actual mask.
+                        # Pick the smallest overshoot of the complete mean.
+                        if near_miss is None or new[1]<near_miss[0]:
+                            near_miss=(new[1],cand)
                     if exponent==0:
                         cuts.append((max(peak/ceiling-1.,0.)+new[0],cand))
                 if best is not None:
                     stored.update(retained)
                     return best
+                if near_miss is not None and exchange<2:
+                    if mask_events.separate(C,contacts,near_miss[1]):
+                        separated = True
+                        break
+                    near_miss = None
+            if separated:
+                continue
             if not cuts:
                 break
             for _,cand in sorted(cuts,key=lambda row:row[0])[:2]:

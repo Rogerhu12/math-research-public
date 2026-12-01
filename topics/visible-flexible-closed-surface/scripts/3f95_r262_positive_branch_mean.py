@@ -1,5 +1,6 @@
 """All-positive-branch squared-debt derivative in the actual moving Cartesian space."""
-from fractions import Fraction
+import hashlib
+from pathlib import Path
 import numpy as np
 from scipy.sparse import csr_matrix
 
@@ -144,16 +145,88 @@ def probe(C,near):
     data=overall(C,grids,c,old)
     C.R.emit('isolated-complete-positive-mean-differential',field=C.R.sha(c),mean=data['mean'],
              maximum=data['maximum'],**fd(C,grids,c,data))
+
+
+def grid_signature(grids):
+    digest=hashlib.sha256()
+    for grid in grids:
+        for array in (grid.h,grid.u):
+            data=np.asarray(array,dtype='<f8')
+            digest.update(np.array([len(data)],dtype='<i8').tobytes())
+            digest.update(data.tobytes())
+        for chart,points in grid.blocks:
+            digest.update(np.array([chart,len(points)],dtype='<i8').tobytes())
+            digest.update(np.asarray(points,dtype='<f8').tobytes())
+    return digest.hexdigest()
+
+
+def load_step(C,grids,c,description):
+    base_path,direction_path,step=description
+    space=grids[0].s
+    # The normal reader verifies all family, reference, frame and domain IDs.
+    # Keep the old shape to reproduce the accepted update before transferring it.
+    C.R.load_field(Path(base_path),space)
+    with np.load(base_path,allow_pickle=False) as archive:
+        base=archive['c'].copy()
+    if base.ndim!=4 or base.shape[-1]!=3:
+        raise ValueError('invalid coefficient tensor in the retained parent')
+
+    alpha=float(step)
+    if not np.isfinite(alpha) or alpha<=0:
+        raise ValueError('invalid retained step fraction')
+    signature=grid_signature(grids)
+    with np.load(direction_path,allow_pickle=False) as saved:
+        direction=saved['direction'].reshape(base.shape)
+        if str(saved['base'])!=C.R.sha(base) or str(saved['direction_sha'])!=C.R.sha(direction):
+            raise ValueError('parent or direction identity mismatch')
+        accepted=base+alpha*direction
+        original_sha=C.R.sha(accepted)
+        transfer=None
+        if accepted.shape!=c.shape:
+            accepted,transfer=C.R.P.prolong(accepted,space.spans,space.modes,space.time_degree)
+        if not np.array_equal(accepted,c):
+            raise ValueError('retained rows must come from the accepted parent plus its actual step')
+        if 'grid_sha' in saved:
+            if str(saved['grid_sha'])!=signature:
+                raise ValueError('stored row indices require the original three material grids')
+        else:
+            # The first two-step producer predates the grid digest. Accept that
+            # one recorded archive only, on its original literal grids.
+            if hashlib.sha256(Path(direction_path).read_bytes()).hexdigest()!='599c0de5b1bd8edadcd12071449404a42401cc302ecf76be4a0c90e3de0b6ac5':
+                raise ValueError('unrecognized legacy direction')
+            if signature!='62148e771c57097d0258fc8c65af16b24a8cc1452c200215bbb66fa4d587194c':
+                raise ValueError('legacy rows require their recorded three material grids')
+        restored={}
+        for ig,ih,ix,iu,sign,p,q,floor in saved['retained']:
+            ii=[int(z) for z in (ig,ih,ix,iu)]
+            if list((ig,ih,ix,iu))!=ii or min(ii)<0 or ii[0]>=len(grids) or ih!=0:
+                raise ValueError('invalid retained row address')
+            g=grids[ii[0]]
+            if ix>=len(g.labels) or iu>=len(g.u) or sign not in (-1,1) or floor<=0 or not np.isfinite(floor):
+                raise ValueError('invalid retained material direction')
+            if abs(np.hypot(p,q)-1)>5e-15:
+                raise ValueError('invalid retained unit direction')
+            key=(*ii,sign,p,q,floor)
+            restored[key]=(ii[0],tuple(ii[1:]),sign,np.array((p,q)),floor)
+        if len(restored)!=len(saved['retained']):
+            raise ValueError('duplicate retained directions')
+    C.R.emit('replayed-retained-accepted-step',parent=C.R.sha(base),field=C.R.sha(c),
+             direction=C.R.sha(direction),alpha=alpha,original_accepted=original_sha,
+             grid_sha=signature,count=len(restored),transfer=transfer)
+    return restored
+
+
 def stage_direction(C,contacts,c,d,retained,old,radius,exchange):
     """Save a small private direction before any expensive nonlinear observation."""
     from pathlib import Path
-    import hashlib, os, sys
+    import os, sys
     out=Path(sys.argv[sys.argv.index('--out')+1]);folder=out/'trial-directions';folder.mkdir(exist_ok=True)
     digest=C.R.sha(d);filename=folder/(C.R.sha(c)[:16]+'-'+digest[:16]+'.npz')
     tmp=filename.with_suffix('.partial')
     identifiers=np.array([[ig,*at,sign,*pq,floor] for ig,at,sign,pq,floor in retained.values()],dtype=float).reshape(-1,8)
     with tmp.open('wb') as f:
         np.savez(f,base=C.R.sha(c),direction=d.ravel(),direction_sha=digest,retained=identifiers,
+                 grid_sha=grid_signature(contacts.gs),
                  old=np.array(old),radius=radius,exchange=exchange)
         f.flush();os.fsync(f.fileno())
     tmp.replace(filename)
