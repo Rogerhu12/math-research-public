@@ -6,6 +6,7 @@ on:
       - 'topics/invariant-subspace-problem/notes/native-publish-requests-8542/current.json'
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: isp-8542-native-one-conclusion-publication
   cancel-in-progress: false
@@ -135,4 +136,112 @@ jobs:
                       print(json.dumps(item,separators=(',',':')),flush=True)
               elif len(data)<=65536:print(data.decode('utf-8',errors='replace'),flush=True)
               else:print('Bounded text return exceeded; raw output remains temporary only.',flush=True)
+          PY
+      - name: Read existing 4170 log metadata only
+        if: always() && contains(github.event.head_commit.message, '[read4170metadata]')
+        shell: bash
+        run: |
+          python - <<'PY'
+          # Pure readback of an existing immutable log. No research source import or execution.
+          import collections,hashlib,json,os,pathlib,urllib.error,urllib.request
+          job=142346774008
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  return None
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/"+str(job)+"/logs",headers={"Authorization":"Bearer "+os.environ["GITHUB_TOKEN"],"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"})
+          try:
+              response=urllib.request.build_opener(NoRedirect).open(req,timeout=60)
+          except urllib.error.HTTPError as err:
+              if err.code not in (301,302,303,307,308):raise
+              location=err.headers["Location"]
+              if not location.startswith("https://"):raise RuntimeError("non-HTTPS log redirect")
+              response=urllib.request.urlopen(location,timeout=60)
+          folder=pathlib.Path(os.environ["RUNNER_TEMP"])/"isp-4170-existing-log-only"
+          folder.mkdir()
+          raw=folder/"original-job.log"
+          with response,raw.open("wb") as out:
+              while True:
+                  data=response.read(1048576)
+                  if not data:break
+                  out.write(data)
+          lh=hashlib.sha256();dh=hashlib.sha256();n=0;nb=0;records=[]
+          dagpath=folder/"metadata.json"
+          with raw.open("rb") as inp,dagpath.open("wb") as out:
+              for line in inp:
+                  lh.update(line)
+                  at=line.find(b"{")
+                  if at<0:continue
+                  try:r=json.loads(line[at:])
+                  except (json.JSONDecodeError,UnicodeDecodeError):continue
+                  if not isinstance(r,dict):continue
+                  if r.get("stage")=="FULL_DAG_METADATA_CHUNK":
+                      if r["index"]!=n:raise RuntimeError("nonconsecutive existing chunks")
+                      b=r["payload"].encode("utf-8");dh.update(b);out.write(b);nb+=len(b);n+=1
+                  else:records.append(r)
+          if lh.hexdigest()!="cb34f76ec9600a83dadaf855ed2ec3d7b28ed34fed005595ae79b8b425994a42":raise RuntimeError("original log hash changed")
+          if (n,nb,dh.hexdigest())!=(2014,98946568,"f91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7"):raise RuntimeError("existing metadata mismatch")
+          for i,r in enumerate(records):
+              print(json.dumps({"existing4170Record":i,"record":r},separators=(",",":")),flush=True)
+          with dagpath.open() as inp:d=json.load(inp)
+          ct=d["completeContainerTable"];ex=d["completeFlatExpressionNodes"]
+          pp=d["completePolynomialLeafProfiles"];xp=d["completeExternalPolynomialProfiles"]
+          leaf_ids={p["node"] for p in pp};external_ids={p["reference"] for p in xp}
+          bad=[];kinds=collections.Counter();refs=collections.Counter()
+          def atom(x):
+              if isinstance(x,list):
+                  for v in x:atom(v)
+              elif isinstance(x,dict):
+                  for k,v in x.items():
+                      if k=="containerReference":
+                          refs[k]+=1
+                          if not isinstance(v,int) or not 0<=v<len(ct):bad.append([k,v])
+                      elif k=="polynomialLeaf":
+                          refs[k]+=1
+                          if v not in leaf_ids:bad.append([k,v])
+                      elif k=="externalPolynomialReference":
+                          refs[k]+=1
+                          if v not in external_ids:bad.append([k,v])
+                      else:atom(v)
+          for i,c in enumerate(ct):
+              if c["reference"]!=i or c["kind"] not in ("dict","list","tuple") or not isinstance(c["items"],list):bad.append(["container",i])
+              atom(c["items"])
+          def deref(v):
+              if isinstance(v,dict) and set(v)=={"containerReference"}:return ct[v["containerReference"]]
+              return v
+          root_record=deref(d["root"])
+          root={k:v for k,v in root_record["items"]}
+          maps=deref(root["allLiteralOrdinaryCertificateHomomorphisms"])["items"]
+          units=deref(root["allActualOldUnitReturns"])["items"]
+          for i,e in enumerate(ex):
+              op=e[0];kinds[op]+=1;args=[]
+              if op=="polynomial":
+                  if e[1]!=i or i not in leaf_ids:bad.append(["polynomial",i])
+              elif op=="symbol":pass
+              elif op=="add":args=e[1]
+              elif op in ("negate","power","laurent_monomial"):args=[e[1]]
+              elif op in ("multiply","rational_leaf"):args=e[1:3]
+              elif op=="certificate_homomorphism":
+                  args=[e[1]]
+                  if not 0<=e[2]<len(maps):bad.append(["map",i,e[2]])
+              elif op=="paid_inverse":
+                  args=[e[1]]
+                  if not 0<=e[2]<len(units):bad.append(["unit",i,e[2]])
+              elif op=="polynomial_substitution":args=e[1:4]
+              elif op=="bihomogeneous_substitution":args=e[1:6]
+              else:bad.append(["opcode",i,op])
+              for a in args:
+                  if not isinstance(a,int) or not 0<=a<i:bad.append(["operand",i,a])
+          def preview(v,depth=2):
+              if depth<0:return v
+              x=deref(v)
+              if isinstance(x,dict) and "items" in x and "kind" in x:
+                  if x["kind"]=="dict":return {str(k):preview(w,depth-1) for k,w in x["items"][:20]}
+                  return {"kind":x["kind"],"length":len(x["items"]),"first":[preview(w,depth-1) for w in x["items"][:12]]}
+              return x
+          selected={}
+          for k in ["allFieldResults","allOriginalRecoveryRules","allActualOldUnitReturns","allLiteralOrdinaryCertificateHomomorphisms","fullOriginalRawTags","fullOriginalRawSources","fullOriginalPositiveTarget","positiveBeforeRawTarget","closedProduct","openProduct"]:
+              selected[k]=preview(root[k],2)
+          report={"pureLogReadback":True,"researchExecutions":0,"job":job,"rawLogBytes":raw.stat().st_size,"rawLogSHA256":lh.hexdigest(),"metadataBytes":nb,"metadataSHA256":dh.hexdigest(),"chunks":n,"containers":len(ct),"expressions":len(ex),"polynomialLeaves":len(pp),"externalProfiles":len(xp),"rootKeys":list(root),"referenceCounts":dict(refs),"opcodeCounts":dict(kinds),"referenceErrors":bad[:100],"referenceErrorCount":len(bad),"selected":selected,"terminalNodes":{str(i):ex[i] for i in list(range(988277,988309,2))+[988308]}}
+          print(json.dumps({"existing4170StructuralReadback":report},separators=(",",":")),flush=True)
+          if bad:raise RuntimeError("metadata reference error; inspect without rerunning research")
           PY
