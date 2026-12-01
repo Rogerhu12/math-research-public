@@ -312,3 +312,12 @@
 - 本题完整未截断tree 4c3cd783119285b5046acfef0d92a810a3a67892；13115 blobs/111174853B，无超限MD。距前pull41分57秒；下一≤12:00:19（计划11:40）。
 - 原生10:59仍无执行环境；只读Actions checkout与原工作区分列，保原stash/未推本地恢复要求。1734单推8f571de0、1735单推b65d98ea、1736单推4a3a4d31。继续1737原全层商及原两指定端点，没有数学程序、没有结束课题。
 
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1737 同最大n的原分点塔全劈商与完整Miller单位
+
+- [R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：BFL全像给K_n=1+p^nM₂，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
+- global冻结68110f3c5eeaf3092748ca432ca299fc4c86d7d7；O2全文独审PASS并亲读BFL；root全文§§1–8终核，亲读BFL v2 Th9.1及其完整证明、原Lem2.20已此前核，回读Schaefer–Stoll §5原配对槽。完整m根在原L₂ₙ由g_R比明确构造，未从modp式反除p。
+- root逐核C′/p^n=C_n的真实代数基、[J′,A]整自同构及全部k≥2n的正规闭包逼近、projective交/合域、非p有限惯性与pro-p核、两反射整范数和同源j忠实性、中央det角色的字面赋值相消。所有“最大”均限原分点塔；n>1整个单位格不冒称秩二。
+- 1734–36各自单推已记；11:00:19实际pull8feb1c66…两README空差异，完整回执已推10e01491781fbb069f4bade81f016e5733b23175，下一≤12:00:19计划11:40。H前态handoff-archive-2026-12-01-before-full-projective-split-quotient.md逐字归档并实质压缩。
+- 新近原文范围检索先对Nov27旧文献记录去重：Jaswal121/Bourdon/Xuan均旧，未重新登记；Studnia2611.37466（Nov27）的全局部深度是待完整审计新输入，目前只读原摘要/引言/定位，不当已付主门。1738当前原两端复写与R1313的指定K₄回项精确抵消，正补明确边界后换输入。无数学程序，O0–O6全OPEN。
+

@@ -4,27 +4,24 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：aec5a886984ed09533285618f1756680e05e70f1**（2026-12-01 11:01:29 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：466071552f0b263b4468a294cd883ce8347ce5c6**（2026-12-01 11:11:30 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 11:00:19至8feb1c6682a394f0a86575444e935770683a66ae，两README相对4a3a4d3199608b3f39227cc5ef34e3c41e8d3e42空差异，完整实际日志已读；run46632162569/job142589253496，[回执](notes/2026-12-01-actions-rule-pull-receipt-1100.md)。13115 blobs/111174853B/无超限MD；距前次41分57秒。下一真实pull≤12:00:19（计划11:40）。
 
 执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，10:59重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-marked-Miller-character-pair.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-full-projective-split-quotient.md)（内接所有旧前态）、[完整open前态](open-archive-2026-12-01-before-general-Cartan-exit.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 
 ## O6：全部非CM的实际表示
 
-[R1735](results/R1735-original-Siegel-Kato-integral-unit-index-and-first-Cartan-exit.md)在1733同一原非CM范围，以真full p²根g_(A/p)^12及左Galois转置得κ(u_A)=6det(v,Bv)。非p全整性和唯一p位保证e_V投影是真单位；原Siegel整格S在n=1恰等整个秩二U，n≥2则S⊂pU。非零S必为p^aU、指数p^(2a)，S=0另保且未证a=n−1。所有合法Kato平滑值的整格K精确等S：完整12p先保，c=1+6p给单位倍1+3p。n=1同一Miller退出与整个U本位Kummer零相容；没有从同源平滑产生独立本位非零。
+[R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：BFL全像给K_n=1+p^nM₂，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
 
-[R1733](results/R1733-original-Miller-units-first-Cartan-exit-and-full-primary-unit-component.md)在整数j、p至多二次好SS的原非CM分支，从E[p^(n+1)]四个实际Miller评价精确抽出1724首退出的两独立Kummer类。非p好模型的垂直项在比中相消；中央a²角色及唯一p位将它们变成同类的真全局单位，原p位均为p次幂。局部像任意层只说共轭，j≤n才与全局基中字面N_j相等。n=1时整V=W*(1)的Dirichlet重数一、无根单位块，故这两类穷尽整个二维V单位分量，其局部Kummer映射全零。未给原V非零局部单位；n>1不偷范数/p下降，Δ线单位中央权0不代V。
+1733在整数j、p至多二次好SS范围付原首退出的两个Miller真单位；n=1时整V=W*(1)重数一、秩二，整个V单位模p在唯一p位为零。1735真full p² Siegel根锁κ=6det(v,Bv)，原整S在n1等U，n≥2则⊂pU；S非零必p^aU、指数p^(2a)，S0另保。全部合法Kato平滑格K=S，c=1+6p给(1+3p)单位倍；同源局部零不提供独立反证，不宣a=n−1。
 
-[R1729](results/R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)给真F₀=Q(j(E/C))，c(Fr_Q)=−overline(a_q/(q p^n))ρ̄(Fr_q)，n=min v_p(a_q)，达到者密度(p−1)/(2p)。局部p零且无Tate支撑时，F₀中两norm-q理想在同一原商互为相反；q<p^(2n)/4窗全零，不付小素生成。
+1724原首W退出给非整j的Tate支撑恰v_p(−v_qj)=n及真实射线商；p≡1 mod12涵盖全原异常非CM，其余e3/4/6保p局部行。1729付c(Fr_Q)=−overline(a_q/(qp^n))ρ̄(Fr_q)、n=min v_p(a_q)及原同源域，两norm-q原理想像相反；q<p^(2n)/4窗全零，密度不付小素生成。各旧量词和签名详完整归档。
 
-[R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)由原最优n构造忠实二维反Cartan W首退出。二次好SS下原未分歧自扭及整对齐付p局部零；非p Tate支撑恰v_p(−v_qj)=n，真实射线Cl_𝔪(M)/p↠W。支撑空则p²|h_M、两反射域各p|h_F；普通W商零才迫n=min v_p(−v_qj)。p≡1 mod12涵盖该模像全原非CM，其他e3/4/6的p行仍保。实际单位的全部局部行和为零尚未排。
-
-
-下一直接消费原W类群商及(1724.25)全局单位；不能以固定CM的Selmer零群或小素密度代变化M的消失。1729已付actual同源商域及原a_q/p^n；1733已全文终核单推；1735原整指数与平滑格已单推；global继续真正独立单位源及保n的完整首退出扩张。
+继续原变化M_n/同源域的实际类群商及独立单位，不以固定CM Selmer零群替代。新检Studnia2611.37466仅作原文范围/证明审计，尚未消费成新定理；e3/4/6不得自动p全劈。
 
 ## O1/O4：原whole、全部同余位与整返回
 
