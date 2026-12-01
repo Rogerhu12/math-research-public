@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：c5355825331657d69d6ab79dbc1c796bcde9957f**（2026-12-01 02:54:20 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:44:22至44673e89，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0244.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：b63864d1c6b2345cdf933b3d1eecba4aa33472db**（2026-12-01 03:01:34 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:44:22至44673e89，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0244.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近02:44:22已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -13,6 +13,8 @@
 ## 当前原门
 
 ### O0：同一原点、原分母与本位零支
+
+[R1659](results/R1659-one-common-auxiliary-prime-and-full-double-derivatives-for-the-original-strict-classes.md)在原s4秩一支以联合V^{1+|I₀|}的真实Chebotarev选一个q∉N，原全部零指标i同时有b_(i,Kq)≠0。完整Rubin普适格/Hilbert90下降保原pfqi、全部m₀及ζ方向，二导数用J²正投影给准确finite–singular递推。减c_iKq消辅助q惯性，再减d_i z校完整p值，得到原每个零指标的唯一严格类，包括b(i)=∞；(D4)遂表示整个原η−z。没有从辅助q造新分母、假二导数有限部分为零或推出Serre排除。
 
 [R1658](results/R1658-original-integral-Robert-tower-and-higher-single-prime-generators.md)用原满导子Robert范数塔和只在G_Dn等变的同一整A，corestriction得到相容Z_n=λ∞δ_nW，不反除任何p度数。原ℓ上n≤v_p(ℓ+1)的导数保完整Fr平方，p-finite恰2bℓ≥n。若0<bℓ<∞，n=bℓ+1校p后真阶p，并经V₁真实包含反降生成原单素零指标残类；2bℓ≤jℓ时得全部层的整生成元。bℓ=∞仍不由此单导数覆盖，未从表示或类群大小推出原支不存在。
 
@@ -32,7 +34,7 @@ R1631/34同L给原V或V_n的类群/Selmer下界，后者n=kp不冒代原V；R163
 
 [R1657](results/R1657-original-weak-kernel-rational-reader-height-and-horizontal-reconstruction.md)对原弱核全部留数测试的任意有理代表R=N/D（D(0)≠0，d=maxdeg），即使两未读低槽任意，仍强制24d+82≥k。真实Gauss第二解的∞项t^(p−1)dt阻止有理原函数，Sym²/⁴各只有一条K^p水平线；两次可逆观测重构与SS三阶极排除低高度。N(0)=0、L=0、常数L、p次自由及导数零分支均付。尚须原物理来源实际提供满足全弱测试的低次代表；不宣P2/P3或whole已满足它。
 
-[R1655](results/R1655-original-weak-Bol-boundary-and-ordinary-poles-of-the-affine-density.md)把原Bol₂及完整T_p/p扩至三尖极界<p的真弱格，唯一无穷Cartier槽和附加B=1皆保。原P2泛函在弱核取固定单位−135P₀/1792，不能整体经弱算子下传；P3只给低格，补偿式(6)必须保留。指定密度的普通极总阶t满足6t+13−5(a−degM)≥k，来自形式Sym⁴的五阶算子及真实前缀，非对所有同泛函代表自动唯一。未付原whole/弱测试箭头，未宣P2/P3矛盾。
+R1655付原弱Bol唯一∞槽、附加1及完整T_p/p；真弱核偏置是固定单位−135P₀/1792，(6)补偿不能删。字面密度普通极阶6t+13−5(a−degM)≥k，所有代表的更一般约束见R1657。P3只给低格，原weak/whole箭头仍须付。
 
 R1650/53原整个权p+3两秩k整格：前臂T_p/p是同构，保全Hermite逆及同源S⁻¹D(r)=−9𝓛N_r；反臂Smith=(1,p,…,p)，pT_p⁻¹整。原全节点平方严格共轭4Q_H²，双σ及尖回程全付。斜率1−1/(2d₀)重2d₀、其余1；d₀是Q_H²零Jordan长度，d₀=1恰母Gram非零。原P3的指定D(r)和完整P2独立保留，不由块同构或母Gram假单位推矛盾。
 
@@ -44,7 +46,7 @@ R1641母D_*=2W(1−B)、p²log四混合及两真实标记三槽；R1637含B=1的
 
 [R1651](results/R1651-original-CM-Bockstein-full-SS-residues-and-finite-physical-cusp-row.md)把R1642第一行的同一actual Bockstein全域化为−K◇(C★+pD★)：D★含全部SS的a₋₁W+a₋₂W′，C★是原Θ_phys前m+2/m+3槽的有限cusp行。三个CM的和恰付z³分歧三，q₆与1/b未分歧，无额外除六。共同根直接在原I内使完整C★可除p，再与实际高度二/top/上尾同列(19–20)；不逐槽除p，也未证明该行在真实𝓜的导数商非零。
 
-[R1642](results/R1642-original-next-p-CM-residue-binomial-Bockstein-and-height-two-source.md)同CM有限二项式residue(17)合并完整下一p：actual critical是形式ordinary的1/4，top核补边，上尾J完整。只在原I/导数商消去共同常数与R₀倍，实际display接v₂/h^(p+1)给(25)，保θ^(−p−1)、whole ordinary首p正则项和全部high Γ。未证Ob非零。
+R1642完整next-p含actual critical的1/4、top补边、全J上尾及whole ordinary首p正则项；同一I/导数商内保θ^(−p−1)、v₂/h^(p+1)与全部high Γ，Ob非零仍开。
 
 R1636完整actual低next-p与R1635真实E_M饱和核/末行；R1630物理Θ整P/p²及全部Fourier行；R1611高度二/全A根double-PP，R1608全Čech/CM/cusp/SS读取，均沿逐字前态。inactive、socle、I∩pR、所有偶Hecke与真实限定空间不能删。ambient独立/全列可读不代E_M指定非包含。R1423/R1438仍仅pureβ/单Q。
 
@@ -56,4 +58,4 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1沿R1650/53原整逆和4Q_H²继续消费真实r₀/P2；R1655真弱扩张及R1657全部代表高度界已付，须补原问题到这些测试的低次箭头，核上的原非零carry不自动矛盾。global沿已付R1651同CM Bockstein的全SS/actual短cusp行，继续真正E_M限制非零。O2沿R1656/58原单素整导数继续bℓ=∞的实际剩余支及单β_F零；R1652/54同B有限层、全部零/混合/相消与高阶整除保留。最近实际pull为Actions02:44:22，两README空差异；下一次实际pull不晚于03:44:22。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
+O1沿R1650/53原整逆和4Q_H²继续消费真实r₀/P2；R1655真弱扩张及R1657全部代表高度界已付，须补原问题到这些测试的低次箭头，核上的原非零carry不自动矛盾。global沿已付R1651同CM Bockstein的全SS/actual短cusp行，继续真正E_M限制非零。O2的原η−z全零指标导数表示已由R1659付完，继续其真实局部限制与指定列非零，不能把表示当排除；R1652/54同B整塔及高阶零支保留。最近实际pull为Actions02:44:22，两README空差异；下一次实际pull不晚于03:44:22。原生恢复即核未推763a73cf。持续工作，不等阶段回复。
