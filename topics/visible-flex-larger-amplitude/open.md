@@ -10,7 +10,7 @@
 
 Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；02:07实际note已235/256步，stage11下步3，固定g 8909573a。原阶段未达标，child exit仍未终。12stage共256步及全LSMR、训练+doubled、真实clock补点、五phase、21整网全保；按完整word/g/source/下一stage+iteration+damping和artifact续接，75非完成。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json；活source不动。
 
-Run157整world坐标联立帽源与audit已形成，完整13件契约/runner/逐time审计续算已备，末次静态核阅与合法容量处理中，未启动。保固定1/1024幅窗、12完整design seeds、唯一freeze及F1–F3全空间/角/时间预算；实际固定材料q+πT/2网格必须反解各行clock，离散normal-pair最小值不冒全reach。R1228闭比较族D<3.693/reach≥.4025/δmat>.817/δE>0只有band共同g，拟合帽须自己付全三Gram、真pole/seams、全t与整闭管。
+Run157整world坐标联立帽的完整13件原包与逐time续算已全核，独立首次公开启动器也已备，容量处理中，尚未实际启动。固定1/1024幅窗、12完整design seeds、唯一freeze及F1–F3全空间/角/时间预算不变；固定材料q+πT/2网格反解各行clock，离散normal-pair不冒全reach。R1228闭比较族D<3.693/reach≥.4025/δmat>.817/δE>0只有band共同g；全三Gram、真pole/seams、全t与整闭管仍要付。
 
 ## 静态闭焊与宏幅
 
@@ -23,3 +23,5 @@ R1229真曲极帽响应仍须全collar、另一bank与均值匹配；R1217真正
 148/150/151/152/153的15原workflow failed仅是工作流终态；14末note未终态、150 signed无note、五artifact0，科学exit/异常/信号/末后缀未知。134/136旧未知、141prepared、155/154完整未启、所有真恢复父保留。36拒删且37实用、46/48/49/旧R48、RET63/75、全部活输入/源参/唯一未知不改。科研/预算/容量规则见H。子问题完成即推并接后项，全部标准前持续。
 
 R1238已排全局旋转g整球的统一有限II谐波非轴静态闭合；证明覆盖C²和两真极，精确同极角有限F亦排；不排有限参数近似。实际宏幅闭帽转入无限谱返回，Run157继续完整原预算准备。
+
+R1237光学均值已控制实际振荡银行的非小角势有限谱聚集，所得为压缩非零偶模L² Fredholm；全帽tame族/核与宏边界可达性不由此自动给出。R1239实际非平全宽腰及两端返回全文正核，R1240继续真实宏腰的无限函数返回。

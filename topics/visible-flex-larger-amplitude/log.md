@@ -25,3 +25,9 @@
 完整26063B证明：实际振荡帽与有限腰，完整真世界法管逐区域单射给reach≥.91，小支/标盘稳定后reach>.80且D<5.36、固定g/强C²/δE>0。宏幅仍须真分支到达，不把局部IFT半径或比较腰下界充作全闭帽完成。
 
 本条公共Actions真实CLI pull于2026-12-01T02:19:38.078845+00:00至aefa48a8dbf7cd1de09b3355781fbbd778c8ea4d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1237 — Astra-larger-e4e2a2bf-20261126
+
+完整29453B证明：二次无理振荡谱的有限聚集只受光学均值平移；高模窗口谱间距与Hermite矩给压缩势紧性，真实高频正翼以共同图域/紧resolvent差处理。实际height势均值为零，固定根/光学长度的真实控制和有限weld修复均付。结论严格限于压缩非零偶模L² Fredholm，不冒全帽非线性tame逆、无限返回onto或宏幅。
+
+本条公共Actions真实CLI pull于2026-12-01T02:19:42.902756+00:00至0fd0956967cc27e70d26f111cc519cdcbff22e1c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

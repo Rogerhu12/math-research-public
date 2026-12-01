@@ -43,3 +43,5 @@
 - [R1238：旋转g整球的非轴真实II必须有无限角谱](R1238-a-nonaxisymmetric-static-isometric-sphere-with-rotational-metric-needs-infinitely-many-angular-frequencies-in-its-second-fundamental-form.md)。两极C²全局排类及精确有限F推论；不排有限参数近似。
 
 - [R1236](R1236-a-thick-closed-oscillator-sphere-with-a-prescribed-finite-waist-and-a-true-positive-radius-shape-changing-branch.md)：指定有限腰、厚闭小幅固定g形变与完整reach；宏幅未付。
+
+- [R1237](R1237-one-optical-mean-controls-finite-accumulation-of-the-resonant-oscillator-spectrum-under-non-small-angular-potentials.md)：真实光学均值、非小角势Fredholm及正翼图域；未付宏闭帽可达。
