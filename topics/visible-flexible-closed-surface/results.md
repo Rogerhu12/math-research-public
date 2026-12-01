@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R439：保原中央带的第三次闭域严降与自身紧直径](results/R439-nested-eighth-position-and-tight-diameter.md)（已证明，未1ppm）：真实74径/12谐2850XYZ八步至08c，完整U .02268837544663<6fd真L .02412799557948；自己的D≤3.679765601225181、全r.36798管0未决，reach/D>.10000093480、δmat/D>.05176960、δE>0及三真STL均付。实际K2.716868的薄峰已补证，83项322cbc2a包已交。
+
 - [R438：保原中央带的又两次完整闭域严降](results/R438-two-further-closed-refinements-with-the-retained-annulus.md)（已证明，未1ppm）：7688→9bb→6fd全U依次.04368452/.03737139/.02730710，每个新U低于亲父真L；6fd自己全.369管、D≤3.684351960731、reach/D>.10015329、δmat/D>.05170515、δE>0和三真STL全付，350e37ff完整包已交。
 
 - [R437：保有边1ppm带的真正闭C²族及整法管](results/R437-closed-complement-retaining-the-sub-ppm-equatorial-annulus.md)（已证明，未1ppm）：同原R395g、保4788全部165频及二jet，7688自己全U.043684515656951<51faa父真L.049009067393828；自身.370全管、D≤3.683478105369、reach/D>.10044854、δmat/D>.05171742、δE>0及三真STL全付，fbb823d6复算包已交。
