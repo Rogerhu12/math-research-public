@@ -28,7 +28,7 @@ def upper_sqrt(value):
 
 def build(packet,source,out,N,freq,splits):
     meta=json.loads((packet/'summary.json').read_text())
-    assert meta['solver_success'] and meta['fixed'] and meta['terminal_kind']=='prescribed-physical-Dirichlet-height' and meta['modes']==32
+    assert meta['solver_success'] and meta['fixed'] and meta['terminal_kind']=='prescribed-physical-Dirichlet-height' and meta['modes'] in (32,40,42,48)
     assert digest(packet/'state.npz')==meta['raw_sha256'] and digest(packet/'physical.npz')==meta['quintic_sha256']
     install_recorded(packet.parent/'regular-port-48.json',meta['port_file_sha256'])
     _,obj,flow,sol=prepare.read_field(source.resolve(),packet)

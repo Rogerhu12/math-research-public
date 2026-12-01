@@ -1,0 +1,190 @@
+name: Held10 actual guarded M40 rim direction
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-guarded-m40.yml']
+  workflow_dispatch:
+    inputs:
+      science_ref:
+        type: string
+        required: false
+        description: Published compatible scientific revision
+permissions:
+  actions: read
+  contents: read
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: ${{ inputs.science_ref || github.sha }}
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Read and compare the actual rules and signed scientific sources
+      run: |
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        mkdir -p "$RUNNER_TEMP/science"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/science/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'SOURCE'
+        import json,os,subprocess
+        from pathlib import Path
+        p=Path(os.environ['TOPIC'])/'scripts/resume_a1252693'
+        wanted={'twofold/e459_guarded_trace.py':'b397c3b38534a3a05d78fd7a9a38eb4eb7aa6ce2',
+                'twofold/e459_guarded_return.py':'24e7e0c9e1488045385f83173db65de2c953be81',
+                'twofold/e459_high_feedback.py':'9fe43c49af55ceead8d9404b6c48f8e16d17b879',
+                'geometry/annulus_angular_response.py':'8ec7e8d44d6fce0a8301a13ec668ac453babd1f1',
+                'geometry/annulus_node_nullspace.py':'e41f30d579b5161fbbf0224c9c4b18c3b5b3e621',
+                'tail/q151_macro_remote.py':'87b3b2855934741edddfde98638504e536a3d3fd',
+                'twofold/physical_port.py':'6884b9b55b0f1edefefc848df8130bee14a0b775',
+                'twofold/shoulder_rim.py':'606af329e455ae39cbd7dfafef186ca0f6e3e3da'}
+        for name,source in wanted.items():
+            if subprocess.check_output(['git','hash-object',str(p/name)],text=True).strip()!=source:raise ValueError(name)
+        subprocess.run(['python','-m','py_compile',*map(str,[p/name for name in wanted])],check=True)
+        (Path(os.environ['RUNNER_TEMP'])/'science/source-blobs.json').write_text(json.dumps(wanted,indent=2)+'\n')
+        SOURCE
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15513287994'
+        run-id: '46691416631'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/angular
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15511730626'
+        run-id: '46691416631'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/graphs
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15517572948'
+        merge-multiple: true
+        run-id: '46698928632'
+        github-token: ${{ github.token }}
+        path: ${{ runner.temp }}/paid
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15518433876'
+        run-id: '46703799554'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/post
+    - name: Compute the constrained direction and actually solve both nonlinear fields
+      run: |
+        s="$TOPIC/scripts/resume_a1252693/twofold"
+        python -u "$s/restore_sources.py" --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/native-shoulder"
+        python - <<'TRIAL'
+        import hashlib,json,os,subprocess,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts/resume_a1252693/twofold';a=r/'angular'
+        p=r/'post';home=p/'calculation';h=json.loads((home/'handoff.json').read_text());state=json.loads((home/'progress.json').read_text())
+        def sha(p):
+            with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+        assert all(sha(p/k)==v for k,v in json.loads((p/'manifest.json').read_text()).items())
+        assert h['status']=='no tested real pair reduced the finite nonconstant gap' and h['order']==40
+        seed=home/h['baseline']['packet'];assert sha(seed/'state.npz')=='e80a5e76490d682b7afe8674473657f9ac57c464106d0b8bfcbcdc9170ca60dc'
+        assert sha(seed/'physical.npz')=='957b94c42fc2d5007088a523051e41d547805e103cd68cf1d517afc400a6b741'
+        d=state['stages']['current-jacobian'];jac=home/d['directory']/'shoulder-dn.npz'
+        assert d['returncode']==0 and d['outputs'][jac.name]==sha(jac)
+        assert all(sha(a/k)==v for k,v in json.loads((a/'m40-sha256.json').read_text()).items())
+        rr=a/'m40/ring-free-001';native=r/'paid/actual-native'
+        assert sha(rr/'field-000.npz')==h['reentry']['field']=='c7df7481f883057121bf8d25b1c221a987a66aee4cd46aba7c715cb1b855a825'
+        assert sha(native/'outer/outer-dn.npz')=='08ec20453e758f760a6c17353acc5545c0ebefad42604eb98d7bef9680b57713'
+        assert sha(native/'jets/boundary.npz')==h['reentry']['real_cut']=='52e5cac0f2e9e605403382d5faa72716bb5c789f1200ebc7cbc6834835c0b964'
+        args=['timeout','--signal=TERM','--kill-after=10s','36m',sys.executable,'-u',s/'e459_guarded_return.py',
+              '--source',r/'native-shoulder/bundle/topics/visible-flexible-closed-surface','--ring',rr,
+              '--native',native,'--seed',seed,'--one-sided',jac,'--port',r/'graphs/m40/linear-port.json',
+              '--trust','.25','--out',r/'science/calculation','--scratch',r/'factors']
+        subprocess.run(args,check=True)
+        TRIAL
+    - name: Refresh public rules and bind all paid outputs
+      if: always()
+      run: |
+        mkdir -p "$RUNNER_TEMP/science"
+        if test -d "$RUNNER_TEMP/rules"; then
+          git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/science/rules-read-heads.txt"
+        fi
+        python - <<'MANIFEST'
+        import hashlib,json,os
+        from pathlib import Path
+        out=Path(os.environ['RUNNER_TEMP'])/'science'
+        def sha(p):
+            with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+        hashes={str(p.relative_to(out)):sha(p) for p in out.rglob('*') if p.is_file()}
+        (out/'manifest.json').write_text(json.dumps(hashes,indent=2)+'\n')
+        MANIFEST
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-guarded-m40-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/science
+        if-no-files-found: error
+        retention-days: 90
+  paid_receipts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15518433876'
+        run-id: '46703799554'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/post
+    - name: Read the actual baseline 40-column factors and each original failed ring stage
+      run: |
+        python - <<'PAID'
+        import hashlib,json,os
+        from pathlib import Path
+        p=Path(os.environ['RUNNER_TEMP'])/'post';home=p/'calculation'
+        def read(path):return json.loads(path.read_text())
+        def sha(path):
+            with path.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+        assert all(sha(p/k)==v for k,v in read(p/'manifest.json').items())
+        h=read(home/'handoff.json');d=read(home/'progress.json');b=h['baseline'];ss=home/b['packet'];summary=read(ss/'summary.json')
+        report=dict(handoff=sha(home/'handoff.json'),progress=sha(home/'progress.json'),physical=sha(ss/'physical.npz'),
+                    raw=sha(ss/'state.npz'),nodes=summary['nodes'],rms=summary['rms'],bc=summary['normalized_bc'],
+                    direction_sha256=sha(home/'direction.json'),schur=read(home/'direction.json'))
+        tj=d['stages']['current-jacobian'];f=home/tj['directory']/'shoulder-dn.npz';receipt=f.with_suffix('.json')
+        assert sha(f)==tj['outputs'][f.name] and sha(receipt)==tj['outputs'][receipt.name]
+        report.update(all_columns=read(receipt),original_column_receipt=sha(receipt),failed=[])
+        for i,tr in enumerate(h['trials']):
+            phase=d['stages']['trial-%03d-ring'%i];base=home/phase['directory'];a=read(base/'attempts.json')
+            good=[v['fraction'] for v in a if v['success']]
+            log=home/(phase['directory']+'.log');lines=log.read_text().splitlines()
+            report['failed'].append(dict(target=tr['target'],requested=tr['fraction'],exit=phase['returncode'],
+                  attempts_sha256=sha(base/'attempts.json'),attempts=len(a),last_accepted_fraction=max(good,default=0.),
+                  last_attempted_fraction=a[-1]['fraction'],last_residuals=a[-1]['homotopy_residual'],solver_message=lines[-1],log_sha256=sha(log)))
+        # Raw delta_H and singular values remain available in the signed original direction JSON.
+        report['schur'].pop('delta_height_hex',None)
+        print('R172_PAID_ORIGINAL',json.dumps(report),flush=True)
+        out=Path(os.environ['RUNNER_TEMP'])/'r172.json';out.write_text(json.dumps(report,indent=2)+'\n')
+        PAID
+    - uses: actions/upload-artifact@v4
+      with:
+        name: held10-m40-paid-originals-${{ github.run_id }}
+        path: ${{ runner.temp }}/r172.json
+        if-no-files-found: error

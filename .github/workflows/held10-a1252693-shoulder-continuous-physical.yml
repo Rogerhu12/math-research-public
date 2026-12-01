@@ -1,0 +1,77 @@
+name: Held10 three actual shoulders on the same fixed physical meridian
+'on':
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-shoulder-continuous-physical.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: r170
+          - label: native32
+            run: '46686173152'
+            artifact: '15513542776'
+          - label: free42
+            run: '46691416631'
+            artifact: '15517456170'
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15517111826'
+        run-id: '46698928792'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/certified
+    - uses: actions/download-artifact@v4
+      if: matrix.label != 'r170'
+      with:
+        artifact-ids: ${{ matrix.artifact }}
+        run-id: ${{ matrix.run }}
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/origin
+    - name: Read current project rules
+      run: |
+        git fetch --filter=blob:none --depth=1 --no-tags origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+    - name: Certify the physical metric on the actual shoulder
+      run: python -u "$TOPIC/scripts/resume_a1252693/geometry/actual_shoulder_continuous_metric.py" --root "$RUNNER_TEMP" --case "${{ matrix.label }}"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-continuous-shoulder-${{ matrix.label }}-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/whole-shoulder-metric
+          ${{ runner.temp }}/rules-read-heads.txt
+        compression-level: 1
+        retention-days: 90
