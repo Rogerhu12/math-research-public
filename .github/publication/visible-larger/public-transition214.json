@@ -1,0 +1,36 @@
+{
+  "schema": "visible-larger214-actual-runtime-recovery-v1",
+  "observed_utc": "2026-12-01 15:11:30 UTC",
+  "prior_complete_checkpoint": {
+    "commit": "60ae8edaa79191a4cca2e8502c3617612647e50b",
+    "path": ".github/publication/visible-larger/session-checkpoint214.json",
+    "git_blob_sha": "1105a9c8ad82da8eacf2d5946b6e101028394641",
+    "bytes": 11815,
+    "sha256": "9fad9d64b1e564cfd4eba77975c56aaf620261e7f1b53733895e54965e7d9ef8"
+  },
+  "local214": {
+    "start": "2026-12-01T15:02:32.252445+00:00",
+    "session": 62969,
+    "observed": "Complete 16 controls verified; driver started, no actual pull or commit returned before transport loss",
+    "poll_error": "network approval was cancelled before a decision was returned",
+    "next_rpc_error": "h2 BrokenPipe",
+    "code_runtime": "replaced; stores and running cells lost",
+    "original_final_exit_unknown": true,
+    "final_whole_log_unavailable": true,
+    "new_host_log_path_absent": true
+  },
+  "reconciliation": {
+    "main": "d67b51152e5983916d59dae2a09c5e26ba8d1659",
+    "R1283_path_absent": true,
+    "Run164_admin_directory_absent": true,
+    "both_path_commit_queries_empty": true
+  },
+  "prior_public213": {
+    "run": 46672125336,
+    "status": "completed",
+    "conclusion": "success",
+    "updated_at": "2026-12-01T14:58:21Z"
+  },
+  "next": "Run the exact unchanged two-item214 batch in the public ordinary CLI publisher; per-item canonical payload dedup handles any late observed same publication. All science still unexecuted; root owns refs, no main API mutation.",
+  "topic_complete": false
+}

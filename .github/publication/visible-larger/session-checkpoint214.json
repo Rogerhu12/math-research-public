@@ -1,0 +1,183 @@
+{
+  "schema": "visible-larger-session-checkpoint214-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "prepared_utc": "2026-12-01 15:02:25 UTC",
+  "previous_checkpoint": {
+    "commit": "30b7927ecc10772b8965e1f3e0bca8e7965420f0",
+    "role": "Complete actual213 checkpoint before source publication",
+    "path": ".github/publication/visible-larger/session-checkpoint213.json",
+    "name": "session-checkpoint213.json",
+    "bytes": 66501,
+    "sha256": "5bf445f1fa4ace82e8773628dd690dc94ac8cbb78cf6c8178fd41920ed11ce96",
+    "git_blob_sha": "1a782b85ac6aa6d44f3595a206d949351c414374"
+  },
+  "actual213": {
+    "log": {
+      "path": "/dev/shm/visible-larger-e4e2a2bf-local213/actual-local-publication213-restored.log",
+      "bytes": 3177,
+      "sha256": "3bc549064d09388b0e6f025924aa04eeb05f38ff6fd0b4c28210d0bff5a7e680",
+      "whole_log": "{\"event\": \"actual_local_existing_clone_start\", \"utc\": \"2026-12-01T14:54:05.758696+00:00\", \"repository\": \"/dev/shm/visible-larger-e4e2a2bf-public213\", \"driver_sha256\": \"2bf47e373b05acad133629cd90eb1c72646815306c9f6e812a0b2b26b0820c83\", \"publisher_sha256\": \"daf08428fcc892b38a905ca0a5c4f36ab225a5022438e024de820ac1168070ed\", \"same_original_batch_sha256\": \"9d208b82c99dc08516814b519c3d4ce0141eb35cb789f4ee714f725a455463cd\", \"science_executed\": false}\n{\"event\": \"initial_true_pull\", \"head\": \"b70cf4bf2b0f8c724026bf8ed0670b4bb6774792\", \"utc\": \"2026-12-01T14:54:15.694299+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"readme_after_true_pull\", \"item\": \"NAV213\", \"attempt\": 1, \"head\": \"b70cf4bf2b0f8c724026bf8ed0670b4bb6774792\", \"utc\": \"2026-12-01T14:54:20.751725+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"NAV213\", \"source\": \"46990c647ac4ea83b48daa3afcc4d4f0baea02b2\", \"parent\": \"b70cf4bf2b0f8c724026bf8ed0670b4bb6774792\", \"attempt\": 1, \"pull_utc\": \"2026-12-01T14:54:20.751725+00:00\", \"topic_before\": 199832611, \"topic_after\": 199831927, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/213-restored-host-local-git-metadata\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"R1282\", \"attempt\": 1, \"head\": \"46990c647ac4ea83b48daa3afcc4d4f0baea02b2\", \"utc\": \"2026-12-01T14:54:47.371610+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"R1282\", \"source\": \"cc61815e22f7678b91d0682bf43766ad3c2fcb03\", \"parent\": \"46990c647ac4ea83b48daa3afcc4d4f0baea02b2\", \"attempt\": 1, \"pull_utc\": \"2026-12-01T14:54:47.371610+00:00\", \"topic_before\": 199831927, \"topic_after\": 199857342, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/213-restored-host-local-git-metadata\"}\n{\"event\": \"readme_after_true_pull\", \"item\": \"RUN164\", \"attempt\": 1, \"head\": \"cc61815e22f7678b91d0682bf43766ad3c2fcb03\", \"utc\": \"2026-12-01T14:55:08.911733+00:00\", \"reads\": {\"README.md\": {\"git\": \"7995ed481ede27c17bd5bc67b80604612403a328\", \"unchanged\": true}, \"topics/visible-flex-larger-amplitude/README.md\": {\"git\": \"ae89a2f979b9505f32f3c8fe44a30b97d63e249e\", \"unchanged\": true}}}\n{\"event\": \"published\", \"item\": \"RUN164\", \"source\": \"3c82e6c479a9b360b50c64948f1fa7647e1a4691\", \"parent\": \"cc61815e22f7678b91d0682bf43766ad3c2fcb03\", \"attempt\": 1, \"pull_utc\": \"2026-12-01T14:55:08.911733+00:00\", \"topic_before\": 199857342, \"topic_after\": 199966524, \"execution_context\": \"local-cli/Astra-larger-e4e2a2bf-20261126/213-restored-host-local-git-metadata\"}\n{\"event\": \"local213_all_three_items_returned\", \"utc\": \"2026-12-01T14:55:16.274653+00:00\", \"science_executed\": false, \"completion_claimed\": false}\n"
+    },
+    "items": [
+      {
+        "event": "published",
+        "item": "NAV213",
+        "source": "46990c647ac4ea83b48daa3afcc4d4f0baea02b2",
+        "parent": "b70cf4bf2b0f8c724026bf8ed0670b4bb6774792",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T14:54:20.751725+00:00",
+        "topic_before": 199832611,
+        "topic_after": 199831927,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/213-restored-host-local-git-metadata"
+      },
+      {
+        "event": "published",
+        "item": "R1282",
+        "source": "cc61815e22f7678b91d0682bf43766ad3c2fcb03",
+        "parent": "46990c647ac4ea83b48daa3afcc4d4f0baea02b2",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T14:54:47.371610+00:00",
+        "topic_before": 199831927,
+        "topic_after": 199857342,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/213-restored-host-local-git-metadata"
+      },
+      {
+        "event": "published",
+        "item": "RUN164",
+        "source": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+        "parent": "cc61815e22f7678b91d0682bf43766ad3c2fcb03",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T14:55:08.911733+00:00",
+        "topic_before": 199857342,
+        "topic_after": 199966524,
+        "execution_context": "local-cli/Astra-larger-e4e2a2bf-20261126/213-restored-host-local-git-metadata"
+      }
+    ],
+    "actual_last_pull": {
+      "event": "readme_after_true_pull",
+      "item": "RUN164",
+      "attempt": 1,
+      "head": "cc61815e22f7678b91d0682bf43766ad3c2fcb03",
+      "utc": "2026-12-01T14:55:08.911733+00:00",
+      "reads": {
+        "README.md": {
+          "git": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        "topics/visible-flex-larger-amplitude/README.md": {
+          "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      }
+    },
+    "finished": {
+      "event": "local213_all_three_items_returned",
+      "utc": "2026-12-01T14:55:16.274653+00:00",
+      "science_executed": false,
+      "completion_claimed": false
+    },
+    "returncode": 0
+  },
+  "host_transition": {
+    "local_original_tmp_full": true,
+    "relocation_never_executed": true,
+    "transport_failure_and_environment_replacement": true,
+    "actual_new_tmp_available": 5225689088,
+    "old_tmp_owned_directories_absent": true,
+    "restored_control_files": 15,
+    "restored_whole_bytes": 934284,
+    "restored_at": "2026-12-01T14:53:48.997314+00:00",
+    "actual_new_partial_clone": "/dev/shm/visible-larger-e4e2a2bf-public213",
+    "actual_new_control_directory": "/dev/shm/visible-larger-e4e2a2bf-local213",
+    "restored_driver": {
+      "role": "Restored-host same original213 ordinary CLI driver",
+      "path": ".github/publication/visible-larger/local-driver213-restored.py",
+      "name": "local-driver213-restored.py",
+      "bytes": 5400,
+      "sha256": "2bf47e373b05acad133629cd90eb1c72646815306c9f6e812a0b2b26b0820c83",
+      "git_blob_sha": "3909ccda807494e4307200231439f6cb088dc7ee"
+    }
+  },
+  "public213": {
+    "commit": "0ba90878f8a028fb7d50ac6cccb539587f127926",
+    "tree": "002b8392cd14737ea9640fac72a0ada5f6ec908f",
+    "parent": "d3be894b417564c3b6ad44e2e12d08bdd4b74535",
+    "prepared_utc": "2026-12-01 14:50:52 UTC",
+    "batch": {
+      "role": "Three exact213 ordinary CLI publication items",
+      "path": ".github/publication/visible-larger/batch213.json",
+      "name": "batch213.json",
+      "bytes": 14105,
+      "sha256": "9d208b82c99dc08516814b519c3d4ce0141eb35cb789f4ee714f725a455463cd",
+      "git_blob_sha": "f54171a802be9de520dbcebc63c537497d422590"
+    },
+    "transition": {
+      "role": "Actual terminal failure and same-input public continuation213",
+      "path": ".github/publication/visible-larger/public-transition213.json",
+      "name": "public-transition213.json",
+      "bytes": 2525,
+      "sha256": "2a9b39938aec5897922d66e93c4616603840950a44a48fb6d5666bb75d0b8f2b",
+      "git_blob_sha": "b9d6fb824cda3eb047ef1e6c8e2ed5873894e7d7"
+    },
+    "ordinary_cli_only": true,
+    "run": 46672125336,
+    "last_observed": "queued; original identical213 is all actually published locally; preserve pending public control and let exact payload dedup occur"
+  },
+  "run164": {
+    "S": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+    "A": null,
+    "scientific_and_all_eleven_admin_whole_read": true,
+    "final_admin_delivery": {
+      "path": ".github/publication/visible-larger/run164-complete-administrative-delivery.json",
+      "bytes": 12347,
+      "git_blob_sha": "9001d980cae364d54492b329aac85a2498630484",
+      "sha256": "ba0368a5aad1bb1233f86e7c43512082e3a84743ca7d7f2636581e520202c101"
+    },
+    "main_request_inactive": true,
+    "launch_unexecuted": true
+  },
+  "R1283": {
+    "whole": true,
+    "git_blob_sha": "d86d65499a2c72a772633dc1dd6db00ee5f2fbbb",
+    "bytes": 10824,
+    "scientific_execution": false,
+    "review": "Exact Jackson full-circle moment, reach-based physical speed second derivative, entire supremum tail, real relative Gram conversion and conditional C1,1 compactness checked; actual continuation and C2/floor remain unpaid."
+  },
+  "pending214": {
+    "role": "Two exact214 ordinary CLI items R1283 and independent164 administration",
+    "path": ".github/publication/visible-larger/batch214.json",
+    "name": "batch214.json",
+    "bytes": 9440,
+    "sha256": "f7b7899bf63c90824a95f3ccec84e38d0a9f44ea23837f98bbbb670be1058efd",
+    "git_blob_sha": "cdfac33b74c2e3fdf15a805a76a10568ef1b4026"
+  },
+  "local_driver": {
+    "role": "Two214 original ordinary CLI publication tasks",
+    "path": ".github/publication/visible-larger/local-driver214.py",
+    "name": "local-driver214.py",
+    "bytes": 5405,
+    "sha256": "84574de12dd699a129460836009eccc6f72fc2c4e18a1cda9e4a4eea8b81c8c5",
+    "git_blob_sha": "26a1d2a7f3553e8d0891075bbe4533439c0cbd15"
+  },
+  "local_publisher": {
+    "role": "Root README2 authorized additional Run164 administrative namespace only",
+    "path": ".github/publication/visible-larger/publish-local-164.py",
+    "name": "publish-local-164.py",
+    "bytes": 99801,
+    "sha256": "1bf8592168fc6e190c6f5822a46f69352045eaa5341a4cad9a2f6f7714ec7980",
+    "git_blob_sha": "c7ae98ca70d15c946f908032b2119c117aa2fd5f"
+  },
+  "public_publisher": {
+    "role": "Root README2 authorized additional Run164 administrative namespace only",
+    "path": ".github/publication/visible-larger/publish.py",
+    "name": "publish.py",
+    "bytes": 98935,
+    "sha256": "e7657960469918c9e65e592448f72e0036e8b8db192d0d052f544628fdc9d474",
+    "git_blob_sha": "cf5d95483cc2decf52e91531c06b828096a31270"
+  },
+  "authorization": "Root README2 and user continuation authorize only newly needed Run164 administrative paths; path_ok narrow enum gains164, all other checks and original source budgets unchanged.",
+  "retirement": "Run157 three complete duplicate derived audits total265227B under full current consumer/source/recompute closure investigation; not deleted or counted as recovered capacity.",
+  "next": "Finish214 per-item ordinary CLI, obtain true independent A, create only new164 control/launch with true S/A and only active copy. Publish exact root15 completed157 retirement, preserve original state and all unknown parents. Continue full longitudinal macro branch and whole bank common-zero mathematics. Read actual Run160 unit2 original small reports via public reader; no science redo.",
+  "topic_complete": false,
+  "scientific_execution_local": false
+}
