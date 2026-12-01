@@ -1,0 +1,32 @@
+{
+  "number": 4203,
+  "message": "isp: derive true fourth P/N common projection and second high compatibility on m-zero square-zero face (4203)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-mzero-square-zero-fourth-P-N-second-compatibility-4203-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-mzero-square-zero-fourth-P-N-second-compatibility-4203-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4203 m0/X0真P4/N4同Gram投影、pure-A两头共同cover及第二高相容CP4²原返；4200 ell/继而E付，仅本面，续真P5/N5。4202 p0/q开χraw0保nil纯权核≤20，七原值/高源未闭；4195 Fm闭及a/A/q/J/F−m只p0付。4201 strictsum2整JΦ含两厚面闭，原四列共同unit/4×11左逆，续秩4全P/H。4197/4199/4186全部必要源保，4175闭/4171冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4200整个m0/X0已付simple交边ell；整图仍开。**",
+      "**4203 m0/X0真P4/N4同一Gram投影与第二高源相容；整面仍开。** [完整四阶与pure-A primitive两头](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-true-fourth-P-N-common-projection-and-second-high-compatibility.md)保实际非零T1，L4=(3/2){5z³+bHB²+ctHC²−2M2(3z²+bHB+ctHC)}。原前三投影同d2消P2/N2，完整P0/P1/E0/N0/N1乘子均明写；真实W4=γλ⁴[M4+(3r+α)NA]投影及两Q余商/eB/eC/B1费用全保。纯A的自由二次六列det=Z−barZ与固定K dual给(H4,Jtilde4)=1，B1²原来源提升成(H4,J4)/(S4,J4)共同cover，不反单头。新CP4=t²E²[2bkL4−(cB−tcC)Tcal]+3bkVz³ell²S4保3P0/原高标签及ν差，CP4²∈(I,mraw,νraw²)，不预称独立/有限/空。4200完整五even/整常数−1242216排ell0，原误差εell平方进一步付E；4199真N4/4197 pure-A≤124与六列Gram/4192 kB/4186纯t全部源及精确原费用保本次快照和正文。0数学执行；续同面真实五阶及其余原条件。"
+    ]
+  ],
+  "indexEntry": "- **311零首均值平方零面的真P4/N4共同投影与第二高源相容** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-true-fourth-P-N-common-projection-and-second-high-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-true-fourth-P-N-common-projection-and-second-high-compatibility.md)。完整T1极式给5z³的L4，同一真实投影保所有P0/P1/E0/N0/N1；自由二次六列dual付pure-A两头共同理想，全部eB/eC/B1及3P0费用返回CP4²原源。ell已付后E有限nil逆，未付任何单位置头、不称整面闭，0数学执行。",
+  "logLines": [
+    "4203刊stable完整640稿02fbce5c6e7dfeceaa81734124c670e5361fdca0，16302B/640/SHAc79f145d45192ac95499e53c45ff8a030eb57587f57a77b7444b80917fbdaac9。root全读并手推裸V4投影、自由二次六列det/dual/χ4、primitive两头与B1平方下降、实际germ及全部Q余商；独推完整P4/T1极式、m0 N梯度和共享d2的P2/N2乘子、所有低标签、3P0高组合及E有限nil逆。数学执行/import/AST/pilot/FIRST全0。",
+    "在J=I+(mraw,nu_raw²)原图，裸M4正交V0/V1/V2，H4=A4−u0−u1L、Jtilde4=J4−u1B1；完整自由QQ[A]二次Q保两根/nil，六列Wdet=Z−barZ且χ4(M4perp)=1，明确K逆adj(W)给1=a*H4+b*Jtilde4。B1²=RA²/(rho^10 norm²)接旧普通来源，经1=(1−vB1)(aH4+bJ4)+v²B1²付两头共同理想。S4=βJ4−2H4同cover，不反任一H4/J4/S4。",
+    "真实T1=−2pε不为0，完整P4极式给L4=(3/2)[5z³+bHB²+ctHC²−2M2(3z²+bHB+ctHC)]。原P/N同一个实际GA投影，Π4/Θ4含K4*=κ²a13/z+SA/(2z)，P0/P1/E0/N0/N1全部字面乘子。m0真实N梯度为bk(RB−RC/t)+E0(bRB+cRC)/2+2N0RC/t；cB+tcC=−3Vz+3P0费用保。原germY4=γλ⁴[M4+(3r+α)NA]给实际εB/C含−u1B1Z及QH*/K0，完整正乘消τ得CP4并平方返J。4200 ell付款后E以εell²有限逆，仅此J，不将nu0当whole。",
+    "4202已实推053ada440e5e70f9f6a18744c92032f415d93df6于05:59:38.813210；此前真pull/read e655c3d7b53f0a56548cbfc5987852986f3aed47于05:59:34.946350，两README无差异；run46587003034/job142435237579，topic195093857B/H9701/open29712。旧必要界/精确来源均保完整H/open快照；继续真五阶普通排除推导、原rank4完整P/H及χ0全九行新输入，当前无数学运行，普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-true-fourth-P-N-common-projection-and-second-high-compatibility.md",
+      "blob": "02fbce5c6e7dfeceaa81734124c670e5361fdca0",
+      "sha256": "c79f145d45192ac95499e53c45ff8a030eb57587f57a77b7444b80917fbdaac9"
+    }
+  ]
+}
