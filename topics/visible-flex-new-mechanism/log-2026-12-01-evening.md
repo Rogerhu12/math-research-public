@@ -439,3 +439,12 @@ finite_angle_ultra完整独核8件653bc231和原native_charts/H88 projective tra
 根比ec18a64与原7134a847：全部原prefix不改，只增§3完整公式，独立Ylive后置XYZ与原六点Y精确分清；δN=den⁻¹(I−NNᵀ)δv和cof行叉导正确。端D对Ylive+(A−I)Y作原整域，再加2|s|；两O3端七点真interval+误差，末真弦L>初D时δE≥(L−D)/2另证，不将首像Jacobi门借到无原证的分枝。
 
 根全文核最终cfg1073757/WF85104：octic15515433977与original15498889077/donor15482456797；projective15517824048与original15501995012，各原SHA/各g/原accepted和prep分列。源summary/recovery一起恢复，旧closing原值本次只读输出；新两job fee独立，无旧谱或旧crossed-clock重算。
+
+
+## 2026-12-01 — H98真4/1及旧11011标签实际重读
+
+<!-- reviewed-publication-key: r935-the-two-actual-physical-shear-and-cartesian-returns-on-the-projective-centerlines -->
+
+根全文核a4b6fe及job142860473227，run46708301899/headd678f63af9cd755ca57549b9639b840d2460e101，官15520710640/299444B/SHAb9a5a616d5052d3bc030b1092f26f1317b88f09b59bf3d6d787f776010146d08，新closing264456439714；旧H94 1662932036411/H90 727836944678/H88 474343872812均分列。
+
+父1真4/父4真1，独网31×73/.639双腿各16load：η1.13548105/6.35200258，wholeκ1.85167114/2.64636114、双序球−.57325665/−.61177842，严材两分数见note。原旧label/load的curvature最大1.77969947/2.64948718及球−.56628009/−.61120525另列；actual ARCHIVED_ORIGINAL_PEAKS_AND_ACTUAL_H94_REREAD保存旧11011.88325等与新正确实值，不拿新grid峰代旧伙伴修好。第二支原首像证保，仍不达g/reach。
