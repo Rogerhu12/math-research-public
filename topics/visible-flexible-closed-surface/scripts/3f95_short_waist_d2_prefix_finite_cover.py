@@ -12,9 +12,8 @@ def load(name):
     m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
     return m
 
-P=load('3f95_r262_d2_planar_band_cover')
-G=P.G
 B=load('3f95_r262_d2_planar_band_normal_graph')
+P,G=B.P,B.G
 C=load('3f95_short_waist_native_complement_gram')
 I,rat=P.I,P.rat
 axis=Q(69,80)
