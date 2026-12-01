@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 8318c129c9c3533d670cc55941b134d890b48b48
+          ref: 678f03162c73acdfd46771da311d0c13eed05c9f
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -57,11 +57,62 @@ jobs:
           test -s "$RUNNER_TEMP/r450-public-history.txt"
           gh api -H 'Accept: application/vnd.github.raw+json' 'repos/Rogerhu12/math-research-public/contents/topics/visible-flexible-closed-surface/scripts/3f95_short_waist_d2_compact_wall_positions.py?ref=ccc54a7dfe37840e8f1b8aed88ff2273bfc9b132' > "$RUNNER_TEMP/science/3f95_short_waist_d2_frozen_compact_wall.py"
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_frozen_compact_wall.py"
-      - name: Reconstruct the fourth waist, free its physical height, and prove the new complete field
+          gh api --allow-escape-sequences repos/Rogerhu12/math-research-public/actions/jobs/142473656858/logs > "$RUNNER_TEMP/released-height-history.txt"
+          test -s "$RUNNER_TEMP/released-height-history.txt"
+          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/Rogerhu12/math-research-public/contents/topics/visible-flexible-closed-surface/scripts/3f95_short_waist_d2_compact_wall_positions.py?ref=ea337d712ac52c74d6766225ecde20769d44e6da' > "$RUNNER_TEMP/science/3f95_short_waist_d2_frozen_first_height.py"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_height_contact_run.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_frozen_first_height.py"
+          "$RUNNER_TEMP/numerics/bin/python" "$RUNNER_TEMP/science/3f95_short_waist_d2_physical_contact_projection.py"
+      - name: Reconstruct the actual independent-height endpoint from its recorded choices
+        id: actual
         shell: bash
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
           PUBLIC_WRITE_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_released_height_run.py" --bind-new --source "$RUNNER_TEMP/science" --history-log "$RUNNER_TEMP/r450-public-history.txt" --out "$RUNNER_TEMP/complete-proof"
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_height_contact_run.py" --mode recover --index 0 --source "$RUNNER_TEMP/science" --control-history "$RUNNER_TEMP/r450-public-history.txt" --height-history "$RUNNER_TEMP/released-height-history.txt" --out "$RUNNER_TEMP/complete-proof"
+      - name: "Physical contact step 1 at ${{ steps.actual.outputs.entity }} (accepted ${{ steps.actual.outputs.accepted }})"
+        id: pass1
+        shell: bash
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          PUBLIC_WRITE_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_height_contact_run.py" --mode fit --index 1 --source "$RUNNER_TEMP/science" --control-history "$RUNNER_TEMP/r450-public-history.txt" --height-history "$RUNNER_TEMP/released-height-history.txt" --out "$RUNNER_TEMP/complete-proof"
+      - name: "Physical contact step 2 at ${{ steps.pass1.outputs.entity }} (accepted ${{ steps.pass1.outputs.accepted }})"
+        id: pass2
+        shell: bash
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          PUBLIC_WRITE_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_height_contact_run.py" --mode fit --index 2 --source "$RUNNER_TEMP/science" --control-history "$RUNNER_TEMP/r450-public-history.txt" --height-history "$RUNNER_TEMP/released-height-history.txt" --out "$RUNNER_TEMP/complete-proof"
+      - name: "Physical contact step 3 at ${{ steps.pass2.outputs.entity }} (accepted ${{ steps.pass2.outputs.accepted }})"
+        id: pass3
+        shell: bash
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          PUBLIC_WRITE_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_height_contact_run.py" --mode fit --index 3 --source "$RUNNER_TEMP/science" --control-history "$RUNNER_TEMP/r450-public-history.txt" --height-history "$RUNNER_TEMP/released-height-history.txt" --out "$RUNNER_TEMP/complete-proof"
+      - name: "Physical contact step 4 at ${{ steps.pass3.outputs.entity }} (accepted ${{ steps.pass3.outputs.accepted }})"
+        id: pass4
+        shell: bash
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          PUBLIC_WRITE_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_height_contact_run.py" --mode fit --index 4 --source "$RUNNER_TEMP/science" --control-history "$RUNNER_TEMP/r450-public-history.txt" --height-history "$RUNNER_TEMP/released-height-history.txt" --out "$RUNNER_TEMP/complete-proof"
+      - name: "Prove the whole metric, normal tube and marked chords at ${{ steps.pass4.outputs.entity }} after ${{ steps.pass4.outputs.accepted }} physical steps"
+        id: proof
+        shell: bash
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          PUBLIC_WRITE_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_height_contact_run.py" --mode proof --index 0 --source "$RUNNER_TEMP/science" --control-history "$RUNNER_TEMP/r450-public-history.txt" --height-history "$RUNNER_TEMP/released-height-history.txt" --out "$RUNNER_TEMP/complete-proof"
