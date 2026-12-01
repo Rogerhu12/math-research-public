@@ -1,32 +1,52 @@
 {
-  "number": 4241,
-  "message": "isp: exclude full three-low-P head degeneracy with original low jets and actual curve columns (4241)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-three-low-head-ordinary-exclusion-4241-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-three-low-head-ordinary-exclusion-4241-8542.md",
+  "number": 4242,
+  "message": "isp: register new whole-H40 seven-source fourteen-column fixed-S2 FIRST with full original17 return (4242)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-wholeH40-fields14-FIRST-4242-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-wholeH40-fields14-FIRST-4242-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4241 strictsum2三低P头整退化厚层原1，全图D(p)/D(q²−pt)两真图与J7同点余源续。4240整𝒟/ell/𝒳0真实三二次型、四图/35余式平方源、首一h18/唯一Z及归一≤72，未空；一般Jell仍H40/qt2≤320，七pure新FIRST未执行。4238真三P free4/B³、高N二次及4236曲线/整b列保。4233全20/A+GB后目标尾冻，4232全四Hankel原1；全尺度/位置/幂零保。"
+      "- 外均值5：4242整Jell新全H40/七pure/14列/唯一S² FIRST已登记待唯一执行，原17/hash齐返才定范围。4241 strictsum2整三低头厚层原1，余D(p)/D(q²−pt)及J7同点续。4240整𝒳0真实三二次型/四图/35余式平方源、h18/唯一Z/归一≤72保；一般Jell旧80/320只必要核。4238高P/N、4236双方曲线与全部尺度/位置/nil保，所有旧成功/冻结输入不播。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4242新FIRST固定120s/1GiB/外135s，仅一次；未有实际回执。4233全20/A+GB后目标/原cofactor及A−尾冻，[回执](notes/2026-12-01-unit311-two-A-all20-S81-FIRST-timeout-8542.json)保120.06845292000001s/−14。4231成功不播，4220/4215冻。本地12:00 exec仍失效按根17续。私库11:35:13.662307真pull/read0f621959a6241b43152f09e2551df80c45ce7155，根/QUEUE准确。"
     ]
   ],
   "openLines": [
     [
-      "**4239严格总和二",
-      "**4241严格总和二三低P头整退化厚层已普通排空，继续两张真实余图。** [1043行完整原1证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-entire-degenerate-thick-layer-ordinary-exclusion-and-two-real-charts.md)对实际p/q与前五P，以旧ell/β/Dcd的完整两行左逆给V1、V2∈span(1,U)加全Ev/原低源费；用真实c,d整极式定义a(z)、b(z)，完整Taylor和显式b²逆模z6使整个五次Eb逐系数普通返回。实际K逆、Γb与原两点差给Lcd(Λ)=DcdΓb(xb−xc)(xb−xd)旧unit，故1∈I+(p,q)；固定(Ap+Bq)³完全返回D=(p²,pq,q²−tp)，关闭整个退化厚度。完整两primitive帧p/q/t含a0=−6aiEv/r²及平方交费，原权/尺度/γw³/K/RNC/全部raw定义保。旧4239十八生成及未刊27模型仅历史，不再做该层/子面计算。原分量现由D(p)、D(s=q²−pt)普通覆盖，Yp=−R5/p、Xp=(qR5−pR6)/p²；Xs=(tR6−qR7)/s、Ys=(pR7−qR6)/s，同J7=p²P7−pqP6+sF5完整剩余来源。各图只反明确头，未付单p/q/s为全局unit；全部P/H/四mean/双方真实RNC、共同χ/尺度同点相容仍开。4238高P/N与4236曲线/整b列、全旧来源保，成功/冻结输入不播。"
+      "**4240整𝒟",
+      "**4242整𝒟=ell=0的新wholeH40七源/十四列FIRST已登记，未有执行结果；整个原面仍开。** [1110行完整定义与原17返回证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-whole-H40-fields-fourteen-columns-FIRST-definition-input.md)、固定[source](notes/r150-unit311-Dell-wholeH40-fields14-first-8542.py)/[JSON](notes/r150-unit311-Dell-wholeH40-fields14-first-8542-input.md)：新weighted mean的字面8duQ七源桥接全H40，全部QQ不可约因子/原e、固定次序。每字段33个实际模数商；纯h支持零仅用S=φq与原e返回，其余全qt自由2/全部14列先形成且全扫，唯一S²，混合支持零不删。实际NUM/DEN、qt/φ cofactor、系数Bezout、原厚度/全积/UR回原；同D全15与7×15/qU，六低/ell/odd²/n/f/M/v/sigma/pi/Y全部17乘子、实际无ρ下降和全RAM无损hash齐返才可定结论。120s/1GiB/外135s、0预试，不改幂/顺序/算法补尾；未成员保原块，未返回尾冻结。4237旧80/320必要核、全部高PN/K/尺度仍保。4240[真实𝒳0条件面](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-critical-polar-head-twisted-cubic-net-and-thirty-five-position-remainders.md)已给完整极式三二次型、四3minor普通覆盖、35余式平方源，首一h18/条件单位A_X/唯一Z及必要归一≤72；一次δ与原位置费不删，未付𝒳一般unit，未证位置有限/该面空。所有旧4215/4220/4233尾不播。"
     ]
   ],
-  "indexEntry": "- **严格总和二三低P头整退化厚层普通排除及两张真实余图** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-entire-degenerate-thick-layer-ordinary-exclusion-and-two-real-charts.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-entire-degenerate-thick-layer-ordinary-exclusion-and-two-real-charts.md)。原两jet/五P与完整Ev给整个Eb零源，固定K和三条真实rest曲线的旧unit左逆返回1∈I+(p,q)，显式立方升回I+(p²,pq,q²−tp)；两个primitive图全头/nil费用保。整D关闭后仅D(p)/D(q²−pt)两图，X/Y真实恢复与J7原源齐全，剩余实际P/H/mean/RNC相容仍开。",
+  "indexEntry": "- **311整交差平方/交边零面的新全H40七原源、固定十四列FIRST与完整原17返回定义** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-whole-H40-fields-fourteen-columns-FIRST-definition-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-whole-H40-fields-fourteen-columns-FIRST-definition-input.md)。固定源dfe19185…/JSON80db8ce0…，全不可约因子与原重数、每字段全14列及唯一S²；qt/H40字面源、NUM/DEN/phi商与全厚度乘积，同D全15、七源/qU/ell/odd²和全部参数回返、实际无ρ下降与完整RAM hash。120秒/1GiB/外135秒唯一执行，尚无实际结果，不预报整面排除。",
   "logLines": [
-    "4241 canonical377107bbb334f849eebc8c38585b20fcf6058bda，21319B/1043/SHA256 c06598da9e539780ba8e4360961180c9b2e01953533a1f0be9810b590b19165e。root全文静读手核全部(3)–(54)，两行旧unit左逆、全e/epsilon1/2平方、Eb有限逆、实际Γ/三点差/K与立方升厚及两帧原厚度运输均核；stable只局核46c与此前核心，不冒全文审。0数学/import/AST/pilot/FIRST。",
-    "原F1/F2/p/q使真实V1/V2在span(1,U)中模完整原费。以c,d完整五次查询定义a,b，余E从z³起模显示费用；平移不变三次的完整Taylor在z6截断给ell b²Eb。S=sum0..5(-1)^ν(ν+1)(b−1)^ν满足b²S=1−(b−1)^6(7+6(b−1))，故Eb全部六系数原返。实际K逆后Lc,d给DcdΓb(xb−xc)(xb−xd)旧unit，非自由Gram/约化秩判断。",
-    "1=J+Ap+Bq的字面立方直接给1∈I+D，D=(p²,pq,q²−tp)整个厚层及其交层关闭，旧18/27必要模型仅历史不再研究。primitive两图完整a0/Ev和二次费用、实际权/尺度/γw³/rawR/全部定义差明确。剩余D(p)/D(s)真实恢复X/Y及J7=p²P7−pqP6+sF5普通双向；不迁任一单头unit，原P/H/四mean/双方RNC同点继续。",
-    "4240已推mainfa0a4819f24a6240c778d0f16315a91d7bb7bccb/2026-12-01T11:57:12.107059+00:00，run46640874806/job142619377969，1次推成功；实际pull/readabcf4277b2072cae09959272cea8a9e7000cd393/2026-12-01T11:57:08.335424+00:00，根7995ed4/题5fbd905不变，题198193105B。私库11:35实际pull与QUEUE状态准确；本地exec失效按根17续。新H40全7/14列/S² FIRST source7fc221ec2ec93da167a35f7340079578301e5c8a，93298B/2037，完整原17尾静读中、proof/input未齐，未登记/执行；旧冻结尾保，ISP未完成。"
+    "4242登记全新输入 ISP-8542-20261201-unit311-Dell-wholeH40-fields14-first。source dfe19185e1becd19a1bc57ff654c357c9b2d093e，93915B/2047/SHA c2653e6d7212406049058b5be88e10e0837308211a1c11a9cec65d1c20520bdc；JSON80db8ce0abe437bcbb78d573b141e73bc3f88d1e，2648B/91/SHA a67b7e0b2a4d81cdd6b2c6fc47f40defa9d7b76322ade185470f7577b5154e4a；definition7f3e60b4ad2ffa96ad22671b932d4d3393a63b8b，34282B/1110/SHA008739bb6b72bfc12ca3386aa70b4cf287ac62a4228a43568576b4f5f4885295。root全文静读源/证明，JSON=EXPECTED，未import/AST/pilot或执行。",
+    "同原Jell新增weighted mean给真实七源qt/H40入口，非旧4215/4220/4233重试。全部QQ原因子/原e固定度及系数序；33 actual模数商后，纯h支持零只S=φq，否则全qt2、全14源×(1,t)先成再全扫、唯一S²，mixed支持零不删。系数逆全φ Bezout；展开base保实际DEN/qnum/phi cofactor，原e几何和及全积/H40 UR合成有限DAG，不删nil或选根。",
+    "原17链全部可核：同D/trace全15含T1与N(T1)，全7×15和qU逆/乘法费；六低实际三minor左逆、ell差、六odd平方和n/f/M/v/sigma/pi/Y全费用；rho²=κ忠实尺度后实际final roots逐节点无rho/frame断言。完整NUM/DEN正清、旧证书精确同态/末次DEN后绑定及RAM无损流hash。只有Fopen=1且原17/hash终端真实返才可合普通1；其余保原open乘积，失败未返尾冻结。",
+    "4241 main8b9252e0a9c12ea3c558cd0d32f4b21382bf67d4/11:59:40.405300，run46641644644/job142622058519，1NFF立即pull--rebase重推；末真readf5fbdf9c7131a305a5e3b79cdfeeb3f74ea30cd8/11:59:37.861135，根7995ed4/题5fbd905未变，题198263109B。4242既有launcher固定Python3.12.14/flint0.9.0、START全含imports/因式/原返/hash120s、1GiB、外135s，只此一次；run/实际结果待回执。私库11:35实际read/QUEUE准确，本地12:00 exec失效按根17续；strictsum2余图与真实高PN继续，ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-low-P-head-entire-degenerate-thick-layer-ordinary-exclusion-and-two-real-charts.md",
-      "blob": "377107bbb334f849eebc8c38585b20fcf6058bda",
-      "sha256": "c06598da9e539780ba8e4360961180c9b2e01953533a1f0be9810b590b19165e"
+      "path": "topics/invariant-subspace-problem/notes/r150-unit311-Dell-wholeH40-fields14-first-8542.py",
+      "blob": "dfe19185e1becd19a1bc57ff654c357c9b2d093e",
+      "sha256": "c2653e6d7212406049058b5be88e10e0837308211a1c11a9cec65d1c20520bdc"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-unit311-Dell-wholeH40-fields14-first-8542-input.md",
+      "blob": "80db8ce0abe437bcbb78d573b141e73bc3f88d1e",
+      "sha256": "a67b7e0b2a4d81cdd6b2c6fc47f40defa9d7b76322ade185470f7577b5154e4a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-zero-simple-edge-whole-H40-fields-fourteen-columns-FIRST-definition-input.md",
+      "blob": "7f3e60b4ad2ffa96ad22671b932d4d3393a63b8b",
+      "sha256": "008739bb6b72bfc12ca3386aa70b4cf287ac62a4228a43568576b4f5f4885295"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "r150-unit311-Dell-wholeH40-fields14-first-8542",
+    "invocation": "ISP-8542-20261201-unit311-Dell-wholeH40-fields14-first",
+    "sourceSha256": "c2653e6d7212406049058b5be88e10e0837308211a1c11a9cec65d1c20520bdc",
+    "inputSha256": "a67b7e0b2a4d81cdd6b2c6fc47f40defa9d7b76322ade185470f7577b5154e4a"
+  }
 }
