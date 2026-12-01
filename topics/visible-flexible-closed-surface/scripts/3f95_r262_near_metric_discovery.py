@@ -40,7 +40,7 @@ def improves(old, new):
             or new[1] < old[1] - max(1e-18, old[1]*1e-8))
 
 
-def install(C, restore, pricing, physical_geometry, ceiling):
+def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, previous_zero=None):
     if not np.isfinite(ceiling) or ceiling <= 0:
         raise ValueError('positive finite paired metric ceiling is required')
 
@@ -111,7 +111,7 @@ def install(C, restore, pricing, physical_geometry, ceiling):
             smallest = margin if smallest is None else min(smallest, margin)
         return smallest
 
-    def model(contacts, newton, scale, material, grad, inverse):
+    def model(contacts, newton, scale, material, grad, inverse, full_mean):
         s = contacts.gs[0].s
         entries, soft, labels = [], [], []
         def add(row, bias, factor, kind, is_soft=False):
@@ -124,7 +124,14 @@ def install(C, restore, pricing, physical_geometry, ceiling):
         for key,(row,bias) in contacts.walls.items():
             kind = key[0] if isinstance(key[0],str) else 'absolute-curvature'
             factor = .25 if kind=='normal-pose' else 1./s.curvature_search
-            add(row,bias,factor,kind,kind in SOFT)
+            if full_mean is not None and kind in SOFT:
+                # Keep every previous guide, within its previous feasible peak.
+                add(row,bias-max(full_mean['maximum'],bias),factor,kind)
+            else:
+                add(row,bias,factor,kind,kind in SOFT)
+        if full_mean is not None:
+            for row,bias,kind,is_soft in mean_module.constraints(C,contacts,full_mean):
+                add(row,bias,1./(full_mean['mean'] if is_soft else s.curvature_search),kind,is_soft)
         add(csr_matrix(-grad.ravel()[None,:]), s.material_floor+s.material_headroom-material,
             1./s.material_floor, 'material')
         if not any(soft):
@@ -153,13 +160,27 @@ def install(C, restore, pricing, physical_geometry, ceiling):
         contacts = make_contacts(gs,c)
         stored = gs[0].__dict__.setdefault('near_metric_retained_rays',{})
         retained = stored.copy()
+        if previous_zero is not None and not stored:
+            initial=C.R.load_field(previous_zero,s)
+            if mean_module is None:
+                raise ValueError('retained replay is supported by the mean solver')
+            retained.update(mean_module.retained_from_zero(C,gs,initial))
+            C.R.emit('reconstructed-previous-retained-initial-rays',previous=C.R.sha(initial),
+                     current=C.R.sha(c),count=len(retained))
+        full_mean=None
+        if mean_module is not None:
+            full_mean=mean_module.overall(C,gs,c,old)
+            if not getattr(gs[0],'positive_mean_fixture_done',False):
+                report=mean_module.fd(C,gs,c,full_mean)
+                C.R.emit('actual-parent-all-positive-debt-differential',field=C.R.sha(c),**report)
+                gs[0].positive_mean_fixture_done=True
         refresh(contacts,c,retained,old[0])
         old_margin = retained_margin(gs,c,retained)
         if old_margin is not None and old_margin < -1e-9:
             raise ArithmeticError(('parent violates a retained initial principal',old_margin))
         best = None
         for exchange in range(3):
-            inputs = model(contacts,newton,scale,material,grad,inverse)
+            inputs = model(contacts,newton,scale,material,grad,inverse,full_mean)
             if inputs is None:
                 return best
             lp,jac,bank = inputs
@@ -183,6 +204,8 @@ def install(C, restore, pricing, physical_geometry, ceiling):
                          soft_rows=int(np.sum(~hard)))
                 if not np.any(d):
                     continue
+                if full_mean is not None:
+                    mean_module.stage_direction(C,contacts,c,d,retained,old,radius,exchange)
                 for exponent in range(8):
                     alpha = 2.**(-exponent)
                     cand = c+alpha*d
@@ -196,7 +219,8 @@ def install(C, restore, pricing, physical_geometry, ceiling):
                             mm['material_lower'] >= s.material_floor+s.material_headroom and
                             all(r['minimum_area']>1e-4 and r['normal_pose_max_debt']<=1e-8 for r in rows) and
                             (keep is None or keep>=0))
-                    accepted = bool(hard and paired and improves(old,new))
+                    accepted = bool(hard and paired and improves(old,new) and
+                                    (full_mean is None or new[1]<old[1]-max(1e-18,old[1]*1e-8)))
                     C.R.emit('actual-near-metric-discovery-trial',exchange=exchange,radius=radius,
                              alpha=alpha,old_branch=old,branch=new,paired_peaks=[r['peak'] for r in rows],
                              paired_budget=ceiling,all_physical_guards=bool(hard),material=mm['material_lower'],

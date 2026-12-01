@@ -28,6 +28,9 @@ def main():
     parser.add_argument('--green-column-pricing',action='store_true')
     parser.add_argument('--implicit-green',action='store_true')
     parser.add_argument('--near-metric-discovery',type=float,metavar='EPSILON')
+    parser.add_argument('--positive-branch-mean',action='store_true')
+    parser.add_argument('--positive-branch-probe',action='store_true')
+    parser.add_argument('--previous-retained-field',type=Path)
     parser.add_argument('--near-metric-fixture',action='store_true')
     parser.add_argument('--fixed-r453-shoulders',action='store_true')
     parser.add_argument('--discover-common-fixture',action='store_true')
@@ -46,6 +49,8 @@ def main():
     if options.release_initial_curvature and not options.discover_own_coorientation:
         raise ValueError('initial curvature release requires the actual own-initial branch observer')
     near = load('3f95_r262_near_metric_discovery') if options.near_metric_discovery is not None else None
+    if (options.positive_branch_mean or options.previous_retained_field is not None) and near is None:
+        raise ValueError('positive branch mean requires near-metric discovery')
     if options.near_metric_fixture and near is None:
         raise ValueError('the near-metric fixture requires an explicit common metric budget')
     if options.fixed_r453_shoulders and (discovery or options.basis_rotation_rate!=1. or '--normal-pose' not in rest):
@@ -78,7 +83,11 @@ def main():
         elif name=='3f95_root_full_feasibility_restoration' and column_pricing:
             if near:
                 C=runtime['contacts']
-                run_direction=near.install(C,value,column_pricing,runtime['physical_geometry'],options.near_metric_discovery)
+                run_direction=near.install(C,value,column_pricing,runtime['physical_geometry'],options.near_metric_discovery,
+                    load('3f95_r262_positive_branch_mean') if options.positive_branch_mean else None,
+                    options.previous_retained_field)
+                if options.positive_branch_probe:
+                    value.main=lambda installed:load('3f95_r262_positive_branch_mean').probe(installed,near)
                 if options.near_metric_fixture:
                     value.main=lambda C:near.fixture(C,run_direction,options.near_metric_discovery)
             else:
