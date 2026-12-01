@@ -43,3 +43,5 @@
 
 - [螺旋85新增与稳定短弦实际返回](notes/2026-11-30-r938-eighty-five-helical-updates-with-two-nonplanar-sections-and-integrated-short-chords.md)：原数百倍直接差与真实积分分清，真远球/度量仍坏，9件接此真父。
 - [圆形螺旋筒不能只靠轴相解开](results/R938-an-axial-phase-alone-cannot-unwind-the-circular-helical-cylinder.md)：任何轴相的定量η>1.6，限定类以外的中心/截面真实空间自由继续。
+
+- [固定圆弧度量的双环真实无反转](results/R935-no-reversal-in-the-two-tested-material-annuli-of-the-rounded-profile.md)：两极三细化层已测窗口未排f2ee，保留完整来源与有限模型范围。

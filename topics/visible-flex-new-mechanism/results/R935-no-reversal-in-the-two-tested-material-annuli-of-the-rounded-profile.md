@@ -1,0 +1,9 @@
+# R935. The two material annuli on the retained rounded profile gave no exclusion
+
+The public comparison completed on 2026-11-30 at 23:39:58 UTC, using the descriptor `f2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1`, relative metric tolerance $10^{-6}$ and reach lower bound $2/5$. The floating quadrature over 2,048 radial cells measured bridge length 5.540562561349292 and bridge area divided by $2\pi$ of 14.223192437272221. The greatest surveyed test ratios were 0.9969693510546732 for the inner pole and 0.7312863352537806 for the outer pole. A ratio above one would merit a directed reversal test. [Public run 46538497875, job 142270701277](https://github.com/Rogerhu12/math-research-public/actions/runs/46538497875/job/142270701277)
+
+The directed program examined the original radial cells, then four and sixteen subdivisions of every cell. At each level it enclosed windows at both poles, including the outer marked-disk distance allowance. None of the tested windows produced a positive lower endpoint for the required excess area. The comparison therefore leaves this fixed metric open. It provides neither an obstruction on untested windows nor evidence that an embedding exists.
+
+The reconstructed literal Fourier–Bernstein coefficients had SHA-256 `8eee7e11851cc1081ce9a619678a396805124fee504d8c09148b6cd7560def78`. The source encloses changes of up to $10^{-11}$ in each real and imaginary coefficient. The parent recorded its generating descriptor rather than this coefficient-array digest. These results concern the reconstructed finite model. The separate pre-interpolation meridian was outside this enclosure.
+
+The run charged 15,547,589,764 scientific nanoseconds. The artifact is 15434139742, 4,186 bytes, SHA-256 `f781bd00c7477bbd2c70fb35326a98ba27970a69685cd6bebba029e47636c919`. Source head `d5850cb31039f161a646f745f8534608fd3bf97a`.
