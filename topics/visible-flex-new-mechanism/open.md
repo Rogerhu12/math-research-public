@@ -130,6 +130,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938整转又真5](notes/2026-12-01-r938-five-changes-reduce-the-global-measured-metric-curvature-and-contact-peaks-of-the-translating-sphere.md)：官15512649451完整继承15图，再24图/5保/128试，新2636111744675ns；同观察三峰.787001/3.242141/3.023502→.784950/3.177498/3.001918。真两幅及D≤.600保；.758/.765曲率和有向球在近邻标签，接真实体切平面剪切，非仅再做同一材料normal field。
 
+- [H96真三阶功](results/R935-the-complete-cubic-ellipse-equation-on-the-returned-octic-parameter-rectangle.md)：u=s^{k+1}w的实际octic算子与三次功消极奇后全真区间积分；旋转权排一次椭圆差，C3=c0+c2q²。只有在真m3主根上适用；需真实0<−c0/c2<σ²有向盒才给两个连续简单椭圆支，尚不代第五零及全实体。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
