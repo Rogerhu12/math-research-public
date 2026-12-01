@@ -1,5 +1,7 @@
 # 结论索引
 
+- **七域完整导子单位与指定标记最高整层**：[R1766](results/R1766-seven-class-number-one-fields-effective-integral-j-exclusion-and-marked-depth.md)补d=2/7/11的完整Hecke导子（特别2处π⁵），非实平滑的真核点和与全部本原πʰ轨付原η的χ原始性，反射后同一标记最高整层仍恰最浅Tate分母。结合旧R21，p≡1mod12七类数一商域有相同精确结论；全层仅留(163,181)，整数j的该例外由已刊Zywina导子界消去。固定参考整j排除本属旧小导子覆盖，不作新意；非整s1、变化高类数域及四/六次变化扭均保留。
+
 - **四原CM表示的有效椭圆单位反射与最高全局标记层**：[R1765](results/R1765-original-four-CM-elliptic-unit-effective-reflection-and-exact-congruence-depth.md)对四固定A_d、p>37惰性、仅留(d,p)=(163,181)，在同一全球L构造真fα([c]P)/fα(P)单位。原CM四jet给U₂/U₃非零、完整V单位定位同构；两平滑与完整导子η的两半分布逐因子付Rubin9.8，先斩Cl(L)^χ，再经保(1)的Kummer虚单位斩原射影M的ad⁰类群商。给定全球F[p]≅A[p]即由Raynaud迫F在p真好SS；任意指定局部mark可整升，逐层全局伴随障碍全零。故同一mark的最高可升层恰s=min_{v_qj<0}v_p(−v_qj)。s∞时F只为A或−d扭，整数j非CM分支有效排除；非整Frey仍s=1，未排。增量为明确例外与全层双向结论，不重复1426旧充分大p结论，也不将四固定表示当全部E/Q。
 
 - **原两forced高角色的同参有理联合纤维限制**：[R1764](results/R1764-original-joint-rational-fibres-of-two-forced-CM-labels-via-Kronecker-moments.md)对原两forced高角色保同一t与同一b_p，首一逆多项式的完整系数来自固定CM Kronecker矩；四源及十二二商的次高G_(7p−1)也为单位。特征零两固定级数的格线原子给各自、乘积、比及对数导数的非有理性；逐固定Hankel子式跨p读取，证明任意两目标下同一Fp×中同时不命中两行的位置数一致趋无穷，共同几何纤维次数≤m−4−ω(1)，单行在每平方半陪集亦剔除ω(1)位置。预定有限低角色可同一t一起避开。只限制原联合纤维，不排一个给定t；成对非有理二商保未歧标架，未把几何根全当Fp根。
