@@ -340,3 +340,14 @@ finite_angle_ultra唯一全文核0cd464五源与原完整材料图/实际隐导/
 terminal_bvp_cont唯一全文核078e85全部7件、原Chart/historical_grid/read/两序历史/有向End/edges依赖并通过；根只最后cfg/WF及实际父回执核。正归一核商法二jet的两个mixed项、affine精确再现及End矩阵行列正确，protected首速B1=V/K与物理中点S5/R的两导匹配。四实际父各自保首速与free-broad-chord是真不同物理全域位置；初端与末端独立、同原固定g，不把旧局部patch边缘高曲率擦掉后冒原实体不变。
 
 原H102官15531051727/SHA c8d991cd…、新2041986052059ns/7,7,3,3与真head f576dad6根已亲读原log；另外coupled15524026075/1905811770919、original15508651380/817954852940、donor15482456797/613678669210原归档各自验证，不重算旧量。旧历史索引前缀、双腿native loads与每对两序均保留；双手性与另一真材弦的max同端有效，整D用有向包。六次时间位置/12次Gram的Bernstein仅有限独立material labels浮包，明确不计全材料严证。根核f7b8cfg、6e6aWF四独SHA与四科学源hash及两独pair jobs；仅新连续物理重建/实际更新，返回前不报改善或费用。
+
+
+## 2026-12-01 — B1正分片的真位置精确细化与多材料点二jet锁定
+
+<!-- reviewed-publication-key: r940b1-positive-partition-refinement-with-exact-locked-physical-jets -->
+
+根唯一全文核新增e515末节，原5f01全文前缀完全不变；旧407主体与reach增补已各自独核，不重审。非负partition的φ(1−ψ)+φψ逐点等于旧φ，当前控制复制使完整时间和六jet原样，所有凸包界仍真。ψ=L_p ell²/(h+ell²)、每锁|s−q|⁴阶消失，p的L=(1+1/(8n))^-2n≥exp(−1/4)，分母严格正；p值与dψ为0，使任torsion-free connection下Hessψ=2L d ell²/h。
+
+两独立有理切向covectors及其和的平方张成Sym²，三次分裂幸存父在p的值不变，独立XYZ子移动可设全部Cartesian Hessian；法向选取才对应保持p第一形而改真第二形，未偷换邻域固定g。其他锁的四阶零保证完整二jet不动，后续必须复制当前父。固定有限site/δ、共同h细化时v=O(h)，先前mask的有限乘积导O(h^-1/2)，故物理C¹改O(sqrt h)、控制凸包D只增O(h)；明说这些点条件不修整邻域。
+
+整数原质量m分成m−floor(mψ)/floor(mψ)，每分裂移动<1原单位；后续同非负Markov分裂不增加总变差，最终坐标range L的误差每次≤L/M，总误差用原base中心数+分裂次数。对应两手性/两个完整像同一有理评估；正分母允许原全对reach代数继续，实际新有限宽度与globally observed邻域仍必须验证。

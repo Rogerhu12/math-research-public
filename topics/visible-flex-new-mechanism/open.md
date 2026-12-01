@@ -96,6 +96,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H108整球正核重建](results/R935-affine-reproduction-and-positive-material-smoothing-of-the-four-returned-patched-octic-trajectories.md)：七源078e85以真H102 7/7/3/3全历史场起步，同旧8d119a…；正权整球逼近精确再现affine，双独立六次时域XYZ与保首速/放首速大形两支。旧真热点/两序/load完整回测，thin切向另开，端整D/两O3/独立弦和有限材全时谱另检。未将正核逼近当完整等距或厚度。
 
+- [B1正分片真细化](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：φ拆φ(1−ψ)/φψ并复制当前XYZ控制逐材全时精确保原实体，随后真实子控制独立。理性锁定mask在指定p值/切不变、任多别标全二jet不变，用3方向平方可改p的真二型。控变O(h)、C¹变O(√h)只属有限点，邻域坏曲率不可用h→0隐藏，完整球与邻标仍须实际验证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

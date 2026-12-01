@@ -520,3 +520,5 @@
 - R938 [完整初像伙伴图与Cubic实体联步五源](scripts/r938_fit_both_metric_and_unlabelled_image_after_eighteen_rejected_cubic_area_steps.py)：真0父、非退化像目标、同一端独立证。
 
 - R935 H108 [四实际八次轨迹的整球正核与双腿七件源](results/R935-affine-reproduction-and-positive-material-smoothing-of-the-four-returned-patched-octic-trajectories.md)：同固定g、真实历史热点和独立端复测。
+
+- R940B1 [正分片细化与真二jet锁定](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：原实体精确保留的自适应自由度及其有向误差。
