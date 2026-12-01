@@ -1,0 +1,13 @@
+{
+  "run_id": "46743470285",
+  "job": "held-polish-K96",
+  "source_sha": "d668f8874c7011b867d10476c495d52e560e0f06",
+  "hashes": {
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz": "b7f1884ca177018575570ee08f43e6164cb83da9189ebe0a1248516c7f90c8ff",
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json": "1a7664afdba0e923ddf104b24e0d29bde0ba97a2cfbdc8dd1a4e5c7bd39a893f",
+    "H150-input-states.json": "23bd9252b933c54e16e00fa03bdb5572397b505b7fead2fe744aa843f1496de3",
+    "held_K96_G4.json": "4a564e294a8d151c5bc89066dc7a0075aa5b0f2df6eb3a92719dbc3158637c56",
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz": "4ed6d1cdc3007345c3b3a373ceabbf251389094d04dc37e862608bbb3d26700b"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}

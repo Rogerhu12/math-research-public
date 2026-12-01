@@ -1,0 +1,16 @@
+{
+  "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz": {
+    "run": 46720253136,
+    "artifact": 15538386624,
+    "archive_sha256": "39860511516c97eb2b417e5a8b0a82e2e177ae46968d3e0e6fbd7972b2a60d07",
+    "member": "q151-output/held-ultrafine/heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz",
+    "state_sha256": "d172753fd14dd280304e22a0c2b63b406d89e3adf612550994413a1dc9e909c8"
+  },
+  "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz": {
+    "run": 46720253136,
+    "artifact": 15538386624,
+    "archive_sha256": "39860511516c97eb2b417e5a8b0a82e2e177ae46968d3e0e6fbd7972b2a60d07",
+    "member": "q151-output/held-ultrafine/heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+    "state_sha256": "3a8ee5060346a0b5a27be44debf70e0da707787519b8280750e0df7ea0ea1e12"
+  }
+}
