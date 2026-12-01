@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 92d8c555f545add3fb4f48d88751f84ecf4ec9aa
+          ref: 2aa45aff85b81074ab486fe627026d31ef71cd33
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -42,11 +42,11 @@ jobs:
           cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
           "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science"/3f95_r262_corotating_*.py
-          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_6c751_frozen_gram.py" "$RUNNER_TEMP/science/3f95_r262_6c751_frozen_gram_run.py"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_6c751_frozen_gram.py" "$RUNNER_TEMP/science/3f95_r262_6c751_frozen_gram_run.py" "$RUNNER_TEMP/science/3f95_r262_fixed_waist_gram.py" "$RUNNER_TEMP/science/3f95_r262_fixed_waist_gram_fixture.py" "$RUNNER_TEMP/science/3f95_r262_r447_replay_platform.py"
           lscpu | awk '/Model name|Vendor ID/'
           node --version
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_d2_complete_run.py" "$RUNNER_TEMP/science/3f95_root_registered_family_spacetime.py" "$RUNNER_TEMP/science/3f95_root_complete_coorientation_contacts.py" "$RUNNER_TEMP/science/3f95_root_complete_spacetime_banded_normal.py" "$RUNNER_TEMP/science/3f95_root_d2_prefix_complete_family.py" "$RUNNER_TEMP/science/3f95_root_material_opposite_chord_witness.py"
-      - name: Compare the actual nonzero field and certify all six material charts and phases
+      - name: Check two distinct nonzero tensors against the original frozen metric and bound all material rows
         shell: bash
         run: |
           set -euo pipefail
