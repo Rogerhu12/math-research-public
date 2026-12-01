@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 69bce937b6d1eb523fef50c67b87e124be1e9c56
+          ref: 0049441e9b43403d23b4c568d8e0fa5a363e1c59
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -40,7 +40,7 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_finite_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_meshes.py"
           node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_positions.cjs"
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_run.py"
-      - name: Check R445 integer facets and solve the cooriented physical graph on its literal finite field
+      - name: Restore true eight-step graph and certify its continuum metric and normal tube
         shell: bash
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
