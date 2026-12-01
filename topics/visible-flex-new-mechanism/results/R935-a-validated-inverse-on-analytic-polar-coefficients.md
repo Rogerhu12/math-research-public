@@ -61,3 +61,26 @@ The last term is the center evaluation. For smaller columns use the actual compl
 
 These are estimates in the analytic coefficient norm. The previously measured signed $H^1$ gaps retain their original meaning. This calculation neither remeasures their Sturm counts nor treats them as bounds in a different norm.
 
+## 3. The compatible fifth work from the coefficient enclosures
+
+For the two axes take the same auxiliary threefold first velocity and $P=\operatorname{diag}(\sigma+q,\sigma-q,1)$. Auxiliary second-order fields $W$ depend linearly on $P$, and auxiliary third-order fields $U$ depend quadratically on $P$ when the same linear inverses are used. Use the augmented inverse with $W_k(0)=0$ for the normalized resonant radial coefficient in the third field. At the compatible root this is a valid representative. Changing that third field by a first bending $V(J(w))$ amounts through fourth degree to the load substitution $u=tw+t^3J(w)$ in the all-phase family, including the induced fourth coefficient $D_{J(w)}U_2(w)$. Through fifth degree this substitution leaves the leading degree-five compatibility class unchanged, since all lower metric coefficients vanish identically in the load. A change by an infinitesimal rigid field is removed by a formal rigid motion. This identifies the normalization of the work here without transferring a fitted derivative gauge estimate.
+
+For a purely algebraic extension to other $q$ use the fixed circular surface, never the inverse of $P$. Let $v_0=dV$, $v_1=dW$, $v_2=dU$, and let $\mathcal R_X(D)$ be the pointwise rotation least-squares inverse on $X$, using its induced metric. If $\ell^i=g_X^{ij}X_j$ and $n$ is either normal, then
+$$
+ \mathcal R_X(D)=(I-nn^\top/2)\sum_i\ell^i\times D_i .
+$$
+This follows from the positive normal equation with matrix $I+nn^\top$. Compute the first three auxiliary rotation coefficients by
+$$
+ Y_j=\mathcal R_X\left((j+1)v_j-
+       \sum_{m=0}^{j-1}Y_m\times(Pv_{j-m-1})\right),\qquad j=0,1,2 .
+$$
+At the compatible parameters $LY/\det L$ is the physical rotation. For each of the two symmetric tensors $M$ in the [Darboux reduction](R935-the-fifth-compatibility-work-from-spatial-fields-through-order-three.md), take its auxiliary component products with $P$ inserted between the derivatives. Define $C_{i,0}=\ell^j M_{ij}$ and
+$$
+ C_{i,j}=-\sum_{a=1}^2\ell^a\sum_{m=0}^{j-1}C_{i,m}\cdot(Pv_{j-m-1,a}),\qquad j=1,2 .
+$$
+Here the spatial coordinate index is $a$ and the time-coefficient index is $j$. This one-form belongs at every order to the unperturbed tangent plane and is dual to $dX+t P dV+t^2P dW$ through the required order when tested against that perturbed tangent frame. The physical stress contraction is independent of the chosen dual extension off the actual tangent plane because the derivative of the rotation is tangential modulo the required power. Thus the same Stokes formula gives the reduced work. For angular averages and radial integrals divided by two the common $k=3$ multiplier is $-9/4$. This also follows by multiplying $-9/16$ by two for each normalization.
+
+Every expression above is polynomial in $q$. The part with $M=dW^\top P\,dW$ has coefficient degree three in $P$ before taking one further rotation or one-form order. The part with $M=dV^\top P\,dW+dW^\top P\,dV$ has degree two before two further orders. The extended scalar therefore has degree at most four. Forcing the augmented resonant inverse away from compatibility defines this particular polynomial extension. Its values at off-curve parameters do not assert solvability of the third metric equation there. Exact Lagrange interpolation at five rational nodes gives the value at the compatible positive interval and at its negative. The negative changes the two elliptical axes by a right angle, corresponding to a threefold first phase $3\pi/2$, the opposite representative of $\pi/2$ with the same self-pairing. Same strictly signed true intervals at the two axes control every first phase by the [three-weight identity](R935-all-first-phases-of-the-threefold-fifth-order-compatibility-work.md).
+
+In the coefficient calculation, the fields and the entire one-forms are obtained from smooth ambient Cartesian data and the globally defined smooth least-squares map $\mathcal R_X$, also off the compatible curve. Taking their exterior derivative and angular average yields the scalar density relative to $dz\,dp$, which equals the round material area density up to orientation. This density is smooth through each pole. An apparent negative even power $S^{-m}$ in its zero harmonic can therefore be removed exactly $m$ times by Section 1. Its integral against $dz/2$ uses $\int_{-1}^1 T_{2j}\,dz/2=1/(1-4j^2)$, with odd coefficients integrating to zero.
+

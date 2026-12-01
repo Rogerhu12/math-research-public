@@ -414,3 +414,5 @@
 - R940B [§6 逆钟、横切向及全三Gram残差界](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：任三维处方T、零γ系统、真实位置充分误差。
 
 - R935 [解析极点可除和可验证系数逆](results/R935-a-validated-inverse-on-analytic-polar-coefficients.md)：真实局部张量、Chebyshev尾及共振中心规范。
+
+- R935 [同一真相容曲线上的有向第五功](results/R935-a-validated-inverse-on-analytic-polar-coefficients.md)：解析W2/W3、四次离曲延拓和真两轴区间。
