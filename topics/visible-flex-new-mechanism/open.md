@@ -142,6 +142,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H106新双模输入与真两腿](scripts/r935_select_an_exact_simultaneous_third_and_thirteenth_meridian_and_its_mixed_cubic_ray.py)：八源c2048c以真H99/六新odd归档起步，真二维收缩和12偶响应之后测混合四次；未证双零时仅保存实际二进制有限场，不授真模。新binary中体仅一次冻结g，两独立完整Cartesian端和S5+固定R拼接给同一C²时间位置；每端自己的整D、两O3及独立末径像差另真包。尚无新实际返回。
 
+- [Cubic移动弦真18试0](notes/2026-12-01-r938-eighteen-proposed-changes-of-the-moving-chord-and-area-corrected-cubic-surface.md)：46723323889/15530134736，新2030460217484ns、3访18试0接受。原q2333cbd3/outer2fb3709f/gain.0098及两严幅完全未变，η1.031957/κτ1.775766/球1.857572仍失败。全时谱cover只覆盖指定有限材料且未计roundoff。后继从此实际档读18原拒因、将双向整像弦图接真位置大形，不重放旧试。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

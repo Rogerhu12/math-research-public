@@ -257,3 +257,12 @@ Markov n²及Cr=r(r+1)/(r−1)^3给归一u(0)=1的小区u≥1/2，重得d(1−d�
 根全文读b5888d与eb41b6，并对Chart/jd/unary、read/anchor、FourierBody/true_diameter/squared_lower实际依赖逐项核。新径因子先严格正；Cheb/Fourier全材球盘二jet同一字段，自由Legendre×球谐和三W分量皆双端独立；同一二进制系数的有理径向包、整初D、归一有向Davenport两奇偶、真实末弦−整初D给独立全像下。训练采样D只用于提案，held以全初D向上取.1D重测自己的κ/球；参数全保存，新旧费用分开。根指出二腿必须空间R对齐后，最终56f2ace只补实际F(s,n)=Y0(1−S5(2s),n)和R Y1(S5(2s−1),Rn)，R=diag(−1,−1,1)，双方中点同X(n)、两时间jet为0；cfg21a91只改同entry SHA。
 
 WF211fea固定真H99 46708516823/15520706023/SHA84457…/302911723755ns与独立odd真15523974636/15605683690ns；source sha256绑定当前H106 Plan0e990与实际H105 weighted711。select保存真实静态/有限系数/费用档，shape只恢复同run正确档，失败也保已完成字段；双零未证不得称成功。八件仅新科学输入，无先验实际改进、有限完整等距、reach或两幅达标结论。
+
+
+## 2026-12-01 — Cubic9移动弦与隐面积的18真试0接受
+
+<!-- reviewed-publication-key: r938-eighteen-actual-moving-chord-and-implicit-area-trials-with-zero-retained-positions -->
+
+根全文核0fd9fe30，并亲读run46723323889/job142914363935的R938_IMPLICIT_PULLBACK_FINAL及官方档。head e8d56ea80b960d412964d840bcd5a23817a9d010，19:45:01 success；官15530134736/686263B/SHA2563623eba39a8c7bea977520f3d56b606f34eb07a9f1b290ef5fa9e85e4107295a。实际3visits、18trials、0retained、新2030460217484ns，旧9/60/12的2010404932544ns独记。q2333cbd36b1e0ae9c837514c0e16020001cf429698337c1c45794fd50abcd2ad与outer2fb3709f8ba8d1697d9639a4b2f8551d7303357888c926a36dc33d4a3f54a5a4实际均不变。
+
+真两面积比.875577293518/.879956504158；η1.031956979386@1、κ*.097 1.775766120814@几何.969/物理.973313568975、球1.857571562073@.797953059514、minλ.314072617643。两有限label全时包[.3140664349625522,2.0321731113029675]/[.3140664349625522,2.030019239656131]无未决时间cell，但roundoff_to_native_observers_included=false且非全材料。因实体未动，整初D、真实两O3材>.3D及独立像>.0121的原分数证真实保留；根逐字比对输出三exact bounds与note。全部18逐次拒因在官state/history，stdout只总数，后继真实求形顺便原样读回，不捏造各分类或重算旧候选。全g/厚仍开。
