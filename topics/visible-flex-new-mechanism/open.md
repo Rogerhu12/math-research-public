@@ -151,6 +151,8 @@ H40实际双环比较在已测的两极窗口/三细化层均未给反转；固�
 
 [正曲率帽的真相对框界](results/R938-positive-curvature-cap-control-from-the-normal-tube-and-the-relative-material-frame.md)已成：exactg+全reach以双积分控一个共同帽刚姿的非刚余量；h≠g版本用U平方根/连接差/实际两形算子，同样只需完整二jet。两帽的相对刚姿仍自由；仅在真圆patch可用<2/125界，有限C0近g不授此帽值。
 
+[H43错位平行盘完整母](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)另开真实非旋转初g：全reach>.509、D0<5.06、δmat>1.54、δE>0已证；六源以5非零opening种/672全时XYZ列直接求完整同g，原零种仅测。旧H41/f2ee状态保留，单方位短路无反转不授全路。首实际返回继续接，不把完整几何母算作完成。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
