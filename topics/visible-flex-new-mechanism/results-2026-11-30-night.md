@@ -366,3 +366,5 @@
 - [R935有符号能量逆与新静态均值三次积分](results/R935-a-computable-signed-meridian-inverse-and-the-centered-cubic-on-the-selected-ellipse.md)：两非零谱端的有向计零、去核逆范数与随z误差中心积分的完整证明；实际数值待真实公开返回。
 
 - R938 cubic 已付初始化及完整端矩阵：[真实记录](notes/2026-12-01-r938-the-cubic-endpoint-comparison-and-its-first-derivative-call.md)；修复恢复原付费表，尚无新实际迭代结论。
+
+- R935 [真实轴向六次消元及中体必要厚度](results/R935-the-eighth-degree-selection-equation-on-the-elliptic-cubic-curve.md)：新完整证明；有限八次与一般相位的限制保留。
