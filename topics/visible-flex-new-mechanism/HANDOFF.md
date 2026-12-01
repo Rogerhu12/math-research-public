@@ -21,21 +21,19 @@
 
 D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反射、固定真实标签、沿像滑动计入。须δmat≥.3D、单独未标记整像δE>0、全时reach≥.1D；达标继续.5D及三个最大比例。旧H/diamH/δhold已删除，旧宏值不能改名δmat。有限样本不是连续上界，幅扣位置误差；时间/输入失败不停止。
 
-## R935：新的完整固定度量输入
+## R935：三个真实后态与新的完整输入
 
-旧f2ee/八丘/鞍面各完整q、费用和未解范围沿[原基线](open-baselines-and-retained-obstructions-before-the-threefold-input-20261201.md)及各note保留。旧解析/有限仿射外带排除不涵盖一般C²时间路径；两个同cd1b鞍面分支只过材门，完整g/reach失败，不重跑。
+旧f2ee/八丘/鞍面/H56–H58的完整q、费用和限定障碍沿[原基线](open-baselines-and-retained-obstructions-before-the-threefold-input-20261201.md)及[后续原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)保留，不重跑、不混g。旧解析/有限仿射或三阶Taylor障碍不授一般C²时间族。
 
-H56/H57原a295、H58静态b883ce5a全部真实父/q/费用与未过条件保[原基线](open-baselines-and-retained-obstructions-before-the-threefold-input-20261201.md)及各实返note；不重算、不混g。
+[H59真根](computations/r935-the-true-twofold-ground-isolation-and-whole-quartic-reach-actual-20261201.md)严格隔离b*且b*−b#>0，整个参数初D2/reach≥.201、m4可逆。[H61真三次](computations/r935-a-nonzero-cubic-stress-at-the-exact-twofold-root-and-two-measured-spatial-continuations-actual-20261201.md)指定首速cos三次严格负；两实4/11及全部原费保note，H63已承真末。
 
-[H59真连续根](computations/r935-the-true-twofold-ground-isolation-and-whole-quartic-reach-actual-20261201.md) run46580293290/档15454436986/8125883758ns；24严格符号隔离b*且b*−b#>0，全参数初reach≥.201/D2，m4可逆。宏幅及全g/reach仍开。
+[H62三重](computations/r935-the-actual-threefold-quartic-and-a-whole-midpoint-reach-of-three-tenths-20261201.md)原g e122d484…、b#0x1.31778073e918ep-2，中体D2/reach≥.30，真5与39914301427ns保原note，不授非圆首端和全族。
 
-[H60真双腿](computations/r935-the-unprojected-quartic-correction-and-two-measured-conjugate-continuations-actual-20261201.md)未投影W2后真+5/−13，全q/费及失败范围保原note；H61已接其真实末。
+[H63两真新宽](computations/r935-two-selected-meridian-widths-and-their-actual-fixed-metric-spatial-returns-20261201.md)两者ℓ1.08，新g74adb7…/063747…；m2实4/16、m3实5，完整中体reach≥.13/.15 Dmid，各非圆初/全时仍失败。所有真父数组和费用原样恢复。
 
-[H62真实三重](computations/r935-the-actual-threefold-quartic-and-a-whole-midpoint-reach-of-three-tenths-20261201.md) run46582505188/档15456035464/39914301427ns，新g e122d484…、b#0x1.31778073e918ep-2。整个旋转中体D2/reach≥.30；非圆首端全D上2.275810，真5更新后严格材比.190809、η.316191/κτ1.011286/球−.0006713，未成。与精确b3分列；接此真实5和m2各自真父探静态宽度/全空间，不借中体初reach给整个双腿。
+[H64真实全宽与角](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) run46587227926，真b*纯水平系数0、截距<0<斜率，768胞唯一正宽根且中体按自身D厚度失败；25未分号胞不削弱全局唯一。另真实三支0/2/1新形、1/0/1角，独η.139114/.233631/.180834，严格材比.224314/.285943/.247613，真D半径曲率与球仍坏。三官档与72470287274/240201027352/101510074413ns全保note。
 
-[H61真实两job](computations/r935-a-nonzero-cubic-stress-at-the-exact-twofold-root-and-two-measured-spatial-continuations-actual-20261201.md) run46583000896，768胞证真b*指定首速三次cos负，只限三阶Taylor类。实际a295双父再4/11，全q与两费14723675489/100287741505ns保原note；H63已接全部真实末。
-
-[H63真实两宽三支](computations/r935-two-selected-meridian-widths-and-their-actual-fixed-metric-spatial-returns-20261201.md) run46584931066，m2/m3各选ℓ1.08固定新74adb7…/063747…；中体reach≥.13/.15倍其真D。两支+4/−16、另+5；η.139825/.273659/.192352，严格材比.172978/.238260/.211847、曲率与负球未过。两官档15456472218/15455934858、新128429319568/43957056940ns全保，H64七件b5a2d75f接此真末续角/XYZ；精确正反标给显式Y,H与g差ℓ⁴dH²，纯水平c_-严格0，真b*全宽符号另证，H66六件ee3872e6同真三父直接做全非线性Y,H/保二次去重/全XYZ，正clock全时包；真根位置包D/两手，数值隐导误差另列，仍无全时g/厚度资格。
+H66六件ee3872e6接H63三真父：全极非线性Y,H、真g差ℓ⁴dH²加binary兼容余项；保原W2去重/全XYZ与正clock全时包，真端D/两手另证，数值隐导误差不能用标量root残差替代。
 
 ## R940B：两个原支分别续算
 

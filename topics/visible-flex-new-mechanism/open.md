@@ -50,6 +50,8 @@ B1三空间端架三件3e543e83：接稳定真1官档15453543988与大形0接受
 
 [Large material rotations on the complete B sphere and the best single labelled chord](results/R940B11-large-material-rotations-of-the-complete-sphere-and-the-best-single-labelled-chord.md)：B11完整材料球atlas逐肩/盘接口两jet及双极可逆已证；任SO3材料旋动的最佳单弦下界恰等于同p·q两体弦长范围差之半，有限星座必须同一个真实旋转、双方O3共同配准。材料拉回改变g，像/reach单独不变；实际XYZ修正后全g/球重测，不称大标记移动已解完整任务。
 
+[H64真实全宽与三实后态](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) run46587227926/main ddb1e6999fe15012eff830af1f06197699cfd0cd；真根job142435944082/06:02:56/72470287274ns，档15457497568/40857B/f80bfeb7038875fdcb208e63699c7dcca91b6eb05d1d0dc00edced8eadc6f6ca。c_-=0、c0<0<c2，768胞唯一ℓ²根严格正包；中体自身D的曲率厚度失败，但任非圆初D0推论须另做面积。物理m2job142435944178/06:05:36/240201027352ns，档15458265696/103521B/0dec85eb4e4119123f3ea92a4b95773f343a5701848df45aba70fbf2b50a5987；m3job142435943689/06:03:18/101510074413ns，档15457696258/47317B/89c6a31ae8d75fb52cb28b482f704dad48c1e0950d57ad2cc976332f2e09a3db。三实际全D上2.054354/2.003379/2.036062，directed材.224314/.285943/.247613，η.139114/.233631/.180834及曲率/球未过。仅负支样本材>.3；按真后态继续。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
