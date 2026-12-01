@@ -15,19 +15,22 @@ const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
 const mul=(v,t)=>v.map(x=>x*t);
 const sub=(a,b)=>a.map((x,i)=>x-b[i]);
 const cross=(u,v)=>u.map((_,i)=>u[(i+1)%3]*v[(i+2)%3]-u[(i+2)%3]*v[(i+1)%3]);
-function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative,previous=null,rieszLength=0) {
+function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative,previous=null,rieszLength=0,angleRange=null,normalPasses=0) {
+ const [begin,endAngle]=angleRange??[0,NU];
+ if(![begin,endAngle].every(Number.isInteger)||begin<0||begin>=endAngle||endAngle>NU||
+    (angleRange&&STEPS!==0))throw Error('angular block must be a valid observation range');
  const rows=[],targ=[],angular=[];
  const ancestors=previous?(Array.isArray(previous)?previous:[previous]):[];
- for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,az=[];
+ for(let k=begin;k<endAngle;k++){const u=2*Math.PI*(k+ANG)/NU,az=[];
    for(let ax=0;ax<3;ax++)for(let m=(ax===1?1:0);m<=M;m++){const c=Math.cos(m*u),s=Math.sin(m*u),v=ax===1?s:c,du=ax===1?m*c:-m*s;az.push([ax,v,du,-m*m*v]);}
-   angular.push(az);
+   angular[k]=az;
  }
  
 for(const [j,n,end] of [[3,NX,1],[4,Math.ceil(NX/4),1],[5,NX,.5564285714285715]]){
  for(let i=0;i<=n;i++){
  const t=end*i/n,g=target(j,t),o={j,t,g,q:0,dt:end/n,N:[],X:[]},a=F.fieldAt(field,j,j===5&&i===n?t-Number.EPSILON:t);
  if(i===0&&rows.length)o.q=rows.at(-1).q;else if(rows.length){const mid=target(j,t-end/(2*n));o.q=rows.at(-1).q+end/n/6*(Math.sqrt(rows.at(-1).g[0])+4*Math.sqrt(mid[0])+Math.sqrt(g[0]));}
- for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,x=Gr.jets(si.six(a,j,t,u,0,false),j,t,.024,.54,.55,1.196),[P,Vt,U,At,Bt,C]=x;const v=mul(Vt,1/Math.sqrt(g[0])),b=mul(Bt,1/Math.sqrt(g[0])),E=dot(v,v),Fv=dot(v,U),G=dot(U,U),L=Math.sqrt(E),Lu=dot(v,b)/L;o.N.push([E,Fv,G,L,Lu]);
+ for(let k=begin;k<endAngle;k++){const u=2*Math.PI*(k+ANG)/NU,x=Gr.jets(si.six(a,j,t,u,0,false),j,t,.024,.54,.55,1.196),[P,Vt,U,At,Bt,C]=x;const v=mul(Vt,1/Math.sqrt(g[0])),b=mul(Bt,1/Math.sqrt(g[0])),E=dot(v,v),Fv=dot(v,U),G=dot(U,U),L=Math.sqrt(E),Lu=dot(v,b)/L;o.N.push([E,Fv,G,L,Lu]);
  const ww=Math.sqrt(g[0]);if(typeof o.wt==='undefined'){if(analyticDerivative){if(j===3)o.wt=-rings.ring(-1,1-t,-1,false).wv;else if(j===5){const vs=Math.max(t,1e-9);o.wt=metric.metric(vs,...metric.inletShooting(1400,vs)).wv;}else {const rr=1+.12*t,x=Math.max(0,(rr-1.02)/.1),pa=1.12**4,C=pa*1.12/3,D=3*pa,A=3*8*.8*pa/1.12,p3=10*C-.4*D+.005*A,p4=-15*C+.7*D-.01*A,p5=6*C-.3*D+.005*A,Cp=x*x*(3*p3+x*(4*p4+5*x*p5))/.1,Cpp=x*(6*p3+x*(12*p4+20*x*p5))/.01;o.wt=.12**2*Cp*Cpp/(320000*Math.sqrt(1+Cp*Cp/320000));}} else {let h=5e-6,t0=Math.max(0,t-h),t1=Math.min(end,t+h);o.wt=(Math.sqrt(target(j,t1)[0])-Math.sqrt(target(j,t0)[0]))/(t1-t0);}}
  o.X.push([P,v,U,sub(mul(At,1/(ww*ww)),mul(v,o.wt/(ww*ww))),b,C].flat());}
  rows.push(o);if(i!==0||!targ.length)targ.push(o);
@@ -40,9 +43,9 @@ const mapper=mark.mark(13,6,controls.c,controls.Q);
 const nr=R-3,nc=3*M+2,ncoef=nr*nc,Kern=exchange,sites=[],base=[];
 function spl(x) {const t=Math.abs(x);if(t<=1)return[2/3-t*t+t**3/2,-2*x+1.5*x*t,-2+3*t];if(t<2)return[(2-t)**3/6,-Math.sign(x)*(2-t)**2/2,2-t];return [0,0,0];}
 for(const r of rows){const br=[];for(let i=0;i<nr;i++){const [b,bs,bss]=spl(R*r.q/Q-(i+2));if(b||bs||bss)br.push([i,b,bs*R/Q,bss*(R/Q)**2]);}
- for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,x=r.q/Q,phi=mapper.evaluate(x,u),d=phi[0],a=phi[1],XX=d[1],XY=d[2]*Q,YX=a[1]/Q,YY=a[2],den=XX*YY-YX*XY,f=fOf(d[0]*Q),iv=[YY/den,-XY/(den*f),-YX/den,XX/(den*f)];
+ for(let k=begin;k<endAngle;k++){const u=2*Math.PI*(k+ANG)/NU,x=r.q/Q,phi=mapper.evaluate(x,u),d=phi[0],a=phi[1],XX=d[1],XY=d[2]*Q,YX=a[1]/Q,YY=a[2],den=XX*YY-YX*XY,f=fOf(d[0]*Q),iv=[YY/den,-XY/(den*f),-YX/den,XX/(den*f)];
  const az=angular[k];
- const S={j:r.j,t:r.t,q:r.q,u,iv,br,az};sites.push(S);let value=r.X[k];for(const p of ancestors){const old=positionSix(r.q,u,Q,p.radial_spans,p.angular_order,p.coefficients).flat();value=value.map((x,i)=>x+old[i]);}base.push(value);}}
+ const S={j:r.j,t:r.t,q:r.q,u,iv,br,az};sites.push(S);let value=r.X[k-begin];for(const p of ancestors){const old=positionSix(r.q,u,Q,p.radial_spans,p.angular_order,p.coefficients).flat();value=value.map((x,i)=>x+old[i]);}base.push(value);}}
 function delta(c){return sites.map(s=>{const x=new Float64Array(18);for(let [i,b,h,g] of s.br)for(let z=0;z<nc;z++){const a=c[i*nc+z];if(a===0)continue;const [n,ca,cp,cpp]=s.az[z];x[n]+=a*b*ca;x[3+n]+=a*h*ca;x[6+n]+=a*b*cp;x[9+n]+=a*g*ca;x[12+n]+=a*h*cp;x[15+n]+=a*b*cpp;}return x;});}
 function ev(X,D,al,cuts,Kcap=1/.3833){let G=0,K=0,Dm=0,flat=-1e50,at=[],gcomp=[0,0,0],bins=new Map();
  for(let i=0;i<X.length;i++){const s=sites[i],xt=X[i],y=D?xt.map((v,j)=>v+al*D[i][j]):xt;
@@ -71,7 +74,7 @@ function makeCuts(old){let rows=[];for(let type of ['G','K','D','B']){const cand
  const offset=type==='G'?val:old.G+fac*(val-(type==='K'?(faceMargin?2.6055:1/.3833):type==='D'?3.833:(faceMargin?-.008:-1e-6)));rows.push({kind:type==='B'?'K':type,b:offset,J});}}
  return rows;}
 const brief=({G,K,D,flat,at,gcomp})=>({G,K,D,flat,at,gcomp});
-let c=existing??Array(ncoef).fill(0),co=delta(c),X=base.map((v,i)=>v.map((z,k)=>z+co[i][k])),old=ev(X,null,0,true),hist=[brief(old)];
+let c=existing??Array(ncoef).fill(0),co=delta(c),X=base.map((v,i)=>v.map((z,k)=>z+co[i][k])),old=ev(X,null,0,STEPS>0),hist=[brief(old)];
 
  // Invert [(1+y)I + x(-D2)] squared with coefficients extended by zero outside
  // the clamped slots. The symbol is (1+y+4x sin²(omega/2))². The resulting
@@ -102,8 +105,32 @@ let c=existing??Array(ncoef).fill(0),co=delta(c),X=base.map((v,i)=>v.map((z,k)=>
 
 for(let it=0;it<STEPS;it++){let cuts=makeCuts(old),best=null;
  const inv=row=>row.map((v,k)=>{const j=k%nc,m=j<=M?j:j<2*M+1?j-M:j-(2*M+1);return v/(1+.015*m**4);});
- for(let trust of [.035,.12,.3]){const st=Kern.direction(cuts,rieszLength>0?smoothRow:inv,trust),d=delta(st);for(let a of [1,.5,.25,.1,.04,.015]){const n=ev(X,d,a,false);if(n.G<old.G&&n.K<(faceMargin?2.6065:1/.3833)&&n.D<3.833&&n.flat<(faceMargin?-.003:0)&&(!best||n.G<best.n.G))best={n,a,st,d,trust};}}
- if(!best)break;const {n,a,st,d,trust}=best;c=c.map((v,i)=>v+a*st[i]);X=X.map((v,i)=>v.map((z,k)=>z+a*d[i][k]));old=ev(X,null,0,true);hist.push({...brief(old),a,trust});}
+ const solveRows=rieszLength>0?smoothRow:inv,normalTrials=[];
+ function offer(st,trust,source){
+   const d=delta(st),trace=source?{...source,trust,line:[]}:null;
+   for(const a of (source?[1,.5,.25,.1,.04,.015,.005,.0015]:[1,.5,.25,.1,.04,.015])){
+     const n=ev(X,d,a,false);
+     if(trace)trace.line.push([a,n.G,n.K,n.D,n.flat]);
+     if(n.G<old.G&&n.K<(faceMargin?2.6065:1/.3833)&&n.D<3.833&&n.flat<(faceMargin?-.003:0)&&(!best||n.G<best.n.G))
+       best={n,a,st,d,trust,source};
+   }
+   if(trace)normalTrials.push(trace);
+ }
+ if(normalPasses){
+   const normal=require('./3f95_short_waist_d2_meridian_normal_proposal.cjs').solve(
+     sites,X,nc,ncoef,old.G,normalPasses);
+   offer(normal.step,0,{proposal:'normal',iterations:normal.iterations,residual:normal.residual});
+   for(const gain of [.5,1]){
+     const seed=normal.step.map(v=>gain*v);
+     const priced=cuts.map(q=>{let b=q.b;for(let i=0;i<ncoef;i++)b+=seed[i]*q.J[i];return {...q,b};});
+     const trust=.12,green=Kern.direction(priced,solveRows,trust);
+     offer(seed.map((v,i)=>v+green[i]),trust,{proposal:'normal-and-signed-Rayleigh',gain,iterations:normal.iterations,residual:normal.residual});
+   }
+ }
+ for(const trust of [.035,.12,.3])offer(Kern.direction(cuts,solveRows,trust),trust,null);
+ if(!best){if(normalTrials.length)hist.at(-1).stopped_normal_trials=normalTrials;break;}
+ const {n,a,st,d,trust,source}=best;c=c.map((v,i)=>v+a*st[i]);X=X.map((v,i)=>v.map((z,k)=>z+a*d[i][k]));old=ev(X,null,0,true);
+ hist.push({...brief(old),a,trust,...(source?{source}:{}),...(normalTrials.length?{normal_trials:normalTrials}:{})});}
 return {hist,c,Q};
 
 }

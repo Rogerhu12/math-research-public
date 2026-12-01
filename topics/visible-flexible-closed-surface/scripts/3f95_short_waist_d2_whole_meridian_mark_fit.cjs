@@ -47,17 +47,28 @@ function fOf(q){if(q<=0)return targ[0].g[1];if(q>=Q)return targ.at(-1).g[1];let 
  
 const nr=R-3,nc=2*M+1,ncoef=nr*nc,sites=[];
 function bs(x){const t=Math.abs(x),v=2-t;return t<1?[2/3-t*t+.5*t**3,-2*x+1.5*x*t]:t<2?[v**3/6,-Math.sign(x)*.5*v*v]:[0,0];}
-for(const r of rows){const b=[];for(let i=0;i<nr;i++){let [B,H]=bs(R*r.q/Q-(i+2));if(B||H)b.push([i,B,H*R/Q]);}
- for(let k=0;k<NU;k++){let ids=[],v=[],w=[],der=[];const u=2*Math.PI*(k+ANG)/NU,f=r.g[1],fq=r.g[2]/Math.sqrt(r.g[0]);
- for(let [i,B,H] of b)for(let m=0;m<=M;m++){const co=Math.cos(m*u),si=Math.sin(m*u);
- ids.push(i*nc+m);der.push([2*H*co,-m*B*si/f,2*fq*B*co/f]);v.push([B*co,H*co,-m*B*si]);w.push([0,0]);
- if(m){ids.push(i*nc+M+m);der.push([0,f*H*si,2*m*B*co]);v.push([0,0,0]);w.push([H*si,m*B*co]);}}
- sites.push({j:r.j,t:r.t,q:r.q,u,f,ids,der,v,w,metric:r.N[k].slice(0,3)});}}
+const angles=Array.from({length:NU},(_,k)=>{
+ const u=2*Math.PI*(k+ANG)/NU;
+ return {u,values:Array.from({length:M+1},(_,m)=>[Math.cos(m*u),Math.sin(m*u)])};
+});
+for(const r of rows){
+ const radial=[];
+ for(let i=0;i<nr;i++){const [B,H]=bs(R*r.q/Q-(i+2));if(B||H)radial.push([i,B,H*R/Q]);}
+ for(let k=0;k<NU;k++)sites.push({j:r.j,t:r.t,q:r.q,u:angles[k].u,f:r.g[1],
+   radial,angular:angles[k].values,metric:r.N[k]});
+}
+function stencil(s,visit){
+ for(const [i,B,H] of s.radial)for(let m=0;m<=M;m++){
+   const [co,si]=s.angular[m];
+   visit(i*nc+m,B*co,H*co,-m*B*si,0,0);
+   if(m)visit(i*nc+M+m,0,0,0,H*si,m*B*co);
+ }
+}
 function evaluate(c){const mx=[0,0,0],terms=[];let jd=1,peak;
  for(const s of sites){let disp=0,xx=1,xy=0,yx=0,yy=1;
- for(let a=0;a<s.ids.length;a++){let h=c[s.ids[a]],v=s.v[a],w=s.w[a];disp+=h*v[0];xx+=h*v[1];xy+=h*v[2];yx+=h*w[0];yy+=h*w[1];}let det=xx*yy-xy*yx,Fg=fOf(s.q+disp),[e,b,g]=s.metric,A=(yy*yy*e-2*yy*yx*b+yx*yx*g)/(det*det)-1,
+ stencil(s,(i,v0,v1,v2,w0,w1)=>{const h=c[i];disp+=h*v0;xx+=h*v1;xy+=h*v2;yx+=h*w0;yy+=h*w1;});let det=xx*yy-xy*yx,Fg=fOf(s.q+disp),[e,b,g]=s.metric,A=(yy*yy*e-2*yy*yx*b+yx*yx*g)/(det*det)-1,
  B=(-xy*yy*e+(xx*yy+xy*yx)*b-xx*yx*g)/(det*det*Fg),C=(xy*xy*e-2*xx*xy*b+xx*xx*g)/(det*det*Fg*Fg)-1,op=.5*(Math.abs(A+C)+Math.hypot(A-C,2*B)),gt=[e-xx*xx-Fg*Fg*yx*yx,(b-xx*xy-Fg*Fg*yx*yy)/s.f,(g-xy*xy-Fg*Fg*yy*yy)/(s.f*s.f)];
- terms.push([op,gt,A,B,C,xx,xy,yx,yy,Fg,disp]);mx[s.j-3]=Math.max(mx[s.j-3],op);if(!peak||op>peak[0])peak=[op,s.j,s.t,s.u,A,B,C];jd=Math.min(jd,det);}
+ if(STEPS)terms.push([op,gt,A,B,C,xx,xy,yx,yy,Fg,disp]);mx[s.j-3]=Math.max(mx[s.j-3],op);if(!peak||op>peak[0])peak=[op,s.j,s.t,s.u,A,B,C];jd=Math.min(jd,det);}
  return {mx,peak,jd,terms};}
 const K=exchange;
 function hot(c,prev){
@@ -68,7 +79,7 @@ function hot(c,prev){
  bins.set(cell,{b:nu,p,sign,lv,a,b0:b,det,f,disp,xx,xy,yx,yy});}}
  let cuts=[...bins.values()].sort((a,b)=>b.b-a.b).slice(0,160);
  for(let z of cuts){const s=sites[z.p],a=z.a,b=z.b0/z.f,x=(z.yy*a-z.xy*b)/z.det,y=(-z.yx*a+z.xx*b)/z.det,h=1e-6,fq=(fOf(s.q+z.disp+h)-fOf(s.q+z.disp-h))/(2*h);
- z.J=new Float64Array(ncoef);z.kind='G';for(let i=0;i<s.ids.length;i++){let v=s.v[i],w=s.w[i];z.J[s.ids[i]]=-2*z.sign*z.lv*(a*(v[1]*x+v[2]*y)+z.f*z.f*b*(w[0]*x+w[1]*y)+z.f*fq*b*b*v[0]);}}
+ z.J=new Float64Array(ncoef);z.kind='G';stencil(s,(i,v0,v1,v2,w0,w1)=>{z.J[i]=-2*z.sign*z.lv*(a*(v1*x+v2*y)+z.f*z.f*b*(w0*x+w1*y)+z.f*fq*b*b*v0);});}
  const d=cuts[0];cuts.push({...d,kind:'D'});return cuts;}
 let c=existing??Array(ncoef).fill(0),old=evaluate(c);const record=r=>({mx:r.mx,peak:r.peak,jd:r.jd});let hist=[record(old)];
 const inv=row=>row.map((x,i)=>{let k=i%nc,m=k>M?k-M:k;return x/(1+.01*m**4)});for(let it=0;it<STEPS;it++){const cuts=hot(c,old);let best;
