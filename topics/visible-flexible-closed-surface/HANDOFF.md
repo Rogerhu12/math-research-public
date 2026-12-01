@@ -46,7 +46,7 @@ projective run46567697350@b4a062a1：真实新g31aa/物理e8be2d02，756夹具�
 
 根04:52按公1093ae4b4ede461bbf03f7dbf3d72c2e4e20a155/私d341fec2074b4180720122815792905a2015786a，只读新增公§17/私§16：环境/API失败退避同时继续，未完成不停；题无变。新root门3fff6fcd，agents新门均过。
 
-最新规则核对：2026-12-01 05:10 UTC，公开完整直接解runner实际公pull/rebase 3766b762bb03445e314b8c1fa86a0ddb8028d9ad；私成功pull f0803feefb378a57577845e5925fd11aee72273d。三README无差异，本题QUEUE仍本会话进行中；run46580867011。
+最新规则核对：2026-12-01 05:10 UTC，公开完整直接解runner实际公pull/rebase 839a71cb1fc5f8c1383f170faec8da3e7ae76b2c；私成功pull f0803feefb378a57577845e5925fd11aee72273d。三README无差异，本题QUEUE仍本会话进行中；run46580867011。
 
 已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤06:00 UTC；每次立即只读差异照新规、读HEAD入H。非FF普通pull --rebase循环推成，绝不force。root/agents独有index，PAT仅临时CLI，新agent根§16。
 
