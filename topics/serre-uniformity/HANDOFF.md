@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：d99de9d6b281146fedf7c672519cbad99aa44a79**（2026-12-01 00:14:15 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本ddb7674d0bb617289815b5e86ab535cf925f483c /23:52:06，run46540352667/job142277094352；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：a6af2343a541429f04a4d271819e52067239b902**（2026-12-01 00:31:20 UTC；非快进后立即实际pull --rebase，较13531e59的两README及本题差异均空，重放头7af7a069）。原本地副本已恢复；前次Actions为ddb7674…/23:52:06，回执保原文。
 
-执行环境：原生自20:32不可用，23:50复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108760835字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
+执行环境：00:24原生恢复；首次pull写index遇磁盘不足，已保留原未提交工作于stash edb85c55，再安全恢复索引并重拉成功。R1591正文及三条旧结果修订与API发布版核对，差异仅主分支新增状态/后续R1592链接，未重复提交。现回CLI真实pull/push，至少每小时读两README差异并记头；API仅原故障备用。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-integral-lifting-and-radical-fields.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-physical-period-realization.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -44,9 +44,11 @@ R1607/09–12原good窗唯一线、低Up核N_w、完整坏槽/∞六维壳、母
 
 ### O4：实际两投影、全共链及整格
 
-[R1622](results/R1622-original-global-cusp-reference-and-first-p-Hecke-polynomial-quotient.md)完整整weight p+3 cusp格恰Cent(W̃_poly)，三CM z²和∞次数全付。原K⁰=G/R、Kact=GR使bare +ν与外−2ν合为−ν；真ΔG属于W_poly。ν由全部AS主部与实际Tate −q_p(a)唯一恢复。负regular商c(ΔG)由同尖含返回相位的a_(pN)/p整差读取，并代入R1560实际κ_pol；whole V/V_M、meromorphic主部及R1608全总行仍保，末非包含未付。
+[R1630](results/R1630-original-physical-meromorphic-cusp-realization-and-complete-fixed-P-Fourier-row.md)同一物理Θ=H·Centν_ord把整个P/p²实现为weight 2p+2的全局亚纯cusp：CM全纯，SS仅p倍简单极，真实Hecke/同尖相位及12p检测全付。完整log的Q_P与全部原Abel Q_j满足同源Fourier行(17–18)，j_j在Λ上、𝔧_j在P上。实际极映射为单位乘T(s)，像与全纯cusp交恰p倍像；原Q_P有真非零极。固定ε/γ校准给u♭∈1+pA^ev及z♭−z∈pI；未借ambient R/p，whole even M上的末非包含仍开。
 
-[R1611](results/R1611-original-height-two-isogeny-Artin-Schreier-and-pure-double-pole-detection.md)原真实首p同源系数给全局f的AS差与完整Hecke交换子；physical GM对H_(p²)的p²整除给W₂(DT)=−JT/2+(ℓ_H−e_H)A/2。实际Honda双极为单位乘T(s)，全A根检测整个V，故普通c_ord:V→Rbar/V亦单射，任何regular/whole V_M改动不能抵消。θ完整相位保留；尚未付原fixed-P总收缩到这些PP对偶的有源比较，I/pI末非包含仍开。
+R1622同一整Cent cusp参考、实际−ν交换子、原a_(pN)/p负商和κ_pol均保原文，未替完整fixed-P行。
+
+[R1611](results/R1611-original-height-two-isogeny-Artin-Schreier-and-pure-double-pole-detection.md)原真实首p同源系数给全局f的AS差与完整Hecke交换子；physical GM对H_(p²)的p²整除给W₂(DT)=−JT/2+(ℓ_H−e_H)A/2。实际Honda双极为单位乘T(s)，全A根检测整个V，故普通c_ord:V→Rbar/V亦单射，任何regular/whole V_M改动不能抵消。θ完整相位保留；R1630已付原完整行与Abel列的同源实现；真实V_M上的极对偶限制及I/pI末非包含仍开。
 
 R1608原全Čech、两CM接口、cusp及整trace先全计再化½/⅙；R1595/97/1602真实analytic/static及δC、全高Γ、old/top与FP首p尺度都保逐字前态。R1622付实际ordinary负商来源，不能删原总配对或V/V_M；R1423/R1438仍仅pureβ/单Q。
 
@@ -58,4 +60,4 @@ O2/O3所有good-mask、原CM/同源尺度、低forcing及Euler/Bernoulli/调节�
 
 ## 接续
 
-O1沿R1621完整P3尾及R1624真实两尖/P2残差(6)，继续证明同一全H⁻³偏置的指定失配；R1612/1609及母范数零支不删。global沿R1611普通单射和R1622整cusp参考，继续原完整收缩/Hecke轨与PP对偶的有源比较；R1608总式及whole V_M/I的高Γ、actual偏置、全部CM/接口/inactive不删。O2沿R1620单β_F零的实际η及R1628整塔区别，继续原全Selmer对偶行和同Z根式域，保各伴随类真实扭字符；不以奇异类存在或稀疏界排空。所有原p进零保留。Actions真实pull23:52:06，已读回执及两README空差异。原本地恢复即合并；O0–O6全OPEN持续。
+O1沿R1629完整前缀/P2原函数和两支全P3及R1624实际残差继续指定失配，不删母范数零支。global沿R1630的同源全周期/Abel对象，继续在真实M^sat及I/pI上核极对偶限制，不把whole检测或非零极当末非包含。O2沿R1620单β_F零的η及R1628三整塔，继续原自对偶行和同Z根式域，保各伴随扭字符；不以新扭类替原V。全部原p进零保留。原生实际pull00:31:20，两README差异空；O0–O6全OPEN持续。

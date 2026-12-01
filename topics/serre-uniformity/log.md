@@ -106,3 +106,17 @@
 - 两端真极阶、∞界与全r有理原函数逐项独核；与R1519截短Miller的高差、内部双极留数和反序符号均付，明确不混用R1621同名U。
 - 真实r†仅保P2。半域增长全部约束、原P2完整Saalschütz权及P3两组各g行核明；中央/附加端及范数Frobenius未删。
 - 未由单权单位或局部反射给指定不相容；继续同一偏置、母约束和真实两端联立。全文纸证，无数学程序。
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1630 原物理亚纯cusp与完整fixed-P同源Fourier行
+
+- Θ=H·Centν_ord在同一fine曲线全局，weight 2p+2，三个CM good frame消极、内部SS仅p倍简单极、各cusp消失。平坦Hasse横截面与p/(x+pa)=p/x模p²核清；全体形式不套全纯Sturm。
+- 同一真Hecke核、奇返回相位、素数幂中心递推与原12p检测逐式核对。R1233固定ε及原Bol比给共同校准u♭≡1 modp，所有z♭−z直接属于pI。
+- R1219余切/极化及R1224原归一log付Q_P的全部Fourier系数=R1608完整总行；每个原Abel c_j用同图。修正定义域为𝔧_j=j_j∘ι⁻¹，e_phys∈X=Λ^(−)。实际像的全纯交恰p倍像，原Q_P真有非零SS极；whole检测不代指定M^sat上的非包含。
+- 原生00:24恢复，先stash保留R1591旧工作；首次pull末尾index磁盘写失败如实保留。安全重建索引后再次实际git pull --rebase成功，00:26:16读到42803a20e6eb3f09c2f371631db6cae5039cf11e；相对61f4be89，两README及本题差异全空，blob仍99c5ad8d/6b1ae6cb。旧R1591与已发布正文相同，主分支仅多状态/R1592后链；三旧结果补注完全相同，不重交。stash edb85c55保留。改回原生CLI推送及每小时实际pull。
+- global作者、O2局部及标定复核、主代理全篇独立审；未运行数学程序或重跑探针，O0–O6全OPEN。
+
+- R1630首推遇远端前进，立即git pull --rebase成功；00:28:54读到远端0c35370d2ead6c925fc1e046fd56a48f40d605f7，重放头6c15f5257843b4b6b3ae63c90b63be3a8c46080e，两README及本题相对42803a20差异仍空。更新H后续推，不force。
+
+- 第二次push非快进亦立即pull --rebase，00:30:00远端13531e599fbbf29a97658523ad9f683a7eec6e84、重放7f6d0546；两README及本题相对0c35370d差异均空，H已同步。
+
+- 连续非快进恢复：2026-12-01 00:31:20 UTC实际pull --rebase至远端a6af2343a541429f04a4d271819e52067239b902，重放7af7a069409bd6b7662d2dab6328797fbc72f184；相对13531e599fbbf29a97658523ad9f683a7eec6e84两README及本题差异均空，按原规更新H并立即再推，不force。

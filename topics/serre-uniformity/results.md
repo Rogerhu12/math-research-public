@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **整个原P的物理亚纯cusp实现与完整周期/Abel同源Fourier行**：[R1630](results/R1630-original-physical-meromorphic-cusp-realization-and-complete-fixed-P-Fourier-row.md)同一物理Θ=H·Centν_ord把整个P/p²实现为weight 2p+2的全局亚纯cusp：CM全纯，SS仅p倍简单极，真实Hecke/同尖相位及12p检测全付。完整log的Q_P与全部原Abel Q_j满足同源Fourier行(17–18)，j_j在Λ上、𝔧_j在P上。实际极映射为单位乘T(s)，像与全纯cusp交恰p倍像；原Q_P有真非零极。固定ε/γ校准给u♭∈1+pA^ev及z♭−z∈pI；未借ambient R/p，whole even M上的末非包含仍开。
+
 - **完整P2原函数与半次数两支全标记方程**：[R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)原P2恰为完整r微分的唯一两端有理原函数E，给与截短Miller的全部高差；r†只保P2，不假保前缀/P3。t=4B(1−B)半域保全增长窗；P2全部权λ_j/λ₀=(-a)_j(-2a)_j/(3g)_j²逐项为单位。完整P3为各g行两支，中央t=1、附加B=1、x^(p+1)和外Frob全保；未据权单位判指定和非零。
 
 - **原η在三个实际整Tate系数塔的准确提升深度**：[R1628](results/R1628-original-class-lifting-depth-in-three-integral-Tate-towers.md)同一η在三个已固定标记的整系数塔中最深可升层：原F_*为∞，CM A_*为j*=min_(ℓ∈B)v_p(ℓ+1)，对侧F_*^(−d)在原全部nonsplit ηℓ零时为j*，否则恰1。原tame cocycle两行与v_p(6pmℓ)=1全保；中央Sah/Chebotarev及全位Poitou–Tate付局部充分性。深nonsplit支给固定w_c的p²检测，浅支仍读真实R。仅全H¹可升，不限定新增分歧或Selmer；j*未假1。

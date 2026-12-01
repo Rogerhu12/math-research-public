@@ -43,9 +43,11 @@ R1607/09–12原good窗唯一线、低Up核N_w、完整坏槽/∞六维壳、母
 
 ### O4：实际两投影、全共链及整格
 
+[R1630](results/R1630-original-physical-meromorphic-cusp-realization-and-complete-fixed-P-Fourier-row.md)同一物理Θ=H·Centν_ord把整个P/p²实现为weight 2p+2的全局亚纯cusp：CM全纯，SS仅p倍简单极，真实Hecke/同尖相位及12p检测全付。完整log的Q_P与全部原Abel Q_j满足同源Fourier行(17–18)，j_j在Λ上、𝔧_j在P上。实际极映射为单位乘T(s)，像与全纯cusp交恰p倍像；原Q_P有真非零极。固定ε/γ校准给u♭∈1+pA^ev及z♭−z∈pI；未借ambient R/p，whole even M上的末非包含仍开。
+
 [R1622](results/R1622-original-global-cusp-reference-and-first-p-Hecke-polynomial-quotient.md)完整整weight p+3 cusp格恰Cent(W̃_poly)，三CM z²和∞次数全付。原K⁰=G/R、Kact=GR使bare +ν与外−2ν合为−ν；真ΔG属于W_poly。ν由全部AS主部与实际Tate −q_p(a)唯一恢复。负regular商c(ΔG)由同尖含返回相位的a_(pN)/p整差读取，并代入R1560实际κ_pol；whole V/V_M、meromorphic主部及R1608全总行仍保，末非包含未付。
 
-[R1611](results/R1611-original-height-two-isogeny-Artin-Schreier-and-pure-double-pole-detection.md)原真实首p同源系数给全局f的AS差与完整Hecke交换子；physical GM对H_(p²)的p²整除给W₂(DT)=−JT/2+(ℓ_H−e_H)A/2。实际Honda双极为单位乘T(s)，全A根检测整个V，故普通c_ord:V→Rbar/V亦单射，任何regular/whole V_M改动不能抵消。θ完整相位保留；尚未付原fixed-P总收缩到这些PP对偶的有源比较，I/pI末非包含仍开。
+[R1611](results/R1611-original-height-two-isogeny-Artin-Schreier-and-pure-double-pole-detection.md)原真实首p同源系数给全局f的AS差与完整Hecke交换子；physical GM对H_(p²)的p²整除给W₂(DT)=−JT/2+(ℓ_H−e_H)A/2。实际Honda双极为单位乘T(s)，全A根检测整个V，故普通c_ord:V→Rbar/V亦单射，任何regular/whole V_M改动不能抵消。θ完整相位保留；R1630已付原完整行与Abel列的同源实现；真实V_M上的极对偶限制及I/pI末非包含仍开。
 
 R1608原全Čech、两CM接口、cusp及整trace先全计再化½/⅙；R1595/97/1602真实analytic/static及δC、全高Γ、old/top与FP首p尺度都保逐字前态。R1622付实际ordinary负商来源，不能删原总配对或V/V_M；R1423/R1438仍仅pureβ/单Q。
 
