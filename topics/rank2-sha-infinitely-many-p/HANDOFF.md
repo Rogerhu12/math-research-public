@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-20:35终端恢复，首次clone又遇重置；随后/dev/shm/rank2-native-20261201-2042以blob:none/depth1/cone+sparse-index成功部分克隆两库，20:38:13/20:38:34真实pull并核四README/QUEUE。发表282前public又真pull20:43:52及20:48:49；private出现fetch-pack invalid index-pack，清除本次113604129B临时包后重试，20:51执行端再不可用，未取得此次commit/push回执。最后成功读点如下。恢复后先检查旧publish进程和工作树，避免重复写；继续真实pull重试。API四README未变且QUEUE正确；API不计pull。21:31复核46708577809仍12未完，46688370893全部13完成；当前只知下界12，准备重查全账户，未启动CI；21:00下界24及19:56全账户42保旧档。旧全记录已保归档。
+执行端20:51再次中断；21:38尝试private pull仍无环境，未得新pull回执，21:37四README API未变。API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库和旧publish进程，再rebase/push，防重复282；private曾index-pack失败且未得该次commit/push回执。21:33:58全账户15库×5状态、12run全jobs未完37，计数竞态已重读12/12消除，未启动CI。此前clone/pull/清本次临包的完整记录均逐字归档。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-global-original-ss-residual-and-mellin-order-upper-bounds-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-inert-whole-four-slot-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原SS残余维数和真Mellin零阶的全局上界](results/R1082-global-upper-bounds-for-the-original-supersingular-residual-selmer-dimension-and-arithmetic-mellin-order.md)：d_p≤p/2+O_E(p/logp)、e_p≤p²+O_E(p²/logp)。原有理分点导数整数抽全部辅助SS半阶乘内容；接225/294真usual determinant及Taylor界。非严格p/2界、非C2非零；仍攻常数/无穷门。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原C全四槽真点化](results/R1082-the-full-four-slot-group-on-the-original-fixed-inert-circle-capitulates-over-regular-fields.md)：真Q4与旧t逐阶D(s)条件、保低盒的三次惯性交换，实际点gap4/7；末槽差由原L中已定义的两好斜率finite-difference q修正，291后q成真点。有限regular合成杀S_C[z4]，未得同域nonorthogonal dual norm。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
