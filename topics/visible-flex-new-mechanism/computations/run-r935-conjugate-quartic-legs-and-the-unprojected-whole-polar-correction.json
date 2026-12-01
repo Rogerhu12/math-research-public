@@ -1,0 +1,122 @@
+{
+  "identity": "R935-H60-forward-and-conjugate-quartic-legs-from-the-actual-two-H57-trajectories",
+  "parent_run": 46576938227,
+  "parent_job": 142401660071,
+  "parent_artifact": 15453346469,
+  "parent_sha256": "188ca88ec0c86d66bcaee1a532ffd0e5d9996a921ee2f6c20c706aa73828850a",
+  "fixed_metric": "a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1",
+  "distinct_particular_resolution": [
+    30,
+    211,
+    289
+  ],
+  "polar_degree": 70,
+  "grids": [
+    [
+      14,
+      32,
+      0.213
+    ],
+    [
+      18,
+      38,
+      0.691
+    ],
+    [
+      33,
+      68,
+      0.447
+    ]
+  ],
+  "turns": [
+    0.125,
+    0.1875,
+    0.25,
+    0.3125,
+    0.375,
+    0.5
+  ],
+  "meridian_load_fractions": [
+    0.32,
+    0.5,
+    0.68,
+    0.84,
+    1
+  ],
+  "phase_finalists": 1,
+  "spatial_finalists": 4,
+  "selection_loads": [
+    0,
+    0.46,
+    0.79,
+    1
+  ],
+  "train_loads": [
+    0,
+    0.26,
+    0.57,
+    0.82,
+    1
+  ],
+  "held_loads": [
+    0,
+    0.076,
+    0.177,
+    0.309,
+    0.416,
+    0.519,
+    0.626,
+    0.739,
+    0.863,
+    0.938,
+    1
+  ],
+  "cuts": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "goal_fraction": 0.3,
+  "macro_margin": 0.002,
+  "steps": 13,
+  "radials": [
+    3,
+    5,
+    7
+  ],
+  "angles": [
+    4,
+    5,
+    8
+  ],
+  "active": 18,
+  "peak_weight": 0.68,
+  "curvature_weight": 5,
+  "ball_weight": 6,
+  "ball_margin": 0.00009,
+  "knee": 0.95,
+  "amplitude_weight": 10,
+  "ridge": 0.013,
+  "trust": 0.21,
+  "step_sizes": [
+    1,
+    0.6,
+    0.31,
+    0.15,
+    0.065
+  ],
+  "rounds": 19,
+  "cover_budget": 900,
+  "diameter_cells": [
+    20,
+    48
+  ],
+  "seconds": 2180,
+  "reserve": 120
+}

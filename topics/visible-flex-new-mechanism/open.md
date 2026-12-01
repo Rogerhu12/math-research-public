@@ -63,6 +63,8 @@ H57实返run46576938227/job142401660071/main25b55f3f9e6fe23a88cd9d465ccbf3b0624f
 
 H59原WF的pip单行含 `--only-binary=:all: mpmath` 被YAML解析为映射，run46579228907无工作job，未入科学。仅把该命令用 `run: >-` 同义块表达（WF b89e6e4c55dabd649c19f2acfe601c7a11afd6c5），原全部参数/求根源/证书日程不变；直接执行未做过的原科学任务。
 
+H60[双共轭腿与未投影全极W2](results/R935-two-conjugate-legs-of-a-quartic-bending-and-its-unprojected-polar-correction.md)，八件a2f7a8f1d2991bf284d2b382b91dca7af7ede4be直接收真实H57官档15453346469，两支各12独立保。A→X→QαA∘R−α由两S5钟在X真C²接，第二腿度量为同旋转g的等距拉回、reach同像；幅比较两真A端，D必须取初A，X的2不用。显式ζ全极W2/70阶H0真原函数从同一个全位置得两jet，三标量×XYZ九自由列免degree8投影；高30/211/289分离解是新付计算，原b#/A校准不重跑。每trial真实网D及其导参与κ/双序±球，最终每支有理全A直径盒、双方Davenport及新τ=.1D上包的独网实测；有限网D只是下界，最后D证不冒全时球证。根核完整证明、finite_angle全读8源及旧依赖互核一致，所有真实结果继续等原run。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -29,13 +29,15 @@ f2ee原66+1及H47真20、旧八丘全部原态/费/未解保open及对应notes�
 
 [H53/H54鞍面](results/R935-twenty-five-finite-saddle-corrections-after-the-fifteen-step-spin.md) 同cd1b g，初reach>.60/D<5.63；原15+新25，run46572670074/档15450948795/新84982009697ns，独η5.504246/κτ1.095146，材比.302573及像初导过，g/reach仍失败。ruled24另支，全部状态/右逆证明及费保open，不重做。
 
-[H55真8载荷](results/R935-eight-material-loads-chosen-from-the-initial-saddle-velocity-spectrum.md) run46574235136/档15452267296/113626435663ns，同cd1b独立初速度支，38修正；真两O3材比.30012过，初两标δE区间跨0。全轨独η4.302097/κτ7.758420/球−.172826/弦债.811715，0完整资格。四有限低谱不证精确核，原40-spin不同支，所有真前态保留。
+[H55真8](results/R935-eight-material-loads-chosen-from-the-initial-saddle-velocity-spectrum.md) run46574235136/档15452267296/113626435663ns，38修正独支，材比.30012过、δE未定；独η4.302097/κτ7.758420，0整门，保原全态。
 
 [H56四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b#=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2/reach≥.201严格过，b#与精确b*分列；两符号53/59步及各7载荷保note，末g/reach均失败。[H57真两支各12](computations/r935-two-full-time-polynomial-continuations-of-the-measured-quartic-actual-20261201.md) run46576938227/档15453346469/69456866156ns，原a295 g。独+η.444449/κτ1.17097/材.24897D；−η.518717/κτ1.14191/材.26371D，均负球。二阶有限拟合残差约1.14，非精确cubic障碍证明；全极显式W2直接入新场以免degree8投影，宏幅仍开。
 
-H58八件b388e1ed在36个静态正Bernstein U中真实算m2根、带符号m4解与cubic；只在同谱支/正gap内选，三解析层辨别。选定后冻结四真binary控制及g，重证初.201球并续两全时XYZ支；旧b#/A只读和作warm数，不继承旧g资格。所有失败选择/费用逐次保存；[二阶自由度与cubic](results/R935-which-second-order-fields-can-change-the-twofold-cubic-obstruction.md)已证明。尚无宏幅完整族。
+H58八件b388e1ed真实三层静态m2/m4/cubic选正Bernstein U后冻结四控制及新g、另证全初球，接全XYZ两支；全部失败选择和费用保存。[二阶选择](results/R935-which-second-order-fields-can-change-the-twofold-cubic-obstruction.md)，宏幅仍开。
 
-H59五件54d4140c（WF单行YAML冒号改块b89e6e4c，原零科学）独立用有理正多项式/极点Robin修复/全区间Bernstein隔离唯一连续b*，不复跑H56。已证零点横截唯一；若真区间落[2/11,1/4]，偶m4可逆，极盘解析局部解+全域逆给真正光滑W2；全初.201另在真b*区间重证。它是精确新g*的二阶弯曲，不是有限宏幅等距族。
+H59五件54d4140c/WF修b89e6e4c有理隔离唯一横截b*，若在[2/11,1/4]则偶m4可逆、完整W2存在，全初球在真参数区间另证；不复跑旧b#，不授有限宏幅族。
+
+H60八件a2f7a8f1接H57两真12支，整极W2直接九列与双腿角共轭；初改真A，逐候选用其有限D，末有全空间D上包/两手性/更保守半径独读。同a295 g及两独立费用，全部全时g/reach/宏幅仍开。[双腿与整极式](results/R935-two-conjugate-legs-of-a-quartic-bending-and-its-unprojected-polar-correction.md)。
 
 ## R940B：两个原支分别续算
 
