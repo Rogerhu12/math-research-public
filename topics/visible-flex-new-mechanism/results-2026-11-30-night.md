@@ -360,3 +360,5 @@
 - [R935真实新椭圆与三个分别延续](results/R935-actual-selection-of-a-horizontal-ellipse-and-three-spatial-continuations.md)：σ=.732、新g5937b32…，独立五阶未抵消，真4/5/2仍未满足全标准；原档及原账完整保留。
 
 - [R940B空间正密度§5](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：四矩严格不变的有限光滑代数方向，覆盖秩变；连续与PL实际逆钟导数分别给全式，另两Gram/厚度仍需同实体满足。
+
+- [R938真接触窗的正整像距离](results/R938-a-positive-image-distance-from-thick-shells-throughout-the-attained-three-change-contact.md)：原严格伙伴推出整个窗与所有reach≥.060壳的一致正单向距离；完整紧性及有理有限位置判式，ε未量化。
