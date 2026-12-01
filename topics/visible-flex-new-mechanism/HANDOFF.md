@@ -41,7 +41,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [B1真双帽及后继](notes/2026-12-01-r940b-the-two-cap-packets-on-the-returned-second-trajectory.md) 46592585446/15460307187/307746783734ns，真3探索0接受、η5.656521/κτ1.253083/球+.080728/材.281726×sampleD。e54833四件恢复完整XYZ与稳定父分列：全S²非交换材料剪切/真逆+同步物理XYZ，两网原接触和新图接触并读，末17时/122角及全O3。首非零四标体积导有向核含所有真实XYZ，仍需原source数学归一/嵌入；不借浮体积矩。
 
 
-[B0真实源与整材弯曲](notes/2026-12-01-r940b-large-material-rotations-and-whole-space-motions-on-the-first-trajectory.md) 原46586296460/15459006910/1710905442748ns，0空间0材料；大种[25,0,1]幅.309942×sampleD但η33.499，稳定材.008410。五件e175459c直接恢复全部q/centers：二维全球u、真圆弯/轴spin及完整六迹，真实端弦解析sinc；再按实际Gram/曲率/双球峰修XYZ三宽Hermite。稳定与大种分列，端点锁只锁位置。mesh/winding初D仍条件于独立全reach及节点误差，未授新资格。
+[B0整材弯实返](notes/2026-12-01-r940b-the-returned-whole-surface-bends-on-the-first-large-trajectory.md) 46596933758/15461992088/279382922981ns，0新空间0图；稳定η.050542/κτ.989179/材.008139×sampleD，大父−1/0修幅.309942但η33.499/κτ11.686/球1.050116。6074点闭mesh winding1，D≤10.381714仅条件于独立初reach≥1/真点误≤.001及内法球身份；未授整资格。全q/八新案及两真父留档，新多轴/多材坐标继续。
 
 ## R940C：固定显式g与全XYZ后继
 
