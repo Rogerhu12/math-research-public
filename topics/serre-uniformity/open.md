@@ -1,22 +1,24 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1785](results/R1785-original-hexagonal-Honda-exit-artin-schreier-monomial-and-minimal-companions.md)对六角bad r=1,2构造原有限字符ε及两好CM权h₊=1+r(p+1)/3、h₋=(3−r)(p+1)/3−1，共同精确N*。真Honda Y^q−Y=cπ^−b经sharp+唯一Hensel识同标记范数域AS单项；留数直接杀另一AH槽，包括r1较浅槽，含p未歧次数用Witt范数/迹满降回。故s>M必有负权同N*非CM同余，M<ν再有正权；允许p|g_D/指数三，实际反射、CM唯一性和局部格全付。两同余皆存在的支仍保留。
+
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
-[R1784](results/R1784-original-inert-Hecke-uniformizer-and-even-ramified-non-CM-orbit.md)在1783实际非零首退及vp(η_h^∅)=1下，原最小Hecke环由任一真vp(a_ℓ₀(F))=M的惰迹T_ℓ₀生成。二次扭给T=Zp[X]/(X P(X²))、P(X²) Eisenstein；除原CM型恰一非CM p进轨，系数域全歧偶次数，a_ℓ₀(g)为均匀元。原F所有好惰迹首位与该g逐项同一比例，估值为1或≥3；分裂迹差≥2。长度一为独立条件，s=M/vpη>1不外推。
+R1784在1783原z及独立vpη=1下，真惰T_ℓ₀生成原环Zp[X]/(XP(X²))，P(X²) Eisenstein；唯一另非CM轨全歧偶次数，a_ℓ₀(g)均匀元。全部原F好惰迹首位同一比例，估值1或≥3，分裂差≥2；s=M/vpη>1不外推。
 
-[R1783](results/R1783-original-bad-Gaussian-Honda-exit-and-two-minimal-non-CM-companions.md)对Gaussian D=pD₀的原最高mark，允许p|g_D。两好CM权h₋=(p−1)/2、h₊=(p+3)/2与原W同剩余标记；真Honda跳b=(p−1)h₋及CEGM两AH深度锁首退于负权有限线，ν>M才兼入正线。DFG空Σ最小变形给s>M必有原N(A_D₀)、权h₋+1的另一非CM新型同余；ν>M再迫正权同余。原惯性含2、精确导子/格/反射全保；不假定这些同余不存在。
+R1783 Gaussian D=pD₀允许p|g_D，真Honda与CEGM锁原首退于负h₋有限线，ν>M兼正h₊。DFG空Σ给s>M必有原N(A_D₀)、权h₋+1的非CM同余，ν>M另有正权；原2处导子/格/反射全保，不假同余不存在。
 
 R1782原三倍精度给阶p^t严格类，t=min(2M,s−M)，primitive伴随长度vp(g_D)。整j各p^{2n}同除g_D；v1仅留M=s/s−1，t=v>0才全群循环，bad-p/s=M不套。全部原格/周期/局部因子及联合界见完整正文与前态。
 
 R1780原E₂整商/完美对偶及真尖差−96/−384付两Abel首层单射；Γ±系数张满、函数域各单位。共同根在I_s内迫真乘法rank≤d₊,s；全G★/共同δ给modp²的U₊y_s−U₋x_s及双Smith/Bockstein条件。非恒等不排指定根，正p补/其它活跃因子同δ保全文。
 
-R1781原自扭半和在整新型商给阶p^{2n}类；ARS/全Rankin及原CM周期给好惰vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，全部平方同除g_D E_D。2/3补因子与Manin/同源p单位已付；p|D不套。R1782再以primitive群消全部E_D，原次数等式仍保全文。
+R1781好惰原模次数vp(deg)=vp(g_D)+Σvp(q−εK(q))及平方同除g_DE_D保全文；全部小素/Manin/同源单位已付，bad-p不套ARS，1782再消E_D。
 
 R1778真p^{2n} Baer/Cartan差和类数一给整j分裂迹两倍同余，含p|Dg_D；原三新型同N，复合惰奇槽全保，Sturm给p^{2n}≤4√B及R²∏(1+1/q)≫p^{4n}。排R=pR₀、R₀≤p^{1−η}的大p支，全部平方整除真隔离c_A；大R/非整j仍开。
 
 R1777真整E₂核补齐全部2^v u Fourier槽，保d(r)/χ₂/ζ₆及p倍真零；两单位三角恢复给全C±及J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀))。companion首p并入原分子，whole仍I内/p再加全G★；真实Ny未证非零。
 
-[本次完整前态](open-archive-2026-12-01-before-negative-special-probe-receipt.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-hexagonal-companions.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1775/76真Honda原W首退跳q−eδ−p与Dwork全部根式、同Norm η两槽给好坏惰p∤g_D最高恰s_T，整j同源。hex r1曾留的浅槽已付；β/Teich/多p位和p|g_D/非整浅Tate保全文/前态。
 

@@ -4,13 +4,13 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：34fe2aa9e923ff6f522f80eef5588e4af598b89d**（2026-12-01 19:37:41 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：99cf22b69ce9abba30bf58941be681015bdbb061**（2026-12-01 19:38:44 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **19:25:40至6fd6ddab74634f869e31a1c37b350f49edac4e0f**；主46725359869/job142921685704及备用46725359724/job142921685964（19:25:33）完整日志分别读，两README相对bc4d7593空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-1925.md)。13272blobs/113467207B无超限MD；下次实际≤20:25:40，约19:50请求。
 
 原生16:40 partial clone后失联，17:44恢复中executor再次变更；[记录](notes/2026-12-01-native-recovery-interruption-1744.md)。19:17只读pwd仍无可用环境，旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-negative-special-probe-receipt.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-hexagonal-companions.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局CM输入、最高标记与本轮伴随结论
 
@@ -28,7 +28,9 @@ R1782原最高mark的Cartan消误差与三倍精度给阶p^t严格类，t=min(2M
 
 R1783 Gaussian D=pD₀允许p|g_D；真Honda与CEGM锁原首退在h₋=(p−1)/2有限线，ν>M才兼h₊=(p+3)/2。DFG空Σ在s>M迫原N(A_D₀)、权h₋+1的另一非CM同余；ν>M再迫正权。原格/2处导子/反射全付，不假这些同余不存在。
 
-[R1784](results/R1784-original-inert-Hecke-uniformizer-and-even-ramified-non-CM-orbit.md)在1783实际非零首退及vp(η_h^∅)=1下，原最小Hecke环由任一真vp(a_ℓ₀(F))=M的惰迹T_ℓ₀生成。二次扭给T=Zp[X]/(X P(X²))、P(X²) Eisenstein；除原CM型恰一非CM p进轨，系数域全歧偶次数，a_ℓ₀(g)为均匀元。原F所有好惰迹首位与该g逐项同一比例，估值为1或≥3；分裂迹差≥2。长度一为独立条件，s=M/vpη>1不外推。
+R1784在1783原z及独立vpη=1下，真惰T_ℓ₀生成原环Zp[X]/(XP(X²))，P(X²) Eisenstein；唯一另非CM轨全歧偶次数，a_ℓ₀(g)均匀元。全部原F好惰迹首位同一比例，估值1或≥3，分裂差≥2；s=M/vpη>1不外推。
+
+[R1785](results/R1785-original-hexagonal-Honda-exit-artin-schreier-monomial-and-minimal-companions.md)对六角bad r=1,2构造原有限字符ε及两好CM权h₊=1+r(p+1)/3、h₋=(3−r)(p+1)/3−1，共同精确N*。真Honda Y^q−Y=cπ^−b经sharp+唯一Hensel识同标记范数域AS单项；留数直接杀另一AH槽，包括r1较浅槽，含p未歧次数用Witt范数/迹满降回。故s>M必有负权同N*非CM同余，M<ν再有正权；允许p|g_D/指数三，实际反射、CM唯一性和局部格全付。两同余皆存在的支仍保留。
 
 ## O1/O4：真实whole、Abel与第二位
 
@@ -48,7 +50,7 @@ R1758真实7链/p+1下降及全SS双Hermite、B1值、a₁归一付整个正C_K 
 
 先whole合计、I内/p；同一Fp δ，D0须Ny0。1718仅a₂≥2两pure升p²，a₂1保正p补；1715单因子h1/D非零可配δ。1753真第二Gauss层、1755全域Cartier/Normτ₂与两J转置已付；1757旧k节点仅P3。G★、critical/top/高Γ/第三端、三CM/SS/∞、l=t,t−1、两导零全保。原1635末门仍真实Abel行非包含。
 
-R1786原P¹定长jets与同一Abel积分U独立、G★真上尾稿已交待核。原C=I/y_PR的Smith一次p槽仍决定模p纯负可否纯负升p²；其余须真正p补。O1继续给定根的偶Hecke不变二平面及原坏2迹，未由泛点单位排指定根。
+R1786原P¹ jets/U独立及G★真上尾源已交；原I/y_PR一次p槽与真正p补不动。1787给全R七对应固定窗稿已交，不将泛单位代指定根。
 
 ## O0/O2/O6：三标记与原Gaussian低母
 
@@ -60,7 +62,7 @@ R1786原P¹定长jets与同一Abel积分U独立、G★真上尾稿已交待核�
 
 1763/64真全SS矩/Vélu和固定高χ满窗已付；constant-one E_(p−1)零升不等Jacobian挠升，D_i/τQ同零保。1752/54原三Fricke共零等价H^p=−T/(bL)，全标记/24次幂/共振保留，不排指定根。1748高末导、1742长度二及1726/28/31正反Hurwitz的原量词、调节子全盲支保前态/全文。
 
-global原Gaussian D的三二商、Hasse商和完整Ramanujan流仍未付指定D单位；1779保留，不将p-curvature或后段消失另充排支。O2下一推进六角原首退1785及同一X的高窗单位，允许p|g_D。
+global1779原Gaussian D的三二商/Hasse商及Ramanujan流仍未付单位；不以p-curvature或后段消失排支。O2续1788同一X相邻高槽与原浅Tate支持。
 
 ## 已完成有限输入，不重跑
 
@@ -71,7 +73,7 @@ global原Gaussian D的三二商、Hasse商和完整Ramanujan流仍未付指定D�
 
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
-1785/86/88原稿待核推，1787留O1；global1779仍推原D。下一自由号1789。
+1786/87/88原稿待核推，global1779继续原D。下一自由号1789。
 
 1712 BSD1未付、16/7窗条件性；旧JKP/Zhang立方排支及反扭秩零撤回，非整EDS不套B₁1，Euler/Bernoulli/调节子/Wieferich零支、h3/h4及p1019/K₂/K₈/3511/1093量词全部保留。O0–O6全OPEN，继续原未付方向。
 
