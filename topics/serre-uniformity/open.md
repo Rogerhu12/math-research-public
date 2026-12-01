@@ -1,10 +1,12 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-12-01-before-fixed-seven-symbols.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；正文压缩不撤任何量词、例外、零支或整格条件。
+[完整open前态](open-archive-2026-12-01-before-common-flex-height.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；正文压缩不撤任何量词、例外、零支或整格条件。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
 ## 实际角数与相邻位的新增约束
+
+[R1704](results/R1704-original-common-flex-height-and-effective-denominator-and-tangency-budgets.md)原t_S=X(T_S)³恰在C₃陪集三尖各有六阶极；显式(x−x(C₃))⁶消极使h(t_S)=9h(x(Q−B))+O_d(1)，经真十二同源得各hat h(T_S)=r²hat h(G_d)/4+O_d(1)，四条线等长正交。若同扭点格p饱和失败，Q₈迫四点皆真p除。无剩余p挠的原分母集合B满足pΣ_Bm_i logi≤r²hat h(G)/p²+O_d(1)；其它真奇切触或无挠位的完整重数满足Σ_Js_q logq+e_p logp同上界。两预算不相加，r=p时B全空；普通p偶深不偷消费，未预设任一左边足大。
 
 [R1703](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)在原好本位s=v_p(c)>0、无r/p限制时，log_F U=−θz+O(z³)，log_E₀(T_S−T₂)=m_S z/(3θ)+O(z³)，实际首格比−m_S/(3θ²)。令b_s=⌊(s−1)/2⌋；用真二次反迹及split CM的原域étale挠唯一提升，证形式有限商单射。单上位两斜率独立给两个Smith指数b_s，全上位Q₈与共轭给四个，故pⁿ定位像分别(Z/p^max(n−b_s,0))²及⁴。s=1,2直接给原β非零与四维包；s≥3保β模p为零、首次四维在n=b_s+1。s=0未覆盖，尚无相反Selmer界。
 
@@ -12,11 +14,7 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [R1700](results/R1700-original-sixfold-cover-flex-Prym-and-fixed-field-detection-of-the-Mobius-class.md)对原F的六次覆盖v⁶=f_F(x)，用八个真三挠拐点构造Φ_S=((s−x)/v²,L_S/v³)，扣除共同∞像二挠后得原始二维Prym的固定有理同源类。实际P_S仍在同一E₀^(D)(H₃)扭，Q₈作用与真环面位给精确K秩2。每个原i|Z，在未分歧24次域六个非环面标签满足ḡ_S=v̄_i²，原loc β_F=(1/2)φι∂g_S；C_S=g+g⁻¹=2+4(w/(s−x_U))³在固定H₃中。P_((i²⁴−1)/p)(C̄_S)=2恰判该原局部类为零，含p²整除余域群阶。允许全部局部值零，尚无全局矛盾。
 
-[R1697](results/R1697-independent-prime-index-fixed-CM-twist-Hessian-height-and-two-Selmer-classes.md)在同一独立r,p、混合号原输入中，反向P_A亦不可有理p除。固定指数2的ERS有限性给原奇m_i；该位真实二次扭惯性迫假定除点还原到指定二挠，全部位使f_A(x(V_A))为有理立方。固定A的Hessian点落入[r]ZG非零，故高度≥r²hhat(G)，但固定曲线高度比较给O_d(1+r²/p²)，矛盾。两原非零类在同一分母二次域L的相反字符，得Sel_p(A^(D_A)/L)维≥2；仅按真实本位值进一步称严格或满有限空间，未把维数下界当完幂排除。
-
-[R1696](results/R1696-independent-prime-index-Frey-twist-nondivisibility-for-all-denominator-signs.md)对四固定d的独立充分大r,p及裸B_r=|Z|^p>1，在R1336同一真六/模p标记上无条件证P_F不可有理p除、β_F为非零普通类；分母正负可混合、无r/p或#N限制。根差判别式比使两Möbius值均为有理立方，全部好位、N与固定2/3/d的ψ₂比较把立方性传给假定除点。若全部角中点，一个1≤b≤10的共同复角选择与有限位同规范高度迫hhat(2bV)≥c h(j)−O(1)，抵触O_d(r²/p²)。真active位的Hessian点深m_i d_i，又与固定[r]G深p m_i矛盾。正一位Kummer值仅需未分歧，允许非零；尚无普通群消失定理。
-
-R1695原同指标全负不可除已由R1696扩至所列独立指标混合号；R1694真三平移整、一次角与3进active行均沿完整前态保留。旧β_F零必要式在所列范围已消费，不再重复其零支；四固定域外仍须独立处理。
+R1696/97在四固定d、独立充分大r,p及混合号原输入下，已分别以真实Hessian/formal深度和固定高度矛盾证P_F、P_A不可p除，同一L两相反字符给普通类维≥2，尚无矛盾。R1692同向两层类群零和原局部单位商、R1693全部CM常数项已由1698/99/1701接入；完整整格及首p/浅/零支见逐字前态。R1695原同指标全负不可除已由R1696扩至所列独立指标混合号；R1694真三平移整、一次角与3进active行均沿完整前态保留。旧β_F零必要式在所列范围已消费，不再重复其零支；四固定域外仍须独立处理。
 
 [R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
 
@@ -27,10 +25,6 @@ R1695原同指标全负不可除已由R1696扩至所列独立指标混合号；R
 [R1698](results/R1698-original-ray-wedge-local-conductor-and-two-equianharmonic-Hurwitz-coordinates.md)在原固定权四晶体型中逐CEGM轴确定本位导子恰a=(p+1)/3。原p点经严格整Lubin–Tate坐标U^(p²−1)=p，先取整范数再取log，固定五平滑的全局单位线精确为G_s·ε₁t+6G_d·ε₀t^(a−1)，G_s=[z^(3p−5)]℘为单位，G_d=[z^(p²−3p)]℘保零支。非OK格的商判别式恒等由完整正弦积直接证明，未误用理想范数。原指定两行的负值为(u_d−6G_d u_s/G_s)/(u◦_d−6G_d u◦_s/G_s)，分母单位；仍须证实际加权分子非零，不能用导子或浅系数单位代替。
 
 [R1699](results/R1699-original-integral-odd-short-window-and-whole-CM-Artin-row.md)从同一半平移b↔s得到正/负奇多项式tV+Vrev、V+tVrev；t+1在q₆阶3且首单位，用整复合逆和二项式平移在模p²完整恢复两分子，仅需奇槽≤9m+4、9m−4。转置得到完整CM核的真实整ρ，不减companion或逐项/p；原总向量L_y=K(x₊J_CM L◦+x₋Σρ_NL_N)−p(x₊G★₊+x₋G★₋)L◦在共同根属pAλ，/p坐标恰负原两行，与R1692同一向量。其本位全局单位商非零仍待；浅支与两导零保留。
-
-[R1693](results/R1693-original-low-degree-CM-pair-and-whole-CM-constant-term.md)原literal Hasse整分解A=bP̂(B)，真实两角色ν的唯一全域分子次数≤m、m−1，负角色在b=0无假极。两实际高权CM/theta与射线前驱共享e^K s(BX)^(4k−1)P̂^(2p−1)，各带C_K和b²C_ray。原全SS、无穷及三CM总测试准确为同一短CM常数项J；三支只抵一次3、dB=−dX给正号。只在原I的完整和内除p，N=−K◇J/p+G★，深支两列给指定楔(19)。所有GH/critical/尾、inactive与浅whole组合保留，低次数和可恢复不代指定核非零。
-
-[R1692](results/R1692-original-noncrystalline-local-predecessor-and-one-logarithmic-wedge-test.md)用固定权四 Weston/DFG 的全局有限群零及 BK 精确局部格，证真实原前驱的惰本位类不在晶体有限线。反圆分两层同向 λ 类群皆零，真实惰 Frobenius 由本位主元读出；含完整 companion 的原低权奇窗界12(p+1)。整个指定楔精确为−det(log vλ,log u′)/det(log vλ,log u◦′)，范数不除野层度，低 log 截至 a=(p+1)/3。尚须证明指定 u′ 出全局单位线；任意 finite 对偶单位不代这项。两导零、共同Fp数字及全部浅支保留。
 
 [R1689](results/R1689-original-divided-Hecke-predecessor-and-two-layer-ray-unit-wedge.md)在t=v_pη≥2使真实前驱的同Hasse高权奇投影成为level36的O[ε] Hecke二阶模；固定权四Weston（保有限例外）与split迹给full H¹(K,W/p²(λ))自由秩一。有限Gras满群、原两层Robert范数及θ=ω/λ反投影构成唯一整类，commutator读惰Frob无1/2或除剩余度，有限全尖Sturm恢复原负列。与R1687正列共同进入完整N_i/D_i；未知1+p单位仅在共同首根并全行同缩后消去。指定楔非零、Fp公共数字与两导零支及浅支修正仍待。
 
