@@ -52,6 +52,8 @@ B1真次支后继五件352680a9847c04a68297c7c843bcede0d629ab95：仅收实际15
 
 [真连续cubic与两完整三阶空间场](results/R935-a-signed-continuum-cubic-solvability-test-and-two-physical-third-order-fields.md)：H61八件7c91ed78910aff5280b8046f4bdb3acd028fb847。正地态比值Wronskian给真A/B误差；偶m4λ1≤−π²/λ2≥8，带移位能量逆范数<8，正则U弱残差控制全域w′误差。真实全cubic的W误差≤16(sup|Z|+sup|Y|)sup|U|，加真A/B误差及114位有向整区间Taylor。其job仅取H59真实有理根+H60真实试多项式，不将旧binary cubic代入精确参数。另一独立physical job接H60原a295+5/−13两真实power_controls；k2带地态正交Lagrange保未解相容，k6带符号解并记录谱，两极单一真Cartesian多项式及九XYZ列加入完整场。原两腿、保端三阶、直接新三阶实际共选，三独立格/11实载荷、真实全D上/两O3幅/全D半径κ球及有限标签整时间Bernstein重读。root全文+全8源、finite独核真父/误差/谱/极式，未见阻断；无核值/判别成功的求形前置，尚无完整宏族。
 
+[强壳同一位置的真实两jet转移](results/R938-the-reported-spatial-two-jets-and-one-smooth-strong-sphere-position.md)：128GL位置与另报P/P′槽在圆整分片接点未必互为导数。以同系数P和准确e*=(rM+a)/2的C²积分定义一个完整伴随，直接比较p、p′、p″及P、P′、真实director到二阶，绝不微分E0；初/末/时域不同原函数或不同coef圆整须明分各自g与C²时间。权、锚、生成矩阵、全部真实Cartesian列逐项乘链式计误差。切矩误差e1<s、二阶e2给Gram≤2||T||e1+e1²及真实κ≤[Kb+(e2+||H||c)/s²]/(1−e1/s)²。只给明确有向转移条件，尚无整时空数值证，远对和短弦仍需同一实体。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
