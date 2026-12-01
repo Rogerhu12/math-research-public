@@ -28,7 +28,7 @@ def main(cfg,src,out):
             z=costs.setdefault(key,[0,0]);z[0]+=1;z[1]+=time.monotonic_ns()-a
     io(lambda:out.mkdir(parents=True,exist_ok=True))
     par=io(lambda:json.loads((src/'summary.json').read_text()))
-    desc=cfg['material_descriptor'];sha=hashlib.sha256(json.dumps(desc,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+    desc=cfg['material_descriptor'];sha=hashlib.sha256(json.dumps(desc,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode('utf-8')).hexdigest()
     if par['fixed_sha256']!=cfg['archived_metric'] or par['accepted_spatial']!=14 or sha!=cfg['target']:raise ValueError('inconsistent input')
     W=pay('build new thicken-and-shear material, both full saddle faces and eight labelled witnesses',lambda:World(cfg))
     q0=np.zeros(W.dim);qold=np.array(par['controls'])
