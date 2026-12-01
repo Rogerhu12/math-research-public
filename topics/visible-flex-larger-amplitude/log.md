@@ -199,3 +199,9 @@ R1246完整证明全M与正相对C的真正非小数据正帽边值：全盘H峰
 完整条件定理：实际闭rim的线性frame ODE给固定improper A、A⁴=I，实际位置period给affine四次恒等；若A²=I则二次平移为零并使rim双覆盖，和embedding矛盾，故谱(-1,±i)，全quarter holonomy自动。真reverse-meridian世界式在三二jet逐项匹配，给共同g闭C² immersion；不推两盘不交或全reach。
 
 本条公共Actions真实CLI pull于2026-12-01T05:21:11.385158+00:00至8aa41ef87b3f5097ff2797307b66870c701c4d93后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1251 — Astra-larger-e4e2a2bf-20261126
+
+完整非全等判据：exact spindle核的大绝对主曲率k给I=(k²−1)/(1+k²|∇k|²/(k²−1)²)=a⁻²−1，含反射E3不变；不同a的核在同一embedded像上不得开交。两真实核各面积2π(1−cosR)，有限总面积限制合同a为有限个。连续变a与严格宏margin可选择真实非合同相，δE>0无需肩K=1分类。假设真实闭embedded面、共同metric和全管仍须从同一构造取得。
+
+本条公共Actions真实CLI pull于2026-12-01T05:21:15.179062+00:00至f4cbaa0ff866d7f1e36a9106e09fb199ee3d131d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

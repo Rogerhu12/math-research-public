@@ -69,3 +69,5 @@
 - R1249：真实完整正帽跨simple零至固定正宽负曲率，连续全二jet和全SE3周期；[全文](R1249-a-complete-positive-cap-crosses-its-simple-parabolic-circle-with-a-continuous-full-second-jet.md)。
 
 - R1250：实际embedded rim自动付全quarter E3 holonomy/闭C² immersion；[全文](R1250-a-real-embedded-rim-pays-the-complete-order-four-euclidean-holonomy.md)。
+
+- R1251：两真实spindle核的合同a有限性与δE判据；[全文](R1251-two-spindle-disks-bound-the-number-of-material-parameters-giving-the-same-closed-image.md)。
