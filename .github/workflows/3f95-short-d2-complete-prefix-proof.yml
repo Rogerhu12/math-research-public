@@ -1,0 +1,49 @@
+name: 3f95 finite complete continuation of the material-margin band
+on:
+  push:
+    paths:
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-short-d2-complete-prefix-proof-trigger.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-short-d2-complete-prefix-proof
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: db3f905b4d18712275b1785e6a7de1eaee20ca27
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: ''
+      - name: Check frozen numerical and proof entry points
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_finite_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_closed_run.py"
+          node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_closed_production.cjs"
+      - name: Reproduce the retained band, optimize the full position, and check its own geometry
+        shell: bash
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          PUBLIC_WRITE_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_closed_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/complete-proof"
