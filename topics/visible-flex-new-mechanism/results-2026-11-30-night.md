@@ -55,3 +55,5 @@
 - [两条真实B11路径的全材料全时间上界](notes/2026-12-01-r940b-global-material-upper-bounds-for-two-returned-motions.md)：首支严格幅不足，第二支上界未定；两真父接完整两材料坐标旋场和单一闭位置。
 
 - [C24闭法力的真实零新增](notes/2026-12-01-r940c-closed-normal-force-return-on-the-retained-twenty-four-update-sphere.md)：184网旧曲率/近标球仍坏；直接接原g和圆图的两真强连接与完整空间二次方向。
+
+- [同强初g的真实93空间更新](notes/2026-11-30-r938-ninety-three-physical-changes-of-the-compressed-strong-reference-sphere.md)：材料两标幅足，但最小谱.0272/曲率/球不合，实际面积也未保，继续真93。
