@@ -1,0 +1,39 @@
+{
+  "run_id": "46741083717",
+  "source_commit": "f9a88049c3c5556e033da71073d529d797ae6bb0",
+  "input_run": "46709564962",
+  "input_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
+  "input_sha256": {
+    "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+    "results/runs/46709564962/phase-fine/phase_q151_n512_g4.csv": "bc98b1a588a998f18849288eb805edc723bf4865e59b60c564ee5f4f4daa7bd9",
+    "results/runs/46709564962/phase-fine/phase_revolution_n512_g4.csv": "480ed2683abcf1fca69a461bc146748b6972fc132faa8ee2db46541b94e62eea",
+    "results/runs/46709564962/phase-fine/harmonics_q151_n512_g4.csv": "96cf0f6f9a1a7a4681ed7478f80e65bd190a93deb49d524743578c6480aa8081"
+  },
+  "plot_source_sha256": "577a35525782b0fbca684e94b5e77146979d2ad6017464fe574b5544dafb07c7",
+  "output_file": "figures/q151_phase_energy_torque.png",
+  "output_sha256": "5cac6fc7601282381deacace7921f9af8311c9eacd6240786bdca4a25b453ee3",
+  "output_bytes": 159297,
+  "pixel_width": 1739,
+  "pixel_height": 864,
+  "matplotlib": "3.10.8",
+  "python": "3.12.16",
+  "verification": {
+    "plotted_series": [
+      "A q151",
+      "B revolution"
+    ],
+    "column": "dU_dalpha_Nm",
+    "points_per_series": 3601,
+    "angle_unit": "degrees",
+    "torque_unit": "N m",
+    "axis_title": "External driving torque dU/d\u03b1",
+    "A_positive_sampled_peak": {
+      "degrees": 37.800000000000004,
+      "Nm": 0.16757514994943423
+    },
+    "A_negative_sampled_peak": {
+      "degrees": 142.20000000000002,
+      "Nm": -0.16757514994943423
+    }
+  }
+}
