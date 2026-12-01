@@ -93,3 +93,5 @@
 - [强初g恢复全长后的真实113次更新](notes/2026-12-01-r938-113-changes-after-restoring-full-length-on-the-strong-sphere.md)：面积/最小谱改善仍未合格，后继保真全场并联动四自由球角、tip及完整负K/极路。
 
 - [有理材料旋转的全时间二次闭性控制](results/R940B-quadratic-time-controls-for-a-rational-rotation-field-on-the-material-sphere.md)：全有限四元数场、Bernstein时间锥、真实Green载荷与C²时域匹配。
+
+- [整个stadium材料的非扩张周期运动](results/R935-a-nonexpanding-motion-of-the-full-stadium-material-with-both-disk-boundary-values.md)：真实双盘/首形保留，任意ε的光滑上度量族；下度量和全部嵌入厚度仍独立求。

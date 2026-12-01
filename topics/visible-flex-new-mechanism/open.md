@@ -87,7 +87,7 @@ H40实际双环比较在已测的两极窗口/三细化层均未给反转；固�
 
 [正曲率帽的真相对框界](results/R938-positive-curvature-cap-control-from-the-normal-tube-and-the-relative-material-frame.md)已成：exactg+全reach以双积分控一个共同帽刚姿的非刚余量；h≠g版本用U平方根/连接差/实际两形算子，同样只需完整二jet。强g四真球角各<.009/.103，跨实际零K条带到轴tip<.0021，各帽相对刚姿自由；有限C0近g不授这些界。
 
-[H43错位平行盘完整母](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)另开真实非旋转初g：全reach>.509、D0<5.06、δmat>1.54、δE>0已证；六源以5非零opening种/672全时XYZ列直接求完整同g，原零种仅测。旧H41/f2ee状态保留；补证所有跨盘真路径预算>.30，仍不授全g/reach。首实际返回继续接，不把完整几何母算作完成。
+[H43错位平行盘完整母](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)另开真实非旋转初g：全reach>.509、D0<5.06、δmat>1.54、δE>0已证；六源以5非零opening种/672全时XYZ列直接求完整同g，原零种仅测。旧H41/f2ee状态保留；补证所有跨盘真路径预算>.30，仍不授全g/reach。另已完整证Kirszbraun全材料短族及任意ε的C²全相上度量逼近，精确保双盘与首形；此族可塌缩，下Gram/嵌入/reach/δE仍要解。真实首返回继续接。
 
 B 两坐标旋转run46543194469真实0+0、官档15439330143/836216982169ns，独η.051315/.048599，全部旧P/q保；三源map307639从此父做两非交换全有限旋转及真实Green材矩，八旧网+256×29。旧首全时幅上界<.3只排该动作，未排新场。
 
