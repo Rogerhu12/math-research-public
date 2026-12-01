@@ -97,3 +97,9 @@
 - 真实kB=y−F+V+z/2+ctell/2由完整N2给F*=−z−t/(8h)，再给y*，原P2/κE2/bEB+cEC成Q2/E3/H3；两mean保全部E0费/原−2pε曲率。d0完整2060式仅在待排面付d；两线性α源只正乘，C6 lc768/R8 ordinary来源保l/e全零厚度。实际bPB+cPC的全部三迹/ell³/交边给W，再l5正乘W*全普通回返，未倒新头。
 - 模7 C6=d²(5d+3)(d+1)(d²−d+1)，全部厚d0/d5及d6由R8非零值排，唯一d3以完整F7[t]/(t²+1)两共轭真实PB/PC给W*=5；不是只枚举七点。固定全部12列d^i R8/d^i W*、首一C6商/完整余商，MMt有理平方和行列式正非零，adj显式返1。最终1∈(I,mraw,νraw²,KBraw)，只本m0X0付kB，原ν²和所有五恢复/尺度/高余源不删。后续接实际N3/P3、Gram和K位置。
 - 4191实际pull/read45746a3766ab229347af7165b9daf3730a8c7673于05:04:31.518183，新root7995/topic5fbd905无差异；首推f4d4ebab7c5accd7b8ebdfa656144a2ca1505ded于05:04:34.335099成功，run46580292934/job142412837468，topic194329474B/H9623/open29942。4190/4184/4170成功永不重播、4171及旧冻尾不续；继续strictsum2纯位置新恢复与p0高源，ISP未完成。
+
+2026-12-01 13:15 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4193刊geometry完整501稿6764dd90ccffb81dabdc186d202c0d58ada68238，14587B/501/SHA6adf3e3d89c64043030984f0f3ca8fcf1667eda9bff60a732c35bdd9103a97b0。root全读手核ell/j有限差商与L det、固定row/Kronecker顺序、真实atom双块负号与Vand、逐列det费/单头普通逆、Cramer/独立Δg、全部Mw/Sym5/∞及双次数、首一塔和Fitting/nil/raw费。0程序/import/AST/pilot/FIRST。
+- 整个JΦ而非仅JL或χ0：h=T−r、j=(k²−k(r)²)/(T−r)是纯位置多项式，不倒e/T−r；实际L det2σ/b∞已付。K逆/两shift固定4×5与原atom行的精确关系，头det=(2σ/b∞)²Πγ同块差Vand+全逐列误差，故Dpos普通付款而非裸取参数norm。全adj恢复g四系数，独立Δg完整四值费及原K/点列/尺度一起返；Cramer和Dpos双次数保守≤(56,12)。
+- 先Aw上首一k(r)²/a3²给free6，再依真正Dpos见证局部化，不冒全Aw仍finite/free6；固定4/3/2完整有序根塔全24，所有原支撑/高系数照留。整个J必要位置像≤1，任何Artin w纤维≤144倍基长；另χ0整E8²/临界二次B32，完整Fitting ker/im(Dpos^32)保所有nil与原头费用，接24得必要位置core≤768。只数实际位置，不数权/五尺度/全物理商，两个原闭面及外秩4仍开。
+- 4192实际pull/read738426c32a5a6c517aa26879845e83644212e5d6于05:08:34.393414新root7995/topic5fbd905无差异；首推6484201cc4b6d0696ef6f65b9bf53c87d5bb504b于05:08:37.642259成功，run46580778430/job142414479363，topic194397852B/H9642/open30028。续严格面真实成对配对/mean相容、m0X0高N3/P3和p0 F=m新面（未运行/未付款）；成功不播/冻尾不续，ISP未完成。

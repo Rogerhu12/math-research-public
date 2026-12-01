@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个平方列JΦ：真实两极式付固定四阶头，g4两参数恢复及全有序位置界** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md)。实际atom两块/Vand与完整原误差付Dpos，伴随恢复四次g并保独立定义；首一r6/全24根给必要位置维≤1及Artin纤维≤144。另整临界B32/Fitting保全部nil，必要纯位置core≤768；不计权/尺度、不称原图空，0执行。
+
 - **整个m0且ν²零厚面：真实B方向N梯度头的整个零面普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-actual-B-gradient-head-entire-zero-face-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-actual-B-gradient-head-entire-zero-face-ordinary-exclusion.md)。完整N2/F/y恢复、原两mean与weightedP给固定Q/E/H/W来源，正乘保两线性头全零面；模7完整C6厚度证据与固定6×12常数Gram-adj返1。kB仅本厚面可逆，ν²/raw尺度/高源全保，0数学执行。
 
 - **整个p0上mathfrakA=t+1−3m零面普通排除，权头可逆** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md)。唯一全七原QQ[c]计算22低身份、30除法/七整除、gcd3而固定S14成员及两完整ordinary身份；全原支持/恢复/两个互素CRT/实际BC/q下降返1。0.114281667s/0/RSS23228KiB，成功不播；其余p0仍开。

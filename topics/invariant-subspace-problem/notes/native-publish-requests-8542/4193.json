@@ -1,0 +1,40 @@
+{
+  "number": 4193,
+  "message": "isp: recover all ordered active positions on square-column face from actual two polars and paid fixed head (4193)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strict-sum2-actual-two-parameter-position-recovery-4193-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strict-sum2-actual-two-parameter-position-recovery-4193-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4193整个strictsum2 JΦ真实双极式付Dpos、g4只(w,r)，必要位置像≤1/Artin纤维144；χ0全nil位置core≤768，不计权/尺度，双厚/外秩4续。4192 m0/X0真kB零面普通闭，ν²保/续高N3P3位置；4186纯t保。4191 A/q/J只p0已付，续Fm/一般权及A2,-6高源。4181/4177旧呈示保；4175等边闭；4171冻。"
+    ]
+  ],
+  "openReplacements": [
+    [
+      "**4187/4189仅平方列退化JΦ及其两厚面：** [4187普通σ/真实六点/两厚CRT](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md)以Rec余差D精确识别四列I4，首一free2/DM完整费用付σ，高9/8/7返H线性并付k3/h1；真实K双chart、四差及六点frame全费保。r可0，e=k(r)只付e²。Hermite给(x,y)共同内容，旧Δblk给M/Lfr共同单位，真N保M²Lfr²及普通CRT(J,M²)×(J,Lfr²)。M²支Lfr/x/y单位，Lfr²支M单位；外四列秩4不删。",
+      "**4187/4189平方列退化JΦ的两厚面：** [真实六点/普通CRT](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-square-column-degeneration-ordinary-sigma-linear-polar-moving-point-square-thickness-and-two-branch-CRT.md)保四列I4精确来源、DM付σ/H线性/k3/h1、真实双chart/四差/frame全费。e=k(r)只付e²，r可0；Hermite与真N给(J,M²)×(J,Lfr²)，前支付Lfr/x/y、后支付M。[4189真P12后继](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md)仅JL付X/Y/Tdot与eχ/eE8，两N0法向/full H1保γ/m费用，不付款e/χ/E8单因子；Jcrit=(J,χ)才给E8²与初始(w,r)32。所有原nil/余P/H及外四列秩4保，均未闭。"
+    ],
+    [
+      "**4189第二厚面的真P1/P2与e的位置支撑：** [全部原费用与另列临界位置32维输入](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-second-thick-face-true-P12-zero-value-nilpotent-octic-position-support-and-critical-position-free-thirty-two.md)在J_L=(JΦ,Lfr²)先用完整P2给ψ²，有限常项差商支付真实X=ξ′/Y=υ′；Tdot是旧单位加平方零量，完整两项逆接真P1给eχ，χ=k′(r)。原γ³全交项保；真实三次判别式w²E8=eU+χV给eE8，不能付款e/χ/E8单因子。两厚面的完整N0给各自nil法向恢复，H1保mγ²。另仅整个Jcrit=(JΦ,χ)保E8²、三旧差显式逆，首一16×首一2给初始(w,r)自由32且条件runit；不计四活动点/权/尺度，也不称物理商自由32/空。全原q/G/m/尺度/高系数保，双厚支/Jcrit/外秩4继续，0执行。",
+      "**4193整个JΦ实际四位置恢复与必要位置界：** [两真实差极式/固定四阶头/全有序根](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md)不用e0/χ0：纯(w,r)多项式h=T−r、j=(k²−k(r)²)/(T−r)以有限差商形成，和ξ/υ的实际2×2变换det=2σ/b∞旧单位。固定4行的K逆坐标/shift等于两真实atom块×Vand加完整原误差，精确付单个Dpos；adj给整个g4两参数恢复，独立Δg/旧∞/真实幅度全返。先首一r6保k²，再仅以真实见证局部化Dpos，后接完整4×3×2有序根塔；不冒全基free6。整个J必要纯位置像≤1，各Artin w纤维长度≤144倍基长。另χ0整B32保Dpos Fitting全部nil/头零原费，接全24根得必要纯位置core≤768；不计权/γ，不称原图有限或空。0数学执行，续原配对/mean/全P/H相容。"
+    ],
+    [
+      "**4183/4190/4191整个p0的新权头mathfrakA=t+1−3m已付款：** [六低仿射与真N2](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)全普通恢复保D/d/F/mean/T1²，J由4185付，q由4188仅整个p0付。[4191整mathfrakA0七原源普通排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md)用真P0两互素块和实际BC运输给m1/t2整c线；N2/P2真实恢复F/D并付Jp/Zp，rho4全七QQ[c]分子degree13,13,14,14,14,13,13。唯一run46579028942/job142408634762 0.114281667s/0，22低身份/30除法/七整除，gcd三次但固定(bcJpZp)^14成员，两个全raw ordinary身份完整；RAM25435B/SHA b91cb4c1c4001e6dc199f142182f786f2aee21b8a4ff0be88676842b91ee9278。源4ab1cd0/输入701371/[回执](notes/2026-12-01-unit311-pzero-qopen-Azero-seven-FIRST-complete-return-8542.json)，成功永不重播。原支持逆/全部差/两个CRT/nil/q下降给1∈(I,p,mathfrakA)，头只在p0付，仍续其余权及真实A2,-6全高源；未称p0/一般311空。",
+      "**4183/4190/4191整个p0：A=t+1−3m、q、J已付款。** [4191整A0原排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md)保4183六低/完整N2/P2、4190真P0两互素块和实际BC运输。m1/t2整c线用已付Jp/Zp清rho4，全七原分子度≤14；唯一run46579028942/job142408634762 0.114281667s/0、22低身份/30除法/七整除，gcd3而固定S14成员，全部raw ordinary返回。RAM25435B/SHA b91cb4c1c4001e6dc199f142182f786f2aee21b8a4ff0be88676842b91ee9278；源4ab1cd0/输入701371/[回执](notes/2026-12-01-unit311-pzero-qopen-Azero-seven-FIRST-complete-return-8542.json)保，成功不播。支持逆、全部恢复差/CRT nil及4188 q下降返1∈(I,p,A)，仅p0付头；其余权与实际A2,-6全高系数仍开，未称p0/一般311空。"
+    ]
+  ],
+  "indexEntry": "- **整个平方列JΦ：真实两极式付固定四阶头，g4两参数恢复及全有序位置界** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md)。实际atom两块/Vand与完整原误差付Dpos，伴随恢复四次g并保独立定义；首一r6/全24根给必要位置维≤1及Artin纤维≤144。另整临界B32/Fitting保全部nil，必要纯位置core≤768；不计权/尺度、不称原图空，0执行。",
+  "logLines": [
+    "4193刊geometry完整501稿6764dd90ccffb81dabdc186d202c0d58ada68238，14587B/501/SHA6adf3e3d89c64043030984f0f3ca8fcf1667eda9bff60a732c35bdd9103a97b0。root全读手核ell/j有限差商与L det、固定row/Kronecker顺序、真实atom双块负号与Vand、逐列det费/单头普通逆、Cramer/独立Δg、全部Mw/Sym5/∞及双次数、首一塔和Fitting/nil/raw费。0程序/import/AST/pilot/FIRST。",
+    "整个JΦ而非仅JL或χ0：h=T−r、j=(k²−k(r)²)/(T−r)是纯位置多项式，不倒e/T−r；实际L det2σ/b∞已付。K逆/两shift固定4×5与原atom行的精确关系，头det=(2σ/b∞)²Πγ同块差Vand+全逐列误差，故Dpos普通付款而非裸取参数norm。全adj恢复g四系数，独立Δg完整四值费及原K/点列/尺度一起返；Cramer和Dpos双次数保守≤(56,12)。",
+    "先Aw上首一k(r)²/a3²给free6，再依真正Dpos见证局部化，不冒全Aw仍finite/free6；固定4/3/2完整有序根塔全24，所有原支撑/高系数照留。整个J必要位置像≤1，任何Artin w纤维≤144倍基长；另χ0整E8²/临界二次B32，完整Fitting ker/im(Dpos^32)保所有nil与原头费用，接24得必要位置core≤768。只数实际位置，不数权/五尺度/全物理商，两个原闭面及外秩4仍开。",
+    "4192实际pull/read738426c32a5a6c517aa26879845e83644212e5d6于05:08:34.393414新root7995/topic5fbd905无差异；首推6484201cc4b6d0696ef6f65b9bf53c87d5bb504b于05:08:37.642259成功，run46580778430/job142414479363，topic194397852B/H9642/open30028。续严格面真实成对配对/mean相容、m0X0高N3/P3和p0 F=m新面（未运行/未付款）；成功不播/冻尾不续，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md",
+      "blob": "6764dd90ccffb81dabdc186d202c0d58ada68238",
+      "sha256": "6adf3e3d89c64043030984f0f3ca8fcf1667eda9bff60a732c35bdd9103a97b0"
+    }
+  ]
+}
