@@ -125,3 +125,12 @@ finite_angle_ultra唯一完整独核核心82fa5845、入口原db25与各历史�
 terminal_bvp_cont唯一完整核5源及Shell/Endpoint/Davenport/球面导基，无阻断；根核cfg5eab8161与WF30fee84b，5真实归档、实际双腿732077759664ns、旧七支2745663715883与word836479137100独立恢复，原固定g889aa8ff不换。新局部窗(1−|n−c|²/r²)_+^4在真六迹与有向位置包同式，原152列与新增两腿/两端三种真空间场共同求步。
 
 整D覆盖两极/接缝全部a≤b材料胞对，子上界与父取min、整数外取界；只在有向已知端对下界以上保候选，预算尾取全部heap最大，只有初端没改才可再与旧D上取min。O3双手性与新终弦全像证明各对同实体，两个radius自0增量独立开始，D细化不得计作物理接受。
+
+
+## 2026-12-01 — 滚动真9之后32列全空间显逆横剪与两GL近弦
+
+<!-- reviewed-publication-key: r938-four-sources-for-full-spatial-fourier-shears-after-the-nine-rolling-matrix-updates -->
+
+fixed_metric_cont唯一完整核4件及dyadic_frame/temporal/旧短矩/真9恢复接口，通过；根核cfg5fb5cd11/WFbeee5822绑定官15527695059/91780B/16ef8f3e、9/159/28/8峰变及2112901398682ns，十一归档原费分离。原observer构造与真9逐字相同，保其原材料网和物理时标。
+
+16整数频对×sin/cos 32全环境系数，二阶(iκ·H−(κ·T_i)(κ·T_j))E与完整六迹；dyadic frame精确正交、n⊥κ，纵向投影不改，故任幅有显式逆。Φ1=expm1(z)/z与Φ2=(Φ1−1)/z的零点可去，前后权Φ2/Φ1−Φ2在原GL4/8各自保持，两序dN/分母导同实体。固定F0/g、phase1真末改动全域Σ|c|扣严双幅；有限观测不升级连续全reach。
