@@ -218,3 +218,5 @@
 - [H61实际精确三阶严格负号与4/11真空间后态](computations/r935-a-nonzero-cubic-stress-at-the-exact-twofold-root-and-two-measured-spatial-continuations-actual-20261201.md)：限制指定Taylor首速，独立新固定材输入继续。
 
 - [H62真实三重曲面的整个中体reach≥.30](computations/r935-the-actual-threefold-quartic-and-a-whole-midpoint-reach-of-three-tenths-20261201.md)：独立新固定g、真实5更新，有限宏幅全部几何缺口继续。
+
+- [静态经线宽度的全三阶响应与最新父的完整续形](results/R935-selecting-a-meridian-width-from-the-full-cubic-response-of-a-closed-bending-mode.md)：地态不重调，度量先静选；全母D精确、全双球及非圆端幅单独验证。
