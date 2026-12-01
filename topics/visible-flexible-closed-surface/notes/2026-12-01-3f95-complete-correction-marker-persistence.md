@@ -50,3 +50,24 @@ Both endpoint center positions then include the actual correction value, not mer
 The native center formula includes both rational original constants and their binary64 values in outward enclosures. This statement concerns the analytic R447 center/frame definition and the canonical exact-integral correction. It does not certify floating ODE evaluation, floating frame construction, or operation-level errors of the numerical Arc routine. These distinctions are printed in the receipt and cannot be removed by relabeling an archive.
 
 The source was first actually evaluated in V8 on a zero-correction algebra fixture. All four normal projections remained positive and the upper/lower argument-zero chord change was enclosed around 33/16000000. This checks the unmodified-center reduction only. A separate nonzero archived-field execution is required before applying the result to a production candidate. No optimizer step or whole-surface completion is inferred from that fixture.
+
+## Actual nonzero archived-field execution
+
+Run 46603360194, job 142489847063, executed the unchanged consumer above on the genuine nonzero tensor 0585aa8e399edcc8187a3129a253f7be41d7d4de219ca338f08727ba259e11cf, archive 8951d3d54da6c7f09f7133f3c64c3336f4834fc929b09c61c0f244acc8b1a442. The actual R447 native physical input is 0d57aa078722ddc8b0f5c5e89859d3dfbf16a02efdbdd091d932ac515743f0ad, with f16 coefficients 8ac9e49a0b6ce3a146817e7a418dd76bacf3f397897d4b31f7d9825e51a65e4a. Its immutable initial metric is eab8b5d73848c9572394128dfe2d6e7846f319c36c1c0fee3cc0a9f9f8aaec55. The full decoded run log has SHA-256 981b99f671ba7a8a09b93f3edfda71bc63f1cbb460cb4055e8e0888b96cd5c00. All identity checks passed. The computation took zero optimization steps; this is a distinct complete physical test field, not a production descendant.
+
+All 32 closed marker/time cells passed with no unresolved cells. The four absolute native-normal projections have lower bounds, respectively, 0.99999009, 0.99998437, 0.99998327, 0.99998557. Thus all four distinct curvature exponents persist for this actual tensor over the full time interval in the stated analytic-native / canonical-arc interpretation.
+
+Every identified endpoint chord changes. The following decimal intervals were rounded outwards from the exact 2^-128 integer endpoints. Their units are 10^-6 times the position unit.
+
+| Identified marks | Chord change lower | Chord change upper |
+|---|---:|---:|
+| 1, 2 | -4.789030817 | -4.789030815 |
+| 1, 3 | -2.817304071 | -2.817304069 |
+| 1, 4 | 2.056744249 | 2.056744251 |
+| 2, 3 | 5.034432387 | 5.034432389 |
+| 2, 4 | -5.239608613 | -5.239608611 |
+| 3, 4 | -4.237069730 | -4.237069728 |
+
+This proves noncongruence if these complete endpoint images are embedded, as in the lemma. Their complete endpoint embedding and reach have not been established by this consumer; the receipt states those exclusions. In particular the chord intervals are not promoted to quantitative Hausdorff lower bounds. Future optimized tensors must pass their own identity and directed marker calculations.
+
+The runner performed actual pulls at 08:02:38 UTC: public 044f9c1612919dc3ae442f30a2179a1e23cec92e and private 038d1541f71f5dfb75a469abaac853aba98cd701. The three README blobs and this topic's own queue entry were verified unchanged. Only bounded observations and reproduction source are recorded here, without generated coefficient arrays or a full certificate archive.
