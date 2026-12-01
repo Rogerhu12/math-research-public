@@ -1,0 +1,9 @@
+# Closed normal-force return on the twenty-four-update R940C sphere
+
+[Public run 46532535492](https://github.com/Rogerhu12/math-research-public/actions/runs/46532535492) completed successfully on 2026-12-01 at 00:07:01 UTC. Job 142249941506 used main head `09018b4e8be77fe73380d4a4f1da3e91e0b3c7ea`. It tested a scalar normal load and three Cartesian Poisson position components from the unchanged Green return, run 46524895684. No trial earned a spatial or material update. The parent retains its 24 spatial steps.
+
+The 184-angle rule with 23 sampled phases retained a sampled initial diameter of 9.818637390213866 including the carried physical diameter chord. The relative metric peak was .12368102242136503 on the upper patch at (.526, 14.200355012300978), with the angle in its stored lift. The largest curvature-radius product was 1.0915122974937805 on the upper patch at (.6916744186046512, 3.1386197580147477). The largest ordered-ball defect was .0002640397857333887, sign $-1$, phase index 104, from upper (.516, 5.157695442744612) to upper (.526, 5.167800390635723). Both material coordinates are carried forward. The positive defect and sampled curvature product above one are physical failures at the tested resolution.
+
+The finite-label material lower and upper readings across both rigid components were .5191314479930249 and .5267954369854987. Dividing the lower value by the sampled initial diameter gave .05287204602447564. Continuous spatial metric precision, whole reach, the required labelled amplitude and positive unlabelled displacement were not established.
+
+The recorded exclusive scientific ledger totals 3,964,074,307,107 ns. The first construction of the refined radial quadrature in the main entry ran outside its timer; that one elapsed time was not separately recorded and is additional to this ledger. Artifact 15435794896 has 103,968 bytes and SHA-256 `a87f4d7df18014ecdfeda267751e0b7970e185f592b71f3c6fc933b7c9364af8`.
