@@ -121,3 +121,4 @@ if (require.main === module) {
   process.stdout.write(JSON.stringify(result, null, 2) + '\n');
 }
 module.exports = {boundP};
+module.exports.fixedPoint = {scale,frac,add,sub,mul,div,sqrt,sqr,times,power,hull,parts};
