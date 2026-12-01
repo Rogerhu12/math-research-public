@@ -497,3 +497,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 <!-- reviewed-publication-key: r940b-h89-actual-retained-body-and-correct-composite-merit-output -->
 
 原run46726980851/job142927590482/headb393e99c17da6ef7311bddbb893021ce642b5854成功；官15537362093（1068140B，sha2562f367fa2dd3e17eae59f26c05450e280b25d60d02e2e1fc4bda1c59145aa669c），新独占4242626927409ns、真0。root已核真job/官artifact/原输出与全文修订note3a419b3。6.702690460763332只为复合merit，原draft390630错误标κ，尚未排队或发表，已直接替换；不存在已发错误结果的迁移。真实两宽全记录留官态，下次物理计算从原态续作。严材数是下界，未达阈值仅当前证书不足。
+
+
+## 2026-12-01 — 正有理整球全时间同g与reach证书及严格保持初曲面的加密
+
+<!-- reviewed-publication-key: r940b1-exact-initial-rational-all-time-metric-and-reach-certificates -->
+
+完整证明直接写results，未开展新科学数值计算。finite_angle_ultra已作唯一独立全文审查原65bcdb；root在最终7bf1bb9仅落实三条明确改正：h⁴属于平方测试、严格裕量有限终止明确假设全时嵌入、稠密性用Y减整个当前父模型。无需第二次完整门禁。近对所有四方向图和远对全ordered charts保留，对每个真实时间统一测试；法球推injectivity和reach、全初直径有界且可细分，长弦对fullO(3)材/未标记像分别给下界。固定初控、空间复制所有时控、齐次(wP,w)升阶精确保父和g0。有限终止只在真实严格裕量存在时成立，预算失败为未决，不宣称已构造合格有限等距族。

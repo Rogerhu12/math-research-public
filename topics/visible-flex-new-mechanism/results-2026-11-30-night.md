@@ -554,3 +554,5 @@
 - [H108八实际整球后态](notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md)：真八状态，各两套量测分明，严材/厚/同g尚未同时达成。
 
 - [H89保留原体的实际返回](notes/2026-12-01-astra-r940b-h89-retained-body-after-the-directed-diameter-and-local-physical-jet-fit.md)：真0、原费用及merit输出的正确含义。
+
+- [正有理全时间metric/reach与保初加密](results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md)：完整条件性认证定理；实际合格族仍待构造。

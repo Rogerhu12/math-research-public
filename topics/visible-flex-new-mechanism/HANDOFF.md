@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 21:38:47 UTC / f6b7891a8476289be75a31c1f1268d9e775ffd33**。
-私库最近实际终端 pull 为 **2026-12-01 21:38:47 UTC / 56113fb7e81e2ffbbe1ba62baf679cfc4877737d**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 21:38:51 UTC / 9b2b3cea1dd8618c3880ab7c13bb6b8aa0b056cf**。
+私库最近实际终端 pull 为 **2026-12-01 21:38:51 UTC / 78fc5283cbae2291d463ca3e7da881fac2731653**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -37,7 +37,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R940B：两个原支分别续算
 
-[B1原两支](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 旧46573662390/46582365525的完整q、费用和失败范围保原note；各自接下述真实末态。
+[B1原两支](notes/2026-12-01-r940b-stable-gradient-factorization-and-one-spatial-update-on-the-second-path.md) 原完整q/费保。新增[全时有理证书](results/R940B1-all-time-rational-metric-and-reach-certificates-with-an-exactly-frozen-initial-surface.md)：固定真F0，近对差商/远对全法球、正分母及精确保初加密；严格裕量嵌入可有限认证，不宣称等距族存在或优化收敛。
 
 
 [B1变pole真1](notes/2026-12-01-astra-r940b1-one-actual-variable-pole-spatial-update-and-the-original-initial-reach-samples.md) 46727691711/15536210622，新2422250914522ns、真1，η.044826/κτ1.338345/球+5.0873e−6/材.025676×sampleD；独宽材.44310却η545.58/κ1.97e6。原physical0两读κτ1.277772，须放真F0；全q/费保原谱系，下一正有理整两端保原g。
