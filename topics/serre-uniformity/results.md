@@ -1,5 +1,7 @@
 # 结论索引
 
+- **真实权二整同余深度、原点和及镜像比例**：[R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。
+
 - **反向Möbius点在全部独立素指标下整本原**：[R1709](results/R1709-original-reverse-Mobius-point-integral-primitivity-for-all-prime-indices.md)在原四固定d、全部各自充分大r,p及混合分母号下，反向P_A在变动二扭的完整有理MW格整本原，不假秩一。真实Hessian恰±rG并给2hat h(P_A)=r²hat h(G)+O_d(1)；大素一次/三次除点的立方传递及固定小素Lattès三盖Faltings先迫整除指数n|rad(Z)²。奇重分母给(3p/2−2)Σ_odd m_i logi≤(2r²hat h(G)+O)/n²+O；若n>1，某i|n的原G约化阶r迫n≥(√r−1)²，与前式矛盾。故n=1，无r/p窗；另一扭的β_F指定局部值仍待。
 
 - **同一中心值和扭因子下界给增长饱和窗**：[R1707](results/R1707-original-CM-central-value-squarefree-twist-lower-bound-and-Prym-saturation-window.md)同一β_F≠0在中心L≠0时经完整CM秩零BSD和交替Sha配对给p²|#Sha，全Tamagawa乘积保留。固定5/7的统一挠界、真实极小实周期及BH本原扭估计给D≳p^(16/7−δ)，另有有效Dlog(2D)≳p²。与1704奇切触预算合并，在r²hat h(G)/p²≤(16/7−δ)logp的增长窗，原同扭四方向pⁿ像为(Z/pⁿ)⁴，或同一L中心为零。负根数、全中心零及窗外均保，四方向不冒充β_F。

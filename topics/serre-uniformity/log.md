@@ -62,3 +62,10 @@
 - [R1709](results/R1709-original-reverse-Mobius-point-integral-primitivity-for-all-prime-indices.md)在原四固定d、全部各自充分大r,p及混合分母号下，反向P_A在变动二扭的完整有理MW格整本原，不假秩一。真实Hessian恰±rG并给2hat h(P_A)=r²hat h(G)+O_d(1)；大素一次/三次除点的立方传递及固定小素Lattès三盖Faltings先迫整除指数n|rad(Z)²。奇重分母给(3p/2−2)Σ_odd m_i logi≤(2r²hat h(G)+O)/n²+O；若n>1，某i|n的原G约化阶r迫n≥(√r−1)²，与前式矛盾。故n=1，无r/p窗；另一扭的β_F指定局部值仍待。
 - O1§§1/3/4、global全文独审，root全文和R1697局部源终核。k=ℓ/ℓ³逐素支付立方值、Hessian与固定群；小ℓ三盖亏格(3ℓ²−1)/2的Faltings例外仅依d。固定A的解扭高度及同一全局[2]R求和保全奇重质量。
 - 最后以原M_d(F_i)的真实r阶消去所有r/p限制：任n>1有n≥r/2，右边固定而左边≥(3p/2−2)log(p−1)。P_A的整本原性不等于另一平方类β_F的局部非零，也未排原完幂。R1707单推e55e5df09c22f6888de77470f3eb7b6d76063ed9；H前态逐字归档。继续正向原点和指定局部门。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1708 原权二整深度与实际LT点和
+
+- [R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。
+- global全文、O2§§3–5及新比例独审，root全文/原1269与Rouquier、Savitt修正本、Tsuji原文终核。W[ε]强可除族的晶体条件随忘ε保留；本原商基准比较免假exp*格单位。各p层真实投影/transfer不除wild次数。
+- 两高槽由同一有源泛函和原五平滑全局单位联系，−4包含D^σ=−D且ζ_p基固定；不再寻找它们不能同时为零。A_p特征零非零来自原角L(1)，其s次方整范数只在所选p位用同余下界，所有复嵌入统一界。R1709单推ba47ab30a2b5cdad2d3b3f082ebea1d8eab1d7ce；H逐字前态归档。原指定u_d非零/全E一致性仍未付，O0–O6全OPEN。无数学程序。

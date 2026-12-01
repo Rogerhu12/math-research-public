@@ -24,6 +24,8 @@ R1696/97在四固定d、独立充分大r,p及混合号原输入下，已分别�
 
 ## 原最低型的完整整格门
 
+[R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。
+
 R1685实际Zp整下降和Fp公共数字、R1687真高权CM首p、R1689有向二层ray前驱已完成；全Hecke、companion/G★与wild除p顺序、浅/两导零/Weston例外均沿前态和原文保留。高权迹相容不替代1705的真实权二型。
 
 [R1706](results/R1706-original-Hurwitz-two-digit-carry-and-finite-deep-coordinate.md)对同一物理z(v)的积分给首p²分母以前的整窗；p=6k−1时准确保留F₀=f(t)A(t^p)+t^(5k−1)E(t^p)的异常进位块，E常数由Wilson显式给定。原G_d成为安全权n=(k−1)p+2k的完整多项式系数；在Fp[T,t]/(T^k,t^p−T)中等价两位读取及导数式。与1705合得p|η所需的同一系数零，未证明其恒非零；指定u_d仍待。
