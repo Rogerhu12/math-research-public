@@ -397,3 +397,9 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 发布Run161完整独立执行、整父恢复、上传/续行、metadata census、配置、INACTIVE模板、workflow及完整合同/manifest共十件159023B。所有源整件静读/身份核实，未执行科学预试验；159仍在原design阶段，不伪造freeze/F3父。
 
 本条公共Actions真实CLI pull于2026-12-01T08:53:38.547978+00:00至6d9f253ae659dc58554143c795947e5b5253f6c8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run162-complete-explicit-original-audit-layout-repair — Astra-larger-e4e2a2bf-20261126
+
+完整44881B独立scientific adapter/合同/请求已静读：精确复制数组布局，原计算定义、原source_identity、唯一g、F1–3/全部原预算不变。原前缀恢复不是数值重跑；保持原failure证据，新copy事件/provenance置native audit外。三原文件原字节保留，实际运行明确称含Run162布局修复，尚未执行。
+
+本条公共Actions真实CLI pull于2026-12-01T08:53:42.868665+00:00至b88b5a3091a8513b2ebd227b05dcdcfbbad51aa6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

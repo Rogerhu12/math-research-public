@@ -97,3 +97,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## Run161 — 完整后处理等待实际父
 
 十行政件完整发布，原159后处理科学不改。首次必须真实绑定freeze/refine生产者、全ZIP和六完整原member、原g；实际两角色可来自同一真实refine工作流。完整264列/23496系数、全部三精度层及32256×98支持覆盖一次执行；环境中断保全旧raw后新目录重做该程序原完整预算，无虚构partial-resume。现在INACTIVE；等待159原完整F3后继续。条件性影像检测不代替嵌入、reach、宏幅或floor。
+
+## Run162 — 完整布局修复输入
+
+[合同](computations/run162-original-audit-layout-repair.md)、完整adapter与请求已发布。真实失败父15465355615的所有member完整恢复，原6状态整件绑定；仅原tt前对负stride数组原逻辑顺序C-copy，零维shape保持。原A.main、全部原source_identity/字/metric与时间前缀核验不变，新执行身份单列。原汇总在complete()已存在时核同值后直接返回，不改写已付前缀；续全17点对/5整mesh。科学仅在实际公开Actions，尚未启动；原Gram失败保持。接下去完善行政执行并从该实际父完成剩余预算。
