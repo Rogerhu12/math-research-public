@@ -124,6 +124,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B可积极§§7–8](results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md)：真闭纬极值给σmin与横极干涉B；混合Gram仅j-simple，degree4m−2实多项式的4m−1真可达节点给ηH≥|dρj|(σ−|Lj|B)+。全部active材level只跨≤2维且profile解析时双sheet迫固定物理坐标，闭面刚性；当前4tetra/自由XYZ未排，双sheet有限差可作真仿射约束。
 
+- [R938独立h0真2后失败](notes/2026-12-01-r938-two-updates-on-the-induced-compact-metric-before-a-candidate-tangent-factorization-failed.md)：15512519630保真实两步及未印原fee，g4182bbaf…；初g本身到机器精度而初κτ1.658/球1.685坏，末真2η1.817735/κτ2.083273/球1.984017。临时候选切向Gram浮Cholesky非正不证精确失秩；从真2恢复缩图/纯XYZ，固定g不加ridge、两端幅约束保留。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -709,3 +709,12 @@ G=L(min)R(max)的导jump=−D，H13G=Dδ，双三角对称加载公式符号正�
 根完整核5495d14新增§§7–8，43aac4原§1–6逐字prefix保。在n·X闭level极值，unit-g真dX(T)在Re/Im Lj的面，故≥σmin，null时|Lj|/sqrt2；其余pole在iu的真系数u/ρl(1/|u−ρl|+1/(u+ρl))给干涉上界。dρj(T)=0消本double，Qj度4m−2、P(iu)=2iuΠ(ρl²−u²)²·dρj(N)Lj·Areg(T)，真实时间可达节点Lagrange给(12)，无miss2或degree。大H/小余式可能不给数值隙，额外非stationary底需自己的时间项。
 
 新闭类精限所有ρj正仿射、方向span≤2、profile单变量实解析。两真实sphere-sheet位移G相同，Gram相减消G²，每simple residue迫Lj·dδX=0；嵌入使δX内非零/边0，选dδX非零开矩形并避有限analytic零集。两独立pole的共同实法线分别仅依u/v故恒线；所有非恒定仿射ρj在矩形取开值区间，解析延拓给全部Lj在同物理平面。根读取并核对所引用R938全闭固定坐标路径定理（C²浸入、dFt时间连续已足，无凸性要求）后沿用，不重做/重刊旧定理。有限式(13)以M=g++g−白化，双误差差的Loewner和精给η而非2η；固定不同背景后仿射常项补齐。四tetra跨3维和额外XYZ不受该子类排除。
+
+
+## 2026-12-01 — 独立h0真2后新候选Cholesky失败与完整存态
+
+<!-- reviewed-publication-key: r938-two-actual-updates-on-the-independent-compact-metric-before-a-candidate-cholesky-failure -->
+
+根全文核578f84 note及job142801209359：新target4182bbaffbfedec443f872404712fc80b7bceb1eb48034f31abf8390b064a5dc由原七步/25图 physical0一次冻结，实际两网初g误差4.996e−15/6.883e−15，初κτ1.65813584/ball1.68488990已坏。两真实保留分别visit6/12，最后η1.8177354739119451/κτ2.083273334011713/ball1.9840174770117598、minλ.4591156416747066，真实峰physical .75/.2401/.22，0有限重合。
+
+随后272行net.observe真候选在evaluate Cholesky中np LinAlgError；其当前label、trial系数hash和科学费未印，不能以wall时长填账或断言真实rankloss。exception最后保存后官上传15512519630/69235B/SHAe82a7da03921bee2061d5ad9fbe49ec53c7e2693ad3dc22b4a3d3a983005943c成功，run46691875209/headf8e78dfcfbcdc836df952cf38a2c9fad9b3cd3ee。后继先官档读q/旧图/费再新求解，不重复原2；固定g不加ridge，数值失稳trial只缩其新图或纯XYZ。
