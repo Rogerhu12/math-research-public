@@ -51,18 +51,18 @@ jobs:
           echo "$sum  parent.zip" | sha256sum --check
           unzip -p parent.zip summary.json > parent.json
           test -s parent.json
-      - name: Read the original higher-channel attempts without recalculating them
-        if: matrix.mode == '2'
+      - name: Read the prior failed initialization's original cost and state
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
+          MODE: ${{ matrix.mode }}
         run: |
           cfg="$PROJECT/computations/run-r935-zero-vertical-mean-through-all-loads-with-independent-periodic-rotation-bearings.json"
-          artifact=$(jq -r '.read_wronskians.artifact' "$cfg")
-          sum=$(jq -r '.read_wronskians.sha256' "$cfg")
-          curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o received.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
-          echo "$sum  received.zip" | sha256sum --check
-          unzip -p received.zip summary.json | jq -c '.wronskians[] | {k,attempts:[.attempts[] | {error,left,right,signed_wronskian_with_projective_gauges}]}'
+          artifact=$(jq -r --arg mode "$MODE" '.prior_initialization[$mode].artifact' "$cfg")
+          sum=$(jq -r --arg mode "$MODE" '.prior_initialization[$mode].sha256' "$cfg")
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o prior.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
+          echo "$sum  prior.zip" | sha256sum --check
+          unzip -p prior.zip summary.json | jq -c '{prior_failed_initialization:true,status,exception,accepted,costs,exclusive_science_ns}'
       - name: Continue the complete ring poses and the original full spatial coefficients
         env:
           MODE: ${{ matrix.mode }}

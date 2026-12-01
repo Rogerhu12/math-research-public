@@ -185,9 +185,14 @@
     0.55,
     1.6
   ],
-  "read_wronskians": {
-    "run": 46608818879,
-    "artifact": 15467462605,
-    "sha256": "de1c15fae5668a050995bb2bc3f5889519b7c7b10679078085dfe1b624dafae3"
+  "prior_initialization": {
+    "2": {
+      "artifact": 15469695408,
+      "sha256": "6cfee184a4e093616dce74b3eb45af2f68d5c57a9dec52229b14d63171d69711"
+    },
+    "new3": {
+      "artifact": 15469501681,
+      "sha256": "ab78245ec08b65afbbbbba3125554d141546c06593ac88916009d2b46b015955"
+    }
   }
 }

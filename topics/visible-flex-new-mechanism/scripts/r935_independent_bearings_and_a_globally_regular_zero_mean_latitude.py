@@ -93,8 +93,8 @@ class PhaseBody(Posed):
         yy=apply(self.integral,2);yy[:,2]+=zc[2,rev]
         v=apply(self.evaluate,0);yv=apply(self.evaluate,1);vv=apply(self.dangle,0)
         s=self.sin[:,None];c=self.cos[:,None]
-        real=np.stack((y,v/s),axis=1);cross=yv/s-c*v/s**2
-        H=np.stack((yy,cross,cross,vv/s**2+c*y/s),axis=1).reshape(-1,2,2,3)
+        real=np.stack((y,v/s),axis=1);mixed=yv/s-c*v/s**2
+        H=np.stack((yy,mixed,mixed,vv/s**2+c*y/s),axis=1).reshape(-1,2,2,3)
         out[ix,0]=p;out[ix,1:3]=self.frame@real
         E=np.einsum('nai,nbj,nijd->nabd',self.frame,self.frame,H)
         out[ix,3]=E[:,0,0];out[ix,4]=E[:,0,1];out[ix,5]=E[:,1,1]
