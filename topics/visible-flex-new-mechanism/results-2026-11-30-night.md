@@ -91,3 +91,5 @@
 - [四个自由真圆角与两个相邻材料tip](results/R938-four-moving-round-corners-and-the-two-adjoining-material-tips.md)：整个正K角位置/切向界及跨真实零K接缝的tip界，帽的世界刚姿保持自由。
 
 - [强初g恢复全长后的真实113次更新](notes/2026-12-01-r938-113-changes-after-restoring-full-length-on-the-strong-sphere.md)：面积/最小谱改善仍未合格，后继保真全场并联动四自由球角、tip及完整负K/极路。
+
+- [有理材料旋转的全时间二次闭性控制](results/R940B-quadratic-time-controls-for-a-rational-rotation-field-on-the-material-sphere.md)：全有限四元数场、Bernstein时间锥、真实Green载荷与C²时域匹配。
