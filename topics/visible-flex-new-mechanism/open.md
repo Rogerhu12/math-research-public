@@ -83,6 +83,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R935 H89自由Cayley输入](results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md)：真Taylor两切在truncated ring极分解，补normal后R和Cayley各阶全球独立于whitening。原g误差到m阶真零当且仅当新coframe同原到m阶；binary各阶残差另记。固定u下全时Bernstein缺口对m+1/m+2阶全XYZ改形严格仿射，保原首m阶，给两真实腿的新正向输入。
 
+- [R938近g弱H矩](results/R938-weak-signed-mean-curvature-moments-detect-material-scale-motion-near-a-fixed-sphere-metric.md)：两C²端首形式只C⁰趋同一C¹球面g、主曲率统一界、同固定材dAg的一个全局±号H差弱趋0，则O3材料位移趋0。法场等度连续/Jacobian饱和/弱Codazzi保全球结论，故某有限稠密矩字典检测宏幅；m,c,η*未数值化，不授1e−6。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
