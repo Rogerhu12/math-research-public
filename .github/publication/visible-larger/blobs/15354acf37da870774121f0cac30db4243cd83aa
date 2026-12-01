@@ -1,0 +1,27 @@
+{
+  "schema": "run164-root-only-original-first-launch-request-v1",
+  "status": "INACTIVE_MAIN_SOURCE_ACTUAL_S_PENDING",
+  "authorize": "DO_NOT_START",
+  "source_commit": "",
+  "admin_source_commit": "",
+  "admin_control_ref": "visible-larger-run164-control",
+  "packet_manifest": {
+    "path": ".github/administrative/visible-larger-run164/run164-packet-manifest.json",
+    "bytes": 12599,
+    "git_blob_sha": "38747bfc8e2fd6c52bac7cbdb0fbd468c5d9fc65",
+    "sha256": "90bcd7f2c01ba4d83b168d85416ee8f4f48e675bbf96bbecf22439bae0e747a9"
+  },
+  "launcher_source_sha256": "4bf49ff38fc94aec248980ab080d4f3ef4a1f5d0fc99118aafa33b3c72ce070c",
+  "scope": "This complete source is INACTIVE. Root supplies actual scientific S after its ordinary publication, updates its config/manifest/request binding, then publishes administration to obtain independent A. Only a separate launch-ref request may set A and START_THE_COMPLETE_ORIGINAL_RUN164; main stays INACTIVE.",
+  "inputs_when_active": {
+    "root_run": "",
+    "phase": "design",
+    "parent_run": "",
+    "parent_attempt": "1",
+    "parent_phase": ""
+  },
+  "original_budget": "12 complete original seeds; D1/D2/D3 96/128/160; one entire-parent freeze; F1/F2/F3 160/192/224; all original audit points and five whole meshes. No local science, stage-count reduction or extra scientific gate.",
+  "existing_run_policy": "Never rerun an ambiguous first-launch POST. Read actual intent/dispatch receipts and existing selected-workflow runs; continue only true complete original parents.",
+  "science_started": false,
+  "actual_scientific_run": null
+}

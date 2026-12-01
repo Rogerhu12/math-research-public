@@ -1,0 +1,357 @@
+{
+  "schema": "run164-rank-one-torus-frozen-initial-world-v1",
+  "run": 164,
+  "status_at_preparation": "Complete original scientific input, unexecuted",
+  "scientific_directory": "scripts/run164_rank_one_torus",
+  "environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 float64",
+    "maximum_torch_blas_threads": 4,
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "mpmath==1.3.0",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+  },
+  "input": {
+    "topology": "closed oriented torus; original q and v are independent angles modulo 2pi",
+    "phase": "0<=T<=1, alpha=pi*T/2, e=sin(alpha/2), lambda=1-(61/100)*e, beta=2*arcsin((29/25)*e)",
+    "epsilon": [
+      1,
+      100
+    ],
+    "rho": [
+      3,
+      10
+    ],
+    "physical_constants_binary64_order": [
+      "epsilon=1/100",
+      "rho=3/10",
+      "shrink=61/100",
+      "clock_factor=29/25",
+      "pi"
+    ],
+    "center": "C(q)=(cos q,sin q,epsilon sin(2q)); exact R1280 shifted center lambda*C plus the parallel vector with components rho*(exp(i beta)-exp(i alpha)).",
+    "position": "Closed form of R1280 (1) in original q,v. Unit T=Cq/|Cq|, B=(Cq x Cqq)/|Cq x Cqq|, N=B x T. E=-er, D=T x E, P=asin(2epsilon*sin(2q)/sqrt(1+4epsilon^2))/2. Add Re(a*exp(-iP))*E+Im(a*exp(-iP))*D and rho*(N*cos(v+beta)+B*sin(v+beta)), a=rho*(exp(i beta)-exp(i alpha)). All spatial derivatives come from this one analytic position.",
+    "material_anchors": {
+      "q": [
+        "0",
+        "pi"
+      ],
+      "v": [
+        "pi"
+      ],
+      "action": "Cartesian positions at exactly these two q,v labels and at all movie phases. Value-only projection; all spatial jets and all other section points remain free.",
+      "q_cardinal": [
+        "(1+cos(q))/2",
+        "(1-cos(q))/2"
+      ],
+      "v_cardinal": "(1-cos(v))/2"
+    },
+    "F0": "19200 real coefficients [80,80,3], common constant Cartesian shape field. Entire descriptor+source freeze once. Exact target is actual G(F0), including its off-diagonal coefficient.",
+    "time_basis": "T_normalized*cos(j*acos(2T_normalized-1)), j=0..nt-1; real XYZ words [nt,2nr,2nm,3]",
+    "spatial_basis": "Hierarchical C2 periodic cubic translates in the two original material angles (no warped moving chart). Initial tensor at every phase, independent unconstrained XYZ tensors times the time basis and the two-position projector.",
+    "active_F0": "first min(2nr,80)*min(2nm,80) controls per XYZ in design, all 19200 words frozen even if zero",
+    "actual_parent_binding": "All states include r164_physical_constants float64 array; shape-sensitive SHA256 and byte-for-byte equality to this analytic evaluation. F0 hash binds source identity, baseline source digest, these evaluations and all 19200 selected coefficients.",
+    "material_and_reach_scope": "R1277/R1280 give the anchored endpoint half-chord difference >.730 and uncorrected D0<2.601. General words preserve that pair by cardinal projection, but their diameter and full normal tube require their own bounds; D0 is bounded using every selected W0 coefficient."
+  },
+  "design_seeds": [
+    {
+      "seed": 0,
+      "rng": 164000,
+      "fixed_sigma": 0,
+      "movie_sigma": 0.00035,
+      "override": "all-zero initial and time coefficients"
+    },
+    {
+      "seed": 1,
+      "rng": 164001,
+      "fixed_sigma": 0.00012,
+      "movie_sigma": 0.00035,
+      "override": null
+    },
+    {
+      "seed": 2,
+      "rng": 164002,
+      "fixed_sigma": 0.00024,
+      "movie_sigma": 0.00035,
+      "override": null
+    },
+    {
+      "seed": 3,
+      "rng": 164003,
+      "fixed_sigma": 0.00036,
+      "movie_sigma": 0.00035,
+      "override": null
+    },
+    {
+      "seed": 4,
+      "rng": 164004,
+      "fixed_sigma": 0,
+      "movie_sigma": 0.0007,
+      "override": null
+    },
+    {
+      "seed": 5,
+      "rng": 164005,
+      "fixed_sigma": 0.00012,
+      "movie_sigma": 0.0007,
+      "override": null
+    },
+    {
+      "seed": 6,
+      "rng": 164006,
+      "fixed_sigma": 0.00024,
+      "movie_sigma": 0.0007,
+      "override": null
+    },
+    {
+      "seed": 7,
+      "rng": 164007,
+      "fixed_sigma": 0.00036,
+      "movie_sigma": 0.0007,
+      "override": null
+    },
+    {
+      "seed": 8,
+      "rng": 164008,
+      "fixed_sigma": 0,
+      "movie_sigma": 0.00105,
+      "override": null
+    },
+    {
+      "seed": 9,
+      "rng": 164009,
+      "fixed_sigma": 0.00012,
+      "movie_sigma": 0.00105,
+      "override": null
+    },
+    {
+      "seed": 10,
+      "rng": 164010,
+      "fixed_sigma": 0.00024,
+      "movie_sigma": 0.00105,
+      "override": null
+    },
+    {
+      "seed": 11,
+      "rng": 164011,
+      "fixed_sigma": 0.00036,
+      "movie_sigma": 0.00105,
+      "override": null
+    }
+  ],
+  "seed_construction": "NumPy default_rng specified seed. Normal XYZ values in first 8x8 blocks of W0 and first time coefficient; all other coefficients zero.",
+  "stages": [
+    {
+      "name": "D1",
+      "nr": 12,
+      "nm": 12,
+      "nt": 3,
+      "outer_steps": 96,
+      "krylov_steps": 64,
+      "metric_free": true
+    },
+    {
+      "name": "D2",
+      "nr": 24,
+      "nm": 24,
+      "nt": 4,
+      "outer_steps": 128,
+      "krylov_steps": 96,
+      "metric_free": true
+    },
+    {
+      "name": "D3",
+      "nr": 40,
+      "nm": 40,
+      "nt": 5,
+      "outer_steps": 160,
+      "krylov_steps": 128,
+      "metric_free": true
+    },
+    {
+      "name": "F1",
+      "nr": 56,
+      "nm": 56,
+      "nt": 6,
+      "outer_steps": 160,
+      "krylov_steps": 160,
+      "metric_free": false
+    },
+    {
+      "name": "F2",
+      "nr": 72,
+      "nm": 72,
+      "nt": 7,
+      "outer_steps": 192,
+      "krylov_steps": 192,
+      "metric_free": false
+    },
+    {
+      "name": "F3",
+      "nr": 88,
+      "nm": 88,
+      "nt": 8,
+      "outer_steps": 224,
+      "krylov_steps": 224,
+      "metric_free": false
+    }
+  ],
+  "stage_grid": {
+    "solve_quarters": 4,
+    "solve_meridian_per_quarter": "2*nr+5 cosine midpoint stations plus 21 supplemental angular stations on the original material quadrant",
+    "solve_transverse": "4*nm+8 full periodic values",
+    "solve_times": "2*nt+5 Lobatto",
+    "holdout_meridian_factor": 2,
+    "holdout_transverse_factor": 2,
+    "holdout_times": "2*nt+9 Lobatto",
+    "holdout_transverse_offset": 0.314159,
+    "block_rows": 24,
+    "additional_training_offset_units_1_over_512": [
+      0,
+      0.125,
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "additional_holdout_offset_units_1_over_512": [
+      0.375,
+      0.75,
+      1.5,
+      3,
+      6,
+      12,
+      24,
+      48
+    ],
+    "supplemental_placement": "At each quadrant start include the nonnegative offsets in units 1/512; reflect each positive offset about its end. Holdout uses original and additional offsets."
+  },
+  "optimizer": {
+    "method": "Matrix-free JVP/VJP SciPy LSMR; no dense Jacobian",
+    "line_search_trials": 10,
+    "initial_damping": 0.001,
+    "initial_trust": 4,
+    "lsmr_forcing": "min(1e-3,max(1e-11,.02*sqrt(max(cost,1e-30))))",
+    "lsmr_conlim": 1000000000000,
+    "accepted_damping": "max(1e-16,damping/2)",
+    "rejected_damping": "min(1e12,damping*8)",
+    "accepted_trust": "min(32,trust*(1.25 if line_factor==1 else .9))",
+    "rejected_trust": "max(1e-8,trust/2)",
+    "execution_block_outer_steps": 32,
+    "world_preconditioner": ".35/[1+(.08 effectiveGridQ)^2+(.08 effectiveGridV)^2]/[1+j_time^2]",
+    "metric_preconditioner": "same spatial weight on W0, only currently active modes in design; all frozen coordinates held identically at all F stages",
+    "center_preconditioner": "No separate center variable",
+    "outer_rule": "Every original outer count completes. LSMR may meet its own declared backward-error stop before its ceiling. Each 32-step worker is only a continuation unit.",
+    "actual_implementation": "Unchanged pinned Run158 numerical engine with full matrix-free JVP/VJP and true LSMR stopping. Run164 overrides Cartesian field, source/metric bindings, state persistence, seed, physical reports, freeze and prolongation."
+  },
+  "physical_inequalities": {
+    "control_diameter": "2.601+6M where M sums the maximum Euclidean F0 coefficient norm over every pair of active hierarchy generations. Final audit independently uses all 19200 binary coefficients and exact rational L1 upper bounds.",
+    "area_minimum_normalized_by_rho": 0.3,
+    "curvature_factor_times_D0": 0.1,
+    "normal_chord_target_over_D0": 0.1,
+    "macro_design_ratio": 0.201,
+    "macro_required_ratio": 0.2,
+    "coarse_pair_samples": "all ordered pairs on (12+2*stageindex)*(16+2*stageindex) positions at every training phase; same whole torus at held-out phase list",
+    "objective": "all 3 actual metric components + normalized actual/current and F0 area lower positive parts + .3 focal positive part, divided by sqrt(full grid count). All complete coarse normal-chord residuals normalized by rho^2/n/sqrt(timecount) and 10 times two-mark whole-D0 positive part."
+  },
+  "freeze": {
+    "required_original_designs": 12,
+    "required_stages": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "score": "held-out max-operator Gram plus 100*max of positive violations of current/initial normalized area, focal, signed normal chords and two-mark >=.201*whole D0 control; then lower seed",
+    "tie_break": "lower seed",
+    "times_per_input": 1,
+    "atomic_order": "Write and verify selected complete frozen_input.npz, then write frozen_metric.json as last completion marker",
+    "resume": "Existing entire ranking, source, manifest, stage counts, seed, actual state bytes and metric descriptor must agree; partial freeze completes the identical choice.",
+    "failed_design": "Explicit failed best-attempt status; all original F1-F3 and full audit still run.",
+    "metric": "All 19200 selected original binary64 initial Cartesian coefficients, analytic baseline source SHA256, five original constants and complete selected D3 state, frozen once."
+  },
+  "audit": {
+    "common_grid": {
+      "name": "A1",
+      "stages": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "meridian_gauss_per_quarter": 96,
+      "transverse": 384,
+      "times": 33,
+      "integral_gauss_per_quarter": 40
+    },
+    "dense_grid": {
+      "name": "A2",
+      "stages": [
+        "F3"
+      ],
+      "meridian_gauss_per_quarter": 160,
+      "transverse": 640,
+      "times": 65,
+      "integral_gauss_per_quarter": 64
+    },
+    "additional_stations": "Original material q over four quadrants. Add both signs of all 1/512 offset units [0,1/8,1/4,3/8,1/2,3/4,1,3/2,2,3,4,6,8,12,16,24,32,48,64] at each quadrant. Record eight separate true material positions q=j*pi/2, v=0,pi and the two actual pinned positions.",
+    "normal_pairs": {
+      "time_nodes": 17,
+      "meridian_nodes_per_quarter": [
+        33,
+        17,
+        17,
+        33
+      ],
+      "transverse": 192,
+      "extra": "Sixty distinct fixed q labels (j+(3i+k)/101)*pi/2, j=0..3, i=0..4, k=1..3 plus both anchors. Every mesh and normal sample uses their full union.",
+      "ordered": true,
+      "block_rows": 128
+    },
+    "material_frames": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "mesh_formats": [
+      "whole-t{i}.npz with true coordinates/normals/material and faces",
+      "whole-t{i}.obj",
+      "whole-t{i}.png"
+    ],
+    "mesh_checks": "full torus periodic seam closure, nonincident face pairs via AABB+SAT, degenerate/indeterminate flagged",
+    "whole_D0": "Round upward on 2^-20 the rational 2601/1000+6M_1 with exact frozen per-generation coefficient L1 maxima.",
+    "material": "Round 73/100 down on the 2^-20 grid. Return actual two labelled positions, half-chords and their difference, and determinant +/-1 orthogonal Procrustes RMS on those same two locations.",
+    "floor": "same common three full levels, whole dense long double direct derivative-difference versus float64; no fabricated zero, no early stop, no continuous floor/embedding certification from finite results",
+    "continuous_gram_certificate": false,
+    "global_reach_lower_bound": null,
+    "topic_complete": false,
+    "raw_mesh_size": "Every original mesh is archived at its actual size; no raw artifact size affects scientific acceptance. Repository per-file policy applies only to committed files."
+  },
+  "commands": {
+    "design": "python -u scripts/run164_rank_one_torus/run164_torus_solver.py design --seed SEED --out OUTPUT/seed-NN",
+    "freeze": "python -u scripts/run164_rank_one_torus/run164_torus_solver.py freeze --design-root ALL_TWELVE_DESIGNS --out OUTPUT/frozen",
+    "refine": "python -u scripts/run164_rank_one_torus/run164_torus_solver.py refine --frozen ORIGINAL_FROZEN --out OUTPUT/refine",
+    "audit": "python -u scripts/run164_rank_one_torus/run164_torus_audit.py --frozen ORIGINAL_FROZEN --refinements COMPLETE_REFINEMENTS --out OUTPUT/audit"
+  },
+  "completion": {
+    "gram_threshold": 0.000001,
+    "material_ratio": 0.2,
+    "reach_ratio": 0.1,
+    "all_E3_including_reflections": true,
+    "continuous_all_time_and_machine_floor_paid_by_this_packet": false,
+    "topic_completion_claimed": false,
+    "whole_D0": "Analytic baseline upper plus all original binary F0 coefficient blocks; two exact pinned endpoint positions yield a separate global material bound."
+  }
+}
