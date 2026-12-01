@@ -1,6 +1,6 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 17:11:49 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 17:12:34 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/1ea90b7b8fd3204e18d4bc25afb9a7fafd0b0e7e/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
@@ -40,6 +40,8 @@ geometry43584188751/26仅在同η0 wholecore+caps C0≤1e−4、|δν|≤1e−5�
 
 - 利用R306完整原轴receipt不重筛，原prefix128/256费也降到.079899/.040696；所有新增普通轴的双向有限反馈、原96约束和均值依然保留。只付2548物理∞；有限体、另端、CG仍待。
 
+- 此前R288未付的正侧全部径向源和两端已按原stable/Robin完成；全量宽上界属有限秩，负c³²/其余自然方向/原高度一次和全腰逆保留。
+
 ## 正在闭合的主线
 
 POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCHARTS/RAW96已成。R154五负根、R169负particular、R164/R162 DtN onto/逆61375、R179齐次height返回均保；它们不免真正96⊕∞物理Schur与非线性同解匹配。
@@ -71,4 +73,5 @@ R266完整3073格及全部旧right接收已成，R312新GΓ独立收费全稿亦
 
 
 
-<!-- astra-api-read --> 接口逐差已核至1b007c0241016f47b684c858ae8de3fe0cad5e48；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
+
+<!-- astra-api-read --> 接口逐差已核至8f2bf995c8554f3d4194642daac7b4a7e2dc0369；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。

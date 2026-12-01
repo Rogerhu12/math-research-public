@@ -526,3 +526,5 @@
 - [用原普通数论坐标筛接2548全无限真物理源](results/R306-infinite-adjacent-source-on-exactly-sieved-ordinary-directions.md)：原投影顺序下按真实二次无理率逐dyadic模4筛10560个候选；原7轴外另留0/64/256/631个普通轴后，2548全部∞本地、两次J及独立均值右费降至4.193/.267/.113/.079，保留完整有限反向反馈。
 
 - [真实高自然投影下的完整密度余项与低普通输入泄漏](results/R307-high-natural-projection-of-the-true-density-error-and-low-ordinary-inputs.md)：在真正高自然投影上把R293密度差压至3.2e−7；真角条带排清普通k≤945804对该高尾的泄漏。R306的631轴只需另收490个，128/256/490个新排序原普通轴后整2548∞费用低于.062537/.031670/.018912。
+
+- [Receive the 32 complete physical positive graph corrections on four natural inputs](results/R308-all-32-physical-positive-graph-errors-and-four-natural-right-directions.md)：R288的32个真实正图列各自到R235切全收，原四自然方向joint<99.671；保97:100后全余28项joint<.011549、每mean<.005917。
