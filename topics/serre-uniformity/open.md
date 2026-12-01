@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1652](results/R1652-prescribed-Mordell-row-and-exact-finite-level-lifts-at-the-original-support.md)在R1649秩一支，原同B且其它地方真正finite的pⁿ提升恰由n≤j_*与唯一Mordell行控制：n≤b自动，b<n须C_b(W)=Σ_B3ma·b_ℓ(δ(W/pᵇ))=0。保每个ℓ的完整v_p(ℓ+1)、Fr平方/2、独立当地根及同一p位任意finite lift；允许层的准确类数为(7)。0<b<j_*且唯一最低位时，同B最高层降为b；未断言原B实际必满足该条件，全H¹上界仍j_*。
+
 [R1649](results/R1649-rank-one-Mordell-generator-and-cross-residues-at-the-actual-negative-primes.md)在s4、h₀非单位且B₄≠0的原支，由好超奇CM逆定理得同一E有理/解析秩一且Sha[p∞]=0。唯一全局λ把普通类写成λδW；原所有负位的整Frobenius平方为−ℓ，故实际余数读作−λ[(ℓ+1)/p]W̄，回有理线除二。c=0给同B的交叉幂剩余式(4)，保有向Artin均匀元。三系数塔的精确full H¹深度与另两普通Selmer入口均已付；所有B倍点同时零及非CM Sha支仍保留。
 
 [R1647](results/R1647-good-prime-integral-unit-coordinates-and-weight-p-single-divisibility-exclusion.md)s4自然χ的浅层AH完整整格给真补读数B₄=(h_(p−1)^σ−h_(p²−1))/p²−h_(p²+p−2)^σ。中心非单位时c=0恰B₄≠0，且该支给唯一z_p=η_p普通类；B全零仍可。正根数下原权p高值不可能只被p除一次；中心非单位时两个高值在p²且B₄=0，给原模p³约束。保两混合σ、实际r=ϖ^e/p和完整尾，不以浅log值当整坐标。

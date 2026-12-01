@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一原B上的有限层提升与唯一Mordell行**：[R1652](results/R1652-prescribed-Mordell-row-and-exact-finite-level-lifts-at-the-original-support.md)在R1649秩一支，原同B且其它地方真正finite的pⁿ提升恰由n≤j_*与唯一Mordell行控制：n≤b自动，b<n须C_b(W)=Σ_B3ma·b_ℓ(δ(W/pᵇ))=0。保每个ℓ的完整v_p(ℓ+1)、Fr平方/2、独立当地根及同一p位任意finite lift；允许层的准确类数为(7)。0<b<j_*且唯一最低位时，同B最高层降为b；未断言原B实际必满足该条件，全H¹上界仍j_*。
+
 - **原CM Bockstein的全SS留数与有限物理cusp行**：[R1651](results/R1651-original-CM-Bockstein-full-SS-residues-and-finite-physical-cusp-row.md)把R1642第一行的同一actual Bockstein全域化为−K◇(C★+pD★)：D★含全部SS的a₋₁W+a₋₂W′，C★是原Θ_phys前m+2/m+3槽的有限cusp行。三个CM的和恰付z³分歧三，q₆与1/b未分歧，无额外除六。共同根直接在原I内使完整C★可除p，再与实际高度二/top/上尾同列(19–20)；不逐槽除p，也未证明该行在真实𝓜的导数商非零。
 
 - **整个原整除p Hecke块的同构与全Hermite逆**：[R1650](results/R1650-original-integral-divided-Hecke-isomorphism-and-Hermite-inverse.md)证明原整个权p+3块的T_p/p为两个秩k整格间的同构，原母是D=P一列。全部D的靶修正唯一潜在Cartier槽由全残数定理消去；同一Wronskian另给明确原函数。实际输出S(D)=rem_A(gw_D(B^p)/B)，全Hermite逆(5)保内根双数据与B=1值；对原全偏置恰S⁻¹D(r)=−9𝓛N_r。P2仍为完整(7)，同构不推出指定失配，也不除母Gram。
