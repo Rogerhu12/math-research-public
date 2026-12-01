@@ -28,7 +28,7 @@
 
 ordinary ray p split KI、χ137=−：原ST测度A(−1)=Y，A²=C·两native Katz；A′0≠0或vY=1足够，后者等价原δ₂^(p−1)f(i)恰一位p。单marked Hida族J²=单位×原单Katz×B_k，真实St mod3/Tunnell411已证固定B1≠0，无穷p导数仍欠。移动A1 analytic rank1、whole usual有限、原GKS cc log与W=p MC不能跨tensor代原固定E；饱和B_p之dim Sha=d−2e仍待aux消失。[完整普通/角档](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)，[原两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)。
 
-SS充分大p≡3mod4：原两变量unit ω₂^p支整方阵、JLK在特殊化前给det=unit·l_p(z)，SS Cartier/Wilson认l_p modp为权一usual有限Kummer行，故v_p c_p⁺≥整个通常Sel_p维数；恰2即原whole Sha[p∞]=0，raw Coleman含原p Euler。原首global单位∈p^(d_p−1)；完整local ωp两log格恰a≡(1+p)b modp²，坏维d_p≥4迫h_(p²)∈p³、h_(p²+p−1)∈p。后者真等a([z^p]K)^p modp，K是固定full Robert/Weierstrass表达式；[z^p]K是原mixed L(barψ^(p+2),p+1)连全周期/平滑。单点pB_p unit而原全137权一项严格抵消，余single-pole有理L_p阶p²+p−1且微分非零，原全标记和∞unit仍欠。[真两log及Cartier](results/R1082-two-logarithmic-coordinates-of-the-original-supersingular-unit-and-the-fixed-cartier-coefficient.md)。早先原固定R/椭圆log第p−1系数、p≡3mod8原±二阶St/Fricke、2U=4c_p⁺/p²−原平方及单极误差保[原SS完整交接](HANDOFF-before-api-original-supersingular-two-logs-cartier-20261201.md)，非零参考项不能代原值。
+SS原两变量整det给v_p c_p⁺≥整个usual维d，恰2充分但频率未知；raw Coleman含原p Euler。极小global G列有G=d或d+1；若G=d，每一实际local列首finite row零，若d+1则多一m因子。真Γ差升N=p²−1、Cartier²付ω支再一圈，故[两个原低系数普遍消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)：所有充分大惰p均[z^p]K=[z^(2p−1)]K=0 modp。旧全角/Fricke/winding的低unit候选因此不能闭门。真正下一整读数R_p=[z^(2p)]K2+2Bp[z^p]K，Bp一次分母；bad d≥4迫R_p零，rank2未自动迫零，原Kp/p仍保。K2固定full Robert二次polar，全部周期/137/平滑给mixed L；无穷有效非零仍待。原双log格、whole unit首层p^(d−1)、全部SS旧式与非零参考边界保[前沿原档](HANDOFF-before-api-original-ss-low-mixed-coefficients-always-vanish-20261201.md)。
 
 原Hall首r_q偶且<e/2，忠实范数核O秩1、whole Sha=J⊕J。j标真整除z^(j−1)，全mixed多项式和signed CT给控制w。指定原usual类x可达真H_n=kx；y=x时用actual κ_z²T socle，w加≤1；同x至多一mixed slope真二阶升，终w≤r_q+(d−4)/2<3e/4，d−2≤r_q。d=2、w=0均未证。[真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。同一组d−1私标全遗漏面C_i实现原正usual基；完整D的负β每私标sing、首q strict，原whole usual注入D；U/D=(Cp)^(d−1)处处不歧且所有标记全裂，DC_i/D联合无交并逐一分裂原基类。
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-ss-two-further-mixed-values-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-ss-low-mixed-coefficients-always-vanish-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-ss-two-further-mixed-values](results/R1082-two-further-mixed-critical-values-from-the-full-supersingular-coleman-series.md)：全Coleman m阶给新真比较：bad迫原[z^(2p−1)]K与整R_p=[z^(2p)]K2+2Bp[z^p]K零；K2是固定全Robert二次polar函数，连原mixed L/周期，Bp一次分母已保。 正文e5e642d875cead7b3656e06fe61b33571f77d800；执行端不可用期间依根8/17以Contents小文本发表。
+[original-ss-low-mixed-coefficients-always-vanish](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)：原全部大惰p的K_p、K_(2p−1)已证普遍0：每个global列的真finite row加Γ/C²多一层。旧低unit路线排除；下一整R_p含Bp Kp/p费用，rank2未自动杀，原Sha目标仍待。 正文d03bf6f632f62be6bae90dfdc48155f1d3e45119；执行端不可用期间依根8/17以Contents小文本发表。
