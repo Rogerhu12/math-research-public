@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-all-complements-entire-finite-elliptic-norm-zero-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-all-complements-genuine-finite-transfer-through-largest-block-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[所有mixed补域的整个有限elliptic norm为零](results/R1082-the-entire-finite-elliptic-corestriction-vanishes-on-every-mixed-complement-at-one-original-inert-prime.md)：同原t/C、dimH>1，true低degree Hall grid至少2条point residual线；共同pure F上任κ≠0补域两线约束使cor_D Sel_z(A_C)=0，mixed为entire ordinary Sel_pE。原Div核指数≤p^(m−1)且无y_C例外；未造禁止指数源。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[同所有补域真有限transfer消至最大块b](results/R1082-genuine-finite-corestriction-vanishes-through-the-maximum-original-faithful-block-on-every-complement.md)：actual inverse frame f(κs_a)及固定coset转移第l槽degree≤l；whole cap把首class夹入P(a)线，最高block真gap b与wedge低degree迫所有j≤b cor Sel_zj=0。逐系数coboundary付整构造；真点norm⊂z^b，仍b≤w_C未矛盾。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
