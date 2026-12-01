@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原虚单位的双向Selmer延拓、严格类群及满导子单位**：[R1638](results/R1638-original-virtual-units-strict-class-group-and-prescribed-Selmer-localization.md)同原D与η，允许B赋值的虚单位余数和Λ_B全零恰可由普通Selmer实现η_p并在指定B零；严格核是原Δ自然型Cl(D)商。dim Sel=c+t及dim loc_B=c−c_B+t−t_B全付，(-1)^(c+t)=w*=−sgn𝒟不假Sha有限。s4满变量导子Robert单位给真L值读取(5)，L为p单位则c=t=0且实际B有非pth残值；零/正赋值支及s3/≥5保留，尚无指定普通行必非零。
+
 - **含附加标记的完整双Cartier行与指定组合的移动末行**：[R1637](results/R1637-original-complete-marked-Cartier-blocks-and-moving-last-row.md)将附加B=1纳入方阵𝒟_c，det=P(1)^(p−3)det C_c；规范真Gram读−6m²，不除母范数。原r₀与两偏置在可逆T上成为完整仿射行(8)，所有端槽保留。移动标记的末行(9)保整pth插值和，实际14985d₃−30914d₂在P3下于λ=1恰简单零、物理λ=1−s³恰三阶；未假邻点P3，也未证与全部pth补矛盾。
 
 - **原P3短Frobenius读取、P2物理乘标与全三极Cartier判别式**：[R1633](results/R1633-original-short-Frobenius-reader-and-complete-Cartier-determinant.md)原节点线性J将全P3变普通短窗，外σ保留；F_H=s^p/P₀在同一坏素图乘标，三个∞的sQ余项不能删。全部内点通过真实正Hodge输入给Cartier基，规范测试S=X^(k−2)读1并固定χ，另保B=1。三极C_c的完整det为二项乘积·P₀^(p−3−c)·Disc(P)^((p−5)/2)，宽列核cP+2BP′；原r₀是第二C_n首行加规定末项(9)。未以全块可逆/规范单位替实际P2/P3失配。

@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：ee1cc8d82f1330413a3aad9c66eb6dcd236b94c4**（2026-12-01 01:19:53 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull即00:43:54；其后待推763a73cf遇pack-objects信号9/环境再次不可用，切授权API续推。
+**公开两README已检提交：b08b17f314b4f69e1c54bd64ce3c7d39d0372a12**（2026-12-01 01:22:52 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull即00:43:54；其后待推763a73cf遇pack-objects信号9/环境再次不可用，切授权API续推。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-complete-marked-Cartier.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-virtual-unit-Selmer.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -16,13 +16,15 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
-[R1634](results/R1634-original-p-multiple-companion-and-strict-Selmer-class-over-the-same-radical.md)原s≥2有n=kp≪_d p^(3/2)√logp，β_n非零且p位零，同L=Q(Z^(1/p))给严格Sel_p。双向高度、二维簇与原(2,2)交数已付；任意扭的2/3/d/N局部含碰撞全保，同根域至多二次扩域给p全裂类群商。真实V_n未换成原V，指定有理对偶值仍开。
+[R1638](results/R1638-original-virtual-units-strict-class-group-and-prescribed-Selmer-localization.md)同原D与η，允许B赋值的虚单位余数和Λ_B全零恰可由普通Selmer实现η_p并在指定B零；严格核是原Δ自然型Cl(D)商。dim Sel=c+t及dim loc_B=c−c_B+t−t_B全付，(-1)^(c+t)=w*=−sgn𝒟不假Sha有限。s4满变量导子Robert单位给真L值读取(5)，L为p单位则c=t=0且实际B有非pth残值；零/正赋值支及s3/≥5保留，尚无指定普通行必非零。
 
-[R1631](results/R1631-original-denominator-radical-field-Selmer-and-natural-unit-reciprocity.md)同L消η全部split奇异位而保非零Sel_p；s≥5在T=Q(V,Z^(1/p))给原V类群商/p全裂，s3/4的p惯性满V。指定Sha或rank_J−rank_k=(p−1)(rank_L−rank_Q)≥p−1；去一B素的全球cores有限行全零。D的p-unit互反保本位项，自然V恰一份；未有指定单位非零。
+R1634原s≥2给n=kp≪_d p^(3/2)√logp，β_n非零且本位严格，同原根域保Sel_p；双向高度/交数及所有扭坏位已付。真实V_n未换原V，指定有理对偶值仍开。
+
+R1631同L消全部split奇异位而保非零Sel_p；s≥5同T给原V类群商/p全裂，s3/4本位惯性满V。Sha/rank增量、全B核限制零、原自然p-unit一份沿原文；R1638补真实延拓判据。
 
 R1628同η的三整塔最深层、深浅nonsplit真实输入全保原文；仅H¹可升，不限分歧/Selmer。R1625、R1623及R1614–19全部原局部及联合塔沿逐字前态保留，零支不删。
 
-R1627随动零指标O_d(p/logp)、素指标≫p/logp个真非零CM Sel_p及其局部筛选保原文；R1632已把零类数加强为一，不计作独立类，不合并不同扭角色。
+R1627随动零指标计数及素指标真非零CM类沿原文；不计作独立类，不合并扭角色。
 
 [R1632](results/R1632-original-two-dimensional-point-cluster-height-exclusion.md)实际ℓ位对M²个二维格点取最大角簇，全有序Fourier平方删对角仅损O(Jp²)，得(mℓlogℓ)²≪_{d,D}1+ĥR₁+ĥR₂。故同一有界度域不能有两个独立有界高度除点。R1626固定双盖使P_F及U/2U/3U的四扭两两不同，四个β至多一零；β_F=0迫其余三类非零，β_F=β_U=0整个支已排。n≤ε_d p logp的所有零除点只占一平方类且模挠共一直线。单独β_F零和不同扭角色的有理对偶门仍开。
 
@@ -66,4 +68,4 @@ O2/O3所有good-mask、原CM/同源尺度、低forcing及Euler/Bernoulli/调节�
 
 ## 接续
 
-O1沿R1637全标记双块/移动末行、R1633实际Cartier、R1629 P2原函数继续指定失配，B=1/母范数零支不删。global沿R1636完整next-p障碍、R1635真实E_M核限制及R1630完整对象继续非零，不能由全列可读或ambient独立代末门。O2沿R1620单β_F零的η及R1628三整塔，继续原自对偶行和同Z根式域，保各伴随扭字符；不以新扭类替原V。全部原p进零保留。最近实际pull00:43:54，两README差异空；O0–O6全OPEN持续。
+O1沿R1637全标记双块/移动末行、R1633实际Cartier、R1629 P2原函数继续指定失配，B=1/母范数零支不删。global沿R1636完整next-p障碍、R1635真实E_M核限制及R1630完整对象继续非零，不能由全列可读或ambient独立代末门。O2沿R1638原虚单位/严格类群判据与R1620单β_F零，继续实际非零或原L值排支；s3须另核分歧，好约化权一式不越界，保各真扭角色。全部原p进零保留。最近实际pull00:43:54，两README差异空；O0–O6全OPEN持续。
