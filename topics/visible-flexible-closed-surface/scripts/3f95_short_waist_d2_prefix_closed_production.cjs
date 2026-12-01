@@ -68,6 +68,7 @@ function run(bandDirectory,output) {
     source_hashes:sources,stages:stages.map(s=>s.record).concat([last]),controls:sha,
     finite_field:header.sha256,phase:[0,Math.PI/2],mode:6,radial:17,curved:64,flat:48};
   fs.writeFileSync(path.join(output,'replay.json'),JSON.stringify(record)+'\n');
+  return {body,stages,last:result.c,record};
 }
 
 if(require.main===module)run(...process.argv.slice(2));
