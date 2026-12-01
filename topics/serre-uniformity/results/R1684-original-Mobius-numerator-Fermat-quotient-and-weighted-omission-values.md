@@ -108,6 +108,6 @@ $$
 
 ## 范围与独立核验
 
-这里的新结论是原 Möbius 分子的明确有限校正 $C$、同一原 $Z$ 上的系数 $18$，以及原留一 Robert 向量的有权等式。Bernardi sigma 的一般构造与全局二次性已有来源；本仓库另一课题的 [R131](../../rank2-sha-infinitely-many-p/results/R131-all-good-prime-global-fermat-test.md) 及[完整证明](../../rank2-sha-infinitely-many-p/notes/2026-11-12-bernardi-height-and-all-good-prime-fermat-test.md)也已使用此方法。本篇不重登记该一般方法，另付这里反不变二次点的深度至少 $1/2$、全部地方及原分子消元。第一项同余是否已经由原三标记自动满足，须另核；不能在未证明其失败时作为排支。后续继续处理完整有权等式及其可能全零的分支。
+这里的新结论是原 Möbius 分子的明确有限校正 $C$、同一原 $Z$ 上的系数 $18$，以及原留一 Robert 向量的有权等式。Bernardi sigma 的一般构造与全局二次性已有来源；本仓库另一课题的 [R131](../../rank2-sha-infinitely-many-p/results/R131-all-good-prime-global-fermat-test.md) 及[完整证明](../../rank2-sha-infinitely-many-p/notes/2026-11-12-bernardi-height-and-all-good-prime-fermat-test.md)也已使用此方法。本篇不重登记该一般方法，另付这里反不变二次点的深度至少 $1/2$、全部地方及原分子消元。[R1686](R1686-original-three-marked-Mobius-norm-and-complete-denominator-angle-relation.md)现已由原三标记范数及全部固定小素项证明：在原 $\beta_F=0$ 分支，第一项同余自动满足，不能作为独立排支。完整有权等式化为同一 $N$ 上的实际角行，全部零权及相消分支继续保留。
 
 O1 对冻结稿 59cc5331c6a73f5f2b88c755841da547eb5a5456 全文独核 PASS，亲回读 R1614、R1675 及三个原始来源。root 全文逐式终核：奇指标除法函数的首项、两次形式积分的收敛界、二次反不变点的有理对数、全部有限位的判别式修正、Tate 中点/半角、三个小素指数及系数 $18$、$2$ 均重新纸推。root 亲读 Silverman §2 Lemma 7 的原文 pp.5–6、AWS §7 的同规范局部高度和 Stein–Wuthrich §4 的 Bernardi 定义，并全读上述仓库旧 R131 及其说明以排除重复。只将已审定的恒等式与必要条件登记；没有使用高度非退化、普通约化 sigma 的整性或不同 Robert 行的独立性。全文纸证，无数学程序。

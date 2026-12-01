@@ -23,6 +23,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1686](results/R1686-original-three-marked-Mobius-norm-and-complete-denominator-angle-relation.md)用同一三标记Q_i与[-p]Q_i给精确有理J=(1/3)Σx′_i/x_i=ε₀a°/|Z|^(2p)。逐2/3/d及全部其它位消因子，R1684的C=(a°)¹²；原形式差W给J=1−3Aτ²+O(τ³)，所以差恰2s且首平方为Fp非平方。β_F=0时首费马测试自动，剩完整Σ_(ℓ∈N)mℓ(3aℓ²−1)(ℓ+1)/p=0及同Q留一向量有权行，N\B的负项不删。全h零/异项相消仍可能，未排原零支。
+
 [R1684](results/R1684-original-Mobius-numerator-Fermat-quotient-and-weighted-omission-values.md)对原β_F=0的U=pV，用同短式Bernardi函数、全部有限位及原Tate半角，消去好位得到C=|a|¹²2^e₂3^e₃d^e_d，三个指数从原极小式直接求且有统一界。必要C^(p−1)≡1 modp²，并有(logC−18p log|Z|)/p²=2Σ_B(r_i²/m_i)h_i modp，h_i=−(i+1)/p。同一个允许辅助Q的真实留一向量满足相应有权等式；全零/相消支保留。一般Bernardi方法复用旧来源，原三标记是否使首测试自动另核，未宣排β_F零。
 
 [R1677](results/R1677-original-real-CM-neighbour-mass-local-depth-and-squarefree-twist-kernel.md)在原β_F=0、同一有理R下，把全部形式邻位和本位放入同一高度预算：Σ_E t_q logq+(s−2)logp≪p^(4/3)。故扭D_F的平方自由核lograd≪p^(4/3)；实a0邻点的偶切触、实际R约化阶p质量为H₀(p)+O(p^(4/3))。非实两臂作为同式推论，复用R1625已付本原质量/q下界；固定L与变化局部扭分开，固定坏位、原N及p贡献全部处理。该必要条件未排β_F零。

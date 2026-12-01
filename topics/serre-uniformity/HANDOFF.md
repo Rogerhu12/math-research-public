@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：53a209183ca50a1d133f79b9f6289d1f97020e7b**（2026-12-01 05:05:48 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：fca7cea13ac792a7bc19475bb8fa0851f00d0a32**（2026-12-01 05:07:55 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 04:43:31至1ce659738cd9d780fda17ea06e36918d4fe05c01，两README当时差异空；run46577782576/job142404507983，[回执](notes/2026-12-01-actions-rule-pull-receipt-0443.md)。13011 blobs/109883975B/无超限MD。下一次真实pull≤05:43:31（计划05:23）。
 
@@ -16,7 +16,9 @@
 
 ### O0：同一原点、原分母与本位零支
 
-[R1684](results/R1684-original-Mobius-numerator-Fermat-quotient-and-weighted-omission-values.md)对原β_F=0的U=pV，用同短式Bernardi函数、全部有限位及原Tate半角，消去好位得到C=|a|¹²2^e₂3^e₃d^e_d，三个指数从原极小式直接求且有统一界。必要C^(p−1)≡1 modp²，并有(logC−18p log|Z|)/p²=2Σ_B(r_i²/m_i)h_i modp，h_i=−(i+1)/p。同一个允许辅助Q的真实留一向量满足相应有权等式；全零/相消支保留。一般Bernardi方法复用旧来源，原三标记是否使首测试自动另核，未宣排β_F零。
+[R1686](results/R1686-original-three-marked-Mobius-norm-and-complete-denominator-angle-relation.md)用同一三标记Q_i与[-p]Q_i给精确有理J=(1/3)Σx′_i/x_i=ε₀a°/|Z|^(2p)。逐2/3/d及全部其它位消因子，R1684的C=(a°)¹²；原形式差W给J=1−3Aτ²+O(τ³)，所以差恰2s且首平方为Fp非平方。β_F=0时首费马测试自动，剩完整Σ_(ℓ∈N)mℓ(3aℓ²−1)(ℓ+1)/p=0及同Q留一向量有权行，N\B的负项不删。全h零/异项相消仍可能，未排原零支。
+
+[R1684](results/R1684-original-Mobius-numerator-Fermat-quotient-and-weighted-omission-values.md)对原β_F=0的U=pV，用同短式Bernardi函数、全部有限位及原Tate半角，消去好位得到C=|a|¹²2^e₂3^e₃d^e_d，三个指数从原极小式直接求且有统一界。必要C^(p−1)≡1 modp²，并有(logC−18p log|Z|)/p²=2Σ_B(r_i²/m_i)h_i modp，h_i=−(i+1)/p。同一个允许辅助Q的真实留一向量满足相应有权等式；全零/相消支保留。一般Bernardi方法复用旧来源，原三标记使首测试自动已由R1686核清，未宣排β_F零。
 
 R1677 同一R的全部形式邻位与本位给Σ_E t_q logq+(s−2)logp≪p^(4/3)，扭D_F平方自由核lograd≪p^(4/3)；补实a0邻点的偶切触/实际R约化阶p质量H₀(p)+O(p^(4/3))。非实本原质量/q下界复用R1625，固定L与变化局部扭分开，未排β_F零。
 
@@ -52,6 +54,6 @@ R1673 唯一Z=Z₀(B)+b²Z₂(B)，次数≤a−1/a−2，Y=BH+(rZ′−b²Z)/(r
 
 O0–O6全OPEN。R1594/1600密度零与o(√T)计数不代有限；四固定CM域不代全部无CM E/Q。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，不重跑扩扫，pins沿归档/open/outcome。O2/O3所有Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093和h3/h4量词仍在；O5 R907 artifact404不凭摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不可套非整EDS，JKP/Zhang立方CM排支已撤，Selmer/Sha或类群下界不自成矛盾。
 
-最近R1684已推e63a0a38c2d67ca45586e232200fdd21d7daa129；R1685 c14d0c0c经O1全文及root完整来源终核，当前登记；O1/global直接追实际N_y∧D在指定根的非零。O2预留R1686核原三标记如何进一步消分子及固定小素项。R1680旧稿因重复R1420/R1625撤出发布队列，编号保留，不重复登记。
+最近R1684已推e63a0a38c2d67ca45586e232200fdd21d7daa129；R1685已推1c97e959d4799c67cbc846e273fa3a8c431b0c40，原格下降已付；O1/global直接追实际N_y∧D在指定根的非零。R1686已全审原三标记范数、固定小素项及恰2s深度，O2继续消费全零角行与原有理乘法关系。R1680旧稿因重复R1420/R1625撤出发布队列，编号保留，不重复登记。
 
 下一次实际pull≤05:43:31，计划05:23；每次逐读两README差异并记提交号。每条独审单推，非快进立即合最新父头/规差再推到成功。环境中断同时续推导/小文本API，恢复即核本地763a73cf；持续工作，不等阶段回复。
