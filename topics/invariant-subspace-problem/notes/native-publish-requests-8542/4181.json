@@ -1,0 +1,31 @@
+{
+  "number": 4181,
+  "message": "isp: replace full H and four active means without auxiliary C and recover actual scale (4181)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-full-H-four-means-without-C-4181-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4181严格sum2全H/四活动mean无C普通双向，16显示源保实际幅度/全P及两mixed；位置开。4177一般四邻只三头共同cover。4180p0付V/L、qδ同理想、p=q0首Gram行0仍非物理jet0；4178m0首一ν3/八源与基t/c/B开。4175等边闭/全u,v,Δ付，4171尾冻。"
+    ]
+  ],
+  "openReplacements": [
+    [
+      "后继全H/四mean及真实幅度无C稿正在审定身份。",
+      "**4181全部H与四活动mean的无辅助C普通呈示已成：** [真实N三配对、全部原费用与同幅度恢复](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)在完整P16/定义差及严格命名面上，把全H11与四活动mean双向替成Hrem十一系数、真实标量2q6mγw²−ζ*及四矩阵mean，共16显示源。实际θA/θAC/θC全部保入Cpre；raw m补回与P矩阵误差给q6 Ctilde=Cpre+ζkkᵀ+EPmat，完整EH保Δq二次/ΔG/ΔR交项。原K55/K54=0与K逆给k5内容1，有限普遍内容左逆构造W(k5²)=1，无新头/单minor逆；ζ*=−W(cpre)，Hrem=(Id−k5²W)cpre。ker W是自由11系数模中rank10 split projective项，不是某个Hrem系数理想的秩声明。trace/Rg均杀kkᵀ，完整BN(ei,gi)=aiEi/2与两最高Rg费用保tf/tw、四根原逆，四mean正反全返；rawD/d/F二次差和q6旧逆全费保。P16可原样留，采用旧压缩仍须两mixed；零点/其它mean、同m和全实际K继续。原幅度三次已与4148旧η三次去重，不另登记。位置有限/空仍未证。"
+    ]
+  ],
+  "indexEntry": "- **严格2+2总和二的全H与四活动mean无辅助C普通呈示** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)。实际三项N配对保入Cpre，原P误差与raw m完整回填，k5²内容单位给同真实ζ恢复；Hrem十一系数带一条字面syzygy，连实际幅度及四mean共16生成元普通双向。全rawG/D/F和q6费用、P16/两mixed/其它mean保，不称位置有限/空。",
+  "logLines": [
+    "4181刊全H/四活动mean无C与实际幅度恢复，canonicalbc44975f2c010f5880f704c9b000a503aac19ba5，17891B/584换行/SHA256c14790114aa5e1591bdcc922f514e9364b0b48fb2beab8c75c3a363eaf93c296。root/lit分别全文审三段会话稿；仅一句改清ker W在自由11系数模、非实际系数理想，数学不动。额度恢复后作者一次create/fetch逐字同，root定点fetch确认最终身份及节序。0程序/矩阵执行/FIRST。",
+    "三个真实N自/交项θA/θAC/θC全部保，raw m用2Δmγw²kkᵀ补回；完整P两列给字面q6 Ctilde=Cpre+ζkkᵀ+EPmat。全EH含BN(q,Δq)、N(Δq)、NΔG及R平方差。K55/K54和旧K逆给k5内容1，普遍有限左逆给W(k5²)=1；ζ*=−W(cpre)与Hrem普通正反，完整18头有1但不付任何单头。实际2q6mγw²不能变成任意新尺度。",
+    "四mean用trace/Rg杀kkᵀ，完整BN(ei,gi)=aiEi/2、ai g′i/2倍率与Rg4/3最高式给原四mean正反，tf/tw/EPmat、rawδDδd/δFδd二次交项及旧q6全返。全H11+四mean普通换成Hrem11/真实幅度/四mean共16项，ker W为rank10 split projective不选全基自由10。完整P16及旧两mixed、零点/其它mean仍保。",
+    "4180真推5e054ab67bccb497c695a67feb1d8274941df9ed于2026-12-01T03:40:39.830069+00:00，run46570236935/job142379283441；真pull/read38472c9c40b8c1d3cd02e0339287095f1b7b0d9d，两README无差异。后继γw³与4148既成η三次确认同源，不重报。最新外部检索2611.28933/2607.16373/2606.22715均在本库已登记范围或撤回/缺口，去重后不重开。继续全实际P/H/mean/位置相容、m0八真even与p=q0实际高源；旧成功不播、旧失败尾冻，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md",
+      "blob": "bc44975f2c010f5880f704c9b000a503aac19ba5",
+      "sha256": "c14790114aa5e1591bdcc922f514e9364b0b48fb2beab8c75c3a363eaf93c296"
+    }
+  ]
+}

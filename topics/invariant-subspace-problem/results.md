@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格2+2总和二的全H与四活动mean无辅助C普通呈示** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)。实际三项N配对保入Cpre，原P误差与raw m完整回填，k5²内容单位给同真实ζ恢复；Hrem十一系数带一条字面syzygy，连实际幅度及四mean共16生成元普通双向。全rawG/D/F和q6费用、P16/两mixed/其它mean保，不称位置有限/空。
+
 - **一般311曲率零面的中点均值头排除、交差理想与首Gram行** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)。普通1∈(I,praw,2mraw−u−v)；整p0的V/L有实际逆，I+(p,q)=I+(p,r−tw)，完整mean返p=q0下w/r/ν及T1 Gram行0。全z/定义/旧逆/原尺度费保，不把Gram行为零当作物理jet零，不闭整p0。
 
 - **唯一2+2总和二面的完整第二N列与同C普通恢复** — [R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md)。全BN第二列、六方向对称投影和真实邻差内容见证，普遍整数1260酉模矩阵定义全nil内容左逆；不取单头，逐项保εb/ρ/Δm/ΔC/Xi及旧q费用恢复同辅助C。全部实际相容继续，不称有限/空。
