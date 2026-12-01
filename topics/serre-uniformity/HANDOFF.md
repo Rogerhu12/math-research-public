@@ -4,9 +4,9 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：b413a22014e89a7c6fd39b1c18ef54001f4b37da（2026-12-01 21:19:25 UTC）**。最新固定父头的两规则及本次编辑文件无差异；规则历史见前态。根§12完整证明即登记、§16新代理gpt-6.2-astra/ultra、§17环境/限流继续、§8接口小文本照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：2335051c32e8c0d50bbe7b02468d0fd784c3511e（2026-12-01 21:30:37 UTC）**。最新固定父头的两规则及本次编辑文件无差异；根§12完整证明即登记、§16新代理gpt-6.2-astra/ultra、§17环境/限流继续、§8接口小文本照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
 
-最近真实 pull **21:05:46 UTC，511d8ca164a6b57027e886f0382fe4f72c4d16d3**。主run46744452539/job142990162667及22.04备用46744452791/job142990164295（21:05:14至db06075ca12e7fad86947f4a12ed4cb4ace18f45）两份完整日志已读；相对2a96571e两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2105.md)；13319blobs/114088330B，无超限MD。**下一实际≤22:05:46，约21:30提前请求**。
+最近真实 pull **21:05:46 UTC，511d8ca164a6b57027e886f0382fe4f72c4d16d3**。主run46744452539/job142990162667及22.04备用46744452791/job142990164295（21:05:14至db06075ca12e7fad86947f4a12ed4cb4ace18f45）两份完整日志已读；相对2a96571e两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2105.md)；13319blobs/114088330B，无超限MD。**下一实际≤22:05:46；2026-12-01 21:29:34 UTC已请求 202612012133（主及22.04），待实际日志**。
 
 本地20:44:59曾部分clone/pull至af656b31、两README空差异/树干净/无AGENTS；[记录](notes/2026-12-01-native-pull-recovery-2044.md)。现环境再unavailable，API/纸推继续。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复，不覆盖。macos46737313684已取消steps:null未计实际pull。旧20:14–16完整三回执和限流恢复保前态。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
