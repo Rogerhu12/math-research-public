@@ -40,7 +40,7 @@ root于2026-12-01T16:57:08.480783+00:00在公共Actions临时partial sparse clon
 
 - **Run163。** 16:21实际46643287633：01/02/03/04/06/07/08/09/10/11十原设计完整；05/PID10478仍D3，00/job142627816135已failure但science退出/异常/最后完整状态未知，无00/05 raw。旧00/PID7793不冒活。S ec15f4cf…/A a3010f44…，无freeze/F3、原预算保。[producer](notes/run163-periodic-torus-46643287633.json)。
 
-<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 358dc8f153a1bc02ed57a67da7b2cb7757d8c2f6
+<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 5ab6e3916c4a3b4d1c906dae778de5af965fba90
 
 ## 实际发布与容量
 
