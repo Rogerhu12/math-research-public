@@ -8,7 +8,7 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。04:35 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46578293474已逐推105，最后78b3a15d51345e6bfe041b8fedab99a4a562ebce（04:48:43）；至104的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。04:35 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46580713535已逐推106–108，最后e4b6cc4f9188413efaa5d7c3e1eab3fb11fd2cdc（05:08:55）；至105的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:08:54 UTC，main d184ca576b1e55f42a528fd60149ce7b52bff699。
-私库：2026-12-01 05:08:54 UTC，main bf138744c6035275b6b505a723306e1267825bb0。
+公开：2026-12-01 05:21:49 UTC，main 97a3f848df17ebe7818af854df3ab3c597e094f4。
+私库：2026-12-01 05:21:50 UTC，main e3dcc2044e22be2bc326e82ff03d125c268cbfbc。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -30,7 +30,7 @@
 
 [最大CM Hilbert桥](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)、[全Frob同源类](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)及真canonical unramified label均付实际完整class和双旗。非零原ΣγdU给usual Sha=0，但零阶计数与generic微分不替代首迹。[固定权整norm](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)在同weight p²−1上给N(T)/p≡−wΣγdU；norm估价1仍待。
 
-当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。[全primitive Fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)有至多s_p坏层及真实Coleman p+z^-2；[原矩二次恢复](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)从同τ的1/j7双读数和reference平方给p^{2e}Wγ²，e≤s_p，无独立平方根号。完整迹非零仍待。[整二阶矩](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)在每regularℓ的bad下给J³及真X²根；另[全positive一阶usual处方](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)经真实mixed Heisenberg中心选新ℓ，使[真三次差分](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)有X³C=P。每次仅预定有限a。新[完整线性mixed周期](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)给(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p，reference可改Z^h；CFJ原preimage/全torus质量均保。原全局读数非零仍欠。
+当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。[全primitive Fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)有至多s_p坏层及真实Coleman p+z^-2；[原矩二次恢复](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)从同τ的1/j7双读数和reference平方给p^{2e}Wγ²，e≤s_p，无独立平方根号。完整迹非零仍待。[整二阶矩](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)在每regularℓ的bad下给J³及真X²根；另[全positive一阶usual处方](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)经真实mixed Heisenberg中心选新ℓ，使[真三次差分](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)有X³C=P。每次仅预定有限a。新[完整线性mixed周期](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)给(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p，reference可改Z^h；CFJ原preimage/全torus质量均保。新[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)去掉reference随ℓ移动：首矩只损s_p，原CFJ一端Hom(O,Λ)保完整N圈，同两个depth-zero类型给paired局部比ℓ²单位。真指定global投影/首矩非零仍欠。
 
 ## E389：原bad下同一通常整群
 
@@ -44,16 +44,8 @@
 
 E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open和原证明；生产门未PASS。本次压缩前全文保全部曾读提交、旧前沿与档链，主目标未完成。
 
-[此前全部已核结论与读点](HANDOFF-before-terminal-full-bounded-hall-trivial-stabilizer-height-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-regular-ring-full-primitive-fourier-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-regular-prescribed-cubic-integral-difference-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-regular-ring-primitive-endpoint-whole-usual-same-prime-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-original-cm-triple-spherical-arrows-exact-local-cost-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+[此前全部已核结论与读点](HANDOFF-before-terminal-maximal-order-companion-original-first-ring-moment-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
 ## 本轮已核并逐条发表
 
-[original-cm-triple-spherical-arrows-exact-local-cost](results/R1082-both-spherical-arrows-and-the-exact-local-period-factors-for-the-original-cm-triple.md)：原双球在真实格中的幅为ΔfΔg，Δf单位、Δg=±(ℓ+1)/√ℓ；mid Weyl−与中心−给原Wℓ²+。全Hilbert质量后Ichinoβ=(ℓ+1)^−2、各toricβ=ℓ/(ℓ+1)²，raw双trace平方比ℓ²(ℓ+1)²。H⁺在ℓ²+17系数单位，仅判全product，指定CM投影仍待。
+[maximal-order-companion-original-first-ring-moment](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：原目标全环类与最大阶完整参考给(AℓAmax)'=unit·ℒ(Y′0)Wγ，只损固定s_p。CFJ真单侧Hom(O,Λ)与u∈ℓ⁻¹O×同时移动；rank1首权d(A/B̄)。同两depth-zero类型的Ichinoβ=1/ℓ，恢复唯一裸圈后paired比ℓ²；不省全域Shimizu/Petersson/CM尺度，不宣原矩非零。

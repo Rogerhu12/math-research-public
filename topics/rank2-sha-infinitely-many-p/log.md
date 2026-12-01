@@ -57,3 +57,5 @@
 - 2026-12-01 05:08:52 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 68c146056e1173a85efc66620b4d0ec6b5923366（2026-12-01 05:08:51 UTC）；私库 bf138744c6035275b6b505a723306e1267825bb0（2026-12-01 05:08:52 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 05:08:54 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐核finite G两orbit Hom与row/col全和零、真实球compact induction格、qN³ Hilbert–Schmidt及三Ad/完整triple L因子。补只用ℓ处给定adelic代表、其余真tame标不动。复核17惰K、Gaussian primary1±4i及高权a17≡2/17；不由首q项替代全globalperiod。 真实公开pull d184ca576b1e55f42a528fd60149ce7b52bff699（2026-12-01 05:08:54 UTC）；私库 bf138744c6035275b6b505a723306e1267825bb0（2026-12-01 05:08:54 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 05:21:50 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐核coefficientwise Coleman、两物理Hodge frames、最大阶两旗完整reference。亲读CFJ Lem2.1–2.3/Prop2.7/Th3.2的similitude与|u|²测度，改正原引用位置；核三L因子、CST Prop2.1的Whittaker配对并明确全域ζ(2)/(2LAd)仍计入。H全文先逐字归档，再将旧档链折入此新档，保全部旧读点与结论。 真实公开pull 97a3f848df17ebe7818af854df3ab3c597e094f4（2026-12-01 05:21:49 UTC）；私库 e3dcc2044e22be2bc326e82ff03d125c268cbfbc（2026-12-01 05:21:50 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
