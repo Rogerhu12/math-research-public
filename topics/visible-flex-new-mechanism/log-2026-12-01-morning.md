@@ -635,3 +635,14 @@ N=h L(dY−dX)−2u×E−2u×(u×E)，h1+|u|²，控制同degree升阶。若全�
 剩非平行正则层外轴常、内轴±n为极小associate；critical层两轴导零，平行/反平行内部及其稠密边界用全局lift和连续II处理。全处H_t=H_0，H_0≠0开集上II同；闭Euclidean浸入不可能处处极小。连续无迹弱Codazzi差在C1正g的W2,p等温图内为分布全纯，任属由非空开集唯一延拓归零。弱Gauss-Weingarten给单一proper刚体；非定向取双覆再下降。定理不要求空间C3。
 
 此处只封闭精确共同双谐类；不给1e−6近似gap，也不把当前finite投影当矛盾。旧双轴真实父/系数/费用保留；H89新增真第三谐与材料依赖正有理时间分母，两支同一真实父但独立全XYZ、全时分子和各自真实六迹继续。无合格柔性闭族。
+
+
+## 2026-12-01 — 三全球材料轴对任意真正相容首二空间导的六维显式开反解
+
+<!-- reviewed-publication-key: r940b-three-global-material-axes-match-both-true-initial-spatial-bending-jets -->
+
+f960548c68874f8e5264a24e368bd31118316693全文root与terminal分别手核。x=a·b,y=b·c,z=c·a，S=(|w|²−3)/2=x+y+z，P=(|v|²−3−2S+S²)/4=xy−z，T=w·v=det(a,b,c)。T²=1−S²+2P+2z(P+S+1)，因此z实显式、x/y为和S−z积P+z的两根；P+S+1=(1+x)(1+y)。canonical(a*,b*,c*)由x/y/z/T重建，w*,v*与目标pair同Gram，以proper有序二架转姿即可，未缺第六自由度。
+
+固定a=e1,b=e2,c=(0,3/5,4/5)得w0=(1,8/5,4/5),v0=(4/5,−4/5,8/5),T0=4/5，双根分离、全部分母正、w0×v0非零，故真正6维实开邻域内单一光滑显逆。真相容首二位置导才给wJ,vJ；施统一正α和初刚角w0/v0后w′=w0+αwJ、v′=v0+αw0×wJ+α²vJ。紧材一致有界使全材同落此开卡，不以有限labels替代此全局论证。
+
+真三轴rotation numerator degree6，M1=2[w′],M2=3I+2([w′]²+[v′])，所以j1/2闭式由已给真V/W成立。只余j3…6的d((Mj−bjI)dX)=0；球面全局primitive，非单连通材另逐周期。X+Σcos^(6−j)(t/2)sin^j(t/2)Bj给实际位置且π端为X+B6；有限投影仍必须付真实残差。finite已将该反解、六个curl和真正空间字典接同次H89共享入口，另保第三谐/材变正分母独立XYZ；待实际H88新父回档绑定，未将待运行源算成成功。

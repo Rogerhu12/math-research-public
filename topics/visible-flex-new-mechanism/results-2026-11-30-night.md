@@ -488,3 +488,5 @@
 - R940B [多谐coframe的局部轴分解与四闭合式](results/R940B-finite-temporal-Fourier-coframes-and-their-material-rotation-axes.md)：全局正向条件与相应真实六迹恢复源。
 
 - R940B [任闭C²曲面的双时间频率精确等距刚性](results/R940B-rigidity-of-closed-isometric-surfaces-with-two-temporal-Fourier-harmonics.md)：全域degree-drop与C¹轴延拓已处理，精确类排除而非数值误差界。
+
+- R940B [三材料轴同时精确匹配真首二空间导](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：全6维显逆与统一全材gauge，剩四闭式明确。
