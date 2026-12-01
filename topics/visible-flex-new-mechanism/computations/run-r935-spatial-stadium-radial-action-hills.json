@@ -1,0 +1,138 @@
+{
+  "identity": "R935-H48-actual-star-radial-sphere-action-and-free-spatial-fields-hills",
+  "geometry_version": "stadium-material-v1, R=251/250, minor=9/10, outer=64/125, base side a=delta(t-2t^3+t^4), z=H(1-2S7), both real cap coordinates",
+  "radial": 8,
+  "angular": 3,
+  "temporal": [
+    1,
+    -1,
+    2,
+    -2
+  ],
+  "xyz_trust": 0.061,
+  "training": [
+    [
+      19,
+      37,
+      0.32
+    ],
+    [
+      24,
+      45,
+      0.591
+    ]
+  ],
+  "validation": [
+    43,
+    73,
+    0.403
+  ],
+  "training_phases": [
+    0.12,
+    0.31,
+    0.5,
+    0.72,
+    0.89,
+    1,
+    1.33,
+    1.68,
+    1.91
+  ],
+  "independent_phases": [
+    0.047,
+    0.138,
+    0.251,
+    0.373,
+    0.487,
+    0.559,
+    0.641,
+    0.753,
+    0.878,
+    1,
+    1.098,
+    1.219,
+    1.346,
+    1.514,
+    1.679,
+    1.788,
+    1.93
+  ],
+  "rows": 6,
+  "step_norm": 34,
+  "ridge": 0.018,
+  "iterations": 32,
+  "seconds": 3500,
+  "reserve": 95,
+  "scales": [
+    1,
+    0.5,
+    0.22,
+    0.09,
+    0.04,
+    0.015,
+    0.004,
+    0.001
+  ],
+  "physical_time": [
+    1,
+    -1,
+    2,
+    -2
+  ],
+  "physical_centers": [
+    [
+      0.78,
+      0.92,
+      8
+    ],
+    [
+      1.49,
+      1.15,
+      10
+    ],
+    [
+      2.05,
+      1.27,
+      10
+    ]
+  ],
+  "physical_heights": [
+    -0.43,
+    0.43
+  ],
+  "seed_trust": 0.16,
+  "physical_trust": 0.09,
+  "normal_ridge": 0.0006,
+  "tangent_labels": 72,
+  "terrain": "four wide negative rings",
+  "target": "6c85bcd0ca68e482039b143e8c6b10602169e4510453c4275bf35350c991d222",
+  "parent_run": 46551130092,
+  "parent_artifact": 15440908560,
+  "parent_sha256": "db355dbedd479ae26bd6600c8e58279c55f175ca80257866bd2d0d3605e4bdc4",
+  "ray_clocks": [
+    [
+      0.3,
+      -0.18,
+      1,
+      false
+    ],
+    [
+      -0.3,
+      0.18,
+      1,
+      false
+    ],
+    [
+      0.22,
+      0.22,
+      2,
+      true
+    ],
+    [
+      -0.22,
+      -0.22,
+      2,
+      true
+    ]
+  ]
+}

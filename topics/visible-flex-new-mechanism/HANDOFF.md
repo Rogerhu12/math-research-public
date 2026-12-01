@@ -33,7 +33,9 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 已证全材料短连续族及任意ε的C²空间/光滑时上度量族，保真首形/双盘/材幅；允许塌缩，下Gram/嵌入/reach/像差另求，不把几何母或短映射算完成。
 
-H45/H46七源map4f7c4436及[完整证明](results/R935-physical-height-shears-and-four-broad-negative-curvature-annuli-on-a-fixed-stadium.md)：H45保427efa原g，真实物理高度剪切上Gram误差<17且嵌入，真34只作完整有限方向；H46四宽环各峰斜11/32、总负K>1.3，另有固定下浮凸与原四标，完整几何母reach>.509/D0<5.06/材比>.30652/δE>0。H46明确新初g，不借旧数组。两支物理XYZ场/全切向奇异值球/真曲率/双球/弦同解；剪切、凸核外平行体与任何混合的厚度各自重测，母族非共同g完成。
+[H45/H46真0+0](computations/r935-h45-h46-two-physical-shears-on-distinct-fixed-stadium-metrics-20261201.md)run46551130092；原427e档15441645382/15659996891ns，新四丘g6c85bcd0档15440908560/17897185021ns。两支独η16.081731/κτ12.529137，共点E/F大剪切、G准，球约−.256，原/新g均未排。H48八源mapb777dd1a从各真0的同g开始，全星形L⁻¹RβL图保硬盘二jet与完整母像，五个真单图开场保厚度/幅；混合XYZ另重测。
+
+[四宽负K环完整证](results/R935-physical-height-shears-and-four-broad-negative-curvature-annuli-on-a-fixed-stadium.md)：新初g真负K总>1.3，完整几何母reach>.509/D0<5.06/材比>.30652/δE>0；原g高度剪切全域op误差<17。各改形/混合重读厚度，同g未成。
 
 ## R940B：固定B11真双态与完整旋转
 

@@ -117,3 +117,7 @@
 - [Hermite预算内的双端真实材料矩](results/R940C-periodic-Hermite-corrections-and-the-size-of-their-spatial-and-temporal-neighborhood.md)：新增2×2 Gram可达集、精确凸对偶和退化情况下的实际候选。
 
 - [整转真实再1与双序极近材料弦](notes/2026-12-01-r938-one-translating-sphere-update-and-the-two-ordered-short-chord-observations.md)：保完整13时间行，从真实坏pair以同场积分继续。
+
+- [不同固定材料的两次真实高度剪切返回](computations/r935-h45-h46-two-physical-shears-on-distinct-fixed-stadium-metrics-20261201.md)：两支均0新增，侧面E/F与双球缺口给真实续形位置。
+
+- [完整星形两硬盘材料动作](results/R935-a-star-shaped-two-disk-material-action-on-a-fixed-stadium.md)：在已证厚母像上跨原面片作真实材料配准，保持两硬盘全二jet。
