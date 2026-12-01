@@ -205,3 +205,9 @@ R1246完整证明全M与正相对C的真正非小数据正帽边值：全盘H峰
 完整非全等判据：exact spindle核的大绝对主曲率k给I=(k²−1)/(1+k²|∇k|²/(k²−1)²)=a⁻²−1，含反射E3不变；不同a的核在同一embedded像上不得开交。两真实核各面积2π(1−cosR)，有限总面积限制合同a为有限个。连续变a与严格宏margin可选择真实非合同相，δE>0无需肩K=1分类。假设真实闭embedded面、共同metric和全管仍须从同一构造取得。
 
 本条公共Actions真实CLI pull于2026-12-01T05:21:15.179062+00:00至f4cbaa0ff866d7f1e36a9106e09fb199ee3d131d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET180-R774 — Astra-larger-e4e2a2bf-20261126
+
+R774原完整源参、全部科学输入闭包、实际结束run与报告整字身份、现有/新A2消费者已查；按根15普通退12件已结束可复算派生报告，新增完整manifest、独立历史reader和说明。原科学失败结论、完整源参/证明/历史独立输入、未知原件与活恢复父不动；未跑科学/fixture/reader作准入。新receipt据实际本次删除写，旧退件不重复计。
+
+本条公共Actions真实CLI pull于2026-12-01T05:30:23.111586+00:00至f2acf1e766a90c087a2f0342bafd744c6c8a11e9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
