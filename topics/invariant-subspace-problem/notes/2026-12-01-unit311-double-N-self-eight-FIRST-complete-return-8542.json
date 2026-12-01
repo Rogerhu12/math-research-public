@@ -1,0 +1,219 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "number": 4325,
+  "registrationNumber": 4310,
+  "registrationCommit": "ed52d79dce2ba73d4d332769bd031458df9599e2",
+  "runId": 46763842963,
+  "jobId": 143059172858,
+  "attempt": 1,
+  "helperCommit": "540d815d57e0327912fcc33159ee1a78692c6041",
+  "helperTree": "229d2789b3ba1d3b8af11117599c1b388f2633b5",
+  "trigger": {
+    "current_time": "2026-12-01 22:50:01 UTC"
+  },
+  "workflow": {
+    "blob": "72ba395788ca0dd8bc6c25ab9f8469d8ae9a3199",
+    "bytes": 2349,
+    "sha256": "6faf122206a04f211d424178728334bd8a67e2d983e073c9ea54cc23fa2b8311",
+    "lines": 52
+  },
+  "actualPullAndRegistration": {
+    "launcher": {
+      "bytes": 14828,
+      "sha256": "f32a2557e341bce000e9ff59b0f8d0783cd90d932d77df2cd65e9609a59e4bf4"
+    },
+    "main": "fa2c6b6cc5b6979faffb9bf1d0d9bfdb63d5acb4",
+    "packages": {
+      "singular": "1:4.3.2-p10+ds-1.1build1",
+      "singular-ui": "1:4.3.2-p10+ds-1.1build1"
+    },
+    "phase": "REGISTERED_PULL_AND_READ_COMPLETE",
+    "pull_completed_utc": "2026-12-01T22:54:24.953312+00:00",
+    "pull_started_utc": "2026-12-01T22:54:23.756640+00:00",
+    "readmes": [
+      {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "bytes": 11330,
+        "expected_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "path": "README.md",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+        "tracked_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "utc": "2026-12-01T22:54:24.955906+00:00"
+      },
+      {
+        "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "bytes": 5097,
+        "expected_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "path": "topics/invariant-subspace-problem/README.md",
+        "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed",
+        "tracked_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "utc": "2026-12-01T22:54:24.956969+00:00"
+      }
+    ],
+    "registered": {
+      "engine": {
+        "blob": "ce9a05e6d94c62a66b06dff0364a3818b1810f6f",
+        "bytes": 11496,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-ordinary-8542.sing",
+        "sha256": "a5b4e0db704a4c40132ec510acf32b72ef483b544973c84203fd60e26dbb7b6a"
+      },
+      "entry": {
+        "blob": "5558bfe4c199f4f1e541408277af773cba029517",
+        "bytes": 4533,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-entry-8542.py",
+        "sha256": "1a6438571e6f446da250073d40ed40a2375ed1c8927ff12158a8a36caafd66b2"
+      },
+      "input": {
+        "blob": "e40a877edae49660598c124fae687725b951a010",
+        "bytes": 1564,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-input-8542.json",
+        "sha256": "5c8d7b77e5820234686c6d9bbc729458b93ffeb90c57d5b79bba905c0ce2d1c2"
+      },
+      "proof": {
+        "blob": "083469f4bec0c1c875f7c3ed3c916002dfea46f2",
+        "bytes": 13305,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-ordinary-input-proof-8542.md",
+        "sha256": "5f8473a43cbceee8240543fc98f554f0ccc78774083607fef2922617dde8b28c"
+      }
+    },
+    "utc": "2026-12-01T22:54:24.988581+00:00"
+  },
+  "actual": {
+    "diagnostics": [],
+    "end_utc": "2026-12-01T22:54:25.055740+00:00",
+    "launcher": {
+      "bytes": 14828,
+      "sha256": "f32a2557e341bce000e9ff59b0f8d0783cd90d932d77df2cd65e9609a59e4bf4"
+    },
+    "main": "fa2c6b6cc5b6979faffb9bf1d0d9bfdb63d5acb4",
+    "maximum_RSS_KiB": 19196,
+    "observed_protocol": [
+      "PHASE FULL_ORIGINAL_EIGHT_OVER_ORDERED_QUADRATIC checks=46",
+      "NUMERATOR_DEGREES 10,12,16,9,13,7,6,7 supportDegree=44",
+      "PHASE TEN_SUPPORT_AND_EIGHT_RAW_ORDINARY_RETURNS checks=151",
+      "PHASE EIGHT_ORIGINAL_EXTENDED_GCD_PREFIX_IDENTITIES checks=184",
+      "FINAL_GCD_AND_TARGET gcdDegree=0 remainderDegree=-1",
+      "PHASE S_POWER_FULL_EIGHT_ORIGINAL_BEZOUT checks=186",
+      "CERTIFICATE_HASH_AND_BYTES",
+      "TERMINAL MEMBER_FULL_EIGHT_ORDINARY_PARENT_DAG checks=186"
+    ],
+    "outer_killed": false,
+    "packages": {
+      "singular": "1:4.3.2-p10+ds-1.1build1",
+      "singular-ui": "1:4.3.2-p10+ds-1.1build1"
+    },
+    "payload_policy": "certificate only in runner /tmp, no artifact or repository upload",
+    "pid": 2944,
+    "process_attempt": 1,
+    "readmes": [
+      {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "bytes": 11330,
+        "expected_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "path": "README.md",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+        "tracked_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "utc": "2026-12-01T22:54:24.955906+00:00"
+      },
+      {
+        "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "bytes": 5097,
+        "expected_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "path": "topics/invariant-subspace-problem/README.md",
+        "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed",
+        "tracked_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+        "utc": "2026-12-01T22:54:24.956969+00:00"
+      }
+    ],
+    "registered": {
+      "engine": {
+        "blob": "ce9a05e6d94c62a66b06dff0364a3818b1810f6f",
+        "bytes": 11496,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-ordinary-8542.sing",
+        "sha256": "a5b4e0db704a4c40132ec510acf32b72ef483b544973c84203fd60e26dbb7b6a"
+      },
+      "entry": {
+        "blob": "5558bfe4c199f4f1e541408277af773cba029517",
+        "bytes": 4533,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-entry-8542.py",
+        "sha256": "1a6438571e6f446da250073d40ed40a2375ed1c8927ff12158a8a36caafd66b2"
+      },
+      "input": {
+        "blob": "e40a877edae49660598c124fae687725b951a010",
+        "bytes": 1564,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-input-8542.json",
+        "sha256": "5c8d7b77e5820234686c6d9bbc729458b93ffeb90c57d5b79bba905c0ce2d1c2"
+      },
+      "proof": {
+        "blob": "083469f4bec0c1c875f7c3ed3c916002dfea46f2",
+        "bytes": 13305,
+        "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-double-N-self-eight-ordinary-input-proof-8542.md",
+        "sha256": "5f8473a43cbceee8240543fc98f554f0ccc78774083607fef2922617dde8b28c"
+      }
+    },
+    "rejection": null,
+    "returncode": 0,
+    "schema": "R150-double-N-self-eight-one-child-receipt-v1",
+    "start_utc": "2026-12-01T22:54:24.988662+00:00",
+    "stderr_excerpt": "",
+    "stdin_bytes": 1564,
+    "stdin_close_succeeded": true,
+    "stdin_error": null,
+    "stdin_write_returned": 1564,
+    "stream_cap": 65536,
+    "stream_cap_exceeded": false,
+    "streams": {
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 999,
+        "sha256": "122c59121e51f6612f3cca60a82ab5bf0baa10e461faad1f93dbba5db61a565e"
+      }
+    },
+    "system_seconds": 0.006418999999999999,
+    "terminal": {
+      "certificate_bytes": 39583,
+      "certificate_sha256": "1dee9d1067a7404fae32de291d603f4f296a96002fe76bd82a3168c79fc58374",
+      "checks": 186,
+      "degrees": [
+        10,
+        12,
+        16,
+        9,
+        13,
+        7,
+        6,
+        7
+      ],
+      "original_gcd_degree": 0,
+      "outcome": "MEMBER_FULL_EIGHT_ORDINARY_PARENT_DAG",
+      "phases": [
+        {
+          "checks": 46,
+          "phase": "FULL_ORIGINAL_EIGHT_OVER_ORDERED_QUADRATIC"
+        },
+        {
+          "checks": 151,
+          "phase": "TEN_SUPPORT_AND_EIGHT_RAW_ORDINARY_RETURNS"
+        },
+        {
+          "checks": 184,
+          "phase": "EIGHT_ORIGINAL_EXTENDED_GCD_PREFIX_IDENTITIES"
+        },
+        {
+          "checks": 186,
+          "phase": "S_POWER_FULL_EIGHT_ORIGINAL_BEZOUT"
+        }
+      ],
+      "remainder_degree": -1,
+      "support_degree": 44,
+      "target_exponent": 0
+    },
+    "user_seconds": 0.059015,
+    "wall_seconds": 0.06709799500001168
+  },
+  "noRerun": true,
+  "coefficientPayloadDownloaded": false
+}

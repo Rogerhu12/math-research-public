@@ -1,0 +1,116 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T23:04:54.863180+00:00",
+  "sourceCommit": "9656264aaaca72ab0198055fe75dc9533ec2dc71",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-W-D27-unfinished-isolated-actual-return-receipt-8542.json",
+      "beforeBlob": "f60a5999f382104e54c87d54470b5d3fb9877051",
+      "beforeBytes": 67716,
+      "beforeSHA256": "5376acf6015f59a024380d533a74a1658ef28878141004f21f1a4e601cede4f1",
+      "afterBytes": 52458,
+      "afterSHA256": "d1864a65fabd455a55cd4f1688faf482f5012ba7545a54859bf2d69a09ba1961",
+      "bytesSaved": 15258,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-actual-D27-F782-isolated-returns-and-precise-negative-boundaries-v1",
+        "session": "Astra-ISP-8542378f-20261127",
+        "run": 46006860649,
+        "job": 140532097809
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-equal-singleton-entire-JQ-zero-original-exclusion-receipt-8542.json",
+      "beforeBlob": "6cd96dae7a4faf4a9401afce29f8d849ffb6d8a2",
+      "beforeBytes": 66214,
+      "beforeSHA256": "ec9595b3200930b72d7060aef6426d42147631fac37bb10f0b54d6c0d94ce392",
+      "afterBytes": 49132,
+      "afterSHA256": "8e50bb32ce0f7b35ed65132b0d84bb543910561450ba8ff556846c32be4e0af9",
+      "bytesSaved": 17082,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-entire-equal-singleton-JQ-original-exclusion-v1",
+        "session": "Astra-ISP-8542378f-20261127",
+        "ordinaryISPClaim": false
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-alpha-zero-C3-physical-first-actual-8542-metadata.json",
+      "beforeBlob": "ea5245e549f7dd2c14c68cb35dbf56b3b1ddc69e",
+      "beforeBytes": 65954,
+      "beforeSHA256": "25ea5b1276a806317ceb686fbf3bea19b6e9dcf8dc1502fcb53d2186d567dfaa",
+      "afterBytes": 47912,
+      "afterSHA256": "f067cbf057343905c9f46ec935a1491ea93882f8c933df01aa842f1cdadbcf67",
+      "bytesSaved": 18042,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "registeredConclusion": 3918,
+        "actualConclusion": 3922,
+        "runId": 46345462013,
+        "jobId": 141606594358
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-equal-singleton-global-compact-original-three-column-cofactors-receipt-8542.json",
+      "beforeBlob": "2ddf9ac6f877a36aa19379cd2d7baefe61eaa741",
+      "beforeBytes": 65178,
+      "beforeSHA256": "b9c0d7702ac69b91d8a7442c101e8c600987be6619387f047044084dbade779a",
+      "afterBytes": 23246,
+      "afterSHA256": "35e20ad38631bb1af51a14942bc9c02194d1d3213e951cababc2112c4f697843",
+      "bytesSaved": 41932,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-equal-singleton-full-compact-original-three-column-return-v1",
+        "session": "Astra-ISP-8542378f-20261127",
+        "run": 46023475765,
+        "job": 140588775738
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-equal-singleton-Q1u-complete-lambda-cover-receipt-8542.json",
+      "beforeBlob": "a122286d20cc0339a570e70e7d6f4f34cf479aaa",
+      "beforeBytes": 64342,
+      "beforeSHA256": "35d3e409d97cf88b5657f735addedd1e067239296a343aa54babae389bd35f9b",
+      "afterBytes": 41964,
+      "afterSHA256": "ad41d1c3a71c0862a59da248f8c83267562ada75f2c4122ca0748ef4de30e959",
+      "bytesSaved": 22378,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "schema": "isp-equal-singleton-Q1u-whole-lambda-32-cover-v1",
+        "session": "Astra-ISP-8542378f-20261127"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-h-zero-C52-whole-fields-first-actual-8542-metadata.json",
+      "beforeBlob": "08bee7f59b94fbc471d6c7df3d809b218c8e63b0",
+      "beforeBytes": 64159,
+      "beforeSHA256": "b7c2f21ba66603a8ce7722ed869ae7331fb6de964afd451c8d3b5e2edf71ebca",
+      "afterBytes": 44197,
+      "afterSHA256": "4ac59e31d4205d3fe1ad5658b17a8356b384c6421ff0027e2df0c3e2321b21e7",
+      "bytesSaved": 19962,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "conclusionNumber": 3951,
+        "actionsRunId": "46357273915",
+        "actionsJobId": "141644188264",
+        "actionsRunAttempt": 1
+      },
+      "catalogueFormat": null
+    }
+  ]
+}

@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4325. 已证明：整Xi图的双真实N自项零普通排除及各单自项面的X单位。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-double-N-self-zero-ordinary-exclusion-and-single-self-X-units.md)依唯一新八父gcd1全原返回；整图只有两n共同单位，每个单n零面和X零面的准确个别逆分别给出，全部厚度/原尺度保。
+
 - **4324. 已证明：严格全图(a1,k2,k3)普通共同单位及a1零三参数规范96/24界。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-zero-first-translation-three-rest-roots-and-three-parameter-96-24-bounds.md)三真实rest的完整因子式、原权/首jet二次及全部查询尺度恢复，保k3端点与a1^N,k3^M双过滤24NM；不宣三参数有限或余图为空。
 
 - **4323. 已证明：单N自项零D(qX)的全部九父QQ[t]模与完备支持幂。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-single-N-self-zero-qX-open-nine-ordinary-parents-univariate-module-complete-support-power.md)非零结式度≤38、首一自由秩≤114；九父全部基倍、泛秩rho与扭子界b使唯一S^(rho+b)充要。公共正费一次回原，允许正维和任意厚度，尚无此新输入的数学返回。
