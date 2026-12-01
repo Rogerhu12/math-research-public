@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原第一Gaussian CM常数与低母真5/7重数**：[R1760](results/R1760-original-Gaussian-CM-constant-and-exact-low-Eisenstein-multiplicity.md)读取原χ=ω⁻²在有理Gaussian CM点的真常数。新窗口pk+k明确只补普通B_k、E仍≤k−1，原Q₅给G_((p+1)(p−3))=−(δ³G_(p−5)−13δG_(p−5)/3)/(60β³)，扩域保Frob。1751原单位本位零遂使p|B_(p−3)时该分子为零。若粗盘D₁亦零，整个低母b⁵可除；同一反向θ⁵、有限GM参数U准确给[U²]H⁻⁵G=16/(21β⁸)单位，故重数只能5或7。常数来源不是再表达同一余根；但两重数、原非中心候选和中心深盘均仍保留。
+
 - **真实负列的有限Hecke唯一恢复与完整whole增广行列式**：[R1759](results/R1759-original-finite-good-Hecke-negative-numerator-and-whole-bordered-determinant.md)在v_pη≥2、固定权四Weston有限例外之外，原有界负C经Ha^(2p−1)降至实际级36权3p+1；好素ℓ≤24p+12、每行j≤18p+6，加原a_p=0和同一a_ℓ₀=1，已唯一决定整C_ray modp²。证明在真实剩余Hecke像用同级2/3去倍与θ/Sturm，再以固定h的非对角H¹维一及1699奇窗单射；模p²只用真实解存在和两次剩余核，不假整好代数饱和。真独立m−1行A与归一L₀给单位Δ，原完整Ny恰为指定增广det/(−pΔ)，三CM/物理尺度/G★/whole合计及共同δ全保。负端不再需要逐素Artin值作为外输入；该指定末行非零仍开，t1非齐次和浅第三端未删。
 
 - **全内SS双Hermite与整个正CM分子的唯一恢复**：[R1758](results/R1758-original-all-supersingular-Hermite-rows-and-unique-positive-CM-numerator.md)沿每个真实内SS节点的7同源链，以互素核逐项交换把原特征零T_p=0运输到同一已付Gauss对应。保未知p²低升，在n_i=2p−i−2的p+1行中逐项消去；n=2p与整体先除p的n=2p−1两真行，准确强迫剩余H在每个P根有双零。结合1757的B1值，degH≤2k−1只余(1−B)P²；原a₁=1杀最后B(1−B)P³标量，遂唯一恢复整个真实C_K modp²，包括旧节点未定的正则部。全部抽取只到t^(3p+2)，不输入高权其它Fourier槽；七核、微分、full-six及两异常binom均保。可直接代原whole正臂，但负臂/G★/第三端和指定Ny楔非零仍待支付。

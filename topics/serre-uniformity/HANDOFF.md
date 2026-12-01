@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规则已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：d6d6df3978a5f05a3065361f2c9b8d1272f667fb**（2026-12-01 15:55:03 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：9ebb7c7f0582b888d1bd11d8fcec3dc4c9d2418f**（2026-12-01 15:58:12 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械测试前置；具体数学问题照查。课题要求未公认来源须库内完整证明。根17（5b317e2a，04:58已读）规定环境/限流/拒绝不停止，退避同时继续纸推，并按根8用固定父头API小文本；根16新代理须显式gpt-6.2-astra/ultra。
 
@@ -25,6 +25,8 @@
 必须先whole合计、在I内/p。Ny+δD的全部行共用一个Fp数字，D0须Ny0。完整G★、浅第三端e/Lȷv/L³ȷv/g₂/w₂、critical/top/高Γ、inactive、所有SS/三CM/∞、l=t,t−1及两导皆零保持。1718仅a₂≥2可由两pure升p²，a₂1保pP；1715 h1且D非零单因子总可配δ。1635末门是原E_M的指定Abel行非包含，泛非退化不代原whole。1759当前深支外的t1非齐次必须另付。
 
 ## O6：全部非CM的真实全局像
+
+[R1760](results/R1760-original-Gaussian-CM-constant-and-exact-low-Eisenstein-multiplicity.md)已读真χ−2 CM常数：p|B_(p−3)迫δ³G_(p−5)=13D₁/3；D₁再零则b⁵可除。真θ⁵和有限GM给[U²]H⁻⁵G=16/(21β⁸)单位，实际重数只余5/7，未排此二支。
 
 [R1756](results/R1756-original-Gaussian-canonical-carry-and-three-cuspidal-Hurwitz-slots.md)原κ=0及三个高槽已付。D₁=δG_(p−5)、D₂=δG_(p−9)，S₄=(δ³G_(p−9)−25AδG_(p−9)/3)/126；两最高项和原中间线性项保齐次Frob。已发表K₈配Ribet付p|B_(p−5)时原第二χ整单位线本位零。双Bernoulli零下D₁非零排非中心；D₁0/D₂非零仍留真T_*=−9(S₄/D₂)^p/(2β²)，两个quartic支覆盖Fp，平方性不排根。D₁D₂皆零仍看S₄；三者皆零及CM深盘保留。
 

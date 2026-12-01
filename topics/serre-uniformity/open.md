@@ -24,7 +24,11 @@ R1753真循环p²层、完整Dwork末带、P2/P3及原whole回读已付；1755�
 
 ## O6：全部非CM的首整退出
 
-[R1756](results/R1756-original-Gaussian-canonical-carry-and-three-cuspidal-Hurwitz-slots.md)从原canonical log的Wilson进位与有限Padé/Vandermonde证共同κ=0，三个真高槽为G_(e−4p)=−D₁^p/(5β)、G_(e−8p)=−D₂^p/(9β)、G_(e−6p−2)=−S₄^p/(4β³)。D₁=δG_(p−5)、D₂=δG_(p−9)，S₄=(δ³G_(p−9)−25AδG_(p−9)/3)/126；中间槽以五次矩的Cartier和原σ的Kronecker热式全付，保所有微分/Weil/Frob尺度。已发表K₈=0的A_(ω⁻⁴)=0配Ribet使p|B_(p−5)时原整第二χ单位线本位零。两Bernoulli同时零下D₁非零排非中心；D₁0、D₂非零仍留真T_*=−9(S₄/D₂)^p/(2β²)，两quartic支合覆盖Fp，不能靠平方性删它。D₁D₂皆零仍看S₄；三个皆零及CM中心深盘保留。150项det非零仅有限证据，O6未关。
+[R1760](results/R1760-original-Gaussian-CM-constant-and-exact-low-Eisenstein-multiplicity.md)读取原χ=ω⁻²在有理Gaussian CM点的真常数。新窗口pk+k明确只补普通B_k、E仍≤k−1，原Q₅给G_((p+1)(p−3))=−(δ³G_(p−5)−13δG_(p−5)/3)/(60β³)，扩域保Frob。1751原单位本位零遂使p|B_(p−3)时该分子为零。若粗盘D₁亦零，整个低母b⁵可除；同一反向θ⁵、有限GM参数U准确给[U²]H⁻⁵G=16/(21β⁸)单位，故重数只能5或7。常数来源不是再表达同一余根；但两重数、原非中心候选和中心深盘均仍保留。
+
+[CM常数前态](open-archive-2026-12-01-before-Gaussian-CM-constants.md)逐字保1756完整摘要及本次前文。
+
+R1756原κ0和三个高槽、两完整粗盘式已付；D₁/ D₂/S₄及全部β/Frob/source尺度在原文。已发表K₈配Ribet付第二χ单位线定位零。双Bernoulli零时D₁非零排非中心；D₁0、D₂非零仍留T_*=−9(S₄/D₂)^p/(2β²)，双quartic支覆盖Fp。D₁D₂0仍看S₄，三者0及CM中心深盘保留，有限det不代全p。
 
 [R1751](results/R1751-original-Wolstenholme-cuspidal-local-zero-and-noncentral-CM-disk-exclusion.md)以已发表Kurihara的A_(ω⁻²)=0及Ribet在p|B_(p−3)时的A_(ω³)≠0，构造原Hilbert扩张的真χ单位；唯一p素主而全劈，Dirichlet一维迫整χ单位线本位零。R1067原p-only标签因此全部χ=ω⁻²本位零，不借Vandiver/Gras、不由圆单位零猜全单位零。与1071/1075真bare斜率合，在p≡5mod6、p|B_(p−3)时确排原j0分量全部T≠0圆盘，只留CM中心T0深盘；一般SS j≠0,1728只余至多三原盘。保其它素数、j1728、深部及b0，不将modp定位零迭代为高层零；O6仍OPEN。
 
