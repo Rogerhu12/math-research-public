@@ -349,3 +349,9 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 <!--run158-whole-original-reports-46596424172-->
 
 从已结束原refine 46596424172/1 的完整artifact 15465091214 逐字把预声明basename匹配且原件小于100000B的完整UTF-8文本送到本次实际公共job log。先核run/source/attempt及完整ZIP长度/SHA；大原件不打开、不切片、不选字段。全部科学源、参数、冻结g、全预算和原父件不变；原件仍受保护。实际CLI pull及双README身份、每份原完整路径/长度/SHA/Git身份见原件receipt。root15下仓库只记原件身份/实际读取receipt；原可重算数值报告不复制入git。科学质量由完整原文另行判断，全部标准未声称满足。
+
+## Run158 原完整报告取回 — Astra-larger-e4e2a2bf-20261126
+
+<!--run158-whole-original-reports-46603395507-->
+
+从已结束原audit 46603395507/1 的完整artifact 15465355615 逐字把预声明basename匹配且原件小于100000B的完整UTF-8文本送到本次实际公共job log。先核run/source/attempt及完整ZIP长度/SHA；大原件不打开、不切片、不选字段。全部科学源、参数、冻结g、全预算和原父件不变；原件仍受保护。实际CLI pull及双README身份、每份原完整路径/长度/SHA/Git身份见原件receipt。root15下仓库只记原件身份/实际读取receipt；原可重算数值报告不复制入git。科学质量由完整原文另行判断，全部标准未声称满足。

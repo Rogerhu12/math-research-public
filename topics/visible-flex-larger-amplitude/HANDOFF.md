@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T08:27:31.422328+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a854449bed518702adc81b517b8fdce1234e2727；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T08:29:06.253330+00:00在公共Actions临时partial sparse clone真实git pull --rebase至4e7c0059efa0e74bd650df195cfd768f4ce2db4f；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -88,4 +88,4 @@ root于2026-12-01T08:27:31.422328+00:00在公共Actions临时partial sparse clon
 
 - 158完整原文读器已备妥；实际refine父身份已知，独立首读待绑定执行。全frozen/refinement原文只入真实公共job log，git仅存身份/实际读取receipt；不切原件或选科学字段，原audit错误另按真log继续。
 
-<!--run158-original-report-read--> Run158实际原refine 46596424172已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run158-original-reports-46596424172/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。
+<!--run158-original-report-read--> Run158实际原audit 46603395507已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run158-original-reports-46603395507/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。

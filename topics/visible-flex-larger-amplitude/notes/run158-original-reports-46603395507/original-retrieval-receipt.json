@@ -1,0 +1,138 @@
+{
+  "actual_artifact_metadata": {
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15465355615/zip",
+    "created_at": "2026-12-01T08:04:48Z",
+    "digest": "sha256:06f3107cd42bf4b432f72006a236288483b493dd5897958790e731034f4e2945",
+    "expired": false,
+    "expires_at": "2027-03-01T08:02:32Z",
+    "id": 15465355615,
+    "name": "run158-full-46588052099-audit-46603395507-1",
+    "node_id": "MDg6QXJ0aWZhY3QxNTQ2NTM1NTYxNQ==",
+    "size_in_bytes": 26057739,
+    "updated_at": "2026-12-01T08:04:48Z",
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15465355615",
+    "workflow_run": {
+      "head_branch": "visible-larger-run158-control",
+      "head_repository_id": 1457408986,
+      "head_sha": "e60877cbff16c65cc24cad2903319a8ec06de575",
+      "id": 46603395507,
+      "repository_id": 1457408986
+    }
+  },
+  "administrative_attempt": "1",
+  "administrative_run": "46607291783",
+  "all_actual_rule_pulls": [
+    {
+      "HEAD": "995af58fcc7f1effa64bd274e77e9b77aae47227",
+      "origin_main": "995af58fcc7f1effa64bd274e77e9b77aae47227",
+      "readmes": {
+        "README.md": {
+          "HEAD": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "origin_main": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        "topics/visible-flex-larger-amplitude/README.md": {
+          "HEAD": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "origin_main": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      },
+      "reason": "initial original-report publication pull",
+      "returncode": 0,
+      "utc": "2026-12-01T08:28:54.445794+00:00"
+    },
+    {
+      "HEAD": "aba201f656ca6d247c6e9646bc7bec8b26d37c61",
+      "origin_main": "52219368ac5e8806b871531ccc82f318e82d3ecc",
+      "readmes": {
+        "README.md": {
+          "HEAD": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "origin_main": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        "topics/visible-flex-larger-amplitude/README.md": {
+          "HEAD": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "origin_main": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      },
+      "reason": "immediate pull --rebase after rejected original-report push",
+      "returncode": 0,
+      "utc": "2026-12-01T08:28:58.723638+00:00"
+    },
+    {
+      "HEAD": "46aea8e505273882750df65c1850aa77ac410b7d",
+      "origin_main": "a810259643812ccb88a79d78586b008ac63f4fe0",
+      "readmes": {
+        "README.md": {
+          "HEAD": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "origin_main": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        "topics/visible-flex-larger-amplitude/README.md": {
+          "HEAD": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "origin_main": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      },
+      "reason": "immediate pull --rebase after rejected original-report push",
+      "returncode": 0,
+      "utc": "2026-12-01T08:29:02.477234+00:00"
+    },
+    {
+      "HEAD": "070e3f7d2d13621d7806f11dc478862ecf6364ff",
+      "origin_main": "4e7c0059efa0e74bd650df195cfd768f4ce2db4f",
+      "readmes": {
+        "README.md": {
+          "HEAD": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "origin_main": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        "topics/visible-flex-larger-amplitude/README.md": {
+          "HEAD": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "origin_main": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      },
+      "reason": "immediate pull --rebase after rejected original-report push",
+      "returncode": 0,
+      "utc": "2026-12-01T08:29:06.253330+00:00"
+    }
+  ],
+  "archive_bytes": 26057739,
+  "archive_sha256": "06f3107cd42bf4b432f72006a236288483b493dd5897958790e731034f4e2945",
+  "artifact_id": 15465355615,
+  "artifact_name": "run158-full-46588052099-audit-46603395507-1",
+  "complete_archive_member_count": 1801,
+  "executing_control_commit": "09f9aca70fb23c812104195ad1728bd73a5e1f42",
+  "observed_utc": "2026-12-01T08:29:08.536389+00:00",
+  "original_admin_source": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_attempt": 1,
+  "original_run": 46603395507,
+  "original_scientific_budget_reexecuted": false,
+  "original_scientific_source": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "schema": "run158-complete-original-small-report-retrieval-v1",
+  "scientific_numeric_outcome_claimed": false,
+  "scope": "Administrative exact whole-file reading into the actual public job log, no scientific execution, field extraction, modified input or committed numerical report copy.",
+  "selected_originals": [
+    {
+      "bytes": 26649,
+      "delivery": "Complete unchanged original text in this actual public job log; no report bytes committed",
+      "git_blob_sha": "49dee149ed1201e98462a58758bb3fd09ccccba3",
+      "original_bytes": 26649,
+      "original_member": "administrative/child-46603395507-1-001.log",
+      "sha256": "9a9988716cd07a22e106aacd0038c699d23356dc0d8071d57c6bbb5702758cae",
+      "whole_text_read": true
+    }
+  ],
+  "topic_complete": false,
+  "true_parent_artifacts_preserved": true
+}
