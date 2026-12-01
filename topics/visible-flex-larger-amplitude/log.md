@@ -653,3 +653,9 @@ Run163独立行政完整delivery12702B/Git7ac1f61155463290a8a4aadfcab531c303d328
 open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc17d97c917；仅压导航到当前实际责任，全部旧结论范围、原失败/未知/prepared/真父、根15退件算账与更早全文链继续。没有删除科学输入或原件。root本机环境已恢复，12:35:55真实pull至e5f2f1e4d7b7178bc0c5f290cd64687aec58f2a5后立即核HEAD及origin/main双README未变；API不冒pull。
 
 本条公共Actions真实CLI pull于2026-12-01T13:06:59.640961+00:00至a3082b5003d74d56ed3424229675ed5da7918225后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ACTUAL210-Run159-and-Run163 — Astra-larger-e4e2a2bf-20261126
+
+整读实际159 producer30609B/Git0d6964505899e87f1548e0b82ebc405e50fc4d11及163 producer30927B/Gita0395ce9fdb79f6869f80befdb77d7c9f3e021a1；159真实桥/十二原件/control/POST子run与163唯一CLI/实际intent/十二science PID分别登记。全部whole摘要和真S/A/root在7082B完整新note，无数值/几何达标宣称。
+
+本条公共Actions真实CLI pull于2026-12-01T13:07:04.591187+00:00至480ba2d9ea1e971c80f5ad35131c5c2408c8f317后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
