@@ -4,19 +4,19 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：881a5aea16ce784721846aa9bf09c79b9f49422f**（2026-12-01 20:09:56 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：e85fdb63eadb5a602c58616b9ebaf85a473fc342**（2026-12-01 20:16:00 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **19:25:40至6fd6ddab74634f869e31a1c37b350f49edac4e0f**；主46725359869/job142921685704及备用46725359724/job142921685964（19:25:33）完整日志分别读，两README相对bc4d7593空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-1925.md)。13272blobs/113467207B无超限MD；下次实际≤20:25:40。1955请求19:53:46已写；run46731559477/46731559191仍排队，现加22.04只读备用（同一请求基线）。全部待实际日志，不把请求当完成。
 
 原生16:40 partial clone后失联，17:44恢复中executor再次变更；[记录](notes/2026-12-01-native-recovery-interruption-1744.md)。19:17及20:03:57只读pwd仍无可用环境，旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-rule-pull-2204-backup.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-weak-Cartier-whole-poles.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局CM输入、最高标记与本轮伴随结论
 
-[R1791](results/R1791-original-seven-CM-shallow-conductors-and-Mordell-power-index-window.md)把1789/90的真射线与全层支撑界扩至七个固定类数一域及同扭标记，完整处理d7非极大序的有理2同源和split 2/3。除原(163,181)全层例外，n=s的原分母满足log den j≫p^s(s logp)²/log(2s logp)。对1336同一F_r与B_r⁶分母，得p^s≪_d r²loglog(3r)/log²(3r)，保原r,p同时充分大量词及任意指标传递；固定域/同标记界有效，裸构造未添数值起点，r=p仍未排。
+R1791将真射线/支撑界扩七固定类数一域，含d7有理2同源、split 2/3及同扭；原(163,181)全层例外保。n=s给log den j≫p^s(slogp)²/log(2slogp)，同一1336 F_r得p^s≪r²loglogr/log²r。原裸构造的量词/有效性限制保，r=p未排。
 
-[R1790](results/R1790-original-smooth-ideals-and-superpolynomial-shallow-Tate-conductor.md)在原n≤s<2n支，d=2n−s、b=d−j+1、f_j=∏_{s≤tℓ<s+j}ℓ；光滑理想与同一指数p^j核的复格计数给log f_j≫B logp·min(B logp,j logp/log(2j logp))，B=b，若slogp≤cp^b可取B=s。常数对D/F/n/s/j统一有效；n=s=1最浅素积超任意固定p幂，中层给d²尺度。原坏素/薄scalar/重复计数/非互素扣除全付，仍允许分母无界，不排整j或s≥2n。
+R1790原n≤s<2n射线各层f_j的光滑理想/复格比较给log f_j≫B logp·min(B logp,j logp/log(2j logp))，b=2n−s−j+1，B=b或slogp≤cp^b时B=s。所有层常数统一有效；n=s1最浅素积超固定p幂，中层平方尺度。全部原坏位/薄scalar/误差见正文；分母无界仍开。
 
 R1789原标记Cartan射线在t_ℓ<2n位导子恰一阶、像p^{(2n−s)+}，p全裂。真分裂迹最低min(2n,s)，单素深度min(2n,s+h+c)，精确密度不指小素；p|Dg_D/s=n/多位抵消及原线性域不交保全文。
 
@@ -40,6 +40,8 @@ R1784在原非零z及独立vpη=1下，真惰Hecke元给Zp[X]/(XP(X²))与唯一
 
 
 ## O1/O4：真实whole、Abel与第二位
+
+[R1792](results/R1792-original-negative-period-weak-Cartier-preimages-and-necessary-whole-pole-order.md)原正到负A_C在指定三CM有极的n+1维弱空间满射，唯一核由真Jacobi两端槽给定；L、Abel、导数和完整高尾U均有同标度显式前驱。Gauss负轴平坦性与Q[y,z,…]/(yz−1)有限证书给全几何y≠0统一接触界。r_M=n,d₊2若真共同下一位存在，含正p补/物理Z/临界的完整low任一延拓、在该限定空间的每个前驱皆有三点极≥3(k−C)。未给实际low更小上界，未据必要界排根。
 
 R1770/73/74付CM广义块、两Γ3/全SS迹及E₂整核非零Smith单位；球形n、special n+1，不推period活跃或类型整分。r_M=n,d₊2仍有≥g−3条真whole D核；literal H₁^{2p}、β/2幂全尺度见正文/前态。
 
@@ -75,7 +77,7 @@ global1779原Gaussian D的三二商/Hasse商及Ramanujan流仍未付单位；不
 
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
-1788–91已登记；1792原弱Cartier/whole必要极阶、1793同一F_r复合完幂指数稿待核推。O1继续指定根/原球形周期，global1779继续D。
+1788–92已登记；1793同一F_r复合指数稿核推中，1794预留真whole内Z稀疏规范及全高带首返。O1继续指定根/原球形周期，global1779继续D。
 
 1712 BSD1未付、16/7窗条件性；旧JKP/Zhang立方排支及反扭秩零撤回，非整EDS不套B₁1，Euler/Bernoulli/调节子/Wieferich零支、h3/h4及p1019/K₂/K₈/3511/1093量词全部保留。O0–O6全OPEN，继续原未付方向。
 
