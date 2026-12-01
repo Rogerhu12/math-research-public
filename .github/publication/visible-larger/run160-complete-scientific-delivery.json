@@ -1,0 +1,53 @@
+{
+  "schema": "run158-independent-continuous-certificate-complete-six-file-delivery-v1",
+  "scope": "All six full scientific input files, detached only; original Run158 unchanged. No scientific execution.",
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_root_run": 46588052099,
+  "actual_selected_frozen_metric_sha256": "08aab08f43f9546bff9186b1b2f0e383a2093de1dc26a57b737165bf855070d4",
+  "final_parent_binding": "Absent until the actual complete original F3 artifact exists",
+  "files": [
+    {
+      "name": "arithmetic",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_arithmetic.py",
+      "git_blob": "b928cad3cf991bd6079e6553cc02844f6b7c79a9",
+      "bytes": 20769,
+      "sha256": "acf8e213cbd75d9c9a721d606887050e47581597e96058ec84783221046b8b19"
+    },
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_geometry.py",
+      "git_blob": "0969d6b5a98f6a0320323130b92426b09a52f8ac",
+      "bytes": 22333,
+      "sha256": "e82e31eda936bf497e7ef36e11b11407b39777a97742d03fcb9a94ed31c3e007"
+    },
+    {
+      "name": "driver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_continuous_certificate/run158_certificate_driver.py",
+      "git_blob": "3fe7ed5c54ef65795d8630a543ae01c113b2499e",
+      "bytes": 36141,
+      "sha256": "2b2ad6aa18cb500dba1e0e436791312c1a8b290276f3d522df80fac3cc61f635"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-parameters.json",
+      "git_blob": "2dad7d224c1cdf96edecfb6987f2be4513a3d486",
+      "bytes": 12461,
+      "sha256": "38d8a3f763758f6de5f477bf02af6f3879f25c4eb39c26ff52b2e42ee4d01e05"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-contract.md",
+      "git_blob": "6babce5a4346af3c2d890191decb963633e6fbe2",
+      "bytes": 28193,
+      "sha256": "9c6a47210d147f9f25f7bcf38a457c50e63a065e75de7daeebc07b637bd5d4b3"
+    },
+    {
+      "name": "request",
+      "path": "topics/visible-flex-larger-amplitude/computations/run158-continuous-certificate-request.json",
+      "git_blob": "65e2618761f7254c59ed233fc5013529877a32a9",
+      "bytes": 13459,
+      "sha256": "b1f7bc7608c8daa1b36a50e8b6c7bb1c2cad5eb005633b846d9fbe8dac736222"
+    }
+  ],
+  "total_bytes": 133356
+}
