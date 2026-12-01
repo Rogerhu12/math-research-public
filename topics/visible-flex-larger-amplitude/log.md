@@ -469,3 +469,11 @@ R1261 真实NFF后立即pull --rebase：2026-12-01T10:01:22.353440+00:00 @ 18fe0
 完整10103B证明直接登记：能量模C_r>.64、真全相唯一r(t)、同marked双period和整面积缩放均付；四真正固定材料标签证明含所有E3，闭管与不全等保真。唯一共形因子µ的逐点消除仍是实际方程，mean1不冒全域容差或机器floor。独立普通CLI提交推后继续该物理修正。
 
 R1262 实际普通CLI pull：2026-12-01T10:01:33.305198+00:00 @ 8977550d8c647db7dbd2367cdcffb5d66a2e0c39，立即核双README未变，随后独立commit/push；未声称完成。
+
+## ACTUAL200 — Astra-larger-e4e2a2bf-20261126
+
+完整7383B实际首启说明与54880B session-checkpoint200保195后全部普通提交、原源/预算、162真实bootstrap/科学PID及未完成范围。200原本地会话43345未取得推送回执；10:14观察main仍无200，owned checkout尚有未提交文件；随后真实exec-server key改变/不可用，10:16恢复时旧owned /dev/shm目录已失。按根17保完整既有blob原文重新普通CLI刊入，不冒称旧未推送提交已成功；未执行本地科学。后续原审计终态另条登记。
+
+ACTUAL200真实本地恢复续记：10:19:41实际pull至b899ed705968c9b0d49a048ec3e12862247051e0并即核双README不变；随后完整Git-tree容量API实际HTTP403，未提交。改用已完整核定的同一topic tree c8ec84bb61afe508d325cc8bde4c422ffd2b31c4 / 13363 blob / 199357155B及完整Git diff-tree元数据推进；没有读大科学原件。原工作区随后实际index.lock写盘不足，根仅搬本会话owned checkout及完整payload到有空间的/dev/shm；保所有上游和原件，再真实pull后普通提交。未冒称中断的原session已推送。
+
+ACTUAL200-Run162 实际普通CLI pull：2026-12-01T10:26:27.808298+00:00 @ ef4a797ceb58be0464f56a9d14aa6d6327741883，立即核双README未变，随后独立commit/push；未声称完成。

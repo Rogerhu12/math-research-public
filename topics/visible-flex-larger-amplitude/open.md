@@ -125,3 +125,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1262 — 全闭同面积共形族的实际单函数余项
 
 [R1262](results/R1262-an-adjustable-radius-gives-a-closed-equal-area-conformal-movie-with-full-material-displacement.md)通过真实半径r(t)和同一个标记共形模、实际空间缩放与整torus材料图，得到F_t*e=µ_t g0，µ0=1且∫(µ−1)dA0=0。全D/reach/材料宏幅/影像非全等已付；混合项和两对角相同比率全域精确。尚须使真实函数µ逐点为1，未声称其接近1或同g精化已收敛。与R1261虽目标g0一致，实际物理接缝尚无匹配，不能自动粘合。
+
+## ACTUAL200 — original Run162 launch and continued complete budgets
+
+真实bootstrap46620522862以CLI派发46620596408；PID3330于09:51:47开始原完整audit，三S/A/O、原父15465355615、固定g及字串保持。最初normal-pairs=0只表示首个真实观察，不是终态。Run160已unit0→unit1；Run159原十二分支09:56仅06/07完整D1–3，尚无F3。完整事实及身份见[实际首启说明](notes/2026-12-01-run162-actual-original-audit-continuation-launch.md)，原任务继续；后续实际终态另逐条登记。
