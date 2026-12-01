@@ -40,7 +40,7 @@ K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导�
 
 ordinary ray：p全split KI、χ137(p)=−，q双惰、pa∥q+1。完整usual检测、sameq参考W′单位、CM étale提升log/p整性及Hall/136回度pa域均已证。去p单位后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，二阶仍单位×WγW′；同原137/双32的四普通方向只乘整群环单位，跨CM型比较未付。两Gaussian参考先由整MC得s=t，继由JLK全等变Robert determinant及真实relative核usual零、H²=O/π，得所有a≥1完整阵列X·unit。weight2 Cartan max-K点每η非挠，GZ给L′gη·Lgηχ−7≠0；原136投影仍Wγ。a1真cyclo参考F1=(W−(W*/p)N)unit，原137行F1·Jq、Jq aug0；真导数比与Wγ比较/非零未付。[全部原式与整格证明](HANDOFF-before-api-minus23-quartic-theta-fixed-real-unit-20261201.md)。
 
-Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一格、中心非零已付；Castella每η判据可用，原GKS仍欠。新固定F:y²=x³+35x由严格AFE得analytic rank1；sameq四点真检测。g=θuvη、h=θwvcη⁻¹给137/7η²/5η⁻²/4795；h′=θwvη⁻¹给1/959η²/685η⁻²/35全部中心非零。两137标属于不同tensor，非零不可挪给原类。另由完整Gaussian格AFE及Möbius本原筛，原137真Cartan genus点对几乎所有q的大odd本原角非挠；p>q^(2/3+δ)时全纯p角同样成立，q/137/双32/7测试全付。但特征0高度不能付ϖ-index或原Wγ模p，moving Kummer交集未证。
+Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一格、中心非零已付；Castella每η判据可用，原GKS仍欠。新固定F:y²=x³+35x由严格AFE得analytic rank1；sameq四点真检测。g=θuvη、h=θwvcη⁻¹给137/7η²/5η⁻²/4795；h′=θwvη⁻¹给1/959η²/685η⁻²/35全部中心非零。两137标属于不同tensor，非零不可挪给原类。另由完整Gaussian格AFE及Möbius本原筛，原137真Cartan genus点对几乎所有q的大odd本原角非挠；p>q^(2/3+δ)时全纯p角同样成立，q/137/双32/7测试全付。但特征0高度不能付ϖ-index或原Wγ模p，moving Kummer交集未证。固定−1 mod28筛已给≫x/logx个q/p、p>x^.67；删AFE异常后真纯p角原137点非挠，p无界。此筛仍未付p普通、χ137(q)负或moving Kummer。
 
 ## E219：较小原扭曲地方
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-large-gaussian-angle-heegner-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original137-infinitely-many-prime-order-angles-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-large-gaussian-angle-heegner](results/R1082-the-original-137-genus-cartan-heegner-point-at-large-gaussian-orders.md)：原137的真Cartan genus点在几乎所有q的大本原Gaussian角均非挠，含p>q^(2/3+δ)纯p角；完整Hall/136/双32测试已付。特征0高度不代原Wγ模p或ϖ-index。 正文05fcac3cf01f3ebca778bfb914db727e8f229bbe；执行端不可用期间依根8/17以Contents小文本发表。
+[original137-infinitely-many-prime-order-angles](results/R1082-infinitely-many-prime-order-angles-of-the-original-137-genus-heegner-point.md)：固定−1 mod28的mean BT给≫x/logx真q/p对、p>x^.67；删AFE异常后全纯p角原137点非挠，p无界。未加moving Kummer或p普通，亦未付ϖ-index。 正文28ddb54086e52cdd7f45ff6332dcf7e4d0a5c9b1；执行端不可用期间依根8/17以Contents小文本发表。
