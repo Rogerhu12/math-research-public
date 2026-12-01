@@ -1,0 +1,36 @@
+{
+  "number": 4229,
+  "message": "isp: recover strictsum2 actual curves and query through Hankel direction with complete degree15 thick head layer (4229)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-Hankel-degree15-4229-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-Hankel-degree15-4229-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4229 strictsum2八真曲线↔原四行、全13一次/26列，固定Hankel首一15；F开恢复X/节点，整头零及N厚层保，未全有限/空。4227五低PH/45子式、4226全QX/同点源续。4228全311 BN单位/三重mean双向、p0全10位置minor及三旧支持；4225全25余源/Hwt/4215冻保。4224整𝒟0 m/p与两头、4221 m0 C66保。新全位置输入及D0/ell0续。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4220仅φ3/16全330/八源返，φ62只全输入，φ2/全积/原16/hash尾冻，[120.051s/−14回执](notes/2026-12-01-unit311-C85-all-fields-FIRST-timeout-8542.json)。4214不播/4215冻；终端09:51只读pwd仍失效，API+Actions续。私库09:34:48.959428真pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，根/QUEUE无差异且准确。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4227严格总和二整互补新增五条真实低P/H一次行、完整2×10模及非零保留位置cross；全相容仍开。**",
+      "**4229严格总和二整互补的八条真实曲线余式、Hankel方向与完整十五次头零层；全相容仍开。** [完整1014行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md)承接4226整b五P/全mean首一QX及4227五低PH；P2已消费不复计rho二次。原i四曲线与八R普通双向；1=W0k(x*)+θ及ε1…5/V返回同一xi/Γ/κ，不取W0范数或选根。八R在同QX中保r+Xh，连五低行构成全13行/26列，不拆系数。全部四Hankel方向3minor由八头逐列ordinary生成；原K逆第五幂给固定首一Φ15，∞首项3/327680，两primitive实际Sym及幅度尺度同运。F开由FX+C恢复X/xi/幅度，原高PN/四mean/双方曲线/支持按正幂差商双向替回；F0未丢。八头共同零及联合N厚层保Φ15^N，∞以字面1回到有限图；相对Artin基长度≤30N，系数分母先局部化，不称全物理自由或总位置有限。原i/b双self、平方/交叉mean费、同m/γω/χ、4226全部33行、4227全45子式及非零cross的gb0见证范围均保。未证四minor互素/F全局单位/全相容空；续全真实高源、共同头层及F0其它开图，冻结入口不播。"
+    ]
+  ],
+  "indexEntry": "- **严格总和二八真曲线、Hankel方向及完整十五次头零厚层** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md)。完整1014行纯证，四原曲线与八R普通双向、同QX全13行/26列；四方向3minor全有八头乘子。实际固定K/两primitive图给首一15，F开恢复X/节点/幅度，整头零及任意N厚层/∞保全。仅相对Artin长度≤30N，不称全局单位/有限/空，0数学执行。",
+  "logLines": [
+    "4229 canonical394885727af71e494b5ccecceabfcc59b6c58561，21282B/1014/SHAace0cdcc597076b221b90ac1f5cef5e80db97b917b27d2da807846978a08d014。root全1014行读，0数学程序/import/AST/FIRST。核primitive k(W)=1、原四C→八R有限费用，ε1…5和1=W0k(x*)+θ、V及C2…5反向式；真实W0像只沿旧支持付款，无范数/共轭选择。核同QX全八r+Xh及五低行完整13/26模，不拆系数。",
+    "核H(B)=u0rB+u1(rA−a rB)+E(h)及全四3minor逐列ordinary乘子。原K六行重核V(w)完整六坐标，∞det3/327680、w0 det1379/160，固定首一度15。核两个实际Sym3全部系数与四minor(0,0,0,1)/(1,s,s²,s³)，完整Sym2/3/5协变与第五幂负号，有限F=−tailminor，原∞及所有零头保。",
+    "核FX+C普通来源、任意原P的正幂差商、QX与五低行纯基后果；F开双向恢复X/xi/Γ/κ。整八头N厚层F^N及∞字面1付款s，Φ15^N保原重数。相对Artin长度≤30N、实际Q系数先局部化，不外推全底free或总位置有限。完整K/帧/两self/curve平方、所有mean交叉、同m/γω/χ与原支持费保，全部原高PN/四mean/双方曲线续，未证四minor互素/F单位/空。",
+    "4228已推main51f67c25a09a3c315c13041a2bc162d0fe9a3b07/09:50:03.693870，run46620433896/job142548448009，真pull/read69f4d8afab33ee73ba4dd067f3526cc619a1647a/09:50:00.124369，根7995ed4/题5fbd905不变，题197258459B。09:51:56只读pwd仍无环境，静态缓存失效从immutable源恢复；按根17/API小文本+Actions真实git续，不等环境。私库09:34:48真读b584c900/规则QUEUE准确。D0/ell0完整恢复及新全两A位置输入续；普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md",
+      "blob": "394885727af71e494b5ccecceabfcc59b6c58561",
+      "sha256": "ace0cdcc597076b221b90ac1f5cef5e80db97b917b27d2da807846978a08d014"
+    }
+  ]
+}

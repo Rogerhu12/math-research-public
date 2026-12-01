@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-general311-BN-triple-mean-position-4228-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-Hankel-degree15-4229-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4227严格总和二整互补新增五条真实低P/H一次行、完整2×10模及非零保留位置cross；全相容仍开。** [完整883行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md)承接4226整b列五P恢复；P2已消费，不复计rho二次。原H0…H3=Aj+XBj，H4另含χk3²，原P6=C6+2D*X+χk3³；同一实际χ给第五行P6−k3H4，全k3零面及D*厚度保。对整分量原mean首一QX，五行Lj及XLj形成固定2×10全模，全部45个二阶子式均有原普通乘子；Cij=bjLi−biLj、Dij=(aj−a bj)Li−biXLj+bibjQX，不反一次头/norm，不拆a+Xb。实际同K的w3帧/u1v3/保留点4,0,3全表、五P恢复及G/N给H0=1+X,H1=2+4X，cross=2mod7，故该保留基必要式非恒零。见证gb*=0，只评无gb逆的cross，不评QX/物理解或付款任何头；未称与曲线/Jpos独立。4226实际29/辅助33行、i/b双self/全Gram误差、其余高P/H、四mean、双方八曲线、全部支持及公共三次仍同一点联立；初始free2仅相对保留低查询/位置。续完整五线性与原曲线/高源，目标付款实际余头或排整层，旧JΦ及全部冻尾保。
+**4229严格总和二整互补的八条真实曲线余式、Hankel方向与完整十五次头零层；全相容仍开。** [完整1014行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md)承接4226整b五P/全mean首一QX及4227五低PH；P2已消费不复计rho二次。原i四曲线与八R普通双向；1=W0k(x*)+θ及ε1…5/V返回同一xi/Γ/κ，不取W0范数或选根。八R在同QX中保r+Xh，连五低行构成全13行/26列，不拆系数。全部四Hankel方向3minor由八头逐列ordinary生成；原K逆第五幂给固定首一Φ15，∞首项3/327680，两primitive实际Sym及幅度尺度同运。F开由FX+C恢复X/xi/幅度，原高PN/四mean/双方曲线/支持按正幂差商双向替回；F0未丢。八头共同零及联合N厚层保Φ15^N，∞以字面1回到有限图；相对Artin基长度≤30N，系数分母先局部化，不称全物理自由或总位置有限。原i/b双self、平方/交叉mean费、同m/γω/χ、4226全部33行、4227全45子式及非零cross的gb0见证范围均保。未证四minor互素/F全局单位/全相容空；续全真实高源、共同头层及F0其它开图，冻结入口不播。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 

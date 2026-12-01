@@ -106,3 +106,9 @@
 - 核p0两实际KA、C0 trace−1/64、完整九tracefree基、10×9六kernel+四residue及全10 adj普通来源；Δpos/Dd/W全部六对称项与两A数值、所有实际旧支持和有序二次全保。核原raw ΔC/HN/mean/N/Hermite二次误差与正幂清分母。手核双方完整K逆36乘、trace/R0–2及全Cn消元，固定删末行9minor非零；见证Δpos0只证非恒零，不评支持逆或物理解。
 - root曾怀疑A+ Cn第3行遗漏d，逐行复核撤回：整数12−30+6−12−10+6=−28，模7为0；原(Cn)3/3=b+g及固定9行满秩正确，canonical未改。全p0原25同点余源/Hwt/两θ与nil保持，不以新位置子式替原高PN，不迁4166四邻Ω或degree45。新全部两A/三支持输入静态准备，拟固定S^81普通目标；此处无执行或成员结论。旧4215/4220冻尾不续。
 - 4227已推main4c945ebd1cb758311b9d702c561b2790c287abbf/09:32:18.067604，真pull/read3fab5ac27f791749e29fad2f089fa5c5679d5ce6/09:32:15.170890，两README不变，题197183154B。私库run46617845679/job142539489085于09:34:48.959428真实pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，rooted9不变/QUEUE准确/clean main。D0/ell0全a0普通证与实际Hankel方向继续；普通ISP未完成。
+
+2026-12-01 17:55 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4229 canonical394885727af71e494b5ccecceabfcc59b6c58561，21282B/1014/SHAace0cdcc597076b221b90ac1f5cef5e80db97b917b27d2da807846978a08d014。root全1014行读，0数学程序/import/AST/FIRST。核primitive k(W)=1、原四C→八R有限费用，ε1…5和1=W0k(x*)+θ、V及C2…5反向式；真实W0像只沿旧支持付款，无范数/共轭选择。核同QX全八r+Xh及五低行完整13/26模，不拆系数。
+- 核H(B)=u0rB+u1(rA−a rB)+E(h)及全四3minor逐列ordinary乘子。原K六行重核V(w)完整六坐标，∞det3/327680、w0 det1379/160，固定首一度15。核两个实际Sym3全部系数与四minor(0,0,0,1)/(1,s,s²,s³)，完整Sym2/3/5协变与第五幂负号，有限F=−tailminor，原∞及所有零头保。
+- 核FX+C普通来源、任意原P的正幂差商、QX与五低行纯基后果；F开双向恢复X/xi/Γ/κ。整八头N厚层F^N及∞字面1付款s，Φ15^N保原重数。相对Artin长度≤30N、实际Q系数先局部化，不外推全底free或总位置有限。完整K/帧/两self/curve平方、所有mean交叉、同m/γω/χ与原支持费保，全部原高PN/四mean/双方曲线续，未证四minor互素/F单位/空。
+- 4228已推main51f67c25a09a3c315c13041a2bc162d0fe9a3b07/09:50:03.693870，run46620433896/job142548448009，真pull/read69f4d8afab33ee73ba4dd067f3526cc619a1647a/09:50:00.124369，根7995ed4/题5fbd905不变，题197258459B。09:51:56只读pwd仍无环境，静态缓存失效从immutable源恢复；按根17/API小文本+Actions真实git续，不等环境。私库09:34:48真读b584c900/规则QUEUE准确。D0/ell0完整恢复及新全两A位置输入续；普通ISP未完成。

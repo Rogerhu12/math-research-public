@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二八真曲线、Hankel方向及完整十五次头零厚层** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md)。完整1014行纯证，四原曲线与八R普通双向、同QX全13行/26列；四方向3minor全有八头乘子。实际固定K/两primitive图给首一15，F开恢复X/节点/幅度，整头零及任意N厚层/∞保全。仅相对Artin长度≤30N，不称全局单位/有限/空，0数学执行。
+
 - **全311原BN系数单位、三重支撑五mean完整回返及p0两A全十位置子式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md)。完整891行纯证明：实际Hermite与原4188单位，三重jet含全部p项的trace/Rf双向；两实际KA全10×9普通adj来源，三旧支持含∞/nil均保，双方固定minor非零。4225完整25同点源与Hwt继续，未称有限/空；0数学执行。
 
 - **严格总和二互补的五条真实低P/H一次行、全2×10模与非零位置cross** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-five-actual-low-P-H-linear-rows-full-two-dimensional-module-and-nonzero-position-cross.md)。完整883行纯证，P6−k3H4只正乘匹配实际尺度，保全k3零面；全部45二阶子式有原ordinary乘子。真实K/五P恢复/G/N全表给无gb逆cross非零，gb0见证不评QX或物理解；完整33同点源继续保，不称独立余维/有限/空，0执行。
