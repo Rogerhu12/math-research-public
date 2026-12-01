@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：bb5db6a2ef6d8f91d313533d22bb52e9a875bb0c**（2026-12-01 06:23:42 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：406205fd24337811edfc7ebc27408e89a7c4d9c6**（2026-12-01 06:24:47 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 05:49:35至355475e8a7494f437f5dfd539a37a49524b2ef7e，两README相对8a5e7323空差异，完整实际日志已读；run46585781005/job142431218180，[回执](notes/2026-12-01-actions-rule-pull-receipt-0549.md)。13028 blobs/110092922B/无超限MD；与前次相隔34分45秒。下一次真实pull≤06:49:35（计划06:30）。
 
-执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，05:48重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，06:24重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
 [完整H前态](handoff-archive-2026-12-01-before-independent-prime-index-Hessian-descent.md)、[完整open前态](open-archive-2026-12-01-before-independent-prime-index-Hessian-descent.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
@@ -53,3 +53,5 @@ R1671三整Tate塔、h1/h2、Sha可除部分、R1669/70辅助支撑及共同κ�
 O0–O6全OPEN。四固定CM域不代全部无CM E/Q；R1594/1600密度零和o(√T)不代有限。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，pins沿open/归档/outcome，不重跑扩扫。O2/O3全部Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093及h3/h4量词保留。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不套非整EDS；旧JKP/Zhang立方CM排支已撤，Selmer/Sha/类群下界不自成矛盾。
 
 root每条结论独审单推；非快进立即并最新父头/规则再推成功。R1687/88/89/90/91已各单推；R1680重复旧R1420/R1625撤出。R1692本位单行已交叉独审；继续1693已付实际CM低多项式总核→指定局部轴非零，不能由秩一或可恢复跳到非零。R1696独立指标/混合号F端已全审；O2继续两非零类后的指定全局矛盾及其余原门，不再重做这两个不可除性。下次真实pull≤06:49:35（计划06:30）；原生恢复即核763a73cf与stash，环境中断续纸推/API，不等阶段回复。
+
+06:24公开实际pull已请求，等待完整执行日志与两README差异；先前05:49真实pull记录保留。
