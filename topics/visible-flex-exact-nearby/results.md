@@ -572,3 +572,5 @@
 - [Joint physical source and transformed means after the actual low-head elimination](results/R333-joint-physical-source-and-mean-reception-after-the-actual-low-head-elimination.md)：同一物理density源完整Schur读<1.160421017、raw到真高<.860545006；R319保原99后高<.036003482、R322新整根<.004750207，两个真正mean均随低头消元一并计费。
 
 - [连续二阶物理校正及全负外域的真弱背景差](results/R329-continuous-physical-second-correction-and-complete-weak-background-error.md)：在全3070格把校正中的Q_r改成完整真Codazzi向量场，2547真seam与额外腰端差均严格零；新增普通背景差weak≤.348291416M，原有限高低残差分付，完整未压缩model腰坐标<.335276。
+
+- [Signed low physical observation through the genuine densities and the eliminated return](results/R330-signed-low-physical-reception-and-the-eliminated-coordinate-and-free-action.md)：真双密度带符号低96行<.005390017，原全高经同一物理低头消元后，坐标+自由端距恒等<.715430346；保原首6/7轴全列及反向约束时<.398612664。全体源及双向有限方程保持。
