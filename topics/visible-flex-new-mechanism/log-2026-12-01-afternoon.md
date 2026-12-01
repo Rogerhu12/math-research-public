@@ -63,3 +63,14 @@ a107d9c1c2ee2d2e0837d35e36f52e9fc88b22dd全文与原job142702947738完整log核�
 3件8dda7f559f5f261b161d7628a2055deea799f389根逐差核：入口1e19f8e5d3b0d9abbcef228bf3dec37b7cb680ae把唯一set(centers)改set(map(tuple,centers))，增aborted参数读官档size/SHA、唯一state.json、旧identity/父7/q、全部空候选与成本sum；先打印R938_PRIOR_SHEAR_SETUP并在新state保failed_setup_receipt，再启动新独占费。未重新执行任何曾有候选方向（原真0）。
 
 cfg8dd375cf1c02e372eb997a90a0e502c359a64c43仅identity后缀/入口SHA/官方失败pin改变，完整原g/参数/祖档/36访与1600秒真实预算保留。WF5a3a89e1ee3ca79722ae69c784a06ed3bbe1e795相应更新cfg SHA、下载唯一15497791268并传aborted zip；其余原source逐SHA验证与原完整位置计算继续。此是已授权错误修复，不把校恢复/空候选称成功科学结果。
+
+
+## 2026-12-01 — H86两fold材料第一支真实八更新返回
+
+<!-- reviewed-publication-key: r935-the-first-actual-ambient-return-on-the-twofold-material -->
+
+060dc49041a45d8b8e5fee430bc7ebff517d1383全文与原job142702410566的ACTUAL_AMBIENT_RETURN行/官上传核一致。run46664442486/head0b2a6d390f649792524f952978a531793d1e3762，mode2/branch1，在14:23:53返回真8/52，新66531201480ns。g74adb7f48c9fd3f8dae90b84bdceef10213c20bd1a3b96c546312950b471c960，恢复15475006261及centered15484903832原两档各SHA已在runner通过；新官15499345509/120595B/SHA08930daf5d0462bfce11aef5cceeadb17438c3ff5eec67facfbf52cf89b787a4。
+
+独网11负载η.3527599459704096，采样radius κ1.0406622267350478/gap−.047781607202851184/有限registration比.27546013054245505。完整D上1.8555185379921113及严格双手性材比.2632848361080173；以.1D上再量κ1.0887864147896225/gap−.21046853262415022。两个半径不混、8次只属于此物理支；余3任务未返，不能重复累计或先绑不存在的新父。
+
+行政发布原批 ordered-publications-20261201-04 在该条发现旧HANDOFF链接名称已替换，故于 2026-12-01 15:02:46 UTC 停在应用前；前 7 条各自实际push保留。该失败条也已实际pull并查根/题/私规则无变，公开 2026-12-01 15:02:46 UTC / 41e90bfd5e2fa1d249a5ec11bfba83778986c955；QUEUE仍进行中。只将目标链接改为现有H83四支实际0后接回，未重跑或改动任何科学结果。
