@@ -1,5 +1,8 @@
 # The second angular coefficient of a single quartic Katz measure on the original split ray
 
+**2026-12-01 勘正。** 原版本把分裂局部计算用于惰性的固定参考素数 $5$，所得 $15/(2q)$ 应为 $5/q$；$r$ 与 $5r$ 的对应固定因子应为 $5$。下面用真实环类质量和 Cai–Shu–Tian 的局部公式给出完整计算。所有估值判据以及后续使用同一 $U_q,U_r$ 的恒等式保持；特别是 $U_r/\operatorname{aug}U_q=q[q]^2$ 中这个固定改正完全约去。
+
+
 **已证明。** 固定 $K=\mathbf Q(\sqrt{-7})$、原秩二曲线 $E_{137}$ 及允许的研究素数 $p$。对实际分裂辅助射线的任何深度 $m=p^a$，一个四次 CM 域的整 Katz 测度有一个必要的二阶消失同余，其精度只损失固定导子 $685$ 的一个非零椭圆对数平方的估值。下文给出完整群环等式、平凡角色的处理和真标记的局部因子。未证明该二阶系数在所需精度非零。
 
 Use $I=\mathbf Q(i)$, $F=\mathbf Q(\sqrt7)$ and $H=KI=FI$. Let $f$ be the actual weight-two normalized form of $X_0(32)$ and $\psi$ the ideal-valued primary Gaussian character giving $f$. Keep $r=137$, $\gamma=\chi_{137}\circ N_{K/\mathbf Q}$, and $\delta_5=\chi_5\circ N_{K/\mathbf Q}$. The fixed study prime $p>137$ satisfies $p\equiv7\bmod8$, splits in $K$, and has $\chi_{137}(p)=-1$. Take the genuine single-prime ray and its anticyclotomic order-$m$ quotient $C=\langle Z\rangle$ of the [split regular-prime theorem](R1082-a-split-regular-ring-prime-and-two-single-prime-theta-characters-for-the-class-number-one-input.md). Thus $q$ splits in $K$, is inert in $I$, has $\chi_{137}(q)=-1$, and $p^a\Vert q-1$. We impose the same Artin-digit prescription at the two study places. There is no division by the prime-to-$p$ Hall subgroup. Omit the finitely many auxiliary primes at which a chosen different, polarization ideal or level frame is not a unit. Let $\mathcal O$ contain the necessary unramified $p$-adic coefficients, local additive roots of unity of order prime to $p$, and the coordinates of the completed oriented CM points. We may extend it inside the ring of integers of $\mathbf C_p$. Valuations are normalized by $v_p(p)=1$.
@@ -60,16 +63,21 @@ $$
 $$
 Here $\mathcal D$ includes the conductor-dependent part of BDP's real factor, its phase $w(f,\chi)^{-1}$ from (5.1.11), and the conductor scaling of its periods. Formula (1) remains true when either central value vanishes. It only divides by local constants, never by a central value or a Katz value.
 
-Explicitly, the conductor-dependent part of BDP Theorem 4.6, before dividing by its phase, is
+For the unaveraged proper ring-class sum used here, the real conductor factor before the phase is
 $$
- c\,{\rm vol}(\mathcal O_c)^{-(2+2j)}
-            \prod_{v\mid c}\frac{v-\chi_K(v)}{v-1}.
+                    c\,{\rm vol}(\mathcal O_c)^{-(2+2j)}.
 $$
-The factor from $r$ cancels. The moving factor at $q$ is exactly one, since $q$ splits in $K$, whereas the fixed factor at $5$ is $6/4$. The full mass here is BDP's unaveraged sum on $\mathrm{Pic}(\mathcal O_c)$; there is no denominator $q-1$ left in the moving ratio. For the periods one can take $\mathbf C/\mathcal O_K\to\mathbf C/\mathcal O_c$ to be multiplication by $c$ on the complex coordinate. Transport the marked differential and ordinary formal-group identification by this prime-to-$p$ isogeny as in BDP (5.1.1),(5.1.16),(5.2.2). The complex differential coefficient changes by $c^{-1}$ and the $p$-adic period of these transported data is the same. By BDP Theorem 5.5 and (5.2.3), the squared period factor in $\mathcal D_{j,c}$ is $(\Omega_{p,c}/\Omega_{\infty,c})^{2(k+2j)}$. Consequently its contribution to $\mathcal D_{j,c_0}/\mathcal D_{j,c}$ is $(c_0/c)^{4(j+1)}$ for $k=2$. The separate contribution of the covolumes to that same ratio is $({\rm vol}(\mathcal O_c)/{\rm vol}(\mathcal O_{c_0}))^{2(j+1)}$. Both factors tend to one along the progression below.
+At a prime $v$ unramified in $K$ and good for $f$, put $\varepsilon=\chi_K(v)$. On the Bruhat–Tits tree the descending vertex has intersection order $\mathbb Z_v+v\mathcal O_{K,v}$. The compact torus modulo its stabilizer has order $h=v-\varepsilon$. For $\varepsilon=-1$ it permutes all $v+1$ neighbors of its fixed vertex. For $\varepsilon=1$ it permutes the $v-1$ neighbors off the split apartment at the designated vertex. The nonzero valuation translates in the latter case give zero against the primitive unit character since the distance there is constant on the unit orbit. With compact torus volume one the unnormalized integral is $(1-\Phi(2))/h$, where $\Phi$ is the spherical matrix coefficient with $\Phi(0)=1$. The stabilizing coset has distance zero, the others have distance two, and the character sum over all $h$ cosets is zero.
+
+For completeness, write $a_v$ for the weight-two Hecke eigenvalue. The tree relation gives $\Phi(2)=(a_v^2-v-1)/(v(v+1))$. Put $D_v=(v+1)^2-a_v^2$. Then the raw toric integral is $D_v/(v(v+1)(v-\varepsilon))$, while the normalizing product $L_v(1,\chi_K)L_v(1,\mathrm{Ad}f)/\zeta_v(2)$ is $v^2(v+1)/((v-\varepsilon)D_v)$. The ramified primitive toric character has local Rankin factor $1$. Their product is therefore exactly $v/(v-\varepsilon)^2$.
+
+In the normalization of Cai–Shu–Tian the resulting local Waldspurger factor is $L_v(1,\chi_K)^2/v=v/(v-\varepsilon)^2$. The factor for the unaveraged period square is therefore $h^2\cdot v/(v-\varepsilon)^2=v$. The two factors of $h$ convert the two torus integrals to sums on the proper Picard torsor. Every order here has units $\{\pm1\}$. The global factor also follows from the $\sqrt{|D_K|c^2}$ denominator when the central value is expressed in terms of the unaveraged period square in Theorem 1.8. At fixed classical weight the archimedean test, raised vector, elliptic level and self-pairing are fixed between conductors. BDP §4.6.2 uses the split coordinates $(t,a/t)$ in evaluating the local norm fiber. At $5$ the separate nonsplit calculation uses all six descending lines. The moving prime contributes $q$ and the fixed inert prime contributes $5$. [Cai–Shu–Tian, Theorem 1.8 and Proposition 3.12](https://arxiv.org/pdf/1408.1733). [BDP, §4.6.2, pp. 1119–1121](https://sites.lsa.umich.edu/kartikp/wp-content/uploads/sites/1326/2024/07/BDP1.pdf).
+
+For the periods one can take $\mathbf C/\mathcal O_K\to\mathbf C/\mathcal O_c$ to be multiplication by $c$ on the complex coordinate. Transport the marked differential and ordinary formal-group identification by this prime-to-$p$ isogeny as in BDP (5.1.1),(5.1.16),(5.2.2). The complex differential coefficient changes by $c^{-1}$ and the $p$-adic period of these transported data is the same. By BDP Theorem 5.5 and (5.2.3), the squared period factor in $\mathcal D_{j,c}$ is $(\Omega_{p,c}/\Omega_{\infty,c})^{2(k+2j)}$. Consequently its contribution to $\mathcal D_{j,c_0}/\mathcal D_{j,c}$ is $(c_0/c)^{4(j+1)}$ for $k=2$. The separate contribution of the covolumes to that same ratio is $({\rm vol}(\mathcal O_c)/{\rm vol}(\mathcal O_{c_0}))^{2(j+1)}$. Both factors tend to one along the progression below.
 
 In the phase (5.1.11) choose $\mathfrak b\mathcal N_c=(b_N)$, prime to $cp$ for $\mathfrak b$ apart from the prescribed $32$-data, and use the same diamond convention throughout. On the weight progression the powers of $b_N$ and $-32$ tend to one; the remaining value of $w$ is $w_f\epsilon(\mathfrak b)$ with $\mathfrak b$ in the inverse class of $\mathcal N_c$. Its angle is a group monomial; at the fixed $137$-mark $\gamma(\mathcal N)=\chi_{137}(32)=1$. At the reference $\gamma\delta_5(\mathcal N)=\chi_5(32)=-1$. Hence the limiting factor $\mathcal D_{-1,c_0}/\mathcal D_{-1,c}$ in (1) is
 $$
- \frac{15}{2q}\,
+ \frac{5}{q}\,
        \frac{w(f,\mathbf N\,\gamma\eta)}
             {w(f,\mathbf N\,\gamma\delta_5)} ,
                                                                     \tag{2}
@@ -94,7 +102,7 @@ $$
  \chi_{j,\gamma}=\mathbf N_K\Lambda_{j+1}\gamma,\qquad
  \lambda_{j,\gamma}=(\psi\circ N_{H/I})(\chi_{j,\gamma}^{-1}\circ N_{H/K}).
 $$
-Restriction and induction of the Gaussian parameter identify the primitive complex $L$-values entering the elliptic and quartic tests for each character. The two study Euler factors agree at each character as in the comparison above. The archimedean constants and periods cancel between the two conductors within each interpolation, and the ramified factors at the two tests' common places match. The ratio of the remaining conductor constants at the boundary is the finite phase quotient times $5(5-\chi_K(5))/(5-1)=15/2$, a $p$-unit. Cross multiplication and the sequence $2(j+1)=(p^2-1)p^n$ thus give
+Restriction and induction of the Gaussian parameter identify the primitive complex $L$-values entering the elliptic and quartic tests for each character. The two study Euler factors agree at each character as in the comparison above. The archimedean constants and periods cancel between the two conductors within each interpolation, and the ramified factors at the two tests' common places match. The ratio of the remaining conductor constants at the boundary is the finite phase quotient times $5$, a $p$-unit. Cross multiplication and the sequence $2(j+1)=(p^2-1)p^n$ thus give
 $$
  B_0 K_r=K_0 u_r \big((1+1/p)\log_\omega Y_r\big)^2,
  \qquad u_r\in\mathcal O^\times .
@@ -103,12 +111,12 @@ Here $Y_r$ is the complete one-flag genus trace at $137$. Its log is zero. The f
 
 ## The two deleted Euler factors
 
-The modulus defining the quartic measure at $rq$ includes both primes $\mathfrak Q,\overline{\mathfrak Q}$ of $H$ over $q$, also at its trivial angular specialization. The tame factor in Büyükboduk–Sakamoto (16) is the product over the primes of that modulus of $1-\lambda(\mathfrak L)$, multiplying the primitive complex $L$-value. The periods and the study $\epsilon$-factor stay fixed when the angle is forgotten. At every classical weight the value at the trivial angle therefore equals the quartic value for the primitive genus at $r$ times
+The modulus defining the quartic measure at $rq$ includes both primes $\mathfrak Q,\overline{\mathfrak Q}$ of $H$ over $q$, also at its trivial angular specialization. For the standard measure Hida–Tilouine define in (5.5), their Theorem 5.1, formula (5.6a), applies to all characters modulo that modulus of the present type $m_0=1$, $d\ge0$, including imprimitive tame characters. Its tame factor is the product over the primes of that modulus of $1-\lambda(\mathfrak L)$, multiplying the primitive complex $L$-value. The periods and the study $\epsilon$-factor stay fixed when the angle is forgotten. At every classical weight the value at the trivial angle therefore equals the quartic value for the primitive genus at $r$ times
 $$
  (1-\lambda_{j,\gamma}(\mathfrak Q))
  (1-\lambda_{j,\gamma}(\overline{\mathfrak Q})).
 $$
-The multiplicative identity also holds at zero values. [Büyükboduk–Sakamoto, §3.5, (16)](https://arxiv.org/pdf/2006.02264). [Hara–Ochiai, §2.3.2, Theorem 2.19](https://doi.org/10.1215/21562261-2017-0018).
+The multiplicative identity also holds at zero values. [Hida–Tilouine, Theorem 5.1, pp. 229–230](https://www.numdam.org/item/10.24033/asens.1671.pdf). [Büyükboduk–Sakamoto, §3.5, (16)](https://arxiv.org/pdf/2006.02264). [Hara–Ochiai, §2.3.2, Theorem 2.19](https://doi.org/10.1215/21562261-2017-0018).
 
 Write $q=\mathfrak l\overline{\mathfrak l}$ in $K$. The relative ideal norms of both primes of $H$ to $I$ are $(q)$, and their relative norms to $K$ are $\mathfrak l^2,\overline{\mathfrak l}^{\,2}$. The Gaussian primary generator over $q\equiv3\bmod4$ is $-q$. The values appearing in the two factors are therefore $-q\,\chi_{j,\gamma}(\mathfrak l)^{-2}$ and $-q\,\chi_{j,\gamma}(\overline{\mathfrak l})^{-2}$. The anticyclotomic powers at both places tend to one along the chosen progression, since the corresponding generators in $K$ are units at the study places and the progression kills their residual weight characters. At the limit the squares of the two $\chi$ values are $q^2$. Consequently
 $$
