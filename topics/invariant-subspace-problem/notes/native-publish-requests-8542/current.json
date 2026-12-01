@@ -1,57 +1,40 @@
 {
-  "number": 4194,
-  "message": "isp: prove entire F=m zero-second-moment face and register full half-weight seven-source S16 FIRST (4194)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-equal-means-half-seven-FIRST-4194-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-unit311-equal-means-half-seven-FIRST-4194-8542.md",
-  "archiveLog": "notes/2026-12-01-log-before-unit311-equal-means-half-seven-FIRST-4194-8542.md",
+  "number": 4195,
+  "message": "isp: exclude entire p-zero equal-means face with full seven-source S16 ordinary return (4195)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-entire-equal-means-exclusion-4195-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-entire-equal-means-exclusion-4195-8542.md",
   "hLines": [
     [
       "- **执行环境：**",
-      "- **执行环境：** 4194新Fm/b半七原S16 FIRST已登记，唯一调用；源d2c3c218/输入6f3301e0，无预跑。4190/4184/4170全成不播，4171旧尾冻。私库05:00:40真pull/read7abce6dfaf53f165683ecbbfffcb6ad8be6bf996，新16已读/QUEUE准确；本地不可用，API/runner续。"
+      "- **执行环境：** 无数学运行。4194唯一全成0.063878679s/0，27低身份/七原gcd8/S16成员/全返，成功不播；4190/4184/4170同，4171旧尾冻。私库05:00:40真pull/read7abce6dfaf53f165683ecbbfffcb6ad8be6bf996，新16已读/QUEUE准确；本地不可用，API/runner续。"
     ],
     [
       "- 外均值5",
-      "- 外均值5：4194 Fm原N2三因子，整个S2零面普通闭，b半/t=m+1全七S16唯一首次，c半真实运输；未预判Fm空。4191 A/q/J仅p0付；A2,-6高源续。4193 strictsum2整JΦ付Dpos/g4两参数、必要位置≤1/χ0 core≤768，不计权幅度；双厚/外秩4续。4192 m0X0 kBunit，ν²保/高N3P3续。4186纯t/4181/4177保；4175等边闭/4171冻。"
+      "- 外均值5：4195整个p0 F=m普通闭，4194全七S16原返/真N2三面全nil合并；a/A/q/J/F−m只p0付，A2,-6高源及其余权续。4193 strictsum2整JΦ付Dpos/g4两参数、必要位置≤1/χ0 core≤768，不计权幅度；双厚/外秩4续。4192 m0X0 kBunit，ν²保/高N3P3续。4186纯t/4181/4177保；4175等边闭/4171冻。"
     ]
   ],
   "openLines": [
     [
-      "**4193整个JΦ实际四位置恢复与必要位置界：**",
-      "**4193整个JΦ实际四位置恢复：** [两真实差极式/固定头/全有序根](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-two-polar-fourth-head-ordinary-payment-and-two-parameter-ordered-position-recovery.md)保h=T−r与j有限差商、真实L det2σ/b∞、K逆/shift＝两atom块×Vand加全费，付单Dpos并以adj恢复g4。先首一r6保k²，再凭真实Dpos见证局部化，接全4×3×2根塔；必要位置像≤1/Artin w纤维≤144。另χ0完整B32/Dpos Fitting保nil/头零得纯位置core≤768；不计权/尺度，独立Δg/旧∞/五幅度及全余P/H原费保。原图未闭，续配对/mean相容。"
-    ],
-    [
-      "**4183/4190/4191整个p0：A=t+1−3m、q、J已付款。**",
-      "**4183/4191整个p0：A=t+1−3m、q、J已付，4194续F=m。** [整A0原排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md)保真P0两CRT、实际BC运输、六低/完整N2/P2。4190唯一七原成功：gcd3/固定S14成员及raw ordinary返；源4ab1cd0/输入701371/[完整回执](notes/2026-12-01-unit311-pzero-qopen-Azero-seven-FIRST-complete-return-8542.json)保，成功不播。[4194整Fm三因子/新七源输入](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-equal-means-zero-second-moment-ordinary-exclusion-and-half-weight-seven-original-input.md)用完整N2给(1−2b)(1−2c)S2普通来源，a逆由a+(t−1)q*=−P0/V付。整个S2零面保odd平方，两真mean的显示线性组合返1。b半由原P0付t=m+1，真P2恢复D并付2m+3，rho3全七QQ[m]度≤16/固定S16；源d2c3c218/输入6f3301e0/证明4ff3d241完整登记后唯一FIRST，未预判成员。同次核27原低/七Euclid；c半运输和三面乘积全费保，高源/其余权仍开。"
+      "**4183/4191整个p0：",
+      "**4195整个p0新增F−m单位，a/A/q/J原付款保。** [整个Fm原排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md)保[4194全输入](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-equal-means-zero-second-moment-ordinary-exclusion-and-half-weight-seven-original-input.md)：原N2给(1−2b)(1−2c)S2来源；S2整面保odd平方/两真mean显示返1，b半由真P0付t=m+1，真P2给D并付所有支持。唯一run46582995306/job142421930114，0.063878679s/0，27低身份/七原rho3次数15,15,14,15,14,13,14；27除法/七整除、gcd8而固定S16成员，全部未约化ordinary身份返。RAM14137B/SHA5bb7d959490bd5b3b64021f634b08948da469440012a065ffe5848c23081b842；源d2c3c218/输入6f3301e0/[回执](notes/2026-12-01-unit311-pzero-equal-means-half-seven-FIRST-complete-return-8542.json)，成功不播。支持逆/六低差矩阵/真实BC运输及三面乘积返1∈(I,p,F−m)，全nil/q下降/raw均值头保。4190/4191旧A0成功不播，精确来源保正文/归档；其余权与实际A2,-6全高系数仍开，未称p0/一般311空。"
     ]
   ],
-  "indexEntry": "- **整个p0的F=m面：零二次矩普通排除、半权全七原单变量输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-equal-means-zero-second-moment-ordinary-exclusion-and-half-weight-seven-original-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-equal-means-zero-second-moment-ordinary-exclusion-and-half-weight-seven-original-input.md)。完整N2给三因子来源，S2整面由原P2与两mean明确返1；b半原P0付t=m+1，完整D/支持付款后rho3七原分子度≤16、固定S16，27低身份及全部七Euclid同次完成。c半真实BC运输，三面乘积保nil；唯一FIRST登记，未预判整个Fm空。",
+  "indexEntry": "- **整个p0的F=m原闭面已普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md)。4194唯一七原全返：27低身份、gcd8而固定S16成员、全部QQ[m]ordinary身份。原支持及六低矩阵回填b半，真实BC运输返c半，与已证S2整面乘积经完整N2合并，1∈(I,p,F−m)；保nil与原均值头，仅p0付新增头，不称整个311或ISP完成。",
   "logLines": [
-    "4194完整纯输入证明4ff3d241b2a754af1f1abf971f9e4c2b1d756b8a，12671B/463/SHAbe569dcb324acbcea3abe49880a7bb1c1ad88e73428f86c9f48d218387ba14be。root全稿/全311行源静读手核，无数学执行/import/AST/pilot。a普通逆及真N2的H*S2来源保六低矩阵；S2整面真实D=−2m²(t−1)²，两simple mean含odd平方，显示(9)完整普通返1，不用选t点或旧J二次域。",
-    "b半整面由原P0=−(2m−1)L(t−m−1)/4付t=m+1，准确F=m/B/C/ell/odd和HB/HC/M2全随动。真P2给dP=−3(m−2)/(4mt)、D=m²t(2m−1)(2m+3)/4；旧D逆及显示差付2m+3。rho=2mt(2m−1)，S=mt(2m−1)(m−2)(2m+3)全支持付。七PB/PC/NB/NC/κE2/EB/EC完整先形成，rho3原分子度≤16、目标固定S16；保全部原曲率/位置/germ/尺度和未用高源。",
-    "唯一源d2c3c218e1e460b234b85b89ea9f4db724538ec6，9633B/311/SHAb81660fbd05295eba95c95e96bc47178387d6928bb3602e49672c3af3551bb09；输入6f3301e004873af55c63afe812cd4d453ff611c6，5670B/119/SHA8cc2f4aec78f17bc4eb0a1ce57d5de61c1e4981db84848029f9d86eb5a96edbd。27完整低检查及七扩展Euclid/七整除/gcd与目标全QQ[m]普通身份在同一次唯一调用，系数只RAM/hash。Python3.12.14 Fraction、120s/1GiB/外135s；失败未返尾冻、成功不播。源/输入先提交main再真pull核规并执行，未提前声称目标成员或Fm空。",
-    "4193实际pull/readb5a1a6776975be750413ac42965ff06d53e0be16于05:15:20.430859，新root7995/topic5fbd无差异；首推77a8791b5f34bb0e70fe77c22a45f67e9b4e5a78于05:15:23.756479，run46581577609/job142417188535成功，topic194464572B/H9658/open29995。本次压缩仅活动入口，全部旧原费用/冻结身份保完整H/open/log快照。续平方列真实位置/权相容、m0X0高阶真源和p0全高源；ISP未完成。"
+    "4195原闭包证明ca675f0a5ee0d5ceba4fd472fff0cc52cc7e6075，7869B/274/SHAdde9d8e0070b7211f823145e590980795b3af5786810c845f5370f1aa639655c。4194完整源d2c3c218/输入6f3301e0先推52c7318ee206fc0b242ed297398668398a6d2f3d于05:26:58.150747，实际发布pull/read101c3a9c66eb87c96a770aadfbe967a2ec13df3b于05:26:53.750370，preMath真pull/read52c7318于05:27:08.882736；新root7995/topic5fbd均无差异。topic194560836B/H9671/open29947。",
+    "唯一FIRST run46582995306/job142421930114/attempt1，05:27:09.165650→05:27:09.229659 UTC，0.0638786789999699s/0/RSS23196KiB/stderr0。全27原低身份/七原rho3行先形成；raw度15,15,14,15,14,13,14，原指数2,2,3,2,3,2,2。七Euclid及七整除全完成、27除法，gcd8不是1，但执行前固定S16成员且gcd/目标两个全QQ[m]ordinary身份均字面核对；RAM14137B/SHA5bb7d959490bd5b3b64021f634b08948da469440012a065ffe5848c23081b842，stdout1116B两记录。完整回执e0749c35e360c87c6c0cd7f30b7642b7e09b480d，系数不存/不重播。",
+    "原S支持全部已付，16项有限几何和将S16普通返整个b半，七源沿完整六低/P0/P2/D差矩阵与实际odd平方回填；真实BC及同Gram除t保全部位置/germ/尺度，返c半ordinary1。独立S2整面两mean显示(7)原返。三份1相乘，剩余S2(1−2b)(1−2c)只用真N2(8)还费，无互素假设/无radical/无选根。因此1∈(I,p,F−m)，4188q逆下降和F−m=(Fraw−mraw)/u+κp保，新增头仅p0有普通逆。",
+    "当前无数学运行，4194/4190/4184/4170成功永不重播、4171及旧未返尾冻。下一份完整平方列800行纯稿root已全读手核，其真实Hankel/Ω4/115阶及全nil位置有限核将另条立即刊；m0X0完整N3/P3稿继续逐式核，p0一般权/χ0/实际A2,-6高源继续。仅闭所示Fm面，ISP及其余open接口未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-equal-means-zero-second-moment-ordinary-exclusion-and-half-weight-seven-original-input.md",
-      "blob": "4ff3d241b2a754af1f1abf971f9e4c2b1d756b8a",
-      "sha256": "be569dcb324acbcea3abe49880a7bb1c1ad88e73428f86c9f48d218387ba14be"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md",
+      "blob": "ca675f0a5ee0d5ceba4fd472fff0cc52cc7e6075",
+      "sha256": "dde9d8e0070b7211f823145e590980795b3af5786810c845f5370f1aa639655c"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/r150-unit311-pzero-equal-means-half-weight-seven-original-S16-first-8542.py",
-      "blob": "d2c3c218e1e460b234b85b89ea9f4db724538ec6",
-      "sha256": "b81660fbd05295eba95c95e96bc47178387d6928bb3602e49672c3af3551bb09"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/r150-unit311-pzero-equal-means-half-weight-seven-original-S16-first-8542-input.md",
-      "blob": "6f3301e004873af55c63afe812cd4d453ff611c6",
-      "sha256": "8cc2f4aec78f17bc4eb0a1ce57d5de61c1e4981db84848029f9d86eb5a96edbd"
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-pzero-equal-means-half-seven-FIRST-complete-return-8542.json",
+      "blob": "e0749c35e360c87c6c0cd7f30b7642b7e09b480d"
     }
-  ],
-  "firstRun": {
-    "stem": "r150-unit311-pzero-equal-means-half-weight-seven-original-S16-first-8542",
-    "invocation": "ISP-8542-20261201-unit311-pzero-equal-means-half-weight-seven-full-S16-first",
-    "sourceSha256": "b81660fbd05295eba95c95e96bc47178387d6928bb3602e49672c3af3551bb09",
-    "inputSha256": "8cc2f4aec78f17bc4eb0a1ce57d5de61c1e4981db84848029f9d86eb5a96edbd"
-  }
+  ]
 }
