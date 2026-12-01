@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H75四阶→H78新轮廓](results/R935-a-two-parameter-family-of-thick-elliptic-materials-with-fourth-order-threefold-bending.md) ρ²=(1−z²)[b+(1−b)z²+az²(1−z²)]：真ground横截调b(a)、三次IFT调q(a,σ)，开放二维静态材各自同g任首相四阶/短厚/正像正材，无宏幅。七件2726b9新四轮廓真ground/三五阶与独立高阶筛材，冻后两全腿继续；只温用H73实际4/5/2通用XYZ，不混旧g。H76真20逆≤4/12/48、σ∈[.73,1.4]真厚四阶段已得，原H73/74全q与账保原文。五阶真相容/全g/宏幅/厚尚开。
+[H78新轮廓真存→续两腿](results/R935-the-selected-sextic-and-its-retained-first-spatial-branch.md) 46625670471/15474033772，实际a=.225/σ=.72/q=.0623010、g88cbb7…，有限五阶−3.389/−3.388；真middle τ=.275及affine厚>.1，非加载F0。首腿已算全q/试步/费在档，端界I除法错；五件332a05只修有理乘法，恢复原选材/首腿直接端证再第二腿，非重扫。H75/78二维静材真四阶及H76真20逆≤4/12/48、σ∈[.73,1.4]保原证。全g/宏幅/全厚开。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 

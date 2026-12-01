@@ -1,0 +1,66 @@
+name: R935 recover the actual sextic and its saved first spatial branch
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-recover-the-measured-sextic-checkpoint-and-continue-the-two-real-spatial-legs.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-recover-the-measured-sextic-checkpoint-and-continue-the-two-real-spatial-legs.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 115
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-recover-the-measured-sextic-checkpoint-and-continue-the-two-real-spatial-legs.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install locked scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Restore the actual parent polynomial fields for this job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cfg="$PROJECT/computations/run-r935-recover-the-measured-sextic-checkpoint-and-continue-the-two-real-spatial-legs.json"
+          artifact=$(jq -r '.source.artifact' "$cfg")
+          sum=$(jq -r '.source.sha256' "$cfg")
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o parent.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
+          echo "$sum  parent.zip" | sha256sum --check
+          unzip -p parent.zip summary.json > parent.json
+          test -s parent.json
+          artifact=$(jq -r '.checkpoint.artifact' "$cfg")
+          sum=$(jq -r '.checkpoint.sha256' "$cfg")
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o checkpoint.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
+          echo "$sum  checkpoint.zip" | sha256sum --check
+          unzip -p checkpoint.zip summary.json > checkpoint.json
+          test -s checkpoint.json
+      - name: Recover the selected tensor, finish the first endpoint, and continue the second physical branch
+        run: |
+          python "$PROJECT/scripts/r935_restore_the_selected_sextic_and_its_saved_first_spatial_controls.py" --config "$PROJECT/computations/run-r935-recover-the-measured-sextic-checkpoint-and-continue-the-two-real-spatial-legs.json" --inputs parent.json --checkpoint checkpoint.json --output "sextic-material"
+          sha256sum "sextic-material/summary.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Persist the exact source arrays, charges and independent outcome
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: restored-sextic-material-${{ github.run_id }}-${{ github.run_attempt }}
+          path: sextic-material/
+          retention-days: 7
+          if-no-files-found: warn
