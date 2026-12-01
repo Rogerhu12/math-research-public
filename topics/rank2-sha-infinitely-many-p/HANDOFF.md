@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-density-one-original-conjugate-weight-one-central-value-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-specified-original-divisible-direction-small-plane-exact-divisions-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[指定权一中心值密度一非零](results/R1082-the-distinguished-weight-one-central-twist-on-the-original-conjugate-residual-character-is-nonzero-at-density-one-of-the-inert-primes.md)：含原2/137标记的L(barψΘ,1)密度一非零；BT+primary ray平均后只传Galois非零性。原ω^p真整矩阵与全j估价baseline给d_p≤(1/4+o)φ(p+1)，liminf d_p/p=0。仍可d≥4；不当作Sha有限。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[指定原Div方向的小plane与精确division](results/R1082-a-specified-original-divisible-direction-splits-on-one-small-plane-and-its-divisions-survive-exactly.md)：target x的真实even grade单轴给U=C Kχ split ξ，whole relative WC核被p灭，因此所有原p^n-divisions在同U精确survive。避开k[y_C]可得非零usual norm zβ_x；尚未得β_x的inverse-z norm。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
