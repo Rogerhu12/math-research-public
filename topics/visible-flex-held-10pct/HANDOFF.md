@@ -4,7 +4,7 @@
 
 ## 规则、已读版本与实际接手
 
-- 最新实际公开 pull/规则检查：**16e951befd1e058cab85c76463d17acd10769b39**，2026-12-01 10:55:04 UTC；根/题 README 差异为空。
+- 最新实际公开 pull/规则检查：**c104c497f54b3b5b4e0c8888126c4bf1f21ba6b7**，2026-12-01 11:01:01 UTC；根/题 README 差异为空。
 
 - 公开仓库已真实 `clone --filter=blob:none --no-checkout`、sparse checkout 本题并 `pull --rebase origin main`，已读提交 **6cbf3e00cc78b6273a0515f5ed1598fb516ebadb**。根 README、题 README、母题定义、H/open、全部当前 log 及相关 R140–R151/notes 已读。读后的 010fcfbd2→6cbf3e00c 双 README diff 为空。
 - 私库亦真实部分克隆，只检出 README/QUEUE 并实际 pull；已读根版本 **30a9688279**，本题 QUEUE 状态已改为“进行中（Astra-held10-a1252693-20261201 / 2026-12-01）；在 math-research-public”，普通推送成功 **2a2759d7fa07fd3732d772d3e4357be995708499**。并发非快进每次 pull --rebase、检查根规则后重推，未强推。
@@ -18,7 +18,7 @@
 - 同一 M20 完整肩表示/连续几何 run **46446943906** / **15391484434**，tensor SHA **8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07**。原875520盒全过：K<3.25、support>.45205399、radius<1.497273492。全帽发展 run **46447447763** / **15390973981**。已恢复这些原件，不重跑旧BVP。
 - 原完整 field SHA **0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77**、raw **212635810ca0e5bf33497abdbf85fbca2cb4d95ac25c0121473acba2f47ac6e5**、physical **695487b10baea3d247bc28afcba694bc209c3e8ed741f48d6f6ece02f152f69c**、物理帽配置 **5458177c31c8ef1fb522b349ec4c27723be15da036ed19292850b141bc38a17b**。
 - 本轮首次实际运行 `regular_locked_cartesian.py` 的 join 分支，帽和本肩全部 Fourier 二jet准确相等；新 basis SHA **96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e**。帽全域 metric<4.118e−10、K<.581902、support>1.171316、radius<1.258055。固定 r_i=1e−9/r_o=1e−5 的平极估计 metric<6.240e−11、K<.754900。严格整肩原 g 证书正在继续；此有限平化本身不解决新 g 的收敛。
-- 几何子任务正在写新材料弦长下界：真实材料轴点不靠角图近似，完整20个支持系数给 $2\sum_{j\;odd}c_j=.3016921599314172687\ldots$。两点距离不变量可抵抗任何 E(3) 对齐；结合同场 D 上界有越过 .1 的窗口。正式结果登记前保为当前待完整整理项。
+- **R152已证明**新材料弦长下界：真实材料轴点不靠角图近似，完整20个支持系数给 $2\sum_{j\;odd}c_j=.3016921599314172687\ldots$。两点距离不变量可抵抗任何 E(3) 对齐；结合同场 D 上界有越过 .1 的窗口。已登记 `results/R152-q151-material-chord-and-whole-phase-geometry.md`；同场 δmat/D>.10074717、reach/D>.10275086、δE>0。固定新g精化仍欠。
 - 活动：同一 q151 更高频 M22/24 真联解；完整肩连续原 g；同一场的材料点位移与全时非全等；M2 固定振荡环+深尾的完整非线性求解。代码分别在 `scripts/resume_a1252693/` 子目录，最终复现不依赖当前 scratch 路径。
 
 ## 保留有效的既有结论及真实缺口
