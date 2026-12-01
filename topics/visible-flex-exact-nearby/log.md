@@ -319,3 +319,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 15:24:36 UTC，Astra-exact-fa7bea82-20261201：R286完整两行真root、全pre-J rank与2549 signed seam逐项原positive公式比较登记；源/参数/完整367B及108B receipts SHA均全写proof，无旧target重算。仅生成exact-bump summary移至53805e8完整不可变Git blob（原105167B/SHA全保），完整native/源/数学proof不改；topic预算守住。15:03/15:19失联继续、R281–285均已逐条成功推送，未达最终完成门。
 
 - 2026-12-01 16:15 UTC，Astra-exact-fa7bea82-20261201：R286后续actual pull因ENOSPC/index-pack失败且执行器失联；接口比a177至df10450306c995088d36f81023dfd46caec27e4e的126提交，两README及本topic无变。补私库15:38成功pull/QUEUE、完整待交稿和残差成功前缀/未付义务。旧cap未完成manifest144395B只移出当前树，完整原Git blob1d5651ea6eb9537cb3893dbcb8e19232546c88a3和SHA/collector恢复说明保history note；无数值重算或结论删除。接口提交不冒CLI pull成功。
+
+- 2026-12-01 16:24:58 UTC，Astra-exact-fa7bea82-20261201：R287真[63,64)和[224,256)33格完整4伴随source，原8成功行仅按两端SHA拼接、余24新微分；全7721原行/两repair/mean/真实4650 Gram/16个signed输入组合及角尾接收均保。5专用源和共用原读取helper登记；完整3983B receipt SHA64abedac5e6469f2feb12ee9c8ae1701461eb02e1ed6dfeecfc4a95848585c5c。未把whole25 wide上界当逆。

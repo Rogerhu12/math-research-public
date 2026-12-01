@@ -486,3 +486,5 @@
 - [R285. 改入射规范的完整真密度shear交换子](results/R285-complete-true-density-shear-commutator-on-the-changed-incoming-chart.md)：双sign、全部j≥1/k≥97真密度commutator<.148661998，R281坐标+free腰端<.468285598；有向有限/全无穷tail/low outputs均付，真root/体/CG等独立。
 
 - [R286. 同一free试探的真两行根传播与全部2549接缝](results/R286-propagated-two-row-root-trace-and-all-free-trial-seam-impulses.md)：新97 gauge/GΓ第三primitive严格回接，真odd/even根及pre-J独立秩<.222150623，全部seams<.000001739619；连R285合计<.690437961，完整体/PC/CG等未付。
+
+- [R287. 33真格中四个有符号正体伴随方向的直接源](results/R287-first-signed-positive-companions-on-thirty-three-actual-cells.md)：原端点精确相接的新trial，真Q⁺L全符号Gram收到weak<.005071676/raw<.054011/mean<.041184，完整25其余方向保留、whole仍wide。

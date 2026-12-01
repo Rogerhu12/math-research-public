@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:15 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:24:58 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
-[截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/a1775ce43fcbaa24cd39fea44c3428568e8faaf1/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
+[截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/0015bba81514bcc5366223016d3ad8ca74ada83f/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README最后实际pull已核至e74f96be0c1e303216e826ce2dea0865140beb07；16:07接口逐差核至df10450306c995088d36f81023dfd46caec27e4e，126提交无本题或两README变动；写前续核至1d5debb504d9b4882de1c80dc7c5e59d2954b9bd仍无变，接口核验不冒actual pull。私库15:38UTC已实际pull/read-diff至5fa87369dfe2408a7510f922320acba51679ebae，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至9cb23f43e1e3d44c2002fb14070807d9e8a204c6（16:22实际pull）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53至14:50所有失联/满盘/旧GPR停止和原SHA恢复细账保上方不可变H。旧过期GPR没有完整认证，.217843只diagnostic；notes/astra-fa7bea82-physical-stopped-carrier-recovery.md全范围/源/日志继续有效，现沿真实输运估计推进。
 两克隆启用sparse-index以缩小索引；公开pack现持久.git目录并depth512恢复；私仓已换持久shallow/sparse clone（原14:22克隆保math-research-before-shallow-1505），新源Python禁pyc；已公开重复草稿移至workspace/research-drafts-archived保原文，正式proof和代码均在库。工作输入在workspace的waist-input、positive-input、physical-input；代码只在本topic/notes/astra-fa7bea82-{waist,positive,physical}-*，正式结论在results/R*.md；可重算载体均不入库。
@@ -22,27 +22,12 @@ geometry43584188751/26仅在同η0 wholecore+caps C0≤1e−4、|δν|≤1e−5�
 
 ## 本轮已证接续
 
-R228–286全部证明、原参数/球、失败/lost/unknown和每项未付义务保上方a177不可变完整H及results.md，继续有效。
-- R281/285新GΓ的真角/97 gauge/完整SW与low crossing、两mean和finite row operation都保；坐标+free腰端 .468285598。R286同free两根/pre-J rank .222150623、2549 seams .000001739619，合 .690437961。真实body/nonlocal/独立mean/PC/CG及全finite匹配仍待，旧R252门不迁新规范。
-- R284原G的完整CG≥8625 .130/≥8700 .093/≥8749 .075；低原频及改GΓ另付。R260自然4根完整border、原96⊕∞/Θ/ν/mean/ports/正反feedback保留。
-- R283同25jobs真L的4方向补空间 .299732/mean .229452；四companions与32stable全部保留。R280整25 raw1.038063/mean .792390只是wide upper。
-- R276真正侧t1、R282小H8根/紧上半连续图/有限readout跨面continuum已证；全Γ无限indexed，不能冒全metric冻结、单值弧或最终闭族。
+R228–286及全部合同/参数/球、失败/lost/unknown和未付义务保上方0015不可变完整H及results.md，继续有效。
+- R281/285真GΓ角/97 gauge/完整SW/low crossing/两mean/finite行变换全保，坐标+free腰端 .468285598；R286两根/pre-J rank .222150623及全2549 seams .000001739619，累计 .690437961，非全高逆。
+- R284原G完整CG≥8625 .130/≥8700 .093/≥8749 .075；低频及改GΓ另付。R283四方向与所有32stable保全，补空间非完整输入。
+- R276全正侧unforced t1、R282小H8真根/compact图/有限readout跨面continuum已成；全Γ无限indexed，未授全metric冻结或单值连续弧。
 
-## 当前恢复和已写待交
-
-15:03、15:19、15:43及16:06前后执行器重置/失联；workspace成功科学收据保留、/tmp消失。公开pack持久，2411失效非main本地tracking tips完整备份后只清本地缓存，远端refs未改。R281–286均逐条成功push，R286满盘/stale index/NFF保a177完整历史。16:04再次实际pull因ENOSPC/index-pack失败，随即执行器失联；不冒成功，恢复先补actual pull与README差异。
-私库15:38已实际pull至5fa87369dfe2408a7510f922320acba51679ebae，README差异空，QUEUE仍本会话；历次失败/旧clone保backup。15:45拟H只创建Git blob、未提交，此为后续更新。
-R287首次写结果因满盘仅留0字节未跟踪新文件，H/index/log完整、原proof仍在notes。publisher改完整临时写+fsync再替换，不复跑数学。公开仍只到R286，后列完整稿/发布JSON待root逐条正式登记，不能凭摘要授更大门：
-- R287真33格signed四伴weak .005071676；R288真32 stable列的原G full-right尾7.36e−14。root已读两全文与必要源；两gzip仅工作区。
-- R289全37job(166912负/105213正)；R290全free collar除保finite lag0价 .018475156；R293保7原轴 .639118913；R297再收原2549负短片后小计 .875472840。未付域及正/finite门保。
-- R291全25用65 signed格 .543138/.416170；R294全37的8补 .642254/.490564；R298径向联合Gram的原L/4补/8补raw 1.523809/.791889/.367802；各mean及全部companions保。
-- R295四真端β窄球；R296四套正外taper；R302保9/10/11/12/14/16个真正unit列时余H−C joint .023/.005056/.0002053/.00001499/7.55e−7/1.464e−8，原32列负中心不改。完整稿/源/参数/SHA已成。
-- R299(129改格)/R301(193改格)同37全余试探/负/mean raw .973290/.709075已全算，全文写入曾遇断线。新B界基于R149 DBRA.1真实同号Hardy压缩、R147/R242，非据高97偷删跨号；优化代数已核，原稿待登记。未把已付部分的逆冒全域。
-- R266至少2404/3073原负格已成功；R292新joined负目标164整格+另52格有向残差已持久，下一格失联，真根球joint .058418/左WPL .017427。两个目标不同，−hG不得重加。
-- R300原2548改用原认证signed有限Taylor–Laurent多项式p为新有限频trial，二导精确；两端/mean/原背景/∞都付。旧辅助w1巨大余尾不能省、p=0无全L²门；此目标尚无完整终端。
-
-新12原logs持久gzip，传输清单SHA2fdb7730dd7e153d6c891d86d7dcaa49964d55ea0299e1f29f31c5777a2fbd3b。旧输入只纯字节SHA恢复，成功目标不重算。新稿放*-input/drafts；topic容量按完整历史移出生成输出，不删原参数。旧cap未完成manifest144395B原文/FE0–1保a177原Git blob，旧collector前照history note纯恢复，非重新积分。
-跨引visible-flexible-closed-surface题12月1日另改δmat/去H；本题明文仍有H/δhold，不迁另一题标准，原跨引定义锁a3d84d905ce72e3a854874bbe98d119623f3f8de。
+- R287同33格/同4真Q⁺L，直接signed正体weak .005071676（旧同向upper .035563619），raw .054011/mean .041184；端点385态完全保，25整体其余仍付。
 
 ## 正在闭合的主线
 
