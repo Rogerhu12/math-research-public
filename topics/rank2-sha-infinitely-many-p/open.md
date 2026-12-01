@@ -163,3 +163,5 @@ deep terminal的glued local额外损失b已证0，真高槽B的pointification阈
 原bare h_(2p−1)普遍unit与整个H²_ω^(2p−1)消失已证，固定模方向简单零也已付。其角不同于通常ω、ω^p，首层所有实际isogeny方向weighted精确取消；继续原C₂及其估价/非消失桥，不能用这个unit替换原角。[完整证明](results/R1082-a-fixed-transverse-derivative-makes-the-original-supersingular-critical-value-of-weight-two-p-minus-one-a-unit.md)。
 
 whole all-complements cap已进一步压住同域原elliptic有限norm和Div最大限制核：cor_D Sel_p⊂ky_C、p^(m−1)kerDivres⊂k[y_C]。原类在proper小域cap不足以达到p^m指数；仍须真正全D上的高除法/非pullback源，不能把N_D/K和N_U/D互换。[完整证明](results/R1082-the-divided-elliptic-point-norm-and-the-maximal-splitting-index-on-a-mixed-complement-of-the-original-inert-circle.md)。
+
+同一完整g的所有循环p^s商/对偶核生成affine纤维已有精确非零及log估价，Gross局部变形费和全部tame labels已付。尚需把实际各方向数据接到原ω或ω^p二阶矩，不能把单纤维非零或分点域生成当C₂非零。[完整证明](results/R1082-exact-valuations-of-every-full-marked-affine-norm-at-every-supersingular-cyclic-division-level.md)。
