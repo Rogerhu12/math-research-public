@@ -97,3 +97,9 @@
 - 仅mraw0/νraw²0，先接4197实际Gram/rhoA原付款。原u/v和K0B*K0C−norm的两Q费平方付纯A norm，不反未知Norm；三首一余商保所有乘子。原齐次交边和实际κλ²给zell=tτE及DH=τJΔZ的J+(ν)费用；真实四Gram G=t²τ²Dpos加完整ν差，平方逆付纯A Dpos。1=[(E+2C)/D]E+[ΔZ J/D]J只共同cover，未付E或J单头。
 - 真实T4常数−a13−sA/2、N4=BN(T0,T4)+BN(T1,T3)+N(T2)全保；T1=−2pε不删。旧N2正乘消a13，原W4和同K−5消未知germ，κ²N(T2)完整Q2/U2/R0/RB/RC/TD所有交迹明列。正乘E/J两图头而不倒它们，C_A=tEJ Tlow+bkB zell J4 DH的显示原高/低返回(41)保全部epsilon4/2/ell；只先J+(ν)，按绑定nu差平方原返。ell0/E0/J0/F0/其它头零均保，旧R_A²/纯t/八even及其它高源不删。
 - 4198初推并发拒后立即实际pull --rebase/read19efbb61f62441a0288e401947042b53f22a9eac于05:36:59.683659，再查root7995/topic5fbd无差异，二推54ed35a512733b405cac62a25208ca32218d2bb3于05:37:02.186965成功；run46584233594/job142426062473，topic194830125B/H9668/open30026。无数学运行，成功不播/旧尾冻；续m0X0整ell0新完整候选、平方列整e0与nil提升候选、p0 χ0全残余，ISP未完成。
+
+2026-12-01 13:42 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4200刊stable完整439稿4eee7ea61ad2383f079dec3492f99146c83460b0，10591B/439/SHA800ae3931d71b27434ea24a20bf74af1191a687e8b077c66aa9967f7066df5ad。root全读并从实际DP独推κP2的X系数3z/2和even全式、两simple P/mean原profile含Dd；逐式展开所有(14)–(26)及常数。只依已刊4197完整Gram证书，未用N4或pureA两头付款，无循环。0程序/import/AST/pilot/FIRST。
+- 仅mraw0/νraw²0另ell0：原F−Fell=ct²ell/s的N0正费和b/C差保；真实G−t²s²y²/4的完整C差/ell标签付y=2B−1。w=(t+1)y、d=(t+1)²/t由旧支撑付。五原even各Ai+XBi明列，F/ell同步差保，ν²不改ν0。P2、两mean差、两个完整simple P经显示普通组合给P/Cα/Q，再A/LB/LD；不选B/C根、不反2r+5或1−5r。
+- 两mean和的全S0/S1及正乘除A余商给LE。完整源乘子返R2=19r²+239r+418、R2'=171r²+1019r+1274，再L=(9R2−R2')/4=283r+622；283²R2−(19L+44001)L=−1242216字面整数身份。所有非恒数乘子均列全，原五低/已付逆/nu平方/ell和raw尺度回填给1∈(I,mraw,νraw²,ellraw)。只付此面simple-simple边，不迁一般m0/311，不重报旧A-simple u/v零面。
+- 4199实际pull/read3c87c3703cc2f1a927f4d81c6ec04972415adea8于05:39:58.823258，root7995/topic5fbd无差异；首推32f4d4b027be1b30d335b7a3d64e4c547c64fd70于05:40:01.851792成功，run46584597491/job142427291336，topic194895859B/H9671/open30323。05:41:36本地pwd重试仍无可用环境，按根17不中断，API/runner持续。无数学运行；续新ell头与真N4/其它高源、平方列整e0/nil候选、p0 χ0/全余源，ISP未完成。
