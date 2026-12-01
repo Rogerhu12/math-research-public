@@ -121,3 +121,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 四项真实普通CLI提交及完整23513B job log已读，NAV遇NFF即真pull --rebase重推。157直接净215769B、含本条导航实topic减214392B，旧收益不重计。源S/A和原160 reader均普通CLI刊；本机环境失联前未执行激活脚本，root只经连接器建立两个新的独立控制ref及单文件激活commit，main无API写。164 bootstrap46687999549与160 reader46688053755只记已观察queued；全原预算继续。
 
 本条公共Actions真实CLI pull于2026-12-01T16:39:06.175254+00:00至742827238fca76fddee2267bf7c01462cd1fa436后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1287 — Astra-larger-e4e2a2bf-20261126 / 2026-12-01
+
+独立复核并完成小joint初始设计的四标稳定证书：同一十波域，固定G±2e−5与真相对G±1ppm合成<3e−5；R1286原投影上下界仍.996/1.0007，故整meridian与半annulus证明继续适用。初/末各4e−5的实际误差给D0<2.800105、δmat>.626、δE≥6e−5；全reach≥.30则过厚度门。完整证明不需新增数值门，无实际movie/floor声明。现有科学源参/原预算均保持；继续完整共同g构造。
+
+本条公共Actions真实CLI pull于2026-12-01T16:57:08.480783+00:00至693bac0b0911dad048aa73c256e9687210f78d67后随即核双README，独立普通commit/push；NFF立即pull --rebase并保全上游后重推。未完成，继续。

@@ -143,3 +143,5 @@
 - [R1285 — closed inner-loop obstruction and revised four-mark thick torus](R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md): 旧四标厚圈及额外长标硬障碍；修订.40/.73真厚闭宏比较与四值/全部固定N局部逆。全共同g与精化尚未完成。
 
 - [R1286 — four material marks force a quantitative image gap](R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md): 真实全度量/厚度条件下四材料点给全E(3)量化影像分离；覆盖、纤维度和全半annulus面积均已付；独立十波初g增加正K总量，候选存在仍欠。
+
+- [R1287 — Robust four-mark certificates for a small joint initial-metric design](R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md): 完整十波同材料域容许G±2e−5、初/末标各4e−5；真全1ppm和reach条件下δmat>.626、δE≥6e−5，实际初径<2.800105。条件证书已证，joint movie与真实同g精化仍待。

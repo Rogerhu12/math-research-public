@@ -123,3 +123,7 @@ Run160 unit2三原小件独立reader已准备：原science46631625352与保留�
 固定初管C=(cosq,sinq,.005sinnq)，主(n,ρ)=(2,.40)，另独立(10,.40)及旧(2,.46)；任实际C²终嵌入满足整g0相对误差≤1e−6、reach≥.30、两对标点中点距≤1.75时，对所有E(3)单侧supdist>1e−4，故Hausdorff商≥1e−4。完整正reach投影/覆盖、meridian同伦与长度饱和、真实面积primitive和四值全部付；新末距1.46适用。十波真实初g另有∫K+>4π+.70。旧.46目标仍受R1285厚圈排除，定理不宣称候选存在；joint/free F0须另证同一真实g，不能自动继承。 [完整证明](results/R1286-four-material-marks-certify-a-quantitative-image-gap-on-the-thick-sinusoidal-torus.md)。
 
 215四项已真CLI刊，157只退三已完A1并保全部父件；新164 bootstrap46687999549/160原件reader46688053755当次观察queued。独立ref只改激活请求，main原request INACTIVE；完整[实际记录](notes/2026-12-01-actual-publication215-and-original-run164-launch.md)区分真实pull、main CLI和控制面操作。继续取真实科学/原件返回，不重复首派，不把queued称运行或完成。
+
+## R1287：small joint initial-metric design retains the four-mark certificates
+
+同一十波固定材料域q=0,π/v=0,π，G与g*的二次型偏差≤2e−5，实际F0逐材C0差≤4e−5，终四目标各≤4e−5；若真全域/全t相对同一G≤1ppm及reach≥.30，则D0<2.800105、全E(3)材料差≥sqrt(.3929)−8e−5>.626>.2D0、影像商≥6e−5。R1286投影度量误差可放宽3e−5的常数严格重算，两端扰动分别付账；不由C0假推曲率，不宣称branch/精化已获。[完整证明](results/R1287-robust-four-mark-certificates-for-joint-initial-metric-design.md)。当前新的Laurent输入仍精确固定F0，不擅改它或Run164参数。
