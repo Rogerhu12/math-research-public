@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1656](results/R1656-original-single-prime-Robert-derivative-and-Mordell-square-reciprocity.md)在原s4秩一支、每个实际ℓ∈B上，以同一满pfℓ Robert轨的真范数一构造有理导数Kℓ；本位有限恰原Mordell余点可被p除，未省略v_p(ℓ+1)。规范ζ=e(JX,X)后所有非零p向量为bℓ²乘同一第二各向同性线，实际有限首量亦有同一平方尺度；完整交叉式(5)/(8)保相位和正号。原η−z严格分解为(9)的非零指标显式导数和零指标单素残类，双素导数生成对应真实根式类群商。全零、混合及高层分支均保，未据此排原候选。
+
 [R1654](results/R1654-original-radical-tower-class-groups-and-the-prescribed-Mordell-character.md)在同一原S⊂N的全部pⁿ根式塔上，p-strict/S-relaxed群严格等于Hom_Gn(Cl(T_n,S),E[pⁿ])；中央−I消H¹/H²，p惯性非零像含二维V，不能经循环根式被杀。非p先到D₁付全部finite反下降。秩一支得到整个Mordell局部点商的对偶(6)，单素长度恰min(n,jℓ,bℓ)；原η−z字符沿实际理想范数的升层恰等价R1652原行。全部未知类群零/非零支保留，类群或Selmer下界不构成矛盾。
 
 [R1652](results/R1652-prescribed-Mordell-row-and-exact-finite-level-lifts-at-the-original-support.md)在R1649秩一支，原同B且其它地方真正finite的pⁿ提升恰由n≤j_*与唯一Mordell行控制：n≤b自动，b<n须C_b(W)=Σ_B3ma·b_ℓ(δ(W/pᵇ))=0。保每个ℓ的完整v_p(ℓ+1)、Fr平方/2、独立当地根及同一p位任意finite lift；允许层的准确类数为(7)。0<b<j_*且唯一最低位时，同B最高层降为b；未断言原B实际必满足该条件，全H¹上界仍j_*。

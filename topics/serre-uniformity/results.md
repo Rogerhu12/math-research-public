@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原单素Robert导数、跨位置平方与指定严格差类表示**：[R1656](results/R1656-original-single-prime-Robert-derivative-and-Mordell-square-reciprocity.md)在原s4秩一支、每个实际ℓ∈B上，以同一满pfℓ Robert轨的真范数一构造有理导数Kℓ；本位有限恰原Mordell余点可被p除，未省略v_p(ℓ+1)。规范ζ=e(JX,X)后所有非零p向量为bℓ²乘同一第二各向同性线，实际有限首量亦有同一平方尺度；完整交叉式(5)/(8)保相位和正号。原η−z严格分解为(9)的非零指标显式导数和零指标单素残类，双素导数生成对应真实根式类群商。全零、混合及高层分支均保，未据此排原候选。
+
 - **原弱Bol的尖槽、真实核偏置与普通极下界**：[R1655](results/R1655-original-weak-Bol-boundary-and-ordinary-poles-of-the-affine-density.md)把原Bol₂及完整T_p/p扩至三尖极界<p的真弱格，唯一无穷Cartier槽和附加B=1皆保。原P2泛函在弱核取固定单位−135P₀/1792，不能整体经弱算子下传；P3只给低格，补偿式(6)必须保留。指定密度的普通极总阶t满足6t+13−5(a−degM)≥k，来自形式Sym⁴的五阶算子及真实前缀，非对所有同泛函代表自动唯一。未付原whole/弱测试箭头，未宣P2/P3矛盾。
 
 - **同一原根式整塔的自然类群、局部点商与指定字符**：[R1654](results/R1654-original-radical-tower-class-groups-and-the-prescribed-Mordell-character.md)在同一原S⊂N的全部pⁿ根式塔上，p-strict/S-relaxed群严格等于Hom_Gn(Cl(T_n,S),E[pⁿ])；中央−I消H¹/H²，p惯性非零像含二维V，不能经循环根式被杀。非p先到D₁付全部finite反下降。秩一支得到整个Mordell局部点商的对偶(6)，单素长度恰min(n,jℓ,bℓ)；原η−z字符沿实际理想范数的升层恰等价R1652原行。全部未知类群零/非零支保留，类群或Selmer下界不构成矛盾。
