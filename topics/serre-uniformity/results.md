@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1795 原角有限输入及前三角显式范围**：R1795首次五p原角输入已完成：47/59/71/83/107各全Fp共根恰0、2、−1，47三K逐项direct吻合；前三角显式p>37、p∤6da使六原惰组合(59,19/163),(71,19/43),(107,19/163)的同指标完幂真正被排。仅有限结论，[原运行/hash](notes/2026-12-01-r1795-angular-common-roots-outcome.md)，全p仍开。
+
 - **实际三类原函数、窗外周期与完整whole首位**：[R1796](results/R1796-original-third-kind-lift-and-complete-period-Bockstein-at-the-common-root.md)实际ω_Z=Z db/(XA²)扣唯一d(U_Z/A)后只余三类微分；全SS简单槽和三CM端点插值唯一给Z°=P(B)(BJ₊+b²J₋)及规范pure提升Ω°。临界窗外k槽由完整fixed-point ℒ₂(Ω°)/p锁定。I=R时原Hecke周期加CM行λ满足λ̄=J̄且λ|M=0，故Ny=−K̄(J−λ)(Ω°)/p+G★；忠实局部主I可非单位，原≤12p奇槽完整恢复s°并支付两类整图修正。保正p补/全G★/同δ，未证指定值非零，非主I不外推。
 
 - **同一Mordell分点的虚单位与多角纯剩余障碍**：[R1795](results/R1795-original-Mordell-division-virtual-units-and-simultaneous-angular-residue-obstructions.md)在原四固定Mordell列r=p≡11 mod12、B_p=Z^p>1上，同一真p分点的U_a=1−a/x(T)有增长窗j=2k的虚单位角；完整Robert单位的浅槽为单位，逐角类群消失并给与U₂的确切全球比例。原LT/Artin–Hasse读数保jp及e+j返回；j=2/4/6用同一U₋₁，消同一Fermat商得K₄(a)−aK₂(a)=K₆(a)−a²K₂(a)=0，另保首行锁定a modp²。两个形式多项式非零不排四个指定a共零，未宣全p排除。

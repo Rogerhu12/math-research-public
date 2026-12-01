@@ -4,7 +4,7 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：bfda5e49f4299354eacfed0f4c01b1ff776cd053（2026-12-01 21:13:37 UTC）**。最新固定父头的两规则及本次编辑文件无差异；规则历史见前态。根§12完整证明即登记、§16新代理gpt-6.2-astra/ultra、§17环境/限流继续、§8接口小文本照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：b413a22014e89a7c6fd39b1c18ef54001f4b37da（2026-12-01 21:19:25 UTC）**。最新固定父头的两规则及本次编辑文件无差异；规则历史见前态。根§12完整证明即登记、§16新代理gpt-6.2-astra/ultra、§17环境/限流继续、§8接口小文本照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
 
 最近真实 pull **21:05:46 UTC，511d8ca164a6b57027e886f0382fe4f72c4d16d3**。主run46744452539/job142990162667及22.04备用46744452791/job142990164295（21:05:14至db06075ca12e7fad86947f4a12ed4cb4ace18f45）两份完整日志已读；相对2a96571e两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2105.md)；13319blobs/114088330B，无超限MD。**下一实际≤22:05:46，约21:30提前请求**。
 
@@ -48,7 +48,7 @@ global R1779 保留编号，原Gaussian D普遍非零尚未证明。Baker已刊�
 
 ## 新有限请求与已完成输入
 
-R1795首次角共同根探针已请求：[同一原式与完整Lagrange证明](notes/2026-12-01-r1795-angular-common-roots-request.md)，仅47/59/71/83/107；47全部Fp、全部三K另用原式direct核，保原四a/Fermat/惰标。run待消费，不先填结果；只留脚本/参数/run/hash，输出留公开日志。旧finite均不重跑。
+R1795首次角输入47/59/71/83/107 **DONE**：run46746509221/job142997624032，21:13:52/source b3ecd227；各完整Fp共根恰0/2/−1，47全a三K原式direct吻合。六原惰(p,d)=(59,19/163),(71,19/43),(107,19/163)确排同指标完幂；前三角已付显式p>37、p∤6da范围。[回执/hash](notes/2026-12-01-r1795-angular-common-roots-outcome.md)；数据留公开日志，不外推、不重跑。
 
 - 新负special47/59/83：run46725783977/job142923237671，全部三阶minor gcd1；排三p全部d₊≤2，无r_M=n假设。[回执](notes/2026-12-01-special-negative-rank-finite-probe.md)保源码/参数/hash。
 - Gaussian 2003<p≤100003的4653新p全D非零，run46704376554/job142846319624；[回执](notes/2026-12-01-j1728-fixed-determinant-new-primes-finite-probe.md)。此前43..2003的150p也DONE，仅有限证据。
