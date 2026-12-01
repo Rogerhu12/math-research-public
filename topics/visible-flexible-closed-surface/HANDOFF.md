@@ -56,6 +56,6 @@ near-small真12/3/2共756未知、三原格：首步α=.5接受c571da9cb/档f16f
 
 ## 5. 实际规则核对
 
-最新规则核对：2026-12-01 15:25 UTC，根普通Git实际公pull/rebase 320d1e603e994372a1c825e5e1be45d0485c8c91；私2026-12-01 15:24 UTC成功pull f655c1b45128ebecce6497ae157fb82e35b25b25。三README无差异，本题QUEUE仍本会话进行中。
+最新规则核对：2026-12-01 15:34 UTC，根普通Git实际公pull/rebase 7eeeed88d9abdf582576932cdfb3bf423000b370；私2026-12-01 15:24 UTC成功pull f655c1b45128ebecce6497ae157fb82e35b25b25。三README无差异，本题QUEUE仍本会话进行中。
 
 已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7；变更全文及全部逐次HEAD沿[拉取录](notes/2026-12-01-3f95-host-return-1106-pulls.md)和前H。每小时双pull，私拉取按其独立时间≤45min复拉；下一≤16:14 UTC。每pull只读差异立刻遵守。普通非FF rebase循环成功、不force；PAT仅临时CLI、新agent遵根§16；H<10KB、单md<100KB、题<200MB，标准ubuntu≤6h/并发≤20。时长、环境和子题都不收尾。
