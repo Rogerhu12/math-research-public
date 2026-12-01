@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T16:38:52.570924+00:00在公共Actions临时partial sparse clone真实git pull --rebase至034884935fe59fa3a44832f89675f6f2cecd95c7；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T16:38:57.360010+00:00在公共Actions临时partial sparse clone真实git pull --rebase至48b9fcf653dfb1676f2c31ecd18828daca346356；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。
 
@@ -76,3 +76,5 @@ root于2026-12-01T16:38:52.570924+00:00在公共Actions临时partial sparse clon
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
 
 <!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull bb12209efe3b115c8bba7b8ec234a7bdb77130a9
+
+- **R1285。** 闭内圈厚度完整排旧.46目标；新.40/.73耦合时钟全tube/四标与固定N局部逆已付。只小η已构造，1ppm仍条件；额外长标禁止。 [完整证明](results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md)。

@@ -139,3 +139,5 @@
 - [R1283 — Whole unprescribed speed spectrum controlled by reach](R1283-a-thickness-bound-controls-the-entire-unprescribed-longitudinal-spectrum-of-the-marked-torus.md): 两整横Gram已精确的真实C²闭候选，由全reach给|hφφ|≤(ρ/r)²h，再以正Jackson核精确矩界全部未指定角频，O(N⁻²)不需II导数。若N12000且η≥1−1e−7真实可达并保reach≥.261，则整域relativeGram<8.6e−7；目前只小η已构造，宏续接未付。条件投影序列仅给固定相位C¹,¹同g极限，非C²完成或floor。
 
 - [R1284 — A finite low-mode hole for all thick spatial two-row tori](R1284-a-finite-low-mode-hole-in-the-space-of-attainable-thick-longitudinal-metrics.md): 任意真实C²闭空间torus、两横Gram精确和reach≥.261时，Π1000 h在常数1附近的整个Cφ²半径.004邻域不可达；平行体/等周给M>8，Minkowski下界与全尾核界矛盾。两个真实端点的低模中点为1，真同周非圆截圈路径绕过禁区，reach>.29/δmat≥.60/δE>0均付；纵向共同g仍欠，非完成。
+
+- [R1285 — closed inner-loop obstruction and revised four-mark thick torus](R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md): 旧四标厚圈及额外长标硬障碍；修订.40/.73真厚闭宏比较与四值/全部固定N局部逆。全共同g与精化尚未完成。

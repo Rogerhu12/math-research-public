@@ -113,3 +113,7 @@ Run157三份已完成A1派生副本依根15精确退件，源参、原失败结�
 Run160 unit2三原小件独立reader已准备：原science46631625352与保留原件wrapper46653663547严格分开；恰读异常原件、1186B ledger身份、1831B worker状态。全ZIP165522B/SHA9c3db2d4…先核，两个已知原件另核whole SHA；异常内容仍待实际观察，未猜404。main INACTIVE，新分支仅改status激活；原unit1不变，不会派任何科学任务。
 
 16:18完整原producer固定main cdd803d339ba354692182e6a38abac77b19d8752，16:21:37实核API：159九设计完整，04/05/09真实science继续；163十完整、05真实D3，00/job142627816135外层15:33:31 failure而科学退出/异常/原完整状态未知，20件artifact无00/05，不能把旧producer PID7793当活。160 unit4真success/raw15503238052及ledger1847296B为真实父，唯一unit5/46679221802/PID3392运行；1280计数仅父进度。原完整预算/输入不变，无159/163冻g/F3。164首次bootstrap已success，唯一原design46688370893观察queued；160 unit2原件reader已success，正文待整读actual log。
+
+## R1285：closed inner-loop obstruction and revised four-mark thick torus
+
+真实闭材料圈的长度/曲率/投影宽给ℓ≥2w+2(π−2)R，完整排旧ρ=.46四标厚目标（exact及两横行精确的1ppm）；旧/新额外长轴标分别有>.27/>.20全Gram硬障碍。改ρ=.40,b=.73,n1024与耦合a=1−cosα后，全闭参考及实际小η空间修正有reach≥.3175、Dall<3.121、δmat>.626、局部δE>.153；四值及任意固定N全纵低模/两整横行有真实全邻域tame逆。全时各对与内闭圈必要检查通过；不是共同g存在。N12000且η≥1−1e−8若真实可达才给全Gram<9.5e−7，宏延拓/全C²/floor仍欠；现有科学不改。 [完整证明](results/R1285-a-closed-inner-loop-thickness-obstruction-and-a-revised-thick-torus-with-four-controlled-material-marks.md)。
