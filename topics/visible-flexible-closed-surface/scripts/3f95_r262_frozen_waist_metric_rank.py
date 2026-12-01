@@ -11,6 +11,8 @@ from importlib.util import spec_from_file_location,module_from_spec
 import json
 from math import isqrt
 from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
 
 import numpy as np
 
@@ -125,8 +127,18 @@ def prove(factory,exterior,reference,candidate,rad,angles,arc,norm_angles):
     # local patch distortion by 5.791136e-7 on the transition disks.
     e=max(Q(float(parent['upper'])),Q(58,10**8))
     if e>=1:raise ArithmeticError(('native comparison too broad; refine radial/angle/arc',float(e)))
-    frozen=local('3f95_r262_frozen_discovery_family').load_family(
-        factory,candidate,reference,exterior,exterior,reference)
+    # The historical streamed-space module reads its cache root from --out
+    # during import. No solver or cache is needed by this proof. Give that
+    # reader an isolated directory for the duration of reconstruction.
+    original_argv=sys.argv
+    with TemporaryDirectory(prefix='r447-rank-') as scratch:
+        try:
+            if '--out' not in original_argv:
+                sys.argv=[*original_argv,'--out',scratch]
+            frozen=local('3f95_r262_frozen_discovery_family').load_family(
+                factory,candidate,reference,exterior,exterior,reference)
+        finally:
+            sys.argv=original_argv
     norm,correction=strain_budget(frozen.controls,norm_angles,supplier.M)
     low=sqrt_bounds(1-e)[0]-norm
     high=sqrt_bounds(1+e)[1]+norm
