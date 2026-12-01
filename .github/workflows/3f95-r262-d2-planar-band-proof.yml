@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 5afe4d5777f9e34d0b29bc4dbed677c92dab809e
+          ref: 3c4b8ded2a06c897e6e428fcad15df695b92ef93
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -41,11 +41,11 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
           cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
           "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
-          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_cover.py" "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_production.py"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_cover.py" "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_return_run.py"
           node --check "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_field.cjs"
           node --check "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_export.cjs"
-      - name: Rebuild the reserve field and certify its own metric and shape
+      - name: Rebuild the reserve field and evaluate its actual complete extension and normal segments
         shell: bash
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_production.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-fixed-planar-band"
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_r262_d2_planar_band_return_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-fixed-planar-band"
