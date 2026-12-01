@@ -323,3 +323,5 @@
 已证明：完整newspace kernel Jn双q系数为整Tr(TnTuTv)，真new trace=32−2·16+8；Sturm矩形4κ与整数Gram给原fκ⊗fκ的固定D。p-depletion到32p²可仅用p′同源，1/n求和保全部非循环子群及原微分；双有理核只在8 cusps有界极。全137/Hall/digit逐项p整，D估价保留。 [完整证明](results/R1082-an-integral-hecke-trace-kernel-for-the-complete-genus-weighted-cm-pair-at-level-32.md)。
 
 已证明：真W=(S1/4−S−1/4)/(2i)正规化16/32且按系数乘χ−4，保new、杀V2旧部。唯一fixed newform为I-CM fκ（π³导子/µ4强制）；故Trnew(W TnTuTv)=a_n(f)a_u(f)a_v(f)，全层32−16给原f⊗f整核且无D。W不与所有goodT交换，绝非ambient幂等投影。 [完整证明](results/R1082-the-fixed-quarter-translation-removes-the-projector-denominator-from-the-level-32-trace-kernel.md)。
+
+已证明：splitℓ真product系数a_j=uω a_{j−1}+Pj，Sℓ²读u²(ω−1)²a0+u(ω−2)P1+P2，fixed a0项在first jet全消。P1/P2逐向量等唯一一/二步非返回ℓ-neighbors的固定范数n有限genus和；首边rank1 functional、全部2/137/p及高权标仍保。裸全reverse quadric角和=d(y+/y−)−d(n)，未代带终点权。 [完整证明](results/R1082-two-quaternary-neighbor-sums-of-fixed-norm-in-the-actual-ordinary-fourier-expression.md)。

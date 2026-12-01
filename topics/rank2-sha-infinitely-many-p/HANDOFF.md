@@ -20,8 +20,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 06:33:32 UTC，main f68272cabf7bfd03c8046f93fd2a1271487241f7。
-私库：2026-12-01 06:33:32 UTC，main b18f1b1f06875d1ea80a691ce4c651d12fc82e54。
+公开：2026-12-01 06:33:35 UTC，main 1af61d3df12462b24bc98e42248eee0d1aefc453。
+私库：2026-12-01 06:33:35 UTC，main b18f1b1f06875d1ea80a691ce4c651d12fc82e54。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -53,6 +53,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-quarter-translation-fixed-cm-trace-kernel-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-split-ordinary-fourier-two-fixed-norm-neighbor-sums-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[quarter-translation-fixed-cm-trace-kernel](results/R1082-the-fixed-quarter-translation-removes-the-projector-denominator-from-the-level-32-trace-kernel.md)：真W=(S1/4−S−1/4)/(2i)正规化16/32且按系数乘χ−4，保new、杀V2旧部。唯一fixed newform为I-CM fκ（π³导子/µ4强制）；故Trnew(W TnTuTv)=a_n(f)a_u(f)a_v(f)，全层32−16给原f⊗f整核且无D。W不与所有goodT交换，绝非ambient幂等投影。
+[split-ordinary-fourier-two-fixed-norm-neighbor-sums](results/R1082-two-quaternary-neighbor-sums-of-fixed-norm-in-the-actual-ordinary-fourier-expression.md)：splitℓ真product系数a_j=uω a_{j−1}+Pj，Sℓ²读u²(ω−1)²a0+u(ω−2)P1+P2，fixed a0项在first jet全消。P1/P2逐向量等唯一一/二步非返回ℓ-neighbors的固定范数n有限genus和；首边rank1 functional、全部2/137/p及高权标仍保。裸全reverse quadric角和=d(y+/y−)−d(n)，未代带终点权。
