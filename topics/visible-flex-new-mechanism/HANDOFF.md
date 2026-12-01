@@ -33,7 +33,7 @@ f2ee原66+1及H47真20、旧八丘全部原态/费/未解保open及对应notes�
 
 [H56四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b#=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2/reach≥.201严格过，b#与精确b*分列；两符号53/59步及各7载荷保note，末g/reach均失败。[H57真两支各12](computations/r935-two-full-time-polynomial-continuations-of-the-measured-quartic-actual-20261201.md) run46576938227/档15453346469/69456866156ns，原a295 g。独+η.444449/κτ1.17097/材.24897D；−η.518717/κτ1.14191/材.26371D，均负球。二阶有限拟合残差约1.14，非精确cubic障碍证明；全极显式W2直接入新场以免degree8投影，宏幅仍开。
 
-H58八件b388e1ed真实三层静态m2/m4/cubic选正Bernstein U后冻结四控制及新g、另证全初球，接全XYZ两支；全部失败选择和费用保存。[二阶选择](results/R935-which-second-order-fields-can-change-the-twofold-cubic-obstruction.md)，宏幅仍开。
+[H58真实新g](computations/r935-a-second-frozen-meridian-and-two-full-load-paths-actual-20261201.md) b883ce5a，run46579146403/档15453713670/133600309298ns；cubic−.40412→−.27193未零，两支各12后η2468.7/14553.2及κτ397/191严重失败，初.201球11495胞待定。旧a295不混。
 
 H59五件54d4140c/WF修b89e6e4c有理隔离唯一横截b*，若在[2/11,1/4]则偶m4可逆、完整W2存在，全初球在真参数区间另证；不复跑旧b#，不授有限宏幅族。
 
