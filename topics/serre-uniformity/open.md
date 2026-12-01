@@ -49,6 +49,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1646](results/R1646-original-positive-Miller-mother-Tate-ghosts-and-divided-Hecke-operator.md)原母全尖系数严格等于同字面H₁j_b的U_p/p：短Tate整Witt两ghost给Vᵀ=K^p−K，CM两半尖真−p³递推杀第一臂，绝对Cartier保原A_p尺度。P3成为完整同一除p形式的(6)，P2/原r₀及端点保留。真同源源ν的全域(7)给每个惰性cℓ的原pℓ槽(8)；存在非零cℓ仍不代指定P2/P3失配。
+
 [R1641](results/R1641-original-height-two-logarithm-and-complete-marked-mother-polynomial.md)原母D_*=2W(1−B)，W为同物理p² log的完整Cartier块，附加点与Frob全付。两真实CM标记由实际四混合项的三个短槽(10)读取；(4a)只需真3p整数分子，固定3的carry不删。Fermat商分部恢复全部内点PL_w，混合投影虽只含w(1),w(1/2)，不代全母低秩。安全Taylor窗与全r₀/两偏置行保留，指定失配仍开。
 
 [R1637](results/R1637-original-complete-marked-Cartier-blocks-and-moving-last-row.md)将附加B=1纳入方阵𝒟_c，det=P(1)^(p−3)det C_c；规范真Gram读−6m²，不除母范数。原r₀与两偏置在可逆T上成为完整仿射行(8)，所有端槽保留。移动标记的末行(9)保整pth插值和，实际14985d₃−30914d₂在P3下于λ=1恰简单零、物理λ=1−s³恰三阶；未假邻点P3，也未证与全部pth补矛盾。

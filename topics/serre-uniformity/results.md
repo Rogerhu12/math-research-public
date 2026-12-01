@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原正Miller全母的Tate两ghost与整U_p/p来源**：[R1646](results/R1646-original-positive-Miller-mother-Tate-ghosts-and-divided-Hecke-operator.md)原母全尖系数严格等于同字面H₁j_b的U_p/p：短Tate整Witt两ghost给Vᵀ=K^p−K，CM两半尖真−p³递推杀第一臂，绝对Cartier保原A_p尺度。P3成为完整同一除p形式的(6)，P2/原r₀及端点保留。真同源源ν的全域(7)给每个惰性cℓ的原pℓ槽(8)；存在非零cℓ仍不代指定P2/P3失配。
+
 - **原双高值、严格类群零支与同V的真Kummer行**：[R1645](results/R1645-original-two-high-CM-values-and-the-ordinary-Kummer-line-at-the-denominator.md)s3原c=0恰两个真实高权L_a,L_a′至少一个为p单位。完整pf范数不反除射线次数；OV有理角色指数+各faithful的Rubin上界给单Robert单位的真格指数b。除p^b后真单位轨Kummer群仍是原V，两个局部坐标分辨strict/ordinary/非finite；c=0且仅第二值单位时给唯一z_p=η_p普通类。实际B坐标是算术Fr平方的一半剩余泛函；是否有非零仍须读这些原位。
 
 - **原下一p完整residue、critical四分之一与真高度二源**：[R1642](results/R1642-original-next-p-CM-residue-binomial-Bockstein-and-height-two-source.md)将原完整下一p障碍合成同CM的有限二项式residue(17)：实际critical仅形式ordinary延伸的1/4，top的5/2核恰补边；原上尾J完整保留。共同参考常数/源首p位只在原导数商删除，同CM高共振经R₀=0消去。实际display把非恒定修正接到全局v₂/h^(p+1)，给(25)具体必要条件，保θ^(−p−1)及whole ordinary首p正则项。未证Ob非零，未以AS母类非零代之。
