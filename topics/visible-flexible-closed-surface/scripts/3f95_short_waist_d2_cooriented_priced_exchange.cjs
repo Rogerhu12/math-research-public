@@ -11,9 +11,9 @@ function adjusted(newrows,d){
    return {kind:row.kind,b:x,J:row.J};
  });
 }
-function solve(A,B,reg,start,steps,emit=()=>{}){
+function solve(A,B,reg,start,steps,emit=()=>{},riesz=E.riesz){
  let c=Float64Array.from(start),one=G.observe(A,c),two=G.observe(B,c);
- const inv=E.riesz(reg),history=[],traces=[];
+ const inv=riesz(reg,c),history=[],traces=[];
  for(let it=0;it<steps;it++){
    const x=P.state(A,c),y=P.state(B,c),rows=P.rays(A,x).concat(P.rays(B,y));
    const trace=[];let best=null;
