@@ -668,3 +668,14 @@ f960548c68874f8e5264a24e368bd31118316693全文root与terminal分别手核。x=a�
 端h=1、dh=d²h=0，故严格端复原原系数和新增系数逐项Fraction后求和，避免先numpy相加舍入改严端（最终entry fb39dec6ed9c4286f048636f6afa925e3b02cdb0已修）。这仅是完整实际函数类与求解源的数学限定，H88实际官档尚待新作业；未运行量/幅/厚不记结果，联合后继只恢复一次真正父态。
 
 根随后发现固定B7+Z7/h2仍有非平移t7/t6不可改，不能仅凭材变分母宣称精确出口；作者直接改全独立A/HB（1…9）主支，并给替代全文8ba739fd398e29e06e2debe338d050c8b71757b8。根逐式核§4：h=1+Hf，无实零，实Gram恒等到∞排全部非平移多项式商；A=P、B=fP真起点，删除j≥3可得整个实时间有界种且初X/g不换。h²dY新增h dA−f dH⊗A+hH dB+dH⊗B，末项来自h−Hf=1；最高完整coframe度2m+11。所有first1/2和旧3/5阶实际残量都可动，旧保护支仅有限提案。真端X+A1+HB1用H位置乘积/两导及独立区间包，不能用旧sum-coefs端冒替。新的实现随正文继续，未运行量不授成功。
+
+
+## 2026-12-01 — 先移物理参考框再用逐材正时钟的真实空间自由度
+
+<!-- reviewed-publication-key: r938-translate-the-physical-frame-before-changing-its-material-time-clock -->
+
+5548b42fb9ae6d8db6de2c9c94954d64cf854818全文root手核。T固定g白化，b=Ys+V，P=T(I−bhat bhatT)，真新Gram=PPᵀ+(Tbhat+|b|ell)(...)ᵀ。可使上谱≤u iff λmax(PPᵀ)≤u；b0及λ2>u不可补，λ1≤u任V可。λ2<u<λ1在真实右奇架的确切条件B1²≥[(λ1−u)/(u−λ2)]B2²+[(λ1−u)/u]B3²；根展开det(uI−PPᵀ)|b|²核得 u(u−λ2)B1²−u(λ1−u)B2²−(λ1−u)(u−λ2)B3²，第二对角严格正。边λ2=u需B2=0且uB1²≥(λ1−u)B3²，b0不假作修正。每点二cone片可不同，唯一共V；有限LP只提案，真完整投影谱复核。
+
+σ=t+t(1−t)a，sup|a|<1为全段正钟；Z真实新增同一aV及其两导，clock variation为t(1−t)f(Ys+V)，旧真实GL伙伴和六迹及160次清分母全部须使用新Z。身份钟时任何V都不改变原空间轨迹；端map及空间二jet保持，物理结点一/二时间导平坦时不同边V可C2接合。内部时与总max幅重新量，真自由端XYZ另付幅误差。
+
+附纯Killing刚轨单类的精确/近似限制根核：body frame α=dXᵀK/|K|不随钟变，精确rank-one平方相等给α+|K|dσ=±α，时间连续及初dσ0迫+，α0也dσ0；非零K的零像至多直线，浸入前像无内点，连续延全材。K全体不消时，Gram误差η给|w−α|≤(1+sqrt2)sqrtη（a>sqrtη支用sign连续及≤3η平方），所以δmat≤(1+sqrt2)sqrtη diam_g max|K|/min|K|。只限此单刚轨变钟，不是一般C2家族上界。新七源含真实自由XYZ和非刚父，不停在该封闭小类。
