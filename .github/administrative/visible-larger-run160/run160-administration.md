@@ -1,6 +1,6 @@
 # Run160: actual public administration of the unchanged Run158 posterior certificate
 
-Status: complete inactive administrative package. No Run160 scientific execution is claimed. Root binds the actual completed original F3 parent and the two reviewed publication commits before the sole first dispatch.
+Status: independent A2 administration prepared after the actual unit2 upload-binding failure. The existing scientific source S, original source O and entire original ledger remain unchanged. Sections 1–11 retain the original A1 protocol; section 12 records the concrete A2 correction and single unit3 continuation. This prepared package does not claim that the repair bootstrap or unit3 has run.
 
 Run160 is an independent administrative run number. It executes the six already reviewed files named run158_continuous_certificate and run158-continuous-certificate-*. It does not modify the original Run158 or Run159 inputs, selected metrics, optimizers, stages, audits or budgets.
 
@@ -211,3 +211,80 @@ The administrative modules are:
 | visible-larger-run160-continuous-certificate.yml | Independently pinned public workflow |
 
 All source files are complete small text. No local or JavaScript science, scientific import, AST/test run, reduced grid, partial budget or invented public result was used to prepare them. The first actual public Run160 execution is the complete declared certificate on the actual original final F3 input after root binds its real immutable parents.
+
+## 12. Independent A2 after the actual complete unit2 output
+
+### 12.1 Actual evidence and its limits
+
+The original certificate science remains S = ab0349d391b7007facf9c58a3c7d96ca6a8e3343. The complete original Run158 source remains O = e60877cbff16c65cc24cad2903319a8ec06de575 and original root 46588052099. The Run160 root remains 46608349857.
+
+The actual unit2 run is 46631625352, attempt 1, job 142587391538. Its original scientific child PID 3861 returned zero at 2026-12-01T11:52:50.624690+00:00. The complete producer note is 23273 bytes, Git ba7ed4d73a8f6f49eea5698bf7dbf8bb4a6435c4, SHA256 b10d4b54e7c38469c3ac63450d902d71ab0d0aafbe6b8084f846a24409e29796. It reports the original 256 complete box evaluations for this worker, C1 cumulative 768, negative 564, unresolved 204 and pending 1280. These are actual original reports, not a new scientific acceptance test. The original algorithm is still incomplete.
+
+The actual workflow science, preservation and raw-upload steps succeeded. The uploaded-artifact binding step failed; the next-dispatch step was skipped. The specific exception has not been presumed from those statuses. The public repair reads the complete original small error receipt, preserving its actual error type, message, traceback and full identity. It records a HTTP404 diagnosis only if that is what the actual original exception says.
+
+The two immutable current artifacts are:
+
+| Role | Actual id | Whole ZIP bytes | Whole SHA256 |
+| --- | --- | ---: | --- |
+| run160-full-46608349857-unit-2-46631625352-1 | 15484443081 | 27337342 | 0fd5272104096caf6696ce01e950af79083e635a2a907f37731c701366d61f25 |
+| run160-receipt-46608349857-unit-2-46631625352-1 | 15484502877 | 939 | 762b720a106b2c157d68b7d23e8c26a8bbf197fc0fef4addb5a708d0135f2be7 |
+
+The unit2 original science console is 71238 bytes with SHA256 466c7ca82f46594e51073f624b5b0a0e75058df5faa7a376035fcf03a5363ddd. The complete actual_ledger_identity.json is 1186 bytes with SHA256 cd5967ef5ba3a1736dec25d6e7deece3112eaeafdf337c6ee323e34a9bec5bdc. The current worker_status.json is 1831 bytes with SHA256 4982cd24ce866e6608c8015e8dc05d2166c3d5b52657a11140ed51f57f1848d1.
+
+No current unit2 SQLite identity is guessed from the old note's unit1 after-upload entry. In particular, the earlier 917504-byte ledger with SHA256 27837458c1d750cdbe42020a731b59d1d749f182eeba87dea8c132c0bf9c2e37 belongs to the actual unit1 raw 15472037947. The repair preserves that previous parent and computes the entire current unit2 ledger byte count and SHA256 from the full actual unit2 ZIP.
+
+### 12.2 Minimal actual executor changes
+
+The original run160_executor.py and visible-larger-run160-continuous-certificate.yml remain byte-for-byte unchanged. All six certificate inputs, all six original Run158 inputs, all parameters, Python/dependency versions, actual 256-box driver invocation and scientific termination semantics are unchanged.
+
+The common API function now retries only read-only GET operations after actual network failures, partial reads, HTTP408/429/5xx, and newly created artifact HTTP404. Backoff delays are 2, 4, 8, 16, 32 and 60 seconds. An artifact metadata response that has not yet populated its actual whole digest/size is reread. A present different digest remains a hard mismatch. Each actual retry is logged with operation, time, status and type; no authentication token or signed download URL is logged.
+
+POST callers never enter that retry wrapper. A lost POST acknowledgement remains ambiguous and is preserved for reconciliation. No automatic second workflow dispatch follows it.
+
+The whole parent ZIP download uses the same bounded read-only policy. A transport retry obtains a fresh signed URL for the same actual artifact id and starts a new whole ZIP hash on its own temporary file. It does not append partial data, skip members, compress scientific values or change the parent. Extraction starts only after the whole original ZIP byte count and SHA256 match. Every original ZIP member remains included.
+
+The metadata census reads the actual immutable topic root nonrecursively, then complete child-subtree metadata. A truncated or transiently failed recursive child table contributes zero and falls back to complete directory metadata. It does not make a giant topic-wide recursive response a prerequisite to current publication. All existing full-count, duplicate-path, exact-HEAD and no-scientific-body rules remain.
+
+The after-upload implementation additionally preserves its complete actual GET history. Its original current-result, whole-snapshot/ledger, true-uploaded-parent and scientific continuation logic is unchanged.
+
+### 12.3 Independent branch and source roles
+
+A2 is the actual new ordinary publication commit, assigned by root only after publishing this complete package. The new dedicated ref is visible-larger-run160-control-a2 and points to that actual A2. The old visible-larger-run160-control ref stays at its historical A1. It is not fast-forwarded over unrelated main work.
+
+The unchanged worker workflow already obtains RUN160_ADMIN_DISPATCH_REF from github.ref_name. The updated A2 configuration permits the new dedicated ref. Both the checked-out executor and the actual scientific workflow GITHUB_WORKFLOW_SHA must still equal A2. S and O remain their own separately checked immutable checkouts.
+
+The raw unit2 parent still says admin_source_commit = A1 = S. It is not relabelled A2. The restoration validator checks the parent workflow head against the parent's own actual administrative identity; the current worker identity is checked independently. The original entire ledger and full input binding are therefore valid parents of the new A2 worker without fabricating a prior A2 science run.
+
+### 12.4 Whole original recovery before any continuation
+
+The dedicated run160_unit3_recovery.py and push workflow are pure administration. They import no scientific module, invoke no scientific program, inspect no SQLite numerical row, and execute no scientific fixture. They make no ref or repository mutation.
+
+The bootstrap verifies every complete current A2 payload, its complete manifest, its own script/workflow at both A2 and its actual launch commit C, all six scientific source files at main and S, and all six original source files at main and O. It also verifies the full historical A1 manifest and all nine historical A1 payload identities. Every actual owned main pull immediately checks both approved READMEs, before subsequent work.
+
+The complete actual original job metadata must still show the observed skipped dispatch. The bootstrap then obtains the original job-log redirect and performs an unauthenticated HEAD against the signed storage URL. Only an unencoded, fully sized text log below 100000 bytes is read whole. Unknown-size, larger or unavailable logs receive an explicit metadata/read record; they do not become a new scientific admission condition. The independent original small error receipt is restored in full and its whole actual exception is retained.
+
+The raw archive is downloaded and restored in full with its exact actual size, digest, run, attempt and A1 head. The current worker-result and preupload snapshot must identify unit2 and the real old run. The entire ledger must match that snapshot. The immutable input binding and all its complete frozen/F1–F3 files are checked by their real byte identities. The actual previous unit1 parent and original Run158 parent metadata remain explicitly recorded.
+
+The original small reports, exact original science console, all original error-receipt members and eligible full original job log are preserved in the new recovery evidence artifact. The original scientific raw is not copied to Git or Release. Its full downloaded temporary state remains an unchanged public-runner copy; the next original executor restores the same original public raw again using the derived real parent receipt.
+
+The permission to continue uses the original after-upload semantics only: continue_same_original_budget is true, science_failed and rule_change are false, and the actual full input is ready. No added gate tests a numerical answer, number of evaluations, approximate completion field, stage size or mesh. If the real original producer did not authorize continuation, the recovery records that fact and does not manufacture unit3.
+
+### 12.5 Inactive main request, actual intent, one CLI call
+
+The main request run160-unit3-recovery-request.json remains INACTIVE. Root publishes A2 first, creates the new independent control-a2 ref at A2, and creates a dedicated visible-larger-run160-unit3-recovery launch branch from A2. Only on that launch branch does root set admin_source_commit to the actual A2 and authorize to CONTINUE_ORIGINAL_RUN160_FROM_COMPLETE_UNIT2. All other fixed parent/source/manifest bindings remain the delivered values.
+
+The launch commit C is a real later bootstrap commit and is recorded as such. It is not disguised as A2 or as the historical unit2 run. The original worker workflow is dispatched at A2, so its unchanged strict A2 workflow/source binding holds.
+
+Before POST the complete workflow-run inventory is read with pagination. The historical A1 branch must contain exactly the actual completed unit0, unit1 and unit2 runs 46608349857, 46613975836 and 46631625352. The same workflow must have no existing dispatch at A2. A known or ambiguous successor stops a duplicate attempt. The whole inventory and immediate README checks are repeated immediately before dispatch.
+
+The recovery intent contains the exact newly recovered unit2 parent receipt, actual old and new administrative identities, actual source/manifest identities, whole request identity, actual bootstrap run/attempt/commit and full recovery evidence. The actual intent file is uploaded before dispatch; its actual API id, name, digest, workflow owner and attempt are checked with GET-only propagation retries.
+
+Exactly one command is then attempted:
+
+    gh workflow run visible-larger-run160-continuous-certificate.yml \
+      --repo Rogerhu12/math-research-public \
+      --ref visible-larger-run160-control-a2 --json
+
+Its JSON input binds S, actual A2, root 46608349857, unit 3, BOUND_ACTUAL_PARENT and the full actual unit2 receipt string. The old unit2 scientific invocation is never reexecuted. Ordinary stdout, stderr, return code, any actually returned run URL, or an ambiguous exception are preserved. A CLI acknowledgement does not invent a child PID or scientific result.
+
+The whole recovery evidence is uploaded even on an administrative failure. The initial launch request is not a new scientific first-launch template. It is one narrowly bound continuation of the existing original certificate chain.

@@ -3,6 +3,10 @@
 from __future__ import annotations
 import base64,datetime,hashlib,json,os,subprocess,tempfile,time,urllib.error,urllib.request
 from pathlib import Path
+from http.client import IncompleteRead
+GET_EVENTS=[]
+GET_DELAYS=(2,4,8,16,32,60)
+class ReadOnlyMetadataPending(RuntimeError):pass
 from run160_topic_metadata_census import count_topic_bytes,execution_identity
 
 TOP="topics/visible-flex-larger-amplitude/"
@@ -49,16 +53,53 @@ def git(repo,args,check=True):
     if check and p.returncode:
         raise RuntimeError("git "+args[0]+" returned "+str(p.returncode)+": "+safe(p.stderr))
     return p
+def read_only_retry(operation,call,allow_404=False):
+    """Only retry a complete GET; mutation callers never enter this function."""
+    for index in range(len(GET_DELAYS)+1):
+        started=utc()
+        try:
+            value=call()
+            GET_EVENTS.append({"operation":operation,"attempt":index+1,
+                               "started_utc":started,"returned_utc":utc(),"success":True})
+            return value
+        except (urllib.error.URLError,TimeoutError,ConnectionError,
+                json.JSONDecodeError,IncompleteRead,ReadOnlyMetadataPending) as exc:
+            status=exc.code if isinstance(exc,urllib.error.HTTPError) else None
+            transient=(status in (408,429,500,502,503,504) or
+                       (allow_404 and status==404) or status is None)
+            event={"operation":operation,"attempt":index+1,"started_utc":started,
+                   "returned_utc":utc(),"http_status":status,"error_type":type(exc).__name__,
+                   "success":False,"read_only":True}
+            GET_EVENTS.append(event)
+            print(json.dumps({"actual_read_retry":event}),flush=True)
+            if not transient or index==len(GET_DELAYS):
+                raise
+            # No token, response body, signed URL or mutation payload is logged.
+            time.sleep(GET_DELAYS[index])
+
 def api(path,data=None):
     url=path if path.startswith("https://api.github.com/") else "https://api.github.com/repos/"+REPO+"/"+path
     raw=None if data is None else json.dumps(data).encode()
-    req=urllib.request.Request(url,data=raw,method="GET" if raw is None else "POST",
-        headers={"Authorization":"Bearer "+TOKEN,"Accept":"application/vnd.github+json",
-                 "X-GitHub-Api-Version":API_VERSION,"Content-Type":"application/json",
-                 "User-Agent":"Run160-original-budget-administration"})
-    with urllib.request.urlopen(req,timeout=60) as r:
-        body=r.read(); status=r.status
-    return status,json.loads(body) if body else None
+    def once():
+        req=urllib.request.Request(url,data=raw,method="GET" if raw is None else "POST",
+            headers={"Authorization":"Bearer "+TOKEN,"Accept":"application/vnd.github+json",
+                     "X-GitHub-Api-Version":API_VERSION,"Content-Type":"application/json",
+                     "User-Agent":"Run160-original-budget-administration"})
+        with urllib.request.urlopen(req,timeout=60) as r:
+            body=r.read();status=r.status
+        doc=json.loads(body) if body else None
+        if raw is None and "/actions/artifacts/" in url and url.rsplit("/",1)[-1].isdigit():
+            # Newly created metadata can precede its complete digest projection.
+            # Retry the same read; a different real digest is still a hard mismatch.
+            if status==200 and isinstance(doc,dict) and doc.get("expired") is False:
+                if doc.get("digest") in (None,"") or doc.get("size_in_bytes") is None:
+                    raise ReadOnlyMetadataPending("Actual artifact metadata is not complete yet")
+        return status,doc
+    if raw is not None:
+        # A POST can already have succeeded when its response is lost.
+        return once()
+    return read_only_retry(path,once,allow_404=("/artifacts/" in url or "/artifacts?" in url))
+
 
 class RulesChanged(RuntimeError):pass
 class Capacity(RuntimeError):pass

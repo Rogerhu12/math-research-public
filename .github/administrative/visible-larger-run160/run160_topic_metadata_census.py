@@ -2,8 +2,9 @@
 """Administrative topic-byte counting from complete immutable Git tree metadata.
 No scientific blob is opened. Partial recursive tables are never counted.
 """
-import datetime, hashlib, json, os, subprocess, sys, urllib.error, urllib.request
+import datetime, hashlib, json, os, subprocess, sys, time, urllib.error, urllib.request
 from pathlib import Path
+from http.client import IncompleteRead
 
 _API_VERSION = "2026-03-10"
 _TREE_CACHE = {}
@@ -87,15 +88,24 @@ def tree_metadata(repository, token, sha, recursive, receipts):
         "Accept-Encoding":"identity","X-GitHub-Api-Version":_API_VERSION,
         "User-Agent":"Astra-larger-Run160-administrative-tree-metadata"})
     started = utc()
-    try:
-        with _OPENER.open(request,timeout=30) as response:
-            if response.status != 200:
-                raise RuntimeError("Git tree metadata returned HTTP "+str(response.status))
-            raw = response.read()
-            http_status = response.status
-    except urllib.error.HTTPError as error:
-        raise RuntimeError("Git tree metadata HTTP "+str(error.code)+" at immutable tree "+sha) from None
-    doc = json.loads(raw)
+    for attempt in range(4):
+        try:
+            with _OPENER.open(request,timeout=45) as response:
+                if response.status != 200:
+                    raise RuntimeError("Git tree metadata returned HTTP "+str(response.status))
+                raw = response.read()
+                http_status = response.status
+            doc = json.loads(raw)
+            break
+        except (urllib.error.URLError,TimeoutError,ConnectionError,json.JSONDecodeError,IncompleteRead) as error:
+            status = error.code if isinstance(error,urllib.error.HTTPError) else None
+            receipts.append({"requested_tree_sha":sha,"recursive":recursive,
+                             "attempt":attempt+1,"returned_utc":utc(),"success":False,
+                             "http_status":status,"error_type":type(error).__name__,
+                             "incomplete_response_counted":False})
+            if status not in (None,408,429,500,502,503,504) or attempt==3:
+                raise
+            time.sleep((2,4,8)[attempt])
     if doc.get("sha") != sha or not isinstance(doc.get("tree"),list) or type(doc.get("truncated")) is not bool:
         raise RuntimeError("Incomplete or differently identified Git tree metadata")
     receipt = {"url":url,"request_utc":started,"returned_utc":utc(),
@@ -113,7 +123,6 @@ def count_topic_bytes(checkout,topic,out,git,repository,token):
         raise RuntimeError("Missing exact current HEAD or topic tree identity")
     requests, rows, paths = [], [], set()
     total, blobs, directories, submodules = 0, 0, 0, 0
-    recursive = tree_metadata(repository,token,tree,True,requests)
     def add_blob(path,entry):
         nonlocal total, blobs, submodules
         if path in paths:
@@ -129,48 +138,64 @@ def count_topic_bytes(checkout,topic,out,git,repository,token):
             submodules += 1
         else:
             raise RuntimeError("Unexpected non-tree Git metadata type")
-    if recursive["truncated"] is False:
-        method = "one_complete_recursive_topic_tree"
-        seen_all = set()
-        for entry in recursive["tree"]:
-            path = entry["path"]
-            if path in seen_all:
-                raise RuntimeError("Duplicate recursive Git tree path")
-            seen_all.add(path)
-            if entry.get("type") == "tree":
-                directories += 1
+    # The topic root is read nonrecursively. A large topic-wide recursive
+    # request is never the entrance to publication. Each child subtree may
+    # use its own complete immutable recursive table; otherwise descend.
+    method = "complete_immutable_subtrees_with_nonrecursive_fallback"
+    stack = [("",tree,False)]
+    seen_directories = set()
+    while stack:
+        prefix, sha, try_recursive = stack.pop()
+        if prefix in seen_directories:
+            raise RuntimeError("Duplicate directory path in Git metadata walk")
+        seen_directories.add(prefix)
+        doc = None
+        if try_recursive:
+            try:
+                candidate = tree_metadata(repository,token,sha,True,requests)
+            except (urllib.error.URLError,TimeoutError,ConnectionError,json.JSONDecodeError,IncompleteRead) as error:
+                requests.append({"requested_tree_sha":sha,"recursive":True,
+                                 "fallback_to_complete_directory":True,
+                                 "error_type":type(error).__name__,
+                                 "incomplete_response_counted":False})
             else:
-                add_blob(path,entry)
-        rows.append({"path":"","tree_sha":tree,"complete_recursive":True,
-                     "blobs":blobs,"bytes":total,"subdirectories":directories})
-    else:
-        # None of the incomplete recursive entries contributes to total or membership.
-        method = "complete_nonrecursive_directory_walk_after_truncated_recursive_response"
-        stack = [("",tree)]
-        seen_directories = set()
-        while stack:
-            prefix, sha = stack.pop()
-            if prefix in seen_directories:
-                raise RuntimeError("Duplicate directory path in Git metadata walk")
-            seen_directories.add(prefix)
-            doc = tree_metadata(repository,token,sha,False,requests)
-            if doc["truncated"]:
-                raise RuntimeError("Even the original nonrecursive directory metadata is truncated")
-            before, count_before = total, blobs
+                if candidate["truncated"] is False:
+                    doc = candidate
+        before, count_before = total, blobs
+        if doc is not None:
             immediate = set()
             for entry in doc["tree"]:
                 name = entry["path"]
-                if not name or "/" in name or name in immediate:
-                    raise RuntimeError("Invalid complete nonrecursive entry path")
+                parts = name.split("/")
+                if (not name or any(x in ("",".","..") for x in parts)
+                    or name in immediate):
+                    raise RuntimeError("Invalid complete recursive subtree path")
                 immediate.add(name)
                 full = prefix+"/"+name if prefix else name
                 if entry.get("type") == "tree":
                     directories += 1
-                    stack.append((full,entry["sha"]))
                 else:
                     add_blob(full,entry)
-            rows.append({"path":prefix,"tree_sha":sha,"complete_nonrecursive":True,
-                         "direct_blobs":blobs-count_before,"direct_blob_bytes":total-before})
+            rows.append({"path":prefix,"tree_sha":sha,"complete_recursive":True,
+                         "subtree_blobs":blobs-count_before,"subtree_blob_bytes":total-before})
+            continue
+        doc = tree_metadata(repository,token,sha,False,requests)
+        if doc["truncated"]:
+            raise RuntimeError("Even the original nonrecursive directory metadata is truncated")
+        immediate = set()
+        for entry in doc["tree"]:
+            name = entry["path"]
+            if not name or "/" in name or name in (".","..") or name in immediate:
+                raise RuntimeError("Invalid complete nonrecursive entry path")
+            immediate.add(name)
+            full = prefix+"/"+name if prefix else name
+            if entry.get("type") == "tree":
+                directories += 1
+                stack.append((full,entry["sha"],True))
+            else:
+                add_blob(full,entry)
+        rows.append({"path":prefix,"tree_sha":sha,"complete_nonrecursive":True,
+                     "direct_blobs":blobs-count_before,"direct_blob_bytes":total-before})
     after = git(checkout,["rev-parse","HEAD"]).stdout.strip()
     after_tree = git(checkout,["rev-parse","HEAD:"+topic.rstrip("/")]).stdout.strip()
     if after != head or after_tree != tree:

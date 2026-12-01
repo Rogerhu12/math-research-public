@@ -6,7 +6,7 @@ from pathlib import Path
 from run160_admin import (
     Publisher,RulesChanged,InfrastructureRetry,bindings,api,utc,put,get_json,identity,
     execution_identity,safe,validate_scientific_source,canonical_artifact_digest,
-    positive_integer,dispatch_next)
+    positive_integer,dispatch_next,GET_EVENTS)
 from run160_artifacts import artifact_name,artifact_metadata,receipt_from_environment,compact_identity
 
 def outputs(values):
@@ -260,5 +260,13 @@ def main():
             "actual_administrative_source":os.environ.get("RUN160_ADMIN_SOURCE_COMMIT"),
             "topic_completion_claimed":False})
         raise
+    finally:
+        after=Path(os.environ["RUN160_AFTER"]);after.mkdir(parents=True,exist_ok=True)
+        put(after/"actual-read-only-GET-history.json",{
+            "schema":"run160-actual-read-only-GET-history-v1","observed_utc":utc(),
+            "actual_run":os.environ.get("GITHUB_RUN_ID"),
+            "actual_attempt":os.environ.get("GITHUB_RUN_ATTEMPT"),
+            "actual_command":a.command,"events":list(GET_EVENTS),
+            "POST_retried_by_this_policy":False})
 
 if __name__=="__main__":main()

@@ -3,10 +3,11 @@
 from __future__ import annotations
 import argparse,hashlib,json,os,shutil,stat,tempfile,traceback,urllib.error,urllib.parse,urllib.request,zipfile
 from pathlib import Path,PurePosixPath
+from http.client import IncompleteRead
 from run160_admin import (
     ORIGINAL_SOURCE,ORIGINAL_ROOT_RUN,REPO,TOKEN,API_VERSION,
     bindings,api,put,get_json,identity,safe,utc,positive_integer,
-    require_hex_commit,canonical_artifact_digest,InfrastructureRetry)
+    require_hex_commit,canonical_artifact_digest,InfrastructureRetry,read_only_retry,GET_EVENTS)
 
 def artifact_name(bound):
     return "run160-full-%s-unit-%s-%s-%s"%(bound["root_run"],bound["unit"],
@@ -74,39 +75,45 @@ def download_complete(rec,bound,destination,receipt_path):
     class NoRedirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self,*args,**kw):return None
     opener=urllib.request.build_opener(NoRedirect())
-    req=urllib.request.Request(
-        "https://api.github.com/repos/"+REPO+"/actions/artifacts/"+str(rec["artifact_id"])+"/zip",
-        headers={"Authorization":"Bearer "+TOKEN,"Accept":"application/vnd.github+json",
-                 "X-GitHub-Api-Version":API_VERSION})
-    try:
-        response=opener.open(req,timeout=60)
-    except urllib.error.HTTPError as exc:
-        if exc.code not in (301,302,303,307,308):raise
-        location=exc.headers.get("Location")
-    else:
-        response.close()
-        raise RuntimeError("Artifact API did not return an explicit unauthenticated download redirect")
-    parsed=urllib.parse.urlparse(location or "");host=(parsed.hostname or "").lower()
-    if (parsed.scheme!="https" or parsed.username or parsed.password or
-        not any(host.endswith(s) for s in (
-           ".blob.core.windows.net",".actions.githubusercontent.com",
-           ".githubusercontent.com",".amazonaws.com"))):
-        raise RuntimeError("Unexpected archive host; GitHub credentials are never forwarded")
     fd,name=tempfile.mkstemp(prefix="run160-complete-parent-",suffix=".zip");os.close(fd)
     archive=Path(name);destination=Path(destination)
-    try:
+    def read_whole_archive():
+        req=urllib.request.Request(
+            "https://api.github.com/repos/"+REPO+"/actions/artifacts/"+str(rec["artifact_id"])+"/zip",
+            headers={"Authorization":"Bearer "+TOKEN,"Accept":"application/vnd.github+json",
+                     "X-GitHub-Api-Version":API_VERSION})
+        try:
+            response=opener.open(req,timeout=60)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (301,302,303,307,308):raise
+            location=exc.headers.get("Location")
+        else:
+            response.close()
+            raise RuntimeError("Artifact API did not return an explicit unauthenticated download redirect")
+        parsed=urllib.parse.urlparse(location or "");host=(parsed.hostname or "").lower()
+        if (parsed.scheme!="https" or parsed.username or parsed.password or
+            not any(host.endswith(s) for s in (
+               ".blob.core.windows.net",".actions.githubusercontent.com",
+               ".githubusercontent.com",".amazonaws.com"))):
+            raise RuntimeError("Unexpected archive host; GitHub credentials are never forwarded")
         digest=hashlib.sha256();size=0
-        # No GitHub authorization header is present in the signed-URL request.
+        # A read retry obtains a new signed GET and replaces only this owned
+        # incomplete ZIP; extraction starts only after the whole original hash.
         with urllib.request.urlopen(urllib.request.Request(location),timeout=120) as src,archive.open("wb") as dst:
             if src.status!=200:raise InfrastructureRetry("Complete artifact download returned non-200")
             while True:
                 block=src.read(1024*1024)
                 if not block:break
                 dst.write(block);digest.update(block);size+=len(block)
+        if size<rec["archive_bytes"]:raise IncompleteRead(b"",rec["archive_bytes"]-size)
         if size!=metadata["size_in_bytes"] or size!=rec["archive_bytes"]:
             raise RuntimeError("Complete downloaded ZIP size differs from both actual metadata and receipt")
         if canonical_artifact_digest(digest.hexdigest())!=canonical_artifact_digest(rec["archive_sha256"]):
             raise RuntimeError("The complete downloaded ZIP failed its actual SHA256")
+        return size,digest
+    try:
+        size,digest=read_only_retry("complete-original-artifact-GET-"+str(rec["artifact_id"]),
+                                   read_whole_archive,allow_404=True)
         destination.mkdir(parents=True,exist_ok=True)
         files=[];seen=set();directories=0
         with zipfile.ZipFile(archive) as z:
@@ -144,7 +151,8 @@ def download_complete(rec,bound,destination,receipt_path):
                 "complete_archive_sha256":digest.hexdigest(),
                 "all_members_restored":True,"members":files,
                 "file_count":len(files),"directory_entries":directories,
-                "completed_utc":utc(),"scientific_state_changed":False}
+                "completed_utc":utc(),"scientific_state_changed":False,
+                "actual_read_only_GET_history":list(GET_EVENTS)}
         put(receipt_path,record)
         return record
     finally:

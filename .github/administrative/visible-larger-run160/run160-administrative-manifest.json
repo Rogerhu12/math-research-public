@@ -1,9 +1,9 @@
 {
-  "schema": "run160-complete-inactive-administrative-delivery-v1",
-  "status": "PREPARED_REVIEWABLE_NOT_EXECUTED",
+  "schema": "run160-complete-independent-A2-administrative-delivery-v1",
+  "status": "PREPARED_A2_ORIGINAL_UNIT2_PARENT_CONTINUATION_NOT_EXECUTED",
   "run_number": 160,
-  "scope": "Independent public administration of the unchanged six Run158 posterior-certificate scientific files. Original Run158 and Run159 remain untouched.",
-  "actual_scientific_source_commit": null,
+  "scope": "Independent A2 repairs read-only propagation and whole-topic metadata administration; unit3 continues the actual whole unit2 parent with original S/O and budgets unchanged.",
+  "actual_scientific_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
   "actual_administrative_source_commit": null,
   "original_run158_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
   "original_run158_root_run": 46588052099,
@@ -59,25 +59,22 @@
   ],
   "files": [
     {
-      "name": "census",
       "path": ".github/administrative/visible-larger-run160/run160_topic_metadata_census.py",
-      "bytes": 10582,
-      "git_blob": "253647dc5574c3fa7aafd1d86edf8929437f9197",
-      "sha256": "9cb182291325c32a92c168d243de29b47712b90fe2a7d2c8bb57f44ab2668772"
+      "bytes": 12043,
+      "git_blob": "a1f86cc0d996ef7f9594eb0233ecbf5a09a57d55",
+      "sha256": "d2e83b0f21b7037d0c960e5fb6f7fd2dc0e8b70526d785e63b4f8f5dc37ae4c1"
     },
     {
-      "name": "admin",
       "path": ".github/administrative/visible-larger-run160/run160_admin.py",
-      "bytes": 19377,
-      "git_blob": "249ec1cc3d6f5e5a8066c0fbf737add2d93450fb",
-      "sha256": "aa845e483d0ed67c97ce0b23b115b299bd8303cda21d859c0842d90234ff6ae4"
+      "bytes": 21636,
+      "git_blob": "93a95036a8a02b9c63caa6821492bf0237c60c8e",
+      "sha256": "101bc22bc8566bb22b789cce81a086b8233ded409df032a113bebfe994120d5a"
     },
     {
-      "name": "artifacts",
       "path": ".github/administrative/visible-larger-run160/run160_artifacts.py",
-      "bytes": 17113,
-      "git_blob": "13a1537c449aa73eefcacdc1e943fec1ed2b4dad",
-      "sha256": "65402db8235feeeb377f7531665df78ea65d0911391e210df5de238f6d9705ee"
+      "bytes": 17705,
+      "git_blob": "31a1088bc59df53b2fe104eb537b083b2a41b140",
+      "sha256": "6a4f8d86c97c1e148acbcbed8ffb2046eef87343769d83b59281294ad8e62f9d"
     },
     {
       "name": "executor",
@@ -87,18 +84,16 @@
       "sha256": "8b6f43b7b02a60b5de503476a1ec5f5011621c2b212d72a1f50633b33456bfe8"
     },
     {
-      "name": "after",
       "path": ".github/administrative/visible-larger-run160/run160_after_upload.py",
-      "bytes": 16531,
-      "git_blob": "6f6efecbbcc8d4bc381350e6b17a8445f3a22455",
-      "sha256": "fa3d48e7cfdf3d0dc9b7e7395a8227edf8447fa513c926c2c4a7fcc3c016d58c"
+      "bytes": 17023,
+      "git_blob": "a32b9d06bdd5957d38db83dba2098e903012bf04",
+      "sha256": "5adea65aaea1ae51851691a6fbcca687d58ea757259acf32dfc121a2e8f86318"
     },
     {
-      "name": "config",
       "path": ".github/administrative/visible-larger-run160/run160-admin-config.json",
-      "bytes": 6616,
-      "git_blob": "c28750b6d6154cca41530391800637da52c42c8d",
-      "sha256": "84d55bf928ecdb6f563254770afdc624e1ad98ac9b824f03b4786aeebc7202eb"
+      "bytes": 7850,
+      "git_blob": "1f39b5a4c1a2b605b8740287bf260b2238c135d8",
+      "sha256": "4bd0a932cb0e3b3e0c14eb9fbc4613edb675acedbcb06d7c128eced5754aaa40"
     },
     {
       "name": "inactive",
@@ -115,21 +110,52 @@
       "sha256": "b1170de00756019b0324a3151d5daea36acdb6ade25f039b60e86e20657ba8d2"
     },
     {
-      "name": "protocol",
       "path": ".github/administrative/visible-larger-run160/run160-administration.md",
-      "bytes": 20429,
-      "git_blob": "950f620575dfb19183f19323e9200234ac217517",
-      "sha256": "c02ebb777f2bdc1c0cbaf02d46223cd781e3492a8098b2b3197e74981404841c"
+      "bytes": 31323,
+      "git_blob": "e010c36e537ea0807f6292e53eeec6796397295b",
+      "sha256": "27c01d6092422f0f6cb1fb9b21aa85d06bc38597d1331bd37b17e5cec1dcb0e0"
     }
   ],
-  "administrative_payload_bytes": 124093,
+  "administrative_payload_bytes": 141025,
   "executor_entry": ".github/administrative/visible-larger-run160/run160_executor.py",
   "workflow": ".github/workflows/visible-larger-run160-continuous-certificate.yml",
-  "control_ref": "visible-larger-run160-control",
+  "control_ref": "visible-larger-run160-control-a2",
   "inactive_launch_template": ".github/administrative/visible-larger-run160/run160-launch-INACTIVE.json",
   "scientific_unit": "One invocation of the unchanged original driver, maximum 256 complete box evaluations; actual full raw artifact upload precedes each successor.",
   "source_validation": "Actual scientific S, administrative/workflow A and original O HEADs plus all twelve complete original/posterior input bytes.",
   "publication": "Ordinary partial clone/pull/rebase/push; every actual pull immediately checks both READMEs. All other HANDOFF markers are preserved.",
   "actual_review": "Static text reading only; no scientific execution, import, AST check, numerical preflight or budget reduction.",
-  "completion_claim": false
+  "completion_claim": false,
+  "original_A1_control_ref_preserved": "visible-larger-run160-control",
+  "original_A1_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "recovery_bootstrap_code_files": [
+    {
+      "path": ".github/administrative/visible-larger-run160/run160_unit3_recovery.py",
+      "bytes": 46917,
+      "git_blob": "3a75b25e0717c94c8c095954b7d0f70268706589",
+      "sha256": "03f7351453be43c7d70b15d1b993876a674fb71860e9c736545abe6f64482bda"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run160-unit3-recovery.yml",
+      "bytes": 3812,
+      "git_blob": "7a448e7522f763062ff003e827415c71a5b1de72",
+      "sha256": "e646cf44cd4353cd000504c04039c5aa74ab55696ea5fe75b367aa3eb394ffd3"
+    }
+  ],
+  "recovery_bootstrap_code_bytes": 50729,
+  "recovery_request_path": ".github/administrative/visible-larger-run160/run160-unit3-recovery-request.json",
+  "recovery_request_binding": "The separate INACTIVE request pins this complete manifest and the complete launcher source. Its whole identity is in the final independent delivery; it is excluded from this manifest's own hash cycle.",
+  "recovery_scope": "Original root 46608349857 / unit2 run46631625352 / raw15484443081 / receipt15484502877. Old A1 stays the true parent owner. Unit3 at new A2 is dispatched once from the actual full current ledger; completed unit2 is never replayed.",
+  "original_A1_manifest": {
+    "path": ".github/administrative/visible-larger-run160/run160-administrative-manifest.json",
+    "bytes": 6429,
+    "git_blob_sha": "5324bd868edae68dd5496d2e145ee9d54f743657",
+    "sha256": "0a875fc666f2751fe314ccfe177717b2c1cfb403bb3e134833dfff30e0e6be0f"
+  },
+  "unchanged_scientific_execution": {
+    "executor_git_blob": "7c150ed746bb6bdd605b4a85d5106bdee65ad405",
+    "workflow_git_blob": "6487899a94a21b186b23e6fab2b3cfd5e627d473",
+    "unit_box_budget": 256,
+    "source_inputs_byte_identical": true
+  }
 }

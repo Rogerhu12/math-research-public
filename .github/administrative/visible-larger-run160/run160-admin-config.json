@@ -1,7 +1,7 @@
 {
   "schema": "run160-reviewed-independent-administration-v1",
   "session_name": "Astra-larger-Run160-20261201",
-  "dedicated_control_ref": "visible-larger-run160-control",
+  "dedicated_control_ref": "visible-larger-run160-control-a2",
   "workflow_file": ".github/workflows/visible-larger-run160-continuous-certificate.yml",
   "approved_readmes": {
     "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
@@ -114,5 +114,19 @@
     "current": "7995ed481ede27c17bd5bc67b80604612403a328",
     "scope": "Only new rule17: environmental interruptions require backoff/retry and concurrent continued research; preserve full inputs and record interruptions/recovery in HANDOFF. Scientific source and budget remain unchanged.",
     "difference_read_before_utc": "2026-12-01 04:58:44 UTC"
+  },
+  "administrative_revision": {
+    "schema": "run160-independent-A2-after-complete-unit2-v1",
+    "unchanged_scientific_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "original_parent_administrative_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "original_control_ref_preserved": "visible-larger-run160-control",
+    "new_control_ref": "visible-larger-run160-control-a2",
+    "old_unit2_run": 46631625352,
+    "old_unit2_job": 142587391538,
+    "new_unit3_is_only_an_actual_full_parent_continuation": true,
+    "read_only_retry": "GET: 2, 4, 8, 16, 32, 60 seconds; complete archive restarts from its same actual identity. POST is never automatically retried.",
+    "whole_topic_census": "Read the exact topic root nonrecursively, then complete immutable child subtrees; truncated or failed recursive bodies contribute zero and fall back to complete directory walks.",
+    "science_executor_and_workflow_byte_unchanged": true,
+    "actual_failure_scope": "The actual scientific process returned zero and its real unit2 raw exists. Binding step failed and POST step was skipped. The exact exception is read from the immutable small failure receipt by the public recovery; HTTP404 is not predeclared."
   }
 }
