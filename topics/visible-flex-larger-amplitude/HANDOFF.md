@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T14:23:29.391084+00:00在本机临时partial sparse clone真实git pull --rebase至b492c710e905c023e36ccf2afd26cf055f4ab1e5；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T14:24:47.075049+00:00在本机临时partial sparse clone真实git pull --rebase至ce522799c9b9f58ac9b9ea1c1310de3e89204166；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。
 
@@ -59,3 +59,5 @@ root于2026-12-01T14:23:29.391084+00:00在本机临时partial sparse clone真实
 - **R1276。** 完整fold正则radius pencil与两world periods；非刚smooth核的半径至多可数、strict crossing，真实非刚C²-time branch有严格负体积二阶及定量界。未给实际非刚核/branch，角能量逆的真packet障碍同时保留。 [完整证明](results/R1276-the-physical-radius-pencil-on-the-whole-helix-tube-and-its-strict-second-order-volume-witness.md)。
 
 - **R1277。** 原指定另一标对终距≥3.205、初真材路<2.92，ppm仍须每端改>.142。新ε=.01/ρ=.30闭tube电影全域rank-one正度量余量，真reach>.268、δmat>.730、δE>.430；尚须有曲率预算地补回纵长。[证明](results/R1277-an-original-marked-short-route-obstruction-and-a-thick-closed-replacement-with-rank-one-length-reserve.md)。
+
+- **ACTUAL211。** 210五真提交/本机零重复、160唯一unit3及159/163完整新producer身份见[实际记录](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)；大原件继续原样保存，未称新科学返回或达标。

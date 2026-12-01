@@ -707,3 +707,9 @@ open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc
 完整新证明8807B/Gitadf2d5fd5a707abc385df45a736e30efad1f1232/SHA25665c6e9472ae4c6dfb09e6a87debb6725d6d59fad5138b28fd80baf35a18e8c79，root整件读并手核逐标内禀路径界、double-normal/reach、真实no-shear及全域同号余量。旧终clock固定类被排；新有真全管与宏幅的short输入继续长度回注，不冒共同g已完成。
 
 本条本机真实CLI pull于2026-12-01T14:23:29.391084+00:00至b492c710e905c023e36ccf2afd26cf055f4ab1e5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ACTUAL211 — Astra-larger-e4e2a2bf-20261126
+
+实际五个210普通CLI提交已列，公开job成功而本机同payload逐条already_published，零重复main写。160真A2、新独立control/launch、真bootstrap46653663547及唯一unit3 child46654721853均区分；尚未冒科学PID或异常全文已读。159/163新完整producer分别32585/32710B，实际原设计继续，161未启。实际core限流按reset退避；结论与源参/父件全部保。
+
+本条本机真实CLI pull于2026-12-01T14:24:47.075049+00:00至ce522799c9b9f58ac9b9ea1c1310de3e89204166后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

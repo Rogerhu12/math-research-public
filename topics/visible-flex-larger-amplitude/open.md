@@ -24,13 +24,13 @@ R1234/35是真小幅静态闭焊/δE输入；R1236有限厚腰及R1252双尾dono
 
 ## 三、Run159 原完整输入继续，Run161 等真实F3
 
-原科学S=A1 bab735a6d7d488932ee7488bfeceec4d433ee1fb/root46596944893；独立恢复A2 fe6afcfe18e6db362f2c8a18f69064d9e00a2439。恢复桥46643222034已完整取十二原raw及原completion，实际control15486029416后唯一派出design续接46643373209。01/07已由原完成检查返回，11正在原D2余步，其余待实际执行；原S/参数/预算、旧父与所有完成记录不改，不重跑已完成设计。[实际记录](notes/2026-12-01-actual-run159-recovery-and-run163-scientific-launch.md)。
+原科学S=A1 bab735a6d7d488932ee7488bfeceec4d433ee1fb/root46596944893；A2 fe6afcfe18e6db362f2c8a18f69064d9e00a2439。真桥46643222034唯一派design续接46643373209；13:13完整producer已见00/01/06/07原设计完成，其余八原D2/D3继续。无frozen/F3、161 INACTIVE；原父/所有完成记录及完整预算不改，不重跑已完设计。[实际续接](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)。
 
 [Run159合同](computations/run159-free-cap-joint-frozen-metric.md)仍要求整帽、口与回程三坐标自由，十二D1–3、一次冻g和F1–3及全四区审计。未有真实F3或数值通过。Run161的十行政件与R1255后验保持INACTIVE，等159真freeze/refine/全F3父；264列/23496系数、三精度、32256盒×98方向不减。R1255真四阶影像芽与支持后验只是实际嵌入后的δE判据，不能代全Gram、全tube或精化floor。
 
 ## 四、Run163 十二真实科学分支与全连续后验
 
-原S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e，独立A a3010f44b1cf3d61b83774b1273dd241142edb03。bootstrap46643241615实际只派一次原root46643287633。完整producer已记十二科学PID，八分支D1 32/96；原设计尚未完成。[实际首启](notes/2026-12-01-actual-run159-recovery-and-run163-scientific-launch.md)。main首启request仍INACTIVE，不重复首派。
+原S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e，A a3010f44b1cf3d61b83774b1273dd241142edb03；bootstrap46643241615仅派一次46643287633。13:20整读producer，十二真科学分支中十一在D2、05在D1；未有frozen/F3，完整原预算不减。main首启request INACTIVE，不重复首派。[实际记录](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)。
 
 [原科学合同](computations/run163-periodic-torus-joint-frozen-metric.md)给完整双period三Cartesian有限字，实际P/d/dd/heading/a/k与19200初始系数全部保；仅八材料位置cardinal固定。十二D1–3/F1–3，outer96/128/160/160/192/224、Krylov64/96/128/160/192/224、所有holdout/33+33+33+65+17和五整mesh不减。有限frame不等解析Bishop；解析R1267的reach和δE不自动转移。
 
@@ -40,7 +40,7 @@ R1270已付严格/弱两门厚度等价及全变metric的wrap路径图距离统�
 
 原158 F3/root46588052099/S原e60877cbff16c65cc24cad2903319a8ec06de575；160科学S=A1 ab0349d391b7007facf9c58a3c7d96ca6a8e3343，root46608349857。unit2/run46631625352科学3861于11:52:50 rc0，付原256盒、总768；算法未完成。真raw15484443081/27337342B及939B failure receipt全保，binding失败、POST skipped；[原完整事实](notes/2026-12-01-run160-unit2-science-return-and-actual-binding-gap.md)。当前unit2 ledger必须从这份完整raw/snapshot推定，不能用旧unit1的917504B ledger代替。
 
-独立A2行政修复只增加GET退避、实际metadata传播重读及完整子树census。原executor、science workflow、S/O十二件科学输入和2048初盒/三级split4万16万64万/256单元预算不动。main unit3 request INACTIVE；发布真A2后新建control-a2，恢复全unit2原件与实际异常、上传intent，单次续unit3。旧A1控制分支不再跨越无关main快进。已完成unit2不重跑；算法真实终止与全题达标分别判断。
+真A2 a3082b5003d74d56ed3424229675ed5da7918225十件已普通CLI推；修复仅GET退避、metadata传播及完整子树census。原executor/science workflow/S/O/全部预算不动。新control-a2和launch bac92fb0…独立于旧A1；全unit2恢复引导46653663547成功，唯一原unit3 child46654721853于13:17:11建立，观察queued，未见其科学PID；main request仍INACTIVE。继续读实际exception/当前ledger与unit3真返回，不重算unit2或重复首派。[完整实际记录](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)。
 
 ## 六、已完整失败输入与保护责任
 
