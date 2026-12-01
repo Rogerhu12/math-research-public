@@ -141,7 +141,7 @@ B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-mat
 
 H40实际双环比较在已测的两极窗口/三细化层均未给反转；固定f2ee保持未解，不把有限无反例当存在性。记录见[双环真实返回](results/R935-no-reversal-in-the-two-tested-material-annuli-of-the-rounded-profile.md)。
 
-同强初g的新等面积几何源已真实93步：相同真实两标幅足，独λmin.027219/κτ2.28222/球1.56394失败，后继必须恢复各向长度和面积，并容许别处直径扩大，不能把原母的逐标K/面积授修后场。见[93真返](notes/2026-11-30-r938-ninety-three-physical-changes-of-the-compressed-strong-reference-sphere.md)。
+同强初g的新等面积几何源已真实93步：相同真实两标幅足，独λmin.027219/κτ2.28222/球1.56394失败，全A/reach已严证达标每相整像D>.46；有限样本.396不等全径上界。后继必须恢复各向长度和面积，并容许别处直径扩大，不能把原母的逐标K/面积授修后场。见[93真返](notes/2026-11-30-r938-ninety-three-physical-changes-of-the-compressed-strong-reference-sphere.md)。
 
 [9π/8恒长整母](results/R938-a-supersemicircular-generator-with-two-mobile-caps-and-a-full-normal-tube.md)新证端帽法锥与整个生成弧reach，给同原强初g的全厚/两幅/总面积几何输入；裸母负K不同，不能冒同g。真93后的全XYZ/全3×3段与八极路继续恢复主伸长，首相保持同一binary位置，有限原函数另测。
 
