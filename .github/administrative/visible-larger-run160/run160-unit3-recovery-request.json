@@ -1,9 +1,9 @@
 {
   "schema": "run160-independent-A2-original-unit3-recovery-request-v1",
-  "authorize": "INACTIVE",
+  "authorize": "CONTINUE_ORIGINAL_RUN160_FROM_COMPLETE_UNIT2",
   "launcher_source_sha256": "03f7351453be43c7d70b15d1b993876a674fb71860e9c736545abe6f64482bda",
   "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
-  "admin_source_commit": null,
+  "admin_source_commit": "a3082b5003d74d56ed3424229675ed5da7918225",
   "parent_admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
   "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
   "original_root_run": 46588052099,
