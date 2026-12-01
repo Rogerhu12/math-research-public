@@ -153,3 +153,5 @@
 已证明：两三次独立选择下，真双active范数簇B_N的整个通常Sha[p∞]=A⊕A∨≅k¹⁰，其中A=k[[x,y]]/(Q,(x,y)³)长5；补充H₂=A∨，不擅自识别物理点轨。 [完整证明](results/R1084-the-complete-usual-group-for-the-two-active-neutral-directions.md)。
 
 已证明：原完整Heegner系数的双差在充分预留的有限深度给真Bst点z；其完整整轨Λz在真实M_Bst中余商k⁵，index p⁵。证明使用共同J+1→J真图，不把逐character单位当作Λ内单位。 [完整证明](results/R1084-exact-index-of-the-physical-heegner-orbit-in-the-two-direction-point-lattice.md)。
+
+已证明：全原tame数的D范数/共轭比恰为±w_p^a w₂^((a+b)/9)，仅2/p支持；同一q保原affine及本原分母且令ell(w₂)=0,ell(w_p)=1，原完整加权除子读数=2d₀u_p·S e₊D*。 [完整证明](results/R1082-two-split-prime-units-and-one-residue-map-for-the-original-tame-symbols.md)。
