@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原CM Bockstein的全SS留数与有限物理cusp行**：[R1651](results/R1651-original-CM-Bockstein-full-SS-residues-and-finite-physical-cusp-row.md)把R1642第一行的同一actual Bockstein全域化为−K◇(C★+pD★)：D★含全部SS的a₋₁W+a₋₂W′，C★是原Θ_phys前m+2/m+3槽的有限cusp行。三个CM的和恰付z³分歧三，q₆与1/b未分歧，无额外除六。共同根直接在原I内使完整C★可除p，再与实际高度二/top/上尾同列(19–20)；不逐槽除p，也未证明该行在真实𝓜的导数商非零。
+
 - **整个原整除p Hecke块的同构与全Hermite逆**：[R1650](results/R1650-original-integral-divided-Hecke-isomorphism-and-Hermite-inverse.md)证明原整个权p+3块的T_p/p为两个秩k整格间的同构，原母是D=P一列。全部D的靶修正唯一潜在Cartier槽由全残数定理消去；同一Wronskian另给明确原函数。实际输出S(D)=rem_A(gw_D(B^p)/B)，全Hermite逆(5)保内根双数据与B=1值；对原全偏置恰S⁻¹D(r)=−9𝓛N_r。P2仍为完整(7)，同构不推出指定失配，也不除母Gram。
 
 - **原秩一Mordell行、整Frobenius与同B交叉余数**：[R1649](results/R1649-rank-one-Mordell-generator-and-cross-residues-at-the-actual-negative-primes.md)在s4、h₀非单位且B₄≠0的原支，由好超奇CM逆定理得同一E有理/解析秩一且Sha[p∞]=0。唯一全局λ把普通类写成λδW；原所有负位的整Frobenius平方为−ℓ，故实际余数读作−λ[(ℓ+1)/p]W̄，回有理线除二。c=0给同B的交叉幂剩余式(4)，保有向Artin均匀元。三系数塔的精确full H¹深度与另两普通Selmer入口均已付；所有B倍点同时零及非CM Sha支仍保留。

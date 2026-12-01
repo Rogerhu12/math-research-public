@@ -75,6 +75,8 @@ R1607/09–12原good窗唯一线、低Up核N_w、完整坏槽/∞六维壳、母
 
 ### O4：实际两投影、全共链及整格
 
+[R1651](results/R1651-original-CM-Bockstein-full-SS-residues-and-finite-physical-cusp-row.md)把R1642第一行的同一actual Bockstein全域化为−K◇(C★+pD★)：D★含全部SS的a₋₁W+a₋₂W′，C★是原Θ_phys前m+2/m+3槽的有限cusp行。三个CM的和恰付z³分歧三，q₆与1/b未分歧，无额外除六。共同根直接在原I内使完整C★可除p，再与实际高度二/top/上尾同列(19–20)；不逐槽除p，也未证明该行在真实𝓜的导数商非零。
+
 [R1642](results/R1642-original-next-p-CM-residue-binomial-Bockstein-and-height-two-source.md)将原完整下一p障碍合成同CM的有限二项式residue(17)：实际critical仅形式ordinary延伸的1/4，top的5/2核恰补边；原上尾J完整保留。共同参考常数/源首p位只在原导数商删除，同CM高共振经R₀=0消去。实际display把非恒定修正接到全局v₂/h^(p+1)，给(25)具体必要条件，保θ^(−p−1)及whole ordinary首p正则项。未证Ob非零，未以AS母类非零代之。
 
 [R1636](results/R1636-original-all-low-next-p-Abel-coefficients-and-saturated-Hensel-obstruction.md)全部低next-p列共享同一实际CM参考导数Z_CM；(18)用原ordinary分子𝔅_N、完整full-Weil γ和真实高Γ读取，保首p regular与全图拼接。实际源w=β_src(δ/ε)³ modp²，β首p位只沿−p b_src w F̄′，在原导数商才可删除。结合R1423/HP中高列得同一I/pI完整Ob式(25)，低列总和先在I内除p，保加法carry/inactive。尚未证明指定Ob非零或原E_M末行非包含。
