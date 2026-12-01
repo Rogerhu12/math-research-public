@@ -196,3 +196,5 @@
 - [R938：强球面再真36](notes/2026-12-01-r938-thirty-six-spatial-changes-with-free-rigid-registration-witnesses.md)：自由见证覆盖双手性有限门，完整同g/reach仍开。
 
 - [哪个二阶场能改变二重角模的三阶障碍](results/R935-which-second-order-fields-can-change-the-twofold-cubic-obstruction.md)：二阶差的角模与刚体stress消去，静态新轮廓及真实固定度量续算见H58八件。
+
+- [唯一二重角模校准与全四次球的二阶弯曲](results/R935-a-unique-twofold-calibration-and-a-second-order-bending-of-the-whole-quartic.md)：唯一横截性、严格m4谱隙条件和全极重建；连续根的有理实际证书另由H59返回。
