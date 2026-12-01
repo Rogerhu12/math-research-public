@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H72严格兼容q*与双相](results/R935-a-compatible-elliptic-threefold-cubic-on-the-thick-middle.md) 46608818879/142508438989/15467462605，83336945513ns。真b3、σ21/25已严证C0<0<C1/8，唯一正q*有向夹区保全文；两独立三阶work均0、middle嵌入且reach/D>.1。8高频道Wronskian此次全未定，四阶光滑存在仍条件。独立空间job仍用原c673二进制g，承H71真实0/6后先重配3/4再5并做aligned/quarter两首相；数值场及宏族不混入此真q*结论。
+[H72真q*](results/R935-a-compatible-elliptic-threefold-cubic-on-the-thick-middle.md) 46608818879参数83336945513ns/15467462605，C0<0<C1/8、σ21/25，唯一q*及middle厚>.1；高8频仍未定。[空间真3/9/5](results/R935-two-polar-fourth-order-errors-and-the-measured-fifth-order-works.md) 同run另一job/489872231585ns/15467513370，仍g c673；双相独网四阶3.09e−7/3.00e−7，五阶.611/.621、平行work−5.927/−6.021仅数值。三真族η.203/.300/.203、严材.183/.204/.184、κτ>1，仍未成；沿三阶兼容选新σ，同时恢复三完整末态。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) m2 46596762293/15463080746，原2470737453ns/新700754866016ns；角负真3形2纬，η.271226/严格材.287745/wholeD1.979413、κτ1.06402/球−.254754。非线性±各0形1纬，η.125425/.154094、严格材.207024/.209402；G纯场近机器但E/F未过。m3旧1形2纬及261545299265ns仍独立，直接收完整各态。
 
