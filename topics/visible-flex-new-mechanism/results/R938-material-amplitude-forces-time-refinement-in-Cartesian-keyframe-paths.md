@@ -1,0 +1,58 @@
+# The number of Cartesian time intervals required by a large material motion
+
+Let $(M,g)$ be a compact connected material manifold. Suppose a continuous family of embeddings traverses $N$ intervals on which the full position of every material point is affine in a common scalar parameter ranging from zero to one. Each node admits any spatial field and any rigid pose. The clock on an interval can be nonlinear, including the quintic clock with two stationary time derivatives at both ends. There are two conclusions. The material displacement gives a lower bound on $N$ independent of the spatial basis. For a particular edge, the entire lower metric test admits an exact comparison over all choices of relative rigid pose.
+
+## A bound that persists when all keyframes move
+
+Write $X_i$ for successive positions in a single world frame. For one edge let $a=dX_i(v)$, $b=dX_{i+1}(v)$, with $|v|_g=1$. The [Cartesian time-cell identity](../scripts/r938_all_fraction_metric_minors_and_ordered_short_chords_of_the_moving_keyframes.py) gives
+$$
+ |a-b|^2=2|a|^2+2|b|^2-4|(a+b)/2|^2 .
+$$
+If both nodes and the material midpoint in affine fraction obey $(1-\eta)g\preceq dX^\top dX\preceq(1+\eta)g$, then $\|dX_{i+1}-dX_i\|_{g\to\mathbb R^3}\le\sqrt{8\eta}$ everywhere. A partial edge costs at most its traversed fraction of this bound. Thus, for any time, $H=X_t-X_0$ is $N\sqrt{8\eta}$-Lipschitz in material distance. Fix a material point $o$, use $H(o)$ as the comparison translation, and then take the infimum over $o$. The full registered quantity in the [problem definition](../../visible-flexible-closed-surface/README.md) satisfies
+$$
+ \delta_{\rm mat}\ \le\ N\sqrt{8\eta}\,\operatorname{rad}_g M,\qquad
+ \operatorname{rad}_g M=\inf_{o\in M}\sup_{p\in M}d_g(o,p).
+$$
+The comparison already permits every admissible proper or improper overall motion. The proof uses one permissible translation in the actual world frame. It applies even if some or all nodes have independently changed their poses during optimization.
+
+One may replace the radius by $\min(\operatorname{rad}_g M,\sqrt{3/8}\operatorname{diam}_g M)$. Indeed the smallest three-dimensional enclosing ball of the values of $H$ has at most four supporting points with nonnegative weights of sum one and weighted mean equal to its center, as in the [material minimax proof](R938-registered-material-amplitude-from-rotation-cells-with-independent-active-labels.md). Its squared radius is half the weighted double sum of the squared separations. Omitting the diagonal gives the factor $(1-\sum w_i^2)/2\le3/8$. For an individual pair of labels the corresponding endpoint chord change is at most $N\sqrt{8\eta}\,d_g(p,q)$. For a nonuniform edge budget use $\sqrt{2u_i+2u_{i+1}-4l_i}$ on edge $i$, where the $u$'s bound the squared stretches at its ends from above and $l_i$ bounds the squared stretch at its midpoint from below. The sum of these square roots replaces $N\sqrt{8\eta}$.
+
+In particular, a fixed positive material amplitude and a fixed intrinsic radius force $N$ to grow at least as $\eta^{-1/2}$ in this time representation. Merely splitting the same affine edge preserves its original midpoint error. Time-dependent overall rigid motions may be removed before applying the estimate if the remaining position field is piecewise affine and has the same metric. A genuinely curved path through the space of position fields requires a separate time estimate.
+
+## Bounds on two specified reference spheres
+
+For the analytic strong strip, take $o$ on the central latitude $s=0$. The [complete side and end-arc estimates](R938-free-closed-geodesic-latitudes-separate-the-two-mobile-strong-tips.md) give $g=M^2ds^2+dp^2$, $M<1.015$, $|s|\le .39$ and transverse perimeter $P<2\pi(.118)$. The straight segment in the unwrapped $(s,p)$ chart, using the shorter transverse arc, has length at most $\sqrt{(.39\cdot1.015)^2+(.118\pi)^2}$. Every material cap point lies on one of the quarter arcs from that rim, each of length at most $\pi(.105+\sqrt2\,2^{-30})/2$. The radial charts and the straight top and bottom sections in the cited proof cover the limiting axial tip as well. Using $\pi<22/7$ gives $\operatorname{rad}_g M<.71$. The original analytic initial diameter exceeds $.988$. For example, with $\eta=2\cdot10^{-6}$, any such forward Cartesian family achieving the stated $0.3D_0$ needs at least 105 time intervals, since $104(.004)(.71)<.3(.988)$. The estimate does not restrict the existing nonlinear coherent time path to these intervals. For a reversed family the actual initial diameter or an actual lower bound on its material displacement must be used afresh.
+
+For the analytic circular helical reference in the [helical source](../scripts/r938_a_circular_helical_tube_and_the_shared_area_and_curvature_density.py), put $L=.78$, $R=.105$, $\theta'(u)\in[0,1/.212]$ and $n_0=12/5$. On the side write the material angle as $\phi$ and unwrap $p=\phi+n_0\theta(u)$. The reference metric is
+$$
+ (1+R\theta'(u)\sin\phi)^2\,du^2+R^2\,dp^2 .
+$$
+Start at any fixed central material point. To any point of either rim or side use the straight line in $(u,p)$ with $|\Delta p|\le\pi$. Its length is at most $\sqrt{(.39(1+.105/.212))^2+(.105\pi)^2}$. On each cap the frame is constant, the centerline is straight and the radial meridian has length at most $\pi(.105+\sqrt2\,2^{-30})/2$. This follows by reflecting its quadrant into a convex oval between the material disks of radii $R$ and $R+\sqrt2\sigma$ and using convex perimeter monotonicity. Taking $\pi<22/7$ gives $\operatorname{rad}_g M<.84$. Projection onto the fixed screw axis sends the two opposite axial tips to points separated by at least $(.78+2\cdot .105)(12/13)>.91$. Thus $D_0>.91$. Under the same relative-operator tolerance $2\cdot10^{-6}$ at least 82 Cartesian intervals are necessary, because $81(.004)(.84)<.3(.91)$.
+
+These two counts use the stated reference metrics. For a second fixed metric with length elements at most $1+\epsilon$ times the first, multiply the intrinsic radius bound by $1+\epsilon$ and use its own initial position diameter. The analytic side estimate alone does not certify derivatives of a stored numerical position primitive. When relative component errors are given in a $g$-orthonormal frame, three component bounds $\eta_c$ imply the operator bound $2\eta_c$. For nonorthogonal coordinate components the actual relative operator or a frame-conditioned conversion is needed.
+
+## The exact full-edge test for all relative rotations
+
+Consider a tangent vector $v$ at any material point and write $L_v$ for the required squared length. Let $a,b$ be its two actual physical tangent vectors before changing the relative pose. For a proper rotation $Q$, the lower metric requirement at every affine fraction $s\in[0,1]$ is equivalent to
+$$
+ A=|a|^2-L_v\ge0,\qquad B=|b|^2-L_v\ge0,\qquad
+ a\cdot Qb\ \ge\ L_v-\sqrt{AB}.
+$$
+Indeed the squared length minus $L_v$ is $(1-s)^2 A+2s(1-s)(a\cdot Qb-L_v)+s^2B$. Its nonnegativity on $[0,1]$ is nonnegativity of the homogeneous quadratic on the positive quadrant. Completing the square in $\sqrt A(1-s)-\sqrt B\,s$ proves sufficiency, and using $s/(1-s)=\sqrt{A/B}$ proves necessity. If one endpoint excess is zero, take the corresponding one-sided limit. If both vanish, the cross coefficient must be nonnegative. The upper metric bound throughout the same edge follows from convexity of the squared norm once it holds at both nodes. All lower tests for all material labels and tangent directions are therefore ordinary linear inequalities on the entries of a *single* proper rotation for this edge.
+
+For finite positive weights $w_\alpha$, let $C=\sum_\alpha w_\alpha a_\alpha b_\alpha^\top$. A necessary condition for one rotation to pass the selected rows is
+$$
+ \max_{Q\in SO(3)}\operatorname{tr}(Q^\top C)\ \ge\
+ \sum_\alpha w_\alpha\bigl(L_\alpha-\sqrt{A_\alpha B_\alpha}\bigr).
+$$
+The maximum is $\sigma_1(C)+\sigma_2(C)+\operatorname{sign}(\det C)\sigma_3(C)$ with descending singular values. This is valid at rank deficiency since the last singular value then vanishes. A strict reversed inequality certified outwards excludes every allowed relative pose for that edge. A proper polar alignment of the same endpoint data minimizes the weighted trace loss exactly. A fixed family of weights gives one necessary bound. For strict failure at every $Q$, continuity and compactness of $SO(3)$ give a finite cover by rotation neighborhoods each with a violating row; the [rigid-rotation cell test](R938-registered-material-amplitude-from-rotation-cells-with-independent-active-labels.md) can be reused with this row. Restricting to a finite set of material rows proves feasibility only for that set, unless further material-domain bounds are provided.
+
+For an open chain, choose each relative $Q_i$ separately and compose them recursively to obtain actual node poses. Choose a single translation for each node, for example to align a common material point, then use these full posed positions and their spatial derivatives in every new Cartesian segment. Every node retains its shape, metric and registered displacement from the initial node. The intermediate set, its two endpoint comparisons when one time is interior, and all curvature and ordered normal balls must be evaluated on the resulting physical family. When an edge has no admissible alignment, an additional genuinely independent spatial frame or a nonlinear position path can change the obstruction.
+
+## A limitation of a shared quadratic time denominator
+
+Suppose that on one open time interval the Cartesian position is $F_t(p)=P_p(t)/d(t)$ on a connected closed oriented material surface. Here $d$ is a single real polynomial of degree at most two, nonzero on the interval, and the vector numerator is a polynomial of any fixed finite degree with $C^2$ spatial coefficients. If the family consists of exact isometric immersions of one positive metric, the images on this interval differ by proper rigid motions.
+
+For a fixed point and tangent $v$, the rational identity $|(d_pP)(v)|^2=g_p(v,v)d(t)^2$ extends as a polynomial identity to the entire real line. At every real zero of $d$, the vanishing order on the left is twice the least component vanishing order, since real leading squares cannot cancel. Thus the differential of each polar coefficient in the real-pole partial fraction decomposition is zero. These pole terms are spatially constant. Boundedness of the spatial derivative at real infinity likewise eliminates the spatial differential of every nonconstant polynomial quotient coefficient. All discarded terms are common translations. With no nonreal poles the remaining field is stationary up to these translations.
+
+In the remaining case, after a real affine time change the denominator is $1+u^2$. The surviving proper fractions are multiples of $1/(1+u^2)$ and $u/(1+u^2)$. With $\theta=2\arctan u$, their span together with constants is exactly $\operatorname{span}(1,\cos\theta,\sin\theta)$. The [closed one-temporal-harmonic rigidity theorem](R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md) now gives the assertion. Its hypotheses hold on an open subarc because the metric equality for this trigonometric expression extends to the whole circle and the common metric is positive. On a finite chain of such cells with shared endpoints the rigid congruences compose. This statement includes a scalar positive constant-weight rational quadratic Bézier time edge, even with a freely chosen complete spatial middle control surface. It makes no assertion for a material-dependent denominator, a general ambient isotopy, or a positive finite metric tolerance.
