@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原p同源j域、首退出整数迹与相反理想类**：[R1729](results/R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)把1724同一首退出读回原a_q：每个好惰性q有c(Fr_Q)=−overline(a_q/(q p^n))·ρ̄(Fr_q)，故n=min v_p(a_q)，达到者密度(p−1)/(2p)，两反射类各(p−1)/(4p)。非CM使所有原p商j不同，定线反射域真为F₀=Q(j(E/C))；p局部零/无Tate支撑时p|h_F₀且p在F₀全驯分歧。对(−q/p)=1，两条norm q原理想在同一原Φ₀商互为相反；在q<p^(2n)/4窗内真实像全零。类群/非p射线读法另需1724的p局部零，纯cocycle与密度不用；未付该窗内理想生成或统一小q界。
+
 - **原四格的实际共同二除与精确二主指数四**：[R1728](results/R1728-original-reverse-flex-halves-and-exact-two-primary-saturation-index.md)原反向Hurwitz格的精确二主饱和商为(Z/2)^2，不要求负质量。六分歧点的共同值给σ:𝓗→O/2=F₄，kerσ=D₄、𝓗⁺=½D₄；原X₆→C₃的V₄盖及恒等六标记H点使二除截面真在原H定义。任意附加étale属一盖上，反迹四除点的deck差仅二挠，故其两倍下降C₆，排全部第三二除方向；完整除点盖皆属≥2，Faltings付有限r。充分大r后原挠恰E₀[2](H)。加1726负质量门后整Smith为(1,1,2,2)；这些半点可约到非零二挠，不能径缩旧形式高度预算。
 
 - **超过负质量阈值时原四格所有奇数层同时饱和**：[R1726](results/R1726-original-negative-mass-threshold-and-all-odd-saturation-of-the-reverse-flex-lattice.md)对原反向四格证明：任意固定δ>0，若μ(N₋)≥(c₋+δ)logB，c₋=2C<1，则独立充分大r,p下整个饱和指数为二幂，所有奇n同时给真实(Z/n)^4 Kummer像。C₆的四维Hom格由精确度数3|v|²和Hurwitz覆盖半径≤1/2证几何全饱和；原X₆→C₃为V₄ étale四盖，迹保所有奇ℓ。固定ℓ的实际除点盖分歧、各分支属≥2，以Faltings排有限r；变化ℓ用同一全Hecke列表。ℓ=i负位因超奇异还原无i挠而得深pm_i/2−1，和i≥r/2矛盾，不漏此位。全负分母适用；阈值未有效化、二主格及质量补集仍保。

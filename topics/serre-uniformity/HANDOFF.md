@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：a4f3cc01a064dd50517c4b43648c47dbaffad482**（2026-12-01 09:44:25 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：8a063eb3aba8f9a4fb1122d3abe9dbc4f1a08d56**（2026-12-01 09:46:49 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 09:42:21至b5fd9d1f4e2300da390cc534092bac8e5467f592，两README相对b473e4ef70324adf4f657fa136323e76468bde1d空差异，完整实际日志已读；run46619150209/job142543986127，[回执](notes/2026-12-01-actions-rule-pull-receipt-0942.md)。13098 blobs/110961205B/无超限MD；距前次36分22秒。下一真实pull≤10:42:21（计划10:20）。
 
@@ -15,9 +15,11 @@
 
 ## O6：全部非CM的实际表示
 
+[R1729](results/R1729-original-isogeny-field-inert-Frobenius-and-opposite-ideal-classes.md)把1724同一首退出读回原a_q：每个好惰性q有c(Fr_Q)=−overline(a_q/(q p^n))·ρ̄(Fr_q)，故n=min v_p(a_q)，达到者密度(p−1)/(2p)，两反射类各(p−1)/(4p)。非CM使所有原p商j不同，定线反射域真为F₀=Q(j(E/C))；p局部零/无Tate支撑时p|h_F₀且p在F₀全驯分歧。对(−q/p)=1，两条norm q原理想在同一原Φ₀商互为相反；在q<p^(2n)/4窗内真实像全零。类群/非p射线读法另需1724的p局部零，纯cocycle与密度不用；未付该窗内理想生成或统一小q界。
+
 [R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
 
-下一直接消费原W类群商及(1724.25)全局单位；不能以固定CM的Selmer零群或小素密度代变化M的消失。actual同源商域与原a_q/p^n读数由global继续，未审先不作结论。
+下一直接消费原W类群商及(1724.25)全局单位；不能以固定CM的Selmer零群或小素密度代变化M的消失。1729已付actual同源商域及原a_q/p^n；global继续同一W商的实际Vélu单位。
 
 ## O1/O4：原whole、全部同余位与整返回
 
@@ -53,4 +55,4 @@ R1663–1671全部未除Robert导数/Pfaffian/严格类群和原S最小辅助数
 
 全部原探针DONE：R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗；run/job/source/outcome pins逐字在open归档链，不重跑。O2/O3所有Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093、h3/h4量词保。O5 R907 artifact404不按摘要重造；O6导子无关小素门仍开。
 
-1724已单推074b35dea0fd9c1c3f9d5f4d8e54859288fc6839；1726已单推7e78679a9f3b59fff1770add4bb8924f5f62e24d；1728此次独审单推，1692–1723、1725已分别推。root独占main，非快进立即按最新父头/规则续推；1680重复撤出。下一真实pull≤10:42:21（计划10:20），原生恢复核763a73cf与stash。O0–O6全OPEN，继续原门，不等阶段回复。
+1724已单推074b35dea0fd9c1c3f9d5f4d8e54859288fc6839；1726已单推7e78679a9f3b59fff1770add4bb8924f5f62e24d；1728已单推b473e4ef70324adf4f657fa136323e76468bde1d；1729此次独审单推，1692–1723、1725已分别推。root独占main，非快进立即按最新父头/规则续推；1680重复撤出。下一真实pull≤10:42:21（计划10:20），原生恢复核763a73cf与stash。O0–O6全OPEN，继续原门，不等阶段回复。
