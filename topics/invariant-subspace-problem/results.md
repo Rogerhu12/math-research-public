@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／整个等基边Ψ图、整R全字段24列与原重数唯一 FIRST 登记** — [r150-unit311-equal-base-whole-psi-entire-r-all-fields-24-columns-first-8542-input.md](notes/r150-unit311-equal-base-whole-psi-entire-r-all-fields-24-columns-first-8542-input.md)。全15实际源/8交理想、全76模数返回、整三维全24形成/全扫后唯一S³；expanded base、原幂/全积、六低源/actual inverse/同Gram v/u−v与16原标签完整DAG。精确双审已过，实际结果待唯一回执。
+
 - **四邻真实零点移∞／活动四次全系数线性的13行与普通跨帧恢复** — [R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md)。正Yg的完整双列、Rf四mean与六零列误差保留；新13×9对g线性，归一14↔旧16无需Ui逆。全部715九minor有原共同单位/adj来源；仅strict唯一2+2总和二接同尺度P30↔32，未证明必要位置商有限或空。
 
 - **四邻原零列／标记四次余式与同九元13/14/30行系统** — [R150-appendix-essential-four-unit-four-reduced-points-marked-zero-column-quartic-remainder-thirteen-row-position-model-and-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-zero-column-quartic-remainder-thirteen-row-position-model-and-ordinary-recovery.md)。六R/Sym5同K完整双帧使四次余式的第四行由旧N10普通恢复；三新行及原归一与六整列双向。四次乘法det由四条真实Ui付回，保epsprod及全部ΔC/Δm/Xi，14↔16、仅strictsum2的30↔32；715个九minor全有ordinary来源，未判新位置商有限或空。

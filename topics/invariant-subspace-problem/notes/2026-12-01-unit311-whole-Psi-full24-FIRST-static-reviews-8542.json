@@ -1,0 +1,52 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registration": 4170,
+  "source": {
+    "blob": "226bd647d97d86f1b92f4ee345567bae4f835d28",
+    "bytes": 152251,
+    "newlines": 3439,
+    "sha256": "1cc72fc8e9eb5d229d51908d7ed7a113df9c3beb47296acc8205ee3a43b8c457"
+  },
+  "input": {
+    "blob": "0f15269c0a779c0c596de1f684395af5a96d669c",
+    "bytes": 40946,
+    "newlines": 1323,
+    "sha256": "ae2e1fd1793a7b055c4dfdb5d2da12c5a9f91364daf3885bf69a4b7cbb7bf1b7"
+  },
+  "root": {
+    "sourceBlob": "226bd647d97d86f1b92f4ee345567bae4f835d28",
+    "inputBlob": "0f15269c0a779c0c596de1f684395af5a96d669c",
+    "sourceSha256": "1cc72fc8e9eb5d229d51908d7ed7a113df9c3beb47296acc8205ee3a43b8c457",
+    "inputSha256": "ae2e1fd1793a7b055c4dfdb5d2da12c5a9f91364daf3885bf69a4b7cbb7bf1b7",
+    "fullSourceRead": true,
+    "fullInputRead": true,
+    "method": "Full previous 3302-line source and 1269-line input, exact prefix/delta comparison, all added certificate homomorphism binding and typed archive container code read. First literal map does not traverse inserted paid inverses; final maps execute after support proofs and bind parent actual definitions. Full new input definitions read.",
+    "independent": "r150_open_geometry full source/input plus exact complete final delta, no additional block; literature_deddens full 2054–3132 low-source audit of parent source with now-fixed binding gap.",
+    "status": "STATIC_PASS_READY_FOR_FORMAL_UNIQUE_FIRST_REGISTRATION",
+    "executions": 0,
+    "budgetSeconds": 120,
+    "scope": "Whole original equal-base-edge unit311 Psi graph only; all factors, 24 columns/field, S^3, original powers, ordinary sixteen-source return or exact open cover; no claim of runtime/resource success."
+  },
+  "independent": {
+    "agent": "r150_open_geometry",
+    "source": "226bd647d97d86f1b92f4ee345567bae4f835d28",
+    "input": "0f15269c0a779c0c596de1f684395af5a96d669c",
+    "fullSourceNewlines": 3439,
+    "fullInputNewlines": 1323,
+    "result": "passed",
+    "mathExecutions": 0,
+    "review": "Full old 3302/1269 and exact complete canonical delta. All 76 modulus returns, full 24 columns and all scans, S^3, UF positive multiply, all original powers/products and R-to-8-to-15. Full actual low circuit/six low identities, current source-tag matrices, inverse difference two operands, thirteen parameter matching, literal xi/j0 and physical v/u-v/sixteen-source clearing. New finite certificate homomorphism binds actual parent witness/error and all original source/coefficient images; first binding occurs after support/CP proofs, initial physical template has no paid_inverse traversal. Typed lossless shared-container table retains all objects and dict keys; tuple(label) cache fix. No claim about resource or mathematical execution outcome."
+  },
+  "targetedAdditionalReview": {
+    "agent": "literature_deddens",
+    "parentSource": "7efca04bfd1a0f2ecb6baa35b115aaa08b51dc8c",
+    "fullRangeRead": "2054-3132",
+    "result": "all actual low/source/physical tail checked; literal pullback witness binding gap identified before registration and repaired in canonical"
+  },
+  "preparationMathExecutions": 0,
+  "invocation": "ISP-8542-20261201-unit311-equal-base-whole-Psi-entire-R-all-fields-24-columns-first",
+  "innerWallSeconds": 120,
+  "addressSpaceBytes": 1073741824,
+  "outerWallSeconds": 135,
+  "oldMathSourcesInvoked": false
+}

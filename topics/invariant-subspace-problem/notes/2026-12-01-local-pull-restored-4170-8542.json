@@ -1,0 +1,23 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "public": {
+    "kind": "local-actual-partial-clone-pull-rebase-rules-read",
+    "before": "64b40b97b4db334339479302550eb90a68c8d069",
+    "after": "8a2dacbcab8ff0528e50d7e7c72a2df659236071",
+    "started": "2026-12-01T02:20:52.109155+00:00",
+    "utc": "2026-12-01T02:21:01.270091+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "private": {
+    "after": "ff217ff74b4b8ba8dc7819542e61687fea50e05c",
+    "utc": "2026-12-01T02:21:03.357644+00:00",
+    "rulesUnchanged": true,
+    "expectedQueueStatusMatches": true,
+    "clean": true,
+    "credentialHeaderPersisted": false
+  }
+}
