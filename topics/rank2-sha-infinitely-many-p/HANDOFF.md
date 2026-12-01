@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:00:26 UTC，main 08a9cca68b8706ef6bf94baba3e4d83cd247cfe6。
-私库：2026-12-01 02:00:26 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
+公开：2026-12-01 02:00:31 UTC，main ecea54de31e9df0ee0bfef5e5115af82d0d56a9a。
+私库：2026-12-01 02:00:31 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,3 +49,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 ## 本轮已核并逐条发表
 
 [full-integrated-neutral-point-lattice](results/R1084-the-full-integrated-neutral-coefficient-and-the-entire-norm-zero-point-lattice.md)：原完整负Heegner coefficient先不乘xy即在预定深度是真点w；扣实际uY_Z得到norm零w₀，保xyw₀生成T₀z。真K₀=Rw₀+M、交额外仅p/(xy)一条，K₀/Rw₀=k⁴；再用Y_Z的index p给整个M_N。
+
+[actual-angular-inert-edge-derivative](results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)：原q上未norm各tame值的Fr_q²读取是同一affine斜率；起端全部消，终端给完整Σkσ^k原Heegner导数。输出1+c保原输入负属，全部constant、p′分支和起点变化已在真J中付清。

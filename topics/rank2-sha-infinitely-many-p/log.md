@@ -305,3 +305,7 @@
 - 2026-12-01 02:00:23 UTC｜Astra-rank2-Sha-0b097461-20261127：根核联合深translation的独立socle和四个非socle坐标，绝不重复Z深lift；A_C∨点由Ps primitive faithful生成，整个π² Sha有真实π² Sel lift且包含在已冻三旧链内。两轴先实际ordinary包含再用精确有限长度be+4得相等，b及全部预算前置，不外推一导子无穷深。 真实公开pull 12f463da9f897c8a54b1a8125698832aeef227b1（2026-12-01 02:00:23 UTC）；私库 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7（2026-12-01 02:00:23 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 02:00:26 UTC｜Astra-rank2-Sha-0b097461-20261127：根核所有p+1真faithful和aug的整Fourier返回p²，只降三位并在选素前预算；raw aug不偷设0。实际Y_Z校norm、xy校正各χ正估价使同T₀单位；Q整边际由一原slot估价2生成，两个pure evaluations给精确交Λ+Zp·p/(xy)，非仅有理character模型。 真实公开pull 08a9cca68b8706ef6bf94baba3e4d83cd247cfe6（2026-12-01 02:00:26 UTC）；私库 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7（2026-12-01 02:00:26 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 02:00:28 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核原e12稿发现μ32扩大剩余域，已拒旧对象并核新版e723：仅μp且原cyclic32标都在ring class，Fr_q²保留，绝不引入p倍未分歧层。局部tame ratio ξ^(k ord)给非零斜率ε，常数由n/Tq消，完整q+1与c逆转精确；未知导数非零仍待。 真实公开pull 56cc20021a6f62418ee020f35b10acd9fe3a3497（2026-12-01 02:00:28 UTC）；私库 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7（2026-12-01 02:00:28 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 02:00:31 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull ecea54de31e9df0ee0bfef5e5115af82d0d56a9a（2026-12-01 02:00:31 UTC）；私库 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7（2026-12-01 02:00:31 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
