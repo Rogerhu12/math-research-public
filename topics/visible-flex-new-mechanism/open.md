@@ -62,6 +62,8 @@ coherent固定g十一件d2086d83直接恢复24/300/0真partial及已匹配compac
 
 [双端真实选新g八件](computations/request-r938-choose-and-freeze-a-wide-material-metric-on-the-saved-coherent-sphere-20261201.json) 611df0c6：从46581911952最后已存q128e9f2…与722204048318ns原账接，不重复300试。compact独立收缩3/128和6个局部二次场/wide整cube三次场在四个时间节点自由；全Dnew与两幅每trial重付，Dnew≤.82才沿绝对τ.082。一次选wide全实体8步或330秒后连同g冻结，其余实体继续同g修。单个浮标上的八有理方向、两侧均衡交错权跨时四帧缺陷加入同一物理步；完整两个相邻Gram锥、真实曲率/远近两序球共同检查，终独网另读。整wide导距界只授嵌入及g正定，不授reach；common metric stress浮下包仅供选择，真实有向切向量才可认证。旧固定g支独立。
 
+[H68整三维闭纬与新六重中体](results/R935-two-polar-regular-unit-tangent-fields-on-an-entire-quartic-sphere.md)，七件a7524e53：已有R938单位切向量原函数只引用；新在m2/m3四次曲面用两极正则轴旋转，显式恢复原首速、允许所有第一/二/三载荷/高谐/轴向均值独立。整G对所有有限角恒等；全C²极二jet解析，浸入、E/F、两序球仍另测。真m2宏父负2/角.30365与m3真1形2纬分别恢复；另四个非零六重静中形选择后冻结完整角依赖g，不套旧kernel/reach/圆中体矩。三网/17末相、实际XYZ两腿与整初D/两手认证一起跑；old shape转移损失保存，尚无新实际返回。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
