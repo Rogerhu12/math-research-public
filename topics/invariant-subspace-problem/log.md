@@ -219,3 +219,9 @@
 - 4153真实唯一run46539417912/job142273876275/attempt1，main登记22e6092e8d60a5e843cc7f33b95e5e4a2c10978a；23:45:45.491095–.805503，elapsed0.3142181080000057/0/RSS45340KiB，stdout184866B SHAe0465c9a15bab60532ab04c38226c9224b4d2fc9b733d856032b44752dfe36ab，stderr0。18stage全返，Pmath25/19、−2953216×三旧支持原4/1/7与φ13^1整字段，全64/64scan、唯一1及expanded15原base均成功。
 - 实际base非零P2/N0/E0/EB/EC、6逆/149模数/510node15rule，完整原幂/全积/PMATH及DENκ回返；最终DAG SHA9e14c99bac9e1953569e011fe4aecc1a17bd63df628284cfea695ca936a251be，Fopen1无尾。input原低差/F/Sell/C/trace/D/vκ有限下降及旧逆幂差给整个原1∈(Ieq,δ)。δr+SI=1配原Ψδ给Ψ成员；D也全图付，L沿4149，初始free2不冒physicalfree。
 - m+1/7m−2仅δ0条件单位不泛化，η0/F0/其它实际K/位置原条件保。计算层止于规范expandedbase/有限DAG、原物理费是独立纯证明层，根及geometry全核；不把Boolean/rank/hash替代ordinary返回。执行前真pull/read22e6092e8d60a5e843cc7f33b95e5e4a2c10978a于23:45:45.220826，两README未变；private缺口保。全部成功源永久不重播，旧失败尾仍冻。
+
+2026-12-01 08:04 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4155 canonicalc73a27c2e6dfc98738b585dc83fa8ee00090b3e5，23127B/672换行，SHA256636a4cac6272c16b8684de907f90186b93f64bf6c3aa41ee0a49a22f6e25b351；create/fetch一致，未改字节。root全672、stable全672另875 §1–2全读独审，无阻断，0程序/import/AST/pilot。
+- 全raw W/11H/四mean的K^-1C差商与CK^-1coefF中心方向核准；Rf字面≤4不反f5，齐次β及所有γ消项/两次monic(T−t)给21=11+10。Omega=2mγw²Dw²旧付款与−Eprim、11种adj普通尾全核；六固定R的方向导数/Vandermonde给1，实际Sym5/K/尺度/差和∞都保。
+- 全部ΔG/U/m/q/R/C/E、原6mean向量Z/五列左逆/Q2/Ew及星逆有限费用全核。只保真实C定义时与H+活动mean双向，较大位置必要模型及全部minor不冒非零/秩/有限/空。本次open已92953B，完整归档旧文本后将rankH5历史压为当前开放/已闭/冻结指针，4141/43/47 unit211索引迁回rankH4；未删除历史、未重报旧结论或关闭未列分支。
+- 4154实际pushb2a384106a7e2e3f77a9edf09bc70461ff8c3045于11-30 23:58:48.477800，真pull/read22a7f0df245745312b9cebbee3ae45534a71af21于23:58:44.397479，两README未变。4153全返0.314218108s成功源永久不重播；η0统一新N2/28,56核心及unit211首一36仅纯稿审核，未注册/执行。private真实pull缺口继续照HANDOFF，不把API当pull。
