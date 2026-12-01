@@ -384,3 +384,5 @@
 - [R233：完整finite postJ两行与独立无穷项](results/R233-post-J-nonlocal-rows-and-independent-infinite-collar-fees.md)：原非局部有限两行raw<.003877/right<.000318265；local∞raw<.00403及独立mean分别支付，余域不免。
 
 - [R234：完整local Ai源的长势展开与全无限输入](results/R234-complete-local-Ai-source-with-a-long-potential-enclosure.md)：原13系数加完整Cauchy系数盘至128，全部16×41新格有向成功；raw<.024980293058/right<.002050779001，∞已计且不移动投影。
+
+- [R235：原128列的连续正侧完整外段](results/R235-continuous-positive-exteriors-on-the-original-128-columns.md)：各真anchor后连续压零，整个余外段及两个真实端行全计；raw两组<6.516045e−7/1.734248e−8，合R231部分相对费<.487697。
