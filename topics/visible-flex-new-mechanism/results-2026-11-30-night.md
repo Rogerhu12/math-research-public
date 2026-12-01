@@ -628,3 +628,5 @@
 - [全周期真实同g双领](results/R938-two-true-isometric-collars-on-the-changing-closed-oval-sphere.md)：正宽正K，完整深帽待续。
 
 - [完整旧fillet固定的面积/困闭排除](results/R938-total-area-of-the-closed-oval-and-why-a-thick-replacement-cap-must-leave-its-old-footprint.md)。
+
+- [两非凸芯保形的凸替代刚性](results/R938-convex-replacement-rigidity-when-all-nonconvex-cap-pieces-move-rigidly.md)：真实核心须有形变。

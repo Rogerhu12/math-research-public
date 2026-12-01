@@ -78,6 +78,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [旧整fillet固定的全部厚帽排除](results/R938-total-area-of-the-closed-oval-and-why-a-thick-replacement-cap-must-leave-its-old-footprint.md)：全标记面积隙使初g相对operator误差>1/5、任共同g>1/9。正常两球+首次投影过rim会撞真边界，任何厚嵌入帽自动困旧足印；管体积不够原面积。须真的改fillet/rim，未排新CK或新面积层。
 
+- [双非凸芯刚体形状的凸替代刚性](results/R938-convex-replacement-rigidity-when-all-nonconvex-cap-pieces-move-rigidly.md)：同原g闭C²族若两芯各保持原标记形状，则换平盘成非负曲率闭浸入，凸性+Pogorelov使全族刚。此径向芯无标号盘等距均为O2环境运动，故两芯真形至少一处必须改变；不授近似1e−6隙。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
