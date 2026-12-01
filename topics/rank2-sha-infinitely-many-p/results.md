@@ -357,3 +357,5 @@
 已证明：原split射线有单一四次CM域H的整Katz阵列Kq，和完整原elliptic阵列满足B0 Kq=K0 Uq Aq²，其中B0为真685非零log平方、Uq为15/(2q)乘真实Fricke/Artin单位。逐处导子、两个study Euler、周期4(j+1)/体积2(j+1)、平凡q角两删Euler及γ父属零均已付，特征零下消去全部范数项。usual bad迫Aq真属X²O[C]，从而B0Kq在模(pa,X³)全灭；实际二阶角矩非零仍待。 [完整证明](results/R1082-the-second-angular-coefficient-of-a-single-quartic-katz-measure-on-the-original-split-ray.md)。
 
 已证明：固定685四次Katz边界K0≠0：一般weight2 BCST/BDP函数的非零椭圆log边界与KHT在raw CM周期比较，A⊗OF至OH的2/7次isogeny及同一代数微分给逐权p单位比，连续性保非零。c_p=vK0−vB0有限；中心二矩Lm精确杀范数且(B0/K0)Lm(Kq)≡Uq(1)M1(Aq)² mod pa，无q−1或m除法。实际Lm估值<a+c_p即可排usual bad，所需q仍待。 [完整证明](results/R1082-a-nonzero-quartic-katz-boundary-value-and-the-centered-moment-of-the-original-split-ray.md)。
+
+已证明：原split固定层Gq在真有理Gaussian轴J=(3i+j)/4有全部邻点恒等式，两个新轴权±d(7)及旧极点均保。四次Hall×p角系数精确为−(Z^(−2d7)−1)(Jχ(Z)+6d2−d7)，Jχ(1)=−6d2，故首阶−2d7²；原Kummer/二进条件可同时令d7单位，每primitive p^h值估1/φ(p^h)。exact-q四次角色来自I(⁴√−q)，但原完整全角收缩与CM投影非零未证。 [完整证明](results/R1082-a-rationally-conjugate-gaussian-torus-and-the-square-of-the-discrete-logarithm-of-seven-in-the-split-angular-shell.md)。
