@@ -133,3 +133,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 原完整div g的有限Gaussian算术augmentation解释已排除：显式L对每个拉回eigenα，原值24h(n₀²−n₀)非零，故不能以任何有限差分分解解释其真实Mellin二阶零。该L在研究p塔不有界；当前仍需原completed二阶的非零，有限除子专化不直接给它。[完整证明](results/R1082-the-full-marked-robert-divisor-survives-simultaneous-arithmetic-specialization-under-every-prime-to-conductor-gaussian-pullback.md)。
 
 不同新t的次有限比例已把实际norm域完全分开：δ_JZ在每个pure C_i消失，在所有含两个不同rho的mixed degree-p图域存活。不能把pure的point norm搬至mixed图域。实际Xi−Xj给mixed图域的z^(e−2)T_J norm，须保该精确费用再找同源配对。[完整证明](results/R1082-distinct-second-finite-readings-separate-the-actual-norm-fields-in-an-inert-pencil.md)。
+
+原C的可见整个socle已在同一JL/L同时获得实际norm与cap，L还保护原whole群；真实dual检验在JL仍非零。下一门是同一个对偶头的真点化或别的原算术冲突。不能再以存在aux对偶、不同斜率norm或ordinary父首值不为零代替：零父斜率也已核全有限群。[完整证明](results/R1082-the-original-inert-socle-simultaneously-transfers-and-capitulates-over-one-regular-step.md)。
