@@ -490,3 +490,5 @@
 - [R287. 33真格中四个有符号正体伴随方向的直接源](results/R287-first-signed-positive-companions-on-thirty-three-actual-cells.md)：原端点精确相接的新trial，真Q⁺L全符号Gram收到weak<.005071676/raw<.054011/mean<.041184，完整25其余方向保留、whole仍wide。
 
 - [R288. 四真自然根经原32混合稳定列的有符号接收](results/R288-four-signed-natural-root-returns-through-the-true-stable-columns.md)：同真正线性CG保H(t)−hG一次；物理>128 stable/负根>192及差height在原G完整右输入joint<7.36e−14。有限中心与H_l−C_l残差、真实负传播仍付。
+
+- [R289. Thirty-seven physical grid jobs on the actual normalized low lift](results/R289-thirty-seven-physical-grid-jobs-on-the-actual-low-lift.md)：承接R280/R283，新增4负8正整分片，覆盖32768负、65536正列格；37组共166912负、105213正，真L整raw<2.260826、各mean<1.725687，真四方向补空间<1.067725/.816408。
