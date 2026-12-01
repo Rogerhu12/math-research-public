@@ -128,6 +128,7 @@ class PhaseFamily:
         self.background = H.Whole(H.S.Basic(),'fixed-normal-marks')
         self.original = self.background.original
         self.m = self.background.m
+        self.flat,self.rf,self.bs,self.width = self.m.flat,self.m.rf,self.m.bs,self.m.width
         self.rb = self.radii[-1]
         self.identity = dict(parent=self.background.physical,metric=self.original.metric_id,
                              evaluator=sha(__file__),physical_archive=sha(path),collar=sha(W.__file__),continuation=sha(H.__file__),
@@ -198,6 +199,8 @@ def complete(f,nr,nu,nt):
     # Full nonlinear observations and a direct check of all six native chart seams.
     whole=H.phase_score(f,nr,nu,nt)
     seam_check=H.H.checks(f)
+    if max(seam_check['adjacent_position'],seam_check['arclength_first_and_all_seconds'])>2e-9 or seam_check['analytic_six_fd']>3e-5:
+        raise ArithmeticError(('complete physical seams or derivatives',seam_check))
     print(json.dumps(dict(stage='complete-moving-six-chart',physical=f.physical,identity=f.identity,
                           observed=whole,joins=seam_check)),flush=True)
 
