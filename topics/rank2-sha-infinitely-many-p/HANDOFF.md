@@ -8,15 +8,15 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。03:54 UTC只读探测仍无执行端；03:25至03:54 GitHub接口限额已恢复。公开终端run46567976969已逐推89–92，最后f5d22f2894bf743c3068bcc3c05076197787879a（03:23:02）；前三批至88的真实回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。03:54 UTC只读探测仍无执行端；03:25至03:54 GitHub接口限额已恢复。公开终端run46572495415已逐推93–97，最后dcbf58f2ba0b9b07d0e5693d38fd73cfff151bce（04:00:31）；至92的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:00:29 UTC，main fc3c98da7d08b28b70c15ce5b1148f29c121566e。
-私库：2026-12-01 04:00:29 UTC，main b6260fb883785f6cbdabd9e509365b1e78e57e80。
+公开：2026-12-01 04:13:01 UTC，main e45cf696047b2d000a04060bc683d4d340cba540。
+私库：2026-12-01 04:13:01 UTC，main 7f80361ce41dc9509e8d2bd947958001771f8310。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -28,7 +28,7 @@
 
 [最大CM Hilbert桥](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)、[全Frob同源类](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)及真canonical unramified label均付实际完整class和双旗。非零原ΣγdU给usual Sha=0，但零阶计数与generic微分不替代首迹。[固定权整norm](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)在同weight p²−1上给N(T)/p≡−wΣγdU；norm估价1仍待。
 
-当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。正查固定K=−959的regular inert ℓ任意深圈及原7读数，三旧辅助类、p处usual和全精度仍须全文核过才登记；rank1参考、非零L、局地unit均不能冒充原读数。
+当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。参考moment阶≥p^(a−s_p)，但原137带符号moment仍未获非零；rank1参考、非零L、局地unit均不能冒充原读数。
 
 ## E389：原bad下同一通常整群
 
@@ -55,3 +55,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 [nondivisible-rank-one-genus-norm-shell](results/R1082-a-nondivisible-full-rank-one-genus-point-on-deep-frobenius-norm-shells.md)：固定尖点F=θ16·g°959的真首迹A(1103)=2，经Bogomolov共同标量、Deligne短值与有限校正多项式筛，正密p的p^(p^k)壳有完整E959参考属点全Hilbert母非p除。去squarefactor保K/β；原p类精确阶、log首位和137首迹未由此推出。
 
 [two-full-genera-one-definite-gaussian-test](results/R1082-two-full-hilbert-genera-on-the-same-definite-gaussian-test.md)：D=−959s允许额外Gaussian惰素；四阶Artin ξ修中央字符后，两全primitive RankinL互换，双Waldspurger比逐处消全部变Euler及global adjoint。原两full periods的平方比等同一τ在1/j7的对偶乘积比，指定p位保留；两个值不被局地unit或global normalizer自动等同。
+
+[regular-inert-ring-prime-usual-comparison](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)：固定K=−959用真Kummer/Chebotarev给任意m=p^a环类商，p处Frob生成而aℓ为单位及ℓ处H¹=0。普通三辅助类加一次J-cohomology除法保两p处全usual；原一次moment任意非零即Sha[p∞]有限。参考moment阶≥p^(a−s_p)，未传原属。
