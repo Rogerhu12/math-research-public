@@ -336,3 +336,5 @@
 - [整转球真实24次全监测Gram下降](notes/2026-12-01-r938-twenty-four-reductions-of-the-worst-sampled-gram-error-on-the-translating-sphere.md)：两端严格幅保持，下一修真实新三峰。
 
 - [真实兼容椭圆三阶与厚中体](results/R935-a-compatible-elliptic-threefold-cubic-on-the-thick-middle.md)：唯一真q*已得，后续高频和宏族条件仍开。
+
+- [真24整转路径的三峰共同修复](computations/request-r938-reduce-the-three-attained-geometric-peaks-on-the-twenty-four-change-translating-path-20261201.json)：完整父场、同一两网及真物理几何下降。
