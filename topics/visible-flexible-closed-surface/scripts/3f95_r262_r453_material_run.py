@@ -14,6 +14,9 @@ def original_driver():
 
 class Run(original_driver()):
     def after_replay(self, fields, exterior, reference, factory, discovery, run):
+        run('R453-registration-invariant-area', '3f95_r262_r453_material_area.py',
+            '--factory', factory, '--exterior', exterior, '--reference', reference,
+            '--discovery', discovery)
         run('R453-material-coordinate-optimization', '3f95_r262_r453_material_registration.py',
             '--factory', factory, '--exterior', exterior, '--reference', reference,
             '--discovery', discovery, '--out', fields / 'material-controls',

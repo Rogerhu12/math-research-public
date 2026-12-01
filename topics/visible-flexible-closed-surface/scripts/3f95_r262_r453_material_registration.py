@@ -5,7 +5,6 @@ from hashlib import sha256
 from importlib.util import module_from_spec, spec_from_file_location
 import json
 from pathlib import Path
-from types import SimpleNamespace
 
 import numpy as np
 from scipy.interpolate import BSpline
@@ -128,7 +127,9 @@ class Observation:
     def __init__(self, family, basis, size, angles, phases, staggered):
         self.family,self.basis=family,basis
         self.times=np.linspace(0,family.space.time_endpoint,phases)
-        self.u=2*np.pi*(np.arange(angles)+(.31 if staggered else 0))/angles
+        regular=2*np.pi*(np.arange(angles)+(.31 if staggered else 0))/angles
+        self.u=np.unique(np.mod(np.r_[regular,getattr(family,'material_angular_nodes',())],2*np.pi))
+        marked_radii=getattr(family,'material_radial_nodes',{})
         self.x=[];self.reference=[]
         for j in range(6):
             x=np.r_[0.,(np.arange(size)+(.731 if staggered else .5))/size,1.,float(curve_bounds(j)[0]),float(curve_bounds(j)[1])]
@@ -137,7 +138,7 @@ class Observation:
                 x=np.r_[x,cluster if j==5 else 1-cluster]
             if j in (1,4):
                 x=np.r_[x,(1.12-1.01)/.12 if j==1 else .01/.12]
-            x=np.unique(x);self.x.append(x)
+            x=np.unique(np.r_[x,marked_radii.get(j,())]);self.x.append(x)
             y=family.original.six(j,x,self.u)
             ref=np.swapaxes(y[1:3],0,2).transpose(1,0,2,3)
             self.reference.append(ref@np.swapaxes(ref,-1,-2))
