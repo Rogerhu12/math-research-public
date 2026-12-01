@@ -58,3 +58,52 @@ $$
 For every fixed material chord radius $r>0$, the mass outside $|p-s|<r$ divided by $M_d$ tends uniformly to zero as $d\downarrow0$. Thus the normalized averaging operator converges uniformly to the identity on continuous functions. It commutes with every simultaneous rotation. Differentiating the rotation action once or twice shows that it also converges on the first two rotation derivatives of $X$. The three coordinate rotation fields span each tangent plane, so this is $C^2$ convergence on the sphere.
 
 For each fixed $d$, choose a fine positive quadrature with rational sphere sites and rational masses. The kernel and its first two derivatives in $s$ are uniformly continuous on the compact product; the numerator and denominator and their first two derivatives converge uniformly to the corresponding integrals. The positive denominator preserves this convergence under division. Rational masses can be realized by integer repetitions of sites after a common scaling. Use controls $X(c_j)$ or sufficiently close rational controls. With the former, $U_e$ lies below the diameter of $X$ and approaches it as the sites become dense. With control errors at most $e$, the upper comparison changes by at most $2e$. The same sites and weights work for two endpoints by uniform approximation of both coordinates. This endpoint approximation does not produce an isometric path, a rate for a particular finite control set, or a uniform-in-time reach certificate. The interior physical motion, its three Gram components and both orders of the normal-ball inequalities are still determined on the actual family.
+
+## Regularized material pairs on a complete rational endpoint
+
+The normal-chord characterization of reach and its short-bond normalization are used in the existing R938 two-jet chord construction. The following applies them to the same **global positive rational endpoint** that supplied the two image bounds above. It gives an explicit rational extension across the material diagonal and a finite strict-margin test on the full product of spheres. All coefficients here specify the real position, including any binary floating coefficients interpreted as exact rationals.
+
+Use either stereographic chart
+$$
+ s_\epsilon(x)=\frac{(2x_1,2x_2,\epsilon(1-|x|^2))}{1+|x|^2},\qquad \epsilon\in\{-1,1\}.
+$$
+Write $m_j=1+d_j+|c_j|^2$. On that chart the squared-width expression $d_j+|s_\epsilon(x)-c_j|^2$ equals $A_j(x)/(1+|x|^2)$, where
+$$
+ A_j(x)=m_j-2\epsilon c_{j3}-4c_{j,h}\cdot x+(m_j+2\epsilon c_{j3})|x|^2
+ \ \ge\ d_j(1+|x|^2).
+$$
+The common cubic factor cancels in the normalized weights. Thus $Y(x)=\sum_jP_j A_j^{-3}/\sum_jA_j^{-3}$, with a positive denominator on every finite chart rectangle.
+
+For $q=x+hv$, set
+$$
+ Df=\frac{f(q)-f(x)}h,\qquad
+ Ef=\frac{f(q)-f(x)-h f'_0}{h^2},\qquad f'_0=df_x v.
+$$
+For a quadratic $A(x+hv)=a+h b+h^2c$, $DA=b+hc$ and $EA=c$ at all $h$, including zero. Store the two endpoint values and the initial directional derivative as well. Multiplication and reciprocal propagate the remaining entries exactly:
+$$
+\begin{aligned}
+ D(fg)&=(Df)g(q)+f(x)Dg,\\
+ E(fg)&=(Ef)g(q)+f'_0Dg+f(x)Eg,\\
+ D(1/f)&=-Df/[f(x)f(q)],\\
+ E(1/f)&=-Ef/[f(x)f(q)]+f'_0Df/[f(x)^2 f(q)].
+\end{aligned}
+$$
+These identities follow successively by subtracting the constant and linear Taylor terms in the product; the reciprocal formulas follow by taking the product with $1/f$. They extend to $h=0$, where $D f=f'_0$ and $E f=\tfrac12 d^2 f_x[v,v]$. Apply them through the cubes, positive sum and division in the actual definition. This obtains vectors $U=DY$ and $W=EY$ without small denominators from label separation. For the opposite order take $q$ as base and $-v$ as direction. This second evaluation uses the tangent plane at the actual other material label.
+
+Write $N=Y_{x_1}\times Y_{x_2}$. At any distinct pair in this chart, $N\cdot (Y(q)-Y(x))=h^2 N\cdot W$ and $|Y(q)-Y(x)|^2=h^2|U|^2$. Hence the following strict inequalities give immersion, distinct represented points, and both signed normal-ball tests at radius $r>0$:
+$$
+ |N|^2>0,\qquad |U|^2>0,\qquad
+ |N|^2|U|^4-4r^2(N\cdot W)^2>0.
+$$
+At $h=0$ their third member is the squared normal-curvature test in direction $v$, with the correct factor from the second Taylor coefficient. The normalized factors stay finite at every direction on the diagonal. For a distant pair with possibly different chart signs use $d=Y(q)-Y(x)$ and the direct strict expressions $|d|^2>0$ and $|N|^2|d|^4-4r^2(N\cdot d)^2>0$.
+
+Here is a compact cover for a test of the whole product. Choose the first sign so that $\epsilon s_3\ge0$, giving $|x|\le1$. If $|s-s'|\le1/2$, then $\epsilon s'_3\ge-1/2$, so the same chart represents the second label with $|q|^2\le3$. Use $h=|q-x|_\infty\in[0,3]$ and one of four direction charts $v=(\pm1,k)$ or $(k,\pm1)$, $|k|\le1$. Include their entire limits $h=0$. Checking the larger rectangle $x\in[-1,1]^2$, $0\le h\le3$, $|k|\le1$ is also sufficient; the extra pairs remain points of the same surface in a finite chart. For $|s-s'|\ge1/2$ put each label in its own appropriate signed chart, with $x,q\in[-1,1]^2$. In the four products of sign charts, discard a box only if its *upper* squared material separation is strictly below $1/4$, or if its geometric tests have all passed. Thus both material orders, both stereographic poles and the threshold itself are covered.
+
+Use interval arithmetic with outward rounding. A complete strict pass for an endpoint proves a global embedded immersion by compactness and the distinct-pair tests. The standard normal-chord characterization then proves reach at least $r$. Conversely, if $Y$ is an embedded immersion of reach $R>r$, every test on this cover has a strict uniform margin on its compact relevant domain. Indeed the unnormalized normal-chord ratio is bounded by $1/R$; in the normalized chart the factors $|N|$ and $|U|$ have positive minima by immersion on the diagonal and injectivity off it. Away from the material diagonal the direct chord likewise has a positive minimum. Bisection with enclosures converging under box shrinkage and sufficient arithmetic precision must terminate for such a strict margin. For distant boxes near the separation cutoff this follows by continuity on a compact neighborhood of the cutoff; their test remains strict even if a box crosses it. An exhausted cell or precision budget records an unresolved bound. A point counterexample at $r=U_0/10$ only disproves this particular sufficient test unless the violation also holds at a separately proved lower radius $L_0/10$, $L_0\le D_{\rm initial}$. Strict failure there disproves the endpoint's eligibility. Each conclusion is for the endpoint checked; interior times still require the actual spatial motion.
+
+For a physical control update $P_j(\alpha)=P_j+\alpha V_j$, the four real vectors $Y$, $Y_{x_i}$, $U$, and $W$ are affine in the step at fixed material data. The initial hull upper squared is the maximum of the finitely many quadratics $Q_{ij}(\alpha)=|P_{0i}(\alpha)-P_{0j}(\alpha)|^2$. At radius one tenth of that upper, the exact short-pair test is the intersection of the degree-at-most-eight conditions
+$$
+ 25|N(\alpha)|^2|U(\alpha)|^4-
+ Q_{ij}(\alpha)(N(\alpha)\cdot W(\alpha))^2>0.
+$$
+The distant formula has the same degree. The spatial directions that enter these conditions also change the two actual endpoint images and their material distance. They can be optimized jointly. Root isolation at finitely many chosen pairs proposes steps; only a full material cover supplies the preceding reach statement.
