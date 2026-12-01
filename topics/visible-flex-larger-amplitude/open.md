@@ -151,3 +151,7 @@ Run124按根15只退已完可复算报告：仅三个真正完整成功退出的
 ## Run165：独立行政发布，随后唯一原全预算首启
 
 科学S=2d1ef93eab63b63fc9ae9751b0b72ac724137d1b已实际普通推送。11件145479B独立行政包：原所有执行源码和科学参数全核，完整微轨迹/父件保；仅最终config/manifest/request绑定实际S，行政A由本提交实际确定。main请求仍INACTIVE/DO_NOT_START；root另建精确A的新control和一次独立launch，读真实intent/CLI回执后登记实际run。未发明PID、freeze或完成结果。[协议](../../.github/administrative/visible-larger-run165/run165-administration.md)。
+
+## R1289：有限姿态与真实薄嵌套限制
+
+完整同g径向annulus两圆平口的真实距离给 |c|²+ab‖S−I‖²≤ℓ²−w²；实际全reach通过内禀K给E=O(w³ᐟ²)，额外图参考曲率才得O(w²)。a<reach的真向内连通cap被双侧法球的有界pocket约束，堵住无证巨杠杆。完整有限嵌套/有界径/统一reach类的总位移随最大宽趋零而消失；不排固定宽肩、非嵌套或一般曲面，不将既有固定256块偷换成极限。[完整证明](results/R1289-planar-cuff-pose-bounds-and-the-vanishing-motion-of-uniformly-thick-nested-thin-donors.md)。

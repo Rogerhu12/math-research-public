@@ -149,3 +149,5 @@
 - [R1288 — Exact circular-tube flex must break half-period transverse-curvature symmetry](R1288-an-exact-circular-tube-flex-must-break-half-period-symmetry-of-transverse-curvature.md): 全均曲率恒等与C²场正则付明确时间类的刚性；无需平面截圈，仍不排一般无对称共g分支。
 
 - [Run165 — Four-mark closed spatial Laurent sections](../computations/laurent-spatial-sections-joint-frozen-metric.md): 完整新原科学输入，固定十波g0；原全预算与流式实际微轨迹保留。发布源码不声明数值/连续完成。
+
+- [R1289 — Planar cuff poses and nested thin donors](R1289-planar-cuff-pose-bounds-and-the-vanishing-motion-of-uniformly-thick-nested-thin-donors.md): 真实有限距离、全reach与明确嵌套类的位移消失；不排宽肩或一般构造。

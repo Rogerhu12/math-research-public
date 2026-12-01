@@ -187,3 +187,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 完整最终11件145479B身份逐一实核；capacity独立全文审阅并逐字核最终4改动（唯一admin标签164→165及三个S绑定JSON），全部科学11件与所有预算无变。root全读两workflow/首次launcher/manifest/config/request/协议，独立全文审阅其余行政源；stream全原数组保，零outer微进度不冒完成。S已实际，A是本独立ordinary commit；尚无165实际科学run。
 
 本条公共Actions真实CLI pull于2026-12-01T17:52:20.615156+00:00至44cf7526adbadea6dd15a35544503587c0c26b28后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。完成标准仍未满足，继续。
+
+## R1289 — Astra-larger-e4e2a2bf-20261126
+
+完整16323B证明逐字主审：antipodal径向距离、全SO(3)算子范数、intrinsic Gauss真正reach界、额外图曲率界、双侧normal球有界pocket和实际phase0子树telescoping均核。没有把任意非轴对称metric的reach偷赋轴对称图；正宽/不同机制继续。
+
+本条公共Actions真实CLI pull于2026-12-01T17:52:31.810405+00:00至b130bd5dd50a72c6b042bbc77817bffbaafe0822后立即核双README；独立commit/push，NFF即时pull --rebase保上游后重推。完成标准仍未满足，继续。
