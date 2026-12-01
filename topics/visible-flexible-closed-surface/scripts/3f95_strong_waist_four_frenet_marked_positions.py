@@ -59,6 +59,7 @@ class Family:
         self.seed=P.X.C.Outer()
         self.m=self.original.m
         self.rf,self.bs,self.width,self.flat=self.m.rf,self.m.bs,self.m.width,self.m.flat
+        self.rb=rc+b
         self.space=None
         coeff='13b7ec9a'
         if archive:
