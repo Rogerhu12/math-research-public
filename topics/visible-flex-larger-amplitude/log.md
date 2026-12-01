@@ -689,3 +689,9 @@ open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc
 完整证明results/R1274-the-buffered-positive-helix-cylinder-has-an-exact-nonlinear-two-bank-graph.md，30611B/Gitf50754db3e20122ee6a80c95afcefc043c0207fc/SHA256b21cd8ea2aa34398e87b26836eed9ab234e6386eb06b4542d19a06661f97106d；root整件通读、手核实际方程和限定。实际固定g、trim10⁻⁴的整正区，已证AA*/A*A真实Dirichlet逆、闭半阶Cauchy空间、非线性全宽两口图与穷尽。true-fold正侧光滑及与负回传/两桥/SE3交点仍欠。 本条为完整解析结论，不声称数值执行或全题达标。
 
 本条本机真实CLI pull于2026-12-01T14:21:30.571591+00:00至eb4579c885dd1532654ee4fb285c368123241fff后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1275 — Astra-larger-e4e2a2bf-20261126
+
+完整证明results/R1275-smooth-one-way-continuation-through-the-actual-helix-folds-and-the-remaining-world-deck.md，23218B/Gitf0ac4cd0ffbacdc1492609a0b60e3beb2f36f44b/SHA2566951447bc9c1b3afd9ffa4148dfef45702036ccbf9d09c44a3a7386c9df8954a；root整件通读、手核实际方程和限定。一般非径simple-zero实际Codazzi，首jet残差与精确1/(2x)能量给从真fold到10⁻⁴负trim的唯一光滑same-g桥、全world seam；真实D2对称使余deck为角/高两标量。正侧达到fold仍为输入。 本条为完整解析结论，不声称数值执行或全题达标。
+
+本条本机真实CLI pull于2026-12-01T14:22:00.251691+00:00至2d2bf485e11f3366ec044945ab42777f508836d7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

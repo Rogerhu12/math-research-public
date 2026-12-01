@@ -119,3 +119,5 @@
 - [R1273 — A thick torsion-signed helix torus and complete negative-bank scattering](R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md) — 实际b=1/4、ρ=.345闭厚管，两个K零口非特征、整个负区双向same-g散射。真实闭纵圈输入与全signed product稳定已付；宏比较只两Gram行精确，qq与全正区/闭横period仍欠。
 
 - [R1274 — The complete buffered positive cylinder has an exact nonlinear two-bank graph](R1274-the-buffered-positive-helix-cylinder-has-an-exact-nonlinear-two-bank-graph.md) — 实际固定g、trim10⁻⁴的整正区，已证AA*/A*A真实Dirichlet逆、闭半阶Cauchy空间、非线性全宽两口图与穷尽。true-fold正侧光滑及与负回传/两桥/SE3交点仍欠。
+
+- [R1275 — Smooth one-way continuation through the actual folds and the remaining Euclidean deck](R1275-smooth-one-way-continuation-through-the-actual-helix-folds-and-the-remaining-world-deck.md) — 一般非径simple-zero实际Codazzi，首jet残差与精确1/(2x)能量给从真fold到10⁻⁴负trim的唯一光滑same-g桥、全world seam；真实D2对称使余deck为角/高两标量。正侧达到fold仍为输入。

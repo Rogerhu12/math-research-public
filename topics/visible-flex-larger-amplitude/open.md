@@ -61,3 +61,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1274：The complete buffered positive cylinder has an exact nonlinear two-bank graph
 
 [完整证明](results/R1274-the-buffered-positive-helix-cylinder-has-an-exact-nonlinear-two-bank-graph.md)。R1273实际固定g的正区trim10⁻⁴、宽π−2·10⁻⁴；真实解析AA*/A*A零延拓无核，右逆跨全宽；允许输入无限维已实际构造，半阶trace闭Cauchy空间及非线性Qb=N(Pb)小邻域穷尽已付。尚不能取trim→0：正侧到真实fold的退化边界问题、与负区输出/两桥的全函数交点及真实横SE3 period继续。
+
+## R1275：Smooth one-way continuation through the actual folds and the remaining Euclidean deck
+
+[完整证明](results/R1275-smooth-one-way-continuation-through-the-actual-helix-folds-and-the-remaining-world-deck.md)。首jet Gauss精确比较、完整d_q源、x0^(-1/2)能量和正常法向bootstrap付真实光滑fold→负侧桥，参考A>1/800可用既定10⁻⁴；全Cartesian二jet与完整q world period继承。正侧C∞到真fold是实在假设，R1274 buffered图尚未付。全v回程仍须真SE3=I；只有实际两half-turn的D2类才精确减到相对轴角/高度两标量，不能事后重置坐标抹去。
