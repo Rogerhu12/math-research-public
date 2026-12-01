@@ -174,3 +174,14 @@ finite_angle_ultra全文核原cf8e49七件和真实3官档15514922143：q0779dd1
 新四核c63dd831已由terminal_bvp_cont全文核及SharedFields/FullWeights接口：同ρ的反射材对用native到ρ的真J逆，M=h+ +h−的共同Cholesky归一；同两层ΔT的二次自乘严格相消，有限Gram差=sym((T+−T−)ΔTᵀ)，程序记录roundoff并保每张自己的原g双谱/真实三frame。37对×两plane、两sweeps36列只是proposal，真实dq回送原252XYZ全部列，三网各旧clock与有序伙伴及两parity全回读。原恢复71bb逐字不改。
 
 §7混合simple residue与degree4m−2/4m−1个实际time点及Q′(iu)=2iuΠ(ρl²−u²)²一致，仅float值，不冒外舍；只在真实stationary四pole种记录。根旧0b0d三核曾全文核，新四核peer完成，不重复已审源。最终92b0ea仅新增WFf54904；根全文核十原档下载/全SHA，其中15515782323新实际官末档及父46689141948/十输入路径/单out正确。trueaccepted、实b1_q0、同g静种各自分开，wide=null不伪造；原已付费恢复、新科学费独立记。
+
+
+## 2026-12-01 — H98真实体剪切同幅8次曲率与6次双序接触
+
+<!-- reviewed-publication-key: r935-a-common-finite-shear-step-for-both-principal-curvatures-and-the-real-ordered-contact-pairs -->
+
+根全文核625ad5c完整证明，直接引用已刊global physical shear430f68与原registered Cartesian finite-step例程，不重做旧Bernstein。S_a=x+a n f、df(n)=0，U=N−a(N·n)∇f、ν=|U|²>0、I′真两切Gram、M=II+a(N·n)T Hessf Tᵀ；detI′=Gν，真实κ和/积分别H/(Gν^{3/2})与K/(Gν²)。两绝对帽⇔4G²ν³−τ²H²≥0、D=Gν²+τ²K≥0、D²−τ²νH²≥0，三degree6/4/8；第一trace条件排两个特征值都越同侧帽的外分量，等号也纳入。
+
+任源伙伴d′=d+a nΔ，U·d′=N·d+a(N·n)(Δ−df·d)，两符号球⇔|d′|4ν−4τ²(U·d′)²≥0最高6。反序取伙伴自身U/ν/df，源不可代替；零物理弦额外collision不以多项式0通过。短弦的Δ−df·d和reverse分别用∫(1−s)/∫s实际Hess余式，沿圆柱边界根分片，旧两矩完整保。所有被记录的旧物理点/伙伴/clock同一幅s取a=w(t)s，全根分区若精确给有限判定；现浮根仍须实体全回读，坏父目标可行集允许空。
+
+第一腿loaded端固定、第二端可动且共同middle两clock0，w=O(t²)仅在本来有first-image证的支保持首速证；全实体双腿和新端D/两O3回读。ambient可逆只继承已证embedding，不把有限坏父的曲率读数当reach证。证明同样允许非单位真dyadic方向，只需精确df(n)=0，实际实现避免以浮近正交冒全diffeo。
