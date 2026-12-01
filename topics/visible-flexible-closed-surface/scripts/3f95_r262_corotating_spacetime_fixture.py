@@ -31,11 +31,15 @@ def nested_actual(C,space,c):
             A=B.angular(np.array([u]),s.modes,b)
             six[k]+=np.einsum('r,k,rkc->c',radial[a][0],A[0],w,optimize=True)
         return six
-    for j in (1,4):
-        for h in (0.,.37*space.time_endpoint,space.time_endpoint):
-            point=space.points(c,j,[1/12],np.array([0.]),h)[0,0]
-            base=space.parent.six(j,[1/12],np.array([0.]),h)[0][0,0]
-            mark_signal.append(float(np.linalg.norm(point-base)))
+    for j,angles in ((1,2*np.pi*np.arange(3)/3),(4,[0.])):
+        x=np.array([(1.12-1.0103)/.12 if j==1 else (1.0103-1)/.12])
+        for a in angles:
+            u=np.array([a+.0007])
+            if space.parent.mark(j,x,u)[0,0,0,2]<=0:raise ValueError('outside the chosen physical mark')
+            for h in (0.,.37*space.time_endpoint,space.time_endpoint):
+                point=space.points(c,j,x,u,h)[0,0]
+                base=space.parent.six(j,x,u,h)[0][0,0]
+                mark_signal.append(float(np.linalg.norm(point-base)))
     for nr,k,degree in ((24,5,3),(48,7,4)):
         fine=type(space)(shoulder,parent,nr,k,degree)
         new,transfer=C.R.P.prolong(c,nr,k,degree)
