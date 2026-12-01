@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:24:56 UTC，main b4cab754a56de588147110f4a3024e8fb2a4296c。
-私库：2026-12-01 04:24:57 UTC，main 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a。
+公开：2026-12-01 04:24:59 UTC，main 79525428fd79c0d119daee7e56451f02b335f71f。
+私库：2026-12-01 04:24:59 UTC，main 649a06f1f8704f9cb371d34fcf1a30e6b0ae879a。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,3 +49,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 [regular-ring-full-primitive-fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)：固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。
+
+[auxiliary-hecke-prime-full-reference](results/R1082-full-rank-one-genus-references-on-powers-of-a-prescribed-auxiliary-hecke-prime.md)：固定weight2 F在辅助ℓ≡−1 modp的primitive norm系数严格化为完整Frob幂迹；Serre统一homothety与真实Kummer/Chebotarev共同给正密p及任意深ℓ同余，D_{p^k}≡A(ℓ)非零。所得E959全HK参考非p倍；此ℓ在移动K分裂，不冒regular惰标或原属非零。
