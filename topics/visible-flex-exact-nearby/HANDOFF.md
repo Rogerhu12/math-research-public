@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:29:35 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:30:32 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/0015bba81514bcc5366223016d3ad8ca74ada83f/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至a643b0505acbc379d2d8cede0571955394701a61（16:22实际pull）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至abc7f698f8a450430cec25845e90b1a35d980244（16:22实际pull）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53至14:50所有失联/满盘/旧GPR停止和原SHA恢复细账保上方不可变H。旧过期GPR没有完整认证，.217843只diagnostic；notes/astra-fa7bea82-physical-stopped-carrier-recovery.md全范围/源/日志继续有效，现沿真实输运估计推进。
 两克隆启用sparse-index以缩小索引；公开pack现持久.git目录并depth512恢复；私仓已换持久shallow/sparse clone（原14:22克隆保math-research-before-shallow-1505），新源Python禁pyc；已公开重复草稿移至workspace/research-drafts-archived保原文，正式proof和代码均在库。工作输入在workspace的waist-input、positive-input、physical-input；代码只在本topic/notes/astra-fa7bea82-{waist,positive,physical}-*，正式结论在results/R*.md；可重算载体均不入库。
@@ -34,6 +34,8 @@ R228–286及全部合同/参数/球、失败/lost/unknown和未付义务保上�
 - R289：37组均已核原支集与实际128列；旧25只复用原逐列费用。四方向留在(Q⁺L)真实行，四补正弱<.100020，负raw<.002809；其余格、正反馈与全腰无限匹配仍待闭。
 
 - R290：真根窄窗的全部 free 普通体源已计价，有限零滞后对角可作为带符号算子保留。该项单独宽界 1.771413812；窗外物理体源、正侧根项和双向有限回馈仍须同算子闭合。
+
+- R291：65格均以同一原R200端面乘Q接合。整25组数已收四伴全部支持、真四补和整负校正；新增12组、未验余域和完整高低反馈仍独立。
 
 ## 正在闭合的主线
 

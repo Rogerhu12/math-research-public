@@ -494,3 +494,5 @@
 - [R289. Thirty-seven physical grid jobs on the actual normalized low lift](results/R289-thirty-seven-physical-grid-jobs-on-the-actual-low-lift.md)：承接R280/R283，新增4负8正整分片，覆盖32768负、65536正列格；37组共166912负、105213正，真L整raw<2.260826、各mean<1.725687，真四方向补空间<1.067725/.816408。
 
 - [R290. 真根窄窗完整自由试解体源及其物理零滞后对角](results/R290-complete-free-root-collar-volume-and-its-physical-diagonal.md)：在 R281 真输入规范下，完整接收真实根窄窗全频 free 体源、两次 J 非局部行和独立偶均值。分出有限预 J 物理零滞后对角以后，其余合界 0.018475156，与 R286 已付部分合计 0.708913117。
+
+- [R291. Four signed positive source Grams and the joined physical trial](results/R291-four-signed-positive-source-grams-and-the-joined-physical-trial.md)：原正侧[192,224)真四方向先入物理微分再收160个有符号4×4 Gram，真Q⁺L弱<.009201217，raw/各mean<.097988/.074716；并R287共65格，在整25组上完整raw/mean<.543138/.416170。
