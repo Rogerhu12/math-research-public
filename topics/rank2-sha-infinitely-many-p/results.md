@@ -107,3 +107,5 @@
 已证明：在原C与例外平面上，真实parent V=x²f(σ)P、NP=Z，原中性全数组的二阶系数c₂=f(1)≠0精确给CT_C(b(Jd),b(v))=c₂d(v)。原E[p²]导数T⁻整零于全部旧marks，仅新split circle的一次除p贡献。 [完整证明](results/R1084-the-integral-split-circle-lift-reads-the-full-quadratic-heegner-coefficient.md)。
 
 已证明：每条原Hecke分支与属标的外边移标交权恰−Nrd([A,B])/(4p Trd(AB)²)，三边交重等于中央边交重；仅交换子范数p进赋值1贡献，短Hecke下水平素数为O(p)。 [完整证明](results/R1082-full-outer-flag-intersection-commutator-digit.md)。
+
+已证明：同一三标签中每个V′⊃C的完整Frobenius零群核限制像为R_c(u,0,Y²)⊕R_c(Y^(p−2),0,0)，有限系数维数p，WC恰共享b_a及其正导数；原一阶矩T_C整杀完整像。 [完整证明](results/R1084-complete-transverse-corestriction-on-the-exceptional-plane.md)。

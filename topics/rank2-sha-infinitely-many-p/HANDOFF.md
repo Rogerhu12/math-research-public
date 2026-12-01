@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:30:01 UTC，main 13531e599fbbf29a97658523ad9f683a7eec6e84。
-私库：2026-12-01 00:30:14 UTC，main 6a032006e3058b1734aabea722c19288caf5e77a。
+公开：2026-12-01 00:30:25 UTC，main 98d3ddd9d0d1a5333d169e57b6e8533bfddff28f。
+私库：2026-12-01 00:30:30 UTC，main 62dbab36ffcfc2ed693fcc7ef65f1e45524ea28c。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -48,12 +48,8 @@ E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固�
 
 [此前完整交接与已推结论](HANDOFF-before-native-two-full-split-neutral-pair-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-complete-transverse-corestriction-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[two-full-split-neutral-pair](results/R1084-two-full-split-heegner-derivatives-recover-the-neutral-strict-negative-pair.md)：全导中性C的任意指定strict负b、xb=resξ可由完整原单圈系数B_r给NB_r=a resξ、TB_r=−ab，a为单位；相等发生在有限H¹，保全部旧标、两个新圈与各p个split branches，CT非零pair由两个原一阶矩实现。
-
-- 已证[all-split-first-moments](results/R1084-all-split-first-moments-and-a-nonzero-neutral-point-with-zero-corestriction.md)：同一C的全部真实split辅助素均满足W_r=l_r z_r Jd_r、TB_r=l_r(−z_r b(Jd_r)+e_r(Jd_r)Z)，J为固定非退化交替映射。可冻结整个M_C同时令d,e独立，得真实strict usual B_r、core=0而第一矩为Z单位倍。
-
-- 已证[原二阶系数的整CT读取](results/R1084-the-integral-split-circle-lift-reads-the-full-quadratic-heegner-coefficient.md)：真V=x²fP、NP=Z，c₂=f(1)为原完整数组二阶项；T⁻=T−p(N−1)/2增广0，保所有旧(q²−1)/p深度，得到CT(b(Jd),b(v))=c₂d(v)。与已知两层faithful格相容，仍无bad矛盾。
-
-- 已证[原三边交的交换子一次数字](results/R1082-full-outer-flag-intersection-commutator-digit.md)：每个真实Hecke分支、137属标均保留；唯一匹配外边的权为−C/(4pt²)，完整交重等于中央边交重，仅v_p(C)=1非零。此为有限水平交恒等式，未冒充全高度或原period非零。
+- 已证[所有过中性域平面的完整核限制](results/R1084-complete-transverse-corestriction-on-the-exceptional-plane.md)：实际Shapiro专门化U→u(Y)∈Y³给两段p−2与2；第一段为真点Y²P，第二段恰共享b_a、res X_a。适用p+1个平面，无需其Heegner轨道先为点；T_C整杀有限系数像。
