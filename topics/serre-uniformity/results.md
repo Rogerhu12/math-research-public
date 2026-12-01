@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原前驱的非晶体本位与指定楔的单一局部对数行**：[R1692](results/R1692-original-noncrystalline-local-predecessor-and-one-logarithmic-wedge-test.md)用固定权四 Weston/DFG 的全局有限群零及 BK 精确局部格，证真实原前驱的惰本位类不在晶体有限线。反圆分两层同向 λ 类群皆零，真实惰 Frobenius 由本位主元读出；含完整 companion 的原低权奇窗界12(p+1)。整个指定楔精确为−det(log vλ,log u′)/det(log vλ,log u◦′)，范数不除野层度，低 log 截至 a=(p+1)/3。尚须证明指定 u′ 出全局单位线；任意 finite 对偶单位不代这项。两导零、共同Fp数字及全部浅支保留。
+
 此前全部索引、来源、运行pins与边界保于[完整前卷](results-index-archive-2026-11-30-before-height-two-double-pole.md)，沿其链接继续检索。O0–O6仍OPEN；本页只列新登记结论。
 
 ## 新增结论

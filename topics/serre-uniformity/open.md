@@ -14,6 +14,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 原最低型的完整整格门
 
+[R1692](results/R1692-original-noncrystalline-local-predecessor-and-one-logarithmic-wedge-test.md)用固定权四 Weston/DFG 的全局有限群零及 BK 精确局部格，证真实原前驱的惰本位类不在晶体有限线。反圆分两层同向 λ 类群皆零，真实惰 Frobenius 由本位主元读出；含完整 companion 的原低权奇窗界12(p+1)。整个指定楔精确为−det(log vλ,log u′)/det(log vλ,log u◦′)，范数不除野层度，低 log 截至 a=(p+1)/3。尚须证明指定 u′ 出全局单位线；任意 finite 对偶单位不代这项。两导零、共同Fp数字及全部浅支保留。
+
 [R1689](results/R1689-original-divided-Hecke-predecessor-and-two-layer-ray-unit-wedge.md)在t=v_pη≥2使真实前驱的同Hasse高权奇投影成为level36的O[ε] Hecke二阶模；固定权四Weston（保有限例外）与split迹给full H¹(K,W/p²(λ))自由秩一。有限Gras满群、原两层Robert范数及θ=ω/λ反投影构成唯一整类，commutator读惰Frob无1/2或除剩余度，有限全尖Sturm恢复原负列。与R1687正列共同进入完整N_i/D_i；未知1+p单位仅在共同首根并全行同缩后消去。指定楔非零、Fp公共数字与两导零支及浅支修正仍待。
 
 [R1687](results/R1687-original-CM-first-p-coefficients-and-global-high-weight-reference.md)以原同嵌入Teich消去得α[redα]²≡α^(2p²+1) modp²；真权K=2p²+2、三二商矩阵及2^K旧项构造完整graph CM形式F_K。literal H1^(2p)清全部原p倍SS极、保持所有fine尖与Hecke，good/U_p/纯mod-two new条件给全局H1^(2p)Θphys(Ω_g)=u_gF_K modp²。前p−1实际差/p连原companion准确读Z_g。深支l≥2,t≥l+2,v(c_h)≥2且系数矩阵可逆时g,w各有whole模p²提升；真正N/D楔仍需原前驱除Hecke，浅支全部修正保留。
