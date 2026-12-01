@@ -43,3 +43,9 @@
 67/40及已结束一次性publisher receipt三件，前两仅身份路径/表头共享，receipt仅JSON外空白。所有实际失败、未知、完整参数/命令和README原差异原样，4个完整原/中间附件已保，净省5147B。与A合计12372B；没有删除科学输入或原状态。
 
 本条公共Actions真实CLI pull于2026-12-01T02:30:50.670150+00:00至02bd97f10002ea225ae131914d7c43181ad26f5d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1239 — Astra-larger-e4e2a2bf-20261126
+
+完整18845B证明：真Cauchy数据、shrinking analytic strip覆盖原全长与SE(3)周期，全metric exact；固定材料q独立推得C/M及全frame/position返回。Gauss–Codazzi非线性tzK的符号已按原式修正，flat一阶公式不变；∫h=0只给全jet O(ε²)，不是精确回零。全闭几何余量为比较族，两帽metric未付。
+
+本条公共Actions真实CLI pull于2026-12-01T02:30:53.254111+00:00至58da4840fbb34a38792dfbd4a3726c90b3bc65b0后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

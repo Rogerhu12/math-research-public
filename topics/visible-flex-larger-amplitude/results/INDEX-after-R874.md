@@ -45,3 +45,5 @@
 - [R1236](R1236-a-thick-closed-oscillator-sphere-with-a-prescribed-finite-waist-and-a-true-positive-radius-shape-changing-branch.md)：指定有限腰、厚闭小幅固定g形变与完整reach；宏幅未付。
 
 - [R1237](R1237-one-optical-mean-controls-finite-accumulation-of-the-resonant-oscillator-spectrum-under-non-small-angular-potentials.md)：真实光学均值、非小角势Fredholm及正翼图域；未付宏闭帽可达。
+
+- [R1239](R1239-a-nonflat-full-width-return-on-the-macroscopic-ellipse-band-and-the-exact-rank-of-its-two-rim-derivative.md)：真实非平全宽宏腰、完整两口返回及flat参考的精确秩一。
