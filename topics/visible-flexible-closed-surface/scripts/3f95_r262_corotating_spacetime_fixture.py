@@ -2,8 +2,8 @@
 import hashlib
 import numpy as np
 
-def world_coefficients(c,t,h):
-    a=1.5*float(h); co,si=np.cos(a),np.sin(a)
+def world_coefficients(c,t,h,rate):
+    a=rate*float(h); co,si=np.cos(a),np.sin(a)
     q=np.array([[co,-si,0.],[si,co,0.],[0.,0.,1.]])
     raw=np.einsum('t,trkc->rkc',t,c,optimize=True)
     modes=(raw.shape[1]-1)//2
@@ -65,13 +65,16 @@ def nested_actual(C,space,c):
 
 def run(C,normal,g,c):
     s=g.s;B=C.B
+    rate=float(getattr(s,'basis_rotation_rate',1.5))
+    if rate!=1.5 and float(s.identity()['basis_rotation_rate'])!=rate:
+        raise ValueError('basis rate missing from physical archive identity')
     rng=np.random.default_rng(202612010537)
     d=rng.normal(size=c.shape)*1e-5
     hlist=g.h.copy(); independent=0.;location=0.;rows=0.;adjoint=0.;metric=0.
     obs=g.evaluate(c,True); phase_error=[]
     for ih,h in enumerate(hlist):
-        w=world_coefficients(c,g.T[ih],h)
-        wd=world_coefficients(d,g.T[ih],h)
+        w=world_coefficients(c,g.T[ih],h,rate)
+        wd=world_coefficients(d,g.T[ih],h,rate)
         original=[B.angular(g.u,s.modes,b) for b in range(3)]
         ep=0.;rsite=ih*7%len(g.labels);usite=ih*9%len(g.u)
         at=(ih,rsite,usite)
@@ -122,7 +125,7 @@ def run(C,normal,g,c):
             or metric>3e-7 or inv>2e-8 or max(mgrad,ograd)>3e-7 or not kkt['constrained']):
         raise ArithmeticError(('co-rotating fixture',independent,location,rows,adjoint,metric,inv,mgrad,ograd,kkt))
     return dict(field=hashlib.sha256(np.ascontiguousarray(c).tobytes()).hexdigest(),
-        parent=s.parent.physical,axes=list(g.point_shape),space=list(s.shape),phases=hlist.tolist(),
+        parent=s.parent.physical,basis_rotation_rate=rate,correction_frame=s.identity()['correction_frame'],axes=list(g.point_shape),space=list(s.shape),phases=hlist.tolist(),
         per_phase_world_fourier_jet_difference=phase_error,independent_point_data=location,
         six_jet_covector_rows=rows,tangent_adjoint_dot_error=adjoint,metric_true_FD=metric,
         all_O3_FD=ograd,optimization_material_FD=mgrad,
