@@ -2,10 +2,10 @@
 
 The canonical D2 family on the original R395 metric has a strict whole-surface improvement at every-phase supremum. Write \(\epsilon(F)\) for the supremum of the largest absolute generalized eigenvalue of \(F_h^*I-g\) relative to \(g\), over the closed material torus and \(0\le h\le\pi/2\). The selected closed \(C^2\) family satisfies
 \[
- \epsilon(F_{\rm ee6d})\le0.0993597410093943
+ \epsilon(F_{\rm ee6d})<0.09935974100939431
  <0.1001126292523047<\epsilon(F_{\rm 6de7}).
 \]
-All phases of this same family have reach at least \(0.3833\). Its initial diameter is at most \(3.8315491195522546\), so its reach-to-diameter ratio exceeds \(0.10003786\). Its material displacement relative to the full Euclidean group, including reflections, exceeds \(0.05037127D\). Its two endpoint images are incongruent. The metric error in this result remains above the requested part-per-million scale.
+All phases of this same family have reach at least \(0.3833\). Its initial diameter is less than \(3.831549119552255\), so its reach-to-diameter ratio exceeds \(0.10003786\). Its material displacement relative to the full Euclidean group, including reflections, exceeds \(0.05037127D\). Its two endpoint images are incongruent. The metric error in this result remains above the requested part-per-million scale.
 
 ## Position, phases and fixed material
 
@@ -61,7 +61,7 @@ node scripts/3f95_short_waist_d2_sparse_ee6d_tube.cjs INPUT PRIOR_32768.json FIN
 
 ## Material, endpoint images and the three meshes
 
-The full initial diameter and both endpoint chords were enclosed on this actual position. The two lengths of the same marked material diameter lie in \([2.7696231028888567,2.7696231028889167]\) and \([3.1556231029021964,3.1556231029022586]\). Any alignment in \(O(3)\) preserves the initial chord. Its change gives a displacement of at least \(0.1930000000066398\) at one endpoint. For distinctness of the endpoint images, the four isolated regularity exponents distinguish their centers geometrically. The minimum vertical transversality test exceeds \(0.08737960358\), and the chord between centers 2 and 3 changes by more than \(0.12853600864826\). Embeddedness proved above makes these image marks unambiguous. The size and mark receipt is `edb56fa59e4fad793cb2ded7e71471a567ae0887bb74029e7f631792a5d07961`.
+The full initial diameter and both endpoint chords were enclosed on this actual position. Intervals quoted verbatim from a receipt denote their binary64 endpoints in shortest round-trip notation. The two lengths of the same marked material diameter lie in \([2.7696231028888567,2.7696231028889167]\) and \([3.1556231029021964,3.1556231029022586]\). Any alignment in \(O(3)\) preserves the initial chord. Its change gives a displacement of at least \(0.1930000000066398\) at one endpoint. For distinctness of the endpoint images, the four isolated regularity exponents distinguish their centers geometrically. The minimum vertical transversality test exceeds \(0.08737960358\), and the chord between centers 2 and 3 changes by more than \(0.12853600864826\). Embeddedness proved above makes these image marks unambiguous. The size and mark receipt is `edb56fa59e4fad793cb2ded7e71471a567ae0887bb74029e7f631792a5d07961`.
 
 The three actual ASCII meshes each have 6,120 vertices, 18,360 edges and 12,240 triangles. Their decimal coordinates were converted to exact integers. Each had two oppositely oriented incident faces per edge, Euler characteristic zero, positive facet transversality and exactly one positive regular-ray hit. The oriented graph test certifies embedding. The meshes were delivered separately.
 
