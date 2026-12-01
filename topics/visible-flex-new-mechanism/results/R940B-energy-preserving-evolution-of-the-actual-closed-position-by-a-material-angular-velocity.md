@@ -105,3 +105,15 @@ $$
  \rho(z)=\sqrt{\frac{E_0-E_\perp(z)}{|c(z)|^2}} .
 $$
 Replace $Oc(z)$ by $\rho(z)Oc(z)$ in the very same physical fields. This is a different, integrable Cartesian update. Its defining energy equals $E_0$ at every time for which it is defined, and $\rho(0)=1$. At the first geometric time, $2|c(0)|^2\rho'(0)=-E'(0)$. More generally an independently variable positive scale supplies the radial coefficient velocity, in addition to all the perpendicular velocities above. For the affinely interpolated raw jets and $P$ of the positive-root B path, both $E(z)$ and $|c(z)|^2$ are cubic polynomials on each geometric segment: the corresponding tangent or coefficient matrix before multiplication by $\sqrt P$ is affine, and $\operatorname{tr}(\sqrt P\,M\,\sqrt P)=\operatorname{tr}(PM)$. Their difference and the positive scale numerator therefore admit whole-segment polynomial bounds. At positive control times use the scaled coefficient columns for the joint interpolation and evaluate the actual Cartesian remainder. Global reach, the material amplitude and all three Grams still require verification. An implementation using a nonexact numerical orthogonalization must also measure the true energy response, or solve the true quadratic in the scalar using the actual position gradients and the defining weights.
+
+
+There is also a scale of the entire physical position which remains well-defined without any lower bound on the energy of a particular projected component. For a fixed center $a$, set
+$$
+  \widetilde Y_z=a+\sqrt{\frac{E_0+\epsilon}{E_Y(z)+\epsilon}}\,(Y_z-a),\qquad \epsilon>0 .
+$$
+Here $E_Y$ is the positive-weight sum of squares of the actual physical gradients of $Y$. The denominator is at least $\epsilon$ throughout the continuous time domain. The initial body is preserved and
+$$
+ E_{\widetilde Y}(z)-E_0
+   =\frac{\epsilon(E_Y(z)-E_0)}{E_Y(z)+\epsilon}.
+$$
+A verified positive lower bound on $E_Y$ throughout the time domain permits $\epsilon=0$. With $\epsilon>0$ the scale is smooth wherever the original measured finite position field is smooth, even when some of its projected coefficients vanish. All spatial tangents and second derivatives are multiplied by the same positive factor at a given time. In particular both principal curvatures are divided by that factor, while signed-normal contacts, labeled displacement and actual image congruence still have to be measured on the changed body. The operation puts no restriction on a separately proposed Cartesian correction.
