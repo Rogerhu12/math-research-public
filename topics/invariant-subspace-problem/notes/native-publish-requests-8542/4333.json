@@ -1,0 +1,108 @@
+{
+  "number": 4333,
+  "message": "ISP 原H0/H1与四mean的全权首一二次Gram模型",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4333真实H0/H1和四mean给全权二次Gram模型/局部四层，原全位置/尺度仍开；整Xi q已原逆，双三次八父输入数学定型待登记。单N失败全尾冻结，一般311 p0原33接口静审修订中，ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机23:20仍无环境，runtime重置后按Git pins恢复/无重播。4328–32均逐条真push终c5b76f0c…/23:28:34，两README未变。私23:23:24真pull/read5488cd39…队列准确，下限12-02 00:23:24 stable负责。单Ncanonical失败全尾冻；整q0已普通闭。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4329严格sum2",
+      "**4333严格sum2原H0/H1与四mean给全权首一二次Gram；实际位置相容仍开。** [全权二次与局部四层](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-first-H-rows-and-four-means-quadratic-Gram-model.md)以hi,hb和真实L=−a1/j1为底，(μ,X)头Scd(Uc−Ud)Ub/2真逆；四mean对边组合的B²头由ab−cd付逆，完整二次及另三个一次余双向，不能拆r0+r1B。2u+1真逆时只保hi,hb，互素首一B²/X²给1,B,X,BX四层，H1/L另保。四实际节点按j³给χ'及七纯Gram原行，不代全P/H。相对Artin底界为2或4乘底长，不计自由j与活动位置。[P-only两差恢复](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-ordered-two-node-moments-and-P-only-recovery.md)全部11H/四mean/scale仍同点，原a1零96/24和四参数24/72及所有旧闭/冻范围见4321–29全文。"
+    ]
+  ],
+  "indexEntry": "- **4333. 已证明：原H0/H1与四mean的全权首一二次Gram模型。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-first-H-rows-and-four-means-quadratic-Gram-model.md)。",
+  "logLines": [
+    "4333 d19f797f…/9077B/105/SHA7286aa0c…根全文手核。原G/j与χ/j³归一，查询H除j的χ/j不混节点χ'；权迹付两行差，真实H0/H1的Scd(Uc−Ud)Ub/2头全权真逆，允许A_U/u−1为零或nil。",
+    "四mean对边组合唯一B²系数2(ab)²(1/ab−1/cd)有原逆，完整首一二次加三一次余双向；D(2u+1)只保两行差时两首一二次互素头B²/X²给四层，实际H1留后。",
+    "全部四P/H节点按Γ与j³正清给χ'和七纯Gram条件，原九余H、P-only全位置比较及独立scale保。Artin底界2/4乘底长，不将Gram有限代位置有限。",
+    "本次容量仅将八份既有8542执行/回执JSON行首缩进去掉，预读精确blob/flat身份、154370B空白；全JSON值/非缩进字符、旧修正隔离/成功与失败范围均不变，不执行数学。私23:23真pull与公开4332真push均已记，原ISP未解。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-first-H-rows-and-four-means-quadratic-Gram-model.md",
+      "blob": "d19f797ff88021553b5150971b931ccf3a561700",
+      "sha256": "7286aa0cd99f3fa80091d5be56f61d33c9e913107d412e132b063a41b2f8b8c9"
+    }
+  ],
+  "publication_sequence": [
+    4333,
+    4334,
+    4335,
+    4336,
+    4337
+  ],
+  "compactJsonIndent": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-Q1minusU-original-complementary-27-Gauss-execution-8542.json",
+      "blob": "0f07dfe7c472da859a8769594a72b5d8a462513c",
+      "identity": {
+        "schema": "isp-Qboundary-original-extra-cofactor-actual-receipt-v1"
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-W-G36-high1134-complete-original-finite-free-return-receipt-8542.json",
+      "blob": "2488bca520354ab80f45f1f2c4468b5c7a450aff",
+      "identity": {
+        "schema": "isp-whole-G36-high1134-original-finite-free-exclusion-v1",
+        "runId": 46049260859,
+        "sourceGitBlob": "d13436079d00b62c913b3b4d88f5dc04673e9ddc"
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-W-D27-first-finite-Gauss-native-failure-receipt-8542.json",
+      "blob": "f28175f51d08c3704b37e658fcfcbea51d1946de",
+      "identity": {
+        "schema": "isp-actual-D27-finite-return-native-failure-v1",
+        "run": 46004204867
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-positive-pure-weight-head-twelve-columns-original-minors-8542-execution.json",
+      "blob": "c12d2c5f1f613f310afe7ed5a2056353c57bdb2d",
+      "identity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "sourceGitBlob": "71bf27293687620c049511c90e489a18d3ae0240"
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-metadata.json",
+      "blob": "c2a3dc34df0eb0d4b962f79eb68eb0052328a252",
+      "identity": {
+        "invocation": "ISP-8542-20261130-unit32-tzero-full15-fixed7-4009-first",
+        "actionsRunId": 46392990404
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-lambda-zero-u-xi-three-original-value-fields-8542-execution.json",
+      "blob": "f093025297eebadca6213837c43c02ff5136735d",
+      "identity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "sourceGitBlob": "790e2ec7f82ce17372f433133f3bb11db9cb8b2c"
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-A1-positive-full-weighted-NP-fifteen-new-minors-mod1009-8542-execution.json",
+      "blob": "0adf01ed12f5096849d62053d00e9ff5f41e30a6",
+      "identity": {
+        "schema": "isp-8542-unique-local-exact-execution-v1",
+        "sourceGitBlob": "53760785fbcd38eb0ea946ea7cbf465e47b60d43"
+      }
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-W-physical-affine-heads-actual-execution-8542.json",
+      "blob": "b8955facfde6fa73eda3373d4adcf793f89a0485",
+      "identity": {
+        "schema": "isp-frozen-exact-actions-execution-v1",
+        "run_id": "45945018737"
+      }
+    }
+  ],
+  "compactJsonReceipt": "topics/invariant-subspace-problem/notes/2026-12-01-metadata-indent-capacity-4333-8542.json"
+}
