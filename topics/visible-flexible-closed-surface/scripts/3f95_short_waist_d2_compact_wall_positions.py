@@ -62,6 +62,7 @@ class Waist:
     def __init__(self,graph,band,group,mode):
         o=SimpleNamespace(patch=graph,band=band,expected_entity=OLD,expected=BARE,expected_band=BAND)
         xs,ys,_,_=C.read_graph(o)
+        self.rim=False
         self.polar=False
         self.exchange=False
         self.release=False
@@ -81,12 +82,34 @@ class Waist:
             br.extend(self.coord(j,knots[:-1:group]))
         br.append(1.);t=np.r_[[0.]*5,br,[1.]*5]
         n=len(t)-6;self.B=BSpline(t,np.eye(n)[:,3:-3],5);self.nb=n-6;self.mode=mode
+        self.rim_end=self.xs[0][32]  # An existing native chart-3 knot.
         self.channels=[(axis,k) for axis in range(3) for k in range(mode+1) if axis!=1 or k]
         self.nc=len(self.channels);self.target=C.C.S.F.Bound();self.gcache={}
+    def free_inner_rim(self):
+        self.rim=True
+        self.nb+=3
+        self.allowed=np.ones((self.nb,self.nc),dtype=bool)
+        for i,(_,k) in enumerate(self.channels):
+            self.allowed[-3:,i]=(bool(k%2),not k%2,bool(k%2))
+
     def coord(self,j,t):return (self.offset[j]+self.speed[j]*t)/self.last
     def radial(self,j,t):
         q=self.coord(j,t);s=self.speed[j]/self.last
-        return np.array([self.B(q,nu=a)*s**a for a in range(3)])
+        core=np.array([self.B(q,nu=a)*s**a for a in range(3)])
+        if not self.rim:return core
+        edge=np.zeros((3,3))
+        if j==0 and 0<=t<self.rim_end:
+            width=self.rim_end;x=t/width
+            # For odd angle modes release the value and second radial derivative.
+            # Even modes release the first derivative with the reflected arclength second trace.
+            p=np.array([1.,0.,0.,-10.,15.,-6.])
+            v=width*np.array([0.,1.,0.,-6.,8.,-3.])
+            a=(width**2/2)*np.array([0.,0.,1.,-3.,3.,-1.])
+            for k,co in enumerate((p,v-(400/391)*a,a)):
+                for order in range(3):
+                    edge[order,k]=np.polynomial.polynomial.polyval(x,co)/width**order
+                    co=np.polynomial.polynomial.polyder(co)
+        return np.hstack([core,edge])
     def metric(self,j,t):
         key=(j,t)
         if key not in self.gcache:
@@ -269,6 +292,11 @@ class Grid:
                     if kk!=jj:H[kk*F.nc+nz,jj*F.nc+nz]+=vreg
         if probe is not None:return checks
         H.flat[::N+1]+=1e-8*len(self.rows)*len(self.u)
+        if F.rim:
+            fixed=~F.allowed.ravel()
+            H[fixed,:]=0.;H[:,fixed]=0.;H[fixed,fixed]=1.;rhs[fixed]=0.
+            if contacts is not None:
+                for idx,rows,_,_ in contacts.parts:rows[:,fixed[idx]]=0.
         factor=cho_factor(H,check_finite=False)
         result=cho_solve(factor,rhs,check_finite=False).reshape(c.shape)
         if contacts is not None:
@@ -294,6 +322,7 @@ def write_field(F,c,out):
     old.update(parent=OLD,underlying_table=sha,position_increment=cs,
                new_native_spline=dict(degree=5,radial_controls=F.nb,angular_mode=F.mode,
                                       knots=F.B.t.tolist(),source=dg(Path(__file__).read_bytes())))
+    if F.rim:old['inner_rim']='reflection-native-2jet-v1'
     if F.release:
         data_z=height.astype('<f8').tobytes();old['released_height']=dg(data_z)
         (out/'post_height.f64le').write_bytes(data_z)
@@ -306,6 +335,7 @@ def main(o):
     OLD=o.expected_entity;BARE=o.expected_bare
     F=Waist(o.graph,o.band,o.group,o.mode)
     F.release=o.release_height
+    if o.free_inner_rim:F.free_inner_rim()
     F.exchange=o.contact_exchange
     if F.height_poly[0] is not None and not F.release:
         raise ValueError('an independently lifted parent requires the physical-height mode')
@@ -314,6 +344,7 @@ def main(o):
     eps=1e-6
     rng=np.random.default_rng(448)
     d=rng.normal(size=c.shape)*.0001
+    if F.rim:d[~F.allowed]=0.
     src=A.rows[len(A.rows)//2]
     j,t,rt,y,_=src
     z=A.physical(y,rt,d,j,t);back=A.physical(y,rt,-d,j,t)
@@ -354,6 +385,6 @@ def main(o):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('graph',type=Path);p.add_argument('band',type=Path);p.add_argument('out',type=Path)
     p.add_argument('--group',type=int,default=6);p.add_argument('--mode',type=int,default=8);p.add_argument('--steps',type=int,default=6)
-    p.add_argument('--release-height',action='store_true');p.add_argument('--contact-exchange',action='store_true');p.add_argument('--polar-trials',action='store_true')
+    p.add_argument('--release-height',action='store_true');p.add_argument('--contact-exchange',action='store_true');p.add_argument('--polar-trials',action='store_true');p.add_argument('--free-inner-rim',action='store_true')
     p.add_argument('--expected-entity',default=OLD);p.add_argument('--expected-bare',default=BARE)
     main(p.parse_args())
