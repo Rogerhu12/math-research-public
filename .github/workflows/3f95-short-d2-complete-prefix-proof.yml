@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 36394c6f63b77d90e0baf1a702139fd9b841430f
+          ref: 69bce937b6d1eb523fef50c67b87e124be1e9c56
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -38,12 +38,13 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
           cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_finite_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_meshes.py"
-          node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_finite_ancestors.cjs"
-      - name: Recover the literal R445 finite parents and emit three verified closed meshes
+          node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_positions.cjs"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_cover.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_run.py"
+      - name: Check R445 integer facets and solve the cooriented physical graph on its literal finite field
         shell: bash
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
           PUBLIC_WRITE_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_prefix_meshes.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/complete-proof"
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_finite_cooriented_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/complete-proof"
