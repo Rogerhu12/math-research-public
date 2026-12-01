@@ -167,3 +167,5 @@ whole all-complements cap已进一步压住同域原elliptic有限norm和Div最�
 同一完整g的所有循环p^s商/对偶核生成affine纤维已有精确非零及log估价，Gross局部变形费和全部tame labels已付。尚需把实际各方向数据接到原ω或ω^p二阶矩，不能把单纤维非零或分点域生成当C₂非零。[完整证明](results/R1082-exact-valuations-of-every-full-marked-affine-norm-at-every-supersingular-cyclic-division-level.md)。
 
 两真实good center同域夹住norm后，整个mixed elliptic finite cor已经0，302的唯一y_C最大指数例外也消失。pure D=F保持真正transverse source；不偷换ordinary。继续实际higher-slot transfer与Hall整点Norm，而非从formal lattice/rational多重数推不存在的高除法根。[完整证明](results/R1082-the-entire-finite-elliptic-corestriction-vanishes-on-every-mixed-complement-at-one-original-inert-prime.md)。
+
+真实high-slot全norm现已消至原最大even块b，所有1≤j≤b source独立处理。单个Hall norm深w_C仍可≥b，形式格已可模拟各补域点同余，不能据rational rank或全同余生造p^m root。继续把实际Hall/full local input推进至b以上或另原usual源。[完整证明](results/R1082-genuine-finite-corestriction-vanishes-through-the-maximum-original-faithful-block-on-every-complement.md)。
