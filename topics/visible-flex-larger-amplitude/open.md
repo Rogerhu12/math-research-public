@@ -24,13 +24,13 @@ R1234/35是真小幅静态闭焊/δE输入；R1236有限厚腰及R1252双尾dono
 
 ## 三、Run159 原完整输入继续，Run161 等真实F3
 
-原科学S=A1 bab735a6d7d488932ee7488bfeceec4d433ee1fb/root46596944893；A2 fe6afcfe18e6db362f2c8a18f69064d9e00a2439。真桥46643222034唯一派design续接46643373209；13:13完整producer已见00/01/06/07原设计完成，其余八原D2/D3继续。无frozen/F3、161 INACTIVE；原父/所有完成记录及完整预算不改，不重跑已完设计。[实际续接](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)。
+原科学S=A1 bab735a6d7d488932ee7488bfeceec4d433ee1fb/root46596944893；A2 fe6afcfe18e6db362f2c8a18f69064d9e00a2439。原桥46643222034唯一续接46643373209，15:20完整producer已见00/01/02/06/07/08/10原设计完成；03/04/05/09/11仍D3，实际rc均null。全父/预算保持，无freeze/F3、161 INACTIVE，不重跑已完设计。最新状态以[完整producer](notes/run159-free-caps-46596944893.json)为准。
 
 [Run159合同](computations/run159-free-cap-joint-frozen-metric.md)仍要求整帽、口与回程三坐标自由，十二D1–3、一次冻g和F1–3及全四区审计。未有真实F3或数值通过。Run161的十行政件与R1255后验保持INACTIVE，等159真freeze/refine/全F3父；264列/23496系数、三精度、32256盒×98方向不减。R1255真四阶影像芽与支持后验只是实际嵌入后的δE判据，不能代全Gram、全tube或精化floor。
 
 ## 四、Run163 十二真实科学分支与全连续后验
 
-原S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e，A a3010f44b1cf3d61b83774b1273dd241142edb03；bootstrap46643241615仅派一次46643287633。13:20整读producer，十二真科学分支中十一在D2、05在D1；未有frozen/F3，完整原预算不减。main首启request INACTIVE，不重复首派。[实际记录](notes/2026-12-01-actual-publication210-and-run160-third-unit-launch.md)。
+原S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e、A a3010f44b1cf3d61b83774b1273dd241142edb03；bootstrap46643241615唯一派46643287633。15:12完整producer显示seed03原D3完成、raw15500627022/4841246B，其余十一实际D3继续；尚无freeze/F3，原完整预算不减。main首启request INACTIVE，不重复首派，见[完整producer](notes/run163-periodic-torus-46643287633.json)。
 
 [原科学合同](computations/run163-periodic-torus-joint-frozen-metric.md)给完整双period三Cartesian有限字，实际P/d/dd/heading/a/k与19200初始系数全部保；仅八材料位置cardinal固定。十二D1–3/F1–3，outer96/128/160/160/192/224、Krylov64/96/128/160/192/224、所有holdout/33+33+33+65+17和五整mesh不减。有限frame不等解析Bishop；解析R1267的reach和δE不自动转移。
 
@@ -40,7 +40,7 @@ R1270已付严格/弱两门厚度等价及全变metric的wrap路径图距离统�
 
 原158 F3/root46588052099/S原e60877cbff16c65cc24cad2903319a8ec06de575；160科学S=A1 ab0349d391b7007facf9c58a3c7d96ca6a8e3343，root46608349857。unit2/run46631625352科学3861于11:52:50 rc0，付原256盒、总768；算法未完成。真raw15484443081/27337342B及939B failure receipt全保，binding失败、POST skipped；[原完整事实](notes/2026-12-01-run160-unit2-science-return-and-actual-binding-gap.md)。当前unit2 ledger必须从这份完整raw/snapshot推定，不能用旧unit1的917504B ledger代替。
 
-真A2 a3082b5003d74d56ed3424229675ed5da7918225已刊；唯一unit3/run46654721853真科学PID3391于13:32:13.293670启动，原完整producer观察时rc null。继承unit2完整raw15484443081/27337342B及真实ledger1232896B/SHA256 f3e7c58f836a3f982dc8845d9c47332ab35416ddae36f0865d4c6d1b12917140；原S/O/预算不变。bootstrap全log120380B未分段读，原receipt15491087013待公共runner逐件整读小原件。不重做unit2或首派，见[实际记录](notes/2026-12-01-actual-publication211-and-run160-third-unit-science.md)。
+真A2 a3082b5003d74d56ed3424229675ed5da7918225；原unit3/run46654721853已实际完成，其原完整raw15497527453/27923998B/SHA15bac5176b3930019650878d4c87afe105e8f50ac3c4d3a957651fde8159b4c4、ledger1540096B/SHAc56d9cfea993218fdcc05d9140553188f801b1217e45d09015b9c5f56538ccef保留。14:28:13.916131真实单次响应200续接unit4/run46667730295，PID3803于14:56:32.028569启动、观察时rc null；原1024总评估/752negative/272unresolved/1024pending仅父进度，非unit4新结果。原S/O/预算不变，算法/证书未完。旧unit2异常/ledger身份/worker三小原件将从完整wrapper15491087013独立只读，不重跑unit2/bootstrap；最新见[完整producer](notes/run160-continuous-certificate-46608349857.json)。
 
 ## 六、已完整失败输入与保护责任
 
@@ -102,4 +102,4 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 
 [完整证明](results/R1283-a-thickness-bound-controls-the-entire-unprescribed-longitudinal-spectrum-of-the-marked-torus.md)。两整横Gram已精确的真实C²闭候选，由全reach给|hφφ|≤(ρ/r)²h，再以正Jackson核精确矩界全部未指定角频，O(N⁻²)不需II导数。若N12000且η≥1−1e−7真实可达并保reach≥.261，则整域relativeGram<8.6e−7；目前只小η已构造，宏续接未付。条件投影序列仅给固定相位C¹,¹同g极限，非C²完成或floor。 下一工作仍是实际全非线性分支的宏幅继续、强C²和同g真实数值精化，不以conditional N阶目标替代。
 
-Run164实际科学S为3c82e6c479a9b360b50c64948f1fa7647e1a4691；十一行政完整绑定此S，独立A由本真实发布取得。先整件核源参/main/已注册workflow与新control，上传intent后唯一首派；main request保持INACTIVE。原[行政协议](../../.github/administrative/visible-larger-run164/run164-administration.md)保全完整父件/原完成语义/真实GET退避与NFF重推；任何原raw或mesh无新尺寸接纳门。
+Run164实际科学S 3c82e6c479a9b360b50c64948f1fa7647e1a4691、十一行政A 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae已真刊。先完整核源参/main/已注册workflow与专用新control，intent实际上传后唯一首派；main request仍INACTIVE，原父/完成语义/GET退避与NFF重推保持，不给raw/mesh添加尺寸准入门。

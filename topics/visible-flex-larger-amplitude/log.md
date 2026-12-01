@@ -67,3 +67,9 @@ Run164新原输入：R1280闭式Bishop位移，只有(0,π)/(π,π)两真实材�
 按根README第2条为已真刊S=3c82e6c479a9b360b50c64948f1fa7647e1a4691新增Run164独立十一行政件/两workflow；scope只扩run164路径，完整8稳代码及3最终绑定均逐件整读。九科学原件、12D1–3、唯一冻g、全F1–3/审计/五mesh预算不变；main request DO_NOT_START，A由本独立真实普通提交确定。下一步仅新control/launch，完整intent上传后唯一CLI首派，旧父/旧ref不变。
 
 本条公共Actions真实CLI pull于2026-12-01T15:28:28.169813+00:00至65febf4a9010c80e4af98e46a93e59b9fa47c5e4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## NAV215 — Astra-larger-e4e2a2bf-20261126
+
+完整旧H/open/log由0e3a44e3固定历史逐字保留，只压导航且原runner行不变。公共214已真刊R1283 f7a0ea401e92af73c7ae718c92e78269d116c7d0及ADMIN164 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae；root本机15:29:34.025903真pull到A并核双README未变。Run159/163/160最新完整producer及实际run/job证据仅更新有时点的导航：159七设计已完、163首个seed03完成、160由真实unit3全raw/ledger仅续unit4，无冻g/全证书/科学达标新声明。控制checkpoint保存全部原身份，API快照不冒pull。
+
+本条公共Actions真实CLI pull于2026-12-01T15:51:48.850367+00:00至937aa0618491fd49b83071c8abb2000359692e81后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T15:28:28.169813+00:00在公共Actions临时partial sparse clone真实git pull --rebase至65febf4a9010c80e4af98e46a93e59b9fa47c5e4；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T15:51:48.850367+00:00在公共Actions临时partial sparse clone真实git pull --rebase至937aa0618491fd49b83071c8abb2000359692e81；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。
 
@@ -12,17 +12,17 @@ root于2026-12-01T15:28:28.169813+00:00在公共Actions临时partial sparse clon
 
 ## 完整历史与续接
 
-[本次整理前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/34a0733ac1d793b1208195b37173da2c36810390/topics/visible-flex-larger-amplitude)（H 9113B/Git312c4064e41c379c71e4a98db8474c9532b72b48；open 14288B/Git7e2d24a660dc176cbc1b0c87cae39731ae442c80；log 4962B/Git61c2dfb24c3cc22dceb903959f85141f5fb0647a）逐字保全部旧限定、父/未知/prepared与更早历史链。原证明、全源参、受保护原件及[完整索引](results/INDEX-after-R874.md)原位。212六条已真CLI刊，末34a0733a…；全log14903B/SHA5e063570…整读，未冒科学达标。
+[整理前完整H/open/log](https://github.com/Rogerhu12/math-research-public/tree/0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae/topics/visible-flex-larger-amplitude)（H9197B/Gitb2a8a4e4be621019f58468ec66c89798e475d182；open16805B/Git4791483a8b189eca7e79bf8a9c889a343ee0571e；log8105B/Gitb3b521319bb6e0cb92dd2bc12c2296d886a4c69b）逐字保全部旧限定、父/未知/prepared及更早链。原证明/源参与[完整索引](results/INDEX-after-R874.md)原位。214两条已真CLI刊，非科学达标。
 
 ## 原科学续接
 
-- **Run159。** S/A1 bab735a6…，A2 fe6afcfe…；实际恢复桥46643222034仅派46643373209。整读13:13 producer：00/01/06/07原设计完成，02/04/08/10在D3、03/05/09/11在D2；原父和全预算不动，无frozen/F3，161 INACTIVE。[原记录](notes/2026-12-01-actual-run159-recovery-and-run163-scientific-launch.md)。
+- **Run159。** 原S/A1 bab735a6…、A2 fe6afcfe…，唯一续接46643373209。15:20整读producer：00/01/02/06/07/08/10七原设计完成，其余03/04/05/09/11在D3；全原父/预算保，无freeze/F3，161 INACTIVE。[原记录](notes/run159-free-caps-46596944893.json)。
 
 <!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 2685d07f7da14b1c61f03f62a8aaf4f777ad8e97
 
 - **Run161。** 原科学/十行政、264列/23496系数、三精度、32256×98完整在位；等159真F3，INACTIVE，保三S/A/O及全父。[合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
-- **Run160。** 真unit3/run46654721853科学3391于13:32:13启动，A2 a3082b5…；整读原producer时rc null。真实unit2继承ledger1232896B/SHAf3e7c58f…，raw15484443081全保；非旧917504B。原768盒仅继承进度；不重跑unit2/bootstrap/首派。[记录](notes/2026-12-01-actual-publication211-and-run160-third-unit-science.md)。
+- **Run160。** 原unit3/run46654721853已真实rc0，完整raw15497527453/27923998B、ledger1540096B/SHA c56d9cfe…全保；仅续unit4/run46667730295，PID3803于14:56:32开始，观察时rc null。1024累计评估仅父进度，原S/A2/O与预算保，不重跑旧unit。[原producer](notes/run160-continuous-certificate-46608349857.json)。
 
 <!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull b3c9969c53dcb456fc490824d8c5a4b95c5244a5
 
@@ -38,13 +38,13 @@ root于2026-12-01T15:28:28.169813+00:00在公共Actions临时partial sparse clon
 
 - **R1260–1272。** 纵period/剪切、conformal µ、定曲率torsion、单频排除、有限椭圆步、四真实同g bands、宏比较厚管、平面ppm排除、非平截圈三唯一平移控制均已登记；范围/常数见完整历史。R1270/71给163全时厚度与真实体积条件后验，未有其数值达标。R1272已刊9c743b14…：固定原g真实全q纵圈与两侧正宽条带、完整world返回及±.200 normal product；仍欠其余v/正区和宏幅。
 
-- **Run163。** S ec15f4cf…/A a3010f44…，bootstrap46643241615唯一首派46643287633。13:20整读producer：12真科学分支，11在D2、05在D1，尚无冻g/F3；所有初有限词、原outer/Krylov/审计/五整mesh预算原样。main首启INACTIVE，不重派。[原合同](computations/run163-periodic-torus-joint-frozen-metric.md)。
+- **Run163。** S ec15f4cf…/A a3010f44…，唯一科学46643287633；15:12完整producer见seed03原完成（raw15500627022），其余十一原D3继续；无freeze/F3，全部原字/预算保。main首启INACTIVE，不重派。[原producer](notes/run163-periodic-torus-46643287633.json)。
 
 <!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 0bdea94a1a006f77789534f5d277da1ab5c4b18b
 
 ## 实际发布与容量
 
-- **210/211均已推。** 210五条见旧H；211 NAV、R1273–77与ACTUAL均为独立普通CLI提交，完整实际log13161B/SHA03fe0bdc…整读；最后本机真pull14:24:47@ce522799…双README未变。公共211仍最后观察queued，不冒未执行为执行。
+- **210–214已推。** 各条真实普通CLI身份与完整log见历史。214的R1283 f7a0ea40…、ADMIN164 0e3a44e3…已进main；本机15:29:34真pull至后者，双README未变。此前失联local214未冒执行；同payload公共46676150225刊行。
 
 - **误触已纠正。** 159旧control跨main快进触13push；cleanup46643827144七pending实际取消、六终态不动，全13终态，未碰main/正式dispatch。后续只新建独立control；[完整回执](notes/2026-12-01-run159-control-unintended-pushes-and-actual-undo.md)。
 
@@ -62,8 +62,8 @@ root于2026-12-01T15:28:28.169813+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1282。** 每固定N≥1，真实全s/t的2N+1纵速函数、两整横Gram和六标值有全邻域smooth tame逆；完整ODE/全周期Gram与真正C0→C0近邻估计避免导损。原g、整tube/宏标/影像保持，真实整域L²严格下降且截圈非平；未付N统一尾界或全域ppm。 [证明](results/R1282-nonlinear-prescription-of-longitudinal-speed-harmonics-along-the-whole-marked-torus.md)。
+- **R1282/1283。** 固定N的全纵速低模、两整横Gram与六标值有真全邻域tame逆；全reach再控制完整高尾O(N⁻²)。N12000、η≥1−1e−7若真实可达则wholeGram<8.6e−7；只小η已付，宏续接/强C²/floor未付。[完整证明](results/INDEX-after-R874.md)。
 
-- **Run164科学/行政。** 原科学S 3c82e6c479a9b360b50c64948f1fa7647e1a4691已真刊；十一行政在本条独立发布，A取真实本提交。九原件/十二D1–3/唯一全初字冻g/F1–3与全部审计预算不变；main首启INACTIVE，接唯一新control/launch。尚无科学run/PID。[行政协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。
+- **Run164。** 实际S 3c82e6c479a9b360b50c64948f1fa7647e1a4691/A 0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae；九全科学源和十一行政已真刊。12D/一次全初字冻g/F1–3及全审计预算原样；main INACTIVE，等待仅新control/launch的唯一首启，尚无科学PID。[协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。
 
-- **R1283。** 两整横Gram已精确的真实C²闭候选，由全reach给|hφφ|≤(ρ/r)²h，再以正Jackson核精确矩界全部未指定角频，O(N⁻²)不需II导数。若N12000且η≥1−1e−7真实可达并保reach≥.261，则整域relativeGram<8.6e−7；目前只小η已构造，宏续接未付。条件投影序列仅给固定相位C¹,¹同g极限，非C²完成或floor。 [证明](results/R1283-a-thickness-bound-controls-the-entire-unprescribed-longitudinal-spectrum-of-the-marked-torus.md)。
+
