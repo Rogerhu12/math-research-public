@@ -49,3 +49,5 @@ R1250排除多列的scalar holonomy负担：真完整cap到embedded geodesic rim
 R1251给新实际两spindle核输入的δE判据：曲率-梯度开片不变量I=a⁻²−1不依赖方向或材料标签，不同a的核像在任何固定embedded闭面内不能开交；两核面积2A使合同参数数目有限。连续变a在宏margin终端邻域可挑非例外相，限制已固定g和真全tube。它不构造闭肩或给量化δE下界。
 
 Run157实际A2恢复已启动：bootstrap46583006111 success，恢复46583030452 head=cd1b1887。接全部十二份旧raw，保原S/root/A1与原预算，实际新control/refine返回待据实记录；不重跑初始搜索。完整观察见notes/2026-12-01-run157-original-parent-recovery-actual-launch.md。
+
+Run157全原父恢复46583030452已success；实际control artifact15455324443含1367原member及控制记录，refine46583103916已05:28:12运行原科学budget。当前不编造freeze g或数值，继续原全精化/audit与独立Run158实际宏spindle输入。

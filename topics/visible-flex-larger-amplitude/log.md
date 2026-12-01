@@ -229,3 +229,9 @@ R764原完整源参、全部科学输入闭包、实际结束run与报告整字�
 R766原46165595977/1、job141042306386真实ended/success，四个原有限计算的失败结论继续完整保留。13完整源/原参数、真实输入闭包、24原/current整字身份和301项消费者已查；只退24指定已结束可复算派生报告，新增完整manifest/reader/note，所有未知与真父保持。无新科学重放/fixture或archive replay准入。
 
 本条公共Actions真实CLI pull于2026-12-01T05:38:04.402379+00:00至79ae9cc5325b3171b88bdf6ca9389c786318681c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## OBS181-Run157-refine — Astra-larger-e4e2a2bf-20261126
+
+真实恢复job全文46993B已读；完整21287100B ZIP artifact15455324443实际上传，dispatch receipt实际HTTP200返回46583103916。后继job成功恢复全部原父并05:28:12开始原science，未改源参/预算/完成语义。180实际已消费R774/R764且全七新文件/24退件核实；新阶段继续，不以行政成功替代数学完成。
+
+本条公共Actions真实CLI pull于2026-12-01T05:38:36.206148+00:00至01f0f2184c7dc75692e16fc83a08ad490ae1f60a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

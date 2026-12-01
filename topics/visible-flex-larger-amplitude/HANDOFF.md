@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T05:38:04.402379+00:00在公共Actions临时partial sparse clone真实git pull --rebase至79ae9cc5325b3171b88bdf6ca9389c786318681c；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T05:38:36.206148+00:00在公共Actions临时partial sparse clone真实git pull --rebase至01f0f2184c7dc75692e16fc83a08ad490ae1f60a；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -42,7 +42,7 @@ root于2026-12-01T05:38:04.402379+00:00在公共Actions临时partial sparse clon
 
 - **R1246。** 同一正球盘可全局唯一指定任意光滑半转零均值M，或任意正C的相对全形；完整峰值界、rim能量反射及全阶Schauder闭性已付。P仅在明确导数域另有全局存在。变K至simple零的全帽只获C1,1及真rim Fqq，不冒整C²过零/全Q/全闭reach。
 
-- Run157：原12science/raw全success后登记失败；七件恢复已普通落main。实际A2=cd1b1887、C=316dae86；bootstrap46583006111 success，原父恢复46583030452于05:27:02真实启动，观察时in_progress。旧S/A1/run/全部原字不变，后继freeze/refine只用真实原parent。详notes/2026-12-01-run157-original-parent-recovery-actual-launch.md。
+- Run157：恢复46583030452/job142422065934实际success；1367完整member/control artifact15455324443已上传，HTTP200实际派发refine46583103916/job142422358876，05:28:12进入原科学预算。S/A1/root及12原父不变，g/数值尚未读取。详notes/2026-12-01-run157-complete-recovery-and-original-refinement.md。
 
 - 已读作者5188aa23新增根17实际diff；04:55实际runtime reset后完整cp176恢复，新pwd仍No usable execution environment，退避并用公共CLI/证明继续，未停研究。
 
