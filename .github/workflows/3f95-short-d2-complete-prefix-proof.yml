@@ -50,7 +50,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh api repos/Rogerhu12/math-research-public/actions/jobs/142441195294/logs > "$RUNNER_TEMP/r450-public-history.txt"
+          gh api --allow-escape-sequences repos/Rogerhu12/math-research-public/actions/jobs/142441195294/logs > "$RUNNER_TEMP/r450-public-history.txt"
           test -s "$RUNNER_TEMP/r450-public-history.txt"
       - name: Reconstruct R450, check its three meshes, and verify the new physical field
         shell: bash
