@@ -132,6 +132,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H99归一ground defect](results/R935-the-normalized-octic-ground-defect-on-the-two-faces-and-a-strip-of-the-secondary-rectangle.md)：用H96已付两套各5整盒逆，B=I−T3V+1φ、w=B⁻¹1、γ=1−φw，γθ=−φB⁻¹T3(Vθw)。真face中心值+整face导、真w正性/γb符号可证连续primary strip；缩带再算同g全C3，尚未有实际root/sign，不重做旧10逆。
 
+- [H95四真空间末态](results/R935-four-returned-bounded-high-order-paths-on-the-shared-octic-material.md)：同g8d119a6e官15518940523，真6/8/10/8、新1978048584171ns，保护0样材.4046而整严格<.3，η/κ巨大；父1自由/保护η1.219/.894、wholeκ2.068/1.990、球负。H97从四全q分别续m3/m13耦合与全XYZ，原旧场/首速证不混。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

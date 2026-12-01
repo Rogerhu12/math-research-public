@@ -241,3 +241,12 @@ finite_angle_ultra独立全文核e2c97四件与原sample/EdgeData/MarkedField/re
 根全文核bfaa9fd89的完整证明：Bθ=−T3Vθ给wθ=B⁻¹T3(Vθw)，原U对b/d仿射，pθ/hθ/Vθ推导正确。Bw=1时γ=0⇔非零归一even regular homogeneous位置；偶解在equator双Cauchy唯一性排w(0)=0，实际S²w正内 meridian才可称ground。绝不混γ离零的sign与普通eigenvalue。
 
 同原b面在dm的严格值加整d面导数transport，两个face异号及整γb非零给连续唯一b(d)。只在更窄真J建立时结论只覆盖J。weighted Cheb残差ε与Σj²|pj|给严格tile正性；interval Newton用point+J导及整γb按各真根中值定理收缩。原H96两套N48/N70共10整盒逆直接复用，只需新dyadic trial残差，不重作谱校准。C(q)=c0+c2q²及0<−c0/c2<σ²仍待真区间执行，不将本文方法当已成root或第五sign。
+
+
+## 2026-12-01 — H95空间四真6/8/10/8与全D严格材仍不够
+
+<!-- reviewed-publication-key: r935-four-actual-bounded-octic-trajectories-and-their-whole-diameter-material-bounds -->
+
+根全文核77035847note及job142818769864四条ACTUAL_BOUNDED_SECONDARY_RESPONSE和closing1978048584171ns，run46696754262/head693bac0b0911dad048aa73c256e9687210f78d67，官15518940523/263361B/SHAc0e756c17509b6adacb23268a808cb353c3b086806c102a5b1268bfac5bcc6a8。四独立路径依次[6,8,10,8]；原817954852940与donor613678669210各已付，仅按档恢复。
+
+父0 free η6450.32881/wholeκ89052.8882；protectedη17453.75270/wholeκ193905.1657，虽sample材.40459657，整有向5254354747341/17770780249052<.3。父1 freeη1.21904947/wholeκ2.06843350/球−.75740488，protectedη.89414565/wholeκ1.99004188/球−.75554144；四整材下界均<.3，各全D分数/原坏label读均在note。两protected首速像证保，四条互不可借幅/g/厚。primaryfaces是另实际费，H96逆也是另输入，本条不将空间失败升级成不存在。
