@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-pzero-qopen-Jzero-seven-FIRST-4184-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-mzero-Xzero-pure-t-twenty-column-4186-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -40,9 +40,11 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4176一般311的首均值/曲率共同零面已普通排除：** [完整原来源与32F²终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)证明1∈(I311,mraw,p)，仅付两个头共同理想，不付任何单头全图逆。保独立历史路径：旧等边m0整证付本面的Δ，4136全u/v给同Gram缩放u1；P0带m/p误差返v+1、c−b，完整even/odd身份bκq=N1−P1/3−(ν/2−δ/4)E0−(w−r)N0给q。全射影(p,q,s)=(1)与κ²s=2aF−4N0只在共同面付a/F，再原P1/E1付w/r/ν0，真P2返F+bℓ/2。恢复后的真实D/d/τF给κE2−4b(PB−PC)=32F²，所有finite替换/旧逆/平方误差回原J，含germ/∞/nil。故mraw0面可付p，p0面可付mraw；两面及一般311尚未整体闭，继续各自真实剩余原行。0程序，不依赖4170结果或重播旧源。
 
-**4178整个mraw0厚面的新原首一ν三次：** [完整两mean、P2一次F回填与八真实余源](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)以4176条件p和原P0付t±1/z/V，不付a/n/F/ν。前三even恢复b=−ct³、C=t²B−t(t−1)/2及真实ell，P1/E1保εP全部交项并给w=ων、r=ρν。完整N1含bc ell交项给(9z/2)ν(F−F♯)；两simple mean准确给κν²−D*(F)，D*二次头(t−1)/(ct²)。真BP2=3z/2，P2一次恢复F=F♭−κν²/(t+1)，与N1普通双向给ν³−[(t+1)(F♭−F♯)/κ]ν。初始B[ν]/q3自由三基，八余原源同步回填，D²−D♯D=κ²νq3与完整even交理想保；γ0保ν³nil，D0保ν²nil，不选非零根。基仍有t/c/B，不能称QQ有限/物理长度/空。未刊2a8249的错F三次/Q2/四生成已撤，不作已刊结论或执行；所有原高源/K/位置继续。
+**4178整个mraw0厚面的正确首一ν三次：** [完整原恢复及八even](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)以4176条件p付t±1/z/V，真BP2=3z/2使F=F♭−κν²/(t+1)，完整N1含bc ell交项，P2/N1普通双向给ν³−(G/κ)ν。八真实余源及X²−GX=κ²νq3全保；G0留ν³、X0留ν²厚度，基t/c/B、原高K/位置仍开。未刊旧F3/Q2错链已撤；完整五/六步费用及原尺度保正文/快照。
 
-**4182整个mraw0的非零纯两参数必要多项式：** [两真mean与PB、完整余商及原理想返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md)在4178首一ν三次和八even中，保真实EB/EC/PB，取E=EC−t²EB及PB。X=κν²、G=(t+1)(F♭−F♯)，完整正除X²−GX给aE+bEX/aP+bPX及各余商；norm aE(aE+GbE)与cross aEbP−aPbE字面回E/PB/X²−GX。S=ct(t−1)(t+1)的20/24次完整清分母得四/五次y=B多项式，固定九列adj给R(t,c)普通来源。t2/c1模7纸面全表与四短除保4/5头并证互素，故R非零；没有只靠特化称原图空。六步当前源矩阵、F及D/d全随动、旧逆/原u权费用保，ν³/ν²厚度不删。原八even、未知R零纤维及全高/K/真实位置继续；不称QQ有限或整个m0闭，0数学执行。
+**4182整个mraw0的非零两参数必要曲线：** [两真mean与PB的九列adj](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md)以E=EC−t²EB、PB和X²−GX给完整norm/cross，S20/S24清分母后的四/五次y行经固定九列adj返非零R(t,c)。t2/c1模7全表/短除只证非零，全部八even/ν厚度/实际高K与位置仍留，不能称QQ有限或原m0闭；没有新执行。
+
+**4186整个m0且X=κν²零厚面的纯t输入与三类整参数面闭合：** [四真头、首一y3和固定20列普通返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-four-leading-coefficients-monic-cubic-twenty-column-pure-t-ordinary-condition.md)完整EB/EC/PB/PC最高系数用81(t−1)²字面组合付共同内容1，构造实际首一y三次；不是把系数当方程。另用两mean及完整κN2（保−2pε曲率）形成A=d_t cEB、B=d_t(EC+t³EB)、N=d_t κN2/c，双次数(2,2)/(1,2)/(2,2)。t2模7三完整表在P1c×P1y全无共同点，含c0/∞/y∞及全cross缺陷；twist(4,3) Koszul三层无上同调给固定20×20矩阵非零，无筛列/新逆。adj e00给真实R_X(t) ordinary来源，非零/deg≤280；t2、真实BC运输t1/2及K=t²+t+1二次余式/共轭norm普通整面排除。仅X0上付这些头；ν²/Gν厚度、全部八源与高K/位置保，280只计纯t，不计c/κ/物理。0程序/FIRST。
 
 **4180整个p0的中点头与交差：** [完整原费用](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)付V、L=2m−t−1，并证I+(p,q)=I+(p,δ)，δ=r−tw；p=q0时w/r/ν0，首Gram行0只指支撑配对，不是物理jet0。完整P2/T1²、p/q/s全射影cover、D/d/F和原尺度费用保正文/快照；整个p0与pq0仍续实际高源。
 

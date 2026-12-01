@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **m0且X=κν²零厚面：首一y三次、非零纯t二十列必要式与三类整参数面排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-four-leading-coefficients-monic-cubic-twenty-column-pure-t-ordinary-condition.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-four-leading-coefficients-monic-cubic-twenty-column-pure-t-ordinary-condition.md)。四真实最高头共同普通单位给monic3；三原二次完整双射影模7证据与Koszul固定20列给R_X(t)非零、度≤280和全部原乘子。t2/t半/K2整面普通闭，ν²/Gν厚度和c/κ/真实位置仍保，0数学执行。
+
 - **p0且q开图的整个N2一次头零面普通排除，J在该图为单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)。唯一0.214445107秒精确全七源返回，完整二次域gcd1与固定F4成员；原raw+φ、11低源、12系数逆及完整原十五标签/尺度回填给1∈(I,p,J)D(q)。只付本图J，不称整个p0或311闭，成功不重播。
 
 - **p0且q开图的整个N2一次头零面：真实二次参数域与完整七原源一变量输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-quadratic-field-and-seven-original-univariate-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-quadratic-field-and-seven-original-univariate-input.md)。完整N2/P0/mean普通给V=m²、t2m²及J=−Lφ/(4m²(t−1)²)，φ=4m²+m+2；真P2付D=−2m(t−1)²F与F单位。全部七原行和未约化φ/尺度费用保，新唯一F4计算事前登记，未预判空性。
