@@ -1,0 +1,4 @@
+2026-12-01 05:09 UTC
+Continue actual D2 91-control parent cfb067e51f012989b750f6aef87a5c5b786278b9c7b6068c85f895ab2954f1f0 from source c0fdbaa7318ca6edfe4d9b10ddfd50fad5f3322c.
+The first run46580587353 produced all ten accepted positions and actual manifest, then its publisher rejected integer stage=1. The parser now classifies numeric stage identifiers as text without changing physical data.
+No whole closed proof or solver acceptance is inferred from that production.
