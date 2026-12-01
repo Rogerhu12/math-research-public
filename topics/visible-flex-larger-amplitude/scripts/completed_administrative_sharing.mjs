@@ -73,6 +73,23 @@ export function restoreCompletedAdministrativeSharing(doc) {
       }]));
       throw Error('Unknown ended metadata layout');
     }
+    if (Object.keys(value).length===1 && value.ended_admin_source_files) {
+      const [commit,prefix,names,omitGit]=value.ended_admin_source_files;
+      if (!/^[0-9a-f]{40}$/.test(commit) || typeof prefix!=='string' ||
+          !Array.isArray(names) || names.some(n=>typeof n!=='string'||n.includes('/')) ||
+          !Array.isArray(omitGit)) throw Error('Invalid ended source list');
+      return names.map((name,i)=>{
+        const path=prefix+name,ref=commit+':'+path,blob=git('rev-parse',ref).toString().trim();
+        const size=Number(git('cat-file','-s',ref));
+        if (!(size>0&&size<100000)) throw Error('Expected whole small original source');
+        const raw=git('cat-file','blob',ref);
+        const actual=digest('sha1',Buffer.concat([Buffer.from('blob '+raw.length+'\0'),raw]));
+        if(raw.length!==size||actual!==blob) throw Error('Original source bytes differ');
+        const row={path,bytes:raw.length,sha256:digest('sha256',raw),git_blob_sha:blob};
+        if(omitGit.includes(i)) delete row.git_blob_sha;
+        return row;
+      });
+    }
     if (Object.keys(value).length===1 && value.ended_admin_rows) {
       const [schemas,rows]=value.ended_admin_rows;
       return rows.map(([kind,...cells])=>{

@@ -109,3 +109,9 @@
 完整21370B支付两套实际spindle盘、真实全角metric/regular pole、完整闭core+凹球口、全局外球不等式→双侧normal管、四/八/五标号全E3配准下界；较缓输入给δmat>.525、D0<2.432及各相reach>.325。旧整g的具体球面deck阻及真正改后条的有限作用明确；补帽共同g尚未付。标准内正则性原引用已列，不把文献或局部椭圆性当全帽延拓。
 
 本条公共Actions真实CLI pull于2026-12-01T03:18:40.476763+00:00至fca76bba6e94ea2a25ad2d80ff2c5c0a7ea137a5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ADMIN173-nine-ledgers — Astra-larger-e4e2a2bf-20261126
+
+九份完整账本仅共享107个source文件身份与276个行政身份路径前缀；43份完整固定源文件及九份old/intermediate/new共70整件均核，逐件两级逆等全原字节，Run58原缺Git字段照原保留。所有科学值、预算、未知状态和非选token不变；读器旧5364B原样，仅加1074B元数据分支。扣完整说明净省30498B，未重计172收益；完整规格与root核对保控制目录。
+
+本条公共Actions真实CLI pull于2026-12-01T03:41:58.983392+00:00至6f8710a8788da0a8192a10b44490d81b276451c0后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
