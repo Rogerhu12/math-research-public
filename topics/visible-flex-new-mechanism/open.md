@@ -66,6 +66,8 @@ coherent固定g十一件d2086d83直接恢复24/300/0真partial及已匹配compac
 
 [完整三维端架流](results/R940B11-moving-spatial-frames-and-their-two-jets-on-the-whole-closed-trajectory.md)：Gaussian导数Gram严格正定给全空间光滑微分同胚，任意不同锚的值/旋转一导/零二导精确插值；三端双反转+独立中导点。FᵀG⁻¹F给全Dv/D²v界，未替具体reach证。同固定RK4全部六迹来自同一位置函数，双步差是有限误差读数；终弦球最近系数投影完整证明，保方向自由与独立所有整门。
 
+[H67 m3真实1形2纬及m2保全载荷](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md)：46592240352的m3独网η.1727553855、wholeD2.122584504/两手材下比.2303743314、κτ1.083845789/球−.3168448403，261545299265ns；档15459384243/71868B/cf69577d…。m2在原未改Cartesian父上误套新隐clock/slope门，档15458739965/8242B/ff4ea5f2…保存原费用；595c2096五件直接收该账，真实父全hV/XYZ不缩，只有非线性excess按γh且导乘γ，整D同样区分原载荷/修正载荷。最大可行dyadic γ每branch新选，原真宏父两手/两腿/全g按新候选测；绝不重跑m3。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
