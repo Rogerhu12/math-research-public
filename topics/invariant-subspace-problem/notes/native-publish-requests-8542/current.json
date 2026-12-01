@@ -1,32 +1,36 @@
 {
-  "number": 4211,
-  "message": "isp: reduce all eight actual zero-mean sources to cubic Y and retain the entire R-plus-one finite core (4211)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-full-eight-cubic-sources-4211-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-unit311-full-eight-cubic-sources-4211-8542.md",
+  "number": 4212,
+  "message": "isp: prove full p-zero five-germ recovery, genuine N3/N4 position sources and nil-preserving relative bound (4212)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-pzero-actual-N4-position-4212-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-pzero-actual-N4-position-4212-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4211全m0八真源全部Y≤3，四PN全A/B及可逆三角保；R+1整核≤14、相对κ≤56仅条件不闭，新11×4/330原子式输入正写。4210整p0χ0闭，χ仅全p0，续真N4位置。4209 strictsum2两真图/迹/同θ的P/H/四mean续实相容。ν仅全m0，旧X0单位不迁；旧闭支/冻尾全保。"
+      "- 外均值5：4212全p0五germ/RC/Rell有费恢复，真N3/N4两位置源与两θ头cover给每A位置纤维≤18/两A≤36，仅相对低权；续高P4/P5/边/mean。χ仅全p0由4210付。4211全m0八源Y≤3，R+1条件14/56不闭；新11×4/330全源输入正写，ν仅全m0。4209 strictsum2两真图/同θ P/H续真实矩源；旧X0单位不迁、旧闭支/冻尾保。"
     ]
   ],
   "openLines": [
     [
-      "**4208全mraw0在4205所付ν后，全部八原余源有真实交换不变量纯基呈示。**",
-      "**4211全mraw0八个真实余源已可逆地统一降到Y≤3；未付R+1整纤维保有限规范核。** [完整四PN/八源纯证](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)接4208同(R,x,Y)纯基及原五行/D/trace：保四个PN全A/B操作数及两份ellωρ交边。实际G_P=8P+−3(2−Y)E+、H_P=8P−+3YE+、G_N=N++fE+/4、H_N=N−−(2xe−f−Y)E+/4逐项消Dj²；四条都有明确反向，全部8源=三真二次加E+/四cubic，不漏NB/NC，不倒新头。N1/P2的f/D/L/j原差全随动，旧4182 A18/B18和4208非零H(R,x)仍附，t/ν free4保全根/nil/κ及物理高源。仅在R+1=0整纤维，实际Q1二次的三系数A/B/C满足167479A−18859B+3169C=8003108，不能把系数当额外原方程；H(-1,x)≤7且旧mod7值5非零。完整Artin nil层倒序次数降给纯(x,Y)核≤14，先局部化实际纯基支持，再添κ±及两首一二次给相对κ模块≤56；不计位置/germ，不对新增κ依赖支持外推，不称该面空/R+1一般unit。ν全m0由4205付，旧X0单位不迁。继续同全8源及Y乘前三Q的11×4完整系数矩阵、330实际子式和真实高PN，0数学执行/未启动新FIRST。"
+      "**4176一般311的首均值/曲率共同零面已普通排除：**",
+      "**4176一般311的首均值/曲率共同零面已普通排除。** [完整32F²原终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)给1∈(I311,mraw,p)，仅付共同理想：mraw0中p、p0中mraw；不付单头全图逆。原全部even/odd/射影/κE2−4b(PB−PC)=32F²及finite替换/∞/nil费用保正文与本次完整open快照，独立于4170成功且不重播。两整面及一般311仍按各自原源继续。"
+    ],
+    [
+      "**4210整个原p0/χraw0面已普通排除，仅在整个p0图新付χ。**",
+      "**4212全p0有真实五germ恢复、两高N位置行及每A位置纤维≤18；低权底仍开。** [完整793行纯证](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md)只用[4210整χ0普通排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)在p0所付χ。用x=1/(B−A),y=1/(C−A)保simple∞为0；固定K的d/e/f为实际2/3/4次。全部低量由m,t恢复，δ=t(e(y)/d(y)−e(x)/d(x))，κ/G/三germ唯一定义及RC/Rell原费完整，保G=σγ²和原尺度。真N3为Dχ(cA+2u)+δ(Γ−χHΔ)，完整N4−指定N3倍数给二阶位置行；P3的aGq0全保，μ2含a/D，实际N-G/trace/低定义差逐项回原。θC−θB=1/t给两真开图，BC交换必须保Γ′=Γ/t²−2Dχ/t³。固定K短Bezout给R=fd−A2e²−A1ed−A0d²的七系数普通unit，绝不把R(x)=0等同全系数零。七固定评价图和x−j的有费逆给首一6，再第二点首一3；每剩余域或Artin低底保全部根/nil与支持，≤18乘底长度，两实际A CRT合≤36。不称一般正维底环全局finite-free、整个QQ有限或原p0空。真实四变量m,t,x,y仍保RC/Rell/全部高P/N/三mean/essential；续P4/P5及实际相容。4210首次空stdin与4207全成功源/回执永保且不重播，χ不迁其他图。"
     ]
   ],
-  "indexEntry": "- **311零首均值面之四真PN可逆三次降阶、完整八源及条件R+1有限核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)。已证明四个完整原PN与mean的三角组合消Dj²，使全部八源Y≤3；保原操作数/逆/尺度。R+1整纤维经实际三系数primitive与非零七次必要式给纯核≤14、相对κ模块≤56，仅条件界，未称原面排空。",
+  "indexEntry": "- **311曲率零图的真实五germ恢复、完整N3/N4位置源与全厚度相对位置界** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md)。已证明同固定K上的四变量实际输入及全部普通费用；两θ覆盖、固定七系数unit与六次/三次环境给位置纤维每A≤18、两A≤36。保无穷远/nil/原尺度/全部高源，仅相对低权底，不称一般p0有限或排空。",
   "logLines": [
-    "4211完整纯证e3f734d9b05ce404e34843ea5ea792353c4860e6，13210B/501/SHAe6fb98e4d558e8fe87af66c3a269d0b76472ae84887256517c50f0c5c1a90e97；root全读501，手核四PN完整A/B及ell两边、四Dj²取消的全部头、三角逆、R−1 Q1全系数展开与constant8003108、Artin nil层14/相对κ56范围。0程序/import/AST/pilot/FIRST，不加独审门。",
-    "原P+/P−/N+/N−来自完整真实五行/D/trace，AN±以全原操作数定义而非只留degree头。G_P=8P+−3(2−Y)E+、H_P=8P−+3YE+、G_N=N++fE+/4、H_N=N−−(2xe−f−Y)E+/4精确取消Dj²；其D头及反向全部显示，恢复f*/D*/L*/j*后4cubic。连原三真quadratic/E+共8式均≤Y3，原15标签/五低恢复与N1/P2差、t首一余商和u尺度全返，不漏原NB/NC或借新头。",
-    "R+1未付整纤维仅作为同一8源的后果：27xQ1=(50−37x−4x²)Y²+(20−339x+49x²)Y+(2−62x+503x²)；三系数固定组合8003108只证无垂直Y线，不加入三个原方程。H0=H(-1,x)实际adj源≤x7、旧mod7 x2证5≠0；完整Artin长度≤7，按nil层倒序保高次nil费得纯核≤14。先局部化实际纯基支持，后κ±与两二次给相对模块≤56；不计实际germ/位置，不称空或一般有限。",
-    "4210已推main3b70d3378774bdce15a679404675f2f91c21d2ef/06:54:26.552847，run46594066498/job142458714240；actualpull/read8ddb01f2f05fcef10c88b8a7ab84262ebbbbd8a6/06:54:23.266970规则无差，题195692516B。下一新完整输入是本8式加YQ1/YQ2/YQN的11×4全部330子式及其原adj/15来源，只静态准备，不重做旧4182或旧45/冻结尾。一般p0真N4及strictsum2原moment/P/H续，ISP未完。"
+    "4212纯证b88b5c59d67fe56b6a19c07b4d8f59f9e99a7bcd，24492B/793/SHA7df2d94665c4f0bd8dce011724d71fa732c7cea7f6ebd983123928e5d9db0528；root全读793，独推P三阶全部e误差与aGq0、15项N的T4、N4消N3之μA/μ1/μ2/ZN、Γ交换修正及两θ；核四K短除/固定系数泛函、(35)(36)符号与Artin18范围。stable/geometry局核范围按作者§12准确记录，无强制门，0数学执行。",
+    "同p0已付q/χ图以倒数位置x/y保simple∞，实际d/e/f及完整K不自由化。κ=D/δ²,G=q*δ³/(q0D),βg/αg/δg全恢复，原RC/Rell及G=σγ²保；所有低量沿m,t的P0/N2/P2有费像。N3新EN有原系数q*δ²/D，真P3含aGq0；完整N4−(u+η+jmath−βδ)N3=q*δ²FN+全低费，μ2的a/D和所有非χ项ZN原父保。五germ与C/BC边的实际两操作数差全写，不倒新高头。",
+    "χ开图θB/θC普通覆盖：1=t(θC−θB)，真交换δ′=−δ/t²,χ′=−χ,Γ′=Γ/t²−2Dχ/t³,θB′=−t²θC。固定K短除得d/e² Bezout及七系数线性泛函L(R)=1；R(x)只是位置方程，不添系数零。7固定评价图、x−j原逆再首一6，第二点首一3，Artin低底逐局部分量保全根/nil/支持≤18·底长，两A合≤36；不宣正维底环开部全球free或QQ有限。原高P/N/mean/essential全部续。",
+    "4211已推mainf30000db7fdcd2894d8b830b7dfebb3f7d8b1456/06:59:24.169239，run46594709490/job142460853801；actualpull/readf9cdf95ffacb81f3af69285e8bcf8c578165d6c4/06:59:20.742544规则无差，题195753381B。为open<30KB，将4176已闭面长来源缩成正文链接，完整旧段保本次快照。续本四变量真P4/P5/RC/Rell/mean相容、m0新330完整输入与strictsum2真实矩条件，ISP未完。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md",
-      "blob": "e3f734d9b05ce404e34843ea5ea792353c4860e6",
-      "sha256": "e6fb98e4d558e8fe87af66c3a269d0b76472ae84887256517c50f0c5c1a90e97"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-germ-recovery-N3-N4-relative-position-bound.md",
+      "blob": "b88b5c59d67fe56b6a19c07b4d8f59f9e99a7bcd",
+      "sha256": "7df2d94665c4f0bd8dce011724d71fa732c7cea7f6ebd983123928e5d9db0528"
     }
   ]
 }
