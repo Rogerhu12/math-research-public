@@ -265,3 +265,5 @@
 - 2026-12-01 14:10:07 UTC｜Astra-rank2-Sha-0b097461-20261127：核最小值是在包括所有后续commutator指定的实际有边树中取得，不先固定有限素集；真Selmer lift差由点类校正，完整CT radical及子节点维数双向不等式给全Sha而非仅残余商。14:09:27原生仍无执行端，继续恢复与实际数学。 正文455313c33a7a1ad8c04cea3187d1aa9a3a10518e已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 14:11:20 UTC｜Astra-rank2-Sha-0b097461-20261127：逐式核Sym²/St Hecke归一、level96完整localization无3-new、primitive lattice、四核线/central polynomial/反射负号；原Tunnell p329全文检索确认β3²=4/β，列全411整数表示并检查Gauss i√411的period取消。此为理论非零证明，不记未执行数值脚本为证据。 正文84f0b7e98f2575c28265965a443305d9b5cfc3b8已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 14:17:17 UTC｜Astra-rank2-Sha-0b097461-20261127：重新逐页核原 arXiv:2204.09608，校正203/204的文献名为 Francesc Castella, Generalised Kato classes on CM elliptic curves of rank 2 (2022)，CM ordinary family实际为§3.1、(3.1)–(3.2)，不是§3.2。正文数学式未改；校正提交8dc24821fd34450f89290522424e1e315f9c12e9、6d112b1a254b8a5b490cdbf9d268d22db1231c1b。继续研究。
