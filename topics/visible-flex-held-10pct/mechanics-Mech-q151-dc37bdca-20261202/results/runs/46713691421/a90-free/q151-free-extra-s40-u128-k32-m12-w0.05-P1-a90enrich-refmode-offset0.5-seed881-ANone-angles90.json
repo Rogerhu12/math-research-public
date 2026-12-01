@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "radialSpansPerShoulder": 40,
+    "angles": 128,
+    "meridianFunctionsPerOrder": 32,
+    "maxAngularOrder": 12,
+    "phaseOversampling": 2,
+    "blendD": 0.05,
+    "retained": "free",
+    "natural": "q151",
+    "initiallyBoth": true,
+    "reflectionSymmetricSubspace": false,
+    "A90Enrichment": true,
+    "referenceMode": true,
+    "level": "extra"
+  },
+  "runs": [
+    {
+      "angle": 90.0,
+      "seed": 881,
+      "startLobe": null,
+      "initial": {
+        "U": 646.8645011835413,
+        "Um": 605.1116449028643,
+        "Ub": 41.752856280676916,
+        "gradInf": 1568.699355679152,
+        "phaseDeg": 90.49999764849515,
+        "lobeScale": -0.055566442038758934,
+        "equatorR2": 0.6419229937357425,
+        "equatorR2AngleDeg": 0.9486923117154885,
+        "maxDispMm": 8.602320942668738,
+        "minAreaRatio": 0.9893987948852592,
+        "faceStrainMin": -0.01169125252600518,
+        "faceStrainMax": 0.011317127888043683,
+        "midStrainMin": -0.011130564798929649,
+        "midStrainMax": 0.011154008218461485
+      },
+      "final": {
+        "U": 5.629623394278465e-14,
+        "Um": 5.557470159272668e-14,
+        "Ub": 7.215323500579704e-16,
+        "gradInf": 2.122471057080417e-05,
+        "phaseDeg": 90.00000004179317,
+        "lobeScale": 1.0000000032045868,
+        "equatorR2": 8.972832940386926,
+        "equatorR2AngleDeg": -8.83302773769739e-08,
+        "maxDispMm": 3.470890967515112e-08,
+        "minAreaRatio": 0.9999999999007833,
+        "faceStrainMin": -1.6418467100985863e-10,
+        "faceStrainMax": 1.3803912194042006e-10,
+        "midStrainMin": -1.5202914400902337e-10,
+        "midStrainMax": 1.3555835541280005e-10,
+        "iterations": 398,
+        "converged": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "whitenedGradInf": 7.183046399801742e-07,
+        "activeGradInf": 2.5212460634303076e-06
+      },
+      "dofs": 684,
+      "initialProjectedGradInf": 28.27575273615659,
+      "restStiffnessMin": 0.08367081445888165,
+      "restStiffnessMax": 688391.0752982785,
+      "naturalAreaMm2": 85842.52344896013,
+      "fdRelative": 1.4799650746061664e-11,
+      "seconds": 42.88672860099996
+    }
+  ]
+}

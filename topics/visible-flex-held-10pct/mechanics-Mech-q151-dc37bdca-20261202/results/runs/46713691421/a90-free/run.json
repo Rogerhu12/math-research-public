@@ -1,0 +1,13 @@
+{
+  "run_id": "46713691421",
+  "job": "a90-free",
+  "source_sha": "5698e89dfe47e1263895e5d98c57f4ebf5b88e45",
+  "hashes": {
+    "q151-free-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-a90.npz": "430b55abced4701d503ef69100d22855f057ce56dd17fd8e297567122b87f210",
+    "q151-free-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-a90.npz": "b21f16c58a3250a3f2ec4cda1ead7612761b4d967f931fc54577d73754034707",
+    "q151-free-extra-s40-u128-k32-m12-w0.05-P1-a90enrich-refmode-offset0.5-seed881-ANone-angles90.json": "4804d8f4557ebfef8b5f1839e92ac8652e4061467e3e5481d0aab6f404e2479b",
+    "a90-source.json": "fa404bf75aa0bf29abfe0df424125e8e297fb3fd6ff0f6911dd5ffc0ad2ef2b2",
+    "q151-free-fine-s28-u96-k24-m10-w0.05-P1-a90enrich-refmode-seed0-ANone-angles90.json": "69c0ee862376b0a890e32502e38337610d15bd80f53e925fbdee618a4f5479f2"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
