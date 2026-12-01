@@ -1,11 +1,7 @@
 {
-  "request": "Retain the original R450 third field and bind the actual compact direction, then solve all physical heights and certify the selected field.",
-  "prior": {
-    "run": 46596949542,
-    "verified_parent": "fb1bba80",
-    "independent_compact": "78722e9e",
-    "accepted_released_steps": 0
-  },
-  "science": "8318c129c9c3533d670cc55941b134d890b48b48",
-  "workflow": "dbacf5abf8300bc4002d9bee524add749a3ae72d"
+  "request": "After run 46598546274 ends, replay only the recorded post-height directions and run four individually reported full physical contact solves, releasing the true reflected inner rim. Pay the complete fixed metric and normal tube on the selected field.",
+  "predecessor_run": 46598546274,
+  "predecessor_job": 142473656858,
+  "science": "b91542d68d1b90ddfec5d4efa23b09282006f8d9",
+  "workflow": "bbfe1c81910c5579d913a0e3febc960f9aa165de"
 }
