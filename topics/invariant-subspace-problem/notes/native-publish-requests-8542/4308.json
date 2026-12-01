@@ -1,0 +1,30 @@
+{
+  "number": 4308,
+  "message": "ISP prove the full original p-zero diagonal monomorphism and all-thickness Artin bounds 24 and 72",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4308strict大p0最后规范z对完整前系数的双副本普通差为0，任意底单态射/全Artin24与固定τ72，不宣大图空。4304共同头闭，只续十ℓ开/28相容；S8成功/旧S288与AH6冻不播。4306unit311整J_X五图恢复及三权两位置输入、4302两半闭。原311 p0κ/9240与38模块未完输入续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4307四邻严格唯一2+2总和二",
+      "**4308四邻严格唯一2+2总和二的整个J0=I+(p)已给最后规范z的全底普通对角唯一性及全Artin24/72界；原相容仍开。** [完整对角/24证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-normalized-diagonal-monomorphism-and-full-Artin-fiber-24.md)先在共同头商以真H3/P5和六矩恢复整个活动列，再以完整H8及gcd(h,D^8)的原幂清分母还成纯帧多项式，普通提升z−z0=E+Σℓ_i r_i。两真副本逐项支撑逆差除以z−z′，与ℓ_i(z−z′)=e_i(z)−e_i(z′)合成原对角身份，故任意底单态射。固定ArtinT下由[4307 conductor](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-RNC-head-conductor-octic-support-and-Artin-fiber-length.md)与真实局部化满射得A=C′，lenA≤24lenT，固定τ物理≤72lenT，含全部非零nil/两帧/原28及FbarZ。只计原明列坐标，不作一般底满射或绝对维数断言。4304十头共同零现已闭，只续真正ℓ开相容；旧27行/K/ρ0修订/幅度去重及完整P-H/四mean历史保归档。"
+    ]
+  ],
+  "indexEntry": "- **4308. 已证明：整个严格p0图的最后规范坐标对完整前系数具有任意底普通对角唯一性，全Artin规范长度≤24lenT、固定τ物理≤72lenT。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-normalized-diagonal-monomorphism-and-full-Artin-fiber-24.md)小图全重数分母消去后提升到大图，双副本原支持差与conductor给单态射及Artin系数像相等；不宣一般底闭浸入或大图排空。",
+  "logLines": [
+    "4308独立手工稿cf01c14fa0aa749a73f397929b8f3bfd9c76a617/10135B/108/SHA4e6d9697…，0执行；规范z=cfrχ与4291查询Z严格区分，前系数C保完整retained/rest/权/实际第二查询及支持。",
+    "共同头商上真ν/f、实际xi与Γ由原三查询/六矩恢复，六W分量的纯帧分母D以Hb=gcd(h,D8)完整重数、Hg=h/Hb及普通(5)付款；Hg1零环退化也保。选欧氏U把W还原纯多项式，得到大图z−z0=E+Σℓr，所有小图逆先按原候选/误差消去，不给大图增逆。",
+    "两个共享完整C的原副本，各自真实支撑逆差按−(s−s′)/(ss′)与原定义误差返回，ℓ(z−z′)=e(z)−e(z′)给完整普通对角等式，任意非约化底单态射。未把独立幅度η三个根误认唯一。",
+    "固定Artin底，完整二次/真实支持仍A=C′+C′z，conductor使Σℓr∈C′，故A=C′，全部厚度24lenT、η³固定τ72lenT；原28余式/FbarZ/尺度及两帧全保。4304已闭共同头不重开；只续其真实开补相容。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-normalized-diagonal-monomorphism-and-full-Artin-fiber-24.md",
+      "blob": "cf01c14fa0aa749a73f397929b8f3bfd9c76a617",
+      "sha256": "4e6d96973d1ce76be084e1237842e1c7a3ad28ee9ffd5b1b11c5a97852816509"
+    }
+  ]
+}
