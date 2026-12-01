@@ -670,3 +670,5 @@
 - [B1四真hull原g全环](notes/2026-12-01-r940b1-connected-original-metric-annuli-in-all-four-returned-endpoint-hulls.md)。
 
 - [新宏负K两环](results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md)。
+
+- [旧完整rim严格帽内距障碍](results/R938-narrow-horizontal-rims-force-short-intrinsic-cap-paths-on-the-new-bonnet-sphere.md)。
