@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：ad29b09e4dd975676c7834a5983c529959188ef5**（2026-12-01 14:37:03 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：9a1c56f9fdacb301d1d4ce1a1d71cf5e8abfb3bd**（2026-12-01 14:38:47 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械复核前置；具体数学疑点照查。topic要求未公认来源须库内完整证明。
 
@@ -15,6 +15,8 @@
 [完整H前态](handoff-archive-2026-12-01-before-original-Fricke-cubic.md)逐字保留原全部公式及历史链；[完整open前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)保所有公式、条件和运行pins。[open](open.md)、[结论索引](results.md)为当前入口；压缩不撤零支或量词。
 
 ## O1/O4：原两whole、真实高形状与指定根
+
+[R1755](results/R1755-original-second-layer-period-parameter-global-Cartier-and-whole-transpose.md)将1753真τ₂的辅助准备消去，实际低窗τ₂/c=E(pF/(tG))。在真反向环带控制全部Gauss负位后，相对Cartier逐普通/SS/t0/b0/三Tate尖给Eη/W=c₀−μR/(3P₀²P)；原Norm锁c₀=−μe_tr/3。因此τ₂/[μ]=Ξ(W(1−p(e_tr+R/(P₀²P))/3))模p²，所有高p倍槽均由已定R/P和物理首位决定。两整J的差/p经(8)转置，(9)准确回原Ny、G★及共同δ；先whole合并再I内/p，第三端及两导零支不撤。消除了辅助参数，不以全域留数单位、非恒R/P或第二层迹断指定失配。
 
 [R1753](results/R1753-original-cyclic-p-square-Gauss-layer-terminal-carry-and-complete-whole-readout.md)把同一源u=g(s)/f(s)=pℓ、ℓ=cz的真实双对应接到第二Gauss零层：Q=p(p+1)个非回头循环p²目标及唯一回头s。全部Dwork块保n*=(p²−1)/3至pa−1末端带和去回头的ℓv^(Q−1)，由此普通全p²迹与原p迹模p²相同，而V(v^p)模p³准确读原ℓ_r、P2及全P3（含β1）。低窗相对取槽以真实τ₂=cC₂/A₂给p⁻¹∂zTrΠ_J^(2)=J modp²；对原两Jtot先整合whole再I内/p，保G★、浅第三端、全部临界上尾和同一δD，恰读原Ny。没有由常字符单位、非恒形状或第二层长度推出指定Ny非零。
 
@@ -60,6 +62,6 @@
 
 新单边探针DONE：[回执](notes/2026-12-01-fricke-edge-frobenius-finite-probe.md)，run46663643213/job142699583781。18素数/531边，仅p59 gcd=Y+43，原d19固定边真零（t36,J19）；不能当恒单位。其余gcd1，全部共振/Frob式及p47原c_p全系数相等；全边ε+已由1754二十四次幂纸证。不重跑，三共同零未付。
 
-新j1728低det探针DONE：[回执](notes/2026-12-01-j1728-low-determinant-finite-probe.md)，run46666993986/job142711556234。43..2003全部150个p≡3mod4中D=40G_(p−3)δG_(p−9)+21G_(p−7)δG_(p−5)非零；p103第二δ零、p199第一δ零，逐项单位不可用。原两高槽/粗盘中间项另须完整纸证，有限D非零不排全p或整盘。不重跑。R1755真τ₂的R/P/Norm校准稿已读，接续登记。
+新j1728低det探针DONE：[回执](notes/2026-12-01-j1728-low-determinant-finite-probe.md)，run46666993986/job142711556234。43..2003全部150个p≡3mod4中D=40G_(p−3)δG_(p−9)+21G_(p−7)δG_(p−5)非零；p103第二δ零、p199第一δ零，逐项单位不可用。原两高槽/粗盘中间项另须完整纸证，有限D非零不排全p或整盘。不重跑。R1755真τ₂的R/P/Norm校准已登记。
 
-root独占main，非快进按最新头/规则立即续推；1680重复撤出。R1753原二层Ny迹与R1754真共振/Frob式均已登记。全局深部及指定三向余式继续。14:06真实pull已读，下一请求14:30已发、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。
+root独占main，非快进按最新头/规则立即续推；1680重复撤出。1753–1755均已登记，1756全局高槽与1757真Hecke外行继续。全局深部及指定三向余式继续。14:06真实pull已读，下一请求14:30已发、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。
