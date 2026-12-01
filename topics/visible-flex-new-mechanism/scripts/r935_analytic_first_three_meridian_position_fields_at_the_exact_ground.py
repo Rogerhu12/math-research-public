@@ -68,7 +68,7 @@ class Plan:
         far=i+2;R2,IV,Rp2,T2,L2=self.G(far)
         end=i+3;ge=self.sp[end];rr=self.rs[end]
         R3,I3,Rp3,T3,L3=self.G(end);z=rr.z;S=rr.S
-        ks=[0,2,4,6,8] if order==2 else list(range(1,14,2))
+        ks=getattr(self,'second_order_harmonics',(0,2,4,6,8)) if order==2 else list(range(1,14,2))
         if channels is not None:
             if any(k not in ks for k in channels):
                 raise ValueError('requested harmonic is outside this response')

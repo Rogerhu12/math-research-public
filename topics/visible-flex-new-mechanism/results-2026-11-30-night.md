@@ -502,3 +502,5 @@
 - R935 [常数border的非零共振积分及混合D](results/R935-the-constant-border-gives-a-nonzero-meridian-moment-at-an-exact-angular-resonance.md)：二次能量有向界、显式M/r下界和D=−ellJ。
 
 - R938 [双向整像弦图及移动实体的阻断步](results/R938-a-distance-graph-of-unlabelled-landmarks-on-two-complete-physical-images.md)：独立O(3)未标记下证与有限正分离可检出。
+
+- R935 H106 [真双模选择与双独立物理端八件源](scripts/r935_move_both_complete_physical_ends_of_the_new_double_meridian_octic.py)：真实新中体冻结g，完整S5/R拼接及各自有向端证。

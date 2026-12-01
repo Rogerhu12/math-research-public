@@ -140,6 +140,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [两完整像的双向弦图](results/R938-a-distance-graph-of-unlabelled-landmarks-on-two-complete-physical-images.md)：每真landmark在另一整像任意胞选伙伴，颜色可复用同胞；两侧真弦区间扩2e无交即删边，全彩团穷尽为空证明所有O(3)/平移的δE>e。双向密点细胞对某个正e有限完备，但不保证任给e<δE可检出。四面体显式相姿界和双可动实体SOC阻断用于新Cubic真实父；未把凸包面代替实际整末表面。
 
+- [H106新双模输入与真两腿](scripts/r935_select_an_exact_simultaneous_third_and_thirteenth_meridian_and_its_mixed_cubic_ray.py)：八源c2048c以真H99/六新odd归档起步，真二维收缩和12偶响应之后测混合四次；未证双零时仅保存实际二进制有限场，不授真模。新binary中体仅一次冻结g，两独立完整Cartesian端和S5+固定R拼接给同一C²时间位置；每端自己的整D、两O3及独立末径像差另真包。尚无新实际返回。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

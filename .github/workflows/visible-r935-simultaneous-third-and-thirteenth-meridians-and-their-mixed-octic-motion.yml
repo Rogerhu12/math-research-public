@@ -1,0 +1,129 @@
+name: R935 two new genuine static meridians and mixed closed-sphere motion
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-simultaneous-third-and-thirteenth-meridians-and-their-mixed-octic-motion.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-simultaneous-third-and-thirteenth-meridians-and-their-mixed-octic-motion.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-r935-simultaneous-third-and-thirteenth-meridians-and-their-mixed-octic-motion.json
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-simultaneous-third-and-thirteenth-meridians-and-their-mixed-octic-motion.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install confirmed dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Bind each scientific module and the exact shared meridian response
+        run: |
+          jq -r '.source_sha256 | to_entries[] | "\(.value)  \(.key)"' "$PROJECT/$CFG" | (cd "$PROJECT" && sha256sum -c -)
+      - name: Restore the old positive ground and the separate true bordered thirteenth norm
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          for key in source operators; do
+            id=$(jq -er ".$key.artifact" "$PROJECT/$CFG")
+            sha=$(jq -er ".$key.sha256" "$PROJECT/$CFG")
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "$key.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+            echo "$sha  $key.zip" | sha256sum -c -
+            unzip -p "$key.zip" summary.json > "$key.json"
+            test -s "$key.json"
+          done
+      - name: Select a new simultaneous meridian input and evaluate its mixed equations
+        run: |
+          python "$PROJECT/scripts/r935_select_an_exact_simultaneous_third_and_thirteenth_meridian_and_its_mixed_cubic_ray.py" --config "$PROJECT/$CFG" --ground source.json --operators operators.json --out result
+      - name: Preserve all completed static returns and the separate current cost
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: double-meridian-static-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
+  shape:
+    needs: select
+    if: always() && !cancelled()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-r935-simultaneous-third-and-thirteenth-meridians-and-their-mixed-octic-motion.json
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-simultaneous-third-and-thirteenth-meridians-and-their-mixed-octic-motion.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install confirmed dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Bind each scientific module and the exact shared meridian response
+        run: |
+          jq -r '.source_sha256 | to_entries[] | "\(.value)  \(.key)"' "$PROJECT/$CFG" | (cd "$PROJECT" && sha256sum -c -)
+      - name: Restore the actual same-run static result and its saved finite physical fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          url="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100"
+          a=""
+          for pause in 0 3 7 15 25
+          do
+            sleep "$pause"
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" "$url" -o artifacts.json
+            a=$(jq -r --arg p "double-meridian-static-$GITHUB_RUN_ID-" --argjson n "$GITHUB_RUN_ATTEMPT" '[.artifacts[] | select(.expired==false and (.name|startswith($p))) | . + {previous:(.name|ltrimstr($p)|tonumber)} | select(.previous<=$n)] | max_by(.previous) | if .==null then empty else [.id,.digest]|@tsv end' artifacts.json)
+            if [ -n "$a" ]; then break; fi
+          done
+          test -n "$a"
+          id=$(echo "$a" | cut -f1)
+          sha=$(echo "$a" | cut -f2 | sed 's/^sha256://')
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o operators.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$sha  operators.zip" | sha256sum -c -
+          unzip -p operators.zip summary.json > static.json
+          test -s static.json
+          echo "RESTORED_SHARED_ANALYTIC_RECEIPT $id $sha"
+      - name: Freeze the selected binary octic and move its two complete physical endpoints
+        run: |
+          python "$PROJECT/scripts/r935_move_both_complete_physical_ends_of_the_new_double_meridian_octic.py" --config "$PROJECT/$CFG" --static static.json --out physical
+      - name: Preserve the two free endpoints, all Cartesian powers, and the held measurements
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: double-meridian-physical-${{ github.run_id }}-${{ github.run_attempt }}
+          path: physical/
+          if-no-files-found: warn
+          retention-days: 7

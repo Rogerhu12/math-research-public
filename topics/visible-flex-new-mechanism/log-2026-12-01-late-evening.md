@@ -246,3 +246,14 @@ Markov n²及Cr=r(r+1)/(r−1)^3给归一u(0)=1的小区u≥1/2，重得d(1−d�
 根全文独核ec348056。紧致正像上最小刚体姿态存在；任同一姿态Hausdorff≤e会给所有颜色伙伴且每对弦差≤2e，故全彩团不存在严格推δE>e，允许反射、任材料伙伴及同胞重复。盒端点整数距离给有向区间；预算尽只记未决，参数改变必须重包位置。正δE的有限可检出证明以双向稠密landmarks、真非空细胞和所有区间超额→0，紧性产生零distortion对应并由极化延为O(3)，未误称任给阈值完备。
 
 四锚S的最小奇值s>0、双径≤D时，TT−SS条目≤3Dγ，k=9Dγ/s²<1给极因子Q及||T−QS||≤||S||k/(1+sqrt(1−k))；根逐步核其余伙伴误差和双向ell-net补项。宽胞的边区间相交不被当作同一实际伙伴选择。两物理端共享仿射列时，用完整胞内long chord支持下与short chord凸包+余球上给SOC阻断；必须覆盖所有赋值、原二进制数据再验整图，初末都可动。仅数学新证；下一真实实体计算将实做整数图，未称已有新δE证或完整厚度/等距。
+
+
+## 2026-12-01 — H106新真3/13输入与两个独立完整物理端的八件源
+
+<!-- reviewed-publication-key: r935-eight-sources-for-a-new-simultaneous-meridian-and-two-independent-physical-legs -->
+
+稳定四核c878由terminal唯一整核：同T0两border、域外严格norm转移/失败新残差、加权二维自映收缩、12偶新真逆与zero primitive、极化三响应、两cofactor工作反次序/Euler及无平方根五次相容；已核711a weighted_mean(k−2)接口，analysis和selection实际physical_degree均54。根仅核cfg/WF与新增两物理核，不重复已核科学图。
+
+根全文读b5888d与eb41b6，并对Chart/jd/unary、read/anchor、FourierBody/true_diameter/squared_lower实际依赖逐项核。新径因子先严格正；Cheb/Fourier全材球盘二jet同一字段，自由Legendre×球谐和三W分量皆双端独立；同一二进制系数的有理径向包、整初D、归一有向Davenport两奇偶、真实末弦−整初D给独立全像下。训练采样D只用于提案，held以全初D向上取.1D重测自己的κ/球；参数全保存，新旧费用分开。根指出二腿必须空间R对齐后，最终56f2ace只补实际F(s,n)=Y0(1−S5(2s),n)和R Y1(S5(2s−1),Rn)，R=diag(−1,−1,1)，双方中点同X(n)、两时间jet为0；cfg21a91只改同entry SHA。
+
+WF211fea固定真H99 46708516823/15520706023/SHA84457…/302911723755ns与独立odd真15523974636/15605683690ns；source sha256绑定当前H106 Plan0e990与实际H105 weighted711。select保存真实静态/有限系数/费用档，shape只恢复同run正确档，失败也保已完成字段；双零未证不得称成功。八件仅新科学输入，无先验实际改进、有限完整等距、reach或两幅达标结论。
