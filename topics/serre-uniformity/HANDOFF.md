@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：72ee28e46e68d1aa88875e5110501d0c0fd94582**（2026-12-01 02:32:18 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:05:54至2b62b6cc，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0205.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：0ab92327d5ee62ec198a761ddff7d738d76eef4f**（2026-12-01 02:44:08 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 02:05:54至2b62b6cc，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0205.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近02:05:54已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
