@@ -1,0 +1,61 @@
+{
+  "number": 4286,
+  "message": "ISP record unique AH six-source initialization failure and preserve unfinished new inputs",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4285 strictsum2真实三rest/权三CRT及c/a2/Li/shiftedδ4单位保。4286记AH6唯一run46728774617初始化fmpz JSON失败，0.057066s/1/0源，未进入全六RAW及全部数学尾，原FIRST不播；续新实际P4/余mean。4284整Xi共同M0纯权64/联合230400，五真源S32完整新输入待登记。4281纠p0迹κ/9240，全25/33尾仍未完成；八模块小清单保notes。旧成功/冻结不播，ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机19:50:49仍不可用；GitHub19:26恢复。公库19:50:42/55真实pull/read fb446e3c038c2ddd370cdfe1dfb2980d83c67f09，两README未变；新发布仍真pull。AH6唯一数学run46728774617初始化失败，[准确回执](notes/2026-12-01-strictsum2-entire-AH-six-source-S48-FIRST-initialization-failure-receipt-8542.json)。私库run46727919431于19:45:07真pull/read109fb256a396f6d939a3e12b01c4d56d193942c6，README未变/QUEUE准确/clean；[运输回执](notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json)。next20:45:07。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4285严格总和二",
+      "**4285严格总和二共同RNC一次头全J已付真实三权CRT及a2/Li/shiftedδ4；原物理相容仍开。** [完整775行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md)保全四步递推、实际K/Γ/query及有限(xj−ξ′)差商；三h_j整乘积含Ev项给Fc=2(r+1)c³+(r³+3r+6)c²+6c+2−r，三权与三rest理想普通双向。旧r−2=8u a_b付c/a2，原H2付Li；高query付Da+(ρ−ν)[δ4+(2c/Ub)f4 πb]，只付整shifted头，不迁b块δ4单逆、不额外乘3。[4286唯一AH6失败记录](notes/2026-12-01-strictsum2-entire-AH-six-source-S48-FIRST-initialization-failure-8542.md)：run46728774617于19:50:43初始化fmpz JSON失败，0.057066s/exit1/0源；全六RAW、GB、列、S48及普通返回均未执行，4283原FIRST不重播。续新实际P4/余mean。[4279全六矩](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)的AH≤48/EK-EQ/实际i恢复与同固定tau≤1728保；全四K/P6/H/四mean/28-FbarZ/Γ/尺度/nil仍同点，旧成功/冻结不播。"
+    ]
+  ],
+  "logLines": [
+    "4286准确失败回执：完整登记4283的唯一数学run46728774617/job142934024955于19:50:43.869553启动，0.057065982s/exit1/RSS35828；E1=epoly(ONE)的指数fmpz不能JSON序列化，0 stdout/0源/未进START。前一workflow语法失败0job与本次实际进程严格区分。",
+    "全六RAW、十支持、整个AH GB/基、两源列、S48及原六父返回均未执行；不登记数学结论、不续播原FIRST。4275/4279/4285纯证明保，继续真实新P4/余mean及共同M零面五真源新输入；后续不同flint输入只显式整数元数据转换，不泛化截断有理数。",
+    "保存八模块UNFINISHED小清单，只记源hash/缺口；全p0的实际33父、25列、φ^e/全积尾及唯一入口尚未完成，未登记运行。三旧恢复目录JSON仅删行首缩进，逐值与全部非缩进字符守恒，保存小回执，不执行其数学。",
+    "本机19:50:49仍无可用环境，公库数学前19:50:42及4285发布19:50:55真pull，两README未变；私库19:45:07实际按时成功/QUEUE唯一准确。每次发布实际pull并记录已读提交，按规则继续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-entire-AH-six-source-S48-FIRST-initialization-failure-receipt-8542.json",
+      "blob": "1b9f7c557c0ea216bf14c1637c8325280d5150fd",
+      "sha256": "147c4cf1127b3c92bd3218e31911f4e0699a249995d45d0e89d672610b6797e3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-entire-AH-six-source-S48-FIRST-initialization-failure-8542.md",
+      "blob": "10424bdb8595ec2d3a16d177edc49a3338cdec0f",
+      "sha256": "4a8e6eb91ebb909465277d298dbc870944ed5351a21b499b9525c9a2e4fbb310"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-pzero-high25-eight-module-UNFINISHED-checkpoint-8542.json",
+      "blob": "d2b554439acbcdf2a67306a53f5cb2865cca1735",
+      "sha256": "14027b1822e50f6b4d02b6206cc979a3c68ef0043f2239cdd187f98ddf51d5ea"
+    }
+  ],
+  "compactJsonIndent": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43674463008-1/complete-actual-recovery-publication-manifest.json",
+      "blob": "218a799cab24569080f89a0629bbd692c1531c5b",
+      "format": "r150-saturated-third-global-complete-actual-recovery-publication-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-third-global-actions-789f/43672221411-1/complete-actual-recovery-publication-manifest.json",
+      "blob": "c52a6b83e1e2dece47853efe1f7f050fbc81e95c",
+      "format": "r150-saturated-third-global-complete-actual-recovery-publication-v1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-saturated-second-page-actions-789f/43662590949-1/complete-actual-recovery-publication-manifest.json",
+      "blob": "dec50b20feb03df17b4cfce3b125ee5382ebb23d",
+      "format": "r150-saturated-second-page-complete-actual-recovery-publication-v1"
+    }
+  ],
+  "compactJsonReceipt": "topics/invariant-subspace-problem/notes/2026-12-01-actual-recovery-catalogue-indentation-receipt-8542.json"
+}
