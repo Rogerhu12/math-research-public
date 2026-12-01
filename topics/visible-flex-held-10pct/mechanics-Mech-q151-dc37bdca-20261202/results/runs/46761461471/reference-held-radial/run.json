@@ -1,0 +1,13 @@
+{
+  "run_id": "46761461471",
+  "job": "reference-held-radial",
+  "source_sha": "1b2a1c26c298a7ad840a24aba3f58d55197b139b",
+  "hashes": {
+    "E96/radial-convergence.json": "325bdd34e6bcfd8d4e19d8d3d171640984e7caa608dccce6c55d2ccb1d5cce86",
+    "E96/solve-C1-K104.json": "c1d59d9bc28621902524093d2504c09d804a704ee1c81ea8399bf650e891d66c",
+    "E96/predecessor.json": "855cef7ca3313a2689e01d61e5163fb6a67611e3f2c7837dce273e47b7f72c75",
+    "E96/fixed-local-global104-G4.json": "05472fc104215d96a6f08b6d642f1ed542dcd86689c085fdbe536e50fbea47b1",
+    "E96/C1-K104.npz": "d4b378e8491786267145e65f289dde001e02e46726225bee2824390ea853b2ec"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}

@@ -1,0 +1,12 @@
+{
+  "identity": "archived K104/E48",
+  "filesSHA256": {
+    "C1-K104.npz": "4140c4c46681360d4712dc8d02dcc526873a9ccf31af1f721be778a085a5d640",
+    "solve-C1-K104.json": "77171cff34daf3b9867ff3668ea60610b2151634a754346bcd34d8ef734728ca",
+    "fixed-local-global104-G4.json": "797b09feef72f8183d78f4846fa6cf7f06a0aa3f574042d9e5340f7b7929e9cf"
+  },
+  "sourceCommit": "5e63944290fda2e288e71b1b99f8578f07c76acc",
+  "runId": 46749608839,
+  "artifactId": 15542817719,
+  "zipSHA256": "b47790e2f9f69016d216762d3188c7f52973c8209983e618087bf16924b5a630"
+}
