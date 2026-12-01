@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H71实际一符号与4阶残量](results/R935-one-strict-elliptic-cubic-sign-and-the-measured-fourth-spatial-order.md) 46604466139：真参数job142493621092/15465218379/447636046823ns仅证C(1/8)>0，C(0)跨0，q*未成。物理job142493620665/15465880356/149621854192ns同旧g c673：原7自由支0保η.203848/严材.165521；四阶初型6保η.292768/材.186138、κτ1.307538/球−.488269。实前三四系数峰1.35e−12/6.25e−10/.0020553/1.772486，须先真解大4阶，不能充五阶问题。两各全末态保档，继续高meridional与真独立phase修正。
+[H71实返→H72两首相](results/R935-higher-polar-wronskians-and-two-independent-elliptic-first-bending-phases.md) 原46604466139参数仅C(1/8)>0、C0未定；两物理支0/6、四阶真峰1.77248605，各费/档保原实际note。七件51fdd仅新配q0第6谐并用加权对偶误差，已付正端沿用；8个未查高谐以双解析端Wronskian全b夹区新判。两真实旧轨迹原样收，同一c673 g的aligned/quarter两独立首速，以Gauss+近极/零模正交先重配3、4再5，恢复支及两新支各自全D/幅/κ/球。符号与频率条件未成功前不授真四阶解；全宏族未成。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) m2 46596762293/15463080746，原2470737453ns/新700754866016ns；角负真3形2纬，η.271226/严格材.287745/wholeD1.979413、κτ1.06402/球−.254754。非线性±各0形1纬，η.125425/.154094、严格材.207024/.209402；G纯场近机器但E/F未过。m3旧1形2纬及261545299265ns仍独立，直接收完整各态。
 
