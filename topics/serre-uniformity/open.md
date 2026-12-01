@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1643](results/R1643-original-Robert-unit-Selmer-equivalence-and-next-CM-value.md)以适用于坏p的原CM有理秩零BSD及任意p的逆定理，给c=t=0恰中心值p单位；非零中心赋值是Sha[p∞]阶的偶指数。s3/4原B的同一Robert加权和非零恰普通Sel_p零，正根数零读数迫c≥1。s3若首高权L_a∈p，下一相邻权整且L_(a+e)≡−3L_a/(2p)；若首值单位，下一权赋值−1。未把第二权单位转作第一权单位，全部中心零与正赋值支保留。
+
 [R1640](results/R1640-original-ramified-central-value-and-the-same-torsion-orbit.md)s3同一p挠轨的二次加权Dlog和给坏模型真中心值的整收敛式(4)，满导子pf、ρ微分/实周期及同Pg归一全保。首层L_*≡−(ϖ^((p²−1)/2)/√−p)L_g，单位由真挠点固定、平方≡−1；故原B的同一Robert真单位可直接读坏p中心值。中心单位才给Sel=0/实际非pth；中心零或正赋值支仍保，未靠复高L非零排除。
 
 [R1639](results/R1639-original-depth-three-ramification-and-the-high-weight-Robert-unit.md)s3用圆分二扭A_g=A_*^(−p)保同D，原V角色为χ_g^a、a=(p²+1)/2。实际反号点深度1/2给原Kummer唯一上下跳a；同一Teich参数把Artin精确读作Γη(a⁻¹D_a)。满导子Robert真单位读非零高权代数L_g，阶乘先在特征零真消。L_g为p单位才迫原c=t=0/w*=+1及实际B非pth残值；Sel非零或w*=−1迫L_g正赋值，未排正赋值支。
