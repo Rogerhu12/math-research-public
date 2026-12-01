@@ -144,7 +144,7 @@ def phase_curves(results,out):
     fig.text(.063,.89,f"Uniform 0.60 mm wall   |   Height 150 mm   |   E = 1.3 GPa, ν = 0.38   |   {summary['n_angle']} angles, order {summary['gauss_order_native']} per shoulder interval",
              fontsize=10,color=MUTED)
     for ax,field,mult,title,ylabel in ((en,'U_J',1,'Stored elastic energy','Energy (J)'),
-                        (tq,'restoring_torque_Nm',1,'Restoring torque on the phase','Torque (N m)')):
+                        (tq,'dU_dalpha_Nm',1,'External driving torque dU/dα','Torque (N m)')):
         ax.axvspan(180,360,color='#edf2f4',zorder=0)
         ax.plot(a['alpha_deg'],a[field]*mult,color=BLUE,lw=2.2,label='A  q151 natural shape')
         ax.plot(b['alpha_deg'],b[field]*mult,color=RED,lw=1.6,ls='--',label='B  rotation-based natural shape')
