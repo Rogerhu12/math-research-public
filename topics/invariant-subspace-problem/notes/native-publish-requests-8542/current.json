@@ -1,36 +1,32 @@
 {
-  "number": 4196,
-  "message": "isp: prove whole square-column face has a finite nil-preserving necessary ordered-position core (4196)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-strict-sum2-full-finite-position-core-4196-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-strict-sum2-full-finite-position-core-4196-8542.md",
+  "number": 4197,
+  "message": "isp: prove m-zero square-zero high-source Gram units and full nil pure-position relation (4197)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-mzero-Xzero-N3P3-pure-position-4197-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-mzero-Xzero-N3P3-pure-position-4197-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4196整个strictsum2 JΦ真实配对Hankel给Ω原源，固定115阶R(w)非零/度≤2080及R²原返；全nil有序位置core≤599040，χ0≤768另保，权/幅度相容续，外秩4开。4195 Fm整面普通闭，a/A/q/J/F−m仅p0付，A2,-6高源续。4192 m0X0 kBunit，ν²保/高N3P3续；4186纯t/4181/4177保；4175等边闭/4171冻。"
+      "- 外均值5：4197 m0/X0真N3/P3、实际六列Gram付detG5/G，原normal二次与K导数给非零R_A≤62、R_A²全ν²原返，pure-A基≤124；kB已付/全图未闭，续N4。4196 strictsum2 JΦ全nil有序必要位置core≤599040/χ0≤768，权幅度相容续/外秩4开。4195 Fm整闭，a/A/q/J/F−m仅p0付，A2,-6高源续。4186纯t/4181/4177保；4175等边闭/4171冻。"
     ]
   ],
   "openLines": [
     [
-      "**4193整个JΦ实际四位置恢复：**",
-      "**4193/4196整个平方列JΦ：全部有序必要位置已有限，权/幅度未计。** [真实配对/Hankel/全nil位置核](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md)沿真双极式及已付Dpos恢复g4。真实两组atom矩的同块比值给(4R−trR I)²标量，固定Ω=e3ᵀ(4adj(A0)A1−tr I)²e0按完整ET²原返；第六矩/独立g/γ误差全保。k(w,r)以mod5全头Gauss证有理不可约；原K/Sym5全mod13手表给k(−2,−1)=0、Ω=4，13整Gauss付不整除。固定115×115伴随得非零R(w)度≤2080、R=A k+BΩ，只把R²=A²k²+Ω(2ABk+B²Ω)返J，保e²。首一R²全重数≤4160、完整r6/Dpos Fitting和4×3×2根塔得全有序五点必要位置core≤599040，旧∞/r0保；χ0旧≤768不重算。仅位置有限，不称物理图有限/空；全P/H/mean/实际权与五尺度继续。"
-    ],
-    [
-      "**4195整个p0新增F−m单位，a/A/q/J原付款保。**",
-      "**4195整个p0新增F−m单位，a/A/q/J付款保。** [整Fm原排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md)以真N2三因子、S2面含odd平方两mean、半权真P0/P2与真实BC运输，保全部nil/恢复矩阵/raw均值头/q下降。4194唯一run46582995306/job142421930114 0.063878679s/0，27低/七整除、gcd8而固定S16成员及全ordinary返；源d2c3c218/输入6f3301e0/[全回执](notes/2026-12-01-unit311-pzero-equal-means-half-seven-FIRST-complete-return-8542.json)保，成功不播。4190/4191旧A0全成功及精确源保正文/归档。新增头只p0付款，实际A2,-6高系数/其余权继续，未称一般311空。"
+      "**4192整个m0/X0上真实B梯度头零面已普通排除：**",
+      "**4192/4197整个m0/X0：kB及实际Gram头已付，pure-A全厚必要基≤124。** [真N3/P3/六列Gram/完整位置源](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)保ν²不改ν0。已付kB后，完整N3/P3用显示ν差给T3与T0/T1的原配对费；实际第六confluent列det旧单位，Δ6=ΩdetG5−gᵀadjG5g中g=A+νB，保全部ν²付款detG5及G=(C−tB)²+4tFell，不付F/ell单头。p单位付有限A/f；同K前三列normal、γλ³及真实齐次双simple值给完整二次QZ，Z=1/(T−A)保∞。原w/r导数交式及两个全首一余商定义非零整数R_A≤62，A4/mod7手表值2；准确只R_A∈J+(ν)，平方式全原返R_A²∈J。全重数/支撑纯A必要基≤124不计其它位置/权/尺度；所有低恢复/高原N/P继续，整X0/m0/311未闭。4192 kB原常数证书和4186纯t/八even精确源保正文及归档，0数学执行。"
     ]
   ],
-  "indexEntry": "- **整个平方列JΦ的全部有序必要位置有限，保全部平方厚度** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md)。实际成对极式→Hankel固定Ω普通相容，原K有限手表与两个Gauss论证证Ω不含不可约k；固定115阶伴随得非零R(w)≤2080、R²完整原返。全重数/支撑Fitting/r6/24根给纯位置core≤599040，条件χ0旧≤768另保；不计权/五幅度，不声称原图空，0数学执行。",
+  "indexEntry": "- **m0平方零面：真实N3/P3、六列Gram普通付款与非零纯A平方来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)。保ν²全部线性费用，真实六列det单位经g=A+νB付五列Gram与G；同K完整normal二次保simple∞，两真导数余商定义非零R_A≤62。全原差给R_A²成员，纯A基≤124；不计其余变量/不称整图有限空，0执行。",
   "logLines": [
-    "4196刊geometry全800稿9f9923280b8117995ab78207cb841cf3212b083d，20784B/800/SHA7457184c8f02c99de225815ede4c6c6f0b6352c332922f8fc1dbfca988a153d8。root全读并手核原K逆公式/两查询多项式、完整Sym5六行及两6moments、M/D、mu6/nu6、H0det、rho/Newton/平方/Ω4和平移不变；同块比值/第六矩差/ET²原费、双Gauss、固定115阶及全nil塔均核。stable此前仅独核显示Hankel尾，不扩大其review范围。0程序/import/AST/pilot/FIRST。",
-    "整个JΦ不用e0或χ0：真实两组atom矩保全部γ，c1/c0同AB/CD且差为旧单位；H0实际Vand头付款，H1=H0Rat+全E给Ω固定(3,0)项的完整普通表达，ET²与g_rec第六矩费均保。原k对r content1，w1/mod5三次无根且两假定头不降，Gauss证QQ(w)不可约。K和Sym5只2/5分母，w−2/r−1模13全原表Ω4；13整Gauss付k不整除Ω，不以单点代全域结论。",
-    "固定112列r^j k+3列r^jΩ的115阶方阵，以degB<3/互素证满秩，允许Ω降头；伴随定义R=A k+BΩ，deg_w≤2080。原只付k²，故保R²=A²k²+Ω(2ABk+B²Ω)原返回。初始R²首一≤4160全重数、旧w支撑Fitting、首一r6、实际Dpos/全部有序4×3×2根塔，必要纯位置core≤599040；所有旧∞/r0/独立g/K/尺度费保。权/实际幅度和全P/H/mean相容仍开，χ0旧768不重算。",
-    "4195首次push被并发main拒后立即真pull --rebase至c95556f22a8a58e53a45f3803c5d76b59c44b664于05:30:31.046180，再查root7995/topic5fbd无差异并更新H，第二推26456b7e0551b14b3ca31a0f1cd349b9e9eb630c于05:30:33.328419成功；run46583430175/job142423387840，topic194623831B/H9642/open30033。4194完整成功不播。续本位置有限核的真实权/相对幅度、m0X0高N3/P3和p0 χ0/其余高系数，ISP未完成。"
+    "4197刊stable全735稿7128371e5f4266d6f7e36e9ed848e8644514c1ce，20234B/735/SHA089dd762b408e75a87d1f994b4b0987b2e016c95e62ed72e70df4baa9625708d。root全读并手核原DP/完整N3与ν差、a23−pu3系数、实际N*五配对/六列Vand、Δ6整环block及ν²、G4展开利用z=−b−ct全部消项、裸Gram/normal/齐次二次和两余商原费。0程序/import/AST/pilot/FIRST。",
+    "仅mraw0/νraw²0范围且先接4192 kB原逆。实际N3/P3给g_i=A_i+νB_i；六真实confluent列det旧unit，Δ6=ΩdetG5−gᵀadjG5g的所有A_iA_j/ν交/ν²费保，故detG5和Ω均普通付。奇行block再给κ²detG4=(C−tB)²+4tFell单位，F/ell不各付。p真曲率unit排A∞厚面，同K前三Gram逆构造N_A，真实γλ³投影与norm全费付rhoA，不把Gram行关系当实际向量零。",
+    "完整2f³K(N_A,V(T))=(T−A)³Rhat，Z=Y/(X−AY)保simple∞；rhoA旧见证令QZ首一，两值eB/eC完整源只在J+(ν)，所有和/积/判别式nil费保。原K0/K1两首一余商及w−r/t真germ交式定义R_A=rhoA5(l1k0−l0k1)，全度≤62。root逐坐标手算A4/mod7的N=(1,5,0,0,2,5)、K乘回(5,5,3,1,2,1)与(T−4)³(T²+2)，两Q余式6Z+6/2Z及R_A(4)=2；仅证非零。R_A=RI+νRν平方完整返J，必要pure-A全重数基≤124，不把精确ν0二次免费传wholeX0或计其它变量。",
+    "4196实际pull/read8802a01289eeefc1f205930a55d29b98fe3f3493于05:32:27.406914，root7995/topic5fbd无差异；首推a8444d57a7db855e093bbb92a05f8782a9002a5a于05:32:31.182547成功，run46583686160/job142424229477，topic194693155B/H9658/open29857。当前无数学运行；4194等成功不播、冻尾不续。续m0X0真N4/尺度、strictsum2真实权及相对幅度和p0 χ0完整高源，ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md",
-      "blob": "9f9923280b8117995ab78207cb841cf3212b083d",
-      "sha256": "7457184c8f02c99de225815ede4c6c6f0b6352c332922f8fc1dbfca988a153d8"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md",
+      "blob": "7128371e5f4266d6f7e36e9ed848e8644514c1ce",
+      "sha256": "089dd762b408e75a87d1f994b4b0987b2e016c95e62ed72e70df4baa9625708d"
     }
   ]
 }
