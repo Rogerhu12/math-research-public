@@ -590,3 +590,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根完整独立核f0a86e全文。饱和高场Φ的切/径两特征值正，d项还控制U零处切导；修正O_C²(t^9)/O_C²(t^10)严格保原七阶（连原有误差保留，不冒新的高阶等距证），全六迹链式项与坐标x/[c+λᵐ(x²+v)^m]^(1/2m)关于x正、关于v符号单调，四角有向端包有效。A1可自由或单列保首速；same native middle/S5两物理半区保C²，饱和不授厚度。
 
 从f''+8ρ''/ρ f=0、f=S²A逐项推得4SU²A''+16S'U²A'+[−48U²+16S'UU'+8S(2UU''−U'^2)]A=0。两正半解在c的log-derivative差H进入ground二次型边界项，H正/零/负分别真ground正/零/负，奇端limit-point和紧resolvent保证严格。实际盒C0=b−1−2a+4d<0且d>0令P'''括号根异号，R先降可后升但终−4，故ρ″仅一次正→负；前HF主根b导在零严格正，对两全b脸异号才存在唯一branch，未算face不宣已证。原k13正盒不重算，primary/C3/第五面不互相替代。
+
+
+## 2026-12-01 — 整向正面链的真实内深度与四标空间导
+
+<!-- reviewed-publication-key: r938-a-positive-closed-facet-chain-for-the-depth-of-an-actual-surface-point -->
+
+根完整独立核7d5bade：非空正系数三角链每面N·(a−s)>0使投影不遇0、各为正取向小球三角；原边整数抵消在细分所有径向交弧后仍给每个开弧两侧同重数。S²正则区域重数恒正（有一正面给非零），闭像遂盖整球。每方向射线有面点距离≥最小plane-gap，正反ray保证s在conv，故半径r整球入conv。
+
+中心到真实s付e_s、各真实材料点到共同dyadic代表最大e_i由support一律扣除；N范向上整sqrt保有向。闭链不要求是实际凸壳边界，也不信Qhull朝向/组合自动正确，不正或不闭仅该提议不给正界。移动平面导n·(Σβ_iδp_i−δs)完整四点、projection落外则β可负，不能截成正权。既有深度Lip2给δE≥(新深−443/5000)_+/2，仅此量，不代g/reach。
