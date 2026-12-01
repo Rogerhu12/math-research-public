@@ -166,3 +166,9 @@
 - 固定6×6 K0逆与Möbius核逐项手算，H最高十次/低两项零，H/w²=H8首项−21/2560/常项−21。纯底全厚≤8，经4298真实匹配纤维≤4给selected≤32/nil≤16/双厚≤8，所有28高余源、两primitive、原支持/尺度保；0数学执行，新真实第三查询未迁旧joint。
 - 4297唯一run46750067412/job143010389225/attempt1实际21:33:08.163096→21:48:11.508683，903.3453801109999s/exit1/RSS6120600KiB，stdout1577/stderr1102；仅START、PREPARATION(wDegree58,base174)。source236 tildek(Y)→nf→idx字符串化时900s TimeoutError，11源/66列/全部wν闭合/S边/S288/普通DAG全未返全冻；实际pull/read36691ef5…两README未变一并保存。
 - 4299唯一半八触发helper8d17361b…/run46751463851/job143020507933，pending后在行，尚无数学返回。为容量只删除三份已固定旧JSON的行首缩进，全部值/非缩进字符/身份校验不变并保存审计，不读/执行旧数学；每条结论分别真实pull/commit/push，非快进立即rebase循环。
+
+2026-12-02 05:51 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4301完整N自项零恢复稿12a6b3ce2c3b593989eeda737c080f59e6aa5c8d，13701B/294，SHA5a624ae5…；较静稿e38332d4…仅明确线性列与Veronese实际列之差的四原父。真极化配对给3cV与四列左逆，固定Hermite矩阵和L1²普通回返付h,L(1..4)共同单位。
+- 全部N11的6步伪除逐项付s_i^6C−D_i及五余式，P1..5完整隐函数三次递推给h^9C−D0；29次鸽巢和有限几何和直接给C−C°的全原乘子，h0闭面21。无新评价头逆假设，不用第二位置构造C°，无数学执行。
+- 实际simple mean给原四次P_y；h0后四系数共同单位却仍留一次odd L1y4。恢复s/y/幅度的真实逆误差及四Veronese父同时进入全Gram/D/d/F/P16/N11/五mean有限乘积差；原BC、两simple边界、原m/gamma/kappa与忠实lambda二次及最后Z保。只闭恢复问题，不称整J_X空。
+- 固定28模块p0 UNFINISHED快照488c9db…10572B/259 SHA29dc6da2…，当前实际源273311B，全部28文件并存，历史23与旧pins保；不是FIRST、0执行/import/AST/pilot。全原33/实际列与分母差、全部字段投影、完整入口尚待绑定，继续后续新工作；成功/冻结旧输入均不播。

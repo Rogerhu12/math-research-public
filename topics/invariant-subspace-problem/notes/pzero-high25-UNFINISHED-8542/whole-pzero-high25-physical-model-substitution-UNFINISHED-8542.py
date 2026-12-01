@@ -67,6 +67,7 @@ def make_physical_model_substitution(runtime,ordinary,kernel,scales,context,A,j)
         coefficientField=kernel.field.field_id,
         polynomialCoefficients=coefficients,finiteCoefficients=raw_coefficients,
         finiteEvaluation=context.get("RAevaluation"),physicalEvaluation=evaluation,
+        finiteInverseEvaluation=context.inv("RAevaluation"),
         evaluationWitness=inverse,physicalRA=at_x,ordinaryDividedDifference=divided,
         substitutedZ=Z,startModelRows=kernel.generators,
         fourPhysicalImages=images)

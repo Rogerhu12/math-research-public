@@ -1,0 +1,259 @@
+{
+  "status": "UNFINISHED_STATIC_INPUT_NOT_REGISTERED",
+  "createdUTC": "2026-12-01T21:41:45Z",
+  "mathematicalExecutions": 0,
+  "importsASTPilots": 0,
+  "firstRegistered": false,
+  "inputGoal": "whole original p=0 with all 25 physical residuals and all 33 original labels",
+  "supersedesCheckpoint": "8632d0ee1f85eac8c35028ba17b02aa4ca5119ed",
+  "historicalEightPinsRetained": true,
+  "moduleCount": 28,
+  "modules": [
+    {
+      "name": "arithmetic",
+      "filename": "whole-pzero-high25-arithmetic-UNFINISHED-8542.py",
+      "blob": "21dbaef216e1554f0f77203fd1821f314bab03ac",
+      "bytes": 18549,
+      "newlines": 454,
+      "sha256": "971273ba3796ac898db63b368e545d796c11cf3f6f8175b6b698cd8f5d4dea69"
+    },
+    {
+      "name": "finite",
+      "filename": "whole-pzero-high25-finite-UNFINISHED-8542.py",
+      "blob": "8b0fd6c28989d0f67984a67b1e47368ed1c07355",
+      "bytes": 19215,
+      "newlines": 401,
+      "sha256": "6cfa89b019784ab4709309a33b0b13d6c3f955efd067f35b27f02479bea241bd",
+      "supersedesHistoricalBlob": "c844d862197244fcdf616bdc0337f2227ad08265"
+    },
+    {
+      "name": "zmean",
+      "filename": "whole-pzero-high25-zmean-UNFINISHED-8542.py",
+      "blob": "7d297d9bf527ba2ba55319b300491d850878e984",
+      "bytes": 6256,
+      "newlines": 141,
+      "sha256": "b5a95ce46edb014d0192253b31f55c8cce0fa714c35079e7a0c492273a87526c"
+    },
+    {
+      "name": "original_model",
+      "filename": "whole-pzero-high25-original-model-UNFINISHED-8542.py",
+      "blob": "cefa73291905f25fee9da66ffc9467114e511867",
+      "bytes": 17666,
+      "newlines": 393,
+      "sha256": "ebbfb03bcf649bb897400575d3c4cafd426abd2d75db8ef8116fd500f2e08d71"
+    },
+    {
+      "name": "weight_dispatch",
+      "filename": "whole-pzero-high25-weight-dispatch-UNFINISHED-8542.py",
+      "blob": "43aa469d83dd07f6542f96bbe217905906d2d858",
+      "bytes": 18973,
+      "newlines": 391,
+      "sha256": "8f7d740a2fd8051b076a38939b0f2c238c424956f63d9a4dc065a4f3e87d7ee4"
+    },
+    {
+      "name": "position_dispatch",
+      "filename": "whole-pzero-high25-position-dispatch-UNFINISHED-8542.py",
+      "blob": "3518f8f5ba1a14e20992956a16f5f164ebf1437c",
+      "bytes": 13958,
+      "newlines": 298,
+      "sha256": "43377adfbdd99fff94ee9c7c45ba63c0f4b3dddf4d7080faf2137847f49d0e9b",
+      "supersedesHistoricalBlob": "a3412710366fb43f7a4d407a279b8974344e5e5d"
+    },
+    {
+      "name": "model_kernel",
+      "filename": "whole-pzero-high25-model-kernel-UNFINISHED-8542.py",
+      "blob": "af3b95b6a0aa2fdb1daab714ffaba248abdbbef3",
+      "bytes": 10377,
+      "newlines": 201,
+      "sha256": "3899fec4308cc5a930a41a372723ab206f4c2fd4da2dd96a485722f3ab16f289"
+    },
+    {
+      "name": "ordinary_expression",
+      "filename": "whole-pzero-high25-ordinary-expression-UNFINISHED-8542.py",
+      "blob": "c43c22cf61f91dd0cb4a500fc712eab837693a4c",
+      "bytes": 18606,
+      "newlines": 401,
+      "sha256": "de6653259dfae81564ab2318c407e5e1bf43e6b370934be36bbc826b9979c116"
+    },
+    {
+      "name": "whole_column_scan",
+      "filename": "whole-pzero-high25-whole-column-scan-UNFINISHED-8542.py",
+      "blob": "cdce9062b074d7ff54ed85e6f145b8166f1d13a9",
+      "bytes": 7809,
+      "newlines": 136,
+      "sha256": "028632179e78d3b76de0d2158b04feb1500caee8415255a77b09a5f2e19e0f3c",
+      "supersedesHistoricalBlob": "5dd892dc8782e250508eb425313ea3d5a0a94d61"
+    },
+    {
+      "name": "finite_fraction_transport",
+      "filename": "whole-pzero-high25-finite-fraction-transport-UNFINISHED-8542.py",
+      "blob": "10037b54235f8afaf78b050cba1234b032c65735",
+      "bytes": 9842,
+      "newlines": 192,
+      "sha256": "bd194c47670cdf10f8d73d52050b38cc215b5ea6165f2dab281db0ddb4121ca2",
+      "supersedesHistoricalBlob": "1a9362889241d01b95894b5766cae80acb61e7bf"
+    },
+    {
+      "name": "original_factor_return",
+      "filename": "whole-pzero-high25-original-factor-return-UNFINISHED-8542.py",
+      "blob": "b95e7cf3e16e11dcedc69e9d62c291d7139a35d9",
+      "bytes": 9236,
+      "newlines": 174,
+      "sha256": "1fc1b63300cb8382b2716d3cde05495ba08746fa293a282e36a2130c9db896b0"
+    },
+    {
+      "name": "full_implicit_c",
+      "filename": "whole-pzero-high25-full-implicit-c-UNFINISHED-8542.py",
+      "blob": "7a0770d1de8a3c4677acf82335a8d9172577ee2e",
+      "bytes": 8905,
+      "newlines": 178,
+      "sha256": "706c03cab761a383e07aa4afca20107d6dbcef98eab78dd26e9e912972080030"
+    },
+    {
+      "name": "denominator_payments",
+      "filename": "whole-pzero-high25-denominator-payments-UNFINISHED-8542.py",
+      "blob": "e4c38a8e6f9a4212a92d5f18335f4878d34faece",
+      "bytes": 6959,
+      "newlines": 145,
+      "sha256": "609b3f527f46a38842e2134c531559467e62a9b17b372984800328f1ed323788"
+    },
+    {
+      "name": "full_support_table",
+      "filename": "whole-pzero-high25-full-support-table-UNFINISHED-8542.py",
+      "blob": "15af5e2a93e0eec2cea7d37bb33e988ed6c4db8f",
+      "bytes": 6084,
+      "newlines": 107,
+      "sha256": "610d4941ef26a2c13853b13f40f5a75d94ce00af5e6eec1b8ad1dab53bc1de3f"
+    },
+    {
+      "name": "chart_member_return",
+      "filename": "whole-pzero-high25-chart-member-return-UNFINISHED-8542.py",
+      "blob": "8ec54349bf75df85aa9165dcfb837933174530dc",
+      "bytes": 7313,
+      "newlines": 132,
+      "sha256": "a3eaf08421416e7e31a82c57140f04ab2c2d9da6840bbd5d460ee26329089cb0"
+    },
+    {
+      "name": "physical_33",
+      "filename": "whole-pzero-high25-physical-33-UNFINISHED-8542.py",
+      "blob": "2c17ec2e3f4adac90677e438976b694cde72d747",
+      "bytes": 8107,
+      "newlines": 145,
+      "sha256": "3f9d15e44b483e8977ffd89a2a5c2dfd8bd391976b573ab0e27a34bba11c3a86"
+    },
+    {
+      "name": "original_scales",
+      "filename": "whole-pzero-high25-original-scales-UNFINISHED-8542.py",
+      "blob": "d4b8647e6c957f176250be65a69932cdac006473",
+      "bytes": 8716,
+      "newlines": 160,
+      "sha256": "61bf272a8227f392d274197d3bbb9efacfaec1ae7c1b4fa434286d1e8845b38c"
+    },
+    {
+      "name": "physical_model_substitution",
+      "filename": "whole-pzero-high25-physical-model-substitution-UNFINISHED-8542.py",
+      "blob": "e328a913131ca5eb0d9f7b41ee3e2fa56ed000f7",
+      "bytes": 5989,
+      "newlines": 111,
+      "sha256": "14b087f0f022a58f9f185eccf28d5fefb439e666ad34b54ad2fcf25a4f52c52a"
+    },
+    {
+      "name": "pure_original_return",
+      "filename": "whole-pzero-high25-pure-original-return-UNFINISHED-8542.py",
+      "blob": "2e3ee61b9531fcf693abf761f1180bd1a567f013",
+      "bytes": 7474,
+      "newlines": 131,
+      "sha256": "47050cec4ad43e8a01e5e788f3564a095d4bece870f2e100205d87026d1ba5de"
+    },
+    {
+      "name": "whole_runtime",
+      "filename": "whole-pzero-high25-whole-runtime-UNFINISHED-8542.py",
+      "blob": "c13c080d19a9578ea0f06dc556a975588e7f927d",
+      "bytes": 10597,
+      "newlines": 222,
+      "sha256": "0a4fc5a617ff5a60286e32466f190adf3b9fc2eb9aeec3e5e25696e2b821eca4"
+    },
+    {
+      "name": "field_gluing",
+      "filename": "whole-pzero-high25-field-gluing-UNFINISHED-8542.py",
+      "blob": "2f87b50376f5152388cf9ce27c47ed42440dc642",
+      "bytes": 6486,
+      "newlines": 117,
+      "sha256": "b4bb65ff48ef46127176a2ee9debecb6595ef26e3c99e4338b1dfc9bb7d7f5fe"
+    },
+    {
+      "name": "twentyfive_physical_differences",
+      "filename": "whole-pzero-high25-twentyfive-physical-differences-UNFINISHED-8542.py",
+      "blob": "91aa6b1c46cae2b798faf2d01512d02aece8082e",
+      "bytes": 6926,
+      "newlines": 126,
+      "sha256": "da2ae39513d066d5928f30582fc6b3478a780a90a76469cd5042c76e8ee3fca9"
+    },
+    {
+      "name": "scoped_model_descent",
+      "filename": "whole-pzero-high25-scoped-model-descent-UNFINISHED-8542.py",
+      "blob": "01f2b3adf9236002396c7d287e2f2dc8f825af5c",
+      "bytes": 7265,
+      "newlines": 129,
+      "sha256": "69097b4c61392611b767f98fa7f15e2d5a16f5de1d7b3e843620af2fbcc95bc2"
+    },
+    {
+      "name": "ordered_quadratic_return",
+      "filename": "whole-pzero-high25-ordered-quadratic-return-UNFINISHED-8542.py",
+      "blob": "56870fa5d11ee89ca79a34ea337a99f71de91820",
+      "bytes": 3098,
+      "newlines": 62,
+      "sha256": "b2fe25e5dd474a0085bdf740631710570430aa79ce781b4b7918ab9ad8db47ff"
+    },
+    {
+      "name": "monic_six_return",
+      "filename": "whole-pzero-high25-monic-six-return-UNFINISHED-8542.py",
+      "blob": "0c1d43c1f1135161e80a59cd52f139012e0e5e54",
+      "bytes": 4060,
+      "newlines": 76,
+      "sha256": "1b8dafe2724174fe3f1c2906c4409bff9a2b04bbc966259b93808b40ad2c6f50"
+    },
+    {
+      "name": "scoped_weight_values",
+      "filename": "whole-pzero-high25-scoped-weight-values-UNFINISHED-8542.py",
+      "blob": "5d989d6ce5af3d0620f559237a96094630f8c255",
+      "bytes": 5325,
+      "newlines": 93,
+      "sha256": "19be330eccde637ebc5b196b44cc3771843ad7269027b45ac8fe0593dba5ed2e"
+    },
+    {
+      "name": "named_weight_lifts",
+      "filename": "whole-pzero-high25-named-weight-lifts-UNFINISHED-8542.py",
+      "blob": "9a2fd60e8db04d9da5616eca28720ce267e87ac5",
+      "bytes": 13419,
+      "newlines": 273,
+      "sha256": "78baf40787e6bd373ed8577e53fd70dc04c3fb2de125e8b07265aa1647128af8"
+    },
+    {
+      "name": "true_physical_targets",
+      "filename": "whole-pzero-high25-true-physical-targets-UNFINISHED-8542.py",
+      "blob": "63b181aeab7bbb9237b73ea4a6c6dcd0b88cad46",
+      "bytes": 6101,
+      "newlines": 113,
+      "sha256": "b6912fbfd87fa09ea221de542266335bd4b147dbb51a2eb6e4ea4e114bfc16dd"
+    }
+  ],
+  "remaining": [
+    "Instantiate the recovered-to-true coordinate differences for all query/Gram operands, every paid denominator, and their precise actual original parent maps, including both simple-node permutations.",
+    "Supply all physical old-unit lifts, field chart trees and all projector/tower restrictions for every factor and A; bind all support witnesses, including positions from both restored columns.",
+    "Complete the resource-bounded single entry, lossless graph with all current classes, proof and fixed input configuration; do not register the unfinished snapshot."
+  ],
+  "budget": {
+    "singleProcess": true,
+    "innerSeconds": 900,
+    "addressSpaceGiB": 6,
+    "outerSeconds": 960
+  },
+  "sourceArchives": [
+    "78600a2afc8a77f4eedf040e33d5a2df92ec475a",
+    "d2b554439acbcdf2a67306a53f5cb2865cca1735",
+    "8632d0ee1f85eac8c35028ba17b02aa4ca5119ed"
+  ],
+  "totalModuleBytes": 273311,
+  "scope": "Unfinished static sources, zero executions/imports/AST or pilot of any mathematical source. A physical chart unit is only its projector until all model/field/A fees return; no whole-p0 or Hilbert ISP result."
+}
