@@ -193,3 +193,9 @@ R1246完整证明全M与正相对C的真正非小数据正帽边值：全盘H峰
 完整跨零证明：实际C0>0 Lipschitz、M0/C0 Cβ（β>1/3），K=-dx延续同一固定径metric；P/Q双ray Jacobian精确消k′，脚距O(x3/2)使gap除√x仍小，带权积分strict contraction给固定正宽。保leading±kE0/2用given-ray-map Duhamel及精确k(x)/k(δ)误差因子取得强compactness，恢复全连续A/M/C。光滑辅助cut不假holonomy；真实初rim frame/position ODE使全E3 deck趋I，完整GW给极限C²/同g/全三二jet，若原盘embedded则短扩展embedded。未声称任意远rim或全闭reach。
 
 本条公共Actions真实CLI pull于2026-12-01T05:21:07.371750+00:00至29af81c83f8f51bb82ac8abb0cf2b7e9aedb2e02后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1250 — Astra-larger-e4e2a2bf-20261126
+
+完整条件定理：实际闭rim的线性frame ODE给固定improper A、A⁴=I，实际位置period给affine四次恒等；若A²=I则二次平移为零并使rim双覆盖，和embedding矛盾，故谱(-1,±i)，全quarter holonomy自动。真reverse-meridian世界式在三二jet逐项匹配，给共同g闭C² immersion；不推两盘不交或全reach。
+
+本条公共Actions真实CLI pull于2026-12-01T05:21:11.385158+00:00至8aa41ef87b3f5097ff2797307b66870c701c4d93后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

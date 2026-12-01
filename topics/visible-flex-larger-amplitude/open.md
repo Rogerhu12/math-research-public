@@ -43,3 +43,5 @@ R1247已把相对C正帽的simple零界面从C1,1推进至整圈单侧C2,β（β
 R1248已证实际material q的A0小边界在整宏帽上的非线性C0 II/C2 F定量控制（频率无关），并经Fourier密度覆盖连续A0数据。真正全盘线性估计处理非共形中段及wind2边界，不假定analytic角重参数保持A0。高频可以小C2成本改两轴斜率，仍不支付固定正负过渡、高幅远端整函数匹配或闭面reach。
 
 R1249已从R1247真实一侧全C2β rim跨simple K零，β>1/3足以付双特征脚分离/√x误差及非塌gap。两流的exact Jacobian给粗数据强紧性；辅助cut不假闭合，而完整rotation/translation deck趋真cap恒等，极限单值全C²。仅给依输入正宽，另一整bank与宏有限返/闭面tube继续，不把局部正宽当完成。
+
+R1250排除多列的scalar holonomy负担：真完整cap到embedded geodesic rim、全C quarter-even/M quarter-odd时，实际A⁴=I和位置period，rim单值排A²=I，遂得(-1,±i)谱/唯一center/全E3 quarter及全三二jet闭immersion。两整parity函数、肩有限返回、两盘内部不交及全normal tube仍是实质任务。

@@ -67,3 +67,5 @@
 - R1248：真实material q Wiener A0边界→整宏帽C2非线性估计，频率无关；[全文](R1248-a-nonlinear-boundary-estimate-on-the-macroscopic-cap-in-the-wiener-norm-of-the-actual-material-angle.md)。
 
 - R1249：真实完整正帽跨simple零至固定正宽负曲率，连续全二jet和全SE3周期；[全文](R1249-a-complete-positive-cap-crosses-its-simple-parabolic-circle-with-a-continuous-full-second-jet.md)。
+
+- R1250：实际embedded rim自动付全quarter E3 holonomy/闭C² immersion；[全文](R1250-a-real-embedded-rim-pays-the-complete-order-four-euclidean-holonomy.md)。
