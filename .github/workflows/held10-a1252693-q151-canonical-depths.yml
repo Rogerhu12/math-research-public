@@ -173,6 +173,9 @@ jobs:
     - name: Bind the archived .4 root, develop its collar and solve the longer original core
       if: steps.paid.outputs.paid == 'true'
       run: python -u "$TOPIC/scripts/resume_a1252693/tail/q151_feedback_collar_stages.py" --root "$RUNNER_TEMP"
+    - name: Certify each available original finite deep disk in a single physical frame
+      if: always() && steps.paid.outputs.paid == 'true'
+      run: python -u "$TOPIC/scripts/resume_a1252693/tail/q151_core_stages.py" --root "$RUNNER_TEMP"
     - name: Refresh and compare both rules before preserving the return
       if: always() && steps.paid.outputs.paid == 'true'
       run: |

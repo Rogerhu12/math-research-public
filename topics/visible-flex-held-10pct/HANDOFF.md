@@ -5,7 +5,7 @@
 ## 授权、规则与读头
 
 - 最新实际公开 pull/规则检查：**e4c18b720f8ace16f0e22a8b8874cab6148ed1c2**，2026-12-01 16:19:06 UTC；公开本仓Actions真实pull，根/题README差异为空。
-- 16:12 API读 **9ba0deb3e5c9684fcf55b15075551dd16fc4dad5**，从3d51c220完整21提交/27路径比较，双README/本题无改动；API不是pull。宿主13:59失联、15:55恢复、16:07再失联；恢复期间补公开真pull/终端push，私库拉取因磁盘满和信号9未完成，未冒成功。下一双仓实际规则检查不晚17:10 UTC；恢复立即补双仓实际pull；另已安排公开本仓 `held10-a1252693-rule-pulls.yml` 用既有MR_TOKEN secret实际读拉私库，已成功实际拉取双仓，仅输出规则blob/认领是否相符。
+- 宿主13:59失联、15:55恢复、16:07再失联；16:42仍不可用。继续本仓Actions及可用接口，API不冒pull。下一双仓实际pull不晚17:10 UTC，已可复用 `held10-a1252693-rule-pulls.yml`；只输出规则blob/认领布尔。恢复本地先查已公开API提交，避免重推。
 - 私库最新完整实际pull **eedd8b0cc0c59288854abc6654e68bc7a034508a** /2026-12-01 16:19:09 UTC，由本仓run46689374843/job142792195767真实部分clone后pull；根README仍blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**、本题README不存在、QUEUE认领正确。原认领已普通推送 **2a2759d7fa07fd3732d772d3e4357be995708499**，状态“进行中（Astra-held10-a1252693-20261201 / 2026-12-01）；在 math-research-public”。
 - 已真实部分clone/sparse并读接手 **6cbf3e00cc78b6273a0515f5ed1598fb516ebadb** 全部根/题规则、母题和H/open/log/notes；根授权正常main写，不force。新材料δmat定义含反射，删除旧H/hold要求。每pull检查双README差异、每条结论立即push。令牌仅CLI环境。子代理按作者gpt-6.2-astra/ultra。生成数组/证书只Actions；源码/参数/run/SHA入仓，H<10KB。私库Actions停用，只用公开本仓。
 - 完整前会话和本轮历史分别在[接手H](https://github.com/Rogerhu12/math-research-public/blob/6cbf3e00cc78b6273a0515f5ed1598fb516ebadb/topics/visible-flex-held-10pct/HANDOFF.md)与[16:05 H](https://github.com/Rogerhu12/math-research-public/blob/e418cc126a4fc761e73f30c0505e2c47cbf143fa/topics/visible-flex-held-10pct/HANDOFF.md)。压缩索引不撤销旧结论，不重做已登记项。
