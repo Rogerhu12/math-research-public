@@ -51,7 +51,7 @@ R262新1a6/三网各4471284B/47MB证已交，Gram<1ppm但reach/D>.031099仅旧�
 ## 5. 实际pull和纪律
 
 04:52根读公1093ae4b4ede461bbf03f7dbf3d72c2e4e20a155/私d341fec2074b4180720122815792905a2015786a新增公§17/私§16：环境/API失败退避仍继续，未完成不停；题未变。新门3fff6fcd。
-最新规则核对：2026-12-01 06:52 UTC，公开完整直接解runner实际公pull/rebase 49f98b0b22e0f8fd776f229c9e97cbc7d88e4312；私成功pull 09244ddfd5020d4207a1279ee57b6d97b8a154a8。三README无差异，本题QUEUE仍本会话进行中；run46589360338。
+最新规则核对：2026-12-01 06:52 UTC，公开完整直接解runner实际公pull/rebase cc5cbb51fb9ca550f142648af92be61e3e6fe19a；私成功pull 09244ddfd5020d4207a1279ee57b6d97b8a154a8。三README无差异，本题QUEUE仍本会话进行中；run46589360338。
 
 另已报告真双pull：06:06公45e63845c1f36f14ef987d8e8b587b74b93e4a11/私c25612de51cf9e81371c6dbc547bcfc649ad5831；06:14公8737dae0d2c50861ae9fe568c43f7bb7307fee0a/私81e285ab9f6aefe06f652266161fb2a415b6cb29；06:26公2756ca8f6426e1fe89aa99ed6ee07a2398c183d1/私33c521ce6802af1f5d5941f9f7bdb9b53543d9da，均三README/本题QUEUE未变。
 
