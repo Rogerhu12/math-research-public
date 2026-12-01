@@ -1,6 +1,8 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-seven-CM-depth.md)逐字保全部旧摘要、量词、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-fixed-Gaussian-hex-units.md)逐字保全部旧摘要、量词、零支及归档链。
+
+[R1767](results/R1767-gaussian-and-hexagonal-full-conductor-translated-Euler-units-and-marked-rigidity.md)在Gaussian y²=x³−x及hex y²=x³+1的真实完整导子分别取S=(i,1−i)、(2,−3)。满导子射线群平凡，单点平移η的真二阶为12(b²−Nb)x(S)；(σ₂−1)(1+σ₋₁)消常数而固定S，首系36(b²−Nb)x(S)对全部p>37惰性为单位。原χ类群与V单位定位继而给每个全球mark的精确Tate最高层；整j迫有理同源。涵盖两固定参考及其任意有理二扭，不包含全部变化四/六次扭，非整s1仍开。
 
 [R1766](results/R1766-seven-class-number-one-fields-effective-integral-j-exclusion-and-marked-depth.md)补d=2/7/11的完整Hecke导子（特别2处π⁵），非实平滑的真核点和与全部本原πʰ轨付原η的χ原始性，反射后同一标记最高整层仍恰最浅Tate分母。结合旧R21，p≡1mod12七类数一商域有相同精确结论；全层仅留(163,181)，整数j的该例外由已刊Zywina导子界消去。固定参考整j排除本属旧小导子覆盖，不作新意；非整s1、变化高类数域及四/六次变化扭均保留。
 
@@ -10,7 +12,7 @@ R1765四固定CM的明确椭圆单位、完整χ类群反射及指定mark最高�
 
 R1764原两高χ同一t/b_p的完整顶窗为固定Kronecker矩；任意两目标同时miss的Fp位置数一致趋无穷，共同纤维次数再缺ω(1)，固定低列表可同参避开。未排指定t，非有理二商仅未歧basechange，几何根未冒称全Fp。
 
-[R1763](results/R1763-original-supersingular-Cartier-Kronecker-moments-and-four-marked-CM-Hasse-digits.md)在任一原好SS整模型以P=−D^(p−2)x/β及整η=(ω−dP̂)/p锁真实θ；q3的唯一simple极排q2常数，得到θ^p=−βG_(p−1)及全q≤p−2的实际Cartier–Kronecker矩。归一Vélu严格运输β′=degφ·β、θ′=degφ·θ−Σx(T)。四个固定A_d的θ=U_d为非零有理常数，三个二商为2U_d−e_i；全周期E2*及原三次性证明它们均非零。除固定有限集，原4+12模型的G_(p−1)皆单位、constant-one E_(p−1)赋值恰1，非任意Hasse多项式的首位。原三个D_i与各自真实扭提升的θ给带尺度仿射等式；未把E_(p−1)零提升等同Jacobian挠提升，三个实际D_i同零及τQ0仍未排。
+R1763已付一般SS的真实θ/全Cartier矩、Vélu运输及四CM/十二二商的固定非零首位。constant-one E_(p−1)恰p一阶，其零提升不等同Jacobian挠提升，三个实际D_i与τQ共同零仍开；长式在完整前态及结果。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
