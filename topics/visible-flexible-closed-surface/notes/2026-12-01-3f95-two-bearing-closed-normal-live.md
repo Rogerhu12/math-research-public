@@ -6,7 +6,7 @@ The complete six-chart field is observed at all listed grid points. Reconstruct 
 {
   "run": "46753877294",
   "source_head": "a99a4d4d6446720c337ba96449f8fe5907d453fc",
-  "status": "running the nested complete physical normal equations",
+  "status": "completed",
   "pulls": [
     {
       "utc": "2026-12-01 21:53:52 UTC",
@@ -79,6 +79,17 @@ The complete six-chart field is observed at all listed grid points. Reconstruct 
       "runner": "46753877294",
       "private": "f22ba50e14571ac8c7e337545299b44dd54c78ed",
       "public": "b28c953fdba5d59dae563a89b25692a614f7b3bc",
+      "README_blobs": [
+        "7995ed481ede27c17bd5bc67b80604612403a328",
+        "0fcd0958b4c11d310601a8add083087d6c038b90",
+        "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      ]
+    },
+    {
+      "utc": "2026-12-01 21:58:57 UTC",
+      "runner": "46753877294",
+      "private": "a8b9484c3f6c1c5b0afae3b29fb6e934f8754967",
+      "public": "0e1280fe12256b098b90e24359a2420195b7844d",
       "README_blobs": [
         "7995ed481ede27c17bd5bc67b80604612403a328",
         "0fcd0958b4c11d310601a8add083087d6c038b90",
