@@ -39,7 +39,13 @@ def scalar(a):
 class Periodic:
     """Literal time-zero coefficients with the periodic cardinal quintic convention."""
     def __init__(self,controls):
-        self.exact=rank.phase_zero(controls)
+        if controls.dtype==object:
+            # Exact common-space additions need not be representable as binary64.
+            if any(not isinstance(v,Q) for v in controls.flat):
+                raise ValueError('expected exact rational Cartesian controls')
+            self.exact=sum((-1)**l*a for l,a in enumerate(controls))
+        else:
+            self.exact=rank.phase_zero(controls)
         self.n=len(self.exact)
         self.c=enclose(self.exact)
         self.dc=enclose(self.n*(np.roll(self.exact,-1,axis=0)-self.exact))
@@ -124,10 +130,10 @@ def load_field(factory,exterior,reference,candidate):
     return f
 
 
-def diameter(factory,exterior,reference,candidate,cap,rad0=1000,n0=192,arc=16000,levels=6):
+def diameter(factory,exterior,reference,candidate,cap,rad0=1000,n0=192,arc=16000,levels=6,*,selected=None):
     cap=Q(cap)
     if rad0%1000 or n0%2 or min(arc,levels)<=0:raise ValueError('invalid directed mesh')
-    f=load_field(factory,exterior,reference,candidate)
+    f=selected if selected is not None else load_field(factory,exterior,reference,candidate)
     periodic=Periodic(f.controls);meridian=Meridian(arc)
     co=T.Coeff(exterior,arc);M.exact_at(co.arc)
     if co.sha!=OUTER:raise ValueError('different fitted exterior')
