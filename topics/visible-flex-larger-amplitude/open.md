@@ -77,3 +77,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1278：The actual positive helix cylinder reaches both true folds
 
 [完整证明](results/R1278-a-nonlinear-positive-helix-cylinder-reaching-both-true-folds.md)。真正全正域含两fold，p4/k20加权Tricomi域、双Volterra高阶项、Fredholm和自由bank Green/零延拓给完整非线性解图；W20,4实际fold迹可送R1275有限阶桥。非任意独立两迹；仍欠actual q/v world与负回传共同零。
+
+## R1279：World-closed positive banks with true symmetric return conditions
+
+[完整证明](results/R1279-closed-world-banks-in-the-positive-helix-cylinder-and-the-symmetric-return.md)。固定g整正域的物理six-control/graded Runge和中圈冗余等变图，两个真实half-turn轴条件在GC族内精确消全q SE3；两fold/负trim为同一C² annulus。余两整函数返回及v轴角/高度必须共同为零，未有非零全解或宏幅。

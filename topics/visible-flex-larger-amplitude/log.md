@@ -13,3 +13,9 @@
 完整32787B/Git667fbc37e413cc46aadc09cc0b2c88daeaf55d71/SHA25614bc0b3a2d45574a1287d8fc54bd63034cd4e963636c9eadaa0f39d86025353a，root逐字读、手核范围与实际物理公式。真正全正域含两fold，p4/k20加权Tricomi域、双Volterra高阶项、Fredholm和自由bank Green/零延拓给完整非线性解图；W20,4实际fold迹可送R1275有限阶桥。非任意独立两迹；仍欠actual q/v world与负回传共同零。 不执行本地科学、不设数值准入；接着付全题尚欠部分。
 
 本条本机真实CLI pull于2026-12-01T14:37:47.301446+00:00至bf12b2a76c5f663a705257551c089af727785aa7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1279 — Astra-larger-e4e2a2bf-20261126
+
+完整38734B/Git7d82cdf8eb419d271b8f67ca93d7e94af466f14e/SHA25646288b606761d24f56e3dd1906480543dcd5ac4378ab0c6c6a2ce1f9cab2e509，root逐字读、手核范围与实际物理公式。固定g整正域的物理six-control/graded Runge和中圈冗余等变图，两个真实half-turn轴条件在GC族内精确消全q SE3；两fold/负trim为同一C² annulus。余两整函数返回及v轴角/高度必须共同为零，未有非零全解或宏幅。 不执行本地科学、不设数值准入；接着付全题尚欠部分。
+
+本条本机真实CLI pull于2026-12-01T14:38:05.059399+00:00至a68bf52328e26c0c2a0e5a349a32206e9e64a001后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
