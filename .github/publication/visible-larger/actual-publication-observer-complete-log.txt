@@ -1,0 +1,119 @@
+﻿2026-12-01T05:12:15.1586815Z Current runner version: '2.338.2'
+2026-12-01T05:12:15.1608429Z ##[group]Runner Image Provisioner
+2026-12-01T05:12:15.1609191Z Hosted Compute Agent
+2026-12-01T05:12:15.1609754Z Version: 20261111.635
+2026-12-01T05:12:15.1610316Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T05:12:15.1610910Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T05:12:15.1611506Z Worker ID: {cad213ff-e061-48af-af19-2bf2c84b427f}
+2026-12-01T05:12:15.1612082Z Region: centralus
+2026-12-01T05:12:15.1612521Z Cloud: Azure
+2026-12-01T05:12:15.1613044Z ##[endgroup]
+2026-12-01T05:12:15.1614137Z ##[group]Operating System
+2026-12-01T05:12:15.1614738Z Ubuntu
+2026-12-01T05:12:15.1615173Z 26.04.1
+2026-12-01T05:12:15.1615587Z LTS
+2026-12-01T05:12:15.1616326Z ##[endgroup]
+2026-12-01T05:12:15.1616790Z ##[group]Runner Image
+2026-12-01T05:12:15.1617319Z Image: ubuntu-26.04
+2026-12-01T05:12:15.1617795Z Version: 20261122.9.1
+2026-12-01T05:12:15.1618836Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-01T05:12:15.1620050Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-01T05:12:15.1620841Z ##[endgroup]
+2026-12-01T05:12:15.1621829Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T05:12:15.1623999Z Actions: read
+2026-12-01T05:12:15.1624541Z Contents: write
+2026-12-01T05:12:15.1625036Z Metadata: read
+2026-12-01T05:12:15.1625920Z ##[endgroup]
+2026-12-01T05:12:15.1627780Z Secret source: Actions
+2026-12-01T05:12:15.1628625Z Cache mode: write
+2026-12-01T05:12:15.1629495Z Prepare workflow directory
+2026-12-01T05:12:15.1888601Z Prepare all required actions
+2026-12-01T05:12:15.1979978Z Complete job name: read
+2026-12-01T05:12:15.2866756Z ##[group]Run python3 - <<'PY'
+2026-12-01T05:12:15.2867577Z [36;1mpython3 - <<'PY'[0m
+2026-12-01T05:12:15.2868405Z [36;1mimport datetime,hashlib,json,os,subprocess,urllib.request[0m
+2026-12-01T05:12:15.2869177Z [36;1mREPO="Rogerhu12/math-research-public"[0m
+2026-12-01T05:12:15.2869874Z [36;1mBRANCH="visible-larger-root-logs-177-178"[0m
+2026-12-01T05:12:15.2870525Z [36;1mTOKEN=os.environ["GITHUB_TOKEN"][0m
+2026-12-01T05:12:15.2871179Z [36;1mBASE="https://api.github.com/repos/"+REPO+"/"[0m
+2026-12-01T05:12:15.2872017Z [36;1mdef utc():return datetime.datetime.now(datetime.timezone.utc).isoformat()[0m
+2026-12-01T05:12:15.2872778Z [36;1mdef api(path,value=None,method=None):[0m
+2026-12-01T05:12:15.2873640Z [36;1m    raw=None if value is None else json.dumps(value).encode()[0m
+2026-12-01T05:12:15.2875323Z [36;1m    req=urllib.request.Request(BASE+path,data=raw,method=method or ("POST" if raw is not None else "GET"),headers={"Authorization":"Bearer "+TOKEN,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2026-03-10","Content-Type":"application/json"})[0m
+2026-12-01T05:12:15.2877180Z [36;1m    with urllib.request.urlopen(req,timeout=60) as r:[0m
+2026-12-01T05:12:15.2877800Z [36;1m        b=r.read()[0m
+2026-12-01T05:12:15.2878363Z [36;1m        return json.loads(b) if b else None[0m
+2026-12-01T05:12:15.2878962Z [36;1mdef blob(raw):[0m
+2026-12-01T05:12:15.2879723Z [36;1m    if len(raw)>=100000:raise ValueError("Only complete small UTF-8 administrative text is published")[0m
+2026-12-01T05:12:15.2880683Z [36;1m    content=raw.decode("utf-8")[0m
+2026-12-01T05:12:15.2881317Z [36;1m    b=api("git/blobs",{"content":content,"encoding":"utf-8"})[0m
+2026-12-01T05:12:15.2882173Z [36;1m    expected=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()[0m
+2026-12-01T05:12:15.2883044Z [36;1m    if b["sha"]!=expected:raise ValueError("Whole blob identity mismatch")[0m
+2026-12-01T05:12:15.2883731Z [36;1m    return b["sha"][0m
+2026-12-01T05:12:15.2884299Z [36;1mrows=[];entries=[][0m
+2026-12-01T05:12:15.2884891Z [36;1mfor run,job in [(46580068844,142412069824),(46580813165,0)]:[0m
+2026-12-01T05:12:15.2885500Z [36;1m    if job==0:[0m
+2026-12-01T05:12:15.2886250Z [36;1m        jobs=api("actions/runs/"+str(run)+"/jobs?per_page=100")["jobs"][0m
+2026-12-01T05:12:15.2887401Z [36;1m        if len(jobs)!=1:raise ValueError("Actual second publisher job not uniquely identified")[0m
+2026-12-01T05:12:15.2888264Z [36;1m        job=jobs[0]["id"][0m
+2026-12-01T05:12:15.2888949Z [36;1m    row={"requested_run":run,"actual_job":job,"log_read":False};rows.append(row)[0m
+2026-12-01T05:12:15.2889633Z [36;1m    try:[0m
+2026-12-01T05:12:15.2890170Z [36;1m        m=api("actions/jobs/"+str(job))[0m
+2026-12-01T05:12:15.2891028Z [36;1m        if m["run_id"]!=run or m["status"]!="completed":raise ValueError("Only the actual ended administrative job")[0m
+2026-12-01T05:12:15.2892311Z [36;1m        row["actual_metadata"]={key:m.get(key) for key in ["id","run_id","status","conclusion","head_sha","started_at","completed_at"]}[0m
+2026-12-01T05:12:15.2893708Z [36;1m        r=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=TOKEN),capture_output=True)[0m
+2026-12-01T05:12:15.2894811Z [36;1m        row["actual_log_returncode"]=r.returncode[0m
+2026-12-01T05:12:15.2895465Z [36;1m        if r.returncode:[0m
+2026-12-01T05:12:15.2896380Z [36;1m            row["complete_error_bytes"]=len(r.stderr);row["complete_error_sha256"]=hashlib.sha256(r.stderr).hexdigest()[0m
+2026-12-01T05:12:15.2897290Z [36;1m            if len(r.stderr)<100000:[0m
+2026-12-01T05:12:15.2898091Z [36;1m                name=".github/diagnostics/root-177-178/job-"+str(job)+"-download-error.txt"[0m
+2026-12-01T05:12:15.2899038Z [36;1m                sid=blob(r.stderr);entries.append({"path":name,"mode":"100644","type":"blob","sha":sid})[0m
+2026-12-01T05:12:15.2900136Z [36;1m                row["complete_error_path"]=name;row["complete_error_git_blob"]=sid[0m
+2026-12-01T05:12:15.2900853Z [36;1m        else:[0m
+2026-12-01T05:12:15.2901352Z [36;1m            raw=r.stdout[0m
+2026-12-01T05:12:15.2902153Z [36;1m            row.update(log_read=True,whole_log_bytes=len(raw),whole_log_sha256=hashlib.sha256(raw).hexdigest())[0m
+2026-12-01T05:12:15.2902988Z [36;1m            if len(raw)<100000:[0m
+2026-12-01T05:12:15.2903759Z [36;1m                name=".github/diagnostics/root-177-178/job-"+str(job)+"-complete.txt"[0m
+2026-12-01T05:12:15.2904698Z [36;1m                sid=blob(raw);entries.append({"path":name,"mode":"100644","type":"blob","sha":sid})[0m
+2026-12-01T05:12:15.2905611Z [36;1m                row["complete_log_path"]=name;row["complete_log_git_blob"]=sid[0m
+2026-12-01T05:12:15.2906541Z [36;1m            else:row["chat_read_authorized"]=False[0m
+2026-12-01T05:12:15.2907348Z [36;1m    except Exception as exc:[0m
+2026-12-01T05:12:15.2908008Z [36;1m        row["diagnostic_exception_type"]=type(exc).__name__[0m
+2026-12-01T05:12:15.2909709Z [36;1mrecord={"schema":"complete-administrative-publication-logs-metadata-v1","actual_observer_run":os.environ["GITHUB_RUN_ID"],"actual_observer_head":os.environ["GITHUB_SHA"],"observed_utc":utc(),"rows":rows,"scientific_execution":False,"actual_git_pull_performed":False}[0m
+2026-12-01T05:12:15.2911384Z [36;1mraw=(json.dumps(record,sort_keys=True,indent=2)+"\n").encode()[0m
+2026-12-01T05:12:15.2912516Z [36;1msid=blob(raw);entries.append({"path":".github/diagnostics/root-177-178/complete-log-identities.json","mode":"100644","type":"blob","sha":sid})[0m
+2026-12-01T05:12:15.2913529Z [36;1mref=api("git/ref/heads/"+BRANCH)[0m
+2026-12-01T05:12:15.2980496Z [36;1mhead=ref["object"]["sha"][0m
+2026-12-01T05:12:15.2981236Z [36;1mif head!=os.environ["GITHUB_SHA"]:raise ValueError("Owned diagnostic branch changed")[0m
+2026-12-01T05:12:15.2981917Z [36;1mparent=api("git/commits/"+head)[0m
+2026-12-01T05:12:15.2982533Z [36;1mtree=api("git/trees",{"base_tree":parent["tree"]["sha"],"tree":entries})[0m
+2026-12-01T05:12:15.2983680Z [36;1mcommit=api("git/commits",{"message":"Preserve actual complete publisher logs with whole identities; administration only","tree":tree["sha"],"parents":[head]})[0m
+2026-12-01T05:12:15.2984839Z [36;1mapi("git/refs/heads/"+BRANCH,{"sha":commit["sha"],"force":False},method="PATCH")[0m
+2026-12-01T05:12:15.2986365Z [36;1mprint(json.dumps({"actual_result_commit":commit["sha"],"whole_metadata_blob":sid,"rows":len(rows),"scientific_execution":False}),flush=True)[0m
+2026-12-01T05:12:15.2987247Z [36;1mPY[0m
+2026-12-01T05:12:15.3299636Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T05:12:15.3300706Z env:
+2026-12-01T05:12:15.3303749Z   GITHUB_TOKEN: ***
+2026-12-01T05:12:15.3304151Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-01T05:12:15.3304611Z ##[endgroup]
+2026-12-01T05:12:22.8139458Z Traceback (most recent call last):
+2026-12-01T05:12:22.8140158Z   File "<stdin>", line 58, in <module>
+2026-12-01T05:12:22.8140668Z   File "<stdin>", line 10, in api
+2026-12-01T05:12:22.8141201Z   File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+2026-12-01T05:12:22.8141785Z     return opener.open(url, data, timeout)
+2026-12-01T05:12:22.8142219Z            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+2026-12-01T05:12:22.8142750Z   File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+2026-12-01T05:12:22.8143358Z     response = meth(req, response)
+2026-12-01T05:12:22.8143889Z   File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+2026-12-01T05:12:22.8144470Z     response = self.parent.error(
+2026-12-01T05:12:22.8144934Z         'http', request, response, code, msg, hdrs)
+2026-12-01T05:12:22.8145496Z   File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+2026-12-01T05:12:22.8146182Z     return self._call_chain(*args)
+2026-12-01T05:12:22.8146585Z            ~~~~~~~~~~~~~~~~^^^^^^^
+2026-12-01T05:12:22.8147148Z   File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+2026-12-01T05:12:22.8148099Z     result = func(*args)
+2026-12-01T05:12:22.8148659Z   File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+2026-12-01T05:12:22.8149316Z     raise HTTPError(req.full_url, code, msg, hdrs, fp)
+2026-12-01T05:12:22.8149897Z urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+2026-12-01T05:12:22.8284347Z ##[error]Process completed with exit code 1.
+2026-12-01T05:12:22.8411212Z Cleaning up orphan processes
