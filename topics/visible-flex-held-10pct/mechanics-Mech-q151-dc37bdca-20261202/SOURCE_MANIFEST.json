@@ -106,7 +106,7 @@
       "run": 46743470377,
       "source_commit": "d668f8874c7011b867d10476c495d52e560e0f06",
       "scope": "D150 independently optimized controlled branch in K80 and K96",
-      "completion_and_convergence": "Continuation launched; final residuals, feasibility and adjacent native-grid metrics must be read before acceptance."
+      "completion_and_convergence": "Completed. All four states satisfy original 2e-5 projected-stationarity tolerance. All 90-degree adjacent observables pass. At 45 degrees, energy/torque/VM pass but compressive/tensile surface peaks differ by 2.12613%/2.04229%, exceeding the unchanged 2% target; targeted continuation is registered separately."
     },
     {
       "run": 46743339795,
@@ -118,17 +118,35 @@
       "run": 46746909125,
       "source_commit": "7de3167b384a8c292fe685a4f79ae086aef22887",
       "scope": "H150 K96 90-degree controlled state with joint original/global and C1 clamp-edge degrees of freedom at 12 and 24 elements",
-      "completion_and_convergence": "Launched using actual converged H150 K96 state; read final residuals, fixed sensors, free-side curvature trace and original-span metrics before acceptance."
+      "completion_and_convergence": "Completed. Both states satisfy projected stationarity. Adjacent global energy/signed face peaks/VM pass, but collar compressive peak and free-side nonzero trace change about 3.53%, exceeding unchanged 2% local target. Fixed-side traces are zero. Targeted local-only 24-to-48 element refinement registered separately."
     },
     {
       "run": 46749608839,
       "source_commit": "5e63944290fda2e288e71b1b99f8578f07c76acc",
       "scope": "natural B C1 accepted state, fixed local elements and angular orders with independent global K104 refinement and low asymmetric variations",
-      "completion_and_convergence": "In progress; full metrics and independent one-sided traces must be checked."
+      "completion_and_convergence": "Completed and accepted. Fixed-local K72-to-K104 native-G4 energy changes 0.0198992%, signed surface-strain/VM changes <=1.78223%; both projected residuals meet target and all nonzero one-sided clamp traces pass. Independent 184-dimensional low asymmetric tangent has positive minimum normalized eigenvalue +0.0283319; this is a finite subspace check, not an unrestricted stability proof."
+    },
+    {
+      "run": 46753183206,
+      "source_commit": "fe72fea5e3984da7321b3728c6893f0d498e845e",
+      "scope": "D150 K96 90-degree controlled state with 12/24 C1 edge elements and retained global degrees of freedom",
+      "completion_and_convergence": "In progress; independently check residuals, controls, global/collar peaks and nonzero free-side traces before acceptance."
+    },
+    {
+      "run": 46753526125,
+      "source_commit": "86b58e4a55bc21ca3c923f31b6640744e9f0cc37",
+      "scope": "D150 45-degree targeted refinement from actual K96 state to K112, with K128 only if original targets still fail",
+      "completion_and_convergence": "In progress; original stationarity and 1% energy/torque, 2% signed-strain/VM targets unchanged."
+    },
+    {
+      "run": 46755455380,
+      "source_commit": "d7335e2d2ed0ed74104caf63e550994734321553",
+      "scope": "H150 90-degree C1 clamp trace targeted 24-to-48 local-element refinement at fixed global K96 and local angular order 10",
+      "completion_and_convergence": "In progress from actual accepted 24-element state. Continue to 96 local elements only if the original local 2% target still fails; fixed-side zero traces are tested separately, not with a zero relative-error denominator."
     }
   ],
   "rule_reads": {
-    "last_cloud_check_UTC": "2026-12-01T21:43:25Z",
+    "last_cloud_check_UTC": "2026-12-01T22:00:44Z",
     "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
     "public_topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
@@ -139,8 +157,8 @@
     "last_actual_pull_context": "Fresh independent partial sparse clones; checkout and pull main succeeded for both repositories; working trees clean; all recorded README blobs unchanged.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "last_actual_pull_verified_UTC": "2026-12-01T20:59:36Z",
-    "last_terminal_retry_UTC": "2026-12-01T21:42:54Z",
-    "last_terminal_retry_outcome": "No usable execution environment available; continued supported cloud checks and writes without claiming a new actual pull."
+    "last_terminal_retry_UTC": "2026-12-01T22:00:44Z",
+    "last_terminal_retry_outcome": "Both requested actual git pull commands failed because no usable execution environment was available. Supported cloud checks confirmed all three recorded README blobs unchanged; no new actual pull is claimed."
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
   "derived_checks": [
