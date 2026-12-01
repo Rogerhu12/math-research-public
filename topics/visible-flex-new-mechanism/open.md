@@ -98,6 +98,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - Cubic恢复三源bd747：真实failed15518450025原fee/rows/zero-state/来源全核；initial_terminal=paddedq[-1]，与candidate真末2D表同shape，旧constraint核不动。保存两grid×同times完整复用，重建未存模型才新记，未做过的whole-time/new端包继续实际算；不新开父重跑。
 
+- [H93proj四真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md)：官15517824048同889aa8ff，37η.557754/wholeκ1.288884/球−.445216/严材.204712；34首Jacobi像保、29sample .321177却严材.184927，20另equator机制。prep1072395479，末print3653700038652非closing；H100接四真q，不重原钟。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

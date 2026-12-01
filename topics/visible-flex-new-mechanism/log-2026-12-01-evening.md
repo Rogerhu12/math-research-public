@@ -372,3 +372,12 @@ terminal_bvp_cont已经全文核原六核1de005、single根a01995/fit7a9a增量�
 根逐行比新04f651与已核旧365d80入口，唯一功能为接failed官档、核旧0trial/0working/history空及源q/initial/clock/centers/完整账和新qSHA、复用两网rows、initial_terminal=q[-1].copy()及同shape三列guard；其他旧面积/6P/全窗核心不变。rows长度为两shell×原sorted time list，逐time容差2e−14核对，无重读旧observations调用。原old_src需在已存expanded centers，padded原q3与saved全array_equal，不重求原choose centers。
 
 cfg e14aeca明确failed identity/run46704298369/job142846030949/626318B/SHAad0f68…；WFd0a737 hash核配置与103源、五官档各原确认链、实CLI参数顺序包含failed输入，下载网络重试仅接档。旧paid exclusive和逐项加和在恢复时真实打印并与newfee分列；full_parameter_companion原空，第一次整时包、新directed端包均作为新科学。
+
+
+## 2026-12-01 — H93projective真37/34/29/20同材分别返回
+
+<!-- reviewed-publication-key: r935-four-actual-transverse-clock-trajectories-on-the-projective-material -->
+
+根全文核1a5ddad与job142816945751实际四CROSSED_CLOCK_RETURN：run46696248281/head86db565a757a65aeddd68763e65205e12aaa7dcd，37/34/29/20各独立真实场；官15517824048/279431B/SHA520d8a14240f7b19d8c3dd45ea95c2502b4705bfe21a95017e6adb461777c355。37η.5577541008/wholeκ1.2888844484/球−.4452157891/严材.2047120742；34η.5899161605/wholeκ1.5544261607/严材.1852949251/保Jacobi True。29η1.6922264496/sample材.3211771209而directed .1849272622、wholeκ2.3471044806；20η.9833344405/wholeκ4.0521864286/严材.0462359124，False是Jacobi专旗不是另equator存在否定。
+
+新preparation1072395479；四actual累计print1178179622050/2180762077730/3353560211899/3653700038652，末print之后仍closing，后继真正恢复读准确final费。原joint shared996975276/freeCayley2745663715883/twoaxes75903532385、原projective itemized474343865371+closing7441=474343872812在16:57:47 ARCHIVED_JOINT_H89_EXACT_CHARGES实际只读，分别保；不混此次新增费。
