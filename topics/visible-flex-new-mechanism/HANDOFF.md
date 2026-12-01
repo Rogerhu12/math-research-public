@@ -53,7 +53,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保、1328804094663ns。仅旧q7f39be47…固定几何：两端任何共同g的op误差>1e−4，真短弦非零时窗reach<.048。全q/整D/两幅/原费保原证；新真3和后续实际实体另按自身场继续。
 
-[共材真50向0保留](notes/2026-12-01-r938-fifty-registered-and-physical-directions-from-the-unchanged-three-change-sphere.md) 46618890246/15472162574，50向300试0保，新532624482959ns，旧setup2091225769ns另账。q c654845a…/g c8b1ff33…原样；η.636787在物理初端，κτ2.20349、球2.12816。任g η>.46和整窗reach<.053、距任何reach≥.060壳一致正像距的严格证仍有效。原整D≤.8/两严幅/τ.08保留。改真实初端切向框与多伙伴空间法向，并用完整交叠场端位移界守幅；全g/厚仍开。
+[共材真36向0保留](notes/2026-12-01-r938-thirty-six-compact-tangent-and-free-normal-attempts-on-the-selected-strong-metric.md) 46631769596/15480561272，36/216/0、新532088814734ns；原q c654845a…/g c8b1ff33…不变，注册/XYZ新数组零。新η.636787@物理0、κτ2.205703/球2.142028@.23，free-normal像未决；原严材/像/整D≤.8仍有效。旧50的117端/183谱拒独分原账，后继释放真实时间窗、联合物理几何方向；任g误差>.46/旧整窗厚<.053仍仅旧实体，全g/厚开。
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 
