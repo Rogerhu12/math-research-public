@@ -1,0 +1,62 @@
+{
+  "name": "Visible larger exact undo of unintended control push runs",
+  "on": {
+    "push": {
+      "branches": [
+        "visible-larger-control-cleanup-209"
+      ],
+      "paths": [
+        ".github/administrative/visible-larger-run159/run159_control_cleanup.py",
+        ".github/workflows/visible-larger-control-cleanup.yml"
+      ]
+    }
+  },
+  "permissions": {
+    "contents": "read",
+    "actions": "write"
+  },
+  "concurrency": {
+    "group": "visible-larger-exact-control-cleanup-209",
+    "cancel-in-progress": false
+  },
+  "jobs": {
+    "undo": {
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 15,
+      "steps": [
+        {
+          "name": "Read the exact small administrative cleanup source",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ github.sha }}",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run159/run159_control_cleanup.py"
+          }
+        },
+        {
+          "name": "Cancel only the exact verified unintended control-push runs",
+          "env": {
+            "GH_TOKEN": "${{ github.token }}",
+            "PYTHONUNBUFFERED": "1"
+          },
+          "run": "python3 .github/administrative/visible-larger-run159/run159_control_cleanup.py"
+        },
+        {
+          "name": "Retain the actual complete administrative observations",
+          "if": "${{ always() }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "visible-larger-control-cleanup-${{ github.run_id }}-${{ github.run_attempt }}",
+            "path": "control-cleanup-evidence/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 0
+          }
+        }
+      ]
+    }
+  }
+}

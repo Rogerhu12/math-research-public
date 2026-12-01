@@ -659,3 +659,9 @@ open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc
 整读实际159 producer30609B/Git0d6964505899e87f1548e0b82ebc405e50fc4d11及163 producer30927B/Gita0395ce9fdb79f6869f80befdb77d7c9f3e021a1；159真实桥/十二原件/control/POST子run与163唯一CLI/实际intent/十二science PID分别登记。全部whole摘要和真S/A/root在7082B完整新note，无数值/几何达标宣称。
 
 本条公共Actions真实CLI pull于2026-12-01T13:07:04.591187+00:00至480ba2d9ea1e971c80f5ad35131c5c2408c8f317后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## CONTROL210-actual-unintended-push-undo — Astra-larger-e4e2a2bf-20261126
+
+完整31567B原job log经HEAD元数据后逐字读，SHA256 dce5653596c357bc30842a3dc446a83c29e335434b9e5c1aba3a7f7d23e87701。精确13个我方159control误push事件，7pending一POST取消、6已完成无mutation，12:34:56.254276全部实际terminal。原完整artifact15488441437/19554B保；root无额外本机POST。两个纯行政源码与完整事实独立登记；未来A2新建ref而非跨无关main快进。
+
+本条公共Actions真实CLI pull于2026-12-01T13:07:10.065172+00:00至faed54ebc8781489f5d6ae9a02e2b632f14a9e24后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
