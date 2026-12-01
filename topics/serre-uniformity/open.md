@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1793](results/R1793-original-composite-Frey-marking-and-maximal-Mordell-denominator-power.md)在原四Mordell列定义完整指数m_u=gcd v_ℓB_u，同一F_r的所有大素幂标记可CRT合并。保留H_p>δlogm的真实射线商，核指数≥m^{3/8}；固定域的Zaman本原二次型界与大H格计数筛去全部scalar条件，再用无序素理想乘积/复格比较得log rad B_r≫log²m_r/log(2+logm_r)。故任意指标u、r=P⁺(u)有m_u≪_d r²loglog(3r)/log²(3r)。ERS小素有限性使全常数不宣有效；不将不同F合模，m=p,r=p仍未排。
+
 [R1792](results/R1792-original-negative-period-weak-Cartier-preimages-and-necessary-whole-pole-order.md)原正到负A_C在指定三CM有极的n+1维弱空间满射，唯一核由真Jacobi两端槽给定；L、Abel、导数和完整高尾U均有同标度显式前驱。Gauss负轴平坦性与Q[y,z,…]/(yz−1)有限证书给全几何y≠0统一接触界。r_M=n,d₊2若真共同下一位存在，含正p补/物理Z/临界的完整low任一延拓、在该限定空间的每个前驱皆有三点极≥3(k−C)。未给实际low更小上界，未据必要界排根。
 
 [R1791](results/R1791-original-seven-CM-shallow-conductors-and-Mordell-power-index-window.md)把1789/90的真射线与全层支撑界扩至七个固定类数一域及同扭标记，完整处理d7非极大序的有理2同源和split 2/3。除原(163,181)全层例外，n=s的原分母满足log den j≫p^s(s logp)²/log(2s logp)。对1336同一F_r与B_r⁶分母，得p^s≪_d r²loglog(3r)/log²(3r)，保原r,p同时充分大量词及任意指标传递；固定域/同标记界有效，裸构造未添数值起点，r=p仍未排。
