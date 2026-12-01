@@ -1,6 +1,6 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "prepared_utc": "2026-12-01 02:15 UTC",
+  "prepared_utc": "2026-12-01 03:02 UTC",
   "capacity": {
     "unfinished_jobs": 7,
     "new_jobs": 1,
@@ -8,116 +8,28 @@
   },
   "conclusions": [
     {
-      "id": "one-integral-elliptic-order",
-      "path": "results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md",
-      "blob": "ec6dfb0d4dbb4591f86c32c1f645e4d921174c75",
-      "message": "Construct one integral genus order detecting every original elliptic derivative",
-      "summary": "固定q的原全属α_q∈kerN/(σ−1)kerN独立于所有child起点；同一W_q modp非零等价α_q的p部满v_p(q+1)，supersingular及ordinary研究p均给usual Sha[p∞]=0。有限成功p会迫正密度q的真4Y=(σ−1)Z、NZ0与reflection式。",
-      "log": "根全文核完整q+1同一群、每个parent的N=0整式及torsion固定有限S；Hall grouping与W的实际p除双向皆无除域次数。亲读Darmon Prop3.10/Lemma3.14与MV Th2，修BT PDF页码为3；ordinary研究p的两Gaussian惯性给独立对角/共同−I。平方自由筛仅用于旧有限非零假设的正密度整后果。执行端恢复后两本地真pull已补，四README未变，run46557618125此前八篇全部成功；仅删除本会话逐字相同可重建副本，所有不同原稿保留。 原生七篇批次在首项私库pull再次ENOSPC，未产生任何结论提交；公开本地最后真pull64a25265794ba947e69607b8683f903fb4bbd91b于02:14:12，私库此前c24a89dcd3b7d14477db75684127f3e100a22dbc于02:06:48。改已有runner逐条实际发表；启动前全账户unfinished jobs为7，加本job为8。",
-      "handoff_replace": [
-        {
-          "old": "本地/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}为blob:none/单main/cone+sparse-index，depth128/1024。01:36共享盘满阻断下批首pull，未产生提交，随后断连；现仍用原公开terminal-publication入口。run46556553925在01:52:01逐条真pull/commit/push六篇全成功，最后7e1055ff；此前run46548512280与恢复后十四篇保旧档。API仅小文本请求和状态核查，不称本地pull；恢复后补本地真pull。",
-          "new": "本地/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}为blob:none/单main/cone+sparse-index，depth128/1024。01:36共享盘满后离线；公开run46556553925于01:52逐推六篇，run46557618125于02:00:35逐推八篇，最后54617959。恢复后02:05/02:06补两本地pull成功；02:14新原生批在私库pull再次ENOSPC，首项尚未提交。公开本地最后64a25265，私库最后c24a89dc；现用同一公开runner逐条实际发表。清理只删逐字相同可重建副本，所有不同稿保留；API不冒称pull。"
-        }
-      ]
+      "id": "full-signed-hilbert-spherical-hecke-test",
+      "path": "results/R1082-the-complete-signed-hilbert-class-moments-as-a-spherical-hecke-image-test.md",
+      "blob": "43055da4e1665f0ded0defe3b43f7626362280e0",
+      "message": "Express the full signed Hilbert moments as one actual spherical Hecke image test",
+      "summary": "每大p的指数多最大CM包中，完整原137属一次迹同零等价真实F属于Σim(Lℓ−2γℓ)；用整个有限étale类代数、两32旗及全局唯一常数的η_d，无逐Frob轨重设原点。任一包违反包含式即原E137整个usual Sha[p∞]=0；无限失败仍待。",
+      "log": "根全文核普通CM规范提升给H_D modp无碰撞、全部Frob轨恰p、Fricke负旗重标消零阶、完整类群上I²正交等价及一般d的真实循环因子。亲读BP Th3.5/3.17(ii)/(3.15)，修末引到作者原PDF。执行端再次离线；此前84条均已推至ec0ec981，现沿既有公开终端真实发表。全账户15库五状态扫描无遗漏，7个unfinished jobs，加本job为8；每条独立commit立即push。"
     },
     {
-      "id": "integral-order-usual-exponent",
-      "path": "results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md",
-      "blob": "18482cffe494e2c908b4fc67674e66a0e5208a9f",
-      "message": "Bound the whole usual Sha exponent from any prime divisor of the integral genus order",
-      "summary": "若p^j∥q+1且b=v_p ordα_q>0，固定E137有rank2且p^(j−b)Sha[p∞]=0。全精度原Hall圈与两tester保b′≥b和d=j−b+1；只需整阶有任一p因子。有限成功p将迫整条Dirichlet射线4Y=δZ，无需平方自由。",
-      "log": "根逐式核W modp^j阶p^b、FS真实mℓ/p^j cocycle、exact-order系数唯一lift及两异号类在同一D(i,E[p^j])核的联合满射；一个固定d的R_d³两row核给primitive y，第二local cup估价2j−d−b′≤j−1非零。引用Darmon Cor5.8仅作不同setting比较，亲读并修PDF页32。无相容无限Sel库假设，未证整阶有无限多prime support。",
-      "handoff_replace": [
-        {
-          "old": "指定c_q在无穷p的实际非零仍欠，继续整阶与非消失输入。",
-          "new": "[同一个原整阶](results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md)α_q∈kerN/δkerN现已固定；[全精度界](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)给任一p|ordα_q即可rank2及p^(j−b)Sha[p∞]=0。真正门为这些整阶含无穷不同p；否则整条q射线有4Y=δZ、NZ0、cZ=σZ。未以generic非幂或高阶Heegner非零替此专名阶。"
-        }
-      ]
+      "id": "e137-integral-laplacian-whole-ray",
+      "path": "results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md",
+      "blob": "583cbc3b83d6ac69d368f946ca31c093453570ea",
+      "message": "Obtain one actual integral Laplacian equation on the entire original E137 auxiliary ray",
+      "summary": "cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。",
+      "log": "根逐式核bad时free R_j³与q/t两局部行、c_q及c_qt真零；M_t两correctors的cross/norm与t处保(m_t/d)的实际Hall finite-singular比较。核J_q整系数、原M上e′/1−e′两分量及唯一整数商、reflection centered equation。T的无限非零或第三整除均未证明。"
     },
     {
-      "id": "whole-mixed-sha-two-horizontal-slots",
-      "path": "results/R1084-the-whole-ordinary-sha-group-on-the-two-direction-norm-variety-has-representatives-in-just-the-two-positive-horizontal-slots.md",
-      "blob": "0b4a681e6e0f84aee302964f42f5ca7b197d9f17",
-      "message": "Represent the whole ordinary mixed Sha in the two positive horizontal slots",
-      "summary": "同一B=0选择，原mixed三slot图中g₃恒等0的真usual子空间长2e+5、真point交长2e−5，故满射整个k¹⁰ Sha(B)。真实xy inclusion令全部旧branch strict；全group上任意Sha并未都称B像。",
-      "log": "根核trace-zero node λ^e=−1使两circle关系比例为node unit；补同段Hensel与P_x/P_y首常数自含证明，去尚未审companion依赖。C₀ Gorenstein长2e，row dual length及实际H乘det valuation2e=modp coker长度故p/H整；I⁻¹ Pf真depth1/2 point比较给第三坐标kernel2e−5。"
-    },
-    {
-      "id": "entire-neutral-strict-usual-kernel",
-      "path": "results/R1084-the-entire-marked-residual-kernel-on-the-neutral-field-is-strict-ordinary.md",
-      "blob": "383cc496c40af94c971b5b9891960fa714c38910",
-      "message": "Identify the entire marked neutral kernel with the exact strict usual group",
-      "summary": "任意前置有限j，同一完整R_j三slot核逐branch等于old-strict usual Sel_{p^j}且不损位。两pure全圈核阶p^{j(p+2)+2}由真strict点和原Xi/b_i填满；残WC正6负4，负部恰mixed像。",
-      "log": "根核全cyclic u²块的整cokerZp⊕Fp、所有deep socles真H¹注入及反面π² faithful inclusion；原惯性tame quotient投opposite full circle是恒等，故每个非liftable元素亦strict。残双Koszul符号H₂为−A及两−Ann，扣真Lpts/p点格得6/4；高阶CT不由残radical外推。"
-    },
-    {
-      "id": "opposite-two-axis-positive-traces",
-      "path": "results/R1084-two-strict-positive-classes-with-opposite-traces-on-the-two-cyclic-axes.md",
-      "blob": "0aeed1618964d7141c9a4f823d1000f00e5c7e46",
-      "message": "Construct the actual opposite-axis positive classes and their finite symplectic tests",
-      "summary": "真实full node functionals给两正strict类，其两partial cores为(+X,−X)；加真Div同向两类与mixed正两类恰六维。它们在B∨的真实像独立并辛对偶于mixed正像，四维有限非退商与两维Div radical均确定。",
-      "log": "根核全node x^p/y^p关系top k₂、真实full→mixed top配对乘xy以及两pure相反norm符号。真正point若第三槽0，其multiplier由p/H∈Λ必整；Ann(L)中y^(e−2)测试逐非零c判非Kummer。CT adjunction到D₀^+正交给独立对偶，并保原可除类由深strict点减回p级。"
-    },
-    {
-      "id": "complete-strict-negative-p-squared-group",
-      "path": "results/R1084-the-complete-strict-negative-ordinary-group-on-the-neutral-plane.md",
-      "blob": "c930a4c57ee5900b7029b7a13840c3724e7876a7",
-      "message": "Compute the genuine strict negative usual group with its two order-p-squared roots",
-      "summary": "同一预定深度的全old-strict负usual群为k²⊕(Z/p²)²，I⁴杀之。两个p²真根的p倍就是所有proper共同负平面；每cyclic H满足N_HΓ=pΓ。所有结论在原E/N，主bad尚未排除。",
-      "log": "根全文核并由arith独核：完整旧三regular轨deep freeze及pure新图先付1位，再逐tame恒等反射全j strict。真full circle关系可消p倍线性，regular Q/T1逐度m-adic消尾严格得W m⁴=0整；五权Smith的wt4两unit列消出p² perfect矩阵。whole负usual由真全character morphisms给p³杀，formal负free升3位后真点且按rank/cardinality等整个负point项；仅even I⁴作用，无偷正free点分母。",
-      "handoff_replace": [
-        {
-          "old": "根未审的全R深strict/负p²根仍待；原bad未排除。",
-          "new": "[全R逐地方strict](results/R1084-the-entire-marked-residual-kernel-on-the-neutral-field-is-strict-ordinary.md)与[真负p²根](results/R1084-the-complete-strict-negative-ordinary-group-on-the-neutral-plane.md)已核：残正6负4，全严格负为k²⊕(Z/p²)²，I⁴杀，p倍恰proper共同两线；原bad未排除。"
-        }
-      ]
-    },
-    {
-      "id": "primitive-p-squared-elliptic-plane",
-      "path": "results/R1084-a-primitive-order-p-squared-elliptic-cassels-tate-plane-from-the-two-strict-roots.md",
-      "blob": "c6031df6880fe4575e9ee4410f64574cefeb9601",
-      "message": "Detect a primitive order-p-squared elliptic Cassels-Tate plane on the same neutral field",
-      "summary": "同一真实Γ_x/Γ_y的CT阶恰p²；全strict负群在整个usual负Sha中为非退直和因子。proper共同负两线的每个非零类在整个usual Sha(N)都不能p²可除。",
-      "log": "根与arith各独核原wt2 μ、wt6 ν、wt4 Γ的实际系数注入自然性；真even q₂满足xq=ℓ,yq0，两个整关系qΓ_x=ν、qμ=pΓ_y。旧primitive strict辛对在S[p]/pS给νμ配对单位，自伴q₂推出p〈ΓxΓy〉≠0；以原order-p² dual排整个usual中的p²除，不只strict子群。 本项先在既有逐字H归档之后移除主H中重复旧档链接，完整链由本项归档保留，保持H严格小于10000B。",
-      "handoff_replace": [
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-simultaneous-two-margin-local-norms-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-full-integrated-neutral-point-lattice-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-one-integral-elliptic-order-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-integral-order-usual-exponent-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-whole-mixed-sha-two-horizontal-slots-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-entire-neutral-strict-usual-kernel-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-opposite-two-axis-positive-traces-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
-          "new": ""
-        },
-        {
-          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-complete-strict-negative-p-squared-group-20261130.md)，本次逐字正常归档，所有主门与证明保持。",
-          "new": ""
-        },
-        {
-          "old": "原bad未排除。",
-          "new": "原bad未排除。[真p²辛平面](results/R1084-a-primitive-order-p-squared-elliptic-cassels-tate-plane-from-the-two-strict-roots.md)进一步给proper共同负平面每非零类在整个usual Sha(N)不可p²除；需找同N的完整原source迫再除。三元新支持图与精确positive odd-differences仍在审核，不能当闭合。"
-        }
-      ]
+      "id": "e137-third-tame-inertia-order-bound",
+      "path": "results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md",
+      "blob": "79594362b0eb826fc197e60f26f0d3d758d8dd2f",
+      "message": "Read the third tame inertia and bound the reduction of the specified second division point",
+      "summary": "第三真d-Kummer类在q的奇异值是−M₂的归约，保该类可非零；与固定P/Q全局互反给ord(T̄)_odd·|〈P̄,Q̄〉|_odd | (q+1)/4。双独立点的高度计数使相对密度一q有ord(T̄)≪√q logq；没有给该指定点阶的下界。",
+      "log": "根核τR−R−M₂真实cocycle、全q惯性与Fr²=−q、T̄_p=(16/h)M̄₂、正负本征线完美Weil配对以及有限值−hP。两点格pigeonhole有O(y)短关系且每分母log≪y，故坏q≤O(y²/logx)，取y=√x/logx并用固定射线PNT。没有把第三类构造误当其消失。"
     }
   ]
 }
