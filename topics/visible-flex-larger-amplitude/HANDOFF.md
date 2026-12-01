@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T05:30:39.066904+00:00在公共Actions临时partial sparse clone真实git pull --rebase至86113a191afe6d5bc7610294ce9ef12571954f95；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T05:30:46.261604+00:00在公共Actions临时partial sparse clone真实git pull --rebase至2a8cfc477201dadc17d9549cea8cb1cf4f7cbb66；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -42,11 +42,11 @@ root于2026-12-01T05:30:39.066904+00:00在公共Actions临时partial sparse clon
 
 - **R1246。** 同一正球盘可全局唯一指定任意光滑半转零均值M，或任意正C的相对全形；完整峰值界、rim能量反射及全阶Schauder闭性已付。P仅在明确导数域另有全局存在。变K至simple零的全帽只获C1,1及真rim Fqq，不冒整C²过零/全Q/全闭reach。
 
-- Run157：原run46570754223已04:36:35 completed/failure，12原science/raw全success，12登记及coordinate派发failure；全部13真实artifact已记录。独立A2完整恢复代码及INACTIVE请求已刊，保旧父run/A1与全原字，真实A2/触发/run随后据实登记；科学S/预算不变。详notes/2026-12-01-run157-complete-original-wave-and-independent-administrative-recovery.md。
+- Run157：原12science/raw全success后登记失败；七件恢复已普通落main。实际A2=cd1b1887、C=316dae86；bootstrap46583006111 success，原父恢复46583030452于05:27:02真实启动，观察时in_progress。旧S/A1/run/全部原字不变，后继freeze/refine只用真实原parent。详notes/2026-12-01-run157-original-parent-recovery-actual-launch.md。
 
 - 已读作者5188aa23新增根17实际diff；04:55实际runtime reset后完整cp176恢复，新pwd仍No usable execution environment，退避并用公共CLI/证明继续，未停研究。
 
-- pub177/178均真实pull后因未逐名归档旧marker被拒写；原全log已确认。179仅按既有remove_marker声明15导航，原证明/科学原件全保，publisher保护未改。真pull05:09:20.848234@180428e35edfb20b9b3f990079128e2ea8e2a436已应用根17。
+- pub177/178原导航归档失败已实查修复；179实际run46582185308 success，五证明及七行政文件共13件核准main cd1b1887；真pull05:21:15.179062@f4cbaa0f，当前双README已核。
 
 - **R1247。** R1246相对C全帽极限在simple K=0整圈有真正单侧Cartesian C2,β（任意β<2/3）完整二阶迹：真rim C2,1、凸投影/二次分离与K/d Lipschitz逐项验证，Le–Savin2015/rev2016 Thm1.2给全邻域。另一侧与全闭返回继续。
 
