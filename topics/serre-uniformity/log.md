@@ -660,3 +660,9 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1699](results/R1699-original-integral-odd-short-window-and-whole-CM-Artin-row.md)从同一半平移b↔s得到正/负奇多项式tV+Vrev、V+tVrev；t+1在q₆阶3且首单位，用整复合逆和二项式平移在模p²完整恢复两分子，仅需奇槽≤9m+4、9m−4。转置得到完整CM核的真实整ρ，不减companion或逐项/p；原总向量L_y=K(x₊J_CM L◦+x₋Σρ_NL_N)−p(x₊G★₊+x₋G★₋)L◦在共同根属pAλ，/p坐标恰负原两行，与R1692同一向量。其本位全局单位商非零仍待；浅支与两导零保留。
 - O1全文独审，root全文及R1607原尖回读；两个degree/阶数、无阶乘整左逆、完整ρ首p位、实际三个CM的唯一三倍及负楔号全部核清。两个本位呈示在同一pAλ中准确相等，不独立丢companion或GH。
 - R1697于非快进拒绝后按最新父连续重试，现已单推f293ffbf2a6a8ee417d4b89c4521f0f1643a7880；1698固定本位坐标仍在全文交审，1700原flex映射另作去重和算术核验。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：06:25真实pull与规则核验
+
+- [回执](notes/2026-12-01-actions-rule-pull-receipt-0624.md)：run46590243492/job142446029421 completed/success；实际06:25:01至20f7c8400fe0c5ecec3edcef2dcd145e6fe4ddcc，相对dfc3799两README空差异，完整执行日志已读并通知三代理。距前次35分26秒；下次≤07:25:01，计划07:05。
+- 13039 blobs/110241471B/无超限MD；原生06:24仍无环境，按根规8/17继续纸证及API小文本。H前态逐字归档以守10KB，所有旧链/pins/浅与零支仍保。
