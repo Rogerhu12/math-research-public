@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-short-inert-whole-sha-even-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-short-inert-entire-transverse-span-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-fixed-short-inert-whole-sha-even-bound](results/R1082-the-full-usual-group-of-the-specified-short-inert-norm-kernel-is-finite-and-its-even-blocks-have-half-length-at-most-its-actual-hall-depth.md)：原指定短惯性C本身：whole usual Sha(A_C/K)=M²有限，所有块偶长，len M≤原Hall深w_t<e/2，故p灭；旧t的真实横截局部条件已付，新增导子域在那里全split。 正文cc786f13af553da98894f7f97c8d179826c113bf；执行端不可用期间依根8/17以Contents小文本发表。
+[original-fixed-short-inert-entire-transverse-span](results/R1082-spanning-the-whole-transverse-space-with-the-original-derivative-at-one-fixed-short-inert-prime.md)：保持原短t₀不变，真实横截三槽底kv₀与任处方混合行使所有实际首惯性导出张满H；任x仅添一个regular方向。固定A_C整个z-Sha socle在共同regular合成域cap；主E/Q仍待。 正文ab1d8ff0f189167c775397ab1509e37dfecd7e07；执行端不可用期间依根8/17以Contents小文本发表。
