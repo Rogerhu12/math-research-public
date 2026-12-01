@@ -4,11 +4,11 @@
 
 唯一完成标准：绝对 $C$ 使全部无CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，持续工作，未达标准。** 会话 Astra-serre-24b8836b-20261126。私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2已读。
 
-**两 README 已检提交：b9d2fe1230e61dd0ea69b82a04e8f08badc09d8b（2026-12-01 23:04:30 UTC）**。最新固定父头规则及本次编辑文件空差异；根§8/12/15/16/17照做，root独占main，不force，PAT只CLI，数学只公开Actions。
+**两 README 已检提交：75a23d0f7b784720805131ee1736b655989df1b0（2026-12-01 23:05:47 UTC）**。最新固定父头规则及本次编辑文件空差异；根§8/12/15/16/17照做，root独占main，不force，PAT只CLI，数学只公开Actions。
 
-最近真实pull：**22:44:08 UTC，b8d7cea21337d8090d76f0507a57492db62324ff**。主46759868643/job143045312111在22:41:40至e6bd1755，22.04备用46759868994/job143045314061在22:44:08至此头；两完整日志已读，相对6dee9e8b两README空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-2241.md)。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变；备用13344blobs/114274251B，无超限MD。**下一实际≤23:44:08，约23:05提前请求。**
+最近真实pull：**22:44:08 UTC，b8d7cea21337d8090d76f0507a57492db62324ff**。主46759868643/job143045312111在22:41:40至e6bd1755，22.04备用46759868994/job143045314061在22:44:08至此头；两完整日志已读，相对6dee9e8b两README空差异。[回执](notes/2026-12-01-actions-rule-pull-receipt-2241.md)。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变；备用13344blobs/114274251B，无超限MD。**下一实际≤23:44:08；2026-12-01 23:05:02 UTC已请求202612012305主/22.04两路，待实际日志。**
 
-环境仍无可用原生exec。20:44:59曾部分clone/pull至af656b31、规则空差异/干净树/无AGENTS；随后再失效。21:30请求bf6150bc实际成功，重置后远端确认；21:30:53双pull已消费。旧763a73cf与stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复，不覆盖。H<10KB/open<30KB/单MD<100KB/topic<200MB。
+23:04原生exec再次无可用环境。20:44:59曾部分clone/pull至af656b31、规则空差异/干净树/无AGENTS；随后再失效。21:30请求bf6150bc实际成功，重置后远端确认；21:30:53双pull已消费。旧763a73cf与stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复，不覆盖。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
 [本轮完整前态](handoff-archive-2026-12-01-before-full-ordinary-residues.md)逐字保全部条件、零支、pins、hash与归档链；[open](open.md)、[结果索引](results.md)、[log](log.md)及各正文为入口。压缩不撤回条件。
 

@@ -1,11 +1,11 @@
 {
-  "request_id": "Astra-serre-24b8836b-20261126-202612012230",
+  "request_id": "Astra-serre-24b8836b-20261126-202612012305",
   "session": "Astra-serre-24b8836b-20261126",
-  "requested_at_utc": "2026-12-01 22:27:04 UTC",
-  "last_rules_read": "6dee9e8b964a13cde5ec0ac477e20bce35880906",
+  "requested_at_utc": "2026-12-01 23:05:02 UTC",
+  "last_rules_read": "72c938975104bb78fb2c0efbf02c63771eeab03b",
   "previous_actual_pull": {
-    "head": "c1e04032e958a49cd41342026d7a31e35a634e98",
-    "at_utc": "2026-12-01 22:01:11 UTC"
+    "head": "b8d7cea21337d8090d76f0507a57492db62324ff",
+    "at_utc": "2026-12-01 22:44:08 UTC"
   },
-  "purpose": "Read-only partial sparse clone and actual git pull --rebase, then compare both READMEs and inventory topic. No mathematical computation. Deadline 23:01:11 UTC; request early because another public job has queued over twelve minutes."
+  "purpose": "Read-only partial sparse clone and actual git pull --rebase, compare both READMEs, and inventory the topic. No mathematical computation. Next actual pull deadline 23:44:08 UTC; request early for the hosted-runner queue."
 }
