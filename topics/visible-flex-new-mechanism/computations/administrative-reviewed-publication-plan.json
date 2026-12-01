@@ -1,0 +1,95 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-afternoon.md",
+  "conclusions": [
+    {
+      "key": "r938-fixed-material-witnesses-under-conformal-registration-and-normal-shape-changes",
+      "message": "R938: retain prescribed material witnesses during conformal registration of real normal shape changes",
+      "map": {
+        "results/R938-conformal-registration-with-fixed-material-witnesses-and-physical-normal-variations.md": "285acba90e8fd7c72399779acd0a9bfb10fd8515"
+      },
+      "title": "真法向改形下锁定材料见证的共形注册",
+      "open": "- [R938锁标共形/法向真改形](results/R938-conformal-registration-with-fixed-material-witnesses-and-physical-normal-variations.md)：三基点后剩k−3复坐标，局部非脐点法向bumps给完整锁标导数秩；远端非isothermic开片消最后至多一维实余核。标位置不动而XYZ可变，仍余同g的logλ速率divV−2Hf及全幅/厚；真实有限父秩、正则和有限步必须另读。",
+      "log": "根完整独立核cfdbb0锁标正文；最终285acba90e8fd7c72399779acd0a9bfb10fd8515/9603B仅将“两条弦无需标量方程”改为一条弦k=2无约束、两条四独点弦有两实方程，原其余全部字节一致。三点归一核Kj的两角近点bump缩放给−1/i实块独立；远端Re(bq)=0使两个余核之比实值全纯而实常，非isothermic自由片清末余核。Bishop螺旋管若曲率线等温则A(s,θ)可分离，常Fourier项1迫两Bishop曲率常值，与非零扭率矛盾。\n\n外部原始理论归于Bohle–Peters–Pinkall arXiv math/0411479v3 §2及附录Proposition19/Theorem20（根真读全文相关段），标曲面Teich cotangent简单极/维数由Antonakoudis原刊§2核。未把经典变分和IFT说成本课题新定理；新用法是指定真实材见证与自身法向XYZ同时动。仍须真实父为所述光滑/适用正则输入，局部条件不能冒C²所有父自动成立；有限大步/标量度量和全厚未解。"
+    },
+    {
+      "key": "r940b1-the-whole-cross-covariance-spatial-ellipsoid-via-six-positive-matrix-entries",
+      "message": "R940B1: release every endpoint covariance column in the exact physical ellipsoid amplitude problem",
+      "map": {
+        "results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md": "0e6dd02e67c8b5c0413fcc36fb59c4ebc29903c7"
+      },
+      "title": "六共同正矩阵参量给全协方差空间椭球的精确幅极值",
+      "open": "- [R940B1全协方差椭球](results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md)末节：固定初端m−L_P=tr((P−Q)P⁻¹(P−Q))≥0，故max m=sup_{P>0}max真实不定二次L_P；六SPD参量释放全部九协方差列，δ网误差≤3(ε+δ)²/ε。有限P仅给提议/下界，全XYZ物理代价/两手性/真实D仍重读。",
+      "log": "根真读canonical008b9609d321ba38aa50a37af378d6c17d0d8792，最终0e6dd02e67c8b5c0413fcc36fb59c4ebc29903c7包含其逐字原prefix，只追加全协方差末节。独立验Q=(CCᵀ)^1/2与任SPD P的缺陷恒等式无需对易；P=Q+εI时≤3ε，紧椭球最大值与共同P上确界相等。λ≥max(0,λmaxB)不定trust region包括λ=0内点与最大正特征hard case，不套旧PSD边界公式。\n\n在[εI,(M+ε)I]算子δ网中，trace平方误差≤3(ε+δ)²/ε，网6维独立于所有XYZ列数。根指出M是选择的上界而非受另一上界限制，最终只修为可取M=√Vx max√Vy，已核真实blob。已有九维协方差slice/secular原结果不重证，新共同SPD实现全九列而不锁δC=0。两端同变时L_P一般四次不使用二次公式；稀疏试P不冒严格网证。"
+    },
+    {
+      "key": "r938-whole-sphere-positive-area-coordinates-with-fixed-material-points-and-frames",
+      "message": "R938: construct whole-sphere area coordinates and retain prescribed physical witnesses and tangent frames",
+      "map": {
+        "results/R938-a-smooth-whole-sphere-area-coordinate-with-prescribed-material-points-and-tangent-frames.md": "dd487015f37859288fa52fc9a4057bd171235a88"
+      },
+      "title": "全域正面积图、固定材料点和同一切向框架",
+      "open": "- [R938全域正面积图](results/R938-a-smooth-whole-sphere-area-coordinate-with-prescribed-material-points-and-tangent-frames.md)：显式Z(z)/正k(z)/旋转原函数u给球两极均光滑的Aρ；Hamiltonian流可沿全时锁任有限标点及所需SL2框架。真实λ−λ+=a(t)²，全域U=suplambda+遂控制三Gram；总面积/余伸仍须XYZ改形，C²父用正多项式图和实际密度缺陷，不偷换光滑性。",
+      "log": "根完整独立核97b1面积推导，最终dd487015f37859288fa52fc9a4057bd171235a88仅合并u定义行并添加一般C²仅保证C¹面积密度的范围。沿旋转积分的零均值原函数Lu=q，两正零商使k跨极光滑；Z和角度严格增给真全球逆，隐角导S/Sbar>0，原实际位置的ambient Jacobian非零可得全六迹。\n\n标点b_j(t)=At(p_j)及面积1的L_j=DA_t sqrt(a)(h_t^-1g)^1/2 DA0^-1可用互不交Hamiltonian支撑保持完整轨迹和一阶迹：B=(nabla_t L)L^-1 trace0故−JB对称，位置/导唯一性给精确锁标。标点双方谱同a；全域谱积a²给精确op误差max(U−1,1−a²/U)。近似正S的实密度比按文末恒等式付出，不把有限根/拟合当严格全g。光滑精确图只对所述光滑全族；真多项式输入给光滑图但C²实际父仍逐完整位置两jet/密度误差重读。"
+    },
+    {
+      "key": "r940b0-distributed-proper-poses-and-unrestricted-cartesian-steps-from-the-actual-one-step-parent",
+      "message": "R940B0: continue the actual one-step sphere through shared dual-quaternion poses and full spatial fields",
+      "map": {
+        "scripts/r940b_restore_the_two_full_sphere_trajectories_after_the_normal_phase_return.py": {
+          "blob": "b7cd82cd9f9b47f9a2004e480e3a6e6995877bc0",
+          "bytes": 2923
+        },
+        "scripts/r940b_material_local_proper_poses_and_common_hemisphere_spatial_dual_quaternions.py": {
+          "blob": "dc9a5a02f60f9b539617e369f95a73b1e6d530b0",
+          "bytes": 5455
+        },
+        "scripts/r940b_joint_whole_surface_dual_quaternion_translations_and_finite_cartesian_geometry_steps.py": {
+          "blob": "53120620dd2184e61944c1b9a9b4fcab0b82aa82",
+          "bytes": 6140
+        },
+        "scripts/r940b_fit_distributed_material_poses_to_the_returned_wide_positions_and_continue_the_selected_sphere.py": {
+          "blob": "94a3eef0dc71bb93e2c7ebe99a53587d8d9d1a51",
+          "bytes": 11738
+        },
+        ".github/workflows/visible-r940b-selected-sphere-from-distributed-dual-quaternion-poses.yml": {
+          "blob": "eb95e6f24364f25a6ea55f1c146b145ac2ff1258",
+          "bytes": 11098
+        }
+      },
+      "title": "真B0两完整后态进入共同半球局部proper位姿与全XYZ",
+      "open": "- B0 [真分布位姿/全XYZ](scripts/r940b_fit_distributed_material_poses_to_the_returned_wide_positions_and_continue_the_selected_sphere.py)：五源cc7b接官15503297546完整model2父，宽model35只给真实位置目标；6/8/14真proper位姿共正半球双四元数合成同一全六迹。独立位姿平移列+全XYZ同求三Gram/κ/双序球/两手性材幅，F0/g固定；真实返回尚待。",
+      "log": "根完整逐项读b7cd恢复、dc9a全六迹DQS、5312真实联合步、94a3入口和eb95整WF，官方15503297546/SHAb201db…与根已读B0真返回一致。每个局部SVD强制proper；位姿半角上限2.62使所有q实部正、正权合成分母有全域正下界。真正位置Im(Q(0,Y)Q*+2Ddual Q*)/|Q|²从同一prod/chain得六空间迹；时间初端clock零精确保原父F0；平移列全有限增量仿射，全球XYZ追加同一位置而非冻结导。\n\n源只恢复accepted model2及独立wide model35实际完整模型；宽curvature4359707不当目标二阶迹，拟合local poses只使用真实endpoint positions。各真时间/原新峰值/双序伙伴和完整grid共同评价，6/8/14位姿、正权重全局光滑，两格+独格真实量输出，所有continuous metric/reach/image flags保持false。新源有真实科学求解并保存完整状态与独占费，未将API暂存冒充CLI推送或科学已完成。"
+    },
+    {
+      "key": "r935-three-actual-centerline-returns-and-the-original-projective-closing-charge",
+      "message": "R935: record three separate centerline returns and restore the exact original projective closing charge",
+      "map": {
+        "results/R935-three-returned-centerline-and-Cartesian-trajectories-on-the-projective-material.md": "136fffac6390198ee2e6133400914745eb1029ee",
+        "results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md": "aee83434631fd00ffa5a760ab138222dc4520efa"
+      },
+      "title": "H90真0/9/4与H88原档终费，只读恢复不重算",
+      "hLabel": "H88非偶新g真7/4",
+      "h": "[H88非偶新g真7/4](results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md) 46668030803/15501995012，g889aa8ff…；中体267胞reach/D>.10327185不迁加载。两支η.423622/.233306、严材.215766/.187960，κ1.09902/1.14966/球负；官终费474343872812ns由H90只读补齐。[H90真0/9/4](results/R935-three-returned-centerline-and-Cartesian-trajectories-on-the-projective-material.md) 46678680669/15505469314，新727836944678ns；严材最强232122787971/792812693677<.3，三κ1.13164/31.24589/11011.88325，全g/厚未成；完整各父另接。",
+      "open": "- [H90三真返回](results/R935-three-returned-centerline-and-Cartesian-trajectories-on-the-projective-material.md)：46678680669/15505469314，新727836944678ns，独立0/9/4；末强有限材.36538749但整D有向232122787971/792812693677<.3，η7.130548/κτ11011.88325/球−.99932676。三完整实体各留；同时只读H88官终费474343872812ns=474343865371+7441，非新科学。",
+      "log": "根实际读job142753612983全部三TRUE_PROJECTIVE_CENTERLINE行、ARCHIVED_H88_FINAL_SCIENCE_NS与NEW_FEE、官方上传。H90run46678680669/head4c038bdd…/15:41:15正常结束，官15505469314/192491B/SHA0761c000f6c20d356487d0c3e9b81df6ea9f66d2d90ef904c3dcc2160fffb4cb。note136f每一采样/whole半径、分数与次数逐项相符，0/9/4不能相加当单族；9/4改善自己的新设计起态非改善H88原态。最强sample材>.3不等严整D材达标，真κ严重失控。\n\nH88官方原费474343872812ns由同不可变archive实际读取，itemized474343865371+closing7441，旧末stdout474343761233非final。代理261bfa追加稿基于旧首段会回退根此前的有向显示舍入修复；根实读当前main263fa91054c6ceab2225f8608b7a6fa049cdeeed，仅追加新closing段，保守reach≥.23685161/diam≤2.29347684及全部原结论逐字不变。恢复旧费不另收科学费。"
+    },
+    {
+      "key": "r938-fifteen-actual-normal-line-updates-and-the-remaining-interior-extrema",
+      "message": "R938: record fifteen actual normal-line updates and preserve both complete endpoint displacement bounds",
+      "map": {
+        "notes/2026-12-01-r938-fifteen-normal-changes-of-the-translating-sphere-and-the-remaining-interior-extrema.md": "74c941743e0776170ee2a3e2360f727b2d1b34af"
+      },
+      "title": "整转真15新物理步，最坏点进内时段，两严格幅保留",
+      "hLabel": "整转空间又真20",
+      "h": "[整转法向真15](notes/2026-12-01-r938-fifteen-normal-changes-of-the-translating-sphere-and-the-remaining-interior-extrema.md) 46664084310/15503327149，15/159/30，新2051585148398ns，真15maps dfea9fbd…；η.785004@.744/κτ3.052585@.744/球3.004518@.81，0重合。整D≤.600、真材≥.3D及像>0仍有向保，τ.060；旧20完整q/费保原note。接实际两拉伸1.365798/1.785004与不同κ/球伙伴共同真XYZ，全g/厚开。",
+      "open": "- [R938整转真15](notes/2026-12-01-r938-fifteen-normal-changes-of-the-translating-sphere-and-the-remaining-interior-extrema.md)：46664084310/15503327149，15/159/30、新2051585148398ns；同两网η.804740/κτ3.976160/球3.694736→.785004/3.052585/3.004518。新峰t.744/.744/.81，最大g点两谱1.365798/1.785004均需缩；初D≤3/5和原端位移扣额后的严材/像均保，接实际15有序maps做双主切/法向共同空间改形。",
+      "log": "根实际读job142701150103的R938_ROLLING_NORMAL_INITIAL及RETURN全部JSON、官方上传。run46664084310/head59c9ce81…，官15503327149/81303B/SHAbd5d7eb0d49afe5a1fa433070f0e04c65775e3fb8cd1744477a35f9493b9bd07。note74c941逐项和原返回一致，真15/159/30且15次都至少改善一全有限峰而其余不过比较容差，独占2051585148398ns；不能重算原20作新成绩。\n\n完整顺序map SHA dfea9fbdeeeff5bd19c9b92a749547ba1b3b8f473e8e55a569e5fe18479dfef1、τ.060、同两全网及双序短材弦；原几何峰t1，新κ/g在.744、ball在.81。端预算17326763729326197589898270052141/10384593717069655257060992658440192和材/整像完整分数由本次同一场严格回读，两旗true及D0上3/5；有限两网0重合不当全嵌入/全时reach。后继从真15完整位置接两个正伸方向与真实法向空间压缩，而非沿像改标签冒曲率改善。"
+    }
+  ]
+}
