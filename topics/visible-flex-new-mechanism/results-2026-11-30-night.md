@@ -133,3 +133,5 @@
 - [多时真实能量轨道与首速度自由](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：完整跨时Gram可达、最近物理解及释放旧逐相能量偏差。
 
 - [固定母双硬盘动作的内在间隙](results/R935-two-prescribed-disk-rotations-cannot-be-intrinsic-isometries-of-the-fixed-stadium-mother.md)：非零旋转不可能为母自等距，固定相位有定性正间隙；未量化1e−6。
+
+- [单面正曲率限制指定两标终弦](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)：任精确C²同g浸入L≤R/(1−μ/2π)，排两个旧stadium固定g的指定半转；未量化近g。

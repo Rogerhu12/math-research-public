@@ -25,19 +25,15 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H47六源mapc0af7f4a直接全部真66与保存径表，每材角三向端闭合射线积分为同一C²位置；全三Gram/双球/原径路续。原冻结BPoly端三阶及所有Fourier alias有向读，真实接口二jet差另列，不据有限系数冒R911或1e−6排除。
 
-## R935 H43真34、H44完整周期位置
+## R935 stadium：真实旧态、两点终弦排除与新输入
 
-[错位盘母](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)全reach>.509/D0<5.06/δmat>1.54/δE>0（母像差≤4e−9）；所有跨硬盘路径余>.30。真实非旋转初g的SHA427efa34d5891117c4f1a5aca76e3d7edd9cc28c535d5d54c03eda6f65ab60fe。
+原427efa34…真H43 34、H44非零开场再28，H45/H46各0，H48各0，全部原态/参数/费及独立大Gram误差沿对应notes、open与[已登记子问题](open-r935-r940-registered-subproblems-20261201.md)。原/四丘6c85bcd0…是各自固定g；几何母均reach>.509/D0<5.06/δmat>1.54/δE>0，未有全时同g。
 
-[首真34](computations/r935-h43-initial-stadium-fixed-form-34-spatial-updates-20261201.md)run46546731059/档15439965095/199205682495ns，独η55723.226/κτ2200461.23/球−.255987，真近共线短方向失真，非合格。
+H48 run46553305367各70单位/27442699341及50885461812ns，独η59.082285；新丘旧南极法线写错，负球不能反驳母reach。完整固定母+双硬盘非零旋转的精确g及误差趋零已定性排，无1e−6数。
 
-[H44真实开场+28](computations/r935-h44-periodic-stadium-position-field-and-28-spatial-updates-20261201.md)run46549957069/档15440813381/416769654483ns，保427e原g；第四周期场×.15非零开场另计，再28更新。独η16109.334/κτ220415.964/球−.256009，仍坏；全部原q/投影场留官档。
+[单面正K门](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)：任上缘A有d_g(Q,A)<3.672，上面μ/(2π)<.11，故任精确C²同g浸入|P−Q|≤R/(1−μ/2π)，与指定半转>4.129矛盾。此排427e、6c85两旧g的指定两标动作，含任意XYZ，不需reach；不授1e−6近g排除。H49未实际请求；转H50上下各四宽丘新g、放开盘仅留必要材点，原几何/标识/全时导全部重读。
 
-已证全材料短连续族及任意ε的C²空间/光滑时上度量族，保真首形/双盘/材幅；允许塌缩，下Gram/嵌入/reach/像差另求，不把几何母或短映射算完成。
-
-[H45/H46真0+0](computations/r935-h45-h46-two-physical-shears-on-distinct-fixed-stadium-metrics-20261201.md)run46551130092；原427e档15441645382/15659996891ns，新四丘g6c85bcd0档15440908560/17897185021ns。两支独η16.081731/κτ12.529137，球约−.256。H48真0+0 run46553305367各70单位/27442699341及50885461812ns，独η59.082285；新丘南极法线旧写错，负球读数不能反驳母reach。完整固定母+双硬盘非零旋转的精确g与误差趋零均已排，只定性无1e−6数。见open/真实note；释放盘与XYZ仍另问。
-
-[四宽负K环完整证](results/R935-physical-height-shears-and-four-broad-negative-curvature-annuli-on-a-fixed-stadium.md)：新初g真负K总>1.3，完整几何母reach>.509/D0<5.06/材比>.30652/δE>0；原g高度剪切全域op误差<17。各改形/混合重读厚度，同g未成。
+全材料短族与任意ε的上Gram平滑族保原证明，允许塌缩不授下Gram/嵌入；一般改终弦或改g继续求。
 
 ## R940B：固定B11真双态与完整旋转
 
