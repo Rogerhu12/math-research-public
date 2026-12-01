@@ -124,3 +124,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：H类数一将真Chan范数一theta积分化为保全137投影的紧平均；同一X与Smith框下每份实际digit向量Φ_D在q⁻¹单位壳为完整加性Fourier变换，整且本原。紧模型为−(q+1)D/√q，原球Jacquet值为(q+1)/q，归一后逐全部z≠0精确W_D(a(qβNz))=−|Nz|^(1/2)Φ_D(z)，包含球内N/q项；双处亏损恰抵消，原全局marked值仍待。 [完整证明](results/R1082-the-compact-norm-one-theta-integral-and-the-normalized-whittaker-scale-of-both-inert-neighbor-transforms.md)。
 
 已证明：移动Gaussian有限cuspidal type任一整格的约化是绝不可约Aug(k[P¹])/k1；Hall分量Nakayama给O[Y]/((Y^m−1)/((Y−ε)(Y−ε⁻¹)))。真Cartan原始向量r和对偶λ满足λ(r)=m/((1−ε)(1−ε⁻¹))，投影分母估值M−2/φ(p^a)，约化真读全circle数位与两端差。Nelson任意Eichler水平的经典Shimizu核经两侧独立实际整平移生成r⊗λ；改概率尺度时仍保q(q+1)，未声称全局CM评值本原。 [完整证明](results/R1082-the-exact-integral-cartan-projector-in-the-moving-gaussian-cuspidal-type.md)。
+
+已证明：真实compact三线范数J=(q+1)/q³，含全部Ad/ζ后βtri=1/(q+1)²；两本原Cartan配对各为cη(q−1)/(q+1)。保原raw trace q(q+1)与Gaussian新向量真实Whittaker/Rankin范数后，相对平方=[q(q+1)/((q−1)cη)]²，估值4/φ(p^a)（单局部幅度2/φ），无隐藏额外moving Ad因子；其余全局137、∞相位与原γ周期仍待。 [完整证明](results/R1082-the-squared-moving-prime-comparison-for-two-old-spheres-and-two-primitive-cartan-tests.md)。
