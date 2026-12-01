@@ -22,7 +22,7 @@ RUN=46743470377
 AID=15544035672
 SHA='2d2c072df4b193e79564c964f0e9110fc2b7cf92591978da831b67149f50eaff'
 FIELD='5103589f1fcfd9b637a7e5e9a77b9bab3a971a5657413b4eaa645dc10d6fbb75'
-LEVELS=[(96,20,96,224),(112,22,112,256),(128,24,128,288)]
+LEVELS=[(96,20,96,224),(112,22,112,256),(128,24,128,288),(144,26,144,320),(160,28,160,352)]
 
 
 def metrics(peak,row):
@@ -54,21 +54,62 @@ def original(cache,out):
                       sourceRun=RUN,sourceArtifact=AID,sourceZipSHA256=SHA,sourceStateSHA256=FIELD)
 
 
+def extension_source(cache,request,local_directory):
+    """Return the stationary predecessor and the complete comparison history."""
+    spec=json.loads(request.read_text())
+    level=next(v for v in LEVELS if v[0]==spec['K'])
+    name=f'D150-normalized-{tag(level)}-forward-45.npz'
+    if local_directory is not None:
+        state=local_directory/name
+        memo=json.loads((local_directory/'D150-45-adjacent.json').read_text())
+    else:
+        aid=int(spec['artifact'])
+        archive=cache/f'{aid}.zip'
+        if not archive.exists():
+            subprocess.run([sys.executable,str(HERE.parents[1]/'scripts/resume_a1252693/recover_artifacts.py'),
+                            '--out',str(cache),str(aid)],check=True)
+        with archive.open('rb') as stream:
+            if hashlib.file_digest(stream,'sha256').hexdigest()!=spec['sha256']:raise ValueError('Invalid prior D45 ZIP')
+        with ZipFile(archive) as z:
+            def member(filename):
+                found,=[n for n in z.namelist() if Path(n).name==filename]
+                return z.read(found)
+            data=member(name)
+            if hashlib.sha256(data).hexdigest()!=spec['state_sha256']:raise ValueError('Invalid prior D45 NPZ')
+            buf=member('D150-45-adjacent.json')
+            if hashlib.sha256(buf).hexdigest()!=spec['summary_sha256']:raise ValueError('Invalid prior D45 summary')
+            memo=json.loads(buf)
+        state=cache/f'original-{name}'
+        state.write_bytes(data)
+    if memo['levels'][-1]['K']!=level[0] or memo['levels'][-1]['projectedGradientInf']>2.e-5:
+        raise ValueError('Prior 45-degree field is on the wrong level or lacks stationarity')
+    return state,memo
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--cache',type=Path,required=True)
-    p.add_argument('--out',type=Path,required=True);p.add_argument('--K',type=int,choices=[112,128],required=True)
+    p.add_argument('--out',type=Path,required=True);p.add_argument('--K',type=int,choices=[v[0] for v in LEVELS[1:]],required=True)
+    p.add_argument('--previous-run',type=Path);p.add_argument('--previous-directory',type=Path)
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     summary=a.out/'D150-45-adjacent.json'
     if summary.exists():
         memo=json.loads(summary.read_text())
         if memo.get('accepted'):return
-    source,ref=original(a.cache,a.out)
-    if not summary.exists():memo=dict(levels=[ref],accepted=False)
-    i=1 if a.K==112 else 2
+    i=next(idx for idx,lev in enumerate(LEVELS) if lev[0]==a.K)
     k,m,nr,nt=lev=LEVELS[i]
-    if i==2:
-        source=a.out/f'D150-normalized-{tag(LEVELS[i-1])}-forward-45.npz'
-        if memo['levels'][-1]['K']!=112:raise ValueError('No completed K112 field')
+    if a.previous_run:
+        source,prior=extension_source(a.cache,a.previous_run,a.previous_directory)
+        if not summary.exists():memo=prior
+    else:
+        source,ref=original(a.cache,a.out)
+        if not summary.exists():memo=dict(levels=[ref],accepted=False)
+    if memo.get('accepted'):return
+    prior_k=LEVELS[i-1][0]
+    if memo['levels'][-1]['K']!=prior_k:raise ValueError(f'Missing completed K{prior_k} field')
+    previous_local=a.out/f'D150-normalized-{tag(LEVELS[i-1])}-forward-45.npz'
+    if previous_local.exists():source=previous_local
+    elif (a.previous_run and prior['levels'][-1]['K']!=prior_k) or (i>1 and not a.previous_run):
+        raise ValueError(f'Missing K{prior_k} local NPZ')
     geom,c=scale_factor(a.cache)
     hcache=a.cache/f'D150-stiffness-c{c:.12f}';hcache.mkdir(exist_ok=True)
     s=Ritz(ReducedGrid.from_cache(a.cache,nr,nt,.05,2),k,m,'both','q151',hcache);s.Cm*=c*c

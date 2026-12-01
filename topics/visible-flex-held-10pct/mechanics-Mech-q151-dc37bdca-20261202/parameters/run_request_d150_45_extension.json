@@ -1,0 +1,30 @@
+{
+  "size": "D150",
+  "phaseDeg": 45,
+  "K": 128,
+  "run": 46753526125,
+  "artifact": 15550296794,
+  "sha256": "a09d3ce6bd69e7baf018d7ac14bddcee2bdce7fb97da684a7fcbf07daa682512",
+  "state": "D150-normalized-heldPathPositive-extra-s128-u288-k128-m24-w0.05-centralEven-fullLobe-forward-45.npz",
+  "state_sha256": "2542cba678d50524724e23b411845d3b196e715b77531a14d65b4bd9022fb884",
+  "summary_sha256": "8e441bec9c60912491b6545b57a05fa1a80a4df728542d5142f3ed33b047c83b",
+  "levels": [
+    [
+      144,
+      26,
+      144,
+      320
+    ],
+    [
+      160,
+      28,
+      160,
+      352
+    ]
+  ],
+  "criteria": {
+    "projectedGradient": 0.00002,
+    "energyAndTorque": 0.01,
+    "signedStrainsAndVonMises": 0.02
+  }
+}
