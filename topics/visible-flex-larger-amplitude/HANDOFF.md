@@ -61,7 +61,7 @@ root于2026-12-01T17:26:26.529548+00:00在公共Actions临时partial sparse clon
 - **160 unit2已整读。** 25203B实际reader log全文已读：原PID3861 rc0与record-upload HTTP404分开；真ledger1232896B、256新/总768盒，证书未完。仅whole身份入Git、无重跑，[全事实](notes/2026-12-01-actual-publications216-217-and-original-run160-164-returns.md)。
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
 
-<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull cbe6be9ed96754465f5cd5e871c5c811fc58d2a1
+<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull 65fbab6bde1577219b8d233a03f925fa7c0e674a
 
 
 
