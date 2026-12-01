@@ -334,3 +334,5 @@
 - [真实中柱的全域正登记与固定幅标](results/R938-axial-registration-on-the-coherent-material-with-fixed-amplitude-supports.md)：保完整空间像、守真实标签，并定位横向Schur误差。
 
 - [整转球真实24次全监测Gram下降](notes/2026-12-01-r938-twenty-four-reductions-of-the-worst-sampled-gram-error-on-the-translating-sphere.md)：两端严格幅保持，下一修真实新三峰。
+
+- [真实兼容椭圆三阶与厚中体](results/R935-a-compatible-elliptic-threefold-cubic-on-the-thick-middle.md)：唯一真q*已得，后续高频和宏族条件仍开。
