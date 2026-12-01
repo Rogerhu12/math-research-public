@@ -435,3 +435,14 @@ C¹时间取值C²空间由统一线性空间平滑及时间平滑合法把已�
 全球自选C²单位轴后时间degree≤k，闭合当且仅当2k+1相的curl在整个S²皆零；H¹(S²)=0逐Fourier系数积分给一族真C²位置。近闭合Dirichlet插值Lk≤sqrt(2k+1)接已刊round directional Green bound，完整真实curl/divergence才给全g误差，有限quad/fit不够。两非交换常轴仍刚体；仅constant outer轴的两因子可按旧单谐排除，一般多谐留开。
 
 共用源以同轴值/两导生成M0..4及真curl，阶2/4目标各减2dX/dX后用同全球scalar basis加三真坐标，12个rhs一次同权LS；4个恢复空间场按cos³(θ/2)sin、cos²sin²、cos sin³、sin⁴有界权给同一位置六迹，时零精确保原X。未启动额外科学诊断；由实际新父接完整物理回读。
+
+
+## 2026-12-01 — 真Cubic14进入八控制有理时间的同g实体续解
+
+<!-- reviewed-publication-key: r938-real-fourteen-update-body-in-the-eight-control-rational-time-space -->
+
+完整五件9775aef036cec7458c9f7d80c77e7dcf2a0e18bd逐源读，cfg所有源码路径与WF sparse逐项文本比无缺。真parent46634474433/job142597244344/官15484037937 1629810B、7e0f607e…、q21de31f2…/14/44/262/2081108113934ns明确恢复；老6/24/19的实际层均按原样串接，未回做原修形或完整材盒。root检查EndValues主源确有positions，ValueLayer链正确，旧half按len递推对8帧通用，未误补无效wrapper。
+
+新RationalShell直接old cubic lookup加degree7有理增量而不把旧物理场重新浮转换；RationalGram为浮正权细分上下支撑，精确标记测试另以Fraction frozen binary six-jets及真实正权W构造，不将两者混作区间证。6个独立内帧、共享端帧全物理列同时变，首帧硬0保持g/F0；此前−λ guard修正也已保为前3≤1.012基线、−λ≤.988基线。
+
+32访/1650s、9/17两材格与新时峰、90min公开job。末真实材料弦下必须≥.3完整D0；未标记像差独立转移并允许暂0，不锁旧坏法球。完整时间支撑对两有限材格，末具名球对/曲率的最高56次有理二号条件明确保留原8点短路求积误差；没有全空间厚/全g成功声明。

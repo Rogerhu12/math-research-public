@@ -118,6 +118,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B 多谐coframe与材料轴](results/R940B-finite-temporal-Fourier-coframes-and-their-material-rotation-axes.md)：最高系数null线ℓ及次高行消除使Q_n^-1同时去最高两项，局部≤N个单位角旋转因子，n=−iξ×ξ̄/(ξ·ξ̄)且Qnξ=zξ。零集跨越不默认延轴；正向直接选全球C²轴，2k+1个全材curl方程即可全球积分。两轴为四个d(M_jdX)=0，与真双极点一致，共用核同一个全空间拟合复原全部六迹；无非刚正例声明。
 
+- R938 [八控制真有理续解](scripts/r938_restore_the_fourteen_update_cubic_body_in_an_eight_control_rational_helical_motion.py)：只恢复真21de31f2…/15484037937及原物理端；7E+1共享时帧、六独立内帧各接原全XYZ列。旧cubic在零增量逐点保留，两格全时14次Gram、两κ/有序球及真正端幅一起选步，末degree56仅具名真材点。原g/F0不动，不把circum/mixed尚未返回数据当父。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
