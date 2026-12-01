@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4258. 已证明：strictsum2准确J0=0面的实际两二次CRT及第一整支ordinary排除。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-true-mean-CRT-and-first-whole-quadratic-exclusion.md)：同D全矩阵/真weighted mean给ab，同节点P/H给共同理想1；原τ(UE)与SN的六次/九次以完整模11及15阶伴随排第一整支，整I0付a/A，第二完整二次b保全零头及nil。仅比值Artin纤维≤2，原K/位置/δ/幅度/28与J0开图仍开，0数学执行。
+
 - **4257. 已证明：一般311整p0真BC权恢复、完整二阶位置依赖与首一t二次。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-actual-BC-weight-recovery-second-position-redundancy-and-global-monic-two-base.md)：真BC及cof多项式恒等恢复a=apos；完整Schur差给R2C∈(Qpair,Rell)。P0生成首一Qt且全部权/位置/nil差保，Qt商上全25原源；实际N3对称式保原父费用。初始自由2不迁物理局部化，1−2a边界仍保，0数学执行。
 
 - **4256. 已证明：strictsum2共同RNC头零层之准确J0=0面，真边头k普通单位与首一f四次。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-edge-head-unit-and-monic-four-Gram-ratio-input.md)：两polar原理想付Ji/δ，真实i节点H及i mean直接付k，六条同Gram边在(t,f)恢复；完整P/H/四mean给F3/G4，用最高系数的1863恒等式合成真首一f4。全部原费用/两根/nil/K/28/尺度保，J0开图及余相容继续，0执行。

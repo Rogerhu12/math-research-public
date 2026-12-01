@@ -1,0 +1,29 @@
+{
+  "number": 4258,
+  "message": "ISP prove genuine mean CRT and exclude first entire quadratic on zero translation polar branch",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4258 strictsum2准确J0=0真mean两二次CRT及同节点SN普通排第一整支，a/A已付、第二二次全零头保；原28/K/尺度与J0开图续。4252全层a1²/固定τ纤维≤34992保。4257一般311整p0 BC位置权/首一t²/全25保，1−2a未付；4255整𝒟0共同V/Xi零面闭，单面/高源续，4253条件Phi及4251纯A h²保。其余图/算子桥开，成功/冻尾不播。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4256严格总和二",
+      "**4258严格总和二共同RNC一次头零层的准确J0=0面，第一二次整支已普通排除，第二完整二次与原相容仍开。** [完整1008行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-true-mean-CRT-and-first-whole-quadratic-exclusion.md)接4256真k/δ付款，在实际四函数基写同D全矩阵，原四mean给ab；同i节点P/H与不反a0的全部有限差，固定6阶伴随给(a,b)=1，故全nil CRT。第一支原τ(UE)给HA普通逆/恢复比值及纯权首一六次PA，同节点SN经明确三次S和两步首一短除给九次QA；完整模11系数/六条短除及固定15阶伴随返1∈I0+(a)，包括全重数/nil/最高头。故整I0付a及A并保b∈I0。第二二次三系数以字面14生成单位理想，保其零头，仅给指定Artin权底上的比值环境≤2，不迁全原物理有限或空。全部self/Ev/Γ²H与Γ³P/实际δ/K/位置/幅度/∞/28-FbarZ费用保；4256首一f4成为既成父输入，4252整层a1²和固定τ同坐标纤维≤34992仍有效，J0开图及第二支余真实mean/SN/K继续。成功及冻结尾不播。"
+    ]
+  ],
+  "indexEntry": "- **4258. 已证明：strictsum2准确J0=0面的实际两二次CRT及第一整支ordinary排除。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-true-mean-CRT-and-first-whole-quadratic-exclusion.md)：同D全矩阵/真weighted mean给ab，同节点P/H给共同理想1；原τ(UE)与SN的六次/九次以完整模11及15阶伴随排第一整支，整I0付a/A，第二完整二次b保全零头及nil。仅比值Artin纤维≤2，原K/位置/δ/幅度/28与J0开图仍开，0数学执行。",
+  "logLines": [
+    "4258完整1008行登记：1006强稿只补作者/日期2行，全部(1)–(63)不变；真实Vand四基/同D和全部self/Ev给mean乘积ab，同一节点P/H保a0零头有限差，固定6阶ordinary常数返全厚CRT。",
+    "第一支原τ(UE)保未取A商误差、支付HA并给首一六次；同SN完整三次S/两步qY短除给九次QA，全部模11系数与6条Euc返固定15阶adj，1∈I0+(a)；整个I0付a/A、保b原源。",
+    "第二二次系数理想字面14保所有零头，指定Artin权底的比值环境至多2；不计原位置/δ/Γ/公共尺度，不称第二支或全图空。节点两倍率、完整二次/三次差、28/FbarZ与J0开图全保。0数学程序/FIRST。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-true-mean-CRT-and-first-whole-quadratic-exclusion.md",
+      "blob": "0a283dda7008e5149306f95cbdf2f54d58fa7af2",
+      "sha256": "a41bed40cc495147958c33647ccbadb11a0478020e92f4e9c0804ec68f4cb940"
+    }
+  ]
+}
