@@ -293,3 +293,5 @@
 已证明：正密度principal study ray给norm p的真g，ρ28在5的±2保持原joint ℓ处方；全cubic用d(g)=±1。对1/j7同一真值，ℓ平移等于2/p/∞联动；2转真实共轭toric线，p恰p+1温和投影且1/(p+1)单位。∞完整Sym^m保共p^−m/2；双指标尚独立，未识别global eigenprojection。 [完整证明](results/R1082-a-study-prime-principal-generator-realizes-the-complete-marked-cubic-by-a-global-translate-with-only-tame-study-angles.md)。
 
 已证明：双负137/−7研究ray仍有原regular ℓ及whole-usual首矩判据；两个p位raw Fr=−shift，真√137扭框消号，Fr²/Coleman不变。真weight1两普通根±i Z^{±1/2}分离，Z^e=−U_p²；a_{p^r}给完整m维CM q-exp格的整坐标和饱和性。BD仅给各特征0点etale，不替ambient投影。 [完整证明](results/R1082-a-distinguished-study-prime-ray-and-the-integral-cm-hecke-action-on-the-original-ring-derivative.md)。
+
+已证明：负137/−7正密度ray选(π)=𝔭𝔯5并右除同mod5 kernel的Gaussian v，g=ι(π)v⁻¹ norm p且5整单位；ℓ的v逐字固定D新矢。联合处方d𝔭=1,d𝔯=0与ρ28 primitive兼容，full cubic单位保；2共轭线、两7及137真单位、完整p/∞类型均计，不宣JL投影。 [完整证明](results/R1082-a-gaussian-prime-above-five-removes-the-extra-local-angle-from-the-negative-genus-study-ray.md)。

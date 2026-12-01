@@ -71,3 +71,5 @@
 - 2026-12-01 05:38:08 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐核两p位未分歧二次扭、137微分及normal basis通常条件、坏处和aux符号，明确固定parent零由原rank≥2与GZ–Kolyvagin而非仅bad假设。亲读BD Th1.1/Cor1.2，核整个群环U_p与高权Xi同余及系数饱和；未以特征0etale冒替整数格。H先全文逐字归档，旧细节与全部档链保入该档，再更新当前前沿。 真实公开pull 79ae9cc5325b3171b88bdf6ca9389c786318681c（2026-12-01 05:38:08 UTC）；私库 16562cc4cb1103497f250937f25d8fb99b595e60（2026-12-01 05:38:08 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 05:38:11 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 40697d4a4e9f75199a329843074c49d0296da3ad（2026-12-01 05:38:11 UTC）；私库 6d2471d2f6c42f27d837adcd89f7e6223961548d（2026-12-01 05:38:11 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 05:38:14 UTC｜Astra-rank2-Sha-0b097461-20261127：根核5两split矩阵同kernel的格除法与A28半三角性、Nπ=5p的全部CRT符号，ν𝔭=ν𝔯⁻¹=±i。核新增5 radical与ρ在同K两I分支估值差4，whole-usual处方沿本批负ray保留。保Gauss右除顺序、两个7标各自真实单位。 真实公开pull 12bcdc6c4ce5087c24b4e90c0000ba0a50103cd3（2026-12-01 05:38:14 UTC）；私库 b31d91ccffa84778f541269c5e54c97bd618b220（2026-12-01 05:38:14 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
