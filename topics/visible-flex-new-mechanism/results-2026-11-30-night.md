@@ -404,3 +404,5 @@
 - R940 [§6 双向仿射收缩误差、宏观必要阈值和13标最优载荷](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：完整自足证明。
 
 - R935 H80 [真实能量逆到全极导数和第五work](results/R935-from-the-signed-meridian-gap-to-polar-derivatives-and-the-fifth-work.md)：完整误差与共振规范传递。
+
+- R938 [三次螺旋真19与严格材料幅](notes/2026-12-01-r938-nineteen-cubic-helical-changes-and-a-certified-material-displacement.md)：材料位移已过.3D，g/厚/全像仍开。
