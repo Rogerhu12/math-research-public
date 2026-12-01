@@ -131,3 +131,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：固定f₂与导子5/685两原genus校准，实际2/5/7/137 Schwartz及双Whittaker自由轨付同一linear Cκ。general Ichino配DLR完整∞/p取消；star先于p细化，两支分别选α/χ，最小tame adjoint trace保固定整格。全系数fκ^[p]≡d^j f₂^[p]及全[Δ] p-Euler单位给−b_p≤v_p Cκ≤c_p，独立q/深度/N；无Taylor除法或单位部收敛假设。split原首矩归一费用固定，指定Gq真实CM投影非零仍欠。 [完整证明](results/R1082-a-fixed-two-test-calibration-of-the-gaussian-linear-comparison-on-the-minus-seven-ray.md)。
 
 已证明：同一inert原壳换H′=F√−137的真实两极A,B，AB=7，旧137/∞格按index137坐标输送。原权K(w)=d(w−a)−d(w−b)在每个p′ Hall陪集整和0；四次χ=ωNorm给Aχ=(χ(a)−χ(b))DlogTχ。完整Davenport–Hasse行列式平方为(barπq/πq)^(p+1)，与原Kummer射线独立的Gaussian首digit使非零；全塔每primitive p^j估值=e/φ(p^j)，共同奇1≤e≤p−2。它是原权的换基系数，尚非原global投影。 [完整证明](results/R1082-a-primitive-quartic-fourier-coefficient-after-changing-the-torus-of-the-original-inert-shell.md)。
+
+已证明：q可同时在F0=Q√137固定窄2^7射类全裂并保原Gaussian/Kummer射线。q=y²−137z²显式D4扩张给I′=Q√−137上导子恰q的C4反圆ξq；K′=Q√−959完整环类p部给η′。两真实Norm legs使H′局部角色恰ω(N(w1/w2))η(w1/w2)，保uniformizer相位。固定2导子λ1/λ0供所有允许∞权；Π所有有限位principal及两个ram实位给完整八次CM Hecke L根数+。未推原标记周期或全角收缩非零。 [完整证明](results/R1082-a-quartic-ring-character-with-exactly-the-moving-conductor-and-the-complete-toric-root-number.md)。
