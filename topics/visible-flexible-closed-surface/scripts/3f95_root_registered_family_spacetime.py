@@ -120,6 +120,8 @@ def main():
         parser.add_argument('--'+name, required=True, type=Path)
     parser.add_argument('--family-inputs', required=True, nargs='+', type=Path)
     parser.add_argument('--coorientation', action='store_true')
+    parser.add_argument('--component-coorientation', action='store_true')
+    parser.add_argument('--normal-pose', action='store_true')
     parser.add_argument('--material-witness', choices=('triangle','opposite-chord'), default='triangle')
     parser.add_argument('--physical-fixture', action='store_true')
     args, rest = parser.parse_known_args()
@@ -136,12 +138,22 @@ def main():
     sliced = module('3f95_root_complete_spacetime_time_sliced_grid')
     R.B.Grid = sliced.Grid
     coorientation_source = None
-    if args.coorientation:
+    if args.coorientation or args.component_coorientation:
         cones = module('3f95_root_complete_coorientation_contacts')
         grid_class = cones.install(C, sliced)
         coorientation_source = digest(cones.__file__)
     else:
         grid_class = sliced.Grid
+    component_source = None
+    pose_source = None
+    if args.component_coorientation:
+        branch = module('3f95_root_connected_coorientation')
+        grid_class = branch.install(C, grid_class, cones, sliced)
+        component_source = digest(branch.__file__)
+    if args.normal_pose:
+        pose = module('3f95_root_complete_moving_normal_pose')
+        grid_class = pose.install(C, grid_class, sliced)
+        pose_source = digest(pose.__file__)
     C.S.mapped = normal.S.mapped = sliced.existing_cache_or_map
     C.S.solve_direction = normal.solve_direction
     original_scores = C.scores
@@ -151,7 +163,9 @@ def main():
     R.emit = lambda stage, **kw: original_emit(stage.replace('rolled-spacetime', 'registered-family-spacetime'), **kw)
     R.emit('literal-registered-complete-family-source', **identity,
            driver_source=digest(__file__), full_normal_source=digest(normal.__file__),
-           coorientation_guard=args.coorientation, coorientation_source=coorientation_source,
+           coorientation_guard=args.coorientation or args.component_coorientation,
+           coorientation_source=coorientation_source,
+           connected_coorientation_source=component_source, normal_pose_source=pose_source,
            all_six_charts_free=True,
            independent_time_coefficients=True, whole_continuous_proof=False)
     if args.physical_fixture:
@@ -179,6 +193,8 @@ def main():
                     row = C.coefficient_row(grid, at, covectors)
                     errors.append(contacts.check(grid, at, row,
                         lambda value, v=pq, sig=sign: C.curvature_functional(value, v, sig)))
+        if args.normal_pose:
+            R.emit('actual-moving-normal-pose-differentials', **pose.fixture(C, grid, coefficients))
         R.differential(space, coefficients, rng.normal(size=space.shape)*.001)
         R.emit('actual-registered-family-full-physical-fixture', field=R.sha(coefficients),
                unknowns=space.size, actual_points=grid.npoints,
