@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Steinberg整核全部坏二槽及真实whole乘子**：[R1777](results/R1777-original-Steinberg-bad-two-coefficients-and-integral-whole-period-multipliers.md)在真实整E₂核用两向Iwahori迹得U²=2^(K−2)、Fr₂中心3U，补齐每个2^v u Fourier槽，第一奇偶转换保d(r)、χ₂和原ζ₆相位，p倍槽仍真零。宽六尖的两条单位三角恢复读全C±，经原三CM常数项得到实际special自由商中的J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀)) modp²；companion全部首p已并入真分子，非删迹零源。共同根仍先整行在I内/p再加全G★，原Ny离导数线未付。
+
 - **真Dwork全部根式与原六角两槽的联合矛盾**：[R1776](results/R1776-original-Dwork-Kummer-radical-and-hexagonal-two-coordinate-incompatibility.md)把1775同一真Honda域写成Y^q−Y=R_x，以Artin–Hasse整乘积自证Dwork开半径；两次分裂给实际p根，其指数深度j_H=eδ+2p，两独立α穷尽原p²扩张的Kummer radical。回读1743.8的字面β=απ^m及同一Teich参数，根式代表恰exp(cϖ^{a′})且c未歧；hex r1满Norm η在a′、a两真槽中c_a单位，系数差若首槽消就整移e，第二非p槽不能为p次幂，排剩余s_T>ν。故变化Gaussian/hex全部好坏惰p∤g_D时给定mark最高恰s_T，整j迫同源；不同F的全部该异常素积仍同除g_D、无bad radD损失。p|g_D与非整最浅Tate支仍开，不给绝对界。
 
 - **同一坏素首退的真实Honda域及Euler单位相反跳数**：[R1775](results/R1775-original-ramified-CM-first-exit-Honda-point-fields-and-incompatible-jumps.md)在原bad-p mark上假s_T>ν，实际W首退离p未歧；Clχ0及无V除子槽迫其Kummer radical恰为同一Euler单位平面。实际有限Honda图格经Conrad添末零ghost给精确x^q=px、y^q−py=p(β/p^ν)π^{1−t}x^p；q²真点计数与根间距锁同一Galois域，首差纯W，唯一上跳q−eδ−p。与真单位跳p(p+1)−j不符，排Gaussian及hex r=2的s_T>ν，故这两类最高层恰s_T、整j迫同源，同g_D也控制其bad整数j异常。hex r=1暂迫较浅a′槽非零，该槽及p|g_D仍保。

@@ -1,14 +1,16 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-Dwork-two-coordinate-completion.md)逐字保全部旧摘要、条件、零支及归档链。
+[R1777](results/R1777-original-Steinberg-bad-two-coefficients-and-integral-whole-period-multipliers.md)在真实整E₂核用两向Iwahori迹得U²=2^(K−2)、Fr₂中心3U，补齐每个2^v u Fourier槽，第一奇偶转换保d(r)、χ₂和原ζ₆相位，p倍槽仍真零。宽六尖的两条单位三角恢复读全C±，经原三CM常数项得到实际special自由商中的J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀)) modp²；companion全部首p已并入真分子，非删迹零源。共同根仍先整行在I内/p再加全G★，原Ny离导数线未付。
 
-[R1776](results/R1776-original-Dwork-Kummer-radical-and-hexagonal-two-coordinate-incompatibility.md)把1775同一真Honda域写成Y^q−Y=R_x，以Artin–Hasse整乘积自证Dwork开半径；两次分裂给实际p根，其指数深度j_H=eδ+2p，两独立α穷尽原p²扩张的Kummer radical。回读1743.8的字面β=απ^m及同一Teich参数，根式代表恰exp(cϖ^{a′})且c未歧；hex r1满Norm η在a′、a两真槽中c_a单位，系数差若首槽消就整移e，第二非p槽不能为p次幂，排剩余s_T>ν。故变化Gaussian/hex全部好坏惰p∤g_D时给定mark最高恰s_T，整j迫同源；不同F的全部该异常素积仍同除g_D、无bad radD损失。p|g_D与非整最浅Tate支仍开，不给绝对界。
+[本次完整前态](open-archive-2026-12-01-before-Steinberg-complete-coefficients.md)逐字保全部旧摘要、条件、零支及归档链。
+
+R1776以真Honda的Dwork全radical和同Norm η两真槽，补完hex r1。变化Gaussian/hex全部好坏惰p∤g_D时指定mark最高恰s_T、整j迫同源，好坏失败素积仍同除g_D；字面β/Teich未歧系数、全多p位与p|g_D/非整浅Tate保留在全文及前态。
 
 R1775实际有限Honda图格与完整余向量ghost给真q²点计数、原W首退域及唯一跳q−eδ−p；s_T>ν迫其radical为同η平面。Gaussian和hex r2已由相反单位跳排，hex r1在本篇仅迫浅a′槽非零，1776再处理两真坐标。全部标记/多p位/非整s与p|g_D见全文及前态。
 
-[R1774](results/R1774-original-integral-two-neighbor-image-and-level-three-first-p-primitive.md)以原三有标记二邻居D_v及真反向D†给2DD†=5−2^{−(v−2)}Tr(Fr₂²)。全SS评价在两Γ3角及原图槽均同构，标准Fp²模型的完美Hermitian与D模p单射迫D†满，故原E₂的Λ/R全部非零Smith为单位；不推任意period J平坦或整类型直分。对真实整E₂Ω=0，乘literal H₁^{2p}清原SS极后在modp²得D†Θ=0；同一companion源准确给两Γ3母迹的−1/(2j) Fourier反演，j≤m<p，无p次母歧义。两臂真V(16/z)三次迹保β/2幂和全部框；剩余Z迹零部分、正p补、G★与原Ny仍须付。
+R1774真二邻D/反向D†付原E₂的Λ/R非零Smith单位；literal H₁^{2p}清极后真整核Θ的反迹modp²为零，两Γ3母迹由−1/(2j)完整反演。真实V(16/z)三次迹保所有2/β幂，不推period J平坦/类型整分；全正p补/G★与Ny保留，未读部分由1777并入原C±。
 
-[R1773](results/R1773-original-weight-two-spherical-multiplicity-and-integral-Steinberg-kernel.md)直接在原权二V_m⊗ν局部系统计真重数：三个惯性不变维(d+2)/2、(d−1)/3、0，原2-spherical为n、special为n+1。原even整迹极限E₂=5−Tr(Fr₂²)在special为0、spherical为9−a₂²≠0、CM为9；整核Λ秩2g、R秩g且饱和。r_M=n时真乘子格J的E₂整核恰g，d₊2再杀原D仍至少g−3个有E₂Ω=0整whole提升的方向。正投影允许非零p项，Ny、G★和原I内整体/p均保；不由ambient类型冒认period活跃。
+R1773原权二计2-spherical n、special n+1，E₂整核Λ2g/Rg。r_M=n时真whole核g，d₊2再杀D≥g−3条真整提升；Ny、正p补及原I内/p仍保，未从ambient类型冒认period活跃。
 
 R1772 hex bad-p保指数三/多个p位/可能含p的ray范数，真B_D/p高槽d=(1−r/3)e锁χ的a=d+2及pa。单辅助素以真实本位分歧分开Hilbert/Kummer/圆分交域，完整范数同余不反除次数，消Clχ再反射ad⁰。p∤g_D给最高min{s_T,⌊v_pj/3⌋}及同g_D好坏失败素积；bad整j存在本身未排，Sturm仅留4/5。
 
