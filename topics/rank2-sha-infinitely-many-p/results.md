@@ -27,3 +27,5 @@
 已证明：固定原度p父点excess w<e/2，任a≥2选真p^a∥t+1；全nt/Hall和固定旧整operators给Cp×Cp^a上W。至少e−w条高方向B_c在真top norm-kernel有π阶≤p^(a−1)(w+1)：完整pW=N_uW+ΣB_c，删所有低枝后除旧X，余low项由整等式真整，其t归约阶≤p^(a−1)，左顶实有p^a阶矛盾。旧浅惯性在长度≤p^(a−1)虽系数trivial，真Kummer仍整个transverse，split A[p]中x^(el−h)真实除点给Frob=0及2h维。 [完整证明](results/R1082-arbitrarily-deep-faithful-mixed-hall-points-with-all-shallow-marks-retained.md)。
 
 已证明：同一真深t的全部高C_c，其A_c[π^l]（l=p^(a−1)）有同一pure-t系数但保所有旧transverse局部条件；研究p处真整normal basis反映finite。完整F_h=(u−1)π^{l(e−1)−ρ−l−lh}(s−1)^h杀low，pF_hW全矩经同一split coordinate及其t_0 translates的注入读者给Σd^h b_(1/d)=0。故b_(1/d)=Σ_(i=1)^(1+ceil(ρ/l))d^i v_i于整段长度l同一Selmer；次数≤w+2且至少一残类非零，不声称残类独立或跨t无限提升。 [完整证明](results/R1082-the-bounded-degree-polynomial-of-long-selmer-classes-on-the-deep-hall-branches.md)。
+
+已证明：同一已选p^a∥t+1，真全norm W_j在t顶点有精确p^j阶，故每j≤a同时至少e−w支非零faithful B_(j,c)、π阶≤p^(j−1)(w+1)。长度l=p^(j−1)的共同系数是真pure-t中间层正则label，Shapiro给原E[p]在L_(j−1)的全部old/t transverse Selmer；每层cor像D_i非零且嵌套，真群含一完整free Jordan块。t处cor横向同构保tame指数(t²−1)(p^i−1)/2，oldsplit处仅各分支之和；若原t双号皆strict则各层t全零，不推原whole Sha。 [完整证明](results/R1082-a-single-auxiliary-prime-supplies-hall-points-and-nonzero-corestriction-at-every-intermediate-depth.md)。
