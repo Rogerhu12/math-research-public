@@ -588,3 +588,5 @@
 - H113入口修复：原工作流未创建任何job；仅修YAML命令块，原输入与计算未变；原octic与邻近扰动的结论范围已澄清。
 
 - [B1两真实端体的七材料dyad证](scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py)：固定原g、精确消元，仅限统一空间伸张类。
+
+- [拼接八次真改形后的极切架/双主率](scripts/r938_change_the_actual_polar_tangent_frames_and_both_principal_rates_after_eight_joined_updates.py)：从实际第二次四形继续共同XYZ。

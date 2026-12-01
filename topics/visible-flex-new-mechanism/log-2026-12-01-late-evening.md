@@ -616,3 +616,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r940b1-seven-exact-physical-tangent-dyads-on-each-returned-endpoint -->
 
 两件fd6f195fc4c285d2abef42ef480e393d3b3ffbff由terminal_bvp_restore唯一全文及五物理依赖审通过，root最终WF全部五githash绑定、六checkout文件和官档读取已核。父run46739532659/15541932464/387437B/02b4cce381c0afd834e2130f9468369df3d810930bf62f995ee41756ecbe89b4，原3237758771524ns完整保。真实上平盘.305<r<1.13的材料径向在原g下为单位，公共π/LENGTH精确吸收进H；LP只提议，证书用整数Bareiss交替子式、2160M5误差和三精度检查。分别检查两体的两个物理端，不把有限提议或单时刻类障碍当全题排除；新科学结论待真实job。
+
+
+## 2026-12-01 — 拼接真第二次四形后的实际极分解切架与双主率
+
+<!-- reviewed-publication-key: r938-actual-polar-frames-and-both-principal-rates-after-the-second-four-graft-return -->
+
+最终3d0222d3ac5fdaa93b81cc7db24efdf3410f650b的核心和旧entry已由finite_angle_restore唯一全文审查；root只核最后entry225eda→76a82b的实际差异：RESTORED字段改为finite_four=latest_pin，新增sites数从reached计算，其余科学源码逐字相同。最终cfg/WF已读，125个hash路径全部确实checkout。父run46727738917/job142930297245/headf4c0f7d60cae453f7242d88b2e966e0fa2915745；官15533959764/246927B/6d3baef49b45fb4393c1e69a72356e7dd35080267b206841538903a71a79e938、原2228119746621ns及4/22完整保。实际六jet、δn和广义谱−λδg、两个主曲率、GL4/8和两伙伴方向独立，所有新端变动真重算整D/两幅；全连续材料证尚待，当前无新数值。

@@ -98,6 +98,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B1七真径向精确证](scripts/r940b_exact_seven_radial_tangents_on_the_flat_upper_annulus_of_the_two_returned_endpoint_bodies.py)：对真best/独宽的两物理端，原B11平盘有理标签直接推真实dF，7×6交替子式精确消元并有向误差扣。仅限制该固定端体的统一空间线性后变换；不排一般非仿射修形。
 
+- [拼接实际极切架](scripts/r938_change_the_actual_polar_tangent_frames_and_both_principal_rates_after_eight_joined_updates.py)：接15533959764/q89f651e2的真第二次4形；完整XYZ和β时场的whitened极切架、双主率及两序GL4/8法球同时更新。保持原g、两网全时间有限标签谱与整端D/材/像重证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
