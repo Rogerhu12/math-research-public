@@ -1,42 +1,74 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "purpose": "Resume actual terminal pulls and one-commit-per-conclusion pushes after the recorded API-only outage.",
+  "purpose": "Publish four independently checked complete proofs by real terminal pulls and separate commits and pushes; preserve all original marks and unresolved global normalization.",
   "conclusions": [
     {
-      "id": "quarter-translation-fixed-cm-trace-kernel",
-      "path": "results/R1082-the-fixed-quarter-translation-removes-the-projector-denominator-from-the-level-32-trace-kernel.md",
-      "blob": "3859c13494bb208c0d4e3828b22114b8df8d2f91",
-      "message": "Remove the fixed-kernel projector denominator with an exact quarter-translation twisted trace",
-      "summary": "真W=(S1/4−S−1/4)/(2i)正规化16/32且按系数乘χ−4，保new、杀V2旧部。唯一fixed newform为I-CM fκ（π³导子/µ4强制）；故Trnew(W TnTuTv)=a_n(f)a_u(f)a_v(f)，全层32−16给原f⊗f整核且无D。W不与所有goodT交换，绝非ambient幂等投影。",
-      "log": "根逐矩阵核normalizer与逆、S±对old的unitary稳定；核Clifford二次自扭、Hecke type/conductor32及µ4剩余单位唯一性和q1正号。old交集被W杀，whole trace差只16无需S8；全两个真实共轭Hodge框和136(ℓ+1)标仍在，未从kernel重写宣非零。",
+      "id": "full-quaternary-neighbor-relation-every-fourier-index",
+      "path": "results/R1082-the-full-nonsplit-quaternary-neighbor-operator-at-every-fourier-index.md",
+      "blob": "b41d4242f945ca753be5f362f4f1924bc251a675",
+      "message": "Prove the full nonsplit quaternary neighbor identity at all Fourier indices",
+      "summary": "完整q²+1邻居保真标与F(qx)=sF(x)；三类向量所见邻数分别q+1、1、q²+1，故每个指标均有(Tq^O−q)Θ=s⁻1Tq²Θ。split/inert两源真实s和det分别保留；在固定上theta处给单位，但不与加权首边或移动primitive投影交换。",
+      "log": "根核非整邻向量唯一线、q整与q-primitive两类交数及q|n的中心项q²s a(n/q²)，逐式核两个真实det符号。保全部tame/arch/CM标；未用仅q∤n关系冒称全形式。",
       "handoff_replace": [
         {
-          "old": "## 临时 API 发表与最新只读核对\n\n2026-12-01 06:22:26 UTC：本地终端06:19仍不可用，06:10/06:16全账户未完成任务均为21，未新开Actions。依根规矩8/17用仅可用的GitHub集成逐条提交小文本；本条为128。每条证明独立commit；两次非force分支API更新遇GraphQL服务错误后改Contents小文本接口，按当前blob逐文件更新并重试并发冲突，元信息紧随，保留他人提交。API读取/提交不称git pull或rebase；最后真实两库pull仍见下，终端可用后补pull并检查规矩。本次API核公开main 88505aaf092b5145cbb7ce7d1b7b91a22c31ea9c、私main 19d9a520898e2b3c716276cc9211687588451d4a；四README blob与下列已读值一致，QUEUE仍为本会话进行中。\n",
-          "new": "## API 中断记录及终端恢复\n\n2026-12-01 06:10/06:16全账户21任务，本地执行端06:19仍不可用。依根8/17以Contents小文本接口发表128，证明6076d580d59acb038a215a6a42125d5fef1826f1及完整H/log/open/results/index均已写入main；保留并发提交，未冒称API为pull/rebase。06:35重新全账户核查15个未完成任务，恢复公开Actions真实两库pull、四README比对及逐条commit/push；下列回执记录本次真实恢复。"
+          "old": "公开终端run46587290186已逐推125–127，最后0e066504bf028e5c29fca2582541b1da88369dcc（06:02:38）；至124的真实逐推回执均在旧档。",
+          "new": "公开终端run46591271950已逐推129–131，最后28df9dbedb8bf217ef264f9e6b3baaf0ee632e88（06:33:40）；128的API小文本回执及此前真实终端逐推回执均保旧档。"
+        },
+        {
+          "old": "06:35重新全账户核查15个未完成任务",
+          "new": "06:32:25重新全账户核查15个未完成任务"
+        },
+        {
+          "old": "下列回执记录本次真实恢复。\n## 最后成功真实拉取",
+          "new": "下列回执记录本次真实恢复。\n\n## 最后成功真实拉取"
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-api-integral-fixed-level-hecke-trace-kernel-20261201.md)，全文原样保留旧前沿、全部读点和档链。\n",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-quarter-translation-fixed-cm-trace-kernel-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-split-ordinary-fourier-two-fixed-norm-neighbor-sums-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n",
+          "new": ""
+        },
+        {
+          "old": "[此前全部已核结论与读点](HANDOFF-before-terminal-inverse-reference-fixed-upper-complete-integral-trace-20261130.md)，本次逐字正常归档，所有主门与证明保持。\n",
+          "new": ""
         }
       ]
     },
     {
-      "id": "split-ordinary-fourier-two-fixed-norm-neighbor-sums",
-      "path": "results/R1082-two-quaternary-neighbor-sums-of-fixed-norm-in-the-actual-ordinary-fourier-expression.md",
-      "blob": "ca10dba203e0fd41eec226a647d43f4ae62f2b48",
-      "message": "Rewrite the actual finite ordinary expression as two fully marked neighbor sums of fixed norm",
-      "summary": "splitℓ真product系数a_j=uω a_{j−1}+Pj，Sℓ²读u²(ω−1)²a0+u(ω−2)P1+P2，fixed a0项在first jet全消。P1/P2逐向量等唯一一/二步非返回ℓ-neighbors的固定范数n有限genus和；首边rank1 functional、全部2/137/p及高权标仍保。裸全reverse quadric角和=d(y+/y−)−d(n)，未代带终点权。",
-      "log": "根核ψ((ℓ))=−ℓ与ν(barl)²=−1相乘正u、rayω未丢；核primitive单线/二步回边排除、v=ℓ^j gπz双向唯一与adjoint functional isotropic。完整有限Norm纤维产品C^−ℓ及删t0真y−给反向式，未由固定norm集假定所有path角可Cheb指定。"
-    },
-    {
-      "id": "inverse-reference-fixed-upper-complete-integral-trace",
-      "path": "results/R1082-the-inverse-reference-angle-and-the-complete-trace-to-the-fixed-upper-theta-form.md",
-      "blob": "3b9c03075697529c50242930cb04cf31310b447d",
-      "message": "Transfer the inverse-reference mixed period to a fixed upper theta form through its full unnormalized integral trace",
-      "summary": "inertℓ取ref Z⁻¹使高θνΛ固定。原End(O+ℓOs)经真距离2球，even含v0的frame给ℓ²；binary尺度−ℓ⁻1及low完整norm修与两(ℓ+1)裸质量合成−raw Tr_{ℓ²/1}，无ℓ+1分母。两coset壳中Fourier项首digit在固定有界指标按完整circle乘积rational而零；余原完整angular neighbor，不宣其非零。",
-      "log": "根逐核Schwartz support/self-dual、上平面两球投影、q² even/q odd compact维及radius2 siblings Gram；核η=1真hN旧项和每正even W值、共同g/det1及raw q(q+1) cosets。核Fourier cone完整参数、Norm circle乘积−X2/X1、tame/p标与M/N/b错开，保所有fixed global/Hodge/Pet常数，不偷置单位。",
+      "id": "conjugate-split-rays-entire-first-order-fixed-form",
+      "path": "results/R1082-the-two-conjugate-split-rays-give-one-fixed-level-angular-form-through-the-entire-first-order.md",
+      "blob": "d534c064a0457e55cc24b7a0af2cbd7251aadeb0",
+      "message": "Identify the entire first order of the two actual split rays with one fixed-level angular form",
+      "summary": "同q两single-ray的真S²差在所有n零增广；逐向量两digits差−d(Nt)去path scale，全部端点交数消去得S²(h+−h−)=Y u Uq²Gq，Gq=(1/8)Σd(Nt)Θ(Mt)在固定层。固定原根系数uα³/(α−β)单位；crossed toric输出含原torsion parent而零，仍保全局归一缺口。",
+      "log": "根亲核所有q|n递归、共同ω及固定项平方、二步非返回与唯一邻线双向；核全部系数确定Y层、self-dual Schwartz固定层、两old根和Q/projector导数零。cross用同target而非换projector，真row保全136/两32/旧norm；未将toric输出等同未校准普通分子。",
       "handoff_replace": [
         {
-          "old": "真137 twisting map、split regularℓ single-ray及Λ[Δ]整theta投影现已付：原首矩只损固定c_p。另完整惯性ℓ输入的两步Cartier已在固定四元格给出。两种ℓ输入保各自完整标记；指定global ordinary首矩非零仍欠。",
-          "new": "真137 twisting map、split regularℓ single-ray及Λ[Δ]整theta投影已付，原首矩只损固定c_p；split源有uniform finite ordinary及完整一/二步fixed-norm neighbor。inertℓ源两步Cartier已付，反指标reference使高theta固定并由全raw trace去ℓ+1分母，第二Fourier壳首digit在有界指标真零。level32 W四分之一平移trace仅留Gaussian f⊗f且无需D。两种ℓ均保原全标；指定完整neighbor/CM值非零仍欠。"
+          "old": "真137 twisting map、split regularℓ single-ray及Λ[Δ]整theta投影已付，原首矩只损固定c_p；split源有uniform finite ordinary及完整一/二步fixed-norm neighbor。inertℓ源两步Cartier已付，反指标reference使高theta固定并由全raw trace去ℓ+1分母，第二Fourier壳首digit在有界指标真零。level32 W四分之一平移trace仅留Gaussian f⊗f且无需D。两种ℓ均保原全标；指定完整neighbor/CM值非零仍欠。",
+          "new": "真137 twisting map及split regularℓ全通常桥已付。普通谱投影只损固定c_p，至原椭圆首矩的Shimizu/Petersson/无穷处归一仍须付。split两single-rays真S²差全指标零增广，第一层为Y u Uℓ²Gℓ，Gℓ是保136/两32的固定层完整角加权neighbor和；原根倍数单位。inertℓ取inverse reference使上theta固定，全raw trace去ℓ+1分母，两p-Cartier及固定模给同一有限Fourier读数。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。指定完整角和的global投影非零、以及至原moment的全部归一尚欠。"
         }
       ]
+    },
+    {
+      "id": "marked-dyadic-conductor-four-entire-genus-packet",
+      "path": "results/R1082-the-marked-conductor-four-correspondence-on-the-complete-genus-packet.md",
+      "blob": "1659c848d1fb2e45cebadacfd6f9a22d7a5e943d",
+      "message": "Identify the two marked conductor-four branches and the complete genus derivative",
+      "summary": "S±在X0(32)为[±i]，原奇导子CM双2格斜率±a/d mod4，marked end order恰O4c；H4c=Hc(i)。完整D′=D(1−e)给D′2(1+c)[i]x=2[i]D2(1−c)x。奇Hecke保持dyadic conductor，原packet与twisted fixed locus在char0及split-p ordinary reduction均不交。",
+      "log": "根核normalizer与固定两cusps、真实cyclic16同源和参数曲线auto区分；核2adic multiplier/flag、field product和原群环投影次序。ordinary special fibre用有限étale T2/32和除2^n实际endomorphism factorization保标order，也涵盖奇degree含p；非零原digit仍欠。"
+    },
+    {
+      "id": "fixed-finite-fourier-functional-inverse-reference",
+      "path": "results/R1082-a-fixed-finite-fourier-functional-on-the-inverse-reference-angular-shells.md",
+      "blob": "a2ad4509913bdbe7e2e9074adf7decc00bd7f41f",
+      "message": "Read the complete inverse-reference angular shells with one fixed finite Fourier functional",
+      "summary": "固定p/e先以primitive Hida theta线Q(W,T)支付c=v(c_p)，完整2-compact平均48不拆重根。raw q-trace后两p-Cartier在固定权/层有限模给统一U_p大阶乘；故同一有限指标真读Q(x)=q²n完整有标角和。固定Z相位及zero-angle第二壳的q+1整除均保；只证普通Fourier coordinate，外部Petersson/CM因子仍保。",
+      "log": "根核高κ趋权1时C估价固定、真实p稳定单位α/(α−β)、有限Hecke monomials和精度次序；核两步Cartier后模固定及J−2预周期，所有q同J。全tame/137/7/两32和similitude-unit sum保留，原undepleted K非单位未误删；有界第二壳完整circle乘积杀首层，不宣角和非零。"
     }
   ]
 }
