@@ -51,7 +51,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R938强初g与整转g：分别接真实末态
 
-[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保，1328804094663ns，q7f39be47…；旧整D/两幅仍绑原端。真1ulp近弦恢复正常；同一实点两端任何共同g的op误差>1e−4，三分量1e−6亦矛盾；非零时窗真两序弦给绝对reach<.048。η.636631/κτ2.260716/球2.233476。仅排这份固定几何，双端新形支继续。
+[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保、1328804094663ns。仅旧q7f39be47…固定几何：两端任何共同g的op误差>1e−4，真短弦非零时窗reach<.048。全q/整D/两幅/原费保原证；新真3和后续实际实体另按自身场继续。
 
 [共材真3→正登记及实体](notes/2026-12-01-r938-three-physical-changes-of-the-two-endpoints-and-the-attained-frozen-material.md) 46603953386/15465304790，3/55/217、1220531329715ns，g c8b1ff33…固定。η.636787/κτ2.17455/球2.12816。六件0fdf19真3末态起，在实际柱带作全时正轴登记、固定两O(3)正质量标签，另作一体XYZ；同P40/GL4/8全六jet/两序短弦、两整网双谱/Schur共同求步，maxGram须降。whole初D≤.8、原两严幅及wide嵌入守同端，τ.08；全g/厚未过。
 
@@ -61,7 +61,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R938独立螺旋g：真实101及两种时间场
 
-[螺旋真20及严材.3D](notes/2026-12-01-r938-twenty-terminal-helical-changes-and-a-strict-registered-material-amplitude.md) 46607350778/15469450905，20/20/53、新1549203318111ns，q93e7a26…；整初D≤431093894299819/448600744132608，双点幅≥2633258613754769/9007199254740992，严证δmat≥.3D；δE下0。η1.124623@1；κτ1.867424@.760742、球1.816342@.608778均在本末段窗前。原观察τ.094保原值，后继取规范足够.097，接实际20全末态与两个早时热点，全g/厚/像仍开；39及101/77全费/原q保原档。
+[螺旋真20→三个实峰](notes/2026-12-01-r938-twenty-terminal-helical-changes-and-a-strict-registered-material-amplitude.md) 46607350778/15469450905，20/20/53、新1549203318111ns，q93e7a26…；整初D和同标弦严证δmat≥.3D，δE下0。η1.124623@1；原τ.094的κτ1.867424@.760742、球1.816342@.608778。五件c962接全部39节点/弧和20末XYZ，在两早峰/终端三时窗共同改真场，τ=.097、两整网旧全时与新时读，末真弦每步守.3D；全终像自适应方向slab保未决frontier。全g/厚/像仍开。
 
 [cubic真24与全时双谱](notes/2026-12-01-r938-twenty-four-cubic-helical-updates-with-both-time-cell-gram-constraints.md) 46608566945/15468978559，24/29/145、新1714150645993ns，q c8e12b24…。两网时间胞浮谱峰1.179668→1.098731；minλ.313662末端，κτ1.758021@物理.970670、球1.715731@.659476，观察τ.094。此支自己的整端有向值在原state，由下一真实job直接读，不借另一螺旋20严幅。接真实24四框全位置及两实际端的独立全3×3坐标场，F0固定；全g/厚/宏幅/像未成。
 
