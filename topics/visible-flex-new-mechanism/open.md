@@ -141,6 +141,8 @@ B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-mat
 
 H40实际双环比较在已测的两极窗口/三细化层均未给反转；固定f2ee保持未解，不把有限无反例当存在性。记录见[双环真实返回](results/R935-no-reversal-in-the-two-tested-material-annuli-of-the-rounded-profile.md)。
 
+同强初g的新等面积几何源已真实93步：相同真实两标幅足，独λmin.027219/κτ2.28222/球1.56394失败，后继必须恢复各向长度和面积，并容许别处直径扩大，不能把原母的逐标K/面积授修后场。见[93真返](notes/2026-11-30-r938-ninety-three-physical-changes-of-the-compressed-strong-reference-sphere.md)。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
