@@ -1,0 +1,116 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r940b0-both-actual-endpoints-on-the-original-material-with-safe-proposal-neighborhoods",
+      "message": "Continue both actual B0 endpoint shapes on the fixed original material with safe neighborhood proposals",
+      "map": {
+        "scripts/r940b_both_actual_volume_returns_and_neighborhoods_on_the_original_material.py": {
+          "blob": "ce68a5f94aeaff11933c1b5f732a468ac6c3adf2",
+          "bytes": 3575
+        },
+        "scripts/r940b_whole_endpoint_control_fits_to_the_registered_connection_and_bounded_curvature_pairs.py": {
+          "blob": "c2364ce287279bc40ebf5b1699715b478b24cb49",
+          "bytes": 2895
+        },
+        "scripts/r940b_change_both_observed_B0_endpoint_images_on_their_original_material_metric.py": {
+          "blob": "63d68da9388485f18cb494fb716920e54e6146cd",
+          "bytes": 11729
+        },
+        ".github/workflows/visible-r940b-both-physical-B0-endpoints-at-the-original-material-metric.yml": {
+          "blob": "f5015355df2ec299a15622ef2eb9692fed7f03c8",
+          "bytes": 14467
+        }
+      },
+      "title": "B0真两体的原g自由实体端与安全伙伴提案",
+      "hReplacements": [
+        [
+          "恢复分工 finite_angle_restore / fixed_metric_restore / terminal_bvp_restore 均 **gpt-6.2-astra / ultra**；原三代理已逐一确认无下级，恢复后再逐一问询。",
+          "finite_angle_restore / fixed_metric_restore / terminal_bvp_restore 均 **gpt-6.2-astra / ultra**；原三代理与恢复后三代理均逐一确认无下级。"
+        ]
+      ],
+      "openArchive": {
+        "path": "open-progress-through-the-exact-double-meridian-and-joint-initial-source-20261201.md",
+        "title": "精确双母线输入及初曲面共选之前的完整逐项进展",
+        "introduction": "以下从open逐字移存，原q/g、真实源、费用、限定结论与未闭合任务全部保留，归档不关闭任一数学义务；最新实际后态继续列在open和HANDOFF。",
+        "start": "- [H105平方留数]",
+        "end": "- [H110指定厚双模]",
+        "replacement": "- [双母线实源与初曲面共选之前的原进展](open-progress-through-the-exact-double-meridian-and-joint-initial-source-20261201.md)：H105/106/108/109、C、B0/B1、拼接/整转/强初g的逐项真实输入、费用及未解义务逐字保留。以下接实际后态与新完整证明，不重做已登记结论。"
+      },
+      "open": "- [B0原g下真两端](scripts/r940b_change_both_observed_B0_endpoint_images_on_their_original_material_metric.py)：从真volume0官15535197208的稳定与宽实体各复原，材料邻域/两端绝对位置/登记connection与曲率伙伴新拟合；三新源及WF已全文+KD局部修复复核。KD秩塌陷只退回原伙伴，不跳过任何实际Gram/κ/双序球/全D/两幅测试。后续等新真实返回。",
+      "log": "四件finalmap8b4e1cd229ecd7b91262849c38cb94bebf1b878d。旧terminal_bvp_cont已全文审7ad5四件及依赖；finite仅修单KD背景伙伴提案在seed中时rankcollapse的异常，terminal_bvp_restore逐字比两entry，hunk前后完全相同、其余3SHA相同。异常捕获退回oldpairs保该t全部真实dataset，独立每q全门重测未改，不作第二轮全文门禁。root全文读最终WF并核原run46727719789官15535197208/255902B/SHA2561a6f542e4e35d5a65b1a7f2ddcb00ec090f7e385707abffd4d1d96497ea8f21b；新计算直接接其完整实际体，旧独占2632548224048ns不重报为新费。源码准备未有本次科学输出。恢复三代理也已逐一答无下级，继续用户指定模型/ultra。",
+      "index": "- [B0两完整端的同g新入口](scripts/r940b_change_both_observed_B0_endpoint_images_on_their_original_material_metric.py)：真实volume后态接续，KD退化仅影响伙伴提案，不放松实际几何门。"
+    },
+    {
+      "key": "r935-eight-real-spherical-states-with-simultaneous-material-and-time-controls",
+      "message": "Reopen all eight actual spherical states in coupled material and temporal directions",
+      "map": {
+        "scripts/r935_reopen_the_two_actual_time_legs_in_the_sphere_control_directions_at_dated_extrema.py": {
+          "blob": "2a57180788958aa88f2a2192ec06f4e7a3efb285",
+          "bytes": 5981,
+          "sha256": "bf35a3abcc8759671adcd607b512a1418a2b30fb5cc01a491f70db69fd494fa4"
+        },
+        "scripts/r935_refine_true_endpoint_diameter_by_pairs_of_shrinking_material_cells.py": {
+          "blob": "2bb9ac22923f5888d0f612c765a44eaddaf5bea2",
+          "bytes": 2396,
+          "sha256": "a4e052570bdfd40a9f14f7abc31053d3a3789d00b7f69a4d1fd127f7cef79c35"
+        },
+        "scripts/r935_continue_the_eight_affine_spherical_paths_with_coupled_dated_full_xyz_fields.py": {
+          "blob": "3e955dc93eb530f6f6f7c38383060f3365abc969",
+          "bytes": 11412,
+          "sha256": "84342d2bd323a8569bd9db23d33f4d2c5fb41e3c40e073465d35fa1e4d1ec1ef"
+        },
+        "computations/run-r935-eight-real-spherical-octic-states-with-paired-dated-spatial-and-temporal-directions.json": {
+          "blob": "9670cadec46072c4db90c065fc4f6f4c90349f2d",
+          "bytes": 4102,
+          "sha256": "32daf48699d0df94fc5b1e49ebddfc1f8a0d390d348624636a6a06a24f601a90"
+        },
+        ".github/workflows/visible-r935-reopen-the-eight-real-affine-spherical-octic-states.yml": {
+          "blob": "b4aeaccccf2d50c2b2f5e2f0815f001b99be420d",
+          "bytes": 3423,
+          "sha256": "dff0ca1996a9da6c37a429ecfafb05ca4ccbb3fc30ab4ab9c0eabe6bd70e7867"
+        },
+        "results/R935-simultaneous-spatial-and-temporal-material-directions-on-eight-returned-octic-spheres.md": {
+          "blob": "ccf9776197d35f30f29301f74727bd679dfd58b4",
+          "bytes": 4833
+        }
+      },
+      "title": "H112八真态的全材料时控合动与独立初直径加密",
+      "open": "- [H112八真态合动](results/R935-simultaneous-spatial-and-temporal-material-directions-on-eight-returned-octic-spheres.md)：原同g、全部材料旧字典Riesz列及三时控同时调整，恢复旧时点/双序伙伴并添真实邻域。protected锁实际F0时其e0若正会给全时残差下限；free两端可变。严格pair细分只改同一实体D证书、不计真步；全时有限标签浮hull非连续空间证明。",
+      "log": "六件已作一次root完整审查：三个新源2a571807/2bb9ac22/3e955dc9、cfg9670cade、WFb4aeaccc与说明ccf977619；关键原正核/历史双序/细切奇异值接口和有向End/box已核。全XYZ响应跨所有原材料列，以真正当前极值的Riesz代表合三Bernstein时控；native0全列为0、protected native1 leg0整控为0且两腿原一阶保留，clock在中点C²拼接。直径pair覆盖全初S²×S²，每child只取真正父上界，End.position已外舍入在2^-42格，整数转换不缩区间；保原有向下界的绝对距离再对新D归一。物理F0固定可能留下非零原g误差下限，文档已显式加入，不用D细分冒称改形。两个新job绑定H108八真实[5,6,5,6]、两官档/独占费/源祖g和全部旧父，没有重跑原源。本次无新科学返回。",
+      "index": "- [H112八实际整球态的同时材料/时间方向](results/R935-simultaneous-spatial-and-temporal-material-directions-on-eight-returned-octic-spheres.md)：同g自由/保护分支及严格同形D加密，保护初端误差下限明确。"
+    },
+    {
+      "key": "r935-three-complete-fourth-order-mixed-jets-near-the-actual-double-meridian",
+      "message": "Prove three full fourth-order mixed bending jets near the certified double meridian",
+      "map": {
+        "results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md": "bab4fd61704cc302a2525f8758a55ae41707abf4"
+      },
+      "title": "H106邻近输入的三个全局正则四阶混合弯曲",
+      "hLabel": "H106真三射线/H108真八态",
+      "h": "[H106完整四阶](results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md) 任意小解析偶变保3/13、去有限额外共振，真三投影根持续；补k0/1及全range得同新母线三不同g的W1–4和短载真像差，非有限等距族。原octic missingodd未决；H109厚界不迁。H108八态严材未达，H112接同g；H100/H101自然真返继续。",
+      "open": "- [H106邻近全四阶](results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md)：HF独立性保3/13并去k≤58其余共振，三个严格resultant根随小解析偶变持续；k0显式原函数、k1全刚体尾、k≥2一复Fredholm缺陷等于真cofactor，得到三个各自g的全W3/W4、O(t⁵)及短载独像差。未证明原octic全部odd逆、五阶兼容、收敛、宏幅或厚界；继续这些原义务。",
+      "log": "新完整证明直接写results，无新科学数值或重跑。root全文独立核HF指数尾的独立性及有限参数IFT、12even逆/七quartic系数连续性、原三个有向resultantface/B/s严格裕量的持续。极点图解析strain的cofactor Hessian方程以CK给局部particular，cutoff后圆柱每k的二阶range完整；k0两原函数与k1 b''=0的平移/转动尾均无额外积分障碍，k≥2至多一复缺陷由非零闭cofactor完全刻画。奇三阶到43、偶四阶到58，故有限额外共振去除足够；所有selected3/13投影使用同一实际W2与各自q/g。原三模正ground的中心三阶体矩导保证短载独像差，包括反射商。仅formal四阶与O(t^5)，未偷称原octic无额外odd，未借H109极井reach，也未称有限等距族已成。",
+      "index": "- [H106附近三个完整四阶弯曲jet](results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md)：一条共同新解析母线、三个不同冻结g，完整全局range与短载真像差；宏有限族仍开。"
+    },
+    {
+      "key": "r940b1-two-actual-absolute-endpoints-and-a-large-certified-unlabelled-image",
+      "message": "Record two actual absolute endpoint constructions and the independently large image change",
+      "map": {
+        "notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md": "bb432646469fd61f830cc2c4ad35bfbda91f5b43"
+      },
+      "title": "B1两实际自由端与严整像大幅分支的真实返回",
+      "hLabel": "B1变pole真1",
+      "h": "[B1真两端/独像大幅](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md) 46739532659/15541932464，新3237758771524ns、2构造/0接受。广体严材>1.42D且独像>1.07D，但η2014.10；bestη2583.42/严材.02216。D上半径的厚测试不排真reach；原变pole真1/2422250914522ns和完整父保。继续原g真体。",
+      "open": "- [B1新两端实返](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md)：46739532659/15541932464，新3237758771524ns，2构造/0接受。宽真体在自身全D上严材>1.42、独立整像>1.07，η2014.10；bestη2583.42。D_U/10半径的κ/球值不能单独排除真reach；metric已不合。完整真两体及原变pole真1分列，后继同原g续进。",
+      "log": "root已独读全文bb432646、原job142972540976在21:30:37.974的最终JSON及官方artifact/run元数据：run46739532659、head16171ffadca0e9338c5f8c77f5b013a593bcdda4，官15541932464/387437B/SHA25602b4cce381c0afd834e2130f9468369df3d810930bf62f995ee41756ecbe89b4，新3237758771524ns。两独立绝对端构造而相对父接受0；best b0_material_control_samples η2583.4184228、κD_U/10=952.0727947、球/D_U²=.0099999433、材下.0221568、像下0。独宽b1_direct_fit_both_endpoint_shapes_1.0 η2014.1016138、κD_U/10=8673214.6536、球/D_U²=.0099999973、严材1.4223387126、独像1.0727759235。严格两幅是当前真初端全直径证书，非样本D或换标签；曲率/球用了保守D_U半径仅当前充分门未过，不能单独排真实reach。原变量极真1及2422250914522ns/其独宽完整另保，未拼接不同父结论。",
+      "index": "- [B1两实际自由端与独立大像差](notes/2026-12-01-r940b1-two-absolute-physical-endpoints-and-the-certified-wide-image-on-the-original-metric.md)：宽分支严材>1.42D、整像>1.07D，但原g误差巨大。"
+    }
+  ]
+}
