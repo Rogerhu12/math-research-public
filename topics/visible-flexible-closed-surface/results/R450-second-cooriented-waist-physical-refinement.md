@@ -42,3 +42,15 @@ The complete size bound includes all material phases and marks. The exact opposi
 Run 46588801949, job 142441195294, first recovered the exact R448 parent, then accepted twelve physical steps in `3f95_short_waist_d2_r448_next_positions.cjs`. All physical re-evaluations used the full nonlinear position. The twelve nested increments are numerical search records. The terminal family's complete tube and Gram statements above follow from its own outward cover.
 
 The end-to-end command is `python -u scripts/3f95_short_waist_d2_r448_mesh_and_next.py --science scripts --out TMPDIR` on a checkout with the topic scripts. The workflow executed the scientific scripts at `d05bda28e1b1809f1e109eb5a57eda09a8c3ea8c`. The independent point and complete-cover routines are `3f95_short_waist_d2_finite_cooriented_run.py` and `3f95_short_waist_d2_finite_cooriented_cover.py`. The three cover receipt hashes are `70fdef02f3985d91ae23b432cd4a7e76edeae376a5d10d25c54d2794280aa45c`, `5d35ff424334031933442e66716ee66818dd2691ce2597aeae5a0af95237f909` and `a223b6ec472b8fccbad90d1baec1307a889c712f2dbf48db6d3b2da69b5a9d7e`. The three integer-certified meshes in that job represent the starting R448 family. The separate R450 frames require evaluation from the terminal table identified above.
+
+## Three embedded frames of the terminal position
+
+Run 46591295048, job 142449496227, regenerated the exact terminal manifest, position table and controls. It reapplied the recorded terminal increment to the same R448 position without repeating its twelve optimization steps. The mesh routine evaluated the R450 projected height followed by the static material marks at the three phases.
+
+| Phase | ASCII STL | Bytes | SHA-256 | Oriented volume |
+|---|---|---:|---|---:|
+| 0π | `R450-cooriented-refinement-0.stl` | 3750940 | `e0220ed32d6c94486b414691f9d140a7c4add25e65b566ea5b0d204c42a9c352` | 15.72970791789723 |
+| 1/4π | `R450-cooriented-refinement-1.stl` | 3747201 | `ac9730a69f8e033d1a5afe888234939c22cf34455f4a4cc7cf3efbc6c926ccec` | 15.729702908005985 |
+| 1/2π | `R450-cooriented-refinement-2.stl` | 3756976 | `85799c42afded851fe1d00ba5bb95c4d13f080bc0c8a8fe43d62d742f3299132` | 15.72975019232638 |
+
+All three literal decimal files have 6,120 vertices, 18,360 edges and 12,240 faces, Euler characteristic zero, connected oriented vertex links, strictly positive facet transversality, and one preimage of the regular ray. The exact common decimal scale exponents are 40, 44, 40. These checks apply separately to each actual file. The mesh and replay routines are `3f95_short_waist_d2_r450_rematerialized_run.py` and `3f95_short_waist_d2_r450_geometry_replay.cjs` at science commit `06841a63b87247b0bebe33e8da7d60d0b05698bd`. Earlier run 46591036582 stopped before scientific execution when its GitHub CLI refused ANSI-bearing historical job text. The successful workflow redirected the approved raw public log text to temporary storage for JSON record extraction. All three generated meshes remained in temporary runner storage.
