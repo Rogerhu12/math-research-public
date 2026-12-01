@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: 3f95-r262-new-native-period
   cancel-in-progress: false
@@ -42,6 +43,56 @@ jobs:
           cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
           "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_regenerated_native_period_run.py" "$RUNNER_TEMP/science/3f95_r262_regenerated_native_family.py" "$RUNNER_TEMP/science/3f95_r262_fresh_native_period_rays.py" "$RUNNER_TEMP/science/3f95_root_period_preserving_contact_qp.py" "$RUNNER_TEMP/science/3f95_root_marked_period_full_riesz.py"
+      - name: Check out the independent public D2 replay sources
+        id: short_sources
+        continue-on-error: true
+        uses: actions/checkout@v6
+        with:
+          ref: a8f90d96be57e4459ca367f70664429881a063dc
+          path: short-native-source
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - name: Check the four original D2 identities on this Node runtime
+        if: steps.short_sources.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 4
+        shell: bash
+        env:
+          HISTORY_READ_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          short_src="$GITHUB_WORKSPACE/short-native-source/topics/visible-flexible-closed-surface/scripts"
+          job_log="$RUNNER_TEMP/original-job-142441195294.log"
+          replay_log="$RUNNER_TEMP/short-native-replay.log"
+          curl --silent --show-error --fail --location --compressed --retry 2 --max-time 60 \
+            -H "Authorization: Bearer $HISTORY_READ_TOKEN" \
+            -H 'Accept: application/vnd.github+json' \
+            'https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/142441195294/logs' \
+            --output "$job_log"
+          unset HISTORY_READ_TOKEN
+          node -p 'JSON.stringify({node:process.version,v8:process.versions.v8,platform:process.platform})'
+          sha256sum "$job_log"
+          rc=0
+          node "$short_src/3f95_short_waist_d2_cold_three_time_replay.cjs" "$RUNNER_TEMP/short-native" "$job_log" - native >"$replay_log" 2>&1 || rc=$?
+          python3 - "$replay_log" "$rc" <<'PY'
+          import json,re,sys
+          from pathlib import Path
+          result=[]
+          error=None
+          for line in Path(sys.argv[1]).read_text(errors='replace').splitlines():
+              try:
+                  q=json.loads(line)
+              except ValueError:
+                  if line.startswith('Error:') and len(line)<300:
+                      error=re.sub(r'[A-Za-z0-9/+_=]{65,}', '[omitted]', line)
+                  continue
+              if isinstance(q,dict) and q.get('stage') in ('band','seed','bare','native'):
+                  result.append({k:q[k] for k in ('stage','actual','expected')})
+          print(json.dumps(dict(stage='original-four-D2-identity-checks',returncode=int(sys.argv[2]),checks=result,error=error)))
+          PY
+          exit "$rc"
       - name: Rebuild the six-chart native and solve the two actual five-grid spaces
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
