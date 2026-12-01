@@ -53,6 +53,7 @@ def refined_knots(model,t,sub,spacing,start):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('field','geometry','port','out'):p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--verified-unit-iterate',type=Path,help='Import a separately reached unit residual-homotopy root after independently replaying all original rows and fixed physical input')
     p.add_argument('--modes',type=int,required=True);p.add_argument('--angles',type=int,default=400)
     p.add_argument('--physical-depth',type=int,default=8,help='Native far truncation depth at this one fixed physical metric')
     p.add_argument('--original-design',type=Path,help='Hash-bound original native design.json; required to compare a longer stable graph with its physical far and step policy')
@@ -150,6 +151,15 @@ def main():
     if a.sub>1 or a.macro_spacing:
         interp=CubicHermiteSpline(t,y,v)
         t=refined_knots(md,t,a.sub,a.macro_spacing,a.macro_start);y,v=interp(t),interp(t,1)
+    if a.verified_unit_iterate:
+        verified=read(a.verified_unit_iterate.with_suffix('.json'));u=np.load(a.verified_unit_iterate)
+        assert verified['sha256']==digest(a.verified_unit_iterate) and verified['fraction']==1.
+        assert verified['seed']==src and verified['metric']==key and verified['source_port']==digest(a.port)
+        assert a.boundary and verified['source_cut']==digest(a.boundary) and verified['root_original_residual']<a.tol
+        assert np.array_equal(u['Hphysical'],H) and np.array_equal(u['coefficients'],c) and np.array_equal(u['x'],t)
+        assert u['geometry'].item()==key and int(u['angles'])==a.angles and u['state'].shape==(len(t),2*k)
+        y,v=np.split(u['state'],2,axis=1)
+        rz,dd=assemble(md,t,u['state'],1.);assert dd>0 and float(np.max(abs(rz)))<a.tol
     x=np.c_[y,v];base,domain=assemble(md,t,x,1.);assert np.isfinite(base).all() and domain>0
     # R_tau(X)=F(X)-(1-tau)F(X0), with unchanged g and prescribed current trace.
     # Only tau=1 is counted as an accepted unmodified physical annulus.

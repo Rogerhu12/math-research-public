@@ -94,6 +94,7 @@ def main():
         p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--resume-state',type=Path,help='An accepted state and .json sidecar from this exact new factory binding')
     p.add_argument('--prior-angular-status',type=Path,help='Original run_angular_native status at this same order and fixed metric')
+    p.add_argument('--prior-verified-cut-only',type=Path,help='Original failed same-field reentry.json beside its completed same-height corrected handoff; use the original F/J only for a warm start')
     p.add_argument('--expected-angular-output',help='Published original final F/J output SHA-256 for that high-order run')
     p.add_argument('--iterations',type=int,default=20)
     p.add_argument('--workers',type=int,default=4)
@@ -107,6 +108,9 @@ def main():
     current=read(w/'binding.json');previous=read(ow/'binding.json')
     digest_current=file_sha(w/'binding.json')
     high=args.prior_angular_status is not None
+    failed_gate=args.prior_verified_cut_only
+    if failed_gate is not None and not high:
+        raise ValueError('A cut-only high-order warm start requires the previous authenticated native status')
     if high:
         if not args.expected_angular_output or len(args.expected_angular_output)!=64:
             raise ValueError('The original high-order final output SHA is required')
@@ -123,14 +127,37 @@ def main():
         assert checked['annular_anchor_field_sha256']==previous['annulus_sha256']
         assert checked['actual_inner_U_sha256']==hashlib.sha256(np.asarray(current['normalized_U'],'<f8').tobytes()).hexdigest()
         oldstatus=read(args.prior_angular_status)
-        assert oldstatus['root_verified'] and oldstatus['new_outer_dn_verified']
+        assert oldstatus['root_verified']
+        if failed_gate is None:assert oldstatus['new_outer_dn_verified']
         assert oldstatus['physical_metric']==previous['annulus_geometry'] and oldstatus['modes']==m
         assert oldstatus['annulus']==previous['annulus_sha256'] and oldstatus['actual_native_boundary']==file_sha(args.prior_boundary)
         assert oldstatus['original_output']==args.expected_angular_output
-        op=args.prior_angular_status.parent/'outer';oread=read(op/'outer-dn.json')
-        assert oread['verified_nonlinear_deep'] and oread['source_field']==oldstatus['annulus']
-        assert oread['endpoint_source']==oldstatus['actual_native_boundary'] and oread['metric']==oldstatus['physical_metric']
-        assert oread['J_shape']==[3*m+2,m] and oread['packet']==oldstatus['outer_packet']==file_sha(op/'outer-dn.npz')
+        if failed_gate is None:
+            op=args.prior_angular_status.parent/'outer';oread=read(op/'outer-dn.json')
+            assert oread['verified_nonlinear_deep'] and oread['source_field']==oldstatus['annulus']
+            assert oread['endpoint_source']==oldstatus['actual_native_boundary'] and oread['metric']==oldstatus['physical_metric']
+            assert oread['J_shape']==[3*m+2,m] and oread['packet']==oldstatus['outer_packet']==file_sha(op/'outer-dn.npz')
+        else:
+            gate=read(failed_gate);completion=read(failed_gate.with_name('handoff.json'))
+            assert oldstatus['new_outer_dn_verified'] is False
+            assert gate['passed'] is False and completion['reentry']==gate
+            assert completion['status'].startswith('same-height corrected field') and completion['inner_U_bits_changed'] is True
+            assert completion['metric']==gate['metric']==previous['annulus_geometry'] and completion['order']==gate['modes']==m
+            sel=completion['selected'];assert sel['field_sha256']==current['annulus_sha256']!=previous['annulus_sha256']
+            assert sel['history_sha256']==checked['annular_history'] and sel['geometry_sha256']==checked['geometry_file']==oldcheck['geometry_file']
+            assert sel['target_height_hex']==checked['actual_outer_height_hex']==oldcheck['actual_outer_height_hex']
+            assert gate['geometry']==oldcheck['geometry_file'] and gate['field']==previous['annulus_sha256']
+            assert gate['binding']==file_sha(ow/'binding.json') and gate['real_cut']==file_sha(args.prior_boundary)
+            assert gate['native_return']==file_sha(args.prior_boundary.with_name('return.json'))
+            assert gate['native_state']==file_sha(old/'verified-state.npz') and gate['native_FJ']==args.expected_angular_output
+            assert gate['native_input']==file_sha(args.prior_output.with_suffix('.input'))
+            assert gate['root_blocks']==oldstatus['fresh_blocks']
+            assert gate['outer_H']==oldcheck['actual_outer_H_sha256']==checked['actual_outer_H_sha256']
+            assert gate['inner_U']==oldcheck['actual_inner_U_sha256']!=checked['actual_inner_U_sha256']
+            err,d,ds,d2=(gate[x] for x in ('original_annular_rows','min_domain','inner_physical_slope','inner_physical_second'))
+            assert np.isfinite([err,d,ds,d2]).all() and min(err,ds,d2)>=0
+            assert err>=3e-9 or d<=0 or max(ds,d2)>=3e-9
+
     elif current.get('angular_validation',{}).get('same_order_radial'):
         assert args.expected_angular_output is None
         checked=current['angular_validation'];rr=checked['same_order_radial']
@@ -233,7 +260,9 @@ def main():
               prior_tangent=file_sha(old/'node-tangents.npz'),prior_tangent_backward_error=tbw,
               maximum_cut_coordinate_step=float(np.max(abs(dq))),prior_source_token=prior_token,
               high_status_sha256=file_sha(args.prior_angular_status) if high else None,
-              authenticated_prior_outer_packet=oldstatus['outer_packet'] if high else None,
+              authenticated_prior_outer_packet=oldstatus['outer_packet'] if high and failed_gate is None else None,
+              failed_reentry_sha256=file_sha(failed_gate) if failed_gate is not None else None,
+              same_height_correction_sha256=file_sha(failed_gate.with_name('handoff.json')) if failed_gate is not None else None,
               prior_original_parallel_sidecar=file_sha(side) if side.is_file() else None))
     del T,Y0,source_batch,ev0
     if args.resume_state:

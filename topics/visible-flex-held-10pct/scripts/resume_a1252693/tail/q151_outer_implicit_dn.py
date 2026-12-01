@@ -11,6 +11,8 @@ from annulus_lobatto import physical,interpolated,assemble
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('field','history','geometry','out'):p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--analytic-cut',type=Path,help='Use this authenticated implicit derivative of the same true value/root for a separate variational replay')
+    p.add_argument('--reference-outer',type=Path,help='Original finite-difference endpoint outer packet on exactly this field, height and deep root')
     p.add_argument('--affine-native-binding',type=Path,help='Original new-target native binding for a complete affine macro metric')
     group=p.add_mutually_exclusive_group(required=True);group.add_argument('--boundary',type=Path,help='Bound actual nonlinear native response');group.add_argument('--linear-port',type=Path,help='Screen the exterior operator at the original linearized zero-height endpoint only')
     algorithm=p.add_mutually_exclusive_group()
@@ -55,6 +57,37 @@ def main():
             assert set(audit)==keys and all(np.isfinite(list(audit.values()))) and min(audit['minD'],audit['minLeading'])>0
         assert deep['verified'] and max(deep['root_blocks'].values())<1e-9
         assert deep['J_shape']==[3*M+2,M] and min(deep['min_A'],deep['min_D'])>0
+    variant={}
+    if (a.analytic_cut is None)!=(a.reference_outer is None):
+        raise ValueError('Supply both the analytic cut and the original outer packet')
+    if a.analytic_cut is not None:
+        if a.boundary is None or not a.node_nullspace or a.affine_native_binding is None:
+            raise ValueError('Analytic replay requires the native value, its actual binding and the full-node equations')
+        packet=a.analytic_cut;file_digest=digest(packet)
+        replay_path=packet.with_name('analytic-comparison.json');replay=json.loads(replay_path.read_text())
+        ix=[i for i,c in enumerate(replay['checks']) if c['matrix']==file_digest];assert len(ix)==1
+        ix=ix[0];c=replay['checks'][ix];input_row=replay['sources'][ix]
+        assert c['analytic_consistency_passed'] and c['stored_original_cut_reproduced']
+        assert input_row['binding']==digest(a.affine_native_binding) and input_row['original_return']==digest(a.boundary.with_name('return.json'))
+        assert input_row['real_cut']==source and input_row['state']==deep['saved_root'] and input_row['field']==sha
+        assert input_row['raw_physical_J']==deep['bound_native_J'] and input_row['original_data']==deep['source_input']
+        assert replay['metric']==metric
+        with np.load(packet) as analytic:
+            assert analytic['source_field'].item()==sha and analytic['original_boundary'].item()==source and analytic['root'].item()==deep['saved_root'] and analytic['metric'].item()==metric
+            raw=analytic['raw_J'];J0=analytic['J']
+            assert raw.shape==(3*M+2,M) and J0.shape==(M+1,M) and np.isfinite(raw).all() and np.isfinite(J0).all()
+            assert np.array_equal(raw[-M:],np.eye(M))
+            # Both variants save the same extended-precision matrix, rounded before or after the final fixed scaling.
+            assert np.max(abs(J0-R*np.vstack((raw[2*M],raw[:M])))/(1+abs(J0)))<5e-16
+            model.J0=J0.copy()
+        rp=a.reference_outer;oldr=json.loads(rp.with_name('outer-dn.json').read_text());oldnp=np.load(rp)
+        assert rp.resolve()!=(a.out/'outer-dn.npz').resolve()
+        assert oldr['packet']==digest(rp) and oldr['verified_nonlinear_deep'] and oldr['modes']==M
+        assert oldr['source_field']==sha and oldr['metric']==metric and oldr['endpoint_source']==source
+        assert oldr['affine_native_binding']==digest(a.affine_native_binding) and oldr['collocation_nodes']==len(t)
+        assert oldnp['field'].item()==sha and oldnp['metric'].item()==metric and oldnp['inner_boundary'].item()==source
+        assert oldnp['physical_H'].tobytes()==np.asarray(H).tobytes() and 'analytic_cut_variation' not in oldnp.files
+        variant=dict(analytic_cut_variation=file_digest,analytic_root=deep['saved_root'],analytic_comparison=digest(replay_path),original_outer_packet=digest(rp))
     if 'macro_affine' in geo:install_background(model,coeff)
     res,dom=assemble(model,t,np.concatenate([y,v],axis=1),1.);root_error=np.max(abs(res));assert root_error<3e-9 and dom>0
     n=len(t);node_audit=[];direct_v=None
@@ -94,7 +127,20 @@ def main():
     A=model.background(t[-1:])[2][0];slope=W*y[-1,M:];second=(W/R)*(v[-1,M:]+A*y[-1,M:]);ds=W*x[-1,M:];dd=(W/R)*((exterior_vy[M:]@x[-1] if direct_v is None else direct_v)+A*x[-1,M:]);J=np.r_[ds[1:],dd[1:],ds[:1],dd[:1],np.eye(M)];value=np.r_[slope[1:],second[1:],slope[0],second[0],H]
     physical_rim=(M>=32 and (metric=='e4591df0fd113d235ea9f5f8cefab4a5aed3b6e2ebdc5048b73f3e230963ca6e' or 'macro_affine' in geo))
     if physical_rim:assert abs(W*A/R)<1e-13
-    dest=a.out/'outer-dn.npz';np.savez_compressed(dest,physical_H=H,slope=slope,second=second,J=J,value=value,inner_height_transfer=model.ri*model.wi*x[0,:M],angles=2*np.arange(1,M+1),radius=R,background_slope=W,background_second=0. if physical_rim else W*A/R,field=sha,metric=metric,inner_boundary=source,nonlinear_deep=bool(a.boundary));report=dict(physical_radius=R,modes=M,angles=a.angles,collocation_nodes=n,source_field=sha,metric=metric,endpoint_source=source,verified_nonlinear_deep=bool(a.boundary),root_original_determinant_max=float(root_error),minD=dom,physical_inner_slope_difference=inner_dp,physical_inner_second_difference=inner_d2,max_nodal_elimination_error=node_error,max_tangent_equation_defect=absdef,relative_backward_error=bw,J_shape=list(J.shape),outer_D22=float(ds[1,0]),packet=digest(dest));
+    dest=a.out/'outer-dn.npz';np.savez_compressed(dest,physical_H=H,slope=slope,second=second,J=J,value=value,inner_height_transfer=model.ri*model.wi*x[0,:M],angles=2*np.arange(1,M+1),radius=R,background_slope=W,background_second=0. if physical_rim else W*A/R,field=sha,metric=metric,inner_boundary=source,nonlinear_deep=bool(a.boundary),**variant);report=dict(physical_radius=R,modes=M,angles=a.angles,collocation_nodes=n,source_field=sha,metric=metric,endpoint_source=source,verified_nonlinear_deep=bool(a.boundary),root_original_determinant_max=float(root_error),minD=dom,physical_inner_slope_difference=inner_dp,physical_inner_second_difference=inner_d2,max_nodal_elimination_error=node_error,max_tangent_equation_defect=absdef,relative_backward_error=bw,J_shape=list(J.shape),outer_D22=float(ds[1,0]),packet=digest(dest));
+    if variant:
+        for name,val in [('value',value),('slope',slope),('second',second)]:
+            assert np.asarray(val).tobytes()==oldnp[name].tobytes(),name
+        diff=J-oldnp['J'];assert np.array_equal(J[-M:],oldnp['J'][-M:])
+        def peak(z):
+            i=np.unravel_index(np.argmax(abs(z)),z.shape)
+            return dict(max_abs=float(abs(z[i])),signed=float(z[i]),index=list(map(int,i)))
+        row_scale=np.maximum(1,np.max(abs(oldnp['J']),axis=1))
+        report.update(variation_method='Implicit original angular momentum and radial two-jet tangent at the same genuine nonlinear value',**variant,
+                      inner_normalized_change=peak(model.J0-z['J']),outer_raw_change=peak(diff),
+                      outer_by_block={n:peak(diff[q]) for n,q in [('slope',slice(0,M)),('second',slice(M,2*M)),('mean_slope',slice(2*M,2*M+1)),('mean_second',slice(2*M+1,2*M+2))]},
+                      largest_row_scaled_outer_change=peak(diff/row_scale[:,None]))
+        oldnp.close()
     if physical_rim:report['sampled_background_second_at_terminal']=W*A/R
     if node_audit:report.update(factorization='QR on full node rows followed by adjacent radial elimination',all_original_tangent_rows=node_audit)
     if a.affine_native_binding:report.update(affine_native_binding=digest(a.affine_native_binding),affine_geometry_file=digest(a.geometry),fixed_full_geometry=metric,complete_C2_seam_verified=False,inner_seam_scope='The raw nodal slope and second-jet discrepancies are diagnostic. Bind the exact cut-transport and actual shared Cartesian frame before a global C2 seam claim.')

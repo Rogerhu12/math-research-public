@@ -66,15 +66,27 @@ def main():
                 'Height, native anchor coordinates, radial cutoff or whole metric changed')
         same=bits(cc['U'])==bits(U)
     pp=read(prev/'status.json')
-    require(pp['root_verified'] and pp['new_outer_dn_verified'] and pp['physical_metric']==g and pp['modes']==order
+    require(pp['root_verified'] and pp['physical_metric']==g and pp['modes']==order and pp['annulus']==sha(anchor)
             and pp['original_output']==a.expected_prior_output==sha(prev/'original-wire/final.output')
             and pp['original_input']==sha(prev/'original-wire/final.input'),'Different published prior native')
-    prior_outer=prev/'outer/outer-dn.npz';op=read(prior_outer.with_suffix('.json'))
-    require(op['verified_nonlinear_deep'] and op['source_field']==sha(anchor) and op['endpoint_source']==sha(cut)
-            and op['packet']==sha(prior_outer),'Prior genuine endpoint packet required')
+    prior_outer_sha=None;failed_gate=None
+    if pp['new_outer_dn_verified']:
+        prior_outer=prev/'outer/outer-dn.npz';op=read(prior_outer.with_suffix('.json'))
+        require(op['verified_nonlinear_deep'] and op['source_field']==sha(anchor) and op['endpoint_source']==sha(cut)
+                and op['packet']==sha(prior_outer)==pp['outer_packet'],'Prior genuine endpoint packet required')
+        prior_outer_sha=sha(prior_outer)
+    else:
+        failed_gate=home/'reentry.json';fg=read(failed_gate)
+        require(h['status'].startswith('same-height corrected field') and h['reentry']==fg and fg['passed'] is False
+                and fg['field']==sha(anchor) and fg['binding']==sha(prev/'binding.json') and fg['native_state']==prior_cut['saved_root']
+                and fg['native_FJ']==pp['original_output'] and fg['native_input']==pp['original_input'] and fg['real_cut']==sha(cut)
+                and fg['native_return']==sha(cut.with_name('return.json')) and fg['root_blocks']==pp['fresh_blocks']
+                and list(map(float.hex,map(float,H)))==original['target_height_hex'] and h['inner_U_bits_changed']==(not same)
+                and field_row['original_node_mid_boundary_residual']<3e-9,
+                'A missing previous outer derivative only permits recovery at a verified same-H corrected ring')
     start=dict(handoff=sha(home/'handoff.json'),metric=g,modes=order,field=sha(field),geometry=sha(gg),
                history=sha(ring/'history.json'),shoulder=sm['raw_sha256'],physical=sm['quintic_sha256'],
-               ancestor_field=sha(anchor),ancestor_cut=sha(cut),ancestor_outer=sha(prior_outer),
+               ancestor_field=sha(anchor),ancestor_cut=sha(cut),ancestor_outer=prior_outer_sha,ancestor_failed_reentry=sha(failed_gate) if failed_gate else None,
                ancestor_root=prior_cut['saved_root'],ancestor_FJ=a.expected_prior_output,ancestor_binding=sha(prev/'binding.json'),same_input_U=same,
                original_germ_field=sha(a.original_field),original_reference_binding=sha(a.reference_binding),
                port=sha(a.port),prefixes=[sha(pp) for pp in a.prefix],warm_source=sha(a.warm_script))
@@ -199,6 +211,7 @@ def main():
             if candidates:resume=['--resume-state',prevstate/candidates[-1].name]
         cmd=['--work',native,'--prior-work',prev,'--prior-root',prev/'verified','--prior-output',prev/'original-wire/final.output',
              '--prior-boundary',cut,'--prior-angular-status',prev/'status.json','--expected-angular-output',a.expected_prior_output,'--out',state,'--wire',wire,'--workers',a.workers,'--span',a.span,*resume]
+        if failed_gate is not None:cmd.extend(['--prior-verified-cut-only',failed_gate])
         require(execute(a.warm_script,cmd)==0,'New native continuation returned no complete F/J')
         transfer()
         require(verified(),'New original F/J or all-mode response missing from the portable return')

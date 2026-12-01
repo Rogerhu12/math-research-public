@@ -18,13 +18,47 @@ from q151_bound_native import bound_batch
 from q151_deep_qr import solve_graph
 
 
+
+def compare_registered(previous,current):
+    """Require every physical word and source ID. Independently revalidate the two floating assembly summaries."""
+    def split(value):
+        record=dict(value)
+        detail=record.get('affine_validation')
+        if not detail:return record,{}
+        detail=dict(detail);record['affine_validation']=detail
+        diagnostics={k:detail.pop(k) for k in ('annulus_physical_residual','annulus_min_D')}
+        return record,diagnostics
+    left,a=split(previous);right,b=split(current)
+    def differ(x,y,prefix=''):
+        if isinstance(x,dict) and isinstance(y,dict):
+            paths=[]
+            for k in sorted(set(x)|set(y)):
+                path=prefix+'.'+k if prefix else k
+                if k not in x or k not in y:paths.append((path,'present' if k in x else 'missing','present' if k in y else 'missing'))
+                else:paths.extend(differ(x[k],y[k],path))
+            return paths
+        if x!=y:return [(prefix,str(x)[:256],str(y)[:256])]
+        return []
+    errors=differ(left,right)
+    if errors:raise ValueError('Different physical binding words or provenance: '+repr(errors[:12]))
+    assert a.keys()==b.keys()
+    if a:
+        for d in (a,b):
+            assert np.isfinite(list(d.values())).all() and 0<=d['annulus_physical_residual']<3e-9 and d['annulus_min_D']>0
+        if abs(a['annulus_min_D']-b['annulus_min_D'])>1e-12 or abs(a['annulus_physical_residual']-b['annulus_physical_residual'])>1e-12:
+            raise ValueError('Independent annular residual/minimum discrepancies exceed the declared rounding cross-check: '+repr((a,b)))
+    return dict(archived=a,reassembled=b)
+
+
 def bind_refinement(args,source,modes,depth):
     old=args.step_reference_work;root=args.step_reference_root;cut=args.step_reference_boundary
     if not all((old,root,cut)) or not args.export_input_only:
         raise ValueError('Supply the preceding registered factory, original verified root and its actual cut before refining')
     prior=read(old/'binding.json');cfg=read(old/'runtime.json');rec=read(cut.with_name('return.json'))
     unchanged={k:v for k,v in prior.items() if k!='nonlinear_integration_refinement'}
-    assert unchanged==source and depth==cfg['depth'] and modes==cfg['modes']
+    diagnostic=compare_registered(unchanged,source)
+    if depth!=cfg['depth'] or modes!=cfg['modes']:raise ValueError(f"Old/current native depth/order mismatch {cfg['depth'],cfg['modes']} != {depth,modes}")
+    print('ORIGINAL BINDING REASSEMBLY',diagnostic,flush=True)
     n=cfg['steps'];assert args.nonlinear_steps==2*n and n in (16,32,64)
     assert cfg['linearSteps']==2048 and cfg['quadrature']==512 and cfg['spacing']==2
     assert rec['verified'] and (rec.get('verified_nonlinear_deep') or 'audit' in rec)
@@ -33,7 +67,7 @@ def bind_refinement(args,source,modes,depth):
     assert rec['boundary_sha256']==file_sha(cut) and rec['root_blocks']==last['blocks']
     assert last['fresh_jacobian'] and last['norm']==max(last['blocks'].values())<1e-9 and min(last['A'],last['D'])>0
     assert rec['J_shape']==[3*modes+2,modes]
-    return dict(original_RK_steps=n,refined_RK_steps=args.nonlinear_steps,stable_graph_steps=2048,
+    return dict(separately_reassembled_diagnostics=diagnostic,original_RK_steps=n,refined_RK_steps=args.nonlinear_steps,stable_graph_steps=2048,
                 preceding_depth=depth,preceding_modes=modes,preceding_root=rec['saved_root'],
                 preceding_FJ=last['output_sha256'],preceding_binding=file_sha(old/'binding.json'),
                 preceding_boundary=file_sha(cut),preceding_runtime=file_sha(old/'runtime.json'))

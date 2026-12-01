@@ -140,7 +140,7 @@ jobs:
         subprocess.run([sys.executable,'-u',str(stage),'--boundaries',str(cuts[0]),str(dest/'steps-32/independent-cut/boundary.npz'),str(dest/'steps-64/independent-cut/boundary.npz'),
                         '--jets',str(old/'jets/jets.json'),str(dest/'steps-32/jets/jets.json'),str(dest/'steps-64/jets/jets.json'),'--out',str(dest/'paid-three-channels.json')],check=True)
         PAID
-    - name: Solve only the 128-step original nonlinear equations from the accepted 64-step root and full tangent
+    - name: Compare exact physical bindings and solve only the 128-step original nonlinear equations from the accepted 64-step root and full tangent
       run: python -u "$TOPIC/scripts/resume_a1252693/tail/q151_step_stages.py" --root "$RUNNER_TEMP" --steps 128
     - name: Refresh the two rules before preserving this level
       if: always()
