@@ -211,6 +211,31 @@ def actual(six,sign):
     return score,[cur,support.l,off.h,rho.l]
 
 
+def point_check(shape,worst,rad,n,nt):
+    _,j,half,i,idx,it,_=worst
+    v=Q(2*i+1,2*rad)
+    at=Q(2*it+1,2*nt)
+    alljets,sign=shape.evaluate(j,[(v,v)],half,2*n,at,0,points=True)
+    p,vv,uu,aa,mm,ll=[[w[0,2*idx+1] for w in z] for z in alljets]
+    co=[-sign*v for v in S.cross(vv,uu)]
+    norm=SQ(co).sqrt();no=[v/norm for v in co]
+    e,f,g=SQ(vv),S.dot(vv,uu),SQ(uu)
+    l,m,k=[S.dot(z,no) for z in (aa,mm,ll)]
+    mid=lambda z:float((z.l+z.h)/2)
+    J=np.array([[mid(e),mid(f)],[mid(f),mid(g)]])
+    K=np.array([[mid(l),mid(m)],[mid(m),mid(k)]])
+    tri=np.linalg.inv(np.linalg.cholesky(J))
+    vec=np.linalg.eigh(tri@K@tri.T)[1]
+    bound=0.
+    for col in (0,1):
+        a,b=tri.T@vec[:,col]
+        ray=(l*a*a+2*m*a*b+k*b*b)/(e*a*a+2*f*a*b+g*b*b)
+        bound=max(bound,float(ray.l),-float(ray.h))
+    return dict(chart_piece=j,rational_v=str(v),angle_in_pi=str(half+Q(2*idx+1,2*n)),
+                time_fraction=str(at),absolute_curvature_lower=bound,
+                excludes_requested_radius=Q(bound)*TUBE>1)
+
+
 def cover(factory,exterior,reference,candidate,rad0,n0,t0,arc,levels):
     if rad0%1000 or n0<64 or min(t0,arc,levels)<=0:raise ValueError('invalid base partition')
     frozen=D.load_field(factory,exterior,reference,candidate)
@@ -259,9 +284,10 @@ def cover(factory,exterior,reference,candidate,rad0,n0,t0,arc,levels):
         if mass+Q(miss,rad*n*nt)!=16:raise ArithmeticError('all-six-chart 3D partition mismatch')
         row=dict(level=lev,radial=rad,angle_half=n,temporal=nt,paid_new=paid,unresolved=miss,
                  paid_mass=str(mass),worst=worst)
+        if worst is not None:row['actual_point']=point_check(shape,worst,rad,n,nt)
         stats.append(row);print(json.dumps(row,allow_nan=False),flush=True)
         work=nextwork
-        if not work:break
+        if not work or row.get('actual_point',{}).get('excludes_requested_radius'):break
     return dict(all_six_charts=not work,complete_time=not work,curvature_radius=str(TUBE),axis=str(AXIS),
         field=frozen.original.definition['full_c_sha256'],physical=frozen.physical,metric=frozen.original.metric_id,
         archive=D.rank.file_sha(candidate),source=D.rank.file_sha(__file__),native=D.BASE,
