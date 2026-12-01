@@ -149,3 +149,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：每个mixed C的两真负strict类都同像i_*S₂，预推到B的映射各是S₂同构；两pure原full WC前像也存在。若j_N是S₂核维，则d_N+j_N≤2且1+d_N+j_N≤r_C≤3。 [完整证明](results/R1084-the-common-image-of-the-negative-strict-pairs-from-all-mixed-neutral-subfields.md)。
 
 已证明：同一同步local选择下，F_loc/T=D₀=k[x,y]/(xy,Q)δ、F/T=D₀⊕k²_+；全norm=p²W+pZ，d_N=j_N=0。每mixed H的整个WC核恰两Xi，whole norm slice=πQ_C；全G的整个WC核亦恰两Xi。 [完整证明](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)。
+
+已证明：全M_N在所有cyclic上限制零的H²恰负k²，由实际ordinary共同负像i_*S₂的两个transgression生成；原点分除的双线性χ⊗Xi映射同k₂乘法，无非零decomposable核。 [完整证明](results/R1084-the-essential-second-cohomology-of-the-full-neutral-point-lattice.md)。

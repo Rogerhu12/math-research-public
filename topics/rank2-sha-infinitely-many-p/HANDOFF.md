@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:00:18 UTC，main 5a7cbb0ba0cded5c49fd7ece2deb13b4e931acbd。
-私库：2026-12-01 02:00:18 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
+公开：2026-12-01 02:00:21 UTC，main d86a4d51937055c1974fa01bc4a9b3f131031f2b。
+私库：2026-12-01 02:00:21 UTC，main 55f2eb5ad46e0fae85ed462ec3abd179cde11ee7。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -51,3 +51,5 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 [common-negative-cyclic-image](results/R1084-the-common-image-of-the-negative-strict-pairs-from-all-mixed-neutral-subfields.md)：每个mixed C的两真负strict类都同像i_*S₂，预推到B的映射各是S₂同构；两pure原full WC前像也存在。若j_N是S₂核维，则d_N+j_N≤2且1+d_N+j_N≤r_C≤3。
 
 [complete-neutral-margins-and-kernels](results/R1084-complete-neutral-point-margins-under-the-two-opposite-block-local-tests.md)：同一同步local选择下，F_loc/T=D₀=k[x,y]/(xy,Q)δ、F/T=D₀⊕k²_+；全norm=p²W+pZ，d_N=j_N=0。每mixed H的整个WC核恰两Xi，whole norm slice=πQ_C；全G的整个WC核亦恰两Xi。
+
+[essential-second-cohomology](results/R1084-the-essential-second-cohomology-of-the-full-neutral-point-lattice.md)：全M_N在所有cyclic上限制零的H²恰负k²，由实际ordinary共同负像i_*S₂的两个transgression生成；原点分除的双线性χ⊗Xi映射同k₂乘法，无非零decomposable核。
