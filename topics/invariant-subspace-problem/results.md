@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4300. 已证明：严格总和二的真实第三查询使标记落在完整八次，纯底≤8、真实选定像≤32。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-third-query-univariate-marked-octic-and-32-bound.md)四点真H3/P5给ν/f的普通唯一恢复；原固定K0显式H/w²的八次首项−21/2560、常项−21，保全部重数。结合4298真实纤维≤4，全selected≤32，nil≤16/b双厚≤8；不迁旧裸商，不宣空。4297唯一超时和全部冻结尾另保小回执。
+
 - **4298. 已证明：严格总和二的实际匹配位置三次、任意η1幂厚标号恢复、四mean同根16个普通底式与真实选定像≤192。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-matched-position-cubic-all-thickness-four-means-and-192-bound.md)以C(r)与交换三次的有理Bézout保全部nil；同一底的三个b候选至多一个例外、纤维长≤4，局部Nakayama给192，nil部分≤96、b双厚≤48。只计明列(w,ν,Y,Z)，不迁4297裸十一行输入、不宣空。
 
 - **4296. 已证明：整个Xi单c半图的U−3/W−2/W+1分别为原单位；两个二次域真实weighted排除并保k²(k−3)厚度，直接用实际U/W恢复b及原P0误差。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-single-half-mass-three-node-coordinate-units-and-direct-two-node-parameters.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。

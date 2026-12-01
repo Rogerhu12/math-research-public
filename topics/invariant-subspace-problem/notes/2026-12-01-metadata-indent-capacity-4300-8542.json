@@ -1,0 +1,64 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T21:51:35.757783+00:00",
+  "sourceCommit": "a58b687a817b96b54ea648b3c50d322a6cd457e2",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-plus-two-C43-all-fields-first-actual-8542-metadata.json",
+      "beforeBlob": "e36e100b323e7da3ed7c42a9779546466b16b51b",
+      "beforeBytes": 341305,
+      "beforeSHA256": "3965ef46b3148c06ebe708fc3293983b05e5505ba9d8c051a0007bcde6463e15",
+      "afterBytes": 216517,
+      "afterSHA256": "f5c249dd1cb95d856ee74f93c78b28f805f1ccd8bfba1d03bde033de725155bf",
+      "bytesSaved": 124788,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "number": 3989,
+        "actionsRunId": 46379674108,
+        "actionsJobId": 141715492147,
+        "sourceBlob": "600f2e45e7653dd2b3f5a3765ab8cc91d3428b3b"
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-Jzero-whole-C57-all-fields-FIRST-metadata-8542.json",
+      "beforeBlob": "1b7f75bb9ba4197359268069a824930ccc33a616",
+      "beforeBytes": 332612,
+      "beforeSHA256": "8364b24bf5b753cd6972425354320c2e420d564ccc47c2ba1ebb056a93d1420a",
+      "afterBytes": 202188,
+      "afterSHA256": "0d66cd1e9f53259513eda14ef83358d271f4bae5c6d08751c065bff30e48e199",
+      "bytesSaved": 130424,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "kind": "actual-bounded-FIRST-metadata",
+        "number": 4058,
+        "actionsRunId": 46428416415,
+        "actionsJobId": 141881336255
+      },
+      "catalogueFormat": null
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-Gamma0-whole-C58-all-fields-FIRST-metadata-8542.json",
+      "beforeBlob": "1c47e39b07f752d042dd44a33d023acd32a5e523",
+      "beforeBytes": 319673,
+      "beforeSHA256": "490691a57b7555d5275265fe1563bd3fe12dec3a19beb3a4827ae492a312e06d",
+      "afterBytes": 193651,
+      "afterSHA256": "521d34420b5fd0fe51d75467837036222c58f96c099d9c57024f9988dc9e71d0",
+      "bytesSaved": 126022,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "conclusion": 4038,
+        "runId": 46410834561,
+        "jobId": 141821000888,
+        "attempt": 1
+      },
+      "catalogueFormat": null
+    }
+  ]
+}

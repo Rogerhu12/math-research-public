@@ -1,0 +1,56 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registrationNumber": 4299,
+  "registrationMain": "7a0252e58d9496e20d51cb3a639efeeb490cb675",
+  "branch": "isp-8542-unit311-single-half-C-eight-ordinary-first-20261201",
+  "helperCommit": "8d17361bc5bf9322bbae44ddd8307c03d48db39a",
+  "helperTree": "66150f5b24fcc7e96dd6d3762f51160e990e1668",
+  "triggerUTC": "2026-12-01T21:40:23Z",
+  "runId": 46751463851,
+  "jobId": 143020507933,
+  "attempt": 1,
+  "observedUTC": "2026-12-01T21:48:17Z",
+  "observedWorkflowState": "in_progress",
+  "mathematicalReturnObserved": false,
+  "mathematicalExecutionCountObserved": null,
+  "rerunPermitted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-ordinary-8542.sing",
+      "blob": "840085da76ff66a7a4b10bd69c349259cb462bdc",
+      "sha256": "ba68694d76f137420f730bff7e0d0c595078223dcace2336d424cfba8bd13e62"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-entry-8542.py",
+      "blob": "127e009300f22fb12ad8bff403beff49c41dce6e",
+      "sha256": "4a4717e5b538861097a573b2ecbc88da2e17bd75a1ce9c055f34df3fbb013eb5"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-input-8542.json",
+      "blob": "763e4fb998127563406d1042dabd6899777f0bc6",
+      "sha256": "3194f5a7cc690b6ed0339736a7015cb706c41cd8cbe1ddf006d966d0cd289d1a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-ordinary-input-proof-8542.md",
+      "blob": "2d5475cdcaef0f795363ebef312cf1b8ad159265",
+      "sha256": "b62a75fa765504bc726ceb8e2ad58dff5eac161f234ae5e44c8bdb8224b77542"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-outer-8542.py",
+      "blob": "03750c365b67a34bd4a44d6283dfb63b27ad9b30",
+      "sha256": "545cdb49264e21423678178aa3baeb8be177c983225c32aa88f5bdca5d8bb78c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-half-C-eight-workflow-8542.yml",
+      "blob": "9b03ef92070d2de55492fe9ac4923269afd7d76c",
+      "sha256": "65a8c345e39b11fab5d4c7b7b24b9cedfd4b0e791c5ec14d4c6b1a6b0b0b3600"
+    }
+  ],
+  "budget": {
+    "innerSeconds": 900,
+    "memoryBytes": 6442450944,
+    "outerSeconds": 960,
+    "combinedStreamsMaximumBytes": 65536
+  },
+  "scope": "Trigger and workflow metadata only; no mathematical stage or exclusion claimed."
+}

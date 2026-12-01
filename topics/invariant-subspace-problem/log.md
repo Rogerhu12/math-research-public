@@ -160,3 +160,9 @@
 - 实际U,k先按原P0恢复质量、Z/ω/f/T/l/M/B/C及全部原差，同一完整5×5矩阵和真实P/N/EB/EC/weighted合8源，含−2Z epsilon trace平方与全部onceδ交叉回返；原单位先后给11支持，分子分母逐项双向核，绝不把参数域逆直接当普通证书。
 - 在QQ[U,k] dp，固定全部8行去已付支持因子、原整商记录、gcd分支，或一次liftstd+原基变换+全S对+kbase维数d；唯一目标S^d有d+1实际边，各边完整八分子cofactor再还原d_i，正清E后总S^(d+E)普通父DAG。若非成员/共同非支持曲线/全零仅说明本组必要输入不足，不称物理解。
 - 唯一分支isp-8542-unit311-single-half-C-eight-ordinary-first-20261201，Noble官方固定singular/singular-ui版本，数学进程首时钟900s/6GiB同PID exec不重置，外960、两流合计64KiB，确切1654B stdin一次写close；所有解释器诊断/缺阶段/错误hash-stat均拒收，临时证书仅/tmp。先main登记后唯一触发，与4297同执行队列；0数学返回，不重播旧成功/冻尾。
+
+2026-12-02 05:51 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4300手工完整稿ca38b408780b88d1c2150f8601476ae7113c3b58，15376B/243，SHA606f685d…：真H3/P5四点插值付(2k2/k3−ν−f)D2=2，原两moment与d共因子原逆付f=n/d、ν唯一，不把单根条件逐系数化。
+- 固定6×6 K0逆与Möbius核逐项手算，H最高十次/低两项零，H/w²=H8首项−21/2560/常项−21。纯底全厚≤8，经4298真实匹配纤维≤4给selected≤32/nil≤16/双厚≤8，所有28高余源、两primitive、原支持/尺度保；0数学执行，新真实第三查询未迁旧joint。
+- 4297唯一run46750067412/job143010389225/attempt1实际21:33:08.163096→21:48:11.508683，903.3453801109999s/exit1/RSS6120600KiB，stdout1577/stderr1102；仅START、PREPARATION(wDegree58,base174)。source236 tildek(Y)→nf→idx字符串化时900s TimeoutError，11源/66列/全部wν闭合/S边/S288/普通DAG全未返全冻；实际pull/read36691ef5…两README未变一并保存。
+- 4299唯一半八触发helper8d17361b…/run46751463851/job143020507933，pending后在行，尚无数学返回。为容量只删除三份已固定旧JSON的行首缩进，全部值/非缩进字符/身份校验不变并保存审计，不读/执行旧数学；每条结论分别真实pull/commit/push，非快进立即rebase循环。
