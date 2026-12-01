@@ -496,3 +496,5 @@
 - [R290. 真根窄窗完整自由试解体源及其物理零滞后对角](results/R290-complete-free-root-collar-volume-and-its-physical-diagonal.md)：在 R281 真输入规范下，完整接收真实根窄窗全频 free 体源、两次 J 非局部行和独立偶均值。分出有限预 J 物理零滞后对角以后，其余合界 0.018475156，与 R286 已付部分合计 0.708913117。
 
 - [R291. Four signed positive source Grams and the joined physical trial](results/R291-four-signed-positive-source-grams-and-the-joined-physical-trial.md)：原正侧[192,224)真四方向先入物理微分再收160个有符号4×4 Gram，真Q⁺L弱<.009201217，raw/各mean<.097988/.074716；并R287共65格，在整25组上完整raw/mean<.543138/.416170。
+
+- [R293. 在原普通高频增广方块上接收全根窄窗与腰端](results/R293-complete-root-collar-on-a-bordered-original-high-space.md)：在原普通输入上保留 401、692、150、190、110、99、1314 七轴进入完整有限方块。其余域的坐标、直接腰端、双行根失配、2549 接缝与全根窄窗体源共同上界 0.639119，双向反馈和两均值保留。
