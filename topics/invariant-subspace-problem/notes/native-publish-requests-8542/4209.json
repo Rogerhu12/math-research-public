@@ -1,0 +1,32 @@
+{
+  "number": 4209,
+  "message": "isp: prove strict sum-two actual two-chart Hankel trace and full P/H common-scale return (4209)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-two-true-polar-charts-4209-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-two-true-polar-charts-4209-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4209 strictsum2真D(H4)/D(H3E1)，三极式迹Φ2、全P/θ及同θ的H/四mean普通返，保实际尺度/全部nil，续原相容。4208全m0八源纯基三二次/H/A18/B18与free4只必要；ν全m0，旧X0单位不迁。4207 χ0九原S12/八父行全返，普通下降汇合续。4201整JΦ闭；既有闭支/冻尾全保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4204原strictsum2的两个高极式头共同付款，低度面已整体排除。**",
+      "**4209原strictsum2有两真高头图、三实际极式迹相容及全P/H共同尺度返回。** [完整1099行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md)从4204原费用得1∈I+(H4,H3E1)，保真D(H4)与D(H3E1)；第二图不设H4=0，保h4/e3全部nil。Hankel H0/Hv/He来自同四实际atoms，detH0=∏ci·Vandermonde²全旧单位，μ6/g/矩逆差完整。五迹给Φ2=AB(C²−2E)−ACD+20B³，未取商值288ab B³ εwt/(Δhw²)；A/B只由实际尺度付款。全P改写e h²+(4/A)e v²−(C/B)e hv+(C²/(4B)−4B/A)h²v+θk³，十三次原式保16B e3+(AC²−16B²)h4²。实际K逆给Σbjkj=1，四次有限立方明确ΣWj[k³]j=1（j0/3/6/9），不倒k3；θrec=−W(Pgeom)与Prem双向返全P。真实四权/相对Γ的全部恢复费及两根y保；同一θ给ζ³=αyθrec，λ⁴H及Δm(R°)²、全部四mean/原尺度逐项返回，不改固定K为自由Gram。只新精确接口，不称位置有限/方程独立/原I空；4201整JΦ已闭，不重开。0数学执行，续同三极式原H/P/mean实际相容。"
+    ]
+  ],
+  "indexEntry": "- **严格2+2总和二面之两真高头图、三极式Hankel trace与全P/H共同尺度普通返回** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md)。已证明两真开图保nil覆盖、五迹Φ2原费用、全P及四系数primitive泛函恢复实际θ、同θ回全H与四mean；保四权/幅度/原K/所有尺度及二次三次辅助环境。未称原图有限或为空，0执行。",
+  "logLines": [
+    "4209完整纯证canonical ad4ad53217a36f157112f35da4d6da1f128ea969，33730B/1099/SHA531141ce65abb02f9b56c07167c8b6e76405a7e63e64f3006038098167719330。root全读1099并手推两真cover、未取半权trace/Φ2系数、Q三项/全P尺度、四次有限cube W见证、反向权/Γ以及同θ的H/mean。geometry作者自核，stable/lit仅局核trace/k³尾，不冒整篇独审；无数学执行/导入/AST/pilot/FIRST，也不增审查门。",
+    "由4204原P11费用T11及(H3,H4)普通1，有限立方给1∈I+(H4,H3E1)。第一图λ=H4,ε=E3，第二图λ=H3,ε=E1，后者保h4/e2/e3。三Hankel来自同四ci单位/真实点，detH0按真Γ/Vandermonde付款，六span与μ6/g全部误差保。X=xMv四值(-1,-1,1,1)、Y=yMe四实际值，原trace余576ab εwt/(Δhw²)给Φ2=AB(C²−2E)−ACD+20B³=288ab B³ εwt/(Δhw²)，原定义/逆差全返。",
+    "全P经实际αQ λ²ε改写三极式及θ=γw³/(αQ λ²ε)，保全部半权/rawq/R/截断和E4/E5；第13式16B e3+(AC²−16B²)h4²。K^-1给k四系数primitive，显式W0/W3/W6/W9四cube身份恢复θrec和Prem双向全系数，不付k3。四权/Γ真实回填、同根矩阵/配对原费保；真实y二次、ζ三次只辅助不冒整个物理商自由。相同θ接λ4 Hpol，Δm(R°)²只一次，完整NG线性/二次差及四mean全二次交项保。",
+    "4208已推mainaac13c4a4efc67f3f98481ea87e476e4e830dd6c于06:46:54.384527，run46593075069/job142455435000；actualpull/read705c6c85a38517c7018c0ee6ebd966104c07c85d于06:46:50.657104/root7995/topic5fbd不变。题195551759B/H9794/open29548。本文不称位置有限/方程独立/整原图空，不重开已闭JΦ或数学冻尾；续同三极式真实H/P/mean兼容，全m0八源及一般p0高N并行，ISP未完。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md",
+      "blob": "ad4ad53217a36f157112f35da4d6da1f128ea969",
+      "sha256": "531141ce65abb02f9b56c07167c8b6e76405a7e63e64f3006038098167719330"
+    }
+  ]
+}

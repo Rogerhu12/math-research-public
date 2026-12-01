@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格2+2总和二面之两真高头图、三极式Hankel trace与全P/H共同尺度普通返回** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md)。已证明两真开图保nil覆盖、五迹Φ2原费用、全P及四系数primitive泛函恢复实际θ、同θ回全H与四mean；保四权/幅度/原K/所有尺度及二次三次辅助环境。未称原图有限或为空，0执行。
+
 - **311整个零首均值面之ν单位后的八原源纯基呈示、三真二次与两旧曲线交换像** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-eight-invariant-sources-three-quadratics-and-pure-base-compatibilities.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-eight-invariant-sources-three-quadratics-and-pure-base-compatibilities.md)。已证明同一实际B/C交换与Gram缩放下，全部八原余源双向落入(R,x,Y)纯基；三Y二次给非零纯基adj关系，旧4182两交换像返A18/B18，保忠实free4及所有物理高源/原费。仅必要条件，不称有限或排空，0数学执行。
 
 - **311曲率零实际极化零面的全九原一元S12唯一输入及完整ordinary返回** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md)。已证明W12首一12次必要核、逐行分母支持和固定12幂充分性；原Frobenius/D全九源与八父行回填给完整可执行输入，源/参数精确登记。此时仅登记FIRST，未声称成员或原面排空；保全部根/nil及实际物理费用。

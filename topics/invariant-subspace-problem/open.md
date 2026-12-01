@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-zero-mean-eight-invariant-sources-4208-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-two-true-polar-charts-4209-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4204原strictsum2的两个高极式头共同付款，低度面已整体排除。** [真实P中心正规式与双头cover](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-P-central-normal-form-and-two-high-polar-head-ordinary-cover.md)在原I而非已闭JΦ上：P=QE+(8AB/Δ)H²V+R³+全部原费，H=hξ+kwυ、E=3dblk−2kwυ+(8Akw²/Δ)H。H5由原总和二，Q10/V5只用旧同块差/权单位的完整见证。H3=H4=0时截H≤2，两个余项≤9，完整16原系数的q6正乘伪除返E=0；真实zA+zB给E=3/2+3εA，显示有限乘子返1∈I+(H3,H4)。整个nil/∞/半权/rawq/R/m/U费用保。原全图E≤3，H4=0时E≤1；高项qE3+cV5H4²、条件qE1+cV5H3²再经两次有限平方给1∈I+(E1,E3)。只付共同理想；真实次数(4,3)/(3,1)，不称位置有限/原I空。4201[整JΦ排除](results/R150-appendix-essential-four-unit-four-reduced-points-unique-two-pair-sum-two-entire-square-column-degeneration-full-P-odd-coordinate-ordinary-exclusion.md)及JM/JL/Jcrit全厚面闭，原四列最大子式共同unit/4×11左逆仍保；本双头证不依它。续H4开图与H4=0的完整P/H/mean。
+**4209原strictsum2有两真高头图、三实际极式迹相容及全P/H共同尺度返回。** [完整1099行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md)从4204原费用得1∈I+(H4,H3E1)，保真D(H4)与D(H3E1)；第二图不设H4=0，保h4/e3全部nil。Hankel H0/Hv/He来自同四实际atoms，detH0=∏ci·Vandermonde²全旧单位，μ6/g/矩逆差完整。五迹给Φ2=AB(C²−2E)−ACD+20B³，未取商值288ab B³ εwt/(Δhw²)；A/B只由实际尺度付款。全P改写e h²+(4/A)e v²−(C/B)e hv+(C²/(4B)−4B/A)h²v+θk³，十三次原式保16B e3+(AC²−16B²)h4²。实际K逆给Σbjkj=1，四次有限立方明确ΣWj[k³]j=1（j0/3/6/9），不倒k3；θrec=−W(Pgeom)与Prem双向返全P。真实四权/相对Γ的全部恢复费及两根y保；同一θ给ζ³=αyθrec，λ⁴H及Δm(R°)²、全部四mean/原尺度逐项返回，不改固定K为自由Gram。只新精确接口，不称位置有限/方程独立/原I空；4201整JΦ已闭，不重开。0数学执行，续同三极式原H/P/mean实际相容。
 
 **已关闭JΦ的历史必要核保留，不再研究该面。** 4187/4189两厚CRT/真P12/eχ/eE8、4193 g4、4196位置≤599040/χ0≤768、4198相对核≤3594240/χ0≤4608及全部尺度/定义费用保原正文和完整快照。4201不依这些有限核；界不迁原四列秩4，成功不播/旧尾不续。
 
