@@ -2,6 +2,7 @@
 import argparse
 import json
 import os
+import sys
 import numpy as np
 from pathlib import Path
 import threading
@@ -19,6 +20,13 @@ P=module('3f95_root_projective_direct_run')
 
 
 class Run(P.Run):
+    def clone(self,repo,remote):
+        if os.environ.get('R453_PROFILE_REEXEC')=='1':
+            if not (repo/'.git').is_dir() or self.git(repo,'remote','get-url','origin').stdout.strip()!=remote:
+                raise RuntimeError('different worktree in bounded replay')
+            return
+        super().clone(repo,remote)
+
     def publish(self,title,summary):
         print(json.dumps(dict(stage='r262-fitted-geometry-stage',title=title,summary=summary)),flush=True)
 
@@ -40,7 +48,13 @@ class Run(P.Run):
         native_archive=P.B.digest(exterior)
         print(json.dumps(dict(stage='R453-native-before-three-steps',archive=native_archive)),flush=True)
         if native_archive!='ad723dcf526ca963ad34e5c0d4090e916e42d93f0922e2bdd4dc40d4446d13e0':
-            raise ValueError('the current native replay differs from the registered R453 exterior')
+            if os.environ.get('R453_PROFILE_REEXEC')=='1':
+                raise ValueError('the selected environment did not reproduce its checked exterior')
+            choice=module('3f95_r262_r447_replay_platform').choose(self.source,self.directory/'native-profiles')
+            print(json.dumps(dict(stage='selected-source-bound-replay-environment',**choice)),flush=True)
+            self.stop.set()
+            env=dict(os.environ,R453_PROFILE_REEXEC='1',**choice['settings'])
+            os.execve(sys.executable,[sys.executable,*sys.argv],env)
         run('actual-r447-reference','3f95_root_r447_complete_family.py','--parent',exterior,'--reference-out',ref)
         run('actual-r447-six','3f95_root_r447_complete_family.py','--parent',exterior,'--fixture-reference',ref)
         factory=self.source/'3f95_root_r447_complete_family.py'
@@ -75,10 +89,11 @@ class Run(P.Run):
         if not prior:
             raise ValueError('this comparison consumes only the certified complete R453 field')
         gram='3f95_r262_6c751_frozen_gram.py'
-        run('actual-fixed-frozen-gram-six-vector-fixture',gram,*args,'--fixture','--rad',256,
-            '--angles',288,'--nt',48,'--arc',16000)
-        run('actual-correlated-space-time-frozen-gram',gram,*args,'--rad',256,'--nt',48,
-            '--angles',288,'--arc',16000,'--levels',5,'--goal','.0075')
+        run('actual-two-fixed-physical-tensors-fixture','3f95_r262_fixed_waist_gram_fixture.py',
+            '--factory',factory,'--exterior',exterior,'--reference',ref,'--discovery',candidate,
+            '--fixed',fields/'not-an-optimization-step.npz')
+        run('actual-local-rank-space-time-frozen-gram',gram,*args,'--self-rank','--rad',256,'--nt',48,
+            '--angles',288,'--arc',16000,'--levels',5,'--goal','.00465')
         self.stop.set()
 
 
