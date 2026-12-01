@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:35:58 UTC / b00f550a9819a8c6d8614fb468415eef9c8ceb94**。
-私库最近实际终端 pull 为 **2026-12-01 23:35:58 UTC / 0f5ea73ba9f67a554d2f34c27b35673f7d61f5ef**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:36:03 UTC / 09c018b6fea456c361962ce4ec62fdbf086cdd07**。
+私库最近实际终端 pull 为 **2026-12-01 23:36:03 UTC / ab5aed3fca7a4e965c8b2478ee0542dcb67c614e**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -74,7 +74,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## 新闭椭圆输入
 
-[新真负K双环](results/R938-two-macroscopic-negative-curvature-rings-with-exact-parallel-lengths-and-common-area.md) 初两宏K<−1环、负K积分>π，固定四点排所有凸内距极限；全时reach>.23、D<2.29、材>.718/独像正、腰内距及全dA保。两整环全时Gram可真法向严降，深帽全tensor仍开，旧完整rim留着必败。
+[新负K环/真三维帽](results/R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md) 新初D<2.28、两真宏负K环、全reach≥.235、双幅/dA保；真释整rim，area+t(L)使两端全cap inradius=初J且可标原极。旧环最大Gram真法向降；全tensor和全部腰标距未匹配，继续真改深帽/初g。
 
 ## 持续工作
 

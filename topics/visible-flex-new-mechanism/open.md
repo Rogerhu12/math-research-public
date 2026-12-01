@@ -132,6 +132,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [螺旋实矩阵再5](notes/2026-12-01-r938-five-real-spatial-matrix-changes-after-forty-helical-line-trials.md)：5/28/8、两个真末矩阵改，η1.007013→.963880，球1.766381→1.765490而κ1.822390→1.828095变坏。严材>.3D/独像1/16384保，原g及全空间二jet复核，g/厚仍败。
 
+- [真三维新帽配全部inradius](results/R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md)：光滑凸核+R球作各深帽、加真实负K环，初D<2.28/全reach≥.235/双幅/dA全保。共同面积唯一选t(L)，高低实际cap的全inradius跨初J∈(1.60,1.611)，IVT真配平且可area注册初极；全部标记距离和全tensor仍未配。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
