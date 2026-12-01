@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:40:13 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:47:09 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至27d3395fb5d7c39fb941bfa4bdd4133a28ca7159；相对前会话仅根新增环境中断继续工作条，已执行。私库根已核至ca75f5f3322883b7e53f7e6bcfbc140c992c4ffc；QUEUE本会话/2026-12-01已同提交终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至1fc5a8303115c61d1813d408de928ef14d79fd7a；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
@@ -63,4 +63,4 @@ R176/R198完整半球/镜像aux，aux incoming非prescribed；R180先匹配两ba
 
 三代理持续真正侧、实际全腰、完整物理供给。每条完成结论单独commit/push；所有ν/height/phase/normalizer/第四Robin/腰/Γ/位置period/两regular cap/tame迭代必须同解。继续open真正剩余任务，只有README全部标准成立才收尾。
 
-CI[32,40) job142601635850已success、8完整source/receipt根全核；两raw组<1.853341e−9/6.123756e−10。余片未结。新负余域run46635743898/1，event d83bb60510930daa342bc6ab0fb680e3eb26b9cb已实际开始；入口：本地3040..3072在算，CI独立[32,40)、[256,288)、[1536,1568)、[3008,3040)；原0..31和本地片不重复。新连续dyadic trial全128列/385态/384 residual、mean和端真实，输出只日志；未收完整terminal之前不登记数值结论。工作流通过公共blobless稀疏克隆、只读Actions token取原输入、每25分钟pull检查规则。
+CI pilot run46635743898/1（event d83bb60510930daa342bc6ab0fb680e3eb26b9cb）首[32,40) job142601635850成功且根全收8格source/chain/terminal，两raw组<1.853341e−9/6.123756e−10。其余[256,288)、[1536,1568)、[3008,3040)仍运行；本地仅3040..3045六完整格，后续空/被杀不消费。新full-grid用48独立job、每job≤64格、顺序四组32列，精确覆盖余2931格×128=375168列格；排除原0..31及上述所有pilot/local142格，含3046..3072。全16并发；源/规则锁不改pilot，每25分钟实际pull比对。源码输出只日志，完整terminal收回才记科学结论。
