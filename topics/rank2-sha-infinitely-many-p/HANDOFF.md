@@ -38,7 +38,7 @@ K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导�
 
 双惰q的native FS在两±1线上检测whole usual，bad⇒完整κq=0；原log/p首矩非零足够。E1 relaxed β/E7负点联合PT给W′unit，完整二阶=unit·WγW′。双star raw trace的K=A−B/Gauss=A+B−const，全行列迹0给原二阶仅差负号，保136/双32/Hall。HT两genus参考c_p=0已付；bad只迫两个unit陪集同余，Wγ仍欠。diagonal多损N=q+1且可恰损a；导28固定中心非零、GU+全标传输不能代原评值。真Weil/Whittaker匹配、Cartan cη=m/((1−ε)(1−ε⁻¹))及newvector digit均已付；两sphere/两Cartan单幅度估值2/φ，137/∞相位保留。[全部原式与条件](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)。
 
-ordinary ray：p全split KI、χ137(p)=−，q双惰、pa∥q+1。完整usual检测、sameq参考W′单位、CM étale提升log/p整性及Hall/136回度pa域均已证。去p单位后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，二阶仍单位×WγW′；同原137/双32的四普通方向只乘整群环单位，跨CM型比较未付。两Gaussian参考先由整MC得s=t，继由JLK全等变Robert determinant及真实relative核usual零、H²=O/π，得所有a≥1完整阵列X·unit。weight2 Cartan max-K点每η非挠，GZ给L′gη·Lgηχ−7≠0；原136投影仍Wγ。a1真cyclo参考F1=(W−(W*/p)N)unit，原137行F1·Jq、Jq aug0；真导数比与Wγ比较/非零未付。[全部原式与整格证明](HANDOFF-before-api-minus23-quartic-theta-fixed-real-unit-20261201.md)。
+ordinary ray p全split KI、χ137=−、q双惰及pa∥q+1，whole usual检测、sameq W′unit、log/p整性及四普通方向均已付；原二阶仍单位×WγW′。两个Gaussian参考经整MC/JLK全等变Robert determinant给所有a的X·unit，relative核whole usual零；weight2真Cartan各η非挠。a1参考cyclo=(W−(W*/p)N)unit，原137乘Jq aug0，缺原Wγ的比较/非零。全部矩阵、Cκ费用和原式保[完整普通及Gaussian档](HANDOFF-before-api-original137-exact-opposite-local-selmer-20261201.md)。
 
 Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一格、中心非零已付；Castella每η判据可用，原GKS仍欠。新固定F:y²=x³+35x由严格AFE得analytic rank1；sameq四点真检测。g=θuvη、h=θwvcη⁻¹给137/7η²/5η⁻²/4795；h′=θwvη⁻¹给1/959η²/685η⁻²/35全部中心非零。两137标属于不同tensor，非零不可挪给原类。共轭h′四refinements的真GKS分别单支非晶且独立，含精确Katz临界Euler与2处cond2显式test；原h四exp*仍全0。另由完整Gaussian格AFE及Möbius本原筛，原137真Cartan genus点对几乎所有q的大odd本原角非挠；p>q^(2/3+δ)时全纯p角同样成立，q/137/双32/7测试全付。但特征0高度不能付ϖ-index或原Wγ模p，moving Kummer交集未证。固定−1 mod28筛已给≫x/logx个q/p、p>x^.67；删AFE异常后真纯p角原137点非挠，p无界。此筛仍未付p普通、χ137(q)负或moving Kummer。
 
@@ -46,7 +46,7 @@ Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一
 
 ## E219：较小原扭曲地方
 
-E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。另已付两cubic λ父及同q首矩unit：A=E1⊗AugC3的正usual恰一维，F_E⊗1真配对消Jα而检测独立类。固定C0=ξν73λ使旋转比Γλ⁻¹阶6，原Γ槽非零仍待。3处真实ST切差与8cusps/8SS divisor另证E3 cubic非挠；同q三参考unit，单腿coef-conjugate读(γ3λ,γ73)二阶unit，不能挪给(Γ,λ)。
+E219:y²=x³−219²x有两真独立有理点；Monsky矩阵已给exact rank2、Sha[2∞]=0。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。另已付两cubic λ父及同q首矩unit：A=E1⊗AugC3的正usual恰一维，F_E⊗1真配对消Jα而检测独立类。固定C0=ξν73λ使旋转比Γλ⁻¹阶6，原Γ槽非零仍待。3处真实ST切差与8cusps/8SS divisor另证E3 cubic非挠；同q三参考unit，单腿coef-conjugate读(γ3λ,γ73)二阶unit，不能挪给(Γ,λ)。
 
 ## E389 与其他原门
 
@@ -54,8 +54,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-exact-opposite-local-selmer-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-exact-opposite-local-selmer](results/R1082-the-residual-sha-of-the-rank-one-split-prime-component-measures-the-original-usual-selmer-group-exactly.md)：同一B_p真实有限Sha的dim_𝔓=d−2e，d为原E137 usual Sel_p，e为p局部像；p外Kummer全同、p两轴相反。B_p分量亦是真O2p环域固定E137的τ等型；消失即主门所需，仍待。 正文a7874d277edfa28a88d739ef82ec52ec6126bc9b；执行端不可用期间依根8/17以Contents小文本发表。
+[minus23-octic-katz-complete-fourth-moments](results/R1082-two-complete-angular-moments-after-base-change-to-the-real-quadratic-field-of-discriminant-69.md)：八次Katz同q全标Artin乘积已整标定：λ行四阶unit，γ73行=unit·原Γ首矩平方，二行不可互换；E219 exact rank2且Sha[2∞]=0。 正文a92d3c82fe4a753093df4de63374c82a42022aae；执行端不可用期间依根8/17以Contents小文本发表。
