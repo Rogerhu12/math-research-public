@@ -103,3 +103,5 @@
 - [缩短材料弦分开完整近等距图像](results/R938-a-contracted-material-chord-separates-the-complete-strong-and-helical-images.md)：参考全侧路与管内投影给两原g显式正δE，任刚体/反射与任材料pair均可。
 
 - [物理高度剪切与四宽负曲率环](results/R935-physical-height-shears-and-four-broad-negative-curvature-annuli-on-a-fixed-stadium.md)：旧g有受控全域剪切；明确新g有完整厚且大幅几何母，两真实空间延续分别推进共同度量。
+
+- [全自由帽下两条旧tip弦的限制](results/R938-free-closed-geodesic-latitudes-separate-the-two-mobile-strong-tips.md)：exact强g与reach下两个旧pair均不足以见证目标幅；全材料位移继续求解。
