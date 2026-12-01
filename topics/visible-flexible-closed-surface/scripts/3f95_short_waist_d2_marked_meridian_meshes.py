@@ -96,12 +96,12 @@ def integration(end):
     return arc,arc(5,end),lambda v:shape(v)[0]
 
 
-def read(directory):
+def read(directory, ids=IDS, native="native", controls=("chart", "first", "last")):
     def desc(s):return json.loads((directory/s).read_text())
-    raw=[(directory/k/'pva.f64le').read_bytes() for k in ('native','band')]
-    if [sha256(v).hexdigest() for v in raw]!=list(IDS[:2]) or raw[0][-2952:]!=raw[1][-2952:]:
+    raw=[(directory/k/'pva.f64le').read_bytes() for k in (native,'band')]
+    if [sha256(v).hexdigest() for v in raw]!=list(ids[:2]) or raw[0][-2952:]!=raw[1][-2952:]:
         raise ValueError('physical waist or retained cut mismatch')
-    h=desc('native/identity.json')
+    h=desc(native+'/identity.json')
     bh=desc('band/identity.json')
     xs=[np.array(x) for x in h['knots']]
     a,b=np.frombuffer(raw[0],'<f8').reshape(179,3,3,41).copy(),np.frombuffer(raw[1],'<f8').reshape(217,3,3,41).copy()
@@ -113,9 +113,9 @@ def read(directory):
     yy[0][0,:,2,::2]=-400*yy[0][0,:,1,::2]/391
     b[0,2,1,0]=391/160
     b[0,2,2,0]=5/2
-    c=[desc(k+'.json') for k in ('chart','first','last')]
-    if any(sha256(np.asarray(v['coefficients'],'<f8').tobytes()).hexdigest()!=tag or v['parent']!=IDS[0]
-           for v,tag in zip(c,IDS[2:])) or c[2]['previous']!=IDS[3]:
+    c=[desc(k+'.json') for k in controls]
+    if any(sha256(np.asarray(v['coefficients'],'<f8').tobytes()).hexdigest()!=tag or v['parent']!=ids[0]
+           for v,tag in zip(c,ids[2:])) or c[2]['previous']!=ids[3]:
         raise ValueError('physical controls mismatch')
     groups=[(v['radial_spans'],v['angular_order'],np.asarray(v['coefficients'])) for v in c[1:]]
     return xs,yy,np.array(bh['knots'])[::-1],b[::-1],groups
@@ -133,8 +133,8 @@ def hermite(ts,vals,t):
     return co[0]
 
 
-def emit(root,out):
-    xs,yy,bx,bp,groups=read(root)
+def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),frame_id="e296"):
+    xs,yy,bx,bp,groups=read(root,ids,native,controls)
     arc,total,primitive=integration(xs[2][-1])
     if not 2.28287<total<2.2829:
         raise ArithmeticError('invalid meridian arclength')
@@ -191,20 +191,20 @@ def emit(root,out):
         if volume<0:tri=tri[:,[0,2,1]];normal=-normal;volume=-volume
         lengths=np.linalg.norm(normal,axis=1)
         if lengths.min()<1e-14 or max(heights)<1e-10:raise ArithmeticError('degenerate triangle or unresolved marks')
-        frame=out/f'marked-meridian-e296-phase-{phase}.stl'
+        frame=out/f'marked-meridian-{frame_id}-phase-{phase}.stl'
         def line(x):return ' '.join(format(float(v),'.17g') for v in x)
         with frame.open('w') as target:
-            target.write('solid marked-meridian-e296\n')
+            target.write(f'solid marked-meridian-{frame_id}\n')
             for n,t in zip(normal/lengths[:,None],tri):
                 target.write('facet normal '+line(n)+'\nouter loop\n')
                 for p in t:target.write('vertex '+line(p)+'\n')
                 target.write('endloop\nendfacet\n')
-            target.write('endsolid marked-meridian-e296\n')
+            target.write(f'endsolid marked-meridian-{frame_id}\n')
         if frame.stat().st_size>=5000000:raise ArithmeticError('STL size')
         receipt=verifier.verify(frame)
         receipt.update(phase_over_pi=('0','1/4','1/2')[phase],signed_volume=volume,marker_max=max(heights))
         receipts.append(receipt);print(json.dumps(receipt),flush=True)
-    (out/'mesh-check.json').write_text(json.dumps(dict(entity=list(IDS),arclength=total,meshes=receipts),indent=2)+'\n')
+    (out/'mesh-check.json').write_text(json.dumps(dict(entity=list(ids),arclength=total,meshes=receipts),indent=2)+'\n')
 
 
 if __name__=='__main__':

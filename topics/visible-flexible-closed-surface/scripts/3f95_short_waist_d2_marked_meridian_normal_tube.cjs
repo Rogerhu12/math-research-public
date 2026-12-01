@@ -137,14 +137,31 @@ function input(dir){
  return {field,physical:[a,b].map(x=>({c:x.coefficients,R:x.radial_spans,M:x.angular_order})),tags};
 }
 function run(dir,mode,nbase,maxLevels,steps,outDir){
+ return runVerified(input(dir),mode,nbase,maxLevels,steps,outDir);
+}
+function runVerified(id,mode,nbase,maxLevels,steps,outDir,resume=false){
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
  if(!['embedding','tube'].includes(mode)||!Number.isSafeInteger(nbase)||nbase%4||nbase<64||!Number.isSafeInteger(maxLevels)||maxLevels<1)throw Error('invalid geometry settings');
- const id=input(dir),history=[],fields=id.tags,source=crypto.createHash('sha256').update(fs.readFileSync(__filename)).digest('hex');
+ const history=[],fields=id.tags,source=crypto.createHash('sha256').update(fs.readFileSync(__filename)).digest('hex');
  const modules=['3f95_short_waist_d2_marked_meridian_complete_gram.cjs','3f95_short_waist_d2_complete_meridian_reference.cjs','3f95_short_waist_d2_marked_meridian_size_and_material.cjs','3f95_short_waist_r433_opening_volterra.cjs'].map(f=>crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname,f))).digest('hex'));
  let o=setup(id.field,id.physical,steps),n=nbase,numerator=0n,rows=o.spans.flatMap((sp,j)=>sp.map((z,i)=>({j:j+3,i,l:z.a,r:z.b,ids:null})));
  const total=rows.reduce((s,x)=>s+units(x.r)-units(x.l),0n),bounds={k:Infinity,normal:Infinity,rad:Infinity,ray:Infinity};
  fs.mkdirSync(outDir,{recursive:true});
- for(let lev=0;lev<maxLevels&&rows.length;lev++){
+ const latest=path.join(outDir,mode+'-latest.json');
+ if(resume&&fs.existsSync(latest)){
+   const old=JSON.parse(fs.readFileSync(latest,'utf8'));
+   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+   if(old.source!==source||!same(old.modules,modules)||!same(old.fields,fields)||old.steps!==steps||old.nbase!==nbase||
+     old.mode!==mode||!old.history.length)throw Error('different normal-tube receipt');
+   history.push(...old.history);
+   const last=history.at(-1),repeat=mode==='tube'&&last.angles===16384&&history.filter(h=>h.angles===16384).length===1;
+   n=last.angles*(repeat?1:2);numerator=BigInt(last.paid_numerator)*(repeat?1n:2n);
+   Object.assign(bounds,last.paid_bounds);rows=old.remaining;
+   if(mode==='tube'&&history.some(h=>h.angles===16384))o=setup(id.field,id.physical,steps,true);
+   const mass=rows.reduce((s,r)=>s+(units(r.r)-units(r.l))*BigInt(r.ids.length),0n);
+   if(numerator+mass!==total*BigInt(n/2))throw Error('previous angular partition does not close');
+ }
+ for(let lev=history.length;lev<maxLevels&&rows.length;lev++){
   const repeat=mode==='tube'&&n===16384&&!o.ref.correlated;
   const next=[],whole=Array.from({length:n/2},(_,i)=>i),workGrid=lev===0?sampledGrid(n,whole):null,counts={k:0,normal:0,rad:0,ray:0};
   let paid=0,remain=0,areas=0n;
@@ -165,7 +182,7 @@ function run(dir,mode,nbase,maxLevels,steps,outDir){
   const row={level:lev,angles:n,radial_rows:rows.length,paid,remaining:remain,unpaid_gates:counts,paid_bounds:{...bounds},
     paid_numerator:String(numerator),angular_denominator:n/2,radial_denominator:'2^112'};
   history.push(row);console.log(JSON.stringify(row));
-  fs.writeFileSync(path.join(outDir,mode+'-latest.json'),JSON.stringify({mode,source,modules,fields,history,remaining:next,steps,nbase})+'\n');
+  fs.writeFileSync(latest+'.tmp',JSON.stringify({mode,source,modules,fields,history,remaining:next,steps,nbase})+'\n');fs.renameSync(latest+'.tmp',latest);
   if(repeat){o=setup(id.field,id.physical,steps,true);}else{n*=2;numerator*=2n;}
   rows=next;
  }
@@ -173,6 +190,7 @@ function run(dir,mode,nbase,maxLevels,steps,outDir){
  fs.writeFileSync(path.join(outDir,mode+'-final.json'),JSON.stringify(end)+'\n');return end;
 }
 module.exports.run=run;
+module.exports.runVerified=runVerified;
 if(require.main===module){
  const [dir,mode,nbase='128',levels='10',steps='8192',out]=process.argv.slice(2);
  if(!out)throw Error('usage: node normal_tube.cjs field-root embedding|tube angles levels reference-panels output-dir');
