@@ -175,3 +175,5 @@
 - [R1300](R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md)：两mixed负端真实Cauchy数据各过全内肩/无限flat过渡至同一材料圈，真q/±.316保；共圈两形状函数及相对frame/point是剩余全返回条件。d_flat与1/L_*已分清。
 
 - [R1301](R1301-an-exact-southern-weld-on-the-whole-four-mark-cylinder-of-the-ten-wave-torus.md)：同一G固定四标整柱[2.09,2π+π/4+1/2048]真南焊，q SE3/±.316；weighted radial全函数逆/真半角独立。仍小相位，北焊/共圈两函数/横向位姿与宏幅未付。
+
+- [R1302](R1302-independent-control-of-the-actual-outer-marked-chord-on-the-southern-weld.md)：R1301同一整柱上真外标距²=7.84−τ与半角独立；世界frame三分量ODE/H−s控制及cut-rank转移完整。小τ，北焊/横返/宏幅仍欠。

@@ -56,3 +56,7 @@ Run160 unit1原异常已整读；unit2完整25203B reader log实载科学3861 rc
 ## R1301 — 已付与缺口
 
 同一G固定四标整柱[2.09,2π+π/4+1/2048]真南焊，q SE3/±.316；weighted radial全函数逆/真半角独立。仍小相位，北焊/共圈两函数/横向位姿与宏幅未付。 [完整证明](results/R1301-an-exact-southern-weld-on-the-whole-four-mark-cylinder-of-the-ten-wave-torus.md)。
+
+## R1302 — 已付与缺口
+
+R1301同一整柱上真外标距²=7.84−τ与半角独立；世界frame三分量ODE/H−s控制及cut-rank转移完整。小τ，北焊/横返/宏幅仍欠。 [完整证明](results/R1302-independent-control-of-the-actual-outer-marked-chord-on-the-southern-weld.md)。

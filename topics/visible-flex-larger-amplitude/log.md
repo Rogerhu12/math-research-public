@@ -149,3 +149,9 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 全文41720B及独立整审通过：非小零阶势weighted radial Fredholm、真实DN主项、free-far adjoint唯一性、flat Wiener与strict-negative simple传播；强t而非虚构operator-norm连续，完整tame和world重建。同一固定G/四标整柱/q SE3/±.316，无闭torus或宏幅声明。 [完整证明](results/R1301-an-exact-southern-weld-on-the-whole-four-mark-cylinder-of-the-ten-wave-torus.md)。
 
 真实pull 2026-12-01T20:31:16.096989+00:00/3636a210c34f92ea667157e62c1dd5cad95149ef后核双README；独立普通CLI、NFF即时rebase重推，继续未完标准。
+
+## R1302 — Astra-larger-e4e2a2bf-20261126
+
+全文15250B根审通过。真实frame(t,r,c)以三ambient rotation给完整基本矩阵，高频primitive前两分量获阶、H−s到C0合法；半角核中外标导数>0。全到cut秩转移保边界distribution，不冒H1点值或椭圆Cauchy连续；有限两观察IFT给距²7.84−τ，小相位不外推宏幅。 [完整证明](results/R1302-independent-control-of-the-actual-outer-marked-chord-on-the-southern-weld.md)。
+
+真实pull 2026-12-01T20:31:20.296206+00:00/df01c52f1c73c40012c2f42bc31e3354acedee72后核双README；独立普通CLI、NFF即时rebase重推，继续未完标准。
