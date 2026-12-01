@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4256. 已证明：strictsum2共同RNC头零层之准确J0=0面，真边头k普通单位与首一f四次。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-edge-head-unit-and-monic-four-Gram-ratio-input.md)：两polar原理想付Ji/δ，真实i节点H及i mean直接付k，六条同Gram边在(t,f)恢复；完整P/H/四mean给F3/G4，用最高系数的1863恒等式合成真首一f4。全部原费用/两根/nil/K/28/尺度保，J0开图及余相容继续，0执行。
+
 - **4255. 已证明：整个𝒟0上V与Xi共同零面的完整ordinary排除。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-joint-moment-and-cross-head-zero-true-mean-ordinary-exclusion.md)：真N2及P0/E0/N0/P2给非循环单位链和一参数恢复，实际weighted mean/EB+EC保所有odd²及有限差，三次K3和八次H8以固定11列Sylvester/adj返回原1。只付(V,Xi)理想，单面条件逆不迁全图；全部δ²厚度保，0数学执行。
 
 - **4254. 已证明：一般311整p0有序位置的普通有理恢复与完整27原源。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-global-ordered-position-rational-recovery-and-full-twenty-seven-original-sources.md)：同实际尺度两det恢复δ，原有序x/y连同Qpair及全部未商费用保；无theta单头的四参数27原行普通双向返回P16/N11/五mean。真实Gram/D/F、W1/W2低polar、两节点高四尾与原尺度全部保，x/y/π可零；不称有限/空，0数学执行。
