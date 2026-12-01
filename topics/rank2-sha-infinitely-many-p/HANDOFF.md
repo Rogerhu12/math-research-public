@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-true-deep-derivative-exact-glued-point-threshold-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-fixed-transverse-unit-two-p-minus-one-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[真深导数迫glued首值unit与精确点槽阈值](results/R1082-the-true-divided-deep-derivative-fixes-the-glued-finite-reading-and-the-exact-pointification-threshold.md)：k_t真global z阶=t-singular阶w，Dτv primitive使299中b=0。真全精度横截B在L_h前eh−m_h槽由显式actual P_h表示，(τ−1)P_h=(p^h/D_h1)Q_h；以后WC精确阶且属Div。保terminal/original经F运输区别，原usual目标仍未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原固定横导数给所有大惰p的2p−1权unit](results/R1082-a-fixed-transverse-derivative-makes-the-original-supersingular-critical-value-of-weight-two-p-minus-one-a-unit.md)：固定[z]K由L(barψ³,2)≠0，真Cartier给bare h_(2p−1)、c^+_(2p−1) unit；实际逐特征矩阵使整个H²_ω^(2p−1)=0。各首商b_C0阶1/(p+1)且weighted总和0。原ω、ω^p及C₂未转移，主门未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
