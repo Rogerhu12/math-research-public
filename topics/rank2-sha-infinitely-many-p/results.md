@@ -237,3 +237,5 @@
 已证明：每大p的指数多最大CM包中，完整原137属一次迹同零等价真实F属于Σim(Lℓ−2γℓ)；用整个有限étale类代数、两32旗及全局唯一常数的η_d，无逐Frob轨重设原点。任一包违反包含式即原E137整个usual Sha[p∞]=0；无限失败仍待。 [完整证明](results/R1082-the-complete-signed-hilbert-class-moments-as-a-spherical-hecke-image-test.md)。
 
 已证明：cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。 [完整证明](results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md)。
+
+已证明：第三真d-Kummer类在q的奇异值是−M₂的归约，保该类可非零；与固定P/Q全局互反给ord(T̄)_odd·|〈P̄,Q̄〉|_odd | (q+1)/4。双独立点的高度计数使相对密度一q有ord(T̄)≪√q logq；没有给该指定点阶的下界。 [完整证明](results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md)。

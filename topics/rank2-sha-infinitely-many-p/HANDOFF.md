@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 03:03:33 UTC，main 69a44e0530435bc82e1ae0958b00533eb11dfc76。
-私库：2026-12-01 03:03:33 UTC，main 79079317d9a9fc695f2a8dff79cbfcdf9fbc1ed8。
+公开：2026-12-01 03:03:35 UTC，main 13d656de91c92ecfbfc8e3943f83178702df7883。
+私库：2026-12-01 03:03:35 UTC，main 79079317d9a9fc695f2a8dff79cbfcdf9fbc1ed8。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -50,3 +50,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 [e137-integral-laplacian-whole-ray](results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md)：cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。
+
+[e137-third-tame-inertia-order-bound](results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md)：第三真d-Kummer类在q的奇异值是−M₂的归约，保该类可非零；与固定P/Q全局互反给ord(T̄)_odd·|〈P̄,Q̄〉|_odd | (q+1)/4。双独立点的高度计数使相对密度一q有ord(T̄)≪√q logq；没有给该指定点阶的下界。
