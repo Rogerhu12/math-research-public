@@ -11,10 +11,10 @@ For the explicit vertical wave of amplitude .02 the 64-mode front has five time 
 ## Wider closed return
 
 For $v$ below a genuine incoming edge $e$, write $D=X_{\rm incoming}-X_{\rm exterior}$ on the received band. Evaluate
-[
+$$
   6D(e+a\tanh((e-v)/a))-8D(e+2a\tanh((e-v)/a))+3D(e+3a\tanh((e-v)/a)),
   \qquad a=(1-e)/3.
-]
+$$
 Multiply by the quintic smooth step from zero at the far latitude to one at $e$. Add the result to the registered exterior. The coefficients give $\sum a_i(-d_i)^k=1$ for $k=0,1,2$. The hyperbolic tangent has zero second derivative at the splice. All six spatial jets come from one position. The exterior splice has zero displacement through order two. The two equatorial charts retain their original incoming positions beyond the splice.
 
 With the undeformed 13b outer body as the exterior, the explicit family at edges .85, .91 and .96 and far latitude zero gives full-grid peaks .3662500, .2180432 and .1298797. Their curvature maxima are 3.98545, 4.11175 and 5.62491. The grid has both radial offsets, all six charts, 37 angular nodes and 9 phases. A separate explicit $C^2$ Hermite return of the Cauchy two-jet in signed meridian length gives .112453 and 2.95335 on an outer-region grid, with its far splice at .65. The reference ODE calculation in standard JavaScript reproduces $\beta=-.38830296936$, $G(1)=2.23396703319$ and $K_g(1)=-.60327018155$. The meridian integral in that prototype uses trapezoidal quadrature. The material and curvature evaluations are numerical.
