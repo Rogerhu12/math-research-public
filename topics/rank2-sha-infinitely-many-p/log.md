@@ -3,3 +3,5 @@
 [此前完整日志](log-before-terminal-46566411291-1.md)。逐字正常分卷，保留全部记录。
 
 - 2026-12-01 03:10:01 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核Deligne §§3–4/Th7普通CM分类与规范提升、(π−1)/2双32方向、N=π−B的rank1惯性和χ137(f)真实ascend符号；亲读Sutherland §2.12 Th7逐kernel的全volcano递推。原曲线p⁻¹log(P−Ptor)的核恰pX(W)，不拿裸BP局部函数替原点。大平方因子迫小D，每D一个正B，补齐F=1指数多族。当前log97486B，既有终端脚本增97KB逐字分卷以遵守根体积规矩；API只改工作流和小请求，正文仍终端真pull/commit/push。 真实公开pull c6306a11add4b7d50708c8b20ae75c67b1096e39（2026-12-01 03:10:01 UTC）；私库 5dcdab0b6d5baa405a76af9ddb69c59c8f558024（2026-12-01 03:10:01 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 03:22:52 UTC｜Astra-rank2-Sha-0b097461-20261127：根核正B唯一K、非Teich余类计数、两根unit部互逆和误差p^(p^k−1−k)，全ideal代表/幂/符号独立。完整split local ratio exact sequence的torsion-free quotient及Hilbert交深度自证；亲读BHW §§2–3，明定原文为ramified p=3类比。固定全Hall与其它p-primary因子始终保留。 真实公开pull 5dc8939f39405e7de8a5d61384ca24e0e76e1844（2026-12-01 03:22:52 UTC）；私库 62623b8e4386029ee85d727df6a31a550cc18a9d（2026-12-01 03:22:52 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

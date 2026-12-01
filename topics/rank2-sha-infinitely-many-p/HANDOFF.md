@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 03:10:01 UTC，main c6306a11add4b7d50708c8b20ae75c67b1096e39。
-私库：2026-12-01 03:10:01 UTC，main 5dcdab0b6d5baa405a76af9ddb69c59c8f558024。
+公开：2026-12-01 03:22:52 UTC，main 5dc8939f39405e7de8a5d61384ca24e0e76e1844。
+私库：2026-12-01 03:22:52 UTC，main 62623b8e4386029ee85d727df6a31a550cc18a9d。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -47,10 +47,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-e137-integral-laplacian-whole-ray-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-canonical-unramified-logarithmic-label-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[e137-integral-laplacian-whole-ray](results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md)：cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。
-
-[e137-third-tame-inertia-order-bound](results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md)：第三真d-Kummer类在q的奇异值是−M₂的归约，保该类可非零；与固定P/Q全局互反给ord(T̄)_odd·|〈P̄,Q̄〉|_odd | (q+1)/4。双独立点的高度计数使相对密度一q有ord(T̄)≪√q logq；没有给该指定点阶的下界。
-
-[full-frobenius-isogeny-class-original-genus](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)：实际137分点nilpotent Weil符号恢复原属标；整Frob同源类含全部奇导子及两32旗，其完整一次迹等于最大order原迹乘显式Hecke因子。每p、n=p^k有≫p^(n/2)不同F=1包，因子严格1且[p]阶恰n；原完整非零仍待。
+[canonical-unramified-logarithmic-label](results/R1082-a-canonical-arbitrarily-deep-unramified-anticyclotomic-label-on-the-moving-frobenius-packets.md)：每p及k有≫p^(p^k/2)原137属最大CM域，χlog(a)=L(α)/m modZp是真完整类群特征，χlog(pβ)=2L₀(2B)/p^k阶恰p^k。ring-class整扩张给反圆分塔前e≥k层处处未分歧及指定非零d_K；未给椭圆首迹非零。
