@@ -82,6 +82,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 真14全像外球](computations/request-r938-whole-enclosing-ball-and-width-of-the-fourteen-update-cubic-helix-20261201.json)：直接接真14官档；复用384已移除区支持，只把96700待叶分组向外包为整材矩形；原F0每条整纬的精确sin/cos最大值给初像支撑，整数正链包全部方向。4真标方差下、终像外球上及球宽面积差消全部刚体；9端矩阵连同全部旧XYZ/局部场改变真实实体，τ=.097与严格材幅保留，整像下仍可未定。
 
+- [H85 真根收缩与全球应力](results/R935-contraction-of-the-known-meridian-ground-and-high-precision-response-residuals.md)：直接读取H80第二11个已证解析逆常数，B_b^-1·1的等标量根作严格interval Newton；780-bit dyadic Green余量验新的低阶场，每stage分b/rhs/势尾/名义/总误差。最终Darboux积分用材料球三个ambient偏导和物理切对偶，整式无S逆；原构造下阶场的合法极除仍保，不重校22逆。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
