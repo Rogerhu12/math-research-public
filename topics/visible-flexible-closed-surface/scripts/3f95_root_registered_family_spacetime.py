@@ -27,14 +27,21 @@ def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def install(R, reference, parent, factory, inputs, physical):
-    triangle = module('3f95_root_material_triangle_witness')
+def install(R, reference, parent, factory, inputs, physical, witness_kind='triangle'):
+    names = {'triangle': '3f95_root_material_triangle_witness',
+             'opposite-chord': '3f95_root_material_opposite_chord_witness'}
+    if witness_kind not in names:
+        raise ValueError('unregistered material witness')
+    material = module(names[witness_kind])
     identity = dict(parent_kind='complete-registered-world-family-Cartesian-time',
         parent_archive=digest(parent), metric_archive=digest(reference),
         metric=physical.original.metric_id, parent_physical=physical.physical,
         parent_factory=digest(factory),
         parent_inputs=json.dumps([digest(path) for path in inputs], separators=(',', ':')),
         parent_identity=json.dumps(physical.identity, sort_keys=True, separators=(',', ':')))
+    if witness_kind != 'triangle':
+        identity.update(material_witness_kind=witness_kind,
+                        material_witness_source=digest(material.__file__))
 
     class Space(R.Space):
         def __init__(self, reference_arg, parent_arg, spans, modes, degree):
@@ -50,14 +57,23 @@ def install(R, reference, parent, factory, inputs, physical):
             self.weights = np.r_[np.full(6, 49/300), np.full(6, 1/300)]
             self.weights /= self.weights.sum()
             self.time_endpoint = R.END
-            self.material_witness = dict(kind='literal-outer-equator-triangle',
-                                         source=digest(triangle.__file__))
+            self.material_witness = dict(kind='literal-outer-equator-'+witness_kind,
+                                         source=digest(material.__file__))
 
         def material_angular_basis(self, u):
             return R.B.angular(u, self.modes)
 
         def optimization_material(self, coefficients, gradient=False):
-            return triangle.witness(self, coefficients, gradient)
+            return material.witness(self, coefficients, gradient)
+
+        def material(self, coefficients):
+            result = super().material(coefficients)
+            if witness_kind != 'triangle':
+                lower, witness = material.witness(self, coefficients)
+                result.update(opposite_chord_lower=lower, opposite_chord_witness=witness)
+                result['material_lower'] = max(result['material_lower'], lower)
+                result['ratio_search'] = result['material_lower']/self.diameter_search
+            return result
 
         def identity(self):
             return dict(identity)
@@ -104,6 +120,7 @@ def main():
         parser.add_argument('--'+name, required=True, type=Path)
     parser.add_argument('--family-inputs', required=True, nargs='+', type=Path)
     parser.add_argument('--coorientation', action='store_true')
+    parser.add_argument('--material-witness', choices=('triangle','opposite-chord'), default='triangle')
     parser.add_argument('--physical-fixture', action='store_true')
     args, rest = parser.parse_known_args()
     if args.reference.resolve() not in [p.resolve() for p in args.family_inputs] or args.parent.resolve() not in [p.resolve() for p in args.family_inputs]:
@@ -113,7 +130,8 @@ def main():
     physical = factory.load_family(*args.family_inputs)
     C = module('3f95_root_complete_spacetime_curvature_contacts')
     R = C.R
-    identity = install(R, args.reference, args.parent, args.family_factory, args.family_inputs, physical)
+    identity = install(R, args.reference, args.parent, args.family_factory, args.family_inputs, physical,
+                       witness_kind=args.material_witness)
     normal = module('3f95_root_complete_spacetime_banded_normal')
     sliced = module('3f95_root_complete_spacetime_time_sliced_grid')
     R.B.Grid = sliced.Grid
