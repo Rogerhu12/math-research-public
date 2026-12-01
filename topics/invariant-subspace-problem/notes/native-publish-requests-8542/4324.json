@@ -1,0 +1,30 @@
+{
+  "number": 4324,
+  "message": "ISP prove actual first-translation-zero rest factorization and full thick three-parameter 96/24 bounds",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4324strict整(a1,k2,k3)普通共同单位，D(p)闭a1=0三参数规范96、再k3=0为24；厚a1^N/k3^M保24NM。全图j/十一H与p24/72、单N九父模rho+b均保；新FIRST按原唯一在跑，原33接口未完续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4322严格sum2",
+      "**4324严格sum2整个原图j真逆且(a1,k2,k3)普通共同单位；D(p)的a1零层相容仍开。** [新三真实rest因子与三参数96/24](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-zero-first-translation-three-rest-roots-and-three-parameter-96-24-bounds.md)从原首query及三点Vandermonde给F=h4−b1k=(−2k3X−k2+(2g2−b1)k3)gR，K逆使系数primitive，原1∈I+(a1,k2,k3)。D(p)下(a1)=(Li)；a1零的三保留参数为marked/b1/theta，五个有理避点仅给有序三根首一4×3×2，再真权二/首jet二，规范96/固定τ288。k3零时k2真逆使三根6，规范24/固定τ72，保w=2/−6及另一帧。真ΣωΘ=1恢复全部幅度/三ρ，不反Θ差；全原28与尺度仍同点。厚a1^N给96N、再k3^M给24NM，未约化也不计自由尺度；marked0反而要求a1,p,Li真逆。[全图j/十一H](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-translation-polar-unit-hyperbolic-splitting-and-all-eleven-H.md)先加全原来源再用双曲式恢复五平移与五尾；[全D(p)四参数24/72](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-invertible-rest-four-parameters-five-jets-global-24-72.md)恢复z/χ不反k3，全部实际查询/Gram/两primitive都保。"
+    ]
+  ],
+  "indexEntry": "- **4324. 已证明：严格全图(a1,k2,k3)普通共同单位及a1零三参数规范96/24界。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-zero-first-translation-three-rest-roots-and-three-parameter-96-24-bounds.md)三真实rest的完整因子式、原权/首jet二次及全部查询尺度恢复，保k3端点与a1^N,k3^M双过滤24NM；不宣三参数有限或余图为空。",
+  "logLines": [
+    "4324新5078612e…/9195B/85/SHA6936b4d8…全文核过。全首query的真实f1=0给三rest在F=h4−b1k，原三差短除及K反对角关系得F=(−2k3X−k2+(2g2−b1)k3)gR；e4 K−1系数Bezout使整(a1,k2,k3)共同单位，不附p0。",
+    "D(p)由全j逆给(a1)=(Li)。保marked/b1/theta三参数，五个有理避点由primitive系数覆盖各Artin因子；首一四次保无穷/重数，原有序三根4×3×2×权二×首jet二给96。k3零原k2逆使真首一三次，六有序×二×二给24；不拿第四根作i。",
+    "实际ΣωΘ=1付S_theta逆并恢复所有ω/c/三ρ，Θ差可零；原P3..P6、四RNC/方向三子式、节点和pz+2k3³χ回所有列/χ。28原余行连尺度与Li仍须同点，不删前五H比较；两帧原支持、四self与全scale正向反向保存。",
+    "单a1^N过滤给96N/288N，再k3^M双过滤给24NM/72NM，每层只是闭商模商。a1=k3零付marked真逆后保两非零端点及全部M厚CRT；marked0使a1,p,Li各真逆。无额外数学执行/注册，未宣全图空或三参数有限。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-zero-first-translation-three-rest-roots-and-three-parameter-96-24-bounds.md",
+      "blob": "5078612ea28910e1a7863552ab42395bbdeb2c60",
+      "sha256": "6936b4d896896e0211dedf0b30f876f43f78a2c2dddafb4b276cc2676bdf7ff2"
+    }
+  ]
+}
