@@ -291,3 +291,9 @@
 - 两人从固定Kinv/C独推完整5×4表、全部E/A/B/C行运算、D/V与s±1准确倍率、B→p/A→q全乘积、7步Euc及±1/∞det2/3/6。N b=r9/Xi/ET/ER/ΔC/Δm/Ω/adj普通身份和原一般四权scope核合；齐次九次/Z_(7) primitive Gauss含∞，不把有限s gcd冒整线证书，不把检验线加到物理环。
 - 同一ideal的Frac唯一解、高度1各minor逆/UFD交集自足证ker=im，9/10/1秩和shift10/9最小分解、local depth/associated恰ht2、完整h-vector1..9及45和Hilbert四系数全手核；root/lit亲读Eisenbud Geometry of Syzygies2005 Thm3.2印刷33及35–36证明。仅必要位置scheme纯3/CM/45，物理C/权/尺度/P/其余mean不继承。
 - 4165首次push非快进后立即pull--rebase，01:03:55.968873读12c4e20b3a541d6e76f9fa3b816b5c1cd02b883b，两README仍无差异；attempt2于01:03:58.413946实际push659fa69113737d53038cb8e748e128ebcc2a275e，全部两次pull回执保。01:09:10 exec仍无环境/无私库pull，H明确缺口。wholeΨ新24列/全φ重数源仅未完成静态前缀d706审读；unit211未平方p18/七源仅静写，两者均未登记执行。
+
+2026-12-01 09:45 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4167完整纯稿3812a7c1dbefe5ec0ec02cf5e9e2f4459d8894aa，16714B/461换行，SHA25635a654f4f33afe4529f8b46680c3c2de539076bac53cb60eb37551cdad88c34f。root/literature各全文独审并手核，0程序/import/AST/pilot，无新FIRST；四Ui全unit反向范围与一般m单位旧簇分清。
+- 六R/Sym5同时运输K/九D/真实幅度，完整六双帧保中心K e∞；W3=Rf(w)−κ∞nwᵀCnf保r4与trace费用。13×9全715minor以旧Ω/adj返原；detMk真实四Ui乘积和epsprod正项给不删任何未知jet头的完整逆，三新行+norm↔六零列，14↔16与仅strictsum2的30↔32全费用核合。只形成新必要位置商，不宣有限/height5/排空。
+- 完整归档本次H/open后压缩rankH4现状，所有已闭/条件单位/源码与旧失败身份保归档链；尤其4123K0失败全部H/MV/HT/δ/S^δ/17尾冻结，4166必要Jpos纯3/CM/45不冒物理商性质。root定点回c73a§9–10核六R普通cover及ΔC(42)，literature回c73a/533c/2feb相应段核全原接口。
+- 4166实际run46552853769/job142320406164，01:23:03.491191 pull/read841aa38407eebd1ca90f6dd360a3ef0b687f8a5d、两README不变，01:23:10.856664 push3b7d51baa3435e0bc55b0b50597521cc939f2210。01:33:40 exec仍无环境/无私库pull；未用API冒pull。Ψ中间1c0e2007行root/geometry全文静核新增24列/原重数/DAG段，尚缺六低源/inverse/v尾，不登记；unit211整七源仍仅静写。近期文献只命中既刊两项适用性，不计新成果。

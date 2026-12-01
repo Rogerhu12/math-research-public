@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **四邻原零列／标记四次余式与同九元13/14/30行系统** — [R150-appendix-essential-four-unit-four-reduced-points-marked-zero-column-quartic-remainder-thirteen-row-position-model-and-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-zero-column-quartic-remainder-thirteen-row-position-model-and-ordinary-recovery.md)。六R/Sym5同K完整双帧使四次余式的第四行由旧N10普通恢复；三新行及原归一与六整列双向。四次乘法det由四条真实Ui付回，保epsprod及全部ΔC/Δm/Xi，14↔16、仅strictsum2的30↔32；715个九minor全有ordinary来源，未判新位置商有限或空。
+
 - **一般四邻原m单位图／无公共位置因子与次数45纯三维必要簇** — [R150-appendix-essential-four-unit-four-reduced-points-original-position-maximal-minors-no-common-factor-codimension-two-and-degree-forty-five.md](results/R150-appendix-essential-four-unit-four-reduced-points-original-position-maximal-minors-no-common-factor-codimension-two-and-degree-forty-five.md)。原10×9全部九minor沿整P¹的完整mod7表/七短除/±1/∞与Gauss证明无公因子，全部普通原费用保；真实支撑像≤3。同原矩阵的自足Hilbert–Burch分解给必要scheme纯三维CM/degree45及完整Hilbert多项式，不将其性质迁到物理商。
 
 - **unit211整ΦR0／三原N行唯一恢复标记B/S与联合144常数核心** — [R150-appendix-unit211-marked-cubic-entire-zero-three-original-N-diagonal-rows-recover-marked-B-S-by-old-unit-linear-head.md](results/R150-appendix-unit211-marked-cubic-entire-zero-three-original-N-diagonal-rows-recover-marked-B-S-by-old-unit-linear-head.md)。真实regular trace回旧Σ付线性头，三条零对角N给M/B/S普通方向恢复，真B节点给ϑ；完整六行与HB双向保。实际交换源给1/b首一二次，接整q36×Φ后必要常数核≤144，保全部nil/两R/尺度范围，不宣物理总长或空。
