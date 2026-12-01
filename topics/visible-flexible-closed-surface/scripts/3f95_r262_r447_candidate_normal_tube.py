@@ -40,7 +40,12 @@ def cardinal(degree,k,t):
 class PeriodicSpace:
     def __init__(self,controls):
         self.degree=len(controls)-1;self.n=controls.shape[1]
-        self.exact=np.vectorize(lambda x:Q(float(x)),otypes=[object])(controls)
+        if controls.dtype==object:
+            if any(not isinstance(v,Q) for v in controls.flat):
+                raise ValueError('expected exact rational Cartesian controls')
+            self.exact=controls
+        else:
+            self.exact=np.vectorize(lambda x:Q(float(x)),otypes=[object])(controls)
         self.ks=np.arange(1,(controls.shape[2]+1)//2,dtype=int)
 
     @lru_cache(maxsize=16)
@@ -180,7 +185,7 @@ class Shape:
         return six,sign
 
 
-def actual(six,sign):
+def actual(six,sign,radius=TUBE):
     p,v,u,a,m,l=six
     # Relative to the increasing global chart x the outward orientation
     # is -X_x cross X_u; sign=d(global x)/d(local v).
@@ -190,7 +195,7 @@ def actual(six,sign):
     area=area2.sqrt();normal=[x/area for x in cross]
     e,f,g=SQ(v),S.dot(v,u),SQ(u)
     le,lf,lg=[S.dot(x,normal) for x in (a,m,l)]
-    rr=rat(TUBE);gates=[]
+    rr=rat(radius);gates=[]
     for k in [-1,1]:
         ee=e+k*rr*le;ff=f+k*rr*lf;gg=g+k*rr*lg
         gates.extend((ee,gg,ee*gg-ff.square()))
@@ -211,7 +216,7 @@ def actual(six,sign):
     return score,[cur,support.l,off.h,rho.l]
 
 
-def point_check(shape,worst,rad,n,nt):
+def point_check(shape,worst,rad,n,nt,radius=TUBE):
     _,j,half,i,idx,it,_=worst
     v=Q(2*i+1,2*rad)
     at=Q(2*it+1,2*nt)
@@ -233,12 +238,14 @@ def point_check(shape,worst,rad,n,nt):
         bound=max(bound,float(ray.l),-float(ray.h))
     return dict(chart_piece=j,rational_v=str(v),angle_in_pi=str(half+Q(2*idx+1,2*n)),
                 time_fraction=str(at),absolute_curvature_lower=bound,
-                excludes_requested_radius=Q(bound)*TUBE>1)
+                excludes_requested_radius=Q(bound)*radius>1)
 
 
-def cover(factory,exterior,reference,candidate,rad0,n0,t0,arc,levels):
+def cover(factory,exterior,reference,candidate,rad0,n0,t0,arc,levels,*,selected=None,radius=TUBE):
     if rad0%1000 or n0<64 or min(t0,arc,levels)<=0:raise ValueError('invalid base partition')
-    frozen=D.load_field(factory,exterior,reference,candidate)
+    radius=Q(radius)
+    if radius<=0:raise ValueError('expected a positive tube radius')
+    frozen=selected if selected is not None else D.load_field(factory,exterior,reference,candidate)
     shape=Shape(exterior,arc,frozen.controls)
     if frozen.rate!=1:raise ValueError('native phase rotation differs')
     # Keys retain every true angle and time fraction, each radial unit is
@@ -253,7 +260,7 @@ def cover(factory,exterior,reference,candidate,rad0,n0,t0,arc,levels):
             coeff=sum(v*a for v,a in zip(row,shape.correct.exact) if v)
             bounds.append(D.rank.tight_supremum(coeff,0,max(256,8*len(shape.correct.ks)),M))
     c0=max(bounds)
-    if c0>=Q(367,1000):raise ArithmeticError('unpaid endpoint projection homotopy')
+    if c0>=Q('.37999085865'):raise ArithmeticError('unpaid native core and axis homotopy')
     mass=Q();stats=[];cells=0
     for lev in range(levels):
         n=n0*2**lev;rad=rad0*2**lev;nt=t0*2**lev
@@ -268,7 +275,7 @@ def cover(factory,exterior,reference,candidate,rad0,n0,t0,arc,levels):
                     inds=ids[z:z+8]
                     sub=[(Q(i,rad),Q(i+1,rad)) for i in inds]
                     six,sg=shape.evaluate(j,sub,hf,n,it,nt)
-                    score,parts=actual(six,sg)
+                    score,parts=actual(six,sg,radius)
                     for k,i in enumerate(inds):
                         indices=np.arange(n) if rows[i] is None else np.asarray(rows[i],dtype=int)
                         bad=indices[score[k,indices]<=0];ok=len(indices)-len(bad)
@@ -284,11 +291,11 @@ def cover(factory,exterior,reference,candidate,rad0,n0,t0,arc,levels):
         if mass+Q(miss,rad*n*nt)!=16:raise ArithmeticError('all-six-chart 3D partition mismatch')
         row=dict(level=lev,radial=rad,angle_half=n,temporal=nt,paid_new=paid,unresolved=miss,
                  paid_mass=str(mass),worst=worst)
-        if worst is not None:row['actual_point']=point_check(shape,worst,rad,n,nt)
+        if worst is not None:row['actual_point']=point_check(shape,worst,rad,n,nt,radius)
         stats.append(row);print(json.dumps(row,allow_nan=False),flush=True)
         work=nextwork
         if not work or row.get('actual_point',{}).get('excludes_requested_radius'):break
-    return dict(all_six_charts=not work,complete_time=not work,curvature_radius=str(TUBE),axis=str(AXIS),
+    return dict(all_six_charts=not work,complete_time=not work,curvature_radius=str(radius),axis=str(AXIS),
         field=frozen.original.definition['full_c_sha256'],physical=frozen.physical,metric=frozen.original.metric_id,
         archive=D.rank.file_sha(candidate),source=D.rank.file_sha(__file__),native=D.BASE,
         tests=cells,paid_mass=str(mass),whole_degree_displacement=D.rank.decimal(c0,True),history=stats)
