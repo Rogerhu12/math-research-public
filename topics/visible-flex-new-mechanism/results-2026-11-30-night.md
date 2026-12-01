@@ -464,3 +464,5 @@
 - R938 [真14端点全像外球与宽分布](computations/request-r938-whole-enclosing-ball-and-width-of-the-fourteen-update-cubic-helix-20261201.json)：完整物理端点可自由变，外球/材料/厚度各自真读。
 
 - R935 [原根Newton与无最终极除的两真第五功](results/R935-contraction-of-the-known-meridian-ground-and-high-precision-response-residuals.md)：已证逆常数直接用，新的高精余量和全球应力实际计算。
+
+- R938 [全域驻定的弥散应力](results/R938-a-spatially-diffuse-stress-is-necessary-for-stationarity-of-the-full-marked-gram-error.md)：可数活跃材料集给严格整域下降；有限网极值不能替代假设。

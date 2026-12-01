@@ -84,6 +84,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H85 真根收缩与全球应力](results/R935-contraction-of-the-known-meridian-ground-and-high-precision-response-residuals.md)：直接读取H80第二11个已证解析逆常数，B_b^-1·1的等标量根作严格interval Newton；780-bit dyadic Green余量验新的低阶场，每stage分b/rhs/势尾/名义/总误差。最终Darboux积分用材料球三个ambient偏导和物理切对偶，整式无S逆；原构造下阶场的合法极除仍保，不重校22逆。
 
+- [R938 全域活跃应力](results/R938-a-spatially-diffuse-stress-is-necessary-for-stationarity-of-the-full-marked-gram-error.md)：全时sup的所有有号单位切向若无一个同时下降的光滑保标场，C(K)分离给正概率平衡应力；逐时条件材料边缘无原子。故各可动相真极大点至多可数时有任意小整域下降；冻结整时刻须与活跃集分离。实两网没有证明这个极集假设，数值修正仍在同g实际位置上读。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
