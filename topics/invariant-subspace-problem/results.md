@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **四约化单位点与孤立零点／非零十次支撑位置子式** — [R150-appendix-essential-four-unit-four-reduced-points-original-H-four-means-nonzero-degree-ten-support-minor.md](results/R150-appendix-essential-four-unit-four-reduced-points-original-H-four-means-nonzero-degree-ten-support-minor.md)。固定原K、原11×10的同一十行子式手算值6模7，故非恒零；全原普通伴随返回含定义误差，实际支撑像维≤4，未宣有限或空。
+
 - **unit211整marked三次零面／真实rest乘法与首一36位置比值** — [R150-appendix-unit211-marked-cubic-entire-zero-original-rest-multiplication-regular-trace-and-monic-thirty-six-position-ratio.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-rest-multiplication-regular-trace-and-monic-thirty-six-position-ratio.md)。完整原P、真实双点+C乘法交换及regular trace退化给整个相位范数的普通返回；h/Z满足固定首一36式，保原幂零与尺度，不宣整图空性。
 
 - **311等基边另一奇因子／等simple权的全原有限核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-zero-simple-weight-difference-exact-D-recovery-and-finite-twenty-eight-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-zero-simple-weight-difference-exact-D-recovery-and-finite-twenty-eight-core.md)。真实P2精确恢复D、完整N2与两原二次给非零≤14次m必要式及全部伴随原来源；纯核≤28、κ/δ初始≤56，保幂零与准确支持范围，未排空。
