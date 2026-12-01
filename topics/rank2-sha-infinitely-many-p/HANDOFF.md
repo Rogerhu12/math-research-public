@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，12:58重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。13:09发表前全账户已知至少73未完jobs（两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，13:11重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。13:09发表前全账户已知至少73未完jobs（两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -30,13 +30,7 @@
 
 K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导后2(1+c)。原γ父挠，参考E7父真非挠；完整usual检测桥已付，任何原log/p首矩有限深非零即足够。SS研究p≡7 mod8且χ−7=+、χ137=−，后续ordinary ray单列。
 
-普通谱与全137/两32、两p-Cartier、Gaussian Cκ的双向固定p成本已付；split/inert原完整角weighted neighbor均保，未声称Cκ单位或单位部收敛。所有常数、局部向量和原始相位见[完整普通谱档](HANDOFF-before-api-actual-137-shear-elliptic-components-20261201.md)，指定原评值非零仍欠。
-
-旧inert/H′四次角、全2/7/137/∞局部测试、单固定l嵌入及level32四分之一整核均已付，但原Π周期/指定identity仍欠；[完整此前证明链](HANDOFF-before-api-true-two-neighbor-whittaker-scale-20261201.md)逐字保全部条件与档链，不重做。
-
-旧d5/685固定genus及quarter导4d真非挠、共同Cκ费用保完整记录；原split四次Katz B0Kq=K0UqAq²，Uq真5/q（旧15/2q已改），BDP/HT两标框抵消使vK0−vB0=0，bad迫Aq∈X²。KS原modp(1,p)槽可任意深整换(2,1)，仍未付全角收缩。含137全轴的136²剪切表无权二矩unit，但原χ(tt′)槽仍欠；逐shear真γ只乘原槽单位、ord68成分不消。外标四Gaussian规范曲线仅e2可rank≥2。[完整公式、条件与档链](HANDOFF-before-api-original137-infinitely-many-prime-order-angles-20261201.md)。
-
-双惰q的native FS在两±1线上检测whole usual，bad⇒完整κq=0；原log/p首矩非零足够。E1 relaxed β/E7负点联合PT给W′unit，完整二阶=unit·WγW′。双star raw trace的K=A−B/Gauss=A+B−const，全行列迹0给原二阶仅差负号，保136/双32/Hall。HT两genus参考c_p=0已付；bad只迫两个unit陪集同余，Wγ仍欠。diagonal多损N=q+1且可恰损a；导28固定中心非零、GU+全标传输不能代原评值。真Weil/Whittaker匹配、Cartan cη=m/((1−ε)(1−ε⁻¹))及newvector digit均已付；两sphere/两Cartan单幅度估值2/φ，137/∞相位保留。[全部原式与条件](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)。
+原完整136属、双32/Hall、native双惰FS与通常Selmer检测均保；bad迫原κq/首矩Wγ零，sameq参考W′unit，而全二阶=unit·WγW′。普通谱、两p-Cartier、两星/Cartan cη及原Gaussian Cκ双向费用均已付，指定原槽非零仍欠。真Uq=5/q、BDP/HT两标frame费用0、KS任意深换权保全标；diagonal可恰多损a。136²shear无权二矩unit却未付χ(tt′)槽；每shear仅乘原γ单位。旧inert四次、导28中心和GU传输未识别原Π。所有原式、局部条件和旧档链逐字保[完整Hall/几何档](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)。
 
 ordinary ray p全split KI、χ137=−、q双惰及pa∥q+1，whole usual检测、sameq W′unit、log/p整性及四普通方向均已付；原二阶仍单位×WγW′。两个Gaussian参考经整MC/JLK全等变Robert determinant给所有a的X·unit，relative核whole usual零；weight2真Cartan各η非挠。a1参考cyclo=(W−(W*/p)N)unit，原137乘Jq aug0，缺原Wγ的比较/非零。全部矩阵、Cκ费用和原式保[完整普通及Gaussian档](HANDOFF-before-api-original137-exact-opposite-local-selmer-20261201.md)。
 
@@ -44,7 +38,7 @@ Gaussian三tuple原E137及三aux whole usual/中心非零已付；固定F35 anal
 
 固定q0/η0后换split研究p，原Teich A1=barψχ137τ分量analytic rank1、整个Q/I Sha有限。实际原GKS在(2,2,2)的cc log非零：Heegner双局部log、reversed Selmer零、原ψ137 MC在W=p控制均已付；W=0的原strict类和整深度仍缺。饱和B_p整模模p=E137[p]，p外Kummer全同、p两轴互反，得dim Sha(B_p)[𝔓]=d−2e；也是真O2p环域固定E137的τ分量。其消失足令原Sha[p∞]=0，尚未证。[完整三篇及档链](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)。
 
-原K−7环类域同正比例q/p还有真整格结果：全136/32/Hall迹S非挠，r=vX(S)<(p−1)/2；q一层quasi-canonical与Gauss高度排半阶。首存二项D_(r+1)S唯一下降非零正usual类，r偶；两固定±点在同q读满有限面，真transverse cocycle经PT迫strict q。第一阶r=0及其Sha像未付，不能以长轨道替代。详本轮证明及完整原Hall档链。
+原K−7大素因子q圈全迹S非挠，真实r=vX(S)<e/2且r偶；首存二项给非零正usual类strict q。真实范数核A的全Hall系统给O秩一、whole usual ShaA=J⊕J且length J≤r；p杀辅助Sha，原Sha(E/Lq)有X^(r+1)Θ=0、NΘ=pΘ。原qt混合full traces至少e−r条非挠；二阶真lift、q惯性交换子与整p处Kummer下降排至多1条奇阶，bad时给各独立旧类的正usual类。迭代的精确低阶计数及Selmer基见本轮正文，所有新素均保旧local条件；d=2与r=0仍未证。[完整原Hall/局部档链](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)。
 
 ## E219：较小原扭曲地方
 
@@ -61,3 +55,5 @@ E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图11
 ## 本轮已核并逐条发表
 
 [original-mixed-second-positive-usual-class](results/R1082-a-second-original-positive-selmer-class-from-the-mixed-hall-points.md)：bad原Sha时真负二阶lift与q惯性交换子选t；p处整下降使两slope插值有效，PT迫至多1条奇阶。至少p−2−r条正usual类strict q,t，各独立旧y_q；某混合阶≤r，尚非r=0或全互独立。 正文34c3f5b011c1682c3fcaa8dafdd698070045b42d；执行端不可用期间依根8/17以Contents小文本发表。
+
+[original-hall-selmer-basis](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)：完整原Selmer基：d−1个真aux初始段degree p满导Heegner点保持偶r_C≤初r；本原socle类+固定Q点成全正usual基、WC像生Sha[p]，末A_C全Sha零。d≤2未付。 正文57e0e77a45f95abefd78acbcd930d8d538edcae9；执行端不可用期间依根8/17以Contents小文本发表。
