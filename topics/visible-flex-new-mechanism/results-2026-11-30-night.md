@@ -378,3 +378,5 @@
 - R935 H76 [20真能量逆与σ∈[.73,1.4]的严格厚四阶材料族](results/R935-twenty-true-meridian-energy-gaps-and-an-interval-of-thick-cubic-compatible-ellipses.md)：完整实际有向回执及连续区间证明。
 
 - R940C [17场真实保存态及未完材料规则](notes/2026-12-01-r940c-seventeen-position-fields-at-the-255-minute-checkpoint.md)：原档/实际费用和明确未测集合保留。
+
+- R935 H78 [新静态轮廓的开放二维四阶族](results/R935-a-two-parameter-family-of-thick-elliptic-materials-with-fourth-order-threefold-bending.md)：完整证明与四个新输入的实际后继。
