@@ -1,0 +1,40 @@
+{
+  "number": 4174,
+  "message": "isp: recover same-C P16 by positive pseudodivision and two mixed rows (4174)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-marked-infinity-same-C-P16-4174-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4174严格唯一2+2sum2，真P16↔14无辅助C值+2mixed，真实self/block行与全费保；位置有限未证。4173不等311六低源/九一次D/交理想已付。4170等边全Ψ实际成功，完整原回返稿审中；4171七源448列后−6尾冻。"
+    ],
+    [
+      "- **W旧闭支/冻尾保。**",
+      "- **W旧闭支/冻尾保。** a=h0整v0闭；Hcal唯一120.081197s/−14/stdout0全尾冻。真B整R6×C2含∞/重数给位置≤12、FP付S及整尺度返，非全图长度/空性；准确源、全部费用与旧Θ去重保完整H/open/结果索引，不重开。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 无数学运行；4170成功与4171中止均永不重派。本地不可用，连接仓库/runner正常；已纯读原4170全日志，2014块/hash/全部容器与表达式引用均核准。私库02:21:03真pull/readff217ff74b4b8ba8dc7819542e61687fea50e05c，规则/QUEUE准确；每次pull核规则。"
+    ]
+  ],
+  "openReplacements": [
+    [
+      "2. rankH5：",
+      "**4174严格唯一2+2总和二的同C真P16：** [正乘伪除、十四无辅助C值和两个混合行](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)只在a+b=c+dwt=1/2及ΣUi−4m0整面，旧两块/同K/权/幅度/同λ′九c全部保。真实四对偶zi给h1=Σzi、hE=zA+zB−zC−zD；全N定义给h1ᵀC°h1=0和hEᵀC°h1=u°，后者2×2 det=−u°²保e11d22−2u°e12−e12²全费，裸marked∞14行不免费含这两行。Q=Aξ²−Bυ²的q头由实际总和二、旧同块差付完整εq；固定六步q^6 F15=Q L#+R#不反q，q0/nil同样有效。完整P/EP与Cflat−C°=ΔC−Xi给ρ#=q^6𝓔h1+(u°/3)coefD#(P−EP)，R#=−(u°/3)Rem#(P−EP)。六方向显式恢复并保εu/εq幂差后，全P16普通双向等于(R#十系数,tf,tw,t1,tE,rA,rC)；tE=ell#ᵀhE−q^6u°，1−v*HE=ε*−v*tE只在完整原图付款。自由必要呈示须同保原14+self+block+2mixed共18个仿射C行及14真实值，行数不付独立/位置有限/空，不迁一般四权；0数学执行。\n\n2. rankH5："
+    ]
+  ],
+  "indexEntry": "- **严格唯一2+2总和二：同C真P16正乘伪除、十四无辅助C值与两个混合行** — [R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)。六步q^6伪除保全部nil；真实N self/block两行及定义费、六方向旧unit恢复给普通双向，HE原单位证书保；自由18行/14值仅必要，不宣有限/空。",
+  "logLines": [
+    "4174刊同marked∞、同λ′九c的真P16纯压缩：efb247da3c531a103dc7495ded7b409ecec52a21，19608B/637换行/SHA2561d6bca33dfe461d52ee33ecc1ffeb2c732409ae49c7fc78dbb309d009efde35f。root全文旧502+完整增强差、literature全文及新增42–49独审；0程序/import/AST/pilot，不新增FIRST，不改旧冻结尾。",
+    "仅唯一2+2半权/ΣUi−4m整面，Q十次头以原总和二和旧同块差完整付εq，六步q^6 F15=Q L#+R#无头逆且保nil。原P/EP、ΔC−Xi、原u尺度误差给全six-vector和ten-remainder双向；旧unit有限幂差消q^6u，完整P16↔十四无辅助C值+两same-C mixed行。",
+    "新增真实hEᵀC°h1=u°和2×2 det=−u°²，辅助行保e11d22−2u°e12−e12²；六方向对偶反回、tE及HE普通见证无新minor/分支。裸14必要行必须另含self/block两真行；18仿射C行+14值不付独立/维数/空，不迁一般四权。",
+    "4173正确路径出版已02:53:12.878521推10a428db84eeb0d13b5d9d3c3fb276355a8f08a8，run46564405614/job142359629734；02:53:09.368563真实pull/read02f803865c7efa82a9a2861c21a88e619ea8c5b4两README无差异。附纯只读4170元数据：5因子度1/1/1/5/20、原幂4/15/22/1/1，整R66；591539容器/991843表达式/6817叶/61外profile与56paid逆/2实际同态的引用错误0。研究执行0，成功源未重跑；正式原等边排除稿另审。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md",
+      "blob": "efb247da3c531a103dc7495ded7b409ecec52a21",
+      "sha256": "1d6bca33dfe461d52ee33ecc1ffeb2c732409ae49c7fc78dbb309d009efde35f"
+    }
+  ],
+  "archiveResults": "notes/2026-12-01-results-before-marked-infinity-same-C-P16-4174-8542.md"
+}
