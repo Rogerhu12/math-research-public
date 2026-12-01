@@ -25,7 +25,11 @@ def science(source,out):
     script('3f95_short_waist_d2_finite_cooriented_positions',band,out/'child',fit,8)
     actual=fit/'step-8';old=json.loads((fit/'actual-position-records.json').read_text())[-1]
     if old['entity']!=Meshes.TAG or old['bare']!=Meshes.BARE:raise ArithmeticError('different physical prefix')
-    Meshes.emit(band,actual,out/'r448-frames')
+    mesh_error=None
+    try:
+        Meshes.emit(band,actual,out/'r448-frames')
+    except (ArithmeticError,ValueError,AssertionError,TypeError) as exc:
+        mesh_error=exc;print(json.dumps(dict(stage='R448-mesh-check-failed',reason=repr(exc))),flush=True)
     nxt=out/'new-position';nxt.mkdir();(nxt/'step-0').symlink_to(actual,target_is_directory=True)
     script('3f95_short_waist_d2_r448_next_positions',band,actual,nxt)
     hist=json.loads((nxt/'actual-position-records.json').read_text())
@@ -37,6 +41,7 @@ def science(source,out):
         done=Prior.certify(source,out,nxt,hist)
         print(json.dumps(dict(stage='actual-expanded-terminal',accepted=len(hist)-1,complete=done,field=hist[-1]['entity'])),flush=True)
     else:print(json.dumps(dict(stage='actual-expanded-terminal',accepted=0,field=Meshes.TAG)),flush=True)
+    if mesh_error is not None:raise mesh_error
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--source',type=Path);p.add_argument('--science',type=Path)
