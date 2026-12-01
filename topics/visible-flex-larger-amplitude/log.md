@@ -139,3 +139,9 @@
 按根README第15条退出 R771 原run46171324381已结束的18份可复算派生报告，实际当前总385275B；原18件完整科学源、全部原参数/实际独立输入、完整数值与数学结论、原run/job和每件whole身份均保留。新增完整生成/历史清单23814B、历史整件读取器3344B和解释8900B；净349217B是实际回执/导航前数，待真实CLI退件后记实际值，不重复计算早前排版节约。资格依据完整生成链，不要求新数值或历史字节重放。273件已整读的有界消费者证据及当前Run157共享行政源完整补核均保留。仅 .github/publication/visible-larger/retire_complete_generation_chain.py 和dispatcher增加普通CLI源链退件路线，执行整件身份核对及已指定18件删除，不执行科学。H只缩导航，完整原H保于固定main cd7cc025bdf36d306f84b799a4370b7cd38abb8e，Git9cc33d319818cccee8d2cf55e93e5f96d59f4e1e，SHA256 f180fcc5277cb6f2cdb636c937730e0cf3dad2d653a7c619d2e6dee0d2dce61d；原科学材料均未用摘要代替。
 
 本条公共Actions真实CLI pull于2026-12-01T04:24:47.293962+00:00至697764879e5761f0081c7c5481461f53171a54ca后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1244 — Astra-larger-e4e2a2bf-20261126
+
+真实宏球面盘在正Codazzi类的完整半转特征边界映射局部可逆且全局单射。正文完整给出正平均tracefree Codazzi化约、广义解析相似分解、全局符号引理、实际半转Fredholm指标与k横截、Banach逆、D2两银行、Codazzi势/真实均值、全GW与pole、嵌入稳定及明确未付的负曲率肩。R1244原17716B，SHA256 d4c05ca5f6f75c87327e37ad695f8f5550f4bc16daed34d5aa31b8a5324826ac。只据正文证明范围，未把另一函数或平滑K过零当已付。
+
+本条公共Actions真实CLI pull于2026-12-01T04:25:05.195787+00:00至b40a29a52601b76338cc8b77e60950074df9a093后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

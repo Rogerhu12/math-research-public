@@ -55,3 +55,5 @@
 - [R1242](R1242-a-whole-characteristic-trace-is-attainable-on-a-thick-noncircular-mirror-band-of-constant-negative-curvature.md)：实际厚负曲率镜带的一整特征迹可达、turn闭合及受限闭比较。
 
 - [R1243](R1243-an-oblique-spherical-spindle-disk-on-a-thick-nonconvex-closed-comparison.md)：真实非圆球面盘、五材标号宏位移与同一非凸厚闭比较；补面共同g仍待求。
+
+[R1244 — Full periodic characteristic boundary value on the actual macroscopic spindle cap](R1244-a-full-periodic-characteristic-boundary-value-for-the-macroscopic-spindle-cap.md).
