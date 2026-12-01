@@ -1,0 +1,57 @@
+{
+  "number": 4206,
+  "message": "isp: register unique whole chi-zero nine-original univariate S12 first with full source and original return (4206)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-chi-zero-nine-original-S12-FIRST-4206-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-chi-zero-nine-original-S12-FIRST-4206-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4206 χ0全九原S12唯一FIRST已登记待回执：120s/1GiB/外135s，源faae4cdf/输入82f616df；不先导入/AST/pilot。4194/4190/4184/4170全成不播，旧尾冻。私库05:57:34真pull/read0bfe1194ec3d3e0cf0470de74902e5366d81e98c/QUEUE准。终端已恢复，两部分克隆迁/tmp；[37次本地pull及同结论去重](notes/2026-12-01-unit311-Xzero-4205-complete-local-pull-history-and-exact-dedup-8542.json)。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4206 p0/q开χraw0全九原W12/Γ/七值的QQ一元S12 FIRST已登记；首一W12度12/全部重数，完整父回填固定，未报闭。4205整m0/X0真P5/N5六dual闭，ν仅全m0付，旧X0单位不迁。4204 strictsum2两高头/奇头共同付，真实次数(4,3)/(3,1)；4201整JΦ闭/四列左逆保，续原P/H。4195 Fm闭及a/A/q/J/F−m仅p0付。旧必要源/4175闭/4171冻全保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4202 p0/q开图的实际极化零面给保nil纯权核≤20，整面仍开。**",
+      "**4206 p0/q开χraw0全九原S12唯一FIRST已登记，尚无数学回执。** [完整新输入与原返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md)沿4202 canonical f768df；实际W12=16TH³J1²(Aw−2V)由九项原分子与最高比值给degree12/头−73728，W20=4S²M²W12。固定九行W12/Γ/PB/PC/NB/NC/κE2/EB/EC全由同一真实Gram/Frobenius/D构造，T1²及完整N(T1)保。逐行既约ni/di不统一乘S0^6，W12本身留首列；S0^6只验所有分母，S0和实际Dstar分子全部原单位，维≤12使唯一(S0 numDstar)^12目标充分保全根/nil。全九序QQ Euclid不删零/不在gcd1早退，九整除、字面目标及W12回八profile父行全部返回才算成功；非成员/超时不称面闭。源faae4cdf0fde85197615cb0a7b92b4e842c6ea40、输入82f616dfb5bdd07ffec2e6c7e0fa497fc4eb882e，120s/1GiB/外135s，一次、不预运行。实际A2/-6两CRT/BN原N3/完整mean/支持逆和所有物理高源费用保；只此命名面，未宣原p0/311空。4195 Fm闭、4190 A0等全成功/全部准确源保归档，成功不播。"
+    ]
+  ],
+  "indexEntry": "- **311曲率零实际极化零面的全九原一元S12唯一输入及完整ordinary返回** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md)。已证明W12首一12次必要核、逐行分母支持和固定12幂充分性；原Frobenius/D全九源与八父行回填给完整可执行输入，源/参数精确登记。此时仅登记FIRST，未声称成员或原面排空；保全部根/nil及实际物理费用。",
+  "logLines": [
+    "4206登记唯一新输入 ISP-8542-20261201-unit311-pzero-qopen-chi-zero-nine-original-S12-first，全源faae4cdf0fde85197615cb0a7b92b4e842c6ea40，17776B/543/SHAff0b8e764fdfb8a57b2386f47aa2469c1ba2ea7c633665f384ff1537774a6f5b；JSON82f616dfb5bdd07ffec2e6c7e0fa497fc4eb882e，545B/23/SHAc3c66cfdb593eba48111ea6c8c2ef308d2d9c7427747e9659dcbce5311a6c8c0。完整输入证明canonical1312444da0c0f823cd72c5b032e3566bb5ed149a，15802B/438/SHAa2cc40b979ef4ceefb78da3caaab4bd57097a24ec31c00749c4fb8958386052d；只移除根规矩12已取消的强制双人审查措辞，数学字节不变。root全读438/543/23且独推W12/极阶/目标充分性/原字典；geometry有益并行全543/23静读无实现阻断；所有数学执行/import/AST/pilot目前0。",
+    "固定parent proof为4202 f768df（源/JSON有意pin父证明，不循环pin本输入说明）。W12=16TH³J1²(Aw−2V)九项结构分子完整、头−73728；逐行RF标准ni/di，W12.d=1直接在九列中，不乘统一S0^6。实际Dstar=-AP/dP、S0每因子及numDstar都从原源付款；pole表含Dstar在S的一阶零和beta的H正幂，全部di|S0^6。整W12代数维12保根/重数，所以固定S_old^12无试1/加幂/选因子。原程序完整造真实Gram/D/d/F、P/N/mean及所有低/χ检查，数学前不执行。",
+    "固定九序W12/Γ/PB/PC/NB/NC/κE2/EB/EC，普通QQ全9 Euclid即使gcd1或零行也不跳，九原整除及唯一S_old^12字面身份；W12按原Γ和三mean展开回八profile父行再核，所有cofactor分母再验固定S0^6，系数仅RAM/hash不保存。未成员也exit0但phase/flag明确false，不作成功；超时未返全冻、不续换序/域/算法/预算。唯一120s含源全部导入/构造/哈希，1GiB/外135s；实际main注册成功且真实pull/read规则后才首次调用。全物理CRT/支持/原N3和mean差及12项几何和早已写定。",
+    "4205已由Actions终端首推2d176c2068d69f078a900a73c3a483a8ec4cddbf于06:26:10.037770成功，真pull/readedb497635a7eec75987f0fb8e075e72ad970279a于06:26:05.207221无规则差，run46590381510/job142446487497。本地37次完整actual pull全保新小metadata；与同结论冲突后先核main正文blob=d18597051163b6ccac46a8f1b12420d97c91a225，再保本地610fee857538fa721023a836f5e3a4488e725ae8到专用branch，仅skip这个未推重复提交；main2ef15063c59f420777d0f7fdb0b6180ad88536b5 clean，规则仍root7995/topic5fbd，未改别人提交。继续m0 ν开原八even和strictsum2真两图，普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md",
+      "blob": "1312444da0c0f823cd72c5b032e3566bb5ed149a",
+      "sha256": "a2cc40b979ef4ceefb78da3caaab4bd57097a24ec31c00749c4fb8958386052d"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-unit311-pzero-qopen-chi-zero-nine-original-S12-first-8542.py",
+      "blob": "faae4cdf0fde85197615cb0a7b92b4e842c6ea40",
+      "sha256": "ff0b8e764fdfb8a57b2386f47aa2469c1ba2ea7c633665f384ff1537774a6f5b"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-unit311-pzero-qopen-chi-zero-nine-original-S12-first-8542-input.md",
+      "blob": "82f616dfb5bdd07ffec2e6c7e0fa497fc4eb882e",
+      "sha256": "c3c66cfdb593eba48111ea6c8c2ef308d2d9c7427747e9659dcbce5311a6c8c0"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-Xzero-4205-complete-local-pull-history-and-exact-dedup-8542.json",
+      "blob": "7f5b326ddaff1d22b5880dc9a4a30cd3d717d579",
+      "sha256": "e77171c18211db4be2affb5f9e838c5e531b3065237c4a0f557c6a0f669dc488"
+    }
+  ],
+  "firstRun": {
+    "stem": "r150-unit311-pzero-qopen-chi-zero-nine-original-S12-first-8542",
+    "invocation": "ISP-8542-20261201-unit311-pzero-qopen-chi-zero-nine-original-S12-first",
+    "sourceSha256": "ff0b8e764fdfb8a57b2386f47aa2469c1ba2ea7c633665f384ff1537774a6f5b",
+    "inputSha256": "c3c66cfdb593eba48111ea6c8c2ef308d2d9c7427747e9659dcbce5311a6c8c0"
+  }
+}

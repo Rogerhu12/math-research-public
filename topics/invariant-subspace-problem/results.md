@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **311曲率零实际极化零面的全九原一元S12唯一输入及完整ordinary返回** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md)。已证明W12首一12次必要核、逐行分母支持和固定12幂充分性；原Frobenius/D全九源与八父行回填给完整可执行输入，源/参数精确登记。此时仅登记FIRST，未声称成员或原面排空；保全部根/nil及实际物理费用。
+
 - **整个311零首均值nu平方零面由真实第五P/N及六列dual普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-square-zero-true-fifth-P-N-six-column-dual-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-square-zero-true-fifth-P-N-six-column-dual-ordinary-exclusion.md)。完整未取ν商Taylor保T1/δa，旧单位正乘解两simple，原N*全部五误差与真实六列dual返常数1；最终平方提升保全部nil/∞。仅在整个mraw0付ν，不迁旧X0条件单位；整m0及ISP仍开，0数学执行。
 
 - **原唯一2+2总和二的真实P正规式及两高极式头ordinary cover** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-P-central-normal-form-and-two-high-polar-head-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-true-P-central-normal-form-and-two-high-polar-head-ordinary-cover.md)。完整中心P、半权/原尺度/头费用下，q6正乘与实际活动对偶给1∈I+(H3,H4)，保全nil/∞；两真最高系数再付(E1,E3)共同理想。真实次数只能(4,3)/(3,1)，原图仍开，不依已闭JΦ，0数学执行。
