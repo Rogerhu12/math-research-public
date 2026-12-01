@@ -369,3 +369,16 @@ terminal_bvp_cont唯一全文核078e85全部7件、原Chart/historical_grid/read
 根唯一核c0eba增段，已发布3c40及待发e105前文逐字保留。对于s>0，镜像比较迫最小点x反D号，y=−signD x>0满足4cy³+2by=|D|s，所以y²>max(0,−b/(2c))；在此左侧从0严格递增，Pxx>0且最小点唯一。c仿射在两端正即全段coercive，b0≥0或b0²<4a0c0等价所需左端m(0)>0；b0<0时m0=a0−b0²/(4c0)。
 
 m(s)仍是仿射族下包络而凹，s0端P0=0、Px0=Ds0非0⇒m(s0)<0，唯一内零；根特查正确secant为m′≤−m(0)/s*而非−a0/s*，故Jac=m′Pxx<0。只放宽原充分条件，不宣实际新coefficient已经满足，不增加任何旧七work或谱计算。
+
+
+## 2026-12-01 — H109指定3/13真双核且reach≥.298、D=2的解析闭球面
+
+<!-- reviewed-publication-key: r935-a-strictly-thick-analytic-sphere-with-prescribed-third-and-thirteenth-modes -->
+
+根唯一全文核21784原证明、36465相关导数增强，并亲读H76原job142553807086的SIGNED_ENERGY_GAP13在±1/12负数1/1，核中央even p=1；亲读原79470fcb true-elliptic桥，从已证binary圆reach .3经|delta|<1e−10、||J−I||≤21|delta|/||D²F||≤320|delta|转真正b*圆>.299、D2。最终47a3仅加这条明确原输入引用，未重算旧科学。
+
+Liouville z=tanhx/f=sechx y使原能量等于H_m=−d²+m²−(m²−1)V″/V；偶高帽等价Neumann半线、真正则极点对应衰减支。V=Rb exp(−A[sech²4(x−T)+sech²4(x+T)])在z两极解析正且≤1，两极恰D2。孤井m13试sech³4x在A=1/16 Rayleigh≤−17/7，底谱关于A凹、真零简单横截，Q3正组合保证局域三模不共零。
+
+根逐项展开U三因子，原logR导≤3s²、Uc≤16s²和井指数尾给三各support误差≤256e^(−T/4)；cos/sin分区导平方≤16π²/T²。IMS排多负方向，真实有限负谱空间的统一L²尾tT、Qt断片恒等式和MtT+epsilon<delta给反向秩，故四face在充分大有限T有严格原符号。二维Miranda匹配同b,A；不借odd近简并，不假定拟选box已真零。
+
+极图两Hess精确为−(V−V″)/M³与−1/(VM)，M=zV−V′；原<100/23门完整过。加强分F≤1/2、1/2..2/3、≥2/3利用一二导相关界，各有理帽率严格<10/3，实际cap可取.3；中央C²和远对真位置/法向一致逼近保任r0<.299。根明确校正材料参数全C¹并不趋旧，厚度仅用实际位置与法向及三类完整对。L=P^-1/2给r0/2·lambda_min(P)/lambda_max(P)比界，不能转授未验loaded端。此为新的严格静态存在与厚度，非宏观等距族；无新科学算费。

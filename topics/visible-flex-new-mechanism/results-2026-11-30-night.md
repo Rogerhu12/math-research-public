@@ -526,3 +526,5 @@
 - R940B1 [五个正有理真jet组](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：保材料位置而改两切/三二阶的可逆构造及其范围。
 
 - R935 [混合四次的较宽横截根条件](results/R935-two-genuine-angular-jacobi-modes-and-a-degree-five-equation-for-a-mixed-cubic-compatible-velocity.md)：取消整段正b假设，仅用原系数。
+
+- R935 H109 [指定3/13真双核的严格厚解析闭面](results/R935-a-thick-closed-analytic-sphere-with-the-prescribed-third-and-thirteenth-infinitesimal-bending-modes.md)：D=2、reach可取.298、完整有限分离证明。
