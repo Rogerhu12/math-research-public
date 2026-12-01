@@ -1,5 +1,7 @@
 # 结论索引
 
+- **六角坏素的原高射线矩及一次真实辅助素消类群**：[R1772](results/R1772-original-ramified-hexagonal-ray-norm-and-one-prime-class-group-detection.md)对六角无立方D的坏惰p，保原C的指数三及多个p位。完整射线范数不除其可能含p的次数，B_D/p真读d=(1−r/3)(p²−1)槽，两χ轴a=d+2及pa模e；整幂等二项积证p∤g_D时实η非p次幂。单辅助素把原χ类群、Kummer W及圆分三扩张逐一分开，以完整范数同余和主理想关系消同一Clχ，再反射回原ad⁰。给定mark最高恰min{s_T,⌊v_pj/3⌋}，好坏失败素合积同整除g_D；坏整数j存在本身不算失败。Sturm窗口p²>4√B仅留真v_pj=4或5，浅支与p|g_D未排。
+
 - **Gaussian原坏p的满导子高槽与精确局部全局标记层**：[R1771](results/R1771-original-ramified-Gaussian-full-ray-moment-and-exact-marked-depth.md)对Gaussian平方自由D所含p，取实际二扭后好参照A_g，使整ρ_D=ρ_g[γ_g]^(−εe/4)且所有线性/射影塔同域；真f_D=p f_g。完整CRT轨给B_D/p的首槽c_(e/2)，原χ高读数在a=e/2+2、a′=e/2+2p。整幂等二项幂保全部尾，p∤a证真非p次幂，Rubin与反射消同一原类群。p∤g_D时指定mark最高恰min{s_T,⌊v_p(j−1728)/2⌋}，good/bad失败素合积仍整除g_D。bad整j非CM存在不直接算失败；真Sturm给p^ν≤4√B，若p²>4√B只余v_p(j−1728)=3，深支与p|g_D保留。
 
 - **原CM广义Hecke块与忘2的精确维数界**：[R1770](results/R1770-original-CM-Hecke-block-and-the-exact-spherical-dimension-at-two.md)回原最高one-p格及真实split-Hecke：CM完整广义块rank=2h+1，在2处只能spherical，因原CM Fr₂²为标量而2-special的特征值比4/1或1/4，p>3不相容。满六两个Weil组件同步计数后，忘2所得两Γ3角色为η⁸M_(p−5)、η¹⁶M_(p−9)，维g和g−1。因此2h+1≤n=2g−1、h≤g−1，排整个R为单一CM DVR。r_M=n,d₊2时真实e′whole内至少g−2个纯负剩余、杀原D后至少g−3；不将环境special包直接当whole，Ny及所有Smith正p补仍保。

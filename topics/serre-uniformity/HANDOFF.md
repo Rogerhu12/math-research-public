@@ -4,21 +4,17 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：b7845320c4c166931e9d488e044e67e41b64e7bb**（2026-12-01 18:03:36 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：62ef75c9dc6ff1af8b660667b1c41e93f839f170**（2026-12-01 18:13:21 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **17:54:08至33f7b3037ec87e4efad8a46f30efbe0273ea27b9**；主46708491021/job142861148656于17:54:06至2cd240a0，备用46708491356/job142861150380于17:54:08，完整实际日志分别读，两README相对92c23cb1均空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1754.md)。13231blobs/112815131B无超限MD；距前次31分44秒，下一实际≤18:54:08，约18:20提前请求。
 
 原生16:40在/dev/shm成功新partial clone后失联，无checkout/pull；17:44只读恢复时该目录也已消失，mkdir再遇executor key变更，后续clone未执行即unavailable。[最新记录](notes/2026-12-01-native-recovery-interruption-1744.md)。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-varying-twist-prime-product.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-ramified-hexagonal-norm.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局真单位与最高整层
 
-R1765四固定CM的完整η经两平滑单位给Cl(L)^χ0，保Kummer(1)反射回射影ad⁰；Raynaud使给定全球F[p]≅A[p]的F在p真好SS，同一mark可升最高层恰s=min_Tate v_p(−v_qj)。s∞仅A或−d扭，非整原Frey仍s1。全层仅(163,181)例外；整j由1766的既有Zywina界补齐，未把旧1426/小导子排除当新发现。
-
-R1766加d2/7/11，真实完整导子π⁵/π/π、全部本原轨而非全部非零点；BK√−2 e₂*=u/2已校。经旧R21，p≡1mod12的七类数一商域可二扭到固定参考，得到同一最高层；变化高类数域仍保。
-
-R1767在固定Gaussian y²=x³−x与hex y²=x³+1用满导子平移S=(i,1−i)/(2,−3)。(σ₂−1)(1+σ₋₁)仅动P，真浅系数36(b²−Nb)x(S)皆单位，整层/同源对p>37惰性全付；包含两参考任意有理二扭，不能换成所有四/六次扭。
+R1765–1767固定九CM及其二扭的真完整导子、原η和指定mark最高Tate层已付；四大域全层仅(163,181)例外，整j由1766既有小导子界补齐。d2真π⁵本原轨及BK e₂*=u/2、Gaussian/hex平移S=(i,1−i)/(2,−3)首系36(b²−Nb)x(S)均保，固定参考不冒全部四/六扭。R21只在所列p≡1mod12七域给全球二扭；非整Frey s1与变化高类数域仍开。完整量词和原句在前态及各全文。
 
 [R1769](results/R1769-varying-quartic-sextic-CM-full-ray-trace-and-product-of-exceptional-primes.md)对规范Gaussian平方自由D、hex无立方D，以真实完整ψ_D导子轨取B_D=Σx(Q)=f²Ω⁻²L_f(ψ̄_D²,2)。平移格角和与3+4cos+cos2正性自证边界值非零；同原Robert η的二阶首槽在p∤6D时检测指定χ。统一固定分母后C′B_D/radD∈O_K，其整基内容g_D非零；所有good惰p>37的实际类群/整层失败者共同整除g_D，包括不同F的整j非CM标记。素积界为R^1.5logR或D₁^4/3D₂^5/3logR，非逐p改进旧Sturm，更非绝对一致界；p|D在本篇保留。
 
@@ -26,7 +22,9 @@ R1767在固定Gaussian y²=x³−x与hex y²=x³+1用满导子平移S=(i,1−i)/
 
 [R1771](results/R1771-original-ramified-Gaussian-full-ray-moment-and-exact-marked-depth.md)对Gaussian平方自由D所含p，取实际二扭后好参照A_g，使整ρ_D=ρ_g[γ_g]^(−εe/4)且所有线性/射影塔同域；真f_D=p f_g。完整CRT轨给B_D/p的首槽c_(e/2)，原χ高读数在a=e/2+2、a′=e/2+2p。整幂等二项幂保全部尾，p∤a证真非p次幂，Rubin与反射消同一原类群。p∤g_D时指定mark最高恰min{s_T,⌊v_p(j−1728)/2⌋}，good/bad失败素合积仍整除g_D。bad整j非CM存在不直接算失败；真Sturm给p^ν≤4√B，若p²>4√B只余v_p(j−1728)=3，深支与p|g_D保留。
 
-待单推R1772hex bad-p ray norm/一次辅助素检测blob4f233514e4bb156dbf6bcc497e746e48dcd496aa；root待读，global具体核§3通过但不替§1–2。1773预留O1真weight2 special整核；下自由号1774。
+[R1772](results/R1772-original-ramified-hexagonal-ray-norm-and-one-prime-class-group-detection.md)对六角无立方D的坏惰p，保原C的指数三及多个p位。完整射线范数不除其可能含p的次数，B_D/p真读d=(1−r/3)(p²−1)槽，两χ轴a=d+2及pa模e；整幂等二项积证p∤g_D时实η非p次幂。单辅助素把原χ类群、Kummer W及圆分三扩张逐一分开，以完整范数同余和主理想关系消同一Clχ，再反射回原ad⁰。给定mark最高恰min{s_T,⌊v_pj/3⌋}，好坏失败素合积同整除g_D；坏整数j存在本身不算失败。Sturm窗口p²>4√B仅留真v_pj=4或5，浅支与p|g_D未排。
+
+1773原weight2精确special整核全文已收待读；1774预留O1真实D†约束，1775预留O2首退Kummer/Honda分歧，均未提前登记。下一自由号1776。
 
 ## O1/O4：真实whole、负超平面和下一位
 
