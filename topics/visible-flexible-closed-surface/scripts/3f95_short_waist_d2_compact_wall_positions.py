@@ -107,8 +107,8 @@ class Grid:
             maxk=max(maxk,np.max((abs(tr)+np.sqrt(np.maximum(0.,tr*tr-4*det)))/2))
             maxd=max(maxd,2*np.max(np.linalg.norm(p,axis=1)));rms+=sum(A**2+2*B**2+D**2);count+=len(A)
         return dict(gram=maxg,K=float(maxk),D=float(maxd),where=where,rms=float(np.sqrt(rms/count)))
-    def step(self,c,peak,weight,regularization):
-        F=self.F;N=F.nb*F.nc;H=np.zeros((N,N));rhs=np.zeros(N)
+    def step(self,c,peak,weight,regularization,probe=None):
+        F=self.F;N=F.nb*F.nc;H=np.zeros((N,N));rhs=np.zeros(N);checks=[0.,0.,0]
         kval=np.array([k for a,k in F.channels]);nz=np.arange(F.nc)
         for j,t,rt,raw,(e,g) in self.rows:
             y=self.field(raw,rt,c);p,v,u,a,b,d=apply_graph(y,j,t);w,wt,*_=window(j,t)
@@ -132,7 +132,16 @@ class Grid:
             ix=(ii[:,None]*F.nc+nz).ravel()
             local=(G0[:,:,None,:]*rt[0,ii][None,None,:,None]+G1[:,:,None,:]*rt[1,ii][None,None,:,None])*ww[:,None,None,None]
             local=local.reshape(-1,len(ix));y0=(ww[:,None]*res).ravel()
-            H[np.ix_(ix,ix)]+=local.T@local;rhs[ix]-=local.T@y0
+            if probe is None:
+                H[np.ix_(ix,ix)]+=local.T@local;rhs[ix]-=local.T@y0
+            else:
+                eps=2e-6;checked=[]
+                for sig in (-1,1):
+                    pos=apply_graph(self.field(raw,rt,c+sig*eps*probe),j,t)
+                    _,u1,u2,acc0,acc1,acc2=pos
+                    checked.append((np.stack([dot(u1,u1)/e-1,np.sqrt(2/(e*g))*dot(u1,u2),dot(u2,u2)/g-1],axis=1),pos))
+                fd=((checked[1][0]-checked[0][0])/(2*eps)*ww[:,None]).ravel();jv=local@probe.ravel()[ix]
+                checks[0]=max(checks[0],float(np.max(abs(fd-jv))))
             # At active large-curvature sites differentiate the physical Rayleigh quotient.
             # This includes the change in the unit normal and in the metric denominator.
             W=np.cross(v,u);area=np.linalg.norm(W,axis=1);normal=W/area[:,None];h=G-f*f/E
@@ -160,14 +169,25 @@ class Grid:
                 jr=kw[:,None,None]*(k0[active,None,:]*rt[0,ii][None,:,None]+k1[active,None,:]*rt[1,ii][None,:,None]+k2[active,None,:]*rt[2,ii][None,:,None])
                 jr=jr.reshape(len(active),len(ix))
                 excess=kw*np.sign(kap[active])*np.maximum(abs(kap[active])-2.585,0.)
-                H[np.ix_(ix,ix)]+=jr.T@jr;rhs[ix]-=jr.T@excess
+                if probe is None:
+                    H[np.ix_(ix,ix)]+=jr.T@jr;rhs[ix]-=jr.T@excess
+                else:
+                    values=[]
+                    for _,pos in checked:
+                        _,u1,u2,acc0,acc1,acc2=pos;norm=np.cross(u1,u2);norm=norm/np.linalg.norm(norm,axis=1)[:,None]
+                        tv=ai[:,None]*u1+bi[:,None]*u2;ta=ai[:,None]**2*acc0+2*(ai*bi)[:,None]*acc1+bi[:,None]**2*acc2
+                        values.append(dot(ta,norm)/dot(tv,tv))
+                    fd=kw*(values[1]-values[0])[active]/(2*eps);jv=jr@probe.ravel()[ix]
+                    checks[1]=max(checks[1],float(np.max(abs(fd-jv))));checks[2]+=len(active)
             # Integrated native-coordinate H2 regularization of the increment.
             # Per-chart material coordinate scale is included in rt.
+            if probe is not None:continue
             for i,jj in enumerate(ii):
                 for kk in ii[:i+1]:
                     vreg=regularization*len(u)*(rt[0,jj]*rt[0,kk]*(1+kval**4)+2*kval**2*rt[1,jj]*rt[1,kk]+rt[2,jj]*rt[2,kk])
                     H[jj*F.nc+nz,kk*F.nc+nz]+=vreg
                     if kk!=jj:H[kk*F.nc+nz,jj*F.nc+nz]+=vreg
+        if probe is not None:return checks
         H.flat[::N+1]+=1e-8*len(self.rows)*len(self.u)
         return cho_solve(cho_factor(H,check_finite=False),rhs,check_finite=False).reshape(c.shape)
 
@@ -205,7 +225,9 @@ def main(o):
     sm=(apply_graph(A.field(y,rt,d*eps),j,t)-apply_graph(A.field(y,rt,-d*eps),j,t))/(2*eps)
     err=float(np.max(abs(s1-sm)));scale=float(np.max(abs(s1)))
     if err>2e-6*(scale+1):raise ArithmeticError('nonlinear graph differential')
-    print(json.dumps(dict(stage='compact-position-start',parent=OLD,shape=list(c.shape),grids=[old,other,ind],bilateral=[err,scale])),flush=True)
+    deriv=A.step(c,old['gram'],30,3e-5,probe=d)
+    if deriv[0]>2e-6 or deriv[1]>2e-6 or deriv[2]<=0:raise ArithmeticError(('physical Jacobian mismatch',deriv))
+    print(json.dumps(dict(stage='compact-position-start',actual_jacobian=deriv,parent=OLD,shape=list(c.shape),grids=[old,other,ind],bilateral=[err,scale])),flush=True)
     o.out.mkdir(parents=True,exist_ok=True)
     hist=[dict(accepted=0,entity=OLD,bare=BARE,delta=json.loads((o.graph/'graph.json').read_text())['position_increment'])]
     for it in range(o.steps):
