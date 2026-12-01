@@ -1,8 +1,8 @@
 name: Held10 successive trusted M40 native and physical guarded steps
 'on':
-  workflow_run:
-    workflows: ['Held10 actual guarded M40 nonlinear native at the returned new U']
-    types: [completed]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-successive-m40.yml']
   workflow_dispatch:
     inputs:
       science_ref:
@@ -27,7 +27,6 @@ permissions:
   contents: read
 jobs:
   iterate:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 46711307286 && github.event.workflow_run.head_sha == '92c61a542f9b49882381e020249572ef11c21512') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 210
     env:
@@ -53,7 +52,8 @@ jobs:
         node-version: '24.22.3'
     - uses: actions/download-artifact@v4
       with:
-        name: held10-next-actual-native40-46711307286-1
+        artifact-ids: '15523004440'
+        merge-multiple: true
         run-id: '46711307286'
         github-token: ${{ github.token }}
         path: ${{ runner.temp }}/first-native
@@ -167,6 +167,10 @@ jobs:
             (out/'upstream-incomplete.json').write_text(json.dumps({'source_run':46711307286,'field':sel['field_sha256'],'source_manifest':sha(native/'manifest.json'),'status':read(status) if status.is_file() else None},indent=2)+'\n')
             print('No paid full original nonlinear native available for this field');raise SystemExit(0)
         assert read(status)['annulus']==sel['field_sha256'] and read(status)['physical_metric']==h['metric']
+        assert read(status)['saved_root']=='73988b1830842498e98ee73eaa1a4e8e59b69325efa2487a83037dae54cd7f83'
+        assert read(status)['original_output']=='3ca8b44f48a198000bb8676dbc140419ce9034c9fec63a14a52c3733ae284310'
+        assert read(status)['actual_native_boundary']=='9937e06b2bad0f64ded534db5975f7dc779fd8f07f679a217bd5f79e8a00cef2'
+        assert read(status)['outer_packet']=='486b2ef31eceef4ed84738c07ab19cba16186c475276c4d682d10ca35dc01634'
         assert read(native/'selection.json')['source_artifact']==15523125229
         previous=bool(os.environ.get('EXPECTED_PREVIOUS_RUN'));assert previous==bool(os.environ.get('EXPECTED_PREVIOUS_ARTIFACT'))
         if previous:
