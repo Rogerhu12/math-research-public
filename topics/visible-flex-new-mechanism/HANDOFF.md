@@ -29,7 +29,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) m2 46596762293/15463080746，原2470737453ns/新700754866016ns；角负真3形2纬，η.271226/严格材.287745/wholeD1.979413、κτ1.06402/球−.254754。非线性±各0形1纬，η.125425/.154094、严格材.207024/.209402；G纯场近机器但E/F未过。m3旧1形2纬及261545299265ns仍独立，直接收完整各态。
 
-[H68三实12](results/R935-actual-three-nonlinear-unit-latitude-continuations-on-their-own-material-spheres.md) 46596502805：m2/m3/new3各12，η.332097/.422736/.165874；严格材比.240720/.201743/.133168，κτ1.0371/1.0591/1.0097、球均失守。new3 g4f0ad941…/d−.42，整G恒等；两圆中体矩有向非零，new3未证像差。三全q/官档/各费见note；m2/new3两真态分别继续自由纬姿。
+[H68实12→H70整纬姿](results/R935-the-complete-latitude-pose-on-two-frozen-material-spheres.md) 46596502805三个12的各q/费/失败见原note；m2与new3分别接八件da7225d。整纬六实率拟合/SE3积分再成全RzRyRx+c，原所有spin三载荷同时自由；G恒等，E/F/κ/双球同Y。六重middle全嵌入已证，任真首速第三矩有向核首次随新形算；全D两手端幅及17时独网另读，未授族资格。
 
 [H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086/400805026386ns，g83d13766…；odd5/7有向通过，真antipode两腿。η.244709/wholeD2.459687/严格材.156717、κτ1.202352/球−.517815；middle厚下界约.0898未达.1，只能未定。任真首速矩有向非零给局部像差；所有全族条件仍开。
 
