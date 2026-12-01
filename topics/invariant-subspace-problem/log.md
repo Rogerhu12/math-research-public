@@ -148,3 +148,9 @@
 - 全部十二偶标签表完整保原P2的N(T1)贡献；Q0,GM,GE,CX,CY,RE,RN七pure在qU商中双向，离商q与q²/原恢复费逐项列出。实际三奇P1/E1/N1线性Theta各源保全，1/Theta常数交理想仅适用该低源模型；两U根和相关旧支持由纯单位付款，未拆根/未反Theta，真实高PN/固定K位置仍另保。
 - 真RE(h=.5)=3Z(2Z−1)、RN(h=.5)=Z(3Z²+29Z−18)/2，(6Z+61)RE/(3Z)−8RN/Z=11。完整h差商只旧D,h−1,KN及半值，普通支付整个2h−1；不先约化。原g0=−16h5(h+1)²(2h−1)²单位后，倒X=1/Z首一3与G的两向XZ−1费用精确，原g3=0及所有h厚度保；初始自由3后实际支持局部化、不反Norm，315/1260仅原所列归一参数。
 - 4234 main798c320aac98ad87eda9a3ee763c1e452f43659a/10:55:41.447197，run46631410036/job142586612736，末真pull/read5d0e015c01c73a3913f7ed2818b04300d9caaa59/10:55:37.300132，根7995ed4/题5fbd905不变，题197761047B。私库10:50:17.519204实际readba3a1455cfd93af66472a6ac61bb6073cdbbf4bc，root/QUEUE准确。4233目标全尾冻结；本地exec仍无法建进程，按根17小API+Actions。771曲线、523weighted mean已根全文核，1411真高P自由4/三生成相容续核，普通ISP未完成。
+
+2026-12-01 19:03 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4236 canonical7b69832277389159954bfac91576accd43bd484a，16008B/771/SHAd0dc0525db99b9b3e7782fcd8e42251d142a0399caea2a33677b28614c13c500。root全文静读手核全部Laplace符号/Qc头、八R差式、四次度、整理想双向与b列/所有原费用，0程序/import/AST/pilot。依赖4231唯一完整实际1及4232两图transport，不重播其成功源。
+- 同一真实H(B)全4unit先给全部6个下两行2minor头unit，Qc仅曲线来源；全R=r+Yh−Qc d，逐列原1给Y+C(A)，degA≤4。保(Y+C,R*)双向、W0k+theta+归一费和原节点/幅度；mean Qm未消费而新增Psi_m，五低PH与高PN按同一点有限差返，不把一条环境行拆成系数零。
+- Ab/Cb/恢复b列独立c1/X，实际Eb仍含c1；原修正F5含Ev费，B5*=barB5−2D*c1/ell_b，Xi_b=−ell_bUbEb，原整列差−Xi_b B/ell_b。未反D*，整D*0/D*²及所有nil保。原K/Sym5、i4K与b K两自项、Gram平方差、N未除2交项、全四mean D/d/F随动、实际共同chi及所有有理叶分母费用完整。
+- 4235 main46dbf124c82d40d723aafd4c41975433313cfc29/10:59:41.047244，run46632006485/job142588713806；8次NFF/锁冲突均立即pull--rebase再推，第9次成功。全部9次实际pull在notes/native-runner-pulls-8542/4235.json；末read69f71d6301438d66e9a6d6fa6ca69a39bcd5e856/10:59:39.178771，根7995ed4/题5fbd905每次均不变，题197832777B。私库10:50实际readba3a1455…/QUEUE准确。523 weighted mean首一2和1411真三P完整呈示已根全核待刊，继续真实余源；4233及其它冻结尾不播，普通ISP未完成。

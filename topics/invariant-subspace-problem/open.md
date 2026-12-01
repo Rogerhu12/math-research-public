@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-seven-pure-monic3-4235-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-curve-query-b-column-4236-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4232严格总和二全四Hankel已普通生成1，全部primitive图唯一恢复最后查询；整原相容仍开。** [完整回返证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-complete-four-Hankel-unit-and-all-primitive-last-query-recovery.md)及[唯一实际回执](notes/2026-12-01-strictsum2-fixedK-full-four-Hankel-FIRST-complete-return-8542.json)。4231 run46623813759/job142560176752，0.615125483s/0/RSS23232、72checks；全部六K/四有限及四∞源先成，固定全四gcd次数15/0/0/0及四行除尽/字面1完整返。有限乘子度14/14/−1/−1，齐次幂29，∞乘子420/420/−1/−1，真实DEN212bits与两图普通1全展开；RAM558363B/hash保，0系数数据落库。完整实际Sym3四子式与逐列差商给八头ordinary1，X+C=ΣσR+QX T，全原xi/Γ/κ及W0k+θ返回；没有单minor/F/范数新逆。整八头零层及任意联合N厚层普通闭，4229十五次保留层被本证覆盖，未把F单独付单位。全primitive胶合正幂29/435、463次有限二项式纯证保nil/∞。原五P已消费，4226–27全33同点余源/五低PH/全45子式/高PN/四mean/双方曲线/支持/Djet²/k3零头仍在同一恢复点联立；不称整图空/总位置有限。成功源不播，续曲线自生二次和剩余真实低查询/高源。
+**4236严格总和二已仅用真曲线恢复最后查询并给整b列的c1一次原来源，全部原相容仍开。** [771行完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-curve-generated-monic-quadratic-quartic-query-and-whole-b-column-linear-source.md)从4231/4232实际两primitive全四Hankel单位，经完整Laplace给下两行全部六个2minor头单位；曲线自生Qc首一2，八真实R的全余式及同一逐列差商给Y+C(A)∈(八R)，deg_A C≤4。完整曲线理想双向为(Y+C,R*)，不把任意四低查询当点，不用原mean造此二次；原mean的Psi_m、五低PH及所有高源均保额外相容。归一b列同一方向B，前四jet不含c1；Cb不含c1而实际Eb=Yb(c1)+Cb仍含c1。原第五修正P给B5*=barB5−2D*c1/ell_b，于是Xi_b=2D*c1−ell_b(barB5+UbCb)=−ell_bUbEb，整Zb*=Zb_tilde−Xi_b B/ell_b，只除旧ell_b，D*/D*²及任意nil全保。两列实际RNC/幅度/节点/K/双自项、N/四mean平方费用、χ同尺度与有理叶正分母全回填；b5不重复计自由消元。4231唯一run46623813759/job142560176752完整0.615125483s/72checks两图1不播；原33/五低PH/高PN/全部支持继续，同点真P8–10有限查询输入已成待刊，不称整图空或总位置有限。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 

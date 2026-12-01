@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二的曲线自生首一二次、四次查询与整b列一次原来源** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-curve-generated-monic-quadratic-quartic-query-and-whole-b-column-linear-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-curve-generated-monic-quadratic-quartic-query-and-whole-b-column-linear-source.md)。全四Hankel原1→六二阶头原1→Qc→八头原1→Y+C，deg_A C≤4；原mean完整保留。相同构造给Xi_b并在整分量替换独立c1/X的b列，仅旧ell_b逆，Djet零层/厚度与全高PN/四mean继续；双方曲线理想和全部原费用双向。
+
 - **整𝒟/ell零面的十二原偶行、七纯参数行与全局倒坐标首一三次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-twelve-even-original-sources-seven-pure-rows-and-global-reciprocal-monic-cubic.md)。四节点矩全q/q²费用，十二实际P/N/E与七pure普通双向；三奇Θ行及忠实自由范围明确。真E2/N2常数11闭整个hhalf，原付款g0后倒Z首一3保全部g3零层，初始全根后支持局部化；未证七pure单位或原面空。
 
 - **整交差平方零且simple交边零面的真E2/N2、非零h覆盖与有限归一核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-original-E2-N2-necessary-h-cover-and-finite-normalized-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-original-E2-N2-necessary-h-cover-and-finite-normalized-core.md)。完整原T1/actual M及qU/qY/RM/e0/n0费用；固定9列adj给Rell≠0/度≤105，G系数理想1与有限Artin幂零纠正给纯hZ≤315、U/Θ归一核心≤1260。先有限后旧支持局部化，不倒未知头、不丢重数；m/κ/germ/高PN仍保且未闭。附4233唯一S81实际超时回执，目标与第二端全尾冻，无成员结论。
