@@ -1,0 +1,55 @@
+name: 3f95 first optimized input with continuous bounds and immutable metric continuation
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-root-r447-early-freeze.yml'
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-root-r447-early-freeze-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 3f95-root-r447-early-freeze
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      VISIBLE_COMPLETE_RECOMPUTE_BASE: '1'
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+      PUBLIC_WRITE_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12.14'
+          cache: ''
+      - name: Freeze actual physical and complete solver sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          git fetch --quiet --depth=1 origin 8fc3d9884324ff873693eaa653ccaa2865097886
+          mkdir -p "$RUNNER_TEMP/science"
+          git archive 8fc3d9884324ff873693eaa653ccaa2865097886 topics/visible-flexible-closed-surface/scripts | tar -x --strip-components=3 -C "$RUNNER_TEMP/science"
+          "$RUNNER_TEMP/numerics/bin/python" -c 'import hashlib,pathlib; p=pathlib.Path("'"$RUNNER_TEMP"'/science/3f95_root_r447_early_freeze_run.py"); assert hashlib.sha256(p.read_bytes()).hexdigest()=="0871b80645f5222e0c0595dec001d42db4220603d3ce8bf56107e4add35400b4", "unexpected frozen discovery and fixed-target runner"'
+          "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__)'
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_r447_early_freeze_run.py" "$RUNNER_TEMP/science/3f95_root_r447_complete_family.py" "$RUNNER_TEMP/science/3f95_root_complete_spacetime_time_sliced_grid.py" "$RUNNER_TEMP/science/3f95_r262_corotating_registered.py" "$RUNNER_TEMP/science/3f95_r262_corotating_spacetime.py"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_r447_candidate_global_observer.py" "$RUNNER_TEMP/science/3f95_r262_frozen_native_angular_oscillation.py"
+          node --check "$RUNNER_TEMP/science/3f95_root_r447_mark_persistence.cjs"
+      - name: Select the first actual optimized complete input and solve its one fixed metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_root_r447_early_freeze_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-r447-early-freeze"
