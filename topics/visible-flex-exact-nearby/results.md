@@ -520,3 +520,5 @@
 - [真实负相邻片2548的十二阶试探和完整双端费用](results/R300-complete-degree-twelve-trial-on-the-actual-adjacent-negative-cubic.md)：在真实2548负片保留原相位、两次J与独立均值，完整接收新十二阶有限试探、两端状态增量及原无限尾；新试探两端/普通体源均有实际有向价，wide上界尚不足全门。
 
 - [A physical four-column trial on 257 positive subcells and its normalized low head](results/R304-257-physical-subcells-and-the-supported-low-head.md)：257真实正格四伴改动，原37全L raw<.707142、各mean<.541908；并原全部root/terminal/pilot及R303，归一96头偏差<.824575，逆<5.701。
+
+- [A physical four-column trial on 321 positive subcells and its normalized low head](results/R305-321-physical-subcells-and-the-supported-low-head.md)：321真实正格四伴改动，原37全L raw<.705513、各mean<.540666；并原全部root/terminal/pilot及R303，归一96头偏差<.823148，逆<5.655。
