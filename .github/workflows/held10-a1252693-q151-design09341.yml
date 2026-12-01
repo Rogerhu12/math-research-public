@@ -35,7 +35,7 @@ jobs:
         python-version: '3.12'
     - uses: actions/setup-node@v4
       with:
-        node-version: '22'
+        node-version: '24.22.3'
     - uses: actions/download-artifact@v4
       with:
         artifact-ids: '15486186734'
@@ -164,7 +164,7 @@ jobs:
         python-version: '3.12'
     - uses: actions/setup-node@v4
       with:
-        node-version: '22'
+        node-version: '24.22.3'
     - uses: actions/download-artifact@v4
       with:
         name: held10-q151-design09341-${{ github.run_id }}
@@ -275,7 +275,7 @@ jobs:
         python-version: '3.12'
     - uses: actions/setup-node@v4
       with:
-        node-version: '22'
+        node-version: '24.22.3'
     - uses: actions/download-artifact@v4
       with:
         name: held10-q151-design09341-${{ github.run_id }}
