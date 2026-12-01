@@ -1,0 +1,49 @@
+name: Serre R1797 new signed roots and real locus
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-r1797-signed-real-locus.yml"
+      - "topics/serre-uniformity/probes/r1797_signed_real_locus.py"
+      - "topics/serre-uniformity/ci/r1797-signed-real-locus-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-r1797-signed-real-locus
+  cancel-in-progress: false
+jobs:
+  new-real-locus:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    steps:
+      - name: Fetch exact sources and classify new angular roots
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_REAL_ROOT="$RUNNER_TEMP/serre-r1797-real"
+          export SERRE_REAL_ROOT
+          git init --quiet "$SERRE_REAL_ROOT"
+          git -C "$SERRE_REAL_ROOT" remote add origin https://github.com/Rogerhu12/math-research-public.git
+          git -C "$SERRE_REAL_ROOT" sparse-checkout init --no-cone
+          git -C "$SERRE_REAL_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/probes/r1797_signed_real_locus.py' '/topics/serre-uniformity/probes/r1797_signed_angular_lifts.py' '/topics/serre-uniformity/ci/r1797-signed-real-locus-request.json'
+          git -C "$SERRE_REAL_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_REAL_ROOT" checkout --detach --quiet FETCH_HEAD
+          python3 - <<'PY'
+          import datetime, hashlib, json, os, pathlib, subprocess, sys
+          root=pathlib.Path(os.environ["SERRE_REAL_ROOT"])
+          base=root/"topics/serre-uniformity"
+          script=base/"probes/r1797_signed_real_locus.py"
+          dependency=base/"probes/r1797_signed_angular_lifts.py"
+          raw=(base/"ci/r1797-signed-real-locus-request.json").read_bytes()
+          params=json.loads(raw)
+          head=subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"],text=True).strip()
+          assert head==os.environ["GITHUB_SHA"]
+          print(json.dumps({"kind":"r1797_real_locus_identity","source":head,"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source_sha256":{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in (script,dependency)},"params_sha256":hashlib.sha256(raw).hexdigest(),"parameters":params}),flush=True)
+          result=subprocess.run([sys.executable,str(script),"--primes",*map(str,params["primes"])],cwd=root,capture_output=True)
+          print(result.stdout.decode(),end="",flush=True)
+          print(result.stderr.decode(),end="",file=sys.stderr,flush=True)
+          print(json.dumps({"kind":"r1797_real_locus_output","exit_code":result.returncode,"stdout_bytes":len(result.stdout),"stdout_sha256":hashlib.sha256(result.stdout).hexdigest(),"utc":datetime.datetime.now(datetime.timezone.utc).isoformat()}),flush=True)
+          if result.returncode:
+              raise SystemExit(result.returncode)
+          PY

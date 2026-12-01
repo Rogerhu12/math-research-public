@@ -1,0 +1,18 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-r1797-real-locus-20261201",
+  "primes": [
+    131,
+    167,
+    179,
+    191,
+    227
+  ],
+  "question": "Classify all new odd 3/5 geometric roots by h^2=C^4-3C^2+3; no assumption that extra roots lie on the twist. For original Fp points report actual order on E0.",
+  "previous_primes_excluded": [
+    47,
+    59,
+    71,
+    83,
+    107
+  ]
+}
