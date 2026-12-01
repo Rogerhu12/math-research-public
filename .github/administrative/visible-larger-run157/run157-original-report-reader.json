@@ -1,0 +1,31 @@
+{
+  "schema": "run157-whole-original-small-report-reader-input-v1",
+  "original_scientific_source": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+  "original_admin_source": "cd1b1887d5e92a1456d057ee5c436e380615740d",
+  "original_run": 46591744290,
+  "artifact_id": 15460400173,
+  "artifact_name": "run157-full-46570754223-audit-46591744290-1",
+  "archive_bytes": 43974183,
+  "archive_sha256": "b5d22702adff071c30457f06530d3a78c28aeb74e98460069a61f4c8623f57f2",
+  "frozen_record_bytes": 23325,
+  "frozen_record_sha256": "2c87eef34d0082a259958f051a959d199440a357103d54fb37fca27411406c4d",
+  "original_report_basenames": [
+    "audit.json",
+    "material_witness.json",
+    "mesh_manifest.json",
+    "normal_pairs.json",
+    "refinement_complete.json",
+    "frozen_metric.json",
+    "F1-A1.json",
+    "F2-A1.json",
+    "F3-A1.json",
+    "F3-A2.json",
+    "worker-result.json"
+  ],
+  "destination_directory": "notes/run157-original-reports-46591744290",
+  "readme_git_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "root_pull_ledger_template": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。"
+}
