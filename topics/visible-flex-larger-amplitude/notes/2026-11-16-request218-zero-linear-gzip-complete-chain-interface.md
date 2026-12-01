@@ -55,42 +55,13 @@
 
 首次准确C及两阶段的主要角色如下。此表的源文件位于 computations；第五层生成文件不从 Git 假下载。
 
-| 真实角色 | 文件 | 字节 | SHA256 |
-|---|---|---:|---|
-| 首次采样 | `geometry_20261116_current_C_joint_gzip_radial_sampling.py` | 71361 | `21032e3c4fef44b022a7d91394ff0269dcfd3f94f8ee1a9cab9a0696b2530eb6` |
-| 首次 worker | `geometry_20261116_current_C_zero_linear_gzip_joint_native_worker.mjs` | 19447 | `3a048bc2c2e18f19516171f420510a2383519c1a0912aee237463c05f0eb778e` |
-| 首次 client | `geometry_20261116_current_C_zero_linear_gzip_joint_tail_client.py` | 23360 | `3870315a04182550272001150d4faf0b2511846a31643a592df2af54f85cfbdb` |
-| 实际 legacy / full453 | `geometry_20261116_current_C_zero_linear_gzip_joint_full453_physical_dn.py` | 65419 | `bf5e988d5bc40e3777533bc2e3abfc137b3609333fff9c923df55a0a76f0ad17` |
-| 与该 legacy 成对的 hook | `geometry_20261116_actual202_zero_linear_gzip_ten_live_full_DN_hooks.py` | 10766 | `503232498df942ff818c79e7f96d4a9e4c9d68d27fe91b9f8c1c1db1bee06516` |
-| 实际202准确十候选 | `geometry_20261116_actual202_zero_linear_gzip_accurate_ten_candidate.py` | 32091 | `24b016af277a8654c46ae7194ba367bed39dcfc7587bcf40f762559a89a22b24` |
-| 首次两阶段 driver | `geometry_20261116_actual202_zero_linear_gzip_ten_full453_frozen450.py` | 34882 | `55a633a295e21d32ca72eea7b989ecfb874d4f1b8941541b993d1ee492e3d775` |
-| 首次两阶段 launcher | `geometry_20261116_actual202_zero_linear_gzip_ten_full453_frozen450_launch.py` | 20682 | `a66b4c0666bd5765893d17828b063b695d262193f7310a26434b6c13ff04402d` |
-| construction / binding pipeline | `geometry_20261116_actual202_zero_linear_gzip_ten_pipeline.py` | 32065 | `99252d057516fc394f5a8fc737dfc39b324b1ebab2e425f4e3c24b2cc1ea9b69` |
-| 原 owned helper 的新来源 | `geometry_20261116_actual202_zero_linear_closed_owned_process.py` | 14812 | `419215a322b4ab0763d9e8a7b192225422a3453fec11485cd0f8f28c09c77f96` |
-| 首次两阶段必要 reader | `root_20261116_actual202_zero_linear_gzip_two_phase_necessary_readout.py` | 31091 | `f4794e08805a0040f6874019f84b787ca58b1176f075f534ad89af9ac74afcc4` |
-| 首次构造 policy | `geometry_20261116_actual202_zero_linear_gzip_ten450_closed_parameter_policy.py` | 37969 | `af41d39698ec6f663788ee0c79c6442271fe6cb5904a0d3b627a10715c9eab8e` |
-| 首次闭面 runner | `geometry_20261116_actual202_zero_linear_gzip_coast_ten450_parameter_block_postsolve.py` | 27173 | `b139d72f76205c72b75a6a5fc65b321ff04a66ba76b369215d23f0cd805acb85` |
-| 首次闭面总入口 | `geometry_20261116_request218_actual202_zero_linear_gzip_coast_closed_postsolve.py` | 47392 | `62d8c4b4d952cf8de690cfbc4a1595b1e31c43e3aeebf219347037dc0886e248` |
-| 原采样必要 reader 的 gzip 视图 | `root_20261116_current_C_gzip_sampling_scope_necessary_readout.py` | 57097 | `47a1c4438a2f1d66733daf46f10da2cbb0f65c4912822e0e42402033d05a4149` |
-| 规则必要 reader 的当前 owner 视图 | `root_20261116_zero_linear_gzip_rule_resource_readback.py` | 17290 | `5799ec3c073b35415d5bf07692fd50fe094d070ad8f6b5fb12f99da18f14ef14` |
+<!-- ended-admin-table 0 -->
+16 行行政来源身份与完整原计划共用：[request218-complete-gzip-native-source-plan.json](request218-complete-gzip-native-source-plan.json)、[request218-current-C-zero-linear-source-plan.json](request218-current-C-zero-linear-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 后两层与其独立几何/材料消费者逐个绑定如下。worker/client及全部 checkpoint 闭包的精确身份仍同时列入完整计划和请求，不以相同 schema 代替实际 source 身份。
 
-| 角色 | 文件 | 字节 | SHA256 |
-|---|---|---:|---|
-| same_far_owner | `geometry_20261116_current_C_zero_linear_gzip_same_far_owned_launch.py` | 57223 | `370d89593cea3f2a555e980f0df303886c62ede60d598f8f1aac8ba7ebabd59b` |
-| same_far_reader | `root_20261116_current_C_zero_linear_gzip_same_far_necessary_readout.py` | 37622 | `b9aabd99605ec23fe9d9f4ade54cbb58ce6098600c9c2d6dc122377d151d7002` |
-| same_far_post | `geometry_20261116_current_C_zero_linear_gzip_same_far450_coast_postsolve_geometry.py` | 65833 | `5a70ba1658d15deb9978e8dda22c844140f0a5511559799ee3ef4f440d39fd33` |
-| same_far_post_reader | `root_20261116_current_C_zero_linear_gzip_same_far450_coast_postsolve_necessary.py` | 27534 | `5182e14c60014b2516eb588379bdabb6b2b7b5b98b58baf7a1640c267c49ebf3` |
-| same_far_held | `geometry_20261116_current_C_zero_linear_gzip_same_far450_coast_postsolve_held.py` | 44196 | `292a628009bb4961c032073dfb64318ff80bb690ea60550ba32d8d515602a5a6` |
-| modes_owner | `geometry_20261116_current_C_zero_linear_gzip_incremental_M_owned_launch.py` | 77279 | `57beb5686b906f9432a65ff06a2ffbf2e8c56a1a837f364c5813ca5bd6c1257e` |
-| modes_reader | `root_20261116_current_C_zero_linear_gzip_incremental_M_necessary_readout.py` | 34472 | `6d84030a62292e90228b1c5b92255c1ac560ba13db3e4ce620398ba63f3e9f15` |
-| modes_post | `geometry_20261116_current_C_zero_linear_gzip_incremental_M_coast_postsolve_geometry.py` | 72238 | `d841f2be8a49522a9111649df197bc2552cc4efc721574847b7505ce1b8109bf` |
-| modes_post_reader | `root_20261116_current_C_zero_linear_gzip_incremental_M_coast_postsolve_necessary.py` | 27578 | `c52ec1bb4d357a182e6426d9240cdd31a5e9dd50d54ee84d6b5bdfbfb0754b0c` |
-| modes_held | `geometry_20261116_current_C_zero_linear_gzip_incremental_M_coast_postsolve_held.py` | 44325 | `2582047b0683f2c5fedd2412ccc0b4c5593461f0a089ec55a056e90f54aa7a47` |
-| common_material | `geometry_20261116_current_C_zero_linear_gzip_incremental_M_common_material_phase.py` | 38821 | `072fc9100197354cd515f29056cc099d191edb8577bb761c9e8f2879bdaeeb88` |
-| evidence | `geometry_20261116_zero_linear_gzip_incremental_M_coast_fixed_target_metric_evidence.py` | 63243 | `9e8a897150c15b95a01816de3f3ee561f6f66131c80e06dd4274663b3d012006` |
-| display | `geometry_20261116_current_C_zero_linear_gzip_incremental_M_multitime_display.py` | 41823 | `b56fcb51a23c01e4a1ca1a7cba60c4d30ff698018c42fc2709633d3f1931c2c8` |
+<!-- ended-admin-table 1 -->
+13 行行政来源身份与完整原计划共用：[request218-complete-gzip-native-source-plan.json](request218-complete-gzip-native-source-plan.json)、[request218-current-C-zero-linear-source-plan.json](request218-current-C-zero-linear-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 首次真实 origin kind 为 `actual202218`；内部来源仍保原205接口 schema、namespace、deadline schema和实际原数值字段。这些字样表示本次调用的来源协议，不表示旧205运行或旧初猜已被接受。所有收据用本次真实 `GITHUB_RUN_ID`/`GITHUB_SHA`。
 
@@ -265,3 +236,5 @@ refinement frame为 `BEGIN_REQUEST218_REFINEMENT_NECESSARY` / 对应END；摘要
 给定实际first450及每个后继真实原门都通过，runner形成first450→五因素真实加密450→该真实父上的完整M128联合链；每个新场自己的几何、held、材料测量和显示具有独立actual receipt。未得到这些实际结果前，这只是完整可执行合同。有限两级计划不能称已完成迭代极限、全t强C²误差收敛、全域metric/reach/held比例或题目最终完成。
 
 本次 authoring仅使用源文本、普通JSON、字节/SHA及官方任务元数据；没有本地科学、import、AST、compile、fixture或benchmark。原Actions已有语法/编译/科学步骤保持；它们必须记录真实执行结果。发布不附加新审批、独审或测试门，正式run/source/job由根端启动后登记，终态唯一按真实原日志读回。
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/notes/request218-complete-gzip-native-source-plan.json","bytes":59344,"sha256":"e641e3dd9a8362a019a26200941aaa187cc8847497f7b031f2615dd1deafc26d","git_blob_sha":"22b09960a23374ba45ca444485d2916a18ba1eb4"},{"path":"topics/visible-flex-larger-amplitude/notes/request218-current-C-zero-linear-source-plan.json","bytes":75994,"sha256":"75e231c1fef34d38e8bd80cc2ff296d9f104ced99b89a819879c24965674ab40","git_blob_sha":"f6993e1a91d4b3b31a2a999d64636da50cb74c89"}],"original":{"bytes":34152,"sha256":"78fad96f113b3027d7b328bb7dd9f33b813cc24e7d21a64f6c430ffb425b67f0","git_blob_sha":"ec46967cfd84e4309cf2add464181c7ad9109b21"},"tables":[{"items":[[0,"views",6],[0,"views",0],[0,"views",1],[0,"views",9],[0,"views",10],[0,"views",11],[0,"views",12],[0,"views",13],[0,"views",14],[1,"views",12],[0,"views",23],[0,"views",26],[0,"views",41],[0,"views",44],[0,"views",7],[0,"views",8]],"labels":["首次采样","首次 worker","首次 client","实际 legacy / full453","与该 legacy 成对的 hook","实际202准确十候选","首次两阶段 driver","首次两阶段 launcher","construction / binding pipeline","原 owned helper 的新来源","首次两阶段必要 reader","首次构造 policy","首次闭面 runner","首次闭面总入口","原采样必要 reader 的 gzip 视图","规则必要 reader 的当前 owner 视图"],"header":"| 真实角色 | 文件 | 字节 | SHA256 |\n|---|---|---:|---|\n","row":"| {$label} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n"},{"labels":["same_far_owner","same_far_reader","same_far_post","same_far_post_reader","same_far_held","modes_owner","modes_reader","modes_post","modes_post_reader","modes_held","common_material","evidence","display"],"header":"| 角色 | 文件 | 字节 | SHA256 |\n|---|---|---:|---|\n","row":"| {$label} | `{output.file}` | {output.bytes} | `{output.sha256}` |\n","groups":[[0,"views"]],"select":[20,24,45,46,47,21,25,48,49,50,37,39,40]}]} -->
