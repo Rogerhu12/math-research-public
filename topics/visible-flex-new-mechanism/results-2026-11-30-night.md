@@ -412,3 +412,5 @@
 - R938 [真19完整实体的全像支持和末端空间后继](notes/2026-12-01-r938-nineteen-cubic-helical-changes-and-a-certified-material-displacement.md)：保真实未决盒与同一全时空间控制。
 
 - R940B [§6 逆钟、横切向及全三Gram残差界](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：任三维处方T、零γ系统、真实位置充分误差。
+
+- R935 [解析极点可除和可验证系数逆](results/R935-a-validated-inverse-on-analytic-polar-coefficients.md)：真实局部张量、Chebyshev尾及共振中心规范。
