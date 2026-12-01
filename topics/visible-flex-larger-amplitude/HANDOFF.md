@@ -78,4 +78,4 @@ root于2026-12-01T07:14:16.368730+00:00在公共Actions临时partial sparse clon
 
 - Run159完整独立输入已发布，尚待实际首启：六新文件加三逐字旧Python依赖，完整九件闭包；两帽/整回程自由，s=.090开始可调先于.100基形弯曲，保真平面标记接环。真实五点含反射下界比较同初像连续D上界；12原D→一次冻g→原F1–3及全audit预算不减。详[完整合同](computations/run159-free-cap-joint-frozen-metric.md)；执行身份后记，不把prepared当达标。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 4d96cc80de33ceb2dc6872ffb8e97572bf6f6497
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 14ba0c1e5f160a01b6bc3371a1097c9135c4a276
