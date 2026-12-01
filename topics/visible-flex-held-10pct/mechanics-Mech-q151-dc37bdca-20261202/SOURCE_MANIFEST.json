@@ -152,13 +152,13 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "d668f8874c7011b867d10476c495d52e560e0f06",
-    "last_actual_pull_private_main": "5fe5afc5925a888904aec80fb6311a96d064e2cb",
-    "last_actual_pull_context": "Fresh independent partial sparse clones; checkout and pull main succeeded for both repositories; working trees clean; all recorded README blobs unchanged.",
+    "last_actual_pull_public_main": "cd4c9f0da2f1ec7899a9d181e1b3b3c3e48cda47",
+    "last_actual_pull_private_main": "0c8771dd3c23317ca1386018e7d6f36607b39731",
+    "last_actual_pull_context": "Fresh independent partial sparse clones in /tmp/q151-rules-2212; both main checkouts and actual pull --ff-only succeeded, both worktrees clean, all three recorded README blobs unchanged.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-    "last_actual_pull_verified_UTC": "2026-12-01T20:59:36Z",
-    "last_terminal_retry_UTC": "2026-12-01T22:00:44Z",
-    "last_terminal_retry_outcome": "Both requested actual git pull commands failed because no usable execution environment was available. Supported cloud checks confirmed all three recorded README blobs unchanged; no new actual pull is claimed."
+    "last_actual_pull_verified_UTC": "2026-12-01T22:12:41Z",
+    "last_terminal_retry_UTC": "2026-12-01T22:12:41Z",
+    "last_terminal_retry_outcome": "Execution environment recovered. Both actual pulls succeeded; root/topic README blobs were checked immediately and unchanged."
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
   "derived_checks": [
