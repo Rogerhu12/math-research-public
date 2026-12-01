@@ -136,7 +136,7 @@ function gramBound(body,N=256,order=4) {
     originalR443Upper:prior,repairedWholeAnnulusUpper:combined};
 }
 
-module.exports={bound,gramBound, fp:{up,dn,pt,add,sub,neg,mul,div,abs}};
+module.exports={bound,gramBound, fp:{up,dn,pt,add,sub,neg,mul,div,abs,trig}};
 if(require.main===module){
  const body=prefix.build(), coeff=observer.coefficientDigest(body);
  if(coeff!==prefix.registered)throw Error('archive SHA');
