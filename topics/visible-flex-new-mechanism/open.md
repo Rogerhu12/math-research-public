@@ -92,6 +92,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [B1有理全对reach图册](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：在两立体盘上消公共权分母，积/倒数的精确D/E递推无1/h，整近对与远对的双球多项式覆盖真全端。若已有reach>目标r严格余量则有限细胞检验能停；预算尽为未决。按初D下界/10的严格坏球可否定，D上界/10的失败不能扩大排除。只属完整端，非全时间证。
 
+- [Cubic全像伙伴图真求形](scripts/r938_fit_both_metric_and_unlabelled_image_after_eighteen_rejected_cubic_area_steps.py)：五源7ef3c接真18试0档；7真末点对448/1248完整初材盒，同胞可复用、整数弦区间、预算未决，实测目标.025/.04D。未决伙伴进入同一隐面积/全时XYZ方向，两幅同端重证；新形图增益须越过恢复父图与旧证max，不能把旧图新算作物理改善。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

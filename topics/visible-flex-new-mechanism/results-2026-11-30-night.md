@@ -516,3 +516,5 @@
 - R938 [新固定材7次内部变化、两端零变](notes/2026-12-01-r938-seven-interior-changes-after-selecting-the-initial-second-form.md)：自身D/严幅与两号曲率记录。
 
 - R940B1 [完整有理端的正则近对及reach检验](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：全端图册、严格余量的有限停止和否定范围。
+
+- R938 [完整初像伙伴图与Cubic实体联步五源](scripts/r938_fit_both_metric_and_unlabelled_image_after_eighteen_rejected_cubic_area_steps.py)：真0父、非退化像目标、同一端独立证。
