@@ -100,6 +100,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H93proj四真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md)：官15517824048同889aa8ff，37η.557754/wholeκ1.288884/球−.445216/严材.204712；34首Jacobi像保、29sample .321177却严材.184927，20另equator机制。prep1072395479，末print3653700038652非closing；H100接四真q，不重原钟。
 
+- [B0双钟真0](results/R940B0-actual-two-clock-local-pose-return-on-the-measured-closed-sphere.md)：15521325252/2989991486361ns，0形/0材；m1_free_.03仅η稍降/κ更坏未收。独立真m0_transport1_1.0样材.642697伴η141.893/κ4.07e7；sampleD非整D。后继完整两场均从真q续齐次旋/移与180XYZ。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
