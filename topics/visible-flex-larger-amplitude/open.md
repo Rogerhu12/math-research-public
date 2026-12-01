@@ -139,3 +139,9 @@ Run108按根15只退已完可复算报告：仅原自然完整退出的一个派
 Run109按根15只退已完可复算报告：仅原自然完整退出的一个派生报告；原数值失败结论保留。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run109-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
 
 Run124按根15只退已完可复算报告：仅三个真正完整成功退出的enriched-forward/enriched-reverse/standard-reverse报告；standard-forward科学退出未知继续保护。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run124-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
+
+## Run165：four-mark closed spatial Laurent sections, fixed initial metric
+
+新的完整原输入使用十波解析F0与一个预先固定g0，四材料标签q=0,π/v=0,π全程受控；四有序SO(3) bank保实际三维截圈，六moment有限求根余项由真周期/半周期修正计入全部Gram，初g不随19200-word移动reservoir重设计。完整Laurent卷积/真实二jet与JVP/VJP、全频角网、全部tile与PCG/试步micro checkpoint均在源中。9新科学件142496B、两已存原158依赖46551B，delivery4068B另绑11全身份；未执行、无数值或连续成功声明。
+
+原十二D1–3、唯一选择/冻结、F1–3、全部3×33+65+17和五个整标记mesh预算保持；NaN与未定义线性代数修正只报告真实失败。每个导出最终mesh还须满足README的<5MB交付标准；raw全输出不因大小删预算或改判科学。真普通S后再按根2刊独立行政A，main首启INACTIVE，只新专用control/launch唯一启动。[完整合同](computations/laurent-spatial-sections-joint-frozen-metric.md)、[全源参身份](computations/laurent-spatial-sections-request.json)。真实全时共同g、reach、像差与同输入到机器floor的精化仍要由实际输出/证明逐项支付。

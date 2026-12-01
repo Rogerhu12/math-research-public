@@ -1,0 +1,479 @@
+{
+  "schema": "four-mark-closed-laurent-sections-complete-scientific-request-v1",
+  "name": "closed-laurent-sections",
+  "run": 165,
+  "status": "PREPARED_COMPLETE_RUN165_INPUT_UNEXECUTED",
+  "repository": "Rogerhu12/math-research-public",
+  "topic": "topics/visible-flex-larger-amplitude",
+  "purpose": "Determine whether the actual four-mark closed spatial finite Laurent torus can reduce all three Gram errors on one fixed ten-wave metric while retaining real curvature, embedding and reach. The full metric problem is unresolved.",
+  "authorization_scope": "Root has assigned Run165 and authorized scientific source publication and separate preparation of its public administrative execution. This original packet does not dispatch or alter refs; actual S, A and root run are recorded independently.",
+  "identity_scope": "Ten original input files in this request, plus this self-referentially unlisted request. Delivery binds all eleven byte identities. All source files are independently below 100 KB.",
+  "original_input_files": [
+    {
+      "name": "laurent_reference.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_reference.py",
+      "bytes": 4641,
+      "git_blob_sha": "62d22afd5dd7b39b6ce2dcc39e67f75af05fde2e",
+      "sha256": "dc9903b0004f7ffb6a1dae6dbd0d99f0a2b2b29ded72948d8f7154b919b829e7"
+    },
+    {
+      "name": "laurent_section.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_section.py",
+      "bytes": 9256,
+      "git_blob_sha": "ffddcd4d232b73a15c3d34ee287f091c8e82c1a3",
+      "sha256": "e0051389dd486e3e34d99578732dd1f65c18eeb022c45cfd51fb23a389284809"
+    },
+    {
+      "name": "laurent_geometry.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_geometry.py",
+      "bytes": 6944,
+      "git_blob_sha": "ac3c94584b990fb7ae86f438e5f1f0e8b9d1cc3c",
+      "sha256": "0616058f2f3e0bdef9c8f2a11bcf1e443f9f165886480eee2c8d681a51e1ddc6"
+    },
+    {
+      "name": "laurent_solver.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py",
+      "bytes": 17609,
+      "git_blob_sha": "f5cb2f0ff141b8745ec1e8f4e8801e875ea1811c",
+      "sha256": "9d73eb73aa52ad3b219977c11e91f735504b27052f5b923789018a6ededbbde5"
+    },
+    {
+      "name": "laurent_stream.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_stream.py",
+      "bytes": 12617,
+      "git_blob_sha": "bfe50197edfc610e096a03a81bf4739af57faf12",
+      "sha256": "314345d5a4e008897fa66ed87e91877c6bc38bccce96c35cfa6111d9b20a0766"
+    },
+    {
+      "name": "laurent_audit.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_audit.py",
+      "bytes": 31516,
+      "git_blob_sha": "4154b5cd99f6d2a477ae6a5e1b04204406e4c8ac",
+      "sha256": "1cbe45b7cb8e34564d5c17e5d2c5e1e7b7218184d94631c07e0a82594ce71868"
+    },
+    {
+      "name": "laurent-spatial-sections-parameters.json",
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-parameters.json",
+      "bytes": 15392,
+      "git_blob_sha": "59141cf027d6069a17f6889d80027b37c940ed59",
+      "sha256": "c109ce31972de5760e14a19e31cbc3f9c42c3bc539c77cd9c6eefac8f694daa9"
+    },
+    {
+      "name": "laurent-spatial-sections-joint-frozen-metric.md",
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-joint-frozen-metric.md",
+      "bytes": 21391,
+      "git_blob_sha": "948459529fcfb165380809ab95fb1ede92728ce8",
+      "sha256": "a1f71c070e39803d9b357221a26f955a6e6603fee047c844b70203f140ef88e4"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    }
+  ],
+  "actual_execution_identity": {
+    "original_scientific_source_commit": null,
+    "administrative_control_commit": null,
+    "administrative_control_ref": null,
+    "original_root_run": null,
+    "original_actual_public_run_ids": [],
+    "status": "Not started by this preparation; the root-owned public administrative request records these actual values before or at real launch."
+  },
+  "execution": {
+    "location": "Public GitHub Actions only",
+    "local_or_Javascript_scientific_execution": false,
+    "reduced_budget_or_scientific_preflight": false,
+    "original_parameter_file": "computations/laurent-spatial-sections-parameters.json",
+    "full_contract": "computations/laurent-spatial-sections-joint-frozen-metric.md",
+    "scientific_working_directory": "repository checkout root (the original parameter-file command examples are relative to the topic directory)",
+    "scientific_source_directory": "scripts/closed_laurent_sections",
+    "commands": {
+      "design": "python -u topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py design --seed SEED --out OUTPUT/seed-NN",
+      "freeze": "python -u topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py freeze --design-root ALL_TWELVE_DESIGNS --out OUTPUT/frozen",
+      "refine": "python -u topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py refine --frozen ORIGINAL_FROZEN --out OUTPUT/refine",
+      "audit": "python -u topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_audit.py --frozen ORIGINAL_FROZEN --refinements COMPLETE_REFINEMENTS --out OUTPUT/audit"
+    },
+    "exact_design_seed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stage_order": [
+      "D1",
+      "D2",
+      "D3",
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "worker_outer_step_block": 32,
+    "rule": "The original count is never reduced for a deadline, failed physical gate, worker interruption or poor progress. Complete state can resume only with the same source/manifest/seed/stage/metric/coefficients and declared count.",
+    "worker_wall_clock_segmentation_seconds": 2400,
+    "full_original_tile_checkpoint": true
+  },
+  "original_full_budgets": {
+    "design_seeds": 12,
+    "stages": [
+      {
+        "name": "D1",
+        "nr": 12,
+        "nm": 12,
+        "nt": 3,
+        "outer_steps": 96,
+        "krylov_steps": 64,
+        "design_reservoir_free": true,
+        "initial_metric_free": false
+      },
+      {
+        "name": "D2",
+        "nr": 24,
+        "nm": 24,
+        "nt": 4,
+        "outer_steps": 128,
+        "krylov_steps": 96,
+        "design_reservoir_free": true,
+        "initial_metric_free": false
+      },
+      {
+        "name": "D3",
+        "nr": 40,
+        "nm": 40,
+        "nt": 5,
+        "outer_steps": 160,
+        "krylov_steps": 128,
+        "design_reservoir_free": true,
+        "initial_metric_free": false
+      },
+      {
+        "name": "F1",
+        "nr": 56,
+        "nm": 56,
+        "nt": 6,
+        "outer_steps": 160,
+        "krylov_steps": 160,
+        "design_reservoir_free": false,
+        "initial_metric_free": false
+      },
+      {
+        "name": "F2",
+        "nr": 72,
+        "nm": 72,
+        "nt": 7,
+        "outer_steps": 192,
+        "krylov_steps": 192,
+        "design_reservoir_free": false,
+        "initial_metric_free": false
+      },
+      {
+        "name": "F3",
+        "nr": 88,
+        "nm": 88,
+        "nt": 8,
+        "outer_steps": 224,
+        "krylov_steps": 224,
+        "design_reservoir_free": false,
+        "initial_metric_free": false
+      }
+    ],
+    "stage_basis_rule": "[nt,2nr,2nm,3]. Flatten each angular array: first 3 give world center changes, projected at q=0,pi; next 3 a constant Cayley rotation; succeeding words are lexicographic (harmonic j>=1, bank x+,x-,z+,z-, two transverse Cayley components). Pad a partial final group with zeros. Q coefficients use the hierarchical C2 periodic cubic q basis and distinct T Chebyshev time columns.",
+    "line_search_trials": 10,
+    "all_solver_points": {
+      "solve_quarters": 4,
+      "solve_meridian_per_quarter": "2*nr+5 cosine midpoint stations plus 21 supplemental angular stations on the original material quadrant",
+      "solve_transverse": "G=4nm+8 expanded to the least multiple at least 4D+1. D=8ceil((width-6)/8)+21; width=max(6nm,6+8(5+ceil(3min(2nm,80)/4))). Every original transverse node is retained.",
+      "solve_times": "2*nt+5 Lobatto",
+      "holdout_meridian_factor": 2,
+      "holdout_transverse_factor": 2,
+      "holdout_times": "2*nt+9 Lobatto",
+      "holdout_transverse_offset": 0.314159,
+      "block_rows": 2,
+      "additional_training_offset_units_1_over_512": [
+        0,
+        0.125,
+        0.25,
+        0.5,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "additional_holdout_offset_units_1_over_512": [
+        0.375,
+        0.75,
+        1.5,
+        3,
+        6,
+        12,
+        24,
+        48
+      ],
+      "supplemental_placement": "At each quadrant start include the nonnegative offsets in units 1/512; reflect each positive offset about its end. Holdout uses original and additional offsets.",
+      "times_per_tile": 1,
+      "holdout_transverse": "G=2(4nm+8) expanded to least multiple at least 6D+1; offset .314159 times that integer multiplier. Every original off-grid transverse node retained."
+    },
+    "complete_audit": {
+      "common_grid": {
+        "name": "A1",
+        "stages": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "meridian_gauss_per_quarter": 96,
+        "transverse": "smallest multiple of 384 at least 4D_F3+1, exactly same all F-levels",
+        "times": 33,
+        "integral_gauss_per_quarter": 40
+      },
+      "dense_grid": {
+        "name": "A2",
+        "stages": [
+          "F3"
+        ],
+        "meridian_gauss_per_quarter": 160,
+        "transverse": "smallest multiple of 640 at least 6D_F3+1",
+        "times": 65,
+        "integral_gauss_per_quarter": 64
+      },
+      "additional_stations": "All original q quadrants, radial Gaussian and supplemental points, eight probes, and the four exact mark values.",
+      "normal_pairs": {
+        "time_nodes": 17,
+        "meridian_nodes_per_quarter": [
+          33,
+          17,
+          17,
+          33
+        ],
+        "transverse": 192,
+        "extra": "Sixty distinct fixed q labels (j+(3i+k)/101)*pi/2, j=0..3, i=0..4, k=1..3 plus both anchors. Every mesh and normal sample uses their full union.",
+        "ordered": true,
+        "block_rows": 128
+      },
+      "material_frames": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "mesh_formats": [
+        "whole-t{i}.npz with true coordinates/normals/material and faces",
+        "whole-t{i}.obj",
+        "whole-t{i}.png"
+      ],
+      "mesh_checks": "full torus periodic seam closure, nonincident face pairs via AABB+SAT, degenerate/indeterminate flagged",
+      "whole_D0": "fixed rational upper 2801/1000 from analytical F0 independent of any selected word",
+      "material": "fixed rational lower .626 below sqrt(3929/10000); original and terminal actual points and RMS for both determinants measured",
+      "floor": "same common three full levels, whole dense long double direct derivative-difference versus float64; no fabricated zero, no early stop, no continuous floor/embedding certification from finite results",
+      "continuous_gram_certificate": false,
+      "global_reach_lower_bound": null,
+      "topic_complete": false,
+      "raw_mesh_size": "Every original mesh is archived at its actual size; no raw artifact size affects scientific acceptance. Repository per-file policy applies only to committed files.",
+      "image": "R1286 supplies >=1e-4 for the mathematically specified complete endpoint if continuous reach>=.30, continuous whole metric<=1e-6 and embedding are eventually proved. The sampled audit does not certify these hypotheses.",
+      "complete_phi": "At every audited q,time the unwhitened Gram difference has degree <=2D. Report all-angle upper by absolutely summing Fourier coefficients or grid maximum plus first-derivative envelope times pi/M, whichever is smaller per entry. Includes computed above-degree noise. Float columns are not directed interval enclosures."
+    },
+    "freeze": {
+      "required_original_designs": 12,
+      "required_stages": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "score": "entire held-out relative spectral Gram peak plus 100 times worst sampled violation, ties by seed",
+      "tie_break": "lower seed",
+      "times_per_input": 1,
+      "atomic_order": "Write and verify selected complete frozen_input.npz, then write frozen_metric.json as last completion marker",
+      "resume": "Existing entire ranking, source, manifest, stage counts, seed, actual state bytes and metric descriptor must agree; partial freeze completes the identical choice.",
+      "failed_design": "Explicit failed best-attempt status; all original F1-F3 and full audit still run.",
+      "metric": "The actual ten-wave target G(F0) is identical for all inputs and is never redesigned. Once only, rank twelve full D3 states and freeze the selected entire time-dependent design reservoir and its source binding for F1-F3."
+    },
+    "selection_score": "entire held-out relative spectral Gram peak plus 100 times worst sampled violation, ties by seed"
+  },
+  "immutable_mathematical_input": {
+    "domain": "closed material torus q,v modulo 2pi, T in [0,1]",
+    "fixed_seed": "Actual analytical ten-wave reference C0(q)=(cos q,sin q,.005 sin(10q)), tube of radius .4 in its actual periodic Bishop frame with material angle v. G(F0) is preset at the start and common to all twelve designs.",
+    "initial_freeze": "g0 preset prior to design; numeric design selection freezes the time-dependent 19200-word independent shape reservoir only, with its own metric-independent word ID and explicit stable target ID.",
+    "continuum_scope": "Actual analytic F0 has D0<2.801; four hard marks have all-E(3) RMS>=sqrt(.3929)>.626. The fitted physical field still owes continuous reach, immersion and residual certification on the whole product."
+  },
+  "producer_interface": {
+    "task_types": [
+      "design(seed)",
+      "freeze",
+      "refine",
+      "audit"
+    ],
+    "directory_names": [
+      "Four task types design(seed), freeze, refine, audit.",
+      "Design directory seed-NN with D1,D2,D3 child directories and original checkpoint.npz, best.npz and complete.npz state names.",
+      "design_complete.json is emitted only after all three original design stages.",
+      "frozen_metric.json plus frozen_input.npz identify the unique selected actual D3 parent.",
+      "F1,F2,F3 complete states and refinement_complete.json preserve the same frozen input.",
+      "worker_status.json indicates necessary continuation; partial completion never becomes a completed stage.",
+      "audit.json plus per-time immutable series directories, full raw meshes and artifact_identity.json retain actual complete work.",
+      "failure.json or audit_failure.json reports real failure without claiming scientific completion or discarding completed state.",
+      "stream-progress.npz below each active D/F stage is mandatory to continue the actual partial CG/line/hold tile; its presence before any accepted outer iteration constitutes genuine progress. Never discard or infer new seed from unchanged completed_steps."
+    ],
+    "quality_fields": [
+      "max_gram",
+      "gram_components",
+      "worst",
+      "max_operator_curvature",
+      "minimum_actual_area_squared",
+      "min_normalized_area",
+      "max_ordered_chord_violation",
+      "F0_D_control_upper",
+      "fixed_four_mark_lower",
+      "point_count"
+    ],
+    "required_environment": [
+      "LAURENT_SOURCE_COMMIT",
+      "LAURENT_ROOT_RUN"
+    ],
+    "audit_outputs": [
+      "F1-A1.json",
+      "F2-A1.json",
+      "F3-A1.json",
+      "F3-A2.json",
+      "normal_pairs.json",
+      "material_witness.json",
+      "mesh_manifest.json",
+      "audit.json",
+      "artifact_identity.json"
+    ],
+    "identity_files": "All 11 files bound; true initial metric identity and once frozen moving reservoir identity are separately recorded. State NPZ stores actual original physical constants, their shape/byte digest and coefficient digest.",
+    "raw_artifacts": "Every original iteration, completed or partial state, environment, full audit time, mesh and actual history is retained in the full identified artifact. Topic notes may use immutable actual artifact pointers and compact current state.",
+    "administrative_obligations": "When root activates the independent public first launch, bind new immutable science/admin source and original root; validate original worker/raw receipts. Preserve inner tile arrays, not just outer checkpoints. Resume when an original tile prefix advanced, even zero complete iterations. Never manufacture a fresh seed from a missing receipt or abbreviate full grid/phase/mesh/iterations.",
+    "changed_physical_input": [
+      "New ten-wave analytic metric and four hard material labels",
+      "Two complete shape matrices and actual six-moment roots followed by exact periodic/anchor repair and actual gvv cost",
+      "Full Laurent factor polynomial multiplication, dealiased angular residuals, full angular finite estimates, streamed normal equations and nested derivative of complete field"
+    ]
+  },
+  "repository_rules": {
+    "root_readme_last_notified_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme_blob": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "responsibility": "Root owns actual partial clones, hourly successful pulls, immediate dual-README checks after every pull including non-fast-forward recovery, HANDOFF read identities and ordinary rebase/push publication.",
+    "rule17": "Environment, terminal, reset, timeout, memory, disk, transport, rate-limit or write failure requires continued work through available paths and retry; it does not constitute topic completion."
+  },
+  "scientific_status": {
+    "actual_scientific_runs": [],
+    "executed": false,
+    "local_scientific_execution": false,
+    "numerical_success": false,
+    "continuous_certificate": false,
+    "fixed_metric_movie_proved": false,
+    "full_reach_lower_bound": null,
+    "topic_complete": false,
+    "prepared_result": "Independent new full algorithm only; no original scientific results, no pointwise F3 and no full metric/movie certificate."
+  },
+  "complete_sources": [
+    {
+      "name": "laurent_reference.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_reference.py",
+      "bytes": 4641,
+      "git_blob_sha": "62d22afd5dd7b39b6ce2dcc39e67f75af05fde2e",
+      "sha256": "dc9903b0004f7ffb6a1dae6dbd0d99f0a2b2b29ded72948d8f7154b919b829e7"
+    },
+    {
+      "name": "laurent_section.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_section.py",
+      "bytes": 9256,
+      "git_blob_sha": "ffddcd4d232b73a15c3d34ee287f091c8e82c1a3",
+      "sha256": "e0051389dd486e3e34d99578732dd1f65c18eeb022c45cfd51fb23a389284809"
+    },
+    {
+      "name": "laurent_geometry.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_geometry.py",
+      "bytes": 6944,
+      "git_blob_sha": "ac3c94584b990fb7ae86f438e5f1f0e8b9d1cc3c",
+      "sha256": "0616058f2f3e0bdef9c8f2a11bcf1e443f9f165886480eee2c8d681a51e1ddc6"
+    },
+    {
+      "name": "laurent_solver.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py",
+      "bytes": 17609,
+      "git_blob_sha": "f5cb2f0ff141b8745ec1e8f4e8801e875ea1811c",
+      "sha256": "9d73eb73aa52ad3b219977c11e91f735504b27052f5b923789018a6ededbbde5"
+    },
+    {
+      "name": "laurent_stream.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_stream.py",
+      "bytes": 12617,
+      "git_blob_sha": "bfe50197edfc610e096a03a81bf4739af57faf12",
+      "sha256": "314345d5a4e008897fa66ed87e91877c6bc38bccce96c35cfa6111d9b20a0766"
+    },
+    {
+      "name": "laurent_audit.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_audit.py",
+      "bytes": 31516,
+      "git_blob_sha": "4154b5cd99f6d2a477ae6a5e1b04204406e4c8ac",
+      "sha256": "1cbe45b7cb8e34564d5c17e5d2c5e1e7b7218184d94631c07e0a82594ce71868"
+    },
+    {
+      "name": "laurent-spatial-sections-parameters.json",
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-parameters.json",
+      "bytes": 15392,
+      "git_blob_sha": "59141cf027d6069a17f6889d80027b37c940ed59",
+      "sha256": "c109ce31972de5760e14a19e31cbc3f9c42c3bc539c77cd9c6eefac8f694daa9"
+    },
+    {
+      "name": "laurent-spatial-sections-joint-frozen-metric.md",
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-joint-frozen-metric.md",
+      "bytes": 21391,
+      "git_blob_sha": "948459529fcfb165380809ab95fb1ede92728ce8",
+      "sha256": "a1f71c070e39803d9b357221a26f955a6e6603fee047c844b70203f140ef88e4"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 float64",
+    "maximum_torch_blas_threads": 4,
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "mpmath==1.3.0",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+  },
+  "solver": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py",
+  "audit": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_audit.py"
+}
