@@ -137,3 +137,5 @@ Run105按根15只退已完可复算报告：仅原自然完整退出的一个派
 Run108按根15只退已完可复算报告：仅原自然完整退出的一个派生报告；原数值失败结论保留。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run108-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
 
 Run109按根15只退已完可复算报告：仅原自然完整退出的一个派生报告；原数值失败结论保留。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run109-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
+
+Run124按根15只退已完可复算报告：仅三个真正完整成功退出的enriched-forward/enriched-reverse/standard-reverse报告；standard-forward科学退出未知继续保护。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run124-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
