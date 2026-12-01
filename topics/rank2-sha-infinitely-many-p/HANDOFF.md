@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-ss-p-squared-value-arithmetic-second-digit-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-ss-three-linear-weight-critical-readout-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-ss-p-squared-value-arithmetic-second-digit](results/R1082-the-value-of-weight-p-squared-and-the-leading-digit-of-the-true-arithmetic-point-second-derivative.md)：原h_(p²)总p²整除，精确C₂/p²≡h_(p²)/p²≡a_(1+3N)/2≡−a_(1+2N)/(3p)。一次原积分付残多项式，三类端点尾全付；v(h_q)=2充分，无穷频率仍欠。 正文cfb906b994d4808e94bfa2c43ba453991055e535；执行端不可用期间依根8/17以Contents小文本发表。
+[original-ss-three-linear-weight-critical-readout](results/R1082-three-mixed-gaussian-critical-values-of-linear-weight-read-the-first-digit-at-weight-p-squared.md)：原h_q/p²及C₂/p²首位已化为K₂_(3p−1)+2B_pK_(2p−1)+B_p²h_p的精确全和，即三条O(p)权CM真临界值；未知坐标纯p项全消、两极项保留，非零仍欠。 正文8c2451c881dec8a9a09e4d788bd8707cf267a2cc；执行端不可用期间依根8/17以Contents小文本发表。
