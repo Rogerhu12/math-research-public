@@ -31,7 +31,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H70真0/14与像差](results/R935-actual-whole-latitude-poses-on-the-twofold-and-sixfold-middle-spheres.md) 46602988046两独g：m2真0、η.336014/严格材.239831/κτ1.037191/球−.199275，84984846006ns/15464961488；sixfold真14接原12为26，η.230299/严格材.157004/wholeD1.973606/κτ1.020227/球−.014986，137930057346ns/15464837176。真中体已嵌入，144胞三矩实导严格正给此实际族小载像差；仍未同过全g/幅/厚。
 
-[H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086/400805026386ns，g83d13766…；odd5/7有向通过，真antipode两腿。η.244709/wholeD2.459687/严格材.156717、κτ1.202352/球−.517815；middle厚下界约.0898未达.1，只能未定。任真首速矩有向非零给局部像差；所有全族条件仍开。
+[H69倾斜真7](results/R935-actual-tilted-threefold-reference-and-two-antipodal-spatial-legs.md) 46597540943/15461938086，g83d13766…；实际q/费/odd谱及首速矩保原note。η.244709/严材.156717；middle reach/D保守下界.0898不足仅未定，完整族未成。
 
 ## R940B：两个原支分别续算
 
@@ -57,7 +57,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 
-[整转45→全网降Gram](notes/2026-12-01-r938-forty-five-retained-translating-sphere-changes-on-the-four-principal-stencils.md) 原46597249629/15462749437、45/583/45、1279312179956ns、qfab1fd88…；末η1.517696/κτ5.232518/球3.034357，第36η1.247067非末。四件5414be接完整45；6新空间邻域+9开时间窗，两真端及二jet不变，保材≥.21538749/像≥.08430253/D<.600。每试两整网全部旧新时点最大Gram须降，κ/球独立峰另守，τ.060。
+[整转45后真24](notes/2026-12-01-r938-twenty-four-reductions-of-the-worst-sampled-gram-error-on-the-translating-sphere.md) 46604712313/15467137996；24/63、1664339675586ns。η.932897@.799、κτ4.66843@.799、球3.28385@.79；0重合仅有限。端部恒零保原严材≥.21538749/像≥.08430253、D<.600、τ.060。原45全态/费保旧note；从真24完整内场及新实峰继续修，所有全g/reach尚未过。
 
 ## R938独立螺旋g：真实101及两种时间场
 
