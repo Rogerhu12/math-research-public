@@ -102,6 +102,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R935 octic主根/整面](results/R935-a-regular-secondary-meridian-inverse-for-the-fifth-work-and-the-physical-endpoint-fields.md)末节：1−b>3|a|+7|d|、1−2b+a−d>0和正U给ρ″唯一次+→−；在每真λ3零点λ3,b>0，故每d主根至多一而不宣全区间导正。要存在/连续b(d)仍需真b双面符号；2D/3D第五Miranda须全脸及共同规约/二级隙，当前盒未证。
 
+- [R938有限锁标正角图](results/R938-finite-positive-angular-changes-for-a-marked-spherical-polynomial-area-density.md)：每图把ρ真推为轴平均Πaρ且Hermite一维c锁任有限标；相邻轴取Pℓ根，度d正多项式至多d+1图全域变常。泛型避等高/平行退化，三generic轴再给所有标独立SL2框架；实际float轴/根/密度残余和原h0/g因子全保。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

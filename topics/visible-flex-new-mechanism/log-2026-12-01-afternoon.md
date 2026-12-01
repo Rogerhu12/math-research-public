@@ -383,3 +383,12 @@ N=dY、T=dN_i−Nd_i、U完整商二阶、W两切向叉积给同一真实位置�
 根从原octic展开独立推P'''和R'=2PP'''后与代理交叉核：P三次导余式a乘−2+5x、d乘4−25x+28x²全区间绝对上3/7；R0=4b(1−2b+a−d)>0，R1=−4。新含d参数域非重复旧quartic/H78 d=0条件。u为真正则even ground、λ3=0时v=u/ρ满足(ρ²v′)'=−9ρρ″v，头尾0而一负一正迫v′<0；w_b′<0、HF分部得λ3,b=16∫uρv′w_b′>0，极点正则边界项消。
 
 最终fe90170全部011a0ac11f2c3185279a659d5ec89907c19ecf44旧正文逐字prefix保留。每根向上穿越给固定d至多一，只有完整b脸异号才授存在/连续分支；不上升推成全b区间单调。共同简单主模投影规约和全部必要有界逆使work延拓连续，二/三维Poincare–Miranda全脸异号才给同零；采样符号或跨secondary pole均不满足。此仍不授实际路径/全g/厚/两幅完成。
+
+
+## 2026-12-01 — 锁全体材料标的有限正角图逐次数消整球面积密度
+
+<!-- reviewed-publication-key: r938-finite-mark-fixing-angular-area-flattening-by-spherical-harmonic-degrees -->
+
+根独立核图角u=L_a^-1(ρ/Πaρ−1)、正Jac和推前密度恒等；通过固定一维c的标高插值锁所有标。旋转平均在每ℓ为zonal一维投影，Πb Pℓ(a·p)=Pℓ(a·b)Pℓ(b·p)，根实读NIST DLMF14.30.E9加法定理及18.2(vi)763行所有正交多项式实内根，引用经典谱事实而非冒新定理。
+
+根指出相邻轴dot0时若旧轴平行标差可能整个选择圆落等高面；正文加入每步同时避有限平行方向/标高等同/极点，保证归纳可选。先平均再按ℓ=1…d杀各degree，旧已杀degree不会重生；任有限标不改实际image，三generic轴各Hermite导数独立，三rank1对称矩的Vandermonde给全部标的SL2局部IFT。正交双轴仅给所述有限密度H^s余量，不宣图导的无限收敛。真实h0≠targetg时area原因子dAh0/dAg不删，正多项式拟合/浮轴要实际残差。
