@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-exact-old-inert-local-gate-for-regular-division-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-strict-base-point-actual-norm-on-every-small-plane-edge-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[regular divided donor的原t₀精确门](results/R1082-the-exact-original-inert-place-gate-for-a-divided-elliptic-donor-from-an-actual-regular-circle.md)：nonpoint true rank-one regular J上，任意原p-division限制能以usual finite代表清全部原t₀ branches，iff整个primitive T(t₀)=0。证明用实际point norm分解、compact除p和Nakayama；不由底部strict偷推出全array0，也未声称此J存在。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原strict base point的全edge真norm](results/R1082-a-strict-base-point-is-a-genuine-norm-down-every-edge-of-one-fixed-two-circle-plane.md)：同一U=CJ中X∈N_(U/D)E(U)_p对所有D，且global norm index恰p。full norm-kernel boundary ∂_U X exact p、所有degree-p子域cap；真映射到某good A_a的非零finite Sha证其nondivisible及实际CT dual。并非从D/K得到X。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
