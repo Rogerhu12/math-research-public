@@ -476,3 +476,5 @@
 - [R276：同一split far选择的真实全正侧t1](results/R276-the-unforced-positive-body-at-its-own-split-selected-far-parameters.md)：新根/谷/外域的全部pointwise与独立L²门严格；对R159两pinned扰动有共同s0>0逐s的真连接集到无强迫t1，保自身split far/原根数据；不授全闭曲面或单值连续选择。
 
 - [R281. 真实角密度与完整97根规范下的改Cayley接收](results/R281-changed-Cayley-reception-in-the-true-angular-densities-and-full-root-gauge.md)：完整坐标+free腰端≤.303330096+1.109601 LΓ，97低跨界、两mean和finite row operation全保；其余真实物理源与CG未付。
+
+- [R282. 真正无强迫正体的指定偶根与有限读出连通纤维](results/R282-prescribed-even-root-data-and-connected-fibers-of-finite-positive-readouts.md)：小H8偶根任意指定，admitted graph紧/上半连续；m根参数对d<m有限连续读出有跨对面连通纤维。全Γ是无限indexed向量，未冻结全metric或给连续弧。
