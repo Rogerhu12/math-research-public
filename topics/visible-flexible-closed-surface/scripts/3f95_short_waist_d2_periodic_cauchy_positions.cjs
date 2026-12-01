@@ -31,14 +31,14 @@ function rk(v,state,h,rate) {
   const e=rate(v+h,fourth);
   return state.map((x,j)=>x+h*(a[j]+2*z[j]+2*c[j]+e[j])/6);
 }
-function inletShooting(radialOrder) {
+function inletShooting(radialOrder,end=origin) {
   const start=d*2**-22;
   const v0=basic(0), p=1+v0.A*start, avg=1+v0.A*start*5/6;
   let state=[p,basic(start).F*avg];
   const rate=(v,x)=>{const z=basic(v);return [z.A*x[1]/z.F,z.Fv*x[0]]};
   let v=start;
-  while(v<origin) {
-    const target=v<d ? d : origin;
+  while(v<end) {
+    const target=v<d ? Math.min(d,end) : end;
     const h=Math.min(target-v,Math.max(v/8,1e-12),.56/radialOrder);
     state=rk(v,state,h,rate);v+=h;
   }
@@ -53,7 +53,7 @@ function metric(v,p,s) {
   const ed=2*(rv*rw+zv*zw+ep*(10*Bv*Bw+Cv*Cw));
   const gd=2*(r*rv+ep*(64*B*Bv+9*C*Cv));
   const gdd=2*(rv*rv+r*rw+ep*(64*(Bv*Bv+B*Bw)+9*(Cv*Cv+C*Cw)));
-  return {f:Math.sqrt(g),fp:gd/(2*Math.sqrt(e*g)),w:Math.sqrt(e),
+  return {f:Math.sqrt(g),fp:gd/(2*Math.sqrt(e*g)),w:Math.sqrt(e),wv:ed/(2*Math.sqrt(e)),
     K:(gd*gd/(4*e*g)-gdd/(2*e)+gd*ed/(4*e*e))/g, dp, ds:Fv*p};
 }
 function derivative(n) {
