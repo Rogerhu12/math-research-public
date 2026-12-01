@@ -53,7 +53,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保，1328804094663ns，q7f39be47…；旧整D/两幅仍绑原端。真1ulp近弦恢复正常；同一实点两端任何共同g的op误差>1e−4，三分量1e−6亦矛盾；非零时窗真两序弦给绝对reach<.048。η.636631/κτ2.260716/球2.233476。仅排这份固定几何，双端新形支继续。
 
-[共材真3及新冻结g](notes/2026-12-01-r938-three-physical-changes-of-the-two-endpoints-and-the-attained-frozen-material.md) 46603953386/15465304790，3/55/217；双实端均改，g c8b1ff33…/q c654845a…，新费1220531329715ns。η.636787/κτ2.17455/球2.12816；第8访后无新。whole初D≤.8、两严幅及wide嵌入同端保持，τ.08；全g/厚未过。真3后轴向正登记与全XYZ继续，旧112实几何拒因原读保note。
+[共材真3→正登记及实体](notes/2026-12-01-r938-three-physical-changes-of-the-two-endpoints-and-the-attained-frozen-material.md) 46603953386/15465304790，3/55/217、1220531329715ns，g c8b1ff33…固定。η.636787/κτ2.17455/球2.12816。六件0fdf19真3末态起，在实际柱带作全时正轴登记、固定两O(3)正质量标签，另作一体XYZ；同P40/GL4/8全六jet/两序短弦、两整网双谱/Schur共同求步，maxGram须降。whole初D≤.8、原两严幅及wide嵌入守同端，τ.08；全g/厚未过。
 
 [33真转移及原费](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) 46570710412/15450586358；三模型材>.3、wholeD<.991025，原转移1677088274ns；全q/246矩/原账见note，g/reach仍开。
 
