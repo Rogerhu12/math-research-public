@@ -82,6 +82,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [B重叠姿的严格压缩与完整全场表示] [完整正稿](results/R940B-overlapping-material-charts-finite-rigid-poses-and-the-complete-spatial-correction.md)由单一Y=Σwj(RjX+aj)逐式给出(dY²−dX²)(v,v)=2q·b+|b|²−V。任两姿、任正则闭纬w=c都存在垂于相对旋转轴的真切向，误差至少4c(1−c)sin²(θ/2)；非常数w在1/2处用Sard极限，常数1/2单独用X·e极值点。该必要条件不套到10/17多盘。四非共面中心的正softmax材料权有显式log比反图，全球嵌入、dW满秩：二次权积只给单点全部二jet满射；任有限多点用升次数的Cardinal乘积才给独立jets；权与时间多项式由邻域光延拓+Bernstein全导证明全C²逼近，F0和固定g始终不变。终弦用W(B)−W(A)线性权小修精确保向量，系数最小平方rank-three lift及3×3 compliance同给。仅为表示能力及局部必要不等式，不授存在宏观同g闭族或完整reach。经典weighted deformation先例Sumner–Schmid–Pauly2007已根查作者ETH全文与EPFL DOI条目，明确引用而不认作新发现。
 
+[H72低频奇偶依据勘误] [原论文](results/R935-higher-polar-wronskians-and-two-independent-elliptic-first-bending-phases.md)0252e54f…已原位换为3cf54da2…：H72三阶所需5/7为z偶、中心Neumann，不能借H69倾斜输入的z奇Dirichlet有符号检验。真正依据为已登记H65频8的同偶域单点codim-one预算63M<1，故(k²−1)M<1授5/7的第二谱正；真三fold地态a3使Qk(a3)=(1−(k²−1)/8)∫|a3′|²<0授第一谱负，均无零。只纠正文中低频依据，不改原q*定义、任何实际次数/费用；此前八个新高频的未决记录仍按原实返保留，其原档数据另作直接数学解释。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
