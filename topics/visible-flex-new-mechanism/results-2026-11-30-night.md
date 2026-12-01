@@ -210,3 +210,5 @@
 - [H60两真实共轭腿的5/13更新](computations/r935-the-unprojected-quartic-correction-and-two-measured-conjugate-continuations-actual-20261201.md)：未投影二阶系数三网约5e−11，宏幅实际g/厚度/严格材料比仍未过。
 
 - [连续根的三阶相容误差与两完整三阶物理场](results/R935-a-signed-continuum-cubic-solvability-test-and-two-physical-third-order-fields.md)：带符号全逆和有向cubic误差；独立接H60真实双腿继续完整求形。
+
+- [R938：同一完整原函数的真实空间两jet](results/R938-the-reported-spatial-two-jets-and-one-smooth-strong-sphere-position.md)：明确报告槽到真实C²位置的二阶误差，初g和时间圆整分别处理。
