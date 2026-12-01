@@ -1,5 +1,5 @@
 """Observe the complete six jets and retained rays of an exact unchanged-initial family."""
-import argparse, json, shutil, sys
+import argparse, json, shutil, sys, os
 from fractions import Fraction
 from importlib import import_module as imp
 from pathlib import Path
@@ -10,29 +10,51 @@ class Frames:
     def __init__(self,g,f):
         self.alpha=0.
         self.shape=(*g.point_shape,6,3)
-        self.base=np.empty(self.shape)
-        self.delta=np.empty(self.shape)
-        for i,h in enumerate(g.h):
-            self.base[i]=np.concatenate([np.moveaxis(f.parent.six(j,x,g.u,h),0,-2) for j,x in g.blocks])
-            self.delta[i]=np.concatenate([np.moveaxis(f.delta(j,x,g.u,h),0,-2) for j,x in g.blocks])
+        self.family=f
+        self.blocks=g.blocks
+        self.u=g.u
+        self.h=g.h.copy()
+        self.index=None
+        self.cached=None
+
+    def pair(self,i):
+        if i!=self.index:
+            t=self.h[i]
+            def frame(method):
+                return np.concatenate([np.moveaxis(method(j,x,self.u,t),0,-2) for j,x in self.blocks])
+            self.cached=(frame(self.family.parent.six),frame(self.family.delta))
+            self.index=i
+        return self.cached
+
     def __getitem__(self,key):
-        return self.base[key]+self.alpha*self.delta[key]
+        key=key if isinstance(key,tuple) else (key,)
+        first,rest=key[0],key[1:]
+        def at(k):
+            base,delta=self.pair(k)
+            return base+self.alpha*delta
+        if isinstance(first,(int,np.integer)):
+            return at(first)[rest]
+        indices=np.arange(len(self.h))[first]
+        if first is Ellipsis:return np.stack([at(i) for i in range(len(self.h))])[key]
+        return np.stack([at(i) for i in indices])[(slice(None),*rest)]
 
     def own_peaks(self, fractions):
         """Evaluate every scaled two-by-two Gram at its original physical labels."""
-        if np.any(self.delta[0] != 0):
+        initial,zero=self.pair(0)
+        if np.any(zero != 0):
             raise ValueError('changed derivatives at initial time')
         def dot(a,b):return np.einsum('...c,...c->...',a,b)
-        v0=self.base[0,...,1,:]
-        u0=self.base[0,...,2,:]
+        v0=initial[...,1,:]
+        u0=initial[...,2,:]
         e0,f0,g0=dot(v0,v0),dot(v0,u0),dot(u0,u0)
         l=1/np.sqrt(e0);gtilde=g0-f0*f0/e0
         if np.min(gtilde)<=0:raise ValueError('singular initial form')
         m=1/np.sqrt(gtilde);b=-m*f0/e0
         peaks=np.zeros(len(fractions))
-        for h in range(1,len(self.base)):
-            v,u=self.base[h,...,1,:],self.base[h,...,2,:]
-            dv,du=self.delta[h,...,1,:],self.delta[h,...,2,:]
+        for h in range(1,len(self.h)):
+            base,delta=self.pair(h)
+            v,u=base[...,1,:],base[...,2,:]
+            dv,du=delta[...,1,:],delta[...,2,:]
             aa=(dot(v,v)-e0,2*dot(v,dv),dot(dv,dv))
             bb=(dot(v,u)-f0,dot(dv,u)+dot(v,du),dot(dv,du))
             dd=(dot(u,u)-g0,2*dot(u,du),dot(du,du))
@@ -64,10 +86,16 @@ def run(C,a,geom,ceiling):
     ref=base.original
     if base.space.parent.physical!=s.parent.physical or not np.array_equal(base.controls,c):
         raise ValueError('native canonical factory and current physical field differ')
-    def family(alpha):return L.Family(base,d,alpha,a.layer,a.width)
+    inputs=(a.original_factory,q.warm,q.shoulder,q.parent,*a.native_inputs)
+    layers=imp('3f95_r262_frozen_physical_composition')
+    native=base
+    if a.continue_parent is not None:
+        base=layers.chain(a.continue_parent,native,inputs)
+        if base.original.metric_id!=ref.metric_id:raise ValueError('changed induced initial form')
+    def family(alpha):return L.Family(layers.view(base,native),d,alpha,a.layer,a.width)
     if a.independent is not None:
-        parent=L.local('3f95_r262_same_initial_physical_layers').load_family(
-            a.independent,a.original_factory,q.warm,q.shoulder,q.parent,*a.native_inputs)
+        parent=layers.chain(a.independent,native,inputs)
+        if parent.identity['native']!=base.physical:raise ValueError('different physical parent for comparison')
         if parent.original.metric_id!=ref.metric_id:raise ValueError('independent reconstruction changed initial metric')
         s.parent=parent
         g=C.R.B.Grid(s,q.radial+17,q.angles+31,q.phases+6,.137,'independent-restoration')
@@ -93,6 +121,61 @@ def run(C,a,geom,ceiling):
     f=family(Fraction(0));s.parent=f
     specs=[(q.radial,q.angles,q.phases,.5),(q.radial+5,q.angles+13,q.phases+2,.231),
            (q.radial+11,q.angles+25,q.phases+4,.137),(q.exchange_radial,q.exchange_angles,q.exchange_phases,.137)]
+    def save(f,alpha):
+        q.out.mkdir(parents=True,exist_ok=True)
+        rec=dict(method=a.layer,alpha=[alpha.numerator,alpha.denominator],width=[a.width.numerator,a.width.denominator],
+                 parent_archive=stage.digest(q.warm),parent_physical=base.physical,physical=f.physical)
+        if a.continue_parent is not None:
+            rec.update(parent_definition=os.path.relpath(a.continue_parent.resolve(),q.out.resolve()),
+                       parent_definition_sha=stage.digest(a.continue_parent))
+        if d is not None:
+            rec.update(layer_file='physical-layer.npz',layer_archive=stage.digest(a.rays))
+            tmp=q.out/'physical-layer.new.npz'
+            shutil.copyfile(a.rays,tmp)
+            if stage.digest(tmp)!=rec['layer_archive']:raise ValueError('incomplete archived direction')
+            tmp.replace(q.out/'physical-layer.npz')
+        tmp=q.out/'physical-layer.new.json'
+        tmp.write_text(json.dumps(rec,sort_keys=True)+'\n');tmp.replace(q.out/'physical-layer.json')
+    if a.sequential_scalar is not None:
+        import gc
+        from types import SimpleNamespace
+        alpha=a.sequential_scalar
+        if not 0<alpha<=1 or not a.fixed_gram:raise ValueError('fixed-metric dyadic scalar required')
+        zero=np.zeros_like(c);obs=[];grids=[];guards=[];rows=[[],[]]
+        child=family(alpha)
+        for i,(v,u,t,o) in enumerate(specs):
+            s.parent=base
+            g=C.R.B.Grid(s,v,u,t,o,'physical-layer-'+str(i))
+            grids.append(SimpleNamespace(h=g.h,u=g.u,blocks=g.blocks))
+            g.base=Frames(g,f)
+            obs.append(g.base.own_peaks([Fraction(0),alpha]).tolist())
+            for k,(weight,physical) in enumerate(((0,base),(alpha,child))):
+                s.parent=physical;g.base.alpha=float(weight)
+                rows[k].append(g.evaluate(zero))
+            for ag,ih,ix,iu,sg,pv,pw,floor in ret:
+                if int(ag)==i:
+                    if ih!=0:raise ValueError('changed initial ray')
+                    jets=g.base[0,int(ix),int(iu)]
+                    guards.append(C.curvature_functional(jets,np.array([pv,pw]),sg)-floor)
+            del g
+            gc.collect()
+        if imp('3f95_r262_positive_branch_mean').grid_signature(grids)!=sig or len(guards)!=len(ret):
+            raise ValueError('lost physical grid or retained ray')
+        s.parent=child;m=s.material(zero);r=rows[1]
+        prior,after=np.array(obs).T
+        ok=(max(after)<max(prior)*(1-1e-9) and max(z['peak'] for z in r)<=ceiling and geom(s,r,m)
+            and all(z['normal_pose_max_debt']<=1e-8 and z['minimum_area']>1e-4 for z in r)
+            and min(guards)>=0 and m['material_lower']>=s.material_floor+s.material_headroom)
+        if a.require_paired_decrease:
+            ok=ok and max(z['peak'] for z in r)<max(z['peak'] for z in rows[0])*(1-1e-8)
+        print(json.dumps(dict(stage='sequential true four-grid physical step',initial_metric=ref.metric_id,
+            parent=base.physical,child=child.physical,alpha=str(alpha),material_grid=sig,retained=len(guards),
+            retained_min=min(guards),fixed_parent=prior.tolist(),fixed_child=after.tolist(),accepted=bool(ok),
+            K=max(z['K'] for z in r),material=m['material_lower'],pose=max(z['normal_pose_max_debt'] for z in r),
+            worst=max(z['coorientation_max_debt'] for z in r),points=sum(z['all_material_time_points'] for z in r),
+            mean=sum(z['positive_debt_sum_squared'] for z in r)/sum(z['all_material_time_points'] for z in r))),flush=True)
+        if ok:save(child,alpha)
+        return
     gs=[C.R.B.Grid(s,v,u,t,o,'physical-layer-'+str(i)) for i,(v,u,t,o) in enumerate(specs)]
     if imp('3f95_r262_positive_branch_mean').grid_signature(gs)!=sig:raise ValueError('foreign material grid')
     zero=np.zeros_like(c)
@@ -134,12 +217,7 @@ def run(C,a,geom,ceiling):
                  field=f.physical,accepted=bool(ok),ranking=('fixed induced Gram' if a.fixed_gram else 'paired mean discovery'),
                  actual_fixed_peaks=own[alpha],own_initial_metric=ref.metric_id,**r)
         if ok:
-            rec=dict(method=a.layer,alpha=[alpha.numerator,alpha.denominator],width=[a.width.numerator,a.width.denominator],
-                     parent_archive=stage.digest(q.warm),parent_physical=base.physical,physical=f.physical)
-            if d is not None:
-                rec.update(layer_file='physical-layer.npz',layer_archive=stage.digest(a.rays))
-                shutil.copyfile(a.rays,q.out/'physical-layer.npz')
-            (q.out/'physical-layer.json').write_text(json.dumps(rec,sort_keys=True)+'\n')
+            save(f,alpha)
             return
 
 
@@ -152,6 +230,8 @@ def main():
     p.add_argument('--require-paired-decrease',action='store_true')
     p.add_argument('--fixed-gram',action='store_true')
     p.add_argument('--independent',type=Path)
+    p.add_argument('--continue-parent',type=Path)
+    p.add_argument('--sequential-scalar',type=Fraction)
     a,rest=p.parse_known_args()
     reg=argparse.ArgumentParser(add_help=False,allow_abbrev=False)
     reg.add_argument('--family-factory',dest='original_factory',type=Path,required=True)
