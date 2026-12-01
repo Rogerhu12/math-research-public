@@ -443,3 +443,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：固定A(z)=Σχ(b)φ(z+b/137)给Φ137:X0(32·137²)→E137/Q，微分常数仍cφ；实际两有序水平边的其余136邻点逐个对齐。Weil框经degree f搬运给εf=ε1χ137(f)，故每个Artin标签的点群等式兼容真norm、全Hall及2(1−c)先行。 [完整证明](../results/R1082-the-complete-136-term-genus-sum-is-an-integral-point-on-the-fixed-twist-at-level-32-times-137-squared.md)。
 
 已证明：新ℓ split K−7、inert I、χ137ℓ=−且p^a∥ℓ−1；一侧ray对β/barβ digit=1/0，真环digit1。固定E137 split norm保两Fr，下降后−2（原136属模型+2），ℓ全H¹=0且usual首矩判据不变。χ1=νΛρ、χ2=ν(ρc)⁻¹给原γΛη及固定Λ；两theta ℓ-conductor恰1、Satake比−1为TW-distinct。 [完整证明](../results/R1082-a-split-regular-ring-prime-and-two-single-prime-theta-characters-for-the-class-number-one-input.md)。
+
+已证明：固定137 split Hom(O,Λ)真双Whittaker值137/136与紧平均136/138给线性137·138/136²；恢复全136后p单位。7处完整两U不变坐标给平均1/4及+4倍数。2处保原length5旧箭和2⁻5/2 ξ+(2)^5，反旗交换坐标；全部相位明确。 [完整证明](../results/R1082-the-three-fixed-finite-theta-tests-for-the-class-number-one-137-genus.md)。
