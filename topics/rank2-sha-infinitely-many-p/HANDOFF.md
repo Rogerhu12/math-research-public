@@ -36,7 +36,7 @@ ordinary ray p split KI、χ137=−：whole usual检测、sameq W′unit、log/p
 
 固定原136/全dyadic微分的ST整测度A满足A(−1)=真Y及A²=C·两native Katz，原MC给A′0非零或vY=1即usual Sha有限；vY=1等价单δ₂^(p−1)f(i)恰一位p。单marked Hida族θ^k评价J²=单位×原单Katz，另一因子固定临界B_k。真实3-neighbor/St mod3与Tunnell411=(r8,r32)=(72,40)已证B1≠0，故固定k=1可用。完整J′0非零或vJ(−1)=1足够，但无穷p导数仍未证。[两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)，[单族](results/R1082-one-marked-gaussian-hida-family-isolates-the-original-katz-branch-up-to-a-unit.md)。
 
-原K−7大素因子q圈全迹S非挠，真实r=vX(S)<e/2且r偶。范数核A的完整Hall系统给O秩一和whole usual ShaA=J⊕J；整p处Kummer/CT、q惯性交换子及全混合点已给正usual Selmer基，并能逐个指定原Sha类由无穷jointly disjoint真degree-p Heegner字段分裂（含Q实子域）。j导子每条满方向的原点可由固定整消除子真除z^(j−1)，全Euler族一并除，长度上界改善为w=r_C−(j−1)。加标至少e−w个低枝w′≤w；同号必降w、交替可不降。全局首项b_c=Σ_(i=1)^ρ c^i v_i、ρ≤w+1，在ρ=w+1时v1新sing非零。d=2、w=0和原全Sha有限仍待。[完整旧Hall/局部档链](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[Selmer基](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)，[指定类](results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)。
+原K−7大素因子q圈全迹S非挠，真实r=vX(S)<e/2且r偶。范数核A的完整Hall系统给O秩一和whole usual ShaA=J⊕J；整p处Kummer/CT、q惯性交换子及全混合点已给正usual Selmer基，并能逐个指定原Sha类由无穷jointly disjoint真degree-p Heegner字段分裂（含Q实子域）。j导子每条满方向的原点可由固定整消除子真除z^(j−1)，全Euler族一并除，长度上界改善为w=r_C−(j−1)。加标至少e−w个低枝w′≤w；同号必降w、交替可不降。全局首项b_c=Σ_(i=1)^ρ c^i v_i、ρ≤w+1，在ρ=w+1时v1新sing非零。另同一t任深p^a真高Hall至少e−w支π阶≤p^(a−1)(w+1)，全部浅transverse保留；整段长度p^(a−1)首项为次数≤w+2全局多项式。每个同t中间层cor像非零嵌套，t横向cor同构而旧split需逐支。d=2、w=0和原全Sha有限仍待。[完整旧Hall/局部档链](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[Selmer基](results/R1082-a-basis-of-the-original-positive-selmer-group-from-successive-complete-hall-points.md)，[指定类](results/R1082-prescribing-an-individual-sha-class-by-independent-complete-conductor-heegner-fields.md)。
 
 ## E219：较小原扭曲地方
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-deep-hall-long-selmer-polynomial-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-one-prime-all-depths-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-deep-hall-long-selmer-polynomial](results/R1082-the-bounded-degree-polynomial-of-long-selmer-classes-on-the-deep-hall-branches.md)：真同t深高支首项在长度l=p^(a−1)的同一marked Selmer中组成次数≤w+2全局多项式，矩由完整pF_hW整等式给出；至少一残项非零，未付独立或原whole Sha。 正文b45cc0a4b52c8ee1e522c294b0c0b2afcbf66fd7；执行端不可用期间依根8/17以Contents小文本发表。
+[original-one-prime-all-depths-norm](results/R1082-a-single-auxiliary-prime-supplies-hall-points-and-nonzero-corestriction-at-every-intermediate-depth.md)：同一t的全部j≤a真中间Hall层同时成立，Shapiro给全部marked E[p]群，cor像非零嵌套、t横向cor同构；oldsplit逐支条件不能由总和代替。 正文4493107351198b24c867217e3e6d0676180637e0；执行端不可用期间依根8/17以Contents小文本发表。
