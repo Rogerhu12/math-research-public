@@ -1,0 +1,27 @@
+{
+  "schema": "run165-root-only-original-first-launch-request-v1",
+  "status": "INACTIVE_MAIN_SOURCE",
+  "authorize": "DO_NOT_START",
+  "source_commit": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
+  "admin_source_commit": "",
+  "admin_control_ref": "visible-larger-run165-control",
+  "packet_manifest": {
+    "path": ".github/administrative/visible-larger-run165/run165-packet-manifest.json",
+    "bytes": 9104,
+    "git_blob_sha": "434aa053cd4b911da8cbc8061aa8fa6ded8c7d5d",
+    "sha256": "c90c6305a5302128172ad69ca2ba13f21f051dfca1efb35402f76b8feaab78d0"
+  },
+  "launcher_source_sha256": "ebd8d4c829f11a61ee9463198850376297b21d2ad2aeaf9297d72de1089163d0",
+  "scope": "Root binds actual S and A only through separate ordinary publication and a dedicated launch request. Main request remains INACTIVE. No scientific dispatch is made by preparation.",
+  "inputs_when_active": {
+    "root_run": "",
+    "phase": "design",
+    "parent_run": "",
+    "parent_attempt": "1",
+    "parent_phase": ""
+  },
+  "original_budget": "12 complete D1-D3 designs, one selected frozen moving reservoir and strictly fixed initial metric, F1-F3 with all original steps, enlarged no-alias full angular samples, every original audit phase and five original whole meshes.",
+  "existing_run_policy": "Never rerun an ambiguous first-launch POST. Read actual intent/dispatch receipts and existing selected-workflow runs; continue only true complete original parents.",
+  "science_started": false,
+  "actual_scientific_run": null
+}

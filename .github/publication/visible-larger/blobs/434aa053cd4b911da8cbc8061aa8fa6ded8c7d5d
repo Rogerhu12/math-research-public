@@ -1,0 +1,184 @@
+{
+  "schema": "run165-complete-independent-packet-identities-v1",
+  "prepared_utc": "2026-12-01 17:30:14 UTC",
+  "repository": "Rogerhu12/math-research-public",
+  "status": "SCIENCE_PUBLISHED_ADMIN_PREPARED",
+  "original_scientific_source_commit": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
+  "scientific_files_in_topic": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_reference.py",
+      "bytes": 4641,
+      "git_blob_sha": "62d22afd5dd7b39b6ce2dcc39e67f75af05fde2e",
+      "sha256": "dc9903b0004f7ffb6a1dae6dbd0d99f0a2b2b29ded72948d8f7154b919b829e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_section.py",
+      "bytes": 9256,
+      "git_blob_sha": "ffddcd4d232b73a15c3d34ee287f091c8e82c1a3",
+      "sha256": "e0051389dd486e3e34d99578732dd1f65c18eeb022c45cfd51fb23a389284809"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_geometry.py",
+      "bytes": 6944,
+      "git_blob_sha": "ac3c94584b990fb7ae86f438e5f1f0e8b9d1cc3c",
+      "sha256": "0616058f2f3e0bdef9c8f2a11bcf1e443f9f165886480eee2c8d681a51e1ddc6"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_solver.py",
+      "bytes": 17609,
+      "git_blob_sha": "f5cb2f0ff141b8745ec1e8f4e8801e875ea1811c",
+      "sha256": "9d73eb73aa52ad3b219977c11e91f735504b27052f5b923789018a6ededbbde5"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_stream.py",
+      "bytes": 12617,
+      "git_blob_sha": "bfe50197edfc610e096a03a81bf4739af57faf12",
+      "sha256": "314345d5a4e008897fa66ed87e91877c6bc38bccce96c35cfa6111d9b20a0766"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/closed_laurent_sections/laurent_audit.py",
+      "bytes": 31516,
+      "git_blob_sha": "4154b5cd99f6d2a477ae6a5e1b04204406e4c8ac",
+      "sha256": "1cbe45b7cb8e34564d5c17e5d2c5e1e7b7218184d94631c07e0a82594ce71868"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-parameters.json",
+      "bytes": 15392,
+      "git_blob_sha": "59141cf027d6069a17f6889d80027b37c940ed59",
+      "sha256": "c109ce31972de5760e14a19e31cbc3f9c42c3bc539c77cd9c6eefac8f694daa9"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-joint-frozen-metric.md",
+      "bytes": 21391,
+      "git_blob_sha": "948459529fcfb165380809ab95fb1ede92728ce8",
+      "sha256": "a1f71c070e39803d9b357221a26f955a6e6603fee047c844b70203f140ef88e4"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-request.json",
+      "bytes": 23130,
+      "git_blob_sha": "4948f9582544980724109a17e3a4eb5498ef4008",
+      "sha256": "c33ccd517606ceb6bb49c78b0d64a1e0a33f19808213609b272559bb69cd2233"
+    }
+  ],
+  "administrative_files": [
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_topic_metadata_census.py",
+      "bytes": 11970,
+      "git_blob_sha": "2be97fc4eae54c558149654401e635a294a664c0",
+      "sha256": "acbc1d23495568e2f38500182a7336da75bd795d92270be90115648a0bce2f42"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_admin.py",
+      "bytes": 21289,
+      "git_blob_sha": "d9023203fcfdf22145b21b899e8b20304f7bc474",
+      "sha256": "0a2678eddf36443064ef17a67a2030a8c048d6ce0d869644b2dbebca7fc7e792"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_producer.py",
+      "bytes": 21296,
+      "git_blob_sha": "f45a14dddfdf1492803f78215bf86dd4fd9b40ff",
+      "sha256": "7f87d04b8e75bb88e35be25f0ad7d8ed795acacb479cb2cc6a8661d2e4c2475c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_after_upload.py",
+      "bytes": 27539,
+      "git_blob_sha": "9ae99bd5608dcbe41ac2ee4b5929616269748ef9",
+      "sha256": "fa7da180777060efa54d0b26832a2596094df38a8eefb0259e96bf3da5342742"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run165-closed-laurent-sections.yml",
+      "bytes": 18223,
+      "git_blob_sha": "ce61f8eed37aa5cb09f7ab3b5faed467cf473501",
+      "sha256": "4626db897b15ed1ca150392efa2563e109b897606d8ed6ae24053f8acdfbf9c4"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-admin-config.json",
+      "bytes": 3690,
+      "git_blob_sha": "fa6398af358c4f568fc3e874be5f4f8341833e42",
+      "sha256": "fbdb1b4ec76aba6ee684bf3f10d7ce5bfbf24c4fa25254ea2ee1d526b2dc6d5c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-administration.md",
+      "bytes": 6889,
+      "git_blob_sha": "9c960cd0a7b4e91f3e747e502d1465715688d313",
+      "sha256": "21db2f397f1c3adf5c00d7e24c60fb60fb06fcf76d1eb77a450bf8d27d32077d"
+    }
+  ],
+  "bootstrap_code_files": [
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_first_launch.py",
+      "bytes": 20352,
+      "git_blob_sha": "f587a638a5b6ab1384d1dd87d7ea7d6183b86a91",
+      "sha256": "ebd8d4c829f11a61ee9463198850376297b21d2ad2aeaf9297d72de1089163d0"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run165-first-launch.yml",
+      "bytes": 3623,
+      "git_blob_sha": "c22167c668a869e182687100e04a4b4287a77af6",
+      "sha256": "0985ec6a40b333286f5f4c51e44fe014588c41166ee3beb54895271077e49d2b"
+    }
+  ],
+  "scientific_topic_bytes": 189047,
+  "independent_new_scientific_bytes": 142496,
+  "administrative_execution_file_bytes": 110896,
+  "bootstrap_code_file_bytes": 23975,
+  "scientific_author_delivery": {
+    "path": "topics/visible-flex-larger-amplitude/computations/laurent-spatial-sections-delivery.json",
+    "bytes": 4068,
+    "git_blob_sha": "b7bf2570b14df0fbfc2c1d6657e990fdda9dff3c",
+    "sha256": "4956eb13b25c094954f55fd722dd2778ace565a585e9b9fbaa8088d3b9a76db6"
+  },
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "first_dispatch": {
+    "workflow": ".github/workflows/visible-larger-run165-closed-laurent-sections.yml",
+    "control_ref": "visible-larger-run165-control",
+    "bootstrap_workflow": ".github/workflows/visible-larger-run165-first-launch.yml",
+    "bootstrap_ref": "visible-larger-run165-launch",
+    "main_request": ".github/administrative/visible-larger-run165/run165-first-launch-request.json",
+    "source_commit": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
+    "admin_source_commit": null,
+    "root_run": "",
+    "phase": "design",
+    "parent_run": "",
+    "parent_attempt": "1",
+    "parent_phase": ""
+  },
+  "acyclic_identity_scope": {
+    "manifest_self": "Exact whole identity is bound by the detached final delivery and INACTIVE first-launch request.",
+    "bootstrap_request": "Its exact prepared whole identity is bound by the final detached delivery. The actual active copy has a different whole bytes/Git/SHA identity recorded by the actual launcher.",
+    "bootstrap_code": "Both whole executable files are bound here and compared on current main, fixed A and actual push-event checkout."
+  },
+  "template_administration": {
+    "run": 164,
+    "final_administrative_delivery": {
+      "path": ".github/publication/visible-larger/run164-complete-administrative-delivery.json",
+      "bytes": 12347,
+      "git_blob_sha": "9001d980cae364d54492b329aac85a2498630484",
+      "sha256": "ba0368a5aad1bb1233f86e7c43512082e3a84743ca7d7f2636581e520202c101"
+    }
+  },
+  "administrative_changes": [
+    "Independent Run165 refs, file names, first launch, ordinary notes, workflow registration and complete inputs.",
+    "Science uses the unchanged neutral paths from the author's Run165 request. The worker exports LAURENT_SOURCE_COMMIT and LAURENT_ROOT_RUN in addition to the numbered administrative environment.",
+    "The entire streamed raw is retained down to its last atomic tile. Mid-iteration progress is visible without importing the scientific module. A restored microstate with zero completed outer steps is still its original parent.",
+    "Missing receipts and metadata errors are administrative gaps; scientific failure requires the actual child nonzero return code, PID and complete console identity.",
+    "The fixed original source is read independently on main and S, every checksum tested; administrative release needs the later distinct immutable A."
+  ],
+  "science_started": false,
+  "topic_complete": false
+}
