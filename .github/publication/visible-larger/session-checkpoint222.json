@@ -1,0 +1,374 @@
+{
+  "schema": "visible-larger-exact-continuation-222",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "recorded_utc": "2026-12-01 18:50:28 UTC",
+  "previous_checkpoint": {
+    "role": "Exact continuation: ordinary220 actual main proofs; isolated163 A2 pending; original runs and complete review",
+    "path": ".github/publication/visible-larger/session-checkpoint221.json",
+    "name": "session-checkpoint221.json",
+    "bytes": 21435,
+    "sha256": "a094fa3ada51346a1423a2a8675db594bf4e2c0069e8e11fe0d252385e770273",
+    "git_blob_sha": "15ef590541a3ed6a8abdd15a669da6f187f55590"
+  },
+  "topic_complete": false,
+  "root_latest_actual_local_pull": {
+    "actual_pull_utc": "2026-12-01T18:17:09.704357+00:00",
+    "head": "1aac51dd9bb0084a977baa240375d8e270588dd8",
+    "repo": "/dev/shm/visible-larger-e4e2a2bf-public220",
+    "before": "e67a9ba35210e3e2501ecc3fa70d672f54ce5f89",
+    "readmes_unchanged": true,
+    "readme_git_blobs": {
+      "root": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topic": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    }
+  },
+  "last_native_attempt": {
+    "actual_time": "2026-12-01T18:45:38Z",
+    "action": "pwd",
+    "error": "No usable execution environment is available",
+    "not_pull": true
+  },
+  "actual221": {
+    "run": 46716800336,
+    "job": 142890987784,
+    "status": "completed",
+    "conclusion": "success",
+    "A2": "96ce38cab865a4000eeed9e8f08cc569c87fe857",
+    "facts_note": "22304e45e40e3ce13e38221c6ee6e2f25ab0a3b5",
+    "six_A2_source_identities": [
+      {
+        "path": ".github/administrative/visible-larger-run163/run163_admin.py",
+        "bytes": 21621,
+        "sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
+        "same": true
+      },
+      {
+        "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
+        "bytes": 46958,
+        "sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
+        "same": true
+      },
+      {
+        "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
+        "bytes": 16819,
+        "sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
+        "same": true
+      },
+      {
+        "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
+        "bytes": 19286,
+        "sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
+        "same": true
+      },
+      {
+        "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
+        "bytes": 14343,
+        "sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
+        "same": true
+      },
+      {
+        "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+        "bytes": 2749,
+        "sha": "07af4a327e4631278033244a9179c929d5e64f62",
+        "same": true
+      }
+    ],
+    "whole_log": "Not yet metadata qualified / not whole-read"
+  },
+  "pending222": {
+    "control": "filled by actual control mutation",
+    "batch": {
+      "role": "Independent ordinary Run163 recovery single-launch bootstrap B",
+      "path": ".github/publication/visible-larger/batch.json",
+      "name": "batch.json",
+      "bytes": 5329,
+      "sha256": "3287bfbe9b66ab54c0ae9ea7636fd0799fdcad6838a9dc648fabbf7fb3272d7b",
+      "git_blob_sha": "0767c97901d5c7b1a7dc167127670ff0efc7f5c4"
+    },
+    "bootstrap": {
+      "schema": "run163-lost-runner-independent-first-launch-delivery-v1",
+      "files": [
+        {
+          "path": ".github/administrative/visible-larger-run163/run163_lost_runner_first_launch.py",
+          "bytes": 23716,
+          "git_blob_sha": "8b87a7468e3d8bfb75203e28bc51616e5f6298c0",
+          "sha256": "86e07ee02b8403700eada4ba77adab85268dc7552ff27ed88db949b774868524"
+        },
+        {
+          "path": ".github/workflows/visible-larger-run163-lost-runner-first-launch.yml",
+          "bytes": 3897,
+          "git_blob_sha": "042d72795dedddbf7a0298b3fa86dd2276c4fe7c",
+          "sha256": "75fd6e0d1af026f73e913df58ef4ea9b4706aabfa63591d07b00dbebb7211cce"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-first-launch-request.json",
+          "bytes": 2890,
+          "git_blob_sha": "cbde3725e4547663298876bcf1b600e3cbfc0f9a",
+          "sha256": "d7561d3a93135a01d0ab45ea450132707c84339f0c381cae7d7fd854db7d3ac1"
+        }
+      ],
+      "status": "PREPARED_MAIN_DO_NOT_START_NO_DISPATCH",
+      "independence": "Publish these three files in a separate ordinary bootstrap commit B. The already reviewed six-file A2 recovery packet and the original scientific S are unchanged.",
+      "fixed_recovery_manifest": {
+        "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+        "bytes": 2749,
+        "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
+        "sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635"
+      },
+      "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+      "original_root_run": "46643287633",
+      "seed": 0,
+      "activation": {
+        "branch": "visible-larger-run163-lost-runner-launch",
+        "active_request_is_child_of_real_published_B": true,
+        "only_changed_path": ".github/administrative/visible-larger-run163/run163-lost-runner-first-launch-request.json",
+        "fill_actual_admin_source_commit_A2": true,
+        "fill_actual_bootstrap_source_commit_B": true,
+        "authorize": "START_ONLY_ORIGINAL_RUN163_SEED00_RECOVERY",
+        "control_ref_must_point_exactly_to_A2": true
+      },
+      "dispatch": {
+        "only_workflow": "visible-larger-run163-lost-runner-recovery.yml",
+        "exact_input_count": 5,
+        "intent_uploaded_before_actual_gh": true,
+        "actual_native_or_fallback_recovery_at_A2_prevents_duplicate": true,
+        "ambiguous_CLI_acceptance_never_retried": true
+      },
+      "scope": "Fallback only if root has not already attempted the native CLI; preparation performs no dispatch, no ref mutation and no scientific operation.",
+      "local_science_import_AST_fixture_or_pretest": false
+    },
+    "root_whole_static_review": {
+      "whole_helper_read": true,
+      "whole_workflow_read": true,
+      "whole_request_read": true,
+      "files": [
+        {
+          "path": ".github/administrative/visible-larger-run163/run163_lost_runner_first_launch.py",
+          "bytes": 23716,
+          "git_blob_sha": "8b87a7468e3d8bfb75203e28bc51616e5f6298c0",
+          "sha256": "86e07ee02b8403700eada4ba77adab85268dc7552ff27ed88db949b774868524"
+        },
+        {
+          "path": ".github/workflows/visible-larger-run163-lost-runner-first-launch.yml",
+          "bytes": 3897,
+          "git_blob_sha": "042d72795dedddbf7a0298b3fa86dd2276c4fe7c",
+          "sha256": "75fd6e0d1af026f73e913df58ef4ea9b4706aabfa63591d07b00dbebb7211cce"
+        },
+        {
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-first-launch-request.json",
+          "bytes": 2890,
+          "git_blob_sha": "cbde3725e4547663298876bcf1b600e3cbfc0f9a",
+          "sha256": "d7561d3a93135a01d0ab45ea450132707c84339f0c381cae7d7fd854db7d3ac1"
+        }
+      ],
+      "dispatch_not_attempted": true
+    },
+    "activation": "Only after actual ordinary B commit and no actual prior native/fallback dispatch. New A2 control ref exact96ce38...; child of B changes only inactive request on dedicatedlaunch branch."
+  },
+  "mathematics": {
+    "R1295": {
+      "time": "2026-12-01T18:45:38Z",
+      "whole_read": true,
+      "git": "35a725346b85d75e3a1b1d0b8c024c3d01994aef",
+      "conclusion": "Fixed inner strip; true two curved banks; symmetrizer/viscosity/high-order/period/whole signed tube reviewed. Small phase only, whole torus return and macro amplitude unpaid."
+    },
+    "R1295_file": {
+      "path": "topics/visible-flex-larger-amplitude/results/R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md",
+      "bytes": 22649,
+      "git_blob_sha": "35a725346b85d75e3a1b1d0b8c024c3d01994aef",
+      "sha256": "95f1efecc322d3b6b918f5b779ce812f725203bd6a8b284f0606f9e6e2b22fe4"
+    },
+    "R1296_file": {
+      "role": "R1296 actual quaternion-trace clarification",
+      "path": "topics/visible-flex-larger-amplitude/results/R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md",
+      "name": "R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md",
+      "bytes": 38734,
+      "sha256": "959f94c37b4e50137b0002be8dfb895f6dfd8e848ea61ae486d3d663c7345e3a",
+      "git_blob_sha": "6bb8c0e49d8c78e63f06931b85bdd549c8e25e83"
+    },
+    "R1296_review": "Complete root read plus capacity independent full review. Only clarified lifted SU(2) trace. Both results small-parameter full-width bordered strips; whole transverse return and macro amplitude unpaid.",
+    "pending_publication": "Legitimate completed Run76/82 report retirement needed first. Each full result independent ordinary CLI commit/push."
+  },
+  "capacity": {
+    "snapshot": "25cc1bceab970e291cd0718564be73f49f7a9da3",
+    "topic_bytes": 199982988,
+    "Run76": {
+      "status": "Root whole report/request/terminal proof read; all 15 science/parameter current identities verified, actual natural original completion and complete original independent R780 artifact retained; capacity agent preparing full qualification package",
+      "report_git": "4669c548a9b16d6eda08ceed14f5e35eb3a3ea2a",
+      "report_bytes": 52751,
+      "source": "610c7e7a716f2f05ff7506e1b1d046fcecd6f2aa",
+      "run": 46212626407,
+      "job": 141189507537,
+      "parent": {
+        "id": 15284672601,
+        "bytes": 106371761,
+        "sha256": "2d55cb1780e49c40b1d51605518f69d3ccd919505d0cc7d50bba3633c22de155",
+        "expired": false
+      },
+      "unchanged_scientific_files": [
+        {
+          "role": "script",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/conformal_inverse_shell_phase.py",
+          "bytes": 14843,
+          "git_blob_sha": "8f476c30954ec9861ede0d8722ba8647c2eca848",
+          "sha256": "6eb52a63c7ed536257da66f6356a3d3bf903d4cf323443c1e3b07054ed40c648",
+          "current_git": "8f476c30954ec9861ede0d8722ba8647c2eca848",
+          "current_bytes": 14843,
+          "same": true
+        },
+        {
+          "role": "inverse_material",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/conformal_inverse_material.py",
+          "bytes": 13160,
+          "git_blob_sha": "3ccdab5ba1833a4945d628a65513d4f8cddebc7f",
+          "sha256": "b364e998752c28d24abb6f1e921dad48e27624bb7baf7e2a74b21ff71fc51246",
+          "current_git": "3ccdab5ba1833a4945d628a65513d4f8cddebc7f",
+          "current_bytes": 13160,
+          "same": true
+        },
+        {
+          "role": "inverse_tangent",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/conformal_inverse_tangent.py",
+          "bytes": 5539,
+          "git_blob_sha": "c52425a1fb607bcda338f978c992953174a62196",
+          "sha256": "21b04ee34fdb0140e8341ce329a86edc7c1546f1256122608951c3d2cc2a8102",
+          "current_git": "c52425a1fb607bcda338f978c992953174a62196",
+          "current_bytes": 5539,
+          "same": true
+        },
+        {
+          "role": "inverse_world",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/conformal_inverse_world.py",
+          "bytes": 4242,
+          "git_blob_sha": "70cd3a4710a7e763bcf82f2b4801055ac56eb4cd",
+          "sha256": "d6f18d48db6361448dd221a20d2b5f332525fcdb593eb70ea06031ff16e3bfe9",
+          "current_git": "70cd3a4710a7e763bcf82f2b4801055ac56eb4cd",
+          "current_bytes": 4242,
+          "same": true
+        },
+        {
+          "role": "inverse_system",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/conformal_inverse_system.py",
+          "bytes": 13575,
+          "git_blob_sha": "23e0def7448d04996841d4a24d17671a5e235dda",
+          "sha256": "6f2ec607c0cf6a25f7bf9bfb4264c3a47dd24c863d93cf49d2e2c8b19895a373",
+          "current_git": "23e0def7448d04996841d4a24d17671a5e235dda",
+          "current_bytes": 13575,
+          "same": true
+        },
+        {
+          "role": "parameters",
+          "path": "topics/visible-flex-larger-amplitude/computations/conformal-inverse-shell-design-v1.json",
+          "bytes": 6530,
+          "git_blob_sha": "28ff7808a01e78507e646d75f6b89d98bbd313fb",
+          "sha256": "fb3a81e498c279adc4aea789f54afce704845a0da640ffd697d0d15777e57b52",
+          "current_git": "28ff7808a01e78507e646d75f6b89d98bbd313fb",
+          "current_bytes": 6530,
+          "same": true
+        },
+        {
+          "role": "potential",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_global_potential.py",
+          "bytes": 9863,
+          "git_blob_sha": "fc365c908db7337a07d1bd02d3f757db4243650a",
+          "sha256": "c02e6c9722408e490a8acd6bb6970d1d5610ae21bbaa3cc39aea7c4f36e288a5",
+          "current_git": "fc365c908db7337a07d1bd02d3f757db4243650a",
+          "current_bytes": 9863,
+          "same": true
+        },
+        {
+          "role": "system",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_projected_gauss_system.py",
+          "bytes": 7421,
+          "git_blob_sha": "b0b4765ce015c5f83b865265fee78d40aa63d326",
+          "sha256": "7a1900cc0234117d1448458a232528f16caf42fad41eaab237b6f877a7028baa",
+          "current_git": "b0b4765ce015c5f83b865265fee78d40aa63d326",
+          "current_bytes": 7421,
+          "same": true
+        },
+        {
+          "role": "development",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_world_development.py",
+          "bytes": 8290,
+          "git_blob_sha": "25bbe93fea8b3d1a28dc6fe62d71d0839be62815",
+          "sha256": "98c3d9df252e9ec6e12988ba10f3893cca72c607df4e650bf3448ae93d0a74ed",
+          "current_git": "25bbe93fea8b3d1a28dc6fe62d71d0839be62815",
+          "current_bytes": 8290,
+          "same": true
+        },
+        {
+          "role": "material",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_two_valley_material.py",
+          "bytes": 14688,
+          "git_blob_sha": "9defa3317157a62a8d62d768d81c7c48cc92274e",
+          "sha256": "730e72f56fe168bac1163fed959e20f49918a9751b1e3191b256421c8c0d0678",
+          "current_git": "9defa3317157a62a8d62d768d81c7c48cc92274e",
+          "current_bytes": 14688,
+          "same": true
+        },
+        {
+          "role": "rigid_caps",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_rigid_grip_and_eccentric_cap.py",
+          "bytes": 7002,
+          "git_blob_sha": "a601e56537703c44b70e9f03373f57450b416596",
+          "sha256": "22e6af252c7f7424b1c5f543c821697d1a32f78c19a67e5155538cdc3905598d",
+          "current_git": "a601e56537703c44b70e9f03373f57450b416596",
+          "current_bytes": 7002,
+          "same": true
+        },
+        {
+          "role": "export_source",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_closed_sphere_terminal.py",
+          "bytes": 13764,
+          "git_blob_sha": "9fc1c9a3c0d0321d83c8382f8ba6704f0b25e1e8",
+          "sha256": "9565dffe855ea51430c101ef6e09e45b0232de373fd9435a5b857751c2b39bf0",
+          "current_git": "9fc1c9a3c0d0321d83c8382f8ba6704f0b25e1e8",
+          "current_bytes": 13764,
+          "same": true
+        },
+        {
+          "role": "terminal_mesh",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+          "bytes": 16874,
+          "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+          "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+          "current_git": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
+          "current_bytes": 16874,
+          "same": true
+        },
+        {
+          "role": "mesh_geometry",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+          "bytes": 8315,
+          "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+          "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+          "current_git": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
+          "current_bytes": 8315,
+          "same": true
+        },
+        {
+          "role": "continuous_shape_certificate",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r820_global_shape_certificate.py",
+          "bytes": 11643,
+          "git_blob_sha": "bf1df5de7182d5c36b9246a26730f84bf4f3efb3",
+          "sha256": "1da0f5d052f0b0795b6b872094f3e3b55cffdc16a413caea7ee5417424a6f268",
+          "current_git": "bf1df5de7182d5c36b9246a26730f84bf4f3efb3",
+          "current_bytes": 11643,
+          "same": true
+        }
+      ]
+    },
+    "Run82": "Natural-completion pointer read; candidate report/request not yet whole read or qualified. Do not retire before full review.",
+    "Run98_protected": {
+      "reason": "Original process terminal exit unknown, cancelled with only partial inventory; not completed re-computable terminal report.",
+      "path": "notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json"
+    }
+  },
+  "next": [
+    "Obtain actual222 ordinary bootstrap B; check no prior recovery; activate only one documented CLI path",
+    "Publish qualified Run76 retirement, R1295, qualified Run82 retirement, R1296 each ordinary separately",
+    "Read new Run165 43110B full delta and continue original159/160/164/165 budgets",
+    "Retry native and perform real root pull by19:17:09Z; immediately inspect actual dual-README diff if changed",
+    "Whole-torus sign-changing interfaces/return and finite macro motion remain active research"
+  ]
+}

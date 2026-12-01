@@ -1,0 +1,52 @@
+{
+  "schema": "run163-root-only-lost-runner-recovery-first-launch-request-v1",
+  "status": "INACTIVE_MAIN_SOURCE",
+  "authorize": "DO_NOT_START",
+  "source_commit": "ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e",
+  "original_root_run": "46643287633",
+  "seed": 0,
+  "admin_source_commit": "",
+  "bootstrap_source_commit": "",
+  "admin_control_ref": "visible-larger-run163-recovery-control",
+  "packet_manifest": {
+    "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
+    "bytes": 2749,
+    "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
+    "sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635"
+  },
+  "launcher_source_sha256": "86e07ee02b8403700eada4ba77adab85268dc7552ff27ed88db949b774868524",
+  "bootstrap_code_files": [
+    {
+      "path": ".github/administrative/visible-larger-run163/run163_lost_runner_first_launch.py",
+      "bytes": 23716,
+      "git_blob_sha": "8b87a7468e3d8bfb75203e28bc51616e5f6298c0",
+      "sha256": "86e07ee02b8403700eada4ba77adab85268dc7552ff27ed88db949b774868524"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run163-lost-runner-first-launch.yml",
+      "bytes": 3897,
+      "git_blob_sha": "042d72795dedddbf7a0298b3fa86dd2276c4fe7c",
+      "sha256": "75fd6e0d1af026f73e913df58ef4ea9b4706aabfa63591d07b00dbebb7211cce"
+    }
+  ],
+  "activation": {
+    "dedicated_launch_branch": "visible-larger-run163-lost-runner-launch",
+    "authorize_when_active": "START_ONLY_ORIGINAL_RUN163_SEED00_RECOVERY",
+    "ordinary_root_publication_only": true,
+    "active_child_changes_only_this_request_from_published_bootstrap_B": true,
+    "actual_A2_and_B_required": true
+  },
+  "scope": "Fallback only if root has not already attempted the native recovery CLI. Main remains inactive. The six-file recovery A2 is not changed by these independent bootstrap files. Actual A2 and bootstrap B are filled only after their separate ordinary publications.",
+  "exact_recovery_inputs_when_active": {
+    "admin_source_commit": "THE_ACTUAL_REVIEWED_A2",
+    "recovery_manifest_sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635",
+    "authorize_recovery": "RECONSTRUCT_ONLY_ORIGINAL_RUN163_SEED00",
+    "parent_run": "",
+    "parent_attempt": "1"
+  },
+  "original_budget": "Only original seed00 reconstructs full D1-D3 after documented lost state; all eleven original completed parents remain unchanged. Recovery A2 then restores complete twelve parents before original unique freeze, all F1-F3 and all original audits.",
+  "existing_run_policy": "Any actual recovery workflow_dispatch at this A2 on any branch, including a native CLI launch, prevents a duplicate first dispatch. Ambiguous CLI acceptance is recorded and never retried.",
+  "science_started": false,
+  "actual_recovery_run": null,
+  "preparation_science_import_AST_fixture_or_pretest": false
+}

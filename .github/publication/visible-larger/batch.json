@@ -1,50 +1,29 @@
 {
-  "base_main": "4a2562c1470c4aa8e83335e5c70bdfe92e9b052d",
+  "base_main": "25cc1bceab970e291cd0718564be73f49f7a9da3",
   "items": [
     {
-      "id": "RECOVERY163A2",
-      "message": "infra(visible-larger): recover only documented lost Run163 seed00 with all eleven true parents retained",
+      "id": "BOOTSTRAP163B",
+      "message": "infra(visible-larger): prepare independent single CLI launch for original Run163 lost seed recovery",
       "files": [
         {
-          "path": ".github/administrative/visible-larger-run163/run163_admin.py",
-          "bytes": 21621,
-          "git_blob_sha": "b32213490215562f2865c6738dd3878ee4e08b7b",
-          "sha256": "47c4e886c6b4690fc981d0dfac88f558b43a88a7d8c89b1a7ba00c23ecf3e7e0",
-          "expected_sha": "f686ab4c46a328961150a30add5f5551ba2c6f38"
-        },
-        {
-          "path": ".github/administrative/visible-larger-run163/run163_lost_runner_recovery.py",
-          "bytes": 46958,
-          "git_blob_sha": "4c3ae1dc2bfa6eb626f1ab45d1a00ea2f67c183d",
-          "sha256": "99ecd2ead961cd327e31cf73ffd9d6d710476a345034e2a401e4f4acfd6440f1",
+          "path": ".github/administrative/visible-larger-run163/run163_lost_runner_first_launch.py",
+          "bytes": 23716,
+          "git_blob_sha": "8b87a7468e3d8bfb75203e28bc51616e5f6298c0",
+          "sha256": "86e07ee02b8403700eada4ba77adab85268dc7552ff27ed88db949b774868524",
           "expected_sha": null
         },
         {
-          "path": ".github/workflows/visible-larger-run163-lost-runner-recovery.yml",
-          "bytes": 16819,
-          "git_blob_sha": "99e3ff6d4d8c9d11bdc6c8e883992077d9182a30",
-          "sha256": "2060a3dee504b76e1acb5fecb2faecbaf7d861810b77cf27f63b172b0c71e134",
+          "path": ".github/workflows/visible-larger-run163-lost-runner-first-launch.yml",
+          "bytes": 3897,
+          "git_blob_sha": "042d72795dedddbf7a0298b3fa86dd2276c4fe7c",
+          "sha256": "75fd6e0d1af026f73e913df58ef4ea9b4706aabfa63591d07b00dbebb7211cce",
           "expected_sha": null
         },
         {
-          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-spec.json",
-          "bytes": 19286,
-          "git_blob_sha": "bfdcc0eab1b99f747bce0dd3d6e9e2690ee795c2",
-          "sha256": "6bd596eb54253bb040921cebc2de0c2e13409fb7ac8fcb3eae56612b75993cd7",
-          "expected_sha": null
-        },
-        {
-          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md",
-          "bytes": 14343,
-          "git_blob_sha": "bab2b9a77eb251dd7d9c69d4acf8e060f48698e6",
-          "sha256": "a456a5debd9c19c64aad4a8ba35e3eacc98fc3e9c974370d523e14cd380ff92c",
-          "expected_sha": null
-        },
-        {
-          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-recovery-manifest.json",
-          "bytes": 2749,
-          "git_blob_sha": "07af4a327e4631278033244a9179c929d5e64f62",
-          "sha256": "5321af12c1441bbc8d0232ec794bd7b9d35d822287df22084c9bab802ba7c635",
+          "path": ".github/administrative/visible-larger-run163/run163-lost-runner-first-launch-request.json",
+          "bytes": 2890,
+          "git_blob_sha": "cbde3725e4547663298876bcf1b600e3cbfc0f9a",
+          "sha256": "d7561d3a93135a01d0ab45ea450132707c84339f0c381cae7d7fd854db7d3ac1",
           "expected_sha": null
         }
       ],
@@ -57,79 +36,24 @@
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
           "op": "replace",
-          "old": "- **Run163。** 原46643287633十一设计真完；00/job142627816135完整check确证runner失联，科学exit未知且无raw。保十一原件，仅准备相同输入全预算重建00，再真实父续接；非96/160恢复。[producer](notes/run163-periodic-torus-46643287633.json)。",
-          "text": "- **Run163。** 原00已确证runner失联/无raw，十一真完成父保。本条独立A2只整预算重建00，真新父续接、十二真完才原refine；main INACTIVE，首派待实际A2。[全恢复协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。"
+          "old": "- **Run163。** 原00已确证runner失联/无raw，十一真完成父保。本条独立A2只整预算重建00，真新父续接、十二真完才原refine；main INACTIVE，首派待实际A2。[全恢复协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。",
+          "text": "- **Run163。** 原00 runner失联/无raw，十一真父保。恢复A2已真推96ce38ca…且六全件核齐；本条独立首启B只备单次CLI，main INACTIVE，尚未派发。[全恢复协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **最新真实发布/首派。** 219六全log与165 sole46708577809全CLI回执已读；220四main commit/三全blob已核，其原log仍待metadata后整读。[完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。",
+          "text": "- **最新真实发布/首派。** 219/165首启全log已读；220四main commit/三全blob核齐。221真46716800336 success：A2=96ce38ca…、事实=22304e45…。220/221原log仍待metadata整读。[完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "append",
-          "text": "\n## Run163 — 独立单00恢复行政A2\n\n六个最终行政件已完整静阅：原A1/S/十一完成父独立核，第一次只重建真实丢失00的全部D1–3，不冒原96/160恢复。公共executor先整核十一原ZIP/全check注解，随后仅接实际00父；全部十二真完才原standard refine/唯一freeze。新增checks:read已逐字核，common仅NFF立即pull先于journal；长原件读取也实际每小时核规则。main spec仍INACTIVE，A2由本真实ordinary commit确定后才独立新ref/唯一CLI首派；尚无child/PID新声明。[完整协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。\n"
+          "text": "\nRun163恢复A2已实际普通提交96ce38cab865a4000eeed9e8f08cc569c87fe857，六完整文件身份逐一核齐；public221实际46716800336/job142890987784 success，事实note实际22304e45e40e3ce13e38221c6ee6e2f25ab0a3b5。独立首启B保main DO_NOT_START，仅root在未曾尝试native CLI时可用专用branch一次gh CLI恢复原00；实际intent先上传、接收不明不重试，A2与八原源不变。00原状态已失，十一真父不重算，真十二完才原唯一freeze和全部refine。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n## RECOVERY163A2 — Astra-larger-e4e2a2bf-20261126\n\n完整最终六件/manifest5321af12…逐一身份核；root全文读helper原44269及最终46958全部差分、spec19286、protocol14343、workflow16819、manifest2749和delivery，common全原未改行与350B差分核。真实原lost-runner事实仅授权00整预算重建；其余十一完整原件和全部科学预算不动。新workflow仅显式dispatch、无push触发；修必要checks:read后只重绑原manifest。没有科学import/AST/fixture或准入门，A2待本真实commit。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后立即核双README；独立普通commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。\n"
-        }
-      ]
-    },
-    {
-      "id": "ACTUAL219CONT",
-      "message": "docs(visible-larger): retain actual219 and sole165 launch with original159160164 continuations",
-      "files": [
-        {
-          "role": "Actual219 whole log and sole Run165 launch, complete original159/160/164/165 returns, and documented163 loss",
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md",
-          "name": "2026-12-01-actual-publication219-run165-launch-and-original-continuations.md",
-          "bytes": 13176,
-          "sha256": "8320cbe4af0e48a7f15eacba045fdea8cedb32111497770c34f608a731b29614",
-          "git_blob_sha": "bfae4702942462117bc039cdb989d5c0f5617e45",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run160。** unit5真success/raw15511752435、ledger2150400B保；唯一unit6/46694146659/PID3389于16:43:35起科学续算，1536只父计数，S/A2/O不改。[全producer](notes/run160-continuous-certificate-46608349857.json)。",
-          "text": "- **Run160。** 原unit6真raw15518117561/ledger2461696B保；实际unit7/46705551959/PID3924自17:40:07续算。1792评/1316负/476未决/256待只是原父计数，证书未完。[producer](notes/run160-continuous-certificate-46608349857.json)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **Run164。** S 3c82e6c4…/A 0e3a44e3…；唯一原46688370893于17:14全producer实见12科学PID、rc null，尚无原步骤报告/完成设计。main INACTIVE、全部原预算保，不复首派。[全协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。",
-          "text": "- **Run164。** 唯一46688370893，18:28全producer全部设计未完；末报告00/01/02/03/04/06/09/10为32/96、11为64/96，05/07/08仍无报告。全原预算保。[producer](notes/run164-rank-one-torus-46688370893.json)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "append",
-          "text": "\n- **最新真实发布/首派。** 219六全log与165 sole46708577809全CLI回执已读；220四main commit/三全blob已核，其原log仍待metadata后整读。[完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/open.md",
-          "op": "replace",
-          "old": "- **Run160** 原 S ab0349d391b7007facf9c58a3c7d96ca6a8e3343/A2 a3082b5003d74d56ed3424229675ed5da7918225/O e60877cb…，root46608349857。unit5真完整 raw15511752435与ledger2150400B保留，唯一unit6/46694146659自16:43:35科学PID3389续算；1536已评/1128负/408未决/512待只是原父计数，不能称证书完。原unit1、unit2报告均已通过独立公共reader完整读：unit2科学PID3861 rc0、上传HTTP404、真实ledger1232896B、256新/总768盒等分别记录，未重算或据job绿灯推断。[全producer](notes/run160-continuous-certificate-46608349857.json)。",
-          "text": "- **Run160** 原S/A2/O与root46608349857不变。unit6已保存真full15518117561/29709166B与ledger2461696B；17:38:43实际只派unit7/46705551959，科学3924于17:40:07.580490续算。原父1792评/1316负/476未决/256待不是unit7新增值；完整算法仍未完。旧unit1/2原异常/reader身份和全父保。[全producer](notes/run160-continuous-certificate-46608349857.json)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/open.md",
-          "op": "replace",
-          "old": "- **Run164** S3c82e6c479a9b360b50c64948f1fa7647e1a4691/A0e3a44e3ab6bf0f326978bf0ee869a964f0ad0ae；唯一原46688370893，17:14全producer实见12科学PID、尚无完整步骤报告。main首启request保持INACTIVE，全部原D/F/audit/五mesh预算继续；不重复首派。[全协议](../../.github/administrative/visible-larger-run164/run164-administration.md)。",
-          "text": "- **Run164** 原S3c82e6c4…/A0e3a44e3…不变。唯一46688370893在18:28:46全producer中，各科学rc仍null：00/01/02/03/04/06/09/10原D1末32/96、11末64/96，05/07/08原步骤报告仍null。没有完整设计或freeze；main首启INACTIVE、原所有预算继续。[全producer](notes/run164-rank-one-torus-46688370893.json)。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/open.md",
-          "op": "append",
-          "text": "\n219六个真实ordinary提交及67次NFF即时rebase、165唯一CLI首派/十二实际科学PID、159最后05原D3、160unit6→7原链及164真实D1全身份见[本次完整事实](notes/2026-12-01-actual-publication219-run165-launch-and-original-continuations.md)。220三证明全blob/独立main commit已核，220原全log待native恢复后先metadata再整读；不得虚写读完或据job绿灯判断原预算完成。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n## ACTUAL219CONT — Astra-larger-e4e2a2bf-20261126\n\n完整原21962198B log和165首派21999B log已读，实际main/source/NFF/唯一CLI返回均逐项保。四完整producer及160/164完整变化核：159仍原05D3；160unit6实际raw/ledger后唯一unit7；164新D1报告不把null补数。220实际四main提交和三完整blob已核，但其原log读取仍待，scope明确。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后立即核双README；独立普通commit/push，NFF即时pull --rebase保上游后重推。全部标准未满足，继续。\n"
+          "text": "\n## BOOTSTRAP163B — Astra-larger-e4e2a2bf-20261126\n\nRun163 A2已实际96ce38cab865a4000eeed9e8f08cc569c87fe857；public221实际46716800336/job142890987784 success，后事实note22304e45e40e3ce13e38221c6ee6e2f25ab0a3b5。根已逐一核六全件Git/bytes，原log未取得metadata不冒整读。当前新增独立helper23716B/workflow3897B/INACTIVE request2890B，完整静态审阅；它在实际main pull/双README、S/A1/A2/whole sources、精确control ref、workflow注册和无旧恢复run均核齐后，先上传实际intent，再唯一gh workflow run五输入。main不首启、A2六件不改，ambiguous CLI只记未知不重派。\n\n本地18:45:38Z实际pwd仍No usable execution environment，非pull；同时继续证明与公共工作。root R1295完整审阅、R1296根和独立审阅通过且精确SU(2)措辞；尚待合规容量退件后各自立即普通提交。未达完成标准。\n\n本条公共Actions真实pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后立即核双README；单独普通commit/push，NFF立即pull --rebase重推，不削科学原预算。\n"
         }
       ]
     }
