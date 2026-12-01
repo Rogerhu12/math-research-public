@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：f88e4c38ef79b229d6a51f4fbe380154f5919e7a**（2026-12-01 14:30:49 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：a75876a24fa00e40101fdb3b2c7a482517b97133**（2026-12-01 14:35:36 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械复核前置；具体数学疑点照查。topic要求未公认来源须库内完整证明。
 
@@ -26,9 +26,9 @@
 
 ## O6：全部非CM实际表示
 
-[R1751](results/R1751-original-Wolstenholme-cuspidal-local-zero-and-noncentral-CM-disk-exclusion.md)以已发表Kurihara的A_(ω⁻²)=0及Ribet在p|B_(p−3)时的A_(ω³)≠0，构造原Hilbert扩张的真χ单位；唯一p素主而全劈，Dirichlet一维迫整χ单位线本位零。R1067原p-only标签因此全部χ=ω⁻²本位零，不借Vandiver/Gras、不由圆单位零猜全单位零。与1071/1075真bare斜率合，在p≡5mod6、p|B_(p−3)时确排原j0分量全部T≠0圆盘，只留CM中心T0深盘；一般SS j≠0,1728只余至多三原盘。保其它素数、j1728、深部及b0，不将modp定位零迭代为高层零；O6仍OPEN。
+1751以已发表A_(ω⁻²)=0、Ribet及主p素全裂证明p|B_(p−3)时原整χ单位线本位零。原bare标签因此排p≡5mod6的j0全部T≠0盘，只留T0深盘；一般SS仅≤3盘。保其它p、j1728、b0，不将一次定位零迭代高层，不借Vandiver/Gras。
 
-[R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
+1750在原Honda以Baer线性和CM反号证明首退出C投影逐元素零，付ν1完整K1；联合1743/1737，所有原tame潜好SS都有H=H0Kν。全部非CM p>37剩余Nns的实际ιg|ιloc、G=π_n⁻¹Γ_n、p位ιloc/ιg；原塔最大全未歧全p裂W_b，b=min(n,ν−n,min_Tate(tq−n))。b0平凡，非整j保虚单位，最大性不外推Hilbert类域。
 
 1743/1750已付全部e3/4/6实际地方深度与H：ν=floor(v_pj/3)或floor(v_p(j−1728)/2)，e≤2为∞。1740原整j两pn Miller单位每本位核p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；非整j保S/虚单位及未必主除子。完整证明与旧状态已存前态，不重登记。
 
@@ -36,7 +36,7 @@
 
 ## O0/O2：原反向/正向点、三标记与全部饱和支
 
-[R1754](results/R1754-original-integral-Chebyshev-primitive-and-supersingular-edge-Frobenius-equation.md)从1752真H_i共振和作Vandermonde/留数/分部，付s_(3h−1+lp)=−6(2l+1)binom(h+l,2l+1)/(C(l+¼))。全部系数恰为binom(N+j,2j+1)/(j+¾)先在Qp约分的整约化，非任选约化ODE解。真有限Fourier中心分块给S(2+Y)=−2(LH^p+εT/b_h)，保左右边端只一份常项。Π枚举剔±1的全部SS无向边；原六次幂及实际留数给T_Π^p=εT_Π，故有理边ε=1。原三差同零双向化为同一A_J剩余代数内(T_ΠH)^p=−T_ΠT/(b_hL)，仍须原τQ行；未排四指定J，特殊边、两交换号和零支不撤。
+[R1754](results/R1754-original-integral-Chebyshev-primitive-and-supersingular-edge-Frobenius-equation.md)从1752真H_i共振和作Vandermonde/分部及Wilson进位，付全部S系数为binom(N+j,2j+1)/(j+¾)的Zp整约化，非任选约化ODE解。真Fourier两尾给S(2+Y)=−2(LH^p+εT/b_h)。Auer–Top原Prop3.1的−u、−(1−u)八次幂与原立方性合成t的二十四次幂，故全部SS几何边ε=1、T_Π^p=T_Π。原三差同零⇔同一A_J剩余代数中H^p=−T/(b_hL)，仍须原τQ行；p59,d19真实固定边可零，完整三向不能删，未排四指定J。
 
 1752从真[-p]给c_p和全部pth常数；𝓑(t_i)=3t_i^(p²)D_i，除精确0/1阶得R=t^(N−1)S(t+t⁻¹)。三原Z_i为A_J根，t_i^n=1迫S零二重；三差零⇔A_J²|S。原τQ须独立费马商行，固定例外和两负号全保；完整c_p、ODE及共振来源在1752。
 
@@ -48,7 +48,7 @@
 
 
 
-原1744高槽恢复、1741 ordinary反图、1728奇饱和及1716/17高度链逐字存[本轮前态](handoff-archive-2026-12-01-before-Fricke-edge-probe.md)；其保留的自由槽、有限窗及零支未撤。1712完整BSD1未证明，两个16/7窗仍条件性。
+[本次H全前态](handoff-archive-2026-12-01-before-second-period-and-full-positive-edges.md)保旧完整摘要及运行状态。原1744高槽恢复、1741 ordinary反图、1728奇饱和及1716/17高度链逐字存[本轮前态](handoff-archive-2026-12-01-before-Fricke-edge-probe.md)；其保留的自由槽、有限窗及零支未撤。1712完整BSD1未证明，两个16/7窗仍条件性。
 
 ## 永久边界与接续
 
@@ -58,7 +58,7 @@
 
 新三Cartier探针DONE：[回执](notes/2026-12-01-three-cartier-readers-finite-probe.md)，run46644075460/job142630547247，43素数47..1091全部换位SS三差无共同零；p191,d163实差确零但其它两差非零。脚本/params/result哈希在回执，不重跑；有限证据不付大p排除。
 
-新单边探针DONE：[回执](notes/2026-12-01-fricke-edge-frobenius-finite-probe.md)，run46663643213/job142699583781。18素数/531边，仅p59 gcd=Y+43，原d19固定边真零（t36,J19）；不能当恒单位。其余gcd1，全部共振/Frob式及p47原c_p全系数相等；全边ε+只作为此次数据，全部性另纸证。不重跑，三共同零未付。
+新单边探针DONE：[回执](notes/2026-12-01-fricke-edge-frobenius-finite-probe.md)，run46663643213/job142699583781。18素数/531边，仅p59 gcd=Y+43，原d19固定边真零（t36,J19）；不能当恒单位。其余gcd1，全部共振/Frob式及p47原c_p全系数相等；全边ε+已由1754二十四次幂纸证。不重跑，三共同零未付。
 
 新j1728低Hurwitz determinant探针请求已发：全部41..2003、p≡3mod4，以wp/∂b递推读取40G_(p−3)δG_(p−9)+21G_(p−7)δG_(p−5)。原高槽到此必要条件仍在纸推；当前仅新有限问题，无全局结论。R1755原τ₂的真实R/P/Norm校准稿待读。
 

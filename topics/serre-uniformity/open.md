@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[本次完整前态](open-archive-2026-12-01-before-second-period-and-full-positive-edges.md)逐字保旧全部内容；1731与1737长摘要移至此处，全部原量词/零支仍有效。
+
 [完整open前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
@@ -16,15 +18,13 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [R1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)在实际本位H=H₀K_ν、指数ι=1/3的明确条件下，给原全塔最大处处未歧且全部p位全裂商W_b=(Z/p^b)²，b=min(n,ν−n,min_Tate{v_p(−v_qj)−n})。e≤2由1737经典证明无条件付H，允许全部非整j；e3/4/6且ν≥2由R1743也已独证H；ν=1完整结构已由R1750补齐，不借新预印本分类。原全N范围的指数三时完整标量逐个固定三p位；一般剩余指数ιg由1750给实际p位数ιloc/ιg；全部Tate上位的实际nilpotent轨张满W。整j两真pn Miller单位的每个本位核恰p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；n1是整个V单位块的单射/零两端。非整j保真实虚单位与未必主的除子，b0时商确为零，不宣类群矛盾。
 
-[R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：原首退出W与真实局部Cartan满主单位逐层给G=π_n⁻¹N_n，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
-
 R1735原Siegel格在n1等整U、n≥2⊂pU；若非零为p^aU且Kato格同S，a=n−1未付。R1733在原整j/e≤2的n1整V单位块秩二、本位全零，n>1不能用范数/p下降。R1729同一真a_q/p^n和实际同源域给两相反norm-q理想及q<p^(2n)/4零窗；Chebotarev密度不代窗内生成。R1724的原首退出c、全部Tate支撑、全位互反和两反射角色仍保；1743/1750已付原e3/4/6地方分支，未付原变化域的类群排除。上述全文、全部精确式及零支在[完整前态](open-archive-2026-12-01-before-original-Fricke-cubic.md)和各结果中，不重登记已付接口。
 
 实际所需是排原变化M的W类群商，或在(1724.25)同一Artin方向证明原单位失配。p位e3/4/6完整结构已由1743/1750付清；actual同源商域和a_q/p^n读数已由1729付清，不以Chebotarev密度代小素数上界。
 
 ## 原全局点与实际局部输入
 
-[R1754](results/R1754-original-integral-Chebyshev-primitive-and-supersingular-edge-Frobenius-equation.md)从1752真H_i共振和作Vandermonde/留数/分部，付s_(3h−1+lp)=−6(2l+1)binom(h+l,2l+1)/(C(l+¼))。全部系数恰为binom(N+j,2j+1)/(j+¾)先在Qp约分的整约化，非任选约化ODE解。真有限Fourier中心分块给S(2+Y)=−2(LH^p+εT/b_h)，保左右边端只一份常项。Π枚举剔±1的全部SS无向边；原六次幂及实际留数给T_Π^p=εT_Π，故有理边ε=1。原三差同零双向化为同一A_J剩余代数内(T_ΠH)^p=−T_ΠT/(b_hL)，仍须原τQ行；未排四指定J，特殊边、两交换号和零支不撤。
+[R1754](results/R1754-original-integral-Chebyshev-primitive-and-supersingular-edge-Frobenius-equation.md)从1752真H_i共振和作Vandermonde/分部及Wilson进位，付全部S系数为binom(N+j,2j+1)/(j+¾)的Zp整约化，非任选约化ODE解。真Fourier两尾给S(2+Y)=−2(LH^p+εT/b_h)。Auer–Top原Prop3.1的−u、−(1−u)八次幂与原立方性合成t的二十四次幂，故全部SS几何边ε=1、T_Π^p=T_Π。原三差同零⇔同一A_J剩余代数中H^p=−T/(b_hL)，仍须原τQ行；p59,d19真实固定边可零，完整三向不能删，未排四指定J。
 
 [R1752](results/R1752-original-reciprocal-Lattes-Chebyshev-polynomial-and-three-marked-CM-edges.md)从同一E₀的真[-p]商映射得到c_p及其全部pth常数。原三倒数差精确为𝓑(t_i)=3t_i^(p²)D_i；𝓑除去0/1的精确阶后得互反R=t^(N−1)S(t+t⁻¹)，n=(p²−1)/6、N=n/2。三原边的Z_i是同一个A_J的根，真实t_i^n=1迫每个零准确二重，故三差全零⇔A_J²|S。方程(Z−2)S′+¾S=U_(N−1)(Z/2)给全部非共振槽，(8)的<p实际有限和付约p/12个共振槽；(9)给两低块加真W。源τQ仍须原整数费马商行(3)，三根的Frobenius/两负号及固定有限例外全保，未证四指定J的余向量非零。
 
@@ -33,8 +33,6 @@ R1735原Siegel格在n1等整U、n≥2⊂pU；若非零为p^aU且Kato格同S，a=
 [R1748](results/R1748-original-rational-j-osculating-Frobenius-obstruction-and-physical-fourth-jet.md)在同一属四C:w³=2z(1−z⁴)取实际平方Frobenius差，原三carry同零等价于真密切行列式K的前三jet零。八面体×μ₃下降给F=K/D∈Fp(J)，唯一J1极阶(p²−2p−3)/2、∞零，全部主部由原J1分支S_A和截log锁定。真Q行F_H满足6J(J−1)F_H′+(5J−2)F_H=−1/144；原τQ0给−864(J−1)F_H=3q_p(xP_d)。原共同零的重数为三或四：费马商零时F⁽⁴⁾=−5/(864²J³(J−1)²)非零。两段长度<p有限和精确给F_H；J0、J1正则分支均保，不以极阶、末系数或四阶非零排共同零。
 
 [R1746](results/R1746-original-Hermitian-tangent-norm-and-exact-three-CM-second-digits.md)将真Hermitian曲线X^(p+1)+Y^(p+1)=1的一条切线主除子取范数推到原属四商，不乘覆盖度；全部尖极挠和约化为零，故整和也零。完整p重簇配对及两次合法分部给实际等式τ(T_i)/ℓ_i−τ(T₅₅)/ℓ₅₅=−B(s)/F₅₅(s)·(M_i(s)/q_i(s)−M₅₅(s))^p，消去此前公共Hodge单位。另Fr²简单点的位移只因同一差微分在原点零而消；s=1/2保整p+1团与j=p残项，未删分支。单行τ和实际CM抬升仍不自由更换，三差零支未排。
-
-[R1731](results/R1731-original-fixed-nontorsion-flex-neighbours-and-all-local-Mobius-levels.md)把原正向六个非环面切线点锁到固定B_c=(−1/(4h_c²),−3e_c/(2√d h_c))的CM单位倍，距离恰pm_i、首系−6ξ²/(v₀−v₀⁻¹)。B_c三方向在K₀上独立非挠，区别于R1366倒数三同源原像。原F_*扭号在全部N为(d/i)，其原Q_i的pⁿ可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，b_i保真Tate周期单位；u_i<k_i给精确首非零层，u_i=k_i则全部层零。i≡3 mod4恒属后者；另一模四类的固定单位范数给小余因子实际检测，未证原N必含所需素数，高n不硬传仅模p的A标记。
 
 [R1728](results/R1728-original-reverse-flex-halves-and-exact-two-primary-saturation-index.md)原反向Hurwitz格的精确二主饱和商为(Z/2)^2，不要求负质量。六分歧点的共同值给σ:𝓗→O/2=F₄，kerσ=D₄、𝓗⁺=½D₄；原X₆→C₃的V₄盖及恒等六标记H点使二除截面真在原H定义。任意附加étale属一盖上，反迹四除点的deck差仅二挠，故其两倍下降C₆，排全部第三二除方向；完整除点盖皆属≥2，Faltings付有限r。充分大r后原挠恰E₀[2](H)。加1726负质量门后整Smith为(1,1,2,2)；这些半点可约到非零二挠，不能径缩旧形式高度预算。
 
