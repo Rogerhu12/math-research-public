@@ -11,9 +11,10 @@ def main():
     a=p.parse_args();assert 1<=a.audit_block<=1152;work=a.work.resolve();out=a.out.resolve();out.mkdir(parents=True,exist_ok=True);bind=json.loads((work/'binding.json').read_text());history=json.loads((a.root/'history.json').read_text());last=history[-1]
     assert last['fresh_jacobian'] and last['norm']==max(last['blocks'].values())<1e-9 and min(last['A'],last['D'])>0
     state=a.root/'verified-state.npz';ns=work/'native';op=ns/'scripts/950f-tail-stage-port-v3.mjs';core=ns/'scripts/950f-tail-stage-core.mjs'
+    M=len(bind['normalized_U']);assert M in (24,32)
     with np.load(state) as z:
-        states=z['states'];G=z['graph'];assert states.shape==(144*json.loads((work/'runtime.json').read_text())['depth']+1,48) and G.shape==(24,24) and np.isfinite(states).all() and np.isfinite(G).all() and float(z['linear_backward_error'])<1e-11
-        assert np.allclose(states[0,:24]*R**4,bind['computational_H'],rtol=1e-11,atol=max(abs(states[0,:24]))*R**4*1e-15)
+        states=z['states'];G=z['graph'];assert states.shape==(144*json.loads((work/'runtime.json').read_text())['depth']+1,2*M) and G.shape==(M,M) and np.isfinite(states).all() and np.isfinite(G).all() and float(z['linear_backward_error'])<1e-11
+        assert np.allclose(states[0,:M]*R**4,bind['computational_H'],rtol=1e-11,atol=max(abs(states[0,:M]))*R**4*1e-15)
     # Use the original source body unchanged, supplying the independently verified
     # exact same full-node tangent result to its tangentGraphAtCut call.
     s=core.read_text();start=s.index(' function heightJetJacobian(');stop=s.index(' function audit(',start)
@@ -43,9 +44,9 @@ const audit=dn.audit(sol,cfg.auditSteps??cfg.steps);fs.writeFileSync(process.arg
                 mid=(first+end)//2;run_block(first,mid);run_block(mid,end);return
         item=json.loads(part.read_text());assert (item['first'],item['end'])==(first,end) and all(np.isfinite(z) for z in item['audit'].values());results.append(item['audit'])
     for first in range(0,len(states)-1,a.audit_block):run_block(first,min(len(states)-1,first+a.audit_block))
-    a1={k:(min if k in ('minD','minLeading') else max)(r[k] for r in results) for k in results[0]};(out/'audit.json').write_text(json.dumps(a1)+'\n');j=json.loads((out/'jets.json').read_text());H=np.asarray(bind['computational_H']);U=np.asarray(bind['normalized_U']);w=bind['physical_w'];jets=j['jets'];js=np.asarray(j['J']['matrix'],float).reshape(74,24)
+    a1={k:(min if k in ('minD','minLeading') else max)(r[k] for r in results) for k in results[0]};(out/'audit.json').write_text(json.dumps(a1)+'\n');j=json.loads((out/'jets.json').read_text());H=np.asarray(bind['computational_H']);U=np.asarray(bind['normalized_U']);w=bind['physical_w'];jets=j['jets'];js=np.asarray(j['J']['matrix'],float).reshape(3*M+2,M)
     assert np.isfinite(js).all() and min(jets['minD'],jets['minLeading'],a1['minD'],a1['minLeading'])>0
-    P=np.r_[jets['meanSlopeCorrection'],jets['slope']]/w;J=R*np.vstack([js[48],js[:24]]);second=np.r_[jets['meanSecondCorrection'],jets['second']]/bind['h'];dest=out/'boundary.npz'
+    P=np.r_[jets['meanSlopeCorrection'],jets['slope']]/w;J=R*np.vstack([js[2*M],js[:M]]);second=np.r_[jets['meanSecondCorrection'],jets['second']]/bind['h'];dest=out/'boundary.npz'
     assert np.isfinite(P).all() and np.isfinite(J).all() and np.isfinite(second).all()
     np.savez_compressed(dest,U=U,P=P,J=J,physical_second=second,geometry=bind['annulus_geometry'],source_field=bind['annulus_sha256'])
     record=dict(verified=True,saved_root=digest(state),rho=bind['physical_ri'],field=bind['annulus_sha256'],metric=bind['annulus_geometry'],scale=bind['annulus_scale'],root_blocks=last['blocks'],
