@@ -46,23 +46,21 @@ B0九图45d630ef/run46575635667接原首支完整父，固定g，全XYZ有限宽
 
 ## R940C：固定显式g与全XYZ后继
 
-[C24真实末态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md) run46558820235/档15451807773/7768277591982ns，4余项0接受，原24全保；旧partial费/六网12FD/未知尾费沿note。独η.123711758/κτ1.091573517/负号球亏.000270918，材下.515709长度仅.052522×sampleD。十图e999d723真两端Hermite/全XYZ/全球可逆剪切，每实形全材料m=0,±1,±2,±3同标同g；初形变动重读真D，纯改标δE不继承。材料全径14.2与4.261充分门的原完整h及误差前提沿open，全族门仍开。
+[C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md)及全部原费/全材料条件保note；η.123712/κτ1.09157/球正亏，材.052522×sampleD，未成。
 
-## R938强初g：真36、自由见证与整端约束
+[C10缺真实标签中断](notes/2026-12-01-r940c-the-first-timed-hermite-neighbourhood-stopped-at-a-missing-material-site.md) run46578465338/档15455820070/1782638033510ns，0新更新/未选winding；两实原网摘要和四完整系数已保存。跨网Active.material未在gallery内致ValueError，恢复须补所有raw/material精确环、读原四场，只续未完成邻域/整形/七网和独立材料测试。
 
-强g原33/36/47和全部q/费保notes。[再真92](notes/2026-12-01-r938-ninety-two-changes-on-the-strong-sphere-and-its-certified-compact-endpoint.md) run46575349529/档15453921542/1296304147947ns，254试96访。真12000子盒/5027叶证完整D1<.82、材比>.3、δE>.08；未证.80。独全η.632541@1、κτ2.737671/球2.599404@.79，0整门。反向八件458a49da用τ=.082/材门.246，真P40同位置二jet、宽端自身g冻结，初紧端全XYZ/九二次场开放，每新初D≤.82和两幅重证；初κ/球也实际读。
+## R938强初g与整转g：分别接真实末态
 
-[33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246准确矩；native/单位速积分/P40真积分两手性材比均>.3，完整初D<.991025，原q/1279507721243ns保。新费取官summary，零新科学reader只输出原账。首次入场失败0科学；native报告导与真实位置需二jet转移，全部g/reach仍开。
+[强再真92](notes/2026-12-01-r938-ninety-two-changes-on-the-strong-sphere-and-its-certified-compact-endpoint.md)：run46575349529/档15453921542，D1<.82、材比>.3、δE>.08；全η.632541/κτ2.737671/球2.599404失败。反向八件458a49da，固定宽端真正P40自身g，τ=.082，紧初全XYZ/九二次场自由；每个新初D≤.82、材≥.246和像差另重证，初/全时reach不继承。
 
-整转原g/D0<.600/τ=.060；真78及全部更早原态/费保对应notes，接下列实返。
+[33真三模型转移](notes/2026-12-01-r938-the-33-change-sphere-on-three-complete-position-models.md) run46570710412/档15450586358，246矩，native/单位速/P40两手材比均>.3、全D<.991025。原q/原费用保note，新费从官summary取；native报告导需真位置二jet转移，g/reach仍开。
 
-[整转真30](notes/2026-12-01-r938-thirty-translating-sphere-changes-and-the-ordered-contact-at-.781.md) run46571795931/档15452062058/1298361348960ns，188试31访，原17时间/8空间patch全保。全η1.560724@.799、κτ3.424867/球4.789210@.781，0整门；末采样D.770450、两半弦.215640/.216123。所有更早26/47/78原态/费保notes。四件61136229按真.781/.799接三Gram、四曲率、两序法球共同有限凸步；另四件01ac1058用同30 q在真解析位置/材料逆/全部空间列包两端见证；native128GL另列。同g/reach仍开。
+[整转真30](notes/2026-12-01-r938-thirty-translating-sphere-changes-and-the-ordered-contact-at-.781.md) run46571795931/档15452062058，固定原g/D0<.600/τ=.060；30新/188试/31访，η1.560724/κτ3.424867/球4.789210，末半弦.215640/.216123，0整门。四件61136229接17时间/8patch联合有限锥；四件01ac1058在真解析位置/真材料逆/全空间列包两端，native128GL另列。早26/47/78全q及每笔费用沿原notes，不合计或重做。
 
-## R938独立螺旋g：真186与整时间胞空间方向
+## R938独立螺旋g：真186与全时间胞
 
-完整母D0<.940/reach≥.102/双幅原证保open，同g未成。148后[真186](notes/2026-12-01-r938-186-helical-keyframe-changes-and-the-remaining-ordered-contact.md)run46565630732/档15447934337/1125647260566ns，510试186访，真全q54445e03…。全η1.249123@末、κτ1.930641@末、有序球1.889066@几何.616493304；两网末半弦下.282013/.282164，整缩.564028/.564330仍<.58，0全门。继承全部实际关键帧/10处二jet、真138必要非线性端与全部原费，四图f3c1f26a接整实际时间胞×RP1双图全切方向的(8,4)多项式空间导，Gram(8,2)/两序两符球同一XYZ步；只在选定材标，连续空间资格仍开。
-
-R938全部完整理论和限定类排除见open及[至B7登记](open-r938-and-cross-branch-progress-through-b7-20261201.md)。局部exactg不授全壳；指定弦不排全材；旧δE量化仍需h≥.98g、完整reach及整缩≥.58。Gauss每边真弧l<π不得用有限估计替代。双手性材下扣初末真实位置误差，全部未闭量词继续。
+[螺旋真186](notes/2026-12-01-r938-186-helical-keyframe-changes-and-the-remaining-ordered-contact.md) run46565630732/档15447934337，186新/510试；η1.249123/κτ1.930641/球1.889066，半弦.282013/.282164，整缩<.58。母D0<.940/reach≥.102/两幅原证保open，不授当前全族。四件f3c1f26a承实际全节点/10二jet/138必要端，整真时间胞×RP1的Gram/曲率/两序两符球共同XYZ；全时仅所选材料标，连续空间仍开。所有原q/独立费用与限定类排除沿note/open保存；两手幅扣真正位置误差，不能借局部或指定弦条件完成整壳。
 
 ## 持续工作
 
