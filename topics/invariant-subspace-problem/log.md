@@ -154,3 +154,9 @@
 - 同b的(t+2)^N/(3t+2)^(2N)两CRT全厚保；双厚原权的epsilon一次项及query纯底恢复保。四真mean在同一个真实K/G上形成四条二次余式，六D/四Norm/六极化生成2×8全极大子式理想，带所有原父；保完整八列，不假定任一mean头单位。
 - 固定匹配J的y_J分离同/异例外，两个异候选由互素交换三次分离；每纯底至多一个η1非单位b，真实纤维≤4，经局部Nakayama给完整selected像≤192，nil≤96/b双厚≤48。全部物理/尺度/两primitive/nil保，0数学执行；不迁4297未附额外物理CRT的裸必要输入。
 - 同次保存23模块p0 UNFINISHED快照（当前源241247B，0执行/未FIRST）和最新私库21:30:16真实pull小回执，下一期限22:30:16。4297main e15866b…经两次NFF立即rebase后成功；唯一joint分支helper3997d9…/run46750067412/job143010389225触发回执保存，尚无数学返回，源/目标/预算不改。
+
+2026-12-02 05:39 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4299固定整J_C新八源输入：engine840085da…14136B/355 SHAba68694d…；entry127e0093…4679B/88 SHA4a4717e5…；JSON763e4fb9…1654B/82 SHA3194f5a7…；proof2d5475cd…15671B/311 SHAb62a75fa…；outer03750c36…15484B/311 SHA545cdb49…；workflow9b03ef92…2332B/52。全部完整静读，未执行/import/AST/pilot，六份确切源存notes。
+- 实际U,k先按原P0恢复质量、Z/ω/f/T/l/M/B/C及全部原差，同一完整5×5矩阵和真实P/N/EB/EC/weighted合8源，含−2Z epsilon trace平方与全部onceδ交叉回返；原单位先后给11支持，分子分母逐项双向核，绝不把参数域逆直接当普通证书。
+- 在QQ[U,k] dp，固定全部8行去已付支持因子、原整商记录、gcd分支，或一次liftstd+原基变换+全S对+kbase维数d；唯一目标S^d有d+1实际边，各边完整八分子cofactor再还原d_i，正清E后总S^(d+E)普通父DAG。若非成员/共同非支持曲线/全零仅说明本组必要输入不足，不称物理解。
+- 唯一分支isp-8542-unit311-single-half-C-eight-ordinary-first-20261201，Noble官方固定singular/singular-ui版本，数学进程首时钟900s/6GiB同PID exec不重置，外960、两流合计64KiB，确切1654B stdin一次写close；所有解释器诊断/缺阶段/错误hash-stat均拒收，临时证书仅/tmp。先main登记后唯一触发，与4297同执行队列；0数学返回，不重播旧成功/冻尾。

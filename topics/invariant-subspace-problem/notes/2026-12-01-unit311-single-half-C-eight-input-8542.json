@@ -1,0 +1,82 @@
+{
+  "schema": "R150-half-C-eight-ordinary-v1",
+  "chart": "I+(Dcal,Xi,2c-1)",
+  "mass": [
+    1,
+    2
+  ],
+  "variables": [
+    "U",
+    "k=2-W"
+  ],
+  "rows": [
+    "compatibility",
+    "P_B",
+    "P_C",
+    "N_B",
+    "N_C",
+    "E_B",
+    "E_C",
+    "weighted"
+  ],
+  "ordered_row_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "support": [
+    "U",
+    "2-k",
+    "U+k-2",
+    "U-3",
+    "k",
+    "k-3",
+    "U-k",
+    "U+k-3",
+    "mass_head",
+    "omega_head",
+    "T_numerator"
+  ],
+  "ordered_support_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "target": "full_DP_quotient_dimension_or_unit_exponent_zero",
+  "platform": {
+    "ubuntu": "24.04",
+    "architecture": "amd64",
+    "package": "singular",
+    "version": "1:4.3.2-p10+ds-1.1build1"
+  },
+  "budget": {
+    "seconds": 900,
+    "address_space_bytes": 6442450944,
+    "outer_seconds": 960
+  },
+  "engine_blob": "840085da76ff66a7a4b10bd69c349259cb462bdc",
+  "engine_sha256": "ba68694d76f137420f730bff7e0d0c595078223dcace2336d424cfba8bd13e62",
+  "entry_blob": "127e009300f22fb12ad8bff403beff49c41dce6e",
+  "entry_sha256": "4a4717e5b538861097a573b2ecbc88da2e17bd75a1ce9c055f34df3fbb013eb5",
+  "parents": {
+    "even_profile": "50eea3e6063ea276eaeda99f5ddf0fa5c8ca678f",
+    "full_gram": "09459053b7a9176420d1ded73afd159bcf72b6c9",
+    "simple_half": "f12d68ba5efe037dac72e1287b527340eb2f1a50",
+    "double_half": "08ce48bc376953a7215bf4bece05abe9ec3e4b73",
+    "three_node_units": "cdcfe4b1620cb53d467562d0867700f9c5c26a02"
+  },
+  "certificate": "/tmp/R150-single-half-C-eight-full-ordinary-certificate.txt"
+}
