@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，12:25重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。12:26全账户已知至少69未完jobs（另有pending空页及run首30 jobs页），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，12:41重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。12:26全账户已知至少69未完jobs（另有pending空页及run首30 jobs页），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -54,8 +54,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-actual-diagonal-weight222-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original137-exact-opposite-local-selmer-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-actual-diagonal-weight222](results/R1082-the-original-diagonal-class-at-weights-two-two-two-has-nonzero-logarithm-on-the-137-component.md)：原137标在(2,2,2)的真GKS cc分量log非零：Heegner rank1双局部log、reversed Selmer零和原ψ137 MC的W=p特化已付。到(2,1,1)的整深度仍缺。 正文9403cfedfae7be5f94003b2ab2a322921525223f；执行端不可用期间依根8/17以Contents小文本发表。
+[original137-exact-opposite-local-selmer](results/R1082-the-residual-sha-of-the-rank-one-split-prime-component-measures-the-original-usual-selmer-group-exactly.md)：同一B_p真实有限Sha的dim_𝔓=d−2e，d为原E137 usual Sel_p，e为p局部像；p外Kummer全同、p两轴相反。B_p分量亦是真O2p环域固定E137的τ等型；消失即主门所需，仍待。 正文a7874d277edfa28a88d739ef82ec52ec6126bc9b；执行端不可用期间依根8/17以Contents小文本发表。
