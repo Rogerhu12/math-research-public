@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：ed07d0773be6d01e7d38dd1a0ba2d756e69cac80**（2026-12-01 04:41:05 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：a0ff0a4be1b22655d8ddf186264d9bd159fa449f**（2026-12-01 04:43:19 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近04:03:49已完成；04:03原生重试仍无环境。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -58,4 +58,4 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 待复核/接续：R1679未商首位与R1681原source的σ²下降已推；R1682真实靶商/原节点整相位与有理y核已独审推送；O1接R1683完整G★的Frob误差，须保实际whole首p源。global继续R1678的原全Fermat/真实Fourier来源，须接指定Ob。R1680旧稿因重叠R1420/R1625撤出发布队列，不重复本原质量或q下界；O2另追同固定点strong elliptic Wieferich的可消费条件。
 
-最近真实Actions pull04:03:49，run46573004283/job142388473160，两README空差异已逐读；topic109709942字节、12995文件、无超限MD。下一次真实pull不晚于05:03:49（计划04:44）。原生04:03仍不可用，恢复即核未推763a73cf。每条结论独审单推，非快进立即合最新父头及规差再推到成功。持续工作，不等阶段回复。
+最近真实Actions pull04:03:49，run46573004283/job142388473160，两README空差异已逐读；topic109709942字节、12995文件、无超限MD。下一次真实pull不晚于05:03:49；04:43已发公开Actions请求，待读实际日志。原生04:43重试仍不可用，恢复即核未推763a73cf。每条结论独审单推，非快进立即合最新父头及规差再推到成功。持续工作，不等阶段回复。
