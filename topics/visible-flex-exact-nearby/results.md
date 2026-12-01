@@ -462,3 +462,5 @@
 - [R273：真实非加权偶根迹的Dirichlet核](results/R273-Dirichlet-kernel-for-the-genuine-unweighted-even-root-trace.md)：显式退化半平面Green核、单位质量归一化、全部一阶核积分及真实输出因子b^(1/3)/μ；全角偶场根迹有O(√(r−a))模，数值全门另付。
 
 - [R274：原归一输入上free腰第一项全费用](results/R274-complete-projected-free-waist-first-remainder-on-original-input.md)：在真P97/角密度/右正规化与所有自然频率上，R271腰差第一项<.175099055；真S′159.175153与两次输入primitive均付，第二第三项仍保留。
+
+- [R275：21个完整物理网格任务的有符号校准](results/R275-signed-calibration-of-twenty-one-complete-physical-grid-jobs.md)：全125952负列格及15101正列格通过原128行signed L费用raw<.178660、each mean<.137245；已收支持累计normalized<.408944、校准high<.528465/mean<.531340，仍非全部网格。

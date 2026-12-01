@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 14:20:14 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 14:22:23 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/1cd401571385029cfa6c2194db164224eb4524b4/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至54459c060c4816b8a2074e67ba6208e3e493b08c；此处在推前以实际origin/main覆核更新。私库根13:39UTC已pull/read-diff至0ea2f2b5546c6812837aa266a239eac798caaa8b，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至09b3609b13c0373b9d0f7da43acc96a2287aca8e；此处在推前以实际origin/main覆核更新。私库根14:22UTC已pull/read-diff至ea9f3f5b11669bdf90df26a4c7e6b56308a1e277，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53/13:00/13:31环境重连后workspace保留、旧PTY和/tmp失效，CLI重建继续。13:09共享盘满时保留原提交并abort未完rebase，重试推R250成功；完整385060616B原log已无损gzip保存，anchors逐SHA搬至/tmp，重启可从原包纯解码恢复。9份可重算summary按notes/2026-12-01-nine-generated-summaries-history.md退回已有Git历史，完整proof/过程/失败保留。
 GPR过期私有载体的旧advance/nominal重建误被当作恢复，现均SIGINT停止；没有完整认证GPR，暂算.217843仅diagnostic不得消费。完整执行范围/源/日志SHA在notes/astra-fa7bea82-physical-stopped-carrier-recovery.md。新物理端研究改用真实输运导数不等式及现存原记录，不复跑旧GPR。
@@ -29,7 +29,9 @@ R262真根pointwise<5.562e−7及共同小邻域；旧R244域R268排[21/64,49/12
 
 ## 环境恢复与已有完整稿
 
-14:00环境失联时以GitHub小文本通道提交H fb573878；14:14实际public pull/rebase至1cd401571385029cfa6c2194db164224eb4524b4并核根/topic README无变。anchors从原gzip纯解码865包成功，未重算科学目标；私库临时pack正在按远端纯git refetch恢复。R266四真低列完整proposal已落盘，3互异连续残差分片进行；137/SIGBUS/ENOSPC失败保留。R267/269/270/271/272/273/274完整稿逐条提交；R275真实21job有符号lift已算成，R276全正根门和R277更强SN解析尾继续。
+14:23共享盘再次满使R275首次pull-pack失败；本地提交及bundle保留，逐SHA把公开远端pack迁/tmp并禁旧commit-graph，恢复后立刻rebase/push。公共pack如临时区丢失可纯git refetch，未推bundle在workspace。
+
+14:00环境失联时以GitHub小文本通道提交H fb573878；14:14实际public pull/rebase至1cd401571385029cfa6c2194db164224eb4524b4并核根/topic README无变。anchors从原gzip纯解码865包成功，未重算科学目标；私库远端pack已纯git refetch恢复，禁用指向已失临时pack的旧commit-graph后实际pull成功；不影响任何科学结果。R266四真低列完整proposal已落盘，3互异连续残差分片进行；137/SIGBUS/ENOSPC失败保留。R267/269/270/271/272/273/274均已逐条推送，R275/278接续；R276全正根门、R277更强SN解析尾、R279真修正模型gap和R280新增网格继续。
 
 - R267原ordinary尾的完整CG已付：k≥2^26/2^30/2^40 joint<.086974/.000340/1.518e−10，q_F≥2^20<1.278e−11；同一自然中频仍在。
 
@@ -45,6 +47,8 @@ R262真根pointwise<5.562e−7及共同小邻域；旧R244域R268排[21/64,49/12
 
 - R274完整R271腰第一项在原right输入<.175099055，真S′/selected读/全signed∞均付；第二Dσ−1与第三Z_J继续R278。
 
+- R275完整21jobs（125952负+15101正列格）经signed L：新增raw .178660/mean .137245，累计normalized .408944，部分校准high .528465、mean .531340；其他格继续。
+
 ## 正在闭合的主线
 
 POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCHARTS/RAW96已成。R154五负根、R169负particular、R164/R162 DtN onto/逆61375、R179齐次height返回均保；它们不免真正96⊕∞物理Schur与非线性同解匹配。
@@ -56,8 +60,8 @@ POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCH
 
 ## 正在运行和接收的实际CI
 
-negative pilot46635743898/1（eventd83bb60510930daa342bc6ab0fb680e3eb26b9cb）四片全success；32..39及3008..3039和本地3040..3045进R238，256..287/1536..1567完整log已收到、新R256待登记。14:04已16success/7running/25queued；full-grid46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）48job/16并发，精确覆盖余2931×128=375168列格，排除142已有/独立pilot格。
-positive pilot46642429524/1（event55938e5784272e390d3e74b353530feafd883e8a）四片2368列格与本地3列格已完整收；14:04已5success/11running/77queued；新full-grid46647515267/1（event12479506d591ce4ef08139a7d710cd668818a088）93job/177组，完整覆盖余213948列格。CUTS、385态、source锁不改，所有任务每25分钟pull核规则。全stream与terminal收回前不消费，失败/空/被杀格不当完整。
+negative pilot46635743898/1（eventd83bb60510930daa342bc6ab0fb680e3eb26b9cb）四片全success；32..39及3008..3039和本地3040..3045进R238，256..287/1536..1567完整log已收到、新R256待登记。14:18首30job页17success/7running（其余页未重新读取）；full-grid46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）48job/16并发，精确覆盖余2931×128=375168列格，排除142已有/独立pilot格。
+positive pilot46642429524/1（event55938e5784272e390d3e74b353530feafd883e8a）四片2368列格与本地3列格已完整收；14:18首30job页8success/11running（其余页未重新读取）；新full-grid46647515267/1（event12479506d591ce4ef08139a7d710cd668818a088）93job/177组，完整覆盖余213948列格。CUTS、385态、source锁不改，所有任务每25分钟pull核规则。全stream与terminal收回前不消费，失败/空/被杀格不当完整。
 
 ## 其余路线
 

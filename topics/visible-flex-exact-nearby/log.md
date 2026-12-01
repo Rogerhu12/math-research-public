@@ -293,3 +293,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 14:20:00 UTC，Astra-exact-fa7bea82-20261201：登记R273全角真Dirichlet根核、Beta归一、全周期线积分、真实δ接收因子与根部一致模；纯解析结论不把pilot作数值门。
 
 - 2026-12-01 14:20:14 UTC，Astra-exact-fa7bea82-20261201：登记R274同一free trial的真实腰第一项全范数费用，保∂rS、真输入两primitive/角密度/Λ顺序及全两sign。完整160-bit整数代码与原输入reader/输出SHA入证，另两项未宣称已付。
+
+- 2026-12-01 14:22:23 UTC，Astra-exact-fa7bea82-20261201：登记R275全部21job完整收件与真实signed lift价格。新2048有向DFT、128×120原W逆残差、entrywise |AAᵀ|保两侧符号；明确仍是部分校准。私库pack恢复后14:22实际pull至ea9f3f5b11669bdf90df26a4c7e6b56308a1e277，README无变，QUEUE自己认领仍在。
