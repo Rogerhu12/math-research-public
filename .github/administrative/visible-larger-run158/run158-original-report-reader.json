@@ -3,27 +3,26 @@
   "status": "ACTIVE_ACTUAL_ORIGINAL_ARTIFACT",
   "original_scientific_source": "e60877cbff16c65cc24cad2903319a8ec06de575",
   "original_admin_source": "e60877cbff16c65cc24cad2903319a8ec06de575",
-  "original_phase": "refine",
-  "original_run": 46596424172,
-  "artifact_id": 15465091214,
-  "artifact_name": "run158-full-46588052099-refine-46596424172-1",
-  "archive_bytes": 25521166,
-  "archive_sha256": "108e230124839614ec478ac5004dba14aba850320c0fc6883d58708554fb6b41",
+  "original_phase": "audit",
+  "original_run": 46603395507,
+  "artifact_id": 15465355615,
+  "artifact_name": "run158-full-46588052099-audit-46603395507-1",
+  "archive_bytes": 26057739,
+  "archive_sha256": "06f3107cd42bf4b432f72006a236288483b493dd5897958790e731034f4e2945",
   "frozen_record_bytes": 21866,
   "frozen_record_sha256": "a3aeec95726c4413c04fe7f81bf58acd5d43a2dafde8144e7ff8ccb00eccd022",
   "original_report_basenames": [
-    "frozen_metric.json",
-    "refinement_complete.json"
+    "child-46603395507-1-001.log"
   ],
   "required_original_report_basenames": [
-    "frozen_metric.json",
-    "refinement_complete.json"
+    "child-46603395507-1-001.log"
   ],
-  "destination_directory": "notes/run158-original-reports-46596424172",
+  "destination_directory": "notes/run158-original-reports-46603395507",
   "readme_git_blobs": {
     "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
     "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
   },
   "root_pull_ledger_template": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。",
-  "repository_storage": "Only actual input/output identities and reading receipt; full original numerical text is in this actual public job log, never copied into git or Release"
+  "repository_storage": "Only actual input/output identities and reading receipt; full original numerical text is in this actual public job log, never copied into git or Release",
+  "original_run_conclusion": "failure"
 }
