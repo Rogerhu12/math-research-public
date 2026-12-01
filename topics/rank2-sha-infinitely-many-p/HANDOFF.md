@@ -34,7 +34,7 @@
 
 完整inert角壳已逐标识别为F=Q√7上同一Hilbert基变Π的邻居评价；H=F(i) torus的真实质量q²−1、2/7/137标记、∞协变及两个完整L因子已付。局部Gauss为qZ^(−d(u))−hN；canonical u=1首阶0，固定u=4+s可Kummer定单位首阶。局部值不能替代原global投影。新H′=F√−137真实换轴时纯p角全灭；加四次χ=ωNorm，原许可q射线可令每个primitive p^j的换基系数估值=e/φ(p^j)，奇1≤e≤p−2；该q四次角已用I′精确q导C4角色、K′真实p环类角色全局化；固定窄射类筛保joint，八次CM完整L根数+。137反对称标已有来自I′/K′的两个真阶137角色；完整主系列双torus系数±1/(4·137·138)是p单位；真正相邻Gaussian球的全矩阵Salié式也已核，原非平方开胞均p单位，全部极点/两分歧素元保留。对应原标记Π周期及全角收缩尚欠。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。
 
-固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
+固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。原split另有单一H四次Katz全角精确式B0Kq=K0UqAq²，Uq=(15/2q)乘真实Fricke/Artin单位；原γ父属零及两删q Euler消净范数项。usual bad迫Aq∈X²O[C]，故B0Kq模(pa,X³)零，不假K0非零。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
 
 ## E389 与其他原门
 
@@ -49,3 +49,5 @@ E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图11
 [fixed-ramified-137-antisymmetric-coefficient](results/R1082-the-two-fixed-ramified-characters-at-137-and-the-antisymmetric-principal-series-coefficient.md)：原137反对称标可由两个真全局ramified角色读取；完整局部系数±1/(4·137·138)是p单位，保两分歧素元及Borel质量。原全局投影仍欠。 正文32b438852d9d92e6f50a0c19fe994a5f210a1c50；执行端不可用期间依根8/17以Contents小文本发表。
 
 [adjacent-gaussian-137-ball-salie-projection](results/R1082-the-adjacent-gaussian-ball-at-137-and-the-two-ramified-characters-on-its-full-toric-projection.md)：真实Gaussian相邻球及全136标已写成有限Borel函数；(1,3)完整Salié投影在每个非平方开胞为p单位，两个素元各保半范数。原全角收缩仍欠。 正文50b0779acf54fbf5545794a28d78d9be1903ab3d；执行端不可用期间依根8/17以Contents小文本发表。
+
+[single-quartic-katz-second-angular-coefficient](results/R1082-the-second-angular-coefficient-of-a-single-quartic-katz-measure-on-the-original-split-ray.md)：单一H四次Katz与原全阵列精确B0Kq=K0UqAq²；平凡角及完整范数项已消，bad迫Aq∈X²O[C]。原矩非零仍欠，不假K0非零。 正文c0c9188ae12289e86c15009fd4c0353572950df4；执行端不可用期间依根8/17以Contents小文本发表。
