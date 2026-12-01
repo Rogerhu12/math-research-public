@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H65真椭圆7](results/R935-actual-seven-step-elliptic-material-and-the-corrected-cubic.md) 46595882378/15460944699，原10104543002ns/新48605393174ns。温和椭圆g c673ba98…中体严格reach/D>.1，真两网二阶~1e−9/三阶~1e−14尚非连续有向零。固定g实7后η.198849、严格材.153940、wholeD2.304083，κ/球未过。新输入接此全态，高阶兼容与抬幅继续；旧−159.86错误系数不得引用。
+[H65真7→H71三四阶](results/R935-the-true-elliptic-threefold-cubic-and-two-fourth-order-spatial-continuations.md) 原46595882378/15460944699、g c673ba98…/新48605393174ns，中体reach/D>.1、真7 η.198849/严格材.153940，完整原态保留。六件896a：独立job在真b3夹区包C(0)、C(1/8)，仅严变号才给健康q*；物理job原7加全W3 odd≤13/W4 even≤18，两条真实轨迹分别自由三阶、固定前四阶而自由5/6，全两腿D/幅/κ/球与留出全时同g。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) m2 46596762293/15463080746，原2470737453ns/新700754866016ns；角负真3形2纬，η.271226/严格材.287745/wholeD1.979413、κτ1.06402/球−.254754。非线性±各0形1纬，η.125425/.154094、严格材.207024/.209402；G纯场近机器但E/F未过。m3旧1形2纬及261545299265ns仍独立，直接收完整各态。
 
