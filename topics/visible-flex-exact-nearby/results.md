@@ -548,3 +548,5 @@
 - [整片真实无穷首修正源的径向平均](results/R318-radially-integrated-actual-infinite-numerator-on-the-adjacent-negative-piece.md)：在真2548逐格演化同几何振幅之差的完整两径向导，原Nraw条带平均<(13933.326,77522638.056)，只使原预J同费乘<.131056。R307零/8/16/128新增轴的整三项∞分别<.525906/.118988/.056795/.008227。
 
 - [Receive four signed positive returns through the changed Cayley input and true 97-gauge](results/R319-four-signed-positive-returns-through-the-changed-Cayley-and-97-gauge.md)：在真GΓ、T97、t_A及selected Λ上接收原32物理正图全四自然输入。整原97起joint<.967338、WPL<.477871；保原99后joint<.062269、各mean<.031902，末端height一次。
+
+- [A rebalanced physical lift and its true received low head](results/R314-rebalanced-physical-input-and-the-true-received-low-head.md)：99行真物理lift重新接收原76个作业，真原输入chart独立逆<.140673；旧根与pilot全并后真96头偏差<.740228、逆<3.849530，真左高<.648184，各mean<.655005。

@@ -383,3 +383,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 18:00 UTC，Astra-exact-fa7bea82-20261201：R318完整证明已落盘，首次git add因共享盘ENOSPC未提交；完整文本与源码保留，仅恢复stage/commit/push，未重算科学。
 
 - 2026-12-01 18:03:15 UTC，Astra-exact-fa7bea82-20261201：R310原签名核、R271/R279/R316固定真根、R288四stable及R308八个原job/余28读回。新3435B参数 a809332d1ee6c89edc1d8893dcff2a94a75070d3ff38c4caf64be32fd3df8f00；1701B全行费用58dec03cf3105b26139f3b357e20c1d0be1bcb09c950b90a1adefde7cd893118。全gauge误差近.002937839远.000396575，古老G和T1024的右费未移用。
+
+- 2026-12-01 18:04:45 UTC，Astra-exact-fa7bea82-20261201：已付R311完整244736负、184061正原列格及321改格，在新真lift上另结算；1497B完整收据61d4255aed85008680ebbc9a9a0556a16804d2b4ee90ab87eb254183346765f7。
