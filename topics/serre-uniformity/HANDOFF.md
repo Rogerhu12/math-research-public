@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：9a1c56f9fdacb301d1d4ce1a1d71cf5e8abfb3bd**（2026-12-01 14:38:47 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：269fa92d385a11b543c2f18ae87e53ece67e211d**（2026-12-01 14:56:43 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械复核前置；具体数学疑点照查。topic要求未公认来源须库内完整证明。
 
@@ -16,9 +16,11 @@
 
 ## O1/O4：原两whole、真实高形状与指定根
 
+[R1757](results/R1757-original-inert-Hecke-CM-trace-forcing-and-complete-affine-Pade-readout.md)由同一特征零CM的真T_p=0给整外行，旧k节点明确只恢复P3、χ与两尾，不重复计独立障碍。新增向下n=2p−3r（含r=a,n=p−1）逐槽迫原𝒫的前a项∈p³；n=2p因此消去未知p²低升，实际C_K(1)/(pα)=P(1)P₀²/B₀·[X^(a−1)]H₀²。在B1而非旧B0/内P节点，改变pαBP保旧行却使新行变化单位，故确多一真正则读数。另𝒫(0)/p³=−αP(1)^(2p+2)/(6B₀²)为单位，仅属特征零参考，不偷用于仅知modp²的whole。尚未由新读数排指定Ny，共δ/G★/第三端仍保。
+
 [R1755](results/R1755-original-second-layer-period-parameter-global-Cartier-and-whole-transpose.md)将1753真τ₂的辅助准备消去，实际低窗τ₂/c=E(pF/(tG))。在真反向环带控制全部Gauss负位后，相对Cartier逐普通/SS/t0/b0/三Tate尖给Eη/W=c₀−μR/(3P₀²P)；原Norm锁c₀=−μe_tr/3。因此τ₂/[μ]=Ξ(W(1−p(e_tr+R/(P₀²P))/3))模p²，所有高p倍槽均由已定R/P和物理首位决定。两整J的差/p经(8)转置，(9)准确回原Ny、G★及共同δ；先whole合并再I内/p，第三端及两导零支不撤。消除了辅助参数，不以全域留数单位、非恒R/P或第二层迹断指定失配。
 
-[R1753](results/R1753-original-cyclic-p-square-Gauss-layer-terminal-carry-and-complete-whole-readout.md)把同一源u=g(s)/f(s)=pℓ、ℓ=cz的真实双对应接到第二Gauss零层：Q=p(p+1)个非回头循环p²目标及唯一回头s。全部Dwork块保n*=(p²−1)/3至pa−1末端带和去回头的ℓv^(Q−1)，由此普通全p²迹与原p迹模p²相同，而V(v^p)模p³准确读原ℓ_r、P2及全P3（含β1）。低窗相对取槽以真实τ₂=cC₂/A₂给p⁻¹∂zTrΠ_J^(2)=J modp²；对原两Jtot先整合whole再I内/p，保G★、浅第三端、全部临界上尾和同一δD，恰读原Ny。没有由常字符单位、非恒形状或第二层长度推出指定Ny非零。
+1753以真双对应付第二Gauss层Q=p(p+1)循环目标及回头s；完整Dwork保尾带和ℓv^(Q−1)。普通p²迹模p²回p迹，V(v^p)模p³读全P2/P3；真τ₂读取原两Jtot modp²，先whole再I内/p，未证Ny非零。
 
 1747真η形状R/P给dlog M_SS、SS留数Fp×；正端仅知pure，负端实际Igusa坏权消内极，只余可零S_R。原Ny仍先整J⁰合计/p、保G★、公共Hensel数字和两导零支；完整伴随/Abel链在前态。
 
@@ -42,11 +44,11 @@
 
 1752从真[-p]给c_p和全部pth常数；𝓑(t_i)=3t_i^(p²)D_i，除精确0/1阶得R=t^(N−1)S(t+t⁻¹)。三原Z_i为A_J根，t_i^n=1迫S零二重；三差零⇔A_J²|S。原τQ须独立费马商行，固定例外和两负号全保；完整c_p、ODE及共振来源在1752。
 
-[1749](results/R1749-original-unit-44-pivot-and-two-complete-beta-rows-at-the-four-marked-CM-points.md)κ−b^k单位锁真实不完全Beta值，剩两(8)为完整端点矩；原Q行用真实F_H接回，G只在1/4、−2有m、p−2阶极且∞零，两原盘主部固定全部pth补，三差加强Q双向检验保费马商零。
+1749原44主元κ−b^k单位锁实际Beta值，其余两完整矩及独立Q行仍可零；G只在1/4、−2有规定极、∞零，全部pth补固定。
 
 1748将三差降为同一个有理J密切F；强Q时共同零准确三/四重，均未排。1746真Hermitian切线范数付全部差尺度；1745全内极有限部相消、q_i=t_i^(p+1)；1742三差零只给唯一W₂挠抬升，实际CM抬升另须τQ0。完整式在前态链；p191实差确零，不当单位。
 
-1731六非环面flex由三固定非挠B_c给出、距离pm_i；区别1366倒数三同源原像。原F_*扭号(d/i)，pn可除性恰u_i≥min(n,k_i,b_i+max(n−a_i,0))，真Tate单位b_i保。u_i=k_i全层零，i≡3mod4恒如此；另一类仅有小余因子检测，未证原N含所需素数。1742已付同p+1核的真实迹与Cartier桥，指定非零仍待。
+1731真正向六flex是固定非挠B_c，区别1366倒数原像；各原pn可除性保Tate单位与F_*扭号。u_i=k_i全层零、i≡3mod4恒如此；另一类小余因子检测不付原N含所需素数，详前态。
 
 
 
@@ -64,4 +66,4 @@
 
 新j1728低det探针DONE：[回执](notes/2026-12-01-j1728-low-determinant-finite-probe.md)，run46666993986/job142711556234。43..2003全部150个p≡3mod4中D=40G_(p−3)δG_(p−9)+21G_(p−7)δG_(p−5)非零；p103第二δ零、p199第一δ零，逐项单位不可用。原两高槽/粗盘中间项另须完整纸证，有限D非零不排全p或整盘。不重跑。R1755真τ₂的R/P/Norm校准已登记。
 
-root独占main，非快进按最新头/规则立即续推；1680重复撤出。1753–1755均已登记，1756全局高槽与1757真Hecke外行继续。全局深部及指定三向余式继续。14:06真实pull已读，下一请求14:30已发、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。
+root独占main，非快进按最新头/规则立即续推；1680重复撤出。1753–1755/1757已登记；[本轮H前态](handoff-archive-2026-12-01-before-Hecke-regular-slot.md)逐字保原摘要。1756全局高槽与下一真实正则约束继续。全局深部及指定三向余式继续。14:06真实pull已读，下一请求14:30已发、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。
