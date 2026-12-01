@@ -48,8 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-first-complementary-weight-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-weight-fourier-derivative-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-first-complementary-weight](results/R1082-the-first-fixed-gaussian-weight-from-four-actual-three-isogenies-and-tunnells-411-coefficient.md)：原固定weight4 θψ³χ137的中央值由四3-neighbor/St/真137-cycle与Tunnell411归一值4证明非零，故单Hida比较可取最小k=1。全原J′0的无穷p非零仍未证。 正文84f0b7e98f2575c28265965a443305d9b5cfc3b8；执行端不可用期间依根8/17以Contents小文本发表。
+[original-fixed-weight-fourier-derivative](results/R1082-fixed-weight-primitive-gaussian-ray-forms-recover-the-weight-zero-derivative-at-every-finite-precision.md)：J=c_pH的c_p在整个disk固定unit；可取k=1，H(ζ−1)为真fixed-weight2/level32p^(a+1) marked primitive CM值。原导数由无群阶损失的有限Fourier和模p^b恢复；已知高层值非零不等于首矩非零。 正文8c2e3132785d31a8f126f61bfe0ff3ee5f30320c；执行端不可用期间依根8/17以Contents小文本发表。
