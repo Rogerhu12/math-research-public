@@ -61,6 +61,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938椭球旋转场刚性](results/R938-an-infinitesimal-rotation-field-on-an-ellipsoid-is-constant-on-a-closed-immersed-surface.md)：du=dX S且trS0；定长rank2片的Hopf微分延零及Radó排除，rank1由C² Sard全局正则水平圈迫使闭直线而排除。全球C²两轴夹角恒定时任两公共钟只出刚体；变夹角、一般有理位置及仅C1旋转场仍开放。
 
+- [R938真端框双轴圆](results/R938-a-circle-of-two-axis-interpolants-between-the-true-helical-material-frames.md)：同g白化后的真端polar相对q=(c,v)给a·v=1−c、b=v−ca−a×v；中间拟合是χ二次三角式，quartic临界加π覆盖全圆。八正权切向控制投影到共同全球C²位置，逐点轴不冒充全球闭合；真Gram/球/两幅重读。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

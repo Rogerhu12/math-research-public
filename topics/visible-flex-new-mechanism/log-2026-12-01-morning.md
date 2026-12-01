@@ -488,3 +488,12 @@ C¹时间取值C²空间由统一线性空间平滑及时间平滑合法把已�
 全局rank≤1时非零du点选f=e·u。uC²确保Sard给整个闭面正则值；其圈上u局部仅依f，故imdu为空间固定直线，rank1迹零S²0令dX(TΓ)=imdu，闭正则曲线不可能处处切同一直线。保留uC²明确限制，不能自动用于只有C1的dV旋转。应用两轴角点积常量给每时u定长，允许两个不同C1公共钟；same-clock可细分常两轴或a=−b相消。既有单谐弱Codazzi原稿作内部证明接口，Radó DOI保原引用；web DOI当前不可达，未声称外页已读全文。
 
 后续实际打开原刊研究论文 Øksendal, Proceedings of the Edinburgh Mathematical Society 26 (1983), 333–336，§3第335页直接陈述连续函数在非零集holomorphic即全holomorphic，末参考[10]核对Radó1924/Math.Z.20:1–6。主源 https://doi.org/10.1017/S0013091500004399 ，不依赖二手网站补证明。
+
+
+## 2026-12-01 — 两真实端切框的全圆双轴插值及全空间位置投影
+
+<!-- reviewed-publication-key: r938-a-circle-of-two-axis-interpolants-between-actual-tangent-frames -->
+
+新7d90d15c3126f5ffe430f2b85e8e465cceb2cbf7全文核。endpoint q c≥0时单位axes小圆半径sqrt(2c/(1+c))，q=(1,0)全消、c0半转两lift分别保；imag(q_s)=[s(1−s)(a+b)+2s²v]/(1+s²)。R矩阵χ度2，因初polar两行旋转Frobenius norm恒定，平方拟合仍度2而不是4；5定相可读，导数半角quartic五系数逐项推核。浮点roots只作提议，无严格最小声明。
+
+同时间分母(1+s²)²的五矩阵先degree7升阶再除正weights，得八端切框控制；真实拟合把所有邻边共享节点和两实际网放进同一全球Cartesian列，初节点增量0。任材点独立轴选择不授连续/闭合，真实拟合位置的全部六迹/时间Gram/κ/两序球/两宏幅才是后继选择对象。此稿未声称后继已实际运行。
