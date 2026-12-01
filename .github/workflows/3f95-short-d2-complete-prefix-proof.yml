@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 06841a63b87247b0bebe33e8da7d60d0b05698bd
+          ref: 9c3349f6a36548b74e33e3c37c5f92c2087f7ee1
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -44,6 +44,8 @@ jobs:
           node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_r450_geometry_replay.cjs"
           node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_r450_rematerialized_position.cjs"
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_r450_rematerialized_run.py"
+          node --check "$RUNNER_TEMP/science/3f95_short_waist_d2_third_closed_replay.cjs"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_short_waist_d2_compact_wall_positions.py" "$RUNNER_TEMP/science/3f95_short_waist_d2_compact_positions_run.py"
       - name: Retrieve the selected small vectors from the actual public R450 run
         shell: bash
         env:
@@ -52,11 +54,11 @@ jobs:
           set -euo pipefail
           gh api --allow-escape-sequences repos/Rogerhu12/math-research-public/actions/jobs/142441195294/logs > "$RUNNER_TEMP/r450-public-history.txt"
           test -s "$RUNNER_TEMP/r450-public-history.txt"
-      - name: Reconstruct R450, check its three meshes, and verify the new physical field
+      - name: Reconstruct the third waist, check its meshes, and fit the combined inner, flat and outer positions
         shell: bash
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
           PUBLIC_WRITE_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_r450_rematerialized_run.py" --source "$RUNNER_TEMP/science" --history-log "$RUNNER_TEMP/r450-public-history.txt" --out "$RUNNER_TEMP/complete-proof"
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_short_waist_d2_compact_positions_run.py" --source "$RUNNER_TEMP/science" --history-log "$RUNNER_TEMP/r450-public-history.txt" --out "$RUNNER_TEMP/complete-proof"
