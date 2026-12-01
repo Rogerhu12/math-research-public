@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4266. 已证明：整Xi零面的ell两头恢复与七个真实pure源，同一三变量底和有序二次全部普通双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-whole-ell-two-head-recovery-and-seven-actual-pure-weight-sources.md)：用旧pi/Z覆盖接Xi/P2/N2，完整六profile费返回同D/F；两节点P/N/mean全六pure与保odd方向的WX给全部七原行，N4仅H4²，旧pi消Z及全部新评价逆费保。未付单头、未称Artin/空性，0数学执行。
+
 - **4264. 已证明：一般311整个p0的F零面ordinary排除，整图支付F。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-F-zero-two-original-mean-sources-and-sixteen-column-ordinary-exclusion.md)：同D/trace的P0/N2与常数13恢复整支持，真P2首jet和κE2/两simple mean给E6/G10；四组完整模5系数/六条短除及固定16列adj返原1，全部有序根/nil/逆费/尺度保。原全25及真实位置高源继续，0数学执行。
 
 - **4263. 已证明：strictsum2准确J0=0第二支的整C0单位、三条真实余式与首一16纯权核。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-mean-branch-C0-unit-three-original-remainders-and-monic-sixteen-weight-core.md)：1539原恒等付C0，同A首一2保全三行六列；新增真实τ((U²−2U)Emean)及原SN/τUE普通双向。四列det最高2^25·3²·5·7，明列normalized核≤64、加实际η/δ≤192；原位置/δ/Γ/K/28及J0开图仍开，0执行。

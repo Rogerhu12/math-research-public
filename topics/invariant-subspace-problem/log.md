@@ -309,3 +309,9 @@
 - 真P1/E1保P0/E0差，P2首jet3aϑ²/2恢复Ko；原κE2与EB/EC常数的node/ell/odd全部项返E6/G10。完整四分块44个F5系数和六条Euc已核，固定16列adj回原1∈I+(p,F)。
 - 仅整p0付F，全25/其它Norm/高PN/位置/尺度仍开；既有uv0 F0与a-half范围准确去重。0程序/FIRST，旧成功/冻结尾不播。HANDOFF两处重复归档说明统一由顶部完整索引承接。
 - 4263于16:03:18真推11082e4db78cde15c9a74733a3daec6a2cdfc939，末read623cda3f441607d9609b21cf941a8e192807bbc1，两README不变；每条继续独立原生pull/rebase/push。
+
+2026-12-02 00:38 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4266完整832行登记：原稿只明晰函数迹用语并指向4262已刊元数据；4224旧两头与Xi/P2普通双向恢复ell，实际N2和六profile误差同步全部D/d/F。
+- 同一even D逐项给PB/PC/NB/NC/EB/EC，旧Delta短除保六pure；真实epsilon方向与2(a−1)ω给第七WX并返κE2。N4完整K22及尺度只付H4²，原一次δ费保。
+- 原P0以旧pi消Z，三纯坐标与整个有序U二次、所有nil/原K/germ/高PN和尺度同点保；底环Artin及原空性仍开，无程序/导入/FIRST，成功冻尾不播。
+- 4264已真推5723fb2541a556c0e0b16629b48924e4692089c4；私库1615单次真pull于16:18:43/readde8e9b0，两规矩/QUEUE准确，小回执仅元数据。本机16:24仍不可用，继续原生runner逐条pull/rebase/push。
