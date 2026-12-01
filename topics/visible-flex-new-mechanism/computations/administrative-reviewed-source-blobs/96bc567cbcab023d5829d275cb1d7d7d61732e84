@@ -1,0 +1,70 @@
+name: R935 a calibrated projective meridian with both parities and two finite spatial legs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-non-even-projective-quartic-meridian-opposite-parity-spectrum-and-real-fifth-order-spatial-legs.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-non-even-projective-quartic-meridian-opposite-parity-spectrum-and-real-fifth-order-spatial-legs.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - archive: source
+            entry: r935_freeze_a_projective_meridian_and_continue_both_actual_elliptic_spatial_legs
+            output: projective-body
+          - archive: signed_archive
+            entry: r935_certify_opposite_parity_meridian_gaps_on_the_projective_ground
+            output: projective-odd-spectrum
+    timeout-minutes: 150
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-non-even-projective-quartic-meridian-opposite-parity-spectrum-and-real-fifth-order-spatial-legs.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install locked scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Restore the actual parent polynomial fields for this job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cfg="$PROJECT/computations/run-r935-non-even-projective-quartic-meridian-opposite-parity-spectrum-and-real-fifth-order-spatial-legs.json"
+          artifact=$(jq -r --arg key "${{ matrix.archive }}" '.[$key].artifact' "$cfg")
+          sum=$(jq -r --arg key "${{ matrix.archive }}" '.[$key].sha256' "$cfg")
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o parent.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
+          echo "$sum  parent.zip" | sha256sum --check
+          unzip -p parent.zip summary.json > parent.json
+          test -s parent.json
+      - name: Use the archived ground for the independent new projective calculation
+        run: |
+          python "$PROJECT/scripts/${{ matrix.entry }}.py" --config "$PROJECT/computations/run-r935-non-even-projective-quartic-meridian-opposite-parity-spectrum-and-real-fifth-order-spatial-legs.json" --inputs parent.json --output "${{ matrix.output }}"
+          sha256sum "${{ matrix.output }}/summary.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Persist the exact source arrays, charges and independent outcome
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ${{ matrix.output }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ matrix.output }}/
+          retention-days: 7
+          if-no-files-found: warn
