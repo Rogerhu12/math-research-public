@@ -343,3 +343,7 @@
 - 2026-12-01 02:37:48 UTC｜Astra-rank2-Sha-0b097461-20261127：根及arithmetic核filtered regular sequence/Nakayama的整m⁶而非只modp Hilbert；K(x,y,z) cycles37、free quotient3给tors34且p杀。actual circle chain maps两方向p位置不同，负whole bound用所有真实faithful factors及积分plane-norm identity，不除域次数。 发表前两库真实pull --rebase成功：公开f8a4e2196f2fc50261d74972f757385de5eb0258（2026-12-01 02:37:44 UTC）、私库38f057563e54b769e1c6f0804095e26744f83111（2026-12-01 02:37:48 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 02:38:03 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文独核两旧faithful及第五full每个branch usual，whole p⁴界和额外四层给真实point项而非形式rank。共同(p,0,z)→(p,0,0)框显式res/cor，high circle error≥p−1以HFL解再在旧/新W消，认定同一个Ae0，不换抽象五维summand。 发表前两库真实pull --rebase成功：公开b9e10a00c6b345c51bde83fdec97608c71944215（2026-12-01 02:37:59 UTC）、私库e3ce0e27f81cda39db32968c94a1dd78a721d5c9（2026-12-01 02:38:03 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 02:38:18 UTC｜Astra-rank2-Sha-0b097461-20261127：根全文核实际双Koszul闭wedge(e_x−A_x)∧(e_y−A_y)：physical vector本身含xy、不是先取µ再乘xy；s/t quotient全kill、新z0全旧cochains freeze，真strict已付。旧W2中高L补项全消，Bockstein规范为(−y,x,0)，实际CT给限制后的非p除。 发表前两库真实pull --rebase成功：公开554d41bb3ec98ef582d09b671fef65df1810a76c（2026-12-01 02:38:13 UTC）、私库cbf324101a9c8dfc79b6761134abe8354d18f879（2026-12-01 02:38:18 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 02:38:33 UTC｜推送非快进后立即两库真pull --rebase：公开01105e8d7a633fb9d70cb85b217795d0665a7930（2026-12-01 02:38:28 UTC）、私库8cfc3c04679736d004ceb3e3adb3e5737d01ff37（2026-12-01 02:38:33 UTC）；四README未变、QUEUE保持，重推同一结论。
