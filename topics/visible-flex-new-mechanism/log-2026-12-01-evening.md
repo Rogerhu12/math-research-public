@@ -475,3 +475,12 @@ new_site_limit16是最多16支撑，每支10 scalar×XYZ，非仅16自由度。5
 finite_angle_ultra完整交叉核三核心（含后加真实β及双面积observer）；根核最终d148→0ee61e仅入口父实际回执和visit读取差，另外两核心dd3a5e7114/f1905b4fab不变，完整核cfgdadb34/WFe0f932。新入口e8a0bb37读取真实2/57/1905362307846ns，history长度只验证1..32并从实际各trial计数精确验证接受2与试57；不编造stdout未给cursor，执行时记录真实history长度。
 
 原共享2和cubic3由同初F0与g的实际函数/哈希核对，β为真时间标量，完整位置(1−β)Y+βZ且六迹及两短弦矩同样组合后再计算候选Gram/κ/两序球；不混度量。终端XYZ及实际相邻弧全开，β原首0/末1；同一q的两面积规则在首读/每接受观测，λ定义仍用rule0。每个新末端在当前467材料点/906完整整数面链重包material两手性、全初径和全不标号像，不能继承旧末端幅。新cfg确绑15522352612真q9b48/真实SHA及cubic15514922143；旧6档只恢复，所有新候选与新endpoint包计本次费。当前有限材料标签的有理全时Gram严格陈述为有限标签，未授全材料reach/完成。
+
+
+## 2026-12-01 — H101完整13模强迫的归一五阶与中央真八次整几何
+
+<!-- reviewed-publication-key: r935-a-normalized-full-thirteenth-meridian-fifth-work-and-complete-central-octic-geometry -->
+
+根全文核H101原3e895和终986cbf，定点核已刊8b78d6§3及2be73b球面curl，完整13模pole归一恢复及一阶响应对应真Cartesian场。A有既证even无kernel，B同域可逆⇒g非零且同连通域定号；不能以一根拟合模替代真实强迫。保其他channels/gauges，既有reduced fifth对U仿射，3dU取同self-ray t导；−9/16乘两平均因子得−9/4，∂zn×∂pn=−n变+9/4。所归一函数只在连续C3支给真work；隔离face两C3根不自动连成支，有限flex尚未得到。
+
+新增实际八次中央椭圆体D²=4max[z²+MP(z)]（中央反演）；两高商F/J是真P多项式，真实法协量下界√(4P/M+P′²)，对所有角向弦用x≥x0≥0及max{1/A,|J−x0|/(1+Ax0)}包双序球。根要求补x0与0取max、两不同极点两半径0时取lower0，终稿明确修正，代码同守。只给中央像静态定理，未把其D/reach借给后续载荷实体。
