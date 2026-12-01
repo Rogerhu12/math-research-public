@@ -1,0 +1,59 @@
+{
+  "schema": "run165-independent-administration-v1",
+  "session_name": "Astra-larger-Run165-20261201",
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "publication_interval_seconds": 3000,
+  "publication_retry_seconds": 60,
+  "max_rule_pull_age_seconds": 3600,
+  "worker_soft_seconds": 17400,
+  "dependencies": [
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+    "torch==2.5.1+cpu",
+    "matplotlib==3.9.2",
+    "mpmath==1.3.0",
+    "--extra-index-url",
+    "https://download.pytorch.org/whl/cpu"
+  ],
+  "rule_changes": "Store only actual README differences; retain every original checkpoint; root must read the actual differences and explicitly update the administrative binding before further execution.",
+  "source_separation": "All scientific sources and original parameters stay in the immutable topic checkout. This administrative checkout and its actual workflow SHA must equal the independently declared immutable administrative commit.",
+  "completion_scope": "A time limit only hands the unchanged remaining budget to an actual artifact-backed continuation. This administration cannot claim topic completion.",
+  "publication_scope": "Full actual pull histories, worker histories, raw scientific arrays and entire original parent files remain in complete public artifacts. The topic note keeps current task identities and immutable actual parent pointers.",
+  "actual_reviewed_rule17": {
+    "author_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "previous": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "current": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "scope": "Only new rule17: environmental interruptions require backoff/retry and concurrent continued research; preserve full inputs and record interruptions/recovery in HANDOFF. Scientific source and budget remain unchanged.",
+    "difference_read_before_utc": "2026-12-01 11:28:23 UTC"
+  },
+  "scientific_namespace": "Six new Run165 original scientific modules, contract, parameter and request, plus two unchanged pinned Run158 source dependencies. Eleven complete original files, no prior run result or numerical state.",
+  "original_scientific_source_commit": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
+  "actual_read_retry": {
+    "only": "GET metadata, actual immutable artifact ZIP and complete Git tree metadata",
+    "delays_seconds": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      60
+    ],
+    "post_retry": false,
+    "missing_current_receipt": "Recover the exact whole actual raw artifact and original worker-result; if still unknown preserve administrative gap and do not dispatch."
+  },
+  "raw_size_policy": "All original ZIP, NPZ, checkpoint and mesh bytes are retained at their actual sizes. No 5 MB or other raw-artifact size threshold changes scientific acceptance, sample grids or budgets.",
+  "scientific_commit_status": "Actual ordinary publication supplied by root. Administrative A is the separate published executor.",
+  "actual_supported_scientific_microstate": "The original stream-progress.npz is copied intact in every parent. Retain all physical tile/CG vectors. Read only its small scalar metadata member for notes; no numerical array is executed or used for a gate.",
+  "template_admin": {
+    "run": 164,
+    "final_administrative_delivery": {
+      "path": ".github/publication/visible-larger/run164-complete-administrative-delivery.json",
+      "bytes": 12347,
+      "git_blob_sha": "9001d980cae364d54492b329aac85a2498630484",
+      "sha256": "ba0368a5aad1bb1233f86e7c43512082e3a84743ca7d7f2636581e520202c101"
+    }
+  }
+}

@@ -147,3 +147,7 @@ Run124按根15只退已完可复算报告：仅三个真正完整成功退出的
 原十二D1–3、唯一选择/冻结、F1–3、全部3×33+65+17和五个整标记mesh预算保持；NaN与未定义线性代数修正只报告真实失败。每个导出最终mesh还须满足README的<5MB交付标准；raw全输出不因大小删预算或改判科学。真普通S后再按根2刊独立行政A，main首启INACTIVE，只新专用control/launch唯一启动。[完整合同](computations/laurent-spatial-sections-joint-frozen-metric.md)、[全源参身份](computations/laurent-spatial-sections-request.json)。真实全时共同g、reach、像差与同输入到机器floor的精化仍要由实际输出/证明逐项支付。
 
 原216/217完整job log、164唯一首派log、160 unit2三真实原件及17:14前四完整producer均已整读。160原unit5全raw/ledger后唯一续unit6；163十一设计完整而00失败无raw，协调器未续派，继续查真断点；164十二实际science PID，尚无步骤report。所有原父/未知保，完整[实际记录](notes/2026-12-01-actual-publications216-217-and-original-run160-164-returns.md)区分原科学、行政状态和历史时点。
+
+## Run165：独立行政发布，随后唯一原全预算首启
+
+科学S=2d1ef93eab63b63fc9ae9751b0b72ac724137d1b已实际普通推送。11件145479B独立行政包：原所有执行源码和科学参数全核，完整微轨迹/父件保；仅最终config/manifest/request绑定实际S，行政A由本提交实际确定。main请求仍INACTIVE/DO_NOT_START；root另建精确A的新control和一次独立launch，读真实intent/CLI回执后登记实际run。未发明PID、freeze或完成结果。[协议](../../.github/administrative/visible-larger-run165/run165-administration.md)。
