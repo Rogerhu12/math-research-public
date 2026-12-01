@@ -96,6 +96,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [Cubic3面积首读失败](notes/2026-12-01-r938-the-first-implicit-area-grid-read-and-the-terminal-matrix-shape-error.md)：46704298369/15518450025已付两网、扩展字典/paddedq/细账；0试0新步，drift把全时间控制张量误收为单末矩。old whole-time尚未算，不能称复用；恢复真q[-1]比真末表、原两网逐条复用后继续首次时间包。
 
+- Cubic恢复三源bd747：真实failed15518450025原fee/rows/zero-state/来源全核；initial_terminal=paddedq[-1]，与candidate真末2D表同shape，旧constraint核不动。保存两grid×同times完整复用，重建未存模型才新记，未做过的whole-time/new端包继续实际算；不新开父重跑。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

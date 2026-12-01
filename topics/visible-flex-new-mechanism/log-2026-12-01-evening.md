@@ -363,3 +363,12 @@ terminal_bvp_cont已经全文核原六核1de005、single根a01995/fit7a9a增量�
 根全文核e205917note及actual142846030949 traceback：head4b32898b682d7a94322c4cdfd2bad2ccb8a8abbb，17:33:52 endpoint→drift→size strict zip第46行不等长。op.terminal给单ncoeff×3，而入口initial3给全ncontrol×ncoeff×3；主循环0试0新接受。官15518450025/626318B/SHAad0f68b47f9b93270eba4006c5bf19bdf5c0f80b2eec2ee22f68803a9db962e8已上传。
 
 实际保存扩展centers、完整padded controls及两网所有选时rows和itemized fee，旧console没有exclusive；原费下一真正恢复读原账，绝不拿约80秒walltime代替。whole-parameter比较在错误之后，旧并未支付，先前工作短讯提早说已付已改正。原Cubic3双幅结论范围原样，不将setup异常当几何排除。
+
+
+## 2026-12-01 — Cubic3最小恢复：真单末表、复用两网、继续首次整窗
+
+<!-- reviewed-publication-key: r938-restore-the-paid-area-grids-and-compare-one-actual-cubic-terminal-frame -->
+
+根逐行比新04f651与已核旧365d80入口，唯一功能为接failed官档、核旧0trial/0working/history空及源q/initial/clock/centers/完整账和新qSHA、复用两网rows、initial_terminal=q[-1].copy()及同shape三列guard；其他旧面积/6P/全窗核心不变。rows长度为两shell×原sorted time list，逐time容差2e−14核对，无重读旧observations调用。原old_src需在已存expanded centers，padded原q3与saved全array_equal，不重求原choose centers。
+
+cfg e14aeca明确failed identity/run46704298369/job142846030949/626318B/SHAad0f68…；WFd0a737 hash核配置与103源、五官档各原确认链、实CLI参数顺序包含failed输入，下载网络重试仅接档。旧paid exclusive和逐项加和在恢复时真实打印并与newfee分列；full_parameter_companion原空，第一次整时包、新directed端包均作为新科学。

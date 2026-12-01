@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:09:50 UTC / fca58d7eac46a4cf6a3c440ace31acb25b88a015**。
-私库最近实际终端 pull 为 **2026-12-01 18:09:50 UTC / 5abe842672a4ec0cf4a67f310f33982226b58cb1**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:09:54 UTC / ee161b750c02695f18837449c7577168f8f860da**。
+私库最近实际终端 pull 为 **2026-12-01 18:09:54 UTC / 89966025f0b731fcbab7c3a089c4040dfc1a5e05**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -67,7 +67,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [螺旋projective真14](notes/2026-12-01-r938-fourteen-physical-projective-changes-of-the-helical-sphere.md) 46693879712 attempt2/15518105972，14/84/21、新1563128482755ns；η1.055150/κτ1.855807/球1.790220皆末端，下谱.259542。整D≤431093894299819/448600744132608、材≥1327957322295921/4503599627370496>.3D、像≥1/524288。原11/7全q费沿notes；attempt1 HTTP503科学0。接真末端全XYZ/形变，不迁厚证。
 
-[cubic真3/双钟真2](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md) cubic15514922143接23真3/806800850700ns，q0779dd1e…；η1.025300/κτ1.767164/球1.860762，467标/906面证δE>.0098及材>.3D同体。独立[双钟2](notes/2026-12-01-r938-two-spatial-changes-at-the-upper-and-lower-temporal-gram-witnesses.md)15516740434接3真2/87/1724908893252ns，η.987237/κτ1.780858/球1.746244，严材保而像0。原各父/费保notes，分别续真全场。
+[cubic真3/双钟真2](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md) cubic15514922143真3/806800850700ns、η1.0253/κτ1.7672/球1.8608，467标906面严δE>.0098、材>.3D。面积首读15518450025两网已付、0试因末表维度错，bd747复用q/rows修后续；全时包原未算。独立双钟15516740434真2/1724908893252ns、η.98724、严材保/像0，接真共享node18；旧父全态费保notes。
 
 
 ## 持续工作
