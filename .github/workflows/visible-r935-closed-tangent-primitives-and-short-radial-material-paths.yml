@@ -1,0 +1,65 @@
+name: R935 closed three-dimensional tangents and radial chord paths on the retained full shell
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-closed-tangent-primitives-and-short-radial-material-paths.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-closed-tangent-primitives-and-short-radial-material-paths.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-closed-tangent-primitives-and-short-radial-material-paths.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install locked scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the H39 terminal controls, saved positive clock and shared frozen descriptor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o parent.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15436112025/zip"
+          echo "83e3086fb260ceb8f4b49a07d8540f9ac602c9d8b54ce6a499491d70527a3ad9  parent.zip" | sha256sum --check
+          python - <<'PY'
+          from pathlib import Path, PurePosixPath
+          from zipfile import ZipFile
+          out=Path('parent');out.mkdir()
+          with ZipFile('parent.zip') as z:
+              for name in ('summary.json',):
+                  matches=[i for i in z.infolist() if PurePosixPath(i.filename).name==name]
+                  if len(matches)!=1:raise ValueError('expected exactly one '+name)
+                  (out/name).write_bytes(z.read(matches[0]))
+          PY
+      - name: Change actual closed space curves and jointly replay radial paths, metric and all contacts
+        run: |
+          python "$PROJECT/scripts/r935_change_whole_space_tangents_and_short_radial_paths_on_the_saved_registered_body.py" --config "$PROJECT/computations/run-r935-closed-tangent-primitives-and-short-radial-material-paths.json" --parent parent --output closed-tangent-annulus
+          sha256sum closed-tangent-annulus/summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain measured shells, independent points and the complete controls
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: closed-tangent-annulus-${{ github.run_id }}-${{ github.run_attempt }}
+          path: closed-tangent-annulus/
+          retention-days: 7
+          if-no-files-found: warn
