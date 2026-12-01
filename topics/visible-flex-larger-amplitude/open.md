@@ -163,3 +163,5 @@ Run124按根15只退已完可复算报告：仅三个真正完整成功退出的
 ## R1291：两条真实平环及严格初始设计包
 
 固定d=1/2048，真实两个宽1/1024平直截弧；全相同一闭比较F和6jet、全signed normal product/reach≥.317、初D<2.800035、全D<3.1191、δmat>.626/δE>.153已证。新初g距十波<1.87e−5、初位差<4.59e−6，原四标精确，进入R1287条件包；比较场终纵Gram真差>1.8明确。负/正邻肩的全q符号、平环式(A+Bx)²ds²+σ²dx²和完整三world period都是实际接口。全曲肩匹配与全横返回仍欠；这是新构造输入，不改Run165源参。[完整证明](results/R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md)。
+
+原218的八个实际ordinary commit、四次NFF及即时rebase重推、完整29813B job log和四实际receipt均已整读。四直接净261428B、四整题净256726B，仅计该六已完报告；124未知分支/全部活父保。科学165实际S已核全11件，首次launch和结果另待实际返回。[完整事实](notes/2026-12-01-actual-publication218-four-retirements-and-run165-science.md)。
