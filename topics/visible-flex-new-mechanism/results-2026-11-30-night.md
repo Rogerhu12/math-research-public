@@ -388,3 +388,5 @@
 - R935 [四支实际闭圈九步与角向Gram误差](results/R935-four-actual-closed-bicycle-continuations-on-the-two-frozen-materials.md)：完整真实q/费用/有限与严格界分别保留。
 
 - R940B1 [通量零返回和正速完整空间后继](notes/2026-12-01-r940b1-the-two-measured-cap-flux-offers.md)：原真实两轨和独立费用保留。
+
+- R940B0 [新格实际曲率峰与分散材料载荷后继](notes/2026-12-01-r940b0-returned-polynomial-fields-and-a-new-curvature-maximum.md)：原场0新更新，峰及费用保留。
