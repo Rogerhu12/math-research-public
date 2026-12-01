@@ -20,8 +20,6 @@ jobs:
       MALLOC_ARENA_MAX: '2'
       PYTHONDONTWRITEBYTECODE: '1'
       VISIBLE_COMPLETE_RECOMPUTE_BASE: '1'
-      MR_TOKEN: ${{ secrets.MR_TOKEN }}
-      PUBLIC_WRITE_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -45,6 +43,9 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_regenerated_native_period_run.py" "$RUNNER_TEMP/science/3f95_r262_regenerated_native_family.py" "$RUNNER_TEMP/science/3f95_r262_fresh_native_period_rays.py" "$RUNNER_TEMP/science/3f95_root_period_preserving_contact_qp.py" "$RUNNER_TEMP/science/3f95_root_marked_period_full_riesz.py"
       - name: Rebuild the six-chart native and solve the two actual five-grid spaces
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          PUBLIC_WRITE_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
