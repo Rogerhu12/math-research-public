@@ -1,0 +1,30 @@
+{
+  "number": 4323,
+  "message": "ISP prove all-nine original one-variable module reduction and complete supported power on the single N-self qX open",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4323单N余D(qX)九真实父归QQ[t]全3d基倍模，d≤38/秩≤114，完备固定支持幂rho+b含正维/全厚；新实现尚未登记。strict全j/十一H与p图24/72保；双N/全p0已唯一触发，整q0待触发；原33接口未完续，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4320原unit311",
+      "**4323原unit311单真实N自项零的D(qX)已化为完整九父QQ[t]模，整J_X仍开。** [完整普通模定理](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-single-N-self-zero-qX-open-nine-ordinary-parents-univariate-module-complete-support-power.md)含Xi三次/P2五次及两节点P/N/mean六行、全weighted共九真父；8阶adj给非零纯结式总度≤38，按已付纯支持正剪，线性Noether换元使z首一d、新v=g3U首一三次，完整模秩3d≤114。全部九×3d基倍才生成环理想；真一元模首项无pivot秩rho、有限余维b，扭子维≤b且乘S稳定，所以唯一S^(rho+b)充要，保所有正维/幂厚，无猜Artin界。每普通边公共W0只一次返回原九父；新静态实现尚未登记，旧引擎特例冗余核已在运行前修正。4310双N八父已唯一触发，[定义](notes/2026-12-01-unit311-double-N-self-eight-ordinary-input-proof-8542.md)；4320整个q0八父已登记待触发，[定义](notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-input-proof-8542.md)。其纯84/168、72/144只是界，不预报实际终端；4302两单半已闭且各半头真逆，全Xi五恢复图保，所有P16/N11/五mean/Gram/onceδ/尺度仍同点，p0/m0另行。"
+    ]
+  ],
+  "indexEntry": "- **4323. 已证明：单N自项零D(qX)的全部九父QQ[t]模与完备支持幂。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-single-N-self-zero-qX-open-nine-ordinary-parents-univariate-module-complete-support-power.md)非零结式度≤38、首一自由秩≤114；九父全部基倍、泛秩rho与扭子界b使唯一S^(rho+b)充要。公共正费一次回原，允许正维和任意厚度，尚无此新输入的数学返回。",
+  "logLines": [
+    "4323新2dd82412…/14858B/290/SHA1aebebaf…根全文核过。真实单nC面D(qX)九父不是八：Xi三次、P2五次、两simple的P/N/mean六、全五mean weighted；全5×5D保odd−2z。所有12位置/质量/原尺度支持先正付，单N/双N/q0范围分明。",
+    "8×8全Cramer结式非零、系数总度≤38；仅已付纯头剪R=ell B0 R0且B0B1=C0^k。最小eta∈0..d给首一z，v=g3U给首一三次并保Phi(g3U)=g3²G。两首一结构每次整除商保，完整QQ[t]自由基3d≤114，九父每个全部3d倍生成真实环理想。",
+    "完整首项模使无pivot分量自由秩rho嵌商，有限余模QQ维b；真扭子嵌此余模且对乘S稳定。若S幂零，S^rho全商入扭子再S^b为零，反向使用环理想性质；N=rho+b唯一，含d0、零模、空基，不把泛纤维秩当长度或假设自由截面S稳定。",
+    "每二进制乘法边有两首一结构和九父普通DAG，代回只统一正乘W0一次，平方/乘积各全交项望远镜亦一次。全原NΔD/mean平方/δ一次/尺度费用保，不把非成员作物理点。六件实现新静稿正在根读，尚未登记/执行，旧特殊q0核在运行前已改一般式；本结论不宣成员。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-single-N-self-zero-qX-open-nine-ordinary-parents-univariate-module-complete-support-power.md",
+      "blob": "2dd82412d34fcdd3894f4b5fab38dc6e56733b72",
+      "sha256": "1aebebaf1243acbd9775d3ffbb1c0f6c02dcced32738b0fdb3a121268a0c7fc6"
+    }
+  ]
+}

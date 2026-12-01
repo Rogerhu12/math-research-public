@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4323. 已证明：单N自项零D(qX)的全部九父QQ[t]模与完备支持幂。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-single-N-self-zero-qX-open-nine-ordinary-parents-univariate-module-complete-support-power.md)非零结式度≤38、首一自由秩≤114；九父全部基倍、泛秩rho与扭子界b使唯一S^(rho+b)充要。公共正费一次回原，允许正维和任意厚度，尚无此新输入的数学返回。
+
 - **4322. 已证明：整个严格四点原图的j普通逆、Gram双曲直和与十一H精确恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-translation-polar-unit-hyperbolic-splitting-and-all-eleven-H.md)经实际H1与逐叶纯Gram父衔接，跨所有p零/非零/幂零；低五H恢复五平移，高五尾同点保，全部原源普通双向。
 
 - **4321. 已证明：严格四点真实D(p)图的四参数完整24/72恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-invertible-rest-four-parameters-five-jets-global-24-72.md)由六rest矩、真实P3..P6及固定方向三阶子式恢复所有五jet与最后z/χ；原28加独立尺度行、两帧与全部nil保。未反k3，不宣四参数已有限。
