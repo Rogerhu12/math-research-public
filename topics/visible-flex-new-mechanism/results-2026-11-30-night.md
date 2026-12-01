@@ -270,3 +270,5 @@
 - [真实高度双帽反转与独立整像惯量](results/R940B11-opposing-cap-rotations-through-a-common-physical-height-and-strict-image-separation.md)：有限全部三Gram/二型率、跨帽O3幅和体积惯量严格像差，明确纯扭与三轴扫的近等距限制。
 
 - [窄核心宽过渡的实际主曲率修正](results/R938-a-local-change-of-principal-curvature-with-a-narrow-curved-core-and-a-broad-transition.md)：中心有限二型变化、外窗误差与完整材料二阶拉回，真实整形仍须全部门。
+
+- [两活动物理端选择并冻结一个共同度量](results/R938-choosing-a-common-metric-from-a-moving-physical-endpoint.md)：双框Gram的真同时变化，整端位移、初D和两幅预算，整个wide嵌入及冻结后的同材误差。

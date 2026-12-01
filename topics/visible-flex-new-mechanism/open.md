@@ -82,6 +82,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [真77后的多时共同修形五件](computations/request-r938-four-frame-physical-updates-after-the-77-change-cubic-helical-return-20261201.json) f3c80a39直接承15460637063所有四控制与原138末场，固定原g、原S5钟和.094。原真实终η恶化被明确保留；新步共同改变各相邻/分离三次时间handles，以真实切平面两谱、同一四方向平衡应力与真实两主κ/短远两序球构成方向，所有会动的共享点两相邻边一起两网读。候选显式限制这些真实读数的最大op回退≤2e−6，而非只看平均merit；独立完整时网最终再读、每19胞六次Gram与占据峰的24次全方向球κ重新包。finite门/空间短弦积分误差不能替完整全时空证明。
 
+[双端共选一新材](results/R938-choosing-a-common-metric-from-a-moving-physical-endpoint.md)：引用原R935双affine框Schur公式，真实wide整个XYZ诱导同一g，两端可变；l/u在每一trial固定，reference正谱另界。全cube Bernstein幅度及compact局部二次C²窗256/3125界，compact收缩δ=3/128后Dnew≤(1−δ)Dbar+2e0、两幅减δDbar+e0+e1；只有Dnew≤.82才保持绝对τ.082。宽端whole ambient导距I<1保证全嵌入及g正定，不授reach。选材阶段之后冻结真实端整个二jet/度量ID，任何后来材漂移另付θ误差，不把moving-g优化当固定g收敛。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
