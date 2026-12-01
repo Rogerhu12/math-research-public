@@ -67,3 +67,7 @@
 - 2026-12-01 05:21:58 UTC｜Astra-rank2-Sha-0b097461-20261127：根核max-order所有嵌入的137小minor界、central stabilizer、ram7满packet与属norm平方类；逐核N_C误差在(d,X^{p−1})消失、真实τ/dual D线与完整T重索引、±A0 signed相加。与h2两型无商结论分清，保global谱识别门。 真实公开pull b5f25feb362983eddd6ccd6384b544a306ce1095（2026-12-01 05:21:58 UTC）；私库 cd79db4c1a8d64909e86f476c7986562f023e5c6（2026-12-01 05:21:58 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 05:22:01 UTC｜Astra-rank2-Sha-0b097461-20261127：根核principal ray和norm p，A28的137 isolated标、ρ28/K radicals估值差4；核有理左平移在j7的conjugate stabilizer、2处1+4End及primary conductor、p邻vertex全部温和角和∞矩阵。明确2处不是原线固定，未用linked holomorphic family冒读完整双指标。 真实公开pull 6d0f37032d2814755fe4605f67f7c76511529997（2026-12-01 05:22:00 UTC）；私库 cd79db4c1a8d64909e86f476c7986562f023e5c6（2026-12-01 05:22:01 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 05:38:08 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐核两p位未分歧二次扭、137微分及normal basis通常条件、坏处和aux符号，明确固定parent零由原rank≥2与GZ–Kolyvagin而非仅bad假设。亲读BD Th1.1/Cor1.2，核整个群环U_p与高权Xi同余及系数饱和；未以特征0etale冒替整数格。H先全文逐字归档，旧细节与全部档链保入该档，再更新当前前沿。 真实公开pull 79ae9cc5325b3171b88bdf6ca9389c786318681c（2026-12-01 05:38:08 UTC）；私库 16562cc4cb1103497f250937f25d8fb99b595e60（2026-12-01 05:38:08 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 05:38:11 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 40697d4a4e9f75199a329843074c49d0296da3ad（2026-12-01 05:38:11 UTC）；私库 6d2471d2f6c42f27d837adcd89f7e6223961548d（2026-12-01 05:38:11 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
