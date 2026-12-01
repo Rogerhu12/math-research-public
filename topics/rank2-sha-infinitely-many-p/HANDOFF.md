@@ -8,11 +8,15 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。05:37 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46586422971已逐推119–124，最后def19b77cd77d947e0266b29ed2b2e6e78c05fc5（05:55:58）；至118的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。06:19 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46587290186已逐推125–127，最后0e066504bf028e5c29fca2582541b1da88369dcc（06:02:38）；至124的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
 2026-12-01规矩更新：04:59:29真实公开pull到71c0647d61c4c68ede0dfcd8d0d57c61316d4cc3，发现根17；私根16在933e3011c52ab8edfff84b3634d0208c4f8c4c49读到同文。仅读新增差异并立即执行：中断退避重试，同时继续推导/API小文本，完成前不收尾。该次发表未写入；更新核对点后补推。两课题README未变。
+
+## 临时 API 发表与最新只读核对
+
+2026-12-01 06:22:26 UTC：本地终端06:19仍不可用，06:10/06:16全账户未完成任务均为21，未新开Actions。依根规矩8/17用仅可用的GitHub集成逐条提交小文本；本条为128。每条证明独立commit；两次非force分支API更新遇GraphQL服务错误后改Contents小文本接口，按当前blob逐文件更新并重试并发冲突，元信息紧随，保留他人提交。API读取/提交不称git pull或rebase；最后真实两库pull仍见下，终端可用后补pull并检查规矩。本次API核公开main 88505aaf092b5145cbb7ce7d1b7b91a22c31ea9c、私main 19d9a520898e2b3c716276cc9211687588451d4a；四README blob与下列已读值一致，QUEUE仍为本会话进行中。
 
 ## 最后成功真实拉取
 
@@ -46,10 +50,8 @@
 
 E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open和原证明；生产门未PASS。本次压缩前全文保全部曾读提交、旧前沿与档链，主目标未完成。
 
-[此前全部已核结论与读点](HANDOFF-before-terminal-uniform-finite-ordinary-projection-two-angular-layers-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-split-linear-maximal-reference-complete-norm-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+[此前全部已核结论与读点](HANDOFF-before-api-integral-fixed-level-hecke-trace-kernel-20261201.md)，全文原样保留旧前沿、全部读点和档链。
 
 ## 本轮已核并逐条发表
 
-[split-linear-maximal-reference-complete-norm](results/R1082-the-split-regular-prime-in-the-linear-maximal-reference-comparison.md)：原split Shimizu row→column经gᵗ=det(g)Jg⁻¹J⁻¹，双腿同时J；真w′全降边L_{−1/u}与horizontal e′正确。Tℓfκ=0，两个输出bare分别λℓ AℓAmax+S A1Amax、AℓAmax−λℓS A1Amax/ℓ；完整ℓ−1质量消，S=hN两jet零。Τ明确定义toric-output，全球Shimizu及Pet norm未偷设单位。
+[integral-fixed-level-hecke-trace-kernel](results/R1082-an-integral-hecke-trace-kernel-for-the-complete-genus-weighted-cm-pair-at-level-32.md)：完整newspace kernel Jn双q系数为整Tr(TnTuTv)，真new trace=32−2·16+8；Sturm矩形4κ与整数Gram给原fκ⊗fκ的固定D。p-depletion到32p²可仅用p′同源，1/n求和保全部非循环子群及原微分；双有理核只在8 cusps有界极。全137/Hall/digit逐项p整，D估价保留。
