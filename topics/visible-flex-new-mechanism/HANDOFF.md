@@ -31,7 +31,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 [H53负K鞍g](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md) cd1b7b8823d7bd78b53cc93882d264544434fe10d3c98f0b1f0eb7930c04b9ad，初reach>.60/D<5.63。两自由鞍核与全三Gram右逆见[完整推导](results/R935-two-independent-saddle-bendings-and-a-spatial-correction-for-all-three-metric-errors.md)。原spin15后[H54真25](results/R935-twenty-five-finite-saddle-corrections-after-the-fifteen-step-spin.md) run46572670074/档15450948795/84982009697ns，本支40；独η5.504246/κτ1.095146/弦债.885208，真材比.302573及像初导过，0完整g/reach。原ruled24独立，全部前态/费沿note，不合计。
 
-[H55自由初速度](results/R935-a-material-load-continuation-chosen-by-the-nonrigid-initial-velocity-of-the-entire-saddle-sphere.md)，七图ce3307a6。同cd1b初形精确q=0起，实际双网三Gram/球面强力谱去6刚体；不预设两脸对转。8个真O(3)负载到.3D×1.0004，4导向/全XYZ修正、真实S5段与全时Gram重读，真两手有理矩及初标导分记。H53官档仅取已测坏标签，不继承旧q/步数；低谱不冒精确核，完整g/reach待实返。
+[H55真8载荷](results/R935-eight-material-loads-chosen-from-the-initial-saddle-velocity-spectrum.md) run46574235136/档15452267296/113626435663ns，同cd1b独立初速度支，38修正；真两O3材比.30012过，初两标δE区间跨0。全轨独η4.302097/κτ7.758420/球−.172826/弦债.811715，0完整资格。四有限低谱不证精确核，原40-spin不同支，所有真前态保留。
 
 [H56真四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2，.201有向79胞/40叶/0待定严格过；理论b*精确m2核与实b#仍分开。两符号7载荷，真53/59修正；.085级实材约.086D/η约.05/κτ<.95、球正，末+η.6111/κ1.2934/材.19526D，−η.7444/κ1.2062/材.27304D，均负球且0全门。H57七图70fbc065接同一b#/A及两真末，联合二三阶/双stress后四阶、两个5/6阶全XYZ场共一时路，真全时12次Gram与两手/κ/球实读；同初.201/A>0只可另证短初段，宏幅仍须完整达标。
 
