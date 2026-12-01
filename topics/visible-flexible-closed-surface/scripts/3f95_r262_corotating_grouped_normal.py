@@ -4,11 +4,13 @@ import time
 import numpy as np
 
 
-def install(normal, world_class, compare=False):
+def install(normal, world_class, compare=False, compact_module=None):
     reference_class = normal.CompleteNormal
     emit = normal.R.emit
 
-    class GroupedNormal(world_class):
+    physical_base=compact_module.base(world_class,emit) if compact_module else world_class
+
+    class GroupedNormal(physical_base):
         def add_block(self, p, q, block):
             if q < self.cut or p == q:
                 return super().add_block(p, q, block)
@@ -41,7 +43,10 @@ def install(normal, world_class, compare=False):
             self.ni = count-self.nb
             self.bandwidth = min(self.ni-1, (self.cut+1)*m-1)
             self.border = np.zeros((self.nb, self.nb), order='F')
-            self.cross = np.zeros((self.ni, self.nb), order='F')
+            if compact_module:
+                self.prepare_cross(active)
+            else:
+                self.cross = np.zeros((self.ni, self.nb), order='F')
             self.band = np.zeros((self.bandwidth+1, self.ni), order='F')
             self.tri = np.tril_indices(m)
             start = time.monotonic()
@@ -88,25 +93,31 @@ def install(normal, world_class, compare=False):
             sb, si = coordinates[:self.nb], coordinates[self.nb:]
             self.border *= sb[:,None]
             self.border *= sb[None,:]
-            self.cross *= si[:,None]
+            self.cross *= (si[self.edge_rows] if compact_module else si)[:,None]
             self.cross *= sb[None,:]
             for k in range(self.bandwidth+1):
                 self.band[k,:self.ni-k] *= si[k:]*si[:self.ni-k]
             self.bytes = self.border.nbytes+self.cross.nbytes+self.band.nbytes
             emit('corotating-all-phase-products-complete', variables=count, writes=writes,
                  literal_per_phase_writes=legacy_writes, bytes=self.bytes,
-                 actual_points=sum(g.npoints for g in gs), elapsed=time.monotonic()-start)
+                 actual_points=sum(g.npoints for g in gs), elapsed=time.monotonic()-start,
+                 compact_border_couplings=bool(compact_module))
             if compare:
-                if count > 1500:
+                if count > 2100:
                     raise ValueError('reference side-by-side fixture size')
                 self.reference = reference_class(gs,obs,weights,scale,reg)
                 errors = {}
                 for key in ('band','border','cross'):
                     old,new = getattr(self.reference,key),getattr(self,key)
-                    errors[key] = float(np.max(abs(new-old))/max(1.,np.max(abs(old))))
+                    if compact_module and key=='cross':
+                        errors[key]=self.dense_cross_comparison(old)
+                    else:
+                        errors[key]=float(np.max(abs(new-old))/max(1.,np.max(abs(old))))
                 if max(errors.values()) > 3e-12:
                     raise ArithmeticError(('literal complete matrix changed',errors))
                 self.assembly_comparison = errors
+                if compact_module and self.nr>=24 and len(self.edge_rows)>=self.ni:
+                    raise ArithmeticError('expected actual nonempty omitted interior rows')
 
         def factor(self):
             super().factor()
