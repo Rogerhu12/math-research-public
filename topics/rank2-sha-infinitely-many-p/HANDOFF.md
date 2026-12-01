@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-inert-whole-two-slot-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-mixed-inert-exact-arbitrary-usual-height-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[原C全部前两槽真点化](results/R1082-the-entire-two-slot-group-on-the-original-fixed-inert-circle-capitulates-including-when-every-finite-block-is-long.md)：保global C，Q非零时四阶实际系数，Q=0时真二维网格恒等式后作形式抛物线代换、取首t′项，得到不变实际二槽点。有限pure regular合成杀S_C[z²]，含全部块≥4情形；更高原头及同域非正交norm仍未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原A_J障碍的mixed域精确p高度](results/R1082-the-old-usual-negative-norm-obstruction-has-exact-arbitrarily-high-divisibility-on-mixed-inert-fields.md)：任a及1≤j≤a，两不同二槽读数的p^a惯性标上所有双满D使resδ∈p^j Sha\p^(j+1)Sha；true dual有恰p^(j+1)阶非正交norm源，所有≤p^j源正交。由整群Sel lift及两处实际点领先数证明，不把辅助高可除性当主完成。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
