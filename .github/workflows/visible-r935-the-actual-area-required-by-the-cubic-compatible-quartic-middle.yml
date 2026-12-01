@@ -1,0 +1,32 @@
+name: R935 area of the exact cubic-compatible middle for any initial sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-the-actual-area-required-by-the-cubic-compatible-quartic-middle.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-the-actual-area-required-by-the-cubic-compatible-quartic-middle.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  area:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r935_enclose_the_area_against_the_initial_diameter_at_the_true_cubic_compatible_width.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-the-actual-area-required-by-the-cubic-compatible-quartic-middle.json
+      - name: Enclose the true area over the received root rectangle
+        working-directory: topics/visible-flex-new-mechanism
+        run: python3 scripts/r935_enclose_the_area_against_the_initial_diameter_at_the_true_cubic_compatible_width.py --config computations/run-r935-the-actual-area-required-by-the-cubic-compatible-quartic-middle.json --output area.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: quartic-middle-area
+          path: topics/visible-flex-new-mechanism/area.json
+          retention-days: 7

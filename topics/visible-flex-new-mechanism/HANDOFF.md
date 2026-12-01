@@ -9,7 +9,7 @@
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。18:48实际pull发现题README旧ac6f84d…变新54ea719…，run46488219258当次未推；只读差异，在main **bab2749ddce1c77d4c3367fcbec511e38628d294**读引用定义文件。作者标12-01但已生效，立即遵守。原reach改.1D差异已于77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过。
 
-每次实际部分克隆/pull的全部重试轮检查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push，非快进循环pull --rebase/push，不force；API仅暂存，Actions publisher保真实CLI receipt。私库同轮实际pull，QUEUE保持本会话进行中。
+每次实际部分克隆/pull的全部重试轮检查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push，非快进循环pull --rebase/push，不force；API仅暂存，Actions publisher保真实CLI receipt。每次发布先实际pull私库并查根/QUEUE，公共非快进每轮立即rebase后查双README再推。
 
 根新增§17于12-01 04:49:42实际pull0985f5d9134c628e085a1f50d5219e66463203c3、私根同义§16于04:53:28实际pulldefe5ea1bb3dfc655289b30277d0965995f8fb29只读差异后执行：环境/限流/拒写时退避并继续数学或可用渠道提交，恢复补交，真完成才停。11-30起本地执行失效，公开Actions/文本持续；两次当轮停推及恢复详见早日志。
 
@@ -25,17 +25,19 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧f2ee/八丘/鞍面/H56–H58的完整q、费用和限定障碍沿[原基线](open-baselines-and-retained-obstructions-before-the-threefold-input-20261201.md)及[后续原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)保留，不重跑、不混g。旧解析/有限仿射或三阶Taylor障碍不授一般C²时间族。
 
-[H59真根](computations/r935-the-true-twofold-ground-isolation-and-whole-quartic-reach-actual-20261201.md)严格隔离b*且b*−b#>0，整个参数初D2/reach≥.201、m4可逆。[H61真三次](computations/r935-a-nonzero-cubic-stress-at-the-exact-twofold-root-and-two-measured-spatial-continuations-actual-20261201.md)指定首速cos三次严格负；两实4/11及全部原费保note，H63已承真末。
+[H59真根](computations/r935-the-true-twofold-ground-isolation-and-whole-quartic-reach-actual-20261201.md)严格隔离b*且b*−b#>0，整个参数初D2/reach≥.201、m4可逆。H61指定首速三次cos负及真实4/11全保原账，H63承其真末。
 
-[H62三重](computations/r935-the-actual-threefold-quartic-and-a-whole-midpoint-reach-of-three-tenths-20261201.md)原g e122d484…、b#0x1.31778073e918ep-2，中体D2/reach≥.30，真5与39914301427ns保原note，不授非圆首端和全族。
+原H62 g e122d484…中体D2/reach≥.30、真5及费用保原账；不授任何新材、非圆首端或全族。
 
-[H63两真新宽](computations/r935-two-selected-meridian-widths-and-their-actual-fixed-metric-spatial-returns-20261201.md)两者ℓ1.08，新g74adb7…/063747…；m2实4/16、m3实5，完整中体reach≥.13/.15 Dmid，各非圆初/全时仍失败。所有真父数组和费用原样恢复。
+H63两新固定g74adb7…/063747…，ℓ1.08，m2实4/16、m3实5；中体reach≥.13/.15 Dmid，原父和费用沿原账分别恢复，不重跑。
 
-[H64真实全宽与角](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) run46587227926，真b*纯水平系数0、截距<0<斜率，768胞唯一正宽根且中体按自身D厚度失败；25未分号胞不削弱全局唯一。另真实三支0/2/1新形、1/0/1角，独η.139114/.233631/.180834，严格材比.224314/.285943/.247613，真D半径曲率与球仍坏。三官档与72470287274/240201027352/101510074413ns全保note。
+[H64真全宽/角](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) run46587227926：b*纯水平系数0、截距<0<斜率，768胞唯一正宽根；中体自身D厚度失败。真三支0/2/1形、1/0/1角仍不合格，负支严格材比.285943为后继宏幅父；完整三官档/新费及独网全保note。
 
 [H66真实非线性](computations/r935-the-finite-nonlinear-horizontal-bearing-and-three-spatial-returns-20261201.md) run46587761421，三支真3/4/8，均选blend−.38且去自身W2；η.125562/.157366/.178988、严格材.153627/.166320/.164522，曲率与球未过。两档15458426002/15458091802及66108217345/50666920535ns保note；标量隐根残差~1e−16不替全C²误差。下一真正整纬长度修正仍须全g/厚/幅。
 
 H65七件0ee20c81另从真H63 m3+5择椭圆静态g：P=diag(s+q,s−q,u)，新偶2/4/8连原0/6全极场，三次c_hh s²+c_hz su+c_zz u²+c_ell q²；真m3根/带符号谱独证，不作求形前置。只授离散π返程，实际初D/两手/全g/厚度另读。
+
+H67面积四件4a236d49读真H59/H64根矩形：初h≥(1−η)g及reach≥.1D0给A≤107πD0²/75；精确中体κ给同D0上界，面积有理下和新算，严格反向待返。限此中体及指定模，不排除一般C²族。
 
 ## R940B：两个原支分别续算
 
