@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 02:16:55 UTC，main f7eaf312327dec799d78e83f5e9078e1d8f3f7bd。
-私库：2026-12-01 02:16:55 UTC，main 99fd8f690d602d80df34d31207c847f633d3fe72。
+公开：2026-12-01 02:16:58 UTC，main 2a2f10e821328d2404e2a736635346c0cc26f382。
+私库：2026-12-01 02:16:58 UTC，main 48ac9f00c1dbee2c23aa3c73e9374f3f9f972dd4。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -26,7 +26,7 @@
 
 [原两包](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)给Λ=Λ₀^(4H′)，Λ₀本原；[固定level32权](results/R1082-fixed-level-32-sharp-even-angular-weight.md)次数2p−2且最小，无角原属读取为0。全raw与整Hecke保持Tq=p^(2j)Rq、q+1恰p^j。有限理想和可杀任意固定S及单位，未杀所有变化良交。
 
-[原两字符symbol](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)全部水平边界是原D*的p单位倍；深导子先整行消。[proper三杯](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)保真实Pic类，其trace仍原Λ。[新惰q边](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)保两DR分量与全部q+1准典分支；[第二split r](results/R1082-second-split-prime-unnormed-inert-edge-boundary-at-extra-digit.md)逐未norm数多读一位，split函数需取真special-fiber p^s根。[真正角向导数](results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)已读原完整Σkσ^k并保1+c；只加μp，μ32剩余域误句已在发表前改正。[固定椭圆usual桥](results/R1082-fixed-elliptic-quotient-angular-derivative-and-usual-selmer-bound.md)的原c_q非零可推整个Sha(E137/Q)[p∞]=0。指定c_q在无穷p的实际非零仍欠，继续整阶与非消失输入。
+[原两字符symbol](results/R1082-two-character-tame-symbol-for-the-original-minus959-divisor.md)全部水平边界是原D*的p单位倍；深导子先整行消。[proper三杯](results/R1082-proper-finite-curve-triple-cup-from-the-original-hecke-functions.md)保真实Pic类，其trace仍原Λ。[新惰q边](results/R1082-auxiliary-inert-edge-two-component-symbols-and-divided-hecke-norm.md)保两DR分量与全部q+1准典分支；[第二split r](results/R1082-second-split-prime-unnormed-inert-edge-boundary-at-extra-digit.md)逐未norm数多读一位，split函数需取真special-fiber p^s根。[真正角向导数](results/R1082-angular-inert-edge-tame-residues-and-actual-conductor-q-kolyvagin-derivative.md)已读原完整Σkσ^k并保1+c；只加μp，μ32剩余域误句已在发表前改正。[固定椭圆usual桥](results/R1082-fixed-elliptic-quotient-angular-derivative-and-usual-selmer-bound.md)的原c_q非零可推整个Sha(E137/Q)[p∞]=0。[同一个原整阶](results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md)α_q∈kerN/δkerN现已固定；[全精度界](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)给任一p|ordα_q即可rank2及p^(j−b)Sha[p∞]=0。真正门为这些整阶含无穷不同p；否则整条q射线有4Y=δZ、NZ0、cZ=σZ。未以generic非幂或高阶Heegner非零替此专名阶。
 
 ## E389：原bad假设下的全通常群与真点
 
@@ -48,6 +48,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-one-integral-elliptic-order-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-integral-order-usual-exponent-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[one-integral-elliptic-order](results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md)：固定q的原全属α_q∈kerN/(σ−1)kerN独立于所有child起点；同一W_q modp非零等价α_q的p部满v_p(q+1)，supersingular及ordinary研究p均给usual Sha[p∞]=0。有限成功p会迫正密度q的真4Y=(σ−1)Z、NZ0与reflection式。
+[integral-order-usual-exponent](results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)：若p^j∥q+1且b=v_p ordα_q>0，固定E137有rank2且p^(j−b)Sha[p∞]=0。全精度原Hall圈与两tester保b′≥b和d=j−b+1；只需整阶有任一p因子。有限成功p将迫整条Dirichlet射线4Y=δZ，无需平方自由。
