@@ -1,31 +1,32 @@
 {
-  "number": 4178,
-  "message": "isp: recover entire zero-first-mean unit311 by original P2 and monic nu cubic (4178)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-zero-mean-nu-cubic-4178-8542.md",
+  "number": 4179,
+  "message": "isp: recover the same C from full second N column and universal content inverse (4179)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-same-C-second-column-content-recovery-4179-8542.md",
+  "archiveLog": "notes/2026-12-01-log-before-same-C-second-column-content-recovery-4179-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4178整mraw0用原P2/N1双向恢复F和ν首一3，全部八余源及nil保，基t/c/B相容仍开。4176(mraw,p)共同面闭，4175等边闭，全u/v/Δ可逆；p0/L0新稿独审。4177四邻I3(G)三位置头共同cover、4174严格sum2 P16↔14+2；位置开。4171全448后−6尾冻。"
+      "- 外均值5：4179严格sum2用全N第二列/普遍内容左逆普通恢复同C，全部原费/位置相容保；新全H/四mean无C稿全审。4177一般四邻只三位置头共同cover。4178整m0首一ν3/八余源，基t/c/B开；4176 mp共同闭、4175等边闭/全u,v,Δ单位；p0/L0稿通过待刊。4171冻尾不动。"
     ]
   ],
   "openReplacements": [
     [
-      "0程序，不依赖4170结果或重播旧源。\n\n",
-      "0程序，不依赖4170结果或重播旧源。\n\n**4178整个mraw0厚面的新原首一ν三次：** [完整两mean、P2一次F回填与八真实余源](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)以4176条件p和原P0付t±1/z/V，不付a/n/F/ν。前三even恢复b=−ct³、C=t²B−t(t−1)/2及真实ell，P1/E1保εP全部交项并给w=ων、r=ρν。完整N1含bc ell交项给(9z/2)ν(F−F♯)；两simple mean准确给κν²−D*(F)，D*二次头(t−1)/(ct²)。真BP2=3z/2，P2一次恢复F=F♭−κν²/(t+1)，与N1普通双向给ν³−[(t+1)(F♭−F♯)/κ]ν。初始B[ν]/q3自由三基，八余原源同步回填，D²−D♯D=κ²νq3与完整even交理想保；γ0保ν³nil，D0保ν²nil，不选非零根。基仍有t/c/B，不能称QQ有限/物理长度/空。未刊2a8249的错F三次/Q2/四生成已撤，不作已刊结论或执行；所有原高源/K/位置继续。\n\n"
+      "第二完整C列与消辅助C新稿仍在审。",
+      "[4179完整第二N列与同C普通恢复](results/R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md)现已付：完整BN四项给C°hE=T C°h1+V，四列全部ρ/ΔC/Xi/Δm误差保；六方向真实对偶的对称投影只留α/β/γ。原同块邻差给H=b∞ξ−a∞υ的内容1及εb，不选高次头。任意交换环Dedekind–Mertens的普遍(6,1)分量给准确1260整数酉模矩阵，有限adj定义内容左逆，0矩阵执行；ω6/7/8及全部εb费用返三系数。Crec不含辅助C，q6 Cflat−Crec与Cflat−eq6 Crec逐条返原P/H/定义/旧q费用，所有曲线/trace/中心/零列/旧十四值及两mixed须同步代入保相容。只在本命名面，不称位置有限或空；后继全H/四mean及真实幅度无C稿正在审定身份。"
     ]
   ],
-  "indexEntry": "- **整个unit311首均值零面的原两mean恢复与首一ν三次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md)。只在mraw0用已付p/t±1/z/V，真BP2=3z/2；原P2一次F与N1乘积普通双向为(εF,ν³−γν)。完整八余源、三基自由环境/even交理想和γ0/D0全厚度保，未付纯基有限或面空。",
+  "indexEntry": "- **唯一2+2总和二面的完整第二N列与同C普通恢复** — [R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md)。全BN第二列、六方向对称投影和真实邻差内容见证，普遍整数1260酉模矩阵定义全nil内容左逆；不取单头，逐项保εb/ρ/Δm/ΔC/Xi及旧q费用恢复同辅助C。全部实际相容继续，不称有限/空。",
   "logLines": [
-    "4178刊修正后的完整一般mraw0原恢复：canonical994263f4d08b47b2a48acc3e1e13472f66a1d5e1，20699B/764换行/SHA256f189de574ba6ba5443a1d18023d761a26e40f0fbe07817ec1dc5f2290714667d。root全文764独审；lit先全文旧686抓错，再完整审新版全部增量并核其余逐字范围。最终仅177行节号11→12，root逐字差核，其余数学不变。0程序/import/AST/pilot/FIRST。",
-    "原P0/4176条件p普通付t²−1/z/V，完整C/ell及P1/E1顺序恢复保εP²与ell交项。两mean差有准确平方头t²−1，N1=(9z/2)ν(F−F♯)。旧2a8249的X1系数误读已撤；正确原BP2=3z/2，F二次桥头3(t−1)²(t+1)/(2t)，真P2一次F头(3z/2)(t+1)给εF。",
-    "P2/N1完整两向给(εF,q3)，q3=ν³−[(t+1)(F♭−F♯)/κ]ν。首一三基含全ν0及γ0非约化厚度，八真实PB/PC/N2/NB/NC/E2/EB/EC同D/d/F回填；D²−D♯D=κ²νq3给固定有限幂差及严格even交理想。实际商只三生成、不称free3或QQ有限；t/c/B及真实K/位置/高源继续，未迁单边/等边条件单位。",
-    "4177已03:18:09.680679推f21b9340cdf7530e64f243432206f45062ca247d，run46567487680/job142370005444；真pull/read01530502f2267f101c8a3525d9cc8c79ae25d476于03:18:06.039990，两README无差异。root新p0/L0稿71cc4f全415正独审；同C真实第二列/内容左逆dbbd48全568已root/lit独审，下一逐条刊。所有成功源不重播，旧失败尾仍冻，普通ISP未完成。"
+    "4179刊同C完整第二N列/内容左逆普通恢复：dbbd48a400940e45b5b4dd7b61d677892d4822f0，17199B/568换行/SHA2568f1bc876e06789bae1ae20e820c6176d43c4a124fc9445e7063adbe00a37eb7a。root/lit全文独审，原BN四项、全部六方向/四列费、普遍整数矩阵及三系数/两层C费用逐项通过。0程序/import/AST/pilot/矩阵执行/FIRST。",
+    "只在严格2+2半权和总和二同面，完整N给eA/eB=ellA/ellB+IA−2a_i u、eC/eD=−ellC/ellD−IB−2a_i u。nf/nw真列保raw m，q6第二列保Tρ+q6(EhE−TEh1)，第六列特别保−2Δm γw²Ke5；对称投影不靠域上维数推任意底环。",
+    "原UC−UD逆给e_b b∞=1−εb和H内容见证；亲读Swanson–Huneke作者PDF§1.7任意交换环内容公式。普遍双次数(6,1)准确1260×1260整数行满张成→det±1，固定adj不是运行矩阵。ω6/7/8全部误差显示返α/β/γ，q6Cflat−Crec及Cflat−eq6Crec准确逐项返原。Cstar无辅助C，但全原曲线/trace/中心/零列/两列/十四值/两mixed仍须同点保，不能从恢复宣有限或空。",
+    "03:25:25更新4178 helper ref遇GitHub主配额403，明确未push、未重派数学源；所有代理停API且不换身份。03:37:32同原commit24b7c13cda871de467f28675c4565f3528d3fb7e更新成功，唯一run46569896373/job142378141286已真推7e144354c5bbcbc6f6ceb4158afb5a2e9a793265于2026-12-01T03:37:46.613760+00:00；真pull/readb0db41281abbbce3c68f3e2b19f4be8433783a6c，两README无差异。期间root新p0/L0稿71cc全415通过stable全文审；后继无C全H/四mean584全稿及kerW单句已root/lit审，canonicalbc44975f待逐条刊。旧成功/失败不重开，普通ISP仍开。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-zero-first-mean-two-mean-square-recovery-P2-linear-F-and-monic-nu-cubic-core.md",
-      "blob": "994263f4d08b47b2a48acc3e1e13472f66a1d5e1",
-      "sha256": "f189de574ba6ba5443a1d18023d761a26e40f0fbe07817ec1dc5f2290714667d"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-same-C-complete-second-N-column-universal-content-left-inverse-and-ordinary-recovery.md",
+      "blob": "dbbd48a400940e45b5b4dd7b61d677892d4822f0",
+      "sha256": "8f1bc876e06789bae1ae20e820c6176d43c4a124fc9445e7063adbe00a37eb7a"
     }
   ]
 }
