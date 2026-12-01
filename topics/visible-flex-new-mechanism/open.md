@@ -90,6 +90,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [H71健康椭圆材的真三阶零与实际三四阶](results/R935-the-true-elliptic-threefold-cubic-and-two-fourth-order-spatial-continuations.md) 六件896a：已付真b3括号的ground ODE residual→Wronskian全极A/B管；各signed even通道的残差/谱隙能量inverse包真实修正，不把有限LS近零当零。在σ=21/25、q=0和1/8同时有向求C，仅严格−/+时由C0+ceq²给唯一q*闭区。旧binary middle厚.3经真小b变环境映保>.299，整个此q段椭圆middle reach/D>.1；只属中体。并行物理job直接收c673真7，完整W3 odd1至13和W4 even0至18全极Cartesian多项式及实际Gram系数残差；原7+三阶自由、四阶初型+5/6自由两真实时间支，独网/全时间多项式与全D/两手幅/κ/两序球各自重读。不对未判高频授可逆，也不把binary场界迁理想q*。
 
+[实际45的两整网最大Gram下降四件](computations/request-r938-reduce-the-worst-gram-error-of-the-45-change-translating-sphere-20261201.json) 5414be：真fab1fd88全部Cartesian/实际clock/主方向和旧四个附时系数原样恢复，旧22/30仅提供已付完整标签与端收据。6新实Gram邻域、9个开时窗的六族空间模全XYZ，C²端迹严格零，两幅与初D直接保持此真实45的证明；不能套旧30q。两完整材料网含原及新交错过渡标/所有旧时间并6新时，每trial实际最大op必须严格下降，主曲率及两序球各自有原峰1.035工作上界。真LP保双谱/双曲率/全部接触一阶响应，最终不能只报均分。原sample(dummy=1)用self.phase回报真时，spatial_at原两窗口值已定向核实，无改源也不重算旧态。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
