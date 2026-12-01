@@ -1,0 +1,32 @@
+name: Read the last saved state of the timed C position fields
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-r940c-read-the-saved-timed-position-stage.yml'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the persisted checkpoint after the 255-minute limit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15473041422/zip" -o state.zip
+          echo 'fcfd3c5f4465d7a82e3a46bd8e2bc19b81cf7850b7492f43d010ce27f34dadb4  state.zip' | sha256sum -c -
+          python - <<'PY'
+          import json
+          import zipfile
+          with zipfile.ZipFile('state.zip') as z:
+              data=json.loads(z.read(next(p for p in z.namelist() if p.endswith('summary.json'))))
+              import io
+              with zipfile.ZipFile(io.BytesIO(z.read(next(p for p in z.namelist() if p.endswith('.npz'))))) as a:
+                  names=a.namelist()
+          print(json.dumps({k:data.get(k) for k in ('parent','physical_parent_count','stage','complete','error','previous_partial_science_ns','exclusive_scientific_ns','shortlist','updates','chosen_material_winding')},separators=(',',':')))
+          print(json.dumps(dict(fields=names,proposals=[(x['index'],len(x['trial'])) for x in data.get('proposals',[])],parent_grids=[x[0] for x in data.get('measured_parent_on_augmented_grids',[])],full=[(x['index'],x['gain'],x['grid'],x['kept_earned_physical_bounds']) for x in data.get('full',[])],pooled=len(data.get('initial_pooled_diameters',[]))),separators=(',',':')))
+          PY
