@@ -20,6 +20,9 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
     steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Fit both bearing-controlled rims through all six charts with periodic dual pulls
         shell: bash
         run: |
