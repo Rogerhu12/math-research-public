@@ -23,13 +23,13 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 [H42真30](computations/r935-h42-thirty-spatial-updates-on-the-retained-tangent-integrated-annulus-20261201.md)run46544761452/档15439689792/2596164937199ns，原36+30空间及1钟；独η.976229/κτ5.471033/球−.330957。H38真46另支不合计。H47六源mapc0af7f4a保全部真66/已存径表，闭端经线为同一C²位移；实际全g/双球/径路在算，有限BPoly端与alias不足冒真实接口或R911排除，详open。
 
-## R935 stadium：旧两标排除、新八丘真38与完整加载
+## R935 stadium：八丘固定g的两种真实大幅输入
 
-旧427e/四丘6c85真态/费沿[已登记子问题](open-r935-r940-registered-subproblems-20261201.md)。[单面正K门](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)以R<3.672/μ<.11·2π排这两g指定终弦>4.129的任精确C²XYZ，不需reach；未量化1e−6。固定母双硬盘另有定性间隙。H49未实际请求。
+旧427e/6c85的两标终弦被单面正K预算严格排除；固定母双硬盘另有定性间隙，均未量化1e−6，H49未请求。原文/真态见open及[登记](open-r935-r940-registered-subproblems-20261201.md)。[H50真38](computations/r935-h50-eight-curvature-caps-thirty-eight-spatial-steps-20261201.md)run46557143296/档15445215183/680105605236ns，同7df575f1…g，η49.56/κτ478.57/球−.227725，未成；初reach>.509/D0<5.06。H48旧南极错法pair已正读，见原note。
 
-[H50真38](computations/r935-h50-eight-curvature-caps-thirty-eight-spatial-steps-20261201.md)run46557143296/档15445215183/498调用/680105605236ns，新g7df575f1…固定。独η58.77→49.56，但κτ4.08→478.57/球−.227725，未成。初八丘母reach>.509/D<5.06，两标材比>.30652；新坏曲率在β2.758318/u3.682159/p5.973588。旧H48错南极pair的真法(-.028634,0,-.999590)两球正，详note，不混新失败。
+[H51九载荷](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)六件32f7580c与Path修复2件fb4d8a74，首run46559856947解析前失败0科学，修复实际main dcb61a9；完整终弦继续，首XYZ/全两极/全段Gram/坏接触均自由同测，S5物理钟已真定义，有限端/初速不授g。
 
-[H51全弦加载](results/R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md)六件map32f7580c从真实H50接九载荷至终；首run46559856947参数解析前失败0科学，无档。仅类名改LoadedPath，补2件fb4d8a74重接。种全δg首导零、精确误差d² dχ⊗dχ/4、体积增d∫χ；首速度flat Hess det非零不相容，允许全XYZ改初速度，不能缩载荷冒解。两极全谱/外法、坏峰15邻点、全段Gram与三中时同读。物理S5钟全结两阶flat并真入口回放；四奇异标相对速度非零只授小正时δE，完整同g/reach仍求。
+[H52对向盘转](results/R935-opposite-rotations-of-eight-material-points-on-the-fixed-eight-cap-sphere.md)七件310d7a38：同7df5的完整新种全时reach>.508、八真平点两手RMS/D0>.33、四唯一奇异标排终像全等。椭圆正坐标/真实侧弧钟使全side像不变，丘同面共转；下凸用原点r≤1.02作rim间隔。种有真实剪切，整XYZ含首O(t)，八点全部自由且有理Davenport两号重测；修后reach另求。两入口都从真H50取方向，不能互加计数。
 
 ## R940B：两支真实四元数末态与正尺度能量续算
 

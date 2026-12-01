@@ -153,3 +153,5 @@
 - [R938整转：真实再47及中间时间误差](notes/2026-12-01-r938-forty-seven-time-cell-minimax-changes-on-the-translating-sphere.md)：η/κ峰在.79，双球峰在.5775，完整真实状态继续。
 
 - [R938：真47完整位置界、两真实quarter及初全径](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)：同原有限位置表达式的有向全域求界，点幅和整像分开记实际结论。
+
+- [R935：完整对向盘转、全时厚度和八自由材料点](results/R935-opposite-rotations-of-eight-material-points-on-the-fixed-eight-cap-sphere.md)：种reach>.508/δmat>D0·.33/δE>0，同7df5全XYZ求g另继续。

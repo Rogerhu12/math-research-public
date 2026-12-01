@@ -1,0 +1,175 @@
+{
+  "identity": "R935-H52-opposite-circular-plate-spins-with-eight-mobile-amplitude-witnesses",
+  "geometry_version": "stadium-material-v1, R=251/250, minor=9/10, outer=64/125, base side a=delta(t-2t^3+t^4), z=H(1-2S7), both real cap coordinates",
+  "training": [
+    [
+      20,
+      38,
+      0.323
+    ],
+    [
+      24,
+      46,
+      0.585
+    ]
+  ],
+  "validation": [
+    45,
+    79,
+    0.419
+  ],
+  "step_norm": 42,
+  "iterations": 32,
+  "seconds": 2450,
+  "reserve": 100,
+  "scales": [
+    1,
+    0.55,
+    0.26,
+    0.1,
+    0.033,
+    0.009,
+    0.002
+  ],
+  "physical_time": [
+    -1,
+    0,
+    -2,
+    1,
+    2
+  ],
+  "physical_centers": [
+    [
+      0.78,
+      0.92,
+      8
+    ],
+    [
+      1.49,
+      1.15,
+      10
+    ],
+    [
+      2.05,
+      1.27,
+      10
+    ]
+  ],
+  "physical_heights": [
+    -0.43,
+    0.43
+  ],
+  "physical_trust": 0.09,
+  "normal_ridge": 0.0004,
+  "tangent_labels": 64,
+  "terrain": "eight broad hills",
+  "target": "7df575f19467a53a013b3ebb33e4c1878f09f692de66f39eb1023727b0bd39c2",
+  "parent_run": 46557143296,
+  "parent_artifact": 15445215183,
+  "parent_sha256": "7288356ca2ee55079cbe4e47776d0dc1e765a37670a51fb3d15b09a5e02dce20",
+  "sphere_maps": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0.65,
+      0,
+      0
+    ],
+    [
+      1.5,
+      0,
+      0
+    ],
+    [
+      2.3,
+      0,
+      0
+    ],
+    [
+      3.8,
+      0,
+      0
+    ],
+    [
+      5.5,
+      0,
+      0
+    ],
+    [
+      2.3,
+      0.4,
+      -0.25
+    ],
+    [
+      2.3,
+      -0.4,
+      0.25
+    ],
+    [
+      3.8,
+      0.35,
+      0.6
+    ],
+    [
+      1.5,
+      -0.5,
+      -0.45
+    ]
+  ],
+  "material_descriptor": {
+    "additional_lower_relief": "(−21/25,0), radius 9/50, same radial profile; transported with each original material point",
+    "angular_material": "initial marked immersion; original entire stadium charts at 34fb646dde8b215205aac8b33610ac304d170418",
+    "broad_graphs": "both faces above four supports centered at (±23/50,±13/25), radius 11/25, c=5/3, d=1/32, signed outward heights from the shared quintic integral",
+    "fixed_tensor": "g_ij=∂i X0 · ∂j X0 on the entire C2 closed sphere, actual transverse Cartesian coordinates at both poles",
+    "lower_centres": "old four distinct Hölder profiles at (−1±9/50,±13/100), radius 9/100, three heights 1e-9 and fourth 2e-9",
+    "rim": "δ=1/250; R_c=251/250; ellipse minor=9/10; h=1/500; ρ=64/125; original parallel meridian and face labels",
+    "version": "H50-20261201-closed-eight-cap-stadium-v1"
+  },
+  "parent_accepted": 38,
+  "clock_ramps": [
+    [
+      0.08,
+      0
+    ],
+    [
+      0.08,
+      0.31
+    ],
+    [
+      0.21,
+      0.31
+    ],
+    [
+      0.13,
+      0.55
+    ]
+  ],
+  "times": [
+    0.16,
+    0.34,
+    0.58,
+    0.79,
+    0.91,
+    1
+  ],
+  "validation_times": [
+    0.047,
+    0.119,
+    0.209,
+    0.287,
+    0.391,
+    0.486,
+    0.568,
+    0.657,
+    0.743,
+    0.828,
+    0.886,
+    0.945,
+    1
+  ],
+  "active": 6,
+  "D_upper": 5.06
+}

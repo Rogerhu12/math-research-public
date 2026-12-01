@@ -1,0 +1,48 @@
+# Opposite rotations of eight material points on the fixed eight-cap sphere
+
+Work on the [eight-cap sphere](R935-eight-intrinsic-curvature-caps-and-two-free-material-witnesses-on-a-closed-stadium.md), with its original nonrotational induced metric, $H=.514$ and $D_0<5.06$. The eight labels used here are the four cardinal points of radius $r=6/5$ on each full face. All lie in its actual horizontal region. Their heights are exactly $+H$ and $-H$. None lies on a large hill, smaller lower relief, or tiny marked support.
+
+## A material survey on the same eight freely variable terminal points
+
+Write $e_j$ for the four cardinal unit vectors of the horizontal plane, $J$ for the positive quarter-turn, and $\sigma=\pm1$ for the two faces. Consider the terminal target
+$$
+ x_{\sigma j}=(r e_j,\sigma H),\qquad 
+ y_{\sigma j}=(\sigma r Je_j,\sigma H).
+$$
+Both eight-point collections have centroid zero and mean square norm $r^2+H^2$. Their cross covariance is $H^2 e_z e_z^T$: the horizontal blocks cancel on adding the two faces, and all mixed vertical terms vanish on summing the four angles. Thus the least equal-weight RMS distance over the entire Euclidean group is $\sqrt2 r$. The least supremum distance on the full sphere is at least this RMS value, so $\delta_{\rm mat}/D_0\ge\sqrt2(6/5)/5.06>.33$. In particular the two points with originally identical horizontal coordinates have terminal separation $\sqrt{4r^2+4H^2}$. This prescription obtains its registration margin from all eight labels. It does not require the central pair of [the axial loading experiment](R935-loading-a-material-chord-on-the-fixed-eight-cap-sphere.md) to acquire its terminal chord.
+
+More generally center the actual eight terminal positions $y_i$ and let $C=\langle y_ix_i^T\rangle$, where brackets denote the equal-weight mean. Their squared minimum RMS distance is $V_x+V_y-2\|C\|_*$, with $V_x=\langle|x|^2\rangle$, $V_y=\langle|y|^2\rangle$. This is the two-chirality registration identity. With fixed reference $\bar y$ given by the displayed terminal target, replace $V_y$ by $2\langle\bar y\cdot y\rangle-V_{\bar y}$ to get a concave finite lower bound, exact at $y=\bar y$. A positive margin over $(.3\cdot5.06)^2$ allows every one of the eight positions to move. One may use the [finite Davenport tests](R935-finite-material-displacement-constraints-for-both-rigid-motion-components.md) for the entire affine search domain. Equivalently, letting $D(C)$ be the symmetric quaternion matrix for $\operatorname{tr}(R^TC)$, certify $bI\pm D(C)\succ0$ with the four leading principal minors for each sign, where $2b=V_x+V_y-(.3\cdot 5.06)^2$. These tests use all rotations and all reflections after translations have already been minimized. The implementation makes an additional independent exact-sign check on the affine support version. A vanishing minor does not prove a violation.
+
+## A closed seed for which every image has sufficient reach
+
+In the horizontal plane write $n=(\cos p,\sin p)$, $j=Jn$, $h=(\cos^2p+.9^2\sin^2p)^{1/2}$, and $w(R)=S_5((R-1.32)/.52)$, clipped at both ends. Use the horizontal change of coordinates
+$$
+ C(R,p)=R n+w(R)((h-.95)n+h'j).
+$$
+It is the identity in Cartesian coordinates for $R\le1.32$. For $R\ge1.84$ the curve is the actual ellipse's parallel at offset $R-.95$. Its coordinate tangents are
+$$
+ C_R=(1+w'(h-.95))n+w'h'j,\qquad C_p=(R+w(h+h''-.95))j.
+$$
+Here $h+h''=.9^2/h^3$. The first normal coefficient is greater than $.81$ everywhere. The angular coefficient is positive at each $R>0$, using $h+h''\ge .81$ in the transition. Each fixed $R$ gives a simple strictly convex curve because its support function has positive sum with its second derivative. These convex curves are strictly nested by their positive radial support derivative and exhaust the plane. Thus $C$ is a global $C^2$ diffeomorphism, extending by the identity near the origin. Its horizontal inverse supplies the two real spatial derivatives used by the solver.
+
+On the upper flat collar set $s=R-1.32$, with $R_b=1.004+.95$. On the outer rounded side let $v\in[0,1]$ be the original core meridian parameter, $a(v)=.004(v-2v^3+v^4)$, and let $z(v)=.002(1-2S_7(v))$. Put
+$$
+ \alpha=\arg(a'+i(-z'))\in[0,\pi],\quad
+ s=R_b-1.32+.004v+.512\alpha,\quad
+ T=2(R_b-1.32)+.004+.512\pi .
+$$
+On the lower flat collar set $s=T-(R-1.32)$. At each side endpoint $\alpha$ is constant through second order relative to its endpoint value, while the outward parallel's radial derivative is $\pm.004$ and its second derivative is zero. Hence the three definitions give a single material two-jet. Let $I$ be the integral of a unit-speed profile with equal clipped-quintic ramps up and down of width $a_0\in(0,T/2)$, normalized to increase from $0$ to $1$. Continue it constantly on both sides. Put $u=1-2I(s)$ and
+$$
+       \theta(t,s)=\frac{\pi t}{2}\left(u-\frac{\gamma}{\pi}\sin(\pi u)\right),\qquad |\gamma|<1,\quad 0\le t\le1.
+$$
+At the upper and lower inner ends these are $+\pi t/2$ and $-\pi t/2$, with zero first and second radial derivatives. Map the planar collars and the entire side by $p\mapsto p+\theta(t,s)$ in the $C$ coordinates, at unchanged radial coordinate and height. On every latitude of the side $s$ depends on $v$ alone. On each circular face disk $R\le1.32$ rotate the actual graph rigidly by its respective end angle. This gives one closed $C^2$ motion on every material component and reproduces the exact fixed $X_0$ at $t=0$. An optional final horizontal scaling by $1+2^{-20}t(1-t)$ leaves both endpoints unchanged.
+
+The entire side and both exposed planar regions have exactly their former image before this last scaling. Every wide upper graph is rotated about the vertical origin, as are all wide lower graphs oppositely. The lower extra relief and small material marks rotate with their own lower face. The wide supports remain within radius $1.135$, and the extra lower relief within radius $1.02$ of the fixed origin. The true boundary oval contains the fixed centered disk of radius $1.904$. Thus the lower relief-to-rim horizontal gap before the extra parallel-side term is greater than $.884$; the broad-hill gap is greater than $.769$. The [earlier complete two-order estimates](R935-physical-height-shears-and-four-broad-negative-curvature-annuli-on-a-fixed-stadium.md) need only $.66$ and $.76$, respectively. All same-face Hessian bounds continue to hold because all supports on that face undergo one rigid rotation; cross-face vertical clearance is at least $2H>1.02$. The four tiny perturbations rotate together with the lower relief and satisfy the same uniform ambient derivative bounds. Hence the unscaled closed surface has reach greater than $.509$ throughout. For an invertible linear map $A$, the two-point normal inequality gives $\operatorname{reach}(AS)\ge\sigma_{\min}(A)^2\operatorname{reach}(S)/\sigma_{\max}(A)$. Indeed a unit normal at $Ax$ is proportional to $A^{-T}n$ and $|A(y-x)|\ge\sigma_{\min}|y-x|$. Even after the optional scaling the reach exceeds $.508>.1D_0$.
+
+The lower four Hölder centers have distinct regularity exponents and are affinely independent. The additional lower relief adds equal height to the upper and lower of the two right-hand centers and none to the left two; the fourth tiny height differs from the other three. A congruence between the first and terminal images must therefore be the precise common lower quarter-turn sending these four distinguished positions to their terminal positions. But both images cut $z=0$ in the same noncircular outer parallel of the original ellipse, with unequal horizontal-axis widths. It is not invariant under that quarter-turn. Compactness of the orthogonal group and bounded translations in any vanishing-Hausdorff-distance sequence give $\delta_E>0$.
+
+## All spatial unknowns and the one fixed material
+
+The preceding construction certifies geometry and material movement for the seed. Its two collar tangents include the angular shear $t\,\partial_s(\theta/t)\,X_p$ and the variation of the original angular coefficients with $p$; its first form at positive times requires actual measurement. The physical code evaluates $C^{-1}$ by a positive-Jacobian iteration followed by implicit first and second differentiation and carries all six true Cartesian jets, including upper and lower chart poles. At all phases the target is the single original eight-cap material SHA-256 `7df575f19467a53a013b3ebb33e4c1878f09f692de66f39eb1023727b0bd39c2`.
+
+Time-dependent Cartesian corrections are functions on the complete original unmarked material and can move every face, rim, polar point and witnessing label. The time basis includes first-order terms; no infinitesimal velocity or marked distance derivative is held fixed. A finite correction must retain the measured terminal eight-point registration margin. Its true Gram, signed curvatures, ordered-ball contacts, registered displacement and cross-time material chord partners are recomputed. The exact rational check uses the stored physical basis centers and the explicit original cardinal points. It distinguishes parameters of the mathematical descriptor from compiled dyadic constants. At the four Hölder centers, the seed's early scalar stretch gives a nonzero distance derivative. For a corrected small-time field a separate two-center interval test includes all first-order corrections, with the true lower height difference in $[-.014,0]$. A strict sign proves some noncongruent images because the four distinct exponents persist for sufficiently small time under a $C^{2,1}$ material correction. Otherwise that check remains undecided. The seed's reach bound does not pass automatically to corrected shells.
