@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-new-inert-second-finite-reading-negative-point-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-short-inert-entire-negative-elliptic-group-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[新惯性素数上的原负点真范数](results/R1082-a-new-inert-prime-detects-the-second-finite-coefficient-and-makes-the-fixed-negative-point-a-true-norm.md)：新t使H=K1、u(t)=0而父实际U₁(t)≠0；全娘深恰r−1、首值cu，两槽实际点相减给λZ，故δ_JZ cap C、Z∈N_(JC/C)E(JC)_p。原短t₀保持不动；配对非零norm尚欠。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原短C整个负椭圆群](results/R1082-the-full-negative-elliptic-cassels-tate-group-over-the-original-short-inert-circle.md)：Sha(A_C)^−≅Sha(E/C)^−=ΣJ_(b_i/2)对z²，维ell_C、p灭且CT完美；原实际严格正点X₀给z的唯一可能核kβ_X₀。真dual存在，但其CJ通常norm来源仍待。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
