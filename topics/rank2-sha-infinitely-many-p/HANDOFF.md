@@ -14,7 +14,7 @@
 
 根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，17:07:38重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:59:32全账户逐run补全全部jobs页后已知57未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，17:24:29重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:59:32全账户逐run补全全部jobs页后已知57未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -34,7 +34,7 @@ SS p≡3mod8原F=θψ^p：完整St/137p³真读−[T²]L⁺；原137p²全部Fri
 
 原Hall首r_q偶且<e/2，忠实范数核O秩1、whole Sha=J⊕J。j标真整除z^(j−1)，全mixed多项式和signed CT给控制w。指定原usual类x可达真H_n=kx；y=x时用actual κ_z²T socle，w加≤1；同x至多一mixed slope真二阶升，终w≤r_q+(d−4)/2<3e/4，d−2≤r_q。d=2、w=0均未证。[真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。同一组d−1私标全遗漏面C_i实现原正usual基；完整D的负β每私标sing、首q strict，原whole usual注入D；U/D=(Cp)^(d−1)处处不歧且所有标记全裂，DC_i/D联合无交并逐一分裂原基类。
 
-同一任深strong inert t，原全Hall高支/长多项式和old fibers给mixed D_c/L_(i−1)的whole WC核非usual，原usual全注入；原ξ在good D_c存活、U=C L_i分裂。pure L_i到顶a仍保ξ，old-strict usual S_i=k res x；N_(U/L_i)M=pM、真点格直和，整个usual限制核恰res ξ线。另一箭头U/D_c处处不歧，负Z地方norm却非全域；δ_DZ∈whole辅助Sha(A_C/D)[p]且所有层均不p可除：两条真usual cor在t同值、仅含正x线；顶层亦有阶p的CT检测，不能换成原ξ非可除。[纯层全核](results/R1082-the-only-usual-class-lost-from-each-pure-deep-layer-is-the-prescribed-class.md)。
+同一任深strong inert t，原全Hall高支/长多项式和old fibers给mixed D_c/L_(i−1)的whole WC核非usual，原usual全注入；原ξ在good D_c存活、U=C L_i分裂。pure L_i到顶a仍保ξ，old-strict usual S_i=k res x；N_(U/L_i)M=pM、真点格直和，整个usual限制核恰res ξ线。另一箭头U/D_c处处不歧，负Z地方norm却非全域；δ_DZ∈whole辅助Sha(A_C/D)[π]且所有层均π本原：真faithful compact源与负Z的CT仅t处χ·正余点一项非零，含top；present时源是本原Hall点。原div lift另由整Kummer方图入核，不能换成原ξ非可除。[纯层全核](results/R1082-the-only-usual-class-lost-from-each-pure-deep-layer-is-the-prescribed-class.md)。
 
 最新同一strong t整紧Sel格S_i=O T⊕O[X]/F_i·v，F_i=(X^(p^i)−1)/(X−1)，其norm到下层第二summand整满。MR6.1/6.3付每mixed residual1支的Sel corank1；顶层只用真实finite G_a（transverse在此不必G稳定）。实际MW由缺角monic积D_i给出，辅助Sha全可除、corank B_i=deg D_i；完整norm到present D_c恰pure N_(L_i/L_(i−1))M ⊕π_i^(1+B_i)J_c。更强，同一完整W_a的所有层零角因子到首ζ_p^b各真费一z，加首norm一z≤w+1，故全塔无非挠分量的原B_(h,c)总数≤w，任意深仍同一界；不能据此抹原Sha可除部分。
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-entire-wc-kernel-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-faithful-local-ct-detector-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-specified-split-entire-wc-kernel](results/R1082-the-entire-relative-weil-chatelet-kernel-on-the-specified-split-pencil.md)：固定short L对任意原ξ的真实C，whole WC cap(CL)=cap(C)+cap(L)且全usual；同线无额外类、独立两线恰二者。旧完整split fibers正好检测CL→L的whole点norm；图方向局地norm满。 正文f4076f31062df7b46985b6eaa43f27164ee654c0；执行端不可用期间依根8/17以Contents小文本发表。
+[original-mixed-faithful-local-ct-detector](results/R1082-a-primitive-faithful-selmer-class-computes-the-negative-norm-obstruction-by-one-local-cassels-tate-term.md)：负δ_DZ在所有mixed层至top均π本原：实际faithful本原compact类作dual，真CT仅t处χ·T_v对负Z一unit项；present时就是原Hall本原点。原div类的不同Kummer方图仍入核。 正文5372fd520105371ce3ef501bafc39fcca227af9a；执行端不可用期间依根8/17以Contents小文本发表。
