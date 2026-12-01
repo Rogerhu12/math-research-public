@@ -136,3 +136,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：在新全split研究p射线上，原完整双星每角恰N²乘同一Ω-toric周期，保所有137/双32与零角。两p位的正反Borel普通向量v0−p^((κ−1)/2)U_v⁻¹π(t_v^±1)v0作用于原全群环，精确乘E_v(Z)=1−p^((κ−1)/2)U_v⁻¹Ω_Z(t_v)^±1；其增广模p为1或1±u⁻¹，四组合全为单位。原0/1角项零，二阶只乘增广单位，两平面角都适用；跨CM型Katz和目标非零未因此得到。 [完整证明](results/R1082-either-ordinary-orientation-at-each-split-study-place-preserves-the-complete-two-star-toric-test.md)。
 
 已证明：以HT真正各层ray测度及原Euler/Artin平移定义允许137零坐标的整Dq，逐stratum保全部轴。实际136²剪切f_t=χ(u(u+tv))的平均Euler=(1−t1)(137t2−1)/136、增广单位；原参考Katz二矩单位因此使同表无权和单位，固定一对可用于无限p。χ(tt′)加权和恰原γ二矩。双St对称测试另有真实分子3584=2⁹·7；未以St轨非零替代指定γ线。 [完整证明](results/R1082-a-primitive-double-steinberg-component-at-the-two-fixed-primes-over-137.md)。
+
+已证明：逐真137剪切施原χ投影恰−χ(a)χ(uv)/136，双投影只给原目标的单位倍；未投影仍含真实order68角色，Jacobi系数p单位。保持原外tame标、用Gaussian-only规范代表时，四单位地方型迫θ=θ′、ordθ|4，只得y²=x³−137^e x四类；odd e完整2同源下降给秩≤1，e1点(−4,22)非挠，唯一可rank≥2者仍原e2。另同时改变两侧属扭是新source，未被该局部分类排除。 [完整证明](results/R1082-the-elliptic-components-of-the-137-shear-tests.md)。
