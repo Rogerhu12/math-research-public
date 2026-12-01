@@ -50,7 +50,7 @@ R434/R435同53d真正整证到50.963955ppm，各自管/材料/三网包已交；
 
 ## 6. 实际pull与固定纪律
 
-最新规则核对：2026-12-01 03:21 UTC，公开完整直接解runner实际公pull/rebase dd0933aea351a3d6359f38c981925156fe296919；私成功pull 9503e14ccd490adbeb9fd9560c9dc6d29a7e2755。三README无差异，本题QUEUE仍本会话进行中；run46567697350。
+最新规则核对：2026-12-01 03:21 UTC，公开完整直接解runner实际公pull/rebase 22c1f0fd8e3d0be5f722158603a8f1543bc3358c；私成功pull e7b0981a4ab2696b349c73935230f31ad06ca5ba。三README无差异，本题QUEUE仍本会话进行中；run46560405952。
 
 根02:12:11公普通pull13226c0fad9c250e31953b6ae355badad93be24b，02:12:26私pullb9cd6c4c475192ca92b82c6765be00872614f2cb；各后全三README无变、自己QUEUE仍进行中。已读blob：公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18，题0fcd0958b4c11d310601a8add083087d6c038b90，私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。至少每小时真双pull，下一≤04:11 UTC；每次立即只读差异照新规、读过HEAD入H。非FF普通pull --rebase循环推成，绝不force。
 
