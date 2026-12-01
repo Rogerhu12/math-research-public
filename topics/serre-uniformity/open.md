@@ -91,6 +91,8 @@ R1607/09–12原good窗唯一线、低Up核N_w、完整坏槽/∞六维壳、母
 
 ### O4：实际两投影、全共链及整格
 
+[R1660](results/R1660-original-simple-pole-Cartier-reader-actual-Xi-kernel-and-complete-weighted-boundaries.md)把同一actual简单极的第p个jet写成deg≤p多项式W₁的全SS值/导数、H₀两项及完整Hodge卷积，直接代入R1651的a₋₁W+a₋₂W′。真实ΞΩ/12=zS/A在全曲线上满足完整Cartier核，保全部原Hecke标记；有极W±则保共同CM留数c_CM和负块唯一cusp槽。两测试首Cartier精确为(c_CM^(1/p)/2)dlogG²+3k₂,₀^(1/p)db，第二次回同一原fixed-P analytic源；先乘ν的db项及全Ob/𝓜限制未删。
+
 [R1651](results/R1651-original-CM-Bockstein-full-SS-residues-and-finite-physical-cusp-row.md)把R1642第一行的同一actual Bockstein全域化为−K◇(C★+pD★)：D★含全部SS的a₋₁W+a₋₂W′，C★是原Θ_phys前m+2/m+3槽的有限cusp行。三个CM的和恰付z³分歧三，q₆与1/b未分歧，无额外除六。共同根直接在原I内使完整C★可除p，再与实际高度二/top/上尾同列(19–20)；不逐槽除p，也未证明该行在真实𝓜的导数商非零。
 
 [R1642](results/R1642-original-next-p-CM-residue-binomial-Bockstein-and-height-two-source.md)将原完整下一p障碍合成同CM的有限二项式residue(17)：实际critical仅形式ordinary延伸的1/4，top的5/2核恰补边；原上尾J完整保留。共同参考常数/源首p位只在原导数商删除，同CM高共振经R₀=0消去。实际display把非恒定修正接到全局v₂/h^(p+1)，给(25)具体必要条件，保θ^(−p−1)及whole ordinary首p正则项。未证Ob非零，未以AS母类非零代之。

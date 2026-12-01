@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原简单极完整Cartier读取与同一fixed-P对数源返回**：[R1660](results/R1660-original-simple-pole-Cartier-reader-actual-Xi-kernel-and-complete-weighted-boundaries.md)把同一actual简单极的第p个jet写成deg≤p多项式W₁的全SS值/导数、H₀两项及完整Hodge卷积，直接代入R1651的a₋₁W+a₋₂W′。真实ΞΩ/12=zS/A在全曲线上满足完整Cartier核，保全部原Hecke标记；有极W±则保共同CM留数c_CM和负块唯一cusp槽。两测试首Cartier精确为(c_CM^(1/p)/2)dlogG²+3k₂,₀^(1/p)db，第二次回同一原fixed-P analytic源；先乘ν的db项及全Ob/𝓜限制未删。
+
 - **同一共同辅助素数与原全支撑差类的完整二导数表示**：[R1659](results/R1659-one-common-auxiliary-prime-and-full-double-derivatives-for-the-original-strict-classes.md)在原s4秩一支以联合V^{1+|I₀|}的真实Chebotarev选一个q∉N，原全部零指标i同时有b_(i,Kq)≠0。完整Rubin普适格/Hilbert90下降保原pfqi、全部m₀及ζ方向，二导数用J²正投影给准确finite–singular递推。减c_iKq消辅助q惯性，再减d_i z校完整p值，得到原每个零指标的唯一严格类，包括b(i)=∞；(D4)遂表示整个原η−z。没有从辅助q造新分母、假二导数有限部分为零或推出Serre排除。
 
 - **原Robert整塔、双倍有限阈值及严格单素类的真生成元**：[R1658](results/R1658-original-integral-Robert-tower-and-higher-single-prime-generators.md)用原满导子Robert范数塔和只在G_Dn等变的同一整A，corestriction得到相容Z_n=λ∞δ_nW，不反除任何p度数。原ℓ上n≤v_p(ℓ+1)的导数保完整Fr平方，p-finite恰2bℓ≥n。若0<bℓ<∞，n=bℓ+1校p后真阶p，并经V₁真实包含反降生成原单素零指标残类；2bℓ≤jℓ时得全部层的整生成元。bℓ=∞仍不由此单导数覆盖，未从表示或类群大小推出原支不存在。
