@@ -74,6 +74,8 @@ coherent固定g十一件d2086d83直接恢复24/300/0真partial及已匹配compac
 
 [22恢复的真setup故障与修复](notes/2026-12-01-r938-the-principal-curvature-setup-stopped-before-the-first-shape-trial.md)：46593367017/142456393989在收原非终相current_strongest_chord_change触KeyError，0 visit/0 trial/0新q；档15459444955/2051B/c56b7823…保存确切setup费，未读前不写0。四件b3623503直接收state及failure原文，原22全q和30两幅账不动，只有两个真t=1行收末弦；已付12窗/四偏移未存但不重选，所有原极值标签直接读，新双交错主曲率stencils第一次生成。严格端核的ε/回程径均与实际binary常量相同。原τ.06/17时/4网/GL4与8及每新q的全D双幅重证不变。
 
+[Gaussian真实保存态](notes/2026-12-01-r940b-the-saved-gaussian-trajectory-and-its-post-save-console-failure.md)：46587462699末print异常没有抹掉已完整保存8种、设计7的2探索/0接受与原311856098531ns；公开reader142453805008恢复，root读官完整结果。η.719313/κτ2.033747/球+.735444/有限材.092543×sampleD；另种1幅.36739但η35.7964。10/20积分的真极点位置/切/二阶差4.79e−8/1.51e−6/4.03e−5不授整流误差，不重算此轮。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
