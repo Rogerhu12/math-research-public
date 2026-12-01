@@ -100,6 +100,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 螺旋真7两幅](results/R938-both-displacement-inequalities-for-the-attained-seven-update-nonlinear-helical-sphere.md)：46638419678真7/13/60、新1999076211526ns；有向真实弦半差≥10584669401058973/2^55≥.3D上。有限初像离理想reach=.101面≤3771/2^53，3条完整真终像接触对的法球带八顶点范数平方严格<104/125给未标记δE≥1/524288。只传C0距离，不传初像reach；η/厚仍败，接下来允许终像改变并重证。
 
+- [R938 真七步的空间二次剪切](scripts/r938_quadratic_transverse_ambient_shears_of_the_attained_seven_update_helical_field.py)：精确dyadic正交E,F,u使X→X+uP(E·(X−c),F·(X−c))全局有逆，依次施于真7位置而非独立改导数。两个旧短弦求积阶的U/前后矩分别按二次链律传；有限求积仍不是连续证。原初端不动，末端若改则有向重核材幅并重新求整像下，不锁旧坏接触。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

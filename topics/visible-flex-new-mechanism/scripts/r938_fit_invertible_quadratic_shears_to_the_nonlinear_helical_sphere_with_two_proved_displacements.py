@@ -1,0 +1,214 @@
+"""Repair the terminal contact and the broad curvature region while preserving the full received nonlinear helical field."""
+import argparse
+from fractions import Fraction
+import hashlib
+import json
+import os
+from pathlib import Path
+import time
+import zipfile
+import numpy as np
+from r938_continue_the_101_change_helical_sphere_by_nonlinear_time_arcs_and_shared_cartesian_nodes import receive,digest
+from r938_piecewise_cartesian_positions_from_two_complete_helical_endpoint_fields import CartesianPath,REFERENCE_TIMES,interval_time,physical_time_for
+from r938_independent_local_cartesian_jets_on_the_actual_helical_contact_disks import install
+from r938_proper_tangent_rotations_and_independent_refinement_of_the_complete_helical_keyframes import install_pose_fields
+from r938_joint_terminal_cartesian_tangents_curvature_and_ordered_contacts_of_the_nonlinear_helical_motion import frames
+from r938_fit_the_terminal_node_and_adjacent_arcs_after_39_nonlinear_helical_changes import fields
+from r938_outward_endpoint_images_and_moving_material_chords_of_the_complete_helical_time_field import EndValues
+from r938_shared_cartesian_jets_at_the_three_attained_times_of_the_nonlinear_helical_shell import select_centers
+from r938_directional_slabs_on_the_full_helical_image_and_strict_moving_material_pairs import EndProof
+from r938_continue_the_twenty_terminal_updates_at_the_physical_contact_curvature_and_metric_maxima import receiver
+from r938_time_local_affine_spatial_coordinates_and_independent_material_disks_of_the_nonlinear_helical_shell import (
+    SpatialPath,weights,choose_direction)
+from r938_releasing_the_actual_terminal_spatial_field_of_the_nonlinear_helical_two import ReleasedPath,ReleasedEnd,endpoint_material
+from r938_uniform_binary_position_error_of_the_whole_initial_helical_reference import transfer
+from r938_free_normal_slabs_against_every_rigid_copy_of_the_thick_initial_shape import free_normal
+
+
+from r938_free_the_terminal_gram_and_ordered_contact_of_the_actual_two_change_nonlinear_helix import receive_two,receive15
+from r938_quadratic_transverse_ambient_shears_of_the_attained_seven_update_helical_field import (
+    ShearPath,ShearedEnd,direction,physical_weight)
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    for name in ('request','seven','parent','prior15','prior20','grid','endpoint','out'):parser.add_argument(name,type=Path)
+    a=parser.parse_args();cfg=json.loads(a.request.read_bytes());a.out.mkdir(exist_ok=True,parents=True)
+    donor,old20=receiver(a.prior20,cfg['prior20']);donor15,old15=receive15(a.prior15,cfg['prior15'],donor,old20)
+    donor2,old2=receive_two(a.parent,cfg['parent'],cfg['prior15'],cfg['prior20'])
+    grid,_=receive(a.grid,cfg['grid_ancestor']);_,original=receive(a.endpoint,cfg['nonlinear_endpoint_parent'])
+    tau=cfg['radius'];cert=donor['strict_endpoints'][-1];pair=donor15['strict_material']
+    frontier=donor2['full_terminal']
+    if (donor15['parent']!=cfg['prior20'] or donor15['radius']!=tau or donor15['initial_metric']!=donor['initial_metric']
+        or cfg['grids']!=donor15['grids'] or donor['grid_ancestor']!=cfg['grid_ancestor']
+        or donor['nonlinear_endpoint_parent']!=cfg['nonlinear_endpoint_parent'] or donor['parent']!=cfg['nonlinear_39']
+        or pair['registered_material_lower']!=cfg['paid_material_lower'] or pair['initial_upper']!=cfg['paid_initial_upper']
+        or cert['material_pair']!=pair['material_pair'] or not pair['material_proved']
+        or (frontier['visited'],frontier['contained'],frontier['pending'],frontier['depth'])!=(175000,46986,102336,22)
+        or frontier['target']!='9/10' or Fraction(str(tau))<Fraction(cfg['paid_initial_upper'])/10):
+        raise ValueError('different fixed initial metric, target radius, endpoint or pending directional cover')
+    if (donor2['inherited_20_terminal_sha256']!=digest(old20) or donor2['inherited_15_controls_sha256']!=digest(old15)
+        or donor2['inherited_node_sha256']!=donor['node_sha256'] or donor2['inherited_edge_sha256']!=donor['edge_sha256']
+        or donor2['strict_material']!=pair or donor2['grids']!=cfg['grids'] or donor2['radius']!=tau
+        or frontier['pending_wider']!=55812):
+        raise ValueError('incompatible endpoint or inherited nonlinear data')
+    seven,old7=receive_two(a.seven,cfg['seven'],cfg['parent'],cfg['prior20'])
+    if (seven['inherited_two_sha256']!=digest(old2) or seven['prior15']!=cfg['prior15']
+        or seven['initial_metric']!=donor['initial_metric'] or seven['physical_clock']!=donor['physical_clock']
+        or seven['radius']!=tau or seven['grids']!=cfg['grids'] or seven['strict_material']!=cfg['seven_material']
+        or seven['free_normal_comparisons'][-1]['lower']!=cfg['seven_delta_E']
+        or seven['initial_companion']['position_upper']!=cfg['initial_error']):
+        raise ValueError('different seven-update shape, clock, registered pair, companion or unregistered image comparison')
+    stamp=time.perf_counter_ns();admin=0;fees={};stack=[]
+    geomnodes=np.asarray(donor['time_nodes']);nodes=np.asarray(donor['node_coefficients']);flow=np.asarray(donor['nonlinear_time_controls'])
+    if tuple(grid['time_nodes'])!=tuple(geomnodes) or digest(nodes)!=donor['node_sha256'] or digest(flow)!=donor['edge_sha256']:
+        raise ValueError('different nonlinear helical time expression')
+    rows15=seven['current_observations'];windows=np.asarray(seven['time_supports'])
+    centers=seven['fresh_centers'];changes=[];history=[];reports=[];observed={};accepted=trials=0;companion=seven['initial_companion'];slabs=[seven['free_normal_comparisons'][-1]];strict=seven['strict_material']
+    def io(fn):
+        nonlocal admin
+        t=time.perf_counter_ns()
+        try:return fn()
+        finally:
+            dt=time.perf_counter_ns()-t;admin+=dt
+            if stack:stack[-1]+=dt
+    def pay(key,fn):
+        t=time.perf_counter_ns();stack.append(0)
+        try:return fn()
+        finally:
+            dt=time.perf_counter_ns()-t;fees[key]=fees.get(key,0)+dt-stack.pop()
+            if stack:stack[-1]+=dt
+    def save(status):
+        costs=dict(fees);costs['remaining_numerical_control']=max(0,time.perf_counter_ns()-stamp-admin-sum(costs.values()))
+        def write():
+            code=hashlib.sha256(json.dumps(changes,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+            rec=dict(identity=cfg['identity'],seven=cfg['seven'],prior_two=cfg['parent'],prior15=cfg['prior15'],prior20=cfg['prior20'],
+                     inherited_seven_sha256=digest(old7),transformations=changes,transformations_sha256=code,
+                     initial_metric=seven['initial_metric'],physical_clock=seven['physical_clock'],radius=tau,grids=cfg['grids'],
+                     working_retained=accepted,trials=trials,cursor=len(history),history=history,reports=reports,
+                     current_observations=list(observed.values()),strict_material=strict,free_normal_comparisons=slabs,
+                     initial_companion=companion,total_exclusive_ns=sum(costs.values()),cost_ns=costs,status=status,continuous_solution=False)
+            tmp=a.out/'state.tmp';tmp.write_text(json.dumps(rec,allow_nan=False)+'\n');os.replace(tmp,a.out/'state.json');return rec
+        return io(write)
+    try:
+        hot=set(map(tuple,donor['localized_cartesian_jet_centers']))|set(map(tuple,donor15['fresh_centers']))|set(map(tuple,donor2['fresh_centers']))|set(centers)
+        hot.update(map(tuple,pair['material_pair']));hot.update(map(tuple,strict['material_pair']))
+        for row in rows15:
+            hot.update(tuple(label) for label in (row['gram_peak'][0],row['minimum'][0],row['curvature'][1],*row['balls'][1:3]))
+        for r in grid['selected']+grid['independent']:
+            for lab in (r['gram_peak'][0],r['minimum'][0],r['component'][0],r['curvature'][1],*r['balls'][1:3]):
+                hot.add(tuple(lab))
+        end=original[len(REFERENCE_TIMES)-1];pose=donor['registered_pose']
+        def create():
+            shells=[]
+            for i,n in enumerate(cfg['grids']):
+                m=CartesianPath(n,'helix',hot,independent=bool(i))
+                m.receive_endpoint(end,tuple(donor['phase_seed']),tuple(donor['angle_phases']),tau)
+                m.set_path(end,np.asarray(pose['rotation']),np.asarray(pose['translation']),geomnodes)
+                install(m,donor['localized_cartesian_jet_centers'],donor['jet_support_radius']);install_pose_fields(m);m.select(0.)
+                if m.nvar!=nodes.shape[1]:raise ValueError('different inherited material columns')
+                shell=ReleasedPath(m,end,dict(donor,radius=tau),nodes)
+                shell.restore(donor,old20,donor15['fresh_centers'],donor15['support_radius'],donor15['time_supports'],tau,pair['material_pair'])
+                shell.install_spatial(old15,donor2['fresh_centers'],donor2['support_radius'],donor2['time_supports'])
+                shell.add_terminal_and_curvature(old2,centers,seven['support_radius'],windows);shells.append(ShearPath(shell,old7))
+            return shells
+        shells=pay('restore_both_full_material_grids_and_current_spatial_cartesian_columns',create)
+        keys={(int(r['edge']),float(r['fraction'])) for r in rows15}
+        def add_physical(target):
+            node_times=np.asarray([physical_time_for(geomnodes,v) for v in geomnodes])
+            e=int(np.clip(np.searchsorted(node_times,target,side='right')-1,0,len(node_times)-2))
+            lo,hi=0.,1.
+            for _ in range(46):
+                h=(lo+hi)/2.
+                t=physical_time_for(geomnodes,interval_time(geomnodes[e],geomnodes[e+1],h))
+                if t<target:lo=h
+                else:hi=h
+            keys.add((e,(lo+hi)/2))
+        for c,r in cfg['shear_windows']:
+            for t in (c-.47*r,c,c+.47*r):
+                if 0.<t<1.:add_physical(t)
+        allkeys=[(i,e,h) for i in range(len(shells)) for e,h in sorted(keys)]
+        def measure(selected,proposal=None):
+            out={};cuts=[]
+            for i,e,h in selected:
+                row,der=shells[i].observe(e,h,proposal);out[i,e,h]=dict(row,grid_index=i);cuts.extend(der)
+            return out,cuts
+        observed,_=pay('two_complete_material_grids_and_all_old_and_new_physical_times',lambda:measure(allkeys))
+        def build_end():
+            from r938_outward_binary_intervals_for_the_actual_registered_strip import negative_exponential
+            negative_exponential.fine=True
+            mother=EndValues(shells[0].mesh,donor,end,nodes[-1],frames(donor['localized_cartesian_jet_centers']),
+                             frames(donor['new_cartesian_centers']),donor['new_support_radius'])
+            parent_end=EndProof(mother,old20,frames(donor15['fresh_centers']),donor15['support_radius'],cert)
+            released=ReleasedEnd(parent_end,old15[-1],centers,seven['support_radius'])
+            return ShearedEnd(released,np.einsum('i,ijk->jk',weights(1.,windows),old7),changes)
+        model=pay('bind_complete_actual_endpoint_to_the_two_update_motion_and_new_spatial_fields',build_end)
+        D0=Fraction(strict['initial_upper'])
+        def material(table):
+            pairs={tuple(map(tuple,strict['material_pair'])),tuple(map(tuple,pair['material_pair']))}
+            for row in table.values():
+                if row['physical_time']==1.:
+                    for name in ('shortening_record','chord_record'):
+                        if name in row:pairs.add(tuple(map(tuple,row[name]['labels'])))
+            return endpoint_material(model,None,pairs,D0)
+        reports.append(fields(list(observed.values())));save('restored seven and both old endpoint certificates')
+        norms=(lambda r:r['operator'],lambda r:r['curvature'][0],lambda r:r['balls'][0])
+        start=time.monotonic()
+        for k in range(cfg['visits']):
+            if time.monotonic()-start>cfg['search_seconds']:break
+            before=fields(list(observed.values()));scales=np.maximum(np.asarray(before['values'][:3]),1.e-12)
+            family=cfg['family_order'][k%len(cfg['family_order'])]
+            key=max(observed,key=lambda p:norms[family](observed[p]));i,e,h=key
+            peak=observed[key];label=(peak['gram_peak'][0],peak['curvature'][1],peak['balls'][1])[family]
+            t=peak['physical_time']
+            choices=[v for v in cfg['shear_windows'] if weights(t,np.asarray([v]))[0]>0]
+            if not choices or t==0.:
+                history.append(dict(visit=k,family=family,reason='no available time band on the attained maximum',attempts=[]))
+                save('fixed initial phase or unsupported time');continue
+            window=max(choices,key=lambda v:weights(t,np.asarray([v]))[0])
+            proposal=pay('actual_spatial_tangent_or_normal_and_exactly_transverse_dyadic_axes',lambda:
+                shells[i].proposal(e,h,label,family,window,cfg['spatial_scales'][(k//3)%len(cfg['spatial_scales'])],k//3))
+            active=[p for p,row in observed.items() if physical_weight(row['physical_time'],proposal)]
+            train=set()
+            for net_id in range(len(shells)):
+                net=[p for p in active if p[0]==net_id]
+                for f in norms:train.update(sorted(net,key=lambda p:f(observed[p]),reverse=True)[:cfg['time_peaks']])
+            _,cuts=pay('actual_affine_derivatives_of_the_quadratic_shear_for_three_physical_peaks',lambda:measure(sorted(train),proposal))
+            d,info=pay('five_variable_spatial_shear_minimax',lambda:direction(cuts,scales,family,cfg['trust'][(k//3)%len(cfg['trust'])]))
+            event=dict(visit=k,family=family,direction=info,prototype=proposal,attempts=[],kept=False);history.append(event)
+            if d is not None:
+                for frac in cfg['fractions']:
+                    trials+=1;trial=dict(proposal,controls=(frac*d).tolist())
+                    for shell in shells:shell.changes=changes+[trial]
+                    model.changes=changes+[trial]
+                    line=dict(fraction=frac);event['attempts'].append(line)
+                    selected,_=pay('attained_time_subset_with_both_transformed_short_integrals',lambda:measure(sorted(train)))
+                    if (any(r['coincidences'] for r in selected.values()) or
+                        any(f(r)>scales[g]*(1.+2.e-13) for r in selected.values() for g,f in enumerate(norms))):
+                        line['reason']='attained subset';continue
+                    remaining,_=pay('both_full_material_nets_and_every_affected_time_section',lambda:measure(sorted(set(active)-set(selected))))
+                    selected.update(remaining);joined=observed|selected;after=fields(list(joined.values()))
+                    ratio=np.asarray(after['values'][:3])/scales;line['measured']=after
+                    if max(ratio)>1.+2.e-13 or ratio[family]>=1.-1.e-9 or any(r['coincidences'] for r in remaining.values()):
+                        line['reason']='whole time comparison';continue
+                    cert=pay('outward_changed_material_chords_and_inherited_entire_initial_diameter',
+                             lambda:material(joined)) if physical_weight(1.,trial) else strict
+                    if not cert['material_proved']:line['reason']='registered amplitude';continue
+                    changes.append(trial);observed=joined;strict=cert;reports.append(after);accepted+=1;event['kept']=True;break
+            for shell in shells:shell.changes=changes
+            model.changes=changes;save('visited a whole quadratic ambient shear')
+        if any(physical_weight(1.,v) for v in changes):
+            terminal=max((r for r in observed.values() if r['physical_time']==1.),key=norms[2])
+            p,other=terminal['balls'][1:3]
+            slabs.append(pay('renew_all_pose_image_distance_on_the_actual_changed_terminal_constellation',
+                lambda:free_normal(lambda label:model.values(label)[1],p,other,Fraction(companion['position_upper']))))
+        else:slabs.append(dict(slabs[0],same_terminal_image=True))
+        result=save('completed horizon')
+        io(lambda:print('R938_QUADRATIC_HELICAL_SEVEN',json.dumps(dict(
+            working=accepted,cursor=len(history),trials=trials,transformations_sha256=result['transformations_sha256'],
+            initial=reports[0],current=reports[-1],material=strict,image=slabs,
+            exclusive_ns=result['total_exclusive_ns'])),flush=True))
+    except BaseException as exc:
+        save('aborted after actual recorded work '+repr(exc));raise
+
+if __name__=='__main__':main()
