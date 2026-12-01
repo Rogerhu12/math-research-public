@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **四邻真实零点移∞／活动四次全系数线性的13行与普通跨帧恢复** — [R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md)。正Yg的完整双列、Rf四mean与六零列误差保留；新13×9对g线性，归一14↔旧16无需Ui逆。全部715九minor有原共同单位/adj来源；仅strict唯一2+2总和二接同尺度P30↔32，未证明必要位置商有限或空。
+
 - **四邻原零列／标记四次余式与同九元13/14/30行系统** — [R150-appendix-essential-four-unit-four-reduced-points-marked-zero-column-quartic-remainder-thirteen-row-position-model-and-ordinary-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-zero-column-quartic-remainder-thirteen-row-position-model-and-ordinary-recovery.md)。六R/Sym5同K完整双帧使四次余式的第四行由旧N10普通恢复；三新行及原归一与六整列双向。四次乘法det由四条真实Ui付回，保epsprod及全部ΔC/Δm/Xi，14↔16、仅strictsum2的30↔32；715个九minor全有ordinary来源，未判新位置商有限或空。
 
 - **一般四邻原m单位图／无公共位置因子与次数45纯三维必要簇** — [R150-appendix-essential-four-unit-four-reduced-points-original-position-maximal-minors-no-common-factor-codimension-two-and-degree-forty-five.md](results/R150-appendix-essential-four-unit-four-reduced-points-original-position-maximal-minors-no-common-factor-codimension-two-and-degree-forty-five.md)。原10×9全部九minor沿整P¹的完整mod7表/七短除/±1/∞与Gauss证明无公因子，全部普通原费用保；真实支撑像≤3。同原矩阵的自足Hilbert–Burch分解给必要scheme纯三维CM/degree45及完整Hilbert多项式，不将其性质迁到物理商。
