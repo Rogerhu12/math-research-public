@@ -1,0 +1,88 @@
+{
+  "UmNmm": 1.6160306312049155,
+  "UbNmm": 1.656514869284755,
+  "UNmm": 3.2725455004896706,
+  "hotspots": {
+    "minStrain": {
+      "value": -0.003537325211445819,
+      "face": "exterior",
+      "chart": "shoulder",
+      "side": 1,
+      "q": 1.9102221285925252,
+      "materialAngleDeg": 90.0
+    },
+    "maxStrain": {
+      "value": 0.0030560369612191605,
+      "face": "interior",
+      "chart": "shoulder",
+      "side": 1,
+      "q": 1.9135555458144013,
+      "materialAngleDeg": 90.0
+    },
+    "vmMPa": {
+      "value": 4.84885203146775,
+      "face": "exterior",
+      "chart": "shoulder",
+      "side": 1,
+      "q": 1.9102221285925252,
+      "materialAngleDeg": 90.0
+    }
+  },
+  "minAreaRatio": 0.9993928165045336,
+  "angles": 256,
+  "gaussOrder": 4,
+  "shoulderSpans": 904,
+  "shoulderRings": 5743,
+  "capRings": 490,
+  "capFullyHeld": true,
+  "oneSidedClampTraces": {
+    "1/exterior/freeTrace": {
+      "minStrain": -0.0030560369658562004,
+      "maxStrain": 0.0003873302238146463,
+      "vmMPa": 4.196286049839192,
+      "q": 1.9135555455164048
+    },
+    "1/exterior/fixedTrace": {
+      "minStrain": -0.00034592532675833867,
+      "maxStrain": 0.0003873302246548847,
+      "vmMPa": 0.5145343207918825,
+      "q": 1.9135555461123979
+    },
+    "1/interior/freeTrace": {
+      "minStrain": -0.00038733018387880966,
+      "maxStrain": 0.003056036841405131,
+      "vmMPa": 4.196285904341471,
+      "q": 1.9135555455164048
+    },
+    "1/interior/fixedTrace": {
+      "minStrain": -0.00038733018471904797,
+      "maxStrain": 0.0003459253677163647,
+      "vmMPa": 0.5145343153084277,
+      "q": 1.9135555461123979
+    },
+    "-1/exterior/freeTrace": {
+      "minStrain": -0.0030560369658562004,
+      "maxStrain": 0.0003873302238146463,
+      "vmMPa": 4.196286049839192,
+      "q": 1.9135555455164048
+    },
+    "-1/exterior/fixedTrace": {
+      "minStrain": -0.00034592532675833867,
+      "maxStrain": 0.0003873302246548847,
+      "vmMPa": 0.5145343207918825,
+      "q": 1.9135555461123979
+    },
+    "-1/interior/freeTrace": {
+      "minStrain": -0.00038733018387880966,
+      "maxStrain": 0.003056036841405131,
+      "vmMPa": 4.196285904341471,
+      "q": 1.9135555455164048
+    },
+    "-1/interior/fixedTrace": {
+      "minStrain": -0.00038733018471904797,
+      "maxStrain": 0.0003459253677163647,
+      "vmMPa": 0.5145343153084277,
+      "q": 1.9135555461123979
+    }
+  }
+}

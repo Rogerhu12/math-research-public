@@ -1,0 +1,187 @@
+{
+  "origin": {
+    "run": 46743339795,
+    "source": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
+    "artifact": 15542720801,
+    "archiveSha256": "sha256:bf869c707a63488b13d879b8ab689dcf2a9a23c8d631bbfaf1d132f58124cc32",
+    "stateSha256": "a007bf9218543783b22a7c50eb44cf06e344efd2de4d5176500ce92e6a4db06e"
+  },
+  "priorGlobalK": 72,
+  "newGlobalK": 104,
+  "localElements": 48,
+  "globalAngularOrder": 16,
+  "localAngularOrder": 12,
+  "priorNativeG4": {
+    "U": 3.2731967112556077,
+    "strainMin": -0.003474282007699625,
+    "strainMax": 0.003068668626406843,
+    "vmMPa": 4.773093306250429
+  },
+  "newNativeG4": {
+    "U": 3.2725455004896706,
+    "strainMin": -0.003537325211445819,
+    "strainMax": 0.0030560369612191605,
+    "vmMPa": 4.84885203146775
+  },
+  "relativeToFiner": {
+    "U": 0.0001989921196938787,
+    "strainMin": 0.01782228095460474,
+    "strainMax": 0.004133348303039969,
+    "vmMPa": 0.015624053843191642
+  },
+  "bothResidualsBelowTarget": true,
+  "symmetryChecksAtIndependentK104": {
+    "UNmm": 3.272444311455188,
+    "allCoefficientGradInf": 8.57715736967226e-05,
+    "activeCoefficientGradInf": 8.57715736967226e-05,
+    "omittedCoefficientGradInf": 2.329669216361262e-05,
+    "mirrorOddGradInf": 5.836122471569423e-08,
+    "phaseTorqueNmmPerRad": 2.227211952584827e-17,
+    "completeCoefficientCount": 19406
+  },
+  "clampEdges": {
+    "hotspots": {
+      "minStrain": {
+        "value": -0.003537325211445819,
+        "face": "exterior",
+        "chart": "shoulder",
+        "side": 1,
+        "q": 1.9102221285925252,
+        "materialAngleDeg": 90.0,
+        "freeSideDistanceFromClampedEdgeMm": 0.20294069804030695
+      },
+      "maxStrain": {
+        "value": 0.0030560369612191605,
+        "face": "interior",
+        "chart": "shoulder",
+        "side": 1,
+        "q": 1.9135555458144013,
+        "materialAngleDeg": 90.0,
+        "freeSideDistanceFromClampedEdgeMm": 0.0
+      },
+      "vmMPa": {
+        "value": 4.84885203146775,
+        "face": "exterior",
+        "chart": "shoulder",
+        "side": 1,
+        "q": 1.9102221285925252,
+        "materialAngleDeg": 90.0,
+        "freeSideDistanceFromClampedEdgeMm": 0.20294069804030695
+      }
+    },
+    "oneSidedByFaceAndHemisphere": {
+      "1/exterior/freeTrace": {
+        "minStrain": -0.0030560369658562004,
+        "maxStrain": 0.0003873302238146463,
+        "vmMPa": 4.196286049839192,
+        "q": 1.9135555455164048
+      },
+      "1/exterior/fixedTrace": {
+        "minStrain": -0.00034592532675833867,
+        "maxStrain": 0.0003873302246548847,
+        "vmMPa": 0.5145343207918825,
+        "q": 1.9135555461123979
+      },
+      "1/interior/freeTrace": {
+        "minStrain": -0.00038733018387880966,
+        "maxStrain": 0.003056036841405131,
+        "vmMPa": 4.196285904341471,
+        "q": 1.9135555455164048
+      },
+      "1/interior/fixedTrace": {
+        "minStrain": -0.00038733018471904797,
+        "maxStrain": 0.0003459253677163647,
+        "vmMPa": 0.5145343153084277,
+        "q": 1.9135555461123979
+      },
+      "-1/exterior/freeTrace": {
+        "minStrain": -0.0030560369658562004,
+        "maxStrain": 0.0003873302238146463,
+        "vmMPa": 4.196286049839192,
+        "q": 1.9135555455164048
+      },
+      "-1/exterior/fixedTrace": {
+        "minStrain": -0.00034592532675833867,
+        "maxStrain": 0.0003873302246548847,
+        "vmMPa": 0.5145343207918825,
+        "q": 1.9135555461123979
+      },
+      "-1/interior/freeTrace": {
+        "minStrain": -0.00038733018387880966,
+        "maxStrain": 0.003056036841405131,
+        "vmMPa": 4.196285904341471,
+        "q": 1.9135555455164048
+      },
+      "-1/interior/fixedTrace": {
+        "minStrain": -0.00038733018471904797,
+        "maxStrain": 0.0003459253677163647,
+        "vmMPa": 0.5145343153084277,
+        "q": 1.9135555461123979
+      }
+    },
+    "oneSidedEnvelope": {
+      "freeTrace": {
+        "minStrain": -0.0030560369658562004,
+        "maxStrain": 0.003056036841405131,
+        "vmMPa": 4.196286049839192
+      },
+      "fixedTrace": {
+        "minStrain": -0.00038733018471904797,
+        "maxStrain": 0.0003873302246548847,
+        "vmMPa": 0.5145343207918825
+      }
+    }
+  },
+  "oneSidedRelativeToPrior": {
+    "freeTrace": {
+      "minStrain": 0.004133332429804749,
+      "maxStrain": 0.004133361653001792,
+      "vmMPa": 0.003976269206335022
+    },
+    "fixedTrace": {
+      "minStrain": 0.0,
+      "maxStrain": 0.0,
+      "vmMPa": 0.0
+    }
+  },
+  "priorEdgeFamilyLowAsymmetricTangent": {
+    "subspace": "Free phase, lobe amplitude, orthogonal symmetry classes represented by m=0,1,2 Cartesian components in the first eight global indices and first three paired clamp-edge splines, both meridian parities.",
+    "checkedDofs": 184,
+    "allCoefficientDofs": 16238,
+    "energyNmm": 3.2730931130395264,
+    "directionalGradientInf": 3.1003090385887484e-08,
+    "rawGradientInf": 3.0480312053373206e-06,
+    "normalization": "positive diagonal sqrt(max(abs(H_ii),floor)); finite-difference Hessian of analytic gradients",
+    "minimum": 0.02833192917042434,
+    "maximum": 3.304826009615447,
+    "negative": 0,
+    "nearZero": 0,
+    "weakModePerturbations": [
+      {
+        "step": -0.02,
+        "deltaUNmm": 5.666385844982358e-06,
+        "linearNmm": 2.136972884980483e-16,
+        "quadraticNmm": 5.666385834084868e-06
+      },
+      {
+        "step": -0.01,
+        "deltaUNmm": 1.4165964286050325e-06,
+        "linearNmm": 1.0684864424902415e-16,
+        "quadraticNmm": 1.416596458521217e-06
+      },
+      {
+        "step": 0.01,
+        "deltaUNmm": 1.4165964778989348e-06,
+        "linearNmm": -1.0684864424902415e-16,
+        "quadraticNmm": 1.416596458521217e-06
+      },
+      {
+        "step": 0.02,
+        "deltaUNmm": 5.666385841429644e-06,
+        "linearNmm": -2.136972884980483e-16,
+        "quadraticNmm": 5.666385834084868e-06
+      }
+    ]
+  },
+  "metricsWithinTargets": true
+}

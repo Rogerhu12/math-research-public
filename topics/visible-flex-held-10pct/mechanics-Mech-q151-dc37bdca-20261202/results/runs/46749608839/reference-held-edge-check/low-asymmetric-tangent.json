@@ -1,0 +1,39 @@
+{
+  "subspace": "Free phase, lobe amplitude, orthogonal symmetry classes represented by m=0,1,2 Cartesian components in the first eight global indices and first three paired clamp-edge splines, both meridian parities.",
+  "checkedDofs": 184,
+  "allCoefficientDofs": 16238,
+  "energyNmm": 3.2730931130395264,
+  "directionalGradientInf": 3.1003090385887484e-08,
+  "rawGradientInf": 3.0480312053373206e-06,
+  "normalization": "positive diagonal sqrt(max(abs(H_ii),floor)); finite-difference Hessian of analytic gradients",
+  "minimum": 0.02833192917042434,
+  "maximum": 3.304826009615447,
+  "negative": 0,
+  "nearZero": 0,
+  "weakModePerturbations": [
+    {
+      "step": -0.02,
+      "deltaUNmm": 5.666385844982358e-06,
+      "linearNmm": 2.136972884980483e-16,
+      "quadraticNmm": 5.666385834084868e-06
+    },
+    {
+      "step": -0.01,
+      "deltaUNmm": 1.4165964286050325e-06,
+      "linearNmm": 1.0684864424902415e-16,
+      "quadraticNmm": 1.416596458521217e-06
+    },
+    {
+      "step": 0.01,
+      "deltaUNmm": 1.4165964778989348e-06,
+      "linearNmm": -1.0684864424902415e-16,
+      "quadraticNmm": 1.416596458521217e-06
+    },
+    {
+      "step": 0.02,
+      "deltaUNmm": 5.666385841429644e-06,
+      "linearNmm": -2.136972884980483e-16,
+      "quadraticNmm": 5.666385834084868e-06
+    }
+  ]
+}
