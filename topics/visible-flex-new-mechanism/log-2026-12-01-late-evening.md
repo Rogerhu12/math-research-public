@@ -391,3 +391,12 @@ Liouville z=tanhx/f=sechx y使原能量等于H_m=−d²+m²−(m²−1)V″/V；
 finite_angle_ultra唯一全文核aae684五件及直接依赖，最终3b3c只新增positive_width_initial_patch_selected与total_initial_shape_updates真实计数并同一reviewer核差。三材点取同q真实空间位置、六jet乘积与锚导一致；投影有理支持/凸重心可保完整旧初凸包和两手性非零权锁标。r=.082足够任D≤.82，上下界用于本次必要/充分尺度区分。
 
 新每一候选均以真实physical0=geometric1全两网实际第一形绑定唯一g，广义特征导vᵀ(δGt−λδG0)v完整；变化g后重读全部真实time/三Gram与两号K/κ/两序，拒试正确恢复。24真实全片候选包括原两极值与邻域/极，未找到初实体改进就保原身份继续XYZ，不把hash变化当物理选择成功。根只核最终cfg556a/WFf963及官15532019411/SHA0a845c…/新2091896275783ns/q78b34603/7,169,28；所有26图和各原世代费用从原档恢复。尚无新科学返回、连续g/厚/宏幅资格。
+
+
+## 2026-12-01 — 两真曲率片的三角平芯、完整初径及双幅控制
+
+<!-- reviewed-publication-key: r938-complete-curvature-region-triangles-with-initial-diameter-and-material-witness-control -->
+
+finite_angle_ultra唯一全文核bea0e69并只核最终ecd603一句重叠条件修正。三个真实材位置、非共线条件、射线跨面有理避锁、截断ambient真level与surface支持一致，凸替换和正宽平领保整个初凸包故D不增；保持全部两手性非零mass标签，末端需保持实际重标wide弦的两端或重新严量，不能偷用名义旧标签。若多片重叠，实际顺序同场，不把独立初片证拼接授给组合。
+
+第二构造采用同一真初三角刚姿搬运，核心整个时间逐点同g且II=0。根未再重复全文审；同级指出的两个不同pose可能重叠矛盾已改为后支撑避前core，或重叠处规定相同目标。三尺度、实际强7初D<.818752/工作r.082和锁点邻距等仅用于该真实输入，不向别g转授；所有过渡领/跨片有序球、全域三Gram及两独立幅仍待实际整体验证。

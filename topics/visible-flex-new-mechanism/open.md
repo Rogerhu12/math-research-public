@@ -106,6 +106,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [真F0/g0与全时共选](scripts/r938_select_the_actual_initial_surface_jointly_with_every_time_slice_after_seven_interior_changes.py)：五源3b3c以真7/169/28官档起步，24整片凸三角方案及全部XYZ；每候选唯一g=真实物理0所诱导，广义λ导含δGt−λδG0。新初形会重读全时/两K符/κ/两序球，两幅真标精确避开；未初变保原g，片选择计数与后续LP初变分列。无旧g结论偷转。
 
+- [真实两曲率片平芯](results/R938-physical-triangles-on-two-curvature-regions-with-full-initial-diameter-and-labelled-witness-control.md)：三个真材料锚构造凸平芯与正宽C²领，整初像在旧凸包、两手性权标和真实末弦避锁可保两幅。另可用同初三角的刚姿使每芯全时三Gram精确且曲率0；不同刚姿支撑须避另一芯或在重叠处相同。外领/跨片全g与球仍须完整同形验证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
