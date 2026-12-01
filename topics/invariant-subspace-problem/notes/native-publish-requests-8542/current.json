@@ -1,36 +1,36 @@
 {
-  "number": 4228,
-  "message": "isp: prove general311 BN coefficient unit and full triple mean return with all ten pzero position minors (4228)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-general311-BN-triple-mean-position-4228-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-general311-BN-triple-mean-position-4228-8542.md",
+  "number": 4229,
+  "message": "isp: recover strictsum2 actual curves and query through Hankel direction with complete degree15 thick head layer (4229)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-Hankel-degree15-4229-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-Hankel-degree15-4229-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4228全311真BN系数单位/三重五mean与trace/Rf双向；p0两A全10位置minor原ordinary必要且固定一式非零，三旧支持保，未空。4225 p0两真列/25余源、4222 Hwt与4215冻尾保。4227 strictsum2五低PH/全45子式，4226全QX/33行继续。4224整𝒟0 m/p及两头；4221 m0 C66/固定QQ面闭。新全位置输入与D0/ell0、实际Hankel方向续。"
+      "- 外均值5：4229 strictsum2八真曲线↔原四行、全13一次/26列，固定Hankel首一15；F开恢复X/节点，整头零及N厚层保，未全有限/空。4227五低PH/45子式、4226全QX/同点源续。4228全311 BN单位/三重mean双向、p0全10位置minor及三旧支持；4225全25余源/Hwt/4215冻保。4224整𝒟0 m/p与两头、4221 m0 C66保。新全位置输入及D0/ell0续。"
     ],
     [
       "- **执行环境：**",
-      "- **执行环境：** 4220仅φ3/16全330/八源返，φ62只全输入，φ2/全积/原16/hash尾冻，[120.051s/−14回执](notes/2026-12-01-unit311-C85-all-fields-FIRST-timeout-8542.json)。4214不播/4215冻；终端09:20仍失效，API+Actions续。私库09:34:48.959428真pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，根/QUEUE无差异且准确。"
+      "- **执行环境：** 4220仅φ3/16全330/八源返，φ62只全输入，φ2/全积/原16/hash尾冻，[120.051s/−14回执](notes/2026-12-01-unit311-C85-all-fields-FIRST-timeout-8542.json)。4214不播/4215冻；终端09:51只读pwd仍失效，API+Actions续。私库09:34:48.959428真pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，根/QUEUE无差异且准确。"
     ]
   ],
   "openLines": [
     [
-      "**4225整个p0由真N6/N7唯一恢复两条实际K列，并把全高P/N普通压为25个同点余源；整相容仍开。**",
-      "**4228全311真BN系数单位与三重五mean完整回返；p0两实际A的全10位置子式为普通必要源，整相容仍开。** [完整891行证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md)从4188原1显式恢复p/q为四个未减半BN系数的组合；实际五Hermite列给环境C系数单位。完整三重jet三mean及两个simple mean与trace/Rf四系数普通双向，保αg−βg、所有p项、原nil与x/y=0无穷支撑。只在p0用旧A=2/−6覆盖，各实际KA固定完整九维tracefree conic基；M_A(s,π)含六Cnf行加四Rf行，全部10个9阶位置minor由同一系数单位和adj给原普通来源。原支持Δpos=s²−4π、Dd=d(x)d(y)、W_A由δ=t(y−x)W_A/Dd付款，不倒π/ell/任一minor或新头；两端固定删末行minor各以完整mod7消元证非零，见证Δpos0只作多项式非零。原raw列/Gram/mean/N/Hermite误差和正分母全部保。4225全P16/N11/五mean与七低+八RNC+Rell+八高P+单N8共25同点余源仍双向，4222非零Hwt只冗余必要；新10minor不替这25行、不称独立/有限/空，也不迁4166四邻Ω或degree45。4215 PC起/目标/Cclear/原尾持续冻结。续全两变量位置输入、全部两A及三个原支持的固定幂原成员证书。"
+      "**4227严格总和二整互补新增五条真实低P/H一次行、完整2×10模及非零保留位置cross；全相容仍开。**",
+      "**4229严格总和二整互补的八条真实曲线余式、Hankel方向与完整十五次头零层；全相容仍开。** [完整1014行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md)承接4226整b五P/全mean首一QX及4227五低PH；P2已消费不复计rho二次。原i四曲线与八R普通双向；1=W0k(x*)+θ及ε1…5/V返回同一xi/Γ/κ，不取W0范数或选根。八R在同QX中保r+Xh，连五低行构成全13行/26列，不拆系数。全部四Hankel方向3minor由八头逐列ordinary生成；原K逆第五幂给固定首一Φ15，∞首项3/327680，两primitive实际Sym及幅度尺度同运。F开由FX+C恢复X/xi/幅度，原高PN/四mean/双方曲线/支持按正幂差商双向替回；F0未丢。八头共同零及联合N厚层保Φ15^N，∞以字面1回到有限图；相对Artin基长度≤30N，系数分母先局部化，不称全物理自由或总位置有限。原i/b双self、平方/交叉mean费、同m/γω/χ、4226全部33行、4227全45子式及非零cross的gb0见证范围均保。未证四minor互素/F全局单位/全相容空；续全真实高源、共同头层及F0其它开图，冻结入口不播。"
     ]
   ],
-  "indexEntry": "- **全311原BN系数单位、三重支撑五mean完整回返及p0两A全十位置子式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md)。完整891行纯证明：实际Hermite与原4188单位，三重jet含全部p项的trace/Rf双向；两实际KA全10×9普通adj来源，三旧支持含∞/nil均保，双方固定minor非零。4225完整25同点源与Hwt继续，未称有限/空；0数学执行。",
+  "indexEntry": "- **严格总和二八真曲线、Hankel方向及完整十五次头零厚层** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md)。完整1014行纯证，四原曲线与八R普通双向、同QX全13行/26列；四方向3minor全有八头乘子。实际固定K/两primitive图给首一15，F开恢复X/节点/幅度，整头零及任意N厚层/∞保全。仅相对Artin长度≤30N，不称全局单位/有限/空，0数学执行。",
   "logLines": [
-    "4228 canonical41bd73baad1e0ae21531f8472adc2e853e61c39b，26827B/891/SHA602986eda604b5827d35901db38e61554f897bd7955c2cdae32d67a688113f5f。root全891行读，0数学程序/import/AST/FIRST。核四未减半BN系数与p/q、4188原1、五实际Hermite含∞、环境系数单位全部配对误差。核一般p的三重三mean/两simple mean、完整trace/Rf的αg−βg项及五mean反向；所有旧单位/λ/G尺度与nil保。",
-    "核p0两实际KA、C0 trace−1/64、完整九tracefree基、10×9六kernel+四residue及全10 adj普通来源；Δpos/Dd/W全部六对称项与两A数值、所有实际旧支持和有序二次全保。核原raw ΔC/HN/mean/N/Hermite二次误差与正幂清分母。手核双方完整K逆36乘、trace/R0–2及全Cn消元，固定删末行9minor非零；见证Δpos0只证非恒零，不评支持逆或物理解。",
-    "root曾怀疑A+ Cn第3行遗漏d，逐行复核撤回：整数12−30+6−12−10+6=−28，模7为0；原(Cn)3/3=b+g及固定9行满秩正确，canonical未改。全p0原25同点余源/Hwt/两θ与nil保持，不以新位置子式替原高PN，不迁4166四邻Ω或degree45。新全部两A/三支持输入静态准备，拟固定S^81普通目标；此处无执行或成员结论。旧4215/4220冻尾不续。",
-    "4227已推main4c945ebd1cb758311b9d702c561b2790c287abbf/09:32:18.067604，真pull/read3fab5ac27f791749e29fad2f089fa5c5679d5ce6/09:32:15.170890，两README不变，题197183154B。私库run46617845679/job142539489085于09:34:48.959428真实pull/read b584c900f0a0587bd5d680011b76aaf9fc31ebe6，rooted9不变/QUEUE准确/clean main。D0/ell0全a0普通证与实际Hankel方向继续；普通ISP未完成。"
+    "4229 canonical394885727af71e494b5ccecceabfcc59b6c58561，21282B/1014/SHAace0cdcc597076b221b90ac1f5cef5e80db97b917b27d2da807846978a08d014。root全1014行读，0数学程序/import/AST/FIRST。核primitive k(W)=1、原四C→八R有限费用，ε1…5和1=W0k(x*)+θ、V及C2…5反向式；真实W0像只沿旧支持付款，无范数/共轭选择。核同QX全八r+Xh及五低行完整13/26模，不拆系数。",
+    "核H(B)=u0rB+u1(rA−a rB)+E(h)及全四3minor逐列ordinary乘子。原K六行重核V(w)完整六坐标，∞det3/327680、w0 det1379/160，固定首一度15。核两个实际Sym3全部系数与四minor(0,0,0,1)/(1,s,s²,s³)，完整Sym2/3/5协变与第五幂负号，有限F=−tailminor，原∞及所有零头保。",
+    "核FX+C普通来源、任意原P的正幂差商、QX与五低行纯基后果；F开双向恢复X/xi/Γ/κ。整八头N厚层F^N及∞字面1付款s，Φ15^N保原重数。相对Artin长度≤30N、实际Q系数先局部化，不外推全底free或总位置有限。完整K/帧/两self/curve平方、所有mean交叉、同m/γω/χ与原支持费保，全部原高PN/四mean/双方曲线续，未证四minor互素/F单位/空。",
+    "4228已推main51f67c25a09a3c315c13041a2bc162d0fe9a3b07/09:50:03.693870，run46620433896/job142548448009，真pull/read69f4d8afab33ee73ba4dd067f3526cc619a1647a/09:50:00.124369，根7995ed4/题5fbd905不变，题197258459B。09:51:56只读pwd仍无环境，静态缓存失效从immutable源恢复；按根17/API小文本+Actions真实git续，不等环境。私库09:34:48真读b584c900/规则QUEUE准确。D0/ell0完整恢复及新全两A位置输入续；普通ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-BN-coefficient-unit-triple-A-full-mean-residue-and-curvature-zero-ten-position-minors.md",
-      "blob": "41bd73baad1e0ae21531f8472adc2e853e61c39b",
-      "sha256": "602986eda604b5827d35901db38e61554f897bd7955c2cdae32d67a688113f5f"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-eight-actual-curve-remainders-Hankel-direction-and-whole-degree-fifteen-head-layer.md",
+      "blob": "394885727af71e494b5ccecceabfcc59b6c58561",
+      "sha256": "ace0cdcc597076b221b90ac1f5cef5e80db97b917b27d2da807846978a08d014"
     }
   ]
 }
