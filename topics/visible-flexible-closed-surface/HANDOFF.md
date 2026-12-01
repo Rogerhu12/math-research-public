@@ -46,8 +46,8 @@ projective run46567697350@b4a062a1：真实新g31aa/物理e8be2d02，756夹具�
 
 根04:52按公1093ae4b4ede461bbf03f7dbf3d72c2e4e20a155/私d341fec2074b4180720122815792905a2015786a，只读新增公§17/私§16：环境/API失败退避同时继续，未完成不停；题无变。新root门3fff6fcd，agents新门均过。
 
-最新规则核对：2026-12-01 05:10 UTC，公开完整直接解runner实际公pull/rebase 1363675824540afe84891ae40f910274f7b66c4d；私成功pull e5111200a682d55f04bc7cb69c0db5e9830bb522。三README无差异，本题QUEUE仍本会话进行中；run46580867011。
+最新规则核对：2026-12-01 05:19 UTC，公开完整直接解runner实际公pull/rebase 4b800ba96e0d480240c1701f668ba0c9dbf1bec9；私成功pull b0a7d738d1c264a7f78bc03681712624c7cf76e3。三README无差异，本题QUEUE仍本会话进行中；run46582012231。
 
-已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤06:00 UTC；每次立即只读差异照新规、读HEAD入H。非FF普通pull --rebase循环推成，绝不force。root/agents独有index，PAT仅临时CLI，新agent根§16。
+已读blob公7995ed481ede27c17bd5bc67b80604612403a328、题0fcd0958b4c11d310601a8add083087d6c038b90、私ed9da425aff9f33396e31bb43abfdf086c20f3f7。至少每小时真双pull，下一≤06:09 UTC；每次立即只读差异照新规、读HEAD入H。非FF普通pull --rebase循环推成，绝不force。root/agents独有index，PAT仅临时CLI，新agent根§16。
 
 H<10KB/md<100KB/topic<200MB；上次精确Git树188476517B，非du分配量。§15禁生成数组/整证/网入Git、Release、Actions artifacts/cache；ubuntu-latest≤6h/账号并行≤20。真实实体/断点存持久workspace或已交，不清Git对象。容量、时限、输入失败、子问题完成不是收尾理由。
