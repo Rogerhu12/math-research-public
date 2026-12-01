@@ -10,6 +10,8 @@ native=importlib.util.module_from_spec(spec);spec.loader.exec_module(native)
 
 
 class Run(native.Run):
+    grouped_normal=False
+
     def publish(self,title,summary):
         # The accepted production roots and their full SHA are still written
         # by the native producer. This fixture only records bounded log rows.
@@ -21,6 +23,7 @@ class Run(native.Run):
         for i,item in enumerate(args):
             if Path(str(item)).name=='3f95_root_registered_family_spacetime.py':
                 args[i]=str(self.source/'3f95_r262_corotating_registered.py')
+                if self.grouped_normal:args.append('--grouped-normal')
         result=super().execute(label,args,report=False)
         if label=='actual-full-physical-contact-fixture':
             records=[]
@@ -32,6 +35,8 @@ class Run(native.Run):
                             records.append(row)
             if len(records)!=1 or not records[0]['forced_material_KKT']['constrained']:
                 raise ValueError('the independent co-rotating normal and active KKT were not run')
+            if self.grouped_normal and not records[0].get('per_phase_reference_material_KKT'):
+                raise ValueError('the grouped and literal matrices were not compared on the actual material constraint')
         return result
 
 
@@ -40,8 +45,10 @@ if __name__=='__main__':
     p.add_argument('--source',required=True,type=Path)
     p.add_argument('--out',required=True,type=Path)
     p.add_argument('--production',action='store_true')
+    p.add_argument('--grouped-normal',action='store_true')
     args=p.parse_args()
     run=Run(args.source,args.out)
+    run.grouped_normal=args.grouped_normal
     run.fixture_only=not args.production
     run.component_geometry=True
     run.restore_feasibility=args.production
