@@ -280,3 +280,5 @@
 - [整材可积梯度、同一误差的两凸分支和真多轴转架](results/R940B11-two-material-gradient-branches-for-a-bending-frame-on-the-entire-surface.md)：完整位置两jet、全闭纬条件、精确有限Fourier原函数及实际端弦；保留全空间修形。
 
 - 同文续完整连续单框刚性及两独立材料速度的全部点度量解，双全局势另求。
+
+- [Record the actual recovered twofold latitude paths and their independent full material bounds](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md)：实际已付状态和全部限定见正文。
