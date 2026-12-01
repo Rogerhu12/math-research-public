@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4292. 已证明：严格总和二原P4唯一线性头的实际共轭给b块双因子与c/d互素三次分支。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-query-conjugation-P4-linear-head-cubic-and-double-factor.md)中准确η1=0满足(y+4)(3y−4)²(243y³−468y²+624y−64)=0，全部nil与普通原父误差保；η1开图唯一恢复query并给selected必要≤144。非零nil的η1整局部因子仍由4291≤288模型处理；不以共轭点冒充物理点，不宣称空性。
+
 - **4291. 已证明：严格总和二的四条实际mean与四trace普通等价，全部11源进入同一自由秩6模型及66相对列。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-four-actual-means-trace-equivalence-and-joint-rank-six-model.md)保真实P4、EQ/EK、AH与所有模型/支持/均值误差，真c/d交换固定分式双向返回原父；selected(w,ν,Y,Z)必要长度≤288。两primitive含σ=0已付，全部原尺度/28-FbarZ/nil保；没有单位证书或空性结论。
 
 - **4290. 已证明：一般311整𝒟=Xi=0面上的共同M_B=M_C=0层普通排空，并得(M_B,M_C)共同单位覆盖。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-actual-three-means-S32-ordinary-exclusion-and-two-head-cover.md)由唯一五真源S32全160列/32实际边/六父普通返回、w900正清与六支持几何和合成1，保K²/PK及全部onceδ/原物理尺度。仅付共同cover，不付单M，不迁其它范围；余M开图继续。

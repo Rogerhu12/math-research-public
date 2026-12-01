@@ -1,0 +1,30 @@
+{
+  "number": 4292,
+  "message": "ISP derive the actual second-query P4 linear-head conjugation and retain the double-factor and cubic zero-head branches",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4290整J_M已普通排空，整J_X仅付(M_B,M_C)共同cover；三真mean五源S32成功不播。4291 strictsum2四真mean/11源66列秩6，selected≤288；4292 η1开图≤144，准确η1=0得(y+4)(3y−4)²P3(y)，双因子保，非一般nil局部块替代。新联合FIRST静写，旧AH6冻。p0κ/9240及16模块未完快照保，全25/33原父/支持绑定续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4291严格总和二",
+      "**4292严格总和二共同RNC一次头的实际P4线性头已作完整共轭分解；原物理相容仍开。** [四mean/秩6联合模型](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-four-actual-means-trace-equivalence-and-joint-rank-six-model.md)保四AH、真EQ/EK、原P4、四真mean共11源全部66相对列及两模型余商、实际成对分母、两primitive/σ=0原排除，选定坐标必要≤288。[第二查询共轭完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-query-conjugation-P4-linear-head-cubic-and-double-factor.md)保x†=x/(1+t)全部query/Ev误差；b-CRT的(η1)=((3t+2)²(t+2))，c/d为互素Hc/Hd，乘积2t²(1+t)^4 P3(y)，P3=243y³−468y²+624y−64，y=t²/(1+t)。准确η1=0商仅得(y+4)(3y−4)²P3(y)=0，保双根；η1单位图x唯一、selected必要≤144。不可用准确零商替代η1非零nil的整局部因子，不要求共轭根也解P4，实际双分支仍保。4287/4285真实P4/三rest CRT/a2/Li/shifted头与4279实际i恢复、全部原P/H/四K/28-FbarZ/尺度/nil同点保。旧AH6失败0源全尾冻；完整新P4+四mean联合FIRST静写未注册/未执行。"
+    ]
+  ],
+  "indexEntry": "- **4292. 已证明：严格总和二原P4唯一线性头的实际共轭给b块双因子与c/d互素三次分支。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-query-conjugation-P4-linear-head-cubic-and-double-factor.md)中准确η1=0满足(y+4)(3y−4)²(243y³−468y²+624y−64)=0，全部nil与普通原父误差保；η1开图唯一恢复query并给selected必要≤144。非零nil的η1整局部因子仍由4291≤288模型处理；不以共轭点冒充物理点，不宣称空性。",
+  "logLines": [
+    "4292最终稿ea68cd15edb61884620fe1b311abc8e22024ecea，13427B/219，SHA49786125…；实际x†=−q1−x在完整模型上与x/(1+t)相差全Eθ/Ev/query费用，x†−x为旧单位。单一P4余式η0+η1x不拆系数，不假定共轭根同解。",
+    "b-CRT得到(η1)=((3t+2)²(t+2))；c/d的Hc/Hd互素且乘积2t²(1+t)^4P3(y)，P3=243y³−468y²+624y−64。mod7无根只证明QQ三次不可约；所有其它坐标/nil不约化，Hc−Hd及B1普通逆来源显式。",
+    "准确η1=0给(y+4)(3y−4)²P3(y)=0，三因子互素且b双厚度保。η1单位图query线性唯一/selected必要≤144；η1非零nil的原整块不被准确零商替换，继续使用≤288联合模型。b双支的共轭t†−2为平方零并非删掉原实际分支的理由。",
+    "本篇0数学执行。4291每条真mean/全部11源66列和原P/H/四K/28-FbarZ、两primitive、原scale/nil共同保；继续完整新联合输入和一般311真M开图、wholep0全25/33原父绑定。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-query-conjugation-P4-linear-head-cubic-and-double-factor.md",
+      "blob": "ea68cd15edb61884620fe1b311abc8e22024ecea",
+      "sha256": "497861259848e9b6847f4b5f7c08cb8149782c404c055968377af0de5215927e"
+    }
+  ]
+}
