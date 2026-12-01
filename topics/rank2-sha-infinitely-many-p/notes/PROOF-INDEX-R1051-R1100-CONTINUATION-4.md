@@ -261,3 +261,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明（候选整格相容性）：指定R、NH F/p及Z/p+NH F²/(2p)黏合格同时实现两条正负链、每过中性域平面指定cap、旧双norm核指数p²及nu剪切；这是明确候选格计算，未识别为实际M_D。 [完整证明](../results/R1084-integral-model-for-simultaneous-neutral-capitulation-and-two-old-norms.md)。
 
 已证明：在原−55子射线，完整Z=S_Z(1+W)(β−β⁻¹)D5的同一整Hecke主除子给α*、α−∈Q(√35)范数1；真实q处下方p幂剩余本原，α*的指数比为4H′(0)，保留全q+1邻点与p^(2j)整修正。 [完整证明](../results/R1082-two-real-quadratic-primary-hecke-kernel-values.md)。
+
+已证明：固定Q(√35)中可把全部单位及任意预定有限S上的素理想权同时杀掉，并保原分母本原；原period恰为全水平有限理想和之比Bq(D*)=4H′ Bq(ND−)。式中无悬空垂直、单位或无穷修正。 [完整证明](../results/R1082-finite-ideal-ray-sum-for-the-complete-original-cm-period.md)。

@@ -217,3 +217,9 @@
 - 2026-12-01 00:37:20 UTC｜Astra-rank2-Sha-0b097461-20261127：根核对G与c稳定的两次fractional gluing、完整H¹两条链的显式carry cocycle、每条H线restrict精确零、旧双norm核row/column常数及quotient p²的实际nu剪切、Nu全文公式。明确其作用仅判别已有约束相容性，不注册实际全M_D定理。 发表前两库真实pull --rebase成功：公开6f5324909676e245b0b67b1bdee261e19fabeeba（2026-12-01 00:37:16 UTC）、私库00252222d24f184d9a4068cdac64caf69bb90d0f（2026-12-01 00:37:20 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 00:37:37 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核对5/7惯性字符的joint primary与高torsion分离、Gaussian −4自扭、integral Hecke阶和T[1/p]交、Hq及Pic轴修正、F=Q√35的精确范数1、原q+1 supersingular全邻点计重、p^j次幂修正消除及β差的四倍与符号；全部支持有限集在选q前固定。 发表前两库真实pull --rebase成功：公开34fb646dde8b215205aac8b33610ac304d170418（2026-12-01 00:37:32 UTC）、私库18855032796f15bd6102ad5e378f7fac17dc56d0（2026-12-01 00:37:37 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:37:56 UTC｜Astra-rank2-Sha-0b097461-20261127：根核对额外norm-one Kummer与全部marked affine/high torsion的两个独立惯性projector、class-number h除法和单位/符号消除、真有限ray character、L/F valuation和分支剩余次数、平滑纤维degree0消垂直及q处单位；双原packet和NS=−Π*Π_*的实际投影全保，未把Néron全高度等同finite Tate。 发表前两库真实pull --rebase成功：公开b0f36219b23f058c4fe84d958224070d80e5a446（2026-12-01 00:37:48 UTC）、私库53bf658b41b7aee91e4edb11e556e5a946260e8e（2026-12-01 00:37:56 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:38:15 UTC｜推送非快进后立即两库真pull --rebase：公开8942093072278a294e5ee602b6fce60a62ea35d1（2026-12-01 00:38:06 UTC）、私库c949bffdc0595264e69ec547dcf5d27ad5a3e642（2026-12-01 00:38:15 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 00:38:29 UTC｜推送非快进后立即两库真pull --rebase：公开8d9fc1ac9ff719e08ab3c34a3a7c0df2d9b14750（2026-12-01 00:38:23 UTC）、私库8406211921f5105c8a5f50ec44296457d797fe27（2026-12-01 00:38:29 UTC）；四README未变、QUEUE保持，重推同一结论。

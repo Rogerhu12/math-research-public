@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:37:32 UTC，main 34fb646dde8b215205aac8b33610ac304d170418。
-私库：2026-12-01 00:37:37 UTC，main 18855032796f15bd6102ad5e378f7fac17dc56d0。
+公开：2026-12-01 00:38:23 UTC，main 8d9fc1ac9ff719e08ab3c34a3a7c0df2d9b14750。
+私库：2026-12-01 00:38:29 UTC，main 8406211921f5105c8a5f50ec44296457d797fe27。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -57,3 +57,5 @@ E389 SS Cartan完整FixSum/同一原算子trace门，O7/E17、E63、R295S、固�
 ## 本轮已核并逐条发表
 
 - 已证[同一实二次域的两个原Hecke取值](results/R1082-two-real-quadratic-primary-hecke-kernel-values.md)：通过整good Hecke阶饱和和F=zc取Rq=Tq/p^(2j)∈T，Hq(∞)=1给两范数1实数；原q处finite Tate精确恢复4H′比及本原分母。未从全域数非零跳到模p非零。
+
+- 已证[原period的完整有限理想和](results/R1082-finite-ideal-ray-sum-for-the-complete-original-cm-period.md)：µpχ35的(−,−)惯性与原point两字符分离，构造杀单位和预定S的真ray λq；良素处valuation=全horizontal交（L/F取1/2），p^(2j)修正整消。分母本原，分子非零仍待证。
