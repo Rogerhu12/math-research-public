@@ -64,6 +64,22 @@ def observe(factory, exterior, reference, candidate, out, rad=256, angles=192,
             marks['discovery_archive'] != rank['discovery_archive'] or
             marks['frozen_metric'] != rank['frozen_metric']):
         raise ValueError('marker consumer observed a different complete physical field')
+    try:
+        embedding = local('3f95_r262_r447_candidate_embedded').certify(
+            factory, exterior, reference, candidate, norm_angles, time_panels)
+    except ArithmeticError as error:
+        # Failure of this sufficient global C1 bound is not a failure of the
+        # exact embedding. It does not stop selection of another fixed input.
+        embedding = dict(complete_embedded_family=False, bound_unresolved=True,
+                         reason=str(error)[:600], field=rank['field'],
+                         archive=rank['discovery_archive'], metric=rank['frozen_metric'])
+    if (embedding['field'] != rank['field'] or
+            embedding['archive'] != rank['discovery_archive'] or
+            embedding['metric'] != rank['frozen_metric']):
+        raise ValueError('C1 embedding consumer observed a different complete field')
+    embedded = bool(embedding['complete_embedded_family'])
+    different_images = bool(embedded and
+        marks['positive_delta_E_if_complete_endpoint_images_embedded'])
     report = dict(stage='actual-selected-R447-complete-candidate-global-observations',
                   source=digest(__file__), candidate_archive=rank['discovery_archive'],
                   field=rank['field'], native_physical=rank['native_physical'],
@@ -71,7 +87,10 @@ def observe(factory, exterior, reference, candidate, out, rad=256, angles=192,
                   complete_fixed_metric_comparison=result,
                   four_mark_persistence_and_chords=marks,
                   optimization_performed_here=False,
-                  endpoint_embedding_proved_here=False,
+                  complete_C1_embedding=embedding,
+                  complete_embedded_family_proved_here=embedded,
+                  positive_delta_E_proved_here=different_images,
+                  endpoint_embedding_proved_here=embedded,
                   complete_normal_tube_proved_here=False,
                   solver_tolerance_convergence_proved_here=False)
     # This bounded result can be published by the existing result writer.
