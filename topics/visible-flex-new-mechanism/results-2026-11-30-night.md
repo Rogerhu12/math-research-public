@@ -552,3 +552,5 @@
 - R938 [联合初形度量尝试的真零返回](notes/2026-12-01-r938-no-accepted-joint-initial-metric-change-on-the-seven-change-compact-sphere.md)：各物理计数及扩伙伴新峰。
 
 - [H108八实际整球后态](notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md)：真八状态，各两套量测分明，严材/厚/同g尚未同时达成。
+
+- [H89保留原体的实际返回](notes/2026-12-01-astra-r940b-h89-retained-body-after-the-directed-diameter-and-local-physical-jet-fit.md)：真0、原费用及merit输出的正确含义。

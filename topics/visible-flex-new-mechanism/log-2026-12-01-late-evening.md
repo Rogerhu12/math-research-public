@@ -490,3 +490,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 原run 46738926406、head5949ad1632752d86d86f25fd0d2b80d12d82a936，两真job142970364905/142970364221成功。官档15535679751（596072B，sha25656993e8bc56cb9c90ca3b50fea2e10843af4cc132e87f17ce44f97ebfa46cc78）及15535434781（587334B，sha25646924c743be81281fc25af56710d96d50d490e2d0ea612ab6b4af791443f84ab），新独占118502715917/116257191300ns；旧H102官15531051727与fee2041986052059另列。每父protected真5/free真6为八个真实独立后态，未将它们拼成同一族。root已核原两个job、官artifact、entry9bdf0efa的print顺序及全文note：首数组held，次saved。先前对外进度中将历史.372854误称held已在发表前更正，正式note的held .403000558正确。全八严材下界均未达.3D；部分true浮读通过不构成全时厚证书。
 
 21:25后运行环境移除旧活动代理，恢复为finite_angle_restore / fixed_metric_restore / terminal_bvp_restore，均用户指定gpt-6.2-astra、ultra；原三代理已逐一答无下级，新代理继续逐一问询。不重跑旧科研计算、不重设已通过的全文审查。
+
+
+## 2026-12-01 — H89定向直径与局部真jet后仍真0的原始返回
+
+<!-- reviewed-publication-key: r940b-h89-actual-retained-body-and-correct-composite-merit-output -->
+
+原run46726980851/job142927590482/headb393e99c17da6ef7311bddbb893021ce642b5854成功；官15537362093（1068140B，sha2562f367fa2dd3e17eae59f26c05450e280b25d60d02e2e1fc4bda1c59145aa669c），新独占4242626927409ns、真0。root已核真job/官artifact/原输出与全文修订note3a419b3。6.702690460763332只为复合merit，原draft390630错误标κ，尚未排队或发表，已直接替换；不存在已发错误结果的迁移。真实两宽全记录留官态，下次物理计算从原态续作。严材数是下界，未达阈值仅当前证书不足。

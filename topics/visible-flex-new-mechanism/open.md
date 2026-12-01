@@ -128,6 +128,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - **H108八真整球态**：[逐态双网/费用/全D/两幅](notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md)。四H102父各protected真5/free真6，固定g8d119a6e保留。held数组在原print第一位；parent3 protected heldη.403000558而历史η.372854，不得互换。protected2/3两网样厚过但严材很小；free0/1样材>.3却严材<.3且厚失败。全部八态未达，下一自由/保护初端各自延拓并明确固定初端误差下限。
 
+- **H89旧保体真0**：[真实返回](notes/2026-12-01-astra-r940b-h89-retained-body-after-the-directed-diameter-and-local-physical-jet-fit.md)，46726980851/15537362093，新4242626927409ns。stdout 6.702690460763332为复合merit，不是κ；两宽完整eta/curv仍在已付官态，后继从官态读取，不重跑。严材下界253556598697/1290203470820未决定.3阈值，不能当上界或排除一般族。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
