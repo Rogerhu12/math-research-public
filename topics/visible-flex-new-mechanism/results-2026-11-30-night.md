@@ -362,3 +362,5 @@
 - [R940B空间正密度§5](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：四矩严格不变的有限光滑代数方向，覆盖秩变；连续与PL实际逆钟导数分别给全式，另两Gram/厚度仍需同实体满足。
 
 - [R938真接触窗的正整像距离](results/R938-a-positive-image-distance-from-thick-shells-throughout-the-attained-three-change-contact.md)：原严格伙伴推出整个窗与所有reach≥.060壳的一致正单向距离；完整紧性及有理有限位置判式，ε未量化。
+
+- [R935有符号能量逆与新静态均值三次积分](results/R935-a-computable-signed-meridian-inverse-and-the-centered-cubic-on-the-selected-ellipse.md)：两非零谱端的有向计零、去核逆范数与随z误差中心积分的完整证明；实际数值待真实公开返回。
