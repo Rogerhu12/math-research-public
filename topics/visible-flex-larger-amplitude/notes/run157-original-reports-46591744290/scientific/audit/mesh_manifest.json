@@ -1,0 +1,61 @@
+{
+  "all_five_material_frames_delivered": true,
+  "analytic_surface": "r1233_world_geometry.Geometry.cap and .band with the saved coefficient state",
+  "color": "Fixed material q, constant across the five frames",
+  "finite_mesh": "The triangle mesh is an artifact, not the definition of the C2 immersion.",
+  "frames": [
+    {
+      "delivered": true,
+      "faces": 30336,
+      "material_clock_max_error": 2.9976021664879227e-15,
+      "npz": "whole-t0.npz",
+      "obj": "whole-t0.obj",
+      "png": "whole-t0.png",
+      "t": 0.0,
+      "vertices": 15170
+    },
+    {
+      "delivered": true,
+      "faces": 30336,
+      "material_clock_max_error": 2.9698465908722937e-15,
+      "npz": "whole-t1.npz",
+      "obj": "whole-t1.obj",
+      "png": "whole-t1.png",
+      "t": 0.25,
+      "vertices": 15170
+    },
+    {
+      "delivered": true,
+      "faces": 30336,
+      "material_clock_max_error": 2.9976021664879227e-15,
+      "npz": "whole-t2.npz",
+      "obj": "whole-t2.obj",
+      "png": "whole-t2.png",
+      "t": 0.5,
+      "vertices": 15170
+    },
+    {
+      "delivered": true,
+      "faces": 30336,
+      "material_clock_max_error": 2.9976021664879227e-15,
+      "npz": "whole-t3.npz",
+      "obj": "whole-t3.obj",
+      "png": "whole-t3.png",
+      "t": 0.75,
+      "vertices": 15170
+    },
+    {
+      "delivered": true,
+      "faces": 30336,
+      "material_clock_max_error": 2.9976021664879227e-15,
+      "npz": "whole-t4.npz",
+      "obj": "whole-t4.obj",
+      "png": "whole-t4.png",
+      "t": 1.0,
+      "vertices": 15170
+    }
+  ],
+  "material_labels": "Columns: chart (0 band, +1 upper, -1 lower, +/-2 poles), w or cap u, unshifted material q",
+  "material_movie": "T -> actual world F_T(s,q+pi*T/2); every vertex uses an actual inverse clock",
+  "normal_orientation": "outward; lower chart is the reflected upper chart"
+}

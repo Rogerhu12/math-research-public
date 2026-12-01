@@ -1,0 +1,621 @@
+{
+  "actual_state_binding": {
+    "actual_complete_state_file": {
+      "bytes": 2493179,
+      "sha256": "a88be2a380872dba06428e962435814d4a73202bef877848028bf547da3f2552"
+    },
+    "actual_frozen_input_identity": {
+      "actual_frozen_input_anchor": {
+        "ap_hex": "0x1.48af0a8aafe2bp-1",
+        "archive_sha256": "1b9257d4b8e0f905f5411e94be03c5ca354480b368d59bcdf7a617c138c80b44",
+        "coeff_sha256": "8d8160f4fb8d4151711a80bb29faa23c417ab657bb22643619af7307339f49be",
+        "modes": 160,
+        "stage": "D3"
+      },
+      "actual_frozen_input_file": {
+        "bytes": 352883,
+        "sha256": "bc28829b358d0ca11783e80e3a5735e5dfb8ed490a094352d35cf4a4a7d4197d"
+      },
+      "actual_frozen_input_x_sha256": "f6f06668b0f48b39d9e96c167fbd421fc71c7bedc12d2e7b14d177f9d1b2d64d",
+      "actual_frozen_record_file": {
+        "bytes": 23325,
+        "sha256": "2c87eef34d0082a259958f051a959d199440a357103d54fb37fca27411406c4d"
+      },
+      "frozen_metric_sha256": "e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11"
+    },
+    "actual_metric_vector_sha256": "076d2b914482b198468b8d8a7f4d2910fd145a82b4c50ca682b328be3088032e",
+    "actual_original_anchor": {
+      "ap_hex": "0x1.48af0a8aafe2bp-1",
+      "archive_sha256": "9d73be77f881978b4c95687bdd7f9bed93bc747a1dd991e5186b0d8fd5a05f36",
+      "coeff_sha256": "f0a8f50ba0e72f398ae6bba81666230753a0c84480e0bd1210f10ab24a2aa8f5",
+      "modes": 256,
+      "stage": "F3"
+    },
+    "actual_state_x_sha256": "f34a9e1898371ebe5f2686c8d28c5834f602cf92e65a14b3145f6ba7301afe83",
+    "completed_steps": 224,
+    "declared_steps": 224,
+    "frozen_metric_sha256": "e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11",
+    "manifest_hash": "97edea1080f3747e06e21532323a12745b587b71d427bd04d56620028b83f837",
+    "original_root_run": "46570754223",
+    "original_scientific_source_commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+    "schema": "run157-actual-complete-audit-state-v1",
+    "seed": 11,
+    "source_identity": {
+      "r1233_joint_solver.py": {
+        "bytes": 28088,
+        "sha256": "6e572d1a53455b6b0230085d305da9d6f1a64ee021f85204bf808febed2e7521"
+      },
+      "r1233_world_audit.py": {
+        "bytes": 44842,
+        "sha256": "6c2df517ce1f6f0925ca4e691cdb43fc718ad6edba2b67c8c7fa387f4f904212"
+      },
+      "r1233_world_geometry.py": {
+        "bytes": 30838,
+        "sha256": "ed30dbd6023d08a8efc55ccfe487aea2824590c961bb3dbe8ca1b12ccef86206"
+      }
+    },
+    "stage": "F3"
+  },
+  "all_ordered_pairs_in_declared_meshes": true,
+  "all_points_of_surface": false,
+  "all_sampled_pair_geometry_defined": true,
+  "all_times": false,
+  "budget": {
+    "angular_nodes": 192,
+    "band_meridian_nodes": 17,
+    "cap_meridian_nodes": 33,
+    "row_block": 128,
+    "target_radius": 0.398,
+    "times": 17
+  },
+  "complete_original_time_slices": 17,
+  "original_time_checkpoint_directory": "normal_pairs.times",
+  "reason": "A sampled infimum does not give a reach lower bound.",
+  "time_series_identity_sha256": "e6a00816b98565ef2b6de4301c2e914dcdea7e9ab03f61deb3d449b24cb3e3e5",
+  "times": [
+    {
+      "actual_time_index": 0,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.980266287472858,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029662232437129396,
+      "minimum_sample_normal_quotient": 0.0029662232437129396,
+      "minimum_sample_signed_margin": -0.15836282192610274,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.0,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 1,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9802765438680785,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029666483870059448,
+      "minimum_sample_normal_quotient": 0.0029666483870059448,
+      "minimum_sample_signed_margin": -0.15836281034635172,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.0625,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 2,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9802914504927642,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029669568297195385,
+      "minimum_sample_normal_quotient": 0.0029669568297195385,
+      "minimum_sample_signed_margin": -0.15836279761312044,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.125,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 3,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9803103378419222,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029671726417445257,
+      "minimum_sample_normal_quotient": 0.0029671726417445257,
+      "minimum_sample_signed_margin": -0.15836278466953316,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.1875,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 4,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9803325992753855,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029673167879040825,
+      "minimum_sample_normal_quotient": 0.0029673167879040825,
+      "minimum_sample_signed_margin": -0.15836277225937603,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.25,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 5,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9803576925284907,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029674071568581315,
+      "minimum_sample_normal_quotient": 0.0029674071568581315,
+      "minimum_sample_signed_margin": -0.1583627609373178,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.3125,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 6,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.980385141247701,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029674586116759244,
+      "minimum_sample_normal_quotient": 0.0029674586116759244,
+      "minimum_sample_signed_margin": -0.15836275107716727,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.375,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 7,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9804145365145573,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029674830553051952,
+      "minimum_sample_normal_quotient": 0.0029674830553051952,
+      "minimum_sample_signed_margin": -0.15836274287971727,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.4375,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 8,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9804455383403576,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029674895050109517,
+      "minimum_sample_normal_quotient": 0.0029674895050109517,
+      "minimum_sample_signed_margin": -0.15836273638102516,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6485,
+        6293
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.5,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 9,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9804778771329223,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.002967484171114344,
+      "minimum_sample_normal_quotient": 0.002967484171114344,
+      "minimum_sample_signed_margin": -0.15836273146133956,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.5625,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 10,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.9805113551557856,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029674705368137114,
+      "minimum_sample_normal_quotient": 0.0029674705368137114,
+      "minimum_sample_signed_margin": -0.15836272785431363,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.625,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 11,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.980545848019093,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029674494373563495,
+      "minimum_sample_normal_quotient": 0.0029674494373563495,
+      "minimum_sample_signed_margin": -0.1583627251556451,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.6875,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 12,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.980581306260515,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029674191390319533,
+      "minimum_sample_normal_quotient": 0.0029674191390319533,
+      "minimum_sample_signed_margin": -0.15836272282984257,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.75,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 13,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.980617757093395,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029673754202853833,
+      "minimum_sample_normal_quotient": 0.0029673754202853833,
+      "minimum_sample_signed_margin": -0.15836272021345854,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.8125,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 14,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.980655306418363,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.002967311660093859,
+      "minimum_sample_normal_quotient": 0.002967311660093859,
+      "minimum_sample_signed_margin": -0.1583627165128286,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.875,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 15,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.980694141213615,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029672189414077406,
+      "minimum_sample_normal_quotient": 0.0029672189414077406,
+      "minimum_sample_signed_margin": -0.15836271079414177,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 0.9375,
+      "target_radius": 0.398,
+      "vertices": 15170
+    },
+    {
+      "actual_time_index": 16,
+      "all_defined_quotients_infinite": false,
+      "all_pair_quantities_defined": true,
+      "coincident_ordered_pairs": 0,
+      "continuous_certificate": false,
+      "defined_normal_chord_pairs": 230113730,
+      "diameter_pair": [
+        15168,
+        15169
+      ],
+      "diameter_sample_max": 3.980734532438011,
+      "faces": 30336,
+      "finite_position_pairs": 230113730,
+      "invalid_normal_vertices": 0,
+      "minimum_finite_quotient_on_defined_subset": 0.0029670861809504207,
+      "minimum_sample_normal_quotient": 0.0029670861809504207,
+      "minimum_sample_signed_margin": -0.1583627019635268,
+      "near_collision_candidate": null,
+      "near_collision_count": 0,
+      "near_collision_threshold_squared": 1e-20,
+      "nonfinite_position_vertices": 0,
+      "normal_quotient_pair": [
+        6475,
+        6283
+      ],
+      "ordered_pairs_evaluated": 230113730,
+      "reach_lower_bound": null,
+      "t": 1.0,
+      "target_radius": 0.398,
+      "vertices": 15170
+    }
+  ]
+}

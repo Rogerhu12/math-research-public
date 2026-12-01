@@ -1,0 +1,738 @@
+{
+  "all_design_sampled_gate_reports": [
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07280142304694581,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0004141400378445681,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.1993781522774111
+        }
+      },
+      "seed": 11
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.05416233081257116,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00042444529266383313,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.23759493937836484
+        }
+      },
+      "seed": 5
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.05380841492483479,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0004999628542461387,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.24358064208545674
+        }
+      },
+      "seed": 10
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.050612941680714174,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0004273555485378999,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2498836277067515
+        }
+      },
+      "seed": 4
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.058649995702505064,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00034699161506468457,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.25877904302358495
+        }
+      },
+      "seed": 9
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.06083636361561129,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00043689153203541053,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2868259962840718
+        }
+      },
+      "seed": 3
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.057626918000294625,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0003951497210616939,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.31045701578414303
+        }
+      },
+      "seed": 8
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.0662289024080509,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0004053770268108714,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.3377779213837944
+        }
+      },
+      "seed": 2
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.06691274258081426,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00024381437996590094,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.3362614296430826
+        }
+      },
+      "seed": 7
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.06646335555332894,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00019318573145121753,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.37905322368690714
+        }
+      },
+      "seed": 1
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.06583256486707945,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0003104240662175073,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.3973636719109921
+        }
+      },
+      "seed": 6
+    },
+    {
+      "guards_inactive": true,
+      "holdout_three_gram_below_1e_minus_6": false,
+      "passes_declared_d3_numerical_gates": false,
+      "sampled_inequalities": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07277447803796577,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0002726305672238194,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.46753410376589877
+        }
+      },
+      "seed": 0
+    }
+  ],
+  "all_design_scores": [
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0007232259839293764,
+        "band_gram_max": [
+          1.367349016234698e-07,
+          2.2859793037134597e-07,
+          3.846612983693376e-07
+        ],
+        "cap_gram_max": [
+          1.1802195017797383,
+          0.6531181298752355,
+          0.3385727549683817
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.062801423046946,
+        "max_gram": 1.1802195017797383,
+        "max_pole_curvature": 0.9895703932867276,
+        "metric_hash": "e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11",
+        "min_cap_vertical_speed": -0.1993781522774111,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.029852668634002804,
+          -0.029766454005900063
+        ],
+        "pole_height_range": [
+          1.9901800525630025,
+          1.9904141400378446
+        ]
+      },
+      "score": 21.118034729520847,
+      "seed": 11
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006794057795853625,
+        "band_gram_max": [
+          1.108261986626502e-07,
+          1.8349474565572102e-07,
+          3.0702538311722094e-07
+        ],
+        "cap_gram_max": [
+          1.0446809633113046,
+          0.7266004225599101,
+          0.3587246493459908
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.9460603994457277,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.044162330812571,
+        "max_gram": 1.0446809633113046,
+        "max_pole_curvature": 1.014017880469249,
+        "metric_hash": "2d8209dd58af5c2b0e18bc90290cc43a2cd2b775d7be19249411ffbfe16547e7",
+        "min_cap_vertical_speed": -0.23759493937836484,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.06942505235534109,
+          -0.06930079650131726
+        ],
+        "pole_height_range": [
+          1.990049987257253,
+          1.9904244452926638
+        ]
+      },
+      "score": 24.80417490114779,
+      "seed": 5
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006711808402759534,
+        "band_gram_max": [
+          1.2234532964505718e-07,
+          2.0732216579674698e-07,
+          3.5515487151194236e-07
+        ],
+        "cap_gram_max": [
+          1.0775059959820865,
+          0.7586750798137557,
+          0.40921413724332467
+        ],
+        "continuous_certificate": false,
+        "kappa": 1.0156002514440463,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.043808414924835,
+        "max_gram": 1.0775059959820865,
+        "max_pole_curvature": 1.0915126305993486,
+        "metric_hash": "ee6695f7263d8473a2e65b8a23fd633db8a969ab9701bb62f69da3831c6f6719",
+        "min_cap_vertical_speed": -0.24358064208545674,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.07214709418508983,
+          -0.07210656539085307
+        ],
+        "pole_height_range": [
+          1.9901251270042475,
+          1.9904999628542461
+        ]
+      },
+      "score": 25.43557020452776,
+      "seed": 10
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006645257374924274,
+        "band_gram_max": [
+          1.1417317669071281e-07,
+          1.9277088535170937e-07,
+          3.307379949912814e-07
+        ],
+        "cap_gram_max": [
+          0.9963702438696639,
+          0.7874542667882456,
+          0.3679448881741615
+        ],
+        "continuous_certificate": false,
+        "kappa": 1.0630294669310048,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.040612941680714,
+        "max_gram": 0.9963702438696639,
+        "max_pole_curvature": 1.0932468298789144,
+        "metric_hash": "e6d97dd09f10a6bedb4b751dfefa3415234bc526b86c179acd3cbb00225180fa",
+        "min_cap_vertical_speed": -0.2498836277067515,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.028032862337978217,
+          -0.027974675878436026
+        ],
+        "pole_height_range": [
+          1.990090450252707,
+          1.990427355548538
+        ]
+      },
+      "score": 25.984733014544812,
+      "seed": 4
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006640146897969323,
+        "band_gram_max": [
+          1.1159356705370271e-07,
+          1.86965693715412e-07,
+          3.1715067483339965e-07
+        ],
+        "cap_gram_max": [
+          1.0938797655056818,
+          0.7548178170794191,
+          0.47430863463754425
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.5520510774629519,
+        "max_abs_theta_prime": 0.4570977127581513,
+        "max_cap_radius": 2.048649995702505,
+        "max_gram": 1.0938797655056818,
+        "max_pole_curvature": 0.6321387436491466,
+        "metric_hash": "38db6c281e934ead142b8f0c17716f51481a87da3f6d8d48ad7c90bbc4c1b2be",
+        "min_cap_vertical_speed": -0.25877904302358495,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.13588305283037136,
+          -0.1356224336656058
+        ],
+        "pole_height_range": [
+          1.989964094657074,
+          1.9903469916150647
+        ]
+      },
+      "score": 26.971784067864178,
+      "seed": 9
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006603945706891157,
+        "band_gram_max": [
+          1.0807707795379429e-07,
+          1.8066129800594848e-07,
+          3.06693426432858e-07
+        ],
+        "cap_gram_max": [
+          1.1665550463255383,
+          0.7723506136363328,
+          0.38016146750486723
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.5913546072755848,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.0508363636156113,
+        "max_gram": 1.1665550463255383,
+        "max_pole_curvature": 0.6606047445294607,
+        "metric_hash": "2ffd76c99743469267246b7b6e06439fbf2f562d96a7d3899176e581f6e50941",
+        "min_cap_vertical_speed": -0.2868259962840718,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.11096632369584539,
+          -0.11068532047983275
+        ],
+        "pole_height_range": [
+          1.9899676835019602,
+          1.9904368915320354
+        ]
+      },
+      "score": 29.849154674732716,
+      "seed": 3
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006750295681237084,
+        "band_gram_max": [
+          1.204436310686674e-07,
+          2.0339292639865878e-07,
+          3.474152583393675e-07
+        ],
+        "cap_gram_max": [
+          1.212730147766485,
+          0.829493669656755,
+          0.43091541829430813
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.5783308829057897,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.0476269180002946,
+        "max_gram": 1.212730147766485,
+        "max_pole_curvature": 0.6497516003874217,
+        "metric_hash": "8bf806f71dc12e9e6705bd56eb898e5f5c7be832fb0df1bbbcbc2816d8f96ce8",
+        "min_cap_vertical_speed": -0.31045701578414303,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.11670729621836805,
+          -0.11657082041745737
+        ],
+        "pole_height_range": [
+          1.990030227020826,
+          1.9903951497210617
+        ]
+      },
+      "score": 32.25843172618079,
+      "seed": 8
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006481577556278761,
+        "band_gram_max": [
+          1.1474575156711353e-07,
+          1.9578476895810664e-07,
+          3.392655172351766e-07
+        ],
+        "cap_gram_max": [
+          1.1748910870872202,
+          0.8009998591324348,
+          0.4525737491309011
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.6638449359996702,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.056228902408051,
+        "max_gram": 1.1748910870872202,
+        "max_pole_curvature": 0.7074034955506688,
+        "metric_hash": "311c8f5664c8a7ab1ab700bff45bd633a46aac170d47b122fead59a51437d209",
+        "min_cap_vertical_speed": -0.3377779213837944,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.0635954155570457,
+          -0.06343780822075512
+        ],
+        "pole_height_range": [
+          1.9900325996976833,
+          1.9904053770268109
+        ]
+      },
+      "score": 34.95268322546666,
+      "seed": 2
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.000716788074370589,
+        "band_gram_max": [
+          1.258840864881705e-07,
+          2.093305621410322e-07,
+          3.5131331688198486e-07
+        ],
+        "cap_gram_max": [
+          1.4508140785486225,
+          0.7410378522309721,
+          0.4816296999612092
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.2062333101391533,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.0569127425808142,
+        "max_gram": 1.4508140785486225,
+        "max_pole_curvature": 0.2168708265627683,
+        "metric_hash": "62e7c9be1826c22e80e067c4bf3e15a11e14f77d2064ba7f6df4cc193d7276c2",
+        "min_cap_vertical_speed": -0.3362614296430826,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.05031501103258926,
+          -0.05009651949925625
+        ],
+        "pole_height_range": [
+          1.9899911052598336,
+          1.990243814379966
+        ]
+      },
+      "score": 35.07695704285688,
+      "seed": 7
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006645204192914367,
+        "band_gram_max": [
+          1.1651876574703124e-07,
+          1.9770929760164735e-07,
+          3.4138512350345707e-07
+        ],
+        "cap_gram_max": [
+          1.2267137779690853,
+          0.7399412449139728,
+          0.398823337908796
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.21691926966377392,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.056463355553329,
+        "max_gram": 1.2267137779690853,
+        "max_pole_curvature": 0.24297094533423155,
+        "metric_hash": "38e5161ba08f08665551ae9b690c90db5f6febbfce09b0bb2e4ef433af0e1df4",
+        "min_cap_vertical_speed": -0.37905322368690714,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.11365992350784283,
+          -0.11345406766005552
+        ],
+        "pole_height_range": [
+          1.9898778384133538,
+          1.9901931857314512
+        ]
+      },
+      "score": 39.1320361466598,
+      "seed": 1
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.000690109367053493,
+        "band_gram_max": [
+          1.2087729972520833e-07,
+          2.0186445590321987e-07,
+          3.4006576288270196e-07
+        ],
+        "cap_gram_max": [
+          1.3276705420381507,
+          0.7817619846022449,
+          0.4972841863773718
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.22214141049563868,
+        "max_abs_theta_prime": 0.4570977127581513,
+        "max_cap_radius": 2.0558325648670794,
+        "max_gram": 1.3276705420381507,
+        "max_pole_curvature": 0.2561219113126043,
+        "metric_hash": "0e23a758935fb9d5cbe32835eb2b7af865bcdbdedb741ab0fa462ec53c5701f7",
+        "min_cap_vertical_speed": -0.3973636719109921,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.14282051555032194,
+          -0.14263345426271992
+        ],
+        "pole_height_range": [
+          1.9899387629321452,
+          1.9903104240662175
+        ]
+      },
+      "score": 41.064037733137354,
+      "seed": 6
+    },
+    {
+      "quality": {
+        "actual_band_ode_max": 0.0006680556686597949,
+        "band_gram_max": [
+          1.2769514801114212e-07,
+          2.1840382736914089e-07,
+          3.783444777472056e-07
+        ],
+        "cap_gram_max": [
+          1.3999884316977864,
+          0.7602002371040473,
+          0.4582419578078002
+        ],
+        "continuous_certificate": false,
+        "kappa": 0.2312074062278458,
+        "max_abs_theta_prime": 0.45709771275815136,
+        "max_cap_radius": 2.0627744780379658,
+        "max_gram": 1.3999884316977864,
+        "max_pole_curvature": 0.25722330377281755,
+        "metric_hash": "dad8a1ac483570be80fdbb070c0db48f25dd0da659b0444d597dc862641c8431",
+        "min_cap_vertical_speed": -0.46753410376589877,
+        "min_q0_prime": 0.3888622913629335,
+        "min_q1_prime": 0.3888622913629335,
+        "pole_eta_range": [
+          -0.10683159847359787,
+          -0.10665255035259104
+        ],
+        "pole_height_range": [
+          1.9899011500612642,
+          1.9902726305672238
+        ]
+      },
+      "score": 48.15339880828766,
+      "seed": 0
+    }
+  ],
+  "chosen_design_passes_declared_d3_numerical_gates": false,
+  "chosen_seed": 11,
+  "descriptor": {
+    "A": "a0+u^2*sum_{j=0}^{23} a[j]*T_j(2*u/cut-1)",
+    "b": "exp(-u^2/(cut^2-u^2)) below cut, zero otherwise",
+    "coeff_hex": [
+      "0x1.28b19545589e1p-1",
+      "-0x1.4a679e81f21e8p-5",
+      "-0x1.38e133c6cd2e6p-1",
+      "0x1.e01ca9bdbc2cfp-1",
+      "-0x1.3d67d229dc4f0p-1",
+      "-0x1.66c7d2740c828p+0",
+      "-0x1.943a0aedda637p-1",
+      "0x1.4990d1039a165p-2",
+      "0x1.6f5afc1bb9d38p-1",
+      "0x1.41e52d42321c9p-2",
+      "-0x1.4979dac5f7757p-3",
+      "-0x1.0bdc93f9c962cp-2",
+      "-0x1.5551da8254889p-4",
+      "0x1.380af0b661c2ap-4",
+      "0x1.375ffd63c595bp-4",
+      "0x1.7396a78700335p-8",
+      "-0x1.d875cfdf14424p-6",
+      "-0x1.23ec86e7ad2e0p-6",
+      "0x1.bf1e738f56550p-8",
+      "0x1.96ddd1932cc6fp-7",
+      "0x1.348445712770fp-12",
+      "-0x1.49b899fc92de1p-8",
+      "-0x1.299f54ffb128cp-9",
+      "-0x1.52795fdf9c543p-11",
+      "0x1.bfa54e6b6b4c5p-13",
+      "0x1.16642efa5a521p-9"
+    ],
+    "cut": [
+      9,
+      10
+    ],
+    "definition": "f=f0*(1-u^4); alpha=-f_u*sqrt(1+kappa^2*f^2)+f0*b*exp(A)",
+    "f0_exact": "(2*(9/5)/pi)*EllipticE(1-25/81)",
+    "interpretation": "m[0]=a0; m[1]=log(kappa); m[2:]=a[0:24]"
+  },
+  "freeze_rule": "lowest independent full holdout maximum plus 100 times the maximum clock/frame/radius/vertical/pole-curvature violation; ties by seed",
+  "manifest_hash": "97edea1080f3747e06e21532323a12745b587b71d427bd04d56620028b83f837",
+  "number_designs_passing_declared_d3_numerical_gates": 0,
+  "scope": "one numerical candidate metric; no geometric acceptance yet",
+  "selected_input_status": "BEST_ATTEMPT_HAS_FAILED_GATES_CONTINUING_FULL_REFINEMENT",
+  "selection_score": 21.118034729520847,
+  "sha256": "e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11"
+}

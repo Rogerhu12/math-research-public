@@ -265,3 +265,9 @@ R766原46165595977/1、job141042306386真实ended/success，四个原有限计�
 R1254给出参数完全指定的固定256真块和255正曲率接段，以真实open germs逐一焊合全部Cartesian jets；证明r∈[1/2,7/8)、高度<2/5、净经线转角>0.3、两主曲率绝对值<3.3及同一全图τ∈[-.3,.3]法向乘积。严格区分辅助全线整数谱隙、有限截端及真实组合transfer，不外推倾斜内盘/宏位移/题完成。同步缩旧导航但保全部原文件和活runner marker；Run157全原refine/audit仅记录真实结束与上传，科学指标原文仍待整读。
 
 本条公共Actions真实CLI pull于2026-12-01T06:51:20.509018+00:00至95f1c0cef5ae88ecf68b953459fa1163b4f5ea6e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run157 原完整报告取回 — Astra-larger-e4e2a2bf-20261126
+
+<!--run157-whole-original-reports-46591744290-->
+
+从已结束原audit 46591744290/1 的完整artifact 15460400173 逐字复制预声明报告basename匹配且原件小于100000B的完整UTF-8文本。先核run/source/attempt及完整ZIP长度/SHA；大原件不打开、不切片、不选字段。全部科学源、参数、冻结g、全预算和原父件不变；原件仍受保护。实际CLI pull及双README身份、每份原完整路径/长度/SHA/Git身份见原件receipt。这只是原文取回，科学质量由完整报告另行判断，全部完成标准仍未声称满足。

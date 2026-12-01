@@ -1,0 +1,2498 @@
+{
+  "actual_state_binding": {
+    "actual_complete_state_file": {
+      "bytes": 2493179,
+      "sha256": "a88be2a380872dba06428e962435814d4a73202bef877848028bf547da3f2552"
+    },
+    "actual_frozen_input_identity": {
+      "actual_frozen_input_anchor": {
+        "ap_hex": "0x1.48af0a8aafe2bp-1",
+        "archive_sha256": "1b9257d4b8e0f905f5411e94be03c5ca354480b368d59bcdf7a617c138c80b44",
+        "coeff_sha256": "8d8160f4fb8d4151711a80bb29faa23c417ab657bb22643619af7307339f49be",
+        "modes": 160,
+        "stage": "D3"
+      },
+      "actual_frozen_input_file": {
+        "bytes": 352883,
+        "sha256": "bc28829b358d0ca11783e80e3a5735e5dfb8ed490a094352d35cf4a4a7d4197d"
+      },
+      "actual_frozen_input_x_sha256": "f6f06668b0f48b39d9e96c167fbd421fc71c7bedc12d2e7b14d177f9d1b2d64d",
+      "actual_frozen_record_file": {
+        "bytes": 23325,
+        "sha256": "2c87eef34d0082a259958f051a959d199440a357103d54fb37fca27411406c4d"
+      },
+      "frozen_metric_sha256": "e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11"
+    },
+    "actual_metric_vector_sha256": "076d2b914482b198468b8d8a7f4d2910fd145a82b4c50ca682b328be3088032e",
+    "actual_original_anchor": {
+      "ap_hex": "0x1.48af0a8aafe2bp-1",
+      "archive_sha256": "9d73be77f881978b4c95687bdd7f9bed93bc747a1dd991e5186b0d8fd5a05f36",
+      "coeff_sha256": "f0a8f50ba0e72f398ae6bba81666230753a0c84480e0bd1210f10ab24a2aa8f5",
+      "modes": 256,
+      "stage": "F3"
+    },
+    "actual_state_x_sha256": "f34a9e1898371ebe5f2686c8d28c5834f602cf92e65a14b3145f6ba7301afe83",
+    "completed_steps": 224,
+    "declared_steps": 224,
+    "frozen_metric_sha256": "e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11",
+    "manifest_hash": "97edea1080f3747e06e21532323a12745b587b71d427bd04d56620028b83f837",
+    "original_root_run": "46570754223",
+    "original_scientific_source_commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+    "schema": "run157-actual-complete-audit-state-v1",
+    "seed": 11,
+    "source_identity": {
+      "r1233_joint_solver.py": {
+        "bytes": 28088,
+        "sha256": "6e572d1a53455b6b0230085d305da9d6f1a64ee021f85204bf808febed2e7521"
+      },
+      "r1233_world_audit.py": {
+        "bytes": 44842,
+        "sha256": "6c2df517ce1f6f0925ca4e691cdb43fc718ad6edba2b67c8c7fa387f4f904212"
+      },
+      "r1233_world_geometry.py": {
+        "bytes": 30838,
+        "sha256": "ed30dbd6023d08a8efc55ccfe487aea2824590c961bb3dbe8ca1b12ccef86206"
+      }
+    },
+    "stage": "F3"
+  },
+  "all_angle_certificate": false,
+  "all_sampled_geometry_defined": true,
+  "all_time_certificate": false,
+  "all_time_samples": [
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.8646963858413415,
+      "actual_time_index": 0,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84434343755635,
+      "band_gram_max": [
+        7.549516567451064e-15,
+        1.3559961399900613e-14,
+        1.2789769243681803e-13
+      ],
+      "band_operator_curvature_sample_max": 1.978390326937525,
+      "cap_gram_max": [
+        1.1259499468075878,
+        0.6585287104054608,
+        0.3385577824441264
+      ],
+      "cap_operator_curvature_sample_max": 27264.176211069134,
+      "central_second_moment_quadrature": 151.51768874058408,
+      "forced_f_squared_mean_M_max": 4.5785140808090396e-15,
+      "forced_mean_C_mouth_balance": -0.6460008095886789,
+      "max_cap_radius_sample": 2.060641096843722,
+      "min_area_density": 0.0008497508872101305,
+      "numerical_only": true,
+      "pole_eta": -0.029852518414856165,
+      "pole_height": 1.990133143736429,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45712376038515673,
+        "max_cap_radius": 2.060641096843722,
+        "max_pole_curvature": 0.9895702447005122,
+        "min_cap_vertical_speed": -0.20017775664380325,
+        "min_q0_prime": 0.3888483738156683,
+        "min_q1_prime": 0.3888483738156683,
+        "pole_height_range": [
+          1.990133143736429,
+          1.990133143736429
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07064109684372188,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00013314373642892008,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20017775664380325
+        }
+      },
+      "signed_volume_quadrature": 18.111050210131584,
+      "t": 0.0,
+      "willmore_quadrature": 50290.79443032521
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864695782192915,
+      "actual_time_index": 1,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84434267463584,
+      "band_gram_max": [
+        1.3018475186754586e-12,
+        2.1363738612422213e-12,
+        3.5069724901859445e-12
+      ],
+      "band_operator_curvature_sample_max": 1.9783921356753065,
+      "cap_gram_max": [
+        1.125949644802808,
+        0.6585281750846137,
+        0.33855801821808995
+      ],
+      "cap_operator_curvature_sample_max": 27259.26852900705,
+      "central_second_moment_quadrature": 151.5176839853782,
+      "forced_f_squared_mean_M_max": 2.1669123681526853e-15,
+      "forced_mean_C_mouth_balance": -0.6460008211930179,
+      "max_cap_radius_sample": 2.060640786131855,
+      "min_area_density": 0.0008497542388088836,
+      "numerical_only": true,
+      "pole_eta": -0.029852382451802578,
+      "pole_height": 1.990133293896854,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45712365308948616,
+        "max_cap_radius": 2.060640786131855,
+        "max_pole_curvature": 0.9895701102154404,
+        "min_cap_vertical_speed": -0.20017783248892476,
+        "min_q0_prime": 0.3888499075165902,
+        "min_q1_prime": 0.3888499075165902,
+        "pole_height_range": [
+          1.990133293896854,
+          1.990133293896854
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07064078613185498,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00013329389685390325,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20017783248892476
+        }
+      },
+      "signed_volume_quadrature": 18.111050333626675,
+      "t": 0.0024076366639015356,
+      "willmore_quadrature": 50285.3136406933
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864693763355145,
+      "actual_time_index": 2,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84434057808187,
+      "band_gram_max": [
+        2.0505153131011866e-11,
+        3.3638883956242845e-11,
+        5.52997647673692e-11
+      ],
+      "band_operator_curvature_sample_max": 1.9783973212310122,
+      "cap_gram_max": [
+        1.1259487526481862,
+        0.6585265904261062,
+        0.3385587042085475
+      ],
+      "cap_operator_curvature_sample_max": 27244.08684367568,
+      "central_second_moment_quadrature": 151.5176723087745,
+      "forced_f_squared_mean_M_max": 3.393888263909065e-15,
+      "forced_mean_C_mouth_balance": -0.6460008081874784,
+      "max_cap_radius_sample": 2.0606398745984675,
+      "min_area_density": 0.0008497642233008902,
+      "numerical_only": true,
+      "pole_eta": -0.029851966938520456,
+      "pole_height": 1.9901337665164467,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4571233207959492,
+        "max_cap_radius": 2.0606398745984675,
+        "max_pole_curvature": 0.9895696992190908,
+        "min_cap_vertical_speed": -0.20017809131760755,
+        "min_q0_prime": 0.388854476447945,
+        "min_q1_prime": 0.388854476447945,
+        "pole_height_range": [
+          1.9901337665164467,
+          1.9901337665164467
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07063987459846754,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00013376651644669835,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20017809131760755
+        }
+      },
+      "signed_volume_quadrature": 18.111051029327683,
+      "t": 0.009607359798384785,
+      "willmore_quadrature": 50268.57954897621
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864689727931509,
+      "actual_time_index": 3,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844337699451366,
+      "band_gram_max": [
+        1.01561203891265e-10,
+        1.666131107009433e-10,
+        2.740561111380657e-10
+      ],
+      "band_operator_curvature_sample_max": 1.9784051905757494,
+      "cap_gram_max": [
+        1.1259473108299223,
+        0.6585240190995689,
+        0.33855977868431
+      ],
+      "cap_operator_curvature_sample_max": 27217.311049033742,
+      "central_second_moment_quadrature": 151.51766117337186,
+      "forced_f_squared_mean_M_max": 3.610344222508464e-15,
+      "forced_mean_C_mouth_balance": -0.6460006287654863,
+      "max_cap_radius_sample": 2.060638421840939,
+      "min_area_density": 0.0008497806328147648,
+      "numerical_only": true,
+      "pole_eta": -0.029851250002803486,
+      "pole_height": 1.990134625628639,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45712273326895336,
+        "max_cap_radius": 2.060638421840939,
+        "max_pole_curvature": 0.9895689900773773,
+        "min_cap_vertical_speed": -0.20017862274845463,
+        "min_q0_prime": 0.3888619854872407,
+        "min_q1_prime": 0.3888619854872407,
+        "pole_height_range": [
+          1.990134625628639,
+          1.990134625628639
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07063842184093905,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00013462562863897354,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20017862274845463
+        }
+      },
+      "signed_volume_quadrature": 18.11105323834612,
+      "t": 0.021529832133895588,
+      "willmore_quadrature": 50239.75684487356
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.8646827453270545,
+      "actual_time_index": 4,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84433487765968,
+      "band_gram_max": [
+        3.114466462506016e-10,
+        5.109284276423715e-10,
+        8.412242014088633e-10
+      ],
+      "band_operator_curvature_sample_max": 1.978414681144304,
+      "cap_gram_max": [
+        1.1259453831913735,
+        0.6585205614262282,
+        0.33856114598480413
+      ],
+      "cap_operator_curvature_sample_max": 27176.920984708708,
+      "central_second_moment_quadrature": 151.51766203935475,
+      "forced_f_squared_mean_M_max": 9.26290335875909e-15,
+      "forced_mean_C_mouth_balance": -0.6460000524179288,
+      "max_cap_radius_sample": 2.0606365200872663,
+      "min_area_density": 0.0008498031307738919,
+      "numerical_only": true,
+      "pole_eta": -0.02985019841803552,
+      "pole_height": 1.9901359702849803,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4571218433101704,
+        "max_cap_radius": 2.0606365200872663,
+        "max_pole_curvature": 0.9895679499255661,
+        "min_cap_vertical_speed": -0.2001795625063151,
+        "min_q0_prime": 0.38887228061613577,
+        "min_q1_prime": 0.38887228061613577,
+        "pole_height_range": [
+          1.9901359702849803,
+          1.9901359702849803
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07063652008726629,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0001359702849803579,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2001795625063151
+        }
+      },
+      "signed_volume_quadrature": 18.111058417990577,
+      "t": 0.03806023374435663,
+      "willmore_quadrature": 50197.5819956997
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864671654801288,
+      "actual_time_index": 5,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84433312932127,
+      "band_gram_max": [
+        7.320528627730027e-10,
+        1.20095457193669e-09,
+        1.979794550521774e-09
+      ],
+      "band_operator_curvature_sample_max": 1.9784244861504066,
+      "cap_gram_max": [
+        1.1259430515715505,
+        0.6585163492551845,
+        0.3385626863519128
+      ],
+      "cap_operator_curvature_sample_max": 27120.445965097464,
+      "central_second_moment_quadrature": 151.51768902428068,
+      "forced_f_squared_mean_M_max": 3.4797648127012178e-15,
+      "forced_mean_C_mouth_balance": -0.6459987697651961,
+      "max_cap_radius_sample": 2.0606342844324534,
+      "min_area_density": 0.0008498312658274362,
+      "numerical_only": true,
+      "pole_eta": -0.029848772081736953,
+      "pole_height": 1.9901379239522263,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4571205912579364,
+        "max_cap_radius": 2.0606342844324534,
+        "max_pole_curvature": 0.9895665390982632,
+        "min_cap_vertical_speed": -0.20018107386237105,
+        "min_q0_prime": 0.38888515529530765,
+        "min_q1_prime": 0.38888515529530765,
+        "pole_height_range": [
+          1.9901379239522263,
+          1.9901379239522263
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07063428443245345,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00013792395222633758,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20018107386237105
+        }
+      },
+      "signed_volume_quadrature": 18.11106838814402,
+      "t": 0.059039367825822475,
+      "willmore_quadrature": 50140.541763539084
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864655188211935,
+      "actual_time_index": 6,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844333515528604,
+      "band_gram_max": [
+        1.4510332935202541e-09,
+        2.383121215120575e-09,
+        3.930076930558357e-09
+      ],
+      "band_operator_curvature_sample_max": 1.9784332052716367,
+      "cap_gram_max": [
+        1.1259404085890061,
+        0.6585115376072157,
+        0.33856426785560867
+      ],
+      "cap_operator_curvature_sample_max": 27045.274984977084,
+      "central_second_moment_quadrature": 151.5177572619896,
+      "forced_f_squared_mean_M_max": 4.978487047786192e-15,
+      "forced_mean_C_mouth_balance": -0.6459964081153757,
+      "max_cap_radius_sample": 2.06063184083184,
+      "min_area_density": 0.0008498644897098317,
+      "numerical_only": true,
+      "pole_eta": -0.02984692960227437,
+      "pole_height": 1.9901406213598944,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45711891072890254,
+        "max_cap_radius": 2.06063184083184,
+        "max_pole_curvature": 0.9895647166555379,
+        "min_cap_vertical_speed": -0.20018332517872353,
+        "min_q0_prime": 0.3889003586370041,
+        "min_q1_prime": 0.3889003586370041,
+        "pole_height_range": [
+          1.9901406213598944,
+          1.9901406213598944
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07063184083184004,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.000140621359894455,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20018332517872353
+        }
+      },
+      "signed_volume_quadrature": 18.111085140883347,
+      "t": 0.08426519384872738,
+      "willmore_quadrature": 50067.09508542521
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864632103052486,
+      "actual_time_index": 7,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84433700224791,
+      "band_gram_max": [
+        2.553131261961994e-09,
+        4.200017801037742e-09,
+        6.935015228748398e-09
+      ],
+      "band_operator_curvature_sample_max": 1.9784395004822768,
+      "cap_gram_max": [
+        1.125937549115891,
+        0.6585062944606265,
+        0.33856575896206886
+      ],
+      "cap_operator_curvature_sample_max": 26948.99290395921,
+      "central_second_moment_quadrature": 151.51788115887445,
+      "forced_f_squared_mean_M_max": 2.2669056098969736e-15,
+      "forced_mean_C_mouth_balance": -0.6459925537722717,
+      "max_cap_radius_sample": 2.060629313260967,
+      "min_area_density": 0.00084990217764746,
+      "numerical_only": true,
+      "pole_eta": -0.029844634400674676,
+      "pole_height": 1.9901441942367815,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4571167351044772,
+        "max_cap_radius": 2.060629313260967,
+        "max_pole_curvature": 0.9895624464185279,
+        "min_cap_vertical_speed": -0.20018646649668154,
+        "min_q0_prime": 0.3889176047431928,
+        "min_q1_prime": 0.3889176047431928,
+        "pole_height_range": [
+          1.9901441942367815,
+          1.9901441942367815
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.070629313260967,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0001441942367814697,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20018646649668154
+        }
+      },
+      "signed_volume_quadrature": 18.11111063432171,
+      "t": 0.1134947733186315,
+      "willmore_quadrature": 49975.91267037014
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864601311758253,
+      "actual_time_index": 8,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844344332413755,
+      "band_gram_max": [
+        4.113203777578178e-09,
+        6.778364189365657e-09,
+        1.1212469175347906e-08
+      ],
+      "band_operator_curvature_sample_max": 1.9784422368210755,
+      "cap_gram_max": [
+        1.125934561345372,
+        0.6585007893250614,
+        0.3385670403118627
+      ],
+      "cap_operator_curvature_sample_max": 26829.704528591945,
+      "central_second_moment_quadrature": 151.51807275528827,
+      "forced_f_squared_mean_M_max": 2.4139544948150438e-15,
+      "forced_mean_C_mouth_balance": -0.6459867814961358,
+      "max_cap_radius_sample": 2.060626811531321,
+      "min_area_density": 0.0008499436498636444,
+      "numerical_only": true,
+      "pole_eta": -0.029841860681731336,
+      "pole_height": 1.9901487574613772,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45711400420274906,
+        "max_cap_radius": 2.060626811531321,
+        "max_pole_curvature": 0.989559702875684,
+        "min_cap_vertical_speed": -0.20019060820293652,
+        "min_q0_prime": 0.38893658254630104,
+        "min_q1_prime": 0.38893658254630104,
+        "pole_height_range": [
+          1.9901487574613772,
+          1.9901487574613772
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07062681153132089,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00014875746137721357,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20019060820293652
+        }
+      },
+      "signed_volume_quadrature": 18.111146592886342,
+      "t": 0.1464466094067262,
+      "willmore_quadrature": 49866.105521479985
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864561994354346,
+      "actual_time_index": 9,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84435592629107,
+      "band_gram_max": [
+        6.198117130651326e-09,
+        1.0222499776040673e-08,
+        1.6941434699546676e-08
+      ],
+      "band_operator_curvature_sample_max": 1.9784405910048317,
+      "cap_gram_max": [
+        1.125931518726167,
+        0.658495181543234,
+        0.3385680144776997
+      ],
+      "cap_operator_curvature_sample_max": 26686.30972720736,
+      "central_second_moment_quadrature": 151.51834038239244,
+      "forced_f_squared_mean_M_max": 4.618511377506755e-15,
+      "forced_mean_C_mouth_balance": -0.6459786904927289,
+      "max_cap_radius_sample": 2.0606244211448397,
+      "min_area_density": 0.0008499881928356158,
+      "numerical_only": true,
+      "pole_eta": -0.0298385986442479,
+      "pole_height": 1.990154397053424,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45711067056552057,
+        "max_cap_radius": 2.0606244211448397,
+        "max_pole_curvature": 0.9895564763363028,
+        "min_cap_vertical_speed": -0.20019580449588584,
+        "min_q0_prime": 0.388956965536455,
+        "min_q1_prime": 0.388956965536455,
+        "pole_height_range": [
+          1.990154397053424,
+          1.990154397053424
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07062442114483969,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00015439705342390475,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20019580449588584
+        }
+      },
+      "signed_volume_quadrature": 18.11119433478221,
+      "t": 0.18280335791817726,
+      "willmore_quadrature": 49737.41407110262
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864513684110205,
+      "actual_time_index": 10,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844371823069835,
+      "band_gram_max": [
+        8.858072941819728e-09,
+        1.4619540125112001e-08,
+        2.4259340314358724e-08
+      ],
+      "band_operator_curvature_sample_max": 1.9784341164721293,
+      "cap_gram_max": [
+        1.125928474236607,
+        0.6584896095002883,
+        0.33856861279935535
+      ],
+      "cap_operator_curvature_sample_max": 26518.69893061351,
+      "central_second_moment_quadrature": 151.5186877636049,
+      "forced_f_squared_mean_M_max": 5.2125888725757594e-15,
+      "forced_mean_C_mouth_balance": -0.6459679450361846,
+      "max_cap_radius_sample": 2.0606221962952183,
+      "min_area_density": 0.0008500350792007083,
+      "numerical_only": true,
+      "pole_eta": -0.029834858381862315,
+      "pole_height": 1.990161161166928,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4571067048312144,
+        "max_cap_radius": 2.0606221962952183,
+        "max_pole_curvature": 0.9895527767887131,
+        "min_cap_vertical_speed": -0.20020204370050496,
+        "min_q0_prime": 0.388978420870598,
+        "min_q1_prime": 0.388978420870598,
+        "pole_height_range": [
+          1.990161161166928,
+          1.990161161166928
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07062219629521826,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00016116116692810323,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20020204370050496
+        }
+      },
+      "signed_volume_quadrature": 18.11125464349577,
+      "t": 0.22221488349019886,
+      "willmore_quadrature": 49590.3343978306
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864456319512339,
+      "actual_time_index": 11,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844391671174535,
+      "band_gram_max": [
+        1.212043354570369e-08,
+        2.0041976790223504e-08,
+        3.331850950694104e-08
+      ],
+      "band_operator_curvature_sample_max": 1.978422760595953,
+      "cap_gram_max": [
+        1.125925458406516,
+        0.6584841820210009,
+        0.33856879879237967
+      ],
+      "cap_operator_curvature_sample_max": 26327.84869945782,
+      "central_second_moment_quadrature": 151.51911364971255,
+      "forced_f_squared_mean_M_max": 5.610209057394222e-15,
+      "forced_mean_C_mouth_balance": -0.6459543165232935,
+      "max_cap_radius_sample": 2.0606201567161726,
+      "min_area_density": 0.0008500835855441498,
+      "numerical_only": true,
+      "pole_eta": -0.02983067206410146,
+      "pole_height": 1.9901690548450621,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4571020997541227,
+        "max_cap_radius": 2.0606201567161726,
+        "max_pole_curvature": 0.9895486360572185,
+        "min_cap_vertical_speed": -0.20020924653956648,
+        "min_q0_prime": 0.3890006175122198,
+        "min_q1_prime": 0.3890006175122198,
+        "pole_height_range": [
+          1.9901690548450621,
+          1.9901690548450621
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07062015671617261,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0001690548450621332,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20020924653956648
+        }
+      },
+      "signed_volume_quadrature": 18.111327694394237,
+      "t": 0.2643016315870011,
+      "willmore_quadrature": 49426.16649746953
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864390260006007,
+      "actual_time_index": 12,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844414768264784,
+      "band_gram_max": [
+        1.600036214632894e-08,
+        2.6506738392412143e-08,
+        4.414629306559448e-08
+      ],
+      "band_operator_curvature_sample_max": 1.978406837069922,
+      "cap_gram_max": [
+        1.125922482051902,
+        0.658478973117707,
+        0.3385685680558056
+      ],
+      "cap_operator_curvature_sample_max": 26115.81022444409,
+      "central_second_moment_quadrature": 151.51961200649782,
+      "forced_f_squared_mean_M_max": 9.300547873298117e-15,
+      "forced_mean_C_mouth_balance": -0.6459377226731908,
+      "max_cap_radius_sample": 2.0606182885924857,
+      "min_area_density": 0.0008501330076671515,
+      "numerical_only": true,
+      "pole_eta": -0.02982609416683237,
+      "pole_height": 1.9901780388181762,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570968725602186,
+        "max_cap_radius": 2.0606182885924857,
+        "max_pole_curvature": 0.9895441080295031,
+        "min_cap_vertical_speed": -0.2002172723883095,
+        "min_q0_prime": 0.3890232332180603,
+        "min_q1_prime": 0.3890232332180603,
+        "pole_height_range": [
+          1.9901780388181762,
+          1.9901780388181762
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07061828859248576,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00017803881817624045,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2002172723883095
+        }
+      },
+      "signed_volume_quadrature": 18.111413040571207,
+      "t": 0.3086582838174551,
+      "willmore_quadrature": 49246.98068426321
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864316266989338,
+      "actual_time_index": 13,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844440145133646,
+      "band_gram_max": [
+        2.0499265396267674e-08,
+        3.401952710914224e-08,
+        5.6756711552807815e-08
+      ],
+      "band_operator_curvature_sample_max": 1.9783869625202835,
+      "cap_gram_max": [
+        1.1259195438975915,
+        0.6584740208977625,
+        0.33856794500763265
+      ],
+      "cap_operator_curvature_sample_max": 25885.597262300573,
+      "central_second_moment_quadrature": 151.5201727028077,
+      "forced_f_squared_mean_M_max": 4.738503267599901e-15,
+      "forced_mean_C_mouth_balance": -0.6459182589626964,
+      "max_cap_radius_sample": 2.0606165492532464,
+      "min_area_density": 0.0008501826732712035,
+      "numerical_only": true,
+      "pole_eta": -0.029821199722268845,
+      "pole_height": 1.9901880321314274,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570910654867122,
+        "max_cap_radius": 2.0606165492532464,
+        "max_pole_curvature": 0.9895392669250518,
+        "min_cap_vertical_speed": -0.2002259324709141,
+        "min_q0_prime": 0.3890459603424622,
+        "min_q1_prime": 0.3890459603424622,
+        "pole_height_range": [
+          1.9901880321314274,
+          1.9901880321314274
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07061654925324645,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00018803213142737363,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2002259324709141
+        }
+      },
+      "signed_volume_quadrature": 18.111509655037903,
+      "t": 0.35485766137276886,
+      "willmore_quadrature": 49055.50959444216
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864235454964356,
+      "actual_time_index": 14,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844466681634216,
+      "band_gram_max": [
+        2.5646177403970682e-08,
+        4.25644109182591e-08,
+        7.112647804063954e-08
+      ],
+      "band_operator_curvature_sample_max": 1.9783639702254785,
+      "cap_gram_max": [
+        1.1259166422312599,
+        0.6584693308721212,
+        0.338566977137878
+      ],
+      "cap_operator_curvature_sample_max": 25640.992109523326,
+      "central_second_moment_quadrature": 151.5207825848608,
+      "forced_f_squared_mean_M_max": 6.044297365672366e-15,
+      "forced_mean_C_mouth_balance": -0.6458962174164751,
+      "max_cap_radius_sample": 2.060614874922558,
+      "min_area_density": 0.0008502319522530693,
+      "numerical_only": true,
+      "pole_eta": -0.029816080758804587,
+      "pole_height": 1.9901989179445534,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570847445207532,
+        "max_cap_radius": 2.060614874922558,
+        "max_pole_curvature": 0.989534203773111,
+        "min_cap_vertical_speed": -0.20023500804689126,
+        "min_q0_prime": 0.389068510548375,
+        "min_q1_prime": 0.389068510548375,
+        "pole_height_range": [
+          1.9901989179445534,
+          1.9901989179445534
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07061487492255814,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00019891794455340062,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20023500804689126
+        }
+      },
+      "signed_volume_quadrature": 18.111616020027054,
+      "t": 0.40245483899193585,
+      "willmore_quadrature": 48854.982940285314
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.8641492201757,
+      "actual_time_index": 15,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84449323830775,
+      "band_gram_max": [
+        3.139325421841477e-08,
+        5.217210161703695e-08,
+        8.72858918476993e-08
+      ],
+      "band_operator_curvature_sample_max": 1.978338815003898,
+      "cap_gram_max": [
+        1.1259137886660238,
+        0.6584648832324763,
+        0.3385657277282217
+      ],
+      "cap_operator_curvature_sample_max": 25386.29672896504,
+      "central_second_moment_quadrature": 151.52142677802004,
+      "forced_f_squared_mean_M_max": 9.869618388845154e-16,
+      "forced_mean_C_mouth_balance": -0.6458720886547806,
+      "max_cap_radius_sample": 2.060613190467644,
+      "min_area_density": 0.0008502802649540583,
+      "numerical_only": true,
+      "pole_eta": -0.02981084127793771,
+      "pole_height": 1.9902105515119988,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45707799651473074,
+        "max_cap_radius": 2.060613190467644,
+        "max_pole_curvature": 0.9895290214437852,
+        "min_cap_vertical_speed": -0.20024427102100578,
+        "min_q0_prime": 0.38909061858223515,
+        "min_q1_prime": 0.38909061858223515,
+        "pole_height_range": [
+          1.9902105515119988,
+          1.9902105515119988
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07061319046764392,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00021055151199877997,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20024427102100578
+        }
+      },
+      "signed_volume_quadrature": 18.11173024941635,
+      "t": 0.4509914298352196,
+      "willmore_quadrature": 48648.9282005617
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.864059155335286,
+      "actual_time_index": 16,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84451878519752,
+      "band_gram_max": [
+        3.770597167829237e-08,
+        6.274387654759081e-08,
+        1.0510178238831713e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9783124820477083,
+      "cap_gram_max": [
+        1.1259110212713352,
+        0.6584606430044004,
+        0.3385642681032197
+      ],
+      "cap_operator_curvature_sample_max": 25126.060300082416,
+      "central_second_moment_quadrature": 151.5220900359316,
+      "forced_f_squared_mean_M_max": 6.434859204014761e-15,
+      "forced_mean_C_mouth_balance": -0.6458465446226882,
+      "max_cap_radius_sample": 2.060611419900302,
+      "min_area_density": 0.0008503270887386522,
+      "numerical_only": true,
+      "pole_eta": -0.029805591250263483,
+      "pole_height": 1.9902227691701788,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45707092499456287,
+        "max_cap_radius": 2.060611419900302,
+        "max_pole_curvature": 0.9895238287091067,
+        "min_cap_vertical_speed": -0.20025350416851526,
+        "min_q0_prime": 0.3891120452843603,
+        "min_q1_prime": 0.3891120452843603,
+        "pole_height_range": [
+          1.9902227691701788,
+          1.9902227691701788
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07061141990030184,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00022276917017882703,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20025350416851526
+        }
+      },
+      "signed_volume_quadrature": 18.111850227603956,
+      "t": 0.49999999999999994,
+      "willmore_quadrature": 48440.96226231919
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863966959154939,
+      "actual_time_index": 17,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844542509885926,
+      "band_gram_max": [
+        4.453786006664018e-08,
+        7.419519758758891e-08,
+        1.2441572172505744e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9782859094037004,
+      "cap_gram_max": [
+        1.1259084139668802,
+        0.6584565714842874,
+        0.3385626704489404
+      ],
+      "cap_operator_curvature_sample_max": 24864.813926442468,
+      "central_second_moment_quadrature": 151.5227579616225,
+      "forced_f_squared_mean_M_max": 7.085403470892305e-15,
+      "forced_mean_C_mouth_balance": -0.6458204015248723,
+      "max_cap_radius_sample": 2.060609496370368,
+      "min_area_density": 0.0008503719632057912,
+      "numerical_only": true,
+      "pole_eta": -0.02980044019157139,
+      "pole_height": 1.990235397150465,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45706364507883374,
+        "max_cap_radius": 2.060609496370368,
+        "max_pole_curvature": 0.9895187338890673,
+        "min_cap_vertical_speed": -0.2002625183435926,
+        "min_q0_prime": 0.38913257997365447,
+        "min_q1_prime": 0.38913257997365447,
+        "pole_height_range": [
+          1.990235397150465,
+          1.990235397150465
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07060949637036784,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00023539715046494436,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2002625183435926
+        }
+      },
+      "signed_volume_quadrature": 18.111973747844786,
+      "t": 0.5490085701647803,
+      "willmore_quadrature": 48234.596745044684
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863874348569964,
+      "actual_time_index": 18,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84456389001339,
+      "band_gram_max": [
+        5.182879969645171e-08,
+        8.642301415908801e-08,
+        1.450502724598124e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9782599298466348,
+      "cap_gram_max": [
+        1.125906079360055,
+        0.6584526371340576,
+        0.33856100200495876
+      ],
+      "cap_operator_curvature_sample_max": 24606.838970260156,
+      "central_second_moment_quadrature": 151.5234179544634,
+      "forced_f_squared_mean_M_max": 4.513812571445089e-15,
+      "forced_mean_C_mouth_balance": -0.6457945649272723,
+      "max_cap_radius_sample": 2.0606073705356014,
+      "min_area_density": 0.0008504144941930494,
+      "numerical_only": true,
+      "pole_eta": -0.02979549089769797,
+      "pole_height": 1.9902482591957191,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570562779807027,
+        "max_cap_radius": 2.0606073705356014,
+        "max_pole_curvature": 0.9895138386549769,
+        "min_cap_vertical_speed": -0.20027116458421296,
+        "min_q0_prime": 0.3891520422799446,
+        "min_q1_prime": 0.3891520422799446,
+        "pole_height_range": [
+          1.9902482591957191,
+          1.9902482591957191
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.0706073705356014,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.000248259195719136,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20027116458421296
+        }
+      },
+      "signed_volume_quadrature": 18.112098634994968,
+      "t": 0.5975451610080641,
+      "willmore_quadrature": 48033.074662057785
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863782980028483,
+      "actual_time_index": 19,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844582720999824,
+      "band_gram_max": [
+        5.950374326602059e-08,
+        9.929882604553022e-08,
+        1.6678444048068286e-07
+      ],
+      "band_operator_curvature_sample_max": 1.97823523395421,
+      "cap_gram_max": [
+        1.1259041631225544,
+        0.6584488241888818,
+        0.3385593211254231
+      ],
+      "cap_operator_curvature_sample_max": 24355.98842843696,
+      "central_second_moment_quadrature": 151.52405978583957,
+      "forced_f_squared_mean_M_max": 2.637468799890511e-15,
+      "forced_mean_C_mouth_balance": -0.6457699613902947,
+      "max_cap_radius_sample": 2.060605016474707,
+      "min_area_density": 0.0008504543565619267,
+      "numerical_only": true,
+      "pole_eta": -0.029790833875094996,
+      "pole_height": 1.9902611822538685,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45704894556708625,
+        "max_cap_radius": 2.060605016474707,
+        "max_pole_curvature": 0.9895092325212133,
+        "min_cap_vertical_speed": -0.2002793398577975,
+        "min_q0_prime": 0.38917028341856374,
+        "min_q1_prime": 0.38917028341856374,
+        "pole_height_range": [
+          1.9902611822538685,
+          1.9902611822538685
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07060501647470718,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00026118225386850824,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2002793398577975
+        }
+      },
+      "signed_volume_quadrature": 18.112222841390192,
+      "t": 0.645142338627231,
+      "willmore_quadrature": 47839.24950803086
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863694384365626,
+      "actual_time_index": 20,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84459909661233,
+      "band_gram_max": [
+        6.747156477970861e-08,
+        1.1266711991653747e-07,
+        1.8935160572830512e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9782123529487754,
+      "cap_gram_max": [
+        1.125902829460217,
+        0.6584451376190642,
+        0.33855767531518244
+      ],
+      "cap_operator_curvature_sample_max": 24115.572360472463,
+      "central_second_moment_quadrature": 151.52467576722486,
+      "forced_f_squared_mean_M_max": 7.217159271778896e-15,
+      "forced_mean_C_mouth_balance": -0.6457474630383158,
+      "max_cap_radius_sample": 2.0606024346791725,
+      "min_area_density": 0.0008504912955955551,
+      "numerical_only": true,
+      "pole_eta": -0.029786542912016073,
+      "pole_height": 1.9902739999032215,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570417654030706,
+        "max_cap_radius": 2.0606024346791725,
+        "max_pole_curvature": 0.9895049884653336,
+        "min_cap_vertical_speed": -0.2002869861672976,
+        "min_q0_prime": 0.3891871868299782,
+        "min_q1_prime": 0.3891871868299782,
+        "pole_height_range": [
+          1.9902739999032215,
+          1.9902739999032215
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07060243467917249,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00027399990322152235,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2002869861672976
+        }
+      },
+      "signed_volume_quadrature": 18.112344509559765,
+      "t": 0.6913417161825448,
+      "willmore_quadrature": 47655.51127633799
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863609917888478,
+      "actual_time_index": 21,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84461334725911,
+      "band_gram_max": [
+        7.562442450037565e-08,
+        1.2634459163109956e-07,
+        2.1243865022668729e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781916577029035,
+      "cap_gram_max": [
+        1.1259022389333717,
+        0.6584416037131541,
+        0.33855610100393696
+      ],
+      "cap_operator_curvature_sample_max": 23888.30973430026,
+      "central_second_moment_quadrature": 151.52526053729196,
+      "forced_f_squared_mean_M_max": 8.019064940936688e-16,
+      "forced_mean_C_mouth_balance": -0.6457278128131769,
+      "max_cap_radius_sample": 2.060599652062332,
+      "min_area_density": 0.0008505251267357077,
+      "numerical_only": true,
+      "pole_eta": -0.029782672106397973,
+      "pole_height": 1.990286553568933,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45703484662233407,
+        "max_cap_radius": 2.060599652062332,
+        "max_pole_curvature": 0.9895011599890629,
+        "min_cap_vertical_speed": -0.20029408370985022,
+        "min_q0_prime": 0.38920266805948167,
+        "min_q1_prime": 0.38920266805948167,
+        "pole_height_range": [
+          1.990286553568933,
+          1.990286553568933
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07059965206233199,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0002865535689329235,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20029408370985022
+        }
+      },
+      "signed_volume_quadrature": 18.112462000838903,
+      "t": 0.7356983684129988,
+      "willmore_quadrature": 47483.75823605187
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863530730595207,
+      "actual_time_index": 22,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84462594733277,
+      "band_gram_max": [
+        8.383791083588221e-08,
+        1.4012065479440724e-07,
+        2.3568723417355386e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781733693056163,
+      "cap_gram_max": [
+        1.1259025215492589,
+        0.6584382663087812,
+        0.3385546246023666
+      ],
+      "cap_operator_curvature_sample_max": 23676.341138479023,
+      "central_second_moment_quadrature": 151.52581055012917,
+      "forced_f_squared_mean_M_max": 6.940707368132923e-15,
+      "forced_mean_C_mouth_balance": -0.6457115586010975,
+      "max_cap_radius_sample": 2.060596719297693,
+      "min_area_density": 0.0008505557333588631,
+      "numerical_only": true,
+      "pole_eta": -0.02977925451675696,
+      "pole_height": 1.9902986919551344,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570282868498564,
+        "max_cap_radius": 2.060596719297693,
+        "max_pole_curvature": 0.989497779784554,
+        "min_cap_vertical_speed": -0.20030063959963235,
+        "min_q0_prime": 0.38921667373955393,
+        "min_q1_prime": 0.38921667373955393,
+        "pole_height_range": [
+          1.9902986919551344,
+          1.9902986919551344
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07059671929769284,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0002986919551344336,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20030063959963235
+        }
+      },
+      "signed_volume_quadrature": 18.112573893882068,
+      "t": 0.777785116509801,
+      "willmore_quadrature": 47325.408995952144
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863457751085825,
+      "actual_time_index": 23,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.8446374075092,
+      "band_gram_max": [
+        9.197224071222365e-08,
+        1.53759605417249e-07,
+        2.5869766240305125e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781575766407538,
+      "cap_gram_max": [
+        1.125903749311636,
+        0.6584351794708985,
+        0.3385532642847232
+      ],
+      "cap_operator_curvature_sample_max": 23481.29030299816,
+      "central_second_moment_quadrature": 151.52632338614703,
+      "forced_f_squared_mean_M_max": 6.744250057882381e-15,
+      "forced_mean_C_mouth_balance": -0.6456990038788799,
+      "max_cap_radius_sample": 2.0605937060927992,
+      "min_area_density": 0.0008505830623496193,
+      "numerical_only": true,
+      "pole_eta": -0.029776302447829014,
+      "pole_height": 1.9903102693884285,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570221702773745,
+        "max_cap_radius": 2.0605937060927992,
+        "max_pole_curvature": 0.989494860017429,
+        "min_cap_vertical_speed": -0.2003066742335374,
+        "min_q0_prime": 0.38922917956427927,
+        "min_q1_prime": 0.38922917956427927,
+        "pole_height_range": [
+          1.9903102693884285,
+          1.9903102693884285
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07059370609279925,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0003102693884284857,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2003066742335374
+        }
+      },
+      "signed_volume_quadrature": 18.112678960864375,
+      "t": 0.8171966420818226,
+      "willmore_quadrature": 47181.44651771138
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863391686725936,
+      "actual_time_index": 24,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84464816990037,
+      "band_gram_max": [
+        9.988407589922588e-08,
+        1.6700473213846557e-07,
+        2.8103595606232545e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781442572811774,
+      "cap_gram_max": [
+        1.125905913026339,
+        0.6584323980737656,
+        0.3385520319971268
+      ],
+      "cap_operator_curvature_sample_max": 23304.357884738318,
+      "central_second_moment_quadrature": 151.52679702534672,
+      "forced_f_squared_mean_M_max": 5.9325402131346326e-15,
+      "forced_mean_C_mouth_balance": -0.645690181036531,
+      "max_cap_radius_sample": 2.0605906951825768,
+      "min_area_density": 0.0008506071173661208,
+      "numerical_only": true,
+      "pole_eta": -0.029773809238336512,
+      "pole_height": 1.9903211439075867,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570165668710874,
+        "max_cap_radius": 2.0605906951825768,
+        "max_pole_curvature": 0.9894923940953698,
+        "min_cap_vertical_speed": -0.20031220761332724,
+        "min_q0_prime": 0.3892401872076118,
+        "min_q1_prime": 0.3892401872076118,
+        "pole_height_range": [
+          1.9903211439075867,
+          1.9903211439075867
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07059069518257677,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0003211439075867517,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20031220761332724
+        }
+      },
+      "signed_volume_quadrature": 18.112776131333536,
+      "t": 0.8535533905932737,
+      "willmore_quadrature": 47052.48420310147
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863333036965385,
+      "actual_time_index": 25,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844658523008334,
+      "band_gram_max": [
+        1.0740437206280262e-07,
+        1.795844218986868e-07,
+        3.0224411484702784e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781332993146896,
+      "cap_gram_max": [
+        1.1259089079414362,
+        0.6584299681652009,
+        0.3385509353235482
+      ],
+      "cap_operator_curvature_sample_max": 23146.428908363738,
+      "central_second_moment_quadrature": 151.52722921710833,
+      "forced_f_squared_mean_M_max": 9.759340394242497e-15,
+      "forced_mean_C_mouth_balance": -0.6456848512643343,
+      "max_cap_radius_sample": 2.060587775869845,
+      "min_area_density": 0.0008506279498844471,
+      "numerical_only": true,
+      "pole_eta": -0.02977175229744934,
+      "pole_height": 1.9903311759245346,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45701153258883287,
+        "max_cap_radius": 2.060587775869845,
+        "max_pole_curvature": 0.9894903596715748,
+        "min_cap_vertical_speed": -0.20031724782615612,
+        "min_q0_prime": 0.3892497202252735,
+        "min_q1_prime": 0.3892497202252735,
+        "pole_height_range": [
+          1.9903311759245346,
+          1.9903311759245346
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07058777586984522,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0003311759245345769,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20031724782615612
+        }
+      },
+      "signed_volume_quadrature": 18.112864453990753,
+      "t": 0.8865052266813684,
+      "willmore_quadrature": 46938.84379807858
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863282117298092,
+      "actual_time_index": 26,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84466854975986,
+      "band_gram_max": [
+        1.1436016333910004e-07,
+        1.91220323114802e-07,
+        3.218538546789773e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781245230981526,
+      "cap_gram_max": [
+        1.12591253175307,
+        0.6584279190808956,
+        0.33854997900896144
+      ],
+      "cap_operator_curvature_sample_max": 23008.17582369901,
+      "central_second_moment_quadrature": 151.52761705377574,
+      "forced_f_squared_mean_M_max": 5.842818254881208e-16,
+      "forced_mean_C_mouth_balance": -0.6456825320783075,
+      "max_cap_radius_sample": 2.0605850378609847,
+      "min_area_density": 0.0008506456483266449,
+      "numerical_only": true,
+      "pole_eta": -0.029770097049961124,
+      "pole_height": 1.9903402281287346,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570071104098544,
+        "max_cap_radius": 2.0605850378609847,
+        "max_pole_curvature": 0.9894887225468346,
+        "min_cap_vertical_speed": -0.200321783449811,
+        "min_q0_prime": 0.38925781907970614,
+        "min_q1_prime": 0.38925781907970614,
+        "pole_height_range": [
+          1.9903402281287346,
+          1.9903402281287346
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07058503786098469,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00034022812873457653,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.200321783449811
+        }
+      },
+      "signed_volume_quadrature": 18.11294306529744,
+      "t": 0.9157348061512727,
+      "willmore_quadrature": 46840.63546387981
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863239091089697,
+      "actual_time_index": 27,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84467811603856,
+      "band_gram_max": [
+        1.2058700327166605e-07,
+        2.0163719009537485e-07,
+        3.394029619574468e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781177030128356,
+      "cap_gram_max": [
+        1.1259164967333377,
+        0.6584262589810204,
+        0.33854916606916163
+      ],
+      "cap_operator_curvature_sample_max": 22890.142396851355,
+      "central_second_moment_quadrature": 151.52795681193544,
+      "forced_f_squared_mean_M_max": 1.0141070466422407e-15,
+      "forced_mean_C_mouth_balance": -0.6456825505022941,
+      "max_cap_radius_sample": 2.060582565964579,
+      "min_area_density": 0.000850660325786746,
+      "numerical_only": true,
+      "pole_eta": -0.029768801404948926,
+      "pole_height": 1.9903481670384808,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.45700333193847553,
+        "max_cap_radius": 2.060582565964579,
+        "max_pole_curvature": 0.9894874410892379,
+        "min_cap_vertical_speed": -0.2003257809483641,
+        "min_q0_prime": 0.38926453552343887,
+        "min_q1_prime": 0.38926453552343887,
+        "pole_height_range": [
+          1.9903481670384808,
+          1.9903481670384808
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.0705825659645789,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00034816703848083996,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2003257809483641
+        }
+      },
+      "signed_volume_quadrature": 18.113011171062485,
+      "t": 0.9409606321741775,
+      "willmore_quadrature": 46757.83194909329
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.86320400631407,
+      "actual_time_index": 28,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844686900156766,
+      "band_gram_max": [
+        1.2592898768204464e-07,
+        2.105740511258723e-07,
+        3.544538833555322e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781125897685157,
+      "cap_gram_max": [
+        1.1259204555093154,
+        0.6584249748146529,
+        0.33854849852641644
+      ],
+      "cap_operator_curvature_sample_max": 22792.79902488515,
+      "central_second_moment_quadrature": 151.52824407373484,
+      "forced_f_squared_mean_M_max": 5.909012391547741e-15,
+      "forced_mean_C_mouth_balance": -0.6456841169426399,
+      "max_cap_radius_sample": 2.0605804359858957,
+      "min_area_density": 0.0008506721070403124,
+      "numerical_only": true,
+      "pole_eta": -0.0297678203605997,
+      "pole_height": 1.9903548662637844,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4570002193322966,
+        "max_cap_radius": 2.0605804359858957,
+        "max_pole_curvature": 0.9894864707884732,
+        "min_cap_vertical_speed": -0.2003291872650293,
+        "min_q0_prime": 0.3892699266545798,
+        "min_q1_prime": 0.3892699266545798,
+        "pole_height_range": [
+          1.9903548662637844,
+          1.9903548662637844
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.0705804359858957,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00035486626378444797,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.2003291872650293
+        }
+      },
+      "signed_volume_quadrature": 18.113068043687278,
+      "t": 0.9619397662556434,
+      "willmore_quadrature": 46690.331087251696
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863176834112619,
+      "actual_time_index": 29,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84469445669413,
+      "band_gram_max": [
+        1.3024577061315767e-07,
+        2.1779598694642488e-07,
+        3.6661330038434414e-07
+      ],
+      "band_operator_curvature_sample_max": 1.978108933571213,
+      "cap_gram_max": [
+        1.1259240377185318,
+        0.6584240367885159,
+        0.3385479778366355
+      ],
+      "cap_operator_curvature_sample_max": 22716.566728286085,
+      "central_second_moment_quadrature": 151.5284740892989,
+      "forced_f_squared_mean_M_max": 2.6727605322708477e-15,
+      "forced_mean_C_mouth_balance": -0.6456864122403774,
+      "max_cap_radius_sample": 2.0605787119042747,
+      "min_area_density": 0.0008506811156334275,
+      "numerical_only": true,
+      "pole_eta": -0.029767110394541253,
+      "pole_height": 1.9903602111939447,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4569977873204342,
+        "max_cap_radius": 2.0605787119042747,
+        "max_pole_curvature": 0.9894857685979501,
+        "min_cap_vertical_speed": -0.20033193692328952,
+        "min_q0_prime": 0.3892740490086515,
+        "min_q1_prime": 0.3892740490086515,
+        "pole_height_range": [
+          1.9903602111939447,
+          1.9903602111939447
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07057871190427467,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.0003602111939446928,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20033193692328952
+        }
+      },
+      "signed_volume_quadrature": 18.113113034164474,
+      "t": 0.9784701678661044,
+      "willmore_quadrature": 46638.00360862367
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.863157506041453,
+      "actual_time_index": 30,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.84470030230382,
+      "band_gram_max": [
+        1.3341947635581164e-07,
+        2.231056691522193e-07,
+        3.755511739367279e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781065076507267,
+      "cap_gram_max": [
+        1.1259268927461692,
+        0.6584234064049268,
+        0.3385476050985864
+      ],
+      "cap_operator_curvature_sample_max": 22661.813715568856,
+      "central_second_moment_quadrature": 151.52864229914297,
+      "forced_f_squared_mean_M_max": 3.7962140130449056e-15,
+      "forced_mean_C_mouth_balance": -0.6456886785769009,
+      "max_cap_radius_sample": 2.0605774442075506,
+      "min_area_density": 0.0008506874618843095,
+      "numerical_only": true,
+      "pole_eta": -0.0297666333537434,
+      "pole_height": 1.9903641045196123,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4569960451097882,
+        "max_cap_radius": 2.0605774442075506,
+        "max_pole_curvature": 0.9894852967819661,
+        "min_cap_vertical_speed": -0.20033396216500876,
+        "min_q0_prime": 0.3892769530680382,
+        "min_q1_prime": 0.3892769530680382,
+        "pole_height_range": [
+          1.9903641045196123,
+          1.9903641045196123
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07057744420755063,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00036410451961232937,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20033396216500876
+        }
+      },
+      "signed_volume_quadrature": 18.11314559489224,
+      "t": 0.9903926402016152,
+      "willmore_quadrature": 46600.726018478905
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.8631459469574745,
+      "actual_time_index": 31,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844704007487906,
+      "band_gram_max": [
+        1.3536087783982964e-07,
+        2.2635371829444242e-07,
+        3.8101784838318054e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781051305937445,
+      "cap_gram_max": [
+        1.125928732483211,
+        0.6584230462823707,
+        0.33854738111785465
+      ],
+      "cap_operator_curvature_sample_max": 22628.833740121343,
+      "central_second_moment_quadrature": 151.5287449093902,
+      "forced_f_squared_mean_M_max": 6.2854575369380015e-15,
+      "forced_mean_C_mouth_balance": -0.6456903041343436,
+      "max_cap_radius_sample": 2.060576669112818,
+      "min_area_density": 0.000850691232593494,
+      "numerical_only": true,
+      "pole_eta": -0.02976635963583586,
+      "pole_height": 1.9903664717989777,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4569949980187315,
+        "max_cap_radius": 2.060576669112818,
+        "max_pole_curvature": 0.9894850260620667,
+        "min_cap_vertical_speed": -0.20033520411851158,
+        "min_q0_prime": 0.38927867855328335,
+        "min_q1_prime": 0.38927867855328335,
+        "pole_height_range": [
+          1.9903664717989777,
+          1.9903664717989777
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07057666911281779,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00036647179897775217,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20033520411851158
+        }
+      },
+      "signed_volume_quadrature": 18.113165307375258,
+      "t": 0.9975923633360984,
+      "willmore_quadrature": 46578.40057782309
+    },
+    {
+      "actual_complete_grid": {
+        "all_requested_world_fields_evaluated": true,
+        "band_nodes": 15360,
+        "cap_nodes": 36864,
+        "full_circle_nodes": 384
+      },
+      "actual_mouth_bending_energy_quadrature": 6.8631421007871,
+      "actual_time_index": 32,
+      "all_measured_quantities_defined": true,
+      "area_quadrature": 50.844705277478994,
+      "band_gram_max": [
+        1.360143186968088e-07,
+        2.274469585553507e-07,
+        3.8285770043167133e-07
+      ],
+      "band_operator_curvature_sample_max": 1.9781046851022936,
+      "cap_gram_max": [
+        1.1259293677078248,
+        0.6584229295013534,
+        0.33854730640028874
+      ],
+      "cap_operator_curvature_sample_max": 22617.818203283507,
+      "central_second_moment_quadrature": 151.52877940612842,
+      "forced_f_squared_mean_M_max": 5.81843027843821e-15,
+      "forced_mean_C_mouth_balance": -0.6456908918342745,
+      "max_cap_radius_sample": 2.060576408338088,
+      "min_area_density": 0.0008506924831539446,
+      "numerical_only": true,
+      "pole_eta": -0.029766270528756224,
+      "pole_height": 1.9903672662190055,
+      "sample_issues": {
+        "band_invalid_curvature_nodes": 0,
+        "cap_invalid_curvature_nodes": 0,
+        "invalid_band_position_nodes": 0,
+        "invalid_cap_position_nodes": 0,
+        "mouth_invalid_normal_nodes": 0,
+        "nonfinite_gram_components": 0,
+        "nonfinite_integrals": 0
+      },
+      "sampled_constraint_values": {
+        "kappa": 0.9604699216237604,
+        "max_abs_theta_prime": 0.4569946487205743,
+        "max_cap_radius": 2.060576408338088,
+        "max_pole_curvature": 0.9894849379309845,
+        "min_cap_vertical_speed": -0.20033562281769368,
+        "min_q0_prime": 0.3892792508126067,
+        "min_q1_prime": 0.3892792508126067,
+        "pole_height_range": [
+          1.9903672662190055,
+          1.9903672662190055
+        ]
+      },
+      "sampled_constraints": {
+        "all_pass": false,
+        "finite": true,
+        "violations": {
+          "absolute_frame_slope": 0.0,
+          "cap_radius": 0.07057640833808798,
+          "lower_clock": 0.0,
+          "maximum_kappa": 0.0,
+          "maximum_pole_height": 0.00036726621900551315,
+          "minimum_kappa": 0.0,
+          "minimum_pole_height": 0.0,
+          "pole_curvature": 0.0,
+          "upper_clock": 0.0,
+          "vertical_speed": 0.20033562281769368
+        }
+      },
+      "signed_volume_quadrature": 18.113171908203338,
+      "t": 1.0,
+      "willmore_quadrature": 46570.96573198405
+    }
+  ],
+  "complete_original_time_slices": 33,
+  "componentwise_max_over_full_grid": [
+    1.1259499468075878,
+    0.6585287104054608,
+    0.33856879879237967,
+    1.360143186968088e-07,
+    2.274469585553507e-07,
+    3.8285770043167133e-07
+  ],
+  "curvature_bounds_are_samples": true,
+  "forced_mean_C_balance_max": 0.6460008211930179,
+  "forced_mean_M_max": 9.759340394242497e-15,
+  "full_time_nodes_evaluated": 33,
+  "level": {
+    "name": "A1",
+    "nt": 33,
+    "nu": 96,
+    "nv": 384,
+    "nw": 40
+  },
+  "original_time_checkpoint_directory": "F3-A1.times",
+  "sampled_constraints_all_pass": false,
+  "stage": "F3",
+  "time_series_identity_sha256": "810141081ae933092f4f4606baf8f28cb7ecb8fd35b61f02bbea96eb60d8c64c",
+  "undefined_numerical_values_are_null": true
+}

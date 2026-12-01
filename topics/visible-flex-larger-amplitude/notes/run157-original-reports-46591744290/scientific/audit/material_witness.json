@@ -1,0 +1,41 @@
+{
+  "actual_material_world_requires_accepted_clock": true,
+  "actual_q0_at_axes": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      3.1415926535897936,
+      3.1415926535897936
+    ],
+    [
+      1.5707963267948963,
+      1.5707963267948963
+    ],
+    [
+      4.712388980384689,
+      4.712388980384689
+    ]
+  ],
+  "argument": "Triangle inequality: every ambient Euclidean alignment moves at least one endpoint by half the chord-length change.",
+  "defined_on_axis_samples": true,
+  "final_actual_chord": 1.875627834050234,
+  "half_chord_difference": 0.8455282141835596,
+  "initial_actual_chord": 3.566684262417353,
+  "labels": {
+    "final_material_shift": 1.5707963267948966,
+    "first_pair": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.141592653589793
+      ]
+    ]
+  },
+  "max_axis_clock_roundoff": 8.881784197001252e-16,
+  "roundoff_enclosure": false
+}
