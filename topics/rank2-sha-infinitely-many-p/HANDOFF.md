@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，14:38:34重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。14:26:46全账户已知至少60未完jobs（run计数变动、两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，14:51:36重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。14:26:46全账户已知至少60未完jobs（run计数变动、两run首30 jobs页未尽），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -48,8 +48,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-split-cubic-full-hall-lower-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-full-steinberg-plus-coefficient-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[split-cubic-full-hall-lower-bound](results/R1082-a-lower-bound-for-the-full-hall-factor-on-the-split-cubic-reference-ray.md)：旧split cubic ray真q≥(p^a+1)²/4、h≥p^a/4+1/2−3/(4p^a)，第一层更q≥1+2p+2p²；裸Hall triangle不闭小height，换ray或求真抵消。 正文b86360c2f718b71416cd1edb66ca5578a4a552c9；执行端不可用期间依根8/17以Contents小文本发表。
+[original-supersingular-full-steinberg-plus-coefficient](results/R1082-the-supersingular-steinberg-symbol-of-the-full-wild-circle-and-the-original-plus-second-coefficient.md)：SS p≡3mod8原F=θψ^p全St/137p³转移精确读−[T²]L⁺_p，真实usual+PR给非零即whole原Sha有限；同F两中央参考unit仍不能替代指定二阶。 正文9d1ea48c46c24dbd6f0ea0a8fd5e9543b7dc4ce8；执行端不可用期间依根8/17以Contents小文本发表。
