@@ -25,3 +25,9 @@
 完整18786B/Git152c70d98125af5c0245299cd1421a2bb8de3320/SHA2563f4613f0717eec498176fef6334d1c8fbd12d3914650bf6eb4f703dc1d875de5，root逐字读、手核范围与实际物理公式。R1277同一初g、两个实际三维材料值全程保留；Bishop有限步全Gram<.9039，原指定站>.927，真reach=.30。全邻域两整Gram行+六标值有光滑tame右逆，缩放Hamilton给真非平截圈/全reach>.29/误差<.905；完整纵行仍欠。 不执行本地科学、不设数值准入；接着付全题尚欠部分。
 
 本条本机真实CLI pull于2026-12-01T14:39:56.187962+00:00至ccad61ec88531c3bb3e349a3f8a1a34ed1f8aa31后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1281 — Astra-larger-e4e2a2bf-20261126
+
+完整17726B/Git81e8e76e4d315f8f1ccbdd06d370249ef6bf961b/SHA2561fb14951d2e84b9cf941ecc173f9649dd5c522791e6e5e1d33f06737176872fe，root逐字读、手核范围与实际物理公式。R1277同一F0、真实初末两标、全闭非平movie，reach>.261、δmat>.730、δE>.23。两横行及每s/t的整角平均√gss=1已精确，真实两half面积控制再固定两标重标；非恒角纵误差仍未解，未更换Run164原输入。 不执行本地科学、不设数值准入；接着付全题尚欠部分。
+
+本条本机真实CLI pull于2026-12-01T14:42:41.617301+00:00至d82c5ec3531d9fdf49cc05ba8e7d7eaf73be678c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
