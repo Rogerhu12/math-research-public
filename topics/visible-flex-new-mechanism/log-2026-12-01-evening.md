@@ -448,3 +448,12 @@ finite_angle_ultra完整独核8件653bc231和原native_charts/H88 projective tra
 根全文核a4b6fe及job142860473227，run46708301899/headd678f63af9cd755ca57549b9639b840d2460e101，官15520710640/299444B/SHAb9a5a616d5052d3bc030b1092f26f1317b88f09b59bf3d6d787f776010146d08，新closing264456439714；旧H94 1662932036411/H90 727836944678/H88 474343872812均分列。
 
 父1真4/父4真1，独网31×73/.639双腿各16load：η1.13548105/6.35200258，wholeκ1.85167114/2.64636114、双序球−.57325665/−.61177842，严材两分数见note。原旧label/load的curvature最大1.77969947/2.64948718及球−.56628009/−.61120525另列；actual ARCHIVED_ORIGINAL_PEAKS_AND_ACTUAL_H94_REREAD保存旧11011.88325等与新正确实值，不拿新grid峰代旧伙伴修好。第二支原首像证保，仍不达g/reach。
+
+
+## 2026-12-01 — h0真4后两端全开及三个真实内时带
+
+<!-- reviewed-publication-key: r938-both-free-physical-endpoints-and-three-time-bands-on-the-actual-four-update-compact-reference -->
+
+finite_angle_ultra全文核dd5189ac/7f4cb480及cfg6dc550/WF8a71f514、原AreaCharts/TimeBands/Observed/two_endpoints接口。w先由原7步/25maps的geo=1真六迹copy，再安装官15517467768四步q/26maps，后来不写w；冻结原g不换。slots=[last,0,三个真pulse]，初末各有真实独立XYZ且初端专步，内部pulse端值/两导零保持原拼接C²。
+
+new_site_limit16是最多16支撑，每支10 scalar×XYZ，非仅16自由度。5块按各真time权将全Gram/κ/两序球合一次LP；trial任端移动，在安装接受前必按candidate前9实节点包全初D及两手性material和整像，不能借原固定双端证。两端实际K乘积由当前Y与同一旧w分别计算，旧观测不重跑，只给新pulse times与真实trial付新费。全域2网/连续曲率仍明确区分，当前初端违反通过真实释放解决，无新诊断门。
