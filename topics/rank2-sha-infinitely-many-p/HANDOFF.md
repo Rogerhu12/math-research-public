@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，15:52:17重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。15:53:19全账户已知至少20未完jobs（两run首30页未尽，scan有race），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，16:08:58重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:06:35全账户补全两大run的93/48个jobs页后已知83未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -44,9 +44,11 @@ ordinary p split KI、χ137=−：原二阶unit·WγW′仍待Wγ。换研究p�
 
 保指定x的全部旧惰标，可添split K、inert I且p∥q−1的regular轴，H¹(q,V)=0、真Hecke U_q单位；旧compulsory整除仍成立。全affine首类是deg≤r≤w多项式，Chevalley–Warning选任意维constant非零flat。其真MW M≅O[U]、whole辅助Sha(A_C/L)[p∞]=0，所有graph相对norm满到本原点并可嵌套。此为regular扩张，尚未接同deep inert非满norm或排原divisible。
 
+同一deep inert U=C L_j、每mixed D中固定负点Z地方均norm而全局非norm；δ_DZ∈whole usual Sha(A_C/D)[p]。原J/p^j在t全p支数组单射，唯一constant socle正而Z负；若δ_DZ=p^(j+1)η，构造真实Sel_{p^(j+1)} norm preimage，经s−1与Sha(A_C/K)=0成真Y，再整多项式(p−N)/(s−1)消p，回同数组矛盾。因此δ_DZ不p^(j+1)可除，CT真有限阶检测；这是辅助A_C，未证明原ξ非可除。
+
 ## E219：较小原扭曲地方
 
-E219:y²=x³−219²x exact rank2、Sha[2∞]=0。K−23类数3、2/3/73split；E73负迹及cubic λ父非挠、whole usual参考和sameq first moment unit已付。原3-twist真正两descending支V++V−=−2W而目标4εχ(q)(V+−V−)，原差未知。split q完整q−1非水平数组、octical Katz第四矩/ε√69及sameq两λ之一unit均付，Γ槽仍欠。真det1 kernel完整三signed maps可用109-Kummer调成unit。更强地，完整原Γ数组在**指定Gaussian θψ^(κ−1)**上任预定高权倍数列无限非零，去p权函数非恒零，权零阶有限却未证0。Mumford真theta格、全有限prime图及Heisenberg nil均保全部标记。原权零G=θψ^(p−2)/A有4(p−1)真简单极及显式留数核/Miller式；每深p^a有同一函数极度≤4(p−1)J（a≤p−2时J=a），真实(φ−pu)保全标，尚无总和非零。[完整E219旧记录](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)。
+E219:y²=x³−219²x exact rank2、Sha[2∞]=0。K−23类数3全3/73/32/非水平q−1标记已付；E73和cubic λ参考首矩unit，原Γ差仍未知。真det1 kernel可调unit，指定Gaussian θψ^(κ−1)在任高权倍数列无限非零，但权零阶未证0。权零G有4(p−1)真简单极/Miller式，每深p^a极度≤4(p−1)J（a≤p−2时J=a），仍无全Γ和非零。[全部原标及旧档](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)。
 
 ## E389 与其他原门
 
@@ -54,8 +56,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-regular-affine-full-norms-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-unramified-finite-norm-obstruction-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-regular-affine-full-norms](results/R1082-a-whole-affine-family-of-split-auxiliary-directions-and-surjective-relative-norms-for-the-original-prescribed-class.md)：保原x的regular多轴可取任意维全非零affine flat；同一真M=O[U]、whole辅助Sha0，所有graph整norm满至primitive并可嵌套。未把此regular map换成deep inert map。 正文fdd570c03b0a0c2da3e02f24ad9b18de17357799；执行端不可用期间依根8/17以Contents小文本发表。
+[original-mixed-unramified-finite-norm-obstruction](results/R1082-a-fixed-negative-point-fails-the-global-norm-in-every-mixed-unramified-extension.md)：同一mixed unramified U/D：负Z地方norm却非全局；usual δ_DZ在整个辅助Sha中不p^(j+1)可除（顶层亦然），给真CT有限阶检测。原ξ在good D仍存活，不能换成其非可除性。 正文70580af0ebc8678cf23de5112e0e197f7f2e3005；执行端不可用期间依根8/17以Contents小文本发表。
