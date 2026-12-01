@@ -76,6 +76,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [B1真实启动依赖故障与直接恢复](notes/2026-12-01-r940b-missing-import-before-the-first-marked-cap-repair-trial.md) 46598820064/142474591884在科学driver之前报ModuleNotFoundError(mpmath)，无新候选/更新/科学档；root读官trace和未上传说明。唯一科学环境改动是原WF锁mpmath==1.3.0，同一46592585446真三XYZ父与e54833四源码全部不变，未重跑已有科学量。
 
+[双帽真实高度反转与像差](results/R940B11-opposing-cap-rotations-through-a-common-physical-height-and-strict-image-separation.md)：单值真物理z的环境扭曲，两帽真刚动、全三Gram二次率及两主曲率矩阵的加速度区间完整。有限跨两帽O3核范数下界须真D；冻结donor纯扭率≤(1+√2)√η/(r|∇z|)，不能自身收敛到宏等距。全闭体积惯量沿真实横轴心二次，三相同一时族至少一相严格像差；固定非零扫宽另有η阻界，不令其趋零冒正极限。释放全XYZ后使用完整惯量形导与整g/双球另判。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

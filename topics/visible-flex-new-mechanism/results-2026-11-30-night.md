@@ -266,3 +266,5 @@
 - [四标严格像差：第二支真实帽旋与双平钟应用](results/R940B-an-infinitesimal-marked-tetrahedron-for-strict-image-noncongruence.md)：保留既有证明，补完整实际首速度和有向核，条件含原源归一及嵌入。
 
 - [实际coherent轨迹对任何共同g的严格误差下界和绝对reach上界](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md)：两个真正端点与正宽时窗的两序真弦，全部绑定实态。
+
+- [真实高度双帽反转与独立整像惯量](results/R940B11-opposing-cap-rotations-through-a-common-physical-height-and-strict-image-separation.md)：有限全部三Gram/二型率、跨帽O3幅和体积惯量严格像差，明确纯扭与三轴扫的近等距限制。
