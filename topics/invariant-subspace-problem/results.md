@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个m0且ν²零厚面：真实B方向N梯度头的整个零面普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-actual-B-gradient-head-entire-zero-face-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-actual-B-gradient-head-entire-zero-face-ordinary-exclusion.md)。完整N2/F/y恢复、原两mean与weightedP给固定Q/E/H/W来源，正乘保两线性头全零面；模7完整C6厚度证据与固定6×12常数Gram-adj返1。kB仅本厚面可逆，ν²/raw尺度/高源全保，0数学执行。
+
 - **整个p0上mathfrakA=t+1−3m零面普通排除，权头可逆** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-t-plus-one-minus-three-m-zero-seven-original-ordinary-exclusion.md)。唯一全七原QQ[c]计算22低身份、30除法/七整除、gcd3而固定S14成员及两完整ordinary身份；全原支持/恢复/两个互素CRT/实际BC/q下降返1。0.114281667s/0/RSS23228KiB，成功不播；其余p0仍开。
 
 - **整个p0 q开图mathfrakA=t+1−3m零面：普通两块CRT与全七原单变量输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-t-plus-one-minus-three-m-zero-ordinary-CRT-seven-original-univariate-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-t-plus-one-minus-three-m-zero-ordinary-CRT-seven-original-univariate-input.md)。原P0两互素块与实际BC运输给m1/t2整c线；真N2/P2恢复F/D并付所有支持因子。rho4统一全七分子度≤14，固定S14，原低/高/尺度/两CRT厚度全保；唯一新FIRST登记，尚不预判整面排除。
