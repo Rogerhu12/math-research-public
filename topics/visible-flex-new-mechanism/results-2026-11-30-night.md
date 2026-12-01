@@ -474,3 +474,5 @@
 - R940B [曲率面积Hamiltonian与全相位闭合](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md)：光滑材片穿K=0的正则流及真实等距旋转候选。
 
 - R938 [真7螺旋的两幅严格证](results/R938-both-displacement-inequalities-for-the-attained-seven-update-nonlinear-helical-sphere.md)：真弦半差≥.3D与全刚配Hausdorff≥1/524288，度量和厚度继续开。
+
+- R940B11 [固定协方差下最小空间代价](results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md)：两O3同步的完整有限变分与secular硬例。

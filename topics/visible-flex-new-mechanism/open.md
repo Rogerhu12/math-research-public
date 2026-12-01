@@ -104,6 +104,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H86 四真父的环境曲率传输](results/R935-an-ambient-conformal-identity-for-all-ordered-reach-contacts-and-two-moving-shells.md)：同一整形共形区内全部有序比与两κ共享B′=uB+∂n u；初弦变长同时纳入真实D的SOC。C²逆径cutoff令Mχ全局微分同胚，再三次三角剪切作非共形修复。30自由参数可动两端；新的整初D由有向全胞support与全局Lip两证取min，两手性权证和真弦都在新位置重算。四H83原档只恢复，不重跑旧0步。
 
+- [R940B11 全标位共同方差截面](results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md)：固定初X、加权中心化后XᵀWDq=0仅至多九线性式，允许每个末标移动且两parity最优平方同增2〈Y,Dq〉+||Dq||²。给实际空间列正定物理代价，secular根/顶特征硬例给全局最大增量和唯一最小预算；半正代价按真实nullspace处理。只增加材下界，整像差和全几何另证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

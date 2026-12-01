@@ -364,3 +364,12 @@ N=n∘φ_t，自治Hamiltonian F沿流守恒，R_t=[N×Nt+FN]×R给∂t连接=dF
 C² cut χ在r≤29/20为1、r≥18/5为0，sup r²|χ′|=15/(8K)与|w|<9/50使秩一雅可比正且proper；三次循环三角剪切可逐个逆。每腿t²(q_i+4(1−t²)q_c)共30参数保持会合点及一阶load变化，固定各自既有g为目标，原嵌入若成立才由环境微分同胚继承；全厚仍重证。native第二腿先环境变换后整腿刚姿由O(3)吸收，未错误交换两个非线性图。
 
 最新directed504d0f…对48×112原材胞，先旧Bilinear径界包相邻两个角，再加完整旧Fourier角二导Δφ²/8，随后整个盒过真实非线性图；原direction cover每slab恰nφ次position、j归零且末格回0，maxk0使外层不再加旧Fourier误差。新的支持直径上与120径区间全局Lip上取min，零初端直接保原D。两O3加权下和真弦逐标签有向传播；最后独立27×63材格×12load按0.1新全D重算，两有限拟合格无全域资格。四branch分别读H77/H83真实原件和已付费总账，3500s新探索、90min公开job。
+
+
+## 2026-12-01 — 固定cross-covariance的双手性真材料幅最小空间代价
+
+<!-- reviewed-publication-key: r940b11-least-spatial-cost-for-a-two-handed-material-displacement-at-fixed-covariance -->
+
+完整0ad0ebb77923e798d444ca78d8b0de47a4b234d9逐式独核。两个端点均按同正权中心化，初X固定、后q落在至多9维约束XᵀWDq=0内，故两手性最优trace项不变，平方差精确为2〈Y,Dq〉W+||Dq||W²；未锁每个标位。先允许独立物理修形再以其真实位置重建此截面，不把这条约束强加全部方向。
+
+H正定核坐标q=Lz，B=LᵀDᵀWDL≥0。λ≥λmax(B)、(λI−B)z=b、||z||=r时，f(z)−f(v)=λ(r²−||v||²)+(v−z)ᵀ(λI−B)(v−z)≥0，直接证明全球全局最大。顶本征投影非零的唯一secular根、正交顶空间时伪逆加顶分量硬例均覆盖；B0必b0只给本截面不可达，不给几何不可能。B非零时max f从0严格单增到∞给真实目标的唯一最小预算半径。半正代价在真实nullspace有D像则零代价可达、否则取商，浮rank不作真零断言；实际实现可声明正则化代价。严格δmat/D仍需全初D与有向位置，度量/厚度及δE都保持独立未解。
