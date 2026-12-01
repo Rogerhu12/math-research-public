@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 14:29:52 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 14:35:07 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/562cb37fe3ced47e160d8699021f81c63fb843b2/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至90bc319139d5011b60e748f066b239dfee3944fa；此处在推前以实际origin/main覆核更新。私库根14:22UTC已pull/read-diff至ea9f3f5b11669bdf90df26a4c7e6b56308a1e277，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至47fb0e2fb0ab98673be1ddf054fee70010c60019；此处在推前以实际origin/main覆核更新。私库根14:22UTC已pull/read-diff至ea9f3f5b11669bdf90df26a4c7e6b56308a1e277，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53/13:00/13:31环境重连后workspace保留、旧PTY和/tmp失效，CLI重建继续。13:09共享盘满时保留原提交并abort未完rebase，重试推R250成功；完整385060616B原log已无损gzip保存，anchors逐SHA搬至/tmp，重启可从原包纯解码恢复。9份可重算summary按notes/2026-12-01-nine-generated-summaries-history.md退回已有Git历史，完整proof/过程/失败保留。
 GPR过期私有载体的旧advance/nominal重建误被当作恢复，现均SIGINT停止；没有完整认证GPR，暂算.217843仅diagnostic不得消费。完整执行范围/源/日志SHA在notes/astra-fa7bea82-physical-stopped-carrier-recovery.md。新物理端研究改用真实输运导数不等式及现存原记录，不复跑旧GPR。
@@ -36,6 +36,8 @@ R228–278（含先编号R268）的完整证明、参数、失败/未知和所�
 14:23共享盘再满导致R275首pull-pack失败；保未推bundle后逐SHA迁公开2540文件694716860B至/tmp，R275和R278已成功推。两仓pack现均/tmp symlink，失联可纯Git恢复；公共未推保护bundle在workspace。14:28公开pack去重signal9，原数据保留，继续。新4job日志并发传输冲突的580/634混合副本未消费；根独占重取原完整串后双方SHA/terminal已对，R280只消费恢复后的完整4job。R266满盘中断仅从未成功格续算。
 
 - R279真实signed γ进入ordinary Cayley模型：全gΓ<1.275676、gΓ/n .000593962、gΓ³/n .000539119；旧99/190改善，新401/692轴保留；真实角/gauge差继续R281。
+
+- R277原SN四drift矩及真全1/128 strip<38.267043、两权Poisson/C⁻¹联合已证；原CG≥8750 .135661、≥9216 .017423、q_F≥1024 .063927；97..8749仍付。
 
 ## 正在闭合的主线
 

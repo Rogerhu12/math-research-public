@@ -468,3 +468,5 @@
 - [R278：完整双高腰项与真有符号有限输入修正](results/R278-complete-double-high-waist-term-and-signed-finite-input-correction.md)：原第三腰项<1.27515e−7；真实偶根换元tA后第一项<.168238722、第二项自然≥2^20尾<.000019903，全部有限signed rank及每条反向反馈保留。
 
 - [R279：真实terminal有符号剪切的全Cayley gap](results/R279-complete-Cayley-gap-with-the-true-signed-terminal-shear.md)：ordinary反射模型精确|qΓ|=√(1+t²)|sin x+γcos x|；全j≥97 gΓ<1.275676、gΓ/n<.000593962、gΓ³/n<.000539119。真实特征角/密度中的差另付。
+
+- [R277：原正反馈的完整解析条带Poisson接收](results/R277-full-strip-Poisson-reception-of-the-original-positive-return.md)：从原SN四个正费用递推导出真实1/128条带raw<38.267043；保C⁻¹双sign全组合得到原|k|≥8750/9216的joint<.135661/.017423，q_F原≥1024<.063927。
