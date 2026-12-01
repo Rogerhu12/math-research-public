@@ -42,6 +42,9 @@ class FrozenInitialForm:
             raise ValueError('literal source archive SHA-256 required')
         if coefficients.shape!=space.shape:
             raise ValueError('controls and registered spatial basis disagree')
+        signs=(-1.)**np.arange(coefficients.shape[0])
+        if not np.array_equal(space.time([0.])[0],signs):
+            raise ValueError('source time expansion does not have the specified Legendre endpoint')
         self.old=space.reference
         self.space=space
         self.basis=basis
@@ -66,6 +69,8 @@ class FrozenInitialForm:
             for key,value in space.identity().items():
                 if key not in z or str(z[key].item())!=str(value):
                     raise ValueError('source archive differs in '+key)
+            if float(z['phase_end'])!=space.time_endpoint or not bool(z['periodic']):
+                raise ValueError('source material domain or periodicity differs')
             if not np.array_equal(z['roots'],space.m.bs):
                 raise ValueError('material radial coordinates changed')
             if (int(z['spans']),int(z['modes']),int(z['time_degree']))!=(space.spans,space.modes,space.time_degree):
