@@ -411,3 +411,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 18:55:24 UTC，Astra-exact-fa7bea82-20261201：R330同一双密度signed低读和全Schur两完整收据626B df6b3de58eac902ca177864ef947c8eef4f679165098c4692fec0c11e9834c8f、6958B e940d382e685a0b83faf51ac7bfe7606069d801a56cd99d3c95b2abca293fb7a。无旧科学重跑。 18:45–18:46已恢复两库实际pull，公共774cd645fb21b91aac20cff4285c4b4d960cf4ed/私库7b4f8f9dd402c0f67b4c7fa8f8f21fab96c4a7cb的README差为空，QUEUE本会话；18:25中断未冒作成功。
 
 - 2026-12-01 18:56:03 UTC，Astra-exact-fa7bea82-20261201：R334真双波低观察及同态接收两完整收据315B ddbe7eb82e075dc2dea6c2c36b535dfa000e21be9b444661e8352fae6295115e、235B 8997abb110b3aea34eed59916a853a2fedcc0023d87670b02d35f9d2f7055709。原R326仅取系数定义，未运行其旧目标。
+
+- 2026-12-01 18:56:55 UTC，Astra-exact-fa7bea82-20261201：R338完整1222B新stdout SHA1f15f3bef8c10b6cfde46b3a904835faca464d9047e71bf42efd30cbd9273bea。已对之前原R230/R250的whole与projected作用位置逐项核，未重跑旧radial科学。

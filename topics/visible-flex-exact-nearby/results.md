@@ -576,3 +576,5 @@
 - [Signed low physical observation through the genuine densities and the eliminated return](results/R330-signed-low-physical-reception-and-the-eliminated-coordinate-and-free-action.md)：真双密度带符号低96行<.005390017，原全高经同一物理低头消元后，坐标+自由端距恒等<.715430346；保原首6/7轴全列及反向约束时<.398612664。全体源及双向有限方程保持。
 
 - [Genuine low physical read of both free waves after the actual density and mean rank](results/R334-genuine-low-observation-of-both-free-physical-waves.md)：两真自由波端点低1:96原全高<.142213850，保首6轴<.031217202，真实P0秩/两反射和自然无限尾齐。R330同96头消元后真坐标+free原全距恒等<.659852990，6/7轴补<.396644579。
+
+- [Complete physical low-head inverse and recalibrated high and mean rows](results/R338-complete-physical-head-inverse-and-recalibrated-high-and-mean-rows.md)：同一141格/物理伴随/根与余源全收，R230真实强投影与弱全腰分别给A_L误差<.353855、逆<1.547638、M<.143895，各mean校正<.523466。原坐标+free消低<.504864，6/7轴补<.320156。
