@@ -26,9 +26,9 @@
 
 ## E137：当前真正缺口
 
-固定E137:y²=x³−137²x、rank≥2已证。原D=−959完整137属、两32旗、Hall及正负投影必须保留。单整阶αq与全精度桥已给：p^j∥q+1、p^b∥ordαq、b>0即p^(j−b)Sha[p∞]=0；只需这些阶含无穷不同p，仍未证。有限prime support迫原Lap_s T=16Y、NT=0；密度一q的第三惯性上界无指定点下界，不能盲迭高除法。K=−959 regular inert q全通常桥、整X²/X³根、原linear mixed/最大参考全部保旧档，指定global投影非零未付。
+固定E137:y²=x³−137²x、rank≥2已证。旧D−959的全137/双32/Hall与whole usual正负桥均保：p^j∥q+1、p^b∥ordαq且b>0⇒p^(j−b)Sha[p∞]=0；无穷p阶支持尚欠。有限prime support的Lap_sT=16Y、NT=0及第三惯性界不能代指定非零。[完整旧源与条件](HANDOFF-before-api-actual-gaussian-triple-zero-auxiliary-usual-20261201.md)。
 
-当前K=−7类数一源：完整136属标及whole usual桥已付；研究p>137、p≡7(mod8)、χ−7(p)=+、χ137(p)=−。参考是单一max CM父的非挠E7负部。先施2(1−c)再导数，原首矩成为2(1+c)Σγd x。γ父属为挠，不能当非零参考。137 twisting map与split/inert regular q、正常基、q处H¹=0、usual测试者桥已核，原首矩任意有限深非零便给整个usual Sha有限。
+K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导后2(1+c)。原γ父挠，参考E7父真非挠；完整usual检测桥已付，任何原log/p首矩有限深非零即足够。SS研究p≡7 mod8且χ−7=+、χ137=−，后续ordinary ray单列。
 
 普通谱与全137/两32、两p-Cartier、Gaussian Cκ的双向固定p成本已付；split/inert原完整角weighted neighbor均保，未声称Cκ单位或单位部收敛。所有常数、局部向量和原始相位见[完整普通谱档](HANDOFF-before-api-actual-137-shear-elliptic-components-20261201.md)，指定原评值非零仍欠。
 
@@ -44,7 +44,7 @@ Gaussian三tuple已整拆原E137与E1、E7η²、E959η²；后两真实relative
 
 ## E219：较小原扭曲地方
 
-E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。将3扭曲放在原两descending边；具体完整signed算子及原差的非零继续核。
+E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。
 
 ## E389 与其他原门
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-exact-gaussian-katz-every-tame-depth-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-e219-two-signed-three-descending-edges-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[exact-gaussian-katz-every-tame-depth](results/R1082-exact-gaussian-katz-valuation-at-every-positive-tame-depth.md)：JLK原等变Robert determinant整特化付唯一q的H²=O/π，真usual全零给localization整同构；两Gaussian Katz每η恰一π，现所有a≥1均X·unit，包含同一cyclo整商的a1。 正文9c0bdf9bda48c3f9ca734ad8860ddb2332bd531e；执行端不可用期间依根8/17以Contents小文本发表。
+[e219-two-signed-three-descending-edges](results/R1082-the-two-signed-descending-three-isogenies-for-the-twist-from-E73-to-E219.md)：E219全3下降已定：c交换V±，V++V−=−2W，原目标4εχ(q)(V+−V−)；base两父真等−Y0。参考unit不迫该差非零。 正文1b6dbf3791175e5d1c79112d81d29419f64ca095；执行端不可用期间依根8/17以Contents小文本发表。
