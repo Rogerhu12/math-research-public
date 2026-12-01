@@ -16,6 +16,17 @@ def safe(x):
         s=s.replace(TOKEN,"***")
         s=s.replace(base64.b64encode(("x-access-token:"+TOKEN).encode()).decode(),"***")
     return s
+def canonical_artifact_digest(value):
+    """Accept the two actual GitHub SHA256 spellings; compare the full digest."""
+    if value is None or value=="":
+        return None
+    if not isinstance(value,str):
+        raise RuntimeError("Artifact digest must be a SHA256 string")
+    raw=value[7:] if value.startswith("sha256:") else value
+    if len(raw)!=64 or any(c not in "0123456789abcdef" for c in raw):
+        raise RuntimeError("Artifact digest is not bare 64-hex or sha256:64-hex")
+    return "sha256:"+raw
+
 def identity(path):
     p=Path(path); h=hashlib.sha256()
     with p.open("rb") as f:
@@ -121,7 +132,9 @@ def validate_parent_receipts(out,bound):
             str(remote.get("workflow_run",{}).get("id"))!=str(rec["workflow_run"]) or
             remote.get("expired") is not False):
             raise RuntimeError("Actual parent artifact metadata no longer matches the receipt")
-        if rec.get("digest") and remote.get("digest") and rec["digest"]!=remote["digest"]:
+        expected_digest=canonical_artifact_digest(rec.get("digest"))
+        actual_digest=canonical_artifact_digest(remote.get("digest"))
+        if expected_digest and actual_digest and expected_digest!=actual_digest:
             raise RuntimeError("Parent artifact digest changed")
     put(Path(out)/"validated-actual-parent-receipts.json",receipts)
     return receipts

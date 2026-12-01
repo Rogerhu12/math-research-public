@@ -10,7 +10,7 @@
 
 Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356已完成原12stage/256步并自然exit0；九个同冻g阶段零接受，末doubled196800点误差.08233166046527529。原artifact15444643626已实际上传；这次输入未达标，未证明失败机制或一般障碍。全原报告/字/网格保留，见notes/2026-12-01-run156-complete-original-budget-and-unsuccessful-refinement.md；继续Run157完整新构造与真实帽边界匹配。
 
-Run157原S=A7255a38d9031b52be2c1971e4ce256a00c78c9ec、实际design46570754223继续原完整输入。04:32:40观测十seed原science及完整raw upload成功，随后行政登记失败；seed1/11仍原science。完整原件API身份与摘要表示缺陷见notes/2026-12-01-run157-original-uploads-and-administrative-digest-repair.md。独立A2正恢复真实父链和缺失receipt；不伪造旧wave、不把缺receipt当fresh design。唯一freeze须等12真实D3，F1–F3及全audit预算原样，连续全reach仍未付。
+Run157原S=A7255a38d9031b52be2c1971e4ce256a00c78c9ec、原design46570754223已04:36:35终态。12原science/raw均success、上传后行政登记及coordinate派发failure，全部12原raw和1原control的真实ID/whole摘要已记录。独立A2完整代码恢复所有旧父及原完成记录后实际接原freeze/refine/audit，不把缺receipt当fresh design；main请求INACTIVE，实际启动身份随后据实登记。科学g/参数/预算完全不变，未声称数值或全闭几何达标。见notes/2026-12-01-run157-complete-original-wave-and-independent-administrative-recovery.md。
 
 ## 静态闭焊与宏幅
 

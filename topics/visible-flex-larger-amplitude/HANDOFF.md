@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T04:38:09.900974+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ca00c406287d90d6bb07dccc7c996ddda4428aa3；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T05:20:47.482407+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b6e8facff35675b8f222d8e67641249884d4653d；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -26,21 +26,7 @@ root于2026-12-01T04:38:09.900974+00:00在公共Actions临时partial sparse clon
 
 ## 原runner真实pull与小结入口
 
-<!--run150-r1165-temporal-block-joint-cartesian-->150 [实测](notes/run150-r1165-temporal-block-joint-cartesian-46444205787-1.json) 双README真pull f9028eda6851864a79ec5771acc9b12a9fc75cbb
-<!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 6ff60485036c58213f102bc4b37e5f8ea4fe6d01
-<!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 0b5271178697de02d9de9d37aa067240765ca836
-<!--run152-r1193-whole-fixed-metric-signed-sheets-->152 [实测](notes/run152-r1193-whole-fixed-metric-signed-sheets-46475288499-1.json) 双README真pull e524d1a04078605a3f868488cb64c09c1edfe3c4
-<!--run152-r1193-whole-fixed-metric-cap-and-rim-->152 [实测](notes/run152-r1193-whole-fixed-metric-cap-and-rim-46475288499-1.json) 双README真pull fe4f1d4557dd9d05e149d7f91df33c9e7a302159
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 037422276d5a7479bceee636265a900f7bf7afdc
-<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull ec40eab04c02777887e5fc9ec3fe34cbe89063c6
-<!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull 745cf1d56885e7e36a2bef669b9061c13f312918
-<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 4e8511427c6ebd47533014a79fb58bc6ee225c6c
-<!--run153-r1193-whole-fixed-metric-signed-sheets-->153 [实测](notes/run153-r1193-whole-fixed-metric-signed-sheets-46484021258-1.json) 双README真pull 1a23f98f59596a22449a7dfeda5bf1638c31641a
-<!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull b6663a836ca944bc77897dc8265007b5348830c0
-<!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull bb8c1dd71b74544ceafb37eb2bddbbf6db490494
-<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull b228800d71e41b6b940847abb5aa9e182bd9e77a
-<!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull e02ece0499a8e65c2132b11c722d8c95422ce308
-<!--run156-static-ellipse-->156 [原完整实测](notes/run156-static-ellipse-46519269848.json) 双README真pull 3eaf1139e8c5df50287c505b52982f13fc8841dc
+148–156的全部既有marker、实际pull与范围逐字保存在[本次更新前完整HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/bf1a3a39f2ca0cf4e8fa8404b0bcc838c4303202/topics/visible-flex-larger-amplitude/HANDOFF.md)（9626B；Git33a4529a57922535e74f164c05d99663b41f5659），各原note/未知原件仍原位保护。这里只缩导航，不退科学数据。
 
 - **R1230–41完整既有结论。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/cd7cc025bdf36d306f84b799a4370b7cd38abb8e/topics/visible-flex-larger-amplitude/HANDOFF.md)（9520B；Git9cc33d319818cccee8d2cf55e93e5f96d59f4e1e）及各原证明逐字保留。小幅闭焊、有限谱障碍、非平宏腰、全函数返回的限定范围均不重做；R1239/40两帽共同g与R1241之外无限谱输入继续。Run156原预算已完未达标，Run157原十二分支按全预算继续。
 
@@ -56,4 +42,8 @@ root于2026-12-01T04:38:09.900974+00:00在公共Actions临时partial sparse clon
 
 - **R1246。** 同一正球盘可全局唯一指定任意光滑半转零均值M，或任意正C的相对全形；完整峰值界、rim能量反射及全阶Schauder闭性已付。P仅在明确导数域另有全局存在。变K至simple零的全帽只获C1,1及真rim Fqq，不冒整C²过零/全Q/全闭reach。
 
-- Run157：04:32:40实际ten seed原science与raw upload均success、after-upload登记failure，seed1/11当时仍science。十份真实raw artifact在notes/2026-12-01-run157-original-uploads-and-administrative-digest-repair.md；裸SHA与API sha256:直接比较是实际源码缺陷，独立A2恢复原父receipt中，不动S/预算，不以缺receipt新跑design。
+- Run157：原run46570754223已04:36:35 completed/failure，12原science/raw全success，12登记及coordinate派发failure；全部13真实artifact已记录。独立A2完整恢复代码及INACTIVE请求已刊，保旧父run/A1与全原字，真实A2/触发/run随后据实登记；科学S/预算不变。详notes/2026-12-01-run157-complete-original-wave-and-independent-administrative-recovery.md。
+
+- 已读作者5188aa23新增根17实际diff；04:55实际runtime reset后完整cp176恢复，新pwd仍No usable execution environment，退避并用公共CLI/证明继续，未停研究。
+
+- pub177/178均真实pull后因未逐名归档旧marker被拒写；原全log已确认。179仅按既有remove_marker声明15导航，原证明/科学原件全保，publisher保护未改。真pull05:09:20.848234@180428e35edfb20b9b3f990079128e2ea8e2a436已应用根17。

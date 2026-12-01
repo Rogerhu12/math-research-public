@@ -1,0 +1,65 @@
+# JSON syntax is a YAML subset; dispatches only the existing original-parent recovery.
+{
+  "name": "Run157 one-time original recovery dispatch bootstrap",
+  "run-name": "Run157 dispatch original-parent recovery from one active request",
+  "on": {
+    "push": {
+      "branches": [
+        "visible-larger-run157-repair-launch"
+      ],
+      "paths": [
+        ".github/administrative/visible-larger-run157/run157-repair-launch.json"
+      ]
+    }
+  },
+  "permissions": {
+    "contents": "read",
+    "actions": "write"
+  },
+  "concurrency": {
+    "group": "run157-original-recovery-bootstrap-46570754223",
+    "cancel-in-progress": false
+  },
+  "jobs": {
+    "dispatch": {
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 10,
+      "env": {
+        "GITHUB_TOKEN": "${{ github.token }}",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "steps": [
+        {
+          "name": "Read only the actual administrative request and its A2 parent",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ github.sha }}",
+            "fetch-depth": 2,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run157/run157-repair-launch.json"
+          }
+        },
+        {
+          "name": "Dispatch the existing recovery workflow to A2",
+          "id": "dispatch",
+          "shell": "bash",
+          "run": "python - <<'PY'\nimport datetime,hashlib,json,os,re,subprocess,urllib.error,urllib.parse,urllib.request\nfrom pathlib import Path\n\nREPO=\"Rogerhu12/math-research-public\"\nSOURCE=\"7255a38d9031b52be2c1971e4ce256a00c78c9ec\"\nROOT_RUN=\"46570754223\"\nREQUEST=\".github/administrative/visible-larger-run157/run157-repair-launch.json\"\nBRANCH=\"visible-larger-run157-repair-launch\"\nWORKFLOW=\"visible-larger-run157-recover-original-uploads.yml\"\nTOKEN=os.environ[\"GITHUB_TOKEN\"]\nOUT=Path(\"run157-repair-bootstrap\");OUT.mkdir(exist_ok=True)\ndef utc():return datetime.datetime.now(datetime.timezone.utc).isoformat()\ndef put(name,value):\n    (OUT/name).write_text(json.dumps(value,sort_keys=True,indent=2)+\"\\n\")\ndef git(*args):\n    return subprocess.run([\"git\",*args],check=True,capture_output=True,text=True).stdout.strip()\ndef api(path,payload=None):\n    raw=None if payload is None else json.dumps(payload).encode()\n    req=urllib.request.Request(\"https://api.github.com/repos/\"+REPO+\"/\"+path,\n        data=raw,method=\"GET\" if raw is None else \"POST\",\n        headers={\"Authorization\":\"Bearer \"+TOKEN,\"Accept\":\"application/vnd.github+json\",\n                 \"X-GitHub-Api-Version\":\"2026-03-10\",\"Content-Type\":\"application/json\",\n                 \"User-Agent\":\"Run157-one-time-original-recovery-bootstrap\"})\n    with urllib.request.urlopen(req,timeout=60) as response:\n        body=response.read()\n        return response.status,json.loads(body) if body else None\ndef request_json(path):\n    if path.stat().st_size>=100000:raise RuntimeError(\"Recovery request is not small text\")\n    return json.loads(path.read_text())\nrecord={\"schema\":\"run157-original-wave-recovery-bootstrap-receipt-v1\",\n        \"bootstrap_run\":os.environ[\"GITHUB_RUN_ID\"],\n        \"bootstrap_attempt\":os.environ.get(\"GITHUB_RUN_ATTEMPT\",\"1\"),\n        \"bootstrap_commit\":os.environ[\"GITHUB_SHA\"],\n        \"bootstrap_workflow_sha\":os.environ.get(\"GITHUB_WORKFLOW_SHA\"),\n        \"observed_utc\":utc(),\"original_source_commit\":SOURCE,\n        \"original_root_run\":ROOT_RUN,\"original_attempt\":\"1\",\n        \"scientific_execution\":False,\"second_initial_launch\":False,\n        \"actual_dispatched\":False,\"child_started_claimed\":False}\ntry:\n    if (os.environ.get(\"GITHUB_REPOSITORY\")!=REPO or\n        os.environ.get(\"GITHUB_EVENT_NAME\")!=\"push\" or\n        os.environ.get(\"GITHUB_REF\")!=\"refs/heads/\"+BRANCH or\n        git(\"rev-parse\",\"HEAD\")!=os.environ[\"GITHUB_SHA\"]):\n        raise RuntimeError(\"This bootstrap belongs only to its dedicated actual push\")\n    path=Path(REQUEST);doc=request_json(path);raw=path.read_bytes()\n    record[\"whole_request\"]={\"path\":REQUEST,\"bytes\":len(raw),\"sha256\":hashlib.sha256(raw).hexdigest()}\n    expected={\"schema\":\"run157-original-wave-recovery-bootstrap-request-v1\",\n              \"source_commit\":SOURCE,\"original_admin_source_commit\":SOURCE,\n              \"root_run\":ROOT_RUN,\"original_run\":ROOT_RUN,\"original_attempt\":\"1\",\n              \"recovery_workflow\":WORKFLOW}\n    if any(doc.get(key)!=value for key,value in expected.items()):\n        raise RuntimeError(\"Request does not identify the original unchanged Run157 wave\")\n    if doc.get(\"status\")==\"INACTIVE\":\n        record[\"inactive_request\"]=True\n        put(\"actual-bootstrap-receipt.json\",record)\n        print(\"Inactive recovery request; no dispatch.\")\n    elif doc.get(\"status\")==\"START\":\n        if record[\"bootstrap_attempt\"]!=\"1\":\n            raise RuntimeError(\"This one-time request cannot dispatch again on a job rerun\")\n        admin=doc.get(\"admin_source_commit\")\n        ref=doc.get(\"continuation_ref\")\n        if not isinstance(admin,str) or re.fullmatch(\"[0-9a-f]{40}\",admin) is None or admin==SOURCE:\n            raise RuntimeError(\"A distinct immutable reviewed A2 commit is required\")\n        if (not isinstance(ref,str) or not ref or\n            ref in (\"main\",\"visible-larger-root-recovery\",BRANCH)):\n            raise RuntimeError(\"A distinct dedicated A2 continuation branch is required\")\n        git(\"check-ref-format\",\"refs/heads/\"+ref)\n        if git(\"rev-parse\",\"HEAD^\")!=admin:\n            raise RuntimeError(\"The active request must be the sole new commit on A2\")\n        changed=git(\"diff-tree\",\"--no-commit-id\",\"--name-only\",\"-r\",\"HEAD\").splitlines()\n        if changed!=[REQUEST]:\n            raise RuntimeError(\"The launch commit must change only the recovery request\")\n        previous=json.loads(git(\"show\",\"HEAD^:\"+REQUEST))\n        if previous.get(\"status\")!=\"INACTIVE\" or any(previous.get(k)!=v for k,v in expected.items()):\n            raise RuntimeError(\"A2 must contain the inactive request for this same original wave\")\n        status,actual_ref=api(\"git/ref/heads/\"+urllib.parse.quote(ref,safe=\"\"))\n        if status!=200 or actual_ref.get(\"object\",{}).get(\"sha\")!=admin:\n            raise RuntimeError(\"The actual continuation branch does not identify A2\")\n        status,original=api(\"actions/runs/\"+ROOT_RUN+\"/attempts/1\")\n        if (status!=200 or str(original.get(\"id\"))!=ROOT_RUN or\n            str(original.get(\"run_attempt\"))!=\"1\" or\n            original.get(\"head_sha\")!=SOURCE or original.get(\"status\")!=\"completed\"):\n            raise RuntimeError(\"The original wave has not actually ended\")\n        record.update(admin_source_commit=admin,continuation_ref=ref,\n                      actual_ref_metadata=actual_ref,actual_original_run=original)\n        payload={\"ref\":ref,\"inputs\":{\"admin_source_commit\":admin,\"continuation_ref\":ref}}\n        record[\"actual_request_payload\"]=payload\n        # Persist intent before the sole POST. Do not retry an ambiguous response.\n        record[\"dispatch_attempted_utc\"]=utc()\n        put(\"actual-bootstrap-receipt.json\",record)\n        status,body=api(\"actions/workflows/\"+WORKFLOW+\"/dispatches\",payload)\n        record[\"actual_http_status\"]=status;record[\"actual_response_body\"]=body\n        record[\"actual_dispatched\"]=status in (200,204)\n        record[\"actual_response_utc\"]=utc()\n        record[\"returned_workflow_run_id\"]=body.get(\"workflow_run_id\") if isinstance(body,dict) else None\n        put(\"actual-bootstrap-receipt.json\",record)\n        if not record[\"actual_dispatched\"]:\n            raise RuntimeError(\"Actual workflow dispatch was not accepted\")\n        print(\"Actual recovery workflow dispatch accepted; HTTP status\",status)\n    else:\n        raise RuntimeError(\"Request status must be INACTIVE or START\")\nexcept Exception as exc:\n    record[\"error_type\"]=type(exc).__name__\n    if isinstance(exc,urllib.error.HTTPError):record[\"actual_http_error_status\"]=exc.code\n    record[\"stopped_utc\"]=utc()\n    record[\"automatic_retry_performed\"]=False\n    put(\"actual-bootstrap-receipt.json\",record)\n    print(\"Administrative recovery bootstrap stopped:\",type(exc).__name__)\n    raise SystemExit(1)\nPY\n"
+        },
+        {
+          "name": "Preserve the actual bootstrap request and response receipt",
+          "if": "${{ always() }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run157-recovery-bootstrap-{0}-{1}', github.run_id, github.run_attempt) }}",
+            "path": "run157-repair-bootstrap/",
+            "if-no-files-found": "warn",
+            "retention-days": 90,
+            "compression-level": 0
+          }
+        }
+      ]
+    }
+  }
+}

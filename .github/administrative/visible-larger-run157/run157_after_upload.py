@@ -4,7 +4,8 @@ from __future__ import annotations
 import argparse,hashlib,json,os,shutil,stat,sys,tempfile,urllib.error,urllib.parse,urllib.request,zipfile
 from pathlib import Path
 from run157_admin import (Publisher,RulesChanged,bindings,api,utc,put,get_json,identity,
-    inventory,dispatch,validate_scientific_source,REPO,TOKEN,API_VERSION,safe)
+    inventory,dispatch,validate_scientific_source,REPO,TOKEN,API_VERSION,safe,
+    canonical_artifact_digest)
 from run157_producer import artifact_name
 
 def artifact_metadata(rec):
@@ -13,7 +14,9 @@ def artifact_metadata(rec):
         str(doc.get("workflow_run",{}).get("id"))!=str(rec["workflow_run"]) or
         doc.get("expired") is not False):
         raise RuntimeError("Actual artifact metadata does not match its immutable receipt")
-    if doc.get("digest") and rec.get("digest") and doc["digest"]!=rec["digest"]:
+    actual_digest=canonical_artifact_digest(doc.get("digest"))
+    expected_digest=canonical_artifact_digest(rec.get("digest"))
+    if actual_digest and expected_digest and actual_digest!=expected_digest:
         raise RuntimeError("Actual full artifact digest changed")
     return doc
 
@@ -54,7 +57,8 @@ def download_full_original(rec,destination,receipt_out):
                 if not b:break
                 h.update(b);size+=len(b);f.write(b)
         digest="sha256:"+h.hexdigest()
-        if metadata.get("digest") and metadata["digest"]!=digest:
+        actual_digest=canonical_artifact_digest(metadata.get("digest"))
+        if actual_digest and actual_digest!=digest:
             raise RuntimeError("Downloaded complete original archive failed its actual digest")
         destination=Path(destination);destination.mkdir(parents=True,exist_ok=True)
         files=[]
@@ -152,7 +156,7 @@ def record(args):
          "attempt":b["workflow_attempt"],"root_run":b["root_run"],
          "source_commit":b["source_commit"],"admin_source_commit":b["admin_source_commit"],
          "phase":b["phase"],"task":b["task"],
-         "digest":os.environ.get("RUN157_ARTIFACT_DIGEST") or None,
+         "digest":canonical_artifact_digest(os.environ.get("RUN157_ARTIFACT_DIGEST")),
          "url":os.environ.get("RUN157_ARTIFACT_URL") or None,
          "actual_uploaded_utc":utc()}
     doc=artifact_metadata(rec);rec["size_in_bytes"]=doc["size_in_bytes"]
@@ -265,7 +269,7 @@ def dispatch_wave(args):
     name="run157-control-%s-%s-%s"%(b["root_run"],b["workflow_run"],b["workflow_attempt"])
     rec={"id":int(aid),"name":name,"workflow_run":b["workflow_run"],
          "attempt":b["workflow_attempt"],"source_commit":b["source_commit"],
-         "root_run":b["root_run"],"digest":os.environ.get("RUN157_CONTROL_ARTIFACT_DIGEST") or None}
+         "root_run":b["root_run"],"digest":canonical_artifact_digest(os.environ.get("RUN157_CONTROL_ARTIFACT_DIGEST"))}
     artifact_metadata(rec)
     pub=Publisher(out,request,config)
     # A new actual rule change blocks only execution under the old rules; all

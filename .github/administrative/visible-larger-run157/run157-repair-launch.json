@@ -1,0 +1,12 @@
+{
+  "schema": "run157-original-wave-recovery-bootstrap-request-v1",
+  "status": "INACTIVE",
+  "source_commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+  "original_admin_source_commit": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+  "root_run": "46570754223",
+  "original_run": "46570754223",
+  "original_attempt": "1",
+  "recovery_workflow": "visible-larger-run157-recover-original-uploads.yml",
+  "admin_source_commit": null,
+  "continuation_ref": null
+}
