@@ -1,0 +1,18 @@
+# A common finite-time two-wing donor on the entire closed surface
+
+The new donor is a single spatial position field in all six charts, with degree-eight Chebyshev dependence on time in both retained Cauchy wings. Each wing uses 32 quintic radial pieces and 27 angular frequencies. Its nine true Cauchy stations in time use the original unsigned speed and the signed upper/lower rim conversion. The full temporal coefficient arrays have SHA256 `fdbe7f3dfdc3b486253ee0dc127f5e5f565a9cc8716a90b9941eaa0aced23d7f` on the negative side and `45da82cfa1b36c28a231f6a8e95d334228fe28d108a271f9c0d0a1dd002e0e29` on the positive side. These define new finite positions at the nonequispaced observer times as well. The closed-field return continues to use the actual two rim derivatives, the width-.56 arc window and exponent 3.5. The arclength and the base model are evaluated numerically. This level has 1,620 additional world-coordinate modes, including four independent entire-surface Chebyshev time slots. The lower angular/radial slots are filled from the earlier 819 controls.
+
+Each true trial compares its current and initial first forms using the same material label and the trial's actual moving initial denominator. Three steps were accepted in the whole-surface coefficient space. The input and output below use the same finite temporal donor. The fourth-order meridian and seventh-order angular modes are all present, along with independent XYZ directions.
+
+| State | First fit peak | Second fit peak | Independent 13-phase peak | Independent curvature |
+|---|---:|---:|---:|---:|
+| Embedded parent on the finite donor | 0.5836033641237486 | 0.5808943371919137 | 0.5830111070231916 | 4.28478652145509 |
+| Accepted 1 | 0.5783642714650021 | 0.5761194593853569 | 0.5777334398517342 | 4.27157905937791 |
+| Accepted 2 | 0.5780842999130305 | 0.5758653280299719 | 0.5774536691868157 | 4.270901264242207 |
+| Accepted 3 | 0.5779643059787567 | 0.5757631992091854 | 0.5773329947634214 | 4.269952884577315 |
+
+The final coefficient SHA256 is `7c4cf7c877c29da71a0ab933a4d1dc876a725878e378c218f234fc9be0bf0f77`. The independent four-point witness was 0.18914104241091656. The full geometry is still deficient. On a separate seven-phase observation, 1,900 of 6,042 positive-initial-curvature point/phase pairs had a principal curvature on the wrong side of the initial definite branch, and the largest wrong-side magnitude was 0.7125448054410202. A remote normal chord measured 0.5305378472775232 on chart 3 at the final phase, with x=.3319 and the two material angles 1.5492149511745843 and 6.193308439089931. Its numerical rolling-ball upper radius was 0.2900325429618633. These are numerical witnesses. This field is outside the intended thickness regime.
+
+For the finite cloud of initial material points the measured maximum chord is at least 3.718544489002052. A three-face outward angular covering gave 3.7331216407287156 as an upper estimate for the diameter of this same finite point set. On each cube face, normalization is 1-Lipschitz and the nearest grid ray on the m=8 lattice has chord at most sqrt(2)/(2m). The bound uses the largest sampled directional width divided by 1-1/(4m²). The cloud does not cover the continuous spatial domain.
+
+The full reproduction is available at f6822152044f1d38736383903ba050d12f72df04 in `3f95_strong_waist_paired_wing_geometry_replay.cjs`. Use `firstStage()`, then `finiteStage(parent, require('./scripts/3f95_strong_waist_paired_wing_chebyshev.cjs').spectral(8))`. The second function returns the world coefficient array as .c and all three grid reports. It does not run the separate later constrained stage. No new fixed metric or continuous normal tube has been certified.
