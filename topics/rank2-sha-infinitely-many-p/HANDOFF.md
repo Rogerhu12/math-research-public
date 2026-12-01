@@ -14,7 +14,7 @@
 
 根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，18:48:22重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。17:58:35全账户逐run补全全部jobs页后已知44未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，18:48:22重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。18:56:57全账户逐run补全全部jobs页后已知41未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-specified-compact-regular-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-ss-complete-positive-residue-proportion-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-specified-compact-regular-norm](results/R1082-a-specified-compact-elliptic-class-as-a-norm-from-a-regular-cyclic-degree-p-extension.md)：任指定原正compact底或负Z可成为某pure regular度p域的exact compact norm，faithful compact秩1且finite cor像恰该线；由真混二阶交替处方与MR奇偶给出，未称actual点。 正文4c53926b81ca8af8d92e0ded2f6ba4e0f822ab3c；执行端不可用期间依根8/17以Contents小文本发表。
+[original-ss-complete-positive-residue-proportion](results/R1082-a-positive-proportion-of-the-supersingular-residues-of-the-complete-137-robert-divisor.md)：原137全Robert除子下降真t双覆叠，目标为t0留数；至少(p−C)/4个额外根留数非零，指定高斯角下仍(p−C)/16个非零轨。完整目标和的跨轨抵消尚待。 正文5d42214e8b212a3940198efda6159af26d7c2d27；执行端不可用期间依根8/17以Contents小文本发表。
