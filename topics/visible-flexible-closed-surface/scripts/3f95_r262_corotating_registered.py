@@ -26,6 +26,7 @@ def main():
     parser.add_argument('--discover-common-fixture',action='store_true')
     parser.add_argument('--discover-common-metric',action='store_true')
     parser.add_argument('--discover-own-coorientation',action='store_true')
+    parser.add_argument('--release-initial-curvature',action='store_true')
     options,rest=parser.parse_known_args()
     sys.argv=[sys.argv[0],*rest]
     discovery=load('3f95_r262_discover_common_metric') if options.discover_common_fixture or options.discover_common_metric else None
@@ -35,6 +36,8 @@ def main():
         raise ValueError('discovery uses both actual surfaces and excludes fixed-reference curvature cones')
     if options.discover_own_coorientation and discovery is None:
         raise ValueError('own initial curvature branch requires free initial form discovery')
+    if options.release_initial_curvature and not options.discover_own_coorientation:
+        raise ValueError('initial curvature release requires the actual own-initial branch observer')
     own_branch=load('3f95_root_discovery_own_initial_branch') if options.discover_own_coorientation else None
     grouped=options.grouped_normal or options.compact_edge or discovery is not None
     def install_archive_reader(R):
@@ -70,6 +73,8 @@ def main():
                 discovery.install(C,value)
                 if own_branch:
                     own_branch.install(C,value)
+                    if options.release_initial_curvature:
+                        load('3f95_root_discovery_initial_curvature_release').install(C,value)
             if grouped:
                 edge=load('3f95_r262_corotating_compact_edge') if options.compact_edge else None
                 load('3f95_r262_corotating_grouped_normal').install(N,world_class,compare=require_fixture and not discovery,compact_module=edge,phase_products=discovery)
