@@ -1,0 +1,77 @@
+# R1248. A nonlinear boundary estimate on the macroscopic cap in the Wiener norm of the actual material angle
+
+**Result.** On either explicit positive spindle disk of R1243/R1245 write $S_*$ for the actual shape tensor, $U,T$ for the outward conormal and unit rim tangent, and $M_*=S_*(U,T)$, $C_*=S_*(T,T)$. Let $\|m\|_{\mathcal A}=\sum_{j\in2\mathbb Z}|\widehat m_j|$ use the **material angle $q$**. There are constants $\epsilon_*,B>0$, depending on this one disk, such that every real mean-zero $m$ in this space with $\|m\|_{\mathcal A}<\epsilon_*$ occurs in the exact positive-cap solution with boundary $M=M_*+m$. Its entire shape tensor and frame-normalized immersion satisfy
+$$
+ \|S-S_*\|_{C^0}+\|F-F_*\|_{C^2}\le B\|m\|_{\mathcal A}.                      \tag{1}
+$$
+There is a locally Lipschitz solution map in these norms, including continuous, nonsmooth Wiener data. With fixed $k_*>0$ the same assertions hold for the full real datum $P=P_*+m$, $P_*=(M_*+k_*)/C_*$, now without removing its mean and with a solved scalar $k$ satisfying $|k-k_*|\le B\|m\|_{\mathcal A}$. Smooth inputs give smooth solutions. In particular the cost in (1) of a single boundary harmonic is independent of its frequency. This estimate concerns the positive cap, not a remote second rim after crossing type.
+
+## 1. Put the actual material angle on the boundary
+
+Use the isothermal disk coordinate $\xi$ of the positive tensor $S_*$, centered at the material pole and normalized by the reflection axes. Its explicit initial plane coordinates are $(\phi/a,\int_0^u (1-a^2\sin^2 v)^{-1/2}dv)$ and its boundary is the real analytic oval of R1244. The Riemann map is analytic with nonzero derivative through the entire oval by local Schwarz reflection in straightened analytic arcs, also applied to the inverse. Thus actual $q$ as a function $\Theta$ of $\arg\xi$ is an orientation-preserving real analytic circle diffeomorphism of degree one. Normalize the angles so that $\Theta(\theta+\pi)=\Theta(\theta)+\pi$ and $\Theta(-\theta)=-\Theta(\theta)$.
+
+It would be incorrect to identify Wiener norms simply by composing with $\Theta$. Instead change the disk coordinate itself. The maps $\Theta_\tau(\theta)=\theta+\tau(\Theta(\theta)-\theta)$, $0\le\tau\le1$, have derivatives uniformly bounded away from zero. Their circle maps extend holomorphically and injectively to a common thin annulus, by periodic analytic continuation, the inverse function theorem and compactness. Extend the time-dependent generating vector field of these holomorphic maps using a radial cutoff supported away from zero and equal to one near the unit circle. Its time-one flow gives an oriented smooth disk diffeomorphism $z=\Psi(\xi)$, equivariant for the half-turn, identity near zero, holomorphic with nonzero derivative in a fixed rim annulus, and $\arg z=q$ on the boundary. The flow agrees with its holomorphic germ on a smaller collar, since all its intermediate collar trajectories remain in the region where the cutoff equals one. This coordinate is fixed throughout the estimate. In the intervening compact annulus it need not be conformal.
+
+In the original real $\xi$ chart write $S_*=a_0 I$. Write the actual difference tensor in the same Cartesian components as
+$$
+ S-S_*= hI+\begin{pmatrix}\Re w&-\Im w\\-\Im w&-\Re w\end{pmatrix}.
+$$
+Pull these three scalar functions, without changing their component convention, to the new $z$ chart. Pointwise equal determinant with positivity is exactly
+$$
+ h=\sqrt{a_0^2+|w|^2}-a_0.                                                      \tag{2}
+$$
+Taking the difference of the two actual Codazzi equations gives in $\xi$ coordinates
+$$
+ \bar\partial_\xi w=\partial_\xi h+B_0w+B_1\bar w+B_2h                         \tag{3}
+$$
+with smooth fixed coefficients, since the covariant derivatives differ from the component derivatives only by fixed Christoffel terms. In the parts where $z$ is holomorphic in $\xi$, the principal right side after the change is a smooth unit-modulus multiple of $\partial_z h$, which can equally be written as $\partial_z$ of a smooth multiplier times $h$ plus a zeroth-order term. In the middle write $t=\log|z|$ and $q=\arg z$. Dividing the coefficient of $w_t$ out of the transformed (3) gives a scalar $Lw=w_t+b(t,q)w_q$. The coefficient $b$ is smooth with $\Im b$ uniformly positive on the compact middle annulus; in the conformal case $b=i$. This follows from positivity of the Jacobian of the coordinate change and nonsingularity of the original Cauchy–Riemann symbol. The right side is $d_1 h_t+d_2 h_q$ plus zeroth-order terms. Subtraction of $d_1h$ from $w$ gives a divergence forcing $\partial_q(eh)$ and new zeroth-order terms. This last subtraction is used only in smaller middle charts where all multipliers are smooth and fixed.
+
+## 2. Linear estimate, including the pole and the nonconformal middle
+
+Fix $0<\alpha<1$. On the closed $z$ disk use the algebra of functions with continuous radial Fourier coefficients, with norm
+$$
+ \|w\|_X=|w(0)|+\sum_{j\in\mathbb Z}\sup_{0<r\le1}
+ r^{-\alpha}|w_j(r)-\boldsymbol 1_{j=0} w(0)|.
+$$
+Use the closed subspace where the weighted coefficients extend continuously to $r=0$, or its smooth closure when taking limits below. The underlying series converges uniformly. Convolution of absolutely summable sequences and expansion about the central constants prove the algebra/product bound. Smooth coefficients belong to $X$. On compact annuli its norm is equivalent to $\sum_j\sup_t |w_j(t)|$ for supported functions. Traces at $r=1$ are bounded into $\mathcal A$ (with all modes before restriction to the half-turn).
+
+Consider smooth solutions of (3) with general $h$, and boundary condition
+$$
+ \Re(cw)+d h+\lambda=\ell .
+$$
+Here $c=T_{\mathbb C}U_{\mathbb C}$ or $T_{\mathbb C}(U_{\mathbb C}-P_*T_{\mathbb C})$ in the original $\xi$ components and $c$ is then read as a function of actual $q$. Its winding is $2$ and it is smooth and nonvanishing. The scalar $\lambda$ is free. For the $M$ problem the exact zero interior equations and zero material mean will force $\lambda=0$. The fixed real $d$ accounts for the trace contribution. We claim
+$$
+ \|w\|_X+|\lambda|\le C\big(\|h\|_X+\|\ell\|_{\mathcal A}\big).                \tag{4}
+$$
+Only solutions need this estimate. To see it, first work in a conformal $z$ disk with principal operator $\bar\partial$. For $\bar\partial u=\partial h$ a radial mode $h_j$ contributes $u_{j-2}=h_j+v$ with
+$$
+ v'-(j-2)v/r=(2j-2)h_j/r .
+$$
+For $j\le1$ integrate the bounded solution from zero. The contribution of a constant central $h_0$ cancels exactly in $u_{-2}$. For $j\ge3$ impose $v(1)=0$ and integrate backwards. After division by $r^\alpha$ the respective integral constants for center-zero inputs are bounded by $|2j-2|/(2-j+\alpha)$ and $|2j-2|/(j-2-\alpha)$. For $j=2$ use $v(r)=2\int_0^r h_2(s)\,ds/s$, bounded by $2r^\alpha\|h_2/r^\alpha\|_\infty/\alpha$. This is where the center weight is essential. The resulting particular operator sends $X$ to $X$.
+
+For the zeroth-order right side $\bar\partial u=f$ use the equations $u_l'-l u_l/r=2f_{l+1}$, integrating from zero for $l\le0$ and from one for $l>0$, with the bounded choice at the center. This operator is compact $X\to X$. The weighted norm of its output on $|l|\gg1$ is at most $C/(1+|l|)$ times the input norm of the corresponding mode, by the two elementary integrals of the preceding paragraph with $f\,dr$ in place of $h\,dr/r$. For fixed $l$, bounded inputs give equicontinuity on every closed annulus and near zero the integral divided by $r^\alpha$ tends uniformly to zero (a possible $r|\log r|$ also suffices). Finite-mode Arzelà–Ascoli and the uniform tail bound prove compactness. These constructions are used for cutoffs supported either near the pole or near the circle, extended by zero in their missing part of the disk.
+
+The holomorphic free part has boundary operator $\Re(cH)$. Write $c=d_+(q)e^{2iq}a(z)$ at the boundary, with $d_+>0$ smooth and $a$ holomorphic, smooth and nonvanishing on the closed disk. Extend the argument of $c/e^{2iq}$ harmonically and use a conjugate to obtain $a$. All factors can be chosen half-turn invariant. On the even sector $\Re(e^{2iq}H)$ has range exactly the zero-mean real functions and zero kernel. Its inverse on that range uses the positive Fourier projection, a shift by two and holomorphic extension $r^j$, all bounded from $\mathcal A$ into $X$. With a free scalar in $\Re(cH)+\lambda=b_0$, division by $d_+$ fixes $\lambda$ uniquely by $\operatorname{avg}[(b_0-\lambda)/d_+]=0$. Thus the principal disk problem has a bounded inverse for its boundary lifting and scalar. Applied to a real radial cutoff times $w$ equal to $w$ near the true rim, this estimates that part and $\lambda$ by the stated data plus compact zeroth-order terms in $w$. The interior polar cutoff has zero boundary and uses the same estimate. Derivatives of both cutoffs are zeroth-order compact forcing. The cutoff supports may be chosen where $\Psi$ is conformal and their variational traces contain exactly the displayed multiplier $c$ at the true rim. Smooth products with $h$ are bounded data throughout.
+
+For clarity, on the compact middle annulus cover by a finite smooth partition in $(t,q)$ with supports sufficiently small. Freeze $b=b_*$ at the center of each chart. For $L_*=\partial_t+b_*\partial_q$, the Fourier resolvent on the real $t$ line for mode $j\ne0$ integrates from the decaying end and has kernel bounded by $\exp(-|j|\Im b_* |t-t'|)$. Consequently $L_*^{-1}\partial_q$ is bounded in the annular norm and $L_*^{-1}$ applied to compactly supported zeroth-order forcing is compact on any fixed compact observation annulus: its high-mode norm is $O(|j|^{-1})$ and each low mode gives equicontinuity. For $j=0$ integrate from the left edge of the support and restrict to the compact observation annulus. These integral choices exactly recover any compactly supported unknown from its differentiated forcing.
+
+Writing $v=w-d_1h$ on a middle chart,
+$$
+ L_*(\chi v)=\partial_q[\chi e h+(b_*-b)\chi v]
+                  +\text{smooth zeroth-order multiples of }w,h .
+$$
+One may multiply $b_*-b$ in this display by a bump equal to one on the support of $\chi$. Its norm $\sum_j\sup_t|\widehat{(b_*-b)\,\mathrm{bump}}_j|$ is $O(s)$ on boxes of side $s$ in $(t,q)$: its amplitude is $O(s)$ on an angular arc of length $O(s)$, and rescaled angular derivatives to any fixed order obey the same amplitude bound. Fourier integration by parts gives $C_Ns^2(1+|j|s)^{-N}$. Thus the term multiplying $\chi v$ is absorbed in the same chart, before adding the finite partition estimates. No smallness of $b-i$ over the entire disk is needed.
+
+Combining the three regions yields the right side of (4) plus a finite sum of norms of compact operators acting on $w$. The usual compactness contradiction removes this last sum. In detail, for normalized solutions with $h,\ell\to0$, take a subsequence Cauchy for all compact terms and the scalars. Apply the estimates to differences to get convergence in $X$. The limit solves the homogeneous original generalized Cauchy–Riemann equation and has real boundary trace $-\lambda$. It is smooth: in the original isothermal coordinate the bounded zeroth-order forcing has a Cauchy transform in $W^{1,p}$ for every finite $p$, and the residual holomorphic function has its real boundary problem with smooth multiplier. The harmonic conjugate preserves $C^\beta$ for $0<\beta<1$, so the solution is Hölder up to the rim; the corresponding Schauder or Cauchy bootstrap gives smoothness. Equivalently one can apply the similarity/sign argument of R1244 directly after this first lift. Its one-signed real boundary trace forces $w=0$, then $\lambda=0$, contrary to normalization. This proves (4) with the actual material angle on its right.
+
+## 3. The nonlinear solution and its physical size
+
+In a small $X$ ball, the convergent power series in (2) gives $\|h(w)\|_X\le c\|w\|_X^2$ and the appropriate Lipschitz difference bound with factor $c(\|w_1\|_X+\|w_2\|_X)$. For smooth $m$ use the path $tm$. For the $M$ trace its exact row has $\lambda=0$, $\ell=tm$. For $P$ it has $\lambda=k-k_*$ and $\ell=tm\,C$, since $M-M_* -P_*(C-C_*)+(k-k_*)=tm C$. The remaining $tm(C-C_*)$ is a product on the boundary with norm at most $c\|m\|_{\mathcal A}(\|w\|_X+\|h\|_X)$. Start with R1244 at $t=0$. On the smooth branch, (4) and the quadratic bound absorb both nonlinear terms at a first crossing of a sufficiently small fixed $X$ ball. This gives (1) uniformly in frequency. The solution cannot end earlier in $t$: the resulting physical trace bound ensures uniform ellipticity, $k$ stays positive, and the one-sided compactness argument of R1246 §3 applies to this one smooth profile. Its higher derivative constants may depend on that profile. For the characteristic boundary shear one need not assume $P_*>0$: the trace-free boundary equation has everywhere nonzero target-plane gradient on each compact positive range. Indeed in the rotated coordinates $w=X+iY$, the equation is $-Y+k-P(h-X)=0$, whose gradient cannot vanish since $(X,Y)/h$ has norm uniformly smaller than one and $|(P,-1)|>|P|$. A global smooth graph is obtained along the direction $(P,-1)/\sqrt{1+P^2}$, along which the derivative is at least $\sqrt{1+P^2}-|P|$. Its change of coordinates is an oriented shear after this smooth rotation. This supplies the zero Dirichlet component for the R1246 estimate even through $P=0$. Thus the smooth branch reaches $t=1$.
+
+Apply the same linear estimate to differences of two sufficiently small solutions. Equation (2) and the product estimate absorb terms with a factor of ball radius, giving genuine Lipschitz dependence in $X$ and of the solved scalar on the $\mathcal A$ input. Fourier polynomial density extends the result to every stated Wiener datum. The shape tensors converge uniformly. The frame-normalized Gauss–Weingarten integration of the smooth solutions on the fixed disk then gives convergence of the frames in $C^1$ and the positions in $C^2$: first use ODE stability on a bounded path system in regular charts for $C^0$ frame convergence, and then use the actual frame and Gauss equations for all first frame and second position derivatives. In particular the limiting maps are true $C^2$ isometries, including the regular pole and the original $2\pi$ deck. For a small enough ball they are embeddings by openness on this compact reference disk. This construction gives the local Wiener solution and uniqueness among solutions in this small Wiener ball.
+
+For two mirror axes use
+$$
+ m(q)=a_n\sin(4nq)+b_n\sin((4n+2)q).
+$$
+It has zero material mean and the correct parity for $M$. At $q=0,\pi/2$ its derivatives are $4na_n+(4n+2)b_n$ and $4na_n-(4n+2)b_n$. Any two real changes of these slopes can therefore be made exactly, with $\|m\|_{\mathcal A}=O(n^{-1})$ for fixed changes. The complete cap changes by $O(n^{-1})$ in $C^2$. The statement concerns the true incoming torsion derivative and its Gauss–Codazzi response at the rim. It does not assign the second boundary function independently. On a positive-to-negative transition of fixed width the elliptic Cauchy evolution can amplify high harmonics; the bound above does not give a uniform control through such a transition or through a further positive return. Nor does an arbitrarily steep boundary derivative alone supply a finite turn angle.

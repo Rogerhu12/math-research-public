@@ -1,0 +1,138 @@
+# JSON syntax is a YAML subset; this workflow performs administration only.
+{
+  "name": "Run157 administrative recovery of the twelve original uploads",
+  "run-name": "Run157 preserve original parents and repair receipts",
+  "on": {
+    "workflow_dispatch": {
+      "inputs": {
+        "admin_source_commit": {
+          "description": "Reviewed independent immutable A2 commit containing the complete fix and recovery sources",
+          "required": true,
+          "type": "string"
+        },
+        "continuation_ref": {
+          "description": "Root-owned dedicated branch fixed to the same A2 commit for the normal unchanged-source workflow",
+          "required": true,
+          "type": "string"
+        }
+      }
+    }
+  },
+  "permissions": {
+    "contents": "write",
+    "actions": "write"
+  },
+  "concurrency": {
+    "group": "run157-original-chain-46570754223",
+    "cancel-in-progress": false
+  },
+  "env": {
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "RUN157_SOURCE_COMMIT": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+    "RUN157_ADMIN_SOURCE_COMMIT": "${{ inputs.admin_source_commit }}",
+    "RUN157_ROOT_RUN": "46570754223",
+    "RUN157_PHASE": "design",
+    "RUN157_SEED": "0",
+    "RUN157_PARENT_RUN": "",
+    "RUN157_PARENT_ATTEMPT": "1",
+    "RUN157_PARENT_PHASE": "",
+    "RUN157_ADMIN_DISPATCH_REF": "${{ inputs.continuation_ref }}",
+    "RUN157_ADMIN_WORKFLOW_NAME": "visible-larger-run157-curved-caps.yml"
+  },
+  "jobs": {
+    "recover": {
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 60,
+      "env": {
+        "GITHUB_TOKEN": "${{ github.token }}",
+        "RUN157_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run157-recover-original-uploads.yml",
+        "RUN157_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run157/run157-admin-config.json",
+        "RUN157_OUTPUT": "${{ github.workspace }}/scientific/run157-recovery"
+      },
+      "steps": [
+        {
+          "name": "Check out the immutable complete scientific input",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+            "path": "scientific",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run157-curved-cap-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/scripts/run157_curved_caps/"
+          }
+        },
+        {
+          "name": "Check out the separately identified administrative executor",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ inputs.admin_source_commit }}",
+            "path": "administrative",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run157/\n/.github/workflows/visible-larger-run157-curved-caps.yml\n/.github/workflows/visible-larger-run157-recover-original-uploads.yml"
+          }
+        },
+        {
+          "name": "Select the exact original Python runtime",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Recover all actual original uploads and original completion receipts",
+          "id": "recover",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run157/run157_recover_original_uploads.py --request topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json --config ../administrative/.github/administrative/visible-larger-run157/run157-admin-config.json --out run157-recovery"
+        },
+        {
+          "name": "Preserve the full control map and every restored original member",
+          "id": "control",
+          "if": "${{ always() && steps.scientific.outcome == 'success' && steps.administrative.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run157-control-{0}-{1}-{2}', env.RUN157_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run157-recovery/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6,
+            "include-hidden-files": true
+          }
+        },
+        {
+          "name": "Dispatch only the actually required original continuation after control upload",
+          "id": "dispatch",
+          "if": "${{ steps.recover.outcome == 'success' && steps.recover.outputs.dispatch_needed == 'true' && steps.control.outcome == 'success' && steps.control.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "env": {
+            "RUN157_CONTROL_ARTIFACT_ID": "${{ steps.control.outputs.artifact-id }}",
+            "RUN157_CONTROL_ARTIFACT_DIGEST": "${{ steps.control.outputs.artifact-digest }}"
+          },
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run157/run157_after_upload.py dispatch-wave --request topics/visible-flex-larger-amplitude/computations/run157-curved-cap-request.json --config ../administrative/.github/administrative/visible-larger-run157/run157-admin-config.json --out run157-recovery"
+        },
+        {
+          "name": "Preserve any actual administrative dispatch receipt",
+          "if": "${{ always() && steps.recover.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run157-recovery-dispatch-{0}-{1}-{2}', env.RUN157_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run157-recovery/actual-dispatch-receipt.json\nscientific/run157-recovery/actual-dispatch-publication-error.json",
+            "if-no-files-found": "warn",
+            "retention-days": 90,
+            "compression-level": 0
+          }
+        }
+      ]
+    }
+  }
+}
