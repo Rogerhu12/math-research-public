@@ -1,0 +1,122 @@
+name: Held10 unprojected angular spectra of every actual coupled 977 annular return
+'on':
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-selected977-spectrum.yml']
+  workflow_run:
+    workflows: ['Held10 genuine joint metric and trace changes at the refined 977 point']
+    types: [completed]
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: held10-refined977-joint-spectra-46717033002
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  check:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.id == 46717033002
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    outputs:
+      earned: ${{ steps.point.outputs.earned }}
+      joint: ${{ steps.source.outputs.joint }}
+    steps:
+    - id: source
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const repo = context.repo
+          const run_id = 46717033002
+          const rec = (await github.rest.actions.getWorkflowRun({...repo,run_id})).data
+          if (rec.head_sha !== '88fec1e79cde94d761b339bd7f12a066e71662ca') throw Error('Unexpected originating 977 design code')
+          if (rec.status !== 'completed') { core.setOutput('joint',''); return }
+          const all = (await github.rest.actions.listWorkflowRunArtifacts({...repo,run_id,per_page:100})).data.artifacts
+          const a = all.find(x=>x.name==='held10-977-original-joint-pairs-46717033002'&&!x.expired)
+          if (!a) { core.setOutput('joint',''); return }
+          core.setOutput('joint',a.id.toString())
+          core.info('Originating actual pair archive '+a.id+' '+a.digest)
+    - if: steps.source.outputs.joint != ''
+      uses: actions/download-artifact@v4
+      with:
+        artifact-ids: ${{ steps.source.outputs.joint }}
+        run-id: '46717033002'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - id: point
+      env:
+        INPUT_ART: ${{ steps.source.outputs.joint }}
+      run: |
+        python - <<'GATE'
+        import json,os
+        from pathlib import Path
+        q=Path(os.environ['RUNNER_TEMP'])/'joint/joint-977-return/handoff.json'
+        data=json.loads(q.read_text()) if os.environ['INPUT_ART'] and q.is_file() else {}
+        hist=q.parent/'annuli/history.json'
+        rows=json.loads(hist.read_text()) if q.is_file() and hist.is_file() else []
+        paid=[x for x in rows if x.get('accepted') and x['fraction']>0]
+        if paid:assert data['source_cut']=='f235087748ca70d54c1d297664b9ba5b581af57446a13c3d283291de134866c9'
+        print('Earned original nonzero fractions',[x['fraction'] for x in paid])
+        with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('earned='+str(bool(paid)).lower(),file=f)
+        GATE
+  readbacks:
+    needs: check
+    if: needs.check.outputs.earned == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: ${{ needs.check.outputs.joint }}
+        run-id: '46717033002'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15518016044'
+        run-id: '46703800212'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/fine
+    - name: Read the repository rules and compare the physical angle spectrum at identical material radii
+      run: |
+        git fetch --filter=blob:none --depth=1 --no-tags origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python -u "$TOPIC/scripts/resume_a1252693/geometry/radial977_joint_spectrum.py" --root "$RUNNER_TEMP"
+    - if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-all-returned-977-angular-spectra-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/joint-977-spectra
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
