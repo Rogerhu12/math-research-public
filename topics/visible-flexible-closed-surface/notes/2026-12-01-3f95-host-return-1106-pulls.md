@@ -1,3 +1,8 @@
+# 11:06宿主恢复后的实际双pull
+
+旧scratch未挂载；根恢复普通Git。完整记录本题规则读取及获授权的双HEAD。
+
+- 2026-12-01 11:10 UTC：公939df4034488b965bf9dffceaed90539458ce8dd；私3881511cde09749ca3722a7374aeee01cb30a80e；三README无变化，自己的QUEUE仍本会话进行中。
 
 - 11:10后公仓单次pull/rebase成功HEAD 7c3c504801e8173470b748f0c94e729b99089450：两公开README无变化；配对私fetch暂报invalid index-pack后继续普通Git重试，尚不记作双pull成功。
 
@@ -12,3 +17,7 @@
 - 2026-12-01 11:46 UTC：公8af96a0d7dd18dbe463345d5f4da9f85a614da51；私2cd7c2a8e0fbc51f14c65977de6ea744008db098；三README无变化，本题QUEUE仍本会话进行中。
 
 - 2026-12-01 11:47 UTC：公b26a5bfdd9072ea195fd89da20bc81b4a09893ac；私33743390c2625ce3a8afede88caa4a8d56738855；三README无变化，本题QUEUE仍本会话进行中。
+
+- 私仓成功恢复pull：f603a0f3dd6c2c23749c84ae4f425b66d2da94e2；随后启用锥形稀疏索引后再实际pull至7eda1724f7c81ebe18b1e098c773784c28438b69，私根README仍ed9da425aff9f33396e31bb43abfdf086c20f3f7、本题QUEUE未变。
+
+- 根普通pull/rebase实际完成HEAD 1ffa55e3c2d2b78f8d9c9e37b11c7b68186cc5cf；两公开README的已读blob无变化（恢复后reflog补全）。
