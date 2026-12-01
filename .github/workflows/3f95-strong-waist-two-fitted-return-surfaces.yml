@@ -1,0 +1,147 @@
+name: 3f95 analytic moving wings with separately fitted inner and outer surfaces
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/3f95-strong-waist-two-fitted-return-surfaces.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-strong-waist-two-fitted-return-surfaces
+  cancel-in-progress: false
+jobs:
+  rich:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 89e1dc1a70642fbced330d843891b31e07a38eca
+          fetch-depth: 1
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flexible-closed-surface/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - id: rules_and_deps
+        name: Read both repositories and prepare the actual moving cuff
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          S="$GITHUB_WORKSPACE/$topic/scripts"
+          W="$RUNNER_TEMP/physical"
+          printf 'S=%s\nW=%s\n' "$S" "$W" >> "$GITHUB_ENV"
+          mkdir -p "$W" "$RUNNER_TEMP/ancestor"
+          test -n "$PRIVATE_READ_TOKEN"
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          pub="$RUNNER_TEMP/public-rules"
+          priv="$RUNNER_TEMP/private-rules"
+          env -u PRIVATE_READ_TOKEN git clone --quiet --filter=blob:none --single-branch -b main --sparse "https://github.com/$GITHUB_REPOSITORY.git" "$pub"
+          env -u PRIVATE_READ_TOKEN git -C "$pub" sparse-checkout set --no-cone /README.md "/$topic/README.md"
+          git -c credential.helper= -c credential.helper="$helper" clone --quiet --filter=blob:none --single-branch -b main --sparse https://github.com/Rogerhu12/math-research.git "$priv" >/dev/null 2>&1
+          git -C "$priv" -c credential.helper= -c credential.helper="$helper" sparse-checkout set --no-cone /README.md /QUEUE.md >/dev/null 2>&1
+          cat > "$RUNNER_TEMP/guard" <<'BASH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          pub="$RUNNER_TEMP/public-rules"
+          priv="$RUNNER_TEMP/private-rules"
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          rules() {
+            env -u PRIVATE_READ_TOKEN git -C "$pub" -c merge.stat=false pull --quiet --rebase origin main
+            test "$(git -C "$pub" rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+            test "$(git -C "$pub" rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$priv" rev-parse HEAD:README.md)" = ed9da425aff9f33396e31bb43abfdf086c20f3f7
+            git -C "$priv" -c credential.helper= -c credential.helper="$helper" -c merge.stat=false pull --quiet --rebase origin main >/dev/null 2>&1
+            date -u
+            git -C "$pub" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
+            git -C "$priv" rev-parse HEAD HEAD:README.md
+            test "$(git -C "$pub" rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+            test "$(git -C "$pub" rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$priv" rev-parse HEAD:README.md)" = ed9da425aff9f33396e31bb43abfdf086c20f3f7
+            grep -q 3f95e8ce "$priv/QUEUE.md"
+          }
+          rules
+          if (( $#==0 )); then exit 0; fi
+          setsid env -u PRIVATE_READ_TOKEN "$@" &
+          child=$!
+          trap 'kill -- -"$child" 2>/dev/null || true' EXIT
+          tick=$((SECONDS+2200))
+          while kill -0 "$child" 2>/dev/null; do
+            if (( SECONDS>=tick )); then
+              rules
+              tick=$((SECONDS+2200))
+            fi
+            sleep 8
+          done
+          wait "$child"
+          trap - EXIT
+          BASH
+          chmod +x "$RUNNER_TEMP/guard"
+          "$RUNNER_TEMP/guard"
+          env -u PRIVATE_READ_TOKEN python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Bind the motion on the selected positive branch and rebuild the actual exterior field
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_short_waist_cooriented_full_xyz.py" --spans 16 --degree 13 --steps 8 --rad 33 --angles 74 --out "$W/f16.npz"
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_short_waist_cooriented_full_xyz.py" --warm "$W/f16.npz" --spans 32 --degree 21 --steps 9 --rad 53 --angles 103 --out "$W/f32.npz"
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_short_waist_cooriented_priced.py" --warm "$W/f32.npz" --spans 64 --degree 31 --rad 75 --angles 111 --sites 9 --steps 5 --out "$W/p64.npz"
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_short_waist_elliptic_exchange.py" "$W/p64.npz" "$W/elliptic64.npz" --steps 2
+      - name: Fit both outer walls across the moving equator and observe fifteen independent phases
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_reciprocal_free_opening.py" --exterior "$W/elliptic64.npz" --out "$W/reciprocal-free-opening.npz" --steps 9
+      - name: Grow both reflected Cartesian Cauchy wings to the actual inner return at higher spatial and temporal resolution
+        id: donor
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_analytic_cauchy_reference.py" "$W/elliptic64.npz" "$W/reciprocal-free-opening.npz" "$W/analytic-inner" --end .845 --cut .82 --reflect --levels 240/240/1024/13
+          test -s "$W/analytic-inner/analytic-240-240-13.npz"
+      - name: Derive the central latitude velocity directly at each actual phase and compare three real lateral choices
+        id: mean
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_continuous_phase_mean_velocity.py" "$W/elliptic64.npz" "$W/reciprocal-free-opening.npz" "$W/analytic-inner/analytic-240-240-13.npz" "$W/unused.npz" --analytic --steps 0 | tee "$W/mean.log"
+          python -c 'import json,sys; from pathlib import Path; f=[json.loads(x) for x in Path(sys.argv[1]).read_text().splitlines() if x.startswith("{")]; print("LATERAL="+str(next(x["horizontal"] for x in reversed(f) if x.get("stage")=="continuous-phase-latitude-terminal")))' "$W/mean.log" >> "$GITHUB_ENV"
+      - name: Solve the signed inner equator in genuine clamped Cartesian modes
+        id: center
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_clamped_inner_equator.py" "$W/elliptic64.npz" "$W/reciprocal-free-opening.npz" "$W/analytic-inner/analytic-240-240-13.npz" "$W/center.npz" --analytic --horizontal "$LATERAL" --spans 20 --modes 8 --phases 9 --steps 6
+      - name: Continue the real reflected rim in the measured meridian normal and solve the full outer wall
+        id: outer
+        if: ${{ !cancelled() && steps.mean.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_normal_directed_exterior.py" "$W/elliptic64.npz" "$W/reciprocal-free-opening.npz" "$W/analytic-inner/analytic-240-240-13.npz" "$W/outer.npz" --analytic --horizontal "$LATERAL" --steps 8 | tee "$W/outer.log"
+      - name: Observe all six combined charts through 25 independent phases and evaluate the circle-pose constraints
+        if: ${{ !cancelled() && steps.center.outcome == 'success' && steps.outer.outcome == 'success' }}
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/guard" python -u "$S/3f95_strong_waist_two_fitted_return_surfaces.py" "$W/elliptic64.npz" "$W/reciprocal-free-opening.npz" "$W/analytic-inner/analytic-240-240-13.npz" "$W/center.npz" "$W/outer.npz" "$W/mean.log" "$W/outer.log"
