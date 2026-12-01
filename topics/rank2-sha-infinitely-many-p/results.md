@@ -403,3 +403,5 @@
 已证明：逐真137剪切施原χ投影恰−χ(a)χ(uv)/136，双投影只给原目标的单位倍；未投影仍含真实order68角色，Jacobi系数p单位。保持原外tame标、用Gaussian-only规范代表时，四单位地方型迫θ=θ′、ordθ|4，只得y²=x³−137^e x四类；odd e完整2同源下降给秩≤1，e1点(−4,22)非挠，唯一可rank≥2者仍原e2。另同时改变两侧属扭是新source，未被该局部分类排除。 [完整证明](results/R1082-the-elliptic-components-of-the-137-shear-tests.md)。
 
 已证明：原双惰q及完全split研究p下，交换后的critical Gaussian型HT边界逐真实η分解为L(πd,η,1)L(πd,ηχ−7,1)，level=32·137^(0或2)·q^(0或2)给根号比−1，d=1/137与平凡η全覆盖。因此完整整Katz阵列恰零；原K型noncritical测度并未同一化，ordinary reduction也不能把不同CM场的椭圆平方等源。 [完整证明](results/R1082-the-critical-gaussian-katz-row-vanishes-at-every-angle-after-the-plane-swap.md)。
+
+已证明：同一split研究p、双惰q可另施Gaussian p处完全split并同时检测E7/E959两实际点，保原K环digit与E1 relaxed参考。原Robert smoothing(11)恰−132单位；native rank1有限–奇异及PT迫真正critical Katz首矩估价bD=sD−tD≥0，独立q和深度。保全部tame p商后Yager–Coleman真整同构无1/p^a损失；a>max sD时至多bD个完整order层消失，足够深共同中央角非零。 [完整证明](results/R1082-two-simultaneous-gaussian-katz-first-moments-on-the-complete-double-inert-circle.md)。
