@@ -544,3 +544,5 @@
 - [Nine natural labels on the changed physical root input](results/R317-nine-natural-root-labels-on-the-complete-changed-high-input.md)：新GΓ/T97的97:105同一IY九维预算：四真全负列并五原odd+原完整γ短even，106∞奇/偶<9.536e−8/9.176e−9。完整高<.014954920、raw<.050021076、各mean<.004711412。
 
 - [两片负根全域的双端真实Hermite试探](results/R309-double-matched-Hermite-trial-on-both-negative-root-pieces.md)：在原七轴补上以同一有限自然试探贯穿2549+2548，两端完整混合状态匹配，额外两跳严格为零；实心Airy全71带接完整预J/后J/均值，有限体两片合<1417160.069。
+
+- [整片真实无穷首修正源的径向平均](results/R318-radially-integrated-actual-infinite-numerator-on-the-adjacent-negative-piece.md)：在真2548逐格演化同几何振幅之差的完整两径向导，原Nraw条带平均<(13933.326,77522638.056)，只使原预J同费乘<.131056。R307零/8/16/128新增轴的整三项∞分别<.525906/.118988/.056795/.008227。
