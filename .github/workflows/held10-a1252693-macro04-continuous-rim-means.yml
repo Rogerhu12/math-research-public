@@ -1,0 +1,145 @@
+name: Held10 continuous Frenet rim means at the actual 0.4 field
+'on':
+  workflow_run:
+    workflows: ['Held10 frozen 0.4 metric annular curvature and shoulder diameter']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch: {}
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: held10-macro04-rim-means-46691416299
+  cancel-in-progress: false
+jobs:
+  means:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 46691416299 && github.event.workflow_run.head_sha == '5e63825dfc3578722e3beadde2331ecce30fe561') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - name: Read both current public rules and recover the pinned numerical sources
+      run: |
+        mkdir -p "$RUNNER_TEMP/science" "$RUNNER_TEMP/calculation"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/science/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 python-flint==0.9.0
+        python - <<'SOURCES'
+        import base64,hashlib,json,os,subprocess,urllib.request
+        from pathlib import Path
+        out=Path(os.environ['RUNNER_TEMP'])/'calculation'
+        source=Path(os.environ['TOPIC'])/'scripts/resume_a1252693/twofold'
+        signed={'e459_continuous_rim_means.py':'dd8ae9a8e6373092fca3641594d65fc590ffc644',
+                'e459_exact_scalar_rim.py':'5a066c927ee86d77f8b786a37c1d3c189f1b47ac',
+                'e459_scalar_rim_certificate.mjs':'bf8c705cf223c8a657ab4cd8a39a380daf04d2f9'}
+        for name,sha in signed.items():
+            local=source/name
+            if local.exists() and subprocess.check_output(['git','hash-object',str(local)],text=True).strip()==sha:
+                data=local.read_bytes()
+            else:
+                result=subprocess.run(['git','cat-file','blob',sha],capture_output=True)
+                if result.returncode==0:data=result.stdout
+                else:
+                    req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+sha,
+                                               headers={'Accept':'application/vnd.github+json','User-Agent':'held10-source-recovery'})
+                    with urllib.request.urlopen(req,timeout=30) as f:obj=json.load(f)
+                    if obj['sha']!=sha or obj['encoding']!='base64':raise ValueError('Different original Git object')
+                    data=base64.b64decode(obj['content'])
+            if hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()!=sha:raise ValueError(name)
+            (out/name).write_bytes(data)
+        (out.parent/'science/source-blobs.json').write_text(json.dumps(signed,indent=2)+'\n')
+        SOURCES
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-macro04-annulus-certificate-46691416299
+        run-id: '46691416299'
+        github-token: ${{ github.token }}
+        path: ${{ runner.temp }}/returned-annulus
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - name: Bind and independently reproduce the returned exact physical endpoint
+      run: |
+        python - <<'BIND'
+        import hashlib,json,os,subprocess,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);stage=r/'science';code=r/'calculation';up=r/'returned-annulus';joint=r/'joint'
+        def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+        def one(name):
+            paths=[p for p in up.rglob(name) if p.is_file()]
+            if len(paths)!=1:raise ValueError(f'Expected one paid {name}, observed {paths}')
+            return paths[0]
+        exact=one('exact-scalar-rim.json');bands=one('scalar-rim.json')
+        if exact.parent!=bands.parent:raise ValueError('The two original signed trace receipts came from different parents')
+        manifest=exact.with_name('manifest.json')
+        if manifest.is_file():
+            hashes=json.loads(manifest.read_text())
+            for p in [exact,bands]:
+                if hashes[p.name]!=digest(p):raise ValueError('Upstream numerical receipt changed')
+        subprocess.run([sys.executable,code/'e459_exact_scalar_rim.py','--joint-artifact',joint,'--out',stage/'exact-scalar-rim.json'],check=True)
+        with (stage/'scalar-rim.json').open('w') as out:
+            subprocess.run(['node',code/'e459_scalar_rim_certificate.mjs',joint/'coupled-target-002/joint-readback.json'],stdout=out,check=True)
+        for original in [exact,bands]:
+            if original.read_bytes()!=(stage/original.name).read_bytes():raise ValueError('Independent reproduction differs: '+original.name)
+        binding={'joint_run':46669413676,'joint_artifact':15507745739,'macro_run':46691416299,
+                 'macro_commit':'5e63825dfc3578722e3beadde2331ecce30fe561','macro_artifact':'held10-macro04-annulus-certificate-46691416299',
+                 'endpoint_sha256':digest(exact),'bands_sha256':digest(bands),'upstream_manifest_sha256':digest(manifest) if manifest.exists() else None}
+        (stage/'binding.json').write_text(json.dumps(binding,indent=2)+'\n')
+        print('ACTUAL_PAID_ENDPOINT',json.dumps(binding),flush=True)
+        BIND
+    - name: Enclose both continuous physical Frenet means
+      timeout-minutes: 31
+      run: |
+        timeout --signal=TERM --kill-after=15s 30m python -u "$RUNNER_TEMP/calculation/e459_continuous_rim_means.py" \
+          --joint-artifact "$RUNNER_TEMP/joint" --endpoint-return "$RUNNER_TEMP/science/exact-scalar-rim.json" \
+          --out "$RUNNER_TEMP/science/continuous-rim-means.json"
+    - name: Read current rules and identify the paid scalar receipts
+      if: always()
+      run: |
+        mkdir -p "$RUNNER_TEMP/science"
+        if test -d "$RUNNER_TEMP/rules"; then
+          git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/science/rules-read-heads.txt"
+        fi
+        python - <<'STATUS'
+        import hashlib,json,os
+        from pathlib import Path
+        s=Path(os.environ['RUNNER_TEMP'])/'science'
+        files={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in s.iterdir() if p.is_file()}
+        print('PAID_SCALAR_RECEIPTS',json.dumps(files),flush=True)
+        (s/'manifest.json').write_text(json.dumps(files,indent=2)+'\n')
+        STATUS
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-macro04-continuous-rim-means-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/science/
+        retention-days: 90
+        if-no-files-found: error
