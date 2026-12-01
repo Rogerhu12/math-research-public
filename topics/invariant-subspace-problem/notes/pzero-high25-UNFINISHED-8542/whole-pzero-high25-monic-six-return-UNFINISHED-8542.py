@@ -73,4 +73,7 @@ def attach_true_position_tower(runtime,ordinary,lower,child,substitution,actual_
               dict(physicalSelection=physical,allLowerFees=fees,
                    trueN3N4Parent=actual_RA,positionOrigin=inverse_position,
                    ordinaryMonic=result))
-    return lower.tower(child,result)
+    upper=lower.tower(child,result)
+    upper.origin.update(actualPositionPayment=inverse_position,evaluationUnit=unit,
+                        originalRA=actual_RA,allLowerCoefficientFees=fees)
+    return upper

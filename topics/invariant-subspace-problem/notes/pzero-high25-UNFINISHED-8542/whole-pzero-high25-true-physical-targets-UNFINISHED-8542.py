@@ -73,7 +73,7 @@ def make_true_25_targets(runtime,ordinary,models,scales,transport,A,swapped):
         target=p["kappa"]*m["mean"][j] if j==2 else m["mean"][j]
         parent(key,lifted(old).scale(multiplier),target,"scaled original mean component",
                dict(old=old,component=j,weight=multiplier,rawTrace=frame["physicalTrace"]))
-    for degree,off,coeff,indices in ((15,0,P,range(6,14)),(10,16,N,(8,))):
+    for degree,off,coeff,indices in ((15,0,P,range(16)),(10,16,N,range(11))):
         for k in indices:
             h=C(rows,labels)
             factors=[]
@@ -108,6 +108,7 @@ def make_true_25_targets(runtime,ordinary,models,scales,transport,A,swapped):
             fees.append(h)
         nodes[tag]=dict(position=xyz,**{"lambda":lam},coordinateDefects=fees)
     right=dict(parameters=p,rows=g,Q=Q,vB=vB,vC=vC)
-    result=dict(right=right,parents=output,nodes=nodes,edgePayment=pay,geometry=branch_record)
+    result=dict(right=right,parents=output,nodes=nodes,edgePayment=pay,geometry=branch_record,
+         translatedKernelDifference=divided,selectedK=K,originalAParent=abr)
     runtime["remember"]("TRUE_25_PHYSICAL_RIGHT_TARGETS_IN_ONE_ACTUAL_33_CHART",result)
     return result

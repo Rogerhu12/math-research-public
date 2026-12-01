@@ -95,7 +95,10 @@ def make_whole_runtime(start_ns, clocks, limits, flint, streams, module_pins):
         "Kernel":("ring","field","label","model_records","monic","restrictions",
                   "field_model","field_record","projector","projection_model","divisors","generators"),
         "X":("i",),"Certificate":("generators","labels","c","value"),
-        "Pair":("left","right","difference")
+        "Pair":("left","right","difference"),
+        "Scope":("kernel","E","idem_error","model_payments","origin"),
+        "Value":("finite","raw","canonical","fee","origin"),
+        "JetPolynomial":("terms",)
     }
     def hash_graph(mathematical_roots):
         tick()

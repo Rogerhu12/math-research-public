@@ -28,7 +28,12 @@ def make_original_scales(runtime, ordinary, models, physical):
         for k,c in coefficients.items():
             total=total+parent_sources[k].scale(c)
         return total
+    old_unit_cache={}
     def parent_unit(canonical,role,x,mapping,parent_sources):
+        # The same literal old witness is used in every descendant chart.
+        key=(canonical,role,x.i,tuple((str(k),v.value.i,tuple(a.i for a in v.c))
+                                       for k,v in parent_sources.items()))
+        if key in old_unit_cache:return old_unit_cache[key]
         # Referent is the fixed published ordinary identity in the indicated
         # source frame. Both the target operand and each actual source image
         # are bound before forming its witness, error and cofactor nodes.
@@ -42,7 +47,9 @@ def make_original_scales(runtime, ordinary, models, physical):
                         actualSourceImages=source_images,actualOperand=x,witness=w,
                         originalError=original_error,allTagImages=tags)
         pulled.bind(one-w*x,role,"literal published ordinary inverse certificate",provenance)
-        return dict(operand=x,witness=w,error=pulled,binding=provenance)
+        out=dict(operand=x,witness=w,error=pulled,binding=provenance)
+        old_unit_cache[key]=out
+        return out
     def choose(n,k):
         result=1
         for i in range(1,k+1):result=result*(n-i+1)//i

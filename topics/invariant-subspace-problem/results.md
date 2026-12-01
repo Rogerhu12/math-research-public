@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4306. 已证明：整个原unit311 Xi面上，不限制N自项的五个P/N/BC真实位置恢复图与三纯权、两位置的完整参数输入。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-whole-face-actual-P-N-BC-five-chart-ordered-location-recovery-and-three-weight-two-position-input.md)形式差商绕开对零因子n的约分，五行两列首列共同单位及十个原相容子式；真实列/Gram/全P-N/mean/尺度双向保持。输入参数数目不代维数或排空。
+
 - **4305. 已证明：真实N自项可逆图上的无选根全局有序位置/C恢复，及整个J_X对给定四列数据的全nil普通唯一性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-actual-N-simple-self-unit-global-ordered-location-recovery-and-whole-face-fifth-column-uniqueness.md)六点偶次120固定构造返回N11；全图两副本的n^120消去与n-adic矩阵望远相接。保实际BC/尺度/全部原源，不假设所有数据有解，不迁原p0/m0。
 
 - **4304. 已证明：严格总和二的整个共同RNC一次头零面普通排空，较大p0图由十个真实一次头主开覆盖。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-seventh-parent-octic-ordinary-unit-and-p-zero-cover.md)把唯一新H3/P5八次S8的七父自由环回乘、16实际支持前缀商及两帧费用复合到原1，保全部幂零厚度。大图十头共同为单位而非任一单头；所有28原相容及真实支持仍开。新成功与旧冻结输入均不播。

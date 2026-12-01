@@ -52,6 +52,11 @@ def make_physical_33(runtime, ordinary, models):
                      role="original Frobenius trace, curve scale or jet chart",
                      canonical=("e75f291baea3e8b5fa317966a8672289845d81d4",
                                 "9413797175cdfbafde1db3a5acb1710a89ddfb60")))
+        sep=f["x"]-f["y"]
+        primitive_units["xMinusY"]=ordinary["inverse"](sep,dict(
+            kind="original-separated-simple-support",canonical="9413797175cdfbafde1db3a5acb1710a89ddfb60",
+            equation="(32)-(34)",actualOperand=sep,physicalB=(one+f["A"]*f["x"],f["x"]),
+            physicalC=(one+f["A"]*f["y"],f["y"]),permittedAtEitherIndividualZero=True))
         K=fixed_raw_kernel()
         A,x,y=(f[k] for k in ("A","x","y"))
         g,lam,beta,alpha,dg=(f[k] for k in ("gamma","lambda_g","beta_g","alpha_g","delta_g"))
