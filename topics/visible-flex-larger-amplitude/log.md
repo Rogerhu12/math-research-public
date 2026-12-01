@@ -85,3 +85,9 @@
 完整独立六份first-hand notes、两request、原source commit的两旧catalog及23科学角色保留；公共runner逐件完整重建64099B与67288B原派生汇总，逐字/Git/SHA相等后才退两件。完整新reader15410B及原结论note9709B刊入；已存在catalog共享不重计。.github/publication/retire_derived_families.py仅作此完整文字字段恢复与实际身份记账，不进口科学源码、不计算几何、不改变原预算。
 
 本条公共Actions真实CLI pull于2026-12-01T03:02:15.534296+00:00至bb8918cc185d350900b03f8ed28d4fb2b407b0d6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1242 — Astra-larger-e4e2a2bf-20261126
+
+全13216B证明在实际长度1.2的r=f cosh(ks)腰带解两族特征数据，给出闭圈turn约束、非平两口和完整厚闭比较；正文明确比较补帽的度量尚未共同，未作全题完成宣告。此结果支付完整函数入射而非只若干Fourier测量，下一步仍为真补帽匹配。
+
+本条公共Actions真实CLI pull于2026-12-01T03:02:28.299011+00:00至8e401af2f1f35fed5ca71468bb6ce3d1ac240b24后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

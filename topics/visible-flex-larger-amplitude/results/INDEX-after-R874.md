@@ -51,3 +51,5 @@
 - [R1240](R1240-infinite-rank-of-the-physical-two-rim-derivative-on-a-nonflat-macroscopic-band.md)：真实非平宏腰的全两口无限秩与有限测量submersion；不供帽迹可达或全空间onto。
 
 - [R1241](R1241-one-harmonic-radial-potential-forces-a-planar-flat-rim-and-cylindrical-continuation.md)：正支持单谐波径势的严格flat seam障碍与受限中腰转向。
+
+- [R1242](R1242-a-whole-characteristic-trace-is-attainable-on-a-thick-noncircular-mirror-band-of-constant-negative-curvature.md)：实际厚负曲率镜带的一整特征迹可达、turn闭合及受限闭比较。
