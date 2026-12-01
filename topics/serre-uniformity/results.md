@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Tate射线的精确导子、分裂迹与条件密度**：[R1789](results/R1789-original-anticyclotomic-Tate-ray-and-exact-split-trace-depth.md)由给定原p^n标记的Cartan投影得反圆分射线λ：在每个t_ℓ<2n的真Tate位导子恰一阶，像阶p^{(2n−s)_+}，p位全裂。原好分裂迹差最低截断深度恰min(2n,s)；逐主元有精确剩余式，单负素时为min(2n,s+h_q+c_ℓ)。原线性CM分点域与射线域不交给每个实际CM类的精确条件密度；允许p|Dg_D及s=n，多位抵消保留，密度不指定小素。
+
 - **原相邻Robert槽、W类群与最浅Tate剩余**：[R1788](results/R1788-original-adjacent-Robert-trace-coefficients-and-actual-Tate-Artin-support.md)对原bad Gaussian/hex同一Robert横迹读相邻槽Y_D=X_{d−p−1}。Y_D非零以W型真单位、单辅助素杀Cl^W，并由同一Honda/AH本位Artin排M<s；整j全层同源。M<s须两原槽皆零，未称独立；M=s=ν时真最浅Tate位有权剩余和等于非零本位值，至少一处非p次剩余。指数三/多p位/含p范数及原标记全保，双零和一般分母支仍开。
 
 - **原完整even商的Abel泛单位与七同源固定带分离**：[R1787](results/R1787-original-full-even-Abel-multipliers-and-seven-isogeny-separation.md)以原(eη√s)^p·H_j尖式及固定有效T₇，O_{7^r}唯一上升链的不同半整数极证明固定最高带全部有限迭代独立。任意固定小维Hecke不变pure空间无固定次数Abel轮廓；R1699真奇槽全整左逆给整个R的Γ±转置，两首层系数生成单位理想（不称线性张满），故各在κ(y)可逆。原共同根在完整I/pI迫实际乘法rank≤d±，全G★/共同δ在I/p²I给U₊y_P−U₋x₀及双层Smith必要条件；inactive/整粘合/正p补全保，泛单位仍不排指定根。

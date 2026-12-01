@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1789](results/R1789-original-anticyclotomic-Tate-ray-and-exact-split-trace-depth.md)由给定原p^n标记的Cartan投影得反圆分射线λ：在每个t_ℓ<2n的真Tate位导子恰一阶，像阶p^{(2n−s)_+}，p位全裂。原好分裂迹差最低截断深度恰min(2n,s)；逐主元有精确剩余式，单负素时为min(2n,s+h_q+c_ℓ)。原线性CM分点域与射线域不交给每个实际CM类的精确条件密度；允许p|Dg_D及s=n，多位抵消保留，密度不指定小素。
+
 [R1788](results/R1788-original-adjacent-Robert-trace-coefficients-and-actual-Tate-Artin-support.md)对原bad Gaussian/hex同一Robert横迹读相邻槽Y_D=X_{d−p−1}。Y_D非零以W型真单位、单辅助素杀Cl^W，并由同一Honda/AH本位Artin排M<s；整j全层同源。M<s须两原槽皆零，未称独立；M=s=ν时真最浅Tate位有权剩余和等于非零本位值，至少一处非p次剩余。指数三/多p位/含p范数及原标记全保，双零和一般分母支仍开。
 
 R1787原T₇唯一上升CM链付固定最高带迭代独立；whole两Γ首层系数仅生成单位理想、泛点可逆，完整I/p及p²的rank/双Smith条件保全文与前态，仍不排指定根。
@@ -10,10 +12,10 @@ R1783/85原坏Gaussian/hex的Honda首退给指定负权同N非CM伴随，M<ν兼
 
 新47/59/83负special三行已实际DONE：run46725783977/job142923237671，完整负周期与special均rank3，全部3minor gcd1；[全数组/哈希](notes/2026-12-01-special-negative-rank-finite-probe.md)。原配对证明排这三p全d₊≤2，无r_M=n假设；不外推全p。
 
-R1784在1783原z及独立vpη=1下，真惰T_ℓ₀生成原环Zp[X]/(XP(X²))，P(X²) Eisenstein；唯一另非CM轨全歧偶次数，a_ℓ₀(g)均匀元。全部原F好惰迹首位同一比例，估值1或≥3，分裂差≥2；s=M/vpη>1不外推。
+R1784在原z及独立vpη1下付唯一偶次全歧非CM轨与全部原惰迹首位；s=M/vpη>1不外推，完整原环、尺度与分裂差见正文/前态。
 
 
-R1782原三倍精度给阶p^t严格类，t=min(2M,s−M)，primitive伴随长度vp(g_D)。整j各p^{2n}同除g_D；v1仅留M=s/s−1，t=v>0才全群循环，bad-p/s=M不套。全部原格/周期/局部因子及联合界见完整正文与前态。
+R1782好p给阶p^min(2M,s−M)严格类、primitive长度vp g_D与整j各p^{2n}同除；v1仅M=s/s−1，t=v>0才循环，bad-p/s=M不套，完整原格/周期/联合界保正文。
 
 R1780原special两Abel单射且Γ±系数线性张满，真共同根的I_s内rank与双Smith/Bockstein保全文；此强于仅单位理想，所有正p补/共同δ与活跃因子仍保。
 
@@ -23,7 +25,7 @@ R1778原Baer/Cartan差给整j分裂迹modp^{2n}，含p|Dg_D；同原N及复合�
 
 R1777真special核补全部2^v u槽并转置两C±，保全部相位/p倍真零；原J=−dζ pr_sp υ(Γ₊y_P−Γ₋x₀)，companion并原分子，whole先I内/p再加G★。
 
-[本次完整前态](open-archive-2026-12-01-before-adjacent-robert-coefficient.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-actual-tate-ray.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1775/76真Honda原W首退跳q−eδ−p与Dwork全部根式、同Norm η两槽给好坏惰p∤g_D最高恰s_T，整j同源。hex r1曾留的浅槽已付；β/Teich/多p位和p|g_D/非整浅Tate保全文/前态。
 
