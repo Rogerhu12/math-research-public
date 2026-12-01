@@ -5,6 +5,10 @@
     [
       "- 外均值5",
       "- 外均值5：4253整𝒟0真P3/N3给XiV·qA(x/y)及(XiV H3(A))²原源；XiV条件开部付q2/Phi/五Gram，整δ校正保，Xi0/V0不迁。4251纯A h²与4249全P16保。4252 strictsum2共同RNC头0付a1²、固定τ同坐标纤维≤34992，余全28/56开；4247一般311 p0五Gram保。其余图/算子桥开，成功/冻尾不播。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，公开runner仅原生Git文本发布，0数学执行。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库15:39:42真pull/readfd10e0b78154af7c856edd969beda9a364fb6635，README不变/QUEUE准确/clean；[小回执](notes/2026-12-01-private-readpull-1535-8542.json)。"
     ]
   ],
   "openLines": [
@@ -17,13 +21,29 @@
   "logLines": [
     "4253刊779行：全文768数学式不改，新增4197精确leaf/blob及mraw0/νraw²0+旧kB的去重范围；canonical normal及固定位置多项式不再称首次，68次仅保守结构界。",
     "实际P3/N3保γλ³、EP3、BN(T1,T2)、qN(T1)全部原费用，显示两个组合给XiV qA(x/y)；无单头逆伪余商H3非零，完整δ平方返回(XiV H3)²∈J，未付款Xi/V。",
-    "XiV条件开部以整系数内容付q2，原x/y用一次δ正反校正，完整范数差给Phi nil逆与实际五Gram；P4/P5/N4/N5保所有低polar，不当免费零。Xi0/V0全厚、高原PN/mean/尺度继续，0程序/FIRST。"
+    "XiV条件开部以整系数内容付q2，原x/y用一次δ正反校正，完整范数差给Phi nil逆与实际五Gram；P4/P5/N4/N5保所有低polar，不当免费零。Xi0/V0全厚、高原PN/mean/尺度继续，0程序/FIRST。",
+    "4252于15:28:03真推497fed7c1165b8024cc982a1680c9323d8b61aeb，非快进即rebase重推，末read13830752c37ae7c4815061c575897d6ad20dbfc9、两README不变。私库15:39:42真pull/readfd10e0b7…，规则/QUEUE/clean准确。当前metadata runner按4253–4260顺序，各结论分别真pull/commit/push，不执行数学。"
   ],
   "files": [
     {
       "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-true-third-PN-cross-moment-sources-and-full-nil-normal-position-recovery.md",
       "blob": "5b1547d86160ee817a8c9b4e64f21b54037f795d",
       "sha256": "a478b0ff0c8c9da5f5a636790cd50b38d77af71df53672946ce8bd979f3e6873"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-readpull-1535-8542.json",
+      "blob": "1ba20f833186247c4b2c2dfbbf04df5f8c4a7156",
+      "sha256": "25f98fc803385a5f1d2d70129a9333567e048a8b3159aa268abead4f0abc2245"
     }
+  ],
+  "publication_sequence": [
+    4253,
+    4254,
+    4255,
+    4256,
+    4257,
+    4258,
+    4259,
+    4260
   ]
 }

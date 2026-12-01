@@ -14,7 +14,7 @@ jobs:
   publish:
     if: github.run_attempt == 1
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 30
     env:
       ISP_PIN: ${{ github.sha }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -36,4 +36,27 @@ jobs:
           timeout 90s git fetch --no-tags --filter=blob:none --depth=1 origin "$ISP_PIN"
           git show "$ISP_PIN:topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py" > "$RUNNER_TEMP/isp-native-publisher.py"
           git show "$ISP_PIN:topics/invariant-subspace-problem/notes/native-publish-requests-8542/current.json" > "$RUNNER_TEMP/isp-native-publication-request.json"
-          python -u "$RUNNER_TEMP/isp-native-publisher.py" "$PWD" "$RUNNER_TEMP/isp-native-publication-request.json"
+          python -u - "$PWD" "$RUNNER_TEMP/isp-native-publisher.py" "$RUNNER_TEMP/isp-native-publication-request.json" <<'PY'
+          import json, os, pathlib, subprocess, sys
+          repo, driver, current_path = sys.argv[1:]
+          current = json.loads(pathlib.Path(current_path).read_text())
+          sequence = current.get("publication_sequence", [current["number"]])
+          if not isinstance(sequence, list) or not sequence or sequence[0] != current["number"]:
+              raise RuntimeError("invalid publication sequence")
+          if any(type(n) is not int or n <= 0 for n in sequence) or sequence != sorted(set(sequence)):
+              raise RuntimeError("publication numbers must be distinct increasing integers")
+          pin = os.environ["ISP_PIN"]
+          for number in sequence:
+              if number == current["number"]:
+                  request_path = current_path
+              else:
+                  source = pin + ":topics/invariant-subspace-problem/notes/native-publish-requests-8542/" + str(number) + ".json"
+                  content = subprocess.check_output(["git", "show", source], cwd=repo)
+                  parsed = json.loads(content)
+                  if parsed.get("number") != number:
+                      raise RuntimeError("publication number mismatch")
+                  request_path = str(pathlib.Path(current_path).with_name("isp-native-publication-" + str(number) + ".json"))
+                  pathlib.Path(request_path).write_bytes(content)
+              print(json.dumps({"publicationSequenceItem": number, "publisherPin": pin}), flush=True)
+              subprocess.run([sys.executable, "-u", driver, repo, request_path], check=True)
+          PY
