@@ -481,3 +481,12 @@ terminal_bvp_cont唯一全文核原五件及a9a9最终两修正，根不重复�
 根亲读run46738996163/job142970605765的selected/finished及20:45:10.144最终JSON，官15537467124/210295B/SHA256e1b588dc18ae1a4b88a2c000267e972112cc06aa5f04f664684f5549fb6348d8、head231bba591f4fcd169357dd18d87ae8ad01dcbf83。新增629445832811ns与原真7/2091896275783ns独立。
 
 triangles为空、patch_strength0，positive_width_initial_patch_selected/physical_initial_changes/total_initial_shape_updates/physical_terminal_changes全0，accepted0/110/22。新参数hashfeff2699伴扩大零控表示，不当初实体更新。当前同网前后η1.755178345690/κτ2.054216621701/球1.972521609036；球在新伙伴集变大不是实体接受后变坏，真源/目标与physical.21见note。g328acac8固定、当前严D与完整材料1500字分数/独立像界保原官档，qualified true只属两幅；仍无连续解。
+
+
+## 2026-12-01 — H108八个真实整球后态及两套量测的严格区分
+
+<!-- reviewed-publication-key: r935-eight-actual-whole-sphere-returns-from-four-patched-octic-trajectories -->
+
+原run 46738926406、head5949ad1632752d86d86f25fd0d2b80d12d82a936，两真job142970364905/142970364221成功。官档15535679751（596072B，sha25656993e8bc56cb9c90ca3b50fea2e10843af4cc132e87f17ce44f97ebfa46cc78）及15535434781（587334B，sha25646924c743be81281fc25af56710d96d50d490e2d0ea612ab6b4af791443f84ab），新独占118502715917/116257191300ns；旧H102官15531051727与fee2041986052059另列。每父protected真5/free真6为八个真实独立后态，未将它们拼成同一族。root已核原两个job、官artifact、entry9bdf0efa的print顺序及全文note：首数组held，次saved。先前对外进度中将历史.372854误称held已在发表前更正，正式note的held .403000558正确。全八严材下界均未达.3D；部分true浮读通过不构成全时厚证书。
+
+21:25后运行环境移除旧活动代理，恢复为finite_angle_restore / fixed_metric_restore / terminal_bvp_restore，均用户指定gpt-6.2-astra、ultra；原三代理已逐一答无下级，新代理继续逐一问询。不重跑旧科研计算、不重设已通过的全文审查。

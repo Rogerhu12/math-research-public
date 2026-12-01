@@ -550,3 +550,5 @@
 - R938 [真九步螺旋上的40个整线提案](notes/2026-12-01-r938-forty-full-line-proposals-on-the-retained-nine-change-helical-material.md)：零新增与完整父的独立实费。
 
 - R938 [联合初形度量尝试的真零返回](notes/2026-12-01-r938-no-accepted-joint-initial-metric-change-on-the-seven-change-compact-sphere.md)：各物理计数及扩伙伴新峰。
+
+- [H108八实际整球后态](notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md)：真八状态，各两套量测分明，严材/厚/同g尚未同时达成。

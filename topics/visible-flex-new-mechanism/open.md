@@ -126,6 +126,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [h0共选真0](notes/2026-12-01-r938-no-accepted-joint-initial-metric-change-on-the-seven-change-compact-sphere.md)：46738996163/15537467124，新629445832811ns、0/110/22，整片选择0/初0/末0；原g328acac8同形。扩伙伴后球1.972521609@physical.21高于旧1.951716857，η/κ不变；当前严双幅保，新feff hash不作物理更新，续全时同刚姿真平芯。
 
+- **H108八真整球态**：[逐态双网/费用/全D/两幅](notes/2026-12-01-r935-eight-actual-affine-spherical-fits-of-the-four-patched-octic-trajectories.md)。四H102父各protected真5/free真6，固定g8d119a6e保留。held数组在原print第一位；parent3 protected heldη.403000558而历史η.372854，不得互换。protected2/3两网样厚过但严材很小；free0/1样材>.3却严材<.3且厚失败。全部八态未达，下一自由/保护初端各自延拓并明确固定初端误差下限。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
