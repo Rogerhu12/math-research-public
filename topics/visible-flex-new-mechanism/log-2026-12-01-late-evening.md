@@ -574,3 +574,10 @@ finalfive 5ba2b65e9ce481f0fe4492d5142c8e818ac22fce由finite_angle_restore完成�
 <!-- reviewed-publication-key: r938-one-actual-joint-rolling-change-and-fourteen-retained-maps -->
 
 root已独读note全文、原job142972394748在21:18:26.229的最终JSON和官方artifact：run46739492763/head01fb77ae3755fb95549b655f9f3e8a811cb1cbc6，官15539578467/95953B/sha2563c7d961136ba0034cae0e6b15043ba064f415d4f227656d1e7410f3c0b87bc25。新2529241724339ns与旧真11费2423467085094、九矩费2112901398682分别保。1/90/15，新增3图使11→14，完整maps26b1b7895e1014ecb7453261a1fd88ff30c2b9dae5bd8bae940d15dfadc9117c。三峰前后真实下降但仍未达；Gram最坏时从.846改为.93。旧90拒账不是此次90试，终端严格移0、D上3/5及原严材/像精确分数真实保留。
+
+
+## 2026-12-01 — Cubic真五形与新伙伴图零下界和当前闭链像证
+
+<!-- reviewed-publication-key: r938-five-actual-cubic-changes-with-zero-new-partner-graph-bound -->
+
+root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.078最终完整JSON，核官15540306941/780201B/ef91433e…/head18a22f7bd6bcdc631fa8864bc5212aa9606fbd6c。新2152103354203ns与旧18拒2030460217484ns独立。新q02cb0e79303f9bc525b20dcdecf572b99717219e4712967beeae642f25cb473b、outer4c3f2ab673163795738d93cc2abdcb03e0f3db084adbdaf7f55021063ec17688、gain.0098；5/42/9。当前两浮时间companion相同[.31789842572557636,2.023398907158153]，全有限标签 covered但未含observer rounding，不当连续材料严证。新graph_lower/ratio都是0；当前890三角/459材标、oriented_edge_residual0全链重新给正像界，材strict及D上431093894299819/448600744132608保；不是借旧906/898面状态。κ半径是.097，.095为旧空间核半径，不互换。

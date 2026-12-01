@@ -576,3 +576,5 @@
 - [B1两实际实体上的正定空间矩阵路径](scripts/r940b_fit_real_time_dependent_spatial_stretches_on_both_returned_B1_images_at_the_fixed_material.py)：原g、实际四网和两端精确误差回扣。
 
 - [整转十四图的真1联合改形](notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md)：1/90/15、完整两幅保留、全g与厚仍未达。
+
+- [Cubic真五改形与两种独立像下界](notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md)：新图零下界、当前闭链仍正，全部g/厚未同时通过。
