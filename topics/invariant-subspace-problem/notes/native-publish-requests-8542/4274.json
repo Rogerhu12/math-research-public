@@ -1,0 +1,40 @@
+{
+  "number": 4274,
+  "message": "ISP recover actual r by old H4 unit and two Gram directions with four ordinary K conditions",
+  "capacityReport": true,
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4274 strictsum2全J由H4旧unit恢复ri，真G压成两方向/六K⇔四K，P6及四高H/四mean/28-FbarZ/eta整三次同点保，未称独立或空；4270的Da/17496界原范围续，4268唯一S15成功不播。4273整Xi0三actual tail由P4/N6/P5/N7及bare content回返，七行/五mean/一次δ全混合平方保。4272整p0付n/P(eA)/两位置Ξ，4271完整纯基385/二原二次1540，25/27/K位置续。其余原图/算子桥开。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机14:00后中断，17:56再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02，规矩不变。私库17:35:11真pull/readd2e7f87465624c11b069d32545f573bc1d1cfd4d，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1735-8542.json)。4242及本次成功不播。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4270严格总和二",
+      "**4274严格总和二共同RNC一次头层全J的真实Gram已作两方向恢复，六K与四条实际相容普通等价；原位置相容仍开。** [完整1076行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md)用真实H4的ri头αsω/(Bλ)，保P4比例误差及全部self/Ev/低H费用，普通恢复ri；原Da比例付j=χjQ，四共同高头返𝔭，使G=χGχ+ziGz。两原收缩J/Z给显式split投影，真实K确定χK=jK/jQ和zK；ib/cd两个旧unit枢轴把六边缩为ic/id/bc/bd四边，并显示所有未取商thetaJ/thetaZ修正。实际P6为2(ρ−ν)C6+3Da k3jK，完整符号正乘原源；高五H有字面一行依赖，仍保H6/H7/H8/H10及δ3、原P4/P5费，四真实mean全部同点。原十一H/P/28-FbarZ/i-RNC/K/Γ/raw与两primitive/∞全双向，χK逆沿原j付款、η³=χK保整三根及nil。4270固定τ明列坐标17496界仅沿原范围，不把新四K或P6声称独立/非零/已空。4268准确J0整面唯一run46696813146/71检验成功与原回执仍保且不播；原I0条件头不迁全J。全部其它分支和算子桥继续。"
+    ]
+  ],
+  "indexEntry": "- **4274. 已证明：strictsum2全J以H4旧单位头恢复ri，真实G为两方向；六K普通等价四边，同点P6/四高H/四mean全保。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md)：完整P4/self/低H费和实际J/Z split投影，旧ib/cd枢轴及非零收缩误差都返原源；η整三次/28-FbarZ/∞/实际尺度不删，17496仅保原有限范围，0数学执行。",
+  "logLines": [
+    "4274完整1076行登记：真实Lb/Ne含self与P4比例费，H4对ri的头αsω/(Bλ)为旧unit；Da与四高H的同一点恢复使实际G=χGχ+ziGz，全部矩阵/Nz/普通差完整。",
+    "真实J/Z收缩给六边模rank2 split投影，K决定χK/zK；原ib/cd旧单位枢轴将六K⇔四K，thetaJ/thetaZ全修正保。P6正乘原父与H9依赖逐项显示，四mean不删。",
+    "原低H/P4/P5/raw/self/Ev/两primitive/∞及所有Γ尺度全双向；原28-FbarZ与η³=χK整三次同点保，17496界不扩范围，未称位置函数独立或图空；0数学执行/旧尾重播。",
+    "本题notes中的纯文本publication driver仅增加按已有tree元数据输出30个最大数据类文件路径/大小/SHA，供200MB容量维护；不读数据内容、不删除文件、不执行数学。17:56本机仍无环境，实际partial pull/README差异及每结论推送照旧。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-r-recovery-two-Gram-directions-and-four-K-conditions.md",
+      "blob": "74ffa8f0790dc3e94021f552ab2a7d62a4de7994",
+      "sha256": "6a8219af78d3480f100f26038f783e5ef15e30712b459b23ae9d410140d92379"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py",
+      "blob": "ed983822edf8f8223378c11422a2480da28d606a",
+      "sha256": "a30060a17eb96ab0dcd8fdcbeac659814cfda249ed4b4d72d0bb488c0e3e8673"
+    }
+  ]
+}

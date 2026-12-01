@@ -34,6 +34,7 @@ def git(args,check=True):
  return r
 def txt(args):return git(args).stdout.strip()
 TOPIC_SIZE_CACHE={}
+TOPIC_PATH_METADATA_CACHE={}
 def audit_committed_topic():
  published_tree=txt(["rev-parse","origin/main:"+TOPIC.rstrip("/")])
  if published_tree not in TOPIC_SIZE_CACHE:
@@ -42,6 +43,11 @@ def audit_committed_topic():
   with urllib.request.urlopen(request,timeout=60) as response:metadata=json.load(response)
   if metadata.get("truncated"):raise RuntimeError("truncated topic metadata")
   TOPIC_SIZE_CACHE[published_tree]={item["sha"]:int(item["size"]) for item in metadata["tree"] if item["type"]=="blob"}
+  TOPIC_PATH_METADATA_CACHE[published_tree]=[{"path":item["path"],"sha":item["sha"],"bytes":int(item["size"])} for item in metadata["tree"] if item["type"]=="blob"]
+ if spec.get("capacityReport"):
+  candidates=[item for item in TOPIC_PATH_METADATA_CACHE[published_tree] if item["path"].lower().endswith((".json",".jsonl",".csv",".txt",".gz",".bin",".npz",".dat"))]
+  candidates.sort(key=lambda item:(-item["bytes"],item["path"]))
+  emit({"capacityCandidateMetadata":candidates[:30],"metadataOnly":True,"filesNotRead":True})
  sizes=TOPIC_SIZE_CACHE[published_tree]
  records=git(["ls-tree","-r","-z","HEAD","--",TOPIC]).stdout.split("\0")
  count=0;total=0;largest_md={"path":None,"bytes":0};violations=[]
