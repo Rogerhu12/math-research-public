@@ -61,3 +61,5 @@
 [R1245 — A finite all-angle negative shoulder on the actual macroscopic spindle disk](R1245-a-finite-all-angle-negative-shoulder-on-an-actual-macroscopic-spindle-disk.md).
 
 [R1246 — Global prescription of full mixed or relative tangential curvature on the positive cap](R1246-global-prescription-of-mixed-or-relative-tangential-curvature-on-the-macroscopic-cap.md).
+
+- R1247：完整相对C正帽至simple parabolic rim的单侧C2,β（β<2/3），真全二阶迹；[全文](R1247-the-complete-relative-tangential-curvature-cap-is-C2-holder-up-to-its-simple-parabolic-circle.md)。

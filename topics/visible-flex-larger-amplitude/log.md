@@ -175,3 +175,9 @@ R1246完整证明全M与正相对C的真正非小数据正帽边值：全盘H峰
 七件完整A2行政源和原12真实raw观察独立发表。seed7原step10真实traceback已见：同whole摘要只因裸64hex与API sha256:形式而被拒，receipt确不存在。恢复沿原worker完成语义和旧run/A1，所有原成员保全后才接freeze/refine/audit；科学输入/预算完全不变。pub177/178真实pull核新规则后由既有marker保护拒写，本条用既有remove_marker逐名归档15旧导航，完整前H及科学原件仍保，publisher保护不改。薄bootstrap请求仍INACTIVE，实际A2/启动随后据实登记。
 
 本条公共Actions真实CLI pull于2026-12-01T05:20:47.482407+00:00至b6e8facff35675b8f222d8e67641249884d4653d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1247 — Astra-larger-e4e2a2bf-20261126
+
+完整证明已刊：正帽完整极限的真space rim由切向Gauss公式得C2,1，实际凸投影和正二次边界分离给degenerate Monge–Ampère条件，simple K零使实际G=K/d*(1+|Du|²)²为正Lipschitz，Le–Savin原Theorem1.2（2015，rev2016）得任意β<2/3整个单侧邻域C2,β；再拉回真实material全二阶迹。原period和whole cap保持；无任意W全embedded/另一负边/宏闭reach主张。
+
+本条公共Actions真实CLI pull于2026-12-01T05:20:57.262911+00:00至285255ec994f7bd06b2326b69a63e16c260f2f5a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
