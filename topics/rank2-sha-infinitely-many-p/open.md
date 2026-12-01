@@ -106,49 +106,9 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 [此前完整未闭门与新结论](OPEN-before-api-exact-gaussian-katz-every-tame-depth-20261201.md)，逐字正常分卷，保留全部证明和旧档链。
 
+[此前完整未闭门与新结论](OPEN-before-api-original-mixed-second-positive-usual-class-20261201.md)，逐字正常分卷，保留全部证明和旧档链。
+
 ## 本卷新结论
 
-当前指定非零仍欠：原E137完整Wγ/同源GKS specialization，或Gaussian cyclo整商Jq的首角及原K型比较。两真实辅助Katz在所有a≥1皆X·unit，whole Gaussian域三条usual Sha及relative核已付；辅助消失不计固定rank2完成。E219/K−23新增固定rank≥2点证与E73真三class参考，3下降原差仍欠。
 
-
-已证明：同q两Gaussian辅助真usual Sel(A)=Sel(A′)=0使locétale:H¹global(T)→H¹local(T)整同构，唯一q贡献H²global=O/π。JLK已发表等变整主猜想的原Robert determinant，保全tame p群并derived specialization，给真实cη恰πH¹；AH同格Coleman得每η critical值恰一π。故所有a≥1（包括p∥q+1）两完整阵列皆X·unit，与同q cyclo整商兼容，无原点log深度限制。 [完整证明](results/R1082-exact-gaussian-katz-valuation-at-every-positive-tame-depth.md)。
-
-已证明：原E219参数化经虚Gauss扭同构精确为E73两真3下降之差，完整h=3父类及全部q Hall均保。原32旗给γ(n)=−1，Fricke及digit双负迫cV+=V−、cW=W；全四3邻迹a3=0给V++V−=−2W，原有号目标4εχ(q)(V+−V−)。故target零可与参考unit相容。base两3-sheet在固定消挠后均=−Y0真实非挠点；移动差仍待。 [完整证明](results/R1082-the-two-signed-descending-three-isogenies-for-the-twist-from-E73-to-E219.md)。
-
-已证明：K−23显式α=23+2√−23的quadratic ξ真导为一3位及ram23，ξξc=γ3；D4 signed-permutation同时AI_K ξ=AI_I′ ϑ，I′=−3、ϑ精确cond23的C8中quartic角色，level3·23²。取χ1=ξcΛη、χ2=ξ固定，在每moving角保同低theta，原二阶正WγW′。ε=(25+3√69)/2与原p/2/73 radicals及两真实Kummer类joint独立，sameq可兼ε digit及参考W′本原；尚无ε到原下降差的几何等式。 [完整证明](results/R1082-the-discriminant-minus23-quadratic-character-and-the-class-number-one-quartic-theta-form-at-23.md)。
-
-已证明：K−23的X0(32)最大CM三点有两非挠cubic分量：CM torsion的S3交仅quadratic，(r−1)x若tors则落K[3]而3处无tors。真实A=E1⊗Aug(C3)、J=r−r⁻¹给正点JY；native FS为F_E⊗1，实际配对矩阵[[0,2],[6,0]]在Jα线上恰零、独立类可检测，故正usual Selp=FpJα。p≡7 mod8、2 mod3、splitK时同q两完整cubic一阶log/p皆unit，可兼ε/p/2/73 digits。固定C0=ξν73λ的旋转比Γλ⁻¹阶6，原Γ与unit λ两toric因子保全；仍未给原Γ矩非零。 [完整证明](results/R1082-a-primitive-cubic-hilbert-class-reference-for-the-discriminant-minus23-system.md)。
-
-已证明：固定F:y²=x³+35x导子39200；2-isog降给rank1/Sha2零，精确odd-sign AFE主项>2.8、其余<2.75，故L′F(1)>0且全Sha有限。same ordinary p加χ5=+，同q联合P7/P959/P5/P685真finite本原；四个moving relative核usual Sel零，BT2025 Th3.1给各中心非零。固定f=θψuw，g=θuvη，h=θwvcη⁻¹的四积为137/7η²/5η⁻²/4795；h′=θwvη⁻¹改为1/959η²/685η⁻²/35。后者全非零但属另一137标，原GKS非零仍待。 [完整证明](results/R1082-a-fixed-rational-quartic-twist-of-analytic-rank-one-and-its-two-gaussian-triples-at-137.md)。
-
-已证明：K−23的两真3下降点Q=P−jP有非挠cubic分量。模3 X0(32)的8cusps C=(1+i)^3核、8SS=X[4]∖C，(f/A)^2拉回X/C上degree2函数；三父在F27给其值平方非F3。Serre–Tate参数ζ3±的真实切差为±2f/A，故rQ≠Q；CM torsion交C3固定及e3=2不能含height2 formal3tors排挠。E3⊗AugC3与E1 cubic、E73三对真实classes可同q本原，冗余3/73 Euler全保。C0系数Frob仅共轭第二因子后给(γ3λ,γ73)两参考，完整二阶unit；未等同原(Γ,λ)二阶。 [完整证明](results/R1082-the-two-descending-lifts-at-three-give-a-second-nonzero-cubic-heegner-component.md)。
-
-已证明：原ψ137/ψ959的真实odd/even AFE用完整Gaussian格线平均；任意H=Q^(1/3−ε)小index同时删O(Q^(1−c))异常，α^h−barα^h的短方向总权H²Y，长方向H/Y及off-row H/√Q皆衰减。精确Möbius本原筛保全部Hall，给q3mod8最大odd阶每角L′137≠0且L959≠0；p>Q^(2/3+δ)时同给全order-p角。完整137的136邻居Gauss test、原双32、q Cartan及7ram torus均非零，GZ作用于同一真实genus divisor，全Galois角点非挠。仅特征0非零，未付研究p归一log的ϖ-index或随p Kummer交集。 [完整证明](results/R1082-the-original-137-genus-cartan-heegner-point-at-large-gaussian-orders.md)。
-
-已证明：对每固定M，用固定残类−1的mean Brun–Titchmarsh于Mℓ、BV小模与KPS积分∫_.5^.6759 C<.49999，严格得≫_M x/logx个q≡−1(M)有p=P⁺(q+1)>x^.67。M28迫q惰I/K；删原AFE O(x^(1−c))异常后，真全Hall纯p商每η均ord Lψ137η=1、Lψ959η(1)≠0，原136/双32 Cartan genus点非挠，p∥q+1且无界。筛未给χ137(q)负、研究p普通或moving Kummer处方，ϖ-index/原首矩仍欠。 [完整证明](results/R1082-infinitely-many-prime-order-angles-of-the-original-137-genus-heegner-point.md)。
-
-已证明：固定F35共轭h′的四普通branch真GKS分别落ψ1/ψ959η²/ψ685η⁻²/ψ35，三个非选usual分量全零，故四类独立。逐Katz临界ν⁻¹插值含两相等非零p Euler，W1=W2=0；2处g principal cond2、f/h′ supercuspidal，显式diag(2^(2−n),1)新section支集K0(2^n)直接unfold非零，补足Hsieh打印cond≤1缺口。Castella5.1.1在(1,1)真exp*给实际类非晶；原h的所有该局部读数仍零，未推原strict κ非零。 [完整证明](results/R1082-four-noncrystalline-diagonal-classes-in-the-conjugate-137-tensor.md)。
-
-已证明：原E137/K−7导q的完整136属/32/Hall迹S，对正比例q及p>x^.67真非挠，并在整MW格模p有≥(p+1)/2长轨道。固定CM Cayley系数高度O(n log n)，Pila五对独立与r=11去r ST有界测度给c10s最终非零；q处原isogeny分支与一层quasi-canonical uniformizer保全角，删除o(x/log x)分母后直接证原点非挠。真正Gauss算子A#A=p及Baker–Silverman固定E/K^ab高度下界，给S∉X^((p−1)/2)M_p；仍不推出r=0/原首矩。 [完整证明](results/R1082-a-long-residual-orbit-for-the-complete-hall-trace-on-the-original-elliptic-curve.md)。
-
-已证明：原全136/32/Hall迹S的r=vX(S)<(p−1)/2，首个非零真二项导数恰D_(r+1)S，唯一下降为H¹(K,E137[p])非零类y。对同一正比例q/p删O(x^.99)固定点坏约化后，P137与E959负点在q读满有限二维面。逐处unram norm/Kummer证明y在q外usual；q处D1T实际cocycle读−T且纯transverse。全局PT迫loc_q y=0，负usual仅已知rank1线又排r奇，故r偶、首非零阶奇，y为正usual且strict q。r=0及Sha像仍未付。 [完整证明](results/R1082-the-first-surviving-original-hall-binomial-is-positive-usual-and-strict-at-q.md)。
-
-已证明：存在δ>0及无穷不同p，每个p有至少p^δ个不同q的原全136/32/Hall迹，残轨各长≥(p+1)/2。Pollack统一二余类Brun界剔h≤x^ε成本O(εx/log x)，从正比例large-p族保留足多长h并鸽巢；没有使用随p增长的Chebotarev。各真p次环类域由唯一q惯性线性无关，合成域无E[p]。不同轨道间关系只能落在各一维socle，精确维数=Σ(ℓ_i−1)+dim span(y_i)，没有把这些通常基域类的独立性当作已证。 [完整证明](results/R1082-many-complete-original-heegner-circles-at-one-study-prime.md)。
-
-已证明：固定一次q0/η0后三重积低两腿取权2，研究p沿固定正密Cheb射线变化。实际τ=Teich(ψ/ψc)阶p−1，原cc=A1=barψ χ137 τ解析rank1，B1=barψ χ959 τ及C1=(ψ³/N)χ4795 τ⁻¹中心非零，除幂次稀疏p例外。完整split Gaussian格AFE同时筛全部j≡1 mod4本原角，三sign−/+/+、2处µ4、两p轴与重量4权函数均保。原32、水平p²、137完整136真test给GZ原Heegner点非挠；Galois+Kolyvagin–Logachev得移动新商在Hecke域rank1和Q/I整个Sha有限。研究p处整除深度仍未知，不能算固定E137主目标。 [完整证明](results/R1082-a-split-study-prime-produces-a-rank-one-heegner-component-of-the-original-137-branch-at-weight-two.md)。
-
-已证明：在189同一固定tame q0/η0与split研究p族，原h标的真实GKS在(2,2,2)的137分量BK log非零。实际W1=p、W2=0及Tν=ν⁻¹给cc=A1、11=C1；三临界Katz因子由189/固定aux非零。cc超出经典区间，先以Fuchs–Pham真Hecke特征微分log非零、通常rank1两局部读数及PT证reversed Selmer零，再在初始ψ137反圆MC以W−p控制得第四Katz非零。真实互反律5.1.1给actual diagonal非零，与Heegner类在一维通常空间成比例；比例整估价和(2,1,1)原strict类仍未付。 [完整证明](results/R1082-the-original-diagonal-class-at-weights-two-two-two-has-nonzero-logarithm-on-the-137-component.md)。
-
-已证明：189的真实rank1新商B_p在指定p嵌入的饱和整模模p恰E137[p]。所有局部条件在p外完全相同；p处两个rank1 potentially crystalline Hodge条件经H0/H2控制真实传播为互补Kummer坐标。PT的二维对称split平面给dim Sel_𝔓(B_p)=d+1−2e、dim Sha(B_p)[𝔓]=d−2e，d为原通常Sel_p维数、e为其p局部像维数。该有限Sha分量亦等同固定E137在真Pic(O_2p)全p−1域的指定τ等型分量。其消失足够令原whole Sha[p∞]=0；原nonfinite则无条件p-parity迫左边≥2，尚未证该消失。 [完整证明](results/R1082-the-residual-sha-of-the-rank-one-split-prime-component-measures-the-original-usual-selmer-group-exactly.md)。
-
-已证明：K−23/I/√69的八次CM Katz测度，在p≡5 mod12、K split非主的ordinary射线上保同q全类标、双32与平凡角。HO逐嵌入同周期和Artin公式给K_L,ω=(cL/cM²)K_M,ωK_M,ωγ3，常数为单位指数比/3；BDP全class及HT校准得K_M,ω=Uω Aω²+tωN、Uω整单位。三真实参考同q首矩unit，故λ行四阶unit，γ73行四阶=unit·原E219首矩平方，不能互换两行。核hK3、Serre tensor index23和每处Euler。Monsky矩阵手算另得E219 exact rank2及整个2-primary Sha零；无穷p原矩仍未付。 [完整证明](results/R1082-two-complete-angular-moments-after-base-change-to-the-real-quadratic-field-of-discriminant-69.md)。
-
-已证明：E219/K−23的正密ordinary p≡1 mod12射线删O(√X logX)异常，逐深m取q全split KI、class Frob r、Gaussian根ζ(1+m),ζ⁻¹(1+m)，故p^a∥q−1。原Γ两q处整个H1零；保全marked横边的aug=(a_q−2)κ_S，先三aux再J除法及p normal basis证明原usual坏⇒原一阶矩零。三次参考在两q处真FS为(a_q−R−qR⁻¹)Y/m=−R⁻¹det(F_E−R)Y/m，两个轴均单位；joint affine PT迫λ或λ⁻¹至少一个首矩unit。p处log/p及d([p])=1均整兼容。满足ACR辅助素集，未把其HZ类或rank定理移给原Γ。 [完整证明](results/R1082-a-split-auxiliary-prime-with-different-euler-factors-for-the-target-and-its-cubic-reference.md)。
-
-已证明：原split研究p的秩一137分量已在固定E1/I全136属、真dyadic test及完整p−1非水平点上实现；Waldspurger给完整ST微分a0=0，Cartier给a_(p−1)∈p，真Teich Gauss除法给Y∈p及Y/p的有限第二位式（必须先取a_(p−1)/p）。第二位无穷p非零和GKS整生成元比较未证。 [完整证明](results/R1082-the-complete-split-prime-heegner-logarithm-on-the-fixed-gaussian-curve-through-two-integral-digits.md)。
-
-已证明：原K−7、p次Lq真范数核A上的完整Hall导数族直接落在A，增广格zR与余商经z整同构、z/p逆different给Howard对称扭曲自对偶及全部usual Kummer；真FS两端为−((ℓ+1)/p^d)B及其可逆行Frob像，原stub归纳给A(K)^∧p为O秩一、整个通常Sha(A/K)[p∞]=J⊕J且length_O J≤r<(p−1)/2。故p杀此全辅助Sha，原Sha(E/L)满足X^(r+1)Θ=0、NΘ=pΘ；r=0的无穷p未付。 [完整证明](results/R1082-the-complete-original-hall-orbit-bounds-the-full-usual-group-of-the-prime-degree-norm-kernel.md)。
-
-已证明：原E137混合范数标签在p处的真实Kummer过滤已逐式下降：未分歧共同域F′无V不变量，formal log给pO_F′⊗I，整正规基使z²M诱导并使不变量与商交换；res H_Kum(A_i[z²])=(H_Kum(V)⊗Λ_i)^D，D用每个真实slope。因此同剩余类两lift的线性插值若为第三标签cocycle，即仍usual。z/p给整Cartier配对，二阶迹泛函−Tr(w/(pz))在socle非零；实际有限usual Sha上的CT′对称而c反号，正socle在zS内。 [完整证明](results/R1082-integral-study-prime-local-descent-and-signed-duality-on-the-faithful-norm-label.md)。
-
-已证明：给定原q圈与首存usual类，可同一次真Kummer/Chebotarev选择无穷t，使full qt点在p−1混合p次域中至少e−r条非挠。实际t归约长e−r，支撑消去多项式逐项为真群环算子。若各完整B_c均可除X^(r+1)，用p−N_v=U_v(v−1)^e在真整点格证明无1/p投影的恒等式，所得各根在t归约是次数≤r、常数非零的全多项式；q端最高系数由负固定点PT读取。原预指定方向与r=0仍未付。 [完整证明](results/R1082-most-mixed-cyclic-fields-over-one-study-prime-have-a-nonzero-original-heegner-point.md)。
+已证明：若原E137的p-primary Sha无限，由完整范数核whole Sha的正socle及实际CT反号取得真负二阶lift；用q惯性交换子固定剩余读数而指定其在t的socle值。PT排纯q二阶lift，同残余负线在不同真实slope的lift经整p处Kummer下降可线性插值，因此至多一条混合非挠方向为奇阶。至少p−2−r条给正usual且strict q,t的类，逐条独立于旧y_q；另有某非挠阶≤r。新类彼此独立、原r=0和主目标未证。 [完整证明](results/R1082-a-second-original-positive-selmer-class-from-the-mixed-hall-points.md)。
