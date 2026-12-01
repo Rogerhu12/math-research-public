@@ -59,3 +59,5 @@
 - [同强初g的真实93空间更新](notes/2026-11-30-r938-ninety-three-physical-changes-of-the-compressed-strong-reference-sphere.md)：材料两标幅足，但最小谱.0272/曲率/球不合，实际面积也未保，继续真93。
 
 - [超半圆生成弧与两真帽的完整厚壳](results/R938-a-supersemicircular-generator-with-two-mobile-caps-and-a-full-normal-tube.md)：同原初g/总A的几何输入，reach≥.0995与两幅严格；真93续全径长度/主伸长/空间面积恢复。
+
+- [正交硬盘球首轮真实9步](results/R935-nine-spatial-changes-on-the-sphere-with-perpendicular-planar-ports.md)：材料幅可严格下估，但独曲率/全g未达标；35大种均未选，继续真正解除双极短路的空间输入。
