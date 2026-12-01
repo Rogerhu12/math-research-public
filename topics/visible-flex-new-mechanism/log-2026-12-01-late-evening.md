@@ -161,3 +161,12 @@ fixed_metric_cont此前唯一完整核原4源84714c4a，三核心d3b13/17efa/db6
 terminal_bvp_cont唯一完整核3科学核/原WF与Received/HomogeneousBank/FullWeights/Sample，最终只追加核两处规范和只读F0字段；根对b7da2c→7c6c181实际差与WF3fc1fc最终父档/argv核验。规范二进制参数解释为精确实生成元，轴作真单位化，法剪基作其正交投影；同一真实map的浮位置/二迹负责数值回读，未把有限浮差当连续资格。
 
 两亲场由真齐次0的官15525327727 05569d26/2429134509400ns恢复，十五既存官归档含更早两钟费独立；稳定/大位形分开，全180XYZ与局部刚转、双切向二型法剪合求，完整接触两号/材料两手性按实际测量回读。WF只从已验父summary输出已有time0观察，不额外消耗旧科学。
+
+
+## 2026-12-01 — 拼接真4之后同实体有限步谱与双序近球反馈
+
+<!-- reviewed-publication-key: r938-four-sources-for-finite-spatial-spectral-and-contact-corrections-after-the-four-joined-updates -->
+
+finite_angle_ultra唯一完整核四件及Graft/short/906面必要接口通过；根核cfg1b32444b/WF7b8ccd3c的真实父15525609519/241700B/9a1c9e9b、4/22/2144369956488ns、qfb0996与七官档/argv。参数旧q4列保前缀、新峰XYZ补0，五次β/三时间权全部进入真实六迹，目标仍同原g。
+
+有限候选处以上谱真二次上支持、T0两正交切框下Loewner支持及有序法球锥回读；近弦同时运输U/F/B、GL4与GL8各自两序。所有提案裁剪后用完整实际场和新两端严界重验，保完整材料幅与独立全像，η须严格下降。仍没有全材料/全时机器精度结论。
