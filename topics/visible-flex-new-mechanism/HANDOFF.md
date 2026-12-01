@@ -35,7 +35,7 @@ H56/H57原a295、H58静态b883ce5a全部真实父/q/费用与未过条件保[原
 
 [H61真实两job](computations/r935-a-nonzero-cubic-stress-at-the-exact-twofold-root-and-two-measured-spatial-continuations-actual-20261201.md) run46583000896，768胞证真b*指定首速三次cos负，只限三阶Taylor类。实际a295双父再4/11，全q与两费14723675489/100287741505ns保原note；H63已接全部真实末。
 
-[H63真实两宽三支](computations/r935-two-selected-meridian-widths-and-their-actual-fixed-metric-spatial-returns-20261201.md) run46584931066，m2/m3各选ℓ1.08固定新74adb7…/063747…；中体reach≥.13/.15倍其真D。两支+4/−16、另+5；η.139825/.273659/.192352，严格材比.172978/.238260/.211847、曲率与负球未过。两官档15456472218/15455934858、新128429319568/43957056940ns全保，H64七件b5a2d75f接此真末续角/XYZ；精确正反标给显式Y,H与g差ℓ⁴dH²，纯水平c_-严格0，真b*全宽符号另证，新的实际三支不借此证混材。
+[H63真实两宽三支](computations/r935-two-selected-meridian-widths-and-their-actual-fixed-metric-spatial-returns-20261201.md) run46584931066，m2/m3各选ℓ1.08固定新74adb7…/063747…；中体reach≥.13/.15倍其真D。两支+4/−16、另+5；η.139825/.273659/.192352，严格材比.172978/.238260/.211847、曲率与负球未过。两官档15456472218/15455934858、新128429319568/43957056940ns全保，H64七件b5a2d75f接此真末续角/XYZ；精确正反标给显式Y,H与g差ℓ⁴dH²，纯水平c_-严格0，真b*全宽符号另证，H66六件ee3872e6同真三父直接做全非线性Y,H/保二次去重/全XYZ，正clock全时包；真根位置包D/两手，数值隐导误差另列，仍无全时g/厚度资格。
 
 ## R940B：两个原支分别续算
 

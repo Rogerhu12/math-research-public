@@ -224,3 +224,5 @@
 - [实际整转30的严格材料与像幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md)：同真实q与D0<.600，真连续位置δmat≥.2152456、δE>.0842509，全g/reach仍未成。
 
 - [全阶水平bearing与全宽三次响应](results/R935-a-linear-horizontal-bearing-equation-and-the-cubic-over-all-meridian-widths.md)：正反标全极显式族、精确秩一g余项与纯水平三次恒零；全宽严格符号方法及真实整端D/材料角联合延拓。
+
+- [完整非线性水平实体与真实欧氏余项](results/R935-a-finite-horizontal-bending-and-its-full-euclidean-remainder-on-the-closed-quartic.md)：b#兼容余项、全极隐标、整clock与两jet误差、保原W2去重及真端D/两手幅。

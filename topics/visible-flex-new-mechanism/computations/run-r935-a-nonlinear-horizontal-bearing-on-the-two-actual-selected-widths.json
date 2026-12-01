@@ -1,0 +1,140 @@
+{
+  "identity": "R935-H66-the-global-nonlinear-horizontal-bearing-field-on-the-actual-selected-quartic-widths",
+  "parents": {
+    "2": {
+      "run": 46584931066,
+      "artifact": 15456472218,
+      "sha256": "00b4a51c52e8865c28b522b63fad607be06ae5e19d5a7e53bc09503515adb8bc",
+      "frozen_metric": "74adb7f48c9fd3f8dae90b84bdceef10213c20bd1a3b96c546312950b471c960"
+    },
+    "3": {
+      "run": 46584931066,
+      "artifact": 15455934858,
+      "sha256": "a4eb6135e1b92475a4aae5685b9bd56e36cb6e4372da6735e958d99919ede6fa",
+      "frozen_metric": "063747c740347fdffde663c64f99d1e499bde27e6426c5acd3f425d6ff000d5d"
+    }
+  },
+  "grids": [
+    [
+      14,
+      32,
+      0.191
+    ],
+    [
+      20,
+      39,
+      0.677
+    ],
+    [
+      31,
+      63,
+      0.381
+    ]
+  ],
+  "initial_times": [
+    0,
+    0.46,
+    0.73,
+    1
+  ],
+  "loads": [
+    0,
+    0.27,
+    0.58,
+    0.82,
+    1
+  ],
+  "held_loads": [
+    0,
+    0.055,
+    0.12,
+    0.178,
+    0.248,
+    0.298,
+    0.378,
+    0.427,
+    0.484,
+    0.542,
+    0.61,
+    0.668,
+    0.731,
+    0.809,
+    0.873,
+    0.927,
+    1
+  ],
+  "levels": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "load_scales": [
+    0.42,
+    0.65,
+    0.86,
+    1,
+    1.12
+  ],
+  "pure_fractions": [
+    0.35,
+    0.57,
+    0.73,
+    0.84
+  ],
+  "nonlinear_fields": [
+    [
+      1,
+      false
+    ],
+    [
+      1,
+      true
+    ],
+    [
+      0.55,
+      true
+    ],
+    [
+      -0.38,
+      true
+    ]
+  ],
+  "finalists": 5,
+  "clock_bins": 64,
+  "diameter_grid": [
+    16,
+    38
+  ],
+  "iterations": 16,
+  "seconds": 2700,
+  "reserve": 180,
+  "scales": [
+    1,
+    0.55,
+    0.26,
+    0.11,
+    0.05
+  ],
+  "load_trust": 0.16,
+  "trust": 0.205,
+  "goal_fraction": 0.3,
+  "macro_margin": 0.003,
+  "active": 18,
+  "peak_weight": 0.7,
+  "curvature_weight": 5,
+  "ball_weight": 6,
+  "ball_margin": 0.00009,
+  "knee": 0.95,
+  "amplitude_weight": 10,
+  "ridge": 0.013,
+  "rounds": 20
+}
