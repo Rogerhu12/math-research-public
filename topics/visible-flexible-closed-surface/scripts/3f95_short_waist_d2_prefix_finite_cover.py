@@ -125,6 +125,35 @@ def geom(table,t,mark):
     return [kmin,lo,float(radius.l.min()),float((2*norm(p).sqrt()).h.max()),
             float(z_or_inside.min()),float(np.min(np.maximum(n[2].l,-n[2].h))) if mark else 1.]
 
+def marked_chord(xs,ys):
+    t=Q(1,12)
+    axis_t=xs[1];rows=ys[1]
+    i=next(i for i,(l,r) in enumerate(zip(axis_t,axis_t[1:])) if l<=t<=r)
+    l,r=axis_t[i:i+2]
+    c=G.at(G.hermite(l,r,rows[i],rows[i+1]),rat((t-l)/(r-l)))
+    half=rat(Q(1,2));root3=I(3).sqrt()*half
+    cos=[I(1),root3,half,I(0),-half,-root3,I(-1),-root3,-half,I(0),half,root3]
+    sin=[cos[(3-i)%12] for i in range(12)]
+    def point(index,upper,h):
+        a=(index+(6 if upper else 0)-h)%12
+        x=sum((c[k,0]*cos[(k*a)%12] for k in range(41)),I(0))
+        z=sum((c[k,2]*cos[(k*a)%12] for k in range(41)),I(0))
+        y=sum((c[40+k,1]*sin[(k*a)%12] for k in range(1,41)),I(0))
+        return [-x,-y,-z] if upper else [x,y,z]
+    # All four marks vanish at their own centers. The final common world rotation
+    # preserves these chord lengths. Three centers are on J1, one on J4.
+    sites=[(0,True),(4,True),(8,True),(0,False)]
+    sep=[]
+    for i in range(4):
+        for j in range(i):
+            ends=[]
+            for h in (0,3):
+                a,b=point(*sites[i],h),point(*sites[j],h)
+                ends.append(norm([u-v for u,v in zip(a,b)]).sqrt())
+            d=ends[0]-ends[1]
+            sep.append([max(0.,float(d.l),-float(d.h)),j,i])
+    return max(sep)
+
 def main(o):
     if o.angles<256 or o.angles%2 or o.split<1 or o.depth<0:raise ValueError('bad grid')
     xs,ys,material=read(o)
@@ -132,6 +161,31 @@ def main(o):
     normalizer=1-(G.N.M.E.PI*80/o.angles).square()/2
     if normalizer.l<=0:raise ValueError('angular coverage')
     goal=rat(o.goal);target=C.S.F.Bound();paid=Q();pending=[];count=0;worst=[np.inf,np.inf,np.inf,0,np.inf,np.inf,0]
+    chord=marked_chord(xs,ys)
+    if not chord[0]>0 or not material>diameter/20:
+        raise ValueError('material or identifiable marker chord margin')
+    expected_width=sum(row[-1]-row[0] for row in xs)
+    identity=[o.expected,o.expected_band,str(tube),str(diameter),str(o.goal),G.digest(__file__)]
+    restart=None
+    if o.resume is not None:
+        saved=json.loads(o.resume.read_text())
+        if saved['identity']!=identity or Q(saved['total'])!=expected_width or not saved['pending']:
+            raise ValueError('frontier identity or source differs')
+        paid=Q(saved['paid'])
+        worst=saved['extrema']
+        if not 0<=paid<expected_width or len(worst)!=7 or (paid and not np.isfinite(worst).all()):
+            raise ValueError('prior paid mass or extrema')
+        restart={}
+        for j,i,l,r,*_ in saved['pending']:
+            if j not in (3,4,5) or not 0<=i<len(xs[j-3])-1:raise ValueError('unknown native interval')
+            l,r=Q(l),Q(r)
+            if not xs[j-3][i]<=l<r<=xs[j-3][i+1]:raise ValueError('old leaf outside native piece')
+            restart.setdefault((j,i),[]).append((l,r))
+        for pieces in restart.values():
+            pieces.sort()
+            if any(a[1]>b[0] for a,b in zip(pieces,pieces[1:])):raise ValueError('overlapping leaves')
+        if paid+sum((r-l for pieces in restart.values() for l,r in pieces),Q())!=expected_width:
+            raise ValueError('prior mass is incomplete')
     def cert(l,r,j,i,geom_data,grams,left,width,depth):
         nonlocal paid,count
         count+=1
@@ -162,6 +216,7 @@ def main(o):
         boundaries=({1-C.S.d} if j==3 else {Q(1,6),Q(7,120),Q(13,120)} if j==4
                     else {C.S.d}|{v for a,b,*_ in target.pieces for v in (a,b)})
         for i,(left,right) in enumerate(zip(axis_t,axis_t[1:])):
+            if restart is not None and (j,i) not in restart:continue
             H=G.hermite(left,right,arr[i],arr[i+1]);width=right-left
             radial=lambda p:[(h+1)*v/rat(width) for h,v in enumerate(p[1:])]
             V=radial(H)
@@ -170,13 +225,16 @@ def main(o):
             v=[bank.nodes.eval(a,0) for a in V];u=[bank.nodes.eval(a,1) for a in H]
             vals=[G.product(v,v),G.product(v,u),G.product(u,u)]
             grams=vals+list(map(radial,vals))
-            sub=sorted({left+width*h/o.split for h in range(o.split+1)}|{v for v in boundaries if left<v<right})
-            for l,r in zip(sub,sub[1:]):cert(l,r,j,i,geom_data,grams,left,width,o.depth)
+            pieces=[(left,right)] if restart is None else restart[j,i]
+            for a,b in pieces:
+                sub=sorted({a+(b-a)*h/o.split for h in range(o.split+1)}|{v for v in boundaries if a<v<b})
+                for l,r in zip(sub,sub[1:]):cert(l,r,j,i,geom_data,grams,left,width,o.depth)
     total=sum(a[-1]-a[0] for a in xs)
     if paid+sum((Q(h)-Q(l) for _,_,l,h,*_ in pending),Q())!=total:raise ArithmeticError('domain partition')
     report={'field':o.expected,'band':o.expected_band,'paid':str(paid),'total':str(total),'tests':count,
       'r':str(tube),'axis':str(axis),'diameter_budget':str(diameter),'goal':str(o.goal),'extrema':worst,'pending':pending,
-      'material_lower':str(material),'source':G.digest(__file__)}
+      'material_lower':str(material),'marked_chord':chord,'identity':identity,
+      'parent_receipt':G.digest(o.resume) if o.resume is not None else None,'source':G.digest(__file__)}
     o.out.write_text(json.dumps(report)+'\n')
     print(json.dumps({k:(len(v) if k=='pending' else v) for k,v in report.items()}),flush=True)
     if pending:raise SystemExit(1)
@@ -186,4 +244,5 @@ if __name__=='__main__':
     p.add_argument('--expected',required=True);p.add_argument('--expected-band',required=True)
     p.add_argument('--angles',type=int,default=4096);p.add_argument('--split',type=int,default=8)
     p.add_argument('--depth',type=int,default=2);p.add_argument('--goal',type=Q,default=Q(3,25))
+    p.add_argument('--resume',type=Path)
     main(p.parse_args())
