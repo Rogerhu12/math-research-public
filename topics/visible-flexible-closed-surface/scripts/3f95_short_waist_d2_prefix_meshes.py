@@ -48,7 +48,7 @@ def witness(xs,ys):
 def distinct(x):
     v=np.sort(x);return v[np.r_[True,np.diff(v)>1e-12]]
 
-def meshes(xs,ys,original,output):
+def meshes(xs,ys,original,output,position_transform=None,solid="R445",name="R445-material-margin"):
     output.mkdir(exist_ok=True)
     bs,bx,by,_=original
     packed=[C.P.packed(row,i==len(by)-1) for i,row in enumerate(by)]
@@ -71,6 +71,7 @@ def meshes(xs,ys,original,output):
                 xx=cos@c[:41,0];yy=sin@c[41:,1];zz=cos@c[:41,2]
                 xyz=np.stack([np.cos(th)*xx-np.sin(th)*yy,np.sin(th)*xx+np.cos(th)*yy,zz],axis=1)
                 if opposed:xyz=-xyz
+                if position_transform is not None:xyz=position_transform(j,v,opposed,xyz)
                 if chart in (1,4):
                     r=1+.12*float(v);total=np.zeros(len(u))
                     sites=[(0,1),(2*np.pi/3,2),(4*np.pi/3,3)] if chart==1 else [(0,4)]
@@ -88,15 +89,15 @@ def meshes(xs,ys,original,output):
         if volume<0:faces=faces[:,[0,2,1]];tri=pts[faces];normal=-normal;volume=-volume
         area=np.linalg.norm(normal,axis=1)
         if area.min()<=1e-14 or max(heights)<=1e-10:raise ValueError('degenerate mesh')
-        path=output/f'R445-material-margin-{ix}.stl'
+        path=output/f'{name}-{ix}.stl'
         def line(a):return ' '.join(format(float(x),'.17g') for x in a)
         with path.open('w') as out:
-            out.write('solid R445\n')
+            out.write('solid '+solid+'\n')
             for n,vertices in zip(normal/area[:,None],tri):
                 out.write('facet normal '+line(n)+'\nouter loop\n')
                 for v in vertices:out.write('vertex '+line(v)+'\n')
                 out.write('endloop\nendfacet\n')
-            out.write('endsolid R445\n')
+            out.write('endsolid '+solid+'\n')
         numbers=[tuple(map(float,l.split()[1:])) for l in path.read_text().splitlines() if l.startswith('vertex ')]
         edges=Counter()
         for a,b,c in zip(numbers[::3],numbers[1::3],numbers[2::3]):edges.update(((a,b),(b,c),(c,a)))
