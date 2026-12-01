@@ -75,7 +75,7 @@ def audit(points, digest, archive):
         'schema': 'q151-resolved-phase-torque-audit-v1',
         'input': {'source_run_id': str(archive['run_id']), 'source_commit': archive['source_sha'],
                   'source_job': archive['job'], 'file': CSV_NAME, 'sha256': digest,
-                  'column': 'dU_dalpha_Nm', 'units': 'N m per radian of phase (generalized torque in N m)'},
+                  'column': 'dU_dalpha_Nm', 'units': 'N m (dU/dalpha, energy in J and phase in radians)'},
         'grid': {'source_angle_count': 512, 'native_span_gauss_order': 4,
                  'csv_rows': len(points)+1, 'distinct_phases': len(points),
                  'step_deg': 0.1, 'omitted_duplicate_deg': 360, 'max_abs_mode': highest},
