@@ -86,6 +86,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938 全域活跃应力](results/R938-a-spatially-diffuse-stress-is-necessary-for-stationarity-of-the-full-marked-gram-error.md)：全时sup的所有有号单位切向若无一个同时下降的光滑保标场，C(K)分离给正概率平衡应力；逐时条件材料边缘无原子。故各可动相真极大点至多可数时有任意小整域下降；冻结整时刻须与活跃集分离。实两网没有证明这个极集假设，数值修正仍在同g实际位置上读。
 
+- [R940C 单一保纬图刚性](results/R940C-one-normal-sphere-map-at-several-material-inverse-images.md#a-single-normal-sphere-map-preserving-a-family-of-parallels-is-rigid-on-every-closed-embedded-input)：旧多原像正文全保。每个正则法向的支持点有定号S，使det A=1且AS对称推出|tr A|≥2；全局选号后保纬连接du=−q dθ给[(1−q²)(1−cosu)]两半球的单调性，端点强迫θ常。无需三原像独立或解析性；一般材片/非共轴/XYZ方向不在此类。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
