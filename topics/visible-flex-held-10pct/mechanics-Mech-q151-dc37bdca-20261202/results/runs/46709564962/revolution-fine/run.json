@@ -1,0 +1,7 @@
+{
+  "run_id": "46709564962",
+  "job": "revolution-fine",
+  "source_sha": "330d45e32dd5148665a903919da37d2f45266dbc",
+  "hashes": {},
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
