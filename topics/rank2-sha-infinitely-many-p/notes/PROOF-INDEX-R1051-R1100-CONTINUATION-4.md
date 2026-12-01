@@ -75,3 +75,5 @@
 已证明：原全136/32/Hall迹S的r=vX(S)<(p−1)/2，首个非零真二项导数恰D_(r+1)S，唯一下降为H¹(K,E137[p])非零类y。对同一正比例q/p删O(x^.99)固定点坏约化后，P137与E959负点在q读满有限二维面。逐处unram norm/Kummer证明y在q外usual；q处D1T实际cocycle读−T且纯transverse。全局PT迫loc_q y=0，负usual仅已知rank1线又排r奇，故r偶、首非零阶奇，y为正usual且strict q。r=0及Sha像仍未付。 [完整证明](../results/R1082-the-first-surviving-original-hall-binomial-is-positive-usual-and-strict-at-q.md)。
 
 已证明：存在δ>0及无穷不同p，每个p有至少p^δ个不同q的原全136/32/Hall迹，残轨各长≥(p+1)/2。Pollack统一二余类Brun界剔h≤x^ε成本O(εx/log x)，从正比例large-p族保留足多长h并鸽巢；没有使用随p增长的Chebotarev。各真p次环类域由唯一q惯性线性无关，合成域无E[p]。不同轨道间关系只能落在各一维socle，精确维数=Σ(ℓ_i−1)+dim span(y_i)，没有把这些通常基域类的独立性当作已证。 [完整证明](../results/R1082-many-complete-original-heegner-circles-at-one-study-prime.md)。
+
+已证明：固定一次q0/η0后三重积低两腿取权2，研究p沿固定正密Cheb射线变化。实际τ=Teich(ψ/ψc)阶p−1，原cc=A1=barψ χ137 τ解析rank1，B1=barψ χ959 τ及C1=(ψ³/N)χ4795 τ⁻¹中心非零，除幂次稀疏p例外。完整split Gaussian格AFE同时筛全部j≡1 mod4本原角，三sign−/+/+、2处µ4、两p轴与重量4权函数均保。原32、水平p²、137完整136真test给GZ原Heegner点非挠；Galois+Kolyvagin–Logachev得移动新商在Hecke域rank1和Q/I整个Sha有限。研究p处整除深度仍未知，不能算固定E137主目标。 [完整证明](../results/R1082-a-split-study-prime-produces-a-rank-one-heegner-component-of-the-original-137-branch-at-weight-two.md)。
