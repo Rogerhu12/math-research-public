@@ -222,3 +222,10 @@
 - 同χ完成单位除p只在类群非零允许时作，取模p真单位代表；两共轭子和不跨赋值抵消，所有后项由n l_n整性及对数界控制。实际前两权和b′给首读数4h_j/p，而非将高权单位返回首权。
 - 非零原B读数迫t=0及除后单位primitive；Rubin原Ca同轨格的Oχ长度为一，给b=c=1。另一c=0支仅t=1，两者经原普通Selmer奇偶性给负根数，正号单次整除排除。
 - global独核局部全尾和类群长度、亲读Rubin；root全文独立纸审。R1643已推a104c7d092e6da85f56768c3ec359d08aba10b5a；无数学程序，真实pull01:25:34及两README空差异沿回执。更深整除未排，O0–O6全OPEN。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1642 原next-p完整有限residue
+
+- 原ordinary唯一负槽与actual N=p pure首式相较严格1:4；top的5/2二项式核补临界三份，完整上尾J保留。谐和数Bockstein变p+3/2上参数，参考常数/source首p仅落原导数行。
+- 同CM高Hodge共振只给R₀倍数；actual strict display的Z正则且Z^p低窗仅常数，经原共同根删除后得到全局v₂/h^(p+1)来源和θ^(−p−1)完整高行。whole ordinary真实首p正则部分不删，Ob非零仍开。
+- O2独核critical/display与完整尺度，root全文再审及原源复核；区分residue参数x★与理想生成元x₀，所有总和先在I内除p。R1644已推6c465e68b669280605cd497515dbc20d743ee916；H压缩前逐字归档，无数学程序，小时pull01:25:34回执保留，O0–O6全OPEN。

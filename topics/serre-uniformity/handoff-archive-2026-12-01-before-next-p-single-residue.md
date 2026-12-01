@@ -1,0 +1,67 @@
+# Serre 一致性交接
+
+## 目标、认领、规则与同步
+
+绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
+
+**公开两README已检提交：d51c5c8724b0d0edcc2755242ecf3d7a2b10f61a**（2026-12-01 01:49:06 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 01:25:34至5f379b80，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0125.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+
+执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近01:25:34已完成。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+
+[完整H前态](handoff-archive-2026-12-01-before-Robert-Selmer-equivalence.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+
+## 当前原门
+
+R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
+
+### O0：四固定原点、全分母与零第二位
+
+[R1644](results/R1644-original-positive-sign-excludes-simple-divisibility-of-the-first-high-CM-value.md)s3若首高权L_a恰被p除一次，则原(c,t)只能(1,0)或(0,1)，故根数为负；正根数+非零普通Selmer迫p²|L_a且p|L_(a+e)。关键是同χ完成单位可除时，完整对数尾后首读数为4h_j/p，给真单位代表在实际B非零；原Rubin上界按Oχ长度得c≤1。负根数及首值更深整除仍保留。
+
+[R1643](results/R1643-original-Robert-unit-Selmer-equivalence-and-next-CM-value.md)以适用于坏p的原CM有理秩零BSD及任意p的逆定理，给c=t=0恰中心值p单位；非零中心赋值是Sha[p∞]阶的偶指数。s3/4原B的同一Robert加权和非零恰普通Sel_p零，正根数零读数迫c≥1。s3若首高权L_a∈p，下一相邻权整且L_(a+e)≡−3L_a/(2p)；若首值单位，下一权赋值−1。未把第二权单位转作第一权单位，全部中心零与正赋值支保留。
+
+R1638–40 的原虚单位/严格类群判据、s3唯一跳a及同挠轨坏p中心和沿完整前态；满导子pf、ρ微分/周期、实际Teich及所有有向剩余符号均保留。原普通维数c+t及loc_B差已付；指定η_p延拓仍按R1638(2)，不由总和零自动取得。
+
+R1634原s≥2给n=kp≪_d p^(3/2)√logp，β_n非零且本位严格，同原根域保Sel_p；双向高度/交数及所有扭坏位已付。真实V_n未换原V，指定有理对偶值仍开。
+
+R1631同L消全部split奇异位而保非零Sel_p；s≥5同T给原V类群商/p全裂，s3/4本位惯性满V。Sha/rank增量、全B核限制零、原自然p-unit一份沿原文；R1638补真实延拓判据。
+
+R1623/25/27/28及R1614–19的全原局部、联合塔、随动计数和深浅nonsplit条件沿逐字前态；仅H¹提升不代Selmer，指标不计独立类，扭角色及所有零支不合并。
+
+[R1632](results/R1632-original-two-dimensional-point-cluster-height-exclusion.md)真实二维角簇高度界排两个独立有界高度除点；固定双盖给F/U/2U/3U四扭两两异，四β至多一零，β_F=β_U=0已排。n≤εp logp零除点同一平方类/共线；单β_F零及有理同V对偶门仍开。
+
+[R1620](results/R1620-original-Mobius-point-no-second-p-division-and-the-singular-Selmer-row.md)原P_F对所有充分大p均不可被p²整除。若β_p=0，唯一R=P_F/p给同φ的实际η；每个split真位的驯惯性恰3mℓaℓ，mℓ<p，奇异支撑B非空且承载logZ−O(p^(1/3))质量。其余位普通有限，p定位非零恰s3/4；在原E/L为反号类，α_p于全部N零。对全部普通Sel_p(A^DF)有真行Σ_B3mℓaℓ b_(ℓ,z)=0；未付该群的指定局部值，η不属仅p-relaxed门。
+
+R1619固定U本位判据、R1613指定Sel₄像零及其余旧式沿逐字前态；四固定M_d不代全部E。
+
+### O1：完整正块、原两jet与实际primitive
+
+[R1641](results/R1641-original-height-two-logarithm-and-complete-marked-mother-polynomial.md)原母D_*=2W(1−B)，W为同物理p² log的完整Cartier块，附加点与Frob全付。两真实CM标记由实际四混合项的三个短槽(10)读取；(4a)只需真3p整数分子，固定3的carry不删。Fermat商分部恢复全部内点PL_w，混合投影虽只含w(1),w(1/2)，不代全母低秩。安全Taylor窗与全r₀/两偏置行保留，指定失配仍开。
+
+[R1637](results/R1637-original-complete-marked-Cartier-blocks-and-moving-last-row.md)将附加B=1纳入方阵𝒟_c，det=P(1)^(p−3)det C_c；规范真Gram读−6m²，不除母范数。原r₀与两偏置在可逆T上成为完整仿射行(8)，所有端槽保留。移动标记的末行(9)保整pth插值和，实际14985d₃−30914d₂在P3下于λ=1恰简单零、物理λ=1−s³恰三阶；未假邻点P3，也未证与全部pth补矛盾。
+
+[R1633](results/R1633-original-short-Frobenius-reader-and-complete-Cartier-determinant.md)全节点线性J保外σ、真实乘标F_H=s^p/P₀及三个∞的sQ；三极C_c全det/宽列核已付，规范原正Hodge测试读1，另保B=1。全块可逆不代P2/P3失配。
+
+[R1629](results/R1629-original-full-prefix-P2-primitive-and-half-degree-marked-equations.md)P2唯一两端有理原函数及全部Miller高差已付，r†不假保前缀/P3；半域、全权单位、中央/附加行和外Frob保原文。指定和仍待。
+
+R1624真两尖残差、R1621两侧Frob全尾与P2(11)、R1607/09–12全部坏槽/六维壳及母范数零支沿逐字前态。R1575–89两尖原输入、r₀、7019与全forcing保原文；R1565九素探针DONE，不重跑。已知齐次零带不当额外约束。
+
+### O4：实际两投影、全共链及整格
+
+[R1636](results/R1636-original-all-low-next-p-Abel-coefficients-and-saturated-Hensel-obstruction.md)全部低next-p列共享同一实际CM参考导数Z_CM；(18)用原ordinary分子𝔅_N、完整full-Weil γ和真实高Γ读取，保首p regular与全图拼接。实际源w=β_src(δ/ε)³ modp²，β首p位只沿−p b_src w F̄′，在原导数商才可删除。结合R1423/HP中高列得同一I/pI完整Ob式(25)，低列总和先在I内除p，保加法carry/inactive。尚未证明指定Ob非零或原E_M末行非包含。
+
+[R1635](results/R1635-original-Abel-flag-physical-poles-and-saturated-period-ideal.md)真实全SS极唯一插回T，CM核最高h+2及原相位保留。M°饱和、E_M给I/pI≅E_M*；末门是ω_(n−1)|E_M不在低行span，ambient独立不代限制，全高p/inactive保留。
+
+R1630同物理Θ=H·Centν_ord实现全P/p²并给完整fixed-P/Abel同源Fourier行；实际12p检测、SS真极、ε/γ校准及z♭−z∈pI保原文。R1622的−ν交换子、a_(pN)/p负商和κ_pol未替完整行。
+
+R1611物理高度二/AS及全A根double-PP单射、R1608全Čech两CM接口/cusp/整trace、R1595–1602全analytic/static首p、δC及高Γ均沿逐字前态；simple/regular/所有返回不能删。R1423/R1438仍仅pureβ/单Q，全部whole-MW指定非包含仍开。
+
+## 已付输入及永久边界
+
+所有探针及运行pins沿逐字H/open归档和各outcome永久保留，均DONE，不重跑扩扫。R1565九素、自然/新扭迹、p1019、PL至743和旧全Cartier/full47/4513whole/41–47窗的反例及失败不撤。
+
+O2/O3所有good-mask、原CM/同源尺度、低forcing及Euler/Bernoulli/调节子/Wieferich零支保留；p1019/K₂/K₈/3511/1093不除，h3/h4证据量词不改。O5 R907artifact404不得据摘要重造；O6仍须导子无关q<p²/4、εq=−1、a_q≠0。原B₁=1不能套非整EDS；JKP/Zhang立方CM排支已撤回，外Selmer/Sha、稀疏或局部类存在不代全球门。所有旧输入沿归档链可逐字检索。
+
+## 接续
+
+O1沿R1641同p²母/三个真实短槽、R1637全标记双块及R1629 P2原函数继续指定失配，B=1/母范数零支不删。global沿R1636完整next-p障碍、R1635真实E_M核限制及R1630完整对象继续非零，不能由全列可读或ambient独立代末门。O2沿R1644继续排正根数的更深整除及负根数两支；R1643双向Selmer/相邻高权同余保留；R1638指定η_p延拓及R1620单β_F零仍开，满导子/好坏p模型不换，保各真扭角色。全部原p进零保留。最近实际pull为Actions01:25:34，两README差异空；O0–O6全OPEN持续。

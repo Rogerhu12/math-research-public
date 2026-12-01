@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原下一p完整residue、critical四分之一与真高度二源**：[R1642](results/R1642-original-next-p-CM-residue-binomial-Bockstein-and-height-two-source.md)将原完整下一p障碍合成同CM的有限二项式residue(17)：实际critical仅形式ordinary延伸的1/4，top的5/2核恰补边；原上尾J完整保留。共同参考常数/源首p位只在原导数商删除，同CM高共振经R₀=0消去。实际display把非恒定修正接到全局v₂/h^(p+1)，给(25)具体必要条件，保θ^(−p−1)及whole ordinary首p正则项。未证Ob非零，未以AS母类非零代之。
+
 - **原正根数支排除首高权单次整除**：[R1644](results/R1644-original-positive-sign-excludes-simple-divisibility-of-the-first-high-CM-value.md)s3若首高权L_a恰被p除一次，则原(c,t)只能(1,0)或(0,1)，故根数为负；正根数+非零普通Selmer迫p²|L_a且p|L_(a+e)。关键是同χ完成单位可除时，完整对数尾后首读数为4h_j/p，给真单位代表在实际B非零；原Rubin上界按Oχ长度得c≤1。负根数及首值更深整除仍保留。
 
 - **原Robert单位的双向Selmer判据与相邻高权真同余**：[R1643](results/R1643-original-Robert-unit-Selmer-equivalence-and-next-CM-value.md)以适用于坏p的原CM有理秩零BSD及任意p的逆定理，给c=t=0恰中心值p单位；非零中心赋值是Sha[p∞]阶的偶指数。s3/4原B的同一Robert加权和非零恰普通Sel_p零，正根数零读数迫c≥1。s3若首高权L_a∈p，下一相邻权整且L_(a+e)≡−3L_a/(2p)；若首值单位，下一权赋值−1。未把第二权单位转作第一权单位，全部中心零与正赋值支保留。
