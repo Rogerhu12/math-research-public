@@ -1,0 +1,49 @@
+{
+  "number": 4303,
+  "message": "ISP register the fresh actual third-query univariate octic seven-parent complete S8 FIRST",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4302原unit311两单半闭、两个2mass−1分别付单位，S68成功禁播；4301 nC0全局C恢复，J_X续。4303真H3/P5单w八次完整七父/48列/16实际支持新S8输入已登记，待main推成后唯一触发；4300纯底≤8/selected≤32全nil保。4297 S288仅w58/base174后903s，全11源/66列/尾冻，旧AH6不播。p0κ/9240及28模块未完绑定续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4300严格总和二",
+      "**4303严格总和二真实第三查询的单w八次七父/48列完整新S8输入已登记，原相容未决。** [完整输入定义](notes/2026-12-01-strictsum2-actual-third-query-univariate-octic-s8-8542-definition.md)使用4300真H3/P5，先在自由QQ[w]构造完整H8、f/ν正乘恢复、全四AH与NK/NQ共七父；全16实际支持逐个带H8商，S是对首一H8取余的确定多项式，S本身不要求首一。全48列/每个pivot的w边/全部e条实际S边及唯一S8−余式的七个展开普通乘子均在自由环回乘，e=0或S=0也保完整输入和支持返回。固定source33dbe684…/12220B、4731B完整stdin、Python3.12.14/flint0.9.0，单900s/6GiB/外960，两流各64KiB，证书RAM仅hash；main推成后唯一触发，尚无数学执行。[4300完整八次/32界](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-third-query-univariate-marked-octic-and-32-bound.md)保纯底8与真实纤维4、nil16/双厚8；4298全厚匹配/四真mean仍保。全H/P/四K/28-FbarZ/两primitive/实际支持/原尺度续。[4297唯一超时](notes/2026-12-01-strictsum2-joint-S288-FIRST-timeout-8542.json)实903.3453801109999s/1/RSS6120600，仅w58/base174准备，11源/66列/闭合/S边/S288/普通终证全未返全冻，禁重排/改算法/增时补跑。旧AH6同冻；本次靠新增真H3/P5，不是冻结尾恢复。"
+    ]
+  ],
+  "logLines": [
+    "4303单w八次新完整输入：source33dbe684d79d57186353616c8a275507b216afd8，12220B/292，SHA235b0742…；JSON75b969a088b30f6cb7ebe294caf36a0dd5dbb02c，4731B/93，SHAe717b3e5…；definition14716eeb08481a7a4b9f9ae285ec70a933904e4a，9839B/91，SHA43c2310d…。根完整静读，不作import/AST/pilot。",
+    "真正新增H3/P5与完整H8提供ν/f普通恢复；在自由QQ[w]核全6阶K/S逆、八次w²正除、d扩欧及两moment余项、第三查询正乘；全四AH与两矩共7实际父先形成，16已付支持/所有模H8商先固定，无约化因子、未知norm逆或迁旧joint。",
+    "固定全48列、全部有理pivot七多项式乘子、每条w闭合与每个真实商基S边；S为对首一H8的确定余式，本身不必首一。唯一S8终端在自由环核七乘子乘回；e0、S0保完整48列/16支持。保全原28/P-H/四mean/四K/两primitive/尺度，nonmember仅必要商，不冒物理解。",
+    "launcher e2de881d6870dd13591d8377c7d7f24e369aceed/17528B/398/SHA4f7a5a95…；workflow草稿23fec74b62fddf4702d11c55afa7f7d59e8d5154/23163B/439/SHA5ed20b34…，嵌入launcher逐字相等。唯一分支isp-8542-strictsum2-actual-third-query-univariate-octic-s8-first-20261201；全4731B stdin，单900s/6GiB/外960、各流64KiB，实际pull/read后首次进程；main成功前不触发，旧S288/旧AH6全冻结。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-actual-third-query-univariate-octic-s8-8542-source.py",
+      "blob": "33dbe684d79d57186353616c8a275507b216afd8",
+      "sha256": "235b0742a2a62f80b9749dbef6e417e309e84b1904b64d212549373877b48847"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-actual-third-query-univariate-octic-s8-8542-input.json",
+      "blob": "75b969a088b30f6cb7ebe294caf36a0dd5dbb02c",
+      "sha256": "e717b3e5765bff02e38be4595b681438c9f1e2453b6508a4f16184559c09c8ad"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-actual-third-query-univariate-octic-s8-8542-definition.md",
+      "blob": "14716eeb08481a7a4b9f9ae285ec70a933904e4a",
+      "sha256": "43c2310da189728ee30ed6253b8f319a99d58e13e601925423dfce352d30faa7"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-actual-third-query-univariate-octic-s8-8542-launcher.py",
+      "blob": "e2de881d6870dd13591d8377c7d7f24e369aceed",
+      "sha256": "4f7a5a950b1a23be335e7c43ba2832bc74524bb7cc50e97687056de0f5819099"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-actual-third-query-univariate-octic-s8-8542-workflow.yml",
+      "blob": "23fec74b62fddf4702d11c55afa7f7d59e8d5154",
+      "sha256": "5ed20b343cd8358ca9acdd8b20b55d46490ab6722a130e63dc7035dff6de2cfb"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "ai": "AI-assisted GPT-6 Astra Pro",
+  "parameters": {
+    "version": "strictsum2-actual-third-query-univariate-marked-octic-seven-ordinary-S8-v1",
+    "rawOrder": [
+      "H8monic",
+      "M012",
+      "M013",
+      "M023",
+      "M123",
+      "NK",
+      "NQ"
+    ],
+    "relativeColumns": 48,
+    "carrierDimension": 8,
+    "power": 8,
+    "target": "actual canonical S^8",
+    "seconds": 900,
+    "memoryBytes": 6442450944,
+    "outerSeconds": 960,
+    "field": "QQ[w]; no factors removed beyond actual w^2 in construction of H8",
+    "supportOrder": [
+      "marked-w",
+      "marked-bw",
+      "k3",
+      "paid-univariate-d",
+      "paid-third-query-R2",
+      "slope-denominator",
+      "g-denominator",
+      "direction-Delta-numerator",
+      "eta_k-Delta-actual",
+      "rho_star-minus_nu-numerator",
+      "C1-actual-first-head",
+      "direction-Q-discriminant",
+      "C4-common-denominator",
+      "actual-rest-Hankel",
+      "four-position-differences-resultant",
+      "all-four-k-values-resultant"
+    ],
+    "algorithm": "form exact free H8 plus all four genuine AH and both genuine moment rows before QQ linear calculation; full 8-dimensional basis, all 48 columns, verify seven free polynomial coefficients for all pivots, every w edge, every S edge and S^8 minus residual",
+    "oldEntries": "no execution or import of AH6/S48 or joint11/S288; no rerun of either outcome",
+    "primitiveFrames": "4246 (23)-(25) proves sigma unit before w=1/sigma in (43)-(44); same physical object and actual-scale costs"
+  },
+  "proofPins": {
+    "octic": "ca38b408780b88d1c2150f8601476ae7113c3b58",
+    "matched": "07ec883eff83e3908d9bb328223368afe0eef711",
+    "thirdQuery": "a56fa8f4bc463491185bfe721d441c932c3670dd",
+    "moments": "399731b5d7db3d8fcbaeb73ae96d57689e991d59",
+    "fourHankel": "50ac4c2c0aa2778eecbfdc6286973666e66e127e",
+    "twoCharts": "970a697d9ae38526a8b846e7793d620ea2894b2f",
+    "rawScale": "a02e6861c63883f962f72029da60f17d1b73de73",
+    "wholeFourMeans": "37d651d8137895ae827e9a5de52ffc2d5bd0ea37",
+    "actualP4": "349f34be307ad5dd758e139b3ca1a5461f1470b5",
+    "threeCRT": "56ce4894c98636b47a41fae5108bdb80539223eb"
+  },
+  "ordinaryRecipes": {
+    "octic": "H=P0*Q1-P1*Q0 = D0*Q1-D1*Q0 with D0=-2*k3*EK and D1+nu*D0=-2*k3*B(Tg); H=w^2*H8, lead -21/2560 and constant -21; multiply back actual paid w-inverse error and monic scalar.",
+    "slope": "d=aa*Q0+bb*Q1 paid by Q1+nu*Q0=Delta*eta_k+sum rec; n=aa*P0+bb*P1, n-d*f=aa*D0+bb*D1. R2=d*P2-n*Q2; a*D2=1 plus raw remainder from all four positions and actual H3, P4/P5. Therefore vden=k3*d*R2 paid, and vnum/vden equals actual nu by complete finite differences.",
+    "fourAH": "K0^-1 coefficients of vden*(T-w)^4-vnum*(T-w)^5; determinants = vden^3*m_I(w,vnum/vden). Compare actual nu before applying four Hankel raw ordinary labels; actual K/Sym5 and d1^-3 differences 4275(28)-(36).",
+    "NK": "G=n*k-d*h, gd=2*k3*d. NK=sum G_i*(K^-1 e0)_(i+1)=gd*EK. Return via actual fifth/sixth moments and rho*-nu, 4279(40)-(44); NK=-(dP0-nQ0) is checked and keeps its separate parent label.",
+    "NQ": "bn=vden*K^-1(e1+nu_rec*e0), N=vden*K^-1(e1+rho_rec*e0); Delta,SN,PN in bn; C4 coefficients numerator C over gd*vden. Its monic Qdir remainder c0,c1 has common cden=Delta^2*gd*vden. NQ=Delta*cden^2*EQ. 4279(38)-(39),(45)-(49) recover all six moments.",
+    "support": "each of sixteen factors is paid only on the actual chart, by cited octic and parent support formulas. Each prefix p_old*h = q*H8monic+p_new is checked, and paid h-prefix plus H8 source transports its inverse to p_new. Canonical S is final p_new, including when zero in the carrier. Ordinary 1 on member: 1=Ssharp^8*S^8+(1-S*Ssharp)*sum_(0..7)(S*Ssharp)^i.",
+    "extent": "only this strict common head; preserve complete P/H/four means/actual four K/FbarZ/all three CRT/primitive transforms and physical scale. Nonmember only certifies necessary supported octic quotient is nonzero."
+  },
+  "source": {
+    "blob": "33dbe684d79d57186353616c8a275507b216afd8",
+    "sha256": "235b0742a2a62f80b9749dbef6e417e309e84b1904b64d212549373877b48847",
+    "bytes": 12220,
+    "newlines": 292
+  },
+  "transport": {
+    "branch": "isp-8542-strictsum2-actual-third-query-univariate-octic-s8-first-20261201",
+    "stdinRequired": true,
+    "exactBytes": true
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "noProbe": true
+  },
+  "payload": {
+    "stdoutMaximumBytes": 65536,
+    "coefficients": "working in RAM; full signed coefficient polys and verified equality hashes, no coefficient artifacts"
+  },
+  "state": {
+    "registered": false,
+    "mathematics": 0,
+    "imports": 0,
+    "ast": 0,
+    "pilot": 0
+  }
+}
