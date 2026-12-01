@@ -106,6 +106,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H99真实正结果](results/R935-a-unique-octic-ground-graph-on-the-full-secondary-rectangle-and-two-simple-cubic-roots-on-its-central-strip.md)：15520706023/302911723755ns，原整个d盒严唯一正ground b(d)，两face异号/γb>0。仅中心dc±2^-170条带已证σ21/25的两C3简单根，q有向短区间约.0726961119；不外推整d，也不替旧数值g。H101从真图/真C3求原第五，旧5逆全复用。
 
+- [C两Hess与Gauss相位](results/R940C-the-Gauss-equation-and-both-material-Hessians-in-a-moving-plane-of-physical-positions.md)：b=e·N=detO√(1−|a|²)，同真实Rij给II=M/b及两w_ij=V⁺(ΓT+II N−R)。M仿射cosχ/sinχ，Gauss是degree2三角/半角四次；Γ/K来自同预设g。所有值/一/二导仍拟同60权，经典水平流还须真不变Gauss零集/holonomy。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

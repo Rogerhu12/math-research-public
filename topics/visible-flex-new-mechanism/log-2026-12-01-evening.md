@@ -410,3 +410,12 @@ fixed_metric_cont先前已全文核原五科学源406547：c940902/d6ab083/11760
 实际NEW_OCTIC_PRIMARY_STRIP_CUBIC的b Newton盒与J=12973585286350095/36028797018963968±2^-170非零宽，positive_simple_cubic_root True；q严区间分子1509839173957339271437152153796379至1509839173957339271437152153796393/20769187434139310514121985316880384，两±均简单且q<21/25。C3结论只在此J，完整ground在I。官15520706023/24370B/SHA84457f1cff40ab4fb09c8fde4fb4f5a481945401b049736cde57f688ed591257，新closing302911723755ns，旧98520375401和五逆只读分列。
 
 这是实际参数图的精确profile集合，不把原g8d119a6e固定浮点物理四路径的g自动改名或免其缺陷；H97仍各自解决其原g。下一新C5只补此前未付奇响应及真正沿C3的功，尚没有有限flex或全时几何资格。
+
+
+## 2026-12-01 — C移动plane真两jet与单相Gauss四次
+
+<!-- reviewed-publication-key: r940c-the-pointwise-gauss-phase-and-both-actual-material-hessians-in-a-moving-plane -->
+
+terminal_bvp_cont独立逐式核e5d7，根全文核：proper U/G正定向保证b的detO号，M用原三场六jet与已补真正Dw，所有wHess由plane余式唯一给。Gauss必要项detM−Kg detg b²二次三角，half-angle五coeff A+B+D,2C+4E,2A−6D,2C−4E,A−B+D正确，π/恒零/重根/两手性及无根stationary备选完整。Kg/Γ由同一原reference六jet，不能用未等距候选K。
+
+C²两参考同g的必要Gauss用同Gram-Schmidt C¹frame之相同Levi-Civita连续1form，分布外导及弱乘积律、连续曲率密度给逐点一致；经典commutator另限e,s C³和g C²。水平流保plane/一阶约束，framebracket=ω×，e×ω垂直两T且b非零迫ω∥e，Gauss差0才迫ω0。只在真正开状态域或两水平场都相切的光滑Gauss零集可积分；初态一个根绝不保证保持。新点态六迹目标接下一真实C9末档，不重当前父科学。
