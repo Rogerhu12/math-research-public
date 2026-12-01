@@ -88,6 +88,12 @@ def main():
         return
     spec=importlib.util.spec_from_file_location('r262_native_journal',SOURCE)
     j=importlib.util.module_from_spec(spec);spec.loader.exec_module(j)
+    import keep_native_factor
+    keep_native_factor.install(importlib.util,j,sys.modules[__name__])
+    if '--out' in sys.argv and Path(sys.argv[sys.argv.index('--out')+1]).parent.name in ('h2-c2-m48-03','h2-c2-m48-g12-04r1'):
+        import keep_actual_trial
+        target=Path(os.environ.get('R262_NATIVE_TRIAL_CHECKPOINTS',HERE.parent/'original-native-paged'/Path(sys.argv[sys.argv.index('--out')+1]).parent.name))
+        keep_actual_trial.install(importlib.util,target)
     untouched_argv=[str(HERE),*sys.argv[1:]]
     j.handle_sha=streamed
     j.GROUP=32
@@ -114,6 +120,8 @@ def main():
         original_init=a.CompleteGramNormalAssemblyOnly.__init__
         def init(self,linear,*args,**kw):
             import json
+            if keep_native_factor.resume(self,journal,len(linear.nodes)):
+                return
             if linear.shape[1]>=100000:
                 record=json.loads(journal.state.read_text()) if journal.state.exists() else {}
                 if record.get('status')!='assembly' or record.get('done',0)<len(linear.nodes):
@@ -136,6 +144,10 @@ def main():
             a.np=FiniteChunks()
             try:
                 original_init(self,linear,*args,**kw)
+                state=json.loads(journal.state.read_text())
+                if state['status']!='assembly' or state['done']!=len(linear.nodes):
+                    raise ValueError('Incomplete unregularized physical assembly')
+                j.atomic(journal.root/'complete-physical-assembly.json',dict(original_band=state,original_assembly=self.receipt))
             finally:
                 a.np=previous
         a.CompleteGramNormalAssemblyOnly.__init__=init
