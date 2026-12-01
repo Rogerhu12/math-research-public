@@ -69,3 +69,5 @@
 - [固定旋转材料上的闭空间切向量与短材料路径](results/R935-closed-space-tangents-and-short-marked-paths-on-a-sphere-with-a-fixed-rotational-metric.md)：真36后继用三维单位T闭积分及多腿短弦必要式，所有横Gram/端迹/全几何仍同解。
 
 - [整球有限旋场的真材料矩，Hodge §5](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)：线性作用于全部有限R，显式极帽误差，保两变端与全连续前提。
+
+- [真螺旋g的闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)：正宽全角精确三Gram/两号点法球，全部纬叶共面类刚性；全径两帽继续。
