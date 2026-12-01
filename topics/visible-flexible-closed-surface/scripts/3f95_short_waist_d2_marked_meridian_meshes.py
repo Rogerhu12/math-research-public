@@ -114,10 +114,14 @@ def read(directory, ids=IDS, native="native", controls=("chart", "first", "last"
     b[0,2,1,0]=391/160
     b[0,2,2,0]=5/2
     c=[desc(k+'.json') for k in controls]
-    if any(sha256(np.asarray(v['coefficients'],'<f8').tobytes()).hexdigest()!=tag or v['parent']!=ids[0]
+    if len(c)!=len(ids)-2 or any(sha256(np.asarray(v['coefficients'],'<f8').tobytes()).hexdigest()!=tag or v['parent']!=ids[0]
            for v,tag in zip(c,ids[2:])) or c[2]['previous']!=ids[3]:
         raise ValueError('physical controls mismatch')
-    groups=[(v['radial_spans'],v['angular_order'],np.asarray(v['coefficients'])) for v in c[1:]]
+    for i,v in enumerate(c[3:],3):
+        if v['previous']!=ids[i+1] or v['material']!=ids[2] or v['ancestors']!=list(ids[3:i+2]):
+            raise ValueError('inconsistent later Cartesian displacement')
+    groups=[(v['radial_spans'],v['angular_order'],np.asarray(v['coefficients']),
+             v.get('inner_equator_free',False)) for v in c[1:]]
     return xs,yy,np.array(bh['knots'])[::-1],b[::-1],groups
 
 
@@ -131,6 +135,24 @@ def hermite(ts,vals,t):
     x=(t-ts[i])/h
     while len(co)>1:co=co[:-1]+x*(co[1:]-co[:-1])
     return co[0]
+
+
+def radial_coefficients(spans,modes,coeff,q,inner_free):
+    def basis(x):
+        a=np.abs(x)
+        return np.where(a<1,2/3-a*a+a**3/2,np.maximum(2-a,0)**3/6)
+    if not inner_free:
+        centers=np.arange(spans-3)+2
+        return basis(spans*q-centers)@coeff.reshape(spans-3,3*modes+2)
+    centers=np.arange(spans-1)
+    left=basis(spans*q-centers)
+    reflected=basis(spans*q+centers)
+    odd=left+reflected
+    odd[0]=left[0]
+    even=left-reflected
+    orders=np.r_[0:modes+1,1:modes+1,0:modes+1]
+    values=coeff.reshape(spans-1,3*modes+2)
+    return np.where(orders%2,odd@values,even@values)
 
 
 def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),frame_id="e296"):
@@ -166,10 +188,8 @@ def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),fr
                     F=0. if j==4 else primitive(v)
                     z=z+w*(-1.196+1.25*F-.012*(x*x+y*y-1.05**2)-z)
                     q=arc(j,float(t))/total
-                    for nr,m,coeff in groups:
-                        a=np.abs(nr*q-(np.arange(nr-3)+2))
-                        basis=np.where(a<1,2/3-a*a+a**3/2,np.maximum(2-a,0)**3/6)
-                        real=basis@coeff.reshape(nr-3,3*m+2)
+                    for nr,m,coeff,inner_free in groups:
+                        real=radial_coefficients(nr,m,coeff,q,inner_free)
                         x=x+cs[:,:m+1]@real[:m+1]
                         y=y+sn[:,1:m+1]@real[m+1:2*m+1]
                         z=z+cs[:,:m+1]@real[2*m+1:]
