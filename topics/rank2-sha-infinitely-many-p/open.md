@@ -114,3 +114,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：双惰原两star的任一整diagonal-invariant零行列矩阵只有matching/off两轨，差必含N=q+1。固定(X,y)=(1,6)、Norm37处完整相关SY=−d(∏(1−αζ^j)^j)/2，C=−1/36；37上(0,1)/(1,1)赋值给全m Kummer独立，保持old参考/ray可使SY单位，故diagonal局值估值恰a。恢复完整Flicker–Rallis Euler后N费用仍在，不能用于原模pa非零。 [完整证明](results/R1082-the-exact-depth-of-a-diagonal-period-on-the-two-marked-inert-stars.md)。
 
 已证明：同原identity/上θνΛ/136与两32上，双端真实标d(y)=A−B、d(X)=A+B−d(t)，零行列迹给K角二阶=−Gaussian角二阶，无N除法或换global值。Gaussian full W_Z保qO的hN_C，完整系数Fκ,Z≡∂⁻¹F2,Z⁻¹^[p] modpe；原有限test随共轭保留。κ=0的两个H Euler乘积形式上降为Gaussian E1/E7/E137/E959四因子，但不套惰p上的ordinary Katz特化，所需原二阶仍待非零。 [完整证明](results/R1082-moving-the-full-second-angular-coefficient-from-the-heegner-plane-to-the-gaussian-plane.md)。
+
+已证明：同一完整2·137·q模数HT母同时给无角色参考Kq,1与原γ行Kq,γ；四137 Euler monomial全部保留且E137为整群环单位，双惰q真实质量q而非延用split公式。sameq的完整参考首矩为单位，故中心二矩估值恰c_p≥0；whole usual坏条件迫γ二矩估值≥a+c_p，于是实际两属陪集各自估值c_p并同余至a+c_p。整低critical替换逐fiber沿用，未推出两陪集之差非零。 [完整证明](results/R1082-the-two-genus-rows-of-one-quartic-katz-measure-at-the-doubly-inert-ring-prime.md)。
