@@ -1,0 +1,9 @@
+# Four interior time fields on the translating-turn sphere
+
+The continuation on the actual 47-change translating-turn field retained 26 further working changes in 154 trials and visited 28 time blocks. The four new even and odd time fields near $t=.5775$ and $.79$ initially had zero coefficients. The new exclusive scientific time was 1,302,780,653,540 nanoseconds. The final coefficient SHA-256 is `7f5d9cd57dc20537e2d959c0908980dc06872f5cfe737f2954edcee646806980`.
+
+Across the stored working and independent observations, the largest Gram operator error was 1.3992032935602765 at $t=.799$, the largest absolute principal curvature times the prescribed tube radius was 3.544354198136175 at $t=.6135$, and the largest ordered normal-ball ratio was 2.0882913124224416 at $t=.5775$. The previous return had reported its curvature maximum at $.79$. The added observations and time fields change which defects are detected. There were zero complete qualifying solutions.
+
+At $t=1$, the working and independent sample diameters were .7697761370279095 and .769862609051942. The sampled largest half-chord changes gave rigorous bounds on the corresponding binary point sets of .215563 and .216099. The separately weighted two-parity comparisons returned .214912 and .215344. These expressions apply to the saved binary positions. The fixed named pair had half-chord change .1932112528734228 on each mesh. The finite Gram and tube observations still fail their targets.
+
+The public computation completed on 2026-12-01 at 03:05:56 UTC. Run 46563281280, job 142355888344, used source `5122b81b93f470c7b1b7cf0086dd5fb13a1e2eda`. Artifact 15448320698 has 157673 bytes and SHA-256 `903343e951dc6296930da954f77eb905675fe11e275f444f0c5aecff40db99f8`. [Actions run](https://github.com/Rogerhu12/math-research-public/actions/runs/46563281280)

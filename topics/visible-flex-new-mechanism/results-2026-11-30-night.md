@@ -182,3 +182,5 @@
 - [R940C：真三标与有限内禀等距群](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：精确同g连续族的正材料位移必使某时整像不全等；未给近似阈值。
 
 - [R940C：厚的近等距全路径有统一正像差](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：固定有限内禀群，存在η*与正c；未求其数值，不能直接升级1e−6。
+
+- [R938：整转时间增广真26](notes/2026-12-01-r938-twenty-six-rolling-sphere-updates-on-the-enlarged-time-neighborhoods.md)：全η1.399203@.799、κτ3.544354@.6135；仍0完整解，接实际三峰。
