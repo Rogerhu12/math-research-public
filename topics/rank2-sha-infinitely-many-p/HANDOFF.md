@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-divided-point-norm-maximal-splitting-index-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-full-marked-affine-norm-all-cyclic-levels-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[同mixed补域真除法范数与原Div核最大指数](results/R1082-the-divided-elliptic-point-norm-and-the-maximal-splitting-index-on-a-mixed-complement-of-the-original-inert-circle.md)：whole cor_D Sel_pE⊂ky_C；compact res x̃=κP+p^j f强制N_DP/p^j真base点及cor f=p^(m−j)x̃−κ(N_DP/p^j)。原Div限制核T满足p^(m−1)T⊂k[y_C]_WC，至多一p^m初等因子。未构造越界源；继续同域真donor。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原全标记affine norm全循环层精确值](results/R1082-exact-valuations-of-every-full-marked-affine-norm-at-every-supersingular-cyclic-division-level.md)：Gross准典范simple zero给v b_C0=1/e_s；对偶核generator Q有v(g_CQ−1)=D/p^(s−1)、v logg_CQ=D−s+1，D=(2p−1)/(p²−1)。首p≡7 mod12一unit生成全分点域。角求和仍可取消，原C₂门未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
