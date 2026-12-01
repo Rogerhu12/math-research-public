@@ -23,6 +23,12 @@ def read_graph(o):
     x,y,material=old.read(o)
     return x,y,material,tag
 
+def angular_nodes(bank,a,d):
+    if d<2:return bank.eval(a,d)
+    if d!=2:raise ValueError('unexpected angular derivative')
+    freq=np.r_[0,np.arange(1,41),np.arange(1,41)][:,None]
+    return bank.eval(a*I(-freq**2),0)
+
 def graph_jets(tables,t,j,l,r):
     X=[list(G.at(poly,t)) for poly in tables]
     if j==4:
@@ -164,7 +170,7 @@ def main(o):
             V=radial(H)
             polys=[(H,0),(V,0),(H,1),(radial(V),0),(V,1),(H,2)]
             geom_data=[[bank.eval(a,d) for a in poly] for poly,d in polys]
-            grams=[[bank.nodes.eval(a,d) for a in poly] for poly,d in polys]
+            grams=[[angular_nodes(bank.nodes,a,d) for a in poly] for poly,d in polys]
             pieces=[(left,right)] if restart is None else restart[j,i]
             for a,b in pieces:
                 sub=sorted({a+(b-a)*h/o.split for h in range(o.split+1)}|{v for v in boundaries if a<v<b})
