@@ -31,7 +31,7 @@ def main():
     SourceFileLoader.get_code=record
     try:
         for suffix in ('revolution_extrema','revolution_tube','revolution_gram','revolution_sector_gram',
-                       'revolution_certificate','revolution_meshes','revolution_family','revolution_material',
+                       'revolution_tube_tiles','revolution_certificate','revolution_meshes','revolution_family','revolution_material',
                        'material_tangent_contacts'):
             path=root/('3f95_strong_waist_rich_'+suffix+'.py')
             src.add(path);runpy.run_path(str(path))
@@ -75,7 +75,16 @@ def main():
                             ' --arc '+str(gr['arc'])+' --goal '+str(gr['goal'])+' --angles '+' '.join(map(str,gr['angles'])))
     else:verify.append('python "${b}_gram.py" "$p" "$g" verify/gram.json --field "$f" --rad 384 --goal .00024 --angles 512 768 1024 1536')
     angles=[r['angles'] for r in json.loads(data['receipts/tube.json'])['history']]
-    verify+=['python "${b}_tube.py" "$p" "$g" "$f" verify/tube.json --rad 384 --angles '+' '.join(map(str,angles)),
+    tube=json.loads(data['receipts/tube.json'])
+    if 'precursor' in tube:
+        path=o.work/(row+'-tube-checkpoint.json')
+        if digest(path.read_bytes())!=tube['precursor']:raise ValueError('precursor identity')
+        data['receipts/tube-precursor.json']=path.read_bytes()
+        idx=next(i for i,r in enumerate(tube['history']) if 'tile' in r)
+        verify+=['python "${b}_tube.py" "$p" "$g" "$f" verify/preliminary.json --checkpoint verify/checkpoint.json --arc '+str(tube['arc'])+' --rad '+str(tube['rad'])+' --angles '+' '.join(map(str,angles[:idx])),
+                 'python "${b}_tube_tiles.py" "$p" "$g" "$f" verify/checkpoint.json verify/tube.json --tile '+str(tube['history'][idx]['tile'])+' --angles '+' '.join(map(str,angles[idx:]))]
+    else:verify+=['python "${b}_tube.py" "$p" "$g" "$f" verify/tube.json --rad 384 --angles '+' '.join(map(str,angles))]
+    verify+=[
              'python "${b}_meshes.py" "$p" "$g" "$f" verify/meshes',
              'python "${b}_certificate.py" "$p" "$g" "$f" verify/previous.json verify/gram.json verify/tube.json verify/meshes/mesh-check.json verify/report.json']
     data['REPRODUCE.md']=('# Verify the R436 field\n\nUse Python 3.12, NumPy and SciPy. Run from the extracted directory. Each decimal STL also has its original vertex-level verification receipt.\n\n```bash\n'+'\n'.join(verify)+'\n```\n').encode()
