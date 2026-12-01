@@ -183,3 +183,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：在同一原N的usual WC中，规范真weight-four根满足xΓ(v)−yΓ(λv)=res Xi(v)^(2)；全正strict六维由负深1/2的odd differences生成。未给负P_N任何第二除法。 [完整证明](results/R1084-exact-odd-differences-of-the-elliptic-roots-give-the-protected-divisible-classes.md)。
 
 已证明：一次真实第五块选择保原三完整横轨及四support局部脸，使三元Q/T1/T2为(2,3,3)regular；每实际cyclic conductor深仅2或3、whole faithful Sha被p杀。 [完整证明](results/R1084-three-neutral-directions-with-a-regular-quadratic-and-two-regular-cubics.md)。
+
+已证明：三元W真free rank18且m⁶=0；全marked整coker tors=k³⁴，actual cor/res在共同Koszul框为(a,b,pc)/(pa,pb,c)。whole usual负Sha(M)另有p⁴界，两群未混。 [完整证明](results/R1084-integral-transverse-torsion-for-the-three-neutral-directions-and-change-of-plane.md)。
