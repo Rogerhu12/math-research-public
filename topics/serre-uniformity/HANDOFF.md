@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：93d5ccd9b54bc119d0b1bdf860ca6723a79429a3**（2026-12-01 14:13:57 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：c8547761b100ca8453794f50ac0107e92cfa27c7**（2026-12-01 14:15:46 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械复核前置；具体数学疑点照查。topic要求未公认来源须库内完整证明。
 
@@ -16,7 +16,9 @@
 
 ## O1/O4：原两whole、真实高形状与指定根
 
-[R1747](results/R1747-original-isogeny-shape-logarithmic-differential-and-two-marked-Abel-inputs.md)真η形状R/P给dlog M_SS、全部SS留数Fp×；正端在pure而未必whole，真负端裸极非零，但实际Igusa坏权消全内极，只余允许零的S_R。完整原N式(7)保整J⁰合计/p、全部G★、公共Hensel数字和两导零支，未证指定根非零。完整全r伴随及两Abel物理输入在原文。
+[R1753](results/R1753-original-cyclic-p-square-Gauss-layer-terminal-carry-and-complete-whole-readout.md)把同一源u=g(s)/f(s)=pℓ、ℓ=cz的真实双对应接到第二Gauss零层：Q=p(p+1)个非回头循环p²目标及唯一回头s。全部Dwork块保n*=(p²−1)/3至pa−1末端带和去回头的ℓv^(Q−1)，由此普通全p²迹与原p迹模p²相同，而V(v^p)模p³准确读原ℓ_r、P2及全P3（含β1）。低窗相对取槽以真实τ₂=cC₂/A₂给p⁻¹∂zTrΠ_J^(2)=J modp²；对原两Jtot先整合whole再I内/p，保G★、浅第三端、全部临界上尾和同一δD，恰读原Ny。没有由常字符单位、非恒形状或第二层长度推出指定Ny非零。
+
+1747真η形状R/P给dlog M_SS、SS留数Fp×；正端仅知pure，负端实际Igusa坏权消内极，只余可零S_R。原Ny仍先整J⁰合计/p、保G★、公共Hensel数字和两导零支；完整伴随/Abel链在前态。
 
 
 
@@ -36,7 +38,7 @@
 
 [R1754](results/R1754-original-integral-Chebyshev-primitive-and-supersingular-edge-Frobenius-equation.md)从1752真H_i共振和作Vandermonde/留数/分部，付s_(3h−1+lp)=−6(2l+1)binom(h+l,2l+1)/(C(l+¼))。全部系数恰为binom(N+j,2j+1)/(j+¾)先在Qp约分的整约化，非任选约化ODE解。真有限Fourier中心分块给S(2+Y)=−2(LH^p+εT/b_h)，保左右边端只一份常项。Π枚举剔±1的全部SS无向边；原六次幂及实际留数给T_Π^p=εT_Π，故有理边ε=1。原三差同零双向化为同一A_J剩余代数内(T_ΠH)^p=−T_ΠT/(b_hL)，仍须原τQ行；未排四指定J，特殊边、两交换号和零支不撤。
 
-[R1752](results/R1752-original-reciprocal-Lattes-Chebyshev-polynomial-and-three-marked-CM-edges.md)从同一E₀的真[-p]商映射得到c_p及其全部pth常数。原三倒数差精确为𝓑(t_i)=3t_i^(p²)D_i；𝓑除去0/1的精确阶后得互反R=t^(N−1)S(t+t⁻¹)，n=(p²−1)/6、N=n/2。三原边的Z_i是同一个A_J的根，真实t_i^n=1迫每个零准确二重，故三差全零⇔A_J²|S。方程(Z−2)S′+¾S=U_(N−1)(Z/2)给全部非共振槽，(8)的<p实际有限和付约p/12个共振槽；(9)给两低块加真W。源τQ仍须原整数费马商行(3)，三根的Frobenius/两负号及固定有限例外全保，未证四指定J的余向量非零。
+1752从真[-p]给c_p和全部pth常数；𝓑(t_i)=3t_i^(p²)D_i，除精确0/1阶得R=t^(N−1)S(t+t⁻¹)。三原Z_i为A_J根，t_i^n=1迫S零二重；三差零⇔A_J²|S。原τQ须独立费马商行，固定例外和两负号全保；完整c_p、ODE及共振来源在1752。
 
 [1749](results/R1749-original-unit-44-pivot-and-two-complete-beta-rows-at-the-four-marked-CM-points.md)κ−b^k单位锁真实不完全Beta值，剩两(8)为完整端点矩；原Q行用真实F_H接回，G只在1/4、−2有m、p−2阶极且∞零，两原盘主部固定全部pth补，三差加强Q双向检验保费马商零。
 
@@ -58,4 +60,4 @@
 
 新单边探针源码/参数/工作流已推送请求：18素数47..503，原1752 S全部共振按H_i有限和构造，gcd(S,Π)逐不可约因子分Frobenius/端点型，保±1分歧边及−7自环。p47另从原c_p全系数重建；新共振闭式/分离Frob式作具体核查。**尚未读实际结果，不能声称成功。** 该新输出不同于已完成的三Cartier四CM探针，不重跑旧输出。
 
-root独占main，非快进按最新头/规则立即续推；1680重复撤出。R1754真共振/Frob式已登记；R1753原二层Ny迹完整稿已读，接续登记。全局深部及指定三向余式继续。14:06真实pull已读，下一请求约14:30、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。
+root独占main，非快进按最新头/规则立即续推；1680重复撤出。R1753原二层Ny迹与R1754真共振/Frob式均已登记。全局深部及指定三向余式继续。14:06真实pull已读，下一请求约14:30、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。

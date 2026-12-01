@@ -4,6 +4,8 @@
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
+[R1753](results/R1753-original-cyclic-p-square-Gauss-layer-terminal-carry-and-complete-whole-readout.md)把同一源u=g(s)/f(s)=pℓ、ℓ=cz的真实双对应接到第二Gauss零层：Q=p(p+1)个非回头循环p²目标及唯一回头s。全部Dwork块保n*=(p²−1)/3至pa−1末端带和去回头的ℓv^(Q−1)，由此普通全p²迹与原p迹模p²相同，而V(v^p)模p³准确读原ℓ_r、P2及全P3（含β1）。低窗相对取槽以真实τ₂=cC₂/A₂给p⁻¹∂zTrΠ_J^(2)=J modp²；对原两Jtot先整合whole再I内/p，保G★、浅第三端、全部临界上尾和同一δD，恰读原Ny。没有由常字符单位、非恒形状或第二层长度推出指定Ny非零。
+
 ## O6：全部非CM的首整退出
 
 [R1751](results/R1751-original-Wolstenholme-cuspidal-local-zero-and-noncentral-CM-disk-exclusion.md)以已发表Kurihara的A_(ω⁻²)=0及Ribet在p|B_(p−3)时的A_(ω³)≠0，构造原Hilbert扩张的真χ单位；唯一p素主而全劈，Dirichlet一维迫整χ单位线本位零。R1067原p-only标签因此全部χ=ω⁻²本位零，不借Vandiver/Gras、不由圆单位零猜全单位零。与1071/1075真bare斜率合，在p≡5mod6、p|B_(p−3)时确排原j0分量全部T≠0圆盘，只留CM中心T0深盘；一般SS j≠0,1728只余至多三原盘。保其它素数、j1728、深部及b0，不将modp定位零迭代为高层零；O6仍OPEN。

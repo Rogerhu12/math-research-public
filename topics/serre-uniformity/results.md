@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原循环p²第二Gauss层、真实末端进位与同一whole回读**：[R1753](results/R1753-original-cyclic-p-square-Gauss-layer-terminal-carry-and-complete-whole-readout.md)把同一源u=g(s)/f(s)=pℓ、ℓ=cz的真实双对应接到第二Gauss零层：Q=p(p+1)个非回头循环p²目标及唯一回头s。全部Dwork块保n*=(p²−1)/3至pa−1末端带和去回头的ℓv^(Q−1)，由此普通全p²迹与原p迹模p²相同，而V(v^p)模p³准确读原ℓ_r、P2及全P3（含β1）。低窗相对取槽以真实τ₂=cC₂/A₂给p⁻¹∂zTrΠ_J^(2)=J modp²；对原两Jtot先整合whole再I内/p，保G★、浅第三端、全部临界上尾和同一δD，恰读原Ny。没有由常字符单位、非恒形状或第二层长度推出指定Ny非零。
+
 - **真共振系数的整约化、有限Jacobi谱与原超奇边Frobenius方程**：[R1754](results/R1754-original-integral-Chebyshev-primitive-and-supersingular-edge-Frobenius-equation.md)从1752真H_i共振和作Vandermonde/留数/分部，付s_(3h−1+lp)=−6(2l+1)binom(h+l,2l+1)/(C(l+¼))。全部系数恰为binom(N+j,2j+1)/(j+¾)先在Qp约分的整约化，非任选约化ODE解。真有限Fourier中心分块给S(2+Y)=−2(LH^p+εT/b_h)，保左右边端只一份常项。Π枚举剔±1的全部SS无向边；原六次幂及实际留数给T_Π^p=εT_Π，故有理边ε=1。原三差同零双向化为同一A_J剩余代数内(T_ΠH)^p=−T_ΠT/(b_hL)，仍须原τQ行；未排四指定J，特殊边、两交换号和零支不撤。
 
 - **原三Fricke边、全部Lattès第二位与有源三次平方整除**：[R1752](results/R1752-original-reciprocal-Lattes-Chebyshev-polynomial-and-three-marked-CM-edges.md)从同一E₀的真[-p]商映射得到c_p及其全部pth常数。原三倒数差精确为𝓑(t_i)=3t_i^(p²)D_i；𝓑除去0/1的精确阶后得互反R=t^(N−1)S(t+t⁻¹)，n=(p²−1)/6、N=n/2。三原边的Z_i是同一个A_J的根，真实t_i^n=1迫每个零准确二重，故三差全零⇔A_J²|S。方程(Z−2)S′+¾S=U_(N−1)(Z/2)给全部非共振槽，(8)的<p实际有限和付约p/12个共振槽；(9)给两低块加真W。源τQ仍须原整数费马商行(3)，三根的Frobenius/两负号及固定有限例外全保，未证四指定J的余向量非零。
