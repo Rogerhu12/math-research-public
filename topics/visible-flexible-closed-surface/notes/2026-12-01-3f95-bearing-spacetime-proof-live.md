@@ -6,7 +6,7 @@ Bounded annulus only. Reproduce with node scripts/3f95_strong_waist_bearing_spac
 {
   "run": "46745799320",
   "source_head": "0e0fe23654c6a1755e5e0252c60276378455f0cd",
-  "status": "running the actual two whole-domain bearing refinements",
+  "status": "completed",
   "pulls": [
     {
       "utc": "2026-12-01 21:10:05 UTC",
@@ -101,6 +101,17 @@ Bounded annulus only. Reproduce with node scripts/3f95_strong_waist_bearing_spac
       "runner": "46745799320",
       "private": "fa23ce880a397c6fe65cefebb3d98af2699077e2",
       "public": "abade07fed9e072f6d299e658959bb66cbfa412b",
+      "README_blobs": [
+        "7995ed481ede27c17bd5bc67b80604612403a328",
+        "0fcd0958b4c11d310601a8add083087d6c038b90",
+        "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      ]
+    },
+    {
+      "utc": "2026-12-01 21:14:29 UTC",
+      "runner": "46745799320",
+      "private": "eda7735df92d92a60454c67965595c049e8c1f0d",
+      "public": "f143469aab5075cb728ed67b624a21e40f02fc32",
       "README_blobs": [
         "7995ed481ede27c17bd5bc67b80604612403a328",
         "0fcd0958b4c11d310601a8add083087d6c038b90",
