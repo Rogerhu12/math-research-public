@@ -21,3 +21,5 @@
 已证明：显式λ((b))=bχ−4(b_l)、导l²，ξ=λᵘNH/K在H所有有限位未分歧且ξ|F=εH/F；Poisson与尾界严格证L_H(1/2,ξ)=|L(θλ,1)|²非零。上α=(νΛ)NK取η=αξ匹配真四元表示；同一个nrd X=q的有理四平方元把双q邻同时送回原GU+分支，全2/7/137/p/∞组件一起运输，保原角与identity。没有声称特定marked值非零或援用未刊Hida本原性。 [完整证明](../results/R1082-a-conductor-28-splitting-character-for-the-definite-unitary-model-of-the-complete-two-neighbor-test.md)。
 
 已证明：H类数一将真Chan范数一theta积分化为保全137投影的紧平均；同一X与Smith框下每份实际digit向量Φ_D在q⁻¹单位壳为完整加性Fourier变换，整且本原。紧模型为−(q+1)D/√q，原球Jacquet值为(q+1)/q，归一后逐全部z≠0精确W_D(a(qβNz))=−|Nz|^(1/2)Φ_D(z)，包含球内N/q项；双处亏损恰抵消，原全局marked值仍待。 [完整证明](../results/R1082-the-compact-norm-one-theta-integral-and-the-normalized-whittaker-scale-of-both-inert-neighbor-transforms.md)。
+
+已证明：移动Gaussian有限cuspidal type任一整格的约化是绝不可约Aug(k[P¹])/k1；Hall分量Nakayama给O[Y]/((Y^m−1)/((Y−ε)(Y−ε⁻¹)))。真Cartan原始向量r和对偶λ满足λ(r)=m/((1−ε)(1−ε⁻¹))，投影分母估值M−2/φ(p^a)，约化真读全circle数位与两端差。Nelson任意Eichler水平的经典Shimizu核经两侧独立实际整平移生成r⊗λ；改概率尺度时仍保q(q+1)，未声称全局CM评值本原。 [完整证明](../results/R1082-the-exact-integral-cartan-projector-in-the-moving-gaussian-cuspidal-type.md)。
