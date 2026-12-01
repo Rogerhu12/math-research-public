@@ -34,6 +34,8 @@ def main():
     parser.add_argument('--bridge-from-field',type=Path)
     parser.add_argument('--near-physical-radius',type=float,default=2.)
     parser.add_argument('--near-physical-separate',action='append',nargs=2,metavar=('PRICED_DIRECTION','ALPHA'))
+    parser.add_argument('--extend-initial-ray',nargs=2,metavar=('ACTUAL_FIELD','FRACTION'))
+    parser.add_argument('--initial-ray-birth-probe',nargs=2,metavar=('DIRECTION','FRACTION'))
     parser.add_argument('--branch-mask-probe',nargs=2,metavar=('DIRECTION','FRACTION'))
     parser.add_argument('--positive-branch-probe',action='store_true')
     parser.add_argument('--previous-retained-field',type=Path)
@@ -111,6 +113,10 @@ def main():
                     value.main=lambda installed:load('3f95_r262_positive_branch_mean').probe(installed,near)
                 if options.branch_mask_probe:
                     value.main=lambda installed:load('3f95_r262_branch_mask_events').probe(installed,*options.branch_mask_probe)
+                if options.initial_ray_birth_probe:
+                    if not options.branch_mask_exchange:raise ValueError('the birth probe needs actual initial surfaces')
+                    value.main=lambda C:load('3f95_r262_initial_gaussian_ray').probe(C,load('3f95_r262_positive_branch_mean'),*options.initial_ray_birth_probe,extend=options.extend_initial_ray,
+                        physical_geometry=runtime['physical_geometry'],ceiling=options.near_metric_discovery)
                 if options.bridge_from_field:
                     if not options.retained_step or not options.positive_branch_mean:
                         raise ValueError('grid extension requires retained rays and the complete positive mean')
