@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: b27997228aafdb99c9e751a26efc846928dd5cf7
+          ref: 92d8c555f545add3fb4f48d88751f84ecf4ec9aa
           filter: blob:none
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           sparse-checkout-cone-mode: true
@@ -43,6 +43,7 @@ jobs:
           "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science"/3f95_r262_corotating_*.py
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_r262_6c751_frozen_gram.py" "$RUNNER_TEMP/science/3f95_r262_6c751_frozen_gram_run.py"
+          lscpu | rg "Model name|Vendor ID"
           node --version
           "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_d2_complete_run.py" "$RUNNER_TEMP/science/3f95_root_registered_family_spacetime.py" "$RUNNER_TEMP/science/3f95_root_complete_coorientation_contacts.py" "$RUNNER_TEMP/science/3f95_root_complete_spacetime_banded_normal.py" "$RUNNER_TEMP/science/3f95_root_d2_prefix_complete_family.py" "$RUNNER_TEMP/science/3f95_root_material_opposite_chord_witness.py"
       - name: Compare the actual nonzero field and certify all six material charts and phases
