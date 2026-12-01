@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **311等基边另一奇因子／等simple权的全原有限核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-zero-simple-weight-difference-exact-D-recovery-and-finite-twenty-eight-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-zero-simple-weight-difference-exact-D-recovery-and-finite-twenty-eight-core.md)。真实P2精确恢复D、完整N2与两原二次给非零≤14次m必要式及全部伴随原来源；纯核≤28、κ/δ初始≤56，保幂零与准确支持范围，未排空。
+
 - **四约化单位点与孤立零点／原 H、四 mean 的 11×10 支撑位置系统** — [R150-appendix-essential-four-unit-four-reduced-points-original-H-and-four-means-eleven-by-ten-support-position-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-original-H-and-four-means-eleven-by-ten-support-position-model.md)。真实六中心与完整五条差商行、十系数原m共同付款、全部最大子式普通来源及六固定R图，保实际C/全梯度误差，不宣子式非零或排空。
 
 - **unit311／整个等基边δ0普通排除与全图Ψ恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-zero-cross-difference-full-finite-m-ordinary-exclusion-and-global-odd-factor-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-zero-cross-difference-full-finite-m-ordinary-exclusion-and-global-odd-factor-recovery.md)。唯一4153全因子/原4,1,7,1厚度与完整15原回返，有限原环差给1∈(Ieq,δ)；δ/D单位及Ψ的原理想来源，保持全部其它相容。
