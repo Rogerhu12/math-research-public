@@ -493,3 +493,12 @@ finite_angle_ultra完整交叉核三核心（含后加真实β及双面积observ
 finite_angle_ultra完整交叉读89206062/8bc33179/cfg15743d/WF286aac及实际90归档恢复；根完整核最终cfg/WF官15522670085/SHA0553f31a、2713304567092ns与原90/15/0，39映射/旧两完整obs直接还原，不重算旧试。
 
 对同真实P，ρ(P)=1/√(nᵀP⁻¹n)≤√(nᵀPn)≤1+nᵀ(P−I)n/2，方向性主曲率和两序短/长弦使用该共同上界；LP有限方向且有惩罚松弛，接纳仍按新实体两网真Gram/κ/ball。10节点正S5钟、‖Hnode‖∞<.8保证全时SPD，初端恒I。全局饱和剪切坐标各分量Lip≤1及余量保全空间可逆；新候选的六迹与两个GL短弦矩都真重读。终端位移≤Σ3B‖Hend‖∞分别从两个原严格幅扣除，初D不变。仍continuous_solution=false，无从有限LP授reach。
+
+
+## 2026-12-01 — H89两腿独立实体与两个真端面同时自由
+
+<!-- reviewed-publication-key: r940b-two-independent-actual-spatial-legs-and-both-moving-projective-end-surfaces -->
+
+terminal_bvp_cont完整交叉核三源40e765ed/2873d014/7bffd7aa及cfg7ea664/WFb667，连原球图/端径/系数/极化Jacobian接口全读。根读最终cfg/WF精确15515284062/SHAe18d861d、word新费836479137100ns，原15512206494及shared15511801626只归档恢复并实核free-cayley原closing相等；固定g889aa8ff，未借其他g。
+
+两腿各2×(8+30)实际空间参数：不同母差乘标量、独立10球多项式×XYZ；θ0同体，中点S5焊C²。两个θπ端面各用自身第0组，原word0只是未选实际coeffs，非接受改善。Endpoint.radial/position对全S²分胞后包真正初D，两端Minkowski误差分别扣；双O3材料位移及真实终弦−完整初D的独立像差重新证。全部候选Gram/曲率/球作用于其真实实体；β及初D导消平移、diagonal索引1+9j+4k原接口一致。有限梯度/网格仍未成全时全材料证明。
