@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：7384e2ed4b0acff67df3faf499d735622ee0b1f5**（2026-12-01 15:19:17 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：8f683b4ca267ac788eee4dc61281bd4f75b9b34f**（2026-12-01 15:22:02 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械复核前置；具体数学疑点照查。topic要求未公认来源须库内完整证明。
 
@@ -16,7 +16,7 @@
 
 ## O1/O4：原两whole、真实高形状与指定根
 
-[R1757](results/R1757-original-inert-Hecke-CM-trace-forcing-and-complete-affine-Pade-readout.md)由同一特征零CM的真T_p=0给整外行，旧k节点明确只恢复P3、χ与两尾，不重复计独立障碍。新增向下n=2p−3r（含r=a,n=p−1）逐槽迫原𝒫的前a项∈p³；n=2p因此消去未知p²低升，实际C_K(1)/(pα)=P(1)P₀²/B₀·[X^(a−1)]H₀²。在B1而非旧B0/内P节点，改变pαBP保旧行却使新行变化单位，故确多一真正则读数。另𝒫(0)/p³=−αP(1)^(2p+2)/(6B₀²)为单位，仅属特征零参考，不偷用于仅知modp²的whole。尚未由新读数排指定Ny，共δ/G★/第三端仍保。
+[R1758](results/R1758-original-all-supersingular-Hermite-rows-and-unique-positive-CM-numerator.md)沿每个真实内SS节点的7同源链，以互素核逐项交换把原特征零T_p=0运输到同一已付Gauss对应。保未知p²低升，在n_i=2p−i−2的p+1行中逐项消去；n=2p与整体先除p的n=2p−1两真行，准确强迫剩余H在每个P根有双零。结合1757的B1值，degH≤2k−1只余(1−B)P²；原a₁=1杀最后B(1−B)P³标量，遂唯一恢复整个真实C_K modp²，包括旧节点未定的正则部。全部抽取只到t^(3p+2)，不输入高权其它Fourier槽；七核、微分、full-six及两异常binom均保。可直接代原whole正臂，但负臂/G★/第三端和指定Ny楔非零仍待支付。
 
 [R1755](results/R1755-original-second-layer-period-parameter-global-Cartier-and-whole-transpose.md)将1753真τ₂的辅助准备消去，实际低窗τ₂/c=E(pF/(tG))。在真反向环带控制全部Gauss负位后，相对Cartier逐普通/SS/t0/b0/三Tate尖给Eη/W=c₀−μR/(3P₀²P)；原Norm锁c₀=−μe_tr/3。因此τ₂/[μ]=Ξ(W(1−p(e_tr+R/(P₀²P))/3))模p²，所有高p倍槽均由已定R/P和物理首位决定。两整J的差/p经(8)转置，(9)准确回原Ny、G★及共同δ；先whole合并再I内/p，第三端及两导零支不撤。消除了辅助参数，不以全域留数单位、非恒R/P或第二层迹断指定失配。
 
@@ -54,7 +54,7 @@
 
 
 
-[本次H全前态](handoff-archive-2026-12-01-before-second-period-and-full-positive-edges.md)保旧完整摘要及运行状态。原1744高槽恢复、1741 ordinary反图、1728奇饱和及1716/17高度链逐字存[本轮前态](handoff-archive-2026-12-01-before-Fricke-edge-probe.md)；其保留的自由槽、有限窗及零支未撤。1712完整BSD1未证明，两个16/7窗仍条件性。
+旧1744/1741/1728/1716–17接口详原文及完整前态。1712完整BSD1未证明，两个16/7窗仍条件性。
 
 ## 永久边界与接续
 
@@ -68,4 +68,4 @@
 
 新j1728低det探针DONE：[回执](notes/2026-12-01-j1728-low-determinant-finite-probe.md)，run46666993986/job142711556234。43..2003全部150个p≡3mod4中D=40G_(p−3)δG_(p−9)+21G_(p−7)δG_(p−5)非零；p103第二δ零、p199第一δ零，逐项单位不可用。原两高槽/粗盘中间项另须完整纸证，有限D非零不排全p或整盘。不重跑。R1755真τ₂的R/P/Norm校准已登记。
 
-[本轮H完整前态](handoff-archive-2026-12-01-before-Gaussian-three-slots.md)逐字保压缩段。root独占main，非快进按最新头/规则立即续推；1680重复撤出。1753–1757已登记；[本轮H前态](handoff-archive-2026-12-01-before-Hecke-regular-slot.md)逐字保原摘要。1756三槽已付；p199新S₄探针已请求未完成，1758全SS正则稿续读。全局深部及指定三向余式继续。15:02真实pull已读无差异，备用仍待实际日志；下次实际pull≤16:02:48；所有结论完成即单推，O0–O6全OPEN，持续研究。
+[本轮H完整前态](handoff-archive-2026-12-01-before-Gaussian-three-slots.md)逐字保压缩段。[全正则前态](handoff-archive-2026-12-01-before-all-CM-regular-slots.md)保本次删改前全文。root独占main，非快进按最新头/规则立即续推；1680重复撤出。1753–1758已登记；[本轮H前态](handoff-archive-2026-12-01-before-Hecke-regular-slot.md)逐字保原摘要。1756/1758已付；p199新S₄探针已请求未完成，1759负端有限Hecke续核。全局深部及指定三向余式继续。15:02真实pull已读无差异，备用仍待实际日志；下次实际pull≤16:02:48；所有结论完成即单推，O0–O6全OPEN，持续研究。
