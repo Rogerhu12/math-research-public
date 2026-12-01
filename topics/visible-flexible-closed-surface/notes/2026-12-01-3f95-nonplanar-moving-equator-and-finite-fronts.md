@@ -1,0 +1,44 @@
+# A moving nonplanar geodesic at the original closed metric
+
+The full target is b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db. It equals the R395 rotational reference on charts 0 and 5. The R447 modifications of the target have disjoint support on charts 1 and 4. The closed starting position is 17ff3fa312de03b08860ea84d8565be47effcd031951ea97939edacdc0da5472. The complete finite arclength-registered position is 8276ece80c8a261b327422f588128e62e0f22ac16e97819a5427d58a7e100058.
+
+## Transversality throughout the motion
+
+Write \(C_h(\theta)\) for the original moving space equator of 17ff. In co-rotating spatial coordinates its derivatives are finite Fourier fields of degree at most 13 and polynomials of degree at most 3 on eight time intervals. A fixed ambient rotation preserves the vertical component of the vector cross product. The continuous enclosure at 71d84386af67dd96b02ee242ac3dd7224f56ecbd binds the actual exterior and both outer displacement archives. It multiplies the time Bernstein controls of \(U=C_\theta,D=C_{\theta\theta}\) at degree 6, preserving the signs of both determinant terms. For each time control the angular polynomial has degree at most 26. With 384 equispaced angles the extremal loss is at most \((26\pi/384)^2/2\) times its true uniform absolute norm. A second use of this estimate bounds that norm from the actual angular nodes. Directed trigonometry, the initial root intervals and exact B-spline midpoint controls give \(\inf e_z\cdot(U\times D)>1.07801382\), \(\sup |U|<1.50506171\), \(\sup |D|<2.70967832\). The time-uniform speed-square residual relative to \(f(0)^2\) is below .003893063.
+
+The bound on the longitudinal displacement derivative is .334237. The bare horizontal derivative has tangential component \(r>1.48169703\). Thus the horizontal tangent has winding one. The positive vertical cross product makes its argument increase strictly. For a fixed outward normal the projected curve has precisely one support maximum, as its tangent makes one full turn. Its projection is a strictly convex embedded closed curve. All these facts persist under arbitrary positive scalar normalization and arclength reparameterization of the same curve.
+
+## Exact spatial Cauchy data for the fixed metric
+
+In signed target meridian arclength \(s\) the metric is \(ds^2+f(s)^2du^2\). On the equator \(f'(0)=0\). The original analytic shooting formulas on each side give \(-.603272<K_g(0)<-.603268\), as in the directed R433 equatorial target calculation.
+
+For each \(h\) scale \(C_h\) by the exact factor \(2\pi f(0)/\int|U|\), then use its exact constant-speed material angle, anchored at zero. Denote this curve by \(Y_h\). Set \(T=Y_u/f(0)\), \(B=(Y_u\times Y_{uu})/|Y_u\times Y_{uu}|\), and \(n=B\times T\). Prescribe \(X_s=B\) on the equator. It has the required unit length, is orthogonal to \(Y_u\), and satisfies \(X_s\cdot Y_{uu}=0\). In coordinate components of the second fundamental form take
+\[
+ N=n\cdot Y_{uu}>0,\quad M=n\cdot B_u,\qquad L=(K_g f^2+M^2)/N.
+\]
+The angular frame equations on this initial curve follow directly by differentiating \(T,B,n\). Writing the fixed metric's Gauss and Codazzi equations in the same frame gives
+\[
+ M_s=L_u-(f'/f)M,\qquad N_s=M_u+(f'/f)N+ff'L.
+\]
+Here \(N\) separates uniformly from zero by the preceding whole-time transversality bound and the compact parameter domain. Each side has an analytic source in \(s\) near the circle. The initial data are uniformly angular-analytic over the compact time interval: the Fourier coefficients are bounded piecewise-analytic functions of \(h\), and the positive speed and cross-product bounds preserve a common sufficiently small complex strip under the square roots and the inverse angular coordinate. The parameter-dependent analytic Cauchy theorem yields a positive strip of meridian arclength common to all angles and phases. It applies on either side; unique local continuations agree on angular overlaps. Integration of the Gauss–Weingarten system from the actual periodic curve and frame gives a periodic immersion of the stated metric. The two solutions have the same \(X,X_s,X_u,X_{ss},X_{su},X_{uu}\) in signed arclength at the equator. A smaller common strip is embedded by the compactness of this embedded family of equators and local regularity. This argument does not give a numerical lower bound on the strip's width or whole-surface normal reach.
+
+The use of exact means and inverses here has its own material witness. For \(|z|<.004\), the Taylor tail of \((1+z)^{1/2}\) after degree 14 is less than \( .004^{15}/(1-.004)\). The continuous mean and the 384-sample mean agree on the polynomial, of angular degree at most 364. The previously certified discrepancy in circumference is below \(1.439\times10^{-36}\). Integrating the normalized speed error to obtain an angle, and using a derivative of the inverse less than 1.005, changes any anchored material angle by less than \(10^{-33}\). Choosing the anchored point as translation origin bounds all centered position lengths by the circumference, below 10. Both endpoint displacements from the finite witness are below \(10^{-32}\). The three-label absolute material lower bound for all Euclidean registrations therefore remains above .1857325184 on the exact moving collar. A numerical diagnostic of the scale-independent bending energy of the two space equators gives 1.1426425683 and 1.1432443646. A directed integral is required before using this difference as an unlabelled noncongruence certificate.
+
+## Six derivatives of actual finite positions
+
+The finite closed field at 194925f18632067221787856f4bec8879481765f uses the certified degree-14 speed primitive. In the coordinates of chart \(j\), \(e=\sqrt{g_{xx}}=2.44375\) and \(\Gamma^x_{xx}=-1.0230179028\) or \(+1.0230179028\). The two signs matter. Set \(X_x=eB\). Its radial acceleration is \(\Gamma^x_{xx}eB+e^2Ln\). The native formulas evaluate \(L\) directly in the unnormalized physical angular coordinate; the square of the inverse angular Jacobian cancels. A compactly supported first and second radial Hermite correction gives a single position on each chart. The glued arclength accelerations are compared as \((X_{xx}-\Gamma^x_{xx}X_x)/e^2\).
+
+At width .08 the actual position is 39aedad31814a0d54dd9c727ca79beb95aef5e669a7e518e48eddb259b0aab01. At seven phases and 49 angles the maximum of the three relative metric entries on the circle was \(1.56\times10^{-15}\), the geodesic condition held within \(1.35\times10^{-16}\), and actual Gaussian curvature differed from the target by less than \(2.45\times10^{-15}\). The common two-jet seam residual was below \(1.94\times10^{-15}\); the elliptic and hyperbolic principal curvatures on this circle ranged from −1.707 to 1.190. On the tested full belt, however, the Gram peak increased from .005118 to .007454.
+
+The producer at 669c5cded034761928ccb5be85a85dd483a993ec integrates the two sides separately from these same nonplanar jets. At each radial knot it saves the actual Fourier positions, velocities and accelerations. Its finite surface is their piecewise quintic Hermite interpolation. Observations evaluate all six true derivatives of this finite position, including at 0.37 of each radial cell. For \(v\in[.94,1]\), both sides and the three fixed phases \(0,\pi/6,\pi/3\), their largest observed generalized Gram errors were:
+
+| Angular cutoff | Radial stations | Maximum measured Gram error |
+|---:|---:|---:|
+| 24 | 9 | \(1.5746686\times10^{-4}\) |
+| 36 | 9 | \(9.901908\times10^{-6}\) |
+| 64 | 17 | \(3.875590\times10^{-9}\) |
+| 96 | 17 | \(1.238452\times10^{-10}\) |
+
+All nine equally spaced phase knots at cutoff 96 were then computed, giving 18 actual position archives. The same last bound and maximum absolute principal curvature below 1.708032 were observed on the independent angular/radial grids at the nine knots. Coarse, fine and nine-phase receipts have SHA-256 8a85ad80b36ef1f5287ab75bf4cbffc719543e96ae93a5338e13e49c0f0dbf91, 526ba06184fc6ed81025693b61590b858fc8685e9812977e83011be41ca0d9e5 and cd36c9760520efba49168d2a7acc375d6712beb3412fc33c0ed11e7f75265968.
+
+The first full closed field interpolates the entire actual position in a rotating frame. With all 19 observation phases its unchanged-front region has peak .000507412. Its complete joining belt reached .0151029 with the full front starting at \(v=.973\), and .0108159 with the front starting at \(v=.986\). Both outcomes show a temporal and a joining-region cost which the nine phase-knot observations miss. The second constructor at 601d238e211f309c8d5ae269ad5bf9e89dd0db30 interpolates displacements about the exact phase-dependent binormal data and locks all three seam controls to zero. An independent whole-time check for that constructor and continuous return-region estimates remain separate work.
