@@ -380,3 +380,12 @@
 - 真正CM高形状和共同导数次数不同是原多项式事实，尚不排指定w₀取值后比例；两端J⁰/G★/same δ全留，继续原楔。R1740已推57f5c7eb173025b681edcc789a3853d06c36c89b。
 - 最近真实pull11:41:09两README不变，下一12:20且≤12:41:09。H前态逐字存handoff-archive-2026-12-01-before-opposite-high-slots.md；无数学程序，O0–O6全OPEN。
 
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1744 同一物理高槽、全部P3节点和真负CM前驱
+
+- [R1744](results/R1744-original-isogeny-high-coefficients-recover-node-Frobenius-and-negative-CM-predecessor.md)由1741全部原η高槽经Jacobi算子单位三角逆求唯一R∈X·Fp[X]≤N；Green原函数的(1−X)^p由两端锁定，逐节点恢复rem_((1−X)P)X^p。故同一高槽还完整给P3、实际D_*负前驱、β1及同一χ，两自由槽不改；原两E±字面有共同乘子。首高槽j₀与两端归一接触ℓ给实际形状楔：ℓ+j₀≥N时非零，较小支的最高槽为单位乘b₀b_(ℓ+j₀)−b_ℓb_j₀，须保其零支。反射双图给N≤(12d−7)²+49、d=N−j₀+1，真正CM形状次数随p增长。完整J⁰总和/p、G★、公共twist和导数全零支仍在，未由多项式非零断指定根失配。
+- Jacobi L+λ从X·Fp[X]≤N到Fp[X]≤N−1的下对角i(i+a)均为单位；Green原函数的积分自由只有1/X^p两项，由0、1端锁。额外β1、w_J(1)=0支、两自由槽和同一χ未删，所有外系数不另取Frob。
+- 同一E±乘子逐R1693/1732约化给出；实际contact由原R1672固定前缀排过高阶，仅所得有限例外外使用。ℓ+j₀<N时二项式最高槽保真零支，没用有限域正性；反射双图无公共分量由degR_d≡5mod6≠7直接给出。
+- 形状楔多项式的非零不代完整J⁰/p与G★在指定根的总和非零；实际浅whole仍先合并并保第三端。1741已推c31b50e4；O2正推真正三CM差的Hecke迹/Cartier接口。
+- H前态逐字存handoff-archive-2026-12-01-before-node-Frobenius-reader.md并实质压缩。最近实际pull11:41:09两README不变，下一12:20≤12:41:09；无数学程序，O0–O6全OPEN。
+
