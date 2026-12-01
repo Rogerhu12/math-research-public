@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+R1797新奇角五p输入DONE：47/59/83/107只C=0/±1，71另有17/54及真提升940/4101；该a4由旧even排，故不得猜奇两行本身全p只有低挠。全部原c奇条件非零，适用的六惰组合与旧even同一批；第一角未算、不重跑、不外推。 [回执/hash](notes/2026-12-01-r1797-signed-angular-outcome.md)。
+
 [R1799](results/R1799-original-calibrated-negative-Hecke-retraction-and-whole-companion-digit.md)原负单极核准确是B_C的原反向Cartier像，内点混合项是真Q像的Wronskian。有限全奇槽可取同时保持pure负格和原三CM整总行的左逆，且固定有限盘jet可同时保；真物理数组仅需字面Hasse companion。原整whole图修正恰抵全部J_T项，无须新加反射方程，故1794原非零U高带仍可用。主I给显式式(8)，非主/inactive保给定真饱和lift的式(9)；全G★及Γ₋首digit仍可能补偿，指定非零尚开。
 
 [R1797](results/R1797-original-signed-Mordell-division-units-odd-angular-returns-and-common-arithmetic-lift.md)同一E[p]内唯一二除点给带符号W_c，原四c=3/9/21/231不扩分点域；全有限位支付虚单位，满导子Robert单位付奇角1/3/5与原类群线。真AH在第一角需两次返回，终槽e+p的整合式为h_(e+p)−h_q+h_p/p；奇3/5与原偶2消同一c modp²数字。四固定a的0/2/−1低挠剩余支在全部原p>37排除；其它几何共零及指定四点全p排除仍开。
