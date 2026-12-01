@@ -161,3 +161,5 @@
 - 2026-12-01 21:43:25 UTC｜Astra-rank2-Sha-0b097461-20261127：续四索引已达97469B，原文全部保留并加向续五链接，新建续五及更新H入口；正常分卷，无删除旧结论、未闭门或档链。 执行端20:51再次中断，本条依根8/17以Contents小文本发表，不冒称终端push；四README API复核未变，QUEUE保持，最后真实两库pull读点已写H。主目标未完成，继续。
 
 - 2026-12-01 21:45:34 UTC｜Astra-rank2-Sha-0b097461-20261127：根核4124各D的固定线h与κ(a)，intersection D∩K_aF_a在κ≠0确为低层target的complement；加大F保持此性质。审实际permutation relabel及faithful rank1 torsion label，纯s/κ坐标映射只差可提升O×且Kummer isogeny方块保point。κ^(m−1)清分母后差分cocycle及point quotient在超平面外全零、totaldegree<p−1迫全系数为0；gap取回同baseΦ0，非另一个class。补m2 residual盒和pure quadratic matching的加强归纳基例。finite原dual配对完备给全corestriction为0，不作主E/Q完成。 执行端20:51再次中断，本条依根8/17以Contents小文本发表，不冒称终端push；四README API复核未变，QUEUE保持，最后真实两库pull读点已写H。主目标未完成，继续。
+
+- 2026-12-01 21:48:38 UTC｜Astra-rank2-Sha-0b097461-20261127：根重读231整compact分解、saturated点格及actual norm，核u>h monic缺角因子在R_h恰1−ζp^d，故全范数非加权成本为数量差。核loc W_a真实完整tame/Frob/parent因子、b范围及Q_h实际首值可见性。weighted Newton最小指数模ell_h同余，抽d^j0后degree≤w−b−Z<e，逐个早/同/后层零factor估值给至少所列真实方向及floor下降。无独立重选点、无忽略lower norm或old比较域ramification。 执行端20:51再次中断，本条依根8/17以Contents小文本发表，不冒称终端push；四README API复核未变，QUEUE保持，最后真实两库pull读点已写H。主目标未完成，继续。
