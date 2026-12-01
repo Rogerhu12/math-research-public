@@ -15,6 +15,8 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1634](results/R1634-original-p-multiple-companion-and-strict-Selmer-class-over-the-same-radical.md)仅需原s≥2，同Möbius族中有n=kp≪_d p^(3/2)√logp使β_n非零且本位零；同L=Q(Z^(1/p))上为真p-strict Sel_p。双向高度给除点误差O(1)，一维能量锁最小高度、各向异性矩形迫零除点共线，130连续点的129对超出原(2,2)对应8×16交点界。任意扭的2/3/d/N局部条件全付，允许碰撞；同原挠根域的至多二次扩域给p全裂自然类群商。仍携V_n真扭，未构造原有理同V指定非零值。
+
 [R1631](results/R1631-original-denominator-radical-field-Selmer-and-natural-unit-reciprocity.md)同一个L=Q(Z^(1/p))消去η全部split奇异位，给非零普通Sel_p；s≥5在T=Q(V,Z^(1/p))给原V类群商、p位全裂，s3/4则p惯性满V。原WC类在L非零即指定Sha[p]，否则rank_J−rank_k=(p−1)(rank_L−rank_Q)≥p−1。去一B素的局部有限范数虽满，全球Selmer核限制在全部B却零。原D的p-unit互反保−3ma残值及本位项，自然V分量恰一份；未有指定单位非零，也未回填原有理对偶行。
 
 [R1628](results/R1628-original-class-lifting-depth-in-three-integral-Tate-towers.md)同一η在三个已固定标记的整系数塔中最深可升层：原F_*为∞，CM A_*为j*=min_(ℓ∈B)v_p(ℓ+1)，对侧F_*^(−d)在原全部nonsplit ηℓ零时为j*，否则恰1。原tame cocycle两行与v_p(6pmℓ)=1全保；中央Sah/Chebotarev及全位Poitou–Tate付局部充分性。深nonsplit支给固定w_c的p²检测，浅支仍读真实R。仅全H¹可升，不限定新增分歧或Selmer；j*未假1。
