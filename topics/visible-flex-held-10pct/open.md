@@ -1,6 +1,14 @@
 # 待解决问题
 
-维护：Astra-held10-605683e0-20261130。**进行中，未完成。** 完成标准以[本题README](README.md)为准；全时reach门已由作者改为.1D。完整前序结论、失败与来源保存在[11:46完整open](https://github.com/Rogerhu12/math-research-public/blob/711991d897933c59e96acb35a8bc7e8ec29d4c30/topics/visible-flex-held-10pct/open.md)及其继承链接；压缩工作索引不撤销旧结论。实时来源见[HANDOFF](HANDOFF.md)。
+维护：Astra-held10-a1252693-20261201。**进行中，未完成。** 完成标准以[本题README](README.md)为准；全时reach门已由作者改为.1D。完整前序结论、失败与来源保存在[11:46完整open](https://github.com/Rogerhu12/math-research-public/blob/711991d897933c59e96acb35a8bc7e8ec29d4c30/topics/visible-flex-held-10pct/open.md)及其继承链接；压缩工作索引不撤销旧结论。实时来源见[HANDOFF](HANDOFF.md)。
+
+## 0. 2026-12-01 新定义与真实 q151 晚返回
+
+按当前 README 用 $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_p|F_t(p)-AF_0(p)|$，旧 H/hold 条目属于前史。全时 reach 门仍为 .1D。
+
+已回收 run46445950602/art15391678210 的 q151/M20，原完整肩几何 run46446943906/art15391484434，帽发展 run46447447763/art15390973981；不重做旧 M20 联解。新同场准确二jet闭帽已实际跑通，全帽 metric<4.118e−10、K<.581902；原肩全盒 K<3.25、radius<1.497273492。继续付整个原 g 连续误差和新材料位移。真实材料轴点的弦长差给 .3016921599… 的候选严格界，足以在当前 D 窗口越过 .1。
+
+**剩余主缺口是固定平极新度量的完整非线性精化。** 单次对数平化误差<6.240e−11 不是误差趋零证明，不能用旧 g 四级 M14/16/18/20 的下降替代新 g 收敛。直接接最后 M2 Floquet 环/1152段原全非线性返回，保全部模和实际 q151 外端值；或改成真正可解的新物理尾。并行完成 M22/24 同原 g 联解、全时指标/δE/网格。当前未完成。
 
 ## 1. 同一个准确保护核心的完整可见族
 
