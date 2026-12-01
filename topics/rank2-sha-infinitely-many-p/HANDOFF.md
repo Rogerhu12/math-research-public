@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，只核旧两库clean；隔离目录建立前transport断开，10:47:55仍无执行端，未有新成功pull，旧/tmp副本已不存在。10:49全账户已知25未完jobs并有run计数竞争，未追加CI。依根8/17仅Contents发表小文本，每条同步全记录、四README哈希及QUEUE；API不冒充pull。原生或容量恢复立即真双pull，数学持续。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，11:29:04仍无执行端，未有新成功pull，旧/tmp副本已不存在。11:29全账户已知26未完jobs且queued计数竞争，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试原生/容量以恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -38,13 +38,13 @@ K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导�
 
 新双惰q射线：q惰K/I、pa∥q+1、F=Q√7在qsplit。native FS=F_q·finite（两±1）给whole usual bad⇒完整κq=0；原log/p首矩非零足够。E1 relaxed β与E7负点联合sameq，PT使参考W′单位，完整Coleman二阶=固定单位·WγW′。两star真raw trace角K=A−B/Gauss=A+B−const，全行列迹0使两原二阶仅差负号，保136/双32和Hall不增N分母。实际HT两genus行、c_p=0参考二矩单位均已付，bad下两真实陪集同为单位且同余modpa，指定差Wγ仍欠。diagonal两轨恰多损N=q+1，Norm37可恰损a，不可切Euler消掉。导28ξ中心L≠0和GU+全标传输已付，不能代指定全局评值。双q Weil与归一Whittaker所有z精确匹配；moving Gaussian Cartan整cη=m/((1−ε)(1−ε⁻¹))，primitive newvector端digit差与经典Shimizu尺度qN均保。同双sphere对两Cartan的平方比较估值4/φ，单幅度2/φ；全局137/∞相位未消。完整式与每原始格见[全双惰证明档](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)。
 
-新增普通射线：p完全拆KI、χ137(p)=−，q仍双惰且pa∥q+1；split normalizer与全usual、sameq参考W′单位已重新核。全CM étale提升保每标log/p整性，先Hall及136迹再回degree-pa非anomalous域。完整去p单位1−T/u消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶为单位×WγW′。原完整双星的四种p普通方向已全局核为Hσ=E1E2H，Ei整群环单位且二阶只乘增广单位；同Ω/原137双32及两primitive L不变。跨CM型Katz和目标非零仍未付。Gaussian p处可另完全split；同q联合检测E7/E959实际点，完整critical单阵列首矩的固定估值sD−tD已证为0：unbalanced usual Selmer阶p^(2t)，同一整MC及原Coleman给s=t。另用JLK等变Robert determinant及全usual零的relative核，唯一q的H²=O/π已给全部a≥1两阵列各X·unit（含a1），无点log深度限制；tame p商不可丢。每非trivial Gaussianη的实际weight2 Cartan max-K点由原W′单位迫非挠，双normalizer号给有理正向，GZ给L′gη·Lgηχ−7≠0；原136目标点仍读Wγ。同Gaussian圈a=1的真cyclo参考F1=(W−(W*/p)N)unit，原137行可整除为F1·Jq、Jq aug0；每非trivial角给两真实导数比，尚欠其首角与原Wγ的比较/非零。
+ordinary ray：p全split KI、χ137(p)=−，q双惰、pa∥q+1。完整usual检测、sameq参考W′单位、CM étale提升log/p整性及Hall/136回度pa域均已证。去p单位后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，二阶仍单位×WγW′；同原137/双32的四普通方向只乘整群环单位，跨CM型比较未付。两Gaussian参考先由整MC得s=t，继由JLK全等变Robert determinant及真实relative核usual零、H²=O/π，得所有a≥1完整阵列X·unit。weight2 Cartan max-K点每η非挠，GZ给L′gη·Lgηχ−7≠0；原136投影仍Wγ。a1真cyclo参考F1=(W−(W*/p)N)unit，原137行F1·Jq、Jq aug0；真导数比与Wγ比较/非零未付。[全部原式与整格证明](HANDOFF-before-api-minus23-quartic-theta-fixed-real-unit-20261201.md)。
 
 Gaussian三tuple已整拆原E137与E1、E7η²、E959η²；后两真实relative trace核全usual Sel=0，两q Tamagawa各一格，三aux中心值非零。Castella判据对每η可用，原GKS specialization非零仍欠。
 
 ## E219：较小原扭曲地方
 
-E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。
+E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。3扭曲原两descending边已精确：cV+=V−，V++V−=−2W，目标4εχ(q)(V+−V−)；base两真父消挠后同为−Y0。原差非零仍欠。ξ来自23+2√−23，AI_K ξ=AI_−3 ϑ、ϑ cond23；forward同角保固定低theta。ε√69真实unit digit与同q参考W′可兼本原，尚欠其与原差的几何等式。另已付两cubic λ父及同q首矩unit：A=E1⊗AugC3的正usual恰一维，F_E⊗1真配对消Jα而检测独立类。固定C0=ξν73λ使旋转比Γλ⁻¹阶6，原Γ槽非零仍待。
 
 ## E389 与其他原门
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-minus23-quartic-theta-fixed-real-unit-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-minus23-primitive-cubic-hilbert-reference-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[minus23-quartic-theta-fixed-real-unit](results/R1082-the-discriminant-minus23-quadratic-character-and-the-class-number-one-quartic-theta-form-at-23.md)：−23的原γ3已给固定双CM weight1：AI_K ξ=AI_−3 ϑ，真cond23；forward两角保低因子。ε√69 digit与原reference可同q本原，未等同原两下降差。 正文d5258148eb199431353294992e2f6eb02d1feb76；执行端不可用期间依根8/17以Contents小文本发表。
+[minus23-primitive-cubic-hilbert-reference](results/R1082-a-primitive-cubic-hilbert-class-reference-for-the-discriminant-minus23-system.md)：−23两cubic父真非挠；A=E1⊗AugC3正usual恰一维，原native FS与relaxed β给同q两cubic首矩unit。固定C0旋转比Γλ⁻¹阶6，原Γ矩仍欠。 正文1b99555a25d0fc948fc51d5a92953f8f51dfa415；执行端不可用期间依根8/17以Contents小文本发表。
