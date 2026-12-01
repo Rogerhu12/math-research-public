@@ -131,3 +131,5 @@
 已证明：双旧norm连通交核B的真实投影格像为π I_C，除一π得整满射f及连通核B′；f全局点像π²Q_C，Q_C/π²Q_C处处usual，真注入有限Sha(B′)。 [完整证明](results/R1084-the-connected-mixed-norm-kernel-has-a-two-step-usual-class.md)。
 
 已证明：同一四标签原源有2维neutral面与各向异性二次Q，全部neutral真faithful为(O/π²)²、WC核0、norm modp为Z，其余一阶；完整原Heegner Hessian在整个neutral面为同一λQ Z，含两缺标轴。 [完整证明](results/R1084-four-label-anisotropic-quadratic-symbol-and-original-heegner-hessian.md)。
+
+已证明：三新真label的squarefree三阶可使Q∤T；原Z为每个cyclic及所有地方之norm，却非neutral plane全局norm，pZ真norm，故δZ为实际范数核usual Sha恰阶p类。 [完整证明](results/R1084-four-label-every-cyclic-norm-and-the-genuine-bicyclic-norm-obstruction.md)。
