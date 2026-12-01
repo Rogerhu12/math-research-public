@@ -34,7 +34,7 @@
 
 完整inert角壳已逐标识别为F=Q√7上同一Hilbert基变Π的邻居评价；H=F(i) torus的真实质量q²−1、2/7/137标记、∞协变及两个完整L因子已付。局部Gauss为qZ^(−d(u))−hN；canonical u=1首阶0，固定u=4+s可Kummer定单位首阶。局部值不能替代原global投影。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。
 
-固定d=5,685两完整genus点Yd已证非挠，全部6/816原水平32标记均保，二者c+；各本地log非零。原上νΛ与下νχ5仍cuspidal，可作固定同谱校准。尚须真实5处test与共同标量，不能拿这两个非零值替原137首矩。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
+固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量仍须付，非零校准不替原137首矩。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
 
 ## E389 与其他原门
 
@@ -45,3 +45,5 @@ E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图11
 ## 本轮已核并逐条发表
 
 [Hilbert基变与完整inert角壳](results/R1082-the-hilbert-base-change-representation-and-the-torus-of-the-complete-inert-angular-shell.md)：同一个真实表示、全torus质量、角色与全部标记已付；原global投影非零仍欠。正文b9266be9d2107866654098f22a04f96e5810b3a9；当前为执行中断下根8许可的API小文本发表。
+
+[adelic-quarter-translation-negative-genus-calibrations](results/R1082-an-adelic-quarter-translation-and-two-negative-genus-periods-on-the-same-upper-line.md)：全adelic四分之一自扭、同Haar完整周期及导子4d负属迹2[i]Yd已付；固定上根、下根变号，原137首矩仍欠。 正文d557846987dcfa979adc9e9008f66b1707b0b91d；执行端不可用期间依根8/17以Contents小文本发表。
