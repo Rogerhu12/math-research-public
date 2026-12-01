@@ -43,10 +43,12 @@ function metric(j,x,early,P,average){
    Crr=times(100,mul(y,polynomial(y,[times(6,k3),times(12,k4),times(20,k5)])));
   const w=mul(F(3,25),sqrt(add(one,mul(ep,sqr(Cr))))),
    g=add(sqr(r),mul(times(9,ep),sqr(C))),wg=mul(power(F(3,25),3),mul(ep,mul(Cr,Crr)));
-  return {w,wt:div(wg,w),g,gt:mul(F(6,25),add(r,mul(times(9,ep),mul(C,Cr))))};
+  const wt=div(wg,w),gt=mul(F(6,25),add(r,mul(times(9,ep),mul(C,Cr)))),
+      gtt=mul(times(2,sqr(F(3,25))),add(one,mul(times(9,ep),add(sqr(Cr),mul(C,Crr)))));
+  return {w,wt,g,gt,gqq:div(sub(gtt,div(mul(gt,wt),w)),sqr(w))};
  }
  const outer=j===5,v=outer?x:sub(one,x),[r,rv,rw]=radius(v,outer),[f,fv,fw]=vertical(v,early);
- let e=add(sqr(rv),sqr(mul(F(5,4),fv))),g=sqr(r),er=add(mul(rv,rw),mul(F(25,16),mul(fv,fw))),gr=mul(r,rv);
+ let e=add(sqr(rv),sqr(mul(F(5,4),fv))),g=sqr(r),er=add(mul(rv,rw),mul(F(25,16),mul(fv,fw))),gr=mul(r,rv),grr=add(sqr(rv),mul(r,rw));
  if(outer){
    let beta,alpha;
    if(early){const t=div(v,d),qa=polynomial(t,[one,F(-1),F(2,7)]),
@@ -62,8 +64,10 @@ function metric(j,x,early,P,average){
    er=add(er,mul(ep,add(times(10,mul(Bt,Btt)),mul(Ct,Ctt))));
    g=add(g,mul(ep,add(times(64,sqr(B)),times(9,sqr(C)))));
    gr=add(gr,mul(ep,add(times(64,mul(B,Bt)),times(9,mul(C,Ct)))));
+   grr=add(grr,mul(ep,add(times(64,add(sqr(Bt),mul(B,Btt))),times(9,add(sqr(Ct),mul(C,Ctt))))));
  }
- const w=sqrt(e);return {w,wt:div(times(outer?1:-1,er),w),g,gt:times(outer?2:-2,gr)};
+ const w=sqrt(e),wt=div(times(outer?1:-1,er),w),gt=times(outer?2:-2,gr);
+ return {w,wt,g,gt,gqq:div(sub(times(2,grr),div(mul(gt,wt),w)),sqr(w))};
 }
 function table(end,steps=2048){
  if(!(end>.5&&end<=.56&&Number.isSafeInteger(steps)&&steps>=64))throw Error('unsupported meridian domain or panel count');
@@ -101,9 +105,9 @@ function lookup(tab,j,t0,t1) {
  if(t0>t1||!cells||cells[0].x[0]>l[1]||cells.at(-1).x[1]<r[0])throw Error('invalid reference query');
  function edge(q){let lo=0,hi=cells.length;while(lo<hi){const m=(lo+hi)>>1;
     if(cells[m].x[1]<q[0])lo=m+1;else hi=m;} return lo;}
- const a=edge(l);let f=cells[a];const base=f.q,end0=f.qn;let qn=end0,w=f.w,wt=f.wt,g=f.g,gt=f.gt,m=a;
- while(m+1<cells.length&&cells[m+1].x[0]<=r[1]){f=cells[++m];qn=f.qn;w=trim(w,f.w);wt=trim(wt,f.wt);g=trim(g,f.g);gt=trim(gt,f.gt);}
- return Object.fromEntries(Object.entries({q:hull(base,qn),Q:tab.Q,w,wt,g,gt}).map(([k,v])=>[k,asNumber(v)]));
+ const a=edge(l);let f=cells[a];const base=f.q,end0=f.qn;let qn=end0,w=f.w,wt=f.wt,g=f.g,gt=f.gt,gqq=f.gqq,m=a;
+ while(m+1<cells.length&&cells[m+1].x[0]<=r[1]){f=cells[++m];qn=f.qn;w=trim(w,f.w);wt=trim(wt,f.wt);g=trim(g,f.g);gt=trim(gt,f.gt);gqq=trim(gqq,f.gqq);}
+ return Object.fromEntries(Object.entries({q:hull(base,qn),Q:tab.Q,w,wt,g,gt,gqq}).map(([k,v])=>[k,asNumber(v)]));
 }
 module.exports={table,lookup,asNumber};
 if(require.main===module){const a=table(.5564285714285715,Number(process.argv[2]||2048));
