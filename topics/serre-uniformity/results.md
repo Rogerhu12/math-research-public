@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三平移整性与消去全部邻位的活跃角**：[R1694](results/R1694-original-integral-halfpoint-translates-linear-angle-product-and-forced-active-prime.md)逐三实际二挠平移证U+E_j、V+E_j在q∤6d整，排掉Tate中点纵坐标相消；全部有限位给y(U)²b³/(y(V)²b_V³)=∏i i^(6m_i d_i)。一次角L=∏i i^(2m_i d_i)/B_*使H_N=H_*L^(2p)完全消真实邻位，p首位深2s−3且等于J首位；在3处原active行Σm_i d_i(4p−3d_i)log₃(−i)/3^(2k)=−1，故无条件迫同一真active位不全深及其三进交换子非零。两旧Möbius单位列实际重合，已明排其虚假独立性。
+
 - **原前驱的非晶体本位与指定楔的单一局部对数行**：[R1692](results/R1692-original-noncrystalline-local-predecessor-and-one-logarithmic-wedge-test.md)用固定权四 Weston/DFG 的全局有限群零及 BK 精确局部格，证真实原前驱的惰本位类不在晶体有限线。反圆分两层同向 λ 类群皆零，真实惰 Frobenius 由本位主元读出；含完整 companion 的原低权奇窗界12(p+1)。整个指定楔精确为−det(log vλ,log u′)/det(log vλ,log u◦′)，范数不除野层度，低 log 截至 a=(p+1)/3。尚须证明指定 u′ 出全局单位线；任意 finite 对偶单位不代这项。两导零、共同Fp数字及全部浅支保留。
 
 此前全部索引、来源、运行pins与边界保于[完整前卷](results-index-archive-2026-11-30-before-height-two-double-pole.md)，沿其链接继续检索。O0–O6仍OPEN；本页只列新登记结论。

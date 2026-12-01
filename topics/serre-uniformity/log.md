@@ -618,3 +618,10 @@ R1645 发布后即将总指数式的系数明确写为 rank_Zp(Oχ′)，避免�
 - [R1692](results/R1692-original-noncrystalline-local-predecessor-and-one-logarithmic-wedge-test.md)用固定权四 Weston/DFG 的全局有限群零及 BK 精确局部格，证真实原前驱的惰本位类不在晶体有限线。反圆分两层同向 λ 类群皆零，真实惰 Frobenius 由本位主元读出；含完整 companion 的原低权奇窗界12(p+1)。整个指定楔精确为−det(log vλ,log u′)/det(log vλ,log u◦′)，范数不除野层度，低 log 截至 a=(p+1)/3。尚须证明指定 u′ 出全局单位线；任意 finite 对偶单位不代这项。两导零、共同Fp数字及全部浅支保留。
 - O2独审1/2/4节，global独审3/4并核2，root全文及Weston/BK原文终核。实际modp²除p约化的全纯限定已写清；野层类群下降无p平均，范数给两全局限制对偶，不作1/p范数。原G★、3/p倍companion、两导零及浅分支均保留。
 - HANDOFF旧态逐字归档守限。05:49真实pull两README空差、原生05:48仍无环境，根17继续适用。1694/1695另行独核，不以其候选替代本结论；无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1694 实际半点平移与纯原分母角
+
+- [R1694](results/R1694-original-integral-halfpoint-translates-linear-angle-product-and-forced-active-prime.md)逐三实际二挠平移证U+E_j、V+E_j在q∤6d整，排掉Tate中点纵坐标相消；全部有限位给y(U)²b³/(y(V)²b_V³)=∏i i^(6m_i d_i)。一次角L=∏i i^(2m_i d_i)/B_*使H_N=H_*L^(2p)完全消真实邻位，p首位深2s−3且等于J首位；在3处原active行Σm_i d_i(4p−3d_i)log₃(−i)/3^(2k)=−1，故无条件迫同一真active位不全深及其三进交换子非零。两旧Möbius单位列实际重合，已明排其虚假独立性。
+- O1全文独审，root逐根式/全部有限位/实际Tate微分/最低深度尾终核，三个二挠平移的整性用于排中点首项相消；并非抽象整点可除性断言。保两个检测位可能不同。此前候选的两固定单位列恰重合已登记，不据此建二维质量。
+- R1692已单推eac58c525a0cbe224ddef21fade1c2e3decf760c；R1695将由本条的逐位立方值构固定群点，另行独审单推。无数学程序。
