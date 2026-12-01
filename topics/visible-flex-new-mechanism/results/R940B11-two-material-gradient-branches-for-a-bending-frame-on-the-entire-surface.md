@@ -159,3 +159,29 @@ $$
 w=4\zeta(1-\zeta)\big[c(t)f_1(p)+4c(t)(1-c(t))f_2(p)\big].
 $$
 The second screw is identically the identity on both neighborhoods. At $c(0)=0$ the initial surface is unchanged when the first frame is also the identity there at time zero. Away from the two neighborhoods, the material two-form $ds\wedge dw$ checks whether the two covectors are independent. The point solution gives directions for joint physical steps while $s,w$ must still be two genuine globally defined fields. Across times the differentials and their prescribed phase profiles must be shared exactly as specified in the position law. The global embedding, normal balls, two rigid-motion components and full-time common metric require separate measurement or proof on the reconstructed surface.
+
+## Integrating the two covectors and eliminating an outer spatial screw
+
+Take one smooth material chart $(x^1,x^2)$, put $z=(s,w)$, and keep the data in the open region $\operatorname{rank}V=2$, $\|k\|<1$. Fix one of the two components of $O(2)$ and a smoothly varying oriented orthonormal plane basis. Write $O=R_\alpha O_*$ there. Undo the material normalization in the pointwise formula above and denote its two ordinary covectors by $b_{a1}\,dx^1+b_{a2}\,dx^2$, $a=1,2$. Their coefficients depend on $(x,z,\alpha)$. The equations for actual potentials are
+$$
+\partial_i z_a=b_{ai}(x,z,\alpha).
+$$
+Set $D_i^0=\partial_{x^i}+\sum_j b_{ji}\partial_{z_j}$. Equality of the mixed derivatives of the two potentials gives
+$$
+(\partial_\alpha b_{a2})\,\alpha_1-(\partial_\alpha b_{a1})\,\alpha_2
+       =D_2^0 b_{a1}-D_1^0 b_{a2},\qquad a=1,2.
+$$
+The coefficient matrix of this system is invertible throughout the chosen region. Indeed $\partial_\alpha B$ in normalized coordinates is the product of the invertible map $V^\dagger U$, the invertible derivative of $R_\alpha O_*$ and the positive definite $[I-k^Tk]^{1/2}$. Reverting to native material coordinates and interchanging the two columns with a sign preserves invertibility. Call the solution $(a_1,a_2)$ and set $D_i=D_i^0+a_i\partial_\alpha$. The horizontal fields $D_i$ now have no $z$ component in their bracket. For data smooth enough to take this bracket, their only possible vertical discrepancy is $(D_1a_2-D_2a_1)\partial_\alpha$. Every exact local graph must annihilate this scalar on its lift. Vanishing on an open regular neighborhood suffices there for local graphs by Frobenius, because the projections of $D_1,D_2$ are the coordinate frame. Equivalently one may integrate in the two orders and compare their actual returns. A zero at a single point supplies no neighborhood theorem. Rank changes, periods and the two anchor regions require separate continuation; a numerical field can be projected onto globally defined spherical trial functions without asserting those conditions.
+
+For the outer screw there is a more direct scalar reduction in the physical search. Write $Y_1=C(s)+Q(s)(X-q(s))$, $v=a\times(Y_1-o)+\ell a$ and $e=v/|v|$. Work where $|v|>0$, including the whole surface when $\ell\ne0$. Undoing the outer rotation gives
+$$
+R_a(w)^T dY=dY_1+v\,dw .
+$$
+Consequently the part $P=(I-ee^T)dY_1$, in a $g$-orthonormal material frame, is independent of $w$ and $dw$. If $\mu_1\le\mu_2$ are the eigenvalues of $P^TP$, the smallest relative error over point covectors $dw$ is $|\mu_2-1|$. This follows from the one-covector result with $S=I-P^TP$. Equivalently add a rank-one row in a bottom eigendirection to make that eigenvalue one when it is smaller than one. The orthogonal direction retains eigenvalue $\mu_2$. If $\mu_1>1$ the zero extra row attains the same upper bound. For $\mu_2<1$ any new row has an orthogonal unit vector on which the Gram is at most $\mu_2$, giving the lower bound. For $\mu_2\ge1$ the unalterable horizontal top eigenvalue gives it. The two canonical source values of $|v|\,dw+e^TdY_1$ are $\pm\sqrt{\max(0,1-\mu_1)}$ times a bottom unit covector. They can initialize a global potential, with its actual prescribed endpoint and time dependence.
+
+For example let $u$ be a top unit material eigendirection at a simple $\mu_2$, $t=dY_1(u)$ and $t_h=(I-ee^T)t$. Differentiation gives
+$$
+\delta\mu_2=2t_h\cdot\delta(dY_1)(u)-2(e\cdot t)t_h\cdot\delta e,\qquad
+\delta e=\frac{(I-ee^T)(a\times\delta Y_1)}{|v|}.
+$$
+Thus one can change the first scalar on the actual spatial donor to lower its horizontal residual at several phases before recovering the second scalar on the same closed material. At a repeated top eigenvalue different Rayleigh rows model directional changes; only direct evaluations establish a finite candidate's measured values. A Cartesian correction applied after the screw generally changes this elimination. If a previous correction is retained, it must be included in the inner donor or explicitly transported through the old screw to recover exactly the same starting position and material derivatives.

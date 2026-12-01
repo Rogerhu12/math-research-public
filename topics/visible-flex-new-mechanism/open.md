@@ -82,6 +82,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [实际28紧端必须改变的一阶尺度](results/R938-a-necessary-change-in-the-two-physical-endpoint-tangents-of-the-contracted-coherent-motion.md)：原已付真Tlower<−.024834结合实际P40 dyadic系数和V<.1、Tg<.10125，原紧某g单位向长²<.76；真125/128收缩给新紧长<.852而宽长1。此实对任何共同g的operator误差>.15；要双端≤1e−6，两真实空间一导改变量g范数之和>.147。直接解析推论，不重跑旧28，也未把有限.487测值当有向证。后继以低位置幅但真一阶足量的全C²场继续。
 
+[双材料势的真实可积输运与外螺旋消角](results/R940B11-two-material-gradient-branches-for-a-bending-frame-on-the-entire-surface.md)完整续47343：rankV2且||k||<1时两covector的闭性给α两导的可逆2×2系统；两lifted输运场只剩一标量括号，开邻域为零才给局部Frobenius解，单点零不授积分/全局周期。外螺旋转回后dY=dY1+v dw，P=Πv⊥dY1与第二角及梯度值无关，最小点误差恰|λmax(PᵀP)−1|；真第一场变化的导式和两支第二梯度可用于全球两势回收，同一真实XYZ/κ/球仍实测。已成实际核留待双势真返续，不重跑旧种。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
