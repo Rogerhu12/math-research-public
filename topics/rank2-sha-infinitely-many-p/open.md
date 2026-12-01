@@ -161,3 +161,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 deep terminal的glued local额外损失b已证0，真高槽B的pointification阈值eh−m_h已精确且有actual P_h差分。此B底是新t的横截β，非原usual x；有限层后半的非零Div源也未声称transport F后幸存。继续原C0所有complement中actual donor门，不能仅以任意高新横截point槽替代。[完整证明](results/R1082-the-true-divided-deep-derivative-fixes-the-glued-finite-reading-and-the-exact-pointification-threshold.md)。
 
 原bare h_(2p−1)普遍unit与整个H²_ω^(2p−1)消失已证，固定模方向简单零也已付。其角不同于通常ω、ω^p，首层所有实际isogeny方向weighted精确取消；继续原C₂及其估价/非消失桥，不能用这个unit替换原角。[完整证明](results/R1082-a-fixed-transverse-derivative-makes-the-original-supersingular-critical-value-of-weight-two-p-minus-one-a-unit.md)。
+
+whole all-complements cap已进一步压住同域原elliptic有限norm和Div最大限制核：cor_D Sel_p⊂ky_C、p^(m−1)kerDivres⊂k[y_C]。原类在proper小域cap不足以达到p^m指数；仍须真正全D上的高除法/非pullback源，不能把N_D/K和N_U/D互换。[完整证明](results/R1082-the-divided-elliptic-point-norm-and-the-maximal-splitting-index-on-a-mixed-complement-of-the-original-inert-circle.md)。
