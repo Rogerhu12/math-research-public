@@ -34,7 +34,7 @@ root于2026-12-01T06:14:12.451274+00:00在公共Actions临时partial sparse clon
 
 - **R1243。** 真off-axis球面盘a=27/40、R=23/20；五材标号对全E(3)给δmat>.525，同一完整非凸闭比较D0<2.432、全reach>.325、δE>0。旧整g球面holonomy阻指定clock，真实小后条改输入仅破该阻。盘exact，补面共同g/真有限正负K回转未付；继续实际单补帽。
 
-<!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull 501e604402549d47e9f5331840b5f3461a87bbd3
+<!--run157-curved-caps-->157 [original full budget](notes/run157-curved-caps-46570754223.json) actual dual-README pull ce180ce049dbf11e415b24a975b6a1f0f0c8ac60
 
 - **R1244–49完整既有证明。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/0a4fbe62cc5da1ea00d133611da87c1e40040e03/topics/visible-flex-larger-amplitude/HANDOFF.md)（9180B；Git6f1d4566237a7d8e9e744b12a3080f5df739198e）及各原证明/索引逐字保留。完整正帽M/相对C银行、单侧C2β和跨simple零正宽已付；任意远P、另一整bank、宏有限返回与全闭tube仍未付，不重做或外推。
 
