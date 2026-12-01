@@ -16,6 +16,7 @@ def load(name):
     mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);return mod
 
 C=load('3f95_short_waist_d2_finite_cooriented_cover')
+Contacts=load('3f95_short_waist_d2_physical_contact_projection').ContactRows
 OLD='fb1bba80dd27c668bad96d59d4ce2bdbd656a9efa2e314c1fc9578a660cc2c20'
 BARE='6ddece17fbc54c3f680b30fcf1cd06e01da144667d551a18f8d105e4faf819c0'
 BAND='9ac327348a5202ed7e4d8b4f9da5cd5fdc16b34e10a05f955d6578b3f2ce2b3e'
@@ -61,13 +62,17 @@ class Waist:
     def __init__(self,graph,band,group,mode):
         o=SimpleNamespace(patch=graph,band=band,expected_entity=OLD,expected=BARE,expected_band=BAND)
         xs,ys,_,_=C.read_graph(o)
+        self.exchange=False
         self.release=False
-        self.graph=graph;self.xs=[np.array(a,dtype=float) for a in xs];self.poly=[]
+        self.graph=graph;self.xs=[np.array(a,dtype=float) for a in xs];self.poly=[];self.height_poly=[]
+        hp=graph/'post_height.f64le'
+        self.base_height=np.fromfile(hp,dtype='<f8').reshape(179,3,41) if hp.exists() else np.zeros((179,3,41))
         self.raw=np.fromfile(graph/'pva.f64le',dtype='<f8').reshape(-1,3,3,41)
         for knots,row in zip(self.xs,ys):
             a=np.stack([(r.l+r.h)/2 for r in row])
             vals=np.stack([a[:,:,:41,0],np.concatenate([np.zeros_like(a[:,:,:1,1]),a[:,:,41:,1]],axis=2),a[:,:,:41,2]],axis=-1)
             self.poly.append(BPoly.from_derivatives(knots,[list(z) for z in vals]))
+            self.height_poly.append(BPoly.from_derivatives(knots,[list(v) for v in a[:,:,:41,3]]) if a.shape[-1]==4 else None)
         self.speed=np.array([.75*np.sqrt(2.),.12,.75*np.sqrt(2.)])
         self.offset=np.r_[0,np.cumsum(self.speed[:2])];self.last=self.offset[-1]+self.speed[-1]*self.xs[-1][-1]
         br=[]
@@ -90,7 +95,7 @@ class Waist:
 
 class Grid:
     def __init__(self,F,nr,nu,dr,du):
-        self.F=F;self.u=2*np.pi*(np.arange(nu)+du)/nu;self.ang=angle_bank(self.u,40);self.rows=[]
+        self.F=F;self.u=2*np.pi*(np.arange(nu)+du)/nu;self.ang=angle_bank(self.u,40);self.rows=[];self.inherited={}
         self.a=np.zeros((3,nu,3,F.nc))
         for i,(ax,k) in enumerate(F.channels):self.a[:,:,ax,i]=self.ang[:,int(ax==1),:,k]
         for j,knots in enumerate(F.xs):
@@ -103,19 +108,25 @@ class Grid:
                 for a,b in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
                     raw.append(np.stack([self.ang[b,int(k==1)]@cf[a][:,k] for k in range(3)],axis=1))
                 self.rows.append((j+3,x,rt,np.array(raw),F.metric(j,x)))
+                if F.height_poly[j] is not None:
+                    hs=[F.height_poly[j](x,nu=a) for a in range(3)]
+                    self.inherited[j+3,x]=np.array([self.ang[b,0]@hs[a] for a,b in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))])
     def field(self,raw,rt,c):
         add=np.einsum('rk,kc->rc',rt,c)
         return raw+np.array([np.einsum('uac,c->ua',self.a[b],add[a]) for a,b in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))])
     def physical(self,raw,rt,c,j,t):
         y=self.field(raw,rt,c)
         if not self.F.release:
-            return apply_graph(y,j,t)
+            value=apply_graph(y,j,t)
+            if (j,t) in self.inherited:value[:,:,2]+=self.inherited[j,t]
+            return value
         # The vertical increment belongs to the physical image after the chart graph.
         # Obtain it directly from its spline coefficients, avoiding subtraction of heights.
         add=self.field(np.zeros_like(raw),rt,c)[:,:,2]
         y[:,:,2]=raw[:,:,2]
         value=apply_graph(y,j,t)
         value[:,:,2]+=add
+        if (j,t) in self.inherited:value[:,:,2]+=self.inherited[j,t]
         return value
 
     def gram(self,c):
@@ -138,6 +149,7 @@ class Grid:
         return ret
     def step(self,c,peak,weight,regularization,probe=None):
         F=self.F;N=F.nb*F.nc;H=np.zeros((N,N));rhs=np.zeros(N);checks=[0.,0.,0]
+        contacts=Contacts() if F.exchange and probe is None else None
         kval=np.array([k for a,k in F.channels]);nz=np.arange(F.nc)
         for j,t,rt,raw,(e,g) in self.rows:
             y=self.field(raw,rt,c);p,v,u,a,b,d=self.physical(raw,rt,c,j,t);w,wt,*_=window(j,t)
@@ -160,6 +172,14 @@ class Grid:
             ii=np.where(np.any(rt!=0.,axis=0))[0]
             if not len(ii):continue
             ix=(ii[:,None]*F.nc+nz).ravel()
+            if contacts is not None:
+                radius=np.linalg.norm(p,axis=1)
+                pick=np.flatnonzero(2*radius>3.60)
+                if len(pick):
+                    dp=self.a[0].copy();dp[:,2,:]=az(0,L)
+                    dh=2*np.einsum('ua,uac->uc',p,dp)/radius[:,None]
+                    rows=(dh[pick,None,:]*rt[0,ii][None,:,None]).reshape(len(pick),len(ix))
+                    contacts.add(ix,rows,np.maximum(3.8326-2*radius[pick],2e-7),25.)
             local=(G0[:,:,None,:]*rt[0,ii][None,None,:,None]+G1[:,:,None,:]*rt[1,ii][None,None,:,None])*ww[:,None,None,None]
             local=local.reshape(-1,len(ix));y0=(ww[:,None]*res).ravel()
             if probe is None:
@@ -185,7 +205,7 @@ class Grid:
                 ai=np.cos(theta)/np.sqrt(E)-zz*np.sin(theta)/np.sqrt(h);bi=np.sin(theta)/np.sqrt(h)
                 acc=ai[:,None]**2*a+2*(ai*bi)[:,None]*b+bi[:,None]**2*d
                 kap=dot(normal,acc)
-                active=np.arange(len(kap)) if fg is not None else np.where(abs(kap)>2.48)[0]
+                active=np.arange(len(kap)) if fg is not None else np.where(abs(kap)>(2.27 if contacts is not None else 2.48))[0]
                 if not len(active):continue
                 T=ai[:,None]*v+bi[:,None]*u;at=acc-kap[:,None]*normal
                 rv=np.cross(u,at)/area[:,None]-2*(kap*ai)[:,None]*T
@@ -207,6 +227,13 @@ class Grid:
                     kw=np.full(len(active),.28)
                 jr=kw[:,None,None]*(k0[active,None,:]*rt[0,ii][None,:,None]+k1[active,None,:]*rt[1,ii][None,:,None]+k2[active,None,:]*rt[2,ii][None,:,None])
                 jr=jr.reshape(len(active),len(ix))
+                if contacts is not None:
+                    deriv=jr/kw[:,None]
+                    hot=np.abs(kap[active])>2.27
+                    sg=np.sign(kap[active][hot])
+                    contacts.add(ix,sg[:,None]*deriv[hot],np.maximum(1/.3833-.00015-abs(kap[active][hot]),2e-7))
+                    if fg is not None and fg>1e-12:
+                        contacts.add(ix,deriv,np.maximum(-kap[active]-.00015,2e-7),.25)
                 excess=kw*np.sign(kap[active])*np.maximum(abs(kap[active])-2.585,0.)
                 if fg is not None:excess=kw*(kap[active]-target[active])
                 if probe is None:
@@ -229,16 +256,21 @@ class Grid:
                     if kk!=jj:H[kk*F.nc+nz,jj*F.nc+nz]+=vreg
         if probe is not None:return checks
         H.flat[::N+1]+=1e-8*len(self.rows)*len(self.u)
-        return cho_solve(cho_factor(H,check_finite=False),rhs,check_finite=False).reshape(c.shape)
+        factor=cho_factor(H,check_finite=False)
+        result=cho_solve(factor,rhs,check_finite=False).reshape(c.shape)
+        if contacts is not None:
+            result,diagnostic=contacts.project(factor,result)
+            print(json.dumps(dict(stage='real-position-contact-projection',**diagnostic)),flush=True)
+        return result
 
 def write_field(F,c,out):
     old=json.loads((F.graph/'graph.json').read_text());header=json.loads((F.graph/'identity.json').read_text())
-    arr=F.raw.copy();height=np.zeros((len(arr),3,41));idx=0
+    arr=F.raw.copy();height=F.base_height.copy();idx=0
     for j,knots in enumerate(F.xs):
         for t in knots:
             power=F.radial(j,t)@c
             for i,(axis,k) in enumerate(F.channels):
-                if F.release and axis==2:height[idx,:,k]=power[:,i]
+                if F.release and axis==2:height[idx,:,k]+=power[:,i]
                 else:arr[idx,axis,:,k]+=power[:,i]
             idx+=1
     out.mkdir(parents=True,exist_ok=True)
@@ -261,8 +293,9 @@ def main(o):
     OLD=o.expected_entity;BARE=o.expected_bare
     F=Waist(o.graph,o.band,o.group,o.mode)
     F.release=o.release_height
-    if F.release and 'released_height' in json.loads((o.graph/'graph.json').read_text()):
-        raise ValueError('this first independent-height solve expects an unlifted parent')
+    F.exchange=o.contact_exchange
+    if F.height_poly[0] is not None and not F.release:
+        raise ValueError('an independently lifted parent requires the physical-height mode')
     A=Grid(F,44,84,.383,.271);B=Grid(F,57,110,.651,.317);H=Grid(F,90,162,.197,.713)
     c=np.zeros((F.nb,F.nc));old=A.gram(c);other=B.gram(c);ind=H.gram(c)
     eps=1e-6
@@ -305,6 +338,6 @@ def main(o):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('graph',type=Path);p.add_argument('band',type=Path);p.add_argument('out',type=Path)
     p.add_argument('--group',type=int,default=6);p.add_argument('--mode',type=int,default=8);p.add_argument('--steps',type=int,default=6)
-    p.add_argument('--release-height',action='store_true')
+    p.add_argument('--release-height',action='store_true');p.add_argument('--contact-exchange',action='store_true')
     p.add_argument('--expected-entity',default=OLD);p.add_argument('--expected-bare',default=BARE)
     main(p.parse_args())
