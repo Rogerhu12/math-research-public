@@ -82,15 +82,15 @@ function cardinalPiece(control,derivative){
   }
   return p;
 }
-function vectorRotate(a,angle){
-  const [sn,cs]=sincos(angle);
+function vectorRotate(a,angle,pair){
+  const [sn,cs]=pair||sincos(angle);
   return [I.sub(I.mul(cs,a[0]),I.mul(sn,a[1])),
           I.add(I.mul(sn,a[0]),I.mul(cs,a[1])),a[2]];
 }
-function angularFactors(modes,angle,order){
+function angularFactors(modes,angle,order,pairs){
   const out=[order===0?O:Z],sins=[];
   for(let k=1;k<=modes;k++){
-    const [s,c]=sincos(I.mul(I.rat(k),angle)),scale=I.rat(BigInt(k)**BigInt(order));
+    const [s,c]=pairs?pairs[k-1]:sincos(I.mul(I.rat(k),angle)),scale=I.rat(BigInt(k)**BigInt(order));
     out.push(I.mul(scale,order===0?c:order===1?I.neg(s):I.neg(c)));
     sins.push(I.mul(scale,order===0?s:order===1?c:I.neg(s)));
   }
@@ -112,11 +112,37 @@ function make(field){
   const radial=Array.from({length:3},(_,order)=>
       Array.from({length:6},(_,k)=>cardinalPiece(k,order)));
   const get=(l,r,a,c)=>coefficients[(((l*n+r)*na+a)*3+c)];
-  function evaluateRelative(qjets,theta,h){
-    const [q,qx,qxx]=qjets;
-    if(h[0]<0n||h[1]>I.real(field.phase_end)[1])throw Error('outside literal phase interval');
-    const tau=I.div(h,I.real(field.phase_end)),angle=I.mul(I.real(field.rotation_rate),h);
-    const angular=[0,1,2].map(k=>angularFactors(m,theta,k));
+  // Cache only exact interval inputs and immutable coefficient contractions.
+  // The interval-operation order inside every contraction is unchanged.
+  const controlsCache=new Map(),anglesCache=new Map(),rotationsCache=new Map();
+  const stats={control_hits:0,control_misses:0,angle_hits:0,angle_misses:0,
+               rotation_hits:0,rotation_misses:0};
+  let cachedIntervals=0;
+  const pairKey=a=>a[0].toString()+','+a[1].toString();
+  function smallMemo(cache,key,build,kind,limit){
+    if(cache.has(key)){
+      const value=cache.get(key);cache.delete(key);cache.set(key,value);
+      stats[kind+'_hits']++;return value;
+    }
+    stats[kind+'_misses']++;
+    const value=build();cache.set(key,value);
+    while(cache.size>limit)cache.delete(cache.keys().next().value);
+    return value;
+  }
+  function angularAt(theta){
+    return smallMemo(anglesCache,pairKey(theta),()=>{
+      const pairs=Array.from({length:m},(_,k)=>sincos(I.mul(I.rat(k+1),theta)));
+      return [0,1,2].map(k=>angularFactors(m,theta,k,pairs));
+    },'angle',64);
+  }
+  function prepare(q,h){
+    const key=String(field.phase_end)+'|'+pairKey(q)+'|'+pairKey(h);
+    if(controlsCache.has(key)){
+      const value=controlsCache.get(key);controlsCache.delete(key);controlsCache.set(key,value);
+      stats.control_hits++;return value.pieces;
+    }
+    stats.control_misses++;
+    const tau=I.div(h,I.real(field.phase_end));
     const tb=time.map(p=>bernstein(p,[tau[0],tau[0]],[tau[1],tau[1]],d));
     const nq=I.mul(I.rat(n),q),first=Number(I.floor(nq[0],I.S)),last=Number(I.floor(nq[1],I.S));
     if(!Number.isSafeInteger(first)||!Number.isSafeInteger(last)||last-first>n+2)
@@ -127,7 +153,7 @@ function make(field){
       t=[t[0]<0n?0n:t[0],t[1]>I.S?I.S:t[1]];
       if(t[0]>t[1])continue;
       const rids=Array.from({length:6},(_,k)=>((cell+k)%n+n)%n);
-      const values=[];
+      const orders=[];
       for(let order=0;order<3;order++){
         const rb=radial[order].map(p=>bernstein(p,[t[0],t[0]],[t[1],t[1]]));
         const controls=Array.from({length:d+1},()=>Array.from({length:6-order},
@@ -139,32 +165,54 @@ function make(field){
               v=I.add(v,I.mul(get(l,rids[k],a,c),I.mul(tb[l][ht],rb[k][rt])));
             controls[ht][rt][a][c]=I.mul(v,I.rat(BigInt(n)**BigInt(order)));
           }
-        values.push([0,1,2].map(angOrder=>[0,1,2].map(c=>
-          hull(controls.flatMap(row=>row.map(ctl=>
-            sum(ctl.map((v,a)=>I.mul(v[c],angular[angOrder][a])))))))));
+        orders.push(controls);
       }
+      pieces.push(orders);
+    }
+    if(!pieces.length)throw Error('empty meridian enclosure');
+    const cost=pieces.length*(d+1)*15*na*3;
+    if(cost<=65536){
+      while(controlsCache.size>=16||cachedIntervals+cost>65536){
+        const oldest=controlsCache.keys().next().value;
+        cachedIntervals-=controlsCache.get(oldest).cost;controlsCache.delete(oldest);
+      }
+      controlsCache.set(key,{pieces,cost});cachedIntervals+=cost;
+    }
+    return pieces;
+  }
+  function evaluateRelative(qjets,theta,h){
+    const [q,qx,qxx]=qjets;
+    if(h[0]<0n||h[1]>I.real(field.phase_end)[1])throw Error('outside literal phase interval');
+    const angle=I.mul(I.real(field.rotation_rate),h),angular=angularAt(theta);
+    const rotation=smallMemo(rotationsCache,pairKey(angle),()=>sincos(angle),'rotation',32);
+    const prepared=prepare(q,h),pieces=[];
+    for(const orders of prepared){
+      const values=orders.map(controls=>[0,1,2].map(angOrder=>[0,1,2].map(c=>
+        hull(controls.flatMap(row=>row.map(ctl=>
+          sum(ctl.map((v,a)=>I.mul(v[c],angular[angOrder][a])))))))));
       const scalar=(v,a)=>v.map(x=>I.mul(x,a));
       const addv=(v,w)=>v.map((x,c)=>I.add(x,w[c]));
       const raw=[values[0][0],scalar(values[1][0],qx),values[0][1],
         addv(scalar(values[2][0],I.sq(qx)),scalar(values[1][0],qxx)),
         scalar(values[1][1],qx),values[0][2]];
-      pieces.push({rotating:raw,world:raw.map(v=>vectorRotate(v,angle))});
+      pieces.push({rotating:raw,world:raw.map(v=>vectorRotate(v,angle,rotation))});
     }
-    if(!pieces.length)throw Error('empty meridian enclosure');
     const combine=key=>Array.from({length:6},(_,j)=>[0,1,2].map(c=>
       hull(pieces.map(p=>p[key][j][c]))));
     return {rotating:combine('rotating'),world:combine('world'),cells:pieces.length};
   }
-  // Material derivatives are taken at fixed h. Thus d/du equals d/dtheta
-  // for theta=u-rotation_rate*h. Accept theta directly for a correlated
-  // rotating chart; forming (theta+rate*h)-rate*h loses that correlation.
+  // At fixed h, partial_u equals partial_theta for theta=u-rate*h.
   function six(qjets,u,h){
     return evaluateRelative(qjets,I.sub(u,I.mul(I.real(field.rotation_rate),h)),h);
   }
   function sixAtRelativeAzimuth(qjets,theta,h){
     return evaluateRelative(qjets,theta,h);
   }
-  return {six,sixAtRelativeAzimuth,field};
+  function cacheInfo(){
+    return {...stats,control_entries:controlsCache.size,control_scalar_intervals:cachedIntervals,
+            angular_entries:anglesCache.size,rotation_entries:rotationsCache.size};
+  }
+  return {six,sixAtRelativeAzimuth,cacheInfo,field};
 }
 function algebraReceipt(){
   const exact=Array.from({length:3},()=>[]);
