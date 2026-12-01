@@ -1,0 +1,241 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r935-the-earlier-analytic-multimode-existence-theorem-and-the-specified-octic-input",
+      "message": "R935: distinguish the classical multimode existence theorem from the specified octic double-root input",
+      "map": {
+        "results/R935-two-genuine-angular-jacobi-modes-and-a-degree-five-equation-for-a-mixed-cubic-compatible-velocity.md": "e105255fa6115ed86384e91ad885b7544532a930"
+      },
+      "title": "H106多模已知存在定理与指定八次双根的区别",
+      "log": "H106原3c40全文逐字保留，根只核新增§5。作者实际读Trotsenko官方俄原PDF pp100–101/解析行13–43，根核其这两页定理与方程的原文记录，并打开MathNet官方题录摘要核作者、年页、DOI10.1007/BF00973888及任m一般存在定理。Theorem1*选择k1…km与meridian同时存在，不允许偷换成任何预指定3/13在当前两参数八次族已存在；式(1)为ρf″+(k²−1)ρ″f=0，极点ρ=√[(t−c)(d−t)]p且p解析正。引言已有Reshetnyak光滑闭面先例，故一般多模存在不报新结论。本题新双零、混合四次兼容和有限运动/厚度仍各自待真实证，无新科学费用。"
+    },
+    {
+      "key": "r940c-two-actual-cartesian-updates-after-the-moving-plane-sweeps",
+      "message": "R940C: record both actual Cartesian sweep updates and their independent wider proposals",
+      "map": {
+        "notes/2026-12-01-astra-r940c-two-actual-spatial-updates-from-the-moving-plane-sweeps.md": "30f4b882e0194789508b24ce0b61a5773149f28c",
+        "open-progress-from-the-true-octic-ground-through-the-two-free-endpoint-returns-20261201.md": "b4c5fe10dfef82fa14f0c0b39fd641df3bdbb6a2"
+      },
+      "openArchive": {
+        "path": "open-progress-from-the-true-octic-ground-through-the-two-free-endpoint-returns-20261201.md",
+        "title": "真八次ground、全谱准备与双自由端返回的原未完进展",
+        "introduction": "本页逐字保留 open.md 从 H99 真实正结果到 H105 平方留数之前的连续进展。这里的归档只缩短当前入口，不关闭任何未解决条件，不把有限观测升级为全域证，也不重做任何原计算。H99/101/103 的解析输入及实际旧费用、C/Helix/Cubic/h0/B0/H89 的实体状态和下一项义务均按原文保留；当前续算与较新的真实返回见 open.md。",
+        "start": "- [H99真实正结果]",
+        "end": "- [H105平方留数]",
+        "replacement": "- [真ground至双自由端的原进展](open-progress-from-the-true-octic-ground-through-the-two-free-endpoint-returns-20261201.md)：H99/101/103及C/Helix/Cubic/h0/B0/H89的原实际输入、费用和未解条件逐字保留；当前H100/H101科学续算仍在进行，归档不关闭任务。"
+      },
+      "title": "C两支移动平面sweep各一真物理更新",
+      "open": "- [C sweep真各1](notes/2026-12-01-astra-r940c-two-actual-spatial-updates-from-the-moving-plane-sweeps.md)：46718394531/15532118617，新3203128186537ns；85_candidate_70与47_candidate_3各自1接受、无材料map。η1.01598/.87737、κτ2.02617/1.66055、球正.38816/.31555；独宽材比.28434/.13425仍非全像证，整像弦下全0。续真三差全XYZ，不重做原sweep。",
+      "log": "根全文核30f4b882，亲读run46718394531/job142896746561原JSON以及官方档，head dc9f057281f010a4a276c129ad2d2b6bd4014fcd，19:46:43 success。官15532118617/375976B/SHA2567f1b8f4a057876cacba95cd291ad358059a392743246d6f82ed4ab72255038a8；new_exclusive_ns3203128186537。两独支各1真空间接受，不加成同一轨迹2次；无新材料map。\n\n85真D样9.6612564454/η1.015977300332/κτ2.026167304618/球+.388161270582/材浮比全D上.085810927545；47真D样9.7311808179/η.877368720866/κτ1.660548619629/球+.315550290683/材.071853938624。独宽85材.284335525452、κτ44.5599893433，独宽47材.134245539009、κτ3.00120829226；四个整像chord下全0，named_rim_gap .001785/.001766只是具名浮点，不能冒δE。严格全域等距/厚度/宏幅仍开。\n\n附open从H99真实正结果至H105平方留数前连续原文精确归档，所有原费用/父系/未解条件逐字保留并在当前入口链接，不删未完问题或登记重复试验。",
+      "index": "- R940C [两支实际移动平面更新](notes/2026-12-01-astra-r940c-two-actual-spatial-updates-from-the-moving-plane-sweeps.md)：各1物理接受及独宽记录，整像下证仍0。"
+    },
+    {
+      "key": "r940c-six-sources-for-three-physical-differences-after-both-actual-sweeps",
+      "message": "R940C: continue both actual sweep bodies with three independent physical differences and unrestricted positions",
+      "map": {
+        "scripts/r940c_fit_the_actual_cartesian_second_jet_at_tangency_to_a_moving_material_plane.py": {
+          "blob": "91f5004105ced7e948f7aebcf77eeecb0c67b9c8",
+          "bytes": 6346
+        },
+        "scripts/r940c_three_independent_physical_differences_at_the_two_ordered_contact_neighborhoods.py": {
+          "blob": "bad572e8a48c9ffe4829ab3cf8e818364aa14fbc",
+          "bytes": 6874
+        },
+        "scripts/r940c_finite_physical_repairs_with_both_material_endpoints_and_the_whole_initial_diameter.py": {
+          "blob": "bf8d404b0fe52f198e866e11f13bcf7f39fe3063",
+          "bytes": 6450
+        },
+        "scripts/r940c_restore_every_kept_and_measured_wider_position_after_the_material_plane_sweeps.py": {
+          "blob": "eb30fb74c1befb77052843b3d3f43cc4904eb4f1",
+          "bytes": 4865
+        },
+        "scripts/r940c_fit_three_integrable_position_weights_on_the_two_returned_macroscopic_contact_neighborhoods.py": {
+          "blob": "21df4830c66c82de573b696a30a1e63eb411f577",
+          "bytes": 12117
+        },
+        ".github/workflows/visible-r940c-three-physical-differences-and-the-tangential-locus-on-both-returned-sweeps.yml": {
+          "blob": "c76346b645457d74b868e7417413183f9c6e8fae",
+          "bytes": 6649
+        }
+      },
+      "title": "C两实际sweep父后的三真差与全空间六件源",
+      "open": "- [C三真差后继](scripts/r940c_fit_three_integrable_position_weights_on_the_two_returned_macroscopic_contact_neighborhoods.py)：六源9c649以真sweep各1及各独宽实体恢复，局部三真差/二jet共同5×30权和180XYZ全域位置；完整角规96/12、120/15、168/21，全初D/双O3/三Gram/κ/两序球同形重测。正定guide仅提案、秩退化不冒全域独立；等待新实返。",
+      "log": "前五核796d89已terminal唯一全文审及最终差分核通过：真实三位置差的同刚姿局部双端0/1/2jet、全局5×30权与完整180XYZ，旧wide/stable分开，真实源fields恢复。SPD guide使用特征白化；非正guide优先∞/跳组不终止，也不授资格。角规最终96/12、120/15、168/21在实际发布前已修，不发生旧错误科学重复。\n\n根只审新增WF c76346及真父/restore接口，未复核整五核。新workflow SHA核15532118617/7f1b8f…并验complete、新科学3203128186537ns及85_candidate_70/47_candidate_3恰各1。五原实体档15491630297、15514996276、15519317701、15523554889、15532118617各pin原digest；还原入口核原ID、父run/fee、原source系数、独宽及旧全部真实native extrema。实际科学仅修新三差合成和全XYZ，保本支原同g/材料/时间，自己的整初D、两奇偶及两序球全回读。尚无新返回、无全等距/厚度/宏幅完成声明。",
+      "index": "- R940C [真sweep父后的三独立物理差六件源](scripts/r940c_fit_three_integrable_position_weights_on_the_two_returned_macroscopic_contact_neighborhoods.py)：整材/整初D及同一实际端重读。"
+    },
+    {
+      "key": "r940b1-two-independent-rational-physical-endpoints-and-whole-image-certificates",
+      "message": "R940B1: prove rational free endpoint positions, whole-image amplitude constraints, and complete width witnesses",
+      "map": {
+        "results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md": "407ecc0abded949486e31912dc8c2bdc48a5475e"
+      },
+      "title": "B1两独立正有理实体端、整像弦与最小宽证",
+      "open": "- [B1两自由有理真端](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：正球面分片给全局C²两个真实端，整初D由控制凸包上证，真末定向弦≥(1+2h)D上直接给两幅≥hD上，排除滑标微扰。双O3与整最小宽的极对偶顶点证独立保留；C²端形逼近不等于已成等距路径。后继五核已独核，等真movingpole父再绑定运行。",
+      "log": "正文407ecc由fixed_metric_cont作唯一独立全文复核并通过。根采信该完整核、登记结论，不增重复整审门。两端正分母权在同一球面材料上形成凸组合、Bernstein内段维持单一C²时间位置；当前两个实体端都能改，整初控制凸包直径U0为真上界。定向末弦≥(1+2h)U0使δE及同标幅≥hU0，按实体定弦SOC和最小终端XYZ修正作宏变提案，无滑标/消失物理像差。\n\n对称真弦凸包内切球半径等于全最小宽下界；对偶多面体完整三独立平面顶枚举及两端互换给新独立像下证，退化情形不伪授正宽。Davenport两奇偶用归一整数权、真点误差；格点声明的两次误差≤2^-36须各为最近点舍入，若截断须付整步，逐坐标误差在欧氏证中转换半径。正核积分π/2[d^-2−(d+4)^−2]、旋转导卷积和正有理求积给两个任意C²端独立逼近，控制凸包D同时趋真D；没有将端点密度或有限格当成已构造全时等距/reach。当前五源已terminal唯一整核，新增变量τ球导与真弦约束差分已核；待真父档，不重算原B1。",
+      "index": "- R940B1 [两自由有理端的整像弦/宽与C²逼近](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：真正宏观实体幅度的独立条件。"
+    },
+    {
+      "key": "r938-seven-actual-interior-changes-on-the-newly-frozen-compact-material",
+      "message": "R938: record seven actual interior changes and unchanged endpoints on the newly frozen compact metric",
+      "map": {
+        "notes/2026-12-01-r938-seven-interior-changes-after-selecting-the-initial-second-form.md": "d6b36b7304a54f3af2b9b095362030981ac62fc6"
+      },
+      "hLabel": "h0两端自由真14",
+      "h": "[h0新g真7内变](notes/2026-12-01-r938-seven-interior-changes-after-selecting-the-initial-second-form.md) 46723838077/15532019411，新2091896275783ns、7/169/28，两端0变；新g328acac8/q78b34603。η1.755178在物理1、κ*.082 2.054217/球1.951717；新真D上<.818752，严材>.2456264>.3D上、像>.0336071。自身g两号K*.082²=−1.40156/+1.40922只是点值；后继改整片参考并联合真实F0/g0与全时位置。",
+      "title": "新h0固定材上的7次内部真更新与两个未动端",
+      "open": "- [h0新g真7内变](notes/2026-12-01-r938-seven-interior-changes-after-selecting-the-initial-second-form.md)：46723838077/15532019411，7/169/28、新2091896275783ns，物理初末均0更新。新g328acac8只在参考选后冻结，η1.755178/κτ2.054217/球1.951717仍失败；D上<.818752、严材>.3D/像>.0336071是本次真端界。两号Kτ²点值−1.40156/+1.40922指向全片新参考，非1e−6整类排除。",
+      "log": "根全文核d6b36b73，亲读run46723838077/job142916210904原R938_FIVE_PHYSICAL_CONTROLS从冻结、7次accepted到finished各真实行及R938_NEW_SECOND_FORM_REFERENCE_FINAL，官方15532019411/321449B/SHA2560a845cfe5c7e63d24928a9557bc9c7c0f99e0cfbb1ca6bc24f7015582d56c674，head48212eb68e71e860c83708b886a5fcc2ee349699、19:48:44 success。新独占2091896275783ns；原14/208/36/1641313625848ns另存，未合并旧新接受。原新参考一次选后g=328acac8db7c5759a88a35f29627fcc5dc09a249af2d24cff97be0b0fe89713d，q78b346039f2f8324c9e36e9f0766abc2805326c3ca83981e111e5e2ee1f3423f，7内变化均未动两端。\n\n真实η1.755178345690全程锁物理1；κ*.082 2.05719209214→2.054216621701@物理.21，球1.958352976884→1.951716857308@.1799，minλ .457902006231→.457888421761。原两网相同labels在physical0的K等于新冻结K（−208.441318770/+209.580640215），在physical1变近0，不能误读geometric0为初端。各Kτ²点±1.4提示新参考两号全区域修正，尚非完整K窗排除。\n\n实际有向D分数本次给<.818752，不搬旧.818749；同端qualified真且严材>.2456264、像>.0336071，以本次完整分数为准。连续解仍false，未来每新参考必须自身g/初D/两幅，不能凭7个内部更新称已改端/已成厚壳。",
+      "index": "- R938 [新固定材7次内部变化、两端零变](notes/2026-12-01-r938-seven-interior-changes-after-selecting-the-initial-second-form.md)：自身D/严幅与两号曲率记录。"
+    },
+    {
+      "key": "r940b1-regularized-complete-rational-endpoint-pairs-for-directed-reach",
+      "message": "R940B1: enclose every rational endpoint pair with division-free short chords and strict reach margins",
+      "map": {
+        "results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md": "5f01b2bc95f79338084c2d26289b03a442ef6ba0"
+      },
+      "title": "B1完整有理端的无短弦相减reach图册",
+      "open": "- [B1有理全对reach图册](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：在两立体盘上消公共权分母，积/倒数的精确D/E递推无1/h，整近对与远对的双球多项式覆盖真全端。若已有reach>目标r严格余量则有限细胞检验能停；预算尽为未决。按初D下界/10的严格坏球可否定，D上界/10的失败不能扩大排除。只属完整端，非全时间证。",
+      "log": "原407ecc正文逐字前缀保留；fixed_metric_cont唯一核新增整节5f01b2并通过，根不再整审原文。两个球面立体盘、四有号方向和h≤1+sqrt3<3覆盖整近材料对，扩大图额外对仍是真点。A_j正二次分母及权归一恒等消球投影公共因子；积E中项f′0Dg、逆E正余项及h=0半Hessian全部正确，因此近对U/W可连续有向求值而无两个近位置相减。\n\n真immersion与|N|²|U|⁴−4r²(N·W)²的严格正界给全近对双球，离对角直接全双球；reach>r的compact归一对角/离对角余量保证有限分细，未决预算不能授证。候选控制仿射时法向二次、球行≤8阶，变尺度用所有控制对Q；只有r=初真D下L0/10下严格负、真实重合/降秩才排当前候选，等号未定，r=初D上失败不能扩为原目标不可能。旧R938 U/F/B通式只引用不重证；下一真实新B1端同时用坏球/二阶负载驱动实际细化与修形，非单独重审旧科学。",
+      "index": "- R940B1 [完整有理端的正则近对及reach检验](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：全端图册、严格余量的有限停止和否定范围。"
+    },
+    {
+      "key": "r938-five-sources-for-a-complete-partner-distance-graph-and-new-cubic-physical-steps",
+      "message": "R938: couple a complete-image partner graph with actual cubic metric and endpoint changes",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_full_initial_material_cell_distance_graph_for_unlabelled_terminal_landmarks.py": "b77f5bdf245f6698b45514216bf93624d62349b2",
+        "topics/visible-flex-new-mechanism/scripts/r938_joint_implicit_area_and_unlabelled_landmark_chord_directions_on_the_cubic_sphere.py": "b76403819ba353f821d45eefa0fe220edde3d585",
+        "topics/visible-flex-new-mechanism/scripts/r938_fit_both_metric_and_unlabelled_image_after_eighteen_rejected_cubic_area_steps.py": "b13464bf86df6d638fac26d5175a3c570ca7f8b2",
+        "topics/visible-flex-new-mechanism/computations/request-r938-entire-initial-partner-graph-and-cubic-metric-after-eighteen-actual-trials-20261201.json": "c47200fb2adb49b8ebce5f08370a1a88db729046",
+        ".github/workflows/visible-r938-unlabelled-distance-graph-and-cubic-metric.yml": "5eb8c5c47fa28ca6130129328735ab7a2ce6c828"
+      },
+      "title": "Cubic0真父后的完整伙伴图与真实物理五件源",
+      "open": "- [Cubic全像伙伴图真求形](scripts/r938_fit_both_metric_and_unlabelled_image_after_eighteen_rejected_cubic_area_steps.py)：五源7ef3c接真18试0档；7真末点对448/1248完整初材盒，同胞可复用、整数弦区间、预算未决，实测目标.025/.04D。未决伙伴进入同一隐面积/全时XYZ方向，两幅同端重证；新形图增益须越过恢复父图与旧证max，不能把旧图新算作物理改善。",
+      "log": "finite_angle_ultra唯一全文核0cd464五源与原完整材料图/实际隐导/端转移依赖；最终7ef3c仅修原图增益基线并由同一reviewer核差。初u∈[−(L/2+R+σ),…]、p∈[−4,4]覆盖所有初材料，448/1248盒在2^24整数格包弦距离，无溢/无注入配对假设；DFS预算尽是未决、源点转移误差付actual transfer_oscillation和真初3771/2^53。7个实际末点的未知伙伴始终取完整初像，不拿906凸包面代替整表面。\n\n完整隐面积/移动弦导与原真实XYZ时间场共同求形，添热点和邻点六jet；新候选重做两GL规则、两有限材料全时谱及自己的严格双幅。原当前父图若已有正界，最终entry b13464把received_bounds留原档并将原图与旧界max作为实际baseline；无0步伪改进，新增图幅至少D上/500才算此路径的实际进步并守指定Gram预算。根只最终cfg c472/WF5eb8及官父核，源hash约束实际三新核；绑定run46723323889/job142914363935/15530134736/digest3623…/2030460217484ns、0/18/3与原两q。原18逐条拒因从官history直接读，不再求原trial。无全材等距或连续reach资格声明。",
+      "index": "- R938 [完整初像伙伴图与Cubic实体联步五源](scripts/r938_fit_both_metric_and_unlabelled_image_after_eighteen_rejected_cubic_area_steps.py)：真0父、非退化像目标、同一端独立证。"
+    },
+    {
+      "key": "r935-seven-sources-for-positive-material-reconstruction-of-four-actual-octic-paths",
+      "message": "R935: reconstruct all four returned octic paths with positive material kernels and independent physical legs",
+      "map": {
+        "results/R935-affine-reproduction-and-positive-material-smoothing-of-the-four-returned-patched-octic-trajectories.md": {
+          "blob": "5708a24406234e2173ef88fcae53aeb52a81f163",
+          "bytes": 6034,
+          "sha256": "34616e1efaa7de5897a712b9c5900706daea7899e2be1b439ebae8c8d8b6c421"
+        },
+        "scripts/r935_affine_reproduction_and_normalized_spherical_controls_for_the_returned_octic_paths.py": {
+          "blob": "776c3d486cdabfee346050fd031d62b37295154b",
+          "bytes": 5459,
+          "sha256": "edf8dbe08ccbd8a0e17aaa2e724a50043e51fe3976dd3f4d33edec87f855a280"
+        },
+        "scripts/r935_directed_endpoints_of_the_two_affine_reproducing_spherical_paths.py": {
+          "blob": "551ddf4fb37bee34128c5ecd1bc03bf199758052",
+          "bytes": 3126,
+          "sha256": "ab925943564fe4768db06270086e9aea99f37fa40212b7b2393fa193281c2551"
+        },
+        "scripts/r935_reopen_thin_material_tangents_and_retain_all_previous_octic_contacts.py": {
+          "blob": "0a64f83c72c7a7ba06ec6a2f5de86f8dc4d3a38a",
+          "bytes": 3032,
+          "sha256": "cc22731bd2445a8a267642153884f953bc65a4acfda68b01e0f3d0fef3af4c21"
+        },
+        "scripts/r935_smooth_the_four_true_patched_octic_trajectories_on_their_fixed_metric_and_reopen_collapsing_tangents.py": {
+          "blob": "9bdf0efa18ba5759a47da50c15d83c7aa9ae9344",
+          "bytes": 11440,
+          "sha256": "2cef6e81ef2d195828fa7acb2ca6aa59202bfc4216d631b8b0b44b0b63a3eb16"
+        },
+        "computations/run-r935-affine-exact-material-sphere-fits-of-the-four-actual-patched-octic-trajectories.json": {
+          "blob": "f7b8b225c4e44cdaf408dec3e537c77d600ae1b9",
+          "bytes": 3556,
+          "sha256": "352a309c921899a036fd32ea87dc6e1b9f49a56673a76e609d59c098c4bc9090"
+        },
+        ".github/workflows/visible-r935-affine-exact-material-sphere-fits-of-four-actual-patched-octic-trajectories.yml": {
+          "blob": "6e6acebb57060cf135c41952d94cf014c89277aa",
+          "bytes": 3331,
+          "sha256": "91186754ceec919a7900761eeed92262d643d9da35ac2c5cb555fb040a9970ce"
+        }
+      },
+      "title": "H108四真八次轨迹的整球正核重建与独立双腿七件源",
+      "open": "- [H108整球正核重建](results/R935-affine-reproduction-and-positive-material-smoothing-of-the-four-returned-patched-octic-trajectories.md)：七源078e85以真H102 7/7/3/3全历史场起步，同旧8d119a…；正权整球逼近精确再现affine，双独立六次时域XYZ与保首速/放首速大形两支。旧真热点/两序/load完整回测，thin切向另开，端整D/两O3/独立弦和有限材全时谱另检。未将正核逼近当完整等距或厚度。",
+      "log": "terminal_bvp_cont唯一全文核078e85全部7件、原Chart/historical_grid/read/两序历史/有向End/edges依赖并通过；根只最后cfg/WF及实际父回执核。正归一核商法二jet的两个mixed项、affine精确再现及End矩阵行列正确，protected首速B1=V/K与物理中点S5/R的两导匹配。四实际父各自保首速与free-broad-chord是真不同物理全域位置；初端与末端独立、同原固定g，不把旧局部patch边缘高曲率擦掉后冒原实体不变。\n\n原H102官15531051727/SHA c8d991cd…、新2041986052059ns/7,7,3,3与真head f576dad6根已亲读原log；另外coupled15524026075/1905811770919、original15508651380/817954852940、donor15482456797/613678669210原归档各自验证，不重算旧量。旧历史索引前缀、双腿native loads与每对两序均保留；双手性与另一真材弦的max同端有效，整D用有向包。六次时间位置/12次Gram的Bernstein仅有限独立material labels浮包，明确不计全材料严证。根核f7b8cfg、6e6aWF四独SHA与四科学源hash及两独pair jobs；仅新连续物理重建/实际更新，返回前不报改善或费用。",
+      "index": "- R935 H108 [四实际八次轨迹的整球正核与双腿七件源](results/R935-affine-reproduction-and-positive-material-smoothing-of-the-four-returned-patched-octic-trajectories.md)：同固定g、真实历史热点和独立端复测。"
+    },
+    {
+      "key": "r940b1-positive-partition-refinement-with-exact-locked-physical-jets",
+      "message": "R940B1: refine positive material partitions while preserving actual positions and selected two-jets",
+      "map": {
+        "results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md": "e515fea9ee816d54fb395b93a455a0fcb9901789"
+      },
+      "title": "B1正分片的真位置精确细化与多材料点二jet锁定",
+      "open": "- [B1正分片真细化](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：φ拆φ(1−ψ)/φψ并复制当前XYZ控制逐材全时精确保原实体，随后真实子控制独立。理性锁定mask在指定p值/切不变、任多别标全二jet不变，用3方向平方可改p的真二型。控变O(h)、C¹变O(√h)只属有限点，邻域坏曲率不可用h→0隐藏，完整球与邻标仍须实际验证。",
+      "log": "根唯一全文核新增e515末节，原5f01全文前缀完全不变；旧407主体与reach增补已各自独核，不重审。非负partition的φ(1−ψ)+φψ逐点等于旧φ，当前控制复制使完整时间和六jet原样，所有凸包界仍真。ψ=L_p ell²/(h+ell²)、每锁|s−q|⁴阶消失，p的L=(1+1/(8n))^-2n≥exp(−1/4)，分母严格正；p值与dψ为0，使任torsion-free connection下Hessψ=2L d ell²/h。\n\n两独立有理切向covectors及其和的平方张成Sym²，三次分裂幸存父在p的值不变，独立XYZ子移动可设全部Cartesian Hessian；法向选取才对应保持p第一形而改真第二形，未偷换邻域固定g。其他锁的四阶零保证完整二jet不动，后续必须复制当前父。固定有限site/δ、共同h细化时v=O(h)，先前mask的有限乘积导O(h^-1/2)，故物理C¹改O(sqrt h)、控制凸包D只增O(h)；明说这些点条件不修整邻域。\n\n整数原质量m分成m−floor(mψ)/floor(mψ)，每分裂移动<1原单位；后续同非负Markov分裂不增加总变差，最终坐标range L的误差每次≤L/M，总误差用原base中心数+分裂次数。对应两手性/两个完整像同一有理评估；正分母允许原全对reach代数继续，实际新有限宽度与globally observed邻域仍必须验证。",
+      "index": "- R940B1 [正分片细化与真二jet锁定](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：原实体精确保留的自适应自由度及其有向误差。"
+    },
+    {
+      "key": "r940b1-five-actual-rational-jet-groups-with-locked-material-positions",
+      "message": "R940B1: vary both tangents and all three Hessians through five true rational control groups",
+      "map": {
+        "results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md": "3cb9cb0a3c5d216aee12198532bb0a30c5c7335f"
+      },
+      "title": "B1五真有理控制组同时改两切与三Hessian",
+      "open": "- [B1五真jet组](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：正包L/2再按a_h两子±v给实际φL hℓ/(h²+ℓ²)v，两组可改真两切；三二次mask再设全Hessian，所有指定位置及别标二jet保。T′=Lg LH^-1T可在点匹配g但邻域Hess可涨1/h，不能将点匹配授全g/厚度，仍完整实体回读。",
+      "log": "根唯一完整核3cb9末增段，e515原文逐字前缀不改。a_h=(h+ell)²/[2(h²+ell²)]在[0,1]，L/2正包两子±v的净位置恰φL h ell/(h²+ell²)v；p处0值、微分φL v⊗dell/h，锁点四阶消失。初分裂保至少半父权，按两独立covectors后接三平方mask，五组到6切向分量+9Hessian分量是可逆对角块的三角系统，二阶场不改已设两切。\n\n共同h→0的所需控制位移O(h)，但新slope场在p外Hess能O(1/h)，其C¹不沿用上一纯二次mask趋零的结论。正文明确有限点插值不授邻域曲率/空间相容。Lg LH^-1T的Gram恰g且det正、切平面定向同原；Gamma(g)T′+b n给目标二阶，detb=Kg detg只是一点Gauss关系，不保证给定有界b可达全reach。所有同场真实邻域/短弦与三Gram仍须回测。",
+      "index": "- R940B1 [五个正有理真jet组](results/R940B1-two-freely-moving-rational-endpoints-with-a-whole-image-chord-and-width-certificate.md)：保材料位置而改两切/三二阶的可逆构造及其范围。"
+    },
+    {
+      "key": "r935-a-broader-transverse-mixed-quartic-root-without-a-positive-cross-square",
+      "message": "R935: weaken the mixed quartic sign criterion while retaining a unique transverse root",
+      "map": {
+        "results/R935-two-genuine-angular-jacobi-modes-and-a-degree-five-equation-for-a-mixed-cubic-compatible-velocity.md": "c0eba791904d41dbcdf6994f74fe4fd7af167cb1"
+      },
+      "title": "H106无需整条b(s)>0的唯一横截混合根",
+      "open": "- [H106较宽混合准则](results/R935-two-genuine-angular-jacobi-modes-and-a-degree-five-equation-for-a-mixed-cubic-compatible-velocity.md)：保a0>0/a2<0、s0∈(0,σ²)、D≠0及c两端正，只需b0>−2√(a0c0)，允许中途b负。反D号唯一全局极小m凹，m0>0/m(s0)<0给唯一s*及Jac<0；原7真系数足够测试，不重跑旧work。仍需新实际双模输入与其余三阶范围。",
+      "log": "根唯一核c0eba增段，已发布3c40及待发e105前文逐字保留。对于s>0，镜像比较迫最小点x反D号，y=−signD x>0满足4cy³+2by=|D|s，所以y²>max(0,−b/(2c))；在此左侧从0严格递增，Pxx>0且最小点唯一。c仿射在两端正即全段coercive，b0≥0或b0²<4a0c0等价所需左端m(0)>0；b0<0时m0=a0−b0²/(4c0)。\n\nm(s)仍是仿射族下包络而凹，s0端P0=0、Px0=Ds0非0⇒m(s0)<0，唯一内零；根特查正确secant为m′≤−m(0)/s*而非−a0/s*，故Jac=m′Pxx<0。只放宽原充分条件，不宣实际新coefficient已经满足，不增加任何旧七work或谱计算。",
+      "index": "- R935 [混合四次的较宽横截根条件](results/R935-two-genuine-angular-jacobi-modes-and-a-degree-five-equation-for-a-mixed-cubic-compatible-velocity.md)：取消整段正b假设，仅用原系数。"
+    },
+    {
+      "key": "r935-a-strictly-thick-analytic-sphere-with-prescribed-third-and-thirteenth-modes",
+      "message": "R935: prove a diameter-two analytic sphere with prescribed third and thirteenth bending modes and reach .298",
+      "map": {
+        "results/R935-a-thick-closed-analytic-sphere-with-the-prescribed-third-and-thirteenth-infinitesimal-bending-modes.md": "47a3b877ceccdd4f792685a579fe3516daa1cd51"
+      },
+      "hLabel": "H99解析/H102真7/7/3/3",
+      "h": "[H109厚双模/H106实源](results/R935-a-thick-closed-analytic-sphere-with-the-prescribed-third-and-thirteenth-infinitesimal-bending-modes.md) 新解析旋转面真D=2、reach≥.298，even3/13同零由极井/有限IMS/Miranda证明；尚非宏观族。H106八源已真推，H108整球重建接H102同g真7/7/3/3（旧严材<.3）；H101六真逆已返，三五阶积分与H100双job仍跑。原q/费和新旧g边界见open。",
+      "title": "H109指定3/13真双核且reach≥.298、D=2的解析闭球面",
+      "open": "- [H109真厚指定双模](results/R935-a-thick-closed-analytic-sphere-with-the-prescribed-third-and-thirteenth-infinitesimal-bending-modes.md)：中心三模quartic加镜像解析极井，在有限T的even半线用真实谱face/IMS/Miranda保3并新增13真零。整D严格2，原圆.299余量和完整两序球使reach可保任r0<.299，例.298；非同旧octic参数根，也无极局域场宏幅/非线性完成。后续需此新固定材的混合work与真实有限两腿。",
+      "log": "根唯一全文核21784原证明、36465相关导数增强，并亲读H76原job142553807086的SIGNED_ENERGY_GAP13在±1/12负数1/1，核中央even p=1；亲读原79470fcb true-elliptic桥，从已证binary圆reach .3经|delta|<1e−10、||J−I||≤21|delta|/||D²F||≤320|delta|转真正b*圆>.299、D2。最终47a3仅加这条明确原输入引用，未重算旧科学。\n\nLiouville z=tanhx/f=sechx y使原能量等于H_m=−d²+m²−(m²−1)V″/V；偶高帽等价Neumann半线、真正则极点对应衰减支。V=Rb exp(−A[sech²4(x−T)+sech²4(x+T)])在z两极解析正且≤1，两极恰D2。孤井m13试sech³4x在A=1/16 Rayleigh≤−17/7，底谱关于A凹、真零简单横截，Q3正组合保证局域三模不共零。\n\n根逐项展开U三因子，原logR导≤3s²、Uc≤16s²和井指数尾给三各support误差≤256e^(−T/4)；cos/sin分区导平方≤16π²/T²。IMS排多负方向，真实有限负谱空间的统一L²尾tT、Qt断片恒等式和MtT+epsilon<delta给反向秩，故四face在充分大有限T有严格原符号。二维Miranda匹配同b,A；不借odd近简并，不假定拟选box已真零。\n\n极图两Hess精确为−(V−V″)/M³与−1/(VM)，M=zV−V′；原<100/23门完整过。加强分F≤1/2、1/2..2/3、≥2/3利用一二导相关界，各有理帽率严格<10/3，实际cap可取.3；中央C²和远对真位置/法向一致逼近保任r0<.299。根明确校正材料参数全C¹并不趋旧，厚度仅用实际位置与法向及三类完整对。L=P^-1/2给r0/2·lambda_min(P)/lambda_max(P)比界，不能转授未验loaded端。此为新的严格静态存在与厚度，非宏观等距族；无新科学算费。",
+      "index": "- R935 H109 [指定3/13真双核的严格厚解析闭面](results/R935-a-thick-closed-analytic-sphere-with-the-prescribed-third-and-thirteenth-infinitesimal-bending-modes.md)：D=2、reach可取.298、完整有限分离证明。"
+    },
+    {
+      "key": "r938-five-sources-for-joint-physical-initial-metric-and-signed-curvature-regions",
+      "message": "R938: jointly vary the actual initial metric and all physical time slices with broad signed-curvature regions",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_physical_triangular_replacement_of_the_two_signed_curvature_patches_on_the_compact_sphere.py": "c95138fd4a3df43181f9e6e2f00bdd0bf7df2a65",
+        "topics/visible-flex-new-mechanism/scripts/r938_two_moving_cartesian_frames_and_both_reference_gauss_products_on_the_complete_time_family.py": "16ceeb8b38f973484be1c9ae942bd68b9ee4ba5a",
+        "topics/visible-flex-new-mechanism/scripts/r938_select_the_actual_initial_surface_jointly_with_every_time_slice_after_seven_interior_changes.py": "d4c4d9c1770169f8414b5d5d18e095cb4f8f7bc2",
+        "topics/visible-flex-new-mechanism/computations/request-r938-jointly-choosing-the-actual-initial-metric-and-the-complete-seven-change-physical-motion-20261201.json": "556a5795cd834e6a80b1d9c4cda6453430e920a0",
+        ".github/workflows/visible-r938-signed-curvature-patches-and-joint-physical-initial-metric.yml": "f9638c3e133e209fb88462ea339a6d1b1894ba6f"
+      },
+      "title": "强7后实际F0/g0与全时位置共同变化的五件源",
+      "open": "- [真F0/g0与全时共选](scripts/r938_select_the_actual_initial_surface_jointly_with_every_time_slice_after_seven_interior_changes.py)：五源3b3c以真7/169/28官档起步，24整片凸三角方案及全部XYZ；每候选唯一g=真实物理0所诱导，广义λ导含δGt−λδG0。新初形会重读全时/两K符/κ/两序球，两幅真标精确避开；未初变保原g，片选择计数与后续LP初变分列。无旧g结论偷转。",
+      "log": "finite_angle_ultra唯一全文核aae684五件及直接依赖，最终3b3c只新增positive_width_initial_patch_selected与total_initial_shape_updates真实计数并同一reviewer核差。三材点取同q真实空间位置、六jet乘积与锚导一致；投影有理支持/凸重心可保完整旧初凸包和两手性非零权锁标。r=.082足够任D≤.82，上下界用于本次必要/充分尺度区分。\n\n新每一候选均以真实physical0=geometric1全两网实际第一形绑定唯一g，广义特征导vᵀ(δGt−λδG0)v完整；变化g后重读全部真实time/三Gram与两号K/κ/两序，拒试正确恢复。24真实全片候选包括原两极值与邻域/极，未找到初实体改进就保原身份继续XYZ，不把hash变化当物理选择成功。根只核最终cfg556a/WFf963及官15532019411/SHA0a845c…/新2091896275783ns/q78b34603/7,169,28；所有26图和各原世代费用从原档恢复。尚无新科学返回、连续g/厚/宏幅资格。",
+      "index": "- R938 [实际F0诱导度量与整时间形变共同更新五源](scripts/r938_select_the_actual_initial_surface_jointly_with_every_time_slice_after_seven_interior_changes.py)：广域真实参考更新及完整同候选回测。"
+    },
+    {
+      "key": "r938-complete-curvature-region-triangles-with-initial-diameter-and-material-witness-control",
+      "message": "R938: prove physical triangular region replacements with complete diameter and both amplitude witnesses",
+      "map": {
+        "results/R938-physical-triangles-on-two-curvature-regions-with-full-initial-diameter-and-labelled-witness-control.md": "ecd60378d7e0c0beca29844c67426d9d69aa7fd3"
+      },
+      "title": "两真曲率片的三角平芯、完整初径及双幅控制",
+      "open": "- [真实两曲率片平芯](results/R938-physical-triangles-on-two-curvature-regions-with-full-initial-diameter-and-labelled-witness-control.md)：三个真材料锚构造凸平芯与正宽C²领，整初像在旧凸包、两手性权标和真实末弦避锁可保两幅。另可用同初三角的刚姿使每芯全时三Gram精确且曲率0；不同刚姿支撑须避另一芯或在重叠处相同。外领/跨片全g与球仍须完整同形验证。",
+      "log": "finite_angle_ultra唯一全文核bea0e69并只核最终ecd603一句重叠条件修正。三个真实材位置、非共线条件、射线跨面有理避锁、截断ambient真level与surface支持一致，凸替换和正宽平领保整个初凸包故D不增；保持全部两手性非零mass标签，末端需保持实际重标wide弦的两端或重新严量，不能偷用名义旧标签。若多片重叠，实际顺序同场，不把独立初片证拼接授给组合。\n\n第二构造采用同一真初三角刚姿搬运，核心整个时间逐点同g且II=0。根未再重复全文审；同级指出的两个不同pose可能重叠矛盾已改为后支撑避前core，或重叠处规定相同目标。三尺度、实际强7初D<.818752/工作r.082和锁点邻距等仅用于该真实输入，不向别g转授；所有过渡领/跨片有序球、全域三Gram及两独立幅仍待实际整体验证。",
+      "index": "- R938 [曲率片三角形与完整初D/双幅控制](results/R938-physical-triangles-on-two-curvature-regions-with-full-initial-diameter-and-labelled-witness-control.md)：同形平芯与正宽过渡的严格范围。"
+    }
+  ]
+}
