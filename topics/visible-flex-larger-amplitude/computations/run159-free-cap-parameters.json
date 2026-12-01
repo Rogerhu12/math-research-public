@@ -1,0 +1,358 @@
+{
+  "schema": "run159-original-free-cap-static-sphere-v1",
+  "run": 159,
+  "status_at_preparation": "unexecuted original public Actions input",
+  "scientific_directory": "scripts/run159_free_caps",
+  "environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 float64",
+    "maximum_torch_blas_threads": 4,
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "mpmath==1.3.0",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+  },
+  "input": {
+    "domain": "One oriented C2 sphere, u in [0,pi], q mod 2pi with each end circle collapsed to its one Cartesian pole. Independent zones 0..R, R..pi/2, pi/2..pi-R, pi-R..pi.",
+    "a0": [
+      27,
+      40
+    ],
+    "R": [
+      23,
+      20
+    ],
+    "world_center": "single fitted c shared by all pieces",
+    "hermite_width": "pi-2R",
+    "north_seed": "Run158 actual core_jets(s=u,q,t=0), translated by -c ex; full unconstrained Cartesian additions including all rim two-jets.",
+    "south_seed": "At s=pi-u use A_WORLD core_jets(s,q-pi/2,t=0)+c ex outside s>=.60; blend true plane ((a+c),s cos(q),-s sin(q)) by C3 septic on .10..60.",
+    "free_world_basis": "For each of three Cartesian coordinates, independent cosine and sine coefficients over j=0..nr, m=0..2nm (no zero sine), multiplied by T_j(cos u), (sin(u)/sqrt(sin(u)^2+.12^2))^m, and true cutoff S7((pi-u-.090)/.210). No position box or ridge toward the initial spindle.",
+    "markers": {
+      "width": 0.009,
+      "sites": [
+        [
+          0.025,
+          0,
+          0.000004,
+          0.2
+        ],
+        [
+          0,
+          0.025,
+          0.000004,
+          0.4
+        ],
+        [
+          -0.025,
+          -0.012,
+          0.000004,
+          0.6
+        ],
+        [
+          0,
+          -0.04,
+          -0.000004,
+          0.8
+        ]
+      ],
+      "formula": "Signed height h(1+v^(1+alpha/2))(1-v)_+^4 in the world ex direction, v=squared planar distance divided by width^2. Frozen in labelled portal coordinates and carried by its rigid motion.",
+      "extra_nodes": "Each center and four half-radius axial points."
+    },
+    "target": {
+      "formula": "e^2 du^2 + f^2(dq+omega du)^2+db^2 on marked flat portal; b vanishes elsewhere",
+      "parameters": "3 independent 25-term Chebyshev polynomials in cos(u), same smooth spatial mask as free field: E,A,B",
+      "meridian": "e=exp(E)",
+      "radius": "f=f0 exp(E+(1-cos u)A), f0=sin u + (1-S7)((pi-u)-sin u) with south blend .10 to .60",
+      "connection": "omega=sin(u)*B",
+      "frozen": "One complete descriptor with all 75 hexadecimal coefficients. Independent phase0 actual pulled back metric is not silently substituted."
+    },
+    "movie": "Single static fitted exterior evaluated at q+tau(t), tau=(pi/2) material_clock_fraction, rising on [0,.25] then exactly constant. Marked disk is rigidly rotated by the same angle about ex under (y,z)=(s cos(q),-s sin(q)).",
+    "domain_release": "Both former spindle disks and both entire former shoulder/rim traces are free in all three world directions outside the one fixed planar portal; two distinct actual shoulders are evaluated.",
+    "rigid_portal_radius": 0.09,
+    "planar_base_end": 0.1,
+    "free_begin": 0.09,
+    "free_end": 0.3,
+    "open_collar": "Fitted field Cartesian perturbations and fitted metric vanish up to s=.090. Every mark lies below .050; any circle .050<s<.090 is a genuine common plane portal. The base is still planar until .100, where freely fitted corrections are already available."
+  },
+  "design_seeds": [
+    {
+      "seed": 0,
+      "W": 0.55,
+      "center": 0.12,
+      "p": 0.1
+    },
+    {
+      "seed": 1,
+      "W": 0.55,
+      "center": 0.12,
+      "p": 0.28
+    },
+    {
+      "seed": 2,
+      "W": 0.55,
+      "center": 0.24,
+      "p": 0.1
+    },
+    {
+      "seed": 3,
+      "W": 0.55,
+      "center": 0.24,
+      "p": 0.28
+    },
+    {
+      "seed": 4,
+      "W": 0.55,
+      "center": 0.36,
+      "p": 0.1
+    },
+    {
+      "seed": 5,
+      "W": 0.55,
+      "center": 0.36,
+      "p": 0.28
+    },
+    {
+      "seed": 6,
+      "W": 0.85,
+      "center": 0.12,
+      "p": 0.1
+    },
+    {
+      "seed": 7,
+      "W": 0.85,
+      "center": 0.12,
+      "p": 0.28
+    },
+    {
+      "seed": 8,
+      "W": 0.85,
+      "center": 0.24,
+      "p": 0.1
+    },
+    {
+      "seed": 9,
+      "W": 0.85,
+      "center": 0.24,
+      "p": 0.28
+    },
+    {
+      "seed": 10,
+      "W": 0.85,
+      "center": 0.36,
+      "p": 0.1
+    },
+    {
+      "seed": 11,
+      "W": 0.85,
+      "center": 0.36,
+      "p": 0.28
+    }
+  ],
+  "seed_construction": "For original ordered (w,c,p) initialize center=c; metric[2]=.13(w-.70), metric[26]=.18(p-.19), cosine[2,2,x]=.018(w-.70), cosine[1,1,y]=.013(p-.19), all other entries zero.",
+  "stages": [
+    {
+      "name": "D1",
+      "nr": 12,
+      "nm": 12,
+      "nt": 3,
+      "outer_steps": 96,
+      "krylov_steps": 64,
+      "metric_free": true
+    },
+    {
+      "name": "D2",
+      "nr": 24,
+      "nm": 24,
+      "nt": 4,
+      "outer_steps": 128,
+      "krylov_steps": 96,
+      "metric_free": true
+    },
+    {
+      "name": "D3",
+      "nr": 40,
+      "nm": 40,
+      "nt": 5,
+      "outer_steps": 160,
+      "krylov_steps": 128,
+      "metric_free": true
+    },
+    {
+      "name": "F1",
+      "nr": 56,
+      "nm": 56,
+      "nt": 6,
+      "outer_steps": 160,
+      "krylov_steps": 160,
+      "metric_free": false
+    },
+    {
+      "name": "F2",
+      "nr": 72,
+      "nm": 72,
+      "nt": 7,
+      "outer_steps": 192,
+      "krylov_steps": 192,
+      "metric_free": false
+    },
+    {
+      "name": "F3",
+      "nr": 88,
+      "nm": 88,
+      "nt": 8,
+      "outer_steps": 224,
+      "krylov_steps": 224,
+      "metric_free": false
+    }
+  ],
+  "stage_grid": {
+    "solve_radial_count_per_zone": "2*nr+5",
+    "solve_full_circle_count": "4*nm+8",
+    "solve_time_count": "2*nt+5",
+    "holdout_radial_factor": 2,
+    "holdout_angular_factor": 2,
+    "holdout_angular_step_offset": 0.314159,
+    "holdout_time_count": "2*nt+9",
+    "radial_nodes": "Four full Chebyshev-midpoint zones",
+    "time_nodes": "Chebyshev-Lobatto endpoints retained, identical static-shift repetitions carry exact multiplicity",
+    "residual_radial_block": 24
+  },
+  "optimizer": {
+    "method": "Matrix-free JVP/VJP SciPy LSMR; no dense Jacobian",
+    "line_search_trials": 10,
+    "initial_damping": 0.001,
+    "initial_trust": 4,
+    "lsmr_forcing": "min(1e-3,max(1e-11,.02*sqrt(max(cost,1e-30))))",
+    "lsmr_conlim": 1000000000000,
+    "accepted_damping": "max(1e-16,damping/2)",
+    "rejected_damping": "min(1e12,damping*8)",
+    "accepted_trust": "min(32,trust*(1.25 if line_factor==1 else .9))",
+    "rejected_trust": "max(1e-8,trust/2)",
+    "execution_block_outer_steps": 32,
+    "world_preconditioner": ".45/(1+j^2+m^2) for each real mode and each world coordinate",
+    "metric_preconditioner": ".08/(1+j^2) on each of 3 coefficient rows",
+    "center_preconditioner": 0.12,
+    "outer_rule": "Every original outer count completes. LSMR may meet its own declared backward-error stop before its ceiling. Each 32-step worker is only a continuation unit."
+  },
+  "physical_inequalities": {
+    "world_radius_training": 1.3,
+    "min_normalized_area": 0.7,
+    "maximum_actual_operator_curvature": 3.8,
+    "macro_target_ratio": 0.2,
+    "design_macro_guard_ratio": 0.201,
+    "independent_design_D0_goal": 2.6,
+    "normal_target": ".1 times same fitted phase0 diameter, measured independently against all full ordered chords and all actual signed normals; final compares with same candidate's continuous D0 upper",
+    "material": "At actual 5 north labels compute min_O3det max_19weights optimal branch RMS after free translations. Fit the two positive parts (.201*D0control - lower) and (.201*2.60 - lower); retain measured final bound."
+  },
+  "residual_weights": {
+    "gram": "Separate all three entries in target Schur-orthonormal frame, all timed samples, multiplicity divided by total samples under square root.",
+    "field": "Actual radius/area/curvature positive parts at each point. Ordered normal chord violations at each unique clock divided by D0control squared. Explicit Cartesian pole metric residual.",
+    "acceptance": "Every trial refreshes complete original sampled residual and actual material positions. Use independent doubled holdout maximum spectral norm for freeze score."
+  },
+  "freeze": {
+    "required_original_designs": 12,
+    "required_stages": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "score": "Maximum relative Gram spectral error plus 100 times greatest positive independent holdout curvature, area, world radius, normal pressure or true five-point displacement (.201*max(2.60,D0control)) violation. Lowest seed breaks tie.",
+    "tie_break": "lower seed",
+    "times_per_input": 1,
+    "atomic_order": "Write and verify selected complete frozen_input.npz, then write frozen_metric.json as last completion marker",
+    "resume": "Existing entire ranking, source, manifest, stage counts, seed, actual state bytes and metric descriptor must agree; partial freeze completes the identical choice.",
+    "failed_design": "Explicit failed best-attempt status; all original F1-F3 and full audit still run."
+  },
+  "audit": {
+    "common_grid": {
+      "name": "A1",
+      "stages": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "each_core_meridian_nodes": 96,
+      "each_shoulder_meridian_nodes": 96,
+      "full_circle_nodes": 384,
+      "time_nodes": 33,
+      "metric_and_integral_quadrature_nodes": 40
+    },
+    "dense_grid": {
+      "name": "A2",
+      "stages": [
+        "F3"
+      ],
+      "each_core_meridian_nodes": 160,
+      "each_shoulder_meridian_nodes": 160,
+      "full_circle_nodes": 640,
+      "time_nodes": 65,
+      "metric_and_integral_quadrature_nodes": 64
+    },
+    "normal_pairs": {
+      "time_nodes": 17,
+      "core_meridian_nodes": 33,
+      "shoulder_meridian_nodes": 17,
+      "full_circle_nodes": 192,
+      "row_block": 128,
+      "extra": "All support, seam and mark radii/angles joined; actual n*(n-1) distinct off-diagonal ordered vertex pairs per time, no symmetry proxy."
+    },
+    "material_frames": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "per_mesh_file_limit_bytes": 5000000,
+    "whole_D0": {
+      "radial_cells_per_zone": [
+        48,
+        48,
+        24,
+        20,
+        12,
+        4,
+        12
+      ],
+      "angular_cells": 192,
+      "interval_precision_decimal": 40,
+      "elliptic_integrand_mesh_denominator": 16384,
+      "fall_back": "Exact rational Bezier/triangle envelope and conservative zero material lower on interval calculation failure; report explicit failure independently of physical meshes."
+    },
+    "material_witness": {
+      "pole_weights": "i/20, i=0..18",
+      "remaining_weights": "(1-w)/4",
+      "parities": [
+        -1,
+        1
+      ],
+      "fit": "detached attaining rotation in differentiable residual",
+      "final": "Outward interval data; singular intervals certified by orthogonality residuals and decomposition residual. Conservative min of two parity maxima divided by enclosing D0."
+    },
+    "coverage": "Full independently measured four zones, marks, poles and seams; fresh actual per-time integral values, curvatures, determinant and endpoint cusp jets, true all-pair normal chords, all five complete material frames and immutable recovered time series.",
+    "continuous_gram_certificate": false,
+    "global_reach_lower_bound": null,
+    "topic_complete": false
+  },
+  "commands": {
+    "design": "python -u scripts/run159_free_caps/run159_free_cap_solver.py design --seed SEED --out OUTPUT/seed-NN",
+    "freeze": "python -u scripts/run159_free_caps/run159_free_cap_solver.py freeze --design-root ALL_TWELVE_DESIGNS --out OUTPUT/frozen",
+    "refine": "python -u scripts/run159_free_caps/run159_free_cap_solver.py refine --frozen ORIGINAL_FROZEN --out OUTPUT/refine",
+    "audit": "python -u scripts/run159_free_caps/run159_free_cap_audit.py --frozen ORIGINAL_FROZEN --refinements COMPLETE_REFINEMENTS --out OUTPUT/audit"
+  },
+  "completion": {
+    "gram_threshold": 0.000001,
+    "material_ratio": 0.2,
+    "reach_ratio": 0.1,
+    "all_E3_including_reflections": true,
+    "continuous_all_time_and_machine_floor_paid_by_this_packet": false,
+    "topic_completion_claimed": false,
+    "whole_D0": "Measured sample diameter by itself never certifies the material or reach ratios."
+  }
+}

@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T07:02:25.817666+00:00在公共Actions临时partial sparse clone真实git pull --rebase至441d379fbe99aca1f021ec8106048ee9b7b7fbdb；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T07:14:16.368730+00:00在公共Actions临时partial sparse clone真实git pull --rebase至1dbefddcea266667a4ff202fb4da6df4989756f9；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -44,7 +44,6 @@ root于2026-12-01T07:02:25.817666+00:00在公共Actions临时partial sparse clon
 
 - Run157原完整design/refine/audit已结束，seed11冻g e6c1c23a…；完整原audit17618B/冻记录23325B/细化5002B已root整读。公共A1 1.1274979→1.1265190→1.1259499，dense帽max1.3194853790517107、腰max3.8409558955621037e-7；法向弦样本.0029662232437129396不合厚度目标。五实际全mesh已写，仍未达标。详[原完整失败](notes/2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md)；原源参/父/g/预算不改，继续158/159独立输入。
 
-- 根17恢复继续：06:16:36显式workdir=/后pwd成功，旧cwd确已丢；新partial clone落/workspace因磁盘100%不能写config，只迁自己3.5MB克隆至/tmp。06:20:59.272211本地真实pull至3bcabd8eacfe079d1069b169d38ffc23a49aa18b，随即核HEAD/origin双README均7995/ae89未变；未本地科学运行。
 
 
 
@@ -54,9 +53,10 @@ root于2026-12-01T07:02:25.817666+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1250。** 真整disk的embedded geodesic rim若C quarter-even/M quarter-odd，则全frame/position period和rim injectivity自动付improper quarter的完整E3 holonomy及镜向全2jet闭immersion；两张盘互不交/全tube仍须真付。
 
-- **R1251。** 真实闭embedded面含两张同a exact spindle核时，开片不变量I=a⁻²−1和实际核面积使至多有限a与初像合同；连续变a窗可付δE>0且含反射，无需肩K=1分类。闭肩/全reach仍先须成立。
+- **R1250–52及首启/环境完整历史。** [本次更新前H全文](https://github.com/Rogerhu12/math-research-public/blob/0699c7606e6b94dd77b176fea3715b8171d7a36e/topics/visible-flex-larger-amplitude/HANDOFF.md)（9443B；Gitd7400c62844b1196c1f1bb09ebeacaef13d54984）逐字保全improper rim闭合、spindle影像不变量、固定collar小幅厚闭焊及pub182–83/本地恢复原证；所有证明、原notes与保护件原位。它们未付宏clock的整g返回，不重做或外推。
+
+
 
 
 
@@ -64,9 +64,9 @@ root于2026-12-01T07:02:25.817666+00:00在公共Actions临时partial sparse clon
 
 - Run158实际S=A e60877cbff16c65cc24cad2903319a8ec06de575；首launch子C ec0d1d3596bfd0b19df258d4d3bc382447ae624f，bootstrap46588007737/job142438549273 success并实际CLI派发design46588052099。十二原job均已运行，原D1/2/3→onefreeze→F1/2/3→全audit不变；未有达标结论。完整身份/原证见notes/2026-12-01-run158-original-twelve-branch-launch-and-run157-frozen-progress.md。
 
-- pub182实际46587429038在ordinary pull前因行政路径分类退出、无topic写入；仅补158目录后183实际46587801344 success，19全件核main e60877cb；R1252独立commit/push。全故障与恢复证据保完整log/control。
 
-- **R1252。** R1025真固定外collar可实际移植到R1243厚闭受体：先定物理半径/小正坡，再在真存在区间选非零设计；全相位同g、D<2.44、完整signed管reach≥.327，四固定Hölder标记排全E3且δE>0。宏核逐点静止，δmat≤2ε，未借比较位移；继续宏clock和整肩返回。
+
+
 
 <!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull ea82cea81e57e2bff8b44dbf1c2e25c55de9981f
 
@@ -75,3 +75,5 @@ root于2026-12-01T07:02:25.817666+00:00在公共Actions临时partial sparse clon
 - **R1254。** 固定256真oscillator+255完整正接段的实际旋转图：r从1/2到<7/8，Δz<2/5，净经线turn>0.3、|κ|<3.3；同一全图signed normal product覆盖τ∈[−.3,.3]及全部跨段点对。全边界/接段jets、固定物理输入已付；辅助whole-line整数谱隙与真实有限transfer严格分开，非倾斜内盘/宏δmat，继续非圆返回。
 
 <!--run157-original-report-read--> Run157实际原audit 46591744290已整取合格小原报告，逐字路径/身份见[原件receipt](notes/run157-original-reports-46591744290/original-retrieval-receipt.json)；未重算、未凭job绿灯判达标。
+
+- Run159完整独立输入已发布，尚待实际首启：六新文件加三逐字旧Python依赖，完整九件闭包；两帽/整回程自由，s=.090开始可调先于.100基形弯曲，保真平面标记接环。真实五点含反射下界比较同初像连续D上界；12原D→一次冻g→原F1–3及全audit预算不减。详[完整合同](computations/run159-free-cap-joint-frozen-metric.md)；执行身份后记，不把prepared当达标。

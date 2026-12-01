@@ -63,3 +63,7 @@ R1253已对Run158两exact核付全域支持>.61872，并把整闭面连续验证
 - **R1254 已付固定有限物理带。** 见[R1254](results/R1254-a-finite-physical-oscillator-band-with-a-real-turn-bounded-curvature-and-one-signed-normal-product.md)：256实际块/255真正接段、全normal product及真实经线turn；两端圆仍平行。下一未付量是实际非圆inlet/outlet返回、宏clock和接帽后的全闭共同g/厚度；不能把经线turn当δmat或whole-line块谱隙当有限全传递谱隙。
 
 - **Run157 原完整预算结果已明确失败。** [原完整audit与冻结/细化/mesh依据](notes/2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md)：12 D3零通过，seed11固定g F1/2/3公共A1误差虽减仍>1.12，dense帽max1.3194853790517107；全点对厚度样本未过。全部原件保留；不把腰带≤3.8409558955621037e-7或五张真实mesh当全题通过。继续158原计算与159独立free-cap/标记portal输入，补整体共同g、全管、宏见证及真实收敛。
+
+## Run159 — 整帽与全回程自由的独立完整输入
+
+Run157原帽大误差失败后改为整面自由空间场：小平面标记盘外两帽、两口及整回程的三坐标全部可调，s=.090起自由而.100才弯曲，未留下冻结过渡。固定g以75系数独立设计，只冻一次；真实五材料点O(3)下界与整F0连续D上界相比较。六新源参/请求加三原Python工具逐字闭包、十二D1–3/全部F1–3/全四区审计预算已完整固定。先按原输入实际执行，后绑定实际字做全域Gram、全法向管与精化floor证明；失败继续换输入，不把样本/行政成功当完成。当前无实际Run159结果，见[合同](computations/run159-free-cap-joint-frozen-metric.md)与[完整请求](computations/run159-free-cap-request.json)。

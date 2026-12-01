@@ -1,0 +1,506 @@
+{
+  "schema": "run159-complete-public-scientific-request-v1",
+  "run": 159,
+  "status": "PREPARED_ORIGINAL_FULL_BUDGET",
+  "repository": "Rogerhu12/math-research-public",
+  "topic": "topics/visible-flex-larger-amplitude",
+  "purpose": "Search one free, nonaxisymmetric static exterior and an independent smooth longitude-invariant metric. The closed C2 movie uses both a materially shifted exterior and one rotating marked flat portal, with physical Cartesian two-jets across the entire sphere. Evaluate the actual fitted quarter-material displacement and the same true initial body's continuous diameter upper; retain all actual failures.",
+  "authorization_scope": "Root has authorized ordinary publication and public Actions covering twelve complete D1-D3 designs, unique freeze, complete F1-F3 and complete audit. No local scientific probe or reduced input is authorized. This request records no execution.",
+  "identity_scope": "Five new scientific inputs plus three original Run158 pure/solver utility dependencies are immutable and listed below. This request is the ninth file in the complete scientific closure, with its own detached identity reported in the external delivery manifest.",
+  "original_input_files": [
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_geometry.py",
+      "bytes": 22521,
+      "sha256": "9ce528e1738f6da814262f2e0b5b85d7a170f24ea633b3d05f992d4a3276c322",
+      "git_blob": "ace1c299edf23f91bf1778dc433a67c1355357e0"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+      "bytes": 6403,
+      "sha256": "705c7d7ff56b4d0e189f3d14e93e3f47a3ca207e6c899dc11659160775e01086",
+      "git_blob": "3acf25e5abd1e1fe4c65f64272d9b45f345fe4f0"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py",
+      "bytes": 39305,
+      "sha256": "7ebc943837386daa941c2e8bf78c67e76db34278f777a0a97a08114c6d642a45",
+      "git_blob": "ab35908df58abd7511fdb83273b4ddaaf16dc7d2"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md",
+      "bytes": 16169,
+      "sha256": "c9aee4526f0e0fdf60753e872e9d0c0ad3264f40de94e65ad22fb9c1e30144fb",
+      "git_blob": "6bf4f5bba3cfd9bac178e02e5e19dbb07755bd2b"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
+      "bytes": 12674,
+      "sha256": "1654064da80aa2835473344a346f28d6c810249d9cea434e1775cbf36de6f71a",
+      "git_blob": "b535ffa523e2995b954ff35d2ead3429e7a7d196"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739",
+      "git_blob": "9d7d7bff8232d145894ab5a0aeab41b636b95a54"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7",
+      "git_blob": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a"
+    },
+    {
+      "name": "shared158_audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "bytes": 44142,
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db",
+      "git_blob": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74"
+    }
+  ],
+  "actual_execution_identity": {
+    "original_scientific_source_commit": null,
+    "administrative_control_commit": null,
+    "administrative_control_ref": null,
+    "original_root_run": null,
+    "original_actual_public_run_ids": [],
+    "status": "Not started by this preparation; the root-owned public administrative request records these actual values before or at real launch."
+  },
+  "execution": {
+    "location": "Public GitHub Actions only",
+    "local_or_Javascript_scientific_execution": false,
+    "reduced_budget_or_scientific_preflight": false,
+    "original_parameter_file": "computations/run159-free-cap-parameters.json",
+    "full_contract": "computations/run159-free-cap-joint-frozen-metric.md",
+    "scientific_working_directory": "repository checkout root (the original parameter-file command examples are relative to the topic directory)",
+    "scientific_source_directory": "scripts/run159_free_caps",
+    "commands": {
+      "design": "python -u topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py design --seed SEED --out OUTPUT/seed-NN",
+      "freeze": "python -u topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py freeze --design-root ALL_TWELVE_DESIGNS --out OUTPUT/frozen",
+      "refine": "python -u topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py refine --frozen ORIGINAL_FROZEN --out OUTPUT/refine",
+      "audit": "python -u topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py --frozen ORIGINAL_FROZEN --refinements COMPLETE_REFINEMENTS --out OUTPUT/audit"
+    },
+    "exact_design_seed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stage_order": [
+      "D1",
+      "D2",
+      "D3",
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "worker_outer_step_block": 32,
+    "rule": "The original count is never reduced for a deadline, failed physical gate, worker interruption or poor progress. Complete state can resume only with the same source/manifest/seed/stage/metric/coefficients and declared count."
+  },
+  "original_full_budgets": {
+    "design_seeds": 12,
+    "stages": [
+      {
+        "name": "D1",
+        "radial_degree": 12,
+        "angular_band_count": 12,
+        "actual_max_angular_mode": 24,
+        "time_degree": 3,
+        "outer_steps": 96,
+        "krylov_steps": 64,
+        "metric_free": true
+      },
+      {
+        "name": "D2",
+        "radial_degree": 24,
+        "angular_band_count": 24,
+        "actual_max_angular_mode": 48,
+        "time_degree": 4,
+        "outer_steps": 128,
+        "krylov_steps": 96,
+        "metric_free": true
+      },
+      {
+        "name": "D3",
+        "radial_degree": 40,
+        "angular_band_count": 40,
+        "actual_max_angular_mode": 80,
+        "time_degree": 5,
+        "outer_steps": 160,
+        "krylov_steps": 128,
+        "metric_free": true
+      },
+      {
+        "name": "F1",
+        "radial_degree": 56,
+        "angular_band_count": 56,
+        "actual_max_angular_mode": 112,
+        "time_degree": 6,
+        "outer_steps": 160,
+        "krylov_steps": 160,
+        "metric_free": false
+      },
+      {
+        "name": "F2",
+        "radial_degree": 72,
+        "angular_band_count": 72,
+        "actual_max_angular_mode": 144,
+        "time_degree": 7,
+        "outer_steps": 192,
+        "krylov_steps": 192,
+        "metric_free": false
+      },
+      {
+        "name": "F3",
+        "radial_degree": 88,
+        "angular_band_count": 88,
+        "actual_max_angular_mode": 176,
+        "time_degree": 8,
+        "outer_steps": 224,
+        "krylov_steps": 224,
+        "metric_free": false
+      }
+    ],
+    "line_search_trials": 10,
+    "all_solver_points": {
+      "solve_radial_count_per_zone": "2*nr+5",
+      "solve_full_circle_count": "4*nm+8",
+      "solve_time_count": "2*nt+5",
+      "holdout_radial_factor": 2,
+      "holdout_angular_factor": 2,
+      "holdout_angular_step_offset": 0.314159,
+      "holdout_time_count": "2*nt+9",
+      "radial_nodes": "Four full Chebyshev-midpoint zones",
+      "time_nodes": "Chebyshev-Lobatto endpoints retained, identical static-shift repetitions carry exact multiplicity",
+      "residual_radial_block": 24
+    },
+    "complete_audit": {
+      "common_grid": {
+        "name": "A1",
+        "stages": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "each_core_meridian_nodes": 96,
+        "each_shoulder_meridian_nodes": 96,
+        "full_circle_nodes": 384,
+        "time_nodes": 33,
+        "metric_and_integral_quadrature_nodes": 40
+      },
+      "dense_grid": {
+        "name": "A2",
+        "stages": [
+          "F3"
+        ],
+        "each_core_meridian_nodes": 160,
+        "each_shoulder_meridian_nodes": 160,
+        "full_circle_nodes": 640,
+        "time_nodes": 65,
+        "metric_and_integral_quadrature_nodes": 64
+      },
+      "normal_pairs": {
+        "time_nodes": 17,
+        "core_meridian_nodes": 33,
+        "shoulder_meridian_nodes": 17,
+        "full_circle_nodes": 192,
+        "row_block": 128,
+        "extra": "All support, seam and mark radii/angles joined; actual n*(n-1) distinct off-diagonal ordered vertex pairs per time, no symmetry proxy."
+      },
+      "material_frames": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "per_mesh_file_limit_bytes": 5000000,
+      "whole_D0": {
+        "radial_cells_per_zone": [
+          48,
+          48,
+          24,
+          20,
+          12,
+          4,
+          12
+        ],
+        "angular_cells": 192,
+        "interval_precision_decimal": 40,
+        "elliptic_integrand_mesh_denominator": 16384,
+        "fall_back": "Exact rational Bezier/triangle envelope and conservative zero material lower on interval calculation failure; report explicit failure independently of physical meshes."
+      },
+      "material_witness": {
+        "pole_weights": "i/20, i=0..18",
+        "remaining_weights": "(1-w)/4",
+        "parities": [
+          -1,
+          1
+        ],
+        "fit": "detached attaining rotation in differentiable residual",
+        "final": "Outward interval data; singular intervals certified by orthogonality residuals and decomposition residual. Conservative min of two parity maxima divided by enclosing D0."
+      },
+      "coverage": "Full independently measured four zones, marks, poles and seams; fresh actual per-time integral values, curvatures, determinant and endpoint cusp jets, true all-pair normal chords, all five complete material frames and immutable recovered time series.",
+      "continuous_gram_certificate": false,
+      "global_reach_lower_bound": null,
+      "topic_complete": false
+    },
+    "freeze": {
+      "required_original_designs": 12,
+      "required_stages": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "score": "Maximum relative Gram spectral error plus 100 times greatest positive independent holdout curvature, area, world radius, normal pressure or true five-point displacement (.201*max(2.60,D0control)) violation. Lowest seed breaks tie.",
+      "tie_break": "lower seed",
+      "times_per_input": 1,
+      "atomic_order": "Write and verify selected complete frozen_input.npz, then write frozen_metric.json as last completion marker",
+      "resume": "Existing entire ranking, source, manifest, stage counts, seed, actual state bytes and metric descriptor must agree; partial freeze completes the identical choice.",
+      "failed_design": "Explicit failed best-attempt status; all original F1-F3 and full audit still run."
+    },
+    "selection_score": "Maximum relative Gram spectral error plus 100 times greatest positive independent holdout curvature, area, world radius, normal pressure or true five-point displacement (.201*max(2.60,D0control)) violation. Lowest seed breaks tie."
+  },
+  "immutable_mathematical_input": {
+    "representation": {
+      "domain": "One oriented C2 sphere, u in [0,pi], q mod 2pi with each end circle collapsed to its one Cartesian pole. Independent zones 0..R, R..pi/2, pi/2..pi-R, pi-R..pi.",
+      "a0": [
+        27,
+        40
+      ],
+      "R": [
+        23,
+        20
+      ],
+      "world_center": "single fitted c shared by all pieces",
+      "hermite_width": "pi-2R",
+      "north_seed": "Run158 actual core_jets(s=u,q,t=0), translated by -c ex; full unconstrained Cartesian additions including all rim two-jets.",
+      "south_seed": "At s=pi-u use A_WORLD core_jets(s,q-pi/2,t=0)+c ex outside s>=.60; blend true plane ((a+c),s cos(q),-s sin(q)) by C3 septic on .10..60.",
+      "free_world_basis": "For each of three Cartesian coordinates, independent cosine and sine coefficients over j=0..nr, m=0..2nm (no zero sine), multiplied by T_j(cos u), (sin(u)/sqrt(sin(u)^2+.12^2))^m, and true cutoff S7((pi-u-.090)/.210). No position box or ridge toward the initial spindle.",
+      "markers": {
+        "width": 0.009,
+        "sites": [
+          [
+            0.025,
+            0,
+            0.000004,
+            0.2
+          ],
+          [
+            0,
+            0.025,
+            0.000004,
+            0.4
+          ],
+          [
+            -0.025,
+            -0.012,
+            0.000004,
+            0.6
+          ],
+          [
+            0,
+            -0.04,
+            -0.000004,
+            0.8
+          ]
+        ],
+        "formula": "Signed height h(1+v^(1+alpha/2))(1-v)_+^4 in the world ex direction, v=squared planar distance divided by width^2. Frozen in labelled portal coordinates and carried by its rigid motion.",
+        "extra_nodes": "Each center and four half-radius axial points."
+      },
+      "target": {
+        "formula": "e^2 du^2 + f^2(dq+omega du)^2+db^2 on marked flat portal; b vanishes elsewhere",
+        "parameters": "3 independent 25-term Chebyshev polynomials in cos(u), same smooth spatial mask as free field: E,A,B",
+        "meridian": "e=exp(E)",
+        "radius": "f=f0 exp(E+(1-cos u)A), f0=sin u + (1-S7)((pi-u)-sin u) with south blend .10 to .60",
+        "connection": "omega=sin(u)*B",
+        "frozen": "One complete descriptor with all 75 hexadecimal coefficients. Independent phase0 actual pulled back metric is not silently substituted."
+      },
+      "movie": "Single static fitted exterior evaluated at q+tau(t), tau=(pi/2) material_clock_fraction, rising on [0,.25] then exactly constant. Marked disk is rigidly rotated by the same angle about ex under (y,z)=(s cos(q),-s sin(q)).",
+      "domain_release": "Both former spindle disks and both entire former shoulder/rim traces are free in all three world directions outside the one fixed planar portal; two distinct actual shoulders are evaluated.",
+      "rigid_portal_radius": 0.09,
+      "planar_base_end": 0.1,
+      "free_begin": 0.09,
+      "free_end": 0.3,
+      "open_collar": "Fitted field Cartesian perturbations and fitted metric vanish up to s=.090. Every mark lies below .050; any circle .050<s<.090 is a genuine common plane portal. The base is still planar until .100, where freely fitted corrections are already available."
+    },
+    "physical_limits": {
+      "world_radius_training": 1.3,
+      "min_normalized_area": 0.7,
+      "maximum_actual_operator_curvature": 3.8,
+      "macro_target_ratio": 0.2,
+      "design_macro_guard_ratio": 0.201,
+      "independent_design_D0_goal": 2.6,
+      "normal_target": ".1 times same fitted phase0 diameter, measured independently against all full ordered chords and all actual signed normals; final compares with same candidate's continuous D0 upper",
+      "material": "At actual 5 north labels compute min_O3det max_19weights optimal branch RMS after free translations. Fit the two positive parts (.201*D0control - lower) and (.201*2.60 - lower); retain measured final bound."
+    },
+    "world_basis": "For each of three Cartesian coordinates, independent cosine and sine coefficients over j=0..nr, m=0..2nm (no zero sine), multiplied by T_j(cos u), (sin(u)/sqrt(sin(u)^2+.12^2))^m, and true cutoff S7((pi-u-.090)/.210). No position box or ridge toward the initial spindle.",
+    "refinement": "Prolong the full Cartesian coefficients only, retain every byte of selected target including phase zero. No new phasewise fit, refreeze, aperture cap, position envelope, or substitution of old spindle holdings.",
+    "material_clock": "Single static fitted exterior evaluated at q+tau(t), tau=(pi/2) material_clock_fraction, rising on [0,.25] then exactly constant. Marked disk is rigidly rotated by the same angle about ex under (y,z)=(s cos(q),-s sin(q)).",
+    "pole_jets": "Cartesian radial rays (0,pi/2,pi/4), analytically regular polar basis, separate complete north/south two-jets and curvature."
+  },
+  "producer_interface": {
+    "task_types": [
+      "design(seed)",
+      "freeze",
+      "refine",
+      "audit"
+    ],
+    "directory_names": [
+      "Four task types design(seed), freeze, refine, audit.",
+      "Design directory seed-NN with D1,D2,D3 child directories and original checkpoint.npz, best.npz and complete.npz state names.",
+      "design_complete.json is emitted only after all three original design stages.",
+      "frozen_metric.json plus frozen_input.npz identify the unique selected actual D3 parent.",
+      "F1,F2,F3 complete states and refinement_complete.json preserve the same frozen input.",
+      "worker_status.json indicates necessary continuation; partial completion never becomes a completed stage.",
+      "audit.json plus per-time immutable series directories, full raw meshes and artifact_identity.json retain actual complete work.",
+      "failure.json or audit_failure.json reports real failure without claiming scientific completion or discarding completed state."
+    ],
+    "changed_from_run158": [
+      "Independent three-dimensional free caps, two full free shoulder regions, one actual planar marked portal. No old state or source parameters.",
+      "Run159 source binding hashes all six Python sources plus all three Run159 mathematical/parameter/request files. Old helper dependencies are pinned by the same whole commit-independent Git object/size/SHA triple.",
+      "R1217 labelled rigid marker disk is compatible with longitude shift only under the stated common metric and embedding hypotheses. Fit records do not claim those hypotheses.",
+      "All five fitted landmark positions contribute to training, ranking and late continuous witness, allowing improper and proper congruences.",
+      "The audit's original four zones are each evaluated physically; signed normal mesh includes all old angular/radial stations plus all seam/mark stations."
+    ],
+    "quality_fields": [
+      "core_gram_max",
+      "shoulder_gram_max",
+      "max_gram",
+      "max_world_radius",
+      "min_normalized_area",
+      "max_operator_curvature",
+      "minimum_actual_area_squared",
+      "control_diameter",
+      "material_lower",
+      "min_control_pair_margin",
+      "metric_hash"
+    ],
+    "required_environment": [
+      "RUN159_SOURCE_COMMIT",
+      "RUN159_ROOT_RUN"
+    ],
+    "audit_outputs": [
+      "F1-A1.json",
+      "F2-A1.json",
+      "F3-A1.json",
+      "F3-A2.json",
+      "normal_pairs.json",
+      "material_witness.json",
+      "mesh_manifest.json",
+      "audit.json",
+      "artifact_identity.json"
+    ],
+    "identity_files": "source_identity binds nine actual original source/documents in the topic; resumed coefficient words and reported original frozen parent must match these bytes.",
+    "raw_artifacts": "Every original iteration, completed or partial state, environment, full audit time, mesh and actual history is retained in the full identified artifact. Topic notes may use immutable actual artifact pointers and compact current state.",
+    "administrative_obligations": "Verify complete parent artifacts and their real download digests, retain all twelve D3 parents before the unique freeze, use complete source/parameter pinning, and ordinary git publication. No administrative success substitutes for a scientific result."
+  },
+  "repository_rules": {
+    "root_readme_last_notified_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme_blob": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "responsibility": "Root owns actual partial clones, hourly successful pulls, immediate dual-README checks after every pull including non-fast-forward recovery, HANDOFF read identities and ordinary rebase/push publication.",
+    "rule17": "Environment, terminal, reset, timeout, memory, disk, transport, rate-limit or write failure requires continued work through available paths and retry; it does not constitute topic completion."
+  },
+  "scientific_status": {
+    "actual_scientific_runs": [],
+    "executed": false,
+    "local_scientific_execution": false,
+    "numerical_success": false,
+    "continuous_certificate": false,
+    "fixed_metric_movie_proved": false,
+    "full_reach_lower_bound": null,
+    "topic_complete": false,
+    "prepared_result": "Original complete Run159 scientific packet. No observed fit or geometric success."
+  },
+  "complete_sources": [
+    {
+      "name": "geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_geometry.py",
+      "bytes": 22521,
+      "sha256": "9ce528e1738f6da814262f2e0b5b85d7a170f24ea633b3d05f992d4a3276c322",
+      "git_blob_sha": "ace1c299edf23f91bf1778dc433a67c1355357e0"
+    },
+    {
+      "name": "solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+      "bytes": 6403,
+      "sha256": "705c7d7ff56b4d0e189f3d14e93e3f47a3ca207e6c899dc11659160775e01086",
+      "git_blob_sha": "3acf25e5abd1e1fe4c65f64272d9b45f345fe4f0"
+    },
+    {
+      "name": "audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py",
+      "bytes": 39305,
+      "sha256": "7ebc943837386daa941c2e8bf78c67e76db34278f777a0a97a08114c6d642a45",
+      "git_blob_sha": "ab35908df58abd7511fdb83273b4ddaaf16dc7d2"
+    },
+    {
+      "name": "contract",
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md",
+      "bytes": 16169,
+      "sha256": "c9aee4526f0e0fdf60753e872e9d0c0ad3264f40de94e65ad22fb9c1e30144fb",
+      "git_blob_sha": "6bf4f5bba3cfd9bac178e02e5e19dbb07755bd2b"
+    },
+    {
+      "name": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json",
+      "bytes": 12674,
+      "sha256": "1654064da80aa2835473344a346f28d6c810249d9cea434e1775cbf36de6f71a",
+      "git_blob_sha": "b535ffa523e2995b954ff35d2ead3429e7a7d196"
+    },
+    {
+      "name": "shared158_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+      "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54",
+      "bytes": 23003,
+      "sha256": "ef57246d599a3d268fd21537b04c68ec1968d57bdcc209e5f061e5cbf03f2739"
+    },
+    {
+      "name": "shared158_solver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+      "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a",
+      "bytes": 23548,
+      "sha256": "185bd23d96919fcb20179b54f0b7d660c6f34f1663169a7ecddafab7a1c0a3e7"
+    },
+    {
+      "name": "shared158_audit",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py",
+      "git_blob_sha": "88613a4b24d9eb508d7486fa4ecc5be0bb129f74",
+      "bytes": 44142,
+      "sha256": "3c57e844e9cf513e5a2408e48c2b23121328cf89c630edb0f9a305967243c1db"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 float64",
+    "maximum_torch_blas_threads": 4,
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "mpmath==1.3.0",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+  },
+  "solver": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+  "audit": "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_audit.py"
+}

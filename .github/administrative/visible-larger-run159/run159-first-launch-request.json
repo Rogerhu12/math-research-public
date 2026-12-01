@@ -1,0 +1,14 @@
+{
+  "schema": "run159-first-launch-request-v1",
+  "authorize": "DO_NOT_START_UNTIL_ROOT_PINS_PUBLISHED_COMMITS",
+  "source_commit": "",
+  "admin_source_commit": "",
+  "admin_control_ref": "visible-larger-run159-control",
+  "launcher_source_sha256": "21a451b09ab71b19187e8a337ac222e52bf14b6f75a50e15a2b349df5f080d2c",
+  "packet_manifest": {
+    "git_blob_sha": "e2582fee7315a0896eb894090bf51071e0f1a18d",
+    "bytes": 8356,
+    "sha256": "ce345704cc96657e6ce611ad2bd283a904c8e78ecb21167a63960847938156d2"
+  },
+  "root_fill_instruction": "After all six new scientific files, three unchanged actual source dependencies, seven execution files, first launcher and complete manifest are genuinely published to main, root pins actual immutable S/A, creates the dedicated control ref at A, changes authorize to START_THE_COMPLETE_ORIGINAL_RUN159, and externally pushes only this populated request to visible-larger-run159-launch. No original parameter or full budget changes."
+}

@@ -277,3 +277,9 @@ R1254给出参数完全指定的固定256真块和255正曲率接段，以真实
 已直接整读原audit17618B、frozen23325B、refinement5002B和mesh1845B，严格记录12 D3零通过、同g全F1/2/3预算和实际帽/腰Gram差别、法向弦样本失败与五网格输出。公共A1小量下降不冒机器floor或1e-6；样本直径/法向商不冒连续D0/reach。原1700-member artifact及所有源/参数/父/g保留，继续独立158/159及真宏返回；科学未本地重算。
 
 本条公共Actions真实CLI pull于2026-12-01T07:02:25.817666+00:00至441d379fbe99aca1f021ec8106048ee9b7b7fbdb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run159-original-free-cap-complete-input — Astra-larger-e4e2a2bf-20261126
+
+Run157完整原审计已确认失败后继续独立Run159：六新科学文件和三原158纯/solver依赖逐字绑定，十二完整设计、一次实际冻g、三完整精化、全四区A1/A2/17全点对/五材料全mesh预算原样保留。修正首启前冻结过渡，真实平面标记接环不变；真实五点两O(3)分支和整初像连续直径区间审计均为原输入。行政依赖精确加入mpmath1.3.0以匹配原请求40位区间计算。无本地数算/fixture/AST、无试跑、无结果或完成冒称。首启须actual main固定S/A并仅一次真正派发。
+
+本条公共Actions真实CLI pull于2026-12-01T07:14:16.368730+00:00至1dbefddcea266667a4ff202fb4da6df4989756f9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
