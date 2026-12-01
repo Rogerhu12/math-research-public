@@ -140,6 +140,15 @@ class Gram:
             dm=[B.H.plus(a,b) for a,b in zip(baseline,correction)]
             errs,e,g=M.sheet(phys,cn,sn,dm,None,der)
             src.append(errs)
+        self.initial_residual=src[0]
+        if j in (6,7) and der and getattr(self,'self_rank',False):
+            # Each Legendre factor is bounded by one. For each angular node,
+            # bound the Euclidean operator norm on unit plane directions
+            # by the Frobenius norm in the native orthonormal radial/azimuth frame.
+            layer_sizes=[]
+            for jet in layers:
+                layer_sizes.append((S.norm2(jet[1])/e+S.norm2(jet[2])/g).sqrt())
+            self.disk_delta_grid=float(np.max(sum(layer_sizes,I(0)).h))
         values=[]
         for k in range(3):
             at0=src[0][k]
@@ -156,7 +165,9 @@ class Gram:
     def batch(self,j,sub):
         mid=[((l+h)/2,(l+h)/2) for l,h in sub]
         center,e0,g0=self.intervals(j,mid,False)
+        initial_center=self.initial_residual
         d,e,g=self.intervals(j,sub,True)
+        initial_d=self.initial_residual
         width=S.rows([rat((h-l)/2) for l,h in sub])
         delta=I(-width.h,width.h)
         nodes=[c+delta*dv for c,dv in zip(center,d)]
@@ -172,6 +183,33 @@ class Gram:
         if j not in (6,7):
             lows=max(0.,M.raylow(center[0][2:-2]/e0,center[1][2:-2]/(e0*g0).sqrt(),center[2][2:-2]/g0)
                      -float(self.endpoint_error))
+        if getattr(self,'self_rank',False):
+            # The reference's angular derivatives annihilate B itself, so
+            # only its centered residual contributes to the time remainder.
+            init=[c+delta*dv for c,dv in zip(initial_center,initial_d)]
+            residual=spec(init[0]/e,init[1]/(e*g).sqrt(),init[2]/g)
+            eta=I(np.max(residual.h,axis=1))/rat(self.norm)
+            remainder=eta*rat((self.time_remainder+2*self.endpoint_error)*Q(4,5))
+            out=(I(physical)+remainder)/rat(self.norm)
+            lower=I(1)-eta
+            if np.any(lower.l<=0):
+                raise ArithmeticError('initial local metric rank requires a finer radial mesh')
+            if j in (6,7):
+                # Fitted exterior vanishes here.  At a given material point
+                # the native mark is the initial patch plus tau*w*dz*e_z.
+                mark=rat(Q(696,10**6));dz=rat(Q(33,32000000)*Q(15,8)/Q(68,10000))
+                # For all phi/time and unit tangents, apply angular norming
+                # to a fixed dual vector of the true derivative tensor.
+                mu=I(self.disk_delta_grid)/rat(self.norm)
+                out=out+4*mark*mu+2*(mu+mark)*dz+dz.square()
+                s=lower.sqrt()-mark
+                if np.any(s.l<=0):raise ArithmeticError('marked initial rank not separated')
+                lower=s.square()
+            result=out/lower
+            # An unmarked midpoint witness belongs to a row in this batch.
+            top=1+float(np.max(eta.h))
+            point=max(Q(0),Q(lows)-2*self.endpoint_error)/Q(float(np.nextafter(top,np.inf)))
+            return result.h,float(np.nextafter(float(point),-np.inf)) if point else 0.
         out=(I(physical)+rat(self.time_remainder+2*self.endpoint_error))/rat(self.norm)
         if j in (6,7):
             # Marked native minus the plane is a Cartesian displacement with
@@ -213,13 +251,14 @@ def direct_check(model,field):
                 numerical_observations_inside=overlap,measured_field=CHILD)
 
 
-def prove(factory,exterior,reference,candidate,rad,nt,angles,arc,levels,goal,fixture=False):
+def prove(factory,exterior,reference,candidate,rad,nt,angles,arc,levels,goal,fixture=False,self_rank=False):
     if rad<16 or levels<1 or Q(goal)<=0:raise ValueError('invalid radial cover or goal')
     field=D.load_field(factory,exterior,reference,candidate)
     if (D.rank.file_sha(candidate)!=ARCH or field.original.definition['full_c_sha256']!=CHILD or
         field.original.metric_id!=OWN or field.physical!='56068180b6287e7441fd8de105dd050d167ec7a41bfb9a2abecaff470f28428e'):
         raise ValueError('the recorded global comparison bounds belong to actual 6c751')
     obj=Gram(exterior,arc,field,angles,nt)
+    obj.self_rank=self_rank
     if fixture:
         return direct_check(obj,field)
     cuts=sorted({Q(k,rad) for k in range(rad+1)}|{S.d,Q(1,10),Q(21,100),Q(1,4),
@@ -236,7 +275,7 @@ def prove(factory,exterior,reference,candidate,rad,nt,angles,arc,levels,goal,fix
                 for k in range(0,len(grp),6):
                     sub=grp[k:k+6]
                     upper,lo=obj.batch(j,sub)
-                    lower=max(lower,(Q(lo)-2*obj.endpoint_error)/Q('1.2272717964759067'))
+                    lower=max(lower,Q(lo) if self_rank else (Q(lo)-2*obj.endpoint_error)/Q('1.2272717964759067'))
                     for (l,h),y in zip(sub,upper):
                         current=Q(float(y));full_upper=max(full_upper,current)
                         if worst is None or float(y)>worst[0]:worst=[float(y),j,str(l),str(h)]
@@ -254,7 +293,7 @@ def prove(factory,exterior,reference,candidate,rad,nt,angles,arc,levels,goal,fix
         if not pending:break
     return dict(all_charts=True,all_phases=True,satisfies_goal=not pending,
         whole_operator_upper=history[-1]['whole_operator_upper'],point_lower=history[-1]['actual_point_lower'],
-        initial_rank_lower=str(RANK),pieces=8,time_cells=nt,angles=angles,
+        initial_rank_lower=str(RANK),rank_comparison='direct-per-row' if self_rank else 'uniform-R453',pieces=8,time_cells=nt,angles=angles,
         interpolation_remainder_old_units=D.rank.decimal(obj.time_remainder,True),angular_factor=str(obj.norm),
         field=CHILD,archive=ARCH,fixed_metric=OWN,physical=field.physical,
         canonical_parent=field.space.parent.physical,history=history,source=D.rank.file_sha(__file__))
@@ -267,5 +306,6 @@ if __name__=='__main__':
         p.add_argument('--'+k,type=int,default=v)
     p.add_argument('--goal',default='.008')
     p.add_argument('--fixture',action='store_true')
+    p.add_argument('--self-rank',action='store_true')
     result=prove(**vars(p.parse_args()))
     print(json.dumps(result,allow_nan=False),flush=True)
