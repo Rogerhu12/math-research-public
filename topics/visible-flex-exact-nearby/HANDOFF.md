@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 11:59:16 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:03:26 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至2524b5c596919adcac580e81edce6343199fc856；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至1907fdd78e031334a86a5c08280ebd69d04f8f47；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
@@ -53,3 +53,5 @@ R176/R198完整半球/镜像aux，aux incoming非prescribed；R180先匹配两ba
 CI pilot run46635743898/1（event d83bb60510930daa342bc6ab0fb680e3eb26b9cb）首[32,40) job142601635850成功且根全收8格source/chain/terminal，两raw组<1.853341e−9/6.123756e−10。其余[256,288)、[1536,1568)、[3008,3040)仍运行；本地仅3040..3045六完整格，后续空/被杀不消费。新full-grid run46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）已运行48独立job、每job≤64格、顺序四组32列，精确覆盖余2931格×128=375168列格；排除原0..31及上述所有pilot/local142格，含3046..3072。全16并发；源/规则锁不改pilot，每25分钟实际pull比对。源码输出只日志，完整terminal收回才记科学结论。
 
 11:53UTC环境重连，仓库与workspace文件保留、旧终端会话及/tmp失效，立即重建CLI并继续纸证/CI。旧可重算9份summary按原hash退回历史，详notes/2026-12-01-nine-generated-summaries-history.md；不删证明/过程/失败，当前运行锁源不动。
+
+Positive prefix新四pilot覆盖2368列格：(32,40,0,32)、(256,288,96,128)、(1536,1568,0,32)、(4384,4416,0,2)。与本地已收(63,64,125,128)三列格不交，全在R235真cut之前，余213948列格。首1374B完整row/1506B receipt已根重哈；四pilot仅完整terminal才消费。当前negative/full-grid锁文件不改。

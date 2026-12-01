@@ -223,3 +223,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:57:44 UTC，Astra-exact-fa7bea82-20261201：按根10/15普通删除9份可重算旧summary共432817B，原process/参数/源及完整SHA/Git blob/不可变25b53b00c6abf3be6fb7e5a89312eed4088a3cef路径逐一保在history note；不重科学、不动当前锁源。环境重连使/tmp和旧PTY失效，workspace仍在，CLI立即恢复并继续推导/读取远程CI。H展开旧段用同提交不可变链接保留。两README核25b53b00c6abf3be6fb7e5a89312eed4088a3cef无变。
 
 - 2026-12-01 11:59:16 UTC，Astra-exact-fa7bea82-20261201：R240全审P18–25、RG、S14完整六核slack、O23/23a实比较、HL8–37及SHL4–11。μ0=1/(4ω)<1，固定旧D0/CL和真实CS差各阶段收费；新seed Γ₂固定Nash，mean/height gluing由唯一性核。8项有理指数/域/收缩门通过（S>23m时wide端点严格；检查代码先误用下界等号，已修为实际严格S，不改数学门）。两README核2524b5c596919adcac580e81edce6343199fc856无变。
+
+- 2026-12-01 12:03:26 UTC，Astra-exact-fa7bea82-20261201：新positive prefix四pilot源、wrapper、workflow全文主核；CUTS与R235原128列完整receipt逐项相等，2368列格与已收3列格和taper不交。保完整385原态/384输出、七阶连续多项式、五source band、独立mean和全部实际anchor；本地首完整source/receipt SHA核。shared .github/workflows入口用于新科学目标，旧成功science不重跑，仍每25分钟真pull锁规则。首次路径移动因sparse重整后目标父目录不存在而未生效，已建父目录修复；未触发失败科学。两README核1907fdd78e031334a86a5c08280ebd69d04f8f47无变。
