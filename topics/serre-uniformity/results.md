@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Abel旗的真实物理极箭头及饱和I/pI**：[R1635](results/R1635-original-Abel-flag-physical-poles-and-saturated-period-ideal.md)原T由完整SS极R_s=−C_sT(s)唯一插回，CM旗为ω_h(R)=−Σ C_s⁻¹∂^h𝒟L_s(1)R_s。核最高阶h+2、首A₁(−1)^h(h+1)!(3h+4)；canonical Gram保s^p下标及全部相位。真M°=ιΦ(M^sat)饱和，极像E_M给原I/pI≅E_M*，末门恰ω_(n−1)|E_M不在低行span。完整period首层亦有同源核、首3^(−k)；单行核或ambient独立不代E_M，全部高p/inactive方向保留。
+
 - **原p倍指标伴随点在同根域给本位严格非零类**：[R1634](results/R1634-original-p-multiple-companion-and-strict-Selmer-class-over-the-same-radical.md)仅需原s≥2，同Möbius族中有n=kp≪_d p^(3/2)√logp使β_n非零且本位零；同L=Q(Z^(1/p))上为真p-strict Sel_p。双向高度给除点误差O(1)，一维能量锁最小高度、各向异性矩形迫零除点共线，130连续点的129对超出原(2,2)对应8×16交点界。任意扭的2/3/d/N局部条件全付，允许碰撞；同原挠根域的至多二次扩域给p全裂自然类群商。仍携V_n真扭，未构造原有理同V指定非零值。
 
 - **同原分母根域、指定自然类群商与单位互反行**：[R1631](results/R1631-original-denominator-radical-field-Selmer-and-natural-unit-reciprocity.md)同一个L=Q(Z^(1/p))消去η全部split奇异位，给非零普通Sel_p；s≥5在T=Q(V,Z^(1/p))给原V类群商、p位全裂，s3/4则p惯性满V。原WC类在L非零即指定Sha[p]，否则rank_J−rank_k=(p−1)(rank_L−rank_Q)≥p−1。去一B素的局部有限范数虽满，全球Selmer核限制在全部B却零。原D的p-unit互反保−3ma残值及本位项，自然V分量恰一份；未有指定单位非零，也未回填原有理对偶行。
