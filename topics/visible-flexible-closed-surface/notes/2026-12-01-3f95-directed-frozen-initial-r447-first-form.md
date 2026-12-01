@@ -67,3 +67,22 @@ $$
 For a native tangent field identical at both phases, its native Gram term cancels exactly and the cross term uses its product with the difference of the two corrections. On spatial boxes the two material derivatives of the three metric entries are obtained from all six spatial jets. Their centered mean-value enclosure is intersected with the direct enclosure. Throughout a time slab the proof accepts a positive rational $\eta$ only after certifying both matrices $\eta g_*+\Delta$ and $\eta g_*-\Delta$ positive definite by their diagonal entries and determinant.
 
 On the unmarked lower plane the new correction is completely free. For $1/16\le x\le1/10$ in chart 4, $\pi/2-1/100\le u\le\pi/2+1/100$, the native tangents are $(3/25)e_r$ and $r e_\theta$. Both endpoints of each spatial and time cell are included. The 32 cells over the entire time interval give a fixed-target error bounded by $35852725/10^{12}$. At each of the four marked centers the native physical frame aligns its material tangents with the original radial and angular directions, and the subsequent native vertical translation has zero tangent derivative. The separate upper bounds there are $38664290,34110103,38663218,33755205$ divided by $10^{12}$, in the order $(j,k)=(1,0),(1,1),(1,2),(4,0)$. Each center uses eight closed time intervals and first spatial derivatives only. The earlier global bound covers the remainder of the closed surface.
+
+## Angular oscillation and a nonzero global lower bound
+
+Run [46602855530](https://github.com/Rogerhu12/math-research-public/actions/runs/46602855530), job 142488177834, workflow `f3631510136e238b7a15feff32aedbe05116d467`, evaluated the actual $8ac9$ native input and the same complete $0585$ correction against the same immutable initial metric. The consumer `scripts/3f95_r262_frozen_native_angular_oscillation.py` at `ab9d86370ff7873c15041e5fb2af669d30d3e398` takes the earlier whole-phase arguments and `--directions 32`.
+
+At fixed unmarked exterior radius, write $A(u)$ for the native strain in the diagonal old metric units. Its entries are degree-26 or lower trigonometric polynomials. For a fixed unit covector $p$, let $f(u)=p^TA(u)p$. Subtract half the sum of its maximum and minimum. The sup norm of this centered polynomial is half its range. Taylor's theorem at each extremum and trigonometric Bernstein give
+$$
+ \max f-\min f\le
+ \frac{\max_{\rm nodes}f-\min_{\rm nodes}f}{1-(26\pi/192)^2/2}.
+$$
+The net of 32 projective Rayleigh directions costs the further factor $1-(\pi/32)^2/2$ in the denominator, using the second derivative of a degree-two Rayleigh quotient at its maximizing direction. The interval range at the angular nodes includes the entire meridian cell through the directed radial mean-value bound. Taking every pair of angles includes the physically prescribed shift $u-h$ for the whole time interval. An independent true pair at $h=\pi/6$ uses exactly 16 of the 192 angle-grid increments, outside all marked regions. This produces a lower bound on a genuinely prescribed material comparison. The unmarked inner walls do not move, and R447 already covers the moving disks.
+
+All native phases therefore have pairwise old-normalized error at most $0.0073117538884507$, and a true native pair attains at least $0.0044165430539725$. The term from the actual added correction at the two phases is bounded by $2\sqrt{1+e}(B+B_0)+B^2+B_0^2\le0.0002971695771764$. Adding or subtracting this quantity and converting with the already certified initial comparison yields
+$$
+ 0.0040960751683337 \ \le\
+ \sup_{h,p}\left\|g_*^{-1/2}(I_h-g_*)g_*^{-1/2}\right\|_2
+ \ \le\ 0.0076524439894641 .
+$$
+The upper bound encloses the complete six-chart family. The lower bound pertains to its actual nonzero field under the same fixed target.
