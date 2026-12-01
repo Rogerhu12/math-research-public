@@ -1,0 +1,44 @@
+{
+  "number": 4207,
+  "message": "isp: record pre-arithmetic stdin failure, repair fixed-parameter launcher and continue unchanged 4206 input within cumulative budget (4207)",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4206空stdin在line30退出：run46590987401/0.064064946s/1/stdout0，无数学返回。4207只补固定JSON传输，同源/参数/九序/S12；第二进程119.935935054s计入总120s/1GiB。[回执与修复](notes/2026-12-01-unit311-chi-zero-4206-input-transport-failure-and-fixed-budget-continuation-8542.json)。终端失效，API小文本+Actions续。私库06:39:34真pull/reada656479e12b56c48b32f29832a8510a41934c035/规则不变/QUEUE准。旧成功不播、旧数学冻尾不动。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4207仅修4206 χ0九原S12的空stdin传输故障，未有数学返回/χ单位；W12完整12次输入仍保。4205整m0/X0真P5/N5六dual闭，ν仅全m0付，旧X0单位不迁；续全m0八源纯基三二次。4204 strictsum2两真高头图续全P/H；4201整JΦ闭/四列左逆保。4195 Fm闭及a/A/q/J/F−m仅p0付；一般p0真N4位置另续。旧成功/失败范围全保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4206 p0/q开χraw0全九原S12唯一FIRST已登记，尚无数学回执。**",
+      "**4207准确记录4206空stdin入口失败，并仅修固定参数传递；χraw0仍未闭。** [已证输入/原返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-polarization-zero-nine-original-univariate-S12-first-input.md)保4202全厚度参数化、W12度12、全部九原行、固定S_old^12及八父行回填。4206实际run46590987401/job142448474855于06:30:52.864744启动，0.064064946s/exit1/RSS23008KiB/stdout0；source line30 json.load(sys.stdin)为空，尚未构造任何原行或返核，不能付χ或称排空。[完整回执/修复约束](notes/2026-12-01-unit311-chi-zero-4206-input-transport-failure-and-fixed-budget-continuation-8542.json)公开两进程账：按根2/12只修启动器input=已验固定JSON，完全同源faae4cdf/同输入82f616df/同九序同S12，扣首耗后第二进程限119.935935054s、1GiB；数学源码无改动，不变更失败数学输入或重播已有结果。完整目标及八父行全部返回才算成功；未返回即保实际状态，无单位预报。源/参数SHA、全部物理CRT/原N3/mean/支持费用保4206；一般p0真N4/位置及m0、strictsum2并行续。"
+    ]
+  ],
+  "logLines": [
+    "4207记录4206真实入口失败：maincef26043e0ce90b8bb59b6a8a20cd59866acbd54，run46590987401/job142448474855，06:30:52.864744→.928938，0.06406494600000201s、exit1、RSS23008KiB、stdout0、stderr1082B/SHA5c5f8b4f992b5a613b3e5472ba3d5799900491f585535b205656cfc66cb3b591。line30 json.load(sys.stdin)未收到数据；无数学核/原行/目标返回，工作流success不算数学成功。",
+    "故障属于本会话启动器已读取并验哈希input_bytes却未传stdin。按根规矩2/12自行修，只添subprocess.run(input=input_bytes)和准确前次失败账；保持sourceff0b8e...与inputc3c66c...全部字节、九行、S12目标及算法不变。第二进程明记attempt2/首次有参数算术，限119.935935054s，加前0.064064946s总120s，1GiB；不重播已有数学结果，不更改任何数学超时冻尾。完整固定身份另有唯一调用标记，原失败永保；χ仍未付。",
+    "4206发布NFF已立即pull/rebase再推成功，规则读4cb5301a8fcc5220d4c2d3656771b315d3e72635/06:30:42.870381；其数学前追加真pull/read9916286bd131641f576bd4e01c75dec1bc73931b/06:30:52.696025亦root7995/topic5fbd不变，精确记录入小回执。终端再次transport disconnected且用户环境unavailable，私库本地06:36:30 fetch signal9不记成功；按根17用小文本API发只读Actions，06:39:34.217979实际pull/reada656479e12b56c48b32f29832a8510a41934c035/rooted9不变/QUEUE精确，run46592125499/job142452289717；无私库内容入公库。",
+    "更新本题registered-first-local-driver以修固定JSON传输；数学运行由既有本题公开workflow调用。另私库专用只读workflow更新时间/前读commit用于每小时pull；不写main或QUEUE。继续全m0八原源纯基、strictsum2同尺度原P/H及一般p0真N4实际位置，ISP未完成。 首次仅发布run46592547683/job142453677954因HANDOFF 10020B中止，未提交main、数学各步全部skipped；其真pull/readf0bdd603fa9f5d89b413f79ab2d4bb5040e275a0/06:42:41.016833规则不变，现仅压缩H状态，不改数学输入。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-registered-first-local-driver-8542.py",
+      "blob": "2072281e61343ebd0ce3e05278dd6ff8a96cf147",
+      "sha256": "f3368efdfb2ed2b057895f858c1c00fb58ab6d1ab05ebca8671a4a345e1f0a01"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-chi-zero-4206-input-transport-failure-and-fixed-budget-continuation-8542.json",
+      "blob": "607055c21f43d79dcfdfe60f7f17e74cc73edbb9",
+      "sha256": "f570e76bb048ba1cdae038f9f60ae2ca3781193add8cb30d41473dc2c14ddc42"
+    }
+  ],
+  "firstRun": {
+    "stem": "r150-unit311-pzero-qopen-chi-zero-nine-original-S12-first-8542",
+    "invocation": "ISP-8542-20261201-unit311-pzero-qopen-chi-zero-nine-original-S12-first-stdin-repair",
+    "sourceSha256": "ff0b8e764fdfb8a57b2386f47aa2469c1ba2ea7c633665f384ff1537774a6f5b",
+    "inputSha256": "c3c66cfdb593eba48111ea6c8c2ef308d2d9c7427747e9659dcbce5311a6c8c0"
+  }
+}

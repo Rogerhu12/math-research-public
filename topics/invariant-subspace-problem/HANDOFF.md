@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 4cb5301a8fcc5220d4c2d3656771b315d3e72635（2026-12-01T06:30:42.870381+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4206.json)。
+- **最近实际 pull / 已读规则提交：** b58d47a129bdeb7d51243f56c13247e4309fcf9c（2026-12-01T06:43:46.645284+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4207.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 4206 χ0全九原S12唯一FIRST已登记待回执：120s/1GiB/外135s，源faae4cdf/输入82f616df；不先导入/AST/pilot。4194/4190/4184/4170全成不播，旧尾冻。私库05:57:34真pull/read0bfe1194ec3d3e0cf0470de74902e5366d81e98c/QUEUE准。终端已恢复，两部分克隆迁/tmp；[37次本地pull及同结论去重](notes/2026-12-01-unit311-Xzero-4205-complete-local-pull-history-and-exact-dedup-8542.json)。
+- **执行环境：** 4206空stdin在line30退出：run46590987401/0.064064946s/1/stdout0，无数学返回。4207只补固定JSON传输，同源/参数/九序/S12；第二进程119.935935054s计入总120s/1GiB。[回执与修复](notes/2026-12-01-unit311-chi-zero-4206-input-transport-failure-and-fixed-budget-continuation-8542.json)。终端失效，API小文本+Actions续。私库06:39:34真pull/reada656479e12b56c48b32f29832a8510a41934c035/规则不变/QUEUE准。旧成功不播、旧数学冻尾不动。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-chi-zero-nine-original-S12-FIRST-4206-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4206 p0/q开χraw0全九原W12/Γ/七值的QQ一元S12 FIRST已登记；首一W12度12/全部重数，完整父回填固定，未报闭。4205整m0/X0真P5/N5六dual闭，ν仅全m0付，旧X0单位不迁。4204 strictsum2两高头/奇头共同付，真实次数(4,3)/(3,1)；4201整JΦ闭/四列左逆保，续原P/H。4195 Fm闭及a/A/q/J/F−m仅p0付。旧必要源/4175闭/4171冻全保。
+- 外均值5：4207仅修4206 χ0九原S12的空stdin传输故障，未有数学返回/χ单位；W12完整12次输入仍保。4205整m0/X0真P5/N5六dual闭，ν仅全m0付，旧X0单位不迁；续全m0八源纯基三二次。4204 strictsum2两真高头图续全P/H；4201整JΦ闭/四列左逆保。4195 Fm闭及a/A/q/J/F−m仅p0付；一般p0真N4位置另续。旧成功/失败范围全保。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

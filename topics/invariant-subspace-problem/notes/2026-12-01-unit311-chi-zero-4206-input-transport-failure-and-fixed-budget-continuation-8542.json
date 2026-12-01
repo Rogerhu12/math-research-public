@@ -1,0 +1,149 @@
+{
+  "kind": "pre-mathematical-input-transport-failure",
+  "publicationNumber": 4206,
+  "publishedCommit": "cef26043e0ce90b8bb59b6a8a20cd59866acbd54",
+  "helperCommit": "fd20f6f79f1af247c894b61b815406144629d5af",
+  "actionsRunId": 46590987401,
+  "actionsJobId": 142448474855,
+  "execution": {
+    "invocation": "ISP-8542-20261201-unit311-pzero-qopen-chi-zero-nine-original-S12-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "cef26043e0ce90b8bb59b6a8a20cd59866acbd54",
+    "sourceSha256": "ff0b8e764fdfb8a57b2386f47aa2469c1ba2ea7c633665f384ff1537774a6f5b",
+    "sourceBytes": 17776,
+    "inputSha256": "c3c66cfdb593eba48111ea6c8c2ef308d2d9c7427747e9659dcbce5311a6c8c0",
+    "inputBytes": 545,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-12-01T06:30:52.864744+00:00",
+    "endUTC": "2026-12-01T06:30:52.928938+00:00",
+    "elapsedSeconds": 0.06406494600000201,
+    "returncode": 1,
+    "externalTimeout": false,
+    "peakRSSKiB": 23008,
+    "stdoutBytes": 0,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrBytes": 1082,
+    "stderrSha256": "5c5f8b4f992b5a613b3e5472ba3d5799900491f585535b205656cfc66cb3b591",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "error": {
+    "type": "json.decoder.JSONDecodeError",
+    "sourceLine": 30,
+    "operation": "json.load(sys.stdin)",
+    "message": "Expecting value: line 1 column 1 (char 0)",
+    "cause": "The registered launcher validated input_bytes but omitted input=input_bytes in subprocess.run."
+  },
+  "mathematicalCheckpoints": 0,
+  "sourceConstructionStarted": false,
+  "mathematicalConclusion": null,
+  "sourceHashUnchanged": true,
+  "inputHashUnchanged": true,
+  "correctionScope": "Only pass the already hash-verified fixed JSON bytes to stdin. No source, source order, target, algorithm, ring, support, or mathematical parameter change.",
+  "continuation": {
+    "invocation": "ISP-8542-20261201-unit311-pzero-qopen-chi-zero-nine-original-S12-first-stdin-repair",
+    "processAttempt": 2,
+    "firstParameterInitializedArithmeticAttempt": 1,
+    "cumulativeChildWallLimitSeconds": 120,
+    "priorChildElapsedSeconds": 0.06406494600000201,
+    "remainingChildWallLimitSeconds": 119.935935054,
+    "peakAddressSpaceLimitBytes": 1073741824,
+    "noFurtherRestart": true
+  },
+  "publicationPulls": [
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "2dd82c622218e624e195c72e1ea1e1779a07c57b",
+      "after": "2dd82c622218e624e195c72e1ea1e1779a07c57b",
+      "afterLocalHead": "2dd82c622218e624e195c72e1ea1e1779a07c57b",
+      "utc": "2026-12-01T06:30:39.301731+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46590987401",
+      "actionsRunAttempt": "1",
+      "publisherPin": "fd20f6f79f1af247c894b61b815406144629d5af"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "5141d2fe0100df87c638c00455c2e4a8ddabef05",
+      "after": "4cb5301a8fcc5220d4c2d3656771b315d3e72635",
+      "afterLocalHead": "b88c27da9313608711bc9685bb11de9e8aa037df",
+      "utc": "2026-12-01T06:30:42.870381+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46590987401",
+      "actionsRunAttempt": "1",
+      "publisherPin": "fd20f6f79f1af247c894b61b815406144629d5af"
+    }
+  ],
+  "additionalActualPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "9916286bd131641f576bd4e01c75dec1bc73931b",
+    "utc": "2026-12-01T06:30:52.696025+00:00",
+    "rules": {
+      "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "rulesRootBlob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "rulesTopicBlob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+  "localEnvironmentFailure": {
+    "privateFetchUTC": "2026-12-01T06:36:30.891245+00:00",
+    "privateFetchResult": "fetch died of signal 9; not a successful pull",
+    "subsequentTerminal": "exec-server transport disconnected; environment reported unavailable"
+  },
+  "privateReadMetadata": {
+    "run": 46592125499,
+    "job": 142452289717,
+    "actualPullUTC": "2026-12-01T06:39:34.217979+00:00",
+    "readCommit": "a656479e12b56c48b32f29832a8510a41934c035",
+    "readmeBlob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+    "readmeUnchanged": true,
+    "queueStatusExact": true,
+    "noPrivateContentCopied": true
+  },
+  "publicationOnlyFailure": {
+    "run": 46592547683,
+    "job": 142453677954,
+    "helper": "b853f6b281457a873c32ab8139be4fdb3cffdd6e",
+    "error": "HANDOFF 10KB",
+    "mainPublished": false,
+    "mathematicalExecution": false,
+    "allMathStepsSkipped": true,
+    "actualPull": {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "f0bdd603fa9f5d89b413f79ab2d4bb5040e275a0",
+      "after": "f0bdd603fa9f5d89b413f79ab2d4bb5040e275a0",
+      "afterLocalHead": "f0bdd603fa9f5d89b413f79ab2d4bb5040e275a0",
+      "utc": "2026-12-01T06:42:41.016833+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46592547683",
+      "actionsRunAttempt": "1",
+      "publisherPin": "b853f6b281457a873c32ab8139be4fdb3cffdd6e"
+    },
+    "correction": "Shorten only execution status in HANDOFF; retain full facts in this receipt."
+  }
+}
