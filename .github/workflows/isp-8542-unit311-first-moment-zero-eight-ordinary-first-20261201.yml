@@ -1,0 +1,52 @@
+name: R150 unit311 zero first moment eight original finite sources
+on:
+  push:
+    branches:
+      - isp-8542-unit311-first-moment-zero-eight-ordinary-first-20261201
+permissions:
+  contents: read
+concurrency:
+  group: r150-8542-registered-mathematics
+  cancel-in-progress: false
+jobs:
+  one_registered_input:
+    if: ${{ github.run_attempt == 1 }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Check out the registered main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/invariant-subspace-problem/README.md
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-entry-8542.py
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-8542.sing
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-input-8542.json
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-input-proof-8542.md
+            /topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-outer-8542.py
+      - name: Pin the Python transport interpreter
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install the registered Noble algebra package
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get -qq update
+          sudo apt-get -y --no-install-recommends install \
+            'singular=1:4.3.2-p10+ds-1.1build1' 'singular-ui=1:4.3.2-p10+ds-1.1build1'
+          dpkg-query -W -f='${Package} ${Version}\n' singular singular-ui
+      - name: Select main and invoke the registered transport once
+        shell: bash
+        run: |
+          set -euo pipefail
+          git switch -C main origin/main
+          outer='topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-outer-8542.py'
+          expected='5925b4ac847c987672b476536e4f83188088edb2ddd5b99cfb92c73849076a80'
+          printf '%s  %s\n' "$expected" "$outer" | sha256sum --check --strict
+          python3 -I -u "$outer" --repo "$GITHUB_WORKSPACE" --launcher-sha256 "$expected"
