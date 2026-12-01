@@ -1,0 +1,349 @@
+{
+  "schema": "closed-laurent-sections-original-scientific-input-v1",
+  "name": "closed-laurent-sections",
+  "status_at_preparation": "Run165 complete original scientific input; unexecuted at preparation",
+  "scientific_directory": "scripts/closed_laurent_sections",
+  "environment": {
+    "python": "3.12.14",
+    "dtype": "IEEE-754 float64",
+    "maximum_torch_blas_threads": 4,
+    "pip_arguments": [
+      "numpy==1.26.4",
+      "scipy==1.13.1",
+      "torch==2.5.1+cpu",
+      "matplotlib==3.9.2",
+      "mpmath==1.3.0",
+      "--extra-index-url",
+      "https://download.pytorch.org/whl/cpu"
+    ],
+    "installation_record": "Actual pip --report retains download URLs and complete wheel hashes; every scientific stage records actual versions."
+  },
+  "input": {
+    "topology": "material (q,v) in R/(2pi Z) twice, 0<=T<=1, q always original horizontal arclength",
+    "rho": [
+      2,
+      5
+    ],
+    "epsilon": [
+      1,
+      200
+    ],
+    "short": [
+      73,
+      100
+    ],
+    "stadium_exponent": 1024,
+    "initial": "Actual analytical ten-wave reference C0(q)=(cos q,sin q,.005 sin(10q)), tube of radius .4 in its actual periodic Bishop frame with material angle v. G(F0) is preset at the start and common to all twelve designs.",
+    "clocks": "S(x)=clip(x,0,1)^3(10-15clip+6clip^2). First quarter interpolates initial ten- and two-wave heights by S(4T). Next quarter chi=(pi/2)S(4T-1) with circular horizontal center. Final half chi=pi/2, alpha=(pi/2)S(2T-1), stadium a=1-cos(alpha). Continuous physical constants are true rational values and mathematical pi.",
+    "initial_frame": "E=-e_r, D=Tcentre cross E, gauge P=sum w_n[asin(n epsilon sin(nq+chi)/sqrt(1+n^2 epsilon^2))-asin(n epsilon sin(chi)/sqrt(1+n^2 epsilon^2))]/n. O columns are E cos(P-alpha)-D sin(P-alpha), E sin(P-alpha)+D cos(P-alpha), Tcentre. At later stages this periodic frame is not in general parallel.",
+    "position": "F=C+world translation plus O rho times the periodic angular primitive, centered by the exact half-period primitive. Positive raw tangent from four telescoping quaternion rotation banks, a constant Cayley rotation and six moment controls. The evaluated word subtracts its actual angular mean and adds a degree-one correction for its actual half-period error at the two marked q stations.",
+    "numerical_evaluation": {
+      "stadium_inverse_bracketed_newton_steps": 64,
+      "root_steps": 6,
+      "normal_damping": "1e-12+.01*|moment|^2",
+      "normalized_root_step": "step/sqrt(1+|step|^2)",
+      "first_three": "whole closure",
+      "last_three": "half-minus-whole at q=0,pi",
+      "residual_policy": "The finite-root remainder is part of the final physical word. All three Gram entries, including transverse speed, are audited on that word."
+    },
+    "actual_marked_labels": "q=0,pi crossed with v=0,pi (four points and all twelve coordinates). Their values coincide with the same reference labels. Every additional material location is free.",
+    "movie_words": "[nt,2nr,2nm,3]. Flatten each angular array: first 3 give world center changes, projected at q=0,pi; next 3 a constant Cayley rotation; succeeding words are lexicographic (harmonic j>=1, bank x+,x-,z+,z-, two transverse Cayley components). Pad a partial final group with zeros. Q coefficients use the hierarchical C2 periodic cubic q basis and distinct T Chebyshev time columns.",
+    "design_reservoir": "[80,80,3], 19200 independent spatial-section shape control words after a change of coordinates. First active min(2nr,80) q Fourier modes, first 3min(2nm,80) angular directions. In complete D3 and after: j=6..65, ez cos(jv), ez sin(jv), ex cos(jv), ex sin(jv) inserted into the paired loops. All are multiplied by T(1-T) sin(7 pi T). No initial metric coordinate is varied.",
+    "state_binding": "Selected moving reservoir and original physical constants stored in each state with SHA-256. A separate initial_metric_sha256 binds the common ten-wave model independently of which D3 reservoir is chosen."
+  },
+  "design_seeds": [
+    {
+      "seed": 0,
+      "rng": 1286000,
+      "fixed_sigma": 0,
+      "movie_sigma": 0.00035,
+      "override": "all design and time words zero"
+    },
+    {
+      "seed": 1,
+      "rng": 1286001,
+      "fixed_sigma": 0.00012,
+      "movie_sigma": 0.00035
+    },
+    {
+      "seed": 2,
+      "rng": 1286002,
+      "fixed_sigma": 0.00024,
+      "movie_sigma": 0.00035
+    },
+    {
+      "seed": 3,
+      "rng": 1286003,
+      "fixed_sigma": 0.00036,
+      "movie_sigma": 0.00035
+    },
+    {
+      "seed": 4,
+      "rng": 1286004,
+      "fixed_sigma": 0,
+      "movie_sigma": 0.0007
+    },
+    {
+      "seed": 5,
+      "rng": 1286005,
+      "fixed_sigma": 0.00012,
+      "movie_sigma": 0.0007
+    },
+    {
+      "seed": 6,
+      "rng": 1286006,
+      "fixed_sigma": 0.00024,
+      "movie_sigma": 0.0007
+    },
+    {
+      "seed": 7,
+      "rng": 1286007,
+      "fixed_sigma": 0.00036,
+      "movie_sigma": 0.0007
+    },
+    {
+      "seed": 8,
+      "rng": 1286008,
+      "fixed_sigma": 0,
+      "movie_sigma": 0.00105
+    },
+    {
+      "seed": 9,
+      "rng": 1286009,
+      "fixed_sigma": 0.00012,
+      "movie_sigma": 0.00105
+    },
+    {
+      "seed": 10,
+      "rng": 1286010,
+      "fixed_sigma": 0.00024,
+      "movie_sigma": 0.00105
+    },
+    {
+      "seed": 11,
+      "rng": 1286011,
+      "fixed_sigma": 0.00036,
+      "movie_sigma": 0.00105
+    }
+  ],
+  "seed_construction": "numpy.default_rng(1286000+seed). Original stage: design low 8x8x3 normal times .00012*(seed%4), first temporal bank low 8x8x3 normal times .00035*(floor(seed/4)+1); seed zero explicitly all zero.",
+  "stages": [
+    {
+      "name": "D1",
+      "nr": 12,
+      "nm": 12,
+      "nt": 3,
+      "outer_steps": 96,
+      "krylov_steps": 64,
+      "design_reservoir_free": true,
+      "initial_metric_free": false
+    },
+    {
+      "name": "D2",
+      "nr": 24,
+      "nm": 24,
+      "nt": 4,
+      "outer_steps": 128,
+      "krylov_steps": 96,
+      "design_reservoir_free": true,
+      "initial_metric_free": false
+    },
+    {
+      "name": "D3",
+      "nr": 40,
+      "nm": 40,
+      "nt": 5,
+      "outer_steps": 160,
+      "krylov_steps": 128,
+      "design_reservoir_free": true,
+      "initial_metric_free": false
+    },
+    {
+      "name": "F1",
+      "nr": 56,
+      "nm": 56,
+      "nt": 6,
+      "outer_steps": 160,
+      "krylov_steps": 160,
+      "design_reservoir_free": false,
+      "initial_metric_free": false
+    },
+    {
+      "name": "F2",
+      "nr": 72,
+      "nm": 72,
+      "nt": 7,
+      "outer_steps": 192,
+      "krylov_steps": 192,
+      "design_reservoir_free": false,
+      "initial_metric_free": false
+    },
+    {
+      "name": "F3",
+      "nr": 88,
+      "nm": 88,
+      "nt": 8,
+      "outer_steps": 224,
+      "krylov_steps": 224,
+      "design_reservoir_free": false,
+      "initial_metric_free": false
+    }
+  ],
+  "stage_grid": {
+    "solve_quarters": 4,
+    "solve_meridian_per_quarter": "2*nr+5 cosine midpoint stations plus 21 supplemental angular stations on the original material quadrant",
+    "solve_transverse": "G=4nm+8 expanded to the least multiple at least 4D+1. D=8ceil((width-6)/8)+21; width=max(6nm,6+8(5+ceil(3min(2nm,80)/4))). Every original transverse node is retained.",
+    "solve_times": "2*nt+5 Lobatto",
+    "holdout_meridian_factor": 2,
+    "holdout_transverse_factor": 2,
+    "holdout_times": "2*nt+9 Lobatto",
+    "holdout_transverse_offset": 0.314159,
+    "block_rows": 2,
+    "additional_training_offset_units_1_over_512": [
+      0,
+      0.125,
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "additional_holdout_offset_units_1_over_512": [
+      0.375,
+      0.75,
+      1.5,
+      3,
+      6,
+      12,
+      24,
+      48
+    ],
+    "supplemental_placement": "At each quadrant start include the nonnegative offsets in units 1/512; reflect each positive offset about its end. Holdout uses original and additional offsets.",
+    "times_per_tile": 1,
+    "holdout_transverse": "G=2(4nm+8) expanded to least multiple at least 6D+1; offset .314159 times that integer multiplier. Every original off-grid transverse node retained."
+  },
+  "optimizer": {
+    "method": "Streamed real full-Jacobian damped Gauss-Newton, right-scaled as in the original budget. PCG applies P J^T J P+lambda I through torch.func.jvp/vjp, without forming an explicit normal matrix. Actual floating PCG stopping ratio and iterations are reported.",
+    "outer_rule": "All declared outer iterations, even when gradient reaches its floor. Krylov stops naturally only at zero gradient, relative residual threshold, or the full stated ceiling.",
+    "right_preconditioner": ".35/[1+(.08 effectiveGridQ)^2+(.08 effectiveGridV)^2]/[1+j_time^2]",
+    "design_scaling": "same effective dyadic weights by active ordinal on 80x80, with unactivated design coordinates frozen; after selection the whole design reservoir freezes",
+    "line_search_trials": 10,
+    "initial_damping": 0.001,
+    "initial_trust": 4,
+    "krylov_forcing": "min(1e-3,max(1e-11,.02*sqrt(max(cost,1e-30))))",
+    "accepted_damping": "max(1e-16,damping/2)",
+    "rejected_damping": "min(1e12,damping*8)",
+    "accepted_trust": "min(32,trust*(1.25 if line_factor==1 else .9))",
+    "rejected_trust": "max(1e-8,trust/2)",
+    "execution_block_outer_steps": 32,
+    "stream_checkpoint_seconds": 150,
+    "return_after_public_science_seconds": 2400,
+    "micro_state": "One atomic stream-progress.npz binds every exact accumulated vector, full source, stage, seed, proposal, PCG/trial index and next actual q/t tile. Resume checks all byte digests; a partial sweep is never counted as an outer iteration or complete holdout.",
+    "floating_scope": "Real model/finite kernel identities versus binary64 Fourier operations and nested AD are distinguished in the contract."
+  },
+  "physical_inequalities": {
+    "control_diameter": "D0<2.801 from the unmodified actual ten-wave initial field",
+    "area_minimum_normalized_by_rho": 0.3,
+    "curvature_factor_times_D0": 0.1,
+    "normal_chord_target_over_D0": 0.1,
+    "macro_design_ratio": 0.201,
+    "macro_required_ratio": 0.2,
+    "coarse_pair_samples": "all ordered pairs on (12+2*stageindex)*(16+2*stageindex) positions at every training phase; same whole torus at held-out phase list",
+    "objective": "All three whitened entries and all three unwhitened entries scaled by (1,sqrt(2)/rho,1/rho^2), normalized by the complete enlarged grid population, plus original normalized area, focal, ordered-chord and macro terms. No high angular mixed/longitudinal mode is removed."
+  },
+  "freeze": {
+    "required_original_designs": 12,
+    "required_stages": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "score": "entire held-out relative spectral Gram peak plus 100 times worst sampled violation, ties by seed",
+    "tie_break": "lower seed",
+    "times_per_input": 1,
+    "atomic_order": "Write and verify selected complete frozen_input.npz, then write frozen_metric.json as last completion marker",
+    "resume": "Existing entire ranking, source, manifest, stage counts, seed, actual state bytes and metric descriptor must agree; partial freeze completes the identical choice.",
+    "failed_design": "Explicit failed best-attempt status; all original F1-F3 and full audit still run.",
+    "metric": "The actual ten-wave target G(F0) is identical for all inputs and is never redesigned. Once only, rank twelve full D3 states and freeze the selected entire time-dependent design reservoir and its source binding for F1-F3."
+  },
+  "audit": {
+    "common_grid": {
+      "name": "A1",
+      "stages": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "meridian_gauss_per_quarter": 96,
+      "transverse": "smallest multiple of 384 at least 4D_F3+1, exactly same all F-levels",
+      "times": 33,
+      "integral_gauss_per_quarter": 40
+    },
+    "dense_grid": {
+      "name": "A2",
+      "stages": [
+        "F3"
+      ],
+      "meridian_gauss_per_quarter": 160,
+      "transverse": "smallest multiple of 640 at least 6D_F3+1",
+      "times": 65,
+      "integral_gauss_per_quarter": 64
+    },
+    "additional_stations": "All original q quadrants, radial Gaussian and supplemental points, eight probes, and the four exact mark values.",
+    "normal_pairs": {
+      "time_nodes": 17,
+      "meridian_nodes_per_quarter": [
+        33,
+        17,
+        17,
+        33
+      ],
+      "transverse": 192,
+      "extra": "Sixty distinct fixed q labels (j+(3i+k)/101)*pi/2, j=0..3, i=0..4, k=1..3 plus both anchors. Every mesh and normal sample uses their full union.",
+      "ordered": true,
+      "block_rows": 128
+    },
+    "material_frames": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "mesh_formats": [
+      "whole-t{i}.npz with true coordinates/normals/material and faces",
+      "whole-t{i}.obj",
+      "whole-t{i}.png"
+    ],
+    "mesh_checks": "full torus periodic seam closure, nonincident face pairs via AABB+SAT, degenerate/indeterminate flagged",
+    "whole_D0": "fixed rational upper 2801/1000 from analytical F0 independent of any selected word",
+    "material": "fixed rational lower .626 below sqrt(3929/10000); original and terminal actual points and RMS for both determinants measured",
+    "floor": "same common three full levels, whole dense long double direct derivative-difference versus float64; no fabricated zero, no early stop, no continuous floor/embedding certification from finite results",
+    "continuous_gram_certificate": false,
+    "global_reach_lower_bound": null,
+    "topic_complete": false,
+    "raw_mesh_size": "Every original mesh is archived at its actual size; no raw artifact size affects scientific acceptance. Repository per-file policy applies only to committed files.",
+    "image": "R1286 supplies >=1e-4 for the mathematically specified complete endpoint if continuous reach>=.30, continuous whole metric<=1e-6 and embedding are eventually proved. The sampled audit does not certify these hypotheses.",
+    "complete_phi": "At every audited q,time the unwhitened Gram difference has degree <=2D. Report all-angle upper by absolutely summing Fourier coefficients or grid maximum plus first-derivative envelope times pi/M, whichever is smaller per entry. Includes computed above-degree noise. Float columns are not directed interval enclosures."
+  },
+  "commands": {
+    "design": "python -u scripts/closed_laurent_sections/laurent_solver.py design --seed SEED --out OUTPUT/seed-NN",
+    "freeze": "python -u scripts/closed_laurent_sections/laurent_solver.py freeze --design-root ALL_TWELVE_DESIGNS --out OUTPUT/frozen",
+    "refine": "python -u scripts/closed_laurent_sections/laurent_solver.py refine --frozen ORIGINAL_FROZEN --out OUTPUT/refine",
+    "audit": "python -u scripts/closed_laurent_sections/laurent_audit.py --frozen ORIGINAL_FROZEN --refinements COMPLETE_REFINEMENTS --out OUTPUT/audit"
+  },
+  "completion": {
+    "gram_threshold": 0.000001,
+    "material_ratio": 0.2,
+    "reach_ratio": 0.1,
+    "all_E3_including_reflections": true,
+    "continuous_all_time_and_machine_floor_paid_by_this_packet": false,
+    "topic_completion_claimed": false,
+    "whole_D0": "Actual analytic F0 has D0<2.801; four hard marks have all-E(3) RMS>=sqrt(.3929)>.626. The fitted physical field still owes continuous reach, immersion and residual certification on the whole product."
+  },
+  "run": 165
+}

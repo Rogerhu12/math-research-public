@@ -39,7 +39,47 @@ FAMILIES = {
         "topics/visible-flex-larger-amplitude/notes/run41-bent-end-fan-"),
     46591744290: ("Run157-A1", 3, 265227,
         "topics/visible-flex-larger-amplitude/notes/run157-original-reports-46591744290/scientific/audit/F"),
+    46235375156: ("Run105", 1, 62146,
+        "topics/visible-flex-larger-amplitude/notes/run105-finite-polynomial-core-torus-"),
+    46240685107: ("Run108", 1, 66472,
+        "topics/visible-flex-larger-amplitude/notes/run108-retained-four-mass-torus-"),
+    46240787162: ("Run109", 1, 77487,
+        "topics/visible-flex-larger-amplitude/notes/run109-true-anchor-covariance-torus-"),
+    46296788551: ("Run124CompletedBranches", 3, 151302,
+        "topics/visible-flex-larger-amplitude/notes/run124-fixed-analytic-guide-complete-spheres-"),
 }
+
+def terminal_scope(spec, original_run):
+    run = spec["actual_terminal_run"]
+    if run["status"] != "completed":
+        return False
+    if original_run != 46296788551:
+        return run["conclusion"] == "success"
+    # Only the three original successful jobs are ended. The fourth scientific
+    # process has unknown exits and remains protected even though its job ended.
+    expected = {
+        141452477170: "standard-reverse",
+        141452477223: "enriched-forward",
+        141452477231: "enriched-reverse",
+    }
+    jobs = run["jobs"]
+    if (run["conclusion"] != "cancelled" or len(jobs) != 3 or
+        {j["id"] for j in jobs} != set(expected)):
+        return False
+    for job in jobs:
+        result = job.get("original_scientific_return", {})
+        if (job["status"] != "completed" or job["conclusion"] != "success" or
+            job.get("mode") != expected[job["id"]] or
+            result.get("terminal") is not True or
+            result.get("supervisor_exit") != 0 or result.get("worker_exit") != 0):
+            return False
+    paths = {
+        "topics/visible-flex-larger-amplitude/notes/"
+        "run124-fixed-analytic-guide-complete-spheres-" + mode +
+        "-46296788551-1.json" for mode in expected.values()
+    }
+    return {row["path"] for row in spec["delete_entries"]} == paths
+
 
 def prepared(item, publisher):
     cfg = item[KEY]
@@ -59,8 +99,7 @@ def prepared(item, publisher):
         if not 0 < x["expected_bytes"] < 100000:
             raise ValueError("Expected complete small original text outputs")
     if (spec["actual_terminal_run"]["id"] != original_run or
-        spec["actual_terminal_run"]["status"] != "completed" or
-        spec["actual_terminal_run"]["conclusion"] != "success" or
+        not terminal_scope(spec, original_run) or
         spec["actual_input_closure"]["external_scientific_files"] or
         spec["actual_input_closure"]["artifact_required"] or
         spec["actual_input_closure"]["unique_unknown_or_unreturned_state_required"]):

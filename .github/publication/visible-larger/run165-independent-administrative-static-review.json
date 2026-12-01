@@ -1,0 +1,142 @@
+{
+  "schema": "run165-independent-complete-administrative-static-review-v1",
+  "reviewed_utc": "2026-12-01 17:11:49 UTC",
+  "reviewer": "capacity_finish",
+  "scientific_execution": false,
+  "imports_ast_fixtures_tests": false,
+  "refs_dispatches_or_working_trees_changed": false,
+  "reviewed_delivery": {
+    "bytes": 7701,
+    "git_blob_sha": "0dde05d099581d564c93303de87a710b7c9f984e",
+    "sha256": "ae84810ef083b51048f194d3839aeab357720f125235afad1a1878e0b17a857d",
+    "status": "PREPARED_AWAIT_ACTUAL_SCIENTIFIC_PUBLICATION"
+  },
+  "complete_original_texts_reviewed": [
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_topic_metadata_census.py",
+      "bytes": 11970,
+      "git_blob_sha": "2be97fc4eae54c558149654401e635a294a664c0",
+      "sha256": "acbc1d23495568e2f38500182a7336da75bd795d92270be90115648a0bce2f42"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_admin.py",
+      "bytes": 21289,
+      "git_blob_sha": "ce8d3a833623dbae8b341572c100cfdb1535520e",
+      "sha256": "5c252c200224f6c4ea2d59cec63dd3a389fa53134b72448fcc373261bfdeeaa1"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_producer.py",
+      "bytes": 21296,
+      "git_blob_sha": "f45a14dddfdf1492803f78215bf86dd4fd9b40ff",
+      "sha256": "7f87d04b8e75bb88e35be25f0ad7d8ed795acacb479cb2cc6a8661d2e4c2475c"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_after_upload.py",
+      "bytes": 27539,
+      "git_blob_sha": "9ae99bd5608dcbe41ac2ee4b5929616269748ef9",
+      "sha256": "fa7da180777060efa54d0b26832a2596094df38a8eefb0259e96bf3da5342742"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run165-closed-laurent-sections.yml",
+      "bytes": 18223,
+      "git_blob_sha": "ce61f8eed37aa5cb09f7ab3b5faed467cf473501",
+      "sha256": "4626db897b15ed1ca150392efa2563e109b897606d8ed6ae24053f8acdfbf9c4"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165_first_launch.py",
+      "bytes": 20352,
+      "git_blob_sha": "f587a638a5b6ab1384d1dd87d7ea7d6183b86a91",
+      "sha256": "ebd8d4c829f11a61ee9463198850376297b21d2ad2aeaf9297d72de1089163d0"
+    },
+    {
+      "path": ".github/workflows/visible-larger-run165-first-launch.yml",
+      "bytes": 3623,
+      "git_blob_sha": "c22167c668a869e182687100e04a4b4287a77af6",
+      "sha256": "0985ec6a40b333286f5f4c51e44fe014588c41166ee3beb54895271077e49d2b"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-administration.md",
+      "bytes": 6889,
+      "git_blob_sha": "9c960cd0a7b4e91f3e747e502d1465715688d313",
+      "sha256": "21db2f397f1c3adf5c00d7e24c60fb60fb06fcf76d1eb77a450bf8d27d32077d"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-admin-config.json",
+      "bytes": 3627,
+      "git_blob_sha": "51605cce8f8ba6bac22b567f963a9e0cca16f3a3",
+      "sha256": "eead8da60858622dfca5b36856a9332a801bd55a8e2851d2b2c7bd9b6c55c303"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-packet-manifest.json",
+      "bytes": 9040,
+      "git_blob_sha": "7c59ff9f5152193d38fd300481401717b063e7ef",
+      "sha256": "0a59a98ce36d7c558ed62f627bbe15f62b1f466ce40dd2aa850fb58091871c28"
+    },
+    {
+      "path": ".github/administrative/visible-larger-run165/run165-first-launch-request.json",
+      "bytes": 1464,
+      "git_blob_sha": "1c7316d5d6c0ad53fb806289d7af7e84bbeaf551",
+      "sha256": "7884b10e870190d8fc34869294d2e17d33f5c9f67fa7852712db89e056a02c20"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "namespace_label",
+      "file": "run165_admin.py",
+      "location": "Publisher.publish HANDOFF entry construction",
+      "actual": "entry=marker+\"164 [original full budget](\"+self.name+\") actual dual-README pull \"+row[\"actual_main_head\"]",
+      "required_literal_change": "entry=marker+\"165 [original full budget](\"+self.name+\") actual dual-README pull \"+row[\"actual_main_head\"]",
+      "scope": "Display label only. Marker, artifact names, paths, all bindings, scientific source and numerical budgets already identify Run165.",
+      "status": "Reported to root; final corrected identity pending."
+    }
+  ],
+  "binding_state": {
+    "scientific_manifest_exact_match": true,
+    "seven_execution_and_two_bootstrap_files_exact_match": true,
+    "main_request_inactive": true,
+    "actual_scientific_source_commit": null,
+    "actual_administrative_source_commit": null,
+    "actual_scientific_run": null,
+    "activation": false,
+    "required_future_binding": "Only actual root-owned S publication determines the three source-binding metadata files; actual A and separate root-owned activation follow later. No source run or PID inferred."
+  },
+  "verified_chain": [
+    {
+      "component": "Complete original raw",
+      "finding": "Artifact API identity, exact run/name/expiry and canonical whole ZIP SHA checked; complete original ZIP fetched and every original member restored. No scientific member, stream accumulator, state, checkpoint, mesh or report is omitted or reduced. Unsafe member paths, symlinks and overwrite conflicts are rejected."
+    },
+    {
+      "component": "Inner-stream original continuation",
+      "finding": "The original stream-progress.npz is retained as a complete binary artifact member. The producer reads only the existing scalar NumPy JSON metadata for live observations; it does not evaluate physical arrays or use inner cursor as a new acceptance gate. Original scientific CLI consumes the whole microstate and its exact next tile, including zero completed outer iterations."
+    },
+    {
+      "component": "True first design versus continuation",
+      "finding": "Only root run attempt 1 in original design role without a parent may begin fresh. Any declared continuation must have the actual control map and selected parent; absent seed or missing current receipt is an administrative gap. Missing small receipts may be recovered only from the same actual worker full raw and unchanged original worker-result."
+    },
+    {
+      "component": "All 12 designs before freeze",
+      "finding": "Coordinate requires every current-wave task and actual scientific completion flags; original source/root/run/attempt provenance checked. Initial refine restore demands all 12 complete original design artifacts. Producer retains each entire original design directory and other raw files. Original science freeze separately validates all 12 full D1/D2/D3 complete state records with unchanged budgets."
+    },
+    {
+      "component": "No scientific-budget substitution",
+      "finding": "Producer calls the original design, freeze, refine and audit command lines only. Original remaining D/F steps and full audit determine completion. Soft worker limit retains original state and actual TERM/KILL observations; a genuine child failure requires actual nonzero return code, PID, command and full console identity."
+    },
+    {
+      "component": "Unique first dispatch",
+      "finding": "Dedicated launch ref/request, attempt-1 guard, exact immutable main/S/A/11 scientific files/7 execution files/2 bootstrap code files, live control and registered workflow checks precede intent. Actual intent upload and full digest comparison precede one CLI dispatch; actual stdout/stderr receipt retained. No automatic POST retry and no invented child PID or scientific success."
+    },
+    {
+      "component": "Whole-parent successor dispatch",
+      "finding": "Actual control map is uploaded before successor dispatch, its actual digest verified, actual current rules pulled, and single local dispatch-attempt recorded. Ambiguous POST outcome is retained for root reconciliation; missing raw/receipt provenance does not authorize new science."
+    },
+    {
+      "component": "Immediate rule checks and publication",
+      "finding": "Every actual pull, including failed rebase, immediately checks the fixed README blobs on confirmable immutable heads. NFF triggers immediate rebase/rule check before candidate reconstruction. Source S checkout is never main-pulled. Separate owned publication checkout merges current tasks and obeys the actual whole-topic capacity."
+    },
+    {
+      "component": "Actual metadata census",
+      "finding": "Topic root starts nonrecursive; each complete immutable child recursive table may be used, otherwise complete directory fallback. Truncated responses contribute zero to counted totals. Exact blob sizes are counted per path; no scientific blob body is read."
+    }
+  ],
+  "remaining_scope": "No additional concrete interface defect identified in this complete static review. This is not an execution, runtime-performance test, scientific quality verdict, activation or new scientific gate. Corrected display-label source and actual S metadata must receive their own final whole identities."
+}
