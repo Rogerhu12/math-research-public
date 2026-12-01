@@ -1,5 +1,7 @@
 # The full transverse norm of the original elliptic Selmer group at the marked inert prime
 
+**2026-12-01 加强。** [同一原浅惯性素数的二面体对偶证明](R1082-dihedral-duality-gives-the-full-transverse-finite-norm-even-at-the-original-shallow-inert-prime.md) 已去掉本篇为直接补齐槽数而使用的 $ae-r+1\ge e$ 假设。对原 $p\parallel t+1$ 的短素数，只要原娘类保留至少三槽，实际 Poitou–Tate 图的 $G,c$ 不变性就给整个横截范数 $kv_t$。本篇在较深精度下的证明与有限局部计算仍保持有效。
+
 **已证明。** 在同一个真实最浅正则圆 $J/K$ 和检测两条原始符号线的惯性素数 $t$ 上，普通有限 Selmer 范数的像为父点线 $ku$，把 $t$ 上全部地方改为横截条件后，范数的像为归一化惯性导出类的直线 $kv_t$。两条正号线独立。原椭圆曲线在 $J$ 上的每个负号通常 Tate–Shafarevich 类，都有一个在 $t$ 上全部地方严格为零的有限代表，两组 Selmer 结构可以使用同一批短块代表。
 
 Take the original $E=E_{137}$, $K=\mathbf Q(\sqrt{-7})$, $V=E[p]$ at a common sufficiently large study prime, and a least-depth regular character field $J/K$ with generator $h$. Write $k=\mathbf F_p$, $R=k[\mathrm{Gal}(J/K)]$, $e=p-1$, $z=h^{1/2}-h^{-1/2}$, $N=z^e$, and $J_\ell=R/z^\ell$. Let $S=\mathrm{Sel}_p(E/K)$, $S^-=kZ$ in point Kummer coordinates, $d=\dim S^+$, $u\in S^+$ the genuine primitive residual Heegner class at $J$, and $K_1=\ker B_J(\cdot,Z)$. We use the established whole ordinary calculation
