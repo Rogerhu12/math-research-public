@@ -46,7 +46,7 @@ jobs:
           pull_rules
       - uses: actions/checkout@v4
         with:
-          ref: b3af395b663fdf75b75829e6b901358fdf516324
+          ref: 669c9d7f949d443c38bd47b1a9f424b5a361a509
           fetch-depth: 1
           filter: blob:none
           persist-credentials: false
@@ -71,3 +71,4 @@ jobs:
           python "$d/use_direct_journal_io.py" --fixture
           python "$d/native_band_file_columns_fixture.py"
           R262_TILED_NATIVE_FACTOR=1 python "$d/native_factor_resume_fixture.py"
+          python "$d/detached_native_observer_fixture.py"
