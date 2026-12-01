@@ -118,3 +118,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 
 已证明：原χ137移到X032的136条真实Mellin路径，untwisted θψ1^(p+2)以rankzero W单位归一；mixed原值同样vΦ(Wχ)=1+v([z^p]K137)。真J=w32/32逐γ_a将L_a^pY送d^(1−p)YpL_b，保χb=χa及d^(p−1)；J高line modp=−1，antisym Wwedge的系数1−d^(p−1)j_p≡2。低sym整固定，det余链Dχ在genus1 absolute plus homology因原L(E137,1)=0字面零；一条固定scalar Manin filling给exact Wwedge=p Cp，不需高权projector。全Q_P=-½P_YY，Fermat×linear的普通角为−ab(m+nt)/(2t(a+bt))，0、−a/b、∞三旗及根项逐式保；Teich完整resultant给两log式，Dickson差普通核为dlog(tγ′/γ)。仍须原完整角和∞非零。 [完整证明](results/R1082-one-fricke-return-at-level-32-and-the-complete-rational-angular-kernel-for-the-137-winding.md)。
+
+已证明：固定原短split J0及其A0、原始Heegner T0，每个k0存在新regular V/K群Cp^k0和真完成点P，使N_(V/K)P=T0且整个A0(V)_p=O[Gal(V/K)]P。全原标记W的norm=z^(w0+1)T0；M(F)/z的socle由原whole usual Sel维统一界，嵌固定份数k[G]后CW逐全fiber矩选商，每次真实norm整除一z并由Kummer限制单性下降。全graph原Heegner保持非零和同深、residual类同一，逐忠实秩一给整orbit饱和等于全格；整个Sha(A0/V)[p∞]有限，所有中间层whole WC限制单、点norm满。V为所选商，不能附加任意预定非零配对方向。 [完整证明](results/R1082-a-primitive-norm-point-and-the-whole-integral-mordell-weil-lattice-over-selected-regular-extensions-of-any-rank.md)。
