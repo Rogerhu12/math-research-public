@@ -4,6 +4,10 @@
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
+## 实际角数与相邻位的新增约束
+
+[R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
+
 ## 原最低型的完整整格门
 
 [R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。

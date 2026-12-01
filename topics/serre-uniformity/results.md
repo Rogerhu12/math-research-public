@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一角数的真实CM相邻位配对**：[R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
+
 - **三标记范数的精确分子消元与完整原角行**：[R1686](results/R1686-original-three-marked-Mobius-norm-and-complete-denominator-angle-relation.md)用同一三标记Q_i与[-p]Q_i给精确有理J=(1/3)Σx′_i/x_i=ε₀a°/|Z|^(2p)。逐2/3/d及全部其它位消因子，R1684的C=(a°)¹²；原形式差W给J=1−3Aτ²+O(τ³)，所以差恰2s且首平方为Fp非平方。β_F=0时首费马测试自动，剩完整Σ_(ℓ∈N)mℓ(3aℓ²−1)(ℓ+1)/p=0及同Q留一向量有权行，N\B的负项不删。全h零/异项相消仍可能，未排原零支。
 
 - **整个原饱和whole格的算术下降与真正剩余楔积**：[R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。

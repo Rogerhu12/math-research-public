@@ -4,49 +4,37 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：77a8791b5f34bb0e70fe77c22a45f67e9b4e5a78**（2026-12-01 05:15:42 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：d1261acc58a3fe1b429991830efb12403476d896**（2026-12-01 05:30:14 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 最近真实pull为公开Actions 05:14:50至b5a1a6776975be750413ac42965ff06d53e0be16，两README相对fcee0b4a空差异，完整实际日志已读；run46581523826/job142417013570，[回执](notes/2026-12-01-actions-rule-pull-receipt-0514.md)。13020 blobs/109988725B/无超限MD；与前次相隔31分19秒。下一次真实pull≤06:14:50（计划05:55）。
 
 执行环境：00:24原生恢复，00:42满盘时无损转移repo保原路径，00:43:54真实pull成功；R1635打包signal9后原生又不可用，05:11重试仍无环境。按根规8固定父tree/expected-head非force API小文本继续，至少小时Actions真实pull备用。恢复即核本地763a73cf/未推状态；旧R1591 stash edb85c55完整保留。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-12-01-before-whole-arithmetic-descent.md)、[完整open前态](open-archive-2026-12-01-before-integral-whole-Hecke-digits.md)逐字保留旧公式、来源、运行pins、零支及历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-12-01-before-actual-CM-neighbour-pairing.md)、[完整open前态](open-archive-2026-12-01-before-integral-whole-Hecke-digits.md)逐字保留旧公式、来源、运行pins、零支及全部历史链；压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
-### O0：同一原点、原分母与本位零支
+### O0：同一原点、原分母与真实相邻位
 
-[R1686](results/R1686-original-three-marked-Mobius-norm-and-complete-denominator-angle-relation.md)用同一三标记Q_i与[-p]Q_i给精确有理J=(1/3)Σx′_i/x_i=ε₀a°/|Z|^(2p)。逐2/3/d及全部其它位消因子，R1684的C=(a°)¹²；原形式差W给J=1−3Aτ²+O(τ³)，所以差恰2s且首平方为Fp非平方。β_F=0时首费马测试自动，剩完整Σ_(ℓ∈N)mℓ(3aℓ²−1)(ℓ+1)/p=0及同Q留一向量有权行，N\B的负项不删。全h零/异项相消仍可能，未排原零支。
+[R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
 
-[R1684](results/R1684-original-Mobius-numerator-Fermat-quotient-and-weighted-omission-values.md)对原β_F=0的U=pV，用同短式Bernardi函数、全部有限位及原Tate半角，消去好位得到C=|a|¹²2^e₂3^e₃d^e_d，三个指数从原极小式直接求且有统一界。必要C^(p−1)≡1 modp²，并有(logC−18p log|Z|)/p²=2Σ_B(r_i²/m_i)h_i modp，h_i=−(i+1)/p。同一个允许辅助Q的真实留一向量满足相应有权等式；全零/相消支保留。一般Bernardi方法复用旧来源，原三标记使首测试自动已由R1686核清，未宣排β_F零。
+R1686 同一三标记Q_i及[-p]Q_i给有理J=(1/3)Σx′/x=ε₀a°/|Z|^(2p)，逐2/3/d消因子使R1684的C=(a°)¹²。原W给J=1−3Aτ²+O(τ³)，v(J−1)=2s且首平方非平方。β_F零时首费马测试自动，剩Σ_Nm_i(3a_i²−1)(i+1)/p=0和同Q留一有权行；N\B负项及全h零/相消保留。
 
-R1677 同一R的全部形式邻位与本位给Σ_E t_q logq+(s−2)logp≪p^(4/3)，扭D_F平方自由核lograd≪p^(4/3)；补实a0邻点的偶切触/实际R约化阶p质量H₀(p)+O(p^(4/3))。非实本原质量/q下界复用R1625，固定L与变化局部扭分开，未排β_F零。
+R1684 原U=pV的Bernardi分布及全有限位已付；一般方法复用旧来源，首测试自动由R1686更正。R1677 全部邻位质量Σ_Et_qlogq+(s−2)logp≪p^(4/3)，真阶p邻位质量H₀(p)+O(p^(4/3))，固定L与变化扭分开。R1675每无号角质量≪p^(1/3)，不同非零角≫p^(2/3)，不同r_i²≫p^(1/3)logp；同Q全部本位留一值仍同线。
 
-R1675 全部有序差给标签质量D_a≪p^(1/3)、不同非零标签≫p^(2/3)，保m_i后不同r_i²≫p^(1/3)logp。深支d(C)−1、浅支d(C)个共同保η辅助后，同一留一族恰有这些不同本位向量，仍全同线。
+R1671真实Tate ξ_n、Sel_(p^n)整塔、h1/h2、Sha可除部分、a=⌊(s−3)/2⌋及联合核；R1670固定K_C零、深支最少d(C)−1保η辅助；R1669共同κ/盲核及c1t0非挠附加条件；R1667未除Euler首非零阶=c、K_I≠0 iff K_I,p≠0 iff d(I)=0，全部沿前态。原V与V_n和三整塔不可混；R1620 P_F不可p²除，β_F零时R非挠且B非空，η_p非零恰s3/4。R1632四β至多一零，单β仍开。
 
-R1671 原非分裂Tate单位全部ξ_n、深d(S)=1的实际Sel_(p^n)整塔、h1/h2、Sha可除部分、a=⌊(s−3)/2⌋及联合局部核；R1670深支固定K_C全零、最少d(C)−1保η辅助、留一比例与双导恢复；R1669共同κ行列式/盲核最少u辅助/c1t0非挠附加条件；R1667未除Euler首非零阶=c、K_I≠0⇔K_I,p≠0⇔d(I)=0均沿完整前态。所有固定端可零，不能用模p同构代整塔。
+### O1/O4：整whole格、完整源与指定共同根
 
-R1620 原P_F充分大p不可p²除，β_F零时R非挠、r_i=3m_i a_i非零、m_i<p、B非空；η_p非零恰s3/4。R1632四β至多一零，单β_F仍开。原V与V_n、三整塔和全地方不能混同。R1638–67全部Gras/AH/中心值、两Pfaffian、原整塔及零端保留；外辅助存在不代固定端非零。
+R1685 由全部实际Qp good-Hecke、原有理log及P中饱和得到整个whole格Zp下降，迹一整平均不除f；first-PD两次节点重标给物理算术作用系数σ，−dζ字典仅一次，I/pI及inactive保留。N_y、D在同一Fp结构，A★((σ−1)Z)在所有有理首中心自动。D非零时真正下一位iff N_y∧D=0；D零须N_y零，指定非零仍待。
 
-### O1：原全母、全部偏置与整Hecke
+R1683 合actual c=B₁^(p+1)首p、高槽cH与有极低槽V/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2，critical/full high不删。原偶轨自动性由R1685推广全格，不再筛根。R1682原闭Q线及Honda/ST锁B₁³=(σκ_src)³，raw节点深余锁θhat≡−1 modp^(p−1)；ℓ=(β_src A◇³)^−1≡3/Normκ³ modp²来自Zp。N_lit=N_y+uℓw₀D，uℓ∈Fp。R1681仅源下降W(Fp²)，框不下降。
 
-R1682 原Q线闭相对Fr商与相容Honda框逐Artin层ST给B₁³=(σκ_src)³；原raw节点两深余迫θhat≡−1 modp^(p−1)。故ℓ=(β_src A◇³)^−1≡3/Normκ³ modp²来自Zp，ℓbar=−3A₁⁶。原有理y₀=ℓbar w₀的Teich核使Ψ/W±全有限系数在Zp；N_lit=N_y+uℓw₀D、uℓ∈Fp，原下一位iff N_y^p−N_yD^(p−1)=0于Sym(V)。actualν、G★、CM/SS和I内除p均保。R1681只给完整源W(Fp²)下降，框不下降；R1676原两pure单位槽锁残相位，不代首p。
+R1678 把同一个Z搬到全Fermat sZ，actual Θphys−ΘH=p(de)^(2p)Θ_R(sZ) modp²；底/纤维微分、12d_T⁴、全部SS首p极留companion。差在全部fine尖为cusp，前p−1 Fourier差/p连全部三角carry准确恢复Z及A★=Σω_jc_j。先全P对偶除p再限I，完整companion/参考/G★保留，可恢复不代非零。R1673唯一Z=Z₀(B)+b²Z₂(B)，完整C★/p+D★=τ(DT̃)/p−B★+A★Z，j0/i=k及SS原函数尾保留。
 
-R1674 原整自伴逆L构造第二whole Φμ(r₂)，保四period、c_hLȷv、ηL³ȷv。l0<t且c_hbar0时两行独立；其它支不外推。中心为Π∞[−2W₂(S−B(g,j)S_e)]，实际导数核给公共数字行列式，τ/p及全部first digits仍在。R1672真饱和阶l=min(vη,vb₀,vb₁)，t>l首母由原P3迫非恒零；指定根可零，t=l+1第三源及t=l全三源不删。
+R1674实际第二whole含g,w,g₂,w₂,c_hLȷv、ηL³ȷv；R1672阶l=min(vη,vb₀,vb₁)，t>l首母非恒零和特定支两行独立均不能代指定根非零。t=l+1第三源、t=l全三源、所有浅支修正不删。R1679未商I/pI中−3wF′/+3wF′消，公共Fp数字iff N^p−ND^(p−1)=0于Sym^p；仅模p²I，全部pure/mixed槽和两导零仍保。
 
-R1666实际Honda/level/Hodge给θnorm=1，全部fine尖付whole pure高权U_p∈p²及KΩ=ℓ_H；负标量/坏槽/字面参考保旧边界。[端点勘误](notes/2026-12-01-reflected-M-endpoints-correction.md)：新M(0)=1、M(1)=χw(1)^p可零，R1655/57证明不依赖误句。弱P2偏置/补偿、24d+82≥k及实际低高度箭头待、母Gram零支、全两尖/最高槽/σ支均沿前态。
-
-### O4：真实whole格与下一p障碍
-
-[R1685](results/R1685-original-arithmetic-descent-of-saturated-whole-lattice-and-Hensel-wedge.md)由全部实际Qp good-Hecke、原有理log及P中饱和证明整个whole格有Zp下降；Trace(u)=1整平均不除未分歧次数。原first-PD两次节点重标使物理首中心的算术作用正是系数σ，原−dζ字典仅计一次，I/pI和inactive全保。完整原有理盘积分给N_y、D在同一Fp对偶结构，因此A★((σ−1)Z)对全部有理首中心自动，不仅旧偶轨。D≠0时下一位iff N_y∧D=0；D=0须N_y=0。两真行导数核和首p仍保，未证明指定楔非零。
-
-[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)合实际c=B₁^(p+1)非Teich首p、高槽cH与有极低槽V/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2。critical/完整上尾不删。Fp首中心剩A★((σ−1)ZΩ)；原未饱和偶轨由实际α和有理盘证明此行自动，不能筛根。两真饱和输入在指定分支可规范Fp首中心，其整个格的自动性现由R1685已付；指定N/D公共数字楔积仍待。
-
-R1678 把原Z搬到全Fermat的sZ，actual Θphys−ΘH=p(de)^(2p)Θ_R(sZ) modp²。底/纤维微分、12d_T⁴及全SS首p极保留；差在所有fine尖为cusp，前p−1实际Fourier差/p准确恢复Z与指定A★=Σω_jh_j。先在整个P对偶除p再限I；全部Hecke companion差、整参考及G★均保，可恢复不代非零。
-
-R1679 在未商I/pI核−3wF′/+3wF′相消，保literal β_src，N=C̄_*⁻¹F([w₀])/p=N_T−b_srcw₀D；一个共同Fp数字恰Sym^p中的N^p−ND^(p−1)=0。两行保纯次与混合槽，两导零须两N零，两行通过不代全格。仅判模p²I。
-
-R1673 唯一Z=Z₀(B)+b²Z₂(B)，次数≤a−1/a−2，Y=BH+(rZ′−b²Z)/(rA)。三CM固定pth歧义，SS p阶原函数尾保留。完整C★/p+D★=τ(DT̃)/p−B★+A★(Z)，A★=−A₁⁻¹CT(Ψ/G)(3X∂+1)Z；j0及真ξ的i=k不删。R1668、R1660、R1651及R1635–42的全部actual high/height2/critical/whole补偿保留，ambient单位G†不在原V_M。inactive/socle/I∩pR不因可读而非零。
+R1666 full-graph/fine-cusp付高权U_p∈p²及KΩ=ℓ_H。R1655/57端点M(0)=1、M(1)=χw(1)^p可零已勘误；弱24d+82≥k仍需实际低高度箭头，母Gram零/最高槽/σ支保。R1668/60/51、R1635–42的actual high/height2/critical/whole补偿及旧总行均沿归档，ambient单位G†不在原V_M。
 
 ## 永久边界与接续
 
@@ -54,8 +42,10 @@ R1673 唯一Z=Z₀(B)+b²Z₂(B)，次数≤a−1/a−2，Y=BH+(rZ′−b²Z)/(r
 
 O0–O6全OPEN。R1594/1600密度零与o(√T)计数不代有限；四固定CM域不代全部无CM E/Q。R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗全部DONE，不重跑扩扫，pins沿归档/open/outcome。O2/O3所有Euler/Bernoulli/调节子/Wieferich零支、p1019/K₂/K₈/3511/1093和h3/h4量词仍在；O5 R907 artifact404不凭摘要重造；O6仍需导子无关q<p²/4、εq=−1、a_q≠0。B₁=1不可套非整EDS，JKP/Zhang立方CM排支已撤，Selmer/Sha或类群下界不自成矛盾。
 
-最近R1684已推e63a0a38c2d67ca45586e232200fdd21d7daa129；R1685已推1c97e959d4799c67cbc846e273fa3a8c431b0c40，原格下降已付；O1/global直接追实际N_y∧D在指定根的非零。R1686已全审原三标记范数、固定小素项及恰2s深度，O2继续消费全零角行与原有理乘法关系。R1680旧稿因重复R1420/R1625撤出发布队列，编号保留，不重复登记。
 
-下一次实际pull≤06:14:50，计划05:55；每次逐读两README差异并记提交号。每条独审单推，非快进立即合最新父头/规差再推到成功。环境中断同时续推导/小文本API，恢复即核本地763a73cf；持续工作，不等阶段回复。
 
-05:14提前真实pull已完成，原生05:11重试仍无环境；继续按根规17纸推和小文本API。
+## 当前接续与发布
+
+R1688 已独审并单独发布；其条件非零还须实际深正一位。R1687 原CM完整首p与全局高权参考已冻稿及独审，root正完成源文终核；R1690同一分母/角数/真实邻位的精确首非零正在终核。R1689真实前驱导Hecke/Ray单位稿须核Weston量词、全局与各坏位条件、原单位规范及最后指定楔；不把秩一或可恢复当楔积非零。R1680旧稿因重复R1420/R1625撤出，编号保留。
+
+最近R1684 e63a0a38、R1685 1c97e959、记号勘误95ab9cf8、R1686 fcee0b4a均已推；完整SHA见log/归档。05:14真实pull回执e2d4cdd3。下次实际pull≤06:14:50（计划05:55），每次只读两README新差并记头。root每条独审单推，非快进立即合最新父头/新规再推至成功。原生恢复即核763a73cf及stash，环境中断同时纸推/API，不等阶段回复。
