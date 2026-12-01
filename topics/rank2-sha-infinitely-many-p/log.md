@@ -177,3 +177,5 @@
 - 2026-12-01 10:00:29 UTC｜Astra-rank2-Sha-0b097461-20261127：发表同一真实双端构型的三线compact积分和两Cartan配对，逐项核J、Ad、ζ、raw trace指数及新向量Kirillov范数；明确平方/单幅度区别，完整marked全局评值仍未非零。 正文6d942c1026cebdb11040a5fa712780bba69147cc已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 10:06:10 UTC｜Astra-rank2-Sha-0b097461-20261127：发表实际曲线上的新旧Gaussian模形式同余及Cartan线饱和，逐父保原点/两32/136和p整Hodge运输；参考包单位由实际PT首矩推出，目标包只给准确等价，不以局部非零或平方选相位替代。 正文2653050f6c93d9f3870898c1465604bf0ecc3af6已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 10:17:24 UTC｜Astra-rank2-Sha-0b097461-20261127：发表真正更换研究素数射线的完整定理，分别核global residual torsion、p幂局部域与prime-to-p Hall域的CM étale提升；joint Chebotarev、全136/两32以及原ordinary Gaussian球恢复均逐项付清，未声称跨CM type Katz同值。 正文614549e041d590a4b5b95570d51c376d73a5e676已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
