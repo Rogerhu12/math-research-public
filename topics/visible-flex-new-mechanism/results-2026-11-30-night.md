@@ -175,3 +175,6 @@
 - [R935：H53过肩负K厚鞍面与两个完整新输入](results/R935-a-negative-curvature-band-through-both-stadium-shoulders-and-finite-ruled-bendings.md)：种全reach>.60/D0<5.75，两幅过门；整脸有限exactg提供真实空间方向，全壳g仍待收敛。
 
 - [R938：全部部分积分与强33真材料支撑转移](results/R938-uniform-spine-integration-transfer-and-free-registered-material-supports.md)：246矩差及断点/指数余量控制三模型；初全D和双端误差各自实算。
+
+- [R938：同一全XYZ凸步保两种端幅](results/R938-a-common-convex-step-preserving-complete-endpoint-image-and-material-bounds.md)：整材料叶与两手旋转胞的充分凸约束共用实际空间控制。
+  另以完整方向宽度网给终全径上界，无需统一球心。
