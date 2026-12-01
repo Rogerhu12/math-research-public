@@ -364,3 +364,5 @@
 - [R938真接触窗的正整像距离](results/R938-a-positive-image-distance-from-thick-shells-throughout-the-attained-three-change-contact.md)：原严格伙伴推出整个窗与所有reach≥.060壳的一致正单向距离；完整紧性及有理有限位置判式，ε未量化。
 
 - [R935有符号能量逆与新静态均值三次积分](results/R935-a-computable-signed-meridian-inverse-and-the-centered-cubic-on-the-selected-ellipse.md)：两非零谱端的有向计零、去核逆范数与随z误差中心积分的完整证明；实际数值待真实公开返回。
+
+- R938 cubic 已付初始化及完整端矩阵：[真实记录](notes/2026-12-01-r938-the-cubic-endpoint-comparison-and-its-first-derivative-call.md)；修复恢复原付费表，尚无新实际迭代结论。
