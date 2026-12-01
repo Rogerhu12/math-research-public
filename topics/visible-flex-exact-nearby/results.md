@@ -512,3 +512,5 @@
 - [R298. Joint radial source Grams on the complete physical grid mask](results/R298-joint-radial-source-Grams-on-the-complete-physical-grid-mask.md)：37组全832正径向格/105213列格先接5带，再在真L上收有符号二次型。合原负源整raw/各mean<1.523809/1.164615，留四方向补<.791889/.606292，留八补<.367802/.281520。
 
 - [R299. A common physical trial on 129 altered cells and all thirty-seven grids](results/R299-common-physical-trial-on-thirty-seven-grids.md)：四条真实物理伴列在129正格改变，完整37其余正负照原，真实整raw<.973290、各mean<.744846。原全低同号Hardy的普通归一∥B∥<1.180704，保完整真Q>96与原四伴。
+
+- [R301. A 193-cell physical trial and the recalibrated paid low waist](results/R301-193-cell-physical-trial-and-the-recalibrated-paid-low-waist.md)：四伴新增[128,192)并原129格，完整37反馈源同一真低输入raw<.709075、各mean<.543382；并R256累计后96头偏差<.93405425、逆<15.164，各mean<.720188、真左B高<.705697。
