@@ -155,9 +155,13 @@ def radial_coefficients(spans,modes,coeff,q,inner_free):
     return np.where(orders%2,odd@values,even@values)
 
 
-def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),frame_id="e296"):
+def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),frame_id="e296",full_group=None,material=None):
     xs,yy,bx,bp,groups=read(root,ids,native,controls)
     arc,total,primitive=integration(xs[2][-1])
+    if full_group is not None:
+        full_arc,full_length,_=integration(1.)
+        if not 3.138 < full_length < 3.142:
+            raise ArithmeticError('invalid full meridian arclength')
     if not 2.28287<total<2.2829:
         raise ArithmeticError('invalid meridian arclength')
     unique=lambda values:np.unique(np.round(np.asarray(values),15))
@@ -193,6 +197,13 @@ def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),fr
                         x=x+cs[:,:m+1]@real[:m+1]
                         y=y+sn[:,1:m+1]@real[m+1:2*m+1]
                         z=z+cs[:,:m+1]@real[2*m+1:]
+                if full_group is not None:
+                    nr,m,coeff,inner_free,_=full_group
+                    q=full_arc(j,float(t))/full_length
+                    real=radial_coefficients(nr,m,coeff,q,inner_free)
+                    x=x+cs[:,:m+1]@real[:m+1]
+                    y=y+sn[:,1:m+1]@real[m+1:2*m+1]
+                    z=z+cs[:,:m+1]@real[2*m+1:]
                 pos=np.stack((np.cos(h)*x-np.sin(h)*y,np.sin(h)*x+np.cos(h)*y,z),axis=1)
                 if upper:pos=-pos
                 if j==4:
@@ -224,7 +235,10 @@ def emit(root,out,ids=IDS,native="native",controls=("chart", "first", "last"),fr
         receipt=verifier.verify(frame)
         receipt.update(phase_over_pi=('0','1/4','1/2')[phase],signed_volume=volume,marker_max=max(heights))
         receipts.append(receipt);print(json.dumps(receipt),flush=True)
-    (out/'mesh-check.json').write_text(json.dumps(dict(entity=list(ids),arclength=total,meshes=receipts),indent=2)+'\n')
+    report=dict(entity=list(ids),arclength=total,meshes=receipts)
+    if full_group is not None:
+        report.update(replacement_material=material,added_full_meridian_group=full_group[4],full_arclength=full_length)
+    (out/'mesh-check.json').write_text(json.dumps(report,indent=2)+'\n')
 
 
 if __name__=='__main__':

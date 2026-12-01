@@ -31,3 +31,15 @@ node scripts/3f95_short_waist_d2_open_outer_band_certificate.cjs gram INPUT INPU
 node scripts/3f95_short_waist_d2_open_outer_band_certificate.cjs size INPUT INPUT/open-outer-band-group.json diameter-and-marks.json
 node scripts/3f95_short_waist_d2_open_outer_band_certificate.cjs tube INPUT INPUT/open-outer-band-group.json geometry.json 15
 ```
+
+## Whole-domain spectral bound and the three physical frames
+
+The 54a7 spatial field satisfies \(\epsilon(54a7)\le .079 < .08254469523163 < \epsilon(2352)\). Start with 392 original meridian intervals, including all 216 former R443 intervals. The directed proof pays 226, 129, 33, 537, 416 and 4 terminal intervals at six successive resolutions. Their count is 1,345. Eight receive the full stationary-marker allowance. The unpaid frontier is empty and the exact total mass is \(15576890575604482885591488987660288/2^{112}=3\). Thus the complete comparison includes the full modified outer band at every angle and phase. The terminal transcript SHA-256 is `3274a1ac1b19251b2eae6b39f835ac713bf77bb5cc7881838efa0dfd81322f1a`.
+
+| Phase | Bytes | STL SHA-256 |
+|---|---:|---|
+| 0 | 3,745,298 | `dd849d07e0bcdca0908741cc92f438e7094b4f8099b4eaec822a00123a4f1eaf` |
+| π/4 | 3,741,735 | `ff0dc0808e4091b8575fc33dcca2f7edede613830850e02fd1954a9face7074a` |
+| π/2 | 3,751,232 | `29d93b235864a86dcb0741d2f3e9fe6c04bbab4108ad24974b645eceac7c58e2` |
+
+Each mesh has 6,120 vertices, 18,360 edges and 12,240 triangles. Exact integer verification of the decimal coordinates gives a closed oriented manifold of Euler characteristic zero, positive facet transversality and one positive transverse ray hit in each frame. The three-frame verification transcript is `8c333217bba8a22ee4b79d582f39f2e2bcafb2325fef112114a560387d95ad12`. Generate the actual frames with `python scripts/3f95_short_waist_d2_open_outer_band_meshes.py INPUT INPUT/open-outer-band-group.json OUTPUT`. The continuous normal-tube forest is still being refined.
