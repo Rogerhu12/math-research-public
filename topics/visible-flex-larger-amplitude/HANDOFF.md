@@ -100,4 +100,4 @@ root于2026-12-01T09:47:24.844865+00:00在恢复后的本地partial shallow spar
 
 - **R1259。** 真全torus材料图保八标签及厚体几何，精确纵向Gram/面积，各正相每个截面中心严格短化；完整剪切A仍有>.008实误差。任意纯重标不能使指定两端物面同g，继续真实改形。[证明](results/R1259-longitudinal-registration-on-the-thick-moving-torus-preserves-the-eight-witnesses-and-shortens-every-section-center.md)。
 
-<!--run162-original-audit-layout-->162 [original full audit with explicit layout repair](notes/run162-original-audit-layout-46620596408.json) actual dual-README pull 146ddf5135a0b9a996c97acef37c9549ef9f84da
+<!--run162-original-audit-layout-->162 [original full audit with explicit layout repair](notes/run162-original-audit-layout-46620596408.json) actual dual-README pull 3dc3f008e216c65f12532a8b2bbee7a10df57a10
