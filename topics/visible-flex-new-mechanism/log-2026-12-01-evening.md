@@ -540,3 +540,12 @@ terminal_bvp_cont只核新增末节，根全文读新增b506ecdf并确认旧e5d7
 原五个同stage/radius逆界只复用，新公共job对stage8六odd频道一次验证，不重做原十逆校准。第二阶返回5、第三阶返回9、curl/积分10/11恰用12递减椭圆，pole正负mode与3dU及9/4符号链同已推定理。三个独立子job中央旧J复用C3，两新face依原全图b唯一和有向斜率Newton求真C3；同一线性规约五q节点有向Lagrange给两相归一第五。各face之间的连续C3支仍不能凭端值宣称。
 
 whole_middle按真正新P的两高分箱、完整反演直径给中央椭圆体D/tube，x0≥0及两极0/0已处理；不存在loaded全程资格。原官15520706023/302911723755ns和98520375401ns只归档核读，common新费在子job单列不重复累计；每次真正新算/失败均保存cost。cfg中的旧binary metric是来源回执身份，未把随d改变的数学g误称同一物理固定g。
+
+
+## 2026-12-01 — H102两真实接触邻域共享同一中央刚姿
+
+<!-- reviewed-publication-key: r935-one-proper-central-material-copy-on-both-neighborhoods-of-an-actual-contact -->
+
+根全文读e89fa477，唯一要改处为额外全空间字段保midpoint像不变量需C(0)=∂tC(0)=0，作者终4619e8明确O(t²)，根核唯一文字差。一个proper Q/同平移给两真实材料开核，Gram与有向两κ不变，跨核两顺序/两符号法球表达式在同τ精确等于真实中央X；无需推断新实体其余地方。窗用全球|n−ni|²、S5环及正load时窗，端一/二导平滑，叠patch依保存次序。
+
+后继父仅H97真8/7/6/6及原g8d119a6e，非独立H100旧39。新实体两端不能借旧共轭公式，须分别whole包、双O3及真终弦−全初D像证；过渡两导和整g/reach全未免。

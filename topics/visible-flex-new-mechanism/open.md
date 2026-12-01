@@ -134,6 +134,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - H101七源2e6d3d：官15520706023旧五个同stage逆界直接恢复；公共job仅新证k3/5/7/9/11/13的stage8，13保同域固定T0或T2增广。三个实际子job中央真J/原d两face各包完整gF5两相及中央D/tube；两face新C3，不把隔离face当连续C3支或把中央reach授给有限载荷。
 
+- [H102同刚姿双核](results/R935-two-contact-neighborhoods-replaced-by-one-properly-placed-copy-of-the-actual-central-material.md)：H97四真态旧g8d119a6e，Z=Y+v[1−∏(1−wi)](QX+c−Y)。双开核真Gram、两主κ、两序双号球全等同一真实X；过渡C²窗两导、两独立端D/幅另实读，不能借中央全reach。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
