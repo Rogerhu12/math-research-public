@@ -368,3 +368,5 @@
 - R938 cubic 已付初始化及完整端矩阵：[真实记录](notes/2026-12-01-r938-the-cubic-endpoint-comparison-and-its-first-derivative-call.md)；修复恢复原付费表，尚无新实际迭代结论。
 
 - R935 [真实轴向六次消元及中体必要厚度](results/R935-the-eighth-degree-selection-equation-on-the-elliptic-cubic-curve.md)：新完整证明；有限八次与一般相位的限制保留。
+
+- R940B11 [同材弦区间与两奇偶分散材料载荷](results/R940B11-material-chord-intervals-and-distributed-loads-on-the-initial-metric.md)：完整必要界及有限样本严格幅证结构。
