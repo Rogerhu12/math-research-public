@@ -1,0 +1,149 @@
+{
+  "identity": "R935-H62-native-threefold-ground-field-and-unprojected-sixfold-correction-on-a-new-frozen-quartic",
+  "polar_degree": 72,
+  "grids": [
+    [
+      14,
+      32,
+      0.213
+    ],
+    [
+      18,
+      38,
+      0.691
+    ],
+    [
+      33,
+      68,
+      0.447
+    ]
+  ],
+  "train_loads": [
+    0,
+    0.26,
+    0.57,
+    0.82,
+    1
+  ],
+  "held_loads": [
+    0,
+    0.076,
+    0.177,
+    0.309,
+    0.416,
+    0.519,
+    0.626,
+    0.739,
+    0.863,
+    0.938,
+    1
+  ],
+  "cuts": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "goal_fraction": 0.3,
+  "macro_margin": 0.002,
+  "active": 18,
+  "peak_weight": 0.68,
+  "curvature_weight": 5,
+  "ball_weight": 6,
+  "ball_margin": 0.00009,
+  "knee": 0.95,
+  "amplitude_weight": 10,
+  "ridge": 0.013,
+  "trust": 0.21,
+  "rounds": 19,
+  "diameter_cells": [
+    20,
+    48
+  ],
+  "seconds": 2350,
+  "reserve": 100,
+  "calibrations": [
+    [
+      10,
+      95
+    ],
+    [
+      18,
+      161
+    ],
+    [
+      28,
+      233
+    ]
+  ],
+  "bisections": 49,
+  "certificate_cells": 6000,
+  "initial_radii": [
+    "201/1000",
+    "11/50",
+    "6/25",
+    "13/50",
+    "7/25",
+    "3/10"
+  ],
+  "initial_cover": 3600,
+  "second": [
+    32,
+    241,
+    339
+  ],
+  "max_angle": 10,
+  "max_radial": 7,
+  "turns": [
+    0.1,
+    0.125,
+    0.16666666666666666,
+    0.2,
+    0.24
+  ],
+  "positive_amplitudes": [
+    0.065,
+    0.13,
+    0.21,
+    0.3,
+    0.41,
+    0.54,
+    0.68,
+    0.82,
+    1
+  ],
+  "select_loads": [
+    0,
+    0.53,
+    1
+  ],
+  "finalists": 6,
+  "iterations": 23,
+  "levels": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "steps": [
+    1,
+    0.62,
+    0.32,
+    0.15,
+    0.07,
+    0.031
+  ]
+}

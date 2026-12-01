@@ -202,3 +202,5 @@
 - [四次弯曲的两条共轭腿与全极二阶校正](results/R935-two-conjugate-legs-of-a-quartic-bending-and-its-unprojected-polar-correction.md)：实际初形的D、两手性材料幅和同一空间函数的二jet；H60直接续两条已付路径。
 
 - [R938：螺旋二jet真186](notes/2026-12-01-r938-186-helical-keyframe-changes-and-the-remaining-ordered-contact.md)：全η1.249123、κτ1.930641，整时接触仍失败，继续实际时间胞修正。
+
+- [闭四次球的高角模与完整三重弯曲](results/R935-the-higher-angular-ground-modes-of-a-closed-quartic-and-its-threefold-bending.md)：唯一有序静态校准、全极0/6场和第三体矩像见证；H62为独立固定g的新全空间延拓。

@@ -15,7 +15,7 @@
 
 私根同义§16在04:53:28实际pulldefe5ea1bb3dfc655289b30277d0965995f8fb29只读差异后执行。
 
-根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算实记费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-early.md)、open/notes/results保原未解，不重做。
+根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算实记费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-dawn.md)、open/notes/results保原未解，不重做。
 
 ## 当前完成标准
 
@@ -23,21 +23,19 @@
 
 D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反射、固定真实标签、沿像滑动计入。须δmat≥.3D、单独未标记整像δE>0、全时reach≥.1D；达标继续.5D及三个最大比例。旧H/diamH/δhold已删除，旧宏值不能改名δmat。有限样本不是连续上界，幅扣位置误差；时间/输入失败不停止。
 
-## R935：保原态，换完整输入
+## R935：新的完整固定度量输入
 
-f2ee原66+1及H47真20、旧八丘全部原态/费/未解保open及对应notes，不并不同支。已证[旧7df5外带刚性](results/R935-the-rigid-exterior-of-the-eight-cap-stadium-along-analytic-isometric-paths.md)覆盖空间C²而时间解析/有限分段解析及任意有限固定XYZ仿射空间内连续精确路径；原固定两端材料路长给δmat≤1.04<.3D。未排一般无限维C²时间连续族，也未给1e−6缺口。
+f2ee及旧八丘全部q/费用/未解沿open登记保留；[7df5外带](results/R935-the-rigid-exterior-of-the-eight-cap-stadium-along-analytic-isometric-paths.md)仅解析/有限仿射类已排，任意无限维C²时间路径和1e−6缺口未排。[H53/H54鞍面](results/R935-twenty-five-finite-saddle-corrections-after-the-fifteen-step-spin.md)原15+新25与[H55自由初速38](results/R935-eight-material-loads-chosen-from-the-initial-saddle-velocity-spectrum.md)是同cd1b不同支，材门过而完整g/reach失败；所有q/费/像条件在各note，不重跑。
 
-[H53/H54鞍面](results/R935-twenty-five-finite-saddle-corrections-after-the-fifteen-step-spin.md) 同cd1b g，初reach>.60/D<5.63；原15+新25，run46572670074/档15450948795/新84982009697ns，独η5.504246/κτ1.095146，材比.302573及像初导过，g/reach仍失败。ruled24另支，全部状态/右逆证明及费保open，不重做。
-
-[H55真8](results/R935-eight-material-loads-chosen-from-the-initial-saddle-velocity-spectrum.md) run46574235136/档15452267296/113626435663ns，38修正独支，材比.30012过、δE未定；独η4.302097/κτ7.758420，0整门，保原全态。
-
-[H56四次球](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) run46574327854/档15452471066/29370999114ns，b#=0x1.9e85e8d73ff6ap-3，新g a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1。全初D=2/reach≥.201严格过，b#与精确b*分列；两符号53/59步及各7载荷保note，末g/reach均失败。[H57真两支各12](computations/r935-two-full-time-polynomial-continuations-of-the-measured-quartic-actual-20261201.md) run46576938227/档15453346469/69456866156ns，原a295 g。独+η.444449/κτ1.17097/材.24897D；−η.518717/κτ1.14191/材.26371D，均负球。二阶有限拟合残差约1.14，非精确cubic障碍证明；全极显式W2直接入新场以免degree8投影，宏幅仍开。
+[H56四次初材](results/R935-the-enclosed-initial-rolling-radius-and-two-seven-load-quartic-paths.md) b#=0x1.9e85e8d73ff6ap-3、g a295233b…，全初D2/reach≥.201；与真b*分列。53/59步后[H57各真12](computations/r935-two-full-time-polynomial-continuations-of-the-measured-quartic-actual-20261201.md)都未过g/reach/宏幅；二阶有限拟合残差约1.14不构成精确cubic障碍。原完整q/两支费用沿note保存，后续H60接各自真父。
 
 [H58真实新g](computations/r935-a-second-frozen-meridian-and-two-full-load-paths-actual-20261201.md) b883ce5a，run46579146403/档15453713670/133600309298ns；cubic−.40412→−.27193未零，两支各12后η2468.7/14553.2及κτ397/191严重失败，初.201球11495胞待定。旧a295不混。
 
 H59五件54d4140c/WF修b89e6e4c有理隔离唯一横截b*，若在[2/11,1/4]则偶m4可逆、完整W2存在，全初球在真参数区间另证；不复跑旧b#，不授有限宏幅族。
 
 H60八件a2f7a8f1接H57两真12支，整极W2直接九列与双腿角共轭；初改真A，逐候选用其有限D，末有全空间D上包/两手性/更保守半径独读。同a295 g及两独立费用，全部全时g/reach/宏幅仍开。[双腿与整极式](results/R935-two-conjugate-legs-of-a-quartic-bending-and-its-unprojected-polar-correction.md)。
+
+H62六件26048272独立原生m3：b3/g自己三层校准后冻结，无旧q/费；全极0/6真W2、六档初reach和整个居中三阶体矩首导，双腿全XYZ共同惩罚g/κ/两球/幅，末全D/两手严格另证。新实际返回待续。
 
 ## R940B：两个原支分别续算
 
