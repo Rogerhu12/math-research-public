@@ -285,3 +285,5 @@
 已证明：原目标全环类与最大阶完整参考给(AℓAmax)'=unit·ℒ(Y′0)Wγ，只损固定s_p。CFJ真单侧Hom(O,Λ)与u∈ℓ⁻¹O×同时移动；rank1首权d(A/B̄)。同两depth-zero类型的Ichinoβ=1/ℓ，恢复唯一裸圈后paired比ℓ²；不省全域Shimizu/Petersson/CM尺度，不宣原矩非零。 [完整证明](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)。
 
 已证明：不同深零角的真Borel intertwiner给全q+1方向：两I水平值1、余值−2/(q−1)，full torus保N/(q−1)。h2的paired费用仍q²N²；finite Hom维1−r/2使(3/2,−1/2)无τ1或τ2商，不能拼接单型三阶坐标。h0同型Schur费精确q²单位。 [完整证明](results/R1082-two-depth-zero-theta-factors-and-the-single-moving-torus-normalization.md)。
+
+已证明：同原CFJ Hom(O,Λ)在双W(d(q⁻¹))的真实orbital值为+q/N；非平凡两新矢compact平均读数1，恢复full裸N后线性+q。平凡角是纯St，双W=(q−1)/q、θ倍数q²/[N(q−1)]；两真实depletion三线(q−1)a_f/q²补N精确回a_f。全局固定处与非零仍待。 [完整证明](results/R1082-linear-shimizu-multiplier-of-the-complete-regular-prime-orbit.md)。
