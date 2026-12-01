@@ -68,6 +68,31 @@ class Run(P.Run):
         run('actual-full-phase-frozen-initial-comparison','3f95_r262_frozen_waist_all_phase_comparison.py',
             '--factory',factory,'--exterior',ext,'--reference',ref,'--candidate',candidate,
             '--rad',256,'--angles',192,'--arc',4096,'--norm-angles',256)
+        # These two temporary runner inputs carry the physical controls. Their
+        # identifiers and the resulting small conclusions are the only outputs.
+        row=None
+        logfile=self.directory/'actual-full-phase-frozen-initial-comparison.log'
+        for line in logfile.read_text().splitlines():
+            try:
+                item=json.loads(line)
+            except ValueError:
+                continue
+            if isinstance(item,dict) and 'fixed_target_error_upper' in item:
+                row=item
+        if row is None:
+            raise ArithmeticError('missing authenticated whole first form')
+        bound=fields/'local-rank.json'
+        bound.write_text(json.dumps(row['rank'],sort_keys=True))
+        data=fields/'local-correction.json'
+        with np.load(candidate,allow_pickle=False) as archive:
+            controls=archive['c']
+            data.write_text(json.dumps(dict(archive=row['rank']['discovery_archive'],
+                spans=int(archive['spans']),modes=int(archive['modes']),time_degree=int(archive['time_degree']),
+                phase_end=float(archive['phase_end']),rotation_rate=float(archive['basis_rotation_rate']),
+                root_outer=float(archive['roots'][0]),coefficients=controls.ravel().tolist()),allow_nan=False))
+        self.execute('actual-native-frozen-sylvester',
+            ['node',str(self.source/'3f95_r262_r447_native_frozen_sylvester.cjs'),str(data),str(bound)],
+            report=False)
         self.stop.set()
 
 
