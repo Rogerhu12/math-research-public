@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md)恢复；H64负2的严格材.285943是H68宏父，H66真3/4/8均未成。
 
-[H75真四阶与H73真新材](results/R935-eight-regular-meridian-inverses-and-a-fourth-order-bending-of-one-exact-elliptic-sphere.md) 精确b3*/q*同g任首相W1–W4、全Gram O(t⁵)、短厚>.1/真像变，无宏幅。[H73真返](results/R935-actual-selection-of-a-horizontal-ellipse-and-three-spatial-continuations.md) 46614678826/15469404867，g5937b32…/σ.732；两五阶work−3.914/−3.980、场.3916/.3986，三支4/5/2仍败。H76六件592479在真b*用20个±δ有向Sturm计数界能量逆（k3去核），真实三项中心积分定新σ三次曲线；不重跑λ0/不报未返gap，顺读H73/74最终账。五阶严符号/全g/宏幅/厚尚开。
+[H75真四阶与H73真新材](results/R935-twenty-true-meridian-energy-gaps-and-an-interval-of-thick-cubic-compatible-ellipses.md) H76真46621977708/15473612764、新689085850745ns：20个所需k均有真能量逆≤4/12/48，k3去ground；三真C界给每σ∈[.73,1.4]唯一正q(σ)，自身中体厚>.1D、任首相完整四阶/短程正像正材，无宏幅。二进.732真q与旧H73浮q区分。旧H73/74末完整账678603324849/226882836512/321538460269ns已读，独立不相加。第五非共振通道至23已控，真三折第五两work/全g/宏幅/全厚仍开。
 
 [H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) 46596762293/15463080746，角支真3形2纬、η.271226/严材.287745/κτ1.06402/球−.254754；非线性±各0形1纬及独立m3、全q/g/各原费保实返。各从完整父态继续，E/F与全厚未成。
 

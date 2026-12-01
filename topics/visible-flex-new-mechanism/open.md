@@ -68,6 +68,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H77 闭圈双 bicycle 与同一空间场](results/R935-closed-forward-and-backward-bicycle-transforms-of-the-two-actual-latitude-families.md)：经典 bicycle 变换的前/后半球收缩给唯一闭圈解、同长度严格逆及光滑参数依赖；不同紧支长度 O(t²) 保极帽和首速度，理想纬向G守恒。七件 0fdba381 将实际数值位移拟合为同一C² Cartesian六jet场，拟合后重新查三Gram、厚度和自己的两幅。两独job仅接 H74各自实际4/7、9/10全q及同g，所有旧自由继续，未将理想恒等式授给有限拟合。
 
+- [H76 真20逆及整段厚相容材](results/R935-twenty-true-meridian-energy-gaps-and-an-interval-of-thick-cubic-compatible-ellipses.md)：run46621977708/15473612764、新689085850745ns，20个k均获真H¹能量逆≤4/12/48（k3去已知ground）。三真有向C界给所有σ∈[.73,1.4]唯一正q，整中体reach/diam>.1、任首相全四阶，宏幅仍无。二进.732的精确相容q独立于H73浮q。第五非共振通道可逆，剩指定首相的真三折工作两分量；接H79的全相结构与H78新轮廓，不把旧两次robust浮重构当真轴值。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
