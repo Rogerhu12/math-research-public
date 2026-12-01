@@ -109,3 +109,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：固定−959全有界Hall经四条真7/137退化映射与Pila–Tsimerman证明每非平凡奇圈(g−1)Y_q非挠；Baker–Silverman给原Lap整点平均高度≫最大prime-power³。全球高度不冒充q处阶下界。 [完整证明](results/R1082-the-full-bounded-hall-packet-and-the-heights-of-its-integral-laplacian-points.md)。
 
 已证明：完整模多项式轨道Mahler平均给hhat(Y_q)≪logq，故p≫√logq时每(g−1)Y_q在X(Dab)非p倍；固定r的真圈平移在p≫(logq)^(r/2)时独立，Linnik给无穷实际p。其它p′Hall与顶层导数仍须另证。 [完整证明](results/R1082-the-original-genus-packet-modulo-moving-study-primes.md)。
+
+已证明：正密p、充分大偶k下，B7纯四元conjugation及四元格coset theta供≫p^((1/2−ε)p^k)不同最大CM域；唯一Gaussian惰判别素7，保137一次、两32旗、[p]与规范log精确p^k阶。原完整toric norm估价1仍待。 [完整证明](results/R1082-deep-maximal-hilbert-packets-with-one-gaussian-inert-discriminant-prime.md)。
