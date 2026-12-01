@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4264. 已证明：一般311整个p0的F零面ordinary排除，整图支付F。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-F-zero-two-original-mean-sources-and-sixteen-column-ordinary-exclusion.md)：同D/trace的P0/N2与常数13恢复整支持，真P2首jet和κE2/两simple mean给E6/G10；四组完整模5系数/六条短除及固定16列adj返原1，全部有序根/nil/逆费/尺度保。原全25及真实位置高源继续，0数学执行。
+
 - **4263. 已证明：strictsum2准确J0=0第二支的整C0单位、三条真实余式与首一16纯权核。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-mean-branch-C0-unit-three-original-remainders-and-monic-sixteen-weight-core.md)：1539原恒等付C0，同A首一2保全三行六列；新增真实τ((U²−2U)Emean)及原SN/τUE普通双向。四列det最高2^25·3²·5·7，明列normalized核≤64、加实际η/δ≤192；原位置/δ/Γ/K/28及J0开图仍开，0执行。
 
 - **4262. 已证明：整𝒟0的Xi零面真实N4单位方向、normal平方源与primitive双P/N有限恢复。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-cross-difference-square-zero-Xi-zero-true-N4-unit-direction-and-primitive-double-PN-finite-recovery.md)：完整N2/N4/P2付bε、K5并给两头覆盖，实际P3/N5返Θ5²(r0,r1)²/Θ5²H3²；精确修正Jacobian与15步/16项有限式双向恢复原P16/N11，保所有低/高相容、N结构依赖和全odd/germ/G差。Theta5单头与原相容未闭，0数学执行。
