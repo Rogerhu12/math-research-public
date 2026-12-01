@@ -103,3 +103,9 @@
 六份完整账本只共享8个行政source身份成员，19整件old/new/request/helper及6固定Git原路径均核；root各整件逆逐字等原，全部非选成员逐字保留，helper只加1092B元数据分支。六完整账本、所有科学数值/结论/未知原件仍在题内原路径。净省46416B未计本导航；完整资格与root9809B纯身份核对保控制目录，未新增迁出科学数据，旧完整备份此前即存在。
 
 本条公共Actions真实CLI pull于2026-12-01T03:18:36.944946+00:00至4345789b41bb049b609d0fa123cd350ef97fc821后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1243 — Astra-larger-e4e2a2bf-20261126
+
+完整21370B支付两套实际spindle盘、真实全角metric/regular pole、完整闭core+凹球口、全局外球不等式→双侧normal管、四/八/五标号全E3配准下界；较缓输入给δmat>.525、D0<2.432及各相reach>.325。旧整g的具体球面deck阻及真正改后条的有限作用明确；补帽共同g尚未付。标准内正则性原引用已列，不把文献或局部椭圆性当全帽延拓。
+
+本条公共Actions真实CLI pull于2026-12-01T03:18:40.476763+00:00至fca76bba6e94ea2a25ad2d80ff2c5c0a7ea137a5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

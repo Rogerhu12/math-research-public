@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T03:18:36.944946+00:00在公共Actions临时partial sparse clone真实git pull --rebase至4345789b41bb049b609d0fa123cd350ef97fc821；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-12-01T03:18:40.476763+00:00在公共Actions临时partial sparse clone真实git pull --rebase至fca76bba6e94ea2a25ad2d80ff2c5c0a7ea137a5；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -57,3 +57,5 @@ root于2026-12-01T03:18:36.944946+00:00在公共Actions临时partial sparse clon
 - **R1241。** 正支持单角谐波径势在严格非零IIqq的flat seam必平面；非零谐波单嵌入口只续常柱，quarter中腰在|r′|<m有转向障碍。V=0/支持零/多谐波例外保留，继续无限q帽。
 
 - **R1242。** 真负常曲率厚镜带可接任一邻近非圆椭圆的正π周期完整特征函数；全宽解、真turn/SE3闭合及两非平口已付。闭比较reach>.400、D<3.90、δmat>.79、δE>0；另一完整特征迹和真实补帽共同g仍未付，继续实际帽BVP。
+
+- **R1243。** 真off-axis球面盘a=27/40、R=23/20；五材标号对全E(3)给δmat>.525，同一完整非凸闭比较D0<2.432、全reach>.325、δE>0。旧整g球面holonomy阻指定clock，真实小后条改输入仅破该阻。盘exact，补面共同g/真有限正负K回转未付；继续实际单补帽。

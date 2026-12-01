@@ -53,3 +53,5 @@
 - [R1241](R1241-one-harmonic-radial-potential-forces-a-planar-flat-rim-and-cylindrical-continuation.md)：正支持单谐波径势的严格flat seam障碍与受限中腰转向。
 
 - [R1242](R1242-a-whole-characteristic-trace-is-attainable-on-a-thick-noncircular-mirror-band-of-constant-negative-curvature.md)：实际厚负曲率镜带的一整特征迹可达、turn闭合及受限闭比较。
+
+- [R1243](R1243-an-oblique-spherical-spindle-disk-on-a-thick-nonconvex-closed-comparison.md)：真实非圆球面盘、五材标号宏位移与同一非凸厚闭比较；补面共同g仍待求。
