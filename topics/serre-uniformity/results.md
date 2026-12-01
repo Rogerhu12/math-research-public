@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一联合乘积的三进首位与真实active支撑二择**：[R1691](results/R1691-original-three-adic-leading-digit-of-the-joint-angle-product-and-active-support.md)沿同一H_*，在3处完整保2p²log₃p并消去、合偶项后才除p²−1；原三标记2挠好盘给r=k+u−1，得v₃(H_*−1)=3k+2u，首位=(Z_*−1)/3^k=−(p+1)/3^k≠0。原active角乘积G₃使(2p log₃B_*−3log₃G₃)/3^(2k)=−1 mod3；因此实际邻位或原p-active分母位至少一边不全深。若邻位全深，同一active位另给指定三进Tate交换子非零。r3/j6/全尾均付；浅层补偿、p正负号与深正一存在仍未排。
+
 - **原非CM前驱的二阶Hecke源与完整两层射线单位**：[R1689](results/R1689-original-divided-Hecke-predecessor-and-two-layer-ray-unit-wedge.md)在t=v_pη≥2使真实前驱的同Hasse高权奇投影成为level36的O[ε] Hecke二阶模；固定权四Weston（保有限例外）与split迹给full H¹(K,W/p²(λ))自由秩一。有限Gras满群、原两层Robert范数及θ=ω/λ反投影构成唯一整类，commutator读惰Frob无1/2或除剩余度，有限全尖Sturm恢复原负列。与R1687正列共同进入完整N_i/D_i；未知1+p单位仅在共同首根并全行同缩后消去。指定楔非零、Fp公共数字与两导零支及浅支修正仍待。
 
 - **原分母与全部真实相邻位乘积的精确非零首位**：[R1690](results/R1690-original-exact-joint-depth-of-denominator-angles-and-actual-neighbour-product.md)对同一U=pV逐全部位证明b=p²b_VB_*，B_*为所有且仅真实偶深阶p相邻位的乘积。保精确Tate角c_i²=(p−k_i)²及全部p²幂因子，H_*=B_*^(2p)/∏_N i^[m_i(p²−1+3c_i²)]在1+pZp且v_p(H_*−1)=2s−3，其首位准确为(J−1)/p^(2s)的1/5非零。s3全部高尾已付；旧h_i全零仍有下一层同支撑关系。若全i+1被p^(2s−2)整除，则v_p(B_*−1)=2s−4并迫真相邻位不太深；未迫深正一位或排原β_F零。
