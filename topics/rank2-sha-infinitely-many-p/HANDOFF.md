@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，11:29:04仍无执行端，未有新成功pull，旧/tmp副本已不存在。11:29全账户已知26未完jobs且queued计数竞争，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试原生/容量以恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，12:00重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。12:00全账户已知至少54未完jobs（有run首30 jobs页），未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -34,13 +34,13 @@ K−7类数一源保完整136属、双32及Hall；原负投影先2(1−c)，导�
 
 旧inert/H′四次角、全2/7/137/∞局部测试、单固定l嵌入及level32四分之一整核均已付，但原Π周期/指定identity仍欠；[完整此前证明链](HANDOFF-before-api-true-two-neighbor-whittaker-scale-20261201.md)逐字保全部条件与档链，不重做。
 
-固定d=5,685的完整genus Yd及quarter导4d校准均非挠，全部原32标和共同Gaussian Cκ的固定p费用已付，详细条件在[完整旧交接](HANDOFF-before-api-primitive-gaussian-max-cartan-cm-reference-20261201.md)。原split四次Katz式B0Kq=K0UqAq²、Uq真实5/q乘原相位（旧15/(2q)已纠正），bad迫Aq∈X²。固定K0≠0且原BDP/HT两标架完整抵消给vK0−vB0=0；垂直变量可先局部化再降整格恢复全Aq，未给非零。KS原g=1/(tσs)取modp(1,p)槽，任意深可整换低critical(2,1)；共轭J=(3i+j)/4局部−2d7²单位也未付全角收缩。**指定原CM投影/首矩非零仍是主门。** 含137全轴的真实136²剪切表已给无权二矩单位，原γ是同表χ(tt′)槽；有限pair非零尚未回该槽。逐剪切真γ投影仅原槽单位倍，且ord68成分不消；原外标的四Gaussian规范曲线中odd e秩≤1，只有原e2可rank≥2。
+旧d5/685固定genus及quarter导4d真非挠、共同Cκ费用保完整记录；原split四次Katz B0Kq=K0UqAq²，Uq真5/q（旧15/2q已改），BDP/HT两标框抵消使vK0−vB0=0，bad迫Aq∈X²。KS原modp(1,p)槽可任意深整换(2,1)，仍未付全角收缩。含137全轴的136²剪切表无权二矩unit，但原χ(tt′)槽仍欠；逐shear真γ只乘原槽单位、ord68成分不消。外标四Gaussian规范曲线仅e2可rank≥2。[完整公式、条件与档链](HANDOFF-before-api-original137-infinitely-many-prime-order-angles-20261201.md)。
 
 双惰q的native FS在两±1线上检测whole usual，bad⇒完整κq=0；原log/p首矩非零足够。E1 relaxed β/E7负点联合PT给W′unit，完整二阶=unit·WγW′。双star raw trace的K=A−B/Gauss=A+B−const，全行列迹0给原二阶仅差负号，保136/双32/Hall。HT两genus参考c_p=0已付；bad只迫两个unit陪集同余，Wγ仍欠。diagonal多损N=q+1且可恰损a；导28固定中心非零、GU+全标传输不能代原评值。真Weil/Whittaker匹配、Cartan cη=m/((1−ε)(1−ε⁻¹))及newvector digit均已付；两sphere/两Cartan单幅度估值2/φ，137/∞相位保留。[全部原式与条件](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)。
 
 ordinary ray：p全split KI、χ137(p)=−，q双惰、pa∥q+1。完整usual检测、sameq参考W′单位、CM étale提升log/p整性及Hall/136回度pa域均已证。去p单位后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，二阶仍单位×WγW′；同原137/双32的四普通方向只乘整群环单位，跨CM型比较未付。两Gaussian参考先由整MC得s=t，继由JLK全等变Robert determinant及真实relative核usual零、H²=O/π，得所有a≥1完整阵列X·unit。weight2 Cartan max-K点每η非挠，GZ给L′gη·Lgηχ−7≠0；原136投影仍Wγ。a1真cyclo参考F1=(W−(W*/p)N)unit，原137行F1·Jq、Jq aug0；真导数比与Wγ比较/非零未付。[全部原式与整格证明](HANDOFF-before-api-minus23-quartic-theta-fixed-real-unit-20261201.md)。
 
-Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一格、中心非零已付；Castella每η判据可用，原GKS仍欠。新固定F:y²=x³+35x由严格AFE得analytic rank1；sameq四点真检测。g=θuvη、h=θwvcη⁻¹给137/7η²/5η⁻²/4795；h′=θwvη⁻¹给1/959η²/685η⁻²/35全部中心非零。两137标属于不同tensor，非零不可挪给原类。另由完整Gaussian格AFE及Möbius本原筛，原137真Cartan genus点对几乎所有q的大odd本原角非挠；p>q^(2/3+δ)时全纯p角同样成立，q/137/双32/7测试全付。但特征0高度不能付ϖ-index或原Wγ模p，moving Kummer交集未证。固定−1 mod28筛已给≫x/logx个q/p、p>x^.67；删AFE异常后真纯p角原137点非挠，p无界。此筛仍未付p普通、χ137(q)负或moving Kummer。
+Gaussian三tuple整拆原E137及三aux，其whole usual零、两q Tamagawa各一格、中心非零已付；Castella每η判据可用，原GKS仍欠。新固定F:y²=x³+35x由严格AFE得analytic rank1；sameq四点真检测。g=θuvη、h=θwvcη⁻¹给137/7η²/5η⁻²/4795；h′=θwvη⁻¹给1/959η²/685η⁻²/35全部中心非零。两137标属于不同tensor，非零不可挪给原类。共轭h′四refinements的真GKS分别单支非晶且独立，含精确Katz临界Euler与2处cond2显式test；原h四exp*仍全0。另由完整Gaussian格AFE及Möbius本原筛，原137真Cartan genus点对几乎所有q的大odd本原角非挠；p>q^(2/3+δ)时全纯p角同样成立，q/137/双32/7测试全付。但特征0高度不能付ϖ-index或原Wγ模p，moving Kummer交集未证。固定−1 mod28筛已给≫x/logx个q/p、p>x^.67；删AFE异常后真纯p角原137点非挠，p无界。此筛仍未付p普通、χ137(q)负或moving Kummer。
 
 ## E219：较小原扭曲地方
 
@@ -52,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original137-infinitely-many-prime-order-angles-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-four-actual-conjugate137-diagonal-classes-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original137-infinitely-many-prime-order-angles](results/R1082-infinitely-many-prime-order-angles-of-the-original-137-genus-heegner-point.md)：固定−1 mod28的mean BT给≫x/logx真q/p对、p>x^.67；删AFE异常后全纯p角原137点非挠，p无界。未加moving Kummer或p普通，亦未付ϖ-index。 正文28ddb54086e52cdd7f45ff6332dcf7e4d0a5c9b1；执行端不可用期间依根8/17以Contents小文本发表。
+[four-actual-conjugate137-diagonal-classes](results/R1082-four-noncrystalline-diagonal-classes-in-the-conjugate-137-tensor.md)：共轭h′四refinements的真GKS均非晶且独立，Katz Euler与2处cond2局部积分已实算证明；原h四exp*仍全0，原strict类非零待。 正文092e8e04c8ad7bb0824ffcd8e717df8592b2eba4；执行端不可用期间依根8/17以Contents小文本发表。
