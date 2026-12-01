@@ -686,3 +686,5 @@
 - [释放旧rim的三维厚帽与原极最大内距](results/R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md)。
 
 - [Cubic全体四面体共同手性后的真实一次改变](notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md)。
+
+- [Cubic真实材料依赖时间分母程序](scripts/r938_real_material_time_poles_on_the_entire_previous_cubic_sphere.py)。

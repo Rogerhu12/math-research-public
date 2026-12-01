@@ -136,6 +136,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [Cubic全tetra共同手性真1](notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md)：1/31/7、η1.017557/κ1.767282/球1.806815；新全partner图额外独像下0，但真实886面闭链与材弦保原两幅严证。有限材料全时eigen区间[.3176106,2.0178637]未含native舍入转移，非全材料certificate。
 
+- [Cubic真材变时间分母](scripts/r938_real_material_time_poles_on_the_entire_previous_cubic_sphere.py)：精确接官15549458641真1全q，分母(1+((s−focus)/width)²)(1+(s+x(p))²)真实进入位置及六jet，离开旧有限poly+单横伸张类。两网/双积分/native两端/全参数有限材料包共同检查，实际返回待收。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
