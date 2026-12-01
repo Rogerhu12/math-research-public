@@ -50,7 +50,7 @@ B1 Gaussian46587462699已保存档15457776941/48664B，末print误把flush传jso
 
 [B0实际首支](notes/2026-12-01-r940b-multitime-cartesian-corrections-on-the-first-returned-energy-path.md) run46575635667真0，完整q/原费保note；η.050575/κτ.982676，有限材仅.008880×sampleD。原四标像差首导仍以嵌入为前提，不能冒全族达标。
 
-B0后继五件43e8d4a接此完整原首父：全材料轴转/三世界平移/单位速压弦、完整多时XYZ与两序球曲率同修；纯转和真空间各存，样本大幅不授全资格。
+[B0真大摆](notes/2026-12-01-r940b-large-material-rotations-and-whole-space-motions-on-the-first-trajectory.md) 46586296460/档15459006910/1710905442748ns，真0空间0材料；原父η.050573/材比.008410。已存大种[25,0,1]幅.309942×sampleD但η33.499/κτ11.266/球1.05；另纯重标η32924.87。后续承真实大种与稳定父分列，不授宏族资格。
 
 ## R940C：固定显式g与全XYZ后继
 
