@@ -391,3 +391,5 @@
 已证明：移动Gaussian有限cuspidal type任一整格的约化是绝不可约Aug(k[P¹])/k1；Hall分量Nakayama给O[Y]/((Y^m−1)/((Y−ε)(Y−ε⁻¹)))。真Cartan原始向量r和对偶λ满足λ(r)=m/((1−ε)(1−ε⁻¹))，投影分母估值M−2/φ(p^a)，约化真读全circle数位与两端差。Nelson任意Eichler水平的经典Shimizu核经两侧独立实际整平移生成r⊗λ；改概率尺度时仍保q(q+1)，未声称全局CM评值本原。 [完整证明](results/R1082-the-exact-integral-cartan-projector-in-the-moving-gaussian-cuspidal-type.md)。
 
 已证明：真实compact三线范数J=(q+1)/q³，含全部Ad/ζ后βtri=1/(q+1)²；两本原Cartan配对各为cη(q−1)/(q+1)。保原raw trace q(q+1)与Gaussian新向量真实Whittaker/Rankin范数后，相对平方=[q(q+1)/((q−1)cη)]²，估值4/φ(p^a)（单局部幅度2/φ），无隐藏额外moving Ad因子；其余全局137、∞相位与原γ周期仍待。 [完整证明](results/R1082-the-squared-moving-prime-comparison-for-two-old-spheres-and-two-primitive-cartan-tests.md)。
+
+已证明：真实level32q²模形式整同余fη≡f+q^(κ−1)Vq²f，把midpoint newvector映到原两端s0−s∞；绝不可约约化证同一实际curve上饱和。完整T迹除h(1−ε)(1−ε⁻¹)给本原r_g，其约化是全digit旧球和的共同单位倍，保所有136/双32及每父Artin原点。PT已付sameq参考使每个η的原max-CM值单位，未除T迹估值恰2/φ；target值modp非零恰原导数非零，不从平方取相位。 [完整证明](results/R1082-the-primitive-moving-gaussian-form-on-the-maximal-cartan-cm-packets.md)。
