@@ -1,0 +1,21 @@
+{
+  "source_commit": "a03fcb7313145fec231a9174d7f272eb02934043",
+  "read_after_recovery": "99ae4402df1d741aaae198ab185cc3ba5dd1f116",
+  "inputs": {
+    "tensor.npz": {
+      "run": 46446943906,
+      "artifact": 15391484434,
+      "sha256": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07"
+    },
+    "cap-field.npz": {
+      "run": 46445950602,
+      "artifact": 15391678210,
+      "sha256": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77"
+    },
+    "cartesian-cap-basis.npz": {
+      "sha256": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    }
+  },
+  "metric_relative_bound_source_R153": 5.590867e-07,
+  "source_is_finite_numeric_geometry": true
+}

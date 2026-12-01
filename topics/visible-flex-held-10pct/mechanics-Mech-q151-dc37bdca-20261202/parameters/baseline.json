@@ -1,0 +1,41 @@
+{
+  "session": "Mech-q151-dc37bdca-20261202",
+  "height_mm": 150,
+  "diameter_alternative_mm": 150,
+  "thickness_mm": 0.6,
+  "E_MPa": 1300,
+  "nu": 0.38,
+  "E_range_MPa": [
+    1100,
+    1900
+  ],
+  "D_model_interval": [
+    2.9798748,
+    2.98005629
+  ],
+  "phase_step_deg": 0.1,
+  "period_deg": 180,
+  "held_radius_over_D": 0.1,
+  "thickness_errors_mm": [
+    0.02,
+    0.05,
+    0.1
+  ],
+  "thickness_modes": [
+    2,
+    4,
+    6
+  ],
+  "height_table_mm": [
+    150,
+    300,
+    500
+  ],
+  "thickness_table_mm": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "parameters_are_measured": false
+}

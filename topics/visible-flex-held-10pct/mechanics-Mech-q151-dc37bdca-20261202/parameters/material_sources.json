@@ -1,0 +1,129 @@
+{
+  "baseline": {
+    "material": "stress-free SLS PA12, isotropic linear plane stress, geometrically nonlinear",
+    "E_MPa": 1300,
+    "nu": 0.38,
+    "height_mm": 150,
+    "wall_mm": 0.6,
+    "E_sensitivity_MPa": [
+      1100,
+      1300,
+      1900
+    ],
+    "height_grid_mm": [
+      150,
+      300,
+      500
+    ],
+    "wall_grid_mm": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "one_percent_screen": 0.01,
+    "r153_target_metric_op_bound": 5.590867e-7,
+    "q151_pole_height_model_used": 2.463835928967381,
+    "r152_global_curvature_per_model_bound": 3.25,
+    "r152_cap_including_flattened_annulus_curvature_per_model_bound": 0.755
+  },
+  "tensile_specimens": {
+    "authors": "J. J. Slager, B. C. Earp, A. M. Ibrahim",
+    "title": "Influence of Build Orientation and Part Thickness on Tensile Properties of Polyamide 12 Parts Manufactured by Selective Laser Sintering (2024)",
+    "journal": "Polymers 16(16), 2241",
+    "url": "https://doi.org/10.3390/polym16162241",
+    "location": "Sections 2.1–2.2 and Tables 1–5, thin specimens",
+    "specimens": "D638 Type V; neat PA12, Formlabs Fuse 1, one build, constant hatch, 30% refresh; 0.8 mm nominal, 12 specimens manufactured per orientation",
+    "orientation_convention": "First letter = pull direction, second = normal to long thin edge in printer coordinates",
+    "orientation": [
+      "XY",
+      "XZ",
+      "YX",
+      "YZ",
+      "ZX",
+      "ZY"
+    ],
+    "E_MPa": [
+      1383.5,
+      1135.3,
+      1546.7,
+      1100.9,
+      1130.7,
+      1252.5
+    ],
+    "nu": [
+      0.399,
+      0.374,
+      0.402,
+      0.357,
+      0.359,
+      0.408
+    ],
+    "yield_0p2pct_offset_MPa": [
+      26.2,
+      18.2,
+      23.6,
+      19.4,
+      17.8,
+      16.4
+    ],
+    "UTS_MPa": [
+      38.1,
+      27.8,
+      36,
+      27.8,
+      22.1,
+      20.5
+    ],
+    "elongation_at_break_percent": [
+      7.8,
+      6.5,
+      6.6,
+      5.5,
+      3.3,
+      2.7
+    ],
+    "published_means": {
+      "E_MPa": 1258.3,
+      "nu": 0.383,
+      "yield_MPa": 20.3,
+      "UTS_MPa": 28.7,
+      "break_percent": 5.4
+    }
+  },
+  "cyclic_relaxation": {
+    "authors": "M. Kadkhodaei, M. Pawlikowski, R. Drobnicki, J. Domański",
+    "title": "An experimental and theoretical investigation on the hyper-viscoelasticity of polyamide 12 produced by selective laser sintering",
+    "journal": "PLOS ONE 19(7), e0304823 (2024)",
+    "url": "https://doi.org/10.1371/journal.pone.0304823",
+    "scope": "Monotonic, cyclic and relaxation test data. Figure 5 reports 25 cycles at two rates; no life prediction for q151."
+  },
+  "manufacturing": [
+    {
+      "source": "Formlabs Fuse Series SLS Design Guide",
+      "url": "https://formlabs.com/white-papers/fuse-series-sls-design-guide/",
+      "vertical_wall_mm": 0.6,
+      "horizontal_wall_mm": 0.3,
+      "drain_holes": 2,
+      "drain_hole_min_mm": 3.5
+    },
+    {
+      "source": "Form Now, Nylon 12 SLS, DFM at a Glance",
+      "url": "https://now.formlabs.com/resources/nylon-12-sls",
+      "service_wall_min_mm": 0.8
+    }
+  ],
+  "imperfection_buckling": {
+    "authors": "A. Lee, F. López Jiménez, J. Marthelot, J. W. Hutchinson, P. M. Reis",
+    "title": "The Geometric Role of Precisely Engineered Imperfections on the Critical Buckling Load of Spherical Elastic Shells",
+    "journal": "Journal of Applied Mechanics 83, 111005 (2016)",
+    "url": "https://doi.org/10.1115/1.4034431",
+    "scope": "Pressure-loaded spherical shells with prescribed dimple defects. No knockdown factor transferred to q151."
+  },
+  "shell_law": {
+    "authors": "M. Pezzulla, N. Stoop, X. Jiang, D. P. Holmes",
+    "title": "Curvature-driven morphing of non-Euclidean shells",
+    "journal": "Proceedings of the Royal Society A 473, 20170087 (2017)",
+    "url": "https://doi.org/10.1098/rspa.2017.0087"
+  }
+}
