@@ -103,3 +103,5 @@
 - [R1266](R1266-a-regular-section-clock-and-complete-Cartesian-quarter-bank-data-for-the-four-spatial-collars.md)：正则截圈钟与全部实际Cartesian quarter-bank数据；全metric/管未付。
 
 - [R1267](R1267-a-moderate-fixed-parameter-gives-a-complete-thick-tube-and-the-same-conformal-reduction.md)：固定B=1/256全几何管与实际conformal reduction，µ未解。
+
+- [R1268](R1268-planar-material-sections-with-two-exact-rows-are-quantitatively-rigid-at-one-part-per-million.md)：两横行精确的任意平面截圈定量近刚性；真实空间截圈继续。

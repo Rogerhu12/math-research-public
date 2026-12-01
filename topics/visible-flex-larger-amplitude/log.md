@@ -555,3 +555,9 @@ ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.30181
 新固定B=1/256整曲线四quarter centered误差<.05，全部短中远normal chord付center reach≥.445，真整tube D0<1.975/reach≥.215/八标δmat>.4999/δE>0；R1262模数径调在新h>.534、Cr>.639上重付，µ仍欠，无数值执行。
 
 本条公共Actions真实CLI pull于2026-12-01T11:09:27.026241+00:00至939df4034488b965bf9dffceaed90539458ce8dd后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1268 — Astra-larger-e4e2a2bf-20261126
+
+全平面材料截圈且两横向Gram精确时，真正全自由中心/截圈/角钟在1ppm纵误差及reach下，单一E3对齐全材料误差<5800η；B=1/256版<6600η。涵盖非凸/平直段与反射，不排真空间截圈或两行仍误差类。
+
+本条公共Actions真实CLI pull于2026-12-01T11:09:32.829523+00:00至b63a7f9f5aac912c55eecbd6208a2e8271228b65后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
