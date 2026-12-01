@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T11:19:23.032834+00:00在公共Actions临时partial sparse clone真实git pull --rebase至42d70093fb1235d9540d9c4de97310394a7355d0；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T11:19:26.255056+00:00在公共Actions临时partial sparse clone真实git pull --rebase至50558abcc993bdbb41439090c86bde0f41c585f0；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -125,3 +125,5 @@ root于2026-12-01T11:19:23.032834+00:00在公共Actions临时partial sparse clon
 - **R1268。** 平面截圈且两横行精确时，η≤1ppm及reach使全材料距初始刚像<5800η（B=1/256版6600η）；不排非平或两行近似类。[手证](results/R1268-planar-material-sections-with-two-exact-rows-are-quantitatively-rigid-at-one-part-per-million.md)。
 
 - **续接205。** 完整状态与195/200历史链、全部实际publication/原父/准备职责见[checkpoint205](https://github.com/Rogerhu12/math-research-public/blob/4f22f39a1fc668500f21ea02abddd784cbf15ae7/.github/publication/visible-larger/session-checkpoint205.json)。Run163正写全period三Cartesian输入，一次设计后冻完整F0/g；尚未science启动。
+
+- **R1269。** 三唯一平移控制使完整非平空间截圈精确闭合、横长ρ且r(0)+r(π)=0；小域保持嵌入和p>.95，四quarter含真affine anchor，释放两个高角频物理函数。六低period约束保留，whole bank共同g、旧reserve/全管仍欠。[证明](results/R1269-exact-spatial-transverse-closure-from-three-unique-translation-controls-and-the-full-bank-interface.md)。

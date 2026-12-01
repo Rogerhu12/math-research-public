@@ -161,3 +161,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## ACTUAL205 — original unit2 resumed; new whole torus input continues
 
 原unit1/receipt 404在POST前；实际bootstrap46631561547于10:56:51经CLI返回unit2/run46631625352，原S/A/O与完整raw/ledger均不改，不重跑旧单元。详[实际续接](notes/2026-12-01-run160-unit2-actual-complete-parent-recovery.md)。Run163由R1267启发，真周期三Cartesian场、8有限点cardinal约束，一次共设计后严格冻完整F0与g；自由空间截圈R1269/wholebank方程同步推进，无科学提前执行。
+
+## R1269：完整空间截圈两函数已打开，继续真实全bank
+
+[完整证明](results/R1269-exact-spatial-transverse-closure-from-three-unique-translation-controls-and-the-full-bank-interface.md)对Y=Uη+Z、||Z||∞≤.001用严格凸的整圈距离势之唯一三维平移控制a，得U=(Y−a)/|Y−a|的真实平均零，再积分成完整闭截圈；横长ρ、两端材料均值r(0)+r(π)=0精确。||Zv||≤.001时p>.95，投影单调保持嵌入。四quarter使用d=Γ(π/2)−SΓ(0)，无需raw镜对称；两高角频函数分别调p/b，六低period约束及旋转gauge明确。这里只闭合每个实际截圈，并接全真实CK/二jet接口，未闭全纵bank，未给新截圈旧reserve或全reach常数，亦无共同g收敛。继续非平三维全period物理bank，不回到R1268已排的两横行精确平面类；Run163全三维有限位置输入正在准备真实原预算科学执行。
