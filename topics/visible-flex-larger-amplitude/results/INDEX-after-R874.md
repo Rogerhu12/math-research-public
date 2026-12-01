@@ -153,3 +153,5 @@
 - [R1289 — Planar cuff poses and nested thin donors](R1289-planar-cuff-pose-bounds-and-the-vanishing-motion-of-uniformly-thick-nested-thin-donors.md): 真实有限距离、全reach与明确嵌套类的位移消失；不排宽肩或一般构造。
 
 - [R1290 — Finite escape of every single real negative-band branch](R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md): 实际十波的全period解析界；不含换支broken-ray或全共同g结论。
+
+- [R1291 — Two ruled annuli in the initial ten-wave metric envelope](R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md): 真两平窗口与全厚度/初g包；严格区分完整比较场与待构造共同g。

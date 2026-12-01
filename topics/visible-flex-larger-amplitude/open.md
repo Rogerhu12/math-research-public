@@ -159,3 +159,7 @@ Run124按根15只退已完可复算报告：仅三个真正完整成功退出的
 ## R1290：十波真负K单支的完整有限离开界
 
 真实periodic Bishop框、β/κ/变号torsion全部解析核准。β全period上的小角集合与单支单调性给每周期角增量>27/800；固定闭band总角宽<29/7，故任何保持同号的真实branch不能停留123L/10。结论含glancing但不假其任意数据唯一，不排fold换支的broken ray，不给全散射映射或实际ρ=.4的核/刚性。[完整证明](results/R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md)。
+
+## R1291：两条真实平环及严格初始设计包
+
+固定d=1/2048，真实两个宽1/1024平直截弧；全相同一闭比较F和6jet、全signed normal product/reach≥.317、初D<2.800035、全D<3.1191、δmat>.626/δE>.153已证。新初g距十波<1.87e−5、初位差<4.59e−6，原四标精确，进入R1287条件包；比较场终纵Gram真差>1.8明确。负/正邻肩的全q符号、平环式(A+Bx)²ds²+σ²dx²和完整三world period都是实际接口。全曲肩匹配与全横返回仍欠；这是新构造输入，不改Run165源参。[完整证明](results/R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md)。
