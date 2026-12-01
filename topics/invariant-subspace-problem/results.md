@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4259. 已证明：一般311整个𝒟0的whole V零面ordinary排除，整J支付V。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-whole-moment-zero-true-N2-and-three-mean-ordinary-exclusion.md)：真N2保Xi系数和首jet平方，完整三mean给两因子；无q逆的weighted式及常数36建立非循环单位链，R1常数6/第二因子完整Q4-N7与11阶伴随逐源返回，两ordinary式乘法接合给1∈I+(𝒟,V)。全部δ²/原定义厚度保，Xi及其余高源未闭，0数学执行。
+
 - **4258. 已证明：strictsum2准确J0=0面的实际两二次CRT及第一整支ordinary排除。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-true-mean-CRT-and-first-whole-quadratic-exclusion.md)：同D全矩阵/真weighted mean给ab，同节点P/H给共同理想1；原τ(UE)与SN的六次/九次以完整模11及15阶伴随排第一整支，整I0付a/A，第二完整二次b保全零头及nil。仅比值Artin纤维≤2，原K/位置/δ/幅度/28与J0开图仍开，0数学执行。
 
 - **4257. 已证明：一般311整p0真BC权恢复、完整二阶位置依赖与首一t二次。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-actual-BC-weight-recovery-second-position-redundancy-and-global-monic-two-base.md)：真BC及cof多项式恒等恢复a=apos；完整Schur差给R2C∈(Qpair,Rell)。P0生成首一Qt且全部权/位置/nil差保，Qt商上全25原源；实际N3对称式保原父费用。初始自由2不迁物理局部化，1−2a边界仍保，0数学执行。
