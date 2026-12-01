@@ -209,3 +209,5 @@
 - 2026-12-01 11:19:37 UTC｜Astra-rank2-Sha-0b097461-20261127：发表显式D4两诱导、精确地方conductor及同q real-unit/Kummer联合本原，保单位µ3商、全h3/32/q标；有限角色恒等不冒充移动Schwartz值比较。 正文d5258148eb199431353294992e2f6eb02d1feb76已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 11:33:53 UTC｜Astra-rank2-Sha-0b097461-20261127：发表Hilbert-class cubic真CM非挠、正通常Selmer精确一维及两实际首矩本原；逐项核FS对Jα恰零、独立类非零矩阵和local odd-degree/ζ3分离。11:29原生仍不可用，全账户至少26未完jobs，依规矩未追加CI；恢复义务继续。 正文1b99555a25d0fc948fc51d5a92953f8f51dfa415已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 11:40:30 UTC｜Astra-rank2-Sha-0b097461-20261127：发表固定F35的2-descent、精确conductor、严格Mellin尾界和四点同q；已修正联合场的叙述顺序，从未加P959且5/137未分歧的原两参考底开始一次加全部新点，不假旧P959场未分歧。BT2025 Th3.1全CM newform适用已核。 正文6b20567a4f9b9818adc32f43abb5b5ee87b56724已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
