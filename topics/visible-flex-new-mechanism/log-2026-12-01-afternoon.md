@@ -536,3 +536,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根全文核9e5d26全空间H/slab及短弦传播、27a054完整恢复/真实位形/接受/保存、cfgc5ee/WF7def；长输出截断处另读全部entry尾与完整配置（仅省静态旧hash表）。旧fields函数确认第四值是负λmin，接受保护99%下谱方向正确。
 
 原Helix11官15505792434/483368B/SHAbae68963…，全部11maps64c587ad…/568416703527ns和失败前setup原费完整同档继承，无科学重算。新6个对称B与λ由同一LP联合，|λ|≤.5且B行和<1给globaldiffeo，实际位置+六迹与前后两GLmoment同变；先真实峰、再所有受影响旧/新time×两整网，全部端材料有向Box重读，真终像若改另算free_normal。论文的精确分段三点Gauss恒等不当浮GL4/8误差证。
+
+
+## 2026-12-01 — H87两独立材料各真2与整D后厚度失败
+
+<!-- reviewed-publication-key: r935-two-actual-time-resolved-spatial-window-returns-on-their-separate-fixed-materials -->
+
+根实际读取job142756083888/142756084472的ACTUAL_TIME_RESOLVED_COMMON_WINDOW及正式上传，head dac5615b8ebce67f560f450b67ae3e227bf031ca。m2/0实际2/144、17742925807ns，官15507050808/110352B/SHA0bc0caa85d67f43fbba5de9889a6ce332eb80d3c4f884b3eb1a3815a85660b80；new3/1实际2/156、90005814344ns，官15507181133/111449B/SHA744c6eafeff05623bf528ada2406e21526a30cf258ffe598b85e9366e133478d。
+
+两真实固定材料独立、两手性定向端界和有限配准是不同证可任意先后；全D半径重读κ/有序球均不合格。新严材下十进制分别向下.27569689与.19333495，不能把后者四舍五入到.19333496作严格下界；原两独立parent5/11与原科学费保留。
