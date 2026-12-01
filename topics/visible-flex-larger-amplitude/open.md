@@ -133,3 +133,5 @@ Run160 unit2三原小件独立reader已准备：原science46631625352与保留�
 对Run165十波同一初g、全闭实际C²等距族，C¹(C²)或文中明确较弱Hölder时间正则使全平均曲率守恒。完整全torus恒等式约束正signed横曲率p与真实torsion b；半周期scalar p对称（不假平截圈）迫b=0、由两独立真实曲率向量迫p=1，开闭论证付全期世界刚性。原完整两横行近似ppm和平面类结论不被偷换；不排无对称真实分支或任意C²仅连续族，未付1ppm误差floor。二阶角频例仅满足所列积分条件；该二阶式在已具全period的线性GC核上本来成立，不冒新全核排除。[完整证明](results/R1288-an-exact-circular-tube-flex-must-break-half-period-symmetry-of-transverse-curvature.md)。继续真正不对称空间截圈与全共同g。
 
 Run105按根15只退已完可复算报告：仅原自然完整退出的一个派生报告；原数值失败结论保留。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run105-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
+
+Run108按根15只退已完可复算报告：仅原自然完整退出的一个派生报告；原数值失败结论保留。全源参、实际run、原whole身份、历史独立输入与活父保护；[完整恢复链](notes/2026-12-01-run108-completed-reports-retirement.md)，净量由本次实际receipt/整题census给，不重计旧退件。
