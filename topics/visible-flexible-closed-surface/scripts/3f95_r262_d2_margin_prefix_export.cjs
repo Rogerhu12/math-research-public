@@ -7,10 +7,15 @@ const full = require('./3f95_root_material_margin_d2_band.cjs');
 const observer = require('./3f95_r262_d2_planar_band_observe.cjs');
 const pack = require('./3f95_r262_d2_planar_band_export.cjs');
 
-function main(directory) {
-  const physical = prefix.build();
-  const parent = full.build();
+function main(directory, prefixSource=prefix, fullSource=full, literal=false) {
+  const physical = prefixSource.build();
+  const parent = fullSource.build();
   const parentSHA = observer.coefficientDigest(parent);
+  if (literal && (parentSHA !== full.registered ||
+      observer.coefficientDigest(physical) !== prefix.registered)) {
+    throw Error('portable trig did not reproduce both registered physical archives: ' +
+      parentSHA + ' / ' + observer.coefficientDigest(physical));
+  }
   let count = 0;
   if (physical.panels !== 216 || parent.panels !== 224 ||
       physical.n !== 96 || physical.angularCutoff !== 40) throw Error('unregistered layout');
@@ -39,3 +44,5 @@ if (require.main === module) {
   if (process.argv.length !== 3) throw Error('output directory required');
   main(process.argv[2]);
 }
+
+module.exports = { main };
