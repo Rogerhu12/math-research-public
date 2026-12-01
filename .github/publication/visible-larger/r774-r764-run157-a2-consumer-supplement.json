@@ -1,0 +1,598 @@
+{
+  "schema": "r774-r764-run157-a2-six-file-bounded-consumer-supplement-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "basis_main": "39e719bfed3dffb64ea2dd49150fed0bc5089a60",
+  "basis_root": "f9934601adb42296814a85570319b2b2721b0dca",
+  "current_readmes": {
+    "root": {
+      "bytes": 11330,
+      "git_blob_sha": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2"
+    },
+    "topic": {
+      "bytes": 3008,
+      "git_blob_sha": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    }
+  },
+  "readme17": "The author added environment-interruption retry/continue/HANDOFF requirements. Clause15 remains byte-for-byte part of the previous complete README. The original manifest's older README pin records its historical review; current publication uses the new approved root pin.",
+  "proposed_a2_commit": "Not asserted; root alone will bind these reviewed full blobs to an actual A2 commit.",
+  "original_scientific_source": "7255a38d9031b52be2c1971e4ce256a00c78c9ec",
+  "original_root_run": "46570754223",
+  "supplements": {
+    "R774": {
+      "prior_bounded_review": {
+        "role": "Complete bounded R774 output consumer and true-input review",
+        "path": ".github/publication/visible-larger/r774-ended-reproducible-output-consumer-review.json",
+        "name": "r774-ended-reproducible-output-consumer-review.json",
+        "bytes": 82734,
+        "sha256": "0f196f299255ce3884bb4ced199b0f773c6167d14ca708983e8b50187fd31196",
+        "git_blob_sha": "ed9a84946a6331df7c71f1979fd34296e9902b33",
+        "counts": {
+          "whole_files": 274,
+          "whole_utf8_bytes": 7368370,
+          "exact_matches": 0,
+          "current209_request_metadata_unchanged": true,
+          "current_run157_six_scientific_files_metadata_unchanged": true,
+          "current_run157_thirteen_match_complete_manifest": true,
+          "current_run156_ten_files_metadata_unchanged": true
+        },
+        "scope": "All 209 current request/followup files verified at actual f08b773; 39 complete prepared Run154/155/157 closure files; 10 complete Run156 closure files; 15 complete adjacent R774-R778 sources/controllers; plus the complete current 18874-byte Run157 administrator replacing the older prepared variant. All whole bytes are hashed and searched for each target full path, basename, current/original Git blob and SHA256. This is a bounded declared review, not a claim about every possible historical or future consumer.",
+        "dynamic_input_analysis": [
+          "R774 retry main has only --mode left|common and --folder NEW_BRANCH_OUTPUT. It initializes previous={} and prolongs an absent previous seed into zeros, then carries only the same run's in-memory coefficients through its original levels and phases.",
+          "The imported r764 interpolated helper reads generated level{idx}-phase{j}.f64 from the selected newly generated branch directory only when the optional fitted_chart_jet interface is used; it does not read any of the twelve archived JSON reports.",
+          "The standalone r740 args.input.read_text interface is under its own __main__; it is not invoked by imports in this original producer.",
+          "The R774 controller reads its own new scratch geometry-{lev}.json and stage-{lev}.json and copies them to public report paths. Its original-success report references are literal metadata in the index, not scientific input reads.",
+          "Later R777 imports retained R774 geometry and solver functions. Its I/O generates and reads its own fresh cap/geometry/stage reports and same-run coefficients; it does not load the twelve R774 archived JSON outputs.",
+          "Run157 current admin validates source/root/phase and actual same-chain parent artifact receipts. Its complete current code and all thirteen fixed scientific/administrative source identities were checked; it does not make any R774 archived report a parent or scientific input."
+        ],
+        "current_run157_manifest": {
+          "path": ".github/administrative/visible-larger-run157/run157-packet-manifest.json",
+          "bytes": 7051,
+          "git_blob_sha": "0de835fade9d3ef74cad0849c85404fc868806f6",
+          "sha256": "329c47bdf2cbea14eac71f28a9d636edf68ddb527b2b71bbd3841412bed290a7",
+          "whole_body_read": true,
+          "all_thirteen_current_path_identities_match": true
+        }
+      },
+      "individual_outputs": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-common-level-0-geometry.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 14992,
+            "git_blob_sha": "ce47cb35b749ca099957887ab1fcd2a766ab0ece",
+            "sha256": "40c0e4f6ff8ef376156545190b6c02a6625658dfa1b2f1eed683eebdd1feb10a"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 38370,
+            "git_blob_sha": "57053b23154807201dbc72072f59d53da32a216f",
+            "sha256": "39fe44f7188e1974fb498817528ca5e7dcf27e03c2ac780d5619363297c96e23"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-common-level-0.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 40674,
+            "git_blob_sha": "f6b565e8b109d10e272708954b84d3b9eef3749f",
+            "sha256": "7a4a649eec085666703c9623c8ffd53a35be1a331246ed1b4734e2c6f2566b0a"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 53837,
+            "git_blob_sha": "13aed6d665b40e708d247d245cea2f39f2483c8f",
+            "sha256": "2c10dded4b003fe7190bbc89790b8c4dc87537043bd604bcb27fc2385533c5e3"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-common-level-1-geometry.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 14856,
+            "git_blob_sha": "42cc102701ea58bf7e3007fa8269db923ffeaa66",
+            "sha256": "4335b25429675110f02dac36110b5fbf967f27c697f838efb513657cf667e05e"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 38334,
+            "git_blob_sha": "a7481c13cb7e9cc9a6f8bf3b868bc5f94e9152f9",
+            "sha256": "9e897a4af51997d94e6cddd14e52908bfaf9a4e0805567ddb29b5a5d91f9b67b"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-common-level-1.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 42700,
+            "git_blob_sha": "25cc09218016e75e0d648b67e988534d41c028a1",
+            "sha256": "50ae48028ee0692ac6e8730385934dbcb45dd078e6038a8545d3f692a993ff1d"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 53898,
+            "git_blob_sha": "23831793ccde9294e952481a6e17a5c7d6b27d44",
+            "sha256": "9529eea26816a1e41d67f6a1a9af59ec9fec923343761e12f7937907e23e78ec"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-common-level-2-geometry.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 15012,
+            "git_blob_sha": "0280841ede91a7e64f4173deb02b09c1b2a1f437",
+            "sha256": "af8a47e9d43074e4938c618a4578b3edcbf5d3b078f08a1330d4cc210f691eac"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 38393,
+            "git_blob_sha": "7179f7d20709e87bf5b876ca5c8a1a164b317f77",
+            "sha256": "2caadd0798eac50971f97dc5f3f6bcf07596cadd2412429c5f64c36a31616406"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-common-level-2.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 43137,
+            "git_blob_sha": "92d8f7f33cc69684adada64c3d129a6720b210a2",
+            "sha256": "dc37d8957b5d7b848c647823c63d60ce9979ab71d37e173106b2812ee9c4e8b4"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 54054,
+            "git_blob_sha": "642a9665b9e14da6a219ed37e1b75e428edcab17",
+            "sha256": "8c985bce93a99226fda4a1cd282abd4ba3b41eaab30c6564065c48db6fa60a94"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-left-level-0-geometry.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 14819,
+            "git_blob_sha": "b7350453817ef88315e8ed8309846b350203eda5",
+            "sha256": "523135d238a21b19d7157d1a7b28517063ab5f2e0d0c2101788fcd2532b6d52f"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 38047,
+            "git_blob_sha": "a81275909e1ef2c9682aa35f31b0c30369e58813",
+            "sha256": "f905829ae4d3b28204b0c92203557333160dd36b38f733f44ff3a0ac52d63c93"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-left-level-0.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 40244,
+            "git_blob_sha": "675046da6eabf2506c359fa26ba08740415ce08a",
+            "sha256": "49bd8f587f8d53faded9c061a3359105cf3ce9fa2b033c757b3bf9fe41894b45"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 51959,
+            "git_blob_sha": "ca07545f897333eadc78403de6132cd71ab11222",
+            "sha256": "ae5a5e3193662dd2f2a0e7436b0895b6b5450271724d9f9f395ed3bb3088fd11"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-left-level-1-geometry.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 14724,
+            "git_blob_sha": "71b62def7c2f7e7f6eb2c426ed4a33689a668fdc",
+            "sha256": "8b08e6be40e6e5bf38c9c55843eecba10341c457bceb74df2dce4c6d7b28b7ba"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 38060,
+            "git_blob_sha": "ca9b3f2f21887f9d4c37ee1d0629e5d10663f0d3",
+            "sha256": "f4e7603459b41f876d727954be94fb463fa7f3dadcb8d7787cb465268a823504"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-left-level-1.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 41646,
+            "git_blob_sha": "1c6d5d3b557d700916204f032caa058f3c0e64d9",
+            "sha256": "c4072d10983a522cad5213d5151d081713b0d835a01b64fe7d3aaa87cd31b4f9"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 52067,
+            "git_blob_sha": "65bdd2a73f0dca270acc65a884553f5b18619620",
+            "sha256": "08761691f3554eac56a9b1dcedd80cf4c191787a48aa5f502430bc2e4a17b3a2"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-left-level-2-geometry.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 14961,
+            "git_blob_sha": "0908bcbcfa7756516eecbc8c928a39a83faefbe1",
+            "sha256": "f4b98a788ba16439ba3235aa89870b2f2469fea1912b8abbbea41cdc9eb9d252"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 38158,
+            "git_blob_sha": "ee0cadeb9ee52c9f07ad039d90784c3b781bba31",
+            "sha256": "d81c513ffdc9c5bfe14a03337d28817ed186b4c1af987e1fbd819a21592073f2"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-left-level-2.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 42653,
+            "git_blob_sha": "2e81b37abf1ef53a01bc33242ab16d8252105ed1",
+            "sha256": "c16f45d2b7fc709ea4b2e6665d9b6069b4fbb7e7099796549b8a1498f4f2ad67"
+          },
+          "original": {
+            "commit": "795f30b106ddb9e1a387022d30aa4dd4bb35d788",
+            "bytes": 52335,
+            "git_blob_sha": "cc9bfbe274fb5d35f2b070c264b5220c29f4a898",
+            "sha256": "b5daeea2d39c6422da6c0f6d8485e47d3a31ffc827023eeab3fa3e64c6c4e818"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "path": ".github/administrative/visible-larger-run157/run157_admin.py",
+          "bytes": 19520,
+          "git_blob_sha": "9773c6551faeda08e01cdcd43ff244aa21985881",
+          "sha256": "a010a2a6abaf33534f00c51984306e7c297b98e5db4426ef0a4a6bc424030f6c",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/administrative/visible-larger-run157/run157_after_upload.py",
+          "bytes": 17692,
+          "git_blob_sha": "61c6cfb413aa3bfbdc211e33395cf86208a90f79",
+          "sha256": "c5967ce1565115a63927fd078a648a9fbd474f55df5f2a5e67a2d504e6fc4497",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/administrative/visible-larger-run157/run157_recover_original_uploads.py",
+          "bytes": 22574,
+          "git_blob_sha": "82d8a3ed19837ccee4bc9d90250de844fa60121e",
+          "sha256": "21577c9d4f181035cfc16185dae3fa4cbc13ae1d2a9c977478f0f797d63a2111",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/workflows/visible-larger-run157-recover-original-uploads.yml",
+          "bytes": 6842,
+          "git_blob_sha": "ab8dd71b114f62a013f039619da714ac910ff471",
+          "sha256": "10113aeb0457d09912006b594893a3dbd82f025a1905278a7d824576554e5f8f",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/workflows/visible-larger-run157-repair-bootstrap.yml",
+          "bytes": 9215,
+          "git_blob_sha": "b5b32031d83f999ea796e2d4d601087ef74b2adb",
+          "sha256": "55a2c985eb8319b87b31aa74858643682e8efaebe3e54668b5c0076a92eeb6ee",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/administrative/visible-larger-run157/run157-repair-launch.json",
+          "bytes": 459,
+          "git_blob_sha": "241527a78cc2887631b0289c01bd119ef49f234a",
+          "sha256": "1ae4fe3e89e44b230ec5ae0b58bd68733038c3bd3d000bdb648a9cb0fcda8728",
+          "whole_text_read": true,
+          "matches": []
+        }
+      ],
+      "counts": {
+        "full_files": 6,
+        "full_utf8_bytes": 76302,
+        "literal_tests": 74,
+        "exact_matches": 0
+      },
+      "scope": "The six exact proposed A2 files only; this supplements, does not relabel, the older bounded original-source review.",
+      "literal_search_definition": {
+        "for_each_complete_output": [
+          "exact path",
+          "exact basename after final slash",
+          "current.git_blob_sha",
+          "current.sha256",
+          "original.git_blob_sha",
+          "original.sha256"
+        ],
+        "additional_exact_literals": [
+          "46175515918",
+          "r774-shared-pose-retry-"
+        ],
+        "method": "Complete UTF-8 source string includes for each exact literal; no normalization, sampling or slicing."
+      }
+    },
+    "R764": {
+      "prior_bounded_review": {
+        "role": "Complete bounded R764 output consumer and true-input review",
+        "path": ".github/publication/visible-larger/r764-ended-reproducible-output-consumer-review.json",
+        "name": "r764-ended-reproducible-output-consumer-review.json",
+        "bytes": 90150,
+        "sha256": "b03d5951f8c12de99131eb40a77909e6c1c6d74cc7470deda0c213d8831d27c3",
+        "git_blob_sha": "1a64e87495a04b7da926e64229daf08bfdf5d40d"
+      },
+      "individual_outputs": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-fully_free-130-level-0.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 38342,
+            "git_blob_sha": "8ff3b9cd7d651f61deea5008c19721675c4cd853",
+            "sha256": "f7faf0fcb05be2d203e06d39b1e440c1d43a87673f21593d581d31b3da7d2b3f"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54202,
+            "git_blob_sha": "c4aad140425fcb8e22d1b00d184b6c583d2149a2",
+            "sha256": "371b67b05e6e5f6e34835f959357d79e97a18e7edc97e3d8bbac024eca7a2739"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-fully_free-130-level-1.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 41978,
+            "git_blob_sha": "0b29e3af44a562bc8581e5ce06fe3d3a8eaa80e5",
+            "sha256": "0f15bad9f00235db567d6bf03f9962df7582fbc931c64b8bb1864a3892f23d25"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54345,
+            "git_blob_sha": "e64a0b9c80866bafe4d1282c7e8b307e9c4cad11",
+            "sha256": "42d49d41276eb4b18fb9f0d974fc0c20a4afc25c3595f21d0fad876c8859694e"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-fully_free-130-level-2.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 41360,
+            "git_blob_sha": "31e34f4fd69b437c29d43769ac6419f4ce2db2b9",
+            "sha256": "b11c246c707f2103b9f7462a0eb41fa84910563ed40b2642825ee2a348c9a4a5"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54290,
+            "git_blob_sha": "515b3d0271fcabda3a721332188be2eb41d392a2",
+            "sha256": "291639d4f34bd10fefa609bf80098dd8180821f1d65121ecb491e23bd4e59d47"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-fully_free-140-level-0.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 38314,
+            "git_blob_sha": "e9c85d278a9680ebd995cade319270d35bd336f0",
+            "sha256": "86f60531775ddfb3f21c33eb1f4a1c0daad96327736438d4135618900e5dec7f"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54313,
+            "git_blob_sha": "e0c5a26b72995a91437c64e8e92a94f0735662b1",
+            "sha256": "89d6f2e208d7fcb326f28a1832067275d028a7a4d78eda0606dabd63642eeaad"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-fully_free-140-level-1.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 41440,
+            "git_blob_sha": "271ec25d2ae5ed2c520d238d1bc06722707c5bca",
+            "sha256": "420bf55f08d6279c24ae62eaf7412ee300798f61fe2044c06e7094698504bbfd"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54358,
+            "git_blob_sha": "4514503524ebdb8142fb0374c4bc731be35e09ee",
+            "sha256": "a2bc0f0e61bb0e06c17b5fe55477ad79d8a0cef599f177c3887f2d0c77ac90dd"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-fully_free-140-level-2.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 41665,
+            "git_blob_sha": "67a13f837a022fac0388047a3deb941ee93434b9",
+            "sha256": "45e70030265ad21267a73d41ad85766639fcf72a1efe9189758fd36270624c57"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54298,
+            "git_blob_sha": "560c0fcfe2f786e40d96c67bd6f90a83a8375b35",
+            "sha256": "19df6fde90724ecd9e0ec1ef31a8ea692e9b3f642976a9c8e5b5260b023e14d0"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-rigid_caps-130-level-0.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 24228,
+            "git_blob_sha": "3822058f7d08318c6e186a5c483f83d6b5bccf94",
+            "sha256": "42673c7bb58044985dd498ebf8b92e4d32ba60653b0d6c58eb6531a6f9386d50"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54416,
+            "git_blob_sha": "fee3763a2a2c969302a29ec62ec97b1fa70e7f81",
+            "sha256": "4567a40fe3d36bda7f07defe4e15e8e3bc725b94bd9d84c4033e202ac6157172"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-rigid_caps-130-level-1.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 25195,
+            "git_blob_sha": "ece9c04d788b3202ee9f9ea2123ed52f0002bd77",
+            "sha256": "b6947d68d93ec520386d8124caf2f7df140050a34644aed63a894ebf8f93baa6"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54403,
+            "git_blob_sha": "f98031f0d08e7f8784dd09f1c38214c6544df53f",
+            "sha256": "6b579e445207624b30e82c8ea97e43338a2338f8b5e685f2a7e5b7addc771353"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-rigid_caps-130-level-2.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 25682,
+            "git_blob_sha": "1a3d372bca8fb2a3f66dbd80750e5f02a931b8e8",
+            "sha256": "a695cd3c3f31edbd4cb69c2b059f83851b779ec8013ebd66838a42a5150548e7"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54644,
+            "git_blob_sha": "48690cd677c48b098c9b642ac1fdf73a70b47bc3",
+            "sha256": "ccbc4149c98dd1172466c94823c44ea98c83bbe305ce3c51a9b973f9cbed0646"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-rigid_caps-140-level-0.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 24241,
+            "git_blob_sha": "62f9def5fc8ef7135a9c8c5caa00368b148bc75a",
+            "sha256": "fe6472413ba0da0ec5125a093ee1d2679c07595bc0208a5d63dfbf0a5f6880e1"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54377,
+            "git_blob_sha": "4ff768d811094bd10b681b8745c083577df5d38e",
+            "sha256": "c7cf06427aae0ef2a7543df38ed92a26b48087a8828030959a5fb593a03450a3"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-rigid_caps-140-level-1.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 25253,
+            "git_blob_sha": "fbeae7437bfabb2a869d86c374d677ff39b47cab",
+            "sha256": "861b11c2543311b214395d6fddbd59aa8580555ffa5dbfe08593b32a9a311516"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54393,
+            "git_blob_sha": "84e202892ee5880ff575071bc8fe4f2ab91a1ab1",
+            "sha256": "1487447e1a8c366d2918409b395f910d83c18fbe347ac01d30c1f2eb7668c3fa"
+          }
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-rigid_caps-140-level-2.json",
+          "current": {
+            "commit": "f08b77388e4b1d39cb27a3e748585356bbe6a9cd",
+            "bytes": 25789,
+            "git_blob_sha": "e9300407a3d25e523194655bdfea38d8114ed154",
+            "sha256": "ce35f5c8e643a7ef652b01677584b44a6c34df4483035d41c7264ec72ada399e"
+          },
+          "original": {
+            "commit": "df08b6a9be5cd73386323f253b7e56ac27fcd906",
+            "bytes": 54599,
+            "git_blob_sha": "86968ac1592171d2bd9c84a2d19c9ca21bece1be",
+            "sha256": "613642e6dc73d08016bcb858c29571806b93496b045b276122f7b322d051e5c2"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "path": ".github/administrative/visible-larger-run157/run157_admin.py",
+          "bytes": 19520,
+          "git_blob_sha": "9773c6551faeda08e01cdcd43ff244aa21985881",
+          "sha256": "a010a2a6abaf33534f00c51984306e7c297b98e5db4426ef0a4a6bc424030f6c",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/administrative/visible-larger-run157/run157_after_upload.py",
+          "bytes": 17692,
+          "git_blob_sha": "61c6cfb413aa3bfbdc211e33395cf86208a90f79",
+          "sha256": "c5967ce1565115a63927fd078a648a9fbd474f55df5f2a5e67a2d504e6fc4497",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/administrative/visible-larger-run157/run157_recover_original_uploads.py",
+          "bytes": 22574,
+          "git_blob_sha": "82d8a3ed19837ccee4bc9d90250de844fa60121e",
+          "sha256": "21577c9d4f181035cfc16185dae3fa4cbc13ae1d2a9c977478f0f797d63a2111",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/workflows/visible-larger-run157-recover-original-uploads.yml",
+          "bytes": 6842,
+          "git_blob_sha": "ab8dd71b114f62a013f039619da714ac910ff471",
+          "sha256": "10113aeb0457d09912006b594893a3dbd82f025a1905278a7d824576554e5f8f",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/workflows/visible-larger-run157-repair-bootstrap.yml",
+          "bytes": 9215,
+          "git_blob_sha": "b5b32031d83f999ea796e2d4d601087ef74b2adb",
+          "sha256": "55a2c985eb8319b87b31aa74858643682e8efaebe3e54668b5c0076a92eeb6ee",
+          "whole_text_read": true,
+          "matches": []
+        },
+        {
+          "path": ".github/administrative/visible-larger-run157/run157-repair-launch.json",
+          "bytes": 459,
+          "git_blob_sha": "241527a78cc2887631b0289c01bd119ef49f234a",
+          "sha256": "1ae4fe3e89e44b230ec5ae0b58bd68733038c3bd3d000bdb648a9cb0fcda8728",
+          "whole_text_read": true,
+          "matches": []
+        }
+      ],
+      "counts": {
+        "full_files": 6,
+        "full_utf8_bytes": 76302,
+        "literal_tests": 74,
+        "exact_matches": 0
+      },
+      "scope": "The six exact proposed A2 files only; this supplements, does not relabel, the older bounded original-source review.",
+      "literal_search_definition": {
+        "for_each_complete_output": [
+          "exact path",
+          "exact basename after final slash",
+          "current.git_blob_sha",
+          "current.sha256",
+          "original.git_blob_sha",
+          "original.sha256"
+        ],
+        "additional_exact_literals": [
+          "46162184631",
+          "r764-corrugated-whole-"
+        ],
+        "method": "Complete UTF-8 source string includes for each exact literal; no normalization, sampling or slicing."
+      }
+    }
+  },
+  "dynamic_input_analysis": [
+    "The common module validates the immutable scientific checkout and the five request complete_sources. It reads same-chain actual parent receipt identities; current source/root bindings remain mandatory.",
+    "The after-upload module restores only complete actual artifacts described by the bound original control map and keeps their full members. Its scientific files remain the original fixed S; the digest change only normalizes full SHA256 spellings.",
+    "The recovery module hardbinds original run46570754223/1, root46570754223 and S=A7255a38d...; its twelve input raw artifacts are identified by exact original names, actual run metadata and whole archive digests. It never reads a R764/R774 report or arbitrary historical topic filename.",
+    "The recovery workflow checks out the fixed Run157 original scientific paths and the separate administrative directory. No scientific module is imported or run in its recovery job.",
+    "The push bootstrap reads only the dedicated administrative recovery request, validates C.parent=A2, reads actual ref/run metadata and posts the existing recovery workflow to A2. It does not execute scientific source or read scientific reports.",
+    "The inactive request contains only the original Run157 source/run identifiers and null administrative launch inputs. Root will fill only status, A2 and continuation_ref in the one active-request commit.",
+    "The root-admin config README pin update is a separate current-rule binding, not a change to S or its historical source identity. This six-file supplement makes no claim that an as-yet-unprovided new config Git identity was read."
+  ],
+  "current_targets_metadata_verified": {
+    "R774": 12,
+    "R764": 12
+  },
+  "source_and_evidence_metadata_verified": {
+    "R764_complete_sources": 11,
+    "R764_retained_evidence": 5
+  },
+  "no_universal_historical_or_future_consumer_absence_claim": true,
+  "no_scientific_execution": true,
+  "no_AST_or_fixture_or_preflight": true,
+  "no_refs_mutation": true
+}

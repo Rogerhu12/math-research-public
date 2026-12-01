@@ -9,20 +9,34 @@ KEY = "retire_reproducible_outputs"
 SCHEMA = "completed-reproducible-scientific-outputs-root15-retirement-v1"
 PREFIX = "topics/visible-flex-larger-amplitude/notes/r771-convex-meridian-46171324381-1-"
 
+# The original R771 family and its exact limits remain unchanged.
+# Additional families are individually reviewed ended generation chains.
+FAMILIES = {
+    46171324381: ("R771", 18, 385275, PREFIX),
+    46175515918: ("R774", 12, 340418,
+        "topics/visible-flex-larger-amplitude/notes/r774-shared-pose-retry-46175515918-1-"),
+    46162184631: ("R764", 12, 393487,
+        "topics/visible-flex-larger-amplitude/notes/r764-corrugated-whole-46162184631-1-"),
+}
+
 def prepared(item, publisher):
     cfg = item[KEY]
     spec = json.loads(publisher.source(cfg["spec"]))
     rows = spec.get("delete_entries", [])
-    if spec.get("schema") != SCHEMA or len(rows) != 18:
-        raise ValueError("The reviewed complete R771 retirement scope differs")
+    original_run = spec.get("actual_terminal_run", {}).get("id")
+    if spec.get("schema") != SCHEMA or original_run not in FAMILIES:
+        raise ValueError("Only the reviewed R771, R774 and R764 generation chains are supported")
+    family, count, total_bytes, prefix = FAMILIES[original_run]
+    if len(rows) != count:
+        raise ValueError("The reviewed complete " + family + " retirement scope differs")
     targets = {publisher.path_ok(x["path"]): x for x in rows}
-    if (len(targets) != 18 or sum(x["expected_bytes"] for x in rows) != 385275 or
-        any(not p.startswith(PREFIX) or not p.endswith(".json") for p in targets)):
-        raise ValueError("Only the eighteen ended original R771 outputs are selected")
+    if (len(targets) != count or sum(x["expected_bytes"] for x in rows) != total_bytes or
+        any(not p.startswith(prefix) or not p.endswith(".json") for p in targets)):
+        raise ValueError("Only the declared ended original " + family + " outputs are selected")
     for x in rows:
         if not 0 < x["expected_bytes"] < 100000:
             raise ValueError("Expected complete small original text outputs")
-    if (spec["actual_terminal_run"]["id"] != 46171324381 or
+    if (spec["actual_terminal_run"]["id"] != original_run or
         spec["actual_terminal_run"]["status"] != "completed" or
         spec["actual_terminal_run"]["conclusion"] != "success" or
         spec["actual_input_closure"]["external_scientific_files"] or
@@ -146,5 +160,5 @@ def check(repo, item, head, when, publisher):
         raise ValueError("The complete actual administrative receipt exceeds its reserved bytes")
     publisher.emit("completed_scientific_generation_chain_retirement",
                    files=len(rows), bytes=sum(x["bytes"] for x in rows),
-                   original_run=46171324381, scientific_execution=False)
+                   original_run=spec["actual_terminal_run"]["id"], scientific_execution=False)
     return {p:(len(raw),publisher.sha(raw)) for p,raw in originals.items()}, {cfg["receipt_path"]:data}

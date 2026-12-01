@@ -1,0 +1,103 @@
+{
+  "schema": "r774-r764-run157-a2-config-only-bounded-consumer-supplement-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "config": {
+    "path": ".github/administrative/visible-larger-run157/run157-admin-config.json",
+    "bytes": 1994,
+    "git_blob_sha": "bd6aacac61fe015081e536a4d202237299726030",
+    "sha256": "eef40bb05fa31ee1e2dec89da20a17948d0561f371960b552d02315f94904951"
+  },
+  "prior_config": {
+    "path": ".github/administrative/visible-larger-run157/run157-admin-config.json",
+    "bytes": 1483,
+    "git_blob_sha": "c5464b725fd7dac4efd21ea4d5121b24194377f2",
+    "sha256": "16f5f9f95d9106c809156dd24930b46db52287451346cfa53b5ef89be24c3e52"
+  },
+  "complete_whole_config_read_and_hash_verified": true,
+  "compared_old_new_json_exact_except": [
+    "approved_readmes.README.md changes from99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 to7995ed481ede27c17bd5bc67b80604612403a328",
+    "New administrative actual_reviewed_rule17 record only"
+  ],
+  "all_dependencies_intervals_budgets_source_separation_and_other_existing_config_fields_equal": true,
+  "groups": [
+    {
+      "family": "R774",
+      "complete_targets": 12,
+      "complete_target_identity_source": {
+        "role": "R774 and R764 bounded complete six-file Run157 A2 consumer supplement",
+        "path": ".github/publication/visible-larger/r774-r764-run157-a2-consumer-supplement.json",
+        "name": "r774-r764-run157-a2-consumer-supplement.json",
+        "bytes": 30408,
+        "sha256": "48d8fca51aae2206b9aa54d97604c241976c64ac63a4d56808b804b9c57a679f",
+        "git_blob_sha": "c29cce1e17495e2ccf0e3bcdf728ad72db72d24b"
+      },
+      "source_member": "supplements.R774.individual_outputs",
+      "literal_search_definition": {
+        "for_each_complete_output": [
+          "exact path",
+          "exact basename after final slash",
+          "current.git_blob_sha",
+          "current.sha256",
+          "original.git_blob_sha",
+          "original.sha256"
+        ],
+        "additional_exact_literals": [
+          "46175515918",
+          "r774-shared-pose-retry-"
+        ],
+        "method": "Complete UTF-8 source string includes for each exact literal; no normalization, sampling or slicing."
+      },
+      "literal_tests": 74,
+      "matches": []
+    },
+    {
+      "family": "R764",
+      "complete_targets": 12,
+      "complete_target_identity_source": {
+        "role": "R774 and R764 bounded complete six-file Run157 A2 consumer supplement",
+        "path": ".github/publication/visible-larger/r774-r764-run157-a2-consumer-supplement.json",
+        "name": "r774-r764-run157-a2-consumer-supplement.json",
+        "bytes": 30408,
+        "sha256": "48d8fca51aae2206b9aa54d97604c241976c64ac63a4d56808b804b9c57a679f",
+        "git_blob_sha": "c29cce1e17495e2ccf0e3bcdf728ad72db72d24b"
+      },
+      "source_member": "supplements.R764.individual_outputs",
+      "literal_search_definition": {
+        "for_each_complete_output": [
+          "exact path",
+          "exact basename after final slash",
+          "current.git_blob_sha",
+          "current.sha256",
+          "original.git_blob_sha",
+          "original.sha256"
+        ],
+        "additional_exact_literals": [
+          "46162184631",
+          "r764-corrugated-whole-"
+        ],
+        "method": "Complete UTF-8 source string includes for each exact literal; no normalization, sampling or slicing."
+      },
+      "literal_tests": 74,
+      "matches": []
+    }
+  ],
+  "dynamic_input_analysis": "This complete JSON config supplies administration intervals, fixed original dependencies, current approved README pins and provenance. Its existing fields are unchanged apart from the current root-rule pin, and the only added object records the already reviewed author clause17. It supplies no R764/R774 report, arbitrary numerical-input pathname or parent artifact. Parent restoration is still constrained by the separately reviewed Run157 source/root/run artifact protocol.",
+  "prior_six_file_review": {
+    "role": "R774 and R764 bounded complete six-file Run157 A2 consumer supplement",
+    "path": ".github/publication/visible-larger/r774-r764-run157-a2-consumer-supplement.json",
+    "name": "r774-r764-run157-a2-consumer-supplement.json",
+    "bytes": 30408,
+    "sha256": "48d8fca51aae2206b9aa54d97604c241976c64ac63a4d56808b804b9c57a679f",
+    "git_blob_sha": "c29cce1e17495e2ccf0e3bcdf728ad72db72d24b"
+  },
+  "scope": "Exactly this seventh full1994-byte config. This does not relabel the prior six-file review or assert a future A2 commit identity.",
+  "counts": {
+    "additional_whole_files": 1,
+    "additional_whole_bytes": 1994,
+    "exact_target_matches": 0,
+    "earlier_six_file_bytes_not_recounted": 76302
+  },
+  "scientific_execution": false,
+  "AST_or_fixture_or_scientific_preflight": false,
+  "refs_mutation": false
+}
