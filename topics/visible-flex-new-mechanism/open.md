@@ -73,6 +73,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - H88 [新非偶g与两真腿](scripts/r935_freeze_a_projective_meridian_and_continue_both_actual_elliptic_spatial_legs.py)：复用H73真[4,5,2]的全XYZ与H80真ground括号，新增4正有理Klein参数/全两奇偶forcing后选一次静态g。独立20个odd频道不阻物理；真首/二阶余项、17负载三网/whole初D/两O3/法球及具名材整时间都读，尚无合格族。
 
+- C [25计数末态实际为刚参照](notes/2026-12-01-r940c-complete-winding-choice-is-the-rigid-marked-reference.md)：真17候选的最终index10/gain1、九权(1,0,…)、winding0使全旧场精确相消，Fβ=QβZ+bβ，δmat=δE=0。五补格+final12234239177818ns单列，旧未知费不填；216角接近机器零仅验证这一刚恒等式，不达任务。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

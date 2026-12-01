@@ -550,3 +550,14 @@ e7e860b8f825db8738b54608ed396a8f4f1d8006保0b1719全文，仅新增Dirichlet ene
 角速6迹在旧sphereframe解析运输，实际first及second切余项都回执；新整middle有理两高度14501胞按完整partition给上下界及未决，无先验门。物理一腿约定5阶polar，另一从两阶后放XYZ；初metric descriptor冻结，同一两腿、原负载、全time controls被重新测量。最终33×69新网及17相，完整loaded初D与两O3端证、以其D/10的两号ordered球/κ另实读；有限材料whole-time Bernstein明确不作全空间证。
 
 独立odd谱job只恢复H80官15483931235真实ground/918351665804ns及已完成20 even结果，20个new harmonics含3，以Dirichlet初值与负势增长锥读有向两energy counts；未证频道保失败，各parity范数限定不混。150min两个fail-fast false job和独占分费；source全部sparse纳入，接真正输出后继续。
+
+
+## 2026-12-01 — C完整独立选择实际给出刚参照，双幅严格为零
+
+<!-- reviewed-publication-key: r940c-completed-winding-decision-is-exactly-the-rigid-marked-reference -->
+
+原final job142639538872完整日志/root解析JSON与新note全文核对：run46625469817/headc8e8b0cebb7b3d2a450864d7f00460e15838901b，13:06:14自然完成。官15491630297/194551B/SHA2566cffb9f9372bf1bad8b2f2c880130b0932d123bb660582bf650a421856b674f3；旧24计数+本段1XYZ=25，0新图，winding0。最终归档JSON complete true，独占累计12234239177818ns。
+
+实际index10/gain1/九权(1,0,0,0,0,0,0,0,0)的position_delta删全incoming场并加同真实材标reference的proper pose；同labelshift就是winding0固定比较标，故全时Fβ(p)=QβZ(p)+bβ，δmat=δE=0精确。七规则最大Gram4.441e−15，独立216角4.219e−15/κτ.8075251348791/球1.8984e−15/有限材约2.086e−14至3.421e−14都是浮读，不另宣称有非刚小幅。其余六整数windings另原样记error约.00026103064。
+
+新格5/1/2/3/4与final逐费3141733940178、1537024616124、1523219080676、1529724645429、2988376834481、1514160060930ns及各job明列note。原两先存格只复用，早前中断未存尾仍unknown。后继从这个真pose与参考body独立出新XYZ，并要求真实正宏幅；不能把刚零误差当完成或无止优化目标。

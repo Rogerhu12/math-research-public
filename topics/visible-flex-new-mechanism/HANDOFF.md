@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 14:29:35 UTC / e5c59e43b9ad26929a741a7354fc3bc520657e79**。
-私库最近实际终端 pull 为 **2026-12-01 14:29:35 UTC / 9a53ad193c737d5595112eaa00e4785da7011022**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 14:29:43 UTC / ef0f6af4cd2510a2db75f9bef8e43fb7636984ac**。
+私库最近实际终端 pull 为 **2026-12-01 14:29:43 UTC / f19272af8cd047ba9ea36b91e3decdeb17291baa**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -47,7 +47,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md)及全部原费/全材料条件保note；η.123712/κτ1.09157/球正亏，材.052522×sampleD，未成。
 
-[C17实中断→余网分块](notes/2026-12-01-r940c-seventeen-position-fields-at-the-255-minute-checkpoint.md) 46584717945/15473041422在255min停，真存17新候选/6初D，未终选；旧1782638033510ns、本段14964205654680ns分别存，未存尾费未知。实读46623615549：5候选在6/0各保赚，父0/5/6已做。四件05110只补5候选格5、顺序格1及余3/2/4独立并行，再原七格合并与139×216/27相hold；原17场/十行/六D/全费不重做。
+[C25真返为刚参照](notes/2026-12-01-r940c-complete-winding-choice-is-the-rigid-marked-reference.md) 46625469817/15491630297，5缺格+final新12234239177818ns，旧未存尾仍unknown。真17提议选index10/gain1/九权[1,0,…]、winding0，实际Fβ=QβZ+bβ，故δmat=δE=0；η4.22e−15不算柔性。官pose和完整原参考六迹直接恢复，后继另施真实宏幅XYZ并保大形种，不再优化刚解归零。
 
 ## R938强初g与整转g：分别接真实末态
 
