@@ -4,12 +4,19 @@ const A=require('./3f95_strong_waist_paired_wing_volume_angular.cjs');
 const I=require('./3f95_strong_waist_paired_wing_volume_intervals.cjs');
 const {p,q,a,s,m,k,n,d,rt,sq,pi}=I,zero=p(0),one=p(1),core=q(39,40);
 const sum=v=>v.reduce(a,zero);
-function bodies(field,donors,t,beta){
- const data=donors.map(z=>A.donor(z,t));
+function bodies(field,donors,t,beta,mode=null){
+ let data;
+ if(mode===null)data=donors.map(z=>A.donor(z,t));
+ else{
+  if(!Number.isInteger(mode)||mode<0||mode>8)throw Error('bad exact temporal mode');
+  const stride=33*9*55;data=donors.map(z=>Array.from(z.subarray(mode*stride,(mode+1)*stride),p));
+  const modal=new Float64Array(field.length);if(mode<4)modal.set(field.subarray(405*mode,405*(mode+1)));
+  field=modal;t=0;
+ }
  return Array.from({length:55},(_,j)=>{
   const f=Array.from({length:55},()=>[zero,zero]);f[j][0]=one;
   if(j>0){const w=Math.ceil(j/2);f[j%2?j+1:j-1][1]=p(j%2?w:-w);}
-  const er=[0,1].map(i=>[f[1][i],f[2][i],zero]),Z=[[zero,zero,f[0][0]],[zero,zero,zero]];
+  const constant=mode===null||mode===0,er=[0,1].map(i=>constant?[f[1][i],f[2][i],zero]:[zero,zero,zero]),Z=[[zero,zero,constant?f[0][0]:zero],[zero,zero,zero]];
   const rows=data.map(z=>A.angular(z,f));
   for(let i=0;i<2;i++)for(let l=0;l<3;l++){
    rows[1][0][0][i][l]=rows[0][0][0][i][l];rows[1][0][1][i][l]=n(rows[0][0][1][i][l]);
