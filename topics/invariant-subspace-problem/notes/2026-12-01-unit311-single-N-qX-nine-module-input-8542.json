@@ -1,0 +1,86 @@
+{
+  "schema": "R150-single-N-qX-nine-module-v1",
+  "chart": "D(qX) in I+(Dcal,Xi,n_C)",
+  "variables": [
+    "z=Z",
+    "o=omega",
+    "y=U",
+    "t=o-eta*z",
+    "v=g3*U"
+  ],
+  "rows": [
+    "Xi_cubic",
+    "P2_quintic",
+    "P_B",
+    "P_C",
+    "N_B",
+    "N_C",
+    "E_B",
+    "E_C",
+    "five_weighted"
+  ],
+  "ordered_row_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "support": [
+    "4z",
+    "omega",
+    "q",
+    "P",
+    "4zX",
+    "Y",
+    "J",
+    "L",
+    "A",
+    "4zK",
+    "YA-2P",
+    "JA+2L^3"
+  ],
+  "ordered_support_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "target": "S^(generic_rank_plus_finite_torsion_bound)",
+  "platform": {
+    "ubuntu": "24.04",
+    "architecture": "amd64",
+    "package": "singular",
+    "version": "1:4.3.2-p10+ds-1.1build1"
+  },
+  "budget": {
+    "seconds": 900,
+    "address_space_bytes": 6442450944,
+    "outer_seconds": 960
+  },
+  "engine_blob": "17148c07b9f13bc7ea76ebf50654611c91c52306",
+  "engine_sha256": "d775783dad296dd3dcc894cdfd675607ecfb021a10f7a262c4dee81a3355eb53",
+  "entry_blob": "20998c2b639df73004a4b6eb884bc731a9cc4f44",
+  "entry_sha256": "df751fe87a452be22dae3558f92acc0f975c72d71792b044f65120061241f3db",
+  "parents": {
+    "even_profile": "50eea3e6063ea276eaeda99f5ddf0fa5c8ca678f",
+    "full_gram": "09459053b7a9176420d1ded73afd159bcf72b6c9",
+    "two_half_units": "3befb7e4ebbba156ca22147c1138b3a63b82a515",
+    "single_self_curve": "f9644d501aeb063e23c0240eb009d4a2a0bee653",
+    "single_self_module": "2dd82412d34fcdd3894f4b5fab38dc6e56733b72"
+  },
+  "certificate": "/tmp/R150-single-N-qX-nine-full-ordinary-module-DAG.txt",
+  "basis": "all_9_times_3d_products_position_first_QQ[t]_euclidean_Hermite"
+}

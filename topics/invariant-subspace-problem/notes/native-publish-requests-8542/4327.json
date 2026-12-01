@@ -1,0 +1,54 @@
+{
+  "number": 4327,
+  "message": "ISP register the genuine single-N qX nine-parent complete one-variable module ordinary FIRST input",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4327单N新九原父QQ[t]完整模块输入已登记待唯一FIRST，rho+b固定幂含正维；双N已闭使X真逆。整q0已单触发。4326strict全p0闭/p全图逆，原p24/72与两差恢复余式续；一般311 p0原33接口未完，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4325原unit311",
+      "**4327原unit311单N新九父QQ[t]完整模输入已登记，尚无FIRST返回；双N已闭，整Xi仍开。** [固定输入与完整来源](notes/2026-12-01-unit311-single-N-qX-nine-module-ordinary-input-proof-8542.md)保Xi三次/P2五次与两节点P/N/mean六、全weighted九源和12实头；8×8全部Cramer、纯剪除与双首一、全部9×3d原列/两结构商、QQ[t]逐同位置Euclid及所有原列反回、固定S^(rho+b)二进制每边普通DAG，公共W0只一次正费。d≤38/基≤114，所有正维/全厚含，不能用泛秩代Artin长。源17148c07…21773B、JSON6659e635…1776B及六件全根静读；一般z/q的闭N独立核已修正，0运行/import/AST/pilot。先main成功再单触发，固定Noble Singular/900s/6GiB/外960/合流64KiB，严格全七阶段和完整终端，证书仅/tmp/hash。[4325双N原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-double-N-self-zero-ordinary-exclusion-and-single-self-X-units.md)与回执已刊、成功不播，单n面X真逆令此D(qX)=D(q)；整X零面两个n亦各真逆，整图只有nB/nC共同单位。4320整q0八父已唯一触发，[输入](notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-input-proof-8542.md)，纯72/144不代终端。原P16/N11/五mean/Gram/onceδ/scale全同点，p0/m0另行。"
+    ]
+  ],
+  "logLines": [
+    "4327六件全文静读/metadata逐字锁定，零执行：engine17148c07…/21773B/520/SHAd775783d…；entry20998c2b…/4809B/87/SHAdf751fe8…；JSON6659e635…/1776B/86/SHA8c7f48cc…；proof9aa18c07…/19633B/364/SHAc7a8be2b…；outer0d91387c…/16702B/320/SHA38a5b887…；workflow8d102617…/2373B/52/SHA7d594fc9…。弃用登记前旧特例N冗余核，当前两节点按4266一般2zxB、−zx、−lq全核。",
+    "完整九真实父/12原支持，8阶Sylvester八Cramer列回乘、纯R≤38按已付头正剪且不取平方自由；最小eta固定线性坐标和v=g3U，两首一结构原九父与全支持正反映射均核。首一全3d基、每九父所有3d倍均先形成，连零列/两结构商记录，未只取九个向量或自由分式域行空间。",
+    "QQ[t]同位置Euclid每边带原列ID、准确商与非零QQ标量，末pivot位置互异无同位S对，全部9×3d旧列反回零；rho=无pivot数、b=各pivot t次数总和。唯一目标S^(rho+b)的起点/固定乘数及每平方/乘边带完整普通DAG，原公共W0一次返回；零底/d0/正维/非成员均有预定解释，不作试探幂。",
+    "先main登记后只在新分支isp-8542-unit311-single-n-qx-nine-module-ordinary-first-20261201触发一次，等待同组整q0运行，绝不替掉pending。入口同PID900s/6GiB、1776B stdin一次close、外960/合流64KiB；七阶段计数、全9ambient列/rho+b/二进制边/证书stat与hash严格核，任何诊断拒收。4325单n上X真逆保，旧成功与所有冻结尾不播。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-N-qX-nine-module-ordinary-8542.sing",
+      "blob": "17148c07b9f13bc7ea76ebf50654611c91c52306",
+      "sha256": "d775783dad296dd3dcc894cdfd675607ecfb021a10f7a262c4dee81a3355eb53"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-N-qX-nine-module-entry-8542.py",
+      "blob": "20998c2b639df73004a4b6eb884bc731a9cc4f44",
+      "sha256": "df751fe87a452be22dae3558f92acc0f975c72d71792b044f65120061241f3db"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-N-qX-nine-module-input-8542.json",
+      "blob": "6659e6358788baaf96ce31285df3c8397f9ab047",
+      "sha256": "8c7f48cca00a15546ad204d265de28d81781f118da6da5e13bd8e944fcdb786f"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-N-qX-nine-module-ordinary-input-proof-8542.md",
+      "blob": "9aa18c071504569385f233f05e84bd8600034ae1",
+      "sha256": "c7a8be2b74dc253010c8fcf76663db79e97c8b61c50eb95d42e7196128757669"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-N-qX-nine-module-outer-8542.py",
+      "blob": "0d91387c88551b3df01628643c03a61d340f7394",
+      "sha256": "38a5b887a19229d28ef12b44fdc46bf7319f22f2d0f99f007b54c2f1b16840eb"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-N-qX-nine-module-workflow-8542.yml",
+      "blob": "8d1026173da93cebc3239c7acb8255e185eef5d7",
+      "sha256": "7d594fc9bff45f4cd4776233484b9f14074f448fbd2fa0cd51606022db02f194"
+    }
+  ]
+}
