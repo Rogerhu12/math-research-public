@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／同HB整marked ΦR0未平方七原条件与整相位p18×β²唯一 FIRST** — [R150-appendix-unit211-marked-cubic-entire-zero-seven-original-unsquared-conditions-and-whole-phase-p18-beta-two-finite-input.md](results/R150-appendix-unit211-marked-cubic-entire-zero-seven-original-unsquared-conditions-and-whole-phase-p18-beta-two-finite-input.md)；[输入](notes/r150-unit211-whole-phi-zero-seven-original-p18-beta2-first-8542-input.md)。真N的两行/原HB未平方一次行、完整四维D的三mean及旧regular-trace P0全原回返；十标签/七支持保相位与nil。完整支持重数及全7×QQ基，只解预定a2 S0^18 S1^36；静审已成，运行待唯一真实回执。
+
 - **unit311／整个等基边Ψ图、整R全字段24列与原重数唯一 FIRST 登记** — [r150-unit311-equal-base-whole-psi-entire-r-all-fields-24-columns-first-8542-input.md](notes/r150-unit311-equal-base-whole-psi-entire-r-all-fields-24-columns-first-8542-input.md)。全15实际源/8交理想、全76模数返回、整三维全24形成/全扫后唯一S³；expanded base、原幂/全积、六低源/actual inverse/同Gram v/u−v与16原标签完整DAG。精确双审已过，实际结果待唯一回执。
 
 - **四邻真实零点移∞／活动四次全系数线性的13行与普通跨帧恢复** — [R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-linear-quartic-thirteen-row-model-and-full-frame-return.md)。正Yg的完整双列、Rf四mean与六零列误差保留；新13×9对g线性，归一14↔旧16无需Ui逆。全部715九minor有原共同单位/adj来源；仅strict唯一2+2总和二接同尺度P30↔32，未证明必要位置商有限或空。

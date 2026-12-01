@@ -1,0 +1,46 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registration": 4170,
+  "main": {
+    "kind": "registration4170-main-proof",
+    "commit": "466d980b88e0cecb94897a7e9f733821ffd21eca",
+    "reachableFromRemoteMain": true,
+    "files": {
+      ".py": {
+        "bytes": 152251,
+        "sha256": "1cc72fc8e9eb5d229d51908d7ed7a113df9c3beb47296acc8205ee3a43b8c457",
+        "matches": true
+      },
+      "-input.md": {
+        "bytes": 40946,
+        "sha256": "ae2e1fd1793a7b055c4dfdb5d2da12c5a9f91364daf3885bf69a4b7cbb7bf1b7",
+        "matches": true
+      }
+    }
+  },
+  "localPull": {
+    "kind": "local-actual-partial-clone-pull-rebase-rules-read",
+    "before": "8a2dacbcab8ff0528e50d7e7c72a2df659236071",
+    "after": "dcb61a9f1e5dcd96d818cb935cc2de088151952e",
+    "utc": "2026-12-01T02:28:29.422782+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "run": 46560598931,
+  "job": 142346774008,
+  "runAttempt": 1,
+  "jobCompleted": true,
+  "actualMathematicalReceipt": "not yet retrieved",
+  "readBlock": {
+    "kind": "large job log connector transport failure; direct PAT REST core rate limit",
+    "resetUTC": "2026-12-01T02:37:17.000Z",
+    "httpStatus": 403,
+    "remaining": 0,
+    "mathRerunForbidden": true,
+    "readOnlyRetryAfterReset": true
+  },
+  "mathRerun": false
+}

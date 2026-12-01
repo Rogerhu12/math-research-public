@@ -1,0 +1,52 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registration": 4171,
+  "proof": {
+    "blob": "a7bc08fe69c00eac3c60346d84794670d82601ac",
+    "bytes": 19201,
+    "newlines": 564,
+    "sha256": "edd25e0b039a5000e1cddd1649545294d55791ff43ad124fc2a517037991867d"
+  },
+  "source": {
+    "blob": "a626418a6aa345c533f3d5959181e17f593961b2",
+    "bytes": 41880,
+    "newlines": 1165,
+    "sha256": "0126d4f48efd80ac3c488d2af497c12d14d4839c19abed801591e74762953bd5"
+  },
+  "input": {
+    "blob": "e3b30c78b06228c1d30024ba09397477861d538c",
+    "bytes": 18731,
+    "newlines": 447,
+    "sha256": "45816fce46fad7e67f0189010da6d349055baab2088754ed6941fd5240fb2e38"
+  },
+  "root": {
+    "proofBlob": "a7bc08fe69c00eac3c60346d84794670d82601ac",
+    "sourceBlob": "a626418a6aa345c533f3d5959181e17f593961b2",
+    "inputBlob": "e3b30c78b06228c1d30024ba09397477861d538c",
+    "proofNewlines": 564,
+    "sourceNewlines": 1165,
+    "inputNewlines": 447,
+    "fullProofRead": true,
+    "fullSourceRead": true,
+    "fullInputRead": true,
+    "mathExecutions": 0,
+    "status": "STATIC_PASS_COMPLETE",
+    "review": "Full three-file read. Independently rederived N0/Ntheta/Nv from full HN/Euler table, beta degree bound, LM/KM and HB unsquared identity, nu old-unit payment, full D/mean quadratic cross terms, original normalization signs, monic p18 and reverse Phi equation. Source seven exact old ten-tag bridges before any finite work; all denominator atoms and phase fees; complete gcd(p18,S0^18) multiplicities, entire phase coefficient inverses with Phi returns, positive a2 Qmon bridge, whole 7*QQ-basis columns and all exact recurrence edges. Fixed S1^36 thirty-six-edge telescope and single all-column RREF, original membership signs, mixed=inner_b*QH+a2*inner_g, S0/full bad factor and P18->P0 Phi terms, ten unreduced old-expression lifts including phase cross term all checked. Proof/input preserves real K/two frames/scale and original errors; only necessary finite algebra, no prediction of outcome or physical point. No source executed/imported/parsed."
+  },
+  "independent": {
+    "agent": "stable_kernel_return",
+    "result": "passed",
+    "fullProofNewlines": 564,
+    "fullSourceNewlines": 1165,
+    "fullInputNewlines": 447,
+    "mathExecution": 0,
+    "review": "Full immutable a7bc/a626/e3b, byte/SHA verified; targeted d0c6 sections 3/4-6, 351 sections 7-10 and 6edb sections 3-7. Independently derived N0/Ntheta/Nv and HB terms from Euler/full HN; KM->LM, unsquared HB line, nu payment, third N reverse. Full Dtilde/three-mean quadratic cross terms and actual dual table. All seven before finite work, entire Phi/p18 two-way, gcd(p18,S0^18) full multiplicity, one a2 positive clearing, all seven by full QQ basis, fixed 36-step S1 telescope and unique target. Final mixed=B*QH+a2*C, nine to ten original tags and unreduced Phi cross terms checked. No execution or resource prediction."
+  },
+  "preparationMathExecutions": 0,
+  "invocation": "ISP-8542-20261201-unit211-whole-phi-zero-seven-original-p18-beta2-fixed-target-first",
+  "fixedTarget": "a2*S0^18*S1^36",
+  "innerWallSeconds": 120,
+  "addressSpaceBytes": 1073741824,
+  "outerWallSeconds": 135,
+  "oldEntriesInvoked": false
+}
