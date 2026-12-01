@@ -37,6 +37,8 @@ R1594/1600稀疏、上Banach密度零和原j的o(√T)计数不代有限。R1614
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1672](results/R1672-original-saturated-CM-test-affine-mother-and-nonzero-Abel-polynomial.md)构造原 M^sat 的实际CM测试，准确饱和阶为 l=min(vη,vb₀,vb₁)，包括t=l；t>l时首中心是原母与前驱的固定组合，全部Abel系数由同一r的J(T)=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))读取。原P3与固定H⁻³前缀迫该多项式对充分大p非恒零：Cauchy接触若成立会给次数≤5插值，却固定有理六阶差在31手算为18。仅得非零共同根至多n−1，未排指定根；t=l+1的第三源除p位、t=l全三源与共同导数商严格保留。
+
 [R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)在同一actual节点同步Honda源/σ靶、level/Weil及物理Hodge，证明θ_t^(p+1)=1；R1560原正则整生成元齐次使KΩ*=ℓ_H=0，完整full-six各尖的Tate同源系数运输将U_p∈p²传遍实际P。故KΩ=ℓ_H(T)，裸权四U_p/p精确为2ξ⁻¹j_b(𝒲₂(𝒟T)/A)(ξs)。指定D_tail给原负κ_pol的全SS单/双极及三CM公式；actual regular商已定，其余指定whole收缩仍需读原整输入，不能用odd对应扩大𝓜。
 
 [R1664](results/R1664-original-actual-negative-Hasse-carry-and-complete-bad-prime-weight-four-readout.md)以真实整Bol差pX/36和两端全留数，确定自然负参考U_p/p的CM标量为−ξ⁻¹e_H(T)。接回同一actualΩ的Y首p和全SS双极，得到整条坏后级数ξ⁻¹j_b(KΩ−e_H−Z_T/A)；KΩ为真实∞槽，Z_T保所有θ_t^(p+1)。前m个实际坏槽共同检测纯格剩余类，原格内换lift不变。高权H₁²的全补偿另给KΩ−ℓ_H及(𝒥T−Z_T)/A，未从裸权四单射跳到高权或指定I/pI行。

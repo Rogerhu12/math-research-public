@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：48325141f27727bee30d7e68e9edc09162242b79**（2026-12-01 04:08:39 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
+**公开两README已检提交：18a08bd2b9ec09fe1fbc042ba4afd2ddf85832b7**（2026-12-01 04:11:03 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull为公开Actions 04:03:49至2aa3885e，两README差异空；[回执](notes/2026-12-01-actions-rule-pull-receipt-0403.md)。原生最近00:43:54，其后待推763a73cf失败待核合。
 
 执行环境：原生00:24恢复后多次真实pull/push，旧R1591/stash已与API版核合；00:42空间满时无损转移repo保原路径，00:43:54实际pull成功。R1635打包被信号9杀后原生再不可用，按根规8回固定父tree/expected-head非force文本API；恢复即核本地763a73cf/未推状态。至少小时真实pull用公开Actions备用，最近04:03:49已完成；04:03原生重试仍无环境。root独占main，PAT只CLI，数学仅公开Actions。H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -30,6 +30,8 @@ R1620原P_F充分大p不可被p²除，β_F=0时R=P_F/p为真非挠，原惯性r
 
 ### O1：原全母、全部偏置与整Hecke
 
+[R1672](results/R1672-original-saturated-CM-test-affine-mother-and-nonzero-Abel-polynomial.md)构造原 M^sat 的实际CM测试，准确饱和阶为 l=min(vη,vb₀,vb₁)，包括t=l；t>l时首中心是原母与前驱的固定组合，全部Abel系数由同一r的J(T)=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))读取。原P3与固定H⁻³前缀迫该多项式对充分大p非恒零：Cauchy接触若成立会给次数≤5插值，却固定有理六阶差在31手算为18。仅得非零共同根至多n−1，未排指定根；t=l+1的第三源除p位、t=l全三源与共同导数商严格保留。
+
 [R1666](results/R1666-original-complete-pure-lattice-high-weight-bad-prime-divisibility-and-regular-cokernel.md)在同一actual节点同步Honda源/σ靶、level/Weil及物理Hodge，证明θ_t^(p+1)=1；R1560原正则整生成元齐次使KΩ*=ℓ_H=0，完整full-six各尖的Tate同源系数运输将U_p∈p²传遍实际P。故KΩ=ℓ_H(T)，裸权四U_p/p精确为2ξ⁻¹j_b(𝒲₂(𝒟T)/A)(ξs)。指定D_tail给原负κ_pol的全SS单/双极及三CM公式；actual regular商已定，其余指定whole收缩仍需读原整输入，不能用odd对应扩大𝓜。
 
 R1664完整Bol整差付自然负CM标量−ξ⁻¹e_H和actual坏后ξ⁻¹j_b(KΩ−e_H−Z_T/A)；前m坏槽检测pure，不能跳至指定whole。R1662正字面权四参考U_p∈p²，负pure除p只余CM线，原lift标量不可自由替实际Ω。
@@ -50,6 +52,6 @@ O0–O6全部未完成。R1594/1600完幂短区间、上Banach密度零及原j�
 
 ## 接续
 
-O1正在核原饱和CM母/前驱整输入的准确除数、全部Abel首行及actual next-p，保等深和只差一层第三项；global把实际Cartier核转成原全CM/SS/∞总收缩，继续真实M限制。O2的R1670已覆盖深支零端与留一判据，R1671已付同Z非分裂高层与原Frey全strict提升；正把原B标签的点高限制接回实际留一导数，寻固定端必非零。原同B整塔、rank/Sha与所有高层零分支仍保。
+R1672已付原饱和CM测试及非恒零首层，O1正在接入第二条真实whole测试，在合法两行中消导数，保等深和只差一层第三项；global把实际Cartier核转成原全CM/SS/∞总收缩，继续真实M限制。O2的R1670已覆盖深支零端与留一判据，R1671已付同Z非分裂高层与原Frey全strict提升；正把原B标签的点高限制接回实际留一导数，寻固定端必非零。原同B整塔、rank/Sha与所有高层零分支仍保。
 
 最近实际pull为Actions04:03:49，run46573004283/job142388473160，两README空差异已逐读；topic109709942字节、12995文件、无超限MD。下一次实际pull不晚于05:03:49。原生04:03仍不可用，恢复即核未推763a73cf。每条结论独审、单推；非快进立即读最新父头及规则差异再推到成功。持续工作，不等阶段回复。

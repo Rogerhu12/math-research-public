@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原饱和CM测试的准确除数与非恒零Abel首层**：[R1672](results/R1672-original-saturated-CM-test-affine-mother-and-nonzero-Abel-polynomial.md)构造原 M^sat 的实际CM测试，准确饱和阶为 l=min(vη,vb₀,vb₁)，包括t=l；t>l时首中心是原母与前驱的固定组合，全部Abel系数由同一r的J(T)=f⁵/h²(B₁A₁h+B₀χ⁻¹D(r))读取。原P3与固定H⁻³前缀迫该多项式对充分大p非恒零：Cauchy接触若成立会给次数≤5插值，却固定有理六阶差在31手算为18。仅得非零共同根至多n−1，未排指定根；t=l+1的第三源除p位、t=l全三源与共同导数商严格保留。
+
 - **原非分裂单位高层与真正Frey严格整塔**：[R1671](results/R1671-original-nonsplit-unit-digits-and-all-strict-Frey-Selmer-lifts.md)直接在实际 F_* 的非分裂 Tate 环面读同Z单位：v_p(q+1)≥n+1时 ξ_(q,n)=−v̄_q^−((q+1)/p^(n+1)) 是原R的有向有限读数，零值迫q≫p^(n+1)logq；浅支不外推。深支d(S)=1时，Cassels–Tate交替性只杀有限Sha商、保可除部分，给所有 Sel_(p^n)≅(Z/p^n)^h。原本位log格给a=⌊(s−3)/2⌋；h=1的η仅能strict升至n≤a，h=2则有真相容strict整类并逐项保持全B标签。原非分裂单位、p及B′的联合核亦准确给出；全程不用模p同构替整Tate模。
 
 - **深本位原严格Mordell类、全部留一端及普通有限线**：[R1670](results/R1670-original-deep-strict-Mordell-class-and-one-prime-deleted-Robert-derivatives.md)在原 s≥5 的两种好扭上保未除 Robert 系统，证明所有 B⊂C⊂S 都有 η∈D(C)、K_C=0；每删一个活跃 i∈B，d(C) 恰降一。恰 d(C)−1 个共同外 Q 可保 η 并使 D(CQ)=Fpη，全部留一端 Z_i,p/r_i² 为同一非零向量，且全域 r_i²Z_j=r_j²Z_i−r_jt_j(Z_i)η。真双导数再精确恢复原 η。原普通有限线用单处自对偶互换重新判定：t_F≡c+t+|S|−d(S) mod2、dimSel(F*)=d(S)+t_F；没有用 η_p=0 偷加一，固定端是否非零仍待。
