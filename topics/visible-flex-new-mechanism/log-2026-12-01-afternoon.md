@@ -599,3 +599,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根完整独立核7d5bade：非空正系数三角链每面N·(a−s)>0使投影不遇0、各为正取向小球三角；原边整数抵消在细分所有径向交弧后仍给每个开弧两侧同重数。S²正则区域重数恒正（有一正面给非零），闭像遂盖整球。每方向射线有面点距离≥最小plane-gap，正反ray保证s在conv，故半径r整球入conv。
 
 中心到真实s付e_s、各真实材料点到共同dyadic代表最大e_i由support一律扣除；N范向上整sqrt保有向。闭链不要求是实际凸壳边界，也不信Qhull朝向/组合自动正确，不正或不闭仅该提议不给正界。移动平面导n·(Σβ_iδp_i−δs)完整四点、projection落外则β可负，不能截成正权。既有深度Lip2给δE≥(新深−443/5000)_+/2，仅此量，不代g/reach。
+
+
+## 2026-12-01 — H89真七支1/1/4/4/0/2/0与整D材幅
+
+<!-- reviewed-publication-key: r935-seven-actual-projective-rational-returns-and-their-distinct-whole-diameter-amplitudes -->
+
+根实际读取job142753585930全部七条ACTUAL_FULL_PROJECTIVE_NUMERATORS、双轴返回及三次正式上传。run46678673103/headeb6db3f13aaa1cc2c83bbce6fd08dc080f7461b5：七支官方15512206494/388277B/SHA30f54b9f37db347ae1ab895cb52ce2bf74c235076cbe4aef630d9a6a0230db94；共同准备官15511801626/723B/SHA4f09e428b4429b3ea69ffe66bb6050c452971332e0cb600976d07d9ff1138f75；独立双轴15512141537另账。
+
+七支1/1/4/4/0/2/0逐行与note核同。完整原父1/2的严材.21110083/.18341078；宽圈4样本分母幅.36328063但整D严材仅.20509966，η1.14704666/whole球−.78112978。η.13369782小形支样κ.94423/whole-radius有限ball+.00020494并非全时厚证，材.07885823仍小。保存前末print2745663601053ns不当closing；下一H93-projective读相同SHA的共同和两独立科学费用，不重算旧材料。

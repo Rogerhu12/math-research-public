@@ -100,6 +100,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938真面链深度](results/R938-a-finite-chain-of-moving-terminal-facets-measures-the-depth-of-a-true-surface-point.md)：有限整数闭2链各面det>0，径投影正degree覆盖整S²；r=min有向平面距离，扣真源/伙伴两盒误差得真实曲面点的整凸壳深度。无需信Qhull面正确；四标导允许负重心，有限新步必须重新有向核链。
 
+- [H89真七支](results/R935-seven-returned-rational-positions-on-the-projective-material.md)：15512206494，1/1/4/4/0/2/0分别；真完整原父1/2，宽圈4样材.36328063而整D严材.20509966、g/厚失败。最小η.13369782支虽whole-radius有限球gap正，严材仅.07885823。末2745663601053ns是print，shared.json真末/prep与双轴子臂各别接读。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
