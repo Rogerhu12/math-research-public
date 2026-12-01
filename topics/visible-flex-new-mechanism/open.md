@@ -48,41 +48,7 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [三次初表、恢复六次及能量到极点误差的完整原账](open-progress-through-the-restored-sextic-and-energy-to-polar-estimates-20261201.md)已逐字移存；全部真实参数、费用、限定结论与未解条件保留，当前分支直接接下文/HANDOFF的真实后态。
 
-- [R938 三次螺旋真19与严材幅](notes/2026-12-01-r938-nineteen-cubic-helical-changes-and-a-certified-material-displacement.md)：46623292955/15478140115，19/26/133，新1638957566854ns；真正两标距差下10472314892121401/36028797018963968超过.3倍自己的初整D上431093894299819/448600744132608，两O3均有效。两材料网全时Bernstein误差1.014535，实κτ1.792251/球1.776934仍败；终像9/10盒剩23138，严格未配准像下0，继续实际末端及原未决盒。
-
-- [R938 未配准整像支持面](results/R938-entire-image-rigid-separation-from-balanced-support-planes-and-unpaired-material-points.md)：真实源点与整目标支持上界，经至多4正平衡法面消平移，在两手性四元数胞严格覆盖。两序必须同Q/同b；反序支持方向转动付R_A‖ΔQ‖。随点/方向/胞/支持精度加密，完整的是两凸包的配准Hausdorff，非凸原像仅得可靠下界；全正下界才授δE>0，不依固定材料配对。
-
-- [R938 真19全像支持及整空间后继](notes/2026-12-01-r938-nineteen-cubic-helical-changes-and-a-certified-material-displacement.md)：四件fd1e8ed直收真19与原非线性末端138，全19和两世界坐标、9新材料盘完整六jet共同改变所有三次时控，固定真实F0/g。只续23138旧未决盒、继承23967已含区域的384绝对支持，≤4整数正平衡法面消平移，两O3胞可未决。若得正整像下界，新实际终端扣完整位移模平移；实际三峰须不增并保严材/自身τ.097，非止于端证。
-
-- [R940B 逆钟和横切向联合求形 §6](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：指定任三维单位T(u,p)，由固定g的一阶量得(u,U)径向ODE，剩一个真实横钟相容；保γ=0无除法系统及完整初圈/接缝。reach给真实钟双边必要率。积分位置的横误H由整残差积分控制，|H|/b≤ζ严格推出三Gram相对op≤2ζ+ζ²；仍需同实体全时厚、两幅与端闭合。
-
-- [R935 解析极点系数的有向逆](results/R935-a-validated-inverse-on-analytic-polar-coefficients.md)：明示Chebyshev常数整权/正频半权；真实Cartesian张量在两个椭圆极的局部解析解证明N/S²和竖场/S真可除，非对任独立盒生套。三角J逆累加系数在[0,1]，给趋零尾范数；V的显式几何尾及有限左逆真缺陷<1时获得同解析范数逆，k3保真实中心与相容。旧20个H¹间隙不重算，不由此提前报第五符号。
-
-- [R935 三阶以下解析场的真第五功](results/R935-a-validated-inverse-on-analytic-polar-coefficients.md)：九件cb29a03读取H76真b括、二进σ.732的真实正q区间与20个旧间隙账，不重算旧谱。新有向Chebyshev尾/极点逆真正求W2/W3，圆辅助架旋转与one-form三角递推避P⁻¹，离相容曲线的延拓仍≤四次。五有理q点插回同一真±q两轴；只有两个同号严格区间才授全首相第五排零，未返不预报。
-
-- [R935 六次真7/5两独支](results/R935-both-actual-spatial-branches-after-the-sextic-endpoint-restoration.md)：恢复46630000445/15476924359、新215931734009ns；首支保原7/13与18222903992ns，第二支5新。自己的整初D上2.177455/2.173398、严材商.218064/.213235，η.257859/.270828、κτ1.090680/1.180490、球负。八件ee8e504保同g两全父，用共同实逆的sin/cos及零频swirl选斜相，第三真实首五阶种独立；两新积分格算H81降阶功并与直接功比较，有限数据不授真相容。
-
-- [R938 双端整像修形及宽分布](results/R938-finite-shape-steps-preserving-separation-of-entire-images.md)：完整材料支持的正负控制分解和双手性四元数二次Bernstein系数给同一有限空间步的联合线性充分约束，可从未证态推正整像下界。全球面宽分位差的1/2是δE下界；真弦/整支持与严格面积比较消整个O3，等直径仍可分。球面三角向量面积给均支持上下积分，固定高/低区的证与两端空间控制同用，均不冒充非凸全像完备。
-
-- [R940B 总转角逆钟与双界四矩](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：沿每真子午，处方T的总转角必须夹在∫|A|与∫√(A²+(a/τ)²)；严格内值且|T_u|>0可由累计转角逆钟满足两率。常非零测地曲率把真实速度夹为有限[l,h]，长度+三端位的所有四维支持不等式完整刻画可测范围，relint给唯一logistic光滑密度。变κ只给明确inner/outer两盒；角横相容、接缝和全壳reach仍需实际补。
-
-- [R938 螺旋内部真2](notes/2026-12-01-r938-two-interior-changes-and-the-attained-terminal-contact-of-the-nonlinear-helical-sphere.md)：46627220616/15479800662，2/5/26，新1723022695626ns。新扩时网η1.108788→1.108212、κτ1.911597→1.894786，但球1.893632在被冻结真末端不变，下一须放同一末端XYZ。原15同τ.097/同网起末及3窗口访/试/工作均读出，各窗费未记不补零。原21308叶续175000实访，.9/.918未决102336/55812；严材≥.3D仍保、像下0，后继不以依赖坏球的旧像证锁定修形。
-
-- [R935 静态两谱与第五功次共振](results/R935-a-secondary-polar-resonance-and-the-sign-of-the-fifth-self-work.md)：ρe^{εφ}的任两不同正简谱梯度独立，可局部固定主谱并横动次谱；正谱H¹尾和极端线性ρ²证明梯度不比例。若保m3主核/C3=0、某真实受迫奇频道简单λ→0且J≠0，且其余响应在规定范数有界，则K5主极=3(c3/ck)ΣJν²/λ。只可同一无极点分支内用异号取零；未证新谱交叉/耦合/厚度，不把条件机制称新合格g。
-
-- [R938 真终端四点与厚初像](results/R938-terminal-helical-points-and-every-rigid-copy-of-the-thick-initial-surface.md)：有限初始位置以完整80点原权、六速度多项式和144次矩向理想reach≥.101母面做一致C0转移；三真实端弦的自由单位法向盒若八顶点范数全<1，给两O3未标记δE正下界。位置误差不冒充导数误差；改端后重算或记未决，不能以旧坏球保持门锁住修厚。
-
-- R938 六件a1ea27接15479800662完整真2、原15/20/39/101和原g/真实时间；新终端窗(1,.16)及(.71185,.095)/(.891,.102)以整XYZ和12局部六迹一起修。早拒仅真峰，接受逐一量所有改变的两网/时点并重证严材≥.3D0；原F0/D0/τ.097保。原.9/.918未决盒只属旧端，不继续据其锁新端；整像位置转移+自由法向在起末各实算，可回未决且不作空间接受门。等待真实新run，不记已接受。
-
-- [R940B 测地带与A=0穿越](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md) §7：h=|T_u|>0、u_s>0时在开A≡0带有U=±k，原两个向量方程等价于b_s=±aT_p·k及同一物理钟的一阶输运。孤立A=0点另付 bA_s/(ah²u_s)，不能错当整带。明示所需T_uu及额外导数；一般低正则沿§6不除方程，整环还需零period和真帽迹。
-
-- [R938 共材真36/216/0](notes/2026-12-01-r938-thirty-six-compact-tangent-and-free-normal-attempts-on-the-selected-strong-metric.md)：46631769596/15480561272，新532088814734ns；新两网η.6367869729@物理0、κτ2.205702848/球2.142028076@.23首末同，无新重合。free-normal距离null仅未决；原整D<.8及两严格端幅仍属原实体。此前50的117端/图、183谱拒因只属旧300试；新216全hist已存，后继从其真实物理方向改，不重复锥。
-
-- [B0 共空间真1](notes/R940B0-one-shared-physical-step-on-the-intrinsic-chord-graph.md)：46629491813/15479822638，新1708305920677ns，1XYZ/0注册。原κτ1.3324185@物理1与1.32854/.625、1.32790/.643均在移动片，不据此排F0/g；新三网η.05057268/κτ1.3323988/球负/有限材.00830873×sampleD仍不达标。大步有限材.55634却η222.135/κτ87359.56/球正，保原全q和原费，下一修实际末/中片。
-
-- [R940B 真密切圆柱空间映射](results/R940B-changing-one-principal-curvature-over-an-osculating-cylinder-of-the-moving-shell.md)：完整Fermi反图把原κ0圆柱送同弧速κ1圆柱，中心保一阶Gram并只改选定主曲率；真实壳偏离圆柱h≠0时切向倍率(1−κ1h)/(1−κ0h)必须保。S5径窗含全部导，给可选global位移Lipschitz<1的C²微分同胚充分界；不冒充任意原壳等距或reach。t=0恒同窗可保原B0 g/D。
-
-- R938 四件7cf311接15480561272全216历史和原真3共同wide g，八个独立空间节点以相邻五次C²钟连接；原四系数全时牵制改为几何端与中段分别求。所有已改的真两网/时点完整重测，未变外域沿原值；去新全局收缩，以D0≤.82、两严格端幅和τ.082重读同一新基线。内段可降真实κ/两序球同时守全球Gram峰，初端可单独升坏小谱；新run未返不记改善。
+[三次真19、严格第五启动和真实圆柱方向的逐条原账](open-progress-through-the-early-cubic-return-and-the-actual-cylinder-directions-20261201.md)已逐字移存，真实实体/计费/未解条件全部保留；后续全像支持、新实际返回与修正继续见下文和HANDOFF。
 
 - [R938 全像外球与法向正链](results/R938-whole-image-circumradii-from-an-oriented-normal-chain-and-joint-spatial-changes.md)：非空整数三法向det>0、每有向短边与反边严格计数相消，正S²二链degree≥1故覆盖所有方向；其真完整支持三平面交点凸包包住整像，不信数值hull。初最多4真标方差给外球下，目标共同球心给外球上，半径差消所有E3。固定零和载荷下界和所有交点球SOC允许两端实际全XYZ同变并创建δE>0，不靠旧微小gap。
 
