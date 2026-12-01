@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4260. 已证明：一般311整p0的三重trace半权整面ordinary排除及二次moment范数单位。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-triple-trace-half-weight-ordinary-exclusion-and-moment-norm-unit.md)：真P0/既付支持恢复半权图，同D/trace和真P2首jet保完整费用，三原mean给六/六/七次，完整模7及21列adj返1∈I+(p,2a−1)。整p0付1−2a，4257 Qt的moment共轭乘积保精确Qt差；其余全25/实际位置尺度仍开，0数学执行。
+
 - **4259. 已证明：一般311整个𝒟0的whole V零面ordinary排除，整J支付V。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-whole-moment-zero-true-N2-and-three-mean-ordinary-exclusion.md)：真N2保Xi系数和首jet平方，完整三mean给两因子；无q逆的weighted式及常数36建立非循环单位链，R1常数6/第二因子完整Q4-N7与11阶伴随逐源返回，两ordinary式乘法接合给1∈I+(𝒟,V)。全部δ²/原定义厚度保，Xi及其余高源未闭，0数学执行。
 
 - **4258. 已证明：strictsum2准确J0=0面的实际两二次CRT及第一整支ordinary排除。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-translation-polar-zero-true-mean-CRT-and-first-whole-quadratic-exclusion.md)：同D全矩阵/真weighted mean给ab，同节点P/H给共同理想1；原τ(UE)与SN的六次/九次以完整模11及15阶伴随排第一整支，整I0付a/A，第二完整二次b保全零头及nil。仅比值Artin纤维≤2，原K/位置/δ/幅度/28与J0开图仍开，0数学执行。
