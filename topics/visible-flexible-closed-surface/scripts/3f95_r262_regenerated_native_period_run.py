@@ -41,6 +41,24 @@ def observation(row):
     return result
 
 class Run(P.Run):
+    def identities(self):
+        paths=((self.pub,'README.md'),(self.pub,B.TOPIC+'/README.md'),(self.priv,'README.md'))
+        values=[self.git(repo,'rev-parse','origin/main:'+path).stdout.strip() for repo,path in paths]
+        pub=self.git(self.pub,'rev-parse','origin/main').stdout.strip()
+        priv=self.git(self.priv,'rev-parse','origin/main').stdout.strip()
+        if tuple(values)!=B.RULES:
+            for (repo,path),old,new in zip(paths,B.RULES,values,strict=True):
+                if old!=new:
+                    diff=self.git(repo,'diff',old,new).stdout
+                    if repo==self.pub:print(diff,flush=True)
+            B.emit('author-rule-change',public=pub,private=priv,readme_blobs=values)
+            raise RuntimeError('read updated author rules before continuing this run')
+        queue=self.git(self.priv,'show','origin/main:QUEUE.md').stdout
+        rows=[line for line in queue.splitlines() if 'visible-flexible-closed-surface' in line]
+        if len(rows)!=1 or P.D.SESSION not in rows[0] or '进行中' not in rows[0]:
+            raise RuntimeError('private queue entry of this session requires review')
+        return pub,priv,values
+
     def publish(self,title,summary):
         if title.startswith('Actual four-stage prefix field'):
             self.prefix.append(dict(index=summary['index'],field=summary['field']['coefficients'],
