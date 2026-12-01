@@ -1,6 +1,6 @@
 # Open：大振幅可见柔性新机制
 
-**进行中，未完成。** 会话 Astra-new-mechanism-8cdb3418-20261128。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
+**进行中，未完成。** 会话 Astra-new-mechanism-8cdb3418-20261128。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
 
 ## 1. 必须完成的完整闭族
 
