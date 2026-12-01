@@ -155,3 +155,5 @@
 - [R938：真47完整位置界、两真实quarter及初全径](results/R938-a-whole-position-enclosure-of-the-corrected-registered-strong-sphere.md)：同原有限位置表达式的有向全域求界，点幅和整像分开记实际结论。
 
 - [R935：完整对向盘转、全时厚度和八自由材料点](results/R935-opposite-rotations-of-eight-material-points-on-the-fixed-eight-cap-sphere.md)：种reach>.508/δmat>D0·.33/δE>0，同7df5全XYZ求g另继续。
+
+- [R935：H47真实再20与角向长度亏](results/R935-twenty-meridian-shooting-steps-on-the-retained-annulus.md)：本支真86+1保存，独立g/reach失败，冻结边表未证全g排除。
