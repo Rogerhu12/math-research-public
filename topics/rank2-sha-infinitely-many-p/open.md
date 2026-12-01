@@ -118,35 +118,9 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 [此前完整未闭门与新结论](OPEN-before-api-original-fricke-fixed-path-angular-return-20261201.md)，逐字正常分卷，保留全部证明和旧档链。
 
+[此前完整未闭门与新结论](OPEN-before-api-original-fixed-short-inert-two-point-readings-20261201.md)，逐字正常分卷，保留全部证明和旧档链。
+
 ## 本卷新结论
 
 
-已证明：原χ137移到X032的136条真实Mellin路径，untwisted θψ1^(p+2)以rankzero W单位归一；mixed原值同样vΦ(Wχ)=1+v([z^p]K137)。真J=w32/32逐γ_a将L_a^pY送d^(1−p)YpL_b，保χb=χa及d^(p−1)；J高line modp=−1，antisym Wwedge的系数1−d^(p−1)j_p≡2。低sym整固定，det余链Dχ在genus1 absolute plus homology因原L(E137,1)=0字面零；一条固定scalar Manin filling给exact Wwedge=p Cp，不需高权projector。全Q_P=-½P_YY，Fermat×linear的普通角为−ab(m+nt)/(2t(a+bt))，0、−a/b、∞三旗及根项逐式保；Teich完整resultant给两log式，Dickson差普通核为dlog(tγ′/γ)。仍须原完整角和∞非零。 [完整证明](results/R1082-one-fricke-return-at-level-32-and-the-complete-rational-angular-kernel-for-the-137-winding.md)。
-
-已证明：固定原短split J0及其A0、原始Heegner T0，每个k0存在新regular V/K群Cp^k0和真完成点P，使N_(V/K)P=T0且整个A0(V)_p=O[Gal(V/K)]P。全原标记W的norm=z^(w0+1)T0；M(F)/z的socle由原whole usual Sel维统一界，嵌固定份数k[G]后CW逐全fiber矩选商，每次真实norm整除一z并由Kummer限制单性下降。全graph原Heegner保持非零和同深、residual类同一，逐忠实秩一给整orbit饱和等于全格；整个Sha(A0/V)[p∞]有限，所有中间层whole WC限制单、点norm满。V为所选商，不能附加任意预定非零配对方向。 [完整证明](results/R1082-a-primitive-norm-point-and-the-whole-integral-mordell-weil-lattice-over-selected-regular-extensions-of-any-rank.md)。
-
-已证明：原正usual基与负真实Z的Weil杯积由Brauer局地全域零化；联合Heisenberg交换子在保所有旧位split、FrobV=−1、p∥q−1及全radical/cyclo条件下，可处方新regular双分裂支的全部一级障碍行。真usual两槽lift的闭全域cochain给B0(u,Z)+ΣaBq(u,Z)=0，旧p处贡献全保。原全137/32数组的首系数P(a)仍是固定usual空间内deg≤w+1的真实点Kummer，若w奇则只在Z线；degree<p的乘积恒零强迫正密新q有更浅真斜率。因此最小深必偶、B0必非零；负δZ为唯一长度1负块，给任指定正κ(P)选择同深真圆上非零实际有限CT(δP,θ⁻¹δZ)。未压偶深至0。 [完整证明](results/R1082-a-prescribed-regular-prime-obstruction-and-strict-descent-from-every-shallow-odd-heegner-depth.md)。
-
-已证明：固定最小偶深原regular圆J，原负Z的长1块给L2=kerB0正维d−1；真point两槽与reciprocal有限两槽的top Weil cup可Brauer零化。利用旧J惯性使旧类底不变而top平移独立，再用top/bottom交换子，可保全部一级行Bq=0而任处方d−2个二阶行。原全数组Θ/s^(w+1)在同U的真三槽点Kummer中微分；若P′有三槽usual lift，减该Selmer lift后除s，在每处finite系数内给所禁双变形。故L3=ku，整个有限Sha(AJ/K)[p∞]精确为(O/z)^2⊕(O/z²)^(d−2)。实际同深正首类张成kerB0，再一新B*(u)非零行给整个原正usual空间；同一有限初等regular合成域分裂原whole Sha[p]，未给基域有限。 [完整证明](results/R1082-the-full-second-variation-of-the-marked-split-circle-point-and-the-exact-two-slot-faithful-group.md)。
-
-已证明：固定最小原圆J，原点三槽与完整旧/新Heisenberg给单q全部F=(Bq(u,Z),Cq)独立处方。全真实137/32产品数组删除新素的Euler常数恒aq−2，归一后的残余多项式及导数在所有有限合成域兼容；D:χ→P′ modku为固定线性映射。Dχ=0时减真center三槽lift除s给Fχ=0，维数迫D=L F唯一同构。任正usual x可由正密单q使同J,Jq线的真实同深P(a)张成；同一A_J在Jq上与所有图核真实相同，故δ_J(x)在pure度p Jq cap，原x在JJq度p²cap。非零CT对时Bq(u,Z)=−B0(x,Z)≠0，禁止把同负Z norm并加；原whole基域有限未证。 [完整证明](results/R1082-one-regular-prime-prescribes-a-tangent-of-the-original-heegner-line-and-splits-a-selected-fixed-circle-class.md)。
-
-已证明：可选同一纯regular阶p角色χ，同时令原whole Sel_p(E/K)全为Sel_p(E/Lχ)的通常cor并保最小J0允许的任指定二阶标记行f、全部一级行零。保留旧J0惯性：所有新tensor测试及其Brauer primitives在该位可真修为unram，双交换子只调旧top读数；order-two补群含同一c兼付两共轭位零、cyclop层另分。逐阶对全tensor盒做真实finite lifts，所有mixed总j项已齐，余pure缺陷在固定PT有限空间；鸽巢取同缺陷并权Σa=1、Σa^j=0清除，直到k[s]/s^p真Shapiro。upper Sel为k[Cp]自由模rank dimS；负δJ0Z来自同L上的whole usual辅助Sha之cor。未称point或compact norm，也未给Bχ非零方向。 [完整证明](results/R1082-a-pure-regular-character-with-prescribed-marked-second-variation-and-surjective-finite-selmer-norm.md)。
-
-已证明：对指定非零正残compact类x（或负真Z），可构造真实regular循环p扩L，使faithful compact O-rank精确1、其本原底恰kx，且任指定base compact lift本身是cor上层compact类。先处方一级B杀x；对kerB的真两槽reciprocal lifts，用旧惯性双交换子处方全部混二阶交替C，259全finite norm构造令新增η的纯Qη=0，三槽真cross保θη项，得到Qθ+η=Qθ+C。最大交替rank只留x（负案只留Z），MR6.3加全residual usual维奇给忠实compact恰1。真diagonalκz方图使res xhat−(p/z)That在p compact内，除p得到exact cor xhat；有限Sel cor像也恰kx。此compact源未断言为真实点或原whole Sha有限。 [完整证明](results/R1082-a-specified-compact-elliptic-class-as-a-norm-from-a-regular-cyclic-degree-p-extension.md)。
-
-已证明：原全部2/137 Robert标记在真实T0−P下闭合，g下降同一t=−x/y的P¹；Y²=1+4·137²t⁴，K dz=R dt/Y−(ζ−1/2t)ρ dt。原[z^p]K精确是t0留数(VR−S0ρ)/(t^(p+1)P(t⁴))dt。真双中心A=Z(P+T0)=a(YH−1)/(2t^p)，全标记P(u⁴)=a u^(p−1)(eT eT+T0)^p unit；Lin–Wang原文及i轨证明固定e非零，故额外p−3根全simple且避旧极。三条精确有理微分恒等将消极数h转成degree(t^p/V)=p或原函数极阶≥p，得4h≥p−C。原p≡3高斯分量ρ0不恒零，s=t⁴下仍至少(p−C)/16个真非零留数轨；t0全和未控。 [完整证明](results/R1082-a-positive-proportion-of-the-supersingular-residues-of-the-complete-137-robert-divisor.md)。
-
-已证明：同一最小regular J，K1/ku的positive socle经唯一负z-lift b_a再i:A→ResE得原椭圆类β_a。完整通常norm-kernel exact及旧负Sha0给whole Sha(E/J)[p∞]⁻≅K1/ku≅k^(d−2)，非只若干testers；zβ_a=res[a]_WC。真正quotient→augmentationφ满足φi∨i=z，故原E/J CT(βa,βb)=CT_A(b_a,φ⁻¹zb_b)为全非退化交替。全finite M=Sel_p(E/J)的各z^l核由actualA[z^l]和局地WC单反映，等l+2+(d−2)min(l,2)；末槽用原elliptic极化奇偶迫唯一full p块，M=k[Cp]⊕k²⊕(k[z]/z²)^(d−2)，actual finite cor恰ku，无需u可除。 [完整证明](results/R1082-the-entire-negative-elliptic-cassels-tate-group-and-full-finite-norm-at-a-least-depth-regular-circle.md)。
-
-已证明：固定最小原regular J和父κ深r=w+1，选同枚true strong inert t使p^a∥t+1、b=ae>r+3、父正u与负Z的finite值均unit；原逐label Fr_t⊗id FS给完整κ_{J,t}在t的奇异深恰r。定义全H¹整深s后真WC包含反映usual、localtransverse整除，故底在修改Sel(t)=strict S=正ker loc且s<r；真实D_t共轭给r−s奇。若≥3其头三槽usual落原K2=ku却t strict，与u_t unit矛盾，故s=r−1。归一导出首类v_t是正usual t-strict，第二槽σ=unit·FS_t(u)奇异；闭globalcochain给B_J(v_t,Z)=−inv_t e(σ,Z_t)≠0。因此v_t在K1外且与u独立，完整原137/32/FS不换。 [完整证明](results/R1082-an-inert-derivative-of-the-original-marked-point-has-exactly-one-less-slot-at-the-least-depth-regular-circle.md)。
-
-已证明：从同一原全Robert高斯角的固定F=(rH−uJ/2)/P读a_(p−3)/4≡[z^p]K。原primitiveW的邻项必有p分母，不能直接套整性判据；固定L,c mod4L，对S与V=∫ρ0/z按µ4L角逐对shuffle，选较晚遇p分母者放内积分，构成不随p的W^[L,c]。j_a+j_b=4L+1使内primitive直到>(2L)p整；真P及1/P在任固定Cp范围的潜在4j+1分母由binomial进位消去。shuffle差在第p项为p乘整系数，故原a_m=0 modp iff该固定germ到2Lp全部Taylor系数p整。增加L确换germ，尚未用此推出频率或p-curvature结论。 [完整证明](results/R1082-integral-taylor-blocks-for-a-fixed-primitive-on-each-supersingular-ray.md)。
-
-已证明：原两变量global unit在专门化前等极小矩阵全部最大子式乘同一Λ单位，故全Coleman两分支∈m^(d−1)；modp每个γ−1至少升N=p²−1，bad d≥4迫a_(2p²−1)、a_(p+2N)零。原单极Z给C(Z²η)=a^(2/p)b2ω+λω（O处全pole由parity付），LT全二元群律与µN使H=(w−Z)^(1/p)=−a^(1/p)(ζ−Bp z^p)+b z^p至2p−1，缺边项再由i符号消。由真C(wη),C(w²η)回原完整K和K2=b2−2ζb1+ζ²b0，得bad⇒[z^(2p−1)]K=0、R_p=[z^(2p)]K2+2Bp[z^p]K=0 modp；R_p整，Bp一次p分母不能丢。固定K2系数给原mixed L(barψ^(k+3),k+1)连全period/137/平滑。 [完整证明](results/R1082-two-further-mixed-critical-values-from-the-full-supersingular-coleman-series.md)。
-
-已证明：对原E137全部充分大惰p，两原mixed低系数[z^p]K与[z^(2p−1)]K均恒0 modp。原global极小D尺寸(G−1)×G、闭点H¹=k^G，经唯一真正finite row切为usual维d，故G=d或d+1。G=d时每一local列首a_p及共轭a1零，G=d+1多一m因子；真Γ pullback每次升N并杀常数，Cartier²给ω列a_q=a1，推出a_(p+sN)=0(s<d)、a_(1+sN)=0(s<d+1)。已证rank2使两旧低候选普遍消失，原char0公式/全角比较仍成立但其unit路线无大p实例。bad的下一整R_p涉及K2与Bp Kp，Bp有一次分母，保Kp/p而未自动被rank2杀；主门继续。 [完整证明](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。
-
-已证明：在原最浅正则圆J的整个通常Sel_p(E/J)=k[C_p]⊕k²⊕(k[z]/z²)^(d−2)上，原二槽系数的整包含j=z^(p−2)及其真有限对偶q₂给出完整一阶提升配对。若新角色在K上全部普通一阶配对为零，则唯一可能非零行是满块g与原标记负头之间的F_χ；满块自配对、全部短块互配对及一槽项都为零。F_χ非零时整配对恰秩二，根式精确等于真正通常二槽可提升子群；未由一阶根式冒充高阶范数或任意WC代表。 [完整证明](results/R1082-the-complete-first-order-lifting-pairing-on-the-elliptic-selmer-group-over-a-least-depth-circle.md)。
-
-已证明：在同一最浅正则J和一枚检测u、Z的强惯性t上，若实际精度满足a(p−1)−r+1≥p−1，普通椭圆Selmer有限局部像为R·loc(g)⊕k·resZ，严格核为(R/z²)^(d−2)⊕k·resv_t；每个原负号通常Sha类都可用真点Kummer修正为同一严格代表。完整导数给横截像的p−2槽，Mazur–Rubin真实自对偶奇偶补最后一槽，从而整个横截Selmer为R·g_t⊕(R/z²)^(d−2)，其实际cor像精确为kv_t，与普通cor像ku独立。未把原短t的不足精度混作此完整结果。 [完整证明](results/R1082-the-full-transverse-norm-of-the-original-elliptic-selmer-group-at-the-marked-inert-prime.md)。
+已证明：保持已供应的同一短惯性t不变，借全部最浅正则父点的真有限张成选择J使u(t)、Z(t)同时非零。其首惯性导出v_t为非零正号通常严格类、B_J(v_t,Z)非零。对同一全部137标与双32旗的整点Y，原Hall分解和实际增广格给res_J v_t=κ_zC(Σ binom(−i,r−1)s^iY)，以及δ_J(v_t)在固定C_t上由实际A_J点表示；两向共用同一Y和同一类。坏素假设经原完整Kolyvagin消失真正给短Hall的z_C整除，再显式扣除整迹项使第一点同时具两条零范数。未借增强精度更换原短t。 [完整证明](results/R1082-the-specified-short-inert-circle-and-a-least-depth-regular-circle-give-two-integral-point-readings-of-the-same-derivative.md)。
