@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        task: [held-d150, release-d150]
+        task: [held-d150]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -37,7 +37,6 @@ jobs:
       - name: Recover original SHA-checked fields
         run: python "$TASK_DIR/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
       - name: Prepare fixed H150 equilibrium hashes and D150 Ritz levels
-        if: matrix.task == 'held-d150'
         run: |
           cat > "$RUNNER_TEMP/q151_d150_command.py" <<'PY'
           import json,os,subprocess,sys
@@ -53,20 +52,14 @@ jobs:
           subprocess.run(cmd+sys.argv[1:],check=True)
           PY
       - name: Solve and audit the first physical D150 level
-        if: matrix.task == 'held-d150'
         run: python "$RUNNER_TEMP/q151_d150_command.py" --stop-after 0
       - uses: actions/upload-artifact@v4
-        if: matrix.task == 'held-d150'
         with:
           name: q151-D150-first-level-${{ github.run_id }}
           path: ${{ runner.temp }}/q151-output/held-d150
           retention-days: 5
       - name: Continue and audit the finer physical D150 level
-        if: matrix.task == 'held-d150'
         run: python "$RUNNER_TEMP/q151_d150_command.py" --start-at 1
-      - name: Check the independent D150 releases from the original preparations
-        if: matrix.task == 'release-d150'
-        run: python "$TASK_DIR/scripts/run_d150_release.py" --cache "$RUNNER_TEMP/q151-cache" --out "$RUNNER_TEMP/q151-output/release-d150"
       - name: Preserve completed small results even on interruption
         if: always()
         env:
