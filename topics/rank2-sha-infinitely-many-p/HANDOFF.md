@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:55:51 UTC，main c28ff7a7b661ae9e0b74d9f176bd58fd63235ad7。
-私库：2026-12-01 05:55:51 UTC，main 68f0ce9dacc84e211c9208780a8dae05a0679ea2。
+公开：2026-12-01 05:55:56 UTC，main 87e5cf5b269c9e1358a12ad3335d898f12bf7c15。
+私库：2026-12-01 05:55:56 UTC，main 68f0ce9dacc84e211c9208780a8dae05a0679ea2。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -32,7 +32,7 @@
 
 当前完整证明与旧读点保在下方全文档链。固定K=−959的[regular inert ℓ](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)任意预定深度可让研究p生成、ℓ处H¹=0，p处整正规基保持whole usual；原完整首矩任意非零即Sha[p∞]有限。bad下已付整二阶矩与真X²根；再以全positive usual一阶mixed Heisenberg处方选同ℓ，得真X³根及primitive endpoint。AO/高度、参考供者、双7读数及平方恢复均保旧档；没有给指定原矩非零。
 
-当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。真137 twisting map现已付；继续完整ordinary投影及原首矩非零，不能混同旧双负ray。
+当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。真137 twisting map、split regularℓ single-ray及Λ[Δ]整theta投影现已付：原首矩只损固定c_p。另完整惯性ℓ输入的两步Cartier已在固定四元格给出。两种ℓ输入保各自完整标记；指定global ordinary首矩非零仍欠。
 
 ## E389：原bad下同一通常整群
 
@@ -55,3 +55,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 [complete-gaussian-product-two-cartier-lattices](results/R1082-the-complete-gaussian-product-on-a-fixed-quaternary-lattice-and-its-two-cartier-steps.md)：原C(qℓ)G^[p]逐项为固定I⊕K、Q=NI+NK的全标theta；一次U用Q/p中间H⊕pA，二次U用完整p-neighbors并保Φ(pw)。p²−1有效线各将1/barX在mod p^a改成真harmonic degree φ(p^a)−1，给tame level经典weight1+φ。全ordinary可在有限marked格模块计算；未给指定CM非零。
+
+[integral-ordinary-theta-line-fixed-first-moment-cost](results/R1082-an-integral-ordinary-theta-line-operator-with-a-fixed-first-moment-cost-at-the-split-regular-ring-prime.md)：真实单素ℓ theta ordinary模在A=Λ[Δ]上free：fine Δ-cover双H¹消失、cyclic Jordan与trace给整augmentation，Gram和残比−1排ℓ-new。实际q1Δ(v)=1使theta线及商free。BD在固定权1给分离T，商charpoly Q(T)整送theta线，aug Q(t)=固定c_p≠0；原aug0首矩只损v_p(c_p)，不替e_ord或原非零。

@@ -91,3 +91,7 @@
 - 2026-12-01 05:55:48 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐核p-neighbor lift独立、primitive唯一线及v/p重构、imprimitive权零；核全部137/ℓ原参数随真实pw搬运。Teich一维Fp残线给精确Euler次幂同余且非单位零，双线性dual isotropic保证harmonic。核Clifford F=Q√7全有限split、H=F(i)类数1的Minkowski与norm2元，不从此推目标系非零。 真实公开pull aa7dd22ef18d00e7d3a6e55c3935a070b0aac47d（2026-12-01 05:55:48 UTC）；私库 9432aac08259a22ef13ec28b0ef056430281f257（2026-12-01 05:55:48 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 05:55:51 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull c28ff7a7b661ae9e0b74d9f176bd58fd63235ad7（2026-12-01 05:55:51 UTC）；私库 68f0ce9dacc84e211c9208780a8dae05a0679ea2（2026-12-01 05:55:51 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 05:55:54 UTC｜Astra-rank2-Sha-0b097461-20261127：根亲读Hida ASENS1986 Th3.1/Cor3.2及BD Th1.1/7.2。逐核cusps抛物stabilizer的Δ像1、ω^k(−cusps)双H¹=0、trace无除|Δ|、old Gram模p invertible、Λ rank/Nakayama及实际CM q-exp线饱和；只用固定primitive level的weight1 etale，不以char0结论直接代整格。 真实公开pull 3d086470b4662d7131bc647b833bfed5ca65b376（2026-12-01 05:55:53 UTC）；私库 68f0ce9dacc84e211c9208780a8dae05a0679ea2（2026-12-01 05:55:54 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 05:55:56 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 87e5cf5b269c9e1358a12ad3335d898f12bf7c15（2026-12-01 05:55:56 UTC）；私库 68f0ce9dacc84e211c9208780a8dae05a0679ea2（2026-12-01 05:55:56 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
