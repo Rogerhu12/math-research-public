@@ -12,10 +12,11 @@ function witness(field,donors,beta){
   const labels=Array.from({length:4},(_,j)=>A.frequencies(m(pi,q(2*j+1,4)),27));
   for(let j=0;j<3;j++)for(let u=0;u<4;u++){
    let value=zero;for(let f=0;f<55;f++)value=a(value,m(labels[u][f][0],fourier[f][j]));
-   v[j]=a(v,k((u%2?-1:1)/4,value));
+   v[j]=a(v[j],k((u%2?-1:1)/4,value));
   }
   magnitudes.push(rt(v.map(sq).reduce(a,zero)));
  }
+ if(magnitudes.flat().some(x=>!Number.isFinite(x)))throw Error('nonfinite endpoint witness');
  const diff=s(magnitudes[1],magnitudes[0]);return {magnitudes,lower:Math.max(diff[0],-diff[1])};
 }
 function surface(field,donors,beta,N=800,nu=64,keep=23){
@@ -59,6 +60,7 @@ function check(field,donors,beta,N=800,nu=64,M=6){
   const w=width(g,u);if(w>best){best=w;at=u;}
  }
  const D=d(p(best),s(p(1),q(1,4*M*M)))[1];
+ if(!Number.isFinite(D)||!(D>0&&material.lower>0))throw Error('nonfinite diameter or material');
  return {N,nu,M,angular_points:N*6*nu,direction_count:3*(2*M+1)**2,groups:g.length,max_width:best,max_direction:at,
    diameter_upper:D,material,ratio_lower:d(p(material.lower),p(D))[0]};
 }
