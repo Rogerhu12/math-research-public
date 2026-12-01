@@ -51,16 +51,16 @@ function series(order){
   }
   return {K,plus,minus,scale,prod,ratio,sincos};
 }
-function difference(body, f, K, angle, half, order) {
+function difference(body, f, K, angle, half, order, second=false) {
   const {K:zero,plus,minus,scale,prod,ratio,sincos}=series(order);
   const theta=zero(angle);if(order)theta[1]=half;
-  let u=theta,h=zero(pt(f)),hp=zero(pt(0)),rho=h,rp=hp;
+  let u=theta,h=zero(pt(f)),hp=zero(pt(0)),rho=h,rp=hp,rpp=hp;
   body.c.forEach((v,i)=>{
     const k=2*i+2, [s,c]=sincos(scale(theta,pt(k)));
     const a=pt(v), g=div(neg(a),pt(k*k-1));
     u=plus(u,scale(s,div(a,mul(pt(k),pt(f)))));
     h=plus(h,scale(c,g));hp=minus(hp,scale(s,mul(pt(k),g)));
-    rho=plus(rho,scale(c,a));rp=minus(rp,scale(s,mul(pt(k),a)));
+    rho=plus(rho,scale(c,a));rp=minus(rp,scale(s,mul(pt(k),a)));rpp=minus(rpp,scale(c,mul(pt(k*k),a)));
   });
   const [s,c]=sincos(theta);
   // W=391/160 is rational, while its JavaScript representation is rounded.
@@ -72,6 +72,13 @@ function difference(body, f, K, angle, half, order) {
     [scale(prod(rho,c),exactA),scale(prod(rho,s),exactA)],
     [scale(minus(prod(rpr,c),s),aF),scale(plus(prod(rpr,s),c),aF)]
   ];
+  if (second) {
+    const r2=prod(rho,rho),ar=scale(ratio(zero(pt(1)),rho),neg(mul(pt(f),pt(f))));
+    data.push([prod(ar,c),prod(ar,s)]);
+    const l=scale(ratio(minus(minus(rpp,rho),prod(rp,rpr)),r2),mul(aF,pt(f)));
+    const t=scale(ratio(rp,r2),mul(aF,pt(f)));
+    data.push([minus(prod(l,c),prod(t,s)),plus(prod(l,s),prod(t,c))]);
+  }
   for(let k=1;k<body.rows[0][0][0].length;k+=2) {
     const [sk,ck]=sincos(scale(u,pt(k)));
     for(const [l,r] of [[0,0],[2,2]]){
@@ -79,18 +86,19 @@ function difference(body, f, K, angle, half, order) {
       data[l][0]=minus(data[l][0],scale(ck,cx));data[l][1]=minus(data[l][1],scale(sk,cy));
       data[l+1][0]=plus(data[l+1][0],scale(sk,mul(pt(k),cx)));
       data[l+1][1]=minus(data[l+1][1],scale(ck,mul(pt(k),cy)));
+      if(second){const q=r===0?4:5;data[q][0]=plus(data[q][0],scale(ck,mul(pt(k*k),cx)));data[q][1]=plus(data[q][1],scale(sk,mul(pt(k*k),cy)));}
     }
   }
   return data;
 }
-function bound(body,N=512,order=4) {
+function bound(body,N=512,order=4,second=false) {
   if(!Number.isSafeInteger(N)||N<16||!Number.isSafeInteger(order)||order<2)throw Error('angular mesh');
   const f=1.4946461230302153,K=-.6032701818743864;
-  const half=div(pi,pt(4*N)), maxima=[0,0,0,0];
+  const half=div(pi,pt(4*N)), maxima=Array(second?6:4).fill(0);
   for(let i=0;i<N;i++){
     const center=mul(pt(2*i+1),half),box=add(center,[-half[1],half[1]]);
-    const val=difference(body,f,K,center,half,order-1),rem=difference(body,f,K,box,half,order);
-    for(let j=0;j<4;j++){
+    const val=difference(body,f,K,center,half,order-1,second),rem=difference(body,f,K,box,half,order,second);
+    for(let j=0;j<maxima.length;j++){
       const m=val[j].map((a,k)=>a.reduce((s,c)=>up(s+abs(c)),abs(rem[j][k][order])));
       const sq=add(mul(pt(m[0]),pt(m[0])),mul(pt(m[1]),pt(m[1])));
       maxima[j]=Math.max(maxima[j],up(Math.sqrt(sq[1])));
@@ -128,7 +136,7 @@ function gramBound(body,N=256,order=4) {
     originalR443Upper:prior,repairedWholeAnnulusUpper:combined};
 }
 
-module.exports={bound,gramBound};
+module.exports={bound,gramBound, fp:{up,dn,pt,add,sub,neg,mul,div,abs}};
 if(require.main===module){
  const body=prefix.build(), coeff=observer.coefficientDigest(body);
  if(coeff!==prefix.registered)throw Error('archive SHA');
