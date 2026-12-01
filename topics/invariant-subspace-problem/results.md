@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4254. 已证明：一般311整p0有序位置的普通有理恢复与完整27原源。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-global-ordered-position-rational-recovery-and-full-twenty-seven-original-sources.md)：同实际尺度两det恢复δ，原有序x/y连同Qpair及全部未商费用保；无theta单头的四参数27原行普通双向返回P16/N11/五mean。真实Gram/D/F、W1/W2低polar、两节点高四尾与原尺度全部保，x/y/π可零；不称有限/空，0数学执行。
+
 - **4253. 已证明：整个𝒟0的真实P3/N3到XiV普通倍数及条件开部完整nil恢复。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-true-third-PN-cross-moment-sources-and-full-nil-normal-position-recovery.md)：全三阶germ和低polar给XiV qA(x/y)、非零H3的(XiV H3)²原源；XiV开部有q2单位、实际位置一次δ正反校正及Phi/五Gram逆，全P4/P5/N4/N5原项保。canonical normal与旧m0/ν²0纯A结论明确去重4197；Xi/V零厚面未闭，0执行。
 
 - **4252. 已证明：strictsum2共同RNC一次头零整层的a1²原源与完整物理纤维界34992。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-square-nil-and-complete-physical-Artin-fiber.md)：三polar辅助K中真实节点P/H、i mean及全四mean给两权二次和Bézout1863；原低H正乘返回a1²，全厚保。接4248同坐标a1=0有限恢复及平方零正合列，固定τ的物理Artin纤维≤34992；全28/FbarZ/K/尺度保，未证空。0数学执行。
