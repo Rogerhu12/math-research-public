@@ -328,3 +328,5 @@
 - [真六步路径的四控制完整时间双谱](computations/request-r938-joint-gram-coefficient-supports-on-the-six-update-cubic-helical-return-20261201.json)：实际两侧PSD内锥、全空间新场与同端幅共同。
 
 - [两真首相、高阶Wronskian与实际空间后继](results/R935-higher-polar-wronskians-and-two-independent-elliptic-first-bending-phases.md)：未闭条件逐项区分，直接延续真实H71。
+
+- [共同材料真实三次双端变化](notes/2026-12-01-r938-three-physical-changes-of-the-two-endpoints-and-the-attained-frozen-material.md)：新冻结g、同端严格双幅及真实剩余几何峰。
