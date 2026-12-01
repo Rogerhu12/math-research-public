@@ -21,8 +21,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 06:47:08 UTC，main 7053bcbdd90e495a7121ee7b7e2fe03d58ff44c6。
-私库：2026-12-01 06:47:08 UTC，main f422cef9358103d9d93a3b4e35279ea36e21c39e。
+公开：2026-12-01 06:47:11 UTC，main 6eb681bf81494983243180c3af783845d2bb43a9。
+私库：2026-12-01 06:47:11 UTC，main 8b974a8d437a605e661fcb48715dd4146c5eb0b9。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -36,7 +36,7 @@
 
 当前完整证明与旧读点保在下方全文档链。固定K=−959的[regular inert ℓ](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)任意预定深度可让研究p生成、ℓ处H¹=0，p处整正规基保持whole usual；原完整首矩任意非零即Sha[p∞]有限。bad下已付整二阶矩与真X²根；再以全positive usual一阶mixed Heisenberg处方选同ℓ，得真X³根及primitive endpoint。AO/高度、参考供者、双7读数及平方恢复均保旧档；没有给指定原矩非零。
 
-当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。真137 twisting map及split regularℓ全通常桥已付。普通谱投影只损固定c_p；one-sided目标Petersson/Katz的全部7/137/q质量及Euler已付，γ增广为非零固定单位log。Gaussian Shimizu/无穷处及原linear比较仍须付。split两single-rays真S²差全指标零增广，第一层为Y u Uℓ²Gℓ，Gℓ是保136/两32的固定层完整角加权neighbor和；原根倍数单位。inertℓ取inverse reference使上theta固定，全raw trace去ℓ+1分母，两p-Cartier及固定模给同一有限Fourier读数。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。指定完整角和的global投影非零、以及至原moment的全部归一尚欠。
+当前同源读数为[原linear mixed](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)及[最大阶参考](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)：首矩只损固定s_p，真CFJ单侧Hom(O,Λ)保完整N圈，同两深零型paired比ℓ²。未平方真实局部倍数已逐角给+ℓ，平凡角用全depletion回Hecke迹。marked全三阶坐标及norm-p有理平移可算，均尚需global指定本征投影。两不同深零型的resonance无商，不能把单型坐标直接拼接。真指定global投影/首矩非零仍欠。新增[类数一K′=−7源](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)已付整个136属标及whole usual桥，参考为单一max CM父的非挠E7负部；新p射线为χ−7=+、χ137=−。真137 twisting map及split regularℓ全通常桥已付。普通谱投影只损固定c_p；one-sided目标Petersson/Katz的全部7/137/q质量及Euler已付，γ增广为非零固定单位log。Gaussian Shimizu/无穷处及原linear比较仍须付。split两single-rays真S²差全指标零增广，第一层为Y u Uℓ²Gℓ，Gℓ是保136/两32的固定层完整角加权neighbor和；原根倍数单位。inertℓ取inverse reference使上theta固定，全raw trace去ℓ+1分母，两p-Cartier及固定模给同一有限Fourier读数。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。固定d5/685两完整genus正部已证非挠，原上νΛ与下νχ5仍cuspidal，可用于同谱校准；须保c+和5处真试向，不替原negative首矩。指定完整角和的global投影非零、以及至原moment的全部linear归一尚欠。
 
 ## E389：原bad下同一通常整群
 
@@ -60,6 +60,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-one-sided-petersson-katz-norm-with-full-euler-factors-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-two-fixed-nonzero-genus-calibrations-original-upper-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[one-sided-petersson-katz-norm-with-full-euler-factors](results/R1082-the-actual-one-sided-petersson-norm-and-the-two-omitted-katz-euler-factors.md)：原one-sided target含trivial旧标：PSL-index norm B=2Γ(k)/(√7·4^kπ^k)·(7/8)((137−1)/(137+1))(q/(q+1))L_K^(137q)(1,δ)。KatzΨ=δN付factorial/π及两p Euler；两删q因子aug皆1+q⁻1，完整群推前不除m。fixed γ椭圆单位线log非零，目标norm成本固定；Gaussian全局归一另欠。
+[two-fixed-nonzero-genus-calibrations-original-upper](results/R1082-two-nonzero-fixed-genus-periods-with-the-original-upper-theta-character.md)：d=5,685的Tian图各一棵树给analytic/rational rank1；35/4795完整Monsky矩阵核0，BT rank0二逆给L(1)≠0。CST精确GZ保同水平32旗、全部6/816点及deg f，故Y5,Y685非挠且同c+、各本地log非零。原上νΛ、下νχ5真cuspidal给两genus校准；5处test与common scalar尚须付。

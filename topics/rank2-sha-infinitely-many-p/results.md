@@ -337,3 +337,5 @@
 已证明：固定p/e先以primitive Hida theta线Q(W,T)支付c=v(c_p)，完整2-compact平均48不拆重根。raw q-trace后两p-Cartier在固定权/层有限模给统一U_p大阶乘；故同一有限指标真读Q(x)=q²n完整有标角和。固定Z相位及zero-angle第二壳的q+1整除均保；只证普通Fourier coordinate，外部Petersson/CM因子仍保。 [完整证明](results/R1082-a-fixed-finite-fourier-functional-on-the-inverse-reference-angular-shells.md)。
 
 已证明：原one-sided target含trivial旧标：PSL-index norm B=2Γ(k)/(√7·4^kπ^k)·(7/8)((137−1)/(137+1))(q/(q+1))L_K^(137q)(1,δ)。KatzΨ=δN付factorial/π及两p Euler；两删q因子aug皆1+q⁻1，完整群推前不除m。fixed γ椭圆单位线log非零，目标norm成本固定；Gaussian全局归一另欠。 [完整证明](results/R1082-the-actual-one-sided-petersson-norm-and-the-two-omitted-katz-euler-factors.md)。
+
+已证明：d=5,685的Tian图各一棵树给analytic/rational rank1；35/4795完整Monsky矩阵核0，BT rank0二逆给L(1)≠0。CST精确GZ保同水平32旗、全部6/816点及deg f，故Y5,Y685非挠且同c+、各本地log非零。原上νΛ、下νχ5真cuspidal给两genus校准；5处test与common scalar尚须付。 [完整证明](results/R1082-two-nonzero-fixed-genus-periods-with-the-original-upper-theta-character.md)。
