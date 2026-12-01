@@ -24,6 +24,61 @@ def module(path):
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
+
+def contact_direction(C, grids, obs, c, D, r, retained, ceiling, inverse, CFG):
+    from scipy.sparse import csr_matrix, vstack
+    s = grids[0].s
+    # Reuse the actual normal producer's weight rule, and verify its scaling.
+    P = C.S.solve_direction.__globals__.get("P")
+    if P is None:
+        raise ValueError("the literal complete normal weight rule is unavailable")
+    weights, scale = P.weights_and_scale(grids,obs,CFG.metric_regularization,CFG.metric_hot)
+    flat = np.broadcast_to(scale[...,None],s.shape).ravel()
+    if not np.array_equal(flat,inverse.scale):
+        raise ValueError("the contact objective is not the original complete normal norm")
+    whitened = P.normal_operator(grids,obs,weights,scale,CFG.metric_regularization)
+    normal = lambda value: np.asarray(whitened(np.asarray(value)/flat))/flat
+    rhs = np.zeros(s.shape)
+    for g,z,w in zip(grids,obs,weights,strict=True):
+        rhs -= g.tangent_adjoint(z[1]*w[...,None],z[2],z[3])
+    contacts = C.Contacts(grids,c,s.curvature_search-.006)
+    contacts.add(c)
+    entries, bounds = [], []
+    for row,bias in contacts.metric.values():
+        entries.append(row)
+        bounds.append(ceiling-bias)
+    metric_count = len(entries)
+    for row,bias in contacts.walls.values():
+        entries.append(row)
+        bounds.append(-bias)
+    curvature_count = len(entries)-metric_count
+    material,gradient = getattr(s,"optimization_material",s.registration)(c,True)
+    entries.append(csr_matrix(-gradient.reshape(1,-1)))
+    bounds.append(material-s.material_floor-s.material_headroom)
+    grouped = [[] for g in grids]
+    for ig,at,sign,pq,floor in retained.values():
+        grouped[ig].append((at,sign,pq,floor))
+    for g,items in zip(grids,grouped,strict=True):
+        if not items:
+            continue
+        with g.slice(0):
+            six = np.stack([g.base[0,...,k,:]+g.apply(c,k)[0] for k in range(6)],axis=2)
+            for at,sign,pq,floor in items:
+                ih,ix,iu = at
+                if ih != 0:
+                    raise ValueError("noninitial retained principal ray")
+                cov,value,_ = C.curvature_covectors(six[ix,iu],np.asarray(pq),sign)
+                entries.append(-C.coefficient_row(g,at,cov))
+                bounds.append(value-floor)
+    A = vstack(entries,format="csr")
+    kernel = module(CFG.period_contact_module)
+    direction,report = kernel.constrained_step(inverse,normal,rhs.ravel(),D,r,A,
+        np.asarray(bounds),C.R.sha(c),cutoff=CFG.period_riesz_cutoff)
+    report.update(metric_contact_rows=metric_count,current_curvature_rows=curvature_count,
+                  original_retained_rays=len(retained),material_rows=1,
+                  contact_kernel_source=digest(CFG.period_contact_module))
+    return None if direction is None else direction.reshape(c.shape),report
+
 def run(C, mean, near, physical_geometry, ceiling, retained_step, start_path):
     R = C.R
     p = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
@@ -140,10 +195,21 @@ def run(C, mean, near, physical_geometry, ceiling, retained_step, start_path):
     projected = U[:,keep]@(U[:,keep].T@r)
     multiplier = U[:,keep]@((U[:,keep].T@r)/eigen[keep])
     d = -(V.T@multiplier).reshape(c.shape)
+    contact_report = None
+    if CFG.period_contact_module:
+        d,contact_report = contact_direction(C,grids,obs,c,D,r,retained,ceiling,inverse,CFG)
+        contact_path = o.out/"period-contact-KKT.json"
+        contact_path.write_text(json.dumps(contact_report,indent=2,allow_nan=False)+"\n")
+        R.emit("actual-period-preserving-contact-KKT",**contact_report)
+        if d is None:
+            R.emit("actual-period-full-normal-terminal",accepted=False,parent=R.sha(c),
+                reason=contact_report["status"],whole_continuous_proof=False)
+            return
     linear = D@d.ravel()
-    error = float(np.linalg.norm(linear+projected)/max(np.linalg.norm(r),1e-300))
+    error = float(np.linalg.norm(U[:,keep].T@(linear+r))/
+        max(np.linalg.norm(U[:,keep].T@r),1e-300))
     if error > 5e-7 or float(2*r@linear) >= 0:
-        raise ArithmeticError(("physical period projection unresolved",error))
+        raise ArithmeticError(("physical retained period projection unresolved",error))
     rays = np.array([[ig,*at,sign,*pq,floor] for ig,at,sign,pq,floor in retained.values()])
     path = o.out/"period-riesz-direction.npz"
     with path.with_suffix(".partial").open("wb") as stream:
@@ -158,7 +224,9 @@ def run(C, mean, near, physical_geometry, ceiling, retained_step, start_path):
         kept_rank=int(sum(keep)),projection_error=error,direction_norm=float(np.linalg.norm(d)),
         true_derivative=float(2*r@linear),projected_derivative=-2*float(projected@projected),
         original_period_objective=J,predicted_period_objective=float((r+linear)@(r+linear)),
-        trials=[],accepted=False,source=digest(__file__))
+        trials=[],accepted=False,source=digest(__file__),
+        step_model="full-normal-period-preserving-contacts" if CFG.period_contact_module else "minimum-full-normal-period-step",
+        contact_report=contact_report)
     R.emit("actual-period-full-normal-direction",**{k:v for k,v in result.items() if k!="trials"})
     for g,z in zip(grids,obs,strict=True):
         g.release_linear(z)
@@ -214,6 +282,7 @@ def main():
         p.add_argument("--"+key,type=Path,required=True)
     p.add_argument("--period-native-factory",type=Path,required=True)
     p.add_argument("--period-native-inputs",type=Path,nargs="+",required=True)
+    p.add_argument("--period-contact-module",type=Path)
     p.add_argument("--period-checkpoint",type=Path)
     p.add_argument("--period-shift-rate",type=float,required=True)
     p.add_argument("--period-riesz-cutoff",type=float,default=1e-12)
