@@ -85,3 +85,9 @@
 - 在4178正确首一ν3上以X=κν²、G=(t+1)(F♭−F♯)，真实E=EC−t²EB/PB除X²−GX得aE+bEX/aP+bPX。norm aE(aE+GbE)与cross aEbP−aPbE有字面普通来源；完整分母界S20/S24给QQ[t,c,y]四/五次两行。九固定列1..y8的adj e0定义R(t,c)及AB系数，没有任一多项式头或G逆。
 - t2/c1模7保4/5次，全真实表给aE5y²+y+5、bE3y+3、aPy³+6y²+2y+6、bPy³+6y²+1；两个二次及四短除证两多项式互素，故九列满秩与R非零。X²−GX=κ²νq3、P2/N1普通两向及六步当前源矩阵返原15标签和mraw，全D/d/F、逆差及u权保。仅必要R，不删任何八even/ν厚度/实际高/K/位置，不称QQ有限或整m0闭。
 - 4181实际首推NFF后立即pull --rebase：首pull/read80822f555e559685482fbe8a7e02e054eb4030b5于03:42:21.261298；再pull/read3d95ebf8c53ffa490884c1b316d71a98c41a96f4于03:42:25.446067，两README均无差异。第2推de1e9555928badf1ef96f81eaa3e063405d57be8成功于03:42:27.381079，run46570445735/job142379980258。严格sum2的旧二次/三次尺度和2×54/62完整模又与5e207精确正文去重，不登记重复结果。继续m0真实余源、p=q0实际高源与严格sum2位置耦合；ISP未完成。
+
+2026-12-01 12:05 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4183刊root新p0 q-open纯稿，canonical3059c924480e37d53948674d68b7824ea7d46cdb，16565B/562换行/SHA25621fcc96d0823ff17deca7bd8f77cb71134df49c05b8c6285da17783c24a88d5f。root/geometry分别全文手核；原d12ceb只修(51)由−8ω²为−24ω²（f∞实际导数），q付款所需ω因子不变，未刊错字。最终create/fetch逐字同。仅文本元数据SHA计算，0研究数学程序/import/AST/pilot/FIRST。
+- 完整BN给cδg=N1−2wN0−ηE0/2，保bc ell/2交项；E0/N0/g三角系数ctL、b给B/C/ell同Y=1−mF/V仿射线。P1/E1保P0w/V、cδΔC和wE0费用，六低源普通双向成P0加五恢复差。仅旧整p0付m/V/L和本q开图δ逆，不把六条低源冒充这些单位来源。实际D/d/trace/所有原高源保。
+- 完整N2的BN(T0,T2)与N(T1)分别展开，ctq*/2及两−mαq*抵消后为D(J0−JF)，只除本图旧D=κδ²，不反J/J0。P2 Hessian/Euler保准确+3Dβ²P0，余为一次A_P(F)+D dP；七剩余原源全留。p三角回填m差κp、d2差−ap、s差−2ap/κ，五恢复有限差/旧逆与原u权全返。实际曲率q开图含∞厚度普通转A2/−6两CRT，位置/germ/幅度及高源仍开。
+- 4182首推NFF即pull --rebase/read a5b4ac91bd85b4395e1bcbfeb2adaead482c9097于03:50:04.435489，两规则无差异；第二推098bbffd7f18f0b40793af804ad55ab11c2a13cc于03:50:06.728422成功，run46571360204/job142383037145。本地04:00:53不可用未算pull；私库原只读helper实际04:02:51.732032→04:02:53.457594 pull/read a2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，README无差异/QUEUE状态准确/clean，run46572888052/job142388080199，主线和QUEUE未写。继续J0整头与七真余源、pq0实际高源、m0八even及严格sum2位置；ISP未完成。

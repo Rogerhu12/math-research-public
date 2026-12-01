@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p0且q开图的三原低源仿射线、六源普通恢复与完整N2一次F式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)。全E0/N0/N1给实际B/C/ell同仿射线，P1/E1两差普通双向；全N2保两项与D费用，P2保3Dβ²P0。原D/d/F、p和尺度全部返回，J/dP不反，七余源和实际A2/−6高系数继续，不称有限或空。
+
 - **整个311首均值零厚面的非零两参数必要多项式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-two-genuine-means-and-PB-nonzero-two-parameter-necessary-polynomial.md)。两条真实mean与PB在首一ν三次上给完整norm/cross及S20/S24；固定九列adj和模7全表/四短除证R(t,c)非零，六步源矩阵与原尺度普通返回。八even/ν厚度/真实K与位置仍保，不称有限或全图空。
 
 - **严格2+2总和二的全H与四活动mean无辅助C普通呈示** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)。实际三项N配对保入Cpre，原P误差与raw m完整回填，k5²内容单位给同真实ζ恢复；Hrem十一系数带一条字面syzygy，连实际幅度及四mean共16生成元普通双向。全rawG/D/F和q6费用、P16/两mixed/其它mean保，不称位置有限/空。
