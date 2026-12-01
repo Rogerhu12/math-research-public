@@ -18,7 +18,7 @@ from run_held_ultrafine import tag, write_json
 
 LEVELS = {80:(80,18,80,192), 96:(96,20,96,224)}
 ID = 'locally recomputed'
-CASES = ('h-polish', 'd-control', 'd45', 'controlled-edge', 'controlled-trace', 'b-edge', 'b-cross')
+CASES = ('h-polish', 'd-control', 'd45', 'd45-extend', 'controlled-edge', 'controlled-trace', 'b-edge', 'b-cross')
 
 
 class Inputs:
@@ -128,6 +128,26 @@ def main():
         return
 
     argv=['--cache',c,'--out',o]
+    if a.case=='d45-extend':
+        import run_d150_45_refinement as d45
+        request=d45.HERE.parent/'parameters'/'run_request_d150_45_extension.json'
+        spec=reader.json(request)
+        state,history=d45.extension_source(c,request,src)
+        reader.record(src/'D150-45-adjacent.json')
+        level=next(lev for lev in d45.LEVELS if lev[0]==spec['K'])
+        reader.state(state,level[0],level[1],spec['phaseDeg'],normalized_d=True)
+        if not 0 <= history['levels'][-1]['projectedGradientInf'] <= 2.e-5:
+            raise ValueError('The D150 extension requires a stationary predecessor')
+        if not begin():return
+        for k,_,_,_ in spec['levels']:
+            summary=o/'D150-45-adjacent.json'
+            if summary.exists():
+                current=json.loads(summary.read_text())
+                if current['accepted']:break
+                if any(row['K']==k for row in current['levels']):continue
+            level_stage(d45,argv+['--previous-run',request,'--previous-directory',src,'--K',k])
+        return
+
     if a.case in ('d45','controlled-edge','controlled-trace'):
         import run_controlled_edge as controller
         import run_d150_45_refinement as d45

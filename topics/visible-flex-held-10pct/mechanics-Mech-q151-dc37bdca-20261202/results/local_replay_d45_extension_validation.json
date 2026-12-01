@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual 45-degree D150 K128 state and complete comparison history. The local check-only CLI and native K144 recovery/launch contracts were executed to the scale_factor boundary. No geometry evaluation or numerical solve.",
+  "frozenNumericSource": "1daeb711917cda6e68314ee64b75ae41b029d2b8",
+  "files": {
+    "scripts/local_replay.py": {
+      "gitBlob": "64e1e7d37016bf838a334ffdd32eb7e93acfc80c",
+      "sha256": "67650ba6498aa3cd020ebcb1c0defb6e938dbfabaf0e0e719d165a5b21f736c6"
+    },
+    "scripts/run_d150_45_refinement.py": {
+      "gitBlob": "ef921cac9a14dec8c303a9197329c4abc2f00d8e",
+      "sha256": "04e7e133202470890dd283c098b88697d2abd9b84ebb1cc72a533106bab9e5ba"
+    },
+    "parameters/run_request_d150_45_extension.json": {
+      "gitBlob": "12c35073d4b9922fa6e0a93bcb6f4c02e5946ffc",
+      "sha256": "a5f3994622e8cdf5e749bd4a4dd1a38daa78bbcc81ad53026efb34eb7ec2bde1"
+    }
+  },
+  "upstream": {
+    "run": 46753526125,
+    "artifact": 15550296794,
+    "zipBytes": 154041,
+    "zipSHA256": "a09d3ce6bd69e7baf018d7ac14bddcee2bdce7fb97da684a7fcbf07daa682512",
+    "memberDirectory": "q151-output/held-d150-45",
+    "memberSHA256": {
+      "D150-normalized-heldPathPositive-extra-s128-u288-k128-m24-w0.05-centralEven-fullLobe-forward-45.npz": "2542cba678d50524724e23b411845d3b196e715b77531a14d65b4bd9022fb884",
+      "D150-45-adjacent.json": "8e441bec9c60912491b6545b57a05fa1a80a4df728542d5142f3ed33b047c83b"
+    },
+    "levels": [
+      96,
+      112,
+      128
+    ],
+    "K128ProjectedGradientInf": 1.4812102214087458e-07,
+    "K128AdjacentAccepted": false,
+    "normalizedCoefficientShape": [
+      49,
+      128,
+      3
+    ],
+    "xLength": 18818,
+    "phaseRad": 0.7853981633974483,
+    "sizeScale": 0.8268001397201997
+  },
+  "localCheckOnly": {
+    "case": "d45-extend",
+    "identity": "locally recomputed",
+    "hashedInputs": [
+      "extension request",
+      "K128 normalized NPZ",
+      "prior adjacent summary"
+    ],
+    "checkedInputHashes": 3,
+    "outputDirectoryCreated": false
+  },
+  "nativeRecoveryContracts": {
+    "archiveMode": "Original extension_source verified the ZIP, NPZ and summary hashes. The native CLI reached scale_factor with the recovered K128 state and complete original comparison history.",
+    "localMode": "The real local-directory recovery returned the same NPZ and full summary in the adapter and in the native K144 main.",
+    "localSourceCalls": {
+      "adapter": 1,
+      "core": 1
+    },
+    "firstNumericBoundary": "run_d150_45_refinement.scale_factor(cache)",
+    "observedKArchive": [
+      144
+    ],
+    "observedKLocal": [
+      144
+    ],
+    "onlyLocalOutputBeforeStop": "local-replay-inputs.json",
+    "upstreamFilesUnchanged": true
+  },
+  "localCLI": "python scripts/local_replay.py d45-extend --input \"$Q151_OUT/held-d150-45\" --cache \"$Q151_CACHE\" --out \"$Q151_OUT/held-d150-45-extension\"",
+  "archivedCLI": "for k in 144 160; do python scripts/run_d150_45_refinement.py --cache \"$Q151_CACHE\" --out \"$Q151_OUT/held-d150-45-extension\" --previous-run parameters/run_request_d150_45_extension.json --K \"$k\"; done",
+  "K160": "The native acceptance test controls whether K160 is needed. This validation stopped at K144 and claims no K160 execution.",
+  "earlierValidation": "results/local_replay_validation.json (unchanged original seven-entry receipt)",
+  "validationRun": 46769679879,
+  "validationWorkflowSource": "879aa4c0308d80f53e46d5354b041e3da4c39203",
+  "validationSourceBlob": "1d4b544f0963d9db871c2f7024ca19512c368234"
+}
