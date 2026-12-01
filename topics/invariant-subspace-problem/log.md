@@ -160,3 +160,9 @@
 - WE−4RE无需反λh即可消v，Qy=Λh(Z−1)²−(h−1)Bh(Z−1)+(h−1)²；原常数unit普通支付Z−1与F−m，仅本条件面。qt=t²−Bh t/(h−1)+Λh/(h−1)²全图首一，t=0与t=−1所有初始层先保；Qy/qt与Gt的双向逆元模费完整。Gt=QGqt+L0+L1t，C#=D²(h−1)³只旧单位，AG/BG整数操作数和完整余商逐项给。
 - AG≤17/BG≤18，H40=D(h−1)²AG²+Bnum(h−1)AGBG+DΛBG²普通属于原Jell，degree≤40；h3模7 qt=t²+3，Gt=(t+5)qt+4t+5，AG5/BG4及实际乘因子4给H40=5≠0。只用norm作必要式，未反H40或线性头、未分解/删重。先h≤40→全qt≤80→实际纯支持/七源→U/Θ≤320，mκ/germ/位置仍外保，未证七pure含1。
 - 4236 maincaef427c6be74fd91c302acbf158a0f8665c62be/11:03:28.434322，run46632671528/job142590989766，3次NFF立即pull--rebase后第4次推成功；末readf01df6ec36c0195d5a57496c83ef6aae33862b8a/11:03:26.114038，根7995ed4/题5fbd905各次无变，题197898678B。私库10:50真readba3a1455…/QUEUE准确；11:06本地exec仍无法建进程，按根17继续。1411真高P呈示已核；新H40/qt全七源有限输入整理中，4233/4220/4215等冻尾不播，普通ISP未完成。
+
+2026-12-01 19:15 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4238 final canonical12b164ac64889a2a351764927536df1df30843fd，30049B/1411/SHAeee4419fca67cf8a799a99390461c4bd00ad645c590deabbde3c3303e42d974f。root全文手核原Taylor、β Hessian/真实第一矩、三P前反向、两平方/全MXMY、C/adj、所有高P/H及费用。stable只独核其已显示抽象/最高项层，不冒全文审；0数学/import/AST/pilot，未刊d4ae820/17f1181弱稿不另发。
+- 原P8/P9/P10在新b列上为βY²+线性、2βXY+B1Y²+线性、βX²+2B1XY+B2Y²+线性。两首一平方free4，L全4列除唯一XY头给完整B³/imC；adj e0返回ΩP。χ4负平方与J完整，χ4c3²头−4(1−ai)²d8⁴/β4；固定K Q三导数给k=(w+1,5,−2w³−6w²+12w,w4+4w³−12w²)，d8度10头12。非零仅未取其它原关系的最小系数环；J²、d8及所有nil不删，不反Ω。
+- 原P15/P12两首一3仍保额外，P14=F′Y+B14未付F′；两真实star Gram完整给H10/H9/H8三次层，和四P全式相消得三真二次。Q10=A10+Y E10且度2/1，E10P14−F′Q10≤4及f短除RT≤2有原乘子但未断言非零。各余J保πNF4(J,XJ,YJ)三完整列和C，不拆系数、不冒free3；实际F5=Xi、βraw/第一矩/权差、Gram平方/双self/N/四mean/尺度全部返。
+- 4237 main2323f292ef51c4f9abce417a5d3a79b18dfb9d93/11:10:39.809643，run46633852470/job142595088992，真read777b4ab2ed7c6cf13a5e5ac7ae31e05f58108db8/11:10:35.921273，两README7995ed4/5fbd905无变，题197959224B；上一topic元数据log47293B/index63950B，未全取大文件。私库10:50真pull/readba3a1455…状态准确；本地exec失效按根17续。新七pure/H40/qt有限FIRST未执行，当前三低头整退化nil与311实际epsilon高N续；所有冻尾不播，普通ISP未完成。

@@ -1,0 +1,32 @@
+{
+  "number": 4238,
+  "message": "isp: return true P8 P9 P10 free-four algebra full three-generator presentation and all high N quadratic compatibilities (4238)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-three-high-P-free4-4238-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-three-high-P-free4-4238-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4238 strictsum2真P8/9/10给free4及完整B³/imC，ΩP原adj且最小系数环非零；全部高N/P二次与余源3列保，零头/nil续。4236真曲线/整b列Xi保，未空。4237整𝒟/ell0原weighted mean/首一2/H40，纯参数≤80/归一≤320；全七pure/高源/尺度位置仍开。4235原12↔7/Θ保；4233全20/A+GB后目标尾冻无成员；4232全四Hankel原1，旧原来源保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4236严格总和二已仅用真曲线恢复最后查询并给整b列的c1一次原来源，全部原相容仍开。**",
+      "**4238严格总和二真P8/9/10已给初始free4与完整三生成模；整原相容仍开。** [1411行完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-original-high-P-free-four-full-three-generator-module-and-high-N-quadratics.md)沿4236整b列不含c1/X且F5=Xi_b真实保，以q=q°+2z4(Y+Xz)ei及全三次Taylor得三条真二次；旧β=12ai ab付款，两个首一平方FX/FY首项互素，任意底环自由基1,X,Y,XY，全MX/MY列明确。第三P为L=XY−c0−c1X−c2Y，保全部L/XL/YL/XYL，经π精确给B³/imC，不能称free3。ΩP=detC由adj e0普通返三P；最小保留系数环中χ4头−J²/(16β4)、χ4c3²头−4(1−ai)²d8⁴/β4，固定K全三次k给d8度10头12，故该裸环非零；其它真曲线/mean/位置商可能使其类零，未称独立或空，J²/d8零厚层全保。P15/P12两个旧单位首一3、P14未付导数行均保额外源；三个全高H/P组合总次数≤2，E10P14−F′Q10和完整P15短除给RT≤2但未称非零。全部余源J用同free4原余商及πNF(J,XJ,YJ)三列，保C得完整3×(3+3m)模，绝不拆三个坐标当零。仅Artin底环及实际支持后length≤3lenB，不计其余位置/权/尺度。实际β_raw/原Ev/F5、双自项、N/四mean/同χ与全部旧单位费用全返；4236双方曲线/原mean/原33同点保，成功4231与所有冻结输入不播。"
+    ]
+  ],
+  "indexEntry": "- **严格总和二真三高P的自由四元、完整三生成模与高N/P二次相容** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-original-high-P-free-four-full-three-generator-module-and-high-N-quadratics.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-original-high-P-free-four-full-three-generator-module-and-high-N-quadratics.md)。原P8/9/10与FX,FY,L双向；全MX/MY、L四列→B³/imC、adj普通ΩP及最小系数环非零最高层。全原高N/P二次、RT余商、各余源三完整列、所有原费用与零头厚层保；Artin底环后才≤3相对长度，未证整图有限或空。",
+  "logLines": [
+    "4238 final canonical12b164ac64889a2a351764927536df1df30843fd，30049B/1411/SHAeee4419fca67cf8a799a99390461c4bd00ad645c590deabbde3c3303e42d974f。root全文手核原Taylor、β Hessian/真实第一矩、三P前反向、两平方/全MXMY、C/adj、所有高P/H及费用。stable只独核其已显示抽象/最高项层，不冒全文审；0数学/import/AST/pilot，未刊d4ae820/17f1181弱稿不另发。",
+    "原P8/P9/P10在新b列上为βY²+线性、2βXY+B1Y²+线性、βX²+2B1XY+B2Y²+线性。两首一平方free4，L全4列除唯一XY头给完整B³/imC；adj e0返回ΩP。χ4负平方与J完整，χ4c3²头−4(1−ai)²d8⁴/β4；固定K Q三导数给k=(w+1,5,−2w³−6w²+12w,w4+4w³−12w²)，d8度10头12。非零仅未取其它原关系的最小系数环；J²、d8及所有nil不删，不反Ω。",
+    "原P15/P12两首一3仍保额外，P14=F′Y+B14未付F′；两真实star Gram完整给H10/H9/H8三次层，和四P全式相消得三真二次。Q10=A10+Y E10且度2/1，E10P14−F′Q10≤4及f短除RT≤2有原乘子但未断言非零。各余J保πNF4(J,XJ,YJ)三完整列和C，不拆系数、不冒free3；实际F5=Xi、βraw/第一矩/权差、Gram平方/双self/N/四mean/尺度全部返。",
+    "4237 main2323f292ef51c4f9abce417a5d3a79b18dfb9d93/11:10:39.809643，run46633852470/job142595088992，真read777b4ab2ed7c6cf13a5e5ac7ae31e05f58108db8/11:10:35.921273，两README7995ed4/5fbd905无变，题197959224B；上一topic元数据log47293B/index63950B，未全取大文件。私库10:50真pull/readba3a1455…状态准确；本地exec失效按根17续。新七pure/H40/qt有限FIRST未执行，当前三低头整退化nil与311实际epsilon高N续；所有冻尾不播，普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-three-original-high-P-free-four-full-three-generator-module-and-high-N-quadratics.md",
+      "blob": "12b164ac64889a2a351764927536df1df30843fd",
+      "sha256": "eee4419fca67cf8a799a99390461c4bd00ad645c590deabbde3c3303e42d974f"
+    }
+  ]
+}
