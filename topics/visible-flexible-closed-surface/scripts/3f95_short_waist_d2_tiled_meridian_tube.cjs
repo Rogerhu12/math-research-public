@@ -23,15 +23,25 @@ function mass(rows,n) {
  }
  return amount;
 }
-function step(o,state,report,tile=64){
+function step(o,state,report,tile=64,rowBudget=Infinity){
  const last=state.history.at(-1),doubled=last.angles!==16384||state.history.filter(h=>h.angles===16384).length!==1;
  const n=last.angles*(doubled?2:1),total=o.spans.flat().reduce((a,s)=>a+units(s.b)-units(s.a),0n);
- const repeat=n===16384&&!o.ref.correlated,rows=state.rows,next=[];
+ const repeat=n===16384&&!o.ref.correlated,rows=state.rows,queue=state.progress,next=queue?.next??[];
+ const start=queue?.cursor??0, stop=Math.min(rows.length,start+rowBudget);
  if(!Number.isInteger(tile)||tile<1||tile>256)throw Error('angular tile size');
  let paid=BigInt(last.paid_numerator)*(doubled?2n:1n),count=0,badCount=0;
  if(paid+mass(rows,n)!==total*BigInt(n/2))throw Error('incomplete input partition');
- const bounds={...last.paid_bounds},gates={k:0,normal:0,rad:0,ray:0};
- for(const [j,i,l,r,rs] of rows){
+ const bounds={...(queue?.bounds??last.paid_bounds)},gates={...(queue?.gates??{k:0,normal:0,rad:0,ray:0})};
+ if(queue){
+   if(queue.n!==n||!Number.isInteger(start)||start<0||start>rows.length)throw Error('incorrect partial level');
+   paid=BigInt(queue.paid);count=queue.count;badCount=queue.badCount;
+ }
+ const verify=(cursor)=>{
+   const factor=repeat?1n:2n;
+   if((paid+mass(rows.slice(cursor),n))*factor+mass(next,repeat?n:2*n)!==total*BigInt((repeat?1:2)*n/2))throw Error('incomplete partial queue');
+ };
+ if(queue)verify(start);
+ for(const [j,i,l,r,rs] of rows.slice(start,stop)){
   const bad=[],width=units(r)-units(l);
   for(const [start,end] of rs)for(let k=start;k<end;k+=tile){
     const ids=Array.from({length:Math.min(tile,end-k)},(_,a)=>k+a),T=tube.sampledGrid(n,ids),jets=tube.six(o,j,i,l,r,T);
@@ -49,16 +59,19 @@ function step(o,state,report,tile=64){
   const m=(l+r)/2;if(!(m>l&&m<r))throw Error('lost a radial child');
   const child=r0.map(([a,b])=>[2*a,2*b]);next.push([j,i,l,m,child],[j,i,m,r,child]);
  }
+ verify(stop);
+ if(stop<rows.length)return {...state,progress:{cursor:stop,n,next,paid:String(paid),count,badCount,bounds,gates}};
  if(paid*(repeat?1n:2n)+mass(next,repeat?n:2*n)!==total*BigInt((repeat?1:2)*n/2))throw Error('incomplete output partition');
  const row={level:state.history.length,angles:n,radial_rows:rows.length,paid:count,remaining:badCount,unpaid_gates:gates,
    paid_bounds:bounds,paid_numerator:String(paid),angular_denominator:n/2,radial_denominator:'2^112'};
- report(row);return {...state,rows:next,history:[...state.history,row]};
+ report(row);return {...state,rows:next,history:[...state.history,row],progress:null};
 }
 module.exports={step,ranges,mass};
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
  const canonical=require('./3f95_short_waist_d2_canonical_meridian_gram.cjs');
- const [dir,parentFile,output,max='12']=process.argv.slice(2);
+ const [dir,parentFile,output,max='12',budget='32']=process.argv.slice(2);
+ if(!Number.isSafeInteger(+budget)||+budget<1)throw Error('invalid row batch');
  if(!output)throw Error('usage: FIELD-DIR PARENT-LEVEL-4 OUTPUT MAX-LEVELS');
  const data=canonical.input(dir),raw=fs.readFileSync(parentFile),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
  if(sha(raw)!==original)throw Error('wrong partial normal-tube certificate');
@@ -73,7 +86,7 @@ if(require.main===module){
  while(state.rows.length&&state.history.length<Number(max)){
    const corr=state.history.some(r=>r.angles===16384);
    if(!o||o.ref.correlated!==corr)o=tube.setup(data.field,data.physical,state.steps,corr);
-   state=step(o,state,r=>console.log(JSON.stringify(r)));state.signature=sig;
+   state=step(o,state,r=>console.log(JSON.stringify(r)),32,+budget);state.signature=sig;
    fs.writeFileSync(output+'.tmp',JSON.stringify(state)+'\n');fs.renameSync(output+'.tmp',output);
  }
  if(state.rows.length)process.exitCode=1;
