@@ -88,3 +88,10 @@
 - [R1713](results/R1713-original-weight-two-torsion-Selmer-group-and-full-isogeny-derivative.md)在同一真实权二比值、固定Weston例外外，付H_f¹(K,V)=H_f¹(K,T)=0及全部挠Selmer群W/(S_p)；各p^j层长度min(j,v_pS_p)。原同余W/(η)沿实际全局类嵌入，余长v_pS_p−v_pη，未预设反向R=T。所有2/3未歧条件、真实本原商与未取赋值Tsuji比均保；v_pS_p本身≤(1/6+o(1))p。S_p又恰为原Q₋全部p+1核枝的χ(C)加权Vélu判别式导数，权2(p−1)，不是指定L_y深轴非零。
 - global全文及R1491原两列独审、O2 §§1–3独审、root全文和原物理导数终核。全H¹=Ec/Wc，局部有限商用本原b_ref而非假exp*整满，rW=S_pW后直接求E/W上的核；有限层始终取A的逆像条件。
 - 所有核的χ(C)权只消生成元依赖，未漏p−1；两次导数分别为base与fiber，12及负号遵R1491原式。未预设R=T，1714反向另审。R1710单推23e27b600a024a8a4f5e82971302d71f22a92bec；最新真实pull07:48:54，回执0117d6735eb035c6553b7580568fc5597f18f031。O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1711 两真实点逐位高度与Bernardi首差
+
+- [R1711](results/R1711-original-two-Mobius-points-local-height-identity-and-Bernardi-depth-three-s.md)付两原点的全有限位高度差：仅i|Z贡献pm_i logi/4，其余含2/3/d/p精确相消。真泛高度除子Λ/2−C/4在Pic⊗Q为3B₀，得hat h_F(P_F)=r²hat h(G)/4+O_d(1)。固定各自原短式的半Bernardi规范下，s=v_p(c)>0时H_A−H_F=¼log_p B_r+b/(20x_A³)+O(p^(4s))，非分母首差恰深3s；相等须v_p(log_p|Z|)=3s−1及所列首位。s0仅用准确差式，等深相消支保留。
+- global §§1–2、O1全文及好2/本位高尾独审，root全文与DeMarco–Mavraki、Stein–Wuthrich主源终核。好2先缩二挠横坐标使三根互异，再用有理整赋值；短长平移整。泛除子在Pic⊗Q的等价消去随r线性误差。
+- 本位σ无可调z²项，尾在s1仍合法，b系数1/6−1/4+2/15=1/20。两模型各自固定同一Bernardi规则，不通过模p标记偷认Hodge splitting；非零差与Selmer矛盾之间仍须真实全局输入。R1713单推c7b0305906bb56c66dcb134b531197797981939d；O0–O6全OPEN，无数学程序。
