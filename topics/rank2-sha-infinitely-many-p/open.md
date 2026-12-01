@@ -145,3 +145,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：同原CFJ Hom(O,Λ)在双W(d(q⁻¹))的真实orbital值为+q/N；非平凡两新矢compact平均读数1，恢复full裸N后线性+q。平凡角是纯St，双W=(q−1)/q、θ倍数q²/[N(q−1)]；两真实depletion三线(q−1)a_f/q²补N精确回a_f。全局固定处与非零仍待。 [完整证明](results/R1082-linear-shimizu-multiplier-of-the-complete-regular-prime-orbit.md)。
 
 已证明：137 nilpotent线与完整两32旗在满proper包中选±A0，属值相同；真实Whittaker插值无一次项，missing η±迫S_h=−(h²−1)k²X²。类型内部(M(u0)−1)输入和所有真Artin偏移给全signed三次2γh(h²−1)k³，h2单位。仍是marked divisor坐标，非指定JL eigenperiod。 [完整证明](results/R1082-a-third-angular-coefficient-in-the-full-marked-cm-divisor-with-both-slots-in-the-genuine-cuspidal-type.md)。
+
+已证明：正密度principal study ray给norm p的真g，ρ28在5的±2保持原joint ℓ处方；全cubic用d(g)=±1。对1/j7同一真值，ℓ平移等于2/p/∞联动；2转真实共轭toric线，p恰p+1温和投影且1/(p+1)单位。∞完整Sym^m保共p^−m/2；双指标尚独立，未识别global eigenprojection。 [完整证明](results/R1082-a-study-prime-principal-generator-realizes-the-complete-marked-cubic-by-a-global-translate-with-only-tame-study-angles.md)。
