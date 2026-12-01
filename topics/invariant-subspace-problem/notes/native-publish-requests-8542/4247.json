@@ -1,0 +1,31 @@
+{
+  "number": 4247,
+  "message": "ISP prove whole curvature-zero 311 five-Gram unit and two actual normal-position head pairs",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4247一般311准确p0由真N2/F−m付款S2/半权/Y/ell及五Gram，实际cof(U)付Phi与两A各两线性位置头；全25/高P/N开。4246 strictsum2准确p0全RNC一次头零层位置≤243、添实际i≤486；ρ/rest/权/尺度未计，完整28源及48/144保、相容开。4243整I+(𝒟,ell)闭，整𝒟0只付ell，V等不迁；其余一般图/算子桥开，成功/冻尾不播。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4233两A",
+      "**4247一般311整个准确p=0已付五Gram与真实法向Phi；原位置/高源共同相容仍开。** [完整755行纯手证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-five-Gram-unit-two-position-head-pairs-and-full-normal-quadratic-bridge.md)只用既刊4195的F−m和真N2（保N(T1)），普通支付S2、1−2b、1−2c、Y=1−mF/V、ell、B−F、C−F。字面Schur及P0/全部六低恢复给detGpr=−4δ²VL Y/(κ²m²)，完整未约化费用保；这覆盖整个p0，不迁一般311，也不借4243的条件ell。实际cof(U)/Cauchy–Binet支付Phi与真实六框。两A的Phi各分成两个实际线性位置头，按本图分别付款；不反x/y/π，不删无穷或nil。原投影给全五高K二次系数及第六系数单位；未归一Q与实际qhat=UᵀK mathcalU/ω明确区分，straight qhat=γQ/ω，一般germ同回拉，原PN查询保持。全25、五mean、两simple曲线、全部尺度/高P16/N11仍同点，未证位置有限/空。[4233两A全20/S81唯一失败](notes/2026-12-01-unit311-two-A-all20-S81-FIRST-timeout-8542.json)保持：run46630031386/job142581807459，120.06845292000001s/−14/RSS493276；两端全20形成、A+全GB返回，后续目标/cofactor/ordinary/最终hash全未返，A−未进；全部未返尾冻结，不换预算/算法/拆分重播。4228/4225原桥继续，旧三支持与pi0/两A/nil保，新增Phi只按本篇真来源付款。"
+    ]
+  ],
+  "indexEntry": "- **4247. 已证明：整个准确p0的五Gram单位与真实法向位置付款。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-five-Gram-unit-two-position-head-pairs-and-full-normal-quadratic-bridge.md)：原F−m与完整N2支付S2/半权/Y/ell/B−F/C−F，detGpr=−4δ²VL Y/(κ²m²)及所有原费用；真实cof(U)/Cauchy–Binet付Phi和两A各两个线性位置头，实际六框给五条高K二次与第六系数单位。原查询尺度/germ、P16/N11/五mean/全25保；仅p0，不称有限/空。纯手，冻结4233/4215不播。",
+  "logLines": [
+    "4247完成整个一般311准确p0的五Gram普通逆及真实法向Phi：原4195和真N2合用，全部六低/P0误差随同D/trace回返，两实际A各两线性位置头付款。0新数学执行，无旧FIRST重播。",
+    "真实六框给投影曲线及五条高K二次；补明未归一Q与实际qhat=UᵀK mathcalU/ω的尺度，保straight γ/ω及一般germ回拉，原全25/P16/N11/mean同点继续；未称位置有限或空。",
+    "每次推送前actual pull--rebase并读两README差异；NFF立即循环，已读提交/源hash记H与小回执。继续原高P/N与新位置支撑，不迁D0或其它条件单位。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-five-Gram-unit-two-position-head-pairs-and-full-normal-quadratic-bridge.md",
+      "localSource": "/tmp/isp-8542-native-drafts-20261201/stable-pzero-five-Gram-normal-position-heads-8542.md",
+      "sha256": "0fb9cf664c01e1c02e6394f0e8f63bc4fb6df7461882e2f0e31e42ae7855a96e",
+      "bytes": 20400,
+      "gitBlob": "9413797175cdfbafde1db3a5acb1710a89ddfb60"
+    }
+  ]
+}

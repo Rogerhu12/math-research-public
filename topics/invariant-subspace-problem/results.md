@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4247. 已证明：整个准确p0的五Gram单位与真实法向位置付款。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-five-Gram-unit-two-position-head-pairs-and-full-normal-quadratic-bridge.md)：原F−m与完整N2支付S2/半权/Y/ell/B−F/C−F，detGpr=−4δ²VL Y/(κ²m²)及所有原费用；真实cof(U)/Cauchy–Binet付Phi和两A各两个线性位置头，实际六框给五条高K二次与第六系数单位。原查询尺度/germ、P16/N11/五mean/全25保；仅p0，不称有限/空。纯手，冻结4233/4215不播。
+
 - **4246. 已证明：strictsum2准确p0全RNC一次头零层的有限位置核心。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-RNC-linear-head-zero-finite-marked-and-active-position-core.md)：整虚二次ζ的RNC递推、四Hankel旧普通1及原primitive对支付d1/ξ/g；整S6的两三次结式R非零、deg≤81，ν首一三次给≤243；方向ΔB普通逆及A递推再给实际i首一二次，明确位置≤486。两查询、所有根/nil与原费用保，ρ/rest/权/尺度未计；未称空性或全p0有限。纯手，无新数学执行。
 
 - **严格总和二 p=0 两图的全 primitive 方向、实际首一二次与完整28源二元接口** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-global-primitive-direction-monic-quadratic-and-complete-twenty-eight-source-module.md)。实际K自极/切向和两a/b Bezout经B0²/四Bj^10/N^38有限普通返回，方向十RNC头生成1；只合真实i-RNC得全图首一QZ，χ一次恢复后保原定义FbarZ，共28真实余式/56列。整两根/nil/全部原费与尺度保留，48/144只Artin纤维；无逆调整延续纯位置norm非零，未证原空，0数学执行。
