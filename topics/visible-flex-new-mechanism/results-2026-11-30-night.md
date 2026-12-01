@@ -684,3 +684,5 @@
 - [螺旋四十试之后五次真空间矩阵改变](notes/2026-12-01-r938-five-real-spatial-matrix-changes-after-forty-helical-line-trials.md)。
 
 - [释放旧rim的三维厚帽与原极最大内距](results/R938-released-three-dimensional-caps-with-the-original-pole-to-seam-distance-and-area-form.md)。
+
+- [Cubic全体四面体共同手性后的真实一次改变](notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md)。

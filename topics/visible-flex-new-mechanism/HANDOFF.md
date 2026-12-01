@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:36:03 UTC / 09c018b6fea456c361962ce4ec62fdbf086cdd07**。
-私库最近实际终端 pull 为 **2026-12-01 23:36:03 UTC / ab5aed3fca7a4e965c8b2478ee0542dcb67c614e**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:36:20 UTC / 7257794daac2e5e33c6fa117d0969d7f4b09061b**。
+私库最近实际终端 pull 为 **2026-12-01 23:36:07 UTC / a86850ed050aa287a0cd0784223c769fe4c4abc7**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -69,7 +69,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [螺旋真空间矩阵5](notes/2026-12-01-r938-five-real-spatial-matrix-changes-after-forty-helical-line-trials.md) 官15550291242/new2364090277494ns，5/28/8、2真末变，q16255d2f；η.963880/κ工作1.828095/球1.765490，严材>.3D/像1/16384保。κ略坏、g/厚未成，原0/40和全父q/费保。
 
-[Cubic真5/拼接再真4](notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md) Cubic46738910024/15540306941，新2152103354203ns、5/42/9；η1.023091/κ*.097 1.766620/球1.812723。新图下0，当前890面零边闭链仍严材>.3D且像正。拼接真4的q89f651e2/官15533959764/2228119746621ns/898面另保，各真体续。
+[Cubic真1/拼接真6](notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md) Cubic官15549458641/new1902417071711ns、1/31/7，q026c3766；η1.017557/κ1.767282/球1.806815，新图下0但886面真两幅保。拼接真6官15548685862/2076975317534ns另保，各原g/q/费沿note。
 
 
 ## 新闭椭圆输入
