@@ -52,7 +52,7 @@ R441 e72肩全严降<1.949ppb/另一D2全宽<2.428e−10，但闭接.04603/K2.76
 
 根04:52读公1093ae4b4ede461bbf03f7dbf3d72c2e4e20a155/私d341fec2074b4180720122815792905a2015786a的新增公§17/私§16：环境/API失败退避同时继续，未完成不停；题无变。新门3fff6fcd，旧冻结runner规则退出不冒数学失败。
 
-最新规则核对：2026-12-01 05:42 UTC，公开完整直接解runner实际公pull/rebase cca537741edfa404efa3a1605da3ee53cd236db7；私成功pull ec095f7c9f26244c9c9d89bcc049c4a89ed7158f。三README无差异，本题QUEUE仍本会话进行中；run46584822968。
+最新规则核对：2026-12-01 05:42 UTC，公开完整直接解runner实际公pull/rebase 838bfda887877e7cd1f6fa18eab3e6c0e6366592；私成功pull b90bdee508dc63410770929203cfd63a72b9959f。三README无差异，本题QUEUE仍本会话进行中；run46584822968。
 
 另strong05:31真双pull公71dc86ad7f60a0ae84fe8b4a3292f2f63f3455ce/私892b383f8c0b0ca6e68e54c747532b3c38aaae7a；recovery05:21公ce331185a8b3771290ad7c11ccedf7bce4fcd95e/私bd30dfc6cccb95a7c5c0db4765a91b5b18023308；均三规则/自己QUEUE无差。
 
