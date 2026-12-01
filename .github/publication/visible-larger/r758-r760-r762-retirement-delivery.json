@@ -1,0 +1,302 @@
+{
+  "schema": "r758-r760-r762-ended-complete-generation-chain-retirement-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "basis_main": "20017436cc49bf9d136b0b6ce8ce3faaa614dec1",
+  "status": "READY_FOR_ROOT_ORDINARY_CLI_NOT_APPLIED",
+  "classification": "Three individually ended reproducible scientific-report families under current root README clause15",
+  "gross_topic_bytes": 549158,
+  "new_topic_bytes": 133409,
+  "net_before_actual_receipts_and_navigation": 415749,
+  "conservative_net_after_three_maximum_receipts_before_navigation": 385749,
+  "hook": {
+    "role": "hook",
+    "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+    "name": "retire_complete_generation_chain.py",
+    "bytes": 10751,
+    "git_blob_sha": "ee6e71a8dc8ed4ffed510c59176ceb8faaaf123f",
+    "sha256": "c76e43950b7a019244750342b36f41d116b48ace81ef60224cb46ec2ed0138fa"
+  },
+  "consumer_review": {
+    "role": "consumer",
+    "path": ".github/publication/visible-larger/r758-r760-r762-ended-reproducible-output-consumer-review.json",
+    "name": "r758-r760-r762-ended-reproducible-output-consumer-review.json",
+    "bytes": 82790,
+    "git_blob_sha": "a1c46696ac08da54ed43abab02144be7ea63b790",
+    "sha256": "bafb8bb10c4246d3d14ba498081df4599f7f43252748b283c7b87f8d2afd1335"
+  },
+  "items": [
+    {
+      "family": "R758",
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "R758 complete root15 ordinary CLI retirement qualification",
+          "path": ".github/publication/visible-larger/r758-completed-reproducible-output-retirement-spec.json",
+          "name": "r758-completed-reproducible-output-retirement-spec.json",
+          "bytes": 35010,
+          "sha256": "30c7c954e53ba0996eb6c862284624e8f20c279ceaa93e59ab4124d381a405e4",
+          "git_blob_sha": "3bc5d5f761d8c0576b2c0eeae5f5e5c1a448b78c"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-actual-root15-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "files": [
+        {
+          "role": "R758manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-manifest.json",
+          "name": "2026-12-01-r758-completed-reproducible-output-manifest.json",
+          "bytes": 25147,
+          "git_blob_sha": "33a5d43b0812c117b3f8158a4c61559d7c9f34bf",
+          "sha256": "56cd849c333f553418804e01a68e0931ad2f594b8d8dd0a21f5662dc026be04c",
+          "expected_sha": null,
+          "mode": "100644"
+        },
+        {
+          "role": "R758reader",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_r758_completed_output.py",
+          "name": "restore_r758_completed_output.py",
+          "bytes": 3340,
+          "git_blob_sha": "3c37f501eca0076acd3bdb5f446685699a53d0d9",
+          "sha256": "8c68561c81bebec9e87a774bc9c604229652e6baa905e4197c831e1bc687f948",
+          "expected_sha": null,
+          "mode": "100644"
+        },
+        {
+          "role": "R758 complete generation, outcome and whole history recovery note",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-retirement.md",
+          "name": "2026-12-01-r758-completed-reproducible-output-retirement.md",
+          "bytes": 13494,
+          "sha256": "1cae1770791bf611cf1106247d6f18fd08d2e2e4ed2315b38914d0229014dcee",
+          "git_blob_sha": "1ad6a6d16a45de8ebc3b5637f6bf3a89afeefe41",
+          "expected_sha": null,
+          "mode": "100644"
+        }
+      ],
+      "gross": 142017,
+      "net_before_receipt_and_navigation": 100036
+    },
+    {
+      "family": "R760",
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "R760 complete root15 ordinary CLI retirement qualification",
+          "path": ".github/publication/visible-larger/r760-completed-reproducible-output-retirement-spec.json",
+          "name": "r760-completed-reproducible-output-retirement-spec.json",
+          "bytes": 36412,
+          "sha256": "9418d4d8c68ae4c05cfdaec4f757758494d504eb4f248ae86c6a56b2c1fdbcaa",
+          "git_blob_sha": "b37599c68083323c66699bf0ab679c13be42fec4"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-actual-root15-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "files": [
+        {
+          "role": "R760manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-manifest.json",
+          "name": "2026-12-01-r760-completed-reproducible-output-manifest.json",
+          "bytes": 26547,
+          "git_blob_sha": "e0afd682004d18a2a575f31c48aba5fb691ff0a5",
+          "sha256": "6f5e07be38702f9430a8e6b464ed47ddec8c9216894dfc0383b8691f5f5d6b3f",
+          "expected_sha": null,
+          "mode": "100644"
+        },
+        {
+          "role": "R760reader",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_r760_completed_output.py",
+          "name": "restore_r760_completed_output.py",
+          "bytes": 3340,
+          "git_blob_sha": "c4c05bb1731c2ba5d4de43aaeada57c3f2a81ed7",
+          "sha256": "16abbe826247e4c319ee7c26754a632e44d55902844857743f315bdd92dcfaf4",
+          "expected_sha": null,
+          "mode": "100644"
+        },
+        {
+          "role": "R760 complete generation, outcome and whole history recovery note",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-retirement.md",
+          "name": "2026-12-01-r760-completed-reproducible-output-retirement.md",
+          "bytes": 13486,
+          "sha256": "776643a40225687b5c6da8557eb48a13eea0a7599aa9a94059bb258497f5aa21",
+          "git_blob_sha": "8aa055fac41f4b63321a5eff5cb3cd90f1361fec",
+          "expected_sha": null,
+          "mode": "100644"
+        }
+      ],
+      "gross": 168979,
+      "net_before_receipt_and_navigation": 125606
+    },
+    {
+      "family": "R762",
+      "retire_reproducible_outputs": {
+        "spec": {
+          "role": "R762 complete root15 ordinary CLI retirement qualification",
+          "path": ".github/publication/visible-larger/r762-completed-reproducible-output-retirement-spec.json",
+          "name": "r762-completed-reproducible-output-retirement-spec.json",
+          "bytes": 40386,
+          "sha256": "9541571b13185eab0680758e11128b97e182b87d7a44867a527be8c8004cebc7",
+          "git_blob_sha": "9c13d0777a5a465e5e1083ec5da03dc465bd3f1c"
+        },
+        "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-actual-root15-retirement-receipt.json",
+        "receipt_max_bytes": 10000
+      },
+      "files": [
+        {
+          "role": "R762manifest",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-manifest.json",
+          "name": "2026-12-01-r762-completed-reproducible-output-manifest.json",
+          "bytes": 30521,
+          "git_blob_sha": "1f80412a1091d96d0eda20871003a6d40e174b78",
+          "sha256": "cc987071b1184f2d18290906495b59da7a2ed03ecfe942d88e4ddf25f276e9bf",
+          "expected_sha": null,
+          "mode": "100644"
+        },
+        {
+          "role": "R762reader",
+          "path": "topics/visible-flex-larger-amplitude/scripts/restore_r762_completed_output.py",
+          "name": "restore_r762_completed_output.py",
+          "bytes": 3340,
+          "git_blob_sha": "f27f20d2e30e65dc3979c0d48e30554204698d69",
+          "sha256": "6652a0dcc7c42d2b79efb43b4daa9dcb34ef62f30192f9dc0163871365bf9579",
+          "expected_sha": null,
+          "mode": "100644"
+        },
+        {
+          "role": "R762 complete generation, outcome and whole history recovery note",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-retirement.md",
+          "name": "2026-12-01-r762-completed-reproducible-output-retirement.md",
+          "bytes": 14194,
+          "sha256": "c9a418d017214d1d97a99a623528617229ac8dd11a417efcacd6a26821a61037",
+          "git_blob_sha": "cda68a9949449e9a2e4c7c7daf074b43a6d227c8",
+          "expected_sha": null,
+          "mode": "100644"
+        }
+      ],
+      "gross": 238162,
+      "net_before_receipt_and_navigation": 190107
+    }
+  ],
+  "attachments": [
+    {
+      "role": "hook",
+      "path": ".github/publication/visible-larger/retire_complete_generation_chain.py",
+      "name": "retire_complete_generation_chain.py",
+      "bytes": 10751,
+      "git_blob_sha": "ee6e71a8dc8ed4ffed510c59176ceb8faaaf123f",
+      "sha256": "c76e43950b7a019244750342b36f41d116b48ace81ef60224cb46ec2ed0138fa"
+    },
+    {
+      "role": "consumer",
+      "path": ".github/publication/visible-larger/r758-r760-r762-ended-reproducible-output-consumer-review.json",
+      "name": "r758-r760-r762-ended-reproducible-output-consumer-review.json",
+      "bytes": 82790,
+      "git_blob_sha": "a1c46696ac08da54ed43abab02144be7ea63b790",
+      "sha256": "bafb8bb10c4246d3d14ba498081df4599f7f43252748b283c7b87f8d2afd1335"
+    },
+    {
+      "role": "R758 complete root15 ordinary CLI retirement qualification",
+      "path": ".github/publication/visible-larger/r758-completed-reproducible-output-retirement-spec.json",
+      "name": "r758-completed-reproducible-output-retirement-spec.json",
+      "bytes": 35010,
+      "sha256": "30c7c954e53ba0996eb6c862284624e8f20c279ceaa93e59ab4124d381a405e4",
+      "git_blob_sha": "3bc5d5f761d8c0576b2c0eeae5f5e5c1a448b78c"
+    },
+    {
+      "role": "R758manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-r758-completed-reproducible-output-manifest.json",
+      "bytes": 25147,
+      "git_blob_sha": "33a5d43b0812c117b3f8158a4c61559d7c9f34bf",
+      "sha256": "56cd849c333f553418804e01a68e0931ad2f594b8d8dd0a21f5662dc026be04c"
+    },
+    {
+      "role": "R758reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_r758_completed_output.py",
+      "name": "restore_r758_completed_output.py",
+      "bytes": 3340,
+      "git_blob_sha": "3c37f501eca0076acd3bdb5f446685699a53d0d9",
+      "sha256": "8c68561c81bebec9e87a774bc9c604229652e6baa905e4197c831e1bc687f948"
+    },
+    {
+      "role": "R758 complete generation, outcome and whole history recovery note",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r758-completed-reproducible-output-retirement.md",
+      "name": "2026-12-01-r758-completed-reproducible-output-retirement.md",
+      "bytes": 13494,
+      "sha256": "1cae1770791bf611cf1106247d6f18fd08d2e2e4ed2315b38914d0229014dcee",
+      "git_blob_sha": "1ad6a6d16a45de8ebc3b5637f6bf3a89afeefe41"
+    },
+    {
+      "role": "R760 complete root15 ordinary CLI retirement qualification",
+      "path": ".github/publication/visible-larger/r760-completed-reproducible-output-retirement-spec.json",
+      "name": "r760-completed-reproducible-output-retirement-spec.json",
+      "bytes": 36412,
+      "sha256": "9418d4d8c68ae4c05cfdaec4f757758494d504eb4f248ae86c6a56b2c1fdbcaa",
+      "git_blob_sha": "b37599c68083323c66699bf0ab679c13be42fec4"
+    },
+    {
+      "role": "R760manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-r760-completed-reproducible-output-manifest.json",
+      "bytes": 26547,
+      "git_blob_sha": "e0afd682004d18a2a575f31c48aba5fb691ff0a5",
+      "sha256": "6f5e07be38702f9430a8e6b464ed47ddec8c9216894dfc0383b8691f5f5d6b3f"
+    },
+    {
+      "role": "R760reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_r760_completed_output.py",
+      "name": "restore_r760_completed_output.py",
+      "bytes": 3340,
+      "git_blob_sha": "c4c05bb1731c2ba5d4de43aaeada57c3f2a81ed7",
+      "sha256": "16abbe826247e4c319ee7c26754a632e44d55902844857743f315bdd92dcfaf4"
+    },
+    {
+      "role": "R760 complete generation, outcome and whole history recovery note",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r760-completed-reproducible-output-retirement.md",
+      "name": "2026-12-01-r760-completed-reproducible-output-retirement.md",
+      "bytes": 13486,
+      "sha256": "776643a40225687b5c6da8557eb48a13eea0a7599aa9a94059bb258497f5aa21",
+      "git_blob_sha": "8aa055fac41f4b63321a5eff5cb3cd90f1361fec"
+    },
+    {
+      "role": "R762 complete root15 ordinary CLI retirement qualification",
+      "path": ".github/publication/visible-larger/r762-completed-reproducible-output-retirement-spec.json",
+      "name": "r762-completed-reproducible-output-retirement-spec.json",
+      "bytes": 40386,
+      "sha256": "9541571b13185eab0680758e11128b97e182b87d7a44867a527be8c8004cebc7",
+      "git_blob_sha": "9c13d0777a5a465e5e1083ec5da03dc465bd3f1c"
+    },
+    {
+      "role": "R762manifest",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-manifest.json",
+      "name": "2026-12-01-r762-completed-reproducible-output-manifest.json",
+      "bytes": 30521,
+      "git_blob_sha": "1f80412a1091d96d0eda20871003a6d40e174b78",
+      "sha256": "cc987071b1184f2d18290906495b59da7a2ed03ecfe942d88e4ddf25f276e9bf"
+    },
+    {
+      "role": "R762reader",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_r762_completed_output.py",
+      "name": "restore_r762_completed_output.py",
+      "bytes": 3340,
+      "git_blob_sha": "f27f20d2e30e65dc3979c0d48e30554204698d69",
+      "sha256": "6652a0dcc7c42d2b79efb43b4daa9dcb34ef62f30192f9dc0163871365bf9579"
+    },
+    {
+      "role": "R762 complete generation, outcome and whole history recovery note",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-r762-completed-reproducible-output-retirement.md",
+      "name": "2026-12-01-r762-completed-reproducible-output-retirement.md",
+      "bytes": 14194,
+      "sha256": "c9a418d017214d1d97a99a623528617229ac8dd11a417efcacd6a26821a61037",
+      "git_blob_sha": "cda68a9949449e9a2e4c7c7daf074b43a6d227c8"
+    }
+  ],
+  "metadata_recovery_checkpoint": {
+    "role": "Complete durable state for pending R758/R760/R762 root15 package",
+    "path": ".github/publication/visible-larger/capacity-crown-retirement-checkpoint.json",
+    "name": "capacity-crown-retirement-checkpoint.json",
+    "bytes": 4630,
+    "sha256": "f24e9ab23519a74f1114ce81473efa49c724483fbdefbbe127a3f37a2378be61",
+    "git_blob_sha": "e7b32012ea27c2bb0532aeb5d2f8053b9157cd1a"
+  },
+  "source_and_input_protection": "All four branches/complete budgets remain documented; full science source/parameter/index/proof/current true parents/Run157/158/159/prepared154/155 remain untouched. R762 gauges not selected. Old source/report bodies were never moved into new control blobs.",
+  "scientific_execution": false,
+  "numerical_replay_required": false,
+  "refs_mutated": false
+}
