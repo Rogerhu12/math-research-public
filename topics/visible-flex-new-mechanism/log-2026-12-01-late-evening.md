@@ -637,3 +637,10 @@ root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.07
 <!-- reviewed-publication-key: r938-rational-radial-space-changes-of-the-real-fourteen-map-rolling-sphere -->
 
 四件29ed30ef913188acdd115b298bb8d6c48cf5f444由finite_angle_restore唯一全文及关键依赖审通过；root最终cfg、WF和81绑定路径已核。父run46739492763/job142972394748/head01fb77ae3755fb95549b655f9f3e8a811cb1cbc6，官15539578467/95953B/3c7d961136ba0034cae0e6b15043ba064f415d4f227656d1e7410f3c0b87bc25、maps26b1b789及原2529241724339ns准确。新真实径向场全局导≤1、位移≤r/2；组内Σ|a|<1给biLipschitz，组数和单项分开保账。六jet与无抵消正/反短弦二阶余项、GL4/8独立重算，端扰动用Σ|a|r|w(1)|/2扣材/像余量，完整D保留；两有限网监测不冒全连续证。当前仅新来源入口，无新科学数字。
+
+
+## 2026-12-01 — Cubic真五形后的共同O3手性与所有四面体
+
+<!-- reviewed-publication-key: r938-common-rigid-parity-of-all-cubic-partner-tetrahedra-after-five-real-updates -->
+
+四件0daec54148c7e9ffb9b13342881e7972fa42c218由finite_angle_restore唯一全文及关键依赖审通过；root最终cfg/WF全部110源码路径、七官档、真父run46738910024/job142970300697/head18a22f7bd6bcdc631fa8864bc5212aa9606fbd6c已核。官15540306941/780201B/ef91433ead778fcc87da014b4624cd0e5fcd4308982ebd51bb95a714077e998c，q02cb0e79/outer4c3f2ab6/gain.0098与2152103354203ns继承。边距放2ε、目标三坐标先吸收Hausdorff阈值与两转移误差，全部signed6V共享同一取向，限时/限节点始终返回未决。物理梯度穿过移动弦与隐式面积根；每接受重查双网实际全根、有限材料全时谱和两个严幅，未扩成全M证。新结果仍待公开job。

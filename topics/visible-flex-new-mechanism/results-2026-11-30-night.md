@@ -594,3 +594,5 @@
 - [Helix实际正定空间结点后继](scripts/r938_change_the_complete_cartesian_helical_position_at_separate_physical_matrix_knots_after_forty_failed_line_trials.py)：保存126控、四十真拒和原账。
 
 - [十四图整转的实际有理径向场](scripts/r938_change_the_spatial_radius_near_the_three_actual_peaks_of_the_fourteen_map_rolling_motion.py)：有全局变形预算和双有序短弦公式。
+
+- [Cubic全四元组共享两O3取向的后继](scripts/r938_fit_the_signed_tetrahedra_and_the_true_cubic_metric_after_five_position_updates.py)：真实五形来源、完整伙伴格与物理体积方向。
