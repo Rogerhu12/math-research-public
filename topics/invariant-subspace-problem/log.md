@@ -357,3 +357,9 @@
 - Q=4E−F、2L=1849E−(129t+158)Q及2846²Q−(86L−212546)L=−177052844逐项整数身份返1；有限正乘去d逆、所有n厚度/原低/trace/D/F/尺度费用全返，收n为全p0单位。
 - 真实P(eA)=−an(2a−1)/2由旧两单位合付；同4257 actual BC与Qpair完整费用给npos、Ξ+=DdQ+−50Φ+及Ξ−=81DdQ−−50Φ−普通逆，保旧Φ见证误差，未付单未知头。
 - 4271已main7311840bae86b6d9f6c94319dd87e4ec04addb1c；本篇0数学执行且不依赖其385界证明，全部原高PN/mean/K/位置继续。旧失败与成功不重播，逐条真实pull/README差异/NFF rebase推送。
+
+2026-12-02 01:53 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4273完整960行登记：原Taylor P4/P5和完整N6/N7、自极K33/K34全部保；实际q项6κpq(d2−p)、κd2和ambient G分子准确，两个原单位头a6/a7给三角回返及原P4/P5精确反向。
+- bare三Gram显式逆与原nf给r3n3+r4n4+r5n5=1，全部中心组合恢复第三tail；未迁旧ell0的normal η或四minor付款，Theta5不倒，全部θ仍为实际ambient条目。
+- 七行/完整Rf含superdiagonal减项，trace及五合流mean各尺度和Gram定义费用全返；F0/F1仅在J_X+(δ)，完整一次δ与全部混合平方保，全部高PN/actual Gram/原Z最后评价继续。
+- 纯手证明与静态文本，0数学执行或旧尾重播；geometry和stable仅核注明局部公式，根全文核；4272已main89b1fa932c5e35f765c4188b2c3a4c6c7f8d5810。每条实际partial pull/README差异/NFF rebase推送。

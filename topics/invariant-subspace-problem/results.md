@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4273. 已证明：整Xi零面由真实P4/N6、P5/N7和bare三Gram content回返三actual tail，完整七行/五mean保一次δ与混合平方费。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-actual-P4-N6-P5-N7-and-whole-three-tail-conic-recovery.md)：两个已有单位头三角恢复θ1/θ2，第三头字面为1；原P4/P5两向准确，不反Θ5/normal/Phi/五Gram。仍保全部原高PN与实际位置条件，0数学执行。
+
 - **4272. 已证明：整p0的simple总权n零面ordinary排空，n/P(eA)及两实际K位置组合Ξ±付逆。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-simple-total-weight-zero-ordinary-exclusion-and-actual-position-units.md)：两真mean完整偶odd三次经三个整数身份返非零常数，条件d逆与actual n误差有限下降；沿4257全BC费用运输npos/Ξ±。原385有限纯基与高25-27/位置相容续，0数学执行。
 
 - **4271. 已证明：整p0三个实际mean给非零z源≤77，完整非约化纯参数核心≤385，两原二次初始≤1540/QQ[κ±]。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-three-actual-means-nonzero-degree-seventy-seven-source-and-complete-finite-pure-core.md)：十一列辅助一次系数有全原ordinary回返，完整模11相容见证证非零；联合content=1与有限nil首一化覆盖所有纤维。原四pure/高25-27/K/位置/幅度继续，0数学执行或冻结尾重播。
