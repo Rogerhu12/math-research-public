@@ -1,34 +1,30 @@
 {
-  "number": 4278,
-  "message": "ISP prove full ordinary RNC BC coefficient content and monic four cover for Xi-zero kappa fibres",
+  "number": 4279,
+  "message": "ISP recover actual i linearly and two full pure position sources with physical fibre bound 1728",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4278整Xi0真RNC/BC全系数ordinary1给κsharp逆参数首一4覆盖，仅每Artin底纤维≤4倍；4277两偏导/唯一primitive列/全15Gram/高PN/五mean/尺度及onceδ续，正维纯底仍开。4276整p0规范core≤9240/25全余源；4275 strictsum2全J射影48/固定tau≤3456及4274四K/P6/四高H/四mean/28-FbarZ续。4268及全部成功/冻尾不播；其它图和算子桥开。"
-    ],
-    [
-      "- **执行环境：**",
-      "- **执行环境：** 本机14:00后中断，18:29再试不可用。新S15唯一run46696813146：1.5383s/0、71检验全返，[回执](notes/2026-12-01-strictsum2-jzero-three-pure-S15-FIRST-success-8542.json)；真pull/read693bac0b0911dad048aa73c256e9687210f78d67@16:55:02。私库18:10:20真pull/read9d5b16e420a2ff42ad5c26316ab02d5809657119，README不变/QUEUE准确/clean；[回执](notes/2026-12-01-private-actual-readpull-1810-8542.json)。成功不播；4277推送拒两次均立即rebase成功。"
+      "- 外均值5：4279 strictsum2全J原矩付QB两根分离/C1单位、i一次恢复；两个纯(w,ν)源EK/EQ与六矩全返，固定tau≤1728，四K/P6/四高H/四mean/28-FbarZ续；4275整Hankel48保。4278整Xi0真RNC/BC首一4仅各Artin底纤维界，4277全高PN/尺度/onceδ续；4276整p0规范9240/25全余源。4268及全部成功/冻尾不播，原图及ISP仍开。"
     ]
   ],
   "openLines": [
     [
-      "**4277一般311整个𝒟0",
-      "**4278一般311整个𝒟0的Xi零面新增实际κ逆参数的首一四次覆盖，每Artin底纤维长度≤4倍；正维纯底与原图排空仍开。** [完整证明§11–13](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)保4277两simple偏导覆盖与唯一整primitive列。三个实际trace完整展开给r=κsharp^-1每因子在P中消耗至少T²，故恢复六列关于r至多二次；不是错误地对A1单列作此声称。实际ell0(z)=W单位与BC行ellB(z)−(Zell/k)r，连十个真RNC二次行给全系数ordinary1：三导数清分母身份、两端27次、内部35/45次与W209完整返回，未将系数直接当原零源。固定55评价头覆盖，每块只择一头、倒数坐标首一4，全部Laurent/幅度支持在有限环境后处理；正维底仅逐Artin纤维界，不称全局有限模。保原Pmoment/Cpure/七pure/U二次/odd一次+平方、四Veronese/15Gram、全N11/五mean/P6..15及真实P6/N8相容、κλ²/原λ整二次/∞，所有D/F/profile/Z及恢复列费用双向续。全部旧成功/冻结输入不播，0数学执行。"
+      "**4275严格总和二",
+      "**4279严格总和二共同RNC一次头全J的实际i已一次恢复，两个纯(w,ν)原源与完整六矩双向；固定tau物理纤维≤1728，原相容仍开。** [完整927行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)在4275完整四minor AH≤48上保实际Delta递推；h/k余式的primitive核直接付eta_k，fi/rho纯底恢复而不倒未知范数。原B(g4)与i/rest差付QB两根分离及判别式；C4的前四矩误差全列，实际cj·gphys′与三rest Lagrange给C4(ξ′)单位，故一次余式C1付款、ξ=−C0/C1。两真源EQ=C0²+S C0C1+P C1²与EK=n0·coef(Tg4)正向保全第3/4/5矩，反向逐条恢复全部六矩；未称独立或排空。原rest有序6/权2/eta3给同明列固定tau1728，所有nil/活动∞/实际Gamma和raw尺度保。4274四K/P6/四高H/四mean及完整P/低费/self/28-FbarZ继续同点。下一新输入为全四AH子式加这两完整纯源与已付支持，不重算4232/4268成功或旧冻结尾，0数学执行。"
     ]
   ],
-  "indexEntry": "- **4278. 已证明：Xi0两偏导图的真实RNC与BC给κsharp逆参数完整首一4覆盖，每Artin底纤维长度至多4倍。** [同稿新增§11–13](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)：三完整trace过滤，十RNC与BC的系数ordinary1以两端27/内部35,45/W209显式返回；55头仅覆盖不增次数。支持后置、正维底范围及原高PN/mean/尺度/全部nil保，未排空，0数学执行。",
+  "indexEntry": "- **4279. 已证明：strictsum2全J的方向二次两根普通分离，真实i由C4一次余式唯一恢复；两纯位置源普通等价完整高矩。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)显示eta_k/C1的真实单位、EK及正号EQ、全六矩反向；同AH48上位置≤288、固定tau物理≤1728，四K/P6/H/mean/FbarZ/尺度及所有nil保，未排空，0数学执行。",
   "logLines": [
-    "4278在4277同稿后新增407行，原854行逐字保留。完整三trace证明r=κsharp^-1过滤，恢复列至多二次；A1本身起T的项保留，未误用单列过滤。",
-    "真BC与ell0常项的旧单位、十RNC全部系数给ordinary1：三导数身份清分母、Wronskian最高相消、两个端点27次及内部35/45次，W209有限展开保全部nil与原逆费用。",
-    "固定55评价头给真实Ri支付r−j逆，再添完整首一4，先有限后全部r/幅度支持；每Artin底分量≤4倍，不将正维底局部化称有限模。原高PN/五mean/15Gram/一次δ及尺度同点续。",
-    "4277实际推送两次非快进均即时pull --rebase再推，第三次成功bc5826b5；每次两README无差异，已读提交在HANDOFF/回执。18:29本机仍不可用，继续纯推导与实际runner提交，数学执行0。"
+    "4279完整927行登记：h/k首一短除与primitive方向核用实际k(xi)付eta_k，fi/rho降为纯(w,ν)；不把自动的余式比例当新约束，不反未知范数。",
+    "真实B(g4)及全递推给QB另一根在rest，i/rest原点差付根分离与判别式。完整C4四矩误差与实际cj·gphys′的Lagrange见证付C1，原i=−C0/C1一次恢复。",
+    "两真纯源EQ=C0²+S C0C1+P C1²、EK=n0·coef(Tg4)全部原费正向返回，逐项d3/d4/d5反向恢复六矩。完整AH48×rest6×权2×eta3给同fixed-tau≤1728，所有原高P/H/四K/四mean/FbarZ续。",
+    "直接父4244中cj=lambda_j Gamma_j/(Dcd f4)均为原单位，原尺度因子保。数学执行0；继续全四AH与两新纯源/真支持的普通目标定义，不重播旧成功或冻结尾。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md",
-      "blob": "daf5d5fc6cb0f1ac1b53b762f82a37fe03fe33d6",
-      "sha256": "4cbf3ab3990df3a812f86ec9e8146bf77082df3f2ee42aede735c85e7a54ec08"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md",
+      "blob": "399731b5d7db3d8fcbaeb73ae96d57689e991d59",
+      "sha256": "cdf23818b7271dfc8aa8ab64a5197d3474859d105c6052c5a38ebbd9e0bfa3d3"
     }
   ]
 }
