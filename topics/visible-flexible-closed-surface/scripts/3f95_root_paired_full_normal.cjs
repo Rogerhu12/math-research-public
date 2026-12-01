@@ -3,7 +3,7 @@
 // Every nonlinear metric, curvature, reach and material guard remains external.
 const dot=(a,b)=>{let s=0;for(let i=0;i<a.length;i++)s+=a[i]*b[i];return s;};
 const norm=a=>Math.sqrt(dot(a,a));
-function local(y,z){
+function local(y,z,freeInitial=true){
  const V=y.subarray(3,6),U=y.subarray(6,9),v=z.subarray(3,6),u=z.subarray(6,9);
  const A=dot(V,V),B=dot(V,U),C=dot(U,U),E=dot(v,v),F=dot(v,u),G=dot(u,u);
  const f=F/E,S=G-F*f,H=B-A*f,K=C-2*B*f+A*f*f;
@@ -20,8 +20,8 @@ function local(y,z){
   const q=J[r],i=12*r;
   cov[i+w]=2*q[0]*V[w]+q[1]*U[w];
   cov[i+3+w]=q[1]*V[w]+2*q[2]*U[w];
-  cov[i+6+w]=2*q[3]*v[w]+q[4]*u[w];
-  cov[i+9+w]=q[4]*v[w]+2*q[5]*u[w];
+  cov[i+6+w]=freeInitial?2*q[3]*v[w]+q[4]*u[w]:0;
+  cov[i+9+w]=freeInitial?q[4]*v[w]+2*q[5]*u[w]:0;
  }
  return {residual,cov};
 }
@@ -45,23 +45,41 @@ function euclideanRows(rows){
   for(let i=0;i<q.length;i++)q[i]/=size;out.push(q);
  }return out;
 }
+function referenceSamples(grids,metricIdentity){
+ if(typeof metricIdentity!=='string'||!metricIdentity.length)throw Error('explicit immutable metric definition required');
+ return grids.map(g=>({metric:metricIdentity,time:0,positions:g.pos.map(p=>Array.from(p)),
+  jets:g.y[0].map(y=>Float64Array.from(y))}));
+}
 function make(grids,P,options={}){
  if(!grids.length)throw Error('complete original grids required');
  const n=grids[0].b[0].length/6,nt=grids[0].time[0].length,N=3*n*nt;
- let records=0;const parts=[],extras=options.rows||[];
- for(const g of grids){
+ let records=0;const parts=[],extras=options.rows||[],fixed=options.references!==undefined;
+ if(fixed&&(!Array.isArray(options.references)||options.references.length!==grids.length||
+    typeof options.metricIdentity!=='string'||!options.metricIdentity.length))
+  throw Error('one immutable reference per complete material grid is required');
+ for(let ig=0;ig<grids.length;ig++){const g=grids[ig],reference=fixed?options.references[ig]:null;
+  if(fixed){
+   if(reference.metric!==options.metricIdentity||reference.time!==0||
+      reference.positions.length!==g.pos.length||reference.jets.length!==g.b.length)
+    throw Error('foreign immutable metric reference');
+   for(let j=0;j<g.pos.length;j++){
+    if(reference.jets[j].length!==18||reference.positions[j].length!==g.pos[j].length||
+       g.pos[j].some((x,k)=>x!==reference.positions[j][k]))
+     throw Error('reference uses different actual material coordinates');
+   }
+  }
   if(g.b[0].length/6!==n||g.time[0].length!==nt||g.y.length!==g.time.length)throw Error('different coefficient coordinates');
-  const count=g.b.length,times=g.time.length,part={g,count,times,offset:records};
+  const count=g.b.length,times=g.time.length,start=fixed?0:1,part={g,count,times,start,offset:records};
   part.basis=new Float64Array(2*n*count);
   for(let j=0;j<count;j++){const B=P.getB(g,j);for(let f=0;f<n;f++){
    part.basis[2*n*j+f]=B[n+f];part.basis[2*n*j+n+f]=B[2*n+f];}}
-  part.cov=new Float64Array(36*count*(times-1));
-  part.residual=new Float64Array(3*count*(times-1));
-  for(let k=1;k<times;k++)for(let j=0;j<count;j++){
-   const q=local(g.y[k][j],g.y[0][j]),at=(k-1)*count+j;
+  part.cov=new Float64Array(36*count*(times-start));
+  part.residual=new Float64Array(3*count*(times-start));
+  for(let k=start;k<times;k++)for(let j=0;j<count;j++){
+   const q=local(g.y[k][j],fixed?reference.jets[j]:g.y[0][j],!fixed),at=(k-start)*count+j;
    part.cov.set(q.cov,36*at);part.residual.set(q.residual,3*at);
   }
-  records+=count*(times-1);parts.push(part);
+  records+=count*(times-start);parts.push(part);
  }
  if(!records)throw Error('positive time samples required');
  let peak=0;for(const p of parts)for(let j=0;j<p.residual.length;j+=3)
@@ -94,8 +112,8 @@ function make(grids,P,options={}){
   const out=new Float64Array(residual.length);
   for(const p of parts){const c=actions(direction,p),q=new Float64Array(12);
    for(let j=0;j<p.count;j++){evaluateJet(c,p,j,0,q,6);
-    for(let k=1;k<p.times;k++){evaluateJet(c,p,j,k,q,0);
-     const at=(k-1)*p.count+j;
+    for(let k=p.start;k<p.times;k++){evaluateJet(c,p,j,k,q,0);
+     const at=(k-p.start)*p.count+j;
      for(let r=0;r<3;r++){let s=0;for(let z=0;z<12;z++)s+=p.cov[36*at+12*r+z]*q[z];
       out[3*(p.offset+at)+r]=s;}
    }}
@@ -107,7 +125,7 @@ function make(grids,P,options={}){
   const out=new Float64Array(N);
   for(const p of parts){const c=new Float64Array(p.times*3*n),q=new Float64Array(p.times*6);
    for(let j=0;j<p.count;j++){q.fill(0);
-    for(let k=1;k<p.times;k++){const at=(k-1)*p.count+j;
+    for(let k=p.start;k<p.times;k++){const at=(k-p.start)*p.count+j;
      for(let r=0;r<3;r++){const a=value[3*(p.offset+at)+r],off=36*at+12*r;
       for(let z=0;z<6;z++){q[6*k+z]+=a*p.cov[off+z];q[z]+=a*p.cov[off+6+z];}
     }}
@@ -125,8 +143,8 @@ function make(grids,P,options={}){
   return out;
  }
  const diagonal=new Float64Array(N);
- for(const p of parts)for(let j=0;j<p.count;j++)for(let k=1;k<p.times;k++){
-  const at=(k-1)*p.count+j,off=2*n*j,tw=p.g.time[k],t0=p.g.time[0];
+ for(const p of parts)for(let j=0;j<p.count;j++)for(let k=p.start;k<p.times;k++){
+  const at=(k-p.start)*p.count+j,off=2*n*j,tw=p.g.time[k],t0=p.g.time[0];
   for(let h=0;h<nt;h++)for(let w=0;w<3;w++){
    let aa=0,ab=0,bb=0;
    for(let r=0;r<3;r++){const z=36*at+12*r;
@@ -163,8 +181,9 @@ function make(grids,P,options={}){
  return {unknowns:N,residual,apply,adjoint,normal,rhs,diagonal,project,precondition,
   equalities:originalEqualities,metadata:{field:options.field??null,
    metric_points:records,metric_rows:3*records,extra_rows:extraRows.length,
-   grids:parts.map(p=>({space:p.count,times:p.times,positive_phases:p.times-1})),
-   moving_initial_denominator:true,all_submitted_metric_rows:true,
+   grids:parts.map(p=>({space:p.count,times:p.times,positive_phases:p.times-1,active_phases:p.times-p.start})),
+   moving_initial_denominator:!fixed,fixed_metric_identity:fixed?options.metricIdentity:null,
+   initial_phase_included:fixed,all_submitted_metric_rows:true,
    weights_frozen_only_within_linear_step:true,hot,ridge,material_equalities:eq.length,
    nonlinear_accepted:false,fixed_metric_convergence:false}};
 }
@@ -190,7 +209,7 @@ function solve(op,options={}){
  const stationarity=norm(op.project(actual))/Math.max(bn,1e-300);
  const equality=Math.max(0,...op.equalities.map(q=>Math.abs(dot(q,x))/Math.max(norm(q)*norm(x),1e-300)));
  const jd=op.apply(x),predicted=Float64Array.from(op.residual,(v,i)=>v+jd[i]);
- return {direction:x,report:{...op.metadata,method:'complete-moving-initial-Gram-PCG',
+ return {direction:x,report:{...op.metadata,method:op.metadata.moving_initial_denominator?'complete-moving-initial-Gram-PCG':'complete-fixed-metric-Gram-PCG',
   unknowns:n,iterations,requested_tolerance:tolerance,projected_stationarity:stationarity,
   original_material_equalities_relative:equality,termination:reason,
   linear_converged:stationarity<=tolerance&&equality<=tolerance,
@@ -198,4 +217,4 @@ function solve(op,options={}){
   predicted_linear_objective:.5*dot(predicted,predicted)+.5*op.metadata.ridge*dot(x,x),
   direction_norm:norm(x),history,nonlinear_accepted:false}};
 }
-module.exports={local,make,solve,markRows,dot,norm};
+module.exports={local,make,solve,markRows,referenceSamples,dot,norm};
