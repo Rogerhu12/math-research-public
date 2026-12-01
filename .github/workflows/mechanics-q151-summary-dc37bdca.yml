@@ -1,0 +1,62 @@
+name: q151 engineering summary dc37bdca
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/mechanics-q151-summary-dc37bdca.yml
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_summary.json
+permissions:
+  contents: write
+jobs:
+  summarize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild summary from original SHA-checked receipts
+        run: |
+          python "$TASK_DIR/scripts/build_summary.py"
+          python - "$TASK_DIR" <<'PY'
+          import hashlib,json,os,sys
+          from pathlib import Path
+          root=Path(sys.argv[1])
+          files=['scripts/build_summary.py','results/engineering_summary.json','results/engineering_tables.csv']
+          rec=dict(run_id=os.environ['GITHUB_RUN_ID'],source_sha=os.environ['GITHUB_SHA'],
+                   python='3.12',input_runs=[46709564962],
+                   outputs={f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in files})
+          (root/'results/summary_run.json').write_text(json.dumps(rec,indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: q151-engineering-summary-${{ github.run_id }}
+          path: |
+            ${{ env.TASK_DIR }}/results/engineering_summary.json
+            ${{ env.TASK_DIR }}/results/engineering_tables.csv
+            ${{ env.TASK_DIR }}/results/summary_run.json
+          retention-days: 5
+      - name: Publish the small summary
+        run: |
+          git config user.name 'q151 mechanics Actions'
+          git config user.email 'q151-mechanics@users.noreply.github.com'
+          git add "$TASK_DIR/results/engineering_summary.json" "$TASK_DIR/results/engineering_tables.csv" "$TASK_DIR/results/summary_run.json"
+          git diff --cached --quiet && exit 0
+          git commit -m "q151 mechanics: reproducible engineering summary (run $GITHUB_RUN_ID)"
+          for attempt in $(seq 1 40); do
+            git pull --rebase --no-stat origin main
+            if ! git diff --quiet "$GITHUB_SHA" origin/main -- README.md topics/visible-flex-held-10pct/README.md; then
+              git diff "$GITHUB_SHA" origin/main -- README.md topics/visible-flex-held-10pct/README.md
+              exit 78
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
