@@ -34,8 +34,20 @@ def packet(directory, expected=None):
         raise ValueError("wrong physical packet")
     v = [Q(x) for x in reversed(header["knots"])]
     rows = np.frombuffer(data, dtype="<f8").reshape(panels + 1, 3, 3, n // 2 + 1)[::-1]
+    expected_low = Q(.54)
+    if header["case"] == "material-margin-prefix-216":
+        # Use the original 224-piece producer's literal operation order.
+        # Its position table retains modes 0..40 from the 96-angle solve.
+        expected_knots = [Q(1 + (.54 - 1) * j / 224) for j in range(217)]
+        if (n != 80 or panels != 216 or header["source_angular_samples"] != 96
+                or header["source_angular_cutoff"] != 40
+                or header["source_panels"] != 224 or v != expected_knots[::-1]
+                or header["amplitudes"] != [.29073, .20, -.01435, .00008]
+                or len(data) != 8 * 80073):
+            raise ValueError("different material-margin polynomial restriction")
+        expected_low = expected_knots[-1]
     if (not np.isfinite(rows).all() or len(v) != len(rows) or v[-1] != 1
-            or v[0] != Q(.54) or any(a >= b for a, b in zip(v,v[1:]))):
+            or v[0] != expected_low or any(a >= b for a, b in zip(v,v[1:]))):
         raise ValueError("wrong radial partition or nonfinite frame")
     k = n // 2
     # Exact Fourier mask enforces both reflections and the half-period rotation.
