@@ -374,3 +374,5 @@
 - [R228：原128腰逆吸收两完整根区及同解选高](results/R228-root-unions-preconditioned-by-the-actual-waist-centre.md)：实际部分响应相对误差<.586091，有限96 Schur>2.99515e−5；其余径向与∞仍待。
 
 - [R229：raw物理供给与已右归一高作用的准确门](results/R229-raw-physical-supplier-and-normalized-high-action-gates.md)：ASQ16 raw≤5.5保留；R209/222已含右因子，完整已归一物理总费充分门<.559，禁止再乘.1。
+
+- [R230：原正条宽收紧真实负向传播及完整local终端源](results/R230-positive-width-negative-propagation-and-local-terminal-reception.md)：weak乘.571、strong<.01409，同原输入local全∞<4.572491358575；按R229仍未闭完整归一门。

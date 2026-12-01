@@ -193,3 +193,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 10:54:27 UTC，Astra-exact-fa7bea82-20261201：部分克隆并pull两仓，读根/课题规则、H/open/log和相关notes；私库仅改QUEUE本题认领行，提交ca75f5f332终端推送成功，拒推均立即rebase。R228从R200/R225/R179原同单位完整接续，八项有理比较通过，root unions+terminal+选高相对逆费<.586091；非完整Schur。继续整径向、∞和真正侧。
 
 - 2026-12-01 10:57:05 UTC，Astra-exact-fa7bea82-20261201：R229从ASQ10.6/15/16、GSW.1及ASQ28精确回溯算子空间，确认原输入right-action界不能作raw Cphys或再乘.1。给正确完整归一门<.559及全源求和条件；R209/222原数值不改，不从上包推奇异。继续同算子实收缩及全腰/正侧。
+
+- 2026-12-01 11:03:09 UTC，Astra-exact-fa7bea82-20261201：R230从原1/64带权字段、E.9–10、真实root damping及strict U传播重付完整mean/primitive，逐项增长≤.31原费；新有理幂/正Taylor界均核，strong<.01409、weak同算子乘.571。R209与R222同原input全local∞<4.572491358575，明确仍需R229归一总门.559。旧science未重跑。
