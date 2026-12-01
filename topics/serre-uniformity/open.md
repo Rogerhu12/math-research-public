@@ -43,6 +43,8 @@ R1594/1600稀疏、上Banach密度零和原j的o(√T)计数不代有限。R1614
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1682](results/R1682-original-Frobenius-quotient-integral-cubic-phase-and-rational-Hensel-kernel.md)由原Q线闭相对Fr商的真实α及相容Honda框，逐Artin层ST给B₁³=(σκ_src)³；原同一raw节点的两深余迫θhat≡−1 modp^(p−1)。故ℓ=(β_src A◇³)^−1≡3/Norm(κ_src)³ modp²来自Zp，ℓbar=−3A₁⁶。取原有理y₀=ℓbar w₀的Teich核，Ψ/W±的全部有限系数在Zp；N_lit=N_y+u_ℓw₀D且u_ℓ∈Fp，所以原共同下一位iff N_y^p−N_yD^(p−1)=0于Sym(V)，无需κ_src首p。actualν、G★、全CM/SS、I内整体除p和D零支仍保。
+
 [R1681](results/R1681-original-good-CM-Honda-square-Frobenius-descent.md)对原标准Honda源逐式给[p]₀=Fr²、物理E₀的Fr²=−p，故原闭标记ι^(σ²)=−ι；实际[−1]使两marked形变基相同，完整v_src(u_H)逐系数在W(Fp²)。于是β_src、κ_src及b_src分别在原二次未分歧环/剩余域，不把框自身或全部Ω宣为下降。原有理下一位必要条件为N_T^(p²)−N_TD^(p²−1)=0于Sym(V)，D零仍须N_T零；只得Fp²共同比例，尚非有理充分条件。
 
 [R1676](results/R1676-original-two-pure-tests-and-residual-Honda-Abel-phase.md)对同一整积分选两个真实pure中心b、b(1−b³)，比较相邻单位槽，准确锁(β̄_src Ā◇³)^−1=−3A₁⁶及−C̄_*K̄◇=K_old∈Fp×。因此y=−3A₁⁶w；仅原有理盘w∈Zp才给y₀∈Fp，一般几何根不作下降。没有逐项认同两套Honda框，也未消去β_src真实首p、两period零支或原导数条件。

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实际靶商的整三次相位与原有理下一位的源常数消元**：[R1682](results/R1682-original-Frobenius-quotient-integral-cubic-phase-and-rational-Hensel-kernel.md)由原Q线闭相对Fr商的真实α及相容Honda框，逐Artin层ST给B₁³=(σκ_src)³；原同一raw节点的两深余迫θhat≡−1 modp^(p−1)。故ℓ=(β_src A◇³)^−1≡3/Norm(κ_src)³ modp²来自Zp，ℓbar=−3A₁⁶。取原有理y₀=ℓbar w₀的Teich核，Ψ/W±的全部有限系数在Zp；N_lit=N_y+u_ℓw₀D且u_ℓ∈Fp，所以原共同下一位iff N_y^p−N_yD^(p−1)=0于Sym(V)，无需κ_src首p。actualν、G★、全CM/SS、I内整体除p和D零支仍保。
+
 - **原Honda源的平方Frobenius下降与共同二次域比例**：[R1681](results/R1681-original-good-CM-Honda-square-Frobenius-descent.md)对原标准Honda源逐式给[p]₀=Fr²、物理E₀的Fr²=−p，故原闭标记ι^(σ²)=−ι；实际[−1]使两marked形变基相同，完整v_src(u_H)逐系数在W(Fp²)。于是β_src、κ_src及b_src分别在原二次未分歧环/剩余域，不把框自身或全部Ω宣为下降。原有理下一位必要条件为N_T^(p²)−N_TD^(p²−1)=0于Sym(V)，D零仍须N_T零；只得Fp²共同比例，尚非有理充分条件。
 
 - **未商的原首位与整个真实格共用的有理数字**：[R1679](results/R1679-original-unquotiented-Abel-digit-and-single-rational-Hensel-scalar.md)在原I/pI未取商前核−3wF′与+3wF′准确相消，保literal β_src，得N=C̄_*⁻¹F([w₀])/p=N_T−b_src w₀D。一个原有理下一数字存在恰N^p−ND^(p−1)=0于Sym^p(I/pI)，所有whole共用同一Fp数字；D零仍须N零。双真输入给纯次与行列式混合槽，相关/一导零/两导零支全保；此iff仅到模p²I，未得实际障碍非零。
