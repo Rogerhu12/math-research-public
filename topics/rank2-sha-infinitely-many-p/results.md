@@ -105,3 +105,5 @@
 已证明：同一C的全部真实split辅助素均满足W_r=l_r z_r Jd_r、TB_r=l_r(−z_r b(Jd_r)+e_r(Jd_r)Z)，J为固定非退化交替映射。可冻结整个M_C同时令d,e独立，得真实strict usual B_r、core=0而第一矩为Z单位倍。 [完整证明](results/R1084-all-split-first-moments-and-a-nonzero-neutral-point-with-zero-corestriction.md)。
 
 已证明：在原C与例外平面上，真实parent V=x²f(σ)P、NP=Z，原中性全数组的二阶系数c₂=f(1)≠0精确给CT_C(b(Jd),b(v))=c₂d(v)。原E[p²]导数T⁻整零于全部旧marks，仅新split circle的一次除p贡献。 [完整证明](results/R1084-the-integral-split-circle-lift-reads-the-full-quadratic-heegner-coefficient.md)。
+
+已证明：每条原Hecke分支与属标的外边移标交权恰−Nrd([A,B])/(4p Trd(AB)²)，三边交重等于中央边交重；仅交换子范数p进赋值1贡献，短Hecke下水平素数为O(p)。 [完整证明](results/R1082-full-outer-flag-intersection-commutator-digit.md)。
