@@ -92,3 +92,12 @@ cfg8dd375cf1c02e372eb997a90a0e502c359a64c43仅identity后缀/入口SHA/官方失
 <!-- reviewed-publication-key: r935-the-twenty-actual-opposite-parity-projective-inverse-bounds -->
 
 根已读完整bb7ac14b249b654f7c8812be5234438975e2a0e9，并独立读原job142715261563全部20条PROJECTIVE_ODD_BOUND、OPPOSITE_PARITY_COMPLETE及官上传。实际main ef0f6af4cd2510a2db75f9bef8e43fb7636984ac/run46668030803；k2…7及10…17、23逆界4，8/18/19逆界12，9/21逆界48，成功两有向能量射击共零数分别0/1/2，所有中途失败保原档。新独占5030025018ns，15500695018/39537B/SHAa728780fc631139a0e9986a112598b01ee48ec7e28cd7df5a1754e3ffc5f9cda。原even20与已付ground不重算；物理job142715261793尚待真实返回，本结论不迁成任何曲面指标。
+
+
+## 2026-12-01 — 全角共框的真实位置投影、自由轴导与释放首速的整像矩
+
+<!-- reviewed-publication-key: r940b-the-entire-integrable-coframe-fit-and-its-free-first-velocity -->
+
+ba0e30d7c64eb82e13666aaf25986b1d28a1c2a1前缀4ce8全文逐字相同，只增§5；根已逐式读。ψj=(sinθ/2)^j的half-angle Taylor三角矩阵对角1，消前j0阶后的uλ及高阶χ保持真初jet；可选χ(E−X−Σuλ(π)SCλ)保全端及spatial jets，无端支直接全放。A C Bᵀ的解A†U(B†)ᵀ给两个正交投影，允许常数/重复字典；2N+1角仅积分≤2N的有限点残差，不授Gram sup或全材curl。
+
+Rodrigues轴导r·δQav=δa·[sinθ(v×r)+(1−cosθ)((a·v)r+(a·r)v)]，δa切向时标准归一全域光滑。当前拟合coeff对能量的导在固定数值rank下由正规方程消，有限步仍须重新实际全位置。初速释放后精确angular频率2/4与3给projective中体的中心第三复体矩导；面积协向量及centroid修正逐式验，刚体轨道切空间上此分量为0，严格非零可证近中两像非全等，若未分离只记unresolved。Pressley–Segal原书§3.5 Prop3.5.3已从大学原PDF检索核单loop的semisimple密度；不借它证明材场参数的全球闭合或近似。新七源另待H89真父，不新触发旧科学。

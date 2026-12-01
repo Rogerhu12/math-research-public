@@ -115,6 +115,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H88反奇偶真20界](results/R935-returned-opposite-parity-energy-bounds-on-the-projective-meridian.md)：46668030803/job142715261563，官15500695018，独占5030025018ns。20/20成功，逆能量界4/12/48与共同零数逐组见原表；原even父/费独立保留。此仅给真projective ground的共轭odd算子，曲面双腿尚未返回，不当全g/厚/两幅证。
 
+- [R940B全位置投影§5](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：三角Taylor三角化+真端校正严格保任选阶/端，lock0支全放首速与端。实际空间导A及全角B的双伪逆直接给全球XYZ，2N+1角使有限材点共框L²目标精确积分；可变轴导经normal equations回流，非用逐点polar替代闭合。新真实首速可由整角第3体矩单独证δE>0，幅与厚仍独立。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

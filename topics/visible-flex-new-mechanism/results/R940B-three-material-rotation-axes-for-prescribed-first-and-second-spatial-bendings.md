@@ -111,3 +111,48 @@ $$
  |C|^4 |N_i|^2-4\tau^2 d_{ij}^2 (C\cdot N_i)^2\ge0 .
 $$
 Distinct image positions and the reverse ordered pair require separate checks. The displayed scalar numerator has degree at most forty. These degrees concern the complete time circle at fixed material labels. In the implementation one position and its six spatial data supply the Gram, regularity, shape and contact polynomials. Fourier interpolation with a second-derivative remainder gives time-cell estimates on those labels. Without outward error control and a proof for all material points, the numerical values remain floating estimates on the stated material sites.
+
+## 5. Measuring and changing the integrable part of the full coframe
+
+Let $R(p,\theta)$ be one product from section 3 with at most $N=4k$ equal-angle factors. Its spatial variation may be arbitrary in the admitted range. Write $T_0=dX$ and whiten by the tensor of the same frozen middle. Each Cartesian component of $R T_0$ is a real trigonometric polynomial of degree at most $N$ in $\theta$. A spatially varying exact orthogonal matrix gives pointwise correct Gram for this prescribed coframe. To use it in a position one must account for its exterior derivative and all spatial periods.
+
+Here is a direct finite position projection with exact temporal integration at the selected spatial labels. Denote the half-angle parameter by $x=\tan(\theta/2)$. Choose a retained order $0\le j_0\le k$. For $1\le j\le j_0$ take $\psi_j=(\tfrac12\sin\theta)^j$ since $\tfrac12\sin\theta=x/(1+x^2)$. Its Taylor coefficient matrix through order $j_0$ is triangular with diagonal one. Multiply the row of functions by this matrix's inverse, yielding $f_j$ with $[x^i]f_j=\delta_{ij}$ for $1\le i,j\le j_0$. These functions vanish at both $0$ and $\pi$. Let $u_\lambda$ range through $\cos(m\theta)-1,\sin(m\theta)$ for $1\le m\le N$ and set
+$$
+d_\lambda=u_\lambda-\sum_{j=1}^{j_0} f_j[x^j]u_\lambda,\qquad
+\chi=\sin^{2(\lfloor j_0/2\rfloor+1)}(\theta/2).
+$$
+Write $S(p)$ for a row of genuine smooth spatial scalars, whose product with a coefficient matrix lies in physical $\mathbb R^3$. Given true spatial position coefficients $Z_j$, the trial is
+$$
+Y=X+\sum_{j=1}^{j_0}\alpha^j f_jZ_j
+       +\sum_\lambda d_\lambda S C_\lambda
+       +\chi\left(E-X-\sum_\lambda u_\lambda(\pi)S C_\lambda\right).
+$$
+The last summand is optional. Including it locks the full prescribed endpoint $E$ and its spatial derivatives. Omitting it releases that endpoint. At order zero the sum of prescribed Taylor coefficients is empty. At every retained positive order the actual position coefficient in $x$ equals $\alpha^j Z_j$ on the complete material surface. Every position is a trigonometric polynomial of degree at most $N$ with exactly $Y(p,0)=X(p)$.
+
+Use positive spatial weights and the same whitening at the chosen labels on both physical legs. Minimize the actual squared Frobenius norm of $dY-RdX$ integrated over the time circle. The integrand has degree at most $2N$, so the equal sum at $2N+1$ angles divided by $2N+1$ gives its exact angular average in exact arithmetic. Stack the weighted derivatives of $S$ in a spatial matrix $A$, place the time coefficients $d_\lambda$ (with the optional end correction) in a matrix $B$, and let $U$ contain the weighted target minus the fixed terms. The least-squares model for each Cartesian component is $ACB^T$. Its fitted value is the orthogonal projection $AA^\dagger U(BB^\dagger)$ when $BB^\dagger$ denotes the projection on the columns of $B$. Indeed the coefficient choice $A^\dagger U(B^\dagger)^T$ gives exactly that fitted value and the remainder is orthogonal to all $A\delta C B^T$. Thus coinciding interpolation functions or constants in the spatial dictionary do not prevent the constrained projection. The numerical calculation reports both observed ranks and minimizes in their resolved spaces. The energy so minimized is a true finite spatial coframe error attained by an actual position. Time integration of this scalar quadratic objective does not certify the time supremum of the Gram tensor or anything between the spatial labels.
+
+The material rotation axes can now change on the same spatial dictionary. For one factor $Q_a$, write $J=(1-\cos\theta)$ and choose $\delta a\perp a$. If $v$ is a tangent row after all factors to the right and $r$ is its residual covector transported through all factors to the left, then
+$$
+r\cdot(\delta Q_a)v=\delta a\cdot
+ \left[\sin\theta\,(v\times r)+J\big((a\cdot v)r+(a\cdot r)v\big)\right].
+$$
+This follows immediately from Rodrigues' formula. Summing both tangent rows, then contracting with the smooth material scalar fields, yields the spatial gradient for each axis. The derivative of the fitted Cartesian coefficients drops out by the above normal equations, at constant numerical rank when using a truncated numerical inverse. The material update $a\mapsto(a+\delta a)/\sqrt{1+|\delta a|^2}$ is globally regular for real $\delta a\perp a$. After a finite step the complete temporal position fit and its physical measurements change and are recomputed. At the geometric level, a small coframe residual in this finite norm imposes neither an upper bound on the whole spatial curl nor a bound on its true supremum. The independent unconstrained Cartesian step uses the actual first and second spatial derivatives for its Gram, normal curvature and both ordered rolling balls.
+
+Polynomial-loop density for a single semisimple compact group is classical [Pressley and Segal, *Loop Groups*, Proposition 3.5.3](https://users.dm.unipi.it/maffei/didattica/male/lacci/libro/Cap3e4.pdf). The conditional finite computation here only uses a specified global field of actual material rotation axes, integration onto a shared set of spatial gradients, and changes of both sets of variables. No density statement for one loop supplies spatial compatibility for a materially parametrized family.
+
+### A positive image witness after the first physical coefficient is released
+
+On the actual projective middle, set $P=(1-z^2)(b+(1-b)z^2)$, $\rho=c\sqrt{P}/(1-\alpha_0z)$, $Z=(z-\alpha_0)/(1-\alpha_0z)$ with $c^2=1-\alpha_0^2$, and let $L=\operatorname{diag}(l_x,l_y,l_z)>0$ be the saved spatial scaling. The static spherical position is $L(\rho\cos p,\rho\sin p,Z)$. For a new actual first angular velocity $W$, the derivative of the centered complex third volume moment of $\ell=(L^{-1}X)_1+i(L^{-1}X)_2$ equals
+$$
+ \int_{-1}^1\int_0^{2\pi}\rho^3 e^{3ip}
+ \big(l_y l_z\rho Z'\cos p,\ l_xl_z\rho Z'\sin p,\ -l_xl_y\rho\rho'\big)
+ \cdot W(z,p)\,dp\,dz .
+$$
+In fact the bracket is $X_p\times X_z$, the outward area covector. The correction for the variation of the centroid is zero since the static centered $\ell^2$ moment vanishes by its second angular frequency. As in the [projective meridian calculation](R935-a-non-even-projective-meridian-with-the-same-jacobi-calibration.md), this component annihilates the tangent to the rigid orbit of the initial centered third tensor, by the zero angular averages of its rigid variations. The tensor orbit is a compact smooth orbit of $O(3)$. A nonzero derivative in this component excludes every sufficiently small nonzero physical angle from that orbit. Those nearby images are embedded because the middle is a compact smooth embedding and the positions vary in $C^1$. Thus some two images of the full path are incongruent, and at least one is incongruent to its actual initial image. A common physical clock flat through order two at the middle still traverses these small, nonzero angles.
+
+In the released, unlocked trial $Y=X+\sum u_\lambda SC_\lambda$, the true angular first coefficient is $\sum_{m=1}^N m S C_{\sin m}$ and the physical endpoint at $\pi$ is $X-2\sum_{m\ {\rm odd}} S C_{\cos m}$. The endpoint correction, when present at retained order zero, has zero first derivative at the middle. Consequently each actual first coefficient and both legs of the unlocked endpoint can be evaluated from the archived binary coefficients using integer multiplicities. Exact angular integration in the moment formula retains only frequencies two and four in the first two spatial velocity components, and frequency three in the last. For the area rows one can use $Z'=c^2/(1-\alpha_0 z)^2$ and
+$$
+ \rho\rho'=\frac{c^2P'}{2(1-\alpha_0z)^2}
+              +\frac{\alpha_0 c^2P}{(1-\alpha_0z)^3},
+$$
+including the two material poles. Bounding the remaining scalar integrals by rational latitude intervals gives either a separated actual moment or an unresolved value. Its nonzero conclusion is independent of both the required large marked displacement and the normal radius. The whole spatial diameter and both handed material alignments of the moved initial endpoint must be evaluated on its own physical field.
