@@ -108,6 +108,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [B1八场真0](results/R940B1-eight-finite-packet-trajectories-after-the-transverse-clock-decision.md)：46667391498/15508671459，新5453286642549ns；0XYZ/0图，稳η.04464495/κτ.98863890/材.02586884×sampleD。实b3_q0材.28453770与κ1.221104保作独立完整提案；wide b0_q3材1.104673却η1359.125/κ465224，不能计接受或宏达标。
 
+- B1 [真全协方差/四向积分极](scripts/r940b_continue_the_measured_two_cap_sphere_by_free_cross_covariance_and_all_spatial_columns.py)：五源0973绑定15508671459真0父，完整稳态与b3_q0提案双种；4方向×3阶×2实profile共24标量加原60，共252XYZ真列。共同两帧目标、SPD有限幅方向与三Gram/κ/两序球同场，非改参考g或拿宽坏导当目标。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

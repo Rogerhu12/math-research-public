@@ -410,3 +410,12 @@ N=dY、T=dN_i−Nd_i、U完整商二阶、W两切向叉积给同一真实位置�
 根实际读job142712977566最终完整JSON与官方上传，真accepted=null/new_physical0及完整八tuple；note3dc9逐数字和费用5453286642549ns相符。官15508671459/995381B/SHAb8b4e641b14298953158d88c30f9e1dcada310cc9b9d52c3bbc023607aaa4cbe。旧稳新三网材.025868837986不是旧格.02591761；两个中幅b1_q0/b3_q0和wide、余四大坏场分别存，各均未接受。sampleD下比值不迁全初D，更不推出连续g/reach或整像。
 
 后继从原稳及真b3_q0完整系数双种接，灾难宽态只做标记位置目标，不移其曲率场。科学费用为本次独占，旧横钟完整费用独立保。
+
+
+## 2026-12-01 — 真B1父接完整252XYZ列、全协方差和四向可积分极
+
+<!-- reviewed-publication-key: r940b1-free-covariance-and-four-integrable-material-pole-directions-on-the-actual-zero-return -->
+
+finite_angle_ultra作者核后由独立fixed_metric_cont逐五件交叉读，根读真父job并核最终map。恢复134e只认官15508671459真accepted=null/0/5453286642549ns，b3_q0是实际第三支完整有限提案非新accepted；b0_q3只供两帧位置RHS。84标量×3=252实际XYZ列，原60与四向/3次/2实profile的24列共享同一解析时间位置、固定初端和原g。
+
+交叉核确认Kabsch行配置、两目标帧共一系数、积分log原函数0/1/2空间迹同源，P核trP+||L^-1 C||²及白化/不定secular硬例与真正两O3回代一致。实际新权仍在同stable父重读，旧极点/partner/原packet标签同样进入三格；恢复、final/npz和独占计费无阻断。数学全协方差末节已单独刊，不在此重证；这些实求形行尚是有限采样，连续三Gram/全reach/整像和机器精度refinement仍未成。
