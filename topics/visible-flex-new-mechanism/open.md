@@ -81,6 +81,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938材料钟后的真整时间多项式](results/R938-polynomial-time-physical-tests-after-material-dependent-temporal-registration.md)：u=t+t(1−t)a，Q1+u²，实际位置P/Q²、切A/Q³、HessB/Q⁴。Gram两PSD多项式≤36次，含全RP¹方向两κ≤144，双点各自u的两原序/两符号球≤160；正面积/非零弦另查，二进制点证不授整材料胞。
 
+- [R935 H89自由Cayley输入](results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md)：真Taylor两切在truncated ring极分解，补normal后R和Cayley各阶全球独立于whitening。原g误差到m阶真零当且仅当新coframe同原到m阶；binary各阶残差另记。固定u下全时Bernstein缺口对m+1/m+2阶全XYZ改形严格仿射，保原首m阶，给两真实腿的新正向输入。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

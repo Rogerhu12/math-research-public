@@ -602,3 +602,12 @@ Ci=A1×A2度36。曲率清正分母得|C|²|Av|4−τ²Q4(C·Bvv)²≥0，真C²
 清分母用各自真实clock，不把旧14次证套新体。冷冻dyadic点控的精确时间命题只对所供输入；round charts、GL4/8近标积分及整材料胞系数包络另外付，新实际入口将各内部材点/全部时间导重造。未声明新数值已运行或全曲面达标。
 
 614c91888779dd822aa0fa01d809c96cc3e91e5e仅追加同一真实三次XYZ修正：新分子加Q² Z_add度≤11仍不超过14，故全部上述次数界原样成立；终端可动则两真实幅另验。根已读该单段差异，无新假设或数值。
+
+
+## 2026-12-01 — 由实际空间Taylor场恢复自由Cayley有限转动并拟合全时间位置
+
+<!-- reviewed-publication-key: r935-free-cayley-rotation-from-the-actual-spatial-taylor-coefficients -->
+
+5362B完整e43dca0d615fa516f9bb8e0e259bb5659aea81cd根逐式核。D=LΣt^j dZj,H=DDᵀ−I常数0；有限binomial(I+H)^−1/2到m阶给C真formal orthonormal。R=CᵀE+(C1×C2)(E1×E2)ᵀ对任O2 whitening不变，真实数据C²只授coframe C1，未升级正则。ax(R−Rᵀ)/(1+trR)常数分母4，4uj=aj−ΣtrRi uj−i逐阶恢复；Q(u)正分母≥1提供全部实t的点态proper rotation。只有原实际Taylor Gram到m阶全零才保该阶真闭共框，二进制各阶余项明确重读。
+
+N=h L(dY−dX)−2u×E−2u×(u×E)，h1+|u|²，控制同degree升阶。若全部hi>0按Ni/hi凸合，否则h≥1时max||Ni||为合法fallback；e给2e+e²相对Gram界。全材料还需真正空间包络及rounding，有限控制浮上估未冒证。新增t^(m+1)A+t^(m+1)(1−t)B使全部N控制对共同两腿Cartesian系数仿射，首m阶原样；曲率/法球/两幅仍按实际Y_new重读，非coframe名义闭合。H89与finite两轴分支复用同一H88官档及三新网，一次恢复、各自真实端定义与独占费用分开；无假父/额外诊断。
