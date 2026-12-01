@@ -21,6 +21,24 @@ small=module('3f95_strong_waist_rich_rolled_cauchy_whole_gram')
 sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
 
+def current_twofold_frame():
+    name='3f95_r262_waist_rolled_angular_bounds'
+    path,source=R.fixed(name,'e9acf6a251d8c01edcd758ea0774155ba1ca425e314bc132754ddd6379bb252c')
+    # The Fourier index of X=sin²(2xi) uses exp(4i xi).
+    source=R.alter(source,[('alpha=Q(1,64)','alpha=Q(1,32)'),
+        ('d2=add({0:9*alpha**2},X,-9*alpha**2)','d2=add({0:4*alpha**2},X,-4*alpha**2)'),
+        ('bound=Q(1,400)','bound=Q(1,180)'),
+        ('not 10*alpha**2+h_error<bound','not 5*alpha**2+h_error<bound'),
+        ('for j in range(1,8):\n        t=mul(t,s)','for j in range(1,11):\n        t=mul(t,s)'),
+        ('bound**8/(1-bound)','bound**11/(1-bound)'),
+        ('2*c/(6*j)','2*c/(4*j)'),
+        ('np.sin(6*j*xi)','np.sin(4*j*xi)'),('iv.sin(6*j*x)','iv.sin(4*j*x)'),
+        ('v=iv.sin(3*x)/64;d=3*iv.cos(3*x)/64','v=iv.sin(2*x)/32;d=2*iv.cos(2*x)/32'),
+        ('-9*c*v','-4*c*v'),('2*d*d-9)-27*h*d*v','2*d*d-4)-12*h*d*v'),
+        ('-9*d*v','-4*d*v')])
+    return R.numerical('twofold_real_seam',path,source)
+
+
 def checker(entry):
     if entry=='threefold':
         return small.check,small.ang,Q(1069,1000)
@@ -34,7 +52,7 @@ def checker(entry):
         ('if max(amplitude)>=.05 or max(roundoff)>=2e-16:','if max(amplitude)>=.2 or max(roundoff)>=2e-15:'),
         ('if max(max_correction)>.025 or max_frame_velocity>1.1:','if max(max_correction)>.08 or max_frame_velocity>1.2:')])
     m=R.numerical('fitted_twofold_residual',path,data)
-    m.ang=R.angular()
+    m.ang=current_twofold_frame()
     return m.check,m.ang,Q(28,25)
 
 
