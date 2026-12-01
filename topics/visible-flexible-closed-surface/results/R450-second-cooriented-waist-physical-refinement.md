@@ -54,3 +54,28 @@ Run 46591295048, job 142449496227, regenerated the exact terminal manifest, posi
 | 1/2π | `R450-cooriented-refinement-2.stl` | 3756976 | `85799c42afded851fe1d00ba5bb95c4d13f080bc0c8a8fe43d62d742f3299132` | 15.72975019232638 |
 
 All three literal decimal files have 6,120 vertices, 18,360 edges and 12,240 faces, Euler characteristic zero, connected oriented vertex links, strictly positive facet transversality, and one preimage of the regular ray. The exact common decimal scale exponents are 40, 44, 40. These checks apply separately to each actual file. The mesh and replay routines are `3f95_short_waist_d2_r450_rematerialized_run.py` and `3f95_short_waist_d2_r450_geometry_replay.cjs` at science commit `06841a63b87247b0bebe33e8da7d60d0b05698bd`. Earlier run 46591036582 stopped before scientific execution when its GitHub CLI refused ANSI-bearing historical job text. The successful workflow redirected the approved raw public log text to temporary storage for JSON record extraction. All three generated meshes remained in temporary runner storage.
+
+## A third complete same-metric decrease from the R450 position
+
+**Proved.** There is a further complete closed position $Y$ on the original R395 metric, with
+$$
+.09005653768197<\epsilon_g(Y)<.09560409467974<.09635324831454<\epsilon_g(X_{12}).
+$$
+The verified parent-to-child gap exceeds $.00074915363480$. Its own complete diameter bound is $3.830776292030$, its reach is at least $.3833$, and its reach-to-diameter and material-displacement-to-diameter ratios exceed $.10005804849$ and $.05038143$ respectively. The second and third marked centers change their actual distance by more than $.13645018024654$, giving inequivalent endpoint images under the full Euclidean group.
+
+The new manifest is `fb1bba80dd27c668bad96d59d4ce2bdbd656a9efa2e314c1fc9578a660cc2c20`, bare physical table `6ddece17fbc54c3f680b30fcf1cd06e01da144667d551a18f8d105e4faf819c0`, and correction record `7b6d82451ef12a256e0f5ef385d7f4aba3d10f320fe162e86b719c1b29c783f5`. Its parent field, table, coefficients and 216-piece 9ac band are those listed above. At the start of run 46591295048, job 142449496227, reconstruction recovered all four identities.
+
+On each curved complementary chart, the solver fitted a smooth two-coordinate material displacement in normalized native radius $x$ using $B_{i,11}$ for $i=3,\ldots,8$ and angular harmonics through seven. Its first two jets vanish at both ends. In each native chart the fitted map supplies the proposed point, radial derivative and radial second derivative by the complete first- and second-order chain rules. At every interior radial knot the algorithm projects these three quantities onto 40 real angular harmonics using 192 angular observations. It copies both endpoint jets and the entire original flat-chart table. These new Hermite–Fourier coefficients define new physical positions. Their graph heights are evaluated anew at the original material radius, and the static four bumps are then applied. The full nonlinear third grid measured $.09636531784716922\to.09005720947912645$ with sampled curvature at most $2.60001282956325$. The first two grids independently selected the unit step. This design required its own surface and reach proof because projection and recomputation of the height may change the image.
+
+The true point for the parent is the J5 point already listed above. The new child lower bound uses J3, $t=3/5$, and angular node 99 of 256. The outward upper bound uses the same centered radial Gram differences and degree-160 angular Rayleigh estimate as the second layer, recomputed on the new physical table. The exact goal was $9635224831454799/100000000000000000$.
+
+| Level | Angular nodes | Tested radial cells | Remaining cells | Cumulative exact paid width |
+|---:|---:|---:|---:|---|
+| 0 | 2,048 | 714 | 218 | $14076543479944427251/7205759403792793600$ |
+| 1 | 4,096 | 1160 | 332 | $4144629764286081389/1729382256910270464$ |
+| 2 | 8,192 | 1280 | 17 | $8630175146845705/3377699720527872$ |
+| 3 | 16,384 | 34 | 0 | $2878282690421251/1125899906842624$ |
+
+The terminal width equals the original full domain width. Together with the unchanged bound on the 9ac band it controls every point and every phase. On the new complementary surface the two signed curvature tests have minimum lower bound $.00014576204563798$, the two-angle support bound exceeds $.00000028079615638$, the rotational-axis distance exceeds $.42789155894759$ and the complementary positive-label exclusion exceeds $.39863289809588$. These signs, the previously verified cut jets and R443's band support establish degree one for the entire signed-offset family by the same global argument. Four nonzero normal components on the marker disks have absolute value above $.98861054032220$. The unchanged flat positional trace gives the stated marker-chord difference, and the unchanged true equatorial material pair supplies $890055401587249083/4611686018427387904$ before division by this position's own diameter.
+
+The exact four successive cover-receipt hashes are `508a4df8c24bba09e194bdd730499a17b32e1e648ecdaecafe3eb29cff168b11`, `ae4c5d87c64efc12007d7661ec2dbceee18d224fccbe249eae0ad78788184d15`, `d0ff9fc126617a47f5710f302ccdbc829f3110f5ef1ada69d2d0678d8b2a1aa7`, `9d6150665a97ea2d09809f4d6da2ec7d36daafc829c85532294512b6acc79e1d`. Reproduce the physical field with `3f95_short_waist_d2_r450_rematerialized_position.cjs` and its complete-cover driver `3f95_short_waist_d2_r450_rematerialized_run.py`, frozen at `06841a63b87247b0bebe33e8da7d60d0b05698bd`. The selected physical scale was one. The three meshes immediately above certify $X_{12}$; this additional field has its own distinct physical table.
