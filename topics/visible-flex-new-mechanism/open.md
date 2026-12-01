@@ -137,6 +137,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H86全部四实返](results/R935-returned-ambient-corrections-of-the-twofold-and-sixfold-closed-shells.md)：追加new3/0真4、new3/1真11、m2/0真5，各52试与独立官档，原m2/1真8前文原字节保。各真D半径仍κ>1/球负/材料<.3；后继各g只接选定真全态，次数/配准/半径不可混。
 
+- R938 [真10后正材图/XYZ联步](scripts/r938_couple_the_actual_ten_change_compact_spectrum_to_material_shears_and_physical_xyz.py)：4件787b图接官15500757262全q及原四图，最多12盒×4独立切向列同真实compact XYZ联求。原F0/目标g同定义，真位姿/两序球/κ与全端D/两幅再读；每图全域斜率>.25，步数、原/新/总图数和混合步分别存。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
