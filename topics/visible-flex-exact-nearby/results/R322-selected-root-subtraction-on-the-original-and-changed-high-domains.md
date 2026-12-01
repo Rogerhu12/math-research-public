@@ -1,0 +1,25 @@
+# R322. The selected negative root subtraction on both complete high input domains
+
+At the same selected implicit member as R316, write $b$ for the physical observation factor and $P$ for the prescribed ordinary high projection. The following bounds charge the genuine negative evolution of the full finite physical root datum $-P_Fh^G$ on the two different high input domains. The raw primitive contains every angular harmonic. The normalized low projection uses the true R303 receiver. The physical left-high projection takes the full prescribed left observation, including its transform and its original final projection.
+
+| Complete high input | Raw primitive | Each true characteristic mean | Normalized low | Physical left high |
+|---|---:|---:|---:|---:|
+| Original R229/R266 chart | .012485718 | .001130491 | .010937489 | .004748920 |
+| Changed R281/R317 chart | .006478691 | .000610219 | .005675333 | .001936950 |
+
+## Where the selected factor occurs
+
+On the selected input R316 receives all 3073 true radial intervals, the moving root cell, both original descriptor sets and the complete 7721 source rows. Its 315-byte signed receipt bounds the common modulus of the inverse terminal-Ai propagation by $a_*=1.37432836182415485382080078125$. The complex multiplier retains its original root phase. Its absolute value acts on the same projected natural row at the single position occupied by $10.611$ in the older norm estimates. The present argument concerns this selected member.
+
+On the original domain the exact R266 right input is $\Lambda_+^{-1}T_{1024}^{-1}PC^{-1}A\bar G P$. For $97\le j\le100$ each of the two independent four-label bounds in R266 is a positive homogeneous function of the sole leading amplitude upper. In the moment formula it multiplies the full joint safe/dangerous original-mode square sum and both original error terms. In the other bound $G\|b_{97:100}\|_2$ it occurs once in $G=10.611(1.061)\sqrt{.097^2+.022^2}/1.1$. The same factor therefore passes through the minimum. The four real initial roots, their directed short-root intervals, the 3073-cell negative propagator, the full 385-field trial and both independent output means are the original R266 suppliers.
+
+For the remaining natural indices $j\ge101$, R258 bounds each odd and even contribution by its original on-window moment estimate plus $G$ times its natural complement, or by the alternative $G$ times the whole retained row. Its displayed moment formula has the outer $10.611$ on both the square sum and the two defects. Each tail and each choice of the minimum is consequently homogeneous in the same upper. The raw and mean tail suppliers in R266 restore the original odd initial weight, add the even supplier, and then multiply by their original scalar receivers. The previously paid rounded cutoff bounds are upper bounds at $10.611$ for precisely those homogeneous formulas. Thus multiplying them by $a_*/10.611$ still bounds the original formulas evaluated at $a_*$. This proves the first row, including every original input mode and the entire natural complement. Applying the original $.876$ low receiver preserves that homogeneity.
+
+On the changed domain the actual right input is $t_A^{-1}\Lambda_+^{-1}T_{97}^{-1}PC^{-1}A G_\Gamma P$. R317 puts $Y=T_{97}^{-1}PC^{-1}A G_\Gamma P$ and $c=10.611(1.00819)$. With $s_j=(1+16j^2)^{2/3}$ it receives each of the physical observations via the complete estimate
+$$
+ c(.078700858)\left(\sum_{j=97}^{105}(4j b_j/s_j)^2\right)^{1/2}
+ +c(1.419623)^{2/3}(.000625460)^{1/3}b_{\ge106}.
+$$
+The same $c$ multiplies the nine-label term and the entire infinite two-moment estimate, after the genuine transform defining $Y$. The former retains four signed measurements and five directly received physical suppliers. The latter includes the original odd tail above 8191 and the entire supported even row. Substituting $a_*(1.00819)$ for $c$ proves the second row, with the full $t_A$ factor and original 96 $\Theta_\Gamma$ constraints. The two domain bounds describe alternative coordinate choices. In the full joined positive construction of R292 or its successors the negative root subtraction already enters once. The same signed state includes the separate positive response, independent external rows and phase, whose full charges are still needed for closed matching.
+
+The [rational receiver](../notes/astra-fa7bea82-waist-selected-root-reception.py) takes the R266 and R317 entire original receipts from WORK/four-natural and the original R316 stdout. It reads the exact dyadic endpoint printed by R316, multiplies each completed aggregate by the exact rational ratio to $10.611$, and rounds the resulting bound upward on the $2^{-95}$ lattice. The inputs have SHA256 7ab2c95ae1db14187cf16b99274ed86cfe6f432deb179801a3a2d3cab7bc81d4, 90b8b48ec22a69fd6a3ba04d1f487e099e9b12e2f0244b243eece24308caefc4 and 21f31b67fbadaa39b3c547d3031ea0dd7e8f51545fd77b0602c81a876c1365b1. Run the checker with `--work WORK --amplitude R316_STDOUT`. Its full 941-byte output has SHA256 3f23c5f81e636f8446c3cc20991e5637746b6d36790a7c41a8d12d4ff2fadbc3.

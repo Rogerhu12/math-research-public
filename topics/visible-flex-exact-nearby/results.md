@@ -554,3 +554,5 @@
 - [真实所选首乘子在未新增有限轴的完整根片接收](results/R320-selected-physical-reception-through-the-whole-root-piece-without-an-added-border.md)：用R316真实Λ首次在原97全高窗、无新增有限轴时，将既证坐标端、双根、全seams、整2549有限无穷和2548整无穷合收至.910474767；保留1/3/7个原轴时分别.739514666/.665017324/.589139082。
 
 - [Complete physical low head on all 141 radial grid jobs](results/R321-complete-physical-low-head-on-all-141-radial-grid-jobs.md)：48负375168与93正213948原列格全mask相等，首根/142负/2371正pilot/每列taper/终端两组完整回入。真低头偏差<.708221676、逆<3.427260，真左高<.621088537、各mean<.644205223。
+
+- [Selected negative root subtraction on both complete high domains](results/R322-selected-root-subtraction-on-the-original-and-changed-high-domains.md)：同一δ*公共Λ在两套原根右式均单次齐次；旧图整高<.004748920，raw<.012485718，新GΓ整高<.001936950，raw<.006478691，两组均含所有∞。
