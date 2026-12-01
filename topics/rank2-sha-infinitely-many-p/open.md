@@ -171,3 +171,5 @@ whole all-complements cap已进一步压住同域原elliptic有限norm和Div最�
 真实high-slot全norm现已消至原最大even块b，所有1≤j≤b source独立处理。单个Hall norm深w_C仍可≥b，形式格已可模拟各补域点同余，不能据rational rank或全同余生造p^m root。继续把实际Hall/full local input推进至b以上或另原usual源。[完整证明](results/R1082-genuine-finite-corestriction-vanishes-through-the-maximum-original-faithful-block-on-every-complement.md)。
 
 新文献输入已核：[Castella–Sano 2611.34704v1](https://arxiv.org/pdf/2611.34704) Th2.6要求ordinary、在Heegner K分裂及ρ|G_K满GL₂；Remark2.7与§7.1先设通常Sha[p∞]有限。E137的CM像及指定SS p不满足这些假设，leading equality本身也未给regulator非零。Th8.10所在§8.2又先设Sha[p]=0。故该新预印本未闭本题原有限性门；不能反用所需有限性。[Chang–Xiao 2611.38422v1](https://arxiv.org/pdf/2611.38422)仅有限范围p<30000且曲线y²=x³+39x，不能作本题无穷p结论。继续原同域actual norm和原C₂路线。
+
+原算术零阶现有真正同ω盘的更强上界e_p≤(3/4+o1)φ(p²−1)，并有定量o(p²)子列。其固定权3 S_p完整且非零，global degree/ramification费均付，未丢tame角；尚需在同S或原C₂首位逼精确最低估价，不能以次二次阶界充作e=2。[完整证明](results/R1082-a-fixed-weight-torsion-fourier-sum-bounds-the-order-of-the-original-arithmetic-zero-by-the-cyclotomic-degree.md)。
