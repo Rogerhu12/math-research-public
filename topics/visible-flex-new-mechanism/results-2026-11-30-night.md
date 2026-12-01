@@ -398,3 +398,5 @@
 - R935 [不用四阶场的第五相容功](results/R935-the-fifth-compatibility-work-from-spatial-fields-through-order-three.md)：精确消元、闭面积分降导及原投影归一。
 
 - R938 [平移真20及终端坏球](notes/2026-12-01-r938-twenty-updates-along-the-translating-bend-and-an-attained-terminal-contact.md)：真实同网改进，终实体须变。
+
+- R938 [两序短弦矩的空间传递与可动终端全幅预算](results/R938-both-normalized-short-chord-moments-after-a-spatial-change-of-shape.md)：完整公式、误差、全弦/厚度条件及严格两幅余量。
