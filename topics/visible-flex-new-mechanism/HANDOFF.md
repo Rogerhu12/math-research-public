@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:00:03 UTC / 6bf84e7d62d976caddaefd362cedb96b5e6df509**。
-私库最近实际终端 pull 为 **2026-12-01 18:00:02 UTC / 2efd6ba56eb81d96f159529e64c5935603bd4a8e**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 18:03:53 UTC / 2cfaf1f67da3d4f71121939d255339a9f1ce3ebf**。
+私库最近实际终端 pull 为 **2026-12-01 18:03:52 UTC / 49ae07098ebc3c25bb0095491dd8b9e9d3ab0fb6**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -51,7 +51,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [C24原真24态](notes/2026-12-01-r940c-twenty-four-step-strong-force-return-and-the-200-angle-contact.md)及全部原费/全材料条件保note；η.123712/κτ1.09157/球正亏，材.052522×sampleD，未成。
 
-[C180真0/两实坏体](results/R940C-actual-return-of-the-periodic-bend-and-180-spatial-coordinates.md) 46668094973/15514996276，116筛/6全union/0保，新6145228594878ns，原count25。真85样材.311817×sampleD/η1.033390/κτ684.385；真47像float.394048但材.196304/η3.348163/κτ51.159；两形分存不可混幅。原C25刚参照η4.44e−15/δ=0及旧尾unknown保原note，接两真180XYZ/native场。
+[C两宏体各真1](results/R940C-actual-return-of-the-marker-rim-and-Cartesian-updates-of-both-macroscopic-alternatives.md) 46702058799/15519317701，新2073351276390ns；85→85_3与47→47_3各1独立。η.992022/1.469527、κ样38.2745/2.10011；浮材/fullD上.276305/.115493，三圈gap浮.002794/.001844均未严付。原C180/C25全q费保原note；续两差60权+原180XYZ，重取新初D/两幅。
 
 ## R938强初g与整转g：分别接真实末态
 

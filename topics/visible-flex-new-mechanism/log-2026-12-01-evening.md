@@ -323,3 +323,16 @@ finite_angle_ultra已将此新作用接尚未触发的同一C宏观输入：另�
 实际新纠正另取同material sphere三个轴各±有理小旋的六完整位形，D_j=[Y(O+n)−Y(O−n)]/(2sin h)，J=Σcyclic n_i D_j×D_k，极限Jacobi determinantΣn_i²=1。ε>0使N=J/√(J²+ε²)全C²，即使原未证immersion亦定义；固定6旋并不等于true unitnormal，不能借理想tube/D等号。物理初D仅无条件上界oldD+2|s0|或重包。原点及六旋真frame的一阶/covHess转移Q由球isometry给，cross及positiveinvroot取同jet；独立全XYZ在取N前加入则6处同时变化。
 
 有向端包只需原七真实位置，以rational旋映射原sphere标签，longitude跨pole则trig[-1,1]保严格，J²用interval square再正sqrt。不把fieldgauss估计代物理二型；新D/两O3/整像弦各根据同一Z。新程序正在接H93已付39/32/16原空间，并非重复原clock求解。
+
+
+## 2026-12-01 — C两真实宏体各真1及不同D下的材比
+
+<!-- reviewed-publication-key: r940c-one-actual-marker-and-cartesian-update-on-each-of-the-two-macroscopic-alternatives -->
+
+根全文核0ca3097note与actual142837987511/46702058799，head65df08741ec6f103e4acfc47c39c726ab1d4394d。独立parent85→candidate_85_3及47→candidate_47_3各1新Cartesian，不能合成同一路2步。新2073351276390ns；官15519317701/222140B/SHA0daee9571f2ec18a1c26d4d30edf31f089d7d9682de9311dff03b78488e86072。旧C1806145228594878独立恢复。
+
+同末pool sampleD9.661256416717249；85_3 η.9920216073/κ样38.27449360/球.93339838、sample材.30887174而fullDupper比float.27630454，47_3η1.46952690/κ样2.10011363/球.55246552、材.12910636/.11549349。三圈gap float.0027935972/.0018443780仍需外舍和连续embedding，不授完成。下一真九源直接以两实际coeff/接触源继续，新形自己重付两幅。
+
+保持open<30KB：将从R938真projective slab到H94五真返回之前的连续旧正文逐字搬到open-progress-through-the-actual-curvature-shears-and-fourth-projective-return-20261201.md，原区段字节完整保存，归档不关闭任何正向问题。H94以后实际新返回留主open，Handoff只替换C一行且保原完整引用链。
+
+行政批22（46709878792/job142866104302）在18:01:24初始化待归档路径时因plan漏path停止，publications=[]，没有实际pull/push或科学。补完整path/title/introduction，生成正文与已暂存22d53d的原区段逐字相同后接回；原科学和新源均不重跑。
