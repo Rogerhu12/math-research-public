@@ -37,4 +37,4 @@ function flatJacobian(chart) {
  return {pieces:chart.knots.length-1,scale:'1e-14',horizontal_jacobian_lower:decimalBounds(lo)[0],
    tangent_error_upper:decimalBounds(M)[1],azimuth_error_upper:decimalBounds(N)[1],horizontal_radius_upper:decimalBounds(wide)[1]};
 }
-module.exports={flatJacobian};
+module.exports={flatJacobian,R,exact,num,greater,decimalBounds};
