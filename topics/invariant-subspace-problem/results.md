@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4331. 已证明：整Xi D(q)三次首尾普通共同单位和两首一三次图。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-q-open-cubic-end-coefficients-ordinary-unit-cover-and-two-monic-charts.md)。
+
 - **4330. 已证明：整Xi非零普通纯两权结式R≤102与纯权像维≤1。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-ordinary-two-weight-resultant-and-one-dimensional-pure-weight-locus.md)。
 
 - **4329. 已证明：原P与有序二节点矩的全位置恢复，含u=1与幂零厚度。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-ordered-two-node-moments-and-P-only-recovery.md)。
