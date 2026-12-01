@@ -14,7 +14,7 @@
 
 04:59:29真实公开pull在71c0647d61c4c68ede0dfcd8d0d57c61316d4cc3读根17；私根16在933e3011c52ab8edfff84b3634d0208c4f8c4c49读同文，仅读差异并照做。06:10/06:16容量21且原生不可用时依根8/17以Contents小文本发表128（6076d580d59acb038a215a6a42125d5fef1826f1及全元数据），未冒称pull。06:32:25容量15后恢复公开终端真双pull与逐条push。最近run46592999517已逐推136/137：6eb681bf81494983243180c3af783845d2bb43a9、6912c231560cde9ffb70d20961b6b931bd87d673（06:47:13）。
 
-07:05原生恢复；workspace盘满，完整保留/workspace/scratch/0b097461a16b/rank2-work-20261130-2008并复制至/tmp/rank2-work-20261201-0708，两库仍blob:none/单main/cone+sparse-index。已补真pull并四README/QUEUE核验。138原生两次非FF后均真pull --rebase；最后push/续推会话返回network approval was cancelled before a decision was returned，未获成功回执。远端精确核138仍缺，未冒称已推。随后执行端再次不可用；07:26:34全账户24未完成jobs，不另开Actions。依根8/17将同一已核小文本138以Contents发表，正文commit b9266be9d2107866654098f22a04f96e5810b3a9。四README最新API复核未变、QUEUE保持；API不冒充pull/rebase。环境/容量恢复即接回真实双pull及终端逐条push，不丢旧稿或未推对象。08:28:57原生仍无可用执行端，08:30:32全账户23未完jobs，未追加CI；小时拉取目前受执行端与配额双阻，继续恢复并依根8/17发表小文本，未将API读头记作真pull。
+07:05原生恢复；workspace盘满，完整保留/workspace/scratch/0b097461a16b/rank2-work-20261130-2008并复制至/tmp/rank2-work-20261201-0708，两库仍blob:none/单main/cone+sparse-index。已补真pull并四README/QUEUE核验。138原生两次非FF后均真pull --rebase；最后push/续推会话返回network approval was cancelled before a decision was returned，未获成功回执。远端精确核138仍缺，未冒称已推。随后执行端再次不可用；07:26:34全账户24未完成jobs，不另开Actions。依根8/17将同一已核小文本138以Contents发表，正文commit b9266be9d2107866654098f22a04f96e5810b3a9。四README最新API复核未变、QUEUE保持；API不冒充pull/rebase。环境/容量恢复即接回真实双pull及终端逐条push，不丢旧稿或未推对象。09:02:29原生仍无可用执行端，08:55:50全账户24未完jobs，未追加CI；小时拉取目前受执行端与配额双阻，继续恢复并依根8/17发表小文本，未将API读头记作真pull。
 
 ## 最后成功真实拉取
 
@@ -36,14 +36,16 @@
 
 固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。原split另有单一H四次Katz全角精确式B0Kq=K0UqAq²，Uq=(15/2q)乘真实Fricke/Artin单位；原γ父属零及两删q Euler消净范数项。另原split壳真Gaussian共轭J=(3i+j)/4的四次角首项−2d7²可joint取单位，完整两新轴及其他所有角仍保，未付全角收缩。usual bad迫Aq∈X²O[C]，故B0Kq模(pa,X³)零。另已证真实固定K0≠0；raw周期、A⊗OF及2/7次isogeny全核，中心二矩归一后与原首矩平方同余pa，费用c_p=vK0−vB0固定。垂直变量另给精确pa倍范数余项；固定Pr的μ=0已核，可先局部化选平方根再回整格，完整恢复所有原角系数模pa，但不提供所需q非零。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
 
+新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。参考本原与完整双端几何正接回同q。
+
 ## E389 与其他原门
 
 E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A⊕A∨=k¹⁰、A=k[[x,y]]/(Q,m³)；负usual S=k²⊕(Z/p²)²、pS proper两线。第五块全usual norm交恰L=kµ+pΓ，旧正交J+D；ν及真正p²根都非任何该M的usual norm。须原同N whole usual源迫再除或新基域输入；formal群、上层六维辛因子不闭主门。
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-vertical-quartic-recovery-full-elliptic-array-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-double-inert-kolyvagin-whole-usual-sha-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[vertical-quartic-recovery-full-elliptic-array](results/R1082-recovering-the-full-elliptic-angle-array-from-the-vertically-deformed-quartic-katz-measure.md)：垂直全Katz有精确pa倍范数余项；固定Pr μ=0允许先局部化选符号再回整格，完整恢复全部原角模pa。原W=0首矩非零仍欠。 正文c1fb3c5eecdb220b15b16eceabcb69b8d5b42262；执行端不可用期间依根8/17以Contents小文本发表。
+[double-inert-kolyvagin-whole-usual-sha](results/R1082-an-inert-kolyvagin-prime-in-both-cm-fields-tests-the-entire-usual-sha-group.md)：双惰q+1射线真κq的whole usual bad消失已证；直接sing=F_q finite全a且两线±1，四维tester三辅助素配对保原精度。真首矩非零仍欠。 正文c557797ac33ebef36daf5038a4012bc9a41f9b65；执行端不可用期间依根8/17以Contents小文本发表。
