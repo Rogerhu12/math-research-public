@@ -1,0 +1,68 @@
+{
+  "number": 4328,
+  "message": "ISP 全strict两个块差的普通两次长除与全部规范位置恢复",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4328全strict两差普通恢复全部查询/Gram/位置/χ，未称差参数有限；单N九父FIRST到185核后canonical失败，全675列/模/目标尾冻结。整q0实member接原；一般311 p0真33接口续，ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机23:06无环境，23:20临时runtime重置后按Git pins恢复/无重播。API23:12限额已23:22恢复。私23:23:24真pull/read5488cd39…两规/队列准确，下限12-02 00:23:24 stable负责。单N真7.374s canonical失败全尾冻结；整q0已实成功。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4324严格sum2",
+      "**4328严格sum2全图由两块差恢复全部规范位置、Gram与χ；差参数相容仍开。** [两次普通长除](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md)以P=3QΔ/2+F+χk³的真十次头给六商/十余；四点评价与九次鸽巢付k³系数共同单位，恢复χ不反单头。原self给Gram，全原j真逆后第二次五次长除保H全部11行/五尾并恢复共同平移、四W/Γ/位置。保四RNC、自项/均值、leading、实际支持与独立尺度。忠实平坦δ²=cd/ab的两五次顺序长除保共根重费，不用CRT。原(a1,k2,k3)共同单位、a1零三参数96/24及厚层保4324全文，D(p)四参数24/72及原28+scale仍同点；未称两差有限或整图为空。"
+    ],
+    [
+      "**4327原unit311",
+      "**4327原unit311单N九父FIRST已实际失败，全原模与目标后尾冻结；整Xi仍开。** [完整小回执](notes/2026-12-01-unit311-single-N-qX-nine-module-FIRST-canonical-order-failure-8542.json)：run46769265692/job143078168177/helper50d09bc8…，7.373958218s/数学0但外1/RSS224448/stdout791；四phase至185checks，九raw度7/10/27/27/19/23/17/17/14，S30、R38/纯25/ambient75/purePower2/slope1；FAILED canonical v order，完整675原列/rho+b/幂边/终端未到，不能补除法、重排、加时或重跑。已登记源17148c07…不改。双N已普通闭使单n上X真逆；整q0八父已实member待原1刊。后续换先前独立全Xi八真实父/两首尾图，原P16/N11/五mean/Gram/onceδ/scale同点全保，p0/m0另行。"
+    ]
+  ],
+  "indexEntry": "- **4328. 已证明：全strict两个块差的普通两次长除与全部规范位置恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md)。",
+  "logLines": [
+    "4328正文09127eb4…/10454B/113/SHA919f43c8…根全文静核，0执行。真实P=3QΔ/2+F+χk³，十次Q头仅原权付；六商/十余全保，四点评价+九次鸽巢给k³系数共同单位，χ不反未知单头。",
+    "self与两差给G，已付全j使第二五次除法保十一H/五尾。四W/Γ/位置、RNC/mean/leading/尺度完整普通返；两五次顺序除法含共根，无CRT。仅唯一恢复，未称位置参数有限。",
+    "同时登记单N唯一失败：run46769265692/job143078168177/helper50d09bc8…；真pull23:23:45.420572→.646186读aa89be42…两规未变。数学7.373958218s/exit0但外拒/RSS224448/stdout791，四phase35/125/148/185后FAILED canonical v order；九raw度7,10,27,27,19,23,17,17,14、S30、R38/纯25/ambient75/purePower2/slope1。未完成675列/模/幂目标，全尾冻结不补跑。小回执dc3c5b07…/5573B/SHAb4d25f87…。",
+    "私23:10原150秒pull超时不报成功；恢复run46769257625/job143078140517于23:23:24.642468实际pull/read5488cd39…，两规/唯一QUEUE准确，下一00:23:24，stable独占。回执20c4a91f…/2085B/SHAa74794b8…。容量只删既有4637fb05…JSON行首空白，全部值及非缩进字符不变，不执行数学。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md",
+      "blob": "09127eb49b6d699f6a581fca6320ef7e5f7e5381",
+      "sha256": "919f43c8ce120e45e5d2fdef619a2bd5475f3c4e64e395adb3f1154dd7cd3e29"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-single-N-qX-nine-module-FIRST-canonical-order-failure-8542.json",
+      "blob": "dc3c5b07ccfac6a0501c743918c0242516bd4515",
+      "sha256": "b4d25f8736dc4a730571cdecfc07de300cda261897ebb9af702101320364fcc1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-pull-2323-recovery-receipt-8542.json",
+      "blob": "20c4a91f5c701c7527c92f38a2fc288ec09bde65",
+      "sha256": "a74794b8ec95e4a0671c8ca5aab60c3f3e8bac0d56c9b1a23bfbbc63a1948d5f"
+    }
+  ],
+  "publication_sequence": [
+    4328,
+    4329,
+    4330,
+    4331,
+    4332
+  ],
+  "compactJsonIndent": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-Q1minusU-CRT-complete-degree-checkpoint-8542.json",
+      "blob": "4637fb056d48f8532d8f9b6efb080fde9fbb2203",
+      "identity": {
+        "certificateType": "strict_integer_height_and_distinct_prime_zero_coefficients",
+        "integerInputSHA256": "9947f70fdbf02c61f8deb427337f1e6038e6d531eb6291d81c4ac787ceea8ff9",
+        "degreeTarget": 2265
+      }
+    }
+  ],
+  "compactJsonReceipt": "topics/invariant-subspace-problem/notes/2026-12-01-metadata-indent-capacity-4328-8542.json",
+  "capacityReport": true
+}

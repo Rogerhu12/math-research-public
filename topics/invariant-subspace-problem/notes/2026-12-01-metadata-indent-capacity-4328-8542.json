@@ -1,0 +1,26 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "utc": "2026-12-01T23:28:09.809559+00:00",
+  "sourceCommit": "505f131c4b9f1eeb648ebf7bf9afe9710761aa5d",
+  "method": "remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character",
+  "mathematicsExecuted": false,
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-27-unit211-Q1minusU-CRT-complete-degree-checkpoint-8542.json",
+      "beforeBlob": "4637fb056d48f8532d8f9b6efb080fde9fbb2203",
+      "beforeBytes": 94918,
+      "beforeSHA256": "5388902a829681895e18f9b2989516c3c52c4214b666985baf8055fa27b2aec6",
+      "afterBytes": 74782,
+      "afterSHA256": "3d79fbb51e2fcd2a1e8d8d5067f6d365f90f92c370d4f214a91df59e50013651",
+      "bytesSaved": 20136,
+      "jsonValuesUnchanged": true,
+      "allNonIndentationCharactersUnchanged": true,
+      "metadataIdentity": {
+        "certificateType": "strict_integer_height_and_distinct_prime_zero_coefficients",
+        "integerInputSHA256": "9947f70fdbf02c61f8deb427337f1e6038e6d531eb6291d81c4ac787ceea8ff9",
+        "degreeTarget": 2265
+      },
+      "catalogueFormat": null
+    }
+  ]
+}

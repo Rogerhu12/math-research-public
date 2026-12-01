@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4328. 已证明：全strict两个块差的普通两次长除与全部规范位置恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md)。
+
 - **4326. 已证明：整个严格四点p=0原图普通排除，p全图单位。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-whole-p-zero-ordinary-unit-and-global-p-inverse.md)使用唯一新四父S8自由终端、13实际支持与两primitive原回返，包含所有非约化厚层；全strict归入真实p单位24/72模型，余28与尺度仍开。
 
 - **4325. 已证明：整Xi图的双真实N自项零普通排除及各单自项面的X单位。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-double-N-self-zero-ordinary-exclusion-and-single-self-X-units.md)依唯一新八父gcd1全原返回；整图只有两n共同单位，每个单n零面和X零面的准确个别逆分别给出，全部厚度/原尺度保。
