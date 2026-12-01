@@ -1,5 +1,9 @@
 # 结论索引
 
+- [R441：拟合e72的上下完整肩各两次严格降至1.949ppb](results/R441-fitted-e72-two-complete-shoulder-improvements.md)（已证明的有边输入）：同一真实e72参考，两肩各36→72→144，末全U<1.949e−9均低于72真L>1.57642e−7。完整六图接回仍有Gram.04603/K2.766及曲壁翻支，不能把肩的精度冒闭面完成。
+
+- [R440：原R395的双侧非轴外带全域度量、曲率和材料幅](results/R440-certified-twofold-equatorial-band-and-material-motion.md)（已证明的有边输入）：同实际bee1场，整带全相U≤6.022341e−7、|κ|<2.641、D≤3.783079842913、δmat≥.1896725580779，全部各自有向覆盖。原口闭合、全局reach及δE仍欠；不把V8的ccad系数当成本实体。
+
 - [R439：保原中央带的第三次闭域严降与自身紧直径](results/R439-nested-eighth-position-and-tight-diameter.md)（已证明，未1ppm）：真实74径/12谐2850XYZ八步至08c，完整U .02268837544663<6fd真L .02412799557948；自己的D≤3.679765601225181、全r.36798管0未决，reach/D>.10000093480、δmat/D>.05176960、δE>0及三真STL均付。实际K2.716868的薄峰已补证，83项322cbc2a包已交。
 
 - [R438：保原中央带的又两次完整闭域严降](results/R438-two-further-closed-refinements-with-the-retained-annulus.md)（已证明，未1ppm）：7688→9bb→6fd全U依次.04368452/.03737139/.02730710，每个新U低于亲父真L；6fd自己全.369管、D≤3.684351960731、reach/D>.10015329、δmat/D>.05170515、δE>0和三真STL全付，350e37ff完整包已交。
