@@ -27,8 +27,6 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H65真椭圆7](results/R935-actual-seven-step-elliptic-material-and-the-corrected-cubic.md) 46595882378/15460944699，原10104543002ns/新48605393174ns。温和椭圆g c673ba98…中体严格reach/D>.1，真两网二阶~1e−9/三阶~1e−14尚非连续有向零。固定g实7后η.198849、严格材.153940、wholeD2.304083，κ/球未过。新输入接此全态，高阶兼容与抬幅继续；旧−159.86错误系数不得引用。
 
-[H67真面积排除](results/R935-actual-initial-area-exclusion-at-the-cubic-compatible-twofold-width.md) 46592137124/15460225553/1704861ns：64有理胞严格反向，任意初h≥(1−2e−6)g均排除含唯一三次宽精确圆中体的该分支。其他中形/首速及一般C²仍开。
-
 [H67纬线实返](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md) 46592240352：m3真1形2纬，η.172755/严格材.230374/κτ1.08385/球−.316845，261545299265ns，G纯场1.55e−15。m2旧实角误套新clock门中断；五件595c2096直接读原账，原h全XYZ保持，仅非线性修正用独立γh；不重算m3。
 
 [H68三实12](results/R935-actual-three-nonlinear-unit-latitude-continuations-on-their-own-material-spheres.md) 46596502805：m2/m3/new3各12，η.332097/.422736/.165874；严格材比.240720/.201743/.133168，κτ1.0371/1.0591/1.0097、球均失守。new3 g4f0ad941…/d−.42，整G恒等；两圆中体矩有向非零，new3未证像差。三全q/官档/各费见note；m2/new3两真态分别继续自由纬姿。
@@ -53,7 +51,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 ## R938强初g与整转g：分别接真实末态
 
-[反向真实partial](notes/2026-12-01-r938-the-last-saved-iteration-on-the-coherent-reversed-sphere.md) 46581911952/15457663113为24轮300试0接受，q128e9f2…/compact3ba538…；722204048318ns、末未存费UNKNOWN。原D<.818/材比>.3/δE>0，κτ初约1.62仍不合格，1ulp异标球浮爆不授碰撞。固定g11件d2086d83承原partial继续。
+[coherent固定g真实0](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md) 46594933194/15462866064，6访24试0保，1328804094663ns，q7f39be47…；旧整D/两幅仍绑原端。真1ulp近弦恢复正常；同一实点两端任何共同g的op误差>1e−4，三分量1e−6亦矛盾；非零时窗真两序弦给绝对reach<.048。η.636631/κτ2.260716/球2.233476。仅排这份固定几何，双端新形支继续。
 
 双端实选新材八件611df0c6独立承同父：compact真收缩3/128及自由XYZ局部二型场，wide全域tensor cubic并自由，四个真实时间场共同修所有Gram/曲率/两序球。真两端改形每trial付全D/两幅预算，D≤.82方用τ.082；先8次/330秒选wide整实体诱导g，随后整个wide冻结、compact仍可动。八有理方向/交错权四帧应力同步约束两端与中时，浮下包不冒充有向证；新费独立。
 

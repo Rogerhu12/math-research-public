@@ -264,3 +264,5 @@
 - [三个实际单位纬线后态及各自材料](./results/R935-actual-three-nonlinear-unit-latitude-continuations-on-their-own-material-spheres.md)：三支各12更新、同各自g/原父/费用及完整厚度幅度实测；无合格闭族。
 
 - [四标严格像差：第二支真实帽旋与双平钟应用](results/R940B-an-infinitesimal-marked-tetrahedron-for-strict-image-noncongruence.md)：保留既有证明，补完整实际首速度和有向核，条件含原源归一及嵌入。
+
+- [实际coherent轨迹对任何共同g的严格误差下界和绝对reach上界](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md)：两个真正端点与正宽时窗的两序真弦，全部绑定实态。
