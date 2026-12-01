@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原周期理想的实际单支排根与秩一负像的完整临界消项**：[R1762](results/R1762-original-period-ideal-one-deck-root-exclusion-and-rank-one-negative-test.md)由真实饱和格整对偶给r_M=rank I及d₋=dim(x₀R+pI)/pI。原Abel与完整period的共同核是显式Gauss图，两块投影皆单射；故Ann I=0且x₀∈pI的实际分支没有非零公共根。d₋=1时若有根，真实像恰y(y−y₀)κ[y]≤n−2，指定一条真正whole首层恒零线及另n−2条导数核测试。按真P3节点锁根比值，在指定线选合法整参考使τ=0，保完整G★和实际ZΩ。P2/P3把原临界CM留数写成全部已有首层行的显式组合，故该指定线的ZΩ(1)与整合y^k项确消；余下低位指定值的非零仍开，不据临界零判根存亡。
+
 - **原Gaussian有理原函数、全Cartier矩及第二CM常数**：[R1761](results/R1761-original-Gaussian-rational-Cartier-Kronecker-moments-and-second-CM-constant.md)在原Gaussian曲线上构造唯一极在O的有理原函数P=−D^(p−2)x/β，并以截断Ξ给真Z=P+Ξ^p/β，与canonical log至p²一致。真实Cartier/Appell逐极和逐常数归纳付q≤6的整Kronecker矩；Ξ的首非整槽及全部外Frob严格控制。原χ−4 CM常数遂为−(δ⁵g−70aδ³g/3+607a²δg/3)^p/(15120β⁵)，g=G_(p−9)。1756的K₈单位线本位零使p|B_(p−5)时真分子0；若D₂=S₄0，g被b⁷除。反向θ⁹迫实际重数仅7/9/11，三支均未排。与1760同属原CM常数的新必要约束，不以一般Wronskian或单个导数单位跳过余根。
 
 - **原第一Gaussian CM常数与低母真5/7重数**：[R1760](results/R1760-original-Gaussian-CM-constant-and-exact-low-Eisenstein-multiplicity.md)读取原χ=ω⁻²在有理Gaussian CM点的真常数。新窗口pk+k明确只补普通B_k、E仍≤k−1，原Q₅给G_((p+1)(p−3))=−(δ³G_(p−5)−13δG_(p−5)/3)/(60β³)，扩域保Frob。1751原单位本位零遂使p|B_(p−3)时该分子为零。若粗盘D₁亦零，整个低母b⁵可除；同一反向θ⁵、有限GM参数U准确给[U²]H⁻⁵G=16/(21β⁸)单位，故重数只能5或7。常数来源不是再表达同一余根；但两重数、原非中心候选和中心深盘均仍保留。

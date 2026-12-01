@@ -4,21 +4,23 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规则已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：2aecf931c380b4df14f1284ccc3ee560bf367516**（2026-12-01 16:01:11 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：e144ea924d2a2e204da20b61df3cd4af7d5c8533**（2026-12-01 16:15:46 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
-根规12：完整证明直接登记，不设冻结/独审/机械测试前置；具体数学问题照查。课题要求未公认来源须库内完整证明。根17（5b317e2a，04:58已读）规定环境/限流/拒绝不停止，退避同时继续纸推，并按根8用固定父头API小文本；根16新代理须显式gpt-6.2-astra/ultra。
+根规12：完整证明直接登记，不设冻结/独审/机械测试前置；具体数学问题照查。课题要求未公认来源须库内完整证明。
 
 最近真实pull为公开Actions **15:56:17至ee879686a1cb1fb5b901d55d8c137773f69bc849**；主15:52:29至d6d6df3978a5f05a3065361f2c9b8d1272f667fb。两run46684208943/46684208900实际输出已分别读，两README相对ec6207d8空差异，[回执](notes/2026-12-01-actions-rule-pull-receipt-1552-and-1556.md)。距前次主间隔32分46秒；最新库存13185 blobs/112067248B/无超限MD。下次实际≤16:56:17，约16:20提前请求。
 
-原生00:42满盘后repo无损转/dev/shm/serre-24b8836b87e3/math-research-public并保原路径symlink；00:43:54真pull成功。R1635 push signal9后环境失效，15:41 pwd仍无环境。恢复须核本地763a73cf及R1591 stash edb85c55c150c1e4084acc9c4270fc692bb55ea5，不重推已登记稿。root独占main；非快进立即取最新头、读规则差异、重基小文本再推，不force。PAT只CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
+原生00:42满盘后repo无损转/dev/shm/serre-24b8836b87e3/math-research-public并保原路径symlink；00:43:54真pull成功。R1635 push signal9后环境失效，16:12 pwd仍无环境。恢复须核本地763a73cf及R1591 stash edb85c55c150c1e4084acc9c4270fc692bb55ea5，不重推已登记稿。root独占main；非快进立即取最新头、读规则差异、重基小文本再推，不force。PAT只CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
 [本轮完整H前态](handoff-archive-2026-12-01-before-finite-negative-Hecke.md)逐字保所有旧摘要及归档链；[open](open.md)、[结论索引](results.md)和各结果为当前入口。压缩不撤任何条件、零支或量词。
 
 ## O1/O4：原两whole与指定下一位
 
+[R1762](results/R1762-original-period-ideal-one-deck-root-exclusion-and-rank-one-negative-test.md)真I=(x₀,yP)整对偶给两投影秩。Ann I=0且x₀∈pI时所有whole无非零公共根；负秩一若有根，指定真首层恒零线。该线合法整参考τ0；P2/P3强制真ZΩ(1)及完整critical抵消，仍须全低位Ny非零，另n−2个D核测试不删。完整前态见[归档](handoff-archive-2026-12-01-before-period-ideal-root-exclusion.md)。
+
 [R1758](results/R1758-original-all-supersingular-Hermite-rows-and-unique-positive-CM-numerator.md)真7链按互素核逐项交换运输原特征零T_p=0。p+1下降行消未知p²低升，两真行给每内SS的H=H′=0；加1757的B1读数只余(1−B)P²，一次a₁=1杀最后标量，整个原C_K modp²正则部分已定。实际jet≤3p+2；full-six、微分、p−2异常和整行先除p全部付清。
 
-[R1759](results/R1759-original-finite-good-Hecke-negative-numerator-and-whole-bordered-determinant.md)在v_pη≥2、固定权四Weston有限例外之外，原有界负C经Ha^(2p−1)降至实际级36权3p+1；好素ℓ≤24p+12、每行j≤18p+6，加原a_p=0和同一a_ℓ₀=1，已唯一决定整C_ray modp²。证明在真实剩余Hecke像用同级2/3去倍与θ/Sturm，再以固定h的非对角H¹维一及1699奇窗单射；模p²只用真实解存在和两次剩余核，不假整好代数饱和。真独立m−1行A与归一L₀给单位Δ，原完整Ny恰为指定增广det/(−pΔ)，三CM/物理尺度/G★/whole合计及共同δ全保。负端不再需要逐素Artin值作为外输入；该指定末行非零仍开，t1非齐次和浅第三端未删。
+[R1759](results/R1759-original-finite-good-Hecke-negative-numerator-and-whole-bordered-determinant.md)在v_pη≥2及固定权四Weston有限例外外，以真级36权3p+1的ℓ≤24p+12、j≤18p+6及a_p=0/a_ℓ₀=1唯一恢复C_ray modp²，不假整Hecke饱和；原Ny为全G★/whole增广det/(−pΔ)。指定末行非零、t1非齐次及浅第三端仍开。
 
 1757原k外行只恢复P3，不作为额外障碍；新增B1首p及参考𝒫(0)恰p³已付。其特征零p³知识不外推仅modp²的whole。1753真第二Gauss层Q=p(p+1)及唯一回头保全部Dwork末带；1755以原反向环带/全域Cartier/Norm消辅助周期：τ₂/[μ]=Ξ(W(1−p(e_tr+R/(P₀²P))/3)) modp²。原两J的完整转置已付，非恒R/P不自动排指定Ny。
 
@@ -54,4 +56,4 @@
 
 p199新三阶槽DONE：[回执](notes/2026-12-01-j1728-p199-third-derivative-finite-probe.md)，run46677697647/job142750040461，15:26:52实际完成。D₁0、D₂74、δ³G135、S₄122、β197、真T_*140为平方，σ独立读数相同。不测试Bernoulli双零、不构造有理点；否定D₁0⇒S₄0这一无条件猜想。本新问题不重跑。
 
-root已登记1753–1761；O1继续把指定Ny末行与实际源比较，避免仅重写深度判据；global/O2消费1760/1761原CM常数，继续两个低母的指定零槽和真实余根，及原四CM三边排除。15:52/15:56两实际pull已分别消费，下次≤16:56:17。15:29/15:32 GitHub403后退避续纸推；15:49恢复并已补推1759。完整结论每条单推，O0–O6全OPEN。
+root已登记1753–1762；O1继续判秩一分支的真低位Ny，不能以临界消项代排根；global/O2消费1760/1761原CM常数，继续两个低母的指定零槽和真实余根，及原四CM三边排除。15:52/15:56两实际pull已分别消费，下次≤16:56:17。15:29/15:32 GitHub403后退避续纸推；15:49恢复并已补推1759。完整结论每条单推，O0–O6全OPEN。
