@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4250. 已证明：strictsum2共同RNC一次头零层的a1开图整个F普通可逆。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-open-four-low-H-and-whole-F-unit.md)：四原低H给完整三矩/Vand恢复G_i=FR+原费用，真实P节点返F³P(R)+8χ，直接给F逆并闭所有F零厚层。H4联合头ΘN、H5和T=−ρ完整两行/kρ²因子保，原28/self/mean/尺度全部回返。取代尚未发布的F0有限弱输入；未称整图空，0新数学执行。
+
 - **4249. 已证明：整个𝒟=κδ²零层的真实四框、五conic位置源与全P反演。** [完整恢复稿](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-four-frame-five-conic-position-and-full-P-normal-inversion.md)：旧m/p/ell付款给非退化四框，完整BN/高jet/triple mean与实际尺度保；五conic、9×5全部126子式及全头β恢复给Hpos²⊂I+(𝒟)。一个正确支持点证必要多项式非零，未称有限/空。DP(T0)e*=1使P16用有限十五步反演，保十条高P、N11/五mean/全部定义。1078行新恢复文本，纯手无新执行。
 
 - **4248. 已证明：strictsum2准确p0共同RNC一次头零层的ρ分离及真实a1=0有限恢复。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-p-zero-common-RNC-head-rho-separation-and-first-translation-zero-finite-recovery.md)：原rest Hankel与方向四Hankel给ρ−ν普通逆；a1=0时ρ一次及首一rest三次恢复全部五位置≤2916，权/幅度整v二次、实际P6一次χ、整η三次给τ之Artin物理纤维≤17496。规定a1^N另有位置≤13122N^4，全原28源/尺度/nil保；未证空性或其余a1层有限。纯手，无新执行。

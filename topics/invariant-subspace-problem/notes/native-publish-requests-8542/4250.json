@@ -1,0 +1,33 @@
+{
+  "number": 4250,
+  "message": "ISP prove actual F ordinary unit on first-translation-open common-RNC-head strict-sum-two layer",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4250 strictsum2准确p0共同RNC一次头0的a1开图，由四低H/真i节点付F及ΘN；所有F零厚层闭，余kρ/全28开。4248 a1=0位置≤2916、τ纤维≤17496，厚a1界保。4249整𝒟0四框/五conic/Hpos²及P16反演保、高源开；4247一般311整p0五Gram/Phi/两A头保、全25开。其余图/算子桥未付；成功/冻尾不播。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 14:00本机再中断，转公开runner原生Git；本次actual pull/read见上。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库最近真pull13:35/read9e43e21d5a34888236659d8eedf01f3b4295a6af，根/QUEUE准确/clean；[记录](notes/2026-12-01-native-recovery-pulls-1335-8542.json)。4249新恢复稿已刊；本次仅发布文本，0数学执行。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4248严格总和二",
+      "**4250严格总和二准确p0共同RNC一次头零层的a1开图已普通支付F；剩余同点相容仍开。** [完整708行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-open-four-low-H-and-whole-F-unit.md)：原四低H普通换成H0/J/Li/Ji，完整trace给di=2F、τ(dU)=2F、(DU)i=0及全部self/定义费用。三rest U和为2，H0再给第三矩；在旧Vand/权支持上恢复整i行G_i=F R+原误差。真实i节点完整P乘Γi³及全部三次差返回F³P(R)+8χ=原源，F#=−F²P(R)/(8χ)；因此本a1开图的所有F零厚层已闭，不再研究此前未刊F0有限弱输入。H4另付ΘN=Lb−ell F/3，H5保a1(Jb+ΘN)=2φΘN；不付Jb/Lb/φ或kρ单头。T=−ρ处两条完整P/H给kρ²(Fkρ−Cρ)原源，保平方因子、两原行、全部28/FbarZ/四mean/固定K与尺度。4248的准确a1=0五位置≤2916、τ-Artin纤维≤17496和规定a1^N位置≤13122N^4仍保；它们不使整个p0有限或空。4246有限(w,ν,i)核、4245全图首一Z/χ一次/28余式及Z倍56列、4244纯位置必要曲线与48/144均保。继续F已付后的真实kρ开/闭及余高P/H/mean相容；所有成功及冻结输入不播。"
+    ]
+  ],
+  "indexEntry": "- **4250. 已证明：strictsum2共同RNC一次头零层的a1开图整个F普通可逆。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-open-four-low-H-and-whole-F-unit.md)：四原低H给完整三矩/Vand恢复G_i=FR+原费用，真实P节点返F³P(R)+8χ，直接给F逆并闭所有F零厚层。H4联合头ΘN、H5和T=−ρ完整两行/kρ²因子保，原28/self/mean/尺度全部回返。取代尚未发布的F0有限弱输入；未称整图空，0新数学执行。",
+  "logLines": [
+    "4250登记完整708行：四低H及全部self费用给整i行FR，真实节点P/Γ³/完整三次差给F普通逆；本a1开图全部F零厚层闭。ΘN/H5/两原PρHρ及kρ²保，余全28/mean/K相容继续。",
+    "14:00本机执行环境再次不可用，已刊4246–4249与全文checkpoint保；本结论由公开runner真实partial clone/pull/原生git push，0数学执行，不重跑已成功或冻结来源。",
+    "仅自身helper分支的发布workflow收为纯文本、移除数学步骤；驱动补首次push前pull/规则检查、90秒网络超时与已刊提交不amend。NFF立即pull--rebase循环，每次read号写H。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-first-translation-open-four-low-H-and-whole-F-unit.md",
+      "blob": "59f86acebe84cce2c23730f8e1c899ef07c97419",
+      "sha256": "ed9ff2c20bcf62e385062ca2b7931b35e954a1b7faca0cb2b807e94d834c270b"
+    }
+  ]
+}

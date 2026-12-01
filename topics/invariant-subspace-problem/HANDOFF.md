@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 44c925d00aa9e54fc3660e50cf632f371892868c（2026-12-01T13:56:08.627777+00:00，本机原生Git真实pull，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4249.json)。
+- **最近实际 pull / 已读规则提交：** 576036642f96c77d94f8ab805959ea662aff8329（2026-12-01T14:26:22.815393+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4250.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 4242唯一61.94487917800001s/0，原17/正清/hash全返；[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。13:31中断/本地重置，13:35两库原生partial clone/pull恢复、规则不变，私库9e43e21d5a34888236659d8eedf01f3b4295a6af/QUEUE准确/clean；[真实记录](notes/2026-12-01-native-recovery-pulls-1335-8542.json)。丢失831稿已重建为4249新1078行/hash，非旧字节复原。
+- **执行环境：** 14:00本机再中断，转公开runner原生Git；本次actual pull/read见上。4242唯一成功不播，[回执](notes/2026-12-01-unit311-wholeH40-fields14-FIRST-success-8542.json)。私库最近真pull13:35/read9e43e21d5a34888236659d8eedf01f3b4295a6af，根/QUEUE准确/clean；[记录](notes/2026-12-01-native-recovery-pulls-1335-8542.json)。4249新恢复稿已刊；本次仅发布文本，0数学执行。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4249整𝒟0：真实四框/五conic/全9×5与Hpos²、无新头P16反演已付；高PN/mean/位置开。4247一般311整p0付五Gram/Phi/两A位置头，全25开。4248 strictsum2准确p0共同RNC一次头0付ρ−ν；a1=0位置≤2916、τ纤维≤17496；a1^N另≤13122N^4。余图相容/算子桥开；4243整(𝒟,ell)闭，V等不迁；成功/冻尾不播。
+- 外均值5：4250 strictsum2准确p0共同RNC一次头0的a1开图，由四低H/真i节点付F及ΘN；所有F零厚层闭，余kρ/全28开。4248 a1=0位置≤2916、τ纤维≤17496，厚a1界保。4249整𝒟0四框/五conic/Hpos²及P16反演保、高源开；4247一般311整p0五Gram/Phi/两A头保、全25开。其余图/算子桥未付；成功/冻尾不播。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
