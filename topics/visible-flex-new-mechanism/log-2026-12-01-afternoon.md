@@ -85,3 +85,10 @@ cfg8dd375cf1c02e372eb997a90a0e502c359a64c43仅identity后缀/入口SHA/官方失
 移动孤立double pole写dZ=2A dz/w³+(dA+Bdz)/w²+dB/w+…；Gram−6/−5得A²=A·B=0，用微分恒等消交叉，−4恰(dA−Bdz)²=0，落CA。旧t(1+t²)²C2的范方要在四根皆双零、degree4不可能，故旧三次场归零；真γ场=.5γt(1−t)[E/(v−i)²+barE/(v+i)²]用原生全六迹、每极同固定null线，最高三层可非零，低层/交叉未解。
 
 两不同实钟q_a/q_c若共极，同号迫t0/1，异号迫t和t(1−t)纯虚从而t0，皆矛盾。两真标签四个不同非零a/c给16互异复极弦，旧单钟任有限XYZ多项式及共同平移仅≤8，故表示确扩张；示例小扰嵌入但不授等距。完整P/H²以Hdegree8/Pdegree22，Ai30/Cij38，Gram60/minor120、全方向κ240×4、两序球272；rank/非同像另查，finite label/rounding量词保留。新10件实际源码已绑官真0，另逐源核后发作业。
+
+
+## 2026-12-01 — H88二十个新反奇偶有向能量界实际全返
+
+<!-- reviewed-publication-key: r935-the-twenty-actual-opposite-parity-projective-inverse-bounds -->
+
+根已读完整bb7ac14b249b654f7c8812be5234438975e2a0e9，并独立读原job142715261563全部20条PROJECTIVE_ODD_BOUND、OPPOSITE_PARITY_COMPLETE及官上传。实际main ef0f6af4cd2510a2db75f9bef8e43fb7636984ac/run46668030803；k2…7及10…17、23逆界4，8/18/19逆界12，9/21逆界48，成功两有向能量射击共零数分别0/1/2，所有中途失败保原档。新独占5030025018ns，15500695018/39537B/SHAa728780fc631139a0e9986a112598b01ee48ec7e28cd7df5a1754e3ffc5f9cda。原even20与已付ground不重算；物理job142715261793尚待真实返回，本结论不迁成任何曲面指标。

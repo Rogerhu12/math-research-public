@@ -113,6 +113,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938真双材分母扩域](results/R938-two-independent-material-time-denominators-and-three-movable-polynomial-tails-on-the-helical-sphere.md)：λj Lj s^j(4/(1+s²)²−1)保两端且λ全1消旧三高商。第二独立材钟下七XYZ Bernstein层与原生γ场均≤7/8 proper；已付移动二极−6/−5/−4的非零null首种，原三次独立分子被证仍必消。16复极真材弦说明超旧单钟+共同平移类，但全g/下极/全厚仍须实际求；统一标点全时60/120/240/272。
 
+- [H88反奇偶真20界](results/R935-returned-opposite-parity-energy-bounds-on-the-projective-meridian.md)：46668030803/job142715261563，官15500695018，独占5030025018ns。20/20成功，逆能量界4/12/48与共同零数逐组见原表；原even父/费独立保留。此仅给真projective ground的共轭odd算子，曲面双腿尚未返回，不当全g/厚/两幅证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
