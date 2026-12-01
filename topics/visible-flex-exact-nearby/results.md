@@ -564,3 +564,5 @@
 - [Complete reverse low observation of the changed coordinates and direct free endpoint](results/R326-complete-reverse-low-read-of-the-changed-coordinates-and-free-endpoint.md)：全真GΓ坐标+自由端点Hi→Lo<.902398127；真B^-1混合行、两mean秩及J_fΘ原位。R325同低头消元费<.447317811，这些已定高输入项距恒等<.915603409；另负体与正图及边界仍开。
 
 - [Receive the full natural CG return on the selected changed ordinary tail](results/R327-all-natural-positive-CG-on-the-changed-ordinary-tail.md)：真GΓ/T97、t_A与selected Λ上，原频≥7650时全部自然CG联合<.125583，≥7750时<.073336。双特征均值、Robin、差高及全部无穷尾保留。
+
+- [同一物理端态的完整缺陷与跨两根片的真比较输运](results/R313-single-end-state-defect-and-transported-comparison-on-the-negative-root-pieces.md)：证明同一N.3物理Cauchy的有符号双端Duhamel恒等，沿真2548两特征给续接全幅差与物质导数。完整原71自然窗含两次J、均值及整外端，给19741113.552469宽上界。
