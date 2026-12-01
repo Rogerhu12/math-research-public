@@ -24,12 +24,12 @@ const excludesZero=a=>a[0]>0n||a[1]<0n;
 const signedDivide=(a,b,negative)=>{const v=I.div(a,b);return negative?I.neg(v):v;};
 const decimal=a=>a.map(v=>Number(v)/Number(I.S));
 
-function certify(field,phaseCells=8){
+function certify(field,phaseCells=8,providedCorrection=null){
   if(field.rotation_rate!==1||field.phase_end!==Math.PI/3)
     throw Error('R447 requires the literal original time endpoint and rotation rate one');
   if(!Number.isInteger(phaseCells)||phaseCells<1||phaseCells>256)
     throw Error('invalid complete time partition');
-  const arc=A.canonicalArc(A.gauss32(),I.real(field.root_outer)),correction=C.make(field);
+  const arc=A.canonicalArc(A.gauss32(),I.real(field.root_outer)),correction=providedCorrection===null?C.make(field):providedCorrection;
   const end=I.real(field.phase_end),marks=[],ends=[[],[]];
   const at=k=>I.mul(end,I.rat(k,phaseCells));
   for(const [j,k,n] of [[1,0,1],[1,1,2],[1,2,3],[4,0,4]]){
