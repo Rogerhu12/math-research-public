@@ -11,10 +11,13 @@ const mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]);
 const div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]);
 const cmp=(a,b)=>a[0]*b[1]<b[0]*a[1]?-1:a[0]*b[1]>b[0]*a[1]?1:0;
 const exactControl=i=>Q((i*71+19)%127-63,1n<<24n);
-const c=Array.from({length:756},(_,i)=>Number(exactControl(i)[0])/Number(exactControl(i)[1]));
-const field={spans:12,modes:3,time_degree:2,rotation_rate:1,phase_end:Math.PI/3,coefficients:c};
+const c=Array.from({length:1512},(_,i)=>Number(exactControl(i)[0])/Number(exactControl(i)[1]));
+const field={spans:12,modes:3,time_degree:5,rotation_rate:1,phase_end:Math.PI/3,coefficients:c};
 const f=A.make(field),n=12,m=3;
-function exactAt(q){
+function exactAt(q,time=Q(0)){
+  const choose=(n,k)=>{let v=1n;for(let j=1;j<=k;j++)v=v*BigInt(n-j+1)/BigInt(j);return v;};
+  const power=(a,n)=>{let v=Q(1);for(let k=0;k<n;k++)v=mul(v,a);return v;};
+  const temporal=Array.from({length:6},(_,l)=>{let v=Q(0);for(let k=0;k<=l;k++)v=add(v,mul(Q((l-k)%2?-1:1),mul(Q(choose(l,k)*choose(l+k,k)),power(time,k))));return v;});
   while(cmp(q,Q(0))<0)q=add(q,Q(1));
   while(cmp(q,Q(1))>=0)q=sub(q,Q(1));
   const cache=new Map(),t=j=>Q(j-5,n);
@@ -31,7 +34,7 @@ function exactAt(q){
   }
   const dq=Array.from({length:3},()=>Array.from({length:3},()=>[Q(0),Q(0),Q(0)]));
   for(let order=0;order<3;order++)for(let aorder=0;aorder<3;aorder++)
-    for(let l=0;l<3;l++)for(let j=0;j<n+5;j++)for(let a=0;a<7;a++)for(let xyz=0;xyz<3;xyz++){
+    for(let l=0;l<6;l++)for(let j=0;j<n+5;j++)for(let a=0;a<7;a++)for(let xyz=0;xyz<3;xyz++){
       let angular=0;
       if(a===0)angular=aorder===0?1:0;
       else if(a<=m)angular=aorder===0?1:aorder===1?0:-a*a;
@@ -39,7 +42,7 @@ function exactAt(q){
       if(!angular)continue;
       const i=(((l*n+j%n)*7+a)*3+xyz);
       dq[order][aorder][xyz]=add(dq[order][aorder][xyz],
-          mul(exactControl(i),mul(Q((l%2?-1:1)*angular),basis(j,5,order))));
+          mul(exactControl(i),mul(mul(temporal[l],Q(angular)),basis(j,5,order))));
     }
   const sc=(v,x)=>v.map(a=>mul(a,x)),va=(v,w)=>v.map((a,i)=>add(a,w[i]));
   return[dq[0][0],sc(dq[1][0],Q(1,3)),dq[0][1],
@@ -66,8 +69,23 @@ for(let k=0;k<=30;k++){
    comparisons++;
  }
 }
+
+const unrotated=A.make({...field,rotation_rate:0});
+let higherTimeChecks=0;
+for(const [numer,denom] of [[1,4],[1,2],[1,1]]){
+  const tau=Q(numer,denom),h=I.real(field.phase_end/denom);
+  for(const q of [Q(0),Q(1,7),Q(5,12),Q(1)]){
+    const v=unrotated.six([exactInterval(q),I.rat(1,3),I.rat(-1,11)],I.rat(0),h);
+    const e=exactAt(q,tau);
+    for(let j=0;j<6;j++)for(let xyz=0;xyz<3;xyz++){
+      if(!contains(v.world[j][xyz],e[j][xyz]))throw Error('independent Rodrigues time comparison failed');
+      comparisons++;higherTimeChecks++;
+    }
+  }
+}
 return {independent_exact_rational_Cox_de_Boor_comparisons:comparisons,
  all_six_spatial_jets:true,point_queries:points.length,
+ time_degree:5,independent_exact_Rodrigues_time_comparisons:higherTimeChecks,
  point_queries_crossing_rational_knots:cellCrossings,
  maximum_point_interval_width:maxPointWidth,
  nonzero_box_radial_cells:box.cells,
