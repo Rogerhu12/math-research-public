@@ -8,7 +8,7 @@
 
 工作卷/workspace/scratch/3f95e8cefdcd；公root-recovered-1107/public，私private-1636。publish_queue.py逐条推，pending/receipts必须先读，不能重复am。20:29恢复后正常Git已推R459、R460及1962；最后确认至dce413a3，pending为187b_complete_Gram_and_own_radius（已应用、非FF重试后ENOSPC）。20:49重启未读到完成；20:52宿主再unavailable。call34的桥启动/队列修改均未确认执行。
 
-只把逐SHA核相等的公开远端promisor pack缓存740359585B移至/home/agent/3f95-remote-object-cache，并用objects/info/alternates引用；本地loose提交、所有工作文件/patch均未删除，清单remote-object-cache-2049.json。**宿主重置若缓存丢失，先修复失效alternate并恢复相应远端对象/独立部分clone；不要损失本地提交、pending或数值场。** 两个临时/home/agent/3f95-git-2035 clone已在前次重置丢失，未成为主工作副本。
+只把逐SHA核相等的公开远端promisor pack缓存740359585B移至/home/agent/3f95-remote-object-cache，并用objects/info/alternates引用；本地loose提交、所有工作文件/patch均未删除，清单remote-object-cache-2049.json。**宿主重置若缓存丢失，先修复失效alternate并恢复相应远端对象/独立部分clone；不要损失本地提交、pending或数值场。**
 
 根§8/§17：宿主失效时仅API小文本，恢复即普通Git；非FF立即rebase再推至成功。题<200MB、H<10000B、单md<100KB，数组/整证/网禁入Git/Release/Actions artifacts/cache。保Astra-render-5240f468-20261130及所有未持久场。个人交付包另存，Git只脚本/参数/哈希。
 
@@ -25,12 +25,12 @@
 **原双端周期ef48已真正接受并交包**，d192cab6与[实际稿](notes/2026-12-01-3f95-actual-period-adjoint-and-ef48-physical-step.md)：两随机全方向FD≤2.982e−14/3.088e−15；J3.81390737e−12→9.54401329e−13，2373射线、四网/第五全过（第五199.687146ppm）。P微升另报。
 
 **新六正时间Newton已实际算完，但裸全步失败**，见[终录27945644](notes/2026-12-01-3f95-multiphase-period-actual-terminal.md)。root-period-adjoint/multiphase-ef48-q3*保存所有势/三basis伴随原子断点、D/r/方向/日志。每期Q3有10367势未知，18×3168真D，全方向FD≤2.573e−11。裸cc15b6f9使周期4.91961979e−12→7.10917152e−17，但五峰902.421/917.642/918.866/923.528/920.968ppm，故不接受；其他原物理门及2373射线min .0005868268全过。
-归一H/√detH真秩12，3a4f56c5目标6.78783363e−17、方向范数仍.000126999；其五网未验收。不能把大步全归因离散det方向。实际执行源SHA a37e5193…已逐hash核同并API9bb6e3af保存；五网观察源67c43564。旧详细普通patch981931ad仍队列，恢复注意其中源已与main相同，额外详稿尚未推。
-下一以完整五网法矩阵N解d=−N⁻¹Dᵀ(DN⁻¹Dᵀ)⁺r，截断时只称保留子空间；继续实际硬门/超限点约束。**完整N方向尚未执行。** 原稿3495f8c7矩阵Sylvester证明与480方向/16重根已过，不重测。
+归一H/√detH真秩12，3a4f56c5目标6.78783363e−17、方向范数仍.000126999；其五网未验收。不能把大步全归因离散det方向。实际源a37e5193…在9bb6e3af逐hash保存，观察67c43564；普通981931ad详稿仍队列，其源已与main相同，恢复按差异合并。
+下一以完整五网法矩阵N解d=−N⁻¹Dᵀ(DN⁻¹Dᵀ)⁺r，截断时只称保留子空间；继续实际硬门/超限点约束。**完整N方向尚未执行。** 3495f8c7矩阵证明/夹具已过，不重测。
 
 ## 2. r262：同23408真加密、整域与几何
 
-固定g2340801b43ca697fed059cdf1247e59e1eb596681376b4a208643ea56f1756b1，基f5112691，零初相独立时间层保持初相六jet。ce1c之后：
+固定g2340801b43ca697fed059cdf1247e59e1eb596681376b4a208643ea56f1756b1，基f5112691，零初相时间层保持初相六jet。ce1c之后：
 1630f392(43200)→f4e4ecf7(101376)→5f1b3c1f(196800)→a953fb73(196800全Krylov)→3f692384(338688)→01ac59db(536256)。
 第五181.994558→161.929586→158.274628→138.652484→123.412102→115.495819ppm；末四81.839285/91.641213/108.624279/116.668044ppm、K2.58317220、材.195978402、2910射线过。第六09fe9ecf已main；798720候选未读接受终行，若/home丢失由workspace01ac真父重造。
 
