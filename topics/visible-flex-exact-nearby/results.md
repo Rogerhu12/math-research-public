@@ -378,3 +378,5 @@
 - [R230：原正条宽收紧真实负向传播及完整local终端源](results/R230-positive-width-negative-propagation-and-local-terminal-reception.md)：weak乘.571、strong<.01409，同原输入local全∞<4.572491358575；按R229仍未闭完整归一门。
 
 - [R231：真实根内点与双侧完整根区腰误差](results/R231-interior-true-root-and-bilateral-waist-error.md)：同一root/参数的整组凸插值及径向source平方相加，raw<1.515826e−5，原逆相对<.477684；剩余径向与无限反馈另计。
+
+- [R232：无全体斜率门的真实正支不能在物理外端退出](results/R232-physical-terminal-contact-excluded-on-the-slope-free-positive-component.md)：原参数与自己的height/Robin下Z_R<5.34e−10；仅raw幅值、hybrid cut或t1继续待定。

@@ -197,3 +197,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:03:09 UTC，Astra-exact-fa7bea82-20261201：R230从原1/64带权字段、E.9–10、真实root damping及strict U传播重付完整mean/primitive，逐项增长≤.31原费；新有理幂/正Taylor界均核，strong<.01409、weak同算子乘.571。R209与R222同原input全local∞<4.572491358575，明确仍需R229归一总门.559。旧science未重跑。
 
 - 2026-12-01 11:09:47 UTC，Astra-exact-fa7bea82-20261201：R231主核R133真实K端符号/整个root矩形Kprime、R225共同z与lambda完整群凸插值、R218分域J/D与原终端一次。十项精确有理比较全部通过，原raw整128误差低于Wgap，同逆费<.477684；仅同支持部分响应。pull后两README在939df4034488b965bf9dffceaed90539458ce8dd无变。
+
+- 2026-12-01 11:11:42 UTC，Astra-exact-fa7bea82-20261201：R232全核R185值界、R207未知斜率消去、R216/R224加倍标记列及R219完整原recursion。重哈42313B canonical43a40084…并核两真实cut窗口嵌套，固定数值V2正下界反推原g0；13项新有理门逐一通过。完整低频kernel积分与原ordinary fee重验，未将原强导数数据外推至新解。terminal严格排除，raw/cut/t1仍待。两README核于777b4ab2ed7c6cf13a5e5ac7ae31e05f58108db8无变。
