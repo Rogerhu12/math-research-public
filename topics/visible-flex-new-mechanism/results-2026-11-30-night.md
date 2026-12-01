@@ -498,3 +498,5 @@
 - R938 [平移物理框后的逐材正时间钟](results/R938-translating-the-frame-before-a-material-dependent-time-change-of-the-helical-surface.md)：真实空间修正、共同V的点wise双cone条件及纯刚轨单类的显式幅界。
 
 - R940B [全部有限阶相容jet的4k轴截面与两真实移动极留数](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：完整余closure未省，实际空间的Gram/曲率/两序球统一清分母。
+
+- R935 [常数border的非零共振积分及混合D](results/R935-the-constant-border-gives-a-nonzero-meridian-moment-at-an-exact-angular-resonance.md)：二次能量有向界、显式M/r下界和D=−ellJ。

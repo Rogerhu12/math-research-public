@@ -226,3 +226,14 @@ Dq²wv非零时相锁v=rx exp(3iα)，真四投影等价P=P′=0；五次多项�
 finite_angle_ultra唯一完整核4件及所需旧frame/moment恢复，最终只核c16→fc0ddf修正：训练网原gain·delta(step)换成与其它网/存档相同已舍入trial组重新计算六迹和GL4/8矩，去掉不一致cache；cfg b139e75f/WF8b71d808同步。根核最后cfg/WF准确绑定官15528937532/507764B/086ac9a1、真9/34/9/2149956251292ns、qa1115c9，原19组126标量完整还原。
 
 记K=|Tu×Tv|²、S=(Tu×Tv)·H、T=tr(adjG S)、d=detS、k=α²K²；K>0时k±d≥0及(k+d)²−α²KT²≥0恰等价两主曲率帽，零a同式且度≤16。双谱trace/det与双序法球同一实际单步多项式；浮根/可行区只作候选，真双网全物理时段重读并逐改末重证材料/整像，两者未过不得留。新binary系数全空间扰动导上<1才给该步真实双Lipschitz，不能据此跳过完整族reach和机器精度g。
+
+
+## 2026-12-01 — 同一常数border给真共振积分非零及混合系数
+
+<!-- reviewed-publication-key: r935-the-constant-border-forces-a-nonzero-resonant-meridian-moment -->
+
+根独立全文核dfc824d。L=−J对S^k dz/2对称，Au=γ1、ψ(y)=⟨Lu,y⟩给ψA=γk(k+1)⟨1,·⟩、ψB=k(k+1)(γ⟨1,·⟩+mφ)。取y=B^-1u并用严格正的ψu，重得|m|≥(⟨u²⟩+⟨Su′²⟩/[k(k+1)])/(M||u||r)−m0|γ|。γ=0时常数border满射已排m=0，允许真模有内零，未假设正ground。
+
+Markov n²及Cr=r(r+1)/(r−1)^3给归一u(0)=1的小区u≥1/2，重得d(1−d²)^k/(4M²)；非零γ的δ版及直积分更锐界条件正确。H106共物理cofactor规范下，v方向导数是⟨DZC,M13⟩，原H105互易在真γ=0给D=−ellJ，J=(k²−1)(k+1)m/k，未混不同k的独立工作归一。固定端类沿静态v参数的Hellmann–Feynman给λ′⟨Su,u⟩k=γ′k(k+1)m，需实际导数符号才判m号。此为新严格论证，无新科学运行/费用；不会凭其把旧正13谱输入当双零。
+
+发前唯一新末段4b17f381保持原dfc824全文逐字，根只核增量：对同一新RHS y=B^-1u，m y(0)=E−γ⟨1,y⟩k。真γ=0右边严格正，故m与y0同号；整盒右边有严格正下且y0区间避0时除法有向包m。沿用原已证逆，不重算谱，未暗授实际y0号。
