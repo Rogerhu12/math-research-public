@@ -141,9 +141,7 @@ B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-mat
 
 H40实际双环比较在已测的两极窗口/三细化层均未给反转；固定f2ee保持未解，不把有限无反例当存在性。记录见[双环真实返回](results/R935-no-reversal-in-the-two-tested-material-annuli-of-the-rounded-profile.md)。
 
-同强初g的新等面积几何源已真实93步：相同真实两标幅足，独λmin.027219/κτ2.28222/球1.56394失败，全A/reach已严证达标每相整像D>.46；有限样本.396不等全径上界。后继必须恢复各向长度和面积，并容许别处直径扩大，不能把原母的逐标K/面积授修后场。见[93真返](notes/2026-11-30-r938-ninety-three-physical-changes-of-the-compressed-strong-reference-sphere.md)。
-
-[9π/8恒长整母](results/R938-a-supersemicircular-generator-with-two-mobile-caps-and-a-full-normal-tube.md)新证端帽法锥与整个生成弧reach，给同原强初g的全厚/两幅/总面积几何输入；裸母负K不同，不能冒同g。真93后的全XYZ/全3×3段与八极路继续恢复主伸长，首相保持同一binary位置，有限原函数另测。
+同强初g压缩真93独λmin.027219/κτ2.28222，有限样本D.396非全径上界；面积/法管证达标每相整像D>.46。新[9π/8恒长母](results/R938-a-supersemicircular-generator-with-two-mobile-caps-and-a-full-normal-tube.md)保原g初值但裸母负K不同。实际run46543759933新113/官档15437704167：独η.914631/λmin.320424/κτ1.413482，A.732586而负K7.353409仍坏，材max.334321过幅有限见证。五源map6a0f965保真113全q，四自由真球角/两tip/八极路/六面负K联合；活动两真弦max筛选，原轴可动，全g/reach/独立δE待完成。旧93源见原note，不重做。
 
 [三标共形坐标下有号曲率输运](results/R938-conformal-transport-of-the-common-labelled-signed-curvature-measure.md)已给等面积/同逐标K dA下的osc u上界与真实两tip下门；保持原标签曲率不等于对齐共形测度。真实全XYZ改变后须另测，不将母像障碍扩成所有g解。
 
