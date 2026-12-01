@@ -25,7 +25,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 旧f2ee/八丘/鞍面/H56–H58的完整q、费用和限定障碍沿[原基线](open-baselines-and-retained-obstructions-before-the-threefold-input-20261201.md)及[后续原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)保留，不重跑、不混g。旧解析/有限仿射或三阶Taylor障碍不授一般C²时间族。
 
-[H59真根](computations/r935-the-true-twofold-ground-isolation-and-whole-quartic-reach-actual-20261201.md)严格隔离b*且b*−b#>0，整个参数初D2/reach≥.201、m4可逆。H61指定首速三次cos负及真实4/11全保原账，H63承其真末。
+H59精确b*根与全初reach.201/D2、H61指定首速负三次以及真实4/11，原区间/全q/费用沿基线与后续原账保留；不可把Taylor排除泛化所有C²族。
 
 原H62 g e122d484…中体D2/reach≥.30、真5及费用保原账；不授任何新材、非圆首端或全族。
 
@@ -48,7 +48,6 @@ H67空间六件2638730d保持原z高，整圈改水平原函数使G精确，有�
 
 B1 Gaussian46587462699已保存档15457776941/48664B，末print误把flush传json致failure，原summary/费待纯reader，不重算。新三件5a1b1c81接真实已存状态：全物理高度帽反旋/率与二型区间/全XYZ和真实体积惯量；旧付费summary短job独立并行。全g/双球/材宏继续。
 
-[B0实际首支](notes/2026-12-01-r940b-multitime-cartesian-corrections-on-the-first-returned-energy-path.md) run46575635667真0，完整q/原费保note；η.050575/κτ.982676，有限材仅.008880×sampleD。原四标像差首导仍以嵌入为前提，不能冒全族达标。
 
 [B0真大摆](notes/2026-12-01-r940b-large-material-rotations-and-whole-space-motions-on-the-first-trajectory.md) 46586296460/档15459006910/1710905442748ns，真0空间0材料；原父η.050573/材比.008410。已存大种[25,0,1]幅.309942×sampleD但η33.499/κτ11.266/球1.05；另纯重标η32924.87。后续承真实大种与稳定父分列，不授宏族资格。
 
