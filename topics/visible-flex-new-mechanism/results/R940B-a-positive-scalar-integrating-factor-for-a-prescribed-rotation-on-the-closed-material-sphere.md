@@ -134,3 +134,19 @@ $$
   \ \le\ c_0\ \le\ \inf_M e^{-u}\sqrt{1+\eta}.
 $$
 This interval applies after exact normal closure. At $\eta=0$ it requires a constant log-scale; ordering of all normal balls still has to be checked on the actual position. For a positive residual, projection gives $\|dY-A_c\|_2^2\le\lambda_{\min}(S)/\gamma_1$ at the best constant phase by the same coexact estimate. Recovered polynomial or spline positions must use their own first and second derivatives. In particular a finite two-function Poisson solve leaves a tangential closure residual and a finite normal matrix alone then misses part of the actual curl. If a continuous time family is sought, choose the phase continuously or fit one smooth common position through the computed target forms. Selecting unrelated eigenvector signs at successive times does not produce a continuous family.
+
+## 6. Smooth material windows for finite normal rotations
+
+For each physical time the finite spherical construction of [R935, Sections 5 and 6](R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md) lifts a zonal Hamiltonian on the normal sphere and also permits different rotations on the two sides of an inactive material band. An arbitrary smooth material window can overlap the active region. Its effect on the closed-sphere reconstruction is then computable from a scalar one-form.
+
+Take a consistently oriented spatial frame with normal $N$, fix a world unit vector $a$, and put $q=a\cdot N$. For a smooth scalar profile $F$ on $[-1,1]$ and smooth real material function $w$, first rotate the tangent pair about $N$ by $\beta=w(F-qF')$ and then rotate the entire frame about $a$ by $\theta=wF'$. The new normal is $N'=Q_a(\theta)N$. The connection changes by
+$$
+           d\beta+q\,d\theta=F(q)\,dw .
+$$
+Indeed after the tangent-plane rotation its connection increases by $d\beta$. During the space-axis rotation the projected angular derivative is $(a\cdot N)d\theta$. This computation is regular at the poles $q=\pm1$. Differentiating the connection identity in distributions, or directly differentiating $Q_a(\theta)N$, gives
+$$
+      (N')^*\Omega-N^*\Omega=-F'(q)\,dq\wedge dw .
+$$
+In the sphere coordinates of Section 5 the updated connection source is therefore $\zeta'=\zeta-F(q)dw$. There is no need to smooth a numerically differentiated curvature measure. For composed finite rotations the one-forms add in their actual order with each $q_i=a_i\cdot N_{i-1}$ evaluated at the preceding normal. The shift in log-scale is determined by the coexact part of the sum. In particular each window satisfying $dq\wedge dw=0$ on the active region preserves signed area, and the connection change is then exact on the sphere. Starting from the reference normal, its normalized log-scale stays zero. The branch-supported examples with different constants on material components separated by an inactive band are included in the cited R935 result. A general material window incurs the displayed signed change; its values at two distinct material preimages of the same normal need not coincide.
+
+For a finite two-potential fit in Section 5 the full curl at the best constant phase has a particularly simple decomposition even if the two tangential equations have a nonzero residual. Put $V=*_g dA_0$, $V^\top=V-(V\cdot N)N$. Differentiating $A_1=N\times A_0$ gives the tangent part of $*_g dA_1$ equal to $N\times V^\top$, since both $dN$ and $A_0$ are tangent to $N^\perp$. The squared norm of the tangential curl of $A_c$ is thus $|V^\top|^2$ for every constant $c$. The least full integrated squared curl of the fixed trial functions is exactly $\int|V^\top|^2+\lambda_{\min}(S)$ with the same measure in both terms. A positive quadrature gives the same algebraic relation for its actual samples. Neither this quadrature minimum nor the finite normal rotations prove a global metric or reach bound on a reconstructed position.

@@ -230,3 +230,12 @@ A†只保证所选covariance改变量的最小M权系数范数，未把它说�
 正尺度正文6bc9a006e17243f3082c1d28e849c993d3f5e7cc五节由root全文逐式读，fixed_metric_cont独立逐式读；未见实质缺口。ω=R dX、ν=f·N、α1=−f·b/α2=f·a给弱式Q；C²,γ正基态经紧性/最大值原理和比值方程唯一。球面零能量全局可积，所得度量是λ²g，最优全常缩放误差tanh osc logλ，不能将零curl当成原g等距。Hodge恢复的L2与平均Gram界明确只针对λ²g，任意拟合位置再读自身五导。恰可积时II=λC、λ≥τkR包含两κ而不包远程接触。
 
 新增全相位在局部正架的连接差ζ=γ−γN上作全球Hodge，ζ=dψ−*du；以*θ1=θ2的符号，两切curl逐项消，Δu=Kg−JN保signed面积。法余h0/h1的矩最小根决定余常相；A1=−*A0给trS≥2γ1∫e²u>0，故整闭球同Gauss共形解唯一至有号整体缩放/平移，包含H=0和降秩处而无除法。全倍率与两κ共用一个sup/inf区间；有限Poisson留下的切curl必须一并计，不能只用有限法矩冒全域。引用Crane–Pinkall–Schröder及Hoffman–Osserman原源背景，推导自足；尚未生成新的合格实体。
+
+
+## 2026-12-01 — 一般材料窗的真连接变化与有限两势完整curl
+
+<!-- reviewed-publication-key: r940b-exact-material-window-connection-and-full-curl-of-finite-phase-fits -->
+
+正文6be95653c92c0b3ce2866b1203a0a3eea0e0882d严格以已读6bc9…五节逐字为前缀，仅追加§6。R935 H24§§5–6已有真实无活动开带两支分别转同一Gauss值的构造，已明确引用，不登记成新特例。新增任意平滑w时先绕N转β=w(F−qF′)、再绕固定单位轴a转θ=wF′，dβ+q dθ=Fdw，无极点除法；dγN=−N*Ω给面积差的负号。各顺序旋转用自身q=a·N前态，故可整合到§5两势。
+
+有限势时dN与A0都切于N⊥，故dN×A0只法向，tan(*dA1)=N×tan(*dA0)。任何常相的切余点态范数相同，完整最优积分严格为切余能+2×2法矩最小根；正数值权也有同一代数式但仍只样本。不是拿有限法矩或像不变再标冒新连续等距/厚度族。
