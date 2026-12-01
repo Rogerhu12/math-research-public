@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原本位间隙、全部Tate深度与最大未歧分点商**：[R1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)在实际本位H=H₀K_ν、指数ι=1/3的明确条件下，给原全塔最大处处未歧且全部p位全裂商W_b=(Z/p^b)²，b=min(n,ν−n,min_Tate{v_p(−v_qj)−n})。e≤2由1737经典证明无条件付H，允许全部非整j；其它本位类型暂保结构假设，未借新预印本分类。指数三时完整标量逐个固定三p位；全部Tate上位的实际nilpotent轨张满W。整j两真pn Miller单位的每个本位核恰p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；n1是整个V单位块的单射/零两端。非整j保真实虚单位与未必主的除子，b0时商确为零，不宣类群矛盾。
+
 - **原全部节点首位与校准两whole的Cauchy读数**：[R1739](results/R1739-original-all-node-smoothing-and-calibrated-Cauchy-trace-for-the-two-whole-readers.md)给原Γ全部q²交点的真实首位：普通/尖为零，SS为μ/(D_s h_s)^(p+1)，完整V₄整帧和平滑厚度保真。全RR节点评价核仅kW，唯一相容式ΣC(z)/d_z=0；未减参考的总和3μ/(κ_E²δ_L)非零只是固定偏置。以真实conductor-p的完整P₀锁源Q全行，反图差是唯一Cauchy和w=Σ(n_i−n_i°)k_i，且ord_Qw≥p−1。源s_z∈p使实际准备之差至modp³可读，(8)将真节点权传到1699两whole首p；保G★、三CM、高尾、同一δ_H及D零支。尚未排指定N_y属于公共D线。
 
 - **原有理点指定Fourier两端、无共振逆与五层回消**：[R1738](results/R1738-original-rational-torsion-Fourier-slot-and-two-endpoint-linear-reader.md)将1736两实际有理点和锁到μ_(p+1)的第k槽：原χ(U)θ=u^(−k)，e=−q[u^k]P；完整第四Bell保一个上尾和2k、4k两折回端。S=(1+s)J²与T=S²通过次数低于共振的唯一线性逆精确相接，所有常数和整二项式保留。接回旧R1455同一Shabat母和R1313真实五层时，d₀1的I_-⁴准确贡献4δ²K₄/q，与左端K₄完全抵消；d₀≥2两者皆零。剩e0支的实际一臂h₁=(R/η)Σ_(j=k)^(a−1)[u^j]P为明确单位，未排K₄零，不把同一障碍绕回自身当新排除；继续原Γ的modp²/whole。
