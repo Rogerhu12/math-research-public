@@ -89,3 +89,5 @@
 - [R1259](R1259-longitudinal-registration-on-the-thick-moving-torus-preserves-the-eight-witnesses-and-shortens-every-section-center.md) — exact longitude and area, preserved eight material witnesses and strict physical section shortening; actual shear requires spatial compensation.
 
 - [R1260](R1260-physical-motion-of-closed-longitudes-cancels-mixed-circulation-fixes-swept-area-and-decreases-shear.md) — true yaw and vertical motion of full longitudes pays both spatial periods, mixed circulation and swept area, with strict shear-energy decrease; local metric residual remains.
+
+- [R1261](R1261-a-spatial-closed-section-gives-four-exact-common-metric-bands-and-a-uniform-short-center-reserve.md) — four actual nonplanar exact-g0 bands, complete transverse periods, all second jets and a joint signed normal tube; longitudinal gaps remain.

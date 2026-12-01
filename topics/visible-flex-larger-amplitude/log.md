@@ -455,3 +455,11 @@ Run162-administration 真实NFF后立即pull --rebase：2026-12-01T09:47:24.8448
 R1260 实际普通CLI pull：2026-12-01T09:55:35.758507+00:00 @ 0e3c00d853ec0a8e41539911462a629b0271d2ce，立即核双README未变，随后独立commit/push；未声称完成。
 
 R1260 真实NFF后立即pull --rebase：2026-12-01T09:55:53.797761+00:00 @ ccc99dd29fced2d34b80132bd456980c0a613f7d；双README即核未变，保上游后继续推。
+
+## R1261 — four actual common-metric bands with spatial sections
+
+完整24134B纯证明登记，原g0不变，explicit r_eta、两未知一阶CK、整架/位置与所有二jet真实实现；全phase共同正宽、四带联合法管与宏八材料点已证。gap未闭，未冒全torus或δE。原B极小只令可保证宽小，不影响已付短中心储备。独立普通CLI提交立即推，接真正全bank问题。
+
+R1261 实际普通CLI pull：2026-12-01T10:00:54.374862+00:00 @ 835fb8ed44f7f80394df0246f9f07123d2066e9b，立即核双README未变，随后独立commit/push；未声称完成。
+
+R1261 真实NFF后立即pull --rebase：2026-12-01T10:01:22.353440+00:00 @ 18fe02c631e9891e0d5a63bfc35c620c5ae44f87；双README即核未变，保上游后继续推。

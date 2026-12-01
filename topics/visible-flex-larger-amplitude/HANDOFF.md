@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至ccc99dd29fced2d34b80132bd456980c0a613f7d；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
+root于2026-12-01T10:01:22.353440+00:00在恢复后的本地partial shallow sparse clone真实git pull --rebase至18fe02c631e9891e0d5a63bfc35c620c5ae44f87；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。已读作者5188aa23第17条及a6af41f5定义；每小时真pull、每次即核并只读规则差异，NFF立即rebase重推。仅行政文本/Git在本地执行，科学只公共Actions；全标准前持续。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -16,7 +16,7 @@ root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow spar
 
 ## 当前研究
 
-- **Run156/155/154及R1217–41完整历史。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/6b2f3208acb406ad65a10b0864b279e39dfa0c90/topics/visible-flex-larger-amplitude/HANDOFF.md)（9662B；Git31fa4f93ced12b9c06dbf2f21c9356acc91c7745）逐字保原完成/失败/未知范围、prepared身份、全部已证/未付责任和pub177–81消费净数。所有原源参/字/网格/父/证明/recipe仍保护；不重做已登记结论。
+- **R1217–49及154–156完整历史。** [此前完整H](https://github.com/Rogerhu12/math-research-public/blob/6b2f3208acb406ad65a10b0864b279e39dfa0c90/topics/visible-flex-larger-amplitude/HANDOFF.md)（9662B；Git31fa4f93ced12b9c06dbf2f21c9356acc91c7745）保全部原失败/未知/prepared、源参/父与已付/未付责任；均不重做。
 
 
 
@@ -30,7 +30,7 @@ root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow spar
 
 
 
-- **R1242–49。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/6b2f3208acb406ad65a10b0864b279e39dfa0c90/topics/visible-flex-larger-amplitude/HANDOFF.md)（9662B；Git31fa4f93ced12b9c06dbf2f21c9356acc91c7745）逐字保真非圆负K带、宏spindle比较、正帽全bank和simple零跨越；原证明/源参原位。另一整bank、共同g补面与全闭tube仍须真实求出。
+- **R1242–49。** 正帽全bank与simple零跨越原证明在位；另一整bank、共同g补面和宏全闭tube仍欠，完整责任见上列原H。
 
 
 
@@ -54,7 +54,7 @@ root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow spar
 
 
 
-- **R1250–57及157–162前态。** [更新前完整H](https://github.com/Rogerhu12/math-research-public/blob/04b4960c0bb682a32c9aa1754c376822ad912c8a/topics/visible-flex-larger-amplitude/HANDOFF.md)（9632B；Git9d248a598a9fc870610b4d551b17b9a4cef26a87）逐字保全部已证/未付、首启和原结果；原证明/源参/父原位。只折导航，未付责任继续。
+- **R1250–57。** 全输入、已证与未付责任逐字保在下列R1258–59的完整前H；原证明、源参及真父继续原位。
 
 
 
@@ -72,7 +72,7 @@ root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow spar
 
 - **R1253/Run160。** 实际unit0完整raw15469707144后派发unit1/run46613975836，PID3393于09:12:21继续原完整证书；算法未完成，无证书成立结论。原S=A ab0349d…/O e60877c…及256盒单元不改，见[全当前note](notes/run160-continuous-certificate-46608349857.json)。
 
-- **R1254。** 固定256真旋转段/255接段及全signed-normal产品已证；非圆两口、宏材料clock和共同帽返回仍未付。完整证明和前H保全部输入。
+- **R1254–57。** 有限旋转带、双高度/临界输入全证明在位；未付宏共同g闭返回。下列完整前H保全部实际边界和scope。
 
 <!--run157-original-report-read--> Run157实际原audit 46591744290已整取合格小原报告，逐字路径/身份见[原件receipt](notes/run157-original-reports-46591744290/original-retrieval-receipt.json)；未重算、未凭job绿灯判达标。
 
@@ -84,7 +84,7 @@ root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow spar
 
 - **根15退件。** 194真实CLI退125/132/135十终态报告，扣完整recipe/actual receipt后净325877B、导航另扣。旧收益不重计，全部源参/独立输入/历史恢复保留，见[责任](notes/2026-12-01-run135-completed-reproducible-output-retirement.md)。
 
-- **R1256。** 双高度全方块混合曲率同g嵌入、全世界2jet与零period已证；真四边未闭，帽/全tube/宏幅继续。
+
 
 - 158全原读取46607095960/46607291783已成功；两报告与完整内部console逐字进公共job log，git仅身份receipt。首次403如实保留，后用工作流授权API凭据恢复；原audit错误已定位，继续原剩余预算。
 
@@ -92,7 +92,7 @@ root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow spar
 
 <!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 684e16063d6d7003f9288eada9a28631097a0f03
 
-- **R1257。** 真临界双翼全2jet与独立非共轴CK输入已证；两固定g未互焊，第二临界和全闭几何继续。
+
 
 - **Run162。** S1793f238…、Aba4cb0c…、Oe60877c…；真实bootstrap46620522862经CLI派发root46620596408，PID3330于09:51:47开原完整audit续算，初3×33+65/点对0。原父15465355615、g/字/预算保持，无结果冒称。见[真实worker](notes/run162-original-audit-layout-46620596408.json)。
 
@@ -103,3 +103,5 @@ root于2026-12-01T09:55:53.797761+00:00在恢复后的本地partial shallow spar
 <!--run162-original-audit-layout-->162 [original full audit with explicit layout repair](notes/run162-original-audit-layout-46620596408.json) actual dual-README pull 45f8f82df1f4b2d1aead7702668a204835dcec61
 
 - **R1260。** 真整纵环独立yaw/竖移、两个实空间period和非线性clock给逐点纵Gram、各v混合循环零与扫面积精确，正权剪切能实减；D<1.927/reach≥.21/δmat>.49/δE>0。局部剪切与横长未消，继续真q依赖改形。[证明](results/R1260-physical-motion-of-closed-longitudes-cancels-mixed-circulation-fixes-swept-area-and-decreases-shear.md)。
+
+- **R1261。** 四个实际非平闭截圈给共同正宽的精确g0 bands、全v world/架period及全二jet；联合法管±.21、八标签>.49，中心reserve≥1.5e−5sin²t。四纵gap仍未闭，继续真bank匹配。[证明](results/R1261-a-spatial-closed-section-gives-four-exact-common-metric-bands-and-a-uniform-short-center-reserve.md)。

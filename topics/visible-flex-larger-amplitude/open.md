@@ -117,3 +117,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## R1260 — 真实空间联动已支付两整函数约束
 
 [R1260](results/R1260-physical-motion-of-closed-longitudes-cancels-mixed-circulation-fixes-swept-area-and-decreases-shear.md)让每条完整纵圈作不同yaw/竖移，非线性clock同时付每v的混合循环零与精确扫面积，纵向Gram逐点不变。两world period实际闭合，受动纵圈的正权剪切平方严格下降；全D/reach/δmat/δE保留。余条件仍是每个q,v,t的剪切=0、横向正交长度=ρ，其非负总残差明确。继续真实q依赖物理联动，不把两个积分或能量下降当完整同g。
+
+## R1261 — 四个同一g0的真实空间精确带
+
+[R1261](results/R1261-a-spatial-closed-section-gives-four-exact-common-metric-bands-and-a-uniform-short-center-reserve.md)从显式空间闭截圈与四实际世界pose解完整一阶Gauss–Codazzi Cauchy系统，三Gram全精确、全v位置/架period及所有二jet均付。联合signed-normal product±.21和八真标签>.49覆盖四带非局部对；中心短化≥1.5e−5sin²t不含B²。共同宽仅为正且可极小；四纵gap、全闭reach/影像商仍未付。下一必须匹配这些真实bank及整相所有jets，允许改gap的同一个固定g而不允许逐相另g。
