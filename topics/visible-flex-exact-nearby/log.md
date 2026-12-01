@@ -253,3 +253,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:28:31 UTC，Astra-exact-fa7bea82-20261201：R254整内窗[1/3,3/8]全点值<4.961e−7：真实角特征上的Cauchy核、50闭输出格/1015原全格，primitive完整圈含mean，实际Gram完成平方整体计一次，无未知角slope。源3d401f3cb0d4ab0c482e241e21ea82769812c1d68f62a8d275afd765a2a56474及完整stdout入proof。H旧完整内容归档于15748d2bdf6fc9a85d8460daf3ad7f6322998d37保持<10KB。13原native分片经git读取逐whole/chunkSHA重获25507783B gzip(1f3e5fa630f39a667a96102f103ac8977d00e580f698a83904f361c5a05c6f3c)，纯字节恢复，无旧科学重算。
 
 - 2026-12-01 13:29:33 UTC，Astra-exact-fa7bea82-20261201：R257精确弱二次余项公式保留−βΠ(L)ℓ与整个periodic primitive；以真实R244 pointwise域重新接收R202原四行signed polynomial及全部known/charged/raw/endpoint/curve费用，分别≤原非负预算2倍，r=.9前四物理偶cut合A0<1.164822e−9。原canonical f5c7cfec2f73ad30d0ae1710496a4e686c72c80a2f0fd42dd656cca6ed25fee5；并未断言任意平均DF的slope-free L²逆。
+
+- 2026-12-01 13:34:30 UTC，Astra-exact-fa7bea82-20261201：R259在真实变型根用signed D=Π(u²−Kv²)恒等式和真实Gram一次全局收费，570原公共格得无权全频odd<8.62e−8、双分量<8.65e−8，至.242 odd<2.07e−7；完整mean/同trial在内，不宣称pointwise。13:31 executor再重连，R257原本地提交保留，pull/rebase后已成功推53bcc0974ddecc57101926dbb700e1bc411066d9；原anchors从完整已核gzip纯解码恢复，不重旧scientific目标。
