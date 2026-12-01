@@ -74,6 +74,8 @@ B1完整双帽后三件5a1b1c81：原Gaussian46587462699/job142436732204在save�
 
 [Whole labelled-circle bounds for near-isometric helical shoulders with true reach](results/R938-material-secants-and-circular-frames-on-a-helical-shoulder-with-small-first-form-error.md)：真实螺旋g只用C0三Gram误差和完整reach：材料柱平下比较连同任意两cap捷径给全内距下，由原刊Lemma3弦弧上界反推全材料secant下。|s|≤.05整个圈的高Fourier权预算与反点下给连续polar圈架，reach≥.094和相对op≤1/25000时全标号圈偏差<.058，无误差导数前提。指定chart三分量1e−6可转op界；有限P24经真实Hermite速度及同积分转移到analytic g另全域控d0,d1，原native80GL位置/报告导仍分列。
 
+[A quantitative whole-eigenspace test separating material displacement from image congruence](results/R938-a-quantitative-spectral-test-separating-material-displacement-from-congruence-of-whole-images.md)：同g两完整厚嵌入若Hausdorff近，经最近投影给真双Lipschitz材料对应；各完整Laplace重特征空间的弱能量残差和外谱隙控制O(m)块，球平均L²→sup保所有材料关系。对所有未排块姿的材料对cover求同一刚体上包B，则实际端材下>ε+B能证δE>ε。谱隙本身不够，须真g的谱/梯度/球面积全证及全部对称候选，当前各分支没有这些数值背书。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
