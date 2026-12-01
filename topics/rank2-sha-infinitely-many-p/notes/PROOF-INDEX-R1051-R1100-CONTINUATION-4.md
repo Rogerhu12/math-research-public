@@ -353,3 +353,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一完整split圈原Heegner源多读一位，逐branch除实际p横截行后的全读数由真CT强迫非零；carry降次至I^(p−4)，Rb+I^(p−4)Rz含res X2或res Z，尚不判哪一个。 [完整证明](../results/R1084-nonzero-divided-complete-split-fiber-reading-of-the-original-heegner-point.md)。
 
 已证明：真θ可选old-strict有限z第三横槽字面零，Rz=k[[x,y]]/(H,I^(p−1))长2p−3；最高I^(p−2)Rz恰res〈X1,X2〉，不含res Z，I³以后全真point。 [完整证明](../results/R1084-a-strict-symplectic-companion-with-exactly-two-horizontal-slots-and-its-entire-long-heegner-label-orbit.md)。
+
+已证明：同N六维正strict群的所有proper cyclic traces恰X(c0+τχc1)，τχ遍历k2 norm-one；全共同核为真mixed正两线，其每一真有限代表可取全部coefficient projections字面零。 [完整证明](../results/R1084-the-simultaneous-traces-of-all-positive-strict-classes-to-the-proper-neutral-fields.md)。
