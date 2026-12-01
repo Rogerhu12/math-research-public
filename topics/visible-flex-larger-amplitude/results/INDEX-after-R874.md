@@ -129,3 +129,5 @@
 - **R1278** [The actual positive helix cylinder reaches both true folds](R1278-a-nonlinear-positive-helix-cylinder-reaching-both-true-folds.md) — 真正全正域含两fold，p4/k20加权Tricomi域、双Volterra高阶项、Fredholm和自由bank Green/零延拓给完整非线性解图；W20,4实际fold迹可送R1275有限阶桥。非任意独立两迹；仍欠actual q/v world与负回传共同零。
 
 - **R1279** [World-closed positive banks with true symmetric return conditions](R1279-closed-world-banks-in-the-positive-helix-cylinder-and-the-symmetric-return.md) — 固定g整正域的物理six-control/graded Runge和中圈冗余等变图，两个真实half-turn轴条件在GC族内精确消全q SE3；两fold/负trim为同一C² annulus。余两整函数返回及v轴角/高度必须共同为零，未有非零全解或宏幅。
+
+- **R1280** [An exact two-row two-mark torus constraint and finite longitudinal improvement](R1280-a-whole-torus-transverse-metric-right-inverse-with-two-fixed-marks-and-a-finite-longitudinal-improvement.md) — R1277同一初g、两个实际三维材料值全程保留；Bishop有限步全Gram<.9039，原指定站>.927，真reach=.30。全邻域两整Gram行+六标值有光滑tame右逆，缩放Hamilton给真非平截圈/全reach>.29/误差<.905；完整纵行仍欠。

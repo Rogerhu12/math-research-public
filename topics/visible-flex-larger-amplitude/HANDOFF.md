@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T14:38:05.059399+00:00在本机临时partial sparse clone真实git pull --rebase至a68bf52328e26c0c2a0e5a349a32206e9e64a001；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T14:39:56.187962+00:00在本机临时partial sparse clone真实git pull --rebase至ccad61ec88531c3bb3e349a3f8a1a34ed1f8aa31；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE原e8b9eb05仍进行中；root独占refs。每结论普通CLI推，NFF立即pull --rebase循环；每小时真pull核双README。科学仅公开Actions，不增fixture/AST/准入、不减原预算。先metadata，单件<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保源参、独立输入、实际run/whole身份；活父/prepared/唯一未知不退。
 
@@ -57,3 +57,5 @@ root于2026-12-01T14:38:05.059399+00:00在本机临时partial sparse clone真实
 - **R1278。** 真正全正域含两fold，p4/k20加权Tricomi域、双Volterra高阶项、Fredholm和自由bank Green/零延拓给完整非线性解图；W20,4实际fold迹可送R1275有限阶桥。非任意独立两迹；仍欠actual q/v world与负回传共同零。 [证明](results/R1278-a-nonlinear-positive-helix-cylinder-reaching-both-true-folds.md)。
 
 - **R1279。** 固定g整正域的物理six-control/graded Runge和中圈冗余等变图，两个真实half-turn轴条件在GC族内精确消全q SE3；两fold/负trim为同一C² annulus。余两整函数返回及v轴角/高度必须共同为零，未有非零全解或宏幅。 [证明](results/R1279-closed-world-banks-in-the-positive-helix-cylinder-and-the-symmetric-return.md)。
+
+- **R1280。** R1277同一初g、两个实际三维材料值全程保留；Bishop有限步全Gram<.9039，原指定站>.927，真reach=.30。全邻域两整Gram行+六标值有光滑tame右逆，缩放Hamilton给真非平截圈/全reach>.29/误差<.905；完整纵行仍欠。 [证明](results/R1280-a-whole-torus-transverse-metric-right-inverse-with-two-fixed-marks-and-a-finite-longitudinal-improvement.md)。

@@ -81,3 +81,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1279：World-closed positive banks with true symmetric return conditions
 
 [完整证明](results/R1279-closed-world-banks-in-the-positive-helix-cylinder-and-the-symmetric-return.md)。固定g整正域的物理six-control/graded Runge和中圈冗余等变图，两个真实half-turn轴条件在GC族内精确消全q SE3；两fold/负trim为同一C² annulus。余两整函数返回及v轴角/高度必须共同为零，未有非零全解或宏幅。
+
+## R1280：An exact two-row two-mark torus constraint and finite longitudinal improvement
+
+[完整证明](results/R1280-a-whole-torus-transverse-metric-right-inverse-with-two-fixed-marks-and-a-finite-longitudinal-improvement.md)。R1277同一初g、两个实际三维材料值全程保留；Bishop有限步全Gram<.9039，原指定站>.927，真reach=.30。全邻域两整Gram行+六标值有光滑tame右逆，缩放Hamilton给真非平截圈/全reach>.29/误差<.905；完整纵行仍欠。

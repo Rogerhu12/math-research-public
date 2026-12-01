@@ -19,3 +19,9 @@
 完整38734B/Git7d82cdf8eb419d271b8f67ca93d7e94af466f14e/SHA25646288b606761d24f56e3dd1906480543dcd5ac4378ab0c6c6a2ce1f9cab2e509，root逐字读、手核范围与实际物理公式。固定g整正域的物理six-control/graded Runge和中圈冗余等变图，两个真实half-turn轴条件在GC族内精确消全q SE3；两fold/负trim为同一C² annulus。余两整函数返回及v轴角/高度必须共同为零，未有非零全解或宏幅。 不执行本地科学、不设数值准入；接着付全题尚欠部分。
 
 本条本机真实CLI pull于2026-12-01T14:38:05.059399+00:00至a68bf52328e26c0c2a0e5a349a32206e9e64a001后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1280 — Astra-larger-e4e2a2bf-20261126
+
+完整18786B/Git152c70d98125af5c0245299cd1421a2bb8de3320/SHA2563f4613f0717eec498176fef6334d1c8fbd12d3914650bf6eb4f703dc1d875de5，root逐字读、手核范围与实际物理公式。R1277同一初g、两个实际三维材料值全程保留；Bishop有限步全Gram<.9039，原指定站>.927，真reach=.30。全邻域两整Gram行+六标值有光滑tame右逆，缩放Hamilton给真非平截圈/全reach>.29/误差<.905；完整纵行仍欠。 不执行本地科学、不设数值准入；接着付全题尚欠部分。
+
+本条本机真实CLI pull于2026-12-01T14:39:56.187962+00:00至ccad61ec88531c3bb3e349a3f8a1a34ed1f8aa31后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
