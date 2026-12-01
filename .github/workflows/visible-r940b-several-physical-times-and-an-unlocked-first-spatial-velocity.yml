@@ -1,0 +1,71 @@
+name: R940B several physical times with a free first spatial velocity and true energy scale
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_two_principal_curvatures_between_measured_times_on_the_carried_material_labels.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_integrable_whole_sphere_cartesian_fields_from_finite_width_asymptotic_normal_requests.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_simultaneous_cartesian_observations_at_several_true_times_on_one_measured_energy_orbit.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_several_physical_times_under_fixed_Gauss_tangent_and_normal_curvature_requests.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_restore_the_saved_exact_gradient_basis_and_the_actual_returned_orthogonal_trajectory.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_free_first_geometric_speed_and_whole_body_physical_Dirichlet_scaling.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_full_time_bounds_on_composed_multitime_rotations_and_the_actual_energy_scale.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_continue_the_returned_energy_orbits_with_multitime_xyz_and_independently_free_first_speed.py'
+      - '.github/workflows/visible-r940b-several-physical-times-and-an-unlocked-first-spatial-velocity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 290
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the eleven-update material-labeled sphere including all actual neighboring-strip motions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-eleven-update-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15408949691/zip" -o "$p/parent.zip"
+          echo 'ced85b5d51149d72493c26f6213aee6e4389381300bfb34d2dad396eb2fb389e  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Read the actual measured energy orbit and its original physical contacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-two-energy-orbits"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15447934258/zip" -o "$p/parent.zip"
+          echo '1ec8c4dd120e8ed4d8d78aed73cf4551911524d54dace03e1487974492fe7f33  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Solve joint physical observations with free first speed and scale on the actual sphere
+        timeout-minutes: 265
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_continue_the_returned_energy_orbits_with_multitime_xyz_and_independently_free_first_speed.py "$RUNNER_TEMP/r940b-eleven-update-source" "$RUNNER_TEMP/r940b-two-energy-orbits" "$RUNNER_TEMP/r940b-multiple-time-corrections" --branch-index 0
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-multitime-gauss-jets-and-independent-first-velocity
+          path: ${{ runner.temp }}/r940b-multiple-time-corrections
+          if-no-files-found: warn
+          retention-days: 7
