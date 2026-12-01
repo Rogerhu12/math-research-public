@@ -268,3 +268,5 @@
 - [实际coherent轨迹对任何共同g的严格误差下界和绝对reach上界](results/R938-two-endpoint-stretches-and-an-ordered-chord-exclude-the-returned-coherent-motion.md)：两个真正端点与正宽时窗的两序真弦，全部绑定实态。
 
 - [真实高度双帽反转与独立整像惯量](results/R940B11-opposing-cap-rotations-through-a-common-physical-height-and-strict-image-separation.md)：有限全部三Gram/二型率、跨帽O3幅和体积惯量严格像差，明确纯扭与三轴扫的近等距限制。
+
+- [窄核心宽过渡的实际主曲率修正](results/R938-a-local-change-of-principal-curvature-with-a-narrow-curved-core-and-a-broad-transition.md)：中心有限二型变化、外窗误差与完整材料二阶拉回，真实整形仍须全部门。
