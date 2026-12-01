@@ -78,6 +78,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 [非轴材料两真实帽的有限边通量](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：固定任意正C¹ g及两非平标记边，winding1闭形式与任周期test给M(Y)⪰JG⁻¹Jᵀ，Hilbert投影方向严格。Schur消周期块成C+vvᵀ/q，中心差v；向量面积B与上Gram≤s g又给M≤sA I−BBᵀ/(sA)，因此全部有限允许中心恰H的椭球。任真实两帽旋转下标记弦b+v的长度完整区间由±support式证明，给两手O3材下界|l−l0|/2。此为边界必要放松与正向候选选择，全内部/全reach仍需实现；floating积分不能宣称严格排除。
 
+[真B1两帽有限姿态与完整内场共同修复](scripts/r940b_continue_the_returned_two_cap_worlds_with_joint_finite_poses_and_true_spatial_compliance.py) bc265五件承08:12真实两各3XYZ及原0图；24真SE3时间变量与全球/局部全部XYZ，门函数在真实开帽恒1、肩部C²收0，另保完全自由帽场。真实两标末弦缩/展.605×sampleD构造明确新大种，Schur消内部LS后同时约束两手性，同体全位置步仍另可选。原物理与当前材图两类真接触、三新整网和旧全部时+新时、全O3与两序球最后各读；有限大幅不当wholeD宏幅，刚帽只能保其内原四标行列式，整嵌入/全g/reach未证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

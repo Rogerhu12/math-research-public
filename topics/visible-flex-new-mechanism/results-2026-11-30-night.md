@@ -322,3 +322,5 @@
 - [H71真实一端符号与第四空间阶](results/R935-one-strict-elliptic-cubic-sign-and-the-measured-fourth-spatial-order.md)：参数零点未闭，真四阶大残量直接给下一修正。
 
 - [两实帽非轴边通量与全中心椭球](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：有限矩阵下界、同标弦完整允许区间和正向姿态选择。
+
+- [B1实际两帽的有限姿态与空间响应](scripts/r940b_continue_the_returned_two_cap_worlds_with_joint_finite_poses_and_true_spatial_compliance.py)：两真实父、完整XYZ与两手性共同修复。
