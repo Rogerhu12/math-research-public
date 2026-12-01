@@ -333,3 +333,9 @@
 - 全三输入、扫描16/6/4与三原整除、S15度540余0、四父标签及176bit实际QQ公分母双integer回乘均返；71checks/124records/4614452B RAM证书仅SHA abda3fa7938a9caa50387affec540f613607aa24d80647c5e2e872b562721ad8，0payload/重播。
 - 新建课题外.github/workflows/isp-8542-strictsum2-jzero-three-pure-s15-first-20261201.yml只供这一次实际数学运行，保trigger42a3bb101a06d4d7c373ee27d69d0f20d11d6fcf专支；launcher/source/input入本题notes，纯文本publisher数学0，不改共享入口。
 - 同D/原iP-H/Γ/δ/self/Ev/所有nil与十原支持逆给完整ordinary1，显式收J0系数付全J真实逆，原I0条件头不迁；续全J的H/mean/28/K/实际位置，不称ISP完成。数学前真pull/read693bac0b0911dad048aa73c256e9687210f78d67两README不变，后续逐条实际pull/rebase/push。
+
+2026-12-02 01:25 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4269完整1015行登记：由原K_A与旧支持构造同一五列Gram，完成平方给GB/GC及全部15项误差；ΔD/Δd/ΔF和odd二次项逐项保留，原P1/N1/E1独立展开还原一次Ψoδsharp。
+- 实际homogeneous查询保常数，P3–P15/N3–N10全21高源与原相容双向；权𝒜wt/位置A区分，Z仅末步由P0差商代入，sph/κsharp/逆/trace全部同步，尺度二次与真实幅度不删。
+- 首Gram为Qpos平方六次而非一次零，实际投影JA为四次；真实detK/Phi关系保完整odd费、不逆Phi或g。4266纯底、4262normal/双primitive及其余原图继续，未称Artin或图空。
+- 17:25本机退避重试仍无环境；用已读纯文本publisher实际部分clone/pull、逐次两README差异与NFF即时rebase推送，数学执行0，不重播旧成功或冻结尾。

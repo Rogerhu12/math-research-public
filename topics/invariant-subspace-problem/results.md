@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4269. 已证明：整Xi零面真实五列Gram恢复、两普通二阶行及全部21高P/N原相容双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-actual-five-Gram-recovery-second-ordinary-rows-and-complete-high-PN-input.md)：实际K与homogeneous查询保15Gram/同D-F和所有odd费用；先实际Z后末步P0差商评价，首Gram仅平方六次，真实det/Phi不逆。仍保原尺度/位置/全部nil，未称有限或整图空，0数学执行。
+
 - **4268. 已证明：strictsum2共同RNC一次头层整个准确J0零面ordinary排空，原J全图支付J0。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-entire-translation-polar-zero-ordinary-exclusion.md)：唯一run46696813146全三RAW/三扫描/S15/四父/实际QQ整数回乘返回；十个原支持逆及完整物理差组合成字面1和J0系数，71检验/1.5383s/0。全J其它条件头、K/位置/高源仍开，成功不重播。
 
 - **4267. 已证明：整p0的4z−3零面ordinary排除，整个(f,z)模型与七个真实pure条件完整双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-three-quarter-moment-ordinary-exclusion-and-symmetric-seven-source-two-parameter-recovery.md)：两原mean给线性/三次并以固定正整数返1；新付k后八低恢复全部权/Gram/odd，完整同D迹与七pure保整二次、nil、尺度和原全25/27。未称有限或原图空，0数学执行。
