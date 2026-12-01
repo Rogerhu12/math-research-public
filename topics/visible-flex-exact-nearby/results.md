@@ -514,3 +514,5 @@
 - [R299. A common physical trial on 129 altered cells and all thirty-seven grids](results/R299-common-physical-trial-on-thirty-seven-grids.md)：四条真实物理伴列在129正格改变，完整37其余正负照原，真实整raw<.973290、各mean<.744846。原全低同号Hardy的普通归一∥B∥<1.180704，保完整真Q>96与原四伴。
 
 - [R301. A 193-cell physical trial and the recalibrated paid low waist](results/R301-193-cell-physical-trial-and-the-recalibrated-paid-low-waist.md)：四伴新增[128,192)并原129格，完整37反馈源同一真低输入raw<.709075、各mean<.543382；并R256累计后96头偏差<.93405425、逆<15.164，各mean<.720188、真左B高<.705697。
+
+- [R302. 四个自然根方向仅需九至十二个真实正混合列的径向误差](results/R302-four-signed-natural-returns-with-nine-to-twelve-positive-graph-columns.md)：保持R288全部32列合成负根中心及同号hG，在同一有限stable切片中精确消除真态与试探共有的t/2。保留九、十、十二个正径向列时，余下原列在整个右输入上的联合腰费用分别低于.023、.005056、.00001499。

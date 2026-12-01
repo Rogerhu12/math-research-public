@@ -1,6 +1,6 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:58:22 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:58:29 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/7cd10ee11bb7954b6271eefc482b7e0e16ca6a77/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
@@ -33,6 +33,8 @@ geometry43584188751/26仅在同η0 wholecore+caps C0≤1e−4、|δν|≤1e−5�
 
 - R301：193改格实际计24701原列格，完整37支持R299余域与原全部root/terminal/pilot均已合在R301范围；真正右乘同一低头逆后mean<10.921、真左B高<10.702。其余连续格、无限两legs和闭面仍开。
 
+- R302：R292的385×4负侧输入可原样使用。R302单收原97至128中被截掉的正图误差H_l−C_l，真实H有全高频，C取全原cube。R288外尾和原差选高仍只收一次，剩余正径向与负体源继续。
+
 ## 正在闭合的主线
 
 POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCHARTS/RAW96已成。R154五负根、R169负particular、R164/R162 DtN onto/逆61375、R179齐次height返回均保；它们不免真正96⊕∞物理Schur与非线性同解匹配。
@@ -58,4 +60,5 @@ R266最近完整前缀2836/3073，R292另一joined目标逾800格，失联只续
 
 
 
-<!-- astra-api-read --> 接口逐差已核至37e5b0e4af28ad02b4913ffbbbbcfa2d6d6b7cbd；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
+
+<!-- astra-api-read --> 接口逐差已核至b88ce6da4b02dac37287b35c36f49cb4d88a6541；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
