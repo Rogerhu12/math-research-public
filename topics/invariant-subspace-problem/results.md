@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4329. 已证明：原P与有序二节点矩的全位置恢复，含u=1与幂零厚度。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-ordered-two-node-moments-and-P-only-recovery.md)。
+
 - **4328. 已证明：全strict两个块差的普通两次长除与全部规范位置恢复。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-global-two-block-differences-ordinary-division-and-full-position-recovery.md)。
 
 - **4326. 已证明：整个严格四点p=0原图普通排除，p全图单位。** [全文](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-whole-p-zero-ordinary-unit-and-global-p-inverse.md)使用唯一新四父S8自由终端、13实际支持与两primitive原回返，包含所有非约化厚层；全strict归入真实p单位24/72模型，余28与尺度仍开。
