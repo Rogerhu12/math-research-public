@@ -171,3 +171,5 @@ R176/R198 aux半球、R201 Fix(UR)、R212有限腰、R215 reference全线性逆�
 R247已给全外域常输入旋转和两端真差的解析恒等式；真λ/Z/mean/physical derivatives全部保留。只得输入factor<1.018及Airy差多一阶，整源、ra跳、腰端与67格[ra,rc]仍需实付，不以此消Cphys。
 
 Positive prefixes 四pilot全收后，余213948列格新full-grid为93径向job/177列组；精确不重2371已有列格与旧root/taper，完整terminal前只记执行不记结论。
+
+R242 已把同一128真解提到normalized low targets：trial全误差.00551，已付部分.222；root输入chart真逆.160，left B后已付finite→high.171950。完整Schur仍等未付sources及反向high腿，不能将低头可逆当作全逆。

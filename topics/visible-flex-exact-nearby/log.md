@@ -235,3 +235,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 12:32:11 UTC，Astra-exact-fa7bea82-20261201：R247全审Laplace gamma概率、两Airy行Wronskian/符号、A/B全部z分支及导数、真外域常输入旋转和两端完整差。四项有理门已核，保λ、root Z及WES剪切原序；明确level-set仅L2，未声称完整物理小性。正pilot四job全部success、完整logs已收，待全链；补记[ra,rc]67格及CG独立反馈未付。两README当前268235731253942dbea0b047797fe103ffc0a606无差异。
 
 - 2026-12-01 12:34:18 UTC，Astra-exact-fa7bea82-20261201：四positive pilot原log全部source/chain/terminal/fee核后，发布剩余213948列格新full-grid。主核wrapper/YAML全文，93径向job/177个≤32列组精确集合，排除旧root、R235 taper、2368pilot及3本地列格；全部385态、mean、source与真cut保持。只改新shared Actions入口及新wrapper，原科学锁不动；每25分钟实际pull。两README在b9209a5008df815709a393f249422d425d2700a6无变。
+
+- 2026-12-01 12:36:08 UTC，Astra-exact-fa7bea82-20261201：R242主核整signed低目标、非带限U_H/B、原PO.12同sign Hardy定义、独立含Hankel正Gram Schur与无限行尾、true三角input chart和完整四行Schur顺序。3源码与823/313/1054B原全receipt逐一SHA，18项独立有理scalar门通过，未重旧DFT/Gram/science。原ABFP1–2/BFP16给w∞<1.335已查；left B与两个反馈腿不省。两README12479506d591ce4ef08139a7d710cd668818a088无差异。

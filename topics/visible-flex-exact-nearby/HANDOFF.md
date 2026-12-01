@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:34:18 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:36:08 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至9b9bfa8423d2fc9f4fb3ae94a6982eec9c2de0aa；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至97a6de57ecea7f378894aac734be098899f8ab61；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
@@ -17,15 +17,11 @@ R229单位门：raw Cphys≤5.5或已完整右归一物理作用<.559；后者�
 
 R232新无slope域真实端Z_R<5.34e−10，仅raw/cut/t1；R236真实全长两粗端的S=L−16截面P A7<19、A0<2e−11、H8193<2^100000、两输入L2列<.019；新far Γ/gluing由R240接续，正侧t1待。R243完整Lipschitz Hilbert commutator≤4.22||a′||∞（含zero row）、真角共轭≤4.23ε、signed drift≤6.18||a′||∞；pointwise延拓另证。
 
-R240独立内Dirichlet P经真正94步/新seed Γ₂/far Nash及同S=L−16相接，闭完整full-long返回：b^sp(Z)唯一于2^-60 Wiener球，far高度H2963<2^-49999998、H23 L2列≤2^-31223222。旧D0/CL保留且CS−CL实付；新Γ不冒充旧Γ，正侧Robin/scalar及负侧/世界仍待。
-
-R241真实terminal bridge b_t=(1−t)b_b+t b^sp(Z)连接Qb；所有内cut门移除，仅raw moving幅8e−7或t1。重新由raw付左Y(.9)<1.06e−7、全mean<6.667889e−9、端Z<5.52e−10及有限H6 compactness；新Γ只在自己的t1使用，未证达到t1。
-
-R244新原角逐点域只有component-sup和5.6e−7或t1；真oriented form>.82Hb，mean<6.667889e−9、端Z<5.52e−10。R243逐点Lipschitz、有限GN链和dyadic核替代未知Wiener控制，H6 compactness/degree保；未用任意raw状态DF逆。
-
-R246两原pinned bridge都得到共同s0>0：每个s∈[0,s0]原cut支或新pointwise split支各自同源同起点续；用全零集uniform H6紧性重付mean/端/slope三strict门，端Z<5.9e−10。仅正长度小s区间的原替代，不称t1、固定Γ族或宏观幅值。
+[R240/241/244/246完整接续与数值](https://github.com/Rogerhu12/math-research-public/blob/12479506d591ce4ef08139a7d710cd668818a088/topics/visible-flex-exact-nearby/HANDOFF.md)及各proof保留：R240真S=L−16的94步新seed Γ₂/全far Nash返回b^sp(Z)唯一于2^-60球，并以全Dirichlet唯一性接回；far H2963<2^-49999998，两input列<2^-31223222。R241真bridge接Qb仅raw8e−7或t1；R244全oriented form>.82Hb、H6 compact/degree，仅原角component-sup和5.6e−7或t1；两者mean<6.667889e−9、端Z<5.52e−10。R246两原pinned bridge有共同s0>0、端<5.9e−10，不称t1/固定Γ族/宏观幅。所有新支保持原参数与真实height，不外推旧cut数值。
 
 R247在整个真外域给新constant-input旋转试探、两端完整height/physical行差及全z>0的Airy误差和导数，真实λ与Z顺序保留。leading行多一阶输入衰减，genuine输入factor<1.018；level-set仅无物理导数L2，不偷作负阶乘子。整源/端数值尚待。
+
+R242真normalized low lift L=W^-1 P120 U_H B E/b：root/stable输入<13420/3370、全∞trial误差<.00551、R231/235同L已付合并<.222。独立新原sign/Hankel majorant保全multiplier尾；真实96 root输入chart逆<.160，可与原∞stable组成onto三角chart。真正left B后已付finite→high<.171950；反向腿、两mean/Θ/height/phase/world与未付source保持完整Schur，不称逆完成。
 
 ## 同一对象及全部完成门
 
