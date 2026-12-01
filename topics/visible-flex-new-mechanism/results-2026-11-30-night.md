@@ -65,3 +65,5 @@
 - [全面积与两序法管强迫终像直径](results/R938-a-terminal-diameter-forced-by-the-whole-area-and-the-two-ordered-normal-balls.md)：同强材料达标每相D_t>.46，有限点径不冒上界。
 
 - [同逐标有号曲率的三标共形输运](results/R938-conformal-transport-of-the-common-labelled-signed-curvature-measure.md)：截断Green核定量控osc u，真实两tip给母像输运必要下门。
+
+- [固定旋转材料上的闭空间切向量与短材料路径](results/R935-closed-space-tangents-and-short-marked-paths-on-a-sphere-with-a-fixed-rotational-metric.md)：真36后继用三维单位T闭积分及多腿短弦必要式，所有横Gram/端迹/全几何仍同解。
