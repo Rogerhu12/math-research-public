@@ -273,3 +273,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:53:42 UTC，Astra-exact-fa7bea82-20261201：R264真实角特征、消去迹的径向权h、完整有向周期核和同R257四cut，570全光学闭格给[67/64,25/8]component-sup<5.526e−7。新整数/Decimal源52ed2c04c1e3a2725b706d483f67d0fecd6f587b80d09fa2f6063f15b61be0e1，完整原四输入及stdout入proof；未知全高角尾未删。
 
 - 2026-12-01 13:53:57 UTC，Astra-exact-fa7bea82-20261201：R268 genuine weighted periodic equation以全原Gram一次收费和同cell integrable raw核分区，293全公共格、12次非负上界迭代，真实同R244两区间严格数见proof。源64882e13b56ded085c52e6c349d87ddbb81f109483fa49a6812b3f0a22cf4063，完整两行stdout保存，无slope门和未知角cutoff。合R264正侧[1/2,25/8]全排，根前两内段未免。
+
+- 2026-12-01 13:54:11 UTC，Astra-exact-fa7bea82-20261201：R249原112signed-root/176strict-model源、真角特征全3027步与完整切口，两自然频带cut归一<.374491457；旧genuine−新anchored腰端宽上界186919.205，不称physical gate。源984ccedd8535978eb349f61a2c9df0180982a0c1b013de230beecf9962627033，完整2520B stdout9ee0964f88b72b67f5844f4f6ae8d291e52a3fbb22d9b014a421a470ed6754ba。旧窄T盒已全部换真全圈新盒；未认证.217843不消费、GPR/GCS不入。
