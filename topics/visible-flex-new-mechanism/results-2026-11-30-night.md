@@ -77,3 +77,5 @@
 - [错位平行圆盘、完整厚球面与非旋转初始第一型](results/R935-a-rounded-stadium-sphere-with-displaced-parallel-disks-and-a-fixed-nonrotational-first-form.md)：全reach/材料幅/正像差已证，六源从真正新初g求完整全时三Gram。
 
 - [B两坐标旋转的真实0+0返回](notes/2026-12-01-r940b-two-coordinate-rotation-fields-on-both-real-positive-frame-paths.md)：保留两实际P/q，后继以两非交换有限旋转和Green材矩生成整球位置。
+
+- [整转四自由幅标后的真实102次更新](notes/2026-12-01-r938-102-changes-with-four-moving-material-and-image-witnesses.md)：保真实材/像弦，后继联动相邻节点与C²内部时胞，直接处理实际中间峰。
