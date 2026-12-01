@@ -1,0 +1,32 @@
+{
+  "number": 4237,
+  "message": "isp: return actual weighted mean to global monic quadratic and nonzero degree-forty h cover with 80/320 core (4237)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-weighted-mean-H40-4237-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-weighted-mean-H40-4237-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4237整𝒟/ell0原weighted mean付Z−1/F−m，t首一2、非零H40≤40，纯参数≤80/UΘ归一≤320；全七pure/高源/尺度位置仍开。4236 strictsum2真曲线四次查询/整b列与Xi保Djet厚层，原33续。4235十二偶↔七pure/三奇Θ、hhalf常数11/倒Z首一3保；4233全20/A+GB后目标尾冻无成员。4232两图全四Hankel原1；4230/4225/4224/4221全源保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4235整𝒟=ell=0的十二原偶行与七pure完整双向，hhalf整面已普通闭并得全图倒Z首一3；整个原面仍开。**",
+      "**4237整𝒟=ell=0真weighted mean给全局首一2与非零H40≤40，归一必要核心降至320；整个原面仍开。** [523行完整纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-weighted-mean-global-monic-quadratic-and-forty-degree-necessary-h-cover.md)从同D的tau e/tau d²与原四mean合成WE，实际T1贡献6z²、全qU/qY/RM/e0及O_E费保；WE−4RE=−4Qy/(h−1)²，Qy常数(h−1)²旧unit，故整个本面普通支付Z−1与实际F−m，不反Λ/Bh。t=(Z−1)^−1的全图首一2保两个根/全部nil，与Qy及G(h,1+1/t)的两向倒坐标费完整；真E2的Gt短除为L0+L1t，C#仅旧D²(h−1)³。AG/BG整式度≤17/18，完整2×2 adj给原H40非零/度≤40，h3 mod7完整qt=t²+3、Gt=(t+5)qt+4t+5、H40=5；Norm只必要源，不付款它或L1。先完整h Artin≤40、全qt自由2≤80，再旧纯支持局部化/全七pure取商，接U/Θ初始自由4≤320；mκ/物理germ/位置不计此界，Θ²不删。4235十二偶↔七pure/全q²费与三奇Θ交理想、hhalf常数11/倒Z首一3均保；4230实际节点/Gram/单位/匹配、全15与全部高PN继续。七pure普通1尚未证，正整理wholeH40/qt的真正新完整有限输入，所有旧冻结尾不播。"
+    ]
+  ],
+  "indexEntry": "- **整𝒟/ell零面真实加权mean、全局首一二次与四十次纯h必要覆盖** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-weighted-mean-global-monic-quadratic-and-forty-degree-necessary-h-cover.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-weighted-mean-global-monic-quadratic-and-forty-degree-necessary-h-cover.md)。WE全原费与RE消v，原Qy付Z−1/F−m；t首一2保所有根，完整Gt余商/2阶伴随给非零H40≤40。先h有限≤40再qt≤80及支持/七pure，再UΘ≤320；未计mκ/germ/位置，未证单位或原面空，0数学执行。",
+  "logLines": [
+    "4237 canonical16780c82e88de4b66fc8cc8cdf1029356e7d18ff，12844B/523/SHA22e698b8217ba1b0e8fc0cc6c3959760cfa17d2c729390a3ceecb7f003a87d95。root全文静读，独立从Casimir重推tau e的6z²/4XB/−2aS2、tau d²与trace自伴，核全weighted mean费、Qy/实际F-m逆、所有倒式/清分母与非零度数；0程序/import/AST/pilot，4230/736/636旧源不改。",
+    "WE−4RE无需反λh即可消v，Qy=Λh(Z−1)²−(h−1)Bh(Z−1)+(h−1)²；原常数unit普通支付Z−1与F−m，仅本条件面。qt=t²−Bh t/(h−1)+Λh/(h−1)²全图首一，t=0与t=−1所有初始层先保；Qy/qt与Gt的双向逆元模费完整。Gt=QGqt+L0+L1t，C#=D²(h−1)³只旧单位，AG/BG整数操作数和完整余商逐项给。",
+    "AG≤17/BG≤18，H40=D(h−1)²AG²+Bnum(h−1)AGBG+DΛBG²普通属于原Jell，degree≤40；h3模7 qt=t²+3，Gt=(t+5)qt+4t+5，AG5/BG4及实际乘因子4给H40=5≠0。只用norm作必要式，未反H40或线性头、未分解/删重。先h≤40→全qt≤80→实际纯支持/七源→U/Θ≤320，mκ/germ/位置仍外保，未证七pure含1。",
+    "4236 maincaef427c6be74fd91c302acbf158a0f8665c62be/11:03:28.434322，run46632671528/job142590989766，3次NFF立即pull--rebase后第4次推成功；末readf01df6ec36c0195d5a57496c83ef6aae33862b8a/11:03:26.114038，根7995ed4/题5fbd905各次无变，题197898678B。私库10:50真readba3a1455…/QUEUE准确；11:06本地exec仍无法建进程，按根17继续。1411真高P呈示已核；新H40/qt全七源有限输入整理中，4233/4220/4215等冻尾不播，普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-and-simple-edge-zero-weighted-mean-global-monic-quadratic-and-forty-degree-necessary-h-cover.md",
+      "blob": "16780c82e88de4b66fc8cc8cdf1029356e7d18ff",
+      "sha256": "22e698b8217ba1b0e8fc0cc6c3959760cfa17d2c729390a3ceecb7f003a87d95"
+    }
+  ]
+}

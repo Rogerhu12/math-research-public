@@ -154,3 +154,9 @@
 - 同一真实H(B)全4unit先给全部6个下两行2minor头unit，Qc仅曲线来源；全R=r+Yh−Qc d，逐列原1给Y+C(A)，degA≤4。保(Y+C,R*)双向、W0k+theta+归一费和原节点/幅度；mean Qm未消费而新增Psi_m，五低PH与高PN按同一点有限差返，不把一条环境行拆成系数零。
 - Ab/Cb/恢复b列独立c1/X，实际Eb仍含c1；原修正F5含Ev费，B5*=barB5−2D*c1/ell_b，Xi_b=−ell_bUbEb，原整列差−Xi_b B/ell_b。未反D*，整D*0/D*²及所有nil保。原K/Sym5、i4K与b K两自项、Gram平方差、N未除2交项、全四mean D/d/F随动、实际共同chi及所有有理叶分母费用完整。
 - 4235 main46dbf124c82d40d723aafd4c41975433313cfc29/10:59:41.047244，run46632006485/job142588713806；8次NFF/锁冲突均立即pull--rebase再推，第9次成功。全部9次实际pull在notes/native-runner-pulls-8542/4235.json；末read69f71d6301438d66e9a6d6fa6ca69a39bcd5e856/10:59:39.178771，根7995ed4/题5fbd905每次均不变，题197832777B。私库10:50实际readba3a1455…/QUEUE准确。523 weighted mean首一2和1411真三P完整呈示已根全核待刊，继续真实余源；4233及其它冻结尾不播，普通ISP未完成。
+
+2026-12-01 19:10 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4237 canonical16780c82e88de4b66fc8cc8cdf1029356e7d18ff，12844B/523/SHA22e698b8217ba1b0e8fc0cc6c3959760cfa17d2c729390a3ceecb7f003a87d95。root全文静读，独立从Casimir重推tau e的6z²/4XB/−2aS2、tau d²与trace自伴，核全weighted mean费、Qy/实际F-m逆、所有倒式/清分母与非零度数；0程序/import/AST/pilot，4230/736/636旧源不改。
+- WE−4RE无需反λh即可消v，Qy=Λh(Z−1)²−(h−1)Bh(Z−1)+(h−1)²；原常数unit普通支付Z−1与F−m，仅本条件面。qt=t²−Bh t/(h−1)+Λh/(h−1)²全图首一，t=0与t=−1所有初始层先保；Qy/qt与Gt的双向逆元模费完整。Gt=QGqt+L0+L1t，C#=D²(h−1)³只旧单位，AG/BG整数操作数和完整余商逐项给。
+- AG≤17/BG≤18，H40=D(h−1)²AG²+Bnum(h−1)AGBG+DΛBG²普通属于原Jell，degree≤40；h3模7 qt=t²+3，Gt=(t+5)qt+4t+5，AG5/BG4及实际乘因子4给H40=5≠0。只用norm作必要式，未反H40或线性头、未分解/删重。先h≤40→全qt≤80→实际纯支持/七源→U/Θ≤320，mκ/germ/位置仍外保，未证七pure含1。
+- 4236 maincaef427c6be74fd91c302acbf158a0f8665c62be/11:03:28.434322，run46632671528/job142590989766，3次NFF立即pull--rebase后第4次推成功；末readf01df6ec36c0195d5a57496c83ef6aae33862b8a/11:03:26.114038，根7995ed4/题5fbd905各次无变，题197898678B。私库10:50真readba3a1455…/QUEUE准确；11:06本地exec仍无法建进程，按根17继续。1411真高P呈示已核；新H40/qt全七源有限输入整理中，4233/4220/4215等冻尾不播，普通ISP未完成。
