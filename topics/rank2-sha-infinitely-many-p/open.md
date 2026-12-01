@@ -88,78 +88,8 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 [本卷此前完整新增记录](OPEN-before-terminal-full-signed-hilbert-spherical-hecke-test-20261130.md)，逐字正常分卷；原证明与未闭门不改。
 
+[本卷此前完整新增记录](OPEN-before-terminal-fixed-level-shimizu-complete-marked-pair-20261130.md)，逐字正常分卷；原证明与未闭门不改。
+
 ## 本卷新结论
 
-已证明：每大p的指数多最大CM包中，完整原137属一次迹同零等价真实F属于Σim(Lℓ−2γℓ)；用整个有限étale类代数、两32旗及全局唯一常数的η_d，无逐Frob轨重设原点。任一包违反包含式即原E137整个usual Sha[p∞]=0；无限失败仍待。 [完整证明](results/R1082-the-complete-signed-hilbert-class-moments-as-a-spherical-hecke-image-test.md)。
-
-已证明：cofinite坏假设下，同一S-primary父提升同时用于每p|m，实际W₂=D_C²Y_q可除m²；唯一T_q=σW₂/m²满足NT=0、cT=−T及(σ+σ⁻¹−2)T=16Y。两圈真修正与J_q=D_q²/p^j整系数付二阶下降，未宣任意阶迭代。 [完整证明](results/R1082-e137-one-integral-laplacian-for-the-whole-minus-959-auxiliary-ray.md)。
-
-已证明：第三真d-Kummer类在q的奇异值是−M₂的归约，保该类可非零；与固定P/Q全局互反给ord(T̄)_odd·|〈P̄,Q̄〉|_odd | (q+1)/4。双独立点的高度计数使相对密度一q有ord(T̄)≪√q logq；没有给该指定点阶的下界。 [完整证明](results/R1082-e137-third-tame-inertia-and-the-order-of-the-second-division-point.md)。
-
-已证明：实际137分点nilpotent Weil符号恢复原属标；整Frob同源类含全部奇导子及两32旗，其完整一次迹等于最大order原迹乘显式Hecke因子。每p、n=p^k有≫p^(n/2)不同F=1包，因子严格1且[p]阶恰n；原完整非零仍待。 [完整证明](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)。
-
-已证明：每p及k有≫p^(p^k/2)原137属最大CM域，χlog(a)=L(α)/m modZp是真完整类群特征，χlog(pβ)=2L₀(2B)/p^k阶恰p^k。ring-class整扩张给反圆分塔前e≥k层处处未分歧及指定非零d_K；未给椭圆首迹非零。 [完整证明](results/R1082-a-canonical-arbitrarily-deep-unramified-anticyclotomic-label-on-the-moving-frobenius-packets.md)。
-
-已证明：真unramified algebraic Λ_w与单一level32 Gaussian新形式f₂w给完整toric period P_w∈pO，P_w/p modp=Σγ d_K U_+；原双旗donor为4b倍。全部class、Hasse-one transported frame与主ideal尺度相消均保留；估值一仍待。 [完整证明](results/R1082-one-classical-gaussian-eigenform-reads-the-complete-logarithmic-hilbert-derivative-mod-p-squared.md)。
-
-已证明：固定−959与X0(32)，只改2处导子/实际循环32旗、取γ或γχ−4：深a≥3全fiber整消；a≤2全部16旗由真实Q(i)自同构还原，生存Hall读数只差Gaussian单位和augmentation1的整群环单位。没有新独立原q源。 [完整证明](results/R1082-the-split-dyadic-conductor-and-both-gaussian-quadratic-twists.md)。
-
-已证明：固定p只用weight p²−1、level32的一张真新形式，全部e和移动K共用；Eisenstein v=(1+p)^(1/p^e)的所有p^e embeddings给完整未分歧twist periods，N(T)/p modp=−w M_K。故原首迹非零恰当整norm估值1，bad迫p²；此估值未证。 [完整证明](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)。
-
-已证明：固定−959全有界Hall经四条真7/137退化映射与Pila–Tsimerman证明每非平凡奇圈(g−1)Y_q非挠；Baker–Silverman给原Lap整点平均高度≫最大prime-power³。全球高度不冒充q处阶下界。 [完整证明](results/R1082-the-full-bounded-hall-packet-and-the-heights-of-its-integral-laplacian-points.md)。
-
-已证明：完整模多项式轨道Mahler平均给hhat(Y_q)≪logq，故p≫√logq时每(g−1)Y_q在X(Dab)非p倍；固定r的真圈平移在p≫(logq)^(r/2)时独立，Linnik给无穷实际p。其它p′Hall与顶层导数仍须另证。 [完整证明](results/R1082-the-original-genus-packet-modulo-moving-study-primes.md)。
-
-已证明：正密p、充分大偶k下，B7纯四元conjugation及四元格coset theta供≫p^((1/2−ε)p^k)不同最大CM域；唯一Gaussian惰判别素7，保137一次、两32旗、[p]与规范log精确p^k阶。原完整toric norm估价1仍待。 [完整证明](results/R1082-deep-maximal-hilbert-packets-with-one-gaussian-inert-discriminant-prime.md)。
-
-已证明：固定尖点F=θ16·g°959的真首迹A(1103)=2，经Bogomolov共同标量、Deligne短值与有限校正多项式筛，正密p的p^(p^k)壳有完整E959参考属点全Hilbert母非p除。去squarefactor保K/β；原p类精确阶、log首位和137首迹未由此推出。 [完整证明](results/R1082-a-nondivisible-full-rank-one-genus-point-on-deep-frobenius-norm-shells.md)。
-
-已证明：D=−959s允许额外Gaussian惰素；四阶Artin ξ修中央字符后，两全primitive RankinL互换，双Waldspurger比逐处消全部变Euler及global adjoint。原两full periods的平方比等同一τ在1/j7的对偶乘积比，指定p位保留；两个值不被局地unit或global normalizer自动等同。 [完整证明](results/R1082-two-full-hilbert-genera-on-the-same-definite-gaussian-test.md)。
-
-已证明：固定K=−959用真Kummer/Chebotarev给任意m=p^a环类商，p处Frob生成而aℓ为单位及ℓ处H¹=0。普通三辅助类加一次J-cohomology除法保两p处全usual；原一次moment任意非零即Sha[p∞]有限。参考moment阶≥p^(a−s_p)，未传原属。 [完整证明](results/R1082-a-regular-inert-ring-prime-with-prescribed-study-prime-frobenius.md)。
-
-已证明：固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。 [完整证明](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)。
-
-已证明：固定weight2 F在辅助ℓ≡−1 modp的primitive norm系数严格化为完整Frob幂迹；Serre统一homothety与真实Kummer/Chebotarev共同给正密p及任意深ℓ同余，D_{p^k}≡A(ℓ)非零。所得E959全HK参考非p倍；此ℓ在移动K分裂，不冒regular惰标或原属非零。 [完整证明](results/R1082-full-rank-one-genus-references-on-powers-of-a-prescribed-auxiliary-hecke-prime.md)。
-
-已证明：B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。 [完整证明](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)。
-
-已证明：bad下原regular层y_t对每普通t均零，J²首负类由其正child和正tester互反杀掉；原A落J³，全部0/1/2 binomial矩在E(L)被d除。精确wrap给Norm零真点B、X²B=P；无三普通类零或盲迭代假设。 [完整证明](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)。
-
-已证明：每预定d=p^a可同时固定p-Frob生成、精确ℓ+1深度和旧局地χ，借全mixed Heisenberg中心指定使整个正Sel_d usual一阶提升。闭cochain含k_v∪Z−χ∪w；全unequal lengths、SS有限平坦与joint abelian radical成本均保，ℓ随a选。 [完整证明](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)。
-
-已证明：特殊regularℓ上用整个正usual一阶lift减真实z_t，保t处原FS奇异值与全部usual条件；负Z互反使第三首类0，A落J⁴。实际D₃ wrap给Norm零C、X³C=P。每a独立选ℓ，不把有限深度推广固定ℓ无限迭代。 [完整证明](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)。
-
-已证明：真Whittaker矩阵由完整字符表给群环常一阶；全乘法律defect=((ℓ+1)/m)N_C，故mod(p^a,I^(p−1))为真表示，深2a给全圈。整split toric线为两水平边差；固定B7交叉嵌入ρ可处方primitive角，但增广一输入与双差I²代价明分，未宣原global非零。 [完整证明](results/R1082-the-complete-local-circle-and-oriented-gaussian-edges-at-a-regular-prime.md)。
-
-已证明：逐CM标签Coleman给完整群环一阶(Aγ⁺A1⁺)'=unit·aℓℒ(Y′0)Wγ，仅损固定s_p；reference可改Z^h。实际quarticν将两属乘积作同π的CFJ未平方mixed period，保两torus质量/dual相位/YZZ全域尺度；原unit-det Schwartz非整shell首权恰d(A/Ā)，不宣全局非零。 [完整证明](results/R1082-a-linear-first-ring-class-moment-from-one-mixed-gaussian-period.md)。
-
-已证明：ρ在同K之5素的两I分支赋值±1，区别任意K-radicands，故同ℓ可保研究p生成、指定endpoint primitive及整个正usual一阶lift。MS真commutators固定所有F上abelian radicals，bad下完整原点X³根与该角unit同ℓ；尚欠全局输入比较。 [完整证明](results/R1082-the-primitive-horizontal-endpoint-and-the-full-usual-selmer-prescription-at-one-regular-prime.md)。
-
-已证明：原双球在真实格中的幅为ΔfΔg，Δf单位、Δg=±(ℓ+1)/√ℓ；mid Weyl−与中心−给原Wℓ²+。全Hilbert质量后Ichinoβ=(ℓ+1)^−2、各toricβ=ℓ/(ℓ+1)²，raw双trace平方比ℓ²(ℓ+1)²。H⁺在ℓ²+17系数单位，仅判全product，指定CM投影仍待。 [完整证明](results/R1082-both-spherical-arrows-and-the-exact-local-period-factors-for-the-original-cm-triple.md)。
-
-已证明：原目标全环类与最大阶完整参考给(AℓAmax)'=unit·ℒ(Y′0)Wγ，只损固定s_p。CFJ真单侧Hom(O,Λ)与u∈ℓ⁻¹O×同时移动；rank1首权d(A/B̄)。同两depth-zero类型的Ichinoβ=1/ℓ，恢复唯一裸圈后paired比ℓ²；不省全域Shimizu/Petersson/CM尺度，不宣原矩非零。 [完整证明](results/R1082-a-maximal-order-companion-and-a-one-step-gaussian-test-for-the-original-ring-derivative.md)。
-
-已证明：不同深零角的真Borel intertwiner给全q+1方向：两I水平值1、余值−2/(q−1)，full torus保N/(q−1)。h2的paired费用仍q²N²；finite Hom维1−r/2使(3/2,−1/2)无τ1或τ2商，不能拼接单型三阶坐标。h0同型Schur费精确q²单位。 [完整证明](results/R1082-two-depth-zero-theta-factors-and-the-single-moving-torus-normalization.md)。
-
-已证明：同原CFJ Hom(O,Λ)在双W(d(q⁻¹))的真实orbital值为+q/N；非平凡两新矢compact平均读数1，恢复full裸N后线性+q。平凡角是纯St，双W=(q−1)/q、θ倍数q²/[N(q−1)]；两真实depletion三线(q−1)a_f/q²补N精确回a_f。全局固定处与非零仍待。 [完整证明](results/R1082-linear-shimizu-multiplier-of-the-complete-regular-prime-orbit.md)。
-
-已证明：137 nilpotent线与完整两32旗在满proper包中选±A0，属值相同；真实Whittaker插值无一次项，missing η±迫S_h=−(h²−1)k²X²。类型内部(M(u0)−1)输入和所有真Artin偏移给全signed三次2γh(h²−1)k³，h2单位。仍是marked divisor坐标，非指定JL eigenperiod。 [完整证明](results/R1082-a-third-angular-coefficient-in-the-full-marked-cm-divisor-with-both-slots-in-the-genuine-cuspidal-type.md)。
-
-已证明：正密度principal study ray给norm p的真g，ρ28在5的±2保持原joint ℓ处方；全cubic用d(g)=±1。对1/j7同一真值，ℓ平移等于2/p/∞联动；2转真实共轭toric线，p恰p+1温和投影且1/(p+1)单位。∞完整Sym^m保共p^−m/2；双指标尚独立，未识别global eigenprojection。 [完整证明](results/R1082-a-study-prime-principal-generator-realizes-the-complete-marked-cubic-by-a-global-translate-with-only-tame-study-angles.md)。
-
-已证明：双负137/−7研究ray仍有原regular ℓ及whole-usual首矩判据；两个p位raw Fr=−shift，真√137扭框消号，Fr²/Coleman不变。真weight1两普通根±i Z^{±1/2}分离，Z^e=−U_p²；a_{p^r}给完整m维CM q-exp格的整坐标和饱和性。BD仅给各特征0点etale，不替ambient投影。 [完整证明](results/R1082-a-distinguished-study-prime-ray-and-the-integral-cm-hecke-action-on-the-original-ring-derivative.md)。
-
-已证明：负137/−7正密度ray选(π)=𝔭𝔯5并右除同mod5 kernel的Gaussian v，g=ι(π)v⁻¹ norm p且5整单位；ℓ的v逐字固定D新矢。联合处方d𝔭=1,d𝔯=0与ρ28 primitive兼容，full cubic单位保；2共轭线、两7及137真单位、完整p/∞类型均计，不宣JL投影。 [完整证明](results/R1082-a-gaussian-prime-above-five-removes-the-extra-local-angle-from-the-negative-genus-study-ray.md)。
-
-已证明：可同ℓ要求实F单位为p^a次幂；ad⁰=χK⊕χF⊕χ−7的实际全ordinary一阶形变乘固定p^{s_F}后来自真K/F Artin族。F inert-p根不变，U_p′单位独读K。真Cartier恒等U(A·VB)=(UA)B使原C Gα与C Gβ普通输出相同，†首阶反实；不声称二output projection或原矩非零。 [完整证明](results/R1082-integral-ordinary-tangents-and-the-two-input-refinements-of-the-gaussian-product.md)。
-
-已证明：新K′=−7类数1，Pic(O137ℓ)=136标×完整ℓ圈；quartic ν²=γ真回E137。X0(32)四cusps与11/23/43 reductions证唯一max CM父的E7负部非挠；完整γ137父由GZ及固定rank≥2为挠。全部137/2/p/aux usual已核，首矩非零仍足以Sha有限；先2(1−c)后D，真全导数为2(1+c)Σγd x。 [完整证明](results/R1082-a-single-maximal-cm-point-and-all-136-flags-for-the-original-137-genus.md)。
-
-已证明：真整协变格A(y)给所有p角/∞权同一顶点数组B_t的DFT；原Gaussian q-exp同余的linked角权恰只读同一Fourier系数，不能覆盖其它角。完整G t⁻¹ adj(G)矩阵在t=1为pI，全角整分子p^m与共p^−m/2逐字保；不据单项单位给原全局非零。 [完整证明](results/R1082-the-simultaneous-study-prime-and-archimedean-translate-on-the-integral-quaternionic-coefficient-lattice.md)。
-
-已证明：固定A(z)=Σχ(b)φ(z+b/137)给Φ137:X0(32·137²)→E137/Q，微分常数仍cφ；实际两有序水平边的其余136邻点逐个对齐。Weil框经degree f搬运给εf=ε1χ137(f)，故每个Artin标签的点群等式兼容真norm、全Hall及2(1−c)先行。 [完整证明](results/R1082-the-complete-136-term-genus-sum-is-an-integral-point-on-the-fixed-twist-at-level-32-times-137-squared.md)。
-
-已证明：新ℓ split K−7、inert I、χ137ℓ=−且p^a∥ℓ−1；一侧ray对β/barβ digit=1/0，真环digit1。固定E137 split norm保两Fr，下降后−2（原136属模型+2），ℓ全H¹=0且usual首矩判据不变。χ1=νΛρ、χ2=ν(ρc)⁻¹给原γΛη及固定Λ；两theta ℓ-conductor恰1、Satake比−1为TW-distinct。 [完整证明](results/R1082-a-split-regular-ring-prime-and-two-single-prime-theta-characters-for-the-class-number-one-input.md)。
-
-已证明：固定137 split Hom(O,Λ)真双Whittaker值137/136与紧平均136/138给线性137·138/136²；恢复全136后p单位。7处完整两U不变坐标给平均1/4及+4倍数。2处保原length5旧箭和2⁻5/2 ξ+(2)^5，反旗交换坐标；全部相位明确。 [完整证明](results/R1082-the-three-fixed-finite-theta-tests-for-the-class-number-one-137-genus.md)。
+已证明：原全部136(ℓ+1)标和双方向以物理ξj/Hodge框进入固定Γ0(32) Nelson核；精确〈Θb,fκ〉=Σbij barFiFj。κ>4的cusp projection a_n=(κ−1)n^{κ−1}/(8π)Σdet=n barX⁻κ；首4κ系数给固定有理Hecke functional。壳内无穷复和不逐项mod p，原完整非零未付。 [完整证明](results/R1082-a-fixed-level-shimizu-integral-and-its-first-fourier-coefficients-for-the-complete-marked-cm-pair.md)。

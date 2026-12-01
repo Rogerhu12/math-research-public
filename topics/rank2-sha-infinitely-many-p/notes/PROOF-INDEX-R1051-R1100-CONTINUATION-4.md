@@ -445,3 +445,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：新ℓ split K−7、inert I、χ137ℓ=−且p^a∥ℓ−1；一侧ray对β/barβ digit=1/0，真环digit1。固定E137 split norm保两Fr，下降后−2（原136属模型+2），ℓ全H¹=0且usual首矩判据不变。χ1=νΛρ、χ2=ν(ρc)⁻¹给原γΛη及固定Λ；两theta ℓ-conductor恰1、Satake比−1为TW-distinct。 [完整证明](../results/R1082-a-split-regular-ring-prime-and-two-single-prime-theta-characters-for-the-class-number-one-input.md)。
 
 已证明：固定137 split Hom(O,Λ)真双Whittaker值137/136与紧平均136/138给线性137·138/136²；恢复全136后p单位。7处完整两U不变坐标给平均1/4及+4倍数。2处保原length5旧箭和2⁻5/2 ξ+(2)^5，反旗交换坐标；全部相位明确。 [完整证明](../results/R1082-the-three-fixed-finite-theta-tests-for-the-class-number-one-137-genus.md)。
+
+已证明：原全部136(ℓ+1)标和双方向以物理ξj/Hodge框进入固定Γ0(32) Nelson核；精确〈Θb,fκ〉=Σbij barFiFj。κ>4的cusp projection a_n=(κ−1)n^{κ−1}/(8π)Σdet=n barX⁻κ；首4κ系数给固定有理Hecke functional。壳内无穷复和不逐项mod p，原完整非零未付。 [完整证明](../results/R1082-a-fixed-level-shimizu-integral-and-its-first-fourier-coefficients-for-the-complete-marked-cm-pair.md)。

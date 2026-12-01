@@ -17,8 +17,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 05:55:42 UTC，main 40cf1833bb06bc7a604cdef7dfe6a53caf35faeb。
-私库：2026-12-01 05:55:43 UTC，main 9dd24d334f2a05d4ae206600c20a09188e1817b7。
+公开：2026-12-01 05:55:45 UTC，main b8eb76149bcca3b954435c5b89b290134af90ae7。
+私库：2026-12-01 05:55:45 UTC，main b508e6d7547fc14c44c56bf73f016d5ec78059b1。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -53,3 +53,5 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 ## 本轮已核并逐条发表
 
 [three-fixed-finite-theta-tests-complete-genus](results/R1082-the-three-fixed-finite-theta-tests-for-the-class-number-one-137-genus.md)：固定137 split Hom(O,Λ)真双Whittaker值137/136与紧平均136/138给线性137·138/136²；恢复全136后p单位。7处完整两U不变坐标给平均1/4及+4倍数。2处保原length5旧箭和2⁻5/2 ξ+(2)^5，反旗交换坐标；全部相位明确。
+
+[fixed-level-shimizu-complete-marked-pair](results/R1082-a-fixed-level-shimizu-integral-and-its-first-fourier-coefficients-for-the-complete-marked-cm-pair.md)：原全部136(ℓ+1)标和双方向以物理ξj/Hodge框进入固定Γ0(32) Nelson核；精确〈Θb,fκ〉=Σbij barFiFj。κ>4的cusp projection a_n=(κ−1)n^{κ−1}/(8π)Σdet=n barX⁻κ；首4κ系数给固定有理Hecke functional。壳内无穷复和不逐项mod p，原完整非零未付。
