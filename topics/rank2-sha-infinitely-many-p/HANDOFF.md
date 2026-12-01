@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:51:56 UTC，main dc775c448a8d1448305ca0638cb088e33ef2e37e。
-私库：2026-12-01 01:51:56 UTC，main 8acfb2a84fc753af46c10200400ecf6f6dae09b4。
+公开：2026-12-01 01:51:59 UTC，main 84cf66312995112b749e36de69fc3e90e277eafc。
+私库：2026-12-01 01:51:59 UTC，main d90548b0b44882b92b89ce3bd775ea28ae826658。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -36,7 +36,7 @@
 
 [四标签共同Q](results/R1084-four-label-anisotropic-quadratic-symbol-and-original-heegner-hessian.md)和[两独立三次](results/R1084-independent-cubic-entries-in-the-two-positive-slots-of-the-neutral-plane.md)在同一neutral平面给各向异性Q、T₁/T₂基；pure轴true support与完整原数组须分清。[两active全Sha](results/R1084-the-complete-usual-group-for-the-two-active-neutral-directions.md)是A⊕A∨=k¹⁰，A=k[[x,y]]/(Q,(x,y)³)长5。[物理点轨](results/R1084-exact-index-of-the-physical-heegner-orbit-in-the-two-direction-point-lattice.md)用同一J+1→J真图证M_B/Λz=k⁵；逐χ单位只用于covolume，未偷当Λ单位。
 
-[完整norm障碍](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)中δZ阶p且非p倍，每个cyclic都norm Z，完整N不能norm Z；[原标显式dual](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)η真usual并CT(δZ,η)非零，原lift b仅I b为N上usual。[四差分](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)能在冻结完整W+res S后真split指定。[指定负strict ξ](results/R1084-specified-strict-class-survives-all-proper-cyclic-restrictions.md)在Sha(N)/(pSha+Σproper res)非零且全proper finite cor=0。[原点轨三坐标](results/R1084-both-protected-classes-in-the-complete-neutral-heegner-point-orbit.md)使两Xi同N cap、无cyclic cap，并给离散Y两partial norms=Z，full=pZ。[物理overorder](results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md)真M_B=I⁻¹z；H¹全G正2负1但WC像仅Xi，mixed H真norm π³Q_C，非全M_N核。[原边际测试](results/R1084-two-cyclic-margin-witnesses-and-their-exact-local-and-cassels-tate-test.md)给δ(Ps,Pt)阶p；其usual条件是所有旧mark每个split branch可p除，通过才可用两CT值。继续实际全点格粘合与完整来源，主bad未排除。
+[完整norm障碍](results/R1084-neutral-plane-norm-obstruction-is-primitive-in-ordinary-sha.md)中δZ阶p且非p倍，每个cyclic都norm Z，完整N不能norm Z；[原标显式dual](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)η真usual并CT(δZ,η)非零，原lift b仅I b为N上usual。[四差分](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)能在冻结完整W+res S后真split指定。[指定负strict ξ](results/R1084-specified-strict-class-survives-all-proper-cyclic-restrictions.md)在Sha(N)/(pSha+Σproper res)非零且全proper finite cor=0。[原点轨三坐标](results/R1084-both-protected-classes-in-the-complete-neutral-heegner-point-orbit.md)使两Xi同N cap、无cyclic cap，并给离散Y两partial norms=Z，full=pZ。[物理overorder](results/R1084-the-physical-two-direction-overorder-and-its-entire-cohomology-image.md)真M_B=I⁻¹z；H¹全G正2负1但WC像仅Xi，mixed H真norm π³Q_C，非全M_N核。[原边际测试](results/R1084-two-cyclic-margin-witnesses-and-their-exact-local-and-cassels-tate-test.md)给δ(Ps,Pt)阶p；其usual条件是所有旧mark每个split branch可p除，通过才可用两CT值。[严格负辛平面](results/R1084-strict-negative-symplectic-plane-of-ordinary-elliptic-classes-new-at-the-neutral-plane.md)已真构造并由[同批三完整split圈](results/R1084-one-batch-of-three-complete-split-circles-supplies-the-strict-symplectic-plane.md)供应。[全M_N两边际](results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)把真实usual核精确写成F_loc/T，whole mixed cap维数1−d_N+r_C；d_N/r_C仍待同一真点格确定。继续实际全点格和原usual冲突，主bad未排除。
 
 ## 其他未闭输入与旧记录
 
@@ -52,6 +52,8 @@ E389 SS完整FixSum/同一原算子trace、O7/E17、E63、R295S、固定有限�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-three-complete-circles-new-symplectic-source-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-whole-neutral-partial-norm-lattice-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[three-complete-circles-new-symplectic-source](results/R1084-one-batch-of-three-complete-split-circles-supplies-the-strict-symplectic-plane.md)：一批三真split circles的2单/3双/1三导数给mixed relaxed全六基；ξ由首圈ω₂ moment，θ由同六原导数的xy倍组合给出，保真实old strict、全部usual与互配1/p。
+[whole-neutral-partial-norm-lattice](results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)：整个M_N的真两边际T⊂F满足pF⊂T，kernel Sha(B)→Sha(N)=F_loc/T，usual精确为所有原split branch点p除；不变边际usual像0。全norm参数d_N∈[0,2]使每mixed C的真whole cap维数h_C=1−d_N+r_C、1+d_N≤r_C≤3。

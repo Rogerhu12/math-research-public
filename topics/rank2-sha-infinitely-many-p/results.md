@@ -179,3 +179,5 @@
 已证明：冻结原Rb₂且保X₂/Z单位的真split r，完整单圈B_r的ω₂ moment恰u b₂、u为even R单位；完整第二圈全p² local互反经极化给Rω₂ B_r⊂Rb₂，非零旧norm钉住u(0)。 [完整证明](results/R1084-complete-split-heegner-derivative-detects-the-neutral-plane-new-elliptic-class.md)。
 
 已证明：一批三真split circles的2单/3双/1三导数给mixed relaxed全六基；ξ由首圈ω₂ moment，θ由同六原导数的xy倍组合给出，保真实old strict、全部usual与互配1/p。 [完整证明](results/R1084-one-batch-of-three-complete-split-circles-supplies-the-strict-symplectic-plane.md)。
+
+已证明：整个M_N的真两边际T⊂F满足pF⊂T，kernel Sha(B)→Sha(N)=F_loc/T，usual精确为所有原split branch点p除；不变边际usual像0。全norm参数d_N∈[0,2]使每mixed C的真whole cap维数h_C=1−d_N+r_C、1+d_N≤r_C≤3。 [完整证明](results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)。
