@@ -566,3 +566,5 @@
 - [Receive the full natural CG return on the selected changed ordinary tail](results/R327-all-natural-positive-CG-on-the-changed-ordinary-tail.md)：真GΓ/T97、t_A与selected Λ上，原频≥7650时全部自然CG联合<.125583，≥7750时<.073336。双特征均值、Robin、差高及全部无穷尾保留。
 
 - [同一物理端态的完整缺陷与跨两根片的真比较输运](results/R313-single-end-state-defect-and-transported-comparison-on-the-negative-root-pieces.md)：证明同一N.3物理Cauchy的有符号双端Duhamel恒等，沿真2548两特征给续接全幅差与物质导数。完整原71自然窗含两次J、均值及整外端，给19741113.552469宽上界。
+
+- [全负外域两条真实未积分物理波与二阶原始误差](results/R323-two-physical-waves-and-the-complete-first-two-primitive-defect-on-the-negative-exterior.md)：3070真格和全部2547物理seam，未积分NRO两波构造显式双校正，I与Π各自分部至原标签二原始；全ordinary反流<13.260088，完整体与seam给宽上界。
