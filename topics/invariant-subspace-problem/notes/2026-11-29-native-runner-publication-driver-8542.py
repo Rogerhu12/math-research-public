@@ -160,13 +160,15 @@ for request in spec.get("compactJsonIndent",[]):
  if actual!=request["blob"]:raise RuntimeError("metadata source changed")
  original=blob(actual)
  parsed=json.loads(original)
- if not isinstance(parsed,dict) or parsed.get("format")!=request["format"]:raise RuntimeError("unexpected catalogue format")
+ identity=request.get("identity")
+ if identity is None:identity={"format":request["format"]}
+ if not isinstance(parsed,dict) or not isinstance(identity,dict) or not identity or any(k not in parsed or parsed[k]!=v for k,v in identity.items()):raise RuntimeError("unexpected metadata identity")
  compacted="\n".join(line.lstrip(" \t") for line in original.split("\n"))
  if json.loads(compacted)!=parsed:raise RuntimeError("JSON values changed")
  before_bytes=original.encode("utf-8");after_bytes=compacted.encode("utf-8")
  if len(after_bytes)>=len(before_bytes):raise RuntimeError("no indentation reduction")
  files.append((path,compacted))
- compactions.append({"path":path,"beforeBlob":actual,"beforeBytes":len(before_bytes),"beforeSHA256":hashlib.sha256(before_bytes).hexdigest(),"afterBytes":len(after_bytes),"afterSHA256":hashlib.sha256(after_bytes).hexdigest(),"bytesSaved":len(before_bytes)-len(after_bytes),"jsonValuesUnchanged":True,"allNonIndentationCharactersUnchanged":True,"catalogueFormat":parsed["format"]})
+ compactions.append({"path":path,"beforeBlob":actual,"beforeBytes":len(before_bytes),"beforeSHA256":hashlib.sha256(before_bytes).hexdigest(),"afterBytes":len(after_bytes),"afterSHA256":hashlib.sha256(after_bytes).hexdigest(),"bytesSaved":len(before_bytes)-len(after_bytes),"jsonValuesUnchanged":True,"allNonIndentationCharactersUnchanged":True,"metadataIdentity":identity,"catalogueFormat":parsed.get("format")})
 if compactions:
  compact_receipt=spec["compactJsonReceipt"];valid(compact_receipt)
  files.append((compact_receipt,json.dumps({"session":SESSION,"utc":now(),"sourceCommit":rec["after"],"method":"remove only leading spaces and tabs on LF-delimited valid JSON lines; preserve every other character","mathematicsExecuted":False,"files":compactions},ensure_ascii=False,indent=2)+"\n"))
