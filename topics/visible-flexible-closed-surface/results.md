@@ -1,5 +1,11 @@
 # 结论索引
 
+- [R450：同原R395共向闭族的第二次完整物理严降](results/R450-second-cooriented-waist-physical-refinement.md)（已证明，未1ppm）：261个真实XYZ方向、12步得2aec，自己全U<.100128290644<亲父736d真L>.10017217334496，自己真L>.09635324831454；全r=.3833管、D≤3.830712720432、5%材料与δE各自已付。该次整数三网属亲父R448，R450自己三帧继续。
+
+- [R449：同b11c全时正圆周法曲率的准确标记环领](results/R449-positive-variable-curvature-exact-moving-marked-annulus.md)（已证明的有边族）：全f∈[.1,.2]准确同g与闭圈、裸κ<.117794，连边界法锥的reach≥.74；两识别中心端弦缩>5.17709e−6。完整闭接、5%材料及全域误差仍须各自证明，不借有边管。
+
+- [R448：恢复整平肩同向后的完整闭族严格下降](results/R448-cooriented-material-margin-graph-and-closed-refinement.md)（已证明，未1ppm）：真实736d全U<.103437141418679<共向亲父4775真L>.12279814842892，并低于R445自身真L；完整r=.3833管、D≤3.830456287935、5%材料、δE与整正K平带同号均付。三真STL<3.76MB且各整数嵌入过，仍仅runner临时实物。
+
 - [R447：四个局部可动Frenet标记与同b11c的两次完整闭族严降](results/R447-four-locally-movable-frenet-marks-and-closed-refinement.md)（已证明的指定外域族，未1ppm）：原13b7→00e5→8250未动域接同四真实标片，完整误差先严降到U<.003807025081，再到.002383251934463；后一真L>.00227423798102。自身reach≥59/160、D<3.687451445、δmat>.18691265489、δE>0。局部过渡全误差<.580ppm不冒完整1ppm；独立runner新实体/三网在复建，异实体须自己回执。
 
 - [R446：同b11c整标记环领的有限准确Frenet等距运动](results/R446-finite-frenet-isometric-marked-annulus.md)（已证明的有边族）：全B∈[0,.477]准确同g，Dyson有向射击付唯一根、闭合和完整标记邻域刚移；自身reach≥.405，识别标记端弦真变化>2.06025e−6。四剩余闭域及5%材料门仍待，不转借有边法管。
