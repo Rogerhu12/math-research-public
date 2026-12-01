@@ -1,0 +1,16 @@
+# Releasing the material inner equator in the finite D2 waist
+
+The old compact Cartesian directions had zero position, first derivative and second derivative along the inner equator. In the actual V8 finite parent `9603e9ffc568a7769a86ef804a75efa293a46b1d14d6a6687babf566ad6bb6c7` this leaves a visible rim strain. This experiment changes that physical rim on the original R395 metric. Its new native three-coordinate archive is `221df1fa71782a592bcbf515396bbebc73beb8f502bac02b467d4b604b99df91`. These hashes identify a separate pair of fields from the R450 chain.
+
+In the lower inner-wall chart J3, let the native radial variable be (t), with the inner equator at zero. Replace its rim P, P_t and P_tt by the original circular values. In world cylindrical coordinates at the material angle the requested triples are ((.45,0,0)), ((0,0,-391/160)) and ((-1.8,0,5/2)). For each Fourier coefficient lift the three differences using the quintic Hermite cardinal functions with their first two jets zero at the opposite end. Add .92 times this lift over width .5 and .08 times the lift over width 1. The two widths end at actual radial knots. Each correction is restricted to its own width. Both vanish through order two at the flat seam. The reflected upper chart is reconstructed from the lower chart by the existing D2 identification. At the equator the horizontal position and acceleration have odd angular parity and the vertical velocity has even parity with acceleration (-400/391) times that velocity. The real quintic construction has the requested circular rim two-jet. In the finite archive ordinary binary64 rounding is included.
+
+The two evaluations below differentiate the fixed finite Fourier/Hermite field through all six spatial jets and apply the existing physical graph with curvature coefficient .024, outer/inner cutoffs .54/.55 and height 1.196. They cover J3 at phase zero. The other charts and four static marks do not change. Each radial grid includes both endpoints in addition to the listed staggered interior rows. Angular offsets are fractions of a cell.
+
+| Interior radial nodes × angles | Angular offset | Parent Gram peak | New Gram peak | Parent max abs principal curvature | New max abs principal curvature |
+|---|---:|---:|---:|---:|---:|
+| 96 × 192 | .37 | .0942173914851 | .0928751745794 | 2.51827465891 | 2.47189503346 |
+| 127 × 251 | .183 | .0942552074128 | .0928757908478 | 2.51918889988 | 2.47230505439 |
+
+Both grids sample interior radii ((i+.38)/n). The finer grid measures the rim peak .0439288429797 in the parent and at most (2.23\times10^{-16}) in the child. The child's peak is in the interior, near (t=.74315). Its size is consistent between the two grids. A new directed whole-field Gram and tubular-neighborhood certificate would be required for a strict all-domain claim.
+
+The source `scripts/3f95_short_waist_d2_circular_inner_rim.cjs` was committed at `6bb9987a23c17da7132b0351f7f1eb863a8dc83c`. Its CLI takes a finite three-coordinate input directory, an output directory and the complete expected parent SHA-256. It checks the coefficient bytes against the identity file and records the actual result, source and weights in the new identity. Four-coordinate graph-plus-independent-height archives have another layout.
