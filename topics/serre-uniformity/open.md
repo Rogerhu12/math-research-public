@@ -6,6 +6,8 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## 实际角数与相邻位的新增约束
 
+[R1709](results/R1709-original-reverse-Mobius-point-integral-primitivity-for-all-prime-indices.md)在原四固定d、全部各自充分大r,p及混合分母号下，反向P_A在变动二扭的完整有理MW格整本原，不假秩一。真实Hessian恰±rG并给2hat h(P_A)=r²hat h(G)+O_d(1)；大素一次/三次除点的立方传递及固定小素Lattès三盖Faltings先迫整除指数n|rad(Z)²。奇重分母给(3p/2−2)Σ_odd m_i logi≤(2r²hat h(G)+O)/n²+O；若n>1，某i|n的原G约化阶r迫n≥(√r−1)²，与前式矛盾。故n=1，无r/p窗；另一扭的β_F指定局部值仍待。
+
 [R1707](results/R1707-original-CM-central-value-squarefree-twist-lower-bound-and-Prym-saturation-window.md)同一β_F≠0在中心L≠0时经完整CM秩零BSD和交替Sha配对给p²|#Sha，全Tamagawa乘积保留。固定5/7的统一挠界、真实极小实周期及BH本原扭估计给D≳p^(16/7−δ)，另有有效Dlog(2D)≳p²。与1704奇切触预算合并，在r²hat h(G)/p²≤(16/7−δ)logp的增长窗，原同扭四方向pⁿ像为(Z/pⁿ)⁴，或同一L中心为零。负根数、全中心零及窗外均保，四方向不冒充β_F。
 
 [R1704](results/R1704-original-common-flex-height-and-effective-denominator-and-tangency-budgets.md)原t_S=X(T_S)³恰在C₃陪集三尖各有六阶极；显式(x−x(C₃))⁶消极使h(t_S)=9h(x(Q−B))+O_d(1)，经真十二同源得各hat h(T_S)=r²hat h(G_d)/4+O_d(1)，四条线等长正交。若同扭点格p饱和失败，Q₈迫四点皆真p除。无剩余p挠的原分母集合B满足pΣ_Bm_i logi≤r²hat h(G)/p²+O_d(1)；其它真奇切触或无挠位的完整重数满足Σ_Js_q logq+e_p logp同上界。两预算不相加，r=p时B全空；普通p偶深不偷消费，未预设任一左边足大。

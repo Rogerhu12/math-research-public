@@ -55,3 +55,10 @@
 - [R1707](results/R1707-original-CM-central-value-squarefree-twist-lower-bound-and-Prym-saturation-window.md)同一β_F≠0在中心L≠0时经完整CM秩零BSD和交替Sha配对给p²|#Sha，全Tamagawa乘积保留。固定5/7的统一挠界、真实极小实周期及BH本原扭估计给D≳p^(16/7−δ)，另有有效Dlog(2D)≳p²。与1704奇切触预算合并，在r²hat h(G)/p²≤(16/7−δ)logp的增长窗，原同扭四方向pⁿ像为(Z/pⁿ)⁴，或同一L中心为零。负根数、全中心零及窗外均保，四方向不冒充β_F。
 - O1独审、root全文与BF/BH原定理及Addendum终核。极小全实周期≥c_d/√D，全局有限Sha的实际p²整除给大小下界；有效估计来自正根数Mellin，增强3/8来自固定f任意本原χ，允许共导子。δ/2留裕量，普通p奇切触在同一1704预算内合法消费。
 - R1706已单推7e24b9dbd5f26c1384ab5ea798402847922b95a4。H/open全文前态归档保全部旧式和pins；中心零支继续换输入，O0–O6全OPEN。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1709 原反向点全整数本原
+
+- [R1709](results/R1709-original-reverse-Mobius-point-integral-primitivity-for-all-prime-indices.md)在原四固定d、全部各自充分大r,p及混合分母号下，反向P_A在变动二扭的完整有理MW格整本原，不假秩一。真实Hessian恰±rG并给2hat h(P_A)=r²hat h(G)+O_d(1)；大素一次/三次除点的立方传递及固定小素Lattès三盖Faltings先迫整除指数n|rad(Z)²。奇重分母给(3p/2−2)Σ_odd m_i logi≤(2r²hat h(G)+O)/n²+O；若n>1，某i|n的原G约化阶r迫n≥(√r−1)²，与前式矛盾。故n=1，无r/p窗；另一扭的β_F指定局部值仍待。
+- O1§§1/3/4、global全文独审，root全文和R1697局部源终核。k=ℓ/ℓ³逐素支付立方值、Hessian与固定群；小ℓ三盖亏格(3ℓ²−1)/2的Faltings例外仅依d。固定A的解扭高度及同一全局[2]R求和保全奇重质量。
+- 最后以原M_d(F_i)的真实r阶消去所有r/p限制：任n>1有n≥r/2，右边固定而左边≥(3p/2−2)log(p−1)。P_A的整本原性不等于另一平方类β_F的局部非零，也未排原完幂。R1707单推e55e5df09c22f6888de77470f3eb7b6d76063ed9；H前态逐字归档。继续正向原点和指定局部门。无数学程序。
