@@ -78,7 +78,7 @@ root于2026-12-01T08:53:42.868665+00:00在公共Actions临时partial sparse clon
 
 - Run159实际S=A bab735a6d7d488932ee7488bfeceec4d433ee1fb，唯一首launch子C61d1080e0affccd3ca1c73e96c8fd1e30609a82b；bootstrap46596906594/job142468163942 success并07:15:55真实CLI派发design46596944893。十二原worker已运行，完整源/预算不变，尚无冻g或质量结论；详[真实首启](notes/2026-12-01-run159-original-twelve-branch-launch-and-run158-frozen-progress.md)。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull f31ceca0bfb969938d986ab61e1b06afca3af207
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 1793f2389b7c70e628805c6d0a029f7014687ad5
 
 - **R1255/Run161。** 真四阶world-germ证明及三完整科学件在位；十独立行政件159023B发布，三独立S/A/O、全原父/六member/真实producer绑定。264列/23496系数、40/160/640位、32256全盒×98方向原预算不减；159尚无F3，161仍INACTIVE。两相嵌入条件、全reach/宏幅/floor仍未付，见[完整执行合同](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
