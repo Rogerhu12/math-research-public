@@ -70,3 +70,9 @@
 - 真实N5+P3/P4+N3/N4成同K R6/S9，g3=-q0X5+b3X4−4r0X3−8X2仍实际第三列。只正清17实际分母，完整齐次Sylvester声明6/9及全部adj保所有降头/∞/nil；θB³H_AB是实际父乘子界，不从余式系数猜幂。C图用完整t,m,δ,D,q*,χ,Γ/θ真交换，两个θ的五次单位组合和原(A−2)(A+6)给Hwt=H2B H2C H−6B H−6C普通来源，无新det/norm/最高头逆。
 - root逐项重收(m,t)=(5,4)mod7的b/c/V/J/F/D/q*/χ/θ/ρ/C0/C02/C01表；完整重乘两R6、两S=dT+(... )R、两首T除式，并核两N5在u=0的常数和v系数。尾短除至5/2和固定d/e Bezout均保，六/九最高头5/2与6/5非零；C图(3,2)真换回原点。故四纯参数多项式分别非零，整环乘积非零；不称独立于全七余式或物理解。原R/S、四Hj/Rell、P6…15、N6…10、五mean、实际尺度及4218 r2C二阶费全同点，继续N6/N7高源。
 - 4221已推main6b5b4693aa4d4eee6528c7b9c1a6e2107098acd5/08:40:25.066885，真pull/read4b1ba7c61a9c934896474550640c3a1db3911b19/08:40:20.871744，两README未变，题196758310B。C66纯proof/4220完整失败回执已存；私库最近08:17:04/read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b/规则QUEUE准。general𝒟0和strictsum2整临界源继续，旧失败/闭支不回播，普通ISP完成标准未达。
+
+2026-12-01 16:57 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4223 canonical10818297fab615df6c3e4e56440d13005ccec6f5，18825B/921/SHAd3ca49b8cd38352b7be774196f1504c4751afa483d34ec9d15f3dbfe7680cd60。root全文读原c2ab921行并精确单点换4216已刊引用4452575，其余数学字节同；0数学程序/import/AST/FIRST。手核额外P1跨块Ev LE、Λ/A/B/C及完整Djet²/P3平方；不是从约化点删nil。
+- 同一xb三查询Fb/Db/Hb²分别返原P1/Δρ/T30²，sb由旧AΛ恢复，tb保平方与原P3耦合。固定Db,TDb,T²Db,Hb²四列，七步H正乘伪除及adj(C)e0给detC普通源；H=K44、所有降头/非约化层不反。root手核Sym5(M3)全六列、所需K'查询列、实际三点K/κ/ρ/s/t、全原P2/P3、四余式/4×4行列式及H7倍率，mod7det4。只证保留基u,v,xc,xd,w非零，未证与既有位置/mean独立或原图有限/空。
+- 4219 Djet开图及整临界原三jet均保；原Nw一次、三mean首一QX、全35行、实际4K(W,W)自项/二次Gram费及全公共尺度继续同点。未付ℓ1/最高头不迁单位，不拆A+XB，不把Tb平方或Djet平方取根。geometry续整个互补分量不反Djet的实际b列P1…5依序恢复；general Dcal0全原m/p及两头稿待续核，p0真N6/N7高源继续，无旧运行重放。
+- 4222实际mainbfff88801e968aa3dec399f21941adc54aaa8e3e/08:47:52.481083，真pull/readd230907e5d253ebc90060734d10cc4e951b81852/08:47:48.338387，两个README不变，题196833050B。私库08:17:04真read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b/规则QUEUE准；新0857只读真实pull已发helper4df0e1752dbab39ef299a5c71b1141efdac50f13待回执。普通ISP完成标准未达，继续open。
