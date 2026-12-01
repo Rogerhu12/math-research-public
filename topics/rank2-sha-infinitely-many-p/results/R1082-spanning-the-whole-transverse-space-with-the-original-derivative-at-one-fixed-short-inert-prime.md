@@ -1,5 +1,7 @@
 # Spanning the whole transverse space with the original derivative at one fixed short inert prime
 
+**2026-12-01 后续加强。** [原浅素数上的完整二面体对偶计算](R1082-dihedral-duality-gives-the-full-transverse-finite-norm-even-at-the-original-shallow-inert-prime.md) 已把下文保留为未知的真实横截局部长度确定为 $h=p-1$。本篇三槽张成证明只使用原已付下界，仍独立有效；无需改变已选短素数。
+
 **已证明。** 先固定原短惯性素数 $t_0$ 及其阶 $p$ 环类域。保留这一素数和原属迹与两个水平旗，改变正则字符，可使原 $t_0$ 导出类在最先允许的槽上的实际取值张成整个横截 Selmer 空间。对其中一个预先给定的类，只需在初始正则圆之外加入一个正则阶 $p$ 字段。这一结论允许 $p\parallel t_0+1$，不要求抬高同一短素数的惯性深度。
 
 Let $E=E_{137}$, $K=\mathbf Q(\sqrt{-7})$, $k=\mathbf F_p$, $V=E[p]$, and $S=\mathrm{Sel}_p(E/K)=S^+\oplus kZ$ with $d=\dim S^+$. Fix a strong inert prime $t_0$ from the original short supply with both a positive ordinary evaluation and $Z(t_0)$ nonzero. Choose a least-depth regular circle $J$ with primitive residual $u$ such that $u(t_0)\ne0$. Such a center exists by the full attained span of ordinary primitive classes, since the positive evaluation is nonzero. Write $\eta$ for its character, $r=w+1$ for the minimal full parent depth, $e=p-1$, and $z$ for the centered uniformizer. Use the existing strict margin $r+3<e$. The original signed parent and its $t_0$-daughter mean the complete traces, retaining both $32$ flags and all original genus and Hall terms. The fixed-prime choice and its actual divided daughter are those of [the two integral point readings](R1082-the-specified-short-inert-circle-and-a-least-depth-regular-circle-give-two-integral-point-readings-of-the-same-derivative.md).
