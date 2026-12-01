@@ -1,0 +1,68 @@
+name: R935 solve the full eight-curvature-cap stadium with two mobile witnesses
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-eight-curvature-caps-and-two-mobile-witnesses.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-eight-curvature-caps-and-two-mobile-witnesses.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-eight-curvature-caps-and-two-mobile-witnesses.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install locked scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the actual H48 four-hill return and its original pole witness for comparison
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cfg="$PROJECT/computations/run-r935-eight-curvature-caps-and-two-mobile-witnesses.json"
+          artifact=$(jq -r .parent_artifact "$cfg")
+          sum=$(jq -r .parent_sha256 "$cfg")
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o parent.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip"
+          echo "$sum  parent.zip" | sha256sum --check
+          python - <<'PY'
+          from pathlib import Path, PurePosixPath
+          from zipfile import ZipFile
+          out=Path('parent');out.mkdir()
+          with ZipFile('parent.zip') as z:
+              for name in ('summary.json',):
+                  matches=[i for i in z.infolist() if PurePosixPath(i.filename).name==name]
+                  if len(matches)!=1:raise ValueError('expected exactly one '+name)
+                  (out/name).write_bytes(z.read(matches[0]))
+          PY
+      - name: Release the complete disks, carry true material features and fit all Cartesian directions
+        run: |
+          python "$PROJECT/scripts/r935_solve_the_eight_cap_stadium_on_its_fixed_initial_tensor.py" --config "$PROJECT/computations/run-r935-eight-curvature-caps-and-two-mobile-witnesses.json" --parent parent --output eight-cap-stadium
+          sha256sum eight-cap-stadium/summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain measured shells, independent points and the complete controls
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: eight-cap-stadium-${{ github.run_id }}-${{ github.run_attempt }}
+          path: eight-cap-stadium/
+          retention-days: 7
+          if-no-files-found: warn

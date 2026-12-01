@@ -14,7 +14,7 @@
 
 旧800b/f2ee/0643708a各自原参数、已付网、费用、接受/拒绝和全部未闭合子问题逐项移存在[已登记子问题](open-r935-r940-registered-subproblems-20261201.md)，不合步、不重做。H38真46与H39→H42真36+30/1钟分开；H47从后者全真空间与保存径表接闭端经线，必须同一场解决三Gram、两jet、真实径路、双球、双谱和材料幅。
 
-[单面正K预算](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)已排427e及6c85两个固定g的指定P/Q半转，任意C²精确等距浸入也不可能：真下径加原side至全上缘R<3.672，上面μ/(2π)<.11而指定L>4.129。此不依赖硬盘、母像或reach；没有1e−6误差排除。H49未实际请求，转H50上下各四宽丘的独立新g，初态/图点/标识/厚度/全时XYZ另做完整证明并实求。旧纯母硬盘的定性间隙与错南极实际读数保后文及原note。
+[单面正K预算](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)已排427e及6c85两个固定g的指定P/Q半转，任意C²精确等距浸入也不可能：真下径加原side至全上缘R<3.672，上面μ/(2π)<.11而指定L>4.129。此不依赖硬盘、母像或reach；没有1e−6误差排除。H49未实际请求。[H50八丘真母](results/R935-eight-intrinsic-curvature-caps-and-two-free-material-witnesses-on-a-closed-stadium.md)定独立7df575f1…g，上下(±.46,±.52)四宽丘+原下凸四标，初reach>.509/D<5.06。两标必须用实际Hβ=H+f(wβ)，全marked像由全域径向diffeo真实携带；只钳两个值与一个首标距标量，其余一阶/二jet/盘邻域自由。单面正K/(2π)>.20，内距R>3.50使旧整面门不排该新g。七件真实10种开场及同一XYZ/三Gram/双球/两极法持续，半转材比>.30652，初时定性δE另证；全时reach和完整同g仍须实际求。旧纯母硬盘的定性间隙与错南极实际读数保后文及原note。
 
 ## 3. R940B：B11真实固定初g的两条路径
 

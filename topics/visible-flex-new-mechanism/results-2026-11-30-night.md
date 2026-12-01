@@ -139,3 +139,5 @@
 - [真实材料圈的有向Gauss面积及法向弧误差](results/R938-signed-Gauss-area-on-a-closed-material-loop-with-a-normal-arc-error-bound.md)：每边严格误差−2log cos(l/2)，配真实reach和材料弧长可连续使用。
 
 - [能量文§5全位置正尺度](results/R940B-energy-preserving-evolution-of-the-actual-closed-position-by-a-material-angular-velocity.md)：ε确保全时定义和原初形，改后曲率/球/幅仍在实际位置重测。
+
+- [八曲率丘与两个自由材料见证](results/R935-eight-intrinsic-curvature-caps-and-two-free-material-witnesses-on-a-closed-stadium.md)：独立新初g与全初厚度，实际穿丘点值/四标随动；同g全时求形另做。

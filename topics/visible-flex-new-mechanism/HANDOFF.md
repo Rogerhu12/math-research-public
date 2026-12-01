@@ -31,7 +31,7 @@ H47六源mapc0af7f4a直接全部真66与保存径表，每材角三向端闭合�
 
 H48 run46553305367各70单位/27442699341及50885461812ns，独η59.082285；新丘旧南极法线写错，负球不能反驳母reach。完整固定母+双硬盘非零旋转的精确g及误差趋零已定性排，无1e−6数。
 
-[单面正K门](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)：任上缘A有d_g(Q,A)<3.672，上面μ/(2π)<.11，故任精确C²同g浸入|P−Q|≤R/(1−μ/2π)，与指定半转>4.129矛盾。此排427e、6c85两旧g的指定两标动作，含任意XYZ，不需reach；不授1e−6近g排除。H49未实际请求；转H50上下各四宽丘新g、放开盘仅留必要材点，原几何/标识/全时导全部重读。
+[单面正K门](results/R935-the-positive-curvature-of-one-face-bounds-the-separation-of-the-two-stadium-witnesses.md)：任上缘A有d_g(Q,A)<3.672，上面μ/(2π)<.11，故任精确C²同g浸入|P−Q|≤R/(1−μ/2π)，与指定半转>4.129矛盾。此排427e、6c85两旧g的指定两标动作，含任意XYZ，不需reach；不授1e−6近g排除。H49未实际请求。H50七件map729ed25e，独立新g7df575f1…上下各四丘(±.46,±.52)，初reach>.509/D<5.06，完整同g仍求。真实图点±(wβ,H+f(wβ))，只钳两值，原下凸/四标全随Ψ运输；首奇异标距只保一个标量，完整初一阶XYZ仍自由。10种真实开场/全3Gram/双球/真实极法及独立留出；旧H48只读一原坏pair，不作新g父。
 
 全材料短族与任意ε的上Gram平滑族保原证明，允许塌缩不授下Gram/嵌入；一般改终弦或改g继续求。
 
