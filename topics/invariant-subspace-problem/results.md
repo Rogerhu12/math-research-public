@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **m0平方零面：真实N3/P3、六列Gram普通付款与非零纯A平方来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-odd-trace-true-third-sources-six-column-Gram-and-pure-position-cover.md)。保ν²全部线性费用，真实六列det单位经g=A+νB付五列Gram与G；同K完整normal二次保simple∞，两真导数余商定义非零R_A≤62。全原差给R_A²成员，纯A基≤124；不计其余变量/不称整图有限空，0执行。
+
 - **整个平方列JΦ的全部有序必要位置有限，保全部平方厚度** — [R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md](results/R150-appendix-essential-four-unit-four-reduced-points-square-column-entire-face-actual-paired-polar-Hankel-ordinary-compatibility-and-finite-ordered-position-core.md)。实际成对极式→Hankel固定Ω普通相容，原K有限手表与两个Gauss论证证Ω不含不可约k；固定115阶伴随得非零R(w)≤2080、R²完整原返。全重数/支撑Fitting/r6/24根给纯位置core≤599040，条件χ0旧≤768另保；不计权/五幅度，不声称原图空，0数学执行。
 
 - **整个p0的F=m原闭面已普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-equal-first-and-second-means-seven-original-ordinary-exclusion.md)。4194唯一七原全返：27低身份、gcd8而固定S16成员、全部QQ[m]ordinary身份。原支持及六低矩阵回填b半，真实BC运输返c半，与已证S2整面乘积经完整N2合并，1∈(I,p,F−m)；保nil与原均值头，仅p0付新增头，不称整个311或ISP完成。

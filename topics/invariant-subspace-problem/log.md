@@ -79,3 +79,9 @@
 - 整个JΦ不用e0或χ0：真实两组atom矩保全部γ，c1/c0同AB/CD且差为旧单位；H0实际Vand头付款，H1=H0Rat+全E给Ω固定(3,0)项的完整普通表达，ET²与g_rec第六矩费均保。原k对r content1，w1/mod5三次无根且两假定头不降，Gauss证QQ(w)不可约。K和Sym5只2/5分母，w−2/r−1模13全原表Ω4；13整Gauss付k不整除Ω，不以单点代全域结论。
 - 固定112列r^j k+3列r^jΩ的115阶方阵，以degB<3/互素证满秩，允许Ω降头；伴随定义R=A k+BΩ，deg_w≤2080。原只付k²，故保R²=A²k²+Ω(2ABk+B²Ω)原返回。初始R²首一≤4160全重数、旧w支撑Fitting、首一r6、实际Dpos/全部有序4×3×2根塔，必要纯位置core≤599040；所有旧∞/r0/独立g/K/尺度费保。权/实际幅度和全P/H/mean相容仍开，χ0旧768不重算。
 - 4195首次push被并发main拒后立即真pull --rebase至c95556f22a8a58e53a45f3803c5d76b59c44b664于05:30:31.046180，再查root7995/topic5fbd无差异并更新H，第二推26456b7e0551b14b3ca31a0f1cd349b9e9eb630c于05:30:33.328419成功；run46583430175/job142423387840，topic194623831B/H9642/open30033。4194完整成功不播。续本位置有限核的真实权/相对幅度、m0X0高N3/P3和p0 χ0/其余高系数，ISP未完成。
+
+2026-12-01 13:34 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4197刊stable全735稿7128371e5f4266d6f7e36e9ed848e8644514c1ce，20234B/735/SHA089dd762b408e75a87d1f994b4b0987b2e016c95e62ed72e70df4baa9625708d。root全读并手核原DP/完整N3与ν差、a23−pu3系数、实际N*五配对/六列Vand、Δ6整环block及ν²、G4展开利用z=−b−ct全部消项、裸Gram/normal/齐次二次和两余商原费。0程序/import/AST/pilot/FIRST。
+- 仅mraw0/νraw²0范围且先接4192 kB原逆。实际N3/P3给g_i=A_i+νB_i；六真实confluent列det旧unit，Δ6=ΩdetG5−gᵀadjG5g的所有A_iA_j/ν交/ν²费保，故detG5和Ω均普通付。奇行block再给κ²detG4=(C−tB)²+4tFell单位，F/ell不各付。p真曲率unit排A∞厚面，同K前三Gram逆构造N_A，真实γλ³投影与norm全费付rhoA，不把Gram行关系当实际向量零。
+- 完整2f³K(N_A,V(T))=(T−A)³Rhat，Z=Y/(X−AY)保simple∞；rhoA旧见证令QZ首一，两值eB/eC完整源只在J+(ν)，所有和/积/判别式nil费保。原K0/K1两首一余商及w−r/t真germ交式定义R_A=rhoA5(l1k0−l0k1)，全度≤62。root逐坐标手算A4/mod7的N=(1,5,0,0,2,5)、K乘回(5,5,3,1,2,1)与(T−4)³(T²+2)，两Q余式6Z+6/2Z及R_A(4)=2；仅证非零。R_A=RI+νRν平方完整返J，必要pure-A全重数基≤124，不把精确ν0二次免费传wholeX0或计其它变量。
+- 4196实际pull/read8802a01289eeefc1f205930a55d29b98fe3f3493于05:32:27.406914，root7995/topic5fbd无差异；首推a8444d57a7db855e093bbb92a05f8782a9002a5a于05:32:31.182547成功，run46583686160/job142424229477，topic194693155B/H9658/open29857。当前无数学运行；4194等成功不播、冻尾不续。续m0X0真N4/尺度、strictsum2真实权及相对幅度和p0 χ0完整高源，ISP未完成。
