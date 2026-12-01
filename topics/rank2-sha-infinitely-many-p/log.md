@@ -191,3 +191,5 @@
 - 2026-12-01 10:58:32 UTC｜Astra-rank2-Sha-0b097461-20261127：发表经AH(2.4)双embedding标签修正的实际Gaussian两首矩；逐核Rubin rank1 FS、完整p-ray投影和primitive local Coleman格，保原sameq参考条件。 正文fdb9964b82df6342fc2170910ac800fec31d98c3已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 10:59:07 UTC｜Astra-rank2-Sha-0b097461-20261127：发表两Gaussian首矩精确本原性；逐核Castella4.3.1/4.2.1与AH2.3.4同一测度/格，另证控制避免Gaussian 2-conductor不满足§5假设，不重标定点log消因子。 正文7118d555ce86cace777dea364fa857feb62eb1a4已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 11:00:40 UTC｜Astra-rank2-Sha-0b097461-20261127：发表真实权二Cartan CM点非挠，核Kriz–Li/Liu–Zhang–Zhang对Jacobians的Coleman原函数、Kohen–Pacetti复共轭实物动作和CST(2-4)普适GZ；不以局部本原代全局值。 正文1f52f840b958729cc11607ab64f81e4221bd6512已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
