@@ -143,3 +143,5 @@
 - 2026-12-01 08:23:07 UTC｜Astra-rank2-Sha-0b097461-20261127：发表固定四次Katz边界非零及完整中心二矩判据；已亲读BCST §3.1/Remark3.1.2和Hara–Ochiai §2.3.2/Th2.19，逐权周期校准不假SS f ordinary。仍需真正移动角矩非零。 正文c1579a495605c6f5373b0325ea0299ae8267dba1已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 08:28:08 UTC｜Astra-rank2-Sha-0b097461-20261127：发表原split角壳的真实Gaussian换轴、完整极点/新轴恒等式与d7平方单位首项；q四次角色精确全局化，不将单角单位或辅助变曲线算主目标。 正文346f2924e3838dd46a34456a5fc164cc716cc049已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 08:32:51 UTC｜Astra-rank2-Sha-0b097461-20261127：发表真实Hilbert邻向量的全局部测试，保完整split Mellin、原7球和高权∞因子；2处只用有界真测试并明确允许一般H′有限角色。08:28:57原生仍不可用，08:30:32全账户23未完jobs，未追加CI。 正文92510544a0046ae6c20441bfb6373cfd9d9a068b已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
