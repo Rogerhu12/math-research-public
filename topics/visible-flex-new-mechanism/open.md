@@ -86,6 +86,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [四真核与三simple ray的厚输入](results/R935-four-prescribed-regular-modes-on-a-thick-meridian-retaining-three-simple-mixed-rays.md)：中央3/13加远离15/17两井，四Miranda真同核且去≤88其余有限角；加权border/parametrix给W1/W2和七quartic系数收敛。三原真实affine输入各保reach>.1D；两次模cubic pairings非零仍欠，未获全六阶或宏等距。
 
+- [九四模候选真重算](results/R935-searching-for-two-secondary-cubic-couplings-on-the-same-four-mode-meridian.md)：H106真三root输入，9维正解析profile，四固定Sturm序号HF Newton，576/6→1152/6.5→2304/7各重新修g与12+0真quadratic/七quartic/所有ray双符号cubic；失败全保，浮数候选不当四核/六阶严证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

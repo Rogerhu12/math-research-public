@@ -636,3 +636,5 @@
 - [双次级核的无pole六阶充分条件](results/R935-two-secondary-angular-crossings-force-a-sixth-order-mixed-bending.md)。
 
 - [真实厚四模且三非退化射线](results/R935-four-prescribed-regular-modes-on-a-thick-meridian-retaining-three-simple-mixed-rays.md)：剩真实次模cubic非零。
+
+- [自身四谱/七quartic/次模pairing数值入口](results/R935-searching-for-two-secondary-cubic-couplings-on-the-same-four-mode-meridian.md)。
