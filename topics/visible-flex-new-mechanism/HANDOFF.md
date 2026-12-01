@@ -11,7 +11,7 @@
 
 每次部分克隆/实际pull（包括非快进重试）查根/题README，至少每小时；有变只读差异。每结论实际CLI push，拒绝即pull --rebase后查规则再推，不force。API仅暂存，Actions保存逐轮实际receipt；每次发布先真pull私库并查根/QUEUE。环境/限流/拒写时退避并继续数学或可用提交，恢复补交，真完成才停。本地执行失效后公开Actions持续，故障/恢复原账见日志。
 
-根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-dawn.md)、open/notes/results保原未解，不重做。
+根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-morning.md)、open/notes/results保原未解，不重做。
 
 ## 当前完成标准
 
