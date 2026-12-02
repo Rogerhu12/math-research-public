@@ -34,7 +34,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install numerical dependencies
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
       - name: Read only the actual preceding scalar state
         env:
           GH_TOKEN: ${{ github.token }}

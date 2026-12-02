@@ -84,3 +84,5 @@
 - **2026-12-02 / R938（已证明）**：[Poisson标记腰钟与真实正则极首模](results/R938-a-Poisson-oval-clock-and-the-regular-pole-transfer-of-its-first-mode.md)、[自由Hopf极盘及全帽匹配准则](results/R938-a-free-regular-polar-field-and-the-global-cap-compatibility-criterion.md)。全时腰同g/同终标记、真球极Robin、极盘Gauss恒等及完整Gauss–Codazzi/角ODE位姿闭合均明确，实际全族仍须解。
 
 - **2026-12-02 / 实际返回（未完成）**：[四中心真实修复、全N矩帽和共同时间材料](notes/2026-12-02-actual-constrained-skin-common-material-and-moment-cap.md)：有限全皮reach/D=.09545，旧105端II虽合而Gauss/XYZ失配，共同X d3未合；各真续态/费用/hash保留，后继直接读实际状态。
+
+- **2026-12-02 / 实际完整weighted皮面（未达标）**：[真加权修复及零科学工作流恢复](notes/2026-12-02-actual-weighted-skin-and-workflow-repair.md)。12全胞试验后reach/D=.09814248、D和拓扑不变，仍不足.1；全部真权态/hash/重叠费用已存，共同材料和连续带义务仍开。

@@ -74,3 +74,5 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及实际可计算�
 105全Gauss实际终Gram15.1495、Gauss28.20、XYZ缝.863，虽端II约4e−14仍失败；接[自由整个极盘](results/R938-a-free-regular-polar-field-and-the-global-cap-compatibility-criterion.md)联合全Gauss，不再固定helical位姿。[Poisson真球极首模](results/R938-a-Poisson-oval-clock-and-the-regular-pole-transfer-of-its-first-mode.md)为并行新初g，不把首模当有限幅。新共同X d3全系数也未合，真实40阶终Gram.0374、六系数非零；接真N/D非轴参考/核诊断，不盲加同参数。
 
 旧两端实档已读出mode4最大BVP节点错误和已冻结par/q/x，只修实际线性极算子，不重原形拟合。真实62/.036全球Gram证书独立跑，只单态不代表本题。
+
+实际weighted皮面12proposal后reach/D=.0981424814仍未合；D/原有限jets/拓扑保持，必要后态已存，接真实r/权连续调参及全闭材料流。common最后2509系数只读恢复，新非轴40/50输入直接接。三新工作流YAML在job前失败、科学0，修复后继续原计划；详[回执](notes/2026-12-02-actual-weighted-skin-and-workflow-repair.md)。
