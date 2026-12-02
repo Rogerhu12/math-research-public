@@ -56,6 +56,8 @@ def main():
     p.add_argument('--verified-unit-iterate',type=Path,help='Import a separately reached unit residual-homotopy root after independently replaying all original rows and fixed physical input')
     p.add_argument('--verified-partial-arc',type=Path,help='Previously attained positive partial residual-homotopy state for this exact high affine native center.')
     p.add_argument('--partial-attempts',type=Path)
+    p.add_argument('--same-height-unit-continue',type=Path,help='Continue the genuine M48 unforced fixed-height Newton system from its funded last iterate, with original all-row rechecks and no fixed iteration limit.')
+    p.add_argument('--free-height-from-reduced',type=Path,help='Solve true unforced annular rows with all common H free, starting from a separately paid fixed-H unit trial. The output H must be imposed on a freshly solved shoulder.')
     p.add_argument('--reduced-physical-nodes',action='store_true',help='Eliminate all original nodal radial derivatives before nonlinear residual evaluation; try the unit equations and independently continue their retained midpoint/BC source.')
     p.add_argument('--arc-steps',type=int,default=90);p.add_argument('--arc-attempts',type=int,default=128)
     p.add_argument('--arc-length',type=float,default=.003)
@@ -174,6 +176,30 @@ def main():
         y,v=np.split(u['state'],2,axis=1)
         rz,dd=assemble(md,t,u['state'],1.);assert dd>0 and float(np.max(abs(rz)))<a.tol
     x=np.c_[y,v];base,domain=assemble(md,t,x,1.);assert np.isfinite(base).all() and domain>0
+    if a.same_height_unit_continue:
+        assert a.fixed_angular_completion and a.boundary and a.rim_shoulder and not a.rim_vector
+        assert not a.verified_partial_arc and not a.reduced_physical_nodes and not a.verified_unit_iterate and not a.free_height_from_reduced
+        from fixed_native_kept_unit import solve as kept_unit_solve
+        x=kept_unit_solve(md,t,a.same_height_unit_continue,a.out/'fixed-height-unit',a.field,a.geometry,key,
+                          a.boundary,a.fixed_angular_completion,H,a.tol)
+        base,domain=assemble(md,t,x,1.);assert domain>0 and float(np.max(abs(base)))<a.tol
+    if a.free_height_from_reduced:
+        assert a.fixed_angular_completion and a.boundary and a.rim_shoulder and not a.rim_vector
+        assert not a.verified_partial_arc and not a.reduced_physical_nodes and not a.verified_unit_iterate
+        from fixed_native_free_height import solve as free_height_solve
+        reference_H=H.copy()
+        x,H,new_binding=free_height_solve(md,t,a.free_height_from_reduced,a.out/'free-height',a.field,a.geometry,key,
+                                          a.boundary,a.fixed_angular_completion,reference_H,a.tol)
+        md.H[:]=H;ck.H[:]=H
+        target=dict(metric=key,target_height_hex=[float(z).hex() for z in H],source_field_sha256=src,
+                    initial_reference_height_hex=[float(z).hex() for z in reference_H],fixed_peak_hex=rim_source['fixed_peak_hex'],
+                    fixed_turn_caps_hex=rim_source['fixed_turn_caps_hex'],original_free_height_return=new_binding,
+                    original_high_native_cut=digest(a.boundary),reference_shoulder=digest(a.rim_shoulder/'summary.json'))
+        a.rim_vector=a.out/'earned-common-height.json';write(a.rim_vector,target)
+        rim_source=dict(rim_source,kind='independently solved free common heights; initial shoulder supplied peak/turn caps and seed',
+                        initial_reference_height_hex=target['initial_reference_height_hex'],actual_target=digest(a.rim_vector),
+                        fresh_same_height_shoulder_required=True)
+        base,domain=assemble(md,t,x,1.);assert domain>0 and float(np.max(abs(base)))<a.tol
     if a.reduced_physical_nodes:assert a.verified_partial_arc
     if a.verified_partial_arc:
         assert a.fixed_angular_completion and a.partial_attempts and not a.verified_unit_iterate
