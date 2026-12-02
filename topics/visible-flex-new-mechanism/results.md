@@ -291,3 +291,5 @@
 - [R938 三份旧严格厚材料排除指定终端椭圆](results/R938-the-three-strict-inverse-inputs-exclude-the-original-planar-terminal-oval.md)：完整弱Codazzi窗首肩>.25与<.099矛盾，保初态厚度，改输入继续。
 
 - [R938 真正厚的新缓入口/有界负弯参考面和完整首模](results/R938-a-thick-slow-entrance-and-bounded-negative-turn-with-an-exact-regular-waist-mode.md)：D<2.38、reach≥1/4、旧正角窗全过；首次真实三阶/条件五阶入口独立于旧材料。
+
+- [R938 真球过渡后的首Robin严格横截](results/R938-the-bounded-physical-turn-is-transverse-after-the-true-sphere-transition.md)：完整状态变化后导数<−2.9，保首模/初始厚度的多维新材料族；不预设高阶秩。

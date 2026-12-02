@@ -64,3 +64,8 @@ R520厚精确小柔性仍欠宏材.3D及可算系数；R940B/C、全Cubic真时�
 ## 新物理厚帽的完整非线性量词
 
 [R938-a-thick-slow-entrance-and-bounded-negative-turn-with-an-exact-regular-waist-mode.md](results/R938-a-thick-slow-entrance-and-bounded-negative-turn-with-an-exact-regular-waist-mode.md) 给真正不同的初g、reach≥1/4、D<2.38及全极正则k2首模。原腰条件材比>.718175/2.38>.3，但可达性未证。首次4f192/9a229/f511直接量该新材料I3与条件I5；选一个实g后不得沿flex改g。后续真实全cap方程/高频界/有限支/全时几何继续。
+
+
+## 真入口改形的剩余高阶秩
+
+[完整出口横截](results/R938-the-bounded-physical-turn-is-transverse-after-the-true-sphere-transition.md)给全帽首Robin的一个真实非零导数，足以在任意有限个小物理入口改形上选duration。它不解决I3/I5，后续用真实新帽而非旧逆材料评响应与全阶Green。
