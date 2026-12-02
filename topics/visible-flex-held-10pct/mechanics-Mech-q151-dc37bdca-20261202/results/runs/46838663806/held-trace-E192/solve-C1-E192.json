@@ -1,0 +1,241 @@
+{
+  "size": "D150",
+  "globalK": 96,
+  "M": 20,
+  "localElements": 192,
+  "activeLocalAzimuthalOrder": 10,
+  "activeDofs": 8817,
+  "fieldSupportPoleD": [
+    0.1,
+    0.4
+  ],
+  "retained": "All original symmetric K96 modes and the selected Cartesian local modes are jointly relaxed.",
+  "analyticControl": "Same C2-clamped original F90 preload, sine zero and full cosine amplitude.",
+  "initialUNmm": 155.10605141311333,
+  "initialLocalRawGradientInf": 5.814376406281691,
+  "passes": [
+    {
+      "mode": "Newton",
+      "U": 155.0914023525819,
+      "residual": 6.743143141708168e-09,
+      "numericalHistory": {
+        "initialResidual": 0.01729084482876302,
+        "finalResidual": 6.743143141708168e-09,
+        "hessianActionCenteredRelative": 1.935012282508983e-06,
+        "hessianActionAudit": {
+          "seed": 15137,
+          "centeredAnchor": 0.0002,
+          "tolerance": 2e-05,
+          "actionNorm": 2.11395928572866,
+          "coefficientDirectionNorm": 1.3037843357543082,
+          "acceptedStepTriple": [
+            0.0016,
+            0.0008,
+            0.0004
+          ],
+          "steps": [
+            {
+              "h": 0.0016,
+              "centeredRelative": 2.884685855125848e-07
+            },
+            {
+              "h": 0.0008,
+              "centeredRelative": 5.243482770300356e-07,
+              "centeredChangeRelative": 6.486374359481488e-07,
+              "richardsonRelative": 7.251492648163009e-07
+            },
+            {
+              "h": 0.0004,
+              "centeredRelative": 7.196250622622595e-07,
+              "centeredChangeRelative": 8.715949902840292e-07,
+              "richardsonRelative": 9.677126940661697e-07,
+              "richardsonChangeRelative": 1.2797658416022973e-06
+            },
+            {
+              "h": 0.0002,
+              "centeredRelative": 1.935012282508983e-06,
+              "centeredChangeRelative": 2.079586030070277e-06,
+              "richardsonRelative": 2.5965019617585843e-06,
+              "richardsonChangeRelative": 2.7813610907207868e-06
+            },
+            {
+              "h": 0.0001,
+              "centeredRelative": 3.17370121379342e-06,
+              "centeredChangeRelative": 4.040281604613615e-06,
+              "richardsonRelative": 4.408719099837787e-06,
+              "richardsonChangeRelative": 5.7638994207580335e-06
+            },
+            {
+              "h": 5e-05,
+              "centeredRelative": 7.45367829745555e-06,
+              "centeredChangeRelative": 9.251322529705317e-06,
+              "richardsonRelative": 1.0428692141049512e-05,
+              "richardsonChangeRelative": 1.2918069567466378e-05
+            },
+            {
+              "h": 2.5e-05,
+              "centeredRelative": 1.3250458636944495e-05,
+              "centeredChangeRelative": 1.4169728027583874e-05,
+              "richardsonRelative": 1.7458995319474844e-05,
+              "richardsonChangeRelative": 2.020691566620576e-05
+            }
+          ]
+        },
+        "materialMetricSpectrum": [
+          -2.0716600552588217e-09,
+          180.29083432908757,
+          1.8029083432908756e-09
+        ],
+        "history": [
+          {
+            "outer": 0,
+            "previousResidual": 0.01729084482876302,
+            "energyNmm": 155.09140324512157,
+            "projectedResidual": 6.349535049747134e-05,
+            "cgIterations": 18,
+            "cgRelative": 0.000844675813294398,
+            "negativeCurvature": false,
+            "stepScale": 1.0,
+            "accepted": true
+          },
+          {
+            "outer": 1,
+            "previousResidual": 6.349535049747134e-05,
+            "energyNmm": 155.0914023525819,
+            "projectedResidual": 6.743143141708168e-09,
+            "cgIterations": 24,
+            "cgRelative": 0.0001982248254450958,
+            "negativeCurvature": false,
+            "stepScale": 1.0,
+            "accepted": true
+          }
+        ]
+      }
+    }
+  ],
+  "final": {
+    "U": 155.0914023525819,
+    "Um": 5.370776017201825,
+    "Ub": 149.72062633538008,
+    "gradInf": 153.4198181868125,
+    "phaseDeg": 90.0,
+    "lobeScale": 0.1506697830253929,
+    "equatorR2": 7.4175319462148135,
+    "equatorR2AngleDeg": -89.99999999995634,
+    "maxDispMm": 15.245985011148735,
+    "minAreaRatio": 0.998320935080047,
+    "faceStrainMin": -0.01231441789716312,
+    "faceStrainMax": 0.012526281653468928,
+    "midStrainMin": -0.0020488441190484093,
+    "midStrainMax": 0.0016236142163078226,
+    "iterations": 2,
+    "converged": true,
+    "message": "Analytic Hessian constrained Newton correction",
+    "whitenedGradInf": 6.743143141708168e-09,
+    "activeGradInf": 153.4198181868125,
+    "newton": {
+      "initialResidual": 0.01729084482876302,
+      "finalResidual": 6.743143141708168e-09,
+      "hessianActionCenteredRelative": 1.935012282508983e-06,
+      "hessianActionAudit": {
+        "seed": 15137,
+        "centeredAnchor": 0.0002,
+        "tolerance": 2e-05,
+        "actionNorm": 2.11395928572866,
+        "coefficientDirectionNorm": 1.3037843357543082,
+        "acceptedStepTriple": [
+          0.0016,
+          0.0008,
+          0.0004
+        ],
+        "steps": [
+          {
+            "h": 0.0016,
+            "centeredRelative": 2.884685855125848e-07
+          },
+          {
+            "h": 0.0008,
+            "centeredRelative": 5.243482770300356e-07,
+            "centeredChangeRelative": 6.486374359481488e-07,
+            "richardsonRelative": 7.251492648163009e-07
+          },
+          {
+            "h": 0.0004,
+            "centeredRelative": 7.196250622622595e-07,
+            "centeredChangeRelative": 8.715949902840292e-07,
+            "richardsonRelative": 9.677126940661697e-07,
+            "richardsonChangeRelative": 1.2797658416022973e-06
+          },
+          {
+            "h": 0.0002,
+            "centeredRelative": 1.935012282508983e-06,
+            "centeredChangeRelative": 2.079586030070277e-06,
+            "richardsonRelative": 2.5965019617585843e-06,
+            "richardsonChangeRelative": 2.7813610907207868e-06
+          },
+          {
+            "h": 0.0001,
+            "centeredRelative": 3.17370121379342e-06,
+            "centeredChangeRelative": 4.040281604613615e-06,
+            "richardsonRelative": 4.408719099837787e-06,
+            "richardsonChangeRelative": 5.7638994207580335e-06
+          },
+          {
+            "h": 5e-05,
+            "centeredRelative": 7.45367829745555e-06,
+            "centeredChangeRelative": 9.251322529705317e-06,
+            "richardsonRelative": 1.0428692141049512e-05,
+            "richardsonChangeRelative": 1.2918069567466378e-05
+          },
+          {
+            "h": 2.5e-05,
+            "centeredRelative": 1.3250458636944495e-05,
+            "centeredChangeRelative": 1.4169728027583874e-05,
+            "richardsonRelative": 1.7458995319474844e-05,
+            "richardsonChangeRelative": 2.020691566620576e-05
+          }
+        ]
+      },
+      "materialMetricSpectrum": [
+        -2.0716600552588217e-09,
+        180.29083432908757,
+        1.8029083432908756e-09
+      ],
+      "history": [
+        {
+          "outer": 0,
+          "previousResidual": 0.01729084482876302,
+          "energyNmm": 155.09140324512157,
+          "projectedResidual": 6.349535049747134e-05,
+          "cgIterations": 18,
+          "cgRelative": 0.000844675813294398,
+          "negativeCurvature": false,
+          "stepScale": 1.0,
+          "accepted": true
+        },
+        {
+          "outer": 1,
+          "previousResidual": 6.349535049747134e-05,
+          "energyNmm": 155.0914023525819,
+          "projectedResidual": 6.743143141708168e-09,
+          "cgIterations": 24,
+          "cgRelative": 0.0001982248254450958,
+          "negativeCurvature": false,
+          "stepScale": 1.0,
+          "accepted": true
+        }
+      ]
+    },
+    "controlRadialCosMm": 7.422537862470683,
+    "controlRadialSinMm": 3.3821022995751208e-12,
+    "zeroAmplitudeActive": false,
+    "projectedGradientInf": 6.743143141708168e-09,
+    "amplitudeReactionN": 20.669455781509807,
+    "observableMultiplierN": 4.797904817419962e-09,
+    "positiveAmplitudeMultiplierN": 0.0,
+    "nominalAnglePartialNmm": 7.432003765782055e-09,
+    "torqueNmmPerRad": 9.277182493463044e-06,
+    "maxDistanceToNaturalMaterialMm": 15.245985011148735
+  },
+  "stationarityTargetMet": true
+}

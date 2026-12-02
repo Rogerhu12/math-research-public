@@ -1,0 +1,19 @@
+{
+  "predecessor": {
+    "identity": "archived predecessor",
+    "elements": 96,
+    "hashes": {
+      "C1-E96.npz": "60b14fbfcc4035a2e383f5d1a6af94a5ece4a7c876ab05f90407474b5f192e5b",
+      "solve-C1-E96.json": "dd0917201681ec162cfc620fba8f96b1f173023ffb16e014ef2d45f5fd21094d",
+      "C1-E96-peak.json": "565221253b5336bad349c6b0060da54c25de36aa095a6f6082ca82e8a634ecf1",
+      "C1-controlled-comparison.json": "2c714ae415b8d53ab82ddf06da0843dd66fb24fdd299a3f3917a9ea01e815729"
+    },
+    "run": 46760602972,
+    "source_sha": "712fe2dc6e670efa5dd9e789fabb058b0b4130a9",
+    "artifact": 15551987997,
+    "archive_sha256": "9e1da9aae0bac9fe537de466b73ad0548f43fdecccc97411cb41999026298673"
+  },
+  "targetElements": 192,
+  "status": "completed",
+  "edgeTraceAccepted": true
+}
