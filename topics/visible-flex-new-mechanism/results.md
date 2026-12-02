@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / R935（已证明）**：[常挠率环带的Codazzi通量与横向闭合](results/R935-Codazzi-flux-and-transverse-closing-of-constant-torsion-binormal-ribbons.md)。C²弱Codazzi给J=-τL，球极/分离轨道/整轴旋领均不能封，需真正torus返回；[实际三参轨道](notes/2026-12-02-a-returned-constant-torsion-orbit-and-three-physical-continuations.md)已有一条同时浮点材>.3D与正常半径>.1D，仍带边、未完成。
+
 - **2026-12-02 / R935（实际计算，未通过）**：[两条粗第五功零点的固定输入精化](notes/2026-12-02-r935-two-coarse-fifth-roots-rejected-by-fixed-input-refinement.md)。run46844926257两粗根加密后完整第五功约.748/.779，二阶Gram亦欠；接实际后态修正ODE导数。并行启动常挠率闭轨道的真实材料弧长与环带正常球扫描，横向闭合仍开。
 
 - **2026-12-02 / R938（已证明）**：[保持原面积的方向相关外翻帽与全局正常管](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)。真实改帽型，三段完整路径从原F0出发，原dA/双幅和全时reach≥.235均保；终轴高<.888，反向横行程≥.265。新补充真路径<1.461而原J>1.60，此轴极标记不能配原极距；全g仍开。
