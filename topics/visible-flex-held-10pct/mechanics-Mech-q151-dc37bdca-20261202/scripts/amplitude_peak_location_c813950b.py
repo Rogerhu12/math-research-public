@@ -96,6 +96,7 @@ def main():
     parser.add_argument("--state",choices=("current","compact"),default="current")
     parser.add_argument("--grid",choices=("compact","native","both"),default="compact")
     parser.add_argument("--expected-compact-peak-pct",type=float)
+    parser.add_argument("--cap-witness",type=Path,help="Small archived-coordinate certificate; all axis hashes must agree")
     parser.add_argument("--top",type=int,default=12)
     parser.add_argument("--chunk-points",type=int,default=2048)
     a=parser.parse_args()
@@ -152,6 +153,14 @@ def main():
     if a.grid in ("native","both"):
         cfg=doc["parameters"]
         plan=NativeQuadrature(geom,cfg["readback_gauss"],cfg["readback_n_angle"],cfg["native_quadrature"])
+        rb=row.get("native_readback",{})
+        if rb.get("state_sha256")==entry["sha256"] and rb.get("native_peak_search_performed"):
+            from amplitude_restore_cap_axes_c813950b import restore
+            witness=json.loads(a.cap_witness.read_text())["packed_cap_axes"] if a.cap_witness else None
+            out["independent_machine_quadrature"]=plan.metadata()
+            plan,proof=restore(plan,rb["native_quadrature"],witness)
+            out["recovered_axis_evidence"]=proof
+            out["coordinate_reader_sha256"]=sha(src/"amplitude_restore_cap_axes_c813950b.py")
         sets=[]
         for side in (1,-1):
             for chart in ("shoulder","cap"):
