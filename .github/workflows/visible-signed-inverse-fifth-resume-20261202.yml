@@ -106,7 +106,22 @@ jobs:
                   receipt.update(summary_sha256=hashlib.sha256(data).hexdigest(),summary_bytes=len(data),
                      reported_internal_ns=doc.get('exclusive_science_ns',doc.get('elapsed_ns')))
                   if cfg.get('kind')=='signed_inverse_fifth_resume':
-                      print('SIGNED_INVERSE_RESUME_RETURN '+json.dumps(doc,allow_nan=False,sort_keys=True),flush=True)
+                      from_fields=lambda x,keys:{k:x[k] for k in keys if k in x}
+                      brief=from_fields(doc,('status','requested_cases','identified_cases','started_cases','baseline_cases','fixed_material_cases','resumed_from','elapsed_ns'))
+                      brief['branches']=[]
+                      for branch in doc.get('branches',[]):
+                          row=from_fields(branch,('name','status','stop','checkpoint','fixed_controls','sampled_lower_residual_screen','fixed_first_endpoint','fixed_independent_minus_finest'))
+                          row['baseline']=from_fields(branch.get('new_source_upper',{}),('I5','R5','fifth_nonresonant_waist'))
+                          row['baseline_lower']=from_fields(branch.get('actual_source_independent',{}),('I3','H2','H4','H6','H8','H10','A2','chi','Dsample','curvsample','kappa_D_over_10','old_oval_marked_lower_if_reached'))
+                          row['refinements']=[dict(n=t['n'],fields=from_fields(t['fields'],('I3','I5','R2','R4','R6','R8','R10','diam','curv','thick','macro','c4','c6','c44','c48','c56','c510'))) for t in branch.get('refinements',[])]
+                          row['final_independent']=from_fields(branch.get('final_independent',{}),('I3','I3_annulus','I3_disk','H2','H4','H6','H8','H10','A2','chi','waist4','Dsample','curvsample','kappa_D_over_10','old_oval_marked_lower_if_reached','torsional4_required_physical_halfwidth'))
+                          up=branch.get('actual_fixed_upper',{})
+                          row['upper']=from_fields(up,('I5','R5','waist','fifth_nonresonant_waist'))
+                          for label in ('true_third','true_fourth_particular','true_fifth'):
+                              row['upper'][label]=from_fields(up.get(label,{}),('Robin','mean_seam','Wronskian_annulus','Wronskian_difference'))
+                          row['steps']=[dict(n=t.get('n'),accepted_scale=t.get('accepted_scale'),sl2=from_fields(t.get('fixed_exterior_response',{}),('estimated_rank','unit_row_singular_values','normalized_traces_singular_values_in_kernel'))) for t in branch.get('steps',[])]
+                          brief['branches'].append(row)
+                      print('SIGNED_INVERSE_RESUME_RETURN '+json.dumps(brief,allow_nan=False,sort_keys=True),flush=True)
               (result/'receipt.json').write_text(json.dumps(receipt)+'\n')
               print('ACTUAL_NUMERIC_RECEIPT '+json.dumps(receipt),flush=True)
           PY
