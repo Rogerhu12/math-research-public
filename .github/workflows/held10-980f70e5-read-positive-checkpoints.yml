@@ -1,0 +1,43 @@
+name: held10 positive radial checkpoint readback
+on:
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  original-checkpoints:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+      - name: Read both current project rules
+        run: |
+          git pull --ff-only origin main
+          cat README.md topics/visible-flex-held-10pct/README.md >/dev/null
+          git rev-parse HEAD
+      - name: Read each completed parameter and the last attempted unforced step
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          dst="$RUNNER_TEMP/original-checkpoints"
+          mkdir -p "$dst"
+          source_file=topics/visible-flex-held-10pct/scripts/resume_980f70e5/read_positive_checkpoint.py
+          sha256sum "$source_file" > "$dst/readback-source.sha256"
+          while read -r m artifact checksum; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip" > "$RUNNER_TEMP/positive-$m.zip"
+            python "$source_file" "$RUNNER_TEMP/positive-$m.zip" "$checksum" "$dst/m$m.json"
+          done <<'INPUTS'
+          40 15658904869 741f52cf70fbd300f1f0c22829fda45f97b13581bc2b17d83c694f35d9ba7a9c
+          48 15659084445 67861d1d645037ed005b3a9f29c691d30d783fbf48ca2f46da92c1577ced3265
+          INPUTS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-paid-positive-level2-readback-${{ github.run_id }}
+          path: ${{ runner.temp }}/original-checkpoints
+          if-no-files-found: error
+          retention-days: 90
