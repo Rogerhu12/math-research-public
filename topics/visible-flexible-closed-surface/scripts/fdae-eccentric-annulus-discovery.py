@@ -84,6 +84,21 @@ class Objective:
             len(v), len(u), 3, -1)
         self.bu = np.einsum('ri,ujd->rudij', self.r0, self.a1).reshape(
             len(v), len(u), 3, -1)
+        self.geometry = family.o.curvature_weight > 0
+        if self.geometry:
+            self.r2, self.a2 = family.radial(v, 2), family.angular(u, 2)
+            self.second_base = [family.base(v, u, x, y) for x,y in [(2,0),(1,1),(0,2)]]
+            self.second_jac = [np.einsum('ri,ujd->rudij', rad, ang).reshape(
+                len(v), len(u), 3, -1) for rad,ang in
+                [(self.r2,self.a0),(self.r1,self.a1),(self.r0,self.a2)]]
+            # Fixed material ray directions, whitened only by the initial
+            # radial mean. Their derivatives therefore vanish in this solve.
+            e0 = np.mean(np.sum(self.v0**2,axis=-1),axis=1)
+            g0 = np.mean(np.sum(self.u0**2,axis=-1),axis=1)
+            phi = np.pi*np.arange(family.o.curvature_rays)/family.o.curvature_rays
+            self.ray_a = (np.cos(phi)[None,:]/np.sqrt(e0)[:,None])**2
+            self.ray_b = np.cos(phi)[None,:]*np.sin(phi)[None,:]/np.sqrt(e0*g0)[:,None]
+            self.ray_c = (np.sin(phi)[None,:]/np.sqrt(g0)[:,None])**2
         self.calls, self.best, self.last = 0, float('inf'), None
 
     def evaluate(self, coeff, need_jac=False):
@@ -94,9 +109,27 @@ class Objective:
         eb, gb = E.mean(axis=1, keepdims=True), G.mean(axis=1, keepdims=True)
         root = np.sqrt(eb*gb)
         res = np.stack((E/eb-1, np.sqrt(2)*F/root, G/gb-1), axis=-1)
+        parts = [res.ravel()]
+        if self.geometry:
+            Q = [base+np.einsum('rk,ukd->rud', rad@c, ang, optimize=True)
+                 for base,rad,ang in zip(self.second_base,
+                    [self.r2,self.r1,self.r0], [self.a0,self.a1,self.a2])]
+            cross = np.cross(V,U); area = np.linalg.norm(cross,axis=-1)
+            normal = cross/area[:,:,None]
+            ii = [np.sum(normal*q,axis=-1) for q in Q]
+            ra,rb,rc = [x[:,None,:] for x in [self.ray_a,self.ray_b,self.ray_c]]
+            numerator = ii[0][:,:,None]*ra+2*ii[1][:,:,None]*rb+ii[2][:,:,None]*rc
+            denominator = E[:,:,None]*ra+2*F[:,:,None]*rb+G[:,:,None]*rc
+            k = numerator/denominator
+            over = np.maximum(np.abs(k)-self.f.o.curvature_limit,0.)
+            parts.append((self.f.o.curvature_weight*over).ravel())
+        if self.f.o.speed_weight > 0:
+            speed = np.sqrt(eb[:,0])
+            speed_over = np.maximum(speed-self.f.o.speed_limit,0.)
+            parts.append(self.f.o.speed_weight*speed_over)
         if not need_jac:
             self.calls += 1
-            cost = float(np.mean(res**2))
+            cost = float(sum(np.sum(x*x) for x in parts)/res.size)
             if cost < self.best:
                 self.best = cost
                 self.last = c.copy()
@@ -107,7 +140,7 @@ class Objective:
                     emit('iterate', calls=self.calls, mean_square=cost,
                          spectral_peak=float(np.max((np.abs(E/eb+G/gb-2)+
                              np.hypot(E/eb-G/gb, 2*F/root))/2)))
-            return res.ravel()
+            return np.concatenate(parts)
         dE = 2*np.einsum('rud,rudn->run', V, self.bv)
         dF = np.einsum('rud,rudn->run', U, self.bv)+np.einsum('rud,rudn->run', V, self.bu)
         dG = 2*np.einsum('rud,rudn->run', U, self.bu)
@@ -115,7 +148,24 @@ class Objective:
         jE = (dE-(E/eb)[:, :, None]*de)/eb[:, :, None]
         jF = np.sqrt(2)*(dF-F[:, :, None]*(de/eb[:, :, None]+dg/gb[:, :, None])/2)/root[:, :, None]
         jG = (dG-(G/gb)[:, :, None]*dg)/gb[:, :, None]
-        return np.stack((jE, jF, jG), axis=2).reshape(res.size, coeff.size)
+        jac_parts = [np.stack((jE, jF, jG), axis=2).reshape(res.size, coeff.size)]
+        if self.geometry:
+            dcross = np.cross(np.moveaxis(self.bv,-1,-2),U[:,:,None,:])+np.cross(
+                V[:,:,None,:],np.moveaxis(self.bu,-1,-2))
+            dcross = np.moveaxis(dcross,-2,-1)
+            dn = (dcross-normal[:,:,:,None]*np.einsum('rud,rudn->run',normal,dcross)[:,:,None,:])/area[:,:,None,None]
+            dii = [np.einsum('rudn,rud->run',dn,q)+np.einsum('rud,rudn->run',normal,jq)
+                   for q,jq in zip(Q,self.second_jac)]
+            dnum = (dii[0][:,:,None,:]*ra[:,:,:,None]+2*dii[1][:,:,None,:]*rb[:,:,:,None]+
+                    dii[2][:,:,None,:]*rc[:,:,:,None])
+            dden = (dE[:,:,None,:]*ra[:,:,:,None]+2*dF[:,:,None,:]*rb[:,:,:,None]+
+                    dG[:,:,None,:]*rc[:,:,:,None])
+            dk = (dnum-k[:,:,:,None]*dden)/denominator[:,:,:,None]
+            jk = self.f.o.curvature_weight*(np.sign(k)*(over>0))[:,:,:,None]*dk
+            jac_parts.append(jk.reshape(-1,coeff.size))
+        if self.f.o.speed_weight > 0:
+            jac_parts.append(self.f.o.speed_weight*(speed_over>0)[:,None]*de[:,0,:]/(2*speed[:,None]))
+        return np.concatenate(jac_parts,axis=0)
 
 
 def observe(family, c, nv, nu):
@@ -156,6 +206,11 @@ def main():
     p.add_argument('--height', type=float, default=.3)
     p.add_argument('--collar', type=float, default=.08)
     p.add_argument('--bound', type=float, default=.5)
+    p.add_argument('--curvature-weight', type=float, default=0.)
+    p.add_argument('--curvature-limit', type=float, default=2.9)
+    p.add_argument('--curvature-rays', type=int, default=8)
+    p.add_argument('--speed-weight', type=float, default=0.)
+    p.add_argument('--speed-limit', type=float, default=2.)
     p.add_argument('--warm', type=Path)
     o = p.parse_args()
     o.out.mkdir(parents=True, exist_ok=True)

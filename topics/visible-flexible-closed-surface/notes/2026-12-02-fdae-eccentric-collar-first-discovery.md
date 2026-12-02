@@ -24,3 +24,28 @@ python -u scripts/fdae-eccentric-annulus-discovery.py \
 ```
 
 The benchmark's complete diameter must include both cap extensions. R470 includes the necessary bound D≥2R+2reach for a flat collar circle; it rules out the first informal D≤2.6 choice at outer radius1.2 and 10% reach. The corrected conditional benchmark uses D≤3.2 and reach>.32. Neither benchmark supplies the missing geometric input.
+
+## Second actual input: soft curvature and speed penalties do not prevent collapse
+
+The next field changes the input radii to .3 and 1.2, height to .08 and leaves the eccentric offset .2. It starts regularly, with independent sampled peak .7717667791 and maximum curvature 2.513982824. The producer now adds the actual signed second form in eight tangent directions, its analytic normal derivative, a curvature hinge at 2.9 with weight .3, and an upper radial-speed hinge at 2 with weight .25. The initial full directional derivative agrees with a centered difference to relative 4.05194e-10; the curvature hinge is initially inactive, so that comparison alone does not validate the active hinge derivative.
+
+The actual 153-control solve uses 76×48 training sites, coefficient bounds ±.3, and 85 function evaluations. The mean-square objective decreases, but independent maxima worsen:
+
+| Independent grid | Relative spectral peak | Max absolute curvature | Minimum area density |
+|---|---:|---:|---:|
+| 101×111 | .8213913080616262 | 4.125182398878206 | .02326524397749194 |
+| 173×157 | .8215032638648937 | 4.159069889106945 | .023412609859339326 |
+
+The first audit finds mean E between .00266030 and 9.69530. A soft upper speed bound leaves lower-speed collapse possible, and the penalized mean-square objective does not control the spectral maximum. This field is rejected; no metric is frozen from it and no proof claim is added. This is a second completed negative experiment, not an accepted successor to the first input.
+
+Coefficient SHA-256 `99489e5002287ca8dc313573f1f161f8637529d5febb1fda1913737024d1a480`; archive SHA-256 `52457bf35f68616f49b6cddeaf031eb1cfed41e55af8432606e0da2ed5efd7c9`.
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+python -u scripts/fdae-eccentric-annulus-discovery.py \
+  --out eccentric-work/curved02 --inner .3 --offset .2 --height .08 \
+  --spans 10 --degree 5 --radial 76 --angular 48 --evaluations 85 --bound .3 \
+  --curvature-weight .3 --curvature-limit 2.9 --speed-weight .25 --speed-limit 2
+```
+
+The complete cylindrical-waist torus now supplies a separate closed input with exact seams, a fixed reference metric and real coefficient refinement. Work proceeds there in parallel while the R470 eccentric planar-cuff input remains unresolved.
