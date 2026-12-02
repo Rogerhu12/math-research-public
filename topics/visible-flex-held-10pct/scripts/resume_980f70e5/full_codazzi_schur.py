@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+from scipy.linalg import null_space
 from scipy.sparse import coo_matrix
 from scipy.sparse.linalg import splu
 
@@ -124,7 +125,7 @@ class OriginalRows:
         mat.eliminate_zeros()
         return F,H,splu(mat)
 
-    def solver(self,y,coeff,alpha,move,steps):
+    def solver(self,y,coeff,alpha,move,steps,gap_floor=None,project=False):
         hist=[]
         for it in range(steps):
             F,H,lu=self.read(y,coeff,alpha,True)
@@ -141,14 +142,38 @@ class OriginalRows:
                 linear=lu.solve(rhs)
                 schur=linear[self.right_index]-JH
                 size=np.maximum(np.linalg.norm(schur,axis=0),1e-12)
-                cp=np.linalg.lstsq(schur/size,-H-base[self.right_index],rcond=1e-10)[0]/size
+                design=schur/size
+                goal=-H-base[self.right_index]
+                scaled=np.linalg.lstsq(design,goal,rcond=1e-10)[0]
+                if gap_floor is not None:
+                    nleft=len(self.ports.left_modes)
+                    gap=self.ports.equator(coeff[:nleft])[2]
+                    row=np.zeros(len(coeff))
+                    row[:nleft]=2*(self.ports.m[self.ports.left_modes]%4==2)
+                    row/=size
+                    if gap+row@scaled<gap_floor:
+                        anchor=row*(gap_floor-gap)/(row@row)
+                        kernel=null_space(row[None,:])
+                        delta=np.linalg.lstsq(design@kernel,goal-design@anchor,rcond=1e-10)[0]
+                        scaled=anchor+kernel@delta
+                cp=scaled/size
                 base+=linear@cp
             dy=base.reshape(y.shape[1],y.shape[0]).T
             improved=False
             for fraction in 2.**-np.arange(17):
                 yt=y+fraction*dy;ct=coeff+fraction*cp
                 try:
-                    ft,ht,_,_=self.read(yt,ct,alpha)
+                    ft,ht,_,info=self.read(yt,ct,alpha)
+                    if gap_floor is not None and info["equator_half_chord_gap"]<gap_floor-2e-13:
+                        continue
+                    if move and project:
+                        for _ in range(5):
+                            if max(abs(ft))<2e-11:break
+                            residual,_,factor=self.read(yt,ct,alpha,True)
+                            yp=factor.solve(-residual).reshape(yt.shape[1],yt.shape[0]).T
+                            yt=yt+yp
+                            ft,ht,_,_=self.read(yt,ct,alpha)
+                        if max(abs(ft))>2e-10:continue
                 except (ValueError,FloatingPointError):
                     continue
                 merit=ft@ft+(ht@ht if move else 0)
@@ -189,6 +214,8 @@ def main():
     p.add_argument("--order",type=int,default=8);p.add_argument("--radial",type=int,default=120)
     p.add_argument("--sample",type=int,default=2048);p.add_argument("--rounds",type=int,default=8)
     p.add_argument("--seed",type=Path);p.add_argument("--cut",type=float,default=1.5949426040405668)
+    p.add_argument("--gap-floor",type=float,help="Lower bound on the real equatorial half-chord functional during shape fitting")
+    p.add_argument("--project-interior",action="store_true",help="Resolve the original pinned interior for each actual endpoint trial")
     a=p.parse_args();K=a.order
     support=json.loads(a.support.read_bytes());fixed=json.loads(a.fixed.read_bytes())
     raw,R,W,rad,_=parameters(a.raw,a.fixed,a.physical,a.cut)
@@ -220,6 +247,8 @@ def main():
             for mode,v in zip(z["labels"].tolist(),z["controls"]):
                 if mode in tags:
                     coeff[tags.index(mode)]=v
+    if a.gap_floor is not None and ports.equator(coeff[:nc])[2]<a.gap_floor-2e-13:
+        raise ValueError("Seed is below the requested geometric witness floor")
     hist=[];stages=[]
     for alpha in ([1.] if a.seed else [.2,.4,.6,.8,1.]):
         y,coeff,record=rows.solver(y,coeff,alpha,False,18)
@@ -233,13 +262,13 @@ def main():
                 left_M=H[:K].tolist(),right_M=H[K:2*K].tolist(),right_N_mean=float(H[-1]),**info,**offgrid(rows,y,trace)))
             print(it,stages[-1]["interior_and_pinned"],float(max(abs(H))),stages[-1]["full_sampled_endpoint_M_N"],flush=True)
             if it==a.rounds or max(abs(H))<1e-11:break
-            y,coeff,record=rows.solver(y,coeff,1.,True,1);hist+=record
+            y,coeff,record=rows.solver(y,coeff,1.,True,1,a.gap_floor,a.project_interior);hist+=record
     arr=a.out.with_suffix(".npz");tmp=arr.with_suffix(".partial")
     with tmp.open("wb") as dst:np.savez_compressed(dst,grid=grid,y=y,labels=tags,controls=coeff)
     tmp.replace(arr)
     report=dict(inputs=inputs,source=sha(Path(__file__)),mixed_source=sha(Path(__file__).with_name("mixed_codazzi_shoulder.py")),
                 seed=sha(a.seed) if a.seed else None,arrays=sha(arr),order=K,radial=a.radial,sample=a.sample,
-                controls=dict(zip(tags,[float(x).hex() for x in coeff])),history=hist,stages=stages,
+                gap_floor=a.gap_floor,project_interior=a.project_interior,controls=dict(zip(tags,[float(x).hex() for x in coeff])),history=hist,stages=stages,
                 scope="Finite Fourier and radial collocation of the full original Gauss--Codazzi shoulder. New signed edges need their own cap, Cartesian seam and shape proof.")
     a.out.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
     if not stages:
