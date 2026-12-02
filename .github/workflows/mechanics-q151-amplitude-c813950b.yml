@@ -4,7 +4,7 @@ on:
   push:
     paths:
       - .github/workflows/mechanics-q151-amplitude-c813950b.yml
-      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_request_c813950b.json
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_batch_c813950b.json
 permissions:
   contents: write
   actions: read
@@ -24,7 +24,7 @@ jobs:
           python - <<'PY'
           import json,os
           from pathlib import Path
-          p=json.loads(Path('topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_request_c813950b.json').read_text())
+          p=json.loads(Path('topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_batch_c813950b.json').read_text())
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('matrix='+json.dumps({'include':p['jobs']})+'\n')
           PY
   mechanics:
@@ -39,11 +39,15 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
       TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
       HELD10_GH_TOKEN: ${{ github.token }}
       CASE_ID: ${{ matrix.case }}
       LEVEL_ID: ${{ matrix.level }}
       MODE_ID: ${{ matrix.mode }}
+      ALPHA_ID: ${{ matrix.alpha }}
+      ANGLE_STEP_ID: ${{ matrix.angle_step }}
+      JOB_LABEL: ${{ matrix.label }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,24 +59,42 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Freeze numerical source before any receipt rebase
+        run: |
+          mkdir -p "$RUNNER_TEMP/q151-frozen" "$RUNNER_TEMP/q151-output"
+          git archive "$GITHUB_SHA" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$RUNNER_TEMP/q151-frozen"
+          printf 'FROZEN_TASK=%s/%s\n' "$RUNNER_TEMP/q151-frozen" "$TASK_DIR" >> "$GITHUB_ENV"
       - name: Publish actual run identity
         run: |
-          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case "$CASE_ID" --level "$LEVEL_ID" --mode "$MODE_ID" --out "$RUNNER_TEMP/q151-output" --states "$RUNNER_TEMP/q151-states"
-      - name: Install numerical dependencies
-        run: python -m pip install -r "$TASK_DIR/requirements.txt"
-      - name: Recover original geometry by full member SHA
-        run: python "$TASK_DIR/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
-      - name: Continue free shell and independently read original spans
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case "$CASE_ID" --level "$LEVEL_ID" --mode "$MODE_ID" --label "$JOB_LABEL" --out "$RUNNER_TEMP/q151-output" --states "$RUNNER_TEMP/q151-states"
+      - name: Install numerical dependencies and validate readback invariants
         run: |
-          python "$TASK_DIR/scripts/run_amplitude.py" --cache "$RUNNER_TEMP/q151-cache" --parameters "$TASK_DIR/parameters/amplitude_request_c813950b.json" --out "$RUNNER_TEMP/q151-output" --states "$RUNNER_TEMP/q151-states" --case "$CASE_ID" --level "$LEVEL_ID" --mode "$MODE_ID"
+          python -m pip install -r "$FROZEN_TASK/requirements.txt"
+          python -m compileall -q "$FROZEN_TASK/scripts"
+          python "$FROZEN_TASK/scripts/check_amplitude_readback.py" > "$RUNNER_TEMP/q151-output/readback_algorithm_audit.json"
+      - name: Recover original geometry by full member SHA
+        run: python "$FROZEN_TASK/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
+      - name: Continue free shell with timed small receipts
+        run: |
+          extra=()
+          if [ -n "$ALPHA_ID" ]; then extra+=(--alpha "$ALPHA_ID"); fi
+          if [ -n "$ANGLE_STEP_ID" ]; then extra+=(--angle-step "$ANGLE_STEP_ID"); fi
+          python "$FROZEN_TASK/scripts/amplitude_cloud_supervisor.py" \
+            --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" \
+            --case "$CASE_ID" --level "$LEVEL_ID" --mode "$MODE_ID" --label "$JOB_LABEL" \
+            --out "$RUNNER_TEMP/q151-output" --states "$RUNNER_TEMP/q151-states" -- \
+            python "$FROZEN_TASK/scripts/run_amplitude.py" \
+            --cache "$RUNNER_TEMP/q151-cache" --parameters "$FROZEN_TASK/parameters/amplitude_batch_c813950b.json" \
+            --out "$RUNNER_TEMP/q151-output" --states "$RUNNER_TEMP/q151-states" \
+            --case "$CASE_ID" --level "$LEVEL_ID" --mode "$MODE_ID" "${extra[@]}"
       - name: Preserve completed numerical receipts
         if: always()
         run: |
-          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case "$CASE_ID" --level "$LEVEL_ID" --mode "$MODE_ID" --out "$RUNNER_TEMP/q151-output" --states "$RUNNER_TEMP/q151-states"
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case "$CASE_ID" --level "$LEVEL_ID" --mode "$MODE_ID" --label "$JOB_LABEL" --out "$RUNNER_TEMP/q151-output" --states "$RUNNER_TEMP/q151-states"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: q151-amplitude-c813950b-${{ matrix.case }}-${{ matrix.level }}-${{ matrix.mode }}-${{ github.run_id }}
+          name: q151-amplitude-c813950b-${{ matrix.label }}-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/q151-output
             ${{ runner.temp }}/q151-states
