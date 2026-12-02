@@ -49,3 +49,6 @@ R520/H118/H116/H101/Cubic/R940等按open原链保留；子问题完接后继。�
 原生46905168219于14:39:54/6645f404d607d9bf205bfe7453343cbfa0af4d4b双README未变，14:39:56推23ec026df2620f02c7a6a1e2eec1d4ad08211173；私14:39:53/122b8b1892f8c2680337381017bfd4590da6535d QUEUE仍本会话。下一原生更新页首。
 [实际凸包/双负回执](notes/2026-12-02-actual-whole-hull-repair-and-double-negative-checkpoint.md)：全凸包46905249192外7080446197ns，接实际12心R=.21860552622749188,D未变，比.09961461986343308，仍差.1；旧4小球已隐藏，余8新旧边胞继续，必要12心/q²已存。双负46905249572外5840523948ns，1368族→908粗首根/393局部过，18负C32(11局部过)；独立DOP853被scalar k[0]类型错误中断，实际908行NPZ完好art15619210448。修接口后只读该态续精化，绝不重扫；无已验证连续根。
 全法速[真实等价及二阶/弦规范](results/global-normal-speed-equation-in-marked-flat-coordinates.md)全核直接results。新单位Gauss源b7ab9e全部逐式核过，44/60空间、.06/.10非零载和独立时间/CartesianGram/全O3读数首次运行；原固定g、真Jac独立finite difference，仍是求解而非完成声明。
+
+
+14:47更新：[冻结物理留数](notes/2026-12-02-actual-frozen-residue-and-resumed-cap-inputs.md)46905249341外34914634833ns/内33994890143包含，1536/2048 O5_direct=.02382438/.02380231仍正，fine strong/IBP差约4.5e−14、unit互易相对−4.32e−9，mode12投影约1.48e−27；旧假近零不能用。Gauss46906160725构造前因cfg漏original_identity失败，外575907205ns无场；已补同原值立即续。双负3c087以summary/NPZ/908行强验只续未算DOP853；异帽b74cdf同时接旧222+新908只算新flux/真实匹配三jet，无原扫描。原生46906076384已14:44:31核双README/私QUEUE、14:44:34推7971b2a48199e5c2098c75dd367f7bd7913109d3。

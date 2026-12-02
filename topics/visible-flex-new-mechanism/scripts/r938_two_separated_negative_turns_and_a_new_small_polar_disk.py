@@ -30,7 +30,7 @@ def smooth(x):
 
 
 def capangle(d,x):
-    return d+EPS*(x-x**3+x**4/2),1-3*x*x+2*x**3
+    return d+EPS*(x-x**3+x**4/2),1-3*x*x+2*x**3+0*d
 
 
 def base(P,v):
@@ -119,7 +119,7 @@ def exact(row,v,tol=4e-10,full=True):
         if w==0: continue
         for l,r in zip(subdivisions(P,i)[:-1],subdivisions(P,i)[1:]):
             def rhs(x,y):
-                b,k=slope(P,vv,i,x); b=float(b[0]); kk=float(k[0])/w; p=y[0]; z=y[2:]
+                b,k=slope(P,vv,i,x); b=float(np.asarray(b).reshape(-1)[0]); kk=float(np.asarray(k).reshape(-1)[0])/w; p=y[0]; z=y[2:]
                 f=jet.deriv(p,b,kk,z) if full else np.array([np.sin(b)*z[1]/p**2,4*p*kk*z[0]/np.sin(b)**2])
                 return w*np.r_[-np.cos(b),np.sin(b),f]
             sol=solve_ivp(rhs,(l[0],r[0]),y,method='DOP853',rtol=tol,atol=tol*.01,max_step=(r[0]-l[0])/6)
@@ -166,6 +166,7 @@ def scalar_json(d):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__); ap.add_argument('--previous-jet-summary',required=True)
+    ap.add_argument('--resume-summary'); ap.add_argument('--resume-states')
     ap.add_argument('--output',default='r938_two_negative_polar_modes.json')
     ap.add_argument('--state-dir',default='r938_two_negative_polar_states'); ap.add_argument('--refine',type=int,default=3)
     args=ap.parse_args(); clock=time.perf_counter_ns(); prior=Path(args.previous_jet_summary).read_bytes()
@@ -189,39 +190,60 @@ def main():
                             if b-u<.04: continue
                             ix.append(len(groups)); groups.append([d,b,u,B1,shelf,rise])
                         families.append(ix)
-    P=np.asarray(groups); oldP=P.copy(); NV=20
-    # Distinct branch labels are preserved. The first and last beta nodes depend on the real peak.
-    upper=np.minimum(.52,P[:,1]-.025)
-    vgrid=.022+(upper[:,None]-.022)*np.linspace(0,1,NV)[None,:]**1.35
-    PP=np.repeat(P,NV,axis=0); vv=vgrid.ravel(); ok=base(PP,vv)[1][0]>.20
-    rr=np.full(len(vv),np.nan)
-    for ids in np.array_split(np.flatnonzero(ok),max(1,np.count_nonzero(ok)//3500+1)):
-        if len(ids): rr[ids]=batch(PP[ids],vv[ids],52)
-    rr=rr.reshape(vgrid.shape); groups_id=[]; branch=[]; lo=[]; hi=[]
-    for i,rv in enumerate(rr):
-        ix=np.flatnonzero(rv[1:]*rv[:-1]<=0)
-        for n,k in enumerate(ix): groups_id.append(i); branch.append(n); lo.append(vgrid[i,k]); hi.append(vgrid[i,k+1])
-    groups_id=np.array(groups_id,int); branch=np.array(branch,int); lo=np.array(lo); hi=np.array(hi); P=oldP[groups_id]
-    out.update(new_input_families=len(oldP),distinct_first_samples=int(sum(ok)),first_sign_brackets=len(lo)); flat.save(args.output,out)
-    if not len(P): return
-    rl=batch(P,lo,90); rh=batch(P,hi,90); good=rl*rh<=0
-    P,lo,hi,rl,groups_id,branch=[z[good] for z in (P,lo,hi,rl,groups_id,branch)]
-    for it in range(18):
-        mid=(lo+hi)/2; rm=batch(P,mid,90); left=rm*rl<=0
-        hi=np.where(left,mid,hi); lo=np.where(left,lo,mid); rl=np.where(left,rl,rm)
-    beta=(lo+hi)/2; states=[]; shapes=[]
-    for ix in np.array_split(np.arange(len(P)),max(1,len(P)//500+1)):
-        if len(ix):
-            states.append(batch(P[ix],beta[ix],180,True)); shapes.append(geometry(P[ix],beta[ix],512))
-    val={k:np.concatenate([r[k] for r in states]) for k in states[0]}
-    geom={k:np.concatenate([r[k] for r in shapes]) for k in shapes[0]}
-    archive=dest/'fixed_new_input_roots.npz'
-    np.savez_compressed(archive,names=NAMES,parameters=P,beta=beta,origin=groups_id,branch=branch,**val,**geom)
-    thick=(geom['scaled_curvature']<1)&(geom['macro_lower']>=.3)
-    out.update(retained_first_roots=len(P),initial_geometry_passing=int(sum(thick)),
-          cubic_negative=int(sum(val['cubic']<0)),thick_cubic_negative=int(sum((val['cubic']<0)&thick)),
-          cubic_range=[float(val['cubic'].min()),float(val['cubic'].max())],
-          state=dict(name=archive.name,sha256=hashlib.sha256(archive.read_bytes()).hexdigest()))
+    if bool(args.resume_summary)!=bool(args.resume_states): raise ValueError('provide both archived resume inputs')
+    if args.resume_summary:
+        import shutil
+        raw=Path(args.resume_summary).read_bytes(); sh=hashlib.sha256(raw).hexdigest()
+        if sh!='08a152e7e287ff55eabbdeaae4ebf5267edb65aed002746220954448909c1df3': raise ValueError('wrong saved 908-root summary')
+        prev=json.loads(raw); meta=prev['state']; src=Path(args.resume_states)/meta['name']
+        if hashlib.sha256(src.read_bytes()).hexdigest()!='fa98991ca9d887c74215f7970b5af5fe81c3be00163a8f16bfc39815a482322f' or meta['sha256']!='fa98991ca9d887c74215f7970b5af5fe81c3be00163a8f16bfc39815a482322f':
+            raise ValueError('wrong archived two-saddle root table')
+        destfile=dest/meta['name']
+        if src.resolve()!=destfile.resolve(): shutil.copyfile(src,destfile)
+        with np.load(src) as ar:
+            P=ar['parameters']; beta=ar['beta']; groups_id=ar['origin']; branch=ar['branch']
+            val={k:ar[k] for k in ('R2','R4','forcing4','R6','c4','A2','A4','cubic','continuous_cubic_numerator','annulus_I','disk_I','seam_radius_error')}
+            geom={k:ar[k] for k in ('D_upper','curvature_upper','scaled_curvature','macro_lower','primary_length_lower','primary_length_upper')}
+        if len(P)!=908: raise ValueError('archived pole-root count')
+        thick=(geom['scaled_curvature']<1)&(geom['macro_lower']>=.3)
+        for k in ('new_input_families','distinct_first_samples','first_sign_brackets','retained_first_roots','initial_geometry_passing','cubic_negative','thick_cubic_negative','cubic_range','state'):
+            out[k]=prev[k]
+        out.update(resumed_from=sh,resumed_root_rows=len(P),recomputed_grid_rows=0)
+        flat.save(args.output,out)
+    else:
+        P=np.asarray(groups); oldP=P.copy(); NV=20
+        # Distinct branch labels are preserved. The first and last beta nodes depend on the real peak.
+        upper=np.minimum(.52,P[:,1]-.025)
+        vgrid=.022+(upper[:,None]-.022)*np.linspace(0,1,NV)[None,:]**1.35
+        PP=np.repeat(P,NV,axis=0); vv=vgrid.ravel(); ok=base(PP,vv)[1][0]>.20
+        rr=np.full(len(vv),np.nan)
+        for ids in np.array_split(np.flatnonzero(ok),max(1,np.count_nonzero(ok)//3500+1)):
+            if len(ids): rr[ids]=batch(PP[ids],vv[ids],52)
+        rr=rr.reshape(vgrid.shape); groups_id=[]; branch=[]; lo=[]; hi=[]
+        for i,rv in enumerate(rr):
+            ix=np.flatnonzero(rv[1:]*rv[:-1]<=0)
+            for n,k in enumerate(ix): groups_id.append(i); branch.append(n); lo.append(vgrid[i,k]); hi.append(vgrid[i,k+1])
+        groups_id=np.array(groups_id,int); branch=np.array(branch,int); lo=np.array(lo); hi=np.array(hi); P=oldP[groups_id]
+        out.update(new_input_families=len(oldP),distinct_first_samples=int(sum(ok)),first_sign_brackets=len(lo)); flat.save(args.output,out)
+        if not len(P): return
+        rl=batch(P,lo,90); rh=batch(P,hi,90); good=rl*rh<=0
+        P,lo,hi,rl,groups_id,branch=[z[good] for z in (P,lo,hi,rl,groups_id,branch)]
+        for it in range(18):
+            mid=(lo+hi)/2; rm=batch(P,mid,90); left=rm*rl<=0
+            hi=np.where(left,mid,hi); lo=np.where(left,lo,mid); rl=np.where(left,rl,rm)
+        beta=(lo+hi)/2; states=[]; shapes=[]
+        for ix in np.array_split(np.arange(len(P)),max(1,len(P)//500+1)):
+            if len(ix):
+                states.append(batch(P[ix],beta[ix],180,True)); shapes.append(geometry(P[ix],beta[ix],512))
+        val={k:np.concatenate([r[k] for r in states]) for k in states[0]}
+        geom={k:np.concatenate([r[k] for r in shapes]) for k in shapes[0]}
+        archive=dest/'fixed_new_input_roots.npz'
+        np.savez_compressed(archive,names=NAMES,parameters=P,beta=beta,origin=groups_id,branch=branch,**val,**geom)
+        thick=(geom['scaled_curvature']<1)&(geom['macro_lower']>=.3)
+        out.update(retained_first_roots=len(P),initial_geometry_passing=int(sum(thick)),
+              cubic_negative=int(sum(val['cubic']<0)),thick_cubic_negative=int(sum((val['cubic']<0)&thick)),
+              cubic_range=[float(val['cubic'].min()),float(val['cubic'].max())],
+              state=dict(name=archive.name,sha256=hashlib.sha256(archive.read_bytes()).hexdigest()))
     rank=lambda i:(not thick[i],max(0.,geom['scaled_curvature'][i]-1)+max(0.,.3-geom['macro_lower'][i]),abs(val['cubic'][i]))
     lookup={(j,n):i for i,(j,n) in enumerate(zip(groups_id,branch))}
     cells={'cubic':[],'R4':[]}

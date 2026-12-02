@@ -122,3 +122,6 @@ Poisson200新平顶角速延拓从5实际根开始，终态去重和独立DOP853
 
 
 [全法速真实等价](results/global-normal-speed-equation-in-marked-flat-coordinates.md)已证两个模量均值、全迹方程和完整二阶张量；[实际凸包/双负回执](notes/2026-12-02-actual-whole-hull-repair-and-double-negative-checkpoint.md)给新的12心R/D=.09961462仍未.1，及908个新粗首根中的负C32候选。必须续真正冻结源的独立精化；DOP853接口错误已定位，旧908不重扫。单位Gauss新固定g全标量入口同时推进，不能以面积式独自当等距。
+
+
+冻结物理强式/IBP/unit三网实读已改善，fine O5仍+.0238，不能承认旧近零；见[回执及无重复恢复](notes/2026-12-02-actual-frozen-residue-and-resumed-cap-inputs.md)。继续单位Gauss真实全标量、908根独立精化与异帽全三jet，接通过输入才求有限帽。

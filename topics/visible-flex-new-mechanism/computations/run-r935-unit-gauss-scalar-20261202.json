@@ -118,5 +118,6 @@
     "--out",
     "result"
   ],
-  "scope": "The original static octic material g is fixed. Construct the actual measured first normal variation separately on all material sheets; prove and numerically check the area correction and unit frame, compare true analytic Jacobian with independent finite differences, solve the remaining global scalar curl at fixed nonzero loads on time nodes and independent times. Fine geometry first reads the previous coefficients without fitting. Full projected Cartesian Gram, O3 material samples and tangent-ball samples are independent diagnostics, not global or all-time certificates. This is a new rotation chart and objective, not a repeat of the failed Cayley numerator or normalized macro run."
+  "scope": "The original static octic material g is fixed. Construct the actual measured first normal variation separately on all material sheets; prove and numerically check the area correction and unit frame, compare true analytic Jacobian with independent finite differences, solve the remaining global scalar curl at fixed nonzero loads on time nodes and independent times. Fine geometry first reads the previous coefficients without fitting. Full projected Cartesian Gram, O3 material samples and tangent-ball samples are independent diagnostics, not global or all-time certificates. This is a new rotation chart and objective, not a repeat of the failed Cayley numerator or normalized macro run.",
+  "original_identity": "R935 two genuine static octic meridians and two independently movable physical ends"
 }
