@@ -128,3 +128,7 @@
 - **2026-12-02 / 连续几何验证定理已证明**：[整带D与全部辅助cap有向界](results/directed-continuous-ribbon-support-diameter-and-all-auxiliary-jets.md)，以及[全原始点对jet的局部法管加四维胞穷尽](results/whole-continuous-ribbon-rolling-jets-by-a-local-normal-extension.md)。新实际作业复用同一真根，不以有限采样替代结论；全连续reach和闭面共同g仍待。
 - **2026-12-02 / 全阶均值兼容与四到五阶jet已证明**：[真实闭腰单值性消常模式、全球盘第四形和第五Wronskian障碍](results/R938-the-mean-polar-mode-at-every-order-and-the-fourth-to-fifth-waist-jet.md)。是明确非共振与cubic零假设下的形式jet，不宣称旧浮根严格或有限存在。
 - **2026-12-02 / 闭球II的时间表示限制已证明**：[完整null叶、解析空间系数有限时间多项式刚性及严格星形单谐波刚性](results/R935-complete-null-geodesics-and-the-time-dependence-of-the-closed-sphere-second-form.md)。smooth开零集及一般时间族不被排除；实际ring星形未认证。
+
+
+- **2026-12-02 / 全连续接触实际严格通过**：[所有原始点对](results/whole-continuous-ribbon-rolling-jets-by-a-local-normal-extension.md)与[按有向cap削权后的全aux](results/directed-continuous-ribbon-support-diameter-and-all-auxiliary-jets.md)都已将实返直接写入证明。真实D使旧材料证余量变负，需新材证；[实际第五障碍和完整费用](notes/2026-12-02-actual-continuous-jets-diameter-and-fifth-obstruction.md)另存。
+- **2026-12-02 / 完整连续skin厚度判据已证明**：[三维全dual功率覆盖与四类整数排除](results/direct-dual-reach-certificate-for-a-continuous-weighted-skin.md)直接控制紧连续生成族的整个零level，不限有限cell。实际有界预算及frontier接续不自动等于通过；共同g和全时仍待。

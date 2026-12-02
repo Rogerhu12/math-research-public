@@ -1,0 +1,54 @@
+{
+  "identity": "Full continuous skin dual reach after directed all-label cap correction",
+  "source_script": "scripts/torsion_helix_true_continuous_reach.py",
+  "source_git_blob": "4ac7849bd27481222aff5a73214cc25329dafcf3",
+  "source_commit": "400db38d09cbbf9e1a7e7dd733ce05bbc4520924",
+  "dependency_blobs": {
+    "scripts/torsion_helix_continuous_power_boxes.cpp": "26b270c21908cc544fb0ce768e0675f363f9b75c"
+  },
+  "artifacts": {
+    "support": {
+      "run": 46921962104,
+      "job": 143605769090,
+      "artifact": 15629370732,
+      "bytes": 1021880,
+      "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
+      "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
+    }
+  },
+  "saved_states": {
+    "support": {
+      "name": "true_generators.npz",
+      "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
+    }
+  },
+  "argv": [
+    "--cloud",
+    "received/support-states/true_generators.npz",
+    "--support-return",
+    "received/support.json",
+    "--power-helper",
+    "/tmp/power-boxes",
+    "--return-file",
+    "result/summary.json",
+    "--frontier",
+    "result/frontier.txt",
+    "--site-file",
+    "/tmp/panels.txt",
+    "--s-stride",
+    "4",
+    "--u-stride",
+    "5",
+    "--bits",
+    "22",
+    "--budget",
+    "1000000",
+    "--depth",
+    "39",
+    "--fit-rounds",
+    "13"
+  ],
+  "compile_cpp": "scripts/torsion_helix_continuous_power_boxes.cpp",
+  "kind": "continuous_reach",
+  "scope": "Use only the received addressed continuum generator cloud and the directed contact cap floors; lower each old orbit's squared weights as required. Cover the complete 3D dual power range with exact integer exclusions at rho=D_upper/10. This is a new continuous compact generator family, not the old finite skin. Save all unresolved boxes for true continuation. A nonempty frontier is inconclusive. Topology, material witness improvement, C2 smoothing and common-g closed motion remain separate. Include native helper compilation in outer scientific time."
+}

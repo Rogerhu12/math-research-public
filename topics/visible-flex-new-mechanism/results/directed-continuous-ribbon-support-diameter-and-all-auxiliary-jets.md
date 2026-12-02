@@ -60,3 +60,18 @@ $$
 contains $\min_{s,u}G_z$. The upper endpoint uses an actual node. A lower endpoint at least $q_j^2$ establishes its contact constraint at every label. An upper endpoint below $q_j^2$ rules out this fixed weight, independently of all other sites. Every proposed reduced weight defines a new skin and needs its own complete geometry and topology validation.
 
 The implementation optionally saves all addressed integer nodes and dyadic upward bounds for $e_c,e_n,E_c,C_{ss},C_{uu}$, the exact auxiliary binary64 data, scale, shape and input hashes. This cloud also encloses every continuous generator by the convex hull of the four rounded corner positions plus a Euclidean ball of radius $e_c+E_c$. The full material domain and its cyclic seam are included. The independent original-to-original jet calculation addresses two moving labels. Neither contact test supplies a closed intrinsic motion or a reach bound for the continuous completed skin.
+
+
+## Actual continuous bounds and corrected weights
+
+The certified-root run [46921962104/job143605769090](https://github.com/Rogerhu12/math-research-public/actions/runs/46921962104/job/143605769090) gives $D\le2413285256921/1099511627776$ on $4096$ by $11$ true nodes with their full-domain remainder. Two true original radius-$r$ balls give the independent lower bound $D>2.1948558264800012$. Thus the finite point-cloud diameter is insufficient for this continuous completion.
+
+The former first auxiliary orbit is incompatible, the second orbit is inconclusive at its unchanged weights, and the final orbit is compatible everywhere. In the three four-site orbits, respectively, the exact common squared weights
+$$
+ q_1^2=331303815295/4398046511104,\qquad
+ q_2^2=205487401947/4398046511104,\qquad
+ q_3^2=\text{the received exact binary64 value }0.060416556453568915
+$$
+do not exceed the original weights or any of the four corresponding directed lower caps. Hence these revised auxiliary sites satisfy every continuous contact condition. Combining this fact with the [actual all-original-pair certificate](whole-continuous-ribbon-rolling-jets-by-a-local-normal-extension.md) establishes the full contact hypotheses for this new compact continuous generating family. Its reach, topology and closed metric motion do not follow from contact alone.
+
+The former material lower witness falls short of three tenths of this directed upper diameter by about $7.5994\cdot10^{-5}$. This is a failure of the particular sufficient witness, not an upper bound on the true best material displacement. The necessary exact Hermite source is preserved without recomputation in [the addressed original NPZ bytes](../computations/exact-true-hermite-source-20261202.json), and the directed caps and cloud identity are in [the actual compact state](../computations/continuous-all-label-and-fifth-returns-20261202.json).
