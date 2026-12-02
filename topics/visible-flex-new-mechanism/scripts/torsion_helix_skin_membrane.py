@@ -46,7 +46,6 @@ def motion_matrix(mesh,support,c,q2,t,base_count):
     for j in range(3):
         for k,v in enumerate((a,b)):
             rows.append(3*vs+j);cols.append(2*vs+k);vals.append(v[:,j])
-    weighted=q2/t
     minlambda=1.;deviation=0.;agreement=1.;participation=0
     for size in (1,2,3,4):
         use=np.flatnonzero(np.sum(support>=0,axis=1)==size)
@@ -56,14 +55,13 @@ def motion_matrix(mesh,support,c,q2,t,base_count):
         if size==1:
             lam=np.ones((len(use),1))
         else:
-            v=z[:,1:]-z[:,:1];G=v@v.transpose(0,2,1)
-            diag=np.diagonal(G,axis1=1,axis2=2)
-            oo=(diag+weighted[ids[:,:1]]-weighted[ids[:,1:]])/2
-            rhs=(np.einsum('nki,ni->nk',v,p[use]-z[:,0])-t*oo)/(1.-t)
-            try:
-                aa=np.linalg.solve(G,rhs[:,:,None])[:,:,0]
-            except np.linalg.LinAlgError:
-                aa=np.einsum('nij,nj->ni',np.linalg.pinv(G,rcond=2.e-14),rhs)
+            v=z[:,1:]-z[:,:1]
+            # The native CGAL quadratic is (1-t)*J, so its gradient equals
+            # 2(1-t)(p-y). Recover y before solving the small barycentric
+            # system in Cartesian coordinates, avoiding squared condition numbers.
+            target=p[use]-mesh.skin_gap[use,None]*n[use]
+            aa=np.einsum('nki,ni->nk',np.linalg.pinv(v.transpose(0,2,1),rcond=2.e-14),
+                          target-z[:,0])
             lam=np.column_stack((1.-np.sum(aa,axis=1),aa))
         y=np.einsum('nk,nki->ni',lam,z)
         dual=(p[use]-(1.-t)*y)/t
