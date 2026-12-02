@@ -71,3 +71,5 @@
 - [R9026：原R9009真零圈的非平面闭Cauchy数据与全角曲率界](results/R9026-original-central-closed-cauchy-circle.md)（已证明）：独立有向原g输入、完整整数Frenet误差预算和半周期反射闭合；真实嵌入空间圈、秩一主曲率<7.091、共同正宽等距有边环带。全域闭返、全时几何及一ppm仍未付。
 
 - [R9028：单调负曲率内肩闭壳的全法管和长内领](results/R9028-monotone-inner-closed-field-own-normal-tube.md)（已证明的完整几何与定性内领）：2590真实闭族全时 D<1.336474、reach>.13491682、材料比>.0532321、δE>0；充分小真窗在每个预给 Y<1/2 上严格等距。实际 b=10⁻⁵ 两网内领 Gram 峰 4.03×10⁻⁸→5.21×10⁻¹⁰，整闭壳峰仍 .012205。
+
+- [R9027：原g中央三重闭Cauchy圈的全角主曲率小于1/2](results/R9027-threefold-central-closed-cauchy-circle.md)（已证明）：真rho/p输入、镜面乘积严格除螺距、含参数与积分误差的整数迹异号，实际嵌入闭圈及全角有理焦界；产生原g正宽等距有边环带，全域闭返仍待。

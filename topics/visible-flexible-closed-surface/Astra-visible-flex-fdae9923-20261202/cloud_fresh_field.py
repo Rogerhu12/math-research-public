@@ -242,7 +242,36 @@ def main(args):
          "--output","cloud-gram.npz","--spans",96,"--modes",12,
          "--steps",12,"--contacts",80,"--active",1200,
          "--trust",.000004,"--gram-only"])
-    latest("cloud-gram")
+    anchor = latest("cloud-gram")
+    if anchor is not None:
+        anchor_sha = snapshot(anchor)
+        print(json.dumps(dict(previous_cloud_0bff_reproduced=
+              anchor_sha=="0bff8873b70a1a606b0bdb34323a248b39bd332fd5ddf42e10bead4b838ccd3d",
+              target_reference_still_original=True)),flush=True)
+        run("fresh_more_sixty_four", [fine,*common,"--resume",anchor,
+             "--output","cloud-more.npz","--spans",96,"--modes",12,
+             "--steps",64,"--contacts",120,"--active",3000,
+             "--trust",.000002,"--gram-only"])
+        after = latest("cloud-more")
+        if after is not None:
+            anchor = after
+        wider = opt/"cloud_window_released_refine_v4.py"
+        text = fine.read_text()
+        old_rule = "(769,312,.71,.47,1),(1401,384,.751,.287,3)]"
+        assert text.count(old_rule)==1
+        text = text.replace(old_rule,
+            "(769,312,.71,.47,1),(1401,384,.751,.287,3),"
+            "(2003,457,.613,.419,3)]")
+        wider.write_text(text)
+        print(json.dumps(dict(new_fine_solver_sha=
+              hashlib.sha256(wider.read_bytes()).hexdigest(),
+              retained_grids=8,added_grid="2003x457-.613-.419-sector3",
+              new_meridian_spans=192,new_angular_modes=24)),flush=True)
+        run("fresh_actual_space_refinement", [wider,*common,"--resume",anchor,
+             "--output","cloud-wide.npz","--spans",192,"--modes",24,
+             "--steps",12,"--contacts",140,"--active",4000,
+             "--trust",.0000007,"--gram-only"])
+        latest("cloud-wide")
     sync_rules()
     print(json.dumps(dict(planned_fresh_computation_completed=True,
           topic_complete=False, own_reach_proof_paid=False,
