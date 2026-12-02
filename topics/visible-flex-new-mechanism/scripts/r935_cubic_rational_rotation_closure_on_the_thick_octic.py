@@ -17,7 +17,7 @@ import numpy as np
 from scipy.fft import dct, rfft
 from scipy.optimize import least_squares
 
-from r935_longdouble_refined_meridian_and_rotation_fields import LD, _fraction
+from r935_longdouble_refined_meridian_and_rotation_fields import LD, _fraction, _json_numbers
 from r935_matched_quadratic_pole_and_physical_rotation_derivatives import PoleGreenGrid, PoleGreenAction
 
 
@@ -288,13 +288,13 @@ def run(old,cfg,out,group):
         finally:
             excluded+=monotonic_ns()-now
     def emit(label,v):
-        io(lambda:print("R935_THICK_PADE",group,label,json.dumps(v,separators=(",",":"),
+        io(lambda:print("R935_THICK_PADE",group,label,json.dumps(_json_numbers(v),separators=(",",":"),
                       allow_nan=False),flush=True))
     def save():
         doc["exclusive_science_ns"]=monotonic_ns()-begin-excluded
         def write():
             out.mkdir(parents=True,exist_ok=True)
-            raw=(json.dumps(doc,separators=(",",":"),allow_nan=False)+"\n").encode()
+            raw=(json.dumps(_json_numbers(doc),separators=(",",":"),allow_nan=False)+"\n").encode()
             (out/"summary.tmp").write_bytes(raw)
             (out/"summary.tmp").replace(out/"summary.json")
         io(write)
