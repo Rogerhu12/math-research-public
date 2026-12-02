@@ -48,7 +48,7 @@ def block_hessians(model, states, natural, mats, weights):
         yield (transposed@(diagonal@design)).tocsc()
 
 
-def native_hessian_many(model, states, cache=None, order=4, n_angle=256):
+def native_hessian_many(model, states, cache=None, order=4, n_angle=256, quadrature_config=None):
     """Return one symmetric CSC tangent per input field, in model coordinates.
 
     The natural-area domain, source spans and uniform angular weights agree
@@ -64,15 +64,23 @@ def native_hessian_many(model, states, cache=None, order=4, n_angle=256):
         return []
     results = [sparse.csc_matrix((model.n,model.n)) for _ in states]
     geo = model.geometry
-    u = 2*np.pi*np.arange(n_angle)/n_angle
-    rows = max(1,2048//n_angle)
+    if quadrature_config is None:
+        u_old = 2*np.pi*np.arange(n_angle)/n_angle
+        wu_old = np.full(n_angle,2*np.pi/n_angle)
+        def integration(chart,side):
+            qs,ws = quadrature(geo,chart,order)
+            return qs,ws,u_old,wu_old
+    else:
+        from amplitude_native_quadrature import NativeQuadrature
+        integration = NativeQuadrature(geo,order,n_angle,quadrature_config).integration
     for side in (1,-1):
         for chart in ('shoulder','cap'):
-            qs,ws = quadrature(geo,chart,order)
+            qs,ws,u,wu = integration(chart,side)
+            rows = max(1,2048//len(u))
             for lo in range(0,len(qs),rows):
                 q,w = qs[lo:lo+rows],ws[lo:lo+rows]
                 natural,mats = model.evaluation_design(chart,side,q,u)
-                weights = np.repeat(w,n_angle)*2*np.pi/n_angle
+                weights = np.outer(w,wu).ravel()
                 for i,block in enumerate(block_hessians(model,states,natural,mats,weights)):
                     results[i] += block
     return [((h+h.T)*.5).tocsc() for h in results]
