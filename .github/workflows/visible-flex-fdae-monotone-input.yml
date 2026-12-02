@@ -5,7 +5,6 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/visible-flex-fdae-monotone-input.yml'
-      - 'topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_*.py'
 permissions:
   contents: read
 jobs:
@@ -82,7 +81,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_refine.py"
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_active.py"
           sha256sum "$input"
-          python "$input" --start "$RUNNER_TEMP/monotone-fitted.npz" --spans 64 --modes 8 --iters 5 --cap 7.39 --output "$RUNNER_TEMP/monotone-refined.npz"
+          python "$input" --start "$RUNNER_TEMP/monotone-fitted.npz" --spans 64 --modes 8 --iters 8 --cap 7.36 --output "$RUNNER_TEMP/monotone-refined.npz"
           sha256sum "$RUNNER_TEMP/monotone-refined.npz"
