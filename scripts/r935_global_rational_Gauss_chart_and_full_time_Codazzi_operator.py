@@ -386,7 +386,7 @@ class Position:
         W=self.d["W"]
         return (a+c)/(2*W),(a-c-2j*b)/(2*W)
 
-def complete_read(ref,seed,opt):
+def complete_read(ref,seed,opt,state_out=None):
     """All-time rational numerator, physical determinant, and Jacobian checks.
 
     The returned enclosure covers continuous time at the supplied spatial
@@ -497,6 +497,11 @@ def complete_read(ref,seed,opt):
         comparison.append(row)
     reading["archived_vs_Cayley_second_form"]={"components":list(seed_names),"rows":comparison,
         "area_measure":"trapezoid on the actual archived cylinder for the fixed A-transformed metric"}
+    if state_out is not None:
+        state_out.update(denominator_floor=floor,Codazzi_upper=upper)
+        if joint:
+            state_out.update(Gamma=gamma,common_Codazzi_upper=remaining,
+                             connection_rank=ranks,connection_singular_values=singular)
     if joint:
         ix=np.linalg.norm(singular,axis=-1)>0.
         svratio=np.divide(singular[...,1],singular[...,0],out=np.zeros_like(floor),where=ix)
@@ -505,7 +510,7 @@ def complete_read(ref,seed,opt):
                 third_structural_null_roundoff=float(np.max(singular[...,2])),
                 equal_node_original_and_remaining_numerator_L2=np.sqrt(np.mean(l2,axis=(0,1))).tolist(),
                 fitted_nodal_all_time_Codazzi=float(np.max(remaining)) if np.all(np.isfinite(remaining)) else None,
-                actual_metricity=common_metricity_read(ref,gamma,float(opt.get("metricity_safe_h",.08)),opt))
+                actual_metricity=common_metricity_read(ref,gamma,float(opt.get("metricity_safe_h",.08)),opt,state_out))
         reading["shared_torsion_free_projection"]=rd
     return reading
 
@@ -571,7 +576,7 @@ def normalized_to_frame(der,cols):
     return one,two
 
 
-def common_metricity_read(ref,G,cut=.08,opt=None):
+def common_metricity_read(ref,G,cut=.08,opt=None,state_out=None):
     """Test the differential metrizability identities for one fitted field.
 
     This does not assert existence of a common metric. The rank-selected
@@ -590,6 +595,8 @@ def common_metricity_read(ref,G,cut=.08,opt=None):
     g1,g2=G[..., :,0,:],G[..., :,1,:]
     R=times(h,eps)+d1[..., :,1,:]-d2[..., :,0,:]+g1@g2-g2@g1
     P=-R@eps
+    if state_out is not None:
+        state_out.update(P=P,h=h)
     grad=normalized_to_frame(ambient_gradient(P,Q,ref.x),ref.frames)
     J=times(tr(ref.B),I2)-ref.B
     dh=normalized_to_frame(pair(J,ref.dB),ref.frames)
