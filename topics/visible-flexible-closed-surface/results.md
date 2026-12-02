@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9014：五个真实投影角函数的全角界与各实场连续直径](results/R9014-projected-angular-fields-and-certified-diameters.md)（已证明）：固定投影85488全角向量范数均<2；65767/7fcf/dd1c/487f各自D及5%材料门，b6bed和f132更锐D≤3.704/3.703、材料>.057604/.057620。12网焦门恢复是真XYZ，仍非全域曲率/法管或1ppm证。
+
 - [R477：非平面双rim、新完整固定g与真实时空闭族](results/R477-nonplanar-rims-and-a-new-complete-fixed-metric.md)（已证明）：三扇真实可展rim放开旧Cauchy数据，g89388固定；六步f545全时嵌入、D<3.698798164、材料比>.05007573375及δE>0。十网440ppm仍有限，新reach/全Gram未付。
 - [R9013：真实三Bernstein时间控制的全时几何](results/R9013-genuine-bernstein-time-field-with-continuous-geometry.md)（已证明的有限轨迹几何）：cbc实际115425位置坐标，全时闭C²嵌入/D<3.694629263/材料比>.05013223761/δE>0/四圈/非镜像由完整时间控制壳认证；九时十一网首步1337.28ppm只是数值；额外六点全t固定Kg正/实K负也已证，需改物理分支，自己的管未付。
 
