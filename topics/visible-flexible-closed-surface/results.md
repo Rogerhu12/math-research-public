@@ -73,6 +73,8 @@
 
 ## 新增结论
 
+- [R467：完整共形三标记族及其内禀正则集障碍](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)：自身reach/D>.100267、材料比>.053108、δE>0和等面积准确；纯Möbius平移不能全时精确等距，须真实改像。
+
 - [R465：三真实闭返族自身的最小宽度图像分离](results/R465-minimum-width-separation-of-closed-returns.md)（已证明，未完整等距/嵌入）：对20f82b15、c9aedfcb、982bb3d1各自全初面与96真末点，完整方向有向网给δE/D分别≥.028590593696、.015954892974、.021121553317；宽度的全E(3)不变性和Hausdorff二Lipschitz涵盖任意反射/旋转/平移，不借父几何。全时嵌入、reach及1ppm另待。
 
 - [R427：真法向标记滚动闭腰的完整固定度量及全法管](results/R427-rolled-normal-marked-complete-waist.md)（已证明）：独立实体97221e3c，原R395完整g全U<.005079963；自身全时reach≥.370、D<3.699087171、δmat/D>.05581656、δE>0，三真ASCII网各<3.91MB有整数证。解析标环及两侧真二阶回接全部有向覆盖，作为新的完整输入继续准确求解，不冒对93a严格下降。

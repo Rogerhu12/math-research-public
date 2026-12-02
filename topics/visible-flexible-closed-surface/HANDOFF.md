@@ -11,7 +11,7 @@
 - 公开部分 clone：`/workspace/scratch/2f97531a329c/visible-flex-public`；私有队列部分 clone：同父目录 `visible-flex-private`。新数值断点分别在 `vf-work-fixed`、`vf-work-closure`、`vf-work-structure`；不提交可重算数组。
 - 实际公开 pull 后已完整读根/题 README 于 `cc4668df00bee3a0d875c4898d0f56d31ccb477f`；随后实际 pull 到 `5a304f1e10ce6bef2efdd0add9af083eef5de6a5`，根/题差异为空；05:49:13 UTC 又真pull `f53cb93a0ed2f8779ecf13a5ef869d8be7bbb4d5`（前 `600bf6d88aac9c911821fdc6d40bdb4ba521e120`），两README无变；非FF立即rebase后，首六步及接手稿已正常推 `845bb53f14406350d1d4a623efe33a8059545a3d`；05:56:40真pull该HEAD后两README无变，闭返两层已推 `9de2a7a9ed8429ca0a39cde353b1f6c75014c185`；06:01:09真pull该HEAD两README无变，第三层已推 `70f129e9ddfdde07a53fefcc35d138bff602efa6`。私库实际 pull 到 `dac3ac417aa12dfa3985059d3cbc068fbb91dce3`，相对初读 `e3d9963cf516b47fd24759bc34401bd2f866a720` 根差异为空。
 - 私QUEUE已在 `0bfa51cb352da467cce1e8f9faa0fefc7d40d755` 成功登记本会话（content SHA `a6f86314…`）。此前终端rebase signal 9、恢复后fetch ENOSPC，只读旧内容后按授权小文本接口更新该一行；4次并发冲突均重新读后重试成功。旧未推 `ce3031870a` / `0335733038` 与全部文件保留，首私clone移至 `/tmp/visible-flex-private-first-2f975`，原路径为符号链接。第二私clone `visible-flex-private-small` 的实际pull已成功到 `90fc57b7dcc7b9ad6002a0793580a563830054f7`（06:12:54读取终行）；相对dac3根README无变，QUEUE正确。没有把API更新当实际pull。
-- 06:10短暂宿主断联后已恢复；R465首推遇CONNECT403，退避后06:15:17实际公开pull至 `6abb1b44ac4d8bfe61e5156274ac5aac709e33ab`，相对9de2两README无变，rebase并正常推成 `98b8e184380e106ee602768658cc70e0437060b3`。这一对提交是当前公开规则比较基准/已推科学结果。
+- 06:10短暂宿主断联后已恢复；R465首推遇CONNECT403，退避后06:15:17实际公开pull至 `6abb1b44ac4d8bfe61e5156274ac5aac709e33ab`，相对9de2两README无变，rebase并正常推成 `98b8e184380e106ee602768658cc70e0437060b3`。06:18:46实际pull98b8两README无变；06:22:22又真pull `593a00021ae302b566e8d6f018a7f5700a9d6351`，两README仍无变，十二步曲率修复已正常推 `03ca8a384a96248404559d3ad93201b249a874e4`。
 - 公共目录初次较宽检出曾遇ENOSPC，缩为脚本/结果/近三日笔记后可工作。05:40–05:44宿主不可用；05:44:34轻读确认恢复，后均正常git；主卷后来仅18MB，保留搬移旧私clone后恢复约1GB空余。
 - 每次 pull 后核根及题 README，至少每小时真双 pull；在实际收到终行后更新本段。普通终端 git 逐结论推，非快进立即 rebase 重推；不把 API 读当 pull。不再触发已结束的旧 runner。
 - 开工文献状态复核见 [本轮记录](notes/2026-12-02-2f975-takeover-and-literature.md)。Hu 定性闭球面稿、Ghomi 等非刚性稿不能替代本题定量完成门。
@@ -34,7 +34,7 @@ R434/R435 已交完整包找回到 `vf-recovery/R434-fixed-53d-c493-complete.zip
 
 ## 3. 结构线
 
-去掉H后探索完整共形材料流与可动标记；任何等面积/同Teichmüller类只消除部分约束，不能冒等距。真实固定初面下仍须逐点求解标量共形因子，不允许把Möbius参数压小后把固有误差当网格收敛。结构子代理在 `vf-work-structure` 推导和实算，未达门前不登记完成。
+[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)给修改后R435三同型标记的完整共形/等面积族，自身reach/D>.100267、材料比>.053108、δE>0。但三个非Lipschitz内禀高斯曲率点在纯Möbius+谐坐标平移轨道上被移标，准确等距将连续固定有限集，故该非零平移轨道不可能全时Λ=1；不把其等面积或小b当精确解。该排除不给1ppm数值底，不限制真实物理纠正。结构子代理已改从707d实档 `vf-work-fixed/proj256/step-6.npz` 做所有非零角Gram模的真实位置发现；发现中径向平均g可自由，合适后仅冻结一次。旧scalar-shoot未读到接受终行，不提交为结果。
 
 ## 4. 继承但未重复的其它前沿
 
