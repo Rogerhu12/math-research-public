@@ -25,7 +25,7 @@ fadd44/46933999476的2436逆函数材料已算，summary04dc0889、NPZca7ff9a0/a
 **6be/46964155454真实partial**：[首案[1010,1864]七接受步+三冻结网](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)，fine I3−4.45561e−5/I5+.01106218、macro.119615未过。summary597072a1/NPZb0fc4a65，外7892909575ns。最后两独立场因numpy.bool_保存失败，complete0、后两案未开；54df/e312/f0b67恢复仅补未保存末读并首次后两案，**run46970630436/job143783942974 queued**。不重七步/三网。真complete行后才配9d14局域伴随。
 
 f596逆肩定理精确保整个外部/真实初D/reach/首trace，但需非平直首肩；真实3SL2权核上I3/I5 rank2和定量共同零另验。b141/9d14纯局域伴随已main：必要一趟15态dense对账后五伴随，非零残差不能冒根。已测广10控的SL2 rank3与核中双迹浮满秩只诊断。
-ff0c11/46964156358三规范口：[完整实返](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)。固定块持出≤1.72e−12，独立细化N3指标5.916e−5；零口I5仍1.7894497696e11、所需扭转宽−.28710。唯一提议总第三口正，独立精修域外失败，0新第五，不排整类。4d1b/270c新物理边角纯校正待根核，不重表/18路径，近源修根不作新第五搜索。
+ff0c11/46964156358三规范口：[完整实返](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)。固定块持出≤1.72e−12，独立细化N3指标5.916e−5；零口I5仍1.7894497696e11、所需扭转宽−.28710。唯一提议总第三口正，独立精修域外失败，0新第五，不排整类。[4d1b/270c物理边角校正](results/R938-an-exact-straight-port-transfer-and-a-physical-corner-corrector.md)已根核：直口完整状态/灵敏度闭式，消第三口，最多五半径的一根非负轴；纯源未跑，无新I5，不重表/18路径。
 4a3e/46933999522同g同a=.0005的9/13/17最大Gram到.000221435、材.000180908仍未过，fixed17=35aae8c1。完整l/m/n首次8d6541 **46964155532/job143760221478 queued**；原g只算子/已测第五诊断，不再正l拟合或归咎旧坐标。fine第五flux相对.000206仅诊断。
 
 ## 真带→精确领→全reach→共同metric
