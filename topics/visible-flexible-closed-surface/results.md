@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9015：同一完整g强制外三阶迹及新尾修自己的全管](results/R9015-compatible-outer-third-jet-and-own-repaired-tube.md)（已证明）：完整水平/竖/相位三阶迹，正宽n:.88/.966/.015新场独立4096×384法管、D<1.25880/reach>.12642689/材料>.05489/δE>0。外端全角局部正K已证；501网外16错圈修复只限该网，变号根邻仍有窄错支，全Gram/收敛继续。
+
 - [R9014：五个真实投影角函数的全角界与各实场连续直径](results/R9014-projected-angular-fields-and-certified-diameters.md)（已证明）：固定投影85488全角向量范数均<2；65767/7fcf/dd1c/487f各自D及5%材料门，b6bed和f132更锐D≤3.704/3.703、材料>.057604/.057620。12网焦门恢复是真XYZ，仍非全域曲率/法管或1ppm证。
 
 - [R477：非平面双rim、新完整固定g与真实时空闭族](results/R477-nonplanar-rims-and-a-new-complete-fixed-metric.md)（已证明）：三扇真实可展rim放开旧Cauchy数据，g89388固定；六步f545全时嵌入、D<3.698798164、材料比>.05007573375及δE>0。十网440ppm仍有限，新reach/全Gram未付。
