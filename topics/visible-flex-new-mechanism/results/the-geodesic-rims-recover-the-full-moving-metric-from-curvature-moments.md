@@ -23,7 +23,7 @@ The normalized even Fourier transform, \(dA=\Lambda(L^2/C)\,d\xi\,dh\) on the un
 
 ## A uniform upper from finitely many physical integrals
 
-Let the physical area be \(A\), assume \(\Lambda\le B\) on the genuine chart and \(|K|\le K_*\) on the entire surface. A certified reach \(\rho>0\) for a \(C^2\) embedded carrier permits \(K_*=\rho^{-2}\). These are inputs for the actual surface in question. Set
+Let the physical area be \(A\), assume \(\Lambda\le B\) on the genuine chart and \(|K|\le K_*\) on the entire surface. A certified reach \(\rho>0\) for a \(C^2\) embedded carrier permits \(K_*=\rho^{-2}\). Here (B) is an independent, directed bound for the true conformal chart, for example from a uniform lower bound on the actual harmonic speed. A reach lower bound alone does not furnish (B); a future successful metric match cannot be used to supply this input. Set
 \[
     V=2C A K_*/L^2,\qquad F=2B K_*,\qquad
     a=\min((2\pi/L)^2,(\pi/T)^2).
@@ -33,7 +33,7 @@ Then \(|\omega_{kl}\widehat f_{kl}|\le V\) for every nonzero mode and \(\|\Delta
  U_{t,N}(\xi,h)=\sum_{0<\max(|k|,|l|)< N}
  e^{-t\omega_{kl}}\widehat f_{kl} e^{2\pi ik\xi+i\pi l h}.
 \]
-Including both vertical signs accounts for the cosine normalization. The following explicit bound needs no top-order derivatives of \(K\) or \(\Lambda\):
+Including both vertical signs accounts for the cosine normalization. Equivalently, if the sum is written with nonnegative vertical indices, use each horizontal frequency as above, coefficient one for the vertical constant mode, and coefficient twice the displayed Fourier coefficient times the cosine for each positive vertical index. The following explicit bound needs no top-order derivatives of \(K\) or \(\Lambda\):
 \[
  \|f-\widehat f_{00}-U_{t,N}\|_\infty
  \le Ft+\frac{8V}{a}e^{-atN^2}
@@ -50,6 +50,6 @@ The total physical areas determine its scale without evaluating a logarithmic ze
  \|f_t(\xi+d,h)-f_0(\xi,h)\|_\infty
        \le |\log(C_t A_t/(C_0 A_0))|+2\varepsilon .
 \]
-With exact inputs, equality of \(C,A\) and of all the nonzero, translated **log-density coefficients** implies equality of the entire translated metric multiplier. Equal \(C\) makes the eigenvalues \(\omega\) equal as well, so this is equivalent to matching all the corresponding curvature moments. The two separate physical rim points then suffice to glue and preserve the entire true band by the two-rim theorem. At unequal capacities this uniform bound supplies its uncorrected scalar input; its height factor, two rim comparisons and actual collar correction still enter the closed Gram estimate. A finite mesh angle defect, a heat polynomial without its tail or a harmonic-coordinate estimate without a verified positive speed does not supply these continuum hypotheses.
+At equal capacities the logarithmic scale in this last bound reduces to the absolute log area ratio. With exact inputs, equality of \(C,A\) and of all the nonzero, translated **log-density coefficients** implies equality of the entire translated metric multiplier. Equal \(C\) makes the eigenvalues \(\omega\) equal as well, so this is equivalent to matching all the corresponding curvature moments. The two separate physical rim points then suffice to glue and preserve the entire true band by the two-rim theorem. At unequal capacities this uniform bound supplies its uncorrected scalar input; its height factor, two rim comparisons and actual collar correction still enter the closed Gram estimate. A finite mesh angle defect, a heat polynomial without its tail or a harmonic-coordinate estimate without a verified positive speed does not supply these continuum hypotheses.
 
 This use of curvature moments compares entire moving, generally nonaxisymmetric density profiles. The earlier R937 result treats area moments as exclusions for comparison with a prescribed longitudinally symmetric target.
