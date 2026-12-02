@@ -160,3 +160,94 @@
 
 
 - **2026-12-02 / 两条新完整构造已证明**：[有节点负层的偶齐次透明与真实非线性传递](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)，有实际闭母线并列出厚度成本；[固定真实核心的环带单标量全Killing等价](results/a-pinned-harmonic-annulus-scalar-for-the-true-marked-killing-flow.md)，双rim标记及保护开领精确匹配。尚无同时满足全部宏幅/全时几何的有限族。
+
+## 2026-12-02：真实Hermite核上的解析相对框限制
+
+[完整证明](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)：只需一个非恒物理弧长多项式曲率单元，周期实解析的相对框系数若使原生纵向Gram与纵向材料坐标无关，法/切偏移必须为零，不能给闭torus。辅助多项式解析延拓不延拓真实分段曲率；重参数化与世界坐标形变仍开放。
+
+## 2026-12-02：规范锥长的有限多项式兼容
+
+[完整证明](results/R938-polynomial-first-and-cubic-traces-on-canonical-conical-lengths.md)：每个齐次Robin迹对各零势锥长多仿射，完整真三阶迹为N/(χ⁴H4)，N每长≤10；所有切口首模驻点时首共振自动保留、次数≤6。真二阶均值和整个规范球尾都有闭式。一般支必须另施H2=0及几何正性；不把分母穿零或浮点插值当根证书。
+
+## 2026-12-02：共同联络的完整消元与跨抛物线度量恢复
+
+[完整证明](results/R935-all-time-elimination-of-the-common-torsion-free-connection-and-recovery-of-its-positive-metric.md)给出时间Codazzi的全部六分量消元、真实区间多项式投影下界、全局正度量的holonomy等价以及无曲率除法充分判据。正则零或实解析数据可由Q对称、h∇Q−dh⊗Q=0和一点正定恢复全域正g；S²上的完整Gauss–Codazzi继而构造全局浸入。数值低秩截断、全时嵌入、reach及宏幅分别保留缺口。
+
+同稿已补全一般平滑零集的全局线性椭圆恢复及强制性证明：DΓ*DΓ+h²无核且coercive，唯一G的能量为零与一点正定恰判指定Γ的正共同度量及Gauss。并给真实Galerkin收敛和反对称/正性距离的独立下界，保留Codazzi与几何验收。
+
+## 2026-12-02：真实调和密度的形导数与全时ambient厚度界
+
+[完整证明](results/shape-derivative-and-thick-ambient-guard-for-the-pinned-harmonic-cylinder.md)导出全Dirichlet方程、真实有限元Jacobian及混合曲率的主符号；全域ambient变形给reach显式下界，紧支撑C³场有2/r与8/r²控制。旧有限皮面的凸包见证保直径，实际polygonal rim与真实core分开防动。该定理要求合格连续参考，未以PL数据替代闭C²载体。
+
+## 2026-12-02：实际闭载体正PL图及有限双帽独立验算
+
+[实际记录](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156得0剩余接触闭torus、cut annulus/disk及45790正UV/精确总面积1，已保存三份状态；它是可继续的PL种子，真实完整Killing仍有22.87–83.86叶差。46933999522固定幅度空间加密仍在2.21e−4真实Gram，未满足本题；配点与独立物理误差已明确区分，正l图失败保留为表示限制。
+
+- **2026-12-02 / 真连续局部skin图充分条件已证明**：[强凹对偶、全真柱转移与局部tube注入](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)。完整证明52d53经root复核；首次源94871289已修梯度常数2sqrt(2gap)，尚无实际pass。有限skin不因此等于原P，全reach与同g另需完成。
+
+- **2026-12-02 / 同一个厚闭初面的两个独立非刚体方向及完整二次空间jet已证明**：[真正非平面腰、双帽与混合项](results/R938-two-independent-thick-waist-modes-and-their-full-mixed-quadratic-spatial-jet.md)。9886f356根审通过，初reach>.15D，两个参数的平方及混合空间系数全相容。只到二阶；尖层H10额外三阶共振不能遗漏，不转借旧宏材或有限族。
+
+- **2026-12-02 / 非度量共同联络的真实全局位置与统一Gram界已证明**：[GL3两极发展、粘合与精确Hodge部分](results/R935-actual-sphere-positions-before-exact-metricity-of-the-common-connection.md)，8962b536经root逐式复核。只用G一阶导数、全连接曲率及metricity；明确C³时间拓扑使Y在C²连续。此为充分误差估计，不声称已有合格g或实际全时嵌入。
+
+- **2026-12-02 / 两独立实际计算的第五与有限缝失配吻合**：[同g同幅的物理归一化和三档原值](notes/2026-12-02-R938-the-measured-fifth-Robin-predicts-the-finite-polar-seam-flux.md)。2aΦ关系为代数恒等；两官档在.0005的fine第五预测相对差.000206是浮点诊断，不是rigorous exclusion或有限余项界。无新计算费用。
+
+- **2026-12-02 / 正reach闭面的相对Ck平滑及sharp liminf reach已证明；真内带逐点不变、normal单图同胚、D收敛。未替代原皮厚度/真领或全Killing。** [完整证明](results/relative-smoothing-preserves-the-sharp-liminf-of-reach-on-a-true-ribbon.md)，5c1222cc经root独立审查，未运行新科学。
+
+- **2026-12-02 / 真实保护领与pinned共形滑动的定量闭缝已证明；显式图修正经det与边界度数判据给全闭嵌入滑动，逐叶q/e控制完整Gram。仍需光滑真载体及实际小缺陷。** [完整证明](results/a-quantified-true-collar-repair-of-the-pinned-conformal-slide.md)，09881f8b经root独立审查，未运行新科学。
+
+- **2026-12-02 / 真实第五极障碍在首/三阶相容锥口支上是有限次数多项式条件；I5=N5/(d^4 H4^3 H6)、逐口deg≤26，c6残数仿射，球尾规则多项式递推无近极数值积分。完整高频/均值仍另核。** [完整证明](results/R938-a-polynomial-fifth-polar-obstruction-on-the-first-and-cubic-conical-port-locus.md)，39d10711经root独立审查，未运行新科学。
+
+- **2026-12-02 / 实际共同仿射入口在archive身份门退出，levels=[]，尚无新A/联络/XYZ；保留身份门修真正来源错误。** [完整实际记录及费用](notes/2026-12-02-R935-actual-affine-entry-stopped-at-the-source-identity-check.md)。
+
+- **2026-12-02 / 2436新函数材料实返：唯一采样厚且条件宏>.3的2336仍有正三阶1536.66279；两个新三阶零的宏比/厚度组合均未过。** [完整实际记录及费用](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)。
+
+- **2026-12-02 / 实际8盒edge/aux诊断：16分支及两个局部极值floating active，最小所见目标gap+.00459305585；不是薄反例，也非全域reach证。** [完整实际记录及费用](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)。
+
+
+## 2026-12-02：解析全皮与精确真正 Frenet 带的闭面接入
+
+[完整证明](results/an-entropic-analytic-skin-with-an-exact-genuine-ribbon-replacement.md)给出统一熵正则的全空间解析函数、Hessian算子范数≤2、改正有限权重的整层区间精确梯度最小值，以及全零面的reach下界。真正横柱内用显式截止项保持处处正的法向导数，把保护内带精确接入C²闭环面，并用凸包给出全接入过程的直径上界。假设均可由已锁定有限档和待返local-return检验；没有把肩部reach或共同Killing度量当成定理后果。最终源 [torsion_helix_entropic_true_ribbon_graft.py](scripts/torsion_helix_entropic_true_ribbon_graft.py)（agent blob ce8a7fe7eeef15b3dbe0a1af3d6a3b8298a15248）已双审，尚未科学运行。
+
+
+## 2026-12-02：逆材料的全初面法管与独立缩腰变量
+
+[完整证明](results/R938-a-dyadic-certificate-for-the-full-normal-tube-of-signed-inverse-materials.md)用两列真实ODE的Wronskian精确给出物理高度，证明112bit有向多项式传播、全子午线直径和两主曲率检验的正确性，并给出包括对侧帽的带符号法管单射证明。缩短平面腰改变固定初g的D，而不改变同一帽的首/三/五阶兼容性；两独立包络的交点只提议新D阈值。最终源3d6a34e与首次配置run-inverse-normal-tube-20261202只接actual2436返回中2336、2326的已存参数，未重扫。未运行前没有数值pass；即使pass，有限同g宏族和全时reach仍必须独立完成。
+
+
+## 2026-12-02 19:18:53 UTC：通过解析函数排除接入后的所有远法向接触
+
+[完整定理](results/excluding-every-distant-graft-contact-by-two-values-on-modified-normal-rays.md)用旧解析层函数的全空间梯度Lipschitz界和全新闭面上的函数值带宽，证明两个端点不等式即可排除每条改片法线的整个长段。结合覆盖完整短法段的ambient Hess界及全肩曲率，Federrer商的极小/double-normal论证给出整闭面reach。文件逐项给出真实Frenet坐标的逆导数、参数Hess、截止导数与短段区域覆盖常数。该严格条件结论免去新的全远对大扫；仍要实际有向验证肩曲率和新法向梯度。无科学运行或未测数值。
+
+
+## 2026-12-02 19:31:22 UTC：固定真实外部、直径与reach的逆肩自由度
+
+[完整定理](results/R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)给三条实际逆输入的严格闭合参考存在证；2336用Riccati比较给正球尾，不依赖旧采样。非平直首肩的三条物理SL2导数权分别从t²、t³、常数起，故可用三紧支补偿量作Banach隐函数定理，在无限维核上精确保完整传递矩阵和真正首trace。Wronskian恢复真实高度，整个两帽外部原位不变；局部严格曲率/半径余量令全初D与真reach也**恰相同**。纯flat领的Riccati积分因子给反向限制：非零首保持控无法复原退出斜率。I3/I5的秩、符号、共同零和有限运动均另开。
+
+
+## 2026-12-02 19:35:27 UTC：变化闭面之间的共同度量和两实点闭缝
+
+[新增完整定理](results/two-physical-rim-points-close-the-moving-harmonic-registration-on-the-genuine-ribbon.md)在已登记R886/R894的全annulus标量判据上补出严格两点化：两张含相同真带的torus，其core均nonseparating；capacity和整个平移Λ相等后，每条rim仅一个实物点即可固定全部弧长相移，由单位法测地线唯一性得到整真领并闭缝。另给实际target密度模ω下近似修正的C¹/全Gram定量界。初参考Λ可以有大变化，目标是变化形状追踪整个Λ图样；并未证明已有这样的形状族或essential core，后者另验。
+
+
+## 2026-12-02 19:36:35 UTC：真正框带的空间link及essential充分检验
+
+[完整证明](results/a-directed-framing-link-test-for-the-essential-genuine-ribbon.md)用原有有向云恢复两条真带边的整数折线，给出全近/中/远标签分离以及逐段插值尾，从而严格保持两分量Gauss映射degree。整数有理投影拒全部退化后计算异分量有符号交叉总和的一半。若实际link非零，则任何包含该同一真带的闭torus上，核心均essential且切开为annulus；零值不作否定结论。源79238813与首次配置仅接已有cloud2d41/core58e4，未有未测数值。
+
+
+## 2026-12-02 19:46:20 UTC：从曲率矩控制全部移动度量
+
+[完整证明](results/the-geodesic-rims-recover-the-full-moving-metric-from-curvature-moments.md)利用真核心测地边界，把C²共形浸入的弱Gauss方程作Neumann反射到平torus。每个非零logΛ系数恰由完整物理Gaussian曲率矩给出，含正确capacity、频率与相位归一化；热半群正缩性和显式8m模式壳尾给全未测频率的sup上界，物理面积及capacity固定常数模。真Λ上界B是独立有向前提，reach不能替代。两个capacity不同时分别做热核并保留高度Gram因子；配双rim闭缝条件才进入共同g。这是完整可验证充分框架，非已求得闭族或已测全g。
+
+
+## 2026-12-02 19:50:04 UTC：移动面积矩到真实站点形控的正伴随
+
+[完整推导](results/the-moving-area-coefficients-and-site-adjoint-on-the-physical-cut.md)从已保存的物理annulus/cut关系写出H Dirichlet和p有周期lift的全自由角场方程，保留CA/L²尺度、旋转相位及两rim点条件。两个椭圆伴随精确给物理点梯度，再由熵envelope与真正隐函数根传播到全部站点；真保护带上的影响逐站精确抵消。论文同时给出有限三角形quadrature误差及两张PL图非共形剪切的双边Gram因子，区分有限图与连续光滑度量。纯推导，无未测共同g或新大计算。
+
+
+- **2026-12-02 / 全肩曲率的完整有向判据已证明**：[真entropy接入的两维区间曲率检验](results/a-two-dimensional-interval-curvature-test-for-the-true-entropy-graft.md)给出不含root二阶导的精确2×2 PSD式、强凸dual余界、全归一Gibbs尾协方差、真frame/根盒和全覆盖通过/点反例/未决三种结论。它接已有全normal-ray定理，但尚无实际全肩计算通过，不把接入前reach转借。
+
+
+- **2026-12-02 / 同一候选材料的真实联络修正已证明**：[恢复逆度量自身的LC与全时三Gram预算](results/R935-the-true-Levi-Civita-connection-of-one-recovered-inverse-metric-and-its-all-time-Gram-budget.md)完整给出精确K(E)、曲率/Codazzi变换、含parabolic点的真实SO3曲率范数及q=15π(M/m)f的物理误差界。它去掉试探联络metricity门而保持G，仍需真实二阶G/全域f/固定候选后的加密与自身几何，没有新数值pass。
+
+
+- **2026-12-02 / 固定外部几何的三五阶响应已给完整精确算子**：[局域三/五阶伴随与五权秩判据](results/R938-the-local-cubic-and-fifth-adjoints-on-the-physical-transfer-leaf.md)从真实球尾和三个非共振腰消元推出15动态/五反向行及无需径向有限差分的二Jet Lie括号；五权独立当且仅当SL2叶上两响应独立。纯scripts/r938_local_cubic_fifth_adjoint_on_a_frozen_inverse_shoulder.py已根/exact审，等实际signed后态；尚无实际满秩或共同零，完整有限族不由低阶响应自动推出。

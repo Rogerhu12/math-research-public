@@ -11,7 +11,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: visible-flex-native-publication-4fe8b2c7
+  group: visible-flex-native-publication-4fe8b2c7-verified-rebase-${{ github.ref_name }}
   cancel-in-progress: false
 jobs:
   publish:
@@ -86,7 +86,42 @@ jobs:
             report['rounds'].append(row);checkpoint()
             print('ACTUAL_PULL_ROUND '+json.dumps(row,ensure_ascii=False,separators=(',',':')),flush=True)
             if blobs!=EXPECTED:raise ValueError('Public README changed; read the actual diff before publishing')
-            if public_pull.returncode:raise RuntimeError('Public pull failed after checking both READMEs: '+public_pull.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:])
+            if public_pull.returncode:
+             report['rebase_conflicts']=report.get('rebase_conflicts',[])
+             def without_sync_times(s):
+              s=re.sub(r'公开最近成功的终端 pull／双 README 检查为 \*\*[^*\n]+\*\*。','PUBLIC_ACTUAL_PULL_RECORD',s)
+              return re.sub(r'私库最近实际终端 pull 为 \*\*[^*\n]+\*\*','PRIVATE_ACTUAL_PULL_RECORD',s)
+             continuation=public_pull
+             while continuation.returncode:
+              conflicts=git(public,'diff','--name-only','--diff-filter=U').splitlines()
+              if conflicts!=[TOPIC+'/HANDOFF.md']:
+               report['unresolved_conflicts']=conflicts;checkpoint()
+               raise RuntimeError('Rebase needs a concrete content merge; conflicts='+repr(conflicts)+' '+continuation.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-1800:])
+              path=conflicts[0]
+              versions={n:git(public,'show',':'+str(n)+':'+path) for n in (1,2,3)}
+              hashes={str(n):git(public,'rev-parse',':'+str(n)+':'+path) for n in (1,2,3)}
+              if without_sync_times(versions[1])==without_sync_times(versions[2]):
+               chosen=3;why='upstream differs from merge base only in the two actual-pull fields'
+              elif without_sync_times(versions[1])==without_sync_times(versions[3]):
+               chosen=2;why='replayed commit differs from merge base only in the two actual-pull fields'
+              else:
+               report['unresolved_handoff_versions']=hashes;checkpoint()
+               for n in (1,2,3):print('HANDOFF_REBASE_VERSION '+json.dumps({'stage':n,'git_blob':hashes[str(n)],'content':versions[n]},ensure_ascii=False),flush=True)
+               raise RuntimeError('Handoff has substantive edits on both sides; inspect the three saved git blob addresses '+json.dumps(hashes))
+              (public/path).write_text(versions[chosen]+'\n');git(public,'add','--',path)
+              mode='skip' if run(public,'diff','--cached','--quiet',check=False).returncode==0 else 'continue'
+              report['rebase_conflicts'].append({'at':utc(),'path':path,'versions':hashes,'chosen_stage':chosen,'reason':why,'action':mode})
+              checkpoint()
+              continuation=run(public,'-c','core.editor=true','rebase','--'+mode,check=False)
+              current_blobs={p:git(public,'rev-parse','HEAD:'+p) for p in EXPECTED}
+              if current_blobs!=EXPECTED:
+               report['changed_readmes_after_rebase_resolution']=current_blobs;checkpoint()
+               raise ValueError('README changed while continuing the actual rebase; inspect its diff')
+             after=git(public,'rev-parse','HEAD');pubtime=utc()
+             row['after_original_pull_command']=row['after_actual_pull']
+             row['after_actual_pull']=after;row['public_utc']=pubtime
+             row['completed_rebase_after_sync_only_conflict']=True
+             checkpoint();print('ACTUAL_REBASE_COMPLETED '+json.dumps(row,ensure_ascii=False,separators=(',',':')),flush=True)
             h=public/TOPIC/'HANDOFF.md';content=h.read_text()
             content,n=re.subn(r'公开最近成功的终端 pull／双 README 检查为 \*\*[^*\n]+\*\*。',
                 '公开最近成功的终端 pull／双 README 检查为 **'+pubtime+' / '+after+'**。',content,count=1)
