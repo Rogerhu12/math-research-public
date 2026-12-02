@@ -1,0 +1,11 @@
+{
+  "tensor": "bdd459751f014d15027b84dbb131340c96322f150741ce611f67d5ce3abced65",
+  "angular_quadrant_boxes": 1024,
+  "normal_sign": 1,
+  "horizontal_radius_upper": 0.29524200445605325,
+  "absolute_z_upper": 1.2212713769999546,
+  "vertical_tangent_upper": 0.0790310085350359,
+  "support_lower": 1.2315691908557291,
+  "tangential_position_upper": 0.2312295590950888,
+  "scope": "Full final rim of the supplied finite shared-jet tensor in its own frame."
+}
