@@ -148,12 +148,22 @@ def load_runs(files, selected_frame=None):
                 tang = polish.get("critical_tangent_inertia") or {}
                 matched_grid = (polish.get("hessian_native_gauss_order")==native.get("native_gauss_order")
                                 and polish.get("hessian_native_n_angle")==native.get("n_angle"))
+                identity_sha = native.get("native_quadrature_identity")
+                if identity_sha:
+                    matched_grid = (polish.get("hessian_quadrature_identity")==identity_sha)
+                elif r["frame"]=="polar_caps":
+                    matched_grid = False
                 r.update(native_polish_state_sha256=state_sha, solver_seed_sha256=backup_sha,
                          native_polish_stationarity_pass=polish["native_stationarity_pass"],
                          native_hessian_stable=bool(polish.get("stable_computed_tangent") is True and matched_grid
                                                    and tang.get("negative")==0 and tang.get("near_zero")==0),
                          native_hessian_negative=tang.get("negative"),native_hessian_near_zero=tang.get("near_zero"),
                          native_polish_iterations=len(polish.get("history",[])))
+            r["native_quadrature_identity"] = native.get("native_quadrature_identity")
+            r["native_peak_grid_identity"] = native.get("native_peak_grid_identity")
+            r["native_peak_search_performed"] = native.get("native_peak_search_performed")
+            if "native_quadrature" in native:
+                r["native_quadrature_rule"] = native["native_quadrature"]["rule"]
             r["native_fields"] = [k for k in FIELDS if k in native]
             for k in r["native_fields"]:
                 if not polish:
@@ -259,6 +269,16 @@ def compare(rows, ref):
             same_readback_grid = all(prev.get("native_"+k) is not None and
                                      prev.get("native_"+k)==r.get("native_"+k)
                                      for k in ("native_gauss_order","n_angle"))
+            if r["native_quadrature_identity"] or prev["native_quadrature_identity"] or r["frame"]=="polar_caps":
+                same_readback_grid = bool(r["native_quadrature_identity"] and
+                                          prev["native_quadrature_identity"]==r["native_quadrature_identity"])
+            explicit_peaks = (r["native_peak_grid_identity"] or prev["native_peak_grid_identity"] or
+                              r["native_peak_search_performed"] is not None or
+                              prev["native_peak_search_performed"] is not None or r["frame"]=="polar_caps")
+            same_peaks = (bool(r["native_peak_grid_identity"]) and
+                          r["native_peak_grid_identity"]==prev["native_peak_grid_identity"] and
+                          all(v["native_peak_search_performed"] is True for v in (prev,r))) if explicit_peaks else same_readback_grid
+            g["same_native_peak_grid"] = same_peaks
             g["same_native_readback_grid"] = same_readback_grid
             for m in metrics:
                 a,b = prev.get(m),r.get(m)
@@ -276,7 +296,8 @@ def compare(rows, ref):
                         common = all("native_dU_dqx_N" in v and "native_dU_dqy_N" in v for v in (prev,r))
                     if m=="torque_Nmm" and key[2]!="fixed":
                         common = common and prev.get("native_torque_scope")==r.get("native_torque_scope")
-                    if not common or not same_readback_grid:
+                    is_peak = m in FIELDS and m not in ("U_J","Um_J","Ub_J")
+                    if not common or not same_readback_grid or (is_peak and not same_peaks):
                         status = "no_common_native_readback"
                         g[m+"_gate"] = status
                         statuses.append(status)
