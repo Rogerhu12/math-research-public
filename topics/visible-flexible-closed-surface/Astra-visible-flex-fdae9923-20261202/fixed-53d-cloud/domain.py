@@ -48,6 +48,7 @@ def main():
     root = S.F.Bound()
     lo, cut, hi = Q(1, 10), Q(101, 125), Q(1)
     edges = {lo + (hi - lo) * i / args.cells for i in range(args.cells + 1)}
+    edges.update(q for a,b,_,_ in root.pieces for q in (a,b) if lo < q < hi)
     edges.add(cut)
     if lo < S.d < hi:
         edges.add(S.d)
