@@ -259,9 +259,15 @@
       "run": 46866644043,
       "source_commit": "6b28046a76b71eecb113d4479576f304b67fdf18",
       "scope": "Single adjacent D15045 K176 continuation from actual stationary K160; thirteen-step derivative check and all original/physical-face gates unchanged.",
-      "completion_and_convergence": "Observed in progress; no K176 equilibrium or convergence asserted before actual output.",
+      "completion_and_convergence": "Completed and accepted atK176 from actualK160; noK192 requested. Projected residual4.7022594967e-6. K160-to-K176 G4 U/torque differences0.0263993%/0.0196769%, global signed-strain/VM maximum0.648551%, eight physical-face global/collar maxabs/VM maximum1.95057666%; all signed diagnostics also pass. Actual269764-byte ZIP and all9 members verified independently.",
       "previousRun": 46858032899,
-      "request": "parameters/d45_continuations/K160_to_K176.json"
+      "request": "parameters/d45_continuations/K160_to_K176.json",
+      "artifact_id": 15599708591,
+      "artifact_zip_sha256": "2e6c2452f56db13b34656c824506a6eb15733dcb91f6dff45fe95b7e9ee15a9d",
+      "state_sha256": "a980d92f9f69d70ae8bb9f9a9412fd4c8634269c6c74ef644793649f547e5052",
+      "G4_sha256": "51bff81dc33ab709a39ce3e5e5121db639e9764649896427c8d08f0c8a6ab63e",
+      "final_audit": "results/D150_45_K176_final_audit.json",
+      "final_audit_sha256": "8e9dbfb766a3ed9ed56541268838f233801afe84c2131560380686abd3e09c80"
     }
   ],
   "rule_reads": {
@@ -271,11 +277,11 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "954669832024e3f1e1e456e5777eda7c7987e499",
+    "last_actual_pull_public_main": "5ee0102f44911b2a88613035362fefaf6dd3d74c",
     "last_actual_pull_private_main": "b4a8042c4225d973f7c0773c28230ca01c783fbf",
-    "last_actual_pull_context": "Public actual pull/rebase completed11:31:36UTC to95466983; root/topic README unchanged. Private actual pull --ff-only completed11:23:22UTC tob4a8042c; root README unchanged. No private edits or pushes.",
+    "last_actual_pull_context": "Public actual pull/rebase completed11:44:23UTC to5ee0102f; root/topic README unchanged. Private actual pull --ff-only completed11:23:22UTC tob4a8042c; root README unchanged. No private edits or pushes.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-    "last_actual_pull_verified_UTC": "2026-12-02T11:31:36.701190+00:00",
+    "last_actual_pull_verified_UTC": "2026-12-02T11:44:23.830162+00:00",
     "last_terminal_retry_UTC": "2026-12-02T08:07:40.184388+00:00",
     "last_terminal_retry_outcome": "Explicit existing workdir restored terminal access; original cwd was missing. New independent partial clones and actual pull --ff-only succeeded in both repositories; rule blobs remain unchanged.",
     "continuation_public_actual_pull_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
@@ -284,9 +290,9 @@
     "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
     "last_actual_pull_private_UTC": "2026-12-02T11:23:22.612165+00:00",
-    "last_actual_pull_public_UTC": "2026-12-02T11:31:36.701190+00:00",
-    "last_public_actual_pull_UTC": "2026-12-02T11:31:36.701190+00:00",
-    "last_public_actual_pull_origin_head": "954669832024e3f1e1e456e5777eda7c7987e499",
+    "last_actual_pull_public_UTC": "2026-12-02T11:44:23.830162+00:00",
+    "last_public_actual_pull_UTC": "2026-12-02T11:44:23.830162+00:00",
+    "last_public_actual_pull_origin_head": "5ee0102f44911b2a88613035362fefaf6dd3d74c",
     "last_private_actual_pull_UTC": "2026-12-02T11:23:22.612165+00:00",
     "last_private_actual_pull_head": "b4a8042c4225d973f7c0773c28230ca01c783fbf"
   },
@@ -422,14 +428,15 @@
     "previousK": 160,
     "nextK": 176,
     "run": 46866644043,
-    "source_commit": "6b28046a76b71eecb113d4479576f304b67fdf18"
+    "source_commit": "6b28046a76b71eecb113d4479576f304b67fdf18",
+    "status": "Completed and accepted atK176; no next-level request."
   },
   "control_cases_summary": {
-    "scope": "Small-JSON physical summary, with separate pre-C1 K checks and fixed-K C1 local checks. Four accepted final controls; H15045 and D15045 pending.",
+    "scope": "Small-JSON physical summary with separate pre-C1 K checks and fixed-K C1 local checks. Five accepted final controls including D15045 K176; H15045 remains pending.",
     "filesSHA256": {
-      "scripts/control_cases.py": "432e0a88e732ccfeb8a825e05b4053b7d88cc2d91d4b3f6d9072483d21527b73",
-      "results/control_cases.json": "4833fc6caae424b6075920e20d74d9e662eff298b2fb503f79e7b1f72b4d30d2",
-      "results/control_cases.csv": "b6278d3acac1d8f011f83370e49400bf057a01eac476fc65858b6f0e54099299"
+      "scripts/control_cases.py": "d9d0b9a2eb266bfedeb1665ea0637c7d8ecacecf10a828f6be75bf5254a1c043",
+      "results/control_cases.json": "affc46fa66b8c12afed2861f613f3e4b4c57329ef8347bf73127e58c74451362",
+      "results/control_cases.csv": "e130fdae630fad1806b9a70c407c9baeaff1525c2bbb296c8f1c118d5e355b50"
     }
   },
   "full_phase_surface_csv_scope": {

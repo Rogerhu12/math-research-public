@@ -391,11 +391,12 @@ hotspot 默认取工程目录 results/hotspot_audit.json，可用 --hotspot 指�
 
 最后的控制工况汇总只读取小JSON，不再求解或读取大场：
 
-    python scripts/control_cases.py --out "$Q151_OUT/control-cases"
+    python scripts/control_cases.py --out "$Q151_OUT/control-cases" \
+      --d45 results/runs/46866644043/held-d150-45
 
-默认四个已通过的90°/固定B工况与两个明确pending槽。两条45°支路实际通过后，可分别追加 `--h45 results/runs/<run>/<accepted-H150-case>` 和 `--d45 results/runs/<run>/held-d150-45`；入口拒绝仍未过驻点或峰值门槛的目录。它分开保存原C²的K80/K96全域及历史夹圈差、固定K96的C¹局部E差，以及B两条独立加密轴，不把这些层次合并成未经计算的联合误差保证。
+以上命令重建五个已通过工况（含D150/45° K176），并保留H150/45°明确pending槽。后者实际通过后追加 `--h45 results/runs/<run>/<accepted-H150-case>`；入口拒绝仍未过驻点或峰值门槛的目录。它分开保存原C²的K80/K96全域及历史夹圈差、固定K96的C¹局部E差，以及B两条独立加密轴，不把这些层次合并成未经计算的联合误差保证。
 
-K160→K176的实际输入另冻结于 `parameters/d45_continuations/K160_to_K176.json`，使用与K144→K160相同的单级入口；活动参数只是当前指针。该阶段保持已验证的13个差分步长及原门槛，不重算K160。
+K160→K176的实际输入另冻结于 `parameters/d45_continuations/K160_to_K176.json`，使用与K144→K160相同的单级入口；活动参数只是当前指针。该阶段保持已验证的13个差分步长及原门槛，不重算K160；正式K176已通过，因此没有K192请求。
 
 ## 8. 小文件与来源检查
 

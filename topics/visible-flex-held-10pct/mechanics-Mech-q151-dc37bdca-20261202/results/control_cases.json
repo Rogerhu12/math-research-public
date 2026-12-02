@@ -192,8 +192,32 @@
     },
     {
       "case": "D150_A45",
-      "status": "pending",
-      "reason": "No accepted adjacent physical-face and residual receipts selected."
+      "status": "accepted",
+      "level": "K176",
+      "U_J": 0.08658946393818485,
+      "Um_J": 0.0031435416304600706,
+      "Ub_J": 0.08344592230772477,
+      "G4": "results/runs/46866644043/held-d150-45/D150-K176-G4.json",
+      "residual": 4.702259496687757e-06,
+      "residual_kind": "projected",
+      "adjacent": {
+        "pair": "K160 -> K176",
+        "U": 0.00026399325689806556,
+        "torque": 0.00019676859869368629,
+        "per_face_abs_VM_max": 0.019505766633747344,
+        "signed_envelope_VM_max": 0.006485506515455818
+      },
+      "evidence": [
+        "results/runs/46866644043/held-d150-45/D150-45-adjacent.json"
+      ],
+      "exterior_abs_strain_pct": 0.8429475807899158,
+      "exterior_VM_MPa": 15.81994572014408,
+      "interior_abs_strain_pct": 0.8641062526735154,
+      "interior_VM_MPa": 13.855343793874331,
+      "run": 46866644043,
+      "source_commit": "6b28046a76b71eecb113d4479576f304b67fdf18",
+      "run_receipt": "results/runs/46866644043/held-d150-45/run.json",
+      "G4_sha256": "51bff81dc33ab709a39ce3e5e5121db639e9764649896427c8d08f0c8a6ab63e"
     }
   ],
   "input_file_sha256": {
@@ -237,6 +261,9 @@
     "results/fixed_b_faces/DK72.json": "78b09b50b7b3bbfa0f55b278c1e9c21b0e4710267b904929c67b0cac016bd007",
     "results/fixed_b_faces/DK104.json": "bc9ed949421eca9cd800a0667202755a4c34a00249260f56145f82532bb94c46",
     "results/fixed_b_faces/DE96.json": "7080dfb88bba82ee1eed56d62e88f130ca73a99c1be17c6f5ce54b5edaf63b56",
-    "results/runs/46840612420/reference-held-d150/run.json": "429473f4a4b41080022d300a4f3c596957e80d215485335541381e48611ade78"
+    "results/runs/46840612420/reference-held-d150/run.json": "429473f4a4b41080022d300a4f3c596957e80d215485335541381e48611ade78",
+    "results/runs/46866644043/held-d150-45/run.json": "489bcda372265a445b234625f8b28085c30a309c077f0b05f7ec8ff35ea565b1",
+    "results/runs/46866644043/held-d150-45/D150-45-adjacent.json": "84d48102950251b081b4a0756785d77c27fbff60df3caa313e306d9f0e5385f2",
+    "results/runs/46866644043/held-d150-45/D150-K176-G4.json": "51bff81dc33ab709a39ce3e5e5121db639e9764649896427c8d08f0c8a6ab63e"
   }
 }

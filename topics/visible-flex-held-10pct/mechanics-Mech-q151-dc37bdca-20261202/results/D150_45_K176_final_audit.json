@@ -1,0 +1,139 @@
+{
+  "researchCase": "D150 full-lobe held 45 degrees",
+  "run": 46866644043,
+  "sourceCommit": "6b28046a76b71eecb113d4479576f304b67fdf18",
+  "job": 143409679226,
+  "artifact": 15599708591,
+  "archiveBytes": 269764,
+  "archiveSHA256": "2e6c2452f56db13b34656c824506a6eb15733dcb91f6dff45fe95b7e9ee15a9d",
+  "checkedArchiveMembers": {
+    "D150-K144-G4.json": "dbf2adad366f1eea1768ec1c95d032ea583cc5463393d21b09c040d43adfcbe4",
+    "D150-normalized-heldPathPositive-extra-s176-u384-k176-m30-w0.05-centralEven-fullLobe-forward-45.npz": "a980d92f9f69d70ae8bb9f9a9412fd4c8634269c6c74ef644793649f547e5052",
+    "D150-K160-G4.json": "eef07956313b2866605689270fd202e99dd3427072b0286d72a43bed6df1d0e1",
+    "D150-heldPathPositive-extra-s176-u384-k176-m30-w0.05-centralEven-fullLobe.json": "f4aaec4295bbf83b4b09f5bd3e00359677b5bbeac897b5a2f01548a1d2191b47",
+    "D150-45-adjacent.json": "84d48102950251b081b4a0756785d77c27fbff60df3caa313e306d9f0e5385f2",
+    "D150-start-K176.json": "39f26f42a772810836f2d5006b3789a1e02c8ab02bbfd842a345ea114d6b80eb",
+    "D150-start-K176.npz": "bf35a9e9759afe40c33d5e0c6d556fbcde627bfa80198744be53a6940fe2d0bf",
+    "G4-readback-method.json": "d37580cb213fc0f8caa3130fe618c7dd60c29bfbf7438f75d51baf18195ae300",
+    "D150-K176-G4.json": "51bff81dc33ab709a39ce3e5e5121db639e9764649896427c8d08f0c8a6ab63e"
+  },
+  "proofScope": "Numerical stationarity and adjacent-level checks in the specified Ritz discretization",
+  "coarseK": 160,
+  "fineK": 176,
+  "accepted": true,
+  "projectedGradientInf": 0.000004702259496687757,
+  "stationarityTolerance": 0.00002,
+  "G4EnergyNmm": {
+    "membrane": 3.1435416304600707,
+    "bending": 83.44592230772477,
+    "total": 86.58946393818485
+  },
+  "nativeEnergyNmm": 86.59000644016012,
+  "torqueNmmPerRad": 149.53095376229484,
+  "amplitudeReactionN": 12.666683010619684,
+  "sineErrorMm": 3.8501508329233516e-10,
+  "cosineMm": 7.422538333036439,
+  "minAreaRatio": 0.998920527508514,
+  "globalEnvelopeRelative": {
+    "G4UNmm": 0.00026399325689806556,
+    "torqueNmmPerRad": 0.00019676859869368629,
+    "surfaceMin": 0.005316387083890945,
+    "surfaceMax": 0.006485506515455818,
+    "vonMisesMPa": 0.0010404762121416049
+  },
+  "globalEnvelopeTolerances": {
+    "G4UNmm": 0.01,
+    "torqueNmmPerRad": 0.01,
+    "surfaceMin": 0.02,
+    "surfaceMax": 0.02,
+    "vonMisesMPa": 0.02
+  },
+  "maximumGlobalRelative": 0.006485506515455818,
+  "maximumRequestedPerFaceRelative": 0.019505766633747344,
+  "maximumSignedDiagnosticRelative": 0.019505766633747344,
+  "perFaceTolerance": 0.02,
+  "byPhysicalFace": {
+    "exterior": {
+      "global": {
+        "G4SignedStrainMinimum": -0.008011740118824358,
+        "G4SignedStrainMaximum": 0.008429475807899158,
+        "G4MaximumAbsoluteStrain": 0.008429475807899158,
+        "G4VonMisesMPa": 15.81994572014408,
+        "relativeAbsStrain": 0.007621954332574908,
+        "relativeVonMises": 0.0010404762121416049
+      },
+      "collar": {
+        "G4SignedStrainMinimum": -0.002079151326944953,
+        "G4SignedStrainMaximum": 0.0024466568931069974,
+        "G4MaximumAbsoluteStrain": 0.0024466568931069974,
+        "G4VonMisesMPa": 3.2570800343660444,
+        "relativeAbsStrain": 0.006588721452454022,
+        "relativeVonMises": 0.006539921296575872
+      }
+    },
+    "interior": {
+      "global": {
+        "G4SignedStrainMinimum": -0.0075022208723793515,
+        "G4SignedStrainMaximum": 0.008641062526735153,
+        "G4MaximumAbsoluteStrain": 0.008641062526735153,
+        "G4VonMisesMPa": 13.855343793874331,
+        "relativeAbsStrain": 0.006485506515455818,
+        "relativeVonMises": 0.004872990476236806
+      },
+      "collar": {
+        "G4SignedStrainMinimum": -0.0018849450439020429,
+        "G4SignedStrainMaximum": 0.0017621759172984348,
+        "G4MaximumAbsoluteStrain": 0.0018849450439020429,
+        "G4VonMisesMPa": 2.507009957250112,
+        "relativeAbsStrain": 0.019490629249184887,
+        "relativeVonMises": 0.019505766633747344
+      }
+    }
+  },
+  "hotspots": {
+    "compression": {
+      "strain": -0.008011740118824358,
+      "face": "exterior",
+      "side": -1,
+      "materialQ": 0.011976314285846553,
+      "geodesicPoleD": 0.7381212140922774,
+      "uDeg": 351.5625,
+      "collarFraction": 12.762424281845545
+    },
+    "tension": {
+      "strain": 0.008641062526735153,
+      "face": "interior",
+      "side": -1,
+      "materialQ": 0.009691923107026676,
+      "geodesicPoleD": 0.7388877971766533,
+      "uDeg": 347.34375,
+      "collarFraction": 12.777755943533064
+    },
+    "vonMises": {
+      "MPa": 15.81994572014408,
+      "face": "exterior",
+      "side": -1,
+      "materialQ": 0.011288765011806217,
+      "geodesicPoleD": 0.7383519379928251,
+      "uDeg": 175.78125
+    }
+  },
+  "hessianActionCheck": {
+    "utc": "2026-12-02T11:22:27.1898340Z",
+    "seed": 15137,
+    "acceptedStepTriple": [
+      0.1024,
+      0.0512,
+      0.0256
+    ],
+    "richardsonAndMutualRelative": [
+      0.0000031722036732796212,
+      0.000006247628226662855,
+      0.000008065126110876331
+    ],
+    "originalCenteredAnchor": 0.0002,
+    "originalCenteredAnchorRelative": 0.0005250761049417566,
+    "tolerance": 0.00002
+  },
+  "verification": "Full ZIP SHA and all nine numerical-member hashes checked against the run receipt. The five envelope ratios and eight per-face ratios were independently recalculated from the archived K160/K176 values."
+}

@@ -263,7 +263,7 @@ def main():
             'global_pair','global_U','pre_C1_K80_K96_faces','radial_pair','radial_U','radial_per_face_abs_VM_max',
             'radial_per_face_nonzero_trace_max','adjacent_differences_json']
     with (a.out/'control_cases.csv').open('w',newline='') as f:
-        w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore')
+        w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore',lineterminator='\n')
         w.writeheader()
         for row in rows:
             item = dict(row)
