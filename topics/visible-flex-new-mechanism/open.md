@@ -155,3 +155,8 @@ BM新84次已经完成，8带双门并非闭载体。按负滚球窗选择rank4�
 ## 其余未闭条件和执行义务
 
 R520虽有任意接近.5厚比的精确小flex，宏材.3D仍未得。H101/H120/Cubic、R940B/C及所有旧R938输入继续按[本次归档](notes/2026-12-02-open-before-thick-rational-and-short-corridor-readings.md)、其中原notes/results和更早open里的精确条件推进；不得把局部/子类排除当原题完成，不重做已登记结论。末尾原执行条款逐字保留在归档：实际每次pull查双README、至少每小时同步、NFF pull --rebase再推至成功、每结论push、私QUEUE本会话进行中、公开Actions数算如实计费、源码/参数/run/hash/必要小状态之外不存大包/日志。HANDOFF<10KB、open<30KB、md<100KB/topic<200MB。达到全部完成标准前不断接续。
+
+
+## 2026-12-02：新的共同曲率、真实整环面与主谱跟踪
+
+[最新实际返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)：原厚三主支的有限Padé5/6余差稳定非零；旧宽帽cone的弱肩slack约−.032，初末数据不混。新[四参初参考全文](results/R938-a-four-parameter-closed-reference-with-slow-common-curvature-onset.md)给完整初法管和缓曲率入口，实际双端BVP冻结4+170参数并独立查位置；尚非同g闭形变。新best4完整滚心环面从真5控起，所有几何门按.1D与.3D设定，不迁旧薄目标。真实小eps环先跑ray2，保持实际中心overlap和5th Sturm编号；未来换主支接其已存谱图，不复扫。上述每一项若未过门，接真实后态或改变明确输入继续。

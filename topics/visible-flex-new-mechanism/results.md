@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / 全参数初参考已证明**：[四参数共同曲率的缓入口闭参考](results/R938-a-four-parameter-closed-reference-with-slow-common-curvature-onset.md)：全box闭C²初面reach≥.235、D<2.31，完整前.02的|K|<.535，两个真2jet和两曲率矩自动同时保持；全时同g补帽仍待实际边值解。[厚Padé与旧肩实际返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)保留三组非零预测及独立锥场必要约束，不把浮点失配当全题排除。
+
 - **2026-12-02 / 精确有限判据已证明**：[共同标量分母将真实有限Cayley jet延成精确小闭flex](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)。d1类对实际H120混合初场排除，d3仍须实际矢量闭合与秩降处正则性；厚H106输入开始固定加密。
 
 - **2026-12-02 / 三组真实返回**：[短走廊、全调和流与宽手性帽](notes/2026-12-02-short-corridors-harmonic-flow-and-wide-helical-cap-returns.md)。8带双门中仅3负滚球窗非空，接最佳真实后态造全闭载体；Hodge真实全误差约1.967、无shape接受；170帽全Gram约.7587且厚失败，正K Cauchy初态也失稳。全部实际费用和hash保留，未达题标。
