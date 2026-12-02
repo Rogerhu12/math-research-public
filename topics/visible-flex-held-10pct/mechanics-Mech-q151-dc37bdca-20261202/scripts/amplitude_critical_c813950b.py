@@ -115,7 +115,7 @@ def catalog(paths,cfg):
                 boundary=boundary,samples=samples))
     groups=defaultdict(list)
     for p in profiles:
-        groups[(p["size"],p["alpha_deg"],tuple(p["mesh"]),p["direction"],p["frame"])].append(p)
+        groups[(p["size"],p["alpha_deg"],tuple(p["mesh"]),p["direction"],p["frame"],json.dumps(p.get("native_quadrature"),sort_keys=True))].append(p)
     candidates=[]
     for key,ps in groups.items():
         # Replicates at the same h are separate receipts, not a thickness bracket.
@@ -140,7 +140,7 @@ def catalog(paths,cfg):
                             continue
                         if min(v["C_mm"] for v in coverage)>bounds[0]+1e-6 or max(v["C_mm"] for v in coverage)<bounds[1]-1e-6:
                             continue
-                        candidates.append(dict(size=key[0],alpha_deg=key[1],mesh=list(key[2]),direction=key[3],frame=key[4],
+                        candidates.append(dict(size=key[0],alpha_deg=key[1],mesh=list(key[2]),direction=key[3],frame=key[4],native_quadrature=json.loads(key[5]),
                             h_interval_mm=[a["h_mm"],b["h_mm"]],C_interval_mm=bounds,
                             pair_at_h_mm=src["h_mm"],upper_root=right["type"],receipt=src["receipt"],
                             other_receipt=other["receipt"],kind="sampled_pair_count_change_only"))
@@ -327,6 +327,10 @@ class Corrector:
             rec["smallest_conditional_mode"]=v
             raise BranchFailure("conditional tangent lost positivity; classify transverse event independently")
         rec["k_N_per_mm"]=float(diag["d2U_dC2_N_per_mm"])
+        if abs(c)<=1e-9*m.C0:
+            force_source=nat if getattr(self.args,"native",False) else r
+            rec["q_reaction_N"]=[float(force_source["dU_dqx_N"]),float(force_source["dU_dqy_N"])]
+            rec["q_hessian_N_per_mm"]=diag["d2U_dq2_N_per_mm"]
         # Optional strength of a branch jump, in physical mm, for the evidence.
         if self.cache:
             disp=(m.position_basis@(x-seed)).reshape(-1,3)
