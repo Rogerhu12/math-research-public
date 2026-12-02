@@ -4,7 +4,7 @@
 
 ## 授权、规则与读头
 
-- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **f3fe7daae2fc45991d967eec16c8d8e2edbc7b19**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头ada0d3d0c…的双README差异为空。
+- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **666878710e4fe18e5fbdbd1920c5357e590732d9**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头ada0d3d0c…的双README差异为空。
 - 私库实际pull读头 **393d228512d8b53e59dedaea10240d81e2ae7bd9**；根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，本题README不存在。QUEUE新认领已普通推送 **96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5**；全部非快进均立即rebase再推，规则差异为空。
 - 已读全部根/题规则、母题定义、H/open/当前log及相关notes；采用含反射材料δmat及.1D reach。正常main写、不force；每pull检查双README，每条结论推送；令牌仅CLI环境；子代理gpt-6.2-astra/ultra；可再生数组不入Git。
 - 本轮接手、文献和晚返回入口见[续接记录](notes/2026-12-02-980f70e5-resumption.md)。[完整前会话H](https://github.com/Rogerhu12/math-research-public/blob/5932a317e4b9b8381bd3251de999adcb4bfde3a5/topics/visible-flex-held-10pct/HANDOFF.md)保全原授权/中断及旧链来源；不重复已付原根。
@@ -22,7 +22,7 @@
 
 ## 正在执行与具体后继
 
-1. **R176/R177新977基点**：run46708764595/art15522331264 已付原1152深/全帽，field bce4e536…，同g7dbece97…连续metric≤7.53613e−9、K≤3.295156。run46713387753/art15523687780 已付该点45列。所有原SHA在R176/R177及[本轮详细H](https://github.com/Rogerhu12/math-research-public/blob/d951e7955ba649e7cda680f110d1da3e16e39e3f/topics/visible-flex-held-10pct/HANDOFF.md)。旧联合977六场只改g/32H逐位未改、两肩，末坡缝虽.000648014而全谱变坏；新U未付深，不重复原六根。
+1. **R176/R177基点**的完整帽、45列已付，原件入口见上；旧六个977环只改g/32H不变，漏谱变坏，不重复。当前推进采用新强场及其自身全45列。
 
 2. **原RK16–128、M40四代及43–47晚返回已实读**：全部数据入口和负向结果见[晚返回](notes/2026-12-02-980f70e5-late-returns.md)，不重求旧根。43–46到全目标，47增广本支回折、48无根；M40四代减缝伴漏谱恶化，不能冒角收敛。R179–181另付同一高度表示的四层连续C²实际层差；高精原变分见下。
 
@@ -42,6 +42,8 @@
 
 **持久执行入口**：`held10-980f70e5-strong-center.yml`分原环/肩单侧、1152原FJ、quad物理端口、全45列保存tar工件。`strong_center_pipeline.py`消费冻结强目标；跨主机若原场末位不同则记实际新SHA并用其自身全方程/后继证明，不借旧场SHA。已存64物理对照不重付，`--root-only`后直接高精物理核。手动Actions dispatch无令牌写权限，使用根规则授权的正常push触发；不改权限。
 
-本次续接重推规则读头（双README空差）：7a26f279985,3f0206608f8,f08dfbfa12a,cc4b30b2bc8,253bd4540b5,812597e2129,ad99c8ea70b,a2da26c5d43,4b2a134e12f,d22dc3178c5,b8aac36b2ad,f3fe7daae2f。
+本次续接重推规则读头（双README空差）：7a26f279985,3f0206608f8,f08dfbfa12a,cc4b30b2bc8,253bd4540b5,812597e2129,ad99c8ea70b,a2da26c5d43,4b2a134e12f,d22dc3178c5,b8aac36b2ad,f3fe7daae2f,666878710e4。
 
 **R184帽几何预算**：[证明](results/R184-rim-geodesic-cap-support-and-radius.md)给实际帽自身边界/曲率/诱导距离的全位置与支撑公式；强g有理Lg<.295319381672，强肩边界五量已付。若真正共位置/法向、帽K≤3.35及径向误差≤.0002，则半径<1.480066288、support>.34853317；当前坡缝正，未套作闭面。两项真实Actions已于09:30:29 UTC开始：强场46851682230/job143357719001，四档端口46851682325/job143357718661，源7a288c588。
+
+**R183完整原有限逆证**：[证明](results/R183-certified-original-finite-native-inverses.md)直接包络16/64/128各73792原行和任意全源，κ<6.673e−10，原节点缩放逆<2.745e13。真64→128切图最大差∈(.6093828,.6094800)，唯一64←64；这是有限矩阵结论，未冒连续ODE/一致M逆界。全部小回执与完整候选图已入源目录，完整原FJ/框保留工件。

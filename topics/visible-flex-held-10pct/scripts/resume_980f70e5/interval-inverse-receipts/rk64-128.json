@@ -1,0 +1,28 @@
+{
+  "source": [
+    "4c97a33461e55ea30f7b91af77a04476751c593679025f0f9cb76dca1154033d",
+    "a844977f18f22033a3c5633a4fdff635edb0f93573c17fdaa064d1e841f4ad9a"
+  ],
+  "source_roots": [
+    "e7efa2e6d4582509bfc4100f86134fee2df3aca34b89f627da9c5cbe22e40040",
+    "912786257bd6ef3227aff021a0355b5baaede80f220dffde3207d20454ced1ee"
+  ],
+  "max_entry": [
+    0.6093828358542962,
+    0.6094799361336188
+  ],
+  "witness": [
+    31,
+    31
+  ],
+  "physical_modes": [
+    64,
+    64
+  ],
+  "witness_signed_later_minus_earlier": [
+    -0.6094799361336188,
+    -0.6093828358542962
+  ],
+  "all_other_entries_upper": 0.3232725446004474,
+  "certified_unique_peak": true
+}
