@@ -19,7 +19,7 @@
 
 - [R938 完整极距障碍](results/R938-released-cap-pole-distance-profile-obstruction.md)：旧释放凸深帽的任何保 belt 配准（含两帽交换）双 Lipschitz 失真 >27/25，任共同 g 两端 operator 误差 >52/677。原 area/inradius/两幅/厚结论保留；必须改变实际帽型或初 g。[全时双标量定理](results/R938-exact-area-and-apex-inradius-throughout-the-released-cap-family.md)已证明：唯一正光滑 L(s),t(s) 同时保 dA 与真实顶点内径；仍受完整极距障碍，继续真实非凸帽。
 - [R935 实际 sigma 修复](results/R935-actual-horizontal-mean-in-the-four-mode-work.md)：四次势在 P0=diag(sigma,sigma,1) 与 D=diag(1,-1,0) 上分别重算，物理根须 q²<sigma²；全部二阶/三阶/曲率随真实 P 更新。H119 原 46763930007 三组只在 sigma=1 错误断言退出，无已接受谱候选。[实际返回](notes/2026-12-02-r935-three-actual-four-mode-returns-and-their-unresolved-quartic-error.md)：run46837619263，sigma=21/25；三四谱组合通过各层谱拟合，但互易缺陷 .003–.013 未合格。新谱径向 workflow 从三实际系数接续，保费用，不重试六个旧失败。H120 的1+|q|曲率因子确是实际 sigma+|q| 的安全上界。
-- H120：已登记的 [厚闭六阶 jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 不是精确时间段。继续由真北帽 Darboux Dirichlet 问题与非线性纬圈传播建立精确 g，赤道完整闭合仍需解。不能把 O(t⁷) 当全闭等距。
+- H120：已登记的 [厚闭六阶 jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 不是精确时间段。[精确北半球与赤道迹定理](results/R935-exact-northern-hemisphere-and-the-nonlinear-equatorial-closing-trace.md)已证明：真极帽Dirichlet解经有限复角宽度传播到赤道，精确同g且匹配六jet；反射闭合当且仅当整条垂直迹 T=0。现仅 T=O(t⁷)，仍需真正闭合根；不把小半球当闭族。
 - H101 run46770703324：graph 八叶均未覆盖，不能从两端第五 work 异号推出中间零点。新 even 10..28 与 odd15/17/19/21/23 共15普通逆实返 proved=True，原各自官方包保留。H120 run46770714322 六有限环谱残差仍约 .63–.70，没有同侧第五 work 括区；不重新运行同样失败输入。
 - Cubic run46771388285/job143085511175 已自然返回：官15553381800/23703B/SHA25618e1616ddeb32d32efe65687ecf358ae0cf8242cb49741ed1bf7e3dcd8563d04，新315556119034ns。真1/54，新 qe9d96f57…，η1.017497843、κ工作1.765903900/球1.806102733；两端原严格幅扣新扰动仍保，全 g/全厚仍未成。接这个真实后态，不重跑原1步。
 
