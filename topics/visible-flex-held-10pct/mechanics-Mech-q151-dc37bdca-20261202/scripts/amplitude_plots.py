@@ -156,6 +156,50 @@ def cycle_figures(rows,out):
     return paths
 
 
+def barrier_figure(rows,out):
+    """Ordered H150 comparison using the same sampled-climb definition as the table."""
+    ref_path = Path(__file__).resolve().parents[1]/"results/engineering_summary.json"
+    ref = json.loads(ref_path.read_text())["fine"]["models"]["q151"]["bending_max_J"]
+    selected = (r for r in rows if r["size"]=="H150" and r["branch"]=="fixed" and r["selected_for_plot"]=="True")
+    curves = finest(selected,("h_mm","alpha_deg"))
+    by_angle = defaultdict(list)
+    for (h,a), group in curves.items():
+        ordered = sorted(group,key=lambda r:-r["fraction"])
+        first,last = ordered[0],ordered[-1]
+        if abs(first["fraction"]-1)>1e-9 or abs(last["fraction"])>1e-9:
+            continue
+        peak = max(ordered,key=lambda r:r["U_J"])
+        climb = peak["U_J"]-first["U_J"]
+        status = "observables_pass" if all(r["spatial_check"]=="observables_pass" for r in ordered) else "unresolved"
+        by_angle[a].append(dict(h=h,climb=climb,ratio=climb/(ref*(h/.6)**3),spatial_check=status))
+    if max((len(v) for v in by_angle.values()),default=0)<2:
+        return [],None
+    fig,axes = plt.subplots(2,5,figsize=(15.3,6.6),squeeze=False,sharex=True,sharey="row")
+    header(fig,"H150  ·  Sampled energy climb versus wall thickness",
+           "Reference is the prescribed-family bending barrier at the same thickness. The sampled climb starts at the relaxed full-lobe endpoint.",
+           states())
+    for j,a in enumerate(ANGLES):
+        group = sorted(by_angle.get(a,[]),key=lambda r:r["h"])
+        for i,(k,title) in enumerate((("climb","Energy climb (J)"),("ratio","Climb / bending barrier"))):
+            ax = axes[i,j]
+            ax.yaxis.set_major_locator(MaxNLocator(4,min_n_ticks=3))
+            if i==0:
+                ax.set_title(rf"$\alpha={a:g}^\circ$",fontsize=11)
+            else:
+                ax.set_xlabel("Thickness (mm)")
+            if j==0:
+                ax.set_ylabel(title)
+            ax.set_xticks([.1,.2,.4,.6,.8])
+            ax.set_xlim(.065,.835)
+            if group:
+                trace(ax,group,"h",k,"#25465e")
+            else:
+                ax.text(.5,.5,"No complete curves",ha="center",transform=ax.transAxes,color="#66767b")
+        for ax in axes[:,j]:
+            ax.set_ylim(bottom=0)
+    return [save(fig,out/"amplitude_barrier_ratio_H150.png")],digest(ref_path)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--records",type=Path,required=True)
@@ -165,10 +209,12 @@ def main():
     args.out.mkdir(parents=True,exist_ok=True)
     with plt.rc_context(STYLE):
         paths = energy_figures(data,args.out)+cycle_figures(data,args.out)
+        extra,reference_sha = barrier_figure(data,args.out)
+        paths.extend(extra)
     if not paths:
         raise ValueError("No recorded free-shell solutions to plot")
     receipt = dict(source_sha256=digest(__file__),records_sha256=digest(args.records),
-                   matplotlib_version=matplotlib.__version__,files={p.name:digest(p) for p in paths},
+                   matplotlib_version=matplotlib.__version__,barrier_reference_sha256=reference_sha,files={p.name:digest(p) for p in paths},
                    scope="Solid segments require both endpoints to pass every spatial observable and stability check. Open symbols/dashed segments denote single-level, incomplete or unresolved observations. Connections do not establish a continuous branch or angular-step convergence.")
     (args.out/"amplitude_plots.json").write_text(json.dumps(receipt,indent=2)+"\n")
 
