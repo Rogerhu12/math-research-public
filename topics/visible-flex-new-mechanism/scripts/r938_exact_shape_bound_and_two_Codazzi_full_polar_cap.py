@@ -51,6 +51,96 @@ def polar(g,coeff):
     return np.stack((H-f.real,f.imag,H+f.real),axis=1),free.RHO*(qb-lam**2*Hz)
 
 
+
+class AuditGrid(free.Grid):
+    def __init__(self,source,n,rad,shoulder_nodes):
+        self.src=source; self.n=n; self.u=2*np.pi*np.arange(n)/n
+        self.k=np.arange(n//2+1); self.nf=len(self.k); self.rho=free.RHO
+        interval=[]; self.shoulders=[]
+        for lo,hi in zip(source.edges[:-1],source.edges[1:]):
+            old_mollified=(lo>=source.begin-1e-12 and abs((hi-lo)-2*free.base.EPS)<1e-10)
+            count=shoulder_nodes if old_mollified else max(6,round(rad*(hi-lo)/source.end)+1)
+            if old_mollified: self.shoulders.append(dict(left=float(lo),right=float(hi),positions=count))
+            part=np.linspace(lo,hi,count); interval.extend(part if not interval else part[1:])
+        if not self.shoulders: raise ValueError('the true mollified sphere/cone shoulder was not identified')
+        self.t=np.array(interval); self.flat=source.flat; self.edges=source.edges
+        self.p,self.z,self.pv,self.sy,normal=source.values(self.t)
+        self.pt=-self.pv; self.K=normal*self.sy/self.p
+        self.form0=np.stack((self.sy/self.p,np.zeros(len(self.t)),normal))
+        x=np.clip((self.t-self.flat)/(source.end-self.flat),0,1); self.x=x
+        b=gc.bump(x); self.pair=np.column_stack(((1-x)*b,x*b))
+        w=(self.t-(source.begin-source.h))/source.h
+        self.pair1=np.column_stack((gc.bump((w-.10)/.32),gc.bump((w-.58)/.32)))
+        self.transforms=[gc.transfer(v,self.p,self.pt,self.t) for v in (self.pair,self.pair1)]
+        self.lift=self.kernel(x*x*(3-2*x))
+        fl=[]
+        for j in (2,3,4):
+            pol=gc.bump(x)*np.polynomial.legendre.legval(2*x-1,[0]*j+[1])
+            for k in (0,2,4,6): fl.append(self.project(pol[:,None]*np.cos(k*self.u)[None,:]))
+        self.free=np.stack(fl,axis=-1)
+        self.rd=np.linspace(free.D,0,max(15,rad//2+1))
+        self.disk_time=self.t[-1]+free.D-self.rd; self.disk_p=np.sin(self.rd)
+        self.disk_z=self.z[-1]+np.cos(self.rd)-np.cos(free.D)
+
+
+def direct_steps(g,order):
+    t=g.full[0]; dt=np.diff(t); x,w=saddle.rule(order)
+    nodes=t[:-1,None]+dt[:,None]*(1+x)/2
+    outer=nodes<=g.src.end
+    # This is evaluated directly from physical unit speeds. No difference
+    # of absolute order-one coordinates is used, including inside 2 epsilon.
+    q=np.empty(nodes.shape); sy=np.empty(nodes.shape)
+    if outer.any():
+        _,_,q0,sy0,_=g.src.values(nodes[outer]); q[outer]=q0; sy[outer]=sy0
+    r=free.D-(nodes[~outer]-g.src.end)
+    q[~outer]=np.cos(r); sy[~outer]=np.sin(r)
+    return np.column_stack((-dt*(q@w)/2,dt*(sy@w)/2))
+
+
+def forward(g,d,ann,disk,calibrated=True):
+    f=np.concatenate((ann,disk[:,:,1:]),axis=2); t,p,z,q,sy,n0=g.full
+    shape=(len(f),g.n,3); X=np.broadcast_to(d['X'],shape).copy()
+    E=np.broadcast_to(d['e'],shape).copy(); T=np.broadcast_to(d['T'],shape).copy()
+    out=[(X,E,T)]; increments=[]
+    for i,dt in enumerate(np.diff(t)):
+        m=(f[:,1,i]+f[:,1,i+1])/2; n=(f[:,2,i]+f[:,2,i+1])/2
+        delta=g.beta[i]-g.beta[i+1]
+        if calibrated: n=n-(n0[i]+n0[i+1])/2+delta/dt
+        speed=np.hypot(n,m); axis=(m[...,None]*T-n[...,None]*E)/np.maximum(speed,1e-30)[...,None]
+        aa=dt*speed; mid=free.rot(T,axis,np.cos(aa/2),np.sin(aa/2)); step=dt*mid
+        if calibrated:
+            dpr,dz=g.actual_steps[i]
+            step+=(-q[i]*dpr+sy[i]*dz-dt*np.cos(delta/2))*T
+            step+=(sy[i]*dpr+q[i]*dz+dt*np.sin(delta/2))*np.cross(E,T)
+        X=X+step; ca=np.cos(aa); sn=np.sin(aa); E,T=free.rot(E,axis,ca,sn),free.rot(T,axis,ca,sn)
+        out.append((X,E,T)); increments.append(step)
+    return tuple(np.stack([r[j] for r in out],axis=1) for j in range(3))+(np.stack(increments,axis=1),)
+
+
+def source_junction_audit(g,inc):
+    t,p,z,q,sy,n0=g.full; edges=np.r_[g.edges,t[-1]]
+    er=np.column_stack((np.cos(g.u),np.sin(g.u),np.zeros(g.n))); ez=np.zeros_like(er); ez[:,2]=1.
+    report=[]
+    for k in range(1,len(edges)-1):
+        at=int(np.argmin(abs(t-edges[k])))
+        truth1=-q[at]*er+sy[at]*ez; truth2=-n0[at]*(sy[at]*er+q[at]*ez)
+        pair=[]
+        for low,high,right in ((edges[k-1],edges[k],True),(edges[k],edges[k+1],False)):
+            ids=np.flatnonzero((t>=low-1e-13)&(t<=high+1e-13))
+            sel=ids[-5:] if right else ids[:5]; d=t[sel]-t[at]; scale=max(abs(d))
+            mat=np.stack([(d/scale)**i for i in range(5)])
+            w=np.linalg.solve(mat,np.eye(5)[:,[1,2]])
+            y=np.stack([np.sum(inc[at:i],axis=0) if i>=at else -np.sum(inc[i:at],axis=0) for i in sel])
+            one=np.einsum('j,juc->uc',w[:,0],y)/scale
+            two=2*np.einsum('j,juc->uc',w[:,1],y)/scale**2
+            pair.append((one,two))
+        report.append(dict(t=float(t[at]),left_width=float(edges[k]-edges[k-1]),
+                right_width=float(edges[k+1]-edges[k]),
+                left_errors=[float(gc.norm(pair[0][0]-truth1).max()),float(gc.norm(pair[0][1]-truth2).max())],
+                right_errors=[float(gc.norm(pair[1][0]-truth1).max()),float(gc.norm(pair[1][1]-truth2).max())],
+                jumps=[float(gc.norm(pair[0][0]-pair[1][0]).max()),float(gc.norm(pair[0][1]-pair[1][1]).max())]))
+    return report
+
 def setup(g):
     L=np.sqrt((g.K/B)**2+EPS**2)
     if np.any(g.form0[0]<=L) or np.any(g.form0[0]>=B): raise ValueError('reference circumferential curvature outside chart')
@@ -146,7 +236,7 @@ def objective(g,data,par,spatial):
             add(np.diff(trace[:,ids],axis=1)/dt[None,:,None],.35)
         add(cr.real,.8); add(cr.imag,.8)
         if spatial:
-            X,E,T,inc=free.forward(g,d,ann,disk); xp,ex,ey=free.polar_stats(g,X,E,T)
+            X,E,T,inc=forward(g,d,ann,disk); xp,ex,ey=free.polar_stats(g,X,E,T)
             add(xp,3.5); add(ex,1.2); add(ey,1.2)
             ix=np.unique(np.linspace(0,len(g.t)-1,6).round().astype(int))
             U=free.ang(X[:,ix]-d['X'][None,None])+d['e'][None,None]
@@ -198,7 +288,7 @@ def diagnose(g,d,s,v):
     a=np.concatenate((f,disc[:,:,1:]),axis=2)[0]; l,mixed,n=a
     achieved=(abs(l+n)+np.hypot(l-n,2*mixed))/2
     t,p,z,q,sy,n0=g.full; intendedK=np.r_[g.K,np.ones(len(g.rd)-1)]
-    X,E,T,inc=free.forward(g,d,f,disc); px,ex,ey=free.polar_stats(g,X,E,T)
+    X,E,T,inc=forward(g,d,f,disc); px,ex,ey=free.polar_stats(g,X,E,T)
     x=X[0]; UU=free.ang(x-d['X'],2)+d['UU']; U=free.ang(x-d['X'])+d['e']
     V,VV,joint,noise=free.radial_jet(t,np.r_[g.edges,t[-1]],x,inc[0]); UV=free.ang(V)
     pos=np.flatnonzero(p>1e-10); shape=(len(pos),g.n)
@@ -226,8 +316,8 @@ def diagnose(g,d,s,v):
           absolute_vs_recentered_radial=noise)
     if s==0:
         ref=np.stack((p[:,None]*np.cos(g.u),p[:,None]*np.sin(g.u),np.broadcast_to(z[:,None],x.shape[:-1])),axis=-1)
-        plain=free.forward(g,d,f,disc,calibrated=False)[0][0]
-        diag.update(initial_X_error=float(gc.norm(x-ref).max()),
+        plain=forward(g,d,f,disc,calibrated=False)[0][0]
+        diag.update(source_junctions=source_junction_audit(g,inc[0]),initial_X_error=float(gc.norm(x-ref).max()),
                     initial_unadjusted_X_error=float(gc.norm(plain-ref).max()))
     ids=np.unique(np.r_[np.linspace(0,len(t)-1,10).round().astype(int),len(g.t)-1])
     return diag,np.stack((x[ids],np.cross(E[0,ids],T[0,ids])))
@@ -252,12 +342,20 @@ def main():
     vec=None
     for j,(n,r) in enumerate(((49,45),(81,85),(129,155))):
         start=time.perf_counter_ns(); prof=free.he.IntegratedProfile((384,500,720)[j])
-        src=free.Source(prof,mode); grid=free.Grid(src,n,r); grid.diskbasis=free.disk_basis(grid); setup(grid)
+        src=free.Source(prof,mode); grid=AuditGrid(src,n,r,(17,33,65)[j]); grid.diskbasis=free.disk_basis(grid); setup(grid)
         grid.full=tuple(np.concatenate((x,y[1:])) for x,y in zip(
               (grid.t,grid.p,grid.z,grid.pv,grid.sy,grid.form0[2]),
               (grid.disk_time,grid.disk_p,grid.disk_z,np.cos(grid.rd),np.sin(grid.rd),np.ones_like(grid.rd))))
+        grid.beta=np.arctan2(grid.full[4],grid.full[3])
+        rough=direct_steps(grid,16); grid.actual_steps=direct_steps(grid,32)
+        abs_steps=np.column_stack((np.diff(grid.full[1]),np.diff(grid.full[2])))
+        stepcheck=dict(shoulder_intervals=grid.shoulders,
+            integrated_16_vs_32=np.max(abs(rough-grid.actual_steps),axis=0).tolist(),
+            absolute_subtractions_vs_integrated=np.max(abs(abs_steps-grid.actual_steps),axis=0).tolist(),
+            cumulative_32_vs_absolute=np.max(abs(np.cumsum(grid.actual_steps,axis=0)-
+                  np.column_stack((grid.full[1][1:]-grid.full[1][0],grid.full[2][1:]-grid.full[2][0]))),axis=0).tolist())
         data={s:free.make_material(grid,waist,s) for s in free.TIMES}
-        info=dict(n=n,annulus=len(grid.t),pole=len(grid.rd),times=[])
+        info=dict(n=n,annulus=len(grid.t),pole=len(grid.rd),direct_physical_steps=stepcheck,times=[])
         if vec is None:
             vec,info['fit']=solve(grid,{s:data[s] for s in TRAIN},old,args.fit_evals,out,args.output,dest,tic)
         info['frozen_controls']=vec.tolist(); state=dict(u=grid.u,t=grid.full[0],controls=vec)
