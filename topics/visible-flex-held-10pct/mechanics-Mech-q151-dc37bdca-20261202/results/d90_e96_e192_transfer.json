@@ -1,0 +1,28 @@
+{
+  "input": "C1-E96.npz",
+  "sha256": "60b14fbfcc4035a2e383f5d1a6af94a5ece4a7c876ab05f90407474b5f192e5b",
+  "fromElements": 96,
+  "toElements": 192,
+  "scalarPairIdentical": true,
+  "globalCoefficientsIdentical": true,
+  "uniqueSites": 660,
+  "abscissae": "union of numpy.linspace(0,.30,513), E96 and E192 knots",
+  "normalization": "max absolute difference divided by the maximum absolute coarse derivative, all sites and components",
+  "derivatives": [
+    {
+      "order": 0,
+      "maxAbsDiff": 1.7763568394002505e-15,
+      "relativeToMaxAbs": 3.961391624996199e-16
+    },
+    {
+      "order": 1,
+      "maxAbsDiff": 5.115907697472721e-13,
+      "relativeToMaxAbs": 7.027673830453581e-15
+    },
+    {
+      "order": 2,
+      "maxAbsDiff": 1.1641532182693481e-09,
+      "relativeToMaxAbs": 4.708787147768478e-13
+    }
+  ]
+}

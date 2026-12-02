@@ -1,0 +1,1088 @@
+{
+  "schema": "q151-A-prescribed-clamp-size-scaling-v1",
+  "sourceRun": 46720253136,
+  "sourceCommit": "56b95c3bd1989349f3b7f86a690c35db1058c21a",
+  "inputSHA256": {
+    "held_preload_phase_audit.json": "87d5bf576e19d34d9fc361285e9c037f261abfad68aac8b219007d4d0e0c8eec",
+    "held_preload_phase_sweep.csv": "47292b8215263e3fad99293d141b26c3bbf2a2dbb6f6116986693d82c65a8c64"
+  },
+  "sizeScale": 0.8268001397201997,
+  "q151HeightModel": 2.463835928967381,
+  "q151DiameterModel": 2.9799655449999998,
+  "thicknessMm": 0.6,
+  "modulusMPa": 1300.0,
+  "poissonRatio": 0.38,
+  "rule": "D150 energy = c^2 H150 membrane energy + H150 bending energy",
+  "scope": "The same prescribed C2 path, independently reweighted for size. No equilibrium optimization and no D150 surface-strain or stress maximum is inferred.",
+  "inputCSVSumRoundingJ": 9.600376049689885e-13,
+  "coarseFineD150": {
+    "maxAbsoluteEnergyJ": 1.459047854757145e-09,
+    "maxRelativeNonzeroEnergy": 8.443214955838044e-09
+  },
+  "at90ByWidth": [
+    {
+      "transitionWidthD": 0.025,
+      "H150_at90": {
+        "membrane_J": 0.010254528173541907,
+        "bending_J": 0.21769852434100095,
+        "total_J": 0.22795305251454287,
+        "max_abs_principal_strain": 0.03640321506667195,
+        "max_von_Mises_MPa": 48.537569471819694,
+        "min_area_ratio": 0.9997201182958769
+      },
+      "D150_at90_energyJ": 0.22470850412168455
+    },
+    {
+      "transitionWidthD": 0.05,
+      "H150_at90": {
+        "membrane_J": 0.003134662079602026,
+        "bending_J": 0.17883912885782688,
+        "total_J": 0.18197379093742894,
+        "max_abs_principal_strain": 0.011226564553521667,
+        "max_von_Mises_MPa": 15.357117070960872,
+        "min_area_ratio": 0.9997419378000227
+      },
+      "D150_at90_energyJ": 0.1809819790626741
+    },
+    {
+      "transitionWidthD": 0.1,
+      "H150_at90": {
+        "membrane_J": 0.0017554099380180433,
+        "bending_J": 0.17160714750951078,
+        "total_J": 0.17336255744752882,
+        "max_abs_principal_strain": 0.00944039660248278,
+        "max_von_Mises_MPa": 15.357117070960872,
+        "min_area_ratio": 0.9997665994564101
+      },
+      "D150_at90_energyJ": 0.1728071430591907
+    }
+  ],
+  "allSampledPhases": [
+    {
+      "level": "G2_N256",
+      "phaseDeg": 0.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0,
+      "D150_membraneJ": 0.0,
+      "D150_bendingJ": 0.0,
+      "D150_energyJ": 0.0
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 5.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.00213420651175,
+      "D150_membraneJ": 5.82810863622093e-06,
+      "D150_bendingJ": 0.00212568088029,
+      "D150_energyJ": 0.002131508988926221
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 10.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.00838506653266,
+      "D150_membraneJ": 2.740950467326071e-05,
+      "D150_bendingJ": 0.00834497061988,
+      "D150_energyJ": 0.00837238012455326
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 15.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0183429318219,
+      "D150_membraneJ": 7.639640933141791e-05,
+      "D150_bendingJ": 0.0182311755606,
+      "D150_energyJ": 0.018307571969931418
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 20.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.031440864744,
+      "D150_membraneJ": 0.00017016042521365323,
+      "D150_bendingJ": 0.0311919460697,
+      "D150_energyJ": 0.03136210649491365
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 25.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0470478674478,
+      "D150_membraneJ": 0.00032899373369914113,
+      "D150_bendingJ": 0.0465665999382,
+      "D150_energyJ": 0.04689559367189914
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 30.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0645262288014,
+      "D150_membraneJ": 0.0005727051891636824,
+      "D150_bendingJ": 0.0636884487106,
+      "D150_energyJ": 0.06426115389976368
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 35.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0832578355761,
+      "D150_membraneJ": 0.0009170499055944216,
+      "D150_bendingJ": 0.0819163318361,
+      "D150_energyJ": 0.08283338174169443
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 40.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.102653154907,
+      "D150_membraneJ": 0.0013704581181996185,
+      "D150_bendingJ": 0.100648384305,
+      "D150_energyJ": 0.10201884242319963
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 45.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.122153132293,
+      "D150_membraneJ": 0.001931499243071598,
+      "D150_bendingJ": 0.119327644342,
+      "D150_energyJ": 0.12125914358507159
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 50.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.141229538894,
+      "D150_membraneJ": 0.0025874334368578052,
+      "D150_bendingJ": 0.13744451955,
+      "D150_energyJ": 0.1400319529868578
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 55.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.159386268038,
+      "D150_membraneJ": 0.00331407536147473,
+      "D150_bendingJ": 0.154538282705,
+      "D150_energyJ": 0.15785235806647474
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 60.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.176162461164,
+      "D150_membraneJ": 0.004077038439809331,
+      "D150_bendingJ": 0.17019837755,
+      "D150_energyJ": 0.17427541598980933
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 65.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.191137509837,
+      "D150_membraneJ": 0.004834261382860031,
+      "D150_bendingJ": 0.184065724882,
+      "D150_energyJ": 0.18889998626486001
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 70.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.203937539234,
+      "D150_membraneJ": 0.005539562259094185,
+      "D150_bendingJ": 0.19583400698,
+      "D150_energyJ": 0.2013735692390942
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 75.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.214242740303,
+      "D150_membraneJ": 0.00614683786920941,
+      "D150_bendingJ": 0.20525085672,
+      "D150_energyJ": 0.21139769458920943
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 80.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.221794804063,
+      "D150_membraneJ": 0.006614443299158779,
+      "D150_bendingJ": 0.212118885261,
+      "D150_energyJ": 0.21873332856015879
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 85.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.226403693216,
+      "D150_membraneJ": 0.006909258550917274,
+      "D150_bendingJ": 0.216296504795,
+      "D150_energyJ": 0.2232057633459173
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 90.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.227953051843,
+      "D150_membraneJ": 0.007009979785166712,
+      "D150_bendingJ": 0.217698523663,
+      "D150_energyJ": 0.2247085034481667
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 0.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0,
+      "D150_membraneJ": 0.0,
+      "D150_bendingJ": 0.0,
+      "D150_energyJ": 0.0
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 5.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.00183463404232,
+      "D150_membraneJ": 4.1503423349797346e-06,
+      "D150_bendingJ": 0.00182856272632,
+      "D150_energyJ": 0.0018327130686549796
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 10.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.00719140306463,
+      "D150_membraneJ": 1.7568982187995332e-05,
+      "D150_bendingJ": 0.00716570233104,
+      "D150_energyJ": 0.0071832713132279945
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 15.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0156749356239,
+      "D150_membraneJ": 4.2997550799859554e-05,
+      "D150_bendingJ": 0.015612036784,
+      "D150_energyJ": 0.01565503433479986
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 20.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0267433374581,
+      "D150_membraneJ": 8.448884212941614e-05,
+      "D150_bendingJ": 0.0266197432055,
+      "D150_energyJ": 0.026704232047629416
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 25.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0398030358676,
+      "D150_membraneJ": 0.00014670207059309224,
+      "D150_bendingJ": 0.0395884331778,
+      "D150_energyJ": 0.039735135248393096
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 30.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.054267906925,
+      "D150_membraneJ": 0.000234047693488616,
+      "D150_bendingJ": 0.0539255309493,
+      "D150_energyJ": 0.054159578642788614
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 35.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0695871277493,
+      "D150_membraneJ": 0.0003497937422723564,
+      "D150_bendingJ": 0.0690754330087,
+      "D150_energyJ": 0.06942522675097236
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 40.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.085255040369,
+      "D150_membraneJ": 0.0004952523601481784,
+      "D150_bendingJ": 0.0845305619198,
+      "D150_energyJ": 0.08502581427994818
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 45.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.100812892189,
+      "D150_membraneJ": 0.0006691573707208821,
+      "D150_bendingJ": 0.0998340173101,
+      "D150_energyJ": 0.10050317468082089
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 50.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.115847702755,
+      "D150_membraneJ": 0.000867322084800833,
+      "D150_bendingJ": 0.11457894321,
+      "D150_energyJ": 0.11544626529480084
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 55.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.129990611419,
+      "D150_membraneJ": 0.001082633738097188,
+      "D150_bendingJ": 0.12840688386,
+      "D150_energyJ": 0.12948951759809718
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 60.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.142915607348,
+      "D150_membraneJ": 0.0013054008552601088,
+      "D150_bendingJ": 0.141006005571,
+      "D150_energyJ": 0.14231140642626008
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 65.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.154338884217,
+      "D150_membraneJ": 0.0015240272683071279,
+      "D150_bendingJ": 0.152109465438,
+      "D150_energyJ": 0.15363349270630713
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 70.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.16401878231,
+      "D150_membraneJ": 0.001725946613875763,
+      "D150_bendingJ": 0.161493986414,
+      "D150_energyJ": 0.16321993302787577
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 75.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.171756171173,
+      "D150_membraneJ": 0.0018987187296997084,
+      "D150_bendingJ": 0.168978636099,
+      "D150_energyJ": 0.1708773548286997
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 80.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.177395091555,
+      "D150_membraneJ": 0.0020311684192877767,
+      "D150_bendingJ": 0.174423802845,
+      "D150_energyJ": 0.17645497126428777
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 85.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.180823476468,
+      "D150_membraneJ": 0.0021144401408200574,
+      "D150_bendingJ": 0.177730373967,
+      "D150_energyJ": 0.17984481410782005
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 90.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.181973792364,
+      "D150_membraneJ": 0.0021428502049347002,
+      "D150_bendingJ": 0.178839130284,
+      "D150_energyJ": 0.1809819804889347
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 0.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0,
+      "D150_membraneJ": 0.0,
+      "D150_bendingJ": 0.0,
+      "D150_energyJ": 0.0
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 5.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.00177944824537,
+      "D150_membraneJ": 4.069176920214651e-06,
+      "D150_bendingJ": 0.00177349566195,
+      "D150_energyJ": 0.0017775648388702145
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 10.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0069714151187,
+      "D150_membraneJ": 1.6608640779794877e-05,
+      "D150_bendingJ": 0.0069471192177,
+      "D150_energyJ": 0.006963727858479795
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 15.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0151828828467,
+      "D150_membraneJ": 3.8549098903875175e-05,
+      "D150_bendingJ": 0.0151264914115,
+      "D150_energyJ": 0.015165040510403875
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 20.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0258761571316,
+      "D150_membraneJ": 7.123338472678771e-05,
+      "D150_bendingJ": 0.0257719535855,
+      "D150_energyJ": 0.02584318697022679
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 25.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0384640734449,
+      "D150_membraneJ": 0.00011613306857150296,
+      "D150_bendingJ": 0.0382941885293,
+      "D150_energyJ": 0.0384103215978715
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 30.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0523695304222,
+      "D150_membraneJ": 0.00017450625522157833,
+      "D150_bendingJ": 0.0521142544633,
+      "D150_energyJ": 0.05228876071852158
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 35.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0670537080261,
+      "D150_membraneJ": 0.00024704290507363236,
+      "D150_bendingJ": 0.0666923220437,
+      "D150_energyJ": 0.06693936494877363
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 40.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0820261688815,
+      "D150_membraneJ": 0.0003335466663908664,
+      "D150_bendingJ": 0.0815382411278,
+      "D150_energyJ": 0.08187178779419087
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 45.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0968466280181,
+      "D150_membraneJ": 0.00043269874842204187,
+      "D150_bendingJ": 0.0962136559347,
+      "D150_energyJ": 0.09664635468312203
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 50.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.111123580444,
+      "D150_membraneJ": 0.0005419401943847269,
+      "D150_bendingJ": 0.110330804835,
+      "D150_energyJ": 0.11087274502938473
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 55.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.124512109411,
+      "D150_membraneJ": 0.0006574951219641786,
+      "D150_bendingJ": 0.123550294618,
+      "D150_energyJ": 0.12420778973996419
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 60.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.13671177928,
+      "D150_membraneJ": 0.0007745407426736559,
+      "D150_bendingJ": 0.135578744647,
+      "D150_energyJ": 0.13635328538967367
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 65.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.147464893757,
+      "D150_membraneJ": 0.0008875122679162063,
+      "D150_bendingJ": 0.146166599063,
+      "D150_energyJ": 0.1470541113309162
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 70.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.156555153848,
+      "D150_membraneJ": 0.0009905142938947,
+      "D150_bendingJ": 0.155106182945,
+      "D150_energyJ": 0.15609669723889472
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 75.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.163806666822,
+      "D150_membraneJ": 0.0010777969254394729,
+      "D150_bendingJ": 0.16223001478,
+      "D150_energyJ": 0.16330781170543945
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 80.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.169083239488,
+      "D150_membraneJ": 0.0011442463653490503,
+      "D150_bendingJ": 0.16740938208,
+      "D150_energyJ": 0.16855362844534905
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 85.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.172287894279,
+      "D150_membraneJ": 0.0011858370050816956,
+      "D150_bendingJ": 0.170553196126,
+      "D150_energyJ": 0.17173903313108171
+    },
+    {
+      "level": "G2_N256",
+      "phaseDeg": 90.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.173362558907,
+      "D150_membraneJ": 0.0011999955497291005,
+      "D150_bendingJ": 0.171607148969,
+      "D150_energyJ": 0.1728071445187291
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 0.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0,
+      "D150_membraneJ": 0.0,
+      "D150_bendingJ": 0.0,
+      "D150_energyJ": 0.0
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 5.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.00213420651558,
+      "D150_membraneJ": 5.828108635680887e-06,
+      "D150_bendingJ": 0.00212568088411,
+      "D150_energyJ": 0.002131508992745681
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 10.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.00838506654803,
+      "D150_membraneJ": 2.7409504668133724e-05,
+      "D150_bendingJ": 0.00834497063525,
+      "D150_energyJ": 0.008372380139918135
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 15.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0183429318567,
+      "D150_membraneJ": 7.639640930885918e-05,
+      "D150_bendingJ": 0.0182311755954,
+      "D150_energyJ": 0.01830757200470886
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 20.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0314408648062,
+      "D150_membraneJ": 0.00017016042514802774,
+      "D150_bendingJ": 0.0311919461319,
+      "D150_energyJ": 0.031362106557048026
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 25.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0470478675452,
+      "D150_membraneJ": 0.00032899373355011667,
+      "D150_bendingJ": 0.0465666000359,
+      "D150_energyJ": 0.046895593769450114
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 30.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0645262289416,
+      "D150_membraneJ": 0.0005727051888752038,
+      "D150_bendingJ": 0.0636884488512,
+      "D150_energyJ": 0.0642611540400752
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 35.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.0832578357657,
+      "D150_membraneJ": 0.0009170499050953946,
+      "D150_bendingJ": 0.0819163320264,
+      "D150_energyJ": 0.08283338193149539
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 40.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.102653155152,
+      "D150_membraneJ": 0.001370458117420316,
+      "D150_bendingJ": 0.100648384551,
+      "D150_energyJ": 0.10201884266842032
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 45.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.122153132596,
+      "D150_membraneJ": 0.0019314992419368247,
+      "D150_bendingJ": 0.119327644647,
+      "D150_energyJ": 0.12125914388893683
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 50.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.141229539258,
+      "D150_membraneJ": 0.002587433435299201,
+      "D150_bendingJ": 0.137444519915,
+      "D150_energyJ": 0.14003195335029922
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 55.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.159386268462,
+      "D150_membraneJ": 0.003314075359437606,
+      "D150_bendingJ": 0.154538283131,
+      "D150_energyJ": 0.1578523584904376
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 60.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.176162461646,
+      "D150_membraneJ": 0.004077038437273181,
+      "D150_bendingJ": 0.170198378035,
+      "D150_energyJ": 0.17427541647227318
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 65.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.191137510372,
+      "D150_membraneJ": 0.0048342613798180185,
+      "D150_bendingJ": 0.184065725422,
+      "D150_energyJ": 0.18889998680181802
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 70.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.203937539815,
+      "D150_membraneJ": 0.0055395622555804895,
+      "D150_bendingJ": 0.195834007566,
+      "D150_energyJ": 0.2013735698215805
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 75.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.214242740923,
+      "D150_membraneJ": 0.006146837865285554,
+      "D150_bendingJ": 0.205250857346,
+      "D150_energyJ": 0.21139769521128554
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 80.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.221794804711,
+      "D150_membraneJ": 0.006614443294927304,
+      "D150_bendingJ": 0.212118885915,
+      "D150_energyJ": 0.2187333292099273
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 85.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.226403693881,
+      "D150_membraneJ": 0.006909258546473884,
+      "D150_bendingJ": 0.216296505467,
+      "D150_energyJ": 0.2232057640134739
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 90.0,
+      "transitionWidthD": 0.025,
+      "H150_energyJ": 0.227953052515,
+      "D150_membraneJ": 0.007009979780654963,
+      "D150_bendingJ": 0.217698524341,
+      "D150_energyJ": 0.22470850412165497
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 0.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0,
+      "D150_membraneJ": 0.0,
+      "D150_bendingJ": 0.0,
+      "D150_energyJ": 0.0
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 5.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.00183463403015,
+      "D150_membraneJ": 4.150342334596919e-06,
+      "D150_bendingJ": 0.00182856271415,
+      "D150_energyJ": 0.0018327130564845969
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 10.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.00719140301651,
+      "D150_membraneJ": 1.7568982186423056e-05,
+      "D150_bendingJ": 0.00716570228292,
+      "D150_energyJ": 0.0071832712651064235
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 15.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0156749355177,
+      "D150_membraneJ": 4.2997550796373194e-05,
+      "D150_bendingJ": 0.0156120366777,
+      "D150_energyJ": 0.015655034228496373
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 20.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0267433372741,
+      "D150_membraneJ": 8.448884212326374e-05,
+      "D150_bendingJ": 0.0266197430215,
+      "D150_energyJ": 0.026704231863623265
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 25.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0398030355892,
+      "D150_membraneJ": 0.00014670207058283826,
+      "D150_bendingJ": 0.0395884328995,
+      "D150_energyJ": 0.03973513497008284
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 30.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0542679065393,
+      "D150_membraneJ": 0.00023404769347426047,
+      "D150_bendingJ": 0.0539255305637,
+      "D150_energyJ": 0.05415957825717426
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 35.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.069587127247,
+      "D150_membraneJ": 0.0003497937422518485,
+      "D150_bendingJ": 0.0690754325065,
+      "D150_energyJ": 0.06942522624875185
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 40.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.0852550397448,
+      "D150_membraneJ": 0.0004952523601215181,
+      "D150_bendingJ": 0.0845305612957,
+      "D150_energyJ": 0.08502581365582151
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 45.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.100812891441,
+      "D150_membraneJ": 0.0006691573706867023,
+      "D150_bendingJ": 0.0998340165624,
+      "D150_energyJ": 0.1005031739330867
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 50.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.115847701885,
+      "D150_membraneJ": 0.0008673220847598171,
+      "D150_bendingJ": 0.114578942341,
+      "D150_energyJ": 0.11544626442575981
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 55.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.129990610434,
+      "D150_membraneJ": 0.001082633738049336,
+      "D150_bendingJ": 0.128406882874,
+      "D150_energyJ": 0.12948951661204935
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 60.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.142915606255,
+      "D150_membraneJ": 0.0013054008551985849,
+      "D150_bendingJ": 0.141006004478,
+      "D150_energyJ": 0.14231140533319858
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 65.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.154338883027,
+      "D150_membraneJ": 0.0015240272682387679,
+      "D150_bendingJ": 0.152109464249,
+      "D150_energyJ": 0.15363349151723876
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 70.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.164018781038,
+      "D150_membraneJ": 0.0017259466138005676,
+      "D150_bendingJ": 0.161493985142,
+      "D150_energyJ": 0.16321993175580057
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 75.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.171756169835,
+      "D150_membraneJ": 0.0018987187296176764,
+      "D150_bendingJ": 0.168978634761,
+      "D150_energyJ": 0.17087735349061767
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 80.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.177395090169,
+      "D150_membraneJ": 0.0020311684192057446,
+      "D150_bendingJ": 0.174423801458,
+      "D150_energyJ": 0.17645496987720574
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 85.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.180823475052,
+      "D150_membraneJ": 0.0021144401407380254,
+      "D150_bendingJ": 0.17773037255,
+      "D150_energyJ": 0.17984481269073802
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 90.0,
+      "transitionWidthD": 0.05,
+      "H150_energyJ": 0.181973790937,
+      "D150_membraneJ": 0.0021428502048458325,
+      "D150_bendingJ": 0.178839128858,
+      "D150_energyJ": 0.18098197906284583
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 0.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0,
+      "D150_membraneJ": 0.0,
+      "D150_bendingJ": 0.0,
+      "D150_energyJ": 0.0
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 5.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.00177944823294,
+      "D150_membraneJ": 4.069176919804492e-06,
+      "D150_bendingJ": 0.00177349564953,
+      "D150_energyJ": 0.0017775648264498046
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 10.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.00697141506958,
+      "D150_membraneJ": 1.6608640778154242e-05,
+      "D150_bendingJ": 0.00694711916857,
+      "D150_energyJ": 0.006963727809348154
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 15.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0151828827383,
+      "D150_membraneJ": 3.85490989002521e-05,
+      "D150_bendingJ": 0.015126491303,
+      "D150_energyJ": 0.015165040401900252
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 20.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0258761569436,
+      "D150_membraneJ": 7.123338472063533e-05,
+      "D150_bendingJ": 0.0257719533976,
+      "D150_energyJ": 0.025843186782320633
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 25.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0384640731606,
+      "D150_membraneJ": 0.00011613306856193257,
+      "D150_bendingJ": 0.038294188245,
+      "D150_energyJ": 0.03841032131356193
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 30.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0523695300282,
+      "D150_membraneJ": 0.00017450625520858996,
+      "D150_bendingJ": 0.0521142540693,
+      "D150_energyJ": 0.05228876032450859
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 35.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0670537075129,
+      "D150_membraneJ": 0.00024704290505654235,
+      "D150_bendingJ": 0.0666923215305,
+      "D150_energyJ": 0.06693936443555655
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 40.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0820261682435,
+      "D150_membraneJ": 0.0003335466663696749,
+      "D150_bendingJ": 0.0815382404899,
+      "D150_energyJ": 0.08187178715626967
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 45.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.0968466272537,
+      "D150_membraneJ": 0.00043269874839606514,
+      "D150_bendingJ": 0.0962136551703,
+      "D150_energyJ": 0.09664635391869607
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 50.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.111123579555,
+      "D150_membraneJ": 0.0005419401943546486,
+      "D150_bendingJ": 0.110330803946,
+      "D150_energyJ": 0.11087274414035465
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 55.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.124512108403,
+      "D150_membraneJ": 0.0006574951219306823,
+      "D150_bendingJ": 0.12355029361,
+      "D150_energyJ": 0.12420778873193068
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 60.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.136711778162,
+      "D150_membraneJ": 0.0007745407426394761,
+      "D150_bendingJ": 0.135578743529,
+      "D150_energyJ": 0.13635328427163948
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 65.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.147464892541,
+      "D150_membraneJ": 0.0008875122678751905,
+      "D150_bendingJ": 0.146166597847,
+      "D150_energyJ": 0.1470541101148752
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 70.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.156555152547,
+      "D150_membraneJ": 0.0009905142938468484,
+      "D150_bendingJ": 0.155106181644,
+      "D150_energyJ": 0.15609669593784686
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 75.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.163806665453,
+      "D150_membraneJ": 0.001077796925391621,
+      "D150_bendingJ": 0.162230013411,
+      "D150_energyJ": 0.1633078103363916
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 80.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.16908323807,
+      "D150_membraneJ": 0.0011442463653011984,
+      "D150_bendingJ": 0.167409380661,
+      "D150_energyJ": 0.1685536270263012
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 85.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.17228789283,
+      "D150_membraneJ": 0.0011858370050338437,
+      "D150_bendingJ": 0.170553194677,
+      "D150_energyJ": 0.17173903168203386
+    },
+    {
+      "level": "G4_N512",
+      "phaseDeg": 90.0,
+      "transitionWidthD": 0.1,
+      "H150_energyJ": 0.173362557448,
+      "D150_membraneJ": 0.0011999955496812486,
+      "D150_bendingJ": 0.17160714751,
+      "D150_energyJ": 0.17280714305968126
+    }
+  ]
+}

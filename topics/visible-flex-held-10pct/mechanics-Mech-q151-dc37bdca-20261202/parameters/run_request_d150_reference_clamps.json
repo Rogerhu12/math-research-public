@@ -1,0 +1,37 @@
+{
+  "family": "q151 D150 natural revolution reference, both original q151 polar patches fixed; static dissipative local branch",
+  "scaleConvention": "150 mm at the midpoint of the R154 diameter enclosure, both configurations share this scale",
+  "seed": {
+    "run": 46743339795,
+    "sourceCommit": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
+    "job": "reference-held-edge",
+    "artifact": 15542720801,
+    "archiveSHA256": "bf869c707a63488b13d879b8ab689dcf2a9a23c8d631bbfaf1d132f58124cc32",
+    "member": "C1-K72.npz",
+    "memberSHA256": "a007bf9218543783b22a7c50eb44cf06e344efd2de4d5176500ce92e6a4db06e"
+  },
+  "global_levels": {
+    "72": [
+      88,
+      144
+    ],
+    "104": [
+      124,
+      176
+    ],
+    "136": [
+      160,
+      176
+    ]
+  },
+  "globalAngularOrder": 16,
+  "localAngularOrder": 12,
+  "fixedLocalElements": 48,
+  "localRefinements": [
+    96,
+    192
+  ],
+  "stationarityTarget": 0.000002,
+  "energyTolerance": 0.01,
+  "faceCollarAndTraceTolerance": 0.02
+}

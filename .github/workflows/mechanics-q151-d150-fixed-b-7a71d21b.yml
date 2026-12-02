@@ -1,0 +1,164 @@
+name: q151 D150 fixed-patch natural B
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/mechanics-q151-d150-fixed-b-7a71d21b.yml
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_d150_reference_clamps.json
+permissions:
+  contents: write
+  actions: read
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  HELD10_GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: '4'
+  MKL_NUM_THREADS: '4'
+  OMP_NUM_THREADS: '1'
+jobs:
+  k72:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      STAGE: K72
+      PREVIOUS: ''
+    steps: &level_steps
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        if: env.PREVIOUS != ''
+        with:
+          name: q151-D150-B-${{ env.PREVIOUS }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/D150-B
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check whether the prior level passed
+        id: plan
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          root = Path(os.environ['RUNNER_TEMP'])/'D150-B'
+          root.mkdir(exist_ok=True)
+          ledger = root/'d150-B-convergence.json'
+          stage = os.environ['STAGE']
+          needs_solve = True
+          if stage in ('K136', 'E192'):
+              data = json.loads(ledger.read_text())
+              key = 'globalAccepted' if stage == 'K136' else 'radialAccepted'
+              if data[key]:
+                  data['skipped'].append(stage)
+                  ledger.write_text(json.dumps(data, indent=2)+'\n')
+                  needs_solve = False
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as stream:
+              print(f"solve={'true' if needs_solve else 'false'}", file=stream)
+          PY
+      - name: Recover original geometry and solve the independent D150 level
+        if: steps.plan.outputs.solve == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install -r "$TASK_DIR/requirements.txt"
+          python "$TASK_DIR/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
+          python "$TASK_DIR/scripts/solve_reference_d150.py" --cache "$RUNNER_TEMP/q151-cache" --out "$RUNNER_TEMP/D150-B" --stage "$STAGE"
+      - name: Preserve state and predecessor chain
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: q151-D150-B-${{ env.STAGE }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/D150-B/
+          retention-days: 5
+          overwrite: true
+          if-no-files-found: warn
+      - name: Publish small numerical receipts and hashes
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/D150-B-small"
+          python - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])/'D150-B'
+          dest=Path(os.environ['RUNNER_TEMP'])/'D150-B-small'
+          hashes={}
+          for path in sorted(root.rglob('*')):
+              if not path.is_file(): continue
+              rel=path.relative_to(root)
+              with path.open('rb') as stream:
+                  hashes[rel.as_posix()]=hashlib.file_digest(stream,'sha256').hexdigest()
+              if path.suffix in ('.json','.csv') and path.stat().st_size < 1_000_000:
+                  (dest/rel).parent.mkdir(parents=True,exist_ok=True)
+                  shutil.copy2(path,dest/rel)
+          stage=os.environ['STAGE']
+          receipt=dict(run_id=os.environ['GITHUB_RUN_ID'],job='reference-held-d150',
+                       source_sha=os.environ['GITHUB_SHA'],lastStage=stage,hashes=hashes,
+                       note='Each physical G4 comparison and whitened residual has its own acceptance flag.')
+          (dest/'run.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          (dest/f'run-{stage}.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          PY
+          git config user.name 'q151 mechanics Actions'
+          git config user.email 'q151-mechanics@users.noreply.github.com'
+          git pull --ff-only --no-stat origin main
+          git diff "$GITHUB_SHA" HEAD -- README.md topics/visible-flex-held-10pct/README.md
+          target="$TASK_DIR/results/runs/$GITHUB_RUN_ID/reference-held-d150"
+          mkdir -p "$target"
+          cp -a "$RUNNER_TEMP/D150-B-small/." "$target/"
+          git add "$target"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "q151 mechanics: D150 fixed natural B $STAGE receipts (run $GITHUB_RUN_ID)"
+          for attempt in $(seq 1 40); do
+            git pull --rebase --no-stat origin main
+            git diff "$GITHUB_SHA" origin/main -- README.md topics/visible-flex-held-10pct/README.md
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 4
+          done
+          exit 1
+      - name: Check final convergence flags
+        if: success() && env.STAGE == 'E192'
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          result=json.loads((Path(os.environ['RUNNER_TEMP'])/'D150-B/d150-B-convergence.json').read_text())
+          if not result['accepted']:
+              raise SystemExit('The physical D150 fixed-patch B branch still fails its published thresholds')
+          PY
+  k104:
+    needs: k72
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      STAGE: K104
+      PREVIOUS: K72
+    steps: *level_steps
+  k136:
+    needs: k104
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      STAGE: K136
+      PREVIOUS: K104
+    steps: *level_steps
+  e96:
+    needs: k136
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      STAGE: E96
+      PREVIOUS: K136
+    steps: *level_steps
+  e192:
+    needs: e96
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      STAGE: E192
+      PREVIOUS: E96
+    steps: *level_steps
