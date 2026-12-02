@@ -112,3 +112,6 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 
 
 2026-12-02 19:23:55 UTC：首次signed入口现锁6be4314。必须读取三案actual基线I5、高频Robin、冻结网/独立差、终端传递保持核的真实响应以及所有拒绝步；不能把off-cubic延拓I5当第五闭jet。即使发现共同低阶零，也还需有向验根、固定新g全几何和真实有限大幅变形。
+
+
+2026-12-02 19:26:35 UTC：d961eae肩部纯源已核，whole_rays可用exact local常数独立证明全normal-ray排除，但不能以该flag或sample κ冒整体reach。完整证明已补实际g* fallback与trueγ整法盘。首次入口须绑定真正local-return、graft-return和其regular-state哈希；仍待这些官返。
