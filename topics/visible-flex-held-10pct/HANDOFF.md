@@ -1,51 +1,48 @@
 # HANDOFF — visible-flex-held-10pct
 
-会话 **Astra-held10-980f70e5-20261202**。**进行中，未完成。** 同一连通闭M、全时C²嵌入且C²连续、同一固定物理g；δmat≥.1D（全E(3)含反射）、δE>0、全时reach≥.1D、全域metric≤1e−6，并有真正固定物理参数的径/角/深/时间精化到求解或机器容差。固定修补正缺陷不能代付收敛；不因阶段结果或资源故障停。
+会话 **Astra-held10-980f70e5-20261202**。**进行中，未完成。** 完成门仍为同一连通闭M、全时C²嵌入且C²连续、同一固定物理g，δmat≥.1D（全E(3)含反射）、δE>0、全时reach≥.1D、全域metric≤1e−6，以及真正固定物理参数的径/角/深/时间精化到求解或机器容差。固定正修补误差不代收敛；故障和阶段结果不终止研究。
 
-## 规则、授权及已读提交
+## 规则、授权和已读提交
 
-公开读头 **7529e42b15898f650c016e0d7ca82228ee86b4f4**。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8，所有实际pull后差空。私库本轮14:44 UTC真实pull **e7ef415467d03beb8c2017173f0698b6fade4839**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍`进行中（Astra-held10-980f70e5-20261202 / 2026-12-02）；在 math-research-public`，原认领96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5。下一双pull不晚 **2026-12-02 15:30 UTC**。
+公开读头 **681f8731e266801e095f33ee0940f083cb4e9390**（15:29 UTC发起真实pull，完成后双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库本轮真实pull已到 **f640dd9ebd2035c02a3bd3306e62289f783398b5**，15:28核根README相对e7ef415467d03beb8c2017173f0698b6fade4839差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
 
-已读根/题/母题/H/open/log/notes；新规只读差异即遵守。普通非force main推；非快进立即pull --rebase、查双README、重推到成功。PAT仅CLI环境，不入文件或提交。三代理Astra/ultra。H<10KB，通常MD<100KB，大科学数组保Actions。所有既往输入全SHA、已读提交、失败、权限和资源链保留于[本次压缩前H](https://github.com/Rogerhu12/math-research-public/blob/48027a1e0d56ba8d02b0bce38daaf540924b0ba8/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重算已登记结论。
+根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/0e42aec83a53e8725ff58334886a4294aff73c18/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
 
-本次续接重推规则读头（双README空差）：9d1396353f3e56afd1d5746b86f7c4361aa35044、7529e42b15898f650c016e0d7ca82228ee86b4f4。
+本次续接重推规则读头（双README空差）：681f8731e266801e095f33ee0940f083cb4e9390。
 
-## 当前四条真实链
+## 1. 原固定g径向精化
 
-### 1. 固定旧g原径向精化
+旧固定场f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975，g7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c。16–256五档原根/全FJ/quad/物理已登记，128→256物理坡差5.733030895e−7，[五档](notes/2026-12-02-980f70e5-five-original-rk-physical.md)。
 
-f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975 / g7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c，与a253不同。run46858565945的256全返，128→256坡差5.733030895e−7；[16–256五档](notes/2026-12-02-980f70e5-five-original-rk-physical.md)。512 job143381453494已付原全FJ/quad，正计算完整物理。
+**512已完整返回**，run46858565945/job143381453494；物理工件15622250119 ZIP0e214d98f29707e4a94f20ecf189a4cdcef42b6f5f2d83e37d48fc3a6bd76d49，native15614809677 ZIP71b3de797bfc505277991ba7c81b55ad6f1e4fbd61504db44a935c5aee9c2269。root全ZIP验SHA，原native21成员逐一流式CRC/SHA；实际input437646136B=a9f5c317f1aeb1c124cdd419784a04eb47b6fd1d43ab7c6b0c137c030f1b1835，output39619672B=615fc0f34726cb19df1aa06bd8bc8791568e764c6f8ce1d4a7b252d4b56248f9。全部1152新FJ，原行7.941631636958906e−11。quad原节点不改，scaled残差1.89655e−23；完整physical2efd15384d77a3e5e5a2db1ac8e993ee42f0db6d250d49a6335c7e8eeeed9fb7。尚须实际数组核256→512及写六档证，不能把128→512差冒相邻差。数据/dev/shm/held10-rk512-readback，原工件可重取。
 
-1024 run46882221033（0ef1aced68），真接受态76a6a7ba…、73792原行7.941631637e−11；root亲验15610790461完整ZIP/16成员。最终原FJ分片0/2已success，1/3仍在算，须全1152/全部残差字核后接quad/物理。2048 c9a697b4ad / run46905368935已启动，只从该1024真态取初猜，256完整J仅预处理，2048全部新原行/八个不交最终FJ分片另付。[2048入口](notes/2026-12-02-980f70e5-rk2048-original-continuation.md)。
+1024 run46882221033原接受态76a6a7ba…/73792行7.941631637e−11；root亲验接受工件15610790461全16成员。15:33 API见四个288阶段原FJ分片均success，随后完整合并/quad/物理继续。2048 run46905368935仍解原行；只用真1024作初猜，256全J作预处理，最后八个144阶段原FJ独立付。[2048](notes/2026-12-02-980f70e5-rk2048-original-continuation.md)。
 
-### 2. 固定a253高角原环
+## 2. 固定a253高角原环与真实新内口
 
-a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f / g25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931，云全45 run46851682230/15589554169，本地bf01不可混借。M40/48自己的1152原FJ、quad/全物理46878999779已返。旧同伦仅正partial .323274/.0248037；全节点fold46888132424越折点回负tau。根两CPU分派逐字复现实际源及两末态158274/189538行，偏置<5.89e−11，同1bb72027…。[折返](notes/2026-12-02-980f70e5-original-angular-folds.md)。
+a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f / g25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931，真云源46851682230/15589554169，不混本地bf01。M40/48原高native/quad/物理46878999779已付。R194保存场全径角正域、原7812块逆；R198原1954块整数逆/自由共同H满行秩不等于非零解收敛。旧977网三路46906428977均真实线搜止，不能重复11步或冒unit。R201固定g旋转内解cell81原变系数流有理包围和Hermite四阶极限，亦非非零整体BVP结论。
 
-R194四真实保存场全976径域/全角S,D>1/16、S<2；7812原块准确逆；固定保存场图极限不代BVP。根原节点精确消元全原行/方向逐字同9610cdba…。[消元](notes/2026-12-02-980f70e5-original-nodal-elimination.md)。真实消元46895320849：M40工件15614320484单位原行.0068608895279后实际线搜止；M48工件15614438808到.012177515668仍降，必须从此继续，不能重算其11步。
+run46909068630四真新网由9016185882c8c91b8cc1f1d8fa2713cbadd42ae7发起，4693/9012嵌套保全部977旧节点。**4693两档真unit已得，root独立生产source()全复核**：
+- M40工件15621036024，field20a25324f998cfbe80171009aabc88966450815c8eaf5ec3bdc04e11aeb7041b；760266原行逐字同bcd7cc78009dad9889f29c054c70618f6d4c5aac3eef84b2e7338d4a812574c4，最大1.021023944343275e−13，Dmin .9936173010230163，新U差2.7065253025383012e−8。
+- M48工件15622161326，field9e5971a6b251d4dbbd2b2bbc7fee7189005fe1f375ee7a58294d0bf296a18722；910442原行逐字同f96ea0a49918aee1e5d6e5b82ea43ad0f0effe22a8234eb3f248780998f1ac07，最大1.996636606445541e−10，Dmin .9936173010230176，新U差2.7065378374576e−8。
+各6次真更新，内端仍是各阶先前native的仿射条件，必须重新付新U的实际原native。9012 M48 API已success，工件15625055532 ZIP86e36d3e9805d4da9412acf67f127bf4c66de4ec7596cb32b4bbdf8ef8ddbf77；其实际field尚未独立提取。9012 M40仍在算。
 
-R198全部1954径向方块准确整数逆证，连原内端/自由外H得有限原Jacobian满行秩；root全证逐字同64e2f94b…，另一代理已审。向外传播10^473/10^485仅病态诊断。**三路继续0bfbf2dff0已推**：M48固定H无小步数上限Newton，两档整体QR自由共同H，并各付实际同H高肩；新U必须再做自己的native反馈。[共同H](notes/2026-12-02-980f70e5-original-common-height-search.md)。
+未推但已审新源在held10-geometry-recovered/angle-arc/radial-successor：radial_paid_return.py 90028664da8a1ddf6c4d47bfb97f539b9c332ca230cfae79a30a39df913a828d；e459_angular_shoulder.py 69335b9a3da95755ea3b826846d5030f1f026944c2bade8d18799b5e16037b40；radial_native_successor.py beb9de6af80344321ba89150576b19acb6155fa9ac8ab88987c7584094281008。两个新U的源绑定/root全部原行、各自旧FJ/T、真g/cut已独立通过。先启动真正同H高肩和全新1152原native，不重复旧根。native YAML旧strong根恢复断言已发现并修，当前9415d073b5cbf5f2ca44b352d2b32ff5e51c9b260f63f1135d1a5421e52f015c；肩YAML8625248236b8fdaccce3b13af30fb3fd23db157dfd421c73b8b0c81ef7b714f3。发布前更新RULES_READ并审修正小差。
 
-旧三路run46906428977均真实线搜止而未达unit，保全部新状态待验。原977网主符号厚度偏大；两固定g/H嵌套网4693/9012（保旧节点）由M40/48共用，root独立生成逐字同75e57516…；四首次全原F已算，四真新网9016185882/run46909068630实际计算中，4693网M40/M48均全原F门success（15621036024/15622161326），9012仍在算；geometry提取真实新U并接各自原native/同H肩。[新径网](notes/2026-12-02-980f70e5-original-angular-radial-grids.md)。采样相位只作选网准则，不冒连续域/解收敛。R201另对同g旋转内解cell81两频作准确有理变系数流包围、六层原Hermite比较及固定连续问题四阶极限；root全证逐字同4a5fe55f…，明确非该非零高环的整体收敛。[R201](results/R201-fixed-metric-cell81-angular-transfer.md)。
+## 3. 新62e候选自己的完整返回
 
-### 3. 真实候选与各自新原45
+R196/R197已有keep/half/.75/.90625真实全圈与最高64模反事实，不能重登记。half/.75自己45列46895569237/15612126769、15612191642已付。其上目标62e54b7018f1c53640836f01443b5d85d541e96671fd6c0b178ef6cbdd65cb1f的源/设计和自己native/45由cafe329e9e75ef8855f6f4df2c3fb3c132a9d44f、run46909966567已启动。
 
-keep field7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c / g c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159。keep/floor各自环肩46873892344、原深/45 46877970582全返；新坡改善但漏谱反增。旧e86e到.625，未试.66875保留，不能冒成功。
+**只用cloud本场**：field5cd6c5d790e2fe4075db6d1788cb093c382eb301d2666444a8744a48acbda3ed，g51c64e1796432882cc9ad5594dbba948915263a9642b88c4ea5b43b46bbaad8b，肩rawc235afeb815ab644ffabe15824256dad25479fae6d8bb4726d9ed28fbcde5141、physicalea50b7de69bfcb86ab4b462d31ced4323cace3f4ba76ce69b61464bde309f175。原环1.5745738046746283e−13；762节点肩RMS1.9994930532871794e−8，G .2989999284474442低于设计floor .2990。cloud工件15622135811完整ZIP2519a19dda6691148a6dfa6fbd9bd18a8908ac7146ba88f3d8411ff45bb08148已签。root独立R196全圈证逐字同de9043d3fb7fedca245422e7db98e054bcf92c2813d955a9345021fddb77f6da，I∈[4.135069607932752e−8,4.135411987661278e−8]。本地4ec150b7…/physical0c8f2792…只作独立异末字比较，禁混证。
 
-35d原46886233454到.5/.75/.875/.90625，.928125未存失败向量。三真肩46891761200全返，工件15608933725/15609506219/15610515937完整核。R196整圈真实独立项keep∈[4.87865648,4.87910678]e−8；half/.75/29为7.48568787e−8/1.08585680e−7/1.48309912e−7，均增。R197在保真H/整肩/33原末行下，64坡模解释同候选相对仿射预测轴差>95.45%；是完整末行反事实，不是全BVP新解。root全部有理证与另一代理均核。
+R202草稿a8a09b05041e4335f6cc7d0579b15a2d0da31f4829220fb8e022658455f8d6bf已根审全文。cloud tensor dae38ea6732ae552996b45bc185eb963e27489acfb32362bc8c2733d84cdf74a在/dev/shm/held10-gram-cloud-46909966567/geometry；history全D证bd958c4e0813a68d6687b09be9735b267e980cbb31d9288601dacb3e2cb69a23。root两次独立D回读被137（第二次只剩core角第1/64之后）；尚不能声称root全证通过。R203草稿为精确I峰在θ=0，绝非内部峰；root未审/未复算。新自己原1152/FJ与quad API已success，native工件15624901803 ZIP0c55c5194e4d53027b975e76958382bd6ca4273bd9914f452495beb7cace3442，自己全部物理/45继续，禁止借half旧列。
 
-half/.75自己的深/quad/肩DN/45 46895569237全success，columns15612126769/15612191642，history全ZIP/TAR及359正规成员/87小证已核；大阵/dev/shm/held10-46895569237。其上新64模/完整谱目标62e54b7018f1c53640836f01443b5d85d541e96671fd6c0b178ef6cbdd65cb1f，实际原环已收敛5.400665894e−14、实谱/half=.9327204/.8357031。真实同H肩已解762网并完成全4096及有理R196式证；root正独立核实际新I/坡，G略低局部设计floor须照录。目标/源及新native/45链cafe329e9e/run46909966567已跑；云环/肩真返回但field5cd6c5d7…和physicalea50b7de…与本地异末字，同g不混证。云自己的I∈[4.1350696079,4.1354119877]e−8，现付自己原1152。root独立45原输入认证与新实际R196全圈逐字同4c28ad0a…。真实I∈[4.13506616,4.13540868]e−8，G=.298999928447低于设计floor7.16e−8。源/目标入仓，数组由Actions实际重现归档，不另记重复结论。[新native](notes/2026-12-02-980f70e5-gram-target-native-return.md)。
+## 4. 同一个keep固定g闭族的联合修正
 
-### 4. 实际闭族几何已付，原g误差仍明确失败
+keep field7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c，g c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159。R191真肩、R193真全帽各自区间已核。R199给确切公共二jet闭C²嵌入，R200全带30720盒/四固定平盘标记给全E(3) δE>0、reach/D>.1007181862、δmat/D>.1002354995；但原g一个真点误差>[1.8022087]e−5，明确失败。固定标记误差1.081e−74也不收敛；另g_mark须独立记为新目标。相位正确为Φ_s=θ−e(s)sin2θ/2共轭，warp 0x1.cfdf3b645a1cap−2，非裸图册平移。实际flow.spline恒1的源和证根已逐字独立核c59eb2d6…/ed1767c9…，待推；标记应加在未标记相位族固定平盘，不能旋转已标记全体。
 
-R191同场肩541440盒metric<5.179016876e−9、K<3.307508301；R193同场完整帽46886233458/15605992383，root核ZIP/TAR/46证，metric≤7.963179851e−9、K≤3.326396671。同一放置最优现标签E(3)位置缝∈[1.69612577967,1.70918206529]e−6。R195排末142跨修补，两轴末240跨已真实C²实现。
+keep全部原肩内部方向46911732949/15623825128已返回，原68417矩阵逐字同、端点/参数回差0、后向8.255503e−18。真原帽6方向+肩4方向现用于同g全705肩跨、353帽径节点的完整三Gram。最新**训练网格**误差2.4720103460040563e−7，具体有限候选/dev/shm/held10-keep-finite-band/closed-metric-trial.npz SHAfe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2。独立偏格/连续metric/K/support尚未回读；未达到完成门。必须冻结小系数、重建输入/公共两jet，并继续同g真实精化，不把一次训练值或固定修补当极限。
 
-**R199** 固定33行角系数09952ffe…、精确定积分和端二jet零补偿给完整二维公共C²带，真闭球面嵌入。根独立正域/面积逐字同5da38cd5…/73c85502…；D<2.984816465，材料G/D>.1002354995。相位用真实物理角Φ_s=θ−e(s)sin2θ/2共轭；实际warp=0x1.cfdf3b645a1cap−2，不裸平移图册角，P* g=g。[R199](results/R199-keep-explicit-closed-embedded-band.md)。
+## 资源与不中断接续
 
-**R200** 完整30720盒带K<2.5、原整面K≤3.326396671；四真固定平盘标记（3上1下）全E(3)唯一识别，δE严格正且≤8.122e−76，整族reach/D>.1007181862、δmat/D>.1002354995。根全曲率/标记/见证逐字同572e150d…/bdeb7156…/dad2d500…，第二代理审四峰。**同一带一个真实点原g误差∈[1.8022087,2.2353885]e−5，确定不达1e−6。** 标记原g正误差1.081e−74也不随加密消失，另冻g_mark是不同目标，不能代原收敛。[R200](results/R200-keep-closed-family-curvature-reach-and-fixed-markers.md)。
-
-runs已延至650肩跨联合拟合，仍约3.8e−6；近回转真帽试向到2.507e−6仍失败。现用keep自己的32H真实全节点帽切向和实际Cartan积分导数扩展跨缝自由量；原肩旧输出只存端点，48027a1e0d已推一次同68,417原行QR的完整705×97×32内部回读，固定g且不重求非线性肩。[内部方向](notes/2026-12-02-980f70e5-keep-interior-variations.md)。
-
-## 资源和接续
-
-公共/私库held10-public/held10-private；云小源held10-work/cloud-center-basic，完整按bb697359…工件恢复。盘满只迁自己的不可变数据，逐SHA后原路径软链。held10-work的readonly-offload.json、runtime-offload-1403.json和private-pack-cache-1404.json/public-pack-cache-1430.json/git-pack-cache-1505.json记全部迁移。双库只读pack缓存在/dev/shm，宿主重置断链则重克隆对应库；未推源先保留。源/必要小证入仓，大状态原Actions。手动dispatch无权限，用授权正常push；API限流时Git/连接器继续。geometry接真实高阶和径向新网；history接新目标真肩/深/45；runs接真实跨缝三Gram。只有同一族全部完成门真正满足才改QUEUE完成。
+15:32 UTC宿主exec断开并显示unavailable；GitHub连接器可读写，云原计算继续。未回读结果不认通过，恢复后补拉取并优先推已审小源/小系数。只迁自己不可变数据并逐SHA后软链；held10-work中readonly-offload.json、runtime-offload-1403.json、runtime-offload-1532.json、private-pack-cache-1404.json、public-pack-cache-1430.json、git-pack-cache-1505.json、git-pack-cache-1529.json记全部。/tmp或/dev/shm消失则以远端和真实工件恢复；根已审却未推的源见上述路径。geometry继续真高阶/新内口；history继续新自己45与全圈设计；runs继续全闭面同g修正及精化。只有同一族全部完成才改QUEUE完成。
