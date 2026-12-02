@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / R935（已证明代数修复，数值待返）**：[真实水平均值下的四次兼容计算](results/R935-actual-horizontal-mean-in-the-four-mode-work.md)。保父输入 sigma，重算 P0 的系数、q²<sigma² 与实际物理曲率；新求解接原静态，不把失败断言改成偷换输入。
+
 - **2026-12-02 / R938（已证明）**：[释放帽的完整极点到缝距离障碍](results/R938-released-cap-pole-distance-profile-obstruction.md)。所有保 belt 的材料配准都需双 Lipschitz 失真 >27/25；共同 g 的两端张量 operator 误差 >52/677。仅匹配 inradius 与面积仍不足，继续真改帽或初 g。
 
 - **R721（已证明）**：[原平片完整母线与镜像长肩排除](results/R721-global-flat-rulings-obstruct-the-symmetric-long-shoulder.md)。真实双脉冲和同片左右镜像强制中央全带 F=xA+B(v)，保原中央窄条刚姿便恢复R713矛盾；λ≥.60、K≤10.4及任意σ无全片延拓。原R719输入不运行，继续改变真实输入。
