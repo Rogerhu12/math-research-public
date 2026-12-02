@@ -1,0 +1,120 @@
+{
+  "scope": "Manufactured field with two internal shape coordinates, three translations, two tilts and a spatial point-spring energy; independent V8 double-precision implementation executed. The sphere calculation tests the active penalty Hessian independently.",
+  "production_source_commit": "ddccb36cdded3e49c0d4e93d4bb61fc22aa0f1e4",
+  "python_reproduction_source_commit": "2eb7d8d2771620ce25a2984cdd1c9a7407425342",
+  "python_execution_for_this_receipt": false,
+  "python_command": "python scripts/contact_yaw_formula_check_4f20805d.py --out manufactured-python.json",
+  "coupled": [
+    {
+      "synchronized": false,
+      "energy": 10.473716093097064,
+      "input": [
+        0.081,
+        -0.12,
+        0.3,
+        -0.14,
+        0.19,
+        0.015,
+        -0.029
+      ],
+      "approximation_step": 0.000005,
+      "analytic_gradient": [
+        1.671835992908625,
+        -1.8304368469087142,
+        -1.0794246944588246,
+        -0.8441456397806624,
+        1.0926286708427975,
+        -2.903467219559975,
+        2.7711853726375146
+      ],
+      "centered_energy_gradient": [
+        1.6718359924894342,
+        -1.8304368470722918,
+        -1.0794246945167174,
+        -0.8441456397889623,
+        1.0926286709178612,
+        -2.9034672193617435,
+        2.7711853727296893
+      ],
+      "max_abs_gradient_error": 4.19190904210609e-10,
+      "upper_yaw_error_rad": 0,
+      "lower_yaw_error_rad": null,
+      "uncontrolled_lower_shift_rad": 0.006034663080546787
+    },
+    {
+      "synchronized": true,
+      "energy": 10.041138495060702,
+      "input": [
+        0.081,
+        -0.12,
+        0.3,
+        -0.14,
+        0.19,
+        0.015,
+        -0.029
+      ],
+      "approximation_step": 0.000005,
+      "analytic_gradient": [
+        2.70760010374881,
+        -0.9174444263818218,
+        -1.0601219404539677,
+        -0.8164093861659567,
+        1.1024716019668646,
+        -18.601802411270015,
+        8.784409148845953
+      ],
+      "centered_energy_gradient": [
+        2.7076001037684705,
+        -0.9174444263848612,
+        -1.0601219404549056,
+        -0.8164093861395826,
+        1.1024716021879044,
+        -18.60180240935705,
+        8.784409148709926
+      ],
+      "max_abs_gradient_error": 1.9129657857774873e-9,
+      "upper_yaw_error_rad": 0,
+      "lower_yaw_error_rad": 0,
+      "uncontrolled_lower_shift_rad": null
+    }
+  ],
+  "sphere": {
+    "active": 3,
+    "centered_step": 0.000002,
+    "analytic_hessian": [
+      [
+        18.255896600627445,
+        -0.661423288711235,
+        -5.849518868706818
+      ],
+      [
+        -0.6614232887112346,
+        20.479100290541947,
+        -6.016694107316803
+      ],
+      [
+        -5.849518868706819,
+        -6.016694107316803,
+        3.17997598402387
+      ]
+    ],
+    "differentiated_force_hessian": [
+      [
+        18.25589660081617,
+        -0.6614232889168292,
+        -5.84951886745122
+      ],
+      [
+        -0.6614232883894733,
+        20.479100290154985,
+        -6.016694107657816
+      ],
+      [
+        -5.84951886889451,
+        -6.01669410713046,
+        3.1799759838413433
+      ]
+    ],
+    "max_abs_H_error": 1.2555982920048336e-9
+  }
+}
