@@ -1,0 +1,25 @@
+{
+  "identity": "Smooth constant-torsion long-rail cores with exact quarter symmetry and a scalar transverse axis closure",
+  "source_commit": "57b905d9f6ed4043a0eb015e6d19bee183a86ee0",
+  "source_git_blob": "ca435e6c44f0d6992424eb0f8fc99ff850f04eed",
+  "dependencies": {
+    "scripts/torsion_binormal_closed_orbit_scan.py": "bab24397b4c3a4b752733aa987a7b6f4ccac26224c14ee9d016a2d1e3cbdabee"
+  },
+  "argv": [
+    "--power",
+    "10",
+    "--z-nodes",
+    "25",
+    "--midpoint-steps",
+    "72",
+    "--bisections",
+    "18",
+    "--retain",
+    "36",
+    "--final-count",
+    "8",
+    "--refine-m",
+    "320"
+  ],
+  "scope": "New actual smooth Frenet controls and physical phase; close position and frame, record whole band and both rolling orientations. A longitudinally closed band is not the required closed carrier."
+}
