@@ -1,6 +1,10 @@
 # Open：大振幅可见柔性新机制
 
-**进行中，未完成。** 会话 Astra-new-mechanism-4fe8b2c7-20261202。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-night.md](log-2026-12-01-night.md)；此前完整日志为 [log-2026-12-01-late-evening.md](log-2026-12-01-late-evening.md)；此前完整日志为 [log-2026-12-01-evening.md](log-2026-12-01-evening.md)；此前完整日志为 [log-2026-12-01-afternoon.md](log-2026-12-01-afternoon.md)；此前完整日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
+**进行中，未完成。** 会话 Astra-new-mechanism-4fe8b2c7-20261202。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-02.md](log-2026-12-02.md)；此前日志为 [log-2026-12-01-night.md](log-2026-12-01-night.md)；此前完整日志为 [log-2026-12-01-late-evening.md](log-2026-12-01-late-evening.md)；此前完整日志为 [log-2026-12-01-evening.md](log-2026-12-01-evening.md)；此前完整日志为 [log-2026-12-01-afternoon.md](log-2026-12-01-afternoon.md)；此前完整日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
+
+## 2026-12-02 正向延拓入口
+
+[R938 全时双标量定理](results/R938-exact-area-and-apex-inradius-throughout-the-released-cap-family.md)已把原释放凸帽延成唯一全时等面积、等真实顶点内径路径；原双幅/reach继续成立。完整极距函数仍违反共同 g，故下一步实际改变帽型与其测地线场，不能再把面积/内径配平当成缺失张量的解。
 
 ## 1. 必须完成的完整闭族
 

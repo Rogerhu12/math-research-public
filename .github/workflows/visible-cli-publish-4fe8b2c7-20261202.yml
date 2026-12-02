@@ -15,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    if: ${{ github.event_name == 'workflow_dispatch' || !github.event.created }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
