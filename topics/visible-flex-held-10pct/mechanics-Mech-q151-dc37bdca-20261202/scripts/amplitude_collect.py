@@ -99,6 +99,7 @@ def load_runs(files):
                 r[k] = native[k]
             for k in ("projected_gradient_dual_norm","orientation_dual_residual","orientation_kkt_dual_residual",
                       "orientation_kkt_pass","complementarity_pass","ray_feasible","radial_force_N",
+                      "gauge_only_dual_residual","gauge_only_stationary_at_tolerance","gauge_only_stationarity_tolerance",
                       "radial_force_tolerance_N","radial_compliance_mm_per_N","active_zero",
                       "B_registered_rms_mm","B_rms_roundoff_scale_mm","B_unregistered_rms_mm",
                       "B_alignment_rotation_det","B_registration_area_A_mm2","dU_dqx_N","dU_dqy_N",
@@ -260,7 +261,17 @@ def curve_summary(rows, ref):
             dU = peak["U_J"] - first["U_J"]
             unit = ref*(h/.6)**3
             increments = [b["U_J"]-a["U_J"] for a,b in zip(ordered,ordered[1:])]
-            out.update(zero_amplitude_B_registered_rms_mm=last.get("native_B_registered_rms_mm"),
+            free_stationary = last.get("native_gauge_only_stationary_at_tolerance")
+            full_scope = ("not_stationary_at_native_tolerance" if free_stationary is False else
+                          "stationary_requires_gauge_only_spectrum" if free_stationary is True else
+                          "native_gauge_only_residual_unavailable")
+            out.update(stability_scope="fixed (qx,qy) section; a free-amplitude classification is separate",
+                       zero_amplitude_gauge_only_stationarity=full_scope,
+                       zero_amplitude_gauge_only_native_dual=last.get("native_gauge_only_dual_residual"),
+                       zero_amplitude_native_dU_dqx_N=last.get("native_dU_dqx_N"),
+                       zero_amplitude_native_dU_dqy_N=last.get("native_dU_dqy_N"),
+                       zero_amplitude_ray_native_radial_force_N=last.get("native_radial_force_N"),
+                       zero_amplitude_B_registered_rms_mm=last.get("native_B_registered_rms_mm"),
                        zero_amplitude_B_rms_roundoff_scale_mm=last.get("native_B_rms_roundoff_scale_mm"),
                        zero_amplitude_B_distance_gate=last.get("B_registered_rms_gate","unavailable"),
                        sampled_climb_above_full_lobe_J=dU,sampled_peak_fraction=peak["fraction"],
@@ -289,7 +300,8 @@ def cycle_summary(rows):
                    complete_loop=complete,forward_points=len(f),reverse_points=len(b))
         if aa:
             both = [x for a in aa for x in (f[a],b[a])]
-            out.update(receipt_ids=sorted({x["receipt_id"] for x in both}),
+            out.update(stability_scope="imposed azimuthal ray including C>=0; both Fourier components are not released",
+                       receipt_ids=sorted({x["receipt_id"] for x in both}),
                        all_stationary=all(stationary(x) for x in both),
                        all_stable=all(stable(x) for x in both),
                        all_spatial_checks_pass=all(x["spatial_check"]=="observables_pass" for x in both))
