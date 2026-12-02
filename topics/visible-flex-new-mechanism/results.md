@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / R938（已证明）**：[释放帽的完整极点到缝距离障碍](results/R938-released-cap-pole-distance-profile-obstruction.md)。所有保 belt 的材料配准都需双 Lipschitz 失真 >27/25；共同 g 的两端张量 operator 误差 >52/677。仅匹配 inradius 与面积仍不足，继续真改帽或初 g。
+
 - **R721（已证明）**：[原平片完整母线与镜像长肩排除](results/R721-global-flat-rulings-obstruct-the-symmetric-long-shoulder.md)。真实双脉冲和同片左右镜像强制中央全带 F=xA+B(v)，保原中央窄条刚姿便恢复R713矛盾；λ≥.60、K≤10.4及任意σ无全片延拓。原R719输入不运行，继续改变真实输入。
 
 - **R720（已证明）**：[四肩与两整冠的共同法管](results/R720-joint-source-normal-tube-of-four-shoulders-and-both-complete-crowns.md)。将真实中央延成适当无边面，逐层嵌入及外向穿越证明整法管至少1/10.4；小相位紧支C²辅助延拓给全部中央混合对半径.0961。辅助截止不承诺同g，纵窗和全幅仍欠。

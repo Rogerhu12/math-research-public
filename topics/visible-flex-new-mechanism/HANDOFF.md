@@ -13,9 +13,11 @@
 
 根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-02.md)、open/notes/results保原未解，不重做。
 
-## 2026-12-02 接手
+## 2026-12-02 接手与新结论
 
-当前无可挂接终端工具；先用 GitHub 小文本接口接收。已读公开 main ef5499db5146f62739987196820f095fbfa33b75 的根/题规则及交接，三 README blob 未变。私 QUEUE 已实际写入 eea31157c0cbdeb4df86db2ca7cb89c287ce0f5b。本批配置自己的 Actions 部分克隆、实际 pull/rebase/push；上方实际同步行由运行实写。H119 三 job 因 sigma 单位均值校验退出，未进行四谱搜索；H101 graph 八叶仍未覆盖。H120 六有限环及 Cubic 新时间分母已终止，逐项接收中，未把绿色运行视为数学通过。
+实际发布 run46835208379 已成功两库部分克隆/pull与公开 push 0e166b3336c108c39e0fec7c651b9270903e37d6；当前无本地挂接工具，继续用 Actions 实际终端。私 QUEUE 已是新会话。原 H119 三组在错误 sigma=1 前置校验退出；H120 六有限环未过谱拟合；H101 graph 八叶未覆盖，15个新补频逆通过。旧费不重算。
+
+[释放帽完整极距障碍](results/R938-released-cap-pole-distance-profile-obstruction.md)：任保 belt 的 cap 配准（含换帽）双 Lipschitz 失真>27/25，任共同 g 端点 operator 误差>52/677；同 area/inradius 不能修。继续真改帽/初 g，H120 非线性北帽及赤道闭合方程并行推进。
 
 ## 当前完成标准
 
