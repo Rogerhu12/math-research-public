@@ -34,6 +34,9 @@ on:
     branches: [main]
     paths:
       - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_native_cycle_launch_c813950b.json
+  schedule:
+    - cron: '27 19 2 12 *'
+    - cron: '32 19 2 12 *'
 permissions:
   contents: write
   actions: read
@@ -66,14 +69,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Read the explicit continuation request on a push
-        if: github.event_name == 'push'
+      - name: Read the explicit continuation request
+        if: github.event_name != 'workflow_dispatch'
         run: |
           python - <<'PYCODE'
-          import json,os,re
+          import datetime,json,os,re
           from pathlib import Path
           task=Path(os.environ["TASK"])
-          request=json.loads((task/"parameters/amplitude_native_cycle_launch_c813950b.json").read_text())
+          filename="amplitude_native_cycle_launch_c813950b.json"
+          if os.environ["GITHUB_EVENT_NAME"]=="schedule":
+              event=json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+              choices={"27 19 2 12 *":"amplitude_native_cycle_H150h060_L12_s075_first_c813950b.json",
+                       "32 19 2 12 *":"amplitude_native_cycle_H150h060_L24_s075_first_c813950b.json"}
+              assert datetime.datetime.now(datetime.timezone.utc).year==2026
+              filename=choices[event["schedule"]]
+          request_path=task/"parameters"/filename
+          request=json.loads(request_path.read_text())
           source=request["source_ref"]
           assert re.fullmatch("[0-9a-f]{40}",source)
           checked=json.loads((task/request["software_check_receipt"]).read_text())
@@ -86,7 +97,7 @@ jobs:
           assert not resume or resume.isdigit()
           values=dict(CYCLE_CASE=request["case_id"],CYCLE_LEVEL=request["level"],
               CYCLE_STEP=str(request["step_deg"]),CYCLE_OPTIONS=json.dumps(request.get("options",{}),separators=(",",":")),
-              RESUME_ID=resume,SOURCE_REF=source)
+              RESUME_ID=resume,SOURCE_REF=source,Q151_LAUNCH_PARAMETER_PATH=str(request_path))
           with open(os.environ["GITHUB_ENV"],"a") as stream:
               for key,value in values.items():
                   assert "\n" not in value and "\r" not in value
@@ -104,6 +115,7 @@ jobs:
           set -euo pipefail
           work="$RUNNER_TEMP/q151-segment"
           mkdir -p "$work/bundle" "$work/frozen" "$work/cache"
+          if [ -n "${Q151_LAUNCH_PARAMETER_PATH:-}" ]; then cp "$Q151_LAUNCH_PARAMETER_PATH" "$work/bundle/launch_request.json"; fi
           cp "$TASK/scripts/amplitude_cycle_segment_c813950b.py" "$work/segment.py"
           python "$work/segment.py" prepare --root "$work/bundle"
           echo "WORK=$work" >> "$GITHUB_ENV"
@@ -140,6 +152,7 @@ jobs:
           name: q151-c813950b-native-cycle-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/q151-segment/bundle/segment.json
+            ${{ runner.temp }}/q151-segment/bundle/launch_request.json
             ${{ runner.temp }}/q151-segment/bundle/out/*.json
             ${{ runner.temp }}/q151-segment/bundle/states/*.npy
           retention-days: 14
