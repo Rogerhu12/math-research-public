@@ -70,6 +70,19 @@ The correction has zero two-jet at the left end. At the right end all three radi
 
 For $w=1/50$ the sixfold-subdivided rational Bernstein hulls give $\|Z_s\|_\infty\le3.73208\,10^{-13}$ and $\|Z_\psi\|_\infty\le9.06859\,10^{-13}$. An orthonormal frame for the material target uses $(\partial_s-\phi_s\partial_\psi/\phi_\psi)/h_p$ and $\partial_\psi/(r\phi_\psi)$, with $h_p=d\ell/ds$. Using the original lower bounds for $h_p,r$, $\phi_\psi\ge1-\max e$, and $|\phi_s/\phi_\psi|\le\max|e_s|/(2\sqrt{1-(\max e)^2})$ gives $\|dZ\|_g\le5.11928\,10^{-12}$. For any actual inner base with independently established relative Gram defect $\epsilon\le10^{-6}$, the correction therefore adds at most $1.02386\,10^{-11}$ by $2\sqrt{1+\epsilon}\|dZ\|_g+\|dZ\|_g^2$. This is an increment estimate. The complete inner shoulder, its original metric error, geometry and joint refinement still require their own bounds.
 
+
+The local radius gives a sharper bound at the same width. Write $L=1.9162102857354486$ for the original binary domain end, $\alpha$ for the true meridian angle and $h_-,h_+$ for the original coordinate-derivative bounds $[.9999999999999999,1.0000000000000002]$. The piecewise turns have $|\partial_\ell\alpha|\le1.95$, remain above $-\pi/2$, and end below $-\pi/4$. On this strip, $\alpha\le-\pi/4+1.95h_+(L-s_m+w)<0$. Thus $r_s=h_p\sin\alpha<0$ and $r(s)\ge r(s_m)$. From $s_m$ to $L$ the slope is the constant $-1/\sqrt E$ in meridional arclength. Consequently
+$
+ r(s_m)\ge R+h_-(L-s_m)/\sqrt E>.6156127 .
+$
+The last inequality follows by squaring the two positive sides, using the original binary $R,W$. Put $z_0=4(s_m-w)/L-3$, $z_1=4s_m/L-3$ and $e_0=.45299999999999996$. Both lie between zero and $1/2$. Direct rational evaluation gives $e_{\max}=e_0[1-z_0^3(10-15z_0+6z_0^2)]<.386368$ and $\big[60e_0 z_1^2(1-z_1)^2/L\big]^2<.750318^2(1-e_{\max}^2)$. With the same $Z_s,Z_\psi$ already bounded, a rounded-up check is
+$
+ \left({3.73208\,10^{-13}+.750318(9.06859\,10^{-13})\over h_-}\right)^2+
+ \left({9.06859\,10^{-13}\over .6156127(1-.386368)}\right)^2
+ <(2.62168\,10^{-12})^2 .
+$
+The metric increment on this actual material strip is therefore **less than $5.24337\,10^{-12}$** for every matching left field with independently established $\epsilon\le10^{-6}$. A common vertical translation gives the same estimate.
+
 ## Reproduction
 
 Use the public run 46957370332, artifact 15650911201, ZIP SHA-256 d527a9a080a6009bdd43f5233f07b507a6b4348ff57be6391843a1d7eafe4016. In scripts/resume_980f70e5 run the following with the Python path set by its workflow.
