@@ -1,0 +1,20 @@
+{
+  "source_commit": "1bfbc49b3e3dbd8466a3ba2b8a2079b0bd17aaad",
+  "case": "H150-h060",
+  "alpha_deg": 30,
+  "level": "P-F24-L12x16",
+  "attempts": [
+    {
+      "cache": "shared workspace",
+      "failure": "geometry-cache write failed with ENOSPC before any equilibrium",
+      "returned_equilibria": 0
+    },
+    {
+      "cache": "separate home tmpfs",
+      "failure": "exit137 after geometry cache completed, before model initialization record",
+      "returned_equilibria": 0
+    }
+  ],
+  "next": "identical physical trial space, lower-memory compact source_stride32; formal native rules unchanged",
+  "status": "failure records only; no numerical mechanics result"
+}

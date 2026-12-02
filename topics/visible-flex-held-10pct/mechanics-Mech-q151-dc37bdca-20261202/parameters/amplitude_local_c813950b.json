@@ -1,0 +1,64 @@
+{
+  "purpose": "Local low-memory execution of the identical P-F24 12x16 physical trial space: compact source stride32 supplies directions; final native energy, gradient, true tangent and peak rules stay unchanged. This is an unaccepted branch candidate until all gates and branch comparisons pass.",
+  "cases": [
+    {
+      "id": "H150-h060",
+      "size": "H150",
+      "h_mm": 0.6
+    }
+  ],
+  "levels": [
+    {
+      "name": "P-F24-L12x16-S32",
+      "order": 1,
+      "n_meridian": 12,
+      "n_angular": 16,
+      "quad": 4,
+      "source_stride": 32,
+      "family_order": 24,
+      "frame": "polar_caps",
+      "gauge_n_angle": 1024,
+      "control_n_angle": 1024
+    }
+  ],
+  "alpha_deg": [
+    30
+  ],
+  "fractions": [
+    1,
+    0.95,
+    0.9,
+    0.85,
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3,
+    0.2,
+    0.1,
+    0
+  ],
+  "angle_step_deg": 15,
+  "stationarity_tolerance": 2e-05,
+  "maxiter": 90,
+  "max_negative_escapes": 4,
+  "check_stability": true,
+  "native_readback": true,
+  "readback_gauss": 4,
+  "readback_n_angle": 256,
+  "relative_gate": 0.02,
+  "energy_torque_relative_gate": 0.01,
+  "automatic_acceptance": false,
+  "jobs": [],
+  "native_polish": true,
+  "native_polish_max_steps": 12,
+  "use_tangent_predictor": true,
+  "native_quadrature": {
+    "angular_rule": "cell_gauss",
+    "angular_cells": 64,
+    "angular_order": 4,
+    "radial_common_n": 48,
+    "peak_n_angle": 512
+  }
+}
