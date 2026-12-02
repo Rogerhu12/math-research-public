@@ -1,6 +1,6 @@
 # 交接：固定完整度量与真实闭合继续，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`dd27655ccd2fbfaefacb9f21a5686b395ab62223`，2026-12-02T07:30:24.223555+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`369c79148fcf89a1ce929610859e942a6e2e7acd`，2026-12-02T08:07:52.607170+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。接手原文及全部旧字段/失败在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮此前详录在[06:30前快照](notes/2026-12-02-2f975-handoff-before-offset-lemma.md)；以下列出当前工作，不重做已登记结果。
 
@@ -30,26 +30,30 @@ R434/R435完整包在 `vf-recovery/`；冷生产器已逐字重生53d/9a7f，不
 
 原982的真实点严格排10%reach（≤.095286320520）。保全部旧网并纳此点后12步真接受至 `cb3dc7ae13164b65547a0bcb4d7d18551f152503dac728e654a6e8b39dc05629`；单进程249808KiB。234000点新独网G .234988100519/K2.753691201；自身D≤3.698274472122、材料比≥.052945007308、δE≥.075975419036。同旧点主曲率≤2.667257490836，确修此点而非全管。[修复实录](notes/2026-12-02-2f975-closure-repair-curvature-contact.md)，科学已推03ca8a384a96248404559d3ad93201b249a874e4。
 
-cb3d后同层又7次真接受至 `a5b6201bbfc98688a4abe3c489b6e75fa96f4dfc6794a58d06164885a5b38c19`；三网G .230734925497/.231582393987/.231736921850，K≤2.71408842。新33/73/17独网287980点G .234357588882/K2.73901708，新增热点进入后继；自己的D与曲率必要条件另付，不借c9a旧diam-probe。分叶圆心/弯曲纤维在末相−.37仍有负支撑，不算管，也不排几何可能。[七步及叶检验](notes/2026-12-02-2f975-closure-a5b6-three-grid-steps.md)。
+cb3d后同层7步到a5b6201b，[七步实录](notes/2026-12-02-2f975-closure-a5b6-three-grid-steps.md)。再真实角8→10、时间4→5，7905→11718未知，五网五步到 `fde44f54eb0d365923e48ec8222f146d347b1caf6f51f2a5c0363f71b4adbff4`；新35/79/19独网365864点G .232750462002/K2.735148837。自己D≤3.698336888081、材料比≥.052944113768、δE比≥.019867091831。
+
+**a5b6、fde各自严格排10%reach。** 图5 v=221/256、u=835·2π/1024、t=(1−cos(11π/16))/2、方向(32,6)，各自初弦及该点Kn给inf_t reach/D≤.099528597066/.099814639695。[五步与同身份有向排除](notes/2026-12-02-2f975-closure-bulk-and-offphase-contact.md)。真实后继须修这个时空点/邻域并保全部旧债；停止给已失败场算整管。原分叶中心/竖剪切负支撑只排相应投影证。
 
 [R466](results/R466-separate-parallel-embeddings-give-a-normal-tube.md)已证通用整管引理：各实数偏移叶分别嵌入且无焦点，则正法速使有界域严格套叠，整个法管单射。各叶可用各自投影中心，仍须连续s/时间全覆盖。下一在实际候选上做分叶圆心/可逆竖剪切方向图，再回到完整固定g下降；目前尚无新场的完整10%管。
 
-## 3. 结构线转真实自由初面
+## 3. 自由初面与结构结果
 
-[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)给修改后R435的三同型标记共形等面积族：reach/D>.100267、材料比>.053108、δE>0。但三个非Lipschitz内禀高斯曲率点在Möbius+谐坐标平移中移标，准确等距须连续固定有限集，故非零平移不可能全时Λ=1。此排除无1ppm定量底，不限制真实物理纠正。停止仅调该轨道；707d/step-6.npz的真实位置发现保原四静止标记及全材料/时间，径均值g在发现期自由。两接受场bd8dccb8→`0da45f4ce527883339e4bcb57f9bd6b478a88446667662a510204786e9034a90`，第三网自身均值误差69.02577→41.03932→34.73376ppm，自己的采样K2.699462、材料>.1959653644；相对旧53d反为.448916，故不计固定g收敛。[两步实录](notes/2026-12-02-2f975-structure-707d-two-free-angular-steps.md)。原标记r≤1.013，活动支撑r≥1.02，无标记跨项。后继加全角向、独网与实际K条件；合适后仅冻结一次。旧scalar-shoot无接受。R467已推ca1ca5544b8ae1ec663ff7e652e116be622bf50d。R520仅供原定性精确环带/闭球面存在，不能供本题指定R435接缝、5%材料或10%管的修正；其适用边界已补原稿。
+[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)的三标记共形族自己几何/材料过门，但内禀曲率奇点排除纯Möbius平移全时精确等距；停止只调该轨道。R520只供定性精确闭族，不供本题指定接缝、5%材料或10%管修正。
 
-[R468](results/R468-periodic-profile-obstruction-for-T-deformations.md)排标准T形变的正则周期剖面：非零参数无C¹闭高度，任意周期高度修补对初g的完整Gram至少min(1,|t|/C²)。只是该分离输入的明确筛选，不限制当前XYZ。
+707d的真实位置发现保原四静止标记及全材料/时间，径均值g在发现期自由。两步bd8dccb8→0da45f4c，自身均值独网69.02577→34.73376ppm，采样K2.699462、材料>.1959653644；相对旧53d误差.448916，绝不计固定g收敛。[两步实录](notes/2026-12-02-2f975-structure-707d-two-free-angular-steps.md)。标记r≤1.013、活动r≥1.02，有正领间距；后继真实多模/曲率约束继续，选好输入后才冻结一次。
+
+[R468](results/R468-periodic-profile-obstruction-for-T-deformations.md)只排标准T形变的正则周期剖面：非零参数无C¹闭高度，任意周期高度修补对初g的完整Gram至少min(1,|t|/C²)；不限制当前XYZ。
 
 ## 4. 其它继承前沿
 
 c493自由线aeb五网过，afe第五203.006ppm失败，cc15虽周期近零但923ppm失败；原五网/2373射线不删。固定23408的536256未知01ac第五115.4958ppm，798720两试步拒绝，全域U不曾严降。short的R453–R460及9b4b已有几何/误差与曲率排除按旧H，不重复；9b4b只有节点0整U.0229，余节点/全时仍欠。R464只是准确有边域，完整闭补仍必做。
 
-## 5. 同步、规则、资源和路径
+## 5. 同步、恢复、规则
 
-根/题README完整初读 `cc4668df00bee3a0d875c4898d0f56d31ccb477f`，后真pull5a304f1e10ce6bef2efdd0add9af083eef5de6a5无变；600bf6d88aac9c911821fdc6d40bdb4ba521e120已核。历次实际pull及完整提交号在[本轮逐条规则记录](notes/2026-12-02-2f975-actual-rule-pulls.md)，各次当时已写H并保留git历史；最新提交在页首RULE_READ行。R466已正常推b3d7cf474e6e95a7cc3caf362b1a5c9139f9a660；固定53d八步已推3be704cbe5ad8ec60c89f1f54d0f44ea0294fb5c；R520适用边界已推654e3cfbc6755534b8565edd8e4b0cd82d7f6c31。
+根/题README完整初读cc4668df00bee3a0d875c4898d0f56d31ccb477f。历次真pull/核差异的完整SHA在[逐条规则记录](notes/2026-12-02-2f975-actual-rule-pulls.md)，最新读点在页首；全部已查差异空。挂载恢复新clone实际pull到a6bd3a21656bcc9377da616dccbd5a6546b65811，07:44:23 UTC核根/题blob分别7995ed48/0fcd0958，与原实读逐字相同。
 
-最新私库 **07:24:58 UTC实际pull `46be3854bb4f39e32a97fd7149bbb2f269b7a9c0`**；根README与此前已读文本完全相同，QUEUE正确。QUEUE写入0bfa51cb352da467cce1e8f9faa0fefc7d40d755登记本会话。此前06:46:58真pull91d7f33a、90fc/dac3/e3d各次详情见快照，不把API写当pull。继续至少每小时真实双pull，逐次读规则差异并记录HEAD。
+私库新挂载已真pull，最新07:50:37 UTC到 `aef6f4b93b7b54e5284d2b1019a0504a6308a0fe`，根README blob仍ed9da425。QUEUE在 `05eb1b3a7d167c863246aa8f59c4dd6135562708` 登记本会话并保留新并行会话Astra-visible-flex-fdae9923-20261202的记录。早前46be3854/91d7等记录见[挂载前快照](notes/2026-12-02-2f975-handoff-before-mount-recovery.md)。API读写不算pull。继续至少每小时真实双pull，每次核规则差异，非FF立即rebase再推。
 
-工作根 `/workspace/scratch/2f97531a329c/`。公开检出 `visible-flex-public`；当前私库持久小检出 `vf-private-current-persistent`，`visible-flex-private-small`指向它。旧/tmp检出因宿主重置消失，QUEUE和科学成果均已远端保存。07:20普通pull临时119MB包写满，进程终止后仅删除自有临时包；深度1切断旧fork-point读取，改先fetch深度32再实际pull深度32已成功。此前完整资源/路径史见[07:18快照](notes/2026-12-02-2f975-handoff-through-first-enrichment.md)。不删他人文件。
+07:42前主卷写满，随后执行后端改挂载，旧`/workspace/scratch/2f97531a329c`及旧/tmp整体不在新盘；不是仍运行的旧session。根在同一路径重建partial/sparse公开clone，私库 `vf-private-current-persistent`（`visible-flex-private-small`为链接）。科学原稿到cd33b761已远端保存，bulk/offphase两未推源码按原SHA从上下文恢复；已亲读旧标量与cold重生区分。R434/R435两个完整zip已重取到vf-recovery；固定生产链已cold逐SHA重生707d、03cc、e743，当前实档回到vf-work-fixed。结构free15/free24已重生；闭合线逐层重生中。旧0B flat-sign不是证，root联合峰旧启动失败后才在新卷真实运行。
 
-工作断点 `vf-work-fixed` / `vf-work-closure` / `vf-work-structure`，只提交代码、参数、小标量与hash，不提交可重算数组/整证/网格到Git、Release或Actions缓存。题<200MB、每md<100KB、H<10KB。根统一维护H/open/log/results与git；子代理均gpt-6.2-astra/ultra，独占fixed/closure/structure前缀；一次只跑一项重计算，断点原子保存。
+工作目录vf-work-fixed/vf-work-closure/vf-work-structure/vf-work-root。只推代码、参数、小标量与hash，不推可重算数组/整证/网格到Git、Release、Actions artifacts/cache。题<200MB、单md<100KB、H<10KB；保用户指定render目录。子代理均gpt-6.2-astra/ultra，独占fixed/closure/structure前缀；根独占共享H/open/log/results与git。低内存、单BLAS线程，原子保存断点。
