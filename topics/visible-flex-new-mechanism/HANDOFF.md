@@ -4,7 +4,7 @@
 
 ## 规矩、真实同步与保存
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-02 21:59:12 UTC / 3bd6050b63ae574e70aca0bb178df9a018c3383a**。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-02 21:59:21 UTC / e59b7c60eae7a9d6e71a5361358cb92918569140**。
 私库最近实际终端 pull 为 **2026-12-02 21:59:11 UTC / 86c465a451de40690ef03edf45f72bc9fcc0757d**；QUEUE本会话2026-12-02进行中。
 native46950413777/job143709721771：20:40:31公pull，NFF立即20:40:33重pull/check，20:40:35真push6cae2c8a6e189ffd0da31e1ec0d89900c8234f04。21:40 UTC小时期限因原native和替代ARM均queued再度延迟，继续重试，不冒写新pull。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull含NFF立查，变只读diff立即从新规。
 
