@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9010：真实C3双极化场与四整圈定号](results/R9010-cyclic-field-without-meridian-mirror.md)（有限场几何已证明）：aa0a及真512径37角46c各自全时闭C²嵌入、5%材料、δE>0；全角相位不变量排指定经向镜像，每条原肩纬非平面。五真细化步十一网1355.62ppm仍数值，自己的管和独立时间收敛另付。
+
 - [R9009：双内圆弧标记的完整厚有限族](results/R9009-marked-inner-windows-with-complete-thick-geometry.md)（已证明）：新C3内腰真圆弧、四缝C²及自己的重算法管；全时reach>.1264、D<1.26201、材料比>.05475，两不同指数标记的弦长严格变化给全E(3) δE>0。完整固定g等距及真实收敛仍欠。
 
 - [R9008：有限三/六阶闭环面自己的10%完整法管](results/R9008-finite-resonant-torus-own-normal-tube.md)（已证明）：实际bf907、q=9/20000全有向两端叶/外向及度数证明reach≥.1265、D<1.262、材料比>.05475；无祖管借用。其未标记δE=0，整Gram仍远高1ppm。
