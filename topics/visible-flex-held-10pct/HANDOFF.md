@@ -4,11 +4,11 @@
 
 ## 规则、授权和已读提交
 
-公开读头 **52393dc0543d31f2c9ac7b9bee66035d037f4b56**（16:22 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。16:20续pull公开成功；私库传输超时正退避重试。下一双pull目标不晚 **2026-12-02 17:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
+公开读头 **a3d5e5b63379c0e5d05bcdec4b4534cff58bcb26**（16:22 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。16:20续pull公开成功；私库传输超时正退避重试。下一双pull目标不晚 **2026-12-02 17:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
 
 根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/d950e95fb5eb8740cf868c2e5f8063121776cc69/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
 
-本次续接重推规则读头（双README空差）：2ccfc1065172477b4ac9ebe9ff8c0c070480aff5、77e2e7b8de3fae208f31f69b50cdc7c8dd13d2be、97ec15695fdf954f1ebbe9d4b458e20e437312ca、11a1f9ef76e48ee8c6fab1809c1d14389686716e、52393dc0543d31f2c9ac7b9bee66035d037f4b56。
+本次续接重推规则读头（双README空差）：2ccfc1065172477b4ac9ebe9ff8c0c070480aff5、77e2e7b8de3fae208f31f69b50cdc7c8dd13d2be、97ec15695fdf954f1ebbe9d4b458e20e437312ca、11a1f9ef76e48ee8c6fab1809c1d14389686716e、52393dc0543d31f2c9ac7b9bee66035d037f4b56、a3d5e5b63379c0e5d05bcdec4b4534cff58bcb26。
 
 ## 1. 原固定g径向精化
 
@@ -26,7 +26,7 @@
 
 两L1自己的新1152原native/quad/物理/全环重装46917810107都success：M40 physical15627267114/FJ15625657259，M48 physical15628616012/FJ15626439616；geometry全ZIP及原源已核。实际p缝约3.927e−15、全环原残差不变、rt/r<3.853e−15，原深行约2.0894e−10。M48同H真肩46917810110/art15626850497，543节点，外坡/二阶/混合缝.000760019/.001308598/.001253412，仍未闭合。M40在任何肩求解前因强制CPU而SIGILL，仅恢复该40的入口已随d950e95f推，保原数值门。
 
-geometry从严格正的L1真根重入9012正域分支；τ=1且全原行/准确S/D过才记成功。radial_positive_lift/branch及positive-radial-reentry YAML已冻结待审，未借坏L2。同时从真M48环/深/肩中心准备自己的全48H方向与全部49坡/G守卫，不借旧切图。
+[新正分支续接](notes/2026-12-02-980f70e5-positive-radial-reentry.md)已根审并推两独立M40/M48入口；保各自L1全部旧节点/速度，内部实测载荷续至τ=1，原行与准确S/D最终重验。所有真实态可恢复；未借坏L2，也未冒全角收敛。同时从真M48环/深/肩中心准备自己的全48H方向与全部49坡/G守卫，不借旧切图。
 
 ## 3. R202自己的新45与两轴后继
 
