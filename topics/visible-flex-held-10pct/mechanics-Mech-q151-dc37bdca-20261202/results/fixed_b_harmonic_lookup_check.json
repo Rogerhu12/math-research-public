@@ -1,0 +1,52 @@
+{
+  "context": "Local postprocessing of the archived fixed-patch natural-B equilibrium coefficients. No new equilibrium was computed.",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "reference": "scipy.special.sph_harm_y(n,m,polar,0.,diff_n=2) on arrays of degree/order requests; the scalar production Basis uses the same call for each degree/order.",
+  "batch": "scipy.special.sph_harm_y_all(120,16,polar,0.,diff_n=2); lookup table[n,m] for each nonnegative order.",
+  "K": 104,
+  "M": 16,
+  "rings": 64,
+  "polarGrid": {
+    "startRad": 0.9,
+    "endRad": 1.3,
+    "spacing": "inclusive linspace"
+  },
+  "orders": "integer m=0,...,16 and degree n=m+j for j=0,...,103",
+  "maxAbsoluteDifference": {
+    "values": 0,
+    "firstDerivatives": 0,
+    "secondDerivatives": 0
+  },
+  "measuredWallSeconds": {
+    "perRequestedDegreeOrderBroadcast": 37.49127648800004,
+    "allDegreeOrderTable": 2.7305320269997537
+  },
+  "timingScope": "One measured block on this shared host while six direct postprocessors were active; these are not timings of the equilibrium solver or a full G4 run.",
+  "productionBasisCheck": {
+    "K": 104,
+    "M": 16,
+    "polarRad": [
+      0.73,
+      1.1,
+      1.5,
+      1.7,
+      2
+    ],
+    "azimuthalPoints": 128,
+    "azimuthalRule": "2*pi*j/128",
+    "maskValueSlopeSecond": [
+      1,
+      0,
+      0
+    ],
+    "dPolarDq": 1,
+    "d2PolarDq2": 0,
+    "allThreeRadialMatricesMaxAbs": [
+      0,
+      0,
+      0
+    ]
+  },
+  "reproduce": "notes/FIXED_B_FACE_READBACK.md"
+}
