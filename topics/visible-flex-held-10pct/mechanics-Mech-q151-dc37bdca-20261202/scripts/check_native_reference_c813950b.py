@@ -56,8 +56,11 @@ def audit():
                               native_fixed_reference=metric.receipt),
               fold_final_readback=dict(native_quadrature_identity=identity))
     coarse=event([24,32,4,4,1,24]);fine=event([48,64,4,16,1,24]);cfg={"stationarity_tolerance":2e-6}
+    assert not comparable_native_events(coarse,fine,cfg)[0]
+    # Isolate metric/schema checks from the independent physical space comparison.
+    fine=event([24,32,4,16,1,24])
     assert comparable_native_events(coarse,fine,cfg)[0]
-    failures=0
+    failures=1
     for mutation in ("state","residual","tangent","nested","quadrature"):
         a=copy.deepcopy(fine)
         if mutation=="state":
