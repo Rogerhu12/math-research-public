@@ -1,6 +1,6 @@
 # 交接：固定完整度量与真实闭合继续，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`c2c9ffec2e1dfc55f8daf9a70c8712189cfc29aa`，2026-12-02T08:41:53.262592+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`98a2e4e1b0fe6be7abfc6f869339e545e2b78da9`，2026-12-02T08:44:49.607642+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。接手原文及全部旧字段/失败在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮此前详录在[06:30前快照](notes/2026-12-02-2f975-handoff-before-offset-lemma.md)；以下列出当前工作，不重做已登记结果。
 
@@ -36,7 +36,7 @@ cb3d后同层7步到a5b6201b，[七步实录](notes/2026-12-02-2f975-closure-a5b
 
 [R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)的三标记共形族自己几何/材料过门，但内禀曲率奇点排除纯Möbius平移全时精确等距；停止只调该轨道。R520只供定性精确闭族，不供本题指定接缝、5%材料或10%管修正。
 
-707d的真实位置发现保原四静止标记及全材料/时间，径均值g在发现期自由。两步bd8dccb8→0da45f4c，自身均值独网69.02577→34.73376ppm，采样K2.699462、材料>.1959653644；相对旧53d误差.448916，绝不计固定g收敛。[两步实录](notes/2026-12-02-2f975-structure-707d-two-free-angular-steps.md)。标记r≤1.013、活动r≥1.02，有正领间距。后续24模6168真变量四步至d4e5d718，原三网全留并加第四，峰20.570683/23.627091/23.691528/23.616262ppm；K采样2.6991368、材料>.1959454751，见[四步曲率接触](notes/2026-12-02-2f975-structure-four-curvature-contact-steps.md)。再增44/68通道，6+4真实接受至ebf3d860、四网最高15.47068ppm；[十步](notes/2026-12-02-2f975-structure-ten-further-free-angular-steps.md)。再径256→512、角91→107，七网保留三步至b708efd7、联合峰16.363418→15.479781ppm，见[七网加密](notes/2026-12-02-2f975-structure-nested-seven-grid-steps.md)。均属自由g发现，选好输入后才冻结一次。
+707d的真实位置发现保原四静止标记及全材料/时间，径均值g在发现期自由。两步bd8dccb8→0da45f4c，自身均值独网69.02577→34.73376ppm，采样K2.699462、材料>.1959653644；相对旧53d误差.448916，绝不计固定g收敛。[两步实录](notes/2026-12-02-2f975-structure-707d-two-free-angular-steps.md)。标记r≤1.013、活动r≥1.02，有正领间距。后续24模6168真变量四步至d4e5d718，原三网全留并加第四，峰20.570683/23.627091/23.691528/23.616262ppm；K采样2.6991368、材料>.1959454751，见[四步曲率接触](notes/2026-12-02-2f975-structure-four-curvature-contact-steps.md)。再增44/68通道，6+4真实接受至ebf3d860、四网最高15.47068ppm；[十步](notes/2026-12-02-2f975-structure-ten-further-free-angular-steps.md)。再径256→512、角91→107，七网保留三步至b708efd7、联合峰16.363418→15.479781ppm，见[七网加密](notes/2026-12-02-2f975-structure-nested-seven-grid-steps.md)。b708自己[完整初D≤3.689847121](notes/2026-12-02-2f975-structure-b708-whole-diameter.md)、材料比>.05310已付，法管未付。均属自由g发现，选好输入后才冻结一次。
 
 赤道原Gauss兼容与角均值g仍有差别；[真实二阶jet恢复](notes/2026-12-02-2f975-structure-gauss-and-physical-equator-repair.md)把b045赤道独网不合降至3.25831e−7，但整面第4网升至1017.018ppm，明确不是Gram改善。 [精确整圈修正](notes/2026-12-02-2f975-structure-exact-equator-gauss-compatibility.md)用实际非退化切向二阶jet，使该整赤道Kphys等于自身角均g的Kg；位置/一阶jet及材料界不动，仅一个完整圈条件。
 
