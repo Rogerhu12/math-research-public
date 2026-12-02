@@ -113,11 +113,13 @@ class Galerkin:
         b=self.back(v,self.H)/self.c[...,None]
         return self.basis.trans(f,(a-self.b[...,None]*b)/self.a[...,None],b)
 
-    def read(self,c):
+    def read(self,c,state_out=None):
         d,parts=self.field(c)
         solution=np.eye(2)+d
         lam=np.linalg.eigvalsh(solution)
         er=parts+self.g0
+        if state_out is not None:
+            state_out.update(inverse_metric=solution,metricity_derivative=er[:2],algebraic_metric_residual=er[2])
         energy=np.sum((er*self.w)**2,axis=(1,2,3,4))
         anti=(self.P-adj(self.P))/2
         l=np.linalg.eigvalsh((self.P+adj(self.P))/2)
@@ -134,7 +136,7 @@ class Galerkin:
                     infinitesimal_metric_G_has_no_time_parameter=True)
 
 
-def solve_common_elliptic(ref,Gamma,P,opt):
+def solve_common_elliptic(ref,Gamma,P,opt,on_level=None):
     levels=[]
     coefficients=[]
     n=len(ref.x)
@@ -155,8 +157,11 @@ def solve_common_elliptic(ref,Gamma,P,opt):
         sol=lsmr(L,-sys.r0,atol=1.e-8,btol=1.e-8,maxiter=int(opt.get("elliptic_lsmr",100)))
         partial=sys.read(sol[0])
         full=Galerkin(ref,Gamma,P,np.arange(n),int(J))
+        state={} if on_level is not None else None
         levels.append(dict(degree=int(J),unknowns=sys.basis.size,training_latitudes=len(idx),adjoint_pair=[f1,f2],
                            adjoint_relative=test,lsmr_stop=int(sol[1]),iterations=int(sol[2]),condition_estimate=float(sol[6]),
-                           training=partial,all_archived_material_nodes=full.read(sol[0])))
+                           training=partial,all_archived_material_nodes=full.read(sol[0],state)))
         coefficients.append(sol[0])
+        if on_level is not None:
+            on_level(levels[-1],sol[0],state)
     return levels,coefficients
