@@ -1,0 +1,242 @@
+{
+  "control_A90_scope": "Separate pre-C1 global-K checks and local E checks at fixed K96. No coupled K/E convergence rate or continuum error bound.",
+  "scope": "0.6 mm physical shell. A: fixed end patches, phase and full lobe amplitude prescribed. B: fixed patches with lobe amplitude free.",
+  "relative_difference": "abs(fine-coarse)/abs(fine), dimensionless. U and both components use the same physical original-span G4.",
+  "rows": [
+    {
+      "case": "H150_A90",
+      "status": "accepted",
+      "level": "K96/E96",
+      "U_J": 0.15709063714673444,
+      "Um_J": 0.005161325837782106,
+      "Ub_J": 0.15192931130895232,
+      "residual": 2.5316628261184222e-09,
+      "residual_kind": "projected",
+      "G4": "results/runs/46755455380/held-trace/C1-E96-peak.json",
+      "adjacent": {
+        "global_pair": "K80 -> K96 before C1 edge enrichment",
+        "global_U": 0.0017197525803487482,
+        "pre_C1_K80_K96_faces": {
+          "differences": {
+            "global/exterior/maxAbsStrain": 0.011268008115241653,
+            "global/exterior/VM": 0.007881145779466919,
+            "collar/exterior/maxAbsStrain": 0.001471442800366904,
+            "collar/exterior/VM": 0.0034375119180586134,
+            "global/interior/maxAbsStrain": 0.01181945700044376,
+            "global/interior/VM": 0.009484409868388846,
+            "collar/interior/maxAbsStrain": 0.0775726235360736,
+            "collar/interior/VM": 0.0768901860141708
+          },
+          "within_two_percent": {
+            "global": true,
+            "collar": false
+          }
+        },
+        "global_signed_envelope_VM_max": 0.01181945700044376,
+        "radial_pair": "K96/E48 -> K96/E96",
+        "radial_U": 7.38359858889337e-05,
+        "radial_per_face_abs_VM_max": 0.01781350197682926,
+        "radial_per_face_signed_VM_max": 0.018343043081792815,
+        "radial_per_face_nonzero_trace_max": 0.018343034006416143
+      },
+      "evidence": [
+        "results/held_stationarity_crosscheck.json",
+        "results/runs/46755455380/held-trace/C1-controlled-comparison.json",
+        "results/controlled_h150_e96_faces.json",
+        "results/controlled_physical_face_trace_audit.json",
+        "results/runs/46743470285/held-polish-K80/held_K80_G4.json",
+        "results/runs/46743470285/held-polish-K96/held_K96_G4.json"
+      ],
+      "exterior_abs_strain_pct": 1.012199946239941,
+      "exterior_VM_MPa": 18.42589208431892,
+      "interior_abs_strain_pct": 1.0363030198815484,
+      "interior_VM_MPa": 16.211373336289263,
+      "run": 46755455380,
+      "source_commit": "d7335e2d2ed0ed74104caf63e550994734321553",
+      "run_receipt": "results/runs/46755455380/held-trace/run.json",
+      "G4_sha256": "7070be66116f2c9b9ac105203d296db0161e5993e1f08b6f8c4a1dcb4d8a7162"
+    },
+    {
+      "case": "D150_A90",
+      "status": "accepted",
+      "level": "K96/E192",
+      "U_J": 0.1550738696978607,
+      "Um_J": 0.005370935967653913,
+      "Ub_J": 0.14970293373020677,
+      "residual": 6.743143141708168e-09,
+      "residual_kind": "projected",
+      "G4": "results/runs/46838663806/held-trace-E192/C1-E192-peak.json",
+      "adjacent": {
+        "global_pair": "K80 -> K96 before C1 edge enrichment",
+        "global_U": 0.0014486984368280499,
+        "pre_C1_K80_K96_faces": {
+          "differences": {
+            "global/exterior/maxAbsStrain": 0.011054926417095554,
+            "global/exterior/VM": 0.00782031690830263,
+            "collar/exterior/maxAbsStrain": 0.019025443934856036,
+            "collar/exterior/VM": 0.02132058543120087,
+            "global/interior/maxAbsStrain": 0.011500594519145955,
+            "global/interior/VM": 0.009288006336529462,
+            "collar/interior/maxAbsStrain": 0.10131208642398518,
+            "collar/interior/VM": 0.10059265843219295
+          },
+          "within_two_percent": {
+            "global": true,
+            "collar": false
+          }
+        },
+        "global_signed_envelope_VM_max": 0.011500594519145955,
+        "radial_pair": "K96/E96 -> K96/E192",
+        "radial_U": 9.301125998413977e-05,
+        "radial_per_face_abs_VM_max": 0.011161440871391355,
+        "radial_per_face_signed_VM_max": 0.015698161760829072,
+        "radial_per_face_nonzero_trace_max": 0.015698161602606297
+      },
+      "evidence": [
+        "results/held_stationarity_crosscheck.json",
+        "results/runs/46838663806/held-trace-E192/C1-controlled-comparison.json",
+        "results/controlled_d150_e192_faces.json",
+        "results/D150_E192_physical_face_trace_audit.json",
+        "results/runs/46743470377/held-d150/D150-K80-G4.json",
+        "results/runs/46743470377/held-d150/D150-K96-G4.json"
+      ],
+      "exterior_abs_strain_pct": 1.2521713834709747,
+      "exterior_VM_MPa": 22.50628244160967,
+      "interior_abs_strain_pct": 1.271789754824843,
+      "interior_VM_MPa": 19.90627061885694,
+      "run": 46838663806,
+      "source_commit": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
+      "run_receipt": "results/runs/46838663806/held-trace-E192/run.json",
+      "G4_sha256": "acc8d0baaff0570be27df4dabec5e98c05decbee743cbffa8e4230a9fb9d304d"
+    },
+    {
+      "case": "H150_B_fixed",
+      "status": "accepted",
+      "level": "K104/E96",
+      "U_J": 0.0032724184034959433,
+      "Um_J": 0.001615912752363393,
+      "Ub_J": 0.00165650565113255,
+      "residual": 1.3805793579548782e-06,
+      "residual_kind": "whitened",
+      "G4": "results/runs/46761461471/reference-held-radial/E96/fixed-local-global104-G4.json",
+      "adjacent": {
+        "global_pair": "K72/E48 -> K104/E48",
+        "global_U": 0.0001989921196938787,
+        "global_signed_envelope_VM_max": 0.01782228095460474,
+        "global_trace_max": 0.004133361653001792,
+        "global_per_face_abs_VM_max": 0.01782228095457948,
+        "global_per_face_signed_VM_max": 0.01782228095457948,
+        "radial_pair": "K104/E48 -> K104/E96",
+        "radial_U": 3.883885801139668e-05,
+        "radial_original_all_max": 0.00039659106714341,
+        "radial_per_face_abs_VM_max": 0.000396591067167058,
+        "radial_per_face_signed_VM_max": 0.0022270599202604746
+      },
+      "evidence": [
+        "results/runs/46749608839/reference-held-edge-check/fixed-local-global-crosscheck.json",
+        "results/runs/46761461471/reference-held-radial/E96/radial-convergence.json",
+        "results/fixed_b_faces/comparison.json",
+        "results/fixed_b_faces/H104E96.json"
+      ],
+      "exterior_abs_strain_pct": 0.3536823611901606,
+      "exterior_VM_MPa": 4.846929782412859,
+      "interior_abs_strain_pct": 0.3056449542094518,
+      "interior_VM_MPa": 4.196831042454556,
+      "run": 46761461471,
+      "source_commit": "1b2a1c26c298a7ad840a24aba3f58d55197b139b",
+      "run_receipt": "results/runs/46761461471/reference-held-radial/run.json",
+      "G4_sha256": "05472fc104215d96a6f08b6d642f1ed542dcd86689c085fdbe536e50fbea47b1"
+    },
+    {
+      "case": "D150_B_fixed",
+      "status": "accepted",
+      "level": "K104/E96",
+      "U_J": 0.002736605521574515,
+      "Um_J": 0.0012233194763867207,
+      "Ub_J": 0.0015132860451877944,
+      "residual": 9.550038123779466e-07,
+      "residual_kind": "whitened",
+      "G4": "results/runs/46840612420/reference-held-d150/E96/physical-G4.json",
+      "adjacent": {
+        "global_pair": "K72/E48 -> K104/E48",
+        "global_U": 0.00017751184507184246,
+        "global_signed_envelope_VM_max": 0.018291667479404555,
+        "global_trace_max": 0.003550928248797755,
+        "global_per_face_abs_VM_max": 0.018291667479375363,
+        "global_per_face_signed_VM_max": 0.018291667479375363,
+        "radial_pair": "K104/E48 -> K104/E96",
+        "radial_U": 3.515053901848812e-05,
+        "radial_original_all_max": 0.0004199336147688869,
+        "radial_per_face_abs_VM_max": 0.0004199336147688869,
+        "radial_per_face_signed_VM_max": 0.0008941370144828465
+      },
+      "evidence": [
+        "results/runs/46840612420/reference-held-d150/K104/stage.json",
+        "results/runs/46840612420/reference-held-d150/E96/stage.json",
+        "results/fixed_b_faces/comparison.json",
+        "results/fixed_b_faces/DE96.json"
+      ],
+      "exterior_abs_strain_pct": 0.42213509513655084,
+      "exterior_VM_MPa": 5.786852960644177,
+      "interior_abs_strain_pct": 0.37191109825629626,
+      "interior_VM_MPa": 5.105568108851845,
+      "run": 46840612420,
+      "source_commit": "d29c4138b627dcdf7db86bee272453c529511d94",
+      "run_receipt": "results/runs/46840612420/reference-held-d150/run.json",
+      "G4_sha256": "31b25b3ef8667f34b4a10678071369c550922f9727adc249b20e589bb1a9b0cc"
+    },
+    {
+      "case": "H150_A45",
+      "status": "pending",
+      "reason": "No accepted adjacent physical-face and residual receipts selected."
+    },
+    {
+      "case": "D150_A45",
+      "status": "pending",
+      "reason": "No accepted adjacent physical-face and residual receipts selected."
+    }
+  ],
+  "input_file_sha256": {
+    "results/runs/46755455380/held-trace/run.json": "2cc8a335641a60302f1d84b550812f3bb7f621aa4c9e36696c51c15e6b5467b2",
+    "results/runs/46755455380/held-trace/C1-E96-peak.json": "7070be66116f2c9b9ac105203d296db0161e5993e1f08b6f8c4a1dcb4d8a7162",
+    "results/runs/46755455380/held-trace/solve-C1-E96.json": "75bfeb6d3f42ec56b5ff738f99c784bdfa25ee7a1526e42c67dd62be41bc36a1",
+    "results/runs/46755455380/held-trace/C1-controlled-comparison.json": "af43228362d47fff76cb9f906161645f6ba6dbb38821b577919f3e535a8e11a1",
+    "results/controlled_h150_e96_faces.json": "67a905943bd561205bf0d0ccbb9a0b0d59925ffa014c207e3a762df61d863831",
+    "results/runs/46755455380/held-trace/C1-E48-peak.json": "235351e46242f755a4ec4775e4b61c14b4ab71aa256e5a0110c6ee2f7129a708",
+    "results/controlled_physical_face_trace_audit.json": "637a20e766ff5c4428f22809e2c74776e91a12365d62250a4ba857370cb9b759",
+    "results/held_stationarity_crosscheck.json": "758345c42599e341ddb1d1c07ddc3b35d1283ea34c498f2109658a8b7727c0c8",
+    "results/runs/46743470285/held-polish-K80/run.json": "aa960d58511aa1dd9684e0f35db64cce347f4f8101d0723abedcc4d01f98643b",
+    "results/runs/46743470285/held-polish-K80/held_K80_G4.json": "ceacd117305060c083cb78922081bf8b58fd2b8de49be195d27a8b2be72eae9d",
+    "results/runs/46743470285/held-polish-K96/run.json": "e8aef323f17a0f32d253bde0c92174fd0b074899ec4e63fccd170007a65d8210",
+    "results/runs/46743470285/held-polish-K96/held_K96_G4.json": "4a564e294a8d151c5bc89066dc7a0075aa5b0f2df6eb3a92719dbc3158637c56",
+    "results/runs/46838663806/held-trace-E192/run.json": "5c1397a39f5b3c884ed923303ebae8c0b19783b09d7954f60f7aa0e17c202532",
+    "results/runs/46838663806/held-trace-E192/C1-E192-peak.json": "acc8d0baaff0570be27df4dabec5e98c05decbee743cbffa8e4230a9fb9d304d",
+    "results/runs/46838663806/held-trace-E192/solve-C1-E192.json": "e0704c7d7e73b8253f73246e65e6e2fe1dd886fcc82b86f78af1c695fdeef619",
+    "results/runs/46838663806/held-trace-E192/C1-controlled-comparison.json": "56cc97ad1e40e88be505eef9647dd5e866fdd73cf492b18c5004478ab7fdc4e3",
+    "results/controlled_d150_e192_faces.json": "93d94158f6d49810c82af04eacd7a27463712556843fcef1e39fd42042aedb29",
+    "results/runs/46760602972/held-trace/C1-E96-peak.json": "565221253b5336bad349c6b0060da54c25de36aa095a6f6082ca82e8a634ecf1",
+    "results/D150_E192_physical_face_trace_audit.json": "c7b8c423d958140d370cbe1166d492eda5cc0e34a92a8ae086b51ac67197c12d",
+    "results/runs/46743470377/held-d150/run.json": "b8b1b786ddae3a5ca6cdc7be87e0c11aec793ecfcc5cd16cfdee7127e37a4fb5",
+    "results/runs/46743470377/held-d150/D150-K80-G4.json": "13217ec80046f35d94c2e8a4d43e1c1bf8b3598751c2b1ce5dc7677d85454b31",
+    "results/runs/46743470377/held-d150/D150-K96-G4.json": "3a8c1f879ab152508c41e9d2cbccfd37fef33a1073113b118fa153adcb215bcc",
+    "results/runs/46761461471/reference-held-radial/run.json": "234435719745e9dc46d279a4e05b5d192a781ff7c2b0ca388ad17ed6049a25ea",
+    "results/runs/46761461471/reference-held-radial/E96/fixed-local-global104-G4.json": "05472fc104215d96a6f08b6d642f1ed542dcd86689c085fdbe536e50fbea47b1",
+    "results/runs/46761461471/reference-held-radial/E96/solve-C1-K104.json": "c1d59d9bc28621902524093d2504c09d804a704ee1c81ea8399bf650e891d66c",
+    "results/runs/46749608839/reference-held-edge-check/run.json": "28ec532df9d7a5f674f2b67efa3e0e23e59d6de7394f705112d58390d75ec254",
+    "results/runs/46749608839/reference-held-edge-check/fixed-local-global-crosscheck.json": "afac530cb51fe652c3c8fb537d1f26182a8d89e8d79be1929d936a4ef1f5a1f2",
+    "results/runs/46761461471/reference-held-radial/E96/radial-convergence.json": "325bdd34e6bcfd8d4e19d8d3d171640984e7caa608dccce6c55d2ccb1d5cce86",
+    "results/fixed_b_faces/comparison.json": "802413089eb61944630899f9081ad0f6956ec5fce79ffba1945b4734392c0534",
+    "results/fixed_b_faces/H72E48.json": "b9cf045f1c72af9183fd9ca4dd4962114f88e52c7626bb01a61cb00e59f6723c",
+    "results/fixed_b_faces/H104E48.json": "3f5e89ba2ac98156eb85fb2cf149ce42968e43e0bc1d5401a7643a9dfe204ca9",
+    "results/fixed_b_faces/H104E96.json": "c878b36aac5ce6d137b09c80db2531c893d5b7c9ae46b85e054fff73985082f7",
+    "results/runs/46840612420/reference-held-d150/run-E96.json": "447258bf40590f9b2560f3ce8826cb445ac06218fd8981f1ffa027561debde1e",
+    "results/runs/46840612420/reference-held-d150/E96/physical-G4.json": "31b25b3ef8667f34b4a10678071369c550922f9727adc249b20e589bb1a9b0cc",
+    "results/runs/46840612420/reference-held-d150/E96/solve-C1-K104.json": "98d8e9a9bf3462c9a28f64dba8af270a9a3f83d924bfdaa83df6608e64a18447",
+    "results/runs/46840612420/reference-held-d150/K104/stage.json": "a3ae0eaa4fc4a309bd08db622de335f3865830cfce9dd06e403f3402d204f724",
+    "results/runs/46840612420/reference-held-d150/E96/stage.json": "2cad2ddfece6b6b99859c93e869e008b9c56aa8042b51fce5550c196efe88344",
+    "results/fixed_b_faces/DK72.json": "78b09b50b7b3bbfa0f55b278c1e9c21b0e4710267b904929c67b0cac016bd007",
+    "results/fixed_b_faces/DK104.json": "bc9ed949421eca9cd800a0667202755a4c34a00249260f56145f82532bb94c46",
+    "results/fixed_b_faces/DE96.json": "7080dfb88bba82ee1eed56d62e88f130ca73a99c1be17c6f5ce54b5edaf63b56",
+    "results/runs/46840612420/reference-held-d150/run.json": "429473f4a4b41080022d300a4f3c596957e80d215485335541381e48611ade78"
+  }
+}

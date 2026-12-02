@@ -389,6 +389,14 @@ hotspot 默认取工程目录 results/hotspot_audit.json，可用 --hotspot 指�
 
 该入口先核run46720253136两份原回执的SHA，再按c²Um+Ub重建19个相位/三种过渡环宽的D150能量；不求解平衡，不按比例缩放膜弯混合的峰应变。结果为 [held_preload_d150_scaling.json](results/held_preload_d150_scaling.json)。
 
+最后的控制工况汇总只读取小JSON，不再求解或读取大场：
+
+    python scripts/control_cases.py --out "$Q151_OUT/control-cases"
+
+默认四个已通过的90°/固定B工况与两个明确pending槽。两条45°支路实际通过后，可分别追加 `--h45 results/runs/<run>/<accepted-H150-case>` 和 `--d45 results/runs/<run>/held-d150-45`；入口拒绝仍未过驻点或峰值门槛的目录。它分开保存原C²的K80/K96全域及历史夹圈差、固定K96的C¹局部E差，以及B两条独立加密轴，不把这些层次合并成未经计算的联合误差保证。
+
+K160→K176的实际输入另冻结于 `parameters/d45_continuations/K160_to_K176.json`，使用与K144→K160相同的单级入口；活动参数只是当前指针。该阶段保持已验证的13个差分步长及原门槛，不重算K160。
+
 ## 8. 小文件与来源检查
 
 REPORT 是工程结论；notes 保留模型细节、失败/截断路线及材料出处。results/runs/<run>/<case>/run.json 给出源码提交、参数化文件名和每项输出哈希，JSON 中的优化器余力及稳定性指标保留原始值。运行工件中的 NPZ、临时 Fourier 缓存及编译产物不进入 git。小 JSON/CSV 与 PNG 是用户要求的可审阅结果，单文件 <5 MB；超过 1 MB 的文本数据先 gzip。

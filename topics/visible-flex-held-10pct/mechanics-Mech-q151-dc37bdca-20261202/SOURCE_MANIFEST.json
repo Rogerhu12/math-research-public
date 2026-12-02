@@ -222,10 +222,13 @@
       "run": 46858032899,
       "source_commit": "e8a2b769e654c9435c3f959e85e24c57a65cb26f",
       "scope": "Single adjacent D150 45-degree K160/M28 refinement from the actual stationary K144 field of run46841947055; original and all required physical-face gates retained.",
-      "completion_and_convergence": "Observed in progress: original field recovery succeeded and the single-level numerical step started. No K160 stationarity or convergence is asserted before actual output.",
+      "completion_and_convergence": "Completed with a real stationary K160 state: projected residual3.4908556111e-6; G4 U86.6123229728Nmm and phase torque149.5603767585Nmm/rad. K144-to-K160 energy/torque pass at0.0158866%/0.00322419%; original compression2.511114% and interior collar maxabs/VM2.68044%/2.686010% fail2%, so not accepted. Source ZIP and all declared members verified; only actual K160 is used for next K176.",
       "job_id": 143379592872,
       "previous_run": 46841947055,
-      "previous_state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9"
+      "previous_state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9",
+      "artifact": 15596080977,
+      "artifactSHA256": "c6614b68cbb8ec1e850162e670ab40e6cd16a67c106e3ca0a17ec740641ca3a8",
+      "stateSHA256": "6d5680d98670d98a10c4a97faa30cfd99447a11b40147f55719c6c3bbc0c6973"
     },
     {
       "run": 46862625861,
@@ -238,7 +241,15 @@
       "run": 46863831316,
       "source_commit": "62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7",
       "scope": "Independent H15045 K112 and only necessary adjacent refinements from the actual K96 stationary field.",
-      "completion_and_convergence": "Observed in progress, starting K112. No new stationary field or accepted face convergence asserted before actual output."
+      "completion_and_convergence": "K112 and K128 stationary but their face comparisons fail2%; K128 residual1.3518154e-7 and K112-to-K128 global compression/tension/VM differences4.068747%/2.893306%/2.425706%. K144 has started conditionally from the actual K128 state. No final H15045 acceptance asserted."
+    },
+    {
+      "run": 46866644043,
+      "source_commit": "6b28046a76b71eecb113d4479576f304b67fdf18",
+      "scope": "Single adjacent D15045 K176 continuation from actual stationary K160; thirteen-step derivative check and all original/physical-face gates unchanged.",
+      "completion_and_convergence": "Observed in progress; no K176 equilibrium or convergence asserted before actual output.",
+      "previousRun": 46858032899,
+      "request": "parameters/d45_continuations/K160_to_K176.json"
     }
   ],
   "rule_reads": {
@@ -262,8 +273,8 @@
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
     "last_actual_pull_private_UTC": "2026-12-02T09:44:52.660739+00:00",
     "last_actual_pull_public_UTC": "2026-12-02T09:44:29.456637+00:00",
-    "last_public_actual_pull_UTC": "2026-12-02T10:43:27.029909Z",
-    "last_public_actual_pull_origin_head": "f61b92e8a221005c5b957805ad4d8932638e7c56",
+    "last_public_actual_pull_UTC": "2026-12-02T11:01:46.743235Z",
+    "last_public_actual_pull_origin_head": "1afb01dbdd765c81712650eacdb6da0cf934d60c",
     "last_private_actual_pull_UTC": "2026-12-02T10:41:54.627818Z",
     "last_private_actual_pull_head": "221da15645279793a19c7830085f7c340cd64650"
   },
@@ -349,24 +360,6 @@
       "results/D150_45_K128_K144_face_peaks.json": "20a337b4d6c7c86c06da4339d41aae172a984be515d480ac74bb7b4397f6a0a2"
     }
   },
-  "D150_45_next_request": {
-    "parameters": "parameters/run_request_d45_next.json",
-    "requested_from_K": 144,
-    "requested_K": 160,
-    "source_actual_state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9",
-    "scope": "A single adjacent stationary refinement from the actual K144 field, with 3 larger FD steps added and all old steps/thresholds retained. Exact official source and archived members are bound independently of the unaccepted K160 starting field.",
-    "source_and_sampling_sha256": {
-      "parameters/run_request_d45_next.json": "af3afaa04552acfc5fff6c2c0a4ba0158c76797c53011bee11b98af29837abf6",
-      "scripts/check_d45_k144_sampling.py": "3671867ee63573f426c976d75336b97a30757bd6488ab75f9e5f896e0a92669c",
-      "results/d45_k144_sampling.json": "4bdbcc70d59fb196a6c0ff359ab057850c0da88e1a546606af555f0b14959cfa",
-      "notes/d45_k144_sampling.md": "95b9672bd9ebb0eb3475aa7fd9c25ae208728f4c9b608f991717b6a7f1b5a27b",
-      "scripts/continue_d45_faces.py": "3485d5172c6639421f26ff791f57253fd8b8e691d53fb261abc3f6ed25507275"
-    },
-    "g4_readback": "Default batched harmonic lookup only in held_peak.Basis, using its original120-ring construction and12-ring application; --scalar-g4 restores the original postprocessing. Optimizer basis and material mechanics unchanged.",
-    "run": 46858032899,
-    "source_commit": "e8a2b769e654c9435c3f959e85e24c57a65cb26f",
-    "hash_scope": "source_and_sampling_sha256 describes the exact source_commit of the running official K160 job; later local-input-only revisions are listed in D150_45_local_regeneration."
-  },
   "D150_45_g4_basis_check": {
     "scope": "Read-only G4 basis construction, without changing the optimizer Basis. At K160/M28 and K192/M32 the five-ring basis matrices and original sliced-block six jets are exactly equal under the checked SciPy1.17.0 implementation. Original held_peak already constructs at most120 radial rings per block.",
     "filesSHA256": {
@@ -391,5 +384,51 @@
     "comparisonSHA256": "f3a5b8e25b8ad588fd9e112666890db3edea1fccb0776cc7bae3f74450447063",
     "localInterruption": "results/h150_45_local_readback_interruption.json",
     "note": "The original H150 crosscheck surface columns refer only to90 degrees. Preserve its bytes, correct the interpretive scope, and refine only unresolved45-degree quantities."
+  },
+  "D150_45_K144_to_K160": {
+    "parameters": "parameters/d45_continuations/K144_to_K160.json",
+    "requested_from_K": 144,
+    "requested_K": 160,
+    "source_actual_state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9",
+    "scope": "A single adjacent stationary refinement from the actual K144 field, with 3 larger FD steps added and all old steps/thresholds retained. Exact official source and archived members are bound independently of the unaccepted K160 starting field.",
+    "source_and_sampling_sha256": {
+      "parameters/run_request_d45_next.json": "af3afaa04552acfc5fff6c2c0a4ba0158c76797c53011bee11b98af29837abf6",
+      "scripts/check_d45_k144_sampling.py": "3671867ee63573f426c976d75336b97a30757bd6488ab75f9e5f896e0a92669c",
+      "results/d45_k144_sampling.json": "4bdbcc70d59fb196a6c0ff359ab057850c0da88e1a546606af555f0b14959cfa",
+      "notes/d45_k144_sampling.md": "95b9672bd9ebb0eb3475aa7fd9c25ae208728f4c9b608f991717b6a7f1b5a27b",
+      "scripts/continue_d45_faces.py": "3485d5172c6639421f26ff791f57253fd8b8e691d53fb261abc3f6ed25507275"
+    },
+    "g4_readback": "Default batched harmonic lookup only in held_peak.Basis, using its original120-ring construction and12-ring application; --scalar-g4 restores the original postprocessing. Optimizer basis and material mechanics unchanged.",
+    "run": 46858032899,
+    "source_commit": "e8a2b769e654c9435c3f959e85e24c57a65cb26f",
+    "hash_scope": "source_and_sampling_sha256 describes the exact source_commit of the running official K160 job; later local-input-only revisions are listed in D150_45_local_regeneration."
+  },
+  "D150_45_active_request": {
+    "parameters": "parameters/run_request_d45_next.json",
+    "immutable": "parameters/d45_continuations/K160_to_K176.json",
+    "sha256": "621e44e7b66e2ff3761ca31db3519f017f002d5aded134ff8d146d2a9588a523",
+    "previousK": 160,
+    "nextK": 176,
+    "run": 46866644043,
+    "source_commit": "6b28046a76b71eecb113d4479576f304b67fdf18"
+  },
+  "control_cases_summary": {
+    "scope": "Small-JSON physical summary, with separate pre-C1 K checks and fixed-K C1 local checks. Four accepted final controls; H15045 and D15045 pending.",
+    "filesSHA256": {
+      "scripts/control_cases.py": "432e0a88e732ccfeb8a825e05b4053b7d88cc2d91d4b3f6d9072483d21527b73",
+      "results/control_cases.json": "4833fc6caae424b6075920e20d74d9e662eff298b2fb503f79e7b1f72b4d30d2",
+      "results/control_cases.csv": "b6278d3acac1d8f011f83370e49400bf057a01eac476fc65858b6f0e54099299"
+    }
+  },
+  "full_phase_surface_csv_scope": {
+    "run": 46715502967,
+    "source_commit": "aea054046006848468fbb1e70c2246b5cb61cb1f",
+    "csv": "results/runs/46715502967/surface-envelope/phase_surface_envelope_A.csv",
+    "sha256": "42ed0910adec63c6aa69b4c336ec8c7209d9df512723d0ad627d3b60c4f98797",
+    "rows": 3601,
+    "spacingDeg": 0.1,
+    "independentlySearchedPhases": 901,
+    "nonzeroPhaseHotspotRecords": 7196,
+    "note": "Existing CSV covers the full circle using the documented exact reflection/half-turn mappings; at0/180/360 degrees hotspot coordinates are blank because the complete shell is at zero energy. No surface search repeated."
   }
 }
