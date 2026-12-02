@@ -64,7 +64,58 @@ class Reference:
                     expected=np.array([-np.cos(b),2*m-np.cos(b)*nn,-2*p*nn])
                     high=np.maximum(high,abs(fd-expected));relative=max(relative,np.max(abs(fd-expected)/(1+abs(expected))))
             tests.append(dict(local_step=step,max_components=high.tolist(),max_relative=float(relative)))
-        self.audit['independent_first_field_position_derivative']=tests
+        self.audit['independent_first_shape_trace_derivative']=tests
+        self.spatial_cache={}
+
+
+
+    def first_spatial(self,u):
+        nu=len(u)
+        if nu in self.spatial_cache:return self.spatial_cache[nu]
+        er=np.column_stack((np.cos(u),np.sin(u),0*u));e0=np.column_stack((-np.sin(u),np.cos(u),0*u))
+        ez=np.zeros_like(er);ez[:,2]=1.;ss=np.sin(2*u);cc=np.cos(2*u)
+        de=-er*ss[:,None]/2;f=np.fft.fftfreq(nu,1/nu);ino=f.copy();ino[0]=1
+        shift=np.fft.fft(de,axis=0)/(1j*ino[:,None]);shift[0]=0.
+        dX=np.fft.ifft(shift,axis=0).real;w=np.stack((dX,de,0*er,np.cross(ez,de))).ravel()
+        parts=[]
+        def advance(start,h,geo):
+            nonlocal w
+            def rhs(t,w):
+                p,b,n,l,m,nn=geo(t)
+                T=-np.cos(b)*er+np.sin(b)*ez;N=np.cross(T,e0)
+                _,de,dT,dN=w.reshape(4,nu,3);m1=(m*ss)[:,None];n1=(nn*cc)[:,None]
+                return h*np.stack((dT,m1*N,n1*N+n*dN,-m1*e0-n1*T-n*dT)).ravel()
+            iv=solve_ivp(rhs,(0,1),w,method='DOP853',rtol=3e-12,atol=2e-14,max_step=.08,dense_output=True)
+            if not iv.success:raise ValueError(iv.message)
+            parts.append((start,h,iv.sol,geo));w=iv.y[:,-1]
+        for t,h,geo in self.blocks:advance(t,h,geo)
+        rr=np.tan(self.d/2)
+        def sphere(x):
+            r=self.d*(1-x);l=self.A*(1+np.tan(r/2)**2)**2/(4*rr**2)
+            return np.sin(r),r,1.,l,-l,-l
+        advance(self.T,self.d,sphere);end=self.T+self.d
+        ends=np.array([t+h for t,h,_,_ in parts])
+        def data(t):
+            i=min(np.searchsorted(ends,t),len(parts)-1);start,h,sol,geo=parts[i];v=(t-start)/h
+            return sol(v).reshape(4,nu,3),geo(v)
+        def pos(t):return data(t)[0][0]
+        times=np.unique(np.r_[np.linspace(.001,end-.001,55),ends[:-1],end-np.array([.003,.0005,.00015])])
+        result=[]
+        for h in (1.2e-5,4e-6):
+            mx=np.zeros(3);raderr=0.
+            for t in times:
+                jets,g=data(t);p,b=g[:2];T=-np.cos(b)*er+np.sin(b)*ez
+                U=np.fft.ifft((1j*f[:,None])*np.fft.fft(jets[0],axis=0),axis=0).real/p
+                V=(pos(t+h)-pos(t-h))/(2*h);dot=lambda a,b:np.sum(a*b,axis=1)
+                comps=[2*dot(e0,U),dot(T,U)+dot(e0,V),2*dot(T,V)]
+                mx=np.maximum(mx,[max(abs(c)) for c in comps]);raderr=max(raderr,np.max(abs(V-jets[2])))
+            result.append(dict(radial_step=h,linear_Gram_from_actual_X_variation=mx.tolist(),
+                               actual_derivative_minus_frame_variation=float(raderr)))
+        pp=pos(end)
+        report=dict(angles=nu,independent_first_spatial_refinements=result,
+            first_pole_spread=float(np.max(np.linalg.norm(pp-pp.mean(axis=0),axis=1))))
+        self.spatial_cache[nu]=(pos,report)
+        return pos,report
 
 
 def spectral_integration(n):
@@ -249,8 +300,12 @@ class Model(archived.Shape):
         l,m,n=self.gauss(y[[-1]],self.field[[-1]],cm,sm)
         dl,dm,dn=self.disc(Q,self.disk_matrices(self.S,u,[1.]),physical=True)
         seam=np.array([np.max(abs(v-w)) for v,w in ((l,dl),(m,dm),(n,dn))])
+        wl,wm,wn=self.gauss(y[[0]],self.field[[0]],cm,sm)
+        belt=(1+y[0,1])*cm[1]+y[0,2:self.K+1]@cm[2:]
+        waist=np.array([np.max(abs(wl-belt)),np.max(abs(wm)),np.max(abs(wn))])
         return dict(all_angle_linear_subtracted=maxi.tolist(),physical=(abs(self.a)*maxi).tolist(),
                     per_piece_all_three=by,disk_all_angle=disk,
+                    normalized_cylindrical_waist_seam=waist.tolist(),physical_cylindrical_waist_seam=(abs(self.a)*waist).tolist(),
                     normalized_all_angle_seam_l_m_n=seam.tolist(),
                     physical_all_angle_seam_l_m_n=(abs(self.a)*seam).tolist())
     def cartesian(self,z,nu=48):
@@ -292,6 +347,13 @@ class Model(archived.Shape):
         times=np.unique(np.r_[np.linspace(.001,end-.001,42),ends[:-1],end-np.array([.08,.025,.008,.002])])
         vals=[value(t) for t in times];p=np.array([v[0] for v in vals]);zz=np.array([v[1] for v in vals])
         X=np.stack([v[2][0] for v in vals]);frame=np.stack([v[2][2] for v in vals])
+        first,first_report=self.ref.first_spatial(u)
+        first_X=np.stack([first(t) for t in times])
+        ref_X=p[:,None,None]*np.stack((np.cos(u),np.sin(u),0*u),axis=-1)
+        ref_X[:,:,2]+=zz[:,None]
+        secant_test=None
+        if self.a:
+            secant_test=float(np.max(np.linalg.norm((X-ref_X)/self.a-first_X,axis=-1)))
         f=np.fft.fftfreq(nu,1/nu)[None,:,None]
         def Du(X,order):return np.fft.ifft((1j*f)**order*np.fft.fft(X,axis=1),axis=1).real
         A=Du(X,1)/p[:,None,None];B=Du(X,2)/p[:,None,None]**2
@@ -345,7 +407,8 @@ class Model(archived.Shape):
             dif=max(dif,float(np.max(abs(dd-dist))));diam=max(diam,float(np.max(dd)))
             dn=2*abs(np.einsum('ijk,ik->ij',dx,NN[j:j+64]));mask=(ss>1e-13)&(dn>1e-13)
             if np.any(mask):best=min(best,float(np.min(ss[mask]/dn[mask])))
-        return dict(refinement=stats,pole_frame_spreads_Xx_Xy_normal=pole_frames,independent_pole_jets=polar_jets,
+        return dict(refinement=stats,independent_spatial_first=first_report,
+                    actual_X_secant_minus_true_spatial_first=secant_test,pole_frame_spreads_Xx_Xy_normal=pole_frames,independent_pole_jets=polar_jets,
                     independent_seam_jets=interfaces,fixed_label_full_O3_rms=mat,marked_chord_half_lower=dif/2,
                     sample_diameter=diam,sampled_normal_chord=best,pole_spread=float(np.max(np.linalg.norm(polar-polar.mean(axis=0),axis=1))),
             waist_coefficients=hat.tolist(),waist_minimum_curvature=float(np.min(1+hat@cm[1:])),waist_diameter=float(np.max(np.linalg.norm(waist[:,None]-waist[None],axis=-1))))
