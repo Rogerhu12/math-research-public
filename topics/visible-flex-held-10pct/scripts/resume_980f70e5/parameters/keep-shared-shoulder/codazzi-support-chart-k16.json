@@ -1,0 +1,24 @@
+{
+  "inputs": {
+    "support": "a0551daba6345e4594edaac454987025e4817c9e89a8f469fb6708daed6ab626",
+    "raw": "9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7",
+    "physical": "83686ff61f197e6f0eb7e41e383d18197f0573e98b4227aed56036d105951870",
+    "fixed": "8653df55c241b30f7bab14d0441816e6e0b60a20d4eb296ec9ea8e80c5a1b77b"
+  },
+  "controls": {
+    "c2": "0x1.02487e69a8146p-19",
+    "c4": "0x1.8e1152ed10f5ap-25",
+    "c6": "-0x1.e9adf13a78888p-28",
+    "c8": "0x1.32c8f0e13ba82p-30",
+    "c10": "0x1.3bb6207d8ba4ep-31",
+    "c12": "0x1.2dc46b03363fbp-35",
+    "c14": "-0x1.9bda7b95432c6p-38",
+    "c16": "-0x1.9e897cf8c6a10p-40"
+  },
+  "order": 16,
+  "radial": 200,
+  "cut_hex": "0x1.984e289359ef9p+0",
+  "gap_floor": 0.2994,
+  "description": "Eight equatorial support changes with the signed R224 raw cone fixed; the original normal-angle chart returns to physical azimuth at arclength 0.8.",
+  "support_chart": 0.8
+}
