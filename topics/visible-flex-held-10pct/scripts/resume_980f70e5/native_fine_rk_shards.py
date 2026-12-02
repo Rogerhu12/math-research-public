@@ -29,11 +29,11 @@ def native_wire(model):
     mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);return mod,p
 
 
-def bind(work,original,final):
+def bind(work,original,final,steps=1024):
     note=read(original/'accepted-final-input.json')
-    assert (note['steps'],note['rows'])==(1024,1153*64)
+    assert (note['steps'],note['rows'])==(steps,1153*64)
     binding=read(work/'binding.json');registered=read(original.parent/'prior.json');row=note['raw_state_only']
-    assert registered['steps']==1024 and registered['field']==note['field']==binding['annulus_sha256']
+    assert registered['steps']==steps and registered['field']==note['field']==binding['annulus_sha256']
     assert registered['metric']==note['metric']==binding['annulus_geometry']
     assert registered['binding']==note['binding']==digest(work/'binding.json') and note['original_cli']==digest(work/'batch')
     assert not row['fresh_jacobian'] and row['norm']==max(row['blocks'].values())<1e-9 and row['blocks']['cut']==0 and min(row['A'],row['D'])>0
@@ -72,14 +72,14 @@ def records(blob,indices,key,m,step_counts):
 
 
 def run(a):
-    r=a.root.resolve();stage=r/'fine-science/steps-1024';w=r/'working-1024/native';original=stage/'original-root';final=stage/'wire/final'
-    receipt,fmt,data,shape=bind(w,original,final);n=shape['count'];m=shape['modes']
+    r=a.root.resolve();steps=a.steps;stage=r/f'fine-science/steps-{steps}';w=r/f'working-{steps}/native';original=stage/'original-root';final=stage/'wire/final'
+    receipt,fmt,data,shape=bind(w,original,final,steps);n=shape['count'];m=shape['modes']
     step_counts=[struct.unpack_from('<i',data,start)[0] for start,_ in shape['spans']]
-    span=12;pieces=4;groups=[list(range(lo,min(lo+span,n))) for lo in range(0,n,span)]
+    span=12;pieces=a.pieces;groups=[list(range(lo,min(lo+span,n))) for lo in range(0,n,span)]
     def identity():return dict(original_input=receipt['original_input'],original_token=receipt['original_token'],state_sha256=receipt['state_sha256'],
                                original_cli=receipt['original_cli'],source=digest(Path(__file__)),original_wire_parser=receipt['parent_parallel_source'],
                                pieces=pieces,span=span,stages=n,modes=m)
-    folder=r/'rk1024-shards'
+    folder=r/f'rk{steps}-shards'
     if a.phase=='part':
         idx=a.index;assert 0<=idx<pieces;out=folder/f'part-{idx}';out.mkdir(exist_ok=True,parents=True)
         def evaluate(pair):
@@ -148,7 +148,7 @@ def run(a):
     G,error=solve_graph(batch,f['J'],f,tangent=True,save_full_tangent=True)
     np.savez_compressed(original/'verified-state.npz',states=y,graph=G,physical_computational_H=batch.q*batch.zero**4,linear_backward_error=error)
     write(original/'history.json',history)
-    write(original/'return.json',dict(verified=True,nonlinear_steps=1024,field=receipt['field'],metric=receipt['metric'],
+    write(original/'return.json',dict(verified=True,nonlinear_steps=steps,field=receipt['field'],metric=receipt['metric'],
           root=digest(original/'verified-state.npz'),all_node_tangents=digest(original/'node-tangents.npz'),fine_original_blocks=f['blocks'],
           final_input=digest(final/'004.input'),final_output=digest(out),final_stage_receipt=digest(out.with_suffix('.output.parallel.json')),
           frozen_state=receipt['state_sha256'],all_73792_original_residual_words=residuals,disjoint_shard_receipts=packet['disjoint_shard_receipts']))
@@ -156,5 +156,6 @@ def run(a):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,required=True)
-    p.add_argument('--phase',choices=('part','finish'),required=True);p.add_argument('--index',type=int,choices=range(4))
+    p.add_argument('--phase',choices=('part','finish'),required=True);p.add_argument('--index',type=int,choices=range(8))
+    p.add_argument('--steps',type=int,choices=(1024,2048),default=1024);p.add_argument('--pieces',type=int,choices=(4,8),default=4)
     run(p.parse_args())

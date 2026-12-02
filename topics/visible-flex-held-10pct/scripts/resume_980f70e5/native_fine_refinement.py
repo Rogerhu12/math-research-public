@@ -1,4 +1,4 @@
-"""Run a new RK256 or RK512 native solve and export its complete physical tangent at fixed annulus input."""
+"""Run a new RK256, RK512, RK1024 or RK2048 native solve and export its complete physical tangent at fixed annulus input."""
 import argparse
 import json
 import os
@@ -25,11 +25,11 @@ def save(path,obj):path.write_text(json.dumps(obj,indent=2)+'\n')
 
 
 def main(a):
-    r=a.root.resolve();s=a.steps;assert s in (256,512,1024)
+    r=a.root.resolve();s=a.steps;assert s in (256,512,1024,2048)
     low=r/'paid128/step-science/steps-128';prior=low/'portable-native';raw=low/'root';oldcut=low/'independent-cut/boundary.npz';oldwire=low/'final-wire/004.output'
     previous=128;previous_root=PAID_ROOT;previous_complete=PAID_COMPLETE;previous_physical=PAID_PHYSICAL
     physical=r/'four/four-physical/physical128/physical-0.npz'
-    if s==1024:
+    if s>=1024:
         previous=256
         low=r/'paid256phys/fine-science/steps-256';prior_native=r/'paid256native/fine-science/steps-256'
         prior=prior_native/'portable-native';raw=low/'chart';oldcut=low/'independent-cut/boundary.npz'
@@ -44,7 +44,7 @@ def main(a):
     if a.phase=='prepare':
         assert digest(low/'complete.json')==previous_complete
         complete=read(low/'complete.json');assert (complete['steps'],complete['field'],complete['metric'])==(previous,FIELD,METRIC)
-        if s==1024:
+        if s>=1024:
             qr=prior_native/'original-root';rr=read(qr/'return.json');chart_receipt=read(raw/'return.json');cut_receipt=read(oldcut.with_name('return.json'))
             assert rr==complete['actual_original'] and rr['root']==digest(qr/'verified-state.npz')==chart_receipt['source_root']
             assert cut_receipt['saved_root']==chart_receipt['root']==complete['chart']==previous_root
@@ -76,10 +76,12 @@ def main(a):
                                     binding=digest(N/'binding.json'),original_first=read(N/'initial-export.json'),steps=s,field=FIELD,metric=METRIC))
     elif a.phase=='solve':
         py(TAIL/'q151_step_refine.py','--work',N,'--prior-work',prior,'--prior-root',raw,'--prior-boundary',oldcut,'--prior-output',oldwire,
-           '--out',original,'--wire',wire,'--workers',4,'--span',12,*(['--defer-final-input'] if s==1024 else []))
-        if s==1024:
+           '--out',original,'--wire',wire,'--workers',4,'--span',12,*(['--defer-final-input'] if s>=1024 else []),
+           *(['--coarser-accepted',r/'rk1024-progress/fine-science/steps-1024/original-root',
+              '--coarser-accepted-sha256','1543fc4e298da9bdf75d92a124238cf4a3578ae5096260b9dbe94ca0389b1b5b'] if s==2048 else []))
+        if s>=1024:
             note=read(original/'accepted-final-input.json')
-            assert note['steps']==1024 and note['original_input']==digest(final/'004.input') and note['rows']==1153*64
+            assert note['steps']==s and note['original_input']==digest(final/'004.input') and note['rows']==1153*64
             assert digest(original/note['state'])==note['state_sha256'] and max(note['raw_state_only']['blocks'].values())<1e-9
             return
         got=read(original/'return.json');receipt=read(final/'004.output.parallel.json');grids=read(original/'step-grids.json')
@@ -131,5 +133,5 @@ def main(a):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--root',type=Path,required=True)
-    parser.add_argument('--steps',type=int,choices=(256,512,1024),required=True);parser.add_argument('--phase',choices=('prepare','solve','chart','physical'),required=True)
+    parser.add_argument('--steps',type=int,choices=(256,512,1024,2048),required=True);parser.add_argument('--phase',choices=('prepare','solve','chart','physical'),required=True)
     main(parser.parse_args())

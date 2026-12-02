@@ -4,11 +4,11 @@
 
 ## 规则、授权及已读提交
 
-公开读头 **8f7784c6cadc2022ff987564d4a39e3553eaa654**。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8，所有实际pull后差均空。私库14:01 UTC真实pull **5985589bfe87157ff9ca6c9c17c1ec0cb13d4a0c**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变。QUEUE仍`进行中（Astra-held10-980f70e5-20261202 / 2026-12-02）；在 math-research-public`，原认领96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5。下一双pull不晚 **2026-12-02 14:50 UTC**。
+公开读头 **617571b5f5c494bcbcae2521f35f0374a8a6eb07**。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8，所有实际pull后差均空。私库14:01 UTC真实pull **5985589bfe87157ff9ca6c9c17c1ec0cb13d4a0c**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变。QUEUE仍`进行中（Astra-held10-980f70e5-20261202 / 2026-12-02）；在 math-research-public`，原认领96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5。下一双pull不晚 **2026-12-02 14:50 UTC**。
 
 已读根/题/母题/H/open/log/notes；新规只读差异即遵守。普通非force main推；非快进立即pull --rebase查双README后重推，循环到成功。PAT仅CLI环境，不入文件或提交。三代理Astra/ultra。H<10KB，通常MD<100KB，大科学数组保原Actions。此前完整输入SHA、已读头、失败、权限和资源链保留于[本次压缩前H](https://github.com/Rogerhu12/math-research-public/blob/5afd46497378ca0fd610e673c0149fefea8ed999/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链。最近折返发布中各实际读头（双差空）：eaeb588cdaf5、b2246f8b1bd6、7784bbb8a214、14442bc5eeff、968e78a73862、4c5a7737ebc1、92d8af9a2982、f9d925854b63、3991b8041fc3。
 
-本次续接重推规则读头（双README空差）：3991b8041fc3e08aa5bb338cd61e2813358b1e70、8f7784c6cadc2022ff987564d4a39e3553eaa654。
+本次续接重推规则读头（双README空差）：3991b8041fc3e08aa5bb338cd61e2813358b1e70、8f7784c6cadc2022ff987564d4a39e3553eaa654、1803d25b30033c03bdc45f2a744a9207f2748d66、026d9b599beb0989c02a692e30a8152d9215724d、be3a9df352a3c8a13dad25a2afafa9f9fa54ce4c、be6d68ab5b13ea5facb80188c9e3a6e888a983ac、0e25e4e2aeeef0f485937675316a0ec18d7c3cc1、0e25988193a6a707037d7ca23b65da69069fe6fe、617571b5f5c494bcbcae2521f35f0374a8a6eb07。
 
 ## 已付基础，不重算
 
@@ -18,7 +18,7 @@ keep/floor的真实环/肩run46873892344、各自新1152原FJ/quad/全45 run4687
 
 ## 当前真实链
 
-1. **固定旧g径向精化。** f51939c9…/g7dbece97…与a253不同。run46858565945的256全返，128→256坡差5.733030895e−7；完整16–256见[五档表](notes/2026-12-02-980f70e5-five-original-rk-physical.md)。512 job143381453494仍原求解。1024 run46882221033（0ef1aced68），accepted143463981773已在13:29真返：全部73792原行7.941631637e−11，state76a6a7ba…；root亲验工件15610790461完整ZIP/16成员。四个真实最终F/J分片仍在运行，须全字验后接quad/物理。2048原输入续算已备：只从真1024状态取初猜，原256J只作预处理，所有更细原F/J另付。[原分片](notes/2026-12-02-980f70e5-rk1024-original-shards.md)。
+1. **固定旧g径向精化。** f51939c9…/g7dbece97…与a253不同。run46858565945的256全返，128→256坡差5.733030895e−7；完整16–256见[五档表](notes/2026-12-02-980f70e5-five-original-rk-physical.md)。512 job143381453494仍原求解。1024 run46882221033（0ef1aced68），accepted143463981773已在13:29真返：全部73792原行7.941631637e−11，state76a6a7ba…；root亲验工件15610790461完整ZIP/16成员。四个真实最终F/J分片仍在运行，须全字验后接quad/物理。2048原输入续算已部署：只从真1024状态取初猜，原256J只作预处理，所有更细原F/J另付；八个不交分片重验全部原残差字。[2048入口](notes/2026-12-02-980f70e5-rk2048-original-continuation.md)。[原分片](notes/2026-12-02-980f70e5-rk1024-original-shards.md)。
 
 2. **固定a253高角阶。** M40/M48各自1152原FJ、quad/全部物理已返（46878999779/15602691521/15602681528）。[真角算子](notes/2026-12-02-980f70e5-original-angular-operators.md)。原高环46880133796仅到带源.32327447143554694/.02480370556640625（15601628921/15605915625）。全节点fold46888132424越折点回负tau；原源两CPU分派逐字复现、各末两态158274/189538原行偏置<5.89e−11，根独立同1bb72027…。[真实折返](notes/2026-12-02-980f70e5-original-angular-folds.md)。
 
@@ -36,6 +36,6 @@ R196真实全圈I：keep∈[4.87865648,4.87910678]e−8；half/.75/29为7.485687
 
 ## 资源与接续
 
-公共/私库held10-public/held10-private。可用云源小档held10-work/cloud-center-basic，完整原工件按bb697359…恢复。磁盘满只迁自己的不可变数据，逐SHA后原路径软链；manifest为held10-work/readonly-offload.json、runtime-offload-1403.json。私库只读pack在/dev/shm，清单private-pack-cache-1404.json，宿主重置断链后重克隆私库。源/必要小证入仓，大状态保原Actions；临时恢复不借另一场。手动dispatch无权限，使用授权正常push；API限制时Git与连接器继续。
+公共/私库held10-public/held10-private。可用云源小档held10-work/cloud-center-basic，完整原工件按bb697359…恢复。磁盘满只迁自己的不可变数据，逐SHA后原路径软链；manifest为held10-work/readonly-offload.json、runtime-offload-1403.json。双库只读pack在/dev/shm，清单private-pack-cache-1404.json/public-pack-cache-1430.json，宿主重置断链后重克隆对应库。源/必要小证入仓，大状态保原Actions；临时恢复不借另一场。手动dispatch无权限，使用授权正常push；API限制时Git与连接器继续。
 
 geometry接原高阶固定H续步及新共同H/真高肩；history接新64模守卫实际环/肩/原深；runs接完整二维带、曲率及具体标记。每个新候选都重付自身g、环、肩、深和几何。只有整个同一族所有README门槛真正满足才改QUEUE为完成。

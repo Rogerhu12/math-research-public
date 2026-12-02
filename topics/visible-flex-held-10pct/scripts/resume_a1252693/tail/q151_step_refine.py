@@ -62,7 +62,7 @@ def bind_refinement(args,source,modes,depth):
     n=cfg['steps'];next_steps=args.nonlinear_steps
     # The two higher grids can start independently at the same authenticated RK128 root.
     # load_prior still checks strict nesting and all shared original coefficient words.
-    assert (n,next_steps) in ((16,32),(32,64),(64,128),(128,256),(128,512),(256,512),(256,1024))
+    assert (n,next_steps) in ((16,32),(32,64),(64,128),(128,256),(128,512),(256,512),(256,1024),(256,2048))
     assert cfg['linearSteps']==2048 and cfg['quadrature']==512 and cfg['spacing']==2
     assert rec['verified'] and (rec.get('verified_nonlinear_deep') or 'audit' in rec)
     assert rec['field']==source['annulus_sha256'] and rec['metric']==source['annulus_geometry']
@@ -144,6 +144,32 @@ def residual_word_receipt(ev):
     return result
 
 
+def accepted_coarser_seed(directory,batch,current,expected):
+    """Authenticate a paid RK1024 state as an initial guess for new RK2048 rows."""
+    note_path=directory/'accepted-final-input.json'
+    assert file_sha(note_path)==expected=='1543fc4e298da9bdf75d92a124238cf4a3578ae5096260b9dbe94ca0389b1b5b'
+    note=read(note_path);portable=directory.parent/'portable-native'
+    old_binding=read(portable/'binding.json');old_runtime=read(portable/'runtime.json')
+    old_stable={k:v for k,v in old_binding.items() if k!='nonlinear_integration_refinement'}
+    stable={k:v for k,v in current.items() if k!='nonlinear_integration_refinement'}
+    compare_registered(old_stable,stable)
+    now=read(batch.work/'runtime.json');ignore={'steps','auditSteps','traceFile'}
+    assert {k:v for k,v in now.items() if k not in ignore}=={k:v for k,v in old_runtime.items() if k not in ignore}
+    assert old_runtime['steps']==note['steps']==1024 and now['steps']==2048
+    assert note['binding']==file_sha(portable/'binding.json')
+    assert note['field']==current['annulus_sha256'] and note['metric']==current['annulus_geometry']
+    assert note['rows']==(batch.n+1)*2*batch.m and note['original_cli']==file_sha(batch.work/'batch')
+    prior=note['raw_state_only'];assert not prior['fresh_jacobian']
+    assert prior['norm']==max(prior['blocks'].values())<1e-9 and prior['blocks']['cut']==0 and min(prior['A'],prior['D'])>0
+    path=directory/note['state'];assert file_sha(path)==note['state_sha256']
+    with np.load(path) as z:y=z['states'].copy()
+    assert y.shape==(batch.n+1,2*batch.m) and np.isfinite(y).all() and np.array_equal(y[0,:batch.m],batch.q)
+    return y,dict(source_run=46882221033,source_artifact=15610790461,accepted_source=expected,
+                  state=note['state_sha256'],binding=note['binding'],old_steps=1024,new_steps=2048,
+                  old_original_input=note['original_input'],old_original_residual_words=note['raw_residual_words'],
+                  scope='Only an authenticated initial guess. All new RK2048 nonlinear rows and the complete final F/J are evaluated independently.')
+
+
 def final_input(b,Y,path):
     path.mkdir(parents=True,exist_ok=True);inp=path/'004.input'
     buf=bytearray(b.raw);struct.pack_into('<i',buf,40,1)
@@ -175,6 +201,8 @@ def main():
         ag.add_argument('--'+key,type=Path,required=True)
     ag.add_argument('--defer-final-input',action='store_true',help='Freeze the accepted state and complete original F/J input for independently computed stage shards.')
     ag.add_argument('--resume-state',type=Path)
+    ag.add_argument('--coarser-accepted',type=Path)
+    ag.add_argument('--coarser-accepted-sha256')
     ag.add_argument('--coarsest-root',type=Path,help='Compare the two immediately coarser authenticated roots in this exact fine-grid residual')
     ag.add_argument('--workers',type=int,default=4);ag.add_argument('--span',type=int,default=18)
     a=ag.parse_args();assert 1<=a.workers<=4 and a.span>0
@@ -209,6 +237,12 @@ def main():
     if a.resume_state:
         side=read(a.resume_state.with_suffix('.json'));assert side['binding']==file_sha(w/'binding.json') and side['state']==file_sha(a.resume_state)
         with np.load(a.resume_state) as z:Y=z['states'].copy()
+    if a.coarser_accepted:
+        assert not a.resume_state and a.coarser_accepted_sha256 and a.defer_final_input
+        Y,seed=accepted_coarser_seed(a.coarser_accepted,b,bound,a.coarser_accepted_sha256)
+        save_json(out/'coarser-accepted-seed.json',seed)
+    else:
+        assert a.coarser_accepted_sha256 is None
     ev=b.run(Y,False);hist=[]
     for i in range(15):
         assert min(ev['A'],ev['D'])>0
