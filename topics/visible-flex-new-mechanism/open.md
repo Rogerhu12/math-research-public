@@ -76,3 +76,12 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及实际可计算�
 旧两端实档已读出mode4最大BVP节点错误和已冻结par/q/x，只修实际线性极算子，不重原形拟合。真实62/.036全球Gram证书独立跑，只单态不代表本题。
 
 实际weighted皮面12proposal后reach/D=.0981424814仍未合；D/原有限jets/拓扑保持，必要后态已存，接真实r/权连续调参及全闭材料流。common最后2509系数只读恢复，新非轴40/50输入直接接。三新工作流YAML在job前失败、科学0，修复后继续原计划；详[回执](notes/2026-12-02-actual-weighted-skin-and-workflow-repair.md)。
+
+
+## 2026-12-02：整球单态证书已过，宏幅/两Codazzi/全皮共g继续
+
+[实际四返回](notes/2026-12-02-global-certificate-free-polar-and-general-material-returns.md)保全部真实费用/hash。原62/.036全球Hodge Gram<5.344e−8已证真浸入，不能替代宏幅/全时reach。非轴40/50仍Gram.02947、材/Dupper.03776，接真50态以完整O3材幅驱动全六时间系数；保守分母下界负不推实际零，近rank1核也不当真切面。
+
+自由42帽fine真Gram464591、极散1.3978、disk Codazzi3.6528，转Gauss及指定曲率精确的74变量求完整两Codazzi/XYZ。零态2ε肩固定6点的二阶误差已定位，真实改17/33/65及直接物理增量，仍须独立真位置/全reach。[holomorphic整个极盘](results/R938-an-exact-nonlinear-spherical-disk-from-holomorphic-boundary-data.md)只小参数精确，不给全帽。Poisson3048实体的5精化首模均薄且固定根未收敛，改平顶负角和正弯新初g、复用根、不重扫。
+
+加权真皮r小续算复用三实态重核全部jet/权/fullreach/D/Betti；即使有限几何过.1，连续误差、真全流g和相对C²仍开。连续极场用已存par/q/x做新分片双端算子，不重35.88s形拟合。所有主量词继续。

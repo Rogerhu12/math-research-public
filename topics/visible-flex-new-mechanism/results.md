@@ -86,3 +86,7 @@
 - **2026-12-02 / 实际返回（未完成）**：[四中心真实修复、全N矩帽和共同时间材料](notes/2026-12-02-actual-constrained-skin-common-material-and-moment-cap.md)：有限全皮reach/D=.09545，旧105端II虽合而Gauss/XYZ失配，共同X d3未合；各真续态/费用/hash保留，后继直接读实际状态。
 
 - **2026-12-02 / 实际完整weighted皮面（未达标）**：[真加权修复及零科学工作流恢复](notes/2026-12-02-actual-weighted-skin-and-workflow-repair.md)。12全胞试验后reach/D=.09814248、D和拓扑不变，仍不足.1；全部真权态/hash/重叠费用已存，共同材料和连续带义务仍开。
+
+
+- **2026-12-02 / 全域单态误差严格证书**：[真62阶状态的全S² Gram界](results/R935-a-certified-global-Gram-bound-for-the-received-degree62-state.md)在原sqrt-octic g上给<5.344e−8和真浸入，尚无宏幅/全时厚闭族。[四组真实返回](notes/2026-12-02-global-certificate-free-polar-and-general-material-returns.md)保存自由极42控、Poisson新首模和非轴共同材料的实际失败与后态。
+- **2026-12-02 / 整个固定球盘局部精确解已证明**：[holomorphic边界数据的非线性球盘](results/R938-an-exact-nonlinear-spherical-disk-from-holomorphic-boundary-data.md)，Cauchy–Green Banach逆消完整盘Codazzi、固定实际边界全部trace及小邻域法管；量词只小参数，不能替代宏帽。

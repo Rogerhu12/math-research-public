@@ -15,7 +15,9 @@ from pathlib import Path
 from time import monotonic_ns
 
 import numpy as np
-from scipy.integrate import solve_bvp, solve_ivp
+from scipy.integrate import solve_ivp
+from scipy.sparse import coo_matrix
+from scipy.sparse.linalg import splu
 from scipy.interpolate import make_interp_spline
 
 from r935_continuous_sturm_phase_and_the_released_ring_width import Profile, match
@@ -100,11 +102,145 @@ class ContinuousMode:
         return vals,derivatives
 
 
+class PanelOperator:
+    """Piecewise polynomial solve on the physical half meridian.
+
+    Each panel has independent Lobatto unknowns. Equations impose the ODE
+    at interior nodes, C1 matching, the two endpoint conditions and, for
+    a discarded kernel, one global L2 constraint. Only the right hand side
+    changes across the several additive forcing fields of each fixed mode.
+    """
+    def __init__(self,g,j,border,stride,degree):
+        self.j,self.border=j,border
+        self.a=min(j-.35,2.25)
+        X=np.asarray(g.x,dtype=float)
+        # Final source continuation starts at exactly the last midpoint.
+        self.edges=np.unique(np.r_[0.,X[::stride],X[-1],float(g.length)])
+        self.h=np.diff(self.edges)/2
+        self.mid=(self.edges[1:]+self.edges[:-1])/2
+        self.b=degree+1
+        self.np=len(self.h)
+        self.n=self.np*self.b
+        k=degree
+        c=-np.cos(np.pi*np.arange(self.b)/k)
+        bw=(-1.)**np.arange(self.b)
+        bw[[0,-1]]*=.5
+        ds=c[:,None]-c[None,:]
+        np.fill_diagonal(ds,1.)
+        D=bw[None,:]/(bw[:,None]*ds)
+        np.fill_diagonal(D,0.)
+        np.fill_diagonal(D,-D.sum(axis=1))
+        self.D=D
+        self.inv=np.linalg.inv(np.polynomial.chebyshev.chebvander(c,k))
+        self.x=self.mid[:,None]+self.h[:,None]*c
+        self.w=np.exp(self.a*self.x)
+        self.pot=lambda x:j*j-(j*j-1)*g.profile.probe(x.ravel())[:,0].reshape(x.shape)
+        if border:
+            mode=g.cm[j]
+            scale=np.linalg.norm(mode.read(X)[0])
+            self.eigen=lambda x:mode.read(x.ravel())[0].reshape(x.shape)/scale
+        pot=self.pot(self.x)
+        rhs_scale=self.h*self.h
+        nodes=np.arange(self.n).reshape(self.np,self.b)
+        nmat=self.n+int(border)
+        rows,cols,vals=[],[],[]
+        def add(r,col,data):
+            r,col,data=np.broadcast_arrays(r,col,data)
+            rows.extend(r.ravel())
+            cols.extend(col.ravel())
+            vals.extend(data.ravel())
+        inner=nodes[:,1:-1]
+        self.inner=inner
+        DD=D@D
+        local=(-DD[None,1:-1,:]+2*self.a*self.h[:,None,None]*D[None,1:-1,:]
+               +rhs_scale[:,None,None]*(pot[:,1:-1]-self.a**2)[:,:,None]*np.eye(self.b)[None,1:-1,:])
+        add(inner[:,:,None],nodes[:,None,:],local)
+        if border:
+            add(inner,self.n,rhs_scale[:,None]*self.w[:,1:-1]*self.eigen(self.x[:,1:-1]))
+        # Both derivatives use the same global x orientation at the seam.
+        # A common row multiplier keeps the physical derivative continuity.
+        for e in range(self.np-1):
+            le,ri=nodes[e,-1],nodes[e+1,0]
+            add(le,[le,ri],[1.,-1.])
+            add(ri,nodes[e],D[-1]*self.h[e+1]/(self.h[e]+self.h[e+1]))
+            add(ri,nodes[e+1],-D[0]*self.h[e]/(self.h[e]+self.h[e+1]))
+        add(0,nodes[0],D[0])
+        add(0,0,-self.a*self.h[0])
+        add(self.n-1,nodes[-1],D[-1])
+        add(self.n-1,self.n-1,(j-self.a)*self.h[-1])
+        if border:
+            deg=np.arange(self.b)
+            integrals=np.zeros(self.b)
+            even=deg%2==0
+            integrals[even]=2./(1-deg[even]**2)
+            quad=integrals@self.inv
+            add(self.n,nodes,self.h[:,None]*quad[None,:]*self.eigen(self.x)/self.w)
+        self.A=coo_matrix((vals,(rows,cols)),shape=(nmat,nmat)).tocsc()
+        self.A.sum_duplicates()
+        self.lu=splu(self.A)
+        # Every validation point is distinct from all collocation nodes.
+        self.test=-np.cos(np.pi*(np.arange(k+2)+.371)/(k+2))
+        self.testx=self.mid[:,None]+self.h[:,None]*self.test
+        self.testpot=self.pot(self.testx)
+        self.testmode=self.eigen(self.testx) if border else None
+        self.X=X
+        self.loc=np.clip(np.searchsorted(self.edges,X,side="right")-1,0,self.np-1)
+        self.arg=(X-self.mid[self.loc])/self.h[self.loc]
+        self.vand=np.polynomial.chebyshev.chebvander(self.arg,k)
+        self.valv=np.polynomial.chebyshev.chebvander(self.test,k)
+
+    def solve(self,sample):
+        rhs=np.zeros(self.A.shape[0])
+        rhs[self.inner]=(self.h[:,None]**2*self.w[:,1:-1]*sample(self.x[:,1:-1]))
+        u=self.lu.solve(rhs)
+        for _ in range(2):
+            defect=rhs-self.A@u
+            trial=u+self.lu.solve(defect)
+            if np.linalg.norm(self.A@trial-rhs,np.inf)>=np.linalg.norm(defect,np.inf):
+                break
+            u=trial
+        if not np.all(np.isfinite(u)):
+            raise ArithmeticError("nonfinite piecewise meridian solution")
+        mu=u[-1] if self.border else 0.
+        inp=u[:self.n].reshape(self.np,self.b)
+        # Summing high Chebyshev moments after subtracting the panel
+        # midpoint value avoids injecting a large constant into derivatives.
+        shift=inp[:,self.b//2].copy()
+        coeff=(inp-shift[:,None])@self.inv.T
+        coeff[:,0]+=shift
+        first=np.polynomial.chebyshev.chebder(coeff,axis=1)/self.h[:,None]
+        second=np.polynomial.chebyshev.chebder(first,axis=1)/self.h[:,None]
+        def on_grid(c):
+            return np.sum(c[self.loc]*self.vand[:,:c.shape[1]],axis=1)
+        def off_grid(c):
+            return c@self.valv[:,:c.shape[1]].T
+        A,B=on_grid(coeff),on_grid(first)
+        ev=np.exp(-self.a*self.X)
+        beta=ev*A
+        derivative=ev*(B-self.a*A)
+        v,vx,vxx=map(off_grid,(coeff,first,second))
+        ex=np.exp(-self.a*self.testx)
+        source=sample(self.testx)
+        H=ex*(-vxx+2*self.a*vx+(self.testpot-self.a**2)*v)
+        bdr=mu*self.testmode if self.border else 0.
+        delta=H+bdr-source
+        mag=np.abs(ex*vxx)+2*self.a*np.abs(ex*vx)+np.abs(ex*(self.testpot-self.a**2)*v)+abs(bdr)+abs(source)
+        scale=max(float(np.max(abs(source))),1.e-30)
+        worst=np.unravel_index(np.argmax(abs(delta)),delta.shape)
+        return beta,derivative,mu,dict(panel_count=self.np,point_count=self.n,
+            source_relative_offnode_defect=float(np.max(abs(delta))/scale),
+            absolute_physical_defect_per_input_scale=float(np.max(abs(delta))),
+            full_terms_relative_offnode_defect=float(np.max(abs(delta))/max(float(np.max(mag)),1.e-30)),
+            worst_physical_x=float(self.testx[worst]),algebraic_scaled_row_defect=float(np.max(abs(self.A@u-rhs))),
+            edge_jump_value=float(np.max(abs(inp[:-1,-1]-inp[1:,0]))) if self.np>1 else 0.)
+
+
 class TwoEndGrid(ReleasedGrid):
     def install(self,profile,modes,opt):
         self.profile,self.cm,self.opt=profile,modes,opt
         self._known=[]
         self._particular={}
+        self._panels={}
         self.bvp_log=[]
         self.exact_mode={}
         for j,mode in modes.items():
@@ -143,80 +279,49 @@ class TwoEndGrid(ReleasedGrid):
         key=j,border,hashlib.sha256(rhs.tobytes()).hexdigest()
         if key in self._particular:
             return self._particular[key]
-        gridx=np.asarray(self.x,dtype=float)
-        end=float(self.length)
-        # The physical rhs is meridian-even. Its interpolation and pole
-        # extrapolation use the actual preceding fields on this source grid.
-        nside=min(12,len(gridx))
-        ext=np.r_[-gridx[:nside][::-1],gridx]
-        force=make_interp_spline(ext,np.r_[np.asarray(rhs[:nside][::-1],dtype=float),
-                                           np.asarray(rhs,dtype=float)],k=9)
+        X=np.asarray(self.x,dtype=float)
+        count=min(12,len(X))
+        ext=np.r_[-X[:count][::-1],X]
+        f=make_interp_spline(ext,np.r_[np.asarray(rhs[:count][::-1],dtype=float),
+                                       np.asarray(rhs,dtype=float)],k=9)
         amp=max(float(np.max(abs(rhs))),1.e-30)
-        weight=min(j-.35,2.25)
-        x=np.unique(np.r_[0.,gridx,end])
+        a=min(j-.35,2.25)
         def sample(x):
-            val=force(np.minimum(x,gridx[-1]))
-            # Continuous, power-decaying exit over the final half cell.
-            return val*np.exp(-max(1.,weight)*np.maximum(0.,x-gridx[-1]))/amp
-        if border:
-            mode=self.cm[j]
-            ydisc=mode.read(gridx)[0]
-            scale=np.linalg.norm(ydisc)
-            ynodes=ydisc/scale
-            # The multiplier multiplies the supplied *discrete unit* y.
-            def eigen(x):
-                return mode.read(x)[0]/scale
-        def fun(x,Y,*param):
-            w=np.exp(weight*x)
-            pot=j*j-(j*j-1)*self.profile.probe(x)[:,0]
-            y=eigen(x) if border else 0.
-            source=sample(x)
-            if border:
-                source=source-param[0][0]*y
-            rate=2*weight*Y[1]+(pot-weight*weight)*Y[0]-w*source
-            if border:
-                return np.vstack((Y[1],rate,Y[0]*y/w))
-            return np.vstack((Y[1],rate))
-        def jac(x,Y,*param):
-            pot=j*j-(j*j-1)*self.profile.probe(x)[:,0]
-            dim=3 if border else 2
-            a=np.zeros((dim,dim,len(x)))
-            a[0,1]=1.
-            a[1,0]=pot-weight*weight
-            a[1,1]=2*weight
-            if border:
-                y=eigen(x)
-                a[2,0]=np.exp(-weight*x)*y
-                b=np.zeros((3,1,len(x)))
-                b[1,0]=np.exp(weight*x)*y
-                return a,b
-            return a
-        def bc(A,B,*param):
-            edges=[A[1]-weight*A[0],B[1]+(j-weight)*B[0]]
-            return np.array(edges+[A[2],B[2]] if border else edges)
-        guess=np.zeros((3 if border else 2,len(x)))
-        opts=dict(tol=float(self.opt.get("bvp_tolerance",8.e-8)),
-                  max_nodes=int(self.opt.get("max_bvp_nodes",18000)),
-                  bc_tol=float(self.opt.get("boundary_tolerance",1.e-11)))
-        sol=solve_bvp(fun,bc,x,guess,p=np.zeros(1) if border else None,fun_jac=jac,**opts)
-        if not sol.success:
-            raise ArithmeticError("polar BVP failed in mode "+str(j)+": "+sol.message)
-        soly=sol.sol(gridx)
-        ew=np.exp(-weight*gridx)
-        beta=np.asarray(amp*ew*soly[0],dtype=LD)
-        dbeta=np.asarray(amp*ew*(soly[1]-weight*soly[0]),dtype=LD)
+            return f(np.minimum(x,X[-1]))*np.exp(-max(1.,a)*np.maximum(0.,x-X[-1]))/amp
+        degree=int(self.opt.get("panel_degree",12))
+        strides=self.opt.get("panel_strides",[4,2])
+        scans=[]
+        old=None
+        for stride in strides:
+            mkey=(j,border,int(stride),degree)
+            if mkey not in self._panels:
+                self._panels[mkey]=PanelOperator(self,j,border,int(stride),degree)
+            op=self._panels[mkey]
+            v,dv,mu,rec=op.solve(sample)
+            if old is not None:
+                rec["successive_solution_relative_max"]=float(np.max(abs(v-old[0]))/max(1.e-30,np.max(abs(v))))
+                rec["successive_derivative_relative_max"]=float(np.max(abs(dv-old[1]))/max(1.e-30,np.max(abs(dv))))
+                rec["successive_multiplier_absolute"]=float(amp*abs(mu-old[2]))
+            old=(v,dv,mu)
+            scans.append(rec)
+        beta=np.asarray(amp*v,dtype=LD)
+        dbeta=np.asarray(amp*dv,dtype=LD)
         self._remember(beta,dbeta)
-        mult=LD(amp*sol.p[0]) if border else LD(0)
-        dctdef=self._residual(j,beta,rhs-(mult*np.asarray(ynodes,dtype=LD) if border else 0))
-        stat=dict(mode=j,border=bool(border),weighted_source_scale=amp,nodes=len(sol.x),
-                  max_collocation_defect=float(max(sol.rms_residuals)),iterations=int(sol.niter),
-                  original_DCT_relative_defect=float(np.linalg.norm(np.asarray(dctdef,dtype=float))/
-                      max(1.e-30,np.linalg.norm(np.asarray(rhs,dtype=float)))),
-                  relative=float(max(sol.rms_residuals)),polar_boundary_length=end)
+        mult=LD(amp*mu)
+        if border:
+            yy=self.exact_mode[j][1]
+            yy=yy/np.sqrt(np.sum(yy*yy,dtype=LD))
+            rr=rhs-mult*yy
+        else:
+            rr=rhs
+        dr=self._residual(j,beta,rr)
+        stat=dict(mode=j,border=bool(border),unweighted_source_scale=amp,panel_degree=degree,
+                  panel_strides=list(strides),meshes=scans,relative=scans[-1]["source_relative_offnode_defect"],
+                  original_DCT_relative_defect=float(np.linalg.norm(np.asarray(dr,dtype=float))/
+                      max(1.e-30,np.linalg.norm(np.asarray(rhs,dtype=float)))),polar_boundary_length=float(self.length))
         self.bvp_log.append(stat)
-        value=beta,mult,stat
-        self._particular[key]=value
-        return value
+        self._particular[key]=beta,mult,stat
+        return self._particular[key]
 
     def solve_regular(self,j,rhs):
         return self._two_end(j,rhs,False)[0]
@@ -286,7 +391,7 @@ def geometry(old,cols,eps,N,start,ids,target,quality,opt):
         fixed_parameters=par.tolist(),modes={str(j):m.record for j,m in actual.items()})
 
 
-def main(old,cfg,ring,cont,out):
+def main(old,cfg,ring,cont,out,prior=None):
     start=monotonic_ns()
     excluded=0
     opt=cfg["search"].get("two_end_ring",{})
@@ -320,6 +425,8 @@ def main(old,cfg,ring,cont,out):
         old_anchor=[primary["ray"]["spectral_equatorial_ratio"],abs(primary["work"]["q"])]
         predicted=primary["work"]["predicted_detuning"]
         quality=opt.get("shape_quality",[.00055,21.,3.e-14])
+        if len(opt.get("panel_strides",[4,2]))<2 or not all(int(k)>0 for k in opt.get("panel_strides",[4,2])):
+            raise ValueError("two independent positive panel strides required")
         grids=opt.get("grids",[[384,9,192],[576,10,256],[768,11,384]])
         design=opt.get("design_grid",grids[-1])
         actual_order=[design]+[q for q in grids if list(q)!=list(design)]
@@ -328,37 +435,71 @@ def main(old,cfg,ring,cont,out):
                       material_sturm_indices=ids)
         for mult in mults:
             target=mult*predicted
-            par,pr,modes,shape=geometry(old,cols,eps,N,dom["parameters"],ids,target,quality,opt)
+            prior_target=None
+            if prior is not None:
+                if prior["eps"]!=eps or prior["ray"]!=ring["ray"] or prior["center_columns"]!=cols:
+                    raise ValueError("the resumed geometry belongs to a different physical ring")
+                prior_target=next((z for z in prior["targets"] if z["target"]==target and
+                                  z["shape"]["quality"]==list(quality)),None)
+            if prior_target:
+                shape=dict(prior_target["shape"])
+                par=np.asarray(shape["fixed_parameters"],dtype=float)
+                pr=Profile(old,cols,eps,N,par,quality[1],quality[0])
+                modes={j:ContinuousMode(pr,j,k,shape["modes"][str(j)]["eigenvalue"],quality[2])
+                       for j,k in zip((3,13,5),ids,strict=True)}
+                shape["reused_frozen_parameters"]=True
+                shape["reread_modes"]={str(j):v.record for j,v in modes.items()}
+            else:
+                par,pr,modes,shape=geometry(old,cols,eps,N,dom["parameters"],ids,target,quality,opt)
             result=dict(multiplier=mult,target=target,shape=shape,readings=[])
             report["targets"].append(result)
-            frozen=None
+            emit("geometry",dict(target=target,parameters=par.tolist(),indices=ids,actual_lambda=modes[5].lam))
+            save()
+            frozen=dict(prior_target["frozen_affine_material"]) if prior_target and prior_target.get("frozen_affine_material") else None
+            restored=frozen is not None
+            if restored:
+                result["frozen_affine_material"]=frozen
+                result["restored_metric_and_ray"]=True
+                save()
             for n,L,nang in actual_order:
                 g=TwoEndGrid(old,cfg,n,L)
                 g.ring(par,cols,eps,N)
                 g.install(pr,modes,opt)
                 work=RingWork(g,nang,[3,13,5],ids,Fraction(old["sigma"]))
-                data=work.data([5])
-                if not data["roots"]:
-                    raise ArithmeticError("the two-ended quartic has no resolved mixed root")
                 e3=modes[3].read(np.array([0.]))[0][0]
                 e13=modes[13].read(np.array([0.]))[0][0]
-                anchor=old_anchor if frozen is None else [frozen["physical_ratio"],frozen["q"]]
-                def key(r):
-                    k=r["x"]*e13/e3
-                    return abs(k-anchor[0])/(.001+abs(anchor[0]))+abs(np.sqrt(r["s"])-anchor[1])/.02
-                ray=min(data["roots"],key=key)
-                effective_ratio=float(ray["x"]*e13/e3)
-                if effective_ratio*anchor[0]<=0:
-                    raise ArithmeticError("the two-ended quartic leaves the original real principal ray")
-                if frozen is None:
-                    frozen=dict(q=float(np.sqrt(ray["s"])),physical_ratio=effective_ratio,
-                                primary_L2_x=float(ray["x"]),design_grid=[n,L,nang])
-                    result["frozen_affine_material"]=frozen
+                if restored and list(frozen["design_grid"])==[n,L,nang]:
+                    # The previous job completed the work defining q and x at this grid.
+                    # Read those coordinates verbatim and independently check their units.
+                    effective_ratio=float(frozen["primary_L2_x"]*e13/e3)
+                    if abs(effective_ratio-frozen["physical_ratio"])>2.e-9*max(1.,abs(effective_ratio)):
+                        raise ArithmeticError("restored equatorial and continuous L2 normalizations disagree")
+                    ray=dict(x=frozen["primary_L2_x"],s=frozen["q"]**2)
+                    rerecorded=dict(ratio=effective_ratio,q=frozen["q"],L2_x=ray["x"],received=True)
+                    reciprocity=None
+                else:
+                    data=work.data([5])
+                    if not data["roots"]:
+                        raise ArithmeticError("the piecewise two-ended quartic has no resolved mixed root")
+                    anchor=old_anchor if frozen is None else [frozen["physical_ratio"],frozen["q"]]
+                    def key(r):
+                        k=r["x"]*e13/e3
+                        return abs(k-anchor[0])/(.001+abs(anchor[0]))+abs(np.sqrt(r["s"])-anchor[1])/.02
+                    ray=min(data["roots"],key=key)
+                    effective_ratio=float(ray["x"]*e13/e3)
+                    if effective_ratio*anchor[0]<=0:
+                        raise ArithmeticError("the piecewise quartic leaves the received real ray")
+                    rerecorded=dict(ratio=effective_ratio,q=float(np.sqrt(ray["s"])),L2_x=float(ray["x"]),
+                                    all_real=[[v["x"],v["s"]] for v in data["roots"]],received=False)
+                    reciprocity=data["quartic_reciprocity"]
+                    if frozen is None:
+                        frozen=dict(q=float(np.sqrt(ray["s"])),physical_ratio=effective_ratio,
+                                    primary_L2_x=float(ray["x"]),design_grid=[n,L,nang])
+                        result["frozen_affine_material"]=frozen
+                        save()
                 value=work.one_pole(LD(frozen["primary_L2_x"]),LD(frozen["q"]))
                 stats=g.bvp_log
-                reading=dict(grid=[n,L,nang],ray_reread=dict(ratio=effective_ratio,q=float(np.sqrt(ray["s"])),
-                             L2_x=float(ray["x"]),all_real=[[v["x"],v["s"]] for v in data["roots"]]),
-                         quartic_reciprocity=data["quartic_reciprocity"],work=value,
+                reading=dict(grid=[n,L,nang],ray_reread=rerecorded,quartic_reciprocity=reciprocity,work=value,
                          physical_grams=polar_grams(work,LD(frozen["primary_L2_x"]),LD(frozen["q"])),
                          boundary_problems=len(stats),max_two_end_collocation=max(x["relative"] for x in stats),
                          max_unmodified_DCT_operator_defect=max(x["original_DCT_relative_defect"] for x in stats),
@@ -370,9 +511,12 @@ def main(old,cfg,ring,cont,out):
                      root=reread(ray,e3,e13),bvp=reading["max_two_end_collocation"]))
                 save()
         report["status"]="continuous meridian endpoints and fixed-affine-source refinements measured"
-    except (ArithmeticError,ValueError,OverflowError,StopIteration,np.linalg.LinAlgError) as e:
+    except (ArithmeticError,ValueError,RuntimeError,OverflowError,StopIteration,np.linalg.LinAlgError) as e:
         report["status"]="two-ended physical reading incomplete"
         report["error"]=repr(e)
+        if "g" in locals() and hasattr(g,"bvp_log"):
+            report["completed_boundary_problems_before_error"]=g.bvp_log
+        emit("failure",dict(status=report["status"],error=repr(e),completed=[len(t["readings"]) for t in report["targets"]]))
     raw=save()
     emit("receipt",dict(exclusive_science_ns=report["exclusive_science_ns"],summary_bytes=len(raw),
                        summary_sha256=hashlib.sha256(raw).hexdigest()))
@@ -386,5 +530,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     for k in ("static","config","ring","continuous","out"):
         p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--prior",type=Path)
     a=p.parse_args()
-    main(*(json.loads(getattr(a,k).read_text()) for k in ("static","config","ring","continuous")),a.out)
+    prev=json.loads(a.prior.read_text()) if a.prior else None
+    main(*(json.loads(getattr(a,k).read_text()) for k in ("static","config","ring","continuous")),a.out,prev)
