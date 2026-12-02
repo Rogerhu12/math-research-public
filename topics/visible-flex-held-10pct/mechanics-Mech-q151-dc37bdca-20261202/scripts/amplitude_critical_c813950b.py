@@ -202,6 +202,7 @@ class Corrector:
                          seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
                          seed_source=profile["source_commit"],seed_run=profile["run_id"])
         self.cache={}
+        self.responses={}
         self.records=[]
         seed=min((v for v in profile["samples"] if v["stable_stationary"]),
                  key=lambda v:abs(v["C_mm"]-.5*(self.c0+self.c1)))
@@ -284,26 +285,54 @@ class Corrector:
             return self.cache[key]
         m=self.model(float(h))
         resume=getattr(self.args,"resume_section",None)
+        restored=None
         if resume is not None:
             found=resume(float(c),float(h),getattr(self,"section_stage","radial_corrector"),m)
             if found is not None:
-                self.cache[key]=found
-                self.records.append(found[1])
-                return found
+                if found[1].get("revalidate_native",False):
+                    restored=found
+                else:
+                    self.cache[key]=found
+                    self.records.append(found[1])
+                    return found
         points=list(self.cache)+list(self.anchors)
-        near=min(points,key=lambda p:((p[0]-c)/(self.c1-self.c0))**2+((p[1]-h)/max(1e-10,self.h1-self.h0))**2)
+        def distance(p):
+            return ((p[0]-c)/(self.c1-self.c0))**2+((p[1]-h)/max(1e-10,self.h1-self.h0))**2
+        near=min(points,key=distance)
+        native=getattr(self.args,"native",False)
+        if native and self.cache:
+            near_native=min(self.cache,key=distance)
+            if distance(near_native)<=.35**2:
+                near=near_native
         seed=self.cache[near][0] if near in self.cache else self.anchors[near]
-        direct_native=(getattr(self.args,"native",False) and near in self.anchors and near[1]==h
-                       and abs(near[0]-c)<1e-9 and
-                       np.max(np.abs(m.constraints@seed-m.target(self.args.alpha,c/m.C0)))<1e-9)
+        target=m.target(self.args.alpha,c/m.C0)
+        projected=bool(native and near in self.cache)
+        same_anchor=(near in self.anchors and near[1]==h and abs(near[0]-c)<1e-9 and
+                     np.max(np.abs(m.constraints@seed-target))<1e-9)
+        direct_native=native and (restored is not None or projected or same_anchor)
+        initializer="compact_equilibrium"
         if direct_native:
-            x=seed.copy()
+            if restored is not None:
+                x=restored[0].copy()
+                initializer="archived_native_field_for_current_physics_check"
+            else:
+                x=seed.copy()
+                response=self.responses.get(near)
+                if projected and response is not None:
+                    x+=response*(c-near[0])
+                    initializer="native_fixed_C_sensitivity"
+                else:
+                    initializer="projected_native_neighbour" if projected else "exact_anchor"
+            x+=m._orth_correct@(target-m.constraints@x)
             r=m.record(x,self.args.alpha,c/m.C0)
-        else:
+            if not np.isfinite(r["U_J"]) or r["min_area_ratio"]<=0 or not r.get("frame_proper",True):
+                direct_native=False
+                initializer="compact_fallback_after_invalid_predictor"
+        if not direct_native:
             x,r=m.solve(self.args.alpha,c/m.C0,initial=seed,maxiter=self.cfg["max_fixed_iterations"],
                         tolerance=self.cfg["stationarity_tolerance"])
         rec=dict(C_mm=float(c),h_mm=float(h),force_N=float(r["dU_dC_N"]),U_J=r["U_J"],
-                 projected_residual=r["projected_gradient_dual_norm"],constraint_inf=r["constraint_inf"])
+                 initializer=initializer,projected_residual=r["projected_gradient_dual_norm"],constraint_inf=r["constraint_inf"])
         self.records.append(rec)
         def proper(rec):
             if "frame_proper" in rec:
@@ -317,12 +346,13 @@ class Corrector:
             ctrl=dict(kind="fixed",alpha_deg=self.args.alpha,fraction=c/m.C0)
             xs,natives,audits,tangents=polish_many(m,[x],[ctrl],cache=self.args.cache,order=rb["order"],
                     n_angle=rb["n_angle"],tolerance=self.cfg["stationarity_tolerance"],max_steps=8,
-                    stability=True,return_tangents=True,final_peak_search=False,
+                    stability=True,return_tangents=True,final_peak_search=False,native_newton_after=2,
                     **({"quadrature_config":self.quad_config} if self.quad_config is not None else {}))
             x,nat,audit=xs[0],natives[0],audits[0]
             rec.update(U_J=nat["U_J"],force_N=nat["radial_force_N"],
                        projected_residual=nat["projected_gradient_dual_norm"],
                        native_stationarity_pass=audit["native_stationarity_pass"],
+                       native_newton_directions=audit.get("native_newton_directions",0),
                        energy_and_tangent="original_span",final_peak_search=False,
                        native_quadrature_identity=nat.get("native_quadrature_identity"))
             shape=m.record(x,self.args.alpha,c/m.C0)
@@ -337,7 +367,7 @@ class Corrector:
             H=m.hessian(x)
             rec["energy_and_tangent"]="solver_quadrature"
         try:
-            diag=section_diagnostics(H,m.G,m.A,self.args.alpha,m.reference_hessian,spectrum=False)
+            diag=section_diagnostics(H,m.G,m.A,self.args.alpha,m.reference_hessian,spectrum=False,return_response=native)
             inertia=diag["section_inertia"]
         except (ArithmeticError,RuntimeError,ValueError):
             inertia=stable_tangent(H,m.constraints,m.reference_hessian)
@@ -349,6 +379,12 @@ class Corrector:
             rec["smallest_conditional_mode"]=v
             raise BranchFailure("conditional tangent lost positivity; classify transverse event independently")
         rec["k_N_per_mm"]=float(diag["d2U_dC2_N_per_mm"])
+        if native:
+            self.responses[key]=diag["dX_dC"]
+        if restored is not None:
+            rec["archived_native_recheck"]=dict(archive_state=restored[1]["archive_state"],
+                    delta_U_J=rec["U_J"]-restored[1]["U_J"],delta_force_N=rec["force_N"]-restored[1]["force_N"],
+                    delta_k_N_per_mm=rec["k_N_per_mm"]-restored[1]["k_N_per_mm"])
         if abs(c)<=1e-9*m.C0:
             force_source=nat if getattr(self.args,"native",False) else r
             rec["q_reaction_N"]=[float(force_source["dU_dqx_N"]),float(force_source["dU_dqy_N"])]
@@ -374,8 +410,9 @@ class Corrector:
         x,rec=check_fixed_minimum(m,x,self.args.alpha,1.,tolerance=self.cfg["stationarity_tolerance"],max_escapes=4)
         if not rec.get("converged") or not rec.get("stable_fixed_C"):
             return dict(passed=False,reason="could not establish independent full-amplitude equilibrium")
-        previous,anchors=self.cache,self.anchors
+        previous,anchors,responses=self.cache,self.anchors,self.responses
         self.cache={}
+        self.responses={}
         self.section_stage="independent_full_amplitude_connection"
         self.anchors={(m.C0,h):x}
         checks=[]
@@ -391,7 +428,7 @@ class Corrector:
                     h_mm=h,max_fraction_step=.05,rms_return_mm=rms,rms_gate_mm=2e-4*m.C0,points=checks,
                     scope="same field recovered from full amplitude; inward slope sign checked at sampled sections")
         finally:
-            self.cache,self.anchors=previous,anchors
+            self.cache,self.anchors,self.responses=previous,anchors,responses
             self.section_stage="radial_corrector"
 
     def fold(self):

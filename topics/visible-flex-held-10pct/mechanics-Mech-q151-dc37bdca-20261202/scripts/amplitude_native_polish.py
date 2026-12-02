@@ -13,7 +13,7 @@ from amplitude_stability import stable_tangent
 
 def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
                 tolerance=2e-5,max_steps=8,checkpoint=None,stability=True,return_tangents=False,
-                quadrature_config=None,final_peak_search=True):
+                quadrature_config=None,final_peak_search=True,native_newton_after=None):
     shapes=[np.asarray(x).copy() for x in states]
     controls=[dict(c) for c in controls]
     histories=[[] for _ in shapes]
@@ -48,12 +48,38 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
     initial=[r['U_J'] for r in records]
     initial_residual=[residual(r,c) for r,c in zip(records,controls)]
     blocked=set()
+    exact_cache={}
+    native_direction_counts=[0]*len(shapes)
+    if native_newton_after is not None and (int(native_newton_after)!=native_newton_after or native_newton_after<1):
+        raise ValueError("native_newton_after must be a positive integer")
+
+    def fill_exact(indices):
+        missing=[i for i in indices if i not in exact_cache or exact_cache[i][0] is not shapes[i]]
+        if missing:
+            from amplitude_native_tangent import native_hessian_many
+            mats=native_hessian_many(model,[shapes[i] for i in missing],cache=cache,
+                      order=order,n_angle=n_angle,quadrature_config=quadrature_config)
+            for i,mat in zip(missing,mats):
+                exact_cache[i]=(shapes[i],mat)
+
+    def needs_exact(i):
+        if native_newton_after is None:
+            return False
+        recent=[r for r in histories[i] if r.get("status")=="accepted_original_span_descent"][-native_newton_after:]
+        if not recent:
+            return False
+        if recent[-1].get("direction_tangent")=="original_span":
+            return True
+        return len(recent)==native_newton_after and recent[-1]["after_dual"]>.05*recent[0]["before_dual"]
+
     for iteration in range(max_steps):
         pending=[i for i,(r,c) in enumerate(zip(records,controls))
                  if not gate(r,c) and i not in blocked]
         if not pending:
             break
         proposals={}
+        exact={i for i in pending if needs_exact(i)}
+        fill_exact(sorted(exact))
         for i in pending:
             x,g,ctrl=shapes[i],gradients[i],controls[i]
             active=ctrl['kind']=='fixed' or bool(ctrl.get('active_zero',False))
@@ -64,7 +90,12 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
                 system=full if active else ray
             else:
                 system=full;e=None
-            step=system.direction(system.project(g),model.hessian(x))
+            if i in exact:
+                native_direction_counts[i]+=1
+                H=exact_cache[i][1]
+            else:
+                H=model.hessian(x)
+            step=system.direction(system.project(g),H)
             slope=float(g@step)
             if not np.isfinite(slope) or slope>=0:
                 blocked.add(i)
@@ -116,7 +147,8 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
                 if np.isfinite(r['U_J']) and r['U_J']<=bound and feasible and r['min_area_ratio']>1e-8:
                     histories[i].append(dict(iteration=iteration,step=t,before_J=old_energy,
                         after_J=r['U_J'],before_dual=residual(records[i],controls[i]),
-                        after_dual=residual(r,ctrl),status='accepted_original_span_descent'))
+                        after_dual=residual(r,ctrl),direction_tangent=('original_span' if i in exact else 'compact'),
+                        status='accepted_original_span_descent'))
                     shapes[i],controls[i],records[i],gradients[i]=x,ctrl,r,g
                 else:
                     rejected.append(i)
@@ -140,17 +172,16 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
     native_hessians={}
     stable_indices=[i for i,(r,c) in enumerate(zip(records,controls)) if gate(r,c)]
     if (stability or return_tangents) and stable_indices:
-        from amplitude_native_tangent import native_hessian_many
-        matrices=native_hessian_many(model,[shapes[i] for i in stable_indices],cache=cache,
-                                     order=order,n_angle=n_angle,quadrature_config=quadrature_config)
-        native_hessians=dict(zip(stable_indices,matrices))
+        fill_exact(stable_indices)
+        native_hessians={i:exact_cache[i][1] for i in stable_indices}
     for i,(x,ctrl,r) in enumerate(zip(shapes,controls,records)):
         passed=gate(r,ctrl)
         audit=dict(initial_native_energy_J=initial[i],final_native_energy_J=r['U_J'],
             initial_native_dual=initial_residual[i],final_native_dual=residual(r,ctrl),
             native_stationarity_pass=bool(passed),history=histories[i],
             controls=ctrl,hessian_quadrature_role='compact tangent for directions; original spans for final inertia',
-            original_span_energy_acceptance=True,final_peak_search=bool(final_peak_search),spatially_converged=False)
+            original_span_energy_acceptance=True,native_newton_directions=native_direction_counts[i],
+            final_peak_search=bool(final_peak_search),spatially_converged=False)
         if passed and stability:
             if ctrl['kind']=='fixed':
                 system=full

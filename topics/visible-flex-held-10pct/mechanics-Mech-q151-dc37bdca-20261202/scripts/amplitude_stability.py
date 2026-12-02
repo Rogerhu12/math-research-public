@@ -272,7 +272,7 @@ def stable_tangent(H,B,W):
                     lowest_computed_eigenvalue=v)
 
 
-def section_diagnostics(hessian,gauge_rows,amplitude_rows,alpha_deg,metric=None,spectrum=True):
+def section_diagnostics(hessian,gauge_rows,amplitude_rows,alpha_deg,metric=None,spectrum=True,return_response=False):
     H = _symmetric(hessian)
     n = H.shape[0]
     G = gauge_rows.toarray() if sp.issparse(gauge_rows) else np.asarray(gauge_rows)
@@ -295,6 +295,8 @@ def section_diagnostics(hessian,gauge_rows,amplitude_rows,alpha_deg,metric=None,
     out = dict(d2U_dq2_N_per_mm=curv.tolist(),d2U_dC2_N_per_mm=float(e@curv@e),
                sensitivity_skew_rel=float(skew),bordered_residual_rel=float(rel),
                section_inertia=stable_tangent(H,B,W))
+    if return_response:
+        out["dX_dC"]=y[:n]@e
     if spectrum:
         out["section_spectrum"] = constrained_spectrum(H,B,W)
         b1 = np.vstack((G,np.array([-e[1],e[0]])@A))

@@ -63,13 +63,28 @@ def run(a):
     completed=[]
     if a.resume and (a.resume/"output"/"seed_from_A.json").is_file():
         prior=json.loads((a.resume/"output"/"seed_from_A.json").read_text())
-        identities=("input_sha256","script_sha256","parameter_sha256","mesh","level","size","h_mm","external_initial_values")
+        identities=("input_sha256","parameter_sha256","mesh","level","size","h_mm","external_initial_values")
         if any(prior[k]!=doc[k] for k in identities):
             raise ValueError("resume source, parameters, input geometry or observation rule differs")
+        changed={k:{"prior":prior["script_sha256"].get(k),"current":v} for k,v in prov["script_sha256"].items()
+                 if prior["script_sha256"].get(k)!=v}
+        permitted={"scripts/"+s for s in ("amplitude_native_polish.py","amplitude_stability.py",
+                   "amplitude_critical_c813950b.py",Path(__file__).name)}
+        # This exact audited change releases temporaries sooner in FreeShell.__init__.
+        # Keep the rule directional and still re-evaluate every resulting native field.
+        core="scripts/amplitude_free_spline.py"
+        audited_memory_update={"prior":"5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+                               "current":"823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89"}
+        if changed.get(core)==audited_memory_update:
+            permitted.add(core)
+        if set(changed)-permitted or set(prior["script_sha256"])-set(prov["script_sha256"]):
+            raise ValueError("resume material, geometry, quadrature or trial-space source differs")
         if any(float(r["alpha_deg"])!=a.alpha for r in prior["records"]):
             raise ValueError("resume azimuth differs")
         a.states.mkdir(parents=True,exist_ok=True)
         def recover(info):
+            if Path(info["file"]).name!=info["file"]:
+                raise ValueError("resume coefficient must be an artifact basename")
             p=a.resume/"states"/info["file"]
             if not p.is_file() or digest(p)!=info["sha256"]:
                 raise ValueError("resume field checksum failed: "+info["file"])
@@ -87,9 +102,13 @@ def run(a):
                 raise ValueError("resume section bundle does not match its physical seed")
             for r in old["sections"]:
                 recover(r["state"])
-                completed.append(r)
+                item=dict(r)
+                item["requires_current_native_recheck"]=bool(changed or r.get("requires_current_native_recheck"))
+                completed.append(item)
         doc["resumed_from"]=dict(run=prior["run_id"],source=prior["source_commit"],
-                     seed_sha256=digest(a.resume/"output"/"seed_from_A.json"),verified_section_count=len(completed))
+                     seed_sha256=digest(a.resume/"output"/"seed_from_A.json"),verified_section_count=len(completed),
+                     changed_performance_scripts=changed,
+                     physics_recheck="original-span gradient, tangent and Schur for states from a different algorithm revision")
     else:
         prior_records=[]
     x=None
@@ -119,14 +138,15 @@ def run(a):
     if completed:
         write_sections()
     def lookup(c,h,stage,m):
-        matches=[r for r in completed if r.get("continuation_stage")==stage and r.get("attempt",0)==attempt
+        matches=[r for r in reversed(completed) if r.get("continuation_stage","radial_corrector")==stage and r.get("attempt",0)==attempt
                  and abs(r["C_mm"]-c)<=2e-13*m.C0 and abs(r["h_mm"]-h)<=2e-14*max(1,h)]
         if not matches:
             return None
         r=matches[0]
         if not (r["native_stationarity_pass"] and r["projected_residual"]<=cfg["stationarity_tolerance"]
                 and r["section_inertia"]["negative"]==r["section_inertia"]["near_zero"]==0
-                and r["energy_and_tangent"]=="original_span" and r.get("native_quadrature_identity")):
+                and r["energy_and_tangent"]=="original_span"
+                and (r.get("requires_current_native_recheck") or r.get("native_quadrature_identity"))):
             raise ValueError("resume record lacks a stable, stationary native section")
         info=r["state"]
         path=a.states/info["file"]
@@ -135,7 +155,10 @@ def run(a):
         v=np.load(path,allow_pickle=False)
         if v.shape!=(m.n,) or np.max(np.abs(m.constraints@v-m.target(a.alpha,c/m.C0)))>1e-8:
             raise ValueError("resume field has a different gauge or amplitude")
-        return v,{k:val for k,val in r.items() if k not in ("state","attempt")}
+        rec={k:val for k,val in r.items() if k not in ("state","attempt","requires_current_native_recheck")}
+        if r.get("requires_current_native_recheck"):
+            rec.update(revalidate_native=True,archive_state=info)
+        return v,rec
     def save_probe(v,rec,p):
         n=len(completed)
         item=dict(rec,attempt=attempt,state=save(a.states,"section_%03d"%n,v))
