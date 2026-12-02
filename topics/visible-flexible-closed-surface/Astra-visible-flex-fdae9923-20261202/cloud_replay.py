@@ -78,7 +78,7 @@ def main(args):
           numpy=np.__version__, scipy=scipy.__version__, mpmath=mpmath.__version__)), flush=True)
     def run(label, arguments, cwd=opt):
         log = work / (label + ".log")
-        print(json.dumps(dict(start=label, command=arguments)), flush=True)
+        print(json.dumps(dict(start=label, command=list(map(str, arguments)))), flush=True)
         with log.open("w") as handle:
             child = subprocess.Popen([sys.executable, "-u", *map(str, arguments)],
                                      cwd=cwd, env=env, stdout=handle, stderr=subprocess.STDOUT)
@@ -107,7 +107,7 @@ def main(args):
                          for key in ("gram", "gauss", "curvature", "branch")
                          if all(key in q for q in item["final"])}
                     del item["final"]
-                print(json.dumps(dict(stage=label, **item)), flush=True)
+                print(json.dumps(dict(item, stage=label)), flush=True)
         print(json.dumps(dict(finished=label, returncode=child.returncode,
               log_sha256=hashlib.sha256(log.read_bytes()).hexdigest())), flush=True)
         if child.returncode:
