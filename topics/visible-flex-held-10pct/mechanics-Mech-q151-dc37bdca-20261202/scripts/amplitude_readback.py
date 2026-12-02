@@ -111,9 +111,38 @@ class _Registration:
                     B_registration_area_A_mm2=self.weight)
 
 
-def _read_control(model, x, g, multipliers, fixed_residual, control, tolerance):
+class _ReferenceSpaces:
+    """Reuse the six-gauge reference factor and one orientation factor at a time."""
+
+    def __init__(self,model):
+        from amplitude_orientation import EqualitySystem
+        self.model = model
+        self.free = EqualitySystem(model,model.G)
+        self.alpha_key = None
+        self.ray = None
+        self.compliance = None
+
+    def orientation(self,alpha,direction,angular):
+        from amplitude_orientation import EqualitySystem
+        key = alpha % 180.
+        if self.alpha_key!=key:
+            self.ray = EqualitySystem(self.model,np.vstack((self.model.G,angular@self.model.A)))
+            radial = self.ray.project(direction@self.model.A)
+            self.compliance = float(radial@self.ray.tangent_solve(self.ray.reference,radial))
+            if not np.isfinite(self.compliance) or self.compliance<=0.:
+                raise ArithmeticError('singular reference compliance on the orientation ray')
+            self.alpha_key = key
+        return self.ray,self.compliance
+
+
+def _read_control(model, x, g, multipliers, fixed_residual, control, tolerance, spaces=None):
+    spaces = _ReferenceSpaces(model) if spaces is None else spaces
+    free_dual = spaces.free.residual(g)[0]
+    values = dict(gauge_only_dual_residual=float(free_dual),
+                  gauge_only_stationary_at_tolerance=bool(free_dual<=tolerance),
+                  gauge_only_stationarity_tolerance=tolerance)
     if control is None:
-        return {}
+        return values
     alpha = float(control['alpha_deg'])
     theta = np.deg2rad(2*alpha)
     direction = np.array([np.cos(theta),np.sin(theta)])
@@ -122,21 +151,15 @@ def _read_control(model, x, g, multipliers, fixed_residual, control, tolerance):
     c = float(direction@moment)
     s = float(angular@moment)
     force = float(direction@multipliers[-2:])
-    values = dict(control_kind=control['kind'],control_alpha_deg=alpha,
+    values.update(control_kind=control['kind'],control_alpha_deg=alpha,
                   control_C_mm=c,control_S_mm=s,radial_force_N=force,
                   torque_Nmm=float(2*c*(angular@multipliers[-2:])))
     if control['kind']=='fixed':
         return values
     if control['kind']!='orientation' or not isinstance(control.get('active_zero'),(bool,np.bool_)):
         raise ValueError('orientation controls require a boolean active_zero flag')
-    from amplitude_orientation import EqualitySystem
-    # Reference-dual norm on ker(G,S) for the interior. At the endpoint,
-    # use ker(G,A) plus the one-sided radial KKT force on the admissible ray.
-    ray = EqualitySystem(model,np.vstack((model.G,angular@model.A)))
-    radial_gradient = ray.project(direction@model.A)
-    compliance = float(radial_gradient@ray.tangent_solve(ray.reference,radial_gradient))
-    if not np.isfinite(compliance) or compliance<=0.:
-        raise ArithmeticError('singular reference compliance on the orientation ray')
+    # At the endpoint use the fixed section plus the one-sided radial force.
+    ray,compliance = spaces.orientation(alpha,direction,angular)
     force_tol = tolerance/np.sqrt(compliance)
     active = bool(control['active_zero'])
     dual = float(fixed_residual) if active else ray.residual(g)[0]
@@ -200,10 +223,14 @@ def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,control
                 # A progress receipt, not a completed integration certificate.
                 Path(checkpoint).write_text(json.dumps(dict(status='incomplete',completed_side=side,
                     completed_chart=chart,states=len(states),elapsed_s=time.time()-start))+'\n')
-    for r,g,x,reg,ctrl in zip(records,gradients,states,registration,controls):
+    spaces = _ReferenceSpaces(model)
+    # Group common angles for the two traversals; retain original record order.
+    indices = sorted(range(len(records)),key=lambda i: float((controls[i] or {}).get('alpha_deg',0.))%180.)
+    for i in indices:
+        r,g,x,reg,ctrl = records[i],gradients[i],states[i],registration[i],controls[i]
         residual,multipliers=model._residual(g)
         r.update(reg.result())
-        r.update(_read_control(model,x,g,multipliers,residual,ctrl,tolerance))
+        r.update(_read_control(model,x,g,multipliers,residual,ctrl,tolerance,spaces))
         r.update(face_peak_pct=max(r['outer_peak_pct'],r['inner_peak_pct']),
             face_vm_MPa=max(r['outer_vm_MPa'],r['inner_vm_MPa']),
             projected_gradient_dual_norm=float(residual),
