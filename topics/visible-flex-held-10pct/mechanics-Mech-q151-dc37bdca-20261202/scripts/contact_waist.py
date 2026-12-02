@@ -30,13 +30,15 @@ class Band:
     def __init__(self, field, exterior_sign, weights):
         self.field, self.sign, self.weights = field, exterior_sign, weights
 
-    def contribution(self, x, angle, centers, radius, penalty, stats):
+    def contribution(self, x, rotation, translation, centers, radius, penalty, stats):
         field = self.field
         jets = field.jets(x)
         surf, n, jac, offset = skin(jets, self.sign, stats['h_mm'])
-        lab = rotate_z(surf, angle)
+        rotated = surf@rotation.T
+        lab = rotated+translation
         grad_lab = np.zeros_like(lab)
-        energy = torque = 0.
+        energy = 0.
+        moment, resultant = np.zeros(3), np.zeros(3)
         center_derivative = np.zeros(2)
         for i, center in enumerate(centers):
             vector = lab-center
@@ -51,7 +53,8 @@ class Band:
             force_gradient = -(measure*density)[:,None]*unit
             grad_lab[active] += force_gradient
             center_derivative[i] -= SIGNS[i]*np.sum(force_gradient[:,1])
-            torque += np.sum(np.cross(lab[active],force_gradient)[:,2])
+            moment += np.cross(rotated[active],force_gradient).sum(axis=0)
+            resultant += force_gradient.sum(axis=0)
             energy += .5*np.dot(measure*density,delta)
             rec = stats['fingers'][i]
             rec['active_area_mm2'] += float(measure.sum())
@@ -60,13 +63,13 @@ class Band:
             rec['pressure_normal_force_N'] += float(measure@density)
         grad = np.zeros(field.size)
         if grad_lab.any():
-            g = rotate_z(grad_lab, -angle)
+            g = grad_lab@rotation
             # d(normalized(p x q)) = (I-nn.T)d(p x q)/|p x q|.
             c = offset[...,None]*(g-(g*n).sum(-1)[...,None]*n)/np.maximum(jac[...,None],1.e-16)
             f = np.zeros_like(jets)
             f[0],f[1],f[2] = g,np.cross(jets[2],c),np.cross(c,jets[1])
             grad = field.jet_adjoint(f)
-        return energy, grad, center_derivative, torque
+        return energy, grad, center_derivative, moment, resultant
 
 
 class Contact:
@@ -96,21 +99,29 @@ class Contact:
         self.rest_centers[:,1] += SIGNS*radius
         self.short_axis_skin_width_mm = float(p[0,0,1]-p[0,1,1])
 
-    def value(self, x, angle, d, penalty):
+    def value(self, x, angle, d, penalty, pose_rotation=None, translation=None):
+        rotation = rotate_z(np.eye(3),angle).T
+        if pose_rotation is not None:
+            rotation = pose_rotation@rotation
+        translation = np.zeros(3) if translation is None else translation
         centers = self.rest_centers.copy()
         centers[:,1] += SIGNS*d
         finger = dict(active_area_mm2=0.,active_nodes=0,peak_overlap_mm=0.,
                       pressure_normal_force_N=0.)
         stats = dict(h_mm=self.shell.h,fingers=[finger.copy(), finger.copy()])
-        energy, torque = 0., 0.
+        energy = 0.
+        moment, resultant = np.zeros(3), np.zeros(3)
         grad, gd = np.zeros_like(x), np.zeros(2)
         for band in self.bands:
-            e, g, c, t = band.contribution(x,angle,centers,self.radius,penalty,stats)
+            e,g,c,m,f = band.contribution(x,rotation,translation,centers,self.radius,penalty,stats)
             energy += e
             grad += g
             gd += c
-            torque += t
+            moment += m
+            resultant += f
         for i, f in enumerate(stats['fingers']):
             f['outward_center_force_N'] = float(-gd[i])
             f['center_travel_mm'] = float(d[i])
-        return energy, grad, gd, torque, stats
+        stats['pose_moment_Nmm'] = moment.tolist()
+        stats['pose_force_N'] = resultant.tolist()
+        return energy, grad, gd, float(moment[2]), stats
