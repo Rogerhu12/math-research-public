@@ -78,3 +78,11 @@ jobs:
           sha256sum "$input"
           python "$input" --spans 32 --modes 6 --iters 6 --refnu 768 --output "$RUNNER_TEMP/monotone-fitted.npz"
           sha256sum "$RUNNER_TEMP/monotone-fitted.npz"
+      - name: Refine the same closed metric with signed physical curvature constraints
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_refine.py"
+          sha256sum "$input"
+          python "$input" --start "$RUNNER_TEMP/monotone-fitted.npz" --spans 64 --modes 8 --iters 5 --cap 7.39 --output "$RUNNER_TEMP/monotone-refined.npz"
+          sha256sum "$RUNNER_TEMP/monotone-refined.npz"
