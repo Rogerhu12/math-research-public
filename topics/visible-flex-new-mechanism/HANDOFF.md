@@ -4,8 +4,8 @@
 
 ## 规矩与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-02 18:25:25 UTC / ddd70b6f38c32834c197333b221fd04ec36c6288**。
-私库最近实际终端 pull 为 **2026-12-02 19:23:50 UTC / a2242718c0273f9dccc9ecbd19b53dca5c43a1bb**；QUEUE本会话进行中。native46933736779在18:25:27真push2029d916f0d3dc7a03d05bdc0544b053d6d1eb9e。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-02 20:40:33 UTC / fa63e46c5381a043ae15ac297e4d4d1206e1c26b**。
+私库最近实际终端 pull 为 **2026-12-02 20:40:29 UTC / 361438bf73b17741799b81597d998c9e43c478f7**；QUEUE本会话进行中。native46933736779在18:25:27真push2029d916f0d3dc7a03d05bdc0544b053d6d1eb9e。
 
 最近实际public pull为19:23:52 UTC / ef25b2b02faf14f670e6a740c4c2fe7536b340f6；旧内联3316/job143680354606重放首b22冲突失败，双README立查未变，不能冒最近成功。旧a1fc/job143673436474在19:23:29同样失败，art15644361561/1083B ZIP4804f2c0…。原定下一actual pull为20:23 UTC；20:23:31两修复job仍queued/started_at=null，本轮已因runner排队延期，恢复即补实际同步，不得记作达标。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7均全文读；每pull含NFF立查，变只读diff立从新规。
 
