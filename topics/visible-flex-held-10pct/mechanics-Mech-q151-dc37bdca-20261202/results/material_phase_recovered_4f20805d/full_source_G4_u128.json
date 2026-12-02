@@ -1,0 +1,434 @@
+{
+  "schema": "q151-material-phase-release-v1",
+  "cycle_sha256": "57185964758669423096f5246b3474c7178d91d62b64f60e83ca26b401f7d86e",
+  "states_sha256": "a44231274447a3c1a6ea0146cb429d83c99061f4fb89a108322f4013e103f09f",
+  "script_sha256": {
+    "contact_material_phase_4f20805d.py": "e5388e9bf6a25514c627c68944a896e2c71a10b1373af5b91bcc7934b7a56d91",
+    "contact_readback_4f20805d.py": "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "ff894c079d6be06925096a90ab8570f370fdf68fa26683419da69146d96c3530",
+    "phase_enrichment_4f20805d.py": "0e2cd8530e81b9a6e2d97a71d04963cc303351b7ce1e589a962aa1b5b5bd6858",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "stored_field_4f20805d.py": "dc60af22bfc26de70be5ea4511d1cefb0ca3dc3910a844de76c7272d0ba3d582"
+  },
+  "physical_parameters": {
+    "cache": "/home/runner/work/_temp/q151-cache",
+    "out": "/home/runner/work/_temp/q151-output",
+    "grid_dir": "/home/runner/work/_temp/q151-grid",
+    "h": 0.6,
+    "gap": "compliant",
+    "end": "free",
+    "finger_stiffness": 1.0,
+    "radius": 10.0,
+    "penalty": 8.0,
+    "nr": 8,
+    "nt": 64,
+    "K": 6,
+    "M": 4,
+    "contact_radial": 24,
+    "contact_angular": 768,
+    "step": 10.0,
+    "angles": null,
+    "skip_release": false,
+    "gtol": 2e-05,
+    "stability": "90,180,270,360",
+    "hessian_step": 2e-05,
+    "maxiter": 1500,
+    "restarts": 3
+  },
+  "source_model_sha256": {
+    "contact_cycle_4f20805d.py": "fd1646aba5ce7c7aa4b736ce9171fa0ca51654d2a3ff63ab5ef40c745f89399a",
+    "contact_waist_4f20805d.py": "b839afeed873082cdaa15e2e2e89016f7bedb557950b219feb8d0f3ea6cacdec",
+    "free_shell_4f20805d.py": "ff894c079d6be06925096a90ab8570f370fdf68fa26683419da69146d96c3530",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "phase_map": {
+    "max_individual_extra_relative": 6.268658651355695e-14,
+    "worst_enrichment": "phase_165",
+    "force_adjoint_relative": 8.959499808725013e-14,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "geometry_input_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "variation": "Laboratory Y_beta(q,u)=Y(q,u-beta); fixed spatial skin, pad centers and finger travel. Reference forms at v+beta; current field and contact quadrature fixed at v.",
+  "scope": "Independent admissible direction for saved polar-release fields. No equilibrium solve; no projection into the original Ritz space. A positive value tests only this direction.",
+  "beta_deg": [
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5
+  ],
+  "compressed_fields_requested": true,
+  "fixed_field_transfer_checks": [
+    {
+      "coefficients_sha256": "6bd482b4beeea3e8f5a3446cff6f66f48cc08d68e3200a352ae501b2fdd56bc5",
+      "absolute_tolerance": 1e-10,
+      "raw_weight_l1": 1.2304294945950467,
+      "worst_absolute_by_jet": {
+        "Y": 2.842170943040401e-14,
+        "Yq": 2.1316282072803006e-14,
+        "Yu": 1.4210854715202004e-14,
+        "Yqq": 2.842170943040401e-14,
+        "Yqu": 2.1316282072803006e-14,
+        "Yuu": 2.842170943040401e-14
+      },
+      "evaluation": "compressed",
+      "passed": true
+    },
+    {
+      "coefficients_sha256": "93c9d7651d2a6176295df8eec31d519f7f1177b35092935441a6817a8f426c1e",
+      "absolute_tolerance": 1e-10,
+      "raw_weight_l1": 1.4213092699641615e-08,
+      "worst_absolute_by_jet": {
+        "Y": 1.4210854715202004e-14,
+        "Yq": 1.4210854715202004e-14,
+        "Yu": 1.4210854715202004e-14,
+        "Yqq": 2.842170943040401e-14,
+        "Yqu": 1.4210854715202004e-14,
+        "Yuu": 1.4210854715202004e-14
+      },
+      "evaluation": "compressed",
+      "passed": true
+    }
+  ],
+  "levels": [
+    {
+      "quadrature": {
+        "nr": 8,
+        "nt": 128,
+        "order": 4,
+        "source_knots": true,
+        "contact_radial_panels": 8,
+        "contact_angular_nodes": 384,
+        "natural_area_mm2": 85842.52356005686,
+        "resumed_blocks": 0,
+        "total_blocks": 3452
+      },
+      "states": [
+        {
+          "sampled_reference_jacobian_relative_change": [
+            7.344477248594217e-10,
+            3.6720737561779515e-10,
+            0.0,
+            3.672074866400976e-10,
+            7.344477248594217e-10
+          ],
+          "path": [
+            {
+              "beta_deg": -0.5,
+              "membrane_J": 0.0022431526021238295,
+              "bending_J": 0.07671789728230258,
+              "contact_J": 0.0006503096534714145,
+              "finger_J": 0.0366721920980808,
+              "total_potential_J": 0.11628355163597863,
+              "delta_J": {
+                "membrane_J": -4.2241202353934833e-16,
+                "bending_J": -3.7561130911687053e-06,
+                "contact_J": -1.3561572118823422e-17,
+                "finger_J": 0.0
+              },
+              "delta_total_J": -3.7561130916046787e-06
+            },
+            {
+              "beta_deg": -0.25,
+              "membrane_J": 0.002243152602124136,
+              "bending_J": 0.07672071431530932,
+              "contact_J": 0.000650309653471425,
+              "finger_J": 0.0366721920980808,
+              "total_potential_J": 0.11628636866898569,
+              "delta_J": {
+                "membrane_J": -1.1304376475435857e-16,
+                "bending_J": -9.390800843502246e-07,
+                "contact_J": -3.4653241680864725e-18,
+                "finger_J": 0.0
+              },
+              "delta_total_J": -9.390800844667337e-07
+            },
+            {
+              "beta_deg": 0.0,
+              "membrane_J": 0.0022431526021242454,
+              "bending_J": 0.07672165339539377,
+              "contact_J": 0.0006503096534714281,
+              "finger_J": 0.0366721920980808,
+              "total_potential_J": 0.11628730774907026,
+              "delta_J": {
+                "membrane_J": 0.0,
+                "bending_J": 0.0,
+                "contact_J": 0.0,
+                "finger_J": 0.0
+              },
+              "delta_total_J": 0.0
+            },
+            {
+              "beta_deg": 0.25,
+              "membrane_J": 0.002243152602124111,
+              "bending_J": 0.07672071445315069,
+              "contact_J": 0.000650309653471425,
+              "finger_J": 0.0366721920980808,
+              "total_potential_J": 0.11628636880682704,
+              "delta_J": {
+                "membrane_J": -1.3669480130671137e-16,
+                "bending_J": -9.38942242721386e-07,
+                "contact_J": -3.437966414596885e-18,
+                "finger_J": 0.0
+              },
+              "delta_total_J": -9.389422428615188e-07
+            },
+            {
+              "beta_deg": 0.5,
+              "membrane_J": 0.002243152602123809,
+              "bending_J": 0.07671789755797788,
+              "contact_J": 0.0006503096534714146,
+              "finger_J": 0.0366721920980808,
+              "total_potential_J": 0.1162835519116539,
+              "delta_J": {
+                "membrane_J": -4.4218663782119597e-16,
+                "bending_J": -3.755837415906808e-06,
+                "contact_J": -1.3556053490889396e-17,
+                "finger_J": 0.0
+              },
+              "delta_total_J": -3.7558374163625507e-06
+            }
+          ],
+          "derivatives": [
+            {
+              "halfwidth_deg": 0.25,
+              "slope_Nm": {
+                "membrane": -2.710209151118913e-15,
+                "bending": 1.5795487147319593e-08,
+                "contact": 3.134967623825341e-18,
+                "finger": 0.0
+              },
+              "slope_total_Nm": 1.579548444024541e-08,
+              "curvature_Nm_per_rad": {
+                "membrane": -1.3117493608129725e-11,
+                "bending": -0.09864293793239225,
+                "contact": -3.6259465857294716e-13,
+                "finger": 0.0
+              },
+              "curvature_total_Nm_per_rad": -0.09864293794587234
+            },
+            {
+              "halfwidth_deg": 0.5,
+              "slope_Nm": {
+                "membrane": -1.133001939848991e-15,
+                "bending": 1.579502902287746e-08,
+                "contact": 3.1619408932267147e-19,
+                "finger": 0.0
+              },
+              "slope_total_Nm": 1.5795027890191713e-08,
+              "curvature_Nm_per_rad": {
+                "membrane": -1.1353239902904193e-11,
+                "bending": -0.09864111530240574,
+                "contact": -3.5608765419522536e-13,
+                "finger": 0.0
+              },
+              "curvature_total_Nm_per_rad": -0.09864111531411507
+            }
+          ]
+        },
+        {
+          "sampled_reference_jacobian_relative_change": [
+            7.344477248594217e-10,
+            3.6720737561779515e-10,
+            0.0,
+            3.672074866400976e-10,
+            7.344477248594217e-10
+          ],
+          "path": [
+            {
+              "beta_deg": -0.5,
+              "membrane_J": 4.5996910839454786e-17,
+              "bending_J": 1.7643897284004578e-05,
+              "contact_J": 0.0,
+              "finger_J": 3.3126010927730533e-18,
+              "total_potential_J": 1.764389728405389e-05,
+              "delta_J": {
+                "membrane_J": 2.5218179229924764e-17,
+                "bending_J": 1.764389728400439e-05,
+                "contact_J": 0.0,
+                "finger_J": 0.0
+              },
+              "delta_total_J": 1.764389728402961e-05
+            },
+            {
+              "beta_deg": -0.25,
+              "membrane_J": 2.7098371424786567e-17,
+              "bending_J": 4.411217320140086e-06,
+              "contact_J": 0.0,
+              "finger_J": 3.3126010927730533e-18,
+              "total_potential_J": 4.411217320170497e-06,
+              "delta_J": {
+                "membrane_J": 6.319639815256458e-18,
+                "bending_J": 4.411217320139848e-06,
+                "contact_J": 0.0,
+                "finger_J": 0.0
+              },
+              "delta_total_J": 4.411217320146168e-06
+            },
+            {
+              "beta_deg": 0.0,
+              "membrane_J": 2.077873160953007e-17,
+              "bending_J": 2.3713241158882427e-19,
+              "contact_J": 0.0,
+              "finger_J": 3.3126010927730533e-18,
+              "total_potential_J": 2.432846511389195e-17,
+              "delta_J": {
+                "membrane_J": 0.0,
+                "bending_J": 0.0,
+                "contact_J": 0.0,
+                "finger_J": 0.0
+              },
+              "delta_total_J": 0.0
+            },
+            {
+              "beta_deg": 0.25,
+              "membrane_J": 2.711008659379534e-17,
+              "bending_J": 4.411216307063587e-06,
+              "contact_J": 0.0,
+              "finger_J": 3.3126010927730533e-18,
+              "total_potential_J": 4.41121630709401e-06,
+              "delta_J": {
+                "membrane_J": 6.3313549842653046e-18,
+                "bending_J": 4.411216307063337e-06,
+                "contact_J": 0.0,
+                "finger_J": 0.0
+              },
+              "delta_total_J": 4.411216307069669e-06
+            },
+            {
+              "beta_deg": 0.5,
+              "membrane_J": 4.6020344744494343e-17,
+              "bending_J": 1.7643895258219554e-05,
+              "contact_J": 0.0,
+              "finger_J": 3.3126010927730533e-18,
+              "total_potential_J": 1.764389525826889e-05,
+              "delta_J": {
+                "membrane_J": 2.5241613134964232e-17,
+                "bending_J": 1.7643895258219314e-05,
+                "contact_J": 0.0,
+                "finger_J": 0.0
+              },
+              "delta_total_J": 1.7643895258244555e-05
+            }
+          ],
+          "derivatives": [
+            {
+              "halfwidth_deg": 0.25,
+              "slope_Nm": {
+                "membrane": 1.342459480978767e-18,
+                "bending": -1.1609001680514906e-10,
+                "contact": 0.0,
+                "finger": 0.0
+              },
+              "slope_total_Nm": -1.1609001546268959e-10,
+              "curvature_Nm_per_rad": {
+                "membrane": 6.644922569893695e-13,
+                "bending": 0.4633974581430362,
+                "contact": 0.0,
+                "finger": 0.0
+              },
+              "curvature_total_Nm_per_rad": 0.46339745814370065
+            },
+            {
+              "halfwidth_deg": 0.5,
+              "slope_Nm": {
+                "membrane": 1.3426638562718544e-18,
+                "bending": -1.1606893514759917e-10,
+                "contact": 0.0,
+                "finger": 0.0
+              },
+              "slope_total_Nm": -1.1606893380493531e-10,
+              "curvature_Nm_per_rad": {
+                "membrane": 6.625989071829268e-13,
+                "bending": 0.4633719577420362,
+                "contact": 0.0,
+                "finger": 0.0
+              },
+              "curvature_total_Nm_per_rad": 0.4633719577426988
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "release_index": 1,
+      "from_index": 9,
+      "theta_deg": 90.0,
+      "x_sha256": "6bd482b4beeea3e8f5a3446cff6f66f48cc08d68e3200a352ae501b2fdd56bc5",
+      "native_membrane_J": 0.0022838075000024306,
+      "native_bending_J": 0.07267912112547034,
+      "native_contact_J": 0.0006416956552032822,
+      "native_finger_J": 0.0366721920980808,
+      "native_total_potential_J": 0.11227681637875685,
+      "native_stationary": true,
+      "phase_step_comparisons": [
+        {
+          "slope_total_Nm": {
+            "coarse": 1.5795027890191713e-08,
+            "fine": 1.579548444024541e-08,
+            "absolute_difference": 4.565500536963807e-13,
+            "relative_difference": 2.890383358760014e-05,
+            "quiet_floor": 1e-08,
+            "passes": true
+          },
+          "curvature_total_Nm_per_rad": {
+            "coarse": -0.09864111531411507,
+            "fine": -0.09864293794587234,
+            "absolute_difference": 1.8226317572700435e-06,
+            "relative_difference": 1.8477062780410735e-05,
+            "quiet_floor": 1e-07,
+            "passes": true
+          }
+        }
+      ],
+      "quadrature_comparisons": [],
+      "engineering_release_endpoint_accepted": false
+    },
+    {
+      "release_index": 3,
+      "from_index": 36,
+      "theta_deg": 360.0,
+      "x_sha256": "93c9d7651d2a6176295df8eec31d519f7f1177b35092935441a6817a8f426c1e",
+      "native_membrane_J": 2.084172016420677e-17,
+      "native_bending_J": 2.2635470339937987e-19,
+      "native_contact_J": 0.0,
+      "native_finger_J": 3.3126010927730533e-18,
+      "native_total_potential_J": 2.4380675960379203e-17,
+      "native_stationary": true,
+      "phase_step_comparisons": [
+        {
+          "slope_total_Nm": {
+            "coarse": -1.1606893380493531e-10,
+            "fine": -1.1609001546268959e-10,
+            "absolute_difference": 2.108165775427489e-14,
+            "relative_difference": null,
+            "quiet_floor": 1e-08,
+            "passes": true
+          },
+          "curvature_total_Nm_per_rad": {
+            "coarse": 0.4633719577426988,
+            "fine": 0.46339745814370065,
+            "absolute_difference": 2.5500401001854467e-05,
+            "relative_difference": 5.5029220712614985e-05,
+            "quiet_floor": 1e-07,
+            "passes": true
+          }
+        }
+      ],
+      "quadrature_comparisons": [],
+      "engineering_release_endpoint_accepted": false
+    }
+  ],
+  "integration_signature": "20184b8fe4b53dae0d85f8eaf30161dec229926b34834a5acf13622455a15401"
+}

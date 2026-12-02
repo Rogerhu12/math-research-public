@@ -709,6 +709,42 @@ python scripts/contact_phase_controls_summary_4f20805d.py \
   --out "$Q151_OUT/phase-controls" --verify-directory results
 ```
 
-前两项核官方小回执、压缩独立读场及原始成员摘要，不重新下载大工件或积分壳；后一项再现两条H150/0.6 mm手持5°相位试形对照与Q2接触半格释放表。H010的原始结果在运行46931697963、工件15660233200，完整SHA见 `SOURCE_MANIFEST.json` 和相应汇总。新Python入口尚无实际执行回执，不与已完成的原生产/独立读场混称。
+前两项核官方小回执、压缩独立读场及原始成员摘要，不重新下载大工件或积分壳；后一项再现两条H150/0.6 mm手持5°相位试形对照与Q2接触半格释放表。H010的原始结果在运行46931697963、工件15660233200，完整SHA见 `SOURCE_MANIFEST.json` 和相应汇总。这些Python入口随后已由本地九项套件实际执行；初次失败与修复后回执均保留，见下段。
 
-`software_receipt_checks_4f20805d.py --out "$Q151_OUT/software"` 把上述及原L1/L2、固定指距前缀后处理组成五项闭集软件核验。参数清单 `parameters/software_receipt_checks_4f20805d.json` 按SHA冻结55个小源文件/输入；各项复制到独立临时目录，单线程、低优先级，整个入口限23秒并逐项保存退出码。没有网络、物理求解或新场积分，源输入缺失/内存不足/超时与真实失败分别记录。它只为实际执行后提供可核软件证据，当前为已备入口；未挂入其他会话的活动发布器。
+`software_receipt_checks_4f20805d.py --out "$Q151_OUT/software"` 把上述及原L1/L2、固定指距前缀后处理组成五项闭集软件核验。参数清单 `parameters/software_receipt_checks_4f20805d.json` 按SHA冻结55个小源文件/输入；各项复制到独立临时目录，单线程、低优先级，整个入口限23秒并逐项保存退出码。没有网络、物理求解或新场积分，源输入缺失/内存不足/超时与真实失败分别记录。它已在下列本地套件中实际通过五个内部检查；未挂入其他会话的活动发布器。
+
+#### 2026-12-03 07:38 恢复后的实际本地核验
+
+执行环境于23:20:42 UTC恢复后，使用Python3.12.16、NumPy2.3.5、SciPy1.17.0及单线程BLAS，在独立临时目录执行现存读取器。没有重新求已经保存的平衡场。公开库实际pull恢复到最新main，私库丢失的临时git元数据也以部分克隆重建；三份README的blob均未变。实际拉取与失败重试分列在 `results/rules_refresh_events_4f20805d.json`，API观察不冒称pull。
+
+```bash
+python scripts/software_suite_4f20805d.py --out /tmp/q151-software-suite
+python scripts/contact_zero_yaw_4f20805d.py --check
+```
+
+套件由原五项小表、严格yaw零能16组合、0.2mm完整加载/释放覆盖、324个双厚度比较以及F90制造例组成，共九项。原35d255e源码首跑为8/9：Q2旧哈希表使用完整运行路径，读取器却查裸文件名。修正为按唯一basename查找、更新签名清单后，九项实际全部通过，耗时8.7534秒；物理数值和父状态未改。[环境与补丁身份](results/software_local_4f20805d/environment.json) · [首轮回执](results/software_local_4f20805d/first/software_suite_4f20805d.json) · [修复后回执](results/software_local_4f20805d/corrected/software_suite_4f20805d.json)。双厚度324×23列数值逐项差为零；制造例故意保留一个近零导数100%点相对失败，能量主门通过、过低参考被拒，积分导数缺陷约2.776e−16。
+
+零能表由原几何界和刚体不变性解析计算，`--check`先核三份原始来源Git blob，再逐字再现16行CSV及JSON；不把它计为16次数值循环。源码与参数见 `scripts/contact_zero_yaw_4f20805d.py`、`parameters/contact_zero_yaw_4f20805d.json`。第八冻结源码9128d048的轴角制造例也实际通过：自由/同步势能梯度绝对缺陷至多2.27e−9，轴角至多1.31e−16rad，三平移接触Hessian缺陷4.53e−10。[真实回执](results/software_local_4f20805d/source8_yaw_formula.json)与[29份冻结模块](results/software_local_4f20805d/source8_yaw_closure.json)只检查软件，不替代原场几何或壳稳定性。
+
+独立软件工作流 `.github/workflows/mechanics-q151-software-4f20805d.yml` 于25a395736d18a65e0110ca4cfd3cf3ff9fc6c3f2备好，触发路径是本工程的 `parameters/software_checks_request_4f20805d.json`。本地已经完成所需检查，故未创建此请求、未触发额外软件作业。发布器只允许本会话小回执，保持pull/rebase和规则检查；没有修改另一会话的活动发布器。
+
+**中断前的材料滑移积分完整保留。** 两份原始JSON的全部3452、88/180个积分块已经完成。恢复它们只校验原字节、原工件与读取器身份，并从原总能重建二阶差；没有重复积分。当前正式汇总带d7da几何身份门，实际命令为：
+
+```bash
+python scripts/contact_material_phase_summary_4f20805d.py \
+  --uniform results/material_phase_recovered_4f20805d/independent_nr16_nr32.json \
+  --source results/material_phase_recovered_4f20805d/full_source_G4_u128.json \
+  --observed results/material_phase_observed_4f20805d.json \
+  --phase-reference results/runs/46709564962/phase-fine/phase_summary_n512_g4.json \
+  --parameters parameters/contact_material_phase_4f20805d.json \
+  --producer-receipt results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json \
+  --out /tmp/q151-material-summary.json --csv /tmp/q151-material-summary.csv
+```
+
+已存原结果是 [JSON](results/material_phase_recovered_4f20805d/material_phase_summary.json)及[20行CSV](results/material_phase_recovered_4f20805d/material_phase_summary.csv)，SHA分别bccd2435…与8bdc6ac7…。完整原参数、三个几何输入、源模块、父场与结果摘要见[方向稳定性说明](notes/MATERIAL_SLIDING_RECOVERY_4f20805d.md)。90°处负曲率的角步及独立积分差均小于2%，排除这一原L1保存场是自由局部极小；不确定实际释放终点，不验收完整手持循环。
+
+**K21原场的两项只读计算已完成。** 第十adc76289的96×256、192×512积分实际读回同一原K21中心：[原JSON](results/free_shell_fold_K21_frozen_readback_4f20805d.json)、[误差与范围](notes/AMPLITUDE_K21_INDEPENDENT_4f20805d.md)。没有改变W、材料环或原系数；两级能量与应变差至多0.1470%，径向反力仍比原生根大，不能据此接受新的折叠根。
+
+第十一bbace8f9的Schur导数核验也已实际执行，耗时293.177秒、峰RSS409800KiB，零次截面求解。主要2%导数门通过；近零径向刚度仍保留点相对误差失败。[原JSON](results/free_shell_fold_K21_schur_readback_4f20805d.json) · [完整解释](notes/AMPLITUDE_K21_SCHUR_4f20805d.md)。随后用原31436b6a Newton入口开启同一48×128积分及同一材料环的K25/M5真实松弛，区别于原云端64×128 K25任务；新空间须实际平衡、括住谷/峰并作相邻核对，导数测试本身不是新临界厚度。
+
+0.6mm/F90的25个实际保存场另由本地修正版2089b5cb…计算连续分段能量上界，参数仍为原两积分级及16段内细分。它与冻结第十一批的原代码分别记来源，正在执行，不预写能垒结论；参考规定族能量只复用既有已验值。

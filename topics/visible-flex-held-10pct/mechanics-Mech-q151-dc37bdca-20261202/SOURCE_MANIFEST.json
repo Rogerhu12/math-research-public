@@ -19,7 +19,7 @@
       "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
-  "metric_relative_bound_source_R153": 5.590867e-7,
+  "metric_relative_bound_source_R153": 5.590867e-07,
   "source_is_finite_numeric_geometry": true,
   "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
   "first_mechanics_run": 46709564962,
@@ -662,7 +662,7 @@
     "session": "Mech-q151-4f20805d-20261202",
     "report_section": 11,
     "source_recovery": "notes/SOURCE_RECOVERY_4f20805d.md",
-    "stationarity_gate": 0.00002,
+    "stationarity_gate": 2e-05,
     "adjacent_relative_gate": 0.02,
     "hand_model": {
       "geometry": "fixed spatial spherical pads; unilateral normal and frictionless tangential contact",
@@ -690,7 +690,7 @@
       "inherited_H150_normal_tube_radius_lower_mm": 18.73251607837,
       "inherited_geometry_scope": "Reuse R152/R154 complete marked-surface normal-tube bound and exact strictly convex equator. No new reach calculation."
     },
-    "working_report_commit": "0d981bb62d946b0f9ef415e4087ec286fe349328",
+    "working_report_commit": "9647798ce5b88b40981592b61033432fc0da5651",
     "smoke_receipt": "results/runs/46929352562/extension-1-free-paths-checkpoint-reader-smoke/output/free_paths_run.json",
     "provisional_plots": [
       "figures/q151_contact_loads_L1_4f20805d.png",
@@ -703,7 +703,7 @@
     "phase_trial_space_audit": "results/phase_basis_sampler_4f20805d.json",
     "phase_window_audit": "results/phase_window_h020_4f20805d.json",
     "rejected_raw_snapshot_spacing_deg": 2.5,
-    "independent_extra_transfer_relative_gate": 1e-7,
+    "independent_extra_transfer_relative_gate": 1e-07,
     "selected_contact_readback": "results/contact_footprint_selected_4f20805d.json.gz",
     "coarse_release_countercheck": "results/contact_release_stagger_L1_4f20805d.json",
     "next_request": "parameters/extension_jobs_4f20805d_eleventh.json",
@@ -718,9 +718,52 @@
       "note": "notes/MATERIAL_SLIDING_RELEASE_4f20805d.md",
       "archive_recovery": "scripts/contact_material_archive_4f20805d.py",
       "summary": "scripts/contact_material_phase_summary_4f20805d.py",
-      "complete_original_readback_archival_status": "Local recovery was interrupted again; signed-archive reproduction is prepared. Do not infer missing full JSON hashes from observed values.",
+      "complete_original_readback_archival_status": "Both complete original local integrations survived the interruption and were recovered byte for byte; no reintegration was performed.",
       "summary_geometry_gate_commit": "d7da6fde83c37266dae2519cb85c05ce55edbf65",
-      "summary_geometry_gate_scope": "After run 8 returns, re-run only the current small summary against the produced records to apply the direct original geometry-hash gate; do not repeat physical integrations."
+      "summary_geometry_gate_scope": "Actual local d7da summary execution passed against the recovered complete original reports; no reintegration.",
+      "recovered_files": [
+        {
+          "path": "results/material_phase_recovered_4f20805d/independent_nr16_nr32.json",
+          "bytes": 48912,
+          "sha256": "fce616d827e3c4def325557c9ab71d914b07c2728f023066fa5ad7a1b2e5d6a4"
+        },
+        {
+          "path": "results/material_phase_recovered_4f20805d/full_source_G4_u128.json",
+          "bytes": 16168,
+          "sha256": "2e878f823841a4a9b784a195cff1483c61d398e95925beca0027b67882a45cf3"
+        },
+        {
+          "path": "results/material_phase_recovered_4f20805d/recovery_check.json",
+          "bytes": 4535,
+          "sha256": "bc98b85069e898379ab31e2af1f78c860a85555cd496ee5a5149277cfb522b1c"
+        }
+      ],
+      "recovered_note": "notes/MATERIAL_SLIDING_RECOVERY_4f20805d.md",
+      "recovered_reader": {
+        "path": "scripts/contact_material_phase_4f20805d.py",
+        "bytes": 18293,
+        "sha256": "e5388e9bf6a25514c627c68944a896e2c71a10b1373af5b91bcc7934b7a56d91"
+      },
+      "recovered_parameters": {
+        "path": "parameters/contact_material_phase_4f20805d.json",
+        "bytes": 1796,
+        "sha256": "1a5ce570448fab54af10821352dd7516d1653b9b08dfd500310abd96de8251fa"
+      },
+      "directional_convergence": {
+        "at_theta_deg": 90,
+        "curvature_source_G4_Nm_per_rad": -0.09864293794587234,
+        "uniform16_to32_relative": 0.0095446117848,
+        "uniform32_to_full_source_relative": 0.0025374229015,
+        "scope": "Resolved negative directional curvature of the actual saved L1 polar-release field; not a new equilibrium or complete-cycle acceptance."
+      },
+      "actual_summary_json": {
+        "path": "results/material_phase_recovered_4f20805d/material_phase_summary.json",
+        "sha256": "bccd24359b66799c69f4bcc927b11b165cacd6316e3f2bd77f2d7009ae801ab6"
+      },
+      "actual_summary_csv": {
+        "path": "results/material_phase_recovered_4f20805d/material_phase_summary.csv",
+        "sha256": "8bdc6ac7cf9b3263b8fb41cd156fea1dae3a544b21cd87afd4cc8f8f1f429fe2"
+      }
     },
     "additional_requests": [
       {
@@ -775,13 +818,12 @@
       }
     ],
     "rule_api_check_during_executor_outage": {
-      "utc": "2026-12-02T21:57:07Z",
+      "at_utc": "2026-12-02T23:21:00Z",
       "public_root_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
-      "public_topic_blob": "97184886944bc839ebc52d95162523125f9608c8",
+      "topic_blob": "97184886944bc839ebc52d95162523125f9608c8",
       "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-      "rules_changed": false,
-      "actual_git_pull": false,
-      "executor_retry": "No usable execution environment at 21:57 UTC; actual two-repository pull recovery remains queued."
+      "changed": false,
+      "scope": "API observation, distinct from the restored actual terminal pulls below."
     },
     "phase_origin_control_note": {
       "path": "notes/AMPLITUDE_ZERO_PHASE_4f20805d.md",
@@ -824,7 +866,26 @@
       "scope": "Native fold bracket passed. Spatial and independent-quadrature acceptance remain unresolved.",
       "prepared_readback_parameters": "parameters/free_shell_fold_K21_readback_4f20805d.json",
       "readback_activated": true,
-      "readback_run_id": 46978155586
+      "readback_run_id": 46978155586,
+      "independent_local_readback": {
+        "path": "results/free_shell_fold_K21_frozen_readback_4f20805d.json",
+        "bytes": 7763,
+        "sha256": "b2229d9ea82287165af2e4cc9e364ecbc0516b18623f0da14df7e7880ef58c62"
+      },
+      "independent_local_note": "notes/AMPLITUDE_K21_INDEPENDENT_4f20805d.md",
+      "independent_local_scope": "Original archived center only, actual source adc76289, no fold re-solve. Both fixed-C projected gradients pass; all energy and strain changes between 96x256 and 192x512 are below 0.147 percent. Radial reaction/one-percent-thickness bracket margins are 18.8595 and 8.5291 percent; no spatial h_c acceptance.",
+      "schur_readback": {
+        "path": "results/free_shell_fold_K21_schur_readback_4f20805d.json",
+        "sha256": "e08128d27a847e458307db7bab6ea1b26aaa55fbe327c34c4df68ba03f3698b4",
+        "source_commit": "bbace8f92bd9bd7523cf9f1bff3203117b667051",
+        "elapsed_seconds": 293.177,
+        "peak_RSS_KiB": 409800,
+        "new_equilibrium_solves": 0,
+        "primary_derivative_gate_passed": true,
+        "all_pointwise_relative_gates_passed": false,
+        "scope": "Fixed original 700-dimensional transverse section. Near-zero r_C retains a 73.93 percent point-relative failure; extrapolated absolute Schur defect is 1.337e-11 N/mm. No new h_c inferred.",
+        "note": "notes/AMPLITUDE_K21_SCHUR_4f20805d.md"
+      }
     },
     "prepared_recovery_tools": {
       "fold_resume": {
@@ -842,8 +903,20 @@
       "fold_newton": {
         "script": "scripts/amplitude_fold_newton_4f20805d.py",
         "commit": "31436b6aee6ded0389877eb5fade28266c60724d",
-        "activated": false,
-        "scope": "Prepared nested actual-equilibrium 2D Newton continuation, contingent on read-only Schur derivative check and actual parent checkpoint. No new fold values."
+        "activated": true,
+        "scope": "Prepared nested actual-equilibrium 2D Newton continuation, contingent on read-only Schur derivative check and actual parent checkpoint. No new fold values.",
+        "actual_local_target": {
+          "grid": [
+            48,
+            128,
+            25,
+            5
+          ],
+          "same_original_material_ring": true,
+          "original_whitener_construction_and_seed_h_mm": 0.0264,
+          "state": "started, no computed root yet",
+          "scope": "A new spatial level at original quadrature; distinct from the existing cloud K25 at64x128. All real equilibrium/bracket checks remain required."
+        }
       }
     },
     "observed_L2_fixed_prefixes": {
@@ -905,7 +978,7 @@
     "observed_phase_controls_reproducer": {
       "script": "scripts/contact_phase_controls_summary_4f20805d.py",
       "commit": "12ddc12b715b340173c90c7d4546be263ed608e6",
-      "scope": "Hash-check and reproduce both H060 family5 comparisons and Q2 contact-offset release tables. Actual V8 summaries exist; new Python entry has not executed."
+      "scope": "Actual local Python execution passed after unique-basename lookup repaired the historical absolute Q2 hash keys; original failed receipt is retained. Physical results and production histories are unchanged."
     },
     "observed_K17_H010_full_paths": {
       "run_id": 46931697963,
@@ -936,21 +1009,167 @@
     "free_path_identity_reproducer": {
       "script": "scripts/free_paths_verify_observed_4f20805d.py",
       "commit": "af65c504c7541408309c1e1cfae93c22e3f40623",
-      "scope": "Both H010 and H060 small readback audits, using original published members/hashes; no field solve or new quadrature. Python execution pending."
+      "scope": "Both H010 and H060 small readback audits were actually reproduced in the local suite; original published members/hashes only, no field solve or new quadrature."
     },
     "readonly_software_check_set": {
       "script": "scripts/software_receipt_checks_4f20805d.py",
       "script_commit": "9a15284debf6aa8a50c83722fed8b2e8cc9ac43e",
-      "script_sha256": "b1db1f542e065000bd45465fceb1e112c323e1ff19577469b1d290edc88f0063",
+      "script_sha256": "0dcd2b28e44bef5936661732af1c9b0cb4e68e0e0bc5da60229a1ea0a770411a",
       "parameters": "parameters/software_receipt_checks_4f20805d.json",
-      "parameters_sha256": "59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe",
-      "status": "Prepared and statically reviewed; no Python execution receipt. Not attached to another session's active publisher.",
+      "parameters_sha256": "bba2907c57943ee90a5277d6da9f1a0e5bcd63b01df017893264ce493833c9a9",
+      "status": "Actual local Python execution: all five internal checks pass; initial Q2 lookup failure is separately preserved.",
       "scope": "Five bounded, isolated, hash-pinned small-output checks only; no geometry arrays, new equilibrium or integration."
     },
     "meridional_resolution_note": {
       "path": "notes/AMPLITUDE_MERIDIONAL_RESOLUTION_4f20805d.md",
       "commit": "422dc6ec9b10ea6f3402a8001ccdc431281ce6ee",
       "scope": "Reuse actual lower-order diagnostics; no new candidate accepted and no extrapolation to h_c=0."
+    },
+    "working_report_scope": "Last separately committed report before local recovery addendum; the next ordinary commit includes actual local receipts. Accepted original sections and other sessions are preserved.",
+    "executor_recovery": {
+      "observed_utc": "2026-12-02T23:20:42Z",
+      "local_modifications_preserved": true,
+      "public_actual_pull_utc": "2026-12-02T23:30:20.796109Z",
+      "public_origin_main": "12d9349524",
+      "private_actual_pull_utc": "2026-12-02T23:29:25.618924Z",
+      "private_main": "0e363e5073cd690ed2ba655e879949929588104e",
+      "rule_blobs_unchanged": true,
+      "scope": "Private partial clone metadata in wiped temporary storage was reconstructed, then a missing shallow ancestor was recovered before successful pull. Public non-fast-forward pushes are rebased and retried; no force push."
+    },
+    "analytic_zero_yaw_branch": {
+      "classification": "Analytical consequence of the accepted geometry and the specified zero-preload frictionless yaw-only model; not a numerical continuation or an empirical play test.",
+      "note": "notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md",
+      "source_script": {
+        "path": "scripts/contact_zero_yaw_4f20805d.py",
+        "bytes": 6752,
+        "sha256": "2d4d51f58208f2be462ea2eae84310b580bbf49d8a1b1861622984971132047c"
+      },
+      "parameters": {
+        "path": "parameters/contact_zero_yaw_4f20805d.json",
+        "bytes": 1454,
+        "sha256": "c11f2d31f8864deba8c30960f8b2a638badb8c0f199fc4f9b76231416573d2b9"
+      },
+      "json": {
+        "path": "results/contact_zero_yaw_4f20805d.json",
+        "bytes": 17853,
+        "sha256": "10a517eda48ee7d5fd8b1f5c806bbd9feb5b51e5471af5ff1c1c67c99f582be5"
+      },
+      "csv": {
+        "path": "results/contact_zero_yaw_4f20805d.csv",
+        "bytes": 3214,
+        "sha256": "4312892e4e90381b020fb05294004e6d3ad7faaed852ab05ff7ab1fe4e37be69"
+      },
+      "combinations": 16,
+      "existence": "A continuous strictly monotone 0 to 360 degree and reverse rigid natural-A branch, leaving both fingers, exists for all four requested h, both gap laws and both lower-end controls. It attains the nonnegative potential minimum zero, with zero shell strain and force.",
+      "selection_limit": "Existence and global minimum do not select a unique local held-contact history. Releasing either hand can leave the current natural-A pose.",
+      "python_check": {
+        "path": "results/software_local_4f20805d/zero_yaw_python.json",
+        "bytes": 1249,
+        "sha256": "48bd5320891d010f8d77f877f4d6e24208adf35c81439bd73358889cba3dab9f"
+      }
+    },
+    "software_suite_local": {
+      "script": {
+        "path": "scripts/software_suite_4f20805d.py",
+        "bytes": 11563,
+        "sha256": "ddcd79956f7c27e19b5a40e142d223810f027b63455bbb276f9bf88fb972928d"
+      },
+      "parameters": {
+        "path": "parameters/software_suite_4f20805d.json",
+        "bytes": 9998,
+        "sha256": "efb83473878fa45b4eb8ffb14d957538cddbe66626db721e139fd9ef7172c024"
+      },
+      "base_source_commit": "35d255ef41e045bebf48fd1744910cd1f1743e28",
+      "actual_environment": {
+        "path": "results/software_local_4f20805d/environment.json",
+        "bytes": 1169,
+        "sha256": "297cd5ababbaa45dfaef1191ce2f328e49b27e886a3e5e9afe85fa82c625eec1"
+      },
+      "first_receipts": [
+        {
+          "path": "results/software_local_4f20805d/first/software_suite_4f20805d.json",
+          "bytes": 19875,
+          "sha256": "cb25f0ab1d89c89111661412c1d0603d94e1e5d3476848e31f37e3db4c5b6c25"
+        },
+        {
+          "path": "results/software_local_4f20805d/first/software_receipt_checks_4f20805d.json",
+          "bytes": 14693,
+          "sha256": "c6c5a17cb70365dc8415eddd38e95f56f3b98c2490dfd514add9e492fa8f141e"
+        }
+      ],
+      "corrected_receipts": [
+        {
+          "path": "results/software_local_4f20805d/corrected/software_suite_4f20805d.json",
+          "bytes": 19838,
+          "sha256": "b3d9b60b8c6ff85241e7d8e80ce5d3f0966db6d60c1ab446b136eb494b477ff1"
+        },
+        {
+          "path": "results/software_local_4f20805d/corrected/software_receipt_checks_4f20805d.json",
+          "bytes": 13890,
+          "sha256": "9b384793fb0aa276025b7bdcb3c6e28ef318ad3b0585d1c8dc9d1e3cbc285e81"
+        }
+      ],
+      "status": "Nine checks passed after the archived-Q2 unique-basename lookup fix; no physical solve or reintegration.",
+      "fallback_workflow": ".github/workflows/mechanics-q151-software-4f20805d.yml",
+      "fallback_workflow_creation_commit": "25a395736d18a65e0110ca4cfd3cf3ff9fc6c3f2",
+      "fallback_request_created": false,
+      "scope": "The independent local execution made an extra software-only Actions run unnecessary. No other session publisher was modified."
+    },
+    "strict_yaw_manufactured_local": {
+      "source_commit": "9128d0484613d67251596bd28d8040bcc888f9ef",
+      "receipt": {
+        "path": "results/software_local_4f20805d/source8_yaw_formula.json",
+        "bytes": 2741,
+        "sha256": "ea999304cd9587ad20e39903194db8848d9bc6fd7eb9e0eea7e1414f677e23fd"
+      },
+      "source_closure": {
+        "path": "results/software_local_4f20805d/source8_yaw_closure.json",
+        "bytes": 4672,
+        "sha256": "a9a5a7d0345737a43484341a39c07194bc612432c11aa93485737244f604eada"
+      },
+      "scope": "Actual Python numerical-gradient/yaw/three-translation-Hessian checks on manufactured matrices, not a shell equilibrium or natural-skin clearance test."
+    },
+    "observed_family5_H020_fixed_free": {
+      "run_id": 46935118573,
+      "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+      "artifact_id": 15661873759,
+      "advertised_archive_sha256": "5e2b66128a74114e68a2e324c7af7da460329dc1bf4e8910b5b5f358d03b4c00",
+      "receipt_sha256": "f5bdbdaf632febf80572f8f758ea593f3022df4693bf041f273db0312cb3d895",
+      "cycle_sha256": "77e856149a6fbc1de2b54a46ff5d80491cb89a9eb9acc448b6889e1859107ef5",
+      "states_sha256": "d05dd87c7232414688314f3c539d0fa094904d8f525379977b2f9e90a17189b1",
+      "summary": {
+        "path": "results/contact_family5_h020_fixed_free_4f20805d.json",
+        "bytes": 41976,
+        "sha256": "7e815c5468829fcbf5367bb3ac3d7458f50be02e4a95112ddcf8683b1784f71e"
+      },
+      "csv": {
+        "path": "results/contact_family5_h020_fixed_free_4f20805d.csv",
+        "bytes": 47279,
+        "sha256": "e5eda92b2ca8afb5a4509e7e347a5923de7864b8328c5a9cdf5c1fa4702eb84e"
+      },
+      "loaded_states": 73,
+      "release_states": 8,
+      "accepted": false,
+      "scope": "15-to-5 degree trial enrichment changes torque curve by 67.6802 percent and removes the old loop endpoint energy. Release coverage is matched only where actual events coincide; three polar-release spectra remain unresolved."
+    },
+    "two_thickness_competitors": {
+      "script": {
+        "path": "scripts/amplitude_thickness_competitors_4f20805d.py",
+        "bytes": 6438,
+        "sha256": "a4b178b64cf2ed5fa0fd4e35b215d988a0a820e29493d966e30c142dd11ef952"
+      },
+      "summary": {
+        "path": "results/free_shell_H010_H060_competitors_4f20805d.json",
+        "bytes": 3091,
+        "sha256": "7ecd19820f2e2c7315df60a3698e9976cc1a4366dc91d0f8c4386ae04267ddaa"
+      },
+      "csv": {
+        "path": "results/free_shell_H010_H060_competitors_4f20805d.csv",
+        "bytes": 94209,
+        "sha256": "d8b34fe6fa75da8884fe904c7b3bdeda6555e68ab55663917f0e6a46418cfab9"
+      },
+      "note": "notes/AMPLITUDE_TWO_THICKNESS_COMPETITORS_4f20805d.md",
+      "scope": "324 frozen field pairs: exact h and h^3 reweighting, not new equilibria. All 23 numerical CSV columns reproduce locally. H010 5 and 10 degree candidates exceed the accepted same-control F_alpha energies, so global-minimum interpretation is rejected."
     }
   }
 }
