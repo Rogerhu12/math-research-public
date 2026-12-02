@@ -1,0 +1,184 @@
+{
+  "audit": {
+    "model": "polar-cubic-v1/8x12/cyl-even-through-24-v1/polar-caps-v1",
+    "frame": "polar_caps",
+    "model_h_mm": 0.1,
+    "states": [
+      {
+        "alpha_deg": 0.0,
+        "raw_gauge_relative_to_natural_inf_mm": 0.0,
+        "raw_ring_error_mm": 0.0,
+        "Fourier_gauge_inf_mm": 0.0,
+        "Fourier_ring_error_mm": 4.522864559004108e-15,
+        "chord_z_source_mm": 149.10866024381946,
+        "radial_mean_source_mm": 11.972558687271322,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 3.75,
+        "raw_gauge_relative_to_natural_inf_mm": 1.6744784270099346e-15,
+        "raw_ring_error_mm": 8.747542958250513e-15,
+        "Fourier_gauge_inf_mm": 1.3144762889913131e-20,
+        "Fourier_ring_error_mm": 5.10702591327572e-15,
+        "chord_z_source_mm": 149.10866024381917,
+        "radial_mean_source_mm": 11.972558687271297,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 7.5,
+        "raw_gauge_relative_to_natural_inf_mm": 9.39863692515225e-16,
+        "raw_ring_error_mm": 1.0658141036401503e-14,
+        "Fourier_gauge_inf_mm": 2.826463308266644e-20,
+        "Fourier_ring_error_mm": 5.773159728050814e-15,
+        "chord_z_source_mm": 149.10866024381892,
+        "radial_mean_source_mm": 11.972558687271333,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 15.0,
+        "raw_gauge_relative_to_natural_inf_mm": 1.1083270260760226e-15,
+        "raw_ring_error_mm": 1.0805156823142815e-14,
+        "Fourier_gauge_inf_mm": 6.36450895093405e-20,
+        "Fourier_ring_error_mm": 6.764165321960921e-15,
+        "chord_z_source_mm": 149.1086602438192,
+        "radial_mean_source_mm": 11.972558687271292,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 27.1234567,
+        "raw_gauge_relative_to_natural_inf_mm": 5.646728202211848e-16,
+        "raw_ring_error_mm": 2.1482170038296686e-14,
+        "Fourier_gauge_inf_mm": 1.3199274727816545e-19,
+        "Fourier_ring_error_mm": 1.0048591735576161e-14,
+        "chord_z_source_mm": 149.1086602438186,
+        "radial_mean_source_mm": 11.972558687271345,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 30.0,
+        "raw_gauge_relative_to_natural_inf_mm": 1.879605412286045e-15,
+        "raw_ring_error_mm": 2.6227594425580137e-14,
+        "Fourier_gauge_inf_mm": 1.4962293670672109e-19,
+        "Fourier_ring_error_mm": 1.0126792072454708e-14,
+        "chord_z_source_mm": 149.1086602438189,
+        "radial_mean_source_mm": 11.972558687271317,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 45.0,
+        "raw_gauge_relative_to_natural_inf_mm": 5.658125877550102e-16,
+        "raw_ring_error_mm": 3.0809094305549705e-14,
+        "Fourier_gauge_inf_mm": 2.4397420641311315e-19,
+        "Fourier_ring_error_mm": 1.6381737887058833e-14,
+        "chord_z_source_mm": 149.10866024381963,
+        "radial_mean_source_mm": 11.97255868727133,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 60.0,
+        "raw_gauge_relative_to_natural_inf_mm": 9.67832042807204e-16,
+        "raw_ring_error_mm": 4.1895292266754166e-14,
+        "Fourier_gauge_inf_mm": 3.260439232169523e-19,
+        "Fourier_ring_error_mm": 2.1390168887322673e-14,
+        "chord_z_source_mm": 149.10866024381917,
+        "radial_mean_source_mm": 11.97255868727132,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 75.0,
+        "raw_gauge_relative_to_natural_inf_mm": 9.995368248361112e-16,
+        "raw_ring_error_mm": 4.4806818719782766e-14,
+        "Fourier_gauge_inf_mm": 3.6909183702167934e-19,
+        "Fourier_ring_error_mm": 2.754785274431772e-14,
+        "chord_z_source_mm": 149.10866024381886,
+        "radial_mean_source_mm": 11.97255868727132,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 90.0,
+        "raw_gauge_relative_to_natural_inf_mm": 5.20776184762678e-16,
+        "raw_ring_error_mm": 4.6198361520953354e-14,
+        "Fourier_gauge_inf_mm": 3.521634942380961e-19,
+        "Fourier_ring_error_mm": 2.5223598517055183e-14,
+        "chord_z_source_mm": 149.1086602438195,
+        "radial_mean_source_mm": 11.972558687271327,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 113.314159,
+        "raw_gauge_relative_to_natural_inf_mm": 4.794125166296403e-16,
+        "raw_ring_error_mm": 4.8142219927412284e-14,
+        "Fourier_gauge_inf_mm": 2.1609232198990886e-19,
+        "Fourier_ring_error_mm": 2.0253584144909416e-14,
+        "chord_z_source_mm": 149.10866024381863,
+        "radial_mean_source_mm": 11.972558687271306,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 167.89,
+        "raw_gauge_relative_to_natural_inf_mm": 1.8162554793477168e-16,
+        "raw_ring_error_mm": 1.0367366991496098e-14,
+        "Fourier_gauge_inf_mm": 2.9794182826015596e-20,
+        "Fourier_ring_error_mm": 2.220446049250313e-15,
+        "chord_z_source_mm": 149.10866024381966,
+        "radial_mean_source_mm": 11.972558687271302,
+        "frame_proper": true,
+        "rank": 6
+      },
+      {
+        "alpha_deg": 180.0,
+        "raw_gauge_relative_to_natural_inf_mm": 1.7748931664673942e-16,
+        "raw_ring_error_mm": 5.3448284000274255e-15,
+        "Fourier_gauge_inf_mm": 2.2620878069958829e-35,
+        "Fourier_ring_error_mm": 4.5228645590041075e-15,
+        "chord_z_source_mm": 149.10866024381946,
+        "radial_mean_source_mm": 11.972558687271322,
+        "frame_proper": true,
+        "rank": 6
+      }
+    ],
+    "gauge_rank": 6,
+    "six_orbit_singular_values": [
+      2.4491951628594073,
+      2.449195162859407,
+      1.0,
+      1.0,
+      1.0,
+      0.196656135035797
+    ],
+    "rigid_stiffness_max_abs": 3.0170456925956643e-12,
+    "change_polar_separation_mm": 0.8317919303315762,
+    "separation_trial_gauge_inf_mm": 1.1102230246251565e-16,
+    "independent_natural_chord_mm": 149.10866024381946,
+    "independent_natural_radial_mean_mm": 11.972558687271322,
+    "natural_energy_Nmm": 0.0
+  },
+  "checks": {
+    "raw_all_sampled_gauges": true,
+    "raw_all_sampled_ring": true,
+    "Fourier_gauges": true,
+    "Fourier_ring": true,
+    "six_rigid_modes": true,
+    "proper": true,
+    "free_polar_separation": true,
+    "exact_natural": true
+  },
+  "passed": true,
+  "run_id": "46930026060",
+  "source": "df25cb737e3cc9e8026e5e144a3cbcf4931e2db8",
+  "sha256": {
+    "amplitude_free_spline.py": "edf6ba6a9091907e70e254e39d7912ad9c64d08a356604ae321dfd66454015c8",
+    "amplitude_polar_audit_c813950b.py": "09ea2b6a5b0eb6834782d60bf58e004a37f5a53cfac7dc38b97bc790b2b54ec4"
+  }
+}
