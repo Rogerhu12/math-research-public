@@ -75,6 +75,20 @@ def main():
         except Exception as err:
             print(json.dumps(dict(event='optional_saved_readback_not_completed',
                                   error_type=type(err).__name__)),flush=True)
+    if (a.stage in ('progress','finish') and run=='46938303361'
+            and source=='ebf6a7ad69d49e404cdea196db470dff6f229060' and a.mode=='fixed'
+            and label=='H150-h060-P-F24-L12x16-S32-a30-native-recovery'):
+        try:
+            helper=Path(__file__).with_name('amplitude_oneoff_cap_parameters_c813950b.py')
+            raw=helper.read_bytes()
+            blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()
+            if blob!='f4bbe52278fd4f45f5a5afaab146c7abbb0659dd':
+                raise ValueError('cap rule witness hook differs from the reviewed Git blob')
+            from amplitude_oneoff_cap_parameters_c813950b import maybe_capture
+            maybe_capture(a)
+        except Exception as err:
+            print(json.dumps(dict(event='optional_cap_rule_witness_not_completed',
+                                  error_type=type(err).__name__)),flush=True)
     dest=task/'results'/'amplitude_c813950b'/'runs'/run/label
     dest.mkdir(parents=True,exist_ok=True)
     hashes={};expected_states={};copied=[]
