@@ -57,3 +57,5 @@
 - [R9019：实际a575全时焦半径严格阻碍](results/R9019-actual-full-time-focal-obstruction.md)（已证明）：实际法曲率>3.2315879958与初相直径>3.22476095049给每时reach/D<.09595917105，排除该候选；后继d97e十一网九时κ2.67526仅为重新实修的有限观测。
 
 - [R9018：五带实际修复场自己的完整全相位法管](results/R9018-five-band-field-own-complete-normal-tube.md)（已证明）：从零生产复得faf0，8192×768完整有向法管两端截面0未决；标记reach>.12592746、D<1.256518、材料>.05499D及δE>0。稠密Gram约3696ppm，仍未完成固定度量方程。
+
+- [R9020：真实赤道位置迹核与38f全圈全时Gauss界](results/R9020-equatorial-trace-kernel-and-uniform-gauss-bound.md)（已证明）：锁二jet类有固定Gauss缺口；精确核(2,-1,2)/(1,0,-1)打开真实C²横迹。37→73真角扩展38f的整圈全t Gauss差<.00183558469，并有自身闭嵌入/材料>5%/δE>0；全域度量和自身管未付。
