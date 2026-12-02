@@ -76,15 +76,47 @@ def local_gap_peak(sh,x,theta,center,radius,v,u,gap):
     opt = minimize(distance,np.zeros(2),jac=True,method='L-BFGS-B',
                    bounds=list(zip(lower,upper)),
                    options={'ftol':2e-15,'gtol':1e-10,'maxiter':25,'maxls':30})
-    trial = radius-opt.fun
-    value = max(float(gap[i,j]),float(trial))
-    vv,uu = (origin+step*opt.x) if trial>=gap[i,j] else origin
+    point=opt.x.copy()
+    fallback=None
+    if not opt.success and np.min(np.r_[point-lower,upper-point])>.03:
+        def curvature(z,h):
+            eye=np.eye(2)
+            H=np.column_stack([(distance(z+h*e)[1]-distance(z-h*e)[1])/(2*h) for e in eye])
+            return (H+H.T)/2
+        for _ in range(4):
+            val,g=distance(point)
+            H=curvature(point,.02)
+            if np.linalg.eigvalsh(H)[0]<=0:
+                break
+            delta=np.linalg.solve(H,g)
+            proposal=point-delta
+            if np.max(abs(delta))>.5 or np.min(np.r_[proposal-lower,upper-proposal])<=.03:
+                break
+            newval,newg=distance(proposal)
+            if newval>val+1e-11 or np.linalg.norm(newg)>np.linalg.norm(g)+1e-12:
+                break
+            point=proposal
+            if np.max(abs(delta))<=1e-6:
+                break
+        H,Hhalf=curvature(point,.02),curvature(point,.01)
+        eig=np.linalg.eigvalsh(Hhalf); spread=float(np.linalg.norm(Hhalf-H,2))
+        val,g=distance(point)
+        correction=(float(np.max(abs(np.linalg.solve(Hhalf,g)))) if eig[0]>0 else None)
+        verified=bool(eig[0]>0 and spread<=.05*eig[0] and correction is not None and correction<=1e-5 and val<=opt.fun+1e-11)
+        fallback=dict(verified=verified,gradient_inf=float(np.max(abs(g))),curvature_eigenvalues=eig.tolist(),
+                      curvature_halfstep_spread=spread,newton_correction_in_cells=correction)
+        if not verified:
+            point=opt.x.copy()
+    trial=float(radius-distance(point)[0]); value=max(float(gap[i,j]),trial)
+    vv,uu=(origin+step*point) if trial>=gap[i,j] else origin
+    success=bool(opt.success or fallback and fallback['verified'])
     return dict(sampled_peak_gap_mm=float(gap[i,j]),refined_peak_gap_mm=value,
                 refined_peak_overlap_mm=max(0.,value),
                 refined_peak_material=dict(side=1 if vv>=0 else -1,q=float(abs(vv)),u=float(uu%(2*np.pi))),
-                peak_optimizer_success=bool(opt.success),peak_optimizer_message=str(opt.message),
-                peak_hits_search_edge=bool(np.any(np.isclose(opt.x,lower,atol=1e-5)) or
-                                           np.any(np.isclose(opt.x,upper,atol=1e-5))))
+                peak_optimizer_success=success,peak_primary_optimizer_success=bool(opt.success),
+                peak_optimizer_message=str(opt.message),gradient_newton_fallback=fallback,
+                peak_hits_search_edge=bool(np.any(np.isclose(point,lower,atol=1e-5)) or
+                                           np.any(np.isclose(point,upper,atol=1e-5))))
 
 
 def nearest_waist(sh,x,theta,center,radius):
@@ -259,6 +291,7 @@ def section_files(directory,sh,x,row,centers,radius,lines):
 
 
 def main():
+    script_sha=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache',required=True);p.add_argument('--cycle',type=Path,required=True)
     p.add_argument('--states',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
@@ -271,7 +304,9 @@ def main():
     if args.n<3:
         p.error('--n must be at least 3')
     data=json.loads(args.cycle.read_text());c=data['parameters']
-    sh=FreeShell(args.cache,c['nr'],c['nt'],c['K'],c['M'],c['h'],grid_dir=args.grid_dir)
+    family_step=float(c.get('family_step_deg',15.))
+    sh=FreeShell(args.cache,c['nr'],c['nt'],c['K'],c['M'],c['h'],
+                 angles=np.arange(family_step,180.,family_step),grid_dir=args.grid_dir)
     rows=data['states']
     if args.all_states:ids=range(len(rows))
     elif args.indices:ids=list(map(int,args.indices.split(',')))
@@ -296,7 +331,8 @@ def main():
                             fingers=[profile(sh,states['x'][i],row,centers,c['radius'],f,args.n,lines[j],c['penalty'],j)
                                      for j,f in enumerate(row['fingers'])]))
             if args.sections:section_files(args.sections,sh,states['x'][i],row,centers,c['radius'],lines)
-    provenance={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (args.cycle,args.states,Path(__file__))}
+    provenance={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (args.cycle,args.states)}
+    provenance[str(Path(__file__))]=script_sha
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(dict(parameters=c,input_and_script_sha256=provenance,
                                        samples_per_axis=2*args.n+1,

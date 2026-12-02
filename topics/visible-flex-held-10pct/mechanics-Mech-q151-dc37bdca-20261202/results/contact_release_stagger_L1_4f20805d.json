@@ -1,0 +1,631 @@
+{
+  "sha256": {
+    "/tmp/q151-reader-audit-4f20805d/15629495708/cycle.json": "57185964758669423096f5246b3474c7178d91d62b64f60e83ca26b401f7d86e",
+    "/tmp/q151-reader-audit-4f20805d/15629495708/states.npz": "a44231274447a3c1a6ea0146cb429d83c99061f4fb89a108322f4013e103f09f",
+    "/workspace/scratch/438838bad3b7/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_stagger_4f20805d.py": "6c30af244a00e81d8195c3cb21a9609968d95485b415db804eabcaf8bc8d5cbd",
+    "/workspace/scratch/438838bad3b7/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "/workspace/scratch/438838bad3b7/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "/workspace/scratch/438838bad3b7/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+  },
+  "physical_parameters": {
+    "cache": "/home/runner/work/_temp/q151-cache",
+    "out": "/home/runner/work/_temp/q151-output",
+    "grid_dir": "/home/runner/work/_temp/q151-grid",
+    "h": 0.6,
+    "gap": "compliant",
+    "end": "free",
+    "finger_stiffness": 1.0,
+    "radius": 10.0,
+    "penalty": 8.0,
+    "nr": 8,
+    "nt": 64,
+    "K": 6,
+    "M": 4,
+    "contact_radial": 24,
+    "contact_angular": 768,
+    "step": 10.0,
+    "angles": null,
+    "skip_release": false,
+    "gtol": 2e-05,
+    "stability": "90,180,270,360",
+    "hessian_step": 2e-05,
+    "maxiter": 1500,
+    "restarts": 3
+  },
+  "angular_nodes": 768,
+  "radial_panels": 24,
+  "cases": [
+    {
+      "offset_cells": 0.0,
+      "source_index": 9,
+      "theta_deg": 90.0,
+      "held": {
+        "total_potential_J": 0.11230773310599614,
+        "membrane_J": 0.002288626064549371,
+        "bending_J": 0.07271830503841144,
+        "contact_J": 0.0006296405004751071,
+        "finger_J": 0.036671161502560216,
+        "surface_abs": 0.006797298021058965,
+        "projected_amplitude_ratio": 0.3188581809510683,
+        "fitted_alpha_mod180_deg": 89.99996353214861,
+        "fitted_family_rms_mm": 2.615464414529533,
+        "drive_torque_Nm": -6.177807795894016e-08,
+        "grad_inf_scaled": 3.951899134546585e-06,
+        "stationary": true,
+        "pose_translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_increment_rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pad_force_N": [
+          6.05567268933087,
+          6.0556687001796465
+        ],
+        "pad_area_mm2": [
+          10.458762245449176,
+          10.458762245449176
+        ],
+        "optimizer_stability": {
+          "converged": true,
+          "least_ritz_curvature": 0.003932188165114869,
+          "half_step_rayleigh": 0.003932187967682514,
+          "eigen_residual": 3.2010672654882745e-08,
+          "negative_resolved": false,
+          "tolerance": 0.0002,
+          "branch_restart_count": 0,
+          "spectral_shift": 2.37,
+          "neutral_or_unresolved": false
+        }
+      },
+      "polar_release": {
+        "total_potential_J": 0.11227681637875687,
+        "membrane_J": 0.0022838074997352494,
+        "bending_J": 0.07267912112479245,
+        "contact_J": 0.0006416956550704337,
+        "finger_J": 0.03667219209915873,
+        "surface_abs": 0.006795850913088148,
+        "projected_amplitude_ratio": 0.3184558676221644,
+        "fitted_alpha_mod180_deg": 89.99999065808547,
+        "fitted_family_rms_mm": 2.6170138536127276,
+        "drive_torque_Nm": null,
+        "grad_inf_scaled": 4.193676295116688e-06,
+        "stationary": true,
+        "pose_translation_mm": [
+          8.164094075357047e-07,
+          -1.2164265029328738e-07,
+          0.5782168233936086
+        ],
+        "pose_increment_rotvec_rad": [
+          -2.3343666729300015e-09,
+          -6.424259873128873e-10,
+          1.6397318992848686e-08
+        ],
+        "pad_force_N": [
+          6.055754060088392,
+          6.055758253764687
+        ],
+        "pad_area_mm2": [
+          10.02106062624376,
+          10.021060626243758
+        ],
+        "optimizer_stability": {
+          "converged": true,
+          "least_ritz_curvature": 7.097789023191581e-11,
+          "half_step_rayleigh": 6.157706132267797e-11,
+          "eigen_residual": 8.368077782855624e-08,
+          "negative_resolved": false,
+          "tolerance": 0.0002,
+          "branch_restart_count": 0,
+          "spectral_shift": 2.37,
+          "neutral_or_unresolved": true,
+          "pure_pose_rayleigh": [
+            1.498128556409739,
+            1.3460644312867353e-05,
+            1.1040885617282465,
+            0.036235056469540235,
+            157.73843277899766,
+            0.10123888787155753
+          ]
+        }
+      },
+      "spectrum": {
+        "exact_two_center_rotation_energy_difference_Nmm": -8.604228440844963e-14,
+        "expected_neutral_count": 1,
+        "neutral_basis_hvp_norms": [
+          4.800456275163202e-09
+        ],
+        "full_least": [
+          6.154837033642887e-11,
+          0.0028510212471581434,
+          0.003936443180939071,
+          0.03538763708977979,
+          0.10096115620738143,
+          0.1956287637925029,
+          0.2021590414866487,
+          0.28148049695723465,
+          0.34232584637239033,
+          0.34304782711025766
+        ],
+        "transverse_least": [
+          0.0028510212471715723,
+          0.003936443180939517,
+          0.03538763708977939,
+          0.10096115620738208,
+          0.19562876379250183,
+          0.20215904148665476,
+          0.2814804969572343,
+          0.34232584637238966
+        ],
+        "transverse_halfstep_rayleigh": 0.0028510213207980175,
+        "transverse_residual": 7.438196406857671e-08,
+        "transverse_tolerance": 0.0002,
+        "transverse_class": "resolved_positive",
+        "skew_over_matrix": 2.370198180534881e-10
+      }
+    },
+    {
+      "offset_cells": 0.0,
+      "source_index": 36,
+      "theta_deg": 360.0,
+      "held": {
+        "total_potential_J": 2.4380675960379203e-17,
+        "membrane_J": 2.084172016420677e-17,
+        "bending_J": 2.2635470339937987e-19,
+        "contact_J": 0.0,
+        "finger_J": 3.3126010927730533e-18,
+        "surface_abs": 1.0660075367135678e-10,
+        "projected_amplitude_ratio": 1.000000002025854,
+        "fitted_alpha_mod180_deg": 179.99999999097224,
+        "fitted_family_rms_mm": 7.55482582222566e-09,
+        "drive_torque_Nm": 0.0,
+        "grad_inf_scaled": 1.3341497642796753e-07,
+        "stationary": true,
+        "pose_translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_increment_rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pad_force_N": [
+          -0.0,
+          -0.0
+        ],
+        "pad_area_mm2": [
+          0.0,
+          0.0
+        ],
+        "optimizer_stability": {
+          "converged": true,
+          "least_ritz_curvature": 0.999999994182946,
+          "half_step_rayleigh": 0.9999999976383497,
+          "eigen_residual": 5.045148523943025e-09,
+          "negative_resolved": false,
+          "tolerance": 0.0002,
+          "branch_restart_count": 0,
+          "spectral_shift": 2.37,
+          "neutral_or_unresolved": false
+        }
+      },
+      "polar_release": {
+        "total_potential_J": 2.4380675960379203e-17,
+        "membrane_J": 2.084172016420677e-17,
+        "bending_J": 2.2635470339937987e-19,
+        "contact_J": 0.0,
+        "finger_J": 3.3126010927730533e-18,
+        "surface_abs": 1.0660075367135678e-10,
+        "projected_amplitude_ratio": 1.000000002025854,
+        "fitted_alpha_mod180_deg": 179.99999999097224,
+        "fitted_family_rms_mm": 7.55482582222566e-09,
+        "drive_torque_Nm": null,
+        "grad_inf_scaled": 1.3341497642796753e-07,
+        "stationary": true,
+        "pose_translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_increment_rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pad_force_N": [
+          -0.0,
+          -0.0
+        ],
+        "pad_area_mm2": [
+          0.0,
+          0.0
+        ],
+        "optimizer_stability": {
+          "converged": true,
+          "least_ritz_curvature": -4.82263118328774e-11,
+          "half_step_rayleigh": 7.246137674234025e-18,
+          "eigen_residual": 3.178635446355107e-09,
+          "negative_resolved": false,
+          "tolerance": 0.0002,
+          "branch_restart_count": 0,
+          "spectral_shift": 2.37,
+          "neutral_or_unresolved": true,
+          "pure_pose_rayleigh": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "spectrum": {
+        "exact_two_center_rotation_energy_difference_Nmm": 0.0,
+        "expected_neutral_count": 6,
+        "neutral_basis_hvp_norms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "full_least": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.999999996166232,
+          0.9999999984783481,
+          0.9999999988280478,
+          0.9999999988781996
+        ],
+        "transverse_least": [
+          0.999999996166232,
+          0.9999999984783489,
+          0.9999999988280487,
+          0.9999999988781992,
+          0.999999999046827,
+          0.9999999990776364,
+          0.9999999993490771,
+          0.9999999994115225
+        ],
+        "transverse_halfstep_rayleigh": 0.9999999961662364,
+        "transverse_residual": 1.2006165694362404e-14,
+        "transverse_tolerance": 0.0002,
+        "transverse_class": "resolved_positive",
+        "skew_over_matrix": 8.675869439232771e-15
+      }
+    },
+    {
+      "offset_cells": 0.5,
+      "source_index": 9,
+      "theta_deg": 90.0,
+      "held": {
+        "total_potential_J": 0.11231009686477182,
+        "membrane_J": 0.002288839297205165,
+        "bending_J": 0.07272008930278392,
+        "contact_J": 0.0006301156686478056,
+        "finger_J": 0.036671052596134936,
+        "surface_abs": 0.006797366545330204,
+        "projected_amplitude_ratio": 0.31887645148215904,
+        "fitted_alpha_mod180_deg": 90.00000316964959,
+        "fitted_family_rms_mm": 2.6153953176084554,
+        "drive_torque_Nm": 6.935144713265257e-09,
+        "grad_inf_scaled": 4.115647888269791e-06,
+        "stationary": true,
+        "pose_translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_increment_rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pad_force_N": [
+          6.055660882487978,
+          6.05566775719017
+        ],
+        "pad_area_mm2": [
+          9.685610198251611,
+          9.68561019825161
+        ],
+        "optimizer_stability": {
+          "converged": true,
+          "least_ritz_curvature": 0.0039327512591529334,
+          "half_step_rayleigh": 0.0039327514702120064,
+          "eigen_residual": 1.319799290423486e-08,
+          "negative_resolved": false,
+          "tolerance": 0.0002,
+          "branch_restart_count": 0,
+          "spectral_shift": 2.37,
+          "neutral_or_unresolved": false
+        }
+      },
+      "polar_release": {
+        "total_potential_J": 4.662857620250669e-16,
+        "membrane_J": 2.1020842675841886e-16,
+        "bending_J": 2.6450183551014176e-18,
+        "contact_J": 0.0,
+        "finger_J": 2.5343231691154653e-16,
+        "surface_abs": 3.6306404516012026e-10,
+        "projected_amplitude_ratio": 0.9999999991624247,
+        "fitted_alpha_mod180_deg": 179.99999980585685,
+        "fitted_family_rms_mm": 2.6440800517526626e-08,
+        "drive_torque_Nm": null,
+        "grad_inf_scaled": 6.956909786026699e-07,
+        "stationary": true,
+        "pose_translation_mm": [
+          -0.6452472907065633,
+          -0.009597490731576395,
+          0.9116026668678302
+        ],
+        "pose_increment_rotvec_rad": [
+          -0.11413345902129933,
+          0.1250910867349783,
+          -1.5717736469259944
+        ],
+        "pad_force_N": [
+          -0.0,
+          -0.0
+        ],
+        "pad_area_mm2": [
+          0.0,
+          0.0
+        ],
+        "optimizer_stability": {
+          "converged": true,
+          "least_ritz_curvature": -5.022648963404208e-13,
+          "half_step_rayleigh": 1.0454644705489686e-17,
+          "eigen_residual": 4.012570289308271e-09,
+          "negative_resolved": false,
+          "tolerance": 0.0002,
+          "branch_restart_count": 0,
+          "spectral_shift": 2.37,
+          "neutral_or_unresolved": true,
+          "pure_pose_rayleigh": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3944441494982218,
+            0.0
+          ]
+        }
+      },
+      "spectrum": {
+        "exact_two_center_rotation_energy_difference_Nmm": 0.0,
+        "expected_neutral_count": 6,
+        "neutral_basis_hvp_norms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5928392474248946,
+          0.0
+        ],
+        "full_least": [
+          -0.0006251078818096389,
+          -3.4688036876922067e-18,
+          1.6313151439466435e-16,
+          2.8441761679990087e-16,
+          4.440980921932523e-16,
+          0.2513782410925703,
+          0.9830290804870904,
+          0.9999998590110352,
+          0.9999999861639225,
+          0.9999999929386783
+        ],
+        "transverse_least": [
+          0.9829988361770992,
+          0.9999998590110356,
+          0.9999999861639227,
+          0.9999999929386776,
+          0.9999999939442757,
+          0.9999999945805256,
+          0.9999999953696574,
+          0.9999999962004364
+        ],
+        "transverse_halfstep_rayleigh": 1.0000000539577305,
+        "transverse_residual": 0.017001217780753336,
+        "transverse_tolerance": 0.08500608890376668,
+        "transverse_class": "resolved_positive",
+        "skew_over_matrix": 0.026184218557534538
+      }
+    },
+    {
+      "offset_cells": 0.5,
+      "source_index": 36,
+      "theta_deg": 360.0,
+      "held": {
+        "total_potential_J": 2.4380675960379203e-17,
+        "membrane_J": 2.084172016420677e-17,
+        "bending_J": 2.2635470339937987e-19,
+        "contact_J": 0.0,
+        "finger_J": 3.3126010927730533e-18,
+        "surface_abs": 1.0660075367135678e-10,
+        "projected_amplitude_ratio": 1.000000002025854,
+        "fitted_alpha_mod180_deg": 179.99999999097224,
+        "fitted_family_rms_mm": 7.55482582222566e-09,
+        "drive_torque_Nm": 0.0,
+        "grad_inf_scaled": 1.3341497642796753e-07,
+        "stationary": true,
+        "pose_translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_increment_rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pad_force_N": [
+          -0.0,
+          -0.0
+        ],
+        "pad_area_mm2": [
+          0.0,
+          0.0
+        ],
+        "optimizer_stability": {
+          "converged": true,
+          "least_ritz_curvature": 0.999999994182946,
+          "half_step_rayleigh": 0.9999999976383497,
+          "eigen_residual": 5.045148523943025e-09,
+          "negative_resolved": false,
+          "tolerance": 0.0002,
+          "branch_restart_count": 0,
+          "spectral_shift": 2.37,
+          "neutral_or_unresolved": false
+        }
+      },
+      "polar_release": {
+        "total_potential_J": 2.4380675960379203e-17,
+        "membrane_J": 2.084172016420677e-17,
+        "bending_J": 2.2635470339937987e-19,
+        "contact_J": 0.0,
+        "finger_J": 3.3126010927730533e-18,
+        "surface_abs": 1.0660075367135678e-10,
+        "projected_amplitude_ratio": 1.000000002025854,
+        "fitted_alpha_mod180_deg": 179.99999999097224,
+        "fitted_family_rms_mm": 7.55482582222566e-09,
+        "drive_torque_Nm": null,
+        "grad_inf_scaled": 1.3341497642796753e-07,
+        "stationary": true,
+        "pose_translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pose_increment_rotvec_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pad_force_N": [
+          -0.0,
+          -0.0
+        ],
+        "pad_area_mm2": [
+          0.0,
+          0.0
+        ],
+        "optimizer_stability": {
+          "converged": true,
+          "least_ritz_curvature": -4.82263118328774e-11,
+          "half_step_rayleigh": 7.246137674234025e-18,
+          "eigen_residual": 3.178635446355107e-09,
+          "negative_resolved": false,
+          "tolerance": 0.0002,
+          "branch_restart_count": 0,
+          "spectral_shift": 2.37,
+          "neutral_or_unresolved": true,
+          "pure_pose_rayleigh": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "spectrum": {
+        "exact_two_center_rotation_energy_difference_Nmm": 0.0,
+        "expected_neutral_count": 6,
+        "neutral_basis_hvp_norms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "full_least": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.999999996166232,
+          0.9999999984783481,
+          0.9999999988280478,
+          0.9999999988781996
+        ],
+        "transverse_least": [
+          0.999999996166232,
+          0.9999999984783489,
+          0.9999999988280487,
+          0.9999999988781992,
+          0.999999999046827,
+          0.9999999990776364,
+          0.9999999993490771,
+          0.9999999994115225
+        ],
+        "transverse_halfstep_rayleigh": 0.9999999961662364,
+        "transverse_residual": 1.2006165694362404e-14,
+        "transverse_tolerance": 0.0002,
+        "transverse_class": "resolved_positive",
+        "skew_over_matrix": 8.675869439232771e-15
+      }
+    }
+  ],
+  "paired": [
+    {
+      "source_index": 9,
+      "theta_deg": 90.0,
+      "offset_half_minus_zero": {
+        "total_potential_J": -0.1122768163787564,
+        "surface_abs": -0.006795850550024103,
+        "projected_amplitude_ratio": 0.6815441315402603,
+        "fitted_family_rms_mm": -2.617013827171927
+      },
+      "transverse_classes": [
+        "resolved_positive",
+        "resolved_positive"
+      ],
+      "max_pad_force_difference_N": 6.055758253764687,
+      "both_relaxed_stationary": true
+    },
+    {
+      "source_index": 36,
+      "theta_deg": 360.0,
+      "offset_half_minus_zero": {
+        "total_potential_J": 0.0,
+        "surface_abs": 0.0,
+        "projected_amplitude_ratio": 0.0,
+        "fitted_family_rms_mm": 0.0
+      },
+      "transverse_classes": [
+        "resolved_positive",
+        "resolved_positive"
+      ],
+      "max_pad_force_difference_N": 0.0,
+      "both_relaxed_stationary": true
+    }
+  ],
+  "source_context": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "local_run": "L1-compliant-free-angular-stagger-20261203",
+    "original_input_run": 46921753317,
+    "input_artifact": 15629495708,
+    "unchanged_kernel_and_driver_source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "producer": "scripts/contact_stagger_4f20805d.py",
+    "producer_sha256": "6c30af244a00e81d8195c3cb21a9609968d95485b415db804eabcaf8bc8d5cbd",
+    "source_definition": "The new producer is identified by exact hash; imported driver and kernels used the recorded source hashes before optional family-spacing CLI changes. No original source array was modified."
+  },
+  "engineering_status": "Coarse release retention is not robust to a half-cell translation of angular integration nodes. This rejects a physical-retention inference; adjacent finer tests remain required."
+}

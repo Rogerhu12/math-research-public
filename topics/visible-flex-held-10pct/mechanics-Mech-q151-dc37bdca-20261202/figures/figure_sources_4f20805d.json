@@ -1,0 +1,87 @@
+{
+  "schema": "q151-free-figure-sources-v1",
+  "script_sha256": "eca27f3878b2979755630ec5c9c1804ecc31edbeee0466553265fdea19901bc3",
+  "acceptance_evidence": {},
+  "figures": {
+    "free_fold_resolution": {
+      "file": "free_fold_resolution_4f20805d.png",
+      "png_sha256": "906df8eef0d1a72476e517be5306e9fc8e228a05878853a35571e5df4b07fb0a",
+      "input_set_sha256": "96306e03a26598232b038b481f98ed14db1895f606a75cdc46f4f2c6d0a5baa0",
+      "acceptance": "PROVISIONAL",
+      "source_receipts": [
+        {
+          "file": "results/free_shell_fold_resolution_4f20805d.json",
+          "sha256": "5d17b05e74a1975091cf070a17bedbb5cd14523f56156a087a836155926af5e7",
+          "acceptance": "provisional",
+          "run_id": null,
+          "source_revision": null
+        },
+        {
+          "file": "results/runs/46921753317/extension-1-fold-a30-K8/output/fold.json",
+          "sha256": "cf782e4842af957d8b8a397d264383ba7c9fdf7cadc43afdecb247bf1f6faefa",
+          "acceptance": "provisional",
+          "run_id": "46921753317",
+          "source_revision": "2dbfd5ae0002e0ccff069ff78026f31084988ea0"
+        },
+        {
+          "file": "results/runs/46921753317/extension-1-fold-a45-K8/output/fold.json",
+          "sha256": "a590114cbe9053f86384573322bea5d8ef30ee92b5788d02a83253a9adb6e6ed",
+          "acceptance": "provisional",
+          "run_id": "46921753317",
+          "source_revision": "2dbfd5ae0002e0ccff069ff78026f31084988ea0"
+        },
+        {
+          "file": "results/runs/46921753317/extension-1-fold-a60-K8/output/fold.json",
+          "sha256": "420c2b742f80024afa3ed5ad8278e291983062d0357ed29d2f47b5f047213a4b",
+          "acceptance": "provisional",
+          "run_id": "46921753317",
+          "source_revision": "2dbfd5ae0002e0ccff069ff78026f31084988ea0"
+        },
+        {
+          "file": "results/runs/46921753317/extension-1-fold-a90-K8/output/fold.json",
+          "sha256": "0fca293fef8e1069a92be0baec6e6a66082f8a168b4143e134b1a4bdffeb96c3",
+          "acceptance": "provisional",
+          "run_id": "46921753317",
+          "source_revision": "2dbfd5ae0002e0ccff069ff78026f31084988ea0"
+        },
+        {
+          "file": "results/runs/46923338874/extension-1-fold-a30-K12/output/fold.json",
+          "sha256": "466ce83342d4acc58a6c41a0d5019195080ff4417b6d453dd6aa9a53a3ebd947",
+          "acceptance": "provisional",
+          "run_id": "46923338874",
+          "source_revision": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "file": "results/runs/46923338874/extension-1-fold-a45-K12/output/fold.json",
+          "sha256": "197f0d012dcf86555424dc59293373e5ff0c0b14bbca2195819242bb290576d2",
+          "acceptance": "provisional",
+          "run_id": "46923338874",
+          "source_revision": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "file": "results/runs/46923338874/extension-1-fold-a60-K12/output/fold.json",
+          "sha256": "ace84f013ffcabd6807a731dd3fdea48f20ceb7ac60894a3974a6ed14e5f72aa",
+          "acceptance": "provisional",
+          "run_id": "46923338874",
+          "source_revision": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "file": "results/runs/46923338874/extension-1-fold-a90-K12/output/fold.json",
+          "sha256": "d53dfb411ecfc1f120691e6904a74a09ae54a7a212f2b9813b10fb9355381df2",
+          "acceptance": "provisional",
+          "run_id": "46923338874",
+          "source_revision": "a067014248261f9946eefe80df18ff9eae04c6db"
+        },
+        {
+          "file": "results/free_shell_fold_a90_k17_4f20805d.json",
+          "sha256": "3cc7126df9a3e03ddc2207fe967facf353bb13f6a0da6281db9f5396937cba95",
+          "acceptance": "provisional",
+          "run_id": "local-4f20805d",
+          "source_revision": "a067014248261f9946eefe80df18ff9eae04c6db"
+        }
+      ],
+      "plot_data": "free_fold_resolution_4f20805d.csv",
+      "plot_data_sha256": "0e63ec60414cc5785e776599eaefd6ebface609fc86b1eae7b5cf9447403ede4"
+    }
+  }
+}

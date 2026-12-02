@@ -208,8 +208,8 @@ def main():
     envelopes=[]
     for degree in sorted({a for a,b in groups}):
         at_fraction=defaultdict(list)
-        for (a,branch),points in groups.items():
-            if a==degree:
+        for (angle,branch),points in groups.items():
+            if angle==degree:
                 for point in points:
                     at_fraction[round(point['C_over_C0'],8)].append(point)
         trace=[]

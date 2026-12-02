@@ -296,6 +296,41 @@
       "G4_sha256": "51bff81dc33ab709a39ce3e5e5121db639e9764649896427c8d08f0c8a6ab63e",
       "final_audit": "results/D150_45_K176_final_audit.json",
       "final_audit_sha256": "8e9dbfb766a3ed9ed56541268838f233801afe84c2131560380686abd3e09c80"
+    },
+    {
+      "run": 46921753317,
+      "source_commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+      "parameters_archive": "parameters/extension_jobs_4f20805d_initial.json",
+      "scope": "Four H150 h0.6 contact L1 loops and four K8 fold diagnostics",
+      "completion_and_convergence": "Inspect individual run.json and comparison receipts; no automatic acceptance from workflow completion."
+    },
+    {
+      "run": 46923338874,
+      "source_commit": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "parameters_archive": "parameters/extension_jobs_4f20805d_second.json",
+      "scope": "Twelve H150 h0.2,0.4,0.8 contact L1 loops and four K12 fold diagnostics",
+      "completion_and_convergence": "Inspect individual run.json and comparison receipts; no automatic acceptance from workflow completion."
+    },
+    {
+      "run": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "parameters_archive": "parameters/extension_jobs_4f20805d_third.json",
+      "scope": "Sixteen contact L2 loops, stability and independent stored-field readback",
+      "completion_and_convergence": "Inspect individual run.json and comparison receipts; no automatic acceptance from workflow completion."
+    },
+    {
+      "run": 46929352562,
+      "source_commit": "2e724039dce343088c7143df50bb82fa41b6a650",
+      "parameters_archive": "parameters/extension_jobs_4f20805d_smoke.json",
+      "scope": "Software audit:9 exact checkpoint restorations; independent four stored-state readbacks; not an engineering-converged mesh",
+      "completion_and_convergence": "Inspect individual run.json and comparison receipts; no automatic acceptance from workflow completion."
+    },
+    {
+      "run": 46931697963,
+      "source_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "parameters_archive": "parameters/extension_jobs_4f20805d_fourth.json",
+      "scope": "Higher radial amplitude/cycle/fold spaces plus angular check",
+      "completion_and_convergence": "Inspect individual run.json and comparison receipts; no automatic acceptance from workflow completion."
     }
   ],
   "rule_reads": {
@@ -414,6 +449,18 @@
         "dilation_derivative_run": 46918400625,
         "scope": "Algorithm and control definitions verified; legacy area_eckart fields are not mixed with final polar_caps physics for convergence."
       }
+    },
+    {
+      "session": "Mech-q151-4f20805d-20261202",
+      "output_directory": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+      "scope": "Engineering sliding-hand contact, unconstrained amplitude paths, thickness folds and orientation cycles; accepted prior results reused",
+      "public_actual_pull": "1bfbc49b3e3dbd8466a3ba2b8a2079b0bd17aaad",
+      "private_actual_pull": "ded46bbf09ab414ffdff6e4d34b95b4b3bfb44dc",
+      "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "private_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+      "rules_changed": false,
+      "status": "in progress; new physical results are provisional pending all frozen refinement gates",
+      "updated_utc": "2026-12-02T17:24:40.424711+00:00"
     }
   ],
   "D150_reference_coordinate_audit": {
@@ -555,5 +602,28 @@
     "generator": "workflows/prepare_workflow_archive.py",
     "generator_sha256": "65a92b3816caed663c81070ced7a57f6beb25129b2bad721171ef19ec3b65267",
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
+  },
+  "extension_4f20805d": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "report_section": 11,
+    "source_recovery": "notes/SOURCE_RECOVERY_4f20805d.md",
+    "stationarity_gate": 2e-05,
+    "adjacent_relative_gate": 0.02,
+    "hand_model": {
+      "geometry": "fixed spatial spherical pads; unilateral normal and frictionless tangential contact",
+      "pad_radius_mm": 10,
+      "each_finger_stiffness_N_per_mm": 1,
+      "initial_preload_N": 0,
+      "polar_patch_diameter_over_D": 0.1
+    },
+    "working_report_commit": "8f3c63e34e02806e5da19fc9cb645831f2a3b1ba",
+    "smoke_receipt": "results/runs/46929352562/extension-1-free-paths-checkpoint-reader-smoke/output/free_paths_run.json",
+    "provisional_plots": [
+      "figures/q151_contact_loads_L1_4f20805d.png",
+      "figures/q151_contact_shell_L1_4f20805d.png",
+      "figures/free_fold_resolution_4f20805d.png"
+    ],
+    "accepted_new_physical_results": [],
+    "source_definition": "Each producing run carries full source SHA, argv, field SHA256 and output SHA256. Software-only tests are kept separate from engineering refinement."
   }
 }

@@ -1,0 +1,32 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "status": "L1 PROVISIONAL; no physical convergence asserted",
+  "producer_command": "python scripts/contact_summary_4f20805d.py --base . --out results --figures figures --plot-level L1",
+  "source_runs": [
+    46921753317,
+    46923338874
+  ],
+  "files": {
+    "scripts/contact_summary_4f20805d.py": {
+      "sha256": "0ff6b9e2b5f94cd815094506bd956d20e9d51439d4d88431ca9da1b0183b1a30",
+      "bytes": 17782
+    },
+    "results/contact_summary_4f20805d.json": {
+      "sha256": "6ddb13b6d99f79da765e461392b6bb3c756e0fec529e1f670b9b5b0db7dd00f2",
+      "bytes": 209571
+    },
+    "results/contact_summary_4f20805d.csv": {
+      "sha256": "c14aaf315de16c871db909fe5d71dfd4fd548ebd3a9c18c974bc7af0b0d7f9c3",
+      "bytes": 38149
+    },
+    "figures/q151_contact_loads_L1_4f20805d.png": {
+      "sha256": "a633c1380a6d36daec55d9f715452abac0a8a06bfa0d78207593816e49c1720c",
+      "bytes": 775143
+    },
+    "figures/q151_contact_shell_L1_4f20805d.png": {
+      "sha256": "c51a7e879f2a106e8959764d5b829cbd9e2c460a32d56bed42a9846d5d5856a1",
+      "bytes": 781723
+    }
+  },
+  "input_receipts": "Each case in contact_summary_4f20805d.json records original run/source and verified cycle/receipt hashes."
+}
