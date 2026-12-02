@@ -1,0 +1,149 @@
+name: q151 c813950b native recovery H.6 a30
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/mechanics-q151-amplitude-recovery-a30-c813950b.yml
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_recovery_a30_c813950b.json
+permissions:
+  contents: write
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      TASK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      REQUEST: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_recovery_a30_c813950b.json
+      LABEL: H150-h060-P-F24-L12x16-S32-a30-native-recovery
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONUNBUFFERED: '1'
+      HELD10_GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze both numerical revisions and the recovery request
+        run: |
+          set -euo pipefail
+          seed_ref=$(jq -r .seed_ref "$REQUEST")
+          native_ref=$(jq -r .native_ref "$REQUEST")
+          old_receipts=$(jq -r .baseline_receipts "$REQUEST")
+          original_parameter=$(jq -r .parameters "$REQUEST")
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$seed_ref" "$native_ref"
+          work="$RUNNER_TEMP/q151-recover"
+          mkdir -p "$work"/{seed,native,driver,out,states,cache,parts,first,order}
+          git archive "$seed_ref" "$TASK/scripts" "$TASK/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$work/seed"
+          git archive "$native_ref" "$TASK/scripts" "$TASK/results/engineering_summary.json" "$TASK/parameters/$original_parameter" "$TASK/$old_receipts" topics/visible-flex-held-10pct/scripts | tar -x -C "$work/native"
+          mkdir -p "$work/seed/$TASK/parameters"
+          cp "$work/native/$TASK/parameters/$original_parameter" "$work/seed/$TASK/parameters/"
+          cp "$REQUEST" "$work/driver/request.json"
+          cp "$TASK/scripts/replay_amplitude_seed_c813950b.py" "$work/driver/"
+          echo "WORK=$work" >> "$GITHUB_ENV"
+          echo "SEED=$work/seed/$TASK" >> "$GITHUB_ENV"
+          echo "NATIVE=$work/native/$TASK" >> "$GITHUB_ENV"
+          echo "PRIOR=$work/native/$TASK/$old_receipts" >> "$GITHUB_ENV"
+          echo "NATIVE_REF=$native_ref" >> "$GITHUB_ENV"
+          echo "CASE=$(jq -r .case "$REQUEST")" >> "$GITHUB_ENV"
+          echo "LEVEL=$(jq -r .level "$REQUEST")" >> "$GITHUB_ENV"
+          echo "FIRST=$(jq -r .first_fraction "$REQUEST")" >> "$GITHUB_ENV"
+          echo "BATCH=$(jq -r .remaining_batch_size "$REQUEST")" >> "$GITHUB_ENV"
+      - name: Recover the verified input members
+        run: |
+          python -m pip install -r "$SEED/requirements.txt"
+          python "$SEED/scripts/recover_inputs.py" --cache "$WORK/cache" --archived-basis
+          python -m compileall -q "$SEED/scripts" "$NATIVE/scripts" "$WORK/driver"
+      - name: Replay the two compact branches and compare all local state hashes
+        run: |
+          python "$WORK/driver/replay_amplitude_seed_c813950b.py" --request "$WORK/driver/request.json" \
+            --seed "$SEED" --prior "$PRIOR" --cache "$WORK/cache" --out "$WORK/out" --states "$WORK/states"
+          python "$TASK/scripts/amplitude_ci_receipt.py" --stage start --case "$CASE" --mode fixed \
+            --level "$LEVEL" --label "$LABEL" --out "$WORK/out" --states "$WORK/states"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: q151-c813950b-replayed-compact-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/q151-recover/out
+            ${{ runner.temp }}/q151-recover/states
+          retention-days: 7
+      - name: Correct the first single field and check its original-span tangent
+        run: |
+          args=(--frozen "$SEED" --low-memory-core "$NATIVE/scripts/amplitude_free_spline.py"
+                --native-source-commit "$NATIVE_REF" --cache "$WORK/cache" --out "$WORK/out"
+                --states "$WORK/states" --parts "$WORK/parts" --receipts "$WORK/out"/*from_A.json)
+          python "$NATIVE/scripts/amplitude_cloud_supervisor.py" \
+            --publisher "$GITHUB_WORKSPACE/$TASK/scripts/amplitude_ci_receipt.py" --case "$CASE" \
+            --level "$LEVEL" --mode fixed --label "$LABEL" --out "$WORK/out" --states "$WORK/states" -- \
+            python "$NATIVE/scripts/resume_amplitude_native_c813950b.py" "${args[@]}" \
+              --priority "$FIRST" --chunk-size 1 --max-chunks 1
+          first=$(find "$WORK/parts" -name receipt.json -print -quit)
+          test -n "$first"
+          cp "$first" "$WORK/first/first_native.json"
+          cp -r "$(dirname "$first")/states" "$WORK/first/states"
+          python "$TASK/scripts/amplitude_ci_receipt.py" --stage finish --case "$CASE" \
+            --level "$LEVEL" --mode fixed --label "$LABEL-first" --out "$WORK/first" --states "$WORK/first/states"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: q151-c813950b-first-native-${{ github.run_id }}
+          path: ${{ runner.temp }}/q151-recover/first
+          retention-days: 7
+      - name: Audit both coordinate quadrature orders at the saved first state
+        id: order_check
+        continue-on-error: true
+        run: |
+          GITHUB_SHA="$NATIVE_REF" python "$NATIVE/scripts/amplitude_quadrature_audit_c813950b.py" \
+            --cache "$WORK/cache" --receipt "$WORK/first/first_native.json" --states "$WORK/first/states" \
+            --index 0 --out "$WORK/order/first_G4_G6.json"
+          python "$TASK/scripts/amplitude_ci_receipt.py" --stage finish --case "$CASE" \
+            --level "$LEVEL" --mode fixed --label "$LABEL-G4G6" --out "$WORK/order" --states "$WORK/first/states"
+      - name: Complete the remaining original-span fields and both full receipts
+        run: |
+          python "$NATIVE/scripts/amplitude_cloud_supervisor.py" \
+            --publisher "$GITHUB_WORKSPACE/$TASK/scripts/amplitude_ci_receipt.py" --case "$CASE" \
+            --level "$LEVEL" --mode fixed --label "$LABEL" --out "$WORK/out" --states "$WORK/states" -- \
+            python "$NATIVE/scripts/resume_amplitude_native_c813950b.py" \
+              --frozen "$SEED" --low-memory-core "$NATIVE/scripts/amplitude_free_spline.py" \
+              --native-source-commit "$NATIVE_REF" --cache "$WORK/cache" --out "$WORK/out" \
+              --states "$WORK/states" --parts "$WORK/parts" \
+              --receipts "$WORK/out"/*from_A.json "$WORK/out"/*from_B.json --chunk-size "$BATCH"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          out=Path(os.environ["WORK"])/"out"
+          for suffix in ("A","B"):
+              rows=json.loads(next(out.glob("*from_"+suffix+".json")).read_text())
+              assert rows["status"]=="complete_original_span_correction_and_inertia"
+              assert len(rows["records"])==13
+              assert all(r["native_polish"]["state_sha256"]==r["native_readback"]["state_sha256"]==r["state"]["sha256"] for r in rows["records"])
+          PY
+      - name: Preserve available original-span and compact receipts
+        if: always() && env.WORK != ''
+        run: |
+          python "$TASK/scripts/amplitude_ci_receipt.py" --stage finish --case "$CASE" \
+            --level "$LEVEL" --mode fixed --label "$LABEL" --out "$WORK/out" --states "$WORK/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-c813950b-native-a30-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/q151-recover/out
+            ${{ runner.temp }}/q151-recover/states
+            ${{ runner.temp }}/q151-recover/order
+            ${{ runner.temp }}/q151-recover/parts/**/receipt.json
+            ${{ runner.temp }}/q151-recover/parts/**/states/*.npy
+          retention-days: 7
+          if-no-files-found: warn
+      - name: Check the separate quadrature audit was produced
+        if: steps.order_check.outcome == 'failure'
+        run: exit 1
+
