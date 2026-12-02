@@ -1,0 +1,53 @@
+{
+  "source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "run": "46933018738",
+  "alpha_deg": 45,
+  "size": "H150",
+  "mesh": {
+    "name": "P-F24-L24x32",
+    "order": 2,
+    "n_meridian": 24,
+    "n_angular": 32,
+    "quad": 4,
+    "source_stride": 4,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "gauge_n_angle": 1024,
+    "control_n_angle": 1024
+  },
+  "seed_sha256": "0f6ef9989187aeb4d2760f92024cae0137ce9de371fe308fd1ea39a77d6be63b",
+  "control_signature": "polar_caps/cap1024/ring1024",
+  "native_quadrature": {
+    "angular_rule": "cell_gauss",
+    "angular_cells": 64,
+    "angular_order": 4,
+    "radial_common_n": 48,
+    "peak_n_angle": 512
+  },
+  "scope": "Intermediate native fixed-C equilibria and their native Schur curvatures",
+  "sections": [
+    {
+      "C_mm": 7.521558964798337,
+      "h_mm": 0.07665327632562724,
+      "force_N": 0.017442942104841624,
+      "U_J": 0.00016769158130009801,
+      "projected_residual": 1.1109022829312993e-07,
+      "constraint_inf": 1.7763568394002505e-15,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 0.0030958340991296684,
+      "state": {
+        "file": "section_000.npy",
+        "sha256": "ec1d28c5289a5ce648d7e33bcba9afac7b2586d10500e350f1fcd6e566d4d87d",
+        "coefficients": 2254
+      }
+    }
+  ]
+}
