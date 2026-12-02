@@ -2,7 +2,7 @@
   "identity": "Read the genuine shoulder endpoints for the first transverse Killing jet",
   "kind": "first-physical-rim-killing-jet",
   "source_script": "scripts/torsion_helix_actual_rim_killing_jet.py",
-  "source_git_blob": "6c9efd36438cff40273a54dd15beadbd824c8a1e",
+  "source_git_blob": "7d38368005c4c9a4f345634f654a12b5308223ab",
   "dependency_blobs": {},
   "artifacts": {
     "graft": {
@@ -20,20 +20,35 @@
       "bytes": 477861,
       "sha256": "47aa6ff36ad9c361507fdcc9de60257261231133dc54f54d7ce9b4d1bad9fbba",
       "summary_sha256": "66bf6184d83ce8cfe1d0201f6ed497f76e518e759ae72a587dda923e1d43dd4b"
+    },
+    "support": {
+      "run": 46921962104,
+      "job": 143605769090,
+      "artifact": 15629370732,
+      "bytes": 1021880,
+      "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
+      "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
     }
   },
   "saved_states": {
     "shoulder": {
       "name": "shoulder_geometry_00.npz",
       "sha256": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d"
+    },
+    "support": {
+      "name": "true_generators.npz",
+      "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
     }
   },
   "input_sha256": {
     "graft": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8",
     "shoulder_return": "66bf6184d83ce8cfe1d0201f6ed497f76e518e759ae72a587dda923e1d43dd4b",
-    "shoulder": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d"
+    "shoulder": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d",
+    "cloud": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
   },
   "argv": [
+    "--cloud",
+    "received/support-states/true_generators.npz",
     "--graft",
     "received/graft.json",
     "--shoulder-return",
@@ -43,5 +58,5 @@
     "--output",
     "result"
   ],
-  "scope": "Report the two sampled transverse curvature derivative ranges of the addressed actual graft and their individual witnesses. Stored positions, curvature and entropy queries remain floating. No new Gibbs solve or missing global fan is imputed."
+  "scope": "Report the two sampled transverse curvature derivative ranges of the addressed actual graft and their individual witnesses. Stored positions, curvature and entropy queries remain floating. No new Gibbs solve or missing global fan is imputed. Read all four ordered protected/outer rim pair classes and both same-column restrictions for any shape preserving these points and tangent planes. The independent protected-diameter lower is rational on the certified true two-endpoint cloud."
 }
