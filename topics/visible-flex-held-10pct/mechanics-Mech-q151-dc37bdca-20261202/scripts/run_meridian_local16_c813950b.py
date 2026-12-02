@@ -3,6 +3,8 @@ import argparse
 import hashlib
 import json
 import os
+import re
+import tempfile
 import time
 from pathlib import Path
 
@@ -76,6 +78,32 @@ def peak_double(m,x,g4,plan):
     return {k:dict(peak512=g4[k],peak1024=v,relative=abs(v-g4[k])/abs(v)) for k,v in fine.items()}
 
 
+def saved_state(info,folder,n):
+    name=info["file"]
+    if Path(name).name!=name or not name.endswith(".npy") or info["coefficients"]!=n:
+        raise ValueError("bad local checkpoint member")
+    path=folder/name
+    if digest(path)!=info["sha256"]:
+        raise ValueError("local checkpoint state digest mismatch")
+    x=np.load(path,allow_pickle=False)
+    if x.dtype!=np.float64 or x.shape!=(n,) or not np.isfinite(x).all():
+        raise ValueError("invalid local checkpoint field")
+    return x
+
+
+def finished_rule(info,order,n,plan,tol,states):
+    if "final" not in info or (order==4 and "angular_peak_doubling" not in info):
+        return None
+    v=info["final"];ine=info["inertia"];ref=info["native_dual"]
+    if (not ine["full_inertia_checked"] or ine["positive"]!=n-8 or ine["negative"] or ine["near_zero"]
+            or info["state"]["sha256"]!=ref["state_sha256"] or ref["native_quadrature_identity"]!=plan.metadata()["integration_sha256"]
+            or v["native_quadrature_identity"]!=plan.metadata()["integration_sha256"]
+            or v["native_peak_grid_identity"]!=plan.metadata()["peak_rule_sha256"] or not v["native_peak_search_performed"]
+            or max(ref["dual"],v["projected_gradient_dual_norm"])>tol):
+        raise ValueError("stored complete rule lacks matching state, native duals, tangent or physical axes")
+    return saved_state(info["state"],states,n)
+
+
 def run(a):
     from amplitude_free_spline import FreeShell
     from amplitude_l48_zero_pilot_c813950b import controls
@@ -107,12 +135,34 @@ def run(a):
       "amplitude_meridian_insert_c813950b.py","amplitude_free_spline.py","amplitude_native_polish.py",
       "amplitude_native_tangent.py","amplitude_readback.py","amplitude_stability.py", "amplitude_native_quadrature.py",
       "amplitude_native_reference_c813950b.py","amplitude_l48_direction_c813950b.py","q151_geometry.py")
-    result=dict(numerical_source=os.environ.get("GITHUB_SHA"),run=os.environ.get("GITHUB_RUN_ID"),
+    if a.local_run_id or a.frozen_commit:
+        if (not a.local_run_id or not re.fullmatch(r"[-a-zA-Z0-9_.]{1,100}",a.local_run_id)
+                or not re.fullmatch(r"[0-9a-f]{40}",a.frozen_commit or "")):
+            raise ValueError("local execution requires its own run ID and immutable source commit")
+        numeric,run_id,backend=a.frozen_commit,a.local_run_id,"local"
+    else:
+        numeric,run_id,backend=os.environ.get("GITHUB_SHA"),os.environ.get("GITHUB_RUN_ID"),"github_actions"
+        if not numeric or not run_id:
+            raise ValueError("supply --local-run-id and --frozen-commit outside Actions")
+    result=dict(numerical_source=numeric,run=run_id,backend=backend,
                 parameter_sha256=digest(a.parameters),source_state_sha256=p["source_state_sha256"],
                 source_artifact_zip_sha256=p["source_zip_sha256"],source_input_sha256=archived["provenance"]["input_sha256"],
                 script_sha256={s:digest(src/s) for s in files},native_grids=p["expected_grids"],levels={})
     if result["script_sha256"]["amplitude_free_spline.py"]!=p["expected_free_spline_sha256"]:
         raise ValueError("core trial-space implementation differs from the verified knot-insertion QA")
+    previous={}
+    existing=a.out/"meridian_local16.json"
+    if existing.exists():
+        if not a.resume:
+            raise ValueError("existing numerical output requires --resume")
+        old=json.loads(existing.read_text())
+        for key in ("numerical_source","run","backend","parameter_sha256","source_state_sha256",
+                    "source_artifact_zip_sha256","source_input_sha256","script_sha256","native_grids"):
+            if old[key]!=result[key]:
+                raise ValueError("resume source, controls, code or axes differ: "+key)
+        previous=old["levels"]
+        result["levels"]=dict(previous)
+        result["previous_elapsed_s"]=old.get("previous_elapsed_s",0.)+old["elapsed_s"]
     def stage(label):
         result.update(stage=label,elapsed_s=time.monotonic()-started)
         write(a.out/"meridian_local16.json",result)
@@ -122,14 +172,36 @@ def run(a):
     tol=p["stationarity_tolerance"];sets={};orig_ref=archived["G4"]["positive_grid"]
     for label,nn in (("uniform_L48x64",None),("central16_L64x64",fine)):
         n=48 if nn is None else 64
-        m=FreeShell(a.cache,"H150",.6,n,64,quad=4,source_stride=16,family_order=24,frame="polar_caps",
+        prev=previous.get(label,{})
+        oldrules=prev.get("rules",{})
+        number=9070 if nn is None else 12142
+        sets[label]={}
+        for o in (4,6):
+            oldrule=oldrules.get("G"+str(o),{})
+            xdone=finished_rule(oldrule,o,number,plans[(o,512)],tol,a.states)
+            if xdone is not None:
+                sets[label][o]=xdone
+        if len(sets[label])==2 and prev.get("G4_to_G6",{}).get("all_observations_pass"):
+            if not oldrules["G4"]["angular_peak_doubling"]["pass_2pct"]:
+                raise ValueError("stored angular peak audit did not pass")
+            stage(label+"_reused_completed_rules")
+            continue
+        work=a.work/label;work.mkdir(exist_ok=True)
+        # FreeShell writes a constructor-only data cache. Keep it off the shared
+        # geometry volume. Only files in this invocation's fresh directory are removed.
+        private=tempfile.TemporaryDirectory(dir=work,prefix="constructor-")
+        model_cache=Path(private.name)
+        for folder in {Path(k).parts[0] for k in archived["provenance"]["input_sha256"]}:
+            (model_cache/folder).symlink_to((a.cache/folder).resolve(),target_is_directory=True)
+        m=FreeShell(model_cache,"H150",.6,n,64,quad=4,source_stride=16,family_order=24,frame="polar_caps",
                     gauge_n_angle=1024,control_n_angle=1024,meridian_nodes=nn)
+        for cachefile in model_cache.glob("amplitude_geometry_v3_*.npz"):
+            cachefile.unlink()
         if m.n!=(9070 if nn is None else 12142):
             raise ValueError("unexpected conditional equilibrium dimension")
         del m.position_basis
-        work=a.work/label;work.mkdir(exist_ok=True)
         disk=offload_compact(m,work)
-        level=result["levels"][label]=dict(coefficients=m.n,basis_signature=m.basis_signature,compact=disk,rules={})
+        level=result["levels"][label]=dict(coefficients=m.n,basis_signature=m.basis_signature,compact=disk,rules=dict(oldrules))
         initial=original[0] if nn is None else inject(sets["uniform_L48x64"][4],coarse,fine,64,28)
         if nn is not None:
             obs=audit_injection(sets["uniform_L48x64"][4],initial,m,plans[(4,512)])
@@ -138,8 +210,9 @@ def run(a):
             if not obs["passed"]:
                 stage("six_jet_injection_unresolved")
                 raise ArithmeticError("inserted six-jet field differs")
-        sets[label]={}
         for order in (4,6):
+            if order in sets[label]:
+                continue
             plan=plans[(order,512)];cfg={k:v for k,v in plan.config.items() if k not in ("radial_order","peak_angular_rule")}
             x=initial if order==4 else sets[label][4]
             if np.max(np.abs(m.constraints@x-m.target(30.,0.)))>1e-8 or not m.polar_frame_record(x)["frame_proper"]:
@@ -160,10 +233,20 @@ def run(a):
                 level["injection"]["controls"]=controls(m,x)
                 if max(map(abs,dif.values()))>1e-10:
                     raise ArithmeticError("same-field energy did not replay after insertion")
+            prior=oldrules.get("G"+str(order),{})
+            oldchunks=prior.get("chunks",[])
+            if oldchunks:
+                if prior["initial_state_sha256"]!=info["initial_state_sha256"]:
+                    raise ValueError("local resume would switch to another numerical branch")
+                x=saved_state(oldchunks[-1]["state"],a.states,m.n)
+                if (np.max(np.abs(m.constraints@x-m.target(30.,0.)))>1e-8 or not m.polar_frame_record(x)["frame_proper"]):
+                    raise ValueError("saved local chunk lost its controls or proper frame")
+                info["chunks"]=list(oldchunks)
+                info["resumed_from_state_sha256"]=state_sha(x)
             stage(label+"_G"+str(order)+"_initial_duals")
             # If G6 fails the same-field dual, continue from the G4 equilibrium
             # on its own original G6 energy, gradient and Hessian.
-            for j in range(4):
+            for j in range(len(oldchunks),len(oldchunks)+4):
                 xs,rs,aa,hh=polish_many(m,[x],[ctrl],max_steps=4,stability=True,return_tangents=True,
                        native_newton_after=2,final_peak_search=False,fixed_native_metric=ref,**opts)
                 y=xs[0];au=aa[0];H=hh[0];native=rs[0]
@@ -208,8 +291,11 @@ def run(a):
         if not level["G4_to_G6"]["all_observations_pass"] or not lev["G4"]["angular_peak_doubling"]["pass_2pct"]:
             stage(label+"_quadrature_observations_unresolved")
             raise ArithmeticError("common-rule equilibrium outputs did not pass angular or integration refinement")
+        stage(label+"_both_rules_audited")
         del m
         trim()
+        (work/disk["stored_as"]).unlink(missing_ok=True)
+        private.cleanup()
     first,last=result["levels"].values()
     result["adjacent_spatial_observations"]={"G"+str(o):compare(first["rules"]["G"+str(o)]["final"],
                        last["rules"]["G"+str(o)]["final"],p["U_relative_gate"],p["other_relative_gate"]) for o in (4,6)}
@@ -221,4 +307,7 @@ if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)
     for name in ("parameters","artifact","cache","out","states","work"):
         ap.add_argument("--"+name,required=True,type=Path)
+    ap.add_argument("--local-run-id")
+    ap.add_argument("--frozen-commit")
+    ap.add_argument("--resume",action="store_true")
     run(ap.parse_args())
