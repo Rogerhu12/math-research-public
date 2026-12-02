@@ -18,10 +18,31 @@ ZERO_FIELDS = (
     'max_penetration_mm', 'max_waist_indentation_mm', 'max_pad_contact_area_mm2',
 )
 QUANTUM = Decimal('0.000001')
+GEOMETRY_SOURCES = (
+    '../results/R152-q151-material-chord-and-whole-phase-geometry.md',
+    '../results/R154-q151-whole-material-and-image-distance.md',
+    'scripts/q151_geometry.py',
+)
 
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def verify_geometry_sources(params):
+    expected = params['geometry_sources']
+    if set(expected) != set(GEOMETRY_SOURCES):
+        raise ValueError('The geometric comparison requires the R152, R154 and q151 geometry sources')
+    checked = {}
+    for relative in GEOMETRY_SOURCES:
+        data = (BASE / relative).read_bytes()
+        header = f'blob {len(data)}\0'.encode('ascii')
+        actual = hashlib.sha1(header + data).hexdigest()
+        if actual != expected[relative]:
+            raise ValueError(f'{relative}: expected Git blob {expected[relative]}, got {actual}; '
+                             f'use the sources at {params["geometry_source_commit"]}')
+        checked[relative] = actual
+    return checked
 
 
 def dec(value):
@@ -37,6 +58,7 @@ def upper(value):
 
 
 def result(params, path):
+    checked_sources = verify_geometry_sources(params)
     with localcontext() as ctx:
         ctx.prec = 50
         scale = dec(params['height_mm']) / dec(params['original_height'])
@@ -77,7 +99,8 @@ def result(params, path):
         numerical_continuation=False,numerical_discretization_convergence_assessed=False,
         other_held_pose_results='Separate physical controls; their convergence status is unchanged by this comparison.',
         parameter_source=path.name,parameter_sha256=digest(path),reproducer_sha256=digest(Path(__file__)),
-        geometry_source_commit=params['geometry_source_commit'],proof_commit=params['proof_commit'],
+        geometry_source_commit=params['geometry_source_commit'],checked_geometry_git_blobs=checked_sources,
+        proof_commit=params['proof_commit'],
         proof_note=params['proof_note'],cases=rows)
 
 
