@@ -1,6 +1,6 @@
 # 交接：改变被排Cauchy数据，继续完整固定度量求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`5e41c3447c6c8398fc469f3c352af68762b0de8d`，2026-12-02T09:35:50.990790+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`a9c6d5270b5fbcf03e1c50823d0c3bd256ab9269`，2026-12-02T09:53:53.391226+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。原接手与旧证在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮08:45前的精确旧字段/记录完整保存在[换卷前快照](notes/2026-12-02-2f975-handoff-before-second-mount-and-r475.md)。下列是当前断点，不重报旧结论。
 
@@ -18,7 +18,7 @@
 
 [R471](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)排e743两正K圈II反号的C²近邻。真实a925恢复圈后5018ppm，[五步](notes/2026-12-02-2f975-fixed-five-guarded-gram-steps.md)0a81到3953ppm，再[三步](notes/2026-12-02-2f975-fixed-three-signed-curvature-steps.md)37120到3549ppm；每次两整圈全角全时正定重新付，整Gram和自身管未付。
 
-[R474](results/R474-repaired-R436-curved-circles-and-embedded-family.md)保R436准确旋转平肩，真实5bf100修两弯壁整圈负定，自己全时C²嵌入、D<3.694493756、材料比>.05013407636、δE>0已证；六网G2731ppm仍有限。[同一5bf100自己的.36945全时法管](notes/2026-12-02-2f975-closure-r474-normal-tube.md)已逐支持和全角认证，0未决且质量精确8，reach/D>.10000016901412；不转给后继。其后同g六步/七步尾记已恢复待逐条提交。
+[R474](results/R474-repaired-R436-curved-circles-and-embedded-family.md)保R436准确旋转平肩，真实5bf100修两弯壁整圈负定，自己全时C²嵌入、D<3.694493756、材料比>.05013407636、δE>0已证；六网G2731ppm仍有限。[同一5bf100自己的.36945全时法管](notes/2026-12-02-2f975-closure-r474-normal-tube.md)已逐支持和全角认证，0未决且质量精确8，reach/D>.10000016901412；不转给后继。同g[六步13a02d](notes/2026-12-02-2f975-fixed-r436-six-guarded-steps.md)六网至1643.958ppm，两整圈全时负定与自己的嵌入/材料已付，自己的reach未付；七步尾记待提交。
 
 **[R475](results/R475-fixed-53d-rotational-cauchy-data-force-curvature-blowup.md)现在严格排固定准确旋转肩的精确C²延拓。** 实际53d两flat带cap→v1全K<0、G′>0，W首正末负，既有C² Cauchy唯一性迫旋转且在内部简单零曲率发散。这不是只排一个数值方向；必须改真实肩Cauchy数据或换完整g。旧有限误差/几何仍有效，无C⁰误差下界或全题不可能声称。
 
