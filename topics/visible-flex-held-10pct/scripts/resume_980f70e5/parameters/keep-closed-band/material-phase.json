@@ -1,0 +1,41 @@
+{
+  "source": "c59eb2d641bb4a595b79c75f0dec4e26a6e33237231ca9936587725eefed74a7",
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+  "global_metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "state": "f1f3036b45aa4f2aeee39ffd056cb0274d05db2cb7725c4bdeb9c7a52d5bee16",
+  "physical": "ea52de6eccd403cd3c628399cff34d4dce188af76f7593df0f67c8f8ec6f6380",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "fixed_profile": "8653df55c241b30f7bab14d0441816e6e0b60a20d4eb296ec9ea8e80c5a1b77b",
+  "physical_port": "3b6df0e3333cb2b710b12f07a84f47fd2901e5a70bce86bb265d6976142127ad",
+  "chart_jet_source": "c6779b0b147cb299c7a979ec506358369ed0e97526de5fbd375f61447442ef9d",
+  "native_flow_source": "scripts/950f-prefix-adaptive-chart-bvp-v2.py",
+  "native_flow_sha256": "958a9e2e428f8d64dfc786bed515bad77a208433fa16af7cbbe6f03b1bcc7ebe",
+  "spline_knots_hex": [
+    "0x0.0p+0",
+    "0x1.0000000000000p-1",
+    "0x1.0000000000000p+0"
+  ],
+  "spline_coefficients_exact": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "warp_exact": "4080261262397669/9007199254740992",
+  "end_exact": "4314921964400839/2251799813685248",
+  "material_angular_derivative_lower_exact": "4926937992343323/9007199254740992",
+  "scope": "The original flow.spline polynomial is identically one on both spans. Phi_s(theta)=theta-e(s)sin(2theta)/2, e(s)=warp*(1-B0(clip(4s/end-3,0,1))). At fixed physical angle the inverse exists on the full circle. The closed family uses space rotation after material angle translation by the opposite amount."
+}

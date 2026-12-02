@@ -4,11 +4,11 @@
 
 ## 规则、授权和已读提交
 
-公开读头 **0a7b56bfcc8d6f9c46576874295182636ccfe47b**（15:36 UTC重建副本后真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库本轮真实pull已到 **f640dd9ebd2035c02a3bd3306e62289f783398b5**，15:28核根README相对e7ef415467d03beb8c2017173f0698b6fade4839差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
+公开读头 **8cbf6bb907aa4e9b1a96a0f4c9e45d6e05ab3938**（15:36 UTC重建副本后真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:20 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
 
 根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/0e42aec83a53e8725ff58334886a4294aff73c18/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
 
-本次续接重推规则读头（双README空差）：681f8731e266801e095f33ee0940f083cb4e9390、29334dcc22b22e237e8609d6000138ab97cc307e、0a7b56bfcc8d6f9c46576874295182636ccfe47b。
+本次续接重推规则读头（双README空差）：681f8731e266801e095f33ee0940f083cb4e9390、29334dcc22b22e237e8609d6000138ab97cc307e、0a7b56bfcc8d6f9c46576874295182636ccfe47b、8cbf6bb907aa4e9b1a96a0f4c9e45d6e05ab3938。
 
 ## 1. 原固定g径向精化
 
@@ -39,10 +39,10 @@ R202草稿a8a09b05041e4335f6cc7d0579b15a2d0da31f4829220fb8e022658455f8d6bf已根
 
 ## 4. 同一个keep固定g闭族的联合修正
 
-keep field7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c，g c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159。R191真肩、R193真全帽各自区间已核。R199给确切公共二jet闭C²嵌入，R200全带30720盒/四固定平盘标记给全E(3) δE>0、reach/D>.1007181862、δmat/D>.1002354995；但原g一个真点误差>[1.8022087]e−5，明确失败。固定标记误差1.081e−74也不收敛；另g_mark须独立记为新目标。相位正确为Φ_s=θ−e(s)sin2θ/2共轭，warp 0x1.cfdf3b645a1cap−2，非裸图册平移。实际flow.spline恒1的源和证根已逐字独立核c59eb2d6…/ed1767c9…，待推；标记应加在未标记相位族固定平盘，不能旋转已标记全体。
+keep field7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c，g c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159。R191真肩、R193真全帽各自区间已核。R199给确切公共二jet闭C²嵌入，R200全带30720盒/四固定平盘标记给全E(3) δE>0、reach/D>.1007181862、δmat/D>.1002354995；但原g一个真点误差>[1.8022087]e−5，明确失败。固定标记误差1.081e−74也不收敛；另g_mark须独立记为新目标。相位正确为Φ_s=θ−e(s)sin2θ/2共轭，warp 0x1.cfdf3b645a1cap−2，非裸图册平移。实际flow.spline恒1的源和证根已逐字独立核c59eb2d6…/ed1767c9…并入R199；R200已明确写出固定材料/空间四盘加图的全族公式。
 
 keep全部原肩内部方向46911732949/15623825128已返回，原68417矩阵逐字同、端点/参数回差0、后向8.255503e−18。真原帽6方向+肩4方向现用于同g全705肩跨、353帽径节点的完整三Gram。最新**训练网格**误差2.4720103460040563e−7，具体有限候选/dev/shm/held10-keep-finite-band/closed-metric-trial.npz SHAfe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2。独立偏格/连续metric/K/support尚未回读；未达到完成门。必须冻结小系数、重建输入/公共两jet，并继续同g真实精化，不把一次训练值或固定修补当极限。
 
 ## 资源与不中断接续
 
-15:32 UTC宿主重置，已用连接器推ffbcaf3fbb10efa810932c689e2ab2b372d280e8保全记录；现已恢复，临时内存全清，云原计算继续。未回读结果不认通过，恢复后补拉取并优先推已审小源/小系数。只迁自己不可变数据并逐SHA后软链；held10-work中readonly-offload.json、runtime-offload-1403.json、runtime-offload-1532.json、private-pack-cache-1404.json、public-pack-cache-1430.json、git-pack-cache-1505.json、git-pack-cache-1529.json记全部。/tmp或/dev/shm消失则以远端和真实工件恢复；已审phase源待推；runs训练候选的小系数未成功写持久路径，必须按已付输入确定性重建，未重读前不认独立验收。geometry继续真高阶/新内口；history继续新自己45与全圈设计；runs继续全闭面同g修正及精化。只有同一族全部完成才改QUEUE完成。
+15:32 UTC宿主重置，已用连接器推ffbcaf3fbb10efa810932c689e2ab2b372d280e8保全记录；现已恢复，临时内存全清，云原计算继续。未回读结果不认通过，恢复后补拉取并优先推已审小源/小系数。只迁自己不可变数据并逐SHA后软链；held10-work中readonly-offload.json、runtime-offload-1403.json、runtime-offload-1532.json、private-pack-cache-1404.json、public-pack-cache-1430.json、git-pack-cache-1505.json、git-pack-cache-1529.json记全部。/tmp或/dev/shm消失则以远端和真实工件恢复；runs已从原输入确定性再生训练候选，完整2.4MB SHA仍fe2622bd…，小hex控制6e427d01…已写持久路径待审推；未回读的偏格/连续证不认通过。私库恢复副本在/tmp/held10-private-live-1541，根路径软链；旧公开副本逐SHA移至/tmp/held10-public-before-reset-1536。geometry继续真高阶/新内口；history继续新自己45与全圈设计；runs继续全闭面同g修正及精化。只有同一族全部完成才改QUEUE完成。
