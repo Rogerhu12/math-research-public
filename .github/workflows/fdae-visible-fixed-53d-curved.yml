@@ -10,20 +10,20 @@ on:
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/march.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/bvp.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/material_bounds.py
-      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/temporal.py
-      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/rigid_bounds.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/curvature_witness.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/shape_control.py
 
 permissions:
   contents: read
 
 concurrency:
-  group: fdae-visible-physical-time-envelope
+  group: fdae-visible-complete-shape-feedback
   cancel-in-progress: false
 
 jobs:
   physical:
     runs-on: ubuntu-latest
-    timeout-minutes: 110
+    timeout-minutes: 125
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -65,7 +65,7 @@ jobs:
           git -C "$repo" checkout --detach "$base"
           git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$torus/"
           cp -a "$repo/$torus" "$work/torus"
-          for file in domain.py march.py bvp.py material_bounds.py curvature_witness.py rigid_bounds.py temporal.py; do
+          for file in domain.py march.py bvp.py material_bounds.py curvature_witness.py shape_control.py; do
             git -C "$repo" show "$GITHUB_SHA:$owner/$file" > "$work/consumers/$file"
           done
           git -C "$repo" checkout --detach "$old"
@@ -154,31 +154,28 @@ jobs:
           print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
           if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
-      - name: 13 actual physical time states with continuous-time polynomial pricing and full endpoint alignment
+      - name: Regenerate warm strong-material states at fixed e72 or recovered 53d identity
         id: boundary1
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
         run: |
-          export PYTHONPATH="$SCI_WORK/consumers:$SCI_LIB"
+          export PYTHONPATH="$SCI_LIB"
           status=0
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
-            if test ! -f "$input"; then echo "target=$target boundary1=skipped-no-literal-reference"; continue; fi
-            out="$SCI_WORK/boundary1-$target-times"
-            warm=()
-            if test 'boundary1' = boundary2 && test -d "$SCI_WORK/boundary1-$target-times"; then warm=(--warm-dir "$SCI_WORK/boundary1-$target-times"); fi
-            mapfile -t amps < <(python "$SCI_WORK/consumers/temporal.py" times 13)
-            echo "target=$target boundary1=real-time-grid"
-            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes 13 --nodes 97 --maxnodes 937 --metric 2560 --hol 144 --angular 600 --radial 240 --held 851 --offset .3917 --tol 2e-6 --center-order 4 --save-states "${warm[@]}" --amplitudes "${amps[@]}" || status=1
-            python -u "$SCI_WORK/consumers/temporal.py" price "$input" "$out" "$out/time.json" --target "$target" --n 13 --latitudes 15 --angles 31 --offset 3 --arc 16384 --split 1 || status=1
-            read -r left right < <(python -c 'import sys,temporal; x=temporal.times(int(sys.argv[1])); print(x.index(-.16),x.index(.15))' 13)
-            if test -f "$out/case-$left-chart-0.npz" && test -f "$out/case-$right-chart-0.npz"; then
-              python -u "$SCI_WORK/consumers/rigid_bounds.py" "$out/case-$left-chart-5.npz" "$out/case-$left-chart-0.npz" "$out/case-$right-chart-5.npz" "$out/case-$right-chart-0.npz" --out "$out/alignment.json" || status=1
-            fi
+            if test ! -f "$input"; then echo "target=$target seed=skipped-no-literal-reference"; continue; fi
+            out="$SCI_WORK/seed-$target"
+            echo "target=$target seed=old-load"
+            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes 13 --nodes 129 --maxnodes 1681 --metric 2560 --hol 252 --angular 1512 --radial 464 --held 2243 --offset .6271 --tol 3e-6 --save-states --rms --price .17 -.17 --amplitudes .02 .06 .10 .12 .135 .15 .16 .17 -.02 -.06 -.10 -.12 -.135 -.15 -.16 -.17 || status=1
+            for case in 7 15; do
+              if test -f "$out/case-$case-chart-0.npz"; then
+                python -u "$SCI_WORK/consumers/curvature_witness.py" "$out/case-$case-chart-5.npz" "$out/case-$case-chart-0.npz" --out "$out/curvature-$case.json" || status=1
+              fi
+            done
             rm -f "$out"/case-*-chart-*.npz
           done
           exit "$status"
-      - name: 25 actual physical time states with continuous-time polynomial pricing and full endpoint alignment
+      - name: Control the full two-shoulder principal eigenspaces and audit each actual retained endpoint
         id: boundary2
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -187,19 +184,20 @@ jobs:
           status=0
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
-            if test ! -f "$input"; then echo "target=$target boundary2=skipped-no-literal-reference"; continue; fi
-            out="$SCI_WORK/boundary2-$target-times"
-            warm=()
-            if test 'boundary2' = boundary2 && test -d "$SCI_WORK/boundary1-$target-times"; then warm=(--warm-dir "$SCI_WORK/boundary1-$target-times"); fi
-            mapfile -t amps < <(python "$SCI_WORK/consumers/temporal.py" times 25)
-            echo "target=$target boundary2=real-time-grid"
-            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes 17 --nodes 129 --maxnodes 937 --metric 2560 --hol 144 --angular 840 --radial 336 --held 1091 --offset .3917 --tol 4e-7 --center-order 4 --save-states "${warm[@]}" --amplitudes "${amps[@]}" || status=1
-            python -u "$SCI_WORK/consumers/temporal.py" price "$input" "$out" "$out/time.json" --target "$target" --n 25 --latitudes 29 --angles 53 --offset 7 --arc 16384 --split 1 || status=1
-            read -r left right < <(python -c 'import sys,temporal; x=temporal.times(int(sys.argv[1])); print(x.index(-.16),x.index(.15))' 25)
-            if test -f "$out/case-$left-chart-0.npz" && test -f "$out/case-$right-chart-0.npz"; then
-              python -u "$SCI_WORK/consumers/rigid_bounds.py" "$out/case-$left-chart-5.npz" "$out/case-$left-chart-0.npz" "$out/case-$right-chart-5.npz" "$out/case-$right-chart-0.npz" --out "$out/alignment.json" || status=1
+            if test ! -f "$input"; then echo "target=$target feedback=skipped-no-literal-reference"; continue; fi
+            seed="$SCI_WORK/seed-$target"
+            paths=()
+            for amp in .17 -.17; do
+              out="$SCI_WORK/$target-$amp-feedback"
+              echo "target=$target feedback=$amp"
+              python -u "$SCI_WORK/consumers/shape_control.py" "$input" "$seed" "$out" --target "$target" --amplitude "$amp" --modes 13 --cap 2.56 --cycles 8 --sin6 .012 || { status=1; continue; }
+              last=$(python -c 'import json,sys;print(json.load(open(sys.argv[1])).get("accepted_index",0))' "$out/receipt.json")
+              paths+=("$out/case-$last-chart-5.npz" "$out/case-$last-chart-0.npz")
+              python -u "$SCI_WORK/consumers/curvature_witness.py" "$out/case-$last-chart-5.npz" "$out/case-$last-chart-0.npz" --out "$out/curvature.json" || status=1
+            done
+            if test ${#paths[@]} -eq 4; then
+              python -u "$SCI_WORK/consumers/material_bounds.py" "${paths[@]}" --cut 58 --out "$SCI_WORK/$target-feedback-material.json" || status=1
             fi
-            rm -f "$out"/case-*-chart-*.npz
           done
           exit "$status"
       - name: Certify the two signed radial domains for each recovered identity
