@@ -29,8 +29,12 @@ def sha(path):
 
 
 def save(path,data):
+    def scalar(value):
+        if isinstance(value,np.generic):
+            return value.item()
+        raise TypeError(f'Unsupported receipt value: {type(value).__name__}')
     tmp=path.with_suffix('.tmp')
-    tmp.write_text(json.dumps(data,indent=2,allow_nan=False)+'\n')
+    tmp.write_text(json.dumps(data,indent=2,allow_nan=False,default=scalar)+'\n')
     tmp.replace(path)
 
 
@@ -189,6 +193,7 @@ def run(a,scratch):
     # Preserve the registered seed exactly. An incorrect body frame is
     # rejected below, never repaired by an arbitrary coefficient change.
     solver.frame_projection=np.eye(new.size)
+    frame_null=float(np.linalg.norm(new.gauge@solver.W)/max(1.,np.linalg.norm(new.gauge)*np.linalg.norm(solver.W)))
     rings=[[(s.grid.side[j],s.grid.q[j]) for j in s.rings] for s in (old,new)]
     result=dict(schema='q151-cross-grid-frozen-section-correction-4f20805d-v1',
                 original_source=original,original_archive=list(a.source),receipt_sha256=sha(receiptpath),
@@ -199,7 +204,7 @@ def run(a,scratch):
                 kind=a.kind,indices=ids,correct=a.correct,independent_grid=list(a.audit_grid),
                 independent_source_span_order=a.native_order,source=source,tolerance=doc['stationarity_gate'],
                 note='A corrected phase-only snapshot is an independently relaxed equilibrium; separate snapshots do not define a continued loading history.',
-                complete=False,states=[])
+                relative_frame_whitener_null_residual=frame_null,complete=False,states=[])
     a.out.mkdir(parents=True,exist_ok=True)
     state_dir=a.out/'states'/'corrected'
     state_dir.mkdir(parents=True,exist_ok=True)
@@ -229,9 +234,14 @@ def run(a,scratch):
                target_control_C_mm=target,source_ring_check_mm=source_control_check,target_ring_check_mm=target_control_check,
                target_control_retarget_mm=[None if target is None else float(target-C),float(-S)],
                mapped_native_observables=new.strains(z),mapped_native_target_residual=residual(new,solver,z,grad,row))
-        if valid and frame<1e-8 and a.correct:
+        registered=frame<1e-8 and r['mapped_native_observables']['registration_min_eigen_mm2']>0
+        if valid and registered and a.correct:
             xc,corrected=solver.solve(z,degree,target,True)
             r['corrected_state']=corrected
+            r['frame_change_during_correction']=float(np.max(abs(new.gauge@(xc-z))))
+            admissible=bool(corrected['frame_residual']<1e-8 and corrected['constraint_residual_mm']<1e-8
+                            and corrected['registration_min_eigen_mm2']>0 and corrected['min_area_ratio']>0)
+            r['corrected_frame_and_controls_verified']=admissible
             r['corrected_x_sha256']=hashlib.sha256(xc.tobytes()).hexdigest()
             gradfine,physical=readback(new,xc,*a.audit_grid,a.native_order)
             g=residual(new,solver,xc,gradfine,row)
@@ -239,12 +249,14 @@ def run(a,scratch):
             r['independent_projected_gradient']=g
             r['corrected_native_and_independent_stationary']=bool(corrected['stationary'] and g['inf']<=doc['stationarity_gate'])
             r['corrected_complete_native_spectrum_nonnegative']=bool(corrected['negative_modes']==0)
+            r['corrected_feasible_stationary_and_native_stable']=bool(admissible and
+                r['corrected_native_and_independent_stationary'] and r['corrected_complete_native_spectrum_nonnegative'])
             np.savez_compressed(state_dir/f'{a.kind}-{ordinal}.npz',x=xc,mapped_x=z,
                                 source_x_sha256=entries[ordinal]['x_sha256'],target_grid=target_grid,
                                 target_angles_deg=new.angles)
         else:
             r['correction_status']='disabled or original physical frame/transfer failed'
-            if valid and frame<1e-8:
+            if valid and registered:
                 np.savez_compressed(state_dir/f'{a.kind}-{ordinal}.npz',mapped_x=z,
                                     source_x_sha256=entries[ordinal]['x_sha256'],target_grid=target_grid,
                                     target_angles_deg=new.angles)
