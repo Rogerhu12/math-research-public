@@ -1,0 +1,18 @@
+{
+  "source_git_blob": "585455983c07b231e39b5610cb16af1ec7e63bf0",
+  "source_commit": "fb78a34b6b0d0b87d45047439bf354db16d321dd",
+  "argv": [
+    "--shapes",
+    "0",
+    ".02",
+    ".25",
+    ".5",
+    "1",
+    "--levels",
+    "32:384",
+    "48:768",
+    "64:1536",
+    "96:3072"
+  ],
+  "scope": "Fixed actual R938 metric, analytical true-arclength oval, Cartesian Cauchy evolution. Samples and incomplete rings are not full cap or all-time tube certificates."
+}
