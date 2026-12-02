@@ -5,12 +5,11 @@
   "level": "P-F24-L12x16",
   "mode": "fold",
   "label": "fold-H150-a90-P-F24-L12x16",
-  "at_utc": "2026-12-02T20:10:25.348679+00:00",
-  "elapsed_s": 6313.666590238,
+  "at_utc": "2026-12-02T20:13:29.494421+00:00",
+  "elapsed_s": 6497.81232096,
   "process_returncode": null,
-  "output_lines": 1397,
+  "output_lines": 1398,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2880, \"total\": 4376, \"states\": 1, \"elapsed_s\": 243.0211946964264}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3040, \"total\": 4376, \"states\": 1, \"elapsed_s\": 246.79595470428467}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 4376, \"states\": 1, \"elapsed_s\": 250.54432010650635}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3360, \"total\": 4376, \"states\": 1, \"elapsed_s\": 254.35437941551208}",
@@ -25,7 +24,8 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 486, \"states\": 1, \"elapsed_s\": 280.171345949173}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 160, \"total\": 486, \"states\": 1, \"elapsed_s\": 282.5492763519287}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 486, \"states\": 1, \"elapsed_s\": 284.98725986480713}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 480, \"total\": 486, \"states\": 1, \"elapsed_s\": 287.37988114356995}"
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 480, \"total\": 486, \"states\": 1, \"elapsed_s\": 287.37988114356995}",
+    "{\"stage\": \"native_section\", \"index\": 4, \"h\": 0.05704928513754533, \"C\": 7.646247559249808, \"force\": -0.0031217753007012133, \"K\": 0.00028922770590159784}"
   ],
   "status": "progress only; not acceptance"
 }
