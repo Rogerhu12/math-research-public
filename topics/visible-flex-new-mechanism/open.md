@@ -11,6 +11,8 @@
 [严格四jet](results/R938-a-certified-nonrigid-fourth-order-spatial-jet-on-one-thick-closed-material.md)只有有限阶；新双首模/混合二阶g的H10等高阶也仍开。原首52配对、旧222/908、105长帽、三cubic后18新全尺度方向及全部有限排除只在原范围有效，不重扫。
 [三件逆函数初态全法管已严证](results/R938-three-strictly-thick-inverse-inputs-from-the-whole-normal-tube.md)：原2336和h=.005的2336/2326各自D_*B_*=9.999、初reach>.1D，条件终腰幅足够；未证闭族能达到终腰，也没有后态/全时reach。改signed控制后必须对其自己的整个g/几何重证。
 
+[完整全帽有限Green方程](results/R938-a-whole-cap-Green-equation-for-finite-bends-of-the-strictly-thick-inverse-material-2326.md)3c859已根/exact核。真正W独立编码第三二形，Gauss不除l；所有整数k≥1的Green、均值及两实k2全幅矩都保留，π腰不授权删奇bulk。连续全模弱Codazzi＋Cartesian极连续可恢复真C²位。对零signed2326，在目标reach和正球支下指定真内极盘合矩<.014，可先排核部矩超界；未测任何候选核矩。全k小除数/增长和有限非线性解仍未得。LS任何连续路径排除仅在已指定Banach拓扑且所有假设实际成立时有效，非自动排所有C²路径。
+
 [首次signed已保存七步和三网](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)：首[1010,1864] fine I3−4.45561e−5/I5+.01106218、条件macro.119615，非共同零；最终JSON失败不能冒complete。54df恢复run46970630436只补丢失两独立读数，首次后两案，不重2436/七步/三网。真正complete才配局部伴随9d14。
 
 [真实局域I3/I5伴随](results/R938-the-local-cubic-and-fifth-adjoints-on-the-physical-transfer-leaf.md)连同[逆肩SL2叶定理](results/R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)允许固定整个外部/真实D/reach；但需实际5权/5紧支矩阵、严格局部右逆与把非零残差带到共同零的定量范围。广10控旧atlas的浮SL2 rank3、核双迹满秩不代替这一点，纯flat肩已排；即使共同低阶零也须全部高频/均值、有限宏幅及全几何。
