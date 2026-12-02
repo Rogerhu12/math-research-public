@@ -224,6 +224,7 @@ def main():
     p.add_argument("--seed",type=Path)
     p.add_argument("--starting-controls",type=Path,help="Apply signed physical controls before resolving the mixed rows")
     p.add_argument("--cut",type=float,default=1.5949426040405668)
+    p.add_argument("--response",type=Path,help="Save the true endpoint response after eliminating the original interior columns")
     p.add_argument("--left-only",type=int,metavar="MAX_MODE",help="Keep the exact original raw cone and fit only the left M trace using the specified even support bandwidth")
     p.add_argument("--support-chart",type=float,help="Restore physical azimuth over this arclength from the frozen original support normal angle")
     p.add_argument("--gap-floor",type=float,help="Lower bound on the real equatorial half-chord functional during shape fitting")
@@ -303,6 +304,20 @@ def main():
                 seed=sha(a.seed) if a.seed else None,starting_controls=sha(a.starting_controls) if a.starting_controls else None,arrays=sha(arr),order=K,radial=a.radial,sample=a.sample,
                 support_chart=a.support_chart,left_only=a.left_only,gap_floor=a.gap_floor,project_interior=a.project_interior,controls=dict(zip(tags,[float(x).hex() for x in coeff])),history=hist,stages=stages,
                 scope="Finite Fourier and radial collocation of the full original Gauss--Codazzi shoulder. New signed edges need their own cap, Cartesian seam and shape proof.")
+    if a.response is not None and stages:
+        F,H,lu=rows.read(y,coeff,1.,True)
+        JB,JH=ports.jac(coeff)
+        rhs=np.zeros((len(F),len(tags)))
+        rhs[:rows.d]=JB
+        J=lu.solve(rhs)[rows.right_index]-JH
+        row_names=[f"left_M_sin{m}" for m in ports.rf]+[f"right_M_sin{m}" for m in ports.rf]+["right_N_mean"]
+        tmp=a.response.with_suffix(".partial")
+        with tmp.open("wb") as dst:
+            np.savez_compressed(dst,field=sha(arr),metric=inputs["fixed"],raw=inputs["raw"],support=inputs["support"],
+                row_names=row_names,parameters=tags,base=H,J=J,controls=coeff,interior_residual=max(abs(F)))
+        tmp.replace(a.response)
+        report["response_sha256"]=sha(a.response)
+        report["response_scope"]="Derivative of complete retained M traces and outer N mean. Baseline and columns use the same original mixed boundary problem and signed Frenet raw."
     a.out.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
     if not stages:
         raise SystemExit("Failed to reach the original input boundary continuation")
