@@ -13,13 +13,15 @@
       --case H150-h060 --level L12x16 --mode all \
       --out "$Q151_OUT/H150-h060-L12x16" --states "$Q151_OUT/states/H150-h060-L12x16"
 
-收集时指定一次参数一致的网格加密序列，同一物理点只选一个版本的原回执。下面的 run 编号指第一批 H150、0.6 mm 试算。加入后续运行时将相应结果文件追加到参数列表。大于 1 MB 的表自动压缩为可顺序读取的 CSV.GZ。完整系数场留在运行目录。
+收集时指定一次参数一致的网格加密序列，同一物理点只选一个版本的原回执。下面的 run 编号指第一批 H150、0.6 mm 的全壳面积规范试算。正式手持结果另选极帽规范，各规范使用单独的输出目录。大于 1 MB 的表自动压缩为可顺序读取的 CSV.GZ。完整系数场留在运行目录。
 
     raw=results/amplitude_c813950b/runs/46917640095
-    python scripts/amplitude_collect.py --runs "$raw"/*/*.json --out "$Q151_OUT/summary"
+    python scripts/amplitude_collect.py --frame area_eckart --runs "$raw"/*/*.json --out "$Q151_OUT/summary"
     records="$Q151_OUT/summary/amplitude_records.csv"
     test -f "$records" || records="$records.gz"
     python scripts/amplitude_plots.py --records "$records" --out "$Q151_OUT/figures"
+
+生产批次改传 `--frame polar_caps` 及相应运行目录，完整材料环坐标和极帽平均约束随该 frame 确定。`area_eckart` 与 `polar_caps` 的平移、转动规范不同，固定同名观测时不混作相邻网格。每份记录还注明形变基的 `family_order`。
 
 汇总清单记录每份原 JSON、几何输入、求解器源码、参数、制表脚本与结果表的哈希，并核对正式 finish 回执中的对应哈希。完整的数值证据在每点表和逐量门槛表。两种起点的固定角续算分别保留，图中选取同约束下较低的已测截面稳定候选。若没有截面稳定候选，则将该点标为待核实。绘图范围按实测端点确定，未接受或只有单级的结果用空心记号和虚线表示。[收集器](../scripts/amplitude_collect.py) · [绘图脚本](../scripts/amplitude_plots.py)
 
