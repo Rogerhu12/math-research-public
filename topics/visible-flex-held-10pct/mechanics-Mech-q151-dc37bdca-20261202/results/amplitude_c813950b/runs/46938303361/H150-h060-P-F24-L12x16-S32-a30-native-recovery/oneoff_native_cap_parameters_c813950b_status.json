@@ -1,0 +1,16 @@
+{
+  "run_id": "46938303361",
+  "workflow_source": "ebf6a7ad69d49e404cdea196db470dff6f229060",
+  "numerical_source": "3113481806aa69944447f742b4eb166532e0c4b0",
+  "launcher_sha256": "d4ac87b97d1bdfa84e7dc2c2e6d69d07644c1c10d90bd0c7f2bda6587f3036db",
+  "status": "completed",
+  "result": {
+    "file": "oneoff_native_cap_parameters_c813950b_parameters.json",
+    "sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+    "bytes": 6904
+  },
+  "returncode": 0,
+  "timed_out": false,
+  "elapsed_s": 3.569,
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
