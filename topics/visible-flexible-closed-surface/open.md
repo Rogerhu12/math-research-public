@@ -32,6 +32,8 @@
 
 **R472 当前补充：** R472证明两端偏移叶分别定向嵌入加无焦点，即由正Jac和带边度数推出整个开法管单射；不需逐个中间偏移叶。当前场两端叶的全时嵌入尚未支付。
 
+**fdae整肩释放：** [R9007](results/R9007-released-shoulders-and-four-definite-circles.md)真1683全肩非平面、四圈定号、自己嵌入/D/5%材料/δE均付，十网1604ppm。C3双极化aa0a真实三步至1484.66906ppm，开512径37角并保旧网；新图像管逐场另付。
+
 **fdae并行输入：** 固定53d已从错误38ppm支转3712→ebff双圈，再到R474四登记1840.10075和真实XYZ1769.07977；[完整源/实录](notes/2026-12-02-fdae-fixed-marked-registration-and-r475-boundary.md)。R475适用，停止保肩下降，现释放整肩非轴对称1-jet。R9002付新闭170场自身全部几何，但同g的正K错分支已证。下一R9003实际非圆外腰/双圆弧标记输入已有三阶兼容和完整Gauss联解生产；L2.2真66层独Gram .02275667、4/50正Kg圈仍错，[R9005有限阶迹](results/R9005-finite-cylindrical-cauchy-jets.md)已证；五阶204六实步独Gram .03933336但交错网Gauss更高。已统一固定32阶H的八网3步57d8，第九Gram .04882571/K2.727108仍未过；[共同矩与完整源](notes/2026-12-02-fdae-joint-cuff-angular-moments.md)。396双极化仍六阶端零，继续真XYZ及自己的全管。详见本会话HANDOFF及[新输入记录](notes/2026-12-02-fdae-two-cuff-cubic-gauss-discovery.md)。
 
 固定53d的R435完整包已恢复，256径、角85→91、23644真实未知六步至707d7b49；四独网实际峰降至44.95857315ppm。新的全域误差证正在分胞，不能把有限网报成≤1ppm或全部时间加密完成；继续同一完整g实际非线性下降，已有R434/R435结论不重跑。[六步记录](notes/2026-12-02-2f975-fixed-r435-six-nonlinear-projections.md) 随后同层54列8步实际接受至03cc8e40，第4/5网降至38.65689141/38.62772607ppm；[八步记录](notes/2026-12-02-2f975-fixed-r435-eight-localized-steps.md)。五网均入后继，自己的全域/管未付。 后继已真加密到512径/97角/50274系数并保五网加入第六，六步e7439399的六网峰最高38.1329488ppm；[真实嵌套精化](notes/2026-12-02-2f975-fixed-r435-six-enriched-steps.md)。自己的连续全域及正K分支仍待，继续解决实际38ppm平台。同层联合峰两步到1c6f6f97、最高37.74696614ppm，全部六网保留且单网反弹显列；[两步](notes/2026-12-02-2f975-root-two-joint-peak-steps.md)。这不支付正K分支或全域。

@@ -74,3 +74,7 @@ The R474 search, exact warp checker, and physical composed solver sources respec
 | `fdae-r474-marked-meridian.py` | `f0d41f6e47198010dfa7f85133b17a0477a458e3f452a8e7c749272ff91909be` |
 | `fdae-r474-meridian-monotonicity.py` | `62c43a8fb90b951de06cedd1aa7fd80084467ad37499c7e5e17a2432ed2b0a67` |
 | `fdae-r474-composed-cartesian.py` | `400715bc0f04412675b982a4e3dad505fdef846592fc72de300e1ad00fd26a42` |
+
+## Subsequent same-image tube inheritance
+
+The subsequently completed [R474 tube proof](../results/R474-repaired-R436-curved-circles-and-embedded-family.md) concerns exactly 5bf100 and proves its all-phase reach at least .36945. Since 53cc and its preceding pure markings are global material diffeomorphisms with exactly those images, that same reach now transfers to them. The new physical 4492 and R9007/1683 images require their own tube arguments. This later result updates the earlier open reach statement for 53cc only.

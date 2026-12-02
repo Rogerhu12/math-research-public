@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9007：实际释放整肩并保四整圈正确分支](results/R9007-released-shoulders-and-four-definite-circles.md)（已证明的有限场几何）：真实1683两原肩的每条内部纬圈全时非平面、四圈II严格定号；自身闭C²嵌入、D<3.69455530、材料比>.05013324、δE>0。十网1604ppm仅数值；新管及固定g收敛另待。
+
 - [R476：镜像负曲率环带无本质闭渐近线](results/R476-mirror-annulus-excludes-essential-closed-asymptotic-curves.md)（已证明）：连续Lorentz二次型、反向保型镜像且固定经弧连接两边界时，定向null线的同号交点与环带零交积矛盾。只排此曲线机制，非全局刚性；全文独审订正应用范围。
 - [R9006：简单水平圈的二阶固定度量障碍](results/R9006-turning-ring-second-variation-obstruction.md)（已证明）：任意二阶场W的角均值留下正的高模平方和，迫二阶可微同g路径的一阶m≥2全部为零；有限谐波两极化及跨圈唯一性完整。只C²连续时间和高阶起步不在排除内。
 
