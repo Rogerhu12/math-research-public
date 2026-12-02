@@ -112,6 +112,37 @@ def fixed(rows,phase_barrier,root_records=()):
                 unchecked_hessians=sum(r.get('hessian_min') is None for r in points))
 
 
+def origin_audit(groups):
+    out=[]
+    histories=sorted({b for a,b in groups})
+    for branch in histories:
+        ends={deg:min(points,key=lambda r:abs(r['C_mm'])) for (deg,b),points in groups.items() if b==branch}
+        if len(ends)<2:
+            continue
+        angles=sorted(ends)
+        rays={a:(math.cos(math.radians(2*a)),math.sin(math.radians(2*a))) for a in angles}
+        pair=max(((a,b) for i,a in enumerate(angles) for b in angles[i+1:]),
+                 key=lambda q:abs(math.sin(math.radians(2*(q[1]-q[0])))))
+        a,b=pair
+        ax,ay=rays[a]
+        bx,by=rays[b]
+        det=ax*by-ay*bx
+        if abs(det)<1e-6:
+            continue
+        fa,fb=(ends[d]['amplitude_reaction_N'] for d in pair)
+        gx,gy=(fa*by-ay*fb)/det,(ax*fb-fa*bx)/det
+        diffs={f'{d:g}':ends[d]['amplitude_reaction_N']-gx*rays[d][0]-gy*rays[d][1] for d in angles}
+        records=list(ends.values())
+        out.append(dict(branch=branch,angle_pair_deg=pair,dU_dqx_N=gx,dU_dqy_N=gy,
+            unconstrained_amplitude_force_norm_N=math.hypot(gx,gy),
+            predicted_ray_error_N=diffs,max_predicted_force_error_N=max(map(abs,diffs.values())),
+            observed_origin_energy_spread_J=max(r['total_J'] for r in records)-min(r['total_J'] for r in records),
+            min_RMS_distance_B_mm=min(r['rms_distance_B_mm'] for r in records),
+            max_RMS_distance_B_mm=max(r['rms_distance_B_mm'] for r in records),
+            interpretation='On a common fixed-origin section, g dot (cos(2 alpha),sin(2 alpha)) is the one-sided radial derivative. A nonzero g gives first-order descent when both material harmonic coordinates are released.'))
+    return out
+
+
 def cycle(rows):
     branches=defaultdict(list)
     for r in rows:
@@ -194,7 +225,7 @@ def main():
                 mesh=[a[k] for k in ('nr','nt','K','M')],C0_mm=a['C0_mm'],
                 intervals=a['intervals'],angle_step_deg=c['step_deg'],
                 phase_bending_barrier_J=den,profiles=profiles,phase_cycle=cycle(c['states']),
-                lowest_observed_sections=envelopes,
+                lowest_observed_sections=envelopes,common_origin_reaction_audit=origin_audit(groups),
                 source_sha256=sources,
                 scope='Each history is interpreted separately. The envelope selects the lowest observed stationary section with no detected negative mode and does not certify a global minimum. Sampled uphill climbs and loop work require step and mesh refinement.')
     args.out.parent.mkdir(parents=True,exist_ok=True)
