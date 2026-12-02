@@ -19,8 +19,10 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-wide-inner-980f70e5-${{ github.run_id }}
-  cancel-in-progress: false
+  # The previous run is still queued; this same group supersedes only that
+  # session-owned preparation, before it spends a numerical solve.
+  group: held10-wide-inner-980f70e5-46974512368
+  cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
   RULES_READ: 078b84e002fd90624f995c81a8620e238afd98f1
@@ -117,7 +119,7 @@ jobs:
       run: |
         ROOT="$RUNNER_TEMP/marked"
         S="$GITHUB_WORKSPACE/$TOPIC/scripts"
-        python -u -m held10_portable_main "$S/resume_980f70e5/single_chart_mesh_inputs.py" pair --work "$ROOT" --scripts "$S"
+        python -u "$S/resume_980f70e5/held10_rule_command.py" --repo "$RUNNER_TEMP/marked-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$ROOT/pair-rules.json" -- python -u -m held10_portable_main "$S/resume_980f70e5/single_chart_mesh_inputs.py" pair --work "$ROOT" --scripts "$S"
     - name: Retain the two original authenticated fields
       uses: actions/upload-artifact@v4
       with:
@@ -165,6 +167,7 @@ jobs:
           ${{ runner.temp }}/marked/canonical-math.json
           ${{ runner.temp }}/marked/trial-rules.json
           ${{ runner.temp }}/marked/prepare-rules.json
+          ${{ runner.temp }}/marked/pair-rules.json
         if-no-files-found: warn
         compression-level: 1
         retention-days: 90

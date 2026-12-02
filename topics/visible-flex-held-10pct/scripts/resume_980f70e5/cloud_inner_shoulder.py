@@ -140,7 +140,8 @@ def fit(a):
     control=target/"control.json"
     run("fit_inner_ports.py","--grid",grid.with_suffix(".npz"),"--shoulder",shape,
         "--radial",a.radial,"--modes",a.modes,"--rounds",a.rounds,
-        "--ridge",a.ridge,"--core-modes","all","--out",control)
+        "--ridge",a.ridge,"--min-material-gap",a.min_material_gap,
+        "--core-modes","all","--out",control)
     installed=target/"installed.json"
     run("install_inner_ports.py","--shoulder",shape,"--control",control.with_suffix(".npz"),
         "--core-modes","all","--out",installed)
@@ -169,6 +170,7 @@ if __name__=="__main__":
     p.add_argument("--modes",type=int,default=28)
     p.add_argument("--rounds",type=int,default=36)
     p.add_argument("--ridge",type=float,default=5e-11)
+    p.add_argument("--min-material-gap",type=float,default=.2994)
     a=p.parse_args()
     if a.stage=="prepare":
         if a.port_zip is None:p.error("--port-zip is required for prepare")

@@ -1,5 +1,6 @@
 """Fit physical Gram values jointly in Cartesian interior splines and both genuine shape ports."""
 import argparse
+from fractions import Fraction
 import json
 from pathlib import Path
 import numpy as np
@@ -75,6 +76,7 @@ def main():
     p.add_argument("--modes",type=int,default=12)
     p.add_argument("--rounds",type=int,default=24)
     p.add_argument("--ridge",type=float,default=5e-11)
+    p.add_argument("--min-material-gap",type=float,help="Design lower bound for the actual equatorial half-chord gap; the final diameter must be certified separately")
     selection=p.add_mutually_exclusive_group()
     selection.add_argument("--tied",action="store_true")
     selection.add_argument("--core-modes",nargs="+",help="Independent even support modes (space- or comma-separated), or all stored modes")
@@ -99,6 +101,18 @@ def main():
         assert all(j in raw["odd"] for j in freq[comp!=2])
         assert all(j==0 or j in raw["even"] for j in freq[comp==2])
     m=len(comp);pcount=len(ports.labels)
+    gap_weights=2*(ports.freq%4==2)
+    gap_sign=1. if float(ports.base@gap_weights)>=0 else -1.
+    gap=lambda z:gap_sign*float(ports.coefficients(z)@gap_weights)
+    gap_gradient=np.r_[gap_sign*(ports.basis@gap_weights),0.]
+    def rho_lower(z):
+        coeff=ports.coefficients(z)
+        return Fraction(1)-sum(abs((1-int(k)**2)*Fraction.from_float(float(c))) for k,c in zip(ports.freq,coeff))
+    if rho_lower(np.zeros(pcount))<=0:
+        raise ValueError('The initial exact support bound does not certify a regular equator')
+    if a.min_material_gap is not None:
+        if not 0<a.min_material_gap<gap(np.zeros(pcount)):
+            raise ValueError("The initial actual half-chord gap must exceed the positive design bound")
     A,At=angles(th,comp,freq)
     _,initial=strain(V0,T0,h,r,ga)
     knots=sample_knots(k,initial,a.radial,original)
@@ -170,7 +184,19 @@ def main():
         solved=solveh_banded(band,rhs,lower=True,overwrite_ab=True,overwrite_b=True,check_finite=False)
         del band,rhs
         schur=HH-cross.T@solved[:,1:]
-        db=np.linalg.solve((schur+schur.T)/2,-gb+cross.T@solved[:,0])
+        S=(schur+schur.T)/2
+        right=-gb+cross.T@solved[:,0]
+        db=np.linalg.solve(S,right)
+        active_gap=False
+        if a.min_material_gap is not None and gap(z)+1e-6*float(gap_gradient@db)<a.min_material_gap+1e-12:
+            # The true axis gap is linear in all support coefficients. Keep
+            # every original Gram column and impose only this physical inequality.
+            border=np.zeros((pcount+2,pcount+2))
+            border[:-1,:-1]=S
+            border[-1,:-1]=border[:-1,-1]=gap_gradient
+            required=(a.min_material_gap+1e-12-gap(z))*1e6
+            db=np.linalg.solve(border,np.r_[right,required])[:-1]
+            active_gap=True
         dq=(-solved[:,0]-solved[:,1:]@db).reshape(q.shape)*1e-6
         dz=db[:pcount]*1e-6
         def cost(v,t):
@@ -179,22 +205,28 @@ def main():
         merit=cost(val,tau)
         for step in (1.,.8,.6,.4,.25,.15,.08,.04,.02,.01,.005,.002,.001):
             qt=q+step*dq;zt=z+step*dz;tt=tau+step*db[-1]
+            if (a.min_material_gap is not None and gap(zt)<a.min_material_gap) or rho_lower(zt)<=0:
+                continue
             _,_,rr,ee=evaluate(qt,zt)
             if ee.max()<best:
                 best=float(ee.max());bq=qt.copy();bz=zt.copy()
             if cost(eig(rr*1e6),tt)<merit:
                 q=qt;z=zt;tau=tt;break
-        records.append([it,float(err.max()),best,tau,bz.tolist()])
+        records.append([it,float(err.max()),best,tau,bz.tolist(),gap(bz),active_gap])
         print(records[-1],flush=True)
         out=a.out.with_suffix(".npz")
         with out.with_suffix(".partial").open("wb") as f:
             np.savez_compressed(f,coeff=bq,knots=knots,components=comp,frequencies=freq,
                 ports=bz,port_labels=ports.labels,core_modes=ports.core_modes,tied=np.array(a.tied),end=a.end,
-                shoulder=rec["tensor"],grid=rec["arrays"],best=best)
+                shoulder=rec["tensor"],grid=rec["arrays"],best=best,
+                minimum_material_gap=-1. if a.min_material_gap is None else a.min_material_gap,
+                material_gap=gap(bz))
         out.with_suffix(".partial").replace(out)
     a.out.write_text(json.dumps(dict(source=sha(Path(__file__)),port_source=sha(Path(__file__).with_name("inner_port_basis.py")),
         shape=rec["tensor"],grid=rec["arrays"],initial=float(initial.max()),best=best,
-        control=sha(out),radial_samples=nr,quarters=len(th),ports=ports.labels,core_modes=ports.core_modes,history=records),indent=2)+"\n")
+        control=sha(out),radial_samples=nr,quarters=len(th),ports=ports.labels,core_modes=ports.core_modes,
+        minimum_material_gap=a.min_material_gap,material_gap=gap(bz),
+        core_rho_L1_lower=str(rho_lower(bz)),history=records),indent=2)+"\n")
 
 if __name__=="__main__":
     main()
