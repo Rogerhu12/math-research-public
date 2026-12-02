@@ -5,18 +5,11 @@
   "level": "P-F24-L24x32",
   "mode": "cycle",
   "label": "H150-h060-P-F24-L24x32-cycle15",
-  "at_utc": "2026-12-02T20:52:20.983473+00:00",
-  "elapsed_s": 4074.3291575269996,
+  "at_utc": "2026-12-02T20:55:28.466778+00:00",
+  "elapsed_s": 4261.812462356,
   "process_returncode": null,
-  "output_lines": 26,
+  "output_lines": 33,
   "last_output": [
-    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"forward\", \"alpha\": 135.0, \"C_mm\": -8.623266107591411e-18, \"U_J\": 0.04609690960652089, \"converged\": true}",
-    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"forward\", \"alpha\": 150.0, \"C_mm\": 4.3612894913749365, \"U_J\": 0.03586762463364973, \"converged\": true}",
-    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"forward\", \"alpha\": 165.0, \"C_mm\": 7.657524691142609, \"U_J\": 0.013119957104289478, \"converged\": true}",
-    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"forward\", \"alpha\": 180.0, \"C_mm\": 8.977427635170455, \"U_J\": 3.622581471994843e-22, \"converged\": true}",
-    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 180.0, \"C_mm\": 8.977427635170455, \"U_J\": 3.622581471994843e-22, \"converged\": true}",
-    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 165.0, \"C_mm\": 7.657524693178573, \"U_J\": 0.013119957104289481, \"converged\": true}",
-    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 150.0, \"C_mm\": 4.361290113884526, \"U_J\": 0.03586762463365134, \"converged\": true}",
     "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 135.0, \"C_mm\": 1.4626526197738692e-08, \"U_J\": 0.04609690960652089, \"converged\": true}",
     "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 120.0, \"C_mm\": -4.664592857945089e-20, \"U_J\": 0.046096909606520894, \"converged\": true}",
     "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 105.0, \"C_mm\": 5.657787878032581e-18, \"U_J\": 0.046096909606520894, \"converged\": true}",
@@ -25,7 +18,14 @@
     "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 60.0, \"C_mm\": -2.8926063938388055e-18, \"U_J\": 0.046096909606520894, \"converged\": true}",
     "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 45.0, \"C_mm\": -3.3716786496456388e-18, \"U_J\": 0.046096909606520894, \"converged\": true}",
     "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 30.0, \"C_mm\": 4.361289491374919, \"U_J\": 0.035867624633649675, \"converged\": true}",
-    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 15.0, \"C_mm\": 7.657524691142739, \"U_J\": 0.013119957104289402, \"converged\": true}"
+    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 15.0, \"C_mm\": 7.657524691142739, \"U_J\": 0.013119957104289402, \"converged\": true}",
+    "{\"case\": \"H150-h060\", \"level\": \"P-F24-L24x32\", \"branch\": \"reverse\", \"alpha\": 0.0, \"C_mm\": 8.977427635170455, \"U_J\": 3.622587687723781e-22, \"converged\": true}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 26, \"elapsed_s\": 4.451346158981323}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3500, \"states\": 26, \"elapsed_s\": 12.938822746276855}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 640, \"total\": 3500, \"states\": 26, \"elapsed_s\": 21.276798963546753}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 960, \"total\": 3500, \"states\": 26, \"elapsed_s\": 29.595255136489868}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1280, \"total\": 3500, \"states\": 26, \"elapsed_s\": 37.88927602767944}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1600, \"total\": 3500, \"states\": 26, \"elapsed_s\": 47.60188412666321}"
   ],
   "status": "progress only; not acceptance"
 }
