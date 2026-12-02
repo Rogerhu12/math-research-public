@@ -313,3 +313,6 @@
 - [一个冻结度量的 Gauss 校准、真实弱 Codazzi 矩与材料位置约束](results/R935-fixed-metric-Gauss-calibration-and-a-finite-right-inverse-for-weak-Codazzi-moments.md)，[有向全 cube 测量与真实路径源](scripts/r935_calibrated_fixed_metric_weak_shear_moments_and_marked_loads.py)：先改二型而保持g，六全局幂零剪切给Gauss切平面的真实有限修正；弱公式无须对K求导，完整有限根检验保留非零余核，位置负载用实际变分和统一误差余量。连续极限若全矩消失则可发展C²闭浸入；源本身尚无实际新G输入/无限逆/幅度与几何证。provider确由材料n取值，六cube面无半球误译。
 
 - [固定球面全 Gauss 曲率的精确最小预算](results/R935-the-sharp-global-Gauss-curvature-budget-on-one-fixed-sphere.md)：连续二型的最小曲率峰正好为√||K||∞；任一严格更大预算都能全局构造正平均曲率且处处非零的精确Gauss种子，给出包括秩一处的代数右逆。负K区特征测试产生O(N⁻²)的H¹归一弱Gram商，说明有限矩正性不能升级为同范数无限逆。未断言该最小值可由浸入达到，也未给reach。
+
+- [一个真正厚的近stadium载体、全时五标及完整单静态帽问题](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md)：真实闭载体D<3.05、reach≥.34、quarter材料弦证>1.0009；ring相对Gram>.0135明确不达共g。真实常κ圆弧允许刚性标记；另给新p的完整静态Gauss/Codazzi/极正则输入。旧终oval若作F0也自身失厚。
+- [真Fermi外域的完整闭合条件与真实肩首横向内在jet](results/fermi-closure-and-the-first-intrinsic-jet-of-a-true-grafted-waist.md)：完整自由circle作用等价于整fan的同到达/同phase/同单位法速与同叶K。给全phase Gram误差界但保留C²跨缝条件；真rim的κc'''S/((1+i²)g_N)须纵向常数，只须两个严格不相容点即可排当前静态作用。未宣称实际fan或完整共同度量。
