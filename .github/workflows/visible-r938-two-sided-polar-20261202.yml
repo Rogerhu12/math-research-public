@@ -3,7 +3,6 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/visible-r938-two-sided-polar-20261202.yml'
       - 'topics/visible-flex-new-mechanism/computations/run-r938-two-sided-polar-20261202.json'
   workflow_dispatch:
 permissions:
@@ -75,7 +74,8 @@ jobs:
                           for record in row[name]:
                               brief=dict(record)
                               brief.pop('anchors',None)
-                              print('R938_TWO_SIDED_'+name.upper()+' '+json.dumps(dict(n=row['n'],**brief)),flush=True)
+                              brief['n']=row['n']
+                              print('R938_TWO_SIDED_'+name.upper()+' '+json.dumps(brief),flush=True)
               (result/'receipt.json').write_text(json.dumps(receipt)+'\n')
               print('R938_TWO_SIDED_RECEIPT '+json.dumps(receipt),flush=True)
           PY

@@ -1,0 +1,10 @@
+{
+  "identity": "Read the completed two-sided physical cap summary and actual saved arrays without another solve",
+  "run": 46859047929,
+  "job": 143383136361,
+  "artifact": 15591124373,
+  "bytes": 479247,
+  "sha256": "1defeb9365da771d243a92a35d0317e1b4ad3c5d5f6b836a86460d8a59e0a797",
+  "source_commit": "087dad1513bc9bd0c7d96ae98b4df334cf1009a9",
+  "reason": "Scientific main completed both levels; the wrapper raised duplicate-key TypeError while printing the first outer record. Saved summary and checkpoints remain original. No reconstruction or repeated solve."
+}

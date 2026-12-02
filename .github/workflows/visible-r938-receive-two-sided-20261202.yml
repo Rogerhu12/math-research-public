@@ -1,0 +1,67 @@
+name: Visible R938 receive completed true two-sided polar cap states 20261202
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-receive-two-sided-20261202.yml'
+      - 'topics/visible-flex-new-mechanism/computations/receive-r938-two-sided-20261202.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/receive-r938-two-sided-20261202.json
+      - name: Receive the original completed output without a second numerical evaluation
+        run: |
+          set -eu
+          cfg=topics/visible-flex-new-mechanism/computations/receive-r938-two-sided-20261202.json
+          id=$(jq -er '.artifact' "$cfg")
+          hash=$(jq -er '.sha256' "$cfg")
+          bytes=$(jq -er '.bytes' "$cfg")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o original.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$hash  original.zip" | sha256sum -c -
+          test "$(wc -c <original.zip)" -eq "$bytes"
+          python - <<'PY'
+          import hashlib,json,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('original.zip') as archive:
+              raw=archive.read('summary.json')
+              doc=json.loads(raw)
+              report=dict(new_scientific_evaluations=0,summary_sha256=hashlib.sha256(raw).hexdigest(),
+                          summary_bytes=len(raw),original_total_elapsed_ns=doc.get('total_elapsed_ns'),
+                          source_files=doc.get('files'),inputs=doc.get('inputs'),files=[])
+              for entry in archive.infolist():
+                  content=archive.read(entry.filename)
+                  report['files'].append(dict(name=entry.filename,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
+              for row in doc['levels']:
+                  brief={k:v for k,v in row.items() if k not in ('outer','reverse','trial')}
+                  print('R938_TWO_SIDED_LEVEL '+json.dumps(brief),flush=True)
+                  for name in ('outer','reverse','trial'):
+                      for record in row[name]:
+                          brief=dict(record)
+                          brief.pop('anchors',None)
+                          brief['n']=row['n']
+                          print('R938_TWO_SIDED_'+name.upper()+' '+json.dumps(brief),flush=True)
+              print('R938_TWO_SIDED_RECEIVED '+json.dumps(report),flush=True)
+          Path('receipt.json').write_text(json.dumps(report)+'\n')
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r938-two-sided-received-${{ github.run_id }}-${{ github.run_attempt }}
+          path: receipt.json
+          if-no-files-found: warn
+          retention-days: 7

@@ -1,0 +1,17 @@
+{
+  "identity": "Guarded whole torus from a genuine racetrack seed using the actual returned negative orientation",
+  "source_commit": "b9206126edb0e5ef133596b2e53a794db4539f76",
+  "source_git_blob": "299acbb23e1d04b8bd19907b22209572aa857c45",
+  "dependencies": {
+    "scripts/torsion_binormal_closed_orbit_scan.py": "bab24397b4c3a4b752733aa987a7b6f4ccac26224c14ee9d016a2d1e3cbdabee",
+    "scripts/torsion_full_torus_periodic_fit.py": "712ba42ed55f3400c50ec0249b603282bfa8c5d8cde1b7ce6852a449999d04b6"
+  },
+  "received": {
+    "run": 46854104895,
+    "job": 143366061118,
+    "cases_sha256": "e079303e7d19f203dbc5f537599e2276b62e98128f80129cba01b18fcb51ed21",
+    "purpose": "The identical actual 76 coefficients are a trial direction only; the accepted seed and every proposed continuation are guarded."
+  },
+  "argv": [],
+  "scope": "Every accepted finite step checks Gram, Jacobian, curvature, ordered normal chords, mesh contacts and three linear homotopy samples. Finite samples are not a continuous reach or embedding certificate."
+}
