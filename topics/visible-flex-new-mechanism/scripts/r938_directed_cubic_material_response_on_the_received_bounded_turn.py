@@ -178,8 +178,8 @@ class Changed:
         if self.cone<=0:raise ValueError("root requires a nonpositive physical cone")
         for j,old in enumerate(source.speeds):
             if j==3:
-                def adjusted(t,old=old):
-                    w,_=old(t);return w*self.cone/source.cone,0.
+                def adjusted(t):
+                    return self.cone,0.
                 self.blocks.append((None,adjusted))
             else:
                 self.blocks.append((None,mid if j==5 else old))
@@ -206,6 +206,7 @@ def evaluate(source,control,x,tol,archive,geom=True):
         np.savez_compressed(f,local_coordinate=grid,source_geometry_sha256=STATE,
             initial_sphere_radius=source.rad,new_cone_length=model.cone,
             original_cone_length=source.cone,physical_frozen_cut=CUT,
+            changed_cone_local_coordinate="fraction_of_new_canonical_length",
             new_Y_V_a_b_dimensionless_z=states,canonical_speed_q=speed_q,
             compression_amplitude=x,control_center=control["center"],control_width=control["width"],
             new_tail_chi=low["chi"],waist_halfwidth=WAIST,source_node_count=source.node_count)
