@@ -61,3 +61,5 @@
 - [R9020：真实赤道位置迹核与38f全圈全时Gauss界](results/R9020-equatorial-trace-kernel-and-uniform-gauss-bound.md)（已证明）：锁二jet类有固定Gauss缺口；精确核(2,-1,2)/(1,0,-1)打开真实C²横迹。37→73真角扩展38f的整圈全t Gauss差<.00183558469，并有自身闭嵌入/材料>5%/δE>0；全域度量和自身管未付。
 
 - [R9021：d990整赤道精确Gauss闭族及一ppm长度障碍](results/R9021-exact-equatorial-gauss-and-one-ppm-length-obstruction.md)（已证明）：显式w=1/512法向二jet使全角全时K=Kg并有自身嵌入/5%/δE；同一曲线L/Lg<.999997145810，严格排除任何绕度±1重标及保其曲线像的后继满足1ppm。新曲线更新继续，未宣称一般无解。
+
+- [R9022：八步ea21实际子场自己的完整全相位法管](results/R9022-eight-step-child-own-complete-normal-tube.md)（已证明）：从零独立八档逐字节重放；自身8192×768全管、reach>.12592746、D<1.256518、材料>.05499D、δE>0。独立Gram2827ppm；同g96径/12角7步八网2672ppm另如实存note，不借母管。
