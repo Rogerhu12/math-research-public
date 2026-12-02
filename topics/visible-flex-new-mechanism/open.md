@@ -47,3 +47,12 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及实际可计算�
 [整球/负K/双边配准实际返回](notes/2026-12-02-actual-full-cayley-signed-cap-and-band-minimax.md)记录全部独占费用、run/job、源和summary/ZIP hash；[必要小态](computations/three-route-actual-continuation-states-20261202.json)用于续算，不重跑原扫描。八阶及解锁证明直接results，未达全题标准明确留此。
 
 每次真实pull检查根/topic README差异，至少每小时一次；NFF立即pull --rebase后再推到成功；每结论推一次，私QUEUE本会话进行中。科学计算仅公开Actions，所有实际时间包含关系如实记；只存源、参数、run/hash、必要小态。HANDOFF<10KB/open<30KB/单md<100KB/topic<200MB。终端/网络/限流等故障退避恢复同时继续推导，子问题做完接后继，真正完成之前不停在阶段报告。
+
+
+## 2026-12-02：完整skin及腰窗排除后的换输入
+
+[全skin定理](results/R938-a-closed-Whitney-skin-through-an-oriented-ribbon-with-global-diameter-and-reach.md)已给真实紧闭实体、全D/全reach公式与条件式连续带相对光滑化；实际finite胞计算尚待，仍欠连续带误差和同g全流。原unlocked实际36控两态细网Gram1.36–1.38、Gauss约6及完整缝未合，不盲迭，后态已存。
+
+[两端整圈矩](results/R938-exact-Fourier-matching-of-both-cap-shape-traces-and-scalar-Gauss-reconstruction.md)是精确线性消元/条件式重建；[弱腰窗](results/R938-a-weak-positive-curvature-window-at-the-true-straight-oval.md)同时严格排除旧三参直柱ring替换，独立极钟和相位。旧4721ed不启动，改真正缓曲率尾部并先全窗核。实际slow phase并无半弦排除，但不能当存在证。
+
+连续两端极场46881291903无frozen行，只读存档错误/已存参数再修，不能当新O5；全K大载荷直接接38阶完整系数，不重小负载。实际费用/范围见[新note](notes/2026-12-02-actual-unlocked-seam-and-slow-pole-phase.md)。
