@@ -1,6 +1,6 @@
 # 交接：固定完整度量与真实闭合继续，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`419c416802925dc985e7066acfd6503f93b4acf8`，2026-12-02T07:23:30.855236+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`dd27655ccd2fbfaefacb9f21a5686b395ab62223`，2026-12-02T07:30:24.223555+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。接手原文及全部旧字段/失败在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮此前详录在[06:30前快照](notes/2026-12-02-2f975-handoff-before-offset-lemma.md)；以下列出当前工作，不重做已登记结果。
 
@@ -10,15 +10,15 @@
 
 ## 1. 固定53d的当前实场
 
-R434/R435完整包已恢复到 `vf-recovery/`；冷生产器逐字重生53d/9a7f，旧证不重跑。不可变g参考 `53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d` / NPZ275cc811，R435父21174654/档480121af。
+R434/R435完整包在 `vf-recovery/`；冷生产器已逐字重生53d/9a7f，不重跑旧证。不可变g为 `53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d` / NPZ275cc811，R435父21174654/档480121af。
 
-新算法 `scripts/2026-12-02-2f975-fixed-spectral-split.py` 保完整三Gram耦合谱球、材料半空间及实际几何。256径、角85→91、23644未知六次非线性接受至 `707d7b491b947f2e9b62bd5058b78718b06fbf4a40e5f5223625f5bfabd2a8e6` / NPZ4c43a851；第四网48.75751586→44.95857315ppm，材料绝对下界 .195989857349。[六步实录](notes/2026-12-02-2f975-fixed-r435-six-nonlinear-projections.md)是有限证据。实档 `vf-work-fixed/proj256/step-6.npz`；原4网及新热点均保留。
+256径、角85→91、23644未知六步到707d7b49，第四网44.95857315ppm；[首六步](notes/2026-12-02-2f975-fixed-r435-six-nonlinear-projections.md)有实际完整身份。随后54个双符号局部化历史方向真8步到03cc8e40，保原四网并加第五，最高38.82465135ppm、材料>.196008188017；[八步实录](notes/2026-12-02-2f975-fixed-r435-eight-localized-steps.md)。实档分别 `vf-work-fixed/proj256/step-6.npz`、`local54/step-8.npz`。
 
-同一层再以54个双符号径向局部化历史方向做8次真实非线性最小极大步，保原4网并纳601×143错位第5网。末 `03cc8e40819619d9406a0e121b3d82c0af795d5f4d3e5eeec3ba905df2d9cefd` / 档5e998acd；五网峰37.91890838/38.82465135/37.95080311/38.65689141/38.62772607ppm，材料真下界.196008188017，采样K≤2.613098128，实测RSS190108KiB。[八步实录](notes/2026-12-02-2f975-fixed-r435-eight-localized-steps.md)。只是同层非线性新场，非完整全域下降；后继保全部五网并实际增径/角。
+最新真实嵌套加密256→512径片、91→97角阶（50274本地系数），保全部五网并加757×157第六网，94个双向实际列接受六步至 `e7439399692cfd0c1e889647db0764c3d881a7010143736f385fc18682000165` / 档c4906ff7；六网峰37.536075/37.950842/37.534880/38.132949/37.855306/38.068882ppm，材料>.1960089291，采样K2.615847114。新增角控1.17546e−10、脱离原径空间残量3.40385e−7，实际使用新自由度；RSS293804KiB。[六步加密](notes/2026-12-02-2f975-fixed-r435-six-enriched-steps.md)，已推99960ff85cf24f73bc7c8bedf5a848b9eb8b51c2。
 
-真实嵌套加密256→512径片、91→97角阶（50274个本地系数），保原五网并加757×157第六网，94个可双向实际列再接受六步至 `e7439399692cfd0c1e889647db0764c3d881a7010143736f385fc18682000165` / 档c4906ff7；六网峰37.536075/37.950842/37.534880/38.132949/37.855306/38.068882ppm，材料>.1960089291，采样K2.615847114。新增角控1.17546e−10、脱离原径空间残量3.40385e−7；真实使用新自由度，不是零填充。单进程293804KiB。[六步加密实录](notes/2026-12-02-2f975-fixed-r435-six-enriched-steps.md)。当前同时检查正K区域的第二形式分支；未有新的完整误差/法管证。
+现在针对正K区域的第二形式分支作真实轴向恢复，允许明确标注的中间Gram上升，仍保全部六网与原几何条件；尚无新恢复接受场。逐网各自严格下降不是额外科学门，可按全部旧网联合峰下降作数值接受并完整披露回弹。
 
-707d的全域证只有2056行首层：真L45.41412664ppm，全部胞粗U .00500181034572，达49.1ppm的质量31077/12800，总4；805行仍待精化。不得冒完整49.1ppm证。宿主恢复后原512求解/法管输出空，旧会话均transport-disconnected。54列低内存求解已读到上述八步终行；全域/法管重计算仍未重启。自己的全管/直径/δE仍待。另一796a的3a367341整U27.2426513ppm、04b6的035c5245整U24.9881ppm各属别的固定g，不能串为53d收敛。
+707d旧全域证仅2056首层行：真L45.41412664ppm、全胞粗U .00500181034572、49.1ppm达标质量31077/12800，总4，805行待精化；不能冒完整49.1ppm证。新e743自己的全域、全管、D和δE均未付。796a/3a367341全U27.2426513ppm、04b6/035c5245全U24.9881ppm属别的固定g，不能串为53d收敛。
 
 ## 2. b11c的实际完整闭返
 
@@ -44,8 +44,8 @@ c493自由线aeb五网过，afe第五203.006ppm失败，cc15虽周期近零但92
 
 根/题README完整初读 `cc4668df00bee3a0d875c4898d0f56d31ccb477f`，后真pull5a304f1e10ce6bef2efdd0add9af083eef5de6a5无变；600bf6d88aac9c911821fdc6d40bdb4ba521e120已核。历次实际pull及完整提交号在[本轮逐条规则记录](notes/2026-12-02-2f975-actual-rule-pulls.md)，各次当时已写H并保留git历史；最新提交在页首RULE_READ行。R466已正常推b3d7cf474e6e95a7cc3caf362b1a5c9139f9a660；固定53d八步已推3be704cbe5ad8ec60c89f1f54d0f44ea0294fb5c；R520适用边界已推654e3cfbc6755534b8565edd8e4b0cd82d7f6c31。
 
-最新私库06:46:58实际pull `91d7f33a18f53807b11d231c882d5c28327b660c`；根README与此前90fc57b7dcc7b9ad6002a0793580a563830054f7的实读文本相同，QUEUE正确。早先90fc、dac3ac417aa12dfa3985059d3cbc068fbb91dce3及初读e3d9963cf516b47fd24759bc34401bd2f866a720也均无根规则变更。QUEUE已在0bfa51cb352da467cce1e8f9faa0fefc7d40d755登记本会话，仍正确；API写不算pull。继续至少每小时真实双pull并将新HEAD记本页。
+最新私库 **07:24:58 UTC实际pull `46be3854bb4f39e32a97fd7149bbb2f269b7a9c0`**；根README与此前已读文本完全相同，QUEUE正确。QUEUE写入0bfa51cb352da467cce1e8f9faa0fefc7d40d755登记本会话。此前06:46:58真pull91d7f33a、90fc/dac3/e3d各次详情见快照，不把API写当pull。继续至少每小时真实双pull，逐次读规则差异并记录HEAD。
 
-公开checkout `visible-flex-public`。旧私库/tmp检出因宿主重置消失；QUEUE已在远端正确，全部科学成果已推。当前重建仅根文件的持久小检出 `vf-private-current-persistent`，刚才普通pull因119MB临时包写满失败，已在进程结束后仅删除该自有临时包并改有界深度真实pull重试；此前路径及完整失败记录见[07:18前快照](notes/2026-12-02-2f975-handoff-through-first-enrichment.md)。不把fetch、失败pull或API操作算成功pull；不删他人文件。
+工作根 `/workspace/scratch/2f97531a329c/`。公开检出 `visible-flex-public`；当前私库持久小检出 `vf-private-current-persistent`，`visible-flex-private-small`指向它。旧/tmp检出因宿主重置消失，QUEUE和科学成果均已远端保存。07:20普通pull临时119MB包写满，进程终止后仅删除自有临时包；深度1切断旧fork-point读取，改先fetch深度32再实际pull深度32已成功。此前完整资源/路径史见[07:18快照](notes/2026-12-02-2f975-handoff-through-first-enrichment.md)。不删他人文件。
 
 工作断点 `vf-work-fixed` / `vf-work-closure` / `vf-work-structure`，只提交代码、参数、小标量与hash，不提交可重算数组/整证/网格到Git、Release或Actions缓存。题<200MB、每md<100KB、H<10KB。根统一维护H/open/log/results与git；子代理均gpt-6.2-astra/ultra，独占fixed/closure/structure前缀；一次只跑一项重计算，断点原子保存。
