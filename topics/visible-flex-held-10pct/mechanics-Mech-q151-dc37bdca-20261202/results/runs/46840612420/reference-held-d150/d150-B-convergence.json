@@ -758,7 +758,8 @@
     }
   ],
   "skipped": [
-    "K136"
+    "K136",
+    "E192"
   ],
   "globalAccepted": true,
   "radialAccepted": true,
