@@ -823,7 +823,11 @@
           ],
           "actual_field_position_RMS_mm": 5.4e-12,
           "projected_trial_energy_difference_J": 2.79e-13,
-          "scope": "Transfer diagnostics only. The manufactured errors establish that the spaces are not exactly nested; a small error for this field does not change that. No stationary or maximum-strain value at L48 is claimed."
+          "scope": "Transfer diagnostics only. The manufactured errors establish that the spaces are not exactly nested; a small error for this field does not change that. No stationary or maximum-strain value at L48 is claimed.",
+          "receipt": "results/amplitude_c813950b/runs/46961473814/L48-zero-H150-h060-P-F24-a30/transfer_failed.json",
+          "receipt_git_blob": "5e48e315b87a56ead27c158c59aa8772da8fcf1d",
+          "receipt_sha256": "e399f9062d4843efc01ab4cd207791dce54061a4874df82b98fd0041ccf2aa6a",
+          "publication_commit": "27a1253967c0ed18d2e6ce71fcef0e94c061eba5"
         }
       },
       "fine_zero_peak_location": {
@@ -846,8 +850,9 @@
         "native_only_replay": {
           "run_id": 46967981171,
           "request_commit": "06e338b05bc2f35ad5de78d0c027ce777612337d",
-          "status": "queued at observation",
-          "scope": "No compact reread; exact original axis identities remain required."
+          "status": "failed: three bounded local CPU/near-root reconstruction variants could not match original cap axis identities; no native location read. Exact original-worker parameters are now available for the single next native-only replay.",
+          "scope": "No compact reread; exact original axis identities remain required.",
+          "failure_receipt_git_blob": "ac066e444ee3b81863d630deafb6312f44a9799a"
         }
       },
       "original_path_postprocessing": {
@@ -885,8 +890,26 @@
         "host_run_id": 46938303361,
         "host_native_source": "3113481806aa69944447f742b4eb166532e0c4b0",
         "scope": "One read-only capture of 17 near-pole edges and 3 cap-union roots as ordinary JSON numerical parameters. It requires original input and receipt hashes, original rule source and every positive/peak axis hash before and after decimal reconstruction. Full three-axis NPZ remains an Actions artifact.",
-        "status": "helper activated; actual output not yet observed",
-        "new_equilibrium_solves": 0
+        "status": "completed on original worker, actually observed",
+        "new_equilibrium_solves": 0,
+        "captured_utc": "2026-12-02T21:04:08.911560+00:00",
+        "elapsed_s": 3.569,
+        "returncode": 0,
+        "parameters": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json",
+        "parameter_git_blob": "50cd87157e3cbc4b8086437591f9fecf588d394c",
+        "parameter_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+        "parameter_bytes": 6904,
+        "parameters_count": 20,
+        "full_axis_hashes_pass": true,
+        "decimal_roundtrip_pass": true,
+        "integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+        "peak_rule_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+        "axes_artifact": {
+          "file": "native-cap-grid-f9cf-c813950b.npz",
+          "sha256": "bc7bc0d256c09c23ffc792972df18865998ae090e11800592a04a159138fff23",
+          "bytes": 7378,
+          "scope": "Actions artifact only"
+        }
       }
     },
     {
