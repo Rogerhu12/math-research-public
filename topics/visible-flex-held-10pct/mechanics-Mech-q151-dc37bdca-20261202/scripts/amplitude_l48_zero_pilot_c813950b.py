@@ -64,12 +64,15 @@ def source(a,p):
     r=rows[0]
     info=r["state"];n=r["native_readback"];au=r["native_polish"];iner=au["critical_tangent_inertia"]
     if (info["sha256"]!=s["state_sha256"] or Path(info["file"]).name!=info["file"]
-            or float(r["alpha_deg"])!=p["alpha_deg"] or not r["frame_proper"]
+            or n.get("state_sha256")!=info["sha256"] or au.get("state_sha256")!=info["sha256"]
+            or au.get("hessian_quadrature_identity")!=s["integration_sha256"]
+            or float(r["alpha_deg"])!=p["alpha_deg"] or not r["frame_proper"] or r.get("rigid_orbit_rank")!=6
             or not au["native_stationarity_pass"] or not iner.get("full_inertia_checked") or iner["negative"] or iner["near_zero"]
             or n["projected_gradient_dual_norm"]>p["tolerance"] or n["native_quadrature_identity"]!=s["integration_sha256"]):
         raise ValueError("source does not meet the single-point original-span equilibrium checks")
     with zipfile.ZipFile(a.artifact) as z:
-        paths=[q for q in z.infolist() if q.filename in (info["file"],"states/"+info["file"])]
+        allowed={info["file"],"states/"+info["file"],"q151-states/"+info["file"]}
+        paths=[q for q in z.infolist() if not q.is_dir() and q.filename in allowed]
         if len(paths)!=1 or paths[0].file_size>100000:
             raise ValueError("expected a single bounded coefficient member")
         b=z.read(paths[0])
