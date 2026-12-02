@@ -368,6 +368,31 @@ class Family:
         h,q=self.fields(c,t,load)
         return h*(2*self.d["H"]+h)-(2*(q*self.d["q0"].conj()).real+abs(q)**2)
 
+    def time_envelope(self,c,load):
+        # At each material point the two-frequency curvature proposal has
+        # a real Gauss residual of degree FOUR in theta=pi*t/2. Nine phase
+        # values uniquely give all Fourier coefficients, including those
+        # outside the fit times. The uniform interpolation remainder on
+        # the physical time interval is at most dt^2*sup|G''|/8.
+        n=9
+        v=np.array([self.gauss(c,4*j/n,load) for j in range(n)])
+        four=np.fft.rfft(v,axis=0)/n
+        k=np.arange(1,5)
+        curvature=2*(np.pi/2)**2*np.sum(k[:,None,None]**2*abs(four[1:]),axis=0)
+        count=97
+        peak=np.zeros(self.shape)
+        for t in np.linspace(0.,1.,count):
+            phase=np.exp(1j*k*np.pi*t/2)
+            sample=four[0].real+2*np.einsum("i,ijk->jk",phase,four[1:],optimize=False).real
+            peak=np.maximum(peak,abs(sample))
+        envelope=peak+curvature/(8*(count-1)**2)
+        return dict(spatial_domain="reported collocation points",time_interval=[0.,1.],temporal_degree=4,
+            temporal_coefficient_sup=[float(np.max(abs(a))) for a in four],
+            time_net_points=count,time_net_and_space_max=float(np.max(peak)),
+            maximum_time_interpolation_allowance=float(np.max(curvature)/(8*(count-1)**2)),
+            continuous_time_nodal_Gauss_envelope=float(np.max(envelope)),
+            continuous_time_area_rms_envelope=float(np.sqrt(np.sum(envelope**2*self.d["W"])/np.sum(self.d["W"]))))
+
     def step(self,c,load,opt):
         hist=[]
         for j in range(int(opt.get("iterations",3))+1):
@@ -613,6 +638,7 @@ def main(old,cfg,ring,rootdoc,out):
                     c,rr["solver"]=fam.step(c,load,opt)
                     previous[load]=c.copy()
                     rr["coefficients"]=c.tolist()
+                    rr["all_time_Gauss"]=fam.time_envelope(c,load)
                     rr["holdout"]=[]
                     save()
                     for t in opt.get("holdout_times",[.33,.67,1.]):
