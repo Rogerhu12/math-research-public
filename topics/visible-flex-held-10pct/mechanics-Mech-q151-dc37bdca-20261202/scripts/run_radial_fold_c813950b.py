@@ -61,6 +61,11 @@ def run(a):
              external_initial_values=dict(file=str(ext.relative_to(ROOT)),sha256=digest(ext),source=other["source_revision"]),
              scope="Compact equilibria followed from full amplitude; initialization for independent original-span correction.")
     completed=[]
+    restart=None
+    if a.resume and not (a.resume/"output"/"seed_from_A.json").is_file():
+        raise ValueError("resume was requested but its source seed receipt is missing")
+    if getattr(a,"restart_section_sha256",None) and not a.resume:
+        raise ValueError("a pinned native section requires a recovered artifact")
     if a.resume and (a.resume/"output"/"seed_from_A.json").is_file():
         prior=json.loads((a.resume/"output"/"seed_from_A.json").read_text())
         identities=("input_sha256","parameter_sha256","mesh","level","size","h_mm","external_initial_values")
@@ -109,8 +114,13 @@ def run(a):
                   or old["control_signature"]!=model.control_signature or old["seed_sha256"]!=digest(a.resume/"output"/"seed_from_A.json")):
                 raise ValueError("resume section bundle does not match its physical seed")
             from amplitude_native_quadrature import NativeQuadrature
-            current_grid=NativeQuadrature(model.geometry,production["readback_gauss"],production["readback_n_angle"],
-                                          production["native_quadrature"]).metadata()["integration_sha256"]
+            native_plan=NativeQuadrature(model.geometry,production["readback_gauss"],production["readback_n_angle"],
+                                         production["native_quadrature"]).metadata()
+            current_grid=native_plan["integration_sha256"]
+            if (str(prior["run_id"])=="46933018738" and
+                    (current_grid!="f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477" or
+                     native_plan["peak_rule_sha256"]!="87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3")):
+                raise ValueError("historical fold continuation requires the canonical original axes; use the verified bridge")
             for r in old["sections"]:
                 recover(r["state"])
                 item=dict(r)
@@ -123,8 +133,31 @@ def run(a):
                      seed_sha256=digest(a.resume/"output"/"seed_from_A.json"),verified_section_count=len(completed),
                      changed_performance_scripts=changed,
                      physics_recheck="original-span gradient, tangent and Schur for states from a different algorithm revision")
+        if str(prior["run_id"])=="46933018738" or getattr(a,"restart_section_sha256",None):
+            if (len(prior_records)!=3 or not all(r.get("converged") and r.get("stable_fixed_C")
+                    and r.get("frame_proper") for r in prior_records)):
+                raise ValueError("historical continuation is missing the three original full-branch seed records")
+            eligible=[r for r in completed
+                      if r.get("continuation_stage","radial_corrector")=="radial_corrector"
+                      and 0<r["h_mm"] and 0<r["C_mm"]<model.C0
+                      and r.get("native_stationarity_pass") and r["projected_residual"]<=cfg["stationarity_tolerance"]
+                      and r.get("energy_and_tangent")=="original_span"
+                      and r["section_inertia"].get("full_inertia_checked") and r["section_inertia"]["positive"]==model.n-8
+                      and r["section_inertia"]["negative"]==r["section_inertia"]["near_zero"]==0]
+            wanted=getattr(a,"restart_section_sha256",None)
+            if wanted:
+                eligible=[r for r in eligible if r["state"]["sha256"]==wanted]
+            if not eligible or (wanted and len({(r["C_mm"],r["h_mm"]) for r in eligible})!=1):
+                raise ValueError("no unique admitted native field at the requested restart controls")
+            restart=dict(eligible[-1])
+            restart["requires_current_native_recheck"]=True
+            doc["resumed_from"]["pinned_native_entry"]=dict(C_mm=restart["C_mm"],h_mm=restart["h_mm"],
+                state=restart["state"],source_sections_sha256=digest(sect),
+                source_seed_sha256=digest(a.resume/"output"/"seed_from_A.json"),
+                selection="requested sha256" if wanted else "most recent fully positive archived radial section")
     else:
         prior_records=[]
+    pending_entry=restart is not None
     x=None
     for j,f in enumerate((1.,.5*(1.+fraction),fraction)):
         if j<len(prior_records) and abs(prior_records[j]["fraction"]-f)<1e-12 and prior_records[j].get("stable_fixed_C"):
@@ -154,9 +187,14 @@ def run(a):
     def lookup(c,h,stage,m):
         matches=[r for r in reversed(completed) if r.get("continuation_stage","radial_corrector")==stage and r.get("attempt",0)==attempt
                  and abs(r["C_mm"]-c)<=2e-13*m.C0 and abs(r["h_mm"]-h)<=2e-14*max(1,h)]
-        if not matches:
+        if pending_entry:
+            if (stage!="radial_corrector" or c!=restart["C_mm"] or h!=restart["h_mm"]):
+                raise ValueError("first continuation evaluation must replay exactly the pinned saved C and h")
+            r=restart
+        elif matches:
+            r=matches[0]
+        else:
             return None
-        r=matches[0]
         if not (r["native_stationarity_pass"] and r["projected_residual"]<=cfg["stationarity_tolerance"]
                 and r["section_inertia"]["negative"]==r["section_inertia"]["near_zero"]==0
                 and r["energy_and_tangent"]=="original_span"):
@@ -180,6 +218,21 @@ def run(a):
             rec.update(revalidate_native=True,archive_state=info)
         return v,rec
     def save_probe(v,rec,p):
+        nonlocal pending_entry
+        if pending_entry:
+            prior_state=restart["state"]
+            evidence=rec.get("archived_native_recheck",{})
+            if (rec.get("initializer")!="archived_native_field_for_current_physics_check"
+                    or evidence.get("archive_state")!=prior_state or rec["C_mm"]!=restart["C_mm"]
+                    or rec["h_mm"]!=restart["h_mm"] or rec.get("native_quadrature_identity")!=current_grid):
+                raise ValueError("first solution did not revalidate the pinned native field on the current grid")
+            source=np.load(a.states/prior_state["file"],allow_pickle=False)
+            dr=(model.position_basis@(v-source)).reshape(-1,3)
+            rms=float(np.sqrt(np.average(np.sum(dr*dr,axis=1),weights=model.w)))
+            rec["pinned_entry_displacement_RMS_mm"]=rms
+            if rms>2e-4*model.C0:
+                raise ValueError("canonical-grid restart moved beyond the full-branch return tolerance")
+            pending_entry=False
         n=len(completed)
         item=dict(rec,attempt=attempt,state=save(a.states,"section_%03d"%n,v))
         completed.append(item)
@@ -192,9 +245,20 @@ def run(a):
                  states=a.states,alpha=a.alpha,size=case,mesh=mesh_key(level),direction="from_A",
                  h_bracket=[lo,hi],C_bracket=[model.C0*flo,model.C0*fhi],external_candidate=ext,
                  frame=level["frame"],native=True,native_jacobian=getattr(a,"native_jacobian",False),prepared_seed_model=model,section_finished=save_probe,resume_section=lookup,verify_full_connection=True)
+    if restart is not None:
+        rc,rh=restart["C_mm"],restart["h_mm"]
+        # Include checkpoints from prior expanded attempts while retaining
+        # the original finite seed and a positive physical thickness window.
+        param.C_bracket=[min(param.C_bracket[0],.98*rc),max(param.C_bracket[1],rc+.02*(model.C0-rc))]
+        param.h_bracket=[min(lo,.95*rh),max(hi,1.05*rh)]
+        param.restart_ch=(rc,rh)
+        param.pinned_restart=True
     windows=[]
     for attempt in range(3):
         result=refine(param,cfg)
+        if pending_entry:
+            raise ValueError("no revalidated native entry was produced; external-seed restart is disabled")
+        param.pinned_restart=False
         windows.append(dict(h_bracket_mm=list(param.h_bracket),C_bracket_mm=list(param.C_bracket),
                        status=result["status"],h_mm=result.get("h_mm"),C_mm=result.get("C_mm")))
         dump(a.out/("event_window_%d.json"%attempt),result)
@@ -227,6 +291,7 @@ if __name__=="__main__":
     parser.add_argument("--states",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--resume",type=Path,help="previous Actions artifact directory containing output/ and states/")
+    parser.add_argument("--restart-section-sha256",help="first original-span state to revalidate from the recovered section bundle")
     parser.add_argument("--native-jacobian",action="store_true",help="use streaming native third variations in the outer fold corrector")
     parser.add_argument("--minutes",type=float,default=0.,help="preserve a restartable stage after this wall time")
     parser.add_argument("--alpha",type=int,choices=(30,45,60,90),required=True)
