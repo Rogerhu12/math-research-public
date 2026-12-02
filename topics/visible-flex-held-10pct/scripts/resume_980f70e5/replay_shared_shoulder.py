@@ -13,7 +13,10 @@ def main():
     def run(name,*opts):
         source=here/(name+'.py')
         if not source.exists():source=s/'resume_980f70e5'/source.name
-        subprocess.run([sys.executable,source,*map(str,opts)],env=env,check=True)
+        command=[sys.executable]
+        if env.get('HELD10_CANONICAL_MATH')=='1':
+            command+=['-m','held10_portable_main']
+        subprocess.run([*command,source,*map(str,opts)],env=env,check=True)
     def load(stage):
         f=par/stage['control'];assert sha(f)==stage['control_file']
         return unpack(f,out/f.with_suffix('.npz').name)

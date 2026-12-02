@@ -4,7 +4,7 @@
 
 ## 规则、实际pull与恢复
 
-根blob **7995ed481ede27c17bd5bc67b80604612403a328**；题blob **97184886944bc839ebc52d95162523125f9608c8**。20:07 UTC宿主恢复；重新部分克隆并真实pull，先至0f3f9d20dc9c2359b5389357571563dedc1fc9ec，再于20:20至公开读头 **5792afbf8039ab737497206e63686fcfebe97577**，两次双README均空差。private于20:14实际pull至 **e498affce9f3fd7f652c8bc03690f5a9d831970e**，根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**不变，QUEUE仍本会话进行中。下一双pull不晚于21:05 UTC。
+根blob **7995ed481ede27c17bd5bc67b80604612403a328**；题blob **97184886944bc839ebc52d95162523125f9608c8**。20:07 UTC宿主恢复；重新部分克隆并真实pull，先至0f3f9d20dc9c2359b5389357571563dedc1fc9ec，再于20:20至公开读头 **dc02a4cfa5af89bb7a2d07a86360f9d2261bc16b**，两次双README均空差。private于20:14实际pull至 **e498affce9f3fd7f652c8bc03690f5a9d831970e**，根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**不变，QUEUE仍本会话进行中。下一双pull不晚于21:05 UTC。
 
 19:18–20:07宿主失效间持续重试及接口工作；接口核规不冒pull。此前每次实际/接口头与失败恢复保在[前H](https://github.com/Rogerhu12/math-research-public/blob/97fe0a30ea6a06dad0115fd6940f9f3c10be9a10/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链。根/题/母题/授权/H/open/log/notes已读。普通非force main推；非快进立即pull --rebase、读双README差、重推；完整证明即推，无额外审查门。H<10KB、普通MD<100KB、题<200MB；生成数组/证/网格不入git或Release，保存原源、必要小控制、run/SHA。
 
@@ -18,7 +18,7 @@ public软链/tmp/held10-public-live-2010；private软链/tmp/held10-private-live
 
 **R224/R225**：changed raw **9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7**。全帽严格Wiener端提升后与同raw整个常坡解析锥共二jet；R224全盘≤1.7716582e−8，R225实际c88全盘≤**1.4362569530197869e−8**。r_c=.6190173221336065内肩需新接合。c88全帽证93fb2e80在history-recovered/r225/generated/cert.json，实际worst=[347,1,0]，不是前1c4旧峰。R217同有限端外帽带≤7.055104e−12仅限其带。
 
-20:25仅重放原冻结小控制，replay_arc_cap --build-only在全部原SHA守卫后退出，f0c62/2c46准确恢复到/dev/shm/held10-r222-restore/r211/level。未重做旧全证。root续R213→24c→8846；history续R214→R220→1c4→c88，各层守原SHA，再付真正新增自由度。
+20:25仅重放原冻结小控制，replay_arc_cap --build-only在全部原SHA守卫后退出，f0c62/2c46准确恢复到/dev/shm/held10-r222-restore/r211/level。未重做旧全证。R213→24c及R214→R220→1c4→c88已全SHA恢复。R222最后子进程须显式-m held10_portable_main才保原幂算路；未放宽原SHA。解析锥新实装7e46ae74保原固定g/raw和接面（不冒旧8846原字），正跑新增Cartesian自由端。
 
 ## 已成内核、改后领和赤道入口
 
@@ -55,4 +55,4 @@ a253固定g25b77868两正L1→9012原run46926134389/46926134488仍step9；M48新
 
 持久目录held10-{runs,history,geometry}-recovered；原c434/3fc5在runs/results/keep-coupled-step，field/geometry在/dev/shm/held10-shared-paid/mesh/paid/annulus。临时件若失去按原SHA恢复一次。root协调原场肩/云/顺序出版，runs肩原方程，history帽，geometry原有号领/DtN。故障继续推导和可用接口，完成门全真满足才改QUEUE收尾。
 
-本次续接重推规则读头（双README空差）：66692298fa45000d77866c543955117a90ceeb95、f32656aaeb403688abf0bbe3a3224b7fc4db1360、ad6dea217d24ffa86e59517e32a6ee63c99818a0、5792afbf8039ab737497206e63686fcfebe97577。
+本次续接重推规则读头（双README空差）：66692298fa45000d77866c543955117a90ceeb95、f32656aaeb403688abf0bbe3a3224b7fc4db1360、ad6dea217d24ffa86e59517e32a6ee63c99818a0、5792afbf8039ab737497206e63686fcfebe97577、4722ac5d946d2cc342129a7823ec53083d14c9ca、8bbd02e56b41c25244eeb397fd5af7c44aa5a5b2、5f4a77c6d311b620aecf655024c43e81a77ae35d、e2f223857df8b0e59763c85f5c008e670f995daa、5a15c32004d6ae6e61485fda80c61644276c6c82、3ea61423f0a916bf9219c2dd693338b70bc4cdc5、029ee917923fd3f75663c458a41fcaa33bf27cb1、8a16f7d6198c2afd8ee112b665e4006df526ab5e、df5eeef6bbbf924ca03b6b6fca5c3b1a18647b05、13d70736aef12bfa1aae2115a5f9f840d95c021a、d6f5a25fcf5d59057a4071470ba8ac3e5633fd98、dc02a4cfa5af89bb7a2d07a86360f9d2261bc16b。
