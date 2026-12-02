@@ -204,3 +204,8 @@ f67/cd7/46929729184从前沿2161392盒续8m访问，max候选169但仍5449716未
 ## 17:18 UTC：原生同步排队期间的两个新具体入口
 
 native46931747958/job143642015963仍等待runner；保持同一暂存分支顺序追加，未声明已推main，不停研究。341c1b14只消费46929729184实际8个未决盒，从同真实cloud恢复相同位置函数并检查全生成元minpower；参数化上边/aux等power且纵向驻点的两条真实局部线，数值验证其是否可能活跃，不重全cover或射线，不把近似线当reach反例。fadd44ca首次函数式逆材料计算，首Robin由公式严格固定，2048个新w材料+有限自适应，真球闭合/物理D曲率/三阶配对，保存全部后态；只对新有希望材料独立DOP853精化。其宏腰量明确条件式，尚无有限族。两个新workflow只运行本课题计算，源/config/hash齐备。
+
+
+## 17:23 UTC：逐点精确Gauss的新全时图已证明
+
+[双真Gauss图与有理全时Codazzi分子](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)已根全文推导核：在真实混合球B非零下，J⊥两自由场的平方根图或SL2有理图逐点保持det B=K，跨K=0及脐点无除K；d阶时间多项式输入的剩余Codazzi分子最高6d，可系数全时闭合。实际环parallel正常曲率给全域|B|正下；6个Cartesian对称场乘全scalar覆盖全部自由束。对piecewise C1_t(C2_x)闭同g路径，Stokes给总均曲率不变，另≤6 conformal散度矩；真非脐稠密使≤7标量隐函数Gram可逆。这不假设混合Codazzi逆可解，不声称有有限全族。后继只从新affine实际场继续，不重旧Hopf；隐式时间矩校正非多项式时不套6d截断。
