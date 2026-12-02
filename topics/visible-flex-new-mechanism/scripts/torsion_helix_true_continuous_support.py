@@ -108,6 +108,7 @@ def main():
     ap.add_argument('--finite-skin-archive',required=True);ap.add_argument('--ns',type=int,default=4096)
     ap.add_argument('--nu',type=int,default=11);ap.add_argument('--order',type=int,default=25)
     ap.add_argument('--precision',type=int,default=144);ap.add_argument('--grid-bits',type=int,default=27)
+    ap.add_argument('--save-continuous-cloud',help='Save addressed integer generators and dyadic Euclidean error bounds as a standalone NPZ')
     ap.add_argument('--checkpoint-file',default='directed_continuum_support.jsonl')
     o=ap.parse_args();cp=ScientificCheckpoint(o.checkpoint_file);start=time.perf_counter_ns()
     try:
@@ -127,6 +128,27 @@ def main():
         cp.save('true_curve_uniform_bilinear_center_enclosure',dict(ns=o.ns,nu=o.nu,curvature=ball(b['K']),
              curvature_derivative=ball(b['Kp']),center_interpolation=ball(interp)))
         S=1<<o.grid_bits;c,n,ec,en=integer_cloud(curve,o.ns,o.nu,width,r,S)
+        if o.save_continuous_cloud:
+            # Each rational upper is rounded up from an Arb upper endpoint.
+            qbits=48;den=1<<qbits
+            def ceil_bound(v):
+                return int((v.abs_upper()*den).upper().ceil().fmpz())
+            path=Path(o.save_continuous_cloud);path.parent.mkdir(parents=True,exist_ok=True)
+            with path.open('wb') as stream:
+                np.savez_compressed(stream,centers_grid=c,normals_grid=n,ns=np.int64(o.ns),nu=np.int64(o.nu),
+                    grid_denominator=np.int64(S),error_denominator=np.int64(den),
+                    center_node_error_numerator=np.int64(ceil_bound(ec)),normal_node_error_numerator=np.int64(ceil_bound(en)),
+                    center_panel_error_numerator=np.int64(ceil_bound(interp)),
+                    center_ss_numerator=np.int64(ceil_bound(b['Css'])),center_uu_numerator=np.int64(ceil_bound(b['Cuu'])),
+                    quarter_length=np.float64(data.h),halfwidth_fraction=np.array([width.numerator,width.denominator],np.int64),
+                    support_radius=np.float64(rQ),auxiliary_centers=extra,auxiliary_q2=sizes,
+                    core_spec_sha256=np.array(sha256(Path(o.hermite_spec).read_bytes()).hexdigest()),
+                    core_summary_sha256=np.array(sha256(Path(o.certified_core_return).read_bytes()).hexdigest()),
+                    finite_input_sha256=np.array(sha256(Path(o.finite_skin_archive).read_bytes()).hexdigest()))
+            cp.save('addressed_continuous_integer_ribbon_cloud',dict(file=path.name,sha256=sha256(path.read_bytes()).hexdigest(),
+                ns=o.ns,nu=o.nu,grid_denominator=S,error_denominator=den,
+                center_node_error_numerator=ceil_bound(ec),normal_node_error_numerator=ceil_bound(en),
+                center_panel_error_numerator=ceil_bound(interp)))
         zi=np.rint(extra*S).astype(np.int64)
         ez=arb(0)
         for row,g in zip(extra,zi):
