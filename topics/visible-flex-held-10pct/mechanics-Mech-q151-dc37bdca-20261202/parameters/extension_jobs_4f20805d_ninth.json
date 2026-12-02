@@ -1,0 +1,33 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Two fixed-field diagnostics driven by actual failed gates: isolate meridional versus angular integration changes with the original trial map, gauge and material ring, and independently verify h/h^3 constitutive weights on the same archived midsurfaces. No equilibrium is solved.",
+  "source_parameters": [
+    "parameters/free_fixed_thickness_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "audit-free-H060-K17-quadrature-axes",
+      "script": "amplitude_quadrature_axes_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "fixed-thickness-H150-K17-a30-a90-half",
+      "script": "free_fixed_thickness_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
