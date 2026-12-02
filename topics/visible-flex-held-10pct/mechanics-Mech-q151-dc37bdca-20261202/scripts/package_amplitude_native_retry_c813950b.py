@@ -40,7 +40,11 @@ def check_launch(launch):
     if (not qid.isdigit() or cfg["request_id"]!=req["request_id"] or
             cfg["request_sha256"]!=sha(REQUEST)):
         raise ValueError("Request identity or digest differs")
-    qa=TASK/"results"/"amplitude_c813950b"/"runs"/qid/("software-check-"+qid)/"selfcheck.json"
+    base=TASK/"results"/"amplitude_c813950b"/"runs"/qid
+    if qid=="46933018738":
+        qa=base/"fold-H150-a30-P-F24-L12x16"/"continuation_selfcheck_84454_c813950b.json"
+    else:
+        qa=base/("software-check-"+qid)/"selfcheck.json"
     review=read(qa)
     if (sha(qa)!=cfg["qa_receipt_sha256"] or review.get("status")!="passed" or
             str(review.get("run_id"))!=qid or review.get("source_commit")!=req["source_ref"]):
