@@ -448,7 +448,9 @@ def compare(rows, ref):
                 a = prev.get("native_B_registered_rms_mm")
                 b = r.get("native_B_registered_rms_mm")
                 g["B_registered_rms_gate"] = "unavailable"
-                if a is not None and b is not None:
+                if not same_readback_grid:
+                    g["B_registered_rms_gate"] = "no_common_native_readback"
+                elif a is not None and b is not None:
                     uncertainty = max(v.get("native_B_rms_roundoff_scale_mm",0.) for v in (r,prev))
                     g["B_registered_rms_abs_diff_mm"] = abs(b-a)
                     if abs(b) <= max(uncertainty,64*sys.float_info.epsilon*r["C0_mm"]):
