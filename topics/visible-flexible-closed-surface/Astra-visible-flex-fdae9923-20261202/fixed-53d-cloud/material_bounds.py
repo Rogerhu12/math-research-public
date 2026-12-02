@@ -67,6 +67,45 @@ def measure(path,cut):
                 angular_tail_upper=tailmax)
 
 
+def other_labels(first,last):
+    X=[];Y=[];lookup=[]
+    tri_best=pair_best=0.
+    tr_site=None
+    for j,(l,r) in enumerate(zip(first,last,strict=True)):
+        with np.load(l,allow_pickle=False) as z:
+            a=z["cartesian_jets"][:,0];p0=z["p"]
+        with np.load(r,allow_pickle=False) as z:
+            b=z["cartesian_jets"][:,0];p1=z["p"]
+        if a.shape!=b.shape or not np.array_equal(p0,p1):raise ValueError("material labels differ")
+        nr,n,_=a.shape
+        for ri in np.unique(np.linspace(0,nr-1,25).astype(int)):
+            for t in np.unique(np.arange(48)*n//48):
+                # Outward proof for the winning floating-point candidate only.
+                X.append(a[ri,t]);Y.append(b[ri,t]);lookup.append([j,int(ri),int(t)])
+                ix=(t+np.arange(3)*(n//3))%n
+                x,y=a[ri,ix],b[ri,ix]
+                rms=lambda w:np.sqrt(np.sum((w-np.roll(w,1,axis=0))**2)/9)
+                score=abs(rms(x)-rms(y))
+                if score>tri_best:
+                    tri_best=score;tr_site=[j,int(ri),int(t)];tr_points=(x,y)
+    if not tr_site:raise ValueError("no distinct sampled material triangle")
+    def triple(z):
+        q=I(z)-roll(I(z),0)
+        return (sum(q[j,k].square() for j in range(3) for k in range(3))/9).sqrt()
+    x,y=map(triple,tr_points)
+    tri_cert=max(float((x-y).l),float((y-x).l))
+    X,Y=np.array(X),np.array(Y)
+    for start in range(0,len(X),32):
+        a=np.linalg.norm(X[start:start+32,None,:]-X[None,:,:],axis=2)
+        b=np.linalg.norm(Y[start:start+32,None,:]-Y[None,:,:],axis=2)
+        q=abs(a-b);ii,jj=np.unravel_index(np.argmax(q),q.shape)
+        if q[ii,jj]>pair_best:pair_best=q[ii,jj];i,j=start+ii,jj
+    x=norm(I(X[i])-I(X[j]));y=norm(I(Y[i])-I(Y[j]))
+    pair_cert=max(float(((x-y)/2).l),float(((y-x)/2).l))
+    return dict(triangle_site=tr_site,triangle_lower=tri_cert,
+                pair_sites=[lookup[i],lookup[j]],pair_lower=pair_cert)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("first",type=Path,nargs=2);p.add_argument("last",type=Path,nargs=2)
@@ -81,7 +120,9 @@ def main():
     x,y=[I(*row[0]["triangle_radius"]) for row in ends]
     difference=max(float((x-y).l),float((y-x).l),0.)
     diameter=max(row["diameter_upper"] for pair in ends for row in pair)
-    result=dict(ends=ends,source=digest(Path(__file__)),material_lower=difference,
+    more=other_labels(a.first,a.last)
+    difference=max(difference,more["triangle_lower"],more["pair_lower"])
+    result=dict(ends=ends,other_material=more,source=digest(Path(__file__)),material_lower=difference,
                 diameter_upper=diameter,ratio_lower=float((I(difference)/I(diameter)).l))
     tmp=a.out.with_suffix(".tmp");tmp.write_text(json.dumps(result,allow_nan=False)+"\n");tmp.replace(a.out)
     print(json.dumps(result,allow_nan=False),flush=True)
