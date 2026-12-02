@@ -1,0 +1,67 @@
+[
+  {
+    "input": "heldPathPositive-extra-s160-u352-k160-m28-w0.05-centralEven-fullLobe-forward-45.npz",
+    "widthD": 0.05,
+    "bodyDivisions": 256,
+    "collarDivisions": 96,
+    "azimuths": 256,
+    "reintegrationGaussOrder": 4,
+    "UmembraneNmm": 2.99022964247531,
+    "UbendingNmm": 84.79100511203404,
+    "UNmm": 87.78123475450936,
+    "chartedRadialSamples": 6190,
+    "includedSourceKnots": true,
+    "byPhysicalFace": {
+      "exterior": {
+        "strainMin": -0.00653248926028998,
+        "strainMax": 0.007014412948504441,
+        "vmMaxMPa": 12.83981252497696,
+        "collarStrainMin": -0.0017957929071265935,
+        "collarStrainMax": 0.0022573527700873426,
+        "collarVmMaxMPa": 3.0051288805440093
+      },
+      "interior": {
+        "strainMin": -0.00630935340292133,
+        "strainMax": 0.006862808199200542,
+        "vmMaxMPa": 11.33175829578053,
+        "collarStrainMin": -0.0017219187669326786,
+        "collarStrainMax": 0.0014999179357432293,
+        "collarVmMaxMPa": 2.2901884032198465
+      }
+    },
+    "faceVmMax": {
+      "MPa": 12.83981252497696,
+      "face": "exterior",
+      "side": -1,
+      "materialQ": 0.014482448821365299,
+      "geodesicPoleD": 0.7372802196251689,
+      "uDeg": 355.78125
+    },
+    "collarVmMaxMPa": 3.0051288805440093,
+    "collarFaceMin": -0.0017957929071265935,
+    "collarFaceMax": 0.0022573527700873426,
+    "faceMin": {
+      "strain": -0.00653248926028998,
+      "face": "exterior",
+      "side": 1,
+      "materialQ": 0.1261505104775837,
+      "geodesicPoleD": 0.6998072824485686,
+      "uDeg": 355.78125,
+      "collarFraction": 11.996145648971371
+    },
+    "faceMax": {
+      "strain": 0.007014412948504441,
+      "face": "exterior",
+      "side": 1,
+      "materialQ": 0.17779234740775599,
+      "geodesicPoleD": 0.6824776066015372,
+      "uDeg": 54.84375,
+      "collarFraction": 11.649552132030744
+    },
+    "midMin": -0.0013095152235745617,
+    "midMax": 0.0012206366609000328,
+    "deg": 45,
+    "scale": 1.0,
+    "physicalThicknessMm": 0.6
+  }
+]
