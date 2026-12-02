@@ -1,0 +1,458 @@
+{
+  "source": "0acf7a96da9cd3f281eac920042878bdcf3bb16fd8abc406c767b590cb4ea5a0",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "grid_receipt": "ffa16ca488bda5977024907d17c8f415ca980b75789b7564b9c4664be9ff8e15",
+  "grid_packet": "75e57516f3967bd551d61b865e7de26c18406be45971f41bbd0a7f662143ff2e",
+  "original_cell": 81,
+  "x0": "3594686837447543/281474976710656",
+  "x1": "3645316229524269/281474976710656",
+  "original_bernstein_piece": [
+    "603/50",
+    "653/50"
+  ],
+  "reference_subpanels": 256,
+  "candidate_polynomial_degree": 32,
+  "fixed_point_bits": 300,
+  "levels": {
+    "66": {
+      "true_transfer_center_numerators": [
+        "4083771578340496627274621827923747594013684950600492782115538785631347850081390858312932895",
+        "3027729880089300504708824127584334472290814687457724788352573044940848805569123202228494596",
+        "-11233302688273249132636001021751547678798294214768234406691268389112679401878645571894333245",
+        "3461168526160069351451742091159360115410859838827643630169998455591631892353707152113743347"
+      ],
+      "true_transfer_center_denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+      "bound": {
+        "largest_hM": {
+          "lower": "262851766336142574",
+          "upper": "262851766336142575",
+          "denominator": "1000000000000000000",
+          "display": 0.2628517663361426
+        },
+        "largest_panel_transfer_radius": {
+          "lower": "0",
+          "upper": "1",
+          "denominator": "1000000000000000000",
+          "display": 3.1007034917913364e-65
+        },
+        "absolute_radius_numerator": "624835996207123372694544979952777063123350105023",
+        "absolute_radius_denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376"
+      },
+      "meshes": {
+        "original": {
+          "steps": 1,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 9.818186930595453e-91
+          },
+          "relative_infinity_lower": {
+            "lower": "1048593856875936056",
+            "upper": "1048593856875936057",
+            "denominator": "1000000000000000000",
+            "display": 1.048593856875936
+          },
+          "relative_infinity_upper": {
+            "lower": "1048593856875936056",
+            "upper": "1048593856875936057",
+            "denominator": "1000000000000000000",
+            "display": 1.048593856875936
+          }
+        },
+        "level1": {
+          "steps": 16,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 1.3731117331728034e-84
+          },
+          "relative_infinity_lower": {
+            "lower": "217500500413215956",
+            "upper": "217500500413215957",
+            "denominator": "1000000000000000000",
+            "display": 0.21750050041321595
+          },
+          "relative_infinity_upper": {
+            "lower": "217500500413215956",
+            "upper": "217500500413215957",
+            "denominator": "1000000000000000000",
+            "display": 0.21750050041321595
+          }
+        },
+        "level2": {
+          "steps": 32,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 9.364896198739287e-79
+          },
+          "relative_infinity_lower": {
+            "lower": "15455035041199028",
+            "upper": "15455035041199029",
+            "denominator": "1000000000000000000",
+            "display": 0.015455035041199027
+          },
+          "relative_infinity_upper": {
+            "lower": "15455035041199028",
+            "upper": "15455035041199029",
+            "denominator": "1000000000000000000",
+            "display": 0.015455035041199027
+          }
+        }
+      },
+      "binary64_collocation_abscissas": {
+        "original": {
+          "steps": 1,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 9.818186930595453e-91
+          },
+          "relative_infinity_lower": {
+            "lower": "1048593856875936056",
+            "upper": "1048593856875936057",
+            "denominator": "1000000000000000000",
+            "display": 1.048593856875936
+          },
+          "relative_infinity_upper": {
+            "lower": "1048593856875936056",
+            "upper": "1048593856875936057",
+            "denominator": "1000000000000000000",
+            "display": 1.048593856875936
+          }
+        },
+        "level1": {
+          "steps": 16,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 1.3731117331728034e-84
+          },
+          "relative_infinity_lower": {
+            "lower": "217500500413208470",
+            "upper": "217500500413208471",
+            "denominator": "1000000000000000000",
+            "display": 0.21750050041320848
+          },
+          "relative_infinity_upper": {
+            "lower": "217500500413208470",
+            "upper": "217500500413208471",
+            "denominator": "1000000000000000000",
+            "display": 0.21750050041320848
+          }
+        },
+        "level2": {
+          "steps": 32,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 9.364896198739287e-79
+          },
+          "relative_infinity_lower": {
+            "lower": "15455035041195607",
+            "upper": "15455035041195608",
+            "denominator": "1000000000000000000",
+            "display": 0.015455035041195608
+          },
+          "relative_infinity_upper": {
+            "lower": "15455035041195607",
+            "upper": "15455035041195608",
+            "denominator": "1000000000000000000",
+            "display": 0.015455035041195608
+          }
+        }
+      },
+      "local_further_binary64_bisections": {
+        "64": {
+          "steps": 64,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 9.69503506930503e-74
+          },
+          "relative_infinity_lower": {
+            "lower": "997337644133562",
+            "upper": "997337644133563",
+            "denominator": "1000000000000000000",
+            "display": 0.000997337644133562
+          },
+          "relative_infinity_upper": {
+            "lower": "997337644133562",
+            "upper": "997337644133563",
+            "denominator": "1000000000000000000",
+            "display": 0.000997337644133562
+          }
+        },
+        "128": {
+          "steps": 128,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 6.683874358725331e-70
+          },
+          "relative_infinity_lower": {
+            "lower": "62838641207173",
+            "upper": "62838641207174",
+            "denominator": "1000000000000000000",
+            "display": 6.283864120717378e-05
+          },
+          "relative_infinity_upper": {
+            "lower": "62838641207173",
+            "upper": "62838641207174",
+            "denominator": "1000000000000000000",
+            "display": 6.283864120717378e-05
+          }
+        },
+        "256": {
+          "steps": 256,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 3.567175107636118e-67
+          },
+          "relative_infinity_lower": {
+            "lower": "3935363005122",
+            "upper": "3935363005123",
+            "denominator": "1000000000000000000",
+            "display": 3.935363005122441e-06
+          },
+          "relative_infinity_upper": {
+            "lower": "3935363005122",
+            "upper": "3935363005123",
+            "denominator": "1000000000000000000",
+            "display": 3.935363005122441e-06
+          }
+        }
+      }
+    },
+    "96": {
+      "true_transfer_center_numerators": [
+        "7512088453720027885397948299690039437130416972746850376620872438114425147273114115987596779",
+        "1149394897816345422066711217960669491875376821448887875996905841575588981785703414900411117",
+        "-4028026428181794531093107553049282759671543926496505569588626943339601534397862499540352353",
+        "5792827800101382592226205106973456444598269388929485611786098881367178752705938209385210760"
+      ],
+      "true_transfer_center_denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+      "bound": {
+        "largest_hM": {
+          "lower": "378815780896205474",
+          "upper": "378815780896205475",
+          "denominator": "1000000000000000000",
+          "display": 0.3788157808962055
+        },
+        "largest_panel_transfer_radius": {
+          "lower": "0",
+          "upper": "1",
+          "denominator": "1000000000000000000",
+          "display": 7.206137056065389e-61
+        },
+        "absolute_radius_numerator": "7982547937890427149096717612132634230251989250380724490025558",
+        "absolute_radius_denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376"
+      },
+      "meshes": {
+        "original": {
+          "steps": 1,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 9.818186930595453e-91
+          },
+          "relative_infinity_lower": {
+            "lower": "982030578060573903",
+            "upper": "982030578060573904",
+            "denominator": "1000000000000000000",
+            "display": 0.9820305780605739
+          },
+          "relative_infinity_upper": {
+            "lower": "982030578060573903",
+            "upper": "982030578060573904",
+            "denominator": "1000000000000000000",
+            "display": 0.9820305780605739
+          }
+        },
+        "level1": {
+          "steps": 16,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 8.942655020153069e-85
+          },
+          "relative_infinity_lower": {
+            "lower": "1609177459960754143",
+            "upper": "1609177459960754144",
+            "denominator": "1000000000000000000",
+            "display": 1.6091774599607542
+          },
+          "relative_infinity_upper": {
+            "lower": "1609177459960754143",
+            "upper": "1609177459960754144",
+            "denominator": "1000000000000000000",
+            "display": 1.6091774599607542
+          }
+        },
+        "level2": {
+          "steps": 32,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 4.694914536687405e-78
+          },
+          "relative_infinity_lower": {
+            "lower": "143967678356727989",
+            "upper": "143967678356727990",
+            "denominator": "1000000000000000000",
+            "display": 0.143967678356728
+          },
+          "relative_infinity_upper": {
+            "lower": "143967678356727989",
+            "upper": "143967678356727990",
+            "denominator": "1000000000000000000",
+            "display": 0.143967678356728
+          }
+        }
+      },
+      "binary64_collocation_abscissas": {
+        "original": {
+          "steps": 1,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 9.818186930595453e-91
+          },
+          "relative_infinity_lower": {
+            "lower": "982030578060573903",
+            "upper": "982030578060573904",
+            "denominator": "1000000000000000000",
+            "display": 0.9820305780605739
+          },
+          "relative_infinity_upper": {
+            "lower": "982030578060573903",
+            "upper": "982030578060573904",
+            "denominator": "1000000000000000000",
+            "display": 0.9820305780605739
+          }
+        },
+        "level1": {
+          "steps": 16,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 8.942655020153069e-85
+          },
+          "relative_infinity_lower": {
+            "lower": "1609177459960769954",
+            "upper": "1609177459960769955",
+            "denominator": "1000000000000000000",
+            "display": 1.60917745996077
+          },
+          "relative_infinity_upper": {
+            "lower": "1609177459960769954",
+            "upper": "1609177459960769955",
+            "denominator": "1000000000000000000",
+            "display": 1.60917745996077
+          }
+        },
+        "level2": {
+          "steps": 32,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 4.694914536687405e-78
+          },
+          "relative_infinity_lower": {
+            "lower": "143967678356749021",
+            "upper": "143967678356749022",
+            "denominator": "1000000000000000000",
+            "display": 0.14396767835674903
+          },
+          "relative_infinity_upper": {
+            "lower": "143967678356749021",
+            "upper": "143967678356749022",
+            "denominator": "1000000000000000000",
+            "display": 0.14396767835674903
+          }
+        }
+      },
+      "local_further_binary64_bisections": {
+        "64": {
+          "steps": 64,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 5.208498657099841e-70
+          },
+          "relative_infinity_lower": {
+            "lower": "9828749707550442",
+            "upper": "9828749707550443",
+            "denominator": "1000000000000000000",
+            "display": 0.009828749707550441
+          },
+          "relative_infinity_upper": {
+            "lower": "9828749707550442",
+            "upper": "9828749707550443",
+            "denominator": "1000000000000000000",
+            "display": 0.009828749707550441
+          }
+        },
+        "128": {
+          "steps": 128,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 1.2502437843129502e-63
+          },
+          "relative_infinity_lower": {
+            "lower": "625298311249123",
+            "upper": "625298311249124",
+            "denominator": "1000000000000000000",
+            "display": 0.0006252983112491235
+          },
+          "relative_infinity_upper": {
+            "lower": "625298311249123",
+            "upper": "625298311249124",
+            "denominator": "1000000000000000000",
+            "display": 0.0006252983112491235
+          }
+        },
+        "256": {
+          "steps": 256,
+          "compound_transfer_radius": {
+            "lower": "0",
+            "upper": "1",
+            "denominator": "1000000000000000000",
+            "display": 5.840067026166483e-59
+          },
+          "relative_infinity_lower": {
+            "lower": "39243976216686",
+            "upper": "39243976216687",
+            "denominator": "1000000000000000000",
+            "display": 3.9243976216686166e-05
+          },
+          "relative_infinity_upper": {
+            "lower": "39243976216686",
+            "upper": "39243976216687",
+            "denominator": "1000000000000000000",
+            "display": 3.9243976216686166e-05
+          }
+        }
+      }
+    }
+  }
+}
