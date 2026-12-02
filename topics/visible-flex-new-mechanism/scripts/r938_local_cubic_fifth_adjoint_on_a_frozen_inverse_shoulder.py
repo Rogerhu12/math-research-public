@@ -224,8 +224,9 @@ def frozen_shoulder_response(entry,rtol=4e-12,fractions=None):
     if fractions is None:
         fractions=np.arange(1,32)/32
     fractions=np.asarray(fractions,dtype=float)
-    if fractions.ndim!=1 or len(np.unique(fractions))<5 or np.any((fractions<=0)|(fractions>=1)):
-        raise ValueError('at least five distinct interior shoulder nodes are required')
+    if (fractions.ndim!=1 or fractions.size<5 or not np.isfinite(fractions).all()
+            or np.unique(fractions).size!=fractions.size or np.any((fractions<=0)|(fractions>=1))):
+        raise ValueError('all shoulder nodes must be finite, distinct and interior; at least five are required')
     low=entry['final_independent'];high=entry['actual_fixed_upper']
     material=signed.Material(entry['parameters'])
     scalar=material.scalar(np.array(entry['fixed_controls']))
@@ -340,6 +341,8 @@ def frozen_shoulder_response(entry,rtol=4e-12,fractions=None):
     lo=material.ends[1];hi=material.ends[2]
     radii=np.array([.18*min(s-lo,hi-s,min(abs(s-t) for j,t in enumerate(centers) if j!=i))
                     for i,s in enumerate(centers)])
+    if not np.isfinite(radii).all() or np.any(radii<=0.):
+        raise ValueError('the chosen shoulder nodes have no positive finite bump halfwidth')
     def bump_matrix(order):
         nodes,weights=np.polynomial.legendre.leggauss(order)
         cols=[]
