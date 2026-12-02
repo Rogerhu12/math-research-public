@@ -47,6 +47,7 @@ def estimate(par, opts):
     normals = np.concatenate([(ncore+u*tangent)/np.hypot(1, u) for u in us])
     rows = []
     diam = 0.
+    radius_ceiling, radius_pair = np.inf, None
     for sign in (-1, 1):
         best, ids = 0., None
         for i in range(0, len(points), opts.block):
@@ -55,7 +56,16 @@ def estimate(par, opts):
             eta = sign*(normals[None]-normals[i:stop, None])
             sq = np.einsum('ijk,ijk->ij', p, p)
             h = b*np.einsum('ijk,ijk->ij', p, eta)
-            a = (1-2*b)**2-b*b*np.einsum('ijk,ijk->ij', eta, eta)
+            nd2 = np.einsum('ijk,ijk->ij', eta, eta)
+            if sign == -1:
+                nsum = normals[None]+normals[i:stop, None]
+                tdot = np.abs(np.einsum('ijk,ijk->ij', p, nsum))
+                den = tdot+np.sqrt(tdot*tdot+sq*nd2)
+                radii = np.divide(sq, den, out=np.full_like(sq, np.inf), where=(den > 1.e-22))
+                kk, ll = np.unravel_index(np.argmin(radii), radii.shape)
+                if float(radii[kk, ll]) < radius_ceiling:
+                    radius_ceiling, radius_pair = float(radii[kk, ll]), [int(i+kk), int(ll)]
+            a = (1-2*b)**2-b*b*nd2
             if np.min(a) <= 0.:
                 raise ArithmeticError("The required positive quadratic denominator failed")
             bounds = (h+np.sqrt(h*h+a*sq))/a
@@ -74,7 +84,8 @@ def estimate(par, opts):
                          baseline_chord=float(np.linalg.norm(points[j]-points[i])),
                          quadratic_identity_residual=float(np.linalg.norm(ci-cj)+2*rho-best),
                          witness_over_necessary_D=witness['material_chord_lower']/best,
-                         D_headroom_for_this_witness=witness['material_chord_lower']/.3-best))
+                         D_headroom_for_this_witness=witness['material_chord_lower']/.3-best,
+                         D_headroom_from_opposite_ball_disjointness=radius_ceiling/b-best))
     # Major-axis pair on the true core. Both normals are collinear with its chord.
     # The larger inward choice then costs 1/(1-4b) times the chord length.
     p0, p1 = pos[0], pos[m//2]
@@ -86,6 +97,11 @@ def estimate(par, opts):
                 axial_core_chord=float(np.linalg.norm(ch)),
                 axial_deltaN_dot_chord_over_length=float(nd@ch/np.linalg.norm(ch)),
                 axial_costlier_sign_D=float(np.linalg.norm(ch)/(1-4*b)),
+                opposite_ball_radius_ceiling=radius_ceiling,
+                opposite_ball_D_ceiling=radius_ceiling/b,
+                opposite_ball_pair=[list(divmod(i, m)) for i in radius_pair],
+                opposite_ball_times=[float(times[i % m]) for i in radius_pair],
+                opposite_ball_widths=[float(us[i//m]) for i in radius_pair],
                 necessary_by_inward_orientation=rows)
 
 
