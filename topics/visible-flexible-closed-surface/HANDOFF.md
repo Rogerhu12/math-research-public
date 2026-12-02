@@ -1,6 +1,6 @@
 # 交接：固定完整度量与真实闭合继续，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`98a2e4e1b0fe6be7abfc6f869339e545e2b78da9`，2026-12-02T08:44:49.607642+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`b1492653869de8b98f7bf74b2cb7abdacbf13bab`，2026-12-02T08:45:03.627484+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。接手原文及全部旧字段/失败在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮此前详录在[06:30前快照](notes/2026-12-02-2f975-handoff-before-offset-lemma.md)；以下列出当前工作，不重做已登记结果。
 
@@ -19,6 +19,8 @@
 原211→707d六步、→03cc八步与256→512径/91→97角的六步e743分别见[六步](notes/2026-12-02-2f975-fixed-r435-six-nonlinear-projections.md)、[八步](notes/2026-12-02-2f975-fixed-r435-eight-localized-steps.md)、[真实精化](notes/2026-12-02-2f975-fixed-r435-six-enriched-steps.md)。50274真系数的e743六网最高38.1329488ppm。同层[联合峰两步](notes/2026-12-02-2f975-root-two-joint-peak-steps.md)到1c6f6f97、37.74696614ppm，个别网回弹显列；不冒新增加密。
 
 [R471](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)严格证e743两条固定正K整圈II反号，排其C²邻域精确53d实现，不声称C⁰误差底。真实轴向a925恢复两整圈全角全时正定，六网误差升到5018.112503ppm。476真XYZ[五步](notes/2026-12-02-2f975-fixed-five-guarded-gram-steps.md)到0a81cd15、3953.271099ppm，两整圈重新有向付清，原赤道材料界>.1960089291保持。再1036真XYZ及真实有号主曲率约束[三步](notes/2026-12-02-2f975-fixed-three-signed-curvature-steps.md)至37120c53、3549.007843ppm；两整圈仍严格正定，下一迭代未接受。继续同g，并转R436已相容肩的真实弯壁输入。
+
+当前新输入[R474](results/R474-repaired-R436-curved-circles-and-embedded-family.md)：原R436同53d的两准确旋转肩逐点保持，26真实轴向控修两弯壁整圈为全角全时负定，实场5bf100已证全时C²嵌入、自己D<3.694493756、材料比>.05013407636、δE>0；六网G .002731333仅有限观察。父.370管只用于新嵌入稳定性，不转新reach；新场全管/完整Gram及固定g下降继续。
 
 所有这些新场自己的完整Gram/法管仍未付。707d仅2056首层行，49.1ppm门仍805行待精化，不冒整证；796a/04b6等约25ppm完整证属别的固定g，不能串成53d收敛。
 
