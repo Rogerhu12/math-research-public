@@ -8,7 +8,8 @@ import json
 from pathlib import Path
 import time
 import numpy as np
-from torsion_helix_true_local_skin_graph import upper_sqrt, lower_sqrt
+import torsion_helix_true_local_skin_graph as local_arithmetic
+from torsion_helix_true_local_skin_graph import upper_sqrt
 
 NAMES=('graft-return','regular-state','local-return','finite-archive','cloud','support-return','core-return')
 
@@ -151,7 +152,8 @@ class Frames:
             if str(z['core_summary_sha256'])!=cf or str(z['finite_input_sha256'])!=fs:raise ArithmeticError('Cloud ancestry mismatch')
             self.ns=int(z['ns']);nu=int(z['nu']);self.den=int(z['grid_denominator'])
             self.r=dy(z['support_radius']);self.w0=Q(*map(int,z['halfwidth_fraction']));self.L=4*dy(z['quarter_length'])
-            if str(z['core_spec_sha256']) not in ss['source_sha256'].values() or nu%2!=1:
+            parents={cf,str(z['core_spec_sha256']),fs}
+            if set(ss['source_sha256'].values())!=parents or nu%2!=1:
                 raise ArithmeticError('Require the addressed true center and two edge labels')
             self.C=z['centers_grid'].reshape(self.ns,nu,3)[:,[0,nu//2,nu-1]].copy()
             self.N=z['normals_grid'].reshape(self.ns,nu,3)[:,[0,nu//2,nu-1]].copy()
@@ -228,11 +230,16 @@ def load_input(o):
     aliases={'local':'local-return','cloud':'cloud','finite_archive':'finite-archive','support_return':'support-return','core_return':'core-return'}
     if any(gr['input_addresses'][a]!=hashes[b] for a,b in aliases.items()) or reg['state_sha256']!=hashes['regular-state']:
         raise ArithmeticError('Corrected graft ancestry differs')
+    if loc['source']!={a:hashes[b] for a,b in aliases.items() if a!='local'}:
+        raise ArithmeticError('The saved local true chart has different source addresses')
     if not core['true_band_embedding']['embedded_ribbon_proved'] or Q(loc['K_upper'])!=4:
         raise ArithmeticError('Missing the accepted true Frenet curvature and embedding bounds')
     with np.load(paths['regular-state'],allow_pickle=False) as z:
         q=z['squared_radii'];ts=z['tetrahedra']
         if str(z['finite_parent_sha256'])!=hashes['finite-archive']:raise ArithmeticError('Wrong regular parent')
+        if (sha256(np.ascontiguousarray(q).tobytes()).hexdigest()!=reg['new_weight_blob'] or
+                sha256(np.ascontiguousarray(ts).tobytes()).hexdigest()!=reg['tetrahedra_blob']):
+            raise ArithmeticError('Regular weights or tetrahedra differ from the separately recorded raw digests')
     with np.load(paths['finite-archive'],allow_pickle=False) as z:
         c=z['centers'];old=z['squared_radii'].copy();n0=int(z['original_site_count'])
     caps=sorted(sup['auxiliary_caps'],key=lambda b:b['site'])
@@ -240,6 +247,8 @@ def load_input(o):
     for j in range(0,12,4):
         old[n0+j:n0+j+4]=min(list(old[n0+j:n0+j+4])+[float(Q(x['certified_q2_floor'])) for x in caps[j:j+4]])
     if not np.array_equal(q,old):raise ArithmeticError('Squared weights differ from the verified cap correction')
+    if not 0<len(c)<1024 or Q(soft['tau'])<=0:
+        raise ArithmeticError('The directed seven-tau envelope requires a positive scale and fewer than 1024 sites')
     F=Faces(c,q,ts);fr=Frames(paths['cloud'],hashes['core-return'],sup,hashes['finite-archive'])
     if fr.L!=4*Q(core['quarter_length']):raise ArithmeticError('Quarter length does not match the genuine curve')
     return hashes,gr,loc,F,fr,Q(soft['tau'])
@@ -267,7 +276,7 @@ def main():
     fd=Q(loc['rows'][0]['nonlocal_curve_center_distance_lower']['exact'])
     # Existing local certificate uses the fixed physical arclength threshold 1/4.
     pool=upper_sqrt(w*w+z*z);tube=bool(1-K*K/(16*6)-K*pool>0 and fd>2*pool and 1-K*z>0)
-    sig=dict(inputs=hashes,source=sha(__file__),width=str(w),zcap=str(z),tau=str(tau),stride=o.stride)
+    sig=dict(inputs=hashes,source=sha(__file__),arithmetic_source=sha(local_arithmetic.__file__),width=str(w),zcap=str(z),tau=str(tau),stride=o.stride)
     if o.resume:
         if sha(o.resume)!=o.resume_sha:raise ArithmeticError('Unaddressed previous frontier')
         state=json.loads(Path(o.resume).read_text())
