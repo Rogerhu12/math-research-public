@@ -1,7 +1,7 @@
 {
   "schema": "q151-h060-F90-feasible-read-only-4f20805d-v1",
   "status": "Prepared only. No original-state minimization, new continuation, runtime test or feasible-path verdict is asserted.",
-  "reader_source": "48d309497b6fb1f2cfe0b834d61aa72e8a0e79b3",
+  "reader_source": "8da5ae17e27a8ae8b7b49e630a06ce7150c8314b",
   "source": {
     "run": "46931697963",
     "case": "free-all-H150-h060-K17",
@@ -20,7 +20,8 @@
     "file": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
     "git_blob": "ae895df2c88ed9887ab33d11ef279704cfa2880f",
     "total_J": 0.16874512124234298,
-    "bending_J": 0.168745121242193
+    "bending_J": 0.168745121242193,
+    "sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071"
   },
   "checks": [
     "Replay signature, coefficient ancestry, source rotation, six native rigid gauges, original W-projected stationary endpoint records and both original material-ring controls.",
@@ -28,7 +29,7 @@
     "Use original geometry F90 jets for the first vertex; record six independent-grid differences to the saved phase snapshot.",
     "Compute E, dE/dt, maximum sampled rise from the original F90, local trough-to-later-peak drawup and a time-continuous upper bound for each finite quadrature. Check 8 and 16 subintervals on every segment and both spatial levels.",
     "Save each sampled material node's minimum squared raw Jacobian along every segment as binary diagnostic arrays in the Actions artifact; compact numerical receipts reference each file hash.",
-    "Require adjacent finite quadrature energies, directional derivatives, regularity, temporal refinements and source F90 reference to pass the declared 2 percent tests. Check strict sampled radial projection; continuous spatial self-intersection is not certified.",
+    "For the energy-ceiling claim require 2% spatial changes of energy components, total energy, area ratio and the interval energy upper bound, plus 2% temporal ceiling refinement and integrated first-variation agreement. Retain every separate point-relative derivative failure and report the established whole-curve peak-normalized derivative errors. A separate combined gate requires both the primary energy ceiling and derivative-curve convergence.",
     "Keep the raw reference ceiling as the main comparison. A numerical zero-rise interpretation additionally requires the time-continuous bound to stay below each quadrature's own F90 start within its floating-point allowance, so a small downward reference bias cannot hide an actual rise."
   ],
   "optional_source_span_levels": "--levels 48,256,4;96,512,6 (positive weights from all original shoulder and cap radial spans; nr is ignored on source-span levels). Run only after the compact pilot is assessed.",
