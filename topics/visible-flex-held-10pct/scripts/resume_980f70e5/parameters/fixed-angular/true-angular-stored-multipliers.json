@@ -1,0 +1,97 @@
+{
+  "source": "21fcb35a0f78a12677df7b9c4256fcb3d160c5fb646e43ddca48d014c737baf4",
+  "all_radial_angular_certificate": "1cd14f6e8b594f347a9d6c8739e99950228d4185111125200d004142488f27d6",
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "replay": "348c75c9aad2e16df6c4c9be5e89511615ccb9d171afcf051375f3858eb8338b",
+  "levels": {
+    "40": {
+      "seed": {
+        "matrix_count": 1953,
+        "original_input_matrices_sha256": "0ff292e5913ca0cb8ab687c17ebb21d1f2f43332eaccb4360fe2721d1d97c2de",
+        "max_neumann_defect_infty": {
+          "numerator": "11893771111",
+          "denominator": "281474976710656",
+          "display": 4.225516331857193e-05
+        },
+        "max_original_inverse_infty": {
+          "numerator": "1714527171248128",
+          "denominator": "140731696544009",
+          "display": 12.182949636452145
+        },
+        "max_original_condition_infty": {
+          "numerator": "4286555017696880",
+          "denominator": "140731696544009",
+          "display": 30.459058783224485
+        },
+        "argmax_inverse_location": "node",
+        "argmax_index": 538
+      },
+      "partial": {
+        "matrix_count": 1953,
+        "original_input_matrices_sha256": "8d96bd2f4985204e87b234e222289c54b8e783c043db8b80b1790fd384169336",
+        "max_neumann_defect_infty": {
+          "numerator": "3108678897",
+          "denominator": "70368744177664",
+          "display": 4.4176984161481414e-05
+        },
+        "max_original_inverse_infty": {
+          "numerator": "3403549820059648",
+          "denominator": "281462625175283",
+          "display": 12.09236863310026
+        },
+        "max_original_condition_infty": {
+          "numerator": "8704847074573034",
+          "denominator": "281462625175283",
+          "display": 30.9271864040635
+        },
+        "argmax_inverse_location": "node",
+        "argmax_index": 539
+      }
+    },
+    "48": {
+      "seed": {
+        "matrix_count": 1953,
+        "original_input_matrices_sha256": "05311847f6e5ab7d33154a36201563bd92afb9e4bd4448fad9815aec7e280bee",
+        "max_neumann_defect_infty": {
+          "numerator": "7186791549",
+          "denominator": "140737488355328",
+          "display": 5.106522528564028e-05
+        },
+        "max_original_inverse_infty": {
+          "numerator": "1784968208449536",
+          "denominator": "140730462618457",
+          "display": 12.683595116779179
+        },
+        "max_original_condition_infty": {
+          "numerator": "4462668734583708",
+          "denominator": "140730462618457",
+          "display": 31.710751542704177
+        },
+        "argmax_inverse_location": "node",
+        "argmax_index": 538
+      },
+      "partial": {
+        "matrix_count": 1953,
+        "original_input_matrices_sha256": "19ef0bbf6f6e202c623b803ceea790244f9e33138d5e6f118cff951b74e7b9d9",
+        "max_neumann_defect_infty": {
+          "numerator": "7465398767",
+          "denominator": "140737488355328",
+          "display": 5.304484863444259e-05
+        },
+        "max_original_inverse_infty": {
+          "numerator": "3585877523562496",
+          "denominator": "281460715867801",
+          "display": 12.740241608874268
+        },
+        "max_original_condition_infty": {
+          "numerator": "9073258769926792",
+          "denominator": "281460715867801",
+          "display": 32.23632378661469
+        },
+        "argmax_inverse_location": "midpoint",
+        "argmax_index": 537
+      }
+    }
+  }
+}

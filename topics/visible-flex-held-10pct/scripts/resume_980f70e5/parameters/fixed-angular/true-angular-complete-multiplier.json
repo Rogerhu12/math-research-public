@@ -1,0 +1,150 @@
+{
+  "source": "ee0c61c0f64c4ecaaf05b0c1421ccbf5b1adb77dd05934d388175e184cf051dc",
+  "replay": "348c75c9aad2e16df6c4c9be5e89511615ccb9d171afcf051375f3858eb8338b",
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "angular_subdivisions_per_quadrant": 128,
+  "fixed_point_scale": 16777216,
+  "levels": {
+    "40": {
+      "seed": {
+        "certificate": {
+          "all_radial_bernstein_times_metric_endpoints": 7808,
+          "all_S_lower": {
+            "numerator": "26712909870965",
+            "denominator": "281474976710656",
+            "display": 0.09490332029914228
+          },
+          "all_S_upper": {
+            "numerator": "475642293928513",
+            "denominator": "281474976710656",
+            "display": 1.6898208838558766
+          },
+          "all_D_lower": {
+            "numerator": "208777127625205923519856394209566929904895318617424176171589286774615879",
+            "denominator": "2760698538716225514973902344910810180980443588868154622065009689519718400",
+            "display": 0.07562474667092448
+          },
+          "weakest_lower_cell": 538,
+          "largest_upper_cell": 525,
+          "cell_intervals_sha256": "0c188638f42859f520ee905dd2510f90ff76f543655a5cd64de63b535e1172ab"
+        },
+        "sampled_original_blocks": {
+          "original_binary64_blocks_sha256": "0ff292e5913ca0cb8ab687c17ebb21d1f2f43332eaccb4360fe2721d1d97c2de",
+          "rows": 1953,
+          "minimum_weighted_symmetric_eigenvalue": 0.10803478581599103,
+          "argmin_kind": "node",
+          "argmin_index": 539,
+          "radius": 1.2505970446566863e-10,
+          "dominant_weighted_frequency": 2,
+          "maximum_symmetric_condition_ratio": 14.430558288963717,
+          "maximum_weighted_skew": 1.6653345369377348e-16
+        }
+      },
+      "partial": {
+        "certificate": {
+          "all_radial_bernstein_times_metric_endpoints": 7808,
+          "all_S_lower": {
+            "numerator": "22802571187005",
+            "denominator": "281474976710656",
+            "display": 0.08101100656789484
+          },
+          "all_S_upper": {
+            "numerator": "242229850583905",
+            "denominator": "140737488355328",
+            "display": 1.7211466071664816
+          },
+          "all_D_lower": {
+            "numerator": "835108510500824958176564364414893910089691642884919943852663197937150679",
+            "denominator": "11042794154864902059895609379643240723921774355472618488260038758078873600",
+            "display": 0.07562474667092459
+          },
+          "weakest_lower_cell": 539,
+          "largest_upper_cell": 529,
+          "cell_intervals_sha256": "93bd57e4794e4e46a376129515acdc76e5a3163088ee054a1ee9c1d3340dac95"
+        },
+        "sampled_original_blocks": {
+          "original_binary64_blocks_sha256": "8d96bd2f4985204e87b234e222289c54b8e783c043db8b80b1790fd384169336",
+          "rows": 1953,
+          "minimum_weighted_symmetric_eigenvalue": 0.098809284009638,
+          "argmin_kind": "midpoint",
+          "argmin_index": 539,
+          "radius": 1.2525733719785307e-10,
+          "dominant_weighted_frequency": 2,
+          "maximum_symmetric_condition_ratio": 15.91883708773531,
+          "maximum_weighted_skew": 1.6653345369377348e-16
+        }
+      }
+    },
+    "48": {
+      "seed": {
+        "certificate": {
+          "all_radial_bernstein_times_metric_endpoints": 7808,
+          "all_S_lower": {
+            "numerator": "26712767520629",
+            "denominator": "281474976710656",
+            "display": 0.09490281456915639
+          },
+          "all_S_upper": {
+            "numerator": "475642436278849",
+            "denominator": "281474976710656",
+            "display": 1.6898213895858625
+          },
+          "all_D_lower": {
+            "numerator": "208777127625205923519856394209566929904895318617424176171589286774615879",
+            "denominator": "2760698538716225514973902344910810180980443588868154622065009689519718400",
+            "display": 0.07562474667092448
+          },
+          "weakest_lower_cell": 538,
+          "largest_upper_cell": 525,
+          "cell_intervals_sha256": "412b78e4b3c5a1aedd25ea2863544683002b6eb5bd6fd71fbabe2e6cead28096"
+        },
+        "sampled_original_blocks": {
+          "original_binary64_blocks_sha256": "05311847f6e5ab7d33154a36201563bd92afb9e4bd4448fad9815aec7e280bee",
+          "rows": 1953,
+          "minimum_weighted_symmetric_eigenvalue": 0.10774825063548739,
+          "argmin_kind": "node",
+          "argmin_index": 538,
+          "radius": 1.2466537399214243e-10,
+          "dominant_weighted_frequency": 2,
+          "maximum_symmetric_condition_ratio": 14.59938199606057,
+          "maximum_weighted_skew": 1.6653345369377348e-16
+        }
+      },
+      "partial": {
+        "certificate": {
+          "all_radial_bernstein_times_metric_endpoints": 7808,
+          "all_S_lower": {
+            "numerator": "173108182659",
+            "denominator": "2199023255552",
+            "display": 0.0787204874809504
+          },
+          "all_S_upper": {
+            "numerator": "238016775997293",
+            "denominator": "140737488355328",
+            "display": 1.6912109117391552
+          },
+          "all_D_lower": {
+            "numerator": "6524285238287685677002362756334984229639245949517953840234353633506207",
+            "denominator": "86271829334882047342934448278462818155638862152129831939531552797491200",
+            "display": 0.07562474667092448
+          },
+          "weakest_lower_cell": 539,
+          "largest_upper_cell": 525,
+          "cell_intervals_sha256": "977b35b7f7617a1cfd0e76d0f3a93fa8f3ee51e5ff156cdd52cb314254283ffd"
+        },
+        "sampled_original_blocks": {
+          "original_binary64_blocks_sha256": "19ef0bbf6f6e202c623b803ceea790244f9e33138d5e6f118cff951b74e7b9d9",
+          "rows": 1953,
+          "minimum_weighted_symmetric_eigenvalue": 0.09354900570716553,
+          "argmin_kind": "midpoint",
+          "argmin_index": 539,
+          "radius": 1.2525733719785307e-10,
+          "dominant_weighted_frequency": 2,
+          "maximum_symmetric_condition_ratio": 16.630007699544866,
+          "maximum_weighted_skew": 1.5265566588595902e-16
+        }
+      }
+    }
+  }
+}
