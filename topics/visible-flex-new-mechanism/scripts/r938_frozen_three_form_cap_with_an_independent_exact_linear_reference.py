@@ -246,8 +246,13 @@ class Model(archived.Shape):
             calc3=np.sin(b[:,None])/p[:,None]*E+n[:,None]*(v[:,self.C]@cm)/p[:,None]+self.a*(L*N-M*M)
             err=np.array([np.max(abs(q)) for q in (calc1,calc2,calc3)]);by.append(err.tolist());maxi=np.maximum(maxi,err)
         disk=self.disc(Q,self.disk_matrices(self.S,u,np.linspace(.017,1,3*self.S+9)),defect=True)
+        l,m,n=self.gauss(y[[-1]],self.field[[-1]],cm,sm)
+        dl,dm,dn=self.disc(Q,self.disk_matrices(self.S,u,[1.]),physical=True)
+        seam=np.array([np.max(abs(v-w)) for v,w in ((l,dl),(m,dm),(n,dn))])
         return dict(all_angle_linear_subtracted=maxi.tolist(),physical=(abs(self.a)*maxi).tolist(),
-                    per_piece_all_three=by,disk_all_angle=disk)
+                    per_piece_all_three=by,disk_all_angle=disk,
+                    normalized_all_angle_seam_l_m_n=seam.tolist(),
+                    physical_all_angle_seam_l_m_n=(abs(self.a)*seam).tolist())
     def cartesian(self,z,nu=48):
         u=2*PI*np.arange(nu)/nu;y,Q=self.split(z);k=self.k
         hat=(y[0,1:self.K+1]+np.eye(1,self.K)[0])*self.a
@@ -353,7 +358,16 @@ def main():
     ap.add_argument('--state-dir',default='r938_full_three_shape_states');args=ap.parse_args()
     t0=time.perf_counter_ns();raw=Path(args.finite_summary).read_bytes()
     if hashlib.sha256(raw).hexdigest()!=ACTUAL:raise ValueError('different finite shape receipt')
-    prior=json.loads(raw);g=prior['selected'];ref=Reference(g);d0=prior['frozen_geometry']['D_upper']
+    prior=json.loads(raw);sel=prior['selected'];mu=prior['frozen_common']
+    expected_row=np.asarray(sel['row'],float).copy();expected_row[1]=mu[0]
+    highest=prior['fixed'][-1];meta=highest['state'];f=Path(args.input_states)/meta['name']
+    if meta['sha256']!=STATE or hashlib.sha256(f.read_bytes()).hexdigest()!=STATE:
+        raise ValueError('different physical recovered finest state')
+    tb=np.load(f,allow_pickle=False);pars=(tb['row'],float(tb['beta']),float(tb['cone']),float(tb['recovery']))
+    if not np.array_equal(pars[0],expected_row) or list(pars[1:])!=[mu[1],sel['cone'],mu[2]]:
+        raise ValueError('saved material differs from frozen actual material')
+    g=dict(row=pars[0].tolist(),beta=pars[1],cone=pars[2],recovery=pars[3])
+    ref=Reference(g);d0=prior['frozen_geometry']['D_upper']
     dest=Path(args.state_dir);dest.mkdir(exist_ok=True,parents=True)
     out=dict(source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
              input_summary=ACTUAL,same_material=g,geometry=prior['frozen_geometry'],reference=ref.audit,
@@ -361,12 +375,6 @@ def main():
     def save():
         out['elapsed_ns']=time.perf_counter_ns()-t0;archived.flat.save(args.output,out)
     save()
-    highest=prior['fixed'][-1];meta=highest['state'];f=Path(args.input_states)/meta['name']
-    if meta['sha256']!=STATE or hashlib.sha256(f.read_bytes()).hexdigest()!=STATE:
-        raise ValueError('different physical recovered finest state')
-    tb=np.load(f,allow_pickle=False);pars=(tb['row'],float(tb['beta']),float(tb['cone']),float(tb['recovery']))
-    if not np.array_equal(pars[0],g['row']) or list(pars[1:])!=[g['beta'],g['cone'],g['recovery']]:
-        raise ValueError('saved material differs from frozen actual material')
     old={};reads=[]
     for a,z,row in zip(tb['amplitudes'],tb['solutions'],highest['states']):
         m=archived.Shape(*pars,int(tb['K']),int(tb['degree']),int(tb['disk_terms']),float(a))
