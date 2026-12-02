@@ -151,3 +151,6 @@
 [完整实际记录](notes/2026-12-02-actual-full-hopf-and-next-physical-inputs.md)：46928488379外18566561144ns/内17129802438不叠计，细.05/.1真端Gram峰.00079123/.00317772、材比.0073848/.0145272，全部连接曲率含Codazzi仍平台；4套真实场与coeff保留，禁止原样重拟合。全时有限空间网包络不代全空间。89c首46928487406仅档案SHA转录失败、无科学入口，本批按官方仅改d44d206后首算。CAPD尚编译。
 
 根全文审正法片排除/两真边stationarity及f67bc64/cd7f0c6源，接2161392实际前沿，无粗父合并/全根。根全文审f36433e/f2ee910首次实际半载体源，独立world-y两步Gram纳入，旧skin厚度不转借。有限monodromy、真局域材料横截、实际星形>.20全证明直接刊。仍缺全部同时闭族标准，继续下一实际形方程。
+
+
+- **2026-12-02 / 已证明同材完整四阶**：[严格四未知根到全部四阶空间jet](results/R938-a-certified-nonrigid-fourth-order-spatial-jet-on-one-thick-closed-material.md)，初reach≥.235/D<2.181073；仍非有限闭flex。[函数式逆构造](results/R938-a-functional-inverse-construction-of-closed-inputs-with-an-exact-waist-mode.md)给真正闭初g和精确首模；[沿叶弧长两标量](results/two-leafwise-geometric-scalars-characterize-the-complete-marked-killing-flow.md)给全材料Killing等价及全相位误差。三条均完整证明。[第五/dual/实际半转真实返回与新全方程](notes/2026-12-02-actual-certified-fourth-jet-and-global-finite-inputs.md)均按实际限定，不冒完成。
