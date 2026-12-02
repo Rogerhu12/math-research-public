@@ -1,0 +1,43 @@
+{
+  "base_raw": "9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7",
+  "unmarked_metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "marked_metric": "8cbc474e6fba2c4b536974621eb27e6bc9c84af78ed846acba1cc7548ad78991",
+  "polar_order": [
+    "lambda",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "relative_vertical_offset"
+  ],
+  "planar_order": "signed-final-source-words",
+  "shared_definition": {
+    "file": "../keep-shared-shoulder/joint-32-first-relinearization.json",
+    "sha256": "04da3190c0ae3f8f6613c815b28d4523da5cf9438a98e3864b99eb9cd9861339"
+  },
+  "complete_cartesian_words_sha256": "5dde51666eab3124cbdb7ebefc410d664920724ef0c1e5a2d5da86d63963110a",
+  "polar_delta_hex": [
+    "-0x1.88df0c1ea975ep-19",
+    "-0x1.60ffa8d14a392p-16",
+    "-0x1.0dbc1a506878ep-15",
+    "0x1.0dfcfb9055910p-30",
+    "0x1.43ae4561aef73p-34",
+    "0x1.2845ac6961862p-24"
+  ],
+  "levels": [
+    [
+      288,
+      256,
+      224,
+      192,
+      0.000035
+    ],
+    [
+      576,
+      256,
+      224,
+      192,
+      0.000035
+    ]
+  ]
+}

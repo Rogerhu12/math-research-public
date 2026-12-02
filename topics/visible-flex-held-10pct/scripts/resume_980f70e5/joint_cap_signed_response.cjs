@@ -65,4 +65,4 @@ if(require.main===module){
  if(sha(initial)!=="9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7"||sha(geometry)!=="acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5")throw Error("Wrong raw curve or fixed metric input");
  const d=derivativePacket(read(initial),read(geometry),process.argv.includes("--all-planar"));d.source=sha(__filename);d.inputs=[sha(initial),sha(geometry)];fs.writeFileSync(out,JSON.stringify(d)+"\n");
 }
-module.exports={derivativePacket};
+module.exports={derivativePacket,project,factor};
