@@ -1,6 +1,6 @@
 # 交接：固定完整度量与真实闭合继续，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`5033169067108681d90280561194154b0ecb4ccb`，2026-12-02T08:35:32.961214+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`d31f5bdf430c98ac1470a73be5f0fdbf0b59c00b`，2026-12-02T08:35:45.079406+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。接手原文及全部旧字段/失败在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮此前详录在[06:30前快照](notes/2026-12-02-2f975-handoff-before-offset-lemma.md)；以下列出当前工作，不重做已登记结果。
 
@@ -38,7 +38,7 @@ cb3d后同层7步到a5b6201b，[七步实录](notes/2026-12-02-2f975-closure-a5b
 
 707d的真实位置发现保原四静止标记及全材料/时间，径均值g在发现期自由。两步bd8dccb8→0da45f4c，自身均值独网69.02577→34.73376ppm，采样K2.699462、材料>.1959653644；相对旧53d误差.448916，绝不计固定g收敛。[两步实录](notes/2026-12-02-2f975-structure-707d-two-free-angular-steps.md)。标记r≤1.013、活动r≥1.02，有正领间距。后续24模6168真变量四步至d4e5d718，原三网全留并加第四，峰20.570683/23.627091/23.691528/23.616262ppm；K采样2.6991368、材料>.1959454751，见[四步曲率接触](notes/2026-12-02-2f975-structure-four-curvature-contact-steps.md)。再增44/68通道，6+4真实接受至ebf3d860、四网最高15.47068ppm；[十步](notes/2026-12-02-2f975-structure-ten-further-free-angular-steps.md)。均属自由g发现，选好输入后才冻结一次。
 
-赤道原Gauss兼容与角均值g仍有差别；[真实二阶jet恢复](notes/2026-12-02-2f975-structure-gauss-and-physical-equator-repair.md)把b045赤道独网不合降至3.25831e−7，但整面第4网升至1017.018ppm，明确不是Gram改善。
+赤道原Gauss兼容与角均值g仍有差别；[真实二阶jet恢复](notes/2026-12-02-2f975-structure-gauss-and-physical-equator-repair.md)把b045赤道独网不合降至3.25831e−7，但整面第4网升至1017.018ppm，明确不是Gram改善。 [精确整圈修正](notes/2026-12-02-2f975-structure-exact-equator-gauss-compatibility.md)用实际非退化切向二阶jet，使该整赤道Kphys等于自身角均g的Kg；位置/一阶jet及材料界不动，仅一个完整圈条件。
 
 [R468](results/R468-periodic-profile-obstruction-for-T-deformations.md)只排标准T形变的正则周期剖面：非零参数无C¹闭高度，任意周期高度修补对初g的完整Gram至少min(1,|t|/C²)；不限制当前XYZ。
 
