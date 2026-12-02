@@ -22,7 +22,7 @@ import r938_global_fifth_continuation_between_three_actual_cubic_materials as li
 GLOB='0c8d31402089d39816ee2c2e789b2c9fbdfd89f926758b2884c1504009d76f31'
 BASE='0.44 longer cone'
 ORDERS=((2,),(0,4),(2,6),(0,4,8),(2,))
-JLIST=(1,2,4,6,8,10)
+JLIST=(1,2,4,6,8,10,4)
 WAIST=.1175
 TAU=2*np.pi
 
@@ -105,7 +105,8 @@ def homogeneous(z,q,H):
 
 
 def init(n):
-    z=np.zeros((12,n));z[::2]=1
+    z=np.zeros((2*len(JLIST),n));z[::2]=1
+    z[-2]=0.;z[-1]=1.
     return z
 
 
@@ -135,25 +136,29 @@ def disk_cleared(y,v,a,H4,Bcleared):
 def batch(mat,delta,n,geometry=False):
     L=mat.lens(np.atleast_2d(delta));Y=rk_batch(mat,L,n,homogeneous,'hom',init(len(L)))
     y,v=Y[:2];D=y*y-v*v;root=np.sqrt(np.maximum(1e-300,D))
+    H4A=4*(Y[4]+Y[5]);H4B=4*(Y[12]+Y[13]);req=-root*H4B/(4*H4A)
     z=np.zeros((11,len(L)));z[[0,2,4]]=1
-    geo=dict(min_y=np.full(len(L),np.inf),rad=np.hypot(1.,WAIST)+0*D,curv=1+0*D)
+    geo=dict(min_y=np.full(len(L),np.inf),rad=np.hypot(1.,WAIST)+0*D,curv=1+0*D,rad_pair=np.hypot(1,req))
     def obs(z,q):
         y,v=z[:2];H=D+v*v
         geo['min_y']=np.minimum(geo['min_y'],y)
         with np.errstate(invalid='ignore',divide='ignore',over='ignore'):
             geo['rad']=np.maximum(geo['rad'],np.hypot(1/y,WAIST+root*z[-1]))
+            geo['rad_pair']=np.maximum(geo['rad_pair'],np.hypot(1/y,req+root*z[-1]))
             geo['curv']=np.maximum(geo['curv'],np.maximum(root*y/np.sqrt(H),root*abs(q)*y**3/H**1.5))
     z=rk_batch(mat,L,n,clear_rhs,'force',z,D,obs if geometry else None)
     y,v,a,b,h,g,P,G,ip,ih,Z=z
     H4=4*(h+g);F4=4*(P+G);Bcleared=H4*P-F4*h
     net=ip*H4-F4*ih+disk_cleared(y,v,a,H4,Bcleared)
     out=dict(H2=2*(a+b),H4=H4,H6=6*(Y[6]+Y[7]),H8=8*(Y[8]+Y[9]),H10=10*(Y[10]+Y[11]),
-             N3=net,D0=D,A2=a,first_tail_V=v,first_tail_Y=y)
+             H4B=4*(Y[12]+Y[13]),N3=net,D0=D,A2=a,first_tail_V=v,first_tail_Y=y)
     if geometry:
         with np.errstate(invalid='ignore',divide='ignore'):
             pole=WAIST+root*Z+(1-v/y)/root
             rad=2*np.maximum(geo['rad'],abs(pole));curv=np.maximum(geo['curv'],root)
-            out.update(chi=root,waist4=-F4/(D*H4),true_I3=net/(D*D*H4),Dsample=rad,
+            pairD=2*np.maximum(geo['rad_pair'],abs(pole+req-WAIST))
+            out.update(torsional4_required_physical_halfwidth=req,torsional4_sampled_D_for_positive_width=pairD,
+                torsional4_sampled_curvature_D_over_10=curv*pairD/10,chi=root,waist4=-F4/(D*H4),true_I3=net/(D*D*H4),Dsample=rad,
                 curvsample=curv,kappa_D_over_10=curv*rad/10,min_Y=geo['min_y'],
                 old_oval_marked_lower_if_reached=.718175/rad,
                 positive_tail=(D>0)&(y>0)&(geo['min_y']>0))
@@ -199,17 +204,22 @@ def direct(mat,delta,tol,geometry=True):
     disk=disk_cleared(y,v,a,H4,H*H4*B)/(H**2*H4)
     d=np.arccos(np.clip(v/y,-1.,1.))
     old_disk=vec(lineage.new.spherical_integrals(np.array([a]),np.array([B]),np.array([d])))
-    cap_rad=np.hypot(1.,WAIST);kmax=1.;miny=1.
+    req=-np.sqrt(H)*(Y[12]+Y[13])/H4
+    cap_rad=np.hypot(1.,WAIST);pair_rad=np.hypot(1.,req);kmax=1.;miny=1.
     for k,coeff,sol in path:
         for t in (np.linspace(0,1,121) if geometry else (0.,1.)):
             Q=sol.sol(t);Y0,V=Q[:2];sig=H+V*V
             q=0. if k is not None else coeff(t)[1]
             cap_rad=max(cap_rad,np.hypot(1/Y0,WAIST+np.sqrt(H)*Q[-1]));miny=min(miny,Y0)
+            pair_rad=max(pair_rad,np.hypot(1/Y0,req+np.sqrt(H)*Q[-1]))
             kmax=max(kmax,np.sqrt(H)*Y0/np.sqrt(sig),np.sqrt(H)*abs(q)*Y0**3/sig**1.5)
     if miny<=0:raise ValueError('physical Y crossed zero')
     kap=max(kmax,np.sqrt(H));pole=WAIST+np.sqrt(H)*Z+(1-v/y)/np.sqrt(H)
     diam=2*max(cap_rad,abs(pole))
-    return dict(H2=2*(a+b),H4=H4,H6=6*(Y[6]+Y[7]),H8=8*(Y[8]+Y[9]),
+    pairD=2*max(pair_rad,abs(pole+req-WAIST))
+    return dict(H2=2*(a+b),H4=H4,H4B=4*(Y[12]+Y[13]),torsional4_required_physical_halfwidth=req,
+                torsional4_sampled_D_for_positive_width=pairD,torsional4_sampled_curvature_D_over_10=kap*pairD/10,
+                H6=6*(Y[6]+Y[7]),H8=8*(Y[8]+Y[9]),
                 H10=10*(Y[10]+Y[11]),N3=N,D0=H,chi=np.sqrt(H),
                 I3=N/(H*H*H4),I3_annulus=ip/H**2+c*ih/H,I3_disk=disk,
                 true_sphere_independent_integral=old_disk,sphere_integral_difference=disk-old_disk,
@@ -329,16 +339,16 @@ def main():
     def multi(q):
         b=q.reshape(2,2,2)[::-1,::-1,::-1]
         return coefficients(b)
-    hcoef=multi(er['H2']);h4coef=multi(er['H4'])
+    hcoef=multi(er['H2']);h4coef=multi(er['H4']);h4bcoef=multi(er['H4B'])
     fn=dest/'fixed_block_trace_polynomials.npz'
-    np.savez_compressed(fn,N3=ncoef,H2=hcoef,H4=h4coef,angles=sel['parameters'],beta=sel['beta'],
+    np.savez_compressed(fn,N3=ncoef,H2=hcoef,H4=h4coef,H4B=h4bcoef,angles=sel['parameters'],beta=sel['beta'],
         old_cone_arclength=sel['cone'],old_canonical_cone=oldcone,recovery=sel['recovery'],
         dimensions=mat.dimensions,nodes=nodes)
     out['coefficients']=dict(name=fn.name,sha256=hashlib.sha256(fn.read_bytes()).hexdigest())
     pts=2*np.random.default_rng(938092).random((13,3))-1
     vv=batch(mat,coord(pts),64);fine=batch(mat,coord(pts),144)
     out['polynomial_validation']={}
-    for k,Cf in [('H2',hcoef),('H4',h4coef),('N3',ncoef)]:
+    for k,Cf in [('H2',hcoef),('H4',h4coef),('H4B',h4bcoef),('N3',ncoef)]:
         pred=eval3(Cf,*pts.T)
         out['polynomial_validation'][k]=dict(holdout_same_blocks=float(np.max(abs(pred-vv[k])/(1+abs(vv[k])))),
             fixed_input_finer_discretization=float(np.max(abs(pred-fine[k])/(1+abs(fine[k])))))
@@ -400,6 +410,9 @@ def main():
     for j,L in enumerate(rows):
         r={k:float(v[j]) for k,v in rv.items()}
         out['all_lower'].append(dict(deltas=L.tolist(),coarse=r))
+    pos=[e for e in out['all_lower'] if e['coarse']['positive_tail'] and e['coarse']['torsional4_required_physical_halfwidth']>0]
+    out['positive_torsional4_width_rows']=len(pos)
+    out['positive_width_sampled_curvature_passing']=sum(e['coarse']['torsional4_sampled_curvature_D_over_10']<1 for e in pos)
     save()
     def quality(e):
         w=e['coarse']
