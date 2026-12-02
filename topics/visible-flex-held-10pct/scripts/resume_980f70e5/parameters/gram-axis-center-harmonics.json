@@ -1,0 +1,135 @@
+{
+  "maximum_location": {
+    "interior_above_both_axes": false,
+    "equality_axis": "1",
+    "exact_sup": "32834370875205068033550986888718999335897071455784406924292537776335267818028569/794046388293327273570531514265119775006016611443366229252457843942708349489561462636544",
+    "positivity": [
+      {
+        "sign": -1,
+        "leaves": 33,
+        "digest": "16fe061b958ff51955f6c442d699a416c3336f2f29473589eb3e88f4b14ef2e9"
+      },
+      {
+        "sign": 1,
+        "leaves": 35,
+        "digest": "d8328e728726e44095c789b689e8cdc3d2f68becef3034409ee1d6b4baa27eb4"
+      }
+    ]
+  },
+  "axis_zero_signed": [
+    4.135069607932752e-08,
+    4.135069607932753e-08
+  ],
+  "axis_zero_attains_proven_lower": true,
+  "axis_explained_by_64_lower": 0.950936050494124,
+  "highest_three_sup_divided_by_true_bounds": [
+    1.0013371085825367,
+    1.0014216082144993
+  ],
+  "field": "5cd6c5d790e2fe4075db6d1788cb093c382eb301d2666444a8744a48acbda3ed",
+  "source": "4a652e413d1f8448f3e8d9f794994280514f74ad6f34a8d38c57de486602539b",
+  "source_column_packet": "c8c498fb8f1f3bc2745beb88c65a35cb5b6d221505cc200e7fe7b5db0901a88f",
+  "source_receipt": "b0451daaec3062697f4286c52bd0ed661dd0ba269bf9090b6bd9f438d4c8495e",
+  "target": "62e54b7018f1c53640836f01443b5d85d541e96671fd6c0b178ef6cbdd65cb1f",
+  "actual_ratio": "de9043d3fb7fedca245422e7db98e054bcf92c2813d955a9345021fddb77f6da",
+  "true_signed_axis": [
+    -2.803015080936018e-08,
+    -2.8030150809360176e-08
+  ],
+  "actual_slope64": 9.887500505574702e-10,
+  "affine_slope64": -1.4984475885517798e-10,
+  "cases": {
+    "affine": {
+      "axis": [
+        2.7596532893877898e-08,
+        2.7596532984463588e-08
+      ],
+      "error_upper": 4.5292843119657056e-17,
+      "whole_circle": [
+        2.7596532893877898e-08,
+        2.7596532984463588e-08
+      ],
+      "ratio_certificate": "7beb7a0d7af04c7548dae84d8fdf7c7dcb27a877ace8bb918cd159c849f2b081",
+      "subdivisions": 14
+    },
+    "64": {
+      "axis": [
+        -2.5300886150438596e-08,
+        -2.5300886095106368e-08
+      ],
+      "error_upper": 2.7666113226722216e-17,
+      "whole_circle": [
+        3.985115851806563e-08,
+        3.98535900233675e-08
+      ],
+      "ratio_certificate": "a5baba25297b7bcc1d86505a22248a119ff6ed1e2ac430e38c9242e5d2356d54",
+      "subdivisions": 43
+    },
+    "62": {
+      "axis": [
+        2.391692846320825e-08,
+        2.3916928526245624e-08
+      ],
+      "error_upper": 3.1518684857503317e-17,
+      "whole_circle": [
+        2.391692846320825e-08,
+        2.3916928526245624e-08
+      ],
+      "ratio_certificate": "c1667f462fd268d2609d51f229fe1335a766082a1b4fb68df2545129ee2ed869",
+      "subdivisions": 18
+    },
+    "60": {
+      "axis": [
+        2.8409814907335775e-08,
+        2.840981500021904e-08
+      ],
+      "error_upper": 4.644163103179608e-17,
+      "whole_circle": [
+        2.8409814907335775e-08,
+        2.840981500021904e-08
+      ],
+      "ratio_certificate": "2a5c39f74861451b90b0610cf354b0a2e9361322e7fcec12aa568c5b4b12f31b",
+      "subdivisions": 13
+    },
+    "60-64": {
+      "axis": [
+        -2.8166991643881492e-08,
+        -2.8166991539498197e-08
+      ],
+      "error_upper": 5.219164484615004e-17,
+      "whole_circle": [
+        4.1405986449949066e-08,
+        4.140948056854916e-08
+      ],
+      "ratio_certificate": "b11e831d74dc4f33cd65c930d367c1039119a3652eb259820dff56b3824e7579",
+      "subdivisions": 43
+    },
+    "everything_except_64": {
+      "axis": [
+        2.4828009177514738e-08,
+        2.4828009271999543e-08
+      ],
+      "error_upper": 4.724240081451693e-17,
+      "whole_circle": [
+        2.4828009177514738e-08,
+        2.4830036834331307e-08
+      ],
+      "ratio_certificate": "b19f8ba47c3d2790ae9e98e0ea87fcc8236689793b258dd9694fa55253c61716",
+      "subdivisions": 16
+    },
+    "actual": {
+      "axis": [
+        -2.803015081229502e-08,
+        -2.8030150806459174e-08
+      ],
+      "error_upper": 2.9179218205410163e-18,
+      "whole_circle": [
+        4.135069607639823e-08,
+        4.1354119879543305e-08
+      ],
+      "ratio_certificate": "306d40adc990ddc9dc32e2acb851700d9cfd0319eeacac0e8dba24e2a6f7f3a0",
+      "subdivisions": 43
+    }
+  },
+  "scope": "Finite endpoint counterfactuals at the measured new physical shoulder and 33 measured projected annulus rows; each substitution changes only the listed boundary slope modes."
+}

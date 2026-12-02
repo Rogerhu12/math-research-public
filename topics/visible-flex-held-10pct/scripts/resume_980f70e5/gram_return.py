@@ -35,14 +35,14 @@ QUAD='1e1cccfe02196e8e51f28ec3166c7012930aa266221fb941beb4cdaeb93b2c3d'
 REF='5b492b4ea5841b54020f457b5661c1e27235af301bb8a9b428c1d48e50ac47cf'
 LINKS=dict(root='root-quad',native='native',outer='outer-quad',jets='jets-quad',**{'final-wire':'final-wire','independent-cut':'cut-quad'})
 
-def restore_half(work):
-    parent=work/'earned-deep';zipped=work/'half-paid.zip';staged=work/'half-restore.tgz'
-    assert sha(zipped)==ZIP
+def restore_parent(work, parent_name, archive_name, zip_sha, tar_sha, report_sha):
+    parent=work/parent_name;zipped=work/(archive_name+'.zip');staged=work/(archive_name+'-restore.tgz')
+    assert sha(zipped)==zip_sha
     with zipfile.ZipFile(zipped) as z:
         report=z.read('checkpoint-columns.json')
-        assert hashlib.sha256(report).hexdigest()==REPORT
+        assert hashlib.sha256(report).hexdigest()==report_sha
         with z.open('checkpoint-columns.tgz') as src,staged.open('xb') as dst:shutil.copyfileobj(src,dst,1<<20)
-    assert sha(staged)==TAR
+    assert sha(staged)==tar_sha
     parent.mkdir(exist_ok=False);seen=set();links={}
     with tarfile.open(staged,'r|gz') as arc:
         for item in arc:
@@ -60,9 +60,12 @@ def restore_half(work):
     for name,link in links.items():(parent/name).symlink_to(link)
     assert all((parent/'quad'/k).is_dir() for k in LINKS)
     assert report==(parent/'checkpoint-columns.json').read_bytes()
-    h=json.loads(report);assert h['phase']=='columns' and h['original_root']=='/home/runner/work/_temp/earned-deep'
+    h=json.loads(report);assert h['phase']=='columns' and h['original_root']=='/home/runner/work/_temp/'+parent_name
     for name,value in h['small_receipts'].items():assert sha(parent/inside(name))==value,name
     staged.unlink();zipped.unlink()
+
+def restore_half(work):
+    restore_parent(work,'earned-deep','half-paid',ZIP,TAR,REPORT)
 
 def identity(parent,target,design):
     spec=read(target);record=read(design);assert sha(target)==TARGET and sha(design)==DESIGN and record['target_sha256']==TARGET
@@ -79,11 +82,12 @@ def identity(parent,target,design):
     assert old.field.name=='field-001.npz'
     return old,rec
 
-def ring(work,out,target,old,rec,design):
+def ring(work,out,target,old,rec,design,*,previous_name='field-002.npz',target_sha=TARGET):
+    assert sha(target)==target_sha==design['target_sha256']
     t=read(target);u=np.array([float.fromhex(v) for v in t['coefficients_hex']+t['target_height_hex']])
     xx,y,v,P=unpack(old.field)
     # Reproduce the original two-column contraction. Only its first column is used as a trial.
-    previous=old.field.with_name('field-002.npz');assert sha(previous)==design['previous']
+    previous=old.field.with_name(previous_name);assert sha(previous)==design['previous']
     xp,_,_,Pprev=unpack(previous);assert np.array_equal(xp,xx)
     directions=np.stack((u-P,Pprev-P),axis=1);nodes=old.columns/'all-node-tangents.npz'
     U=np.column_stack((y,v))+np.concatenate([contract(nodes,k,directions) for k in ('y_tangent','dy_tangent')],axis=1)[:,:,0]
@@ -95,7 +99,7 @@ def ring(work,out,target,old,rec,design):
         for iteration in range(iterations+1):
             F,D=assemble(md,x,state,1.);res=float(np.max(abs(F)));norms.append(res)
             filename=states/f'trial-{iteration:02d}.npz'
-            np.savez_compressed(filename,x=x,y=state[:,:65].T,dy=state[:,65:].T,coefficients=u[:13],Hphysical=u[13:],source=rec['field'],target=TARGET,cut=rec['true_cut'],returned_F=res)
+            np.savez_compressed(filename,x=x,y=state[:,:65].T,dy=state[:,65:].T,coefficients=u[:13],Hphysical=u[13:],source=rec['field'],target=target_sha,cut=rec['true_cut'],returned_F=res)
             history.append(dict(iteration=iteration,F=res,D=float(D),file=filename.name,sha256=sha(filename)))
             write(out/'original-steps.json',history)
             if D>0 and res<tolerance:return state,norms

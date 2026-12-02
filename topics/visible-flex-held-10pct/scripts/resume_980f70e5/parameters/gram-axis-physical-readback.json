@@ -1,0 +1,264 @@
+{
+  "source": "c2913e02a06738b584dd3c6470c8a05ef28b8874d4b23ec090a8a78313441ee9",
+  "center": "5cd6c5d790e2fe4075db6d1788cb093c382eb301d2666444a8744a48acbda3ed",
+  "root": "014f2924fef3ded7536e9eb739a2e3b330cc2f8068e084d96dbfc6e74c4fd23c",
+  "cut": "27670efc85487776e2f873d382dd5fab329744df29d5412e66431c8062915cec",
+  "outer": "00003bca61b9ef5757f97aced3bbdbe281ae60684c3406d0147c4bd8a5644928",
+  "center_45": "99949e371cc51650f6a794fa22c9357f6bcd9f74430592c88218a3ac03e118bc",
+  "center_I": "32834370875205068033550986888718999335897071455784406924292537776335267818028569/794046388293327273570531514265119775006016611443366229252457843942708349489561462636544",
+  "replay_archive": "15622029919",
+  "material_chords": "16bbdbf9847a6d4fa8fda020fabce0b5f3f83fdde113cb2616d89ef4f8e18004",
+  "cases": [
+    {
+      "case": "registered-03",
+      "target": "cbbbca401d36a64a2b00d6c664e45cbdf6727679db5d187639958cbae67fe31a",
+      "design": "22220ae75e4f8bbad9bc15bb6eda4497bc1dc06ea4be5e961420dc202be45d41",
+      "field": "cfa6dcac4ea43abe48a097ce38a1eaee0fac444f6a81157951a3db3a13f4d3a9",
+      "metric": "f20d641d6331a4034c4efcce4c0ebb55cb809bc6a7ed7e4b4f44c08785cfb579",
+      "geometry": "4630540e1e53cf959f002df9ffe25a2c5022c245e02ecd2e3facfa614ee42199",
+      "raw": "2f822ee23d7e17211312d0371ea29c99d803a43b399ff44f4bc923fceaec4322",
+      "physical": "38b32c9c6a1fa42a80ab0d8b531ae1a084311636e4a8ed6a02873b2e024d4fe1",
+      "original_rows": 1.1027290192089367e-13,
+      "domain": 0.9937331478878138,
+      "original_residuals": [
+        0.00031102423717240576,
+        2.2814635611896095e-05,
+        5.01683978675894e-08,
+        1.1027290192089367e-13
+      ],
+      "rms": 1.9785137363967442e-08,
+      "boundary": 1.4432899320127035e-15,
+      "actual_g": 0.2990002211507742,
+      "seams": {
+        "slope": [
+          0.0002932219921360294,
+          0.00029325131433524307
+        ],
+        "mixed": [
+          0.0005456263846460293,
+          0.0005456536652832628
+        ],
+        "second": [
+          0.0005800176097004386,
+          0.0005800756114614087
+        ]
+      },
+      "exact_I": {
+        "lower": "492239816631771218697930328388857101337714950916329146715043607394656425609161/43043502918010452006125695230624535100521728219345445785660630533527680889761006878720",
+        "upper": "492239816631771218697930328388857101337714950916329146715043607394656425609161/43043502918010452006125695230624535100521728219345445785660630533527680889761006878720",
+        "outward": [
+          1.1435867976855713e-08,
+          1.1435867976855715e-08
+        ],
+        "witness_cos2theta": "-1",
+        "subdivisions": 22,
+        "covered_intervals": 23,
+        "rational_leaf_digest": "6d1f2553c7fd3b5257e0853df914313fe7f8c5fef2ee11439e8188a7c841585c"
+      },
+      "spectra": {
+        "offband_rms": 0.0027206808313068685,
+        "top8_radial": 0.16574061890764494,
+        "weighted_physical_peak": 0.014071933513703625,
+        "low_weighted_rms": 0.0008979299375719205,
+        "raw_unprojected_determinant_peak": 0.12657871304983398
+      },
+      "spectral_ratios": {
+        "offband_rms": 1.0045262737915333,
+        "top8_radial": 1.011265366639725,
+        "weighted_physical_peak": 1.00506668974538,
+        "low_weighted_rms": 1.0089959934079717,
+        "raw_unprojected_determinant_peak": 1.015713281996018
+      },
+      "material_chords": [
+        [
+          1.140160195877146e-06,
+          1.140160196863085e-06
+        ],
+        [
+          -1.2087882581711059e-06,
+          -1.2087882515774918e-06
+        ]
+      ],
+      "linear_material_chords": [
+        1.134871047423669e-06,
+        -1.2031989116672546e-06
+      ],
+      "sources": {
+        "genuine-ring.json": "2deb75a7e29412b2dacfc619ac6c873f9dce6b0213df97225e2f5685bb652b17",
+        "actual-spectra.json": "6242f6e0d232ef94725bfa9471b9ed5dcec39d2a43e47ea5e5e09d2c3e9fbdca",
+        "true-rim.json": "baa04087d5015b97f184b42255b8a32e43a61f28b91ddbd2130f459924f1b55c",
+        "measured.json": "9489f6a4a26e0b7299ee52dc9489d20b00d03dc66e28c46187e212d6f54a212b",
+        "rational-rim.json": "a1e48ccc23e290cc955f49e39efc05e8a432b0816bdff3e4c4a8720edc12966b",
+        "checkpoint.json": "3aa1f442734b596ef7dc791513a742ab3c9b68154cf279d3665d28eb423c2154"
+      },
+      "chord_receipt": "42da5b23d944f8dbb1c5eab688971d536f861aa15a60af7b253413b1ae93d825"
+    },
+    {
+      "case": "registered-axes-02",
+      "target": "220b56ab854940d8487a608e14b7db43d75c97274a0898e487c3320d466a0637",
+      "design": "1e684010350fb19738d54d66bd317ccebd1d507217bbf87502f45a6e600d5af1",
+      "field": "cf12a0f2fc4aee4b8be17c1dc5c7d84d09434eb586f19870ba823e6fc92ece94",
+      "metric": "8195bb8f8053295ce3423f89de75a9a2fb25000df4e744dde27f115b11bd2776",
+      "geometry": "b652fb52b94201f54169caf4dbf7ce554c1f381a4127f506f9eae807810ce26f",
+      "raw": "ad4c6338c18696f8a9ba52f0fc75f78aff362e2dae0fa2127deaf0efe1b66c03",
+      "physical": "504dd090775e13bd53851d22d2033cecd49d67685960c40a4cafd1498e68c16b",
+      "original_rows": 4.1013660483627833e-10,
+      "domain": 0.9937228263770239,
+      "original_residuals": [
+        0.00013953089097772494,
+        2.6196026607864305e-06,
+        4.1013660483627833e-10
+      ],
+      "rms": 1.978513733035726e-08,
+      "boundary": 9.992007221626409e-16,
+      "actual_g": 0.29900022115961555,
+      "seams": {
+        "slope": [
+          0.00029979458185871766,
+          0.00029982456131690357
+        ],
+        "mixed": [
+          0.000562862283884178,
+          0.0005628904262948296
+        ],
+        "second": [
+          0.000594975518875073,
+          0.0005950350164269606
+        ]
+      },
+      "exact_I": {
+        "lower": "767625390643086453354460023577093810319808610683618369824323633193137257832673/53805353574128351419005069254990347653872134094180632563803900740452113569949497163776",
+        "upper": "767625390643086453354460023577093810319808610683618369824323633193137257832673/53805353574128351419005069254990347653872134094180632563803900740452113569949497163776",
+        "outward": [
+          1.4266710274201965e-08,
+          1.4266710274201967e-08
+        ],
+        "witness_cos2theta": "-1",
+        "subdivisions": 22,
+        "covered_intervals": 23,
+        "rational_leaf_digest": "d7541bf05a81a8512b8101d04c11bae05deb92e6cf8b574668897b78ecc3ca5a"
+      },
+      "spectra": {
+        "offband_rms": 0.00264684488827869,
+        "top8_radial": 0.15495840824813897,
+        "weighted_physical_peak": 0.013647370872037644,
+        "low_weighted_rms": 0.0008509364597328393,
+        "raw_unprojected_determinant_peak": 0.11542713475543959
+      },
+      "spectral_ratios": {
+        "offband_rms": 0.9772646619668369,
+        "top8_radial": 0.9454777746321927,
+        "weighted_physical_peak": 0.9747429415246229,
+        "low_weighted_rms": 0.9561898346288616,
+        "raw_unprojected_determinant_peak": 0.9262289926086268
+      },
+      "material_chords": [
+        [
+          1.1441580837722364e-06,
+          1.144158084763186e-06
+        ],
+        [
+          -1.221138785740174e-06,
+          -1.221138779102986e-06
+        ]
+      ],
+      "linear_material_chords": [
+        1.1406892722591747e-06,
+        -1.2175154279953797e-06
+      ],
+      "sources": {
+        "genuine-ring.json": "0c6e337d3d379a90fa1a3db8adb58982266fd3b0b9e471e7e4575e1e9d32ec40",
+        "actual-spectra.json": "d0fa3f22389a5f421206c0c87925f77ae4d7f9604663d66bb7660c1ab69394a3",
+        "true-rim.json": "3e1cb0045607c9e3ff9634add5f70a2b4f965803d540a3a5fd9a3e2625042ef0",
+        "measured.json": "6da98016ecd0fb8b883e39b7ca0fc3e8cb8566e7b45b85335d489681f601d060",
+        "rational-rim.json": "fc628a75b193ca25ae84e6304a6896d92db93fd159a02d1fe7189efede4469fd",
+        "checkpoint.json": "1524fbc2d88382b7b0538b98445f718eeb1395c7a566bdbec89f890d8e4929ed"
+      },
+      "chord_receipt": "1e3b3ab796914d75e7bae7dfac8ba2ceb16b71f21eb0e794788c1a35fc6ec6b7"
+    },
+    {
+      "case": "registered-axes-03",
+      "target": "0f49448a6c275f073949358be027e6a6c170c0b5815e674cc48624d5a51e35dc",
+      "design": "068e1b7151b5f0f34735ec9652e1f37270e97d4d38df5461fd72559aca88ecb0",
+      "field": "9682a92bc9a563ccd88f8875155eacde8f622846ff958eca2a48cb9290c7fd71",
+      "metric": "dc107b774741243255c3fc732358e9016d8a14409a76ca5ab407e8ed10db4eb1",
+      "geometry": "be3c72cebb96912bd0fe01566138aad73800cc44aed4d0b6f1372c0de8d561c3",
+      "raw": "8f13311fe0935b4b39e0f613d00d470f96bce6e9526d9b7107d70724ae6dd37a",
+      "physical": "d4b67ce517f54520ef15eb84a36db86c241083345b871850755c6573daaba0c3",
+      "original_rows": 1.033303142406977e-09,
+      "domain": 0.9937296147341854,
+      "original_residuals": [
+        0.00018666075563128514,
+        4.306173346220372e-06,
+        1.033303142406977e-09
+      ],
+      "rms": 1.9785137375439058e-08,
+      "boundary": 1.3322676295501878e-15,
+      "actual_g": 0.29900022115077896,
+      "seams": {
+        "slope": [
+          0.00029298667760413515,
+          0.0002930159762718956
+        ],
+        "mixed": [
+          0.0005562741435192751,
+          0.0005563019565311433
+        ],
+        "second": [
+          0.0005874210627254509,
+          0.0005874798048317235
+        ]
+      },
+      "exact_I": {
+        "lower": "196086151476791607593411254393000461892506662585766377390958966632076590157789/10760876631027275728217818089687635641807480773021385112023578315933677788933528748032",
+        "upper": "196086151476791607593411254393000461892506662585766377390958966632076590157789/10760876631027275728217818089687635641807480773021385112023578315933677788933528748032",
+        "outward": [
+          1.8222135444932837e-08,
+          1.822213544493284e-08
+        ],
+        "witness_cos2theta": "-1",
+        "subdivisions": 22,
+        "covered_intervals": 23,
+        "rational_leaf_digest": "09262865ab6903f75dd94096174750dd640ace8fbc3b639fbcbe3d3489bfda56"
+      },
+      "spectra": {
+        "offband_rms": 0.0026272415107287043,
+        "top8_radial": 0.152218046927047,
+        "weighted_physical_peak": 0.013535764883674474,
+        "low_weighted_rms": 0.000838933080490874,
+        "raw_unprojected_determinant_peak": 0.1127009029286547
+      },
+      "spectral_ratios": {
+        "offband_rms": 0.9700267281462216,
+        "top8_radial": 0.9287574768900707,
+        "weighted_physical_peak": 0.9667716516396404,
+        "low_weighted_rms": 0.9427017426790046,
+        "raw_unprojected_determinant_peak": 0.9043527243993309
+      },
+      "material_chords": [
+        [
+          1.1024562842782612e-06,
+          1.102456285271074e-06
+        ],
+        [
+          -1.1834895506995308e-06,
+          -1.1834895440458844e-06
+        ]
+      ],
+      "linear_material_chords": [
+        1.0966153762373006e-06,
+        -1.1772857105948841e-06
+      ],
+      "sources": {
+        "genuine-ring.json": "fd9687fbac4cfae33fadbc0d983186c3f4f404ff72fbcc000b29354ca3522634",
+        "actual-spectra.json": "7a88acbab43f31ab965d66e6630245c5d06a48a613104c8c29deb966f7b1719c",
+        "true-rim.json": "fa8e94e56f86b3f67f38480f80f1b6f1473ea08a6082fc86262b90d1e3924419",
+        "measured.json": "63ad077eb4b6711109d1310f1379616f5895e818122781f2ed6248d24b67b9ef",
+        "rational-rim.json": "198a304dfc6c04dc3dcc623bcf0eb61ca882aa848d39534973b8f31a627a5a48",
+        "checkpoint.json": "ed08819200971bebfd00c58ffb15170b02604297cfe6619556daff43ef760c2d"
+      },
+      "chord_receipt": "d3383997dce0147be2063cb19f21a7331ae456996f56bfc7e8733509dc80f17a"
+    }
+  ],
+  "scope": "Three local original annuli and same-H physical Dirichlet shoulders. Their changed native inputs require independent original deep and physical variational reentry; published workflow selects the joint-axis third. No common closed realization, continuum metric, full-path reach or fixed-target convergence is inferred."
+}

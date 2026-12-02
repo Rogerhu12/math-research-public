@@ -4,11 +4,11 @@
 
 ## 规则、授权和已读提交
 
-公开读头 **11a1f9ef76e48ee8c6fab1809c1d14389686716e**（15:36 UTC重建副本后真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:20 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
+公开读头 **52393dc0543d31f2c9ac7b9bee66035d037f4b56**（16:22 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。16:20续pull公开成功；私库传输超时正退避重试。下一双pull目标不晚 **2026-12-02 17:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
 
 根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/d950e95fb5eb8740cf868c2e5f8063121776cc69/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
 
-本次续接重推规则读头（双README空差）：2ccfc1065172477b4ac9ebe9ff8c0c070480aff5、77e2e7b8de3fae208f31f69b50cdc7c8dd13d2be、97ec15695fdf954f1ebbe9d4b458e20e437312ca、11a1f9ef76e48ee8c6fab1809c1d14389686716e。
+本次续接重推规则读头（双README空差）：2ccfc1065172477b4ac9ebe9ff8c0c070480aff5、77e2e7b8de3fae208f31f69b50cdc7c8dd13d2be、97ec15695fdf954f1ebbe9d4b458e20e437312ca、11a1f9ef76e48ee8c6fab1809c1d14389686716e、52393dc0543d31f2c9ac7b9bee66035d037f4b56。
 
 ## 1. 原固定g径向精化
 
@@ -34,7 +34,7 @@ geometry从严格正的L1真根重入9012正域分支；τ=1且全原行/准确S
 
 本场自己原1152/FJ/quad/cut/肩/45已全返回46909966567，最终15622029919 ZIPe71ced5318e74421ab8f429994ecba9db4a4c7bd07c1c1f42d4b436e69038551、TARade79c9205216379864ba826aa93b46239280dee81c86c9a38d74d106900dc00，347成员/84证全核。数据/dev/shm/held10-gram-cloud-46909966567/columns-paid。R203准确峰在θ=0、不是内点，全文/源根已审待复算推。
 
-只用新自身45和两材料轴守卫，0f49目标0f49448a6c275f073949358be027e6a6c170c0b5815e674cc48624d5a51e35dc已有新原环9682a92b…/gdc107b77…与真肩：G=.299000221151，I∈[1.8222135444932837,1.8222135444932840]e−8，五实谱和两真实材料半弦位置缝均降，位置缝仍正。220b留备选。自己完整云包held10-history-recovered/gram-axis-return正审，尚未启动，不冒已付。
+只用新自身45和两材料轴守卫，0f49目标0f49448a6c275f073949358be027e6a6c170c0b5815e674cc48624d5a51e35dc已有新原环9682a92b…/gdc107b77…与真肩：G=.299000221151，I∈[1.8222135444932837,1.8222135444932840]e−8，五实谱和两真实材料半弦位置缝均降，位置缝仍正。220b留备选。根已审完整原源/工作流及新自身45绑定；[三真实端口](notes/2026-12-02-980f70e5-gram-axis-physical-successors.md)与0f49自己的云入口本次推送启动，阶段分别存原环、肩、1152新FJ、quad和新45。云工件未返前不冒已付。
 
 ## 4. keep同g闭族与明确有限新候选
 
