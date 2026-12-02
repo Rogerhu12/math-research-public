@@ -1,0 +1,233 @@
+"""Two-sided threefold Gauss--Codazzi boundary solve, one Euclidean holonomy, and actual positions."""
+import argparse
+import importlib
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy.integrate import solve_bvp, solve_ivp
+from scipy.interpolate import CubicSpline
+
+import march
+
+
+def hat(v):
+    out = np.zeros((len(v),3,3))
+    x,y,z = v.T
+    out[:,0,1],out[:,0,2],out[:,1,2] = -z,y,-x
+    return out - out.swapaxes(1,2)
+
+
+class Fourier:
+    def __init__(self, modes):
+        self.wave = 3*np.arange(1,modes+1)
+        self.n = 1+2*modes
+        angles = 2*np.pi*np.arange(max(72,8*self.n))/max(72,8*self.n)
+        self.S,self.D = self.matrices(angles)
+        self.P = self.S.T/len(angles)
+        self.P[1:] *= 2
+        self.ud = self.P@self.D
+
+    def matrices(self,u):
+        q = u[:,None]*self.wave
+        c,s = np.cos(q),np.sin(q)
+        return (np.column_stack((np.ones(len(u)),c,s)),
+                np.column_stack((np.zeros(len(u)),-s*self.wave,c*self.wave)))
+
+
+class Problem:
+    def __init__(self,family,a):
+        self.family,self.a = family,a
+        self.four = Fourier(a.modes)
+        self.n = self.four.n
+        self.metric = []
+        p = np.linspace(0,a.extent,a.metric+1)
+        for chart in (5,0):
+            table = march.reference_table(family,chart,p)
+            self.metric.append(CubicSpline(p,table,axis=0))
+        self.trace = []
+        for side in (0,1):
+            f,fs,K,sp,h0 = self.values(side,0.)
+            init = [3.,-9*f*fs/np.sqrt(1-fs*fs)]
+            def eq(p,q):
+                f,fs,K,sp,h = self.values(side,p)
+                return 3*sp/f*np.array([h*q[1],K*q[0]/h**3])
+            end = solve_ivp(eq,[0,a.extent],init,method="DOP853",rtol=2e-10,atol=2e-12).y[:,-1]
+            # H times cos(3u), B times sin(3u). L/R prescribe B -/+ eta H.
+            q = np.zeros(self.n-1)
+            q[0] = (2*side-1)*a.eta*end[0]
+            q[a.modes] = end[1]
+            self.trace.append(q)
+        self.central = self.values(1,0.)
+        self.amp = 0.
+
+    def values(self,side,p):
+        f,sp,fs,K,_ = self.metric[side](p).T
+        sign = 2*side-1
+        W = 1-fs*fs
+        if np.any(W<=0): raise ValueError("rotational base loses positive W")
+        return f,sign*fs,K,sign*sp,np.sqrt(W)/f
+
+    def rhs(self,p,state):
+        result = []
+        for side,ys in enumerate(np.split(state,2)):
+            f,fs,K,sp,h0 = self.values(side,p)
+            b,y = np.split(ys,2)
+            F = self.four
+            bs = F.S@b
+            hs = h0*np.exp(F.S@y)
+            L = (K+bs*bs)/hs
+            result += [sp/f*(F.ud@(F.P@L)-2*fs*b),
+                       sp/f*(F.P@((F.D@b)/hs+fs*(L/hs-K/h0**2)))]
+        return np.vstack(result)
+
+    def jac(self,p,state):
+        n,F = self.n,self.four
+        res = np.zeros((4*n,4*n,len(p)))
+        for side,ys in enumerate(np.split(state,2)):
+            f,fs,K,sp,h0 = self.values(side,p)
+            b,y = np.split(ys,2)
+            bs = F.S@b
+            hs = h0*np.exp(F.S@y)
+            L = (K+bs*bs)/hs
+            def project(coef,ST=F.S):
+                return np.einsum('aq,qr,qb->abr',F.P,coef,ST,optimize=True)
+            def du(t):
+                return np.einsum('ab,bcr->acr',F.ud,t,optimize=True)
+            i = 2*n*side
+            res[i:i+n,i:i+n] = (du(project(2*bs/hs))-2*fs*np.eye(n)[:,:,None])*sp/f
+            res[i:i+n,i+n:i+2*n] = -du(project(L))*sp/f
+            res[i+n:i+2*n,i:i+n] = (project(1/hs,F.D)+project(2*fs*bs/hs**2))*sp/f
+            res[i+n:i+2*n,i+n:i+2*n] = -project((F.D@b)/hs+2*fs*L/hs)*sp/f
+        return res
+
+    def center(self,ys,nodes,sector):
+        n = self.n
+        f,fs,_,_,h0 = self.central
+        length = 2*np.pi/(3 if sector else 1)
+        du = length/nodes
+        S = self.four.matrices((np.arange(nodes)+.5)*du)[0]
+        b,h = S@ys[:n],h0*np.exp(S@ys[n:])
+        omega = du*np.column_stack((f*h,-f*b,np.full(nodes,fs)))
+        d = np.linalg.norm(omega,axis=1)
+        M = hat(omega); M2 = M@M; eye = np.eye(3)
+        sinc = np.sinc(d/np.pi)
+        cosc = .5*np.sinc(d/(2*np.pi))**2
+        sincc = np.where(d>1e-3,(1-sinc)/d**2,1/6-d**2/120+d**4/5040)
+        R = eye+sinc[:,None,None]*M+cosc[:,None,None]*M2
+        J = eye+cosc[:,None,None]*M+sincc[:,None,None]*M2
+        P,C = np.zeros(3),eye
+        rows = []
+        for rot,delta in zip(R,J[:,:,1],strict=True):
+            if not sector: rows.append(np.r_[P,C[:,0],C[:,1],C[:,2]])
+            P,C = P+f*du*(C@delta),C@rot
+        if sector:
+            ax = np.array([C[2,1]-C[1,2],C[0,2]-C[2,0],C[1,0]-C[0,1]])/2
+            return np.array([(np.trace(C)-1)/2+.5,P@ax/f])
+        return np.stack(rows),np.linalg.norm(P),np.max(abs(C-eye))
+
+    def bc(self,at0,at1):
+        n,F = self.n,self.four
+        left,right = np.split(at0,2)
+        rows = [left-right,self.center(right,self.a.hol,True)]
+        for side,ys in enumerate(np.split(at1,2)):
+            f,fs,K,sp,h0 = self.values(side,self.a.extent)
+            b,y = np.split(ys,2)
+            Z = (F.P@np.expm1(2*(F.S@y)))*(f*h0)**2/2
+            tr = (f*f*b+(2*side-1)*self.a.eta*Z)[1:]
+            rows.append(tr-self.amp*self.trace[side])
+        return np.concatenate(rows)
+
+    def positions(self,sol,amp,index,info):
+        a = self.a
+        u = 2*np.pi*np.arange(a.angular)/a.angular
+        S = self.four.matrices(u)[0]
+        center = sol.sol(0)[2*self.n:]
+        starts,gap,framegap = self.center(center,a.angular,False)
+        labels = starts[[0,a.angular//3,2*a.angular//3],:3]
+        rms = float(np.sqrt(np.mean(np.sum((labels-labels.mean(0))**2,axis=1))))
+        radius = np.linspace(0,a.extent,a.radial+1)
+        for side,chart in enumerate((5,0)):
+            def geom(p):
+                f,fs,K,sp,h0 = self.values(side,p)
+                b,y = np.split(np.split(sol.sol(p),2)[side],2)
+                bs,hs = S@b,h0*np.exp(S@y)
+                return (K+bs**2)/hs,bs,sp
+            def steps(p,Y):
+                v,t,normal = Y[:,3:6],Y[:,6:9],Y[:,9:12]
+                L,b,sp = geom(p)
+                return sp*np.column_stack((v,L[:,None]*normal,b[:,None]*normal,
+                                           -L[:,None]*v-b[:,None]*t))
+            Y = starts.copy()
+            samples = []
+            for i,p in enumerate(radius):
+                L,_,sp = geom(p)
+                spp = (2*side-1)*self.metric[side](p)[4]
+                samples.append(np.stack((Y[:,:3],sp*Y[:,3:6],spp*Y[:,3:6]+(sp*sp*L)[:,None]*Y[:,9:12])))
+                if i+1<len(radius):
+                    step = radius[i+1]-p
+                    k1=steps(p,Y);k2=steps(p+step/2,Y+step*k1/2)
+                    k3=steps(p+step/2,Y+step*k2/2);k4=steps(p+step,Y+step*k3)
+                    Y=Y+step*(k1+2*k2+2*k3+k4)/6
+            arr = np.stack(samples)
+            dest = a.out/f"case-{index}-chart-{chart}.npz"
+            tmp = dest.with_suffix(".tmp.npz")
+            np.savez_compressed(tmp,p=radius,cartesian_jets=arr)
+            tmp.replace(dest)
+            result = march.audit(self.family,chart,radius,arr,a.held,a.offset,[a.extent])
+            row = dict(chart=chart,A=amp,extent=a.extent,central_label_RMS=rms,center_position_gap=gap,
+                       center_frame_gap=framegap,independent_sector=self.center(center,2*a.hol,True).tolist(),
+                       bvp_nodes=len(sol.x),bvp_defect=float(np.max(sol.rms_residuals)),
+                       archive=march.sha(dest),**result)
+            info["positions"].append(row)
+            print(json.dumps(row,allow_nan=False),flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("reference",type=Path);parser.add_argument("out",type=Path)
+    parser.add_argument("--target",choices=march.REFERENCES,required=True)
+    parser.add_argument("--extent",type=float,default=.9);parser.add_argument("--modes",type=int,default=3)
+    parser.add_argument("--metric",type=int,default=512);parser.add_argument("--nodes",type=int,default=65)
+    parser.add_argument("--hol",type=int,default=48);parser.add_argument("--angular",type=int,default=288)
+    parser.add_argument("--radial",type=int,default=160);parser.add_argument("--held",type=int,default=499)
+    parser.add_argument("--eta",type=float,default=1.);parser.add_argument("--offset",type=float,default=.3167)
+    parser.add_argument("--tol",type=float,default=3e-5);parser.add_argument("--maxnodes",type=int,default=513)
+    parser.add_argument("--amplitudes",type=float,nargs="+",default=[.002,.01,.04,.08,.15,-.002,-.01,-.04,-.08,-.16])
+    a=parser.parse_args()
+    family=importlib.import_module("3f95_short_waist_complete_metric_jets").Waist(reference=a.reference)
+    metric,archive=march.REFERENCES[a.target]
+    if family.metric_id!=metric or march.sha(a.reference)!=archive:raise ValueError("foreign frozen input")
+    a.out.mkdir(parents=True,exist_ok=True)
+    problem=Problem(family,a)
+    grid=np.linspace(0,a.extent,a.nodes)
+    zero=np.zeros((4*problem.n,len(grid)))
+    info=dict(metric=metric,archive=archive,source=march.sha(Path(__file__)),
+              target=a.target,positions=[],trials=[],linear_incoming=[q.tolist() for q in problem.trace])
+    print(json.dumps(dict(linear_incoming=info["linear_incoming"],modes=a.modes)),flush=True)
+    def save():
+        dest=a.out/"receipt.tmp"
+        dest.write_text(json.dumps(info,allow_nan=False)+"\n");dest.replace(a.out/"receipt.json")
+    accepted={}
+    for i,amp in enumerate(a.amplitudes):
+        sign=float(np.sign(amp));problem.amp=amp
+        prev=accepted.get(sign)
+        state=zero if prev is None else prev.sol(grid)
+        try:
+            with np.errstate(over="raise",invalid="raise",divide="raise"):
+                sol=solve_bvp(problem.rhs,problem.bc,grid,state,fun_jac=problem.jac,
+                              tol=a.tol,bc_tol=min(a.tol,2e-9),max_nodes=a.maxnodes)
+        except (ArithmeticError,ValueError) as exc:
+            trial=dict(A=amp,status="failed-nonlinear-iterate",message=str(exc))
+            info["trials"].append(trial);print(json.dumps(trial),flush=True);save()
+            continue
+        trial=dict(A=amp,status=sol.status,message=sol.message,nodes=len(sol.x),
+                   boundary=float(np.max(abs(problem.bc(sol.y[:,0],sol.y[:,-1])))))
+        info["trials"].append(trial);print(json.dumps(trial),flush=True);save()
+        if not sol.success:continue
+        accepted[sign]=sol
+        problem.positions(sol,amp,i,info);save()
+    if not info["positions"]:raise RuntimeError("no physical BVP continuation converged")
+
+
+if __name__=="__main__":main()
