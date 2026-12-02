@@ -13,6 +13,9 @@ native46950413777/job143709721771在20:40:31实际pull，NFF后20:40:33立即重
 当前无可挂终端，公开Actions做真正partial clone/pull --rebase/push。新暂存分支astra-4fe8b2c7-true-graft-and-actual-ports从main e2c3cb527ffed01fef0ba581dfd5bb4b9f37a6a7续接；旧分支保留。集成只小文本<100KB。native只自动合并已逐字核定的两pull字段，实质双改交root具体合并，绝不force。
 20:47上下文工具store丢失后按已保存摘要和仓库/官方log恢复，三原agent仍在，不重科学输入。完整证明直接results；缺口open。科学全Actions，外内重叠收费不相加；只源/config/run/hash/必要小态入git，不保存可重算数据。H<10KB/open<30KB/md<100KB/topic<200MB。
 
+
+21:01:23 UTC小文本双父API合并 **b47de3ba75725a4f87f840ec05d710a33a6a57c5** 已入main，父b90145affc7b5ac7ae18e78bc8f132ff81db9fb5/e0351ea4aa3eb10793bddd708426b9d915b17d3a，11路径逐blob核无冲突，双README未变；首entropy run46969789619已触发。新native46968707737/job143776908755仍queued。该API发布不更新20:40实际pull时间。
+
 ## 完成标准
 
 闭连通M，全时C²嵌入及C²连续；固定同g/参数/[0,1]全域三相对Gram≤1e−6，空间/频率/时间真加密到求解或机器容差。D=diamF0；真材扣全O3和平移≥.3D，独立整像δE>0；全时reach≥.1D；可重建<5MB网格与严格存在缺口说明。之后.5D/最大值。初态、开带、有限jet、节点/端点或整像不动滑移不替代。
@@ -31,7 +34,7 @@ de284f/46933999156：原生PL闭torus22228点/44456面无非邻接触，667近co
 
 6af29575/46928487508严格完整V1…V4，CAPD比<.000645、4/6/8非共振，初reach≥.235、D<2.181073；不是有限族。9886f3双首模/全混合二阶厚初面另有新H10未解。
 fadd44/46933999476已算2436逆函数新行，NPZca7ff9a0/art15639030976/summary04dc0889。2336 I3+1536.66279、κD/10=.99645458、条件macro=.30330615；两个真实cubic零macro仅.11845/.17828，后一κD/10=3.69369。禁止重2436。
-signed最终6be4314首run46964155454/job143760220683消费三actual输入和10紧支首模保持控；真折点分片、48/96/192冻结网/高频Robin/全部拒绝保存。原8dd/929未科学运行。inverse normal tube3d6首run46964156527/job143760223072只原2336及h=.005的2336/2326，112bit整法管须actual passed，不借采样Dκ。
+signed6be/46964155454首案[1010,1864]七步全接受和48/96/192已保存；fine I3−4.45561e−5、I5+.01106218、条件macro.119615未过。最后numpy.bool_导致JSON失败，complete=0，后两案未开。[实际失败/恢复](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)：54df/e312/f0b67只恢复597072a1+signed_1 b0fc4a65，补两确实未保存独立末读，再首次后两案，不重七步/三网；完成行后才接9d14。normal tube3d6/46964156527零控三案全passed，root接着登记，不能移给signed末材。
 逆肩f596定理：非平直首肩真实三SL2方向与无限核可精确保整个外部/初D/reach/首trace。I3/I5的共同零未证。局域伴随b141完整证明与9d14纯源已main，只有真正完成signed行/NPZ才配；必要一趟15态dense逐末场对账后五伴随/五权，rank2和定量右逆须实际验证，非零残差不能冒共同零。
 ff0c11/46964156358三口已实返：固定块持出≤1.72e−12，但独立细化N3指标5.916e−5；零口I5仍1.7894497696e11，所需扭转宽−.28710。唯一提议本身第三总长度正，独立精修域外失败，0新合法第五；不排整个3口类。[完整实返](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)，不重旧18路径。N5/(d⁴H4³H6)、逐口deg≤26是规约，全部高频/均值仍另门。
 4a3e5b3/46933999522同g同a=.0005三Gram在9/13/17降至.000221435，材.000180908，未过；fixed17=35aae8c1。全l/m/n首8d6541 run46964155532/job143760221478从此同g输入继续，原g仅诊断算子/已测第五障碍，不再次正l拟合或归咎旧坐标。第五与扣零fine flux相对.000206仅诊断。

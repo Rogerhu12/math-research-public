@@ -257,3 +257,6 @@
 
 
 - **2026-12-02 / 真实数值证据与失败范围**：[三规范锥口代数持出通过，独立物理修根尚无新第五候选](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)。run46964156358全部输入/输出hash和19,265,620,768ns原账保留；源大第五与负所需腰宽未消，不能排整个三口类。
+
+
+- **2026-12-02 / 真实数值partial与精确恢复**：[signed首案七步、三冻结网及末次JSON失败](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)。run46964155454的实际summary81269B/597072a1与7,892,909,575ns原账保留；尚无complete根，54df只补未保存末读并首次后两案。
