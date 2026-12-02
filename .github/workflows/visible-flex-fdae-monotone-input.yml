@@ -9,6 +9,10 @@ permissions:
   contents: read
 jobs:
   closed-shell:
+    strategy:
+      fail-fast: false
+      matrix:
+        allocation: [1, 2]
     runs-on: ubuntu-latest
     timeout-minutes: 18
     env:
@@ -54,8 +58,7 @@ jobs:
           expected=2590c2f2910616d82a3b7b2c98e8c29a4dd2680b297fd9970d012c25f85f2fd5
           for feature in default 'AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL' 'AVX2,FMA3,AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL'; do
             if [[ "$feature" == default ]]; then unset NPY_DISABLE_CPU_FEATURES; else export NPY_DISABLE_CPU_FEATURES="$feature"; fi
-            for core in default Haswell Sandybridge Nehalem Zen SkylakeX Cooperlake; do
-              if [[ "$core" == SkylakeX || "$core" == Cooperlake ]] && ! grep -qw avx512f /proc/cpuinfo; then continue; fi
+            for core in default Haswell Sandybridge Nehalem Zen SkylakeX Cooperlake CORE2 Barcelona Bulldozer Piledriver; do
               if [[ "$core" == default ]]; then unset OPENBLAS_CORETYPE; else export OPENBLAS_CORETYPE="$core"; fi
               actual=$(python -c "import hashlib;from monotone_closed import PARS,physical_spline;s,_=physical_spline(PARS,output=True);print(hashlib.sha256(s.c.astype('<f8').tobytes()).hexdigest())") || continue
               echo "dispatch features=$feature BLAS=$core controls=$actual"
