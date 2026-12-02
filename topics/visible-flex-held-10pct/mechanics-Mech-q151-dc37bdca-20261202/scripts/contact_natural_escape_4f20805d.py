@@ -199,13 +199,21 @@ def contact_curvature(g,scale,h,c,R,pi):
                            local_closest_sphere_distance_x_curvature_per_mm=local,
                            waist_section_outward_convex_curvature_per_mm=curvature,
                            waist_section_convex_radius_mm=rho,
-                           osculating_circle_prediction_per_mm=None if rho is None else 1/(rho+np.linalg.norm(P-c))))
+                           osculating_circle_prediction_per_mm=None if rho is None else float(1/(rho+np.linalg.norm(P-c)))))
     values=[q['local_closest_sphere_distance_x_curvature_per_mm'] for q in levels[-2:]]
     delta=None if any(a is None for a in values) else abs(values[1]-values[0])
     rel=None if delta is None or max(abs(a) for a in values)<=1.e-8 else delta/max(abs(a) for a in values)
     return dict(adjacent_closest_curvature_abs_change_per_mm=delta,adjacent_closest_curvature_relative_change=rel,
                 contact_point_mm=P.tolist(),outward_normal=n.tolist(),direct_gap_gradient=grad(np.zeros(3),'sphere').tolist(),axis_x_tangent_alignment=float(abs(v[0])/usc),
                 initial_sphere_clearance_mm=float(true_gap(P-c,R)),curvature_levels=levels)
+
+
+def json_scalar(value):
+    if isinstance(value,np.ndarray):
+        return value.tolist()
+    if isinstance(value,np.generic):
+        return value.item()
+    raise TypeError(f'unexpected result type {type(value).__name__}')
 
 
 def main():
@@ -287,7 +295,7 @@ def main():
         entry['horizontal_line_escape_numerically_clear']=all(eligibility)
         out['thicknesses'].append(entry)
     a.out.parent.mkdir(parents=True,exist_ok=True)
-    a.out.write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
+    a.out.write_text(json.dumps(out,indent=2,allow_nan=False,default=json_scalar)+'\n')
     for row in out['thicknesses']:
         print(row['thickness_mm'],[[p['distances'][k]['levels'][-1]['best']['clearance_mm']
                                    for k in KINDS] for p in row['pads']],flush=True)
