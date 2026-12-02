@@ -1,0 +1,35 @@
+{
+  "B_registered_rms": {
+    "identity": 1.279761806530483e-16,
+    "rigid": 0.0,
+    "scaled_rotated": 0.10000000000000189,
+    "reflection": 1.1547005383792515
+  },
+  "orientation_KKT": {
+    "interior": {
+      "dual": 0.6212889826803626,
+      "cone_dual": 0.6212889826803626,
+      "gauge_only_dual": 0.8231646250902671,
+      "kkt_pass": false
+    },
+    "positive_boundary": {
+      "dual": 0.0,
+      "cone_dual": 0.0,
+      "gauge_only_dual": 0.5950630218724736,
+      "kkt_pass": true
+    },
+    "negative_boundary": {
+      "dual": 0.0,
+      "cone_dual": 0.25,
+      "gauge_only_dual": 0.5950630218724736,
+      "kkt_pass": false
+    },
+    "correlated_reference_ray_torque_Nmm": 0.39999999999999997
+  },
+  "common_quadrature": {
+    "seventh_degree_piecewise_integral": 0.7853981633974427,
+    "angular_points": 256,
+    "peak_angles": 512,
+    "positive_grid": "b2dbe1cb220f4173a827721bc1c89dfa75071bc30e3db117e2e2186cebae7c59"
+  }
+}
