@@ -19,7 +19,7 @@ def provenance(parameters,cache):
     root=Path(__file__).resolve().parent
     names=['run_amplitude.py','amplitude_free_spline.py','amplitude_orientation.py',
            'amplitude_stability.py','amplitude_readback.py','amplitude_native_polish.py',
-           'amplitude_native_tangent.py','q151_geometry.py','koiter.py']
+           'amplitude_native_tangent.py','amplitude_native_quadrature.py','q151_geometry.py','koiter.py']
     return dict(run_id=os.environ.get('GITHUB_RUN_ID','local-c813950b-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')),
         source_commit=os.environ.get('GITHUB_SHA') or subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip(),
         script_sha256={'scripts/'+n:sha(root/n) for n in names if (root/n).is_file()},
@@ -48,12 +48,14 @@ def finalize(model,shapes,controls,paths,case,level,cfg,out,states,cache,stage):
             tolerance=cfg.get('stationarity_tolerance',2e-5),
             max_steps=cfg.get('native_polish_max_steps',8),
             stability=cfg.get('check_stability',True),return_tangents=True,
+            quadrature_config=cfg.get('native_quadrature'),
             checkpoint=out/(case['id']+'_'+level['name']+'_'+stage+'_native_polish.json'))
     else:
         from amplitude_readback import readback_many
         native=readback_many(model,shapes,cache=cache,order=cfg.get('readback_gauss',4),
             n_angle=cfg.get('readback_n_angle',256),controls=controls,
             tolerance=cfg.get('stationarity_tolerance',2e-5),
+            quadrature_config=cfg.get('native_quadrature'),
             checkpoint=out/(case['id']+'_'+level['name']+'_'+stage+'_readback_checkpoint.json'))
     for path,indices in paths:
         receipt=json.loads(path.read_text())
@@ -215,7 +217,8 @@ def main():
         model=FreeShell(a.cache,case['size'],case['h_mm'],level['n_meridian'],level['n_angular'],
             quad=level['quad'],split_source=level.get('split_source',False),
             radial_refine=level.get('radial_refine',1),source_stride=level.get('source_stride',0),
-            family_order=level.get('family_order',0),frame=level.get('frame','area_eckart'))
+            family_order=level.get('family_order',0),frame=level.get('frame','area_eckart'),
+            gauge_n_angle=level.get('gauge_n_angle'),control_n_angle=level.get('control_n_angle'))
         model.use_tangent_predictor=bool(cfg.get('use_tangent_predictor',False))
         print(json.dumps(dict(event='model',case=case['id'],level=level['name'],unknowns=model.n,
             quadrature_points=model.n_points,elapsed_s=time.time()-begin)),flush=True)
