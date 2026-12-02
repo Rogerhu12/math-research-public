@@ -125,11 +125,13 @@ class OriginalRows:
         mat.eliminate_zeros()
         return F,H,splu(mat)
 
-    def solver(self,y,coeff,alpha,move,steps,gap_floor=None,project=False):
+    def solver(self,y,coeff,alpha,move,steps,gap_floor=None,project=False,left_modes=None):
         hist=[]
+        objective=slice(0,self.K) if left_modes is not None else slice(None)
+        active=np.arange(len(coeff)) if left_modes is None else np.asarray(left_modes,dtype=int)
         for it in range(steps):
             F,H,lu=self.read(y,coeff,alpha,True)
-            loss=F@F+(H@H if move else 0)
+            loss=F@F+(H[objective]@H[objective] if move else 0)
             hist.append([alpha,it,float(np.max(abs(F))),float(np.max(abs(H))),float(np.sqrt(loss))])
             if np.sqrt(loss)<2e-11:
                 break
@@ -137,27 +139,27 @@ class OriginalRows:
             cp=np.zeros_like(coeff)
             if move:
                 JB,JH=self.ports.jac(coeff)
-                rhs=np.zeros((len(F),len(coeff)))
-                rhs[:self.d]=JB
+                rhs=np.zeros((len(F),len(active)))
+                rhs[:self.d]=JB[:,active]
                 linear=lu.solve(rhs)
-                schur=linear[self.right_index]-JH
+                schur=(linear[self.right_index]-JH[:,active])[objective]
                 size=np.maximum(np.linalg.norm(schur,axis=0),1e-12)
                 design=schur/size
-                goal=-H-base[self.right_index]
+                goal=(-H-base[self.right_index])[objective]
                 scaled=np.linalg.lstsq(design,goal,rcond=1e-10)[0]
                 if gap_floor is not None:
                     nleft=len(self.ports.left_modes)
                     gap=self.ports.equator(coeff[:nleft])[2]
                     row=np.zeros(len(coeff))
                     row[:nleft]=2*(self.ports.m[self.ports.left_modes]%4==2)
-                    row/=size
+                    row=row[active]/size
                     if gap+row@scaled<gap_floor:
                         anchor=row*(gap_floor-gap)/(row@row)
                         kernel=null_space(row[None,:])
                         delta=np.linalg.lstsq(design@kernel,goal-design@anchor,rcond=1e-10)[0]
                         scaled=anchor+kernel@delta
-                cp=scaled/size
-                base+=linear@cp
+                cp[active]=scaled/size
+                base+=linear@cp[active]
             dy=base.reshape(y.shape[1],y.shape[0]).T
             improved=False
             for fraction in 2.**-np.arange(17):
@@ -176,7 +178,7 @@ class OriginalRows:
                         if max(abs(ft))>2e-10:continue
                 except (ValueError,FloatingPointError):
                     continue
-                merit=ft@ft+(ht@ht if move else 0)
+                merit=ft@ft+(ht[objective]@ht[objective] if move else 0)
                 if merit < loss:
                     y,coeff=yt,ct;improved=True;break
             if not improved:
@@ -222,6 +224,7 @@ def main():
     p.add_argument("--seed",type=Path)
     p.add_argument("--starting-controls",type=Path,help="Apply signed physical controls before resolving the mixed rows")
     p.add_argument("--cut",type=float,default=1.5949426040405668)
+    p.add_argument("--left-only",type=int,metavar="MAX_MODE",help="Keep the exact original raw cone and fit only the left M trace using the specified even support bandwidth")
     p.add_argument("--support-chart",type=float,help="Restore physical azimuth over this arclength from the frozen original support normal angle")
     p.add_argument("--gap-floor",type=float,help="Lower bound on the real equatorial half-chord functional during shape fitting")
     p.add_argument("--project-interior",action="store_true",help="Resolve the original pinned interior for each actual endpoint trial")
@@ -272,6 +275,11 @@ def main():
             raise ValueError("The requested order cannot represent the supplied physical controls")
         for key,value in control["controls"].items():
             coeff[tags.index(key)]=float.fromhex(value)
+    left_modes=None
+    if a.left_only is not None:
+        if a.left_only<2 or np.any(coeff[nc:]):
+            raise ValueError("Left-only fitting requires a positive supported bandwidth and the original cone")
+        left_modes=np.flatnonzero(ports.m[ports.left_modes]<=a.left_only)
     if a.gap_floor is not None and ports.equator(coeff[:nc])[2]<a.gap_floor-2e-13:
         raise ValueError("Seed is below the requested geometric witness floor")
     hist=[];stages=[]
@@ -287,13 +295,13 @@ def main():
                 left_M=H[:K].tolist(),right_M=H[K:2*K].tolist(),right_N_mean=float(H[-1]),**info,**offgrid(rows,y,trace)))
             print(it,stages[-1]["interior_and_pinned"],float(max(abs(H))),stages[-1]["full_sampled_endpoint_M_N"],flush=True)
             if it==a.rounds or max(abs(H))<1e-11:break
-            y,coeff,record=rows.solver(y,coeff,1.,True,1,a.gap_floor,a.project_interior);hist+=record
+            y,coeff,record=rows.solver(y,coeff,1.,True,1,a.gap_floor,a.project_interior,left_modes);hist+=record
     arr=a.out.with_suffix(".npz");tmp=arr.with_suffix(".partial")
     with tmp.open("wb") as dst:np.savez_compressed(dst,grid=grid,y=y,labels=tags,controls=coeff)
     tmp.replace(arr)
     report=dict(inputs=inputs,source=sha(Path(__file__)),mixed_source=sha(Path(__file__).with_name("mixed_codazzi_shoulder.py")),
                 seed=sha(a.seed) if a.seed else None,starting_controls=sha(a.starting_controls) if a.starting_controls else None,arrays=sha(arr),order=K,radial=a.radial,sample=a.sample,
-                support_chart=a.support_chart,gap_floor=a.gap_floor,project_interior=a.project_interior,controls=dict(zip(tags,[float(x).hex() for x in coeff])),history=hist,stages=stages,
+                support_chart=a.support_chart,left_only=a.left_only,gap_floor=a.gap_floor,project_interior=a.project_interior,controls=dict(zip(tags,[float(x).hex() for x in coeff])),history=hist,stages=stages,
                 scope="Finite Fourier and radial collocation of the full original Gauss--Codazzi shoulder. New signed edges need their own cap, Cartesian seam and shape proof.")
     a.out.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
     if not stages:
