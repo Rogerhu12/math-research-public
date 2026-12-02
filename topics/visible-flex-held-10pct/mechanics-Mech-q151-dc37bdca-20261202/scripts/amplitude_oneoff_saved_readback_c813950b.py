@@ -6,7 +6,6 @@ import hashlib
 import json
 import os
 from pathlib import Path
-import shutil
 import signal
 import subprocess
 import sys
@@ -168,12 +167,8 @@ def run_once(work, receipt_hash):
                 target=work/"out"/(PREFIX+"_"+current+".json")
                 # The generic publisher interprets a top-level records[].state
                 # as a pointer into WORK/states. This readback used first/states.
-                if current=="phase_and_B":
-                    atomic_json(target,dict(reader_result_sha256=sha(dest),reader_source=READER,result=d))
-                else:
-                    tmp=target.with_name(target.name+".tmp")
-                    shutil.copyfile(dest,tmp)
-                    os.replace(tmp,target)
+                atomic_json(target,dict(reader_result_sha256=sha(dest),source_commit=READER,
+                    host_run_id=RUN,source_state_directory="q151-recover/first/states",result=d))
                 record["outputs_sha256"][target.name]=sha(target)
                 atomic_json(status,record)
             record["status"]="completed"
