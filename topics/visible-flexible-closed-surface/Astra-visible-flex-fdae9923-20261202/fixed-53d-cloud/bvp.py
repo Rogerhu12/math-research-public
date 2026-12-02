@@ -2,6 +2,7 @@
 import argparse
 import importlib
 import json
+import traceback
 from pathlib import Path
 
 import numpy as np
@@ -128,7 +129,8 @@ class Problem:
         M = hat(omega); M2 = M@M; eye = np.eye(3)
         sinc = np.sinc(d/np.pi)
         cosc = .5*np.sinc(d/(2*np.pi))**2
-        sincc = np.where(d>1e-3,(1-sinc)/d**2,1/6-d**2/120+d**4/5040)
+        sincc=1/6-d**2/120+d**4/5040
+        np.divide(1-sinc,d**2,out=sincc,where=d>1e-3)
         R = eye+sinc[:,None,None]*M+cosc[:,None,None]*M2
         J = eye+cosc[:,None,None]*M+sincc[:,None,None]*M2
         P,C = np.zeros(3),eye
@@ -257,7 +259,9 @@ def main():
             with np.load(path,allow_pickle=False) as z:
                 m=int(z["modes"]);old=1+2*m
                 if m>a.modes:raise ValueError("warm projection truncates input")
-                grid=np.unique(np.r_[grid,z["x"]])
+                merged=np.sort(np.r_[grid,z["x"]])
+                grid=merged[np.r_[True,np.diff(merged)>1e-9*a.extent]]
+                grid[0],grid[-1]=0.,a.extent
                 v=CubicHermiteSpline(z["x"],z["y"],z["dy"],axis=1)(grid)
                 loadpar=z["par"].copy()
                 state=np.zeros((4*problem.n,len(grid)))
@@ -266,7 +270,7 @@ def main():
                     source=v[k*old:(k+1)*old]
                     target[:1+m]=source[:1+m]
                     target[1+a.modes:1+a.modes+m]=source[1+m:]
-            print(json.dumps(dict(A=amp,warm_state=march.sha(path),from_modes=m,initial_nodes=len(grid))),flush=True)
+            print(json.dumps(dict(A=amp,warm_state=march.sha(path),from_modes=m,initial_nodes=len(grid),minimum_step=float(np.min(np.diff(grid))))),flush=True)
         if a.rms:
             params=loadpar if loadpar is not None else ([amp] if prev is None else prev.p.copy())
             def field(p,y,param):return problem.rhs(p,y)
@@ -278,7 +282,7 @@ def main():
                 sol=solve_bvp(field,problem.bc,grid,state,p=params,fun_jac=jac,
                               tol=a.tol,bc_tol=min(a.tol,2e-9),max_nodes=a.maxnodes)
         except (ArithmeticError,ValueError) as exc:
-            trial=dict(A=amp,status="failed-nonlinear-iterate",message=str(exc))
+            trial=dict(A=amp,status="failed-nonlinear-iterate",message=str(exc),site=traceback.format_exc(limit=5))
             info["trials"].append(trial);print(json.dumps(trial),flush=True);save()
             continue
         trial=dict(A=amp,status=sol.status,message=sol.message,nodes=len(sol.x),
