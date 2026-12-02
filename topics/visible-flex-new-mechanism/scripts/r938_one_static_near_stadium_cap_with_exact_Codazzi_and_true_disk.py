@@ -248,7 +248,7 @@ def diagnostics(M,c):
     zones={'early':M.t<=.5,'negative_turn':(M.t>.5)&(M.t<.66),'outer':(M.t>=.66)&(M.t<SEAM),
            'sphere':M.t>=SEAM}
     return dict(Gauss_max=float(abs(ga).max()),Gauss_RMS=float(np.sqrt(np.mean(ga**2))),
-                principal_peak=float(peak.max()),zones={k:float(abs(ga[v]).max()) for k,v in zones.items() if np.any(v)})
+                prescribed_form_principal_peak=float(peak.max()),zones={k:float(abs(ga[v]).max()) for k,v in zones.items() if np.any(v)})
 
 
 def positions(ids,c,nlat,nphi,quad):
@@ -258,8 +258,13 @@ def positions(ids,c,nlat,nphi,quad):
     from scipy.spatial.distance import pdist,cdist
     
     if nphi%4:raise ValueError('a marked quarter-turn must be exactly indexed')
-    base=np.arange(nphi)*2*PI/nphi;du=2.e-6
-    phi=np.r_[base,base+du,base-du]
+    marked=nphi
+    regular=np.arange(marked)*2*PI/marked
+    extras=[c+a*EPS for c in (DARC,PI-DARC,PI+DARC,2*PI-DARC) for a in (-2.,-.75,0.,.75,2.)]
+    base=np.r_[regular,extras]
+    nphi=len(base)
+    du=np.r_[np.full(marked,1.e-4),np.full(len(extras),1.e-6)]
+    phi=np.r_[base,base+du,base-du,base+2*du,base-2*du]
     xg,wg=rule(12)
     def integral(a,b):
         sign=1 if b>=a else -1
@@ -302,41 +307,65 @@ def positions(ids,c,nlat,nphi,quad):
         frame=frame+h*(k1+2*k2+2*k3+k4)/6
         y.append(frame[:,:,3].copy());normal.append(frame[:nphi,:,2].copy())
     y=np.array(y);normal=np.array(normal);xyz=y[:,:nphi]
-    ds=CubicSpline(t,xyz,axis=0)(t,1)
+    cs=CubicSpline(t,xyz,axis=0);ds=cs(t,1);dss=cs(t,2)
     p=profile(t)[0];keep=p>1.e-5
-    da=(y[:,nphi:2*nphi]-y[:,2*nphi:])/(2*du)
-    da=da[keep]/p[keep,None,None]
-    err=[abs((ds[keep]**2).sum(axis=2)-1),abs((ds[keep]*da).sum(axis=2)),abs((da**2).sum(axis=2)-1)]
-    # Sampling checks give neither a whole-surface reach certificate nor a
-    # valid initial diameter upper. Delta_mat below is a true lower for the
-    # sampled labelled position calculation only (continuum errors unbounded).
-    short=np.arange(0,len(t),max(1,len(t)//20));photo=xyz[short]
-    cloud=np.vstack((photo.reshape(-1,3), (photo*np.array([1,1,-1])).reshape(-1,3)))
-    cloud0=cloud
-    moved=np.roll(photo,-nphi//4,axis=1)
-    cloud1=np.vstack((moved.reshape(-1,3),(moved*np.array([1,1,-1])).reshape(-1,3)))
-    # O(n^2) pair distances in bounded row blocks, including both caps.
-    diameter=0.;change=0.;radius=np.inf
-    normals=np.vstack((normal[short].reshape(-1,3),(normal[short]*np.array([1,1,-1])).reshape(-1,3)))
-    norm=np.linalg.norm(normals,axis=1)
+    A,B,C,D=[y[:,j*nphi:(j+1)*nphi] for j in (1,2,3,4)]
+    step=du[None,:,None]
+    dq=(8*(A-B)-C+D)/(12*step)
+    dqq=(-C+16*A-30*xyz+16*B-D)/(12*step**2)
+    dsq=CubicSpline(t,dq,axis=0)(t,1)
+    P=p[keep,None,None];da=dq[keep]/P
+    tang=np.cross(ds[keep],da);length=np.linalg.norm(tang,axis=2)
+    good=length>1.e-8
+    actual_normal=np.divide(tang,length[:,:,None],out=np.zeros_like(tang),where=good[:,:,None])
+    d0=(ds[keep]**2).sum(axis=2);d1=(ds[keep]*da).sum(axis=2);d2=(da**2).sum(axis=2)
+    err=[abs(d0-1),abs(d1),abs(d2-1)]
+    nrow=np.linalg.norm(normal[keep],axis=2)
+    agree=np.divide((actual_normal*normal[keep]).sum(axis=2),nrow,out=np.zeros_like(length),where=nrow>1.e-12)
+    H0=(dss[keep]*actual_normal).sum(axis=2);H1=(dsq[keep]*actual_normal/P).sum(axis=2)
+    H2=(dqq[keep]*actual_normal/P**2).sum(axis=2);den=length**2
+    mean=(H0*d2-2*H1*d1+H2*d0)[good]/(2*den[good])
+    kg=(H0*H2-H1**2)[good]/den[good]
+    curvature=abs(mean)+np.sqrt(np.maximum(0,mean**2-kg))
+    # Registered labels for the quarter-phase test are on the uniform subset.
+    short=np.arange(0,len(t),max(1,len(t)//20));photo=xyz[short,:marked]
+    flip=np.array([1,1,-1])
+    cloud0=np.vstack((photo.reshape(-1,3),(photo*flip).reshape(-1,3)))
+    moved=np.roll(photo,-marked//4,axis=1)
+    cloud1=np.vstack((moved.reshape(-1,3),(moved*flip).reshape(-1,3)))
+    diameter=0.;change=0.
     for start in range(0,len(cloud0),80):
         sl=slice(start,min(start+80,len(cloud0)))
         d=cdist(cloud0[sl],cloud0)
         diameter=max(diameter,float(d.max()))
         change=max(change,float(np.max(abs(d-cdist(cloud1[sl],cloud1)))))
-        dr=cloud0[None,:,:]-cloud0[sl,None,:]
-        dots=abs(np.einsum('bij,bi->bj',dr.swapaxes(1,2),normals[sl]))/norm[sl,None]
-        mask=(d>1.e-7)&(dots>1.e-13)
-        if np.any(mask):radius=min(radius,float(np.min(d[mask]**2/(2*dots[mask]))))
+    # True numerical position normals. Do not borrow the transported frame
+    # normal where the prescribed second form has not solved Gauss.
+    ranks=np.flatnonzero(keep[short]);olds=short[ranks]
+    rid=np.searchsorted(np.flatnonzero(keep),olds);mg=good[rid]
+    positive=xyz[olds][mg];norm1=actual_normal[rid][mg]
+    points=np.vstack((positive,positive*flip));normals=np.vstack((norm1,norm1*flip))
+    radius=np.inf
+    for start in range(0,len(points),80):
+        sl=slice(start,min(start+80,len(points)))
+        dr=points[None,:,:]-points[sl,None,:];d2flat=np.einsum('ijk,ijk->ij',dr,dr)
+        dots=abs(np.einsum('bji,bi->bj',dr,normals[sl]))
+        mask=(d2flat>1.e-14)&(dots>1.e-13)
+        if np.any(mask):radius=min(radius,float(np.min(d2flat[mask]/(2*dots[mask]))))
     gram=[float(v.max()) for v in err]
     physical=dict(relative_Gram_max=gram,pole_position_spread=float(pdist(xyz[-1]).max()),
-        pole_normal_spread=float(pdist(normal[-1]).max()),sampled_diameter=diameter,
-        sampled_tangent_ball_radius=radius if np.isfinite(radius) else None,
+        pole_transported_normal_spread=float(pdist(normal[-1]).max()),sampled_diameter=diameter,
+        sampled_position_normal_tangent_ball_radius=radius if np.isfinite(radius) else None,
+        independent_position_principal_peak=float(curvature.max()) if len(curvature) else None,
+        transported_vs_position_normal_min_signed_dot=float(agree[good].min()) if np.any(good) else None,
+        sampled_normal_excluded_polar_latitudes=int(np.count_nonzero(~keep)),
+        sampled_normal_excluded_degenerate_nodes=int(np.count_nonzero(~good)),
+        audited_extra_true_shoulder_longitudes=len(extras),
         sampled_marked_pair_distance_lower=change/2,
         sampled_marked_lower_over_sampled_diameter=change/(2*diameter),
         frame_orthogonality_error=float(np.max(abs(frame[:,:,:3].transpose(0,2,1)@frame[:,:,:3]-np.eye(3)))),
         waist_quarter_arclength=PI/2,base_sliding_image_equal=True,marked_graft_installed=False)
-    return physical,dict(material_t=t,material_phi=base,developed_positions=xyz,transported_normals=normal)
+    return physical,dict(material_t=t,material_phi=base,developed_positions=xyz,transported_normals=normal,regular_radial_rows=np.flatnonzero(keep),position_normals=actual_normal,position_normal_valid=good)
 
 
 def main():
