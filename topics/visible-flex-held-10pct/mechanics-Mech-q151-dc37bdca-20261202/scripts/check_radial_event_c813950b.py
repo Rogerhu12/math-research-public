@@ -53,7 +53,7 @@ def run(out):
         receipts(p)
         inputs=SimpleNamespace(receipts=[p],out=p/"event.json",cache=p,states=p,alpha=60.,size="H150",
                               mesh=(4,8,3,0,1),h_bracket=[.46,.54],C_bracket=[.4,1.],
-                              parameters=critical.DEFAULT,direction="from_A")
+                              parameters=critical.DEFAULT,direction="from_A",native=True)
         files=critical.catalog([p],cfg)
         assert len(files["possible_radial_fold_windows"])==1
         # The shell/native integration is replaced only in this manufactured

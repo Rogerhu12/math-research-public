@@ -78,17 +78,53 @@ def _coordinates(chart, side, q):
             -side*cap_slope(q)*W*(30-60*z**2+30*z**4)/(16*R*speed*HALF))
 
 
-def _sample(geom, side, chart, q, u):
+def _phase_scale(mode):
+    # A fixed coordinate normalization shared by all phase orders and meshes.
+    # It only rescales columns and has no effect on the physical trial space.
+    return 1./(1.+(mode/2.)**4)
+
+
+def _cylindrical(jets, angle, inverse=False):
+    c, s = np.cos(angle)[None,:,None], np.sin(angle)[None,:,None]
+    if inverse:
+        s = -s
+    result = jets.copy()
+    result[...,0] = c*jets[...,0]+s*jets[...,1]
+    result[...,1] = -s*jets[...,0]+c*jets[...,1]
+    return result
+
+
+def _sample(geom, side, chart, q, u, family_order=0):
     def jets(**kwargs):
         return np.stack(geom.jets(chart, q, u, side=side, **kwargs), axis=2)
     natural = jets()
-    extras = [jets(reference='revolution')-natural]
-    extras.extend(jets(alpha=np.deg2rad(angle))-natural for angle in PHASES)
-    return natural, np.stack(extras, axis=-1)
+    if not family_order:
+        extras = [jets(reference='revolution')-natural]
+        extras.extend(jets(alpha=np.deg2rad(angle))-natural for angle in PHASES)
+        return natural, np.stack(extras, axis=-1)
+    extras = np.empty((*natural.shape,1+family_order))
+    extras[...,0] = jets(reference='revolution')-natural
+    # In the material cylindrical frame the whole prescribed orbit is an
+    # azimuthal shift. Markers stay fixed in material coordinates, so remove
+    # them when transforming the moving background and keep them in natural.
+    nv = max(256, 8*family_order)
+    v = 2*np.pi*np.arange(nv)/nv
+    for lo in range(0,len(q),16):
+        sl = slice(lo,lo+16)
+        raw = np.stack(geom.jets(chart,q[sl],v,side=side,markers=False),axis=2)
+        coeff = np.fft.rfft(_cylindrical(raw,v),axis=1)/nv
+        for mode in range(2,family_order+1,2):
+            phi = np.exp(1j*mode*u)[None,:,None,None]
+            component = 2*coeff[:,mode,None,:,:]*phi/_phase_scale(mode)
+            extras[sl,...,mode-1] = _cylindrical(component.real,u,inverse=True)
+            extras[sl,...,mode] = _cylindrical(component.imag,u,inverse=True)
+    return natural, extras
 
 
-def _geom_data(cache, n, m, order, split_source, radial_refine=1, source_stride=0):
+def _geom_data(cache, n, m, order, split_source, radial_refine=1, source_stride=0, family_order=0):
     refinement = '' if (radial_refine, source_stride)==(1, 0) else f'_r{radial_refine}_s{source_stride}'
+    if family_order:
+        refinement += f'_phase{family_order}'
     cp = Path(cache)/f'amplitude_geometry_v3_{n}_{m}_{order}_{int(split_source)}{refinement}.npz'
     if cp.exists():
         with np.load(cp, allow_pickle=False) as f:
@@ -96,10 +132,10 @@ def _geom_data(cache, n, m, order, split_source, radial_refine=1, source_stride=
     geom = Q151Geometry.from_cache(cache)
     rows = _meridians(n, order, geom, split_source, radial_refine, source_stride)
     u, wu = _gauss(np.linspace(0., 2*np.pi, m+1), order)
-    jets, enrich = zip(*[_sample(geom, side, chart, q, u) for side, chart, q, *_ in rows])
+    jets, enrich = zip(*[_sample(geom, side, chart, q, u, family_order) for side, chart, q, *_ in rows])
     # The material equator q=0 is identical across meshes; never clamp it pointwise.
     au = np.arange(max(256, 16*m))*2*np.pi/max(256, 16*m)
-    eq, eqe = _sample(geom, 1, 'shoulder', np.array([0.]), au)
+    eq, eqe = _sample(geom, 1, 'shoulder', np.array([0.]), au, family_order)
     out = dict(jets=np.concatenate(jets), enrich=np.concatenate(enrich),
                eq=eq, eqe=eqe, au=au, u=u, wu=wu, height=geom.height)
     for j, key in enumerate(('q', 'w', 't', 'tq', 'tqq'), 2):
@@ -173,11 +209,17 @@ class FreeShell:
     """One common shell space for all material azimuths at a size and thickness."""
 
     def __init__(self, cache, size, h_mm, n_meridian, n_angular, quad=4, split_source=False,
-                 radial_refine=1, source_stride=0):
+                 radial_refine=1, source_stride=0, family_order=0):
         if size not in ('H150', 'D150') or h_mm<=0 or n_meridian<4 or n_angular<6 or quad<3:
             raise ValueError('size, thickness, span counts or quadrature outside supported range')
         if min(radial_refine, source_stride+1)<1 or int(radial_refine)!=radial_refine or int(source_stride)!=source_stride:
             raise ValueError('radial_refine and source_stride require positive and nonnegative integer values respectively')
+        if family_order!=int(family_order) or family_order<0 or family_order%2:
+            raise ValueError('family_order is zero (legacy) or an even positive phase cutoff')
+        self.family_order = int(family_order)
+        self.n_extra = self.family_order+4 if self.family_order else N_EXTRA
+        family_name = (f'cyl-even-through-{self.family_order}-v1' if self.family_order else 'sampled-phase-v3')
+        self.basis_signature = f'polar-cubic-v1/{n_meridian}x{n_angular}/{family_name}'
         self.radial_refine, self.source_stride = int(radial_refine), int(source_stride)
         self.use_tangent_predictor = False
         self._last_hessian = None
@@ -187,9 +229,13 @@ class FreeShell:
         self.n_meridian, self.n_angular = n_meridian, n_angular
         self.quad, self.split_source = quad, split_source
         d = _geom_data(cache, n_meridian, n_angular, quad, split_source,
-                       self.radial_refine, self.source_stride)
+                       self.radial_refine, self.source_stride, self.family_order)
         scale = 150/(float(d['height']) if size=='H150' else D)
-        jets, enrich = d['jets']*scale, d['enrich']*scale
+        jets, enrich = d.pop('jets'), d.pop('enrich')
+        jets *= scale
+        enrich *= scale
+        self.integration_u = d['u']
+        self.integration_rows = (d['q'],d['side'],d['cap'])
         self.length = scale
         b = _basis(d['t'], d['tq'], d['tqq'], d['u'], n_meridian, n_angular)
         mats = _design(b, jets, enrich, scale)
@@ -201,6 +247,7 @@ class FreeShell:
         perm = np.arange(15*self.n_points).reshape(5, self.n_points, 3).transpose(1, 0, 2).ravel()
         self.J = sparse.vstack(mats[1:], format='csr')[perm]
         self.n = self.J.shape[1]
+        del b, enrich
         p, u, r, s, t = self.natural.transpose(1, 0, 2)
         cr = np.cross(p, u)
         jac = np.sqrt(_dot(cr, cr))
@@ -255,7 +302,7 @@ class FreeShell:
         """
         q = np.atleast_1d(np.asarray(q, dtype=float))
         u = np.atleast_1d(np.asarray(u, dtype=float))
-        natural, extras = _sample(self.geometry, side, chart, q, u)
+        natural, extras = _sample(self.geometry, side, chart, q, u, self.family_order)
         natural, extras = self.length*natural, self.length*extras
         t, tq, tqq = _coordinates(chart, side, q)
         scalar = _basis(t, tq, tqq, u, self.n_meridian, self.n_angular)
@@ -278,8 +325,16 @@ class FreeShell:
         if len(old_x)!=old_model.n:
             raise ValueError('Saved state and source basis have different dimensions')
         ratio = self.length/old_model.length
+        src = old_x[-old_model.n_extra:]
+        if bool(self.family_order)!=bool(old_model.family_order):
+            raise ValueError('Sampled-phase and Fourier coefficients require separate initializers')
+        if self.family_order<old_model.family_order:
+            raise ValueError('Lower phase cutoff would discard saved coefficients')
+        extra = np.zeros(self.n_extra)
+        extra[:len(src)-3] = src[:-3]
+        extra[-3:] = src[-3:]
         if (self.n_meridian, self.n_angular)==(old_model.n_meridian, old_model.n_angular):
-            return ratio*old_x.copy()
+            return ratio*np.r_[old_x[:-old_model.n_extra],extra]
         n = max(self.n_meridian, old_model.n_meridian)
         m = max(self.n_angular, old_model.n_angular)
         t = np.linspace(-1., 1., 2*n+5)
@@ -287,15 +342,22 @@ class FreeShell:
         source, dest = [_basis(t, np.ones_like(t), np.zeros_like(t), u,
                                mod.n_meridian, mod.n_angular, True)[0][::3, ::3]
                         for mod in (old_model, self)]
-        values = source@old_x[:-N_EXTRA].reshape(-1, 3)
+        values = source@old_x[:-old_model.n_extra].reshape(-1, 3)
         coeff = np.column_stack([lsqr(dest, v, atol=1e-12, btol=1e-12)[0] for v in values.T])
-        return ratio*np.r_[coeff.ravel(), old_x[-N_EXTRA:]]
+        return ratio*np.r_[coeff.ravel(), extra]
 
     def seed(self, alpha_deg, fraction):
         x = np.zeros(self.n)
-        x[-N_EXTRA] = (1-fraction)*self.length
-        if alpha_deg in PHASES:
-            x[1-N_EXTRA+PHASES.index(alpha_deg)] = fraction*self.length
+        x[-self.n_extra] = (1-fraction)*self.length
+        if self.family_order:
+            extra = x[-self.n_extra:]
+            for mode in range(2,self.family_order+1,2):
+                angle = np.deg2rad(mode*alpha_deg)
+                scale = fraction*self.length*_phase_scale(mode)
+                extra[mode-1] = scale*(np.cos(angle)-1.)
+                extra[mode] = scale*np.sin(angle)
+        elif alpha_deg in PHASES:
+            x[1-self.n_extra+PHASES.index(alpha_deg)] = fraction*self.length
         return x
 
     def quadrature_audit(self):
@@ -309,8 +371,24 @@ class FreeShell:
         length_ratio = self.length/60.88067725470119
         reference = (1.4999349947978301e-13*h_ratio*length_ratio**2
                      +.168745121242193*h_ratio**3)
-        qm, qb = self._point(self._jets(self.seed(90., 1.)))[0]/1000
+        seeded = self._point(self._jets(self.seed(90., 1.)))[0]/1000
+        qm, qb = seeded
+        if self.family_order:
+            exact = np.zeros(2)
+            allq,sides,caps = self.integration_rows
+            nt = len(self.integration_u)
+            for side in (1,-1):
+                for chart in ('shoulder','cap'):
+                    rows = np.flatnonzero((sides==side)&(caps==(chart=='cap')))
+                    for lo in range(0,len(rows),24):
+                        ids = rows[lo:lo+24]
+                        raw = np.stack(self.geometry.jets(chart,allq[ids],self.integration_u,
+                                       side=side,alpha=np.pi/2),axis=2)*self.length
+                        points = slice(ids[0]*nt,(ids[-1]+1)*nt)
+                        exact += self._point(raw[:,:,1:].reshape(-1,5,3),points)[0]/1000
+            qm, qb = exact
         return dict(sample_U_J=float(qm+qb), sample_Um_J=float(qm), sample_Ub_J=float(qb),
+                    seeded_F90_J=float(seeded.sum()),seeded_F90_Um_J=float(seeded[0]),
                     reference_U_J=float(reference), relative_error=float(abs(qm+qb-reference)/reference),
                     sampled_area_mm2=float(self.w.sum()),
                     reference_area_mm2=float(85842.52356074266*length_ratio**2))
@@ -511,6 +589,7 @@ class FreeShell:
             return np.stack((.5*tr-hdiff, .5*tr+hdiff), axis=1)
         out = dict(size=self.size, h_mm=self.h_mm, n_meridian=self.n_meridian,
                    n_angular=self.n_angular, quad=self.quad, split_source=self.split_source,
+                   family_order=self.family_order,n_extra=self.n_extra,basis_signature=self.basis_signature,
                    radial_refine=self.radial_refine, source_stride=self.source_stride,
                    unknowns=self.n, quadrature_points=self.n_points, alpha_deg=float(alpha_deg),
                    fraction=float(fraction), C_mm=c, S_mm=float(angular@obs), C0_mm=self.C0,

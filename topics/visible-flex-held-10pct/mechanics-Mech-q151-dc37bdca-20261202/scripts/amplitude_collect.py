@@ -56,6 +56,10 @@ def load_runs(files):
                     if Path(k).name in ("tensor.npz", "cap-field.npz", "cartesian-cap-basis.npz")}
     for p in sorted(files):
         doc = json.loads(p.read_text())
+        if p.name=="progress.json" and "last_output" in doc and "process_returncode" in doc:
+            continue
+        if p.name.endswith("_quadrature.json") and "quadrature_audit" in doc and "records" not in doc:
+            continue
         if p.name=="readback_algorithm_audit.json" and "B_registered_rms" in doc and "orientation_KKT" in doc:
             continue
         if p.name=="run.json" and doc.get("stage") in ("start","progress","finish") and "hashes" in doc:
@@ -114,9 +118,23 @@ def load_runs(files):
                 r["solver_dU_dC_N"],r["solver_torque_Nmm"] = r["dU_dC_N"],r["torque_Nmm"]
                 r["dU_dC_N"] = math.cos(angle)*dx + math.sin(angle)*dy
                 r["torque_Nmm"] = 2*r["C_mm"]*(-math.sin(angle)*dx + math.cos(angle)*dy)
+            if "torque_Nmm" in native:
+                r.setdefault("solver_torque_Nmm",r["torque_Nmm"])
+                r["torque_Nmm"] = native["torque_Nmm"]
+                r["native_torque_scope"] = native.get("torque_scope",native.get("control_kind"))
+            if "angular_reaction_N" in native:
+                r["native_angular_reaction_N"] = native["angular_reaction_N"]
             for k in ("C_mm", "U_J", "Um_J", "Ub_J", "alpha_deg"):
                 if not math.isfinite(r[k]):
                     raise ValueError(f"Nonfinite physical observation {k} at {identity}")
+            r["Um_over_h_J_per_mm"] = r["Um_J"]/r["h_mm"]
+            r["Ub_over_h3_J_per_mm3"] = r["Ub_J"]/r["h_mm"]**3
+            # At fixed shape this is a partial derivative. It equals the
+            # derivative of the relaxed energy only on a stationary smooth
+            # branch with thickness-independent controls.
+            r["fixed_shape_dU_dh_J_per_mm"] = (r["Um_J"]+3*r["Ub_J"])/r["h_mm"]
+            if r["branch"]=="fixed" and stable(r) and native_stationary(r):
+                r["fixed_C_envelope_derivative_candidate_J_per_mm"] = r["fixed_shape_dU_dh_J_per_mm"]
             if "state" in r:
                 state = r.pop("state")
                 r.update(state_file=state["file"], state_sha256=state["sha256"])
@@ -135,6 +153,13 @@ def stationary(r):
     key = "projected_gradient_dual_norm" if r["branch"]=="fixed" else "orientation_dual_residual"
     return (r.get("converged") is True and r.get(key, math.inf) <= 2e-5
             and r.get("gauge_covariance_min_eig_mm2", -math.inf) > 0.)
+
+
+def native_stationary(r):
+    if r["branch"]=="fixed":
+        return r.get("native_projected_gradient_dual_norm",math.inf)<=2e-5
+    return (r.get("native_orientation_dual_residual",math.inf)<=2e-5 and
+            r.get("native_orientation_kkt_pass") is True)
 
 
 def stable(r):
@@ -256,9 +281,11 @@ def select_candidates(rows):
     for group in groups.values():
         eligible = [r for r in group if stable(r)]
         stationary_only = [r for r in group if stationary(r)]
-        selected = min(eligible or stationary_only or group, key=lambda r:r["U_J"])
+        native_eligible = [r for r in eligible if native_stationary(r)]
+        selected = min(native_eligible or eligible or stationary_only or group, key=lambda r:r["U_J"])
         selected["selected_for_plot"] = True
-        selected["selection"] = ("lowest_observed_stable" if eligible else
+        selected["selection"] = ("native_stationary_section_candidate" if native_eligible else
+                                 "solver_grid_section_candidate" if eligible else
                                  "stationary_only" if stationary_only else "unresolved_seed")
         selected["candidate_count"] = len(group)
 
@@ -279,7 +306,8 @@ def curve_summary(rows, ref):
         full = abs(first["fraction"]-1.)<1e-9 and abs(last["fraction"])<1e-9
         out = dict(size=size,h_mm=h,alpha_deg=alpha,level=first["level"],level_order=order,
                    direction=direction,points=len(ordered),endpoints_present=full,
-                   all_stationary=all(stationary(r) for r in ordered),
+                   all_solver_grid_stationary=all(stationary(r) for r in ordered),
+                   native_stationary_points=sum(native_stationary(r) for r in ordered),
                    all_stable=all(stable(r) for r in ordered),
                    all_spatial_checks_pass=all(r["spatial_check"]=="observables_pass" for r in ordered),
                    sampled_max_membrane_pct=max(r["mid_peak_pct"] for r in ordered),
@@ -302,7 +330,10 @@ def curve_summary(rows, ref):
                        zero_amplitude_B_registered_rms_mm=last.get("native_B_registered_rms_mm"),
                        zero_amplitude_B_rms_roundoff_scale_mm=last.get("native_B_rms_roundoff_scale_mm"),
                        zero_amplitude_B_distance_gate=last.get("B_registered_rms_gate","unavailable"),
-                       sampled_climb_above_full_lobe_J=dU,sampled_peak_fraction=peak["fraction"],
+                       sampled_climb_above_full_lobe_J=dU,
+                       climb_membrane_change_J=peak["Um_J"]-first["Um_J"],
+                       climb_bending_change_J=peak["Ub_J"]-first["Ub_J"],
+                       sampled_peak_fraction=peak["fraction"],
                        sampled_peak_C_mm=peak["C_mm"],sampled_peak_Um_J=peak["Um_J"],
                        sampled_peak_Ub_J=peak["Ub_J"],full_lobe_Um_J=first["Um_J"],full_lobe_Ub_J=first["Ub_J"],
                        zero_amplitude_U_J=last["U_J"],minimum_sampled_increment_J=min(increments),
@@ -330,7 +361,8 @@ def cycle_summary(rows):
             both = [x for a in aa for x in (f[a],b[a])]
             out.update(stability_scope="imposed azimuthal ray including C>=0; both Fourier components are not released",
                        receipt_ids=sorted({x["receipt_id"] for x in both}),
-                       all_stationary=all(stationary(x) for x in both),
+                       all_solver_grid_stationary=all(stationary(x) for x in both),
+                       native_stationary_points=sum(native_stationary(x) for x in both),
                        all_stable=all(stable(x) for x in both),
                        all_spatial_checks_pass=all(x["spatial_check"]=="observables_pass" for x in both))
             for key in ("C_mm","U_J","torque_Nmm"):
@@ -365,6 +397,7 @@ def main():
     data = dict(run_sources=receipts,records=len(rows),collector_sha256=digest(__file__),
                 outputs_sha256={v.name:digest(v) for v in outputs if v},
                 reference_file="results/engineering_summary.json",reference_sha256=digest(reference),
+                thickness_derivative_scope="(Um+3Ub)/h is the partial derivative at the reported shape. The fixed-C envelope derivative candidate requires native stationarity at this point and a common smooth stable branch with unchanged physical C and alpha across h. Differences spanning branch changes or jumps are not validation.",
                 prescribed_bending_barrier_H150_h06_J=ref,
                 gates={"U_and_torque":.01,"other_observables":.02,"dual_residual_sqrt_Nmm":2e-5,
                        "near_zero":"64 machine eps times physical scale; unresolved, no automatic pass"},

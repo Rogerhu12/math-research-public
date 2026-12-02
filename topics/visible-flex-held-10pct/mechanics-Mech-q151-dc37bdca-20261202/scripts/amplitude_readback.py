@@ -162,7 +162,19 @@ def _read_control(model, x, g, multipliers, fixed_residual, control, tolerance, 
     ray,compliance = spaces.orientation(alpha,direction,angular)
     force_tol = tolerance/np.sqrt(compliance)
     active = bool(control['active_zero'])
-    dual = float(fixed_residual) if active else ray.residual(g)[0]
+    if active:
+        dual = float(fixed_residual)
+        angular_reaction = float(angular@multipliers[-2:])
+    else:
+        dual, free_step = ray.residual(g)
+        # Border equations use row-normalized constraints. Remove H0*z before
+        # reading the one physical angular reaction on the seven-row ray.
+        reaction = g - model.reference_hessian@free_step
+        normalized_multipliers = ray.corrector.T@reaction
+        angular_reaction = float(normalized_multipliers[-1]/ray.norms[-1])
+    values.update(angular_reaction_N=angular_reaction,
+                  torque_Nmm=float(2*c*angular_reaction),
+                  torque_scope=('fixed zero-amplitude endpoint' if active else 'orientation ray KKT'))
     # The boundary tolerance is the activation distance in OrientationShell.
     feasible = abs(s)<=1.e-10 and (abs(c)<=1.e-10 if active else c>=-1.e-10)
     complementarity_ok = force>=-force_tol if active else True

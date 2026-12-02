@@ -1,0 +1,77 @@
+name: q151 full-amplitude tangent probe c813950b
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/mechanics-q151-tangent-probe-c813950b.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        thickness: ["0.1", "0.8"]
+    env:
+      WORK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      H_MM: ${{ matrix.thickness }}
+      HELD10_GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover source fields
+        run: |
+          python -m pip install -r "$WORK/requirements.txt"
+          python "$WORK/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
+      - name: Resolve failed first-point spectra and original-span stationarity
+        run: |
+          d="$WORK/results/amplitude_stability_runs/$GITHUB_RUN_ID/h$H_MM"
+          python "$WORK/scripts/check_production_tangent_c813950b.py" --h "$H_MM" --cache "$RUNNER_TEMP/q151-cache" --out "$d/probe.json"
+      - name: Save numerical diagnostics
+        if: always()
+        env:
+          STATUS: ${{ job.status }}
+        run: |
+          d="$WORK/results/amplitude_stability_runs/$GITHUB_RUN_ID/h$H_MM"
+          mkdir -p "$d"
+          python - "$d" <<'PY'
+          import hashlib,json,os,sys
+          from pathlib import Path
+          d=Path(sys.argv[1])
+          f=d/"probe.json"
+          r=dict(stage=os.environ["STATUS"],run_id=os.environ["GITHUB_RUN_ID"],source=os.environ["GITHUB_SHA"],
+                 sha256=hashlib.sha256(f.read_bytes()).hexdigest() if f.is_file() else None)
+          (d/"run.json").write_text(json.dumps(r,indent=2)+"\n")
+          PY
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -- "$d"
+          git commit -m "Record L24 free-shell exact tangent probe h=$H_MM run $GITHUB_RUN_ID"
+          while true; do
+            if git push origin HEAD:main; then exit 0; fi
+            before=$(git rev-parse HEAD:README.md)
+            git pull --rebase --no-stat origin main
+            after=$(git rev-parse HEAD:README.md)
+            if [ "$before" != "$after" ]; then git diff "$before" "$after"; fi
+            sleep 2
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-native-probe-c813950b-h${{ matrix.thickness }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/q151-cache/tangent_probe_states
+            ${{ env.WORK }}/results/amplitude_stability_runs/${{ github.run_id }}/h${{ matrix.thickness }}
+          retention-days: 5

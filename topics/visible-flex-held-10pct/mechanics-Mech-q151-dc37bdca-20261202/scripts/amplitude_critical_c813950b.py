@@ -209,6 +209,15 @@ class Corrector:
             mode="verified_numerical_replay"
         self.prov.update(seed_mode=mode,source_state=seed["state"],seed_C_mm=seed["C_mm"],seed_h_mm=hseed)
         self.origin=(seed["C_mm"],hseed)
+        self.anchors={self.origin:self.seed}
+        for r in profile["samples"]:
+            info=r.get("state") or {}
+            filename=info.get("file")
+            if not filename or not r["stable_stationary"]:
+                continue
+            path=args.states/filename
+            if path.is_file() and digest(path)==info["sha256"]:
+                self.anchors[(r["C_mm"],hseed)]=np.load(path,allow_pickle=False)
 
     @lru_cache(maxsize=2)
     def model(self,h):
@@ -229,9 +238,9 @@ class Corrector:
         if key in self.cache:
             return self.cache[key]
         m=self.model(float(h))
-        points=list(self.cache)+[self.origin]
-        near=min(points,key=lambda p:((p[0]-c)/(self.c1-self.c0))**2+((p[1]-h)/(self.h1-self.h0))**2)
-        seed=self.cache[near][0] if near in self.cache else self.seed
+        points=list(self.cache)+list(self.anchors)
+        near=min(points,key=lambda p:((p[0]-c)/(self.c1-self.c0))**2+((p[1]-h)/max(1e-10,self.h1-self.h0))**2)
+        seed=self.cache[near][0] if near in self.cache else self.anchors[near]
         x,r=m.solve(self.args.alpha,c/m.C0,initial=seed,maxiter=self.cfg["max_fixed_iterations"],
                     tolerance=self.cfg["stationarity_tolerance"])
         rec=dict(C_mm=float(c),h_mm=float(h),force_N=float(r["dU_dC_N"]),U_J=r["U_J"],
@@ -239,7 +248,29 @@ class Corrector:
         self.records.append(rec)
         if not r["converged"] or r["min_area_ratio"]<=0 or r["gauge_covariance_min_eig_mm2"]<=0:
             raise BranchFailure("conditional solve failed on candidate branch")
-        H=m.hessian(x)
+        if getattr(self.args,"native",False):
+            from amplitude_native_polish import polish_many
+            rb=self.cfg["independent_readback"]
+            ctrl=dict(kind="fixed",alpha_deg=self.args.alpha,fraction=c/m.C0)
+            xs,natives,audits,tangents=polish_many(m,[x],[ctrl],cache=self.args.cache,order=rb["order"],
+                    n_angle=rb["n_angle"],tolerance=self.cfg["stationarity_tolerance"],max_steps=8,
+                    stability=True,return_tangents=True)
+            x,nat,audit=xs[0],natives[0],audits[0]
+            rec.update(U_J=nat["U_J"],force_N=nat["radial_force_N"],
+                       projected_residual=nat["projected_gradient_dual_norm"],
+                       native_stationarity_pass=audit["native_stationarity_pass"],
+                       energy_and_tangent="original_span")
+            shape=m.record(x,self.args.alpha,c/m.C0)
+            if nat["min_area_ratio"]<=0 or shape["gauge_covariance_min_eig_mm2"]<=0:
+                raise BranchFailure("invalid area or body frame after native correction")
+            if not audit["native_stationarity_pass"]:
+                raise BranchFailure("independent original-span fixed-C stationarity unresolved")
+            H=tangents[0]
+            if H is None:
+                raise BranchFailure("native tangent unavailable after correction")
+        else:
+            H=m.hessian(x)
+            rec["energy_and_tangent"]="solver_quadrature"
         try:
             diag=section_diagnostics(H,m.G,m.A,self.args.alpha,m.reference_hessian,spectrum=False)
             inertia=diag["section_inertia"]
@@ -351,8 +382,19 @@ class Corrector:
                               U_J=native["U_J"],order=rb["order"],n_angle=rb["n_angle"])
         native_ok=(abs(Fn)<=cfg["force_tolerance_N"] and
                    native["projected_gradient_dual_norm"]<=cfg["stationarity_tolerance"])
-        result["status"]=("mesh_local_radial_fold" if native_ok and result["local_barrier_J"]>0 else
-                          "solver_fold_native_stationarity_or_barrier_unresolved")
+        # At a fold K=0, so the relative error of a single K is meaningless.
+        # Compare Schur K against two native force secants in N/mm at the same
+        # center. The derivative-of-K gate above independently tests nondegeneracy.
+        fd=[]
+        for ds in (delta,delta/2):
+            left=self.section(c-ds*dc,h)[1]["force_N"]
+            right=self.section(c+ds*dc,h)[1]["force_N"]
+            fd.append(float((right-left)/(2*ds*dc)))
+        result["force_secant_K_N_per_mm"]=fd
+        secant_ok=max(abs(fd[1]-r["k_N_per_mm"]),abs(fd[1]-fd[0])/3)<=cfg["curvature_tolerance_N_per_mm"]
+        exact_section=getattr(self.args,"native",False)
+        result["status"]=("mesh_local_radial_fold" if exact_section and native_ok and secant_ok and result["local_barrier_J"]>0
+                else "solver_grid_candidate" if not exact_section else "native_stationarity_curvature_or_barrier_unresolved")
         result["scope"]="local pair only; arrival at C=0 and connection to the released full-amplitude state require separate continued paths"
         return result
 
@@ -420,6 +462,8 @@ def main():
         if op in ("catalog","refine"):
             q.add_argument("--receipts",nargs="+",type=Path,required=True)
         if op=="refine":
+            q.add_argument("--native",action="store_true",
+                help="use original-span corrected sections and consistent original-span Hessian; needed for mesh-level evidence")
             q.add_argument("--cache",type=Path,required=True)
             q.add_argument("--states",type=Path,required=True)
             q.add_argument("--alpha",type=float,required=True)

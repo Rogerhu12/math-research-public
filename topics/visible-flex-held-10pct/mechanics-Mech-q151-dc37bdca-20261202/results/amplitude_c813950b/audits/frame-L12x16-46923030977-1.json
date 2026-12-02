@@ -1,0 +1,240 @@
+{
+  "mesh": "L12x16",
+  "source_stride": 8,
+  "quadrature_points": 58880,
+  "C0_mm": 8.977427635821446,
+  "registration": [
+    {
+      "prescribed_alpha_deg": 0,
+      "raw": {
+        "qx_mm": 8.977427635821446,
+        "qy_mm": 6.869504964868156e-16,
+        "C_mm": 8.977427635821446,
+        "alpha_deg": 2.192129292474636e-15
+      },
+      "registered": {
+        "qx_mm": 8.977427635821453,
+        "qy_mm": -3.1988300897012323e-15,
+        "C_mm": 8.977427635821453,
+        "alpha_deg": -1.0207793978088954e-14
+      },
+      "registered_minus_C0_mm": 7.105427357601002e-15,
+      "actual_minus_nominal_alpha_deg": -1.4210854715202004e-14,
+      "body_yaw_applied_deg": -4.5924796052298915e-15,
+      "proper_rotation_det": 0.9999999999999998,
+      "registration_singular_values_mm2": [
+        2518.112749337356,
+        2081.911410761812,
+        1775.66782713513
+      ],
+      "registered_centroid_error_mm": 4.5755360120491266e-14,
+      "registered_rotational_gauge_mm2": 2.986416270268251e-13,
+      "registered_rotation_row_matrix": [
+        [
+          1,
+          -8.0153889941951e-17,
+          -4.71174037609855e-18
+        ],
+        [
+          8.015388994195101e-17,
+          0.9999999999999998,
+          0
+        ],
+        [
+          4.71174037609855e-18,
+          -3.499251264161643e-18,
+          1
+        ]
+      ]
+    },
+    {
+      "prescribed_alpha_deg": 30,
+      "raw": {
+        "qx_mm": 4.488713817910724,
+        "qy_mm": 7.774680393257851,
+        "C_mm": 8.977427635821451,
+        "alpha_deg": 30.000000000000004
+      },
+      "registered": {
+        "qx_mm": 4.497440285680735,
+        "qy_mm": 7.769618097454808,
+        "C_mm": 8.977412461481386,
+        "alpha_deg": 29.967806533257093
+      },
+      "registered_minus_C0_mm": -0.000015174340060042368,
+      "actual_minus_nominal_alpha_deg": -0.03219346674291046,
+      "body_yaw_applied_deg": -0.12346408485511864,
+      "proper_rotation_det": 1.0000000000000002,
+      "registration_singular_values_mm2": [
+        2517.5020087367207,
+        2058.285397811008,
+        1793.3365637056227
+      ],
+      "registered_centroid_error_mm": 3.8795513231110285e-14,
+      "registered_rotational_gauge_mm2": 1.1274881679016368e-12,
+      "registered_rotation_row_matrix": [
+        [
+          0.9999976783013185,
+          -0.002154853121042055,
+          1.7422435241374714e-18
+        ],
+        [
+          0.002154853121042092,
+          0.9999976783013184,
+          -1.6780505456883846e-17
+        ],
+        [
+          -1.706079954616545e-18,
+          1.6784220776502065e-17,
+          1
+        ]
+      ]
+    },
+    {
+      "prescribed_alpha_deg": 45,
+      "raw": {
+        "qx_mm": -3.7192471324942744e-15,
+        "qy_mm": 8.977427635821453,
+        "C_mm": 8.977427635821453,
+        "alpha_deg": 45.000000000000014
+      },
+      "registered": {
+        "qx_mm": 0.01166269741240683,
+        "qy_mm": 8.977399780795999,
+        "C_mm": 8.97740735640012,
+        "alpha_deg": 44.96278304520997
+      },
+      "registered_minus_C0_mm": -0.00002027942132620808,
+      "actual_minus_nominal_alpha_deg": -0.037216954790039836,
+      "body_yaw_applied_deg": -0.1427294413168882,
+      "proper_rotation_det": 1,
+      "registration_singular_values_mm2": [
+        2516.8927167001298,
+        2030.9172487691026,
+        1814.7922976589805
+      ],
+      "registered_centroid_error_mm": 1.3764789826224108e-14,
+      "registered_rotational_gauge_mm2": 6.67516511367296e-14,
+      "registered_rotation_row_matrix": [
+        [
+          0.9999968972152616,
+          -0.0024910961140635307,
+          -1.1868166902277377e-18
+        ],
+        [
+          0.002491096114063562,
+          0.9999968972152615,
+          -8.021087618696479e-19
+        ],
+        [
+          1.1888111378107742e-18,
+          7.991497986536893e-19,
+          1
+        ]
+      ]
+    },
+    {
+      "prescribed_alpha_deg": 60,
+      "raw": {
+        "qx_mm": -4.488713817910726,
+        "qy_mm": 7.774680393257853,
+        "C_mm": 8.977427635821453,
+        "alpha_deg": 60.00000000000001
+      },
+      "registered": {
+        "qx_mm": -4.479946998001989,
+        "qy_mm": 7.779717744458355,
+        "C_mm": 8.977412393799632,
+        "alpha_deg": 59.96773481704873
+      },
+      "registered_minus_C0_mm": -0.000015242021813577367,
+      "actual_minus_nominal_alpha_deg": -0.03226518295127789,
+      "body_yaw_applied_deg": -0.12373912065929799,
+      "proper_rotation_det": 0.9999999999999993,
+      "registration_singular_values_mm2": [
+        2516.284835782481,
+        1996.2604298009737,
+        1843.5748318921137
+      ],
+      "registered_centroid_error_mm": 1.8490727731540947e-14,
+      "registered_rotational_gauge_mm2": 3.3665854671058167e-13,
+      "registered_rotation_row_matrix": [
+        [
+          0.9999976679458975,
+          -0.0021596533902162036,
+          4.744372096140897e-18
+        ],
+        [
+          0.002159653390216125,
+          0.9999976679458976,
+          -3.9198128789093184e-17
+        ],
+        [
+          -4.6597066602789906e-18,
+          3.920828357621798e-17,
+          1
+        ]
+      ]
+    },
+    {
+      "prescribed_alpha_deg": 90,
+      "raw": {
+        "qx_mm": -8.977427635821455,
+        "qy_mm": 7.806255641895632e-16,
+        "C_mm": 8.977427635821455,
+        "alpha_deg": 90
+      },
+      "registered": {
+        "qx_mm": -8.977427635821451,
+        "qy_mm": 2.1094237467877974e-15,
+        "C_mm": 8.977427635821451,
+        "alpha_deg": 90
+      },
+      "registered_minus_C0_mm": 5.329070518200751e-15,
+      "actual_minus_nominal_alpha_deg": 0,
+      "body_yaw_applied_deg": -4.744886811208275e-15,
+      "proper_rotation_det": 0.9999999999999999,
+      "registration_singular_values_mm2": [
+        2515.6783336429335,
+        1916.9971740273108,
+        1916.997173923953
+      ],
+      "registered_centroid_error_mm": 8.215586289367108e-15,
+      "registered_rotational_gauge_mm2": 2.311390137453607e-13,
+      "registered_rotation_row_matrix": [
+        [
+          1,
+          -8.281389749003898e-17,
+          -1.0662325750753324e-19
+        ],
+        [
+          8.281389749003899e-17,
+          0.9999999999999999,
+          1.734723475976807e-18
+        ],
+        [
+          1.066232575075331e-19,
+          -3.2339850704926612e-18,
+          1
+        ]
+      ]
+    }
+  ],
+  "production_test": {
+    "U_J": 0.0001427145777866707,
+    "prior_exact_U_J": 0.00014271457761156869,
+    "diff_J": 1.7510201188314367e-13,
+    "seconds": 0.5494454629999836,
+    "used": true,
+    "chords": 3,
+    "exact_newton_iterations": 0,
+    "dual": 0.000019182265038882053,
+    "converged": true
+  },
+  "run_id": "46923030977",
+  "source": "4a98f1ad010a57a1378bf50d47426d01eb288f62",
+  "sha256": {
+    "amplitude_free_spline.py": "5af2f1f6b0ada1e61c660d926c577892a2e9297d30b1375df22a0eb622eb0e28",
+    "amplitude_frame_c813950b.py": "747736aff716d3ff68c23e6fd077e7b6ff2a51dc98245a1ce9d51ff2cba7260e"
+  }
+}

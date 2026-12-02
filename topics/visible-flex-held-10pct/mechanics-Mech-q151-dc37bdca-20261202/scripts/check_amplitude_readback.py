@@ -59,6 +59,8 @@ def kkt_cases():
         obs = _read_control(m,x,g,np.r_[np.full(6,.5),reaction],tail,target,2e-5)
         dual = tail if active else np.hypot(tail,2*radial)
         projected_cone_dual = np.hypot(tail,2*min(0.,radial)) if active else dual
+        close(obs["angular_reaction_N"],.27)
+        close(obs["torque_Nmm"],2*amp*.27)
         close(obs["radial_force_N"],radial)
         close(obs["control_S_mm"],0.)
         close(obs["control_C_mm"],amp)
@@ -74,6 +76,17 @@ def kkt_cases():
                          "cone_dual":obs["orientation_kkt_dual_residual"],
                          "gauge_only_dual":obs["gauge_only_dual_residual"],
                          "kkt_pass":obs["orientation_kkt_pass"]}
+    m = SimpleNamespace(n=9,G=np.eye(9)[:6],A=np.eye(9)[6:8],
+                        q0=np.zeros(2),reference_hessian=eye(9,format="lil"))
+    m.reference_hessian[6,7] = m.reference_hessian[7,6] = .25
+    m.reference_hessian=m.reference_hessian.tocsc()
+    x = np.zeros(9); x[6]=1.
+    g = np.zeros(9); g[6]=.4; g[7]=.3
+    obs = _read_control(m,x,g,np.r_[np.zeros(6),.4,.3],0.,
+                        dict(kind="orientation",alpha_deg=0.,active_zero=False),2e-5)
+    close(obs["angular_reaction_N"],.3-.25*.4)
+    close(obs["torque_Nmm"],.4)
+    result["correlated_reference_ray_torque_Nmm"] = obs["torque_Nmm"]
     return result
 
 

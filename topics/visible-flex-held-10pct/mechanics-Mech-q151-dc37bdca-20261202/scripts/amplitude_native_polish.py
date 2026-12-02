@@ -1,0 +1,164 @@
+"""Correct quadrature stationarity with original-span gradients and sparse tangents.
+
+The trial space, body gauges, material and controls remain fixed. Original-span
+energy decides every accepted step. The compact quadrature Hessian supplies
+Newton directions only; its finite-dimensional sign test is recorded separately.
+"""
+import json,time
+import numpy as np
+from amplitude_orientation import EqualitySystem
+from amplitude_readback import readback_many
+from amplitude_stability import stable_tangent
+
+
+def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
+                tolerance=2e-5,max_steps=8,checkpoint=None,stability=True,return_tangents=False):
+    shapes=[np.asarray(x).copy() for x in states]
+    controls=[dict(c) for c in controls]
+    histories=[[] for _ in shapes]
+    started=time.time()
+    full=EqualitySystem(model,model.constraints)
+    rays={}
+
+    def ray_system(control):
+        alpha=float(control['alpha_deg'])
+        theta=np.deg2rad(2*alpha)
+        e=np.array([np.cos(theta),np.sin(theta)])
+        s=np.array([-e[1],e[0]])
+        key=round(alpha%180,10)
+        if key not in rays:
+            rays[key]=EqualitySystem(model,np.vstack((model.G,s@model.A)))
+        return rays[key],e
+
+    def read(xs,cs):
+        return readback_many(model,xs,cache=cache,order=order,n_angle=n_angle,
+            controls=cs,tolerance=tolerance,return_gradients=True)
+
+    def residual(rec,control):
+        return (rec['projected_gradient_dual_norm'] if control['kind']=='fixed'
+                else rec['orientation_kkt_dual_residual'])
+
+    def gate(rec,control):
+        return (residual(rec,control)<=tolerance and
+                (control['kind']=='fixed' or rec['orientation_kkt_pass']))
+
+    records,gradients=read(shapes,controls)
+    initial=[r['U_J'] for r in records]
+    initial_residual=[residual(r,c) for r,c in zip(records,controls)]
+    blocked=set()
+    for iteration in range(max_steps):
+        pending=[i for i,(r,c) in enumerate(zip(records,controls))
+                 if not gate(r,c) and i not in blocked]
+        if not pending:
+            break
+        proposals={}
+        for i in pending:
+            x,g,ctrl=shapes[i],gradients[i],controls[i]
+            active=ctrl['kind']=='fixed' or bool(ctrl.get('active_zero',False))
+            if ctrl['kind']=='orientation':
+                ray,e=ray_system(ctrl)
+                if active and not records[i]['complementarity_pass']:
+                    active=False
+                system=full if active else ray
+            else:
+                system=full;e=None
+            step=system.direction(system.project(g),model.hessian(x))
+            slope=float(g@step)
+            if not np.isfinite(slope) or slope>=0:
+                blocked.add(i)
+                histories[i].append(dict(iteration=iteration,status='no_native_descent_direction'))
+                continue
+            cap=1.
+            if ctrl['kind']=='orientation' and not active:
+                c=float(e@(model.q0+model.A@x));dc=float(e@(model.A@step))
+                if c<=1e-10 and dc<=0:
+                    step=-ray.tangent_solve(ray.reference,ray.project(g))
+                    slope=float(g@step)
+                    dc=float(e@(model.A@step))
+                if dc<0:
+                    cap=min(1.,max(0.,-c/dc))
+            if cap<=1e-14:
+                blocked.add(i)
+                histories[i].append(dict(iteration=iteration,status='unresolved_active_set'))
+                continue
+            proposals[i]=dict(step=step,slope=slope,cap=cap,system=system,
+                              target=system.rows@x,active=active,e=e)
+        waiting=list(proposals)
+        for backtrack in range(12):
+            if not waiting:
+                break
+            trials=[];trial_controls=[]
+            for i in waiting:
+                proposal=proposals[i]
+                t=proposal['cap']*2.**(-backtrack)
+                system=proposal['system']
+                trial=shapes[i]+t*proposal['step']
+                # Rows are already normalized; apply their right inverse.
+                trial+=system.corrector@(proposal['target']-system.rows@trial)
+                ctrl=dict(controls[i])
+                if ctrl['kind']=='orientation':
+                    c=float(proposal['e']@(model.q0+model.A@trial))
+                    ctrl['active_zero']=bool(proposal['active'] or c<=1e-10)
+                    if ctrl['active_zero']:
+                        target=np.r_[np.zeros(len(model.G)),-model.q0]
+                        trial=full.fix(trial,target)
+                trials.append(trial);trial_controls.append(ctrl)
+            trial_records,trial_gradients=read(trials,trial_controls)
+            rejected=[]
+            for i,x,ctrl,r,g in zip(waiting,trials,trial_controls,trial_records,trial_gradients):
+                proposal=proposals[i];t=proposal['cap']*2.**(-backtrack)
+                old_energy=records[i]['U_J']
+                roundoff=128*np.finfo(float).eps*max(abs(old_energy),1e-14)
+                bound=old_energy+1e-4*t*proposal['slope']/1000+roundoff
+                feasible=(ctrl['kind']=='fixed' or r['ray_feasible'])
+                if np.isfinite(r['U_J']) and r['U_J']<=bound and feasible and r['min_area_ratio']>1e-8:
+                    histories[i].append(dict(iteration=iteration,step=t,before_J=old_energy,
+                        after_J=r['U_J'],before_dual=residual(records[i],controls[i]),
+                        after_dual=residual(r,ctrl),status='accepted_original_span_descent'))
+                    shapes[i],controls[i],records[i],gradients[i]=x,ctrl,r,g
+                else:
+                    rejected.append(i)
+            waiting=rejected
+        for i in waiting:
+            blocked.add(i)
+            histories[i].append(dict(iteration=iteration,status='native_line_search_unresolved'))
+        print(json.dumps(dict(event='native_polish',iteration=iteration+1,
+              pending=len(pending),blocked=len(blocked),elapsed_s=time.time()-started)),flush=True)
+        if checkpoint:
+            from pathlib import Path
+            Path(checkpoint).write_text(json.dumps(dict(status='native_correction_in_progress',
+                iteration=iteration+1,histories=histories,elapsed_s=time.time()-started))+'\n')
+    audits=[]
+    native_hessians={}
+    stable_indices=[i for i,(r,c) in enumerate(zip(records,controls)) if gate(r,c)]
+    if (stability or return_tangents) and stable_indices:
+        from amplitude_native_tangent import native_hessian_many
+        matrices=native_hessian_many(model,[shapes[i] for i in stable_indices],cache=cache,
+                                     order=order,n_angle=n_angle)
+        native_hessians=dict(zip(stable_indices,matrices))
+    for i,(x,ctrl,r) in enumerate(zip(shapes,controls,records)):
+        passed=gate(r,ctrl)
+        audit=dict(initial_native_energy_J=initial[i],final_native_energy_J=r['U_J'],
+            initial_native_dual=initial_residual[i],final_native_dual=residual(r,ctrl),
+            native_stationarity_pass=bool(passed),history=histories[i],
+            controls=ctrl,hessian_quadrature_role='compact tangent for directions; original spans for final inertia',
+            original_span_energy_acceptance=True,spatially_converged=False)
+        if passed and stability:
+            if ctrl['kind']=='fixed':
+                system=full
+            else:
+                ray,_=ray_system(ctrl)
+                strict=ctrl['active_zero'] and r['radial_force_N']>r['radial_force_tolerance_N']
+                system=full if strict else ray
+            inertia=stable_tangent(native_hessians[i],system.rows,model.reference_hessian)
+            audit.update(critical_tangent_inertia=inertia,
+                hessian_native_gauss_order=order,hessian_native_n_angle=n_angle,
+                stable_computed_tangent=bool(inertia['negative']==0 and inertia['near_zero']==0))
+        audits.append(audit)
+    if checkpoint:
+        from pathlib import Path
+        Path(checkpoint).write_text(json.dumps(dict(status='native_correction_finished',
+            audits=audits,elapsed_s=time.time()-started),indent=2)+'\n')
+    if return_tangents:
+        return shapes,records,audits,[native_hessians.get(i) for i in range(len(shapes))]
+    return shapes,records,audits

@@ -58,6 +58,52 @@ def _dense_signs(K):
     return int(sum(v < -tol)), int(sum(abs(v) <= tol))
 
 
+
+def _sparse_ldl(K):
+    """Use sparse LU only after verifying the equal-permutation LDL relation."""
+    f = splu(K,permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=0.,
+             options={"SymmetricMode":True,"Equil":False})
+    d = f.U.diagonal()
+    if not np.array_equal(f.perm_r,f.perm_c) or np.min(abs(d))<=1e-12:
+        return None
+    error = f.U-sp.diags(d)@f.L.T
+    growth = max(np.max(abs(f.L.data)),np.max(abs(f.U.data)))
+    if growth>=1e4 or np.max(abs(error.data),initial=0.)>=1e-9*max(1.,np.max(abs(f.U.data))):
+        return None
+    return f,int(np.sum(d<0))
+
+
+def _border_schur_signs(K,B):
+    # Delay dense enrichments, constraint columns and independent gauge
+    # coordinates to a small pivoted block. The original constraints remain
+    # intact; the interior and Schur complement are an exact congruence.
+    n=B.shape[1]
+    widths=np.diff(K.indptr)[:n]
+    border=np.flatnonzero(widths>max(96,.35*n))
+    local=np.setdiff1d(np.arange(n),border)
+    if not len(local):
+        return None
+    piv=la.qr(B[:,local],pivoting=True,mode="economic")[2][:len(B)]
+    border=np.unique(np.r_[border,local[piv],np.arange(n,K.shape[0])])
+    if len(border)>160:
+        return None
+    interior=np.setdiff1d(np.arange(n),border)
+    H=K[interior][:,interior].tocsc()
+    fact=_sparse_ldl(H)
+    if fact is None:
+        return None
+    f,neg=fact
+    J=K[interior][:,border].toarray()
+    Y=f.solve(J)
+    if la.norm(H@Y-J)>1e-8*max(1.,la.norm(J)):
+        return None
+    S=K[border][:,border].toarray()-J.T@Y
+    if la.norm(S-S.T)>1e-8*max(1.,la.norm(S)):
+        return None
+    sn,sz=_dense_signs(sp.csc_matrix(.5*(S+S.T)))
+    return neg+sn,sz
+
+
 def projected_inertia(H,B):
     H = _symmetric(H)
     B,_ = _rows(B,H.shape[0])
@@ -66,19 +112,19 @@ def projected_inertia(H,B):
     method = "symmetric_pivoted_ldl"
     if K.shape[0] > 280:
         try:
-            f = splu(K, permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=0.,
-                     options={"SymmetricMode":True,"Equil":False})
-            d = f.U.diagonal()
-            if np.array_equal(f.perm_r,f.perm_c) and np.min(abs(d))>1e-12:
-                e = f.U-sp.diags(d)@f.L.T
-                growth = max(np.max(abs(f.L.data)),np.max(abs(f.U.data)))
-                if growth<1e4 and np.max(abs(e.data),initial=0.)<1e-9*max(1.,np.max(abs(f.U.data))):
-                    signs = int(sum(d<0)),0
-                    method = "symmetric_sparse_ldl"
-        except RuntimeError:
+            simple = _sparse_ldl(K)
+            if simple is not None:
+                signs,method = (simple[1],0),"symmetric_sparse_ldl"
+            else:
+                signs = _border_schur_signs(K,B)
+                if signs is not None:
+                    method = "sparse_core_and_pivoted_border"
+        except (RuntimeError,ValueError):
             pass
     if signs is None:
-        if K.shape[0]>1400:
+        # The 2237-unknown production mesh fits a 41 MB dense matrix. Use
+        # pivoted LDL here before an iterative estimate; upper levels stay sparse.
+        if K.shape[0]>3000:
             raise ArithmeticError("sparse inertia unresolved; use constrained_spectrum")
         signs = _dense_signs(K)
     neg,zero = signs
@@ -91,7 +137,7 @@ def _projected_modes(H,B,W,k):
     Q = la.orth(B.T)
     def proj(x):
         return x-Q@(Q.T@x)
-    if n <= 550:
+    if n <= 2300:
         Z = la.null_space(B)
         v,X = la.eigh(Z.T@(H@Z),Z.T@(W@Z),subset_by_index=(0,k-1),check_finite=False)
         return v,Z@X,"dense_nullspace_generalized"
