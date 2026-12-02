@@ -1,0 +1,11 @@
+{
+  "run_id": "46838663799",
+  "job": "held-d150-45",
+  "source_sha": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
+  "hashes": {
+    "D150-start-K144.npz": "c19ec6c6569ef802446bb6d4fc239844da5515c56f888fec6a7b42053d4d09ed",
+    "D150-start-K144.json": "dc3f0f253b1e29b69e2b29979b478a186f4e63306c0c6731dbd4aa558b8541a1",
+    "D150-interruption-K144.json": "66f42044855282a2a36416706f4177449284b47326a76219331e2ef6fc06b9eb"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
