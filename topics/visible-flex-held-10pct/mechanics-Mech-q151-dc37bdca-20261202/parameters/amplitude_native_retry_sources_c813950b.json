@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "description": "Permit residual correction only on the recorded q151 polar/F24 spaces and common native grid. Source changes are enumerated by complete SHA-256; elapsed jobs retain their frozen manifests.",
+  "active_numerical_sha256": {
+    "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+    "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+    "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+    "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+    "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+    "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+    "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+    "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+    "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418"
+  },
+  "old_recipes": {
+    "formal_72": {
+      "effective_source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "parameter_file": "amplitude_batch_c813950b.json",
+      "parameter_sha256": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257",
+      "source_overrides": {
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6"
+      }
+    },
+    "s32_constructor_bridge": {
+      "effective_source_commit": "3113481806aa69944447f742b4eb166532e0c4b0",
+      "seed_commit": "6137217ba6607fa91a25406581e4f40afe3fd86a",
+      "parameter_file": "amplitude_local_c813950b.json",
+      "parameter_sha256": "fe2bf9ea0e1807b54da981f39a65f6ad9329cbd25c3d010f930ed80b42c162e9",
+      "old_launcher_sha256": "e55d5f1b4f4f904baddadb1bf4012a3c592178eb6d82aacbae120b5ecdc1e506",
+      "source_overrides": {
+        "scripts/amplitude_native_polish.py": "6c89eb9c418a73b9b4b521cdf35527ccc2fa3a65d8938a58a1edb64e12783a2b",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6"
+      }
+    }
+  },
+  "input_sha256": {
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "formal_grid": {
+    "angular_rule": "cell_gauss",
+    "angular_cells": 64,
+    "angular_order": 4,
+    "radial_common_n": 48,
+    "peak_n_angle": 512
+  },
+  "formal_tolerance": 0.00002,
+  "change_notes": {
+    "scripts/amplitude_free_spline.py": "For the formal source the new constructor releases temporary sparse matrices earlier. Its transformations and every physical kernel are preserved.",
+    "scripts/amplitude_native_polish.py": "The corrector can reuse the streamed original-span Hessian for a slow Newton correction; the original-span energy decides every accepted step.",
+    "scripts/amplitude_stability.py": "The section solver adds an optional displacement response and preserves signs and inertia conventions.",
+    "scripts/run_amplitude.py": "Pass optional native_newton_after to polish_many. All original branch, energy, stationarity and inertia acceptance paths are retained."
+  }
+}
