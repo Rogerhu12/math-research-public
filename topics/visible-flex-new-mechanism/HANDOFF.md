@@ -18,11 +18,11 @@ root官读native46987557376/job143845344283：双pull0，23:26:06真push d9ae222
 
 ce8/46969789619已证闭C²torus真P(|u|≤.015)接入.03肩，D≤9651569049619/4398046511104，实际材料下.65851641017给条件比>.30007409；pre-graft reach≥.22390554614不能移给接后。
 [更宽真接入](results/the-verified-inner-ruling-already-proves-the-six-centimeter-entropy-graft.md)f224用官返036b内整列及8adf：E<.003584、m>.397、2E<m(.02)，原.06整管单射与独立D证仍有效。因此.06已经是新闭C²真载体；不需要等更宽扫描才有存在。接后reach和全共g还未证。
-.03当前quintic已由5e926/46986258544严格排厚：176bit真法曲率下×独立保护带D下>10，5 Gibbs/0 fallback；summary6f2304a9/art15666801607。未访问1600叶不作全盖。新.06的quintic与C∞端点flat两shape首源7ece/c705/a133已root+cap全核发布；绝不重.03密扫。c456/46986267657整.06ruling另待返。
+.03当前quintic已由5e926/46986258544严格排厚：176bit真法曲率下×独立保护带D下>10，5 Gibbs/0 fallback；summary6f2304a9/art15666801607。未访问1600叶不作全盖。新.06的quintic与C∞端点flat两shape首源7ece/c705/a133已root+cap全核发布，首run46996961065；绝不重.03密扫。c456/46986267657整.06ruling另待返。[整宽区间](results/a-continuum-of-wider-closed-tori-with-the-exact-ribbon-and-full-diameter-control.md)0f507已核所有w∈[.06,.11]闭C²、同D界；新mZ>E门同号证明完整，仍无接后reach。
 五标20fab/46982317842严格通过：四点真仿射det非零、第五点两真螺旋运动不同，全时swept有余量；summary828fe525/art15667047464。只给实际标记地址/运动，不替代整闭族共g和全时几何。
 全normal度数b6e92/46988275672已核7324组、44456面全过、整数ray度+1，旧native真实空间嵌入及到entropy parent的normal图由此完成。原float0接触更正永久保留；旧PLphase仅同像且Gram155–294，pinned45790面仅抽象deck。
 [全真实rim定量atlas](results/the-returned-normal-atlas-controls-the-entire-genuine-outer-rim.md)940db给whole intrinsic双Lip和真实连续rim误差球；没有借UV图失真。3b6f/46993242388首144个dyadic outer knots全定位，winding[1,0]两条、无接触、最大ray约.001202；summary5d86e4e4/state43a0769。尚需把真连续rim有向包围。
-Fermi41e04/b75d真实DtN仍有效。7d38/46993032180首固定缝候选得inner→outer同s nominal Federer/D=.076498，K'候选亦不同；这是浮点提名。f37d/d870/cf9已root+exact全核首发布，实算5个distinct pairs及4Kjet真地址，若有向10U<D下才排所有保持这些.03缝的shape；不排新.06缝。完整fan/共同V/phase/法速/各叶K条件不能用近似Gram代C²跨缝。
+Fermi41e04/b75d真实DtN仍有效。7d38/46993032180首固定缝候选得inner→outer同s nominal Federer/D=.076498，K'候选亦不同；这是浮点提名。f37d/d870/cf9已root+exact全核首发布，run46996972455实算5个distinct pairs及4Kjet真地址，若有向10U<D下才排所有保持这些.03缝的shape；不排新.06缝。完整fan/共同V/phase/法速/各叶K条件不能用近似Gram代C²跨缝。
 
 ## 单静态全腰、精确负肩与真球盘
 
@@ -34,7 +34,7 @@ Fermi41e04/b75d真实DtN仍有效。7d38/46993032180首固定缝候选得inner�
 
 ## 其他实际输入与保真后继
 
-新bounded-turn 4f192/46984655394实际29cad953、fine04e0f88：首根.08092436848固定，三容差I3≈519809.61445、Robin−44879.47未闭，I5仅条件；D<2.38/reach≥.25另有解析证。新6e26/4e5d/ad346已root+exact+constructive全核首发布，复用真7piece，2空间恢复、单方向、cone用精确canonical length仿射消H2；不重旧根，不把新材料当旧g精化。
+新bounded-turn 4f192/46984655394实际29cad953、fine04e0f88：首根.08092436848固定，三容差I3≈519809.61445、Robin−44879.47未闭，I5仅条件；D<2.38/reach≥.25另有解析证。新6e26/4e5d/ad346已root+exact+constructive全核首发布，run46996977084复用真7piece，2空间恢复、单方向、cone用精确canonical length仿射消H2；不重旧根，不把新材料当旧g精化。
 3b8d保真SL2外域+k2可去其余所有整数共振；46d5一条可选厚材料叶的完整Green有多项式角损失，root已核。无明确好参数/非线性支，旧I3不移给新leaf。
 signed3/e957：旧h47/400已严证κD/10>1.0966失厚；h1/200的真实初管严格过.996275，自身弱窗仍排指定旧终oval。a74/46985399009局部伴随真返612d49dd：五冻结窗SL2核上两trace浮点满秩，但线性联合步log幅9432，不能当实际非线性步；零新材料轨迹。接下来在真实物理/曲率余量内小步并重补偿。
 旧三inverse厚初态与指定终oval排除、全三型27组代数通过但Gram/第五通量/κ失败、ff0c域外0新I5、49slice/18path全按旧archive，不重。
