@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "scope": "Only the saved 88ef75de native field is rescanned. Reconstruct all archived G4 and extrema axes by full SHA before evaluating membrane strains. The verified compact-field location is retained from the previous run.",
-  "source_ref": "1ea16e4fac6ecabf48499284ffe108a63d169b81",
+  "scope": "Read only native field 88ef75de on its original cap-parameter grid. Independently verify the complete original nine-axis identity before locating the membrane strain maximum. Preserve the accepted compact replay and earlier grid rejection.",
+  "source_ref": "220e8c69470b3ee845c0893ea5b5f89b83fae7e7",
   "parent_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
   "run_id": 46932471762,
   "artifact_id": 15647780086,
@@ -29,5 +29,9 @@
   "native_peak_pct": 0.0655984127088935,
   "rerun_native_only": true,
   "previous_peak_run_id": 46957811584,
-  "preserved_compact_source": "results/amplitude_c813950b/runs/46957811584/peak-H150h060-L24-a30-f0/compact_location.json"
+  "preserved_compact_source": "results/amplitude_c813950b/runs/46957811584/peak-H150h060-L24-a30-f0/compact_location.json",
+  "cap_witness_path": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json",
+  "cap_witness_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+  "software_qa_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_220e8c69_c813950b.json",
+  "previous_native_grid_failure_run_id": 46967981171
 }
