@@ -28,7 +28,7 @@ jobs:
           site=topics/visible-flexible-closed-surface
           git sparse-checkout set --no-cone '/README.md' "/$site/README.md" "/$site/Astra-visible-flex-fdae9923-20261202/monotone-input/"
           base="/$site/Astra-visible-flex-fdae9923-20261202/resonant-torus"
-          git sparse-checkout add --no-cone "$base/forced_field_tube.py" "$base/finite_window_tube_interval.py" "$base/finite_tube_interval.py" "$base/finite_twojet.py" "$base/second_shoot.py" "$base/inner_window_control_bounds.py" "$base/finite_tube_sections.py"
+          git sparse-checkout add "$base/forced_field_tube.py" "$base/finite_window_tube_interval.py" "$base/finite_tube_interval.py" "$base/finite_twojet.py" "$base/second_shoot.py" "$base/inner_window_control_bounds.py" "$base/finite_tube_sections.py"
           git checkout main
           git pull --ff-only origin main
           git rev-parse HEAD
