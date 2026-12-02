@@ -1,0 +1,103 @@
+{
+  "sourceRun": 46743470285,
+  "sourceCommit": "d668f8874c7011b867d10476c495d52e560e0f06",
+  "readOnly": true,
+  "phaseDeg": 45,
+  "states": [
+    "81a94c35f4defc4deb2aa27639d74637e73266f3a104c4eda279f51ac79982d5",
+    "4ed6d1cdc3007345c3b3a373ceabbf251389094d04dc37e862608bbb3d26700b"
+  ],
+  "G4Outputs": [
+    "ff0427b01af1007058680731724f308059b331422dcf219e8c86516ca87d2633",
+    "20c6d1851524fe529ce04ceb9d8243907ffdbba7a0daf6eb46b711a7b0ada0b4"
+  ],
+  "bothStationary": true,
+  "historical45Observables": {
+    "U45NativeNmm": 0.0030425185873274832,
+    "torque45NmmPerRad": 0.0018893587222314316
+  },
+  "historical45ObservablesWithinOnePercent": true,
+  "newG4ObservablesRelativeToFiner": {
+    "U45G4Nmm": 0.002638446161715579,
+    "minStrain45": 0.02218084802918801,
+    "maxStrain45": 0.02214895172386682,
+    "vm45MPa": 0.015000754756303506
+  },
+  "newG4EnvelopePass": false,
+  "byPhysicalFace": {
+    "exterior": {
+      "signedAndVMDeltas": {
+        "strainMin": 0.02218084802918801,
+        "strainMax": 0.011224151109283926,
+        "vmMaxMPa": 0.015000754756303506,
+        "collarStrainMin": 0.013006274478327962,
+        "collarStrainMax": 0.032225788207985114,
+        "collarVmMaxMPa": 0.0303990622888679
+      },
+      "global": {
+        "coarseAbsStrain": 0.007843394203151246,
+        "fineAbsStrain": 0.007673196204246707,
+        "coarseVMMPa": 14.333712535123347,
+        "fineVMMPa": 14.1218737700001,
+        "relativeAbsStrain": 0.02218084802918801,
+        "relativeVM": 0.015000754756303506
+      },
+      "collar": {
+        "coarseAbsStrain": 0.0020933896276089103,
+        "fineAbsStrain": 0.0021630971378464488,
+        "coarseVMMPa": 2.798115629980531,
+        "fineVMMPa": 2.8858425370192435,
+        "relativeAbsStrain": 0.032225788207985114,
+        "relativeVM": 0.0303990622888679
+      }
+    },
+    "interior": {
+      "signedAndVMDeltas": {
+        "strainMin": 0.020842266779508265,
+        "strainMax": 0.02214895172386682,
+        "vmMaxMPa": 0.018726491316592552,
+        "collarStrainMin": 0.0460624322428901,
+        "collarStrainMax": 0.02874834469827029,
+        "collarVmMaxMPa": 0.04534169994969683
+      },
+      "global": {
+        "coarseAbsStrain": 0.007918167806830911,
+        "fineAbsStrain": 0.007746588981456004,
+        "coarseVMMPa": 12.828993061004592,
+        "fineVMMPa": 12.593167224329783,
+        "relativeAbsStrain": 0.02214895172386682,
+        "relativeVM": 0.018726491316592552
+      },
+      "collar": {
+        "coarseAbsStrain": 0.0015433088722631486,
+        "fineAbsStrain": 0.0016178300597719027,
+        "coarseVMMPa": 2.0569437221629183,
+        "fineVMMPa": 2.1546387037692263,
+        "relativeAbsStrain": 0.0460624322428901,
+        "relativeVM": 0.04534169994969683
+      }
+    }
+  },
+  "requestedPerFaceRelative": {
+    "exterior/global/relativeAbsStrain": 0.02218084802918801,
+    "exterior/global/relativeVM": 0.015000754756303506,
+    "exterior/collar/relativeAbsStrain": 0.032225788207985114,
+    "exterior/collar/relativeVM": 0.0303990622888679,
+    "interior/global/relativeAbsStrain": 0.02214895172386682,
+    "interior/global/relativeVM": 0.018726491316592552,
+    "interior/collar/relativeAbsStrain": 0.0460624322428901,
+    "interior/collar/relativeVM": 0.04534169994969683
+  },
+  "perFaceWithinTwoPercent": false,
+  "maximumRequestedPerFaceRelative": 0.0460624322428901,
+  "maximumSignedRelative": 0.0460624322428901,
+  "failedPerFace": [
+    "exterior/global/relativeAbsStrain",
+    "exterior/collar/relativeAbsStrain",
+    "exterior/collar/relativeVM",
+    "interior/global/relativeAbsStrain",
+    "interior/collar/relativeAbsStrain",
+    "interior/collar/relativeVM"
+  ],
+  "allCheckedTargetsPassed": false
+}

@@ -1,0 +1,50 @@
+{
+  "size": "H150",
+  "phaseDeg": 45,
+  "originalRun": 46743470285,
+  "originalK96StateSHA256": "4ed6d1cdc3007345c3b3a373ceabbf251389094d04dc37e862608bbb3d26700b",
+  "readbackReceipts": {
+    "80": {
+      "path": "results/runs/46862625861/H15045-K80/run.json",
+      "sha256": "d33e15b6ed5f13da9b293412eeedca98dbb915a95074dc88aea1fcab424159c1",
+      "run": 46862625861,
+      "sourceCommit": "fe54366590d6ae5d3182cd88c6806f6489e4a23b"
+    },
+    "96": {
+      "path": "results/runs/46862625861/H15045-K96/run.json",
+      "sha256": "11cb1df0c98816d38397e8c729919b910974bdea27a7c4e68e086633ec8d893b",
+      "run": 46862625861,
+      "sourceCommit": "fe54366590d6ae5d3182cd88c6806f6489e4a23b"
+    }
+  },
+  "files": {
+    "H150-K80-source.json": {
+      "path": "results/runs/46862625861/H15045-K80/H150-K80-source.json",
+      "sha256": "24ac56dbe67573e0103c9e923b7057ab0bdf9664cc6bbf9be780b5c48a5fb60f"
+    },
+    "H150-K80-G4.json": {
+      "path": "results/runs/46862625861/H15045-K80/H150-K80-G4.json",
+      "sha256": "ff0427b01af1007058680731724f308059b331422dcf219e8c86516ca87d2633"
+    },
+    "H150-K96-source.json": {
+      "path": "results/runs/46862625861/H15045-K96/H150-K96-source.json",
+      "sha256": "1f374591ee26a5b18b48cafc2fbc558cd5c8d2102e9e4230e3d48f531546905f"
+    },
+    "H150-K96-G4.json": {
+      "path": "results/runs/46862625861/H15045-K96/H150-K96-G4.json",
+      "sha256": "20c6d1851524fe529ce04ceb9d8243907ffdbba7a0daf6eb46b711a7b0ada0b4"
+    },
+    "comparison.json": {
+      "path": "results/h150_45_replay/comparison.json",
+      "sha256": "f3a5b8e25b8ad588fd9e112666890db3edea1fccb0776cc7bae3f74450447063"
+    }
+  },
+  "levels": [
+    112,
+    128,
+    144,
+    160,
+    176,
+    192
+  ]
+}

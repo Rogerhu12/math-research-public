@@ -1,0 +1,159 @@
+name: q151 H150 45 degree stationary face convergence 7a71d21b
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_h150_45.json
+permissions:
+  contents: write
+  actions: read
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  OPENBLAS_NUM_THREADS: '4'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '4'
+  HELD10_GH_TOKEN: ${{ github.token }}
+  PYTHONUNBUFFERED: '1'
+jobs:
+  k112:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      K: '112'
+    outputs: &decision
+      accepted: ${{ steps.decision.outputs.accepted }}
+    steps: &steps
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r "$TASK_DIR/requirements.txt"
+      - name: Recover original thickness and source geometry
+        run: python "$TASK_DIR/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
+      - name: Resolve the actual preceding level
+        id: prior
+        run: echo "k=$((K-16))" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        if: env.K != '112'
+        with:
+          name: q151-H150-45-K${{ steps.prior.outputs.k }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/prior-H45
+      - name: Refine one H150 field
+        timeout-minutes: 325
+        run: |
+          args=(--previous-directory "$RUNNER_TEMP/prior-H45")
+          if [[ "$K" == 112 ]]; then
+            args=(--request "$TASK_DIR/parameters/run_request_h150_45.json")
+          fi
+          python "$TASK_DIR/scripts/continue_h150_45.py" --cache "$RUNNER_TEMP/q151-cache" --out "$RUNNER_TEMP/output" --K "$K" "${args[@]}"
+      - name: Read actual stationary adjacent decision
+        id: decision
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          doc=json.loads((Path(os.environ['RUNNER_TEMP'])/'output'/f"H150-K{os.environ['K']}-progress.json").read_text())
+          if doc['status']=='previous-pair-accepted':
+              accepted=True
+          else:
+              assert doc['status']=='completed' and doc['stationary'], 'Predecessor requires a stationarity repair'
+              accepted=doc['accepted']
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              print('accepted='+json.dumps(accepted),file=f)
+          PY
+      - name: Preserve numerical receipts
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          run=os.environ['GITHUB_RUN_ID']
+          case='held-H150-45-K'+os.environ['K']
+          out=Path(os.environ['RUNNER_TEMP'])/'output'
+          dest=Path(os.environ['TASK_DIR'])/'results'/'runs'/run/case
+          dest.mkdir(parents=True,exist_ok=True)
+          hashes={}
+          for f in sorted(out.glob('*')):
+              if not f.is_file():continue
+              with f.open('rb') as s:hashes[f.name]=hashlib.file_digest(s,'sha256').hexdigest()
+              if f.suffix=='.json' and f.stat().st_size<1_000_000:shutil.copy2(f,dest/f.name)
+          (dest/'run.json').write_text(json.dumps(dict(run_id=run,source_sha=os.environ['GITHUB_SHA'],job=case,hashes=hashes),indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-H150-45-K${{ env.K }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/output
+          retention-days: 5
+          if-no-files-found: warn
+      - name: Commit small H150 receipts
+        if: always()
+        run: |
+          git config user.name 'q151 mechanics Actions'
+          git config user.email 'q151-mechanics@users.noreply.github.com'
+          git add "$TASK_DIR/results/runs/$GITHUB_RUN_ID/held-H150-45-K$K"
+          git diff --cached --quiet && exit 0
+          git commit -m "q151 H150 45 K$K: numerical receipts for $GITHUB_RUN_ID"
+          for attempt in $(seq 1 40); do
+            git pull --rebase --no-stat origin main
+            git diff "$GITHUB_SHA" origin/main -- README.md topics/visible-flex-held-10pct/README.md
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+
+  k128:
+    needs: k112
+    if: needs.k112.outputs.accepted == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      K: '128'
+    outputs: *decision
+    steps: *steps
+
+  k144:
+    needs: k128
+    if: needs.k128.outputs.accepted == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      K: '144'
+    outputs: *decision
+    steps: *steps
+
+  k160:
+    needs: k144
+    if: needs.k144.outputs.accepted == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      K: '160'
+    outputs: *decision
+    steps: *steps
+
+  k176:
+    needs: k160
+    if: needs.k160.outputs.accepted == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      K: '176'
+    outputs: *decision
+    steps: *steps
+
+  k192:
+    needs: k176
+    if: needs.k176.outputs.accepted == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      K: '192'
+    outputs: *decision
+    steps: *steps
