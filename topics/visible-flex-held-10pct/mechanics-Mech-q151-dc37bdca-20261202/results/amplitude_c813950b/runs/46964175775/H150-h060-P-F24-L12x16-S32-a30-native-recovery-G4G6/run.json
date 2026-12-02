@@ -1,0 +1,15 @@
+{
+  "run_id": "46964175775",
+  "source_commit": "09e6893bacc299c5c81cf4b5252a1a06ebbf2c68",
+  "label": "H150-h060-P-F24-L12x16-S32-a30-native-recovery-G4G6",
+  "stage": "finish",
+  "at_utc": "2026-12-02T22:18:47.194171+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
+  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "hashes": {
+    "first_G4_G6.json": "3802e85dbbeeb559196dd61fc4006e6684ad794655787223fd0173be57e7abb4"
+  },
+  "copied_small_files": [
+    "first_G4_G6.json"
+  ]
+}
