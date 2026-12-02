@@ -1,0 +1,191 @@
+"""Small scalar receipts for serial-native angle continuations; no field arrays are opened."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import tempfile
+
+
+LIMIT = 99_000
+COLUMNS = ("branch", "alpha_deg", "C_mm", "U_J", "Um_J", "Ub_J", "torque_Nmm", "radial_force_N",
+           "orientation_dual_sqrt_Nmm", "orientation_kkt_dual_sqrt_Nmm", "orientation_kkt_pass",
+           "active_zero", "critical_positive", "critical_negative", "critical_near_zero",
+           "full_inertia_checked", "stable_computed_tangent", "native_stationarity_pass", "frame_proper",
+           "rigid_orbit_rank", "accepted_step", "turnaround_alias", "state_sha256_i", "parent_state_sha256_i",
+           "readback_polish_state_hash_match", "source_commit_i", "entry_written_by_run_id", "state_source_run_id",
+           "integration_sha256_i", "hessian_integration_sha256_i", "peak_grid_sha256_i", "peak_search_performed")
+
+
+def encode(value):
+    return (json.dumps(value, ensure_ascii=True, separators=(",", ":"), allow_nan=False) + "\n").encode()
+
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def load_bytes(path):
+    raw = path.read_bytes()
+    return json.loads(raw), sha(raw)
+
+
+def atomic(path, raw):
+    if len(raw) >= LIMIT:
+        raise ValueError("Scalar output exceeds the fixed small-file size")
+    if path.is_file() and path.read_bytes() == raw:
+        return
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
+        tmp.write(raw)
+    os.replace(tmp.name, path)
+
+
+def compact(head, items):
+    hashes, positions = [], {}
+    def index(value):
+        if value is None:
+            return None
+        if value not in positions:
+            positions[value] = len(hashes)
+            hashes.append(value)
+        return positions[value]
+    rows = []
+    for values in items:
+        rows.append([index(v) if k.endswith("_i") else v for k, v in zip(COLUMNS, values, strict=True)])
+    return dict(head, columns=COLUMNS, hashes=hashes, rows=rows)
+
+
+def summarize(out, case, level, run_id, label, mode):
+    if mode != "cycle" or label != f"serial-{case}-{level}-{run_id}":
+        return 0
+    out = Path(out)
+    snapshots = sorted(out.glob(f"{case}_{level}_serial_s*_checkpoint.json"))
+    if not snapshots:
+        return 0
+    if len(snapshots) != 1:
+        raise ValueError("Summary requires a single serial trajectory in the output directory")
+    cp = snapshots[0]
+    journal, cp_sha = load_bytes(cp)
+    steps = journal["steps"]
+    if not steps:
+        return 0
+    key = journal["fingerprint"]
+    prefix = cp.name.removesuffix("_checkpoint.json")
+    legs = {s["branch"] for s in steps}
+    if not legs <= {"forward", "reverse"} or "_" + key[:12] != prefix[-13:]:
+        raise ValueError("Unexpected serial checkpoint identity")
+    sources = {cp.name: cp_sha}
+    recipe = journal["recipe"]
+    docs = {}
+    for leg in sorted(legs):
+        path = out / (prefix + "_" + leg + ".json")
+        if not path.exists():
+            return 0  # The checkpoint is atomically written before the canonical receipts.
+        doc, file_sha = load_bytes(path)
+        if (doc.get("native_polish_before_next_angle") is not True or
+                doc.get("native_polish_applied_after_compact_continuation") is not False or
+                doc.get("continuation_scheme") != "native_predecessor" or doc.get("branch") != leg or
+                doc.get("trajectory_fingerprint") != key or doc.get("case_id") != case or
+                doc.get("level") != level or str(doc.get("run_id")) != str(journal["first_run_id"]) or
+                doc.get("source_commit") != recipe.get("numerical_source_commit")):
+            raise ValueError("Source is not this native-predecessor trajectory")
+        records = doc.pop("records")
+        if records != [s["record"] for s in steps if s["branch"] == leg] or doc["status"] != journal["status"]:
+            return 0  # In-flight canonical writes; retain the previous complete snapshot.
+        docs[leg] = doc
+        sources[path.name] = file_sha
+
+    values = []
+    previous_state = previous_entry = previous_leg = None
+    state_origins = {}
+    for step in steps:
+        leg, r = step["branch"], step["record"]
+        doc = docs[leg]
+        entry = dict(branch=leg, record=r, parent_entry_sha256=previous_entry)
+        normalized = json.dumps(entry, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()
+        if step.get("entry_sha256") != sha(normalized) or step.get("parent_entry_sha256") != previous_entry:
+            raise ValueError("Serial checkpoint entry chain mismatch")
+        previous_entry = step["entry_sha256"]
+        if r.get("accepted_step") is not True:
+            raise ValueError("Unaccepted candidate appeared in the canonical step list")
+        rb, audit = r.get("native_readback") or {}, r.get("native_polish") or {}
+        inertia = audit.get("critical_tangent_inertia") or {}
+        state = (r.get("state") or {}).get("sha256")
+        parent = r.get("parent_native_state_sha256")
+        if previous_state is not None and parent != previous_state:
+            raise ValueError("Serial accepted-state predecessor mismatch")
+        if previous_leg is not None and previous_leg != leg:
+            if not (previous_leg == "forward" and leg == "reverse" and r.get("turnaround_alias") is True
+                    and r.get("alpha_deg") == 180 and values[-1][1] == 180 and state == parent):
+                raise ValueError("Unverified forward-to-reverse turnaround")
+        if r.get("turnaround_alias") and not (previous_leg == "forward" and leg == "reverse"):
+            raise ValueError("Turnaround alias outside the actual accepted direction transition")
+        trio = (state, rb.get("state_sha256"), audit.get("state_sha256"))
+        match = len(set(trio)) == 1 if all(trio) else None
+        if match is False:
+            raise ValueError("Serial state, readback and tangent refer to different coefficient hashes")
+        written = r.get("entry_written_by_run_id")
+        source = r.get("native_state_source_commit")
+        origin = written
+        if r.get("predictor_kind") == "external_already_verified_native_equilibrium":
+            origin = (doc.get("anchor") or {}).get("source_run")
+        if r.get("turnaround_alias"):
+            source, origin = state_origins.get(state, (None, None))
+        if state:
+            state_origins[state] = (source, origin)
+        values.append((leg, r.get("alpha_deg"), rb.get("control_C_mm"), rb.get("U_J"), rb.get("Um_J"),
+                       rb.get("Ub_J"), rb.get("torque_Nmm"), rb.get("radial_force_N"),
+                       rb.get("orientation_dual_residual"), rb.get("orientation_kkt_dual_residual"),
+                       rb.get("orientation_kkt_pass"), rb.get("active_zero"), inertia.get("positive"),
+                       inertia.get("negative"), inertia.get("near_zero"), inertia.get("full_inertia_checked"),
+                       audit.get("stable_computed_tangent"), audit.get("native_stationarity_pass"),
+                       r.get("frame_proper"), r.get("rigid_orbit_rank"), r["accepted_step"], r.get("turnaround_alias"),
+                       state, parent, match, source, written, origin, rb.get("native_quadrature_identity"),
+                       audit.get("hessian_quadrature_identity"), rb.get("native_peak_grid_identity"),
+                       rb.get("native_peak_search_performed")))
+        previous_state, previous_leg = state, leg
+    doc = next(iter(docs.values()))
+    head = dict(schema="q151.serial-native-scalar-table.v1", host_run_id=str(run_id),
+                trajectory_first_run_id=str(journal["first_run_id"]), trajectory_fingerprint=key,
+                source_commit=recipe.get("numerical_source_commit"), source_files_sha256=sources,
+                input_sha256=recipe.get("input_sha256"), script_sha256=recipe.get("script_sha256"),
+                parameter_sha256=recipe.get("parameter_sha256"), helper_sha256=sha(Path(__file__).read_bytes()),
+                case_id=case, size=doc.get("size"), h_mm=doc.get("h_mm"), level=level,
+                frame=(doc.get("mesh") or {}).get("frame"), family_order=(doc.get("mesh") or {}).get("family_order"),
+                angle_step_deg=doc.get("angle_step_deg"), minimum_refined_step_deg=doc.get("minimum_refined_step_deg"),
+                requested_direction=doc.get("requested_direction"), source_status=journal["status"],
+                accepted_steps=len(values), final_journal_entry_sha256=previous_entry,
+                protocol="native_predecessor", field_arrays_read=False,
+                interpretation="Only writer-accepted native steps. Null is missing or inapplicable. Every _i column indexes the local hashes array. Raw KKT and inertia flags refer to one discrete state; the table grants no spatial or angular convergence.")
+    result = compact(head, values)
+    target = out / "serial_native_accepted_small.json"
+    raw = encode(result)
+    if len(raw) < LIMIT:
+        atomic(target, raw)
+    else:
+        # Very dense adapted paths can exceed one small file. Keep all accepted rows
+        # in physical angle intervals and make their identity explicit in one index.
+        pieces = []
+        def by_interval(leg, lo, hi, group):
+            body = encode(compact(dict(trajectory_fingerprint=key, direction=leg,
+                                        interval_deg=[lo, hi]), group))
+            if len(body) >= LIMIT:
+                mid = (lo + hi) / 2
+                left = [v for v in group if v[1] < mid]
+                right = [v for v in group if v[1] >= mid]
+                if not (lo < mid < hi) or (len(group) > 1 and group[0][1] == group[-1][1]):
+                    raise ValueError("Cannot subdivide dense identical-angle states")
+                if left:
+                    by_interval(leg, lo, mid, left)
+                if right:
+                    by_interval(leg, mid, hi, right)
+                return
+            file = f"serial_native_{leg}_{lo:g}_{hi:g}_small.json"
+            atomic(out / file, body)
+            pieces.append(dict(file=file, direction=leg, interval_deg=[lo, hi],
+                               accepted_steps=len(group), sha256=sha(body)))
+        for leg in ("forward", "reverse"):
+            g = [v for v in values if v[0] == leg]
+            if g:
+                by_interval(leg, 0, 180, g)
+        atomic(target, encode(dict(head, pieces=pieces)))
+    return len(values)
