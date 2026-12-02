@@ -132,3 +132,8 @@
 
 - **2026-12-02 / 全连续接触实际严格通过**：[所有原始点对](results/whole-continuous-ribbon-rolling-jets-by-a-local-normal-extension.md)与[按有向cap削权后的全aux](results/directed-continuous-ribbon-support-diameter-and-all-auxiliary-jets.md)都已将实返直接写入证明。真实D使旧材料证余量变负，需新材证；[实际第五障碍和完整费用](notes/2026-12-02-actual-continuous-jets-diameter-and-fifth-obstruction.md)另存。
 - **2026-12-02 / 完整连续skin厚度判据已证明**：[三维全dual功率覆盖与四类整数排除](results/direct-dual-reach-certificate-for-a-continuous-weighted-skin.md)直接控制紧连续生成族的整个零level，不限有限cell。实际有界预算及frontier接续不自动等于通过；共同g和全时仍待。
+
+
+- **2026-12-02 / 完整连续皮面拓扑转移已证明**：[4D提升生成族、全定义函数平方根稳定性、双向法纤维与同伦逆](results/four-dimensional-generator-topology-transfer-for-the-full-continuous-skin.md)。新实际距离检验不重旧tet，拓扑须成功全连续gradient前提。
+- **2026-12-02 / 改相位的真全O3材料证书已证明**：[同一真实相位的两行列式支、有理4×4 Schur检验、全点误差及内缩余量](results/all-orthogonal-rephased-registration-from-the-validated-ribbon-cloud.md)。实际新witness由同真云计算，未假定浮优化成功。
+- **2026-12-02 / 真富集与连续dual实返**：[宏帽仍失败、原结点3ULP原因查清及409842未决盒](notes/2026-12-02-actual-enriched-cap-failure-and-dual-frontier.md)，所有原态/费用保留；接新输入及局部frontier。

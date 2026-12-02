@@ -27,6 +27,7 @@ def main():
     ap.add_argument('--site-file',required=True);ap.add_argument('--s-stride',type=int,default=4)
     ap.add_argument('--u-stride',type=int,default=5);ap.add_argument('--bits',type=int,default=22)
     ap.add_argument('--budget',type=int,default=1000000);ap.add_argument('--depth',type=int,default=39)
+    ap.add_argument('--coalesce-depth',type=int,default=-1,help='On resume only, replace each frontier box by its containing aligned ancestor at this depth and deduplicate')
     ap.add_argument('--fit-rounds',type=int,default=13);ap.add_argument('--rho',help='Optional exact positive rational target')
     o=ap.parse_args();start=time.perf_counter_ns()
     try:
@@ -99,7 +100,7 @@ def main():
         print('CONTINUOUS_DUAL_INPUT '+json.dumps(dict(panels=len(sites)-12,cloud=cloudhash,auxiliary_q2=identity['auxiliary_squared_radii'],
             D=str(D),rho=str(rho),coordinate_scale=K,center_panel_total_error=str(panel))),flush=True)
         run=subprocess.run([o.power_helper,o.site_file,o.prior_frontier or '-',o.frontier,str(o.budget),
-                            str(o.depth),str(o.fit_rounds)],check=True,stdout=subprocess.PIPE,text=True)
+                            str(o.depth),str(o.fit_rounds),str(o.coalesce_depth)],check=True,stdout=subprocess.PIPE,text=True)
         numbers=list(map(int,run.stdout.split()))
         if len(numbers)!=11:raise ArithmeticError('Incomplete integer-cover return')
         visits,left,maxcand,deepest,*bins=numbers
@@ -112,7 +113,7 @@ def main():
             parent_return_sha256=digest(o.prior_return) if o.prior_return else None,parent_unresolved=old['unresolved_boxes'] if old else None,
             integer_dual_domain=[rootlo,roothi],sites_sha256=digest(o.site_file),frontier_sha256=digest(o.frontier),
             original_auxiliary_squared_radii=[str(q) for q in qold],s_stride=o.s_stride,u_stride=o.u_stride,
-            represented_panels=len(sites)-12,theta_upper_integer=T,visited=visits,unresolved_boxes=left,max_candidates=maxcand,
+            represented_panels=len(sites)-12,theta_upper_integer=T,coalesce_depth=o.coalesce_depth,visited=visits,unresolved_boxes=left,max_candidates=maxcand,
             deepest=deepest,counts=dict(zip(('subdivide_or_unresolved','negative_power','above_goal_or_empty',
                  'all_active_weights_small','box_hull_separation','weighted_variance','normal_projection'),bins)),
             continuous_whole_skin_reach_at_least_rho=(left==0),at_least_one_tenth_D=(left==0 and rho>=D/10),

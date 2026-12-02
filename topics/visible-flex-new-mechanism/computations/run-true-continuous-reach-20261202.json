@@ -1,10 +1,10 @@
 {
-  "identity": "Full continuous skin dual reach after directed all-label cap correction",
+  "identity": "Resume the actual unresolved continuous dual frontier with exact BVH and fine addressed panels",
   "source_script": "scripts/torsion_helix_true_continuous_reach.py",
-  "source_git_blob": "4ac7849bd27481222aff5a73214cc25329dafcf3",
-  "source_commit": "400db38d09cbbf9e1a7e7dd733ce05bbc4520924",
+  "source_git_blob": "0e1bf9079e1c3bfc89bdac64ec480cdeff79047b",
+  "source_commit": "4a7c4c165eb335a9df657b3e1b9bf8266db498f2",
   "dependency_blobs": {
-    "scripts/torsion_helix_continuous_power_boxes.cpp": "26b270c21908cc544fb0ce768e0675f363f9b75c"
+    "scripts/torsion_helix_continuous_power_boxes.cpp": "2bfe26e9a9dc58a279a2e2175237c341b56c119e"
   },
   "artifacts": {
     "support": {
@@ -14,12 +14,24 @@
       "bytes": 1021880,
       "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
       "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
+    },
+    "prior": {
+      "run": 46923343340,
+      "job": 143610992571,
+      "artifact": 15630455917,
+      "bytes": 2243870,
+      "sha256": "14fdf1f7b5093ea4e86fd5f9997ab1b2a344b7168a1e9c0415f5002e949122ce",
+      "summary_sha256": "17dddb66f1566a7174358fa0969f1c5af321d9200c47b9b64cf2e1762b382d50"
     }
   },
   "saved_states": {
     "support": {
       "name": "true_generators.npz",
       "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
+    },
+    "prior": {
+      "name": "frontier.txt",
+      "sha256": "6278b067951e85bb6a5dac3f5cdb6de9d6035f3360869878d55bd84cb21a8c0b"
     }
   },
   "argv": [
@@ -35,20 +47,26 @@
     "result/frontier.txt",
     "--site-file",
     "/tmp/panels.txt",
+    "--prior-return",
+    "received/prior.json",
+    "--prior-frontier",
+    "received/prior-states/frontier.txt",
     "--s-stride",
-    "4",
+    "1",
     "--u-stride",
-    "5",
+    "1",
     "--bits",
     "22",
-    "--budget",
-    "1000000",
+    "--coalesce-depth",
+    "24",
     "--depth",
-    "39",
+    "23",
+    "--budget",
+    "5000000",
     "--fit-rounds",
     "13"
   ],
   "compile_cpp": "scripts/torsion_helix_continuous_power_boxes.cpp",
   "kind": "continuous_reach",
-  "scope": "Use only the received addressed continuum generator cloud and the directed contact cap floors; lower each old orbit's squared weights as required. Cover the complete 3D dual power range with exact integer exclusions at rho=D_upper/10. This is a new continuous compact generator family, not the old finite skin. Save all unresolved boxes for true continuation. A nonempty frontier is inconclusive. Topology, material witness improvement, C2 smoothing and common-g closed motion remain separate. Include native helper compilation in outer scientific time."
+  "scope": "Restore exactly the same continuous geometry, target, original root provenance and all 409842 unresolved boxes. Coalesce only to covering local ancestors of these unresolved boxes; never restart the entire domain. Refine continuum panels to stride1/1. A static exact distance-power BVH retains every possible active generator and a genuine-site uniform upper bound; all final exclusions remain the existing exact integer inequalities. Every new unresolved box is saved. No nonempty frontier is a proof of small reach."
 }

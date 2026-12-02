@@ -82,7 +82,7 @@ jobs:
                   assert len(matches)==1,(key,matches)
                   raw=archive.read(matches[0])
               assert hashlib.sha256(raw).hexdigest()==meta['sha256'],key
-              (dst/meta['name']).write_bytes(raw)
+              (dst/meta.get('name',meta.get('file'))).write_bytes(raw)
               print('RECEIVED_NPZ',key,len(raw),meta['sha256'],flush=True)
           PY
       - name: Compute the genuinely new physical input and preserve every returned state
