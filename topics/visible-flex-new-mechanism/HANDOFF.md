@@ -22,7 +22,7 @@ root已官读native46982326058/job143826774841：两次pull返回0，22:43:11真
 [真|lk|=2](results/the-genuine-framed-ribbon-has-linking-number-two-and-an-essential-core.md)严证核心本质；[五标/两螺旋](results/five-transported-marks-on-two-screws-separate-moving-registered-images.md)20fab首真plateau46982317842/job143826501756待返。全g运动与严格几何余量必须先有。
 [双领DtN](results/eliminating-both-genuine-Frenet-strips-in-the-moving-harmonic-annulus.md)b75d/0c345已核全真实s/两trace/容量与Fourier尾，有限trace矩阵不冒连续PDE误差。
 [全物理normal度数](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)c0c570/b6e92首5真输入46988275672已官返/根核全过：[实证](notes/2026-12-02-actual-whole-normal-degree-one-of-the-native-mesh.md)7324组/44456面全覆盖、无held/rescue、整数ray度+1，旧native空间嵌入及真parent全图由此补齐；[native接触更正](notes/2026-12-02-native-contact-scope-correction.md)：float0/dyadic0不是空间嵌入证。旧PLphase三材比>.311/.308/.334但Gram155–294且同像；pinned45790面全deck仅抽象PL图。
-[真实Fermi闭合/首内在横jet](results/fermi-closure-and-the-first-intrinsic-jet-of-a-true-grafted-waist.md)41e04已root+cap核：整annulus测地fan、共同到达V/phase/单位法速、各叶K相同才给free-circle全g。真rim校正=κ c''' S/((1+i²)g_N)，两严点可排当前cutoff静态作用；仅读actual双rim的首诊断正在加全pair Federer，不重Gibbs。近似fan的Gram界不能代C²跨缝。
+[真实Fermi闭合/首内在横jet](results/fermi-closure-and-the-first-intrinsic-jet-of-a-true-grafted-waist.md)41e04已root+cap核：整annulus测地fan、共同到达V/phase/单位法速、各叶K相同才给free-circle全g。真rim校正=κ c''' S/((1+i²)g_N)，两严点可排当前cutoff静态作用；[两固定真缝约束](results/the-two-fixed-real-seams-constrain-every-interpolating-shoulder.md)8a91/7d38首诊断已root+exact核并提交：一次只读144+144真存rim、四有序类及同s Federer、真cloud有理Dlower和两Kjet极值，不重Gibbs；浮点候选还需少数实际地址有向还原。近似fan的Gram界不能代C²跨缝。
 
 ## 单静态近stadium新方向
 
