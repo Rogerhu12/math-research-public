@@ -58,6 +58,22 @@ The second formula follows from the R236 curvature identity and $\Phi=0$. The de
 
 The original outer scalar height and its angular derivatives at $b$ are retained. At $a$ the change in scalar height is the one free relative translation $u(a)$. At either end $Z_r=z_r+\xi$, $Z_{rr}=z_{rr}+\xi'$ and $Z_{r\theta}=z_{r\theta}$. The horizontal tangent also changes: the angle difference from the R236 closed-angle representation is the primitive of $(\Omega_\xi-\Omega_0)-\langle\Omega_\xi-\Omega_0\rangle$. It need not vanish. Thus the adjoining boundaries must repay the full changed spatial jets. The present theorem concerns the original angular connection, without assuming radial flatness of the full horizontal metric.
 
+## The new true angular circles remain simple
+
+There is an actual quantitative comparison of the two horizontal curves of R236 and R238. Anchor both at $(a,0)$ on the initial ray. Since $G\le.081$ and $D_\zeta>.99350$ throughout the intervening mean interval, the derivative formula gives
+$
+ \langle|\Omega_\xi-\Omega_0|\rangle
+ \le(.99350)^{-3/2}(|\xi|G+\xi^2/2)<2.03\cdot10^{-6}.
+$
+The angle difference is the integral from zero of the even, $\pi$-periodic, mean-free function $\Omega_\xi-\Omega_0-\langle\Omega_\xi-\Omega_0\rangle$. Its primitive is odd and $\pi$-periodic, so its supremum occurs at some angle in $[-\pi/2,\pi/2]$. The integral of the absolute value of the even derivative on $[0,\pi/2]$ is half of its integral on a $\pi$-period. It follows that the angle difference is at most $\pi\langle|\Omega_\xi-\Omega_0|\rangle<6.38\cdot10^{-6}$. Since $L\le r$, this also bounds the new normalized horizontal angular tangent departure from its R236 counterpart.
+
+On the anchor ray the change of radial horizontal speed is $|\sqrt{E-(s+\xi)^2}-\sqrt{E-s^2}|<2.02\cdot10^{-6}$ by the mean value theorem. The accumulated anchor displacement divided by $r$ has this same bound. The remaining angular integral takes the shorter direction around the closed curve, and costs at most $\pi$ times the normalized tangent departure. Consequently the new normalized horizontal position differs from R236 by less than $2.21\cdot10^{-5}$. Using the R236 ideal position and tangent bounds yields
+$
+ |Y/r-e_r|<.010287,\qquad |Y_\theta/r-e_\theta|<.002988,\qquad
+ \det(Y/r,Y_\theta/r)>.98669 .
+$
+Every corrected horizontal angular slice is thus a regular, simple star-shaped curve of winding one. These same-slice bounds do not give the radial Jacobian or the complete corrected Gram enclosure.
+
 ## Reproduction
 
 Run `node keep_dirichlet_mean_guard.mjs parameters/null-original-returns/keep/annulus-final.json OUTPUT.json` in `scripts/resume_980f70e5/` using the public original keep annular receipt SHA-256 `acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5`. It binds physical metric `c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159` and geometry `80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30`. The script uses scale $2^{120}$, all 13 signed support polynomials and the true derivative of the relative window. The directed numerators for the lower and upper $E$ and lower $q/r^2$ are respectively 1329298796253778888056190544979105956, 1334670055657993603006302746769795946 and 36854302443902281974054253180410316. The regenerated output SHA-256 is `cd4020d02d66f233d645180368be1e4d00f8d437a49468ab3e3449d941d4a1f3`. The physical 392-cell residual and spin guards are the R236 receipt b0063a4cf95c52a9ccdfed6861516b6670c1e564696b07f24d5b910cb8dc2e14.
