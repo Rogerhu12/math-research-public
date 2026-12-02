@@ -89,6 +89,19 @@ def main():
         except Exception as err:
             print(json.dumps(dict(event='optional_cap_rule_witness_not_completed',
                                   error_type=type(err).__name__)),flush=True)
+    if (a.stage in ('progress','finish') and a.mode=='cycle'
+            and label==f'serial-{a.case}-{a.level}-{run}'):
+        try:
+            helper=Path(__file__).with_name('amplitude_serial_small_c813950b.py')
+            if digest(helper)!='17e4a51e825e1978900ae8b50dbfd4c10d0ec00d48d4cfd42394ba73d3d13297':
+                raise ValueError('serial scalar summary differs from reviewed source')
+            from amplitude_serial_small_c813950b import summarize as serial_summary
+            count=serial_summary(a.out,a.case,a.level,run,label,a.mode)
+            print(json.dumps(dict(event='serial_native_scalar_summary',
+                                  accepted_steps=count)),flush=True)
+        except Exception as err:
+            print(json.dumps(dict(event='serial_native_scalar_summary_not_completed',
+                                  error_type=type(err).__name__)),flush=True)
     dest=task/'results'/'amplitude_c813950b'/'runs'/run/label
     dest.mkdir(parents=True,exist_ok=True)
     hashes={};expected_states={};copied=[]
