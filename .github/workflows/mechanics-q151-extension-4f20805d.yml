@@ -112,6 +112,9 @@ jobs:
       - name: Run the requested shell calculation
         id: solve
         timeout-minutes: 310
+        env:
+          HELD10_GH_TOKEN: ${{ github.token }}
+          Q151_PRIVATE_RULES_TOKEN: ${{ matrix.case == 'rules-refresh' && secrets.MR_TOKEN || '' }}
         run: |
           python - <<'PY'
           import json, os, subprocess, sys
@@ -141,6 +144,7 @@ jobs:
             ${{ runner.temp }}/q151-output/**/*.json
             ${{ runner.temp }}/q151-output/**/*.csv
             ${{ runner.temp }}/q151-output/**/*.json.gz
+            ${{ runner.temp }}/q151-output/**/*.png
           retention-days: 5
           if-no-files-found: ignore
       - name: Record source, output, and array hashes
@@ -197,7 +201,7 @@ jobs:
                           item['npy_raw_payload_sha256'] = members
                   except (ValueError, OSError, EOFError, zipfile.BadZipFile) as exc:
                       item['array_read_failure'] = type(exc).__name__
-              elif (p.suffix in ('.json', '.csv') or p.name.endswith('.json.gz')) and item['bytes'] < 1_000_000:
+              elif ((p.suffix in ('.json', '.csv') or p.name.endswith('.json.gz')) and item['bytes'] < 1_000_000) or (p.suffix == '.png' and item['bytes'] < 5_000_000):
                   target = dest / 'output' / rel
                   target.parent.mkdir(parents=True, exist_ok=True)
                   shutil.copyfile(p, target)
