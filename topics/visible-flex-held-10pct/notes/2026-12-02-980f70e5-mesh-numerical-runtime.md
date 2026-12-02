@@ -1,0 +1,9 @@
+# Mesh reconstruction: retain the original field under its numerical runtime
+
+Run46932497547 failed before the structural step because the reconstructed tensor had SHA256 `2fda12f6fdc09fbacc13b7493d448a3daec5051d87458e0000b4b3e6fedc944d`, instead of the defining original `f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170`. The failed result was preserved in artifact15634906402, ZIP SHA256 `d1873eb8eaa489d706eed88b2940cf7d4dd8f2c7dd5193afa8b552eec134ad14`.
+
+Reading both actual arrays showed identical field names, shapes, all metadata, material knots and radius jets. Only 1004 Cartesian jet words at eight radial nodes differed, with maximum absolute difference `9.367506770274758e−16`. These do not match the signed finite map definition, so the constructor correctly stopped. No expected SHA or original finite field was changed.
+
+The signed local construction uses CPython3.12.16, NumPy2.3.5, SciPy1.17.0 and Debian13/glibc2.41. The failed runner used the same Python and numerical package versions on Ubuntu24.04. To test the system numerical-runtime difference, the next run uses the official `python:3.12.16-slim-trixie` container, retains all mathematical source and data hashes, and explicitly records and checks the actual Python/libc versions. The tag was verified in the [official Python image manifest](https://github.com/docker-library/official-images/blob/master/library/python), which names source commit `3d7e95597e56a415d9e4abc0f15877e005d2cb2e` for that image family. Each output artifact retains the measured runtime.
+
+This is a reconstruction repair attempt, not a claim that the cause is already proved or that the new cloud run has returned. If it exposes further differences, the exact failed state stays available and the defining original inputs remain fixed. All actual mathematical refinement continues independently.

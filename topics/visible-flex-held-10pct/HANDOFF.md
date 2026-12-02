@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **3e81a4d6bdacc1837ab80b2a3adac03f1572079c**（本次推前实际pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库17:44 UTC真实pull至 **3ac7ba049c18a749c68dfb56305973ba51c0b688**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟18:35 UTC。
+公开读头 **59a1d65dbc2fc0c87fb0cbdbe6562cbfe59ee183**（本次推前实际pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库17:44 UTC真实pull至 **3ac7ba049c18a749c68dfb56305973ba51c0b688**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟18:35 UTC。
 
 根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB、普通MD<100KB；可重算证/数组/网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、逐次读头与来源保于[前H](https://github.com/Rogerhu12/math-research-public/blob/34b08060e6b10a121261f676407e0ecab8ea6008/topics/visible-flex-held-10pct/HANDOFF.md)及历史链，不重做已登记结论。
 
-本次续接重推规则读头（双README空差）：a5632ad25713a7e468e27670ed8d2e791af59671、6137217ba6607fa91a25406581e4f40afe3fd86a、26dc523292b9a1e67934569ff2864738bd2f3b11、c22efb24860ae723975c80d1fb5621bb92798a2b、b117d05867c078c0425bb8084622275f492dfbcb、7c3416080507698bcfba1c126c77f612fb03b3f6、f62e097b89bbcf8646b3080df49eda9850df8b5c、4106f372b17c52d53ee9954ec5757168049c2231、3e81a4d6bdacc1837ab80b2a3adac03f1572079c。
+本次续接重推规则读头（双README空差）：a5632ad25713a7e468e27670ed8d2e791af59671、6137217ba6607fa91a25406581e4f40afe3fd86a、26dc523292b9a1e67934569ff2864738bd2f3b11、c22efb24860ae723975c80d1fb5621bb92798a2b、b117d05867c078c0425bb8084622275f492dfbcb、7c3416080507698bcfba1c126c77f612fb03b3f6、f62e097b89bbcf8646b3080df49eda9850df8b5c、4106f372b17c52d53ee9954ec5757168049c2231、3e81a4d6bdacc1837ab80b2a3adac03f1572079c、59a1d65dbc2fc0c87fb0cbdbe6562cbfe59ee183。
 
 ## 1. keep完整闭族与真实空间精化
 
@@ -28,7 +28,7 @@ R208已公开c45b1d19：同一真实keep空间边完整Euclidean二jet的精确G
 
 旧fieldf51939c9…、g7dbece97…的16–256五档已公开。512原根/1152FJ/quad/物理完整返且核过；256→512坡差3.631643633039694e−8。1024 run46882221033完整art15632830389 ZIP a3362c41806d59b142d2ba9c62679615f5c5c4c787658ea3af7bd7aab43b1737，真实相邻512→1024坡差**2.1234386171631315e−9**、再降17.10265倍、非均二阶8.96581026864573e−12、恒等行0；原矩阵双重建一致。七档说明和verify_radial_physical_return.py待推，输出SHA8362399a…；不能误把完整回执的老baseline差叫相邻差。
 
-2048 run46905368935原根已成功；七个原144阶段继续。第三组在任何FJ前下载缺清单，重跑403；只恢复缺组的新入口已推d32a1e98，输入15633630774、原static15634070507，合并旧七组后原finish全物理，不重算成功根。缺组恢复run46932603740已启动；mesh run46932497547在重建f183 tensor的字节绑定失败，partial15634906402保全，正在对原数组定位，未冒成功。
+2048 run46905368935原根已成功；七个原144阶段继续。第三组在任何FJ前下载缺清单，重跑403；只恢复缺组的新入口已推d32a1e98，输入15633630774、原static15634070507，合并旧七组后原finish全物理，不重算成功根。缺组恢复run46932603740已启动；mesh run46932497547在重建f183 tensor的字节绑定失败，partial15634906402保全，已定位仅8径节点1004个Cartesian字差≤9.368e−16、其余输入全同；新入口用原Debian13/glibc2.41容器保持全部原hash重返，未冒成功。
 
 ## 3. a253原高径/高角
 
