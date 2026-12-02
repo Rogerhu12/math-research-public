@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R229](results/R229-four-cartesian-levels-on-the-original-fixed-polar-disk-through-018.md)：同一原宏度量上四个准确有理非旋转Cartesian层，在固定r₀至.018全环连续三次严格实降至3.306553e−16；接回全部真深窗/真cuff与四标记后完整内盘≤5.003e−12。源与所有常数公开，.018外端需真实接外帽。
+
 - [R228](results/R228-unclamped-thirteen-cell-core-on-the-original-fixed-polar-domain.md)：同g*真实非轴核跨全部13旧过渡窗及6接合窗，完整真cuff至第19节点≤7.885057e−11，严格小于旧同域真点≥1.978530e−10；全帽锥仍由R225外域控制，两原源码待宿主恢复补推。
 
 - [R227](results/R227-a-fixed-rotational-open-core-cannot-extend-the-normalized-keep-collar.md)：证明C²正K区域的空间唯一延拓，原真实有号系数排除R221实际分支与R209额外旋转开核共存；该约束并非固定g*或真平cuff的要求，已转向释放后的全域联解。
