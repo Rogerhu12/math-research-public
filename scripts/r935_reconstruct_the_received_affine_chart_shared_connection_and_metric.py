@@ -16,6 +16,7 @@ import numpy as np
 import r935_global_rational_Gauss_chart_and_full_time_Codazzi_operator as chart
 from r935_positive_common_metric_recovery_by_one_global_elliptic_operator import solve_common_elliptic
 from r935_longdouble_refined_meridian_and_rotation_fields import _json_numbers
+from r935_true_levi_civita_curvature_on_each_recovered_inverse_metric import result as levi_civita_read
 
 
 def digest(path):
@@ -43,6 +44,7 @@ def main(args):
     args.out.mkdir(parents=True,exist_ok=True)
     record=dict(identity=cfg["identity"],source_sha256=digest(Path(__file__)),summary_addresses=addresses,
                 affine_field_sha256=hit,affine_level=found[0]["level"],degrees=[],status="started",
+                elliptic_degrees_are_distinct_material_candidates=True,polar_extension_certified=False,whole_sphere_Gram_certified=False,
                 scope="Nodal spatial diagnostics and continuous-time Bernstein bounds on the archived cylinder. "
                       "The XYZ checks use the received affine sphere. The elliptic candidate has its own metric.")
     clock=monotonic_ns()
@@ -95,7 +97,7 @@ def main(args):
                 row["seed"]=checkpoint(tag+"-seed",M=seed["M"],dM=seed["dM"],basis=seed["basis"])
                 save("seed",dict(degree=degree,checkpoint=row["seed"]))
                 fields={}
-                opts={**opt,"common_connection":True,"recover_elliptic":False}
+                opts={**opt,"common_connection":True,"recover_elliptic":False,"retain_time_polynomials":True}
                 row["chart"]=chart.complete_read(ref,seed,opts,state_out=fields)
                 row["connection"]=checkpoint(tag+"-connection",**fields)
                 save("connection",dict(degree=degree,original=row["chart"]["nodal_continuous_time_round_Codazzi"],
@@ -114,11 +116,23 @@ def main(args):
                 def store_metric(level,coeff,state):
                     j=level["degree"]
                     output=checkpoint(tag+"-metric-"+str(j),coefficients=coeff,**state)
-                    row["elliptic_levels"].append({**level,"checkpoint":output})
+                    entry={**level,"checkpoint":output}
+                    row["elliptic_levels"].append(entry)
                     save("metric",dict(degree=degree,J=j,all_nodes=level["all_archived_material_nodes"],checkpoint=output))
+                    try:
+                        report,physical=levi_civita_read(ref,p,j,coeff,fields,state,
+                            int(opt.get("time_subdivisions",3)),max(1,int(opt.get("latitude_tile",4))))
+                        entry["same_G_connections"]=report
+                        if physical:
+                            entry["same_G_curvature_state"]=checkpoint(tag+"-true-LC-"+str(j),**physical)
+                    except Exception as exc:
+                        entry["same_G_connections"]=dict(status="partial",error=repr(exc),traceback=traceback.format_exc())
+                    save("same_metric_connections",dict(degree=degree,J=j,report=entry["same_G_connections"]))
 
                 solve_common_elliptic(ref,fields["Gamma"],fields["P"],opts,on_level=store_metric)
-                row["status"]="complete" if all("error" not in v for v in row["positions"]) else "partial"
+                positions_ok=all("error" not in v for v in row["positions"])
+                metrics_ok=all(v["same_G_connections"]["status"]!="partial" for v in row["elliptic_levels"])
+                row["status"]="complete" if positions_ok and metrics_ok else "partial"
             except Exception as exc:
                 row.update(status="partial",error=repr(exc),traceback=traceback.format_exc())
             save("degree",dict(degree=degree,status=row["status"],error=row.get("error"),traceback=row.get("traceback")))
