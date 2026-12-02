@@ -275,3 +275,5 @@
 - [实际 pinned 环带的精确周期度数一图](results/the-returned-pinned-harmonic-annulus-has-an-exact-degree-one-periodic-chart.md)：run46972623238完整45,790面及双rim/边/面积全过，末66b14280；只坐标同胚，未测phase或解决density。
 
 - [R938 完整直口状态的精确传输及真实非负边角校正](results/R938-an-exact-straight-port-transfer-and-a-physical-corner-corrector.md)：4d1b/270c已根核，唯一近源物理校正接口，未运行且不产生新I5搜索结论。
+
+- [真Frenet带的边界连接数为2，中心圈在任何含它的定向环面上本质](results/the-genuine-framed-ribbon-has-linking-number-two-and-an-essential-core.md)：46964155928实际全图与整同伦证明，解除真双rim拓扑前提，未替代共g或全时几何。
