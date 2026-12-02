@@ -114,6 +114,14 @@ jobs:
           sha256sum "$input"
           python "$input" --start "$RUNNER_TEMP/two-primary-fine.npz" --angles 144 --cut 69 --rate 1024 --time 12 --radial 128 --output "$RUNNER_TEMP/two-primary-bands.npz"
           sha256sum "$RUNNER_TEMP/two-primary-bands.npz"
+      - name: Restore the whole time-dependent bridge and retain the Cauchy bands on all checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_bridge.py"
+          sha256sum "$input"
+          python "$input" --parent "$RUNNER_TEMP/two-primary-fine.npz" --bands "$RUNNER_TEMP/two-primary-bands.npz" --spans 40 --modes 8 --time 12 --steps 14 --lsmr 140 --output "$RUNNER_TEMP/two-primary-bridge.npz"
+          sha256sum "$RUNNER_TEMP/two-primary-bridge.npz"
       - name: Prove all-phase true diameter and material bounds for the actual restored field
         if: env.TWO_PRIMARY_DISPATCH == 'canonical'
         shell: bash
