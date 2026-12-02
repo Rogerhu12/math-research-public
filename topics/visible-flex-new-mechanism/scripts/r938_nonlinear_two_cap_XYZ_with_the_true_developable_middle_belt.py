@@ -317,7 +317,7 @@ def initial_jets(u,y,c4,f4,c6,f6,f3):
 
 def physical(src,profile,sign,a,c4,f4,c6,f6,f3,t,u):
     ac=c4+sign*a*f4; fc=sign*f4
-    info,path,last,d=pair.third(src.label,profile,src.q,src.v,7e-12,ac,fc,sign*a*f3,sign*f3,c6+sign*a*f6,sign*f6,keep=True)
+    info,path,last,d=pair.third(src.label,profile,src.q,src.v,6e-13,ac,fc,sign*a*f3,sign*f3,c6+sign*a*f6,sign*f6,keep=True)
     y,xx,vv=initial_jets(u,sign*a,c4,f4,c6,f6,f3)
     er=np.column_stack((np.cos(u),np.sin(u),0*u)); e=np.column_stack((-np.sin(u),np.cos(u),0*u)); ez=0*e; ez[:,2]=1
     co=[np.cos(k*u)[:,None] for k in (2,4,6)]; sn=[np.sin(k*u)[:,None] for k in (2,4,6)]; cross=np.cross
@@ -339,7 +339,7 @@ def physical(src,profile,sign,a,c4,f4,c6,f6,f3,t,u):
             _,e2,_,l,m,nn,l0,n0,l4,m4,n4,*_=pair.jet.shape(p,-np.cos(b),sy,n,z[:10])
             e6=(-m*m4-l*n4/2-nn*l4/2)*p/sy; aa,ff,c,j=data[16:]
             return w*evolve(s,b,(m,nn,n0,m4,n4,ff/(2*p*p),e2-n*aa/sy**2,j/(6*p*p),e6-n*c/sy**2))
-        eq=solve_ivp(rhs,(0.,1.),y,method='DOP853',rtol=8e-11,atol=2e-12,max_step=1/8,dense_output=True)
+        eq=solve_ivp(rhs,(0.,1.),y,method='DOP853',rtol=1.5e-12,atol=3e-13,max_step=1/8,dense_output=True)
         if not eq.success: raise ValueError(eq.message)
         seg.append((start,start+w,lambda t,st=start,w=w,f=eq.sol:f((t-st)/w))); y=eq.y[:,-1]
     ad=last[1]; bd=last[3]; aa,ff,aa6,ff6=last[16:]; R=np.tan(d/2)
@@ -354,13 +354,28 @@ def physical(src,profile,sign,a,c4,f4,c6,f6,f3,t,u):
         dm=(ff-2*aa)/R**2-8*sum(c*(R**(2+2*i)-rho**(2+2*i))/(2+2*i) for i,c in enumerate(minus))
         l32=g*(dp-dm)/4; m32=g*(dp+dm)/4; n32=r2*(1+r2)**4*(c0+c1*r2)-l32
         return evolve(s,r,(m,-l,n0,-l4,-l4,m32,n32,-l6,-l6))
-    eq=solve_ivp(sphere,(0.,d),y,method='DOP853',rtol=8e-11,atol=2e-12,max_step=d/22,dense_output=True)
+    eq=solve_ivp(sphere,(0.,d),y,method='DOP853',rtol=1.5e-12,atol=3e-13,max_step=d/22,dense_output=True)
     if not eq.success: raise ValueError(eq.message)
     seg.append((src.polar,src.end,lambda t:eq.sol(t-src.polar))); ends=[s[1] for s in seg]
     vals=np.stack([seg[min(np.searchsorted(ends,x),len(seg)-1)][2](x) for x in t])
     p,z,h,sy,pp,zz=src.values(t); dts=np.stack([frames(state,pd*er+b*ez) for state,pd,b in zip(vals,h,sy)])
     xs=vals.reshape(len(t),6,-1,3)[:,3:]; end=eq.y[:,-1].reshape(6,-1,3)[3:]
     spreads=[float(norm(x-x.mean(axis=0)).max()) for x in end]
+    ux=[np.broadcast_to(e,(len(t),len(u),3))]; tt=[h[:,None,None]*er+sy[:,None,None]*ez]
+    freq=np.fft.fftfreq(len(u),1/len(u))[None,:,None]
+    for k in range(3):
+        ux.append(np.fft.ifft(np.fft.fft(xs[:,k],axis=1)*(1j*freq),axis=1).real/p[:,None,None])
+        tt.append(dts[:,k])
+    position_scales=[max(1.,float(norm(xs[:,k]).max())) for k in range(3)]
+    derivative=[max(1.,float(norm(du).max()),float(norm(dt).max())) for du,dt in zip(ux,tt)]
+    gram=[]
+    for k in (1,2,3):
+        coeff=lambda a,b:sum(dot(a[j],b[k-j]) for j in range(k+1))
+        raw=[float(np.max(abs(x))) for x in (coeff(ux,ux),coeff(ux,tt),coeff(tt,tt))]
+        scale=sum(derivative[j]*derivative[k-j] for j in range(k+1))
+        gram.append(dict(raw=raw,scale=scale,relative=max(raw)/scale))
+    info.update(raw_Gram_coefficients=gram,position_scales=position_scales,
+                relative_pole_spreads=[x/y for x,y in zip(spreads,position_scales)])
     trace=[]
     for x,vv0 in zip(xx,vv):
         h=[]
@@ -498,38 +513,95 @@ def main():
     if args.selection=='symmetric':
         options=[v for v in first['new_roots'] if v.get('status')=='verified numerically on same physical source'
                  and v.get('condition')=='cubic' and v['geometry']['scaled_curvature']<1 and v['geometry']['macro_lower']>.3]
-        if not options:
-            out['status']='no verified thick new symmetric cubic root in input'; flat.save(args.output,out); return
-        pick=min(options,key=lambda v:v['geometry']['scaled_curvature'])
-        row=np.array(pick['parameters']); beta=pick['beta']; sk=pick['fixed'][-1]; a=.1175
-        c4=sk['c4']; f4=f3=f6=0.
-        forced=pair.third('two',pr,row,beta,8e-12,c4,0.)
-        c6=-forced['R36_true']/sk['R6']; Dmax=pick['geometry']['D_upper']
-        tags=['two','two']; rows=[row,row]; betas=[beta,beta]
+        options.sort(key=lambda p:(abs(p['parameters'][0]-.44)+abs(p['parameters'][1]-.40529881403),abs(p['fixed'][-1]['cubic'])))
     else:
-        if not args.pair_summary or not args.expected_pair_sha: raise ValueError('provide actual paired receipt')
-        other=receipt(args.pair_summary,args.expected_pair_sha)
-        if args.expected_two_sha not in other['input_sha256']: raise ValueError('two material receipts disagree')
+        if not args.pair_summary or not args.expected_pair_sha: raise ValueError('provide both unequal-pair receipt fields')
+        other=receipt(args.pair_summary,args.expected_pair_sha); parents=other['input_sha256']
+        direct=args.expected_two_sha in parents
+        resumed=first.get('resumed_from') in parents and first.get('state',{}).get('sha256')=='fa98991ca9d887c74215f7970b5af5fe81c3be00163a8f16bfc39815a482322f'
+        if not (direct or resumed): raise ValueError('the underlying archived material table differs')
         options=[v for v in other['refined'] if v.get('status','').startswith('independent real cap')
                and v['initial_geometry']['physical_width'] and v['initial_geometry']['scaled_curvature']<1
                and v['initial_geometry']['macro_lower']>.3 and 'matched_third_fields' in v]
-        if not options:
-            out['status']='no verified thick physical unequal width in input'; flat.save(args.output,out); return
-        pick=min(options,key=lambda v:v['initial_geometry']['scaled_curvature']); w=pick['fixed_refinements'][-1]['width_solution']
-        a=w['half_width']; c4=w['coefficient4']; f4=w['flux4']; f3=w['flux3']
-        c6=pick['matched_third_fields']['waist6']; f6=pick['matched_third_fields']['flux6']
-        Dmax=pick['initial_geometry']['D_upper']; tags=pick['labels']; rows=list(map(np.array,pick['rows']))
-        betas=pick['fixed_refinements'][-1]['beta']; out['pair_source']=args.expected_pair_sha
-    sources=[Source(tag,pr,row,v,a) for tag,row,v in zip(tags,rows,betas)]
-    bases=[Basis(src,args.radial,args.order) for src in sources]; belt=Belt(a,c4,f4,c6,f6,f3); bound=10/Dmax
-    out.update(status='material fixed',labels=tags,rows=[r.tolist() for r in rows],beta=list(map(float,betas)),
-        half_width=a,centre_coefficients=[c4,f4,c6,f6,f3],source_seam_errors=[s.seam_error for s in sources],
-        D_upper=Dmax,true_curvature_limit=bound,waist_cutoff=belt.smax)
-    flat.save(args.output,out); J=[]; out['full_spatial_jets']=[]
-    for i,(basis,src) in enumerate(zip(bases,sources)):
-        g=Grid(basis,sampling(src,72,True),2*PI*np.arange(21)/21)
-        co,report=projection(g,pr,1-2*i,a,c4,f4,c6,f6,f3)
-        J.append(co); out['full_spatial_jets'].append(report); flat.save(args.output,out)
+        options.sort(key=lambda v:v['initial_geometry']['scaled_curvature']); out['pair_source']=args.expected_pair_sha
+    out['entry_trials']=[]; out['entry_tolerances']=dict(true_normalized_Robin=5e-7,relative_spatial_spread=5e-6,
+       true_relative_Gram_coefficients=5e-6,first_probe_Gram=1e-6,first_probe_spread_over_D=1e-7)
+    accepted=False
+    for pick in options:
+        entry={}; out['entry_trials'].append(entry)
+        if args.selection=='symmetric':
+            row=np.array(pick['parameters']); beta=pick['beta']; original_peak=row[1]
+            entry['archived']=[float(row[1]),float(beta)]; its=[]
+            for tol in (4e-12,5e-13,1.2e-13):
+                for it in range(2):
+                    def evaluate(r,b):
+                        zz=pair.new.exact(r,b,tol)
+                        return np.array([zz['R2'],zz['cubic']]),zz
+                    residual,st=evaluate(row,beta); mat=[]
+                    for axis,dx in ((0,1.4e-6),(1,5e-7)):
+                        ra=row.copy(); rb=row.copy(); va=vb=beta
+                        if axis==0: ra[1]+=dx; rb[1]-=dx
+                        else: va+=dx; vb-=dx
+                        mat.append((evaluate(ra,va)[0]-evaluate(rb,vb)[0])/(2*dx))
+                    correction=np.linalg.solve(np.stack(mat,axis=1),-residual); adj=correction/max(1.,norm(correction)/1e-4)
+                    its.append(dict(tol=tol,peak=float(row[1]),beta=float(beta),R2=float(residual[0]),
+                                    cubic=float(residual[1]),increment=adj.tolist()))
+                    row[1]+=adj[0]; beta+=adj[1]
+            entry['independent_local_Newton']=its
+            if abs(row[1]-original_peak)>4e-4:
+                entry['accepted']=False; entry['reason']='left recorded local root'; flat.save(args.output,out); continue
+            entry['fixed_material_repeat']=[pair.new.exact(row,beta,tol) for tol in (3e-10,4e-12,1.2e-13)]
+            sk=entry['fixed_material_repeat'][-1]; a=.1175; c4=sk['c4']; f4=f3=f6=0.
+            forced=pair.third('two',pr,row,beta,7e-13,c4,0.)
+            c6=-forced['R36_true']/sk['R6']; geo=pair.new.geometry(row[None],np.array([beta]),4096)
+            Dmax=float(geo['D_upper'][0]); entry['reevaluated_initial_geometry']={k:float(x[0]) for k,x in geo.items()}
+            tags=['two','two']; rows=[row,row]; betas=[beta,beta]
+        else:
+            w=pick['fixed_refinements'][-1]['width_solution']; a=w['half_width']; c4=w['coefficient4']; f4=w['flux4']; f3=w['flux3']
+            c6=pick['matched_third_fields']['waist6']; f6=pick['matched_third_fields']['flux6']
+            Dmax=pick['initial_geometry']['D_upper']; tags=pick['labels']; rows=list(map(np.array,pick['rows']))
+            betas=pick['fixed_refinements'][-1]['beta']; entry['archived']=pick['indices']
+        sources=[Source(tag,pr,row,v,a) for tag,row,v in zip(tags,rows,betas)]
+        bases=[Basis(src,args.radial,args.order) for src in sources]; belt=Belt(a,c4,f4,c6,f6,f3); bound=10/Dmax
+        entry.update(labels=tags,rows=[r.tolist() for r in rows],beta=list(map(float,betas)),
+            half_width=a,centre_coefficients=[c4,f4,c6,f6,f3],source_seam_errors=[s.seam_error for s in sources],
+            D_upper=Dmax,true_curvature_limit=bound,waist_cutoff=belt.smax)
+        flat.save(args.output,out); J=[]; entry['full_spatial_jets']=[]; entry['forced_compatibilities']=[]
+        gates=[]
+        if args.selection=='symmetric':
+            gates+=[float(geo['scaled_curvature'][0])<1,float(geo['macro_lower'][0])>=.3]
+        for i,(basis,src) in enumerate(zip(bases,sources)):
+            sign=1-2*i; q=src.q; v=src.v; tag=tags[i]; cov=[]
+            for tol in (5e-11,7e-13):
+                sc=pair.exact(tag,pr,q,v,tol,c4+sign*a*f4,sign*f4)
+                th=pair.third(tag,pr,q,v,tol,c4+sign*a*f4,sign*f4,sign*a*f3,sign*f3,c6+sign*a*f6,sign*f6)
+                r2=sc['R2']; a2=sc['sphere_A2']; r4=sc['R4forced']; a4=sc['sphere_A4_part']
+                rel=[abs(r2)/(1+2*abs(a2)+abs(r2-2*a2)),abs(r4)/(1+4*abs(a4)+abs(r4-4*a4)),
+                    abs(th['R32_true'])/(1+2*abs(th['A32'])+abs(th['F32'])+abs(th['regular_disk_Robin'])),
+                    abs(th['R36_true'])/(1+6*abs(th['A36'])+abs(th['R36_true']-6*th['A36']))]
+                cov.append(dict(tol=tol,relative=rel,raw=[r2,r4,th['R32_true'],th['R36_true']],third=th))
+            entry['forced_compatibilities'].append(cov)
+            g=Grid(basis,sampling(src,72,True),2*PI*np.arange(21)/21)
+            co,report=projection(g,pr,sign,a,c4,f4,c6,f6,f3); J.append(co)
+            ji=report['true_cubic_disk']; true_a=belt.c*min(.001,belt.smax/3)
+            weighted=sum(true_a**k*max(rr['raw']) for k,rr in enumerate(ji['raw_Gram_coefficients'],1))
+            ps=sum(true_a**k*x for k,x in enumerate(report['physical_pole_spreads'],1))/Dmax
+            report.update(normalized_probe_amplitude=true_a,raw_jet_Gram_at_probe=weighted,raw_jet_spread_at_probe_over_D=ps)
+            entry['full_spatial_jets'].append(report)
+            gates.extend([max(cov[-1]['relative'])<=5e-7,
+                max(abs(u-w) for u,w in zip(cov[0]['relative'],cov[-1]['relative']))<=5e-7,
+                max(ji['relative_pole_spreads'])<=5e-6,max(x['relative'] for x in ji['raw_Gram_coefficients'])<=5e-6,
+                weighted<=1e-6,ps<=1e-7])
+            flat.save(args.output,out)
+        accepted=all(gates); entry['accepted']=accepted; flat.save(args.output,out)
+        print(json.dumps(dict(actual_entry=entry['beta'],accepted=accepted,upper_raw=entry['forced_compatibilities'][0][-1]['raw'],
+          upper_spread=entry['full_spatial_jets'][0]['physical_pole_spreads'])),flush=True)
+        if accepted: break
+    if not accepted:
+        out['status']='no candidate traversed the full spatial and true Robin entry tests'
+        out['elapsed_ns']=time.perf_counter_ns()-start; flat.save(args.output,out); return
+    out.update(status='entry checked on frozen material',labels=tags,rows=[r.tolist() for r in rows],beta=list(map(float,betas)),
+       half_width=a,centre_coefficients=[c4,f4,c6,f6,f3],D_upper=Dmax,waist_cutoff=belt.smax)
     J=np.concatenate(J,axis=1); J=np.column_stack((J,np.zeros((3,4))))
     scale=max(2.,max(np.max(abs(j))**(1/(i+1)) for i,j in enumerate(J)))
     def anchor(s):
