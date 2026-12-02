@@ -1,0 +1,108 @@
+{
+  "request": {
+    "schema": 1,
+    "request_id": "c813950b-native-retry-H150-h060-L12-a30-formal-first",
+    "source_ref": "84454bd3208850ce73edf7686bcb82398c504cc6",
+    "parent_run_id": 46932471762,
+    "parent_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+    "artifact_id": 15644268669,
+    "artifact_name": "q151-amplitude-c813950b-H150-h060-P-F24-L12x16-a30-46932471762",
+    "artifact_zip_sha256": "43bdc66ee3e4e854e7556d81e6700e6300b01374ed90d7cc5090fe93ec28dc09",
+    "case_id": "H150-h060",
+    "level": "P-F24-L12x16",
+    "alpha_deg": 30,
+    "parent_parameter_file": "amplitude_batch_c813950b.json",
+    "native_newton_after": 2,
+    "native_polish_max_steps": 12,
+    "native_tolerance": 2e-05,
+    "lanes": [
+      {
+        "direction": "from_A",
+        "receipt": "H150-h060_P-F24-L12x16_a30_from_A.json",
+        "receipt_sha256": "4b6f0a26536744c1abc47fda788bd11d0ba3ad7cfb0d74e7a5152df1c0f928cd",
+        "accepted_fractions": [
+          0.95,
+          0.9,
+          0.85,
+          0.7,
+          0.6,
+          0.5,
+          0
+        ],
+        "failed_states": [
+          {
+            "fraction": 1,
+            "sha256": "65f929debc1ac75299688ac9bfa44c411181aa5d5dbeb274714fff227da435a7"
+          },
+          {
+            "fraction": 0.8,
+            "sha256": "457989b4e8560ec0c704755d0bc29efb78a76b44ddd1734f975c16a55e17d248"
+          },
+          {
+            "fraction": 0.4,
+            "sha256": "85118fa0e6970ff79de1120199f2a1c97697410a26959a1c0494865365c505ad"
+          },
+          {
+            "fraction": 0.3,
+            "sha256": "5e18df6648f654b868b48134a8c34c3fea8a337866ee20f5946b1eee75ed6b30"
+          },
+          {
+            "fraction": 0.2,
+            "sha256": "f7c0f81c38293c0ea9b02f5a592da2c38dbe276618163b733510fd309cf1861b"
+          },
+          {
+            "fraction": 0.1,
+            "sha256": "7316d177a9a2dc6dc928739baba8cb6f680d8f89afa949d00aece84ee595965e"
+          }
+        ]
+      },
+      {
+        "direction": "from_B",
+        "receipt": "H150-h060_P-F24-L12x16_a30_from_B.json",
+        "receipt_sha256": "9f7647120ab16db1e77a3cc0fc6edb128c2fc789becf3a7b508f377fdee4b847",
+        "accepted_fractions": [
+          0,
+          0.5,
+          0.6,
+          0.7,
+          0.85,
+          0.9,
+          0.95
+        ],
+        "failed_states": [
+          {
+            "fraction": 0.1,
+            "sha256": "8401e4037b20a432171d15352d81d67355e8bd7eaf1ffb6f1f616b1455356dbb"
+          },
+          {
+            "fraction": 0.2,
+            "sha256": "d07d13088b4c75e544fd8a7c723e92650bba3070bf8f4da256a6d280577a7799"
+          },
+          {
+            "fraction": 0.3,
+            "sha256": "db36bcd2fd2c0a2512079ae011cf1892f3b1be28b16d00bb1d9ae04d77104fbf"
+          },
+          {
+            "fraction": 0.4,
+            "sha256": "8ca46b12c598fb60cade7b8d9e220b94fc60f19cfbdac6145ab7357c8ed05a99"
+          },
+          {
+            "fraction": 0.8,
+            "sha256": "c9078ed12d0856a2a5958880bfff2e715e9bf1d9f3e9702ef04f444a948a03a0"
+          },
+          {
+            "fraction": 1,
+            "sha256": "51fd44c33ba899ad4a1f14a9567ede24fea6e4c1d1e10b1226fecddf64835651"
+          }
+        ]
+      }
+    ]
+  },
+  "launch": {
+    "request_id": "c813950b-native-retry-H150-h060-L12-a30-formal-first",
+    "request_sha256": "7b83230fe55a9137aa7aa27635e07d083e50791ff58f85e848a111d23793378b",
+    "qa_run_id": "46933018738",
+    "qa_receipt_sha256": "48b4e81a8f69808a7e2b089a2d39e996840484e154aba79902847507900b0554"
+  },
+  "tool_sha256": "fe5ce5af10c56497012aca7e1cb492e19e0ed922f13811f94d0c8aab1b3e34a1"
+}
