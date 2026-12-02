@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "support": "a0551daba6345e4594edaac454987025e4817c9e89a8f469fb6708daed6ab626",
+    "raw": "9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7",
+    "physical": "83686ff61f197e6f0eb7e41e383d18197f0573e98b4227aed56036d105951870",
+    "fixed": "8653df55c241b30f7bab14d0441816e6e0b60a20d4eb296ec9ea8e80c5a1b77b"
+  },
+  "controls": {
+    "c2": "0x1.17d15f73d846ep-14",
+    "c4": "0x1.761c1cd37c77bp-20",
+    "c6": "-0x1.23bcf52fd2a44p-22",
+    "c8": "0x1.672da98c7f6e8p-22",
+    "c10": "-0x1.10cb99b9f6b46p-21",
+    "c12": "-0x1.28c2b45b90ed8p-21",
+    "c14": "-0x1.7e69d68ee2ab3p-22",
+    "c16": "-0x1.4c9a1c8702059p-20",
+    "c18": "-0x1.63ddb65654befp-23",
+    "c20": "0x1.ded52b92d29f6p-23",
+    "c22": "0x1.b8c628a60d716p-22",
+    "c24": "0x1.680598edb27fap-24",
+    "z2": "0x1.a028a3df9fe15p-21",
+    "z4": "0x1.bb4fb04e4150fp-24",
+    "z6": "-0x1.93a3f50c22a1ep-26",
+    "z8": "0x1.bcd2e727e4c71p-28",
+    "z10": "0x1.df72ee1af5f47p-32",
+    "z12": "0x1.221b3cad488c1p-28",
+    "z14": "0x1.9685dc30585b0p-29",
+    "z16": "0x1.1d2d2b5f33f69p-33",
+    "z18": "-0x1.a2c4cad8db635p-33",
+    "z20": "-0x1.460a3b6eed792p-33",
+    "z22": "-0x1.90fa8fa3847b6p-32",
+    "z24": "-0x1.410019aff1705p-32"
+  },
+  "order": 12,
+  "radial": 160,
+  "cut_hex": "0x1.984e289359ef9p+0",
+  "gap_floor": 0.2994,
+  "description": "Physical input perturbations of the K12 full shoulder with the original interior resolved at each accepted endpoint change."
+}
