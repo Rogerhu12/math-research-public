@@ -1,9 +1,9 @@
-name: q151 c813950b free-shell step timing
+name: q151 c813950b proper-body-frame registration
 on:
   push:
     paths:
       - .github/workflows/mechanics-q151-amplitude-perf-c813950b.yml
-      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_perf_c813950b.py
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_frame_c813950b.py
   workflow_dispatch:
 permissions:
   actions: read
@@ -38,22 +38,22 @@ jobs:
         run: |
           python -m pip install -r "$TASK_DIR/requirements.txt"
           python "$TASK_DIR/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
-      - name: Time tangent assembly and one neighboring load increment
+      - name: Register prescribed shapes and verify the production predictor
         run: |
-          python "$TASK_DIR/scripts/amplitude_perf_c813950b.py" --cache "$RUNNER_TEMP/q151-cache" --mesh "$MESH" --out "$RUNNER_TEMP/timing.json"
+          python "$TASK_DIR/scripts/amplitude_frame_c813950b.py" --cache "$RUNNER_TEMP/q151-cache" --mesh "$MESH" --out "$RUNNER_TEMP/body-frame.json"
       - name: Preserve numerical receipt
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if test -f "$RUNNER_TEMP/timing.json"; then
+          if test -f "$RUNNER_TEMP/body-frame.json"; then
             python - <<'PY'
           import base64, json, os
           from pathlib import Path
           p = Path(os.environ['RUNNER_TEMP'])
-          payload = dict(message='Record free-shell step timing '+os.environ['GITHUB_RUN_ID'], branch='main',
-                         content=base64.b64encode((p/'timing.json').read_bytes()).decode())
+          payload = dict(message='Record prescribed shape registration '+os.environ['GITHUB_RUN_ID'], branch='main',
+                         content=base64.b64encode((p/'body-frame.json').read_bytes()).decode())
           (p/'payload.json').write_text(json.dumps(payload))
           PY
-            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$TASK_DIR/results/amplitude_c813950b/audits/timing-$MESH-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.json" --input "$RUNNER_TEMP/payload.json" --silent
+            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$TASK_DIR/results/amplitude_c813950b/audits/frame-$MESH-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.json" --input "$RUNNER_TEMP/payload.json" --silent
           fi
