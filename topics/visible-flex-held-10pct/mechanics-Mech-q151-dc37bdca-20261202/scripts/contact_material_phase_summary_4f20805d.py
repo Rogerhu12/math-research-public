@@ -8,6 +8,12 @@ import math
 from pathlib import Path
 
 
+BASE = Path(__file__).resolve().parent.parent
+DEFAULT_PRODUCER_RECEIPT = BASE/"results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json"
+PRODUCER_RECEIPT_SHA256 = "fe008cf28e117a5441d3ad7a35757a8094106a7d556f744d15ca55b00067bdef"
+FIELD_INPUTS = ("15391484434/tensor.npz", "15391678210/cap-field.npz", "joined/cartesian-cap-basis.npz")
+
+
 def read(path):
     def invalid(text):
         raise ValueError("Non-finite JSON constant: " + text)
@@ -21,6 +27,25 @@ def digest(path):
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def verify_producer(path, actual, observed_source):
+    checksum = digest(path)
+    require(checksum == PRODUCER_RECEIPT_SHA256, "Original held-cycle producer receipt SHA-256 differs")
+    receipt = read(path)
+    require(str(receipt["run_id"]) == str(observed_source["run_id"]) and
+            receipt["case"] == "contact-h060-compliant-free-L1" and
+            receipt["source_sha"] == observed_source["commit"] and receipt["solver_step"] == "success",
+            "Producer identity differs")
+    for key, member in (("cycle_sha256", "cycle.json"), ("states_sha256", "states.npz")):
+        require(actual[key] == receipt["outputs"][member]["sha256"], "Different held-cycle source member: " + member)
+    wanted = {name:receipt["source_fields_sha256"][name] for name in FIELD_INPUTS}
+    require(actual["geometry_input_sha256"] == wanted,
+            "Material reader geometry hashes differ from the three original producer inputs")
+    return dict(file=str(path), sha256=checksum, run_id=receipt["run_id"], case=receipt["case"],
+                source_commit=receipt["source_sha"], source_request_sha256=receipt["request_sha256"],
+                checked_geometry_sha256=wanted, cycle_sha256=actual["cycle_sha256"],
+                states_sha256=actual["states_sha256"])
 
 
 def compare(a, b, tolerance=.02, quiet=1e-12):
@@ -75,6 +100,8 @@ def main():
     p.add_argument("--observed", required=True, type=Path)
     p.add_argument("--phase-reference", required=True, type=Path)
     p.add_argument("--parameters", type=Path)
+    p.add_argument("--producer-receipt", type=Path, default=DEFAULT_PRODUCER_RECEIPT,
+                   help="immutable original L1 Actions run.json")
     p.add_argument("--out", required=True, type=Path)
     p.add_argument("--csv", required=True, type=Path)
     args = p.parse_args()
@@ -86,6 +113,7 @@ def main():
                 "geometry_input_sha256", "physical_parameters"):
         require(uniform[key] == source[key], "Readback parent differs: " + key)
     original = observed["source"]
+    producer = verify_producer(args.producer_receipt, source, original)
     require(source["source_model_sha256"]["free_shell_4f20805d.py"]
             == original["frozen_free_shell_sha256"], "Original affine source mismatch")
     par = source["physical_parameters"]
@@ -107,7 +135,7 @@ def main():
         session="Mech-q151-4f20805d-20261202",
         scope="Fixed saved polar-release fields; no equilibrium solve or projection.",
         variation=source["variation"], relative_tolerance=.02,
-        provenance=dict(parent=original, cycle_sha256=source["cycle_sha256"],
+        provenance=dict(parent=original, producer_receipt=producer, cycle_sha256=source["cycle_sha256"],
             states_sha256=source["states_sha256"],
             original_affine_map_sha256=source["source_model_sha256"],
             geometry_input_sha256=source["geometry_input_sha256"],
