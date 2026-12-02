@@ -3,16 +3,17 @@
   "source_commit": "35d09a8d730818043f149199180749458065579e",
   "label": "serial-H150-h060-P-F24-L24x32-46949320372",
   "stage": "progress",
-  "at_utc": "2026-12-02T21:37:37.143902+00:00",
+  "at_utc": "2026-12-02T21:40:43.120631+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_checkpoint.json": "8f0ec12939020a70cc1f561c00a98aded76a47f7ace42fbb3336046d5c699685",
-    "H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_forward.json": "88e468564189a81a23a4117dbea9308450aef221a435444db6880d4009abc05d",
-    "progress.json": "96a2de400aefb269cb0d3ed6aa7a4206fa809ef708c7f24a9d14763358ba957d",
-    "serial_native_accepted_small.json": "93fff3978f5aff081b4dd0001ea59217888dfd8fe77cf65a44f88323639d2346",
+    "H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_checkpoint.json": "e21d29d442d39fc8d761062a2f032449c72b424513934c889f7d2a4120f4f296",
+    "H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_forward.json": "ec06e79e85ae67d5d570da75e2b68cf2e163dc9d959969e1626744c8e5d95ddb",
+    "progress.json": "68888823fe7a5e1f3038679ed31ac008b677326cf175fdc301f5d955944f7d7a",
+    "serial_native_accepted_small.json": "1e197eb284a475bf2f01d1eeeba2e02f56f8ff0bd1aca75126c0abd84a2b793d",
     "states/H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_0000_forward_a0.0000000000.npy": "ed221790a503f9931c664ae6e98f9689a9d8a4fd0c7f2bac3c9dc1eb719aea0d",
-    "states/H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_0001_forward_a7.5000000000.npy": "da8540637931c8344c505eb194a04a7cf7b820fca1b6b20d5f298ec71ae0f0ab"
+    "states/H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_0001_forward_a7.5000000000.npy": "da8540637931c8344c505eb194a04a7cf7b820fca1b6b20d5f298ec71ae0f0ab",
+    "states/H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_0002_forward_a15.0000000000.npy": "b53996df2be232abaaa0f2907a1cf4200c5611ed8895f6e72788c873162f6816"
   },
   "copied_small_files": [
     "H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_checkpoint.json",
