@@ -190,3 +190,5 @@
 - **2026-12-02 / 非度量共同联络的真实全局位置与统一Gram界已证明**：[GL3两极发展、粘合与精确Hodge部分](results/R935-actual-sphere-positions-before-exact-metricity-of-the-common-connection.md)，8962b536经root逐式复核。只用G一阶导数、全连接曲率及metricity；明确C³时间拓扑使Y在C²连续。此为充分误差估计，不声称已有合格g或实际全时嵌入。
 
 - **2026-12-02 / 两独立实际计算的第五与有限缝失配吻合**：[同g同幅的物理归一化和三档原值](notes/2026-12-02-R938-the-measured-fifth-Robin-predicts-the-finite-polar-seam-flux.md)。2aΦ关系为代数恒等；两官档在.0005的fine第五预测相对差.000206是浮点诊断，不是rigorous exclusion或有限余项界。无新计算费用。
+
+- **2026-12-02 / 正reach闭面的相对Ck平滑及sharp liminf reach已证明；真内带逐点不变、normal单图同胚、D收敛。未替代原皮厚度/真领或全Killing。** [完整证明](results/relative-smoothing-preserves-the-sharp-liminf-of-reach-on-a-true-ribbon.md)，5c1222cc经root独立审查，未运行新科学。

@@ -56,3 +56,5 @@ cap接真实第五、规范锥口、新full l/m/n有限方程；exact接完整�
 2026-12-02 18:28:08 UTC：旧46933736779科学0的重复publisher仍无runner，其会话级concurrency阻住另一暂存分支。将native同步的concurrency限定到实际staged branch；同branch继续串行，跨branch各自真pull --rebase及NFF立重试，避免旧冗余队列锁住每小时pull。此为同步恢复，不改科学/README校验/QUEUE校验/授权/无force；下一真实收据再更新pull记录，当前仍17:37。
 
 8d6541最终full三形源已root/exact交叉审通过，首次three-form-finite-cap核签fixed17官档及frozen_common；先独立DOP真首场与Cartesian变分，再分段Chebyshev全l/m/n+Gauss，不除l。只检0至.0015小幅、同幅三档、全角两缝/真实XYZ与第五a⁴项，不把变chart当消掉旧g障碍；先存所有实际态供新材料复用。
+
+[相对平滑定理已完整证明](results/relative-smoothing-preserves-the-sharp-liminf-of-reach-on-a-true-ribbon.md)：正reach的C1,1闭面可在真Ck内紧带逐点保持而Ck化，D连续且liminf reach≥原R。原skin reach假设及精确真带必须先有，同g不会由普通平滑自动保住。

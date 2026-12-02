@@ -77,3 +77,5 @@ ff0c11b2的首次三个独立规范锥口已配好actual global46929729200官档
 [第五Robin准确预测有限polar缺口](notes/2026-12-02-R938-the-measured-fifth-Robin-predicts-the-finite-polar-seam-flux.md)：在核对的同g同首幅归一化下，2aΦ为物理Robin；fine .0005扣同层零幅与R5a⁴/2相对差.000206。保留高阶非严格/有限余项未知范围；新的full三形对原g仅作独立算子和第五诊断，真正完整族仍须改变输入、消高阶并通过有限空间方程。
 
 最终8d6541的首次full三二型算子已双审：以核签fixed17/frozen_common恢复同一g，独立真首二形与XYZ变分、完整Gauss/两Codazzi、全角柱腰及球盘三分量缝，实际Cartesian/极jets另验。原g仅作0至.0015的算子和已测第五障碍诊断，后续必须换兼容材料；扣零幅并不自动扣除残留a²项，真实序列另判。
+
+[正reach闭面的相对Ck平滑及sharp liminf reach已证明；真内带逐点不变、normal单图同胚、D收敛。未替代原皮厚度/真领或全Killing。](results/relative-smoothing-preserves-the-sharp-liminf-of-reach-on-a-true-ribbon.md) 相对平滑定理已完整证明：正reach的C1,1闭面可在真Ck内紧带逐点保持而Ck化，D连续且liminf reach≥原R。原skin reach假设及精确真带必须先有，同g不会由普通平滑自动保住。
