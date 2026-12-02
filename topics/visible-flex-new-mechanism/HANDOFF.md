@@ -53,6 +53,8 @@ dabcef17新双rim定理根/exact核过：假设真core在两torus均nonseparatin
 
 e336fa42面积矩/site正伴随完整稿已根/exact双审：真实cut两场自由点/周期lift/phase与capacity/物理2UE/site链式均保；共享XYZ合力而两rim势场仍独立。PL密度另带双图非共形e±(d0+dt)，不冒光滑Λ。暂无新大扫描/科研入口。
 
+f5e3a4d整肩有向曲率完整稿已根核：真implicit切平面两张2×2 PSD恰等价|κ|≤1/ρ，不需二阶root导；dual残差圈真最优a和S，完整归一Gibbs的head/tail协方差给Loewner Hess界，逐s/u盒带frame/根/舍入误差核。中央真带及未改entropy面分别覆盖，远normal-ray另门。只有证明、无新science/pass；实际local/graft态仍待。
+
 ## 分工与继续
 
 cap接最终signed/三口/全三形；exact交叉审signed、接实际affine及共同Γ；constructive接local→entropy→真肩/全reach→共同g；root读新官返、核稿/合并/同步/推送。每一真实新结论立记收费/输入/限制并推；旧R520/H118/H116/H101/Cubic/R940等按open和归档持续，全部完成前无收尾。

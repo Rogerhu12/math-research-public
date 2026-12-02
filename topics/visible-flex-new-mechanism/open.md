@@ -139,3 +139,6 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 
 
 2026-12-02 19:50:04 UTC：[e336fa42面积矩/site伴随](results/the-moving-area-coefficients-and-site-adjoint-on-the-physical-cut.md)已双审。实际实现须同一真实cut/节点/物理mark、复协向量共轭相位、固定连续circle lift、共享XYZ力合并而rim势场自由度不合并，并做真正重求状态的两侧差分和两级dot检。有限矩匹配仍需控制PL非共形张量/全高模/几何误差或换真光滑曲率矩证；无需为了读JT重跑22bump。
+
+
+2026-12-02 20:05:02 UTC：[整肩有向曲率定理](results/a-two-dimensional-interval-curvature-test-for-the-true-entropy-graft.md)已根全文核。未来实际graft行应以真Frenet盒和参数interval-Newton包根，完整归一Gibbs两点协方差的Loewner界圈两张真实2×2曲率矩。仅全cover两sign PSD且中央/未改区域各自过界才给全曲率；远法向碰撞另验。点wise有向负二次型才算反例，盒下界负只是未决，可保frontier续做，样本κ不能顶替。

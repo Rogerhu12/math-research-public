@@ -242,3 +242,6 @@
 ## 2026-12-02 19:50:04 UTC：移动面积矩到真实站点形控的正伴随
 
 [完整推导](results/the-moving-area-coefficients-and-site-adjoint-on-the-physical-cut.md)从已保存的物理annulus/cut关系写出H Dirichlet和p有周期lift的全自由角场方程，保留CA/L²尺度、旋转相位及两rim点条件。两个椭圆伴随精确给物理点梯度，再由熵envelope与真正隐函数根传播到全部站点；真保护带上的影响逐站精确抵消。论文同时给出有限三角形quadrature误差及两张PL图非共形剪切的双边Gram因子，区分有限图与连续光滑度量。纯推导，无未测共同g或新大计算。
+
+
+- **2026-12-02 / 全肩曲率的完整有向判据已证明**：[真entropy接入的两维区间曲率检验](results/a-two-dimensional-interval-curvature-test-for-the-true-entropy-graft.md)给出不含root二阶导的精确2×2 PSD式、强凸dual余界、全归一Gibbs尾协方差、真frame/根盒和全覆盖通过/点反例/未决三种结论。它接已有全normal-ray定理，但尚无实际全肩计算通过，不把接入前reach转借。
