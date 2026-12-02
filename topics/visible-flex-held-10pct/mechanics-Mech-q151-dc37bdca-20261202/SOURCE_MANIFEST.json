@@ -416,13 +416,13 @@
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
       "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
       "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-      "executor_status": "Local executor recovered about 18:58 UTC, then became unavailable again about 19:18 UTC. Public/private actual pulls and two CLI pushes completed in the recovered interval. Existing cloud mechanics continue; bounded text API preservation is used only during the outage.",
+      "executor_status": "Local executor is still unavailable at the 20:32 UTC probe, after the 19:18 UTC outage. Public cloud receipt jobs continue their actual pull/rebase and root-README checks; local public/private pulls cannot yet be retried. API rule reads are explicitly separate from git pulls.",
       "private_clone": "blob:none retry using tree:0; read only, no edits",
       "accepted_new_results": [],
       "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
       "private_latest_actual_pull": "199e5cb57b0efd930e2d160f17522f927e17b40e",
       "public_latest_actual_pull": "d77ca93a80529a21db8cb850d4a5e5e1d9deb883",
-      "root_readme_checked_utc": "2026-12-02T19:40:00Z",
+      "root_readme_checked_utc": "2026-12-02T20:32:11Z",
       "final_control": {
         "body_frame": "polar_caps",
         "gauge_n_angle": 1024,
@@ -441,7 +441,36 @@
         "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
         "parameters": "parameters/amplitude_batch_c813950b.json",
         "physical_jobs": 72,
-        "status": "Five physical jobs observed in progress by 19:40 UTC; other jobs remain queued under their frozen source. All 26 H150/.6/30 L24 corrected states pass the gradient tolerance in the interim correction history; final saved-field inertia/peak and spatial gates remain pending. L12 retains 12 states needing residual continuation."
+        "status": "H150/.6/30 paths completed on both original spaces; the existing fourteen qualified pairs already fail spatial convergence. Other frozen jobs continue. Final solver success is not physical acceptance.",
+        "completed_example": {
+          "case": "H150-h060",
+          "alpha_deg": 30,
+          "levels": [
+            "P-F24-L12x16",
+            "P-F24-L24x32"
+          ],
+          "records_per_level": 26,
+          "L12_native_pass": 14,
+          "L24_native_pass": 26,
+          "spatial_gate": "failed",
+          "gate_file": "results/amplitude_c813950b/official_h060_a30_original_space_gate.json",
+          "qualified_pair_total_energy_relative_difference_pct": [
+            2.055033402466147,
+            3.1142902487080746
+          ],
+          "artifacts": [
+            {
+              "id": 15644268669,
+              "level": "P-F24-L12x16",
+              "zip_sha256": "43bdc66ee3e4e854e7556d81e6700e6300b01374ed90d7cc5090fe93ec28dc09"
+            },
+            {
+              "id": 15647780086,
+              "level": "P-F24-L24x32",
+              "zip_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285"
+            }
+          ]
+        }
       },
       "radial_folds": {
         "run_id": 46933018738,
@@ -556,29 +585,218 @@
         "scope": "One actual saved native field; no new equilibrium. Five h values are constitutive re-evaluations, not five relaxed branches."
       },
       "native_serial_cycles": {
-        "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
         "protocol": "Each accepted predecessor is native stationary and stable for the orientation ray, with exact saved-state parent hashes and a shared 180-degree turning state.",
         "runs": [
           {
-            "run_id": 46948623547,
+            "request_id": "c813950b-native-cycle-H150-h060-L12-s075-first",
+            "case_id": "H150-h060",
             "level": "P-F24-L12x16",
+            "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
             "launch_commit": "b5ab982d9558f1fef90572a835f8dc1360963cc0",
-            "case": "H150-h060",
-            "step_deg": 7.5,
-            "status_at_1942_utc": "in_progress; frozen sources and trajectory software checks passed"
+            "run_id": 46948623547,
+            "observed_status": "in_progress"
           },
           {
-            "run_id": 46949320372,
+            "request_id": "c813950b-native-cycle-H150-h060-L24-s075-first",
+            "case_id": "H150-h060",
             "level": "P-F24-L24x32",
+            "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
             "launch_commit": "35d09a8d730818043f149199180749458065579e",
-            "case": "H150-h060",
-            "step_deg": 7.5,
-            "status_at_1942_utc": "queued"
+            "run_id": 46949320372,
+            "observed_status": "queued"
+          },
+          {
+            "request_id": "c813950b-native-cycle-H150-h010-L12-s075-strict-first",
+            "case_id": "H150-h010",
+            "level": "P-F24-L12x16",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "153eb76a9717cdf0bf3d66592793ef4999da0f44",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962832362,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-H150-h010-L24-s075-strict-first",
+            "case_id": "H150-h010",
+            "level": "P-F24-L24x32",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "7a808f6ee05c112e054afef4b816675f2542c39c",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962837848,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-H150-h020-L12-s075-strict-first",
+            "case_id": "H150-h020",
+            "level": "P-F24-L12x16",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "b0ad64277482452ed95421db1f2d5d9bb28163da",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962842766,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-H150-h020-L24-s075-strict-first",
+            "case_id": "H150-h020",
+            "level": "P-F24-L24x32",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "8cd403cb93e90a33e373dee4123678e6165e552a",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962845495,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-H150-h040-L12-s075-strict-first",
+            "case_id": "H150-h040",
+            "level": "P-F24-L12x16",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "c39c60cd3c32c7b40fa3fef3d7b00242b4fe5972",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962850721,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-H150-h040-L24-s075-strict-first",
+            "case_id": "H150-h040",
+            "level": "P-F24-L24x32",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "46b07527fd790fa9cf7ec4b0b4fa399b9127e985",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962852901,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-H150-h080-L12-s075-strict-first",
+            "case_id": "H150-h080",
+            "level": "P-F24-L12x16",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "524e4ec8f45398a4448c9172e5c078ec886ac16b",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962853848,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-H150-h080-L24-s075-strict-first",
+            "case_id": "H150-h080",
+            "level": "P-F24-L24x32",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "8d48aaee0d4291748ee6c0671d20a0b9e08660ff",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962860347,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-D150-h060-L12-s075-strict-first",
+            "case_id": "D150-h060",
+            "level": "P-F24-L12x16",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "3187739a1aedd4c0b277ca218dfdab673f79b34a",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962871390,
+            "observed_status": "queued",
+            "workflow_id": 438698596
+          },
+          {
+            "request_id": "c813950b-native-cycle-D150-h060-L24-s075-strict-first",
+            "case_id": "D150-h060",
+            "level": "P-F24-L24x32",
+            "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+            "launch_commit": "5112da6e06658f824e25cdbd27ea31e5ea512a7f",
+            "status": "push request saved; run identification pending",
+            "run_id": 46962873926,
+            "observed_status": "queued",
+            "workflow_id": 438698596
           }
         ],
         "dated_fallback_removed_commit": "40dd47173311d947c2d3da38f8a55fced8cd8ddb",
-        "physical_acceptance": "pending"
-      }
+        "physical_acceptance": "Pending complete trajectories and spatial/angle gates. Original H150/.6 L12 accepted predecessor points at 0, 7.5, 15 degrees are partial history only.",
+        "source_commits": [
+          "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+          "f92840498a5bd4726cc983abe683612c1039e204"
+        ],
+        "first_segment_manifest": "results/amplitude_c813950b/native_serial_launches_c813950b.json",
+        "confirmed_distinct_first_segment_runs": 12
+      },
+      "private_root_readme_checked_utc": "2026-12-02T20:04:20Z",
+      "private_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+      "public_latest_actual_pull_head_note": "This is the last directly recorded pull HEAD; later successful actual pull/rebase timestamps and pushed commits are listed separately.",
+      "original_failed_state_recovery": {
+        "run_id": 46960908826,
+        "launch_commit": "cda48547c6f8f353420872f9ed9ebda1b8c3316e",
+        "numerical_source": "84454bd3208850ce73edf7686bcb82398c504cc6",
+        "request": "parameters/amplitude_native_retry_H150h060_L12_a30_c813950b.json",
+        "request_sha256": "7b83230fe55a9137aa7aa27635e07d083e50791ff58f85e848a111d23793378b",
+        "corrected_state_count": 12,
+        "reused_original_native_state_count": 14,
+        "status": "queued at last direct observation; no recovered physical result yet",
+        "provenance": "Per-row native run, commit, scripts and parent hashes are distinct from the packaging run."
+      },
+      "continuation_software_gates": [
+        {
+          "source_commit": "84454bd3208850ce73edf7686bcb82398c504cc6",
+          "host_run": 46933018738,
+          "receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_84454_c813950b.json",
+          "receipt_sha256": "48b4e81a8f69808a7e2b089a2d39e996840484e154aba79902847507900b0554",
+          "checks": [
+            "native_retry",
+            "strict_zero_alias",
+            "native_reference",
+            "positive_fold_scale"
+          ],
+          "status": "all exit zero in actual cloud execution",
+          "limitation": "The old manufactured native-reference test is not evidence that polar spaces are nested. The later actual-polar nonnesting correction remains separate."
+        },
+        {
+          "source_commit": "f92840498a5bd4726cc983abe683612c1039e204",
+          "host_run": 46933018738,
+          "receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_f9284049_c813950b.json",
+          "receipt_sha256": "43becd4f8440b9dd76fc040c821a8dd1509412bacf8c763a2ff7042ac59aa1d1",
+          "checks": [
+            "native_cycle",
+            "strict_zero_driver"
+          ],
+          "status": "both exit zero in actual cloud execution",
+          "scope": "Optional reuse of an accepted zero-ray predecessor only after its full interval and native tangent gates; unchanged original host mechanics."
+        }
+      ],
+      "L48_zero_field": {
+        "run_id": 46961473814,
+        "launch_commit": "a4d5f23b2aa3a0a0191410706e7da40651d9a208",
+        "source_commit": "b12c86175c1abcac29da3103269ece02bc61310f",
+        "parameters": "parameters/amplitude_l48_zero_pilot_c813950b.json",
+        "parent_state_sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+        "coefficients": 9070,
+        "compact_stride": 16,
+        "status": "queued at last direct observation",
+        "scope": "One fixed-q zero field. Source evaluated through a light view; six jets and energy replay distinguish approximate transfer from independent destination equilibration. No exact nested-space claim."
+      },
+      "fine_zero_peak_location": {
+        "run_id": 46957811584,
+        "request_commit": "b1cf6d80613434f8743a3b88668afb883094f7e2",
+        "source_commit": "b102dd4a6b5508985ad07a9351ff90d408b049c3",
+        "status": "queued at last direct observation; no material peak location reported yet",
+        "scope": "Read the actual fine compact/native fields without a new equilibrium."
+      },
+      "original_path_postprocessing": {
+        "run_id": 46960791275,
+        "launch_commit": "36e7180cd51ba39fe912def5f851494a8b03beef",
+        "source_commit": "5eb18645a01b5e05cf1d930c699dfa04e29d75d8",
+        "parameters": "parameters/amplitude_original_spatial_report_c813950b.json",
+        "request_sha256": "c4ee5a70be82b5e72204eaa3f605adc0fffd3c78534faebbfca7924ace43c640",
+        "output_directory": "results/amplitude_c813950b/official_h060_a30_python",
+        "scope": "Four immutable small receipts only; mixed-origin software gate, Python collection and provisional energy/component PNG; no arrays or physical solves",
+        "status": "queued at last direct observation"
+      },
+      "latest_report_update": "42dcb09ce8fce78a7b48f3af6bd963a9f5444cfe",
+      "latest_reproduction_update": "25c55df4fd3b67200b39fd799aa38c576a1f1907"
     },
     {
       "session": "Mech-q151-4f20805d-20261202",
