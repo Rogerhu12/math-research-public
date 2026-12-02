@@ -1,0 +1,71 @@
+{
+  "source": "02a62d9516ffaa1aefb5ed0a00089e9b292f180b3a4c56ce0749afef23a9eb66",
+  "interval_source": "d7ea911e4f25d04db62408a21c7ce33362eb417f4ca00032248932d654c94222",
+  "projection_source": "04bbf78a84dda46ba42badc3e27866dc562e894a86f83787a049f5bbb1672267",
+  "galerkin_receipt": "673e8e0895478f76da4babca0770479edee412854126be9dc364142fd0996fdd",
+  "sources": [
+    {
+      "field": "f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975",
+      "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+      "root": "e7efa2e6d4582509bfc4100f86134fee2df3aca34b89f627da9c5cbe22e40040",
+      "material": "22544651e5e1a288362df476871266fa985e74f4326af91df5f54e315ebd1788",
+      "certificate": "4c97a33461e55ea30f7b91af77a04476751c593679025f0f9cb76dca1154033d",
+      "holomorphic_radius_num": 5,
+      "holomorphic_radius_den": 4,
+      "fixed_point_ball": 0.03125000000000001,
+      "maps_into": 0.000488417848716367,
+      "contraction": 0.07031433017727211,
+      "P_complex": 3.045886589106159e-07,
+      "Ptheta_complex": 6.100558659554913e-07,
+      "target_complex": 9.846962010538728e-08,
+      "true_roots_at_512_angles_max_error": 2.1792111173202028e-43,
+      "all_columns_direction_annular_bound": 16574225015.789783,
+      "physical_coefficients_m_ge_258_upper": 9.71632171500622e-16,
+      "true_finite_projection_residual_tail": 1.6284348523738163e-18,
+      "finite_vs_infinite_angular_root_real_error": 1.751597238972529e-18
+    },
+    {
+      "field": "f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975",
+      "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+      "root": "912786257bd6ef3227aff021a0355b5baaede80f220dffde3207d20454ced1ee",
+      "material": "d408911a508e73c7abdb33a5482cf9fd444fa02d5ad4366e34a751d7c3367ebf",
+      "certificate": "a844977f18f22033a3c5633a4fdff635edb0f93573c17fdaa064d1e841f4ad9a",
+      "holomorphic_radius_num": 5,
+      "holomorphic_radius_den": 4,
+      "fixed_point_ball": 0.03125000000000001,
+      "maps_into": 0.0004884178487163688,
+      "contraction": 0.07031433017727211,
+      "P_complex": 3.045886589106159e-07,
+      "Ptheta_complex": 6.100558659554913e-07,
+      "target_complex": 9.846962010705127e-08,
+      "true_roots_at_512_angles_max_error": 2.171591362774512e-43,
+      "all_columns_direction_annular_bound": 16574225042.437439,
+      "physical_coefficients_m_ge_258_upper": 9.716321730627897e-16,
+      "true_finite_projection_residual_tail": 1.6284348523787133e-18,
+      "finite_vs_infinite_angular_root_real_error": 1.7515972389777964e-18
+    }
+  ],
+  "finite_input_columns": 32,
+  "explicit_true_output_modes": [
+    0,
+    256,
+    2
+  ],
+  "all_higher_even_modes_included": true,
+  "max_entry": [
+    9.172678957809062e-06,
+    9.176566351364565e-06
+  ],
+  "unique": true,
+  "mode": [
+    64,
+    64
+  ],
+  "witness_signed": [
+    -9.176566351364565e-06,
+    -9.172678957809062e-06
+  ],
+  "other_entries_upper": 4.868080690438974e-06,
+  "all_m_ge_258_difference_upper": 1.943264344563412e-15,
+  "integer_bits": 512
+}
