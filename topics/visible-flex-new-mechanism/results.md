@@ -343,3 +343,9 @@
 [.03 quintic严格失败](notes/2026-12-02-strict-failure-of-the-first-physical-quintic-shoulder.md)用真实D下而非D上排除题定厚度；[五真标记](notes/2026-12-02-five-real-marks-on-the-two-returned-rigid-screws.md)完成两真实螺旋区的独立定位/仿射分离但仍需整共g载体；[实际rim注册与提名](notes/2026-12-02-actual-registered-rims-and-first-fixed-seam-witnesses.md)分别记全144dyadic注册和原固定缝浮点候选，不混用量词。
 [共同G两案非正定](notes/2026-12-02-the-two-actual-shared-metrics-are-not-positive.md)LC真实拒绝；[局部signed双输出响应](notes/2026-12-02-actual-local-signed-response-and-the-unusable-full-linear-step.md)只有浮点局部可动性，联合线性整步log幅9432，零新物理材料，须改稳定小步。各原始NPZ、summary/ZIP哈希和实测内外成本已登记。
 [全宽区间真实闭载体](results/a-continuum-of-wider-closed-tori-with-the-exact-ribbon-and-full-diameter-control.md)从原同一有向数据严格推出每w∈[.06,.11]新闭C²torus，原D≤2.194512728606014与保护材潜在比>.30007409全保；同号分解给新充分门E<mZ，tube与全diameter三情形另证，没有借接前reach。
+
+
+## 2026-12-02：宏长真负肩与极盘完整剪切算子
+
+[实际宏长负肩](results/R938-macroscopic-negative-shoulder-with-an-injective-normal-tube-and-positive-round-disk-area-transport.md)固定新c=.07、t≤.5，真实全周期解可延拓至任何p′<.30：加权两特征导数交叉二次项严格相消。真主曲率≤3.125，t≤.43的所有±.28正常映射联合单射，由共同高度层、极角度数及半径单调证，不是采样点证。真实环面积支付首项ct⁴J且J>8；不将o(t⁴)推至远端，也不移旧D/闭帽。
+[剪切唯一极盘与rim最大曲率](results/R938-the-full-shear-determines-the-positive-round-disk-and-its-largest-curvature-is-on-the-rim.md)证明任意平面正椭圆a的齐次Euler-Robin核仅线性（方向导最大原理+两对径支持+Hopf），得到正圆盘形的全局唯一性和π类任意既有SPD盘附近完整M的局部可解性；近球δL=Hilbert δM。面积均值可先精确代数校准，Simons恒等给真完整盘最大主曲率由一圈L,M决定。没有断言任意大M可解或完整闭体reach通过。
