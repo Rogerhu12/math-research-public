@@ -147,7 +147,7 @@ def physical_seed(old,cfg,geom,opt):
 class Chart:
     def __init__(self,geom,seed,degree,nlat,na,controls,opt):
         self.g,self.opt=geom,opt
-        self.l,self.D,self.I,self.inv=chebgrid(nlat)
+        self.l,self.D,self.I,self.inv=self.latitude_operators(nlat)
         self.z=np.sin(self.l)
         self.p=2*np.pi*np.arange(na)/na
         self.Q=np.broadcast_to(self.p[None,:],(nlat+1,na))
@@ -188,6 +188,12 @@ class Chart:
         self.quad=np.polynomial.legendre.leggauss(int(opt.get("short_gauss",6)))
         self.keep=slice(1,-1)
         self.last=None
+
+    def latitude_operators(self,n):
+        return chebgrid(n)
+
+    def latitude_interpolation(self,lat):
+        return np.polynomial.chebyshev.chebvander(2*np.asarray(lat)/np.pi,len(self.l)-1)@self.inv
 
     def arc(self,q,delta,density):
         x,w=self.quad
@@ -355,12 +361,15 @@ def kernel_read(C):
     for col in np.unique(np.linspace(0,len(C.p)-1,min(13,len(C.p)),dtype=int)):
         q=C.p[col]
         vals=C.p0[:,col]
-        for h in np.linspace(-.94,.94,39):
+        turns=vals[1:-1][np.diff(vals)[:-1]*np.diff(vals)[1:]<0]
+        cuts=np.unique(np.r_[-1.,turns,1.])
+        heights=np.unique(np.r_[np.linspace(-.94,.94,39),(cuts[:-1]+cuts[1:])/2])
+        for h in heights:
             indices=np.flatnonzero((vals[:-1]-h)*(vals[1:]-h)<0)
             if len(indices)<2:
                 continue
             roots=np.array([brentq(lambda lat:C.g.geo(q,lat)[0]-h,C.l[i],C.l[i+1]) for i in indices])
-            L=np.polynomial.chebyshev.chebvander(2*roots/np.pi,len(C.l)-1)@C.inv
+            L=C.latitude_interpolation(roots)
             data=L@normal_rate[:,col]
             for i in range(len(roots)):
                 dist=np.linalg.norm(data-data[i],axis=1)
@@ -378,7 +387,7 @@ def spherical_positions(C,F,base,P,J):
     chi,height,alpha=F
     z,w,p=mesh(int(1.65*J)+7,4*J+16,.17)
     lat=np.arcsin(z)
-    ia=np.polynomial.chebyshev.chebvander(2*lat/np.pi,len(C.l)-1)@C.inv
+    ia=C.latitude_interpolation(lat)
     off=ia@(chi-C.Q)
     q=np.arctan2(np.sqrt(P[1])*np.sin(p),np.sqrt(P[0])*np.cos(p))[None,:]
     q=np.broadcast_to(q,(len(z),len(p)))
