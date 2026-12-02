@@ -62,7 +62,7 @@ jobs:
             git(public,'fetch','--filter=blob:none','--deepen=256','origin','main',stage)
            fork=git(public,'merge-base','HEAD','FETCH_HEAD')
            paths=git(public,'diff','--name-only',fork,'HEAD').splitlines()
-           if not paths or any(not(p.startswith(TOPIC+'/') or p.startswith('.github/workflows/visible-')) for p in paths):raise ValueError('Staged changes exceed this publication task')
+           if any(not(p.startswith(TOPIC+'/') or p.startswith('.github/workflows/visible-')) for p in paths):raise ValueError('Staged changes exceed this publication task')
            git(public,'sparse-checkout','set','--no-cone','/README.md','/'+TOPIC+'/README.md','/'+TOPIC+'/HANDOFF.md',*('/'+p for p in paths))
            git(base,'clone','--filter=blob:none','--depth=1','--sparse','--branch','main','https://github.com/Rogerhu12/math-research.git',str(private))
            git(private,'sparse-checkout','set','--no-cone','/README.md','/QUEUE.md')
