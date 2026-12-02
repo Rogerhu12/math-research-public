@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R215](results/R215-the-keep-spatial-collar-crosses-the-next-curvature-type-change.md)：同一keep真实空间等距领经真实负K特征及其后型变延伸到r≈.2659326086，严格宽>.02906739138、全程嵌入；复角带与型变两侧完整原方程均付，更深全帽继续。
+
 - [R214](results/R214-two-strict-clamped-cap-refinements-on-the-keep-metric.md)：同一真实共边及原g/R209内核，帽全域连续误差依次≤1.0887413e−7、6.0712472e−8、3.8296585e−8；每个新上界严格小于前层真实点下界，末层全帽K≤3.2。
 
 - [R213](results/R213-further-spatial-improvement-on-the-original-material-profile.md)：实际814节点闭族全时metric≤1.2485522543e−7、reach/D≥.1005719705、δmat/D≥.1002660711；936节点新肩整域≤8.6025166177e−8，两个严格新旧点/全域比较都通过。
