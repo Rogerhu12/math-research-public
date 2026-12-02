@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**c3-two-phases：** 同一完整g89388放开双角相、2244真实变量；12保留网440.271280→439.474920ppm。11f919自身两条曲壁v=1/40完整周角和全时间II严格负定，各精确质量1；未证全Gram或新管。 [详证](notes/2026-12-02-2f975-fixed-c3-quadratures-and-two-whole-time-circles.md)
+
 **R477 新固定完整输入：** [实际三扇非平面rim与六步时空场](results/R477-nonplanar-rims-and-a-new-complete-fixed-metric.md)已付闭C²、自己的全时嵌入/D/材料/δE；新g89388不再变化。后继C3双相/五真时间列及离网曲率恢复持续，自己的完整管/Gram仍待。
 
 **b11c-stream：** [同b11c闭返fb822再4+5实际低内存步至4fde7f；自己D≤3.684582707357、材料比≥.053141748878、δE≥.070382228033。第8独网K2.71829305仍有限；短弦639604对所构路径仅数值积分，不替全对全时reach。](notes/2026-12-02-2f975-closure-streamed-contacts-and-chord-probes.md)

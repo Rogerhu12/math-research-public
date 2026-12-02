@@ -1,8 +1,10 @@
 # 交接：两条新固定完整度量继续实际求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`d072936a7ab7f2eba377234842eb24d887b4b087`，2026-12-02T11:00:36.870019+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`5f28d6285c7953ed16b928d7ec2030f92cb04b65`，2026-12-02T11:35:30.543459+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。旧状态和每个明确数值/范围完整保存在[本次压缩前快照](notes/2026-12-02-2f975-handoff-before-new-rim-adoption.md)、其中的两次继承快照、各结果与open；不重报已有结论。
+
+<!-- ADOPTED_FRONTIER --> 最新逐项审核：[后继登记](notes/2026-12-02-2f975-reviewed-continuation-index.md)。同一完整g89388放开双角相、2244真实变量；12保留网440.271280→439.474920ppm。11f919自身两条曲壁v=1/40完整周角和全时间II严格负定，各精确质量1；未证全Gram或新管。
 
 ## 并行接续 fdae9923
 
@@ -35,12 +37,14 @@ b708系数 `b708efd7661925878f0e3076fa8c3e4c7656057493e80a72a4c139095fc567c0` �
 
 固定b11c闭返[4+5流式步4fde](notes/2026-12-02-2f975-closure-streamed-contacts-and-chord-probes.md)自己的D≤3.684582707357、材料比≥.053141748878、δE≥.070382228033已付；第8网K2.71829305和短弦路径只是有限观察，连续管/Gram开放。R472端叶度数与R473短路/长弦判据都已证，具体全覆盖不可省。[R476](results/R476-mirror-annulus-excludes-essential-closed-asymptotic-curves.md)仅排有固定经弧跨两边的镜像负K环带内本质闭渐近线，不是整体刚性。R467/R468等旧限制及R520定性结果不替定量完成。
 
+<!-- LIVE_FRONTIER --> 当前实际工作：旧16650列被同一支撑外真点Gram>44.87008ppm排，已开放57825全径五时列并接受51b首跨赤道步；16网与382离网点全保。3a自己的D<3.671719、两整时圈/肩已付，整管继续。bfdb已三注册真步至3734.957ppm，外域原焦点也已真实可动，代价反弹及新密网两号冲突均保留。另一CK输入固定宽.08的66模12阶双肩全域Gram<1.514e−9、各自余圈几何已付；四实际Hermite桥K约8未过，继续四边值。e6e2全域.36703管已返回清零回执，正核完整账本；固定标架witness不是E(3)商距离下界。未达全题完成门，持续实解与逐项审推。
+
 ## 4. 同步、恢复与资源
 
 首次完整读规则cc4668df；每次真实pull的SHA/README差异核对见[规则表](notes/2026-12-02-2f975-actual-rule-pulls.md)，根/题README blob仍7995ed48/0fcd0958。每次pull查差异，只读变化并立即应用；至少每小时双库实际pull，非FF立刻pull --rebase再推，绝不force。
 
-私库09:58:31实际pull `c92a27ca0a5ee7850aa7e5842e547229e89b8b61`；根blob ed9da425未变，QUEUE仍保本会话与fdae进行中。公开每条已审结论逐次推送。07:42/08:57两次换卷已恢复；09:57共享盘满使checkout中断，已从保留提交逐文件修复并按顺序重新推送。未审稿批量公开恢复分支被自动审批拒绝，未推；不再重试该批量操作，只继续已授权的逐项审推。
+私库2026-12-02T10:59:39.926743+00:00实际pull `db27af2a1211fcd03c3e3fd5de5b0068e47ef9cc`；根blob ed9da425未变，QUEUE仍保本会话与fdae进行中。公开每条已审结论逐次推送。07:42/08:57两次换卷已恢复；09:57共享盘满使checkout中断，已从保留提交逐文件修复并按顺序重新推送。未审稿批量公开恢复分支被自动审批拒绝，未推；不再重试该批量操作，只继续已授权的逐项审推。
 
-公开工作树visible-flex-public，私库vf-private-root-treeless；两.git元数据已移/dev/shm并用gitdir文件引用，防共享盘再满；不要把旧绝对.git目录当当前元数据。127件自身源稿及三实档另已分70块存本会话工具内存，可恢复；大接受场恢复包也已保存，原R435/R436在vf-recovery。既有source的独立源码身份不因恢复而重算为新结论。
+公开工作树visible-flex-public，私库vf-private-root-treeless；11:11换宿主清空tmpfs，科研工作树保留；公开元数据已重建于/dev/shm/vf-public-git-1128，原.git仍是gitdir文件，私库连接正在恢复。最新176件自身源稿已分87块存工具内存（原70块仍保留）；14件真接受场/肩系数另已完整备份，原R435/R436在vf-recovery。既有source的独立源码身份不因恢复而重算为新结论。
 
 根独占H/open/log/results/git。三代理gpt-6.2-astra/ultra，按各自前缀；源码/参数/小标量hash可推，可再生数组/整区间森林/网格不进Git、Release、Actions或cache；本轮无新Actions作业。H<10KB、每md<100KB、课题<200MB，保render。单BLAS线程/低内存，原子保存真接受场。旧完整索引在results-before-2026-12-02-r476.md。
