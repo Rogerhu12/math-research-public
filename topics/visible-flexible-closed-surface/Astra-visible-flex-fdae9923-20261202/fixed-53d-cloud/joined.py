@@ -66,7 +66,8 @@ class Joined:
         self.central=f,fs,K,sp,np.sqrt(1-fs**2)/f
         self.Srim=self.four.matrices(2*np.pi*np.arange(a.angular)/a.angular)[0]
         self.gap0=self.bc_raw(self.initial(np.array([0.]))[:,0],self.initial(np.array([1.]))[:,0])
-        print(json.dumps(dict(rim_input=self.seed_hash,initial_boundary_max=float(np.max(abs(self.gap0)))),flush=True)
+        summary=dict(rim_input=self.seed_hash,initial_boundary_max=float(np.max(abs(self.gap0))))
+        print(json.dumps(summary),flush=True)
 
     def initial(self,t,der=0):
         return np.vstack([s(t,der).T for s in self.seed])
