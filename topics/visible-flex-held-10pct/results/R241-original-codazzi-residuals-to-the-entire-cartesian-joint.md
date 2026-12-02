@@ -90,4 +90,22 @@ $$
 $$
 Differentiate these functions zero, one or two times in $\psi$, using $\partial_\psi=\phi_\psi\partial_u$ on spatial fields and the ordinary product rule on chart factors. This uses at most $p_{0,4},p_{1,3},p_{2,2}$ and hence at most $c_3,\omega_3$ and their lower orders. All chart factors come from the actual fixed meridian and angular warp. These nine material bounds can be inserted into the R237 left cardinal-quintic formula to pay the metric and second derivative costs on the whole repaired collar. Bounds only on the six total-order-two jets do not supply those nine bounds.
 
+## Signed cell integrals for a radial discretization
+
+The error bound can retain cancellation in the original radial equations. On one actual interval $[a,b]$ define $P(t,u)=\int_a^t C(\ell,u)\,d\ell$ at fixed physical $u$. Its two possibly nonzero lower entries have the exact endpoint formulas
+$
+\begin{aligned}
+ P_{31}(t)&=M(a)-M(t)+\partial_u\int_a^t L\,d\ell-\int_a^t\lambda M\,d\ell,\\
+ P_{32}(t)&=N(a)/r(a)-N(t)/r(t)+\partial_u\int_a^t M/r\,d\ell+\int_a^t r'L\,d\ell .
+\end{aligned}
+$
+The second expression follows by combining $-N_\ell/r+\lambda N/r$ into $-(N/r)_\ell$. These formulas eliminate radial differentiation of the finite fields. They apply without modification in a computational chart varying with $\ell$ when its inverse is used at the fixed integration label $u$.
+
+The field $V=E-P$ satisfies $V_\ell=[V,\Omega]+[P,\Omega]$, with $V(a)=E(a)$. Hence
+$
+ \|E(t)\|_\infty\le \|E(a)\|_\infty+\|P(t)\|_\infty+
+ \int_a^t\|P(s)\|_\infty\|\Omega(s)\|_\infty\,ds .
+$
+At a cell boundary one propagates the bound with the true signed terminal $\|P(b)\|$, while the intermediate values give the uniform bound needed in the $D$ integral. The same method applies after angular differentiation: for $E^{(j)}$ subtract $\partial_u^jP$ and bound the lower commutators already given in the recurrence. It is sufficient to enclose the actual quadratures and both endpoint fields; a small projected collocation residual on its own does not bound these signed expressions.
+
 This lemma applies to continuous original data or to residuals bounded over full cells and the entire angular circle. The finite projected solver residual, a list of samples of $f,k$, and a right-hand finite port each leave terms in the estimates to be bounded. A closed embedded family with its geometry and a full refinement sequence requires those additional inputs.
