@@ -1,0 +1,261 @@
+{
+  "source": "0bc5083ef88c0bd582605ee90ca0fd9408428f9b131fe9c27e7474521a2df624",
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "partial_replay": "348c75c9aad2e16df6c4c9be5e89511615ccb9d171afcf051375f3858eb8338b",
+  "rows": {
+    "40": {
+      "seed": {
+        "all_angle_D_lower": {
+          "value": 1.0,
+          "numerator": "474284397516047136454006220155481696357437661711064562394167787810122722262871311",
+          "denominator": "474284397516047136454946754595585670566993857190463750305618264096412179005177856"
+        },
+        "all_angle_S_triangle_lower": {
+          "value": -0.46554929806223977,
+          "numerator": "-1099247200646305729987",
+          "denominator": "2361183241434822606848"
+        },
+        "all_angle_S_triangle_upper": {
+          "value": 2.3988034614802487,
+          "numerator": "5664014532743005752771",
+          "denominator": "2361183241434822606848"
+        },
+        "original_sample_S_min": 0.3487856356048736,
+        "original_sample_D_min": 1.0,
+        "exact_ldl_pivot_signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "numerical_smallest_largest_eigenvalues": [
+          0.42110060072909267,
+          1.3090714716108196
+        ],
+        "exact_first_new_radial_p_diagonal": {
+          "value": 0.9666270817090044,
+          "numerator": "139305643679708863",
+          "denominator": "144115188075855872"
+        },
+        "maximum_original_J_vs_exact_B": 1.6653345369377348e-15,
+        "original_high_norm": 0.02848439258572654,
+        "local_first_new_Darboux": -0.02848439258572654,
+        "corrected_high_norm": 5.978146040542165e-17,
+        "exact_high_block_solution_source_residual": {
+          "value": 5.631343102464854e-17,
+          "numerator": "42562610954963915712330655580615891624226333677454886674206008856348467189675356425248099048273081704521956108785680571860500552447515074233718487461",
+          "denominator": "755816333342114108844431032303668308289885725381652777377016872387728685618258981950745618584543281995700171839851617499008225228797776052338994082345041146712948736"
+        },
+        "first_new_radial_p_correction": 0.0344831862240909,
+        "max_new_radial_p_correction": 0.0344831862240909,
+        "unit_max_original_local_state_column": {
+          "index0": 32,
+          "value": 12698.889420026475
+        },
+        "unit_max_original_local_derivative_column": {
+          "index0": 73,
+          "value": 0.9666270817090048
+        },
+        "changing_only_new_radial_p_leaks_into_lower_Darboux": 0.010433399830283753
+      },
+      "partial": {
+        "all_angle_D_lower": {
+          "value": 1.0,
+          "numerator": "7588550360256754183264065357186732635081894404995209743800893427405768438856193415",
+          "denominator": "7588550360256754183279148073529370729071901715047420004889892225542594864082845696"
+        },
+        "all_angle_S_triangle_lower": {
+          "value": -0.5567585371612713,
+          "numerator": "-10516871419767685811059",
+          "denominator": "18889465931478580854784"
+        },
+        "all_angle_S_triangle_upper": {
+          "value": 2.490011960291188,
+          "numerator": "47034996092894594370419",
+          "denominator": "18889465931478580854784"
+        },
+        "original_sample_S_min": 0.32476350794200387,
+        "original_sample_D_min": 1.0,
+        "exact_ldl_pivot_signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "numerical_smallest_largest_eigenvalues": [
+          0.42110563841341675,
+          1.3089899848010191
+        ],
+        "exact_first_new_radial_p_diagonal": {
+          "value": 0.9666267115649584,
+          "numerator": "139305590336330065",
+          "denominator": "144115188075855872"
+        },
+        "maximum_original_J_vs_exact_B": 1.7763568394002505e-15,
+        "original_high_norm": 0.01927611562855135,
+        "local_first_new_Darboux": -0.01927611562855135,
+        "corrected_high_norm": 5.5131890875866717e-17,
+        "exact_high_block_solution_source_residual": {
+          "value": 3.78530802860654e-17,
+          "numerator": "7152206323898912671013855832930173299519678813872209136388268563965006481106449448919464935027721602336193842972794357874260298282272136842616588671",
+          "denominator": "188946481233438907197524964262774490886865619989860025007532737957437395945087039243786490596960363126752836592267190850207193162444906886222198323198770186916200448"
+        },
+        "first_new_radial_p_correction": 0.023335811736214,
+        "max_new_radial_p_correction": 0.023335811736214,
+        "unit_max_original_local_state_column": {
+          "index0": 32,
+          "value": 12721.055297274092
+        },
+        "unit_max_original_local_derivative_column": {
+          "index0": 73,
+          "value": 0.9666267115649583
+        },
+        "changing_only_new_radial_p_leaks_into_lower_Darboux": 0.007060823100752567
+      }
+    },
+    "48": {
+      "seed": {
+        "all_angle_D_lower": {
+          "value": 1.0,
+          "numerator": "474284397516047136454006220155481696357437661711064562394167787810122722262871311",
+          "denominator": "474284397516047136454946754595585670566993857190463750305618264096412179005177856"
+        },
+        "all_angle_S_triangle_lower": {
+          "value": -0.46554929806223977,
+          "numerator": "-1099247200646305729987",
+          "denominator": "2361183241434822606848"
+        },
+        "all_angle_S_triangle_upper": {
+          "value": 2.3988034614802487,
+          "numerator": "5664014532743005752771",
+          "denominator": "2361183241434822606848"
+        },
+        "original_sample_S_min": 0.3487856356048736,
+        "original_sample_D_min": 1.0,
+        "exact_ldl_pivot_signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "numerical_smallest_largest_eigenvalues": [
+          0.38435658850598026,
+          1.4432990093880382
+        ],
+        "exact_first_new_radial_p_diagonal": {
+          "value": 0.9666270817090044,
+          "numerator": "139305643679708863",
+          "denominator": "144115188075855872"
+        },
+        "maximum_original_J_vs_exact_B": 7.840950111415168e-15,
+        "original_high_norm": 0.02848439258572654,
+        "local_first_new_Darboux": -0.02848439258572654,
+        "corrected_high_norm": 1.650934671003107e-16,
+        "exact_high_block_solution_source_residual": {
+          "value": 1.5459871473977833e-16,
+          "numerator": "1546162002174164518250267689146784135201498399172570686450302273115667694843502322515245129897760718702653871540168972136404120275589839107385883500356394799127825600520041669759260364588719088372899912956831730723541799252129138937652974846096651490314603560878769745904510908907994008308413673101572771615",
+          "denominator": "10001131023480212440212482923633475046307137317521818975809313750519330205225448615935102190771009159650953359319029586649345877720247208901522918414179467373308808806630402593952052764262578640568839501218212390492085435348880607039708539186705830723358172081682546239985792618755077100625564935603238958185049258855497728"
+        },
+        "first_new_radial_p_correction": 0.03462148353270319,
+        "max_new_radial_p_correction": 0.03462148353270319,
+        "unit_max_original_local_state_column": {
+          "index0": 32,
+          "value": 12698.889420026475
+        },
+        "unit_max_original_local_derivative_column": {
+          "index0": 81,
+          "value": 0.9666270817090048
+        },
+        "changing_only_new_radial_p_leaks_into_lower_Darboux": 0.010774740420594802
+      },
+      "partial": {
+        "all_angle_D_lower": {
+          "value": 1.0,
+          "numerator": "1942668892225729070915604616605604667373745623936932326322398251027959829648861986511",
+          "denominator": "1942668892225729070919461906823518906642406839052139521251812409738904285205208498176"
+        },
+        "all_angle_S_triangle_lower": {
+          "value": -0.48284790432537006,
+          "numerator": "-145931824621438509204299",
+          "denominator": "302231454903657293676544"
+        },
+        "all_angle_S_triangle_upper": {
+          "value": 2.4161055675212673,
+          "numerator": "730223100872779224793931",
+          "denominator": "302231454903657293676544"
+        },
+        "original_sample_S_min": 0.3443724318500733,
+        "original_sample_D_min": 1.0,
+        "exact_ldl_pivot_signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "numerical_smallest_largest_eigenvalues": [
+          0.3843341380112222,
+          1.443372330287569
+        ],
+        "exact_first_new_radial_p_diagonal": {
+          "value": 0.9666288315979487,
+          "numerator": "139305895865283183",
+          "denominator": "144115188075855872"
+        },
+        "maximum_original_J_vs_exact_B": 7.830541770559307e-15,
+        "original_high_norm": 0.027777874099119925,
+        "local_first_new_Darboux": -0.027777874099119925,
+        "corrected_high_norm": 1.4325021203964727e-16,
+        "exact_high_block_solution_source_residual": {
+          "value": 1.5262931105027805e-16,
+          "numerator": "16792922554326350915089119795348592359635148161659732767563543624937809066342796206645747928589175563595819316555299114635719104481089330093274691608353624178237944498713062847467470673071453941082911161296758489927733954674440991384892525964919373678188140237869942944783753089116020491642177234031275162561",
+          "denominator": "110024230855595930202393587650600007669344687200119819543816892374188323352761299677939494791574557464540133055670512607536107734693975303068426290339731559885336730570297796133362115563771682344237932250683900548367794235432401695654751019298180831566855163588495637928922182033852313931553327132991849981189697146066042880"
+        },
+        "first_new_radial_p_correction": 0.03376188223050346,
+        "max_new_radial_p_correction": 0.03376188223050346,
+        "unit_max_original_local_state_column": {
+          "index0": 32,
+          "value": 12695.266508207305
+        },
+        "unit_max_original_local_derivative_column": {
+          "index0": 81,
+          "value": 0.9666288315979487
+        },
+        "changing_only_new_radial_p_leaks_into_lower_Darboux": 0.01050655368753656
+      }
+    }
+  },
+  "scope": "At one original node only. Diagonal, LDL inertia, and all-angle guard estimates use exact rational coefficient arithmetic. The independently re-evaluated original sampled high residual uses binary64 and retains every low row."
+}

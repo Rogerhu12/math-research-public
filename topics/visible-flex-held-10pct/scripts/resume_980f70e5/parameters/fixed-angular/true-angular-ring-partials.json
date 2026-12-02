@@ -1,0 +1,97 @@
+{
+  "source": "46e5b6cfad4ee025425de026faea524d43039aa5c34fbcc86522e92cd86d9a06",
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "levels": {
+    "40": {
+      "checkpoint": "e00276eeb4479b377adc6edaa64d866beda15c712db5daa9eba5a2e45f0e3dcb",
+      "attempts": "114b5d0b4b8b93ac057d87c59fce3afc656f7c73fa2719a7a3bafae54b71a979",
+      "true_center": {
+        "source_input": "ca5abd4920720e862be74e7060ba06597714e975a06a05f21d48cbaafa388f1d",
+        "source_output": "287eda719a5d7a2a9dd1988956ad9948dd714ca92fe2f20687d873492561a2ff",
+        "source_packet": "133c502e895bbd220bc0e339ef46f638a738a99ac1d8603689b41656603e2596",
+        "checked_original_nodes": 1153,
+        "checked_original_stage_jacobians": 1152,
+        "original_blocks": {
+          "shooting": 3.20499114603951e-11,
+          "cut": 0.0,
+          "far": 3.317887980953395e-45
+        },
+        "actual_state_guard": [
+          0.9964839542007945,
+          1.0
+        ]
+      },
+      "complete": "81e1bf0a348f04e65f615ad77fefaa1436336bcb292f4eb5e871c9c901b43a57",
+      "port": "04e67e77e137f5dd428719f25f38764913af65b6c61f242eb86c9d0322f1415f",
+      "source_base": "69c59f3b93aa2e7530e1774dd1e2caa74c2eaa91d2be82ce23cd12174782571e",
+      "rows": 158274,
+      "original_starting_peak": {
+        "value": -0.02848439258572633,
+        "kind": "node",
+        "node": 525,
+        "radius": 1.1873782109004936e-10,
+        "equation": "projected_Darboux",
+        "frequency": 66
+      },
+      "actual_fraction": 0.32327447143554694,
+      "original_remaining_peak": {
+        "value": -0.01927611562855141,
+        "kind": "node",
+        "node": 525,
+        "radius": 1.1873782109004936e-10,
+        "equation": "projected_Darboux",
+        "frequency": 66
+      },
+      "offset_residual": 2.1756642517057312e-11,
+      "archived_offset_residual": 2.1756642517057312e-11,
+      "D0": 0.9936173010235672,
+      "D": 0.9936173010233754
+    },
+    "48": {
+      "checkpoint": "334ac2f45aa69b09cdc7583c956a8fadfa2a51c8adc3d59c9337b841ce92bad7",
+      "attempts": "8b29d3945e78714eababcab45c5cf83c3a63d29dcff4883432da0115527cf10b",
+      "true_center": {
+        "source_input": "8a2e79c6d8dc6389eebcb7afbe74078d69b0a68e1ab21ab23e641305c1d8babd",
+        "source_output": "b55fa26803c42368b793fb93ff4821b02bc0d43b359b7e2aaca16395ca4f1935",
+        "source_packet": "a89ba6124064d385f222fc4432092bc2581355553512240536c3efc68624b8ac",
+        "checked_original_nodes": 1153,
+        "checked_original_stage_jacobians": 1152,
+        "original_blocks": {
+          "shooting": 3.20499114603951e-11,
+          "cut": 0.0,
+          "far": 3.317887980953395e-45
+        },
+        "actual_state_guard": [
+          0.9964839542007945,
+          1.0
+        ]
+      },
+      "complete": "9873bb07d3c8e2fdf761eba3a19f0e457179f6834d2536539d931d6a81ad2cf5",
+      "port": "ee380f867a8566710ec212e23612da0659e11f80c9c29ee613c42f02ae8422e6",
+      "source_base": "55570909fdd5517c50f2c5e7673788535202fb709553eb6e8f11e0fbb001a950",
+      "rows": 189538,
+      "original_starting_peak": {
+        "value": -0.02848439258572633,
+        "kind": "node",
+        "node": 525,
+        "radius": 1.1873782109004936e-10,
+        "equation": "projected_Darboux",
+        "frequency": 66
+      },
+      "actual_fraction": 0.02480370556640625,
+      "original_remaining_peak": {
+        "value": -0.027777874099120015,
+        "kind": "node",
+        "node": 525,
+        "radius": 1.1873782109004936e-10,
+        "equation": "projected_Darboux",
+        "frequency": 66
+      },
+      "offset_residual": 1.1262996009196742e-11,
+      "archived_offset_residual": 1.1262996009196742e-11,
+      "D0": 0.9936173010235672,
+      "D": 0.9936173010235525
+    }
+  }
+}
