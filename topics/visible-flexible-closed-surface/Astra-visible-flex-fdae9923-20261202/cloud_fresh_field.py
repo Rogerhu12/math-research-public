@@ -70,6 +70,34 @@ def main(args):
                OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1",
                MKL_NUM_THREADS="1", MALLOC_ARENA_MAX="2")
     env.pop("VF_PRIVATE_TOKEN", None)
+    if not os.environ.get("VF_FIXED_CPU_READY"):
+        flags = Path("/proc/cpuinfo").read_text() if Path("/proc/cpuinfo").exists() else ""
+        variants = [("native", {})]
+        if "avx512f" in flags:
+            variants += [("SkylakeX", {"OPENBLAS_CORETYPE":"SkylakeX"})]
+        variants += [(name, {"OPENBLAS_CORETYPE":name})
+                     for name in ("Haswell","Sandybridge","Nehalem","Prescott")]
+        variants += [("glibc-no-fma", {"GLIBC_TUNABLES":"glibc.cpu.hwcaps=-FMA"}),
+                     ("glibc-baseline", {"GLIBC_TUNABLES":"glibc.cpu.hwcaps=-AVX2,-FMA,-AVX"})]
+        code = ("from finite_twojet import splines;from hashlib import sha256;"
+                "print(sha256(splines(256).c.astype('<f8').tobytes()).hexdigest())")
+        expected = "bf907effff343d74276e74c146cfea325de240a675f7303fdaa92d027fbe6411"
+        for label, settings in variants:
+            trial_env = dict(env, **settings)
+            trial = subprocess.run([sys.executable,"-c",code],cwd=src,
+                                   env=trial_env,text=True,capture_output=True)
+            lines = trial.stdout.strip().splitlines()
+            actual = lines[-1] if lines else ""
+            print(json.dumps(dict(fixed_reference_cpu_probe=label,
+                  returncode=trial.returncode,coefficient_sha=actual,
+                  matches_original_reference=(actual==expected))),flush=True)
+            if trial.returncode==0 and actual==expected:
+                trial_env["VF_FIXED_CPU_READY"]="1"
+                print(json.dumps(dict(selected_runtime=label,
+                      original_reference_identity_verified=True)),flush=True)
+                os.execvpe(sys.executable,[sys.executable,str(Path(__file__).resolve()),
+                    "--checkout",str(repo),"--work",str(work)],trial_env)
+        raise RuntimeError("Original fixed reference not regenerated on this runner; no foreign g is substituted")
     import numpy as np
     import scipy
     import mpmath
