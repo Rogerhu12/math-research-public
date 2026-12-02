@@ -202,3 +202,8 @@
 - **2026-12-02 / 2436新函数材料实返：唯一采样厚且条件宏>.3的2336仍有正三阶1536.66279；两个新三阶零的宏比/厚度组合均未过。** [完整实际记录及费用](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)。
 
 - **2026-12-02 / 实际8盒edge/aux诊断：16分支及两个局部极值floating active，最小所见目标gap+.00459305585；不是薄反例，也非全域reach证。** [完整实际记录及费用](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)。
+
+
+## 2026-12-02：解析全皮与精确真正 Frenet 带的闭面接入
+
+[完整证明](results/an-entropic-analytic-skin-with-an-exact-genuine-ribbon-replacement.md)给出统一熵正则的全空间解析函数、Hessian算子范数≤2、改正有限权重的整层区间精确梯度最小值，以及全零面的reach下界。真正横柱内用显式截止项保持处处正的法向导数，把保护内带精确接入C²闭环面，并用凸包给出全接入过程的直径上界。假设均可由已锁定有限档和待返local-return检验；没有把肩部reach或共同Killing度量当成定理后果。最终源 [torsion_helix_entropic_true_ribbon_graft.py](scripts/torsion_helix_entropic_true_ribbon_graft.py)（agent blob ce8a7fe7eeef15b3dbe0a1af3d6a3b8298a15248）已双审，尚未科学运行。

@@ -91,3 +91,8 @@ ff0c11b2的首次三个独立规范锥口已配好actual global46929729200官档
 [新actual edge/aux指出上边与aux9有真实浮点共同活跃接触，但目标gap仍正。下一严格步骤需真实连续活跃集合及有向局域界，不可把样条诊断当exact证明或盲重全cover。](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)
 
 R935 affine身份失败已root/exact双核定位为一个配置字符串：同一static artifact/hash/fee无误，original_identity误填Hopf结果名称。已恢复旧已通过的静态双子午线身份，所有身份/费/严格根门保留、source1f8d6158未改；下一run才是第一次完整affine求解，不能称重算旧结果。
+
+
+### 2026-12-02 解析全皮/精确真带接入后的实际义务
+
+完整 [entropy/graft证明](results/an-entropic-analytic-skin-with-an-exact-genuine-ribbon-replacement.md)与 ce8a7fe7 最终源已经核完：先核真正corrected weighted triangulation，若旧tet失败才生成并整数验证一个新候选；再算同一权重0≤S≤7τ的精确梯度极小值及全零面的reach。待首次真柱local-return实际返回后才绑定其hash配置，不能造空文件或借旧局部图。接入的闭C²面在内带精确等于P，整径和原O3标记扰动的宽度扣除受控；**接入后全reach、共同g全时残差、独立整像变化仍开**，需要真肩曲率及远法向接触证，不能将接入前entropy reach转借。

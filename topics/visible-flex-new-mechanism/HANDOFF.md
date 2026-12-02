@@ -45,7 +45,7 @@ d2017304/46925676845真实全O3 lower=.6585164101675685 /Dupper=.300025224114752
 
 de284feb/46933999156真实Cartesian torus Euler0、无非邻接触，native22228点/44456面；667点近core rim max误差.00133073777，annulus23562点、disk23661点/45790面，全UV有理正面积。三NPZ63fb66a6/477dc7ae/bcfd6eb2存art15636177616。λ叶比22.87–83.86远非Killing。c423504 pinned harmonic与d15159 native phase只接此官档，不重CGAL/射线，不借旧reach。
 
-真柱图52d53定理+948712修正源已审；原13db少sqrt2未运行就改正。首次真柱有向入口待main触发，图只给局部C1,1。相对Ck平滑保持真内带且liminf reach≥原R，真领共形闭缝的全det/Gram量化也已证明；两者仍要求相应真实假设，不改善中段大λ波动。新entropy全皮与精确P graft源50ded正在双审，须等真实local-return，graft后的全reach/完整Killing另验。
+真柱图52d53定理+948712修正源已审；原13db少sqrt2未运行就改正。首次真柱有向入口待main触发，图只给局部C1,1。相对Ck平滑保持真内带且liminf reach≥原R，真领共形闭缝的全det/Gram量化也已证明；两者仍要求相应真实假设，不改善中段大λ波动。新entropy全皮/精确P graft完整定理e6e15e及最终ce8a7源已根/exact双审通过并入库；全空间Hess≤2、真实level-corridor reach、整径和精确内带已证明条件结论。仍须真实local-return才配置首次运行；graft后的肩/远接触reach与共同g另验。
 
 ## 实际同步与分工
 
