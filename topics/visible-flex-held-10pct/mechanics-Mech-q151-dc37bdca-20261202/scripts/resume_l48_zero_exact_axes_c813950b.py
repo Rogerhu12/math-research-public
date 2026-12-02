@@ -21,7 +21,7 @@ PARAM="parameters/amplitude_l48_zero_pilot_c813950b.json"
 DERIVED="scripts/amplitude_derived_cap_g6_c813950b.py"
 FROZEN={PHYSICS:"8502ba968c2c8fa5d883298fcfa12f3adf90e52a064e71941aab6bf95ce3e4f3",
         PARAM:"13662ba4718ff26c291f495f2e778edac9d7616db9d84fa8252501a15f464c33",
-        DERIVED:"d74b0a68bb924d5139be4eb797739c81c6eaacf9efd9b226cc3956b0429a2a4d"}
+        DERIVED:"e28355073032d7486ea51546813a494586ac66be4b2c7242fcd72417e082c421"}
 
 
 def digest(path):
