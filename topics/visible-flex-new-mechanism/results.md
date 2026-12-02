@@ -297,3 +297,5 @@
 - [三份signed材料实际complete及真实局部响应入口](notes/2026-12-02-completed-signed-materials-and-the-first-true-local-response.md)：保旧7步与三网不重算；目前无兼顾宏观/厚度的材料，五阶均条件。
 
 - [R938 同一冻结材料三二型27组与第五共振通量实返](results/R938-actual-three-form-cap-recovery-and-the-fifth-resonant-flux-on-one-frozen-material.md)：采样小Gram不伴宏观；独立未拟合通量支持原第五障碍，未得有限柔性族。
+
+- [首个已证闭C² graft的真实肩部读数与有向后继](notes/2026-12-02-returned-physical-shoulder-of-the-first-proved-graft.md)：采样κ15.8732、FD未稳、远法射门未过；真实输入0f1745送严格点门，另接真实4807的更宽整横向界。
