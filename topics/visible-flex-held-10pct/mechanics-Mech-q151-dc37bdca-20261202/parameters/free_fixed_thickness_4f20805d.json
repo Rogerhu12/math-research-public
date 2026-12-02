@@ -1,0 +1,38 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Fixed midsurface constitutive thickness check on two immutable H150 source fields at C/C0=0.5. The target has five thicknesses on the same 96x256 G4 quadrature. No equilibrium solves are requested.",
+  "script_commit": "d6cc3716844f7a6bb714734983da9c99ca8717f6",
+  "source_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "archive_id": 15645460880,
+  "archive_sha256": "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac",
+  "independent_energies_from_original_run": [
+    {
+      "ordinal": 62,
+      "filename": "from-full-30-12.npz",
+      "x_sha256": "71acb3aed8929d7329a0a1d91148f4fa0aff822ea5726d10c7ed291f174fd735",
+      "membrane_J": 0.0004306107962638849,
+      "bending_J": 0.035965133474064534
+    },
+    {
+      "ordinal": 212,
+      "filename": "from-full-90-12.npz",
+      "x_sha256": "f491bac3147c6b6d220f2a7996d38cae564a6b603a20bfbfacde17f38ad15674",
+      "membrane_J": 0.0008681296113649432,
+      "bending_J": 0.095396692055854
+    }
+  ],
+  "jobs": [
+    {
+      "name": "fixed-thickness-H150-K17-a30-a90-half",
+      "script": "free_fixed_thickness_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
