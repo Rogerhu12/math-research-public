@@ -123,27 +123,31 @@ def hull_witness(p,original):
     return np.linalg.norm(p-np.vstack(yy),axis=1),np.vstack(ww),np.vstack(ff)
 
 
-def supports(p,f,core,cnt,rmax,original,rball):
+def supports(p,f,core,rim,cnt,rmax,original,rball):
     centers=np.asarray(core);near=cKDTree(centers);dist=near.query(p)[0]
     raw=np.cross(p[f[:,1]]-p[f[:,0]],p[f[:,2]]-p[f[:,0]]);normal=np.zeros_like(p)
     for j in range(3):np.add.at(normal,f[:,j],raw)
     normal/=np.maximum(np.linalg.norm(normal,axis=1)[:,None],1.e-18)
     dh,witness,faces=hull_witness(p,original)
-    allowed=np.minimum(np.minimum(dist-.05,rmax),rball-dh-.008)
+    # A point on a physical rim segment is within half its length of one endpoint.
+    # Protect the actual polygonal rim separately from the sampled genuine core.
+    rim_gap=cKDTree(rim).query(p)[0]-.5*np.linalg.norm(np.roll(rim,-1,axis=0)-rim,axis=1).max()
+    allowed=np.minimum.reduce((dist-.05,rim_gap-.005,np.full(len(p),rmax),rball-dh-.008))
     ids=[];remain=allowed.copy()
     for j in range(cnt):
         i=int(np.argmax(remain));rad=float(allowed[i])
         if remain[i]<.07 or rad<.085:break
         ids.append((i,rad));remain=np.minimum(remain,np.linalg.norm(p-p[i],axis=1));remain[i]=0.
     if not ids:
-        return np.empty((len(p),0,3)),[],dict(min_hull_bound=0.,bary=np.empty((0,4)),vertices=np.empty((0,3),dtype=int))
+        return np.empty((len(p),0,3)),[],dict(min_hull_bound=0.,bary=np.empty((0,4)),vertices=np.empty((0,3),dtype=int),physical_rim_clearance=None,sampled_core_clearance=None)
     V=[]
     for i,rad in ids:
         t=np.sum((p-p[i])**2,axis=1)/rad**2
         b=np.maximum(0.,1-t)**4
         V.append(b[:,None]*normal[i])
     ii=np.array([i for i,_ in ids]);rr=np.array([r for _,r in ids])
-    return np.stack(V,axis=1),ids,dict(min_hull_bound=float(np.min(rball-dh[ii]-rr)),bary=witness[ii],vertices=faces[ii])
+    return np.stack(V,axis=1),ids,dict(min_hull_bound=float(np.min(rball-dh[ii]-rr)),bary=witness[ii],vertices=faces[ii],
+        physical_rim_clearance=float(np.min(rim_gap[ii]-rr)),sampled_core_clearance=float(np.min(dist[ii]-rr)))
 
 
 def glued_contacts(p,f,b0,b1):
@@ -200,7 +204,8 @@ def main():
         # This upper endpoint is from the original exact finite certificate; reducing
         # any squared weights shrinks the half-shrink solid with its fixed centers.
         Dold=float(Q(2194512477457525,10**15));target=Dold/10
-        V,sel,hw=supports(p,f,gamma,o.shape_modes,o.support_radius,sites[:n0],float(np.sqrt(qold[:n0].min()))-1.e-12)
+        if not np.array_equal(p[rb],p[rt]):raise ArithmeticError('Opposite annulus copies differ on the marked physical rim')
+        V,sel,hw=supports(p,f,gamma,p[rb],o.shape_modes,o.support_radius,sites[:n0],float(np.sqrt(qold[:n0].min()))-1.e-12)
         rad=np.array([u for _,u in sel])
         # The selected spherical supports stay away from the physical sampled core.
         # A compact ambient C3 bump (1-|x-c|²/r²)_+^4 times its vector has global
@@ -261,6 +266,7 @@ def main():
             density_profile=bb,old_hull_barycentrics=hw['bary'],old_hull_facets=hw['vertices'],source_annulus_sha256=sha(o.annulus),source_disk_sha256=sha(o.disk))
         result=dict(parent_native_return_sha256=sha(o.native_return),parent_cut_annulus_sha256=sha(o.annulus),parent_disk_sha256=sha(o.disk),
             actual_state_sha256=sha(state),initial=initial,steps=hist,final_conjugate=final_chart,
+            physical_rim_support_clearance=hw['physical_rim_clearance'],sampled_core_support_clearance=hw['sampled_core_clearance'],
             corrected_finite_reference_reach_floating=R0,full_convex_hull_diameter_cap=Dold,conditional_full_reach_target=target,
             actual_density_RMS=float(np.linalg.norm(ww*rr)),actual_density_Linf=float(abs(rr).max()),actual_vertex_D=float(diameter(current.p)),
             nominal_shape_modes=len(sel),actual_changed_coefficients=int(np.count_nonzero(coeff)),science_ns=time.perf_counter_ns()-start,
