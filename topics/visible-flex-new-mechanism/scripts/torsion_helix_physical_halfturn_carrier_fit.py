@@ -165,7 +165,7 @@ class Chart:
         pp=V[2,0]+2*self.omega(V[1,0])+self.omega(self.omega(Z))
         pp[:,0]-=self.dk*Z[:,1];pp[:,1]+=self.k+self.dk*Z[:,0]
         sv=V[1,1]+self.omega(v)
-        cr=np.cross(s,v);area=np.sqrt(dot(cr,cr));n=cr/area[:,None]
+        cr=np.cross(s,v);area=np.sqrt(dot(cr,cr));n=cr/np.maximum(area,1.e-30)[:,None]
         y=self.p+np.einsum('nij,nj->ni',self.F,Z);normal=np.einsum('nij,nj->ni',self.F,n)
         g=np.stack((dot(s,s),dot(s,v),dot(v,v)),axis=1)
         II=np.stack((dot(pp,n),dot(sv,n),dot(V[0,2],n)),axis=1)
@@ -180,7 +180,10 @@ def symmat(t):
 class Guards:
     def __init__(self,model,b,k=14):
         g=b['g'];II=b['II'];self.rho=model.core.rho;self.cap=model.core.Dlimit;self.af=.16*model.core.r
-        inv=np.linalg.inv(np.linalg.cholesky(symmat(g)))
+        gv,gg=np.linalg.eigh(symmat(g));self.min_metric_eigen=float(gv.min());self.singular=int(np.count_nonzero(gv[:,0]<=1.e-12))
+        # Only selection of working-set directions uses this positive floor.
+        # The original physical area and all rank failures are reported.
+        inv=(gg*(1/np.sqrt(np.maximum(gv,1.e-12)))[:,None,:])@gg.transpose(0,2,1)
         vals,vec=np.linalg.eigh(inv@symmat(II)@inv.transpose(0,2,1));z=inv.transpose(0,2,1)@vec
         ids=np.argsort(abs(vals).ravel())[-k:];ii,jj=np.unravel_index(ids,vals.shape)
         self.ci=ii;self.sg=np.sign(vals[ii,jj]);dire=z[ii,:,jj]
@@ -204,8 +207,9 @@ class Guards:
         area=b['area'][self.ai]/self.af-1
         return np.r_[D,c,cv,area]
     def report(self,b):
-        return dict(D=float(self.D),local_radius=float(1/self.maxk),sampled_normal_radius=float(self.normal),
-            sampled_radius_to_D=float(min(1/self.maxk,self.normal)/self.D),min_area=float(b['area'].min()),
+        return dict(D=float(self.D),local_radius=float(1/max(self.maxk,1.e-30)),sampled_normal_radius=float(self.normal),
+            sampled_radius_to_D=float(min(1/max(self.maxk,1.e-30),self.normal)/self.D),min_area=float(b['area'].min()),
+            singular_metric_nodes=self.singular,min_metric_eigenvalue=self.min_metric_eigen,
             material_lower_to_sampled_D=float(self.cap*.3/self.D),dimensionless_worst_guard=float(self.values(b).min()))
 
 
@@ -266,6 +270,8 @@ def train(model,x,stages,save):
     scale=scales(model,x);history=[];rho=model.core.rho
     for st in range(stages):
         b,guard,rep=diagnose(model,x,scale);r=model.resid(b['g'],scale);g=guard.values(b)
+        if guard.singular:
+            history.append(dict(stage=st,base=rep,status='singular_physical_gram_before_linearization'));save(x,history);break
         J,A=linearize(model,x,scale,guard);K=model.nd
         if st==0:
             d=np.sin(np.arange(K)+.26);d/=np.linalg.norm(d);h=2.e-6
@@ -288,7 +294,7 @@ def train(model,x,stages,save):
             vv=max(0.,-rp['dimensionless_worst_guard']);cost=.5*rp['metric_rms']**2+weight*(vv+.5*vv**2)
             # The complete coarse normal-pair, local curvature, area and
             # diameter guards are recomputed at every trial, including new active labels.
-            ok=cost<cost0-1.e-9 and vv<=violation+1.e-8
+            ok=bg.singular==0 and cost<cost0-1.e-9 and vv<=violation+1.e-8
             attempts.append(dict(step=frac,guards=rp['dimensionless_worst_guard'],metric=rp['metric_rms'],accepted=bool(ok)))
             if ok:x=cand;accepted=True;break
         row=dict(stage=st,base=rep,qp_success=bool(sol.success),qp_message=str(sol.message),qp_slack=float(sol.x[-1]),trials=attempts)
