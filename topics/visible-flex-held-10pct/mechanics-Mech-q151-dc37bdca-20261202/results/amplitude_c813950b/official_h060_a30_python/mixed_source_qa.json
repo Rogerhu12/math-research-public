@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "fixture": "synthetic source headers on two existing rows",
+  "correctly_attributed": 2,
+  "rejected_wrong_parent": 2,
+  "rejected_undeclared": 1,
+  "parent_receipt_sha256": "4b6f0a26536744c1abc47fda788bd11d0ba3ad7cfb0d74e7a5152df1c0f928cd",
+  "collector_sha256": "0df6d8894f87be1e12ffc9a673f2b4ea8554e2e1fb66d12d741d9eabb0093f40",
+  "check_sha256": "4be597adb4a45c88b8b757e25763906931bc314696c3ea5151bfa8a22610b158",
+  "new_physical_solves": 0
+}

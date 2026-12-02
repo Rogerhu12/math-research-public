@@ -1,0 +1,11 @@
+{
+  "source_sha256": "1071f8c73e6e8aa2133bc102d7fcfa1e4eb0fc2eb8105561f56630c9f82c978e",
+  "records_sha256": "b7541d733fbecc6d5de588c4d5ecd41b9dec965b9a6c4ed8e13ecf6a6d477b8a",
+  "frame": "polar_caps",
+  "matplotlib_version": "3.10.8",
+  "prescribed_bending_reference_sha256": null,
+  "files": {
+    "amplitude_energy_H150.png": "6cfa36b56aaa7aa7af40906a8bb598c26d4d91d3e63cf5eb8d2a304fef493e32"
+  },
+  "scope": "Solid segments require both endpoints to pass the relevant spatial observables and stability checks (C, energy and torque for cycles; all listed observables for fixed paths). Open symbols/dashed segments denote single-level, incomplete or unresolved observations. Connections do not establish a continuous branch or angular-step convergence."
+}
