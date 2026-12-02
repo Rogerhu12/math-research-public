@@ -1,6 +1,7 @@
 # 结论索引
 
 - [R475：实际53d旋转肩数据迫使有限距离曲率发散](results/R475-fixed-53d-rotational-cauchy-data-force-curvature-blowup.md)（已证明的指定类排除）：全负K带的W首正末负，C² Cauchy唯一性迫旋转在简单零发散；准确保肩类无精确C²延拓。一般肩数据和别的完整g仍开放，无C⁰误差底。
+- [R9003：闭环面非圆外腰上的两个准确圆弧及运动标记](results/R9003-two-circular-arcs-in-a-noncircular-closed-waist.md)（已证明的完整输入与条件几何）：释放整圆外腰，仍四缝C²；局部圆心不同的两标记刚体运动给δE>0，保内腰材料下界。有限b自己的法管及全闭等距方程另付；已有三阶兼容/Gauss真实66→204发现程序，不计固定g收敛。
 
 - [R474：R436弯壁整圈的真实修复与全嵌入族](results/R474-repaired-R436-curved-circles-and-embedded-family.md)（已证明）：保准确旋转平肩，真实5bf100两弯壁圈全角全时II负定；有理控制证明新完整C²嵌入族、自己D和5%材料、端态非全等。六网G约2731ppm；新reach与完整1ppm未付。
 - [R9002：新双柱腰完整实体的全时法管、材料/图像变化及固定g分支](results/R9002-closed-two-waist-torus-geometry-and-elliptic-branch.md)（已证明）：真实170系数闭族含四静态标记，全部连续域/时间reach≥.344、D≤3.423、δmat>.21336885及δE>0；862072叶、面积完整、0未决。固定g独网误差约.01514，且其一条正K纬圈严格II异号，排当前C²邻域准确实现；转非圆外腰新输入。
