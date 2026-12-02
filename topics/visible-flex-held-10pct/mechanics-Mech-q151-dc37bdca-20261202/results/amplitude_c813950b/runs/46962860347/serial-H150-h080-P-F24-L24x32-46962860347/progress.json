@@ -5,8 +5,8 @@
   "level": "P-F24-L24x32",
   "mode": "cycle",
   "label": "serial-H150-h080-P-F24-L24x32-46962860347",
-  "at_utc": "2026-12-02T22:56:39.597078+00:00",
-  "elapsed_s": 180.96153056900002,
+  "at_utc": "2026-12-02T22:59:44.595863+00:00",
+  "elapsed_s": 365.960309949,
   "process_returncode": null,
   "output_lines": 26,
   "last_output": [
