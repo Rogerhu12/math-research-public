@@ -13,8 +13,9 @@ from pathlib import Path
 from types import SimpleNamespace
 import time
 import numpy as np
-from scipy.integrate import solve_ivp
-from scipy.interpolate import CubicSpline
+from scipy.integrate import solve_ivp, OdeSolution
+from scipy.integrate._ivp.rk import Dop853DenseOutput
+from scipy.interpolate import CubicSpline, BSpline
 
 import r938_nonlinear_two_cap_XYZ_with_the_true_developable_middle_belt as core
 pair=core.pair; flat=core.flat
@@ -23,10 +24,49 @@ SOURCE='396a558473573b3a6d1503b5504311c0e6f9554d433392457caea367a1abc14b'
 STATE='91b6e0946c5766bb5b6fd61d2db7de12764532c40e49349fc802bef67b8e6265'
 
 
-def raw_model(src,profile,sign,a,c4,f4,c6,f6,f3):
+class DenseCache:
+    """Lossless numeric storage for the actual DOP853 dense polynomials."""
+    def __init__(self,path,source,identity,prior=None,sha=None):
+        self.path=path; self.identity=np.asarray(identity,dtype=np.float64)
+        self.data=dict(identity=self.identity,receipt=np.array(SOURCE),controls=np.array(STATE),
+                       edges=source.all_edges.copy(),format_version=np.array(1))
+        self.restored=prior is not None
+        if self.restored:
+            if not sha or hashlib.sha256(Path(prior).read_bytes()).hexdigest()!=sha:
+                raise ValueError('wrong dense physical field artifact')
+            with np.load(prior,allow_pickle=False) as ar:
+                if str(ar['receipt'])!=SOURCE or str(ar['controls'])!=STATE or int(ar['format_version'])!=1:
+                    raise ValueError('different physical-field source identity')
+                if not np.array_equal(ar['identity'],self.identity):
+                    raise ValueError('different exact finite material or bending coefficients')
+                if ar['edges'].shape!=source.all_edges.shape or max(abs(ar['edges']-source.all_edges))>4e-14:
+                    raise ValueError('different physical segments for archived dense polynomials')
+                self.data={k:ar[k].copy() for k in ar.files}
+    def put(self,key,sol):
+        self.data[key+'_ts']=np.asarray(sol.ts)
+        self.data[key+'_y']=np.stack([s.y_old for s in sol.interpolants])
+        self.data[key+'_F']=np.stack([s.F for s in sol.interpolants])
+    def get(self,key):
+        ts=self.data[key+'_ts']; ys=self.data[key+'_y']; coeff=self.data[key+'_F']
+        return OdeSolution(ts,[Dop853DenseOutput(l,r,y,f) for l,r,y,f in zip(ts[:-1],ts[1:],ys,coeff)])
+    def save(self):
+        tmp=self.path.with_name(self.path.stem+'.tmp.npz')
+        np.savez_compressed(tmp,**self.data); tmp.replace(self.path)
+        return dict(name=self.path.name,sha256=hashlib.sha256(self.path.read_bytes()).hexdigest(),
+                    restored=self.restored,dense_segments=sum(key.endswith('_ts') for key in self.data),
+                    scipy_interpolant='Dop853DenseOutput(t_old,t,y_old,F), scalar Fourier fields available everywhere')
+
+
+def raw_model(src,profile,sign,a,c4,f4,c6,f6,f3,cache):
     u=2*PI*np.arange(21)/21
     ac=c4+sign*a*f4; fc=sign*f4
-    info,path,last,d=pair.third(src.label,profile,src.q,src.v,6e-13,ac,fc,sign*a*f3,sign*f3,c6+sign*a*f6,sign*f6,keep=True)
+    if cache.restored:
+        path=[(st,w,angle,cache.get('shape'+str(i))) for i,(st,w,angle,_) in enumerate(src.parts)]
+        d=src.disk; last=cache.data['shape_last']; info=json.loads(str(cache.data['shape_report']))
+    else:
+        info,path,last,d=pair.third(src.label,profile,src.q,src.v,6e-13,ac,fc,sign*a*f3,sign*f3,c6+sign*a*f6,sign*f6,keep=True)
+        for i,(_,_,_,sol) in enumerate(path): cache.put('shape'+str(i),sol)
+        cache.data['shape_report']=np.array(json.dumps(info)); cache.data['shape_last']=last.copy()
     y,xx,vv=core.initial_jets(u,sign*a,c4,f4,c6,f6,f3)
     er=np.column_stack((np.cos(u),np.sin(u),0*u)); e=np.column_stack((-np.sin(u),np.cos(u),0*u)); ez=0*e; ez[:,2]=1
     co=[np.cos(k*u)[:,None] for k in (2,4,6)]; sn=[np.sin(k*u)[:,None] for k in (2,4,6)]; cross=np.cross
@@ -42,7 +82,7 @@ def raw_model(src,profile,sign,a,c4,f4,c6,f6,f3):
         return np.stack([B1,B2+cross(w1,B1)/2,B3+2*cross(w1,B2)/3+cross(w2,B1)/3+cross(w1,cross(w1,B1))/6,
                          *frames(s,T)]).ravel()
     seg=[]
-    for start,w,angle,sol in path:
+    for i,(start,w,angle,sol) in enumerate(path):
         def geometry(x,angle=angle,sol=sol):
             b,n=angle(x); b=b[0]; n=n[0]; data=sol(x); p=data[0]; sy=np.sin(b); z=data[1:16]
             _,e2,_,l,m,nn,l0,n0,l4,m4,n4,*_=pair.jet.shape(p,-np.cos(b),sy,n,z[:10])
@@ -50,9 +90,13 @@ def raw_model(src,profile,sign,a,c4,f4,c6,f6,f3):
             return b,n,(m,nn,n0,m4,n4,ff/(2*p*p),e2-n*aa/sy**2,j/(6*p*p),e6-n*c/sy**2)
         def rhs(x,s):
             b,n,F=geometry(x); return w*evolve(s,b,F)
-        eq=solve_ivp(rhs,(0.,1.),y,method='DOP853',rtol=1.5e-12,atol=3e-13,max_step=1/8,dense_output=True)
-        if not eq.success: raise ValueError(eq.message)
-        seg.append((start,start+w,lambda t,st=start,w=w,f=eq.sol,g=geometry:(f((t-st)/w),*g((t-st)/w)))); y=eq.y[:,-1]
+        key='physical'+str(i)
+        if cache.restored: dense=cache.get(key); final_state=cache.data[key+'_terminal']
+        else:
+            eq=solve_ivp(rhs,(0.,1.),y,method='DOP853',rtol=1.5e-12,atol=3e-13,max_step=1/8,dense_output=True)
+            if not eq.success: raise ValueError(eq.message)
+            dense=eq.sol; cache.put(key,dense); final_state=eq.y[:,-1].copy(); cache.data[key+'_terminal']=final_state
+        seg.append((start,start+w,lambda t,st=start,w=w,f=dense,g=geometry:(f((t-st)/w),*g((t-st)/w)))); y=final_state
     ad=last[1]; bd=last[3]; aa,ff,aa6,ff6=last[16:]; R=np.tan(d/2)
     c0=(ad*bd/8-ad**3/32)/R**6; c1=-ad**3/(48*R**6)
     make=lambda A,B:np.polynomial.polynomial.polymul(np.polynomial.polynomial.polymul([1,1],[A,B]),[c0,c1])
@@ -67,9 +111,12 @@ def raw_model(src,profile,sign,a,c4,f4,c6,f6,f3):
         return r,1.,(m,-l,n0,-l4,-l4,m32,n32,-l6,-l6)
     def sphere(x,s):
         b,n,F=polargeom(x); return evolve(s,b,F)
-    eq=solve_ivp(sphere,(0.,d),y,method='DOP853',rtol=1.5e-12,atol=3e-13,max_step=d/22,dense_output=True)
-    if not eq.success: raise ValueError(eq.message)
-    seg.append((src.polar,src.end,lambda t:(eq.sol(t-src.polar),*polargeom(t-src.polar)))); ends=[s[1] for s in seg]
+    if cache.restored: diskdense=cache.get('disk')
+    else:
+        eq=solve_ivp(sphere,(0.,d),y,method='DOP853',rtol=1.5e-12,atol=3e-13,max_step=d/22,dense_output=True)
+        if not eq.success: raise ValueError(eq.message)
+        diskdense=eq.sol; cache.put('disk',diskdense)
+    seg.append((src.polar,src.end,lambda t:(diskdense(t-src.polar),*polargeom(t-src.polar)))); ends=[s[1] for s in seg]
     trace=[]
     for Xb,Vb in zip(xx,vv):
         traces=[]
@@ -90,8 +137,8 @@ def raw_model(src,profile,sign,a,c4,f4,c6,f6,f3):
 
 
 class PhysicalFields:
-    def __init__(self,src,profile,sign,a,c4,f4,c6,f6,f3):
-        self.src=src; self.evaluate,self.trace,self.ode,nseg=raw_model(src,profile,sign,a,c4,f4,c6,f6,f3)
+    def __init__(self,src,profile,sign,a,c4,f4,c6,f6,f3,cache):
+        self.src=src; self.evaluate,self.trace,self.ode,nseg=raw_model(src,profile,sign,a,c4,f4,c6,f6,f3,cache)
         self.at_pole=self.evaluate(src.end); self.cache={}
         self.seam_difference=self.evaluate(src.polar,nseg-2)-self.evaluate(src.polar,nseg-1)
         self.seam_jet_mismatch=np.max(abs(self.seam_difference),axis=(2,3)).tolist()
@@ -302,6 +349,7 @@ def main():
     ap.add_argument('--output',default='r938_actual_jet_enriched_positions.json')
     ap.add_argument('--state-dir',default='r938_actual_jet_enriched_states')
     ap.add_argument('--iterations',type=int,default=11)
+    ap.add_argument('--physical-cache'); ap.add_argument('--physical-cache-sha256')
     args=ap.parse_args(); start=time.perf_counter_ns()
     raw=Path(args.finite_summary).read_bytes(); fr=Path(args.finite_state).read_bytes()
     if hashlib.sha256(raw).hexdigest()!=SOURCE or hashlib.sha256(fr).hexdigest()!=STATE:
@@ -320,7 +368,39 @@ def main():
     flat.save(args.output,out)
     flat.old.he.geometry('short-wide'); pr=flat.old.he.IntegratedProfile(720)
     src=core.Source(tags[0],pr,rows[0],betas[0],a); original=core.Basis(src,7,7)
-    field=PhysicalFields(src,pr,1.,a,c4,f4,c6,f6,f3); belt=core.Belt(a,c4,f4,c6,f6,f3)
+    if any(accepted[k]!=prev[k] for k in ('rows','labels','beta','half_width','centre_coefficients','D_upper')):
+        raise ValueError('frozen accepted material does not equal the completed finite run')
+    with np.load(args.finite_state,allow_pickle=False) as saved:
+        oldtime=saved['time'].copy(); oldCO=saved['coefficients'].copy(); oldJ=saved['projected_jets'].copy()
+        kuz=saved['upper_knots'].copy(); klz=saved['lower_knots'].copy()
+    identity=[*rows[0],betas[0],a,c4,f4,c6,f6,f3]
+    cache=DenseCache(dest/'physical_shape_and_XYZ_dense.npz',src,identity,args.physical_cache,args.physical_cache_sha256)
+    gen=original.knots.copy()
+    have_same_shape=(kuz.shape==gen.shape)
+    out['restored_basis_identity']=dict(input_knots_hex=[float(v).hex() for v in kuz],
+        lower_input_knots_hex=[float(v).hex() for v in klz],regenerated_knots_hex=[float(v).hex() for v in gen],lower_equals_upper=np.array_equal(kuz,klz),
+        radial=7,angular_order=7,coefficient_shape=list(oldCO.shape),projected_jet_shape=list(oldJ.shape),
+        maximum_knot_difference=float(np.max(abs(kuz-gen))) if have_same_shape else None,
+        maximum_knot_ULPs=int(np.max(abs(kuz.view(np.int64)-gen.view(np.int64)))) if have_same_shape else None,
+        source_edges=src.all_edges.tolist(),source_seam_radius_error=src.seam_error,
+        saved_source_seam_radius_error=accepted['source_seam_errors'],physical_coefficients_input=identity)
+    flat.save(args.output,out)
+    field=PhysicalFields(src,pr,1.,a,c4,f4,c6,f6,f3,cache)
+    out['physical_field_archive']=cache.save(); flat.save(args.output,out)
+    report=out['restored_basis_identity']
+    if not have_same_shape or not np.array_equal(kuz,klz) or not np.all(np.isfinite(kuz)) or not np.all(np.diff(kuz)>=0):
+        raise ValueError('archived radial structure or symmetric material differs; inspect restored_basis_identity')
+    gridknots=set(np.linspace(0.,1.,8)); structural=np.array([x in gridknots for x in gen])
+    if (not np.array_equal(gen[structural],kuz[structural]) or max(abs(gen-kuz))>4e-14
+            or max(abs(src.seam_error-np.asarray(accepted['source_seam_errors'])))>4e-14
+            or oldCO.shape!=(len(oldtime),2*original.total+4) or oldJ.shape!=(3,2*original.total+4)):
+        raise ValueError('fixed material, radial B-spline layout or coefficient dimensions differ; see restored_basis_identity')
+    # B-spline breakpoints are numerical basis data. Rebuild the two original coefficient
+    # maps with every stored binary64 knot, including source-dependent internal knots.
+    original.knots=kuz
+    original.spline=BSpline(kuz,np.eye(len(kuz)-4),3)
+    out['restored_basis_identity']['active_knots_bitwise_equal_checkpoint']=np.array_equal(original.spline.t,kuz)
+    belt=core.Belt(a,c4,f4,c6,f6,f3)
     if not np.array_equal(rows[0],rows[1]): raise ValueError('signed reflection assumption')
     t=core.sampling(src,96,True); un=2*PI*np.arange(23)/23
     F,_,_=field.enrichments(t,un)
@@ -329,10 +409,6 @@ def main():
            forbidden_pole_shape=field.pole_corrections,spherical_C2_seam_correction=field.seam_jet_mismatch,
            physical_enrichment_audit=audit(basis,pr))
     flat.save(args.output,out)
-    with np.load(args.finite_state) as saved:
-        oldtime=saved['time'].copy(); oldCO=saved['coefficients'].copy(); oldJ=saved['projected_jets'].copy()
-        if not np.array_equal(saved['upper_knots'],original.knots) or not np.array_equal(saved['lower_knots'],original.knots):
-            raise ValueError('restored material profile or original radial knots differ')
     n=original.total; nn=basis.total
     def expand(y):
         return np.r_[basis.expand(y[:n]),basis.expand(y[n:2*n]),y[-4:]]
@@ -355,12 +431,15 @@ def main():
     # Exact embedding of the complete previous finite checkpoint into the enlarged space.
     rec=[]
     for s in (0.,.125,.5,1.):
-        v=restore(s); z=expand(v); views,_=belt.data(s,v[-4:]); dif=[]
+        v=restore(s); z=expand(v); views,_=belt.data(s,v[-4:]); dif=[]; rel=[]
         for i,(b0,b1) in enumerate(zip((v[:n],v[n:2*n]),(z[:nn],z[nn:2*nn]))):
             b=core.baseline(gg,views[i]); values=gg.values(b,b1); prior=og.values(b,b0)
             dif.append([float(np.max(abs(x-y))) for x,y in zip(values,prior)])
-        rec.append(dict(s=s,upper_lower_X_U_T_UU_UT_TT=dif))
+            rel.append([float(np.max(abs(x-y))/(1+np.max(abs(y)))) for x,y in zip(values,prior)])
+        rec.append(dict(s=s,upper_lower_X_U_T_UU_UT_TT=dif,relative=rel))
     out['old_state_reproduction']=rec; flat.save(args.output,out)
+    if max(np.max(r['relative']) for r in rec)>5e-11:
+        raise ValueError('full six-derivative original checkpoint embedding did not reproduce')
     core.outer_system.bound=bound; times=np.unique(np.r_[oldtime,.00005,.00015,.0004,.0008,.0015,.003,.0075,.022,.05,.095])
     coeff=[]; micro=[]
     for j,s in enumerate(times):
