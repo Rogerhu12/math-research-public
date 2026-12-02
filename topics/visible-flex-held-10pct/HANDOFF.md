@@ -4,11 +4,11 @@
 
 ## 规则、授权和已读提交
 
-公开读头 **681f8731e266801e095f33ee0940f083cb4e9390**（15:29 UTC发起真实pull，完成后双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库本轮真实pull已到 **f640dd9ebd2035c02a3bd3306e62289f783398b5**，15:28核根README相对e7ef415467d03beb8c2017173f0698b6fade4839差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
+公开读头 **0a7b56bfcc8d6f9c46576874295182636ccfe47b**（15:36 UTC重建副本后真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库本轮真实pull已到 **f640dd9ebd2035c02a3bd3306e62289f783398b5**，15:28核根README相对e7ef415467d03beb8c2017173f0698b6fade4839差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
 
 根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/0e42aec83a53e8725ff58334886a4294aff73c18/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
 
-本次续接重推规则读头（双README空差）：681f8731e266801e095f33ee0940f083cb4e9390。
+本次续接重推规则读头（双README空差）：681f8731e266801e095f33ee0940f083cb4e9390、29334dcc22b22e237e8609d6000138ab97cc307e、0a7b56bfcc8d6f9c46576874295182636ccfe47b。
 
 ## 1. 原固定g径向精化
 
@@ -27,7 +27,7 @@ run46909068630四真新网由9016185882c8c91b8cc1f1d8fa2713cbadd42ae7发起，46
 - M48工件15622161326，field9e5971a6b251d4dbbd2b2bbc7fee7189005fe1f375ee7a58294d0bf296a18722；910442原行逐字同f96ea0a49918aee1e5d6e5b82ea43ad0f0effe22a8234eb3f248780998f1ac07，最大1.996636606445541e−10，Dmin .9936173010230176，新U差2.7065378374576e−8。
 各6次真更新，内端仍是各阶先前native的仿射条件，必须重新付新U的实际原native。9012 M48 API已success，工件15625055532 ZIP86e36d3e9805d4da9412acf67f127bf4c66de4ec7596cb32b4bbdf8ef8ddbf77；其实际field尚未独立提取。9012 M40仍在算。
 
-未推但已审新源在held10-geometry-recovered/angle-arc/radial-successor：radial_paid_return.py 90028664da8a1ddf6c4d47bfb97f539b9c332ca230cfae79a30a39df913a828d；e459_angular_shoulder.py 69335b9a3da95755ea3b826846d5030f1f026944c2bade8d18799b5e16037b40；radial_native_successor.py beb9de6af80344321ba89150576b19acb6155fa9ac8ab88987c7584094281008。两个新U的源绑定/root全部原行、各自旧FJ/T、真g/cut已独立通过。先启动真正同H高肩和全新1152原native，不重复旧根。native YAML旧strong根恢复断言已发现并修，当前9415d073b5cbf5f2ca44b352d2b32ff5e51c9b260f63f1135d1a5421e52f015c；肩YAML8625248236b8fdaccce3b13af30fb3fd23db157dfd421c73b8b0c81ef7b714f3。发布前更新RULES_READ并审修正小差。
+两4693真根的原all-row replay、真实同H高肩、新1152原native/quad/物理/新内口联合验收源已根审并部署，[入口与源签名](notes/2026-12-02-980f70e5-high-radial-unit-successors.md)。native恢复误含旧strong根断言已纠正并读差；root两阶生产source()全实核。9012 M48新场6a8fc71e79a9c309ada1e0cc0658bbff98704b1762c96fcaa7e108a3e81a8e08的原1748328行4.64054609e−10，但采样S有负值，geometry正在证穿零和无除法原式不相容（R204预留）；先不排该L2的昂贵native。
 
 ## 3. 新62e候选自己的完整返回
 
@@ -45,4 +45,4 @@ keep全部原肩内部方向46911732949/15623825128已返回，原68417矩阵逐
 
 ## 资源与不中断接续
 
-15:32 UTC宿主exec断开并显示unavailable；GitHub连接器可读写，云原计算继续。未回读结果不认通过，恢复后补拉取并优先推已审小源/小系数。只迁自己不可变数据并逐SHA后软链；held10-work中readonly-offload.json、runtime-offload-1403.json、runtime-offload-1532.json、private-pack-cache-1404.json、public-pack-cache-1430.json、git-pack-cache-1505.json、git-pack-cache-1529.json记全部。/tmp或/dev/shm消失则以远端和真实工件恢复；根已审却未推的源见上述路径。geometry继续真高阶/新内口；history继续新自己45与全圈设计；runs继续全闭面同g修正及精化。只有同一族全部完成才改QUEUE完成。
+15:32 UTC宿主重置，已用连接器推ffbcaf3fbb10efa810932c689e2ab2b372d280e8保全记录；现已恢复，临时内存全清，云原计算继续。未回读结果不认通过，恢复后补拉取并优先推已审小源/小系数。只迁自己不可变数据并逐SHA后软链；held10-work中readonly-offload.json、runtime-offload-1403.json、runtime-offload-1532.json、private-pack-cache-1404.json、public-pack-cache-1430.json、git-pack-cache-1505.json、git-pack-cache-1529.json记全部。/tmp或/dev/shm消失则以远端和真实工件恢复；已审phase源待推；runs训练候选的小系数未成功写持久路径，必须按已付输入确定性重建，未重读前不认独立验收。geometry继续真高阶/新内口；history继续新自己45与全圈设计；runs继续全闭面同g修正及精化。只有同一族全部完成才改QUEUE完成。

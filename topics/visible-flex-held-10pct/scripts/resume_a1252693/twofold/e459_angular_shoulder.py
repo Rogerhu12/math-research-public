@@ -27,6 +27,7 @@ def main():
     for name in ('source','seed','annulus','tail','out'):
         p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--allow-affine-end',action='store_true')
+    p.add_argument('--radial-value-replay',type=Path,help='Original refined annulus all-row replay for a physical value-only shoulder solve')
     p.add_argument('--tol',type=float,default=2e-8);p.add_argument('--max-nodes',type=int,default=4000)
     p.add_argument('--warm-stride',type=int,default=3)
     p.add_argument('--factor-work',type=Path,help='Compute the complete physical height Jacobian and closed angular Newton direction')
@@ -36,11 +37,27 @@ def main():
     p.add_argument('--fractions',default='.25,.5,1')
     a=p.parse_args()
     rr=read(a.annulus/'final.json');field=a.annulus/rr['field'];geom=a.annulus/rr['geometry'];seed=read(a.seed/'summary.json')
-    tail=read_tail(a.tail,allow_linear=a.allow_affine_end);H=tail['physical_H'];m=len(H);old=seed['modes']
+    if a.radial_value_replay:
+        rv=read(a.radial_value_replay)
+        assert a.factor_work is None and a.tail.resolve()==field.resolve() and a.allow_affine_end
+        assert rv['root_file']==digest(a.annulus/'final.json') and rv['field']==digest(field)==rr['field_sha256']
+        assert rv['metric']==rr['metric'] and rv['original_physical_residual']<2e-9 and rv['original_D']>0
+        assert rv['level']==rr['levels_radial'] and rv['order']==rr['theta_modes'] and rv['original_rows']==rr['unforced_original_physical_rows']
+        with np.load(field) as z:
+            H=z['Hphysical'];m=len(H)
+            assert rr['peak_hex']==float(seed['peak']).hex() and rr['turn_caps_hex']==[float(v).hex() for v in seed['turn_caps']]
+            assert digest(a.seed/'state.npz')==rr['source_shoulder']
+            tail=dict(physical_H=H,slope=z['slope'],second=z['second'],angles=2*np.arange(1,m+1),field=np.array(digest(field)),
+                      metric=z['geometry'],verified_deep=False)
+        assert m==rv['order'] and all(hashlib.sha256(bits(tail[key])).hexdigest()==rv[tag] for key,tag in
+                [('physical_H','actual_outer_H'),('slope','actual_outer_slope'),('second','actual_outer_second')])
+    else:
+        tail=read_tail(a.tail,allow_linear=a.allow_affine_end);H=tail['physical_H'];m=len(H)
+    old=seed['modes']
     fractions=[float(v) for v in a.fractions.split(',')]
     if not (32<=old<=m<=48 and 1<=a.warm_stride and all(0<f<=1 for f in fractions)):
         raise ValueError('Unsupported order, warm mesh, or angular step fractions')
-    if not (rr in read(a.annulus/'history.json') and rr['accepted'] and rr['modes']==m
+    if not (rr in read(a.annulus/'history.json') and rr['accepted'] and (rr['theta_modes'] if a.radial_value_replay else rr['modes'])==m
             and digest(field)==rr['field_sha256']==tail['field'].item() and tail['metric'].item()==rr['metric']==rr['fixed_full_geometry']
             and seed['fixed'] and seed['solver_success'] and seed['annular_metric']==rr['metric']
             and seed['raw_sha256']==digest(a.seed/'state.npz') and seed['quintic_sha256']==digest(a.seed/'physical.npz')
@@ -121,6 +138,10 @@ def main():
     ret.update(field=digest(field),raw=meta['raw_sha256'],physical=meta['quintic_sha256'],metric=rr['metric'],order=m,
                G=meta['axis_support_gap'],old_seed_order=old,physical_outer_dn=digest(a.tail),deep_at_current_U=tail['verified_deep'],
                actual_slope_coefficients=(sl-tail['slope']).tolist(),actual_second_coefficients=(ss-tail['second']).tolist())
+    if a.radial_value_replay:
+        ret['annular_value_field']=ret.pop('physical_outer_dn')
+        ret['annular_unit_replay']=digest(a.radial_value_replay)
+        ret['annular_native_at_new_U_pending']=True
     write(a.out/'angular-joint.json',ret)
     if not a.factor_work:return
     tangent=a.out/'tangent'

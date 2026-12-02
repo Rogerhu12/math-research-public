@@ -1,0 +1,257 @@
+name: Held10 true angular native returns at the new physical inner heights of the refined radial units
+'on':
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-980f70e5-radial-new-native.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-a253-radial-native-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  native:
+    name: Original fresh native port M${{ matrix.order }} ${{ matrix.level }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - order: 40
+          graph: 15511730626
+          level: level1
+          unit: 15621036024
+          field: 20a25324f998cfbe80171009aabc88966450815c8eaf5ec3bdc04e11aeb7041b
+        - order: 48
+          graph: 15512648390
+          level: level1
+          unit: 15622161326
+          field: 9e5971a6b251d4dbbd2b2bbc7fee7189005fe1f375ee7a58294d0bf296a18722
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 29334dcc22b22e237e8609d6000138ab97cc307e
+      ANGULAR_MODES: ${{ matrix.order }}
+      LEVEL: ${{ matrix.level }}
+      FIELD: ${{ matrix.field }}
+      OPENBLAS_CORETYPE: SkylakeX
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15589554169'
+        run-id: '46851682230'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-center
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15371560027'
+        run-id: '46401640368'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/template
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: ${{ matrix.graph }}
+        run-id: '46691416631'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/high-graph
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: ${{ matrix.unit }}
+        run-id: '46909068630'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-unit
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-a253-fixed-m${{ matrix.order }}-physical-46878999779-1
+        run-id: '46878999779'
+        github-token: ${{ github.token }}
+        path: ${{ runner.temp }}/prior
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-a253-fixed-m${{ matrix.order }}-native-46868944660-1
+        run-id: '46868944660'
+        github-token: ${{ github.token }}
+        path: ${{ runner.temp }}/original
+    - name: Check current rules and restore the previously solved center inputs
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+        python - <<'RESTORE'
+        import hashlib,json,os,posixpath,shutil,tarfile
+        from pathlib import Path,PurePosixPath
+        r=Path(os.environ['RUNNER_TEMP']).resolve();paid=r/'paid-center';report=json.loads((paid/'checkpoint-report.json').read_text())
+        def sha(path):
+            with path.open('rb') as st:return hashlib.file_digest(st,'sha256').hexdigest()
+        assert sha(paid/'center-checkpoint.tgz')=='bb6973594e168b60265c2b29d5216165e4085a92bf94d35da0a29139d0c6f0d6'
+        assert report['label']=='columns' and report['original_root']==str(r)
+        source=PurePosixPath(report['original_root'])
+        dirs=('source-work/','factory/')
+        allowed={str(f).split('/')[0] for f in report['included']}
+        def clean(name):
+            key=posixpath.normpath(name)
+            if key.startswith(('/','../')) or key in ('.','..'):raise ValueError(name)
+            return key
+        def link_target(key,item):
+            to=PurePosixPath(item.linkname)
+            if to.is_absolute():to=to.relative_to(source)
+            elif item.issym():to=PurePosixPath(key).parent/to
+            target=clean(str(to))
+            if target.split('/')[0] not in allowed:raise ValueError((key,target))
+            return target
+        with tarfile.open(paid/'center-checkpoint.tgz','r:gz') as pack:
+            members={}
+            for item in pack:
+                if item.name in ('.','./'):continue
+                k=clean(item.name)
+                if k in members:raise ValueError(('duplicate path',k))
+                members[k]=item
+            chosen={k for k in members if k.startswith(dirs)}
+            assert {'source-work/chord-source/scripts/950f-tail-stage-port-v3.mjs',
+                    'factory/bundle/topics/visible-flexible-closed-surface/scripts/closing_recalibrated_tail.mjs'}<=chosen
+            links={};pending=list(chosen)
+            while pending:
+                key=pending.pop();item=members[key]
+                if not (item.issym() or item.islnk()):continue
+                target=link_target(key,item)
+                if target not in members:raise ValueError(('link target outside retained archive',key,target))
+                links[key]=target
+                extra={target}
+                if members[target].isdir():extra.update(k for k in members if k.startswith(target+'/'))
+                fresh=extra-chosen;chosen.update(fresh);pending.extend(fresh)
+            for key,item in members.items():
+                if key not in chosen or key in links:continue
+                dest=r/key;dest.parent.resolve().relative_to(r)
+                dest.parent.mkdir(exist_ok=True,parents=True)
+                if item.isdir():dest.mkdir(exist_ok=True);continue
+                if not item.isreg():raise ValueError(('unsupported member',key))
+                with pack.extractfile(item) as src,dest.open('xb') as out:shutil.copyfileobj(src,out)
+                dest.chmod(item.mode&0o777)
+            for key,target in links.items():
+                dest=r/key;dest.parent.mkdir(exist_ok=True,parents=True)
+                dest.symlink_to(os.path.relpath(r/target,dest.parent),target_is_directory=members[target].isdir())
+            for key,target in links.items():
+                resolved=(r/key).resolve(strict=True);resolved.relative_to(r)
+                assert resolved==(r/target).resolve(strict=True)
+        for path,token in report['small_receipts'].items():
+            if path in chosen:assert sha(r/path)==token,path
+        assert (r/'source-work/chord-source/scripts/950f-tail-stage-port-v3.mjs').is_file()
+        assert (r/'factory/bundle/topics/visible-flexible-closed-surface/scripts/closing_recalibrated_tail.mjs').is_file()
+        assert (r/'template/unedited/pulse-0.13').is_dir() and (r/'design/port32/linear-port.json').is_file()
+        assert (r/f"high-graph/m{os.environ['ANGULAR_MODES']}/linear-port.json").is_file()
+        assert (r/'paid-unit/radial-annulus/field-000.npz').is_file() and (r/'prior/high-native/chart/node-tangents.npz').is_file()
+        assert (r/'original/high-native/wire/final/004.output').is_file()
+        RESTORE
+        cat > "$RUNNER_TEMP/checked-angular.py" <<'RULES'
+        import os,sys
+        from pathlib import Path
+        sys.path.insert(0,str(Path(os.environ['TOPIC']).resolve()/'scripts/resume_a1252693/tail'))
+        from q151_feedback_collar_stages import command
+        r=Path(os.environ['RUNNER_TEMP'])
+        topic=Path(os.environ['TOPIC']).resolve();m=os.environ['ANGULAR_MODES']
+        cmd=[sys.executable,'-u',topic/'scripts/resume_980f70e5/radial_native_successor.py','--phase',sys.argv[1],
+             '--ring',r/'paid-unit/radial-annulus','--prior',r/'prior/high-native','--original',r/'original/high-native',
+             '--out',r/'high-native','--modes',m,'--level',os.environ['LEVEL'],'--field-sha',os.environ['FIELD']]
+        if sys.argv[1]=='prepare':
+            cmd.extend(['--chord',r/'source-work/chord-source','--factory',r/'factory/bundle/topics/visible-flexible-closed-surface',
+                        '--template',r/'template/unedited/pulse-0.13','--port',r/f'high-graph/m{m}/linear-port.json','--prefix-port',r/'design/port32/linear-port.json'])
+        command(r,cmd)
+        RULES
+
+    - name: Reassemble all radial annular rows and build the original physical factory at the new full inner vector
+      run: python "$RUNNER_TEMP/checked-angular.py" prepare
+    - name: Solve all 1152 genuine native shooting equations and both ends at the new vector and pay fresh F/J
+      id: native
+      timeout-minutes: 265
+      run: python "$RUNNER_TEMP/checked-angular.py" solve
+    - name: Preserve independently resumable new original root and final full F/J
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: held10-radial-fresh-m${{ matrix.order }}-${{ matrix.level }}-original-${{ github.run_id }}-${{ github.run_attempt }}
+        retention-days: 60
+        compression-level: 1
+        if-no-files-found: warn
+        path: |
+          ${{ runner.temp }}/high-native/annulus-replay.json
+          ${{ runner.temp }}/high-native/fresh-native-input.json
+          ${{ runner.temp }}/high-native/native/binding.json
+          ${{ runner.temp }}/high-native/native/initial-export.json
+          ${{ runner.temp }}/high-native/native/runtime.json
+          ${{ runner.temp }}/high-native/native/ready.json
+          ${{ runner.temp }}/high-native/native/graph.json
+          ${{ runner.temp }}/high-native/native/native/native-manifest.json
+          ${{ runner.temp }}/high-native/original-root
+          ${{ runner.temp }}/high-native/wire
+          ${{ runner.temp }}/rules-read-heads.txt
+    - name: Recompute all high-mode tangent columns on the fresh original F/J in binary128
+      if: ${{ !cancelled() && steps.native.outcome=='success' }}
+      id: chart
+      run: python "$RUNNER_TEMP/checked-angular.py" chart
+    - name: Return and independently bind the genuine nonlinear physical cut and compare it to the annulus
+      id: physical
+      if: ${{ !cancelled() && steps.chart.outcome=='success' }}
+      run: python "$RUNNER_TEMP/checked-angular.py" physical
+    - name: Reassemble the annulus with this new nonlinear cut and check the complete transported two-jet
+      if: ${{ !cancelled() && steps.physical.outcome=='success' }}
+      run: |
+        python - <<'PYJOINT'
+        import os,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);topic=Path(os.environ['TOPIC']).resolve()
+        sys.path.insert(0,str(topic/'scripts/resume_a1252693/tail'))
+        from q151_feedback_collar_stages import command
+        command(r,[sys.executable,'-u',topic/'scripts/resume_a1252693/geometry/radial_nonlinear_close.py',
+                   '--ring',r/'paid-unit/radial-annulus','--native',r/'high-native','--original',r/'high-native','--out',r/'high-native/annular-joint'])
+        PYJOINT
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-radial-fresh-m${{ matrix.order }}-${{ matrix.level }}-physical-${{ github.run_id }}-${{ github.run_attempt }}
+        retention-days: 60
+        compression-level: 1
+        if-no-files-found: warn
+        path: |
+          ${{ runner.temp }}/high-native/annulus-replay.json
+          ${{ runner.temp }}/high-native/fresh-native-input.json
+          ${{ runner.temp }}/high-native/chart
+          ${{ runner.temp }}/high-native/jets
+          ${{ runner.temp }}/high-native/independent-cut
+          ${{ runner.temp }}/high-native/original-material.json
+          ${{ runner.temp }}/high-native/physical.npz
+          ${{ runner.temp }}/high-native/complete.json
+          ${{ runner.temp }}/high-native/annular-joint
+          ${{ runner.temp }}/rules-read-heads.txt
