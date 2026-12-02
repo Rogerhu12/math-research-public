@@ -1,0 +1,74 @@
+{
+  "scope": "Mech-q151-c813950b-20261202; free natural A, polar_caps, PA12, Koiter",
+  "baseline_run": "46932471762",
+  "baseline_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "common_gates": {
+    "native_dual_max_sqrt_N_mm": 2e-05,
+    "total_energy_and_torque_relative_max": 0.01,
+    "other_nonzero_observables_relative_max": 0.02,
+    "near_zero": "Record absolute error, physical scale and control or symmetry identity. Relative difference unresolved.",
+    "identity": "同一自然态、规范、控制量及同名材料点。共同正权规则和峰值规则各存哈希；匹配两侧空间、载荷方向、保存场与原回执。"
+  },
+  "requirements": [
+    {
+      "request": 1,
+      "quantity": "定幅路径、材料应变峰与零幅状态",
+      "needed": [
+        "两方向、五方位、两空间级；原跨度驻点、固定截面惯性、G4/G6同场、膜与两面应变峰",
+        "换号或能量割线异常区间实际细分；比较增加幅点后的峰值与位置",
+        "零幅的固定截面、给定射线单边互补、释放双谐波的G-only余力；余力通过时才判全自由谱。两级比较B配准RMS"
+      ],
+      "derived_quantities": {
+        "sampled_full_amplitude_reference_climb": "max_i E_i − E(C0)",
+        "largest_sampled_uphill_from_prior_low": "max(0, max_{i<j}(E_j−E_i))，按C递减排列",
+        "large_lobe_escape_barrier": "同一连续支的高瓣幅局部谷至相邻低幅鞍；须真实平衡、径向反力为零或相应边界条件、有效曲率符号、稳定截面和相邻细化"
+      }
+    },
+    {
+      "request": 2,
+      "quantity": "五厚度、D150对照及临界厚度",
+      "needed": [
+        "任选一个已核非零保存场，换h保持相同系数与尺寸，独立检验Um/h、Ub/h³；另列同C同支松弛后的厚度趋势",
+        "30/45/60/90°按角分别跟踪与高瓣幅相连的稳定谷/邻鞍，厚度两侧括区及折叠，空间细化后关心的h和幅值位置误差≤2%",
+        "0°自然A的结论取自非负能量及零能参考；高谷消失与继续下降到零分别核查"
+      ]
+    },
+    {
+      "request": 3,
+      "quantity": "只控方位的往返、跳变和滞回",
+      "needed": [
+        "从自然A连续经180°返回，保留上一实际平衡场、正反支、C/U/力矩、转角闭合误差与循环功",
+        "相同空间比较15°与7.5°完整往返；疑似跳变处从正反实际前态各作局部角步加密，必要时细至3.75°或更小，直至观测和跳点定位达到门槛",
+        "逐态事后native校正若改变所处分支，用前一native实际状态重建邻域连续轨迹"
+      ]
+    },
+    {
+      "request": 4,
+      "quantity": "薄壳限制、激活垒比与0.6 mm归属",
+      "needed": [
+        "复用同一h/α已核谷和鞍的激活能，除以原第3节规定族弯曲能垒。缺少该对时数值为空并注明原因",
+        "以自然A面积对保存场配准同名材料点的完整Fα，读RMS/尺寸，联合C/C0与Um观察厚度趋势",
+        "0.6 mm按各方位已收敛折叠括区与真实方位轨迹判断"
+      ],
+      "saved_field_reader": {
+        "script": "../scripts/amplitude_phase_distance_c813950b.py",
+        "arguments": "--cache <cache> --receipt <branch.json> --states <state-directory> --out <distances.json> [--index 0 6 12]",
+        "observable": [
+          "F_alpha_registered_rms_mm",
+          "F_alpha_registered_rms_over_nominal_size",
+          "B_registered_rms_mm"
+        ],
+        "reference": "规定角的完整q151（含原标记）；每个参照分别做自然A面积正权的SO(3)刚体配准。"
+      }
+    },
+    {
+      "request": 5,
+      "quantity": "手持与硬夹具措辞",
+      "status": "completed",
+      "source_commit": "1bf6ea05b9fb6b2a7ed3307d487d1aa0ddedd046",
+      "needed": [
+        "第3节规定族、第4.1节逐点固定及结论相应表述，保留既有数值。新自由响应另列。"
+      ]
+    }
+  ]
+}
