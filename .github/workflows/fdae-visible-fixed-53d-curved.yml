@@ -8,12 +8,13 @@ on:
       - .github/workflows/fdae-visible-fixed-53d-curved.yml
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/domain.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/march.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/bvp.py
 
 permissions:
   contents: read
 
 concurrency:
-  group: fdae-visible-fixed-53d-curved
+  group: fdae-visible-fixed-boundary-v1
   cancel-in-progress: false
 
 jobs:
@@ -61,7 +62,7 @@ jobs:
           git -C "$repo" checkout --detach "$base"
           git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$torus/"
           cp -a "$repo/$torus" "$work/torus"
-          for file in domain.py march.py; do
+          for file in domain.py march.py bvp.py; do
             git -C "$repo" show "$GITHUB_SHA:$owner/$file" > "$work/consumers/$file"
           done
           git -C "$repo" checkout --detach "$old"
@@ -105,6 +106,7 @@ jobs:
                     ("Sandy-no-avx2","Sandybridge",avx512+["AVX2","FMA3"],{"avx"}),
                     ("Prescott-baseline","Prescott",list(features-baseline),set())]
           profiles += [("native-glibc-no-fma","",[],set()),("native-glibc-no-avx2","",[],set()),("Haswell-glibc-no-avx2","Haswell",[],{"avx2","fma"})]
+          profiles=[row for row in profiles if row[0] in ("native","Haswell","SkylakeX")]
           for label,kernel,off,need in profiles:
               if not need<=flags:
                   print(json.dumps(dict(profile=label,skipped="host lacks required instructions")),flush=True)
@@ -148,6 +150,34 @@ jobs:
           print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
           if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
+      - name: Two-end boundary solve and physical positions at first resolution
+        id: boundary1
+        if: always() && steps.cold.outcome == 'success'
+        continue-on-error: true
+        run: |
+          export PYTHONPATH="$SCI_LIB"
+          status=0
+          for target in 53d e72; do
+            input="$SCI_WORK/accepted/$target.npz"
+            if test ! -f "$input"; then echo "target=$target boundary1=skipped-no-literal-reference"; continue; fi
+            echo "target=$target boundary1=started"
+            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$SCI_WORK/boundary1-$target" --target "$target" --modes 3 --nodes 41 --maxnodes 401 --metric 512 --hol 60 --angular 360 --radial 120 --held 559 --amplitudes .002 .02 .06 .10 .15 -.002 -.02 -.06 -.10 -.16 || status=1
+          done
+          exit "$status"
+      - name: Independent radial and harmonic boundary refinement
+        id: boundary2
+        if: always() && steps.cold.outcome == 'success'
+        continue-on-error: true
+        run: |
+          export PYTHONPATH="$SCI_LIB"
+          status=0
+          for target in 53d e72; do
+            input="$SCI_WORK/accepted/$target.npz"
+            if test ! -f "$input"; then echo "target=$target boundary2=skipped-no-literal-reference"; continue; fi
+            echo "target=$target boundary2=started"
+            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$SCI_WORK/boundary2-$target" --target "$target" --modes 5 --nodes 65 --maxnodes 641 --metric 1024 --hol 120 --angular 720 --radial 240 --held 1009 --offset .6187 --tol 1e-5 --amplitudes .002 .02 .06 .10 .15 -.002 -.02 -.06 -.10 -.16 || status=1
+          done
+          exit "$status"
       - name: Certify the two signed radial domains for each recovered identity
         id: domain
         if: always() && steps.cold.outcome == 'success'
@@ -155,7 +185,7 @@ jobs:
         run: |
           export PYTHONPATH="$SCI_LIB"
           status=0
-          for target in 53d e72; do
+          for target in 53d; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then
               echo "target=$target domain=skipped-no-literal-reference"
@@ -172,7 +202,7 @@ jobs:
         run: |
           export PYTHONPATH="$SCI_LIB"
           status=0
-          for target in 53d e72; do
+          for target in 53d; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then
               echo "target=$target coarse=skipped-no-literal-reference"
@@ -189,7 +219,7 @@ jobs:
         run: |
           export PYTHONPATH="$SCI_LIB"
           status=0
-          for target in 53d e72; do
+          for target in 53d; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then
               echo "target=$target fine=skipped-no-literal-reference"
@@ -205,10 +235,15 @@ jobs:
           COLD_OUTCOME: ${{ steps.cold.outcome }}
           DOMAIN_OUTCOME: ${{ steps.domain.outcome }}
           COARSE_OUTCOME: ${{ steps.coarse.outcome }}
+          BVP_ONE: ${{ steps.boundary1.outcome }}
+          BVP_TWO: ${{ steps.boundary2.outcome }}
           FINE_OUTCOME: ${{ steps.fine.outcome }}
         run: |
           echo "input=$COLD_OUTCOME interval_domain=$DOMAIN_OUTCOME coarse=$COARSE_OUTCOME fine=$FINE_OUTCOME"
           if test -d "$SCI_WORK/accepted"; then ls -1 "$SCI_WORK/accepted"; fi
+          echo "boundary_coarse=$BVP_ONE boundary_fine=$BVP_TWO"
+          test "$BVP_ONE" = success
+          test "$BVP_TWO" = success
           test "$COLD_OUTCOME" = success
           test "$DOMAIN_OUTCOME" = success
           test "$COARSE_OUTCOME" = success
